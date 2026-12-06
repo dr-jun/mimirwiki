@@ -19,7 +19,9 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/giredestrant
   es: https://mimirwiki.com/es/wiki/giredestrant
   de: https://mimirwiki.com/de/wiki/giredestrant
+  fr: https://mimirwiki.com/fr/wiki/giredestrant
   pt: https://mimirwiki.com/pt/wiki/giredestrant
+  ru: https://mimirwiki.com/ru/wiki/giredestrant
   it: https://mimirwiki.com/it/wiki/giredestrant
   hi: https://mimirwiki.com/hi/wiki/giredestrant
   ar: https://mimirwiki.com/ar/wiki/giredestrant

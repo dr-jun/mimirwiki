@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/java4shell
   zh: https://mimirwiki.com/zh/wiki/java4shell
   es: https://mimirwiki.com/es/wiki/java4shell
+  de: https://mimirwiki.com/de/wiki/java4shell
+  fr: https://mimirwiki.com/fr/wiki/java4shell
+  pt: https://mimirwiki.com/pt/wiki/java4shell
+  ru: https://mimirwiki.com/ru/wiki/java4shell
+  it: https://mimirwiki.com/it/wiki/java4shell
+  hi: https://mimirwiki.com/hi/wiki/java4shell
+  ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
 # 자바포셸 (Java4Shell, CVE-2026-114938)

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/gptbot
   ja: https://mimirwiki.com/ja/wiki/gptbot
   es: https://mimirwiki.com/es/wiki/gptbot
+  de: https://mimirwiki.com/de/wiki/gptbot
+  fr: https://mimirwiki.com/fr/wiki/gptbot
+  pt: https://mimirwiki.com/pt/wiki/gptbot
+  ru: https://mimirwiki.com/ru/wiki/gptbot
+  it: https://mimirwiki.com/it/wiki/gptbot
+  hi: https://mimirwiki.com/hi/wiki/gptbot
+  ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
 # GPTBot
