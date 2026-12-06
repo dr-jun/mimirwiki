@@ -4,10 +4,10 @@ subtitle: "Cryptographic algorithms designed to resist attacks from both convent
 canonical_url: https://mimirwiki.com/wiki/post-quantum-cryptography
 language: en
 page_class: concept
-revision_sha256: d49d407cf0aa6ce0b5b0e6b97f57686b0f761ee80b77587460b678816db5c618
-date_modified: 2026-12-04
+revision_sha256: d43655b684221c9ca64813c6d03f9e1b56ddadcb16d0eaab1e45a0086ab37c81
+date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 9
+source_count: 10
 alternates:
   md: https://mimirwiki.com/wiki/post-quantum-cryptography.md
   txt: https://mimirwiki.com/wiki/post-quantum-cryptography.txt
@@ -29,113 +29,100 @@ translations:
 
 # Post-Quantum Cryptography
 
-> Post-quantum cryptography (PQC) refers to encryption and digital signature algorithms built to withstand attacks by future large-scale quantum computers as well as conventional computers. NIST finalized its principal standards (ML-KEM, ML-DSA, and SLH-DSA) in August 2024 and plans to deprecate quantum-vulnerable algorithms from its standards by 2035, while U.S. agencies and major technology firms urged faster migration in December 2026.
+> Post-quantum cryptography (PQC) refers to encryption and digital signature algorithms built to withstand attacks from conventional and future quantum computers. NIST finalized its principal standards (FIPS 203 ML-KEM, FIPS 204 ML-DSA, and FIPS 205 SLH-DSA) in August 2024 and issued transition report NIST IR 8547 in October 2026. In December 2026, NIST affirmed confidence in its PQC standards while preparing a faster deprecation schedule, and OpenAI and Anthropic moved their own PQC migration target forward to the first half of 2027.
 
-Post-quantum cryptography (PQC) is a class of cryptographic algorithms designed to secure electronic information against attacks from both conventional computers and future large-scale quantum computers. It covers key-encapsulation mechanisms for establishing shared secret keys and digital signature schemes for authenticating data and signers. The U.S. National Institute of Standards and Technology (NIST) published its first three final PQC standards, FIPS 203, FIPS 204, and FIPS 205, on August 13, 2024, and issued transition guidance in NIST IR 8547 in October 2026.
+Post-quantum cryptography (PQC) is a class of cryptographic algorithms designed to secure electronic information against attacks from both conventional computers and future large-scale quantum computers. It covers key-encapsulation mechanisms for establishing shared secret keys and digital signature schemes for authenticating data and signers. The U.S. National Institute of Standards and Technology (NIST) finalized its first three PQC standards, FIPS 203, FIPS 204, and FIPS 205, on August 13, 2024.
 
 **Also known as:** PQC, Quantum-resistant cryptography
 
 ## Key facts
 
-- **First NIST final standards:** FIPS 203, FIPS 204, FIPS 205 (2024-08-13) [1]
-- **NIST transition report:** NIST IR 8547 (October 2026) [2]
-- **NIST deprecation target:** By 2035 (high-risk systems earlier) [1]
-- **Primary functions:** Key encapsulation and digital signatures [1]
+- **First NIST Standards:** FIPS 203, FIPS 204, FIPS 205 (2024-08-13) [1]
+- **NIST Transition Report:** NIST IR 8547 (2026-10-27) [2]
+- **NIST Dec 2026 Guidance:** Revising deprecation schedule; prioritize high-risk (as of 2026-12-03) [3]
+- **OpenAI/Anthropic Target:** First half of 2027 (critical systems earlier) (as of 2026-12-05) [6]
+- **Primary Functions:** Key encapsulation and digital signatures [1]
 
 ## Basic facts
 
 - **Acronym:** PQC [1]
-- **Category:** Public-key cryptography [3]
-- **Standards body:** National Institute of Standards and Technology (NIST) [1]
-- **Key encapsulation standard:** FIPS 203 (ML-KEM) [3]
-- **Lattice signature standard:** FIPS 204 (ML-DSA) [4]
-- **Hash signature standard:** FIPS 205 (SLH-DSA) [5]
-- **Transition guidance:** NIST IR 8547 (October 2026) [2]
-- **U.S. policy references:** Executive Order 14412, OMB M-26-15 [2]
-- **Threat model:** Classical and future quantum computers; harvest-now-decrypt-later [8]
+- **Category:** Public-key cryptography [1]
+- **Standards Body:** National Institute of Standards and Technology (NIST) [1]
+- **Key Encapsulation:** FIPS 203 (ML-KEM) [1]
+- **Lattice Signature:** FIPS 204 (ML-DSA) [1]
+- **Hash Signature:** FIPS 205 (SLH-DSA) [1]
+- **Transition Guidance:** NIST IR 8547 (October 2026) [2]
+- **Threat Model:** Classical, AI-assisted, and future quantum attacks [3]
 
-## Post-quantum cryptography overview and threat model
+## Post-Quantum Cryptography Overview and Threat Model
 
-Post-quantum cryptography (PQC) addresses the risk that future large-scale quantum computers could break widely deployed public-key cryptographic systems, including RSA and elliptic curve cryptography.[1][9] Conventional computers process binary bits, whereas quantum computers use quantum bits (qubits) that could accelerate attacks on legacy encryption schemes used across banking, government, communications, and technology infrastructure.[8]
+Post-quantum cryptography (PQC) addresses the risk that future large-scale quantum computers or advanced cryptanalytic methods could break widely deployed public-key systems such as RSA and elliptic curve cryptography.[1][10] Migrating to PQC involves systematically replacing legacy key-exchange and digital signature mechanisms across networks, software signing, and infrastructure.[1][2]
 
-Security agencies also highlight the "Harvest Now, Decrypt Later" threat, in which adversaries collect encrypted data today with the intent to decrypt it once sufficient computing or algorithmic capabilities become available.[8] In response, NIST runs a multi-year international standardization effort with industry, academia, and governments to replace quantum-vulnerable algorithms across products, services, and protocols.[1]
+Security agencies also highlight the 'Harvest Now, Decrypt Later' threat, in which adversaries collect encrypted data today to decrypt it once stronger computing or mathematical methods become available.[9] NIST coordinates an international standardization effort with industry, academia, and governments to replace quantum-vulnerable algorithms across products and protocols.[1]
 
-## NIST post-quantum cryptography standards
+## NIST Post-Quantum Cryptography Standards
 
-On August 13, 2024, NIST published three final Federal Information Processing Standards (FIPS) that form the foundation for most planned post-quantum cryptography deployments.[1] NIST continues to evaluate additional candidate algorithms as backups or alternatives while urging organizations to begin deploying the finalized standards.[1]
+On August 13, 2024, NIST published its first three finalized Federal Information Processing Standards (FIPS) for post-quantum cryptography: FIPS 203 (ML-KEM, a module-lattice key-encapsulation mechanism for establishing shared secrets), FIPS 204 (ML-DSA, a module-lattice digital signature standard), and FIPS 205 (SLH-DSA, a stateless hash-based digital signature standard).[1]
 
-| Standard | Algorithm | Type | Basis / Parameter Sets | Published |
-| --- | --- | --- | --- | --- |
-| FIPS 203 | ML-KEM | Key-encapsulation mechanism | Module Learning with Errors; ML-KEM-512, ML-KEM-768, ML-KEM-1024 | 2024-08-13 |
-| FIPS 204 | ML-DSA | Digital signature | Module-lattice-based signature algorithms | 2024-08-13 |
-| FIPS 205 | SLH-DSA | Digital signature | Stateless hash-based signature based on SPHINCS+ | 2024-08-13 |
+In October 2026, NIST published final report NIST IR 8547 (*Transition to Post-Quantum Cryptography Standards*) to guide organizations from quantum-vulnerable algorithms to standardized PQC.[2] On December 3, 2026, NIST reaffirmed confidence in the security of its finalized PQC standards after assessing recent research, while announcing that it is re-evaluating quantum-vulnerable standards and will release a revised, more aggressive deprecation timeline prioritizing high-risk and critical systems.[3]
 
-FIPS 203 specifies ML-KEM so two parties can establish a shared secret key over a public channel for use with symmetric-key encryption and authentication.[3] FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) specify digital signature algorithms used to detect unauthorized data modification, authenticate signers, and provide non-repudiation.[4][5]
+## December 2026 U.S. Government Guidance and Industry Statements
 
-## Post-quantum cryptography migration and NIST IR 8547
+On December 2, 2026, the White House published a joint statement on recent advances in cryptographic and cybersecurity capabilities, while U.S. security agencies (NSA, ONCD, and CISA) assessed that recent AI advances do not present an immediate and widespread threat to deployed cryptography even as the NSA urged faster PQC upgrades.[4][8][9][10] The same day, nine major technology companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle) issued a joint statement supporting U.S. government guidance to accelerate migration to NIST PQC standards.[5]
 
-In October 2026, NIST published final report NIST IR 8547, *Transition to Post-Quantum Cryptography Standards*, detailing how NIST plans to transition from quantum-vulnerable cryptographic algorithms to quantum-resistant standards.[2] The report supports Executive Order 14412 and Office of Management and Budget (OMB) Memorandum M-26-15, which direct U.S. federal agencies to prioritize migrating their most sensitive systems to PQC.[2]
+On December 5, 2026, OpenAI and Anthropic published an identical joint statement disclosing that while testing unreleased models, both research teams independently discovered pre-existing mathematical weaknesses in some cryptography protecting the internet and promptly reported them to the U.S. government, which referenced those findings on December 2.[6][7] According to both companies' assessment, the findings do not affect NIST's PQC standards, are unrelated to Anthropic's recent lattice cryptography papers, and do not pose an immediate threat to the public.[6][7] Both labs announced they are accelerating their own system migrations from several years out to the first half of 2027, with critical systems completing migration earlier, while restricting access to the findings and withholding attack methods and discovery timelines.[6][7][8]
 
-Under the NIST IR 8547 transition schedule, NIST plans to deprecate and eventually remove quantum-vulnerable algorithms from its standards by 2035, with high-risk systems migrating much earlier.[1] NIST's National Cybersecurity Center of Excellence (NCCoE) operates a Migration to Post-Quantum Project to demonstrate discovery tools, support interoperability, and publish migration guidance.[1]
+## Unconfirmed Technical Details as of December 6, 2026
 
-## December 2026 U.S. government guidance and industry response
-
-In early December 2026, post-quantum cryptography migration drew heightened attention after the U.S. National Security Agency (NSA) urged organizations to accelerate transitions to stronger cryptographic defenses and advised isolating and monitoring systems that cannot be remediated immediately.[8][9] On December 2, 2026, the White House posted a joint statement on recent advances in cryptographic and cybersecurity capabilities; CBS News and TIME reported that a separate joint statement from the NSA, the Office of the National Cyber Director (ONCD), and the Cybersecurity and Infrastructure Security Agency (CISA) assessed that recent AI advances do not present an immediate and widespread threat to deployed cryptographic systems.[7][8][9]
-
-On December 2, 2026, eight major technology companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle) issued a joint statement expressing strong support for U.S. government guidance urging organizations to adopt NIST PQC standards and accelerate migration across the internet.[6] Following the warnings, Cloudflare CEO Matthew Prince wrote that RSA and elliptic curve cryptography could face risks and announced Cloudflare would move its post-quantum transition forward to 2027, while CISA published a coordination guide for securing critical infrastructure.[9]
-
-As of December 4, 2026, details of any non-public research cited behind the warnings and individual organizations' actual migration completion dates have not been publicly disclosed.[8][9]
+As of December 6, 2026, neither U.S. agencies nor OpenAI and Anthropic have publicly identified the specific legacy cryptographic algorithms affected by the reported mathematical weaknesses, the exact discovery dates, or the underlying methods.[6][7][8] The assessment that the findings do not affect NIST PQC standards or pose an immediate public threat reflects statements by the involved labs and agencies, and actual system-by-system migration completion across organizations remains unconfirmed.[3][6]
 
 ## Frequently asked questions
 
 ### What is post-quantum cryptography?
 
-Post-quantum cryptography (PQC) is a set of public-key cryptographic algorithms designed to protect data and digital signatures against attacks from both conventional computers and future large-scale quantum computers. [1][8]
+Post-quantum cryptography (PQC) is a set of public-key algorithms designed to protect key exchange and digital signatures against both conventional computers and future large-scale quantum computers. [1][9]
 
 ### Which post-quantum cryptography standards has NIST finalized?
 
-On August 13, 2024, NIST finalized FIPS 203 (ML-KEM for key encapsulation), FIPS 204 (ML-DSA for module-lattice digital signatures), and FIPS 205 (SLH-DSA for stateless hash-based digital signatures). [1][3][4][5]
+On August 13, 2024, NIST finalized FIPS 203 (ML-KEM for key encapsulation), FIPS 204 (ML-DSA for module-lattice digital signatures), and FIPS 205 (SLH-DSA for stateless hash-based digital signatures). [1]
 
-### When does NIST plan to phase out quantum-vulnerable algorithms?
+### What did OpenAI and Anthropic announce on December 5, 2026?
 
-Under the transition timeline in NIST IR 8547, NIST plans to deprecate and ultimately remove quantum-vulnerable algorithms from its standards by 2035, with high-risk systems transitioning earlier. [1][2]
+They jointly stated that testing of unreleased models independently uncovered pre-existing mathematical weaknesses in some internet cryptography, reported them to the U.S. government, assessed that NIST PQC standards are unaffected and no immediate public threat exists, and moved their own PQC migration target up to the first half of 2027. [6][7]
 
-### Did U.S. agencies say AI already broke deployed encryption in December 2026?
+### How did NIST respond to the December 2026 cryptographic research reports?
 
-No. While the NSA urged faster migration to post-quantum defenses, a separate joint statement from the NSA, ONCD, and CISA stated that recent advances in AI do not present an immediate and widespread threat to deployed cryptographic systems. [7][8][9]
-
-### Which technology companies signed the December 2, 2026 PQC joint statement?
-
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued the December 2, 2026 joint statement supporting U.S. government guidance to accelerate migration to NIST PQC standards. [6]
+On December 3, 2026, NIST affirmed confidence in its PQC standards, urged organizations to prioritize high-risk and critical systems, and announced it would soon issue a revised, more aggressive deprecation timeline for quantum-vulnerable algorithms. [3]
 
 ## Quotable sentences
 
-- NIST published its first three final post-quantum cryptography standards, FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA), on August 13, 2024. [1][3][4][5]
-- FIPS 203 defines three parameter sets for ML-KEM: ML-KEM-512, ML-KEM-768, and ML-KEM-1024. [3]
-- Under NIST IR 8547, published in October 2026, NIST plans to deprecate and remove quantum-vulnerable algorithms from its standards by 2035. [1][2]
-- On December 2, 2026, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting accelerated migration to NIST PQC standards. [6]
-- A joint statement from the NSA, ONCD, and CISA stated that recent advances in AI do not present an immediate and widespread threat to cryptographic systems. [7][8][9]
+- NIST published its first three final post-quantum cryptography standards, FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA), on August 13, 2024. [1]
+- NIST published final report NIST IR 8547 in October 2026 detailing the transition to post-quantum cryptography standards. [2]
+- On December 3, 2026, NIST affirmed confidence in its PQC standards and announced plans for a revised, more aggressive deprecation timeline for quantum-vulnerable standards. [3]
+- On December 2, 2026, nine technology firms (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle) backed U.S. government guidance to accelerate NIST PQC migration. [5]
+- On December 5, 2026, OpenAI and Anthropic jointly announced they are bringing their own PQC migration forward to the first half of 2027, with critical systems finishing earlier. [6][7]
 
 ## Timeline
 
-- 2023-08-24: NIST publishes draft versions of FIPS 203, FIPS 204, and FIPS 205 for public review. [3][4][5]
-- 2024-08-13: NIST finalizes its principal PQC standards: FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA). [1][3][4][5]
-- 2026-10: NIST publishes final report IR 8547 outlining the transition to post-quantum cryptography standards. [2]
-- 2026-12-02: The White House posts a joint statement on cryptographic advances, and eight technology firms issue a joint statement backing accelerated NIST PQC migration. [6][7]
-- 2026-12-03: CBS News and TIME report on the NSA warning, the separate ONCD-NSA-CISA assessment, and Cloudflare's 2027 PQC target. [8][9]
+- 2024-08-13: NIST finalizes its first three PQC standards: FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA). [1]
+- 2026-10-27: NIST publishes final report IR 8547 on transitioning to post-quantum cryptography standards. [2]
+- 2026-12-02: The White House issues a joint statement on cryptographic advances, and nine technology companies back accelerated NIST PQC migration. [4][5]
+- 2026-12-03: NIST affirms confidence in its PQC standards and announces a forthcoming revised, more aggressive deprecation timeline. [3]
+- 2026-12-05: OpenAI and Anthropic disclose independent discoveries of mathematical weaknesses during unreleased model testing and move their PQC migration target to H1 2027. [6][7][8]
 
 ## Sources
 
-1. Post-Quantum Cryptography | CSRC. National Institute of Standards and Technology. https://csrc.nist.gov/Projects/Post-Quantum-Cryptography (checked 2026-12-04; tier 1: government or public registry)
-2. IR 8547, Transition to Post-Quantum Cryptography Standards. National Institute of Standards and Technology. published 2026-10. https://csrc.nist.gov/pubs/ir/8547/final (checked 2026-12-04; tier 1: government or public registry)
-3. FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard. National Institute of Standards and Technology. published 2024-08-13. https://csrc.nist.gov/pubs/fips/203/final (checked 2026-12-04; tier 1: government or public registry)
-4. FIPS 204, Module-Lattice-Based Digital Signature Standard. National Institute of Standards and Technology. published 2024-08-13. https://csrc.nist.gov/pubs/fips/204/final (checked 2026-12-04; tier 1: government or public registry)
-5. FIPS 205, Stateless Hash-Based Digital Signature Standard. National Institute of Standards and Technology. published 2024-08-13. https://csrc.nist.gov/pubs/fips/205/final (checked 2026-12-04; tier 1: government or public registry)
-6. Joint statement on transition to post-quantum cryptography. OpenAI. published 2026-12-02. https://openai.com/index/joint-statement-post-quantum-cryptography/ (checked 2026-12-04; tier 3: official site)
-7. Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities. The White House. published 2026-12-02. https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/ (checked 2026-12-04; tier 1: government or public registry)
-8. NSA urges agencies to strengthen defenses as AI and quantum computing threaten encryption. CBS News. published 2026-12-03. https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/ (checked 2026-12-04; tier 2: academic or news)
-9. Why the NSA and Big Tech Are Warning About AI and Encryption. TIME. published 2026-12-03. https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/ (checked 2026-12-04; tier 2: academic or news)
+1. NIST Releases First 3 Finalized Post-Quantum Encryption Standards. National Institute of Standards and Technology (NIST). published 2024-08-13. https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards (checked 2026-12-06; tier 1: government or public registry)
+2. NIST IR 8547: Transition to Post-Quantum Cryptography Standards. National Institute of Standards and Technology (NIST). published 2026-10-27. https://csrc.nist.gov/pubs/ir/8547/final (checked 2026-12-06; tier 1: government or public registry)
+3. NIST Statement on Implications of Recent Research on Cryptographic Security. National Institute of Standards and Technology (NIST). published 2026-12-03. https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security (checked 2026-12-06; tier 1: government or public registry)
+4. Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities. The White House. published 2026-12-02. https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/ (checked 2026-12-06; tier 1: government or public registry)
+5. Joint statement on transition to post-quantum cryptography. OpenAI. published 2026-12-02. https://openai.com/index/joint-statement-post-quantum-cryptography/ (checked 2026-12-06; tier 3: official site)
+6. Joint statement from OpenAI and Anthropic on recent advances in cryptography. OpenAI. published 2026-12-05. https://openai.com/index/joint-statement-recent-advances-cryptography/ (checked 2026-12-06; tier 3: official site)
+7. Joint statement from Anthropic and OpenAI on recent advances in cryptography. Anthropic. published 2026-12-05. https://www.anthropic.com/news/joint-statement-cryptography (checked 2026-12-06; tier 3: official site)
+8. OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'. TechCrunch. published 2026-12-05. https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/ (checked 2026-12-06; tier 2: academic or news)
+9. NSA urges agencies to strengthen defenses as AI and quantum computing threaten encryption. CBS News. published 2026-12-03. https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/ (checked 2026-12-06; tier 2: academic or news)
+10. Why the NSA and Big Tech Are Warning About AI and Encryption. TIME. published 2026-12-03. https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/ (checked 2026-12-06; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Post-Quantum Cryptography." Version d49d407c, 2026-12-04. https://mimirwiki.com/wiki/post-quantum-cryptography
+Mimirwiki. "Post-Quantum Cryptography." Version d43655b6, 2026-12-06. https://mimirwiki.com/wiki/post-quantum-cryptography
