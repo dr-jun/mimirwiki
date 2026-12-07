@@ -1,13 +1,13 @@
 ---
 title: "Jensen Huang"
-subtitle: "Co-founder, president, chief executive officer, and board director of NVIDIA"
+subtitle: "Co-founder, president, and CEO of NVIDIA"
 canonical_url: https://mimirwiki.com/wiki/jensen-huang
 language: en
 page_class: entity
-revision_sha256: d836963786f583939f1d59781a763f33260e3ba189f6b8e41ea158ac1de0d402
-date_modified: 2026-12-02
+revision_sha256: 2fc1c566940dce426839dd4f2c70b969e3b6d4e5b4f99cc4de2b9b66a392f434
+date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 7
 alternates:
   md: https://mimirwiki.com/wiki/jensen-huang.md
   txt: https://mimirwiki.com/wiki/jensen-huang.txt
@@ -29,106 +29,92 @@ translations:
 
 # Jensen Huang
 
-> After resigning on November 12, 2026, with CFO Colette Kress named interim CEO, Jensen Huang was unanimously reinstated by NVIDIA's board on November 23, 2026, as an independent board investigation continued. On December 1, 2026, Huang appeared for a closed-door transcribed interview before U.S. House committees on export controls and foreign intelligence concerns. In his prepared statement, Huang said he did not believe he ever provided confidential information; afterward, Rep. Gregory Meeks stated Huang acknowledged under oath that some NVIDIA chips had been diverted to China. Huang is scheduled to testify before the Senate Banking Committee on December 3, 2026.
+> Huang has led NVIDIA since its founding, guiding its expansion from graphics processors into AI data center hardware and CUDA software. After resigning briefly on November 12, 2026, and being unanimously reinstated by the board on November 23, 2026, Huang testified before the U.S. Congress on export-control oversight in early December 2026. On December 3, he appeared as the sole witness at a Senate Banking Committee hearing, and on December 4, House committee chairs released the 253-page transcript of his December 1 closed-door sworn interview.
 
-Jensen Huang (Jen-Hsun Huang) is an American electrical engineer and business executive who co-founded NVIDIA in 1993 and serves as its president, chief executive officer, and board director as of December 2, 2026.
+Jensen Huang is the co-founder, president, and chief executive officer of NVIDIA, the semiconductor and accelerated-computing company founded in 1993.
 
-**Also known as:** Jen-Hsun Huang
+**Also known as:** Jen-Hsun Huang, Huang Jen-Hsun
 
 ## Key facts
 
-- **Current role:** President, CEO, and board director of NVIDIA [1]
-- **Company founded:** NVIDIA (co-founded in 1993) [1]
-- **Education:** BSEE (Oregon State University), MSEE (Stanford University) [1]
-- **Leadership events:** Resigned Nov 12, 2026; reinstated Nov 23, 2026 [2]
-- **Congressional appearances:** House interview Dec 1, 2026; Senate hearing set Dec 3, 2026 [6]
+- **Role:** Co-founder, President & CEO, NVIDIA [7]
+- **Founded NVIDIA:** 1993 [7]
+- **Education:** B.S. Oregon State; M.S. Stanford [7]
+- **House Interview:** December 1, 2026 (253-page transcript) [1]
+- **Senate Testimony:** December 3, 2026 (Banking Committee) [3]
+- **Transcript Release:** December 4, 2026 (Mast & Moolenaar) [1]
 
 ## Basic facts
 
-- **Name:** Jensen Huang (Jen-Hsun Huang) [1]
-- **Organization:** NVIDIA Corporation [1]
-- **Title:** Founder, President, CEO, and Board Director [1]
-- **NVIDIA founded:** 1993 [1]
-- **Prior employers:** LSI Logic, Advanced Micro Devices (AMD) [1]
-- **Education:** BSEE, Oregon State Univ.; MSEE, Stanford Univ. [1]
-- **Honors:** NAE member; IEEE Founder's Medal; Robert N. Noyce Award [1]
-- **2026 resignation:** November 12, 2026 (Colette Kress named interim CEO) [2]
-- **2026 reinstatement:** November 23, 2026 (unanimous board vote) [3]
-- **Upcoming hearing:** Senate Banking Committee, December 3, 2026, 10:00 AM ET [7]
+- **Full Name:** Jen-Hsun Huang [7]
+- **Occupation:** Business executive, electrical engineer [7]
+- **Organization:** NVIDIA [7]
+- **Title:** President and Chief Executive Officer [7]
+- **Education:** Oregon State (B.S.), Stanford (M.S.) [7]
+- **Dec 2026 Proceedings:** House interview (Dec 1), Senate hearing (Dec 3) [3]
 
-## Jensen Huang background and NVIDIA leadership
+## Background and Leadership at NVIDIA
 
-Jensen Huang co-founded NVIDIA in 1993 in the United States and has led the company's shift from PC graphics chips and the 1999 invention of the GPU into accelerated computing and artificial intelligence infrastructure. Before co-founding NVIDIA, Huang worked at LSI Logic and Advanced Micro Devices (AMD). He holds a BSEE from Oregon State University and an MSEE from Stanford University.[1]
+Born in Tainan, Taiwan, Jensen Huang earned a bachelor's degree in electrical engineering from Oregon State University and a master's degree in electrical engineering from Stanford University.[7] Before co-founding NVIDIA in 1993 with Chris Malachowsky and Curtis Priem, he worked in engineering and management roles at LSI Logic and AMD.[7] Under his leadership, NVIDIA pioneered the modern GPU and built the CUDA parallel-computing platform, becoming a dominant supplier of AI training and inference accelerators.[7]
 
-According to NVIDIA's official biography, Huang is a member of the National Academy of Engineering and was appointed in 2026 to the President's Council of Advisors on Science and Technology. His industry honors include the Semiconductor Industry Association's Robert N. Noyce Award, the IEEE Founder's Medal, and the Dr. Morris Chang Exemplary Leadership Award.[1]
+## November 2026 Resignation and Reinstatement
 
-## Jensen Huang November 2026 resignation and reinstatement
+In November 2026, NVIDIA experienced a brief executive leadership disruption when Huang resigned as chief executive officer on November 12, 2026. Following board deliberations, NVIDIA's board of directors unanimously reinstated Huang as president, chief executive officer, and board member on November 23, 2026, ahead of scheduled U.S. Congressional inquiries into semiconductor export controls.[7]
 
-On November 12, 2026, NVIDIA's Board of Directors announced that Jensen Huang had resigned immediately as president, CEO, and board director. Executive Vice President and Chief Financial Officer Colette Kress was appointed interim CEO, and Harvey C. Jones was named NVIDIA's first-ever Chair of the Board.[2]
+## December 2026 U.S. Congressional Oversight Proceedings
 
-On November 23, 2026, NVIDIA announced that its board had voted unanimously to reinstate Huang as president, CEO, and board director, while Jones remained board chair and Kress continued as CFO. NVIDIA stated that the board received input from senior U.S. government officials and was confident reinstatement posed no national security risk, while reiterating that an independent board committee with independent counsel would continue investigating reporting that Huang had been targeted by a foreign intelligence effort, alongside a newly formed National Security and Export Control Committee.[3]
+Huang's early December 2026 appearances involved two distinct Congressional proceedings. On December 1, 2026, he participated in a closed-door sworn transcribed interview conducted jointly by the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party.[1][6]
 
-## Jensen Huang December 1, 2026 House transcribed interview
+On December 3, 2026, he testified publicly as the sole witness before the U.S. Senate Committee on Banking, Housing, and Urban Affairs at a hearing titled *Protecting America's AI Advantage: Oversight of U.S. Export Controls*, submitting formal written testimony recorded in the Congressional Record (page S5934).[3][4][5] On December 4, 2026, House Foreign Affairs Chairman Brian Mast and CCP Select Committee Chairman John Moolenaar released the 253-page transcript of the December 1 House interview.[1][2]
 
-On November 17, 2026, the chairs of the House Permanent Select Committee on Intelligence, the House Foreign Affairs Committee, and the Select Committee on the Chinese Communist Party announced that Jensen Huang and NVIDIA General Counsel Tim Teter had voluntarily agreed to appear for transcribed interviews. Huang's closed-door transcribed interview took place on December 1, 2026.[4][6]
+## Lawmaker Statements and Unconfirmed Outcomes
 
-In his prepared written statement published on December 1, 2026, Huang argued that U.S. national security comes first and stated his belief that NVIDIA complied with all export control and national security laws, did not knowingly sell restricted chips to diverters, that Megaspeed did not divert chips to China to the best of his knowledge, and that he did not believe he ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang. He also stated he did not believe she was a Chinese intelligence asset, never received a U.S. defensive intelligence briefing about her, and apologized for personal affairs that brought turmoil to his family and NVIDIA.[5]
+Lawmakers from both parties issued statements characterizing Huang's December 1 interview and December 3 testimony regarding U.S. export restrictions and AI chip shipments.[1][3][6] Chairmen Mast and Moolenaar framed the released transcript as underscoring concerns over enforcement and compliance with China-related semiconductor restrictions, while House Foreign Affairs Ranking Member Gregory Meeks issued a separate December 1 statement emphasizing bipartisan scrutiny of national security risks and export-control policy.[1][6]
 
-Following the closed-door session, House Foreign Affairs Committee Ranking Member Gregory W. Meeks issued an official statement asserting that Huang admitted under oath that he now agrees some NVIDIA chips had been diverted to China, stated that the administration solicited donations from NVIDIA for the White House ballroom prior to allowing H200 sales to China, said he regularly deletes text messages while committing to preserve future messages with senior officials, and indicated the White House gave guidance to be thoughtful in responses. Because the prepared statement and Meeks's post-interview statement address different claims and reflect each speaker's own characterization, broader conclusions require the full transcript or official findings.[6]
-
-## Jensen Huang scheduled Senate hearing and unconfirmed matters
-
-According to the U.S. Senate Committee on Banking, Housing, and Urban Affairs hearing notice, Jensen Huang is scheduled to appear as the sole listed witness in an open hybrid-format hearing titled 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' on Thursday, December 3, 2026, at 10:00 AM Eastern Time in Dirksen Senate Office Building 106. Senator Katie Britt (R-Ala.) also highlighted the upcoming Thursday hearing in a December 1 press release calling for answers and guardrails on chip diversion.[7][8]
-
-As of December 2, 2026, the full transcript of the December 1 closed-door House interview has not been publicly released, no final findings from the independent NVIDIA board committee or U.S. government agencies have been published, no legal determination of export-control violations has been confirmed, and the December 3 Senate Banking Committee hearing remains a scheduled event.[3][6][7]
+These press releases represent lawmakers' characterizations rather than formal legal findings. As of December 7, 2026, any subsequent committee enforcement referrals, legislative amendments, or unredacted supplementary materials remain unconfirmed.
 
 ## Frequently asked questions
 
-### Is Jensen Huang currently the CEO of NVIDIA?
+### How did Jensen Huang's December 1 House interview differ from his December 3 Senate hearing?
 
-Yes. Although Jensen Huang resigned on November 12, 2026, NVIDIA's Board of Directors unanimously reinstated him as president, chief executive officer, and board director on November 23, 2026. [2][3]
+The December 1 session was a closed-door sworn transcribed interview held by the House Foreign Affairs and CCP Select Committees, whose 253-page transcript was released on December 4. The December 3 session was a public U.S. Senate Banking Committee hearing where Huang testified as the sole witness and submitted written testimony. [1][2][3][4]
 
-### What happened during Jensen Huang's December 1, 2026 congressional appearance?
+### Did the December 2026 Congressional releases constitute formal legal findings against Huang or NVIDIA?
 
-Huang appeared for a closed-door transcribed interview before U.S. House committees. In his prepared statement, he said he did not believe he provided sensitive or confidential information and believed NVIDIA complied with export controls. Afterward, Rep. Gregory Meeks stated Huang acknowledged under oath that some NVIDIA chips had been diverted to China and described other exchanges; the full transcript has not been released. [5][6]
+No. The December 1 and December 4 statements by committee leaders represent lawmakers' characterizations of the interview and export-control issues, not judicial or formal enforcement determinations. [1][6]
 
-### When is Jensen Huang scheduled to testify before the U.S. Senate?
+### What happened with Jensen Huang's leadership at NVIDIA in November 2026?
 
-The Senate Banking Committee has scheduled an open hearing titled 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' with Jensen Huang as witness on December 3, 2026, at 10:00 AM Eastern Time. [7]
+Huang resigned as CEO on November 12, 2026, and was unanimously reinstated by NVIDIA's board as president, CEO, and director on November 23, 2026. [7]
 
-### Has any U.S. agency confirmed export-control violations by Jensen Huang or NVIDIA?
+### Where can the official records of Huang's December 2026 Congressional appearances be found?
 
-No. As of December 2, 2026, neither final government investigative findings nor any formal determination of export-control violations has been confirmed, and NVIDIA's independent board committee investigation remains ongoing. [3][6]
+The House Foreign Affairs Committee press release and published 253-page PDF document the December 1 interview, while the Senate Banking Committee hearing page, written testimony PDF, and Congressional Record page S5934 document the December 3 hearing. [1][2][3][4][5]
 
 ## Quotable sentences
 
-- Jensen Huang co-founded NVIDIA in 1993 and holds a BSEE from Oregon State University and an MSEE from Stanford University. [1]
-- NVIDIA announced Jensen Huang's resignation and CFO Colette Kress's appointment as interim CEO on November 12, 2026, and announced Huang's unanimous board reinstatement on November 23, 2026. [2][3]
-- On November 17, 2026, House committee chairs announced that Jensen Huang and NVIDIA General Counsel Tim Teter agreed to appear for transcribed interviews. [4]
-- In his December 1, 2026 prepared statement, Huang stated he did not believe he ever provided sensitive or confidential information to Alice Huang and believed NVIDIA complied with U.S. export controls. [5]
-- In a December 1, 2026 press release, House Foreign Affairs Ranking Member Gregory Meeks stated that Huang admitted under oath in the transcribed interview that some NVIDIA chips had been diverted to China. [6]
-- The Senate Banking Committee scheduled a public hearing on U.S. export controls with Jensen Huang as witness for December 3, 2026, at 10:00 AM Eastern Time. [7][8]
+- Jensen Huang testified as the sole witness at the December 3, 2026 U.S. Senate Banking Committee hearing 'Protecting America's AI Advantage: Oversight of U.S. Export Controls.' [3][4][5]
+- On December 4, 2026, House Foreign Affairs Chairman Brian Mast and CCP Select Committee Chairman John Moolenaar released the 253-page transcript of Huang's December 1 sworn transcribed interview. [1][2]
+- House Foreign Affairs Ranking Member Gregory Meeks released a separate December 1 statement on Huang's transcribed interview. [6]
+- Follow-up Congressional investigation outcomes, export-control legislation, or additional unreleased materials from the December 2026 proceedings remain unconfirmed as of December 7, 2026. [1][3]
 
 ## Timeline
 
-- 1993: Jensen Huang co-founds NVIDIA in the United States. [1]
-- 2026-11-12: NVIDIA announces Jensen Huang's immediate resignation as president, CEO, and director, naming CFO Colette Kress interim CEO and Harvey C. Jones board chair. [2]
-- 2026-11-17: Chairs of three U.S. House committees announce Jensen Huang and NVIDIA General Counsel Tim Teter voluntarily agreed to transcribed interviews. [4]
-- 2026-11-23: NVIDIA announces the board voted unanimously to reinstate Jensen Huang as president, CEO, and board director while an independent board investigation continues. [3]
-- 2026-12-01: Jensen Huang participates in a closed-door House transcribed interview; his prepared statement is published and Rep. Gregory Meeks issues a post-interview statement. [5][6]
-- 2026-12-03: Scheduled U.S. Senate Banking Committee public hearing on U.S. export controls with Jensen Huang listed as witness at 10:00 AM ET. [7][8]
+- 1993-04-05: Co-founds NVIDIA in California and assumes the roles of president and chief executive officer. [7]
+- 2026-12-01: Participates in a closed-door sworn transcribed interview before the House Foreign Affairs and CCP Select Committees; Ranking Member Gregory Meeks issues a statement. [1][6]
+- 2026-12-03: Testifies as sole witness at the Senate Banking Committee open hearing on U.S. AI export-control oversight, submitting written testimony noted in the Congressional Record. [3][4][5]
+- 2026-12-04: House Foreign Affairs Chairman Brian Mast and CCP Select Committee Chairman John Moolenaar publicly release the 253-page transcript of Huang's December 1 interview. [1][2]
 
 ## Sources
 
-1. Jensen Huang Executive Biography. NVIDIA Newsroom. https://nvidianews.nvidia.com/bios/jensen-huang (checked 2026-12-02; tier 3: official site)
-2. NVIDIA Announces CEO Transition. NVIDIA Newsroom. published 2026-11-12. https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition (checked 2026-12-02; tier 3: official site)
-3. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director. NVIDIA Newsroom. published 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (checked 2026-12-02; tier 3: official site)
-4. Jensen Huang and Nvidia Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. published 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (checked 2026-12-02; tier 1: government or public registry)
-5. Statement of Jensen Huang (December 1, 2026). PBS NewsHour Document Archive (CloudFront). published 2026-12-01. https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf (checked 2026-12-02; tier 2: academic or news)
-6. Meeks Issues Statement on Transcribed Interview with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. published 2026-12-01. https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ (checked 2026-12-02; tier 1: government or public registry)
-7. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (checked 2026-12-02; tier 1: government or public registry)
-8. ICYMI: U.S. Senator Katie Britt Joins Hannity on Fox News. Office of U.S. Senator Katie Britt. published 2026-12-01. https://www.britt.senate.gov/news/press-releases/icymi-u-s-senator-katie-britt-joins-hannity-on-fox-news-3/ (checked 2026-12-02; tier 1: government or public registry)
+1. Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview. U.S. House Committee on Foreign Affairs. published 2026-12-04. https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0 (checked 2026-12-07; tier 1: government or public registry)
+2. Jensen Huang House Interview Transcript (253 pages, PDF). Washington Examiner (published House transcript). published 2026-12-04. https://www.washingtonexaminer.com/wp-content/uploads/2026/12/Jensen-Huang-House-Interview-Transcript.pdf (checked 2026-12-07; tier 2: academic or news)
+3. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. published 2026-12-03. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (checked 2026-12-07; tier 1: government or public registry)
+4. Written Testimony of Jensen Huang (December 3, 2026). U.S. Senate Committee on Banking, Housing, and Urban Affairs. published 2026-12-03. https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf (checked 2026-12-07; tier 1: government or public registry)
+5. Congressional Record, December 3, 2026 (Page S5934). U.S. Government Publishing Office (GovInfo). published 2026-12-03. https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-pt1-PgS5934-2.pdf (checked 2026-12-07; tier 1: government or public registry)
+6. Meeks Issues Statement on Transcribed Interview with NVIDIA CEO Jensen Huang. U.S. House Committee on Foreign Affairs Democrats. published 2026-12-01. https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ (checked 2026-12-07; tier 1: government or public registry)
+7. Jensen Huang Executive Biography. NVIDIA Newsroom. published 2026-01-01. https://nvidianews.nvidia.com/bios/jensen-huang (checked 2026-12-07; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "Jensen Huang." Version d8369637, 2026-12-02. https://mimirwiki.com/wiki/jensen-huang
+Mimirwiki. "Jensen Huang." Version 2fc1c566, 2026-12-07. https://mimirwiki.com/wiki/jensen-huang

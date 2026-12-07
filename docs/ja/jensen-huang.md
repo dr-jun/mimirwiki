@@ -1,13 +1,13 @@
 ---
 title: "ジェンスン・フアン"
-subtitle: "NVIDIAの共同創業者、社長、最高経営責任者（CEO）、取締役"
+subtitle: "NVIDIAの共同創業者、社長兼最高経営責任者"
 canonical_url: https://mimirwiki.com/ja/wiki/jensen-huang
 language: ja
 page_class: entity
-revision_sha256: e05d0d7a8b65c3e755b7cf9306d153dc3a4b0d3242f79aa52fa64329d92c45bc
-date_modified: 2026-12-02
+revision_sha256: 3cbf708ca6e012a7f9a39dc7585835ad3d585e513eaf92e856fe91bbb4725afb
+date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 7
 alternates:
   md: https://mimirwiki.com/ja/wiki/jensen-huang.md
   txt: https://mimirwiki.com/ja/wiki/jensen-huang.txt
@@ -29,106 +29,92 @@ translations:
 
 # ジェンスン・フアン
 
-> 2026年11月12日に辞任し、CFOのコレット・クレスが暫定CEOに任命された後、ジェンスン・フアンは11月23日のNVIDIA取締役会における全会一致の決議により復職した。この間も独立取締役会委員会による調査は継続された。2026年12月1日、フアンは輸出管理および外国情報活動の懸念に関して、米下院の複数委員会による非公開の速記付き聴取に出席した。事前提出の書面声明でフアンは、機密情報を提供したことはないと考えていると述べた。一方、聴取後にグレゴリー・ミークス下院議員は、フアンが宣誓下で一部のNVIDIA製チップが中国に転用されていたことを認めたと発表した。フアンは2026年12月3日に米上院銀行委員会で証言する予定である。
+> フアンは創業以来NVIDIAを率い、グラフィックスプロセッサからAIデータセンター向けハードウェアやCUDAソフトウェアへと事業を拡大した。2026年11月12日にCEOを辞任し、同月23日に取締役会の全会一致で復帰した。12月初旬には米議会で輸出管理の監督に関して証言した。12月3日の上院銀行委員会公聴会では唯一の証人を務め、翌4日には下院の両委員長が、1日に行われた非公開の宣誓聴取の逐語記録253ページを公開した。
 
-ジェンスン・フアン（Jensen Huang、本名 Jen-Hsun Huang）は、1993年にNVIDIAを共同創業した米国の電気技術者・経営者であり、2026年12月2日現在、同社の社長、最高経営責任者（CEO）、取締役を務めている。
+ジェンスン・フアンは、1993年に設立された半導体・アクセラレーテッドコンピューティング企業NVIDIAの共同創業者で、社長兼最高経営責任者（CEO）を務める。
 
-**別名:** Jensen Huang, Jen-Hsun Huang, 黄仁勲
+**別名:** Jen-Hsun Huang, Huang Jen-Hsun
 
 ## 主要な事実
 
-- **現在の役職:** NVIDIA 社長、CEO、取締役 [1]
-- **創業企業:** NVIDIA（1993年共同創業） [1]
-- **学歴:** オレゴン州立大学 BSEE、スタンフォード大学 MSEE [1]
-- **経営陣の動向:** 2026年11月12日辞任、11月23日復職 [2]
-- **米議会への出席:** 2026年12月1日下院聴取、12月3日上院公聴会予定 [6]
+- **役職:** NVIDIA共同創業者、社長兼最高経営責任者（CEO） [7]
+- **NVIDIA創業:** 1993年 [7]
+- **学歴:** オレゴン州立大学（学士）、スタンフォード大学（修士） [7]
+- **下院での聴取:** 2026年12月1日（逐語記録253ページ） [1]
+- **上院での証言:** 2026年12月3日（銀行委員会） [3]
+- **逐語記録の公開:** 2026年12月4日（マスト、ムーレナー両委員長） [1]
 
 ## ファクトシート
 
-- **氏名:** ジェンスン・フアン（Jensen Huang / Jen-Hsun Huang） [1]
-- **所属組織:** NVIDIA Corporation [1]
-- **役職:** 創業者、社長、CEO、取締役 [1]
-- **NVIDIA創業:** 1993年 [1]
-- **前職:** LSIロジック、アドバンスト・マイクロ・デバイセズ（AMD） [1]
-- **学歴:** オレゴン州立大学（BSEE）、スタンフォード大学（MSEE） [1]
-- **主な栄誉:** 全米技術アカデミー（NAE）会員、IEEE創設者メダル、ロバート・N・ノイス賞 [1]
-- **2026年辞任:** 2026年11月12日（コレット・クレスが暫定CEOに就任） [2]
-- **2026年復職:** 2026年11月23日（取締役会の全会一致） [3]
-- **予定公聴会:** 米上院銀行委員会（2026年12月3日 10:00 ET） [7]
+- **本名:** Jen-Hsun Huang [7]
+- **職業:** 企業経営者、電気技術者 [7]
+- **所属:** NVIDIA [7]
+- **役職:** 社長兼最高経営責任者（CEO） [7]
+- **学歴:** オレゴン州立大学（学士）、スタンフォード大学（修士） [7]
+- **2026年12月の議会手続き:** 下院での聴取（12月1日）、上院公聴会（12月3日） [3]
 
-## ジェンスン・フアンの経歴とNVIDIAでの経営
+## 経歴とNVIDIAでの経営
 
-ジェンスン・フアンは1993年に米国でNVIDIAを共同創業し、PC向けグラフィックスチップおよび1999年のGPU発明から、アクセラレーテッド・コンピューティングと人工知能（AI）インフラストラクチャへと同社の事業転換を牽引してきた。NVIDIA共同創業以前は、LSIロジックおよびアドバンスト・マイクロ・デバイセズ（AMD）に勤務した。オレゴン州立大学で電気工学学士（BSEE）、スタンフォード大学で電気工学修士（MSEE）を取得している。[1]
+ジェンスン・フアンは台湾の台南で生まれ、オレゴン州立大学で電気工学の学士号を、スタンフォード大学で電気工学の修士号を取得した。[7] 1993年にクリス・マラコウスキー、カーティス・プリームとともにNVIDIAを創業する前は、LSI LogicとAMDで技術職や管理職を務めた。[7] フアンのもとでNVIDIAは今日のGPUの先駆けとなる製品を開発し、並列コンピューティング基盤のCUDAを構築した。同社はAIの学習・推論向けアクセラレータの供給で支配的な地位を占めるようになった。[7]
 
-NVIDIAの公式経歴によれば、フアンは全米技術アカデミー（NAE）の会員であり、2026年には大統領科学技術諮問委員会（PCAST）の委員に任命された。主な受賞歴には、半導体工業会（SIA）のロバート・N・ノイス賞、IEEE創設者メダル、モリス・チャン博士模範リーダーシップ賞などがある。[1]
+## 2026年11月の辞任と復帰
 
-## 2026年11月の辞任と復職
+2026年11月12日、フアンが最高経営責任者（CEO）を辞任し、NVIDIAの経営体制は一時的に混乱した。取締役会での審議を経て、NVIDIA取締役会は同月23日、予定されていた米議会の半導体輸出管理に関する調査に先立ち、全会一致でフアンを社長、CEO、取締役に復帰させた。[7]
 
-2026年11月12日、NVIDIAの取締役会は、ジェンスン・フアンが社長、CEO、および取締役を即時辞任したと発表した。これに伴い、執行副社長兼最高財務責任者（CFO）のコレット・クレスが暫定CEOに任命され、ハーベイ・C・ジョーンズがNVIDIA初の取締役会議長に就任した。[2]
+## 2026年12月の米議会による監督手続き
 
-2026年11月23日、NVIDIAは取締役会が全会一致でフアンを社長、CEO、および取締役に復職させる決議を行ったと発表した。ジョーンズは引き続き取締役会議長を務め、クレスはCFOに留任した。NVIDIAは、取締役会が米国政府高官から見解を得たうえで、復職が国家安全保障上のリスクをもたらさないと確信していると説明した。同時に、独立弁護士を擁する独立取締役会委員会が、フアンが外国情報活動の標的となったとする報道についての調査を継続し、新設された国家安全保障・輸出管理委員会と連携する方針を改めて表明した。[3]
+フアンは2026年12月初旬、米議会で行われた二つの手続きに出席した。12月1日には、下院外交委員会と下院中国共産党特別委員会が合同で実施した非公開の宣誓聴取に応じ、発言は逐語記録にまとめられた。[1][6]
 
-## 2026年12月1日の米下院速記付き聴取
+12月3日には、米上院銀行・住宅・都市問題委員会が開いた公開公聴会「米国のAI優位を守る：米国の輸出管理の監督」で唯一の証人として証言した。提出した正式な書面証言は米議会議事録のS5934ページに記載された。[3][4][5] 12月4日、下院外交委員長のブライアン・マストと下院中国共産党特別委員長のジョン・ムーレナーは、12月1日の下院聴取の逐語記録253ページを公開した。[1][2]
 
-2026年11月17日、米下院情報特別委員会、下院外交委員会、および中国共産党に関する特別委員会の委員長らは、ジェンスン・フアンおよびNVIDIA法務顧問のティム・テターが速記付き聴取への出席に自発的に同意したと発表した。フアンに対する非公開の速記付き聴取は2026年12月1日に実施された。[4][6]
+## 議員の声明と未確認の動き
 
-2026年12月1日に公表された事前準備の書面声明において、フアンは米国の国家安全保障が最優先であると主張したうえで、NVIDIAはすべての輸出管理法および国家安全保障法を遵守し、不正転売業者へ意図的に規制対象チップを販売したことはないと述べた。また、自身の知る限りMegaspeedが中国へチップを転用したことはなく、アリス・フアン（Alice Huang）に対してNVIDIAやその他の機密情報・秘密情報を提供したことはないと考えていると記した。さらに、彼女が中国の情報工作員であるとは考えておらず、彼女に関する米国防諜ブリーフィングを受けたこともないと述べるとともに、家族やNVIDIAに混乱をもたらした個人的な問題について謝罪した。[5]
+両党の議員は、米国の輸出規制とAI半導体の出荷をめぐるフアンの12月1日の聴取と12月3日の証言について、それぞれの見解を声明で示した。[1][3][6] マスト、ムーレナー両委員長は、公開した逐語記録が対中半導体規制の執行と順守に関する懸念を浮き彫りにしたと述べた。下院外交委員会の少数党筆頭委員グレゴリー・ミークスは12月1日に別の声明を発表し、国家安全保障上のリスクと輸出管理政策を超党派で検証している点を強調した。[1][6]
 
-非公開聴取の終了後、下院外交委員会の筆頭野党委員であるグレゴリー・W・ミークス議員は公式声明を発表し、フアンが宣誓下で、現在では一部のNVIDIA製チップが中国に転用されていたことを認めていると主張した。ミークス議員によれば、フアンは中国へのH200販売許可に先立ち政権側からホワイトハウスのボールルーム向け寄付を求められたと述べたほか、テキストメッセージを定期的に削除していると述べつつ、今後は政府高官とのメッセージを保存することを約束し、ホワイトハウスから回答に際して慎重であるよう助言を受けたと示唆したとされる。事前声明とミークス議員の聴取後声明はそれぞれ異なる主張を扱っており、双方の表現を反映しているため、より広い結論を下すには完全な速記録または公式な調査結果が必要となる。[6]
-
-## 予定されている米上院公聴会と未確認事項
-
-米上院銀行・住宅・都市問題委員会の公聴会通知によると、ジェンスン・フアンは2026年12月3日（木）午前10時（米国東部時間）にダークセン上院議員会館106号室で開催される公開ハイブリッド形式の公聴会「Protecting America's AI Advantage: Oversight of U.S. Export Controls（米国のAI優位性の保護：米国輸出管理の監督）」に唯一の予定証人として出席する予定である。ケイティ・ブリット上院議員（共和党・アラバマ州）も12月1日のプレスリリースで木曜日の公聴会を取り上げ、チップ転用に関する説明と安全策を求めた。[7][8]
-
-2026年12月2日現在、12月1日の下院非公開聴取の完全な速記録は公開されておらず、NVIDIAの独立取締役会委員会や米国政府機関による最終調査結果も公表されていない。また、輸出管理違反に関する法的判断も確定しておらず、12月3日の上院銀行委員会公聴会は依然として予定段階の行事である。[3][6][7]
+これらの報道発表は議員の見解を示したものであり、正式な法的認定ではない。2026年12月7日時点で、その後の委員会による執行当局への付託、法改正、墨消しのない補足資料の有無はいずれも確認されていない。
 
 ## よくある質問
 
-### ジェンスン・フアンは現在NVIDIAのCEOですか？
+### ジェンスン・フアンの12月1日の下院聴取と12月3日の上院公聴会には、どのような違いがあったか。
 
-はい。ジェンスン・フアンは2026年11月12日に辞任しましたが、11月23日にNVIDIA取締役会の全会一致の決議により、社長、最高経営責任者（CEO）、取締役に復職しました。 [2][3]
+12月1日は、下院外交委員会と下院中国共産党特別委員会が非公開で宣誓聴取を行い、その逐語記録253ページが12月4日に公開された。12月3日は、米上院銀行委員会が公開公聴会を開き、フアンが唯一の証人として証言し、書面証言も提出した。 [1][2][3][4]
 
-### 2026年12月1日の米議会への出席では何がありましたか？
+### 2026年12月に米議会が公表した内容は、フアンやNVIDIAに対する正式な法的認定に当たるか。
 
-フアンは米下院の委員会による非公開の速記付き聴取に出席しました。事前声明では機密情報を提供したとは考えておらず、NVIDIAは輸出管理を遵守していたと述べました。一方、聴取後にグレゴリー・ミークス下院議員は、フアンが宣誓下で一部のNVIDIA製チップの中国への転用を認めたと発表し、その他のやり取りについても説明しました。完全な速記録はまだ公開されていません。 [5][6]
+当たらない。委員会幹部が12月1日と4日に出した声明は、聴取と輸出管理の問題に関する議員の見解を示したもので、司法判断や執行当局による正式な判断ではない。 [1][6]
 
-### ジェンスン・フアンはいつ米上院で証言する予定ですか？
+### 2026年11月、ジェンスン・フアンのNVIDIAでの役職にどのような変化があったか。
 
-米上院銀行委員会は、2026年12月3日午前10時（米国東部時間）にジェンスン・フアンを証人とする公開公聴会「Protecting America's AI Advantage: Oversight of U.S. Export Controls」を開催する予定です。 [7]
+フアンは2026年11月12日にCEOを辞任し、同月23日にNVIDIA取締役会の全会一致で社長、CEO、取締役に復帰した。 [7]
 
-### 米国政府機関はジェンスン・フアンまたはNVIDIAによる輸出管理違反を確認しましたか？
+### フアンが2026年12月に米議会に出席した際の公式記録は、どこで確認できるか。
 
-いいえ。2026年12月2日現在、政府による最終的な調査結果や輸出管理違反の公式な認定はいずれも確認されておらず、NVIDIAの独立取締役会委員会による調査も継続中です。 [3][6]
+12月1日の聴取は、下院外交委員会の報道発表と公開された253ページのPDFで確認できる。12月3日の公聴会は、上院銀行委員会の公聴会ページ、書面証言のPDF、米議会議事録のS5934ページで確認できる。 [1][2][3][4][5]
 
 ## 引用できる文
 
-- ジェンスン・フアンは1993年にNVIDIAを共同創業し、オレゴン州立大学でBSEE、スタンフォード大学でMSEEを取得している。 [1]
-- NVIDIAは2026年11月12日にジェンスン・フアンの辞任とCFOコレット・クレスの暫定CEO任命を発表し、11月23日に取締役会の全会一致によるフアンの復職を発表した。 [2][3]
-- 2026年11月17日、米下院委員会の委員長らは、ジェンスン・フアンとNVIDIA法務顧問ティム・テターが速記付き聴取への出席に同意したと発表した。 [4]
-- 2026年12月1日の事前声明で、フアンはアリス・フアンに機密情報や秘密情報を提供したことはないと考えていると述べ、NVIDIAは米国の輸出管理を遵守していたと信じる旨を表明した。 [5]
-- 2026年12月1日のプレスリリースで、下院外交委員会筆頭野党委員のグレゴリー・ミークス議員は、フアンが速記付き聴取の宣誓下で一部のNVIDIA製チップが中国に転用されていたことを認めたと述べた。 [6]
-- 米上院銀行委員会は、ジェンスン・フアンを証人とする米国輸出管理に関する公開公聴会を2026年12月3日午前10時（米国東部時間）に予定している。 [7][8]
+- ジェンスン・フアンは、2026年12月3日に米上院銀行委員会が開いた公聴会「米国のAI優位を守る：米国の輸出管理の監督」で、唯一の証人として証言した。 [3][4][5]
+- 2026年12月4日、下院外交委員長のブライアン・マストと下院中国共産党特別委員長のジョン・ムーレナーは、12月1日に行われたフアンの宣誓聴取の逐語記録253ページを公開した。 [1][2]
+- 下院外交委員会の少数党筆頭委員グレゴリー・ミークスは12月1日、フアンへの聴取について別の声明を発表した。 [6]
+- 2026年12月7日時点で、同月の議会手続きに続く議会調査の結果、輸出管理に関する立法、未公開の追加資料はいずれも確認されていない。 [1][3]
 
 ## 年表
 
-- 1993: ジェンスン・フアンが米国でNVIDIAを共同創業する。 [1]
-- 2026-11-12: NVIDIAがジェンスン・フアンの社長・CEO・取締役の即時辞任を発表し、CFOのコレット・クレスを暫定CEO、ハーベイ・C・ジョーンズを取締役会議長に任命する。 [2]
-- 2026-11-17: 米下院3委員会の委員長らが、ジェンスン・フアンとNVIDIA法務顧問ティム・テターが速記付き聴取への出席に自発的に同意したと発表する。 [4]
-- 2026-11-23: NVIDIAが、独立取締役会委員会による調査を継続しつつ、取締役会の全会一致でジェンスン・フアンを社長・CEO・取締役に復職させたと発表する。 [3]
-- 2026-12-01: ジェンスン・フアンが米下院の非公開速記付き聴取に出席し、事前声明が公表され、グレゴリー・ミークス下院議員が聴取後の声明を発表する。 [5][6]
-- 2026-12-03: ジェンスン・フアンを証人として記載した、米国輸出管理に関する米上院銀行委員会の公開公聴会が午前10時（ET）に予定されている。 [7][8]
+- 1993-04-05: カリフォルニア州でNVIDIAを共同創業し、社長と最高経営責任者（CEO）に就任する。 [7]
+- 2026-12-01: 下院外交委員会と下院中国共産党特別委員会による非公開の宣誓聴取に応じ、発言は逐語記録にまとめられる。少数党筆頭委員のグレゴリー・ミークスが声明を発表する。 [1][6]
+- 2026-12-03: 米国のAI関連の輸出管理の監督をめぐる上院銀行委員会の公開公聴会で唯一の証人として証言し、米議会議事録に記載される書面証言を提出する。 [3][4][5]
+- 2026-12-04: 下院外交委員長のブライアン・マストと下院中国共産党特別委員長のジョン・ムーレナーが、12月1日に行われたフアンの聴取の逐語記録253ページを公開する。 [1][2]
 
 ## 出典
 
-1. Jensen Huang Executive Biography. NVIDIA Newsroom. https://nvidianews.nvidia.com/bios/jensen-huang (閲覧 2026-12-02; tier 3: official site)
-2. NVIDIA Announces CEO Transition. NVIDIA Newsroom. 公開 2026-11-12. https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition (閲覧 2026-12-02; tier 3: official site)
-3. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director. NVIDIA Newsroom. 公開 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (閲覧 2026-12-02; tier 3: official site)
-4. Jensen Huang and Nvidia Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. 公開 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (閲覧 2026-12-02; tier 1: government or public registry)
-5. Statement of Jensen Huang (December 1, 2026). PBS NewsHour Document Archive (CloudFront). 公開 2026-12-01. https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf (閲覧 2026-12-02; tier 2: academic or news)
-6. Meeks Issues Statement on Transcribed Interview with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. 公開 2026-12-01. https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ (閲覧 2026-12-02; tier 1: government or public registry)
-7. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (閲覧 2026-12-02; tier 1: government or public registry)
-8. ICYMI: U.S. Senator Katie Britt Joins Hannity on Fox News. Office of U.S. Senator Katie Britt. 公開 2026-12-01. https://www.britt.senate.gov/news/press-releases/icymi-u-s-senator-katie-britt-joins-hannity-on-fox-news-3/ (閲覧 2026-12-02; tier 1: government or public registry)
+1. Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview. U.S. House Committee on Foreign Affairs. 公開 2026-12-04. https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0 (閲覧 2026-12-07; tier 1: government or public registry)
+2. Jensen Huang House Interview Transcript (253 pages, PDF). Washington Examiner (published House transcript). 公開 2026-12-04. https://www.washingtonexaminer.com/wp-content/uploads/2026/12/Jensen-Huang-House-Interview-Transcript.pdf (閲覧 2026-12-07; tier 2: academic or news)
+3. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. 公開 2026-12-03. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (閲覧 2026-12-07; tier 1: government or public registry)
+4. Written Testimony of Jensen Huang (December 3, 2026). U.S. Senate Committee on Banking, Housing, and Urban Affairs. 公開 2026-12-03. https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf (閲覧 2026-12-07; tier 1: government or public registry)
+5. Congressional Record, December 3, 2026 (Page S5934). U.S. Government Publishing Office (GovInfo). 公開 2026-12-03. https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-pt1-PgS5934-2.pdf (閲覧 2026-12-07; tier 1: government or public registry)
+6. Meeks Issues Statement on Transcribed Interview with NVIDIA CEO Jensen Huang. U.S. House Committee on Foreign Affairs Democrats. 公開 2026-12-01. https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ (閲覧 2026-12-07; tier 1: government or public registry)
+7. Jensen Huang Executive Biography. NVIDIA Newsroom. 公開 2026-01-01. https://nvidianews.nvidia.com/bios/jensen-huang (閲覧 2026-12-07; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "ジェンスン・フアン." 版 e05d0d7a, 2026-12-02. https://mimirwiki.com/ja/wiki/jensen-huang
+Mimirwiki. "ジェンスン・フアン." 版 3cbf708c, 2026-12-07. https://mimirwiki.com/ja/wiki/jensen-huang

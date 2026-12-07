@@ -1,13 +1,13 @@
 ---
 title: "Upstage Solar Mini 4.5"
-subtitle: "Upstage 开发的紧凑型语言模型，总参数量为 350 亿，激活参数量为 30 亿，计划于 2026 年 12 月 3 日正式发布，此前已开放 API 预览"
+subtitle: "Upstage 的混合专家（MoE）语言模型，总参数量 340 亿，激活参数量 30 亿（2026 年 12 月 3 日正式发布）"
 canonical_url: https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5
 language: zh
 page_class: entity
-revision_sha256: 19bfaa0437cbe159668bc7effeece2a3b008fc16d46c3f3174964ee7540527ee
-date_modified: 2026-11-30
+revision_sha256: a22f155ed8a3b1db95ac5014065e590d35a23b59d004d23300143d37e9347bcb
+date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5.md
   txt: https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5.txt
@@ -29,87 +29,90 @@ translations:
 
 # Upstage Solar Mini 4.5
 
-> Upstage Solar Mini 4.5 于 2026 年 11 月 23 日开放提前体验预览，计划于 2026 年 12 月 3 日正式发布。模型支持英语、韩语和日语，上下文长度为 512K 个词元，最多可输出 128K 个词元。它支持聊天、可配置推理、基于 JSON Schema 的结构化输出、工具调用和无状态 Responses API。预览价格为标价的一折，每百万输入和输出词元分别收费 0.01 和 0.04 美元。
+> Upstage 于 2026 年 11 月 23 日推出 Solar Mini 4.5 预览版，当时标注的总参数量和激活参数量分别为 350 亿和 30 亿。12 月 3 日发布的正式版规格为总参数量 340 亿、激活参数量 30 亿、上下文窗口 512K（OpenRouter 标为 524K）、最大输出 128K、知识截止日期为 2026 年 8 月，支持英语、韩语和日语。发往 solar-mini-4-5-preview 和 solar-mini-4 的请求会自动转发至 solar-mini-4-5-261203。固定版本 solar-mini-4-260922 在 2026 年 12 月 30 日（韩国标准时间）完全停用前仍可调用。发布促销提供 90% 的折扣，每百万输入和输出词元分别为 0.01 和 0.04 美元，截至 2026 年 12 月 15 日（UTC）。
 
-Upstage Solar Mini 4.5 是韩国人工智能公司 Upstage 开发的紧凑型大语言模型，于 2026 年 11 月 23 日以 `solar-mini-4-5-preview` 为模型标识符首次开放 API 预览。模型共有 350 亿个参数，其中 30 亿个为激活参数，上下文窗口为 512K 个词元。
+Upstage Solar Mini 4.5（solar-mini-4-5-261203）是 Upstage 于 2026 年 12 月 3 日正式发布的混合专家（MoE）语言模型，总参数量为 340 亿，激活参数量为 30 亿。
 
-**别名:** Solar Mini 4.5, solar-mini-4-5-preview, Solar Mini 4.5 预览版
+**别名:** Solar Mini 4.5, solar-mini-4-5, solar-mini-4-5-261203, solar-mini-4-5-preview
 
 ## 关键事实
 
-- **参数与上下文:** 总参数量 350 亿，激活参数量 30 亿；上下文窗口为 512K 个词元，最多可输出 128K 个词元 (截至 2026-11-30) [1]
-- **预览与正式发布时间:** 预览版于 2026 年 11 月 23 日发布；计划于 2026 年 12 月 3 日正式发布，届时请求将自动转发至 `solar-mini-4-5` (截至 2026-11-30) [1]
-- **API 价格（预览价与标价）:** 预览价为标价的一折。每百万词元的输入、输出和缓存价格分别为 0.01、0.04 和 0.001 美元，对应标价分别为 0.10、0.40 和 0.01 美元 (截至 2026-11-30) [1]
-- **支持的语言:** 英语、韩语和日语（均支持输入和输出；训练数据截至 2026 年 8 月） (截至 2026-11-30) [1]
+- **开发商:** Upstage [1]
+- **正式发布日期:** 2026 年 12 月 3 日（11 月 23 日发布预览版） [3]
+- **参数量（正式版）:** 混合专家（MoE）模型，总参数量 340 亿，激活参数量 30 亿 [2]
+- **上下文窗口与最大输出:** 上下文窗口 512K（OpenRouter 标为 524K），最大输出 128K [2]
+- **促销价格:** 输入 0.01 美元，输出 0.04 美元（截至 12 月 15 日，UTC） [1]
+- **标准定价:** 输入 0.10 美元，输出 0.40 美元，缓存输入 0.01 美元 [2]
 
 ## 事实摘要
 
-- **开发者:** Upstage [1]
-- **模型标识符:** `solar-mini-4-5-preview`（自 2026 年 12 月 3 日起，请求自动转发至 `solar-mini-4-5`） [1]
-- **参数量:** 总参数量 350 亿，激活参数量 30 亿 [1]
-- **上下文与输出上限:** 上下文长度为 512K 个词元，最多可输出 128K 个词元 [1]
-- **训练数据截止时间:** 2026 年 8 月 [1]
-- **可用平台:** Upstage Console、Playground、OpenRouter，也支持本地部署 [1]
+- **开发商:** Upstage [1]
+- **预览版发布日期:** 2026 年 11 月 23 日 [3]
+- **正式版发布日期:** 2026 年 12 月 3 日（solar-mini-4-5-261203） [3]
+- **参数量:** 总参数量 340 亿，激活参数量 30 亿（预览版标注总参数量为 350 亿） [2]
+- **上下文窗口:** 512K 个词元（OpenRouter 标为 524K） [5]
+- **支持语言:** 英语、韩语、日语 [2]
+- **知识截止日期:** 2026 年 8 月 [2]
 
-## Upstage Solar Mini 4.5 的模型规格与发布时间
+## 从预览版到正式版
 
-**Upstage Solar Mini 4.5** 是 Upstage Solar 紧凑型语言模型系列的新一代模型，于 **2026 年 11 月 23 日**以 `solar-mini-4-5-preview` 为模型标识符开放提前体验预览 [1][2]。据 Upstage Console 文档，该模型采用稀疏架构，拥有 **350 亿个总参数和 30 亿个激活参数**，支持 **512K 个词元的上下文窗口**，最多可输出 **128K 个词元**。训练数据截至 **2026 年 8 月**，支持以**英语、韩语和日语**进行输入和输出 [1]。
+Upstage 于 2026 年 11 月 23 日首次以 `solar-mini-4-5-preview` 为标识推出 Solar Mini 4.5。预览资料将其描述为总参数量 350 亿、激活参数量 30 亿的混合专家（MoE）模型。[1][3] 2026 年 12 月 3 日，Upstage 正式发布该模型，版本标识为 `solar-mini-4-5-261203`，别名为 `solar-mini-4-5`。[2][3]
 
-Upstage 的模型卡和更新日志显示，**Solar Mini 4.5** 计划于 **2026 年 12 月 3 日**正式发布，自该日起，发送至 `solar-mini-4-5-preview` 的所有 API 请求将自动转发至 `solar-mini-4-5` [1][2]。Upstage 列出的访问和部署方式包括 **Upstage Console**、网页版 **Playground**（无需 API 密钥即可免费试用）、**OpenRouter** 和**本地部署** [1]。
+正式版官方文档列出的规格为总参数量 340 亿、每个词元激活 30 亿个参数、上下文窗口 512K 个词元（OpenRouter 标为 524K）、最大输出长度 128K 个词元，知识截止日期为 2026 年 8 月。模型支持英语、韩语和日语。[2][5] Upstage 表示，该模型采用 FP8 精度时可在单张 NVIDIA A100 80GB GPU 上运行。[1]
 
-## Upstage Solar Mini 4.5 的推理、结构化输出、工具调用与 Responses API
+## API 路由、推理控制与版本停用
 
-Upstage 文档列出了 `solar-mini-4-5-preview` 通过 Chat Completions 和兼容 OpenAI 的无状态 **Responses API（`POST /v1/responses`）**提供的四项核心生成能力 [1][3][4][5][6]： - **可配置推理（`reasoning_effort`）**：省略 `reasoning_effort` 或将其设为 `none` 时，推理**默认关闭**。将其设为 `low`、`medium`、`high`、`xhigh` 或 `max` 可启用逐步推理，并通过 `message.reasoning` 返回可见的推理过程 [3]。 - **结构化输出**：可用开发者提供的 **JSON Schema** 约束响应格式，使程序能够按确定的规则解析响应 [1][4]。 - **工具调用**：支持定义自定义函数和外部工具的模式，用于多步骤智能体工作流 [1][5]。 - **无状态 Responses API**：`/v1/responses` 接受 `solar-mini-4-5-preview` 作为模型标识符。调用方可传入单个字符串，也可重传由带类型的对话条目组成的数组 [6]。
+正式版发布时，Upstage 将 `solar-mini-4-5-preview` 标记为弃用，并将 `solar-mini-4-5-preview` 和旧版别名 `solar-mini-4` 的请求均自动转发至 `solar-mini-4-5-261203`。[3] 仍需使用旧版快照的客户，可在该版本于 2026 年 12 月 30 日（韩国标准时间）完全停用前，直接调用固定版本标识 `solar-mini-4-260922`。[3] 在聊天和推理 API 中，Upstage 恢复了对 `reasoning_effort='minimal'` 的支持，该设置与 `'none'` 一样可用于关闭扩展推理。Upstage 还在文档中说明了对结构化工具调用的支持。[4][6][7]
 
-## Upstage Solar Mini 4.5 的预览价格与 API 数据隐私
+## 定价与发布促销
 
-预览期间，Upstage 以**标价的一折**提供 `solar-mini-4-5-preview`：**每百万输入词元 0.01 美元**、**每百万输出词元 0.04 美元**、**每百万缓存词元 0.001 美元**。公布的对应标价分别为每百万**输入词元 0.10 美元**、**输出词元 0.40 美元**、**缓存词元 0.01 美元** [1][2]。
+Solar Mini 4.5 的标准定价为每百万输入词元 0.10 美元、每百万输出词元 0.40 美元、每百万缓存输入词元 0.01 美元。[2] 为配合正式发布，Upstage 和 OpenRouter 提供 90% 的促销折扣，截至 2026 年 12 月 15 日（UTC）。促销期间，每百万输入词元降至 0.01 美元、每百万输出词元降至 0.04 美元、每百万缓存输入词元降至 0.001 美元。[1][2][5]
 
-关于数据隐私，Upstage 的模型文档称，发送至 `solar-mini-4-5-preview` API 的输入数据**不会被收集**，**不会用于模型训练**，也**不会被存储**，除非为提供服务确有必要且已明确说明 [1]。
+## 已公布的基准测试成绩与待披露信息
 
-## Upstage Solar Mini 4.5 的文档依据与待确认事项
-
-上述模型参数、功能支持情况、价格和发布日期均来自截至 **2026 年 11 月 30 日**的 Upstage Console 官方模型卡、更新日志和 API 功能指南 [1][2][3][4][5][6]。2026 年 12 月 3 日是否实际完成从预览版到正式版的切换、正式发布后是否调整价格，以及独立第三方对准确率和延迟的基准测试结果，均有待确认 [1][2]。
+Upstage 在 2026 年 12 月 3 日的正式发布博文中披露，该模型在 Terminal-Bench 2.1 中获得 82.4 分，并指出此前的预览版在 Artificial Analysis Intelligence Index v5.0.1 中位列参数量不超过 1000 亿的模型之首。[1] Upstage 表示，正式版的最终基准测试成绩和详细架构说明计划于 2026 年 12 月 8 日发布。[1] 截至 2026 年 12 月 7 日，正式版的最终基准测试结果表和完整架构细节仍未公开，也尚未得到确认。
 
 ## 常见问题
 
-### Upstage Solar Mini 4.5 的参数量和上下文长度是多少？
+### 为何正式版文档标注的总参数量是 340 亿，而预览版标注的是 350 亿？
 
-据 Upstage Console 文档，Solar Mini 4.5 预览版共有 350 亿个参数，其中 30 亿个为激活参数，上下文窗口为 512K 个词元，最多可输出 128K 个词元。 [1]
+Upstage 在 11 月 23 日发布的预览资料中标注总参数量为 350 亿、激活参数量为 30 亿。12 月 3 日的正式版文档则将 solar-mini-4-5-261203 的总参数量列为 340 亿，激活参数量仍为 30 亿。 [1][2]
 
-### Solar Mini 4.5 何时从预览版切换至正式版？
+### 使用 solar-mini-4 或 solar-mini-4-5-preview 的现有 API 调用会如何处理？
 
-Upstage 宣布，Solar Mini 4.5 计划于 2026 年 12 月 3 日正式发布。此后，发送至 `solar-mini-4-5-preview` 的请求将自动转发至 `solar-mini-4-5`。 [1][2]
+这两个别名的请求都会自动转发至 solar-mini-4-5-261203。仍需使用旧版模型的应用必须显式调用 solar-mini-4-260922，该版本在 2026 年 12 月 30 日（韩国标准时间）停用前仍可使用。 [3]
 
-### 如何控制 `solar-mini-4-5-preview` 的推理功能？
+### Solar Mini 4.5 的 90% 发布折扣持续多久？
 
-省略 `reasoning_effort` 或将其设为 `none` 时，推理功能关闭。将其设为 `low`、`medium`、`high`、`xhigh` 或 `max` 时，推理功能开启，并通过 `message.reasoning` 返回可见的推理过程。 [3]
+Upstage Console 和 OpenRouter 的 90% 折扣持续至 2026 年 12 月 15 日（UTC）。促销期间，每百万输入词元为 0.01 美元、每百万输出词元为 0.04 美元、每百万缓存输入词元为 0.001 美元。促销结束后恢复标准定价。 [1][2][5]
 
-### 通过 API 使用 Solar Mini 4.5 预览版如何收费？
+### Solar Mini 4.5 正式版的最终基准测试成绩公布了吗？
 
-预览期间，Upstage 按标价的一折收费。每百万词元的输入、输出和缓存标价分别为 0.10、0.40 和 0.01 美元，预览价分别为 0.01、0.04 和 0.001 美元。 [1]
+Upstage 在发布时公布了 Terminal-Bench 2.1 的 82.4 分成绩。正式版的完整基准测试成绩和详细架构说明计划于 2026 年 12 月 8 日发布。 [1]
 
 ## 可引用的句子
 
-- Upstage 于 2026 年 11 月 23 日发布 `solar-mini-4-5-preview`。该模型的总参数量为 350 亿，激活参数量为 30 亿，上下文窗口为 512K 个词元，最多可输出 128K 个词元。 [1][2]
-- Solar Mini 4.5 计划于 2026 年 12 月 3 日正式发布，届时发送至 `solar-mini-4-5-preview` 的请求将自动转发至 `solar-mini-4-5`。 [1][2]
-- `solar-mini-4-5-preview` 的推理功能默认关闭（省略 `reasoning_effort` 或将其设为 `none`），将 `reasoning_effort` 设为 `low` 至 `max` 的任一支持档位即可启用。该模型还支持结构化输出、工具调用和 `/v1/responses`。 [1][3][4][5][6]
-- 预览期 API 价格为标价的一折，每百万词元的输入、输出和缓存价格分别为 0.01、0.04 和 0.001 美元。Upstage 表示，API 输入数据不会用于模型训练。 [1]
+- Upstage 于 2026 年 12 月 3 日正式发布 Solar Mini 4.5，版本标识为 solar-mini-4-5-261203。正式版的总参数量为 340 亿，由预览版标注的 350 亿更新而来，激活参数量为 30 亿。 [1][2][3]
+- 发往 solar-mini-4-5-preview 和 solar-mini-4 这两个别名的请求都会自动转发至 solar-mini-4-5-261203。固定版本 solar-mini-4-260922 在 2026 年 12 月 30 日（韩国标准时间）停用前仍可调用。 [3]
+- Upstage Console 和 OpenRouter 提供 90% 的促销折扣，截至 2026 年 12 月 15 日（UTC）。每百万输入词元为 0.01 美元、每百万输出词元为 0.04 美元、每百万缓存输入词元为 0.001 美元。 [1][2][5]
+- Upstage 计划于 2026 年 12 月 8 日公布正式版的最终基准测试成绩和完整架构细节。截至 2026 年 12 月 7 日，这些信息仍未得到确认。 [1]
 
 ## 时间线
 
-- 2026-11-23: Upstage 在 Upstage Console、Playground 和 OpenRouter 上推出 `solar-mini-4-5-preview`（总参数量 350 亿，激活参数量 30 亿，上下文长度为 512K 个词元），价格为标价的一折。 [1][2]
-- 2026-12-03: `solar-mini-4-5` 的计划正式发布日期。届时，发送至 `solar-mini-4-5-preview` 的请求将自动转发至该模型。 [1][2]
+- 2026-11-23: Upstage 推出 solar-mini-4-5-preview，当时将其列为总参数量 350 亿、激活参数量 30 亿的混合专家（MoE）模型。 [1][3]
+- 2026-12-03: Upstage 正式发布 Solar Mini 4.5（solar-mini-4-5-261203），总参数量为 340 亿，激活参数量为 30 亿，上下文窗口为 512K。预览版别名和 solar-mini-4 的请求自动转发至正式版，90% 的促销折扣持续至 12 月 15 日（UTC）。 [1][2][3][5]
+- 2026-12-30: 固定版本的旧版快照 solar-mini-4-260922 计划于当日完全停用（韩国标准时间）。 [3]
 
 ## 来源
 
-1. Solar Mini 4.5 Preview | Upstage Console. Upstage. 发布于 2026-11-23. https://console.upstage.ai/docs/models/solar-mini-4-5-preview (访问于 2026-11-30; tier 3: official site)
-2. Changelog | Upstage Console Updates and New Features. Upstage. 发布于 2026-11-23. https://console.upstage.ai/docs/resources/changelog (访问于 2026-11-30; tier 3: official site)
-3. Reasoning with Solar | Upstage reasoning_effort Guide. Upstage. https://console.upstage.ai/docs/capabilities/generate/reasoning (访问于 2026-11-30; tier 3: official site)
-4. Get Structured JSON from LLMs | Upstage Output Control. Upstage. https://console.upstage.ai/docs/capabilities/generate/structured-outputs (访问于 2026-11-30; tier 3: official site)
-5. Enable Tool Calling with LLMs | Upstage AI Agents. Upstage. https://console.upstage.ai/docs/capabilities/generate/tool-calling (访问于 2026-11-30; tier 3: official site)
-6. Responses API for Developers | Upstage OpenAI-Compatible Responses. Upstage. https://console.upstage.ai/api/responses (访问于 2026-11-30; tier 3: official site)
+1. Solar Mini 4.5 Official Release Blog. Upstage. 发布于 2026-12-03. https://www.upstage.ai/blog/en/solar-mini-4-5 (访问于 2026-12-07; tier 3: official site)
+2. Solar Mini 4.5 Model Documentation. Upstage Console Docs. 发布于 2026-12-03. https://console.upstage.ai/docs/models/solar-mini-4-5 (访问于 2026-12-07; tier 3: official site)
+3. Upstage Console Changelog. Upstage Console Docs. 发布于 2026-12-03. https://console.upstage.ai/docs/resources/changelog (访问于 2026-12-07; tier 3: official site)
+4. Upstage Chat Generation API Documentation. Upstage Console Docs. 发布于 2026-12-03. https://console.upstage.ai/docs/capabilities/generate/chat (访问于 2026-12-07; tier 3: official site)
+5. Upstage: Solar Mini 4.5 on OpenRouter. OpenRouter. 发布于 2026-12-03. https://openrouter.ai/upstage/solar-mini-4-5 (访问于 2026-12-07; tier 2: academic or news)
+6. Upstage Reasoning Capabilities Documentation. Upstage Console Docs. 发布于 2026-12-03. https://console.upstage.ai/docs/capabilities/generate/reasoning (访问于 2026-12-07; tier 3: official site)
+7. Upstage Tool Calling Documentation. Upstage Console Docs. 发布于 2026-12-03. https://console.upstage.ai/docs/capabilities/generate/tool-calling (访问于 2026-12-07; tier 3: official site)
 
 ## 引用本页
 
-Mimirwiki. "Upstage Solar Mini 4.5." 版本 19bfaa04, 2026-11-30. https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." 版本 a22f155e, 2026-12-07. https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5

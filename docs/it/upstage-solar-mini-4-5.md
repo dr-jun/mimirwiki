@@ -1,13 +1,13 @@
 ---
 title: "Upstage Solar Mini 4.5"
-subtitle: "Modello linguistico compatto di Upstage con 35 miliardi di parametri, di cui 3 miliardi attivi, disponibile in anteprima via API prima del rilascio previsto per il 3 dicembre 2026"
+subtitle: "Modello linguistico MoE di Upstage con 34 miliardi di parametri totali e 3 miliardi attivi (disponibilità generale dal 3 dicembre 2026)"
 canonical_url: https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5
 language: it
 page_class: entity
-revision_sha256: 671f36df54198248e969b2cb31b30fe5117229ce2657f1f347cae386cd1c4759
-date_modified: 2026-11-30
+revision_sha256: 8d3eb58cb78f9a22652b9df2a3f0274e056161c27e19caa3187a3ee0559f2d54
+date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5.md
   txt: https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5.txt
@@ -29,87 +29,90 @@ translations:
 
 # Upstage Solar Mini 4.5
 
-> Upstage Solar Mini 4.5 è disponibile in anteprima dal 23 novembre 2026, con rilascio generale previsto per il 3 dicembre 2026. Supporta inglese, coreano e giapponese, con una finestra di contesto di 512.000 token e un massimo di 128.000 token in uscita. Offre chat, ragionamento configurabile, output strutturati secondo JSON Schema, chiamate a strumenti e l'API Responses senza stato. In anteprima si applica uno sconto del 90%, con tariffe di 0,01 USD in ingresso e 0,04 USD in uscita per milione di token.
+> Dopo l'anteprima del 23 novembre 2026, che indicava 35 miliardi di parametri totali e 3 miliardi attivi, Upstage ha reso Solar Mini 4.5 disponibile al pubblico il 3 dicembre 2026. Le specifiche ufficiali indicano 34 miliardi di parametri totali e 3 miliardi attivi, una finestra di contesto di 512K token (524K su OpenRouter), un massimo di 128K token in uscita, conoscenze aggiornate ad agosto 2026 e supporto per inglese, coreano e giapponese. Le richieste a solar-mini-4-5-preview e solar-mini-4 vengono instradate automaticamente a solar-mini-4-5-261203. La versione precedente solar-mini-4-260922 resta accessibile fino al 30 dicembre 2026 (KST). Lo sconto di lancio del 90% si applica fino al 15 dicembre 2026 (UTC), con tariffe di 0,01 USD in ingresso e 0,04 USD in uscita per milione di token.
 
-Upstage Solar Mini 4.5 è un modello linguistico di grandi dimensioni e a struttura compatta, sviluppato dall'azienda sudcoreana di intelligenza artificiale Upstage. È stato reso disponibile per la prima volta in anteprima via API il 23 novembre 2026 con l'identificatore `solar-mini-4-5-preview`, 35 miliardi di parametri complessivi, di cui 3 miliardi attivi, e una finestra di contesto di 512.000 token.
+Upstage Solar Mini 4.5 (solar-mini-4-5-261203) è un modello linguistico basato su un'architettura a miscela di esperti (Mixture-of-Experts, MoE), con 34 miliardi di parametri totali e 3 miliardi attivi. Upstage lo ha reso disponibile al pubblico il 3 dicembre 2026.
 
-**Noto anche come:** Solar Mini 4.5, solar-mini-4-5-preview, Solar Mini 4.5 Preview
+**Noto anche come:** Solar Mini 4.5, solar-mini-4-5, solar-mini-4-5-261203, solar-mini-4-5-preview
 
 ## Fatti chiave
 
-- **Parametri e contesto:** 35 miliardi di parametri complessivi, di cui 3 miliardi attivi. Finestra di contesto di 512.000 token e massimo di 128.000 token in uscita. (al 2026-11-30) [1]
-- **Date di anteprima e rilascio generale:** Anteprima disponibile dal 23 novembre 2026. Rilascio ufficiale previsto per il 3 dicembre 2026, con instradamento automatico verso `solar-mini-4-5`. (al 2026-11-30) [1]
-- **Tariffe API in anteprima e di listino:** In anteprima, con uno sconto del 90%, le tariffe per milione di token sono di 0,01 USD in ingresso, 0,04 USD in uscita e 0,001 USD per i token in cache. Le tariffe di listino corrispondenti sono 0,10, 0,40 e 0,01 USD. (al 2026-11-30) [1]
-- **Lingue supportate:** Inglese, coreano e giapponese in ingresso e in uscita. I dati di addestramento arrivano fino ad agosto 2026. (al 2026-11-30) [1]
+- **Sviluppatore:** Upstage [1]
+- **Data di disponibilità generale:** 3 dicembre 2026 (anteprima il 23 novembre) [3]
+- **Parametri al rilascio pubblico:** 34 miliardi totali / 3 miliardi attivi (MoE) [2]
+- **Contesto / uscita:** 512K token (524K su OpenRouter) / 128K token in uscita [2]
+- **Tariffe promozionali:** 0,01 USD in ingresso / 0,04 USD in uscita (fino al 15 dicembre, UTC) [1]
+- **Tariffe di listino:** 0,10 USD in ingresso / 0,40 USD in uscita / 0,01 USD per l'ingresso in cache [2]
 
 ## Dati essenziali
 
 - **Sviluppatore:** Upstage [1]
-- **Identificatori del modello:** `solar-mini-4-5-preview` (instradamento automatico verso `solar-mini-4-5` dal 3 dicembre 2026) [1]
-- **Numero di parametri:** 35 miliardi complessivi, di cui 3 miliardi attivi [1]
-- **Limiti di contesto e di output:** 512.000 token di contesto e massimo 128.000 token in uscita [1]
-- **Data limite dei dati di addestramento:** Agosto 2026 [1]
-- **Piattaforme disponibili:** Upstage Console, Playground, OpenRouter e installazione in sede (on-premises) [1]
+- **Rilascio in anteprima:** 23 novembre 2026 [3]
+- **Disponibilità generale:** 3 dicembre 2026 (solar-mini-4-5-261203) [3]
+- **Parametri:** 34 miliardi totali / 3 miliardi attivi (35 miliardi totali indicati in anteprima) [2]
+- **Finestra di contesto:** 512K token (524K su OpenRouter) [5]
+- **Lingue:** Inglese, coreano, giapponese [2]
+- **Data limite delle conoscenze:** Agosto 2026 [2]
 
-## Specifiche e calendario di rilascio di Upstage Solar Mini 4.5
+## Dall'anteprima alla disponibilità generale
 
-**Upstage Solar Mini 4.5** è la nuova generazione della gamma Solar di modelli linguistici compatti di Upstage. È stato reso disponibile in anteprima con accesso anticipato il **23 novembre 2026** con l'identificatore `solar-mini-4-5-preview` [1][2]. Secondo la documentazione di Upstage Console, il modello usa un'architettura sparsa con **35 miliardi di parametri complessivi, di cui 3 miliardi attivi**, supporta una **finestra di contesto di 512.000 token** e fino a **128.000 token in uscita**, è addestrato su dati che arrivano fino ad **agosto 2026** e gestisce input e output in **inglese, coreano e giapponese** [1].
+Upstage ha presentato Solar Mini 4.5 il 23 novembre 2026 con l'identificativo `solar-mini-4-5-preview`. I materiali dell'anteprima lo descrivevano come un modello MoE con 35 miliardi di parametri totali e 3 miliardi attivi.[1][3] Il 3 dicembre 2026, Upstage ha reso il modello disponibile al pubblico con l'identificativo di versione `solar-mini-4-5-261203` e l'alias `solar-mini-4-5`.[2][3]
 
-Secondo la scheda del modello e il registro delle modifiche di Upstage, il rilascio ufficiale di **Solar Mini 4.5** è previsto per il **3 dicembre 2026**. Da quella data, tutte le richieste API inviate a `solar-mini-4-5-preview` verranno instradate automaticamente verso `solar-mini-4-5` [1][2]. Tra le modalità di distribuzione indicate da Upstage figurano **Upstage Console**, **Playground**, accessibile da browser e utilizzabile gratuitamente senza chiave API, **OpenRouter** e l'**installazione in sede (on-premises)** [1].
+La documentazione ufficiale del rilascio indica 34 miliardi di parametri totali, di cui 3 miliardi attivi per token, una finestra di contesto di 512K token (524K secondo OpenRouter), una lunghezza massima di 128K token in uscita, conoscenze aggiornate ad agosto 2026 e supporto per inglese, coreano e giapponese.[2][5] Secondo Upstage, il modello può essere eseguito con precisione FP8 su una singola GPU NVIDIA A100 da 80 GB.[1]
 
-## Ragionamento, output strutturati, chiamate a strumenti e API Responses in Upstage Solar Mini 4.5
+## Instradamento delle API, controlli del ragionamento e dismissioni
 
-Upstage documenta quattro funzionalità principali di generazione per `solar-mini-4-5-preview` tramite Chat Completions e la propria **API Responses senza stato (`POST /v1/responses`)**, compatibile con OpenAI [1][3][4][5][6]. - **Ragionamento configurabile (`reasoning_effort`)**. Il ragionamento è **disattivato per impostazione predefinita** quando `reasoning_effort` viene omesso o impostato su `none`. I valori `low`, `medium`, `high`, `xhigh` e `max` attivano il ragionamento passo per passo e ne restituiscono le tracce visibili in `message.reasoning` [3]. - **Output strutturati**. Le risposte possono essere vincolate a uno **schema JSON (JSON Schema)** fornito dallo sviluppatore, così da consentirne l'analisi automatica in modo deterministico [1][4]. - **Chiamate a strumenti**. È possibile definire funzioni personalizzate e schemi per strumenti esterni da usare in flussi di lavoro con agenti articolati in più passaggi [1][5]. - **API Responses senza stato**. L'endpoint `/v1/responses` accetta `solar-mini-4-5-preview` come identificatore del modello. Chi effettua la richiesta può passare singole stringhe o reinviare array di elementi tipizzati della conversazione [6].
+Con il rilascio pubblico, Upstage ha dichiarato obsoleto `solar-mini-4-5-preview` e ha configurato sia `solar-mini-4-5-preview` sia il precedente alias `solar-mini-4` affinché le richieste vengano instradate automaticamente a `solar-mini-4-5-261203`.[3] I clienti che necessitano della versione precedente possono continuare a richiamarla direttamente tramite l'identificativo fisso `solar-mini-4-260922` fino alla dismissione definitiva del 30 dicembre 2026 (KST).[3] Nelle API di chat e di ragionamento, Upstage ha ripristinato il supporto per `reasoning_effort='minimal'` accanto all'opzione `'none'`, che disattiva il ragionamento esteso, e ha documentato il supporto per le chiamate strutturate agli strumenti.[4][6][7]
 
-## Tariffe in anteprima e riservatezza dei dati dell'API di Upstage Solar Mini 4.5
+## Tariffe e promozione di lancio
 
-Durante il periodo di anteprima, Upstage offre `solar-mini-4-5-preview` con uno **sconto del 90% sulle tariffe di listino**. I prezzi sono di **0,01 USD per milione di token in ingresso**, **0,04 USD per milione di token in uscita** e **0,001 USD per milione di token in cache**. Le tariffe di listino pubblicate sono rispettivamente di **0,10 USD**, **0,40 USD** e **0,01 USD** per milione di token [1][2].
+Le tariffe di listino di Solar Mini 4.5 sono di 0,10 USD per milione di token in ingresso, 0,40 USD per milione di token in uscita e 0,01 USD per milione di token in ingresso serviti dalla cache.[2] In occasione del rilascio pubblico, Upstage e OpenRouter offrono uno sconto promozionale del 90% fino al 15 dicembre 2026 (UTC). Le tariffe scendono a 0,01 USD per milione di token in ingresso, 0,04 USD per milione di token in uscita e 0,001 USD per milione di token in ingresso serviti dalla cache.[1][2][5]
 
-In materia di riservatezza, la documentazione del modello dichiara che i dati in ingresso inviati all'API di `solar-mini-4-5-preview` **non vengono raccolti**, **non vengono usati per addestrare il modello** e **non vengono conservati**, salvo quando la conservazione è necessaria per erogare il servizio ed è dichiarata esplicitamente [1].
+## Risultati dei benchmark comunicati e dati in attesa di pubblicazione
 
-## Fonti della documentazione e dettagli ancora da confermare su Upstage Solar Mini 4.5
-
-Tutti i dati sui parametri del modello, sulle opzioni delle funzionalità, sulle tariffe e sulle date di rilascio riportati sopra provengono dalla scheda ufficiale del modello, dal registro delle modifiche e dalle guide alle funzionalità dell'API di Upstage Console disponibili al **30 novembre 2026** [1][2][3][4][5][6]. Restano da confermare l'effettivo passaggio alla disponibilità generale il 3 dicembre 2026, eventuali adeguamenti delle tariffe dopo il rilascio generale e i risultati di valutazioni indipendenti di accuratezza e latenza condotte da terzi [1][2].
+Nel post del 3 dicembre 2026 che annunciava la disponibilità generale, Upstage ha riportato un punteggio di 82,4 in Terminal-Bench 2.1 e ha indicato che la versione di anteprima si era classificata al primo posto nell'Artificial Analysis Intelligence Index v5.0.1 tra i modelli con al massimo 100 miliardi di parametri.[1] Upstage ha annunciato per l'8 dicembre 2026 la pubblicazione dei punteggi definitivi dei benchmark della versione disponibile al pubblico e di una descrizione dettagliata dell'architettura.[1] Al 7 dicembre 2026, le tabelle definitive dei benchmark e i dettagli completi dell'architettura risultavano ancora inediti e privi di conferma.
 
 ## Domande frequenti
 
-### Quanti parametri ha Upstage Solar Mini 4.5 e qual è la sua finestra di contesto?
+### Perché la documentazione del rilascio pubblico indica 34 miliardi di parametri, mentre quella dell'anteprima ne indicava 35?
 
-Secondo la documentazione di Upstage Console, Solar Mini 4.5 Preview ha 35 miliardi di parametri complessivi, di cui 3 miliardi attivi, una finestra di contesto di 512.000 token e un massimo di 128.000 token in uscita. [1]
+I materiali dell'anteprima pubblicati da Upstage il 23 novembre indicavano 35 miliardi di parametri totali e 3 miliardi attivi. La documentazione del rilascio pubblico del 3 dicembre indica 34 miliardi di parametri totali e 3 miliardi attivi per solar-mini-4-5-261203. [1][2]
 
-### Quando passerà Solar Mini 4.5 dall'anteprima alla disponibilità generale?
+### Che cosa succede alle chiamate API esistenti che usano solar-mini-4 o solar-mini-4-5-preview?
 
-Upstage ha annunciato che il rilascio ufficiale di Solar Mini 4.5 è previsto per il 3 dicembre 2026. Da quella data, le richieste a `solar-mini-4-5-preview` verranno instradate automaticamente verso `solar-mini-4-5`. [1][2]
+Entrambi gli alias instradano automaticamente le richieste a solar-mini-4-5-261203. Le applicazioni che necessitano ancora del modello precedente devono richiamare esplicitamente solar-mini-4-260922, che resta disponibile fino al 30 dicembre 2026 (KST). [3]
 
-### Come si configura il ragionamento in `solar-mini-4-5-preview`?
+### Fino a quando si applica lo sconto di lancio del 90% per Solar Mini 4.5?
 
-Il ragionamento è disattivato se `reasoning_effort` viene omesso o impostato su `none`. Si attiva impostando `low`, `medium`, `high`, `xhigh` o `max`, e il relativo output è visibile in `message.reasoning`. [3]
+Lo sconto del 90% si applica su Upstage Console e OpenRouter fino al 15 dicembre 2026 (UTC). Le tariffe promozionali per milione di token sono di 0,01 USD in ingresso, 0,04 USD in uscita e 0,001 USD per l'ingresso servito dalla cache. Dopo tale data si applicano le tariffe di listino. [1][2][5]
 
-### Quanto costa usare Solar Mini 4.5 Preview via API?
+### Sono già stati pubblicati i risultati definitivi dei benchmark della versione pubblica di Solar Mini 4.5?
 
-Durante l'anteprima, Upstage applica uno sconto del 90% sulle tariffe di listino, pari a 0,10 USD in ingresso, 0,40 USD in uscita e 0,01 USD per i token in cache per milione di token. Le tariffe applicate in anteprima sono rispettivamente di 0,01, 0,04 e 0,001 USD per milione di token. [1]
+Al lancio, Upstage ha comunicato un punteggio di 82,4 in Terminal-Bench 2.1. La pubblicazione dei risultati completi dei benchmark della versione disponibile al pubblico e di una descrizione dettagliata dell'architettura è prevista per l'8 dicembre 2026. [1]
 
 ## Frasi citabili
 
-- Upstage ha rilasciato `solar-mini-4-5-preview` il 23 novembre 2026 con 35 miliardi di parametri complessivi, di cui 3 miliardi attivi, una finestra di contesto di 512.000 token e un massimo di 128.000 token in uscita. [1][2]
-- Il rilascio ufficiale di Solar Mini 4.5 è previsto per il 3 dicembre 2026. Da quella data, le richieste a `solar-mini-4-5-preview` verranno instradate automaticamente verso `solar-mini-4-5`. [1][2]
-- In `solar-mini-4-5-preview`, il ragionamento è disattivato per impostazione predefinita se `reasoning_effort` viene omesso o impostato su `none`, e si attiva con i valori da `low` a `max`. Il modello supporta anche output strutturati, chiamate a strumenti e l'endpoint `/v1/responses`. [1][3][4][5][6]
-- Le tariffe API in anteprima prevedono uno sconto del 90% sul listino e sono pari a 0,01 USD in ingresso, 0,04 USD in uscita e 0,001 USD per i token in cache per milione di token. Upstage dichiara che i dati inviati all'API non vengono usati per l'addestramento. [1]
+- Upstage ha reso Solar Mini 4.5 disponibile al pubblico il 3 dicembre 2026 con l'identificativo solar-mini-4-5-261203 e 34 miliardi di parametri totali, di cui 3 miliardi attivi. L'anteprima indicava 35 miliardi di parametri totali. [1][2][3]
+- Le richieste a solar-mini-4-5-preview e all'alias solar-mini-4 vengono instradate automaticamente a solar-mini-4-5-261203. La versione precedente, identificata da solar-mini-4-260922, resta accessibile fino al 30 dicembre 2026 (KST). [3]
+- Upstage Console e OpenRouter offrono uno sconto promozionale del 90% fino al 15 dicembre 2026 (UTC), con tariffe di 0,01 USD per milione di token in ingresso, 0,04 USD per milione di token in uscita e 0,001 USD per milione di token in ingresso serviti dalla cache. [1][2][5]
+- Al 7 dicembre 2026, i risultati definitivi dei benchmark della versione disponibile al pubblico e i dettagli completi dell'architettura, la cui pubblicazione è prevista da Upstage per l'8 dicembre 2026, risultavano ancora privi di conferma. [1]
 
 ## Cronologia
 
-- 2026-11-23: Upstage rende disponibile `solar-mini-4-5-preview` su Upstage Console, Playground e OpenRouter con uno sconto del 90% sul listino. Il modello ha 35 miliardi di parametri complessivi, di cui 3 miliardi attivi, e una finestra di contesto di 512.000 token. [1][2]
-- 2026-12-03: Data prevista per il rilascio ufficiale di `solar-mini-4-5`, con instradamento automatico delle richieste da `solar-mini-4-5-preview`. [1][2]
+- 2026-11-23: Upstage rilascia solar-mini-4-5-preview, presentato all'epoca come un modello MoE con 35 miliardi di parametri totali e 3 miliardi attivi. [1][3]
+- 2026-12-03: Upstage rende Solar Mini 4.5 disponibile al pubblico con l'identificativo solar-mini-4-5-261203, 34 miliardi di parametri totali, 3 miliardi attivi e una finestra di contesto di 512K token. Le richieste agli alias solar-mini-4-5-preview e solar-mini-4 vengono instradate automaticamente alla nuova versione. Lo sconto del 90% si applica fino al 15 dicembre (UTC). [1][2][3][5]
+- 2026-12-30: Data prevista (KST) per la dismissione definitiva della versione precedente, accessibile tramite l'identificativo fisso solar-mini-4-260922. [3]
 
 ## Fonti
 
-1. Solar Mini 4.5 Preview | Upstage Console. Upstage. pubblicato 2026-11-23. https://console.upstage.ai/docs/models/solar-mini-4-5-preview (verificato 2026-11-30; tier 3: official site)
-2. Changelog | Upstage Console Updates and New Features. Upstage. pubblicato 2026-11-23. https://console.upstage.ai/docs/resources/changelog (verificato 2026-11-30; tier 3: official site)
-3. Reasoning with Solar | Upstage reasoning_effort Guide. Upstage. https://console.upstage.ai/docs/capabilities/generate/reasoning (verificato 2026-11-30; tier 3: official site)
-4. Get Structured JSON from LLMs | Upstage Output Control. Upstage. https://console.upstage.ai/docs/capabilities/generate/structured-outputs (verificato 2026-11-30; tier 3: official site)
-5. Enable Tool Calling with LLMs | Upstage AI Agents. Upstage. https://console.upstage.ai/docs/capabilities/generate/tool-calling (verificato 2026-11-30; tier 3: official site)
-6. Responses API for Developers | Upstage OpenAI-Compatible Responses. Upstage. https://console.upstage.ai/api/responses (verificato 2026-11-30; tier 3: official site)
+1. Solar Mini 4.5 Official Release Blog. Upstage. pubblicato 2026-12-03. https://www.upstage.ai/blog/en/solar-mini-4-5 (verificato 2026-12-07; tier 3: official site)
+2. Solar Mini 4.5 Model Documentation. Upstage Console Docs. pubblicato 2026-12-03. https://console.upstage.ai/docs/models/solar-mini-4-5 (verificato 2026-12-07; tier 3: official site)
+3. Upstage Console Changelog. Upstage Console Docs. pubblicato 2026-12-03. https://console.upstage.ai/docs/resources/changelog (verificato 2026-12-07; tier 3: official site)
+4. Upstage Chat Generation API Documentation. Upstage Console Docs. pubblicato 2026-12-03. https://console.upstage.ai/docs/capabilities/generate/chat (verificato 2026-12-07; tier 3: official site)
+5. Upstage: Solar Mini 4.5 on OpenRouter. OpenRouter. pubblicato 2026-12-03. https://openrouter.ai/upstage/solar-mini-4-5 (verificato 2026-12-07; tier 2: academic or news)
+6. Upstage Reasoning Capabilities Documentation. Upstage Console Docs. pubblicato 2026-12-03. https://console.upstage.ai/docs/capabilities/generate/reasoning (verificato 2026-12-07; tier 3: official site)
+7. Upstage Tool Calling Documentation. Upstage Console Docs. pubblicato 2026-12-03. https://console.upstage.ai/docs/capabilities/generate/tool-calling (verificato 2026-12-07; tier 3: official site)
 
 ## Cita questa pagina
 
-Mimirwiki. "Upstage Solar Mini 4.5." Versione 671f36df, 2026-11-30. https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." Versione 8d3eb58c, 2026-12-07. https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5
