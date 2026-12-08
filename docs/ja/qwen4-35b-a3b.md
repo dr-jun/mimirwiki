@@ -1,13 +1,13 @@
 ---
 title: "Qwen4-35B-A3B"
-subtitle: "アリババのQwenチームが開発した、モデルの重みを公開するハイブリッドアテンション型マルチモーダルMoEモデル"
+subtitle: "アリババのQwenチームが開発した、ハイブリッド注意機構を採用する重み公開型マルチモーダルMoEモデル"
 canonical_url: https://mimirwiki.com/ja/wiki/qwen4-35b-a3b
 language: ja
 page_class: entity
-revision_sha256: 07022a1920269a014da967ed8b552bf4b80ea639b18158a23fe0082643dd67de
-date_modified: 2026-12-07
+revision_sha256: 87939c89c75429b1afd19a5807d883b4edddea1f54258c786ae528baa76572b5
+date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 9
 alternates:
   md: https://mimirwiki.com/ja/wiki/qwen4-35b-a3b.md
   txt: https://mimirwiki.com/ja/wiki/qwen4-35b-a3b.txt
@@ -29,92 +29,96 @@ translations:
 
 # Qwen4-35B-A3B
 
-> Hugging Face、ModelScope、GitHub、QwenCloudで公開されたQwen4-35B-A3Bは、テキスト、画像、動画を入力として受け取り、テキストを生成する。コンテキストウィンドウはネイティブで100万トークン。全40層のうち30層にGated DeltaNetの線形アテンション、10層にQwen Sparse Attentionを用いる。ルーティング対象のエキスパート256基のうち各トークンで8基を選択し、共有エキスパート1基も使用する。公式資料では主要パラメータ約350億（有効約30億）に加え、n-gram埋め込みに200億、複数トークン予測（MTP）に20億と記載される。Hugging Faceの技術ブログでは、層ごとの埋め込みを含めて総数約560億、有効約38億とされる。
+> Hugging Face、GitHub、QwenCloudで公開されたQwen4-35B-A3Bは、テキスト、画像、動画を入力でき、標準で100万トークンのコンテキストウィンドウを備える。40層のハイブリッド構成はGated DeltaNet 30層とQwen Sparse Attention 10層からなり、ルーティング対象のエキスパート256個のうち8個と、共有エキスパート1個を使用する。ISTA-DASLabは16 GB GPU向けのGGUF版を公開し、Atomic Chatはフラッシュストレージへのオフロードにより、2ビット版をiPhone 16 Pro上でローカル実行したとするデモを公開した。
 
-Qwen4-35B-A3Bは、アリババのQwenチームが2026年12月4日にApache 2.0ライセンスで重みを公開した、マルチモーダル入力にネイティブ対応する混合エキスパート（Mixture-of-Experts、MoE）言語モデルである。
+Qwen4-35B-A3Bは、アリババのQwenチームが2026年12月4日にApache 2.0ライセンスで公開した、マルチモーダル入力に標準対応する重み公開型の混合エキスパート（Mixture of Experts、MoE）言語モデルである。
 
 **別名:** Qwen/Qwen4-35B-A3B, Qwen4-35B-A3B-FP8, Qwen4 35B A3B
 
 ## 主要な事実
 
 - **開発元:** アリババのQwenチーム [1]
-- **公開日:** 2026年12月4日 [2]
+- **公開日:** 2026-12-04 [2]
 - **ライセンス:** Apache 2.0 [2]
-- **コンテキストウィンドウ:** 100万トークン（ネイティブ） [2]
-- **アーキテクチャ:** 全40層のハイブリッドMoE（線形アテンションと疎アテンションの層数比は3対1） [4]
-- **API料金:** 100万トークンあたり入力0.06米ドル、出力0.36米ドル [5]
+- **コンテキストウィンドウ:** 100万トークン（標準対応） [2]
+- **API料金:** 100万トークン当たり入力0.06米ドル、出力0.36米ドル (時点 2026-12-08) [5]
 
 ## ファクトシート
 
 - **開発元:** アリババのQwenチーム [1]
-- **初回公開日:** 2026年12月4日 [2]
+- **初回公開日:** 2026-12-04 [2]
 - **アーキテクチャ:** Gated DeltaNetとQwen Sparse Attentionを組み合わせたMoE [4]
-- **パラメータ数（公式資料）:** 主要約350億（有効約30億）、n-gram埋め込み200億、MTP 20億 [2]
-- **エキスパート:** ルーティング対象256基（各トークンで8基が有効）、共有1基 [2]
+- **パラメータ数（公式）:** 主要部約350億（うち約30億が使用される）＋n-gram埋め込み200億＋MTP 20億 [2]
+- **エキスパート:** ルーティング対象256個（うち8個を使用）＋共有1個 [2]
 - **入出力の種類:** 入力はテキスト、画像、動画。出力はテキスト [2]
 - **ライセンス:** Apache 2.0 [3]
+- **デバイス上での実行デモ:** ISTA-DASLabの16 GB GPU向けGGUF版、Atomic ChatのiPhoneデモ [7]
 
-## 概要と公開
+## Qwen4-35B-A3Bの概要と公開
 
-アリババのQwenチームは2026年12月4日にQwen4-35B-A3Bを発表し、Hugging Faceで標準形式とFP8形式の重みを公開した。併せて、GitHubで`QwenLM/Qwen4`リポジトリを公開し、QwenCloudでマネージドAPIのエンドポイントを提供した。[1][2][3][6] Apache 2.0ライセンスで提供されるこの基盤モデルは、マルチモーダル入力にネイティブ対応し、テキスト、画像、動画を処理してテキストを生成する。通常の応答生成と拡張思考モードの両方に対応する。[2][5]
+アリババのQwenチームは2026年12月4日にQwen4-35B-A3Bを発表し、Hugging Faceで標準形式とFP8形式の重みを公開した。あわせて、GitHubで`QwenLM/Qwen4`リポジトリを公開し、QwenCloudでマネージドAPIのエンドポイントを提供した。[1][2][3][6] Apache 2.0ライセンスで公開されたQwen4-35B-A3Bは、マルチモーダル入力に標準対応する基盤モデルで、テキスト、画像、動画を処理してテキストを出力する。標準の生成モードと拡張思考モードの両方に対応する。[2][5]
 
-## アーキテクチャとパラメータ数の内訳
+## Qwen4-35B-A3Bのアーキテクチャとパラメータ数の算定
 
-Qwen4-35B-A3Bは、Gated DeltaNetによる線形アテンション層30層の間にQwen Sparse Attention（QSA）の層10層を3対1の比率で配置した、全40層のハイブリッドアテンション構成を採用する。これにより、ネイティブで100万トークンのコンテキストウィンドウに対応する。[1][2][4] 各MoEブロックでは、トークンごとにルーティング対象のエキスパート256基から8基を選択し、共有エキスパート1基も使用する。[2]
+Qwen4-35B-A3Bは、Gated DeltaNetによる線形注意機構の30層にQwen Sparse Attention（QSA）の10層を3対1の比率で交互に組み込んだ、全40層のハイブリッド注意機構を採用する。この構成により、標準で100万トークンのコンテキストウィンドウを実現する。[1][2][4] 各MoEブロックでは、トークンごとに256個のルーティング対象から選ばれた8個のエキスパートと、共有エキスパート1個が処理を行う。[2]
 
-公式の公開資料によって、パラメータ数の集計範囲はわずかに異なる。Hugging FaceのモデルカードとQwenCloudの掲載情報では、主要パラメータ約350億（有効約30億）に加え、n-gram埋め込みのパラメータが200億、複数トークン予測（MTP）のパラメータが20億とされる。一方、Hugging Faceの関連技術ブログでは、有効パラメータ約38億、層ごとの埋め込み（Per-Layer Embedding、PLE）のパラメータ205億、総パラメータ数約560億とされる。[2][4][5]
+公式資料によって、パラメータ数の集計範囲が異なる。Hugging FaceのモデルカードとQwenCloudの掲載情報では、主要部のパラメータ約350億（うち約30億が使用される）に加え、n-gram埋め込みのパラメータ200億と複数トークン予測（multi-token prediction、MTP）のパラメータ20億を挙げている。一方、Hugging Faceの技術ブログでは、使用されるパラメータが約38億、層ごとの埋め込み（per-layer embedding、PLE）のパラメータが205億、総パラメータ数が約560億とされている。[2][4][5]
 
-## 導入方法とAPI料金
+## Qwen4-35B-A3BのデプロイとAPI料金
 
-自前の環境で推論を実行できるよう、アリババはHugging Faceで標準版の重みと公式の`Qwen4-35B-A3B-FP8`チェックポイントを提供している。vLLMやSGLangなどのフレームワークで推論サービスとして提供する方法も文書化されている。[2][3] QwenCloudのマネージドAPIでは、入力は最大99万1,000トークン、通常の出力は最大12万8,000トークン、思考モードの出力は最大25万6,000トークンに対応する。料金は100万トークンあたり入力0.06米ドル、出力0.36米ドル、キャッシュ済み入力0.003米ドルである。[5][6]
+Qwen4-35B-A3Bを自前の環境で推論に利用できるよう、アリババはHugging Faceで標準の重みと公式チェックポイント`Qwen4-35B-A3B-FP8`を提供している。vLLMとSGLangでの推論サーバーの運用方法も文書化されている。[2][3] 2026年12月8日時点で、QwenCloudのマネージドAPIでは、最大入力長は99万1,000トークン、標準出力の上限は12万8,000トークン、思考出力の上限は25万6,000トークンである。料金は100万トークン当たり、入力が0.06米ドル、出力が0.36米ドル、キャッシュ済み入力が0.003米ドルである。[5][6]
 
-## コミュニティによる量子化と未確認事項
+## Qwen4-35B-A3Bのコミュニティによる量子化とデバイス上での実行デモ
 
-2026年12月6日、ISTA-DASLabは、独自のGSQ-RCO手法を用いてQwen4-35B-A3Bを低ビット量子化したGGUF形式のモデルを公開した。公開された形式には`IQ2_S`、`Q2_K_XL`、`IQ3_XXS`、`IQ3_S`が含まれる。[7] `IQ3_XXS`構成では、GPUメモリ上の重みが14.03 GBを占める。トークン埋め込みとn-gram埋め込みをシステムRAMに移すことで、メモリ容量16 GBの一般消費者向けGPUで実行できる。[7]
+2026年12月6日、ISTA-DASLabは独自のGSQ-RCO手法を使ったQwen4-35B-A3Bの低ビットGGUF量子化版を公開した。公開された形式には`IQ2_S`、`Q2_K_XL`、`IQ3_XXS`、`IQ3_S`が含まれる。[7] `IQ3_XXS`構成では、GPUメモリに常駐する重みは14.03 GBで、トークン埋め込みとn-gram埋め込みをシステムRAMにオフロードすることで、16 GBの一般向けGPUに対応する。公開中のモデルカードには、5タスク平均で元の性能の100.2%を回復したと記載されているが、独立した第三者による再現性の確認は済んでいない。[7]
 
-韓国のAI報道メディアは二次情報として、`IQ3_XXS`の5タスク平均の性能回復率を99.6%と伝えた。一方、現在公開されているISTA-DASLabのモデルカードでは、5つのベンチマークタスクの平均を100.2%と報告している。[7] 先に報じられた数値がどの版のファイルに基づくか、また、独立した第三者が両方の数値を再現できるかは、2026年12月7日時点で確認されていない。
+同じ2026年12月6日の18時41分（UTC）に、Atomic ChatチームはQwen4-35B-A3BをiPhone 16 Pro上でローカル実行したとするデモ動画を投稿した。[8][9] 投稿によると、開発者はモデルを24 GBの2ビットGGUF版に量子化し、元の精度の80%を維持したとしている。また、エキスパートの重みと12 GBのEngramテーブルをフラッシュストレージにオフロードし、8 GBのRAM容量内で実行したという。[8] Atomic Chatのデモ用ファイルがISTA-DASLabの公開したGGUF版と同じチェックポイントであることを示す証拠はない。2026年12月8日時点で、精度80%という主張の評価方法、デモ用ファイルを一般にダウンロードできるかどうか、トークン処理速度、発熱とバッテリー消費の挙動、ほかのデバイスとの互換性は、独立した第三者による検証を受けていない。[7][8]
 
 ## よくある質問
 
 ### Qwen4-35B-A3Bのパラメータ数が資料によって350億または560億とされるのはなぜか？
 
-補助パラメータの集計方法が異なるためである。アリババのモデルカードとQwenCloudでは、主要パラメータ約350億（有効約30億）と、n-gram埋め込みの200億、複数トークン予測の20億を別々に記載している。Hugging Faceの技術記事では、主要パラメータと層ごとの埋め込みパラメータ205億を合算し、総数約560億（有効約38億）としている。 [2][4][5]
+アリババのモデルカードとQwenCloudは、主要部のパラメータ約350億（うち約30億が使用される）を、n-gram埋め込みの200億および複数トークン予測の20億と分けて記載している。Hugging Faceのブログは、主要部に層ごとの埋め込みの205億を加えて総数を約560億とし、使用されるパラメータは約38億としている。 [2][4][5]
 
-### Qwen4-35B-A3Bはメモリ容量16 GBの一般消費者向けGPUで動作するか？
+### Qwen4-35B-A3Bは16 GBの一般向けGPUで動作するか？
 
-動作する。例えば、ISTA-DASLabのIQ3_XXS版のような低ビット量子化済みのGGUFモデルでは、14.03 GBの重みをGPUメモリに配置し、トークン埋め込みとn-gram埋め込みをシステムRAMに移す。さまざまな処理条件での性能と出力品質について、独立した検証はまだ限られている。 [7]
+ISTA-DASLabのIQ3_XXS版など、低ビットのGGUF量子化版を使えば動作する。IQ3_XXS版では14.03 GBの重みをGPUメモリに置き、トークン埋め込みとn-gram埋め込みをシステムRAMにオフロードする。さまざまな処理での出力品質について、独立した第三者による検証は限られている。 [7]
 
-### Qwen4-35B-A3Bのライセンスは何か？
+### Atomic Chatは、どのようにQwen4-35B-A3BをiPhone 16 Pro上でローカル実行したとしているか？
 
-Qwen4-35B-A3BとQwen4-35B-A3B-FP8は、いずれもApache 2.0ライセンスで公開されている。 [1][2][3]
+2026年12月6日のXへの投稿によると、Atomic Chatの開発者は、24 GBの2ビットGGUF量子化版を使い、エキスパートの重みと12 GBのEngramテーブルをフラッシュストレージにオフロードして、8 GBのRAM容量内で実行したとしている。精度80%という主張、処理速度、ファイルの入手可否については、独立した第三者による検証が行われていない。 [8][9]
 
-### QwenCloudでQwen4-35B-A3Bを利用する場合、APIの上限と料金はどうなっているか？
+### Qwen4-35B-A3BのライセンスとQwenCloudでのAPI料金は？
 
-QwenCloudでは、入力は最大99万1,000トークン、通常の出力は最大12万8,000トークン、思考モードの出力は最大25万6,000トークンである。料金は100万トークンあたり入力0.06米ドル、出力0.36米ドル、キャッシュ済み入力0.003米ドルである。 [5][6]
+Qwen4-35B-A3BとQwen4-35B-A3B-FP8はいずれもApache 2.0ライセンスで公開されている。QwenCloudの掲載料金は100万トークン当たり、入力が0.06米ドル、出力が0.36米ドル、キャッシュ済み入力が0.003米ドルである。 [2][3][5][6]
 
 ## 引用できる文
 
-- Qwen4-35B-A3Bは、Gated DeltaNetの線形アテンション層30層とQwen Sparse Attentionの層10層を3対1の比率で組み合わせた全40層の構成を採用し、ネイティブで100万トークンのコンテキストウィンドウに対応する。 [1][2][4]
-- 公式資料では、主要パラメータ約350億（有効約30億）に加え、n-gram埋め込みが200億、MTPが20億とされる。Hugging Faceのブログでは、有効パラメータ約38億、総パラメータ数約560億とされる。 [2][4][5]
-- QwenCloudに掲載されているQwen4-35B-A3BのAPI料金は、100万トークンあたり入力0.06米ドル、出力0.36米ドル、キャッシュ済み入力0.003米ドルである。 [5][6]
-- ISTA-DASLabのIQ3_XXS版GGUFモデルは14.03 GBの重みをGPUメモリに配置し、埋め込みをシステムRAMに格納する。モデルカードでは5タスク平均の性能回復率を100.2%としているが、独立した第三者による再現性は確認されていない。 [7]
+- Qwen4-35B-A3Bは、Gated DeltaNetによる線形注意機構の30層とQwen Sparse Attentionの10層を3対1の比率で組み合わせた40層構成で、標準で100万トークンのコンテキストウィンドウを備える。 [1][2][4]
+- 公式資料では、主要部のパラメータ約350億（うち約30億が使用される）に加え、n-gram埋め込みの200億とMTPの20億を記載している。Hugging Faceのブログでは、使用されるパラメータは約38億、総数は約560億とされている。 [2][4][5]
+- QwenCloudに掲載されているQwen4-35B-A3BのAPI料金は100万トークン当たり、入力が0.06米ドル、出力が0.36米ドル、キャッシュ済み入力が0.003米ドルである。 [5][6]
+- ISTA-DASLabのIQ3_XXS GGUF版は、14.03 GBの重みをGPUメモリに置き、埋め込みをシステムRAMに配置する。モデルカードには、5タスク平均で元の性能の100.2%を回復したと記載されている。 [7]
+- 2026年12月6日、Atomic Chatは、エキスパートの重みと12 GBのEngramテーブルをフラッシュメモリにオフロードし、Qwen4-35B-A3Bの24 GBの2ビットGGUF版をiPhone 16 Proの8 GBのRAM容量内で実行したと発表した。精度と実行性能は開発者の主張に基づく。 [8][9]
 
 ## 年表
 
 - 2026-12-04: アリババのQwenチームが、Qwen4-35B-A3BとQwen4-35B-A3B-FP8をApache 2.0ライセンスでHugging Face、GitHub、QwenCloudに公開。 [1][2][3][6]
-- 2026-12-04: Hugging Faceが、Gated DeltaNetとQwen Sparse Attentionを組み合わせた全40層のアーキテクチャと層ごとの埋め込みを解説する技術記事を公開。 [4]
-- 2026-12-06: ISTA-DASLabが、GSQ-RCOによるGGUF形式の量子化モデル（IQ2_S、Q2_K_XL、IQ3_XXS、IQ3_S）を公開。埋め込みをシステムRAMに配置することで、GPU上の重みが16 GBのメモリに収まる。 [7]
+- 2026-12-04: Hugging Faceが、Gated DeltaNetとQwen Sparse Attentionを組み合わせた40層のアーキテクチャを詳述する技術解説を公開。 [4]
+- 2026-12-06: ISTA-DASLabが、14.03 GBの重みを16 GBのGPUに収め、埋め込みをシステムRAMに置くGSQ-RCOによるGGUF量子化版を公開。 [7]
+- 2026-12-06: Atomic Chatが、フラッシュストレージへのオフロードにより、Qwen4-35B-A3Bの24 GBの2ビットGGUF版をiPhone 16 Pro上でローカル実行したとするデモを公開。 [8]
 
 ## 出典
 
-1. QwenLM/Qwen4 GitHub Repository. Alibaba Qwen Team (GitHub). 公開 2026-12-04. https://github.com/QwenLM/Qwen4 (閲覧 2026-12-07; tier 3: official site)
-2. Qwen/Qwen4-35B-A3B Model Card. Hugging Face. 公開 2026-12-04. https://huggingface.co/Qwen/Qwen4-35B-A3B (閲覧 2026-12-07; tier 3: official site)
-3. Qwen/Qwen4-35B-A3B-FP8 Model Card. Hugging Face. 公開 2026-12-04. https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8 (閲覧 2026-12-07; tier 3: official site)
-4. Qwen4 Technical Overview. Hugging Face Blog. 公開 2026-12-04. https://huggingface.co/blog/qwen4 (閲覧 2026-12-07; tier 2: academic or news)
-5. Qwen4-35B-A3B Model Overview and Pricing. QwenCloud. 公開 2026-12-04. https://www.qwencloud.com/models/qwen4-35b-a3b (閲覧 2026-12-07; tier 3: official site)
-6. QwenCloud Models Changelog. QwenCloud Documentation. 公開 2026-12-04. https://docs.qwencloud.com/changelog/models (閲覧 2026-12-07; tier 3: official site)
-7. ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF. ISTA-DASLab (Hugging Face). 公開 2026-12-06. https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (閲覧 2026-12-07; tier 3: official site)
+1. QwenLM/Qwen4 GitHub Repository. Alibaba Qwen Team (GitHub). 公開 2026-12-04. https://github.com/QwenLM/Qwen4 (閲覧 2026-12-08; tier 3: official site)
+2. Qwen/Qwen4-35B-A3B Model Card. Hugging Face. 公開 2026-12-04. https://huggingface.co/Qwen/Qwen4-35B-A3B (閲覧 2026-12-08; tier 3: official site)
+3. Qwen/Qwen4-35B-A3B-FP8 Model Card. Hugging Face. 公開 2026-12-04. https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8 (閲覧 2026-12-08; tier 3: official site)
+4. Welcome Qwen 4: Cutting-edge intelligence on-device. Hugging Face Blog. 公開 2026-12-04. https://huggingface.co/blog/qwen4 (閲覧 2026-12-08; tier 2: academic or news)
+5. Qwen4-35B-A3B Model Overview and Pricing. QwenCloud. 公開 2026-12-04. https://www.qwencloud.com/models/qwen4-35b-a3b (閲覧 2026-12-08; tier 3: official site)
+6. QwenCloud Models Changelog. QwenCloud Documentation. 公開 2026-12-04. https://docs.qwencloud.com/changelog/models (閲覧 2026-12-08; tier 3: official site)
+7. ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF. ISTA-DASLab (Hugging Face). 公開 2026-12-06. https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (閲覧 2026-12-08; tier 3: official site)
+8. Atomic Chat X Post: Qwen 4 35B-A3B running locally on iPhone 16 Pro. Atomic Chat (X). 公開 2026-12-06. https://x.com/atomic_chat_hq/status/2129647464882098436 (閲覧 2026-12-08; tier 3: official site)
+9. Atomic Chat: Free Local AI Chat for Mac, Windows & iPhone. Atomic Chat. 公開 2026-12-08. https://atomic.chat/ (閲覧 2026-12-08; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "Qwen4-35B-A3B." 版 07022a19, 2026-12-07. https://mimirwiki.com/ja/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." 版 87939c89, 2026-12-08. https://mimirwiki.com/ja/wiki/qwen4-35b-a3b

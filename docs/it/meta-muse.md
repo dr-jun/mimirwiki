@@ -1,13 +1,13 @@
 ---
 title: "Meta Muse"
-subtitle: "Agente AI personale presentato da Meta nel settembre 2026, che si collega a servizi esterni e a gateway della vendita al dettaglio per svolgere le attività degli utenti"
+subtitle: "Agente personale di intelligenza artificiale presentato da Meta, che si collega ad app, siti web e piattaforme di vendita esterni per svolgere attività per conto dell’utente"
 canonical_url: https://mimirwiki.com/it/wiki/meta-muse
 language: it
 page_class: entity
-revision_sha256: cb413f68076fccab7d91709f826b0ad547cb0968d686e17022a97ff285c6268e
-date_modified: 2026-11-27
+revision_sha256: b4564efd97d938eb4a1c0d781e516487ae77d70cf95852153bcfa539e635baad
+date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 12
 alternates:
   md: https://mimirwiki.com/it/wiki/meta-muse.md
   txt: https://mimirwiki.com/it/wiki/meta-muse.txt
@@ -29,93 +29,107 @@ translations:
 
 # Meta Muse
 
-> Meta Muse è un agente AI personale presentato da Meta nel settembre 2026 che si collega a servizi esterni per eseguire attività per gli utenti, ed è stato esteso al Regno Unito nel novembre 2026. Con l'integrazione Walmart del 24 novembre 2026, Muse inoltra le liste della spesa al Walmart Agent Gateway, mentre Walmart gestisce l'abbinamento dei prodotti, la composizione del carrello, i prezzi e il checkout approvato dall'utente.
+> Meta Muse è un agente personale di IA basato sul modello Muse Spark di Meta. Svolge attività autorizzate dall’utente tramite app, siti web e piattaforme di vendita collegate, come quella di Walmart. Lanciato negli Stati Uniti a settembre 2026 e nel Regno Unito a novembre 2026, dal 7 dicembre 2026 è disponibile nell’UE per gli utenti dai 18 anni in su su iOS, Android, muse.ai e WhatsApp, con accesso gratuito e piani a pagamento facoltativi.
 
-Meta Muse è un agente di intelligenza artificiale personale presentato da Meta nel settembre 2026 per collegarsi a servizi esterni ed eseguire attività in più passaggi, come fare acquisti per conto dell'utente. Dopo il lancio negli Stati Uniti, Meta ha esteso Muse al Regno Unito il 23 novembre 2026. Il 24 novembre 2026 Walmart ha annunciato un'integrazione basata sul Walmart Agent Gateway che consente agli acquirenti di usare Muse per trovare le offerte del Black Friday, comporre un carrello e completare gli acquisti, con limiti di spesa e controlli di approvazione definiti dall'utente, mantenendo la cronologia degli acquisti Walmart separata da Muse.
+Meta Muse è un agente personale di intelligenza artificiale presentato da Meta l’8 settembre 2026. Opera in un ambiente cloud isolato e svolge attività in più passaggi, come la pianificazione di appuntamenti, la gestione della posta elettronica e gli acquisti, tramite app e siti web autorizzati dall’utente. Dopo il lancio negli Stati Uniti e l’estensione al Regno Unito nel novembre 2026, Meta ha reso Muse disponibile nell’Unione europea il 7 dicembre 2026 per gli utenti dai 18 anni in su.
 
-**Noto anche come:** Muse, Agente AI personale di Meta
+**Noto anche come:** Muse, Agente personale di IA di Meta
 
 ## Fatti chiave
 
-- **Sviluppatore:** Meta (al 2026-09-08) [1]
-- **Presentazione iniziale:** 8 settembre 2026 (al 2026-09-08) [1]
-- **Annuncio dell'espansione nel Regno Unito:** 23 novembre 2026 (al 2026-11-23) [2]
-- **Annuncio dell'integrazione Walmart:** 24 novembre 2026 (tramite Walmart Agent Gateway) (al 2026-11-24) [3]
+- **Sviluppatore:** Meta (modello Muse Spark) [7]
+- **Lancio iniziale:** 2026-09-08 (Stati Uniti) [1]
+- **Estensione al Regno Unito:** 2026-11-23 [2]
+- **Lancio nell’UE:** 2026-12-07 (dai 18 anni in su) (al 2026-12-08) [7]
 
 ## Dati essenziali
 
-- **Tipo di prodotto:** Agente AI personale [1]
+- **Tipo di prodotto:** Agente personale di IA [1]
 - **Sviluppatore:** Meta [1]
-- **Lancio iniziale:** settembre 2026 (Stati Uniti) [1]
-- **Espansione internazionale:** Regno Unito (23 novembre 2026) [2]
-- **Principale integrazione con la vendita al dettaglio negli Stati Uniti:** Walmart tramite Walmart Agent Gateway (24 novembre 2026); Gopuff [6]
-- **Controlli di acquisto dell'utente:** Limiti di spesa, approvazione preventiva all'acquisto, verifica dell'ordine [4]
+- **Modello alla base del prodotto:** Muse Spark (Meta Superintelligence Labs) [7]
+- **Lancio iniziale:** 2026-09-08 (Stati Uniti) [1]
+- **Lanci internazionali:** Regno Unito (2026-11-23), UE (2026-12-07, dai 18 anni in su) [7]
+- **Canali di accesso nell’UE:** iOS, Android, sito web muse.ai, WhatsApp [7]
+- **Modello tariffario:** Piano gratuito con abbonamenti facoltativi [7]
+- **Integrazioni con rivenditori:** Walmart (Agent Gateway, 2026-11-24), Gopuff [6]
 
-## Lancio di Meta Muse ed espansione nel Regno Unito
+## Lancio di Meta Muse ed estensione al Regno Unito e all’Unione europea
 
-Meta ha presentato Muse l'8 settembre 2026 come agente AI personale progettato per svolgere attività quotidiane tramite servizi esterni, anziché limitarsi a rispondere a prompt di testo.[1] Il 23 novembre 2026 Meta ha annunciato l'espansione di Muse nel Regno Unito come agente AI personale controllato dall'utente.[2] Il 24 novembre 2026 i rivenditori statunitensi Walmart e Gopuff hanno annunciato integrazioni di shopping con Muse in vista del Black Friday e della stagione degli acquisti natalizi.[3][4][6]
+L’8 settembre 2026 Meta ha presentato Muse come agente personale di IA basato su Muse Spark, un modello di Meta Superintelligence Labs, per svolgere attività quotidiane in più passaggi tramite app e siti web collegati.[1][7] Meta ha esteso la disponibilità di Muse al Regno Unito il 23 novembre 2026 e ad altri mercati verso la fine del mese.[2][9]
 
-## Come Meta e Walmart ripartiscono ricerca, carrello e checkout
+Il 7 dicembre 2026 Meta ha lanciato Muse in tutta l’Unione europea per gli utenti dai 18 anni in su su iOS, Android e muse.ai, con la possibilità di chattare direttamente anche su WhatsApp.[7][11][12] Secondo Meta e Reuters, Muse è utilizzabile gratuitamente, con abbonamenti facoltativi a pagamento che consentono un maggiore utilizzo. Meta prevede inoltre di rendere Muse disponibile sui propri occhiali con IA nell’UE nei mesi successivi.[7][11][12] Reuters ha inoltre riferito che all’inizio di dicembre 2026 Meta ha messo in vendita in quantità limitata Muse Charm, un dispositivo tascabile complementare da 299 dollari statunitensi.[11]
 
-Il 24 novembre 2026 Walmart ha annunciato che i clienti possono acquistare direttamente le offerte del Black Friday di Walmart tramite Meta Muse, grazie al Walmart Agent Gateway, con Gopuff che si unisce come partner commerciale.[3][4][6] Walmart e TechCrunch hanno descritto una chiara ripartizione delle responsabilità tra l'agente di Meta e il backend commerciale di Walmart:[3][4]
+## Integrazione di Meta Muse con i rivenditori Walmart e Gopuff
 
-| Fase dell'acquisto | Gestita da Meta Muse | Gestita da Walmart (Agent Gateway) |
+Il 24 novembre 2026 Walmart ha annunciato che i clienti potevano acquistare le offerte del Black Friday tramite Meta Muse usando il Walmart Agent Gateway. Anche Gopuff partecipava come partner commerciale.[3][4][6] Walmart e TechCrunch hanno descritto come si ripartiscono le responsabilità tra Meta Muse e i sistemi di commercio elettronico di Walmart:[3][4]
+
+| Fase dell’acquisto | Gestita da Meta Muse | Gestita da Walmart (Agent Gateway) |
 | --- | --- | --- |
-| Acquisizione della richiesta | L'utente apre l'app Muse, accede al proprio account Walmart e invia la lista della spesa o il prompt relativo a un articolo | Riceve la richiesta tramite Walmart Agent Gateway |
-| Ricerca prodotti e prezzi | Inoltra l'intento dell'utente e presenta le opzioni | Cerca nel catalogo, abbina i prodotti, applica i prezzi Everyday Low Prices (prezzi sempre bassi), le offerte del Black Friday e i vantaggi per gli abbonati (ad esempio la consegna gratuita) |
-| Carrello e checkout | Coordina con l'utente la conferma del carrello | Compone il carrello ed elabora il checkout secondo le regole dell'utente |
-| Privacy dell'account | Non accede alla cronologia degli acquisti Walmart del cliente né ad altri dati personali Walmart | Applica i limiti di spesa impostati dall'utente, i requisiti di approvazione preventiva e la verifica degli ordini |
+| Ricezione della richiesta | L’utente apre l’app Muse, accede al proprio account Walmart e invia una lista della spesa o una richiesta | Riceve la richiesta tramite il Walmart Agent Gateway |
+| Ricerca dei prodotti e prezzi | Trasmette la richiesta dell’utente e presenta le opzioni | Consulta il catalogo, individua i prodotti corrispondenti e applica i prezzi Everyday Low Prices, le offerte del Black Friday e i vantaggi riservati agli iscritti |
+| Carrello e completamento dell’acquisto | Coordina con l’utente la conferma del carrello | Compone il carrello e gestisce il completamento dell’acquisto secondo le regole stabilite dall’utente |
+| Riservatezza dell’account | Non accede alla cronologia degli acquisti del cliente su Walmart né ad altri dati personali estranei all’acquisto | Fa rispettare i limiti di spesa fissati dall’utente, richiede l’approvazione prima dell’acquisto e consente di verificare gli ordini |
 
-TechCrunch ha osservato che l'approccio di gateway aperto di Walmart contrasta con le misure di Amazon per bloccare gli agenti AI di terze parti che effettuano acquisti per conto dei clienti.[4]
+TechCrunch ha osservato che l’approccio di Walmart, basato su un gateway aperto, si distingue dalle misure adottate da Amazon per impedire agli agenti di IA di terze parti di effettuare acquisti per conto dei clienti.[4]
 
-## Permessi dell'utente e limiti di spesa
+## Architettura, autorizzazioni degli utenti e controlli di sicurezza di Meta Muse
 
-Tramite il Walmart Agent Gateway, i clienti decidono quali azioni Muse è autorizzato a compiere.[3] Secondo la sintesi di TechCrunch sulle misure di tutela di Walmart, a Muse è impedito di leggere la cronologia degli ordini passati del cliente o le informazioni non correlate dell'account personale. Gli utenti possono inoltre impostare limiti di spesa, richiedere un'approvazione esplicita prima della finalizzazione di qualsiasi acquisto e verificare gli ordini effettuati tramite l'agente.[4][5]
+Nelle sue pubblicazioni tecniche e sulla sicurezza, Meta descrive come a ogni utente di Muse venga assegnato un computer virtuale nel cloud, isolato dagli altri utenti e dagli altri servizi di Meta.[7][8][10] Il sistema di esecuzione opera in una cella isolata che non espone all’agente le credenziali in chiaro né i dati delle carte di pagamento. Un livello di autorizzazione separato verifica i permessi indipendentemente dall’agente principale.[7][10]
 
-## Metriche non verificate di Meta Muse a novembre 2026
+Gli utenti scelgono a quali app e siti web Muse può accedere, possono revocare l’accesso o chiedere a Muse di dimenticare informazioni e possono consultare i registri delle attività. Devono inoltre approvare esplicitamente le azioni sensibili, come l’invio di e-mail o il completamento di acquisti.[7][8][9] Nell’annuncio del lancio nell’UE e nelle dichiarazioni a Reuters, Meta ha precisato che le conversazioni di Muse e i dati contenuti nella sua macchina virtuale non vengono condivisi con i sistemi pubblicitari di Meta.[7][11] Nell’ambito dell’integrazione con Walmart, i clienti possono anche impostare limiti di spesa e verificare gli ordini effettuati dall’agente.[4][5]
 
-Al 27 novembre 2026 né Meta né Walmart hanno reso noti i volumi effettivi delle transazioni, i tassi di conversione o il numero di utenti attivi per l'integrazione di shopping Muse-Walmart.[3][4]
+## Dettagli su Meta Muse non confermati a dicembre 2026
+
+All’8 dicembre 2026, né Meta né Walmart avevano reso noti i volumi effettivi delle transazioni, i tassi di conversione o il numero di utenti attivi dell’integrazione tra Muse e Walmart.[3][4] Per il lancio nell’UE restavano da confermare le differenze tra i connettori disponibili nei singoli Paesi, i prezzi esatti e i limiti di utilizzo degli abbonamenti a pagamento e le tempistiche dell’integrazione con gli occhiali con IA. Restava inoltre da confermare un eventuale calendario di lancio in Corea del Sud.[7][11][12]
 
 ## Domande frequenti
 
-### Che cos'è Meta Muse?
+### Chi può usare Meta Muse nell’Unione europea e su quali piattaforme?
 
-Meta Muse è un agente AI personale lanciato da Meta nel settembre 2026 che si collega a servizi esterni e gateway della vendita al dettaglio per svolgere attività come la ricerca e l'acquisto di prodotti per conto degli utenti. [1][3]
+Dal 7 dicembre 2026, gli utenti dell’UE dai 18 anni in su possono usare Meta Muse su iOS, Android e tramite l’interfaccia web di muse.ai, oltre a chattare direttamente su WhatsApp. L’accesso è gratuito e sono disponibili abbonamenti facoltativi a pagamento che consentono un maggiore utilizzo. [7][11][12]
 
-### Nell'integrazione Walmart, cosa gestisce Meta e cosa gestisce Walmart?
+### Come gestisce Meta Muse l’accesso alle app, le credenziali e l’approvazione degli acquisti?
 
-Dopo che un utente ha effettuato l'accesso al proprio account Walmart tramite Muse, Muse prende la lista della spesa o il prompt dell'utente e lo passa al Walmart Agent Gateway. Walmart gestisce la ricerca nel catalogo, l'abbinamento dei prodotti, l'applicazione dei prezzi Everyday Low Prices, delle offerte del Black Friday e dei vantaggi per gli abbonati, la composizione del carrello e il completamento del checkout secondo le regole di spesa e approvazione impostate dall'utente. [3][4]
+Ogni istanza di Muse opera in una macchina virtuale isolata nel cloud, dove l’agente non vede le password in chiaro o i dati delle carte di pagamento. Gli utenti possono concedere o revocare l’accesso alle app e verificare le azioni eseguite. Devono inoltre approvare operazioni sensibili come l’invio di e-mail o gli acquisti. [7][8][10]
 
-### Meta Muse può vedere la cronologia degli acquisti passati di un cliente su Walmart?
+### Come si ripartiscono i compiti tra Meta Muse e Walmart nell’integrazione?
 
-No. Secondo Walmart e TechCrunch, Muse non riceve accesso alla cronologia degli acquisti Walmart del cliente né agli altri dati dell'account Walmart personale. [4]
+Muse trasmette la lista della spesa o la richiesta dell’utente al Walmart Agent Gateway. Walmart gestisce la ricerca nel catalogo, i prezzi, le offerte del Black Friday, i vantaggi riservati agli iscritti, la composizione del carrello e il completamento dell’acquisto previa approvazione dell’utente. Muse non ha accesso alla cronologia degli ordini precedenti su Walmart. [3][4]
 
-### Dove è disponibile Meta Muse a novembre 2026?
+### Le conversazioni con Meta Muse vengono usate per la pubblicità di Meta?
 
-Dopo il lancio negli Stati Uniti di settembre 2026, Meta ha annunciato l'espansione di Muse nel Regno Unito il 23 novembre 2026. [1][2]
+Secondo le dichiarazioni rilasciate da Meta per il lancio nell’UE del 7 dicembre 2026 e riportate da Reuters, le conversazioni di Muse e i dati conservati nella sua macchina virtuale non vengono condivisi con i sistemi pubblicitari di Meta. [7][11]
 
 ## Frasi citabili
 
-- Meta ha presentato Muse come agente AI personale l'8 settembre 2026 e ha annunciato la sua espansione nel Regno Unito il 23 novembre 2026. [1][2]
-- Il 24 novembre 2026 Walmart ha annunciato che gli acquirenti possono sfogliare le offerte del Black Friday, comporre carrelli e completare il checkout tramite Meta Muse grazie al Walmart Agent Gateway. [3][4][5]
-- Nell'integrazione Walmart, Muse inoltra la lista della spesa al Walmart Agent Gateway, mentre Walmart esegue la ricerca dei prodotti, applica i prezzi Everyday Low Prices e i vantaggi per gli abbonati e compone il carrello. [3][4]
-- Le misure di tutela di Walmart impediscono a Muse di accedere alla cronologia degli acquisti del cliente e consentono agli acquirenti di impostare limiti di spesa, richiedere l'approvazione degli acquisti e verificare gli ordini dell'agente. [3][4]
+- Meta ha presentato Muse l’8 settembre 2026, ne ha esteso la disponibilità al Regno Unito il 23 novembre 2026 e lo ha lanciato nell’UE il 7 dicembre 2026 per gli utenti dai 18 anni in su. [1][2][7][11]
+- Nell’UE, Meta Muse è disponibile su iOS, Android, muse.ai e WhatsApp con un piano gratuito e abbonamenti facoltativi a pagamento. [7][11][12]
+- Meta Muse si basa su Muse Spark e opera in un computer virtuale nel cloud dedicato a ciascun utente. Le password in chiaro e i dati delle carte di pagamento sono inaccessibili all’agente e gli acquisti richiedono l’approvazione preventiva dell’utente. [7][10]
+- In occasione del lancio nell’UE del 7 dicembre 2026, Meta ha dichiarato che le conversazioni di Muse e i dati della sua macchina virtuale non vengono condivisi con i sistemi pubblicitari di Meta. [11]
+- Il 24 novembre 2026 Walmart ha annunciato l’integrazione con Meta Muse per gli acquisti del Black Friday tramite il Walmart Agent Gateway, impedendo a Muse di consultare la cronologia degli ordini precedenti su Walmart. [3][4][5]
 
 ## Cronologia
 
-- 2026-09-08: Meta presenta Muse come agente AI personale. [1]
+- 2026-09-08: Meta presenta Muse come agente personale di IA e pubblica approfondimenti sulla progettazione tecnica e sull’architettura di sicurezza. [1][8][10]
 - 2026-11-23: Meta annuncia il lancio di Muse nel Regno Unito. [2]
-- 2026-11-24: Walmart annuncia l'integrazione per lo shopping del Black Friday con Meta Muse, basata sul Walmart Agent Gateway, insieme a Gopuff. [3][4][6]
+- 2026-11-24: Walmart annuncia l’integrazione con Meta Muse per gli acquisti del Black Friday tramite il Walmart Agent Gateway. Anche Gopuff partecipa come partner commerciale. [3][4][6]
+- 2026-12-07: Meta lancia Muse in tutta l’Unione europea per gli utenti dai 18 anni in su su iOS, Android, muse.ai e WhatsApp. [7][11][12]
 
 ## Fonti
 
-1. Introducing Muse: The World's First Personal AI Agent Built for Everyone. Meta Newsroom. pubblicato 2026-09-08. https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/ (verificato 2026-11-27; tier 3: official site)
-2. Introducing Muse in the UK: A Personal AI Agent You Control. Meta Newsroom. pubblicato 2026-11-23. https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/ (verificato 2026-11-27; tier 3: official site)
-3. Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.. Walmart Corporate News. pubblicato 2026-11-24. https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse (verificato 2026-11-27; tier 3: official site)
-4. Walmart teams up with Meta to bring Black Friday deals to AI agent Muse. TechCrunch. pubblicato 2026-11-24. https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/ (verificato 2026-11-27; tier 2: academic or news)
-5. Meta and Walmart team up to put the Muse AI agent in your shopping cart. Crypto Briefing. pubblicato 2026-11-26. https://cryptobriefing.com/meta-walmart-muse-ai-agent-partnership/ (verificato 2026-11-27; tier 2: academic or news)
-6. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. pubblicato 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (verificato 2026-11-27; tier 2: academic or news)
+1. Introducing Muse: The World's First Personal AI Agent Built for Everyone. Meta Newsroom. pubblicato 2026-09-08. https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/ (verificato 2026-12-08; tier 3: official site)
+2. Introducing Muse in the UK: A Personal AI Agent You Control. Meta Newsroom. pubblicato 2026-11-23. https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/ (verificato 2026-12-08; tier 3: official site)
+3. Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.. Walmart Corporate News. pubblicato 2026-11-24. https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse (verificato 2026-12-08; tier 3: official site)
+4. Walmart teams up with Meta to bring Black Friday deals to AI agent Muse. TechCrunch. pubblicato 2026-11-24. https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/ (verificato 2026-12-08; tier 2: academic or news)
+5. Meta and Walmart team up to put the Muse AI agent in your shopping cart. Crypto Briefing. pubblicato 2026-11-26. https://cryptobriefing.com/meta-walmart-muse-ai-agent-partnership/ (verificato 2026-12-08; tier 2: academic or news)
+6. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. pubblicato 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (verificato 2026-12-08; tier 2: academic or news)
+7. Meet Muse: Your Personal AI Agent, Now in the EU. Meta Newsroom. pubblicato 2026-12-07. https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ (verificato 2026-12-08; tier 3: official site)
+8. How We Designed Muse. Meta (Muse Blog). pubblicato 2026-09-08. https://muse.ai/blog/how-we-designed-muse (verificato 2026-12-08; tier 3: official site)
+9. Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control.. Meta Newsroom. pubblicato 2026-11-24. https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/ (verificato 2026-12-08; tier 3: official site)
+10. How We Built Safety Into Muse. Meta (Muse Blog). pubblicato 2026-09-08. https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse (verificato 2026-12-08; tier 3: official site)
+11. Meta launches Muse AI agent in EU. Reuters (via Euronext). pubblicato 2026-12-07. https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu (verificato 2026-12-08; tier 2: academic or news)
+12. Llega a Espana Muse: el agente personal de IA que tu controlas. Meta Newsroom Spain. pubblicato 2026-12-07. https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/ (verificato 2026-12-08; tier 3: official site)
 
 ## Cita questa pagina
 
-Mimirwiki. "Meta Muse." Versione cb413f68, 2026-11-27. https://mimirwiki.com/it/wiki/meta-muse
+Mimirwiki. "Meta Muse." Versione b4564efd, 2026-12-08. https://mimirwiki.com/it/wiki/meta-muse

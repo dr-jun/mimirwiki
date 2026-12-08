@@ -1,13 +1,13 @@
 ---
 title: "Meta Muse"
-subtitle: "Meta 于 2026 年 9 月推出的个人 AI 智能体，可连接外部服务和零售网关，代用户执行任务"
+subtitle: "Meta 推出的个人 AI 智能体，可连接外部应用、网站和零售网关来执行用户任务"
 canonical_url: https://mimirwiki.com/zh/wiki/meta-muse
 language: zh
 page_class: entity
-revision_sha256: 0052614670b81b4cfd3076b49a89d036647c6235dd331f8573ca762b7f9faeba
-date_modified: 2026-11-27
+revision_sha256: 8a976e1931346444614a73b7a0418bdb3d9b6335fe547422d47e18b9a9d89dca
+date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 12
 alternates:
   md: https://mimirwiki.com/zh/wiki/meta-muse.md
   txt: https://mimirwiki.com/zh/wiki/meta-muse.txt
@@ -29,93 +29,107 @@ translations:
 
 # Meta Muse
 
-> Meta Muse 是 Meta 于 2026 年 9 月推出的个人 AI 智能体，可连接外部服务为用户执行任务，并于 2026 年 11 月扩展至英国。根据 2026 年 11 月 24 日宣布的沃尔玛集成方案，Muse 将购物清单转交给 Walmart Agent Gateway，由沃尔玛负责商品匹配、购物车组建、定价以及经用户批准后的结账。
+> Meta Muse 是由 Meta 的 Muse Spark 模型驱动的个人 AI 智能体，可通过已连接的应用、网站及沃尔玛等零售商的网关执行用户授权的任务。Muse 于 2026 年 9 月在美国上线，11 月扩展至英国，12 月 7 日向欧盟年满 18 岁的用户开放，可通过 iOS、Android、muse.ai 和 WhatsApp 免费使用，并提供可选付费方案。
 
-Meta Muse 是 Meta 于 2026 年 9 月推出的个人人工智能智能体，旨在连接外部服务，代用户执行购物等多步骤任务。美国推出后，Meta 于 2026 年 11 月 23 日将 Muse 扩展至英国。2026 年 11 月 24 日，沃尔玛宣布了一项由 Walmart Agent Gateway（沃尔玛智能体网关）驱动的集成方案，用户可通过 Muse 查找黑色星期五优惠、组建购物篮并完成购买，并受用户自定义的支出和审批控制约束，同时沃尔玛的购买历史与 Muse 保持隔离。
+Meta Muse 是 Meta 于 2026 年 9 月 8 日推出的个人人工智能智能体。它在隔离的云环境中运行，可通过用户授权的应用和网站执行日程安排、电子邮件管理和购物等多步骤任务。继在美国上线并于 2026 年 11 月扩展至英国后，Meta 于 2026 年 12 月 7 日向欧盟年满 18 岁的用户推出 Muse。
 
 **别名:** Muse, Meta 个人 AI 智能体
 
 ## 关键事实
 
-- **开发商:** Meta (截至 2026-09-08) [1]
-- **首次公布:** 2026 年 9 月 8 日 (截至 2026-09-08) [1]
-- **英国扩展公布:** 2026 年 11 月 23 日 (截至 2026-11-23) [2]
-- **沃尔玛集成公布:** 2026 年 11 月 24 日（通过 Walmart Agent Gateway） (截至 2026-11-24) [3]
+- **开发者:** Meta（Muse Spark 模型） [7]
+- **首次上线:** 2026 年 9 月 8 日（美国） [1]
+- **英国上线:** 2026 年 11 月 23 日 [2]
+- **欧盟上线:** 2026 年 12 月 7 日（年满 18 岁） (截至 2026-12-08) [7]
 
 ## 事实摘要
 
 - **产品类型:** 个人 AI 智能体 [1]
-- **开发商:** Meta [1]
-- **首次推出:** 2026 年 9 月（美国） [1]
-- **国际扩展:** 英国（2026 年 11 月 23 日） [2]
-- **美国主要零售集成:** 沃尔玛（通过 Walmart Agent Gateway，2026 年 11 月 24 日）；Gopuff [6]
-- **用户购买控制:** 支出限额、购买前审批、订单审核 [4]
+- **开发者:** Meta [1]
+- **底层模型:** Muse Spark（Meta 超级智能实验室） [7]
+- **首次上线:** 2026 年 9 月 8 日（美国） [1]
+- **国际上线情况:** 英国（2026 年 11 月 23 日）、欧盟（2026 年 12 月 7 日，年满 18 岁） [7]
+- **欧盟使用渠道:** iOS、Android、muse.ai 网页版、WhatsApp [7]
+- **定价模式:** 提供免费档和可选订阅方案 [7]
+- **零售集成:** 沃尔玛（Agent Gateway，2026 年 11 月 24 日）、Gopuff [6]
 
-## Meta Muse 推出及英国扩展
+## Meta Muse 的首次上线及在英国和欧盟的推广
 
-Meta 于 2026 年 9 月 8 日推出 Muse，将其定位为个人 AI 智能体，旨在跨外部服务完成日常任务，而不仅仅是回答文本提示。[1] 2026 年 11 月 23 日，Meta 宣布 Muse 扩展至英国，作为由用户控制的个人 AI 智能体。[2] 2026 年 11 月 24 日，美国零售商沃尔玛和 Gopuff 在黑色星期五及假日购物季来临之际，宣布与 Muse 进行购物集成。[3][4][6]
+Meta 于 2026 年 9 月 8 日推出个人 AI 智能体 Muse。该智能体由 Meta 超级智能实验室的 Muse Spark 模型驱动，可通过已连接的应用和网站完成多步骤日常任务。[1][7] Meta 于 2026 年 11 月 23 日将 Muse 扩展至英国，并于 11 月下旬将其推向更多市场。[2][9]
 
-## Meta 与沃尔玛如何分工处理搜索、购物车和结账
+2026 年 12 月 7 日，Meta 在欧盟全境向年满 18 岁的用户推出 Muse。用户可通过 iOS、Android 和 muse.ai 使用，也可直接在 WhatsApp 上与 Muse 对话。[7][11][12] 据 Meta 公布的信息和路透社报道，Muse 可免费使用，用户也可付费订阅以获得更高的使用额度。Meta 计划在随后几个月内将 Muse 引入其在欧盟销售的 AI 眼镜。[7][11][12] 路透社还指出，Meta 于 2026 年 12 月初开始限量销售一款名为 Muse Charm 的便携配套设备，售价为 299 美元，可放入口袋。[11]
 
-2026 年 11 月 24 日，沃尔玛宣布顾客可通过 Walmart Agent Gateway 在 Meta Muse 中直接选购沃尔玛的黑色星期五优惠商品，Gopuff 也作为零售合作伙伴加入。[3][4][6] 沃尔玛和 TechCrunch 均描述了 Meta 智能体与沃尔玛商务后台之间清晰的职责划分：[3][4]
+## Meta Muse 与沃尔玛及 Gopuff 的零售集成
 
-| 购物环节 | Meta Muse 负责 | Walmart（Agent Gateway）负责 |
+2026 年 11 月 24 日，沃尔玛宣布，顾客可在 Meta Muse 中通过沃尔玛智能体网关（Walmart Agent Gateway）购买黑色星期五促销商品。Gopuff 也是 Muse 的零售合作伙伴。[3][4][6] 沃尔玛和 TechCrunch 介绍了 Meta Muse 与沃尔玛电商后台的分工：[3][4]
+
+| 购物环节 | Meta Muse 负责 | 沃尔玛负责（通过智能体网关） |
 | --- | --- | --- |
-| 请求接收 | 用户打开 Muse 应用，登录沃尔玛账户，提交购物清单或商品提示 | 通过 Walmart Agent Gateway 接收请求 |
-| 商品搜索与定价 | 转达用户意图并展示选项 | 搜索商品目录，匹配商品，应用天天低价（Everyday Low Prices）、黑色星期五优惠及会员权益（例如免运费） |
-| 购物车与结账 | 与用户协调确认购物篮 | 按用户规则组建购物车并处理结账 |
-| 账户隐私 | 不访问顾客的沃尔玛购物历史或其他个人沃尔玛数据 | 执行用户设置的支出限额、购买前审批要求和订单审核 |
+| 接收请求 | 用户打开 Muse 应用，登录沃尔玛账户，提交购物清单或指令 | 通过沃尔玛智能体网关接收请求 |
+| 商品搜索与定价 | 转达用户需求并展示可选商品 | 搜索商品目录，匹配商品，并应用天天低价、黑色星期五优惠和会员权益 |
+| 购物车与结账 | 与用户确认购物车内容 | 创建购物车，并按用户设定的规则处理结账 |
+| 账户隐私 | 不访问顾客在沃尔玛的购物历史或无关的个人数据 | 执行用户设定的消费限额、购买前审批和订单审核要求 |
 
-TechCrunch 指出，沃尔玛开放的网关方式与亚马逊阻止第三方 AI 智能体代顾客购买的做法形成对比。[4]
+TechCrunch 指出，沃尔玛采用开放网关，而亚马逊采取措施阻止第三方 AI 智能体代顾客购物。[4]
 
-## 用户权限与支出保护措施
+## Meta Muse 的架构、用户权限与安全控制
 
-通过 Walmart Agent Gateway，顾客可以决定允许 Muse 执行哪些操作。[3] 根据 TechCrunch 对沃尔玛安全措施的概述，Muse 无法读取购物者过往的沃尔玛订单历史或无关的个人账户信息。用户可以设置支出上限、要求在完成任何购买前明确批准，并审核通过该智能体下的订单。[4][5]
+Meta 发布的工程和安全文章介绍称，每位用户的 Muse 都在独立的云端虚拟计算机中运行，与其他用户及 Meta 的其他服务隔离。[7][8][10] 任务执行框架在隔离环境中运行，智能体无法看到原始凭据或银行卡详情。独立的授权层负责评估权限，该过程独立于主智能体。[7][10]
 
-## 截至 2026 年 11 月 Meta Muse 尚未核实的指标
+用户可指定 Muse 能访问哪些应用和网站、撤销访问权限、要求 Muse 忘记某些信息，以及查看活动日志。发送电子邮件或完成购买等敏感操作须经用户明确批准。[7][8][9] Meta 在欧盟上线公告及向路透社发表的声明中表示，Muse 的对话及其虚拟机内的数据不会与 Meta 的广告系统共享。[7][11] 通过沃尔玛集成购物时，顾客还可以设置消费上限并审核智能体代为下单的订单。[4][5]
 
-截至 2026 年 11 月 27 日，Meta 和沃尔玛均未披露 Muse 与沃尔玛购物集成的实际交易量、转化率或活跃用户数。[3][4]
+## 截至 2026 年 12 月仍未确认的 Meta Muse 相关信息
+
+截至 2026 年 12 月 8 日，Meta 和沃尔玛均未披露 Muse 与沃尔玛集成后的实际交易量、转化率或活跃用户数。[3][4] 欧盟各国可用连接器的差异、付费订阅的具体价格和使用额度、欧盟 AI 眼镜集成的时间表，以及在韩国上线的时间安排，均尚未得到确认。[7][11][12]
 
 ## 常见问题
 
-### 什么是 Meta Muse？
+### 在欧盟，哪些用户可以使用 Meta Muse？支持哪些平台？
 
-Meta Muse 是 Meta 于 2026 年 9 月推出的个人 AI 智能体，可连接外部服务和零售网关，代用户完成商品发现和购物等任务。 [1][3]
+自 2026 年 12 月 7 日起，欧盟年满 18 岁的用户可在 iOS、Android 和 muse.ai 网页版上使用 Meta Muse，也可直接在 WhatsApp 上与其对话。Muse 可免费使用，用户也可付费订阅以获得更高的使用额度。 [7][11][12]
 
-### 在沃尔玛集成中，Meta 与沃尔玛各自负责什么？
+### Meta Muse 如何管理应用访问权限、凭据和购买审批？
 
-用户通过 Muse 登录沃尔玛账户后，Muse 接收用户的购物清单或提示，并将其转交给 Walmart Agent Gateway。沃尔玛负责商品目录搜索、商品匹配、应用天天低价、黑色星期五优惠及会员福利、组建购物车，并依据用户设置的支出和审批规则完成结账。 [3][4]
+每位用户的 Muse 都在隔离的云端虚拟机中运行，智能体无法看到原始密码或银行卡详情。用户可授予或撤销应用访问权限，查看已执行的操作，并须批准发送电子邮件或购物等敏感操作。 [7][8][10]
 
-### Meta Muse 能否查看购物者过往的沃尔玛购买历史？
+### 在沃尔玛集成中，Meta Muse 和沃尔玛分别负责什么？
 
-不能。根据沃尔玛和 TechCrunch 的说明，Muse 无法访问顾客的沃尔玛购物历史或其他个人沃尔玛账户数据。 [4]
+Muse 将用户的购物清单或指令转交给沃尔玛智能体网关。沃尔玛负责搜索商品目录、定价、应用黑色星期五优惠和会员权益、创建购物车，以及在用户批准后结账。Muse 无法查看用户在沃尔玛的历史订单。 [3][4]
 
-### 截至 2026 年 11 月，Meta Muse 在哪些地区可用？
+### Meta Muse 的对话会用于 Meta 的广告吗？
 
-Muse 于 2026 年 9 月在美国推出，Meta 于 2026 年 11 月 23 日宣布将其扩展至英国。 [1][2]
+据路透社报道，Meta 在 2026 年 12 月 7 日宣布 Muse 在欧盟上线时表示，Muse 的对话及其虚拟机中存储的数据不会与 Meta 的广告系统共享。 [7][11]
 
 ## 可引用的句子
 
-- Meta 于 2026 年 9 月 8 日推出 Muse 个人 AI 智能体，并于 2026 年 11 月 23 日宣布将其扩展至英国。 [1][2]
-- 2026 年 11 月 24 日，沃尔玛宣布顾客可通过 Walmart Agent Gateway 在 Meta Muse 中浏览黑色星期五优惠、组建购物车并完成结账。 [3][4][5]
-- 在沃尔玛集成中，Muse 将购物清单转交给 Walmart Agent Gateway，由沃尔玛执行商品搜索、应用天天低价和会员福利，并组建购物篮。 [3][4]
-- 沃尔玛的安全措施使 Muse 无法访问顾客的沃尔玛购物历史，并允许购物者设置支出限额、要求购买审批以及审核智能体下的订单。 [3][4]
+- Meta 于 2026 年 9 月 8 日推出 Muse，11 月 23 日将其扩展至英国，并于 12 月 7 日向欧盟年满 18 岁的用户开放。 [1][2][7][11]
+- 在欧盟，用户可通过 iOS、Android、muse.ai 和 WhatsApp 免费使用 Meta Muse，也可选择付费订阅方案。 [7][11][12]
+- Meta Muse 由 Muse Spark 驱动，在为每位用户单独配置的云端虚拟计算机中运行。智能体无法查看原始密码或银行卡详情，购买前须取得用户批准。 [7][10]
+- Meta 在 2026 年 12 月 7 日宣布 Muse 在欧盟上线时表示，Muse 的对话及虚拟机内的数据不会与 Meta 的广告系统共享。 [11]
+- 2026 年 11 月 24 日，沃尔玛宣布通过沃尔玛智能体网关接入 Meta Muse，让用户购买黑色星期五促销商品，同时禁止 Muse 查看用户在沃尔玛的历史订单。 [3][4][5]
 
 ## 时间线
 
-- 2026-09-08: Meta 推出 Muse，将其定位为个人 AI 智能体。 [1]
-- 2026-11-23: Meta 宣布 Muse 在英国推出。 [2]
-- 2026-11-24: 沃尔玛宣布与 Meta Muse 进行黑色星期五购物集成，由 Walmart Agent Gateway 提供支持，Gopuff 同时加入。 [3][4][6]
+- 2026-09-08: Meta 推出个人 AI 智能体 Muse，并发布介绍其技术设计和安全架构的文章。 [1][8][10]
+- 2026-11-23: Meta 宣布在英国推出 Muse。 [2]
+- 2026-11-24: 沃尔玛宣布通过沃尔玛智能体网关接入 Meta Muse，支持黑色星期五购物。Gopuff 也是 Muse 的零售合作伙伴。 [3][4][6]
+- 2026-12-07: Meta 在欧盟全境向年满 18 岁的用户推出 Muse，支持 iOS、Android、muse.ai 和 WhatsApp。 [7][11][12]
 
 ## 来源
 
-1. Introducing Muse: The World's First Personal AI Agent Built for Everyone. Meta Newsroom. 发布于 2026-09-08. https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/ (访问于 2026-11-27; tier 3: official site)
-2. Introducing Muse in the UK: A Personal AI Agent You Control. Meta Newsroom. 发布于 2026-11-23. https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/ (访问于 2026-11-27; tier 3: official site)
-3. Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.. Walmart Corporate News. 发布于 2026-11-24. https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse (访问于 2026-11-27; tier 3: official site)
-4. Walmart teams up with Meta to bring Black Friday deals to AI agent Muse. TechCrunch. 发布于 2026-11-24. https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/ (访问于 2026-11-27; tier 2: academic or news)
-5. Meta and Walmart team up to put the Muse AI agent in your shopping cart. Crypto Briefing. 发布于 2026-11-26. https://cryptobriefing.com/meta-walmart-muse-ai-agent-partnership/ (访问于 2026-11-27; tier 2: academic or news)
-6. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. 发布于 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (访问于 2026-11-27; tier 2: academic or news)
+1. Introducing Muse: The World's First Personal AI Agent Built for Everyone. Meta Newsroom. 发布于 2026-09-08. https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/ (访问于 2026-12-08; tier 3: official site)
+2. Introducing Muse in the UK: A Personal AI Agent You Control. Meta Newsroom. 发布于 2026-11-23. https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/ (访问于 2026-12-08; tier 3: official site)
+3. Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.. Walmart Corporate News. 发布于 2026-11-24. https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse (访问于 2026-12-08; tier 3: official site)
+4. Walmart teams up with Meta to bring Black Friday deals to AI agent Muse. TechCrunch. 发布于 2026-11-24. https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/ (访问于 2026-12-08; tier 2: academic or news)
+5. Meta and Walmart team up to put the Muse AI agent in your shopping cart. Crypto Briefing. 发布于 2026-11-26. https://cryptobriefing.com/meta-walmart-muse-ai-agent-partnership/ (访问于 2026-12-08; tier 2: academic or news)
+6. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. 发布于 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (访问于 2026-12-08; tier 2: academic or news)
+7. Meet Muse: Your Personal AI Agent, Now in the EU. Meta Newsroom. 发布于 2026-12-07. https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ (访问于 2026-12-08; tier 3: official site)
+8. How We Designed Muse. Meta (Muse Blog). 发布于 2026-09-08. https://muse.ai/blog/how-we-designed-muse (访问于 2026-12-08; tier 3: official site)
+9. Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control.. Meta Newsroom. 发布于 2026-11-24. https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/ (访问于 2026-12-08; tier 3: official site)
+10. How We Built Safety Into Muse. Meta (Muse Blog). 发布于 2026-09-08. https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse (访问于 2026-12-08; tier 3: official site)
+11. Meta launches Muse AI agent in EU. Reuters (via Euronext). 发布于 2026-12-07. https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu (访问于 2026-12-08; tier 2: academic or news)
+12. Llega a Espana Muse: el agente personal de IA que tu controlas. Meta Newsroom Spain. 发布于 2026-12-07. https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/ (访问于 2026-12-08; tier 3: official site)
 
 ## 引用本页
 
-Mimirwiki. "Meta Muse." 版本 00526146, 2026-11-27. https://mimirwiki.com/zh/wiki/meta-muse
+Mimirwiki. "Meta Muse." 版本 8a976e19, 2026-12-08. https://mimirwiki.com/zh/wiki/meta-muse
