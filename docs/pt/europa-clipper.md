@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/europa-clipper](https://mimirwiki.com/pt/wiki/europa-clipper)
+
 # Europa Clipper
 
 > A Europa Clipper é uma sonda da NASA lançada em 14 de outubro de 2024 para avaliar se há condições para a vida sob a superfície de Europa, lua gelada de Júpiter. Após sobrevoar Marte em março de 2025 e receber assistência gravitacional da Terra em 3 de dezembro de 2026, a 2.006 milhas de altitude, a sonda deverá chegar a Júpiter em abril de 2030 e realizar quase 50 sobrevoos de Europa.
@@ -136,3 +138,6 @@ A entrada da Europa Clipper em órbita de Júpiter está prevista para abril de 
 ## Citar esta página
 
 Mimirwiki. "Europa Clipper." Versão 5c94a770, 2026-12-04. https://mimirwiki.com/pt/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/europa-clipper](https://mimirwiki.com/pt/wiki/europa-clipper)

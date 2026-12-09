@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/digital-euro](https://mimirwiki.com/de/wiki/digital-euro)
+
 # Digitaler Euro
 
 > Der digitale Euro ist eine Retail-Zentralbankwährung (CBDC), die von der Europäischen Zentralbank (EZB) und den nationalen Zentralbanken des Eurosystems vorbereitet wird, um das Bargeld im gesamten Euroraum zu ergänzen. Im Juli 2026 wählte die EZB 36 Zahlungsdienstleister für einen 12-monatigen technischen Pilotversuch aus, der in der zweiten Jahreshälfte 2027 beginnen soll; eine endgültige Ausgabe hängt von EU-Rechtsvorschriften ab.
@@ -127,3 +129,6 @@ Nein. Stand 27. November 2026 wurde weder eine endgültige Ausgabeentscheidung n
 ## Diese Seite zitieren
 
 Mimirwiki. "Digitaler Euro." Version 2a33a701, 2026-11-27. https://mimirwiki.com/de/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/digital-euro](https://mimirwiki.com/de/wiki/digital-euro)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/noreaster](https://mimirwiki.com/pt/wiki/noreaster)
+
 # Nor'easter
 
 > Um nor'easter é um ciclone extratropical costeiro de grande escala que se forma ao longo da costa leste dos EUA, batizado pelos seus ventos em sentido anti-horário que sopram fortemente de nordeste. Mais comum entre setembro e abril, uma única tempestade desse tipo pode combinar chuva costeira intensa, neve no interior, ventos danosos e alagamentos costeiros, como na previsão da NOAA para a tempestade costeira da semana de Ação de Graças de novembro de 2026.
@@ -115,3 +117,6 @@ Em 24 de novembro de 2026, a NOAA alertou para tempestades costeiras intensas co
 ## Citar esta página
 
 Mimirwiki. "Nor'easter." Versão e0bb8133, 2026-11-28. https://mimirwiki.com/pt/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/noreaster](https://mimirwiki.com/pt/wiki/noreaster)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dl-group
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dl-group](https://mimirwiki.com/zh/wiki/dl-group)
+
 # DL集团
 
 > DL集团是一家业务涵盖建筑与石油化工的韩国企业集团，在上市控股公司DL Holdings（DL）及DL E&C等独立运营子公司架构下运作。2026年11月30日，韩联社与《韩民族日报》报道称韩国雇佣劳动部已就DL E&C成套设备人员深夜被传唤的报道启动事实核查；截至2026年12月1日，尚无确认的调查结果或行政处罚。
@@ -118,3 +120,6 @@ DL Holdings在韩国金融监督院DART门户网站提交合并季度报告及�
 ## 引用本页
 
 Mimirwiki. "DL集团." 版本 d3e42ff8, 2026-12-01. https://mimirwiki.com/zh/wiki/dl-group
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dl-group](https://mimirwiki.com/zh/wiki/dl-group)

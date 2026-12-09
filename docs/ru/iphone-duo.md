@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/iphone-duo
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/iphone-duo](https://mimirwiki.com/ru/wiki/iphone-duo)
+
 # iPhone Duo
 
 > iPhone Duo является первым складным смартфоном Apple в формате книжки. Он представлен 9 сентября 2026 года, выпущен по всему миру 23 октября 2026 года, стартовая цена в США составляет 1 999 долларов. Устройство сочетает внешний экран-обложку Super Retina XDR диагональю 5,4 дюйма с внутренним OLED-дисплеем Super Retina XDR диагональю 7,6 дюйма с покрытием nano-texture, работает на чипе Apple A20 Pro и iOS 27.
@@ -114,3 +116,6 @@ iPhone Duo стартует с ценой 1 999 долларов в США пр�
 ## Цитировать эту страницу
 
 Mimirwiki. "iPhone Duo." Версия cede1327, 2026-11-28. https://mimirwiki.com/ru/wiki/iphone-duo
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/iphone-duo](https://mimirwiki.com/ru/wiki/iphone-duo)

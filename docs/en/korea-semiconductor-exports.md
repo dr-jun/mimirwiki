@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-semiconductor-exports](https://mimirwiki.com/wiki/korea-semiconductor-exports)
+
 # South Korea Semiconductor Exports
 
 > South Korea's semiconductor export statistics track customs-cleared chip shipments via Korea Customs Service 10-day and 20-day interim releases and monthly MOTIR provisional reports. On December 1, 2026, MOTIR reported November 2026 semiconductor exports hit a record $62.98 billion (+264.9% YoY), exceeding half (51.8%) of South Korea's record $121.64 billion monthly exports as cumulative 2026 exports topped $1.0518 trillion.
@@ -122,3 +124,6 @@ Korea Customs Service interim data released on November 23, 2026 showed cumulati
 ## Cite this page
 
 Mimirwiki. "South Korea Semiconductor Exports." Version 596e277c, 2026-12-01. https://mimirwiki.com/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-semiconductor-exports](https://mimirwiki.com/wiki/korea-semiconductor-exports)

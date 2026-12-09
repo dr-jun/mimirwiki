@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ja/wiki/amazon-transcribe-turbo)
+
 # Amazon Transcribe Turbo
 
 > 2026年11月25日に米国東部（オハイオ）リージョンでパブリックプレビューとして提供が始まった Amazon Transcribe Turbo は、バッチとストリーミングの両方で文字起こし精度と音声エージェントの応答性の向上を目指す。AWSは、バッチ処理でポルトガル語、フランス語、イタリア語、ドイツ語、スペイン語、アラビア語の単語誤りが約16%、中国語、日本語、韓国語の文字誤りが約6%減少したと報告している。ストリーミングのプレビューでは、英語と5つの欧州言語向けにセマンティック・ターンテイキングとランタイムASRヒントが追加された。
@@ -119,3 +121,6 @@ Turbo は、無音だけでなく意味と話し方に基づいて話者の発�
 ## このページを引用する
 
 Mimirwiki. "Amazon Transcribe Turbo." 版 27120511, 2026-11-29. https://mimirwiki.com/ja/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ja/wiki/amazon-transcribe-turbo)

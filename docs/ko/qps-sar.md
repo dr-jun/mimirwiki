@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qps-sar
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/qps-sar](https://mimirwiki.com/ko/wiki/qps-sar)
+
 # QPS-SAR 소형 지구관측 레이더 위성군
 
 > 특허받은 지름 3.6m 초경량 전개형 안테나와 9.6GHz X대역 레이더를 탑재한 QPS-SAR는 야간이나 구름·강우 상황에서도 스포트라이트 모드 기준 0.46m 해상도로 지표를 관측한다. iQPS는 2026년 11월 QPS-SAR-20 첫 영상 공개와 후속 발사를 이어가며 2028년 5월까지 24기, 2030년까지 추가 확충으로 평균 10분 간격 준실시간 관측망 구축을 목표로 하고 있다.
@@ -121,3 +123,6 @@ QPS-SAR-20(WADATSUMI-II)은 2026년 11월 3일 로켓랩 일렉트론으로 발�
 ## 이 문서 인용하기
 
 Mimirwiki. "QPS-SAR 소형 지구관측 레이더 위성군." 버전 e18d5a9e, 2026-11-29. https://mimirwiki.com/ko/wiki/qps-sar
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/qps-sar](https://mimirwiki.com/ko/wiki/qps-sar)

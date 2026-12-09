@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/prelude-9b
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/prelude-9b](https://mimirwiki.com/ru/wiki/prelude-9b)
+
 # Prelude 9B
 
 > Prelude 9B представляет собой плотную базовую языковую модель с открытым исходным кодом и 9,095 млрд параметров, выпущенную консорциумом OpenEuroLLM по лицензии Apache 2.0. Модель обучили на суперкомпьютере Leonardo центра CINECA примерно на 10 трлн токенов, охватывающих 35 языков с акцентом на европейские. Для дальнейшего дообучения опубликованы контрольные точки, обучающие данные, конфигурации и результаты оценки.
@@ -138,3 +140,6 @@ Prelude 9B представляет собой первую официальну
 ## Цитировать эту страницу
 
 Mimirwiki. "Prelude 9B." Версия b6e0f280, 2026-12-04. https://mimirwiki.com/ru/wiki/prelude-9b
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/prelude-9b](https://mimirwiki.com/ru/wiki/prelude-9b)

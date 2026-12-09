@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ru/wiki/korea-senior-physician-support-program)
+
 # Корейская программа поддержки врачей старшего возраста
 
 > Программа, управляемая MOHW и Центром поддержки врачей старшего возраста NMC, соединяет врачей в возрасте 60 лет и старше, соответствующих критериям клинического стажа, с региональными государственными медицинскими учреждениями. Соответствующие требованиям нанимающие организации могут подать отдельную заявку на субсидию на наем в размере 11 млн корейских вон в месяц на срок до 12 месяцев при полной занятости (не менее 30 часов в неделю). 2 декабря 2026 года MOHW и NMC провели симпозиум программы 2026 года для обзора ее работы после августовского обновления 2026 года онлайн-платформы подбора DoctorLink.
@@ -123,3 +125,6 @@ MOHW и NMC провели Симпозиум программы поддерж�
 ## Цитировать эту страницу
 
 Mimirwiki. "Корейская программа поддержки врачей старшего возраста." Версия 47fed4de, 2026-12-02. https://mimirwiki.com/ru/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ru/wiki/korea-senior-physician-support-program)

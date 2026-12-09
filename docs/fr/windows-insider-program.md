@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/windows-insider-program](https://mimirwiki.com/fr/wiki/windows-insider-program)
+
 # Programme Windows Insider
 
 > Le programme Windows Insider distribue des préversions de Windows 11 via l’application Paramètres dans les canaux Bêta, Expérimental, Release Preview et Expérimental (plateformes futures), répertoriés dans le Flight Hub de Microsoft Learn. Les fonctionnalités sont souvent activées progressivement et peuvent être modifiées ou retirées avant la sortie publique. Le 4 décembre 2026, Microsoft a publié cinq builds pour 26H2, 26H1 et les plateformes futures, dont une préversion de RDMA sur USB4 destinée aux développeurs.
@@ -123,3 +125,6 @@ Non. Les notes de publication de Microsoft précisent que les fonctionnalités t
 ## Citer cette page
 
 Mimirwiki. "Programme Windows Insider." Version 760f0f87, 2026-12-06. https://mimirwiki.com/fr/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/windows-insider-program](https://mimirwiki.com/fr/wiki/windows-insider-program)

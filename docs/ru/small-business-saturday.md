@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/small-business-saturday
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/small-business-saturday](https://mimirwiki.com/ru/wiki/small-business-saturday)
+
 # Small Business Saturday (суббота малого бизнеса)
 
 > Small Business Saturday: ежегодная американская кампания покупок в субботу после Дня благодарения, приходящаяся на 28 ноября 2026 года, призванная побуждать потребителей поддерживать независимые местные предприятия. Учреждена American Express в 2010 году и поддерживается Управлением малого бизнеса США (SBA) с 2011 года. Проходит между Черной пятницей и киберпонедельником в рамках праздничных покупок на выходных Дня благодарения.
@@ -117,3 +119,6 @@ Small Business Saturday приходится на 28 ноября 2026 года,
 ## Цитировать эту страницу
 
 Mimirwiki. "Small Business Saturday (суббота малого бизнеса)." Версия 427f8c3d, 2026-11-28. https://mimirwiki.com/ru/wiki/small-business-saturday
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/small-business-saturday](https://mimirwiki.com/ru/wiki/small-business-saturday)

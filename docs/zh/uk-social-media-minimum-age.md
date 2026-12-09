@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/uk-social-media-minimum-age](https://mimirwiki.com/zh/wiki/uk-social-media-minimum-age)
+
 # 英国社交媒体最低年龄规定
 
 > 2026年12月8日，英国数字、文化、媒体和体育部（DCMS）向议会提交法规草案，拟将英格兰、威尔士、苏格兰和北爱尔兰的社交媒体账号最低年龄提高至16岁。草案须经议会按肯定决议程序批准，核心义务预定于2027年5月26日生效，由英国通信管理局（Ofcom）依据《2023年在线安全法》执法。适用范围内的服务提供商须采用高效年龄核验（HEAA）和防规避措施，即时通信、教育和音乐流媒体应用获得豁免。法律责任由平台承担，儿童和家长无须承担该责任。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "英国社交媒体最低年龄规定." 版本 f0232f4c, 2026-12-09. https://mimirwiki.com/zh/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/uk-social-media-minimum-age](https://mimirwiki.com/zh/wiki/uk-social-media-minimum-age)

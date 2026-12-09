@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # القانون الأمريكي لتيسير تكاليف المعيشة ودعم الوظائف لعام 2026، بدعم من الحزبين
 
 > القانون الأمريكي لتيسير تكاليف المعيشة ودعم الوظائف لعام 2026، بدعم من الحزبين (H.R. 2347، BAAJA)، قانون اتحادي أمريكي بشأن التصاريح والطاقة وُقّع في 3 ديسمبر 2026. يعدّل قوانين السياسة البيئية الوطنية والمياه النظيفة والأنواع المهددة بالانقراض والطاقة الكهربائية الاتحادية والحفاظ على التراث التاريخي الوطني. ويحدد مهلة 150 يومًا لتقديم بعض الطعون القضائية، ويمدّد مدة تصاريح NPDES إلى 10 سنوات، ويضيف قواعد لتوزيع تكاليف خدمة مراكز البيانات بين مشتركي الكهرباء.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "القانون الأمريكي لتيسير تكاليف المعيشة ودعم الوظائف لعام 2026، بدعم من الحزبين." الإصدار 478855de, 2026-12-07. https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act)

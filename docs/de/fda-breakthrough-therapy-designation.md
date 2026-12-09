@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/de/wiki/fda-breakthrough-therapy-designation)
+
 # Breakthrough Therapy Designation der FDA
 
 > Die Breakthrough Therapy Designation ist ein 2012 durch Abschnitt 902 des FDASIA geschaffenes US-Verfahren zur beschleunigten Entwicklung und Prüfung von Arzneimitteln gegen schwerwiegende oder lebensbedrohliche Erkrankungen. Voraussetzung sind vorläufige klinische Daten, die auf eine erhebliche Verbesserung gegenüber der verfügbaren Therapie bei einem klinisch bedeutsamen Endpunkt hindeuten. Die Einstufung ermöglicht intensive Beratung durch die FDA und die Einbindung ihrer Führungsebene. Die Marktzulassung erfolgt gesondert.
@@ -125,3 +127,6 @@ Am 2. Dezember 2026 berichtete Targeted Oncology, dass die FDA der in Erprobung 
 ## Diese Seite zitieren
 
 Mimirwiki. "Breakthrough Therapy Designation der FDA." Version bae2f67b, 2026-12-03. https://mimirwiki.com/de/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/de/wiki/fda-breakthrough-therapy-designation)

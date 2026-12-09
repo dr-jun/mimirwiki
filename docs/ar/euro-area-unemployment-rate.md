@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate)
+
 # معدل البطالة في منطقة اليورو
 
 > معدل البطالة في منطقة اليورو مؤشر شهري ينشره يوروستات ويقيس، بعد التعديل الموسمي، نسبة العاطلين عن العمل الذين تتراوح أعمارهم بين 15 و74 عاماً من إجمالي القوى العاملة في الدول التي تستخدم اليورو، وفق معايير منظمة العمل الدولية. ووفق البيانات المنشورة في 2 ديسمبر 2026، ارتفع المعدل في أكتوبر 2026 إلى 6.6% (11.632 مليون شخص)، فيما استقر معدل الاتحاد الأوروبي ككل عند 6.2%.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "معدل البطالة في منطقة اليورو." الإصدار c246297c, 2026-12-03. https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate)

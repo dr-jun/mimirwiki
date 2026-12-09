@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/australia-digital-duty-of-care](https://mimirwiki.com/zh/wiki/australia-digital-duty-of-care)
+
 # 澳大利亚数字注意义务（Digital Duty of Care）
 
 > 澳大利亚数字注意义务是根据《2026年在线安全修正案（数字注意义务）法案》确立的法定框架，该法于2026年11月25日获议会通过。它要求网络平台、应用、游戏及AI聊天机器人主动减轻对用户的严重危害，违规罚款最高可达全球营业额的5%，御准后设有12个月的过渡期。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "澳大利亚数字注意义务（Digital Duty of Care）." 版本 0f5190ef, 2026-11-28. https://mimirwiki.com/zh/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/australia-digital-duty-of-care](https://mimirwiki.com/zh/wiki/australia-digital-duty-of-care)

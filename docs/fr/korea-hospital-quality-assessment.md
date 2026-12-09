@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/fr/wiki/korea-hospital-quality-assessment)
+
 # Évaluation de la qualité hospitalière en Corée du Sud
 
 > En Corée du Sud, le ministère de la Santé et du Bien-être classe les hôpitaux dans six domaines pour calculer les versements de soutien de l’assurance maladie nationale. La refonte approuvée le 3 décembre 2026, la première en 13 ans, prévoit dès 2028 des évaluations distinctes pour les hôpitaux généraux de niveau tertiaire (57 indicateurs) et les hôpitaux généraux (60), un recours accru à des seuils fixes et un renforcement de la prise en charge des cas graves et du rôle de pôle régional.
@@ -132,3 +134,6 @@ Selon le texte administratif du ministère de la Santé et du Bien-être, la dir
 ## Citer cette page
 
 Mimirwiki. "Évaluation de la qualité hospitalière en Corée du Sud." Version 7373d31e, 2026-12-03. https://mimirwiki.com/fr/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/fr/wiki/korea-hospital-quality-assessment)

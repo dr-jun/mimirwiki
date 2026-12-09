@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/glm-5-4](https://mimirwiki.com/ja/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4は、ソフトウェア開発、推論、エージェントによるタスク実行向けのZ.aiの旗艦マルチモーダル言語モデルである。GLM-5の28層を2回の反復で共有するLoop Transformerを採用し、100万トークンのコンテキスト、最大128Kトークンの出力、画像の直接入力に対応する。2026年12月3日時点で、Z.aiのAPI、ZCode、AutoClaw、Vercel AI Gateway、Mistral Cloudで利用できる。
@@ -122,3 +124,6 @@ Mistral Cloudは、Mistralのモデルと一部のサードパーティー製の
 ## このページを引用する
 
 Mimirwiki. "GLM-5.4." 版 7a30e85e, 2026-12-03. https://mimirwiki.com/ja/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/glm-5-4](https://mimirwiki.com/ja/wiki/glm-5-4)

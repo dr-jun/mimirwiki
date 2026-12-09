@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nano-banana-3
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/nano-banana-3](https://mimirwiki.com/de/wiki/nano-banana-3)
+
 # Nano Banana 3
 
 > Google DeepMind veröffentlichte Nano Banana 3 am 8. Dezember 2026 als Weiterentwicklung seiner Gemini-Bildmodelle. Das Modell kann einzelne Objekte anhand ihrer Position im Bild isolieren, Bilder ohne Ebenen in bearbeitbare Hintergrund-, Objekt- und Textebenen aufteilen, Farben anhand exakter Hexadezimalcodes ändern, Bilder mit transparentem Hintergrund exportieren, SVG-Dateien mit direkt bearbeitbarem Text ausgeben und Bilder auf bis zu 8K hochskalieren. Es wurde zeitgleich in der Gemini-App, in Google AI Studio, über die Gemini API, in Google Flow, in der Google-Suche, in Google Workspace (Google Pics, Google Drive, Google Präsentationen) sowie in Drittanbieterwerkzeugen unter anderem von Adobe und Figma eingeführt. Erzeugte Bilder enthalten SynthID-Wasserzeichen und C2PA Content Credentials.
@@ -118,3 +120,6 @@ Ja. In Gemini erzeugte Bilder enthalten digitale SynthID-Wasserzeichen und C2PA 
 ## Diese Seite zitieren
 
 Mimirwiki. "Nano Banana 3." Version 3dd4c56e, 2026-12-09. https://mimirwiki.com/de/wiki/nano-banana-3
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/nano-banana-3](https://mimirwiki.com/de/wiki/nano-banana-3)

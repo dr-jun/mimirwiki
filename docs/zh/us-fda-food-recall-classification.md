@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-fda-food-recall-classification](https://mimirwiki.com/zh/wiki/us-fda-food-recall-classification)
+
 # FDA食品召回分级
 
 > 依据21 CFR第7部分C分部，FDA将其监管的食品及其他产品的召回分为I级（有合理可能性造成严重健康后果或死亡）、II级（可能造成暂时性或经医疗可逆转的健康损害，或造成严重损害的可能性极低）和III级（不太可能造成不良健康后果）。
@@ -132,3 +134,6 @@ I级召回涉及有合理可能性造成严重不良健康后果或死亡的产�
 ## 引用本页
 
 Mimirwiki. "FDA食品召回分级." 版本 9e93dce0, 2026-12-07. https://mimirwiki.com/zh/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-fda-food-recall-classification](https://mimirwiki.com/zh/wiki/us-fda-food-recall-classification)

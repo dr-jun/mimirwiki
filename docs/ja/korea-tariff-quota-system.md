@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-tariff-quota-system](https://mimirwiki.com/ja/wiki/korea-tariff-quota-system)
+
 # 韓国の割当関税制度
 
 > 韓国の割当関税制度（関税法第71条）は、大統領令により、一定期間、輸入関税率を基本税率から最大40パーセントポイント引き下げ、または引き上げる。軽減税率は輸入全量、または所管省庁の推薦を要する数量枠内の輸入に適用される。政府は2026年12月2日、産業・国民生活関連の88品目を対象に、2027年1月1日から9,278億ウォンの関税負担軽減を行う案と、違反事業者を最長3年間、割当関税の推薦対象から除外する案を公表した。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の割当関税制度." 版 2399c545, 2026-12-06. https://mimirwiki.com/ja/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-tariff-quota-system](https://mimirwiki.com/ja/wiki/korea-tariff-quota-system)

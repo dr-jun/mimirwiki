@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/europa-clipper](https://mimirwiki.com/ko/wiki/europa-clipper)
+
 # 유로파 클리퍼 (Europa Clipper)
 
 > 유로파 클리퍼는 목성의 얼음 위성 유로파의 생명체 거주 가능 조건을 조사하기 위해 2024년 10월 14일 발사된 NASA 탐사선이다. 2025년 3월 화성 근접비행과 2026년 12월 3일 지구 상공 3,228km 중력 도움 비행을 마쳤으며, 2030년 4월 목성에 도착해 약 50회 유로파 근접비행을 수행할 예정이다.
@@ -136,3 +138,6 @@ NASA가 2026년 12월 3일 지구 중력 도움 비행 성공과 장비 교정 �
 ## 이 문서 인용하기
 
 Mimirwiki. "유로파 클리퍼 (Europa Clipper)." 버전 d76d5f8c, 2026-12-04. https://mimirwiki.com/ko/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/europa-clipper](https://mimirwiki.com/ko/wiki/europa-clipper)

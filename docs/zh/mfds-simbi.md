@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-simbi
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mfds-simbi](https://mimirwiki.com/zh/wiki/mfds-simbi)
+
 # MFDS SIMBI
 
 > MFDS SIMBI于2026年12月2日正式上线，依托2026年至2028年总预算223亿韩元的多年期项目建成，旨在同时服务监管审评人员与制药企业。对审评人员而言，SIMBI可对申报资料进行摘要和翻译、检索并比对历史审批记录，并依据良好审评规范（GRP）起草审评报告初稿，而最终科学判断仍由专业审评员作出。对申报企业而言，该系统提供提交前AI自检、法规检索以及原料药主文件（DMF）变更联动提醒。2026年初期覆盖新药及仿制药的质量与一致性审评，并计划于2028年前推广至全部药品审评领域。
@@ -123,3 +125,6 @@ MFDS在2026年至2028年期间为“药品AI审评及产业支持系统”项目
 ## 引用本页
 
 Mimirwiki. "MFDS SIMBI." 版本 77198d3e, 2026-12-02. https://mimirwiki.com/zh/wiki/mfds-simbi
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mfds-simbi](https://mimirwiki.com/zh/wiki/mfds-simbi)

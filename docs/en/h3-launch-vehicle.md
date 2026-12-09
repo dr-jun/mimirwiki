@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/h3-launch-vehicle](https://mimirwiki.com/wiki/h3-launch-vehicle)
+
 # H3 Launch Vehicle
 
 > The H3 Launch Vehicle is Japan's two-stage liquid-fueled flagship orbital rocket jointly developed by JAXA and Mitsubishi Heavy Industries (MHI) to succeed H-IIA and H-IIB. On November 20, 2026, JAXA and MHI agreed to transfer legal launch operator responsibility for H3-22 rockets with LE-9 Type 1A engines to MHI starting with Flight 11, scheduled for January 11, 2027.
@@ -123,3 +125,6 @@ No. The initial transfer covers only the H3-22 configuration using LE-9 Type 1A 
 ## Cite this page
 
 Mimirwiki. "H3 Launch Vehicle." Version 19f47bfe, 2026-11-27. https://mimirwiki.com/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/wiki/h3-launch-vehicle](https://mimirwiki.com/wiki/h3-launch-vehicle)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/nh-nonghyup-bank](https://mimirwiki.com/pt/wiki/nh-nonghyup-bank)
+
 # NH NongHyup Bank
 
 > O NH NongHyup Bank é um banco comercial sul-coreano constituído em 2 de março de 2012, por meio da cisão do negócio de crédito da Federação Nacional de Cooperativas Agrícolas, no âmbito do Grupo Financeiro NongHyup. Em 27 de novembro de 2026, a imprensa coreana informou que o banco recebeu o grau mais alto da certificação de qualidade de dados não estruturados da Coreia do Sul ('Classe A de tipo complexo') para dados de voz e texto prontos para IA.
@@ -119,3 +121,6 @@ No NH OPEN BUSINESS DAY 2026, realizado em 18 de novembro, o banco premiou a CGI
 ## Citar esta página
 
 Mimirwiki. "NH NongHyup Bank." Versão 2f206376, 2026-11-27. https://mimirwiki.com/pt/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/nh-nonghyup-bank](https://mimirwiki.com/pt/wiki/nh-nonghyup-bank)

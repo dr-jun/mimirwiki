@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age](https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age)
+
 # لوائح الحد الأدنى لسن استخدام وسائل التواصل الاجتماعي في المملكة المتحدة
 
 > في 8 ديسمبر 2026، قدّمت وزارة الشؤون الرقمية والثقافة والإعلام والرياضة البريطانية (DCMS) إلى البرلمان مشروع لوائح يرفع الحد الأدنى لسن امتلاك حسابات التواصل الاجتماعي إلى 16 عامًا في إنجلترا وويلز واسكتلندا وأيرلندا الشمالية. ومن المقرر أن يبدأ سريان الالتزامات الأساسية في 26 مايو 2027 بعد موافقة البرلمان الصريحة على المشروع، وأن تتولى أوفكوم (Ofcom) إنفاذها بموجب قانون السلامة على الإنترنت لعام 2023. ويجب على مقدّمي الخدمات المشمولة تطبيق تدابير عالية الفعالية للتحقق من العمر (HEAA) ومنع التحايل، فيما تُعفى تطبيقات المراسلة والتعليم وبث الموسيقى. وتقع المسؤولية القانونية على المنصات دون الأطفال أو أولياء الأمور.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "لوائح الحد الأدنى لسن استخدام وسائل التواصل الاجتماعي في المملكة المتحدة." الإصدار f9a7fec2, 2026-12-09. https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age](https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age)

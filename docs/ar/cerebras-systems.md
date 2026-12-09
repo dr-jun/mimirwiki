@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cerebras-systems
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cerebras-systems](https://mimirwiki.com/ar/wiki/cerebras-systems)
+
 # سيريبراس سيستمز (Cerebras Systems)
 
 > سيريبراس سيستمز (NASDAQ: CBRS) شركة لأشباه الموصلات وأنظمة الذكاء الاصطناعي مقرها سانيڤيل بولاية كاليفورنيا، وتُعرف بمعالجات Wafer-Scale Engine وأنظمة CS-3. في 1 ديسمبر 2026، أعلنت سيريبراس وإنفيديا عن تعاون يمتد لعدة سنوات يجمع بين رفوف NVIDIA GB300 NVL72 لمعالجة الطلبات المدخلة وأنظمة Cerebras CS-3 لتوليد الرموز، بتنسيق من NVIDIA Dynamo.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سيريبراس سيستمز (Cerebras Systems)." الإصدار ac889916, 2026-12-03. https://mimirwiki.com/ar/wiki/cerebras-systems
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cerebras-systems](https://mimirwiki.com/ar/wiki/cerebras-systems)

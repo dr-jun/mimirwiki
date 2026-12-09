@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/modexus-solutions
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/modexus-solutions](https://mimirwiki.com/zh/wiki/modexus-solutions)
+
 # Modexus Solutions
 
 > Modexus Solutions 总部位于威斯康星州拉辛市，前身为 Modine Manufacturing Company，为人工智能数据中心和商用暖通空调市场开发冷水机组、风冷及液冷系统。2026年12月8日至9日，三星电子签署正式合并协议，拟以每股267.35美元现金收购 Modexus 的全部股份，对应股权价值约145亿美元（DART 披露约144.6亿美元）。交易须获持有至少三分之二有表决权股份的股东批准及监管机构核准，预计于2027年年中完成。
@@ -120,3 +122,6 @@ Modexus Solutions 是一家总部位于威斯康星州的热管理公司，生�
 ## 引用本页
 
 Mimirwiki. "Modexus Solutions." 版本 e36d75bc, 2026-12-09. https://mimirwiki.com/zh/wiki/modexus-solutions
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/modexus-solutions](https://mimirwiki.com/zh/wiki/modexus-solutions)

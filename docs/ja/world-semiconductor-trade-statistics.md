@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ja/wiki/world-semiconductor-trade-statistics)
+
 # 世界半導体市場統計（WSTS）
 
 > 世界半導体市場統計（WSTS）は、1986年設立の非営利業界団体である。世界4地域の150超の製品カテゴリーを対象に、加盟する半導体企業から売上高と出荷数量の月次、四半期、年次データを直接収集し、春と秋に加盟企業の合意に基づく市場予測を公表する。2026年12月1日の秋季予測では、世界の半導体売上高を2026年に1兆8,000億米ドル（前年比127%増）、2027年に2兆6,000億米ドル（同44.1%増）と見込んだ。
@@ -125,3 +127,6 @@ Blue Bookなどの月次報告書は、加盟企業が提出した過去の出�
 ## このページを引用する
 
 Mimirwiki. "世界半導体市場統計（WSTS）." 版 ad0882ff, 2026-12-05. https://mimirwiki.com/ja/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ja/wiki/world-semiconductor-trade-statistics)

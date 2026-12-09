@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/form-10-q](https://mimirwiki.com/es/wiki/form-10-q)
+
 # Formulario 10-Q
 
 > El Formulario 10-Q es el informe trimestral que las empresas estadounidenses sujetas a 17 CFR §249.308a, §240.13a-13 y §240.15d-13 deben presentar por cada uno de los tres primeros trimestres del ejercicio fiscal. El cuarto trimestre no requiere un 10-Q separado. El plazo desde el cierre del trimestre es de 40 días para los declarantes acelerados y los grandes declarantes acelerados, y de 45 días para las demás entidades registradas. Los estados financieros intermedios generalmente no se auditan, pero el Reglamento S-X (§210.10-01(d)) exige que un contador público independiente los revise antes de su presentación.
@@ -123,3 +125,6 @@ El Formulario 10-Q cubre un solo trimestre intermedio e incluye estados financie
 ## Citar esta página
 
 Mimirwiki. "Formulario 10-Q." Versión bbd7e13e, 2026-12-04. https://mimirwiki.com/es/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/form-10-q](https://mimirwiki.com/es/wiki/form-10-q)

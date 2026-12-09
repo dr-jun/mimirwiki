@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/atmospheric-river](https://mimirwiki.com/fr/wiki/atmospheric-river)
+
 # Rivière atmosphérique
 
 > Une rivière atmosphérique (AR) est un couloir long et étroit qui transporte de fortes concentrations de vapeur d’eau des tropiques vers des latitudes plus élevées. Exprimé en équivalent d’eau liquide, son débit moyen est comparable à celui du Mississippi, et les systèmes les plus puissants peuvent atteindre jusqu’à 15 fois ce débit. À leur arrivée sur les terres, ils peuvent apporter des pluies et des chutes de neige bénéfiques ou provoquer de graves inondations.
@@ -123,3 +125,6 @@ Le 1er décembre 2026, une rivière atmosphérique de catégorie AR 1 à AR 2, a
 ## Citer cette page
 
 Mimirwiki. "Rivière atmosphérique." Version e7f82abf, 2026-12-03. https://mimirwiki.com/fr/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/atmospheric-river](https://mimirwiki.com/fr/wiki/atmospheric-river)

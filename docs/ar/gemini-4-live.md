@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/gemini-4-live
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/gemini-4-live](https://mimirwiki.com/ar/wiki/gemini-4-live)
+
 # Gemini 4 Live
 
 > Gemini 4 Live هو نموذج Google DeepMind للمحادثة الصوتية ومتعددة الوسائط في الوقت الفعلي. أُطلق في 2 ديسمبر 2026 بالتزامن مع نموذج Gemini 4 Live Translate المستقل. وتذكر غوغل أن زمن بدء إخراج الصوت يبلغ 0.39 ثانية، وتشمل الميزات مستويات تفكير قابلة للضبط وتحليلًا استباقيًا للفيديو وأكثر من 2,000 صوت مُعدّ مسبقًا، ضمن طرح يشمل Google AI Studio وواجهة Gemini Live API وتطبيق Gemini وSearch Live وAntigravity.
@@ -141,3 +143,6 @@ Gemini 4 Live هو مساعد محادثة متعدد الوسائط يعمل ب
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Gemini 4 Live." الإصدار f6e33ad5, 2026-12-03. https://mimirwiki.com/ar/wiki/gemini-4-live
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/gemini-4-live](https://mimirwiki.com/ar/wiki/gemini-4-live)

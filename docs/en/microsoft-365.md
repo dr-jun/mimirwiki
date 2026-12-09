@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/microsoft-365](https://mimirwiki.com/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 bundles Office apps with cloud services including Exchange Online and Teams. A public copy of Microsoft's 2026-11-20 Post Incident Report attributes the 2026-11-12 outage (EX1550543/MO1550821) to a latent Windows defect in Exchange Online gateway servers under combined maintenance, shifted Teams traffic, and peak load; service status can be checked in the Microsoft 365 admin center, on Microsoft's public service status page, or via @MSFT365status on X.
@@ -115,3 +117,6 @@ The public copy of the report lists CY26 Q4 and CY27 Q1 engineering actions incl
 ## Cite this page
 
 Mimirwiki. "Microsoft 365." Version 55c703ec, 2026-11-25. https://mimirwiki.com/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/wiki/microsoft-365](https://mimirwiki.com/wiki/microsoft-365)

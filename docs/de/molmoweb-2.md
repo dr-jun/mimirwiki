@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/molmoweb-2](https://mimirwiki.com/de/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > Das Allen Institute for AI (Ai2) veröffentlichte MolmoWeb 2 am 2. Dezember 2026 unter der Apache-2.0-Lizenz. Die visuellen Webagenten mit 4, 9 oder 27 Milliarden Parametern basieren auf den multimodalen Modellen Qwen3.5 und Qwen3.6. Das Training umfasst eine zweistufige überwachte Feinabstimmung und verstärkendes Lernen auf realen Websites. Modellgewichte, Datensätze, Trainingscode und Evaluierungswerkzeuge sind öffentlich verfügbar.
@@ -128,3 +130,6 @@ Ja. Ai2 veröffentlichte die Modellgewichte für 4B, 9B und 27B, Zwischenstände
 ## Diese Seite zitieren
 
 Mimirwiki. "MolmoWeb 2." Version ef3dc0dd, 2026-12-07. https://mimirwiki.com/de/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/molmoweb-2](https://mimirwiki.com/de/wiki/molmoweb-2)

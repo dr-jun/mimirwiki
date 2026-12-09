@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/iphone-duo
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/iphone-duo](https://mimirwiki.com/fr/wiki/iphone-duo)
+
 # iPhone Duo
 
 > L'iPhone Duo est le premier smartphone pliable de type livre d'Apple. Présenté le 9 septembre 2026 et commercialisé mondialement le 23 octobre 2026, il est proposé à partir de 1 999 $ US. Il associe un écran de couverture extérieur OLED Super Retina XDR de 5,4 pouces à un écran intérieur OLED Super Retina XDR de 7,6 pouces doté d'une finition nanotexturée, et fonctionne avec la puce Apple A20 Pro et iOS 27.
@@ -114,3 +116,6 @@ Oui. Outre les ventes débloquées dans les Apple Store, l'iPhone Duo est propos
 ## Citer cette page
 
 Mimirwiki. "iPhone Duo." Version 43d17732, 2026-11-28. https://mimirwiki.com/fr/wiki/iphone-duo
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/iphone-duo](https://mimirwiki.com/fr/wiki/iphone-duo)

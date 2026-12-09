@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/hi/wiki/korea-hospital-quality-assessment)
+
 # दक्षिण कोरिया में अस्पतालों की गुणवत्ता का मूल्यांकन
 
 > दक्षिण कोरिया का स्वास्थ्य एवं कल्याण मंत्रालय राष्ट्रीय स्वास्थ्य बीमा के सहायता भुगतान तय करने के लिए अस्पतालों को छह क्षेत्रों में ग्रेड देता है। 3 दिसंबर 2026 को सरकार ने 13 वर्षों में पहले व्यापक सुधार को मंजूरी दी। 2028 से तृतीयक सामान्य अस्पतालों का 57 और सामान्य अस्पतालों का 60 संकेतकों पर अलग-अलग मूल्यांकन होगा। योजना में तय मानकों पर आधारित मूल्यांकन की ओर बढ़ने, गंभीर रोगियों की देखभाल मजबूत करने और क्षेत्रीय केंद्रों के रूप में अस्पतालों की भूमिका बढ़ाने का प्रावधान है।
@@ -132,3 +134,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में अस्पतालों की गुणवत्ता का मूल्यांकन." संस्करण af0b8ae5, 2026-12-03. https://mimirwiki.com/hi/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/hi/wiki/korea-hospital-quality-assessment)

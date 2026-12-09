@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/federal-open-market-committee](https://mimirwiki.com/ja/wiki/federal-open-market-committee)
+
 # 連邦公開市場委員会
 
 > 連邦公開市場委員会（FOMC）は、公開市場操作を指揮し、フェデラルファンド金利の誘導目標範囲を設定する連邦準備制度の12名の委員会である。年8回の定例会合を開き、米連邦議会が法律で定めた雇用の最大化、物価の安定、適度な長期金利を目指す。
@@ -124,3 +126,6 @@ FOMCの定例会合の議事要旨は、政策決定日から3週間後に公表
 ## このページを引用する
 
 Mimirwiki. "連邦公開市場委員会." 版 90c41011, 2026-12-07. https://mimirwiki.com/ja/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/federal-open-market-committee](https://mimirwiki.com/ja/wiki/federal-open-market-committee)

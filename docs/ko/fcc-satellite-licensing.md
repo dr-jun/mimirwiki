@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fcc-satellite-licensing](https://mimirwiki.com/ko/wiki/fcc-satellite-licensing)
+
 # 미국 연방통신위원회 위성 허가 (FCC Satellite Licensing)
 
 > FCC는 위성 시스템의 신청서, 주파수 간섭 방지, 우주 잔해 경감 계획 및 배치 마일스톤을 심사해 조건부 허가를 부여한다. 2026년 11월 25일 FCC 우주국은 명령 DA 26-1273을 통해 SpaceX의 궤도 데이터센터 위성군('Starmind') 최대 100만 기에 대한 예비 Ka대역 관제(TT&C) 통신을 조건부 허가했으며, 첫 위성 발사 기한을 2033년 11월 25일로 설정했다.
@@ -117,3 +119,6 @@ DA 26-1273은 해당 Ka대역 사용을 비보호·비간섭 조건으로만 허
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 연방통신위원회 위성 허가 (FCC Satellite Licensing)." 버전 c97b2192, 2026-11-30. https://mimirwiki.com/ko/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fcc-satellite-licensing](https://mimirwiki.com/ko/wiki/fcc-satellite-licensing)

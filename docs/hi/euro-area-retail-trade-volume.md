@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/hi/wiki/euro-area-retail-trade-volume)
+
 # यूरो क्षेत्र का खुदरा व्यापार मात्रा सूचकांक
 
 > यूरो क्षेत्र का खुदरा व्यापार मात्रा सूचकांक यूरोस्टैट का मासिक माप है, जो कीमतों में बदलाव का असर हटाकर यूरो क्षेत्र और यूरोपीय संघ में वास्तविक खुदरा बिक्री की मात्रा दर्शाता है। 4 दिसंबर 2026 को प्रकाशित शुरुआती अनुमानों के अनुसार, अक्टूबर 2026 में मौसमी समायोजन के बाद खुदरा बिक्री की मात्रा पिछले महीने से यूरो क्षेत्र में 0.4% और यूरोपीय संघ में 0.3% बढ़ी। सालाना वृद्धि क्रमशः 0.1% और 0.7% रही।
@@ -127,3 +129,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरो क्षेत्र का खुदरा व्यापार मात्रा सूचकांक." संस्करण b0a9a8cf, 2026-12-04. https://mimirwiki.com/hi/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/hi/wiki/euro-area-retail-trade-volume)

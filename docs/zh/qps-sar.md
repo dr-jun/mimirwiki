@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qps-sar
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/qps-sar](https://mimirwiki.com/zh/wiki/qps-sar)
+
 # QPS-SAR
 
 > QPS-SAR 卫星采用获专利的 3.6 米轻型可展开抛物面天线和 9.6 GHz X 波段雷达，可昼夜穿透云层观测地球，聚束模式下的分辨率可达 0.46 米。继 QPS-SAR-20 和 QPS-SAR-19 等卫星于 2026 年发射后，iQPS 计划到 2028 年 5 月建成由 24 颗卫星组成的星座，并在 2030 年前进一步扩充，实现平均每 10 分钟一次的近实时观测。
@@ -121,3 +123,6 @@ QPS-SAR-20（WADATSUMI-II）于日本标准时间 2026 年 11 月 3 日搭乘火
 ## 引用本页
 
 Mimirwiki. "QPS-SAR." 版本 895161c0, 2026-11-29. https://mimirwiki.com/zh/wiki/qps-sar
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/qps-sar](https://mimirwiki.com/zh/wiki/qps-sar)

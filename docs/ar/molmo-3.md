@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/molmo-3](https://mimirwiki.com/ar/wiki/molmo-3)
+
 # Molmo 3
 
 > Molmo 3 عائلة مفتوحة من نماذج الرؤية واللغة، تضم نسختين بـ4 مليارات و8 مليارات معلمة. أصدرها معهد ألين للذكاء الاصطناعي (Ai2) في 3 ديسمبر 2026 بترخيص Apache 2.0. وتستخدم رؤوسًا مخصّصة لتحديد النقاط والتجزئة، وتدعم الإسناد البصري ثنائي وثلاثي الأبعاد، وتقدير العمق بوحدات مترية والمتجهات العمودية على الأسطح، والتتبّع في الفيديو، والاستدلال المكاني، إلى جانب الفهم العام للصور والفيديو.
@@ -133,3 +135,6 @@ Molmo 3 عائلة مفتوحة من نماذج الرؤية واللغة بنس
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Molmo 3." الإصدار 9901dffd, 2026-12-04. https://mimirwiki.com/ar/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/molmo-3](https://mimirwiki.com/ar/wiki/molmo-3)

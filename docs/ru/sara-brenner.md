@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/sara-brenner](https://mimirwiki.com/ru/wiki/sara-brenner)
+
 # Сара Бреннер
 
 > По состоянию на 7 декабря 2026 года FDA указывает Сару Бреннер, врача по профилактической медицине со степенями M.D. и M.P.H. и первого заместителя комиссара, как исполняющую обязанности комиссара. Она уже занимала этот пост с 24 января по 26 марта 2025 года и работала на руководящих должностях в сфере политики здравоохранения в FDA, Министерстве здравоохранения и социальных служб США, Белом доме и академических учреждениях.
@@ -123,3 +125,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Сара Бреннер." Версия 7fd5c67c, 2026-12-08. https://mimirwiki.com/ru/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/sara-brenner](https://mimirwiki.com/ru/wiki/sara-brenner)

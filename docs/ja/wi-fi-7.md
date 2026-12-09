@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wi-fi-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/wi-fi-7](https://mimirwiki.com/ja/wiki/wi-fi-7)
+
 # Wi-Fi 7（IEEE 802.11be）
 
 > Wi-Fi 7（IEEE 802.11be）は、320 MHzのチャネル帯域幅、複数の周波数帯を利用するマルチリンク動作、強化されたセキュリティを備えた無線LANの世代である。2026年11月26日、韓国の科学技術情報通信部は市・広域市のバス32,847台でのWi-Fi 7更新完了を発表し、バス1台あたりの月間データ量を330 GB、最低保証速度を100 Mbpsへ引き上げた。
@@ -122,3 +124,6 @@ Wi-Fi 7（IEEE 802.11be）は、最大チャネル帯域幅を320 MHzに倍増�
 ## このページを引用する
 
 Mimirwiki. "Wi-Fi 7（IEEE 802.11be）." 版 717d0d81, 2026-11-27. https://mimirwiki.com/ja/wiki/wi-fi-7
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/wi-fi-7](https://mimirwiki.com/ja/wiki/wi-fi-7)

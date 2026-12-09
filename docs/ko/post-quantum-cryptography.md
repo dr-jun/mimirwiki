@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/post-quantum-cryptography](https://mimirwiki.com/ko/wiki/post-quantum-cryptography)
+
 # 양자내성암호 (Post-Quantum Cryptography)
 
 > 양자내성암호(PQC)는 기존 컴퓨터와 미래 대규모 양자컴퓨터의 공격에 견디도록 설계한 암호화 및 전자서명 체계이다. 미국 NIST는 2024년 8월 FIPS 203(ML-KEM)·204(ML-DSA)·205(SLH-DSA) 표준을 확정하고 2026년 10월 전환 보고서 IR 8547을 발간했다. 2026년 12월 NIST는 PQC 표준의 안전성을 재확인하는 한편 취약 암호의 조기 종료 일정 개정을 예고했고, 오픈AI와 앤트로픽은 자체 전환 목표를 2027년 상반기로 앞당겼다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "양자내성암호 (Post-Quantum Cryptography)." 버전 6bf9e459, 2026-12-06. https://mimirwiki.com/ko/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/post-quantum-cryptography](https://mimirwiki.com/ko/wiki/post-quantum-cryptography)

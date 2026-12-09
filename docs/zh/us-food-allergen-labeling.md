@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-food-allergen-labeling](https://mimirwiki.com/zh/wiki/us-food-allergen-labeling)
+
 # 美国食品过敏原标签制度
 
 > 根据2004年《食品过敏原标签与消费者保护法》和2021年《FASTER 法案》，FDA 监管的预包装食品须在配料表或“含有”声明中标示九种主要食品过敏原：奶、蛋、鱼类、甲壳类水产品、树坚果、花生、小麦、大豆和芝麻。“可能含有”等提示由企业自愿标示。漏标过敏原会触发 FDA 监督下的召回。
@@ -123,3 +125,6 @@ Abdallah Candies 发现含有未标示核桃的坚果软糖被误标为原味巧
 ## 引用本页
 
 Mimirwiki. "美国食品过敏原标签制度." 版本 e3c02c57, 2026-11-30. https://mimirwiki.com/zh/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-food-allergen-labeling](https://mimirwiki.com/zh/wiki/us-food-allergen-labeling)

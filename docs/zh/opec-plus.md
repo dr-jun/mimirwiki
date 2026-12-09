@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/opec-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/opec-plus](https://mimirwiki.com/zh/wiki/opec-plus)
+
 # OPEC+
 
 > OPEC+是OPEC与非OPEC产油国依据2016年12月10日《合作宣言》建立的产油国联盟，通过部长级会议和每两月一次的JMMC协调原油产量。2026年11月29日，第42届部长级会议批准将最大可持续产能(MSC)评估作为2027年产量基准的参考，部分国家与独立顾问的进一步审查将持续至2027年3月底。
@@ -121,3 +123,6 @@ OPEC+重申了2016年《合作宣言》和JMMC每两月监督的授权，批准�
 ## 引用本页
 
 Mimirwiki. "OPEC+." 版本 1ea9fd9a, 2026-12-01. https://mimirwiki.com/zh/wiki/opec-plus
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/opec-plus](https://mimirwiki.com/zh/wiki/opec-plus)

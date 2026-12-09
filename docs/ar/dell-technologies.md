@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dell-technologies](https://mimirwiki.com/ar/wiki/dell-technologies)
+
 # ديل تكنولوجيز (Dell Technologies)
 
 > أعلنت ديل تكنولوجيز في 24 نوفمبر 2026 عن إيرادات قياسية للربع المالي الثالث من السنة المالية 2027 بلغت 54.9 مليار دولار أمريكي (بزيادة 103% على أساس سنوي)، مدفوعة بإيرادات مجموعة حلول البنية التحتية البالغة 42.0 مليار دولار أمريكي (بزيادة 198%) ومبيعات خوادم الذكاء الاصطناعي البالغة 22.0 مليار دولار أمريكي (بزيادة 291%)، مع رفع توقعات الإيرادات للسنة المالية 2027 كاملة إلى 202.0 مليار دولار أمريكي (بزيادة 78% على أساس سنوي)، إلى جانب متراكم طلبات ذكاء اصطناعي بقيمة 132.3 مليار دولار أمريكي.
@@ -111,3 +113,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ديل تكنولوجيز (Dell Technologies)." الإصدار 6c969102, 2026-11-26. https://mimirwiki.com/ar/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dell-technologies](https://mimirwiki.com/ar/wiki/dell-technologies)

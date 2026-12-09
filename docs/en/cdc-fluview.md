@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cdc-fluview
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cdc-fluview](https://mimirwiki.com/wiki/cdc-fluview)
+
 # CDC FluView
 
 > CDC FluView is the weekly influenza surveillance system operated by the U.S. Centers for Disease Control and Prevention (CDC). Through interactive dashboards and state-linked reporting, it tracks clinical laboratory test positivity, outpatient influenza-like illness (ILI) visits, laboratory-confirmed hospitalization rates (FluSurv-NET), and pediatric deaths. In its December 4, 2026 update covering Week 47 (ended November 28, 2026), CDC data showed rising flu activity nationwide, with about 5% of outpatient visits for flu-like illness and seasonal estimates of at least 6.4 million illnesses.
@@ -120,3 +122,6 @@ No. FluView is a public health surveillance reporting system showing population-
 ## Cite this page
 
 Mimirwiki. "CDC FluView." Version 209d5c29, 2026-12-05. https://mimirwiki.com/wiki/cdc-fluview
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cdc-fluview](https://mimirwiki.com/wiki/cdc-fluview)

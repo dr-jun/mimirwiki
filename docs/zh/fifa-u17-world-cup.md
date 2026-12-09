@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fifa-u17-world-cup](https://mimirwiki.com/zh/wiki/fifa-u17-world-cup)
+
 # FIFA U-17世界杯
 
 > FIFA U-17世界杯是国际足联举办的男子17岁及以下国家队年度足球赛事，采用扩军后的48支球队、104场比赛赛制。赛事于2026年11月19日至12月13日在卡塔尔举行，球队分为12个小组，每组前两名及8支最佳小组第三名晋级32强淘汰赛，国际足联已于11月27日确认32强对阵。
@@ -118,3 +120,6 @@ FIFA U-17世界杯是由国际足联主办的男子17岁及以下国家队国际
 ## 引用本页
 
 Mimirwiki. "FIFA U-17世界杯." 版本 4977a525, 2026-11-28. https://mimirwiki.com/zh/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fifa-u17-world-cup](https://mimirwiki.com/zh/wiki/fifa-u17-world-cup)

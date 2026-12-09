@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fda-baa-program](https://mimirwiki.com/zh/wiki/fda-baa-program)
+
 # FDA 广泛机构公告
 
 > 美国食品药品监督管理局通过广泛机构公告，依据 FAR 第 35.016 条开展同行评审或科学评审，以竞争方式向外部企业、高校和研究机构授予监管科学基础与应用研发合同。FDA 将 2027 财年 BAA 说明会定于 2026 年 12 月 8 日美国东部标准时间下午 1 时举行，介绍各中心的研究重点和合同申请流程。
@@ -124,3 +126,6 @@ FDA 将 2027 财年 BAA 说明会定于 2026 年 12 月 8 日美国东部标准�
 ## 引用本页
 
 Mimirwiki. "FDA 广泛机构公告." 版本 37f7d4e7, 2026-12-08. https://mimirwiki.com/zh/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fda-baa-program](https://mimirwiki.com/zh/wiki/fda-baa-program)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cdc-fluview
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/cdc-fluview](https://mimirwiki.com/es/wiki/cdc-fluview)
+
 # CDC FluView
 
 > CDC FluView es el sistema semanal de vigilancia de la influenza de los CDC de Estados Unidos. Mediante paneles interactivos e informes vinculados a los estados, registra la positividad de las pruebas de laboratorio clínico, las consultas ambulatorias por enfermedad similar a la influenza (ILI), las tasas de hospitalización por influenza confirmada en laboratorio (FluSurv-NET) y las muertes pediátricas. La actualización del 4 de diciembre de 2026, correspondiente a la semana 47, que terminó el 28 de noviembre, mostró un aumento de la actividad de la influenza en todo el país. Alrededor del 5 % de las consultas ambulatorias fueron por síntomas gripales y se estimaron al menos 6,4 millones de casos en lo que iba de temporada.
@@ -120,3 +122,6 @@ No. FluView es un sistema de informes de vigilancia de salud pública que muestr
 ## Citar esta página
 
 Mimirwiki. "CDC FluView." Versión 2956af79, 2026-12-05. https://mimirwiki.com/es/wiki/cdc-fluview
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/cdc-fluview](https://mimirwiki.com/es/wiki/cdc-fluview)

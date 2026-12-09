@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/zh/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # 《饥饿游戏：曙光的收割》（The Hunger Games: Sunrise on the Reaping）
 
 > 《饥饿游戏：曙光的收割》于2026年11月20日在北美院线上映，是《饥饿游戏》电影系列的第六部，也是第二部前传。影片聚焦第50届饥饿游戏中的年轻海米奇·阿伯纳西（Haymitch Abernathy，由约瑟夫·扎达饰演），时间设定早于原系列24年。首周末北美票房估计为1.2亿美元，全球估计为2.25亿美元。
@@ -112,3 +114,6 @@ TheWrap报道称，影片在北美4,018个影院的首映票房达1.2亿美元�
 ## 引用本页
 
 Mimirwiki. "《饥饿游戏：曙光的收割》（The Hunger Games: Sunrise on the Reaping）." 版本 78a70ce8, 2026-11-25. https://mimirwiki.com/zh/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/zh/wiki/the-hunger-games-sunrise-on-the-reaping)

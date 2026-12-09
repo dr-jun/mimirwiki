@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/united-fidelity-bank](https://mimirwiki.com/zh/wiki/united-fidelity-bank)
+
 # United Fidelity Bank
 
 > United Fidelity Bank, F.S.B.是一家总部位于印第安纳州埃文斯维尔、资产约59亿美元的联邦特许储蓄银行。2026年11月27日，该行被OCC关闭，FDIC被指定为接管人。根据购买与承接协议，第一公民银行信托公司承接了几乎全部存款和资产，并将全部22家分行以First Citizens网点重新开业。
@@ -118,3 +120,6 @@ FDIC估计，United Fidelity Bank此次倒闭对存款保险基金（DIF）造�
 ## 引用本页
 
 Mimirwiki. "United Fidelity Bank." 版本 5ab4a87a, 2026-11-28. https://mimirwiki.com/zh/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/united-fidelity-bank](https://mimirwiki.com/zh/wiki/united-fidelity-bank)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-digital-services-act](https://mimirwiki.com/ja/wiki/eu-digital-services-act)
+
 # EUデジタルサービス法
 
 > EUデジタルサービス法（DSA）は、オンライン仲介事業者や大規模プラットフォームに透明性の確保、報告、システミックリスクの管理を義務付けるEU規則である。違反が確定した場合の制裁金は、全世界の年間売上高の最大6％。2026年12月3日、欧州委員会は、FacebookとInstagramの詐欺広告を巡り、MetaがDSAに違反したとの暫定見解を示した。
@@ -126,3 +128,6 @@ EUデジタルサービス法は、EU加盟27か国すべてのオンライン�
 ## このページを引用する
 
 Mimirwiki. "EUデジタルサービス法." 版 a6d9142a, 2026-12-04. https://mimirwiki.com/ja/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-digital-services-act](https://mimirwiki.com/ja/wiki/eu-digital-services-act)

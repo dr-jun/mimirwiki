@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/exoplanet-transit-method](https://mimirwiki.com/ru/wiki/exoplanet-transit-method)
+
 # Метод транзитов экзопланет
 
 > Метод транзитов экзопланет обнаруживает кандидатов в планеты за пределами Солнечной системы по периодическому ослаблению блеска звезды, когда проходящая перед ней планета перекрывает часть света. Используемые миссиями NASA Kepler и TESS транзитные сигналы требуют последующего анализа, чтобы исключить ложные срабатывания. В ноябре 2026 года OpenAI сообщила, что любительские поиски отметили более 200 сигналов Kepler и 49 отдельных кандидатов.
@@ -120,3 +122,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Метод транзитов экзопланет." Версия 01c9c37d, 2026-11-28. https://mimirwiki.com/ru/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/exoplanet-transit-method](https://mimirwiki.com/ru/wiki/exoplanet-transit-method)

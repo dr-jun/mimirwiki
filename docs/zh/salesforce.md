@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/salesforce](https://mimirwiki.com/zh/wiki/salesforce)
+
 # Salesforce
 
 > Salesforce, Inc.（纽约证券交易所股票代码：CRM）是一家美国云软件公司，提供客户关系管理（CRM）、数据分析、协作和 AI 智能体产品，包括 Agentforce、Slack、Tableau 和 Informatica。截至 2026 年 7 月 31 日的 2027 财年第二季度，Salesforce 营收为 113 亿美元。同年 11 月 30 日，公司在 AWS re:Invent 大会上宣布新增与 AWS 的数据及 AI 工作流集成。
@@ -123,3 +125,6 @@ Salesforce 是一家企业云软件公司，为销售、客户服务、营销和
 ## 引用本页
 
 Mimirwiki. "Salesforce." 版本 1518f78c, 2026-11-30. https://mimirwiki.com/zh/wiki/salesforce
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/salesforce](https://mimirwiki.com/zh/wiki/salesforce)

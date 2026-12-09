@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/indonesian-rainy-season](https://mimirwiki.com/it/wiki/indonesian-rainy-season)
+
 # Stagione delle piogge in Indonesia
 
 > La stagione delle piogge in Indonesia è il periodo monsonico in cui si concentrano le precipitazioni. L’inizio e l’intensità variano da un’isola all’altra. Nel bollettino del 3 dicembre 2026 per la settimana dal 4 al 10 dicembre, la BMKG ha stimato che la stagione fosse iniziata nel 41,3% del territorio e ha segnalato precipitazioni fino a 216 mm al giorno nel Kalimantan occidentale. Il 4 dicembre 2026 la BNPB ha registrato inondazioni e fenomeni meteorologici estremi in sette province.
@@ -131,3 +133,6 @@ Il rapporto giornaliero della BNPB del 4 dicembre 2026 ha segnalato inondazioni 
 ## Cita questa pagina
 
 Mimirwiki. "Stagione delle piogge in Indonesia." Versione f039a680, 2026-12-04. https://mimirwiki.com/it/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/indonesian-rainy-season](https://mimirwiki.com/it/wiki/indonesian-rainy-season)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-security-clearance](https://mimirwiki.com/hi/wiki/us-security-clearance)
+
 # अमेरिकी सुरक्षा मंजूरी
 
 > अमेरिकी सुरक्षा मंजूरी कार्यकारी आदेश 12968 के तहत संघीय सरकार का विवेकाधीन पात्रता निर्धारण है। यह जानने की आवश्यकता के आधार पर गोपनीय, गुप्त या अति गुप्त सूचना तक पहुँच की अनुमति देता है। ठेकेदारों की पहुँच 32 CFR के भाग 2004 के तहत राष्ट्रीय औद्योगिक सुरक्षा कार्यक्रम (NISP) से विनियमित होती है। दिसंबर 2026 में रॉयटर्स ने बताया कि NSA निजी क्षेत्र में कृत्रिम बुद्धिमत्ता (AI) से जुड़े संवेदनशील कूटलेखन कार्य के लिए सुरक्षा मंजूरी अनिवार्य करने पर विचार कर रही थी। कोई औपचारिक नियम लागू नहीं किया गया है।
@@ -123,3 +125,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अमेरिकी सुरक्षा मंजूरी." संस्करण 4cbd49a4, 2026-12-08. https://mimirwiki.com/hi/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-security-clearance](https://mimirwiki.com/hi/wiki/us-security-clearance)

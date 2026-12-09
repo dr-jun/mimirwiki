@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/grand-theft-auto-vi](https://mimirwiki.com/ja/wiki/grand-theft-auto-vi)
+
 # グランド・セフト・オートVI
 
 > 2026年11月19日にPlayStation 5およびXbox Series X|S向けに全世界で発売された『グランド・セフト・オートVI』は、発売初日の小売売上高37億9,000万ドルおよび事前販売本数3,250万本を記録し、あらゆるエンターテインメント媒体における世界の興行記録を塗り替えた。価格はスタンダードエディションが79.99ドル、アルティメットエディションが99.99ドルで、2026年6月の予約受付開始やNetflixでの約30分間のゲームプレイ特別番組「An Extended Look」を含む大規模なマーケティングキャンペーンを経て、発売時にMetacriticスコア99を獲得した。
@@ -134,3 +136,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "グランド・セフト・オートVI." 版 0adc729a, 2026-11-24. https://mimirwiki.com/ja/wiki/grand-theft-auto-vi
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/grand-theft-auto-vi](https://mimirwiki.com/ja/wiki/grand-theft-auto-vi)

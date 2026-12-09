@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ru/wiki/korea-heritage-place-regeneration)
+
 # Возрождение территорий культурного наследия в Южной Корее
 
 > Управление культурного наследия Республики Корея планирует к 2031 году отобрать 10 территорий и предоставить каждой двухлетнюю поддержку в планировании, сохранении наследия и разработке туристических программ. 8 декабря 2026 года ведомство объявило первые три территории, которые получат поддержку в 2027–2028 годах: окрестности курганов Чисан-дон в Корёне, историко-культурную зону Нового времени во Внутреннем порту Кунсана и район павильона Ённамну в Миряне.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Возрождение территорий культурного наследия в Южной Корее." Версия 1d5ff43f, 2026-12-08. https://mimirwiki.com/ru/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ru/wiki/korea-heritage-place-regeneration)

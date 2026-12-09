@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/sipearl-rhea1](https://mimirwiki.com/wiki/sipearl-rhea1)
+
 # SiPearl Rhea1
 
 > SiPearl Rhea1 is Europe's first-generation high-performance server CPU, fabricated on TSMC's N6 process with 61 billion transistors, 80 Arm Neoverse V1 cores, 4 in-package HBM stacks, 4 DDR5 channels, and 104 PCIe Gen5 lanes. In September 2026, SiPearl delivered the first Rhea1 CPUs to Bull for integration into Europe's JUPITER supercomputer, and on December 3, 2026 SiPearl and Dutch startup Axelera AI unveiled a sovereign European AI server pairing Rhea1 CPUs with four PCIe Europa AI accelerators.
@@ -123,3 +125,6 @@ No. As of December 6, 2026, independent performance and power validation results
 ## Cite this page
 
 Mimirwiki. "SiPearl Rhea1." Version b3b166d6, 2026-12-06. https://mimirwiki.com/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/wiki/sipearl-rhea1](https://mimirwiki.com/wiki/sipearl-rhea1)

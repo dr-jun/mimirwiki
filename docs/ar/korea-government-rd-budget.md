@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-government-rd-budget](https://mimirwiki.com/ar/wiki/korea-government-rd-budget)
+
 # ميزانية حكومة كوريا الجنوبية للبحث والتطوير
 
 > ميزانية حكومة كوريا الجنوبية للبحث والتطوير هي خطة التمويل الوطنية السنوية للبحث والتطوير العام في مختلف الوزارات. في 2 ديسمبر 2026، أقرت الجمعية الوطنية 39.4 تريليون وون لعام 2027، منها 33.7 تريليون وون للبرامج الرئيسية و5.7 تريليون وون للبرامج العامة، بزيادة 11.0% عن عام 2026. وتنفصل هذه الميزانية عن ميزانية وزارة العلوم وتكنولوجيا المعلومات والاتصالات البالغة 29.73 تريليون وون.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ميزانية حكومة كوريا الجنوبية للبحث والتطوير." الإصدار 5f9cf7f5, 2026-12-03. https://mimirwiki.com/ar/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-government-rd-budget](https://mimirwiki.com/ar/wiki/korea-government-rd-budget)

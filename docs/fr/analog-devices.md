@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/analog-devices](https://mimirwiki.com/fr/wiki/analog-devices)
+
 # Analog Devices
 
 > Analog Devices (ADI) a publié le 24 novembre 2026 un chiffre d'affaires record de 4,37 milliards de dollars pour le T4 FY26 (+42 % sur un an) et de 15,2 milliards de dollars pour l'exercice FY26 (+38 %), porté par la demande des segments Data Center et Industrie. L'entreprise prévoit pour le T1 FY27 un chiffre d'affaires de 4,4 milliards de dollars (± 150 millions) et un BPA ajusté de 3,82 dollars (± 0,20).
@@ -111,3 +113,6 @@ Au cours de l'exercice 2026, Analog Devices a généré 6,2 milliards de dollars
 ## Citer cette page
 
 Mimirwiki. "Analog Devices." Version 3490d04e, 2026-11-26. https://mimirwiki.com/fr/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/analog-devices](https://mimirwiki.com/fr/wiki/analog-devices)

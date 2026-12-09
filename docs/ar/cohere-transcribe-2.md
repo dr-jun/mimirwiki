@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cohere-transcribe-2](https://mimirwiki.com/ar/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > أصدرت Cohere عائلة نماذج التعرّف على الكلام Cohere Transcribe 2 في 7 ديسمبر 2026 بترخيص Apache 2.0، بنسخة أساسية بملياري معلمة (cohere-transcribe-2.0) ونسخة Nano بـ450 مليون معلمة (cohere-transcribe-2.0-nano). يفرّغ كلا النموذجين الكلام في 14 لغة منها الكورية، ويولّدان طوابع زمنية للكلمات بدقة 10 مللي ثانية من عملية الترميز نفسها، ويتيحان التفريغ الحرفي أو المنقّح. ووفقًا لـCohere، بلغ معدل الخطأ على مستوى الكلمات (WER) بالإنجليزية 4.39% للنموذج الأساسي و5.22% لنموذج Nano.
@@ -119,3 +121,6 @@ Cohere Transcribe 2 عائلة نماذج مفتوحة الأوزان للتعر
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Cohere Transcribe 2." الإصدار e2a1435f, 2026-12-08. https://mimirwiki.com/ar/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cohere-transcribe-2](https://mimirwiki.com/ar/wiki/cohere-transcribe-2)

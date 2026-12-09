@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/chatgpt](https://mimirwiki.com/ja/wiki/chatgpt)
+
 # ChatGPT
 
 > ChatGPTはOpenAIが開発し、2022年11月30日に公開した対話型AIアプリケーションである。2026-11-23時点で、ウェブ、デスクトップ、モバイルの各クライアントにおいて、チャット、ウェブ検索、文書やスプレッドシート作業を行うChatGPT Work、およびコーディングエージェントのCodexを統合して提供している。OpenAIはFree、Go、Plus、3段階のPro、Business、Enterprise、Eduの各プランを展開している。
@@ -207,3 +209,6 @@ OpenAIは2022年11月30日に、Azure AIスーパーコンピューティング�
 ## このページを引用する
 
 Mimirwiki. "ChatGPT." 版 e6d52182, 2026-11-28. https://mimirwiki.com/ja/wiki/chatgpt
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/chatgpt](https://mimirwiki.com/ja/wiki/chatgpt)

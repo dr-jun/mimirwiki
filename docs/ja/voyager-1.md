@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/voyager-1](https://mimirwiki.com/ja/wiki/voyager-1)
+
 # ボイジャー1号（Voyager 1）
 
 > ボイジャー1号は、1977年に打ち上げられ、木星と土星を探査した後、2012年8月に恒星間空間へ突入したNASAの宇宙探査機である。2026年11月18日10時16分07秒（UTC）、地球から1光日（約161億マイル、259億キロメートル）の距離に到達し、人類製の物体として初めてこの距離に達した。NASAは2026年11月19日、搬送波信号と軌道計算によってこれを確認した。
@@ -129,3 +131,6 @@ NASAの最新の更新（2026年11月25日確認）では、解決は発表さ�
 ## このページを引用する
 
 Mimirwiki. "ボイジャー1号（Voyager 1）." 版 da8c762a, 2026-11-25. https://mimirwiki.com/ja/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/voyager-1](https://mimirwiki.com/ja/wiki/voyager-1)

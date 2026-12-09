@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/minimal-fab](https://mimirwiki.com/ja/wiki/minimal-fab)
+
 # ミニマルファブ
 
 > ミニマルファブは、幅30 cmの標準化装置間で直径12.5 mmのウェハーを密閉容器で搬送し、局所的な清浄環境で処理する。大型工場のようなクリーンルームを必要とせず、設備投資額は従来の約1,000分の1である。産総研が2007年から開発し、2019年にJAXAと1,000トランジスタ級の集積回路の製造・動作を実証した。2026年11月には、全国での半導体教育に向けて、トラック搭載型のmobileFabが発表された。
@@ -122,3 +124,6 @@ mobileFabは、ミニマルファブ推進機構が開発したトラック搭�
 ## このページを引用する
 
 Mimirwiki. "ミニマルファブ." 版 b8f0c3cc, 2026-11-29. https://mimirwiki.com/ja/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/minimal-fab](https://mimirwiki.com/ja/wiki/minimal-fab)

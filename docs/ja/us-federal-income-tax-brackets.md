@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets)
+
 # 米国連邦個人所得税の税率区分
 
 > 米国の連邦所得税は累進課税方式を採用しており、各限界税率は該当する区分内の課税所得にのみ適用される。IRSは2026年11月5日、歳入手続規則2026-35（Revenue Procedure 2026-35）を公表し、原則として2028年に申告する2027課税年のインフレ調整額を定めた。2027年の標準控除額は、単身申告で16,600ドル、夫婦合算申告で33,200ドル、世帯主申告で24,925ドルに引き上げられる。最高限界税率の37%は、単身申告では課税所得の661,375ドルを超える部分、夫婦合算申告では793,650ドルを超える部分に適用される。
@@ -124,3 +126,6 @@ IRSは2027課税年の標準控除額を、夫婦合算申告では33,200ドル�
 ## このページを引用する
 
 Mimirwiki. "米国連邦個人所得税の税率区分." 版 c4e7e8d3, 2026-12-09. https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets)

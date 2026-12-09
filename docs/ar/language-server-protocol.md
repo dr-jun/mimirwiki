@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/language-server-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/language-server-protocol](https://mimirwiki.com/ar/wiki/language-server-protocol)
+
 # بروتوكول خادم اللغة (LSP)
 
 > بروتوكول خادم اللغة (LSP) معيار قائم على JSON-RPC 2.0 وضعته مايكروسوفت وريد هات وCodenvy عام 2016 لفصل أدوات لغات البرمجة عن محررات الشيفرة وبيئات التطوير المتكاملة بعينها. ويتيح فصل المحرر، بوصفه عميلاً، عن عملية التحليل المستقلة، التي ينفذها خادم اللغة، والتفاوض على الإمكانات عند التهيئة استخدام خادم واحد مثل clangd مع عدة محررات. الإصدار 3.18، المؤرخ في 4 يونيو 2026، هو أحدث مواصفة منشورة.
@@ -121,3 +123,6 @@ clangd، التابع لمشروع LLVM، خادم لغة بارز مفتوح ا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بروتوكول خادم اللغة (LSP)." الإصدار c57c4771, 2026-12-04. https://mimirwiki.com/ar/wiki/language-server-protocol
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/language-server-protocol](https://mimirwiki.com/ar/wiki/language-server-protocol)

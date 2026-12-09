@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/wiki/us-nonitemizer-charitable-deduction)
+
 # U.S. Nonitemizer Charitable Deduction
 
 > Enacted on July 4, 2025, under Public Law 119-21 (Section 70424, Working Families Tax Cuts) and effective beginning with tax year 2026 (returns filed in 2027), the provision permits non-itemizing taxpayers to deduct up to $1,000 in qualifying cash contributions ($2,000 for married couples filing jointly). Noncash donations do not qualify, and 26 U.S.C. section 170(p) excludes contributions to section 509(a)(3) supporting organizations and donor-advised funds. In a November 10, 2026 reminder (IR-2026-135), the IRS urged taxpayers to retain donation records for 2026 giving.
@@ -121,3 +123,6 @@ The IRS advises keeping receipts, canceled checks, bank records, or written char
 ## Cite this page
 
 Mimirwiki. "U.S. Nonitemizer Charitable Deduction." Version ed4deb0c, 2026-12-02. https://mimirwiki.com/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/wiki/us-nonitemizer-charitable-deduction)

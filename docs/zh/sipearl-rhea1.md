@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/sipearl-rhea1](https://mimirwiki.com/zh/wiki/sipearl-rhea1)
+
 # SiPearl Rhea1
 
 > SiPearl Rhea1 是欧洲第一代高性能服务器 CPU，采用台积电 N6 工艺，集成 610 亿个晶体管、80 个 Arm Neoverse V1 核心、4 个封装内 HBM 堆栈、4 个 DDR5 通道和 104 条 PCIe Gen5 通道。2026 年 9 月，SiPearl 向 Bull 交付首批 Rhea1 CPU，用于欧洲 JUPITER 超级计算机。12 月 3 日，SiPearl 与荷兰初创公司 Axelera AI 发布了一款欧洲主权 AI 服务器，搭载 Rhea1 CPU 和 4 个 Europa PCIe AI 加速器。
@@ -123,3 +125,6 @@ Rhea1 作为 80 核 Arm 主机 CPU，负责管理系统内存（HBM 和 DDR5）�
 ## 引用本页
 
 Mimirwiki. "SiPearl Rhea1." 版本 35cf7cbb, 2026-12-06. https://mimirwiki.com/zh/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/sipearl-rhea1](https://mimirwiki.com/zh/wiki/sipearl-rhea1)

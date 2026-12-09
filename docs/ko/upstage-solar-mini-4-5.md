@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5)
+
 # 업스테이지 Solar Mini 4.5
 
 > 2026년 11월 23일 프리뷰(당시 35B/3B 표기) 공개 이후 12월 3일 정식 버전(solar-mini-4-5-261203)으로 전환되었다. 공식 GA 문서 사양은 총 34B·활성 3B 파라미터, 512K 컨텍스트(OpenRouter 524K), 최대 출력 128K, 2026년 8월 지식 기준일, 영어·한국어·일본어 지원이다. solar-mini-4-5-preview와 solar-mini-4 별칭은 solar-mini-4-5-261203으로 자동 라우팅되며, 고정 ID인 solar-mini-4-260922는 2026년 12월 30일(KST) 완전 종료 전까지 직접 호출할 수 있다. 12월 15일(UTC)까지 90% 할인(100만 토큰당 입력 $0.01, 출력 $0.04)이 적용된다.
@@ -116,3 +118,6 @@ Solar Mini 4.5의 정가는 100만 토큰당 입력 0.10달러, 출력 0.40달�
 ## 이 문서 인용하기
 
 Mimirwiki. "업스테이지 Solar Mini 4.5." 버전 25175aaf, 2026-12-07. https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5)

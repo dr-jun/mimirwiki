@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/atlantic-hurricane-season](https://mimirwiki.com/pt/wiki/atlantic-hurricane-season)
+
 # Temporada de furacões no Atlântico
 
 > A temporada de furacões no Atlântico ocorre oficialmente de 1º de junho a 30 de novembro, com média climatológica pela NOAA de 14 tempestades nomeadas, 7 furacões e 3 furacões maiores. Influenciada por um El Niño muito forte, a temporada atlântica de 2026 encerrou-se em 30 de novembro de 2026 abaixo do normal, com 10 tempestades nomeadas e 1 furacão (o furacão maior Isaias com ventos máximos de 120 mph), frente à previsão de agosto da NOAA de 7 a 13 tempestades nomeadas.
@@ -123,3 +125,6 @@ Após o encerramento da temporada em 30 de novembro, o Centro Nacional de Furac�
 ## Citar esta página
 
 Mimirwiki. "Temporada de furacões no Atlântico." Versão a267ee2f, 2026-12-01. https://mimirwiki.com/pt/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/atlantic-hurricane-season](https://mimirwiki.com/pt/wiki/atlantic-hurricane-season)

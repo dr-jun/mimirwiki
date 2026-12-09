@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/gptbot](https://mimirwiki.com/ru/wiki/gptbot)
+
 # GPTBot
 
 > К концу 2026 года GPTBot представляется в заголовке User-Agent как GPTBot/1.4 (+https://openai.com/gptbot). Для проверки подлинности запросов OpenAI публикует диапазоны исходящих IPv4-адресов на openai.com/gptbot.json (18 блоков CIDR на 22 сентября 2026 года). Владельцы сайтов могут через robots.txt (RFC 9309) запретить GPTBot сбор данных для обучения моделей и одновременно разрешить доступ OAI-SearchBot (39 блоков IPv4), чтобы страницы оставались видимыми в поиске ChatGPT. В IETF также разрабатываются стандарты AI Preferences (aipref) и криптографических подписей Web Bot Auth.
@@ -142,3 +144,6 @@ ChatGPT-User (ChatGPT-User/1.0) срабатывает, когда пользо�
 ## Цитировать эту страницу
 
 Mimirwiki. "GPTBot." Версия f01a37fa, 2026-11-24. https://mimirwiki.com/ru/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/gptbot](https://mimirwiki.com/ru/wiki/gptbot)

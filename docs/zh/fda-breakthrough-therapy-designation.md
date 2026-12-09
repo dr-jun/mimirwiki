@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/zh/wiki/fda-breakthrough-therapy-designation)
+
 # FDA突破性疗法认定
 
 > FDA突破性疗法认定是美国于2012年依据FDASIA第902条设立的监管程序，旨在加快治疗严重或危及生命的疾病或病症的在研药物的研发和审评。申请须有初步临床证据表明，药物在具有临床意义的终点上可能较现有疗法有显著改善。获得认定后，FDA将提供密集指导，并由高级管理人员参与推进研发。最终上市仍须另行获批。
@@ -125,3 +127,6 @@ FDA建议最好不迟于II期结束会议提交申请。FDA在收到申请后60�
 ## 引用本页
 
 Mimirwiki. "FDA突破性疗法认定." 版本 4d411bb3, 2026-12-03. https://mimirwiki.com/zh/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/zh/wiki/fda-breakthrough-therapy-designation)

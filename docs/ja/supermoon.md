@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/supermoon](https://mimirwiki.com/ja/wiki/supermoon)
+
 # スーパームーン
 
 > 満月が近地点と重なるとスーパームーンになり、年間で最も暗い満月(遠地点付近)と比べて最大14%大きく、30%明るく見えます。NASAは2026年11月のスーパームーンを2026-11-24 14:54 UTC、次回を2026-12-24 01:28 UTCと掲載しています。
@@ -112,3 +114,6 @@ timeanddate.comによると、伝統的な名称では、寒さが来る前に�
 ## このページを引用する
 
 Mimirwiki. "スーパームーン." 版 1013c2cf, 2026-11-25. https://mimirwiki.com/ja/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/supermoon](https://mimirwiki.com/ja/wiki/supermoon)

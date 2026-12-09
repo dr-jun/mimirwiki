@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/linux-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/linux-foundation](https://mimirwiki.com/ar/wiki/linux-foundation)
+
 # مؤسسة لينكس
 
 > مؤسسة لينكس ائتلاف تقني غير ربحي تأسس عام 2007 باندماج مختبرات تطوير البرمجيات مفتوحة المصدر (OSDL) ومجموعة المعايير الحرة (FSG). وتوفر لمجتمعات البرمجيات مفتوحة المصدر استضافة محايدة تجاه المورّدين، وبنية تحتية قانونية وتشغيلية، وبرامج تدريب وشهادات، وفعاليات. وتتولى المؤسسة الدعم التنظيمي، فيما تخضع المراجعة التقنية لتصحيحات نواة لينكس ودمجها للتسلسل الهرمي للقائمين على صيانة النواة.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤسسة لينكس." الإصدار b3bb9ff1, 2026-12-04. https://mimirwiki.com/ar/wiki/linux-foundation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/linux-foundation](https://mimirwiki.com/ar/wiki/linux-foundation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/oecd-economic-outlook](https://mimirwiki.com/ru/wiki/oecd-economic-outlook)
+
 # Экономический прогноз ОЭСР
 
 > «Экономический прогноз ОЭСР» выходит дважды в год и содержит макроэкономические прогнозы для мира, стран ОЭСР и стран G20. В выпуске № 120 от 4 декабря 2026 года ОЭСР спрогнозировала рост мировой экономики на 3,2% в 2026 году и на 3,3% в 2027 году, а прогноз роста экономики Республики Корея повысила до 3,8% и 3,1% соответственно.
@@ -131,3 +133,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Экономический прогноз ОЭСР." Версия bd338aaa, 2026-12-04. https://mimirwiki.com/ru/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/oecd-economic-outlook](https://mimirwiki.com/ru/wiki/oecd-economic-outlook)

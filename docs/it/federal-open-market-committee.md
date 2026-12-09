@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/federal-open-market-committee](https://mimirwiki.com/it/wiki/federal-open-market-committee)
+
 # Federal Open Market Committee
 
 > Il Federal Open Market Committee (FOMC) è l'organo di dodici membri della Federal Reserve che dirige le operazioni di mercato aperto e fissa l'intervallo obiettivo del tasso sui federal funds. Si riunisce otto volte all'anno e persegue gli obiettivi fissati dal Congresso: massima occupazione, stabilità dei prezzi e tassi di interesse moderati a lungo termine.
@@ -124,3 +126,6 @@ La riunione del FOMC è prevista per l'8 e il 9 dicembre 2026. Il 9 dicembre, la
 ## Cita questa pagina
 
 Mimirwiki. "Federal Open Market Committee." Versione 06d62dca, 2026-12-07. https://mimirwiki.com/it/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/federal-open-market-committee](https://mimirwiki.com/it/wiki/federal-open-market-committee)

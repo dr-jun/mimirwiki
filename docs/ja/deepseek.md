@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/deepseek](https://mimirwiki.com/ja/wiki/deepseek)
+
 # DeepSeek
 
 > 2026年11月時点で、DeepSeekのAPIにはコンテキスト長1M、最大出力384Kの2つのモデル、deepseek-flash（DeepSeek-V4.1-Flash-1017）とdeepseek-v4-pro（DeepSeek-V4-Pro-0813）がある。オフピーク料金はピーク料金の半額で、Search、Fetch、OCR、音声のAPIを別途提供している。2026年11月18日12時（北京時間）以降、モデル呼び出し時に実行されるサーバー側の検索およびウェブ取得のツール呼び出しは課金されない。以前のモデルにはDeepSeek-V3（総パラメータ671B、アクティブ37B）と推論モデルDeepSeek-R1がある。
@@ -142,3 +144,6 @@ DeepSeekのプライバシーポリシーは、個人データを中華人民共
 ## このページを引用する
 
 Mimirwiki. "DeepSeek." 版 c3325d18, 2026-11-25. https://mimirwiki.com/ja/wiki/deepseek
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/deepseek](https://mimirwiki.com/ja/wiki/deepseek)

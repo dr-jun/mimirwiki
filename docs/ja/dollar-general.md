@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dollar-general
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dollar-general](https://mimirwiki.com/ja/wiki/dollar-general)
+
 # ダラー・ジェネラル
 
 > ダラー・ジェネラルは1939年創業の米国の地域密着型ディスカウント小売企業で、米国とメキシコに21,220店を展開し（2026年10月30日時点）、消耗品、季節商品、衣料品、家庭用品を主に扱う。2026年12月3日に発表した2026年度第3四半期の純売上高は111億ドル（前年同期比4.5%増）、既存店売上高は3.1%増、営業利益は4億7,650万ドル（11.9%増）、希薄化後1株当たり利益（EPS）は1.49ドル（16.4%増）だった。同日、2026年度の業績見通しを更新し、2027年度に約4,725件の店舗関連不動産プロジェクトを実施する計画を発表した。
@@ -125,3 +127,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ダラー・ジェネラル." 版 3dfde516, 2026-12-06. https://mimirwiki.com/ja/wiki/dollar-general
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dollar-general](https://mimirwiki.com/ja/wiki/dollar-general)

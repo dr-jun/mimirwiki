@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/schema-org
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/schema-org](https://mimirwiki.com/zh/wiki/schema-org)
+
 # Schema.org
 
 > Schema.org 是由 Google、Microsoft、Yahoo 和 Yandex 于 2011 年共同创立的共享结构化数据词汇表，用于在网页上描述产品、食谱、活动和组织等实体。发布者可使用 JSON-LD、Microdata 或 RDFa 进行编码。截至 30.1 版（2026-09-16），该词汇表在 CC BY-SA 3.0 协议下定义了 826 个类型和 1,540 个属性。
@@ -213,3 +215,6 @@ Schema.org 的模式定义、网站文档、博客内容和标记示例采用知
 ## 引用本页
 
 Mimirwiki. "Schema.org." 版本 30e93614, 2026-11-24. https://mimirwiki.com/zh/wiki/schema-org
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/schema-org](https://mimirwiki.com/zh/wiki/schema-org)

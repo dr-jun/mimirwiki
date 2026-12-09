@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/legged-robots](https://mimirwiki.com/de/wiki/legged-robots)
+
 # Laufroboter
 
 > Laufroboter sind mobile Roboter, die sich mit gegliederten Beinen fortbewegen, darunter zweibeinige Humanoide, Vierbeiner und Rad-Bein-Hybride. Am 30. November 2026 erließen das chinesische MOFCOM und die Zollverwaltung die Bekanntmachung Nr. 63 (wirksam ab 29. Dezember 2026), die Dual-Use-Exportkontrollen für leistungsstarke Lauf- und Rad-Bein-Roboter (2B905.a), integrierte Gelenke mit hohem Drehmoment (2B905.b) sowie spezialisierte Software und Technologien (2D905, 2E905) verhängt und nicht umkonfigurierbare ein- oder zweibeinige Roboter von 2B905.a ausnimmt.
@@ -118,3 +120,6 @@ Die am 30. November 2026 vom chinesischen Handelsministerium und der Allgemeinen
 ## Diese Seite zitieren
 
 Mimirwiki. "Laufroboter." Version e9ec2ae9, 2026-12-01. https://mimirwiki.com/de/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/legged-robots](https://mimirwiki.com/de/wiki/legged-robots)

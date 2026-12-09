@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/rba-cash-rate-target](https://mimirwiki.com/pt/wiki/rba-cash-rate-target)
+
 # Meta da taxa de juros interbancária do RBA
 
 > A meta da taxa de juros interbancária do RBA é o principal instrumento de política monetária da Austrália. O Conselho de Política Monetária do banco central a define oito vezes por ano para manter a inflação ao consumidor entre 2% e 3% e favorecer o pleno emprego. Em 8 de dezembro de 2026, o Conselho manteve a meta em 4,85% por unanimidade, citando pressões inflacionárias disseminadas e riscos de alta decorrentes dos preços dos combustíveis e dos custos internos.
@@ -123,3 +125,6 @@ Nos termos da Declaração sobre a Condução da Política Monetária, o RBA bus
 ## Citar esta página
 
 Mimirwiki. "Meta da taxa de juros interbancária do RBA." Versão 4f877180, 2026-12-08. https://mimirwiki.com/pt/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/rba-cash-rate-target](https://mimirwiki.com/pt/wiki/rba-cash-rate-target)

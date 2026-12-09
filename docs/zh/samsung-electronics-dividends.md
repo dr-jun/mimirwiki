@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/samsung-electronics-dividends](https://mimirwiki.com/zh/wiki/samsung-electronics-dividends)
+
 # 三星电子分红
 
 > 三星电子分红是根据其2024至2026年股东回报政策，向普通股和优先股股东支付的季度及特别现金分配。2026年第三季度，董事会于2026年10月29日决议，向2026年9月30日登记在册的股东，于2026年11月27日每股支付4,601韩元。
@@ -119,3 +121,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "三星电子分红." 版本 145572d8, 2026-11-28. https://mimirwiki.com/zh/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/samsung-electronics-dividends](https://mimirwiki.com/zh/wiki/samsung-electronics-dividends)

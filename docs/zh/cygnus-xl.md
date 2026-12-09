@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cygnus-xl](https://mimirwiki.com/zh/wiki/cygnus-xl)
+
 # 天鹅座 XL（Cygnus XL）
 
 > 天鹅座 XL 是诺斯罗普·格鲁曼公司根据 NASA 合同为国际空间站提供补给的加大型太阳能无人货运飞船。执行其第三次飞行的飞船以宇航员吉姆·洛弗尔命名，于2026年11月29日搭乘 SpaceX 猎鹰9号火箭升空，执行诺斯罗普·格鲁曼 CRS-25 任务，搭载约11,000磅科学实验载荷和乘员补给品。
@@ -126,3 +128,6 @@ NASA 计划于美国东部标准时间2026年12月1日星期二凌晨1时10分�
 ## 引用本页
 
 Mimirwiki. "天鹅座 XL（Cygnus XL）." 版本 75dbbde7, 2026-11-30. https://mimirwiki.com/zh/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cygnus-xl](https://mimirwiki.com/zh/wiki/cygnus-xl)

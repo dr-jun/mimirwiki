@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ko/wiki/noaa-geomagnetic-storm-scale)
+
 # NOAA 지자기폭풍 척도
 
 > NOAA 지자기폭풍 척도는 지구 자기장 교란을 Kp 5 이상인 G1(약함)부터 G5(극심)까지 5단계로 나누며, 무선두절(R)·태양입자폭풍(S) 척도와 함께 운영된다. Kp 5 미만이면 고위도 오로라 가능성이 보도되더라도 공식 지자기폭풍 등급에 미달한다. 2026년 12월 6~7일 UTC NOAA SWPC 공식 자료에서 12월 4~6일 최대 행성 Kp는 3.00~3.33에 머물렀으며 12월 9일까지 G1 이상 폭풍 예보는 없었다.
@@ -125,3 +127,6 @@ SWPC 실시간 텍스트 전문에 수록된 행성 K 지수는 운영 추정값
 ## 이 문서 인용하기
 
 Mimirwiki. "NOAA 지자기폭풍 척도." 버전 d927f6c3, 2026-12-06. https://mimirwiki.com/ko/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ko/wiki/noaa-geomagnetic-storm-scale)

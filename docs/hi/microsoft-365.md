@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/microsoft-365](https://mimirwiki.com/hi/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 Office ऐप्स को Exchange Online और Teams जैसी क्लाउड सेवाओं के साथ जोड़ता है। Microsoft की 20 नवंबर 2026 की Post Incident Report की एक सार्वजनिक प्रति के अनुसार, 12 नवंबर 2026 की आउटेज (EX1550543/MO1550821) का कारण रखरखाव के संयुक्त प्रभाव, Teams ट्रैफ़िक के स्थानांतरण और शिखर लोड के साथ Exchange Online गेटवे सर्वरों में एक सुप्त Windows दोष था। सेवा की स्थिति Microsoft 365 admin center, Microsoft के सार्वजनिक सेवा स्थिति पेज या X पर @MSFT365status के माध्यम से जांची जा सकती है।
@@ -115,3 +117,6 @@ Reuters ने 24 नवंबर 2026 को आंतरिक मेमो �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Microsoft 365." संस्करण c2ab612b, 2026-11-25. https://mimirwiki.com/hi/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/microsoft-365](https://mimirwiki.com/hi/wiki/microsoft-365)

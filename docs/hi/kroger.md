@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/kroger](https://mimirwiki.com/hi/wiki/kroger)
+
 # द क्रोगर कंपनी (The Kroger Co.)
 
 > सिनसिनाटी स्थित अमेरिकी किराना खुदरा कंपनी द क्रोगर कंपनी (NYSE: KR) 2,700 से अधिक स्टोर, 2,270 फ़ार्मेसी, 1,700 से अधिक ईंधन केंद्र और 32 खाद्य उत्पादन संयंत्र संचालित करती है। 3 दिसंबर 2026 को कंपनी ने बताया कि वित्त वर्ष 2026 की तीसरी तिमाही में समायोजित EPS एक साल पहले से 17% बढ़कर 1.23 डॉलर रही और ईंधन को छोड़कर समान स्टोरों की बिक्री 0.1% बढ़ी। कंपनी ने 2 अरब डॉलर की नई शेयर पुनर्खरीद को मंज़ूरी दी और पूरे वित्त वर्ष की समायोजित EPS का अनुमान बढ़ाकर 5.20 से 5.35 डॉलर किया।
@@ -125,3 +127,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "द क्रोगर कंपनी (The Kroger Co.)." संस्करण e7998817, 2026-12-03. https://mimirwiki.com/hi/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/kroger](https://mimirwiki.com/hi/wiki/kroger)

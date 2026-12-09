@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/nintendo-switch-2](https://mimirwiki.com/ru/wiki/nintendo-switch-2)
+
 # Nintendo Switch 2
 
 > Nintendo Switch 2 это гибридная портативная и домашняя игровая консоль Nintendo, пришедшая на смену оригинальной Nintendo Switch. В полугодовой презентации от 6 ноября 2026 г. Nintendo сообщила о продаже за этот период 6,49 млн единиц аппаратного обеспечения Switch 2 и 24,49 млн единиц программного обеспечения, а также предложила в США пакет Mario Kart World по цене 499,99 долл. США в рамках акции «Черная пятница» с 22 ноября по 5 декабря 2026 г.
@@ -125,3 +127,6 @@ Nintendo указывает на странице продукта в США, ч
 ## Цитировать эту страницу
 
 Mimirwiki. "Nintendo Switch 2." Версия 36619fd0, 2026-11-27. https://mimirwiki.com/ru/wiki/nintendo-switch-2
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/nintendo-switch-2](https://mimirwiki.com/ru/wiki/nintendo-switch-2)

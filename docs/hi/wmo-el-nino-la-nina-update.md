@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/hi/wiki/wmo-el-nino-la-nina-update)
+
 # विश्व मौसम विज्ञान संगठन का एल नीन्यो/ला नीन्या अद्यतन
 
 > एल नीन्यो/ला नीन्या अद्यतन विश्व मौसम विज्ञान संगठन का अंतरराष्ट्रीय मौसमी जलवायु पूर्वानुमान है, जो उसके वैश्विक मौसमी पूर्वानुमान केंद्रों के आकलनों पर आधारित है। 3 दिसंबर 2026 को जारी नवंबर 2026 के अंक में WMO ने इसे 1950 में आधुनिक अभिलेख शुरू होने के बाद का सबसे प्रबल एल नीन्यो बताया। इसके मार्च 2027 तक बने रहने की संभावना लगभग 100%, फरवरी से अप्रैल 2027 के लिए 90% और मार्च से मई 2027 के लिए 80% बताई गई।
@@ -126,3 +128,6 @@ WMO का अद्यतन दुनिया भर में उसके �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "विश्व मौसम विज्ञान संगठन का एल नीन्यो/ला नीन्या अद्यतन." संस्करण fbefa614, 2026-12-08. https://mimirwiki.com/hi/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/hi/wiki/wmo-el-nino-la-nina-update)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ru/wiki/elimination-of-mother-to-child-transmission)
+
 # Подтверждение элиминации передачи инфекции от матери ребенку (EMTCT)
 
 > Подтверждение элиминации передачи инфекции от матери ребенку (EMTCT) означает, что благодаря стабильной работе служб дородовой помощи, тестирования и лечения страна снизила вертикальную передачу ВИЧ и сифилиса ниже порогов значимости для общественного здравоохранения. 1 декабря 2026 года ПАОЗ и ЮНЭЙДС сообщили, что Гайана стала 16-й страной или территорией Латинской Америки и Карибского бассейна, получившей такое подтверждение ВОЗ.
@@ -129,3 +131,6 @@ EMTCT направлена на элиминацию передачи ВИЧ и 
 ## Цитировать эту страницу
 
 Mimirwiki. "Подтверждение элиминации передачи инфекции от матери ребенку (EMTCT)." Версия b86f4c5c, 2026-12-03. https://mimirwiki.com/ru/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ru/wiki/elimination-of-mother-to-child-transmission)

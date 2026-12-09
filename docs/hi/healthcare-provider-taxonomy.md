@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/hi/wiki/healthcare-provider-taxonomy)
+
 # स्वास्थ्य सेवा प्रदाता वर्गीकरण कोड समुच्चय
 
 > स्वास्थ्य सेवा प्रदाता वर्गीकरण कोड समुच्चय अमेरिका में राष्ट्रीय एकरूप दावा समिति (NUCC) द्वारा अनुरक्षित 10-वर्णीय अक्षरांकीय प्रशासनिक कोडों का समुच्चय है। इसके तीन स्तर हैं: समूह, वर्ग और विशेषज्ञता का क्षेत्र। प्रदाता NPPES के माध्यम से राष्ट्रीय प्रदाता पहचान संख्या (NPI) के लिए आवेदन करते समय कोड चुनते हैं। अद्यतन जनवरी और जुलाई में प्रकाशित होते हैं और क्रमशः 1 अप्रैल और 1 अक्टूबर से प्रभावी होते हैं। वर्तमान संस्करण 26.1 है, जो 1 जुलाई 2026 को प्रकाशित हुआ।
@@ -123,3 +125,6 @@ NUCC साल में दो बार, जनवरी और जुला�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "स्वास्थ्य सेवा प्रदाता वर्गीकरण कोड समुच्चय." संस्करण 92f8af9d, 2026-12-04. https://mimirwiki.com/hi/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/hi/wiki/healthcare-provider-taxonomy)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/zh/wiki/frontier-ai-safety-evaluations)
+
 # 前沿人工智能安全评估
 
 > 前沿人工智能安全评估检验先进人工智能系统是否会在网络安全、人类失去控制、说服能力或国家安全方面带来严重风险。英国人工智能安全研究所（AISI，2025年2月更名）和美国国家标准与技术研究院人工智能标准与创新中心（CAISI）等政府支持的机构依据与开发者签订的协议开展部署前评估。2026年12月8日，微软发布《人工智能安全刻不容缓》，呼吁扩大测试范围、依法限制危险能力、实施基于风险的客户身份核验措施，并推动国际协调。
@@ -120,3 +122,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "前沿人工智能安全评估." 版本 fe751f85, 2026-12-09. https://mimirwiki.com/zh/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/zh/wiki/frontier-ai-safety-evaluations)

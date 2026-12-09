@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oauth
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/oauth](https://mimirwiki.com/hi/wiki/oauth)
+
 # OAuth
 
 > OAuth, IETF का एक प्राधिकरण ढाँचा है। इसमें ऐप्लिकेशन संसाधन स्वामी के क्रेडेंशियल लिए बिना प्राधिकरण सर्वर से जारी एक्सेस टोकन के ज़रिए HTTP संसाधनों तक पहुँचता है। OAuth 2.0 अक्टूबर 2012 में RFC 6749 में प्रकाशित हुआ और जनवरी 2025 में RFC 9700 ने इसे अद्यतन किया। इसका उपयोग OpenID Connect और Model Context Protocol के प्राधिकरण में होता है।
@@ -212,3 +214,6 @@ OpenID Connect, OAuth 2.0 (RFC 6749 और RFC 6750) पर आधारित �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "OAuth." संस्करण 30b16d9b, 2026-11-23. https://mimirwiki.com/hi/wiki/oauth
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/oauth](https://mimirwiki.com/hi/wiki/oauth)

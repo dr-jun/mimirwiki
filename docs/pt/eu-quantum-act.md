@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-quantum-act](https://mimirwiki.com/pt/wiki/eu-quantum-act)
+
 # Lei Quântica da UE
 
 > A Lei Quântica da UE é uma proposta legislativa da Comissão Europeia apresentada a 25 de novembro de 2026 para transformar a investigação quântica europeia em produtos industriais até 2030. Cria a Iniciativa-Quadro Quantum Europe, coordena infraestruturas de investigação partilhadas e a monitorização das cadeias de abastecimento, promove a adoção da criptografia pós-quântica e lança as bases do Fundo de Capital para Tecnologia Soberana.
@@ -125,3 +127,6 @@ Não. A 26 de novembro de 2026, a Lei Quântica da UE era uma proposta da Comiss
 ## Citar esta página
 
 Mimirwiki. "Lei Quântica da UE." Versão aa4a381f, 2026-11-26. https://mimirwiki.com/pt/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-quantum-act](https://mimirwiki.com/pt/wiki/eu-quantum-act)

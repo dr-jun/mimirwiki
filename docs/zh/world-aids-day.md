@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/world-aids-day](https://mimirwiki.com/zh/wiki/world-aids-day)
+
 # 世界艾滋病日
 
 > 世界艾滋病日始于1988年，每年12月1日举行，旨在提高公众对HIV的认识，促进公平获得预防、检测和抗逆转录病毒治疗服务。2026年的主题是“终结艾滋病，从保障服务可及性做起”。2025年全球有4,100万名HIV感染者，其中近900万人仍未获得治疗。
@@ -129,3 +131,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "世界艾滋病日." 版本 77209e15, 2026-11-30. https://mimirwiki.com/zh/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/world-aids-day](https://mimirwiki.com/zh/wiki/world-aids-day)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nano-banana-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nano-banana-3](https://mimirwiki.com/ko/wiki/nano-banana-3)
+
 # 나노 바나나 3
 
 > 구글 딥마인드는 2026년 12월 8일 제미나이(Gemini) 계열 이미지 모델의 신세대인 나노 바나나 3를 공개했다. 이 모델은 공간 이해를 바탕으로 단일 객체의 픽셀 경계를 분리하고, 평면 이미지를 배경·객체·텍스트 레이어로 분할해 가려진 영역을 자동 보완한다. 정확한 16진수 색상 코드(hex code) 재채색, 글꼴 지정 텍스트 스타일 변경, 투명 배경 출력, API 및 구글 플로우(Google Flow)에서의 편집 가능한 SVG 출력, 최대 8K 해상도 업스케일링을 지원한다. 제미나이 앱, 구글 AI 스튜디오, 제미나이 API, 구글 플로우, 구글 검색, 구글 워크스페이스(Google Pics·드라이브·슬라이드)와 어도비(Adobe)·피그마(Figma) 등에 동시 배포되었으며, 생성 이미지에는 SynthID 워터마크와 C2PA 콘텐츠 자격 증명이 포함된다.
@@ -118,3 +120,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "나노 바나나 3." 버전 09cbf44d, 2026-12-09. https://mimirwiki.com/ko/wiki/nano-banana-3
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nano-banana-3](https://mimirwiki.com/ko/wiki/nano-banana-3)

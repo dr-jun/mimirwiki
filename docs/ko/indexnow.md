@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indexnow
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/indexnow](https://mimirwiki.com/ko/wiki/indexnow)
+
 # IndexNow
 
 > IndexNow는 웹사이트가 추가, 수정, 삭제된 URL을 검색 엔진에 알리기 위해 Microsoft Bing과 Yandex가 2021년 10월 공개한 개방형 HTTP 프로토콜이다. 사이트는 호스트에 올린 텍스트 키 파일로 소유권을 검증한 뒤, 2026-11-23 기준 GET 요청으로 URL 1건을 보내거나 POST 요청으로 최대 10,000건을 한 번에 제출할 수 있다. 참여 엔드포인트 한 곳에 보낸 제출 내역은 나머지 모든 참여 검색 엔진과 공유된다.
@@ -193,3 +195,6 @@ IndexNow는 웹사이트 운영자가 URL의 추가, 수정, 삭제를 참여 �
 ## 이 문서 인용하기
 
 Mimirwiki. "IndexNow." 버전 89a79ce6, 2026-11-23. https://mimirwiki.com/ko/wiki/indexnow
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/indexnow](https://mimirwiki.com/ko/wiki/indexnow)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/pt/wiki/canada-ai-compute-access-fund)
+
 # Fundo de Acesso à Computação de IA (AI Compute Access Fund)
 
 > O AI Compute Access Fund do Canadá é um programa federal administrado pelo ISED que subsidia custos de computação em nuvem para pequenas e médias empresas canadenses que desenvolvem produtos de IA. Ampliado em C$700 milhões, chegando a C$1 bilhão em 26 de novembro de 2026, o programa cobre até 80% dos custos elegíveis com provedores soberanos canadenses e até 50% com outros provedores com base no Canadá.
@@ -116,3 +118,6 @@ A primeira chamada setorial está voltada à saúde e às ciências da vida, com
 ## Citar esta página
 
 Mimirwiki. "Fundo de Acesso à Computação de IA (AI Compute Access Fund)." Versão 07c6d035, 2026-11-28. https://mimirwiki.com/pt/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/pt/wiki/canada-ai-compute-access-fund)

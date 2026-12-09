@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oauth
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/oauth](https://mimirwiki.com/ko/wiki/oauth)
+
 # OAuth
 
 > OAuth는 애플리케이션이 리소스 소유자의 자격 증명을 받지 않고 인가 서버가 발급한 접근 토큰으로 HTTP 리소스에 접근할 수 있게 하는 IETF 인가 프레임워크이다. 2012년 10월 RFC 6749로 OAuth 2.0이 발행됐고 2025년 1월 RFC 9700으로 보안 모범 사례가 갱신됐으며, OpenID Connect와 모델 컨텍스트 프로토콜 인가에 쓰인다.
@@ -212,3 +214,6 @@ OpenID Connect는 OAuth 2.0(RFC 6749, RFC 6750) 위에 구축된 인증 프로�
 ## 이 문서 인용하기
 
 Mimirwiki. "OAuth." 버전 1c6c70ac, 2026-11-23. https://mimirwiki.com/ko/wiki/oauth
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/oauth](https://mimirwiki.com/ko/wiki/oauth)

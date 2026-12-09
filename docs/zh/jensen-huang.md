@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/jensen-huang
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/jensen-huang](https://mimirwiki.com/zh/wiki/jensen-huang)
+
 # 黄仁勋
 
 > 黄仁勋自英伟达创立以来一直领导公司，推动业务从图形处理器拓展至人工智能（AI）数据中心硬件和 CUDA 软件。2026年11月12日，他短暂辞职，11月23日经董事会一致同意复职。同年12月初，他就出口管制监督接受美国国会问询。12月3日，他作为唯一证人在参议院银行委员会听证会上作证。12月4日，众议院两个委员会的主席公布了他于12月1日闭门宣誓受访的253页逐字记录。
@@ -118,3 +120,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "黄仁勋." 版本 c8c3c7cf, 2026-12-07. https://mimirwiki.com/zh/wiki/jensen-huang
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/jensen-huang](https://mimirwiki.com/zh/wiki/jensen-huang)

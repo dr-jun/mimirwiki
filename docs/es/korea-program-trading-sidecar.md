@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-program-trading-sidecar](https://mimirwiki.com/es/wiki/korea-program-trading-sidecar)
+
 # Mecanismo sidecar de la Bolsa de Corea para la negociación programada
 
 > El sidecar de la Bolsa de Corea (KRX) suspende durante cinco minutos la validez de las órdenes de compra o de venta de la negociación programada en el mercado bursátil al contado. En el KOSPI se activa si los futuros del KOSPI 200 suben o bajan al menos un 5 % durante un minuto. En el KOSDAQ, los futuros del KOSDAQ 150 deben variar al menos un 6 % y el índice KOSDAQ 150 al contado al menos un 3 %, simultáneamente durante un minuto. El 4 de diciembre de 2026 se activaron sidecars de venta en ambos mercados.
@@ -121,3 +123,6 @@ El sidecar limita la suspensión a las órdenes de negociación programada duran
 ## Citar esta página
 
 Mimirwiki. "Mecanismo sidecar de la Bolsa de Corea para la negociación programada." Versión 84e81473, 2026-12-05. https://mimirwiki.com/es/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-program-trading-sidecar](https://mimirwiki.com/es/wiki/korea-program-trading-sidecar)

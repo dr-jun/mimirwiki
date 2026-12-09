@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/changxin-memory-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/changxin-memory-technologies](https://mimirwiki.com/zh/wiki/changxin-memory-technologies)
+
 # 长鑫存储科技（ChangXin Memory Technologies）
 
 > 长鑫存储科技（CXMT）是中国规模最大的国产DRAM制造商，在合肥、北京和上海设有工厂，供应传统、移动端及DDR5内存产品。公司于2026年7月27日在上海证券交易所科创板上市，募资579.2亿元，并发布官方交易所披露文件。媒体关于HBM商业量产和客户认证的说法，在公司一手文件中仍未得到证实。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "长鑫存储科技（ChangXin Memory Technologies）." 版本 bd326365, 2026-11-28. https://mimirwiki.com/zh/wiki/changxin-memory-technologies
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/changxin-memory-technologies](https://mimirwiki.com/zh/wiki/changxin-memory-technologies)

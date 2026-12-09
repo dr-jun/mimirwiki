@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/pt/wiki/aedes-borne-arboviral-diseases)
+
 # Arboviroses transmitidas por mosquitos do gênero Aedes
 
 > As arboviroses transmitidas por mosquitos do gênero Aedes incluem principalmente dengue, chikungunya e doença pelo vírus Zika. Em 3 de dezembro de 2026, a OMS classificou como moderado o risco global para a saúde pública. De janeiro a setembro, foram registrados cerca de 2,5 milhões de casos de dengue (1.503 mortes) e 327.086 casos de chikungunya (98 mortes), com transmissão de Zika em baixa intensidade.
@@ -129,3 +131,6 @@ Embora a Zika não tenha causado grandes surtos no mundo em 2026, persistem caso
 ## Citar esta página
 
 Mimirwiki. "Arboviroses transmitidas por mosquitos do gênero Aedes." Versão 6e7bc7c2, 2026-12-04. https://mimirwiki.com/pt/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/pt/wiki/aedes-borne-arboviral-diseases)

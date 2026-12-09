@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korean-bioindustry-survey](https://mimirwiki.com/it/wiki/korean-bioindustry-survey)
+
 # Indagine sulla bioindustria della Corea del Sud
 
 > L'Indagine sulla bioindustria della Corea del Sud è una statistica nazionale annuale supervisionata dal ministero dell'industria e dalla KoreaBIO, che copre otto settori della bioindustria. Pubblicata il 26 novembre 2026, l'indagine 2026 aggrega i risultati completi del 2025 di 1.343 aziende, riportando una produzione di 26,8236 trilioni di won (+14,2%) ed esportazioni per 16,9556 trilioni di won (+21,4%), mentre gli investimenti nel settore bio sono diminuiti del 12,7%.
@@ -126,3 +128,6 @@ Gli investimenti nel settore bio sono calati del 12,7% a 4,7898 trilioni di won 
 ## Cita questa pagina
 
 Mimirwiki. "Indagine sulla bioindustria della Corea del Sud." Versione 119138c8, 2026-11-27. https://mimirwiki.com/it/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korean-bioindustry-survey](https://mimirwiki.com/it/wiki/korean-bioindustry-survey)

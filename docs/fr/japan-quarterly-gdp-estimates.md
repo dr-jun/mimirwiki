@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/fr/wiki/japan-quarterly-gdp-estimates)
+
 # Estimations trimestrielles du PIB du Japon
 
 > L’Institut de recherche économique et sociale (ESRI) du Bureau du Cabinet du Japon publie les estimations trimestrielles du PIB en deux temps, à 8 h 50, heure normale du Japon (JST). Ces estimations indiquent les taux de croissance trimestriels et annualisés du PIB réel (en yens chaînés de 2020) et nominal, ainsi que les contributions des composantes de la demande.
@@ -130,3 +132,6 @@ La première estimation provisoire pour le trimestre de juillet à septembre 202
 ## Citer cette page
 
 Mimirwiki. "Estimations trimestrielles du PIB du Japon." Version b5e70724, 2026-12-07. https://mimirwiki.com/fr/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/fr/wiki/japan-quarterly-gdp-estimates)

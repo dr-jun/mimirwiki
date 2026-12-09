@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/it/wiki/korea-heritage-place-regeneration)
+
 # Rigenerazione dei siti del patrimonio culturale in Corea
 
 > Il programma del Korea Heritage Service (KHS) prevede di selezionare 10 siti entro il 2031 e di offrire due anni di sostegno alla pianificazione, alla conservazione e allo sviluppo di contenuti turistici. L'8 dicembre 2026 il KHS ha annunciato i primi tre siti, che riceveranno sostegno dal 2027 al 2028: l'area dei tumuli di Jisan-dong a Goryeong, il complesso storico-culturale di epoca moderna del porto interno di Gunsan e l'area del padiglione Yeongnamnu a Miryang.
@@ -121,3 +123,6 @@ No. La rigenerazione dei siti del patrimonio culturale è un programma di sosteg
 ## Cita questa pagina
 
 Mimirwiki. "Rigenerazione dei siti del patrimonio culturale in Corea." Versione 3f62f6ca, 2026-12-08. https://mimirwiki.com/it/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/it/wiki/korea-heritage-place-regeneration)

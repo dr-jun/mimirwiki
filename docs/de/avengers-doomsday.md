@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/avengers-doomsday](https://mimirwiki.com/de/wiki/avengers-doomsday)
+
 # Avengers: Doomsday
 
 > Unter der Regie von Anthony und Joe Russo sowie nach einem Drehbuch von Stephen McFeely und Michael Waldron trägt Avengers: Doomsday die US-Altersfreigabe PG-13 und führt Helden aus drei verschiedenen Universen gegen eine existenzielle Bedrohung zusammen. Marvel Studios startete die Produktion und enthüllte eine erste Besetzung am 26. März 2025, zeigte exklusive Ausschnitte bei der Wiederaufführung von Avengers: Endgame am 25. September 2026 und führte am 23. November 2026 zusammen mit einem neuen offiziellen Trailer den In-App-Ticketkauf auf Disney+ ein.
@@ -124,3 +126,6 @@ Am 23. November 2026 startete Disney auf Disney+ eine In-App-Ticketfunktion, mit
 ## Diese Seite zitieren
 
 Mimirwiki. "Avengers: Doomsday." Version 2fd8c12d, 2026-12-02. https://mimirwiki.com/de/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/avengers-doomsday](https://mimirwiki.com/de/wiki/avengers-doomsday)

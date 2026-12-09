@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hyundai-ioniq
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/hyundai-ioniq](https://mimirwiki.com/ja/wiki/hyundai-ioniq)
+
 # Hyundai IONIQ（ヒョンデ IONIQ）
 
 > Hyundai IONIQは、クロスオーバーのIONIQ 5、ストリームライナー型の電動セダンIONIQ 6、3列シートのIONIQ 9といったグローバルなバッテリー式電気自動車を展開している。地域向けモデルとして、2026年4月に発表された欧州向けコンパクトモデルIONIQ 3 Aero Hatchもあり、400ボルトのE-GMPアーキテクチャを採用している。2026年11月27日のAuto Guangzhou 2026では、ヒョンデがIONIQブランドの中国展開計画を示し、MERCURY Concept、EARTH Concept、航続距離延長型電気自動車（EREV）のIONIQ Vを公開した。
@@ -124,3 +126,6 @@ IONIQ 3は、欧州の日常的な運転向けに仕立てられた、400ボル�
 ## このページを引用する
 
 Mimirwiki. "Hyundai IONIQ（ヒョンデ IONIQ）." 版 1091cbd2, 2026-11-29. https://mimirwiki.com/ja/wiki/hyundai-ioniq
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/hyundai-ioniq](https://mimirwiki.com/ja/wiki/hyundai-ioniq)

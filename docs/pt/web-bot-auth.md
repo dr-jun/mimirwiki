@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/web-bot-auth
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/web-bot-auth](https://mimirwiki.com/pt/wiki/web-bot-auth)
+
 # Web Bot Auth
 
 > Web Bot Auth é um protocolo de autenticação criptográfica para clientes HTTP automatizados, como rastreadores da web e agentes de IA, baseado nas assinaturas de mensagens HTTP do RFC 9421. Os clientes assinam as requisições que enviam com uma chave privada e publicam as chaves públicas em um diretório JWKS, geralmente em /.well-known/http-message-signatures-directory, para que os servidores possam verificar sua identidade. O Grupo de Trabalho webbotauth da IETF desenvolve a especificação.
@@ -181,3 +183,6 @@ Não. O Protocolo de Exclusão de Robôs (RFC 9309) define regras de adesão vol
 ## Citar esta página
 
 Mimirwiki. "Web Bot Auth." Versão 663e4647, 2026-11-23. https://mimirwiki.com/pt/wiki/web-bot-auth
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/web-bot-auth](https://mimirwiki.com/pt/wiki/web-bot-auth)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/gptbot](https://mimirwiki.com/ja/wiki/gptbot)
+
 # GPTBot
 
 > 2026年後半時点で、GPTBotはUser-Agentトークン「GPTBot/1.4 (+https://openai.com/gptbot)」を用いて自身を識別し、検証可能な送信元IPv4プレフィックスをopenai.com/gptbot.json（2026年9月22日時点で18個のCIDRブロック）にて公開している。ウェブサイト運営者は、robots.txt（RFC 9309）でGPTBotを拒否してモデル学習向けのスクレイピングを遮断しつつ、OAI-SearchBot（39個のIPv4ブロック）を許可してChatGPT検索結果への表示を維持することができ、さらに新興のIETF AI Preferences（aipref）およびWeb Bot Auth暗号署名標準とも連携している。
@@ -142,3 +144,6 @@ GPTBotのrobots.txt準拠はIETF RFC 9309（Robots Exclusion Protocol）によ�
 ## このページを引用する
 
 Mimirwiki. "GPTBot." 版 3bedd1a4, 2026-11-24. https://mimirwiki.com/ja/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/gptbot](https://mimirwiki.com/ja/wiki/gptbot)

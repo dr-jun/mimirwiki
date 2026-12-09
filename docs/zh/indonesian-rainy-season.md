@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/indonesian-rainy-season](https://mimirwiki.com/zh/wiki/indonesian-rainy-season)
+
 # 印度尼西亚雨季
 
 > 印度尼西亚雨季是受季风影响的多雨期，开始时间和降雨强度因岛屿而异。BMKG于2026年12月3日发布的12月4日至10日展望估计，全国41.3%的国土已进入雨季，西加里曼丹省日降雨量最高达216毫米。12月4日，BNPB记录了七个省的洪涝和极端天气。
@@ -131,3 +133,6 @@ BNPB于2026年12月4日发布的日报记录了万丹省、东南苏拉威西省
 ## 引用本页
 
 Mimirwiki. "印度尼西亚雨季." 版本 4b5f889c, 2026-12-04. https://mimirwiki.com/zh/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/indonesian-rainy-season](https://mimirwiki.com/zh/wiki/indonesian-rainy-season)

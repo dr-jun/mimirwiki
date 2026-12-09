@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ja/wiki/korea-research-institute-spin-offs)
+
 # 韓国の研究所企業
 
 > 韓国の研究所企業は、「研究開発特区の育成に関する特別法」第9条の3に基づき研究開発特区内で登録される企業で、公的研究機関や大学が10%以上を出資し、公的研究で生まれた技術を事業化する。2026年11月末時点で、全国19の特区に1,389社が稼働していた。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の研究所企業." 版 5be1fe8b, 2026-12-07. https://mimirwiki.com/ja/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ja/wiki/korea-research-institute-spin-offs)

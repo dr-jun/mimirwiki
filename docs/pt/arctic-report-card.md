@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arctic-report-card
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/arctic-report-card](https://mimirwiki.com/pt/wiki/arctic-report-card)
+
 # Arctic Report Card
 
 > O Arctic Report Card é uma avaliação climática anual revisada por pares, lançada em 2006 e historicamente publicada pela NOAA. O Programa de Monitoramento e Avaliação do Ártico (AMAP) coordena a revisão científica independente. Após a perda do apoio principal da NOAA, a União Geofísica Americana (AGU) anunciou, em 9 de setembro de 2026, que forneceria infraestrutura e apoio à divulgação e à organização de encontros para que a equipe editorial independente pudesse publicar a 21ª edição anual em dezembro de 2026.
@@ -121,3 +123,6 @@ Sim. O Programa de Monitoramento e Avaliação do Ártico (AMAP) coordena a revi
 ## Citar esta página
 
 Mimirwiki. "Arctic Report Card." Versão 2b59545e, 2026-12-08. https://mimirwiki.com/pt/wiki/arctic-report-card
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/arctic-report-card](https://mimirwiki.com/pt/wiki/arctic-report-card)

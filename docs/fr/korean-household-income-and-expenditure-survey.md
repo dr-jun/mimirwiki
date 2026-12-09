@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/fr/wiki/korean-household-income-and-expenditure-survey)
+
 # Enquête sur les revenus et les dépenses des ménages (Corée du Sud)
 
 > L'Enquête sur les revenus et les dépenses des ménages est l'enquête nationale trimestrielle sud-coréenne sur le revenu mensuel des ménages, leurs dépenses et la répartition des revenus, couvrant l'ensemble des ménages d'au moins une personne. Dans son rapport du 26 novembre 2026 sur le troisième trimestre, le revenu mensuel nominal des ménages a augmenté de 0,8 % en glissement annuel pour atteindre 5 480 000 KRW, tandis que le revenu réel a baissé de 2,1 % et que le revenu disponible a reculé de 1,7 % pour s'établir à 4 306 000 KRW.
@@ -117,3 +119,6 @@ Au troisième trimestre 2026, le ratio de part du quintile de revenu disponible 
 ## Citer cette page
 
 Mimirwiki. "Enquête sur les revenus et les dépenses des ménages (Corée du Sud)." Version 246fef3d, 2026-11-26. https://mimirwiki.com/fr/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/fr/wiki/korean-household-income-and-expenditure-survey)

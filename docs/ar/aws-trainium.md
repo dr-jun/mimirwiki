@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/aws-trainium
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/aws-trainium](https://mimirwiki.com/ar/wiki/aws-trainium)
+
 # AWS Trainium
 
 > تمتد عائلة AWS Trainium عبر أجيال Trn1 وTrn2 والجيل الثالث Trainium3 بدقة تصنيع 3 نانومتر (مع قابلية التوسع حتى 144 شريحة لكل خادم Trn3 UltraServer)، وتتم برمجتها عبر حزمة AWS Neuron SDK التي تدعم PyTorch وJAX وHuggingFace وvLLM. في 1 ديسمبر 2026، خلال مؤتمر AWS re:Invent، كشفت أمازون عن Trainium3SR في معاينة محدودة، حيث تجمع بين Trainium3 لمرحلة التعبئة المسبقة (prefill) للمطالبة وشريحة متخصصة قائمة على ذاكرة SRAM لفك ترميز الرموز (decode)، مسجلةً ما يصل إلى 2,200 رمز مخرج في الثانية على نموذج Amazon Ergo. كما صرحت أمازون بأن Trainium4 يستهدف 10 أضعاف القدرة الحوسبية لـ Trainium3 قبل الإطلاق المخطط له في عام 2027.
@@ -123,3 +125,6 @@ AWS Trainium هي عائلة مسرعات الذكاء الاصطناعي الم
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "AWS Trainium." الإصدار a7fa7748, 2026-12-02. https://mimirwiki.com/ar/wiki/aws-trainium
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/aws-trainium](https://mimirwiki.com/ar/wiki/aws-trainium)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/de/wiki/abu-dhabi-grand-prix)
+
 # Großer Preis von Abu Dhabi
 
 > Der Große Preis von Abu Dhabi ist ein Rennen der Formel-1-Weltmeisterschaft auf dem Yas Marina Circuit auf der Insel Yas in Abu Dhabi in den Vereinigten Arabischen Emiraten. Er wurde 2009 erstmals als Saisonfinale ausgetragen. Das Rennen führt über 58 Runden auf der 5,281 km langen Strecke und umfasst insgesamt 306,188 km. Der Formel 1 Etihad Airways Abu Dhabi Grand Prix 2026 findet vom 4. bis 6. Dezember statt. Das Qualifying ist am 5. Dezember, das Rennen über 58 Runden am 6. Dezember.
@@ -113,3 +115,6 @@ Stand 5. Dezember 2026 liegen die Ergebnisse noch nicht vor. Der Grand Prix übe
 ## Diese Seite zitieren
 
 Mimirwiki. "Großer Preis von Abu Dhabi." Version 669b7fe1, 2026-12-05. https://mimirwiki.com/de/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/de/wiki/abu-dhabi-grand-prix)

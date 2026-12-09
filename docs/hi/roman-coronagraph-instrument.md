@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/roman-coronagraph-instrument](https://mimirwiki.com/hi/wiki/roman-coronagraph-instrument)
+
 # रोमन कोरोनाग्राफ उपकरण
 
 > रोमन का मुख्य वाइड फील्ड इंस्ट्रूमेंट (WFI) सुदूर अंतरिक्ष के विस्तृत सर्वेक्षण करता है। रोमन कोरोनाग्राफ प्रकाशीय मास्क और तरंगाग्र नियंत्रण की ‘डार्क होल डिगिंग’ तकनीक से निकटवर्ती तारों की चकाचौंध दबाता है। 7 दिसंबर 2026 को नासा और JPL ने इसका पहला प्रदर्शन जारी किया, जिसमें उपकरण ने दक्षिणी गोलार्ध से दिखने वाले चमकीले तारे बीटा कैरिनी का 99.9999% से अधिक प्रकाश रोका। इस परीक्षण ने रोमन और भावी वेधशालाओं से अधिक पुराने, ठंडे और कम चमकीले बहिर्ग्रहों की तस्वीरें लेने के लिए आवश्यक उच्च-कंट्रास्ट इमेजिंग तकनीक की पुष्टि की।
@@ -114,3 +116,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "रोमन कोरोनाग्राफ उपकरण." संस्करण d48236bc, 2026-12-09. https://mimirwiki.com/hi/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/roman-coronagraph-instrument](https://mimirwiki.com/hi/wiki/roman-coronagraph-instrument)

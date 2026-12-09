@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ja/wiki/eu-ngt-plant-regulation)
+
 # EUの新ゲノム技術（NGT）による植物に関する規則
 
 > 規則（EU）2026/1388は、標的突然変異誘発とシスジェネシスによる新ゲノム技術（NGT）を用いて得られた植物とその製品を規制するEU法令である。2026年6月17日に採択され、同年7月16日に発効し、2028年7月17日から適用される。NGT-1には種子の表示と公開データベースへの掲載が求められ、NGT-2には既存の遺伝子組換え生物（GMO）のトレーサビリティと表示の要件が全面的に適用される。
@@ -132,3 +134,6 @@ NGT植物について特許を取得できる。ただし、自然界に存在�
 ## このページを引用する
 
 Mimirwiki. "EUの新ゲノム技術（NGT）による植物に関する規則." 版 7153947b, 2026-12-03. https://mimirwiki.com/ja/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ja/wiki/eu-ngt-plant-regulation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/nasdaq-23-5-trading](https://mimirwiki.com/hi/wiki/nasdaq-23-5-trading)
+
 # नैस्डैक 23/5 कारोबार
 
 > नैस्डैक 23/5 के तहत कारोबार रविवार रात 9:00 बजे से शुक्रवार रात 8:00 बजे तक (ET) चलता है। सोमवार से गुरुवार तक रखरखाव के लिए हर रात 8:00 से 9:00 बजे तक विराम रहता है। अमेरिकी प्रतिभूति और विनिमय आयोग (SEC) ने अप्रैल 2026 में इसे मंजूरी दी (SR-NASDAQ-2025-109) और यह व्यवस्था 6 दिसंबर 2026 को शुरू हुई। मौजूदा दिन का सत्र सुबह 4:00 बजे से रात 8:00 बजे तक चलता है। नया रात्रि सत्र रात 9:00 बजे से सुबह 4:00 बजे तक (ET) एक दूसरे, स्वतंत्र ऑर्डर मिलान इंजन पर चलता है।
@@ -127,3 +129,6 @@ SEC से मंजूर नियमावली (प्रतिभूति
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "नैस्डैक 23/5 कारोबार." संस्करण 3d077081, 2026-12-08. https://mimirwiki.com/hi/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/nasdaq-23-5-trading](https://mimirwiki.com/hi/wiki/nasdaq-23-5-trading)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/zh/wiki/korea-university-ai-subscription-program)
+
 # 韩国大学生人工智能联合订阅支持计划
 
 > 韩国教育部拟于2027年3月启动大学生人工智能联合订阅支持计划，安排199.6亿韩元（约200亿韩元）国家预算，并由参与高校配套出资。韩国私学振兴财团协调高校联合体统一签约，为在校本科生和研究生提供付费生成式人工智能服务。
@@ -122,3 +124,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国大学生人工智能联合订阅支持计划." 版本 c48335eb, 2026-12-07. https://mimirwiki.com/zh/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/zh/wiki/korea-university-ai-subscription-program)

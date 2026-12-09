@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-neon
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/gemini-4-neon](https://mimirwiki.com/hi/wiki/gemini-4-neon)
+
 # जेमिनी 4 नियॉन (Gemini 4 Neon)
 
 > Gemini 4 Neon (`gemini-4-neon`) Google DeepMind द्वारा 18 नवंबर 2026 को जारी एक बहुविध तर्क बड़ा भाषा मॉडल है। यह Gemini 4 Carbon से अनुकूलित है और टेक्स्ट, छवियों, ऑडियो, वीडियो और PDF को 1,000,000 टोकन की एकीकृत संदर्भ विंडो में संसाधित करता है। सिंक्रोनस आउटपुट सीमा 64,000 टोकन है (या बैकग्राउंड लॉन्ग डिकोड के माध्यम से 1,000,000), और ज्ञान कट-ऑफ मार्च 2026 है। 2026-11-23 तक मानक API मूल्य निर्धारण है: प्रति 1M इनपुट टोकन $3.00, प्रति 1M कैश्ड इनपुट टोकन $0.15 और प्रति 1M आउटपुट टोकन $15.00।
@@ -185,3 +187,6 @@ Google DeepMind की 18 नवंबर 2026 की रिलीज़ घो�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "जेमिनी 4 नियॉन (Gemini 4 Neon)." संस्करण bbeda3db, 2026-11-23. https://mimirwiki.com/hi/wiki/gemini-4-neon
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/gemini-4-neon](https://mimirwiki.com/hi/wiki/gemini-4-neon)

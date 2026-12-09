@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-tariff-quota-system](https://mimirwiki.com/hi/wiki/korea-tariff-quota-system)
+
 # दक्षिण कोरिया की शुल्क कोटा प्रणाली
 
 > दक्षिण कोरिया की शुल्क कोटा प्रणाली में सीमा शुल्क अधिनियम की धारा 71 के तहत राष्ट्रपति की डिक्री से तय अवधि के लिए आयात शुल्क में 40 प्रतिशत अंक तक की कमी या वृद्धि की जा सकती है। समायोजन पूरी आयात मात्रा पर या मंत्रालय की सिफारिश वाले सीमित कोटे तक लागू होता है। सरकार ने 2 दिसंबर 2026 को 1 जनवरी 2027 से लागू करने के लिए 88 औद्योगिक और जनजीवन से जुड़ी वस्तुओं पर 927.8 अरब दक्षिण कोरियाई वॉन (KRW) की शुल्क राहत और उल्लंघनकर्ताओं को तीन साल तक कोटा सिफारिश से वंचित रखने का प्रस्ताव घोषित किया।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया की शुल्क कोटा प्रणाली." संस्करण fe732756, 2026-12-06. https://mimirwiki.com/hi/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-tariff-quota-system](https://mimirwiki.com/hi/wiki/korea-tariff-quota-system)

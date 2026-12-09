@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/wiki/korea-regional-doctor-support-centers)
+
 # Regional Doctor Support Centers in Korea
 
 > Regional Doctor Support Centers in Korea form a two-tier national support system under Article 14 of the Regional Doctors Act, scheduled to open in January 2027 ahead of the first 2027 regional-track medical school intake. Announced by the Ministry of Health and Welfare on December 8, 2026, the network consists of one central center entrusted to a National Medical Center (NMC) and KAMC consortium and eight regional centers hosted at national university hospitals, backed by 1.63 billion KRW in 2027 national funding.
@@ -124,3 +126,6 @@ The finalized 2027 national budget is 1.63 billion KRW, comprising 770 million K
 ## Cite this page
 
 Mimirwiki. "Regional Doctor Support Centers in Korea." Version cbf204af, 2026-12-08. https://mimirwiki.com/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/wiki/korea-regional-doctor-support-centers)

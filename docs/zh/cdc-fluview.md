@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cdc-fluview
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cdc-fluview](https://mimirwiki.com/zh/wiki/cdc-fluview)
+
 # CDC FluView
 
 > CDC FluView 是美国疾病控制与预防中心（CDC）的每周流感监测系统，通过交互式数据面板和各州报告追踪临床实验室检测阳性率、流感样病例（ILI）门诊就诊情况、实验室确诊流感住院率（FluSurv-NET）和儿童死亡情况。2026年12月4日发布的第47监测周（截至11月28日）数据显示，全美流感活动上升，约5%的门诊就诊与流感样疾病有关，估计本流感季已有至少640万例流感病例。
@@ -120,3 +122,6 @@ FluView 是展示人群层面趋势的公共卫生监测报告系统。个人医
 ## 引用本页
 
 Mimirwiki. "CDC FluView." 版本 42df7ce9, 2026-12-05. https://mimirwiki.com/zh/wiki/cdc-fluview
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cdc-fluview](https://mimirwiki.com/zh/wiki/cdc-fluview)

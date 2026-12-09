@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/perplexity-time-machine](https://mimirwiki.com/it/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > Con `POST /search` e `POST /v1/context`, gli sviluppatori possono usare un timestamp RFC 3339 in `snapshot_as_of`, riferito a un momento passato non più lontano di 365 giorni, per cercare sul web senza includere informazioni successive e consultare le copie archiviate. Nei livelli di utilizzo da 1 a 5, Time Machine ha una quota separata di 50 richieste totali per API.
@@ -113,3 +115,6 @@ La Search API omette le pagine prive di una copia disponibile entro il limite te
 ## Cita questa pagina
 
 Mimirwiki. "Perplexity Time Machine." Versione 16806918, 2026-11-30. https://mimirwiki.com/it/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/perplexity-time-machine](https://mimirwiki.com/it/wiki/perplexity-time-machine)

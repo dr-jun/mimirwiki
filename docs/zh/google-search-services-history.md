@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/google-search-services-history](https://mimirwiki.com/zh/wiki/google-search-services-history)
+
 # Google 搜索服务历史记录
 
 > Google 搜索服务历史记录是一项 Google 账号设置，用于管理搜索、地图、购物、航班、酒店、翻译和新闻中的活动记录。2026 年 11 月 30 日，Google 宣布将在未来几个月内面向全球推出一项设置，允许用户继续保存历史记录，同时选择不将今后的搜索服务活动用于训练生成式 AI 模型。
@@ -114,3 +116,6 @@ Google 在 2026 年 11 月 30 日的公告中说明，新选项允许用户继�
 ## 引用本页
 
 Mimirwiki. "Google 搜索服务历史记录." 版本 e64e7a5b, 2026-12-01. https://mimirwiki.com/zh/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/google-search-services-history](https://mimirwiki.com/zh/wiki/google-search-services-history)

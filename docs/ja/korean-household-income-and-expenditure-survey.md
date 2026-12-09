@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ja/wiki/korean-household-income-and-expenditure-survey)
+
 # 家計動向調査（韓国）
 
 > 家計動向調査は、単身世帯を含む一人以上の全世帯を対象とする、韓国の月次家計所得、消費支出、所得分配に関する四半期全国統計調査です。2026年11月26日公表の第3四半期報告では、名目の月平均家計所得が前年同期比0.8%増の5,480,000ウォンとなった一方、実質では2.1%減少しました。可処分所得は1.7%減の4,306,000ウォンでした。
@@ -117,3 +119,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "家計動向調査（韓国）." 版 39c022f2, 2026-11-26. https://mimirwiki.com/ja/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ja/wiki/korean-household-income-and-expenditure-survey)

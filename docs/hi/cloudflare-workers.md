@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cloudflare-workers](https://mimirwiki.com/hi/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workers, Cloudflare का एक सर्वरलेस कंप्यूट प्लेटफ़ॉर्म है, जो V8 आइसोलेट्स और workerd रनटाइम का उपयोग करते हुए अपने वैश्विक नेटवर्क पर JavaScript, TypeScript, Python, Rust और WebAssembly चलाता है। 2017 में घोषित इस प्लेटफ़ॉर्म में वेब मानक APIs, Node.js संगतता और storage bindings उपलब्ध हैं। 2026-11-23 तक, Cloudflare Workers Free और $5 प्रति माह से शुरू होने वाला Workers Paid प्लान प्रदान करता है।
@@ -235,3 +237,6 @@ workerd (उच्चारण “वर्कर-डी”) एक ओपन-�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Cloudflare Workers." संस्करण 5a3c3cb7, 2026-11-25. https://mimirwiki.com/hi/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cloudflare-workers](https://mimirwiki.com/hi/wiki/cloudflare-workers)

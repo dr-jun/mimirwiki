@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt-dots
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/chatgpt-dots](https://mimirwiki.com/pt/wiki/chatgpt-dots)
+
 # ChatGPT Dots
 
 > O ChatGPT Dots é o assistente pessoal de IA da OpenAI que fica sempre ativo no ChatGPT e cuida de tarefas recorrentes e de várias etapas entre conversas. Cada dot usa um computador dedicado na nuvem, com acesso opcional a computadores locais e suporte a mais de 10 mil plugins, e segue as permissões e regras de aprovação definidas pelo usuário. Em 2 de dezembro de 2026, a OpenAI ampliou a disponibilidade para o ChatGPT Plus em todo o mundo e para diferentes planos no EEE, no Reino Unido e na Suíça.
@@ -142,3 +144,6 @@ A OpenAI afirma que não treina seus modelos diretamente com conversas de pesqui
 ## Citar esta página
 
 Mimirwiki. "ChatGPT Dots." Versão 395e2d57, 2026-12-03. https://mimirwiki.com/pt/wiki/chatgpt-dots
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/chatgpt-dots](https://mimirwiki.com/pt/wiki/chatgpt-dots)

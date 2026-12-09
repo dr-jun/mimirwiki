@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/windows-insider-program](https://mimirwiki.com/es/wiki/windows-insider-program)
+
 # Programa Windows Insider
 
 > El Programa Windows Insider distribuye compilaciones preliminares de Windows 11 desde Configuración a través de canales como Beta, Experimental, Vista previa de lanzamiento y Experimental (plataformas futuras). Flight Hub, en Microsoft Learn, registra las compilaciones. Las funciones suelen desplegarse de forma gradual mediante el despliegue controlado de funciones y pueden cambiar o retirarse antes del lanzamiento general. El 4 de diciembre de 2026, Microsoft publicó cinco compilaciones de 26H2, 26H1 y plataformas futuras, incluida una versión preliminar de RDMA sobre USB4 para desarrolladores.
@@ -123,3 +125,6 @@ No. Las notas de la versión de Microsoft indican expresamente que las funciones
 ## Citar esta página
 
 Mimirwiki. "Programa Windows Insider." Versión f72a358e, 2026-12-06. https://mimirwiki.com/es/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/windows-insider-program](https://mimirwiki.com/es/wiki/windows-insider-program)

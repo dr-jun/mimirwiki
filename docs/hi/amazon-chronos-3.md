@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/amazon-chronos-3](https://mimirwiki.com/hi/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > Chronos-3 पाँच आकारों में उपलब्ध है, chronos-3-tiny (25M) से chronos-3-large (1.5B) तक। यह एकचर, बहुचर और सहचरों पर आधारित शून्य-उदाहरण (ज़ीरो-शॉट) पूर्वानुमान देता है। Chronos-2 की तुलना में इसकी अधिकतम संदर्भ लंबाई 8,192 से बढ़कर 32,768 समय चरण और क्वांटाइल स्तरों की संख्या 21 से बढ़कर 103 (0.001 से 0.999) हो गई। इसमें प्राकृतिक भाषा में दिए गए निर्देशों से पूर्वानुमान समायोजित करने की सुविधा है। इसके लिए एक अलग बड़ा भाषा मॉडल (LLM) घटनाओं के विवरण को संरचित पाठ में बदलता है। यह योग, अधिकतम और न्यूनतम के प्रायिकता वितरण का सीधे पूर्वानुमान भी देता है। ब्लॉग, GitHub टैग v3.0.0, PyPI संस्करण 3.0.0 और Hugging Face मॉडल कार्ड पर 4 दिसंबर 2026 की तारीख है, जबकि README के News अनुभाग की प्रविष्टि पर 6 दिसंबर 2026 की तारीख है।
@@ -116,3 +118,6 @@ Chronos-3 में अधिकतम संदर्भ लंबाई 8,192 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Amazon Chronos-3." संस्करण 1f3279cb, 2026-12-07. https://mimirwiki.com/hi/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/amazon-chronos-3](https://mimirwiki.com/hi/wiki/amazon-chronos-3)

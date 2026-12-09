@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/boston-celtics
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/boston-celtics](https://mimirwiki.com/ar/wiki/boston-celtics)
+
 # بوسطن سلتيكس (Boston Celtics)
 
 > بوسطن سلتيكس فريق من المنطقة الشرقية في دوري NBA ومقره بوسطن. في 2026-11-24 فاز بوسطن على واشنطن ويزاردز 131-116 بفضل 41 نقطة لجايسون تيتوم و28 نقطة لبول جورج، ليضع حدا لسلسلة أربع هزائم ويرفع رصيده إلى 3-0 في المجموعة C للمنطقة الشرقية بكأس NBA الإماراتية (Emirates NBA Cup).
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بوسطن سلتيكس (Boston Celtics)." الإصدار a258f965, 2026-11-25. https://mimirwiki.com/ar/wiki/boston-celtics
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/boston-celtics](https://mimirwiki.com/ar/wiki/boston-celtics)

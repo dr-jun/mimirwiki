@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/lux-supercomputer
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/lux-supercomputer](https://mimirwiki.com/ar/wiki/lux-supercomputer)
+
 # الحاسوب الفائق Lux
 
 > الحاسوب الفائق Lux هو نظام للذكاء الاصطناعي والحوسبة عالية الأداء يعمل بمعالجات AMD، صممته شركة Hewlett Packard Enterprise لصالح المختبر الوطني لأوك ريدج التابع لوزارة الطاقة الأمريكية. فُتح النظام أمام المستخدمين العلميين في 16 نوفمبر 2026، وظهر في المرتبة الرابعة عشرة في قائمة TOP500 لشهر نوفمبر 2026 بأداء 220.79 بيتافلوب في HPL. واعتباراً من 2026-11-23، يتألف النظام من 504 عقدة من طراز HPE ProLiant Compute XD685 تضم 4,032 وحدة معالجة رسومية AMD Instinct MI355X، ويدعم مهمة Genesis التابعة لوزارة الطاقة.
@@ -170,3 +172,6 @@ Lux هو حاسوب فائق يعمل بمعالجات AMD، ويندرج ضمن
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الحاسوب الفائق Lux." الإصدار 62139365, 2026-11-23. https://mimirwiki.com/ar/wiki/lux-supercomputer
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/lux-supercomputer](https://mimirwiki.com/ar/wiki/lux-supercomputer)

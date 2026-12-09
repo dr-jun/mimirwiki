@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/social-security-full-retirement-age](https://mimirwiki.com/fr/wiki/social-security-full-retirement-age)
+
 # Âge de la retraite à taux plein de la Sécurité sociale américaine
 
 > En vertu du droit fédéral de la Sécurité sociale (42 U.S.C. §416 et 20 CFR §404.409), l'âge de la retraite à taux plein est passé progressivement de 65 ans, pour les personnes nées avant 1938, à 67 ans, pour les personnes nées en 1960 ou après. Une demande dès l'âge de 62 ans réduit définitivement les prestations mensuelles, tandis qu'un report au-delà de l'âge de la retraite à taux plein les augmente jusqu'à 70 ans. Le 20 novembre 2026, la loi Claiming Age Clarity Act (H.R. 5284) a été promulguée. Elle ordonne à la Social Security Administration de remplacer l'expression « full retirement age » par « standard monthly benefit age » dans ses documents, sans modifier les âges légaux des prestations.
@@ -119,3 +121,6 @@ En vertu de l'article 2 de H.R. 5284, le Commissaire à la Sécurité sociale do
 ## Citer cette page
 
 Mimirwiki. "Âge de la retraite à taux plein de la Sécurité sociale américaine." Version 6fa40fc6, 2026-11-29. https://mimirwiki.com/fr/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/social-security-full-retirement-age](https://mimirwiki.com/fr/wiki/social-security-full-retirement-age)

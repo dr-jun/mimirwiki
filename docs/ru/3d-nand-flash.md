@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/3d-nand-flash](https://mimirwiki.com/ru/wiki/3d-nand-flash)
+
 # Флеш-память 3D NAND
 
 > 3D NAND представляет собой энергонезависимую флеш-память, в которой ячейки размещаются слоями, чтобы увеличить объём данных на единицу площади. SK hynix поставляет клиентские SSD на базе 321-слойной QLC NAND ёмкостью 1 и 2 ТБ. В предварительной программе ISSCC 2027 заявлены исследовательские доклады о 375-слойной памяти SK hynix, памяти Samsung с 5XX слоями и 240-слойной PLC-памяти Solidigm.
@@ -122,3 +124,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Флеш-память 3D NAND." Версия b2973981, 2026-11-30. https://mimirwiki.com/ru/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/3d-nand-flash](https://mimirwiki.com/ru/wiki/3d-nand-flash)

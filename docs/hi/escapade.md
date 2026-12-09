@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/escapade](https://mimirwiki.com/hi/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE एक नासा और यूसी बर्कली का जुड़वा-यान मिशन है (ब्लू और गोल्ड), जो अध्ययन करता है कि सौर पवन मंगल के वायुमंडल को कैसे हटाती है। 2025-11-13 को ब्लू ओरिजिन के न्यू ग्लेन से प्रक्षेपित और रॉकेट लैब द्वारा निर्मित ये ऑर्बिटर 2026-11-07 और 2026-11-09 को संचालित पृथ्वी फ्लाईबाई पूरी कर चुके हैं। नासा ने 2026-11-23 को पृथ्वी की विदाई छवियाँ जारी कीं, और मंगल पर सितंबर 2027 में आगमन लक्षित है।
@@ -132,3 +134,6 @@ ESCAPADE ने नवंबर 2026 में दो संचालित प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ESCAPADE." संस्करण 3ba65e8c, 2026-11-24. https://mimirwiki.com/hi/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/escapade](https://mimirwiki.com/hi/wiki/escapade)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/qcd-instanton](https://mimirwiki.com/zh/wiki/qcd-instanton)
+
 # QCD 瞬子
 
 > QCD 瞬子描述标准模型所预言的强相互作用真空中拓扑不同的构型之间的量子隧穿。这一过程会翻转夸克的手征性，物质净量保持不变。欧洲核子研究中心（CERN）的 ATLAS 合作组在 2026 年 11 月 17 日发布、12 月 1 日修订的预印本（arXiv:2611.22092）中报告了大型强子对撞机（LHC）上的首次此类搜寻。该搜寻使用了积分亮度为 1.6 nb^-1 的低亮度 13 TeV 质子-质子碰撞数据，观测到显著性为 3.5 σ 的各向同性事件超额，尚未达到确认发现的标准。
@@ -121,3 +123,6 @@ QCD 瞬子会翻转夸克的手征性，物质净量保持不变。它们是电�
 ## 引用本页
 
 Mimirwiki. "QCD 瞬子." 版本 23b7e088, 2026-12-08. https://mimirwiki.com/zh/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/qcd-instanton](https://mimirwiki.com/zh/wiki/qcd-instanton)

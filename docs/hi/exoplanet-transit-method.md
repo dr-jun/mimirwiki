@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/exoplanet-transit-method](https://mimirwiki.com/hi/wiki/exoplanet-transit-method)
+
 # बहिर्ग्रह पारगमन विधि (Exoplanet Transit Method)
 
 > बहिर्ग्रह पारगमन विधि सौरमंडल के बाहर संभावित ग्रहों का पता लगाती है, जब कोई परिक्रमा करता ग्रह तारे के सामने से गुजरता है और तारे की चमक में आवर्ती कमी उत्पन्न होती है। NASA के Kepler और TESS मिशनों द्वारा उपयोग किए गए पारगमन संकेतों के लिए मिथ्या धनात्मक को खारिज करने हेतु अनुवर्ती विश्लेषण आवश्यक है। नवंबर 2026 में OpenAI ने शौकिया खोजों द्वारा Kepler के 200 से अधिक संकेत और 49 अलग अभ्यर्थी चिह्नित करने की रिपोर्ट दी।
@@ -120,3 +122,6 @@ NASA के Kepler/K2 मिशन और ट्रांज़िटिंग �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बहिर्ग्रह पारगमन विधि (Exoplanet Transit Method)." संस्करण eec6f67b, 2026-11-28. https://mimirwiki.com/hi/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/exoplanet-transit-method](https://mimirwiki.com/hi/wiki/exoplanet-transit-method)

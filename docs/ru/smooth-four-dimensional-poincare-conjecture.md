@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ru/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # Гладкая четырёхмерная гипотеза Пуанкаре
 
 > В 1982 году Майкл Х. Фридман доказал, что всякое топологическое четырёхмерное многообразие, гомотопически эквивалентное S^4, гомеоморфно S^4. Вопрос о диффеоморфизме в гладком случае остался открытым. Контрпример называют экзотической 4-сферой. 4 декабря 2026 года OpenAI разместила в github.com/openai/math шесть препринтов (семейство 381) и формализацию на Lean. По заявлению OpenAI, внутренняя модель ИИ построила экзотические 4-сферы с помощью гомологий Хованова и неабелевых монополей. Независимая проверка, рецензирование и аудит аксиом Lean пока не подтверждены.
@@ -118,3 +120,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Гладкая четырёхмерная гипотеза Пуанкаре." Версия 25a0ba5e, 2026-12-07. https://mimirwiki.com/ru/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ru/wiki/smooth-four-dimensional-poincare-conjecture)

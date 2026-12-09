@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/rokits](https://mimirwiki.com/ja/wiki/rokits)
+
 # ROKITS
 
 > ROKITSは、韓国天文研究院（KASI）が開発した広視野の宇宙天気観測装置で、2025年11月27日にヌリロケットの4回目の打ち上げでCAS500-3に搭載されて打ち上げられた。可視光の3系統（557.7 nm、630.0 nm、広帯域可視光）を用い、視野角90度で幅700 kmを超える二次元画像を約200 mの分解能で取得する。2026年12月3日、KASIは打ち上げから1年の極域オーロラ観測成果を公表し、2028年5月までの運用延長を確認した。
@@ -121,3 +123,6 @@ KASIは打ち上げ1周年に合わせ、2026年8月18日に撮影した南極�
 ## このページを引用する
 
 Mimirwiki. "ROKITS." 版 9d913063, 2026-12-06. https://mimirwiki.com/ja/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/rokits](https://mimirwiki.com/ja/wiki/rokits)

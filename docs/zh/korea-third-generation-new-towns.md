@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-third-generation-new-towns](https://mimirwiki.com/zh/wiki/korea-third-generation-new-towns)
+
 # 韩国第三代新城
 
 > 韩国第三代新城是国土交通部（MOLIT）和韩国土地住宅公社（LH）依据《公共住宅特别法》在首都圈开发的公共住宅区。主要片区包括南杨州王宿、南杨州王宿2、河南校山、仁川桂阳、高阳昌陵和富川大壮。购房者须区分总体供应计划、各地块的申购公告和入住时间表。
@@ -124,3 +126,6 @@ LH申购平台上的区域供应计划提供总体时间安排。最终供应套
 ## 引用本页
 
 Mimirwiki. "韩国第三代新城." 版本 8bb9d852, 2026-12-03. https://mimirwiki.com/zh/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-third-generation-new-towns](https://mimirwiki.com/zh/wiki/korea-third-generation-new-towns)

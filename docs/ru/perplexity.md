@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/perplexity](https://mimirwiki.com/ru/wiki/perplexity)
+
 # Perplexity
 
 > Perplexity управляет движком ответов на основе веба и платформой API для разработчиков из семи сервисов: Agent API (`POST https://api.perplexity.ai/v1/agent`), Orchestrator API, Search API ($5.00 за 1000 стандартных запросов или $1.00 за 1000 запросов Fast Search, до 5 запросов на вызов), Context API, Monitor API ($1.00 за 1000 запусков или полученных URL), Embeddings API и Decisions API. После прекращения поддержки устаревших Sonar Chat Completions 27 сентября 2026 года разработчики перешли на Agent API, совместимый с Open Responses, который обеспечивает единый доступ к моделям OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, NVIDIA и Sonar, а также встроенный поиск по вебу, финансам и людям, песочницы для кода и инструменты MCP.
@@ -142,3 +144,6 @@ PerplexityBot/1.0 это автоматизированный поисковый
 ## Цитировать эту страницу
 
 Mimirwiki. "Perplexity." Версия b687cfac, 2026-11-23. https://mimirwiki.com/ru/wiki/perplexity
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/perplexity](https://mimirwiki.com/ru/wiki/perplexity)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/flung-8b](https://mimirwiki.com/wiki/flung-8b)
+
 # FLUNG 8B
 
 > FLUNG 8B is an open-weight language flow model trained from scratch by Black Forest Labs on roughly 1 trillion open-source text tokens and released under CC-BY-NC-4.0 on December 3, 2026. Unlike autoregressive models that emit one token per forward pass, FLUNG 8B denoises 128-token blocks in parallel, reaching 2 to 4 tokens per forward pass (and up to 6.5 with early stopping) in developer benchmarks.
@@ -117,3 +119,6 @@ No. Black Forest Labs states that FLUNG 8B was trained from scratch using variat
 ## Cite this page
 
 Mimirwiki. "FLUNG 8B." Version 1d0a0eb6, 2026-12-08. https://mimirwiki.com/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/wiki/flung-8b](https://mimirwiki.com/wiki/flung-8b)

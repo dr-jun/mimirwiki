@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/biosphere-change-rate](https://mimirwiki.com/wiki/biosphere-change-rate)
+
 # Biosphere Change Rate
 
 > Biosphere change rate measures how rapidly Earth's living systems change in biodiversity, biomass, and ecological function across geological and modern timescales. In a December 2, 2026 study in Proceedings of the Royal Society B (DOI 10.1098/rspb.2026.1941), University of Leicester-led researchers compared modern human impacts with 31 geological episodes and concluded that humanity is driving the second-fastest rate of biosphere degradation in Earth history, exceeded only by the Cretaceous-Palaeogene asteroid impact 66 million years ago.
@@ -125,3 +127,6 @@ The IPBES Global Assessment evaluates global biodiversity trends, and the Kunmin
 ## Cite this page
 
 Mimirwiki. "Biosphere Change Rate." Version 891c71cf, 2026-12-05. https://mimirwiki.com/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/wiki/biosphere-change-rate](https://mimirwiki.com/wiki/biosphere-change-rate)

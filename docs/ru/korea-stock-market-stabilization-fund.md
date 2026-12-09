@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ru/wiki/korea-stock-market-stabilization-fund)
+
 # Фонд стабилизации фондового рынка Южной Кореи
 
 > В 2020 году участники обязались внести в фонд 10,76 трлн вон по требованию. Фондом управляет независимый комитет по управлению инвестициями. В 2022 году фонд готовили к повторному запуску, однако покупки акций не состоялись. На фоне роста волатильности комитет 29 ноября 2026 года утвердил запрос на внесение средств. 30 ноября участники начали перечислять деньги и договорились с Комиссией по финансовым услугам увеличить объём фонда.
@@ -117,3 +119,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Фонд стабилизации фондового рынка Южной Кореи." Версия 1855ecca, 2026-11-30. https://mimirwiki.com/ru/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ru/wiki/korea-stock-market-stabilization-fund)

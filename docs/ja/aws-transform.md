@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-transform
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/aws-transform](https://mimirwiki.com/ja/wiki/aws-transform)
+
 # AWS Transform
 
 > AWS Transform は、レガシーワークロードのクラウド移行、メインフレームおよび Windows のモダナイゼーション、GitHub・GitLab・Bitbucket リポジトリ全体の継続的な技術的負債修復を行う AWS サービスです。継続的モダナイゼーションは2026年8月3日に一般提供され、2026年11月の re:Invent アップデートではアプリケーション中心の移行、AWS Health ライフサイクルイベント連携、メインフレームビルドエージェントのプレビュー、2026年11月30日の Amazon EBS Adaptive Volumes (gp3a および io2a) サポートが追加されました。
@@ -122,3 +124,6 @@ AWS Transform の継続的モダナイゼーションは OAuth 経由で GitHub�
 ## このページを引用する
 
 Mimirwiki. "AWS Transform." 版 0dc84fb5, 2026-12-01. https://mimirwiki.com/ja/wiki/aws-transform
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/aws-transform](https://mimirwiki.com/ja/wiki/aws-transform)

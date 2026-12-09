@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/little-snitch-7](https://mimirwiki.com/hi/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Objective Development ने Little Snitch 7 (संस्करण 7.0, बिल्ड 8100) को 7 दिसंबर 2026 को जारी किया। यह ऐप फ़ायरवॉल macOS 15.4 से macOS 27 तक के संस्करणों के साथ संगत है। कनेक्शन अलर्ट में नया Research Assistant अनुरोध करने पर अपरिचित नेटवर्क गंतव्यों के बारे में जानकारी देता है। इसके लिए वह यूरोपीय संघ में स्थित प्रॉक्सी सर्वर का उपयोग करता है, जो कैश में जानकारी उपलब्ध न होने पर Anthropic से पूछता है। पुराने स्टेटस मेनू की जगह इंटरैक्टिव Control Center ने ली है।
@@ -118,3 +120,6 @@ Control Center पुराने स्टेटस मेनू की जग�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Little Snitch 7." संस्करण 62c0eff1, 2026-12-08. https://mimirwiki.com/hi/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/little-snitch-7](https://mimirwiki.com/hi/wiki/little-snitch-7)

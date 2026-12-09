@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pydantic-pax
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/pydantic-pax](https://mimirwiki.com/ru/wiki/pydantic-pax)
+
 # Pydantic Pax
 
 > Pydantic Pax (pydantic-ai-pax)  -  официальный терминальный агент для программирования, построенный на бета-версии SDK Pydantic AI Harness и выпущенный командой Pydantic 25 ноября 2026 года. Модульная архитектура на основе плагинов сочетает набор возможностей Coder и песочничные инструменты рабочего пространства с поддержкой собственных агентов Pydantic AI, серверов MCP, трассировки Logfire и переключаемых провайдеров моделей.
@@ -115,3 +117,6 @@ Pydantic AI Harness (pydantic-ai-harness)  -  это бета-SDK для воз�
 ## Цитировать эту страницу
 
 Mimirwiki. "Pydantic Pax." Версия fe1dc46e, 2026-11-28. https://mimirwiki.com/ru/wiki/pydantic-pax
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/pydantic-pax](https://mimirwiki.com/ru/wiki/pydantic-pax)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/wiki/epstein-files-transparency-act-ii)
+
 # Epstein Files Transparency Act II
 
 > The Epstein Files Transparency Act II (H.R. 185) is a bipartisan U.S. federal bill passed by the House on December 1, 2026 (419-4) and by the Senate via unanimous consent on December 2, 2026, with the enrolled bill published by the Government Publishing Office on December 4, 2026. It adds Section 4 to Public Law 119-38, allowing state attorneys general, district attorneys, and victims to seek expedited federal court relief against the U.S. Attorney General. Presidential signature and enactment status remain unconfirmed as of December 6, 2026.
@@ -119,3 +121,6 @@ As of December 6, 2026, the enrolled bill was registered on December 4 after pas
 ## Cite this page
 
 Mimirwiki. "Epstein Files Transparency Act II." Version 120d3d88, 2026-12-06. https://mimirwiki.com/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/wiki/epstein-files-transparency-act-ii)

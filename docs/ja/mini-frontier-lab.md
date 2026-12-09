@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mini-frontier-lab](https://mimirwiki.com/ja/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Mini-Frontier-Lab（MFL）は、Metaと大学の共同研究チームが2026年12月に公開したベンチマークである。GPUを8基搭載した1ノードで、解法を限定しない29のLLM研究タスクと、ランダムな初期重みから対話モデルを訓練する5タスクのフルループなどを通じて、AIエージェントを評価する。評価した8つの最先端モデルのうち、人間の専門家水準を示すFrontier基準への単一試行での到達率（pass@1）は最高で3.4%だった。
@@ -118,3 +120,6 @@ Mini-Frontier-Labには、解法を限定せず、遂行に長時間を要する
 ## このページを引用する
 
 Mimirwiki. "Mini-Frontier-Lab." 版 86e5cfb2, 2026-12-07. https://mimirwiki.com/ja/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mini-frontier-lab](https://mimirwiki.com/ja/wiki/mini-frontier-lab)

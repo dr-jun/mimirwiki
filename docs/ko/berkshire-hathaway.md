@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/berkshire-hathaway
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/berkshire-hathaway](https://mimirwiki.com/ko/wiki/berkshire-hathaway)
+
 # 버크셔 해서웨이
 
 > 뉴욕증권거래소(NYSE: BRK.A, BRK.B)에 상장된 버크셔 해서웨이는 1970년부터 이사회 의장을 맡았던 워런 버핏(Warren E. Buffett)이 오랜 기간 이끈 미국 대표 복합기업이다. 버핏은 2025년 12월 31일 최고경영자(CEO)에서, 2026년 9월 이사회 의장에서 각각 물러나 명예회장(Chairman Emeritus)을 맡고 있었으며, 2026년 12월 1일 96세로 별세했다. 발표 시점 기준 CEO는 그레그 에이블(Greg Abel), 이사회 의장은 하워드 버핏(Howard Buffett)으로 경영권 승계는 이미 분리·완료된 상태였다.
@@ -127,3 +129,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "버크셔 해서웨이." 버전 689b7edd, 2026-12-02. https://mimirwiki.com/ko/wiki/berkshire-hathaway
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/berkshire-hathaway](https://mimirwiki.com/ko/wiki/berkshire-hathaway)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ja/wiki/korea-hospital-quality-assessment)
+
 # 韓国の医療の質評価
 
 > 韓国の医療の質評価は、保健福祉部が病院を6領域で評価して等級を付け、国民健康保険の支援金を算定する制度である。政府は2026年12月3日、13年ぶりの全面改定を承認した。2028年から上級総合病院は57指標、総合病院は60指標で別々に評価し、絶対評価への移行を進めるとともに、重症医療と地域医療の拠点機能を強化する。
@@ -132,3 +134,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の医療の質評価." 版 a5acff0b, 2026-12-03. https://mimirwiki.com/ja/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ja/wiki/korea-hospital-quality-assessment)

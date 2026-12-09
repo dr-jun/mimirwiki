@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/anthropic
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/anthropic](https://mimirwiki.com/ru/wiki/anthropic)
+
 # Anthropic
 
 > Anthropic, PBC  -  зарегистрированная в Делавэре корпорация общественной пользы (Nasdaq: ANT), которая разрабатывает семейство моделей ИИ Claude в соответствии с Политикой ответственного масштабирования. После IPO в ноябре 2026 года и шестинедельной паузы в предварительном обучении Anthropic и AWS 2 декабря объявили о возможности запускать Claude для инференса в центрах обработки данных клиентов через AWS AI Factories. 4 декабря 2026 года научный директор Джаред Каплан опубликовал динамику функции потерь при предварительном обучении и предложил учитывать её вместе с результатами тестов возможностей моделей и независимых оценок при определении темпов разработки передового ИИ.
@@ -179,3 +181,6 @@ LTBT  -  независимый целевой траст штата Делав
 ## Цитировать эту страницу
 
 Mimirwiki. "Anthropic." Версия aa4f59da, 2026-12-05. https://mimirwiki.com/ru/wiki/anthropic
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/anthropic](https://mimirwiki.com/ru/wiki/anthropic)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/black-friday](https://mimirwiki.com/es/wiki/black-friday)
+
 # Black Friday
 
 > El Black Friday es el evento anual de compras minoristas en EE. UU. que se celebra el viernes después del Día de Acción de Gracias, y en 2026 cae el 2026-11-27. La NRF proyecta 126 millones de compradores el Black Friday dentro de los 182.7 millones de compradores del fin de semana de Acción de Gracias, mientras que Adobe Analytics pronostica ventas navideñas en línea de 275.1 mil millones de dólares en 2026.
@@ -121,3 +123,6 @@ El 2026-09-28, Adobe Analytics pronosticó que el gasto navideño en línea en E
 ## Citar esta página
 
 Mimirwiki. "Black Friday." Versión 6e9bfce5, 2026-11-25. https://mimirwiki.com/es/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/black-friday](https://mimirwiki.com/es/wiki/black-friday)

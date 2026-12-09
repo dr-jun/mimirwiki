@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/linux-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/linux-foundation](https://mimirwiki.com/ru/wiki/linux-foundation)
+
 # Linux Foundation
 
 > Linux Foundation  -  некоммерческий технологический консорциум, образованный в 2007 году в результате слияния Open Source Development Labs (OSDL) и Free Standards Group (FSG). Фонд предоставляет сообществам открытого ПО независимый от поставщиков хостинг, правовую и операционную инфраструктуру, обучение, сертификацию и мероприятия. Фонд решает организационные задачи, а техническую проверку и включение патчей в ядро Linux выполняют сопровождающие ядра в рамках собственной иерархии.
@@ -122,3 +124,6 @@ Linux Foundation предоставляет независимую от пост
 ## Цитировать эту страницу
 
 Mimirwiki. "Linux Foundation." Версия 844389da, 2026-12-04. https://mimirwiki.com/ru/wiki/linux-foundation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/linux-foundation](https://mimirwiki.com/ru/wiki/linux-foundation)

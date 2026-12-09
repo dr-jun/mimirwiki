@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/deepseek-v4-1-flash](https://mimirwiki.com/hi/wiki/deepseek-v4-1-flash)
+
 # DeepSeek-V4.1-Flash
 
 > DeepSeek ने बहुमाध्यमीय MoE मॉडल DeepSeek-V4.1-Flash के वेट्स 10 सितंबर 2026 को MIT लाइसेंस के तहत जारी किए। इसकी तकनीकी रिपोर्ट 17 सितंबर (arXiv:2609.19969) और 1017 अपडेट 17 अक्टूबर 2026 को आया। होस्टेड API में इसका नाम deepseek-flash है। इसकी असममित कॉज़ल एनकोडर-डिकोडर संरचना में 552 अरब आधार पैरामीटर (इनपुट के लिए 8 अरब और आउटपुट के लिए 16 अरब सक्रिय) और 196 अरब Engram पैरामीटर हैं। कुल 748 अरब पैरामीटर वाले इस मॉडल की संदर्भ विंडो 10 लाख टोकन की है। 3 दिसंबर 2026 को Axel Labs ने एक 24 GB RTX 4090 और 468.1 GiB सर्वर RAM का उपयोग करके 1017 वेट्स चलाने का प्रदर्शन किया।
@@ -118,3 +120,6 @@ DeepSeek-V4.1-Flash-1017 एक अद्यतन चेकपॉइंट ह�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "DeepSeek-V4.1-Flash." संस्करण 2847b6f9, 2026-12-05. https://mimirwiki.com/hi/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/deepseek-v4-1-flash](https://mimirwiki.com/hi/wiki/deepseek-v4-1-flash)

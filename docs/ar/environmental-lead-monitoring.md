@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/environmental-lead-monitoring](https://mimirwiki.com/ar/wiki/environmental-lead-monitoring)
+
 # رصد الرصاص البيئي
 
 > يقيس رصد الرصاص البيئي تركيزات الرصاص في الهواء والتربة والغبار والمياه باستخدام أجهزة رصد مستمرة وعينات مخبرية، لتتبع التلوث الخارجي وتوجيه الإجراءات الصحية العامة. وفي الولايات المتحدة، تحدد معايير وكالة حماية البيئة للهواء حدًا متوسطه 0.15 ميكروغرام لكل متر مكعب خلال 3 أشهر، بينما تستخدم مراكز السيطرة على الأمراض والوقاية منها (CDC) قيمة مرجعية لمستوى الرصاص في الدم تبلغ 3.5 ميكروغرام لكل ديسيلتر لفحص الأفراد سريريًا.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "رصد الرصاص البيئي." الإصدار fbb178fb, 2026-11-26. https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/environmental-lead-monitoring](https://mimirwiki.com/ar/wiki/environmental-lead-monitoring)

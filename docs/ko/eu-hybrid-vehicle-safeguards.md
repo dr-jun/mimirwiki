@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ko/wiki/eu-hybrid-vehicle-safeguards)
+
 # EU 하이브리드차 수입 세이프가드 (EU Hybrid Vehicle Safeguards)
 
 > EU 하이브리드차 수입 세이프가드는 2026년 12월 1일부터 모든 원산지의 일반 하이브리드(HEV) 및 플러그인 하이브리드(PHEV) 신차에 적용되는 EU의 잠정 수입할당 제도이다. 2027년 6월 18일까지 중국에 191,780대(연간 환산 35만 대)가 배정되며 할당량 초과 수입은 금지된다.
@@ -118,3 +120,6 @@ EU 하이브리드차 수입 세이프가드는 2026년 10월 9일 제2차 EU-�
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 하이브리드차 수입 세이프가드 (EU Hybrid Vehicle Safeguards)." 버전 c0c0470e, 2026-11-27. https://mimirwiki.com/ko/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ko/wiki/eu-hybrid-vehicle-safeguards)

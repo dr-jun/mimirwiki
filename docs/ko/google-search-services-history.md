@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/google-search-services-history](https://mimirwiki.com/ko/wiki/google-search-services-history)
+
 # 구글 검색 서비스 기록 (Google Search Services History)
 
 > 구글 검색 서비스 기록(Search Services History)은 구글 검색·지도·쇼핑·항공편·호텔·번역·뉴스 활동 저장을 관리하는 구글 계정 설정이다. 2026년 11월 30일 구글은 기록 저장을 유지하면서 향후 검색 서비스 활동의 생성형 AI 모델 학습 이용을 거부할 수 있는 설정을 수개월에 걸쳐 전 세계에 출시한다고 발표했다.
@@ -114,3 +116,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "구글 검색 서비스 기록 (Google Search Services History)." 버전 ba64f1d4, 2026-12-01. https://mimirwiki.com/ko/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/google-search-services-history](https://mimirwiki.com/ko/wiki/google-search-services-history)

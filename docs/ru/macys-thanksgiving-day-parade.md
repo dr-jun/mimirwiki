@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ru/wiki/macys-thanksgiving-day-parade)
+
 # Парад в честь Дня благодарения Macy's
 
 > Парад в честь Дня благодарения Macy's  -  ежегодный парад в Нью-Йорке, который организует Macy's с 1924 года. Транслируется на NBC, Telemundo и Peacock. Из-за штормовых предупреждений и сильного ветра Macy's и власти Нью-Йорка перенесли 100-й парад с четверга, 26 ноября, на субботу, 28 ноября 2026 года, на 8:30 утра по восточному времени (ET).
@@ -121,3 +123,6 @@ NBCUniversal является основным вещательным партн
 ## Цитировать эту страницу
 
 Mimirwiki. "Парад в честь Дня благодарения Macy's." Версия a6ce0434, 2026-11-27. https://mimirwiki.com/ru/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ru/wiki/macys-thanksgiving-day-parade)

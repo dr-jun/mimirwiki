@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/opec-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/opec-plus](https://mimirwiki.com/ja/wiki/opec-plus)
+
 # OPEC+
 
 > OPEC+は、2016年12月10日の協力宣言(DoC)に基づき、閣僚級会合と隔月のJMMCを通じて原油生産を調整するOPECおよび非OPEC産油国の枠組みである。2026年11月29日の第42回閣僚級会合は、2027年基準枠の参考指標として最大持続生産能力(MSC)評価を承認し、一部参加国の追加協議を2027年3月末までに完了するとした。
@@ -121,3 +123,6 @@ OPEC事務局の支援を受け、JMMCは2か月ごとに会合を開いて世�
 ## このページを引用する
 
 Mimirwiki. "OPEC+." 版 8c229021, 2026-12-01. https://mimirwiki.com/ja/wiki/opec-plus
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/opec-plus](https://mimirwiki.com/ja/wiki/opec-plus)

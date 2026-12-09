@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/bepicolombo](https://mimirwiki.com/de/wiki/bepicolombo)
+
 # BepiColombo
 
 > BepiColombo ist eine gemeinsame Mission von ESA und JAXA, die nach einer achtjährigen Reise am 2026-11-21 UTC in die Merkurumlaufbahn eintrat. Der MPO der ESA untersucht den Planeten selbst, während Mio der JAXA die Magnetosphäre des Merkur erforscht. Trotz eines vorzeitigen Brennschlusses beim Einschuss in die Umlaufbahn sind beide Orbiter funktionsfähig, und die Abtrennung von Mio ist weiterhin für den 2026-12-10 JST geplant.
@@ -110,3 +112,6 @@ Das ISAS der JAXA gab am 26. November 2026 bekannt, dass die Abtrennung von Mio 
 ## Diese Seite zitieren
 
 Mimirwiki. "BepiColombo." Version d0437e33, 2026-11-26. https://mimirwiki.com/de/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/bepicolombo](https://mimirwiki.com/de/wiki/bepicolombo)

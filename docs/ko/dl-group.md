@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dl-group
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dl-group](https://mimirwiki.com/ko/wiki/dl-group)
+
 # DL그룹
 
 > DL그룹은 상장 지주회사 DL(DL홀딩스) 아래 건설·플랜트 사업회사 DL이앤씨와 석유화학 계열사를 둔 한국 기업집단이다. 2026년 11월 30일 연합뉴스와 한겨레가 DL이앤씨 심야 소집 건에 대한 고용노동부 사실관계 조사 착수를 보도했으나, 12월 1일 기준 조사 결론이나 행정처분 사실은 확인되지 않았다.
@@ -118,3 +120,6 @@ DL그룹은 기업집단 전체의 브랜드이며, DL(DL홀딩스)은 DART에 �
 ## 이 문서 인용하기
 
 Mimirwiki. "DL그룹." 버전 1c913020, 2026-12-01. https://mimirwiki.com/ko/wiki/dl-group
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dl-group](https://mimirwiki.com/ko/wiki/dl-group)

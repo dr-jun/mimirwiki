@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/zh/wiki/korea-hospital-quality-assessment)
+
 # 韩国医疗质量评价
 
 > 韩国保健福祉部通过医疗质量评价对医院在六个领域的表现进行分级，据此核算国民健康保险补助金。2026年12月3日，韩国政府批准了13年来首次全面改革。从2028年起，上级综合医院和综合医院分别按57项和60项指标接受评价，逐步转向绝对评价，并强化重症诊疗和区域医疗枢纽功能。
@@ -132,3 +134,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国医疗质量评价." 版本 52b753ce, 2026-12-03. https://mimirwiki.com/zh/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/zh/wiki/korea-hospital-quality-assessment)

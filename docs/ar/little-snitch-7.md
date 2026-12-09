@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/little-snitch-7](https://mimirwiki.com/ar/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Little Snitch 7 (الإصدار 7.0، البنية 8100) هو جدار حماية للتطبيقات أصدرته Objective Development في 7 ديسمبر 2026، ويدعم الإصدارات من macOS 15.4 إلى macOS 27. يضيف إلى تنبيهات الاتصال مساعد بحث يعمل عند الطلب ويشرح وجهات الاتصال غير المألوفة عبر خادم وسيط في الاتحاد الأوروبي يستعين بخدمة Anthropic عند غياب الإجابة من ذاكرة التخزين المؤقت. كما يستبدل قائمة الحالة السابقة بمركز تحكم تفاعلي.
@@ -118,3 +120,6 @@ Little Snitch 7 هو الإصدار الرئيسي السابع من جدار ح
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Little Snitch 7." الإصدار c8ba1d18, 2026-12-08. https://mimirwiki.com/ar/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/little-snitch-7](https://mimirwiki.com/ar/wiki/little-snitch-7)

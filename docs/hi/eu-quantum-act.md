@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-quantum-act](https://mimirwiki.com/hi/wiki/eu-quantum-act)
+
 # यूरोपीय संघ क्वांटम अधिनियम (EU Quantum Act)
 
 > यूरोपीय क्वांटम अधिनियम यूरोपीय आयोग का विधायी प्रस्ताव है, जिसे 25 नवंबर 2026 को पेश किया गया, ताकि यूरोपीय क्वांटम अनुसंधान को 2030 तक औद्योगिक उत्पादों में बदला जा सके। यह क्वांटम यूरोप फ़्रेमवर्क पहल स्थापित करता है, साझा अनुसंधान अवसंरचना और आपूर्ति श्रृंखला निगरानी का समन्वय करता है, पोस्ट-क्वांटम क्रिप्टोग्राफ़ी को अपनाने को आगे बढ़ाता है, और संप्रभु प्रौद्योगिकी इक्विटी कोष की नींव रखता है।
@@ -125,3 +127,6 @@ Optics & Photonics News ने नोट किया कि न तो क्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ क्वांटम अधिनियम (EU Quantum Act)." संस्करण 29f7ed7e, 2026-11-26. https://mimirwiki.com/hi/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-quantum-act](https://mimirwiki.com/hi/wiki/eu-quantum-act)

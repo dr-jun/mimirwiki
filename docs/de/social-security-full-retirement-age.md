@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/social-security-full-retirement-age](https://mimirwiki.com/de/wiki/social-security-full-retirement-age)
+
 # Vollständiges Rentenalter der Sozialversicherung (Social Security Full Retirement Age)
 
 > Nach dem Bundesrecht der Sozialversicherung (42 U.S.C. §416 und 20 CFR §404.409) stieg das vollständige Rentenalter schrittweise von 65 Jahren für Personen, die vor 1938 geboren wurden, auf 67 Jahre für Personen, die 1960 oder später geboren wurden. Ein Leistungsbezug ab 62 Jahren mindert die monatlichen Leistungen dauerhaft, während ein Aufschub über das FRA hinaus die Leistungen bis zum Alter von 70 Jahren erhöht. Am 20. November 2026 wurde der Claiming Age Clarity Act (H.R. 5284) unterzeichnet. Er verpflichtet die Social Security Administration, in ihren Unterlagen den Begriff „full retirement age“ durch „standard monthly benefit age“ zu ersetzen, ohne die gesetzlichen Leistungsalter zu ändern.
@@ -119,3 +121,6 @@ Nach Abschnitt 2 von H.R. 5284 muss der Commissioner of Social Security die Term
 ## Diese Seite zitieren
 
 Mimirwiki. "Vollständiges Rentenalter der Sozialversicherung (Social Security Full Retirement Age)." Version 969873bd, 2026-11-29. https://mimirwiki.com/de/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/social-security-full-retirement-age](https://mimirwiki.com/de/wiki/social-security-full-retirement-age)

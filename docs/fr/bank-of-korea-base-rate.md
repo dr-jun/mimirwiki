@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/bank-of-korea-base-rate](https://mimirwiki.com/fr/wiki/bank-of-korea-base-rate)
+
 # Taux directeur de la Banque de Corée
 
 > Le taux directeur de la Banque de Corée est le taux de politique monétaire de la Corée du Sud fixé par le Comité de politique monétaire. Il a été relevé de 3,00 % à 3,25 % (+0,25 point de pourcentage) le 26 novembre 2026, face à une inflation de 2,8 % supérieure à l'objectif et à une croissance soutenue portée par les semi-conducteurs.
@@ -111,3 +113,6 @@ La hausse du 26 novembre 2026 est la troisième de 2026, après les hausses cons
 ## Citer cette page
 
 Mimirwiki. "Taux directeur de la Banque de Corée." Version c29c529e, 2026-11-26. https://mimirwiki.com/fr/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/bank-of-korea-base-rate](https://mimirwiki.com/fr/wiki/bank-of-korea-base-rate)

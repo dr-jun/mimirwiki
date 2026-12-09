@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/washington-initiative-638](https://mimirwiki.com/fr/wiki/washington-initiative-638)
+
 # Initiative 638 de l’État de Washington (IL26-638)
 
 > L’initiative 638, officiellement dénommée « Initiative to the Legislature IL26-638 », fixe les conditions de participation aux compétitions sportives scolaires féminines dans l’État de Washington. Les résultats du scrutin général du 3 novembre 2026 ont été certifiés le 3 décembre. Le même jour, la juge Maureen McKee, de la Cour supérieure du comté de King, a suspendu l’application de la mesure par une injonction provisoire, maintenant les règles existantes pendant la procédure. Le 4 décembre, des avis d’appel ont été déposés auprès de la Cour suprême de l’État de Washington.
@@ -116,3 +118,6 @@ Au 5 décembre 2026, la constitutionnalité de la mesure restait à trancher. La
 ## Citer cette page
 
 Mimirwiki. "Initiative 638 de l’État de Washington (IL26-638)." Version b3c96452, 2026-12-05. https://mimirwiki.com/fr/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/washington-initiative-638](https://mimirwiki.com/fr/wiki/washington-initiative-638)

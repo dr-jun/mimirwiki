@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ru/wiki/healthcare-provider-taxonomy)
+
 # Классификатор кодов поставщиков медицинских услуг
 
 > Классификатор поставщиков медицинских услуг в США ведёт Национальный комитет по унификации страховых требований (NUCC). Он использует 10-символьные буквенно-цифровые коды и имеет три уровня: группа, категория и область специализации. Поставщики выбирают код при подаче заявления на получение национального идентификатора поставщика (NPI) через NPPES. Обновления публикуются в январе и июле и вступают в силу 1 апреля и 1 октября соответственно. Действующая версия 26.1 опубликована 1 июля 2026 года.
@@ -123,3 +125,6 @@ NUCC публикует обновления дважды в год, в янва
 ## Цитировать эту страницу
 
 Mimirwiki. "Классификатор кодов поставщиков медицинских услуг." Версия 08992f1e, 2026-12-04. https://mimirwiki.com/ru/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ru/wiki/healthcare-provider-taxonomy)

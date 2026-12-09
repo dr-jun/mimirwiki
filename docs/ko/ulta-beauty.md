@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ulta-beauty](https://mimirwiki.com/ko/wiki/ulta-beauty)
+
 # 울타 뷰티
 
 > 울타 뷰티는 1990년 첫 매장을 연 미국 최대 뷰티 전문 소매업체로, 미국 내 1,500여 개 매장과 온라인·앱 및 해외 자회사 스페이스 NK(영국·아일랜드) 등을 운영한다. 2026년 12월 3일 발표한 2026회계연도 3분기(10월 31일 종료) 실적에서 순매출 30억 8,150만 달러(전년 대비 +7.8%), 비교매출 +5.8%, 희석 주당순이익 5.90달러(+14.8%)를 기록하며 연간 가이던스를 상향 조정했다.
@@ -128,3 +130,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "울타 뷰티." 버전 c4b6d1af, 2026-12-06. https://mimirwiki.com/ko/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ulta-beauty](https://mimirwiki.com/ko/wiki/ulta-beauty)

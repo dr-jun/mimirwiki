@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kreonet
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/kreonet](https://mimirwiki.com/ko/wiki/kreonet)
+
 # 국가과학기술연구망
 
 > 국가과학기술연구망(KREONET)은 KISTI가 전국 17개 지역망 센터와 전 세계 약 3만 개 연구망을 연결해 운영하는 과학기술 연구 전용 네트워크이다. 2026년 12월 1일 KISTI는 국내 기간망 용량을 6Tbps에서 11.1Tbps로 확대하고 서울~대전 구간 단일 파장 1.6Tbps 광전송과 1.8Tbps 규모 국가데이터교환노드(NDeX) 전용 기간망 구축을 완료했다고 밝혔다.
@@ -120,3 +122,6 @@ KISTI는 2026년 12월 1일 신규 광선로 없이 기존 인프라에 차세�
 ## 이 문서 인용하기
 
 Mimirwiki. "국가과학기술연구망." 버전 b3d20a5f, 2026-12-03. https://mimirwiki.com/ko/wiki/kreonet
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/kreonet](https://mimirwiki.com/ko/wiki/kreonet)

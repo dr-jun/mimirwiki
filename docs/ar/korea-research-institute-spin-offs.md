@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs)
+
 # الشركات المنبثقة عن معاهد البحوث في كوريا الجنوبية
 
 > تُسجَّل الشركات المنبثقة عن معاهد البحوث في كوريا الجنوبية داخل المناطق الخاصة للبحث والتطوير بموجب المادة 9-3 من القانون الخاص بتعزيز هذه المناطق. ويمتلك فيها معهد أبحاث عام أو جامعة حصة لا تقل عن 10% لاستغلال التكنولوجيا المطوَّرة في القطاع العام تجارياً. وفي أواخر نوفمبر 2026، كانت 1,389 شركة تعمل في 19 منطقة على مستوى البلاد.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الشركات المنبثقة عن معاهد البحوث في كوريا الجنوبية." الإصدار 0ba81009, 2026-12-07. https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs)

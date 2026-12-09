@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/remy-cointreau](https://mimirwiki.com/de/wiki/remy-cointreau)
+
 # Rémy Cointreau
 
 > Rémy Cointreau ist ein Spirituosenkonzern mit Sitz in Paris, dessen Portfolio Cognac (Rémy Martin, LOUIS XIII) sowie Liköre und Spirituosen (Cointreau, Mount Gay, Bruichladdich) umfasst. Am 25. November 2026 meldete das Unternehmen für das erste Halbjahr 2026-27 einen Umsatz von 510,9 Millionen Euro (+4,4 % berichtet, +2,9 % organisch) und ein laufendes operatives Ergebnis von 126,7 Millionen Euro (+16,6 % berichtet).
@@ -116,3 +118,6 @@ Rémy Cointreau hielt an seinem Ziel einer Rückkehr zu organischem Umsatzwachst
 ## Diese Seite zitieren
 
 Mimirwiki. "Rémy Cointreau." Version 28e13347, 2026-11-26. https://mimirwiki.com/de/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/remy-cointreau](https://mimirwiki.com/de/wiki/remy-cointreau)

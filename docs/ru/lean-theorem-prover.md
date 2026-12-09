@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lean-theorem-prover
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/lean-theorem-prover](https://mimirwiki.com/ru/wiki/lean-theorem-prover)
+
 # Lean (доказатель теорем, Theorem Prover)
 
 > Lean (Lean 4) это открытый язык программирования и доказатель теорем, распространяемый по лицензии Apache-2.0 и поддерживаемый Lean Focused Research Organization. По состоянию на 2026-11-24 последним стабильным релизом является v4.36.0 (2026-11-16), а v4.37.0-rc1 (2026-11-18) является релиз-кандидатом. 2026-11-23 Google DeepMind открыла исходный код библиотеки для верификации квантовых программ на Lean 4, а также спецификаций и доказательств.
@@ -138,3 +140,6 @@ Mathlib (mathlib4) это основная математическая библ
 ## Цитировать эту страницу
 
 Mimirwiki. "Lean (доказатель теорем, Theorem Prover)." Версия 6db1e7f7, 2026-11-24. https://mimirwiki.com/ru/wiki/lean-theorem-prover
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/lean-theorem-prover](https://mimirwiki.com/ru/wiki/lean-theorem-prover)

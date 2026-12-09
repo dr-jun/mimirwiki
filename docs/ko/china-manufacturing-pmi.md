@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/china-manufacturing-pmi](https://mimirwiki.com/ko/wiki/china-manufacturing-pmi)
+
 # 중국 제조업 구매관리자지수
 
 > 중국 공식 제조업 PMI는 국가통계국(NBS)과 CFLP가 5개 세부 지수를 모아 매월 발표하는 경기 지표로 50.0%를 확장·위축 기준으로 삼는다. 2026년 11월(11월 30일·12월 1일 발표) 제조업 PMI는 10월 49.3%에서 0.1%포인트 오른 49.4%를 기록했으며, 생산 지수는 50.5%로 확장 전환했고 종합 PMI 산출지수는 50.0%로 회복했다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "중국 제조업 구매관리자지수." 버전 1b4df80e, 2026-12-01. https://mimirwiki.com/ko/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/china-manufacturing-pmi](https://mimirwiki.com/ko/wiki/china-manufacturing-pmi)

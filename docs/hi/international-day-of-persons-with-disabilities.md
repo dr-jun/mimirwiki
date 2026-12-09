@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/hi/wiki/international-day-of-persons-with-disabilities)
+
 # अंतर्राष्ट्रीय दिव्यांगजन दिवस
 
 > 1992 में संयुक्त राष्ट्र महासभा के प्रस्ताव 47/3 द्वारा घोषित अंतर्राष्ट्रीय दिव्यांगजन दिवस हर वर्ष 3 दिसंबर को मनाया जाता है। 2026 का आयोजन दिव्यांगजनों के अधिकारों पर कन्वेंशन (CRPD) को अपनाए जाने की 20वीं वर्षगांठ का प्रतीक है, जिसके लिए संयुक्त राष्ट्र मुख्यालय ने 3 दिसंबर 2026 को सुबह 10:00 बजे से दोपहर 1:00 बजे EST तक एक वर्चुअल स्मरणोत्सव कार्यक्रम निर्धारित किया है। अपने 2026 के संदेश में संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने कहा कि अब 90 प्रतिशत से अधिक देशों में दिव्यांग अधिकारों की गारंटी देने वाले कानून मौजूद हैं, हालांकि उन्होंने चेतावनी दी कि वास्तविक प्रगति अभी भी असमान बनी हुई है।
@@ -122,3 +124,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अंतर्राष्ट्रीय दिव्यांगजन दिवस." संस्करण 564920b3, 2026-12-02. https://mimirwiki.com/hi/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/hi/wiki/international-day-of-persons-with-disabilities)

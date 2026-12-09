@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/givingtuesday
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/givingtuesday](https://mimirwiki.com/ja/wiki/givingtuesday)
+
 # GivingTuesday
 
 > GivingTuesdayは2012年に始まり、毎年米国の感謝祭翌週の火曜日（2026年は12月1日）に111か国で実施される世界的な慈善キャンペーンである。参加は無料で登録も不要であり、GivingTuesday Data Commonsの推計では2025年に米国で3,810万人が参加し、40億米ドルが寄付された（2012年以降の米国累計は225億米ドル）。
@@ -120,3 +122,6 @@ GivingTuesday Data Commonsの推計によると、2025年のGivingTuesdayには�
 ## このページを引用する
 
 Mimirwiki. "GivingTuesday." 版 801acbc0, 2026-12-01. https://mimirwiki.com/ja/wiki/givingtuesday
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/givingtuesday](https://mimirwiki.com/ja/wiki/givingtuesday)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/hi/wiki/korea-stock-market-stabilization-fund)
+
 # दक्षिण कोरियाई शेयर बाज़ार स्थिरीकरण कोष
 
 > स्वतंत्र निवेश प्रबंधन समिति की देखरेख वाले इस माँग-आधारित कोष के लिए 2020 में 10.76 ट्रिलियन वॉन देने की प्रतिबद्धता जताई गई। 2022 में इसे फिर सक्रिय करने की तैयारी हुई, लेकिन शेयर नहीं खरीदे गए। बाज़ार में उतार-चढ़ाव बढ़ने पर समिति ने 29 नवंबर 2026 को पूँजी जमा कराने की मंज़ूरी दी। योगदानकर्ता संस्थानों ने 30 नवंबर को नकद राशि जमा करना शुरू किया और वित्तीय सेवा आयोग के साथ कोष का आकार बढ़ाने पर सहमति जताई।
@@ -117,3 +119,6 @@ FSC के अनुसार, शेयर बाज़ार स्थिर�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरियाई शेयर बाज़ार स्थिरीकरण कोष." संस्करण c0aa115f, 2026-11-30. https://mimirwiki.com/hi/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/hi/wiki/korea-stock-market-stabilization-fund)

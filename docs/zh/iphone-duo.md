@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/iphone-duo
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/iphone-duo](https://mimirwiki.com/zh/wiki/iphone-duo)
+
 # iPhone Duo
 
 > iPhone Duo 是 Apple 首款书本式折叠屏智能手机，2026 年 9 月 9 日发布，2026 年 10 月 23 日全球上市，美国起售价 1,999 美元。它配备 5.4 英寸外屏 Super Retina XDR 封面显示屏，展开后为 7.6 英寸 Super Retina XDR OLED 内屏，内屏采用纳米纹理表面处理，搭载 Apple A20 Pro 芯片并运行 iOS 27。
@@ -114,3 +116,6 @@ iPhone Duo 在美国的起售价为 1,999 美元，提供 256GB 至 2TB 的存�
 ## 引用本页
 
 Mimirwiki. "iPhone Duo." 版本 bd65427c, 2026-11-28. https://mimirwiki.com/zh/wiki/iphone-duo
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/iphone-duo](https://mimirwiki.com/zh/wiki/iphone-duo)

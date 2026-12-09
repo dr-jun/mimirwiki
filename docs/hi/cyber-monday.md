@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cyber-monday
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cyber-monday](https://mimirwiki.com/hi/wiki/cyber-monday)
+
 # साइबर मंडे (Cyber Monday)
 
 > साइबर मंडे थैंक्सगिविंग के बाद के सोमवार को मनाया जाने वाला अमेरिका का वार्षिक ऑनलाइन खरीदारी दिवस है, जिसका नाम 2005 में नेशनल रिटेल फेडरेशन ने दिया था। एडोब एनालिटिक्स ने 2025 के साइबर मंडे पर अमेरिकी ऑनलाइन खर्च 14.25 अरब डॉलर मापा और 30 नवंबर 2026 के लिए 15.1 अरब डॉलर का अनुमान लगाया, हालाँकि तेज़ वृद्धि अब ब्लैक फ़्राइडे की शुरुआती छूटों की ओर खिसक रही है।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "साइबर मंडे (Cyber Monday)." संस्करण d962d3de, 2026-11-27. https://mimirwiki.com/hi/wiki/cyber-monday
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cyber-monday](https://mimirwiki.com/hi/wiki/cyber-monday)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dal-e-delivery
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dal-e-delivery](https://mimirwiki.com/ja/wiki/dal-e-delivery)
+
 # DAL-e Delivery
 
 > 2024年4月に刷新モデルが発表され、2026年5月にはソウルのスマートオフィス環境（聖水洞や、現代自動車・起亜のヤンジェ本社を含む）に導入された。DAL-e Deliveryは最高時速1.2 m/sで走行し、コーヒー最大16杯または10 kgの荷物を運ぶことができる。2026年11月27日、LG Uplusと現代自動車・起亜のRobotics LABは、ヤンジェ本社で稼働中のDAL-e Delivery端末を用いた5G Standalone（5G SA）ネットワークスライシングの実環境試験を完了したと発表した。
@@ -117,3 +119,6 @@ DAL-e Deliveryは、積載室内にコーヒー最大16杯または最大10 kg�
 ## このページを引用する
 
 Mimirwiki. "DAL-e Delivery." 版 a3126448, 2026-11-29. https://mimirwiki.com/ja/wiki/dal-e-delivery
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dal-e-delivery](https://mimirwiki.com/ja/wiki/dal-e-delivery)

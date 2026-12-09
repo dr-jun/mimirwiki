@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/zh/wiki/formula-one-2026-technical-regulations)
+
 # 2026年世界一级方程式锦标赛技术规则
 
 > 2026年规则罕见地同时大幅调整空气动力学和动力单元，以更平坦的底板、更大的扩散器和可活动的主动空气动力学部件取代地面效应文丘里通道，并引入电动与内燃动力各约占一半的混合动力单元，使用先进可持续燃料，配备能量回收（Recharge）和增推（Boost）模式。F1委员会于2026年9月就2027年的针对性调整达成一致。新规实施后的首个赛季于2026年12月6日在阿布扎比大奖赛落幕。
@@ -114,3 +116,6 @@ F1委员会在2026年9月21日的会议上同意配合燃油流量规则的修�
 ## 引用本页
 
 Mimirwiki. "2026年世界一级方程式锦标赛技术规则." 版本 bd6205d3, 2026-12-07. https://mimirwiki.com/zh/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/zh/wiki/formula-one-2026-technical-regulations)

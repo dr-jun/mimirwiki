@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ai-digital-omnibus
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/wiki/eu-ai-digital-omnibus)
+
 # EU AI Digital Omnibus
 
 > Proposed on November 19, 2025, adopted in July 2026, and entering into force on July 27, 2026, the EU AI Digital Omnibus extends SME compliance reliefs to small mid-cap enterprises (SMCs), adjusts high-risk AI application dates (such as Annex III rules starting December 2, 2027), and clarifies safety-component rules. Under the amended transitional rule explained in European Commission Article 50 guidelines, generative AI systems placed on the EU market before August 2, 2026, received a transitional period until December 2, 2026, to comply with Article 50(2) machine-readable marking and detection obligations.
@@ -126,3 +128,6 @@ It extends SME simplifications to small mid-cap enterprises (SMCs), narrows when
 ## Cite this page
 
 Mimirwiki. "EU AI Digital Omnibus." Version 049a7c1d, 2026-12-02. https://mimirwiki.com/wiki/eu-ai-digital-omnibus
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/wiki/eu-ai-digital-omnibus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/environmental-lead-monitoring](https://mimirwiki.com/wiki/environmental-lead-monitoring)
+
 # Environmental lead monitoring
 
 > Environmental lead monitoring measures lead concentrations in air, soil, dust, and water using continuous monitors and laboratory samples to track external contamination and guide public health actions. In the United States, EPA air standards set a 0.15 micrograms per cubic meter 3-month average limit, while CDC uses a 3.5 micrograms per deciliter Blood Lead Reference Value for individual clinical blood testing.
@@ -123,3 +125,6 @@ On November 26, 2026, EPA reported zero detections of airborne lead on all real-
 ## Cite this page
 
 Mimirwiki. "Environmental lead monitoring." Version 9b508853, 2026-11-26. https://mimirwiki.com/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/wiki/environmental-lead-monitoring](https://mimirwiki.com/wiki/environmental-lead-monitoring)

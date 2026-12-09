@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/glm-5-4](https://mimirwiki.com/ar/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4 هو النموذج اللغوي الرائد متعدد الوسائط لدى Z.ai لتطوير البرمجيات والاستدلال ومهام الوكلاء. تعيد بنية Loop Transformer فيه استخدام 28 طبقة من GLM-5 على مدى تكرارين، وتدعم سياقًا يتسع لمليون رمز، وإخراجًا يصل إلى 128 ألف رمز، ومعالجة المدخلات البصرية مباشرة. اعتبارًا من 3 ديسمبر 2026، يتوفر عبر واجهة برمجة التطبيقات لدى Z.ai، وفي ZCode وAutoClaw وVercel AI Gateway وMistral Cloud.
@@ -122,3 +124,6 @@ GLM-5.4 هو النموذج اللغوي الرائد متعدد الوسائط 
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "GLM-5.4." الإصدار 7b48da4a, 2026-12-03. https://mimirwiki.com/ar/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/glm-5-4](https://mimirwiki.com/ar/wiki/glm-5-4)

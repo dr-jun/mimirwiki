@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/grok-bot](https://mimirwiki.com/ar/wiki/grok-bot)
+
 # Grok Bot
 
 > في Grok Bot 1.4.0 (الصادر في 30 نوفمبر 2026)، أضافت Grok مشغّلات الأحداث والفلاتر حتى تبدأ الإجراءات فور وصول بريد إلكتروني أو رسالة Slack أو تحديث GitHub أو webhook بدلًا من الفحص وفق جدول زمني ثابت. تبع ذلك الإصدار 1.6.0 في 1 ديسمبر 2026 بتحسينات في الإجراءات والمكالمات الصوتية، بينما أشارت التغطية الإعلامية إلى طرح مشغّلات الأحداث على مراحل بدءًا من 10% من المستخدمين. وتفصّل الوثائق الرسمية مشغّلات التطبيقات المدعومة وتوضح أن رسائل Slack المباشرة لا تطلق مشغّلات فورية بل تعتمد على فحوصات دورية. ولا يزال موعد اكتمال الطرح الكامل والتوافر حسب الخطط غير مؤكدين.
@@ -124,3 +126,6 @@ Grok Bot هو منتج وكيل ذكاء اصطناعي استباقي لبيئ�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Grok Bot." الإصدار f1ac359a, 2026-12-02. https://mimirwiki.com/ar/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/grok-bot](https://mimirwiki.com/ar/wiki/grok-bot)

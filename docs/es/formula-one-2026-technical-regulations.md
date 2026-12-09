@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/es/wiki/formula-one-2026-technical-regulations)
+
 # Reglamento Técnico de Fórmula 1 de 2026
 
 > El reglamento de 2026 reformó simultáneamente la aerodinámica y las unidades de potencia. Sustituyó los túneles Venturi de efecto suelo por fondos más planos y difusores más grandes, e introdujo elementos móviles de aerodinámica activa y unidades híbridas con un reparto de potencia de aproximadamente 50 % eléctrica y 50 % de combustión, combustibles sostenibles avanzados y modos Recharge y Boost. La primera temporada concluyó en el Gran Premio de Abu Dabi el 6 de diciembre de 2026, después de que la Comisión de Fórmula 1 acordara en septiembre ajustes para 2027.
@@ -114,3 +116,6 @@ En su reunión del 21 de septiembre de 2026, la Comisión de Fórmula 1 acordó,
 ## Citar esta página
 
 Mimirwiki. "Reglamento Técnico de Fórmula 1 de 2026." Versión 771133dc, 2026-12-07. https://mimirwiki.com/es/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/es/wiki/formula-one-2026-technical-regulations)

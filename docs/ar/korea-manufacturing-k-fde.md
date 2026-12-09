@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde)
+
 # مبادرة K-FDE لقطاع التصنيع في كوريا الجنوبية
 
 > أعلنت وزارة التجارة والصناعة والموارد الكورية الجنوبية (MOTIR) مبادرة K-FDE في 3 ديسمبر 2026 لتسريع التحول الصناعي باستخدام الذكاء الاصطناعي. وتهدف الخطة إلى تدريب 20,000 متخصص في الذكاء الاصطناعي للتصنيع بحلول عام 2030، بمعدل نحو 5,000 سنويًا بدءًا من عام 2027، وإلحاق أكثر من 10,000 منهم بالعمل في المصانع بحلول عام 2030.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مبادرة K-FDE لقطاع التصنيع في كوريا الجنوبية." الإصدار 04975dfc, 2026-12-04. https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde)

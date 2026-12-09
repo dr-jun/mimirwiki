@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/asundexian
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/asundexian](https://mimirwiki.com/ja/wiki/asundexian)
+
 # アスンデキサン
 
 > アスンデキサン（製品名：Sunharbo）は、バイエルが血栓性脳卒中の予防を目的として開発した経口低分子の活性型第XI因子（第XIa因子）阻害薬である。2026年11月9日、米国食品医薬品局（FDA）は、最近の軽度から中等度の非心原性虚血性脳卒中または高リスク一過性脳虚血発作を発症した成人において、抗血小板療法との併用により脳卒中リスクを低減する目的でSunharbo 50 mgの1日1回投与錠を承認した。12,327例を対象とした第3相OCEANIC-STROKE試験では、アスンデキサンは全体の大出血を増加させることなく、プラセボと比較して虚血性脳卒中のリスクを26%低減した。
@@ -187,3 +189,6 @@ FDA添付文書にはSunharboの禁忌は記載されていませんが、アス
 ## このページを引用する
 
 Mimirwiki. "アスンデキサン." 版 04712c40, 2026-11-23. https://mimirwiki.com/ja/wiki/asundexian
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/asundexian](https://mimirwiki.com/ja/wiki/asundexian)

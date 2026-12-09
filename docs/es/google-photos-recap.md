@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/google-photos-recap](https://mimirwiki.com/es/wiki/google-photos-recap)
+
 # Resumen de Google Fotos
 
 > El Resumen de Google Fotos se estrenó en diciembre de 2024 y su tercera edición llegó a Android e iOS el 7 de diciembre de 2026. Disponible durante diciembre en el carrusel de recuerdos destacados y en la pestaña Colecciones, permite sustituir fotos, ocultar personas, elegir música y editar clips con plantillas de CapCut. Con las funciones de Gemini en Google Fotos activadas, también ofrece pies de foto e historias temáticas generados por Gemini.
@@ -122,3 +124,6 @@ Según el centro de privacidad de las funciones de Gemini en Google Fotos, los d
 ## Citar esta página
 
 Mimirwiki. "Resumen de Google Fotos." Versión 25d1bfd7, 2026-12-08. https://mimirwiki.com/es/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/google-photos-recap](https://mimirwiki.com/es/wiki/google-photos-recap)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ja/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # The Hunger Games: Sunrise on the Reaping
 
 > 『The Hunger Games: Sunrise on the Reaping』は2026年11月20日に北米の劇場で公開された、ハンガー・ゲーム映画シリーズ第6作かつ2作目の前日譚である。若き日のヘイミッチ・アバナシー（ジョセフ・ザダ演じる）を中心に、オリジナル・シリーズの24年前に行われた第50回ハンガー・ゲームを描く。公開初週末の興行収入は、北米で推定1億2000万ドル、全世界で推定2億2500万ドルであった。
@@ -112,3 +114,6 @@ TheWrapは、北米4,018館での1億2000万ドルの国内オープニングが
 ## このページを引用する
 
 Mimirwiki. "The Hunger Games: Sunrise on the Reaping." 版 bea11e1d, 2026-11-25. https://mimirwiki.com/ja/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ja/wiki/the-hunger-games-sunrise-on-the-reaping)

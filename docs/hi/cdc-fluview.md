@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cdc-fluview
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cdc-fluview](https://mimirwiki.com/hi/wiki/cdc-fluview)
+
 # CDC FluView
 
 > CDC FluView अमेरिकी रोग नियंत्रण और रोकथाम केंद्र (CDC) की साप्ताहिक इन्फ्लुएंजा निगरानी प्रणाली है। यह इंटरैक्टिव डैशबोर्ड और राज्यों से जुड़ी रिपोर्टिंग के ज़रिए नैदानिक प्रयोगशाला जाँचों में संक्रमण की पुष्टि का प्रतिशत, इन्फ्लुएंजा जैसी बीमारी (ILI) के लिए बाह्य रोगी परामर्श, प्रयोगशाला से पुष्ट मामलों में अस्पताल में भर्ती की दर (FluSurv-NET) और बच्चों की मौतों पर नज़र रखती है। 28 नवंबर 2026 को समाप्त सप्ताह 47 के लिए 4 दिसंबर 2026 को जारी रिपोर्ट में देश भर में फ्लू का प्रकोप बढ़ता दिखा। लगभग 5% बाह्य रोगी परामर्श फ्लू जैसी बीमारी के लिए थे और उस सीज़न में कम से कम 64 लाख मामलों का अनुमान था।
@@ -120,3 +122,6 @@ CDC और मिनेसोटा स्वास्थ्य विभाग 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "CDC FluView." संस्करण 9e14b3e1, 2026-12-05. https://mimirwiki.com/hi/wiki/cdc-fluview
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cdc-fluview](https://mimirwiki.com/hi/wiki/cdc-fluview)

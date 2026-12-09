@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-harness
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/deepseek-harness](https://mimirwiki.com/ja/wiki/deepseek-harness)
+
 # DeepSeek Harness
 
 > DeepSeek Harness（dsh）は、DeepSeek AIが開発したCordisベースのオープンソースAIエージェント実行環境で、開発者プレビューとして提供されている。2026年11月28日のプレリリース（dsh-v0.2.3-alpha.3）では、Feishu/LarkとQQに対応する実験的なIMパッケージ（@deepseek-ai/dsh-im、@deepseek-ai/dsh-im-bundle）、MCPコネクター管理、音声プラグインが追加された。
@@ -117,3 +119,6 @@ Node.jsをインストールした環境で npx @deepseek-ai/dsh web を実行�
 ## このページを引用する
 
 Mimirwiki. "DeepSeek Harness." 版 34060659, 2026-11-30. https://mimirwiki.com/ja/wiki/deepseek-harness
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/deepseek-harness](https://mimirwiki.com/ja/wiki/deepseek-harness)

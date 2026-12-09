@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/nasdaq-23-5-trading](https://mimirwiki.com/wiki/nasdaq-23-5-trading)
+
 # Nasdaq 23/5 Trading
 
 > Nasdaq 23/5 Trading extends The Nasdaq Stock Market's weekday schedule to 23 hours per day from 9:00 p.m. ET Sunday through 8:00 p.m. ET Friday, with a daily one-hour maintenance pause from 8:00 p.m. to 9:00 p.m. ET Monday through Thursday. Approved by the SEC in April 2026 (SR-NASDAQ-2025-109) and launched December 6, 2026, it adds a 9:00 p.m. to 4:00 a.m. ET Night Session running on a second independent matching engine alongside the existing 4:00 a.m. to 8:00 p.m. ET Day Session.
@@ -127,3 +129,6 @@ No. According to the Nasdaq Economic Institute, listed companies cannot opt out 
 ## Cite this page
 
 Mimirwiki. "Nasdaq 23/5 Trading." Version db201bdb, 2026-12-08. https://mimirwiki.com/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/wiki/nasdaq-23-5-trading](https://mimirwiki.com/wiki/nasdaq-23-5-trading)

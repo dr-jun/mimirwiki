@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ja/wiki/korea-household-finance-and-welfare-survey)
+
 # 韓国の家計金融福祉調査
 
 > 家計金融福祉調査は、韓国の国家データ処、韓国銀行、金融監督院が共同で実施する年次の全国統計調査である。2026年12月3日公表の調査結果によると、2026年3月末時点の1世帯当たり平均資産は5億9,478万ウォン、平均負債は9,679万ウォンだった。2025年の平均世帯所得は7,587万ウォン、ジニ係数は0.327だった。
@@ -123,3 +125,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の家計金融福祉調査." 版 3fde50b1, 2026-12-04. https://mimirwiki.com/ja/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ja/wiki/korea-household-finance-and-welfare-survey)

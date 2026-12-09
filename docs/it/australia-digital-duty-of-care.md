@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/australia-digital-duty-of-care](https://mimirwiki.com/it/wiki/australia-digital-duty-of-care)
+
 # Dovere di diligenza digitale dell'Australia
 
 > Il Digital Duty of Care australiano è un quadro legale introdotto dal disegno di legge Online Safety Amendment (Digital Duty of Care) Bill 2026, approvato dal Parlamento il 25 novembre 2026. Impone a piattaforme, app, giochi e chatbot di IA di mitigare proattivamente i gravi danni agli utenti, con sanzioni fino al 5% del fatturato globale e un periodo di transizione di 12 mesi dopo il Royal Assent.
@@ -117,3 +119,6 @@ Sposta la regolamentazione da codici di settore reattivi e rimozioni dei contenu
 ## Cita questa pagina
 
 Mimirwiki. "Dovere di diligenza digitale dell'Australia." Versione cd1d96f6, 2026-11-28. https://mimirwiki.com/it/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/australia-digital-duty-of-care](https://mimirwiki.com/it/wiki/australia-digital-duty-of-care)

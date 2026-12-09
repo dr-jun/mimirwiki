@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-third-generation-new-towns](https://mimirwiki.com/it/wiki/korea-third-generation-new-towns)
+
 # Nuove città di terza generazione della Corea del Sud
 
 > Le nuove città di terza generazione della Corea del Sud sono quartieri di edilizia residenziale pubblica sviluppati dal MOLIT e da LH nell’area metropolitana di Seul ai sensi della legge speciale sull’edilizia residenziale pubblica. Tra i principali figurano Namyangju Wangsuk, Namyangju Wangsuk 2, Hanam Gyosan, Incheon Gyeyang, Goyang Changneung e Bucheon Daejang. Chi intende acquistare deve distinguere i piani generali di offerta dagli avvisi per i singoli lotti e dalle date di ingresso negli alloggi.
@@ -124,3 +126,6 @@ Sul portale ufficiale risultano avvisi per la presentazione delle domande di acq
 ## Cita questa pagina
 
 Mimirwiki. "Nuove città di terza generazione della Corea del Sud." Versione 23f92cf2, 2026-12-03. https://mimirwiki.com/it/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-third-generation-new-towns](https://mimirwiki.com/it/wiki/korea-third-generation-new-towns)

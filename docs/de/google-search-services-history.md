@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/google-search-services-history](https://mimirwiki.com/de/wiki/google-search-services-history)
+
 # Verlauf der Google-Suchdienste
 
 > Der Verlauf der Google-Suchdienste regelt, ob Aktivitäten in Google Suche, Google Maps, Google Shopping, Google Flüge, Google Hotels, Google Übersetzer und Google News im Google-Konto gespeichert werden. Am 30. November 2026 kündigte Google an, in den kommenden Monaten weltweit eine Einstellung einzuführen, mit der Nutzer den Verlauf weiter speichern und künftige Aktivitäten vom Training generativer KI-Modelle ausschließen können.
@@ -114,3 +116,6 @@ Laut Googles Ankündigung vom 30. November 2026 lässt sich der Verlauf der Such
 ## Diese Seite zitieren
 
 Mimirwiki. "Verlauf der Google-Suchdienste." Version cc3410d2, 2026-12-01. https://mimirwiki.com/de/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/google-search-services-history](https://mimirwiki.com/de/wiki/google-search-services-history)

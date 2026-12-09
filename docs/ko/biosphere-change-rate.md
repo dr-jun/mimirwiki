@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/biosphere-change-rate](https://mimirwiki.com/ko/wiki/biosphere-change-rate)
+
 # 생물권 변화 속도
 
 > 생물권 변화 속도는 생물다양성, 생물량, 생태계 기능이 시간에 따라 감소하거나 확장되는 속도를 측정해 현대 인류의 영향과 과거 지질 기록을 비교하는 지구시스템과학 개념이다. 2026년 12월 2일 영국 왕립학회보 B(DOI 10.1098/rspb.2026.1941)에 실린 레스터대학교 주도 연구는 지질 기록의 생물권 변화 사례 31건을 현대와 비교해, 현재 인류가 6,600만 년 전 백악기 말 소행성 충돌에 이어 지구 역사상 두 번째로 빠른 생물권 감소를 일으키고 있다고 결론지었다.
@@ -125,3 +127,6 @@ IPBES가 전 지구적 생물다양성 현황을 과학적으로 평가하며, �
 ## 이 문서 인용하기
 
 Mimirwiki. "생물권 변화 속도." 버전 34c9cf6c, 2026-12-05. https://mimirwiki.com/ko/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/biosphere-change-rate](https://mimirwiki.com/ko/wiki/biosphere-change-rate)

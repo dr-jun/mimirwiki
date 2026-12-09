@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-potential-growth-rate](https://mimirwiki.com/hi/wiki/korea-potential-growth-rate)
+
 # दक्षिण कोरिया की संभावित वृद्धि दर
 
 > 2 दिसंबर 2026 को प्रकाशित इश्यू नोट संख्या 2026-33 में, बैंक ऑफ कोरिया ने 2026 से 2028 के लिए दक्षिण कोरिया की औसत वार्षिक संभावित वृद्धि दर लगभग 2.4 प्रतिशत आंकी, जो 2021 से 2025 के लगभग 2.3 प्रतिशत से 0.1 प्रतिशत अंक अधिक है। केंद्रीय बैंक की सुसंगत पद्धति के तहत, यह 2000 के दशक के बाद पहली बढ़त है, जिसे एआई और सेमीकंडक्टर उछाल के बीच कुल कारक उत्पादकता (TFP) में तेज वृद्धि (0.8 से 1.3 प्रतिशत अंक) ने गति दी। निर्माण क्षेत्र की कमजोरी से पूंजी योगदान 1.2 से घटकर 0.9 प्रतिशत अंक रहा, जबकि श्रम इनपुट 0.3 प्रतिशत अंक पर स्थिर रहा।
@@ -121,3 +123,6 @@ BOK इश्यू नोट संख्या 2026-33 (2 दिसंबर 2
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया की संभावित वृद्धि दर." संस्करण 7dad62c8, 2026-12-02. https://mimirwiki.com/hi/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-potential-growth-rate](https://mimirwiki.com/hi/wiki/korea-potential-growth-rate)

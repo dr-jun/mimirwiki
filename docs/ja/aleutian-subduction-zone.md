@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/aleutian-subduction-zone](https://mimirwiki.com/ja/wiki/aleutian-subduction-zone)
+
 # アリューシャン沈み込み帯
 
 > アリューシャン沈み込み帯は、太平洋プレートが北米プレートの下に沈み込む活発な収束境界で、大地震が頻発し、北太平洋の広い範囲に津波の危険をもたらす。2026年11月30日（UTC、現地時間では11月29日）、米国地質調査所（USGS）は、アラスカ州アッツ・ステーションの東南東295 km、深さ10 kmでマグニチュード7.4の地震を記録した。
@@ -116,3 +118,6 @@ USGSの精査済みデータ（イベント`aka2026xrhoeg`）によると、マ�
 ## このページを引用する
 
 Mimirwiki. "アリューシャン沈み込み帯." 版 f2031312, 2026-11-30. https://mimirwiki.com/ja/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/aleutian-subduction-zone](https://mimirwiki.com/ja/wiki/aleutian-subduction-zone)

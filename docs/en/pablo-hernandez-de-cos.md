@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/wiki/pablo-hernandez-de-cos)
+
 # Pablo Hernández de Cos
 
 > Pablo Hernández de Cos is a Spanish central banker, General Manager of the Bank for International Settlements since July 2025, and former Governor of the Bank of Spain (2018 to 2024). On November 26, 2026, eurozone member states agreed to recommend him as the next President of the European Central Bank to succeed Christine Lagarde.
@@ -122,3 +124,6 @@ ECB Executive Board members are formally appointed by the European Council actin
 ## Cite this page
 
 Mimirwiki. "Pablo Hernández de Cos." Version dfbe3951, 2026-11-27. https://mimirwiki.com/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/wiki/pablo-hernandez-de-cos)

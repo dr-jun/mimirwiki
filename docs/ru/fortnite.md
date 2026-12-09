@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/fortnite](https://mimirwiki.com/ru/wiki/fortnite)
+
 # Fortnite
 
 > Fortnite начиналась как кооперативная игра со строительством укреплений. Epic Games добавила режимы «Королевская битва» и «Нулевая высота» и создала платформу для разработчиков с инструментами Fortnite Creative, Unreal Editor для Fortnite (UEFN) и языком Verse. Финальные события глав служат запланированными переходами между этапами игры. Текущая доступность серверов отражается на странице Epic Games Public Status.
@@ -112,3 +114,6 @@ Fortnite Creative представляет собой внутриигровую
 ## Цитировать эту страницу
 
 Mimirwiki. "Fortnite." Версия bfede0d9, 2026-11-30. https://mimirwiki.com/ru/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/fortnite](https://mimirwiki.com/ru/wiki/fortnite)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kitech-pepe
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/kitech-pepe](https://mimirwiki.com/de/wiki/kitech-pepe)
+
 # KITECH PEPE
 
 > Der am 1. Dezember 2026 vorgestellte KITECH PEPE kombiniert eine abnehmbare, dehnbare Außenhaut mit textilen Taktilsensoren in 36 häufig berührten Zonen (etwa 75 Prozent des Körpers) mit dem kamerabasierten KI-Bildverarbeitungssystem von ETRI. Die Entwickler berichten eine Genauigkeit von 95 Prozent bei der Klassifizierung von fünf Berührungsarten wie Streicheln, Tätscheln und Umarmen sowie die Erkennung von sieben menschlichen Gesichtsausdrücken, Blickkontakt und Gesten. PEPE reagiert mit zehn katzenähnlichen emotionalen Bewegungen über Ohren, Schwanz, Hals und Pfoten, unterstützt durch Sprachmodell-gestützte Bewegungsgenerierung.
@@ -119,3 +121,6 @@ Nein. Mit Stand vom 2. Dezember 2026 ist PEPE ein Forschungsprototyp; Zeitpläne
 ## Diese Seite zitieren
 
 Mimirwiki. "KITECH PEPE." Version a6669655, 2026-12-02. https://mimirwiki.com/de/wiki/kitech-pepe
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/kitech-pepe](https://mimirwiki.com/de/wiki/kitech-pepe)

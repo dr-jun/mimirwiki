@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/it/wiki/korea-overseas-healthcare-reporting)
+
 # Obbligo di notifica per l'espansione sanitaria sudcoreana all'estero
 
 > Il sistema sudcoreano di notifica per l'espansione sanitaria all'estero, istituito per legge nel 2016 e gestito dal Ministero della Salute e del Welfare con il KHIDI, registra nove tipi di attività sanitarie transfrontaliere, dall'apertura di cliniche alla consulenza, all'invio di personale e alla formazione sanitaria. Secondo il rapporto statistico del KHIDI per il 2025, ripreso nel dicembre 2026, le notifiche annue sono passate da 10 nel 2016 a 45 nel 2025, con un aumento di 4,5 volte e un totale di 294 notifiche in 36 Paesi. Il conteggio aggrega contratti di vario tipo e non misura le dimensioni dei singoli ospedali.
@@ -120,3 +122,6 @@ Le notifiche annue sono aumentate di 4,5 volte, passando da 10 nel 2016 a 45 nel
 ## Cita questa pagina
 
 Mimirwiki. "Obbligo di notifica per l'espansione sanitaria sudcoreana all'estero." Versione 425752a4, 2026-12-06. https://mimirwiki.com/it/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/it/wiki/korea-overseas-healthcare-reporting)

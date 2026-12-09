@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hreflang
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/hreflang](https://mimirwiki.com/ja/wiki/hreflang)
+
 # hreflang
 
 > hreflangは、RFC 5646のBCP 47タグを使用して、リンク先リソースの言語および任意で地域を識別するHTML属性兼リンクパラメーターである。ウェブサイトはHTMLのlink要素、HTTP Linkヘッダー、またはXMLサイトマップを通じてhreflangアノテーションを公開し、Google 検索がユーザーに適したローカライズ版ページへ案内できるようにする。
@@ -190,3 +192,6 @@ x-default値は、明示的に列挙されたいずれのhreflangタグにも言
 ## このページを引用する
 
 Mimirwiki. "hreflang." 版 a2873989, 2026-11-23. https://mimirwiki.com/ja/wiki/hreflang
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/hreflang](https://mimirwiki.com/ja/wiki/hreflang)

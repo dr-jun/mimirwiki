@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ja/wiki/doosan-enerbility-gas-turbines)
+
 # 斗山エナビリティのガスタービン
 
 > 斗山エナビリティは、韓国・昌原市で出力5～380 MWの発電用ガスタービンを製造する。主力機種は270 MWのDGT6-300H S1（H級）と380 MWのDGT6-300H S2（H+級）。単純サイクル発電とコンバインドサイクル発電に用いられる380 MW機は、2026年に韓国南部発電（KOSPO）と米国のデータセンター顧客から受注し、同年10月6日にはSpaceXAI向けの1基を出荷した。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "斗山エナビリティのガスタービン." 版 2cbfbde0, 2026-11-30. https://mimirwiki.com/ja/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ja/wiki/doosan-enerbility-gas-turbines)

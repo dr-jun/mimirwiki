@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/planktomya-kiiensis](https://mimirwiki.com/ja/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis（キイノコハゼガイ）
 
 > Planktomya kiiensis（キイノコハゼガイ）は、日本の紀伊半島の干潟で発見され、2026年に京都大学の研究者により正式に記載された微小な共生性二枚貝である。ミトコンドリアCOIおよび核ITSのDNA解析、殻の形態、宿主であるホシムシ類の同定により、Planktomya amamiensis 複合種から独立した隠蔽種として分離された。
@@ -116,3 +118,6 @@ Planktomya kiiensis は、和歌山県の紀伊半島の潮間帯の砂泥干潟
 ## このページを引用する
 
 Mimirwiki. "Planktomya kiiensis（キイノコハゼガイ）." 版 3631f18f, 2026-11-28. https://mimirwiki.com/ja/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/planktomya-kiiensis](https://mimirwiki.com/ja/wiki/planktomya-kiiensis)

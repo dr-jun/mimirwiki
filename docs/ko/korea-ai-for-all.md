@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-ai-for-all](https://mimirwiki.com/ko/wiki/korea-ai-for-all)
+
 # 모두의 AI
 
 > 모두의 AI는 과학기술정보통신부와 정보통신산업진흥원이 추진하는 전 국민 AI 서비스 보편적 활용 지원 사업이다. 2026년 8월 28일 SKT·카카오·KT 3개 컨소시엄이 선정되어 2026년 B200 GPU 512장 지원을 받으며, 11월 30일에는 코레일 및 3개 사업자와 채팅·음성 철도 승차권 예매 연동 MOU 체결이 예고되었다.
@@ -119,3 +121,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "모두의 AI." 버전 dd43a61a, 2026-12-01. https://mimirwiki.com/ko/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-ai-for-all](https://mimirwiki.com/ko/wiki/korea-ai-for-all)

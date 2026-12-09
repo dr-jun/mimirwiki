@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kitech-pepe
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/kitech-pepe](https://mimirwiki.com/ko/wiki/kitech-pepe)
+
 # 한국생산기술연구원 페페(PEPE)
 
 > 2026년 12월 1일 공개된 페페(PEPE)는 신체 표면의 약 75%에 해당하는 36개 주요 접촉 부위에 섬유형 촉각센서를 심은 탈부착 신축성 외피와 ETRI의 카메라 기반 비전 AI를 결합했다. 연구진 발표 기준으로 쓰다듬기·토닥이기·안아주기 등 5가지 접촉 유형을 95% 정확도로 분류하고, 기쁨·슬픔·분노 등 7가지 표정과 시선 맞춤, 고개 끄덕임·팔짱 끼기 같은 제스처를 인식한다. 이후 LLM 기반 모션 생성 기술을 활용해 귀·꼬리·목·앞발 움직임으로 10가지 고양이형 감정 반응을 표현한다.
@@ -119,3 +121,6 @@ ETRI의 카메라 기반 비전 AI로 7가지 얼굴 표정, 시선 맞춤, 고�
 ## 이 문서 인용하기
 
 Mimirwiki. "한국생산기술연구원 페페(PEPE)." 버전 1794e102, 2026-12-02. https://mimirwiki.com/ko/wiki/kitech-pepe
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/kitech-pepe](https://mimirwiki.com/ko/wiki/kitech-pepe)

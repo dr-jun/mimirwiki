@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/jensen-huang
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/jensen-huang](https://mimirwiki.com/wiki/jensen-huang)
+
 # Jensen Huang
 
 > Huang has led NVIDIA since its founding, guiding its expansion from graphics processors into AI data center hardware and CUDA software. After resigning briefly on November 12, 2026, and being unanimously reinstated by the board on November 23, 2026, Huang testified before the U.S. Congress on export-control oversight in early December 2026. On December 3, he appeared as the sole witness at a Senate Banking Committee hearing, and on December 4, House committee chairs released the 253-page transcript of his December 1 closed-door sworn interview.
@@ -118,3 +120,6 @@ The House Foreign Affairs Committee press release and published 253-page PDF doc
 ## Cite this page
 
 Mimirwiki. "Jensen Huang." Version 2fc1c566, 2026-12-07. https://mimirwiki.com/wiki/jensen-huang
+---
+
+Canonical page: [https://mimirwiki.com/wiki/jensen-huang](https://mimirwiki.com/wiki/jensen-huang)

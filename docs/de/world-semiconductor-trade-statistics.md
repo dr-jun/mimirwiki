@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/de/wiki/world-semiconductor-trade-statistics)
+
 # World Semiconductor Trade Statistics
 
 > Die 1986 gegründete Branchenorganisation World Semiconductor Trade Statistics (WSTS) erhebt monatliche, vierteljährliche und jährliche Umsatz- und Absatzdaten direkt bei ihren Mitgliedsunternehmen. Die Daten decken mehr als 150 Produktkategorien in vier Weltregionen ab. WSTS veröffentlicht im Frühjahr und Herbst gemeinsame Marktprognosen. Die am 1. Dezember 2026 veröffentlichte Herbstprognose beziffert den weltweiten Halbleiterumsatz für 2026 auf 1,8 Billionen US-Dollar (+127 %) und für 2027 auf 2,6 Billionen US-Dollar (+44,1 %).
@@ -125,3 +127,6 @@ Jedes Unternehmen, das Halbleiterprodukte entwickelt und unter eigenem Handelsna
 ## Diese Seite zitieren
 
 Mimirwiki. "World Semiconductor Trade Statistics." Version abfd6b85, 2026-12-05. https://mimirwiki.com/de/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/de/wiki/world-semiconductor-trade-statistics)

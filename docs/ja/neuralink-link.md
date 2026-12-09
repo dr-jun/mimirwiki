@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neuralink-link
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/neuralink-link](https://mimirwiki.com/ja/wiki/neuralink-link)
+
 # Neuralink LINK
 
 > Neuralink LINKは、運動領域の神経信号を解読し、重度麻痺のある人が思考だけでデジタル機器を操作できるようにする研究段階の埋め込み型ブレイン・コンピュータ・インターフェースです。2026年11月25日、NeuralinkはALSによる重度麻痺患者を対象に、安全性、信頼性、および機能的な機器操作の成果を評価するLINK Pivotal Studyの開始についてFDAの承認を得たと発表しました。
@@ -124,3 +126,6 @@ Neuralinkは米国、カナダ、英国で30名以上の埋め込み参加者を
 ## このページを引用する
 
 Mimirwiki. "Neuralink LINK." 版 3d5c1f1d, 2026-12-01. https://mimirwiki.com/ja/wiki/neuralink-link
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/neuralink-link](https://mimirwiki.com/ja/wiki/neuralink-link)

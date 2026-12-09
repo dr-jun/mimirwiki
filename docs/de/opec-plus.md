@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/opec-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/opec-plus](https://mimirwiki.com/de/wiki/opec-plus)
+
 # OPEC+
 
 > OPEC+ ist die auf der Kooperationserklärung vom 10. Dezember 2016 beruhende Koalition aus OPEC- und Nicht-OPEC-Ölproduzenten zur Koordinierung der Rohölförderung über Ministertreffen und den zweimonatlichen JMMC. Am 29. November 2026 billigte das 42. Ministertreffen die Bewertung der maximalen nachhaltigen Förderkapazität (MSC) als Referenz für die Basiswerte 2027; zusätzliche Beraterprüfungen für einige Länder laufen bis Ende März 2027.
@@ -121,3 +123,6 @@ Mit Unterstützung des OPEC-Sekretariats tagt der JMMC alle zwei Monate, um die 
 ## Diese Seite zitieren
 
 Mimirwiki. "OPEC+." Version 8c180c6a, 2026-12-01. https://mimirwiki.com/de/wiki/opec-plus
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/opec-plus](https://mimirwiki.com/de/wiki/opec-plus)

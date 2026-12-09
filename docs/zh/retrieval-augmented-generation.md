@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/retrieval-augmented-generation](https://mimirwiki.com/zh/wiki/retrieval-augmented-generation)
+
 # 检索增强生成（RAG）
 
 > 检索增强生成（RAG）将外部信息检索与生成式语言模型结合，使回答能够以最新资料或领域专门资料为依据。Lewis 等人在 2020 年 5 月的论文中提出了这一方法，将稠密段落检索（DPR）与预训练序列到序列模型结合。后续方法包括无需训练的上下文提示、可自我评判的 Self-RAG 和 GraphRAG。Azure AI Search 和 AWS Bedrock 等生产平台分别评估检索相关性和生成内容对检索证据的忠实度。
@@ -120,3 +122,6 @@ RAG 系统可能在两个不同的环节出现问题：检索器可能漏掉相�
 ## 引用本页
 
 Mimirwiki. "检索增强生成（RAG）." 版本 789f4e48, 2026-12-04. https://mimirwiki.com/zh/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/retrieval-augmented-generation](https://mimirwiki.com/zh/wiki/retrieval-augmented-generation)

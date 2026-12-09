@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/anthropic
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/anthropic](https://mimirwiki.com/ko/wiki/anthropic)
+
 # 앤트로픽 (Anthropic)
 
 > 앤트로픽(Anthropic, PBC)은 미국 델라웨어 공익법인(Nasdaq: ANT)으로 책임 있는 확장 정책(RSP) 아래 Claude AI 모델군을 개발한다. 2026년 11월 IPO와 차기 모델 사전학습 6주 연기에 이어 12월 2일 AWS와 함께 AWS AI Factories 기반 고객 데이터센터 내 Claude 온프레미스 추론을 발표했다. 12월 4일에는 재러드 캐플런 CSO가 사전학습 손실 추이를 공개하고 복수 지표·독립 평가 기반의 개발 속도 조절을 제안했다.
@@ -179,3 +181,6 @@ Form 424B4는 클래스 A·N·F·T·E 다섯 종류의 보통주를 규정하며
 ## 이 문서 인용하기
 
 Mimirwiki. "앤트로픽 (Anthropic)." 버전 31629477, 2026-12-05. https://mimirwiki.com/ko/wiki/anthropic
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/anthropic](https://mimirwiki.com/ko/wiki/anthropic)

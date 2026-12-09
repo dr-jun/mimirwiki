@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/youtube-ai-music-policy](https://mimirwiki.com/ar/wiki/youtube-ai-music-policy)
+
 # سياسة يوتيوب بشأن الموسيقى المولّدة بالذكاء الاصطناعي
 
 > تشمل سياسة يوتيوب وسومًا للمقاطع التي أُنشئت أساسًا بالذكاء الاصطناعي التوليدي، وقواعد لصرف عائدات الاشتراكات الموسيقية، وأداة اختيارية لرصد محاكاة أصوات الفنانين المشاركين. بعد بدء طرح الوسوم في مشغّل الموسيقى في 14 أكتوبر 2026، أعلن يوتيوب في 4 ديسمبر 2026 بدء تطبيق تغييرات تستبعد المقاطع المولّدة بالكامل بالذكاء الاصطناعي من عائدات الاشتراكات الموسيقية، وإطلاق أداة لرصد محاكاة أصوات الغناء، وإعطاء الأولوية في التوصيات للموسيقى التي يصنعها البشر.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سياسة يوتيوب بشأن الموسيقى المولّدة بالذكاء الاصطناعي." الإصدار 87c95618, 2026-12-06. https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/youtube-ai-music-policy](https://mimirwiki.com/ar/wiki/youtube-ai-music-policy)

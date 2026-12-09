@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sensenova-roborsi
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/sensenova-roborsi](https://mimirwiki.com/ko/wiki/sensenova-roborsi)
+
 # 센스노바 로보RSI (SenseNova RoboRSI)
 
 > 센스노바 로보RSI는 2026년 11월 센스타임이 공개한 27B 매개변수 오픈 로봇 모델(SenseNova-RoboRSI-27B)과 실행 프레임워크로, VLA 정책과 코드 기반 직접 제어를 결합한다. 개발사 발표 기준 RoboDojo 모의 벤치마크 34.7점(프리뷰 10.0점 대비 3.47배), 실물 Piper X 블록 쌓기 10회 중 9회·Piper 집기-놓기 10회 중 6회 성공을 기록했다.
@@ -116,3 +118,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "센스노바 로보RSI (SenseNova RoboRSI)." 버전 488d65da, 2026-11-30. https://mimirwiki.com/ko/wiki/sensenova-roborsi
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/sensenova-roborsi](https://mimirwiki.com/ko/wiki/sensenova-roborsi)

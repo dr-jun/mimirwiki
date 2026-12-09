@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ko/wiki/nancy-grace-roman-space-telescope)
+
 # 낸시 그레이스 로먼 우주망원경
 
 > NASA 초대 천문학 책임자인 낸시 그레이스 로먼 박사의 이름을 딴 이 망원경은 18개의 4K x 4K 적외선 검출기로 구성된 광시야 관측기(WFI)를 탑재해 넓은 하늘을 파노라마로 촬영하며 하루 1.4테라바이트의 공개 데이터를 생성한다. 2026년 8월 30일 발사 후 시운전을 거의 마친 가운데, NASA와 미국지구물리학연합(AGU)은 본격적인 과학 관측에 앞서 2026년 12월 7일 오후 3시 30분(미국 동부) 샌프란시스코 AGU 연례총회에서 첫 과학 등급 이미지를 공개하기로 예고했다.
@@ -113,3 +115,6 @@ NASA와 미국지구물리학연합(AGU)은 2026년 11월 17일 공동 발표를
 ## 이 문서 인용하기
 
 Mimirwiki. "낸시 그레이스 로먼 우주망원경." 버전 d67f3464, 2026-12-07. https://mimirwiki.com/ko/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ko/wiki/nancy-grace-roman-space-telescope)

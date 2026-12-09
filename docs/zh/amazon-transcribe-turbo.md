@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/amazon-transcribe-turbo](https://mimirwiki.com/zh/wiki/amazon-transcribe-turbo)
+
 # Amazon Transcribe Turbo
 
 > Amazon Transcribe Turbo 于 2026 年 11 月 25 日在美国东部（俄亥俄）地区以公开预览形式推出，旨在提升批量和流式模式下的转录准确率及语音智能体的响应速度。AWS 报告称，批量作业在六种欧洲语言及阿拉伯语中的词错误减少约 16%，在中文、日语和韩语中的字符错误减少约 6%；流式预览则为英语及五种欧洲语言新增了语义轮次检测（Semantic Turn-Taking）和运行时 ASR 提示（Runtime ASR Hints）。
@@ -119,3 +121,6 @@ Turbo 新增了语义轮次检测功能，可根据语义和说话方式（而�
 ## 引用本页
 
 Mimirwiki. "Amazon Transcribe Turbo." 版本 e732506d, 2026-11-29. https://mimirwiki.com/zh/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/amazon-transcribe-turbo](https://mimirwiki.com/zh/wiki/amazon-transcribe-turbo)

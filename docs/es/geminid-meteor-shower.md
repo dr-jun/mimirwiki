@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/geminid-meteor-shower](https://mimirwiki.com/es/wiki/geminid-meteor-shower)
+
 # Lluvia de meteoros de las gemínidas
 
 > Las gemínidas (004 GEM) son una lluvia anual de meteoros de mediados de diciembre originada por 3200 Faetón, un asteroide o posible cometa rocoso. Sus meteoros viajan a 35 km/s. Para 2026, la IMO prevé un máximo prolongado sin luz lunar, centrado en el 14 de diciembre a las 14:00 UT, con una tasa horaria cenital teórica de 150. La NASA estima de 40 a 50 meteoros visibles por hora bajo cielos oscuros en condiciones habituales.
@@ -117,3 +119,6 @@ La ZHR es una tasa máxima teórica que supone un cielo completamente oscuro, si
 ## Citar esta página
 
 Mimirwiki. "Lluvia de meteoros de las gemínidas." Versión ac3b5dd4, 2026-11-30. https://mimirwiki.com/es/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/geminid-meteor-shower](https://mimirwiki.com/es/wiki/geminid-meteor-shower)

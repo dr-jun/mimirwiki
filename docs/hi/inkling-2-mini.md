@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/inkling-2-mini](https://mimirwiki.com/hi/wiki/inkling-2-mini)
+
 # Inkling 2 Mini
 
 > 20 नवंबर 2026 को Apache 2.0 के तहत जारी Inkling 2 Mini (`thinkingmachines/Inkling-2-Mini`) 26.4 अरब पैरामीटर वाला लूपयुक्त MoE दृष्टि-भाषा मॉडल है। इसमें 3.4 अरब अलग-अलग सक्रिय पैरामीटर, प्रति टोकन 5.4 अरब प्रभावी वेट सक्रियण और 10 लाख टोकन की संदर्भ विंडो है। इसे मूल रूप से NVFP4/MXFP8 में प्रशिक्षित किया गया है और इसका चेकपॉइंट लगभग 20 GB का है। इसका स्कोर DeepSWE v1.1 पर 48.2% और AAv5 पर 20.1 है। सामुदायिक डिप्लॉयमेंट में Mia's AI Lab का DGX Spark TensorFold v3 और 10.10 GB का 2.5 bpw EXL3 क्वांटाइज़ेशन शामिल हैं।
@@ -191,3 +193,6 @@ TML-d24-varloop-research खुले वेट वाला एक शोध �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Inkling 2 Mini." संस्करण bf9bc8fe, 2026-11-30. https://mimirwiki.com/hi/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/inkling-2-mini](https://mimirwiki.com/hi/wiki/inkling-2-mini)

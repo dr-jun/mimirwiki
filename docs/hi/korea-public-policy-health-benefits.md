@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/hi/wiki/korea-public-policy-health-benefits)
+
 # दक्षिण कोरिया में सार्वजनिक नीति स्वास्थ्य लाभ (Public Policy Health Benefits in South Korea)
 
 > दक्षिण कोरिया में सार्वजनिक नीति स्वास्थ्य लाभ एक प्रस्तावित राष्ट्रीय स्वास्थ्य बीमा प्रतिपूर्ति ढांचा है, जिसकी घोषणा स्वास्थ्य और कल्याण मंत्रालय ने 27 नवंबर 2026 को की। इसे 1 जनवरी 2027 से प्रभावी करने का लक्ष्य है। यह अस्पतालों को आवश्यक क्षेत्रीय देखभाल बनाए रखने के लिए पुरस्कृत करता है, और निर्धारित क्षेत्रीय शुल्क अतिरिक्त पर मरीजों को जेब से दिए जाने वाले भुगतान से छूट देता है।
@@ -119,3 +121,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में सार्वजनिक नीति स्वास्थ्य लाभ (Public Policy Health Benefits in South Korea)." संस्करण 4f18d82c, 2026-11-28. https://mimirwiki.com/hi/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/hi/wiki/korea-public-policy-health-benefits)

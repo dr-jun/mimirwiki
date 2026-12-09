@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ja/wiki/fcc-broadcast-license-renewal)
+
 # FCCによる放送免許の更新
 
 > FCCによる放送免許の更新は、米国法典第47編第307条および第309条(k)に基づき、ラジオ・テレビ放送局の免許を最長8年更新する手続きである。放送局が公共の利益に資し、重大な法令違反や濫用のパターンがない場合、FCCは更新を認めなければならない。2026年11月25日、連邦地裁判事はABC傘下の8局に対する前倒しの更新審査を仮に差し止めた。
@@ -123,3 +125,6 @@ FCCメディア局は公示DA 26-541で、調査を適正に進めるために�
 ## このページを引用する
 
 Mimirwiki. "FCCによる放送免許の更新." 版 79ebfd13, 2026-12-03. https://mimirwiki.com/ja/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ja/wiki/fcc-broadcast-license-renewal)

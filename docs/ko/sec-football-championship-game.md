@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/sec-football-championship-game](https://mimirwiki.com/ko/wiki/sec-football-championship-game)
+
 # SEC 풋볼 챔피언십 경기
 
 > SEC 풋볼 챔피언십 경기는 미국 대학 미식축구 SEC가 1992년부터 2026년까지 매년 개최한 콘퍼런스 결승전이다. SEC는 2026년 11월 9일 칼리지 풋볼 플레이오프(CFP)의 24개 팀 확대와 맞물려 제35회 대회를 끝으로 챔피언십 경기를 종료한다고 발표했다. 2026년 12월 5일 애틀랜타 메르세데스벤츠 스타디움에서 열린 마지막 대회에서는 1위 조지아가 3위 텍사스를 꺾고 3년 연속 SEC 우승을 차지했다.
@@ -121,3 +123,6 @@ SEC는 2026년 11월 9일 공식 발표를 통해 2026년 제35회 SEC 풋볼 �
 ## 이 문서 인용하기
 
 Mimirwiki. "SEC 풋볼 챔피언십 경기." 버전 74b6dc78, 2026-12-06. https://mimirwiki.com/ko/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/sec-football-championship-game](https://mimirwiki.com/ko/wiki/sec-football-championship-game)

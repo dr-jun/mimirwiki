@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/rba-cash-rate-target](https://mimirwiki.com/fr/wiki/rba-cash-rate-target)
+
 # Taux directeur cible de la Banque de réserve d’Australie
 
 > Le taux directeur cible est le principal instrument de politique monétaire de l’Australie. Le Conseil de politique monétaire de la RBA le fixe huit fois par an pour maintenir l’inflation des prix à la consommation entre 2 et 3 % et favoriser le plein emploi. Le 8 décembre 2026, le Conseil l’a maintenu à l’unanimité à 4,85 %, invoquant des tensions inflationnistes généralisées et des risques de hausse liés aux prix des carburants et aux coûts intérieurs.
@@ -123,3 +125,6 @@ En vertu de la Déclaration sur la conduite de la politique monétaire, la RBA v
 ## Citer cette page
 
 Mimirwiki. "Taux directeur cible de la Banque de réserve d’Australie." Version 921a92fb, 2026-12-08. https://mimirwiki.com/fr/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/rba-cash-rate-target](https://mimirwiki.com/fr/wiki/rba-cash-rate-target)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/es/wiki/korea-household-finance-and-welfare-survey)
+
 # Encuesta de Finanzas y Condiciones de Vida de los Hogares de Corea del Sur
 
 > El Ministerio de Datos y Estadística de Corea del Sur, el Banco de Corea y el Servicio de Supervisión Financiera realizan conjuntamente esta encuesta estadística nacional cada año. Los resultados de 2026, publicados el 3 de diciembre de 2026, sitúan los activos y los pasivos medios por hogar al cierre de marzo de 2026 en 594,78 y 96,79 millones de wones surcoreanos, respectivamente. Para 2025, registran un ingreso medio por hogar de 75,87 millones de wones y un coeficiente de Gini de 0,327.
@@ -123,3 +125,6 @@ El Ministerio de Datos y Estadística de Corea del Sur, el Banco de Corea y el S
 ## Citar esta página
 
 Mimirwiki. "Encuesta de Finanzas y Condiciones de Vida de los Hogares de Corea del Sur." Versión 3883f21b, 2026-12-04. https://mimirwiki.com/es/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/es/wiki/korea-household-finance-and-welfare-survey)

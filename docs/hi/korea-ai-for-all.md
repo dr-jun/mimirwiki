@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-ai-for-all](https://mimirwiki.com/hi/wiki/korea-ai-for-all)
+
 # दक्षिण कोरिया सभी के लिए एआई (AI for All)
 
 > दक्षिण कोरिया सभी के लिए एआई (모두의 AI) घरेलू एआई चैटबॉट और सार्वजनिक एआई एजेंटों तक जन-पहुंच बढ़ाने का MSIT और NIPA कार्यक्रम है। 28 अगस्त 2026 को MSIT ने SKT, काकाओ और KT संघों का चयन किया (2026 में 512 B200 GPU सहायता सहित), और 30 नवंबर 2026 को चैट व वॉयस आधारित रेल टिकट बुकिंग के लिए KORAIL तथा तीन ऑपरेटरों के साथ MOU की घोषणा की।
@@ -119,3 +121,6 @@ MSIT ने 28 अगस्त 2026 को कहा कि चयनित त�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया सभी के लिए एआई (AI for All)." संस्करण 21aace0f, 2026-12-01. https://mimirwiki.com/hi/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-ai-for-all](https://mimirwiki.com/hi/wiki/korea-ai-for-all)

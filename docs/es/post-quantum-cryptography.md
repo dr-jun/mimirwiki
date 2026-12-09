@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/post-quantum-cryptography](https://mimirwiki.com/es/wiki/post-quantum-cryptography)
+
 # Criptografía poscuántica
 
 > La criptografía poscuántica (PQC) comprende algoritmos de cifrado y firma digital diseñados para resistir ataques de computadoras convencionales y de futuras computadoras cuánticas. El NIST finalizó sus principales estándares (FIPS 203 ML-KEM, FIPS 204 ML-DSA y FIPS 205 SLH-DSA) en agosto de 2024 y publicó el informe de transición NIST IR 8547 en octubre de 2026. En diciembre de 2026, el NIST reafirmó su confianza en sus estándares de PQC mientras preparaba un calendario de retirada más rápido, y OpenAI y Anthropic adelantaron al primer semestre de 2027 el plazo previsto para su propia migración a la PQC.
@@ -126,3 +128,6 @@ El 3 de diciembre de 2026, el NIST reafirmó su confianza en sus estándares de 
 ## Citar esta página
 
 Mimirwiki. "Criptografía poscuántica." Versión eafbc667, 2026-12-06. https://mimirwiki.com/es/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/post-quantum-cryptography](https://mimirwiki.com/es/wiki/post-quantum-cryptography)

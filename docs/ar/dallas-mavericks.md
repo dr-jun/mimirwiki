@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dallas-mavericks](https://mimirwiki.com/ar/wiki/dallas-mavericks)
+
 # دالاس مافريكس (Dallas Mavericks)
 
 > دالاس مافريكس فريق في المنطقة الغربية بدوري NBA، مقره دالاس (رصيده 11-7 حتى 2026-11-25). في 2026-11-24 هزم فريق دالاس فريق دنفر ناغتس بنتيجة 120-101 بفضل 24 نقطة و12 تمريرة حاسمة من كوبر فلاغ، ليمدّ سلسلة انتصاراته إلى أربعة ويرفع رصيده إلى 3-0 في المجموعة الغربية أ من كأس إمارات NBA.
@@ -130,3 +132,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "دالاس مافريكس (Dallas Mavericks)." الإصدار 9cb09ec5, 2026-11-25. https://mimirwiki.com/ar/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dallas-mavericks](https://mimirwiki.com/ar/wiki/dallas-mavericks)

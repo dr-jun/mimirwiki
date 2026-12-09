@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/claude
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/claude](https://mimirwiki.com/ar/wiki/claude)
+
 # كلود (Claude)
 
 > كلود عائلة أنثروبيك الرئيسية من النماذج اللغوية الكبيرة وتطبيقات المساعدة. أُطلقت في مارس 2023، ودُرّبت نماذجها باستخدام الذكاء الاصطناعي الدستوري. تضم Haiku وSonnet وOpus وFable 5.2 وMythos 5.2، وتتوفر عبر claude.ai وClaude Code وواجهة أنثروبيك البرمجية وAmazon Bedrock وGoogle Cloud Vertex AI. أنشأت أنثروبيك أيضًا بروتوكول سياق النموذج (MCP) في نوفمبر 2024. وفي 8 ديسمبر 2026، حدّثت سياسة الاستخدام وفعّلت في Opus 5.5 وFable 5.2 وMythos 5.2 ضوابط أمن سيبراني تحظر تطوير أساليب جديدة لكسر التشفير واسع الاستخدام.
@@ -220,3 +222,6 @@ Claude Code أداة برمجة قائمة على وكلاء الذكاء الا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "كلود (Claude)." الإصدار fcb1b0fa, 2026-12-09. https://mimirwiki.com/ar/wiki/claude
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/claude](https://mimirwiki.com/ar/wiki/claude)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/flood-watch](https://mimirwiki.com/de/wiki/flood-watch)
+
 # Flood Watch (Hochwasser-Vorwarnung)
 
 > Ein Flood Watch („Be Prepared“, sich vorbereiten) bedeutet, dass die Bedingungen für Überschwemmungen günstig sind und Überschwemmungen möglich, aber noch nicht sicher oder unmittelbar bevorstehend sind. Dagegen bedeutet eine Flood Warning („Take Action!“, handeln Sie), dass Überschwemmungen unmittelbar bevorstehen oder bereits stattfinden.
@@ -111,3 +113,6 @@ Anwohner sollten vorbereitet bleiben, indem sie offizielle NWS-Vorhersagen, NOAA
 ## Diese Seite zitieren
 
 Mimirwiki. "Flood Watch (Hochwasser-Vorwarnung)." Version decc3c35, 2026-11-25. https://mimirwiki.com/de/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/flood-watch](https://mimirwiki.com/de/wiki/flood-watch)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indexnow
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/indexnow](https://mimirwiki.com/zh/wiki/indexnow)
+
 # IndexNow
 
 > IndexNow 是 Microsoft Bing 与 Yandex 于 2021 年 10 月推出的开放 HTTP 协议，用于向搜索引擎通知新增、更新或删除的 URL。网站通过托管文本密钥文件验证所有权，截至 2026-11-23，可通过 GET 提交单个 URL，或通过 POST 单次提交最多 10,000 个 URL。任一参与端点均会将收到的提交内容共享给所有其他参与方。
@@ -193,3 +195,6 @@ IndexNow 是 Microsoft Bing 与 Yandex 于 2021 年 10 月 18 日推出的免费
 ## 引用本页
 
 Mimirwiki. "IndexNow." 版本 c729e1f5, 2026-11-23. https://mimirwiki.com/zh/wiki/indexnow
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/indexnow](https://mimirwiki.com/zh/wiki/indexnow)

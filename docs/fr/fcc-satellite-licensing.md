@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/fcc-satellite-licensing](https://mimirwiki.com/fr/wiki/fcc-satellite-licensing)
+
 # Autorisations satellitaires de la FCC
 
 > En vertu de 47 U.S.C. 301 et de la partie 25 du titre 47 du CFR, la FCC examine les demandes d’autorisation satellitaire, le partage du spectre, la réduction des débris orbitaux et les échéances de déploiement avant d’accorder des autorisations sous conditions. Le 25 novembre 2026, son Bureau spatial a rendu la décision DA 26-1273, qui autorise sous conditions les liaisons de secours en bande Ka pour la télémesure, la poursuite et la télécommande (TT&C) de Starmind, la constellation de centres de données orbitaux de SpaceX comptant jusqu’à 1 000 000 de satellites en orbite non géostationnaire (NGSO). L’échéance du premier lancement est fixée au 25 novembre 2033.
@@ -117,3 +119,6 @@ La décision DA 26-1273 autorise les liaisons de TT&C de secours dans les bandes
 ## Citer cette page
 
 Mimirwiki. "Autorisations satellitaires de la FCC." Version a9193c86, 2026-11-30. https://mimirwiki.com/fr/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/fcc-satellite-licensing](https://mimirwiki.com/fr/wiki/fcc-satellite-licensing)

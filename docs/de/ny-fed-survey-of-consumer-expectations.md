@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/de/wiki/ny-fed-survey-of-consumer-expectations)
+
 # Umfrage der New York Fed zu den Erwartungen der Verbraucher
 
 > Die Umfrage erfasst monatlich die Erwartungen von rund 1.200 US-Haushaltsvorständen zu Inflation, Beschäftigung, Verdienst und Kredit. Die Erhebung vom 1. bis 30. November 2026 wurde am 7. Dezember veröffentlicht. Die mediane Inflationserwartung sank für den Einjahreshorizont auf 3,5 % (−0,4 Prozentpunkte) und für den Dreijahreshorizont auf 3,2 % (−0,1 Prozentpunkte). Für den Fünfjahreshorizont blieb sie bei 3,0 %.
@@ -128,3 +130,6 @@ An der landesweit repräsentativen Onlinebefragung nehmen rund 1.200 US-Haushalt
 ## Diese Seite zitieren
 
 Mimirwiki. "Umfrage der New York Fed zu den Erwartungen der Verbraucher." Version 3a9d6645, 2026-12-08. https://mimirwiki.com/de/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/de/wiki/ny-fed-survey-of-consumer-expectations)

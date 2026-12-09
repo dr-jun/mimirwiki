@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ru/wiki/ny-fed-survey-of-consumer-expectations)
+
 # Опрос потребительских ожиданий ФРБ Нью-Йорка
 
 > ФРБ Нью-Йорка ежемесячно опрашивает около 1 200 глав домохозяйств США в рамках панели со сменяемым составом, чтобы отслеживать ожидания в отношении инфляции, занятости, заработков и кредитования. По итогам опроса за 1–30 ноября 2026 года, опубликованным 7 декабря, медианные инфляционные ожидания на годовом горизонте снизились до 3,5 % (−0,4 п. п.), на трёхлетнем достигли 3,2 % (−0,1 п. п.), а на пятилетнем остались на уровне 3,0 %.
@@ -128,3 +130,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Опрос потребительских ожиданий ФРБ Нью-Йорка." Версия f113776d, 2026-12-08. https://mimirwiki.com/ru/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ru/wiki/ny-fed-survey-of-consumer-expectations)

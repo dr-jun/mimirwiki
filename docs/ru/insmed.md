@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/insmed
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/insmed](https://mimirwiki.com/ru/wiki/insmed)
+
 # Инсмед Инкорпорейтед (Insmed Incorporated)
 
 > Insmed Incorporated (Nasdaq: INSM) - компания из Бриджуотера, штат Нью-Джерси, которая выпускает препараты Brinsupri и Arikayce. Выручка за 3 квартал 2026 года составила 524,4 млн долл. США. 23 ноября 2026 года (2026-11-23) Insmed подписала соглашение о слиянии с Sanofi по цене 175,00 долл. США за акцию наличными (стоимость капитала около 41,0 млрд долл. США), о котором было объявлено 24 ноября 2026 года (2026-11-24). В объявлении сказано, что закрытие сделки ожидается в первой половине 2027 года.
@@ -144,3 +146,6 @@ Insmed продает два коммерческих препарата для 
 ## Цитировать эту страницу
 
 Mimirwiki. "Инсмед Инкорпорейтед (Insmed Incorporated)." Версия 363c7e59, 2026-11-25. https://mimirwiki.com/ru/wiki/insmed
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/insmed](https://mimirwiki.com/ru/wiki/insmed)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/google-photos-recap](https://mimirwiki.com/it/wiki/google-photos-recap)
+
 # Riepilogo di Google Foto
 
 > Il Riepilogo annuale di Google Foto è stato introdotto nel dicembre 2024. La terza edizione è stata distribuita a partire dal 7 dicembre 2026 su Android e iOS. Disponibile a dicembre nel carosello dei ricordi in primo piano e nella scheda Raccolte, consente di sostituire foto, nascondere persone, scegliere una colonna sonora e modificare clip con i modelli di CapCut. Chi attiva le funzionalità di Gemini in Foto può ricevere anche didascalie e storie a tema generate da Gemini.
@@ -122,3 +124,6 @@ Secondo il centro per la privacy dedicato alle funzionalità di Gemini in Foto, 
 ## Cita questa pagina
 
 Mimirwiki. "Riepilogo di Google Foto." Versione d3565ac4, 2026-12-08. https://mimirwiki.com/it/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/google-photos-recap](https://mimirwiki.com/it/wiki/google-photos-recap)

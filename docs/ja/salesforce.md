@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/salesforce](https://mimirwiki.com/ja/wiki/salesforce)
+
 # セールスフォース
 
 > セールスフォース（Salesforce, Inc.、NYSE: CRM）は、顧客関係管理（CRM）、データ分析、共同作業、AIエージェント向けの製品を提供する米国のクラウドソフトウェア会社である。主な製品にAgentforce、Slack、Tableau、Informaticaがある。2027会計年度第2四半期（2026年7月31日終了）の売上高は113億米ドルで、同年11月30日のAWS re:Inventでは、AWSとのデータおよびAIワークフローの新たな連携を発表した。
@@ -123,3 +125,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "セールスフォース." 版 9fe4d02e, 2026-11-30. https://mimirwiki.com/ja/wiki/salesforce
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/salesforce](https://mimirwiki.com/ja/wiki/salesforce)

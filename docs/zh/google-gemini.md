@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/google-gemini](https://mimirwiki.com/zh/wiki/google-gemini)
+
 # Google Gemini
 
 > Google Gemini 是谷歌 DeepMind 开发的原生多模态 AI 模型系列及产品生态，涵盖消费级 Google One AI 订阅、面向企业的 Google Workspace，以及 Google AI Studio 和 Gemini 开发者 API。截至 2026 年 11 月，Gemini 4 系列（Carbon、Neon、Argon、Hydrogen）支持 100 万词元的上下文窗口。谷歌扩大了企业部署，其中包括 2026 年 11 月 24 日宣布的与金州体育集团的合作。
@@ -176,3 +178,6 @@ Gemini API 按 Google Cloud 项目设置每分钟请求数（RPM）、每分钟�
 ## 引用本页
 
 Mimirwiki. "Google Gemini." 版本 46415628, 2026-11-30. https://mimirwiki.com/zh/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/google-gemini](https://mimirwiki.com/zh/wiki/google-gemini)

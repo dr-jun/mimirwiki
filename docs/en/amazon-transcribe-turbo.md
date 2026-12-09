@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/amazon-transcribe-turbo](https://mimirwiki.com/wiki/amazon-transcribe-turbo)
+
 # Amazon Transcribe Turbo
 
 > Launched in public preview in the US East (Ohio) Region on November 25, 2026, Amazon Transcribe Turbo targets higher transcription accuracy and voice agent responsiveness across batch and streaming modes. AWS reports roughly 16% fewer word errors in six European and Arabic languages and 6% fewer character errors in Chinese, Japanese, and Korean for batch jobs, while streaming preview adds Semantic Turn-Taking and Runtime ASR Hints for English and five European languages.
@@ -119,3 +121,6 @@ The public preview launched on November 25, 2026 in the AWS US East (Ohio) Regio
 ## Cite this page
 
 Mimirwiki. "Amazon Transcribe Turbo." Version 5d8c6570, 2026-11-29. https://mimirwiki.com/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/wiki/amazon-transcribe-turbo](https://mimirwiki.com/wiki/amazon-transcribe-turbo)

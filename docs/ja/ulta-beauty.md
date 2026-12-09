@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ulta-beauty](https://mimirwiki.com/ja/wiki/ulta-beauty)
+
 # アルタ・ビューティー（Ulta Beauty）
 
 > アルタ・ビューティーは1990年創業の米国最大の美容専門小売企業である。米国内に1,500店超を展開し、Ulta.comとモバイルアプリを運営するほか、英国・アイルランドのSpace NKなどを通じて海外でも事業を展開する。2026年12月3日に発表した2026年度第3四半期決算では、純売上高が30億8,150万米ドル（前年同期比7.8%増）、既存店・EC売上高が5.8%増、希薄化後1株当たり利益（EPS）が5.90米ドル（同14.8%増）となり、2026年度通期の業績見通しを引き上げた。
@@ -128,3 +130,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "アルタ・ビューティー（Ulta Beauty）." 版 f8fbe5ef, 2026-12-06. https://mimirwiki.com/ja/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ulta-beauty](https://mimirwiki.com/ja/wiki/ulta-beauty)

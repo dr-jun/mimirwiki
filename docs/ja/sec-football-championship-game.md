@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sec-football-championship-game](https://mimirwiki.com/ja/wiki/sec-football-championship-game)
+
 # SECフットボール選手権試合
 
 > SECフットボール選手権試合は、1992年から2026年まで毎年開催されたサウスイースタン・カンファレンスの優勝決定戦である。SECは2026年11月9日、カレッジフットボール・プレーオフの24チーム制への拡大に伴い、第35回大会を最後とすると発表した。12月5日にアトランタのメルセデス・ベンツ・スタジアムで行われた最終戦では、ランキング1位のジョージア大学が3位のテキサス大学を破り、SECで3連覇を達成した。
@@ -121,3 +123,6 @@ SECフットボール選手権試合は、サウスイースタン・カンフ�
 ## このページを引用する
 
 Mimirwiki. "SECフットボール選手権試合." 版 e4a745d4, 2026-12-06. https://mimirwiki.com/ja/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sec-football-championship-game](https://mimirwiki.com/ja/wiki/sec-football-championship-game)

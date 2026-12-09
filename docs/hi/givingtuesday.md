@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/givingtuesday
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/givingtuesday](https://mimirwiki.com/hi/wiki/givingtuesday)
+
 # GivingTuesday
 
 > GivingTuesday 2012 में शुरू हुआ एक वैश्विक उदारता अभियान है, जिसे हर साल अमेरिकी थैंक्सगिविंग के बाद के मंगलवार (1 दिसंबर 2026) को 111 देशों में मनाया जाता है। इसमें भागीदारी निःशुल्क और बिना पंजीकरण के खुली है। GivingTuesday Data Commons का अनुमान है कि 2025 में 3.81 करोड़ अमेरिकी प्रतिभागियों ने 4.0 अरब डॉलर का दान दिया (2012 से अब तक अमेरिका में कुल 22.5 अरब डॉलर)।
@@ -120,3 +122,6 @@ GivingTuesday Data Commons का अनुमान है कि GivingTuesday
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "GivingTuesday." संस्करण 8d5649e2, 2026-12-01. https://mimirwiki.com/hi/wiki/givingtuesday
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/givingtuesday](https://mimirwiki.com/hi/wiki/givingtuesday)

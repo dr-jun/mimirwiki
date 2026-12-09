@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xiaomi-18-series
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/xiaomi-18-series](https://mimirwiki.com/zh/wiki/xiaomi-18-series)
+
 # 小米 18 系列
 
 > 小米 18 系列是小米于 2026 年末推出的旗舰智能手机系列。小米与徕卡于 2026 年 11 月 17 日正式发布小米 18 Pro 和 18 Pro Max，两款机型搭载 2 纳米骁龙 8 Elite Gen 6 平台、徕卡 Summilux 双 2 亿像素摄像头和 2.7 英寸背屏，于 11 月 27 日在日本开售，并在法国等欧洲市场推出。标准版小米 18 于 2026 年 12 月 3 日公布，将率先在中国上市，具体零售价和全球上市安排尚未确认。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "小米 18 系列." 版本 127cb7b2, 2026-12-06. https://mimirwiki.com/zh/wiki/xiaomi-18-series
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/xiaomi-18-series](https://mimirwiki.com/zh/wiki/xiaomi-18-series)

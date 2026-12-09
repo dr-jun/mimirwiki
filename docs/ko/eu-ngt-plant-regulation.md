@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ko/wiki/eu-ngt-plant-regulation)
+
 # EU 신유전체기술 식물 규정
 
 > EU 신유전체기술 식물 규정(규정 (EU) 2026/1388)은 표적 돌연변이 유발과 동종유전자 도입으로 개발된 식물 및 관련 제품을 규율하는 유럽연합 법령이다. 2026년 6월 17일 채택·7월 16일 발효되어 2028년 7월 17일부터 적용되며, 식물을 NGT-1(종자 표시·공공 데이터베이스 등재)과 NGT-2(기존 GMO 추적·표시 규정 유지)로 구분한다.
@@ -132,3 +134,6 @@ NGT-1 식물은 검증 절차를 거쳐 EU 공공 데이터베이스에 등재�
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 신유전체기술 식물 규정." 버전 8dfedbad, 2026-12-03. https://mimirwiki.com/ko/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ko/wiki/eu-ngt-plant-regulation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/samsung-electronics-dividends](https://mimirwiki.com/ja/wiki/samsung-electronics-dividends)
+
 # サムスン電子の配当
 
 > サムスン電子の配当は、2024年から2026年の株主還元方針に基づき、普通株式および優先株式の保有者に支払われる四半期および特別の現金分配金です。2026年第3四半期については、2026年10月29日に取締役会が、2026年9月30日時点の株主に対して1株あたり4,601ウォンを2026年11月27日に支払うことを決議しました。
@@ -119,3 +121,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "サムスン電子の配当." 版 8ae1a55f, 2026-11-28. https://mimirwiki.com/ja/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/samsung-electronics-dividends](https://mimirwiki.com/ja/wiki/samsung-electronics-dividends)

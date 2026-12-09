@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xbrl
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/xbrl](https://mimirwiki.com/ko/wiki/xbrl)
+
 # 확장 가능 기업보고 언어(XBRL)
 
 > 확장 가능 기업보고 언어(Extensible Business Reporting Language, XBRL)는 기업 보고 항목을 기계가 식별·처리할 수 있게 태그로 표시하는 국제 표준이다. 분류체계(taxonomy)가 보고 개념과 관계를 정의하고, 개별 보고서가 그 개념에 값·기간·단위 등의 사실(fact)을 연결한다. 인라인 XBRL(iXBRL)은 HTML/XHTML 문서 안에 태그를 내장해 사람과 프로그램이 한 문서를 함께 읽게 하며, 미국 SEC(17 CFR §232.405)와 EU ESEF(규정 2019/815) 등에서 의무 적용된다.
@@ -121,3 +123,6 @@ iXBRL은 사람이 브라우저로 읽는 HTML/XHTML 문서 내부에 기계 판
 ## 이 문서 인용하기
 
 Mimirwiki. "확장 가능 기업보고 언어(XBRL)." 버전 416e5219, 2026-12-04. https://mimirwiki.com/ko/wiki/xbrl
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/xbrl](https://mimirwiki.com/ko/wiki/xbrl)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/boston-celtics
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/boston-celtics](https://mimirwiki.com/ja/wiki/boston-celtics)
+
 # ボストン・セルティックス
 
 > ボストン・セルティックスは、ボストンを本拠地とするNBAのイースタン・カンファレンスのチームである。2026-11-24、ボストンはワシントン・ウィザーズに131-116で勝利した。ジェイソン・テイタムの41得点とポール・ジョージの28得点が勝利に貢献し、4試合連続の敗戦を止めてエミレーツNBAカップのイースト・グループCで3勝0敗となった。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ボストン・セルティックス." 版 e5822e47, 2026-11-25. https://mimirwiki.com/ja/wiki/boston-celtics
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/boston-celtics](https://mimirwiki.com/ja/wiki/boston-celtics)

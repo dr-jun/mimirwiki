@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/it/wiki/us-nonitemizer-charitable-deduction)
+
 # Deduzione USA per donazioni benefiche senza dettaglio delle spese
 
 > Promulgata il 4 luglio 2025 con la Public Law 119-21 (Sezione 70424, Working Families Tax Cuts) ed efficace a partire dall'anno fiscale 2026 (dichiarazioni presentate nel 2027), la norma consente ai contribuenti che non optano per le deduzioni analitiche di dedurre fino a 1.000 dollari in contributi in denaro idonei (2.000 dollari per i coniugi con dichiarazione congiunta). Le donazioni non in denaro non sono ammesse, e 26 U.S.C. section 170(p) esclude i contributi alle organizzazioni di supporto di cui alla sezione 509(a)(3) e ai fondi gestiti dai donatori (DAF). In un promemoria del 10 novembre 2026 (IR-2026-135), l'IRS ha invitato a conservare i giustificativi delle donazioni del 2026.
@@ -121,3 +123,6 @@ L'IRS raccomanda di conservare ricevute, assegni incassati, documenti bancari o 
 ## Cita questa pagina
 
 Mimirwiki. "Deduzione USA per donazioni benefiche senza dettaglio delle spese." Versione 260472cd, 2026-12-02. https://mimirwiki.com/it/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/it/wiki/us-nonitemizer-charitable-deduction)

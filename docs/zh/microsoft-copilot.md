@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/microsoft-copilot](https://mimirwiki.com/zh/wiki/microsoft-copilot)
+
 # Microsoft Copilot
 
 > 截至 2026 年 11 月，Microsoft Copilot 涵盖托管于 copilot.cloud.microsoft 的免费联网版 Copilot Chat、按席位付费的 Microsoft 365 Copilot 许可证（企业版附加组件为每用户每月 30 美元；面向中小企业的 Microsoft Copilot Business 捆绑套餐为每用户每月 18 至 32 美元）、前沿企业级 Microsoft 365 E7 计划，以及按用量计费的 Copilot Studio 与 Cowork 智能体。2026 年底，微软在 OpenAI 之外进一步扩展了模型目录，将 Anthropic 的 Claude 模型作为获批的子处理方集成到平台中。
@@ -146,3 +148,6 @@ Microsoft Copilot Chat 是托管于 copilot.cloud.microsoft 的基础联网助�
 ## 引用本页
 
 Mimirwiki. "Microsoft Copilot." 版本 ac6f2a39, 2026-11-23. https://mimirwiki.com/zh/wiki/microsoft-copilot
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/microsoft-copilot](https://mimirwiki.com/zh/wiki/microsoft-copilot)

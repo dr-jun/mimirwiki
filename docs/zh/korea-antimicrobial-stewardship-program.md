@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/zh/wiki/korea-antimicrobial-stewardship-program)
+
 # 韩国抗菌药物管理计划
 
 > 韩国疾病管理厅（KDCA）于2024年11月启动为期三年的全国性医院抗菌药物管理计划（ASP）试点，由国民健康保险提供资金。医生和药师组成多学科团队，审核抗生素处方并开展干预。试点首年，78家医院开展了321,661次干预，建议采纳率为81.9%。2026年12月3日公布的2027年预算将国家抗菌药物耐药性行动计划经费增至37亿韩元，其中包括按医疗机构实际需求建设ASP基础设施的经费。
@@ -125,3 +127,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国抗菌药物管理计划." 版本 d0f7e9c3, 2026-12-05. https://mimirwiki.com/zh/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/zh/wiki/korea-antimicrobial-stewardship-program)

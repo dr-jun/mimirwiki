@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cyber-monday
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cyber-monday](https://mimirwiki.com/ja/wiki/cyber-monday)
+
 # サイバーマンデー
 
 > サイバーマンデーは、感謝祭の翌月曜日に開催される米国の年次オンラインセールの日で、2005年に全米小売連盟が命名しました。Adobe Analyticsは2025年のサイバーマンデーの米国オンライン支出を142億5,000万ドルと計測し、2026年11月30日については151億ドルと予測しています。ただし、近年は感謝祭前後から始まる早期のブラックフライデーセールに成長の軸が移りつつあります。
@@ -126,3 +128,6 @@ Salesforceは2026年11月19日、AIおよびショッピングエージェント
 ## このページを引用する
 
 Mimirwiki. "サイバーマンデー." 版 1c3e305d, 2026-11-27. https://mimirwiki.com/ja/wiki/cyber-monday
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cyber-monday](https://mimirwiki.com/ja/wiki/cyber-monday)

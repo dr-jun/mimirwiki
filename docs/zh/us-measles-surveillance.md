@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-measles-surveillance](https://mimirwiki.com/zh/wiki/us-measles-surveillance)
+
 # 美国麻疹监测
 
 > CDC公布各卫生管辖区报告的美国麻疹确诊病例及暴发总数，这些数据每年对照泛美卫生组织（PAHO）的消除标准进行审查。截至2026年11月24日（发布于CDC 2026年12月1日监测页面），2026年美国47个管辖区共报告了6,039例确诊病例和43起新发暴发疫情，高于2025年的2,289例。2026年11月17日，CDC与PAHO宣布，由于一条始于2025年1月20日的单一传播链持续超过12个月，美国已失去麻疹消除状态。
@@ -127,3 +129,6 @@ CDC公布的总数仅包含截至最新每周截止日期（2026年11月24日，
 ## 引用本页
 
 Mimirwiki. "美国麻疹监测." 版本 c889a7cf, 2026-12-02. https://mimirwiki.com/zh/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-measles-surveillance](https://mimirwiki.com/zh/wiki/us-measles-surveillance)

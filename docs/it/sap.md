@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/sap](https://mimirwiki.com/it/wiki/sap)
+
 # SAP
 
 > Fondata nel 1972, SAP SE conta oltre 110.000 dipendenti nel mondo. Nell'esercizio 2025 ha registrato ricavi complessivi non IFRS di 36,8 miliardi di euro. Nel terzo trimestre 2026 i ricavi trimestrali hanno superato per la prima volta i 10 miliardi di euro, raggiungendo 10.270 milioni, trainati da 6.668 milioni di ricavi cloud, con un portafoglio ordini cloud a breve termine di 24,144 miliardi di euro. Al 29 novembre 2026, il modulo 6-K trasmesso alla SEC e le comunicazioni sul trimestre documentano la transizione al cloud e il programma di riacquisto di azioni proprie da 10 miliardi di euro.
@@ -131,3 +133,6 @@ No. Al 29 novembre 2026, i moduli 6-K trasmessi da SAP SE alla SEC e i comunicat
 ## Cita questa pagina
 
 Mimirwiki. "SAP." Versione 368090b0, 2026-11-29. https://mimirwiki.com/it/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/sap](https://mimirwiki.com/it/wiki/sap)

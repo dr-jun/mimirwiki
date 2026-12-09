@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/de/wiki/korea-stock-market-stabilization-fund)
+
 # Südkoreanischer Fonds zur Stabilisierung des Aktienmarktes
 
 > Für den Fonds mit Kapitalabruf wurden 2020 insgesamt 10,76 Billionen KRW zugesagt. 2022 wurde seine Reaktivierung vorbereitet. In beiden Fällen kam es zu keinen Aktienkäufen. Nach stärkeren Marktschwankungen beschloss der unabhängige Anlageausschuss am 29. November 2026 einen Kapitalabruf. Die beteiligten Institute begannen am 30. November mit den Einzahlungen und vereinbarten mit der Finanzdienstleistungskommission eine Aufstockung des Fonds.
@@ -117,3 +119,6 @@ Nach Angaben der FSC entscheidet ein Anlageausschuss aus Fachleuten der Privatwi
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanischer Fonds zur Stabilisierung des Aktienmarktes." Version 87848b76, 2026-11-30. https://mimirwiki.com/de/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/de/wiki/korea-stock-market-stabilization-fund)

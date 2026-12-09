@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/generative-engine-optimization
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/generative-engine-optimization](https://mimirwiki.com/zh/wiki/generative-engine-optimization)
+
 # 生成式引擎优化
 
 > 生成式引擎优化（GEO）是一套内容与结构方法，旨在提升网页来源在 AI 搜索系统所生成回答中的可见性和引用率。GEO 由 Aggarwal 等人于 2023 年 11 月连同 GEO-bench 基准一起提出，作用于多阶段检索与生成流水线，其可测量的效果取决于文档是否已被检索以及所属领域。
@@ -189,3 +191,6 @@ robots.txt 用于设定自动化抓取程序的访问规则，Google 要求在 r
 ## 引用本页
 
 Mimirwiki. "生成式引擎优化." 版本 cd93181f, 2026-11-25. https://mimirwiki.com/zh/wiki/generative-engine-optimization
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/generative-engine-optimization](https://mimirwiki.com/zh/wiki/generative-engine-optimization)

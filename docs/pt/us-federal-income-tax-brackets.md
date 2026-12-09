@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets)
+
 # Faixas do imposto de renda federal dos Estados Unidos para pessoas físicas
 
 > No sistema federal progressivo dos Estados Unidos, cada alíquota marginal incide apenas sobre a parcela da renda tributável que se enquadra na respectiva faixa. Em 5 de novembro de 2026, o IRS publicou o Revenue Procedure 2026-35, que estabelece os ajustes pela inflação para o ano fiscal de 2027, cujas declarações são geralmente entregues em 2028. Em 2027, a dedução padrão sobe para US$ 16.600 para solteiros, US$ 33.200 para casados que declaram em conjunto e US$ 24.925 para chefes de família. A alíquota marginal máxima de 37% incide acima de US$ 661.375 para solteiros e de US$ 793.650 para casados que declaram em conjunto.
@@ -124,3 +126,6 @@ Não. O imposto de renda federal dos Estados Unidos usa alíquotas marginais pro
 ## Citar esta página
 
 Mimirwiki. "Faixas do imposto de renda federal dos Estados Unidos para pessoas físicas." Versão d802cebf, 2026-12-09. https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets)

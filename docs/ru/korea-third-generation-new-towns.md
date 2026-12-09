@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ru/wiki/korea-third-generation-new-towns)
+
 # Новые города третьего поколения в Южной Корее
 
 > Новые города третьего поколения в Южной Корее представляют собой районы государственного жилищного строительства, которые MOLIT и LH развивают в Сеульской агломерации на основании Специального закона о государственном жилье. Основные районы включают Намянджу Вансук, Намянджу Вансук 2, Ханам Кёсан, Инчхон Кеян, Коян Чханнын и Пучхон Тэджан. Покупателям следует различать общие планы строительства, объявления о приёме заявок по кварталам и графики заселения.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Новые города третьего поколения в Южной Корее." Версия c5552879, 2026-12-03. https://mimirwiki.com/ru/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ru/wiki/korea-third-generation-new-towns)

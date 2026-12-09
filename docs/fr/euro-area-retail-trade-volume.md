@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/fr/wiki/euro-area-retail-trade-volume)
+
 # Indice du volume du commerce de détail dans la zone euro
 
 > Cet indice mensuel d’Eurostat mesure le volume des ventes au détail dans la zone euro et dans l’UE après correction des variations de prix. Selon les premières estimations publiées le 4 décembre 2026, le volume corrigé des variations saisonnières a progressé en octobre de 0,4 % sur un mois dans la zone euro (+0,3 % dans l’UE). Sur un an, il a augmenté de 0,1 % dans la zone euro (+0,7 % dans l’UE).
@@ -127,3 +129,6 @@ Le Luxembourg (+2,9 %), le Portugal (+2,3 %) et Chypre (+1,0 %) ont enregistré 
 ## Citer cette page
 
 Mimirwiki. "Indice du volume du commerce de détail dans la zone euro." Version fff7c159, 2026-12-04. https://mimirwiki.com/fr/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/fr/wiki/euro-area-retail-trade-volume)

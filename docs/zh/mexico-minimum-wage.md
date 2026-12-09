@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mexico-minimum-wage](https://mimirwiki.com/zh/wiki/mexico-minimum-wage)
+
 # 墨西哥最低工资
 
 > 墨西哥全国最低工资委员会（CONASAMI）按日制定一般地区和北部边境自由区（ZLFN）的法定最低工资，并另定各职业标准。联邦政府于2026年12月7日公布三方一致同意的2027年调整方案，自2027年1月1日起生效：一般地区上调10.5%，从每日315.04比索增至348.12比索，折合每月10,588.65比索；北部边境自由区上调5%，从每日440.87比索增至462.91比索，折合每月14,080.18比索。
@@ -130,3 +132,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "墨西哥最低工资." 版本 61a53e1e, 2026-12-08. https://mimirwiki.com/zh/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mexico-minimum-wage](https://mimirwiki.com/zh/wiki/mexico-minimum-wage)

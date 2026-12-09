@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/wiki/korea-manufacturing-k-fde)
+
 # Korea Manufacturing K-FDE Initiative
 
 > The Korea Manufacturing K-FDE (Korean Forward Deployed Engineer) Initiative is a South Korean industrial workforce policy announced on December 3, 2026 by the Ministry of Trade, Industry and Resources (MOTIR). The plan aims to train 20,000 manufacturing AI specialists, about 5,000 per year starting in 2027, and deploy more than 10,000 to factory floors by 2030 to accelerate industrial AI transformation.
@@ -119,3 +121,6 @@ MOTIR cited that 82.3% of Korean manufacturers do not yet use AI, 81% report tal
 ## Cite this page
 
 Mimirwiki. "Korea Manufacturing K-FDE Initiative." Version f897d658, 2026-12-04. https://mimirwiki.com/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/wiki/korea-manufacturing-k-fde)

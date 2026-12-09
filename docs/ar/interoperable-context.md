@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/interoperable-context
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/interoperable-context](https://mimirwiki.com/ar/wiki/interoperable-context)
+
 # السياق القابل للتشغيل البيني
 
 > السياق القابل للتشغيل البيني نهج ومبادرة أطلقتها أوبن إيه آي ونوشن ومايكروسوفت وإنفيديا في 7 ديسمبر 2026 لتمكين المستخدمين من مشاركة قواعد المعرفة والتعليمات والمهارات والمستندات بين وكلاء الذكاء الاصطناعي. وتستند المبادرة إلى معايير قائمة مثل MCP وAGENTS.md وAgent Skills وAgent Plugins، وتوضح أن سجلات المحادثات والذكريات الشخصية وتفاصيل الأنظمة المملوكة قد تظل خاصة.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "السياق القابل للتشغيل البيني." الإصدار 7f3435fc, 2026-12-08. https://mimirwiki.com/ar/wiki/interoperable-context
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/interoperable-context](https://mimirwiki.com/ar/wiki/interoperable-context)

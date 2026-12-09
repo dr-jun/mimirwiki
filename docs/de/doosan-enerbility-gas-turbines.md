@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/de/wiki/doosan-enerbility-gas-turbines)
+
 # Gasturbinen von Doosan Enerbility
 
 > Doosan Enerbility fertigt in Changwon, Südkorea, Gasturbinen zur Stromerzeugung mit 5 bis 380 MW. Die größten Modelle sind die DGT6-300H S1 mit 270 MW (H-Klasse) und die DGT6-300H S2 mit 380 MW (H+-Klasse). Die S2 kommt im offenen Gasturbinenprozess und in GuD-Kraftwerken zum Einsatz. 2026 gingen Bestellungen von KOSPO und US-Rechenzentrumskunden ein. Am 6. Oktober 2026 wurde der Versand einer S2 an SpaceXAI bekannt gegeben.
@@ -126,3 +128,6 @@ Am 11. Februar 2026 schloss Doosan Enerbility mit Korea Southern Power (KOSPO) e
 ## Diese Seite zitieren
 
 Mimirwiki. "Gasturbinen von Doosan Enerbility." Version df0cc58a, 2026-11-30. https://mimirwiki.com/de/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/de/wiki/doosan-enerbility-gas-turbines)

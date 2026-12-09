@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/rba-cash-rate-target](https://mimirwiki.com/ja/wiki/rba-cash-rate-target)
+
 # オーストラリア準備銀行のキャッシュレート目標
 
 > キャッシュレート目標はオーストラリアの主要な金融政策手段である。オーストラリア準備銀行（RBA）の金融政策委員会は、消費者物価上昇率を2～3％に維持し、完全雇用を支えるため、年8回この目標を決定する。2026年12月8日、委員会は、幅広い分野での物価上昇圧力と、燃料価格や国内コストによる物価の上振れリスクを理由に、目標を4.85％に据え置くことを全会一致で決めた。
@@ -123,3 +125,6 @@ RBAは「金融政策運営に関する声明」に基づき、消費者物価�
 ## このページを引用する
 
 Mimirwiki. "オーストラリア準備銀行のキャッシュレート目標." 版 3bc7e856, 2026-12-08. https://mimirwiki.com/ja/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/rba-cash-rate-target](https://mimirwiki.com/ja/wiki/rba-cash-rate-target)

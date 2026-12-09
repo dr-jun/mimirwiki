@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dancing-with-the-stars
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dancing-with-the-stars](https://mimirwiki.com/hi/wiki/dancing-with-the-stars)
+
 # डांसिंग विद द स्टार्स (Dancing with the Stars)
 
 > डांसिंग विद द स्टार्स ABC और Disney+ पर प्रसारित होने वाली, BBC Studios द्वारा निर्मित नृत्य प्रतियोगिता शृंखला है, जिसमें सेलिब्रिटी और पेशेवर नर्तक लेन गुडमैन मिररबॉल ट्रॉफ़ी के लिए प्रतिस्पर्धा करते हैं। 2026-11-24 को पैरालंपियन एज्रा फ्रेक और डेनिएला कारागाच ने सीज़न 35 जीता, जबकि एम्बर ग्लेन और पाशा पाश्कोव उपविजेता रहे।
@@ -129,3 +131,6 @@ NBC Sports की रिपोर्ट के अनुसार एज्र�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डांसिंग विद द स्टार्स (Dancing with the Stars)." संस्करण b8311d59, 2026-11-25. https://mimirwiki.com/hi/wiki/dancing-with-the-stars
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dancing-with-the-stars](https://mimirwiki.com/hi/wiki/dancing-with-the-stars)

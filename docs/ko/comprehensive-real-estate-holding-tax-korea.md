@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ko/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # 종합부동산세 (Comprehensive Real Estate Holding Tax)
 
 > 종합부동산세는 6월 1일 기준 주택 공시가격 9억 원 초과(1세대 1주택자 12억 원 초과) 및 기준 초과 토지 보유자에게 부과된다. 2026년 귀속분은 약 82만 명(6조 원)에게 고지됐으며, 납부와 분납 신청은 2026년 12월 15일까지, 납부유예 신청은 12월 12일까지다.
@@ -110,3 +112,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "종합부동산세 (Comprehensive Real Estate Holding Tax)." 버전 1079cc91, 2026-11-26. https://mimirwiki.com/ko/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ko/wiki/comprehensive-real-estate-holding-tax-korea)

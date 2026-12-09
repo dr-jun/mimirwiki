@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sensenova-roborsi
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/sensenova-roborsi](https://mimirwiki.com/zh/wiki/sensenova-roborsi)
+
 # SenseNova RoboRSI
 
 > SenseNova RoboRSI 是商汤科技于 2026 年 11 月发布的开放具身 AI 框架及 270 亿参数模型（SenseNova-RoboRSI-27B），结合视觉-语言-动作（VLA）策略与代码直接控制。商汤科技报告称，模型在 RoboDojo 仿真基准中得分为 34.7 分，预览版为 10.0 分。实机试验中，Piper X 的积木堆叠任务成功 9/10 次，Piper 的拾取放置任务成功 6/10 次。
@@ -116,3 +118,6 @@ SenseNova RoboRSI 是商汤科技推出的开源具身 AI 框架及 270 亿参�
 ## 引用本页
 
 Mimirwiki. "SenseNova RoboRSI." 版本 0034a244, 2026-11-30. https://mimirwiki.com/zh/wiki/sensenova-roborsi
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/sensenova-roborsi](https://mimirwiki.com/zh/wiki/sensenova-roborsi)

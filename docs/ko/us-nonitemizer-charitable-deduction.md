@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ko/wiki/us-nonitemizer-charitable-deduction)
+
 # 미국 비항목공제자의 기부금 공제
 
 > 2025년 7월 4일 제정된 미국 공법 119-21(Public Law 119-21) 제70424조(Working Families Tax Cuts)로 신설되어 2026년 과세연도(2027년 신고분)부터 영구 적용된다. 표준공제 이용자는 적격 자선단체에 낸 현금성 기부에 대해 개인 최대 1,000달러, 부부합산 신고 최대 2,000달러까지 공제받을 수 있다. 현물 기부와 제509조(a)(3) 지원기관(supporting organization) 및 기부자조언기금(donor-advised fund, DAF) 기부는 법령상 제외되며, 미 국세청(IRS)은 2026년 11월 10일 안내(IR-2026-135)를 통해 2026년 기부 증빙 보관을 당부했다.
@@ -121,3 +123,6 @@ IRS는 단체명, 기부 날짜, 기부 금액이 표시된 영수증, 결제된
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 비항목공제자의 기부금 공제." 버전 f908de02, 2026-12-02. https://mimirwiki.com/ko/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ko/wiki/us-nonitemizer-charitable-deduction)

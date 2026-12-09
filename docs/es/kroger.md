@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/kroger](https://mimirwiki.com/es/wiki/kroger)
+
 # The Kroger Co.
 
 > The Kroger Co. (NYSE: KR) es un minorista de alimentación estadounidense con sede en Cincinnati que opera más de 2.700 tiendas, 2.270 farmacias, más de 1.700 estaciones de servicio y 32 plantas de producción de alimentos. El 3 de diciembre de 2026, publicó un BPA ajustado de 1,23 dólares (+17 % interanual) y un aumento del 0,1 % en las ventas en tiendas comparables sin incluir combustible en el tercer trimestre fiscal de 2026. También anunció una nueva autorización de recompra de acciones por 2.000 millones de dólares y elevó su previsión anual de BPA ajustado a entre 5,20 y 5,35 dólares.
@@ -125,3 +127,6 @@ Según la descripción oficial de la actividad de Kroger, al 3 de diciembre de 2
 ## Citar esta página
 
 Mimirwiki. "The Kroger Co.." Versión c3ba4a5a, 2026-12-03. https://mimirwiki.com/es/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/kroger](https://mimirwiki.com/es/wiki/kroger)

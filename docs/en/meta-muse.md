@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/meta-muse](https://mimirwiki.com/wiki/meta-muse)
+
 # Meta Muse
 
 > Meta Muse is a personal AI agent powered by Meta's Muse Spark model that executes user-approved tasks across connected apps, websites, and retail gateways such as Walmart. Launched in the U.S. in September 2026 and expanded to the UK in November 2026, Muse launched in the EU on December 7, 2026 for adults 18 and older on iOS, Android, muse.ai, and WhatsApp, with free access and optional paid plans.
@@ -133,3 +135,6 @@ According to Meta's December 7, 2026 EU launch statements reported by Reuters, M
 ## Cite this page
 
 Mimirwiki. "Meta Muse." Version 48aa4551, 2026-12-08. https://mimirwiki.com/wiki/meta-muse
+---
+
+Canonical page: [https://mimirwiki.com/wiki/meta-muse](https://mimirwiki.com/wiki/meta-muse)

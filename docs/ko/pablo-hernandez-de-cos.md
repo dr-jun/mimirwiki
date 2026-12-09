@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ko/wiki/pablo-hernandez-de-cos)
+
 # 파블로 에르난데스 데 코스 (Pablo Hernández de Cos)
 
 > 파블로 에르난데스 데 코스는 스페인 중앙은행 총재(2018~2024)를 지내고 2025년 7월부터 국제결제은행(BIS) 사무총장을 맡고 있는 스페인 중앙은행가이다. 2026년 11월 26일 유로존 회원국들이 그를 차기 유럽중앙은행(ECB) 총재로 추천하기로 합의했으며 공식 임명은 2026년 12월 예정되어 있다.
@@ -122,3 +124,6 @@ ECB 집행이사회 구성원은 유럽이사회 가중다수결로 공식 임�
 ## 이 문서 인용하기
 
 Mimirwiki. "파블로 에르난데스 데 코스 (Pablo Hernández de Cos)." 버전 e2ac27a5, 2026-11-27. https://mimirwiki.com/ko/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ko/wiki/pablo-hernandez-de-cos)

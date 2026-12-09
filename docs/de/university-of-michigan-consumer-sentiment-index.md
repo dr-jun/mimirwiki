@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index)
+
 # Verbraucherstimmungsindex der University of Michigan
 
 > Der Verbraucherstimmungsindex der University of Michigan (ICS) misst monatlich die Stimmung der US-Verbraucher. Das Survey Research Center der Universität verfolgt diese Entwicklung seit 1946. Die vorläufigen und endgültigen Monatsberichte enthalten den Gesamtindex, die Teilindizes zur aktuellen Wirtschaftslage und zu den Verbrauchererwartungen sowie die Inflationserwartungen. Eine Sondergrafik vom 4. Dezember 2026 zeigte einen Anstieg der Verbraucherstimmung im Dezember, die weiterhin unter dem Stand von Januar und Februar 2026 lag.
@@ -126,3 +128,6 @@ Ja. Die Monatsberichte weisen sowohl die Inflationserwartungen der Verbraucher f
 ## Diese Seite zitieren
 
 Mimirwiki. "Verbraucherstimmungsindex der University of Michigan." Version a97a9dd7, 2026-12-05. https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index)

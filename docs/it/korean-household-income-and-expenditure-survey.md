@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/it/wiki/korean-household-income-and-expenditure-survey)
+
 # Indagine sulle entrate e le spese delle famiglie (Corea del Sud)
 
 > L'Indagine sulle entrate e le spese delle famiglie è l'indagine trimestrale nazionale sudcoreana sul reddito mensile, sulla spesa e sulla distribuzione del reddito delle famiglie, che comprende tutte le famiglie composte da una o più persone. Nel rapporto del 26 novembre 2026 relativo al terzo trimestre, il reddito mensile nominale delle famiglie è aumentato dello 0,8% su base annua fino a 5.480.000 KRW, mentre il reddito reale è diminuito del 2,1%, e il reddito disponibile è calato dell'1,7% a 4.306.000 KRW.
@@ -117,3 +119,6 @@ Nel terzo trimestre 2026 il rapporto tra quinti del reddito disponibile equivale
 ## Cita questa pagina
 
 Mimirwiki. "Indagine sulle entrate e le spese delle famiglie (Corea del Sud)." Versione 0974c4c3, 2026-11-26. https://mimirwiki.com/it/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/it/wiki/korean-household-income-and-expenditure-survey)

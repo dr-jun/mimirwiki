@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cloudflare-r2](https://mimirwiki.com/ru/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > Cloudflare R2, управляемое объектное хранилище Cloudflare, было анонсировано 28 сентября 2021 года и стало общедоступным 21 сентября 2022 года. Объекты хранятся в бакетах и доступны через API, совместимый с Amazon S3, или встроенные привязки Cloudflare Workers. Исходящий интернет-трафик бесплатен. Оплата зависит от объёма хранимых данных и числа операций классов A и B. В классе Infrequent Access дополнительно оплачивается извлечение данных. Прямые операции с объектами обладают строгой согласованностью во всех регионах.
@@ -124,3 +126,6 @@ Workers могут обращаться к бакетам R2 напрямую ч
 ## Цитировать эту страницу
 
 Mimirwiki. "Cloudflare R2." Версия a18a267e, 2026-12-04. https://mimirwiki.com/ru/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cloudflare-r2](https://mimirwiki.com/ru/wiki/cloudflare-r2)

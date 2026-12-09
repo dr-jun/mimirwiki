@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/dun-aonghasa-quasar](https://mimirwiki.com/de/wiki/dun-aonghasa-quasar)
+
 # Dún-Aonghasa-Quasar
 
 > Der Dún-Aonghasa-Quasar (EUCL J150452.291+625224.39 oder J1504+6252) ist der erste spektroskopisch bestätigte Quasar jenseits der Rotverschiebung z = 8, entdeckt von ESA-Euclid und im November 2026 mit Keck, LBT, HST und JWST bestätigt. Bei z = 8.129 (etwa 630 Millionen Jahre nach dem Urknall) beherbergt er ein auf rund 360 Millionen Sonnenmassen geschätztes supermassereiches Schwarzes Loch.
@@ -121,3 +123,6 @@ Nein. Auf Grundlage der H-beta- und Mg-II-Kalibrierungen schätzt die Entdeckung
 ## Diese Seite zitieren
 
 Mimirwiki. "Dún-Aonghasa-Quasar." Version 573c5fe3, 2026-12-01. https://mimirwiki.com/de/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/dun-aonghasa-quasar](https://mimirwiki.com/de/wiki/dun-aonghasa-quasar)

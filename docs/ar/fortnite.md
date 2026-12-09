@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/fortnite](https://mimirwiki.com/ar/wiki/fortnite)
+
 # فورتنايت
 
 > تطورت فورتنايت، التي تديرها إيبك غيمز، من لعبة تعاونية لبناء الحصون إلى لعبة تضم طوري باتل رويال وزيرو بيلد ومنصة أوسع لصنّاع المحتوى تعتمد على فورتنايت الإبداعي ومحرر أنريل لفورتنايت (UEFN) ولغة البرمجة فيرس (Verse). تمثّل فعاليات ختام الفصول انتقالات مجدولة داخل اللعبة، ولا تعني إيقاف الخدمة نهائيًا. ويمكن متابعة حالة الخوادم لحظة بلحظة عبر صفحة الحالة العامة لخدمات إيبك غيمز.
@@ -112,3 +114,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "فورتنايت." الإصدار 8cb1d5f4, 2026-11-30. https://mimirwiki.com/ar/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/fortnite](https://mimirwiki.com/ar/wiki/fortnite)

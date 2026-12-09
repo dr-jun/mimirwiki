@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dl-group
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dl-group](https://mimirwiki.com/ja/wiki/dl-group)
+
 # DLグループ
 
 > DLグループは、上場持株会社DLホールディングス（DL）とDL E&Cなどの事業子会社で構成され、建設や石油化学分野で事業を展開する韓国の企業グループです。2026年11月30日、聯合ニュースとハンギョレは、DL E&Cのプラント部門職員に対する深夜招集の報道をめぐり雇用労働部が事実確認調査に着手したと報じましたが、2026年12月1日時点で調査結論や行政処分は確認されていません。
@@ -118,3 +120,6 @@ DLホールディングスは金融監督院のDARTポータルで連結四半�
 ## このページを引用する
 
 Mimirwiki. "DLグループ." 版 48ba471f, 2026-12-01. https://mimirwiki.com/ja/wiki/dl-group
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dl-group](https://mimirwiki.com/ja/wiki/dl-group)

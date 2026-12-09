@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/molmo-3](https://mimirwiki.com/de/wiki/molmo-3)
+
 # Molmo 3
 
 > Molmo 3 ist eine offene Familie von Bild-Sprach-Modellen mit 4 bzw. 8 Milliarden Parametern, die das Allen Institute for AI (Ai2) am 3. Dezember 2026 unter Apache 2.0 veröffentlichte. Neben allgemeinem Bild- und Videoverständnis bietet sie spezialisierte Ausgabeköpfe für Punktlokalisierung und Segmentierung und unterstützt visuelle Verankerung in 2D und 3D, die Schätzung metrischer Tiefe und von Oberflächennormalen, Punktverfolgung in Videos sowie räumliches Schlussfolgern.
@@ -133,3 +135,6 @@ Ja. Über `processor.encode_document` lassen sich Punkte in Pixelkoordinaten ode
 ## Diese Seite zitieren
 
 Mimirwiki. "Molmo 3." Version a3ba087b, 2026-12-04. https://mimirwiki.com/de/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/molmo-3](https://mimirwiki.com/de/wiki/molmo-3)

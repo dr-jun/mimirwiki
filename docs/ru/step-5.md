@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/step-5](https://mimirwiki.com/ru/wiki/step-5)
+
 # Step 5
 
 > Step 5 представляет собой флагманскую мультимодальную модель StepFun для программирования, агентных сценариев и анализа длинного контекста. В API она доступна под идентификатором `step-5`, принимает текст, изображения и видео, поддерживает контекст в 1 млн токенов и выдаёт до 64 тыс. токенов. Тарифы за 1 млн токенов составляют 1,00 долл. США на входе (0,10 долл. США при попадании в кэш) и 2,70 долл. США на выходе. По данным Artificial Analysis, Step 5 набрала 40 баллов по индексу Intelligence Index при скорости 112 токенов/с, а Step 5 Preview набрала 29 баллов при 78 токенах/с.
@@ -122,3 +124,6 @@ Step 5 (`step-5`) поддерживает контекстное окно в 1 
 ## Цитировать эту страницу
 
 Mimirwiki. "Step 5." Версия 367dbb27, 2026-12-03. https://mimirwiki.com/ru/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/step-5](https://mimirwiki.com/ru/wiki/step-5)

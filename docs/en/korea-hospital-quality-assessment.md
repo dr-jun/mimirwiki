@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/wiki/korea-hospital-quality-assessment)
+
 # South Korea Hospital Quality Assessment
 
 > South Korea's Hospital Quality Assessment is a Ministry of Health and Welfare program that grades hospitals across six domains to calculate National Health Insurance support fees. On December 3, 2026, the government approved a 13-year overhaul separating tertiary general hospitals (57 indicators) and general hospitals (60 indicators) starting in 2028, shifting toward absolute evaluation and strengthening severe-care and regional-hub roles.
@@ -132,3 +134,6 @@ Under the Ministry of Health and Welfare notice, a hospital director may file an
 ## Cite this page
 
 Mimirwiki. "South Korea Hospital Quality Assessment." Version 06840c07, 2026-12-03. https://mimirwiki.com/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/wiki/korea-hospital-quality-assessment)

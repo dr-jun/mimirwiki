@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/it/wiki/pablo-hernandez-de-cos)
+
 # Pablo Hernández de Cos
 
 > Pablo Hernández de Cos è un banchiere centrale spagnolo, Direttore generale della Banca dei regolamenti internazionali dal luglio 2025 ed ex Governatore della Banca di Spagna (2018-2024). Il 26 novembre 2026 gli Stati membri dell'area dell'euro hanno concordato di raccomandarlo come prossimo Presidente della Banca centrale europea, in sostituzione di Christine Lagarde.
@@ -122,3 +124,6 @@ I membri del Comitato esecutivo della BCE sono nominati formalmente dal Consigli
 ## Cita questa pagina
 
 Mimirwiki. "Pablo Hernández de Cos." Versione b8994bcd, 2026-11-27. https://mimirwiki.com/it/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/it/wiki/pablo-hernandez-de-cos)

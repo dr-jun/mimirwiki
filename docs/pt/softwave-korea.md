@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/softwave-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/softwave-korea](https://mimirwiki.com/pt/wiki/softwave-korea)
+
 # SoftWave (Feira de Software da Coreia)
 
 > A SoftWave é uma feira anual sul-coreana de negócios de software e inteligência artificial (IA) que reúne desenvolvedores de software, compradores empresariais, investidores e instituições públicas desde 2016. Sua 11ª edição, AI x SoftWave 2026, foi realizada de 2 a 4 de dezembro de 2026 no Pavilhão A do COEX, em Seul. Foi a principal feira da 16ª Semana do Software do Ministério da Ciência e das TIC e incluiu exposições e conferências como o AI x SoftWave Summit e o Seminário AgeTech de 2026.
@@ -123,3 +125,6 @@ Participaram empresas sul-coreanas e estrangeiras de software e IA. A feira tamb
 ## Citar esta página
 
 Mimirwiki. "SoftWave (Feira de Software da Coreia)." Versão 1bf8ca13, 2026-12-05. https://mimirwiki.com/pt/wiki/softwave-korea
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/softwave-korea](https://mimirwiki.com/pt/wiki/softwave-korea)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flux-3-1-image
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/flux-3-1-image](https://mimirwiki.com/wiki/flux-3-1-image)
+
 # FLUX 3.1 Image
 
 > FLUX 3.1 Image is an image generation and editing model released by Black Forest Labs on December 3, 2026. It supports resolutions from 1K (1 MP) to 4K (16 MP), up to 10 reference images, painted edit masks, and up to 32 bounding boxes, with Fast and Quality modes priced per image by resolution tier.
@@ -139,3 +141,6 @@ According to Black Forest Labs' documentation, FLUX 3.1 Image accepts up to 10 r
 ## Cite this page
 
 Mimirwiki. "FLUX 3.1 Image." Version c6d3ab4a, 2026-12-04. https://mimirwiki.com/wiki/flux-3-1-image
+---
+
+Canonical page: [https://mimirwiki.com/wiki/flux-3-1-image](https://mimirwiki.com/wiki/flux-3-1-image)

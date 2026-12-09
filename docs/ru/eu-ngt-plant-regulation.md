@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ru/wiki/eu-ngt-plant-regulation)
+
 # Регламент ЕС о растениях, полученных с помощью новых геномных методов
 
 > Регламент (ЕС) 2026/1388, принятый 17 июня 2026 года, регулирует растения, полученные посредством направленного мутагенеза и цисгенеза, и продукцию из них. Он вступил в силу 16 июля 2026 года и применяется с 17 июля 2028 года. Сорта NGT-1 вносятся в общедоступную базу данных ЕС, а их семена маркируются. Для растений NGT-2 сохраняются все действующие требования ЕС к прослеживаемости и маркировке ГМО.
@@ -132,3 +134,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Регламент ЕС о растениях, полученных с помощью новых геномных методов." Версия 0201f2bb, 2026-12-03. https://mimirwiki.com/ru/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ru/wiki/eu-ngt-plant-regulation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/pt/wiki/rbi-integrated-ombudsman-scheme)
+
 # Programa Integrado de Ouvidoria do RBI
 
 > O RB-IOS é o sistema unificado e gratuito do Banco de Reserva da Índia para resolver reclamações de clientes dos bancos abrangidos, de determinadas financeiras não bancárias, de emissores não bancários de instrumentos de pagamento pré-pagos e de empresas de informações de crédito. Segue o modelo «Uma nação, um ouvidor». O RB-IOS, 2026 entrou em vigor em 1º de julho de 2026 e substituiu o RB-IOS, 2021. Em 2 de dezembro de 2026, o RBI publicou o relatório anual de 2025–2026, que abrange as atividades de abril de 2025 a março de 2026 sob o RB-IOS, 2021.
@@ -121,3 +123,6 @@ Não. O Programa Integrado de Ouvidoria do Banco de Reserva da Índia é um meca
 ## Citar esta página
 
 Mimirwiki. "Programa Integrado de Ouvidoria do RBI." Versão 20c5b7fc, 2026-12-05. https://mimirwiki.com/pt/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/pt/wiki/rbi-integrated-ombudsman-scheme)

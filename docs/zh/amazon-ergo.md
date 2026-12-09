@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-ergo
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/amazon-ergo](https://mimirwiki.com/zh/wiki/amazon-ergo)
+
 # Amazon Ergo
 
 > Amazon Ergo 于 2026 年 12 月 1 日发布，是亚马逊首个自主研发的开放权重模型，总参数量为 1.1 万亿，每个 token 的激活参数量为 550 亿。它支持 100 万 token 的上下文窗口和最多 131,072 个输出 token。模型权重依据 Amazon Ergo Open-Weights License 在 Hugging Face 上提供下载，AWS 在 Amazon Bedrock 上提供托管服务，Global CRIS Standard 层级的定价为每百万输入 token 1.00 美元、每百万输出 token 3.00 美元。SGLang 和 Miles 也在发布当天同步推出了 Day-0 运行时和后训练支持。
@@ -131,3 +133,6 @@ AWS Bedrock 模型卡片列出的知识截止日期为 2026 年 5 月，而 Hugg
 ## 引用本页
 
 Mimirwiki. "Amazon Ergo." 版本 40937474, 2026-12-02. https://mimirwiki.com/zh/wiki/amazon-ergo
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/amazon-ergo](https://mimirwiki.com/zh/wiki/amazon-ergo)

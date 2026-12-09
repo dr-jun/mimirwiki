@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mini-frontier-lab](https://mimirwiki.com/hi/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Mini-Frontier-Lab (MFL) दिसंबर 2026 में Meta और उसके विश्वविद्यालय सहयोगियों द्वारा जारी एक बेंचमार्क है। यह एक 8-GPU नोड पर 29 मुक्त-प्रकृति वाले LLM शोध कार्यों और कार्य-शृंखलाओं में AI एजेंटों का मूल्यांकन करता है। इनमें पाँच कार्यों की एक पूर्ण-चक्र शृंखला है, जिसमें यादृच्छिक प्रारंभिक भारों से एक चैट मॉडल प्रशिक्षित किया जाता है। परीक्षण किए गए आठ अग्रणी मॉडलों में मानव विशेषज्ञों के Frontier मानक तक पहुँचने की सबसे ऊँची pass@1 दर 3.4% थी।
@@ -118,3 +120,6 @@ Mini-Frontier-Lab की सार्वजनिक `tasks` डायरेक�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Mini-Frontier-Lab." संस्करण 0def2e90, 2026-12-07. https://mimirwiki.com/hi/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mini-frontier-lab](https://mimirwiki.com/hi/wiki/mini-frontier-lab)

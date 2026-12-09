@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ru/wiki/noaa-geomagnetic-storm-scale)
+
 # Шкала геомагнитных бурь NOAA
 
 > Шкала NOAA классифицирует возмущения магнитного поля Земли от G1 (слабая буря, Kp 5) до G5 (экстремальная буря, Kp 9) и применяется наряду со шкалами R (нарушения радиосвязи) и S (солнечные радиационные бури). При Kp ниже 5 порог бури не достигнут, даже если СМИ сообщают о возможности полярных сияний в отдельных районах высоких широт. По оперативным бюллетеням NOAA SWPC за 6–7 декабря 2026 года (UTC), максимальный наблюдавшийся трёхчасовой Kp составил 3,33 за 4–5 декабря и 3,00 за 6 декабря. До 9 декабря включительно бури уровня G1 и выше не прогнозировались.
@@ -125,3 +127,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Шкала геомагнитных бурь NOAA." Версия a43223ed, 2026-12-06. https://mimirwiki.com/ru/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ru/wiki/noaa-geomagnetic-storm-scale)

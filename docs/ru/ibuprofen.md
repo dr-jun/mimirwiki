@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ibuprofen](https://mimirwiki.com/ru/wiki/ibuprofen)
+
 # Ибупрофен
 
 > Ибупрофен  -  нестероидный противовоспалительный препарат (НПВП), применяемый для лечения боли, воспаления и лихорадки. Без рецепта доступен в дозировке 200 мг, по рецепту  -  в таблетках 400 мг, 600 мг и 800 мг. В ноябре 2026 года GSMS добровольно отозвала в США одну рецептурную партию таблеток 800 мг (GS069303, NDC 51407-841-05) из-за возможных частиц алюминия на поверхности.
@@ -134,3 +136,6 @@ GSMS инициировала добровольный отзыв из-за во
 ## Цитировать эту страницу
 
 Mimirwiki. "Ибупрофен." Версия 05339c27, 2026-11-26. https://mimirwiki.com/ru/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ibuprofen](https://mimirwiki.com/ru/wiki/ibuprofen)

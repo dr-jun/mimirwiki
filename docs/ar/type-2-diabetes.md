@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/type-2-diabetes](https://mimirwiki.com/ar/wiki/type-2-diabetes)
+
 # داء السكري من النوع الثاني
 
 > داء السكري من النوع الثاني مرض استقلابي مزمن تؤدي فيه مقاومة الإنسولين ونقصه النسبي إلى ارتفاع مستمر في غلوكوز الدم. وهو يشكل معظم حالات السكري في العالم، وغالبًا ما يتطور تدريجيًا من دون أعراض مبكرة. ويُشخَّص باختبارات الدم السريرية عند بلوغ الهيموغلوبين السكري (A1C) 6.5% أو أكثر، أو سكر الدم الصيامي 126 ملغ/دل أو أكثر، أو غلوكوز الدم بعد ساعتين في اختبار تحمّل الغلوكوز الفموي 200 ملغ/دل أو أكثر.
@@ -136,3 +138,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "داء السكري من النوع الثاني." الإصدار ab2e7db8, 2026-11-30. https://mimirwiki.com/ar/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/type-2-diabetes](https://mimirwiki.com/ar/wiki/type-2-diabetes)

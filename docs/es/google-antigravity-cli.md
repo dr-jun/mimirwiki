@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-antigravity-cli
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/google-antigravity-cli](https://mimirwiki.com/es/wiki/google-antigravity-cli)
+
 # Google Antigravity CLI
 
 > Antigravity CLI forma parte del ecosistema de desarrollo de Google Antigravity, junto con las integraciones con Google Cloud. Admite tareas de programación desde la terminal, Skills personalizadas y flujos de trabajo con agentes guiados por especificaciones. El 26 de noviembre de 2026, un usuario informó en la incidencia #1890 de GitHub que, al invocar agentes personalizados con `agy acp --agent`, el consumo de cuota de Gemini en la versión 1.5.17 era unas cuatro veces el de la versión 1.5.16. Un responsable del mantenimiento explicó que estos agentes descuentan cuota a una tasa mayor. No se ha publicado un multiplicador fijo que se aplique a todas las cuentas y modelos.
@@ -112,3 +114,6 @@ Google Codelabs publica tutoriales oficiales sobre los fundamentos de Antigravit
 ## Citar esta página
 
 Mimirwiki. "Google Antigravity CLI." Versión bb4a37bb, 2026-11-29. https://mimirwiki.com/es/wiki/google-antigravity-cli
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/google-antigravity-cli](https://mimirwiki.com/es/wiki/google-antigravity-cli)

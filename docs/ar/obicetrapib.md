@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/obicetrapib
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/obicetrapib](https://mimirwiki.com/ar/wiki/obicetrapib)
+
 # أوبيسيتراب (Obicetrapib)
 
 > أوبيسيتراب (Obicetrapib) مثبِّط فموي لبروتين نقل إستيرات الكوليسترول (CETP) طوّرته شركة NewAmsterdam Pharma بالشراكة مع Menarini لخفض كوليسترول LDL. وفي 26 نوفمبر 2026، وافقت هيئة MHRA في المملكة المتحدة على أوبيسيتراب كعلاج منفرد (Ubeslo) وفي تركيبة ثابتة الجرعة مع إيزيتيميب (Evlarco) للبالغين المصابين بفرط كوليسترول الدم الأولي أو باضطراب الدهون المختلط، في حين لا تزال تجربة PREVAIL للنتائج القلبية الوعائية من المرحلة الثالثة جارية.
@@ -119,3 +121,6 @@ Ubeslo قرص علاج منفرد يحتوي على أوبيسيتراب 10 مل
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أوبيسيتراب (Obicetrapib)." الإصدار fb7edc40, 2026-11-28. https://mimirwiki.com/ar/wiki/obicetrapib
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/obicetrapib](https://mimirwiki.com/ar/wiki/obicetrapib)

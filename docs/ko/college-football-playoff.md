@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/college-football-playoff
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/college-football-playoff](https://mimirwiki.com/ko/wiki/college-football-playoff)
+
 # 미국 대학 미식축구 플레이오프 (CFP)
 
 > 2026~27 시즌 CFP는 12팀 체제로 치러지며 2027년 1월 25일 라스베이거스 전국 챔피언 결정전으로 마무리된다. 한편 CFP 운영위원회는 2026년 11월 9일 만장일치로 2027~28 시즌부터 참가 팀을 24팀(총 23경기, 캠퍼스 홈경기 16경기)으로 확대하고 2031~32 시즌까지 ESPN과 독점 중계권 계약을 체결했다고 발표했다.
@@ -127,3 +129,6 @@ ACC·Big Ten·Big 12·SEC 우승팀 4자리, 기타 6개 콘퍼런스 중 최고
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 대학 미식축구 플레이오프 (CFP)." 버전 44369602, 2026-11-29. https://mimirwiki.com/ko/wiki/college-football-playoff
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/college-football-playoff](https://mimirwiki.com/ko/wiki/college-football-playoff)

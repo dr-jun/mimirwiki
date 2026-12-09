@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dell-technologies](https://mimirwiki.com/ko/wiki/dell-technologies)
+
 # 델 테크놀로지스
 
 > 델 테크놀로지스는 2026년 11월 24일 Q3 FY27 매출 549억 달러(+103% YoY), ISG 매출 420억 달러(+198% YoY), AI 서버 매출 220억 달러(+291% YoY) 및 AI 수주잔고 1,323억 달러를 기록하며 FY27 연간 매출 가이던스를 2,020억 달러(+78% YoY)로 상향했다.
@@ -111,3 +113,6 @@ Q3 FY27 기준 AI 서버 매출은 220억 달러(+291% YoY), 분기 신규 AI �
 ## 이 문서 인용하기
 
 Mimirwiki. "델 테크놀로지스." 버전 a26dfeb8, 2026-11-26. https://mimirwiki.com/ko/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dell-technologies](https://mimirwiki.com/ko/wiki/dell-technologies)

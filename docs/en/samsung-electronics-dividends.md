@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/samsung-electronics-dividends](https://mimirwiki.com/wiki/samsung-electronics-dividends)
+
 # Samsung Electronics Dividends
 
 > Samsung Electronics dividends are quarterly and special cash payouts distributed to common and preferred shareholders under its 2024 to 2026 shareholder return policy. For the third quarter of 2026, the board resolved on October 29, 2026 to pay 4,601 won per share on November 27, 2026 to shareholders of record as of September 30, 2026.
@@ -119,3 +121,6 @@ Samsung Electronics returns 50% of its three-year free cash flow (FCF) to shareh
 ## Cite this page
 
 Mimirwiki. "Samsung Electronics Dividends." Version 08d9cf4b, 2026-11-28. https://mimirwiki.com/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/wiki/samsung-electronics-dividends](https://mimirwiki.com/wiki/samsung-electronics-dividends)

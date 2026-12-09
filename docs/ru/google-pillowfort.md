@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-pillowfort
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/google-pillowfort](https://mimirwiki.com/ru/wiki/google-pillowfort)
+
 # Google Pillowfort
 
 > Google Pillowfort представляет собой экспериментальное веб-приложение Google Labs, запущенное 3 декабря 2026 года. Модели семейства Gemini 4 позволяют создавать и совместно редактировать 2D- и 3D-игры по запросам или эскизам. На момент запуска сервис был доступен пользователям от 18 лет в семи странах. Он поддерживает режимы игры и редактирования, пометки на экране, обмен ссылками, переработку игр и экспорт в ZIP.
@@ -122,3 +124,6 @@ Pillowfort доступен пользователям от 18 лет с лич�
 ## Цитировать эту страницу
 
 Mimirwiki. "Google Pillowfort." Версия ec4243c7, 2026-12-04. https://mimirwiki.com/ru/wiki/google-pillowfort
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/google-pillowfort](https://mimirwiki.com/ru/wiki/google-pillowfort)

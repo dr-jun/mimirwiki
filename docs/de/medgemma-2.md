@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/medgemma-2
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/medgemma-2](https://mimirwiki.com/de/wiki/medgemma-2)
+
 # MedGemma 2
 
 > MedGemma 2 ist Googles Familie multimodaler Basismodelle mit offenen Modellgewichten für die Entwicklung von KI-Anwendungen im Gesundheitswesen. Sie wurde am 3. Dezember 2026 veröffentlicht, basiert auf Gemma 4 und unterstützt integrierte Aufrufe medizinischer Werkzeuge sowie Grounding. Google bietet ein Servermodell mit 26 Milliarden Parametern (Mixture of Experts, 4 Milliarden davon pro Token aktiv) und das kompakte E4B für den lokalen Offline-Betrieb mit LiteRT-LM (ca. 4 bis 5 GB RAM) an. Google sieht die Modelle als Ausgangspunkt für die Entwicklung vor. Sie erfordern aufgabenspezifisches Fine-Tuning und eine Validierung und eignen sich nicht als eigenständiges klinisches Werkzeug.
@@ -123,3 +125,6 @@ Nein. MedGemma 2 ist ein Basismodell für Entwickler und unterliegt den Nutzungs
 ## Diese Seite zitieren
 
 Mimirwiki. "MedGemma 2." Version cca3b103, 2026-12-06. https://mimirwiki.com/de/wiki/medgemma-2
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/medgemma-2](https://mimirwiki.com/de/wiki/medgemma-2)

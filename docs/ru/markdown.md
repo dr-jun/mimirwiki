@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/markdown
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/markdown](https://mimirwiki.com/ru/wiki/markdown)
+
 # Markdown
 
 > Markdown, легковесный язык разметки, создал в 2004 году Джон Грубер при участии Аарона Шварца. Он позволяет писать удобочитаемый обычный текст, который можно преобразовать в HTML. К его вариантам относятся CommonMark и GitHub Flavored Markdown. В марте 2016 года IETF зарегистрировал медиатип text/markdown в RFC 7763. Предложение llms.txt предусматривает использование Markdown для ИИ-агентов.
@@ -186,3 +188,6 @@ CommonMark представляет собой однозначную специ
 ## Цитировать эту страницу
 
 Mimirwiki. "Markdown." Версия ca17affa, 2026-11-23. https://mimirwiki.com/ru/wiki/markdown
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/markdown](https://mimirwiki.com/ru/wiki/markdown)

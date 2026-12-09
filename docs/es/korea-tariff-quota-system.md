@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-tariff-quota-system](https://mimirwiki.com/es/wiki/korea-tariff-quota-system)
+
 # Sistema de contingentes arancelarios de Corea del Sur
 
 > El sistema de contingentes arancelarios de Corea del Sur (artículo 71 de la Ley de Aduanas) permite reducir o aumentar por decreto presidencial los aranceles de importación hasta 40 puntos porcentuales durante períodos determinados. El ajuste puede aplicarse a todo el volumen importado o quedar sujeto a un límite y a una recomendación ministerial. El 2 de diciembre de 2026, el Gobierno anunció una propuesta para 2027 que abarca 88 productos industriales y de consumo básico, prevé un alivio arancelario de 927,8 mil millones de wones (KRW) a partir del 1 de enero de 2027 y contempla excluir a los infractores de las recomendaciones de contingente durante un máximo de tres años.
@@ -126,3 +128,6 @@ En virtud del artículo 71 de la Ley de Aduanas, el Gobierno puede reducir o aum
 ## Citar esta página
 
 Mimirwiki. "Sistema de contingentes arancelarios de Corea del Sur." Versión 4f3fab7e, 2026-12-06. https://mimirwiki.com/es/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-tariff-quota-system](https://mimirwiki.com/es/wiki/korea-tariff-quota-system)

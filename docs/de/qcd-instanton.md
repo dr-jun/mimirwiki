@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/qcd-instanton](https://mimirwiki.com/de/wiki/qcd-instanton)
+
 # QCD-Instanton
 
 > Ein QCD-Instanton beschreibt einen im Standardmodell vorhergesagten Tunnelübergang zwischen topologisch verschiedenen Vakuumzuständen der starken Wechselwirkung. Dabei ändert sich die Chiralität von Quarks, ohne dass netto Materie entsteht. In einem am 17. November 2026 veröffentlichten und am 1. Dezember 2026 überarbeiteten Preprint (arXiv:2611.22092) berichtete die ATLAS-Kollaboration am CERN über die erste Suche am LHC. In Proton-Proton-Kollisionsdaten bei 13 TeV und niedriger Luminosität mit einer integrierten Luminosität von 1,6 nb⁻¹ zeigte sich ein Überschuss isotroper Ereignisse mit einer Signifikanz von 3,5 Sigma. Eine Entdeckung ist damit noch nicht bestätigt.
@@ -121,3 +123,6 @@ Eine niedrige momentane Luminosität minimiert die Überlagerung gleichzeitiger 
 ## Diese Seite zitieren
 
 Mimirwiki. "QCD-Instanton." Version fed5803b, 2026-12-08. https://mimirwiki.com/de/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/qcd-instanton](https://mimirwiki.com/de/wiki/qcd-instanton)

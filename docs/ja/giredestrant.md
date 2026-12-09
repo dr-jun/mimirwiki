@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/giredestrant
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/giredestrant](https://mimirwiki.com/ja/wiki/giredestrant)
+
 # ギレデストラント（Wilserdly）
 
 > 2026年11月16日、米国食品医薬品局（FDA）は、術後補助内分泌療法中もしくは終了後に再発した、または転移性乳がんに対する1レジメン以上の内分泌療法後に進行したER陽性・HER2陰性・ESR1変異陽性の局所進行または転移性乳がんの成人患者を対象に、Wilserdly（ギレデストラント、NDA 220791）とエベロリムスの併用療法をコンパニオン診断薬FoundationOne Liquid CDxとともに承認した。第3相evERA Breast Cancer試験（NCT05306340）において、ギレデストラント＋エベロリムス併用群はESR1変異集団の病勢進行または死亡のリスクを62%低減した（HR 0.38、p < 0.0001、無増悪生存期間中央値10.0カ月対5.5カ月）。なお、ステージI〜III乳がんの術後補助療法（lidERA試験）に関する別の優先審査NDAのPDUFA目標審査終了日は2026年11月30日である。
@@ -141,3 +143,6 @@ Wilserdlyの処方情報には、徐脈（心拍数低下）および胚・胎�
 ## このページを引用する
 
 Mimirwiki. "ギレデストラント（Wilserdly）." 版 ec7ad187, 2026-11-25. https://mimirwiki.com/ja/wiki/giredestrant
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/giredestrant](https://mimirwiki.com/ja/wiki/giredestrant)

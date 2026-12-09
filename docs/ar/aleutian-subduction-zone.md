@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/aleutian-subduction-zone](https://mimirwiki.com/ar/wiki/aleutian-subduction-zone)
+
 # منطقة اندساس الألوشيان
 
 > منطقة اندساس الألوشيان حدّ تقاربي نشط تندس فيه صفيحة المحيط الهادئ تحت صفيحة أمريكا الشمالية، مما يتسبب في زلازل كبيرة متكررة ويشكّل خطر حدوث تسونامي في شمال المحيط الهادئ. في 30 نوفمبر 2026 بالتوقيت العالمي المنسق (29 نوفمبر بالتوقيت المحلي)، سجّلت هيئة المسح الجيولوجي الأمريكية زلزالًا بقوة 7.4 على بُعد 295 كم إلى الشرق والجنوب الشرقي من محطة أتو في ألاسكا، وعلى عمق 10 كم.
@@ -116,3 +118,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "منطقة اندساس الألوشيان." الإصدار 21119fce, 2026-11-30. https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/aleutian-subduction-zone](https://mimirwiki.com/ar/wiki/aleutian-subduction-zone)

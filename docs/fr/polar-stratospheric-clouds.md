@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/polar-stratospheric-clouds](https://mimirwiki.com/fr/wiki/polar-stratospheric-clouds)
+
 # Nuages stratosphériques polaires
 
 > Les nuages stratosphériques polaires (PSC) se forment en hiver entre 15 et 30 km d’altitude, dans un air polaire dont la température descend sous environ 195 K. Ils se composent de gouttelettes de solution ternaire surfondue, de cristaux de trihydrate d’acide nitrique ou de glace d’eau. Les nuages de glace, dits nacrés, doivent leurs irisations à la diffraction et aux interférences de la lumière. À la surface des particules de PSC, des réactions hétérogènes activent le chlore, qui contribue à la destruction de l’ozone stratosphérique.
@@ -124,3 +126,6 @@ Selon Spaceweather.com, l’observation du 6 décembre 2026 a précédé le refr
 ## Citer cette page
 
 Mimirwiki. "Nuages stratosphériques polaires." Version 7309c720, 2026-12-07. https://mimirwiki.com/fr/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/polar-stratospheric-clouds](https://mimirwiki.com/fr/wiki/polar-stratospheric-clouds)

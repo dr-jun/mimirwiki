@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index)
+
 # University of Michigan Consumer Sentiment Index
 
 > The University of Michigan Consumer Sentiment Index (ICS) is a monthly survey-based measure of U.S. consumer attitudes published by the University of Michigan Survey Research Center, which has tracked consumer trends since 1946. Each month, the survey releases preliminary and final readings covering overall sentiment, Current Economic Conditions, and the Index of Consumer Expectations, alongside inflation expectations. On December 4, 2026, Michigan released a special chart showing December sentiment climbing while remaining below January and February 2026 levels.
@@ -126,3 +128,6 @@ Yes. Monthly releases report both year-ahead and long-run consumer inflation exp
 ## Cite this page
 
 Mimirwiki. "University of Michigan Consumer Sentiment Index." Version c8e0f22f, 2026-12-05. https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index)

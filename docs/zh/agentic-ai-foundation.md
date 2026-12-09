@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/agentic-ai-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/agentic-ai-foundation](https://mimirwiki.com/zh/wiki/agentic-ai-foundation)
+
 # 智能体人工智能基金会（Agentic AI Foundation，AAIF）
 
 > 智能体人工智能基金会（AAIF）于 2025 年 12 月 9 日成立，是 Linux 基金会旗下负责管理 AI 智能体开源基础设施和互操作性标准的专项基金。创始项目包括 Anthropic 的模型上下文协议（MCP）、Block 的 goose 智能体框架和 OpenAI 的 AGENTS.md 格式。Agent2Agent（A2A）协议于 2026 年 8 月 17 日加入，Anthropic 于同年 10 月 22 日宣布捐赠 Agent Skills。
@@ -125,3 +127,6 @@ Agent2Agent（A2A）于 2026 年 8 月 17 日成为 AAIF 的托管项目。Anthr
 ## 引用本页
 
 Mimirwiki. "智能体人工智能基金会（Agentic AI Foundation，AAIF）." 版本 42a6ce31, 2026-12-04. https://mimirwiki.com/zh/wiki/agentic-ai-foundation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/agentic-ai-foundation](https://mimirwiki.com/zh/wiki/agentic-ai-foundation)

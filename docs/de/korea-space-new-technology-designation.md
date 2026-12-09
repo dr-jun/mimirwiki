@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-space-new-technology-designation](https://mimirwiki.com/de/wiki/korea-space-new-technology-designation)
+
 # Zertifizierung neuer Weltraumtechnologien in Südkorea (Space New Technology Designation)
 
 > Die Zertifizierung neuer Weltraumtechnologien (Space New Technology Designation) ist ein von der Korea AeroSpace Administration (KASA) verwaltetes Programm. Es bewertet im Inland entwickelte Weltraumtechnologien und unterstützt deren Kommerzialisierung und öffentliche Beschaffung. Am 25. November 2026 vergab die KASA vier Zertifizierungen der dritten Runde für Satelliten, Trägerraketen und die neu hinzugefügte Kategorie Weltraumbiologie (Space-Bio) und erweiterte damit die Zertifizierung über die klassischen Hardwarebereiche hinaus.
@@ -115,3 +117,6 @@ Das Programm wird von der Korea AeroSpace Administration (KASA) verwaltet. [1][2
 ## Diese Seite zitieren
 
 Mimirwiki. "Zertifizierung neuer Weltraumtechnologien in Südkorea (Space New Technology Designation)." Version ee9db9d7, 2026-11-28. https://mimirwiki.com/de/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-space-new-technology-designation](https://mimirwiki.com/de/wiki/korea-space-new-technology-designation)

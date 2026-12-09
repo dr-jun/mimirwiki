@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/es/wiki/healthcare-provider-taxonomy)
+
 # Conjunto de códigos de taxonomía de proveedores de atención médica
 
 > Este conjunto de códigos administrativos alfanuméricos de 10 caracteres lo mantiene el National Uniform Claim Committee (NUCC) de Estados Unidos. Tiene tres niveles (agrupación, clasificación y área de especialización). Los proveedores eligen un código al solicitar un Identificador Nacional de Proveedor (NPI) mediante el NPPES. Las actualizaciones se publican en enero y julio y entran en vigor el 1 de abril y el 1 de octubre, respectivamente. La versión vigente es la 26.1, publicada el 1 de julio de 2026.
@@ -123,3 +125,6 @@ No. Los códigos de taxonomía son clasificaciones administrativas que elige el 
 ## Citar esta página
 
 Mimirwiki. "Conjunto de códigos de taxonomía de proveedores de atención médica." Versión 96232da9, 2026-12-04. https://mimirwiki.com/es/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/es/wiki/healthcare-provider-taxonomy)

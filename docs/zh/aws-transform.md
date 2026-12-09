@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-transform
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aws-transform](https://mimirwiki.com/zh/wiki/aws-transform)
+
 # AWS Transform
 
 > AWS Transform 是一项用于传统工作负载云迁移、大型机和 Windows 现代化以及跨 GitHub、GitLab 和 Bitbucket 仓库持续修复技术债务的 AWS 服务。持续现代化功能于2026年8月3日正式发布；2026年11月 re:Invent 更新新增了以应用为中心的迁移、AWS Health 生命周期事件关联、大型机构建智能体预览版，并于2026年11月30日新增了对 Amazon EBS Adaptive Volumes (gp3a 和 io2a) 的支持。
@@ -122,3 +124,6 @@ AWS Transform 持续现代化通过 OAuth 连接到 GitHub、GitLab 和 Bitbucke
 ## 引用本页
 
 Mimirwiki. "AWS Transform." 版本 77ddaafa, 2026-12-01. https://mimirwiki.com/zh/wiki/aws-transform
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aws-transform](https://mimirwiki.com/zh/wiki/aws-transform)

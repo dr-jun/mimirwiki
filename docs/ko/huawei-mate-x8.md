@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/huawei-mate-x8
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/huawei-mate-x8](https://mimirwiki.com/ko/wiki/huawei-mate-x8)
+
 # 화웨이 메이트 X8 (HUAWEI Mate X8)
 
 > 화웨이 메이트 X8은 화웨이가 2026년 11월 24일 중국에서 공개한 책 형태 폴더블 스마트폰으로, 8.2인치 내부 OLED 화면, 6.54인치 외부 화면, 기린 9050 프로 칩셋, 하모니OS 7.0, 6,200 mAh 배터리를 탑재했다. 중국 출시가는 12,999위안부터 시작하며 2026년 12월 4일 정식 판매된다.
@@ -133,3 +135,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "화웨이 메이트 X8 (HUAWEI Mate X8)." 버전 31c62501, 2026-11-26. https://mimirwiki.com/ko/wiki/huawei-mate-x8
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/huawei-mate-x8](https://mimirwiki.com/ko/wiki/huawei-mate-x8)

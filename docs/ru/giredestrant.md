@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/giredestrant
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/giredestrant](https://mimirwiki.com/ru/wiki/giredestrant)
+
 # Гиредестрант (Wilserdly)
 
 > 16 ноября 2026 года Управление по контролю качества пищевых продуктов и лекарственных средств США (FDA) одобрило Wilserdly (гиредестрант, NDA 220791) в комбинации с эверолимусом для взрослых с местнораспространённым или метастатическим ER-положительным, HER2-отрицательным раком молочной железы с мутацией ESR1, выявленной сопутствующим тестом FoundationOne Liquid CDx. Показание охватывает рецидив во время или после адъювантной эндокринной терапии либо прогрессирование на фоне как минимум одной схемы эндокринной терапии метастатического заболевания. В исследовании фазы III evERA Breast Cancer (NCT05306340) комбинация снизила риск прогрессирования или смерти на 62% у пациентов с мутациями ESR1 (HR 0,38, p < 0,0001, медиана выживаемости без прогрессирования 10,0 против 5,5 месяца). Отдельная заявка на адъювантное лечение рака молочной железы I–III стадий по данным исследования lidERA…
@@ -141,3 +143,6 @@ FDA одобрило тест FoundationOne Liquid CDx компании Foundati
 ## Цитировать эту страницу
 
 Mimirwiki. "Гиредестрант (Wilserdly)." Версия e9a0aca2, 2026-11-25. https://mimirwiki.com/ru/wiki/giredestrant
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/giredestrant](https://mimirwiki.com/ru/wiki/giredestrant)

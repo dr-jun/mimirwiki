@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ru/wiki/ssd-backed-gpu-memory)
+
 # Расширение памяти GPU на базе SSD
 
 > Расширение памяти GPU на базе SSD увеличивает эффективный объем памяти GPU сверх памяти с высокой пропускной способностью (HBM), позволяя GPU обращаться к гранулярным данным, хранящимся на высокоскоростных NVMe SSD. В конце ноября 2026 года Kioxia и NVIDIA продемонстрировали проект на стойке NVIDIA GB200 NVL72: 144 SSD Kioxia XD8 ёмкостью 7,68 ТБ (около 1,1 ПБ необработанной ёмкости) и программное обеспечение NVIDIA SCADA, нацеленное на 2 триллиона векторов.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Расширение памяти GPU на базе SSD." Версия 4f5dcc43, 2026-11-28. https://mimirwiki.com/ru/wiki/ssd-backed-gpu-memory
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ru/wiki/ssd-backed-gpu-memory)

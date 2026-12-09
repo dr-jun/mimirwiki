@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/inkling-2-mini](https://mimirwiki.com/ja/wiki/inkling-2-mini)
+
 # Inkling 2 Mini
 
 > Inkling 2 Mini（`thinkingmachines/Inkling-2-Mini`）は、2026年11月20日にApache 2.0で公開されたループ式MoE視覚言語モデルである。総パラメータ数は264億、重複を除いたアクティブパラメータは34億、実質的な重みの活性化は54億回で、コンテキスト長は100万トークン。NVFP4とMXFP8で直接学習され、メモリ使用量は約20 GB。DeepSWE v1.1で48.2%、AAv5で20.1を記録した。コミュニティによる実行例には、Mia's AI LabのDGX Spark向けTensorFold v3と、10.10 GBの2.5 bpw EXL3量子化版がある。
@@ -191,3 +193,6 @@ TML-d24-varloop-researchは、Inkling 2 Miniと同じ24層のMoEアーキテク�
 ## このページを引用する
 
 Mimirwiki. "Inkling 2 Mini." 版 8495db33, 2026-11-30. https://mimirwiki.com/ja/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/inkling-2-mini](https://mimirwiki.com/ja/wiki/inkling-2-mini)

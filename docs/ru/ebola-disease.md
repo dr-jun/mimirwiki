@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ebola-disease](https://mimirwiki.com/ru/wiki/ebola-disease)
+
 # Болезнь Эбола
 
 > Болезнь Эбола представляет собой тяжелое филовирусное заболевание со средним уровнем летальности около 50%. Текущая вспышка вируса Бундибугио в ДРК по состоянию на 2026-11-17 включает 11 613 подтвержденных случаев и 5 678 смертей (летальность 48,9%) по данным ДРК. По данным CDC, приведенным Contagion Live, по всем затронутым странам зарегистрировано 11 645 случаев и 5 683 смерти. Одобренной вакцины или специфического лечения для вида Бундибугио пока нет.
@@ -117,3 +119,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Болезнь Эбола." Версия de670cc2, 2026-11-26. https://mimirwiki.com/ru/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ebola-disease](https://mimirwiki.com/ru/wiki/ebola-disease)

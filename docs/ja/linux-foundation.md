@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/linux-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/linux-foundation](https://mimirwiki.com/ja/wiki/linux-foundation)
+
 # Linux Foundation
 
 > Linux Foundationは、Open Source Development Labs（OSDL）とFree Standards Group（FSG）の合併により2007年に設立された非営利の技術コンソーシアムである。オープンソースコミュニティに、ベンダー中立のホスティング、法務・運営基盤、研修、認定、イベントを提供する。財団は組織運営を支援し、Linuxカーネルのパッチの技術レビューとマージは、カーネル独自のメンテナー階層に従って行われる。
@@ -122,3 +124,6 @@ Linux Foundationは組織面、法務面、運営面の支援を行う。パッ�
 ## このページを引用する
 
 Mimirwiki. "Linux Foundation." 版 7c33efc7, 2026-12-04. https://mimirwiki.com/ja/wiki/linux-foundation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/linux-foundation](https://mimirwiki.com/ja/wiki/linux-foundation)

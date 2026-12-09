@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/google-pillowfort
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/google-pillowfort](https://mimirwiki.com/ar/wiki/google-pillowfort)
+
 # Google Pillowfort
 
 > Google Pillowfort تطبيق ويب تجريبي أطلقته مختبرات غوغل في 3 ديسمبر 2026. يستخدم عائلة نماذج Gemini 4 لإنشاء ألعاب ثنائية وثلاثية الأبعاد وتحريرها جماعيًا انطلاقًا من تعليمات نصية أو رسومات تخطيطية. أُتيح عند إطلاقه لمن بلغوا 18 عامًا في سبع دول، ويدعم التبديل بين اللعب والتحرير، وإضافة ملاحظات على الشاشة، ومشاركة الروابط، وإعادة صياغة الألعاب، والتصدير بصيغة ZIP.
@@ -122,3 +124,6 @@ Google Pillowfort تطبيق ويب تجريبي أطلقته مختبرات غ�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Google Pillowfort." الإصدار 0e58d87d, 2026-12-04. https://mimirwiki.com/ar/wiki/google-pillowfort
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/google-pillowfort](https://mimirwiki.com/ar/wiki/google-pillowfort)

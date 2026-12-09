@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-inc
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-inc](https://mimirwiki.com/zh/wiki/eu-inc)
+
 # EU Inc.
 
 > 欧盟委员会于2026年3月18日依据《欧洲联盟运行条约》第114条提交 EU Inc. 条例提案，旨在减少初创企业和成长型企业在欧盟单一市场中面临的制度分割。提案拟在27套成员国公司法律制度之外增设可自愿选择的第28套制度，允许企业在48小时内在线注册，费用最高为100欧元，不设最低资本要求。截至2026年12月6日，欧盟理事会正在审议妥协文本，欧洲议会法律事务委员会也在推进审议，条例能否最终通过及何时生效仍未确定。
@@ -128,3 +130,6 @@ EU Inc. 仍处于欧盟机构间的立法谈判阶段。[7] 截至2026年12月6�
 ## 引用本页
 
 Mimirwiki. "EU Inc.." 版本 0243db65, 2026-12-06. https://mimirwiki.com/zh/wiki/eu-inc
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-inc](https://mimirwiki.com/zh/wiki/eu-inc)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/hayabusa2](https://mimirwiki.com/ar/wiki/hayabusa2)
+
 # هايابوسا2 (Hayabusa2)
 
 > هايابوسا2 مركبة فضائية يابانية لاستكشاف الكويكبات تديرها JAXA، أعادت عينات من الكويكب ريوغو إلى الأرض في ديسمبر 2020 ودخلت مهمة ممتدة. وبعد إكمال مرور قياسي على مسافة 400 متر من الكويكب توريفون في يوليو 2026، أجبر تدهور محرك الأيونات الوكالة في 17 نوفمبر 2026 على استبدال هدفها للقاء عام 2031، الكويكب 1998 KY26، بمرور في أبريل 2028 بالكويكب 2015 BM510.
@@ -128,3 +130,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "هايابوسا2 (Hayabusa2)." الإصدار 170f513c, 2026-11-27. https://mimirwiki.com/ar/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/hayabusa2](https://mimirwiki.com/ar/wiki/hayabusa2)

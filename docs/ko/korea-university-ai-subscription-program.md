@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ko/wiki/korea-university-ai-subscription-program)
+
 # 대학생 AI 공동구독 지원사업
 
 > 대학생 AI 공동구독 지원사업은 교육부가 2027년 3월 신학기 도입을 목표로 추진하는 생성형 AI 공동 구매 지원 정책이다. 미래대응기금 199.6억 원과 대학 분담금을 바탕으로 한국사학진흥재단과 참여 대학 컨소시엄이 AI 업체와 공동 계약을 체결해 학부 및 석박사 재학생에게 유료 AI 기능을 제공한다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "대학생 AI 공동구독 지원사업." 버전 c82049ae, 2026-12-07. https://mimirwiki.com/ko/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ko/wiki/korea-university-ai-subscription-program)

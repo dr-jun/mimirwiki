@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/type-2-diabetes](https://mimirwiki.com/ko/wiki/type-2-diabetes)
+
 # 제2형 당뇨병
 
 > 제2형 당뇨병은 인슐린 저항성과 상대적 인슐린 결핍으로 혈당이 만성적으로 높아지는 대사질환이다. 전 세계 당뇨병의 대부분을 차지하며 초기 증상이 서서히 진행돼 자각하기 어려운 경우가 많고, 의료기관 혈액검사(A1C 6.5% 이상, 공복혈당 126 mg/dL 이상, 2시간 경구포도당내성검사 200 mg/dL 이상 등)로 진단한다.
@@ -136,3 +138,6 @@ CDC 기준에 따르면 당화혈색소(A1C) 6.5% 이상, 공복혈당 126 mg/dL
 ## 이 문서 인용하기
 
 Mimirwiki. "제2형 당뇨병." 버전 1ddd2242, 2026-11-30. https://mimirwiki.com/ko/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/type-2-diabetes](https://mimirwiki.com/ko/wiki/type-2-diabetes)

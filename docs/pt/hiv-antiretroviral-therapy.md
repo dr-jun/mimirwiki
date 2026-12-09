@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/pt/wiki/hiv-antiretroviral-therapy)
+
 # Terapia antirretroviral para o HIV
 
 > A terapia antirretroviral para o HIV (TARV) suprime a replicação do HIV para proteger a saúde imunológica e prevenir a aids e a transmissão. Estimativas do UNAIDS de 2026 mostram que 32,1 milhões de 41,0 milhões de pessoas com HIV (78%) acessaram a TARV em 2025, com 95% das pessoas em tratamento alcançando supressão viral, enquanto cerca de 8,8 milhões continuaram sem tratamento; as diretrizes da OMS de janeiro de 2026 reafirmam os regimes com dolutegravir como terapia preferencial.
@@ -123,3 +125,6 @@ As estimativas do UNAIDS de 2025 mostram que o acesso ao tratamento atingiu 79% 
 ## Citar esta página
 
 Mimirwiki. "Terapia antirretroviral para o HIV." Versão 172dd1a5, 2026-12-01. https://mimirwiki.com/pt/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/pt/wiki/hiv-antiretroviral-therapy)

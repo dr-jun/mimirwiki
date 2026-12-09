@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare](https://mimirwiki.com/ko/wiki/cloudflare)
+
 # Cloudflare
 
 > Cloudflare, Inc.는 미국 샌프란시스코에 본사를 둔 기술 기업으로, 뉴욕증권거래소에 종목 기호 NET으로 상장되어 있다. 전 세계 네트워크를 통해 CDN, DNS, DDoS 방어, 웹 애플리케이션 방화벽, Zero Trust, 그리고 Workers와 R2 같은 서버리스 개발자 서비스를 제공한다. Form 10-K에 따르면 2025 회계연도 매출은 21억 6,790만 달러, 정규직 직원은 5,156명이다.
@@ -244,3 +246,6 @@ Cloudflare, Inc.의 Class A 보통주는 2019년 9월 13일부터 뉴욕증권�
 ## 이 문서 인용하기
 
 Mimirwiki. "Cloudflare." 버전 f135588a, 2026-11-21. https://mimirwiki.com/ko/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare](https://mimirwiki.com/ko/wiki/cloudflare)

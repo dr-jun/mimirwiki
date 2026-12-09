@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kipris
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/kipris](https://mimirwiki.com/zh/wiki/kipris)
+
 # KIPRIS
 
 > KIPRIS 是韩国知识产权部主管、韩国专利信息院参与运营的公共知识产权检索门户。配套开放数据平台 KIPRISPlus 提供 124 类数据，约 13.7 亿条记录。2026 年 12 月 8 日，主管部门在公开咨询会上介绍了 2027 年的人工智能（AI）升级计划，包括商标图像检索和中国商标检索，并演示了便捷专利信息助手和知识产权一站式门户（IPOP）。
@@ -119,3 +121,6 @@ IPOP（知识产权一站式门户）旨在整合分散在不同机构的工业�
 ## 引用本页
 
 Mimirwiki. "KIPRIS." 版本 66fbff93, 2026-12-08. https://mimirwiki.com/zh/wiki/kipris
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/kipris](https://mimirwiki.com/zh/wiki/kipris)

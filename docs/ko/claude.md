@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/claude](https://mimirwiki.com/ko/wiki/claude)
+
 # Claude
 
 > 클로드(Claude)는 앤트로픽이 2023년 3월 출시한 대표 대규모 언어 모델(LLM) 및 어시스턴트 제품군으로, 헌법적 AI(Constitutional AI) 방법론으로 정렬되었다. 하이쿠(Haiku)·소네트(Sonnet)·오푸스(Opus) 계층과 Fable 5.2·Mythos 5.2 모델로 구성되며 claude.ai, 클로드 코드, 앤트로픽 API, 아마존 베드록(Amazon Bedrock), 구글 클라우드 버텍스 AI(Vertex AI)에서 이용할 수 있다. 2024년 11월 모델 컨텍스트 프로토콜(MCP)을 공개했고, 2026년 12월 8일에는 널리 쓰이는 암호 체계를 깨는 신규 기법 개발을 금지하도록 이용 정책(Usage Policy)을 개정하고 Opus 5.5·Fable 5.2·Mythos 5.2에 암호 해독(cryptanalysis) 사이버 안전장치를 도입했다.
@@ -220,3 +222,6 @@ Constitutional AI는 Anthropic 연구진이 2022년 12월 발표한 학습 방�
 ## 이 문서 인용하기
 
 Mimirwiki. "Claude." 버전 bc251726, 2026-12-09. https://mimirwiki.com/ko/wiki/claude
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/claude](https://mimirwiki.com/ko/wiki/claude)

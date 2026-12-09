@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/aaron-rodgers](https://mimirwiki.com/ar/wiki/aaron-rodgers)
+
 # آرون رودجرز
 
 > آرون رودجرز لاعب كوارتربك فاز أربع مرات بجائزة أفضل لاعب في الدوري، ويلعب موسمه الثاني والعشرين مع بيتسبرغ ستيلرز (6-4). في 2026-11-24 أعلن الستيلرز أن ماسون رودولف سيبدأ يوم الجمعة أمام دنفر برونكوس، وأن رودجرز لن يكون ضمن القائمة، وذلك بعد خسارتين متتاليتين.
@@ -130,3 +132,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "آرون رودجرز." الإصدار 70557d9f, 2026-11-25. https://mimirwiki.com/ar/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/aaron-rodgers](https://mimirwiki.com/ar/wiki/aaron-rodgers)

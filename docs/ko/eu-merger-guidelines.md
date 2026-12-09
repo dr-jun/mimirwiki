@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-merger-guidelines](https://mimirwiki.com/ko/wiki/eu-merger-guidelines)
+
 # EU 기업결합 심사 지침
 
 > 유럽위원회는 2026년 12월 7일 20개월간의 전면 검토를 마치고 새 통합 지침(C(2026) 8802 final)을 채택해 기존의 2004년 수평 결합 지침과 2008년 비수평 결합 지침을 대체했다. 2027년 1월 1일 이후 위원회에 신고되는 모든 기업결합에 적용되며, 시장지배력과 규모의 경제, 효율성(이익 이론), 잠재적 경쟁, 유럽사법재판소(CJEU) 판례를 반영한 통합 평가 체계를 제시한다.
@@ -113,3 +115,6 @@ EU 기업결합규칙(139/2004)은 구속력 있는 법적 기준을 정하고, 
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 기업결합 심사 지침." 버전 40975646, 2026-12-07. https://mimirwiki.com/ko/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-merger-guidelines](https://mimirwiki.com/ko/wiki/eu-merger-guidelines)

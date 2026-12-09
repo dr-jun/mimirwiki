@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/poweramerica-institute](https://mimirwiki.com/zh/wiki/poweramerica-institute)
+
 # PowerAmerica 研究院
 
 > PowerAmerica 研究院是美国能源部 Manufacturing USA 体系下的研究机构，总部设在北卡罗来纳州立大学，汇集半导体制造商、高校和国家实验室，共同推进碳化硅（SiC）和氮化镓（GaN）电力电子技术。2026 年 12 月 3 日，美国能源部与 PowerAmerica 宣布为涵盖材料、芯片、封装和设备的 24 个合作项目提供总计 2,080 万美元的资金，其中 1,130 万美元为配套出资。
@@ -118,3 +120,6 @@ PowerAmerica 研究院由美国能源部于 2015 年在 Manufacturing USA 体系
 ## 引用本页
 
 Mimirwiki. "PowerAmerica 研究院." 版本 5b04564c, 2026-12-08. https://mimirwiki.com/zh/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/poweramerica-institute](https://mimirwiki.com/zh/wiki/poweramerica-institute)

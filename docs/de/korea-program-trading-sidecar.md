@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-program-trading-sidecar](https://mimirwiki.com/de/wiki/korea-program-trading-sidecar)
+
 # Sidecar-Regel der Korea Exchange für den Programmhandel
 
 > Bei starken Kursbewegungen von Index-Futures setzt das Sidecar der Korea Exchange (KRX) Kauf- oder Verkaufsorders im Programmhandel am Aktienkassamarkt für fünf Minuten aus. Am KOSPI wird es ausgelöst, wenn KOSPI-200-Futures eine Minute lang um mindestens 5 % steigen oder fallen. Am KOSDAQ müssen sich KOSDAQ-150-Futures gleichzeitig mit dem KOSDAQ-150-Kassaindex eine Minute lang um mindestens 6 % beziehungsweise 3 % bewegen. Am 4. Dezember 2026 wurden an beiden Märkten Verkaufs-Sidecars ausgelöst.
@@ -121,3 +123,6 @@ Ein Sidecar setzt ausschließlich Orders im Programmhandel für fünf Minuten au
 ## Diese Seite zitieren
 
 Mimirwiki. "Sidecar-Regel der Korea Exchange für den Programmhandel." Version 336f5cf3, 2026-12-05. https://mimirwiki.com/de/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-program-trading-sidecar](https://mimirwiki.com/de/wiki/korea-program-trading-sidecar)

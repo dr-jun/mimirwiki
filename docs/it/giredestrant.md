@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/giredestrant
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/giredestrant](https://mimirwiki.com/it/wiki/giredestrant)
+
 # Giredestrant (Wilserdly)
 
 > Il 16 novembre 2026, la Food and Drug Administration (FDA) statunitense ha approvato Wilserdly (giredestrant, NDA 220791) in combinazione con everolimus per adulti con carcinoma mammario localmente avanzato o metastatico ER-positivo, HER2-negativo, con mutazione di ESR1 (rilevata dal test diagnostico companion FoundationOne Liquid CDx), la cui malattia è recidivata durante o dopo la terapia endocrina adiuvante o è progredita dopo almeno un regime endocrino metastatico. Nello studio di Fase 3 evERA Breast Cancer (NCT05306340), giredestrant più everolimus ha ridotto del 62% il rischio di progressione della malattia o di morte nella popolazione con mutazione di ESR1 (HR 0,38; p < 0,0001; PFS mediana 10,0 vs 5,5 mesi). Una NDA separata con Priority Review per il trattamento adiuvante del carcinoma mammario di stadio I-III (studio lidERA) ha una data target PDUFA del 30 novembre 2026.
@@ -141,3 +143,6 @@ Wilserdly presenta avvertenze e precauzioni per bradicardia (riduzione della fre
 ## Cita questa pagina
 
 Mimirwiki. "Giredestrant (Wilserdly)." Versione 17588754, 2026-11-25. https://mimirwiki.com/it/wiki/giredestrant
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/giredestrant](https://mimirwiki.com/it/wiki/giredestrant)

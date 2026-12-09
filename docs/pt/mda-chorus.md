@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/mda-chorus](https://mimirwiki.com/pt/wiki/mda-chorus)
+
 # MDA CHORUS
 
 > A MDA CHORUS é a constelação comercial de nova geração da MDA Space para observação da Terra por radar de abertura sintética (SAR), baseada no programa RADARSAT. Em 4 de dezembro de 2026, um Falcon 9 da SpaceX lançou de Cabo Canaveral dois satélites para se juntarem ao RADARSAT-2 em órbita: um em banda C, construído pela MDA, e outro em banda X, fornecido pela ICEYE, que segue atrás do primeiro. Os dois percorrem a mesma trajetória sobre a superfície terrestre, em órbita de inclinação intermediária, para detectar alvos em áreas amplas em banda C («tip») e depois obter imagens detalhadas em banda X com resolução de 25 cm («cue»). O início das operações comerciais está previsto para 2027.
@@ -127,3 +129,6 @@ O processamento a bordo para detecção de embarcações (Vessel Detection Onboa
 ## Citar esta página
 
 Mimirwiki. "MDA CHORUS." Versão 6c82801a, 2026-12-06. https://mimirwiki.com/pt/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/mda-chorus](https://mimirwiki.com/pt/wiki/mda-chorus)

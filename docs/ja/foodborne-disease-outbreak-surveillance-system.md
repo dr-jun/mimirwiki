@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ja/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # 食品由来疾病アウトブレイク監視システム（FDOSS）
 
 > CDCは、共通の汚染された食品または飲料に起因する、類似した症状の患者2人以上の発生を食品由来疾病アウトブレイクと定義している。FDOSSは、NORSを通じて、発生日、発生地域、患者数、原因食品（IFSAC分類）、病原体、発生場所、汚染・増殖・生存などの寄与要因を記録する。2024年、CDCは公開用のNORSデータ閲覧をBEAMダッシュボードへ移行した。2025年3月のMMWR報告（2014年から2022年を対象）では、米国で年間約800件の食品由来アウトブレイクが発生していると述べられている。
@@ -121,3 +123,6 @@ FDOSSはCDCの食品由来疾病アウトブレイク監視事業であり、NOR
 ## このページを引用する
 
 Mimirwiki. "食品由来疾病アウトブレイク監視システム（FDOSS）." 版 9d69e70d, 2026-11-29. https://mimirwiki.com/ja/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ja/wiki/foodborne-disease-outbreak-surveillance-system)

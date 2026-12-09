@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nvidia](https://mimirwiki.com/ja/wiki/nvidia)
+
 # NVIDIA
 
 > NVIDIA Corporation（Nasdaq: NVDA）は、GPU、AIアクセラレーター、データセンターシステム、CUDAソフトウェアを設計する。2026年11月12日の創業者ジェンスン・フアンの辞任とコレット・クレスの暫定CEO就任を経て、AWSとNVIDIAは12月1日にVera Rubinを搭載したEC2インスタンスの一般提供を開始した。12月4日、NVIDIAはForm 12b-25を提出し、10月25日終了四半期のForm 10-Qの提出遅延と、財務報告に係る内部統制の開示すべき重要な不備を公表した。同社は、この不備による誤りは過去の連結財務諸表になかったとしている。
@@ -168,3 +170,6 @@ NVIDIAのクラウド契約（Cloud Agreement）に基づく無料クラウド�
 ## このページを引用する
 
 Mimirwiki. "NVIDIA." 版 779edf32, 2026-12-05. https://mimirwiki.com/ja/wiki/nvidia
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nvidia](https://mimirwiki.com/ja/wiki/nvidia)

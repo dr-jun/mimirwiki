@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/roman-coronagraph-instrument](https://mimirwiki.com/de/wiki/roman-coronagraph-instrument)
+
 # Roman Coronagraph Instrument
 
 > Das Wide Field Instrument (WFI) ist das Hauptinstrument des Roman-Weltraumteleskops für großflächige Durchmusterungen des tiefen Weltraums. Der Roman-Koronagraf unterdrückt dagegen das Licht naher Sterne mit optischen Masken und gezielter Wellenfrontregelung („Dark Hole Digging“). Am 7. Dezember 2026 stellten NASA und JPL die erste Demonstration vor, bei der das Instrument mehr als 99,9999 % des Lichts des hellen Südsterns Beta Carinae blockierte. Der Test bestätigt die Eignung der Technik für kontrastreiche Aufnahmen älterer, kälterer und lichtschwächerer Exoplaneten mit Roman und künftigen Observatorien.
@@ -114,3 +116,6 @@ Das Jet Propulsion Laboratory (JPL) der NASA hat das Instrument gebaut und ist d
 ## Diese Seite zitieren
 
 Mimirwiki. "Roman Coronagraph Instrument." Version 972a6949, 2026-12-09. https://mimirwiki.com/de/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/roman-coronagraph-instrument](https://mimirwiki.com/de/wiki/roman-coronagraph-instrument)

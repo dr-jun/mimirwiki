@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/fr/wiki/korea-public-policy-health-benefits)
+
 # Prestations de santé de politique publique en Corée du Sud
 
 > Les prestations de santé de politique publique en Corée du Sud sont un cadre de remboursement proposé par l'assurance maladie nationale, annoncé par le ministère de la Santé et de la Protection sociale le 27 novembre 2026. Visant une entrée en vigueur au 1er janvier 2027, il récompense les hôpitaux qui maintiennent les soins essentiels régionaux et exempte les patients des frais à leur charge sur les suppléments tarifaires régionaux désignés.
@@ -119,3 +121,6 @@ Au lieu d'un paiement strictement par consultation, le NHIS signe avec les hôpi
 ## Citer cette page
 
 Mimirwiki. "Prestations de santé de politique publique en Corée du Sud." Version 1b7ece0c, 2026-11-28. https://mimirwiki.com/fr/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/fr/wiki/korea-public-policy-health-benefits)

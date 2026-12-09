@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fcc-satellite-licensing](https://mimirwiki.com/ja/wiki/fcc-satellite-licensing)
+
 # FCCの衛星免許制度
 
 > FCCは、合衆国法典第47編第301条および連邦規則集第47編第25部に基づき、衛星の申請、周波数共用、軌道デブリの低減策、配備期限を審査し、条件付きで許可を出す。2026年11月25日、FCC宇宙局部門は命令DA 26-1273を発出し、最大100万機の非静止軌道（NGSO）衛星からなるSpaceXの軌道上データセンター衛星群「Starmind」に、予備用のKa帯テレメトリ・追跡・指令（TT&C）を条件付きで許可した。初号機の打ち上げ期限は2033年11月25日である。
@@ -117,3 +119,6 @@ DA 26-1273は、18.8～19.3 GHz帯および28.6～29.1 GHz帯の予備用TT&Cに
 ## このページを引用する
 
 Mimirwiki. "FCCの衛星免許制度." 版 e3e4cc32, 2026-11-30. https://mimirwiki.com/ja/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fcc-satellite-licensing](https://mimirwiki.com/ja/wiki/fcc-satellite-licensing)

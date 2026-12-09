@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ash-annual-meeting](https://mimirwiki.com/ko/wiki/ash-annual-meeting)
+
 # 미국혈액학회 연례학술대회 (ASH)
 
 > 미국혈액학회 연례학술대회(ASH)는 매년 8,000편 이상의 과학 초록이 접수되어 5,000편 이상이 구두·포스터 발표로 채택되는 세계 최대 규모의 혈액질환 학술행사이다. 제68회 대회는 2026년 12월 12~15일 미국 뉴올리언스와 온라인에서 병행 개최될 예정이다. 일반 초록은 11월 4일 공개됐으며 후기 주요 초록(late-breaking abstracts)은 12월 7일 오전 9시(미 동부) 공개 예정으로, 학회 초록은 정식 동료심사 저널 논문과 근거 수준을 구분해 읽어야 한다.
@@ -129,3 +131,6 @@ ECOG-ACRIN·PrECOG 등 다기관 암 연구그룹과 Blood Cancer United 역시 
 ## 이 문서 인용하기
 
 Mimirwiki. "미국혈액학회 연례학술대회 (ASH)." 버전 8b87edf0, 2026-12-06. https://mimirwiki.com/ko/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ash-annual-meeting](https://mimirwiki.com/ko/wiki/ash-annual-meeting)

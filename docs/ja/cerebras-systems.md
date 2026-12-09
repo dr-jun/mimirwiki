@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cerebras-systems
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cerebras-systems](https://mimirwiki.com/ja/wiki/cerebras-systems)
+
 # Cerebras Systems
 
 > Cerebras Systems（NASDAQ: CBRS）は、カリフォルニア州サニーベールに本社を置き、Wafer-Scale EngineプロセッサとCS-3システムで知られるAI半導体・システム企業である。2026年12月1日、同社とNVIDIAは、NVIDIA Dynamoを用いて、プロンプト処理をNVIDIA GB300 NVL72ラックに、トークン生成をCerebras CS-3に割り当てる複数年の協業を発表した。
@@ -120,3 +122,6 @@ Cerebras Systemsは、Wafer-Scale Engine（WSE）と呼ばれるウェハース�
 ## このページを引用する
 
 Mimirwiki. "Cerebras Systems." 版 04c800a4, 2026-12-03. https://mimirwiki.com/ja/wiki/cerebras-systems
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cerebras-systems](https://mimirwiki.com/ja/wiki/cerebras-systems)

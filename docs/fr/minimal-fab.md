@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/minimal-fab](https://mimirwiki.com/fr/wiki/minimal-fab)
+
 # Minimal Fab
 
 > Minimal Fab remplace les salles blanches des grandes usines par des équipements standardisés de 30 cm de large et des navettes étanches. Il traite des plaquettes de 12,5 mm dans des environnements propres localisés, avec un investissement d’environ un millième de celui d’une usine conventionnelle. Développé par l’AIST à partir de 2007, le système a servi en 2019 à fabriquer un circuit intégré de la classe des 1 000 transistors avec la JAXA. En novembre 2026, une version embarquée sur camion, mobileFab, a été annoncée pour la formation aux semi-conducteurs à l’échelle nationale.
@@ -122,3 +124,6 @@ Oui. En janvier 2024, l’AIST a ouvert la plateforme mutualisée Creative Minim
 ## Citer cette page
 
 Mimirwiki. "Minimal Fab." Version ca99d70d, 2026-11-29. https://mimirwiki.com/fr/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/minimal-fab](https://mimirwiki.com/fr/wiki/minimal-fab)

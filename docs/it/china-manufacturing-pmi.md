@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/china-manufacturing-pmi](https://mimirwiki.com/it/wiki/china-manufacturing-pmi)
+
 # PMI manifatturiero della Cina
 
 > Il PMI manifatturiero ufficiale della Cina, elaborato mensilmente dall'Ufficio Nazionale di Statistica (NBS) e dalla CFLP, aggrega cinque sottoindici attorno alla soglia di espansione-contrazione del 50,0%. A novembre 2026 (pubblicato il 30 novembre e il 1° dicembre 2026), l'indice principale è salito di 0,1 punti percentuali dal 49,3% di ottobre al 49,4%, restando sotto quota 50 anche se la produzione è risalita al 50,5% e l'indice composito della produzione PMI ha raggiunto il 50,0%.
@@ -120,3 +122,6 @@ L'indagine ufficiale di NBS e CFLP monitora un ampio campione nazionale suddivis
 ## Cita questa pagina
 
 Mimirwiki. "PMI manifatturiero della Cina." Versione b724343b, 2026-12-01. https://mimirwiki.com/it/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/china-manufacturing-pmi](https://mimirwiki.com/it/wiki/china-manufacturing-pmi)

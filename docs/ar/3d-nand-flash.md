@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/3d-nand-flash](https://mimirwiki.com/ar/wiki/3d-nand-flash)
+
 # ذاكرة فلاش NAND ثلاثية الأبعاد
 
 > ذاكرة فلاش NAND ثلاثية الأبعاد تقنية ذاكرة غير متطايرة تكدّس خلايا الفلاش رأسيًا لزيادة كثافة التخزين لكل وحدة مساحة. ومن أمثلتها التجارية وحدات SSD لأجهزة المستخدمين من SK hynix بتقنية QLC وبنية من 321 طبقة وسعتَي 1 و2 تيرابايت. أما البرنامج الأولي لمؤتمر ISSCC 2027 فيدرج أبحاثًا عن ذاكرة من 375 طبقة لدى SK hynix، ومن 5XX طبقة لدى سامسونج، ومن 240 طبقة بتقنية PLC لدى سوليديغم.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ذاكرة فلاش NAND ثلاثية الأبعاد." الإصدار abec8af3, 2026-11-30. https://mimirwiki.com/ar/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/3d-nand-flash](https://mimirwiki.com/ar/wiki/3d-nand-flash)

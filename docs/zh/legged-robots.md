@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/legged-robots](https://mimirwiki.com/zh/wiki/legged-robots)
+
 # 腿式机器人
 
 > 腿式机器人是利用关节腿移动的移动机器人，包括双足人形机器人、四足机器人和轮腿混合型机器人。2026年11月30日，中国商务部与海关总署发布第63号公告（2026年12月29日生效），对高规格腿式和轮腿式机器人（2B905.a）、高扭矩一体化关节（2B905.b）以及专用软件和技术（2D905、2E905）实施两用物项出口管制，同时将不可重组装的单足和双足机器人排除在 2B905.a 之外。
@@ -118,3 +120,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "腿式机器人." 版本 eaff9f81, 2026-12-01. https://mimirwiki.com/zh/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/legged-robots](https://mimirwiki.com/zh/wiki/legged-robots)

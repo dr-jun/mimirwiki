@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/bepicolombo](https://mimirwiki.com/hi/wiki/bepicolombo)
+
 # बेपीकोलंबो (BepiColombo)
 
 > बेपीकोलंबो ESA-JAXA का संयुक्त मिशन है, जो आठ वर्ष की यात्रा के बाद 2026-11-21 UTC को बुध की कक्षा में पहुँचा। ESA का MPO ग्रह का अध्ययन करता है, जबकि JAXA का Mio बुध के मैग्नेटोस्फेयर की जाँच करता है। कक्षा-प्रवेश के दौरान थ्रस्टर का जल्दी बंद होना एक समस्या रही, फिर भी दोनों ऑर्बिटर स्वस्थ हैं और Mio का अलगाव 2026-12-10 JST के लिए निर्धारित है।
@@ -110,3 +112,6 @@ JAXA ISAS ने 26 नवंबर 2026 को घोषणा की कि Mi
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बेपीकोलंबो (BepiColombo)." संस्करण 5e37a28d, 2026-11-26. https://mimirwiki.com/hi/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/bepicolombo](https://mimirwiki.com/hi/wiki/bepicolombo)

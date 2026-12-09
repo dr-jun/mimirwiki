@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/samsung-electronics-dividends](https://mimirwiki.com/ru/wiki/samsung-electronics-dividends)
+
 # Дивиденды Samsung Electronics
 
 > Дивиденды Samsung Electronics - это квартальные и специальные денежные выплаты владельцам обыкновенных и привилегированных акций в рамках политики возврата средств акционерам на 2024-2026 годы. За 3 квартал 2026 года совет директоров 29 октября 2026 года утвердил выплату 4 601 вон на акцию 27 ноября 2026 года акционерам, включенным в реестр по состоянию на 30 сентября 2026 года.
@@ -119,3 +121,6 @@ Samsung Electronics направляет акционерам 50% трехлет
 ## Цитировать эту страницу
 
 Mimirwiki. "Дивиденды Samsung Electronics." Версия e3d77f5a, 2026-11-28. https://mimirwiki.com/ru/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/samsung-electronics-dividends](https://mimirwiki.com/ru/wiki/samsung-electronics-dividends)

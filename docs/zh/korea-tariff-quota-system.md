@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-tariff-quota-system](https://mimirwiki.com/zh/wiki/korea-tariff-quota-system)
+
 # 韩国关税配额制度
 
 > 根据韩国《关税法》第71条，政府可通过总统令在规定期限内将进口关税税率下调或上调最多40个百分点。优惠税率可适用于全部进口量，也可仅适用于取得主管部门推荐的限额内进口量。2026年12月2日，韩国政府公布2027年方案草案，拟自2027年1月1日起对88项工业及民生商品提供9278亿韩元的关税减免，并对违规企业实施最长3年的配额推荐禁令。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国关税配额制度." 版本 1137017b, 2026-12-06. https://mimirwiki.com/zh/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-tariff-quota-system](https://mimirwiki.com/zh/wiki/korea-tariff-quota-system)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-food-allergen-labeling](https://mimirwiki.com/ru/wiki/us-food-allergen-labeling)
+
 # Маркировка пищевых аллергенов в США
 
 > Законы FALCPA (2004) и FASTER (2021) требуют указывать на упаковке продуктов, подконтрольных FDA, девять основных аллергенов: молоко, яйца, рыбу, ракообразных, древесные орехи, арахис, пшеницу, соевые бобы и кунжут. Их указывают в списке ингредиентов или в формулировке «Содержит». Предупреждения вроде «может содержать» добровольны. Если аллерген не указан, продукцию отзывают под контролем FDA.
@@ -123,3 +125,6 @@ Abdallah Candies добровольно отозвала партию 0BE1 шо�
 ## Цитировать эту страницу
 
 Mimirwiki. "Маркировка пищевых аллергенов в США." Версия f49f9d3a, 2026-11-30. https://mimirwiki.com/ru/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-food-allergen-labeling](https://mimirwiki.com/ru/wiki/us-food-allergen-labeling)

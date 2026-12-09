@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sensenova-roborsi
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/sensenova-roborsi](https://mimirwiki.com/hi/wiki/sensenova-roborsi)
+
 # SenseNova RoboRSI
 
 > SenseNova RoboRSI, नवंबर 2026 में जारी SenseTime का खुला देहधारी AI फ्रेमवर्क और 27 अरब पैरामीटर वाला मॉडल (SenseNova-RoboRSI-27B) है। यह दृष्टि-भाषा-क्रिया (VLA) नीतियों को सीधे कोड-आधारित रोबोट नियंत्रण से जोड़ता है। SenseTime के अनुसार, RoboDojo सिमुलेशन में इसका स्कोर 34.7 था, जबकि Preview का स्कोर 10.0 था। वास्तविक परीक्षणों में Piper X ने 10 में से 9 बार ब्लॉक जमाए और Piper ने 10 में से 6 बार वस्तुएँ उठाकर रखीं।
@@ -116,3 +118,6 @@ Preview संस्करण मुख्यतः हर कार्य क�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "SenseNova RoboRSI." संस्करण 0561d8b7, 2026-11-30. https://mimirwiki.com/hi/wiki/sensenova-roborsi
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/sensenova-roborsi](https://mimirwiki.com/hi/wiki/sensenova-roborsi)

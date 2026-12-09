@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/hi/wiki/formula-one-2026-technical-regulations)
+
 # फ़ॉर्मूला 1 के 2026 के तकनीकी नियम
 
 > 2026 के नियमों ने वायुगतिकी और पावर यूनिट, दोनों में एक साथ बड़े बदलाव किए। ग्राउंड इफ़ेक्ट वाली वेंचुरी सुरंगों की जगह अधिक सपाट फ़्लोर, बड़े डिफ्यूज़र और सक्रिय वायुगतिकी (Active Aero) के चलायमान हिस्से आए। नई हाइब्रिड पावर यूनिट में बिजली और दहन इंजन का योगदान लगभग बराबर है। इसमें उन्नत टिकाऊ ईंधन और रीचार्ज व बूस्ट मोड का इस्तेमाल होता है। सितंबर 2026 में F1 आयोग ने 2027 के लिए चुनिंदा संशोधनों पर सहमति जताई। इन नियमों के तहत पहला सीज़न 6 दिसंबर 2026 को अबू धाबी ग्रां प्री में समाप्त हुआ।
@@ -114,3 +116,6 @@ FIA के 2026 फ़ॉर्मूला 1 नियमों के अन�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "फ़ॉर्मूला 1 के 2026 के तकनीकी नियम." संस्करण 3a8841b3, 2026-12-07. https://mimirwiki.com/hi/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/hi/wiki/formula-one-2026-technical-regulations)

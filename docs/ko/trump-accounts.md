@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/trump-accounts](https://mimirwiki.com/ko/wiki/trump-accounts)
+
 # 트럼프 계좌
 
 > 트럼프 계좌는 유효한 SSN을 가진 만 18세 미만 미국 아동을 위한 세제 혜택 전통형 IRA이다. 성장 기간(만 18세 되는 해 직전 연도 말까지)에는 저보수 미국 주가지수 펀드·ETF에만 투자할 수 있고 연간 일반 납입 한도는 5,000달러이며 인출이 원칙적으로 제한된다. 2025~2028년 출생 미국 시민권 아동은 Form 4547로 연방정부 1,000달러 시범 납입금도 신청할 수 있다.
@@ -133,3 +135,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "트럼프 계좌." 버전 2e28d7f9, 2026-12-01. https://mimirwiki.com/ko/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/trump-accounts](https://mimirwiki.com/ko/wiki/trump-accounts)

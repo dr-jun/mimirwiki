@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # Комплексный налог на владение недвижимостью (Республика Корея)
 
 > Комплексный налог на недвижимость в Корее применяется к жилью с официально оцененной стоимостью свыше 900 млн вон (1,2 млрд вон для владельцев единственного жилья в одном домохозяйстве) и к земле выше установленных порогов на 1 июня. За 2026 год NTS уведомила около 820 000 налогоплательщиков (всего 6,0 трлн вон). Срок уплаты и подачи заявлений на рассрочку - 15 декабря 2026 года, заявлений на отсрочку - 12 декабря 2026 года.
@@ -110,3 +112,6 @@ Korea Economic Daily и KBC News сообщили, что общее число 
 ## Цитировать эту страницу
 
 Mimirwiki. "Комплексный налог на владение недвижимостью (Республика Корея)." Версия 6af7c2ba, 2026-11-26. https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea)

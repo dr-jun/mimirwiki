@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cloudflare-workers](https://mimirwiki.com/ar/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workers منصة حوسبة بلا خوادم من Cloudflare تُشغّل JavaScript وTypeScript وPython وRust وWebAssembly عبر شبكتها العالمية باستخدام عزلات V8 وبيئة التشغيل workerd. أُعلن عنها عام 2017، وتوفر واجهات برمجة تطبيقات بمعايير الويب، وتوافقًا مع Node.js، وروابط تخزين. واعتبارًا من 23 نوفمبر 2026، تقدم Cloudflare خطة Workers Free وخطة Workers Paid تبدأ من 5 دولارات شهريًا.
@@ -235,3 +237,6 @@ workerd («worker-dee») بيئة تشغيل خادمية مفتوحة المص�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Cloudflare Workers." الإصدار f9021f54, 2026-11-25. https://mimirwiki.com/ar/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cloudflare-workers](https://mimirwiki.com/ar/wiki/cloudflare-workers)

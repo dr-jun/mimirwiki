@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-merger-guidelines](https://mimirwiki.com/de/wiki/eu-merger-guidelines)
+
 # EU-Leitlinien zur Fusionskontrolle
 
 > Am 7. Dezember 2026 verabschiedete die Europäische Kommission nach einer 20-monatigen Überprüfung einheitliche EU-Leitlinien zur Fusionskontrolle (C(2026) 8802 final). Sie ersetzen die Leitlinien zu horizontalen Zusammenschlüssen von 2004 und zu nichthorizontalen Zusammenschlüssen von 2008 und gelten für Anmeldungen ab dem 1. Januar 2027. Für alle Wirtschaftszweige aktualisieren sie die Bewertung von Marktmacht, Größenvorteilen, Effizienzgewinnen und potenziellem Wettbewerb sowie die Berücksichtigung der Rechtsprechung des Gerichtshofs der Europäischen Union (EuGH).
@@ -113,3 +115,6 @@ Die aktualisierten Theorien zu wettbewerbsschädlichen Auswirkungen und die Hinw
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Leitlinien zur Fusionskontrolle." Version df09dd6b, 2026-12-07. https://mimirwiki.com/de/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-merger-guidelines](https://mimirwiki.com/de/wiki/eu-merger-guidelines)

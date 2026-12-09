@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/washington-initiative-638](https://mimirwiki.com/ko/wiki/washington-initiative-638)
+
 # 워싱턴주 주민발의안 I-638
 
 > 워싱턴주 주민발의안 I-638(IL26-638)은 워싱턴주 학교 체육 여자 부문 참가 자격을 제한하는 2026년 주민발의안이다. 2026년 12월 3일 워싱턴주 국무장관이 11월 3일 총선 결과를 공식 인증한 당일, 킹카운티 상급법원 모린 매키 판사가 소송 계속 중 시행을 멈추는 예비 금지명령(preliminary injunction)을 발령해 기존 학교 자격 규칙이 유지되고 있다. 12월 4일에는 워싱턴주 대법원에 집행정지 취소를 구하는 항소가 제기됐다.
@@ -116,3 +118,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "워싱턴주 주민발의안 I-638." 버전 002071b1, 2026-12-05. https://mimirwiki.com/ko/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/washington-initiative-638](https://mimirwiki.com/ko/wiki/washington-initiative-638)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/molmo-3](https://mimirwiki.com/zh/wiki/molmo-3)
+
 # Molmo 3
 
 > Molmo 3 是艾伦人工智能研究所（Ai2）于 2026 年 12 月 3 日以 Apache 2.0 许可证发布的开放视觉语言模型系列，提供 40 亿和 80 亿参数两个版本。它配备专用点定位头和分割头，支持二维和三维视觉定位、实际尺度深度估计、表面法线估计、视频跟踪和空间推理，并保留通用图像和视频理解能力。
@@ -133,3 +135,6 @@ Ai2 在 Hugging Face 上以 Apache 2.0 许可证发布了 Molmo3-4B 和 Molmo3-8
 ## 引用本页
 
 Mimirwiki. "Molmo 3." 版本 c53e6ebc, 2026-12-04. https://mimirwiki.com/zh/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/molmo-3](https://mimirwiki.com/zh/wiki/molmo-3)

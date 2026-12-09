@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale)
+
 # مقياس NOAA للعواصف المغناطيسية الأرضية
 
 > يصنّف مقياس NOAA اضطرابات المجال المغناطيسي للأرض من G1 (طفيفة، Kp يساوي 5) إلى G5 (قصوى، Kp يساوي 9)، ويُستخدم إلى جانب مقياسي R لانقطاع الاتصالات الراديوية وS للإشعاع الشمسي. وتبقى القراءات دون Kp يساوي 5 أدنى من عتبة العاصفة، حتى إذا تناولت وسائل الإعلام احتمال رؤية الشفق محليًا عند خطوط العرض العليا. وفي نشرات المركز التشغيلية ليومي 6 و7 ديسمبر 2026 بالتوقيت العالمي المنسق، بلغ أعلى مؤشر Kp كوكبي مرصود لفترات الثلاث ساعات 3.33 يومي 4 و5 ديسمبر و3.00 يوم 6 ديسمبر، ولم تُتوقع عواصف من درجة G1 أو أعلى حتى 9 ديسمبر.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مقياس NOAA للعواصف المغناطيسية الأرضية." الإصدار 740faa30, 2026-12-06. https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale)

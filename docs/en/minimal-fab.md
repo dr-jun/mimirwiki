@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/minimal-fab](https://mimirwiki.com/wiki/minimal-fab)
+
 # Minimal Fab
 
 > Minimal Fab replaces mega-fab cleanrooms with standardized 30 cm-wide process tools connected by sealed wafer shuttles, processing 12.5 mm wafers with local clean environments at roughly 1/1,000 the capital cost of conventional fabs. Developed by AIST from 2007 and demonstrated in 2019 for 1,000-transistor integrated circuits with JAXA, it expanded in November 2026 with a truck-mounted mobileFab system for nationwide semiconductor education.
@@ -122,3 +124,6 @@ Yes. AIST opened the Creative Minimal Fab (CMF) shared facility at its Tokyo Wat
 ## Cite this page
 
 Mimirwiki. "Minimal Fab." Version 5bcf8092, 2026-11-29. https://mimirwiki.com/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/wiki/minimal-fab](https://mimirwiki.com/wiki/minimal-fab)

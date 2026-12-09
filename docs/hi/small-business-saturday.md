@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/small-business-saturday
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/small-business-saturday](https://mimirwiki.com/hi/wiki/small-business-saturday)
+
 # स्मॉल बिज़नेस सैटरडे
 
 > स्मॉल बिज़नेस सैटरडे थैंक्सगिविंग के बाद आने वाले शनिवार को मनाया जाने वाला वार्षिक अमेरिकी खरीदारी उत्सव है, जो 28 नवंबर, 2026 को पड़ता है और उपभोक्ताओं को स्वतंत्र स्थानीय व्यवसायों का समर्थन करने के लिए प्रेरित करता है। इसकी शुरुआत 2010 में अमेरिकन एक्सप्रेस ने की थी और 2011 से इसे U.S. Small Business Administration का सह-प्रायोजन प्राप्त है। थैंक्सगिविंग अवकाश खरीदारी सप्ताहांत के हिस्से के रूप में यह ब्लैक फ्राइडे और साइबर मंडे के बीच आता है।
@@ -117,3 +119,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "स्मॉल बिज़नेस सैटरडे." संस्करण 742c4477, 2026-11-28. https://mimirwiki.com/hi/wiki/small-business-saturday
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/small-business-saturday](https://mimirwiki.com/hi/wiki/small-business-saturday)

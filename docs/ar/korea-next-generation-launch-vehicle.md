@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle)
+
 # مركبة الإطلاق الكورية من الجيل التالي (KSLV-III)
 
 > KSLV-III هو برنامج إطلاق كوري جنوبي للفترة 2023-2032، تقوده KASA وKARI وتتولى هانوا إيروسبيس فيه تكامل الأنظمة. انتقل البرنامج إلى تصميم قابل لإعادة الاستخدام بمحركات ميثان من فئة دفع قدرها 80 طنًا، ويستهدف نقل أكثر من 10 أطنان إلى مدار أرضي منخفض وإطلاق مركبة هبوط قمرية تزن 1.8 طن بحلول 2032.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مركبة الإطلاق الكورية من الجيل التالي (KSLV-III)." الإصدار e441c626, 2026-12-07. https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle)

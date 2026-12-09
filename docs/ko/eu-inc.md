@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-inc
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-inc](https://mimirwiki.com/ko/wiki/eu-inc)
+
 # EU Inc. (제28 체제)
 
 > EU Inc.는 유럽연합 집행위원회가 2026년 3월 18일 TFEU 제114조를 근거로 제안한 선택적 EU 공통 회사법 규정안이다. 27개 회원국 회사법 옆에 놓이는 '제28 체제'로서, 48시간 이내 온라인 설립·최대 수수료 100유로·최소 자본금 요건 면제를 골자로 한다. 2026년 12월 6일 기준 EU 이사회 절충안과 유럽의회 법사위원회(JURI) 심사가 진행 중이며 최종 채택과 시행일은 확정되지 않았다.
@@ -128,3 +130,6 @@ EU Inc.는 2026년 12월 6일 현재 유럽의회와 이사회 간 입법 심사
 ## 이 문서 인용하기
 
 Mimirwiki. "EU Inc. (제28 체제)." 버전 865e1094, 2026-12-06. https://mimirwiki.com/ko/wiki/eu-inc
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-inc](https://mimirwiki.com/ko/wiki/eu-inc)

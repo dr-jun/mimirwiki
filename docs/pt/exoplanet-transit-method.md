@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/exoplanet-transit-method](https://mimirwiki.com/pt/wiki/exoplanet-transit-method)
+
 # Método de Trânsito de Exoplanetas
 
 > O método de trânsito detecta planetas candidatos fora do Sistema Solar ao medir quedas periódicas no brilho de uma estrela quando um planeta em órbita passa à sua frente. Utilizados pelas missões Kepler e TESS da NASA, os sinais de trânsito exigem análise complementar para descartar falsos positivos. Em novembro de 2026, a OpenAI relatou buscas amadoras que sinalizaram mais de 200 sinais do Kepler e 49 candidatos em uma busca separada.
@@ -120,3 +122,6 @@ Segundo dados do NASA Exoplanet Archive citados até 24 de novembro de 2026, ast
 ## Citar esta página
 
 Mimirwiki. "Método de Trânsito de Exoplanetas." Versão 82844abd, 2026-11-28. https://mimirwiki.com/pt/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/exoplanet-transit-method](https://mimirwiki.com/pt/wiki/exoplanet-transit-method)

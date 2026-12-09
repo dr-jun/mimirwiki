@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/robots-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/robots-txt](https://mimirwiki.com/de/wiki/robots-txt)
+
 # robots.txt
 
 > robots.txt ist eine Reintextdatei im Stammverzeichnis einer Website (/robots.txt). Nach dem Robots Exclusion Protocol (RFC 9309) gibt sie an, auf welche URIs automatisierte Crawler zugreifen dürfen. Martijn Koster legte die Konvention 1994 erstmals fest, die IETF standardisierte sie im September 2022. Die Regeln sind unverbindlich und erteilen keine Zugriffsberechtigungen.
@@ -187,3 +189,6 @@ Mit Stand vom 23. November 2026 hat die aktive IETF-Arbeitsgruppe AI Preferences
 ## Diese Seite zitieren
 
 Mimirwiki. "robots.txt." Version 50cdfa95, 2026-11-23. https://mimirwiki.com/de/wiki/robots-txt
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/robots-txt](https://mimirwiki.com/de/wiki/robots-txt)

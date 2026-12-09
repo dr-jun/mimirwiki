@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/analog-devices](https://mimirwiki.com/ko/wiki/analog-devices)
+
 # 아나로그디바이스 (Analog Devices, ADI)
 
 > 아나로그디바이스(ADI)는 2026년 11월 24일 데이터센터와 산업 부문 수요에 힘입어 2026 회계연도 4분기 매출 43억 7,000만 달러(+42%), 연간 매출 152억 달러(+38%)를 달성했다고 발표했으며, 2027 회계연도 1분기 매출 가이던스로 44억 달러(±1억 5,000만 달러), 조정 EPS 3.82달러(±0.20달러)를 제시했다.
@@ -111,3 +113,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "아나로그디바이스 (Analog Devices, ADI)." 버전 6ddb4787, 2026-11-26. https://mimirwiki.com/ko/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/analog-devices](https://mimirwiki.com/ko/wiki/analog-devices)

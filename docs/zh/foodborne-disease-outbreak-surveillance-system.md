@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/zh/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # 食源性疾病暴发监测系统（Foodborne Disease Outbreak Surveillance System，FDOSS）
 
 > CDC将食源性疾病暴发定义为由共同受污染的食物或饮品引起的两例或以上相似疾病病例。通过NORS，FDOSS记录暴发日期、地点、病例数、涉事食品（依据IFSAC分类体系归类）、病原体、发生场所，以及污染、增殖和存活等促成因素。2024年，CDC将公开的NORS数据查询迁移至BEAM仪表板。2025年3月一份涵盖2014至2022年的MMWR摘要指出，美国每年约发生800起食源性疾病暴发。
@@ -121,3 +123,6 @@ FDOSS是CDC的食源性疾病暴发监测项目，运行于全国疾病暴发报
 ## 引用本页
 
 Mimirwiki. "食源性疾病暴发监测系统（Foodborne Disease Outbreak Surveillance System，FDOSS）." 版本 69d7bca0, 2026-11-29. https://mimirwiki.com/zh/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/zh/wiki/foodborne-disease-outbreak-surveillance-system)

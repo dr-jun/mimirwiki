@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neuralink-link
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/neuralink-link](https://mimirwiki.com/zh/wiki/neuralink-link)
+
 # Neuralink LINK
 
 > Neuralink LINK是一种研究型植入式脑机接口，通过解码运动脑区的神经信号，让重度瘫痪患者能够用意念控制数字设备。2026年11月25日，Neuralink宣布已获FDA批准启动针对ALS重度瘫痪患者的LINK关键临床试验，以评估其安全性、可靠性以及功能性设备控制效果。
@@ -124,3 +126,6 @@ Neuralink在美国、加拿大和英国开展了涉及30多名植入受试者的
 ## 引用本页
 
 Mimirwiki. "Neuralink LINK." 版本 ffbca62d, 2026-12-01. https://mimirwiki.com/zh/wiki/neuralink-link
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/neuralink-link](https://mimirwiki.com/zh/wiki/neuralink-link)

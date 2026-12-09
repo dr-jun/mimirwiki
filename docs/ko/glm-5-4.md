@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/glm-5-4](https://mimirwiki.com/ko/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4는 Z.ai가 코딩·추론·에이전트 작업용으로 개발한 멀티모달 주력 언어 모델이다. GLM-5의 28개 계층을 두 번 반복 실행하는 루프 트랜스포머 구조를 채택해 1M 토큰 문맥 길이, 최대 128K 출력, 네이티브 시각 입력을 지원한다. 2026년 12월 3일 기준 Z.ai API, ZCode, AutoClaw, Vercel AI Gateway, Mistral Cloud에서 이용할 수 있다.
@@ -122,3 +124,6 @@ Mistral Cloud는 선별된 제3자 오픈웨이트 모델을 단일 API로 제�
 ## 이 문서 인용하기
 
 Mimirwiki. "GLM-5.4." 버전 868ae6e9, 2026-12-03. https://mimirwiki.com/ko/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/glm-5-4](https://mimirwiki.com/ko/wiki/glm-5-4)

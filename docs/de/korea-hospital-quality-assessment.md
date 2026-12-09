@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/de/wiki/korea-hospital-quality-assessment)
+
 # Bewertung der Krankenhausqualität in Südkorea
 
 > Das südkoreanische Ministerium für Gesundheit und Wohlfahrt bewertet Krankenhäuser in sechs Bereichen, um die Qualitätszuschläge der nationalen Krankenversicherung zu berechnen. Die am 3. Dezember 2026 beschlossene erste umfassende Reform seit 13 Jahren führt ab 2028 getrennte Bewertungen für Allgemeinkrankenhäuser der Tertiärversorgung (57 Indikatoren) und andere Allgemeinkrankenhäuser (60 Indikatoren) ein. Sie sieht eine stärkere Ausrichtung auf feste Maßstäbe vor und stärkt die Versorgung schwerer Fälle sowie die Rolle der Krankenhäuser als regionale Versorgungszentren.
@@ -132,3 +134,6 @@ Nach der Verwaltungsvorschrift des Ministeriums für Gesundheit und Wohlfahrt ka
 ## Diese Seite zitieren
 
 Mimirwiki. "Bewertung der Krankenhausqualität in Südkorea." Version a9b9b1aa, 2026-12-03. https://mimirwiki.com/de/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/de/wiki/korea-hospital-quality-assessment)

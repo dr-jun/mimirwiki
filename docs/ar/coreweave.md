@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/coreweave](https://mimirwiki.com/ar/wiki/coreweave)
+
 # CoreWeave
 
 > تُعد CoreWeave مزودًا بارزًا من الجيل الجديد للخدمات السحابية المتخصصة في الذكاء الاصطناعي، وتجمع بين عناقيد NVIDIA من أجيال Hopper وBlackwell وVera Rubin وبرمجيات Kubernetes وSlurm وCoreWeave Forge. وفي الربع الثالث من 2026، المنتهي في 30 سبتمبر، أعلنت إيرادات قدرها 3.7 مليارات دولار، بزيادة سنوية قدرها 168%، ودخلًا تشغيليًا معدلًا قدره 379 مليون دولار، وإيرادات متعاقدًا عليها لم تُسجَّل بعد بنحو 133 مليار دولار، وقدرة كهربائية قيد التشغيل تجاوزت 1.7 غيغاواط. ويعتمد توسعها كثيف رأس المال على القروض المضمونة والدفعات المقدمة من العملاء والتدفقات النقدية التشغيلية.
@@ -112,3 +114,6 @@ CoreWeave مزود للخدمات السحابية المتخصصة في الذ�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "CoreWeave." الإصدار 9d6a41e0, 2026-12-07. https://mimirwiki.com/ar/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/coreweave](https://mimirwiki.com/ar/wiki/coreweave)

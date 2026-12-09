@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ja/wiki/us-international-trade-in-goods-and-services)
+
 # 米国の財・サービス国際貿易
 
 > 「米国の財・サービス国際貿易」は、米国国勢調査局と米国経済分析局が、国際収支ベースの財貿易とサービス貿易を合わせて公表する月次報告である。2026年12月8日公表の同年10月分では、貿易赤字が157億ドル拡大して1,203億ドルとなった。輸出は3,314億ドル、輸入は4,516億ドルで、財の赤字1,503億ドルをサービスの黒字300億ドルが一部相殺した。
@@ -124,3 +126,6 @@ BEAと米国国勢調査局による2026年11月分の共同公表は、2027年1
 ## このページを引用する
 
 Mimirwiki. "米国の財・サービス国際貿易." 版 058b93d1, 2026-12-08. https://mimirwiki.com/ja/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ja/wiki/us-international-trade-in-goods-and-services)

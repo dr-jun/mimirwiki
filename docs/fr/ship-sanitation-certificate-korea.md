@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea)
+
 # Certificat de contrôle sanitaire des navires en Corée du Sud
 
 > En Corée du Sud, la KDCA délivre le certificat sanitaire de navire (SSC), valable six mois, en vertu de l’article 27 de la loi sur la quarantaine et du Règlement sanitaire international de l’OMS. Depuis le 1er décembre 2026, le régime normalisé prévoit l’examen préalable de 3 à 8 types de documents selon le navire et une inspection de 58 points répartis en 9 domaines. Un nouveau certificat peut être demandé lorsque le certificat en cours reste valable moins de trois mois.
@@ -125,3 +127,6 @@ Les deux types de certificats sont valables six mois en vertu de l’article 27 
 ## Citer cette page
 
 Mimirwiki. "Certificat de contrôle sanitaire des navires en Corée du Sud." Version ca86715e, 2026-12-01. https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea)

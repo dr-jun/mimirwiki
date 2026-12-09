@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/federal-open-market-committee](https://mimirwiki.com/ko/wiki/federal-open-market-committee)
+
 # 연방공개시장위원회 (FOMC)
 
 > 연방공개시장위원회(FOMC)는 미국 연방준비제도 내에서 공개시장운영을 지휘하고 연방기금금리 목표 범위를 정하는 12인 위원회이다. 연 8회 정례 회의를 개최하며 의회가 부여한 최대 고용, 물가 안정, 적정 장기금리 목표를 달성하기 위해 통화정책을 운용한다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "연방공개시장위원회 (FOMC)." 버전 3ce16f04, 2026-12-07. https://mimirwiki.com/ko/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/federal-open-market-committee](https://mimirwiki.com/ko/wiki/federal-open-market-committee)

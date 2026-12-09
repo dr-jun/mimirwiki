@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/western-digital
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/western-digital](https://mimirwiki.com/it/wiki/western-digital)
+
 # Western Digital
 
 > Western Digital Corporation (Nasdaq: WDC) è un produttore di San Jose di dischi rigidi ad alta capacità per data center che utilizza tecnologie UltraSMR, ePMR, OptiNAND e HelioSeal in unità fino a 30TB (Ultrastar DC HC690). Nel Q1 FY27 (chiuso il 2 ottobre 2026), i ricavi sono cresciuti del 55% su base annua a 4,381 miliardi di dollari, con 1,38 miliardi di dollari di flusso di cassa libero e un dividendo trimestrale di 0,175 dollari.
@@ -121,3 +123,6 @@ Western Digital ha annunciato il 16 novembre 2026 che la dirigenza avrebbe parte
 ## Cita questa pagina
 
 Mimirwiki. "Western Digital." Versione c0e3cdb5, 2026-12-01. https://mimirwiki.com/it/wiki/western-digital
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/western-digital](https://mimirwiki.com/it/wiki/western-digital)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/exoplanet-transit-method](https://mimirwiki.com/ar/wiki/exoplanet-transit-method)
+
 # طريقة العبور للكواكب الخارجية
 
 > طريقة العبور للكواكب الخارجية تكشف الكواكب المرشحة خارج المجموعة الشمسية بقياس الانخفاضات الدورية في سطوع النجم عندما يمر كوكب يدور حوله أمامه. تعتمد عليها بعثات كبلر وTESS التابعة لناسا، وتحتاج إشارات العبور إلى تحليل متابعة لاستبعاد الإنذارات الكاذبة؛ وفي نوفمبر 2026 أفادت OpenAI بأن عمليات بحث لهواة رصدت أكثر من 200 إشارة من كبلر و49 مرشحاً في بحث منفصل.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "طريقة العبور للكواكب الخارجية." الإصدار 4508f500, 2026-11-28. https://mimirwiki.com/ar/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/exoplanet-transit-method](https://mimirwiki.com/ar/wiki/exoplanet-transit-method)

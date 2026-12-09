@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/fda-baa-program](https://mimirwiki.com/ru/wiki/fda-baa-program)
+
 # Открытое объявление FDA о приёме исследовательских предложений (Broad Agency Announcement)
 
 > В рамках BAA Управление по контролю за продуктами питания и лекарственными средствами США заключает на конкурсной основе контракты с компаниями, университетами и исследовательскими организациями на фундаментальные и прикладные исследования и разработки в области регуляторной науки. Предложения проходят экспертную или научную оценку по FAR 35.016. На 8 декабря 2026 года, 13:00 по восточному стандартному времени США (EST), FDA назначило информационную сессию о приоритетах своих центров и порядке подачи заявок на 2027 финансовый год.
@@ -124,3 +126,6 @@ FDA назначило информационную сессию по BAA на 2
 ## Цитировать эту страницу
 
 Mimirwiki. "Открытое объявление FDA о приёме исследовательских предложений (Broad Agency Announcement)." Версия a07569ed, 2026-12-08. https://mimirwiki.com/ru/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/fda-baa-program](https://mimirwiki.com/ru/wiki/fda-baa-program)

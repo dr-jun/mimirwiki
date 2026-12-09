@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act)
+
 # Règlement européen sur l’accélération industrielle
 
 > Proposé par la Commission européenne le 4 mars 2026, le règlement européen sur l’accélération industrielle (IAA) vise à porter la part de l’industrie manufacturière à 20 % du PIB de l’UE d’ici 2035. Il prévoit des critères de fabrication dans l’UE et de faibles émissions de carbone pour les marchés publics et les subventions dans l’acier, le ciment, l’aluminium, l’automobile et les technologies propres. Au 3 décembre 2026, les États membres restaient divisés sur l’admissibilité des pays tiers pour les véhicules électriques et leurs composants.
@@ -124,3 +126,6 @@ Dans son étude préliminaire au 2 décembre 2026, l’ACEA a estimé que l’IA
 ## Citer cette page
 
 Mimirwiki. "Règlement européen sur l’accélération industrielle." Version 54b09876, 2026-12-04. https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act)

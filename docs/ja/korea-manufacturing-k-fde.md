@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ja/wiki/korea-manufacturing-k-fde)
+
 # 韓国の製造業向けK-FDE構想
 
 > 韓国の製造業向けK-FDE（Korean Forward Deployed Engineer）構想は、産業通商資源部（MOTIR）が2026年12月3日に発表した産業人材政策である。産業のAI化を加速するため、2027年から毎年約5,000人、2030年までに計2万人の製造業向けAI専門人材を育成し、そのうち1万人超を同年までに製造現場に配置する計画である。
@@ -119,3 +121,6 @@ K-FDEは、工場の製造現場に配置される製造業向けのAI専門人�
 ## このページを引用する
 
 Mimirwiki. "韓国の製造業向けK-FDE構想." 版 1d22cd90, 2026-12-04. https://mimirwiki.com/ja/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ja/wiki/korea-manufacturing-k-fde)

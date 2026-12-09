@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/caitlin-clark](https://mimirwiki.com/de/wiki/caitlin-clark)
+
 # Caitlin Clark
 
 > Caitlin Clark ist eine US-amerikanische Basketballspielerin und Guard der Indiana Fever in der WNBA. Im Februar 2024 brach sie für die University of Iowa den Karriererekord für erzielte Punkte im NCAA-Frauenbasketball. In der WNBA-Saison 2026 erzielte sie in 40 Spielen der regulären Saison durchschnittlich 22,3 Punkte und 8,3 Assists pro Spiel und wurde in das All-WNBA First Team gewählt.
@@ -118,3 +120,6 @@ Ja. Die WNBA gab am 24. Oktober 2026 offiziell bekannt, dass Caitlin Clark in da
 ## Diese Seite zitieren
 
 Mimirwiki. "Caitlin Clark." Version 7fe819b8, 2026-12-03. https://mimirwiki.com/de/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/caitlin-clark](https://mimirwiki.com/de/wiki/caitlin-clark)

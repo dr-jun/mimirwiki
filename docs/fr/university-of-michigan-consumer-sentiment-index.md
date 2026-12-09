@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index)
+
 # Indice de confiance des consommateurs de l’université du Michigan
 
 > L’indice de confiance des consommateurs de l’université du Michigan (ICS) mesure chaque mois la confiance des ménages américains à partir d’une enquête menée depuis 1946 par le Centre de recherche sur les enquêtes de l’université. Les résultats préliminaires et définitifs présentent l’indice global, les sous-indices de la situation économique actuelle et des anticipations des consommateurs, ainsi que les anticipations d’inflation. Un graphique publié le 4 décembre 2026 montre une hausse de la confiance en décembre, à un niveau toujours inférieur à ceux de janvier et février 2026.
@@ -126,3 +128,6 @@ Oui. Les publications mensuelles présentent les anticipations d’inflation des
 ## Citer cette page
 
 Mimirwiki. "Indice de confiance des consommateurs de l’université du Michigan." Version ebc5a339, 2026-12-05. https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index)

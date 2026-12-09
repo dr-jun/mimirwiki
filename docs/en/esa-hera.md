@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/esa-hera](https://mimirwiki.com/wiki/esa-hera)
+
 # ESA Hera
 
 > ESA Hera is the European Space Agency spacecraft that arrived at the Didymos-Dimorphos binary asteroid system in October 2026 to study the aftermath of NASA's September 2022 DART impact. Initial imagery published on November 25, 2026, revealed a stadium-sized crater across one flattened face of Dimorphos, chaotic tumbling, and hundreds of orbiting boulders.
@@ -125,3 +127,6 @@ According to DLR and IAC comparisons of pre-impact DART images and Hera AFC imag
 ## Cite this page
 
 Mimirwiki. "ESA Hera." Version 3a748701, 2026-11-26. https://mimirwiki.com/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/wiki/esa-hera](https://mimirwiki.com/wiki/esa-hera)

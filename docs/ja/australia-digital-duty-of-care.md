@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ja/wiki/australia-digital-duty-of-care)
+
 # オーストラリアのデジタル注意義務（Digital Duty of Care）
 
 > オーストラリアのデジタル注意義務は、2026年オンライン安全改正（デジタル注意義務）法案に基づいて制定された法定の枠組みであり、2026年11月25日に議会で可決された。オンラインプラットフォーム、アプリ、ゲーム、AIチャットボットに対し、利用者への深刻な危害を事前に軽減することを求める。違反には世界年間売上高の5%までの制裁金が科され、国王裁可後には12か月の移行期間が設けられている。
@@ -117,3 +119,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "オーストラリアのデジタル注意義務（Digital Duty of Care）." 版 cb24e896, 2026-11-28. https://mimirwiki.com/ja/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ja/wiki/australia-digital-duty-of-care)

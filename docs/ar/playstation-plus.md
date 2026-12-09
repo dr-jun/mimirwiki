@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/playstation-plus](https://mimirwiki.com/ar/wiki/playstation-plus)
+
 # بلايستيشن بلس (PlayStation Plus)
 
 > بلايستيشن بلس خدمة الاشتراك من Sony ذات المستويات الثلاثة (Essential وExtra وPremium). ألعاب ديسمبر 2026 الشهرية لجميع المستويات هي Tony Hawk's Pro Skater 3+4 وDragon Ball Xenoverse 2 وAmnesia: The Bunker، ويمكن المطالبة بها من 2026-12-01 حتى 2027-01-04، بينما تبقى ألعاب نوفمبر الشهرية متاحة حتى 2026-11-30.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بلايستيشن بلس (PlayStation Plus)." الإصدار 1974628a, 2026-11-25. https://mimirwiki.com/ar/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/playstation-plus](https://mimirwiki.com/ar/wiki/playstation-plus)

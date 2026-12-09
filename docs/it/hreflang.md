@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hreflang
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/hreflang](https://mimirwiki.com/it/wiki/hreflang)
+
 # hreflang
 
 > hreflang è un attributo HTML e un parametro dei collegamenti che identifica la lingua e, facoltativamente, la regione di una risorsa collegata tramite i tag BCP 47 della RFC 5646. I siti pubblicano le annotazioni tramite elementi HTML link, intestazioni HTTP Link o sitemap XML affinché la Ricerca Google possa mostrare agli utenti la versione localizzata corrispondente.
@@ -190,3 +192,6 @@ I tag di lingua seguono il BCP 47 dell'IETF (RFC 5646) e combinano sottotag dell
 ## Cita questa pagina
 
 Mimirwiki. "hreflang." Versione 5e1ca236, 2026-11-23. https://mimirwiki.com/it/wiki/hreflang
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/hreflang](https://mimirwiki.com/it/wiki/hreflang)

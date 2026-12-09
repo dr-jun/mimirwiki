@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-tariff-quota-system](https://mimirwiki.com/fr/wiki/korea-tariff-quota-system)
+
 # Système sud-coréen de contingents tarifaires
 
 > En vertu de l’article 71 de la loi douanière, la Corée du Sud peut abaisser ou relever par décret présidentiel les droits à l’importation de 40 points de pourcentage au maximum pour une durée déterminée. Le dispositif peut s’appliquer à toutes les importations d’un produit ou être plafonné, auquel cas une recommandation ministérielle est requise. Le 2 décembre 2026, le gouvernement a présenté un projet pour 2027 prévoyant 927,8 milliards de wons d’allègements sur 88 produits industriels ou de première nécessité à compter du 1er janvier 2027, ainsi que l’exclusion des contrevenants du dispositif de recommandation pendant trois ans au maximum.
@@ -126,3 +128,6 @@ En vertu de l’article 71 de la loi douanière, le gouvernement peut abaisser o
 ## Citer cette page
 
 Mimirwiki. "Système sud-coréen de contingents tarifaires." Version 419a5040, 2026-12-06. https://mimirwiki.com/fr/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-tariff-quota-system](https://mimirwiki.com/fr/wiki/korea-tariff-quota-system)

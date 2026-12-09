@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/legged-robots](https://mimirwiki.com/fr/wiki/legged-robots)
+
 # Robots à pattes
 
 > Les robots à pattes sont des robots mobiles se déplaçant avec des membres articulés, incluant les humanoïdes bipèdes, les quadrupèdes et les hybrides roues-pattes. Le 30 novembre 2026, le MOFCOM et les douanes chinoises ont publié l'Avis n° 63 (effectif le 29 décembre 2026) imposant des contrôles à l'exportation à double usage sur les robots à pattes et roues-pattes haute performance (2B905.a), les articulations intégrées à couple élevé (2B905.b) et les logiciels et technologies spécialisés (2D905, 2E905), tout en exemptant de 2B905.a les robots unipèdes ou bipèdes non reconfigurables.
@@ -118,3 +120,6 @@ Publié le 30 novembre 2026 par le ministère du Commerce et l'Administration g�
 ## Citer cette page
 
 Mimirwiki. "Robots à pattes." Version e9db5813, 2026-12-01. https://mimirwiki.com/fr/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/legged-robots](https://mimirwiki.com/fr/wiki/legged-robots)

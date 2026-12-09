@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/wind-advisory](https://mimirwiki.com/ko/wiki/wind-advisory)
+
 # 강풍주의보 (Wind Advisory)
 
 > 강풍주의보(Wind Advisory)는 차고가 높은 차량의 운전이 어려워지고 야외 물건이 날아갈 수 있는 강풍에 발령되며, 강풍경보(High Wind Warning)는 나무·전선·소형 구조물 피해를 일으킬 수 있는 더 강한 바람(통상 지속풍 40마일 이상 또는 돌풍 58마일 이상)에 발령된다.
@@ -109,3 +111,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "강풍주의보 (Wind Advisory)." 버전 8a93523e, 2026-11-25. https://mimirwiki.com/ko/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/wind-advisory](https://mimirwiki.com/ko/wiki/wind-advisory)

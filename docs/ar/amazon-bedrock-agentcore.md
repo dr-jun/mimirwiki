@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/amazon-bedrock-agentcore
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore)
+
 # Amazon Bedrock AgentCore
 
 > توفر منصة Amazon Bedrock AgentCore المُدارة من AWS بيئة لتشغيل وكلاء الذكاء الاصطناعي، وإمكانات لإنفاذ السياسات والمراقبة والتقييم. وبعد اعتماد بيئة التشغيل من الجيل التالي افتراضيًا في 12 نوفمبر 2026، أعلنت AWS في مؤتمر re:Invent يوم 1 ديسمبر 2026 عن تحديثات رئيسية أتاحت الاطلاع على تكاليف كل وكيل ومجموعة من الوكلاء، وإجراء تقييمات بتكلفة أقل، ودمج ضوابط الحماية من جهات خارجية في AgentCore Policy. وتُحتسب رسوم ميزات AgentCore التشغيلية منفصلة عن رسوم الاستدلال بالنماذج الأساسية، وفقًا لوثائق تسعير AWS.
@@ -115,3 +117,6 @@ Amazon Bedrock AgentCore منصة تديرها أمازون ويب سيرفيس�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Amazon Bedrock AgentCore." الإصدار aeb2a7bc, 2026-12-05. https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore)

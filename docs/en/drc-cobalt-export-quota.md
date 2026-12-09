@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/drc-cobalt-export-quota](https://mimirwiki.com/wiki/drc-cobalt-export-quota)
+
 # DRC Cobalt Export Quota
 
 > After imposing a temporary cobalt export ban in February 2025 (extended in June 2025), the DRC introduced an export quota system in October 2025 capping 2026 and 2027 annual exports at 96,600 metric tons (87,000 tons allocated and 9,600 tons for a government stockpile). Citing a sustained cobalt price drop since mid-2026, ARECOMS adopted Decision No. 002/ARECOMS/2026 on November 9 and announced in Communique No. 2026/004 on November 23 a blanket suspension of all cobalt exports effective November 30, 2026, freezing unused quotas and scheduling a four-month review in late March 2027.
@@ -123,3 +125,6 @@ ARECOMS cited a sustained decline in international cobalt prices since mid-2026,
 ## Cite this page
 
 Mimirwiki. "DRC Cobalt Export Quota." Version 2f1d0a40, 2026-12-02. https://mimirwiki.com/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/wiki/drc-cobalt-export-quota](https://mimirwiki.com/wiki/drc-cobalt-export-quota)

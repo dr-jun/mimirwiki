@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai-codex
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/openai-codex](https://mimirwiki.com/ru/wiki/openai-codex)
+
 # OpenAI Codex
 
 > OpenAI Codex включает Codex CLI, инструменты для работы в IDE и настольном приложении ChatGPT, а также удалённые рабочие среды Codex Cloud. Codex представили в мае 2025 года, а в октябре он стал общедоступным. Агент выполняет задачи по написанию и отладке кода и подготовке запросов на слияние в изолированных средах. В Codex Cloud запущенные приложения можно проверять в облачном браузере и на облачном рабочем столе без локальной установки Playwright.
@@ -130,3 +132,6 @@ Codex Cloud может работать без репозитория в окр�
 ## Цитировать эту страницу
 
 Mimirwiki. "OpenAI Codex." Версия 41520ce1, 2026-12-03. https://mimirwiki.com/ru/wiki/openai-codex
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/openai-codex](https://mimirwiki.com/ru/wiki/openai-codex)

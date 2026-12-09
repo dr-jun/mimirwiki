@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dumfries-house-principles](https://mimirwiki.com/hi/wiki/dumfries-house-principles)
+
 # एआई पर डम्फ्रीज़ हाउस के सिद्धांत
 
 > कृत्रिम बुद्धिमत्ता पर डम्फ्रीज़ हाउस के दस स्वैच्छिक, गैर-बाध्यकारी सिद्धांत द डिचली फ़ाउंडेशन ने 4 दिसंबर 2026 को प्रकाशित किए। इस अवसर पर राजा चार्ल्स तृतीय ने बकिंघम पैलेस में एक स्वागत समारोह की मेज़बानी की। ये सिद्धांत 17 सितंबर 2026 को स्कॉटलैंड के डम्फ्रीज़ हाउस में हुए एआई शिखर सम्मेलन से निकले। इनमें अत्याधुनिक एआई के विकास में विवेक, डिज़ाइन के स्तर पर सुरक्षा, ईमानदारी और पारदर्शिता, अत्यंत गंभीर परिणामों वाले मामलों में मानवीय जवाबदेही और एआई के लाभों व भार का न्यायसंगत बँटवारा शामिल है।
@@ -117,3 +119,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एआई पर डम्फ्रीज़ हाउस के सिद्धांत." संस्करण 7ad1f996, 2026-12-05. https://mimirwiki.com/hi/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dumfries-house-principles](https://mimirwiki.com/hi/wiki/dumfries-house-principles)

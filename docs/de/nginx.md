@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nginx
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/nginx](https://mimirwiki.com/de/wiki/nginx)
+
 # nginx
 
 > Stand 23. November 2026 sind nginx 1.31.10 (Mainline, veröffentlicht am 23. November) und 1.30.8 (Stable) die aktuellen Open-Source-Versionen. Sie beheben CVE-2026-132779, eine Schwachstelle mittleren Schweregrads, durch die ein Client bei Verwendung von `ssl_early_data` mit TLS 1.3 eine übermäßige CPU-Auslastung verursachen konnte. Die Vorgängerversionen 1.31.9 und 1.30.7 vom 18. November behoben zehn Schwachstellen, von denen neun den Stable-Zweig betrafen. Dazu gehörten CVE-2026-123007, ein seit nginx 1.9.5 bestehender Ganzzahlunterlauf mit Heap-Pufferüberlauf in der HTTP/2-Flusskontrolle, und CVE-2026-123633, ein Use-after-free im HTTP/2-Upstream-Proxy. Beide ermöglichten die Remote-Codeausführung ohne Authentifizierung und wurden mit CVSS v4.0 9,2 (kritisch) beziehungsweise CVSS v3.1 8,1 (hoch) bewertet.
@@ -142,3 +144,6 @@ Nur ein Update auf nginx 1.31.10 oder höher beziehungsweise 1.30.8 oder höher 
 ## Diese Seite zitieren
 
 Mimirwiki. "nginx." Version 6c211448, 2026-11-23. https://mimirwiki.com/de/wiki/nginx
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/nginx](https://mimirwiki.com/de/wiki/nginx)

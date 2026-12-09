@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/geminid-meteor-shower](https://mimirwiki.com/fr/wiki/geminid-meteor-shower)
+
 # Pluie de météores des Géminides
 
 > Les Géminides (004 GEM) sont une pluie annuelle de météores de la mi-décembre, issue de (3200) Phaéton, un astéroïde ou une comète rocheuse. Leurs météores atteignent 35 km/s. Pour 2026, l’IMO prévoit un maximum étalé sans clair de lune, centré sur le 14 décembre à 14 h 00 TU, avec un taux horaire zénithal théorique de 150. La NASA estime que 40 à 50 météores par heure sont visibles dans les conditions habituelles d’observation sous un ciel sombre.
@@ -117,3 +119,6 @@ Le taux horaire zénithal est un maximum théorique qui suppose un ciel parfaite
 ## Citer cette page
 
 Mimirwiki. "Pluie de météores des Géminides." Version 76f9e27d, 2026-11-30. https://mimirwiki.com/fr/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/geminid-meteor-shower](https://mimirwiki.com/fr/wiki/geminid-meteor-shower)

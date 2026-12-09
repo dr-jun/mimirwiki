@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/metop-sg-b1](https://mimirwiki.com/zh/wiki/metop-sg-b1)
+
 # Metop-SG B1
 
 > Metop-SG B1 是 EPS-SG 计划的欧洲极轨气象卫星，由空中客车防务与航天公司为欧洲空间局研制，欧洲气象卫星应用组织负责运营。它搭载五台仪器，与 Metop-SG A1 互补观测风场、降水、土壤湿度、冰云和海冰。按阿丽亚娜航天公司的计划，卫星将于 2026 年 12 月 17 日从库鲁搭乘阿丽亚娜 62 型火箭发射（VA272 任务）。
@@ -122,3 +124,6 @@ Metop-SG B1 搭载五台仪器，与 Metop-SG A1 协同观测风场、降水、�
 ## 引用本页
 
 Mimirwiki. "Metop-SG B1." 版本 d3d12fb8, 2026-12-03. https://mimirwiki.com/zh/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/metop-sg-b1](https://mimirwiki.com/zh/wiki/metop-sg-b1)

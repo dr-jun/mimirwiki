@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nppes-npi-registry
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/nppes-npi-registry](https://mimirwiki.com/hi/wiki/nppes-npi-registry)
+
 # NPPES और राष्ट्रीय प्रदाता पहचानकर्ता (National Provider Identifier, NPI)
 
 > NPPES, अमेरिका के Centers for Medicare & Medicaid Services (CMS) की वह प्रणाली है जो राष्ट्रीय प्रदाता पहचानकर्ता (NPI) आवंटित करती है, जो स्वास्थ्य सेवा प्रदाताओं के लिए HIPAA मानक के 10 अंकों के पहचानकर्ता हैं। इसका सार्वजनिक डेटा NPI Registry में खोजा जा सकता है, केवल-पढ़ने योग्य API से पूछा जा सकता है और मासिक तथा साप्ताहिक फ़ाइलों के रूप में डाउनलोड किया जा सकता है। NPI यह पुष्टि नहीं करता कि कोई प्रदाता लाइसेंसधारी या क्रेडेंशियल-प्राप्त है।
@@ -191,3 +193,6 @@ CMS NPI Registry को प्रतिदिन अपडेट होने �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "NPPES और राष्ट्रीय प्रदाता पहचानकर्ता (National Provider Identifier, NPI)." संस्करण 71523354, 2026-11-24. https://mimirwiki.com/hi/wiki/nppes-npi-registry
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/nppes-npi-registry](https://mimirwiki.com/hi/wiki/nppes-npi-registry)

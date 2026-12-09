@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cemdisiran](https://mimirwiki.com/ja/wiki/cemdisiran)
+
 # Cemdisiran（Livsayis）
 
 > 2026年11月18日、米国食品医薬品局（FDA）は、抗アセチルコリン受容体（AChR）抗体陽性の成人全身型重症筋無力症（gMG）の治療薬として、Livsayis（cemdisiran、NDA 221251）を優先審査の下で承認した。これにより、同剤はgMGに対する初のFDA承認siRNA治療薬となるとともに、アルナイラムのRNAiプラットフォームに由来する7番目のFDA承認医薬品となった。この承認は第3相NIMBLE試験（NCT05070858）の結果に基づくものであり、cemdisiran 600 mgの12週間ごと単剤投与は、24週時点のMG-ADL総スコアをプラセボ補正で2.3点低下させた（p = 0.0005）。補体阻害により髄膜炎菌（Neisseria meningitidis）への易感染性が高まるため、Livsayisには重篤な髄膜炎菌感染症に関する枠組み警告（Boxed Warning）が付されており、制限付き流通プログラムであるLivsayis REMSを通じてのみ調剤される。
@@ -139,3 +141,6 @@ Cemdisiranはアルナイラム・ファーマシューティカルズが創製�
 ## このページを引用する
 
 Mimirwiki. "Cemdisiran（Livsayis）." 版 c2d1da19, 2026-11-25. https://mimirwiki.com/ja/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cemdisiran](https://mimirwiki.com/ja/wiki/cemdisiran)

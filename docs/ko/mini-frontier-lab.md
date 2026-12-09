@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mini-frontier-lab](https://mimirwiki.com/ko/wiki/mini-frontier-lab)
+
 # 미니 프런티어 랩 (Mini-Frontier-Lab)
 
 > 미니 프런티어 랩(Mini-Frontier-Lab)은 메타와 대학 공동연구진이 2026년 12월 공개한 대형언어모델(LLM) 연구 자동화 벤치마크이다. 8-GPU 노드에서 수행하는 29개 개별 과제와 무작위 가중치부터 챗 모델까지 5개 단계를 잇는 연속 시험을 포함하며, 연구진 평가에서 8개 프런티어 모델의 최고 단일 시도(pass@1) 전문가 기준 달성률은 3.4%였다.
@@ -118,3 +120,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미니 프런티어 랩 (Mini-Frontier-Lab)." 버전 200e2851, 2026-12-07. https://mimirwiki.com/ko/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mini-frontier-lab](https://mimirwiki.com/ko/wiki/mini-frontier-lab)

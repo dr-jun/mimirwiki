@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aws-ai-factories](https://mimirwiki.com/ko/wiki/aws-ai-factories)
+
 # AWS AI 팩토리 (AWS AI Factories)
 
 > AWS AI 팩토리(AWS AI Factories)는 고객의 자체 데이터센터 내부에 AWS가 전용 AI 하드웨어와 클라우드 서비스를 직접 설치·운영하는 관리형 인프라 서비스이다. 고객은 공간·전력·냉각을 제공하고 AWS가 Trainium·NVIDIA GPU 클러스터와 Amazon Bedrock을 운영한다. 2026년 12월 2일 Anthropic Claude와 OpenAI 모델의 온프레미스 추론 지원이 추가되었다.
@@ -142,3 +144,6 @@ AWS는 데이터센터 준비 및 인계 후 약 3~6개월이 걸린다고 안�
 ## 이 문서 인용하기
 
 Mimirwiki. "AWS AI 팩토리 (AWS AI Factories)." 버전 219293a0, 2026-12-03. https://mimirwiki.com/ko/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aws-ai-factories](https://mimirwiki.com/ko/wiki/aws-ai-factories)

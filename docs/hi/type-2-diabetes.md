@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/type-2-diabetes](https://mimirwiki.com/hi/wiki/type-2-diabetes)
+
 # टाइप 2 मधुमेह
 
 > टाइप 2 मधुमेह एक दीर्घकालिक चयापचयी रोग है, जिसमें इंसुलिन प्रतिरोध और इंसुलिन की सापेक्ष कमी के कारण रक्त में ग्लूकोज़ का स्तर लगातार बढ़ा रहता है। दुनिया भर में मधुमेह के अधिकांश मामले इसी प्रकार के हैं। यह अक्सर शुरुआती लक्षणों के बिना धीरे-धीरे विकसित होता है। इसका निदान रक्त जाँच से किया जाता है (A1C ≥ 6.5%, खाली पेट रक्त ग्लूकोज़ ≥ 126 mg/dL या 2 घंटे का OGTT ≥ 200 mg/dL)।
@@ -136,3 +138,6 @@ CDC के सीमा मानों के अनुसार, A1C 6.5% य�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "टाइप 2 मधुमेह." संस्करण 4c62277f, 2026-11-30. https://mimirwiki.com/hi/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/type-2-diabetes](https://mimirwiki.com/hi/wiki/type-2-diabetes)

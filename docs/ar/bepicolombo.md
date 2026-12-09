@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/bepicolombo](https://mimirwiki.com/ar/wiki/bepicolombo)
+
 # بيبي كولومبو
 
 > بيبي كولومبو مهمة مشتركة بين ESA وJAXA دخلت مدار عطارد في 2026-11-21 بالتوقيت العالمي المنسق بعد رحلة عبور استغرقت ثماني سنوات. تدرس المركبة MPO التابعة لـ ESA الكوكب نفسه، بينما تبحث المركبة Mio التابعة لـ JAXA في الغلاف المغناطيسي لعطارد. ورغم توقف المحركات مبكرا أثناء إدخال المدار، فإن المركبتين بحالة سليمة، ولا يزال موعد فصل Mio محددا في 2026-12-10 بالتوقيت الياباني.
@@ -110,3 +112,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بيبي كولومبو." الإصدار 94b43131, 2026-11-26. https://mimirwiki.com/ar/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/bepicolombo](https://mimirwiki.com/ar/wiki/bepicolombo)

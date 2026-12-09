@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/it/wiki/korea-cardiac-arrest-survey)
+
 # Indagine nazionale sull'arresto cardiaco improvviso in Corea del Sud
 
 > L'indagine è un programma nazionale di sorveglianza avviato nel 2008 dalla KDCA e dall'Agenzia nazionale dei vigili del fuoco per monitorare gli esiti dell'arresto cardiaco extraospedaliero. Le statistiche del 2025, pubblicate il 3 dicembre 2026, riportano 31.764 casi (62,3 ogni 100.000 abitanti), un tasso di sopravvivenza record del 9,5%, un tasso di recupero della funzione cerebrale del 6,4% e una quota di rianimazione cardiopolmonare praticata dagli astanti del 33,8%.
@@ -133,3 +135,6 @@ Nel 2025, il 65,8% dei casi si è verificato in luoghi non pubblici e il 47,1% d
 ## Cita questa pagina
 
 Mimirwiki. "Indagine nazionale sull'arresto cardiaco improvviso in Corea del Sud." Versione cbb7b320, 2026-12-04. https://mimirwiki.com/it/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/it/wiki/korea-cardiac-arrest-survey)

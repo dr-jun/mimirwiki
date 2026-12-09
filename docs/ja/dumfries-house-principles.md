@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dumfries-house-principles](https://mimirwiki.com/ja/wiki/dumfries-house-principles)
+
 # AIに関するダンフリース・ハウス原則
 
 > 人工知能に関するダンフリース・ハウス原則は、ディッチリー財団が2026年12月4日に公表した、法的拘束力のない10項目の自主的な指針である。2026年9月17日にスコットランドのダンフリース・ハウスで開かれたAI首脳会合に端を発し、チャールズ3世がバッキンガム宮殿で主催したレセプションで公表が記念された。最先端のAI開発における慎重さ、設計段階からの安全性・誠実さ・透明性、極めて重大な局面での人間の説明責任、AIの恩恵と負担の公平な分配を重視する。
@@ -117,3 +119,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "AIに関するダンフリース・ハウス原則." 版 50822a9f, 2026-12-05. https://mimirwiki.com/ja/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dumfries-house-principles](https://mimirwiki.com/ja/wiki/dumfries-house-principles)

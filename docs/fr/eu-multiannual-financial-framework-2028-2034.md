@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/fr/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # Cadre financier pluriannuel de l’Union européenne pour 2028-2034
 
 > La Commission européenne a proposé le CFP 2028-2034 le 16 juillet 2025 (COM(2025) 571 final) pour succéder au budget à long terme 2021-2027. Son adoption requiert l’unanimité des États membres au Conseil et l’approbation du Parlement européen. À l’issue de la réunion extraordinaire du Conseil européen des 26 et 27 novembre 2026, Ursula von der Leyen, présidente de la Commission, a fait état d’avancées sur les nouvelles ressources propres, dont un large soutien à une taxe sur les services numériques, et a souligné qu’un travail important restait à accomplir avant un accord définitif.
@@ -117,3 +119,6 @@ Non. Dans sa déclaration du 27 novembre 2026 à l’issue de la réunion extrao
 ## Citer cette page
 
 Mimirwiki. "Cadre financier pluriannuel de l’Union européenne pour 2028-2034." Version f613ad8b, 2026-11-29. https://mimirwiki.com/fr/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/fr/wiki/eu-multiannual-financial-framework-2028-2034)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aleutian-subduction-zone](https://mimirwiki.com/ko/wiki/aleutian-subduction-zone)
+
 # 알류샨 섭입대 (Aleutian Subduction Zone)
 
 > 알류샨 섭입대는 태평양판과 북아메리카판이 충돌·섭입하며 대규모 지진과 지진해일(쓰나미) 위험이 반복되는 북태평양의 대표적 판 경계다. 2026년 11월 30일 03시 07분 UTC(현지 11월 29일) 미국 지질조사국(USGS)은 알래스카 애투섬 관측소 동남동쪽 295km 해역, 깊이 10km에서 규모 7.4 지진을 관측했다.
@@ -116,3 +118,6 @@ USGS 검토 기록(`aka2026xrhoeg`) 기준 2026년 11월 30일 03시 07분 41초
 ## 이 문서 인용하기
 
 Mimirwiki. "알류샨 섭입대 (Aleutian Subduction Zone)." 버전 e9700f11, 2026-11-30. https://mimirwiki.com/ko/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aleutian-subduction-zone](https://mimirwiki.com/ko/wiki/aleutian-subduction-zone)

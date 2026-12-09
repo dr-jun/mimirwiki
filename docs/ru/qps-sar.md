@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qps-sar
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/qps-sar](https://mimirwiki.com/ru/wiki/qps-sar)
+
 # QPS-SAR
 
 > Спутники QPS-SAR оснащены запатентованной лёгкой раскрываемой параболической антенной диаметром 3,6 м и радиолокатором X-диапазона с частотой 9,6 ГГц. Они наблюдают Землю днём и ночью сквозь облака с разрешением до 0,46 м в режиме Spotlight. После запусков 2026 года, в том числе QPS-SAR-20 и QPS-SAR-19, iQPS планирует довести группировку до 24 спутников к маю 2028 года и расширить её к 2030 году для наблюдений почти в реальном времени со средним интервалом 10 минут.
@@ -121,3 +123,6 @@ QPS-SAR-20 (WADATSUMI-II) был запущен 3 ноября 2026 года п�
 ## Цитировать эту страницу
 
 Mimirwiki. "QPS-SAR." Версия eef0e86a, 2026-11-29. https://mimirwiki.com/ru/wiki/qps-sar
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/qps-sar](https://mimirwiki.com/ru/wiki/qps-sar)

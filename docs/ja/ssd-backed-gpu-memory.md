@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory)
+
 # SSD搭載GPUメモリ拡張
 
 > SSD搭載GPUメモリ拡張は、GPUが高速NVMe SSD上の細粒度データにアクセスできるようにすることで、高帯域幅メモリ（HBM）を超えてGPUの実効メモリを拡張する。2026年11月末、キオクシアとNVIDIAは、NVIDIA GB200 NVL72ラック、144基のKioxia XD8 7.68 TB SSD（生SSD容量は約1.1 PB）、NVIDIA SCADAソフトウェアを用いた概念実証を示し、2兆ベクトルを対象とした。
@@ -121,3 +123,6 @@ NVIDIAのScaled Accelerated Data Access（SCADA）ソフトウェア・ライブ
 ## このページを引用する
 
 Mimirwiki. "SSD搭載GPUメモリ拡張." 版 d9750842, 2026-11-28. https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory)

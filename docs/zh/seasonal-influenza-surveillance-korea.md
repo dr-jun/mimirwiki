@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/zh/wiki/seasonal-influenza-surveillance-korea)
+
 # 韩国季节性流感监测
 
 > 韩国季节性流感监测是由韩国疾病管理厅（KDCA）运营的哨点监测系统，追踪门诊流感样疾病（ILI）率、实验室病毒检出率和哨点医院住院人数。2026年第47周（11月15日至21日），KDCA报告每1000名门诊患者中有41.1例ILI（连续第五周上升），病毒检出率为37.7%，高于第46周的33.1%。
@@ -126,3 +128,6 @@ KDCA报告每1000名门诊患者中有41.1例ILI（高于37.0），病毒检出�
 ## 引用本页
 
 Mimirwiki. "韩国季节性流感监测." 版本 5d7bf477, 2026-11-27. https://mimirwiki.com/zh/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/zh/wiki/seasonal-influenza-surveillance-korea)

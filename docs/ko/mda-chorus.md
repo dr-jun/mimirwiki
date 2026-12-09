@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mda-chorus](https://mimirwiki.com/ko/wiki/mda-chorus)
+
 # MDA 코러스 (MDA CHORUS)
 
 > MDA 코러스는 RADARSAT 프로그램의 기술을 계승한 MDA Space의 차세대 상업 합성개구레이더(SAR) 지구관측 위성군이다. 2026년 12월 4일 미국 케이프커내버럴에서 SpaceX 팰컨 9 로켓으로 C대역·X대역 신규 위성 2기가 발사되어 궤도 분리와 첫 교신에 성공했다. 두 위성은 같은 중경사 궤도와 지상 궤적을 따라 비행하며 광역 탐지(최대 700km)와 25cm급 고해상도 정밀 식별을 연계 수행하며, 2027년 상업 운영 개시를 예상하고 있다.
@@ -127,3 +129,6 @@ MDA Space는 발사에 앞서 2026년 9월 위성 임무 지시부터 지상국�
 ## 이 문서 인용하기
 
 Mimirwiki. "MDA 코러스 (MDA CHORUS)." 버전 f311fe16, 2026-12-06. https://mimirwiki.com/ko/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mda-chorus](https://mimirwiki.com/ko/wiki/mda-chorus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ja/wiki/ship-sanitation-certificate-korea)
+
 # 韓国の船舶衛生証明書
 
 > 韓国の船舶衛生証明書（SSC）は、検疫法第27条とWHOの国際保健規則に基づき、韓国疾病管理庁（KDCA）が発行する有効期間6か月の公的な証明書である。2026年12月1日の本格施行により、船種別の事前書類審査（3～8種類）と9分野58項目の検査が標準化され、新規申請は既存の証明書の残存有効期間が3か月未満の船舶に限られる。
@@ -125,3 +127,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の船舶衛生証明書." 版 e3cfe2c3, 2026-12-01. https://mimirwiki.com/ja/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ja/wiki/ship-sanitation-certificate-korea)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/spacex-starship](https://mimirwiki.com/hi/wiki/spacex-starship)
+
 # स्पेसएक्स स्टारशिप
 
 > 13-14 नवंबर 2026 को स्पेसएक्स ने टेक्सास के Starbase, Boca Chica में Pad 2 से अपने उन्नत Starship V3 रॉकेट (Booster 22 और Ship 42, जिस पर 'Don't Panic' अंकित है) की Integrated Flight Test 15 (IFT-15) पूरी की। सुपर हेवी पर लगे 33 Raptor 3 इंजनों ने प्रक्षेपण के समय 18 मिलियन पाउंड से अधिक थ्रस्ट उत्पन्न किया। IFT-15 ने 26 Starlink V3 उपग्रह तैनात किए और 22 घंटे के मिशन में 14 परिक्रमाएँ पूरी कीं। 14 नवंबर 2026 को 21:20:02 UTC (अपराह्न 4:20 बजे EST) पर प्रक्षेपण टावर की 'chopsticks' भुजाओं ने कक्षीय Starship ऊपरी चरण को पहली बार पकड़ा। इसी दौरान कम ईंधन और GNC निरस्तीकरण के कारण Booster 22 को मेक्सिको की खाड़ी (Gulf of Mexico) में अपतटीय रूप से समुद्र में गिराने की ओर मोड़ दिया गया।
@@ -130,3 +132,6 @@ IFT-15 से पहले स्पेसएक्स ने प्रक्ष
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "स्पेसएक्स स्टारशिप." संस्करण 6cee0ce6, 2026-11-23. https://mimirwiki.com/hi/wiki/spacex-starship
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/spacex-starship](https://mimirwiki.com/hi/wiki/spacex-starship)

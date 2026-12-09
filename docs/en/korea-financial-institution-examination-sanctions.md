@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/wiki/korea-financial-institution-examination-sanctions)
+
 # South Korean Financial Institution Examination and Sanctions
 
 > Grounded in the Act on the Establishment, etc. of Financial Services Commission (including Article 38 defining institutions subject to examination), its Enforcement Decree, and the Regulation on Examination and Sanctions of Financial Institutions, South Korea's system governs regular and ad hoc inspections as well as sanction procedures. On November 27, 2026, the FSC and FSS jointly announced a Financial Administration Reform Plan shifting regular examinations toward preventive management evaluation and core vulnerability reviews, extending prior notice for ad hoc inspections to seven business days, and narrowing notice waivers.
@@ -118,3 +120,6 @@ No. The November 27, 2026 release is a policy reform announcement; the finalized
 ## Cite this page
 
 Mimirwiki. "South Korean Financial Institution Examination and Sanctions." Version a5fd77f9, 2026-11-29. https://mimirwiki.com/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/wiki/korea-financial-institution-examination-sanctions)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/chatgpt](https://mimirwiki.com/hi/wiki/chatgpt)
+
 # ChatGPT
 
 > ChatGPT ओपनएआई द्वारा विकसित एक संवादात्मक एआई एप्लिकेशन है, जिसे 30 नवंबर 2022 को लॉन्च किया गया था। 2026-11-23 तक यह चैट, वेब खोज, दस्तावेज़ और स्प्रेडशीट कार्यों के लिए ChatGPT Work, और वेब, डेस्कटॉप व मोबाइल क्लाइंट पर Codex कोडिंग एजेंट को एक साथ जोड़ता है। ओपनएआई Free, Go, Plus, तीन-स्तरीय Pro, Business, Enterprise और Edu योजनाएँ प्रदान करता है।
@@ -209,3 +211,6 @@ ChatGPT संगठनात्मक वर्कस्पेस और व्
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ChatGPT." संस्करण 9d54ad52, 2026-11-28. https://mimirwiki.com/hi/wiki/chatgpt
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/chatgpt](https://mimirwiki.com/hi/wiki/chatgpt)

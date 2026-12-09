@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/uk-construction-pmi](https://mimirwiki.com/wiki/uk-construction-pmi)
+
 # UK Construction PMI
 
 > The S&P Global UK Construction PMI measures the prevailing month-on-month direction of UK construction activity across residential, commercial, and civil engineering work, where 50.0 marks no change, readings above 50 indicate expansion, and readings below 50 indicate contraction. On December 4, 2026, industry coverage reported the November 2026 headline index fell to 43.0 (from 43.6 in October), led by a drop in housebuilding to 33.6. Official ONS output figures measure actual construction volume separately.
@@ -123,3 +125,6 @@ ONS released September and Q3 2026 figures on November 12, 2026, with its next s
 ## Cite this page
 
 Mimirwiki. "UK Construction PMI." Version 62d28a43, 2026-12-06. https://mimirwiki.com/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/wiki/uk-construction-pmi](https://mimirwiki.com/wiki/uk-construction-pmi)

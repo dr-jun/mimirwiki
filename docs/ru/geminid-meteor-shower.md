@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/geminid-meteor-shower](https://mimirwiki.com/ru/wiki/geminid-meteor-shower)
+
 # Метеорный поток Геминиды
 
 > Геминиды (004 GEM) представляют собой ежегодный метеорный поток середины декабря, связанный с астероидом (3200) Фаэтон, возможно, «каменной кометой». Скорость метеоров составляет 35 км/с. По прогнозу IMO, в 2026 году центр продолжительного максимума без лунной засветки приходится на 14 декабря, 14:00 UT. Зенитное часовое число (ZHR) составляет 150, а по оценке NASA, при обычных условиях тёмного неба видны 40–50 метеоров в час.
@@ -117,3 +119,6 @@ ZHR представляет собой теоретический максим�
 ## Цитировать эту страницу
 
 Mimirwiki. "Метеорный поток Геминиды." Версия 6c3a6ecd, 2026-11-30. https://mimirwiki.com/ru/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/geminid-meteor-shower](https://mimirwiki.com/ru/wiki/geminid-meteor-shower)

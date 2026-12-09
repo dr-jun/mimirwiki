@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-climate-stress-testing](https://mimirwiki.com/zh/wiki/korea-climate-stress-testing)
+
 # 韩国气候压力测试
 
 > 韩国气候压力测试由韩国银行（BOK）、韩国金融监督院（FSS）和韩国气象厅（KMA）联合开展。此前的长期测试覆盖2025至2100年，2026年的短期测试则评估39家韩国银行和保险公司在2026至2030年面临的物理风险、转型风险和复合风险。2026年12月4日公布的结果估计，在复合冲击情景下，2028年GDP可能较基准情景低2.5%，通胀率可能高0.96个百分点。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国气候压力测试." 版本 8da949de, 2026-12-05. https://mimirwiki.com/zh/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-climate-stress-testing](https://mimirwiki.com/zh/wiki/korea-climate-stress-testing)

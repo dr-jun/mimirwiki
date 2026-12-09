@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nintendo-switch-2](https://mimirwiki.com/zh/wiki/nintendo-switch-2)
+
 # Nintendo Switch 2
 
 > Nintendo Switch 2 是任天堂推出的混合式掌机兼家用主机，继承原版 Nintendo Switch。在2026年11月6日的半年度报告中，任天堂公布该主机上半年硬件销量为649万台、软件销量为2449万套；同时，美国市场于2026年11月22日至12月5日推出售价499.99美元的 Mario Kart World 套装促销。
@@ -125,3 +127,6 @@ Nintendo Switch 2 是任天堂推出的混合式掌机兼家用主机，继承�
 ## 引用本页
 
 Mimirwiki. "Nintendo Switch 2." 版本 bad0690d, 2026-11-27. https://mimirwiki.com/zh/wiki/nintendo-switch-2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nintendo-switch-2](https://mimirwiki.com/zh/wiki/nintendo-switch-2)

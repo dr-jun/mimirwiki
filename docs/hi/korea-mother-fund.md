@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-mother-fund](https://mimirwiki.com/hi/wiki/korea-mother-fund)
+
 # कोरिया फंड ऑफ फंड्स
 
 > कोरिया फंड ऑफ फंड्स (कोरिया मदर फंड) दक्षिण कोरिया का सरकार समर्थित उद्यम पूँजी कोष है, जिसकी स्थापना 15 जुलाई 2005 को हुई थी। कोरिया वेंचर इन्वेस्टमेंट कॉर्पोरेशन इसका संचालन करता है। मंत्रालय सार्वजनिक पूँजी देने की प्रतिबद्धता करते हैं और कोष उसे सीमित भागीदार के रूप में ऐसे निजी उद्यम पूँजी कोषों में लगाता है जो छोटे व्यवसायों और स्टार्टअप को वित्तपोषित करते हैं।
@@ -125,3 +127,6 @@ FSC के अनुसार, विस्तारित छूट उन व�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया फंड ऑफ फंड्स." संस्करण 3850b90c, 2026-12-07. https://mimirwiki.com/hi/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-mother-fund](https://mimirwiki.com/hi/wiki/korea-mother-fund)

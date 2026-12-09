@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/atlantic-hurricane-season](https://mimirwiki.com/zh/wiki/atlantic-hurricane-season)
+
 # 大西洋飓风季
 
 > 大西洋飓风季官方时间为每年6月1日至11月30日，按NOAA气候常年平均值计算，每季产生14场命名风暴、7场飓风和3场大型飓风。受极强厄尔尼诺现象影响，2026年大西洋飓风季于2026年11月30日以低于常年的活动收官，共有10场命名风暴和1场飓风(峰值风速每小时120英里的大型飓风以赛亚斯)，符合NOAA在8月预测的7至13场命名风暴范围。
@@ -123,3 +125,6 @@ NOAA与NESDIS指出，极强的厄尔尼诺现象抑制了大西洋海盆的热�
 ## 引用本页
 
 Mimirwiki. "大西洋飓风季." 版本 70564304, 2026-12-01. https://mimirwiki.com/zh/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/atlantic-hurricane-season](https://mimirwiki.com/zh/wiki/atlantic-hurricane-season)

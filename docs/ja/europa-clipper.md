@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/europa-clipper](https://mimirwiki.com/ja/wiki/europa-clipper)
+
 # エウロパ・クリッパー
 
 > エウロパ・クリッパーは、木星の氷に覆われた衛星エウロパの表面下に生命を支えられる環境があるかを調べるため、2024年10月14日に打ち上げられたNASAの探査機である。2025年3月に火星をフライバイし、2026年12月3日に高度2,006マイルで地球の重力アシストを受けた。2030年4月に木星に到着し、エウロパを50回近くフライバイする予定である。
@@ -136,3 +138,6 @@ NASAは、2026年12月3日の地球での重力アシストが成功し、観測
 ## このページを引用する
 
 Mimirwiki. "エウロパ・クリッパー." 版 bfdcf646, 2026-12-04. https://mimirwiki.com/ja/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/europa-clipper](https://mimirwiki.com/ja/wiki/europa-clipper)

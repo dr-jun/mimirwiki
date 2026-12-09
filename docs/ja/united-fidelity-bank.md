@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/united-fidelity-bank](https://mimirwiki.com/ja/wiki/united-fidelity-bank)
+
 # ユナイテッド・フィデリティ・バンク（United Fidelity Bank）
 
 > ユナイテッド・フィデリティ・バンク, F.S.B.は、インディアナ州エバンズビルを本拠とする総資産約59億ドルの連邦免許貯蓄銀行であった。2026年11月27日にOCCによって閉鎖され、FDICが管財人に任命された。買収・預金承継契約に基づき、ファースト・シチズンズ・バンク・アンド・トラスト・カンパニーがほぼすべての預金と資産を引き受け、全22支店はファースト・シチズンズの支店として再開した。
@@ -118,3 +120,6 @@ FDICは、ユナイテッド・フィデリティ・バンクの破綻による�
 ## このページを引用する
 
 Mimirwiki. "ユナイテッド・フィデリティ・バンク（United Fidelity Bank）." 版 49d3fafa, 2026-11-28. https://mimirwiki.com/ja/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/united-fidelity-bank](https://mimirwiki.com/ja/wiki/united-fidelity-bank)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/cloudflare-workers](https://mimirwiki.com/fr/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workers est une plateforme de calcul sans serveur de Cloudflare qui exécute JavaScript, TypeScript, Python, Rust et WebAssembly sur l'ensemble de son réseau mondial, à l'aide d'isolats V8 et du runtime workerd. Annoncée en 2017, elle fournit des API conformes aux standards du web, la compatibilité avec Node.js et des liaisons de stockage. Au 2026-11-23, Cloudflare propose les plans Workers Free et Workers Paid à partir de 5 USD par mois.
@@ -235,3 +237,6 @@ Oui. Au 2026-11-23, Cloudflare Workers implémente nativement dans le runtime un
 ## Citer cette page
 
 Mimirwiki. "Cloudflare Workers." Version 2c3d2608, 2026-11-25. https://mimirwiki.com/fr/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/cloudflare-workers](https://mimirwiki.com/fr/wiki/cloudflare-workers)

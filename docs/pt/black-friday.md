@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/black-friday](https://mimirwiki.com/pt/wiki/black-friday)
+
 # Black Friday (Sexta-feira Negra)
 
 > A Black Friday é o evento anual de varejo dos EUA na sexta-feira após o Dia de Ação de Graças, que em 2026 cai em 2026-11-27. A National Retail Federation projeta 126 milhões de compradores na Black Friday, dentro de 182,7 milhões de compradores do fim de semana de Ação de Graças, enquanto a Adobe Analytics prevê US$ 275,1 bilhões em vendas online de fim de ano em 2026.
@@ -121,3 +123,6 @@ A Adobe Analytics previu em 2026-09-28 que os gastos online de fim de ano nos EU
 ## Citar esta página
 
 Mimirwiki. "Black Friday (Sexta-feira Negra)." Versão 0dbac9bd, 2026-11-25. https://mimirwiki.com/pt/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/black-friday](https://mimirwiki.com/pt/wiki/black-friday)

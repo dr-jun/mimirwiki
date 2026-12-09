@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # Impuesto Integral sobre Bienes Inmuebles de Corea del Sur (Comprehensive Real Estate Holding Tax)
 
 > El Impuesto Integral sobre Bienes Inmuebles de Corea del Sur se aplica a viviendas con un valor evaluado superior a 900 millones de wones (1.200 millones para propietarios de un único hogar con una sola vivienda) y a terrenos que superen los umbrales legales al 1 de junio. Para 2026, el NTS notificó a unos 820.000 contribuyentes (6,0 billones de wones en total), con fecha límite de pago y solicitud de fraccionamiento el 15 de diciembre de 2026 y solicitud de aplazamiento hasta el 12 de diciembre de 2026.
@@ -110,3 +112,6 @@ Puede presentar una declaración voluntaria a través de Hometax antes del 15 de
 ## Citar esta página
 
 Mimirwiki. "Impuesto Integral sobre Bienes Inmuebles de Corea del Sur (Comprehensive Real Estate Holding Tax)." Versión d2d5bb91, 2026-11-26. https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea)

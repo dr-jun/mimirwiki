@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/gptbot](https://mimirwiki.com/hi/wiki/gptbot)
+
 # GPTBot
 
 > 2026 के अंत तक GPTBot की पहचान `GPTBot/1.4 (+https://openai.com/gptbot)` यूज़र-एजेंट टोकन से होती है। इसके अनुरोध जिन सत्यापन योग्य IPv4 पतों से आते हैं, उनकी सूची openai.com/gptbot.json पर है (22 सितंबर 2026 को 18 CIDR ब्लॉक)। वेबसाइट संचालक robots.txt (RFC 9309) में GPTBot को रोककर मॉडल प्रशिक्षण के लिए सामग्री का संग्रह रोक सकते हैं और OAI-SearchBot (39 IPv4 ब्लॉक) को अनुमति देकर ChatGPT के खोज परिणामों में बने रह सकते हैं। इससे जुड़े उभरते IETF मानकों में AI Preferences (aipref) और क्रिप्टोग्राफ़िक हस्ताक्षरों के लिए Web Bot Auth शामिल हैं।
@@ -142,3 +144,6 @@ GPTBot के `robots.txt` का पालन करने के नियम 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "GPTBot." संस्करण e9593e71, 2026-11-24. https://mimirwiki.com/hi/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/gptbot](https://mimirwiki.com/hi/wiki/gptbot)

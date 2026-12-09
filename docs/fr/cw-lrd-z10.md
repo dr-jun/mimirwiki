@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/cw-lrd-z10](https://mimirwiki.com/fr/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > Publié dans The Astrophysical Journal Letters (24 novembre 2026) et annoncé par l'Institut Kavli de physique et de mathématiques de l'Univers (Kavli IPMU) de l'Université de Tokyo le 25 novembre 2026, CW-LRD-z10 présente un redshift spectroscopique mesuré de z = 10,36, ce qui le place environ 450 millions d'années après le Big Bang. Les chercheurs le décrivent comme le candidat LRD le plus lointain observé à ce jour, mais des observations complémentaires restent nécessaires pour confirmer sa classification finale, la présence d'un trou noir et sa masse.
@@ -114,3 +116,6 @@ CW-LRD-z10 a été observé avec le télescope spatial James Webb (JWST) et sign
 ## Citer cette page
 
 Mimirwiki. "CW-LRD-z10." Version 862abc12, 2026-11-29. https://mimirwiki.com/fr/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/cw-lrd-z10](https://mimirwiki.com/fr/wiki/cw-lrd-z10)

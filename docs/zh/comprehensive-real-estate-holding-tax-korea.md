@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # 综合不动产持有税（韩国）
 
 > 韩国综合不动产持有税适用于6月1日时官方评估价值超过9亿韩元的住宅（一户一套房屋所有者为12亿韩元），以及超过法定标准的土地。2026年，国税厅已通知约82万名纳税人，税额合计6.0万亿韩元；缴款和分期申请截止日为2026-12-15，缓缴申请截止日为2026-12-12。
@@ -110,3 +112,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "综合不动产持有税（韩国）." 版本 147b809f, 2026-11-26. https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea)

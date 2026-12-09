@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/hayabusa2](https://mimirwiki.com/hi/wiki/hayabusa2)
+
 # हायाबुसा2 (Hayabusa2)
 
 > हायाबुसा2 जापान का क्षुद्रग्रह अन्वेषण यान है, जिसका संचालन JAXA करता है। इसने दिसंबर 2020 में क्षुद्रग्रह रयुगु से नमूने पृथ्वी पर लौटाए और विस्तारित मिशन में प्रवेश किया। जुलाई 2026 में क्षुद्रग्रह टोरिफुने के 400 मीटर के रिकॉर्ड-निकट फ्लाईबाई के बाद, आयन इंजन के क्षरण के कारण JAXA ने 17 नवंबर 2026 को अपना 2031 का रेंडेजवस लक्ष्य 1998 KY26 बदलकर क्षुद्रग्रह 2015 BM510 के अप्रैल 2028 के फ्लाईबाई का लक्ष्य तय किया।
@@ -128,3 +130,6 @@ JAXA द्वारा 17 नवंबर 2026 को घोषित संश
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "हायाबुसा2 (Hayabusa2)." संस्करण 12c1b7cf, 2026-11-27. https://mimirwiki.com/hi/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/hayabusa2](https://mimirwiki.com/hi/wiki/hayabusa2)

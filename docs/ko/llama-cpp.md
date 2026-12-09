@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/llama-cpp](https://mimirwiki.com/ko/wiki/llama-cpp)
+
 # llama.cpp (라마닷시피피)
 
 > llama.cpp는 ggml-org가 관리하는 로컬 대형언어모델 실행용 오픈소스 C/C++ 추론 엔진이다. 2026년 11월 26일 공개된 AMD 라이젠·라데온 벤치마크 대시보드는 문맥 깊이 0에서 입력 512토큰 처리(PP512)와 출력 128토큰 생성(TG128) 속도를 모델·빌드·양자화별로 나누어 측정한다.
@@ -116,3 +118,6 @@ ggml-org가 유지·관리하는 오픈소스 C/C++ 추론 엔진으로, 개인�
 ## 이 문서 인용하기
 
 Mimirwiki. "llama.cpp (라마닷시피피)." 버전 a99e7586, 2026-11-28. https://mimirwiki.com/ko/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/llama-cpp](https://mimirwiki.com/ko/wiki/llama-cpp)

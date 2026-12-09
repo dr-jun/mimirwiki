@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/wind-advisory](https://mimirwiki.com/ar/wiki/wind-advisory)
+
 # تنبيه الرياح القوية (Wind Advisory)
 
 > يحذر تنبيه الرياح («Take Action!») من رياح قوية قد تجعل قيادة المركبات عالية الارتفاع صعبة، وقد تطير الأغراض الخارجية غير المثبتة. أما تحذير الرياح العالية فيصدر عند رياح أقوى قد تسبب أضراراً، وتبلغ عادةً 40 ميلاً في الساعة أو أكثر للرياح المستمرة، أو 58 ميلاً في الساعة أو أكثر للهبات.
@@ -109,3 +111,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تنبيه الرياح القوية (Wind Advisory)." الإصدار bd74fe7c, 2026-11-25. https://mimirwiki.com/ar/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/wind-advisory](https://mimirwiki.com/ar/wiki/wind-advisory)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/dell-technologies](https://mimirwiki.com/fr/wiki/dell-technologies)
+
 # Dell Technologies
 
 > Le 24 novembre 2026, Dell Technologies a annoncé un chiffre d'affaires record de 54,9 milliards de dollars pour le T3 de l'exercice 2027 (+103 % en glissement annuel), porté par un chiffre d'affaires de 42,0 milliards de dollars pour l'Infrastructure Solutions Group (+198 % en glissement annuel) et 22,0 milliards de dollars de ventes de serveurs d'IA (+291 % en glissement annuel). L'entreprise a également relevé ses prévisions de chiffre d'affaires pour l'exercice 2027 à 202,0 milliards de dollars (+78 % en glissement annuel), avec un carnet de commandes d'IA de 132,3 milliards de dollars.
@@ -111,3 +113,6 @@ Dell a relevé ses prévisions annuelles pour l'exercice 2027 à 202,0 milliards
 ## Citer cette page
 
 Mimirwiki. "Dell Technologies." Version a4d56934, 2026-11-26. https://mimirwiki.com/fr/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/dell-technologies](https://mimirwiki.com/fr/wiki/dell-technologies)

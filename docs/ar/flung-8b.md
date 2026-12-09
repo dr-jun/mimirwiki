@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/flung-8b](https://mimirwiki.com/ar/wiki/flung-8b)
+
 # FLUNG 8B
 
 > FLUNG 8B نموذج تدفّق لغوي مفتوح الأوزان درّبته بلاك فورست لابس من الصفر على نحو تريليون وحدة نصية من نصوص مفتوحة المصدر، وأصدرته في 3 ديسمبر 2026 بموجب ترخيص CC-BY-NC-4.0. تولّد نماذج الانحدار الذاتي وحدة واحدة في كل تمرير أمامي، بينما يزيل FLUNG 8B الضوضاء بالتوازي عن كتل من 128 وحدة، ويولّد من وحدتين إلى أربع وحدات لكل تمرير أمامي، وما يصل إلى 6.5 وحدات مع الإيقاف المبكر في اختبارات المطوّر.
@@ -117,3 +119,6 @@ FLUNG 8B (اسم يجمع بين FLUx وlaNGuage) هو نموذج تدفّق ل�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "FLUNG 8B." الإصدار 7ebd650c, 2026-12-08. https://mimirwiki.com/ar/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/flung-8b](https://mimirwiki.com/ar/wiki/flung-8b)

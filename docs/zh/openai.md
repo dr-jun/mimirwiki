@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/openai](https://mimirwiki.com/zh/wiki/openai)
+
 # OpenAI
 
 > OpenAI 是一家美国人工智能研究与产品开发机构，开发 GPT 系列模型和 ChatGPT。2025 年 10 月 28 日重组后，由非营利的 OpenAI 基金会及其控股的营利性公益公司 OpenAI Group PBC 组成。2026 年 12 月 2 日，OpenAI 向 Plus 用户开放 ChatGPT Dots，并与 AWS AI Factories 合作提供本地部署。加利福尼亚州于 12 月 1 日达成 SITeS 协议后，OpenAI 于 12 月 4 日公布了适用于该州公共部门的使用条款。
@@ -191,3 +193,6 @@ OpenAI 按功能区分网络爬虫，网站所有者可分别设置 robots.txt �
 ## 引用本页
 
 Mimirwiki. "OpenAI." 版本 c798c24a, 2026-12-05. https://mimirwiki.com/zh/wiki/openai
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/openai](https://mimirwiki.com/zh/wiki/openai)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/star-wars-starfighter
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/star-wars-starfighter](https://mimirwiki.com/zh/wiki/star-wars-starfighter)
+
 # 星球大战：星际战机
 
 > 《星球大战：星际战机》是卢卡斯影业推出的独立院线电影，由肖恩·利维执导，乔纳森·特罗珀编剧，瑞恩·高斯林主演（饰凯德·奥伯隆）。影片设定在《星球大战：天行者崛起》约五年后，于2025年8月在英国开机制作，2026年11月30日发布首支先导预告片和海报，定于2027年5月28日在院线及IMAX 70毫米影厅上映。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "星球大战：星际战机." 版本 cec037ba, 2026-12-01. https://mimirwiki.com/zh/wiki/star-wars-starfighter
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/star-wars-starfighter](https://mimirwiki.com/zh/wiki/star-wars-starfighter)

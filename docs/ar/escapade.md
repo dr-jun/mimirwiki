@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/escapade](https://mimirwiki.com/ar/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE مهمة توأم تابعة لناسا وجامعة كاليفورنيا في بيركلي، تدرس كيف تجرّد الرياح الشمسية غلاف المريخ الجوي. انطلقت في 2025-11-13 على متن صاروخ New Glenn التابع لشركة Blue Origin، وأكملت مركبتاها Blue وGold اللتان صنعتهما Rocket Lab مناورتين دفعيتين بالقرب من الأرض في 2026-11-07 و2026-11-09. وأصدرت ناسا صور الوداع للأرض في 2026-11-23، والوصول المستهدف إلى المريخ في سبتمبر 2027.
@@ -132,3 +134,6 @@ ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) مهمة لعل
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ESCAPADE." الإصدار a2971f04, 2026-11-24. https://mimirwiki.com/ar/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/escapade](https://mimirwiki.com/ar/wiki/escapade)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/claude-fable-5-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/claude-fable-5-2](https://mimirwiki.com/ar/wiki/claude-fable-5-2)
+
 # Claude Fable 5.2
 
 > أُطلق Claude Fable 5.2 (`claude-fable-5-2`) في 9 نوفمبر 2026، وهو نموذج أنثروبيك للاستدلال والبرمجة المتاح للعموم، ويشارك أوزانه الأساسية مع إعداد Claude Mythos 5.2 ذي الوصول المعتمد، مع تطبيق ضمانات صارمة للأمن السيبراني والعلوم الحيوية. يدعم نافذة سياق بمليون رمز، وحداً أقصى لرموز المخرجات يبلغ 128 ألفاً، وتاريخ انقطاع معرفة في يونيو 2026، وتسعيراً قياسياً قدره 8 / 40 دولاراً لكل مليون رمز إدخال/إخراج (16 / 80 دولاراً في وضع السرعة 2.5x)، وحقق 49.1% في FrontierCode 2.0 (بجهد Xhigh)، و69.9% في FrontierSWE v2، و93.0% في SWE-bench Pro.
@@ -180,3 +182,6 @@ Claude Fable 5.2 وClaude Mythos 5.2 إعدادان لنموذج واحد بعي
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Claude Fable 5.2." الإصدار f8ce1f76, 2026-11-23. https://mimirwiki.com/ar/wiki/claude-fable-5-2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/claude-fable-5-2](https://mimirwiki.com/ar/wiki/claude-fable-5-2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korean-bioindustry-survey](https://mimirwiki.com/hi/wiki/korean-bioindustry-survey)
+
 # दक्षिण कोरिया बायोइंडस्ट्री सर्वेक्षण
 
 > दक्षिण कोरिया का बायोइंडस्ट्री सर्वेक्षण आठ बायोइंडस्ट्री क्षेत्रों को कवर करने वाला, उद्योग मंत्रालय और कोरिया बायोटेक्नोलॉजी इंडस्ट्री ऑर्गनाइज़ेशन की देखरेख में होने वाला वार्षिक राष्ट्रीय सांख्यिकी सर्वेक्षण है। 26 नवंबर 2026 को प्रकाशित 2026 के सर्वेक्षण में 1,343 कंपनियों के 2025 के पूर्ण-वर्ष परिणाम जोड़े गए हैं, जिनमें 26.8236 ट्रिलियन वॉन का उत्पादन (+14.2%) और 16.9556 ट्रिलियन वॉन का निर्यात (+21.4%) दर्ज है, जबकि बायो-क्षेत्र निवेश में 12.7% की गिरावट आई।
@@ -126,3 +128,6 @@ KBIOIS पर प्रकाशित और योनहाप न्यूज
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया बायोइंडस्ट्री सर्वेक्षण." संस्करण c79183e0, 2026-11-27. https://mimirwiki.com/hi/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korean-bioindustry-survey](https://mimirwiki.com/hi/wiki/korean-bioindustry-survey)

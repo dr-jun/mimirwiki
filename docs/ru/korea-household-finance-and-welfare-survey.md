@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ru/wiki/korea-household-finance-and-welfare-survey)
+
 # Обследование финансов и условий жизни домохозяйств в Южной Корее
 
 > Обследование финансов и условий жизни домохозяйств ежегодно проводят Министерство данных и статистики Республики Корея, Банк Кореи и Служба финансового надзора. По результатам обследования 2026 года, опубликованным 3 декабря 2026 года, на конец марта 2026 года средние активы домохозяйств составляли 594,78 млн вон, а обязательства составляли 96,79 млн вон. Средний доход за 2025 год составил 75,87 млн вон, коэффициент Джини составил 0,327.
@@ -123,3 +125,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Обследование финансов и условий жизни домохозяйств в Южной Корее." Версия 7d2c6a3a, 2026-12-04. https://mimirwiki.com/ru/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ru/wiki/korea-household-finance-and-welfare-survey)

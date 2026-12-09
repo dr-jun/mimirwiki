@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/de/wiki/euro-area-retail-trade-volume)
+
 # Index des Einzelhandelsvolumens im Euroraum
 
 > Eurostat misst mit dem Index monatlich das preisbereinigte Absatzvolumen im Einzelhandel des Euroraums und der EU. Nach ersten Schätzungen vom 4. Dezember 2026 stieg das saisonbereinigte Einzelhandelsvolumen im Oktober 2026 gegenüber dem Vormonat im Euroraum um 0,4 % und in der EU um 0,3 %. Im Vorjahresvergleich betrug der Anstieg 0,1 % bzw. 0,7 %.
@@ -127,3 +129,6 @@ Die stärksten Zuwächse verzeichneten Luxemburg (+2,9 %), Portugal (+2,3 %) und
 ## Diese Seite zitieren
 
 Mimirwiki. "Index des Einzelhandelsvolumens im Euroraum." Version 9dce0bfb, 2026-12-04. https://mimirwiki.com/de/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/de/wiki/euro-area-retail-trade-volume)

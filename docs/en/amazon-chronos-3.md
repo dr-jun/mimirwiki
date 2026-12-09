@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/amazon-chronos-3](https://mimirwiki.com/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > Available in five sizes from chronos-3-tiny (25M) to chronos-3-large (1.5B), Chronos-3 performs zero-shot univariate, multivariate, and covariate-informed forecasting. Compared with Chronos-2, it expands maximum context length from 8,192 to 32,768 steps and quantile output from 21 to 103 levels (0.001 to 0.999). It adds natural-language steering via a separate LLM that converts event descriptions into structured text, plus direct aggregate distribution forecasts (sum, max, min). The blog, GitHub v3.0.0 tag, PyPI 3.0.0, and Hugging Face cards are dated December 4, 2026, while the README News entry is dated December 6, 2026.
@@ -116,3 +118,6 @@ Chronos-3 expands maximum context length from 8,192 to 32,768 steps, increases q
 ## Cite this page
 
 Mimirwiki. "Amazon Chronos-3." Version e503ee2b, 2026-12-07. https://mimirwiki.com/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/wiki/amazon-chronos-3](https://mimirwiki.com/wiki/amazon-chronos-3)

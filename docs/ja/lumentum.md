@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lumentum
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/lumentum](https://mimirwiki.com/ja/wiki/lumentum)
+
 # ルメンタム・ホールディングス
 
 > 2026年11月1日（11月2日発表）、マーベル・テクノロジー（NASDAQ: MRVL）とルメンタムは全株式交換による合併の最終契約を締結した。ルメンタム株主は1株につきマーベル株4.500株を受け取る予定で、想定企業価値は1,150億ドル（1株あたり約1,132ドル、2026年10月28日終値比23.9%のプレミアム）となる。取引完了後の統合会社における持株比率は、マーベル株主が約67%、ルメンタム株主が約33%となる見込みである。2026年12月1日、マーベルはForm S-4登録届出書および共同委任状説明書をSECに提出しており、取引完了には株主および規制当局の承認が必要である。
@@ -122,3 +124,6 @@ Lumentum Holdings Inc.（NASDAQ: LITE）は、米国カリフォルニア州サ�
 ## このページを引用する
 
 Mimirwiki. "ルメンタム・ホールディングス." 版 0ec54111, 2026-12-02. https://mimirwiki.com/ja/wiki/lumentum
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/lumentum](https://mimirwiki.com/ja/wiki/lumentum)

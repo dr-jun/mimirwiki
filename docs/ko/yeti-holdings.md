@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/yeti-holdings](https://mimirwiki.com/ko/wiki/yeti-holdings)
+
 # 예티 홀딩스 (YETI Holdings)
 
 > 예티 홀딩스는 보냉용기(쿨러)·야외 장비와 보온·보냉 음료용기를 판매하는 미국 야외 소비재 기업이다. 2026년 10월 3일 종료 3분기 순매출은 5억 940만 달러(+4%, 음료용기 +8% 견인), 조정 EPS는 0.91달러(+49%)를 기록했으며 11월 블랙프라이데이 할인 행사를 진행했다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "예티 홀딩스 (YETI Holdings)." 버전 5ebac095, 2026-11-28. https://mimirwiki.com/ko/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/yeti-holdings](https://mimirwiki.com/ko/wiki/yeti-holdings)

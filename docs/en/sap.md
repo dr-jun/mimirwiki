@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/sap](https://mimirwiki.com/wiki/sap)
+
 # SAP
 
 > Founded in 1972 and employing more than 110,000 people worldwide, SAP SE reported EUR 36.8 billion in FY2025 total non-IFRS revenue and surpassed EUR 10 billion in quarterly revenue for the first time in Q3 2026 (EUR 10,270 million), led by EUR 6,668 million in cloud revenue and a EUR 24.144 billion current cloud backlog. As of November 29, 2026, SAP SE's SEC Form 6-K and Q3 disclosures document its cloud transition and EUR 10 billion share repurchase program.
@@ -131,3 +133,6 @@ No. As of November 29, 2026, SAP SE's SEC Form 6-K filings and official investor
 ## Cite this page
 
 Mimirwiki. "SAP." Version 0ecf1ed5, 2026-11-29. https://mimirwiki.com/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/wiki/sap](https://mimirwiki.com/wiki/sap)

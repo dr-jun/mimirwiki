@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/post-quantum-cryptography](https://mimirwiki.com/hi/wiki/post-quantum-cryptography)
+
 # पोस्ट-क्वांटम क्रिप्टोग्राफी
 
 > पोस्ट-क्वांटम क्रिप्टोग्राफी (PQC) में पारंपरिक और भविष्य के क्वांटम कंप्यूटरों से होने वाले हमलों का सामना करने के लिए बनाए गए एन्क्रिप्शन और डिजिटल हस्ताक्षर एल्गोरिदम शामिल हैं। NIST ने अगस्त 2024 में अपने प्रमुख मानकों (FIPS 203 ML-KEM, FIPS 204 ML-DSA और FIPS 205 SLH-DSA) को अंतिम रूप दिया और अक्टूबर 2026 में संक्रमण रिपोर्ट NIST IR 8547 जारी की। दिसंबर 2026 में NIST ने अपने PQC मानकों पर भरोसा जताया और पुराने मानकों को जल्द चलन से हटाने की समय-सारणी तैयार करने की बात कही। OpenAI और Anthropic ने अपने PQC संक्रमण का लक्ष्य पहले खिसकाकर 2027 की पहली छमाही कर दिया।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "पोस्ट-क्वांटम क्रिप्टोग्राफी." संस्करण c5a2811c, 2026-12-06. https://mimirwiki.com/hi/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/post-quantum-cryptography](https://mimirwiki.com/hi/wiki/post-quantum-cryptography)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cw-lrd-z10](https://mimirwiki.com/zh/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > 该成果发表于《天体物理学快报》（The Astrophysical Journal Letters，2026年11月24日），东京大学卡夫利数物连携宇宙研究机构（Kavli IPMU）于2026年11月25日发布公告。CW-LRD-z10 的实测光谱红移为 z = 10.36，对应大爆炸后约4.5亿年。研究人员称其为迄今观测到的最遥远小红点候选体，但其最终分类、是否存在黑洞及其质量仍需后续观测加以确认。
@@ -114,3 +116,6 @@ CW-LRD-z10 由詹姆斯·韦伯空间望远镜（JWST）观测，并由东京大
 ## 引用本页
 
 Mimirwiki. "CW-LRD-z10." 版本 454ae7c0, 2026-11-29. https://mimirwiki.com/zh/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cw-lrd-z10](https://mimirwiki.com/zh/wiki/cw-lrd-z10)

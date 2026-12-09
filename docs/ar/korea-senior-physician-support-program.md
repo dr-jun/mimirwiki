@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program)
+
 # البرنامج الكوري لدعم الأطباء ذوي الخبرة
 
 > يدار البرنامج من قبل وزارة الصحة والرعاية الاجتماعية ومركز دعم الأطباء ذوي الخبرة التابع للمركز الطبي الوطني، ويعمل على مطابقة الأطباء البالغين من العمر 60 عاما فأكثر ممن يستوفون معايير المسيرة السريرية مع مؤسسات الرعاية الصحية العامة الإقليمية. ويمكن للمؤسسات المؤهلة للتوظيف التقدم بطلب منفصل للحصول على دعم توظيف بقيمة 11 مليون وون كوري شهريا لمدة تصل إلى 12 شهرا للعمل بدوام كامل (30 ساعة أسبوعيا على الأقل). وفي 2 ديسمبر 2026، عقدت الوزارة والمركز الطبي الوطني ندوة برنامج دعم الأطباء ذوي الخبرة لعام 2026 لمراجعة سير العمل بعد إعادة تطوير منصة المطابقة الإلكترونية DoctorLink في أغسطس 2026.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "البرنامج الكوري لدعم الأطباء ذوي الخبرة." الإصدار dc137e79, 2026-12-02. https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program)

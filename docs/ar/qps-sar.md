@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/qps-sar
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/qps-sar](https://mimirwiki.com/ar/wiki/qps-sar)
+
 # QPS-SAR
 
 > ترصد أقمار QPS-SAR الأرض ليلا ونهارا عبر السحب باستخدام هوائي خفيف قابل للنشر بقطر 3.6 متر، ذي عاكس مكافئ وحاصل على براءة اختراع، ورادار يعمل عند 9.6 غيغاهرتز في النطاق X. وتصل دقة الرصد إلى 0.46 متر في نمط التصوير المركّز (Spotlight). وبعد عمليات إطلاق في 2026 شملت QPS-SAR-20 وQPS-SAR-19، تستهدف iQPS تشغيل كوكبة من 24 قمرا بحلول مايو 2028 وتوسيعها بحلول 2030 لتوفير رصد شبه آني بفاصل زمني متوسط قدره 10 دقائق.
@@ -121,3 +123,6 @@ QPS-SAR هي كوكبة من الأقمار الاصطناعية الصغيرة 
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "QPS-SAR." الإصدار b2fc8107, 2026-11-29. https://mimirwiki.com/ar/wiki/qps-sar
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/qps-sar](https://mimirwiki.com/ar/wiki/qps-sar)

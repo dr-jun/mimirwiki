@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ja/wiki/korea-space-new-technology-designation)
+
 # 韓国の宇宙新技術指定制度
 
 > 韓国の宇宙新技術指定制度は、韓国航空宇宙庁（KASA）が運営し、国産宇宙技術を審査して事業化と公共調達を支援する認証制度である。2026年11月25日、KASAは衛星、宇宙ロケット、そして新設の宇宙バイオ区分にまたがる第3次指定4件を発表し、認証の対象を従来のハードウェア分野以外にも広げた。
@@ -115,3 +117,6 @@ KASAは、Edelwayの小型SAR衛星信号ユニット、iOPSのAI衛星異常検
 ## このページを引用する
 
 Mimirwiki. "韓国の宇宙新技術指定制度." 版 1a3c4987, 2026-11-28. https://mimirwiki.com/ja/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ja/wiki/korea-space-new-technology-designation)

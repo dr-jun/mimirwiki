@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/grok](https://mimirwiki.com/pt/wiki/grok)
+
 # Grok
 
 > Desenvolvido pela xAI (SpaceX Super Intelligence LLC), o Grok abrange desde a versão de pesos abertos Grok-1, um modelo de mistura de especialistas (Mixture-of-Experts, MoE) com 314 bilhões de parâmetros e licença Apache 2.0, e o Grok-2 (2024), até o modelo principal de fim de 2026, o Grok 4.7 (`grok-4.7`). Este tem janela de contexto de 500.000 tokens, data de corte de conhecimento em maio de 2026, raciocínio criptografado configurável e preço na API de US$ 2,00 por milhão de tokens de entrada e US$ 6,00 por milhão de tokens de saída. Em 12 de outubro de 2026, a xAI lançou a X Subscription (Free US$ 0, Plus US$ 8, Premium US$ 30, Super US$ 100 e Ultra US$ 200 por mês), que reúne Grok, Grok Bot, agentes de programação do Cursor e X Premium em um único pool compartilhado de uso semanal de IA.
@@ -165,3 +167,6 @@ Os limites de taxa da API da xAI são aplicados por modelo, em requisições por
 ## Citar esta página
 
 Mimirwiki. "Grok." Versão a3259f16, 2026-11-23. https://mimirwiki.com/pt/wiki/grok
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/grok](https://mimirwiki.com/pt/wiki/grok)

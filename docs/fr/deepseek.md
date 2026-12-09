@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/deepseek](https://mimirwiki.com/fr/wiki/deepseek)
+
 # DeepSeek
 
 > En novembre 2026, l'API de DeepSeek propose deux modèles dotés d'une fenêtre de contexte de 1M et d'une sortie maximale de 384K : deepseek-flash (DeepSeek-V4.1-Flash-1017) et deepseek-v4-pro (DeepSeek-V4-Pro-0813). Les tarifs en heures creuses sont la moitié des tarifs en heures de pointe, et les API de recherche, de récupération de pages, d'OCR et de traitement de la parole sont proposées séparément. Depuis le 18 novembre 2026 à 12h00 (heure de Pékin), les appels d'outils de recherche et de récupération web côté serveur effectués lors d'un appel au modèle ne sont plus facturés. Parmi les modèles antérieurs figurent DeepSeek-V3 (671 Md de paramètres au total, dont 37 Md activés) et le modèle de raisonnement DeepSeek-R1.
@@ -142,3 +144,6 @@ La politique de confidentialité de DeepSeek indique qu'elle collecte, traite et
 ## Citer cette page
 
 Mimirwiki. "DeepSeek." Version d67d17eb, 2026-11-25. https://mimirwiki.com/fr/wiki/deepseek
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/deepseek](https://mimirwiki.com/fr/wiki/deepseek)

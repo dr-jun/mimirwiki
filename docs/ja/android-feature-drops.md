@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/android-feature-drops
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/android-feature-drops](https://mimirwiki.com/ja/wiki/android-feature-drops)
+
 # Android Feature Drops
 
 > Android Feature Dropsは、Googleが一般ユーザー向けの新機能をまとめて定期的に発表し、年次のAndroidメジャーアップグレードを待たずに、Googleシステムサービスやアプリの更新を通じて配信する仕組みである。Googleは2026年12月1日、近くの端末とコンテンツを共有するTap to Share、写真から動画を作成するツール、家族向け設定の改善など、7件の新機能・更新を含むAndroid Dropを発表した。対応の有無や配信時期は、端末の仕様、地域、アカウントによって異なる。
@@ -112,3 +114,6 @@ Googleは、Googleシステムサービスのモジュール単位の更新や�
 ## このページを引用する
 
 Mimirwiki. "Android Feature Drops." 版 999cbe33, 2026-12-05. https://mimirwiki.com/ja/wiki/android-feature-drops
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/android-feature-drops](https://mimirwiki.com/ja/wiki/android-feature-drops)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/hi/wiki/fda-breakthrough-therapy-designation)
+
 # एफडीए की ब्रेकथ्रू थेरेपी पदनाम योजना
 
 > एफडीए का ब्रेकथ्रू थेरेपी पदनाम गंभीर या जानलेवा स्थितियों के लिए परीक्षणाधीन दवाओं के विकास और समीक्षा में तेजी लाने का अमेरिकी नियामकीय कार्यक्रम है। इसे 2012 में FDASIA की धारा 902 के तहत स्थापित किया गया। पात्रता के लिए प्रारंभिक नैदानिक साक्ष्य से संकेत मिलना चाहिए कि दवा किसी नैदानिक रूप से महत्वपूर्ण परिणाम मापदंड पर उपलब्ध उपचार से काफी बेहतर हो सकती है। पदनाम मिलने पर एफडीए का गहन मार्गदर्शन और वरिष्ठ प्रबंधकों की भागीदारी मिलती है। अंतिम विपणन मंजूरी की प्रक्रिया अलग है।
@@ -125,3 +127,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एफडीए की ब्रेकथ्रू थेरेपी पदनाम योजना." संस्करण 84f82318, 2026-12-03. https://mimirwiki.com/hi/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/hi/wiki/fda-breakthrough-therapy-designation)

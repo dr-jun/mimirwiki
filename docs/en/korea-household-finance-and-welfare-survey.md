@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/wiki/korea-household-finance-and-welfare-survey)
+
 # Korea Survey of Household Finances and Living Conditions
 
 > The Survey of Household Finances and Living Conditions is an annual national statistical survey jointly conducted by South Korea's Ministry of Data and Statistics, the Bank of Korea, and the Financial Supervisory Service. Released on December 3, 2026, the 2026 results report average household assets of KRW 594.78 million and liabilities of KRW 96.79 million as of end-March 2026, alongside 2025 average household income of KRW 75.87 million and a Gini coefficient of 0.327.
@@ -123,3 +125,6 @@ The survey is compiled jointly by South Korea's Ministry of Data and Statistics,
 ## Cite this page
 
 Mimirwiki. "Korea Survey of Household Finances and Living Conditions." Version 8cf2eea2, 2026-12-04. https://mimirwiki.com/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/wiki/korea-household-finance-and-welfare-survey)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wi-fi-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/wi-fi-7](https://mimirwiki.com/ru/wiki/wi-fi-7)
+
 # Wi-Fi 7 (IEEE 802.11be)
 
 > Wi-Fi 7 (IEEE 802.11be) - поколение беспроводных локальных сетей с каналами шириной 320 МГц, Multi-Link Operation на нескольких частотных диапазонах и усиленной безопасностью. 26 ноября 2026 года Министерство науки и ИКТ Республики Корея объявило о завершении обновления Wi-Fi 7 в 32 847 городских и муниципальных автобусах: месячный объем данных на автобус увеличен до 330 ГБ, а минимальная гарантированная скорость до 100 Мбит/с.
@@ -122,3 +124,6 @@ Wi-Fi 7 (IEEE 802.11be) - поколение беспроводных локал
 ## Цитировать эту страницу
 
 Mimirwiki. "Wi-Fi 7 (IEEE 802.11be)." Версия 3c408dd8, 2026-11-27. https://mimirwiki.com/ru/wiki/wi-fi-7
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/wi-fi-7](https://mimirwiki.com/ru/wiki/wi-fi-7)

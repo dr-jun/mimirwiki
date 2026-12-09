@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/fr/wiki/us-nonitemizer-charitable-deduction)
+
 # Déduction fiscale américaine pour dons sans déclaration détaillée
 
 > Promulguée le 4 juillet 2025 par la loi publique 119-21 (article 70424, Working Families Tax Cuts) et applicable à compter de l'année d'imposition 2026 (déclarations déposées en 2027), cette mesure permet aux contribuables ne détaillant pas leurs déductions de déduire jusqu'à 1 000 $ en dons en espèces admissibles (2 000 $ pour les couples mariés déclarant conjointement). Les dons en nature ne sont pas admissibles, et 26 U.S.C. section 170(p) exclut les dons aux organismes de soutien visés à l'article 509(a)(3) ainsi qu'aux fonds orientés par les donateurs (DAF). Dans un rappel du 10 novembre 2026 (IR-2026-135), l'IRS a exhorté à conserver les justificatifs de dons de 2026.
@@ -121,3 +123,6 @@ L'IRS recommande de conserver les reçus, chèques encaissés, relevés bancaire
 ## Citer cette page
 
 Mimirwiki. "Déduction fiscale américaine pour dons sans déclaration détaillée." Version b5347684, 2026-12-02. https://mimirwiki.com/fr/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/fr/wiki/us-nonitemizer-charitable-deduction)

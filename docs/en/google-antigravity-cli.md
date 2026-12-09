@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-antigravity-cli
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/google-antigravity-cli](https://mimirwiki.com/wiki/google-antigravity-cli)
+
 # Google Antigravity CLI
 
 > Part of the Google Antigravity developer ecosystem alongside Google Cloud integrations, Antigravity CLI supports terminal-driven coding tasks, custom Skills, and spec-driven agent workflows. On November 26, 2026, a user filed GitHub Issue #1890 reporting roughly 4x higher Gemini quota consumption when invoking custom agents via `agy acp --agent` in v1.5.17 compared with v1.5.16, prompting a maintainer explanation that custom agents carry a higher quota deduction rate, though no universal fixed multiplier across all accounts and models has been published.
@@ -112,3 +114,6 @@ Google Codelabs publishes official walkthroughs covering Antigravity CLI basics,
 ## Cite this page
 
 Mimirwiki. "Google Antigravity CLI." Version 0a1eebf3, 2026-11-29. https://mimirwiki.com/wiki/google-antigravity-cli
+---
+
+Canonical page: [https://mimirwiki.com/wiki/google-antigravity-cli](https://mimirwiki.com/wiki/google-antigravity-cli)

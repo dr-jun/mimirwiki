@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/windows-insider-program](https://mimirwiki.com/hi/wiki/windows-insider-program)
+
 # Windows Insider Program
 
 > Windows Insider Program, Microsoft के Settings ऐप के ज़रिए Beta, Experimental, Release Preview और Experimental (Future Platforms) जैसे चैनलों में Windows 11 के रिलीज़-पूर्व बिल्ड उपलब्ध कराता है। इनका रिकॉर्ड Microsoft Learn के Flight Hub पर रखा जाता है। कई सुविधाएँ Controlled Feature Rollout के ज़रिए धीरे-धीरे उपलब्ध होती हैं और सामान्य रिलीज़ से पहले बदली या हटाई जा सकती हैं। 4 दिसंबर 2026 को Microsoft ने 26H2, 26H1 और Future Platforms में कुल पाँच बिल्ड जारी किए, जिनमें USB4 पर RDMA का डेवलपर प्रीव्यू भी था।
@@ -123,3 +125,6 @@ Microsoft, Controlled Feature Rollout के ज़रिए कई नई स�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Windows Insider Program." संस्करण 4a7b26ac, 2026-12-06. https://mimirwiki.com/hi/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/windows-insider-program](https://mimirwiki.com/hi/wiki/windows-insider-program)

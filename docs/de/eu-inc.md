@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-inc
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-inc](https://mimirwiki.com/de/wiki/eu-inc)
+
 # EU Inc.
 
 > Die Europäische Kommission legte den Verordnungsvorschlag zu EU Inc. am 18. März 2026 auf Grundlage von Artikel 114 AEUV vor, um die Fragmentierung des Binnenmarkts für Start-ups und wachsende Unternehmen zu verringern. Das optionale 28. Regime ergänzt die 27 nationalen Gesellschaftsrechtsordnungen und sieht eine Online-Gründung innerhalb von 48 Stunden für höchstens 100 Euro ohne Mindestkapital vor. Mit Stand vom 6. Dezember 2026 liegen Kompromisstexte des Rates vor, und der Rechtsausschuss des Europäischen Parlaments befasst sich mit dem Vorschlag. Die endgültige Verabschiedung und das Inkrafttreten sind noch offen.
@@ -128,3 +130,6 @@ Nein. Mit Stand vom 6. Dezember 2026 wird das Verfahren 2026/0074(COD) noch im E
 ## Diese Seite zitieren
 
 Mimirwiki. "EU Inc.." Version 4ad0fd04, 2026-12-06. https://mimirwiki.com/de/wiki/eu-inc
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-inc](https://mimirwiki.com/de/wiki/eu-inc)

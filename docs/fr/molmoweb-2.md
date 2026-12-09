@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/molmoweb-2](https://mimirwiki.com/fr/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > MolmoWeb 2 est une famille ouverte d’agents web visuels de 4, 9 et 27 milliards de paramètres, publiée par l’Allen Institute for AI (Ai2) le 2 décembre 2026 sous licence Apache-2.0. Les modèles reposent sur les bases multimodales Qwen3.5 et Qwen3.6, affinées en deux phases supervisées puis entraînées par renforcement sur des sites web réels. Ai2 publie les poids, les jeux de données, le code d’entraînement et les outils d’évaluation.
@@ -128,3 +130,6 @@ Oui. Ai2 a publié sur Hugging Face et GitHub, sous licence Apache-2.0, les poid
 ## Citer cette page
 
 Mimirwiki. "MolmoWeb 2." Version c4461679, 2026-12-07. https://mimirwiki.com/fr/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/molmoweb-2](https://mimirwiki.com/fr/wiki/molmoweb-2)

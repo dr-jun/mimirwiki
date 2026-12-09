@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neuralink-link
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/neuralink-link](https://mimirwiki.com/ko/wiki/neuralink-link)
+
 # 뉴럴링크 LINK
 
 > 뉴럴링크 LINK는 운동 뇌 영역의 신호를 읽어 중증 마비 환자가 생각만으로 디지털 기기를 제어하도록 개발 중인 이식형 뇌-컴퓨터 인터페이스(BCI)이다. 2026년 11월 25일 뉴럴링크는 ALS로 심한 마비가 있는 참여자를 대상으로 안전성·신뢰성과 기기 제어 유효성을 평가하는 LINK 핵심 임상시험 개시를 FDA로부터 승인받았다고 발표했다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "뉴럴링크 LINK." 버전 984f2106, 2026-12-01. https://mimirwiki.com/ko/wiki/neuralink-link
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/neuralink-link](https://mimirwiki.com/ko/wiki/neuralink-link)

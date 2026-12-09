@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/es/wiki/bundibugyo-ebola-vaccine-trial)
+
 # Ensayo Tumaini de vacunas contra el ébola de Bundibugyo
 
 > Tumaini es un ensayo adaptativo de plataforma de fase 2/3, dirigido por la RDC, que evalúa vacunas contra la enfermedad por el virus de Bundibugyo mediante la vacunación en anillo. Comenzó en octubre de 2026 con Ervebo y el 30 de noviembre de 2026 empezó a administrar ChAdOx1 BDBV, la primera vacuna candidata diseñada específicamente contra este virus. Todavía no hay ninguna vacuna autorizada para esta indicación y los resultados de eficacia están pendientes.
@@ -123,3 +125,6 @@ Además de Ervebo y ChAdOx1 BDBV, el TAG-CVP de la OMS recomendó mRNA-1469 de M
 ## Citar esta página
 
 Mimirwiki. "Ensayo Tumaini de vacunas contra el ébola de Bundibugyo." Versión cbd5d9cb, 2026-12-07. https://mimirwiki.com/es/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/es/wiki/bundibugyo-ebola-vaccine-trial)

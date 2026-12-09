@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/greg-abel](https://mimirwiki.com/hi/wiki/greg-abel)
+
 # ग्रेग एबल
 
 > ग्रेग एबल (ग्रेगरी ई. एबल) ने 1 जनवरी 2026 को वॉरेन ई. बफ़ेट की जगह बर्कशायर हैथवे इंक. के सीईओ का पद संभाला। एबल 2018 से बर्कशायर के निदेशक हैं और बर्कशायर हैथवे एनर्जी के पूर्व सीईओ हैं। वे कंपनी के परिचालनों और पूंजी आवंटन के प्रमुख निर्णयों की देखरेख करते हैं। सितंबर 2026 में नेतृत्व परिवर्तन पूरा होने के बाद से हॉवर्ड जी. बफ़ेट निदेशक मंडल के गैर-कार्यकारी अध्यक्ष हैं।
@@ -134,3 +136,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ग्रेग एबल." संस्करण faf42d52, 2026-12-03. https://mimirwiki.com/hi/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/greg-abel](https://mimirwiki.com/hi/wiki/greg-abel)

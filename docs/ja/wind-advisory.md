@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/wind-advisory](https://mimirwiki.com/ja/wiki/wind-advisory)
+
 # ウィンド・アドバイザリー（Wind Advisory）
 
 > ウィンド・アドバイザリー（「Take Action!」）は、背の高い車両の運転を困難にし、屋外の飛散物を吹き飛ばす恐れのある強風に対する警報です。一方、高風警報は、より強く被害をもたらす恐れのある風（通常、持続風速40 mph以上または突風58 mph以上）に対して発令されます。
@@ -109,3 +111,6 @@ NWSは、小さな物や固定されていない屋外の物を風で飛ばさ�
 ## このページを引用する
 
 Mimirwiki. "ウィンド・アドバイザリー（Wind Advisory）." 版 5582167e, 2026-11-25. https://mimirwiki.com/ja/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/wind-advisory](https://mimirwiki.com/ja/wiki/wind-advisory)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ja/wiki/korea-financial-institution-examination-sanctions)
+
 # 韓国の金融機関に対する検査・制裁制度
 
 > 韓国では、「金融委員会の設置等に関する法律」（検査対象機関を定める第38条を含む）、同法施行令、「金融機関の検査及び制裁に関する規程」に基づき、定期検査、随時検査、制裁の手続が定められている。2026年11月27日、金融委員会と金融監督院は、定期検査を予防的な経営実態評価と中核領域・脆弱領域の検査に重点化し、随時検査の事前通知期間を7営業日に延長するとともに、通知を省略できる事由を限定する「金融行政改革案」を共同で発表した。
@@ -118,3 +120,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の金融機関に対する検査・制裁制度." 版 542dcf02, 2026-11-29. https://mimirwiki.com/ja/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ja/wiki/korea-financial-institution-examination-sanctions)

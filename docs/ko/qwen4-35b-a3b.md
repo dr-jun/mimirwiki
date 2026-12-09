@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/qwen4-35b-a3b](https://mimirwiki.com/ko/wiki/qwen4-35b-a3b)
+
 # Qwen4-35B-A3B
 
 > Hugging Face, GitHub, QwenCloud에 공개된 Qwen4-35B-A3B는 텍스트·이미지·영상 입력과 100만 토큰 네이티브 컨텍스트를 지원한다. 40개 레이어는 Gated DeltaNet 30층과 Qwen Sparse Attention 10층, 256개 라우팅 전문가(토큰당 8개 활성) 및 1개 공유 전문가로 구성된다. 이후 ISTA-DASLab의 16 GB GPU용 GGUF 양자화와 Atomic Chat 개발팀의 아이폰 16 Pro 플래시 오프로드 로컬 실행 시연(개발팀 주장) 등 온디바이스 활용 사례가 이어졌다.
@@ -122,3 +124,6 @@ Atomic Chat 개발팀은 2026년 12월 6일(UTC) 24 GB 2비트 GGUF 모델의 �
 ## 이 문서 인용하기
 
 Mimirwiki. "Qwen4-35B-A3B." 버전 5d8b0f02, 2026-12-08. https://mimirwiki.com/ko/wiki/qwen4-35b-a3b
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/qwen4-35b-a3b](https://mimirwiki.com/ko/wiki/qwen4-35b-a3b)

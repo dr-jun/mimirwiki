@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/medgemma-2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/medgemma-2](https://mimirwiki.com/hi/wiki/medgemma-2)
+
 # MedGemma 2
 
 > MedGemma 2 स्वास्थ्य सेवा के एआई डेवलपरों के लिए Google का खुले वज़न वाला बहुमाध्यमी आधार मॉडल परिवार है। इसे 3 दिसंबर 2026 को Gemma 4 आर्किटेक्चर पर जारी किया गया। इसमें चिकित्सा टूल को सीधे कॉल करने और उत्तरों को संदर्भ से जोड़ने (ग्राउंडिंग) की अंतर्निहित क्षमताएँ हैं। इसके दो संस्करण हैं। सर्वर के लिए 26B Mixture-of-Experts मॉडल प्रति टोकन 4 अरब पैरामीटर सक्रिय करता है। हल्का E4B मॉडल LiteRT-LM के ज़रिए लगभग 4 से 5 GB RAM में डिवाइस पर ऑफ़लाइन चल सकता है। Google के अनुसार, यह डेवलपरों के लिए शुरुआती आधार है। इसे स्वतंत्र नैदानिक टूल के रूप में उपयोग के लिए जारी नहीं किया गया है और हर लक्षित कार्य के लिए फ़ाइन-ट्यूनिंग और सत्यापन आवश्यक हैं।
@@ -123,3 +125,6 @@ MedGemma 2 26B MoE सर्वर के लिए बना 26 अरब प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "MedGemma 2." संस्करण d9f6ab9c, 2026-12-06. https://mimirwiki.com/hi/wiki/medgemma-2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/medgemma-2](https://mimirwiki.com/hi/wiki/medgemma-2)

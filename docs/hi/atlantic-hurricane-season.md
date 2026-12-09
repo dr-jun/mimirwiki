@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/atlantic-hurricane-season](https://mimirwiki.com/hi/wiki/atlantic-hurricane-season)
+
 # अटलांटिक तूफान मौसम
 
 > अटलांटिक तूफान मौसम आधिकारिक तौर पर 1 जून से 30 नवंबर तक चलता है, जिसमें NOAA जलवायु विज्ञान के अनुसार औसतन 14 नामित तूफान, 7 हरिकेन और 3 बड़े हरिकेन आते हैं। अत्यंत प्रबल अल नीनो से प्रभावित 2026 का अटलांटिक मौसम 30 नवंबर 2026 को सामान्य से कम गतिविधि के साथ समाप्त हुआ, जिसमें NOAA के अगस्त के 7 से 13 नामित तूफानों के पूर्वानुमान के मुकाबले 10 नामित तूफान और 1 हरिकेन (120 मील प्रति घंटा की शीर्ष हवाओं वाला बड़ा हरिकेन इसायास) दर्ज हुए।
@@ -123,3 +125,6 @@ NOAA और NESDIS ने बताया कि एक अत्यंत प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अटलांटिक तूफान मौसम." संस्करण c866ab93, 2026-12-01. https://mimirwiki.com/hi/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/atlantic-hurricane-season](https://mimirwiki.com/hi/wiki/atlantic-hurricane-season)

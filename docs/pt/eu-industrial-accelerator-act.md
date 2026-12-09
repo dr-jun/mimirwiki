@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act)
+
 # Regulamento para a Aceleração Industrial da UE
 
 > O IAA é uma proposta legislativa da Comissão Europeia de 4 de março de 2026 que visa elevar a participação da indústria transformadora para 20% do PIB da UE até 2035. Prevê critérios de produção na UE e de baixas emissões de carbono na contratação pública e nos subsídios para o aço, o cimento, o alumínio, os automóveis e as tecnologias limpas. Em 3 de dezembro de 2026, os Estados-Membros continuavam divididos quanto à elegibilidade de países terceiros para veículos elétricos e componentes.
@@ -124,3 +126,6 @@ O estudo preliminar da ACEA de 2 de dezembro de 2026 concluiu que o IAA, na form
 ## Citar esta página
 
 Mimirwiki. "Regulamento para a Aceleração Industrial da UE." Versão e3d8d50c, 2026-12-04. https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions)
+
 # 韩国金融机构检查与制裁制度
 
 > 韩国依据《关于设立金融委员会等的法律》（第38条规定受检机构范围）、该法施行令及《金融机构检查与制裁规定》，规范定期检查、不定期检查和制裁程序。2026年11月27日，金融委员会和金融监督院联合公布《金融行政改革方案》，提出将定期检查的重点转向预防性的经营状况评估及重点领域和薄弱环节检查，将不定期检查的提前通知期限延长至7个工作日，并缩小免予事先通知的适用范围。
@@ -118,3 +120,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国金融机构检查与制裁制度." 版本 de1e1a21, 2026-11-29. https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act)
+
 # 欧盟《工业加速器法案》
 
 > 欧盟《工业加速器法案》（IAA）是欧盟委员会于2026年3月4日提出的立法提案，拟在钢铁、水泥、铝、汽车和清洁技术领域的公共采购与补贴中引入“欧盟制造”和低碳标准，到2035年将制造业占欧盟GDP的比重提高到20%。截至2026年12月3日，成员国对第三国电动汽车及零部件的资格仍有分歧。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟《工业加速器法案》." 版本 d58f0ebf, 2026-12-04. https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act)

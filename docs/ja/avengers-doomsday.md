@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/avengers-doomsday](https://mimirwiki.com/ja/wiki/avengers-doomsday)
+
 # アベンジャーズ／ドゥームズデイ
 
 > アンソニー・ルッソおよびジョー・ルッソが監督、スティーヴン・マクフィーリーとマイケル・ウォルドロンが脚本を務める『アベンジャーズ／ドゥームズデイ』は、MPAAレーティングPG-13に指定されており、3つの異なるユニバースのヒーローたちが存亡の危機に立ち向かう物語である。マーベル・スタジオは2025年3月26日に製作開始と初期キャストを発表し、2026年9月25日の『アベンジャーズ／エンドゲーム』再上映で限定映像を初公開したほか、2026年11月23日には新たな公式予告編とあわせてDisney+アプリ内での映画チケット購入機能を提供開始した。
@@ -124,3 +126,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "アベンジャーズ／ドゥームズデイ." 版 98647978, 2026-12-02. https://mimirwiki.com/ja/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/avengers-doomsday](https://mimirwiki.com/ja/wiki/avengers-doomsday)

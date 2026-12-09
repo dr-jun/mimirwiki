@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/qwen4-35b-a3b
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/qwen4-35b-a3b](https://mimirwiki.com/ar/wiki/qwen4-35b-a3b)
+
 # Qwen4-35B-A3B
 
 > طُرح Qwen4-35B-A3B عبر Hugging Face وGitHub وQwenCloud. يقبل النصوص والصور والفيديو، ويدعم أصيلًا نافذة سياق من مليون رمز. تجمع بنيته الهجينة بين 30 طبقة Gated DeltaNet و10 طبقات Qwen Sparse Attention، وتضم 256 خبيرًا خاضعًا للتوجيه، ينشط منهم 8 لكل رمز، إلى جانب خبير مشترك. نشر ISTA-DASLab نسخ GGUF لبطاقات رسومية بذاكرة 16 غيغابايت، وعرض فريق Atomic Chat ما قال إنه تشغيل محلي لنسخة مكمّمة إلى بتين على iPhone 16 Pro بنقل بعض البيانات إلى ذاكرة الفلاش.
@@ -122,3 +124,6 @@ Qwen4-35B-A3B نموذج لغوي مفتوح الأوزان يدعم تعدد ا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Qwen4-35B-A3B." الإصدار c638176d, 2026-12-08. https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/qwen4-35b-a3b](https://mimirwiki.com/ar/wiki/qwen4-35b-a3b)

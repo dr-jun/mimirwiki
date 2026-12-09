@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-digital-services-act](https://mimirwiki.com/ru/wiki/eu-digital-services-act)
+
 # Акт ЕС о цифровых услугах
 
 > Акт ЕС о цифровых услугах (DSA) устанавливает для онлайн-посредников и крупных платформ требования к прозрачности, отчётности и управлению системными рисками. За подтверждённое нарушение предусмотрен штраф до 6% мирового годового оборота. 3 декабря 2026 года Европейская комиссия опубликовала предварительные выводы о нарушении DSA компанией Meta в связи с мошеннической рекламой в Facebook и Instagram.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Акт ЕС о цифровых услугах." Версия 55bf97d3, 2026-12-04. https://mimirwiki.com/ru/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-digital-services-act](https://mimirwiki.com/ru/wiki/eu-digital-services-act)

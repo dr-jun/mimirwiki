@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-food-allergen-labeling](https://mimirwiki.com/ar/wiki/us-food-allergen-labeling)
+
 # وسم مسببات الحساسية الغذائية في الولايات المتحدة
 
 > يُلزم قانون FALCPA لعام 2004 وقانون FASTER لعام 2021 بالإفصاح على عبوات الأغذية الخاضعة لتنظيم إدارة الغذاء والدواء الأمريكية عن تسعة مسببات رئيسية للحساسية: الحليب والبيض والأسماك والقشريات البحرية والمكسرات الشجرية والفول السوداني والقمح وفول الصويا والسمسم. ويكون الإفصاح في قائمة المكونات أو في عبارة «يحتوي على». والعبارات التحذيرية مثل «قد يحتوي على» طوعية، فيما يؤدي وجود مسببات حساسية غير مصرّح بها إلى سحب المنتجات تحت إشراف الإدارة.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "وسم مسببات الحساسية الغذائية في الولايات المتحدة." الإصدار 7b20f903, 2026-11-30. https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-food-allergen-labeling](https://mimirwiki.com/ar/wiki/us-food-allergen-labeling)

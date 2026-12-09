@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/google-wallet](https://mimirwiki.com/ko/wiki/google-wallet)
+
 # 구글 월렛 (Google Wallet)
 
 > 2026년 11월 17일 미국에서 출시된 iOS용 구글 월렛은 Gmail과 연동해 탑승권·티켓·멤버십·영수증·배송 현황을 정리하고 온라인 구글 페이 결제용 카드를 보관할 수 있지만, 매장 단말기 비접촉 결제(tap-to-pay)는 지원하지 않는다.
@@ -108,3 +110,6 @@ Gmail 및 기타 구글 앱과 연동된 탑승권, 행사 티켓, 영수증, �
 ## 이 문서 인용하기
 
 Mimirwiki. "구글 월렛 (Google Wallet)." 버전 32982e69, 2026-11-26. https://mimirwiki.com/ko/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/google-wallet](https://mimirwiki.com/ko/wiki/google-wallet)

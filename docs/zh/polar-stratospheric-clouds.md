@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/polar-stratospheric-clouds](https://mimirwiki.com/zh/wiki/polar-stratospheric-clouds)
+
 # 极地平流层云
 
 > 极地平流层云（PSCs）是冬季极地平流层气温低于约195 K时在15至30千米高度形成的云，由过冷三元溶液液滴、三水合硝酸晶体或水冰晶体组成。冰晶型极地平流层云（贝母云）因光的衍射和干涉呈现珍珠母般的虹彩。云粒子表面的非均相反应可活化氯，导致平流层臭氧损耗。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "极地平流层云." 版本 34b2581a, 2026-12-07. https://mimirwiki.com/zh/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/polar-stratospheric-clouds](https://mimirwiki.com/zh/wiki/polar-stratospheric-clouds)

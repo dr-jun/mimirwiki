@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/wiki/korea-research-institute-spin-offs)
+
 # Korean Research Institute Spin-offs
 
 > Korean Research Institute Spin-offs are companies registered inside South Korea's Special R&D Zones under Article 9-3 of the Special Act on the Promotion of Special Research and Development Zones, where a public research institute or university holds at least 10% equity to commercialize public technology. As of late November 2026, 1,389 spin-offs operated across 19 zones nationwide.
@@ -126,3 +128,6 @@ On December 7, 2026, MSIT selected 16 companies under a new three-tier brand sys
 ## Cite this page
 
 Mimirwiki. "Korean Research Institute Spin-offs." Version 68ddf0ba, 2026-12-07. https://mimirwiki.com/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/wiki/korea-research-institute-spin-offs)

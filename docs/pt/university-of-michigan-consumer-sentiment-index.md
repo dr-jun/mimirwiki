@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/pt/wiki/university-of-michigan-consumer-sentiment-index)
+
 # Índice de Sentimento do Consumidor da Universidade de Michigan
 
 > O Índice de Sentimento do Consumidor (ICS) mede mensalmente as percepções dos consumidores dos Estados Unidos com base em uma pesquisa da Universidade de Michigan, que acompanha essas tendências desde 1946. Os resultados preliminares e definitivos incluem o índice geral, os subíndices de Condições Econômicas Atuais e de Expectativas do Consumidor, além das expectativas de inflação. Em 4 de dezembro de 2026, um gráfico especial mostrou que o índice subiu em dezembro, mas permaneceu abaixo dos níveis de janeiro e fevereiro de 2026.
@@ -126,3 +128,6 @@ Sim. As divulgações mensais apresentam as expectativas de inflação dos consu
 ## Citar esta página
 
 Mimirwiki. "Índice de Sentimento do Consumidor da Universidade de Michigan." Versão 08b1059d, 2026-12-05. https://mimirwiki.com/pt/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/pt/wiki/university-of-michigan-consumer-sentiment-index)

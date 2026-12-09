@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/zh/wiki/rbi-integrated-ombudsman-scheme)
+
 # 印度储备银行综合申诉专员制度
 
 > 印度储备银行综合申诉专员制度（RB-IOS）采用“一个国家、一套申诉专员制度”模式，为纳入适用范围的银行、指定非银行金融公司、非银行预付支付工具发行机构和信用信息公司的客户提供统一、免费的投诉处理渠道。2026年版于2026年7月1日生效，取代2021年版。2026年12月2日，印度储备银行发布了《2025至2026年度申诉专员制度年报》，涵盖2021年版制度下2025年4月至2026年3月的运行情况。
@@ -121,3 +123,6 @@ RB-IOS 2026年版自2026年7月1日起生效，适用于指定类别的受监管
 ## 引用本页
 
 Mimirwiki. "印度储备银行综合申诉专员制度." 版本 b3f9e276, 2026-12-05. https://mimirwiki.com/zh/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/zh/wiki/rbi-integrated-ombudsman-scheme)

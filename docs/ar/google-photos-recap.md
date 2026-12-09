@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/google-photos-recap](https://mimirwiki.com/ar/wiki/google-photos-recap)
+
 # ملخّص العام في صور Google
 
 > أطلقت Google ملخّص العام في صور Google في ديسمبر 2024، وبدأت طرح نسخته السنوية الثالثة في 7 ديسمبر 2026 على Android وiOS. يتاح ملخّص 2026 خلال ديسمبر في شريط الذكريات المميّزة وعلامة تبويب «المجموعات»، ويتيح استبدال الصور وإخفاء أشخاص واختيار الموسيقى وتحرير المقاطع بقوالب CapCut. ويمكن للمستخدمين الذين فعّلوا ميزات Gemini في صور Google الحصول على تعليقات توضيحية وقصص ذات موضوعات محدّدة ينشئها Gemini.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ملخّص العام في صور Google." الإصدار cb30f305, 2026-12-08. https://mimirwiki.com/ar/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/google-photos-recap](https://mimirwiki.com/ar/wiki/google-photos-recap)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/pce-price-index](https://mimirwiki.com/pt/wiki/pce-price-index)
+
 # Índice de Preços das Despesas de Consumo Pessoal (Personal Consumption Expenditures Price Index)
 
 > O Índice de Preços PCE mede as variações de preços nos gastos de consumo dos EUA, o que é diferente do crescimento nominal dos gastos PCE. Para outubro de 2026 (divulgado em 25 de novembro de 2026), o BEA informou inflação PCE geral de +0,3% no mês (+3,8% em 12 meses) e inflação PCE core de +0,3% no mês (+3,3% em 12 meses). Os gastos PCE em dólares correntes subiram 0,3%, e o PCE real ficou estável (0,0%).
@@ -113,3 +115,6 @@ O BEA programou para 23 de dezembro de 2026, às 8h30 (EST), a divulgação do r
 ## Citar esta página
 
 Mimirwiki. "Índice de Preços das Despesas de Consumo Pessoal (Personal Consumption Expenditures Price Index)." Versão 0518de06, 2026-11-26. https://mimirwiki.com/pt/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/pce-price-index](https://mimirwiki.com/pt/wiki/pce-price-index)

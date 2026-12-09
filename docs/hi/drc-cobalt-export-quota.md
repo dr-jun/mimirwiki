@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/drc-cobalt-export-quota](https://mimirwiki.com/hi/wiki/drc-cobalt-export-quota)
+
 # डीआरसी कोबाल्ट निर्यात कोटा
 
 > फरवरी 2025 में अस्थायी कोबाल्ट निर्यात प्रतिबंध लगाने (जून 2025 में बढ़ाए जाने) के बाद, डीआरसी ने अक्टूबर 2025 में एक निर्यात कोटा प्रणाली लागू की, जिसमें 2026 और 2027 के लिए वार्षिक निर्यात सीमा 96,600 मीट्रिक टन (87,000 टन आवंटित और 9,600 टन सरकारी भंडार के लिए) तय की गई। 2026 के मध्य से कोबाल्ट की कीमतों में लगातार गिरावट का हवाला देते हुए, ARECOMS ने 9 नवंबर को निर्णय संख्या 002/ARECOMS/2026 अपनाया और 23 नवंबर को विज्ञप्ति संख्या 2026/004 में 30 नवंबर 2026 से सभी कोबाल्ट निर्यात पर पूर्ण निलंबन की घोषणा की, अप्रयुक्त कोटा को फ्रीज कर दिया और मार्च 2027 के अंत में चार महीने की समीक्षा निर्धारित की।
@@ -123,3 +125,6 @@ ARECOMS ने 2026 के मध्य से अंतरराष्ट्र
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डीआरसी कोबाल्ट निर्यात कोटा." संस्करण 88b9cbe4, 2026-12-02. https://mimirwiki.com/hi/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/drc-cobalt-export-quota](https://mimirwiki.com/hi/wiki/drc-cobalt-export-quota)

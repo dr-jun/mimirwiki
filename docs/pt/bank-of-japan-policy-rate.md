@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate)
+
 # Taxa básica de juros do Banco do Japão
 
 > Após encerrar em março de 2024 sua estrutura de flexibilização monetária em larga escala vigente por mais de uma década, o Banco do Japão elevou gradualmente sua taxa de juros básica para cerca de 1,25% em 30 de novembro de 2026. Em discurso em Nagoya em 30 de novembro de 2026, o presidente do BOJ, Kazuo Ueda, afirmou que as condições financeiras permanecem acomodatícias e que o banco continuará elevando a taxa básica e ajustando o grau de estímulo monetário conforme a evolução econômica e dos preços. A próxima Reunião de Política Monetária agendada ocorrerá de 17 a 18 de dezembro de 2026, e as decisões oficiais permanecem distintas das declarações do presidente, das expectativas do mercado e dos cronogramas de compra de títulos JGB.
@@ -123,3 +125,6 @@ Não. As compras definitivas de Títulos do Governo Japonês seguem um cronogram
 ## Citar esta página
 
 Mimirwiki. "Taxa básica de juros do Banco do Japão." Versão c150b41d, 2026-12-02. https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate)

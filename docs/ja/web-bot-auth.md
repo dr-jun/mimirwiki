@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/web-bot-auth
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/web-bot-auth](https://mimirwiki.com/ja/wiki/web-bot-auth)
+
 # Web Bot Auth
 
 > Web Bot Authは、RFC 9421 HTTP Message Signaturesを基盤とし、クローラーやAIエージェントなどの自動化HTTPクライアントを認証する暗号認証プロトコルである。クライアントは秘密鍵で送信リクエストに署名し、通常/.well-known/http-message-signatures-directoryに配置されるJWKSディレクトリに公開鍵を公開することで、サーバーによる身元検証を可能にする。IETFのwebbotauthワーキンググループがこの仕様を策定している。
@@ -181,3 +183,6 @@ draft-ietf-webbotauth-httpsig-protocol-01では、検証済みのSignature-Agent
 ## このページを引用する
 
 Mimirwiki. "Web Bot Auth." 版 47f26a34, 2026-11-23. https://mimirwiki.com/ja/wiki/web-bot-auth
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/web-bot-auth](https://mimirwiki.com/ja/wiki/web-bot-auth)

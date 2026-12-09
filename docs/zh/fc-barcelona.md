@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fc-barcelona](https://mimirwiki.com/zh/wiki/fc-barcelona)
+
 # FC Barcelona（巴塞罗那足球俱乐部）
 
 > FC Barcelona是一家位于巴塞罗那的足球俱乐部，主帅为汉西·弗里克。2026年11月25日，球队在欧洲冠军联赛2026-27赛季联赛阶段第5轮客场以4比1战胜萨巴赫足球俱乐部（Sabah FK），比赛地点为巴库。安东尼·戈登两度破门，卡里姆·阿德耶米和加夫列尔·热苏斯各入一球。
@@ -113,3 +115,6 @@ FC Barcelona在巴库客场以4比1获胜，安东尼·戈登两度破门，卡�
 ## 引用本页
 
 Mimirwiki. "FC Barcelona（巴塞罗那足球俱乐部）." 版本 97e0d897, 2026-11-25. https://mimirwiki.com/zh/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fc-barcelona](https://mimirwiki.com/zh/wiki/fc-barcelona)

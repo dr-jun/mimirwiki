@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/best-buy](https://mimirwiki.com/hi/wiki/best-buy)
+
 # बेस्ट बाय (Best Buy)
 
 > 24 नवंबर 2026 को Best Buy ने तीसरी तिमाही वित्तीय वर्ष 2027 (31 अक्टूबर 2026 को समाप्त) के परिणाम घोषित किए। उद्यम राजस्व 9.672 अरब डॉलर से बढ़कर 10.236 अरब डॉलर रहा और उद्यम तुलनीय बिक्री वृद्धि 6.1% रही, जो पाँच वर्षों में उसकी सर्वाधिक है। घरेलू तुलनीय ऑनलाइन बिक्री 10.8% बढ़ी, GAAP डाइल्यूटेड EPS 1.66 डॉलर (समायोजित 1.62 डॉलर) रहा, और CEO जेसन बोनफिग ने 2026 के होलीडे सीज़न से पहले पूर्ण वर्ष FY27 राजस्व मार्गदर्शन को 43.0 अरब डॉलर से 43.3 अरब डॉलर तक बढ़ा दिया।
@@ -130,3 +132,6 @@ Best Buy ने 17 नवंबर 2026 को घोषणा की कि उ
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बेस्ट बाय (Best Buy)." संस्करण 3999c56a, 2026-11-29. https://mimirwiki.com/hi/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/best-buy](https://mimirwiki.com/hi/wiki/best-buy)

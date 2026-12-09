@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # Sistema di sorveglianza delle epidemie di malattie di origine alimentare (FDOSS)
 
 > I CDC definiscono un'epidemia di malattia di origine alimentare come due o più casi di una malattia simile causata da un cibo o una bevanda contaminati comuni. Tramite il NORS, il FDOSS registra date, luoghi, numero di casi, alimenti implicati (classificati secondo lo schema IFSAC), patogeni, contesti e fattori contribuenti come contaminazione, proliferazione e sopravvivenza. Nel 2024 i CDC hanno spostato l'accesso pubblico ai dati NORS sulla BEAM Dashboard, mentre un riepilogo MMWR del marzo 2025, che copre il periodo dal 2014 al 2022, indica circa 800 epidemie di origine alimentare l'anno negli Stati Uniti.
@@ -121,3 +123,6 @@ Un *Surveillance Summary* dell'MMWR dei CDC del marzo 2025, che copre il periodo
 ## Cita questa pagina
 
 Mimirwiki. "Sistema di sorveglianza delle epidemie di malattie di origine alimentare (FDOSS)." Versione 048d0afc, 2026-11-29. https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system)

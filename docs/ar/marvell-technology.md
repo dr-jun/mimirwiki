@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/marvell-technology](https://mimirwiki.com/ar/wiki/marvell-technology)
+
 # مارفيل تكنولوجي
 
 > مارفيل تكنولوجي (ناسداك: MRVL) شركة أمريكية تصمم أشباه الموصلات للبنية التحتية لمراكز البيانات والشبكات والربط، بما فيها الشرائح المخصصة. وسجلت في الربع الثاني من السنة المالية 2027، المنتهي في 1 أغسطس 2026، صافي إيرادات قياسيًا بلغ 2.739 مليار دولار، جاء 79% منه من مراكز البيانات. وتوقعت إيرادات للربع الثالث قدرها 3.150 مليار دولار بهامش ±5%، قبل إعلان النتائج المقرر في 1 ديسمبر 2026.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مارفيل تكنولوجي." الإصدار 5d9e5ec1, 2026-11-30. https://mimirwiki.com/ar/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/marvell-technology](https://mimirwiki.com/ar/wiki/marvell-technology)

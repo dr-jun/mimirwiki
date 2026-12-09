@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/zh/wiki/shodo-japanese-calligraphy)
+
 # 书道（日本书法）
 
 > 书道是日本的传统书法与社会实践，涵盖用笔、墨、砚、纸书写汉字和假名，以及篆刻。它融入新年试笔（kakizome）、书信和来宾簿题签等日常与礼仪活动。2026年12月1日，「书道：日本的书法」（第02263号）正式列入联合国教科文组织《人类非物质文化遗产代表作名录》，成为日本第24个入选项目。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "书道（日本书法）." 版本 01643b0c, 2026-12-05. https://mimirwiki.com/zh/wiki/shodo-japanese-calligraphy
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/zh/wiki/shodo-japanese-calligraphy)

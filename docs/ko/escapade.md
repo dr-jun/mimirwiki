@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/escapade](https://mimirwiki.com/ko/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE는 NASA와 UC 버클리가 Blue·Gold 쌍둥이 궤도선으로 태양풍에 의한 화성 대기 손실을 연구하는 임무이다. 2025-11-13 Blue Origin New Glenn으로 발사된 뒤 2026-11-07과 2026-11-09 동력 지구 근접 비행을 완료했으며, NASA는 2026-11-23 지구 고별 사진을 공개했다. 화성 도착 목표는 2027년 9월이다.
@@ -132,3 +134,6 @@ Blue는 2026-11-07, Gold는 2026-11-09에 동력 지구 근접 비행을 마쳤�
 ## 이 문서 인용하기
 
 Mimirwiki. "ESCAPADE." 버전 4b466c1e, 2026-11-24. https://mimirwiki.com/ko/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/escapade](https://mimirwiki.com/ko/wiki/escapade)

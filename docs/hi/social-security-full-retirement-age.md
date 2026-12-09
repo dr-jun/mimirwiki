@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/social-security-full-retirement-age](https://mimirwiki.com/hi/wiki/social-security-full-retirement-age)
+
 # सामाजिक सुरक्षा पूर्ण सेवानिवृत्ति आयु
 
 > संघीय सामाजिक सुरक्षा कानून (42 U.S.C. §416 और 20 CFR §404.409) के तहत पूर्ण सेवानिवृत्ति आयु धीरे-धीरे बढ़ी। 1938 से पहले जन्मे लोगों के लिए यह 65 थी, जबकि 1960 या उसके बाद जन्मे लोगों के लिए यह 67 है। 62 वर्ष की आयु में लाभ का दावा करने से मासिक लाभ स्थायी रूप से घट जाता है, जबकि पूर्ण सेवानिवृत्ति आयु के बाद दावा टालने पर 70 वर्ष की आयु तक लाभ बढ़ता है। 20 नवंबर 2026 को Claiming Age Clarity Act (H.R. 5284) कानून बना। यह सामाजिक सुरक्षा प्रशासन (Social Security Administration, SSA) को अपनी सामग्री में 'full retirement age' के स्थान पर 'standard monthly benefit age' शब्द लिखने का निर्देश देता है, और इससे वैधानिक लाभ आयु नहीं बदलती।
@@ -119,3 +121,6 @@ H.R. 5284 की धारा 2 के तहत, सामाजिक सु�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सामाजिक सुरक्षा पूर्ण सेवानिवृत्ति आयु." संस्करण 011f494e, 2026-11-29. https://mimirwiki.com/hi/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/social-security-full-retirement-age](https://mimirwiki.com/hi/wiki/social-security-full-retirement-age)

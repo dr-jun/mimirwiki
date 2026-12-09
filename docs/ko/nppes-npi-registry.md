@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nppes-npi-registry
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nppes-npi-registry](https://mimirwiki.com/ko/wiki/nppes-npi-registry)
+
 # NPPES와 국가 의료 제공자 식별번호(NPI)
 
 > NPPES는 미국 메디케어·메디케이드 서비스 센터(CMS)가 의료 제공자에게 국가 의료 제공자 식별번호(NPI)를 부여하는 시스템이며, NPI는 HIPAA에 따른 10자리 표준 식별자다. 공개 데이터는 NPI 레지스트리에서 검색하거나 읽기 전용 API로 조회할 수 있고, 월간 및 주간 파일로 내려받을 수도 있다. NPI가 있다고 해서 의료 제공자의 면허나 자격이 확인되는 것은 아니다.
@@ -191,3 +193,6 @@ CMS는 NPI 레지스트리가 매일 갱신된다고 설명하며, API도 NPPES�
 ## 이 문서 인용하기
 
 Mimirwiki. "NPPES와 국가 의료 제공자 식별번호(NPI)." 버전 9e392721, 2026-11-24. https://mimirwiki.com/ko/wiki/nppes-npi-registry
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nppes-npi-registry](https://mimirwiki.com/ko/wiki/nppes-npi-registry)

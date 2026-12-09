@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/long-acting-lenacapavir-prep
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep)
+
 # الوقاية قبل التعرّض باستخدام ليناكابافير طويل المفعول
 
 > في 14 يوليو 2025، أوصت منظمة الصحة العالمية (WHO) بليناكابافير القابل للحقن خيارًا إضافيًا للوقاية من فيروس العوز المناعي البشري، إلى جانب استراتيجيات محدّثة للفحص عند استخدام الوقاية قبل التعرّض بالحقن طويلة المفعول. وفي الاتحاد الأوروبي، نشرت الوكالة الأوروبية للأدوية (EMA) تقرير التقييم الأوروبي العلني لدواء Yeytuo (ليناكابافير) للبالغين والمراهقين الذين يبلغ وزنهم 35 كغ على الأقل ويزداد لديهم خطر الإصابة بعدوى HIV-1، مع اشتراط فحص الفيروس قبل البدء وقبل كل حقنة تُعطى كل ستة أشهر.
@@ -115,3 +117,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الوقاية قبل التعرّض باستخدام ليناكابافير طويل المفعول." الإصدار 662b1af9, 2026-11-29. https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep)

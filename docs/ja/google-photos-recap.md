@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/google-photos-recap](https://mimirwiki.com/ja/wiki/google-photos-recap)
+
 # Google フォトの年間ハイライト
 
 > Google フォトの年間ハイライトは、2024 年 12 月に始まった年末の振り返り機能で、2026 年 12 月 7 日に Android と iOS 向けの第 3 回の提供が始まった。12 月中は「おすすめの思い出」のカルーセルや「コレクション」タブから利用でき、写真の差し替え、人物の非表示、BGM の選択、CapCut テンプレートでの編集に対応する。Google フォトの Gemini 機能を有効にすると、Gemini が生成するキャプションやテーマ別ストーリーも利用できる。
@@ -122,3 +124,6 @@ Google フォトの Gemini 機能に関するプライバシー情報による�
 ## このページを引用する
 
 Mimirwiki. "Google フォトの年間ハイライト." 版 efedd7e7, 2026-12-08. https://mimirwiki.com/ja/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/google-photos-recap](https://mimirwiki.com/ja/wiki/google-photos-recap)

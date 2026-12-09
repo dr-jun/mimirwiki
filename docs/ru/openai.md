@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/openai](https://mimirwiki.com/ru/wiki/openai)
+
 # OpenAI
 
 > OpenAI занимается исследованиями и разработкой продуктов в области ИИ в США. После реорганизации 28 октября 2025 года в её состав входят некоммерческий фонд OpenAI Foundation и подконтрольная ему коммерческая корпорация общественной пользы OpenAI Group PBC. OpenAI разрабатывает модели GPT и ChatGPT. 2 декабря 2026 года OpenAI открыла доступ к ChatGPT Dots подписчикам Plus и начала сотрудничество с AWS AI Factories по локальному развёртыванию. 4 декабря она опубликовала условия доступа для государственных и муниципальных учреждений Калифорнии после заключения соглашения штата SITeS 1 декабря.
@@ -191,3 +193,6 @@ OpenAI разделяет веб-краулеры по назначению, ч�
 ## Цитировать эту страницу
 
 Mimirwiki. "OpenAI." Версия c20c6033, 2026-12-05. https://mimirwiki.com/ru/wiki/openai
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/openai](https://mimirwiki.com/ru/wiki/openai)

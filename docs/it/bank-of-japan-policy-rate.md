@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate)
+
 # Tasso di riferimento della Banca del Giappone
 
 > Dopo aver concluso nel marzo 2024 il proprio quadro di allentamento monetario su larga scala durato oltre un decennio, la Banca del Giappone ha gradualmente portato il tasso di interesse di riferimento intorno all'1,25 per cento al 30 novembre 2026. In un discorso tenuto il 30 novembre 2026 a Nagoya, il governatore della BOJ Kazuo Ueda ha dichiarato che le condizioni finanziarie restano accomodanti e che la banca continuerà ad aumentare il tasso di riferimento e a regolare l'orientamento monetario in linea con l'andamento economico e dei prezzi. La prossima Riunione di Politica Monetaria programmata si terrà il 17 e 18 dicembre 2026 e le decisioni formali restano distinte dalle dichiarazioni del governatore, dalle attese di mercato e dai calendari di acquisto dei JGB.
@@ -123,3 +125,6 @@ No. Gli acquisti definitivi di Titoli di Stato Giapponesi seguono un calendario 
 ## Cita questa pagina
 
 Mimirwiki. "Tasso di riferimento della Banca del Giappone." Versione 30d440a2, 2026-12-02. https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate)

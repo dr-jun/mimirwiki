@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/aws-transform
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/aws-transform](https://mimirwiki.com/ar/wiki/aws-transform)
+
 # AWS Transform
 
 > AWS Transform هي خدمة من AWS لترحيل أحمال العمل القديمة إلى السحابة، وتحديث الحواسيب المركزية وWindows، والمعالجة المستمرة للديون التقنية عبر مستودعات GitHub وGitLab وBitbucket. وصل التحديث المستمر إلى التوفر العام في 3 أغسطس 2026، وأضافت تحديثات re:Invent في نوفمبر 2026 الترحيل المتمحور حول التطبيقات، وروابط أحداث دورة الحياة في AWS Health، ومعاينة وكيل بناء الحواسيب المركزية، ودعم Amazon EBS Adaptive Volumes (gp3a وio2a) في 30 نوفمبر 2026.
@@ -122,3 +124,6 @@ AWS Transform هي خدمة وكيلية للترحيل السحابي وتحد�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "AWS Transform." الإصدار 2eade7f6, 2026-12-01. https://mimirwiki.com/ar/wiki/aws-transform
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/aws-transform](https://mimirwiki.com/ar/wiki/aws-transform)

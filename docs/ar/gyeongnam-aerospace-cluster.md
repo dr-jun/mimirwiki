@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster)
+
 # مجمع جيونغنام للفضاء والطيران
 
 > مجمع جيونغنام للفضاء والطيران هو المركز الإقليمي الكوري للصناعات الفضائية والدفاعية، ويتمركز في ساتشيون وجينجو بمقاطعة جيونغسانغ الجنوبية. وبموجب مذكرة تفاهم استثمارية بقيمة 1.5 تريليون وون وُقّعت في 23 نوفمبر 2026، تخطط شركة صناعات الفضاء الكورية (KAI) لاستثمارات على مدى خمس سنوات من 2027 إلى 2031 تشمل تقنيات الطائرات التجارية من الجيل التالي، وتوطين أجزاء الطيران عالية القيمة، والبنية التحتية للأقمار الصناعية، وأنظمة القتال من الجيل التالي.
@@ -116,3 +118,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مجمع جيونغنام للفضاء والطيران." الإصدار 9637029e, 2026-11-28. https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster)

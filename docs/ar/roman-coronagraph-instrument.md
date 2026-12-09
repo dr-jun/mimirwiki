@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument)
+
 # أداة حجب ضوء النجوم في تلسكوب رومان
 
 > تجري أداة المجال الواسع (WFI)، وهي الأداة الرئيسية في تلسكوب رومان، مسوحات بانورامية للفضاء السحيق، بينما تستخدم أداة حجب ضوء النجوم أقنعة بصرية وتقنيات للتحكم في جبهة الموجة، تُعرف باسم «حفر البقعة المظلمة»، لإخماد وهج النجوم القريبة. وفي 7 ديسمبر 2026، عرضت ناسا ومختبر الدفع النفاث أول اختبار أظهرت فيه الأداة قدرتها على حجب أكثر من 99.9999% من ضوء بيتا القاعدة، وهو نجم ساطع في سماء نصف الكرة الجنوبي. وأثبت الاختبار صلاحية تقنية التصوير عالي التباين اللازمة لتصوير كواكب خارجية أقدم وأبرد وأخفت بتلسكوب رومان والمراصد المستقبلية.
@@ -114,3 +116,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أداة حجب ضوء النجوم في تلسكوب رومان." الإصدار 548a63f3, 2026-12-09. https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument)

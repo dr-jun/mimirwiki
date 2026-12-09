@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ru/wiki/korea-program-trading-sidecar)
+
 # Механизм сайдкар для программной торговли на Корейской бирже
 
 > При резком изменении цен индексных фьючерсов Корейская биржа (KRX) на пять минут приостанавливает действие заявок на покупку или продажу акций в рамках программной торговли. На KOSPI сайдкар срабатывает, если цена фьючерсов на KOSPI 200 в течение минуты остаётся как минимум на 5% выше или ниже исходного уровня. На KOSDAQ требуется, чтобы в течение одной и той же минуты цена фьючерсов на KOSDAQ 150 отклонялась не менее чем на 6%, а сам индекс KOSDAQ 150 отклонялся не менее чем на 3%. 4 декабря 2026 года сайдкар на продажу сработал на обеих площадках.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Механизм сайдкар для программной торговли на Корейской бирже." Версия c3b20717, 2026-12-05. https://mimirwiki.com/ru/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ru/wiki/korea-program-trading-sidecar)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xbrl
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/xbrl](https://mimirwiki.com/zh/wiki/xbrl)
+
 # XBRL（可扩展商业报告语言）
 
 > XBRL 是一项开放的数字报告标准，通过为财务和商业披露数据添加标签，使软件能够自动解析、验证和比较报告数值。分类标准定义报告概念及其关系，实例报告为这些概念关联数值、期间和单位。内嵌式 XBRL（iXBRL）将标签直接嵌入 HTML 或 XHTML 文档，美国证券交易委员会和欧盟欧洲单一电子格式（ESEF）等主要监管框架均要求采用这一格式。
@@ -121,3 +123,6 @@ iXBRL 将机器可读的 XBRL 标签直接嵌入供人阅读的 HTML 或 XHTML �
 ## 引用本页
 
 Mimirwiki. "XBRL（可扩展商业报告语言）." 版本 0ec6a963, 2026-12-04. https://mimirwiki.com/zh/wiki/xbrl
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/xbrl](https://mimirwiki.com/zh/wiki/xbrl)

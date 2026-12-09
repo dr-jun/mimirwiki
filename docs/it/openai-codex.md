@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai-codex
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/openai-codex](https://mimirwiki.com/it/wiki/openai-codex)
+
 # OpenAI Codex
 
 > OpenAI Codex è la suite di agenti di OpenAI per l’ingegneria del software, disponibile tramite Codex CLI, l’app desktop di ChatGPT, gli IDE e gli spazi di lavoro remoti di Codex Cloud. Lanciata a maggio 2025 e generalmente disponibile da ottobre 2025, consente di delegare attività di programmazione, debugging e gestione delle pull request ad ambienti isolati. Nel cloud, il browser e il pannello desktop permettono di testare applicazioni in esecuzione senza configurare Playwright in locale.
@@ -130,3 +132,6 @@ Negli spazi di lavoro Enterprise, Browser Use e Computer Use ereditano le impost
 ## Cita questa pagina
 
 Mimirwiki. "OpenAI Codex." Versione 99f35629, 2026-12-03. https://mimirwiki.com/it/wiki/openai-codex
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/openai-codex](https://mimirwiki.com/it/wiki/openai-codex)

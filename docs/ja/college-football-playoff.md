@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/college-football-playoff
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/college-football-playoff](https://mimirwiki.com/ja/wiki/college-football-playoff)
+
 # カレッジフットボール・プレーオフ（CFP）
 
 > 2026-27シーズンのカレッジフットボール・プレーオフは12チームのブラケットで運営され、2027年1月25日にラスベガスで全国優勝決定戦が行われる。11月の週次ランキングを経て、最終選考が行われる。2026年11月9日、CFP運営委員会は全会一致で、2027-28シーズンからプレーオフを24チームに拡大することを承認した。この拡大は、2031-32シーズンまでの全23試合を対象とするESPNとの独占メディア権契約とともに進められる。
@@ -127,3 +129,6 @@ CFP選考委員会が発表する週次ランキング（2026年11月17日と11�
 ## このページを引用する
 
 Mimirwiki. "カレッジフットボール・プレーオフ（CFP）." 版 7445df27, 2026-11-29. https://mimirwiki.com/ja/wiki/college-football-playoff
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/college-football-playoff](https://mimirwiki.com/ja/wiki/college-football-playoff)

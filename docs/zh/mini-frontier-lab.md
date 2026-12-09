@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mini-frontier-lab](https://mimirwiki.com/zh/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Mini-Frontier-Lab（MFL）是 Meta 与多所大学于 2026 年 12 月推出的基准，在单个 8 GPU 节点上评估 AI 智能体完成 29 项开放式大语言模型研究任务的能力，并提供串联评测，其中一项由 5 个任务组成，从随机初始化权重一直训练到对话模型。在受测的 8 个前沿模型中，单次尝试达到人类专家水平门槛（Frontier bar）的最高比例为 3.4%。
@@ -118,3 +120,6 @@ Mini-Frontier-Lab 的公开 `tasks` 目录收录了 29 项长时程、开放式�
 ## 引用本页
 
 Mimirwiki. "Mini-Frontier-Lab." 版本 7e71aa54, 2026-12-07. https://mimirwiki.com/zh/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mini-frontier-lab](https://mimirwiki.com/zh/wiki/mini-frontier-lab)

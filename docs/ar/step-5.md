@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/step-5](https://mimirwiki.com/ar/wiki/step-5)
+
 # Step 5
 
 > Step 5 هو نموذج StepFun الرائد للاستدلال متعدد الوسائط، وهو مخصص للبرمجة ومهام الوكلاء وتحليل السياقات الطويلة. يدعم النموذج، بمعرّف `step-5`، سياقًا يصل إلى مليون رمز ومخرجات تصل إلى 64 ألف رمز، ويقبل النصوص والصور والفيديو. وتبلغ التكلفة لكل مليون رمز 1.00 دولار للإدخال (0.10 دولار عند العثور على الرموز في ذاكرة التخزين المؤقت) و2.70 دولار للإخراج. وسجّل 40 نقطة على مؤشر الذكاء لمنصة Artificial Analysis بسرعة 112 رمزًا في الثانية، مقابل 29 نقطة و78 رمزًا في الثانية لإصدار Step 5 Preview.
@@ -122,3 +124,6 @@ Step 5 (`step-5`) هو نموذج StepFun الرائد لمهام الوكلاء
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Step 5." الإصدار ece49132, 2026-12-03. https://mimirwiki.com/ar/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/step-5](https://mimirwiki.com/ar/wiki/step-5)

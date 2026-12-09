@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/environmental-lead-monitoring](https://mimirwiki.com/hi/wiki/environmental-lead-monitoring)
+
 # पर्यावरणीय सीसा निगरानी (Environmental lead monitoring)
 
 > पर्यावरणीय सीसा निगरानी सतत मॉनिटरों और प्रयोगशाला नमूनों के माध्यम से हवा, मिट्टी, धूल और पानी में सीसे की सांद्रता मापती है, ताकि बाहरी संदूषण पर नज़र रखी जा सके और सार्वजनिक स्वास्थ्य कार्रवाई का मार्गदर्शन हो सके। संयुक्त राज्य अमेरिका में, EPA की वायु मानक सीमा 3 महीने के औसत पर 0.15 माइक्रोग्राम प्रति घन मीटर है, जबकि व्यक्तिगत नैदानिक रक्त परीक्षण के लिए CDC 3.5 माइक्रोग्राम प्रति डेसीलीटर के ब्लड लीड रेफरेंस वैल्यू (BLRV) का उपयोग करता है।
@@ -123,3 +125,6 @@ EPA के राष्ट्रीय परिवेशी वायु गु
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "पर्यावरणीय सीसा निगरानी (Environmental lead monitoring)." संस्करण 990a8ce1, 2026-11-26. https://mimirwiki.com/hi/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/environmental-lead-monitoring](https://mimirwiki.com/hi/wiki/environmental-lead-monitoring)

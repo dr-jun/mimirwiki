@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/dell-technologies](https://mimirwiki.com/de/wiki/dell-technologies)
+
 # Dell Technologies
 
 > Dell Technologies meldete am 24.11.2026 einen Rekordumsatz von 54,9 Mrd. USD (+103 % gegenüber dem Vorjahr) für das 3. Quartal GJ 2027. Treiber war die Infrastructure Solutions Group mit 42,0 Mrd. USD Umsatz (+198 %), davon 22,0 Mrd. USD mit KI-Servern (+291 %). Zugleich hob Dell die Gesamtjahresprognose GJ 2027 auf 202,0 Mrd. USD Umsatz (+78 %) an. Der KI-Auftragsbestand beträgt 132,3 Mrd. USD.
@@ -111,3 +113,6 @@ Dell hob seine Prognose für das Gesamtjahr GJ 2027 an: Umsatz 202,0 Mrd. USD, G
 ## Diese Seite zitieren
 
 Mimirwiki. "Dell Technologies." Version c17e2203, 2026-11-26. https://mimirwiki.com/de/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/dell-technologies](https://mimirwiki.com/de/wiki/dell-technologies)

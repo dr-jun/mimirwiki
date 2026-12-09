@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea)
+
 # المراقبة الموسمية للإنفلونزا في كوريا الجنوبية
 
 > المراقبة الموسمية للإنفلونزا في كوريا الجنوبية هي نظام رصد طليعي تديره وكالة كوريا لمراقبة الأمراض والوقاية منها (KDCA)، ويتتبع معدلات الأعراض الشبيهة بالإنفلونزا (ILI) لدى المرضى الخارجيين، ومعدلات كشف الفيروس في المختبر، وحالات دخول المستشفيات الطليعية. في الأسبوع 47 (15-21 نوفمبر 2026)، أفادت KDCA بتسجيل 41.1 حالة شبيهة بالإنفلونزا لكل 1000 مريض خارجي (ارتفاع أسبوعي للمرة الخامسة على التوالي)، ومعدل كشف فيروسي بلغ 37.7% مقارنة بـ 33.1%.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "المراقبة الموسمية للإنفلونزا في كوريا الجنوبية." الإصدار adaa6fbc, 2026-11-27. https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea)

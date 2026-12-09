@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/zh/wiki/korea-cardiac-arrest-survey)
+
 # 韩国突发心脏骤停调查
 
 > 韩国突发心脏骤停调查由韩国疾病管理厅和消防厅于2008年联合启动，用于监测院外心脏骤停的结局。2026年12月3日发布的2025年统计数据显示，共记录31,764例（每10万人62.3例），存活率创历史新高，达9.5%，脑功能恢复率为6.4%，旁观者心肺复苏实施率为33.8%。
@@ -133,3 +135,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国突发心脏骤停调查." 版本 bb08ea30, 2026-12-04. https://mimirwiki.com/zh/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/zh/wiki/korea-cardiac-arrest-survey)

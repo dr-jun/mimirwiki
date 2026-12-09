@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/coreweave](https://mimirwiki.com/wiki/coreweave)
+
 # CoreWeave
 
 > Operating as a prominent AI-focused 'neocloud,' CoreWeave pairs NVIDIA Hopper, Blackwell, and Vera Rubin clusters with Kubernetes, Slurm, and CoreWeave Forge software. In Q3 2026 (ended September 30, 2026), CoreWeave reported $3.7 billion in revenue (up 168% year-over-year), $379 million in adjusted operating income, roughly $133 billion in revenue backlog, and over 1.7 gigawatts of active power. Its capital-intensive expansion relies on secured lending, customer prepayments, and operating cash flows.
@@ -112,3 +114,6 @@ According to its Q3 2026 Form 10-Q, CoreWeave had 465,847,732 Class A common sha
 ## Cite this page
 
 Mimirwiki. "CoreWeave." Version c2faf7db, 2026-12-07. https://mimirwiki.com/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/wiki/coreweave](https://mimirwiki.com/wiki/coreweave)

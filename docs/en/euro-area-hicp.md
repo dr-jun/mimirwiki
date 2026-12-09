@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/euro-area-hicp](https://mimirwiki.com/wiki/euro-area-hicp)
+
 # Euro Area Harmonised Index of Consumer Prices
 
 > The Euro Area Harmonised Index of Consumer Prices (HICP) is Eurostat's standardized measure of consumer inflation across euro area countries. Eurostat issues a flash estimate first and a full release later; in October 2026, euro area annual HICP inflation rose to 4.0% (0.5% monthly), up from 3.8% in September 2026, with the November flash estimate set for December 1, 2026.
@@ -126,3 +128,6 @@ Eurostat's release notices schedule the November 2026 euro area flash estimate f
 ## Cite this page
 
 Mimirwiki. "Euro Area Harmonised Index of Consumer Prices." Version dcf4ccbe, 2026-11-30. https://mimirwiki.com/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/wiki/euro-area-hicp](https://mimirwiki.com/wiki/euro-area-hicp)

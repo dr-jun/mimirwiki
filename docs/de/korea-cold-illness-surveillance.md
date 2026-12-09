@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/de/wiki/korea-cold-illness-surveillance)
+
 # Südkoreanisches Überwachungssystem für kältebedingte Erkrankungen
 
 > Das südkoreanische Überwachungssystem für kältebedingte Erkrankungen ist ein winterliches KDCA-Notaufnahmenetzwerk (~500 Krankenhäuser), das vom 1. Dezember bis 28. Februar täglich Zahlen zu Unterkühlung, Erfrierungen, Frostbeulen und kältebedingten Verdachtstodesfällen veröffentlicht. In der Saison 2025-2026 wurden 364 Fälle und 14 Verdachtstodesfälle gemeldet (79,7 % Unterkühlung, 57,4 % ab 65 Jahren); die Saison 2026-2027 startete am 1. Dezember 2026.
@@ -122,3 +124,6 @@ Die KDCA aktivierte das Überwachungssystem für kältebedingte Erkrankungen 202
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanisches Überwachungssystem für kältebedingte Erkrankungen." Version c28cbcec, 2026-12-01. https://mimirwiki.com/de/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/de/wiki/korea-cold-illness-surveillance)

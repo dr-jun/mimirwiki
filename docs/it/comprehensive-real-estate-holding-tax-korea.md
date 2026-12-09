@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # Imposta patrimoniale complessiva sugli immobili (Corea del Sud)
 
 > L'imposta patrimoniale complessiva sugli immobili sudcoreana si applica alle abitazioni con valore catastale superiore a 900 milioni di KRW (1,2 miliardi di KRW per i titolari di una sola casa in un unico nucleo familiare) e ai terreni oltre le soglie di legge al 1° giugno. Per il 2026 l'NTS ha notificato circa 820.000 contribuenti (6,0 trilioni di KRW in totale), con pagamento e domanda di rateizzazione entro il 15 dicembre 2026 e domanda di differimento entro il 12 dicembre 2026.
@@ -110,3 +112,6 @@ Il contribuente può presentare una dichiarazione volontaria tramite Hometax ent
 ## Cita questa pagina
 
 Mimirwiki. "Imposta patrimoniale complessiva sugli immobili (Corea del Sud)." Versione 8458f737, 2026-11-26. https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea)

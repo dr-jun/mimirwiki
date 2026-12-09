@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare](https://mimirwiki.com/zh/wiki/cloudflare)
+
 # Cloudflare
 
 > Cloudflare, Inc. 是一家总部位于旧金山的科技公司，在纽约证券交易所上市，股票代码为 NET。该公司运营全球网络，提供 CDN、DNS、DDoS 防护、Web 应用防火墙、Zero Trust，以及 Workers 和 R2 等无服务器开发者服务。根据其 Form 10-K 报告，该公司 2025 财年营收为 21.679 亿美元，拥有 5,156 名全职员工。
@@ -244,3 +246,6 @@ Cloudflare, Inc. 的 A 类普通股自 2019 年 9 月 13 日起在纽约证券�
 ## 引用本页
 
 Mimirwiki. "Cloudflare." 版本 01223bba, 2026-11-21. https://mimirwiki.com/zh/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare](https://mimirwiki.com/zh/wiki/cloudflare)

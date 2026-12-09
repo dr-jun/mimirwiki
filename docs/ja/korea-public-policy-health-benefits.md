@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ja/wiki/korea-public-policy-health-benefits)
+
 # 韓国の公共政策健康給付
 
 > 韓国の公共政策健康給付は、保健福祉部が2026年11月27日に発表した国民健康保険の償還制度案である。2027年1月1日の施行が目標とされており、必須の地域医療を維持する病院に報いるとともに、指定された地域別加算診療報酬については患者の自己負担を免除する。
@@ -119,3 +121,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の公共政策健康給付." 版 1c82bd18, 2026-11-28. https://mimirwiki.com/ja/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ja/wiki/korea-public-policy-health-benefits)

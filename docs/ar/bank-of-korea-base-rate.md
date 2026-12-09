@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate)
+
 # سعر الفائدة الأساسي لبنك كوريا
 
 > سعر الفائدة الأساسي لبنك كوريا هو سعر الفائدة الرئيسي للسياسة النقدية في كوريا الجنوبية، وقد رفعته لجنة السياسة النقدية من 3.00% إلى 3.25% (+0.25 نقطة مئوية) في 2026-11-26، في ظل تضخم عند 2.8% أعلى من الهدف ونمو قوي تقوده أشباه الموصلات.
@@ -111,3 +113,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سعر الفائدة الأساسي لبنك كوريا." الإصدار 26e8ce59, 2026-11-26. https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate)

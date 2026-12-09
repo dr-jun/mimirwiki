@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/us-food-allergen-labeling](https://mimirwiki.com/fr/wiki/us-food-allergen-labeling)
+
 # Étiquetage des allergènes alimentaires aux États-Unis
 
 > Les lois FALCPA (2004) et FASTER (2021) imposent de déclarer neuf allergènes majeurs sur les aliments préemballés réglementés par la FDA, dans la liste des ingrédients ou dans une mention « Contient ». Il s’agit du lait, des œufs, du poisson, des crustacés, des fruits à coque, des arachides, du blé, du soja et du sésame. Les mentions de précaution comme « peut contenir » sont facultatives. Les allergènes non déclarés donnent lieu à des rappels suivis par la FDA.
@@ -123,3 +125,6 @@ Abdallah Candies a rappelé volontairement le lot 0BE1 de Plain Chocolate Fudge 
 ## Citer cette page
 
 Mimirwiki. "Étiquetage des allergènes alimentaires aux États-Unis." Version d41a901c, 2026-11-30. https://mimirwiki.com/fr/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/us-food-allergen-labeling](https://mimirwiki.com/fr/wiki/us-food-allergen-labeling)

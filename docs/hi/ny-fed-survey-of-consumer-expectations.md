@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/hi/wiki/ny-fed-survey-of-consumer-expectations)
+
 # न्यूयॉर्क फेड का उपभोक्ता अपेक्षा सर्वेक्षण
 
 > न्यूयॉर्क फेड का उपभोक्ता अपेक्षा सर्वेक्षण लगभग 1,200 परिवारों के मुखियाओं के क्रमशः बदलते पैनल से हर महीने भावी मुद्रास्फीति, रोज़गार, कमाई और ऋण संबंधी अपेक्षाएँ मापता है। 1 से 30 नवंबर 2026 तक किए गए और 7 दिसंबर 2026 को जारी सर्वेक्षण में एक और तीन वर्ष की माध्यिका मुद्रास्फीति अपेक्षाएँ क्रमशः 0.4 और 0.1 प्रतिशत अंक घटकर 3.5% और 3.2% रहीं। पाँच वर्ष की अपेक्षा 3.0% पर स्थिर रही।
@@ -128,3 +130,6 @@ SCE का ऑनलाइन पैनल राष्ट्रीय स्त
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "न्यूयॉर्क फेड का उपभोक्ता अपेक्षा सर्वेक्षण." संस्करण 63162ed9, 2026-12-08. https://mimirwiki.com/hi/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/hi/wiki/ny-fed-survey-of-consumer-expectations)

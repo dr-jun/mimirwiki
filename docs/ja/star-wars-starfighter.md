@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/star-wars-starfighter
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/star-wars-starfighter](https://mimirwiki.com/ja/wiki/star-wars-starfighter)
+
 # スター・ウォーズ／スターファイター
 
 > 『スター・ウォーズ／スターファイター』は、ショーン・レヴィ監督、ジョナサン・トロッパー脚本、ライアン・ゴズリング主演（ケイド・オーベロン役）によるルーカスフィルムの単独劇場公開作品である。『スター・ウォーズ／スカイウォーカーの夜明け』の約5年後を舞台とし、2025年8月にイギリスで撮影を開始、2026年11月30日に初のティザー予告編とポスターが公開され、2027年5月28日に一般劇場およびIMAX 70mmで公開予定である。
@@ -123,3 +125,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "スター・ウォーズ／スターファイター." 版 1584a88b, 2026-12-01. https://mimirwiki.com/ja/wiki/star-wars-starfighter
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/star-wars-starfighter](https://mimirwiki.com/ja/wiki/star-wars-starfighter)

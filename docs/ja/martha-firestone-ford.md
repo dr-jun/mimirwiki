@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/martha-firestone-ford
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/martha-firestone-ford](https://mimirwiki.com/ja/wiki/martha-firestone-ford)
+
 # マーサ・ファイアストーン・フォード
 
 > マーサ・ファイアストーン・フォードは、夫のウィリアム・クレイ・フォードと1963年にチームを購入して以来、60年以上にわたりデトロイト・ライオンズを所有した。2014年から筆頭オーナーとして球団を率い、2020年6月に娘のシーラ・フォード・ハンプに継承された。2026年11月24日に101歳で死去した。
@@ -113,3 +115,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "マーサ・ファイアストーン・フォード." 版 c7b2409f, 2026-11-25. https://mimirwiki.com/ja/wiki/martha-firestone-ford
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/martha-firestone-ford](https://mimirwiki.com/ja/wiki/martha-firestone-ford)

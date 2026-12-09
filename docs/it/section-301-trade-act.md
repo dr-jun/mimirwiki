@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/section-301-trade-act](https://mimirwiki.com/it/wiki/section-301-trade-act)
+
 # Sezione 301 del Trade Act del 1974
 
 > La Sezione 301 del Trade Act del 1974 conferisce al Rappresentante commerciale degli Stati Uniti il potere di indagare sulle pratiche commerciali estere irragionevoli che limitano il commercio statunitense e di proporre dazi di risposta. Il 25 novembre 2026 l'USTR ha emesso determinazioni affermative e proposto dazi nei confronti di 14 partner commerciali per la sovraccapacità manifatturiera. Le osservazioni sono aperte fino al 5 gennaio 2027 e le audizioni inizieranno il 25 gennaio 2027.
@@ -119,3 +121,6 @@ Le osservazioni scritte e le richieste di testimoniare devono pervenire entro il
 ## Cita questa pagina
 
 Mimirwiki. "Sezione 301 del Trade Act del 1974." Versione 4770065b, 2026-11-27. https://mimirwiki.com/it/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/section-301-trade-act](https://mimirwiki.com/it/wiki/section-301-trade-act)

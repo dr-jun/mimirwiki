@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/molmoweb-2](https://mimirwiki.com/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > MolmoWeb 2 is an open visual web agent family in 4B, 9B, and 27B sizes released by the Allen Institute for AI (Ai2) on December 2, 2026 under the Apache-2.0 license. Built on Qwen3.5 and Qwen3.6 multimodal backbones with two-stage supervised fine-tuning and live-website reinforcement learning, it releases weights, datasets, training code, and evaluation tools.
@@ -128,3 +130,6 @@ Yes. Ai2 released the 4B, 9B, and 27B weights, intermediate SFT checkpoints, tra
 ## Cite this page
 
 Mimirwiki. "MolmoWeb 2." Version f008eb6c, 2026-12-07. https://mimirwiki.com/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/wiki/molmoweb-2](https://mimirwiki.com/wiki/molmoweb-2)

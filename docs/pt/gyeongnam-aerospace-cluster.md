@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/pt/wiki/gyeongnam-aerospace-cluster)
+
 # Cluster Aeroespacial da Província de Gyeongnam
 
 > O Cluster Aeroespacial da Província de Gyeongnam é o polo regional de aeroespacial e defesa da Coreia do Sul, centrado em Sacheon e Jinju, na Província de Gyeongsang do Sul. Por meio de um memorando de entendimento de investimento de 1,5 trilhão de wons assinado em 23 de novembro de 2026, a Korea Aerospace Industries (KAI) planeja investimentos quinquenais de 2027 a 2031 em tecnologia de aeronaves comerciais de nova geração, localização de peças aeronáuticas de alto valor agregado, infraestrutura de satélites e sistemas de combate de nova geração.
@@ -116,3 +118,6 @@ A KAI, a K-SURE e bancos comerciais assinaram um acordo complementar de financia
 ## Citar esta página
 
 Mimirwiki. "Cluster Aeroespacial da Província de Gyeongnam." Versão 9268a988, 2026-11-28. https://mimirwiki.com/pt/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/pt/wiki/gyeongnam-aerospace-cluster)

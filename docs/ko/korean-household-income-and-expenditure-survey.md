@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ko/wiki/korean-household-income-and-expenditure-survey)
+
 # 가계동향조사 (Household Income and Expenditure Survey)
 
 > 가계동향조사는 국가데이터처가 전국 1인 이상 전체 가구의 월평균 소득, 지출, 소득 분배를 분기별로 발표하는 국가 통계이다. 2026년 11월 26일 발표된 2026년 3분기 조사에서 명목 가구소득은 548만 원(+0.8%)이었으나 실질소득은 2.1% 감소했고, 처분가능소득은 430만 6,000원(-1.7%)으로 줄었다.
@@ -117,3 +119,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "가계동향조사 (Household Income and Expenditure Survey)." 버전 45222f2c, 2026-11-26. https://mimirwiki.com/ko/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ko/wiki/korean-household-income-and-expenditure-survey)

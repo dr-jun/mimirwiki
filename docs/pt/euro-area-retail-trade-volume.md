@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/pt/wiki/euro-area-retail-trade-volume)
+
 # Índice do volume do comércio a retalho da área do euro
 
 > O índice do Eurostat mede mensalmente o volume real das vendas a retalho na área do euro e na UE, excluindo o efeito das variações de preços. Segundo as primeiras estimativas, publicadas em 4 de dezembro de 2026, o volume em outubro aumentou 0,4% na área do euro e 0,3% na UE face ao mês anterior, após correção sazonal. Em termos homólogos, aumentou 0,1% e 0,7%, respetivamente.
@@ -127,3 +129,6 @@ O Luxemburgo (+2,9%), Portugal (+2,3%) e Chipre (+1,0%) registaram os maiores au
 ## Citar esta página
 
 Mimirwiki. "Índice do volume do comércio a retalho da área do euro." Versão c0f0634a, 2026-12-04. https://mimirwiki.com/pt/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/pt/wiki/euro-area-retail-trade-volume)

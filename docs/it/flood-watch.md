@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/flood-watch](https://mimirwiki.com/it/wiki/flood-watch)
+
 # Flood Watch (vigilanza per inondazioni)
 
 > Un Flood Watch («Be Prepared», Tenersi pronti) indica che le condizioni sono favorevoli alle inondazioni e che l'evento è possibile, ma non ancora certo né imminente. Al contrario, un Flood Warning («Take Action!», Agire subito) indica che l'inondazione è imminente o già in corso.
@@ -111,3 +113,6 @@ I residenti devono restare pronti monitorando le previsioni ufficiali dell'NWS, 
 ## Cita questa pagina
 
 Mimirwiki. "Flood Watch (vigilanza per inondazioni)." Versione 42ed882e, 2026-11-25. https://mimirwiki.com/it/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/flood-watch](https://mimirwiki.com/it/wiki/flood-watch)

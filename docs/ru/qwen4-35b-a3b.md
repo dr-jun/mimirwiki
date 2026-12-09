@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/qwen4-35b-a3b](https://mimirwiki.com/ru/wiki/qwen4-35b-a3b)
+
 # Qwen4-35B-A3B
 
 > Qwen4-35B-A3B выпущена на Hugging Face, GitHub и QwenCloud. Модель принимает текст, изображения и видео и поддерживает контекст объёмом 1 млн токенов без расширения. Гибридная архитектура сочетает 30 слоёв Gated DeltaNet и 10 слоёв Qwen Sparse Attention, а также 256 маршрутизируемых экспертов, из которых активны 8, и одного общего эксперта. ISTA-DASLab опубликовала сборки GGUF для GPU с 16 ГБ видеопамяти. Команда Atomic Chat показала, по её заявлению, локальный запуск 2-битной версии на iPhone 16 Pro с переносом части данных во флеш-память.
@@ -122,3 +124,6 @@ Qwen4-35B-A3B и Qwen4-35B-A3B-FP8 распространяются по лиц�
 ## Цитировать эту страницу
 
 Mimirwiki. "Qwen4-35B-A3B." Версия db3943f9, 2026-12-08. https://mimirwiki.com/ru/wiki/qwen4-35b-a3b
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/qwen4-35b-a3b](https://mimirwiki.com/ru/wiki/qwen4-35b-a3b)

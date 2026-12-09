@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dal-e-delivery
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dal-e-delivery](https://mimirwiki.com/hi/wiki/dal-e-delivery)
+
 # DAL-e Delivery
 
 > अप्रैल 2024 में अपने संशोधित रूप में अनावरण किया गया और सियोल के स्मार्ट-ऑफिस वातावरण में तैनात किया गया, जिनमें सोंगसू-डोंग और हुंडई मोटर व किया का यांगजे मुख्यालय (मई 2026) शामिल हैं। DAL-e Delivery अधिकतम 1.2 m/s की गति से चलता है और 16 कप कॉफी या 10 kg तक का माल ले जा सकता है। 27 नवंबर 2026 को LG Uplus और हुंडई मोटर व किया के Robotics LAB ने घोषणा की कि उन्होंने यांगजे मुख्यालय में संचालित DAL-e Delivery इकाइयों पर लाइव 5G स्टैंडअलोन (5G SA) नेटवर्क स्लाइसिंग परीक्षण पूरा कर लिया है।
@@ -117,3 +119,6 @@ DAL-e Delivery अपने कार्गो बे में 16 कप कॉ
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "DAL-e Delivery." संस्करण 46f115d5, 2026-11-29. https://mimirwiki.com/hi/wiki/dal-e-delivery
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dal-e-delivery](https://mimirwiki.com/hi/wiki/dal-e-delivery)

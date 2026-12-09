@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korean-national-research-data-system](https://mimirwiki.com/hi/wiki/korean-national-research-data-system)
+
 # दक्षिण कोरिया की राष्ट्रीय अनुसंधान डेटा प्रणाली
 
 > दक्षिण कोरिया की राष्ट्रीय अनुसंधान डेटा प्रणाली एक वैधानिक जीवनचक्र प्रबंधन ढांचा है, जो 10 जून 2027 से प्रभावी राष्ट्रीय अनुसंधान डेटा अधिनियम के अंतर्गत आता है। 25-26 नवंबर 2026 को अनुमोदित इस नीति के अनुसार, जून 2027 के बाद आरंभ होने वाली नई राष्ट्रीय R&D परियोजनाओं को आवेदन चरण में डेटा प्रबंधन योजना और अंतिम मूल्यांकन से पहले सत्यापन तथा निर्दिष्ट बड़ी सुविधा के डेटासेट जमा करने होंगे।
@@ -127,3 +129,6 @@ MSIT ने कहा कि सार्वजनिक रूप से वि
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया की राष्ट्रीय अनुसंधान डेटा प्रणाली." संस्करण 1261fe14, 2026-11-27. https://mimirwiki.com/hi/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korean-national-research-data-system](https://mimirwiki.com/hi/wiki/korean-national-research-data-system)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/voyager-1](https://mimirwiki.com/zh/wiki/voyager-1)
+
 # 旅行者1号
 
 > 旅行者1号是美国国家航空航天局于1977年发射的太空探测器，曾探访木星和土星，并于2012年8月进入星际空间。2026-11-18 10:16:07（协调世界时），它成为首个抵达距离地球一光日位置的人造物体，距离约为161亿英里（259亿公里）。NASA于2026-11-19通过载波信号和轨道计算确认了这一里程碑。
@@ -129,3 +131,6 @@ NASA于2026-11-18发布的工程更新指出，载波信号表明旅行者1号�
 ## 引用本页
 
 Mimirwiki. "旅行者1号." 版本 bb558f41, 2026-11-25. https://mimirwiki.com/zh/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/voyager-1](https://mimirwiki.com/zh/wiki/voyager-1)

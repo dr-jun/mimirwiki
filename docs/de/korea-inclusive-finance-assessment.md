@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/de/wiki/korea-inclusive-finance-assessment)
+
 # Südkoreanisches Bewertungssystem für finanzielle Inklusion
 
 > Das südkoreanische Bewertungssystem für finanzielle Inklusion wurde am 28. Oktober 2026 von der Finanzaufsichtskommission für die jährliche Bewertung von 17 inländischen Banken eingeführt. Es umfasst fünf Kategorien, von denen Kreditvergabe und Schuldenrestrukturierung mit je 35 % am stärksten gewichtet sind. An die Stufen S, A, B und C sind Beitragsanpassungen bei der KINFA um bis zu 20 %, niedrigere Bußgelder nach dem Finanzverbraucherschutzgesetz und die Veröffentlichung der Bewertungen geknüpft.
@@ -124,3 +126,6 @@ Nach Angaben der FSC verbindet die Bewertung quantitative Kennzahlen mit qualita
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanisches Bewertungssystem für finanzielle Inklusion." Version 3f72ba93, 2026-12-03. https://mimirwiki.com/de/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/de/wiki/korea-inclusive-finance-assessment)

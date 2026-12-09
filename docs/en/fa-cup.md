@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fa-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/fa-cup](https://mimirwiki.com/wiki/fa-cup)
+
 # FA Cup
 
 > The FA Cup is England's flagship multi-tier knockout men's football tournament run by The Football Association, spanning six qualifying rounds and eight rounds proper ending at Wembley Stadium. Premier League and EFL Championship clubs enter at the Third Round Proper. For the 2026-27 season, The FA conducted the 32-tie Third Round Proper draw on December 7, 2026, with matches scheduled around the weekend of January 9, 2027 and the Final set for May 22, 2027.
@@ -133,3 +135,6 @@ According to The FA's 2026-27 prize fund table, Third Round Proper winners earn 
 ## Cite this page
 
 Mimirwiki. "FA Cup." Version c7c02987, 2026-12-08. https://mimirwiki.com/wiki/fa-cup
+---
+
+Canonical page: [https://mimirwiki.com/wiki/fa-cup](https://mimirwiki.com/wiki/fa-cup)

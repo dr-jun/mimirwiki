@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cygnus-xl](https://mimirwiki.com/ru/wiki/cygnus-xl)
+
 # Cygnus XL
 
 > Cygnus XL представляет собой увеличенную версию беспилотного грузового корабля Northrop Grumman с солнечными батареями для снабжения МКС по контракту с NASA. В свой третий полёт, Northrop Grumman CRS-25, корабль имени астронавта Джима Ловелла отправился 29 ноября 2026 года на ракете Falcon 9 компании SpaceX с примерно 11 000 фунтов научных грузов и запасов для экипажа.
@@ -126,3 +128,6 @@ Cygnus XL везёт около 11 000 фунтов запасов для эки
 ## Цитировать эту страницу
 
 Mimirwiki. "Cygnus XL." Версия 3dfa83e5, 2026-11-30. https://mimirwiki.com/ru/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cygnus-xl](https://mimirwiki.com/ru/wiki/cygnus-xl)

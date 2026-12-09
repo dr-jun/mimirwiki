@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/softwave-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/softwave-korea](https://mimirwiki.com/ko/wiki/softwave-korea)
+
 # 소프트웨이브
 
 > 소프트웨이브는 2016년 첫 개최 이후 소프트웨어·AI 기업과 공공·민간 수요기관, 투자자를 연결하는 대한민국 연례 산업 전시회이다. 제11회 행사인 'AI x 소프트웨이브 2026'은 과학기술정보통신부 제16회 '2026 소프트웨어 주간'의 대표 전시로 2026년 12월 2~4일 서울 코엑스 A홀에서 열렸으며, 본 전시와 함께 AI x 소프트웨이브 서밋, 2026 AgeTech 세미나 등 부대행사를 운영했다.
@@ -123,3 +125,6 @@ AI x 소프트웨이브 서밋 2026, 딥테크 벤처 커넥트 데이, 해외 �
 ## 이 문서 인용하기
 
 Mimirwiki. "소프트웨이브." 버전 bb96ea4c, 2026-12-05. https://mimirwiki.com/ko/wiki/softwave-korea
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/softwave-korea](https://mimirwiki.com/ko/wiki/softwave-korea)

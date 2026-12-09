@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/github-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/github-copilot](https://mimirwiki.com/zh/wiki/github-copilot)
+
 # GitHub Copilot
 
 > GitHub Copilot 是由 GitHub 开发的 AI 编程助手与智能体平台，其云服务归入 Microsoft Corporation 的 Intelligent Cloud 业务部门。该产品于 2021 年 6 月 29 日发布技术预览版，于 2022 年 6 月 21 日全面推出，可在 IDE、终端、桌面应用和 github.com 上运行。截至 2026-11-23，GitHub Copilot 提供多厂商模型支持和 AI Credits 计费模式。
@@ -203,3 +205,6 @@ GitHub Copilot 还支持通过用户自有 API 密钥（自带密钥）连接外
 ## 引用本页
 
 Mimirwiki. "GitHub Copilot." 版本 8a5f0969, 2026-11-23. https://mimirwiki.com/zh/wiki/github-copilot
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/github-copilot](https://mimirwiki.com/zh/wiki/github-copilot)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/hayabusa2](https://mimirwiki.com/zh/wiki/hayabusa2)
+
 # 隼鸟2号（Hayabusa2）
 
 > 隼鸟2号是由JAXA运营的小行星探测航天器，于2020年12月将小行星龙宫的样本送回地球，并已进入扩展任务。2026年7月，它以创纪录的约400米距离飞越了小行星鸟船（Torifune）。随后，离子引擎性能下降，JAXA于2026年11月17日决定，将其2031年的交会目标1998 KY26改为2028年4月飞越小行星2015 BM510。
@@ -128,3 +130,6 @@ JAXA选择2015 BM510的原因在于：它所需的速度增量约为24 m/s，抵
 ## 引用本页
 
 Mimirwiki. "隼鸟2号（Hayabusa2）." 版本 a1673149, 2026-11-27. https://mimirwiki.com/zh/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/hayabusa2](https://mimirwiki.com/zh/wiki/hayabusa2)

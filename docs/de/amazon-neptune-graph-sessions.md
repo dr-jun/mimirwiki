@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/de/wiki/amazon-neptune-graph-sessions)
+
 # Amazon Neptune Graph Sessions
 
 > Amazon Neptune Graph Sessions ist seit dem 27. November 2026 ein Rechenmodus in Amazon Neptune Analytics, der auf null skalieren kann. Sitzungen starten mit 4 oder 8 s-NCU und können ihren Arbeitsspeicher bis auf das Doppelte erweitern. Nach 15 Minuten Inaktivität werden die Rechenressourcen automatisch gestoppt. Die Sitzung nimmt den Betrieb in weniger als 20 Sekunden wieder auf. Graphdaten und Vektorindizes bleiben erhalten.
@@ -127,3 +129,6 @@ Die anpassbaren Standardkontingente pro Region erlauben bis zu 25 Graphsitzungen
 ## Diese Seite zitieren
 
 Mimirwiki. "Amazon Neptune Graph Sessions." Version a2e04708, 2026-11-30. https://mimirwiki.com/de/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/de/wiki/amazon-neptune-graph-sessions)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lablup-ai-go
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/lablup-ai-go](https://mimirwiki.com/zh/wiki/lablup-ai-go)
+
 # Lablup AI:GO
 
 > Lablup AI:GO 是韩国 AI 基础设施公司 Lablup 推出的本地桌面应用，可在个人电脑上直接运行开源权重 AI 模型和自主代理，无需云服务器。该产品于 2026 年 11 月 27 日以 AI:GO 2.0 发布，推出了由操作系统级 Microsoft Execution Containers (MXC) 沙箱保护的文件夹范围文件操作功能 Cowork，以及多代理工作流 Squad。
@@ -116,3 +118,6 @@ AI:GO 2.0（2026 年 11 月 27 日发布）是 Backend.AI:GO 的正式继任产�
 ## 引用本页
 
 Mimirwiki. "Lablup AI:GO." 版本 3c4b3bcc, 2026-11-28. https://mimirwiki.com/zh/wiki/lablup-ai-go
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/lablup-ai-go](https://mimirwiki.com/zh/wiki/lablup-ai-go)

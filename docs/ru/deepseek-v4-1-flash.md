@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ru/wiki/deepseek-v4-1-flash)
+
 # DeepSeek-V4.1-Flash
 
 > DeepSeek выпустила мультимодальную модель DeepSeek-V4.1-Flash с архитектурой смеси экспертов (MoE) и открытыми весами под лицензией MIT 10 сентября 2026 года. Технический отчёт вышел 17 сентября (arXiv:2609.19969), а обновление 1017 вышло 17 октября 2026 года (имя модели в API: deepseek-flash). Асимметричная архитектура с каузальным кодировщиком и декодером объединяет 552 млрд базовых параметров (8 млрд активных при обработке входа и 16 млрд при генерации выхода) и 196 млрд параметров Engram, всего 748 млрд. Контекстное окно составляет 1 млн токенов. 3 декабря 2026 года Axel Labs продемонстрировала запуск модели с весами версии 1017 на одной RTX 4090 с 24 ГБ видеопамяти и 468,1 ГиБ оперативной памяти сервера.
@@ -118,3 +120,6 @@ DeepSeek-V4.1-Flash-1017 представляет собой обновлённ�
 ## Цитировать эту страницу
 
 Mimirwiki. "DeepSeek-V4.1-Flash." Версия 5e73dc80, 2026-12-05. https://mimirwiki.com/ru/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ru/wiki/deepseek-v4-1-flash)

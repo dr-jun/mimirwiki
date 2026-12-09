@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ko/wiki/world-semiconductor-trade-statistics)
+
 # 세계반도체시장통계기구
 
 > 세계반도체시장통계기구(WSTS)는 1986년 설립된 비영리 산업통계 기구로, 회원 반도체 기업으로부터 월간·분기·연간 매출과 출하량을 직접 수집해 150개 이상 품목과 4개 권역별 시장 통계를 작성한다. 또한 매년 봄과 가을 두 차례 합의 전망을 공표한다. 2026년 12월 1일 발표한 2026년 가을 전망에서는 전 세계 반도체 시장이 2026년 1조 8,000억 달러(+127%), 2027년 2조 6,000억 달러(+44.1%)에 이를 것으로 내다봤다.
@@ -125,3 +127,6 @@ WSTS 통계는 아메리카, 유럽, 일본, 아시아태평양 등 4개 권역�
 ## 이 문서 인용하기
 
 Mimirwiki. "세계반도체시장통계기구." 버전 3f2605d5, 2026-12-05. https://mimirwiki.com/ko/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ko/wiki/world-semiconductor-trade-statistics)

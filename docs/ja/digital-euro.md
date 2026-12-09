@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/digital-euro](https://mimirwiki.com/ja/wiki/digital-euro)
+
 # デジタルユーロ (Digital Euro)
 
 > デジタルユーロは、ユーロ圏全体で現金を補完することを目的に、欧州中央銀行(ECB)およびユーロシステムの各国中央銀行が準備を進めている個人向け中央銀行デジタル通貨(CBDC)です。2026年7月、ECBは2027年下半期に始まる12か月の技術パイロットに参加する決済サービス事業者36社を選定しました。実際の発行はEUの法制化に左右されます。
@@ -127,3 +129,6 @@ ECBの決済パイロットは技術面と運用面の準備状況を検証す�
 ## このページを引用する
 
 Mimirwiki. "デジタルユーロ (Digital Euro)." 版 e46f4f5f, 2026-11-27. https://mimirwiki.com/ja/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/digital-euro](https://mimirwiki.com/ja/wiki/digital-euro)

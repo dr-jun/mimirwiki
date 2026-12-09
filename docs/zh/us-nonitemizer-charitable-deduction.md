@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/zh/wiki/us-nonitemizer-charitable-deduction)
+
 # 美国非分项扣除纳税人慈善捐赠扣除
 
 > 该条款于2025年7月4日根据第119-21号公法（第70424条，Working Families Tax Cuts）颁布，自2026纳税年度（2027年报税季申报）起生效，允许非分项扣除纳税人扣除最高1,000美元的合格现金捐款（已婚联合申报为2,000美元）。非现金捐赠不符合资格，且26 U.S.C. section 170(p)排除了向第509(a)(3)条支持组织和捐赠者建议基金（DAF）的捐款。在2026年11月10日的提醒公告（IR-2026-135）中，IRS敦促纳税人保留2026年捐赠的记录。
@@ -121,3 +123,6 @@ IRS建议保留显示慈善机构名称、日期和捐款金额的收据、已�
 ## 引用本页
 
 Mimirwiki. "美国非分项扣除纳税人慈善捐赠扣除." 版本 eabd70ab, 2026-12-02. https://mimirwiki.com/zh/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/zh/wiki/us-nonitemizer-charitable-deduction)

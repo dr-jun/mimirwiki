@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dancing-with-the-stars
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dancing-with-the-stars](https://mimirwiki.com/ru/wiki/dancing-with-the-stars)
+
 # Dancing with the Stars (Танцы с звёздами)
 
 > «Танцы с звёздами» - танцевальный конкурс на ABC и Disney+, продюсируемый BBC Studios, в котором знаменитости и профессиональные танцоры борются за Трофей Len Goodman Mirrorball. 2026-11-24 паралимпиец Эзра Фреч и Даниэлла Карагач выиграли 35-й сезон, а Эмбер Гленн и Паша Пашков стали вице-чемпионами.
@@ -129,3 +131,6 @@ NBC Sports сообщил, что Эзра Фреч стал первым пар
 ## Цитировать эту страницу
 
 Mimirwiki. "Dancing with the Stars (Танцы с звёздами)." Версия 7fc136a1, 2026-11-25. https://mimirwiki.com/ru/wiki/dancing-with-the-stars
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dancing-with-the-stars](https://mimirwiki.com/ru/wiki/dancing-with-the-stars)

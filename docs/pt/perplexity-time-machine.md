@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/perplexity-time-machine](https://mimirwiki.com/pt/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > Ao enviar uma data e hora no formato RFC 3339 em `snapshot_as_of` para `POST /search` e `POST /v1/context`, desenvolvedores podem fazer buscas históricas sem incorporar informações posteriores ao instante definido e consultar as cópias correspondentes. O parâmetro aceita datas de até 365 dias no passado e rejeita datas futuras. Nos níveis de uso 1 a 5, há uma cota separada de 50 solicitações do Time Machine por API.
@@ -113,3 +115,6 @@ Na Search API, as páginas sem cópia disponível até o instante indicado são 
 ## Citar esta página
 
 Mimirwiki. "Perplexity Time Machine." Versão 60bdbcd2, 2026-11-30. https://mimirwiki.com/pt/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/perplexity-time-machine](https://mimirwiki.com/pt/wiki/perplexity-time-machine)

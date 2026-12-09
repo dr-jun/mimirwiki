@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/cygnus-xl](https://mimirwiki.com/it/wiki/cygnus-xl)
+
 # Cygnus XL
 
 > Cygnus XL è la navicella cargo di Northrop Grumman a capacità maggiorata, alimentata a energia solare e priva di equipaggio, che rifornisce la Stazione spaziale internazionale per conto della NASA. Il suo terzo volo, Northrop Grumman CRS-25, è partito il 29 novembre 2026 su un Falcon 9 di SpaceX con circa 11.000 libbre di esperimenti scientifici e rifornimenti per l'equipaggio. La navicella è intitolata all'astronauta Jim Lovell.
@@ -126,3 +128,6 @@ Cygnus XL trasporta circa 11.000 libbre di rifornimenti per l'equipaggio, attrez
 ## Cita questa pagina
 
 Mimirwiki. "Cygnus XL." Versione 496573f2, 2026-11-30. https://mimirwiki.com/it/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/cygnus-xl](https://mimirwiki.com/it/wiki/cygnus-xl)

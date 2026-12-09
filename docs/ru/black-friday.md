@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/black-friday](https://mimirwiki.com/ru/wiki/black-friday)
+
 # Черная пятница
 
 > Черная пятница (Black Friday) это ежегодное розничное событие в США в пятницу после Дня благодарения, которое в 2026 году приходится на 2026-11-27. Национальная федерация розничной торговли (NRF) прогнозирует 126 млн покупателей в Черную пятницу из 182,7 млн покупателей выходных Дня благодарения, а Adobe Analytics ожидает онлайн-продаж на сумму 275,1 млрд долларов в праздничный сезон 2026 года.
@@ -121,3 +123,6 @@ Adobe Analytics спрогнозировала 2026-09-28, что онлайн-�
 ## Цитировать эту страницу
 
 Mimirwiki. "Черная пятница." Версия 4c9ed518, 2026-11-25. https://mimirwiki.com/ru/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/black-friday](https://mimirwiki.com/ru/wiki/black-friday)

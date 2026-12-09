@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cohere-transcribe-2](https://mimirwiki.com/hi/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > Cohere Transcribe 2 स्वचालित वाक् पहचान मॉडल परिवार है, जिसे 7 दिसंबर 2026 को Apache 2.0 के तहत दो आकारों में जारी किया गया: 2B (cohere-transcribe-2.0) और 450M Nano (cohere-transcribe-2.0-nano)। दोनों कोरियाई समेत 14 भाषाओं का प्रतिलेखन करते हैं, उसी एनकोडर पास में 10 मिलीसेकंड के विभेदन वाले शब्द-स्तरीय टाइमस्टैम्प बनाते हैं और ज्यों का त्यों या संपादित प्रतिलेखन देते हैं। Cohere के अनुसार, अंग्रेज़ी में शब्द त्रुटि दर (WER) 2B मॉडल के लिए 4.39% और Nano के लिए 5.22% है।
@@ -119,3 +121,6 @@ Cohere Transcribe 2 (cohere-transcribe-2.0) में 2 अरब पैरा�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Cohere Transcribe 2." संस्करण e3754ae7, 2026-12-08. https://mimirwiki.com/hi/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cohere-transcribe-2](https://mimirwiki.com/hi/wiki/cohere-transcribe-2)

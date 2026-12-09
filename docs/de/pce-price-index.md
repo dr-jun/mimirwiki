@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/pce-price-index](https://mimirwiki.com/de/wiki/pce-price-index)
+
 # Preisindex der persönlichen Konsumausgaben (PCE-Preisindex)
 
 > Der PCE-Preisindex misst Preisänderungen bei den Konsumausgaben in den USA und unterscheidet sich vom nominalen Wachstum der PCE-Ausgaben. Für Oktober 2026 (veröffentlicht am 25.11.2026) meldete das BEA eine Gesamtinflation von +0,3 % gegenüber dem Vormonat (+3,8 % gegenüber dem Vorjahr) und eine Kerninflation von +0,3 % gegenüber dem Vormonat (+3,3 % gegenüber dem Vorjahr). Die nominalen PCE-Ausgaben stiegen um 0,3 %, die realen PCE-Ausgaben blieben unverändert (0,0 %).
@@ -113,3 +115,6 @@ Das BEA hat die Veröffentlichung Personal Income and Outlays für November 2026
 ## Diese Seite zitieren
 
 Mimirwiki. "Preisindex der persönlichen Konsumausgaben (PCE-Preisindex)." Version 152a1c67, 2026-11-26. https://mimirwiki.com/de/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/pce-price-index](https://mimirwiki.com/de/wiki/pce-price-index)

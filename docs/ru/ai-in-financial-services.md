@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ai-in-financial-services](https://mimirwiki.com/ru/wiki/ai-in-financial-services)
+
 # ИИ в финансовых услугах
 
 > ИИ в финансовых услугах охватывает использование машинного обучения и генеративного ИИ финансовыми компаниями в операционной деятельности, ИТ и принятии решений, а также возникающие в результате общерыночные риски для стабильности. В октябре 2026 года 86% опрошенных финансовых компаний Великобритании сообщили об использовании ИИ, а 26 ноября 2026 года Банк Англии предупредил, что заимствования, связанные с ИИ, и общие зависимости могут усиливать системные шоки.
@@ -117,3 +119,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "ИИ в финансовых услугах." Версия 88eb99c3, 2026-11-27. https://mimirwiki.com/ru/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ai-in-financial-services](https://mimirwiki.com/ru/wiki/ai-in-financial-services)

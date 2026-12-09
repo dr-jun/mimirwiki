@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/5g-standalone
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/5g-standalone](https://mimirwiki.com/ko/wiki/5g-standalone)
+
 # 5G 단독모드 (5G Standalone, SA)
 
 > 5G 단독모드(SA)는 LTE 코어망을 병용하는 비단독모드(NSA)와 달리 기지국과 코어망 모두 5G로 구성되어 네트워크 슬라이싱과 초저지연·고신뢰 통신 구현에 유리하다. 국내에서는 KT(2021년 7월)에 이어 LG유플러스(2026-11-30)와 SK텔레콤(2026-12-01)이 전국망 상용화에 합류한다.
@@ -113,3 +115,6 @@ KT가 2021년 7월 먼저 상용화했으며, LG유플러스는 2026년 11월 30
 ## 이 문서 인용하기
 
 Mimirwiki. "5G 단독모드 (5G Standalone, SA)." 버전 950e3be3, 2026-11-26. https://mimirwiki.com/ko/wiki/5g-standalone
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/5g-standalone](https://mimirwiki.com/ko/wiki/5g-standalone)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/modexus-solutions
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/modexus-solutions](https://mimirwiki.com/ja/wiki/modexus-solutions)
+
 # Modexus Solutions
 
 > Modexus Solutions（旧Modine Manufacturing Company）は、ウィスコンシン州ラシーンに本社を置き、AIデータセンターや業務用空調市場向けのチラー、空冷・液冷システムを開発している。2026年12月8日から9日にかけて、サムスン電子は同社の全株式を1株当たり267.35米ドルの現金で取得する最終合併契約を締結した。株式価値は約145億米ドル（DART開示では約144億6,000万米ドル）。議決権を有する株式の3分の2以上を保有する株主の承認と規制当局の承認を条件に、買収は2027年半ばに完了する見込みである。
@@ -120,3 +122,6 @@ Modexus Solutionsは、ウィスコンシン州に拠点を置く熱管理企業
 ## このページを引用する
 
 Mimirwiki. "Modexus Solutions." 版 631c48eb, 2026-12-09. https://mimirwiki.com/ja/wiki/modexus-solutions
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/modexus-solutions](https://mimirwiki.com/ja/wiki/modexus-solutions)

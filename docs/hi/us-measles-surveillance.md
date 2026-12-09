@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-measles-surveillance](https://mimirwiki.com/hi/wiki/us-measles-surveillance)
+
 # अमेरिकी खसरा निगरानी
 
 > CDC स्वास्थ्य क्षेत्राधिकारों द्वारा रिपोर्ट किए गए अमेरिकी खसरे के पुष्ट मामलों और प्रकोपों का कुल विवरण प्रकाशित करता है, जिसकी वार्षिक समीक्षा पैन अमेरिकन हेल्थ ऑर्गनाइजेशन (PAHO) के उन्मूलन मानदंडों के आधार पर की जाती है। 24 नवंबर 2026 तक (CDC के 1 दिसंबर 2026 के निगरानी पृष्ठ पर प्रकाशित), 2026 में 47 क्षेत्राधिकारों में 6,039 पुष्ट अमेरिकी मामले और 43 नए प्रकोप दर्ज किए गए, जो 2025 के 2,289 मामलों से अधिक हैं। 17 नवंबर 2026 को CDC और PAHO ने घोषणा की कि 20 जनवरी 2025 को शुरू हुई एक एकल संचरण श्रृंखला के 12 महीनों से अधिक समय तक जारी रहने के बाद संयुक्त राज्य अमेरिका ने खसरा उन्मूलन का दर्जा खो दिया।
@@ -127,3 +129,6 @@ CDC द्वारा प्रकाशित कुल संख्या म
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अमेरिकी खसरा निगरानी." संस्करण 03e8a21e, 2026-12-02. https://mimirwiki.com/hi/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-measles-surveillance](https://mimirwiki.com/hi/wiki/us-measles-surveillance)

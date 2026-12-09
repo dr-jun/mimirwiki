@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/uk-social-media-minimum-age](https://mimirwiki.com/es/wiki/uk-social-media-minimum-age)
+
 # Normativa del Reino Unido sobre la edad mínima para tener cuentas en redes sociales
 
 > El 8 de diciembre de 2026, el Departamento de Asuntos Digitales, Cultura, Medios de Comunicación y Deporte del Reino Unido (DCMS) presentó al Parlamento un proyecto de reglamento que eleva a 16 años la edad mínima para tener cuentas en redes sociales en Inglaterra, Gales, Escocia e Irlanda del Norte. Las principales obligaciones entrarían en vigor el 26 de mayo de 2027, previa aprobación parlamentaria expresa, y Ofcom supervisaría su cumplimiento conforme a la Ley de Seguridad en Línea de 2023. Los proveedores sujetos al reglamento deberán aplicar métodos de comprobación de la edad de alta eficacia (HEAA) y medidas contra la elusión. Las aplicaciones de mensajería, educación y música en streaming quedan exentas. La responsabilidad legal recae en las plataformas y no en los menores ni en sus padres.
@@ -121,3 +123,6 @@ No. Quedan exentos de la prohibición de cuentas en redes sociales para menores 
 ## Citar esta página
 
 Mimirwiki. "Normativa del Reino Unido sobre la edad mínima para tener cuentas en redes sociales." Versión bc031478, 2026-12-09. https://mimirwiki.com/es/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/uk-social-media-minimum-age](https://mimirwiki.com/es/wiki/uk-social-media-minimum-age)

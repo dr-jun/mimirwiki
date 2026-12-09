@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-trainium
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/aws-trainium](https://mimirwiki.com/es/wiki/aws-trainium)
+
 # AWS Trainium
 
 > Abarcando las generaciones Trn1, Trn2 y Trainium3 de 3 nm (con escalado de hasta 144 chips por Trn3 UltraServer), AWS Trainium se programa mediante AWS Neuron SDK, compatible con PyTorch, JAX, HuggingFace y vLLM. El 1 de diciembre de 2026, en AWS re:Invent, Amazon presentó Trainium3SR en versión preliminar limitada, combinando Trainium3 para el prellenado (prefill) de prompts con un chip especializado basado en SRAM para la decodificación de tokens, alcanzando según lo informado hasta 2,200 tokens de salida por segundo en Amazon Ergo. Amazon también indicó que Trainium4 apunta a multiplicar por 10 el cómputo de Trainium3 antes de su lanzamiento previsto para 2027.
@@ -123,3 +125,6 @@ Los desarrolladores utilizan AWS Neuron SDK, compatible con PyTorch, JAX, Huggin
 ## Citar esta página
 
 Mimirwiki. "AWS Trainium." Versión 2fdc2d1a, 2026-12-02. https://mimirwiki.com/es/wiki/aws-trainium
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/aws-trainium](https://mimirwiki.com/es/wiki/aws-trainium)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cerebras-systems
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cerebras-systems](https://mimirwiki.com/zh/wiki/cerebras-systems)
+
 # Cerebras Systems
 
 > Cerebras Systems（纳斯达克股票代码：CBRS）是一家总部位于加利福尼亚州森尼韦尔的人工智能芯片和计算系统公司，以晶圆级引擎处理器和 CS-3 系统闻名。2026年12月1日，Cerebras 与英伟达宣布开展多年合作，由 NVIDIA Dynamo 协调 GB300 NVL72 机架处理提示词，并由 CS-3 系统生成词元。
@@ -120,3 +122,6 @@ Cerebras Systems 开发名为晶圆级引擎（Wafer-Scale Engine，WSE）的晶
 ## 引用本页
 
 Mimirwiki. "Cerebras Systems." 版本 f8da0aa6, 2026-12-03. https://mimirwiki.com/zh/wiki/cerebras-systems
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cerebras-systems](https://mimirwiki.com/zh/wiki/cerebras-systems)

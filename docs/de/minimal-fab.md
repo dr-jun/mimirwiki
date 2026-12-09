@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/minimal-fab](https://mimirwiki.com/de/wiki/minimal-fab)
+
 # Minimal Fab
 
 > Minimal Fab verarbeitet 12,5-mm-Wafer in standardisierten, 30 cm breiten Anlagen. Lokal begrenzte Reinbereiche und versiegelte Transportbehälter ersetzen den Reinraum einer Großfabrik. Die Investitionskosten betragen rund ein Tausendstel der Kosten einer konventionellen Großfabrik. Das AIST entwickelte das System ab 2007 und demonstrierte 2019 gemeinsam mit der JAXA einen integrierten Schaltkreis mit rund 1.000 Transistoren. Im November 2026 wurde mobileFab angekündigt, ein auf einem Lkw montiertes System für die landesweite Halbleiterausbildung.
@@ -122,3 +124,6 @@ Ja. Im Januar 2024 öffnete das AIST die Gemeinschaftseinrichtung Creative Minim
 ## Diese Seite zitieren
 
 Mimirwiki. "Minimal Fab." Version 30318079, 2026-11-29. https://mimirwiki.com/de/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/minimal-fab](https://mimirwiki.com/de/wiki/minimal-fab)

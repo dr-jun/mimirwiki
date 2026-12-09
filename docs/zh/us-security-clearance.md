@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-security-clearance](https://mimirwiki.com/zh/wiki/us-security-clearance)
+
 # 美国安全许可
 
 > 美国安全许可是联邦政府依据第12968号行政命令酌情作出的资格认定，允许个人按知悉需要接触机密级、秘密级或绝密级信息。承包商接触涉密信息适用《美国联邦法规》第32篇第2004部分规定的国家工业安全计划（NISP）。路透社于2026年12月报道，美国国家安全局正在考虑对私营部门的敏感人工智能密码学工作提出安全许可要求，当时尚无正式规定出台。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "美国安全许可." 版本 86b2411b, 2026-12-08. https://mimirwiki.com/zh/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-security-clearance](https://mimirwiki.com/zh/wiki/us-security-clearance)

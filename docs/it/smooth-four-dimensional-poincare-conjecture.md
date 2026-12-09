@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/it/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # Congettura liscia di Poincaré in dimensione quattro
 
 > Nel 1982 Michael H. Freedman dimostrò la congettura topologica di Poincaré in dimensione quattro: ogni 4-varietà topologica omotopicamente equivalente a S^4 è omeomorfa a S^4. Il caso liscio, che richiede un diffeomorfismo, rimase aperto. Un controesempio è detto 4-sfera esotica. Il 4 dicembre 2026 OpenAI ha aggiunto sei preprint (famiglia 381) e una formalizzazione in Lean a github.com/openai/math, sostenendo che un modello di IA interno abbia costruito 4-sfere esotiche mediante l’omologia di Khovanov e monopoli non abeliani. La verifica indipendente, la revisione tra pari e il controllo degli assiomi usati in Lean restano da confermare.
@@ -118,3 +120,6 @@ Anche se Lean verifica la correttezza dei tipi di una dimostrazione, matematici 
 ## Cita questa pagina
 
 Mimirwiki. "Congettura liscia di Poincaré in dimensione quattro." Versione 61a9421e, 2026-12-07. https://mimirwiki.com/it/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/it/wiki/smooth-four-dimensional-poincare-conjecture)

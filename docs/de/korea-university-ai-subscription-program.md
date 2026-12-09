@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/de/wiki/korea-university-ai-subscription-program)
+
 # Südkoreanisches Förderprogramm für KI-Gruppenabonnements an Hochschulen
 
 > Das südkoreanische Bildungsministerium stellt 2027 rund 20 Milliarden KRW (genau 19,96 Milliarden KRW) für KI-Gruppenabonnements bereit. Die Hochschulen beteiligen sich an der Finanzierung. In Konsortien, die von der Korea Advancing Schools Foundation koordiniert werden, schließen sie gemeinsam Verträge über kostenpflichtige Dienste für generative KI. Ab März 2027 sollen eingeschriebene Studierende in grundständigen Studiengängen, Masterstudiengängen und Promotionsprogrammen Zugang erhalten.
@@ -122,3 +124,6 @@ Nach der Antragstellung durch die Hochschulen und der Bildung der Konsortien im 
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanisches Förderprogramm für KI-Gruppenabonnements an Hochschulen." Version 0540cf66, 2026-12-07. https://mimirwiki.com/de/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/de/wiki/korea-university-ai-subscription-program)

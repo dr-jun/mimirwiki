@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/bel-0](https://mimirwiki.com/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0 is a November 30, 2026 research preview by Belfort Labs running Meta's Llama 3.1 8B Instruct on encrypted inputs via 128-bit fully homomorphic encryption (FHE). On 8x NVIDIA B200 GPUs, Belfort reported 4.8 seconds to first token and 1.7 tokens/s decode, with preview limits of 128 prompt tokens, 513 total tokens, a shared secret key (test data only), and no proof of correct computation.
@@ -116,3 +118,6 @@ No. Belfort distinguishes confidentiality from verifiability: while the server c
 ## Cite this page
 
 Mimirwiki. "Bel-0." Version 34a5b56d, 2026-12-01. https://mimirwiki.com/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/wiki/bel-0](https://mimirwiki.com/wiki/bel-0)

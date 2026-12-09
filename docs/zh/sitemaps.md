@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sitemaps
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/sitemaps](https://mimirwiki.com/zh/wiki/sitemaps)
+
 # 站点地图
 
 > 站点地图（Sitemaps）是由 Google、Yahoo 和 Microsoft 赞助的 XML 协议，允许网站向搜索引擎列出可抓取的 URL 及其元数据。截至 2026-11-23，0.9 版本将每个站点地图或索引文件限制为最多 50,000 个条目和未压缩 50 MB，同时支持 RSS、Atom 和纯文本文件及各类扩展。列出 URL 有助于发现，但搜索引擎是否将其编入索引仍为可选项。
@@ -199,3 +201,6 @@ sitemaps.org 常见问题解答介绍了向搜索引擎直接提交、向搜索�
 ## 引用本页
 
 Mimirwiki. "站点地图." 版本 5b53edc2, 2026-11-23. https://mimirwiki.com/zh/wiki/sitemaps
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/sitemaps](https://mimirwiki.com/zh/wiki/sitemaps)

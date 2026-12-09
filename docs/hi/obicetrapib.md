@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/obicetrapib](https://mimirwiki.com/hi/wiki/obicetrapib)
+
 # ओबिसेट्रापिब (Obicetrapib)
 
 > ओबिसेट्रापिब NewAmsterdam Pharma द्वारा Menarini के साथ विकसित एक मौखिक कोलेस्टेरिल एस्टर ट्रांसफर प्रोटीन (CETP) अवरोधक है, जो LDL कोलेस्ट्रॉल कम करता है। 26 नवंबर 2026 को ब्रिटेन के MHRA ने ओबिसेट्रापिब को मोनोथेरेपी (Ubeslo) के रूप में और एज़ेटिमिब के साथ फिक्स्ड-डोज़ संयोजन (Evlarco) में प्राथमिक हाइपरकोलेस्ट्रॉलेमिया या मिश्रित डिस्लिपिडेमिया वाले वयस्कों के लिए स्वीकृत किया, जबकि फेज़ 3 PREVAIL हृदय-संवहनी परिणाम परीक्षण अभी जारी है।
@@ -119,3 +121,6 @@ Ubeslo ओबिसेट्रापिब 10 mg वाला मोनोथ�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ओबिसेट्रापिब (Obicetrapib)." संस्करण 99868684, 2026-11-28. https://mimirwiki.com/hi/wiki/obicetrapib
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/obicetrapib](https://mimirwiki.com/hi/wiki/obicetrapib)

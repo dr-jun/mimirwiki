@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/asundexian
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/asundexian](https://mimirwiki.com/hi/wiki/asundexian)
+
 # एसुंडेक्सियन (Asundexian)
 
 > एसुंडेक्सियन (बाज़ार में Sunharbo नाम से) Bayer द्वारा विकसित एक मौखिक छोटे अणु वाला सक्रिय factor XI (factor XIa) अवरोधक है, जो थ्रोम्बोटिक स्ट्रोक की रोकथाम के लिए बनाया गया है। 9 नवंबर 2026 को U.S. Food and Drug Administration ने हाल के हल्के से मध्यम गैर-कार्डियोएम्बोलिक इस्केमिक स्ट्रोक या उच्च-जोखिम TIA वाले वयस्कों में स्ट्रोक का जोखिम कम करने के लिए एंटीप्लेटलेट थेरेपी के साथ Sunharbo 50 mg दिन में एक बार की गोली को मंज़ूरी दी। 12,327 रोगियों वाले चरण 3 अध्ययन OCEANIC-STROKE में एसुंडेक्सियन ने प्लेसबो की तुलना में इस्केमिक स्ट्रोक का जोखिम 26% कम किया, और कुल बड़े रक्तस्राव में वृद्धि नहीं हुई।
@@ -187,3 +189,6 @@ FDA लेबल में Sunharbo के लिए कोई मतभेद �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एसुंडेक्सियन (Asundexian)." संस्करण c269e580, 2026-11-23. https://mimirwiki.com/hi/wiki/asundexian
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/asundexian](https://mimirwiki.com/hi/wiki/asundexian)

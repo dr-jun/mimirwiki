@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/avengers-doomsday](https://mimirwiki.com/ru/wiki/avengers-doomsday)
+
 # Мстители: Судный день
 
 > Фильм «Мстители: Судный день», снятый Энтони и Джо Руссо по сценарию Стивена Макфили и Майкла Уолдрона, получил возрастной рейтинг PG-13 и объединяет героев из трёх разных вселенных перед лицом экзистенциальной угрозы. 26 марта 2025 года Marvel Studios объявила о начале производства и представила первоначальный актёрский состав, 25 сентября 2026 года показала эксклюзивные кадры во время повторного кинопроката «Мстителей: Финал», а 23 ноября 2026 года запустила покупку билетов внутри приложения Disney+ вместе с новым официальным трейлером.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Мстители: Судный день." Версия e760f3be, 2026-12-02. https://mimirwiki.com/ru/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/avengers-doomsday](https://mimirwiki.com/ru/wiki/avengers-doomsday)

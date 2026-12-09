@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mistral-crashtral
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/mistral-crashtral](https://mimirwiki.com/ru/wiki/mistral-crashtral)
+
 # Mistral Crash Dynamics (Crashtral)
 
 > Mistral Crash Dynamics, также известная как Crashtral, входит в семейство специализированных моделей Forged наряду с Timestral и Clipstral. Mistral AI представила её 3 декабря 2026 года в предварительной версии. Модель описана в препринте arXiv:2612.04257v1. Crashtral за несколько секунд прогнозирует, как деформируется конструкция автомобиля при лобовом столкновении, и переносит закономерности деформации на новые автомобили. Публикация открытых весов на Hugging Face запланирована на январь 2027 года.
@@ -121,3 +123,6 @@ Crashtral представляет собой базовую модель для
 ## Цитировать эту страницу
 
 Mimirwiki. "Mistral Crash Dynamics (Crashtral)." Версия 806df6d3, 2026-12-04. https://mimirwiki.com/ru/wiki/mistral-crashtral
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/mistral-crashtral](https://mimirwiki.com/ru/wiki/mistral-crashtral)

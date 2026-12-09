@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/ebola-disease](https://mimirwiki.com/fr/wiki/ebola-disease)
+
 # Maladie à virus Ebola
 
 > La maladie à virus Ebola est une maladie à filovirus grave dont le taux moyen de létalité avoisine 50 %. L'épidémie de 2026 à virus Bundibugyo en RDC a atteint 11 613 cas confirmés et 5 678 décès (létalité brute de 48,9 %) au 17 novembre 2026. Dans l'ensemble des pays touchés, les chiffres des CDC rapportés par Contagion Live font état de 11 645 cas et de 5 683 décès. Il n'existe aucun vaccin approuvé ni traitement spécifique contre l'espèce Bundibugyo.
@@ -117,3 +119,6 @@ Les bilans diffèrent parce que les agences utilisent des dates de coupure des d
 ## Citer cette page
 
 Mimirwiki. "Maladie à virus Ebola." Version 026c7966, 2026-11-26. https://mimirwiki.com/fr/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/ebola-disease](https://mimirwiki.com/fr/wiki/ebola-disease)

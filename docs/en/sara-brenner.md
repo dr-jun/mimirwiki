@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/sara-brenner](https://mimirwiki.com/wiki/sara-brenner)
+
 # Sara Brenner
 
 > Sara Brenner, M.D., M.P.H., is a preventive medicine physician and FDA Principal Deputy Commissioner listed by the FDA as Acting Commissioner of Food and Drugs as of December 7, 2026. She previously served as Acting FDA Commissioner from January 24 to March 26, 2025 and held senior health policy roles across the FDA, HHS, the White House, and academia.
@@ -123,3 +125,6 @@ An Acting Commissioner temporarily exercises the leadership duties of the FDA Co
 ## Cite this page
 
 Mimirwiki. "Sara Brenner." Version 5b879125, 2026-12-08. https://mimirwiki.com/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/wiki/sara-brenner](https://mimirwiki.com/wiki/sara-brenner)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare-r2](https://mimirwiki.com/ko/wiki/cloudflare-r2)
+
 # 클라우드플레어 R2
 
 > 클라우드플레어 R2(Cloudflare R2)는 클라우드플레어가 2021년 9월 28일 발표하고 2022년 9월 21일 일반 제공(GA)을 시작한 관리형 객체 저장소이다. 아마존 S3 호환 API와 Cloudflare Workers 바인딩을 지원하며 인터넷 전송(egress) 대역폭 요금이 무료이다. 과금은 저장 용량과 Class A·B 요청 수에 따르며 Infrequent Access 등급에는 데이터 검색 처리 비용이 추가된다. 직접 객체 작업은 전역 강한 일관성(strong consistency)을 보장한다.
@@ -124,3 +126,6 @@ Workers에 R2 버킷 바인딩을 연결해 get, put, delete, head, list 등의 
 ## 이 문서 인용하기
 
 Mimirwiki. "클라우드플레어 R2." 버전 30f4a83d, 2026-12-04. https://mimirwiki.com/ko/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare-r2](https://mimirwiki.com/ko/wiki/cloudflare-r2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/molmo-3](https://mimirwiki.com/ru/wiki/molmo-3)
+
 # Molmo 3
 
 > Molmo 3 представляет собой семейство открытых визуально-языковых моделей на 4 и 8 млрд параметров, выпущенное Институтом Аллена по искусственному интеллекту (Ai2) 3 декабря 2026 года под лицензией Apache 2.0. Специализированные головы для указания точек и сегментации позволяют моделям локализовать объекты в 2D и 3D, оценивать метрическую глубину и нормали к поверхностям, отслеживать точки в видео и решать пространственные задачи, сохраняя способность понимать изображения и видео.
@@ -133,3 +135,6 @@ Ai2 выпустил Molmo3-4B и Molmo3-8B на Hugging Face под лицен�
 ## Цитировать эту страницу
 
 Mimirwiki. "Molmo 3." Версия cca22201, 2026-12-04. https://mimirwiki.com/ru/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/molmo-3](https://mimirwiki.com/ru/wiki/molmo-3)

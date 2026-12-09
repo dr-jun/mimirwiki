@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ibuprofen](https://mimirwiki.com/ja/wiki/ibuprofen)
+
 # イブプロフェン
 
 > イブプロフェンは、疼痛、炎症、発熱の治療に用いられる非ステロイド性抗炎症薬（NSAID）です。一般用医薬品として200 mg製剤が、処方薬として400 mg、600 mg、800 mg錠があります。2026年11月、GSMSは錠剤表面にアルミニウム微粒子が付着している可能性があるとして、米国内で流通した800 mg処方錠の1ロット（GS069303、NDC 51407-841-05）を自主回収しました。
@@ -134,3 +136,6 @@ FDAの添付文書およびMedlinePlusには、イブプロフェンなどのNSA
 ## このページを引用する
 
 Mimirwiki. "イブプロフェン." 版 54033b1e, 2026-11-26. https://mimirwiki.com/ja/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ibuprofen](https://mimirwiki.com/ja/wiki/ibuprofen)

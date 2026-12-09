@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-climate-stress-testing](https://mimirwiki.com/wiki/korea-climate-stress-testing)
+
 # Korea Climate Stress Testing
 
 > Korea climate stress testing is a collaborative scenario-analysis program run by the Bank of Korea (BOK), the Financial Supervisory Service (FSS), and the Korea Meteorological Administration (KMA). Unlike earlier long-term exercises covering 2025 to 2100, the 2026 short-term test examines 2026 to 2030 physical, transition, and compound climate risks across 39 domestic banks and insurers. Results released on December 4, 2026 estimate that under a compound shock scenario, 2028 GDP could fall 2.5% below baseline and inflation could rise 0.96 percentage points.
@@ -124,3 +126,6 @@ No. They are conditional simulation estimates based on severe physical and polic
 ## Cite this page
 
 Mimirwiki. "Korea Climate Stress Testing." Version adc80483, 2026-12-05. https://mimirwiki.com/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-climate-stress-testing](https://mimirwiki.com/wiki/korea-climate-stress-testing)

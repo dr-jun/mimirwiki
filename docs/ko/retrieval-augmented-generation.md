@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/retrieval-augmented-generation](https://mimirwiki.com/ko/wiki/retrieval-augmented-generation)
+
 # 검색 증강 생성(RAG)
 
 > 검색 증강 생성(Retrieval-Augmented Generation, RAG)은 외부 정보 검색 단계와 생성형 언어 모델을 결합해 모델 가중치 밖의 최신·전문 지식을 답변에 반영하는 기법이다. 2020년 5월 Lewis 등의 논문이 밀집 패시지 검색(DPR)과 사전학습 생성 모델을 결합해 정립한 이후, 재학습 없는 인컨텍스트(In-Context) 방식, 자가 평가 기반 Self-RAG, 문서 그래프를 활용하는 GraphRAG로 발전했다. 실서비스에서는 검색 품질과 생성 답변의 근거 일치 여부를 분리해 평가한다.
@@ -120,3 +122,6 @@ In-Context RAG는 재학습 없이 검색 결과를 프롬프트에 넣고, Self
 ## 이 문서 인용하기
 
 Mimirwiki. "검색 증강 생성(RAG)." 버전 73287f6f, 2026-12-04. https://mimirwiki.com/ko/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/retrieval-augmented-generation](https://mimirwiki.com/ko/wiki/retrieval-augmented-generation)

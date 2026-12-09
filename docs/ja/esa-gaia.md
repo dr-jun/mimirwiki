@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-gaia
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/esa-gaia](https://mimirwiki.com/ja/wiki/esa-gaia)
+
 # ESA ガイア
 
 > 2026年12月2日、ESAは2014年7月から2020年1月までの66か月間の観測に基づく同ミッション初の本データリリースであるガイア第4回データリリース（DR4）を公開した。データセットは400テラバイトを超え、28億個の恒星やその他の天体に対する1兆5,000億回の観測で構成される。見出しにある約20億という数値は恒星を指し、28億は観測されたすべての天体を対象としている。DR4では新たに発見された23個の休眠状態の恒星質量ブラックホールと数千個の太陽系外惑星候補が取り上げられており、データはESAガイアアーカイブを通じて配布されている。
@@ -123,3 +125,6 @@ ESAは、新たに発見された23個の休眠状態の恒星質量ブラック
 ## このページを引用する
 
 Mimirwiki. "ESA ガイア." 版 b36a5e31, 2026-12-02. https://mimirwiki.com/ja/wiki/esa-gaia
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/esa-gaia](https://mimirwiki.com/ja/wiki/esa-gaia)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/de/wiki/canada-ai-compute-access-fund)
+
 # AI Compute Access Fund
 
 > Der AI Compute Access Fund ist ein Bundesprogramm Kanadas, das von Innovation, Science and Economic Development Canada verwaltet wird und die Cloud-Computing-Kosten kanadischer KMU für die Entwicklung von KI-Produkten subventioniert. Nach der Aufstockung um 700 Millionen C$ auf 1 Milliarde C$ am 26. November 2026 deckt er bis zu 80 % der förderfähigen Rechenkosten bei souveränen kanadischen Anbietern und bis zu 50 % bei anderen in Kanada ansässigen Anbietern ab.
@@ -116,3 +118,6 @@ Die erste branchenspezifische Ausschreibung richtet sich an Gesundheit und Biowi
 ## Diese Seite zitieren
 
 Mimirwiki. "AI Compute Access Fund." Version fc267e0f, 2026-11-28. https://mimirwiki.com/de/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/de/wiki/canada-ai-compute-access-fund)

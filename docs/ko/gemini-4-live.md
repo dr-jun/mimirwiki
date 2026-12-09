@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-live
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/gemini-4-live](https://mimirwiki.com/ko/wiki/gemini-4-live)
+
 # 제미나이 4 라이브 (Gemini 4 Live)
 
 > 제미나이 4 라이브(Gemini 4 Live)는 구글 딥마인드가 2026년 12월 2일 별도의 실시간 번역 모델 Gemini 4 Live Translate와 함께 공개한 실시간 음성·멀티모달 대화 모델이다. 구글 발표 기준 0.39초의 첫 음성 응답 지연, 가변 사고 수준, 능동 영상 분석, 2,000개 이상 프리셋 음성을 지원하며 Gemini 앱, Search Live, Antigravity, Google AI Studio, Gemini Live API로 제공된다.
@@ -141,3 +143,6 @@ Gemini 앱과 Antigravity에서 제공되며 Search Live에 순차 적용 중이
 ## 이 문서 인용하기
 
 Mimirwiki. "제미나이 4 라이브 (Gemini 4 Live)." 버전 769f110c, 2026-12-03. https://mimirwiki.com/ko/wiki/gemini-4-live
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/gemini-4-live](https://mimirwiki.com/ko/wiki/gemini-4-live)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neuralink-link
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/neuralink-link](https://mimirwiki.com/pt/wiki/neuralink-link)
+
 # Neuralink LINK
 
 > Neuralink LINK é uma interface cérebro-computador implantável experimental que decodifica sinais neurais da área motora para permitir que pessoas com paralisia grave controlem dispositivos digitais pelo pensamento. Em 25 de novembro de 2026, a Neuralink anunciou a aprovação da FDA para iniciar o Estudo Pivotal LINK em pacientes com paralisia grave por ELA, avaliando segurança, confiabilidade e resultados funcionais de controle de dispositivos.
@@ -124,3 +126,6 @@ A Neuralink conduziu estudos iniciais de viabilidade nos Estados Unidos, Canadá
 ## Citar esta página
 
 Mimirwiki. "Neuralink LINK." Versão c5a4456b, 2026-12-01. https://mimirwiki.com/pt/wiki/neuralink-link
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/neuralink-link](https://mimirwiki.com/pt/wiki/neuralink-link)

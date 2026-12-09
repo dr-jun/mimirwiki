@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/mifegymiso](https://mimirwiki.com/ru/wiki/mifegymiso)
+
 # Mifegymiso
 
 > Mifegymiso выпускает компания Linepharma International Limited (группа Nordic Pharma). В Канаде набор продаётся с января 2017 года. 9 декабря 2026 года Министерство безопасности пищевых продуктов и лекарственных средств Южной Кореи (MFDS) выдало первое в стране разрешение на ввоз и продажу перорального препарата для медикаментозного прерывания беременности. Препарат одобрен для применения на сроке до 9 недель при соблюдении строгого плана управления рисками. По оценке MFDS, поставки могут начаться уже в I квартале 2027 года. Точная дата выхода на рынок, страховое возмещение и доступность в клиниках пока не подтверждены.
@@ -118,3 +120,6 @@ Mifegymiso представляет собой комбинированный н
 ## Цитировать эту страницу
 
 Mimirwiki. "Mifegymiso." Версия fce6538f, 2026-12-09. https://mimirwiki.com/ru/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/mifegymiso](https://mimirwiki.com/ru/wiki/mifegymiso)

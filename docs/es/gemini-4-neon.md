@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-neon
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/gemini-4-neon](https://mimirwiki.com/es/wiki/gemini-4-neon)
+
 # Gemini 4 Neon
 
 > Gemini 4 Neon (`gemini-4-neon`) es un gran modelo de lenguaje multimodal de razonamiento lanzado por Google DeepMind el 18 de noviembre de 2026. Adaptado de Gemini 4 Carbon, procesa texto, imágenes, audio, video y archivos PDF en una ventana de contexto unificada de 1,000,000 de tokens, con hasta 64,000 tokens de salida síncrona (o 1,000,000 mediante decodificación larga en segundo plano) y una fecha límite de conocimiento de marzo de 2026. Al 2026-11-23, el precio estándar de la API es de $3.00 por millón de tokens de entrada, $0.15 por millón de tokens de entrada en caché y $15.00 por millón de tokens de salida.
@@ -185,3 +187,6 @@ En el anuncio de lanzamiento y la ficha del modelo de Google DeepMind del 18 de 
 ## Citar esta página
 
 Mimirwiki. "Gemini 4 Neon." Versión bf8b1384, 2026-11-23. https://mimirwiki.com/es/wiki/gemini-4-neon
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/gemini-4-neon](https://mimirwiki.com/es/wiki/gemini-4-neon)

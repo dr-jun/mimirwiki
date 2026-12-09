@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/analog-devices](https://mimirwiki.com/es/wiki/analog-devices)
+
 # Analog Devices
 
 > Analog Devices (ADI) informó el 24 de noviembre de 2026 ingresos récord de 4.37 mil millones de dólares en el T4 del ejercicio fiscal 2026 (+42 % interanual) y de 15.2 mil millones de dólares en el ejercicio completo (+38 %), impulsados por la demanda de Data Center e Industrial. Para el T1 del ejercicio fiscal 2027 proyecta ingresos de 4.4 mil millones de dólares (±150 millones) y un BPA ajustado de 3.82 dólares (±0.20).
@@ -111,3 +113,6 @@ En el ejercicio fiscal 2026, Analog Devices generó 6.2 mil millones de dólares
 ## Citar esta página
 
 Mimirwiki. "Analog Devices." Versión 0ab2b896, 2026-11-26. https://mimirwiki.com/es/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/analog-devices](https://mimirwiki.com/es/wiki/analog-devices)

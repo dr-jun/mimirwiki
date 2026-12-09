@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/insmed
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/insmed](https://mimirwiki.com/ar/wiki/insmed)
+
 # إنسميد إنكوربوريتد (Insmed Incorporated)
 
 > إنسميد إنكوربوريتد (Nasdaq: INSM) شركة للتكنولوجيا الحيوية الدوائية مقرها في بريدجووتر بولاية نيو جيرسي، وتسوّق دواءي برينسوبري وأريكايس، وبلغت إيراداتها 524.4 مليون دولار أمريكي في الربع الثالث من عام 2026. في 2026-11-23 وقعت إنسميد اتفاقية اندماج مع سانوفي بسعر 175.00 دولار أمريكي للسهم نقداً (بقيمة حقوق ملكية تقارب 41.0 مليار دولار أمريكي)، وأُعلن عنها في 2026-11-24. ويذكر الإعلان أن إتمام الصفقة متوقع في النصف الأول من عام 2027.
@@ -144,3 +146,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إنسميد إنكوربوريتد (Insmed Incorporated)." الإصدار 96189fa7, 2026-11-25. https://mimirwiki.com/ar/wiki/insmed
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/insmed](https://mimirwiki.com/ar/wiki/insmed)

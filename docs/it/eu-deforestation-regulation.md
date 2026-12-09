@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/eu-deforestation-regulation](https://mimirwiki.com/it/wiki/eu-deforestation-regulation)
+
 # Regolamento dell’UE sulla deforestazione
 
 > Il regolamento dell’UE sulla deforestazione (EUDR, regolamento (UE) 2023/1115) impone che bovini, cacao, caffè, palma da olio, soia, legno, gomma e i prodotti derivati elencati, se commercializzati nell’UE, siano a deforestazione zero dopo il 31 dicembre 2020, siano prodotti legalmente e siano dichiarati nel sistema informativo TRACES. Si applica dal 30 dicembre 2026 agli operatori di medie e grandi dimensioni e dal 30 giugno 2027 agli altri micro e piccoli operatori.
@@ -128,3 +130,6 @@ L’atto delegato ha mantenuto tutte e sette le materie prime e ha eliminato dal
 ## Cita questa pagina
 
 Mimirwiki. "Regolamento dell’UE sulla deforestazione." Versione e5cafa1b, 2026-11-30. https://mimirwiki.com/it/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/eu-deforestation-regulation](https://mimirwiki.com/it/wiki/eu-deforestation-regulation)

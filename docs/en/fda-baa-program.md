@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/fda-baa-program](https://mimirwiki.com/wiki/fda-baa-program)
+
 # FDA Broad Agency Announcement
 
 > The FDA Broad Agency Announcement enables the U.S. Food and Drug Administration to award competitive R&D contracts to external companies, universities, and research institutions for basic and applied regulatory science under FAR 35.016 peer or scientific review. On December 8, 2026, FDA scheduled its FY 2027 BAA Day (1:00 p.m. EST) to outline center-level research priorities and award application procedures.
@@ -124,3 +126,6 @@ Under FAR 35.016, a BAA is specifically restricted to scientific study, basic an
 ## Cite this page
 
 Mimirwiki. "FDA Broad Agency Announcement." Version 95f11271, 2026-12-08. https://mimirwiki.com/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/wiki/fda-baa-program](https://mimirwiki.com/wiki/fda-baa-program)

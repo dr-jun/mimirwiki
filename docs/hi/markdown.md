@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/markdown
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/markdown](https://mimirwiki.com/hi/wiki/markdown)
+
 # Markdown
 
 > Markdown एक हल्की मार्कअप भाषा है, जिसे जॉन ग्रूबर ने ऐरन स्वार्ट्ज़ के योगदान के साथ 2004 में विकसित किया। इससे पढ़ने योग्य सादा पाठ लिखकर उसे HTML में बदला जा सकता है। इसके रूपों में CommonMark और GitHub Flavored Markdown शामिल हैं। IETF ने मार्च 2016 में RFC 7763 के ज़रिए text/markdown मीडिया प्रकार पंजीकृत किया। llms.txt जैसे प्रस्ताव एआई एजेंटों के लिए Markdown का उपयोग करते हैं।
@@ -186,3 +188,6 @@ llms.txt प्रस्ताव में /llms.txt या /docs/llms.txt ज�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Markdown." संस्करण b800a45c, 2026-11-23. https://mimirwiki.com/hi/wiki/markdown
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/markdown](https://mimirwiki.com/hi/wiki/markdown)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/es/wiki/us-nonitemizer-charitable-deduction)
+
 # Deducción por donaciones benéficas para contribuyentes sin deducción detallada en EE. UU.
 
 > Promulgada el 4 de julio de 2025 bajo la Ley Pública 119-21 (Sección 70424, Working Families Tax Cuts) y vigente a partir del año fiscal 2026 (declaraciones presentadas en 2027), la disposición permite a quienes no detallan deducciones deducir hasta $1,000 en contribuciones en efectivo elegibles ($2,000 para matrimonios que declaran en conjunto). Las donaciones que no son en efectivo no califican, y 26 U.S.C. section 170(p) excluye contribuciones a organizaciones de apoyo de la sección 509(a)(3) y a fondos asesorados por donantes. En un recordatorio del 10 de noviembre de 2026 (IR-2026-135), el IRS instó a conservar registros de las donaciones de 2026.
@@ -121,3 +123,6 @@ El IRS aconseja conservar recibos, cheques cobrados, registros bancarios o acuse
 ## Citar esta página
 
 Mimirwiki. "Deducción por donaciones benéficas para contribuyentes sin deducción detallada en EE. UU.." Versión 813084b8, 2026-12-02. https://mimirwiki.com/es/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/es/wiki/us-nonitemizer-charitable-deduction)

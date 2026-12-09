@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/it/wiki/korea-hospital-quality-assessment)
+
 # Valutazione della qualità ospedaliera in Corea del Sud
 
 > Il Ministero della Salute e del Welfare sudcoreano valuta gli ospedali in sei ambiti per calcolare i contributi dell’assicurazione sanitaria nazionale. La prima riforma organica in 13 anni, approvata il 3 dicembre 2026, prevede dal 2028 valutazioni distinte per gli ospedali generali di terzo livello (57 indicatori) e per gli altri ospedali generali (60), il passaggio a criteri assoluti e il rafforzamento dell’assistenza ai casi gravi e del ruolo degli ospedali di riferimento regionali.
@@ -132,3 +134,6 @@ Secondo il provvedimento del Ministero della Salute e del Welfare, il direttore 
 ## Cita questa pagina
 
 Mimirwiki. "Valutazione della qualità ospedaliera in Corea del Sud." Versione 78fc8cfe, 2026-12-03. https://mimirwiki.com/it/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/it/wiki/korea-hospital-quality-assessment)

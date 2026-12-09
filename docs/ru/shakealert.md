@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/shakealert](https://mimirwiki.com/ru/wiki/shakealert)
+
 # ShakeAlert
 
 > ShakeAlert регистрирует землетрясения после начала разрыва, используя региональные сейсмические сети, и передает сообщения ShakeAlert через лицензированных партнеров по доставке оповещений (Alert Delivery Partners) более чем 50 миллионам жителей и посетителей Калифорнии, Орегона и Вашингтона. Оповещения поступают на телефоны через приложения MyShake, Android Earthquake Alerts и систему экстренных беспроводных оповещений (Wireless Emergency Alerts, WEA), а также могут запускать автоматические действия, например замедление поездов. 28 ноября 2026 года USGS зафиксировала проверенное землетрясение магнитудой M5.0 к юго-западу от Манхэттен-Бич (Калифорния) с соответствующей записью события ShakeAlert.
@@ -127,3 +129,6 @@ USGS зафиксировала проверенное событие ci41581136
 ## Цитировать эту страницу
 
 Mimirwiki. "ShakeAlert." Версия 6794305e, 2026-11-29. https://mimirwiki.com/ru/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/shakealert](https://mimirwiki.com/ru/wiki/shakealert)

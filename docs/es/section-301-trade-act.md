@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/section-301-trade-act](https://mimirwiki.com/es/wiki/section-301-trade-act)
+
 # Sección 301 de la Ley de Comercio de 1974 (Trade Act of 1974)
 
 > La Sección 301 de la Ley de Comercio de 1974 (Trade Act of 1974) faculta al Representante Comercial de los Estados Unidos para investigar prácticas comerciales extranjeras irrazonables que restringen el comercio estadounidense y proponer aranceles de respuesta. El 25 de noviembre de 2026, la USTR emitió determinaciones afirmativas y propuso aranceles a 14 socios comerciales por el exceso de capacidad manufacturera. Los comentarios están abiertos hasta el 5 de enero de 2027 y las audiencias comienzan el 25 de enero de 2027.
@@ -119,3 +121,6 @@ Los comentarios por escrito y las solicitudes para comparecer deben presentarse 
 ## Citar esta página
 
 Mimirwiki. "Sección 301 de la Ley de Comercio de 1974 (Trade Act of 1974)." Versión beb092f3, 2026-11-27. https://mimirwiki.com/es/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/section-301-trade-act](https://mimirwiki.com/es/wiki/section-301-trade-act)

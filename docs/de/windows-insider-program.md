@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/windows-insider-program](https://mimirwiki.com/de/wiki/windows-insider-program)
+
 # Windows-Insider-Programm
 
 > Das Windows-Insider-Programm stellt Vorabbuilds von Windows 11 über die Windows-Einstellungen bereit. Microsoft dokumentiert die Builds der Kanäle Beta, Experimental, Release Preview und Experimental (Future Platforms) im Flight Hub auf Microsoft Learn. Viele Funktionen werden per Controlled Feature Rollout schrittweise freigeschaltet und können vor der allgemeinen Veröffentlichung geändert oder entfernt werden. Am 4. Dezember 2026 veröffentlichte Microsoft fünf Builds für 26H2, 26H1 und Future Platforms, darunter eine Entwicklervorschau für RDMA über USB4.
@@ -123,3 +125,6 @@ Nein. Laut Microsofts Versionshinweisen können Funktionen aus den Insider-Kanä
 ## Diese Seite zitieren
 
 Mimirwiki. "Windows-Insider-Programm." Version 4ffc66a5, 2026-12-06. https://mimirwiki.com/de/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/windows-insider-program](https://mimirwiki.com/de/wiki/windows-insider-program)

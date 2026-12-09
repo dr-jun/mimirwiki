@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/flood-watch](https://mimirwiki.com/hi/wiki/flood-watch)
+
 # फ़्लड वॉच (Flood Watch)
 
 > फ़्लड वॉच ('तैयार रहें') का अर्थ है कि बाढ़ के लिए परिस्थितियाँ अनुकूल हैं और बाढ़ संभव है, लेकिन अभी निश्चित या तत्काल नहीं है। इसके विपरीत, फ़्लड वॉर्निंग ('कार्रवाई करें!') का अर्थ है कि बाढ़ आसन्न है या पहले से हो रही है।
@@ -111,3 +113,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "फ़्लड वॉच (Flood Watch)." संस्करण 511476e5, 2026-11-25. https://mimirwiki.com/hi/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/flood-watch](https://mimirwiki.com/hi/wiki/flood-watch)

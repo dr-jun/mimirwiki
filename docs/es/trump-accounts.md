@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/trump-accounts](https://mimirwiki.com/es/wiki/trump-accounts)
+
 # Cuentas Trump
 
 > Las Cuentas Trump son cuentas IRA tradicionales estadounidenses con ventajas fiscales para menores de 18 años con un número de Seguro Social válido. Durante el período de crecimiento (hasta el 31 de diciembre del año previo a cumplir 18 años), los fondos deben permanecer en fondos indexados o ETF de acciones estadounidenses de bajas comisiones, las contribuciones privadas anuales tienen un tope de $5,000 y los retiros están en gran medida restringidos; los ciudadanos estadounidenses nacidos entre 2025 y 2028 también pueden elegir una contribución piloto federal única de $1,000 mediante el Formulario 4547.
@@ -133,3 +135,6 @@ Las contribuciones regulares durante el período de crecimiento tienen un límit
 ## Citar esta página
 
 Mimirwiki. "Cuentas Trump." Versión be286a07, 2026-12-01. https://mimirwiki.com/es/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/trump-accounts](https://mimirwiki.com/es/wiki/trump-accounts)

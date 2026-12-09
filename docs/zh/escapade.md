@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/escapade](https://mimirwiki.com/zh/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE 是 NASA 与加州大学伯克利分校合作开展的双探测器（Blue 和 Gold）任务，旨在研究太阳风如何剥离火星大气。这两颗由 Rocket Lab 制造的轨道器于 2025 年 11 月 13 日搭乘 Blue Origin 的 New Glenn 火箭发射，并于 2026 年 11 月 7 日和 2026 年 11 月 9 日完成动力地球飞掠；在瞄准 2027 年 9 月抵达火星之际，NASA 于 2026 年 11 月 23 日发布了探测器拍摄的地球告别图像。
@@ -132,3 +134,6 @@ ESCAPADE 于 2025 年 11 月 13 日发射时，地球和火星位于太阳的两
 ## 引用本页
 
 Mimirwiki. "ESCAPADE." 版本 9cfbf76d, 2026-11-24. https://mimirwiki.com/zh/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/escapade](https://mimirwiki.com/zh/wiki/escapade)

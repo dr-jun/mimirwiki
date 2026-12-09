@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-5
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/playstation-5](https://mimirwiki.com/zh/wiki/playstation-5)
+
 # PlayStation 5
 
 > PlayStation 5（PS5）是索尼互动娱乐推出的家用电子游戏主机平台，提供光驱版、数字版和 PS5 Pro 配置。2026年自11月16日开始的黑色星期五期间，索尼官方促销主要围绕 PS5 游戏、DualSense 手柄、音频配件和 PlayStation Plus 会员展开，而独立零售监测显示，全新的独立 PS5 或 PS5 Pro 主机没有官方建议零售价折扣。
@@ -119,3 +121,6 @@ PlayStation 5（PS5）是索尼互动娱乐推出的家用电子游戏主机平�
 ## 引用本页
 
 Mimirwiki. "PlayStation 5." 版本 280cd744, 2026-11-28. https://mimirwiki.com/zh/wiki/playstation-5
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/playstation-5](https://mimirwiki.com/zh/wiki/playstation-5)

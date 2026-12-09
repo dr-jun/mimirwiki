@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ja/wiki/epstein-files-transparency-act-ii)
+
 # エプスタイン文書透明化法案II
 
 > エプスタイン文書透明化法案II（H.R. 185）は超党派の米国連邦法案で、2026年12月1日に下院を賛成419、反対4で、翌2日に上院を全会一致の同意手続で通過した。米国政府出版局は12月4日に両院通過後の確定法案を公表した。公法第119-38号に第4条を追加し、州司法長官、地方検事、被害者が米国司法長官を相手取り、連邦裁判所に迅速な救済を求められるようにする。2026年12月6日現在、大統領の署名と法律としての成立はいずれも確認されていない。
@@ -119,3 +121,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "エプスタイン文書透明化法案II." 版 33c8e2fa, 2026-12-06. https://mimirwiki.com/ja/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ja/wiki/epstein-files-transparency-act-ii)

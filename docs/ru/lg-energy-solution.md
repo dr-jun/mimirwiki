@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/lg-energy-solution](https://mimirwiki.com/ru/wiki/lg-energy-solution)
+
 # LG Energy Solution
 
 > LG Energy Solution располагает 15 производственными площадками в Южной Корее, Европе и Северной Америке. В III квартале 2026 года её консолидированная выручка достигла 9,6 трлн южнокорейских вон (рост на 27,6 % к предыдущему кварталу), а операционная прибыль составила 756 млрд вон на фоне роста поставок аккумуляторов для систем накопления энергии и электромобилей в Северной Америке. Утром 6 декабря 2026 года компания обнаружила внешнюю кибератаку и в качестве меры предосторожности остановила все 15 предприятий. По сообщению компании от 7 декабря, к 15:00 по корейскому времени 7 предприятий завершили проверку систем и возобновили производство.
@@ -114,3 +116,6 @@ LG Energy Solution заявила, что сообщила о кибератак
 ## Цитировать эту страницу
 
 Mimirwiki. "LG Energy Solution." Версия e7e0f3d3, 2026-12-07. https://mimirwiki.com/ru/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/lg-energy-solution](https://mimirwiki.com/ru/wiki/lg-energy-solution)

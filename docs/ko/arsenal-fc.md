@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/arsenal-fc](https://mimirwiki.com/ko/wiki/arsenal-fc)
+
 # 아스널 FC (Arsenal FC)
 
 > 아스널 FC는 미켈 아르테타 감독이 이끄는 잉글랜드 북런던 프로 축구 구단이다. 2026-11-25 기준 2026-27 프리미어리그 1위(11경기 승점 28)에 올라 있으며, 2026-11-24 UEFA 챔피언스리그에서 보루시아 도르트문트와 1-1로 비겨 리그 단계 무패를 유지했다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "아스널 FC (Arsenal FC)." 버전 541702e5, 2026-11-25. https://mimirwiki.com/ko/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/arsenal-fc](https://mimirwiki.com/ko/wiki/arsenal-fc)

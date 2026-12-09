@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act)
+
 # EU-Gesetz zur Beschleunigung der Industrie (Industrial Accelerator Act)
 
 > Mit dem EU Industrial Accelerator Act (IAA) vom 4. März 2026 will die Europäische Kommission den Anteil des verarbeitenden Gewerbes am EU-BIP bis 2035 auf 20 % erhöhen. Der Vorschlag sieht Kriterien für die Herstellung in der EU und für geringe CO₂-Emissionen bei öffentlichen Aufträgen und Förderungen für Stahl, Zement, Aluminium, Automobile und saubere Technologien vor. Am 3. Dezember 2026 waren sich die Mitgliedstaaten weiterhin uneinig, welche Drittländer bei Elektrofahrzeugen und Fahrzeugkomponenten berücksichtigt werden sollen.
@@ -124,3 +126,6 @@ Die vorläufige ACEA-Studie mit Stand vom 2. Dezember 2026 kam zu dem Schluss, d
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Gesetz zur Beschleunigung der Industrie (Industrial Accelerator Act)." Version 957adb46, 2026-12-04. https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act)

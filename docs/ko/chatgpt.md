@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/chatgpt](https://mimirwiki.com/ko/wiki/chatgpt)
+
 # ChatGPT
 
 > ChatGPT는 OpenAI가 개발하여 2022년 11월 30일에 출시한 대화형 AI 애플리케이션이다. 2026-11-23 기준으로 웹, 데스크톱, 모바일 클라이언트에서 일반 대화, 웹 검색, 문서와 스프레드시트 작업을 처리하는 ChatGPT Work, 코딩 에이전트인 Codex를 함께 제공한다. OpenAI는 Free, Go, Plus, 3단계 Pro, Business, Enterprise, Edu 요금제를 운영한다.
@@ -207,3 +209,6 @@ OpenAI는 2022년 11월 30일 Azure AI 슈퍼컴퓨팅 인프라에서 GPT-3.5 �
 ## 이 문서 인용하기
 
 Mimirwiki. "ChatGPT." 버전 165629b6, 2026-11-28. https://mimirwiki.com/ko/wiki/chatgpt
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/chatgpt](https://mimirwiki.com/ko/wiki/chatgpt)

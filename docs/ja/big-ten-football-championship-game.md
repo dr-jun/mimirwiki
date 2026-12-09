@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/big-ten-football-championship-game](https://mimirwiki.com/ja/wiki/big-ten-football-championship-game)
+
 # ビッグ・テン・フットボール選手権試合
 
 > ビッグ・テン・フットボール選手権試合は、2011年からインディアナポリスのルーカス・オイル・スタジアムで毎年開催されているカンファレンス王座決定戦である。プレーオフの出場枠拡大を受け、2026年12月5日に1位のインディアナ大学と2位のUCLAが対戦する第16回が最後となる。勝者にはエイモス・アロンゾ・スタッグ選手権トロフィーとプレーオフへの自動出場権が与えられる。
@@ -123,3 +125,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ビッグ・テン・フットボール選手権試合." 版 61405308, 2026-12-04. https://mimirwiki.com/ja/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/big-ten-football-championship-game](https://mimirwiki.com/ja/wiki/big-ten-football-championship-game)

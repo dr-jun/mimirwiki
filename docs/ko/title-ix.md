@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/title-ix](https://mimirwiki.com/ko/wiki/title-ix)
+
 # 타이틀 IX
 
 > 타이틀 IX(20 U.S.C. §1681)는 연방 재정 지원을 받는 미국 교육 프로그램의 성차별을 금지하는 1972년 연방법으로, 시행 규정은 34 CFR Part 106에 있다. 1982년 연방대법원은 타이틀 IX의 고용 차별 금지 적용을 인정했으나, 2026년 11월 30일에는 Crowther v. Board of Regents(25-183) 구두변론을 통해 교육기관 직원이 타이틀 IX로 직접 소송할 권리가 있는지를 심리했다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "타이틀 IX." 버전 0491c725, 2026-12-01. https://mimirwiki.com/ko/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/title-ix](https://mimirwiki.com/ko/wiki/title-ix)

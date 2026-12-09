@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/atmospheric-river](https://mimirwiki.com/ar/wiki/atmospheric-river)
+
 # النهر الجوي
 
 > النهر الجوي (AR) ممر طويل وضيق في الغلاف الجوي ينقل بخار الماء المركّز من المناطق المدارية نحو خطوط العرض الأعلى. ويعادل ما ينقله في المتوسط متوسط تصريف نهر المسيسيبي، وقد تنقل الأنظمة القوية ما يصل إلى 15 ضعف هذا المقدار، فتجلب أمطارًا وثلوجًا مفيدة أو تتسبب في فيضانات شديدة عند وصولها إلى اليابسة.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "النهر الجوي." الإصدار bf18b940, 2026-12-03. https://mimirwiki.com/ar/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/atmospheric-river](https://mimirwiki.com/ar/wiki/atmospheric-river)

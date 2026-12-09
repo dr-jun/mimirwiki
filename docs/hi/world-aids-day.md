@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/world-aids-day](https://mimirwiki.com/hi/wiki/world-aids-day)
+
 # विश्व एड्स दिवस
 
 > विश्व एड्स दिवस 1988 से हर साल 1 दिसंबर को मनाया जाता है। इसका उद्देश्य जागरूकता बढ़ाना और एचआईवी की रोकथाम, जाँच तथा एंटीरेट्रोवायरल उपचार तक समान पहुँच को बढ़ावा देना है। WHO और यूएनएड्स का 2026 का विषय है "एड्स का अंत पहुँच सुनिश्चित करने से शुरू होता है"। 2025 में दुनिया भर में 4.10 करोड़ लोग एचआईवी के साथ जी रहे थे और लगभग 90 लाख को उपचार उपलब्ध नहीं था।
@@ -129,3 +131,6 @@ WHO और यूएनएड्स ने 2026 का विषय "एड्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "विश्व एड्स दिवस." संस्करण 2781cc7b, 2026-11-30. https://mimirwiki.com/hi/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/world-aids-day](https://mimirwiki.com/hi/wiki/world-aids-day)

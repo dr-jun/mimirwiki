@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/trump-accounts](https://mimirwiki.com/ar/wiki/trump-accounts)
+
 # حسابات ترامب
 
 > حسابات ترامب هي حسابات IRA تقليدية أمريكية ذات مزايا ضريبية للأطفال دون سن 18 عاماً ممن يملكون رقم ضمان اجتماعي سارياً. وخلال فترة النمو (حتى 31 ديسمبر من السنة السابقة لبلوغ سن 18 عاماً)، يجب أن تبقى الأموال في صناديق مؤشرات أو صناديق متداولة (ETF) للأسهم الأمريكية منخفضة الرسوم، ويبلغ سقف المساهمات الخاصة السنوية 5,000 دولار، مع حظر السحب إلى حد كبير؛ كما يمكن للمواطنين الأمريكيين المولودين بين 2025 و2028 اختيار مساهمة تجريبية فيدرالية لمرة واحدة بقيمة 1,000 دولار عبر النموذج 4547.
@@ -133,3 +135,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "حسابات ترامب." الإصدار 51df33e7, 2026-12-01. https://mimirwiki.com/ar/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/trump-accounts](https://mimirwiki.com/ar/wiki/trump-accounts)

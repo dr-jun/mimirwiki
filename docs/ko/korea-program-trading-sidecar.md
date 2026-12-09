@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ko/wiki/korea-program-trading-sidecar)
+
 # 한국거래소 사이드카
 
 > 한국거래소 사이드카(Sidecar)는 주가지수 선물이 급변할 때 현물 시장의 프로그램매매 호가 효력을 5분간 정지하는 시장안정장치이다. 코스피는 코스피200 선물이 5% 이상 변동해 1분간 지속될 때, 코스닥은 코스닥150 선물이 6% 이상 변동하고 현물 지수가 3% 이상 변동하는 상태가 동시에 1분간 지속될 때 발동한다. 2026년 12월 4일 오후 코스닥과 코스피에서 잇따라 매도 사이드카가 발동됐다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국거래소 사이드카." 버전 653ba622, 2026-12-05. https://mimirwiki.com/ko/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ko/wiki/korea-program-trading-sidecar)

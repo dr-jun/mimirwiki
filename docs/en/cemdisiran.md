@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cemdisiran](https://mimirwiki.com/wiki/cemdisiran)
+
 # Cemdisiran (Livsayis)
 
 > On November 18, 2026, the U.S. Food and Drug Administration (FDA) approved Livsayis (cemdisiran, NDA 221251) under Priority Review for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody-positive, making it the first FDA-approved siRNA therapy for gMG and the seventh FDA-approved medicine originating from Alnylam's RNAi platform. Approval was supported by the Phase 3 NIMBLE trial (NCT05070858), where cemdisiran 600 mg monotherapy every 12 weeks reduced week-24 MG-ADL total score by a placebo-adjusted 2.3 points (p = 0.0005). Because complement inhibition increases susceptibility to Neisseria meningitidis, Livsayis carries a Boxed Warning for serious meningococcal infections and is dispensed exclusively through the restricted Livsayis REMS program.
@@ -139,3 +141,6 @@ Cemdisiran was discovered by Alnylam Pharmaceuticals and advanced into Phase 2 d
 ## Cite this page
 
 Mimirwiki. "Cemdisiran (Livsayis)." Version 3d7202fe, 2026-11-25. https://mimirwiki.com/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cemdisiran](https://mimirwiki.com/wiki/cemdisiran)

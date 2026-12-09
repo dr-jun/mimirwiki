@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/fifa-u17-world-cup](https://mimirwiki.com/hi/wiki/fifa-u17-world-cup)
+
 # FIFA अंडर-17 विश्व कप
 
 > FIFA U-17 विश्व कप FIFA का पुरुष अंडर-17 राष्ट्रीय टीमों का वार्षिक अंतरराष्ट्रीय फुटबॉल टूर्नामेंट है, जो विस्तारित 48-टीम और 104-मैच प्रारूप में खेला जाता है। कतर में 19 नवंबर से 13 दिसंबर 2026 तक आयोजित इस टूर्नामेंट में टीमों को चार-चार के 12 ग्रुपों में बांटा गया है। प्रत्येक ग्रुप की शीर्ष दो टीमें और आठ सर्वश्रेष्ठ तीसरे स्थान की टीमें राउंड ऑफ 32 में आगे बढ़ती हैं, जिसके मैचों की पुष्टि 27 नवंबर को हुई।
@@ -118,3 +120,6 @@ FIFA के पुरुष U-17 विश्व कप को वार्ष�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "FIFA अंडर-17 विश्व कप." संस्करण c38f0c15, 2026-11-28. https://mimirwiki.com/hi/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/fifa-u17-world-cup](https://mimirwiki.com/hi/wiki/fifa-u17-world-cup)

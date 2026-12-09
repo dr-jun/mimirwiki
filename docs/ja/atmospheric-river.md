@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/atmospheric-river](https://mimirwiki.com/ja/wiki/atmospheric-river)
+
 # 大気の川
 
 > 大気の川（AR）は、熱帯から高緯度へ大量の水蒸気を集中的に運ぶ、細長い大気中の帯である。その輸送量は液体の水に換算すると平均でミシシッピ川の平均流量に相当し、強い場合は最大15倍に達する。陸地に達すると、水資源を補う雨や雪をもたらす一方、深刻な洪水を引き起こすこともある。
@@ -123,3 +125,6 @@ AR 1からAR 2に相当する大気の川が発達した低気圧と重なり、
 ## このページを引用する
 
 Mimirwiki. "大気の川." 版 b5769daa, 2026-12-03. https://mimirwiki.com/ja/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/atmospheric-river](https://mimirwiki.com/ja/wiki/atmospheric-river)

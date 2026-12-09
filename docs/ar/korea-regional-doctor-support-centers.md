@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers)
+
 # مراكز دعم أطباء المناطق في كوريا الجنوبية
 
 > تشكل مراكز دعم أطباء المناطق في كوريا الجنوبية شبكة وطنية من مستويين بموجب المادة 14 من قانون أطباء المناطق. وأعلنت وزارة الصحة والرعاية الاجتماعية في 8 ديسمبر 2026 أن الشبكة ستبدأ عملها في يناير 2027، قبل التحاق أول دفعة بالمسار الإقليمي في كليات الطب لعام 2027. وتضم مركزًا مركزيًا يديره ائتلاف المركز الطبي الوطني (NMC) والرابطة الكورية لكليات الطب (KAMC)، وثمانية مراكز إقليمية تستضيفها مستشفيات الجامعات الوطنية، بتمويل من الميزانية الوطنية لعام 2027 قدره 1.63 مليار وون كوري جنوبي.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مراكز دعم أطباء المناطق في كوريا الجنوبية." الإصدار 73409892, 2026-12-08. https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers)

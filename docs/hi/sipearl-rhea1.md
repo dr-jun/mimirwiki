@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/sipearl-rhea1](https://mimirwiki.com/hi/wiki/sipearl-rhea1)
+
 # SiPearl Rhea1
 
 > SiPearl Rhea1 यूरोप का पहली पीढ़ी का उच्च-प्रदर्शन सर्वर CPU है। TSMC की N6 प्रक्रिया से निर्मित इस CPU में 61 अरब ट्रांजिस्टर, 80 Arm Neoverse V1 कोर, चिप पैकेज में 4 HBM स्टैक, 4 DDR5 चैनल और 104 PCIe Gen5 लेन हैं। सितंबर 2026 में SiPearl ने यूरोप के JUPITER सुपरकंप्यूटर में एकीकरण के लिए Bull को पहले Rhea1 CPU सौंपे। 3 दिसंबर 2026 को SiPearl और नीदरलैंड की स्टार्टअप Axelera AI ने Rhea1 CPU और चार PCIe Europa AI एक्सेलरेटर वाला एक संप्रभु यूरोपीय AI सर्वर पेश किया।
@@ -123,3 +125,6 @@ Rhea1 चिप को पहली बार चालू किए जान�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "SiPearl Rhea1." संस्करण 33b46d04, 2026-12-06. https://mimirwiki.com/hi/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/sipearl-rhea1](https://mimirwiki.com/hi/wiki/sipearl-rhea1)

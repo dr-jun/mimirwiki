@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/insmed
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/insmed](https://mimirwiki.com/ja/wiki/insmed)
+
 # Insmed Incorporated（インスメッド社）
 
 > Insmed Incorporated（ナスダック：INSM）は、ニュージャージー州ブリッジウォーターに本社を置き、Brinsupri と Arikayce を販売するバイオ医薬品企業です。2026年第3四半期の収益は$524.4 millionでした。2026-11-23、同社は1株175.00ドルの現金によるサノフィとの合併契約（株式価値は約410億ドル）を締結し、2026-11-24に発表しました。発表では、クロージングは2027年上半期に見込まれるとされています。
@@ -144,3 +146,6 @@ Insmed は、販売中の呼吸器系医薬品2品目を有しています。1�
 ## このページを引用する
 
 Mimirwiki. "Insmed Incorporated（インスメッド社）." 版 8a53a6da, 2026-11-25. https://mimirwiki.com/ja/wiki/insmed
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/insmed](https://mimirwiki.com/ja/wiki/insmed)

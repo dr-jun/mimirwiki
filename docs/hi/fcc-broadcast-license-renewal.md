@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/hi/wiki/fcc-broadcast-license-renewal)
+
 # FCC प्रसारण लाइसेंस का नवीनीकरण
 
 > FCC प्रसारण लाइसेंस का नवीनीकरण 47 U.S.C. 307 और 309(k) के तहत रेडियो और टेलीविज़न केंद्रों के लाइसेंस की अवधि अधिकतम आठ वर्ष तक बढ़ाने की अमेरिकी वैधानिक प्रक्रिया है। यदि केंद्र ने जनहित में काम किया हो और कोई गंभीर वैधानिक उल्लंघन या दुरुपयोग का सिलसिला सामने न आया हो, तो FCC को नवीनीकरण मंज़ूर करना होता है। 25 नवंबर 2026 को एक संघीय न्यायाधीश ने प्रारंभिक निषेधाज्ञा जारी कर ABC के आठ केंद्रों के नवीनीकरण की समयपूर्व समीक्षा पर रोक लगा दी।
@@ -123,3 +125,6 @@ CBS न्यूज़ के अनुसार, न्यायाधीश �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "FCC प्रसारण लाइसेंस का नवीनीकरण." संस्करण 8b850495, 2026-12-03. https://mimirwiki.com/hi/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/hi/wiki/fcc-broadcast-license-renewal)

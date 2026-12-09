@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/sec-edgar
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/sec-edgar](https://mimirwiki.com/ar/wiki/sec-edgar)
+
 # نظام EDGAR لهيئة الأوراق المالية والبورصات الأمريكية
 
 > EDGAR هو النظام الرئيسي لهيئة الأوراق المالية والبورصات الأمريكية لإيداع مستندات الأوراق المالية، ومنها النماذج 10-K و10-Q و8-K. ويمكن البحث مجانًا في قاعدة بياناته العامة، ويُعرَّف كل مودع بمفتاح فهرسة مركزي (CIK). وتتيح واجهات data.sec.gov البيانات بصيغة JSON دون مفتاح API، بحد أقصى قدره 10 طلبات آلية في الثانية.
@@ -193,3 +195,6 @@ EDGAR Next هو مجموعة تعديلات القواعد والنماذج ال
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نظام EDGAR لهيئة الأوراق المالية والبورصات الأمريكية." الإصدار a2fb9340, 2026-11-21. https://mimirwiki.com/ar/wiki/sec-edgar
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/sec-edgar](https://mimirwiki.com/ar/wiki/sec-edgar)

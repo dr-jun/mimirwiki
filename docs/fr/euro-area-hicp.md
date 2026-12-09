@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/euro-area-hicp](https://mimirwiki.com/fr/wiki/euro-area-hicp)
+
 # Indice des prix à la consommation harmonisé de la zone euro
 
 > L’IPCH de la zone euro est l’indice harmonisé qu’Eurostat utilise pour mesurer l’inflation des prix à la consommation dans les pays de la zone euro. Eurostat publie une estimation rapide, puis des résultats complets. En octobre 2026, l’inflation a atteint 4,0 % sur un an et 0,5 % sur un mois, après 3,8 % sur un an en septembre. L’estimation rapide de novembre était prévue pour le 1er décembre 2026.
@@ -126,3 +128,6 @@ Selon le calendrier de publication d’Eurostat, l’estimation rapide de novemb
 ## Citer cette page
 
 Mimirwiki. "Indice des prix à la consommation harmonisé de la zone euro." Version 528663f2, 2026-11-30. https://mimirwiki.com/fr/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/euro-area-hicp](https://mimirwiki.com/fr/wiki/euro-area-hicp)

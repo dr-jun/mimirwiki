@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/fr/wiki/formula-one-2026-technical-regulations)
+
 # Règlement technique 2026 de la Formule 1
 
 > Fait inhabituel, le règlement 2026 a remanié simultanément l’aérodynamique et les groupes propulseurs. Des fonds plats plus uniformes, des diffuseurs agrandis et des éléments mobiles d’aérodynamique active (Active Aero) ont remplacé les tunnels Venturi à effet de sol. Les groupes propulseurs hybrides répartissent leur puissance à peu près également entre les moteurs électrique et thermique, utilisent des carburants durables avancés et disposent des modes Recharge et Boost. La première saison s’est achevée au Grand Prix d’Abou Dhabi le 6 décembre 2026, après un accord de la Commission de la Formule 1, en septembre, sur des ajustements ciblés pour 2027.
@@ -114,3 +116,6 @@ Lors de sa réunion du 21 septembre 2026, la Commission de la Formule 1 a conven
 ## Citer cette page
 
 Mimirwiki. "Règlement technique 2026 de la Formule 1." Version ab36798d, 2026-12-07. https://mimirwiki.com/fr/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/fr/wiki/formula-one-2026-technical-regulations)

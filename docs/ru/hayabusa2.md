@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/hayabusa2](https://mimirwiki.com/ru/wiki/hayabusa2)
+
 # Хаябуса2 (Hayabusa2)
 
 > Хаябуса2 это японский космический аппарат для исследования астероидов, которым управляет JAXA. В декабре 2020 года он доставил на Землю образцы с астероида Рюгу и перешёл к расширенной миссии. После рекордного пролёта мимо астероида Торифунэ на расстоянии 400 метров в июле 2026 года деградация ионных двигателей вынудила JAXA 17 ноября 2026 года заменить цель рандеву в 2031 году, астероид 1998 KY26, на пролёт мимо астероида 2015 BM510 в апреле 2028 года.
@@ -128,3 +130,6 @@ JAXA выбрало 2015 BM510, потому что для него требуе
 ## Цитировать эту страницу
 
 Mimirwiki. "Хаябуса2 (Hayabusa2)." Версия 55b1e388, 2026-11-27. https://mimirwiki.com/ru/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/hayabusa2](https://mimirwiki.com/ru/wiki/hayabusa2)

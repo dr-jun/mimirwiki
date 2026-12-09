@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/avengers-doomsday](https://mimirwiki.com/wiki/avengers-doomsday)
+
 # Avengers: Doomsday
 
 > Directed by Anthony and Joe Russo and written by Stephen McFeely and Michael Waldron, Avengers: Doomsday is rated PG-13 and brings together heroes from three distinct universes against an existential threat. Marvel Studios began production and unveiled an initial cast lineup on March 26, 2025, previewed footage during the September 25, 2026 theatrical re-release of Avengers: Endgame, and launched in-app ticket purchasing on Disney+ alongside a new official trailer on November 23, 2026.
@@ -124,3 +126,6 @@ On November 23, 2026, Disney launched an in-app ticketing feature on Disney+ ena
 ## Cite this page
 
 Mimirwiki. "Avengers: Doomsday." Version 57daca7d, 2026-12-02. https://mimirwiki.com/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/wiki/avengers-doomsday](https://mimirwiki.com/wiki/avengers-doomsday)

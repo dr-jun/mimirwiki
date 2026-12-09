@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-fable-5-2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/claude-fable-5-2](https://mimirwiki.com/hi/wiki/claude-fable-5-2)
+
 # Claude Fable 5.2
 
 > 9 नवंबर 2026 को जारी Claude Fable 5.2 (`claude-fable-5-2`) Anthropic का सामान्य उपलब्धता वाला फ्रंटियर तर्क और कोडिंग मॉडल है। यह अपने अंतर्निहित वज़न (weights) को उस Claude Mythos 5.2 कॉन्फ़िगरेशन के साथ साझा करता है जिसकी पहुँच सत्यापित है, और यह सख्त साइबरसुरक्षा तथा जैविक सुरक्षा उपाय लागू करता है। यह 1M-टोकन संदर्भ विंडो, 128K अधिकतम आउटपुट टोकन, जून 2026 की ज्ञान कटऑफ और $8/$40 प्रति 1M इनपुट/आउटपुट टोकन की मानक कीमत ($16/$80 2.5x फास्ट मोड में) का समर्थन करता है। यह FrontierCode 2.0 (Xhigh प्रयास) पर 49.1%, FrontierSWE v2 पर 69.9% और SWE-bench Pro पर 93.0% स्कोर करता है।
@@ -180,3 +182,6 @@ Claude Fable 5.2 सिंक्रोनस Messages API पर 1,000,000 ट�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Claude Fable 5.2." संस्करण 97f46f5a, 2026-11-23. https://mimirwiki.com/hi/wiki/claude-fable-5-2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/claude-fable-5-2](https://mimirwiki.com/hi/wiki/claude-fable-5-2)

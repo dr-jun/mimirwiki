@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/riemann-hypothesis](https://mimirwiki.com/de/wiki/riemann-hypothesis)
+
 # Riemannsche Vermutung
 
 > Am 20. November 2026 veröffentlichte der Anthropic-Mathematiker Levent Alpoge einen vollständigen formalen Beweis der Riemannschen Vermutung und ihrer Verallgemeinerung (GRH) für Dirichletsche L-Funktionen. Die in sechs Wochen mit Claude entwickelte Bibliothek umfasst 17 Millionen Zeilen in 175.187 Modulen (Lean und Mathlib v4.33.1). Der Beweis verwendet iterierte Theta-Lifts zwischen definiten unitären Gruppen, deren Anzahl proportional zu √X ist. Am 21. und 22. November bestätigten die Lean FRO, die Mathlib Initiative und der MIT-Mathematiker Andrew Sutherland die fehlerfreie Kompilierung, die Beschränkung auf die drei Standardaxiome, die Übereinstimmung mit Mathlibs exakter Aussage `RiemannHypothesis` und die Prüfung durch nanoda, con-leche, con-ron und lean4lean. In einem separaten, ohne KI verfassten Preprint von Alessandro Masullo wurden innerhalb von acht Stunden Lücken gefunden.
@@ -144,3 +146,6 @@ Am 20. November 2026 veröffentlichte der Stanford-Professor Ravi Vakil einen no
 ## Diese Seite zitieren
 
 Mimirwiki. "Riemannsche Vermutung." Version c359aefc, 2026-11-24. https://mimirwiki.com/de/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/riemann-hypothesis](https://mimirwiki.com/de/wiki/riemann-hypothesis)

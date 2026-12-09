@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/paddleocr-vl-1-8](https://mimirwiki.com/de/wiki/paddleocr-vl-1-8)
+
 # PaddleOCR-VL-1.8
 
 > PaddleOCR-VL-1.8 ist ein quelloffenes Modell zur Dokumentenanalyse unter der Apache-2.0-Lizenz. Das PaddlePaddle-Team veröffentlichte es im Dezember 2026 als Standardpipeline in PaddleOCR 3.8.0. Es kombiniert die Layoutanalyse mit PP-DocLayoutV4 und ein Bild-Sprach-Erkennungsmodell mit 0,9 Milliarden Parametern. Es ist auf fotografierte oder verzerrte Seiten, seltene Schriftzeichen und Schriften ethnischer Minderheiten in China ausgelegt.
@@ -129,3 +131,6 @@ Laut Entwicklerteam stieg die Erkennungsgenauigkeit bei seltenen chinesischen Sc
 ## Diese Seite zitieren
 
 Mimirwiki. "PaddleOCR-VL-1.8." Version d722de18, 2026-12-07. https://mimirwiki.com/de/wiki/paddleocr-vl-1-8
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/paddleocr-vl-1-8](https://mimirwiki.com/de/wiki/paddleocr-vl-1-8)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ko/wiki/euro-area-retail-trade-volume)
+
 # 유로 지역 소매판매량 지수 (Euro Area Retail Trade Volume Index)
 
 > 유로 지역 소매판매량 지수는 유로스타트(Eurostat)가 물가 변동을 제거해 유로 지역과 EU의 실질 소매 거래량을 매월 집계하는 지표이다. 2026년 12월 4일 발표된 10월 속보치에서 계절조정 소매판매량은 전월 대비 유로 지역 0.4%(EU 0.3%) 증가했고, 전년 동월 대비 유로 지역 0.1%(EU 0.7%) 늘었다.
@@ -127,3 +129,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "유로 지역 소매판매량 지수 (Euro Area Retail Trade Volume Index)." 버전 c647ffbe, 2026-12-04. https://mimirwiki.com/ko/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ko/wiki/euro-area-retail-trade-volume)

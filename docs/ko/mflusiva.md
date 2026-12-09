@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mflusiva](https://mimirwiki.com/ko/wiki/mflusiva)
+
 # 엠플루시바
 
 > 엠플루시바(MFLUSIVA, mRNA-1010)는 모더나가 개발하고 미국 FDA가 2026년 8월 5일 50세 이상 성인 대상으로 승인한 계절성 인플루엔자 mRNA 백신이다. 1회 0.38 mL 근육주사 제형에 3종 인플루엔자 혈구응집소(HA) 항원을 부호화한 총 37.5마이크로그램의 mRNA가 포함된다. 65세 이상 적응증은 면역반응에 근거한 가속승인이며, 확증 임상시험 제출이 조건으로 붙는다.
@@ -125,3 +127,6 @@ FDA 허가사항에 요약된 임상시험에서 50~64세 성인 중 10% 이상 
 ## 이 문서 인용하기
 
 Mimirwiki. "엠플루시바." 버전 8926b15b, 2026-12-07. https://mimirwiki.com/ko/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mflusiva](https://mimirwiki.com/ko/wiki/mflusiva)

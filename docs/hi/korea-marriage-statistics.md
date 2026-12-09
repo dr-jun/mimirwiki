@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-marriage-statistics](https://mimirwiki.com/hi/wiki/korea-marriage-statistics)
+
 # दक्षिण कोरिया में विवाह के आँकड़े
 
 > दक्षिण कोरिया का डेटा और सांख्यिकी मंत्रालय कानूनी विवाह पंजीकरणों से आधिकारिक मासिक और तिमाही विवाह आँकड़े संकलित करता है (अनुमोदन संख्या 101003)। 25 नवंबर 2026 को जारी अनंतिम आँकड़ों के अनुसार, सितंबर 2026 में 16,299 विवाह दर्ज हुए (सालाना आधार पर 11.7% कम, अशोधित विवाह दर प्रति 1,000 जनसंख्या पर 3.9) और तीसरी तिमाही में 57,799 विवाह दर्ज हुए (सालाना आधार पर 0.8% कम)।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में विवाह के आँकड़े." संस्करण ee0f00d3, 2026-11-30. https://mimirwiki.com/hi/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-marriage-statistics](https://mimirwiki.com/hi/wiki/korea-marriage-statistics)

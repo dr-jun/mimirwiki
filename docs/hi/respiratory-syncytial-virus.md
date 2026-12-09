@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/respiratory-syncytial-virus](https://mimirwiki.com/hi/wiki/respiratory-syncytial-virus)
+
 # श्वसन सिन्सिटियल वायरस (RSV)
 
 > श्वसन सिन्सिटियल वायरस (RSV) एक सामान्य श्वसन वायरस है जो शिशुओं, वृद्ध वयस्कों और अंतर्निहित रोग वाले लोगों में निचले श्वसन तंत्र की गंभीर बीमारी पैदा कर सकता है। 27 नवंबर 2026 को प्रकाशित अपने सप्ताह 47 के अपडेट में यूरोपीय रोग नियंत्रण और रोकथाम केंद्र (ECDC) ने बताया कि EU/EEA में RSV की गतिविधि कुल मिलाकर बेहद कम है, लेकिन बढ़ रही है।
@@ -122,3 +124,6 @@ WHO के अनुसार, शिशुओं (विशेषकर 6 म�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "श्वसन सिन्सिटियल वायरस (RSV)." संस्करण c8924762, 2026-11-27. https://mimirwiki.com/hi/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/respiratory-syncytial-virus](https://mimirwiki.com/hi/wiki/respiratory-syncytial-virus)

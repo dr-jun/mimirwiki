@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/es/wiki/wmo-el-nino-la-nina-update)
+
 # Boletín de la OMM sobre El Niño y La Niña
 
 > El Boletín de la OMM sobre El Niño y La Niña es una publicación internacional de predicción climática estacional que se basa en los pronósticos de sus Centros Mundiales de Producción de Predicciones Estacionales. En la edición de noviembre de 2026, publicada el 3 de diciembre de ese año, la OMM informó del episodio de El Niño más intenso desde el inicio de los registros modernos en 1950. Estimó una probabilidad cercana al 100 % de que persistiera hasta marzo de 2027, del 90 % entre febrero y abril y del 80 % entre marzo y mayo de 2027.
@@ -126,3 +128,6 @@ En su publicación del 3 de diciembre de 2026, la OMM afirmó que se trataba del
 ## Citar esta página
 
 Mimirwiki. "Boletín de la OMM sobre El Niño y La Niña." Versión 33a4076c, 2026-12-08. https://mimirwiki.com/es/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/es/wiki/wmo-el-nino-la-nina-update)

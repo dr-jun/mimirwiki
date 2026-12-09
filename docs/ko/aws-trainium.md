@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-trainium
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aws-trainium](https://mimirwiki.com/ko/wiki/aws-trainium)
+
 # AWS 트레이니엄
 
 > Trn1, Trn2를 거쳐 3나노미터(3nm) 공정 기반 Trainium3(Trn3 UltraServer당 최대 144칩)까지 이어진 AWS 트레이니엄은 PyTorch, JAX, HuggingFace, vLLM을 지원하는 AWS Neuron SDK로 구동된다. 2026년 12월 1일 AWS re:Invent에서 아마존은 입력 처리(prefill)를 Trainium3가 맡고 출력 토큰 생성(decode)을 전용 SRAM 기반 칩이 담당하는 Trainium3SR을 공개하며, 아마존 에르고 모델 기준 초당 최대 2,200토큰 출력을 보고했다. 차세대 Trainium4는 2027년 출시를 목표로 Trainium3 대비 10배 연산량을 제시했다.
@@ -123,3 +125,6 @@ AWS Neuron SDK를 통해 PyTorch, JAX, HuggingFace Transformers·Optimum Neuron,
 ## 이 문서 인용하기
 
 Mimirwiki. "AWS 트레이니엄." 버전 97c21880, 2026-12-02. https://mimirwiki.com/ko/wiki/aws-trainium
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aws-trainium](https://mimirwiki.com/ko/wiki/aws-trainium)

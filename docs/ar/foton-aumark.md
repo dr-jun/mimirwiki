@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/foton-aumark
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/foton-aumark](https://mimirwiki.com/ar/wiki/foton-aumark)
+
 # فوتون أومارك
 
 > فوتون أومارك مجموعة شاحنات تجارية خفيفة تنتجها شركة بيكي فوتون موتور الصينية. تتوفر بطرازات ديزل بمحركات كمنز، منها أومارك إس، وبنسخ كهربائية باسم eAUMARK. وفي 7 ديسمبر 2026، أعلنت الشركة تسليم أكثر من 10,000 شاحنة أومارك في إندونيسيا لخدمة القطاع الزراعي، وأعلنت أيضًا خططًا منفصلة للتجميع المحلي وافتتاح مركز للوكيل والتوسع في المركبات التجارية الكهربائية.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "فوتون أومارك." الإصدار 523ce823, 2026-12-07. https://mimirwiki.com/ar/wiki/foton-aumark
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/foton-aumark](https://mimirwiki.com/ar/wiki/foton-aumark)

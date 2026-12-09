@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/riemann-hypothesis](https://mimirwiki.com/ko/wiki/riemann-hypothesis)
+
 # 리만 가설 (Riemann Hypothesis)
 
 > 2026년 11월 20일 앤트로픽(Anthropic) 소속 수학자 레벤트 알푀게(Levent Alpoge)는 클로드(Claude) AI와의 6주간 협업을 통해 리만 가설 및 디리클레 L-함수에 대한 일반화된 리만 가설(GRH)을 완전히 형식화한 1,700만 줄 규모의 Lean 4 증명 라이브러리(Lean v4.33.1 및 Mathlib v4.33.1 기반 175,187개 모듈)를 공개했다. 이 증명은 정칙 유니터리 군 사이의 길이 sqrt(X) 규모의 반복 세타 리프트(iterated theta lifts)를 핵심 기법으로 사용했다. 2026년 11월 21~22일 Lean FRO, Mathlib 이니셔티브 및 MIT의 앤드루 서덜랜드(Andrew Sutherland) 교수는 해당 코드가 오류 없이 컴파일되고 3개의 표준 공리만 사용하며, Mathlib의 공식 리만 가설 명제와 정확히 일치하고 다수의 독립 증명 검사기(nanoda, con-leche, con-ron, lean4lean)를 모두 통과했음을 공인했다(같은 날 공개된 알레산드로 마술로의 비AI 초고에서는 8시간 만에 오류가 발견되었다).
@@ -144,3 +146,6 @@ AI가 생성에 관여한 대규모 Lean 코드가 실제로 정리를 증명했
 ## 이 문서 인용하기
 
 Mimirwiki. "리만 가설 (Riemann Hypothesis)." 버전 bc303f05, 2026-11-24. https://mimirwiki.com/ko/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/riemann-hypothesis](https://mimirwiki.com/ko/wiki/riemann-hypothesis)

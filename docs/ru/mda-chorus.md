@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/mda-chorus](https://mimirwiki.com/ru/wiki/mda-chorus)
+
 # MDA CHORUS
 
 > MDA CHORUS представляет собой коммерческую радиолокационную группировку нового поколения для наблюдения Земли, созданную MDA Space на базе программы RADARSAT. 4 декабря 2026 года ракета Falcon 9 компании SpaceX вывела с мыса Канаверал два новых аппарата в дополнение к RADARSAT-2: спутник C-диапазона производства MDA и следующий за ним спутник X-диапазона производства ICEYE. Общая наземная трасса орбиты среднего наклонения позволяет обнаруживать объекты в широкой полосе в C-диапазоне (tip), а затем получать их снимки в X-диапазоне с разрешением до 25 см (cue). Начало коммерческой эксплуатации ожидается в 2027 году.
@@ -127,3 +129,6 @@ MDA CHORUS продолжает программу радиолокационн�
 ## Цитировать эту страницу
 
 Mimirwiki. "MDA CHORUS." Версия bb2242f5, 2026-12-06. https://mimirwiki.com/ru/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/mda-chorus](https://mimirwiki.com/ru/wiki/mda-chorus)

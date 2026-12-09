@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/dumfries-house-principles](https://mimirwiki.com/de/wiki/dumfries-house-principles)
+
 # Dumfries-House-Prinzipien zur KI
 
 > Die Ditchley Foundation veröffentlichte die zehn freiwilligen, unverbindlichen Dumfries-House-Prinzipien zur KI am 4. Dezember 2026. König Charles III. gab aus diesem Anlass einen Empfang im Buckingham-Palast. Die Prinzipien gehen auf einen KI-Gipfel am 17. September 2026 im schottischen Dumfries House zurück. Sie betonen Vorsicht bei der Entwicklung besonders fortgeschrittener KI, Sicherheit, Ehrlichkeit und Transparenz von Anfang an, menschliche Rechenschaftspflicht bei Entscheidungen von größter Tragweite sowie eine faire Verteilung von Nutzen und Lasten der KI.
@@ -117,3 +119,6 @@ Mit Stand vom 5. Dezember 2026 ist beides unbestätigt. Weiterhin offen ist, wer
 ## Diese Seite zitieren
 
 Mimirwiki. "Dumfries-House-Prinzipien zur KI." Version f345c5bb, 2026-12-05. https://mimirwiki.com/de/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/dumfries-house-principles](https://mimirwiki.com/de/wiki/dumfries-house-principles)

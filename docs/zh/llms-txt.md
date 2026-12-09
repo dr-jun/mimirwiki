@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llms-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/llms-txt](https://mimirwiki.com/zh/wiki/llms-txt)
+
 # llms.txt
 
 > llms.txt 是一项 Web 惯例提案，指通常位于 /llms.txt 的 Markdown 文件，用于向 AI 代理提供网站的简明概览以及指向核心页面纯 Markdown 版本的链接。杰里米·霍华德于 2024 年 9 月 3 日发布了该提案，并于 2026 年 8 月发布了第 2 版。该规范属于社区提案，网站可自行选择是否发布。
@@ -171,3 +173,6 @@ llmstxt.org 将 llms.txt 描述为开放社区意见的提案。最近更新于 
 ## 引用本页
 
 Mimirwiki. "llms.txt." 版本 3610577f, 2026-11-21. https://mimirwiki.com/zh/wiki/llms-txt
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/llms-txt](https://mimirwiki.com/zh/wiki/llms-txt)

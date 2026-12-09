@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ru/wiki/nasdaq-23-5-trading)
+
 # Торги Nasdaq в режиме 23/5
 
 > С 6 декабря 2026 года The Nasdaq Stock Market проводит торги по 23 часа в сутки, с 21:00 воскресенья до 20:00 пятницы по восточному времени США (ET), с перерывом на обслуживание с 20:00 до 21:00 с понедельника по четверг. SEC одобрила режим в апреле 2026 года (SR-NASDAQ-2025-109). Ночная сессия с 21:00 до 04:00 ET использует вторую независимую систему сопоставления заявок, а дневная сессия по-прежнему проходит с 04:00 до 20:00 ET.
@@ -127,3 +129,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Торги Nasdaq в режиме 23/5." Версия 76e7c657, 2026-12-08. https://mimirwiki.com/ru/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ru/wiki/nasdaq-23-5-trading)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dancing-with-the-stars
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/dancing-with-the-stars](https://mimirwiki.com/fr/wiki/dancing-with-the-stars)
+
 # Dancing with the Stars
 
 > Dancing with the Stars est une émission de compétition de danse diffusée sur ABC et Disney+, produite par BBC Studios, où des célébrités et des danseurs professionnels s'affrontent pour le trophée Len Goodman Mirrorball. Le 2026-11-24, le paralympien Ezra Frech et Daniella Karagach ont remporté la saison 35, Amber Glenn et Pasha Pashkov terminant deuxièmes.
@@ -129,3 +131,6 @@ Depuis la saison 35, Dancing with the Stars est diffusée en direct sur ABC et D
 ## Citer cette page
 
 Mimirwiki. "Dancing with the Stars." Version 05a79e00, 2026-11-25. https://mimirwiki.com/fr/wiki/dancing-with-the-stars
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/dancing-with-the-stars](https://mimirwiki.com/fr/wiki/dancing-with-the-stars)

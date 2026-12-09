@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/arsenal-fc](https://mimirwiki.com/ja/wiki/arsenal-fc)
+
 # アーセナルFC
 
 > アーセナルFCは、エミレーツ・スタジアムを本拠地とするロンドン北部のサッカークラブで、監督はミケル・アルテタである。2026年11月25日時点で、2026-27プレミアリーグでは11試合を終えて28ポイントを獲得し首位に立っている。2026年11月24日にはボルシア・ドルトムントと1-1で引き分け、UEFAチャンピオンズリーグのリーグフェーズで無敗を維持した。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "アーセナルFC." 版 fe7a09af, 2026-11-25. https://mimirwiki.com/ja/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/arsenal-fc](https://mimirwiki.com/ja/wiki/arsenal-fc)

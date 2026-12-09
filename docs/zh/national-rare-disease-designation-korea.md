@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/zh/wiki/national-rare-disease-designation-korea)
+
 # 韩国国家罕见病指定制度
 
 > 韩国国家罕见病指定制度是韩国疾病管理厅每年开展的项目，通过指定罕见病，使患者可获得健康保险自付额减免、医疗费用援助及基因组诊断支持。2026 年 11 月 24 日，KDCA 新增指定 77 种疾病，使指定总数增至 1,465 种，但仍有待健康保险相关委员会做出最终批准。
@@ -122,3 +124,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国国家罕见病指定制度." 版本 1076c14a, 2026-11-26. https://mimirwiki.com/zh/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/zh/wiki/national-rare-disease-designation-korea)

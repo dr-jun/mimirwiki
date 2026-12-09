@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/planktomya-kiiensis](https://mimirwiki.com/ko/wiki/planktomya-kiiensis)
+
 # 플랑크토미아 키이엔시스 (Planktomya kiiensis)
 
 > 플랑크토미아 키이엔시스는 일본 기이반도 갯벌에서 발견되어 2026년 교토대 연구진이 새로 기재한 소형 공생 이매패류다. DNA 분석(COI·ITS), 패각·유생각 형태, 성구동물 숙주 생태를 종합 분석해 기존 단일 종에서 구별되는 은폐종임을 확인했다.
@@ -116,3 +118,6 @@ Planktomya amamiensis 종 복합체에 속하는 소형 공생 조개들은 외�
 ## 이 문서 인용하기
 
 Mimirwiki. "플랑크토미아 키이엔시스 (Planktomya kiiensis)." 버전 54ad05ca, 2026-11-28. https://mimirwiki.com/ko/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/planktomya-kiiensis](https://mimirwiki.com/ko/wiki/planktomya-kiiensis)

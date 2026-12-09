@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/zh/wiki/korea-cold-illness-surveillance)
+
 # 韩国寒冷疾病急诊室监测系统
 
 > 韩国寒冷疾病急诊室监测系统是KDCA在12月1日至2月28日期间联合约500家医院急诊室运行的冬季监测网络，每日发布低体温症、冻伤、冻疮及疑似寒冷相关死亡数据。2025-2026年度共报告364例病例和14例疑似死亡病例，其中低体温症占79.7%，65岁及以上人群占57.4%；2026-2027年度已于2026年12月1日启动。
@@ -122,3 +124,6 @@ KDCA于2026年12月1日启动了2026-2027年度寒冷疾病监测系统，并将
 ## 引用本页
 
 Mimirwiki. "韩国寒冷疾病急诊室监测系统." 版本 eed857a5, 2026-12-01. https://mimirwiki.com/zh/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/zh/wiki/korea-cold-illness-surveillance)

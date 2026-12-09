@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ko/wiki/healthcare-provider-taxonomy)
+
 # 미국 의료제공자 분류 코드 체계
 
 > 미국 의료제공자 분류 코드 체계(Health Care Provider Taxonomy Code Set)는 국가통일청구위원회(National Uniform Claim Committee, NUCC)가 관리하는 10자리 영숫자 행정 코드 집합이다. 제공자 그룹, 분류, 전문 분야의 3단계로 구성되며, 미국 의료제공자가 NPPES를 통해 국가 의료제공자 식별번호(NPI)를 신청할 때 자신의 역할을 표시하는 데 쓰인다. 매년 1월·7월 공개되어 4월 1일·10월 1일 적용되며 2026년 7월 1일 공개된 26.1 버전이 최신판이다.
@@ -121,3 +123,6 @@ NUCC가 매년 1월과 7월에 새 버전을 공개하고 각각 4월 1일과 10
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 의료제공자 분류 코드 체계." 버전 694422cb, 2026-12-04. https://mimirwiki.com/ko/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ko/wiki/healthcare-provider-taxonomy)

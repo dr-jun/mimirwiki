@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/star-wars-starfighter
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/star-wars-starfighter](https://mimirwiki.com/ar/wiki/star-wars-starfighter)
+
 # حرب النجوم: ستارفايتر
 
 > حرب النجوم: ستارفايتر هو فيلم سينمائي مستقل من إنتاج لوكاس فيلم وإخراج شون ليفي وتأليف جوناثان تروبر وبطولة رايان غوسلينغ بدور كيد أوبيرون. تدور أحداثه بعد نحو خمس سنوات من فيلم حرب النجوم: صعود سكاي ووكر، وبدأ إنتاجه في المملكة المتحدة في أغسطس 2025، وكُشف عن أول إعلان تشويقي وملصق له في 30 نوفمبر 2026، ومن المقرر طرحه في دور العرض وصالات IMAX 70 مم في 28 مايو 2027.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "حرب النجوم: ستارفايتر." الإصدار 44dc4798, 2026-12-01. https://mimirwiki.com/ar/wiki/star-wars-starfighter
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/star-wars-starfighter](https://mimirwiki.com/ar/wiki/star-wars-starfighter)

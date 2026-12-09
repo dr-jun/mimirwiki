@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-merger-guidelines](https://mimirwiki.com/zh/wiki/eu-merger-guidelines)
+
 # 欧盟并购指南
 
 > 2026年12月7日，欧盟委员会通过新版统一《欧盟并购指南》（C(2026) 8802 final），结束了为期20个月的审查，并取代2004年《横向并购指南》和2008年《非横向并购指南》。新版指南适用于自2027年1月1日起申报的并购，更新了欧盟委员会在各经济部门评估市场势力、规模优势、效率增益和潜在竞争以及适用欧盟法院判例的方式。
@@ -113,3 +115,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟并购指南." 版本 97642f97, 2026-12-07. https://mimirwiki.com/zh/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-merger-guidelines](https://mimirwiki.com/zh/wiki/eu-merger-guidelines)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities)
+
 # اليوم الدولي للأشخاص ذوي الإعاقة
 
 > أُعلن اليوم الدولي للأشخاص ذوي الإعاقة بموجب قرار الجمعية العامة للأمم المتحدة رقم 47/3 في عام 1992، ويُحتفى به كل عام في 3 ديسمبر. وتمثل مناسبة عام 2026 الذكرى العشرين لاعتماد اتفاقية حقوق الأشخاص ذوي الإعاقة (CRPD)، حيث حدد مقر الأمم المتحدة فعالية تذكارية افتراضية في 3 ديسمبر 2026 من الساعة 10:00 صباحاً حتى 1:00 بعد الظهر بتوقيت شرق الولايات المتحدة (EST). وفي رسالته لعام 2026، يشير الأمين العام للأمم المتحدة أنطونيو غوتيريش إلى أن أكثر من 90 في المئة من البلدان باتت لديها قوانين تضمن حقوق ذوي الإعاقة، محذراً في الوقت ذاته من أن التقدم الفعلي لا يزال متفاوتاً.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اليوم الدولي للأشخاص ذوي الإعاقة." الإصدار 5a28e204, 2026-12-02. https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities)

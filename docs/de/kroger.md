@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/kroger](https://mimirwiki.com/de/wiki/kroger)
+
 # The Kroger Co.
 
 > The Kroger Co. (NYSE: KR) ist ein US-Lebensmitteleinzelhändler mit Sitz in Cincinnati. Das Unternehmen betreibt mehr als 2.700 Geschäfte, 2.270 Apotheken, mehr als 1.700 Tankstellen und 32 Lebensmittelwerke. Am 3. Dezember 2026 meldete Kroger für das dritte Geschäftsquartal ein bereinigtes Ergebnis je Aktie von 1,23 US-Dollar (+17 % zum Vorjahr) und ein Umsatzplus von 0,1 % auf vergleichbarer Fläche ohne Kraftstoffverkäufe. Kroger genehmigte Aktienrückkäufe im Umfang von 2 Mrd. US-Dollar und erhöhte die Jahresprognose für das bereinigte Ergebnis je Aktie auf 5,20 bis 5,35 US-Dollar.
@@ -125,3 +127,6 @@ Laut der offiziellen Unternehmensübersicht betreibt Kroger mit Stand vom 3. Dez
 ## Diese Seite zitieren
 
 Mimirwiki. "The Kroger Co.." Version bb60c51d, 2026-12-03. https://mimirwiki.com/de/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/kroger](https://mimirwiki.com/de/wiki/kroger)

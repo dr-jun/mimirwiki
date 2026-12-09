@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/who-world-malaria-report](https://mimirwiki.com/ja/wiki/who-world-malaria-report)
+
 # WHO世界マラリア報告書
 
 > WHOが毎年刊行する世界マラリア報告書は、世界のマラリア疾病負担を推計し、WHOの「マラリアに関する世界技術戦略2016～2030年」の進捗を評価する。2026年12月9日公表の2026年版によると、2025年の世界の罹患数は推計2億8,700万件、死亡数は63万4,000人で、うち46万4,000人（73%）が5歳未満の子どもだった。罹患率はリスク人口1,000人当たり64.2件で、罹患率と死亡率の世界目標はいずれも未達だった。対策資金は35億5,000万米ドルで、推定必要額の38%にとどまった。
@@ -121,3 +123,6 @@ WHOは、紛争、気候による急激な打撃、深刻な資金不足（2025�
 ## このページを引用する
 
 Mimirwiki. "WHO世界マラリア報告書." 版 755a2c90, 2026-12-09. https://mimirwiki.com/ja/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/who-world-malaria-report](https://mimirwiki.com/ja/wiki/who-world-malaria-report)

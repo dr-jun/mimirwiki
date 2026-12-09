@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/saemangeum-port](https://mimirwiki.com/zh/wiki/saemangeum-port)
+
 # 新万金港
 
 > 新万金港是韩国全北特别自治道由群山港和新万金新港整合而成的国家管理贸易港。2026年12月8日，韩国国务会议通过《港湾法施行令》修正案，正式指定新万金港。新万金新港的两个5万吨级普通货物泊位已于2026年8月完工，计划于2027年9月投入商业运营。
@@ -120,3 +122,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "新万金港." 版本 f1117594, 2026-12-08. https://mimirwiki.com/zh/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/saemangeum-port](https://mimirwiki.com/zh/wiki/saemangeum-port)

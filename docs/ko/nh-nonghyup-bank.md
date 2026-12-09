@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nh-nonghyup-bank](https://mimirwiki.com/ko/wiki/nh-nonghyup-bank)
+
 # NH농협은행 (NH NongHyup Bank)
 
 > NH농협은행은 2012년 3월 2일 농협중앙회 신용사업 분할로 농협금융지주 산하에 출범한 대한민국 시중은행이다. 2026년 11월 27일 국내 언론은 은행 설명을 인용해 음성·텍스트 등 비정형데이터 품질인증 최고등급('Complex-type Class A')을 금융권 최초로 획득했다고 보도했다.
@@ -119,3 +121,6 @@ NH농협은행은 농협중앙회의 신용사업과 경제사업을 분리하�
 ## 이 문서 인용하기
 
 Mimirwiki. "NH농협은행 (NH NongHyup Bank)." 버전 5212c47b, 2026-11-27. https://mimirwiki.com/ko/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nh-nonghyup-bank](https://mimirwiki.com/ko/wiki/nh-nonghyup-bank)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ko/wiki/korea-overseas-healthcare-reporting)
+
 # 한국 의료기관 해외진출 신고제
 
 > 의료 해외진출 신고제는 2016년 의료해외진출법 시행과 함께 도입되어 보건복지부와 한국보건산업진흥원이 운영하는 법정 신고 체계로, 직접 병원 개설뿐 아니라 수탁운영·컨설팅·인력 파견·의료기술 이전 등 9개 유형을 포괄한다. 2026년 11~12월 공개된 2025년 통계 보고서에 따르면 연간 신고는 2016년 10건에서 2025년 45건으로 4.5배 늘었고 10년 누적 294건(36개국)에 달했으나, 서로 다른 계약 형태가 합산되므로 실제 운영 규모는 별도 지표로 구분해 읽어야 한다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 의료기관 해외진출 신고제." 버전 166e5a79, 2026-12-06. https://mimirwiki.com/ko/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ko/wiki/korea-overseas-healthcare-reporting)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/us-employment-situation](https://mimirwiki.com/fr/wiki/us-employment-situation)
+
 # Situation de l’emploi aux États-Unis
 
 > Le rapport mensuel du Bureau of Labor Statistics sur la situation de l’emploi aux États-Unis présente l’emploi salarié non agricole, le taux de chômage, les heures travaillées et les salaires à partir de deux enquêtes distinctes auprès des ménages et des établissements. Selon l’édition de novembre 2026, publiée le 4 décembre 2026, l’emploi salarié non agricole a reculé de 6 000 postes et le taux de chômage s’est établi à 4,0 %.
@@ -132,3 +134,6 @@ Le BLS a prévu de publier le rapport sur la situation de l’emploi de décembr
 ## Citer cette page
 
 Mimirwiki. "Situation de l’emploi aux États-Unis." Version a8bc83fa, 2026-12-04. https://mimirwiki.com/fr/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/us-employment-situation](https://mimirwiki.com/fr/wiki/us-employment-situation)

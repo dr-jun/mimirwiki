@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ja/wiki/korea-university-ai-subscription-program)
+
 # 韓国の大学生向けAI共同購読支援事業
 
 > 韓国教育部が2027年に実施する事業で、国費199億6,000万ウォン（約200億ウォン）に大学の拠出金を加えて運営する。韓国私学振興財団が調整する大学コンソーシアムを通じて、参加大学が有料の生成AIサービスを共同で契約し、2027年3月から学部・大学院の在学生に提供する。
@@ -122,3 +124,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の大学生向けAI共同購読支援事業." 版 813fb838, 2026-12-07. https://mimirwiki.com/ja/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ja/wiki/korea-university-ai-subscription-program)

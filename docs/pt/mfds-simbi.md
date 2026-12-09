@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-simbi
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/mfds-simbi](https://mimirwiki.com/pt/wiki/mfds-simbi)
+
 # MFDS SIMBI
 
 > Lançado oficialmente em 2 de dezembro de 2026, o MFDS SIMBI integra um programa plurianual de 22,3 bilhões de KRW (2026 a 2028) para auxiliar avaliadores regulatórios e empresas farmacêuticas. Para os avaliadores, o SIMBI resume e traduz submissões, pesquisa e compara registros anteriores de aprovação e elabora minutas de pareceres segundo as Boas Práticas de Revisão (GRP), mantendo os especialistas humanos a decisão científica final. Para os requerentes, oferece autoverificações prévias por IA, busca regulatória e alertas de alteração no DMF. A implantação inicial cobre avaliações de qualidade e equivalência de medicamentos novos e genéricos, com expansão prevista para todas as áreas até 2028.
@@ -123,3 +125,6 @@ O MFDS alocou um total de 22,3 bilhões de KRW entre 2026 e 2028 para o projeto 
 ## Citar esta página
 
 Mimirwiki. "MFDS SIMBI." Versão 20b6f391, 2026-12-02. https://mimirwiki.com/pt/wiki/mfds-simbi
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/mfds-simbi](https://mimirwiki.com/pt/wiki/mfds-simbi)

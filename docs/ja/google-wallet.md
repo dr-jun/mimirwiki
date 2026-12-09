@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/google-wallet](https://mimirwiki.com/ja/wiki/google-wallet)
+
 # Google Wallet
 
 > 2026年11月17日にアメリカ合衆国で提供が始まったiPhone版Google Walletでは、搭乗券、イベントチケット、ポイントカードやジムの会員カード、レシート、Gmailからの荷物追跡、オンラインでのGoogle Pay決済用に保存したカードを扱えます。店舗でのタッチ決済には対応していません。
@@ -108,3 +110,6 @@ Google Walletヘルプによると、Androidユーザーは支払いを行うた
 ## このページを引用する
 
 Mimirwiki. "Google Wallet." 版 6f8d1f27, 2026-11-26. https://mimirwiki.com/ja/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/google-wallet](https://mimirwiki.com/ja/wiki/google-wallet)

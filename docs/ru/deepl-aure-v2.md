@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepl-aure-v2
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/deepl-aure-v2](https://mimirwiki.com/ru/wiki/deepl-aure-v2)
+
 # DeepL Aure v2
 
 > Aure v2 заменяет трёхэтапную схему распознавания речи, перевода текста и синтеза речи одной моделью прямого перевода речи в речь. С помощью обучения с подкреплением модель научилась определять, когда контекста достаточно, чтобы начать озвучивать перевод. С 26 ноября 2026 года Aure v2 автоматически используется в DeepL Voice for Online Meetings, DeepL Voice for In-Person Conversations и DeepL Voice API для английского, немецкого, французского, испанского, японского и корейского языков.
@@ -115,3 +117,6 @@ DeepL Aure v2 автоматически включается без допол�
 ## Цитировать эту страницу
 
 Mimirwiki. "DeepL Aure v2." Версия 098a20e0, 2026-11-30. https://mimirwiki.com/ru/wiki/deepl-aure-v2
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/deepl-aure-v2](https://mimirwiki.com/ru/wiki/deepl-aure-v2)

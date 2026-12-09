@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope)
+
 # تلسكوب نانسي غريس رومان الفضائي
 
 > سُمّي المرصد تكريمًا للدكتورة نانسي غريس رومان، أول من تولّى رئاسة قسم علم الفلك في ناسا. ويحمل أداة المجال الواسع المزودة بـ18 كاشفًا للأشعة تحت الحمراء، كل منها بدقة 4K × 4K، لرصد مساحات شاسعة من السماء وإنتاج 1.4 تيرابايت من البيانات المتاحة مجانًا يوميًا. وبعد إطلاقه في 30 أغسطس 2026 وتهيئة أجهزته للتشغيل، حدّدت ناسا والاتحاد الجيوفيزيائي الأمريكي موعد العرض الأول لصوره الصالحة للاستخدام العلمي في 7 ديسمبر 2026، الساعة 3:30 مساءً بالتوقيت الشرقي القياسي، خلال الاجتماع السنوي للاتحاد في سان فرانسيسكو، وقبل بدء العمليات العلمية الكاملة.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تلسكوب نانسي غريس رومان الفضائي." الإصدار 05af43fd, 2026-12-07. https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope)

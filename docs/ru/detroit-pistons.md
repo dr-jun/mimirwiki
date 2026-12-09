@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/detroit-pistons
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/detroit-pistons](https://mimirwiki.com/ru/wiki/detroit-pistons)
+
 # Детройт Пистонс (Detroit Pistons)
 
 > Детройт Пистонс (Detroit Pistons) - команда НБА из Детройта, штат Мичиган, которую тренирует Дж. Би Бикерстафф (J.B. Bickerstaff). 24 ноября 2026 года, без Кейда Каннингема (Cade Cunningham), Джалена Дюрена (Jalen Duren) и Дэнкана Робинсона (Duncan Robinson), «Детройт» обыграл «Орландо Мэджик» (Orlando Magic) со счётом 104-86 в матче Восточной группы A Кубка НБА Emirates. Айзея Джо (Isaiah Joe) набрал 21 очко, а Дэнис Дженкинс (Daniss Jenkins) - 15 очков и 10 передач.
@@ -114,3 +116,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Детройт Пистонс (Detroit Pistons)." Версия 13fdf93a, 2026-11-25. https://mimirwiki.com/ru/wiki/detroit-pistons
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/detroit-pistons](https://mimirwiki.com/ru/wiki/detroit-pistons)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ja/wiki/university-of-michigan-consumer-sentiment-index)
+
 # ミシガン大学消費者信頼感指数
 
 > ミシガン大学消費者信頼感指数（ICS）は、米国の消費者心理を調査に基づいて測る月次指標である。公表元のミシガン大学調査研究センターは1946年から消費者動向を調査している。毎月、総合指数、現況指数、消費者期待指数の速報値と確報値を、インフレ期待とともに公表する。2026年12月4日には、12月の消費者信頼感が上昇したものの、同年1月と2月の水準を下回っていることを示す特別図表を公表した。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ミシガン大学消費者信頼感指数." 版 ea04eeaa, 2026-12-05. https://mimirwiki.com/ja/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ja/wiki/university-of-michigan-consumer-sentiment-index)

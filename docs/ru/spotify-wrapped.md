@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spotify-wrapped
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/spotify-wrapped](https://mimirwiki.com/ru/wiki/spotify-wrapped)
+
 # Spotify Wrapped
 
 > Spotify Wrapped в конце каждого года предлагает интерактивный обзор в формате историй в приложении, персональный плейлист «Your Top Songs» и редакционные глобальные чарты. После публикации руководства по подготовке 5 ноября 2026 года и тизера 30 ноября Spotify к 2 декабря 2026 года открыл страницы продукта и поддержки Wrapped 2026, указав, что выпуск 2026 года охватывает прослушивания с 1 января по 15 ноября 2026 года. Персональные итоги агрегируют историю одного аккаунта (за вычетом треков, исключенных из профиля вкусов), тогда как глобальные списки отражают активность по всей платформе.
@@ -125,3 +127,6 @@ Spotify начал готовить пользователей к выпуску
 ## Цитировать эту страницу
 
 Mimirwiki. "Spotify Wrapped." Версия a2e3dc97, 2026-12-02. https://mimirwiki.com/ru/wiki/spotify-wrapped
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/spotify-wrapped](https://mimirwiki.com/ru/wiki/spotify-wrapped)

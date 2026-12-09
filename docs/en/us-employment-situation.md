@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-employment-situation](https://mimirwiki.com/wiki/us-employment-situation)
+
 # U.S. Employment Situation
 
 > The U.S. Employment Situation is the monthly U.S. Bureau of Labor Statistics report covering nonfarm payroll jobs, the unemployment rate, hours, and earnings from separate household and establishment surveys. In the November 2026 report released December 4, 2026, nonfarm payrolls edged down by 6,000 and the unemployment rate stood at 4.0 percent.
@@ -132,3 +134,6 @@ BLS scheduled the December 2026 Employment Situation report for Friday, January 
 ## Cite this page
 
 Mimirwiki. "U.S. Employment Situation." Version ea846110, 2026-12-04. https://mimirwiki.com/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-employment-situation](https://mimirwiki.com/wiki/us-employment-situation)

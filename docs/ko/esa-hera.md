@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/esa-hera](https://mimirwiki.com/ko/wiki/esa-hera)
+
 # 헤라 탐사선 (ESA Hera)
 
 > 헤라 탐사선(ESA Hera)은 2022년 9월 NASA DART 충돌의 결과를 조사하기 위해 2026년 10월 디디모스-디모르포스 이중 소행성계에 도착한 유럽우주국 탐사선이다. 2026년 11월 25일 공개된 초기 영상에서는 디모르포스의 평탄화된 면에 형성된 경기장 크기 충돌구, 불규칙한 회전, 그리고 주변을 도는 수백 개의 바위가 확인되었다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "헤라 탐사선 (ESA Hera)." 버전 6b601fe7, 2026-11-26. https://mimirwiki.com/ko/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/esa-hera](https://mimirwiki.com/ko/wiki/esa-hera)

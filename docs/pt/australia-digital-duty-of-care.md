@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/australia-digital-duty-of-care](https://mimirwiki.com/pt/wiki/australia-digital-duty-of-care)
+
 # Dever de Cuidado Digital da Austrália
 
 > O Dever de Cuidado Digital da Austrália é uma estrutura legal instituída pelo Projeto de Lei de Emenda à Segurança Online (Dever de Cuidado Digital) de 2026, aprovado pelo Parlamento em 25 de novembro de 2026. Exige que plataformas online, aplicativos, jogos e chatbots de IA mitiguem proativamente danos graves aos usuários, com penalidades de até 5% do faturamento global e um período de transição de 12 meses após a sanção real.
@@ -117,3 +119,6 @@ Ele desloca a regulação, antes baseada em códigos setoriais reativos e remoç
 ## Citar esta página
 
 Mimirwiki. "Dever de Cuidado Digital da Austrália." Versão 9cf1a50b, 2026-11-28. https://mimirwiki.com/pt/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/australia-digital-duty-of-care](https://mimirwiki.com/pt/wiki/australia-digital-duty-of-care)

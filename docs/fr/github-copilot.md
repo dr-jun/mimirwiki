@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/github-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/github-copilot](https://mimirwiki.com/fr/wiki/github-copilot)
+
 # GitHub Copilot
 
 > GitHub Copilot est un assistant de programmation par IA et une plateforme d’agents développés par GitHub, dont les services cloud relèvent du segment Intelligent Cloud de Microsoft Corporation. Lancé en préversion technique le 29 juin 2021 et généralement disponible depuis le 21 juin 2022, il fonctionne dans les EDI, les terminaux, les applications de bureau et sur github.com. Au 23 novembre 2026, il propose des modèles de plusieurs fournisseurs et facture certaines fonctionnalités en crédits d’IA.
@@ -203,3 +205,6 @@ Dans le formulaire 10-K de Microsoft Corporation pour l’exercice clos le 30 ju
 ## Citer cette page
 
 Mimirwiki. "GitHub Copilot." Version 1ec42f91, 2026-11-23. https://mimirwiki.com/fr/wiki/github-copilot
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/github-copilot](https://mimirwiki.com/fr/wiki/github-copilot)

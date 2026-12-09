@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bitcoin
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/bitcoin](https://mimirwiki.com/hi/wiki/bitcoin)
+
 # बिटकॉइन
 
 > बिटकॉइन (BTC) 2008 में पेश किया गया एक विकेंद्रीकृत पीयर-टू-पीयर भुगतान नेटवर्क और डिजिटल परिसंपत्ति है। यह हैश-आधारित कार्य-प्रमाण से दोहरे खर्च को रोकता है और secp256k1 वक्र पर ECDSA और BIP 340 श्नोर हस्ताक्षरों से खर्च की प्रामाणिकता सत्यापित करता है। दिसंबर 2026 में एआई द्वारा खोजी गई क्रिप्टोग्राफ़िक कमजोरियों को लेकर बाज़ार की आशंकाओं के बीच बिटकॉइन में भारी बिकवाली हुई। OpenAI और Anthropic में से किसी ने भी बिटकॉइन की हस्ताक्षर योजना को प्रभावित नहीं बताया। डेवलपर BIP 360 जैसे जोखिम घटाने वाले सॉफ़्ट फ़ोर्क के मसौदों पर चर्चा जारी रखे हुए हैं।
@@ -124,3 +126,6 @@ BIP 360 सॉफ़्ट फ़ोर्क का एक मसौदा प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बिटकॉइन." संस्करण 3287496f, 2026-12-06. https://mimirwiki.com/hi/wiki/bitcoin
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/bitcoin](https://mimirwiki.com/hi/wiki/bitcoin)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ru/wiki/roman-coronagraph-instrument)
+
 # Коронограф телескопа «Роман»
 
 > Основной широкоугольный прибор (WFI) телескопа «Роман» проводит панорамные обзоры далёкого космоса. Коронограф использует оптические маски и управление волновым фронтом для создания тёмной зоны вокруг близких звёзд. 7 декабря 2026 года НАСА и JPL представили результаты первой демонстрации: прибор заблокировал более 99,9999 % света яркой звезды южного неба Беты Киля. Испытание подтвердило работоспособность технологии высококонтрастной съёмки, необходимой для получения изображений более старых, холодных и тусклых экзопланет с помощью «Роман» и будущих обсерваторий.
@@ -114,3 +116,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Коронограф телескопа «Роман»." Версия eec9989b, 2026-12-09. https://mimirwiki.com/ru/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ru/wiki/roman-coronagraph-instrument)

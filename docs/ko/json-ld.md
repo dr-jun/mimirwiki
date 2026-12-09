@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-ld
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/json-ld](https://mimirwiki.com/ko/wiki/json-ld)
+
 # JSON-LD
 
 > JSON-LD는 링크드 데이터를 유효한 JSON 형식으로 직렬화하는 W3C 표준 권고안이다. 컨텍스트를 통해 JSON 객체의 키를 전역 식별자에 연결하므로 애플리케이션이 여러 웹사이트에 흩어진 데이터를 해석하고 연결할 수 있다. 2014년 1.0 버전으로 표준화된 뒤 2020년 1.1 버전으로 개정됐으며, RDF 그래프 변환, 프로그램 기반 문서 변환, Schema.org 같은 HTML 구조화 데이터 마크업을 지원한다.
@@ -180,3 +182,6 @@ HTML 문서의 head 등에 type 속성을 application/ld+json으로 지정한 sc
 ## 이 문서 인용하기
 
 Mimirwiki. "JSON-LD." 버전 f2ee60c9, 2026-11-23. https://mimirwiki.com/ko/wiki/json-ld
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/json-ld](https://mimirwiki.com/ko/wiki/json-ld)

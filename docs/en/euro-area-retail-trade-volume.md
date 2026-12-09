@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/wiki/euro-area-retail-trade-volume)
+
 # Euro Area Retail Trade Volume Index
 
 > The Euro Area Retail Trade Volume Index is Eurostat's monthly deflated measure of real retail sales across the euro area and EU, separating volume shifts from price inflation. In first estimates published on December 4, 2026, October 2026 seasonally adjusted retail volume rose 0.4% month on month in the euro area (+0.3% in the EU) and edged up 0.1% year on year (+0.7% in the EU).
@@ -127,3 +129,6 @@ Luxembourg (+2.9%), Portugal (+2.3%), and Cyprus (+1.0%) recorded the largest mo
 ## Cite this page
 
 Mimirwiki. "Euro Area Retail Trade Volume Index." Version ebb2ac09, 2026-12-04. https://mimirwiki.com/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/wiki/euro-area-retail-trade-volume)

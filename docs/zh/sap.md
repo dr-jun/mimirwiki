@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/sap](https://mimirwiki.com/zh/wiki/sap)
+
 # SAP
 
 > SAP SE 成立于1972年，在全球拥有超过11万名员工。2025财年，公司报告的非国际财务报告准则（非 IFRS）总营收为368亿欧元。2026年第三季度，单季营收首次突破100亿欧元，达到102.7亿欧元，其中云业务营收为66.68亿欧元，当前云业务待履约订单金额为241.44亿欧元。截至2026年11月29日，SAP SE 向美国证券交易委员会提交的 Form 6-K 及第三季度披露材料记录了其云转型进展和100亿欧元的股票回购计划。
@@ -131,3 +133,6 @@ SAP 于2026年1月宣布一项最高达100亿欧元的股票回购计划，实�
 ## 引用本页
 
 Mimirwiki. "SAP." 版本 4c2fa7bf, 2026-11-29. https://mimirwiki.com/zh/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/sap](https://mimirwiki.com/zh/wiki/sap)

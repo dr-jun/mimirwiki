@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/gptbot](https://mimirwiki.com/zh/wiki/gptbot)
+
 # GPTBot
 
 > 截至 2026 年底，GPTBot 通过 User-Agent 标识 GPTBot/1.4 (+https://openai.com/gptbot) 表明身份，并在 openai.com/gptbot.json 中公开可验证的出口 IPv4 前缀（截至 2026 年 9 月 22 日共 18 个 CIDR 地址块）。网站运营者可通过 robots.txt（RFC 9309）独立禁止 GPTBot 以阻止模型训练抓取，同时允许 OAI-SearchBot（39 个 IPv4 地址块）以保持在 ChatGPT 搜索结果中的可见性，并可配合新兴的 IETF AI Preferences（aipref）与 Web Bot Auth 加密签名标准进行管理。
@@ -142,3 +144,6 @@ GPTBot 对 robots.txt 的遵循受 IETF RFC 9309（机器人排除协议）规�
 ## 引用本页
 
 Mimirwiki. "GPTBot." 版本 1702107d, 2026-11-24. https://mimirwiki.com/zh/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/gptbot](https://mimirwiki.com/zh/wiki/gptbot)

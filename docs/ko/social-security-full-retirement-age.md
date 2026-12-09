@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/social-security-full-retirement-age](https://mimirwiki.com/ko/wiki/social-security-full-retirement-age)
+
 # 미국 사회보장연금 정상 수급 연령 (Social Security Full Retirement Age)
 
 > 미국 연방법(42 U.S.C. §416)과 연방규정(20 CFR §404.409)에 따라 정상 수급 연령은 1938년 이전 출생자 65세에서 점진적으로 상향되어 1960년 이후 출생자는 67세다. 62세부터 조기 청구하면 월 지급액이 줄어들고, 정상 수급 연령 이후 청구를 미루면 70세까지 지급액이 늘어난다. 2026년 11월 20일 서명된 Claiming Age Clarity Act(H.R. 5284)는 법정 연령 수치는 유지하되 사회보장국(SSA) 공식 자료의 'full retirement age' 표기를 'standard monthly benefit age'로 바꾸도록 규정했다.
@@ -119,3 +121,6 @@ H.R. 5284 제2조에 따라 법률 제정일로부터 12개월 뒤 또는 2027�
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 사회보장연금 정상 수급 연령 (Social Security Full Retirement Age)." 버전 1298c064, 2026-11-29. https://mimirwiki.com/ko/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/social-security-full-retirement-age](https://mimirwiki.com/ko/wiki/social-security-full-retirement-age)

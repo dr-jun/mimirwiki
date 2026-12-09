@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-statutory-retirement-age](https://mimirwiki.com/it/wiki/korea-statutory-retirement-age)
+
 # Età pensionabile legale in Corea del Sud
 
 > In Corea del Sud l’articolo 19 della legge sull’occupazione dei lavoratori anziani fissa a 60 anni l’età minima per il pensionamento obbligatorio. La proposta di legge n. 2223544, presentata il 3 dicembre 2026 e in attesa di esame parlamentare, prevede in linea di principio la riassunzione obbligatoria dal 2028 al 2037 e l’aumento graduale della soglia a 65 anni tra il 2029 e il 2037.
@@ -131,3 +133,6 @@ Secondo la proposta, il datore di lavoro deve comunicare per iscritto il motivo 
 ## Cita questa pagina
 
 Mimirwiki. "Età pensionabile legale in Corea del Sud." Versione 5c224b9a, 2026-12-04. https://mimirwiki.com/it/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-statutory-retirement-age](https://mimirwiki.com/it/wiki/korea-statutory-retirement-age)

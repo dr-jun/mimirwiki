@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/zh/wiki/korea-next-generation-launch-vehicle)
+
 # 韩国下一代运载火箭（KSLV-III）
 
 > KSLV-III是韩国于2023至2032年实施的运载火箭研制计划，由韩国宇宙航空厅和韩国航空宇宙研究院牵头，韩华航空航天负责系统集成。该计划已改用配备80吨级甲烷发动机的可重复使用方案，目标是实现超过10吨的近地轨道运载能力，并在2032年前后按计划发射一台1.8吨级月球着陆器。
@@ -125,3 +127,6 @@ KSLV-III设计全长约70米、直径4.2米，第一级配备9台80吨级燃气�
 ## 引用本页
 
 Mimirwiki. "韩国下一代运载火箭（KSLV-III）." 版本 eb76c06a, 2026-12-07. https://mimirwiki.com/zh/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/zh/wiki/korea-next-generation-launch-vehicle)

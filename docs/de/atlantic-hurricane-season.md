@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/atlantic-hurricane-season](https://mimirwiki.com/de/wiki/atlantic-hurricane-season)
+
 # Atlantische Hurrikansaison
 
 > Die Atlantische Hurrikansaison dauert offiziell vom 1. Juni bis zum 30. November und umfasst laut NOAA-Klimatologie im Durchschnitt 14 benannte Stürme, 7 Hurrikane und 3 schwere Hurrikane. Beeinflusst durch einen sehr starken El Niño endete die Atlantiksaison 2026 am 30. November 2026 unter dem Durchschnitt mit 10 benannten Stürmen und 1 Hurrikan (dem schweren Hurrikan Isaias mit 120 mph Spitzenwind), verglichen mit der August-Prognose der NOAA von 7 bis 13 benannten Stürmen.
@@ -123,3 +125,6 @@ Nach dem Saisonende am 30. November veröffentlicht das National Hurricane Cente
 ## Diese Seite zitieren
 
 Mimirwiki. "Atlantische Hurrikansaison." Version d42e6fea, 2026-12-01. https://mimirwiki.com/de/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/atlantic-hurricane-season](https://mimirwiki.com/de/wiki/atlantic-hurricane-season)

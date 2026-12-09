@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/grok-bot](https://mimirwiki.com/de/wiki/grok-bot)
+
 # Grok Bot
 
 > In Grok Bot 1.4.0 (veröffentlicht am 30. November 2026) führte Grok Ereignistrigger und Filter ein, sodass Routinen sofort starten können, wenn eine E-Mail, eine Slack-Nachricht, eine GitHub-Aktualisierung oder ein Webhook eintrifft, statt nach festem Zeitplan abzufragen. Version 1.6.0 folgte am 1. Dezember 2026 mit Verbesserungen bei Routinen und Sprachanrufen, während Medienberichte auf eine schrittweise Einführung der Ereignistrigger ab zunächst 10% der Nutzer hinwiesen. Die offizielle Dokumentation führt unterstützte App-Trigger auf und vermerkt, dass Slack-Direktnachrichten keine Soforttrigger auslösen können und stattdessen Intervallprüfungen nutzen. Der Abschluss des vollständigen Rollouts und die Verfügbarkeit je Tarif sind noch unbestätigt.
@@ -124,3 +126,6 @@ Medienberichte vom 1. Dezember 2026 gaben an, dass die Einführung der Ereignist
 ## Diese Seite zitieren
 
 Mimirwiki. "Grok Bot." Version 701b4cc7, 2026-12-02. https://mimirwiki.com/de/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/grok-bot](https://mimirwiki.com/de/wiki/grok-bot)

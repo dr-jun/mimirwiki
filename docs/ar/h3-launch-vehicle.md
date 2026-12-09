@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/h3-launch-vehicle](https://mimirwiki.com/ar/wiki/h3-launch-vehicle)
+
 # صاروخ الإطلاق H3
 
 > صاروخ الإطلاق H3 هو الصاروخ المداري الياباني الرائد ذو المرحلتين والوقود السائل، والمطوَّر بشكل مشترك من قبل JAXA وميتسوبيشي للصناعات الثقيلة (MHI) ليخلف H-IIA وH-IIB. وفي 20 نوفمبر 2026، اتفقت JAXA وMHI على نقل المسؤولية القانونية لمشغِّل الإطلاق لصواريخ H3-22 المزودة بمحركات LE-9 Type 1A إلى MHI بدءًا من الرحلة الحادية عشرة، المقررة في 11 يناير 2027.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "صاروخ الإطلاق H3." الإصدار c3bc80b4, 2026-11-27. https://mimirwiki.com/ar/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/h3-launch-vehicle](https://mimirwiki.com/ar/wiki/h3-launch-vehicle)

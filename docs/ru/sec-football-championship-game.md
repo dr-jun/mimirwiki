@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/sec-football-championship-game](https://mimirwiki.com/ru/wiki/sec-football-championship-game)
+
 # Матч за чемпионский титул SEC по американскому футболу
 
 > Ежегодный матч за чемпионский титул Юго-Восточной конференции проводился с 1992 по 2026 год. 9 ноября 2026 года SEC объявила, что 35-й матч станет последним в связи с расширением плей-офф студенческого американского футбола (College Football Playoff, CFP) до 24 команд. В финальном матче 5 декабря 2026 года на стадионе «Мерседес-Бенц Стэдиум» в Атланте «Джорджия», занимавшая первое место в рейтинге, победила «Техас», занимавший третье место, и завоевала третий подряд титул SEC.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Матч за чемпионский титул SEC по американскому футболу." Версия 0b4a7bdf, 2026-12-06. https://mimirwiki.com/ru/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/sec-football-championship-game](https://mimirwiki.com/ru/wiki/sec-football-championship-game)

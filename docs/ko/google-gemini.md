@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/google-gemini](https://mimirwiki.com/ko/wiki/google-gemini)
+
 # 구글 제미나이 (Google Gemini)
 
 > 구글 딥마인드가 개발한 구글 제미나이는 소비자용 구글 원 AI 구독, 기업용 구글 워크스페이스 및 개발자 API 플랫폼(구글 AI 스튜디오)을 아우르는 멀티모달 AI 제품군이다. 2026년 11월 기준 제미나이 4(Carbon·Neon·Argon·Hydrogen)는 100만 토큰 컨텍스트를 지원하며, 2026년 11월 24일 골든스테이트 구단·체이스 센터와의 기업·팬 경험 협력 확대가 발표됐다.
@@ -176,3 +178,6 @@ API 속도 제한은 API 키 단위가 아니라 구글 클라우드 프로젝�
 ## 이 문서 인용하기
 
 Mimirwiki. "구글 제미나이 (Google Gemini)." 버전 f0457be0, 2026-11-30. https://mimirwiki.com/ko/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/google-gemini](https://mimirwiki.com/ko/wiki/google-gemini)

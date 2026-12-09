@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dallas-mavericks](https://mimirwiki.com/ko/wiki/dallas-mavericks)
+
 # 댈러스 매버릭스 (Dallas Mavericks)
 
 > 댈러스 매버릭스는 댈러스를 연고로 하는 NBA 서부 콘퍼런스 구단(2026-11-25 기준 11승 7패)이다. 2026-11-24 쿠퍼 플래그의 24득점 12어시스트에 힘입어 덴버 너기츠를 120-101로 이기며 4연승과 NBA 컵 서부 A조 3승 무패를 기록했다.
@@ -130,3 +132,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "댈러스 매버릭스 (Dallas Mavericks)." 버전 9ccde452, 2026-11-25. https://mimirwiki.com/ko/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dallas-mavericks](https://mimirwiki.com/ko/wiki/dallas-mavericks)

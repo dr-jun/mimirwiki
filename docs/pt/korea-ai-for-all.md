@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-ai-for-all](https://mimirwiki.com/pt/wiki/korea-ai-for-all)
+
 # IA para Todos da Coreia do Sul
 
 > IA para Todos da Coreia do Sul (모두의 AI) é um programa do MSIT e da NIPA para ampliar o acesso público a chatbots de IA domésticos e agentes públicos de IA. Em 28 de agosto de 2026, o MSIT selecionou os consórcios SKT, Kakao e KT (apoiados com 512 GPUs B200 em 2026) e, em 30 de novembro de 2026, anunciou um MOU com a KORAIL e as três operadoras para reserva de passagens de trem por chat e voz.
@@ -119,3 +121,6 @@ A iniciativa apoia chatbots de IA domésticos de uso geral, agentes públicos de
 ## Citar esta página
 
 Mimirwiki. "IA para Todos da Coreia do Sul." Versão 7b534f4a, 2026-12-01. https://mimirwiki.com/pt/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-ai-for-all](https://mimirwiki.com/pt/wiki/korea-ai-for-all)

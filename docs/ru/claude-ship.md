@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-ship
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/claude-ship](https://mimirwiki.com/ru/wiki/claude-ship)
+
 # Claude Ship
 
 > Claude Ship  -  набор Anthropic из трёх агентов для запросов на слияние на GitHub, доступный для планов Claude Team и Enterprise: Code Review (общедоступен), PR Steward (публичная бета) и Claude Approvals (публичная бета). Анонсирован 2026-11-23, он автоматизирует результаты код-ревью, коммиты с исправлениями и проверки утверждения по политикам, оставляя обеспечение правил слияния настройкам репозитория и правилам GitHub.
@@ -140,3 +142,6 @@ Claude Ship включает Code Review (общедоступен), PR Steward 
 ## Цитировать эту страницу
 
 Mimirwiki. "Claude Ship." Версия 6ad69bea, 2026-11-24. https://mimirwiki.com/ru/wiki/claude-ship
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/claude-ship](https://mimirwiki.com/ru/wiki/claude-ship)

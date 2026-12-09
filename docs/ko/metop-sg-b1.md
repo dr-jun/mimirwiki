@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/metop-sg-b1](https://mimirwiki.com/ko/wiki/metop-sg-b1)
+
 # 메톱 2세대 B1
 
 > 메톱 2세대 B1(Metop-SG B1)은 ESA와 EUMETSAT의 극궤도 기상위성 2세대(EPS-SG) 프로그램에 속한 유럽 기상위성으로 에어버스 디펜스 앤 스페이스가 제작했다. 바람·강수·토양 수분·빙운·해빙을 관측하는 5종 장비를 탑재해 메톱 2세대 A1을 보완하며, 2026년 12월 17일 쿠루에서 아리안 62(VA272)로 발사될 예정이다.
@@ -122,3 +124,6 @@ EUMETSAT에 따르면 극궤도 메톱 위성은 정지궤도 위성보다 약 4
 ## 이 문서 인용하기
 
 Mimirwiki. "메톱 2세대 B1." 버전 7c2b6857, 2026-12-03. https://mimirwiki.com/ko/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/metop-sg-b1](https://mimirwiki.com/ko/wiki/metop-sg-b1)

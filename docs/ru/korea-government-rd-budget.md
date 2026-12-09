@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-government-rd-budget](https://mimirwiki.com/ru/wiki/korea-government-rd-budget)
+
 # Государственный бюджет Республики Корея на научные исследования и разработки
 
 > Государственный бюджет Республики Корея на НИОКР определяет ежегодное финансирование исследований и разработок по всем министерствам. 2 декабря 2026 года Национальное собрание утвердило на 2027 год 39,4 трлн вон, на 11,0 % больше, чем в 2026 году. Из этой суммы 33,7 трлн вон приходится на основные НИОКР и 5,7 трлн вон на общие НИОКР. Собственный бюджет Министерства науки и информационно-коммуникационных технологий составляет 29,73 трлн вон и учитывается отдельно.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Государственный бюджет Республики Корея на научные исследования и разработки." Версия 97d3006a, 2026-12-03. https://mimirwiki.com/ru/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-government-rd-budget](https://mimirwiki.com/ru/wiki/korea-government-rd-budget)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-statutory-retirement-age](https://mimirwiki.com/de/wiki/korea-statutory-retirement-age)
+
 # Gesetzliches Mindestruhestandsalter in Südkorea
 
 > Nach Artikel 19 des Älterenbeschäftigungsgesetzes beträgt das betriebliche Ruhestandsalter in Südkorea derzeit mindestens 60 Jahre. Der am 3. Dezember 2026 eingebrachte Gesetzentwurf Nr. 2223544 sieht eine grundsätzliche Pflicht zur Wiederbeschäftigung von 2028 bis 2037 und eine schrittweise Anhebung des Mindestalters auf 65 Jahre zwischen 2029 und 2037 vor. Die parlamentarische Beratung steht noch aus.
@@ -131,3 +133,6 @@ Nach dem Entwurf müssen Arbeitgeber die Betroffenen mindestens 30 Tage vor dem 
 ## Diese Seite zitieren
 
 Mimirwiki. "Gesetzliches Mindestruhestandsalter in Südkorea." Version 2cb6b941, 2026-12-04. https://mimirwiki.com/de/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-statutory-retirement-age](https://mimirwiki.com/de/wiki/korea-statutory-retirement-age)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mfds-gift-fast-track](https://mimirwiki.com/ar/wiki/mfds-gift-fast-track)
+
 # برنامج المسار السريع GIFT التابع لوزارة سلامة الغذاء والدواء الكورية
 
 > أطلقت وزارة سلامة الغذاء والدواء في كوريا الجنوبية برنامج GIFT في سبتمبر 2022 لتقليص مدة مراجعة العلاجات المبتكرة للأمراض الخطيرة أو النادرة أو التي لا تتوافر لها خيارات علاجية كافية. والإدراج في البرنامج شرط مستقل عن ترخيص التسويق. ووفقًا لموجز أداء البرنامج خلال أربع سنوات، المنشور في أواخر نوفمبر وفي ديسمبر 2026، اعتُمد 62 دواءً حتى سبتمبر 2026، منها 84% لأمراض خطيرة أو نادرة، بمتوسط مراجعة بلغ 66 يوم عمل.
@@ -130,3 +132,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "برنامج المسار السريع GIFT التابع لوزارة سلامة الغذاء والدواء الكورية." الإصدار 3953b7dd, 2026-12-06. https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mfds-gift-fast-track](https://mimirwiki.com/ar/wiki/mfds-gift-fast-track)

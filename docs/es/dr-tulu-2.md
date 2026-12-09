@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dr-tulu-2
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/dr-tulu-2](https://mimirwiki.com/es/wiki/dr-tulu-2)
+
 # DR Tulu 2
 
 > Anunciado el 1 de diciembre de 2026, DR Tulu 2 combina el modelo de 4000 millones de parámetros DR-Tulu2-4B (postentrenado directamente desde Qwen3.5-4B mediante aprendizaje por refuerzo sin ajuste fino supervisado ni destilación) con DR-Anything, un marco independiente que construye entornos locales de búsqueda simulados. Ai2 publicó los pesos bajo licencia Apache 2.0, el código de entrenamiento y evaluación en GitHub, un informe técnico y tres conjuntos de datos de dominio bajo licencia ODC-By (web general, ciencia y finanzas). Ai2 reportó puntuaciones de vanguardia entre los agentes abiertos de DR comparados en 9 de 10 benchmarks y ninguna brecha observada entre simulación y realidad.
@@ -123,3 +125,6 @@ Los pesos del modelo DR-Tulu2-4B y el repositorio de GitHub están bajo licencia
 ## Citar esta página
 
 Mimirwiki. "DR Tulu 2." Versión b98642e1, 2026-12-02. https://mimirwiki.com/es/wiki/dr-tulu-2
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/dr-tulu-2](https://mimirwiki.com/es/wiki/dr-tulu-2)

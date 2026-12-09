@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/cemdisiran](https://mimirwiki.com/fr/wiki/cemdisiran)
+
 # Cemdisiran (Livsayis)
 
 > Le 18 novembre 2026, la Food and Drug Administration (FDA) des États-Unis a autorisé Livsayis (cemdisiran, NDA 221251) après examen prioritaire pour traiter la myasthénie généralisée chez l’adulte porteur d’anticorps dirigés contre le récepteur de l’acétylcholine (AChR). Il s’agit du premier traitement par siRNA autorisé par la FDA pour cette indication et du septième médicament autorisé par la FDA issu de la plateforme d’interférence par l’ARN d’Alnylam. Dans l’essai de phase 3 NIMBLE (NCT05070858), le cemdisiran en monothérapie à 600 mg toutes les 12 semaines a réduit le score total MG-ADL de 2,3 points de plus que le placebo à la semaine 24 (p = 0,0005). L’inhibition du complément augmente la sensibilité à Neisseria meningitidis. Livsayis fait donc l’objet d’un avertissement encadré pour les infections graves à méningocoque et sa délivrance est réservée au programme Livsayis REMS.
@@ -139,3 +141,6 @@ Alnylam Pharmaceuticals a découvert le cemdisiran et l’a fait entrer en phase
 ## Citer cette page
 
 Mimirwiki. "Cemdisiran (Livsayis)." Version fdb2d9af, 2026-11-25. https://mimirwiki.com/fr/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/cemdisiran](https://mimirwiki.com/fr/wiki/cemdisiran)

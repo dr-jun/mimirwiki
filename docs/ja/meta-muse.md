@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/meta-muse](https://mimirwiki.com/ja/wiki/meta-muse)
+
 # Meta Muse
 
 > Meta Museは、MetaのMuse Sparkモデルを搭載し、接続先のアプリ、ウェブサイト、Walmartなどの小売事業者のゲートウェイを通じて、ユーザーが承認した作業を実行する個人向けAIエージェントである。2026年9月に米国、同年11月に英国で提供が始まり、12月7日にはEUで18歳以上を対象に提供が始まった。iOS、Android、muse.ai、WhatsAppで利用でき、無料で使えるほか、任意で有料プランに加入できる。
@@ -133,3 +135,6 @@ Museはユーザーの買い物リストや指示をWalmart Agent Gatewayに伝�
 ## このページを引用する
 
 Mimirwiki. "Meta Muse." 版 9138af90, 2026-12-08. https://mimirwiki.com/ja/wiki/meta-muse
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/meta-muse](https://mimirwiki.com/ja/wiki/meta-muse)

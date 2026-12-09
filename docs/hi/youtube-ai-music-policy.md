@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/youtube-ai-music-policy](https://mimirwiki.com/hi/wiki/youtube-ai-music-policy)
+
 # YouTube की एआई संगीत नीति
 
 > YouTube की एआई संगीत नीति में मुख्य रूप से जनरेटिव एआई से बने ट्रैक के लिए लेबल, संगीत सदस्यता से भुगतान के नियम और भाग लेने वाले कलाकारों के लिए गायन स्वर की समानता का पता लगाने की वैकल्पिक सुविधा शामिल हैं। 14 अक्टूबर 2026 को प्लेयर में एआई संगीत लेबल लागू करने की शुरुआत के बाद, YouTube ने 4 दिसंबर 2026 को घोषणा की कि वह पूरी तरह एआई से बने ट्रैक को संगीत सदस्यता से मिलने वाले भुगतान से बाहर कर रहा है, गायन स्वर की समानता का पता लगाने की सुविधा शुरू कर रहा है और सिफारिशों में इंसानों के बनाए संगीत को प्राथमिकता दे रहा है।
@@ -121,3 +123,6 @@ YouTube की 4 दिसंबर 2026 की घोषणा विशेष 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "YouTube की एआई संगीत नीति." संस्करण 11d38260, 2026-12-06. https://mimirwiki.com/hi/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/youtube-ai-music-policy](https://mimirwiki.com/hi/wiki/youtube-ai-music-policy)

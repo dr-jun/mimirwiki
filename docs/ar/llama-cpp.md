@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/llama-cpp](https://mimirwiki.com/ar/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp محرك استدلال مفتوح المصدر بلغتي C وC++ تشرف عليه ggml-org لتشغيل نماذج اللغة الكبيرة محليًا على أجهزة المستهلكين ومحطات العمل. وفي 26 نوفمبر 2026، أصدرت ggml-org لوحة قياس AMD على Hugging Face تقيس PP512 لمعالجة الموجّه وTG128 لتوليد الرموز بشكل منفصل، بدءًا من عمق سياق صفري، عبر النماذج والإصدارات البنائية والتكميمات.
@@ -116,3 +118,6 @@ llama.cpp محرك استدلال مفتوح المصدر بلغتي C وC++ ت�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "llama.cpp." الإصدار 8b2550c9, 2026-11-28. https://mimirwiki.com/ar/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/llama-cpp](https://mimirwiki.com/ar/wiki/llama-cpp)

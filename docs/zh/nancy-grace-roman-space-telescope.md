@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/zh/wiki/nancy-grace-roman-space-telescope)
+
 # 南希·格雷斯·罗曼空间望远镜
 
 > 这座天文台以NASA首任天文学主管南希·格雷斯·罗曼博士命名。其宽视场仪器配备18块4K × 4K红外探测器，可绘制大范围天区图像，设计为每天生成1.4 TB可自由获取的数据。望远镜于2026年8月30日发射，随后进行了仪器调试。NASA与美国地球物理联合会（AGU）安排于2026年12月7日美国东部标准时间15:30，在旧金山举行的AGU年会上首次公开达到科学研究质量要求的图像，时间早于全面科学观测的启动。
@@ -113,3 +115,6 @@ NASA推出了“认领一个像素”活动，公众可以从罗曼首批发布�
 ## 引用本页
 
 Mimirwiki. "南希·格雷斯·罗曼空间望远镜." 版本 820cd468, 2026-12-07. https://mimirwiki.com/zh/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/zh/wiki/nancy-grace-roman-space-telescope)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/hi/wiki/canada-ai-compute-access-fund)
+
 # AI कंप्यूट एक्सेस फंड
 
 > कनाडा का AI कंप्यूट एक्सेस फंड, इनोवेशन, साइंस एंड इकोनॉमिक डेवलपमेंट कनाडा द्वारा चलाया जाने वाला संघीय कार्यक्रम है, जो AI उत्पाद विकसित करने वाले कनाडाई लघु और मध्यम उद्यमों की क्लाउड कंप्यूटिंग लागत को सब्सिडी देता है। 26 नवंबर 2026 को C$700 मिलियन के विस्तार के साथ यह C$1 अरब तक पहुँच गया है, और पात्र कंप्यूट लागत के 80% तक सॉवरेन कनाडाई प्रदाताओं के साथ तथा 50% तक अन्य कनाडा-आधारित प्रदाताओं के साथ कवर करता है।
@@ -116,3 +118,6 @@ C$700 मिलियन के विस्तार के साथ, कन�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "AI कंप्यूट एक्सेस फंड." संस्करण 46f5b10b, 2026-11-28. https://mimirwiki.com/hi/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/hi/wiki/canada-ai-compute-access-fund)

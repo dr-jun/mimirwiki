@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/playstation-plus](https://mimirwiki.com/zh/wiki/playstation-plus)
+
 # PlayStation Plus
 
 > PlayStation Plus 是索尼的三档游戏订阅服务（Essential、Extra、Premium）。所有档位的 2026年12月月度游戏为《托尼·霍克职业滑板3+4》、《龙珠 Xenoverse 2》和《Amnesia: The Bunker》，可领取时间为 2026年12月1日至 2027年1月4日；2026年11月的月度游戏可领取至 2026年11月30日。
@@ -113,3 +115,6 @@ PlayStation Plus 提供 Essential（在线多人游戏、月度游戏、100GB �
 ## 引用本页
 
 Mimirwiki. "PlayStation Plus." 版本 4a12f22a, 2026-11-25. https://mimirwiki.com/zh/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/playstation-plus](https://mimirwiki.com/zh/wiki/playstation-plus)

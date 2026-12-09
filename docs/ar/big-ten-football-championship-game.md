@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/big-ten-football-championship-game](https://mimirwiki.com/ar/wiki/big-ten-football-championship-game)
+
 # مباراة بطولة بيغ تن لكرة القدم الأمريكية
 
 > مباراة بطولة بيغ تن لكرة القدم الأمريكية هي مباراة اللقب السنوية للمؤتمر، وتُقام على ملعب لوكاس أويل في إنديانابوليس منذ عام 2011. وبعد توسيع التصفيات النهائية لكرة القدم الأمريكية الجامعية، أعلن المؤتمر أن مباراة 5 ديسمبر 2026 بين إنديانا المتصدر وجامعة كاليفورنيا في لوس أنجلوس (UCLA) صاحبة المركز الثاني ستكون النسخة السادسة عشرة والأخيرة. ويحصل الفائز على كأس أموس ألونزو ستاغ ويتأهل تلقائيًا إلى التصفيات.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مباراة بطولة بيغ تن لكرة القدم الأمريكية." الإصدار 68151ff7, 2026-12-04. https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/big-ten-football-championship-game](https://mimirwiki.com/ar/wiki/big-ten-football-championship-game)

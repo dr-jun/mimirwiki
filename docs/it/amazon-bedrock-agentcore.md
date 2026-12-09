@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/it/wiki/amazon-bedrock-agentcore)
+
 # Amazon Bedrock AgentCore
 
 > Amazon Bedrock AgentCore è una piattaforma gestita da AWS che offre un ambiente di esecuzione, applicazione delle policy, osservabilità e valutazione per gli agenti di IA. Il 12 novembre 2026 il runtime di nuova generazione è diventato quello predefinito. Il 1º dicembre, a re:Invent 2026, AWS ha annunciato la visibilità dei costi per singolo agente e per flotta, valutazioni a costi inferiori e l’integrazione di controlli di sicurezza di terze parti in AgentCore Policy. Secondo la documentazione tariffaria di AWS, le funzionalità operative di AgentCore e l’inferenza dei modelli fondazionali sono fatturate separatamente.
@@ -115,3 +117,6 @@ La disponibilità e i risparmi effettivi per i clienti variano in base alla regi
 ## Cita questa pagina
 
 Mimirwiki. "Amazon Bedrock AgentCore." Versione ac8bce49, 2026-12-05. https://mimirwiki.com/it/wiki/amazon-bedrock-agentcore
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/it/wiki/amazon-bedrock-agentcore)

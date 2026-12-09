@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/legged-robots](https://mimirwiki.com/wiki/legged-robots)
+
 # Legged Robots
 
 > Legged robots are mobile robots that move using articulated legs, including bipedal humanoids, quadrupeds, and wheel-legged hybrids. On November 30, 2026, China's MOFCOM and Customs issued Announcement No. 63 (effective December 29, 2026) imposing dual-use export controls on high-spec legged and wheel-legged robots (2B905.a), high-torque integrated joints (2B905.b), and specialized software and technologies (2D905, 2E905), while exempting non-reconfigurable single- and two-legged robots from 2B905.a.
@@ -118,3 +120,6 @@ Issued on November 30, 2026 by China's Ministry of Commerce and General Administ
 ## Cite this page
 
 Mimirwiki. "Legged Robots." Version be0de63b, 2026-12-01. https://mimirwiki.com/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/wiki/legged-robots](https://mimirwiki.com/wiki/legged-robots)

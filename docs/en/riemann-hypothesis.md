@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/riemann-hypothesis](https://mimirwiki.com/wiki/riemann-hypothesis)
+
 # Riemann Hypothesis
 
 > On November 20, 2026, Anthropic mathematician Levent Alpoge released a complete formal proof of the Riemann Hypothesis and the Generalized Riemann Hypothesis (GRH) for Dirichlet L-functions as a 17-million-line Lean 4 library (175,187 modules on Lean v4.33.1 and Mathlib v4.33.1), developed over six weeks with Claude AI using iterated theta lifts across definite unitary groups of length proportional to sqrt(X). On November 21-22, 2026, the Lean FRO, the Mathlib Initiative, and MIT mathematician Andrew Sutherland certified that the library compiles cleanly, uses only the three standard Lean axioms, matches Mathlib's exact RiemannHypothesis statement, and passes independent proof kernels (nanoda, con-leche, con-ron, and lean4lean), while a separate non-AI preprint by Alessandro Masullo had gaps identified within eight hours.
@@ -144,3 +146,6 @@ On November 20, 2026, Stanford professor Ravi Vakil posted a mid-revision manusc
 ## Cite this page
 
 Mimirwiki. "Riemann Hypothesis." Version 03fd6d9e, 2026-11-24. https://mimirwiki.com/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/wiki/riemann-hypothesis](https://mimirwiki.com/wiki/riemann-hypothesis)

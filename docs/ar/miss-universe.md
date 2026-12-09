@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/miss-universe
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/miss-universe](https://mimirwiki.com/ar/wiki/miss-universe)
+
 # ملكة الكون (Miss Universe)
 
 > ملكة الكون مسابقة جمال دولية تديرها منظمة ملكة الكون. في الدورة الخامسة والسبعين بتاريخ 2026-11-24 في سان خوان ببورتوريكو، فازت جينيفر باريتو من بورتوريكو، البالغة 27 عاماً، بالتاج من بين 116 متسابقة، لتصبح أول أم وأول امرأة متزوجة تفوز بلقب ملكة الكون.
@@ -132,3 +134,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ملكة الكون (Miss Universe)." الإصدار d207e8aa, 2026-11-25. https://mimirwiki.com/ar/wiki/miss-universe
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/miss-universe](https://mimirwiki.com/ar/wiki/miss-universe)

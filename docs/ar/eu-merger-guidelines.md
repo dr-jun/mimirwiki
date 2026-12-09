@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-merger-guidelines](https://mimirwiki.com/ar/wiki/eu-merger-guidelines)
+
 # المبادئ التوجيهية للاتحاد الأوروبي بشأن عمليات الاندماج
 
 > في 7 ديسمبر 2026، اعتمدت المفوضية الأوروبية مبادئ توجيهية موحّدة جديدة بشأن عمليات الاندماج (C(2026) 8802 final)، في ختام مراجعة استغرقت 20 شهرًا. وتحلّ محل المبادئ التوجيهية للاندماجات الأفقية لعام 2004 وغير الأفقية لعام 2008، وتسري على العمليات المُخطَر بها اعتبارًا من 1 يناير 2027. وتحدّث، في جميع القطاعات الاقتصادية، طريقة تقييم المفوضية للقوة السوقية ومزايا الحجم ومكاسب الكفاءة والمنافسة المحتملة، وكيفية استنادها إلى اجتهادات محكمة العدل للاتحاد الأوروبي.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "المبادئ التوجيهية للاتحاد الأوروبي بشأن عمليات الاندماج." الإصدار e30174f4, 2026-12-07. https://mimirwiki.com/ar/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-merger-guidelines](https://mimirwiki.com/ar/wiki/eu-merger-guidelines)

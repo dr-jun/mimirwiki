@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/rokits](https://mimirwiki.com/ar/wiki/rokits)
+
 # ROKITS
 
 > ROKITS حمولة تصوير واسعة المجال لرصد طقس الفضاء، طورها المعهد الكوري لعلوم الفلك والفضاء (KASI) وأُطلقت على متن CAS500-3 في الرحلة الرابعة لصاروخ نوري في 27 نوفمبر 2025. تستخدم ثلاث عدسات للرصد في نطاق الضوء المرئي (557.7 نانومتر، و630.0 نانومتر، ونطاق مرئي عريض) بمجال رؤية يبلغ 90 درجة، وتلتقط صورًا ثنائية الأبعاد يزيد عرضها على 700 كيلومتر بدقة مكانية تقارب 200 متر. وفي 3 ديسمبر 2026، نشر المعهد نتائج عام من رصد الشفق القطبي وأكد تمديد المهمة حتى مايو 2028.
@@ -121,3 +123,6 @@ ROKITS (نظام اختبار التصوير لجمهورية كوريا) كام
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ROKITS." الإصدار f80ff2d7, 2026-12-06. https://mimirwiki.com/ar/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/rokits](https://mimirwiki.com/ar/wiki/rokits)

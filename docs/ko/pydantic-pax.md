@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pydantic-pax
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/pydantic-pax](https://mimirwiki.com/ko/wiki/pydantic-pax)
+
 # 파이댄틱 팍스 (Pydantic Pax)
 
 > 파이댄틱 팍스(Pydantic Pax)는 2026년 11월 25일 공개된 베타 Pydantic AI Harness SDK 기반의 공식 터미널 코딩 에이전트다. 파일·셸 작업공간을 다루는 Coder 번들과 샌드박스, MCP, Logfire 추적을 모듈형 플러그인으로 조합하며 사용자 정의 에이전트 로딩과 모델 전환을 지원한다.
@@ -115,3 +117,6 @@ Python 3.11 이상과 `uv` 환경에서 `uvx pydantic-ai-pax`로 바로 실행�
 ## 이 문서 인용하기
 
 Mimirwiki. "파이댄틱 팍스 (Pydantic Pax)." 버전 ecf70446, 2026-11-28. https://mimirwiki.com/ko/wiki/pydantic-pax
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/pydantic-pax](https://mimirwiki.com/ko/wiki/pydantic-pax)

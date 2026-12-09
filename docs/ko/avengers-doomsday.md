@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/avengers-doomsday](https://mimirwiki.com/ko/wiki/avengers-doomsday)
+
 # 어벤져스: 둠스데이
 
 > 앤서니 루소(Anthony Russo)와 조 루소(Joe Russo) 형제가 연출하고 스티븐 맥필리(Stephen McFeely)와 마이클 월드론(Michael Waldron)이 각본을 맡은 어벤져스: 둠스데이는 미국 관람등급 PG-13을 받았으며 세 개의 서로 다른 우주에서 온 영웅들이 존립적 위협에 맞서는 내용을 다룬다. 마블 스튜디오는 2025년 3월 26일 제작 개시와 초기 출연진을 공개했고, 2026년 9월 25일 어벤져스: 엔드게임 재상영에서 선공개 영상을 선보인 데 이어 11월 23일 새 공식 예고편과 디즈니플러스(Disney+) 앱 내 영화 예매 기능을 출시했다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "어벤져스: 둠스데이." 버전 498207b3, 2026-12-02. https://mimirwiki.com/ko/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/avengers-doomsday](https://mimirwiki.com/ko/wiki/avengers-doomsday)

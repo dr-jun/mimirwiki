@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ja/wiki/shodo-japanese-calligraphy)
+
 # 書道（日本の書）
 
 > 書道は、筆・墨・硯・紙を用いて漢字や仮名を書く日本の伝統芸術・文化習慣で、篆刻も含む。書き初めや手紙、芳名帳への記帳など、日常生活や儀礼に根ざしている。2026年12月1日、「書道」（提案番号02263）はユネスコの「人類の無形文化遺産の代表的な一覧表」に日本で24件目として記載された。
@@ -121,3 +123,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "書道（日本の書）." 版 859422a5, 2026-12-05. https://mimirwiki.com/ja/wiki/shodo-japanese-calligraphy
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ja/wiki/shodo-japanese-calligraphy)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/jensen-huang
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/jensen-huang](https://mimirwiki.com/ja/wiki/jensen-huang)
+
 # ジェンスン・フアン
 
 > フアンは創業以来NVIDIAを率い、グラフィックスプロセッサからAIデータセンター向けハードウェアやCUDAソフトウェアへと事業を拡大した。2026年11月12日にCEOを辞任し、同月23日に取締役会の全会一致で復帰した。12月初旬には米議会で輸出管理の監督に関して証言した。12月3日の上院銀行委員会公聴会では唯一の証人を務め、翌4日には下院の両委員長が、1日に行われた非公開の宣誓聴取の逐語記録253ページを公開した。
@@ -118,3 +120,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ジェンスン・フアン." 版 3cbf708c, 2026-12-07. https://mimirwiki.com/ja/wiki/jensen-huang
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/jensen-huang](https://mimirwiki.com/ja/wiki/jensen-huang)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ko/wiki/us-fda-food-recall-classification)
+
 # 미국 FDA 식품 회수 분류
 
 > 미국 FDA 식품 회수 분류는 21 CFR Part 7 Subpart C에 근거해 회수 제품을 Class I(심각한 건강 피해 또는 사망의 합리적 가능성), Class II(일시적·의학적 가역 피해 또는 심각한 피해 가능성 희박), Class III(건강 피해 가능성 낮음)으로 나누는 체계이다.
@@ -132,3 +134,6 @@ Class I은 심각한 건강 피해 또는 사망의 합리적 가능성이 있�
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 FDA 식품 회수 분류." 버전 317e08b4, 2026-12-07. https://mimirwiki.com/ko/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ko/wiki/us-fda-food-recall-classification)

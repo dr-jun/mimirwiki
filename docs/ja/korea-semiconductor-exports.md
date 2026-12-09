@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-semiconductor-exports](https://mimirwiki.com/ja/wiki/korea-semiconductor-exports)
+
 # 韓国半導体輸出
 
 > 韓国の半導体輸出統計は、韓国関税庁の10日ごと・20日ごとの暫定集計およびMOTIRの月次暫定報告を通じて通関済み半導体の輸出を追跡する。2026年12月1日、MOTIRは2026年11月の半導体輸出が過去最高の629億8000万ドル（前年同月比+264.9%）となり、過去最高の月間総輸出1216億4000万ドルの過半（51.8%）を占め、2026年累計輸出が1兆518億ドルに達したと発表した。
@@ -122,3 +124,6 @@ MOTIRが2026年12月1日に公表した暫定値によると、2026年11月の�
 ## このページを引用する
 
 Mimirwiki. "韓国半導体輸出." 版 b3e73a7f, 2026-12-01. https://mimirwiki.com/ja/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-semiconductor-exports](https://mimirwiki.com/ja/wiki/korea-semiconductor-exports)

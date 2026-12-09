@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ko/wiki/polar-stratospheric-clouds)
+
 # 극 성층권 구름
 
 > 극 성층권 구름(PSCs)은 극지 겨울 성층권 고도 15~30 km에서 약 195 K 이하의 극저온 조건일 때 형성되는 구름이다. 과냉각 삼원 용액(STS) 액적, 질산삼수화물(NAT) 결정, 물 얼음 결정으로 구성된다. 얼음 극 성층권 구름(진주운)은 빛의 회절과 간섭으로 무지갯빛을 내며, 구름 입자 표면의 불균일 화학반응은 염소를 활성화해 성층권 오존 파괴를 촉진한다.
@@ -124,3 +126,6 @@ Spaceweather.com은 통상적인 북극 성층권 냉각 시기보다 이른 출
 ## 이 문서 인용하기
 
 Mimirwiki. "극 성층권 구름." 버전 1e36541c, 2026-12-07. https://mimirwiki.com/ko/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ko/wiki/polar-stratospheric-clouds)

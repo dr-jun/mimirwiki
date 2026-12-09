@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shenzhou-24
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/shenzhou-24](https://mimirwiki.com/ko/wiki/shenzhou-24)
+
 # 선저우 24호
 
 > 선저우 24호는 2026년 11월 25일 주취안에서 발사되어 탕훙보·우이와 톈궁 최초의 외국인 탑승자인 파키스탄 우주인 무함마드 지샨 알리를 톈궁 우주정거장으로 보낸 중국 유인 우주선이다. 5일 공동 실험과 11월 28일 교대 뒤 알리는 11월 30일 선저우 23호로 귀환했고, 주양주가 남아 탕훙보·우이와 1년 궤도 체류 시험을 수행한다.
@@ -121,3 +123,6 @@ CMSA는 5일간의 중·파키스탄 합동 비행 완료가 개발도상국을 
 ## 이 문서 인용하기
 
 Mimirwiki. "선저우 24호." 버전 62c2f608, 2026-12-01. https://mimirwiki.com/ko/wiki/shenzhou-24
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/shenzhou-24](https://mimirwiki.com/ko/wiki/shenzhou-24)

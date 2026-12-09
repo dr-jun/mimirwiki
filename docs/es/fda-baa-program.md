@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/fda-baa-program](https://mimirwiki.com/es/wiki/fda-baa-program)
+
 # Convocatoria amplia de la FDA (FDA Broad Agency Announcement)
 
 > La convocatoria amplia de la FDA permite adjudicar contratos de I+D a empresas, universidades e instituciones de investigación externas para realizar investigación básica y aplicada en ciencias regulatorias. Las propuestas se evalúan de forma competitiva mediante revisión por pares o evaluación científica conforme a FAR 35.016. La FDA programó la jornada informativa del ejercicio fiscal 2027 para el 8 de diciembre de 2026 a las 13:00 (EST), con el fin de presentar las prioridades de investigación de sus centros y explicar cómo solicitar los contratos.
@@ -124,3 +126,6 @@ FAR 35.016 limita las BAA a estudios científicos, investigación básica y apli
 ## Citar esta página
 
 Mimirwiki. "Convocatoria amplia de la FDA (FDA Broad Agency Announcement)." Versión 9b64c38d, 2026-12-08. https://mimirwiki.com/es/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/fda-baa-program](https://mimirwiki.com/es/wiki/fda-baa-program)

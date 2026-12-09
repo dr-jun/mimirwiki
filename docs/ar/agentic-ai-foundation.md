@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/agentic-ai-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/agentic-ai-foundation](https://mimirwiki.com/ar/wiki/agentic-ai-foundation)
+
 # مؤسسة وكلاء الذكاء الاصطناعي (AAIF)
 
 > مؤسسة وكلاء الذكاء الاصطناعي (AAIF) صندوق مخصص تابع لمؤسسة لينكس، أُنشئ في 9 ديسمبر 2025 للإشراف على البنية التحتية مفتوحة المصدر ومعايير التشغيل البيني لوكلاء الذكاء الاصطناعي. أُطلق بثلاث مساهمات تأسيسية: بروتوكول سياق النموذج (MCP) من Anthropic، وإطار الوكلاء goose من Block، وصيغة AGENTS.md من OpenAI. وفي عام 2026، انضم إليه بروتوكول Agent2Agent ‏(A2A) في 17 أغسطس، وقدّمت Anthropic إليه معيار Agent Skills في 22 أكتوبر.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤسسة وكلاء الذكاء الاصطناعي (AAIF)." الإصدار 7bb46fc6, 2026-12-04. https://mimirwiki.com/ar/wiki/agentic-ai-foundation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/agentic-ai-foundation](https://mimirwiki.com/ar/wiki/agentic-ai-foundation)

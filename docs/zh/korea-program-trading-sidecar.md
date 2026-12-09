@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-program-trading-sidecar](https://mimirwiki.com/zh/wiki/korea-program-trading-sidecar)
+
 # 韩国交易所程序化交易暂停机制（Sidecar）
 
 > 韩国交易所（KRX）的Sidecar在股指期货大幅波动时，暂停股票现货市场中相关方向的程序化交易申报的效力5分钟。KOSPI的触发条件是KOSPI 200期货涨跌幅达到5%并持续1分钟。KOSDAQ的触发条件是KOSDAQ 150期货涨跌幅达到6%，且KOSDAQ 150现货指数涨跌幅同时达到3%，两项条件持续1分钟。2026年12月4日，两个市场均触发了卖出侧Sidecar。
@@ -121,3 +123,6 @@ Sidecar仅暂停程序化交易申报的效力5分钟，以减轻期货市场波
 ## 引用本页
 
 Mimirwiki. "韩国交易所程序化交易暂停机制（Sidecar）." 版本 79e4dacb, 2026-12-05. https://mimirwiki.com/zh/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-program-trading-sidecar](https://mimirwiki.com/zh/wiki/korea-program-trading-sidecar)

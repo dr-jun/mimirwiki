@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/h3-launch-vehicle](https://mimirwiki.com/de/wiki/h3-launch-vehicle)
+
 # H3-Trägerrakete
 
 > Die H3-Trägerrakete ist die zweistufige, flüssigtreibstoffbetriebene Flaggschiff-Orbitalrakete Japans, die von JAXA und Mitsubishi Heavy Industries (MHI) als Nachfolger der H-IIA und H-IIB entwickelt wird. Am 20. November 2026 vereinbarten JAXA und MHI, die gesetzliche Verantwortung als Startbetreiber für H3-22-Raketen mit LE-9-Typ-1A-Triebwerken ab Flug 11 an MHI zu übertragen, der für den 11. Januar 2027 geplant ist.
@@ -123,3 +125,6 @@ Nein. Die erste Übergabe betrifft nur die H3-22-Konfiguration mit LE-9-Typ-1A-T
 ## Diese Seite zitieren
 
 Mimirwiki. "H3-Trägerrakete." Version 5954d4d2, 2026-11-27. https://mimirwiki.com/de/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/h3-launch-vehicle](https://mimirwiki.com/de/wiki/h3-launch-vehicle)

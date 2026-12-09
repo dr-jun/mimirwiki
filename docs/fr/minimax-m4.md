@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/minimax-m4](https://mimirwiki.com/fr/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4 est le modèle phare nativement multimodal à mélange d’experts (MoE) présenté par MiniMax le 3 décembre 2026. Il compte 2 740 milliards de paramètres, dont 66 milliards sont activés par jeton, et dispose d’une fenêtre de contexte d’un million de jetons. Il est conçu pour fonctionner sur diverses familles de puces avec des ressources de calcul limitées. Au 6 décembre 2026, il est accessible via l’API MiniMax (0,80 $ US en entrée et 3,10 $ US en sortie par million de jetons), M Plan et MiniMax Code. La publication de ses poids a été annoncée.
@@ -120,3 +122,6 @@ Non. Les résultats des 30 évaluations proviennent du rapport technique et du b
 ## Citer cette page
 
 Mimirwiki. "MiniMax M4." Version 35127057, 2026-12-06. https://mimirwiki.com/fr/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/minimax-m4](https://mimirwiki.com/fr/wiki/minimax-m4)

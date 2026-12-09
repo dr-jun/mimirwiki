@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/wiki/fcc-broadcast-license-renewal)
+
 # FCC broadcast license renewal
 
 > FCC broadcast license renewal is the U.S. statutory process under 47 U.S.C. 307 and 309(k) for extending radio and television station licenses for terms up to eight years. The FCC must grant renewal if the station served the public interest without serious statutory violations or a pattern of abuse. On November 25, 2026, a federal judge preliminarily enjoined the FCC from pursuing early renewal reviews of eight ABC stations.
@@ -123,3 +125,6 @@ U.S. District Judge Loren AliKhan denied the FCC's motion to dismiss and issued 
 ## Cite this page
 
 Mimirwiki. "FCC broadcast license renewal." Version e1715408, 2026-12-03. https://mimirwiki.com/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/wiki/fcc-broadcast-license-renewal)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets)
+
 # Шкала федерального подоходного налога с физических лиц в США
 
 > Каждая предельная ставка федерального подоходного налога США применяется только к части налогооблагаемого дохода в соответствующем диапазоне. 5 ноября 2026 года Налоговая служба США опубликовала документ Revenue Procedure 2026-35 об индексации на 2027 налоговый год. Декларации за этот год обычно подаются в 2028 году. Стандартный вычет увеличивается до 16 600 долларов для лиц, не состоящих в браке, 33 200 долларов для супругов, подающих совместную декларацию, и 24 925 долларов для глав домохозяйств. Верхняя ставка 37% применяется к доходу свыше 661 375 долларов для лиц, не состоящих в браке, и свыше 793 650 долларов при совместной подаче супругами.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Шкала федерального подоходного налога с физических лиц в США." Версия 0074fb66, 2026-12-09. https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets)

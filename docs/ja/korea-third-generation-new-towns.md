@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ja/wiki/korea-third-generation-new-towns)
+
 # 韓国の第3期新都市
 
 > 韓国の第3期新都市は、国土交通部と韓国土地住宅公社が公共住宅特別法に基づいて首都圏で開発する公共住宅地区である。主な地区は南楊州王宿、南楊州王宿2、河南校山、仁川桂陽、高陽昌陵、富川大壮。購入希望者は、全体の供給計画と、街区ごとの募集公告や入居予定を区別して確認する必要がある。
@@ -124,3 +126,6 @@ LH申込プラスの地域別供給計画には全体の日程が示される。
 ## このページを引用する
 
 Mimirwiki. "韓国の第3期新都市." 版 0debe3a8, 2026-12-03. https://mimirwiki.com/ja/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ja/wiki/korea-third-generation-new-towns)

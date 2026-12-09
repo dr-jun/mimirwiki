@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ja/wiki/deepseek-v4-1-flash)
+
 # DeepSeek-V4.1-Flash
 
 > DeepSeek-V4.1-Flashは、DeepSeekが2026年9月10日にMITライセンスで重みを公開したマルチモーダル混合エキスパート（MoE）モデルである。同年9月17日に技術報告書（arXiv:2609.19969）、10月17日に1017更新版が公開された。APIでのモデル名はdeepseek-flash。非対称の因果エンコーダー・デコーダー構成を採用し、基本パラメータ5520億（入力時に80億、出力時に160億が有効）とEngramパラメータ1960億の計7480億パラメータを持つ。コンテキストウィンドウは100万トークン。2026年12月3日、Axel Labsは24 GBのRTX 4090 1基と468.1 GiBのサーバーRAMを用いて1017版の重みで動作することを実演した。
@@ -118,3 +120,6 @@ DeepSeek-V4.1-Flash-1017は、2026年10月17日にHugging Faceで公開された
 ## このページを引用する
 
 Mimirwiki. "DeepSeek-V4.1-Flash." 版 5fb601d4, 2026-12-05. https://mimirwiki.com/ja/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ja/wiki/deepseek-v4-1-flash)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/fr/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # The Hunger Games: Sunrise on the Reaping
 
 > The Hunger Games: Sunrise on the Reaping est sorti dans les salles nord-américaines le 20 novembre 2026. Sixième film de la franchise et deuxième préquelle, il suit le jeune Haymitch Abernathy (Joseph Zada) lors de la 50e édition des Hunger Games, 24 ans avant la série originale. Il a réalisé une recette d'ouverture estimée à 120 millions de dollars en Amérique du Nord et à 225 millions de dollars dans le monde.
@@ -112,3 +114,6 @@ Oui. Il adapte le cinquième roman de Suzanne Collins sur les Hunger Games, Sunr
 ## Citer cette page
 
 Mimirwiki. "The Hunger Games: Sunrise on the Reaping." Version 3db296df, 2026-11-25. https://mimirwiki.com/fr/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/fr/wiki/the-hunger-games-sunrise-on-the-reaping)

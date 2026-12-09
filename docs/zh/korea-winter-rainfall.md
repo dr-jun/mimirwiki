@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-winter-rainfall](https://mimirwiki.com/zh/wiki/korea-winter-rainfall)
+
 # 韩国冬季降水
 
 > 韩国冬季既有降雨也有降雪。气温高于常年同期时，暖湿西南气流与北方冷空气交汇可引发强降雨。韩国气象厅于2026年12月4日预报，12月5日至8日全国有雨，江原道、全罗北道部分地区及济州岛部分山区累计雨量预计超过120毫米，韩国12月常年平均降水量为19.8至28.6毫米。
@@ -132,3 +134,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国冬季降水." 版本 a58ef5cf, 2026-12-04. https://mimirwiki.com/zh/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-winter-rainfall](https://mimirwiki.com/zh/wiki/korea-winter-rainfall)

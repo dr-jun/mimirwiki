@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/well-known-uri](https://mimirwiki.com/pt/wiki/well-known-uri)
+
 # URIs Well-Known
 
 > URIs Well-Known são Identificadores Uniformes de Recursos cujo caminho começa com /.well-known/ para metadados em toda a origem e descoberta de serviços. Especificados na RFC 8615 da IETF (maio de 2019), que torna obsoleta a RFC 5785, aplicam-se a HTTP, HTTPS, WS e WSS. A IANA mantém o registro sob a política de Especificação Necessária para sufixos como security.txt, acme-challenge e openid-configuration.
@@ -197,3 +199,6 @@ A especificação do llms.txt observa que a RFC 8615 restringe os URIs well-know
 ## Citar esta página
 
 Mimirwiki. "URIs Well-Known." Versão 5367be4f, 2026-11-23. https://mimirwiki.com/pt/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/well-known-uri](https://mimirwiki.com/pt/wiki/well-known-uri)

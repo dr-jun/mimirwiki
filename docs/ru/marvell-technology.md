@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/marvell-technology](https://mimirwiki.com/ru/wiki/marvell-technology)
+
 # Marvell Technology
 
 > Marvell Technology, Inc. (NASDAQ: MRVL) – американский разработчик полупроводников для центров обработки данных, сетей и систем передачи данных, а также заказных микросхем. Во II квартале 2027 финансового года, завершившемся 1 августа 2026 года, чистая выручка достигла рекордных 2,739 млрд долл. США, из которых 79% пришлось на центры обработки данных. Прогноз выручки на III квартал составил 3,150 млрд долл. США (±5%), а публикация результатов запланирована на 1 декабря 2026 года.
@@ -125,3 +127,6 @@ Marvell Technology запланировала публикацию финанс�
 ## Цитировать эту страницу
 
 Mimirwiki. "Marvell Technology." Версия 37efd045, 2026-11-30. https://mimirwiki.com/ru/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/marvell-technology](https://mimirwiki.com/ru/wiki/marvell-technology)

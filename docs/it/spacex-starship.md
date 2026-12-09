@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/spacex-starship](https://mimirwiki.com/it/wiki/spacex-starship)
+
 # SpaceX Starship
 
 > Tra il 13 e il 14 novembre 2026 SpaceX ha completato l'Integrated Flight Test 15 (IFT-15) del suo Starship V3 aggiornato (Booster 22 e Ship 42, con la scritta «Don't Panic») dal Pad 2 di Starbase, a Boca Chica, in Texas. Alimentato da 33 motori Raptor 3 che producono oltre 18 milioni di libbre di spinta al decollo, IFT-15 ha rilasciato 26 satelliti Starlink V3 e completato 14 orbite in una missione di 22 ore. Il 14 novembre 2026 alle 21:20:02 UTC (16:20 EST) lo stadio superiore orbitale Starship è stato catturato per la prima volta in assoluto dai bracci «chopsticks» della torre di lancio, mentre Booster 22 è stato deviato verso un ammaraggio offshore nel Golfo a seguito di un'interruzione per basso livello di carburante e del controllo GNC.
@@ -130,3 +132,6 @@ Attualmente SpaceX lancia Starship dal suo impianto Starbase a Boca Chica, in Te
 ## Cita questa pagina
 
 Mimirwiki. "SpaceX Starship." Versione 95909b48, 2026-11-23. https://mimirwiki.com/it/wiki/spacex-starship
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/spacex-starship](https://mimirwiki.com/it/wiki/spacex-starship)

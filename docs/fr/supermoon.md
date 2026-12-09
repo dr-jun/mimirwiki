@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/supermoon](https://mimirwiki.com/fr/wiki/supermoon)
+
 # Super-lune
 
 > Une super-lune se produit lorsqu'une pleine Lune coïncide avec le périgée lunaire, la faisant paraître jusqu'à 14 % plus grande et 30 % plus lumineuse que la pleine Lune la plus faible de l'année, située à l'apogée. La NASA indique la super-lune de novembre 2026 le 2026-11-24 à 14 h 54 UTC et la suivante le 2026-12-24 à 01 h 28 UTC.
@@ -112,3 +114,6 @@ Selon timeanddate.com, les sources traditionnelles nomment la pleine Lune de nov
 ## Citer cette page
 
 Mimirwiki. "Super-lune." Version e263319c, 2026-11-25. https://mimirwiki.com/fr/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/supermoon](https://mimirwiki.com/fr/wiki/supermoon)

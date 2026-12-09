@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/perplexity-time-machine](https://mimirwiki.com/ar/wiki/perplexity-time-machine)
+
 # آلة الزمن من بيربلكسيتي
 
 > يمكن للمطورين تمرير طابع زمني `snapshot_as_of` بتنسيق RFC 3339 إلى `POST /search` و`POST /v1/context` للبحث دون تسرب معلومات لاحقة وقراءة لقطات الصفحات المحفوظة. يقبل الطابع الزمني أوقاتاً في الماضي حتى 365 يوماً، وتُرفض الأوقات المستقبلية. وللميزة حصة مستقلة قدرها 50 طلباً إجمالاً لكل واجهة في مستويات الاستخدام من 1 إلى 5.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "آلة الزمن من بيربلكسيتي." الإصدار 2b2466f8, 2026-11-30. https://mimirwiki.com/ar/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/perplexity-time-machine](https://mimirwiki.com/ar/wiki/perplexity-time-machine)

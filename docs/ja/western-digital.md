@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/western-digital
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/western-digital](https://mimirwiki.com/ja/wiki/western-digital)
+
 # ウエスタンデジタル
 
 > ウエスタンデジタル(Nasdaq: WDC)は、サンノゼに本社を置くデータセンター向け大容量HDDメーカーであり、UltraSMR、ePMR、OptiNAND、HelioSeal技術を用いて最大30TB(Ultrastar DC HC690)のドライブを供給しています。2027年度第1四半期(2026年10月2日終了)は売上高が前年同期比55%増の43億8,100万ドル、フリーキャッシュフローが13億8,000万ドルとなり、四半期配当は0.175ドルとなりました。
@@ -121,3 +123,6 @@ UltraSMRは、OptiNAND内蔵フラッシュ、大容量ブロックエンコー�
 ## このページを引用する
 
 Mimirwiki. "ウエスタンデジタル." 版 05452db2, 2026-12-01. https://mimirwiki.com/ja/wiki/western-digital
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/western-digital](https://mimirwiki.com/ja/wiki/western-digital)

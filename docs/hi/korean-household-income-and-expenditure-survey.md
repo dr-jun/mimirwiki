@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/hi/wiki/korean-household-income-and-expenditure-survey)
+
 # दक्षिण कोरिया का घरेलू आय एवं व्यय सर्वेक्षण (Household Income and Expenditure Survey)
 
 > घरेलू आय एवं व्यय सर्वेक्षण दक्षिण कोरिया का त्रैमासिक राष्ट्रीय सर्वेक्षण है, जो एक या अधिक सदस्यों वाले सभी परिवारों की मासिक आय, व्यय और आय वितरण को शामिल करता है। 26 नवंबर 2026 की तीसरी तिमाही रिपोर्ट में नाममात्र मासिक घरेलू आय वर्ष-दर-वर्ष 0.8% बढ़कर 5,480,000 KRW हुई, जबकि वास्तविक आय 2.1% घटी और प्रयोज्य आय 1.7% घटकर 4,306,000 KRW रह गई।
@@ -117,3 +119,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया का घरेलू आय एवं व्यय सर्वेक्षण (Household Income and Expenditure Survey)." संस्करण 3d648337, 2026-11-26. https://mimirwiki.com/hi/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/hi/wiki/korean-household-income-and-expenditure-survey)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gpt-6-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/gpt-6-2](https://mimirwiki.com/ja/wiki/gpt-6-2)
+
 # GPT-6.2
 
 > GPT-6.2は、OpenAIが2026年11月17日にChatGPT Work、Codex、およびOpenAI API向けにリリースしたGPT-6.2 AstraとGPT-6.2 Solの2つの大規模言語モデルである。両モデルともテキストと画像の入力を受け付け、必須の推論トークンを用いてテキストを生成し、1,050,000トークンのコンテキストウィンドウと最大128,000出力トークンをサポートしている。2026-11-23時点の100万トークンあたりの標準API料金は、GPT-6.2 Astraが入力8.00ドル・出力40.00ドル、GPT-6.2 Solが入力2.00ドル・出力10.00ドルである。
@@ -183,3 +185,6 @@ GPT-6.2の各モデルは1,050,000トークンのコンテキストウィンド�
 ## このページを引用する
 
 Mimirwiki. "GPT-6.2." 版 f6ef6828, 2026-11-23. https://mimirwiki.com/ja/wiki/gpt-6-2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/gpt-6-2](https://mimirwiki.com/ja/wiki/gpt-6-2)

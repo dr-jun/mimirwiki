@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/obicetrapib](https://mimirwiki.com/ko/wiki/obicetrapib)
+
 # 오비세트라핍 (Obicetrapib)
 
 > 오비세트라핍은 뉴암스테르담 파마가 개발한 경구 CETP 억제제다. 2026년 11월 26일 영국 MHRA가 원발성 고콜레스테롤혈증 또는 혼합형 이상지질혈증 성인 환자의 LDL 콜레스테롤 저하 용도로 단일제(Ubeslo)와 에제티미브 복합제(Evlarco)를 승인했으며, 3상 심혈관 결과 시험(PREVAIL)은 진행 중이다.
@@ -119,3 +121,6 @@ Ubeslo는 오비세트라핍 10mg 단일제이며, Evlarco는 오비세트라핍
 ## 이 문서 인용하기
 
 Mimirwiki. "오비세트라핍 (Obicetrapib)." 버전 5c8920fc, 2026-11-28. https://mimirwiki.com/ko/wiki/obicetrapib
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/obicetrapib](https://mimirwiki.com/ko/wiki/obicetrapib)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate)
+
 # سعر الفائدة الرئيسي لبنك اليابان
 
 > بعد إنهاء إطار التيسير النقدي واسع النطاق الذي استمر أكثر من عقد في مارس 2024، رفع بنك اليابان سعر الفائدة الرئيسي تدريجيا ليصل إلى نحو 1.25 في المائة حتى 30 نوفمبر 2026. وفي كلمة ألقاها في ناغويا بتاريخ 30 نوفمبر 2026، صرح محافظ بنك اليابان كازو أويدا بأن الأوضاع المالية لا تزال تيسيرية وأن البنك سيواصل رفع سعر الفائدة الرئيسي وتعديل درجة التيسير النقدي بما يتماشى مع التطورات الاقتصادية وتطورات الأسعار. ومن المقرر عقد اجتماع السياسة النقدية المقبل يومي 17 و18 ديسمبر 2026، وتظل قرارات السياسة الفعلية مستقلة عن تصريحات المحافظ وتوقعات السوق وجداول شراء السندات الحكومية اليابانية.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سعر الفائدة الرئيسي لبنك اليابان." الإصدار a6e19eba, 2026-12-02. https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate)

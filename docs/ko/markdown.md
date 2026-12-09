@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/markdown
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/markdown](https://mimirwiki.com/ko/wiki/markdown)
+
 # 마크다운
 
 > 마크다운(Markdown)은 존 그루버가 에런 스워츠의 기여를 받아 2004년 만든 경량 마크업 언어로, 읽기 쉬운 일반 텍스트를 작성해 HTML로 변환하는 서식 문법이다. 주요 방언으로는 CommonMark와 GitHub Flavored Markdown이 있다. IETF는 2016년 3월 RFC 7763으로 text/markdown 미디어 타입을 등록했으며, llms.txt 같은 제안은 AI 에이전트를 위한 문서 형식으로 마크다운을 사용한다.
@@ -186,3 +188,6 @@ llms.txt 제안은 정해진 구획 순서를 따르는 마크다운 파일을 /
 ## 이 문서 인용하기
 
 Mimirwiki. "마크다운." 버전 8df6030b, 2026-11-23. https://mimirwiki.com/ko/wiki/markdown
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/markdown](https://mimirwiki.com/ko/wiki/markdown)

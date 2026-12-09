@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dignity-act](https://mimirwiki.com/ko/wiki/dignity-act)
+
 # 미국 존엄법안 (Dignity Act, H.R. 4393)
 
 > 미국 존엄법안(H.R. 4393)은 제119대 미 연방하원에 제출된 초당적 이민 법안으로, 국경 보안·E-Verify 의무화와 장기 미등록 이민자 대상 7년 갱신형 존엄 프로그램을 제안한다. 2026년 11월 공동발의자가 56명으로 늘었으나 아직 현행법이 아닌 계류 법안이다.
@@ -116,3 +118,6 @@ H.R. 4393은 미국 의회에 제출되어 계류 중인 '법안(bill)'이지 �
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 존엄법안 (Dignity Act, H.R. 4393)." 버전 36730007, 2026-11-28. https://mimirwiki.com/ko/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dignity-act](https://mimirwiki.com/ko/wiki/dignity-act)

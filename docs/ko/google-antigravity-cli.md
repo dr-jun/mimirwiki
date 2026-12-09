@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-antigravity-cli
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/google-antigravity-cli](https://mimirwiki.com/ko/wiki/google-antigravity-cli)
+
 # 구글 앤티그래비티 CLI (Google Antigravity CLI)
 
 > 구글 클라우드 연동과 공식 Google Codelabs 실습을 통해 제공되는 앤티그래비티 CLI는 터미널 코딩 에이전트, 맞춤 스킬 작성, 명세 주도 개발(Spec-Driven Development)을 지원한다. 2026년 11월 26일 공식 GitHub 저장소 이슈 #1890에서 v1.5.17의 맞춤 에이전트(`agy acp --agent`) 사용 시 v1.5.16 대비 약 4배의 Gemini 할당량이 소모된다는 제보가 올라왔고, 담당자는 맞춤 에이전트에 더 높은 차감률이 설정되어 있다고 설명했으나 전 계정·모델 공통 고정 배율은 공개되지 않았다.
@@ -112,3 +114,6 @@ Google Codelabs에서 CLI 입문·실습, 스킬 작성법, 스킬·MCP 기반 �
 ## 이 문서 인용하기
 
 Mimirwiki. "구글 앤티그래비티 CLI (Google Antigravity CLI)." 버전 7eaf4b23, 2026-11-29. https://mimirwiki.com/ko/wiki/google-antigravity-cli
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/google-antigravity-cli](https://mimirwiki.com/ko/wiki/google-antigravity-cli)

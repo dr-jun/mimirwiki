@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-digital-services-act](https://mimirwiki.com/zh/wiki/eu-digital-services-act)
+
 # 欧盟《数字服务法》
 
 > 欧盟《数字服务法》（DSA）对在线中介服务提供者和大型平台规定了透明度、报告和系统性风险管理义务。经确认违规的，最高可处以全球年度营业额6%的罚款。2026年12月3日，欧盟委员会初步认定Meta在处理Facebook和Instagram上的诈骗广告方面违反了该法。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟《数字服务法》." 版本 09e01345, 2026-12-04. https://mimirwiki.com/zh/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-digital-services-act](https://mimirwiki.com/zh/wiki/eu-digital-services-act)

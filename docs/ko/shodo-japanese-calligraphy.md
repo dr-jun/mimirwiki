@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ko/wiki/shodo-japanese-calligraphy)
+
 # 쇼도 (일본 서예)
 
 > 쇼도(書道)는 붓과 먹으로 한자와 가나를 표현하고 전각(篆刻)까지 포괄하는 일본의 전통 서예 실천과 전승 문화이다. 새해 첫 글씨 쓰기(가키조메), 편지, 경조사 방명록 등 일상생활에 뿌리내린 관습과 도구 제작 장인까지 포함하며, 2026년 12월 1일 중국 샤먼에서 열린 제21차 정부간위원회에서 유네스코 인류무형문화유산 대표목록에 일본의 24번째 유산으로 공식 등재됐다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "쇼도 (일본 서예)." 버전 9f7a6f7e, 2026-12-05. https://mimirwiki.com/ko/wiki/shodo-japanese-calligraphy
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ko/wiki/shodo-japanese-calligraphy)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/huawei-mate-x8
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/huawei-mate-x8](https://mimirwiki.com/ar/wiki/huawei-mate-x8)
+
 # HUAWEI Mate X8
 
 > HUAWEI Mate X8 هاتف ذكي قابل للطي بطراز الكتاب، كشفت عنه هواوي في الصين في 24 نوفمبر 2026. يتميز بشاشة داخلية OLED مقاس 8.2 بوصة، وشاشة غلاف مقاس 6.54 بوصة، ومعالج Kirin 9050 Pro، ونظام HarmonyOS 7.0، وبطارية 6200 mAh. يبدأ سعر الإطلاق في الصين من 12,999 يوان صيني (CNY)، ويبدأ البيع العام في 4 ديسمبر 2026.
@@ -133,3 +135,6 @@ HUAWEI Mate X8 هاتف ذكي بطراز الكتاب يُطوى إلى الد�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "HUAWEI Mate X8." الإصدار 0672b7d8, 2026-11-26. https://mimirwiki.com/ar/wiki/huawei-mate-x8
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/huawei-mate-x8](https://mimirwiki.com/ar/wiki/huawei-mate-x8)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ja/wiki/noaa-geomagnetic-storm-scale)
+
 # NOAA地磁気嵐スケール
 
 > NOAA地磁気嵐スケールは、地球の磁場の乱れをG1（軽度、Kp 5）からG5（極めて激しい、Kp 9）までに分類する。電波途絶のRスケール、太陽放射線嵐のSスケールと併用される。報道で高緯度の一部地域におけるオーロラの見通しが取り上げられていても、Kpが5未満なら地磁気嵐の基準を下回る。NOAA宇宙天気予報センターの2026年12月6～7日（UTC）の公報では、観測に基づく3時間Kpの最大値は12月4日と5日がそれぞれ3.33、6日が3.00で、9日までにG1以上の地磁気嵐は予報されていなかった。
@@ -125,3 +127,6 @@ Kpが3～4でも、高緯度の一部地域ではオーロラが見えること�
 ## このページを引用する
 
 Mimirwiki. "NOAA地磁気嵐スケール." 版 61b326a8, 2026-12-06. https://mimirwiki.com/ja/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/ja/wiki/noaa-geomagnetic-storm-scale)

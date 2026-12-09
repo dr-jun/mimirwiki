@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/grok-bot](https://mimirwiki.com/zh/wiki/grok-bot)
+
 # Grok Bot
 
 > 在2026年11月30日发布的Grok Bot 1.4.0中，Grok新增了事件触发器和过滤器，使例程能够在收到邮件、Slack消息、GitHub更新或Webhook时立即启动，而无需按固定周期轮询。2026年12月1日推出的1.6.0版本进一步优化了例程和语音通话功能，同时媒体报道称事件触发器正从10%的用户起步分阶段推送。官方文档列出了受支持的应用触发器，并指出Slack私信无法触发即时响应，而是采用间隔检查机制。全面推送完成时间及各套餐的可用范围尚待确认。
@@ -124,3 +126,6 @@ Grok Bot官方文档列出了Slack、GitHub、Microsoft Teams、Linear、Sentry�
 ## 引用本页
 
 Mimirwiki. "Grok Bot." 版本 285119e5, 2026-12-02. https://mimirwiki.com/zh/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/grok-bot](https://mimirwiki.com/zh/wiki/grok-bot)

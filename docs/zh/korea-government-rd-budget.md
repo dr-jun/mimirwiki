@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-government-rd-budget](https://mimirwiki.com/zh/wiki/korea-government-rd-budget)
+
 # 韩国政府研发预算
 
 > 韩国政府研发预算是面向各政府部门公共研发活动的年度国家拨款计划。2026年12月2日，韩国国会批准2027年度预算39.4万亿韩元，其中主要研发33.7万亿韩元、一般研发5.7万亿韩元，较2026年增长11.0%。科学技术信息通信部自身的29.73万亿韩元部门预算另行核定。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国政府研发预算." 版本 d6a9b666, 2026-12-03. https://mimirwiki.com/zh/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-government-rd-budget](https://mimirwiki.com/zh/wiki/korea-government-rd-budget)

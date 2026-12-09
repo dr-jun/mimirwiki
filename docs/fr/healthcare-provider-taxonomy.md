@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/fr/wiki/healthcare-provider-taxonomy)
+
 # Référentiel des codes de taxonomie des prestataires de soins de santé
 
 > Le National Uniform Claim Committee (NUCC) tient à jour ce référentiel américain de codes administratifs alphanumériques à 10 caractères. Les codes sont structurés en trois niveaux (groupe, catégorie et domaine de spécialisation) et sont choisis par les prestataires lors de leur demande d’identifiant national de prestataire (NPI) via le NPPES. Les mises à jour paraissent en janvier et en juillet et entrent en vigueur respectivement le 1er avril et le 1er octobre. La version en vigueur est la version 26.1, publiée le 1er juillet 2026.
@@ -123,3 +125,6 @@ Non. Les codes de taxonomie sont des classifications administratives choisies pa
 ## Citer cette page
 
 Mimirwiki. "Référentiel des codes de taxonomie des prestataires de soins de santé." Version 9c7a3713, 2026-12-04. https://mimirwiki.com/fr/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/fr/wiki/healthcare-provider-taxonomy)

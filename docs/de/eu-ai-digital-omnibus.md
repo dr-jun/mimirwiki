@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ai-digital-omnibus
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/de/wiki/eu-ai-digital-omnibus)
+
 # EU-KI-Digital-Omnibus
 
 > Der am 19. November 2025 vorgeschlagene, im Juli 2026 verabschiedete und am 27. Juli 2026 in Kraft getretene EU-KI-Digital-Omnibus weitet Compliance-Erleichterungen für KMU auf kleine Mid-Cap-Unternehmen (SMC) aus, passt Anwendungsdaten für Hochrisiko-KI an (etwa Geltungsbeginn der Regeln nach Anhang III am 2. Dezember 2027) und präzisiert die Vorgaben zu Sicherheitsbauteilen. Nach der in den Leitlinien der Europäischen Kommission zu Artikel 50 erläuterten geänderten Übergangsregelung erhielten generative KI-Systeme, die vor dem 2. August 2026 auf dem EU-Markt bereitgestellt wurden, eine Übergangsfrist bis zum 2. Dezember 2026 zur Erfüllung der Pflichten zur maschinenlesbaren Kennzeichnung und Erkennung gemäß Artikel 50 Absatz 2.
@@ -126,3 +128,6 @@ Er weitet KMU-Erleichterungen auf kleine Mid-Cap-Unternehmen (SMC) aus, grenzt e
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-KI-Digital-Omnibus." Version 5834e64b, 2026-12-02. https://mimirwiki.com/de/wiki/eu-ai-digital-omnibus
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/de/wiki/eu-ai-digital-omnibus)

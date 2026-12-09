@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/markdown
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/markdown](https://mimirwiki.com/zh/wiki/markdown)
+
 # Markdown
 
 > Markdown 是一种轻量级标记语言，于 2004 年由约翰·格鲁伯在亚伦·斯沃茨的贡献下创建，用于编写可读性高且可转换为 HTML 的纯文本。其主要变体包括 CommonMark 和 GitHub Flavored Markdown。IETF 于 2016 年 3 月通过 RFC 7763 注册了 text/markdown 媒体类型，llms.txt 等提案也将 Markdown 用于 AI 智能体。
@@ -186,3 +188,6 @@ llms.txt 提案在 /llms.txt 或 /docs/llms.txt 等子路径下放置具有固�
 ## 引用本页
 
 Mimirwiki. "Markdown." 版本 80dd4d01, 2026-11-23. https://mimirwiki.com/zh/wiki/markdown
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/markdown](https://mimirwiki.com/zh/wiki/markdown)

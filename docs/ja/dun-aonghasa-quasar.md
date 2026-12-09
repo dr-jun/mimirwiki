@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ja/wiki/dun-aonghasa-quasar)
+
 # ドゥーン・エンガス・クエーサー
 
 > ドゥーン・エンガス・クエーサー（EUCL J150452.291+625224.39、J1504+6252）は、赤方偏移 z = 8 を超えて分光学的に確認された初のクエーサーであり、2026年11月にESAのユークリッドによって見いだされ、ケック、LBT、HST、JWSTで確認されました。z = 8.129（ビッグバンから約6億3000万年後）に位置し、推定太陽質量約3億6000万倍の超大質量ブラックホールを宿しています。
@@ -121,3 +123,6 @@ ESAのユークリッド広域サーベイ画像から候補天体 J1504+6252 �
 ## このページを引用する
 
 Mimirwiki. "ドゥーン・エンガス・クエーサー." 版 f0393b95, 2026-12-01. https://mimirwiki.com/ja/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ja/wiki/dun-aonghasa-quasar)

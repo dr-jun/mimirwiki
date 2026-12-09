@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ko/wiki/fda-breakthrough-therapy-designation)
+
 # FDA 혁신치료제 지정
 
 > FDA 혁신치료제 지정은 2012년 FDASIA 제902조로 도입된 미국 FDA의 신속 개발·심사 제도이다. 중증 또는 생명을 위협하는 질환에 대해 기존 치료 대비 임상적으로 유의미한 지표에서 상당한 개선 가능성을 시사하는 초기 임상 근거가 있을 때 부여된다. 개발 자문과 고위급 심사 지원 혜택을 제공하지만 최종 판매 승인과는 별개이다.
@@ -125,3 +127,6 @@ FDA는 늦어도 임상 2상 종료(end-of-Phase-2) 회의 이전에 요청할 �
 ## 이 문서 인용하기
 
 Mimirwiki. "FDA 혁신치료제 지정." 버전 55374e4c, 2026-12-03. https://mimirwiki.com/ko/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ko/wiki/fda-breakthrough-therapy-designation)

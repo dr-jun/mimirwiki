@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5)
+
 # Upstage Solar Mini 4.5
 
 > 23 नवंबर 2026 के पूर्वावलोकन में Solar Mini 4.5 के कुल 35 अरब और 3 अरब सक्रिय पैरामीटर बताए गए थे। Upstage ने इसे 3 दिसंबर 2026 को सामान्य रूप से उपलब्ध कराया। इस संस्करण के दस्तावेज़ों में कुल 34 अरब और 3 अरब सक्रिय पैरामीटर, 512K टोकन की संदर्भ सीमा (OpenRouter पर 524K), अधिकतम 128K टोकन का आउटपुट, अगस्त 2026 तक का ज्ञान और अंग्रेज़ी, कोरियाई तथा जापानी का समर्थन दर्ज है। solar-mini-4-5-preview और solar-mini-4 के अनुरोध अपने आप solar-mini-4-5-261203 पर भेजे जाते हैं। पुराने संस्करण solar-mini-4-260922 को 30 दिसंबर 2026 (KST) तक सीधे कॉल किया जा सकता है। 90% की शुरुआती छूट 15 दिसंबर 2026 (UTC) तक है। इस दौरान प्रति दस लाख इनपुट टोकन की दर $0.01 और प्रति दस लाख आउटपुट टोकन की दर $0.04 है।
@@ -116,3 +118,6 @@ Upstage ने मॉडल जारी करते समय Terminal-Bench 2
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Upstage Solar Mini 4.5." संस्करण 0b86ed5b, 2026-12-07. https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5)

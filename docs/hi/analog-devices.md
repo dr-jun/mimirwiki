@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/analog-devices](https://mimirwiki.com/hi/wiki/analog-devices)
+
 # एनालॉग डिवाइसेज़ (Analog Devices)
 
 > एनालॉग डिवाइसेज़ (ADI) ने 2026-11-24 को चौथी तिमाही FY26 का रिकॉर्ड राजस्व $4.37 अरब (वर्ष-दर-वर्ष +42%) और पूर्ण वर्ष FY26 का राजस्व $15.2 अरब (+38%) घोषित किया, जिसमें डेटा सेंटर और इंडस्ट्रियल मांग का नेतृत्व रहा। कंपनी ने Q1 FY27 के लिए राजस्व $4.4 अरब (±$150 मिलियन) और समायोजित EPS $3.82 (±$0.20) का अनुमान दिया है।
@@ -111,3 +113,6 @@ CEO विंसेंट रोश ने कहा कि AI इंफ्र�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एनालॉग डिवाइसेज़ (Analog Devices)." संस्करण 79a796c0, 2026-11-26. https://mimirwiki.com/hi/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/analog-devices](https://mimirwiki.com/hi/wiki/analog-devices)

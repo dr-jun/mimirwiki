@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/microsoft-365](https://mimirwiki.com/ru/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 объединяет приложения Office с облачными сервисами, включая Exchange Online и Teams. Публичная копия постинцидентного отчета Microsoft от 20 ноября 2026 года (Post Incident Report) связывает сбой 12 ноября 2026 года (EX1550543/MO1550821) со скрытым дефектом Windows на шлюзах Exchange Online в сочетании с плановым обслуживанием, перенаправлением трафика Teams и пиковой нагрузкой. Состояние сервиса можно проверить в центре администрирования Microsoft 365, на публичной странице состояния сервисов Microsoft или через @MSFT365status в X.
@@ -115,3 +117,6 @@ Reuters сообщило 24 ноября 2026 года, ссылаясь на в
 ## Цитировать эту страницу
 
 Mimirwiki. "Microsoft 365." Версия 4f95966c, 2026-11-25. https://mimirwiki.com/ru/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/microsoft-365](https://mimirwiki.com/ru/wiki/microsoft-365)

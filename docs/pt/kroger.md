@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/kroger](https://mimirwiki.com/pt/wiki/kroger)
+
 # The Kroger Co.
 
 > The Kroger Co. (NYSE: KR) é uma varejista de alimentos dos Estados Unidos, com sede em Cincinnati, que opera mais de 2.700 lojas, 2.270 farmácias, mais de 1.700 postos de combustíveis e 32 fábricas de alimentos. Em 3 de dezembro de 2026, divulgou lucro ajustado por ação de US$ 1,23 no terceiro trimestre fiscal de 2026 (alta de 17% em relação ao mesmo trimestre do ano anterior), alta de 0,1% nas vendas em lojas comparáveis sem combustíveis, nova autorização para recomprar US$ 2 bilhões em ações e elevação da projeção de lucro ajustado por ação para o exercício de 2026, para US$ 5,20 a US$ 5,35.
@@ -125,3 +127,6 @@ Segundo a apresentação institucional da Kroger, em 3 de dezembro de 2026 a emp
 ## Citar esta página
 
 Mimirwiki. "The Kroger Co.." Versão c337d412, 2026-12-03. https://mimirwiki.com/pt/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/kroger](https://mimirwiki.com/pt/wiki/kroger)

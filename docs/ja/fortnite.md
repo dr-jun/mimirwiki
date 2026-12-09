@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fortnite](https://mimirwiki.com/ja/wiki/fortnite)
+
 # フォートナイト（Fortnite）
 
 > Epic Gamesが運営するフォートナイトは、砦を建てる協力型ゲームから、バトルロイヤルやゼロビルドに加え、フォートナイト クリエイティブ、Unreal Editor for Fortnite（UEFN）、プログラミング言語Verseを使ったクリエイター向け基盤を備えるまでに発展した。チャプターのフィナーレはゲーム内コンテンツの予定された切り替えであり、サービスの恒久的な終了を意味しない。サーバーの稼働状況はEpic Games Public Statusで確認できる。
@@ -112,3 +114,6 @@ Epic Gamesは、フォートナイトでの外部開発者による制作を、�
 ## このページを引用する
 
 Mimirwiki. "フォートナイト（Fortnite）." 版 37849a4c, 2026-11-30. https://mimirwiki.com/ja/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fortnite](https://mimirwiki.com/ja/wiki/fortnite)

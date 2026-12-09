@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ai-in-financial-services](https://mimirwiki.com/zh/wiki/ai-in-financial-services)
+
 # 金融服务中的人工智能
 
 > 金融服务中的人工智能指金融机构在运营、IT和决策中使用机器学习与生成式人工智能，以及由此产生的市场层面稳定风险。2026年10月，86%的受访英国金融机构表示使用了人工智能；2026年11月26日，英格兰银行警告称，与人工智能相关的借贷和共同依赖可能放大系统性冲击。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "金融服务中的人工智能." 版本 63b16eb2, 2026-11-27. https://mimirwiki.com/zh/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ai-in-financial-services](https://mimirwiki.com/zh/wiki/ai-in-financial-services)

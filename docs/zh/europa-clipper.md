@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/europa-clipper](https://mimirwiki.com/zh/wiki/europa-clipper)
+
 # 欧罗巴快船（Europa Clipper）
 
 > 欧罗巴快船是NASA于2024年10月14日发射的探测器，旨在研究木卫二表面以下是否具备支持生命生存的条件。它于2025年3月飞掠火星，并于2026年12月3日在2,006英里高度完成地球引力助推，计划于2030年4月抵达木星，对木卫二进行近50次飞掠。
@@ -136,3 +138,6 @@ NASA已确认，欧罗巴快船于2026年12月3日成功完成地球引力助推
 ## 引用本页
 
 Mimirwiki. "欧罗巴快船（Europa Clipper）." 版本 c372fef1, 2026-12-04. https://mimirwiki.com/zh/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/europa-clipper](https://mimirwiki.com/zh/wiki/europa-clipper)

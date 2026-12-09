@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/trachoma-elimination](https://mimirwiki.com/wiki/trachoma-elimination)
+
 # Trachoma Elimination as a Public Health Problem
 
 > Trachoma is the world's leading infectious cause of blindness, affecting roughly 1.9 million people with visual impairment or blindness and leaving 92 million at risk in endemic areas as of March 2026. On December 2, 2026, WHO validated Namibia as having eliminated trachoma as a public health problem, making Namibia the 12th country in the WHO African Region and 35th globally to achieve validation (following Timor-Leste in September 2026). Elimination validation does not mean eradication; countries continue routine surveillance and trichiasis care.
@@ -126,3 +128,6 @@ SAFE stands for Surgery to treat advanced eyelid scarring (trichiasis), Antibiot
 ## Cite this page
 
 Mimirwiki. "Trachoma Elimination as a Public Health Problem." Version d838e5ef, 2026-12-02. https://mimirwiki.com/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/wiki/trachoma-elimination](https://mimirwiki.com/wiki/trachoma-elimination)

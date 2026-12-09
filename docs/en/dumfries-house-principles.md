@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/dumfries-house-principles](https://mimirwiki.com/wiki/dumfries-house-principles)
+
 # Dumfries House Principles on AI
 
 > The Dumfries House Principles on Artificial Intelligence are a set of ten voluntary, non-binding guidelines published by The Ditchley Foundation on December 4, 2026 and marked at a Buckingham Palace reception hosted by King Charles III. Originating from a September 17, 2026 AI summit at Dumfries House in Scotland, the principles emphasize prudence at the frontier, safety, honesty, and transparency by design, human accountability where stakes are ultimate, and fair sharing of AI benefits and burdens.
@@ -117,3 +119,6 @@ Not as of December 5, 2026. The exact scope of formal signatories, company-level
 ## Cite this page
 
 Mimirwiki. "Dumfries House Principles on AI." Version 82ecf7ec, 2026-12-05. https://mimirwiki.com/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/wiki/dumfries-house-principles](https://mimirwiki.com/wiki/dumfries-house-principles)

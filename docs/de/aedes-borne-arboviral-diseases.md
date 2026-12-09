@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/de/wiki/aedes-borne-arboviral-diseases)
+
 # Durch Aedes-Mücken übertragene Arbovirosen
 
 > Durch Aedes-Mücken übertragene Arbovirosen sind Virusinfektionen, zu denen vor allem Dengue, Chikungunya und die Zika-Virus-Krankheit zählen. Am 3. Dezember 2026 stufte die WHO ihr weltweites Risiko für die öffentliche Gesundheit als moderat ein. Für Januar bis September 2026 meldete sie rund 2,5 Millionen Dengue-Fälle (1.503 Todesfälle), 327.086 Chikungunya-Fälle (98 Todesfälle) und eine Zika-Übertragung auf niedrigem Niveau.
@@ -129,3 +131,6 @@ Im Jahr 2026 kam es weltweit zu keinen größeren Zika-Ausbrüchen. Sporadische 
 ## Diese Seite zitieren
 
 Mimirwiki. "Durch Aedes-Mücken übertragene Arbovirosen." Version cbdeb72e, 2026-12-04. https://mimirwiki.com/de/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/de/wiki/aedes-borne-arboviral-diseases)

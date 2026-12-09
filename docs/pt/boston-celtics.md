@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/boston-celtics
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/boston-celtics](https://mimirwiki.com/pt/wiki/boston-celtics)
+
 # Boston Celtics
 
 > Os Boston Celtics são uma equipe da Conferência Leste da NBA sediada em Boston. Em 2026-11-24, Boston venceu o Washington Wizards por 131-116, com 41 pontos de Jayson Tatum e 28 de Paul George, interrompendo uma sequência de quatro derrotas e chegando a 3-0 no Grupo C da Conferência Leste da Copa NBA Emirates.
@@ -126,3 +128,6 @@ Paul George marcou 28 pontos com nove assistências, Neemias Queta acrescentou 2
 ## Citar esta página
 
 Mimirwiki. "Boston Celtics." Versão d28f1e21, 2026-11-25. https://mimirwiki.com/pt/wiki/boston-celtics
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/boston-celtics](https://mimirwiki.com/pt/wiki/boston-celtics)

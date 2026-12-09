@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/grand-theft-auto-vi](https://mimirwiki.com/it/wiki/grand-theft-auto-vi)
+
 # Grand Theft Auto VI
 
 > Pubblicato in tutto il mondo il 19 novembre 2026 per PlayStation 5 e Xbox Series X|S, Grand Theft Auto VI ha generato 3,79 miliardi di dollari di vendite al dettaglio nel primo giorno e 32,5 milioni di unità vendute prima del lancio, superando i record globali di box office in tutti i media di intrattenimento. Venduto a 79,99 $ per la Standard Edition e a 99,99 $ per l'Ultimate Edition, il gioco ha debuttato con un punteggio di 99 su Metacritic dopo una campagna promozionale ampia, che includeva l'apertura dei preordini nel giugno 2026 e uno speciale di gameplay di quasi 30 minuti, «An Extended Look», su Netflix.
@@ -134,3 +136,6 @@ Grand Theft Auto VI è ambientato a Vice City e nello stato fittizio statunitens
 ## Cita questa pagina
 
 Mimirwiki. "Grand Theft Auto VI." Versione f22aac8e, 2026-11-24. https://mimirwiki.com/it/wiki/grand-theft-auto-vi
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/grand-theft-auto-vi](https://mimirwiki.com/it/wiki/grand-theft-auto-vi)

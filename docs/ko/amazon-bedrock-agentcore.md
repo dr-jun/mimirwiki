@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ko/wiki/amazon-bedrock-agentcore)
+
 # 아마존 베드록 에이전트코어
 
 > 아마존 베드록 에이전트코어(Amazon Bedrock AgentCore)는 AI 에이전트의 실행 런타임, 정책 통제, 관측, 평가를 지원하는 AWS의 관리형 플랫폼이다. 2026년 11월 12일 차세대 런타임이 기본값으로 전환된 데 이어, 12월 1일 AWS re:Invent에서 에이전트·플릿별 비용 가시성과 평가 비용 인하, AgentCore Policy 내 서드파티 가드레일 연동이 발표됐다. 가격 문서상 기반 모델 추론 비용과 에이전트코어 운영 기능 요금은 별도로 구분 과금된다.
@@ -115,3 +117,6 @@ AWS는 2026년 11월 12일 차세대 AgentCore 런타임이 기본값이 됐다�
 ## 이 문서 인용하기
 
 Mimirwiki. "아마존 베드록 에이전트코어." 버전 5ba25983, 2026-12-05. https://mimirwiki.com/ko/wiki/amazon-bedrock-agentcore
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ko/wiki/amazon-bedrock-agentcore)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lux-supercomputer
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/lux-supercomputer](https://mimirwiki.com/hi/wiki/lux-supercomputer)
+
 # लक्स सुपरकंप्यूटर (Lux Supercomputer)
 
 > लक्स सुपरकंप्यूटर AMD-आधारित कृत्रिम बुद्धिमत्ता और उच्च-निष्पादन कंप्यूटिंग प्रणाली है, जिसे Hewlett Packard Enterprise ने अमेरिकी ऊर्जा विभाग की ओक रिज राष्ट्रीय प्रयोगशाला के लिए बनाया है। 16 नवंबर 2026 को वैज्ञानिक उपयोगकर्ताओं के लिए खुली इस प्रणाली ने नवंबर 2026 की TOP500 सूची में 220.79 पेटाफ्लॉप्स HPL प्रदर्शन के साथ 14वां स्थान प्राप्त किया। 2026-11-23 तक, इसमें 4,032 AMD Instinct MI355X GPU वाले 504 HPE ProLiant Compute XD685 नोड हैं, और यह DOE के Genesis Mission का समर्थन करती है।
@@ -170,3 +172,6 @@ OLCF लक्स के 3.5 मिलियन वार्षिक नोड-
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "लक्स सुपरकंप्यूटर (Lux Supercomputer)." संस्करण 4dac5942, 2026-11-23. https://mimirwiki.com/hi/wiki/lux-supercomputer
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/lux-supercomputer](https://mimirwiki.com/hi/wiki/lux-supercomputer)

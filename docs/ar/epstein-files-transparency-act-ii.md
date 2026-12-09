@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii)
+
 # قانون شفافية ملفات إبستين الثاني
 
 > قانون شفافية ملفات إبستين الثاني (H.R. 185) مشروع قانون اتحادي أمريكي يحظى بتأييد الحزبين. أقرّه مجلس النواب في 1 ديسمبر 2026 بأغلبية 419 صوتًا مقابل 4، وأقرّه مجلس الشيوخ بالموافقة بالإجماع في 2 ديسمبر. ونشر مكتب النشر الحكومي صيغته النهائية في 4 ديسمبر 2026. يضيف المشروع المادة 4 إلى القانون العام 119-38، ويتيح للمدعين العامين للولايات ومدعي المقاطعات والضحايا طلب تدابير قضائية عاجلة أمام القضاء الاتحادي ضد المدعي العام للولايات المتحدة. وحتى 6 ديسمبر 2026، لم يتأكد توقيع الرئيس عليه أو تحوّله إلى قانون.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "قانون شفافية ملفات إبستين الثاني." الإصدار 201110a6, 2026-12-06. https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii)

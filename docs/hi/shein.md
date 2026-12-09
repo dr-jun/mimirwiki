@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shein
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/shein](https://mimirwiki.com/hi/wiki/shein)
+
 # SHEIN
 
 > SHEIN एक सिंगापुर-आधारित ऑनलाइन फास्ट-फैशन खुदरा विक्रेता है, जो अमेरिका को प्रतिदिन लगभग दस लाख पैकेज भेजता है। 24 नवंबर 2026 को, संयुक्त राज्य संघीय व्यापार आयोग ने शिकायत दर्ज की और 10 करोड़ डॉलर की उपभोक्ता क्षतिपूर्ति का प्रस्तावित समझौता पेश किया, जिसमें भ्रामक शिपिंग वादों, ग्राहक सेवा में बाधाओं, नकारात्मक समीक्षाओं के दमन और भ्रामक आपूर्ति-शृंखला दावों का आरोप लगाया गया है।
@@ -121,3 +123,6 @@ SHEIN के एक प्रवक्ता ने CBS News और Reuters क�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "SHEIN." संस्करण 4bd998ba, 2026-11-26. https://mimirwiki.com/hi/wiki/shein
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/shein](https://mimirwiki.com/hi/wiki/shein)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/minimal-fab](https://mimirwiki.com/hi/wiki/minimal-fab)
+
 # मिनिमल फैब
 
 > मिनिमल फैब में बड़े क्लीनरूम की जगह 30 सेमी चौड़े मानकीकृत उपकरणों के भीतर स्वच्छ वातावरण बनाए रखा जाता है। 12.5 मिमी के वेफर सीलबंद शटल में एक उपकरण से दूसरे तक पहुँचाए जाते हैं। इसकी पूँजीगत लागत पारंपरिक फैब की लगभग 1/1,000 है। AIST ने 2007 में इसका विकास शुरू किया और 2019 में JAXA के साथ 1,000 ट्रांजिस्टर श्रेणी के एकीकृत परिपथ का प्रदर्शन किया। नवंबर 2026 में देशभर में अर्धचालक शिक्षा के लिए ट्रक पर लगी mobileFab प्रणाली की घोषणा हुई।
@@ -122,3 +124,6 @@ mobileFab मिनिमल फैब संवर्धन संगठन क
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मिनिमल फैब." संस्करण f87f0e18, 2026-11-29. https://mimirwiki.com/hi/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/minimal-fab](https://mimirwiki.com/hi/wiki/minimal-fab)

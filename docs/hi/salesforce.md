@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/salesforce](https://mimirwiki.com/hi/wiki/salesforce)
+
 # Salesforce
 
 > Salesforce, Inc. (NYSE: CRM) एक अमेरिकी क्लाउड सॉफ़्टवेयर कंपनी है, जो ग्राहक संबंध प्रबंधन (CRM), विश्लेषण, सहयोग और एआई एजेंट के लिए Agentforce, Slack, Tableau और Informatica जैसे उत्पाद उपलब्ध कराती है। 31 जुलाई 2026 को समाप्त वित्त वर्ष 2027 की दूसरी तिमाही में इसका राजस्व 11.3 अरब डॉलर रहा। 30 नवंबर 2026 को इसने AWS re:Invent में AWS के साथ डेटा और एआई कार्यप्रवाह के नए एकीकरणों की घोषणा की।
@@ -123,3 +125,6 @@ Salesforce एक एंटरप्राइज़ क्लाउड सॉफ
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Salesforce." संस्करण b86aff18, 2026-11-30. https://mimirwiki.com/hi/wiki/salesforce
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/salesforce](https://mimirwiki.com/hi/wiki/salesforce)

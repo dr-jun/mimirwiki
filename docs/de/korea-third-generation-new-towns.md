@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-third-generation-new-towns](https://mimirwiki.com/de/wiki/korea-third-generation-new-towns)
+
 # Südkoreas Planstädte der dritten Generation
 
 > MOLIT und LH entwickeln Südkoreas Planstädte der dritten Generation als öffentliche Wohnungsbaugebiete im Großraum Seoul auf Grundlage des Sondergesetzes über den öffentlichen Wohnungsbau. Zu den wichtigsten Gebieten zählen Namyangju Wangsuk, Namyangju Wangsuk 2, Hanam Gyosan, Incheon Gyeyang, Goyang Changneung und Bucheon Daejang. Kaufinteressierte müssen zwischen übergeordneten Wohnungsbauplänen, Ausschreibungen für einzelne Baublöcke und Einzugsterminen unterscheiden.
@@ -124,3 +126,6 @@ Das offizielle Portal verzeichnete Ausschreibungen für den Verkauf öffentliche
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreas Planstädte der dritten Generation." Version 8afa6bf6, 2026-12-03. https://mimirwiki.com/de/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-third-generation-new-towns](https://mimirwiki.com/de/wiki/korea-third-generation-new-towns)

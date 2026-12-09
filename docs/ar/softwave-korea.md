@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/softwave-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/softwave-korea](https://mimirwiki.com/ar/wiki/softwave-korea)
+
 # SoftWave (معرض كوريا للبرمجيات)
 
 > SoftWave معرض أعمال سنوي للبرمجيات والذكاء الاصطناعي في كوريا الجنوبية، أُقيم لأول مرة عام 2016 ويجمع مطوري البرمجيات والمشترين من الشركات والمستثمرين والمؤسسات العامة. أُقيمت دورته الحادية عشرة، AI x SoftWave 2026، من 2 إلى 4 ديسمبر 2026 في القاعة A بمركز كويكس (COEX) في سيول، بوصفه المعرض الرئيسي للدورة السادسة عشرة من أسبوع البرمجيات الذي تنظمه وزارة العلوم وتكنولوجيا المعلومات والاتصالات. وجمع بين العروض والمؤتمرات، ومنها قمة AI x SoftWave وندوة AgeTech لعام 2026.
@@ -123,3 +125,6 @@ SoftWave (معرض كوريا للبرمجيات) هو معرض أعمال سن�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "SoftWave (معرض كوريا للبرمجيات)." الإصدار b8a7299d, 2026-12-05. https://mimirwiki.com/ar/wiki/softwave-korea
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/softwave-korea](https://mimirwiki.com/ar/wiki/softwave-korea)

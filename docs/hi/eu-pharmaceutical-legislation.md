@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/hi/wiki/eu-pharmaceutical-legislation)
+
 # यूरोपीय संघ का औषधि विधायी पैकेज (2026)
 
 > विनियम (EU) 2026/2648 और निर्देश (EU) 2026/2649 वाला यह पैकेज 3 दिसंबर 2026 को यूरोपीय संघ के आधिकारिक राजपत्र में प्रकाशित हुआ। यह मानव उपयोग की औषधियों से जुड़े संघ के कानून में दो दशकों से अधिक समय का सबसे बड़ा सुधार है। पैकेज 23 दिसंबर 2026 को प्रभावी होगा और 24 महीने की संक्रमण अवधि के बाद इसके अधिकांश प्रावधान दिसंबर 2028 से लागू होंगे। EMA ने 4 दिसंबर 2026 को स्पष्ट किया कि कुछ प्रावधान अलग-अलग तिथियों से लागू होंगे।
@@ -121,3 +123,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ का औषधि विधायी पैकेज (2026)." संस्करण 99e43368, 2026-12-05. https://mimirwiki.com/hi/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/hi/wiki/eu-pharmaceutical-legislation)

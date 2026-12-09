@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/world-aids-day](https://mimirwiki.com/wiki/world-aids-day)
+
 # World AIDS Day
 
 > World AIDS Day is an annual global health observance on December 1, established in 1988, to advance awareness and equitable access to HIV prevention, testing, and antiretroviral treatment. For 2026, WHO and UNAIDS set the theme "Ending AIDS starts with access," highlighting that 41.0 million people lived with HIV globally in 2025 while nearly 9 million still lacked treatment.
@@ -129,3 +131,6 @@ On November 30, 2026, ECDC and WHO/Europe reported 96,971 HIV diagnoses across t
 ## Cite this page
 
 Mimirwiki. "World AIDS Day." Version 87a1a4ca, 2026-11-30. https://mimirwiki.com/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/wiki/world-aids-day](https://mimirwiki.com/wiki/world-aids-day)

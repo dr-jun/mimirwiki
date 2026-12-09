@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/hreflang
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/hreflang](https://mimirwiki.com/ar/wiki/hreflang)
+
 # hreflang
 
 > ‏hreflang سمة في HTML ومعلمة للرابط تحدد لغة المورد المرتبط، ويمكن أن تحدد منطقته، باستخدام وسوم BCP 47 الواردة في RFC 5646. وتنشرها المواقع عبر عناصر link في HTML أو ترويسات Link في HTTP أو خرائط مواقع XML، ليتمكن بحث Google من توجيه المستخدمين إلى النسخة الملائمة للغتهم أو منطقتهم.
@@ -190,3 +192,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "hreflang." الإصدار 611b0ff8, 2026-11-23. https://mimirwiki.com/ar/wiki/hreflang
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/hreflang](https://mimirwiki.com/ar/wiki/hreflang)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/huawei-mate-x8
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/huawei-mate-x8](https://mimirwiki.com/ru/wiki/huawei-mate-x8)
+
 # HUAWEI Mate X8
 
 > HUAWEI Mate X8 представляет собой складной смартфон в формате «книжки», анонсированный Huawei в Китае 24 ноября 2026 года. Устройство имеет внутренний OLED-экран диагональю 8,2 дюйма, внешний экран диагональю 6,54 дюйма, процессор Kirin 9050 Pro, HarmonyOS 7.0 и аккумулятор 6200 мАч. Цены в Китае начинаются от 12 999 юаней, открытые продажи стартуют 4 декабря 2026 года.
@@ -133,3 +135,6 @@ HUAWEI Mate X8 имеет складной внутренний OLED-экран 
 ## Цитировать эту страницу
 
 Mimirwiki. "HUAWEI Mate X8." Версия ab35ddaf, 2026-11-26. https://mimirwiki.com/ru/wiki/huawei-mate-x8
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/huawei-mate-x8](https://mimirwiki.com/ru/wiki/huawei-mate-x8)

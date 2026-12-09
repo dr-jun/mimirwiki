@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arctic-report-card
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/arctic-report-card](https://mimirwiki.com/ja/wiki/arctic-report-card)
+
 # 北極圏報告書（Arctic Report Card）
 
 > 北極圏報告書は、2006年に創刊された査読付きの年次気候評価報告書である。従来は米国海洋大気庁（NOAA）が刊行し、北極圏監視評価計画（AMAP）が独立した科学査読を取りまとめてきた。NOAAからの主要な支援が失われた後、米国地球物理学連合（AGU）は2026年9月9日、独立編集チームが同年12月に第21版を刊行できるよう、基盤の提供、配信、会合の開催を支援すると発表した。
@@ -121,3 +123,6 @@ AGUと編集チームは2026年9月の発表で、2026年の移行後を見据�
 ## このページを引用する
 
 Mimirwiki. "北極圏報告書（Arctic Report Card）." 版 b17a3ef5, 2026-12-08. https://mimirwiki.com/ja/wiki/arctic-report-card
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/arctic-report-card](https://mimirwiki.com/ja/wiki/arctic-report-card)

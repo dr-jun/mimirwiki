@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ru/wiki/bank-of-korea-base-rate)
+
 # Базовая ставка Банка Кореи
 
 > Базовая ставка Банка Кореи - это ключевая ставка денежно-кредитной политики Южной Кореи. Комитет по денежно-кредитной политике повысил её с 3,00% до 3,25% (+0,25 процентного пункта) 2026-11-26 на фоне инфляции 2,8%, превышающей целевой уровень, и сильного роста, обусловленного полупроводниковым сектором.
@@ -111,3 +113,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Базовая ставка Банка Кореи." Версия 12e567b3, 2026-11-26. https://mimirwiki.com/ru/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ru/wiki/bank-of-korea-base-rate)

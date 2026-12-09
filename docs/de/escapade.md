@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/escapade](https://mimirwiki.com/de/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE ist eine Zwillingsmission der NASA und der UC Berkeley (Blue und Gold), die untersucht, wie der Sonnenwind die Atmosphäre des Mars abträgt. Die von Rocket Lab gebauten Orbiter starteten am 2025-11-13 mit einer New Glenn von Blue Origin und absolvierten am 2026-11-07 und 2026-11-09 angetriebene Vorbeiflüge an der Erde. Die NASA veröffentlichte am 2026-11-23 Abschiedsbilder der Erde, die Ankunft am Mars ist für September 2027 geplant.
@@ -132,3 +134,6 @@ Nein. Am 2026-11-24 befinden sich beide Raumfahrzeuge auf einem 10-monatigen Flu
 ## Diese Seite zitieren
 
 Mimirwiki. "ESCAPADE." Version 03a79d81, 2026-11-24. https://mimirwiki.com/de/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/escapade](https://mimirwiki.com/de/wiki/escapade)

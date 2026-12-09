@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/es/wiki/macys-thanksgiving-day-parade)
+
 # Desfile del Día de Acción de Gracias de Macy's
 
 > El Desfile del Día de Acción de Gracias de Macy's es un desfile anual en la ciudad de Nueva York organizado por Macy's desde 1924 y transmitido por NBC, Telemundo y Peacock. Debido a alertas de tormentas severas y vientos fuertes, Macy's y las autoridades de la ciudad de Nueva York pospusieron la 100.ª edición del desfile, del jueves 26 de noviembre al sábado 28 de noviembre de 2026, a las 8:30 a. m. (hora del Este).
@@ -121,3 +123,6 @@ El desfile se transmite en vivo por NBC y Telemundo y se transmite en streaming 
 ## Citar esta página
 
 Mimirwiki. "Desfile del Día de Acción de Gracias de Macy's." Versión 49f2162a, 2026-11-27. https://mimirwiki.com/es/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/es/wiki/macys-thanksgiving-day-parade)

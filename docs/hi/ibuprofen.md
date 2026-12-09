@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ibuprofen](https://mimirwiki.com/hi/wiki/ibuprofen)
+
 # इबुप्रोफेन (Ibuprofen)
 
 > इबुप्रोफेन एक गैर-स्टेरॉयडल सूजनरोधी दवा (NSAID) है, जिसका उपयोग दर्द, सूजन और बुखार के उपचार में होता है। यह 200 mg की खुराक में बिना प्रिस्क्रिप्शन और 400 mg, 600 mg तथा 800 mg की गोलियों में प्रिस्क्रिप्शन पर उपलब्ध है। नवंबर 2026 में GSMS ने अमेरिका में 800 mg गोलियों के एक प्रिस्क्रिप्शन लॉट (GS069303, NDC 51407-841-05) को सतह पर संभावित एल्युमिनियम कणों के कारण स्वैच्छिक रूप से वापस मँगाया।
@@ -134,3 +136,6 @@ FDA निर्देशन सूचना और MedlinePlus में बॉ
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "इबुप्रोफेन (Ibuprofen)." संस्करण 14bcaa07, 2026-11-26. https://mimirwiki.com/hi/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ibuprofen](https://mimirwiki.com/hi/wiki/ibuprofen)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foton-aumark
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/foton-aumark](https://mimirwiki.com/zh/wiki/foton-aumark)
+
 # 福田欧马可
 
 > 福田欧马可是中国北汽福田汽车股份有限公司的轻型商用卡车系列，包括搭载康明斯发动机的柴油车型（如欧马可S）和纯电动车型eAUMARK。2026年12月7日，北汽福田宣布已在印度尼西亚交付逾1万辆用于农业物流的欧马可卡车，并另行公布当地组装、经销网点和电动商用车业务的拓展计划。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "福田欧马可." 版本 76f6a98f, 2026-12-07. https://mimirwiki.com/zh/wiki/foton-aumark
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/foton-aumark](https://mimirwiki.com/zh/wiki/foton-aumark)

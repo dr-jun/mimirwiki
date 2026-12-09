@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/interoperable-context
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/interoperable-context](https://mimirwiki.com/ko/wiki/interoperable-context)
+
 # 상호운용 가능한 AI 에이전트 맥락 (Interoperable Context)
 
 > 상호운용 가능한 AI 에이전트 맥락(Interoperable Context)은 여러 AI 도구 사이에서 지식베이스, 업무 지침, 스킬, 문서를 옮겨 재사용하도록 하는 개념이자 2026년 12월 7일 OpenAI·Notion·Microsoft·NVIDIA가 발표한 공동 구상이다. MCP, AGENTS.md, Agent Skills, Agent Plugins를 기존 기반으로 삼으며 대화 이력·개인 기억·독점 모델 정보는 비공개 경계로 구분한다.
@@ -118,3 +120,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "상호운용 가능한 AI 에이전트 맥락 (Interoperable Context)." 버전 28134ac1, 2026-12-08. https://mimirwiki.com/ko/wiki/interoperable-context
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/interoperable-context](https://mimirwiki.com/ko/wiki/interoperable-context)

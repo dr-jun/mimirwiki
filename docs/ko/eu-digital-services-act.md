@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-digital-services-act](https://mimirwiki.com/ko/wiki/eu-digital-services-act)
+
 # EU 디지털서비스법 (EU Digital Services Act)
 
 > EU 디지털서비스법(DSA)은 온라인 중개 서비스와 대형 플랫폼에 투명성·신고 절차·시스템적 위험 완화 의무를 부과하고, 위반 확정 시 전 세계 연 매출의 최대 6%까지 과징금을 부과할 수 있는 EU 규정이다. 2026년 12월 3일 EU 집행위는 페이스북·인스타그램 사기 광고 대응 미흡을 이유로 메타에 예비 위반 판단을 내렸다.
@@ -126,3 +128,6 @@ EU 집행위가 비준수 결정을 최종 확정하면 해당 사업자의 전 
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 디지털서비스법 (EU Digital Services Act)." 버전 7f8da481, 2026-12-04. https://mimirwiki.com/ko/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-digital-services-act](https://mimirwiki.com/ko/wiki/eu-digital-services-act)

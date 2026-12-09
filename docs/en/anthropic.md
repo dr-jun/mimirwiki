@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/anthropic
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/anthropic](https://mimirwiki.com/wiki/anthropic)
+
 # Anthropic
 
 > Anthropic, PBC is a Delaware Public Benefit Corporation (Nasdaq: ANT) developing the Claude AI family under its Responsible Scaling Policy. Following its November 2026 IPO and six-week pretraining pause, Anthropic and AWS announced on-premises Claude inference in customer data centers via AWS AI Factories on December 2, 2026. On December 4, 2026, Chief Science Officer Jared Kaplan published Anthropic's pretraining loss trend and proposed combining loss metrics, capability benchmarks, and independent evaluations to pace frontier AI development.
@@ -179,3 +181,6 @@ Chief Science Officer Jared Kaplan shared Anthropic's pretraining loss curve and
 ## Cite this page
 
 Mimirwiki. "Anthropic." Version df281c07, 2026-12-05. https://mimirwiki.com/wiki/anthropic
+---
+
+Canonical page: [https://mimirwiki.com/wiki/anthropic](https://mimirwiki.com/wiki/anthropic)

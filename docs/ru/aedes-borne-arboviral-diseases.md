@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ru/wiki/aedes-borne-arboviral-diseases)
+
 # Арбовирусные заболевания, передаваемые комарами рода Aedes
 
 > Основные арбовирусные инфекции, передаваемые комарами рода Aedes, включают денге, чикунгунью и болезнь, вызванную вирусом Зика. 3 декабря 2026 года ВОЗ оценила их глобальный риск для общественного здравоохранения как умеренный. С января по сентябрь 2026 года зарегистрировано около 2,5 млн случаев денге (1 503 смерти) и 327 086 случаев чикунгуньи (98 смертей). Передача вируса Зика сохранялась на низком уровне.
@@ -129,3 +131,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Арбовирусные заболевания, передаваемые комарами рода Aedes." Версия ae3fb962, 2026-12-04. https://mimirwiki.com/ru/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ru/wiki/aedes-borne-arboviral-diseases)

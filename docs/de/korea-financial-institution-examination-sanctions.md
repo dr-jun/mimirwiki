@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/de/wiki/korea-financial-institution-examination-sanctions)
+
 # Aufsichtsprüfungen und Sanktionen für Finanzinstitute in Südkorea
 
 > Das südkoreanische System regelt turnusmäßige und anlassbezogene Prüfungen sowie Sanktionsverfahren. Es beruht auf dem Gesetz über die Errichtung der Finanzdienstleistungskommission (dessen Artikel 38 die prüfungspflichtigen Institute bestimmt), der zugehörigen Durchführungsverordnung und der Vorschrift über die Prüfung und Sanktionierung von Finanzinstituten. Am 27. November 2026 kündigten FSC und FSS gemeinsam einen Reformplan an. Turnusprüfungen sollen sich auf die präventive Bewertung der Geschäftsführung sowie auf Kernbereiche und Schwachstellen konzentrieren. Für anlassbezogene Prüfungen soll die Ankündigungsfrist auf sieben Geschäftstage verlängert werden. Ausnahmen von der Ankündigungspflicht sollen enger gefasst werden.
@@ -118,3 +120,6 @@ Nein. Die Mitteilung vom 27. November 2026 kündigte eine Reform an. Mit Stand v
 ## Diese Seite zitieren
 
 Mimirwiki. "Aufsichtsprüfungen und Sanktionen für Finanzinstitute in Südkorea." Version 85e358da, 2026-11-29. https://mimirwiki.com/de/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/de/wiki/korea-financial-institution-examination-sanctions)

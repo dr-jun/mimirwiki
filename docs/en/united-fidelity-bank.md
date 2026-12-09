@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/united-fidelity-bank](https://mimirwiki.com/wiki/united-fidelity-bank)
+
 # United Fidelity Bank
 
 > United Fidelity Bank, F.S.B., a federally chartered thrift based in Evansville, Indiana with roughly $5.9 billion in assets, was closed by the OCC on November 27, 2026 with the FDIC appointed as receiver. Under a purchase-and-assumption agreement, First-Citizens Bank & Trust Company assumed substantially all deposits and assets, reopening all 22 branches as First Citizens locations.
@@ -118,3 +120,6 @@ The 22 branches were located across Indiana, Illinois, Florida, Colorado, and th
 ## Cite this page
 
 Mimirwiki. "United Fidelity Bank." Version 196d6e69, 2026-11-28. https://mimirwiki.com/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/wiki/united-fidelity-bank](https://mimirwiki.com/wiki/united-fidelity-bank)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-winter-rainfall](https://mimirwiki.com/hi/wiki/korea-winter-rainfall)
+
 # दक्षिण कोरिया में शीतकालीन वर्षण
 
 > दक्षिण कोरिया में सर्दियों में बारिश और बर्फबारी दोनों होती हैं। सामान्य से अधिक तापमान के बीच दक्षिण-पश्चिम की गर्म, नम हवा उत्तर की ठंडी हवा से मिलने पर भारी बारिश हो सकती है। 4 दिसंबर 2026 को KMA ने 5 से 8 दिसंबर तक देशभर में बारिश का पूर्वानुमान दिया। गांगवोन, उत्तर जिओला और जेजू के पर्वतीय क्षेत्रों में कुछ स्थानों पर कुल वर्षा 120 मिमी से अधिक होने का अनुमान था, जबकि दिसंबर का सामान्य औसत वर्षण 19.8 से 28.6 मिमी है।
@@ -132,3 +134,6 @@ KMA ने गिरी हुई पत्तियों से वर्ष�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में शीतकालीन वर्षण." संस्करण 99ffee3f, 2026-12-04. https://mimirwiki.com/hi/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-winter-rainfall](https://mimirwiki.com/hi/wiki/korea-winter-rainfall)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ai-digital-omnibus
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/ko/wiki/eu-ai-digital-omnibus)
+
 # EU AI 디지털 옴니버스
 
 > 2025년 11월 19일 발의되어 2026년 7월 27일 발효된 EU AI 디지털 옴니버스는 중소기업(SME)용 간소화 특례를 소규모 중견기업(SMC)으로 확대하고, 부속서 III 고위험 AI 규정의 적용 개시일을 2027년 12월 2일로 조정했다. 유럽연합 집행위원회 제50조 지침에 따르면 개정된 경과규정에 따라 2026년 8월 2일 이전에 이미 EU 시장에 출시된 생성형 AI 시스템에는 제50조 제2항의 기계 판독 표시·탐지 의무를 맞추기 위한 경과기간이 2026년 12월 2일까지 부여됐다.
@@ -126,3 +128,6 @@ AI Act 제50조의 일반 투명성 의무는 2026년 8월 2일부터 유럽연�
 ## 이 문서 인용하기
 
 Mimirwiki. "EU AI 디지털 옴니버스." 버전 333d2a73, 2026-12-02. https://mimirwiki.com/ko/wiki/eu-ai-digital-omnibus
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/ko/wiki/eu-ai-digital-omnibus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/little-snitch-7](https://mimirwiki.com/ru/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Little Snitch 7 (версия 7.0, сборка 8100) вышла 7 декабря 2026 года. Этот межсетевой экран для приложений от Objective Development поддерживает версии macOS с 15.4 по 27. В уведомлениях о подключении появился помощник Research Assistant, который по запросу объясняет, к каким незнакомым серверам обращаются приложения. Он работает через прокси-сервер в ЕС, который обращается к Anthropic при отсутствии ответа в кэше. Прежнее меню состояния заменено интерактивным Центром управления.
@@ -118,3 +120,6 @@ Little Snitch 7.0 совместима с версиями от macOS 15.4 до 
 ## Цитировать эту страницу
 
 Mimirwiki. "Little Snitch 7." Версия 318e41e9, 2026-12-08. https://mimirwiki.com/ru/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/little-snitch-7](https://mimirwiki.com/ru/wiki/little-snitch-7)

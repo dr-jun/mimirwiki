@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/social-security-full-retirement-age](https://mimirwiki.com/ja/wiki/social-security-full-retirement-age)
+
 # 社会保障制度の完全退職年齢 (Full Retirement Age)
 
 > 連邦社会保障法（42 U.S.C. §416 および 20 CFR §404.409）の下で、完全退職年齢は1938年以前生まれの者の65歳から、1960年以降生まれの者の67歳へと段階的に引き上げられた。62歳で早期に請求すると月額給付は恒久的に減額され、FRAを過ぎて請求を遅らせると、70歳まで給付が増額される。2026年11月20日、Claiming Age Clarity Act（H.R. 5284）が成立し、法定の給付年齢は変更せずに、社会保障局の資料では「full retirement age」を「standard monthly benefit age」に置き換えるよう指示された。
@@ -119,3 +121,6 @@ H.R. 5284 の第2条の下で、社会保障局長は、施行から12か月後�
 ## このページを引用する
 
 Mimirwiki. "社会保障制度の完全退職年齢 (Full Retirement Age)." 版 8ca1ba0f, 2026-11-29. https://mimirwiki.com/ja/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/social-security-full-retirement-age](https://mimirwiki.com/ja/wiki/social-security-full-retirement-age)

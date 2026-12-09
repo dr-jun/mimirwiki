@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/rba-cash-rate-target](https://mimirwiki.com/de/wiki/rba-cash-rate-target)
+
 # Zielwert für den australischen Tagesgeldsatz (RBA Cash Rate Target)
 
 > Der Zielwert für den Tagesgeldsatz ist das wichtigste geldpolitische Instrument Australiens. Der geldpolitische Ausschuss der Reserve Bank of Australia legt ihn achtmal jährlich fest, um die Verbraucherpreisinflation zwischen 2 und 3 Prozent zu halten und Vollbeschäftigung zu fördern. Am 8. Dezember 2026 beließ er den Zielwert einstimmig bei 4,85 Prozent und verwies auf einen breit angelegten Inflationsdruck sowie auf das Risiko höherer Inflation durch Kraftstoffpreise und Kosten im Inland.
@@ -123,3 +125,6 @@ Gemäß der Erklärung zur Durchführung der Geldpolitik (Statement on the Condu
 ## Diese Seite zitieren
 
 Mimirwiki. "Zielwert für den australischen Tagesgeldsatz (RBA Cash Rate Target)." Version ee071367, 2026-12-08. https://mimirwiki.com/de/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/rba-cash-rate-target](https://mimirwiki.com/de/wiki/rba-cash-rate-target)

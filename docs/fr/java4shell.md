@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/java4shell](https://mimirwiki.com/fr/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > Signalée à Oracle par Quang Luong (Calif.io), qui a recouru à une analyse assistée par IA, et Albert Yang, cette faille résulte d’une erreur de calcul du masque d’écriture lors du décodage Base64 avec AVX-512 VBMI. Elle est classée critique selon CVSS v4.0 (9,2) et élevée selon CVSS v3.1 (8,1). Elle touche OpenJDK et Oracle Java SE 17 à partir de 17.0.6, ainsi que les branches 21, 25 et 27 et Oracle GraalVM 8u511b33-perf, sur Intel Ice Lake et AMD Zen 4 ou générations ultérieures. OpenJDK l’a corrigée dans les versions 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 et 27.0.1.0.3.
@@ -134,3 +136,6 @@ Les administrateurs peuvent désactiver l’intrinsèque vulnérable en ajoutant
 ## Citer cette page
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." Version 6204872b, 2026-11-24. https://mimirwiki.com/fr/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/java4shell](https://mimirwiki.com/fr/wiki/java4shell)

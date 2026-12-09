@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/college-football-playoff
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/college-football-playoff](https://mimirwiki.com/es/wiki/college-football-playoff)
+
 # Playoff de fútbol americano universitario (College Football Playoff, CFP)
 
 > Para la temporada 2026-27, el Playoff de la CFP opera con un cuadro de 12 equipos que culmina con el Campeonato Nacional del 25 de enero de 2027 en Las Vegas, con clasificaciones semanales de noviembre antes de la selección final. El 9 de noviembre de 2026, el Comité de Gestión de la CFP aprobó por unanimidad ampliar el Playoff a 24 equipos a partir de la temporada 2027-28, en virtud de un acuerdo exclusivo de derechos de medios con ESPN que abarca los 23 partidos hasta la temporada 2031-32.
@@ -127,3 +129,6 @@ Dieciséis de los 23 partidos totales del Playoff se jugarán en el campus de lo
 ## Citar esta página
 
 Mimirwiki. "Playoff de fútbol americano universitario (College Football Playoff, CFP)." Versión c5313357, 2026-11-29. https://mimirwiki.com/es/wiki/college-football-playoff
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/college-football-playoff](https://mimirwiki.com/es/wiki/college-football-playoff)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/yeti-holdings](https://mimirwiki.com/hi/wiki/yeti-holdings)
+
 # YETI होल्डिंग्स (YETI Holdings)
 
 > YETI Holdings, Inc. एक अमेरिकी आउटडोर उपभोक्ता उत्पाद कंपनी है जो इंसुलेटेड कूलर, बैग और ड्रिंकवेयर बेचती है। अपनी तीसरी तिमाही (3 अक्टूबर 2026 को समाप्त) में YETI ने 509.4 मिलियन अमेरिकी डॉलर की शुद्ध बिक्री (वर्ष-दर-वर्ष 4% वृद्धि, ड्रिंकवेयर की 8% वृद्धि के नेतृत्व में) और 0.91 डॉलर समायोजित EPS (49% वृद्धि) की रिपोर्ट दी। कंपनी ने पूर्ण वर्ष 2026 के समायोजित बिक्री वृद्धि मार्गदर्शन को लगभग 6% तक संशोधित किया, और नवंबर में ब्लैक फ्राइडे छूट भी दी गई।
@@ -121,3 +123,6 @@ TechRadar और Popular Science की नवंबर 2026 की कवरे
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "YETI होल्डिंग्स (YETI Holdings)." संस्करण 71b83a1a, 2026-11-28. https://mimirwiki.com/hi/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/yeti-holdings](https://mimirwiki.com/hi/wiki/yeti-holdings)

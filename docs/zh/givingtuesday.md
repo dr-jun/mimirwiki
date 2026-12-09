@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/givingtuesday
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/givingtuesday](https://mimirwiki.com/zh/wiki/givingtuesday)
+
 # GivingTuesday
 
 > GivingTuesday 是一项始于 2012 年的全球公益活动，每年美国感恩节后的星期二（2026 年 12 月 1 日）在 111 个国家举行。参与免费且无需注册；据 GivingTuesday Data Commons 估算，2025 年美国有 3,810 万人参与，捐款达 40 亿美元（2012 年以来累计 225 亿美元）。
@@ -120,3 +122,6 @@ GivingTuesday Data Commons 估算，2025 年 GivingTuesday 共有 3,810 万美�
 ## 引用本页
 
 Mimirwiki. "GivingTuesday." 版本 d775797e, 2026-12-01. https://mimirwiki.com/zh/wiki/givingtuesday
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/givingtuesday](https://mimirwiki.com/zh/wiki/givingtuesday)

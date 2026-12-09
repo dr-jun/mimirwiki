@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/pt/wiki/us-international-trade-in-goods-and-services)
+
 # Comércio Internacional de Bens e Serviços dos Estados Unidos
 
 > O Bureau do Censo dos EUA e o BEA publicam mensalmente os dados do comércio de bens e serviços na base do balanço de pagamentos. Em outubro de 2026, segundo o relatório divulgado em 8 de dezembro, o déficit comercial aumentou US$ 15,7 bilhões, para US$ 120,3 bilhões, com exportações de US$ 331,4 bilhões e importações de US$ 451,6 bilhões. O superávit de US$ 30,0 bilhões em serviços compensou parcialmente o déficit de US$ 150,3 bilhões em bens.
@@ -124,3 +126,6 @@ O relatório conjunto do BEA e do Bureau do Censo referente a novembro de 2026 e
 ## Citar esta página
 
 Mimirwiki. "Comércio Internacional de Bens e Serviços dos Estados Unidos." Versão ef218d4c, 2026-12-08. https://mimirwiki.com/pt/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/pt/wiki/us-international-trade-in-goods-and-services)

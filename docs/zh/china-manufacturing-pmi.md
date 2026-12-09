@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/china-manufacturing-pmi](https://mimirwiki.com/zh/wiki/china-manufacturing-pmi)
+
 # 中国制造业采购经理指数
 
 > 由中国国家统计局(NBS)和CFLP按月编制的中国官方制造业PMI，围绕50.0%荣枯线汇总五个分类指数。2026年11月数据(11月30日及12月1日发布)显示，综合制造业PMI从10月的49.3%微升0.1个百分点至49.4%，尽管生产回升至50.5%且综合PMI产出指数达到50.0%，制造业PMI仍低于50%。
@@ -120,3 +122,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "中国制造业采购经理指数." 版本 5f3eadc9, 2026-12-01. https://mimirwiki.com/zh/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/china-manufacturing-pmi](https://mimirwiki.com/zh/wiki/china-manufacturing-pmi)

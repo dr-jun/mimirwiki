@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasa-dart
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/nasa-dart](https://mimirwiki.com/fr/wiki/nasa-dart)
+
 # NASA DART
 
 > DART a percuté la lune Dimorphos de 151 mètres (en orbite autour de l'astéroïde Didymos de 730 mètres) le 26 septembre 2022, raccourcissant la période orbitale de Dimorphos autour de Didymos de 33 minutes. En mars 2026, la NASA a publié des recherches montrant que l'impact a également décalé l'orbite de 770 jours de la paire binaire autour du Soleil d'une fraction de seconde, première modification humaine mesurable de l'orbite solaire d'un corps céleste. Quatre ans plus tard, la sonde Hera de l'ESA est arrivée et a révélé fin novembre et début décembre 2026 (avec des publications de NASA APOD et JAXA TIRI) un cratère de la taille d'un stade aplatissant une face de Dimorphos, un basculement chaotique et des centaines de rochers en orbite.
@@ -124,3 +126,6 @@ Non. La NASA a choisi le système binaire Didymos-Dimorphos comme cible sûre d'
 ## Citer cette page
 
 Mimirwiki. "NASA DART." Version 4a14475b, 2026-12-02. https://mimirwiki.com/fr/wiki/nasa-dart
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/nasa-dart](https://mimirwiki.com/fr/wiki/nasa-dart)

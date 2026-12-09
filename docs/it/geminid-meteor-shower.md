@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/geminid-meteor-shower](https://mimirwiki.com/it/wiki/geminid-meteor-shower)
+
 # Sciame meteorico delle Geminidi
 
 > Le Geminidi (004 GEM) sono uno sciame meteorico annuale di metà dicembre associato a 3200 Phaethon, un asteroide o una possibile cometa rocciosa. Le meteore viaggiano a 35 km/s. Per il 2026, l’IMO prevede un massimo prolungato senza interferenza lunare, centrato alle 14:00 UT del 14 dicembre, con uno ZHR teorico di 150. La NASA stima 40-50 meteore visibili all’ora sotto un tipico cielo buio.
@@ -117,3 +119,6 @@ Lo ZHR è un massimo teorico che presuppone un cielo completamente buio e privo 
 ## Cita questa pagina
 
 Mimirwiki. "Sciame meteorico delle Geminidi." Versione a64caeb0, 2026-11-30. https://mimirwiki.com/it/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/geminid-meteor-shower](https://mimirwiki.com/it/wiki/geminid-meteor-shower)

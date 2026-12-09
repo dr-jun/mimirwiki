@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/united-fidelity-bank](https://mimirwiki.com/de/wiki/united-fidelity-bank)
+
 # United Fidelity Bank
 
 > United Fidelity Bank, F.S.B., eine bundesrechtlich lizenzierte Sparbank mit Sitz in Evansville, Indiana und rund 5,9 Milliarden US-Dollar Bilanzsumme, wurde am 27. November 2026 von der OCC geschlossen; die FDIC wurde zum Receiver bestellt. Im Rahmen einer Purchase-and-Assumption-Vereinbarung übernahm die First-Citizens Bank & Trust Company im Wesentlichen alle Einlagen und Vermögenswerte und eröffnete alle 22 Filialen als First-Citizens-Standorte wieder.
@@ -118,3 +120,6 @@ Die 22 Filialen lagen in Indiana, Illinois, Florida, Colorado und den U.S. Virgi
 ## Diese Seite zitieren
 
 Mimirwiki. "United Fidelity Bank." Version 0c6f88a2, 2026-11-28. https://mimirwiki.com/de/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/united-fidelity-bank](https://mimirwiki.com/de/wiki/united-fidelity-bank)

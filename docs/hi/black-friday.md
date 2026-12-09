@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/black-friday](https://mimirwiki.com/hi/wiki/black-friday)
+
 # ब्लैक फ्राइडे
 
 > ब्लैक फ्राइडे थैंक्सगिविंग के बाद आने वाले शुक्रवार को मनाया जाने वाला अमेरिका का वार्षिक खुदरा खरीदारी आयोजन है, जो 2026 में 2026-11-27 को पड़ता है। नेशनल रिटेल फेडरेशन के अनुसार, थैंक्सगिविंग सप्ताहांत के 18.27 करोड़ (182.7 million) खरीदारों में से 12.6 करोड़ (126 million) ब्लैक फ्राइडे पर खरीदारी करेंगे, जबकि Adobe Analytics 2026 में ऑनलाइन होलीडे बिक्री 275.1 अरब (billion) डॉलर रहने का अनुमान लगाता है।
@@ -121,3 +123,6 @@ Adobe Analytics ने 2026-09-28 को पूर्वानुमान ल�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ब्लैक फ्राइडे." संस्करण 2fadd489, 2026-11-25. https://mimirwiki.com/hi/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/black-friday](https://mimirwiki.com/hi/wiki/black-friday)

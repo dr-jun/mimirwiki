@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dun-aonghasa-quasar](https://mimirwiki.com/hi/wiki/dun-aonghasa-quasar)
+
 # दून एंगसा क्वासर
 
 > दून एंगसा क्वासर (EUCL J150452.291+625224.39, या J1504+6252) रेडशिफ्ट z = 8 से परे स्पेक्ट्रोस्कोपिक रूप से पुष्ट पहला क्वासर है, जिसे नवंबर 2026 में ESA के यूक्लिड द्वारा खोजा गया और केक, LBT, HST तथा JWST द्वारा पुष्ट किया गया। z = 8.129 (बिग बैंग के लगभग 63 करोड़ वर्ष बाद) पर स्थित इस क्वासर के केंद्र में लगभग 36 करोड़ सौर द्रव्यमान का अतिविशाल ब्लैक होल अनुमानित है।
@@ -121,3 +123,6 @@ ESA के यूक्लिड वाइड सर्वे चित्रो
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दून एंगसा क्वासर." संस्करण 69701a27, 2026-12-01. https://mimirwiki.com/hi/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dun-aonghasa-quasar](https://mimirwiki.com/hi/wiki/dun-aonghasa-quasar)

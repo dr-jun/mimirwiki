@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/geminid-meteor-shower](https://mimirwiki.com/ko/wiki/geminid-meteor-shower)
+
 # 쌍둥이자리 유성우 (Geminids)
 
 > 쌍둥이자리 유성우(004 GEM)는 3200 파에톤에서 기원해 초속 35 km로 대기권에 진입하는 12월 중순의 연례 유성우이다. 2026년 IMO 달력은 12월 14일 14시 UT를 중심으로 한 달빛 없는 넓은 극대(이론 ZHR 150, NASA 어두운 하늘 기준 시간당 40~50개)를 예보하고 있다.
@@ -117,3 +119,6 @@ ZHR 150은 복사점이 천정에 있고 광해·구름이 전혀 없는 이상�
 ## 이 문서 인용하기
 
 Mimirwiki. "쌍둥이자리 유성우 (Geminids)." 버전 19a6f890, 2026-11-30. https://mimirwiki.com/ko/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/geminid-meteor-shower](https://mimirwiki.com/ko/wiki/geminid-meteor-shower)

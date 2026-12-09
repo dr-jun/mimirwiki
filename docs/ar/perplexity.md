@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/perplexity
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/perplexity](https://mimirwiki.com/ar/wiki/perplexity)
+
 # بيربلكسيتي (Perplexity)
 
 > تشغّل بيربلكسيتي محرك إجابات بالذكاء الاصطناعي مدعومًا بنتائج الويب، ومنصة واجهات برمجة تطبيقات للمطورين تضم سبع خدمات: واجهة Agent API (`POST https://api.perplexity.ai/v1/agent`)، وواجهة Orchestrator API، وواجهة Search API (5.00 دولار لكل 1000 طلب قياسي، أو 1.00 دولار لكل 1000 طلب Fast Search، مع ما يصل إلى 5 استعلامات لكل طلب)، وواجهة Context API، وواجهة Monitor API (1.00 دولار لكل 1000 تشغيل أو عنوان URL تم جلبه)، وواجهة Embeddings API، وواجهة Decisions API. وبعد إنهاء دعم Sonar Chat Completions القديمة في 27 سبتمبر 2026، انتقل المطورون إلى واجهة Agent API المتوافقة مع معيار Open Responses، والتي توفر وصولًا موحدًا إلى نماذج OpenAI وAnthropic وGoogle وxAI وZ.AI وMoonshot AI وNVIDIA وSonar، مع أدوات بحث مدمجة للويب والتمويل والأشخاص، وبيئات تنفيذ برمجي معزولة (sandboxes)، وأدوات MCP.
@@ -142,3 +144,6 @@ PerplexityBot/1.0 هو زاحف البحث الآلي لدى Perplexity، ويف
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بيربلكسيتي (Perplexity)." الإصدار c92a0f79, 2026-11-23. https://mimirwiki.com/ar/wiki/perplexity
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/perplexity](https://mimirwiki.com/ar/wiki/perplexity)

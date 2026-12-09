@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/insmed
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/insmed](https://mimirwiki.com/ko/wiki/insmed)
+
 # 인스메드 (Insmed Incorporated)
 
 > 인스메드(Insmed Incorporated, Nasdaq: INSM)는 미국 뉴저지주 브리지워터에 본사를 둔 바이오제약사로 Brinsupri와 Arikayce를 판매하며 2026년 3분기 매출 5억 2,440만 달러를 올렸다. 2026-11-23 Sanofi와 주당 현금 175.00달러(약 410억 달러 규모) 합병 계약을 체결해 11-24 발표했다. 발표문은 2027년 상반기 종결을 예상한다고 밝혔다.
@@ -144,3 +146,6 @@ Form 8-K에 공시된 합병 계약에 따라 유통 중인 인스메드 보통�
 ## 이 문서 인용하기
 
 Mimirwiki. "인스메드 (Insmed Incorporated)." 버전 0f352875, 2026-11-25. https://mimirwiki.com/ko/wiki/insmed
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/insmed](https://mimirwiki.com/ko/wiki/insmed)

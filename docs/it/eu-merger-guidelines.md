@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/eu-merger-guidelines](https://mimirwiki.com/it/wiki/eu-merger-guidelines)
+
 # Orientamenti dell’UE sulle concentrazioni
 
 > Il 7 dicembre 2026 la Commissione europea ha adottato nuovi orientamenti unificati sulle concentrazioni (C(2026) 8802 final), concludendo un riesame durato 20 mesi e sostituendo gli orientamenti sulle concentrazioni orizzontali del 2004 e quelli sulle concentrazioni non orizzontali del 2008. Il quadro aggiornato si applica alle concentrazioni notificate dal 1º gennaio 2027 e rivede il modo in cui la Commissione tiene conto del potere di mercato, dei vantaggi di scala, degli incrementi di efficienza, della concorrenza potenziale e della giurisprudenza della CGUE in tutti i settori economici.
@@ -113,3 +115,6 @@ Le autorità nazionali garanti della concorrenza dello SEE hanno espresso un amp
 ## Cita questa pagina
 
 Mimirwiki. "Orientamenti dell’UE sulle concentrazioni." Versione 440f732a, 2026-12-07. https://mimirwiki.com/it/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/eu-merger-guidelines](https://mimirwiki.com/it/wiki/eu-merger-guidelines)

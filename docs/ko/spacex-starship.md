@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/spacex-starship](https://mimirwiki.com/ko/wiki/spacex-starship)
+
 # 스페이스X 스타십 (SpaceX Starship)
 
 > 2026년 11월 13~14일 스페이스X는 미국 텍사스주 보카치카 스타베이스(Starbase) 제2발사대(Pad 2)에서 업그레이드된 스타십 V3(부스터 22호 및 측면에 'Don't Panic'이 새겨진 쉽 42호)의 제15차 통합 비행 시험(IFT-15)을 완수했다. 1,800만 파운드(약 8,160톤) 이상의 이륙 추력을 내는 랩터 3 엔진 33기로 발사된 IFT-15는 스타링크 V3 위성 26기를 궤도에 배치하고 22시간 동안 지구를 14바퀴 공전한 뒤, 2026년 11월 14일 21:20:02 UTC(미 동부시간 오후 4시 20분)에 사상 최초로 2단 궤도 우주선(Ship 42)을 발사탑 '젓가락(chopsticks)' 로봇팔로 공중 포획하는 데 성공했다(1단 부스터 22호는 연료 부족 및 유도제어 판단에 따라 멕시코만 해상 착수로 자동 전환되었다).
@@ -130,3 +132,6 @@ IFT-15 이전에는 1단 부스터인 슈퍼 헤비를 발사 수 분 만에 발
 ## 이 문서 인용하기
 
 Mimirwiki. "스페이스X 스타십 (SpaceX Starship)." 버전 22ace727, 2026-11-23. https://mimirwiki.com/ko/wiki/spacex-starship
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/spacex-starship](https://mimirwiki.com/ko/wiki/spacex-starship)

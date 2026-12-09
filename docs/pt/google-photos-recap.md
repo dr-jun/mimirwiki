@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/google-photos-recap](https://mimirwiki.com/pt/wiki/google-photos-recap)
+
 # Retrospectiva do Google Fotos
 
 > A Retrospectiva do Google Fotos foi lançada em dezembro de 2024 e chegou à terceira edição em 7 de dezembro de 2026 para Android e iOS. Disponível em dezembro no carrossel de memórias em destaque e na aba Coleções, a edição de 2026 permite trocar fotos, ocultar pessoas, escolher a trilha sonora e editar clipes com modelos do CapCut. Os usuários que ativam os recursos do Gemini no Google Fotos também recebem legendas e histórias temáticas geradas pelo Gemini.
@@ -122,3 +124,6 @@ Segundo a central de privacidade dos recursos do Gemini no Google Fotos, os dado
 ## Citar esta página
 
 Mimirwiki. "Retrospectiva do Google Fotos." Versão 7e343ec8, 2026-12-08. https://mimirwiki.com/pt/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/google-photos-recap](https://mimirwiki.com/pt/wiki/google-photos-recap)

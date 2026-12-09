@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/fr/wiki/ny-fed-survey-of-consumer-expectations)
+
 # Enquête de la Fed de New York sur les anticipations des consommateurs
 
 > La SCE de la Fed de New York suit les anticipations des ménages américains concernant l’inflation, l’emploi, les revenus du travail et le crédit auprès d’un panel rotatif d’environ 1 200 chefs de ménage interrogés chaque mois. Dans l’enquête menée du 1er au 30 novembre 2026 et publiée le 7 décembre 2026, les anticipations médianes d’inflation ont reculé à 3,5 % à un an (-0,4 point) et à 3,2 % à trois ans (-0,1 point). La médiane à cinq ans est restée à 3,0 %.
@@ -128,3 +130,6 @@ La SCE est menée en ligne auprès d’un panel rotatif représentatif à l’é
 ## Citer cette page
 
 Mimirwiki. "Enquête de la Fed de New York sur les anticipations des consommateurs." Version 571729e5, 2026-12-08. https://mimirwiki.com/fr/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/fr/wiki/ny-fed-survey-of-consumer-expectations)

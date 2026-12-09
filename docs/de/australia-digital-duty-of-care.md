@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/australia-digital-duty-of-care](https://mimirwiki.com/de/wiki/australia-digital-duty-of-care)
+
 # Digitale Sorgfaltspflicht Australiens (Australia's Digital Duty of Care)
 
 > Die Digitale Sorgfaltspflicht Australiens ist ein gesetzlicher Rahmen, der mit dem Online Safety Amendment (Digital Duty of Care) Bill 2026 geschaffen wurde und am 25. November 2026 vom Parlament verabschiedet wurde. Plattformen, Apps, Spiele und KI-Chatbots müssen schwerwiegende Schäden für Nutzer proaktiv abwenden. Verstöße werden mit Sanktionen von bis zu 5 % des weltweiten Jahresumsatzes geahndet, und nach der königlichen Zustimmung gilt eine Übergangsfrist von 12 Monaten.
@@ -117,3 +119,6 @@ Sie verlagert die Regulierung von reaktiven Branchenkodizes und Entfernungen hin
 ## Diese Seite zitieren
 
 Mimirwiki. "Digitale Sorgfaltspflicht Australiens (Australia's Digital Duty of Care)." Version e2b42630, 2026-11-28. https://mimirwiki.com/de/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/australia-digital-duty-of-care](https://mimirwiki.com/de/wiki/australia-digital-duty-of-care)

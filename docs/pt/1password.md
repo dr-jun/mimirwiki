@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/1password
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/1password](https://mimirwiki.com/pt/wiki/1password)
+
 # 1Password
 
 > 1Password é um gerenciador de senhas com criptografia de chave dupla. Após uma invasão detectada em 2026-11-19 por meio da conta corporativa do GitHub de um funcionário, comprometida, a empresa divulgou em 2026-11-25 que nomes, e-mails de acesso, identificadores e chaves públicas de um subconjunto de clientes foram copiados. O conteúdo criptografado dos cofres e as chaves de descriptografia não foram afetados.
@@ -110,3 +112,6 @@ A 1Password afirmou que os usuários não precisam atualizar nada em suas contas
 ## Citar esta página
 
 Mimirwiki. "1Password." Versão 6dedc07a, 2026-11-26. https://mimirwiki.com/pt/wiki/1password
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/1password](https://mimirwiki.com/pt/wiki/1password)

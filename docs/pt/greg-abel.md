@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/greg-abel](https://mimirwiki.com/pt/wiki/greg-abel)
+
 # Greg Abel
 
 > Greg Abel (Gregory E. Abel) é o diretor-presidente da Berkshire Hathaway Inc. desde 1º de janeiro de 2026, quando sucedeu Warren E. Buffett. Membro do conselho de administração desde 2018 e ex-CEO da Berkshire Hathaway Energy, Abel supervisiona as operações e as principais decisões de alocação de capital. Howard G. Buffett ocupa a presidência não executiva do conselho desde a conclusão da transição de governança em setembro de 2026.
@@ -134,3 +136,6 @@ Segundo o Formulário 10-K de 2025 da Berkshire Hathaway, Ajit Jain (vice-presid
 ## Citar esta página
 
 Mimirwiki. "Greg Abel." Versão 3a5dcaea, 2026-12-03. https://mimirwiki.com/pt/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/greg-abel](https://mimirwiki.com/pt/wiki/greg-abel)

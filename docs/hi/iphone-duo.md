@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/iphone-duo
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/iphone-duo](https://mimirwiki.com/hi/wiki/iphone-duo)
+
 # iPhone Duo
 
 > iPhone Duo Apple का पहला बुक-स्टाइल फ़ोल्डेबल स्मार्टफ़ोन है, जिसे 9 सितंबर 2026 को पेश किया गया और 23 अक्टूबर 2026 को दुनिया भर में $1,999 से शुरू होने वाली कीमत पर जारी किया गया। इसमें 5.4 इंच की बाहरी Super Retina XDR कवर डिस्प्ले है और खुलने पर नैनो-टेक्सचर फ़िनिश वाली 7.6 इंच की Super Retina XDR OLED इनर स्क्रीन है। इसमें Apple A20 Pro चिप और iOS 27 है।
@@ -114,3 +116,6 @@ U.S. में iPhone Duo $1,999 से शुरू होता है, जि
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "iPhone Duo." संस्करण 76c47efb, 2026-11-28. https://mimirwiki.com/hi/wiki/iphone-duo
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/iphone-duo](https://mimirwiki.com/hi/wiki/iphone-duo)

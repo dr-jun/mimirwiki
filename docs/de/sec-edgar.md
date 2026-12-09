@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-edgar
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/sec-edgar](https://mimirwiki.com/de/wiki/sec-edgar)
+
 # SEC EDGAR
 
 > EDGAR (Electronic Data Gathering, Analysis, and Retrieval) ist das zentrale System der US-Wertpapieraufsicht SEC für die Einreichung von Wertpapierunterlagen wie den Formularen 10-K, 10-Q und 8-K. Die öffentliche Datenbank ist kostenlos durchsuchbar. Jeder Einreichende wird durch einen Central Index Key (CIK) identifiziert. Die JSON-APIs auf data.sec.gov erfordern keinen API-Schlüssel. Der automatisierte Zugriff ist auf 10 Anfragen pro Sekunde begrenzt.
@@ -193,3 +195,6 @@ Formular 10-K ist der Jahresbericht mit geprüftem Jahresabschluss. Formular 10-
 ## Diese Seite zitieren
 
 Mimirwiki. "SEC EDGAR." Version 79f8dab7, 2026-11-21. https://mimirwiki.com/de/wiki/sec-edgar
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/sec-edgar](https://mimirwiki.com/de/wiki/sec-edgar)

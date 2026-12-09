@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/voyager-1](https://mimirwiki.com/pt/wiki/voyager-1)
+
 # Voyager 1
 
 > A Voyager 1 é uma sonda espacial da NASA lançada em 1977 que explorou Júpiter e Saturno e entrou no espaço interestelar em agosto de 2012. Em 2026-11-18, às 10:16:07 UTC, tornou-se o primeiro objeto construído pelo ser humano a alcançar a distância de um dia-luz da Terra (cerca de 16,1 bilhões de milhas, ou 25,9 bilhões de quilômetros), confirmado pela NASA em 2026-11-19 por meio do sinal de portadora e de cálculos de trajetória.
@@ -129,3 +131,6 @@ A Voyager 1 é alimentada por geradores termoelétricos de radioisótopos, que c
 ## Citar esta página
 
 Mimirwiki. "Voyager 1." Versão 4738b2e8, 2026-11-25. https://mimirwiki.com/pt/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/voyager-1](https://mimirwiki.com/pt/wiki/voyager-1)

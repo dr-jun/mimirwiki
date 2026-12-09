@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/europa-clipper](https://mimirwiki.com/hi/wiki/europa-clipper)
+
 # यूरोपा क्लिपर
 
 > नासा ने यूरोपा क्लिपर को 14 अक्टूबर 2024 को यह जाँचने के लिए प्रक्षेपित किया कि बृहस्पति के बर्फ़ीले उपग्रह यूरोपा की सतह के नीचे जीवन के अनुकूल परिस्थितियाँ हैं या नहीं। मार्च 2025 में मंगल के पास से गुज़रने और 3 दिसंबर 2026 को 2,006 मील की ऊँचाई पर पृथ्वी से गुरुत्वीय सहायता लेने के बाद, यान का अप्रैल 2030 में बृहस्पति तक पहुँचना और यूरोपा के पास से लगभग 50 बार गुज़रना निर्धारित है।
@@ -136,3 +138,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपा क्लिपर." संस्करण 368dec7c, 2026-12-04. https://mimirwiki.com/hi/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/europa-clipper](https://mimirwiki.com/hi/wiki/europa-clipper)

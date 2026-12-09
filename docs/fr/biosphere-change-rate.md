@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/biosphere-change-rate](https://mimirwiki.com/fr/wiki/biosphere-change-rate)
+
 # Rythme de changement de la biosphère
 
 > Le rythme de changement de la biosphère mesure la vitesse d’évolution de la biodiversité, de la biomasse et du fonctionnement écologique aux échelles de temps géologique et contemporaine. Dans une étude publiée le 2 décembre 2026 dans Proceedings of the Royal Society B (DOI 10.1098/rspb.2026.1941), une équipe dirigée par l’université de Leicester a comparé les effets actuels des activités humaines à 31 épisodes géologiques. Elle conclut que la dégradation actuelle de la biosphère est la deuxième plus rapide de l’histoire de la Terre, après celle causée par l’impact de l’astéroïde du Crétacé-Paléogène, il y a 66 millions d’années.
@@ -125,3 +127,6 @@ L’évaluation mondiale de l’IPBES examine les tendances de la biodiversité 
 ## Citer cette page
 
 Mimirwiki. "Rythme de changement de la biosphère." Version 9736313e, 2026-12-05. https://mimirwiki.com/fr/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/biosphere-change-rate](https://mimirwiki.com/fr/wiki/biosphere-change-rate)

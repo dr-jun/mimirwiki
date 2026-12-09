@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/flood-watch](https://mimirwiki.com/ar/wiki/flood-watch)
+
 # مراقبة الفيضانات (Flood Watch)
 
 > مراقبة الفيضانات («استعد») تعني أن الظروف مواتية لحدوث فيضانات وأن الفيضان ممكن، لكنه ليس مؤكدًا ولا وشيكًا بعد. في المقابل، يعني تحذير الفيضانات (Flood Warning) («اتخذ إجراءً!») أن الفيضان وشيك أو يحدث بالفعل.
@@ -111,3 +113,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مراقبة الفيضانات (Flood Watch)." الإصدار ca6b436c, 2026-11-25. https://mimirwiki.com/ar/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/flood-watch](https://mimirwiki.com/ar/wiki/flood-watch)

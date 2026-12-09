@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/youtube-ai-music-policy](https://mimirwiki.com/it/wiki/youtube-ai-music-policy)
+
 # Norme di YouTube sulla musica generata con l’IA
 
 > Le norme di YouTube disciplinano le etichette per i brani creati principalmente con l’IA generativa, i compensi da abbonamento e il rilevamento facoltativo delle imitazioni vocali per gli artisti aderenti. Dopo aver avviato l’introduzione delle etichette nel lettore il 14 ottobre 2026, il 4 dicembre 2026 YouTube ha annunciato l’esclusione graduale dei brani interamente generati dall’IA dai compensi degli abbonamenti musicali, l’introduzione del rilevamento delle imitazioni della voce cantata e la priorità alla musica creata da persone nelle raccomandazioni.
@@ -121,3 +123,6 @@ L’annuncio di YouTube del 4 dicembre 2026 riguardava specificamente i compensi
 ## Cita questa pagina
 
 Mimirwiki. "Norme di YouTube sulla musica generata con l’IA." Versione 85aca26f, 2026-12-06. https://mimirwiki.com/it/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/youtube-ai-music-policy](https://mimirwiki.com/it/wiki/youtube-ai-music-policy)

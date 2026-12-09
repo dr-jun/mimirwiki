@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ru/wiki/korea-next-generation-launch-vehicle)
+
 # Южнокорейская ракета-носитель нового поколения (KSLV-III)
 
 > KSLV-III разрабатывается в рамках южнокорейской программы на 2023–2032 годы под руководством KASA и KARI. Системный интегратор программы  -  Hanwha Aerospace. Проект переведён на метановые двигатели класса тяги 80 тонн-сил и предусматривает повторное использование первой ступени. Цели программы включают выведение свыше 10 т на низкую околоземную орбиту и запуск лунного посадочного аппарата массой 1,8 т к 2032 году.
@@ -125,3 +127,6 @@ KARI планирует три запуска в рамках программы
 ## Цитировать эту страницу
 
 Mimirwiki. "Южнокорейская ракета-носитель нового поколения (KSLV-III)." Версия dea95165, 2026-12-07. https://mimirwiki.com/ru/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ru/wiki/korea-next-generation-launch-vehicle)

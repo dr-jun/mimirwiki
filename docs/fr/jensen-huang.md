@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/jensen-huang
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/jensen-huang](https://mimirwiki.com/fr/wiki/jensen-huang)
+
 # Jensen Huang
 
 > Huang dirige NVIDIA depuis sa création et a piloté sa diversification, des processeurs graphiques aux équipements pour les centres de données dédiés à l’IA et aux logiciels CUDA. Après avoir démissionné le 12 novembre 2026, il a été rétabli dans ses fonctions à l’unanimité par le conseil d’administration le 23 novembre. Début décembre 2026, il a été entendu par le Congrès américain au sujet de la surveillance des contrôles à l’exportation. Seul témoin à l’audition de la commission bancaire du Sénat le 3 décembre, il avait été entendu sous serment et à huis clos le 1er décembre par des commissions de la Chambre des représentants, dont les présidents ont publié le compte rendu de 253 pages le 4 décembre.
@@ -118,3 +120,6 @@ L’entretien du 1er décembre est documenté par le communiqué de la commissio
 ## Citer cette page
 
 Mimirwiki. "Jensen Huang." Version b6298827, 2026-12-07. https://mimirwiki.com/fr/wiki/jensen-huang
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/jensen-huang](https://mimirwiki.com/fr/wiki/jensen-huang)

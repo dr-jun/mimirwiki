@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/fr/wiki/abu-dhabi-grand-prix)
+
 # Grand Prix d’Abou Dabi
 
 > Le Grand Prix d’Abou Dabi est une épreuve du championnat du monde de Formule 1 disputée sur le circuit de Yas Marina, sur l’île de Yas, à Abou Dabi, aux Émirats arabes unis. Sa première édition a clôturé la saison 2009. La course compte 58 tours de 5,281 km, pour une distance totale de 306,188 km. Le Grand Prix Etihad Airways d’Abou Dabi de Formule 1 2026 se déroule du 4 au 6 décembre, avec les qualifications le 5 et la course le 6.
@@ -113,3 +115,6 @@ Au 5 décembre 2026, les résultats sont encore en attente. Le Grand Prix de 58 
 ## Citer cette page
 
 Mimirwiki. "Grand Prix d’Abou Dabi." Version ad3c97f3, 2026-12-05. https://mimirwiki.com/fr/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/fr/wiki/abu-dhabi-grand-prix)

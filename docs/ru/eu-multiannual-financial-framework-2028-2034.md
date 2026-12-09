@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ru/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # Многолетняя финансовая рамка ЕС на 2028–2034 годы
 
 > Европейская комиссия представила проект МФР на 2028–2034 годы (COM(2025) 571 final) 16 июля 2025 года. Рамка должна прийти на смену долгосрочному бюджету на 2021–2027 годы. Для её принятия требуются единогласие государств-членов в Совете ЕС и согласие Европейского парламента. После внеочередного заседания Европейского совета 26–27 ноября 2026 года председатель Еврокомиссии Урсула фон дер Ляйен сообщила о прогрессе в обсуждении новых собственных ресурсов ЕС и широкой поддержке налога на цифровые услуги, отметив, что до окончательного соглашения предстоит значительная работа.
@@ -117,3 +119,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Многолетняя финансовая рамка ЕС на 2028–2034 годы." Версия e6896f73, 2026-11-29. https://mimirwiki.com/ru/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ru/wiki/eu-multiannual-financial-framework-2028-2034)

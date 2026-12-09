@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/it/wiki/university-of-michigan-consumer-sentiment-index)
+
 # Indice di fiducia dei consumatori dell'Università del Michigan
 
 > L'indice di fiducia dei consumatori dell'Università del Michigan (ICS) misura mensilmente, tramite un'indagine, le opinioni dei consumatori statunitensi sull'economia. Il Survey Research Center, che segue queste tendenze dal 1946, pubblica dati preliminari e definitivi sulla fiducia complessiva, sulle condizioni economiche attuali, sulle aspettative dei consumatori e sulle aspettative di inflazione. Un grafico pubblicato il 4 dicembre 2026 ha mostrato un aumento della fiducia a dicembre, su livelli ancora inferiori a quelli di gennaio e febbraio 2026.
@@ -126,3 +128,6 @@ Sì. I rapporti mensili riportano le aspettative di inflazione dei consumatori a
 ## Cita questa pagina
 
 Mimirwiki. "Indice di fiducia dei consumatori dell'Università del Michigan." Versione c64a1406, 2026-12-05. https://mimirwiki.com/it/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/it/wiki/university-of-michigan-consumer-sentiment-index)

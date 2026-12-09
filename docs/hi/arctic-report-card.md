@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arctic-report-card
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/arctic-report-card](https://mimirwiki.com/hi/wiki/arctic-report-card)
+
 # आर्कटिक रिपोर्ट कार्ड
 
 > आर्कटिक रिपोर्ट कार्ड 2006 में शुरू हुआ एक वार्षिक, सहकर्मी-समीक्षित जलवायु आकलन है। इसका प्रकाशन लंबे समय तक NOAA ने किया और स्वतंत्र वैज्ञानिक समीक्षा का समन्वय आर्कटिक निगरानी और आकलन कार्यक्रम (AMAP) करता है। NOAA का मुख्य समर्थन समाप्त होने के बाद, अमेरिकी भूभौतिकीय संघ (AGU) ने 9 सितंबर 2026 को बुनियादी ढाँचे, वितरण और आयोजनों में सहयोग देने की घोषणा की, ताकि स्वतंत्र संपादकीय दल दिसंबर 2026 में 21वाँ वार्षिक संस्करण जारी कर सके।
@@ -121,3 +123,6 @@ AGU, AGU26 सम्मेलन के कार्यक्रम के अ�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "आर्कटिक रिपोर्ट कार्ड." संस्करण d97bc422, 2026-12-08. https://mimirwiki.com/hi/wiki/arctic-report-card
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/arctic-report-card](https://mimirwiki.com/hi/wiki/arctic-report-card)

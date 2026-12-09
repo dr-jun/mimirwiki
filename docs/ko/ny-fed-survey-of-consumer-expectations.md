@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ko/wiki/ny-fed-survey-of-consumer-expectations)
+
 # 뉴욕 연은 소비자기대조사
 
 > 뉴욕 연은 소비자기대조사는 약 1,200명의 미국 가구주 순환 패널을 통해 단기(1년)·중기(3년)·장기(5년) 물가 기대와 노동시장·가계금융 전망을 집계한다. 2026년 12월 7일 발표된 11월 조사(11월 1~30일 실시)에서 기대물가 중앙값은 1년 후 3.5%(-0.4%포인트), 3년 후 3.2%(-0.1%포인트)로 하락했고 5년 후는 3.0%로 보합을 유지했다.
@@ -128,3 +130,6 @@ SCE는 극단적 응답을 제거하지 않으므로 상한이 없는 물가·�
 ## 이 문서 인용하기
 
 Mimirwiki. "뉴욕 연은 소비자기대조사." 버전 0e026507, 2026-12-08. https://mimirwiki.com/ko/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ko/wiki/ny-fed-survey-of-consumer-expectations)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/uk-social-media-minimum-age](https://mimirwiki.com/de/wiki/uk-social-media-minimum-age)
+
 # Britische Vorschriften zum Mindestalter für soziale Medien
 
 > Am 8. Dezember 2026 legte das britische Ministerium für Digitales, Kultur, Medien und Sport (DCMS) dem Parlament einen Verordnungsentwurf vor, der das Mindestalter für Konten in sozialen Medien in England, Wales, Schottland und Nordirland auf 16 Jahre anhebt. Die zentralen Pflichten sollen vorbehaltlich der ausdrücklichen Zustimmung des Parlaments am 26. Mai 2027 in Kraft treten. Ofcom setzt sie auf Grundlage des Online Safety Act 2023 durch. Erfasste Anbieter müssen hochwirksame Verfahren zur Altersfeststellung (Highly Effective Age Assurance, HEAA) und Maßnahmen gegen die Umgehung der Altersgrenze einsetzen. Messenger-, Bildungs- und Musikstreaming-Apps bleiben ausgenommen. Die rechtliche Verantwortung liegt bei den Plattformbetreibern.
@@ -121,3 +123,6 @@ Ja. Vom Verbot von Social-Media-Konten für unter 16-Jährige ausgenommen sind D
 ## Diese Seite zitieren
 
 Mimirwiki. "Britische Vorschriften zum Mindestalter für soziale Medien." Version 5b9dee84, 2026-12-09. https://mimirwiki.com/de/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/uk-social-media-minimum-age](https://mimirwiki.com/de/wiki/uk-social-media-minimum-age)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bitcoin
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/bitcoin](https://mimirwiki.com/it/wiki/bitcoin)
+
 # Bitcoin
 
 > Bitcoin (BTC) è una rete di pagamento decentralizzata peer-to-peer e un asset digitale presentati nel 2008. La rete impedisce la doppia spesa con la prova di lavoro basata su hash e autentica le spese con firme digitali su curva ellittica (ECDSA e firme di Schnorr secondo BIP 340, entrambe su secp256k1). Nel dicembre 2026, Bitcoin ha subito un forte ribasso per i timori del mercato legati a debolezze crittografiche individuate dall'IA. Né OpenAI né Anthropic hanno indicato lo schema di firma di Bitcoin tra quelli interessati. Gli sviluppatori continuano a discutere proposte di mitigazione mediante soft fork, tra cui BIP 360.
@@ -124,3 +126,6 @@ Modificare le regole di convalida delle transazioni di Bitcoin richiede aggiorna
 ## Cita questa pagina
 
 Mimirwiki. "Bitcoin." Versione 3530c0c1, 2026-12-06. https://mimirwiki.com/it/wiki/bitcoin
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/bitcoin](https://mimirwiki.com/it/wiki/bitcoin)

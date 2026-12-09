@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/web-bot-auth
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/web-bot-auth](https://mimirwiki.com/zh/wiki/web-bot-auth)
+
 # Web Bot Auth
 
 > Web Bot Auth 是一种基于 RFC 9421 HTTP 消息签名构建的密码学认证协议，面向网络爬虫和 AI 代理等自动化 HTTP 客户端。客户端使用私钥对出站请求签名，并将公钥发布在通常位于 /.well-known/http-message-signatures-directory 的 JWKS 目录中，使服务器能够验证其身份。该规范由 IETF webbotauth 工作组制定。
@@ -181,3 +183,6 @@ Web Bot Auth 是一种 HTTP 层认证协议，允许网络爬虫和 AI 代理等
 ## 引用本页
 
 Mimirwiki. "Web Bot Auth." 版本 5fc6a053, 2026-11-23. https://mimirwiki.com/zh/wiki/web-bot-auth
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/web-bot-auth](https://mimirwiki.com/zh/wiki/web-bot-auth)

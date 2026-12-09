@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/medgemma-2
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/medgemma-2](https://mimirwiki.com/es/wiki/medgemma-2)
+
 # MedGemma 2
 
 > MedGemma 2 es una familia de modelos fundacionales multimodales con pesos abiertos para desarrollar aplicaciones de IA sanitaria. Google la lanzó el 3 de diciembre de 2026 sobre la arquitectura Gemma 4, con capacidad nativa para invocar herramientas médicas y fundamentar las respuestas en datos de referencia. Se ofrece en dos variantes: un modelo de mezcla de expertos de 26 mil millones de parámetros para servidores, con 4 mil millones activos por token, y el modelo ligero E4B, que puede ejecutarse localmente sin conexión mediante LiteRT-LM con unos 4 a 5 GB de RAM. Google lo presenta como una base de desarrollo que requiere ajuste fino y validación para cada tarea y carece de carácter de herramienta clínica autónoma.
@@ -123,3 +125,6 @@ No. MedGemma 2 es un modelo fundacional para desarrolladores sujeto a las condic
 ## Citar esta página
 
 Mimirwiki. "MedGemma 2." Versión bfb9bdee, 2026-12-06. https://mimirwiki.com/es/wiki/medgemma-2
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/medgemma-2](https://mimirwiki.com/es/wiki/medgemma-2)

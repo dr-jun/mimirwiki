@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/thanksgiving-day-us](https://mimirwiki.com/pt/wiki/thanksgiving-day-us)
+
 # Dia de Ação de Graças (Estados Unidos)
 
 > O Dia de Ação de Graças é um feriado federal dos Estados Unidos comemorado na quarta quinta-feira de novembro (26 de novembro em 2026), fixado pelo Congresso em dezembro de 1941. Em 2026, a Macy's celebra a 100ª edição de seu desfile pela NBC, Telemundo e Peacock, enquanto a AAA projeta que 81,5 milhões de americanos viajarão a pelo menos 50 milhas de casa.
@@ -129,3 +131,6 @@ O Congresso aprovou em 1941 uma resolução conjunta que estabeleceu o Dia de A�
 ## Citar esta página
 
 Mimirwiki. "Dia de Ação de Graças (Estados Unidos)." Versão 6e4d03c5, 2026-11-25. https://mimirwiki.com/pt/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/thanksgiving-day-us](https://mimirwiki.com/pt/wiki/thanksgiving-day-us)

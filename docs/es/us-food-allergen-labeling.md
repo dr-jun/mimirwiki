@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/us-food-allergen-labeling](https://mimirwiki.com/es/wiki/us-food-allergen-labeling)
+
 # Etiquetado de alérgenos alimentarios en Estados Unidos
 
 > La FALCPA (2004) y la Ley FASTER (2021) exigen que los alimentos envasados regulados por la FDA declaren nueve alérgenos principales en la lista de ingredientes o en una declaración «Contiene»: leche, huevo, pescado, crustáceos, frutos de cáscara, cacahuetes, trigo, soja y sésamo. Las advertencias como «puede contener» son voluntarias. Los alérgenos sin declarar dan lugar a retiradas supervisadas por la FDA.
@@ -123,3 +125,6 @@ Abdallah Candies retiró voluntariamente el lote 0BE1 de Plain Chocolate Fudge d
 ## Citar esta página
 
 Mimirwiki. "Etiquetado de alérgenos alimentarios en Estados Unidos." Versión a9c7ca1a, 2026-11-30. https://mimirwiki.com/es/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/us-food-allergen-labeling](https://mimirwiki.com/es/wiki/us-food-allergen-labeling)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/big-ten-football-championship-game](https://mimirwiki.com/wiki/big-ten-football-championship-game)
+
 # Big Ten Football Championship Game
 
 > The Big Ten Football Championship Game is the Big Ten Conference's annual title game played at Lucas Oil Stadium in Indianapolis since 2011. Following College Football Playoff expansion, the conference announced that the December 5, 2026 game between No. 1 Indiana and No. 2 UCLA is the 16th and final edition, awarding the Amos Alonzo Stagg Trophy and an automatic playoff berth.
@@ -123,3 +125,6 @@ As of December 4, 2026, the Big Ten Conference and its member institutions are s
 ## Cite this page
 
 Mimirwiki. "Big Ten Football Championship Game." Version 379b213d, 2026-12-04. https://mimirwiki.com/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/wiki/big-ten-football-championship-game](https://mimirwiki.com/wiki/big-ten-football-championship-game)

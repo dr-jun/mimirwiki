@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wi-fi-7
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/wi-fi-7](https://mimirwiki.com/hi/wiki/wi-fi-7)
+
 # वाई-फाई 7 (IEEE 802.11be)
 
 > वाई-फाई 7 (IEEE 802.11be) 320 MHz चैनल बैंडविड्थ, कई आवृत्ति बैंड पर मल्टी-लिंक ऑपरेशन और उन्नत सुरक्षा वाली वायरलेस लोकल एरिया नेटवर्क पीढ़ी है। 26 नवंबर 2026 को दक्षिण कोरिया के विज्ञान और ICT मंत्रालय ने 32,847 शहरी और महानगरीय बसों पर वाई-फाई 7 उन्नयन पूरा होने की घोषणा की, जिससे प्रति बस मासिक डेटा 330 GB और न्यूनतम गारंटीकृत गति 100 Mbps हो गई।
@@ -122,3 +124,6 @@ MSIT की 26 नवंबर 2026 की घोषणा के अनुस�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वाई-फाई 7 (IEEE 802.11be)." संस्करण 604c35cd, 2026-11-27. https://mimirwiki.com/hi/wiki/wi-fi-7
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/wi-fi-7](https://mimirwiki.com/hi/wiki/wi-fi-7)

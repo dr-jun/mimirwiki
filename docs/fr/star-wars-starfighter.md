@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/star-wars-starfighter
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/star-wars-starfighter](https://mimirwiki.com/fr/wiki/star-wars-starfighter)
+
 # Star Wars : Starfighter
 
 > Star Wars : Starfighter est un film autonome de Lucasfilm réalisé par Shawn Levy, écrit par Jonathan Tropper et porté par Ryan Gosling dans le rôle de Kade Auberon. Situé environ cinq ans après Star Wars : L'Ascension de Skywalker, il a débuté sa production au Royaume-Uni en août 2025, dévoilé sa première bande-annonce teaser et son affiche le 30 novembre 2026, et sortira au cinéma ainsi qu'en IMAX 70 mm le 28 mai 2027.
@@ -123,3 +125,6 @@ Oui. Lucasfilm a annoncé le 8 septembre 2026 que Star Wars : Starfighter a ét�
 ## Citer cette page
 
 Mimirwiki. "Star Wars : Starfighter." Version 5f940629, 2026-12-01. https://mimirwiki.com/fr/wiki/star-wars-starfighter
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/star-wars-starfighter](https://mimirwiki.com/fr/wiki/star-wars-starfighter)

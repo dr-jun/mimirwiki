@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-measles-surveillance](https://mimirwiki.com/ko/wiki/us-measles-surveillance)
+
 # 미국 홍역 감시체계
 
 > CDC는 각 관할 보건당국이 보고한 홍역 확진자와 집단발생을 전국 단위로 공개하며, 이 자료는 범미보건기구(PAHO)의 홍역 퇴치 기준 심사에 활용된다. 2026년 12월 1일자 CDC 감시 페이지(11월 24일 집계 기준)에 따르면 2026년 미국 홍역 확진자는 47개 관할구역과 해외 방문객을 합쳐 6,039명, 신규 집단발생은 43건으로 2025년 연간 2,289명에서 크게 늘었다. 2026년 11월 17일 CDC와 PAHO는 2025년 1월 20일 시작된 단일 전파 연쇄가 12개월 이상 지속됨에 따라 미국이 홍역 퇴치 지위를 상실했다고 발표했다.
@@ -127,3 +129,6 @@ PAHO 기준상 동일한 홍역 바이러스 유전자형과 계통이 국내에
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 홍역 감시체계." 버전 80d50063, 2026-12-02. https://mimirwiki.com/ko/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-measles-surveillance](https://mimirwiki.com/ko/wiki/us-measles-surveillance)

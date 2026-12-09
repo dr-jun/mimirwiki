@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dollar-general
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dollar-general](https://mimirwiki.com/ar/wiki/dollar-general)
+
 # دولار جنرال
 
 > دولار جنرال شركة تجزئة أمريكية تأسست عام 1939 وتدير متاجر بأسعار مخفضة في الأحياء. بلغ عدد متاجرها 21,220 في الولايات المتحدة والمكسيك حتى 30 أكتوبر 2026، وتركز على السلع الاستهلاكية والموسمية والملابس والمنتجات المنزلية. وفي 3 ديسمبر 2026، أعلنت أن صافي مبيعات الربع الثالث من السنة المالية 2026 بلغ 11.1 مليار دولار بزيادة سنوية قدرها 4.5%، وأن مبيعات المتاجر المماثلة ارتفعت 3.1%، والربح التشغيلي بلغ 476.5 مليون دولار بزيادة 11.9%، وربحية السهم المخففة بلغت 1.49 دولار بزيادة 16.4%. كما حدّثت توقعاتها للسنة المالية 2026 وأعلنت خطة عقارية للسنة المالية 2027 تشمل نحو 4,725 مشروعًا.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "دولار جنرال." الإصدار ebccadc2, 2026-12-06. https://mimirwiki.com/ar/wiki/dollar-general
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dollar-general](https://mimirwiki.com/ar/wiki/dollar-general)

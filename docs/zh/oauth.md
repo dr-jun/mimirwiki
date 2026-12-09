@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oauth
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/oauth](https://mimirwiki.com/zh/wiki/oauth)
+
 # OAuth
 
 > OAuth 是 IETF 制定的授权框架，使应用程序能够在不获取资源所有者凭据的情况下，凭授权服务器颁发的访问令牌访问 HTTP 资源。OAuth 2.0 于 2012 年 10 月通过 RFC 6749 发布，并于 2025 年 1 月由 RFC 9700 更新，广泛用于 OpenID Connect 和模型上下文协议的授权机制。
@@ -212,3 +214,6 @@ OpenID Connect 是构建在 OAuth 2.0（RFC 6749 和 RFC 6750）之上的认证�
 ## 引用本页
 
 Mimirwiki. "OAuth." 版本 b3da6492, 2026-11-23. https://mimirwiki.com/zh/wiki/oauth
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/oauth](https://mimirwiki.com/zh/wiki/oauth)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/dell-technologies](https://mimirwiki.com/es/wiki/dell-technologies)
+
 # Dell Technologies
 
 > Dell Technologies informó el 24 de noviembre de 2026 ingresos récord de 54.9 mil millones de dólares en el T3 FY27 (+103% interanual), impulsados por ingresos del ISG de 42.0 mil millones de dólares (+198% interanual) y ventas de servidores de IA por 22.0 mil millones (+291% interanual). La empresa elevó su previsión de ingresos para todo el año fiscal 2027 a 202.0 mil millones de dólares (+78% interanual), junto con una cartera de pedidos de IA de 132.3 mil millones de dólares.
@@ -111,3 +113,6 @@ Dell elevó su perspectiva para el año fiscal 2027 a 202.0 mil millones de dól
 ## Citar esta página
 
 Mimirwiki. "Dell Technologies." Versión 17516343, 2026-11-26. https://mimirwiki.com/es/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/dell-technologies](https://mimirwiki.com/es/wiki/dell-technologies)

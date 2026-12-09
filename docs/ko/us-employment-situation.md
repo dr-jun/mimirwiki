@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-employment-situation](https://mimirwiki.com/ko/wiki/us-employment-situation)
+
 # 미국 고용상황 보고서 (U.S. Employment Situation)
 
 > 미국 고용상황 보고서는 미국 노동통계국(BLS)이 가구 조사와 사업체 조사를 통해 비농업 일자리, 실업률, 근로시간, 임금을 매월 집계해 발표하는 보고서이다. 2026년 12월 4일 발표된 11월 지표에서 비농업 고용은 6,000명 감소하며 사실상 보합이었고 실업률은 4.0%를 기록했다.
@@ -132,3 +134,6 @@ BLS 보고서는 연방정부 셧다운으로 인해 2025년 10월 가구 조사
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 고용상황 보고서 (U.S. Employment Situation)." 버전 1e065423, 2026-12-04. https://mimirwiki.com/ko/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-employment-situation](https://mimirwiki.com/ko/wiki/us-employment-situation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ko/wiki/formula-one-2026-technical-regulations)
+
 # 포뮬러 1 2026 기술 규정
 
 > 차체 공기역학과 동력계를 동시에 전면 개편한 2026년 규정은 지면효과 벤투리 터널을 폐지하고 평평한 바닥과 대형 디퓨저, 가변 공기역학(Active Aero)을 도입했다. 동력계는 전기와 내연기관 출력을 약 50:50으로 배분하고 지속가능 연료를 사용하며, 리차지(Recharge)와 부스트(Boost) 에너지 관리 체계를 적용한다. 새 규정 첫 시즌은 2026년 12월 6일 아부다비 그랑프리로 막을 내렸으며, 9월 F1 위원회는 2027년 보완 개정안에도 합의했다.
@@ -114,3 +116,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "포뮬러 1 2026 기술 규정." 버전 42e9d0c9, 2026-12-07. https://mimirwiki.com/ko/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ko/wiki/formula-one-2026-technical-regulations)

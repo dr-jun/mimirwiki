@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/google-photos-recap](https://mimirwiki.com/zh/wiki/google-photos-recap)
+
 # Google 相册年度回顾
 
 > Google 相册年度回顾于 2024 年 12 月首次推出，第三届于 2026 年 12 月 7 日开始在 Android 和 iOS 上推出。用户可在 12 月通过精选回忆轮播和“合集”标签页查看 2026 年度回顾，并可替换照片、隐藏人物、选择配乐和使用 CapCut 模板编辑片段。启用 Google 相册中的 Gemini 功能后，还可获得 Gemini 生成的说明文字和主题故事。
@@ -122,3 +124,6 @@ Google 将标准年度回顾与 AI 增强的故事功能区分开来。只有启
 ## 引用本页
 
 Mimirwiki. "Google 相册年度回顾." 版本 ac6d2c17, 2026-12-08. https://mimirwiki.com/zh/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/google-photos-recap](https://mimirwiki.com/zh/wiki/google-photos-recap)

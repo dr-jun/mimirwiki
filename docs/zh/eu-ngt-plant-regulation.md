@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/zh/wiki/eu-ngt-plant-regulation)
+
 # 欧盟新基因组技术植物法规
 
 > 欧盟第 2026/1388 号法规于2026年6月17日通过，规范通过定向诱变和顺式基因转移这两种新基因组技术（NGT）获得的植物及其产品。该法规于2026年7月16日生效，自2028年7月17日起适用。NGT-1 植物须纳入公开数据库，种子须加贴标签。NGT-2 植物须全面遵守现行转基因生物（GMO）的可追溯性和标签规定。
@@ -132,3 +134,6 @@ NGT-1 植物须经过核验并列入欧盟公开数据库，其种子包装袋�
 ## 引用本页
 
 Mimirwiki. "欧盟新基因组技术植物法规." 版本 4493e838, 2026-12-03. https://mimirwiki.com/zh/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/zh/wiki/eu-ngt-plant-regulation)

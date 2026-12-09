@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/luhn-algorithm](https://mimirwiki.com/fr/wiki/luhn-algorithm)
+
 # Algorithme de Luhn
 
 > L’algorithme de Luhn est une formule de contrôle modulo 10 qui détecte les erreurs accidentelles de saisie dans les identifiants numériques. Son inventeur, Hans Peter Luhn, chercheur chez IBM, a déposé la demande de brevet US2950048A le 20 juillet 1954. Le brevet a été délivré le 23 août 1960. L’algorithme double un chiffre sur deux en partant de la droite, additionne les chiffres obtenus et vérifie que la somme est divisible par 10. Il vérifie uniquement le format des numéros de carte (PAN), des identifiants d’appareils mobiles (IMEI) et des identifiants nationaux des prestataires de soins aux États-Unis (NPI).
@@ -121,3 +123,6 @@ Il est prescrit pour le calcul du chiffre de contrôle des IMEI d’appareils mo
 ## Citer cette page
 
 Mimirwiki. "Algorithme de Luhn." Version cb7e68bd, 2026-12-04. https://mimirwiki.com/fr/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/luhn-algorithm](https://mimirwiki.com/fr/wiki/luhn-algorithm)

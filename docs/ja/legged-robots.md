@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/legged-robots](https://mimirwiki.com/ja/wiki/legged-robots)
+
 # 脚式ロボット
 
 > 脚式ロボットは、二足歩行ヒューマノイド、四足歩行ロボット、車輪付き脚式ハイブリッドなど、関節付き脚で移動するロボットである。2026年11月30日、中国商務部および税関総署は第63号公告（2026年12月29日発効）を発表し、高仕様の脚式・車輪付き脚式ロボット（2B905.a）、高トルク一体型関節（2B905.b）、専用ソフトウェア・技術（2D905、2E905）に両用品目輸出規制を課す一方、再構成不可能な単脚・二足ロボットを2B905.aから除外した。
@@ -118,3 +120,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "脚式ロボット." 版 b545e2f5, 2026-12-01. https://mimirwiki.com/ja/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/legged-robots](https://mimirwiki.com/ja/wiki/legged-robots)

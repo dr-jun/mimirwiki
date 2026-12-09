@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/oecd-economic-outlook](https://mimirwiki.com/de/wiki/oecd-economic-outlook)
+
 # OECD-Wirtschaftsausblick
 
 > Der OECD-Wirtschaftsausblick enthält zweimal jährlich makroökonomische Prognosen für die Weltwirtschaft, die OECD-Mitgliedstaaten und die G20-Volkswirtschaften. In der Ausgabe Nr. 120 vom 4. Dezember 2026 prognostizierte die OECD ein weltweites Wachstum von 3,2 % für 2026 und 3,3 % für 2027. Für Südkorea hob sie die Wachstumsprognosen auf 3,8 % beziehungsweise 3,1 % an.
@@ -131,3 +133,6 @@ Die OECD empfahl, die Haushaltsdisziplin beim Future Response Fund zu stärken, 
 ## Diese Seite zitieren
 
 Mimirwiki. "OECD-Wirtschaftsausblick." Version 66f1a387, 2026-12-04. https://mimirwiki.com/de/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/oecd-economic-outlook](https://mimirwiki.com/de/wiki/oecd-economic-outlook)

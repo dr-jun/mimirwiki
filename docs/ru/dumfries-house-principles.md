@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dumfries-house-principles](https://mimirwiki.com/ru/wiki/dumfries-house-principles)
+
 # Принципы Дамфрис-хауса в области ИИ
 
 > Фонд Дитчли опубликовал десять добровольных, юридически необязательных принципов Дамфрис-хауса в области ИИ 4 декабря 2026 года. Публикацию отметили на приёме в Букингемском дворце, который устроил король Карл III. Принципы, разработанные по итогам саммита по ИИ 17 сентября 2026 года в Дамфрис-хаусе в Шотландии, призывают к осмотрительности в передовых разработках, безопасности, честности и прозрачности ИИ на уровне проектирования, ответственности людей за решения с решающими последствиями и справедливому распределению выгод и издержек от ИИ.
@@ -117,3 +119,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Принципы Дамфрис-хауса в области ИИ." Версия 870f77d7, 2026-12-05. https://mimirwiki.com/ru/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dumfries-house-principles](https://mimirwiki.com/ru/wiki/dumfries-house-principles)

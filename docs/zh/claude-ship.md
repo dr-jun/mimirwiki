@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-ship
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/claude-ship](https://mimirwiki.com/zh/wiki/claude-ship)
+
 # Claude Ship
 
 > Claude Ship 是 Anthropic 面向 Claude Team 和 Enterprise 套餐推出的三款 GitHub 拉取请求智能体套件，包含 Code Review（正式发布）、PR Steward（公开测试版）和 Claude Approvals（公开测试版）。该套件于 2026-11-23 发布，可自动执行代码审查、修复提交和基于策略的审批检查，同时将合并强制控制交由仓库设置和 GitHub 规则处理。
@@ -140,3 +142,6 @@ Claude Ship 由 Code Review（正式发布）、PR Steward（公开测试版）�
 ## 引用本页
 
 Mimirwiki. "Claude Ship." 版本 1d16836d, 2026-11-24. https://mimirwiki.com/zh/wiki/claude-ship
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/claude-ship](https://mimirwiki.com/zh/wiki/claude-ship)

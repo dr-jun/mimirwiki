@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/wiki/gyeongnam-aerospace-cluster)
+
 # Gyeongnam Aerospace Cluster
 
 > The Gyeongnam Aerospace Cluster is South Korea's regional aerospace and defense industrial hub centered in Sacheon and Jinju, South Gyeongsang Province. Under a 1.5 trillion won investment memorandum of understanding signed on November 23, 2026, Korea Aerospace Industries (KAI) plans five-year investments from 2027 to 2031 spanning next-generation commercial aircraft technology, high-value aviation parts localization, satellite infrastructure, and next-generation combat systems.
@@ -116,3 +118,6 @@ KAI, K-SURE, and commercial banks signed a companion co-prosperity trade-finance
 ## Cite this page
 
 Mimirwiki. "Gyeongnam Aerospace Cluster." Version fd8e58db, 2026-11-28. https://mimirwiki.com/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/wiki/gyeongnam-aerospace-cluster)

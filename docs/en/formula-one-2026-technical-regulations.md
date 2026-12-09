@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/wiki/formula-one-2026-technical-regulations)
+
 # Formula 1 2026 Technical Regulations
 
 > Unusually overhauling both aerodynamics and power units simultaneously, the 2026 rules replaced ground-effect Venturi tunnels with flatter floors, larger diffusers, and Active Aero movable elements, while introducing an approximate 50-50 electric-to-combustion hybrid power unit running on Advanced Sustainable Fuels with Recharge and Boost energy modes. The first season under these rules concluded at the Abu Dhabi Grand Prix on December 6, 2026, following F1 Commission agreement in September 2026 on targeted 2027 refinements.
@@ -114,3 +116,6 @@ At its September 21, 2026 meeting, the F1 Commission agreed (subject to WMSC app
 ## Cite this page
 
 Mimirwiki. "Formula 1 2026 Technical Regulations." Version 5e5f597c, 2026-12-07. https://mimirwiki.com/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/wiki/formula-one-2026-technical-regulations)

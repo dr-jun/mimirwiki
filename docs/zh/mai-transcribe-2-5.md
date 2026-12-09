@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mai-transcribe-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mai-transcribe-2-5](https://mimirwiki.com/zh/wiki/mai-transcribe-2-5)
+
 # MAI-Transcribe-2.5
 
 > MAI-Transcribe-2.5 是微软 AI 自主研发的多语言自动语音识别（ASR）模型，接替 MAI-Transcribe-2。根据 2026 年 12 月 1 日发布的模型卡，该模型支持 65 种语言，具备自动语种识别、说话人区分、词级时间戳和最多 10,000 个词的关键词偏置功能，在微软的 21 语种基准测试中平均词错误率（WER）为 7.45%。OpenRouter 于 2026 年 12 月 3 日上线该模型的 API，标价为每小时 0.10 美元，页面注明支持 60 种语言。
@@ -119,3 +121,6 @@ OpenRouter 标价为每小时 0.10 美元，并通过 provider.options.azure 下
 ## 引用本页
 
 Mimirwiki. "MAI-Transcribe-2.5." 版本 b51834c0, 2026-12-04. https://mimirwiki.com/zh/wiki/mai-transcribe-2-5
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mai-transcribe-2-5](https://mimirwiki.com/zh/wiki/mai-transcribe-2-5)

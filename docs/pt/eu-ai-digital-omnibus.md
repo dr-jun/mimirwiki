@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ai-digital-omnibus
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/pt/wiki/eu-ai-digital-omnibus)
+
 # Omnibus Digital de IA da UE
 
 > Proposto em 19 de novembro de 2025, adotado em julho de 2026 e em vigor desde 27 de julho de 2026, o Omnibus Digital de IA da UE estende alívios de conformidade de PMEs para pequenas empresas de média capitalização (SMCs), ajusta datas de aplicação da IA de alto risco (como as regras do Anexo III a partir de 2 de dezembro de 2027) e esclarece regras de componentes de segurança. Nos termos da disposição transitória alterada explicada nas Diretrizes da Comissão Europeia sobre o Artigo 50, sistemas de IA generativa colocados no mercado da UE antes de 2 de agosto de 2026 receberam um período transitório até 2 de dezembro de 2026 para cumprir as obrigações de marcação legível por máquina e deteção do Artigo 50.º, n.º 2.
@@ -126,3 +128,6 @@ Ele estende simplificações de PMEs para pequenas empresas de média capitaliza
 ## Citar esta página
 
 Mimirwiki. "Omnibus Digital de IA da UE." Versão a70d14d0, 2026-12-02. https://mimirwiki.com/pt/wiki/eu-ai-digital-omnibus
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/pt/wiki/eu-ai-digital-omnibus)

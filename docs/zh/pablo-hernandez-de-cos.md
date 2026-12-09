@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/zh/wiki/pablo-hernandez-de-cos)
+
 # 帕布洛·埃尔南德斯·德科斯（Pablo Hernández de Cos）
 
 > 帕布洛·埃尔南德斯·德科斯是西班牙央行家，自2025年7月起担任国际清算银行总经理，并于2018年至2024年担任西班牙银行行长。2026年11月26日，欧元区成员国同意推荐他接替克里斯蒂娜·拉加德，出任欧洲中央银行行长。
@@ -122,3 +124,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "帕布洛·埃尔南德斯·德科斯（Pablo Hernández de Cos）." 版本 770ce6fd, 2026-11-27. https://mimirwiki.com/zh/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/zh/wiki/pablo-hernandez-de-cos)

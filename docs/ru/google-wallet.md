@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/google-wallet](https://mimirwiki.com/ru/wiki/google-wallet)
+
 # Google Wallet
 
 > На iPhone (запуск в США 17 ноября 2026 года) Google Wallet хранит посадочные талоны, билеты на мероприятия, карты лояльности и фитнес-клубов, чеки, данные об отслеживании посылок из Gmail и платёжные карты для онлайн-оплаты через Google Pay, но не поддерживает бесконтактную оплату в магазинах.
@@ -108,3 +110,6 @@ Google объявила о запуске Google Wallet для iOS в США 17 
 ## Цитировать эту страницу
 
 Mimirwiki. "Google Wallet." Версия 1dcc2826, 2026-11-26. https://mimirwiki.com/ru/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/google-wallet](https://mimirwiki.com/ru/wiki/google-wallet)

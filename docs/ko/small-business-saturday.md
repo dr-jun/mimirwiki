@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/small-business-saturday
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/small-business-saturday](https://mimirwiki.com/ko/wiki/small-business-saturday)
+
 # 스몰 비즈니스 새터데이 (Small Business Saturday)
 
 > 스몰 비즈니스 새터데이는 미국 추수감사절 직후 토요일(2026년 11월 28일)에 지역 독립 소상공인 이용을 장려하는 연례 캠페인이다. 2010년 아메리칸 익스프레스가 시작해 2011년부터 미국 중소기업청(SBA)이 공동 후원하며 블랙프라이데이와 사이버먼데이 사이 연휴 쇼핑 기간에 열린다.
@@ -117,3 +119,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "스몰 비즈니스 새터데이 (Small Business Saturday)." 버전 18accbe6, 2026-11-28. https://mimirwiki.com/ko/wiki/small-business-saturday
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/small-business-saturday](https://mimirwiki.com/ko/wiki/small-business-saturday)

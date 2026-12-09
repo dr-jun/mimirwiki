@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ko/wiki/korea-statutory-retirement-age)
+
 # 한국의 법정 정년 (Statutory Retirement Age in South Korea)
 
 > 한국의 법정 정년은 현행 고령자고용법 제19조에 따라 만 60세 이상이다. 2026년 12월 3일 국회에 발의된 의안 2223544는 2028~2037년 원칙적 재고용 의무화와 2029년부터 2년마다 1세씩 2037년 65세로 단계적 상향하는 방안을 제안하고 있으며, 아직 시행된 법률이 아닌 심의 대상이다.
@@ -131,3 +133,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국의 법정 정년 (Statutory Retirement Age in South Korea)." 버전 ea18f21f, 2026-12-04. https://mimirwiki.com/ko/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ko/wiki/korea-statutory-retirement-age)

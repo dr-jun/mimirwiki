@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/big-ten-football-championship-game](https://mimirwiki.com/zh/wiki/big-ten-football-championship-game)
+
 # 十大联盟美式橄榄球冠军赛
 
 > 十大联盟美式橄榄球冠军赛自2011年起每年在印第安纳波利斯的卢卡斯石油体育场举行。大学美式橄榄球季后赛扩军后，十大联盟宣布，2026年12月5日由联盟排名第一的印第安纳大学对阵第二的加州大学洛杉矶分校的比赛为第16届暨最后一届。胜者将获得阿莫斯·阿隆佐·斯塔格奖杯和季后赛自动参赛资格。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "十大联盟美式橄榄球冠军赛." 版本 8598c21d, 2026-12-04. https://mimirwiki.com/zh/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/big-ten-football-championship-game](https://mimirwiki.com/zh/wiki/big-ten-football-championship-game)

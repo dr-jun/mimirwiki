@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dollar-general
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/dollar-general](https://mimirwiki.com/fr/wiki/dollar-general)
+
 # Dollar General
 
 > Fondée en 1939, Dollar General est une enseigne américaine de proximité à prix réduits qui comptait 21 220 magasins aux États-Unis et au Mexique au 30 octobre 2026. Elle vend principalement des produits de consommation courante, des articles saisonniers, des vêtements et des articles pour la maison. Le 3 décembre 2026, elle a annoncé pour le troisième trimestre de l’exercice 2026 un chiffre d’affaires net de 11,1 milliards de dollars américains (+4,5 % sur un an), une hausse des ventes à magasins comparables de 3,1 %, un résultat d’exploitation de 476,5 millions de dollars (+11,9 %) et un bénéfice dilué par action de 1,49 dollar (+16,4 %). Elle a aussi actualisé ses prévisions pour l’exercice 2026 et présenté un programme immobilier d’environ 4 725 projets pour l’exercice 2027.
@@ -125,3 +127,6 @@ Au 30 octobre 2026, Dollar General exploitait 21 220 magasins aux États-Unis (D
 ## Citer cette page
 
 Mimirwiki. "Dollar General." Version 8b037640, 2026-12-06. https://mimirwiki.com/fr/wiki/dollar-general
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/dollar-general](https://mimirwiki.com/fr/wiki/dollar-general)

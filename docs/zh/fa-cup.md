@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fa-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fa-cup](https://mimirwiki.com/zh/wiki/fa-cup)
+
 # 英格兰足总杯
 
 > 英格兰足总杯是英格兰足球总会主办的旗舰跨级别男子足球淘汰赛，包括六轮资格赛和八轮正赛，决赛在温布利球场举行。英超和英冠俱乐部从正赛第三轮加入。2026-27赛季正赛第三轮于2026年12月7日抽签，共32场对阵，比赛安排在2027年1月9日所在的周末前后，决赛定于2027年5月22日举行。
@@ -133,3 +135,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "英格兰足总杯." 版本 0cb6b94a, 2026-12-08. https://mimirwiki.com/zh/wiki/fa-cup
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fa-cup](https://mimirwiki.com/zh/wiki/fa-cup)

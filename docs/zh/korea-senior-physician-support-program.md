@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-senior-physician-support-program](https://mimirwiki.com/zh/wiki/korea-senior-physician-support-program)
+
 # 韩国资深医师活用支援项目
 
 > 由保健福祉部和国立中央医疗院资深医师支援中心运营的韩国资深医师活用支援项目，将符合临床资历标准的60岁及以上医师与地区公共医疗机构进行匹配。符合条件的招聘机构在全职聘用（每周至少30小时）时，可另行申请每月1,100万韩元、最长12个月的招聘补贴。2026年12月2日，保健福祉部和国立中央医疗院举办了“2026年资深医师活用支援项目研讨会”，回顾了DoctorLink线上匹配平台于2026年8月全面改版后的运营情况。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国资深医师活用支援项目." 版本 00e80322, 2026-12-02. https://mimirwiki.com/zh/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-senior-physician-support-program](https://mimirwiki.com/zh/wiki/korea-senior-physician-support-program)

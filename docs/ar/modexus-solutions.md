@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/modexus-solutions
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/modexus-solutions](https://mimirwiki.com/ar/wiki/modexus-solutions)
+
 # مودكسوس سوليوشنز
 
 > تطوّر مودكسوس سوليوشنز، التي تتخذ من راسين بولاية ويسكونسن مقرًا لها وكانت تعمل سابقًا باسم مودين مانوفاكتشرنغ، وحدات تبريد (تشيلرات) وأنظمة تبريد بالهواء والسوائل لمراكز بيانات الذكاء الاصطناعي ولسوق التدفئة والتهوية وتكييف الهواء التجاري. في 8 و9 ديسمبر 2026، وقّعت سامسونغ إلكترونيكس اتفاقية اندماج نهائية للاستحواذ على 100% من مودكسوس مقابل 267.35 دولارًا أمريكيًا للسهم نقدًا، بقيمة إجمالية لحقوق الملكية تقارب 14.5 مليار دولار، أو 14.46 مليار دولار وفق إفصاحات DART. ومن المتوقع إتمام الصفقة في منتصف عام 2027، رهنًا بموافقة حاملي ثلثي الأسهم التي يحق لها التصويت على الأقل والحصول على الموافقات التنظيمية.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مودكسوس سوليوشنز." الإصدار 92df1dd4, 2026-12-09. https://mimirwiki.com/ar/wiki/modexus-solutions
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/modexus-solutions](https://mimirwiki.com/ar/wiki/modexus-solutions)

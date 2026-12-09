@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/yeti-holdings](https://mimirwiki.com/de/wiki/yeti-holdings)
+
 # YETI Holdings
 
 > YETI Holdings, Inc. ist ein US-amerikanisches Outdoor-Konsumgüterunternehmen, das isolierte Kühlboxen, Taschen und Trinkgefäße verkauft. Im dritten Quartal 2026 (Ende am 3. Oktober 2026) meldete YETI Nettoumsätze von 509,4 Mio. USD (+4 % gegenüber dem Vorjahr, getragen von 8 % Wachstum im Drinkware-Geschäft) und ein bereinigtes Ergebnis je Aktie von 0,91 USD (+49 %). Die bereinigte Umsatzprognose für 2026 liegt nun bei etwa 6 % Wachstum, und im November gab es Black-Friday-Rabatte.
@@ -121,3 +123,6 @@ Die Berichterstattung von TechRadar und Popular Science im November 2026 nannte 
 ## Diese Seite zitieren
 
 Mimirwiki. "YETI Holdings." Version 370cf091, 2026-11-28. https://mimirwiki.com/de/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/yeti-holdings](https://mimirwiki.com/de/wiki/yeti-holdings)

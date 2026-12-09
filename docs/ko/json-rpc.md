@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-rpc
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/json-rpc](https://mimirwiki.com/ko/wiki/json-rpc)
+
 # JSON-RPC
 
 > JSON-RPC는 요청, 응답, 통지, 오류, 배치 호출을 JSON 형식으로 인코딩하는 무상태 경량 원격 프로시저 호출(RPC) 프로토콜이다. JSON-RPC 워킹 그룹이 2010년 버전 2.0을 공개하고 2013년 갱신했다. 전송 프로토콜에 독립적이어서 HTTP, 소켓, 단일 프로세스 내부에서 동작하며 MCP, LSP, 이더리움 클라이언트의 메시지 교환에 쓰인다.
@@ -195,3 +197,6 @@ JSON-RPC 2.0은 필수 "jsonrpc": "2.0" 버전 필드, JSON 객체를 이용한 
 ## 이 문서 인용하기
 
 Mimirwiki. "JSON-RPC." 버전 f1db796d, 2026-11-23. https://mimirwiki.com/ko/wiki/json-rpc
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/json-rpc](https://mimirwiki.com/ko/wiki/json-rpc)

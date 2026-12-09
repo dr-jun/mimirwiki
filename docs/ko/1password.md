@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/1password
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/1password](https://mimirwiki.com/ko/wiki/1password)
+
 # 1패스워드 (1Password)
 
 > 1패스워드는 이중 키 암호화 방식의 비밀번호 관리 서비스다. 2026년 11월 19일 직원 GitHub 계정 침해로 탐지된 사고에 대해 회사는 11월 25일 일부 고객의 이름·로그인 이메일·식별자·공개키 등이 복사됐지만 암호화 금고 내용과 복호화 키는 안전하다고 설명했다.
@@ -110,3 +112,6 @@ TechCrunch와 MacRumors에 따르면 2026년 11월 19일 탐지된 이번 사고
 ## 이 문서 인용하기
 
 Mimirwiki. "1패스워드 (1Password)." 버전 7398370e, 2026-11-26. https://mimirwiki.com/ko/wiki/1password
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/1password](https://mimirwiki.com/ko/wiki/1password)

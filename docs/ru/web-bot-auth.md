@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/web-bot-auth
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/web-bot-auth](https://mimirwiki.com/ru/wiki/web-bot-auth)
+
 # Web Bot Auth
 
 > Web Bot Auth представляет собой протокол криптографической аутентификации автоматизированных HTTP-клиентов, включая веб-роботов и ИИ-агентов, на основе подписей HTTP-сообщений по RFC 9421. Клиенты подписывают исходящие запросы закрытым ключом, а серверы проверяют их подлинность по открытым ключам из каталога JWKS, обычно расположенного по адресу /.well-known/http-message-signatures-directory. Спецификацию разрабатывает рабочая группа IETF webbotauth.
@@ -181,3 +183,6 @@ Web Bot Auth представляет собой протокол аутенти
 ## Цитировать эту страницу
 
 Mimirwiki. "Web Bot Auth." Версия 6de0f957, 2026-11-23. https://mimirwiki.com/ru/wiki/web-bot-auth
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/web-bot-auth](https://mimirwiki.com/ru/wiki/web-bot-auth)

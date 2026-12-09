@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/form-10-k](https://mimirwiki.com/wiki/form-10-k)
+
 # Form 10-K
 
 > Form 10-K is the official annual report required of covered U.S. public reporting companies under 17 CFR §249.310 and Exchange Act rules §240.13a-1 and §240.15d-1. It discloses a company's business overview, risk factors, management's discussion and analysis (MD&A), and audited annual financial statements. Under current rules, filing deadlines after fiscal year-end are 60 days for large accelerated filers, 75 days for accelerated filers, and 90 days for all other registrants.
@@ -124,3 +126,6 @@ No. The May 21, 2026 Federal Register document is a proposed rule; the 60-, 75-,
 ## Cite this page
 
 Mimirwiki. "Form 10-K." Version 59658c79, 2026-12-04. https://mimirwiki.com/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/wiki/form-10-k](https://mimirwiki.com/wiki/form-10-k)

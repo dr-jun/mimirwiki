@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/medgemma-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/medgemma-2](https://mimirwiki.com/ar/wiki/medgemma-2)
+
 # MedGemma 2
 
 > MedGemma 2 عائلة نماذج تأسيسية مفتوحة الأوزان ومتعددة الوسائط، أصدرتها غوغل في 3 ديسمبر 2026 لمطوري الذكاء الاصطناعي في الرعاية الصحية. تستند إلى معمارية Gemma 4 وتدعم بشكل مدمج استدعاء الأدوات الطبية وإسناد المخرجات إلى مصادر مرجعية. تتوفر بنسختين: نموذج مزيج الخبراء 26B للخوادم، ينشّط 4 مليارات معلمة لكل رمز، ونموذج E4B خفيف يعمل على الجهاز دون اتصال عبر LiteRT-LM بنحو 4 إلى 5 غيغابايت من ذاكرة الوصول العشوائي. وتؤكد غوغل أنها نقطة انطلاق للمطورين تتطلب ضبطًا دقيقًا وتحققًا لكل مهمة، ولا تصلح أداة سريرية مستقلة.
@@ -123,3 +125,6 @@ MedGemma 2 26B MoE نموذج مزيج خبراء مخصص للخوادم، يض
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "MedGemma 2." الإصدار 643f599c, 2026-12-06. https://mimirwiki.com/ar/wiki/medgemma-2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/medgemma-2](https://mimirwiki.com/ar/wiki/medgemma-2)

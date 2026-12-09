@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/medgemma-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/medgemma-2](https://mimirwiki.com/ja/wiki/medgemma-2)
+
 # MedGemma 2
 
 > MedGemma 2は、Googleが2026年12月3日に公開した、重みを公開した医療AI開発者向けマルチモーダル基盤モデル群である。Gemma 4を基盤とし、医療用ツールの呼び出しとグラウンディングを標準で備える。サーバー向けの26B MoE（トークン当たり40億パラメータが有効）と、LiteRT-LMで端末上のオフライン実行に対応する軽量なE4B（RAM約4～5 GB）がある。Googleは、開発の出発点となるモデルであり、用途別のファインチューニングと検証が必要で、単独で臨床に使用できるツールではないとしている。
@@ -123,3 +125,6 @@ MedGemma 2は、GoogleのHealth AI Developer Foundations利用規約が適用さ
 ## このページを引用する
 
 Mimirwiki. "MedGemma 2." 版 084ca929, 2026-12-06. https://mimirwiki.com/ja/wiki/medgemma-2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/medgemma-2](https://mimirwiki.com/ja/wiki/medgemma-2)

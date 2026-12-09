@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/respiratory-syncytial-virus](https://mimirwiki.com/wiki/respiratory-syncytial-virus)
+
 # Respiratory Syncytial Virus (RSV)
 
 > Respiratory syncytial virus (RSV) is a common respiratory virus that can cause severe lower respiratory tract illness in infants, older adults, and people with underlying conditions. In its Week 47 update published on November 27, 2026, the European Centre for Disease Prevention and Control (ECDC) reported that RSV activity across the EU/EEA remains very low overall but is increasing.
@@ -122,3 +124,6 @@ Yes. WHO notes that several RSV vaccines and a long-acting monoclonal antibody h
 ## Cite this page
 
 Mimirwiki. "Respiratory Syncytial Virus (RSV)." Version c12f1d39, 2026-11-27. https://mimirwiki.com/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/wiki/respiratory-syncytial-virus](https://mimirwiki.com/wiki/respiratory-syncytial-virus)

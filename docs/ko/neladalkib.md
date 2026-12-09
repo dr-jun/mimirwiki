@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neladalkib
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/neladalkib](https://mimirwiki.com/ko/wiki/neladalkib)
+
 # 넬라달킵 (Neladalkib, 상품명 넬카미/Nelkarmi)
 
 > 2026년 11월 17일 미국 식품의약국(FDA)은 절제 불가능한 국소 진행성 또는 전이성 단계에서 알렉티닙(alectinib)으로만 이루어진 1차 ALK TKI 치료를 받았거나, 2회 이상의 이전 ALK TKI 및 백금 기반 화학요법 치료를 받은 성인 ALK 양성 비소세포폐암(NSCLC) 환자를 대상으로 넬카미(넬라달킵, NDA 220936, 권장 용량 1일 1회 150mg 경구 투여)를 가속 승인(Accelerated Approval)했다. 1/2상 ALKOVE-1 임상시험(NCT05384626)에서 넬라달킵은 알렉티닙 투여 후 코호트(N=67)에서 객관적 반응률(ORR) 49%(두개내 ORR 55%)를, 2회 이상 ALK TKI 및 백금 화학요법 후 코호트(N=155)에서 ORR 32%(두개내 ORR 26%)를 기록했으며 두 집단 모두 반응 환자의 절반 이상이 12개월 이상 반응을 유지했다.
@@ -141,3 +143,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "넬라달킵 (Neladalkib, 상품명 넬카미/Nelkarmi)." 버전 633869a9, 2026-11-23. https://mimirwiki.com/ko/wiki/neladalkib
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/neladalkib](https://mimirwiki.com/ko/wiki/neladalkib)

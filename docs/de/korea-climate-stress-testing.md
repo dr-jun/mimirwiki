@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-climate-stress-testing](https://mimirwiki.com/de/wiki/korea-climate-stress-testing)
+
 # Klimastresstests in Südkorea
 
 > Die Bank of Korea (BOK), die Finanzaufsicht (FSS) und die Wetterbehörde (KMA) führen die Klimastresstests gemeinsam durch. Frühere Tests betrachteten den Zeitraum von 2025 bis 2100. Der kurzfristige Test von 2026 untersucht für die Jahre 2026 bis 2030 physische, transitorische und kombinierte Klimarisiken bei 39 inländischen Banken und Versicherern. Laut den am 4. Dezember 2026 veröffentlichten Ergebnissen könnte das BIP im kombinierten Szenario 2028 um 2,5 % unter dem Basisszenario liegen und die Inflation um 0,96 Prozentpunkte höher ausfallen.
@@ -124,3 +126,6 @@ Nein. Die Schätzungen beruhen auf Simulationen mit Annahmen zu schweren Wettere
 ## Diese Seite zitieren
 
 Mimirwiki. "Klimastresstests in Südkorea." Version 634ac68d, 2026-12-05. https://mimirwiki.com/de/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-climate-stress-testing](https://mimirwiki.com/de/wiki/korea-climate-stress-testing)

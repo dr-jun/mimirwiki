@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cursor
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cursor](https://mimirwiki.com/ko/wiki/cursor)
+
 # Cursor
 
 > Cursor는 2022년 설립된 Anysphere, Inc.가 개발한 AI 코딩 에이전트이자 소프트웨어 개발 환경이다. 2026년 6월 SpaceX는 600억 달러 규모의 주식 거래로 Cursor를 인수하기로 합의했다. 2026-11-23 기준 Cursor는 The X Subscription을 통해 월 0달러부터 200달러까지의 요금제로 판매되며 Agent, Tab 자동 완성, Cloud Agents, Rules, Skills, MCP, CLI와 여러 제공사의 모델을 지원한다.
@@ -232,3 +234,6 @@ Cursor는 2022년 설립된 Anysphere, Inc.가 개발했습니다. 2026년 6월 
 ## 이 문서 인용하기
 
 Mimirwiki. "Cursor." 버전 bfcedd36, 2026-11-25. https://mimirwiki.com/ko/wiki/cursor
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cursor](https://mimirwiki.com/ko/wiki/cursor)

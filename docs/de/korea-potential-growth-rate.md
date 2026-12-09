@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-potential-growth-rate](https://mimirwiki.com/de/wiki/korea-potential-growth-rate)
+
 # Potenzialwachstum Südkoreas
 
 > In ihrer Issue Note Nr. 2026-33 vom 2. Dezember 2026 schätzte die Bank of Korea das durchschnittliche jährliche Potenzialwachstum Südkoreas für 2026 bis 2028 auf rund 2,4 Prozent, ein Plus von 0,1 Prozentpunkten gegenüber etwa 2,3 Prozent in den Jahren 2021 bis 2025. Nach der einheitlichen Methodik der Zentralbank markiert dies die erste Erholung seit den 2000er-Jahren, angetrieben durch einen starken Anstieg der totalen Faktorproduktivität (von 0,8 auf 1,3 Prozentpunkte) im Zuge des KI- und Halbleiterbooms. Der Kapitalbeitrag sank wegen der Bauflaute von 1,2 auf 0,9 Prozentpunkte, während der Arbeitsbeitrag stabil bei 0,3 Prozentpunkten lag.
@@ -121,3 +123,6 @@ In ihrem Wirtschaftsausblick vom November 2026 prognostizierte die Bank of Korea
 ## Diese Seite zitieren
 
 Mimirwiki. "Potenzialwachstum Südkoreas." Version de746937, 2026-12-02. https://mimirwiki.com/de/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-potential-growth-rate](https://mimirwiki.com/de/wiki/korea-potential-growth-rate)

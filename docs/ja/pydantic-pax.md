@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pydantic-pax
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/pydantic-pax](https://mimirwiki.com/ja/wiki/pydantic-pax)
+
 # Pydantic Pax
 
 > Pydantic Pax（pydantic-ai-pax）は、ベータ版の Pydantic AI Harness SDK 上に構築された公式のターミナル型コーディングエージェントで、Pydantic チームにより2026年11月25日に公開されました。モジュール化されたプラグイン中心の設計を採用し、既定の Coder 機能バンドルとサンドボックス化されたワークスペースツールを備えるほか、独自の Pydantic AI エージェント、MCP サーバー、Logfire トレーシング、切り替え可能なモデルプロバイダーに対応します。
@@ -115,3 +117,6 @@ Python 3.11 以上と uv があれば、uvx pydantic-ai-pax を直接実行す�
 ## このページを引用する
 
 Mimirwiki. "Pydantic Pax." 版 5bc94d1b, 2026-11-28. https://mimirwiki.com/ja/wiki/pydantic-pax
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/pydantic-pax](https://mimirwiki.com/ja/wiki/pydantic-pax)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-winter-rainfall](https://mimirwiki.com/de/wiki/korea-winter-rainfall)
+
 # Winterniederschlag in Südkorea
 
 > Winterniederschlag fällt in Südkorea als Regen oder Schnee. Bei überdurchschnittlichen Temperaturen kann Starkregen entstehen, wenn warme, feuchte Südwestluft auf kalte Luft aus Norden trifft. Am 4. Dezember 2026 sagte die KMA für den 5. bis 8. Dezember landesweit Regen und örtlich mehr als 120 mm in Gangwon, Nord-Jeolla und den Berglagen von Jeju voraus. Das Klimamittel für Dezember liegt bei 19,8 bis 28,6 mm.
@@ -132,3 +134,6 @@ Die KMA warnte vor Überschwemmungen in tiefer gelegenen Gebieten durch mit Herb
 ## Diese Seite zitieren
 
 Mimirwiki. "Winterniederschlag in Südkorea." Version ad6c05ef, 2026-12-04. https://mimirwiki.com/de/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-winter-rainfall](https://mimirwiki.com/de/wiki/korea-winter-rainfall)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/java4shell](https://mimirwiki.com/ru/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > Об уязвимости сообщили Oracle Куанг Луонг (Quang Luong) из Calif.io и Альберт Ян (Albert Yang). Луонг исследовал её с помощью ИИ. Уязвимость получила 9,2 балла по CVSS v4.0 (критическая) и 8,1 по CVSS v3.1 (высокая). Ошибка расчёта длины при декодировании Base64 приводит к записи за пределами буфера. Затронуты OpenJDK и Oracle Java SE 17 начиная с 17.0.6, а также ветки 21, 25 и 27 и Oracle GraalVM 8u511b33-perf на процессорах Intel Ice Lake, AMD Zen 4 и более новых. Исправление вошло в OpenJDK 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 и 27.0.1.0.3.
@@ -134,3 +136,6 @@ Java4Shell (CVE-2026-114938) представляет собой критиче�
 ## Цитировать эту страницу
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." Версия e9854fff, 2026-11-24. https://mimirwiki.com/ru/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/java4shell](https://mimirwiki.com/ru/wiki/java4shell)

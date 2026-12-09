@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ru/wiki/korea-antimicrobial-stewardship-program)
+
 # Национальная программа рационального применения противомикробных препаратов в Республике Корея
 
 > В ноябре 2024 года Корейское агентство по контролю и профилактике заболеваний (KDCA) запустило трёхлетнюю пилотную программу ASP в больницах при финансировании за счёт национального медицинского страхования. Команды врачей и фармацевтов проверяют назначения антибиотиков и предлагают корректировки. В первый год 78 больниц провели 321 661 вмешательство, из которых 81,9% были приняты. Согласно бюджету KDCA на 2027 год, объявленному 3 декабря 2026 года, финансирование национального плана по борьбе с устойчивостью к противомикробным препаратам выросло до 3,7 млрд южнокорейских вон. В эту сумму входят средства на развитие инфраструктуры ASP с учётом потребностей больниц.
@@ -125,3 +127,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Национальная программа рационального применения противомикробных препаратов в Республике Корея." Версия 018d4f65, 2026-12-05. https://mimirwiki.com/ru/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ru/wiki/korea-antimicrobial-stewardship-program)

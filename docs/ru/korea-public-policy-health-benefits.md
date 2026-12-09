@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ru/wiki/korea-public-policy-health-benefits)
+
 # Льготы общественной политики в области здравоохранения в Республике Корея
 
 > Льготы общественной политики в области здравоохранения в Республике Корея (Public Policy Health Benefits) представляют собой предлагаемый механизм возмещения по Национальному медицинскому страхованию, о котором Министерство здравоохранения и социального обеспечения объявило 27 ноября 2026 года. Вступление в силу запланировано на 1 января 2027 года. Механизм вознаграждает больницы за поддержание базовой региональной помощи и освобождает пациентов от расходов из собственного кармана по указанным региональным надбавкам к тарифам.
@@ -119,3 +121,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Льготы общественной политики в области здравоохранения в Республике Корея." Версия e8ca562d, 2026-11-28. https://mimirwiki.com/ru/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ru/wiki/korea-public-policy-health-benefits)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/geminid-meteor-shower](https://mimirwiki.com/ja/wiki/geminid-meteor-shower)
+
 # ふたご座流星群
 
 > ふたご座流星群（004 GEM）は、小惑星または岩石彗星とされるファエトン（小惑星番号3200）に由来し、毎年12月中旬に見られる。流星の大気突入速度は秒速35 km。国際流星機構（IMO）は、2026年12月14日14:00（世界時）を中心に、月明かりの影響がない長い極大を予測している。理想条件での天頂出現数（ZHR）は150で、NASAによる通常の暗い空での観測数の目安は1時間に40～50個である。
@@ -117,3 +119,6 @@ ZHRは、放射点が真上にあり、空が非常に暗く視界を遮るも�
 ## このページを引用する
 
 Mimirwiki. "ふたご座流星群." 版 2953167a, 2026-11-30. https://mimirwiki.com/ja/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/geminid-meteor-shower](https://mimirwiki.com/ja/wiki/geminid-meteor-shower)

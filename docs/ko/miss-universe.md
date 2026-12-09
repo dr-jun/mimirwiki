@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/miss-universe
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/miss-universe](https://mimirwiki.com/ko/wiki/miss-universe)
+
 # 미스 유니버스 (Miss Universe)
 
 > 미스 유니버스(Miss Universe)는 미스 유니버스 기구가 운영하는 국제 미인대회이다. 2026-11-24 푸에르토리코 산후안에서 열린 제75회 대회에서 116명의 참가자 중 푸에르토리코의 제니퍼 바레토(27세)가 우승해 최초의 기혼자·어머니 우승자가 되었다.
@@ -132,3 +134,6 @@ Telemundo 발표에 따르면 2026-11-26 목요일 오전 8시 30분(미국 동�
 ## 이 문서 인용하기
 
 Mimirwiki. "미스 유니버스 (Miss Universe)." 버전 71f76813, 2026-11-25. https://mimirwiki.com/ko/wiki/miss-universe
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/miss-universe](https://mimirwiki.com/ko/wiki/miss-universe)

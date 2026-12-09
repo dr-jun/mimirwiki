@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cohere-transcribe-2](https://mimirwiki.com/zh/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > Cohere Transcribe 2 是 2026 年 12 月 7 日按 Apache 2.0 许可证发布的语音识别模型系列，包括 20 亿参数的基础版（cohere-transcribe-2.0）和 4.5 亿参数的 Nano 版（cohere-transcribe-2.0-nano）。两款模型均可转写包括韩语在内的 14 种语言，在同一次编码器前向计算中生成分辨率为 10 毫秒的词级时间戳，并提供逐字转写和精简转写两种模式。据 Cohere 报告，基础版和 Nano 版的英语词错误率（WER）分别为 4.39% 和 5.22%。
@@ -119,3 +121,6 @@ Cohere Transcribe 2（cohere-transcribe-2.0）有 20 亿参数，以尽可能提
 ## 引用本页
 
 Mimirwiki. "Cohere Transcribe 2." 版本 8de9fa65, 2026-12-08. https://mimirwiki.com/zh/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cohere-transcribe-2](https://mimirwiki.com/zh/wiki/cohere-transcribe-2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/who-world-malaria-report](https://mimirwiki.com/ru/wiki/who-world-malaria-report)
+
 # Всемирный доклад ВОЗ о малярии
 
 > Ежегодный доклад ВОЗ содержит оценки глобального бремени малярии и результатов реализации Глобальной технической стратегии по борьбе с малярией на 2016–2030 годы. По оценкам выпуска от 9 декабря 2026 года, в 2025 году в мире произошло 287 млн случаев малярии и 634 тыс. смертей, из которых 464 тыс. (73 %) пришлись на детей младше пяти лет. Глобальные промежуточные цели по снижению заболеваемости и смертности к 2025 году не были достигнуты. Заболеваемость составила 64,2 случая на 1000 человек из группы риска, а финансирование в размере 3,55 млрд долл. США покрыло 38 % оценочной потребности.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Всемирный доклад ВОЗ о малярии." Версия 3ffde79f, 2026-12-09. https://mimirwiki.com/ru/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/who-world-malaria-report](https://mimirwiki.com/ru/wiki/who-world-malaria-report)

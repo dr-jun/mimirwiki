@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ebola-disease](https://mimirwiki.com/hi/wiki/ebola-disease)
+
 # एबोला रोग
 
 > एबोला रोग एक गंभीर फ़िलोवायरस संक्रमण है, जिसकी औसत केस मृत्यु दर लगभग 50% है। DRC में चल रहे 2026 बुंडिबुग्यो वायरस प्रकोप में 2026-11-17 तक 11,613 पुष्ट मामले और 5,678 मौतें दर्ज हुईं (48.9% CFR)। CDC के आँकड़ों के अनुसार, Contagion Live द्वारा रिपोर्ट किए गए सभी प्रभावित देशों के कुल आँकड़े 11,645 मामले और 5,683 मौतें हैं। बुंडिबुग्यो प्रजाति के लिए कोई स्वीकृत टीका या विशिष्ट उपचार उपलब्ध नहीं है।
@@ -117,3 +119,6 @@ WHO और डॉक्टर्स विदाउट बॉर्डर्स 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एबोला रोग." संस्करण 23c93ca6, 2026-11-26. https://mimirwiki.com/hi/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ebola-disease](https://mimirwiki.com/hi/wiki/ebola-disease)

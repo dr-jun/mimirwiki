@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/us-measles-surveillance](https://mimirwiki.com/es/wiki/us-measles-surveillance)
+
 # Vigilancia del sarampión en EE. UU.
 
 > Los CDC publican los totales de casos confirmados y brotes de sarampión en EE. UU. notificados por las jurisdicciones de salud, los cuales se evalúan anualmente según los criterios de eliminación de la Organización Panamericana de la Salud (OPS). Al 24 de noviembre de 2026 (publicado en la página de vigilancia de los CDC del 1 de diciembre de 2026), se notificaron 6,039 casos confirmados en EE. UU. y 43 brotes nuevos en 2026 en 47 jurisdicciones, frente a 2,289 casos en 2025. El 17 de noviembre de 2026, los CDC y la OPS anunciaron que Estados Unidos perdió su estatus de eliminación del sarampión tras persistir más de 12 meses una sola cadena de transmisión iniciada el 20 de enero de 2025.
@@ -127,3 +129,6 @@ Los totales publicados por los CDC incluyen únicamente los casos confirmados no
 ## Citar esta página
 
 Mimirwiki. "Vigilancia del sarampión en EE. UU.." Versión 0d68a568, 2026-12-02. https://mimirwiki.com/es/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/us-measles-surveillance](https://mimirwiki.com/es/wiki/us-measles-surveillance)

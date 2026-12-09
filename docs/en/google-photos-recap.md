@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/google-photos-recap](https://mimirwiki.com/wiki/google-photos-recap)
+
 # Google Photos Recap
 
 > Google Photos Recap is Google Photos' annual retrospective introduced in December 2024 and updated with its third edition on December 7, 2026 for Android and iOS. Accessible in the featured memories carousel and Collections tab during December, the 2026 Recap offers photo swapping, person hiding, soundtrack selection, CapCut template editing, and optional Gemini-generated captions and themed stories where Gemini features in Photos are enabled.
@@ -122,3 +124,6 @@ According to the Gemini features in Photos privacy hub, personal data in Google 
 ## Cite this page
 
 Mimirwiki. "Google Photos Recap." Version d9ad8b26, 2026-12-08. https://mimirwiki.com/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/wiki/google-photos-recap](https://mimirwiki.com/wiki/google-photos-recap)

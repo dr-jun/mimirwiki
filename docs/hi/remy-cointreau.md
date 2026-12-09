@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/remy-cointreau](https://mimirwiki.com/hi/wiki/remy-cointreau)
+
 # Rémy Cointreau
 
 > Rémy Cointreau पेरिस में मुख्यालय वाला फ़्रांसीसी स्पिरिट्स समूह है, जिसके पोर्टफ़ोलियो में कॉन्याक (Rémy Martin, LOUIS XIII) और लिकर व स्पिरिट्स (Cointreau, Mount Gay, Bruichladdich) शामिल हैं। 25 नवंबर 2026 को कंपनी ने 2026-27 की पहली छमाही की बिक्री 510.9 मिलियन यूरो (रिपोर्ट किए गए आधार पर +4.4%, ऑर्गेनिक +2.9%) और चालू परिचालन लाभ 126.7 मिलियन यूरो (रिपोर्ट किए गए आधार पर +16.6%) घोषित किया।
@@ -116,3 +118,6 @@ Rémy Cointreau ने ऑर्गेनिक बिक्री वृद्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Rémy Cointreau." संस्करण e31a8535, 2026-11-26. https://mimirwiki.com/hi/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/remy-cointreau](https://mimirwiki.com/hi/wiki/remy-cointreau)

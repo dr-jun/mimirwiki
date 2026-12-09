@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/hi/wiki/ship-sanitation-certificate-korea)
+
 # दक्षिण कोरिया में जहाज स्वच्छता प्रमाणपत्र
 
 > दक्षिण कोरिया का जहाज स्वच्छता प्रमाणपत्र (SSC) संगरोध अधिनियम के अनुच्छेद 27 और WHO अंतरराष्ट्रीय स्वास्थ्य विनियम के अंतर्गत KDCA द्वारा जारी एक आधिकारिक छह-माह का जहाज स्वच्छता प्रमाणपत्र है। 1 दिसंबर 2026 से प्रभावी, दक्षिण कोरिया का संशोधित पूर्ण-स्तरीय कार्यक्रम निरीक्षण-पूर्व दस्तावेज समीक्षा (जहाज के प्रकार के अनुसार 3 से 8 दस्तावेज), 9-क्षेत्र 58-मद की निरीक्षण जांच सूची और तीन महीने से कम शेष प्रमाणपत्र वैधता वाले जहाजों तक सीमित आवेदन समय को मानकीकृत करता है।
@@ -125,3 +127,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में जहाज स्वच्छता प्रमाणपत्र." संस्करण 8ce9fbf0, 2026-12-01. https://mimirwiki.com/hi/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/hi/wiki/ship-sanitation-certificate-korea)

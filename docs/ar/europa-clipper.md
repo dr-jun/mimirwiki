@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/europa-clipper](https://mimirwiki.com/ar/wiki/europa-clipper)
+
 # يوروبا كليبر
 
 > أطلقت ناسا يوروبا كليبر في 14 أكتوبر 2024 لدراسة ما إذا كانت الظروف تحت سطح يوروبا، قمر المشتري الجليدي، قادرة على دعم الحياة. وبعد تحليقها قرب المريخ في مارس 2025 واستفادتها من جاذبية الأرض على ارتفاع 2,006 أميال في 3 ديسمبر 2026، من المقرر أن تصل إلى المشتري في أبريل 2030 وتنفذ ما يقارب 50 تحليقًا قرب يوروبا.
@@ -136,3 +138,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "يوروبا كليبر." الإصدار efc37b64, 2026-12-04. https://mimirwiki.com/ar/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/europa-clipper](https://mimirwiki.com/ar/wiki/europa-clipper)

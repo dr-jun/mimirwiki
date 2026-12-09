@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arctic-report-card
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/arctic-report-card](https://mimirwiki.com/zh/wiki/arctic-report-card)
+
 # 北极报告卡
 
 > 《北极报告卡》是始于2006年的年度气候评估，此前由美国国家海洋和大气管理局（NOAA）发布，独立科学同行评审由北极监测与评估计划（AMAP）协调。在失去NOAA的主要支持后，美国地球物理联合会（AGU）于2026年9月9日宣布提供基础设施、发行和会议组织支持，使独立编辑团队得以于2026年12月发布第21期年度报告。
@@ -121,3 +123,6 @@ AGU和编辑团队在2026年9月的公告中指出，2026年过渡期之后的�
 ## 引用本页
 
 Mimirwiki. "北极报告卡." 版本 538ae8db, 2026-12-08. https://mimirwiki.com/zh/wiki/arctic-report-card
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/arctic-report-card](https://mimirwiki.com/zh/wiki/arctic-report-card)

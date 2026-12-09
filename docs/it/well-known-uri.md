@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/well-known-uri](https://mimirwiki.com/it/wiki/well-known-uri)
+
 # URI noti (Well-Known URIs)
 
 > Gli URI noti iniziano con /.well-known/ e servono a individuare servizi e metadati validi per l'intera origine. L'RFC 8615 dell'IETF (maggio 2019) sostituisce l'RFC 5785 e si applica a HTTP, HTTPS, WS e WSS. La IANA gestisce il registro secondo la politica Specification Required. Tra i suffissi registrati figurano security.txt, acme-challenge e openid-configuration.
@@ -197,3 +199,6 @@ La specifica llms.txt osserva che l'RFC 8615 riserva gli URI noti alla radice de
 ## Cita questa pagina
 
 Mimirwiki. "URI noti (Well-Known URIs)." Versione 274172f3, 2026-11-23. https://mimirwiki.com/it/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/well-known-uri](https://mimirwiki.com/it/wiki/well-known-uri)

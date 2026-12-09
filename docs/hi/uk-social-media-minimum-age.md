@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/uk-social-media-minimum-age](https://mimirwiki.com/hi/wiki/uk-social-media-minimum-age)
+
 # यूके में सोशल मीडिया की न्यूनतम आयु संबंधी विनियम
 
 > यूके के डिजिटल, संस्कृति, मीडिया और खेल विभाग (DCMS) ने 8 दिसंबर 2026 को इंग्लैंड, वेल्स, स्कॉटलैंड और उत्तरी आयरलैंड में सोशल मीडिया खातों की न्यूनतम आयु 16 वर्ष करने के लिए संसद के समक्ष मसौदा विनियम रखे। मसौदे को स्पष्ट संसदीय अनुमोदन की प्रक्रिया के तहत मंज़ूरी मिलने पर मुख्य दायित्व 26 मई 2027 से लागू होंगे। ऑफकॉम ऑनलाइन सुरक्षा अधिनियम 2023 के तहत उनका प्रवर्तन करेगा। विनियमों के दायरे में आने वाले सेवा प्रदाताओं को आयु की अत्यधिक प्रभावी पुष्टि (HEAA) करनी होगी और आयु सीमा को दरकिनार करने से रोकने के उपाय अपनाने होंगे। संदेश भेजने, शिक्षा और संगीत स्ट्रीमिंग के ऐप छूट के दायरे में रहेंगे। कानूनी ज़िम्मेदारी प्लेटफ़ॉर्म की होगी, बच्चों या माता-पिता की नहीं।
@@ -121,3 +123,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूके में सोशल मीडिया की न्यूनतम आयु संबंधी विनियम." संस्करण 93a6d7fc, 2026-12-09. https://mimirwiki.com/hi/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/uk-social-media-minimum-age](https://mimirwiki.com/hi/wiki/uk-social-media-minimum-age)

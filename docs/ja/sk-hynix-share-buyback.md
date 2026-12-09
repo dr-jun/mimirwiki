@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ja/wiki/sk-hynix-share-buyback)
+
 # SKハイニックスの自己株式取得プログラム
 
 > SKハイニックスは2026年8月、韓国の上場企業で過去最大となる40兆ウォンの自己株式取得と取得分の全株消却を承認し、2025年から2027年までの株主還元目標を累積FCFの50％超に引き上げた。10月28日には40兆ウォン分の取得完了を発表し、消却用と従業員報酬用に各10兆ウォンを充てる新たな取得を決議した。聯合ニュースは11月27日、1日当たりの買い注文上限が約35万株から約70万株に倍増したと報じた。
@@ -120,3 +122,6 @@ SKハイニックスは2026年10月28日の第3四半期決算発表で、FCFの
 ## このページを引用する
 
 Mimirwiki. "SKハイニックスの自己株式取得プログラム." 版 8bcb949d, 2026-11-29. https://mimirwiki.com/ja/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ja/wiki/sk-hynix-share-buyback)

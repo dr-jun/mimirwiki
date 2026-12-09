@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/qcd-instanton](https://mimirwiki.com/pt/wiki/qcd-instanton)
+
 # Instanton da QCD
 
 > Um instanton da QCD representa o tunelamento quântico entre configurações topologicamente distintas do vácuo da interação forte, previsto pelo Modelo Padrão. Esse processo inverte a quiralidade dos quarks sem gerar um saldo líquido de matéria. Em um preprint publicado em 17 de novembro de 2026 e revisado em 1º de dezembro de 2026 (arXiv:2611.22092), a colaboração ATLAS do CERN relatou a primeira busca no LHC, com 1,6 nb⁻¹ de dados de colisões próton-próton a 13 TeV e baixa luminosidade. O excesso de eventos isotrópicos teve significância de 3,5 sigma e permanece sem confirmação como descoberta.
@@ -121,3 +123,6 @@ A baixa luminosidade instantânea minimiza a sobreposição de colisões simult�
 ## Citar esta página
 
 Mimirwiki. "Instanton da QCD." Versão 6f3478ae, 2026-12-08. https://mimirwiki.com/pt/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/qcd-instanton](https://mimirwiki.com/pt/wiki/qcd-instanton)

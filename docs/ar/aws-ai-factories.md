@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/aws-ai-factories](https://mimirwiki.com/ar/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factories خدمة من أمازون ويب سيرفيسز تنشر أجهزة مخصصة للذكاء الاصطناعي وخدمات AWS مُدارة بالكامل داخل مركز بيانات العميل. يوفر العميل المساحة والطاقة والتبريد، وتشغّل AWS عناقيد Trainium ووحدات معالجة الرسومات من NVIDIA، إلى جانب الشبكات وAmazon Bedrock. وفي 2 ديسمبر 2026، أتاحت AWS تشغيل نماذج كلود من أنثروبيك ونماذج OpenAI محليًا عبر Amazon Bedrock ضمن الخدمة.
@@ -142,3 +144,6 @@ AWS AI Factories هي خدمة بنية تحتية مُدارة من أمازو�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "AWS AI Factories." الإصدار 4323b582, 2026-12-03. https://mimirwiki.com/ar/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/aws-ai-factories](https://mimirwiki.com/ar/wiki/aws-ai-factories)

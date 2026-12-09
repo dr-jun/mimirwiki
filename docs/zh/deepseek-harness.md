@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-harness
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/deepseek-harness](https://mimirwiki.com/zh/wiki/deepseek-harness)
+
 # DeepSeek Harness
 
 > DeepSeek Harness（dsh）是 DeepSeek AI 开发的开源插件式智能体运行时，基于 Cordis，目前处于开发者预览阶段。2026 年 11 月 28 日发布的预发行版本 dsh-v0.2.3-alpha.3 新增实验性即时通信软件包（@deepseek-ai/dsh-im 和 @deepseek-ai/dsh-im-bundle，可连接飞书、Lark 和 QQ）、MCP 连接器管理及语音插件。
@@ -117,3 +119,6 @@ AI 模型负责推理和生成文本。DeepSeek Harness 是基于 Cordis 的运�
 ## 引用本页
 
 Mimirwiki. "DeepSeek Harness." 版本 abcd442e, 2026-11-30. https://mimirwiki.com/zh/wiki/deepseek-harness
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/deepseek-harness](https://mimirwiki.com/zh/wiki/deepseek-harness)

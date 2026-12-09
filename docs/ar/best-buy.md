@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/best-buy](https://mimirwiki.com/ar/wiki/best-buy)
+
 # بست باي (Best Buy)
 
 > في 24 نوفمبر 2026 أعلنت Best Buy نتائج الربع الثالث من السنة المالية 2027 (المنتهي في 31 أكتوبر 2026)، إذ بلغت إيرادات المؤسسة 10.236 مليار دولار مقابل 9.672 مليار دولار قبل عام، ونمت المبيعات المقارنة للمؤسسة بنسبة 6.1%، وهي أعلى نسبة خلال خمس سنوات. وارتفعت المبيعات الإلكترونية المقارنة في السوق المحلية بنسبة 10.8%، وبلغ ربحية السهم المخفف وفق المبادئ المحاسبية الأمريكية (GAAP) 1.66 دولار (المعدلة 1.62 دولار). ورفع الرئيس التنفيذي جيسون بونفيغ (Jason Bonfig) توقعات إيرادات السنة المالية 2027 إلى ما بين 43.0 و43.3 مليار دولار، وذلك قبل موسم أعياد الميلاد لعام 2026.
@@ -130,3 +132,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بست باي (Best Buy)." الإصدار 2be51228, 2026-11-29. https://mimirwiki.com/ar/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/best-buy](https://mimirwiki.com/ar/wiki/best-buy)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/noreaster](https://mimirwiki.com/ar/wiki/noreaster)
+
 # نور إيستر (Nor'easter)
 
 > نور إيستر (Nor'easter) عاصفة ساحلية خارج مدارية واسعة النطاق تتشكل على الساحل الشرقي للولايات المتحدة، وسُميت بذلك لرياحها عكس اتجاه عقارب الساعة التي تهب بقوة من الشمال الشرقي. وتكثر بين سبتمبر وأبريل، ويمكن لعاصفة واحدة أن تجمع بين أمطار ساحلية غزيرة وثلوج داخلية ورياح مدمرة وفيضانات ساحلية، كما ظهر في توقعات NOAA لعاصفة ساحلية خلال أسبوع عيد الشكر في نوفمبر 2026.
@@ -115,3 +117,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نور إيستر (Nor'easter)." الإصدار a28d2bd2, 2026-11-28. https://mimirwiki.com/ar/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/noreaster](https://mimirwiki.com/ar/wiki/noreaster)

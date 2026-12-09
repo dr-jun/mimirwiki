@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # Comprehensive Real Estate Holding Tax (South Korea)
 
 > South Korea's Comprehensive Real Estate Holding Tax applies to housing exceeding KRW 900 million in assessed value (KRW 1.2 billion for one-household one-home owners) and land above statutory thresholds as of June 1. For 2026, the NTS notified about 820,000 taxpayers (KRW 6.0 trillion total), with payment and installment applications due 2026-12-15 and deferral applications due 2026-12-12.
@@ -110,3 +112,6 @@ Taxpayers may file a voluntary return via Hometax by December 15, 2026, reflecti
 ## Cite this page
 
 Mimirwiki. "Comprehensive Real Estate Holding Tax (South Korea)." Version 4e6f4845, 2026-11-26. https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea)

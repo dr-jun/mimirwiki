@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ja/wiki/elimination-of-mother-to-child-transmission)
+
 # 母子感染排除（EMTCT）の認定
 
 > 母子感染排除（EMTCT）は、継続的な妊婦健診、検査、治療を通じてHIVと梅毒の母子感染を公衆衛生上の基準値未満に抑えたことを、WHOが認定する制度である。2026年12月1日、汎米保健機構（PAHO）と国連合同エイズ計画（UNAIDS）は、ガイアナがラテンアメリカ・カリブ海地域で16番目の認定国・地域となったことを発表した。
@@ -129,3 +131,6 @@ EMTCTはHIVと梅毒の母子感染の排除を対象とする。PAHOのEMTCT Pl
 ## このページを引用する
 
 Mimirwiki. "母子感染排除（EMTCT）の認定." 版 85e0956a, 2026-12-03. https://mimirwiki.com/ja/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ja/wiki/elimination-of-mother-to-child-transmission)

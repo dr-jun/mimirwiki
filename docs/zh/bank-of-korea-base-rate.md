@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/bank-of-korea-base-rate](https://mimirwiki.com/zh/wiki/bank-of-korea-base-rate)
+
 # 韩国银行基准利率
 
 > 韩国银行基准利率是韩国央行金融通货委员会设定的政策利率。2026年11月26日，在通胀高于目标（2026年10月CPI为2.8%）以及半导体带动经济强劲增长的背景下，该利率从3.00%上调0.25个百分点至3.25%。
@@ -111,3 +113,6 @@ MBC新闻报道称，金融通货委员会7名委员中有2人投反对票，主
 ## 引用本页
 
 Mimirwiki. "韩国银行基准利率." 版本 9ef6a01f, 2026-11-26. https://mimirwiki.com/zh/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/bank-of-korea-base-rate](https://mimirwiki.com/zh/wiki/bank-of-korea-base-rate)

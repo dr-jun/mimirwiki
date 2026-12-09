@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/sipearl-rhea1](https://mimirwiki.com/fr/wiki/sipearl-rhea1)
+
 # SiPearl Rhea1
 
 > Le SiPearl Rhea1 est un processeur européen de première génération pour serveurs haute performance. Fabriqué selon le procédé N6 de TSMC, il compte 61 milliards de transistors, 80 cœurs Arm Neoverse V1, quatre piles HBM intégrées au boîtier, quatre canaux DDR5 et 104 lignes PCIe Gen5. SiPearl a livré les premiers Rhea1 à Bull en septembre 2026 pour le supercalculateur européen JUPITER. Le 3 décembre 2026, SiPearl et la jeune entreprise néerlandaise Axelera AI ont présenté un serveur d’IA souverain européen associant des Rhea1 à quatre accélérateurs d’IA Europa sur PCIe.
@@ -123,3 +125,6 @@ Non. Au 6 décembre 2026, les résultats des tests indépendants de performances
 ## Citer cette page
 
 Mimirwiki. "SiPearl Rhea1." Version 078d45db, 2026-12-06. https://mimirwiki.com/fr/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/sipearl-rhea1](https://mimirwiki.com/fr/wiki/sipearl-rhea1)

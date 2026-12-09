@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-winter-rainfall](https://mimirwiki.com/ko/wiki/korea-winter-rainfall)
+
 # 한국의 겨울철 강수 (Winter Precipitation in South Korea)
 
 > 한국의 겨울철 강수는 기온과 기압계에 따라 눈 또는 비로 내리며, 고온다습한 남서풍이 찬 공기와 충돌하고 기온이 평년을 웃돌면 많은 비가 쏟아질 수 있다. 기상청은 2026년 12월 4일 발표에서 5~8일 전국 비를 예보했으며, 강원·전북·제주 산지 일부의 5~6일 예상 강수량은 평년 12월 평균(19.8~28.6mm)을 크게 웃도는 120mm 이상으로 제시되었다.
@@ -132,3 +134,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국의 겨울철 강수 (Winter Precipitation in South Korea)." 버전 24d7089a, 2026-12-04. https://mimirwiki.com/ko/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-winter-rainfall](https://mimirwiki.com/ko/wiki/korea-winter-rainfall)

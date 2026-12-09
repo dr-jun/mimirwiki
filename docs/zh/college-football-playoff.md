@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/college-football-playoff
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/college-football-playoff](https://mimirwiki.com/zh/wiki/college-football-playoff)
+
 # 美国大学橄榄球季后赛（College Football Playoff，CFP）
 
 > 2026-27赛季，美国大学橄榄球季后赛采用12支球队的对阵表，全国冠军赛定于2027年1月25日在拉斯维加斯举行，期间每周发布11月排名，最终入围名单以此为依据确定。2026年11月9日，CFP管理委员会一致通过决议，自2027-28赛季起将季后赛扩军至24支球队，并与ESPN达成独家媒体版权协议，涵盖2031-32赛季前的全部23场比赛。
@@ -127,3 +129,6 @@ CFP选拔委员会发布的每周排名（例如2026年11月17日和11月24日�
 ## 引用本页
 
 Mimirwiki. "美国大学橄榄球季后赛（College Football Playoff，CFP）." 版本 3abfe9ba, 2026-11-29. https://mimirwiki.com/zh/wiki/college-football-playoff
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/college-football-playoff](https://mimirwiki.com/zh/wiki/college-football-playoff)

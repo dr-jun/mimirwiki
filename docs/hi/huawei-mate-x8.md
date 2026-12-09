@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/huawei-mate-x8
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/huawei-mate-x8](https://mimirwiki.com/hi/wiki/huawei-mate-x8)
+
 # HUAWEI Mate X8
 
 > HUAWEI Mate X8 एक बुक-शैली का फ़ोल्डेबल स्मार्टफ़ोन है, जिसे Huawei ने 24 नवंबर 2026 को चीन में पेश किया। इसमें 8.2 इंच की अंदरूनी OLED स्क्रीन, 6.54 इंच का कवर डिस्प्ले, Kirin 9050 Pro प्रोसेसर, HarmonyOS 7.0 और 6,200 mAh की बैटरी है। चीन में लॉन्च कीमत CNY 12,999 से शुरू होती है, और आम बिक्री 4 दिसंबर 2026 से शुरू होगी।
@@ -133,3 +135,6 @@ HUAWEI Mate X8 में 8.2 इंच की फ़ोल्डेबल अं
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "HUAWEI Mate X8." संस्करण 4aa442ad, 2026-11-26. https://mimirwiki.com/hi/wiki/huawei-mate-x8
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/huawei-mate-x8](https://mimirwiki.com/hi/wiki/huawei-mate-x8)

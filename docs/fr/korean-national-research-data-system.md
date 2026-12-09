@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korean-national-research-data-system](https://mimirwiki.com/fr/wiki/korean-national-research-data-system)
+
 # Système national de données de recherche de la Corée du Sud
 
 > Le système national de données de recherche de la Corée du Sud est un cadre légal de gestion du cycle de vie des données, établi par la loi sur les données de recherche nationales entrant en vigueur le 10 juin 2027. Approuvée les 25-26 novembre 2026, cette politique exige que les nouveaux projets nationaux de R&D lancés après juin 2027 soumettent un plan de gestion des données au stade de la candidature, puis enregistrent les données de vérification et celles des grandes installations désignées avant l'évaluation finale.
@@ -127,3 +129,6 @@ L'ouverture est le principe par défaut, et des licences internationales standar
 ## Citer cette page
 
 Mimirwiki. "Système national de données de recherche de la Corée du Sud." Version 69aae0f5, 2026-11-27. https://mimirwiki.com/fr/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korean-national-research-data-system](https://mimirwiki.com/fr/wiki/korean-national-research-data-system)

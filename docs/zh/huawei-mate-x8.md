@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/huawei-mate-x8
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/huawei-mate-x8](https://mimirwiki.com/zh/wiki/huawei-mate-x8)
+
 # HUAWEI Mate X8
 
 > HUAWEI Mate X8 是华为于 2026 年 11 月 24 日在中国发布的书本式折叠屏智能手机，配备 8.2 英寸内屏 OLED、6.54 英寸外屏、麒麟 9050 Pro 处理器、HarmonyOS 7.0 系统及 6,200 mAh 电池。中国起售价为人民币 12,999 元，公开销售自 2026 年 12 月 4 日开始。
@@ -133,3 +135,6 @@ HUAWEI Mate X8 配备 8.2 英寸可折叠内屏 OLED 显示屏和 6.54 英寸双
 ## 引用本页
 
 Mimirwiki. "HUAWEI Mate X8." 版本 73d33ebe, 2026-11-26. https://mimirwiki.com/zh/wiki/huawei-mate-x8
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/huawei-mate-x8](https://mimirwiki.com/zh/wiki/huawei-mate-x8)

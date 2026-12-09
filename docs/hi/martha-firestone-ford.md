@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/martha-firestone-ford
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/martha-firestone-ford](https://mimirwiki.com/hi/wiki/martha-firestone-ford)
+
 # मार्था फायरस्टोन फोर्ड
 
 > मार्था फायरस्टोन फोर्ड ने 1963 में अपने पति विलियम क्ले फोर्ड के साथ यह टीम खरीदने के बाद 60 से अधिक वर्षों तक डेट्रॉइट लायंस का स्वामित्व संभाला। जून 2020 तक वे प्रधान स्वामिनी के रूप में टीम का नेतृत्व करती रहीं, जिसके बाद उनकी बेटी शीला फोर्ड हैम्प ने यह भूमिका संभाली। 2026-11-24 को 101 वर्ष की आयु में उनका निधन हुआ।
@@ -113,3 +115,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मार्था फायरस्टोन फोर्ड." संस्करण 79e8eb16, 2026-11-25. https://mimirwiki.com/hi/wiki/martha-firestone-ford
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/martha-firestone-ford](https://mimirwiki.com/hi/wiki/martha-firestone-ford)

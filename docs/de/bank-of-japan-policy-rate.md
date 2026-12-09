@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate)
+
 # Leitzins der Bank of Japan
 
 > Nach dem Ende ihres über zehn Jahre laufenden Programms umfangreicher geldpolitischer Lockerung im März 2024 hob die Bank of Japan ihren Leitzins schrittweise auf rund 1,25 Prozent per 30. November 2026 an. In einer Rede in Nagoya am 30. November 2026 erklärte BOJ-Gouverneur Kazuo Ueda, dass die Finanzierungsbedingungen weiterhin akkommodierend seien und die Notenbank den Leitzins im Einklang mit der Wirtschafts- und Preisentwicklung weiter anheben werde. Die nächste planmäßige Geldpolitische Sitzung findet vom 17. bis 18. Dezember 2026 statt; formelle Zinsentscheidungen bleiben von Äußerungen des Gouverneurs, Markterwartungen und JGB-Ankaufplänen getrennt.
@@ -123,3 +125,6 @@ Nein. Direkte Käufe japanischer Staatsanleihen folgen einem eigenen vierteljäh
 ## Diese Seite zitieren
 
 Mimirwiki. "Leitzins der Bank of Japan." Version cac9f218, 2026-12-02. https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate)

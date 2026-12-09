@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/respiratory-syncytial-virus](https://mimirwiki.com/es/wiki/respiratory-syncytial-virus)
+
 # Virus respiratorio sincitial (RSV)
 
 > El virus respiratorio sincitial (VRS) es un virus respiratorio común que puede causar enfermedad grave de las vías respiratorias bajas en lactantes, adultos mayores y personas con afecciones subyacentes. En su actualización de la semana 47, publicada el 27 de noviembre de 2026, el Centro Europeo para la Prevención y el Control de las Enfermedades (ECDC) informó de que la actividad del VRS en la UE/EEE sigue siendo muy baja en general, pero está aumentando.
@@ -122,3 +124,6 @@ Sí. La OMS señala que en los últimos años se han autorizado varias vacunas c
 ## Citar esta página
 
 Mimirwiki. "Virus respiratorio sincitial (RSV)." Versión 215901c8, 2026-11-27. https://mimirwiki.com/es/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/respiratory-syncytial-virus](https://mimirwiki.com/es/wiki/respiratory-syncytial-virus)

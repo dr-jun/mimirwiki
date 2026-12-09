@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/aleutian-subduction-zone](https://mimirwiki.com/fr/wiki/aleutian-subduction-zone)
+
 # Zone de subduction des Aléoutiennes
 
 > La zone de subduction des Aléoutiennes est une marge convergente active où la plaque pacifique plonge sous la plaque nord-américaine, provoquant de fréquents séismes majeurs et créant un risque de tsunami dans le Pacifique Nord. Le 30 novembre 2026 en UTC (le 29 novembre en heure locale), l’USGS a enregistré un séisme de magnitude 7,4 à 295 km à l’est-sud-est d’Attu Station, en Alaska, à 10 km de profondeur.
@@ -116,3 +118,6 @@ La magnitude traduit l’énergie libérée au foyer du séisme. La formation d�
 ## Citer cette page
 
 Mimirwiki. "Zone de subduction des Aléoutiennes." Version 094bc641, 2026-11-30. https://mimirwiki.com/fr/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/aleutian-subduction-zone](https://mimirwiki.com/fr/wiki/aleutian-subduction-zone)

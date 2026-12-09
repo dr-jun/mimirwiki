@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/analog-devices](https://mimirwiki.com/wiki/analog-devices)
+
 # Analog Devices
 
 > Analog Devices (ADI) reported record Q4 FY26 revenue of $4.37 billion (+42% YoY) and full-year FY26 revenue of $15.2 billion (+38%) on 2026-11-24, led by Data Center and Industrial demand, while guiding Q1 FY27 revenue to $4.4 billion (+/- $150 million) and adjusted EPS to $3.82 (+/- $0.20).
@@ -111,3 +113,6 @@ In fiscal 2026, Analog Devices generated $6.2 billion in operating cash flow and
 ## Cite this page
 
 Mimirwiki. "Analog Devices." Version 40cd0419, 2026-11-26. https://mimirwiki.com/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/wiki/analog-devices](https://mimirwiki.com/wiki/analog-devices)

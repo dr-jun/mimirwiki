@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dell-technologies](https://mimirwiki.com/ja/wiki/dell-technologies)
+
 # Dell Technologies
 
 > Dell Technologiesは2026年11月24日、2027会計年度第3四半期（FY27 Q3）の売上高が前年同期比103%増の549億ドルで過去最高を記録したと発表しました。インフラソリューショングループ（ISG）の売上高は420億ドル（前年同期比198%増）、AIサーバーの売上高は220億ドル（同291%増）でした。通期FY27の売上高見通しは2,020億ドル（前年比78%増）に引き上げられ、AIバックログは1,323億ドルとなりました。
@@ -111,3 +113,6 @@ Dellは2027会計年度の通期見通しを引き上げ、売上高2,020億ド�
 ## このページを引用する
 
 Mimirwiki. "Dell Technologies." 版 afc63a81, 2026-11-26. https://mimirwiki.com/ja/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dell-technologies](https://mimirwiki.com/ja/wiki/dell-technologies)

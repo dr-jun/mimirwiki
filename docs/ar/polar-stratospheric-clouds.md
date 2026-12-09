@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds)
+
 # السحب الستراتوسفيرية القطبية
 
 > السحب الستراتوسفيرية القطبية (PSCs) سحب شتوية تتشكل على ارتفاع 15 إلى 30 كيلومترًا في هواء الستراتوسفير القطبي شديد البرودة، عند درجات حرارة تقل عن نحو 195 كلفن. وتتكون من قطيرات محلول ثلاثي المكونات فائق التبريد، أو بلورات ثلاثي هيدرات حمض النتريك، أو جليد الماء. ويمنح حيود الضوء وتداخله السحب الجليدية تقزّحها اللؤلؤي، فيما تتيح أسطح جسيمات هذه السحب تفاعلات غير متجانسة تنشّط الكلور وتستنزف أوزون الستراتوسفير.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "السحب الستراتوسفيرية القطبية." الإصدار 22d690b0, 2026-12-07. https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds)

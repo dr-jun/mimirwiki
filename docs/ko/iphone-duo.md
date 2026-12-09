@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/iphone-duo
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/iphone-duo](https://mimirwiki.com/ko/wiki/iphone-duo)
+
 # 아이폰 듀오 (iPhone Duo)
 
 > 아이폰 듀오는 2026년 9월 9일 공개되고 10월 23일 출시된 애플의 첫 접이식 스마트폰으로 미국 출고가는 1,999달러부터다. 5.4인치 외부 커버 OLED와 나노 텍스처 마감의 7.6인치 내부 접이식 OLED 화면을 탑재하고 A20 Pro 칩과 iOS 27로 구동된다.
@@ -114,3 +116,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "아이폰 듀오 (iPhone Duo)." 버전 38797cf3, 2026-11-28. https://mimirwiki.com/ko/wiki/iphone-duo
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/iphone-duo](https://mimirwiki.com/ko/wiki/iphone-duo)

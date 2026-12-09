@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/microsoft-365](https://mimirwiki.com/ar/wiki/microsoft-365)
+
 # مايكروسوفت 365 (Microsoft 365)
 
 > تجمع Microsoft 365 بين تطبيقات Office وخدمات سحابية منها Exchange Online وTeams. وتنسب نسخة عامة من تقرير ما بعد الحادث الصادر عن مايكروسوفت بتاريخ 2026-11-20 انقطاع 2026-11-12 (EX1550543/MO1550821) إلى عيب كامن في Windows على خوادم بوابات Exchange Online، تزامن مع أعمال صيانة وتحويل حركة مرور Teams وذروة الحمل. ويمكن التحقق من حالة الخدمة عبر مركز إدارة Microsoft 365، أو صفحة حالة الخدمة العامة لمايكروسوفت، أو حساب @MSFT365status على منصة X.
@@ -115,3 +117,6 @@ Microsoft 365 خدمة سحابية بنظام الاشتراك طوّرتها �
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مايكروسوفت 365 (Microsoft 365)." الإصدار e6ecd3f2, 2026-11-25. https://mimirwiki.com/ar/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/microsoft-365](https://mimirwiki.com/ar/wiki/microsoft-365)

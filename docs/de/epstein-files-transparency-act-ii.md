@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/de/wiki/epstein-files-transparency-act-ii)
+
 # Epstein Files Transparency Act II
 
 > Der parteiübergreifende US-Bundesgesetzentwurf Epstein Files Transparency Act II (H.R. 185) wurde am 1. Dezember 2026 vom Repräsentantenhaus mit 419 zu 4 Stimmen und am 2. Dezember 2026 vom Senat im einstimmigen Einvernehmen angenommen. Das U.S. Government Publishing Office veröffentlichte die endgültige Fassung am 4. Dezember 2026. Der Entwurf ergänzt Public Law 119-38 um Abschnitt 4, der Generalstaatsanwälten und Bezirksstaatsanwälten der Bundesstaaten sowie Opfern beschleunigten Rechtsschutz gegen den US-Justizminister vor einem Bundesgericht eröffnet. Die Unterzeichnung durch den Präsidenten und der Status als Gesetz waren mit Stand vom 6. Dezember 2026 unbestätigt.
@@ -119,3 +121,6 @@ Mit Stand vom 6. Dezember 2026 war die endgültige Fassung des Gesetzentwurfs na
 ## Diese Seite zitieren
 
 Mimirwiki. "Epstein Files Transparency Act II." Version 2ed9db9e, 2026-12-06. https://mimirwiki.com/de/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/de/wiki/epstein-files-transparency-act-ii)

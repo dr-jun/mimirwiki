@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/sec-football-championship-game](https://mimirwiki.com/hi/wiki/sec-football-championship-game)
+
 # एसईसी फुटबॉल चैंपियनशिप मैच
 
 > एसईसी फुटबॉल चैंपियनशिप मैच 1992 से 2026 तक साउथईस्टर्न कॉन्फ्रेंस का वार्षिक खिताबी मुकाबला था। 9 नवंबर 2026 को एसईसी ने घोषणा की कि कॉलेज फुटबॉल प्लेऑफ में 24 टीमों के विस्तार के साथ इसका 35वाँ संस्करण अंतिम होगा। 5 दिसंबर 2026 को अटलांटा के मर्सिडीज-बेंज स्टेडियम में पहले स्थान की जॉर्जिया ने तीसरे स्थान की टेक्सस को हराकर लगातार तीसरा एसईसी खिताब जीता।
@@ -121,3 +123,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एसईसी फुटबॉल चैंपियनशिप मैच." संस्करण fa771e3b, 2026-12-06. https://mimirwiki.com/hi/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/sec-football-championship-game](https://mimirwiki.com/hi/wiki/sec-football-championship-game)

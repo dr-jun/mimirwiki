@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/fcc-satellite-licensing](https://mimirwiki.com/ar/wiki/fcc-satellite-licensing)
+
 # ترخيص الأقمار الصناعية لدى لجنة الاتصالات الفيدرالية
 
 > تراجع لجنة الاتصالات الفيدرالية طلبات ترخيص الأقمار الصناعية، وتقاسم الطيف، وتدابير الحد من الحطام المداري، والمواعيد المرحلية للنشر، قبل إصدار تراخيص مشروطة بموجب 47 U.S.C. 301 و47 CFR Part 25. وفي 25 نوفمبر 2026، أصدر مكتب الفضاء القرار DA 26-1273، الذي منح سبيس إكس ترخيصًا مشروطًا لاستخدام وصلات احتياطية للقياس عن بُعد والتتبع والتحكم (TT&C) في النطاق Ka لكوكبة مراكز البيانات المدارية «ستارمايند»، التي تضم ما يصل إلى مليون قمر صناعي في مدارات غير ثابتة بالنسبة إلى الأرض (NGSO)، وحدد 25 نوفمبر 2033 موعدًا نهائيًا لإطلاق أول قمر.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ترخيص الأقمار الصناعية لدى لجنة الاتصالات الفيدرالية." الإصدار 86289e43, 2026-11-30. https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/fcc-satellite-licensing](https://mimirwiki.com/ar/wiki/fcc-satellite-licensing)

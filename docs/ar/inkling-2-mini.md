@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/inkling-2-mini](https://mimirwiki.com/ar/wiki/inkling-2-mini)
+
 # Inkling 2 Mini
 
 > صدر Inkling 2 Mini (`thinkingmachines/Inkling-2-Mini`) في 20 نوفمبر 2026 بترخيص Apache 2.0. وهو نموذج تكراري للرؤية واللغة من نوع مزيج الخبراء، يضم 26.4 مليار مَعلمة، منها 3.4 مليارات مَعلمة نشطة متميزة، ويجري 5.4 مليارات عملية تفعيل فعلية للأوزان لكل رمز، مع نافذة سياق من مليون رمز. دُرّب مباشرة بصيغتي NVFP4 وMXFP8، ويشغل نحو 20 غيغابايت. سجّل 48.2% في DeepSWE v1.1 و20.1 في AAv5. وتشمل تطبيقاته المجتمعية إعداد TensorFold v3 من Mia's AI Lab لجهاز DGX Spark ونسخة EXL3 مكمّمة بحجم 10.10 غيغابايت و2.5 بت لكل وزن.
@@ -191,3 +193,6 @@ TML-d24-varloop-research نسخة بحثية مفتوحة الأوزان تشت�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Inkling 2 Mini." الإصدار fd0e81ea, 2026-11-30. https://mimirwiki.com/ar/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/inkling-2-mini](https://mimirwiki.com/ar/wiki/inkling-2-mini)

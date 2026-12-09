@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-fda-food-recall-classification](https://mimirwiki.com/de/wiki/us-fda-food-recall-classification)
+
 # FDA-Klassifizierung von Lebensmittelrückrufen
 
 > Nach 21 CFR Teil 7, Unterabschnitt C, stuft die FDA Rückrufe von Lebensmitteln und anderen Produkten in ihrem Zuständigkeitsbereich in drei Klassen ein: Klasse I bei hinreichender Wahrscheinlichkeit schwerwiegender gesundheitlicher Folgen oder des Todes, Klasse II bei vorübergehenden oder medizinisch reversiblen Folgen oder geringer Wahrscheinlichkeit schwerwiegender Folgen und Klasse III, wenn gesundheitliche Folgen unwahrscheinlich sind.
@@ -132,3 +134,6 @@ Abschnitt 423 des Federal Food, Drug, and Cosmetic Act (21 U.S.C. 350l), der 201
 ## Diese Seite zitieren
 
 Mimirwiki. "FDA-Klassifizierung von Lebensmittelrückrufen." Version 399c1eea, 2026-12-07. https://mimirwiki.com/de/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-fda-food-recall-classification](https://mimirwiki.com/de/wiki/us-fda-food-recall-classification)

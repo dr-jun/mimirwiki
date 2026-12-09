@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/google-photos-recap](https://mimirwiki.com/fr/wiki/google-photos-recap)
+
 # Récapitulatif Google Photos
 
 > Lancé en décembre 2024, le récapitulatif annuel de Google Photos en est à sa troisième édition, déployée à partir du 7 décembre 2026 sur Android et iOS. Accessible en décembre dans le carrousel des souvenirs à la une et l’onglet Collections, il permet de remplacer des photos, de masquer des personnes, de choisir une bande-son et de monter des clips avec des modèles CapCut. L’activation des fonctionnalités Gemini dans Photos donne accès à des légendes et à des récits thématiques générés par Gemini.
@@ -122,3 +124,6 @@ Selon la page consacrée à la confidentialité des fonctionnalités Gemini dans
 ## Citer cette page
 
 Mimirwiki. "Récapitulatif Google Photos." Version 52d9f3b9, 2026-12-08. https://mimirwiki.com/fr/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/google-photos-recap](https://mimirwiki.com/fr/wiki/google-photos-recap)

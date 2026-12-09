@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nvidia](https://mimirwiki.com/zh/wiki/nvidia)
+
 # 英伟达（NVIDIA）
 
 > 英伟达公司（纳斯达克股票代码：NVDA）设计 GPU、AI 加速器、数据中心系统和 CUDA 软件。继2026年11月12日披露创始人黄仁勋辞职并任命科莱特·克雷斯为临时首席执行官后，AWS 与英伟达于12月1日正式推出基于 Vera Rubin 的 EC2 实例。12月4日，英伟达提交 Form 12b-25，披露截至2026年10月25日的季度报告 Form 10-Q 将延期提交，财务报告内部控制存在重大缺陷。公司表示，这些缺陷未导致此前发布的合并财务报表出现错误。
@@ -168,3 +170,6 @@ Fleet Intelligence 于2025年根据《NVIDIA 云服务协议》作为免费云�
 ## 引用本页
 
 Mimirwiki. "英伟达（NVIDIA）." 版本 41b9b396, 2026-12-05. https://mimirwiki.com/zh/wiki/nvidia
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nvidia](https://mimirwiki.com/zh/wiki/nvidia)

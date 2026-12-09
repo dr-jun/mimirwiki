@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/sara-brenner](https://mimirwiki.com/it/wiki/sara-brenner)
+
 # Sara Brenner
 
 > Sara Brenner, M.D., M.P.H., è una medica specializzata in medicina preventiva e vicecommissaria principale della FDA. Al 7 dicembre 2026, la FDA la indica come commissaria ad interim, incarico che aveva già ricoperto dal 24 gennaio al 26 marzo 2025. Ha ricoperto ruoli di alto livello nelle politiche sanitarie presso la FDA, il Dipartimento della salute e dei servizi umani, la Casa Bianca e in ambito accademico.
@@ -123,3 +125,6 @@ Il commissario ad interim esercita temporaneamente le funzioni direttive del com
 ## Cita questa pagina
 
 Mimirwiki. "Sara Brenner." Versione 062d4a33, 2026-12-08. https://mimirwiki.com/it/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/sara-brenner](https://mimirwiki.com/it/wiki/sara-brenner)

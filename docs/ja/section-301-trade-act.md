@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/section-301-trade-act](https://mimirwiki.com/ja/wiki/section-301-trade-act)
+
 # 1974年通商法第301条
 
 > 1974年通商法第301条は、米国の通商を阻害する不合理な外国の通商慣行を調査し、対応関税を提案する権限をUSTRに与えている。2026年11月25日、USTRは製造業の過剰生産能力をめぐる14の貿易相手国に対する肯定的判断と関税案を発表した。意見募集は2027年1月5日まで、公聴会は2027年1月25日から開始される。
@@ -119,3 +121,6 @@ USTRは、バングラデシュ、カンボジア、中国、欧州連合、イ�
 ## このページを引用する
 
 Mimirwiki. "1974年通商法第301条." 版 8323f16b, 2026-11-27. https://mimirwiki.com/ja/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/section-301-trade-act](https://mimirwiki.com/ja/wiki/section-301-trade-act)

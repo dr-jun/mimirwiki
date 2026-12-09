@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act)
+
 # EU 산업가속화법안 (EU Industrial Accelerator Act)
 
 > EU 산업가속화법안(IAA)은 2026년 3월 4일 EU 집행위가 제안한 산업정책 입법안으로, 철강·시멘트·알루미늄·자동차·청정기술 공공조달과 보조금에 유럽산·저탄소 기준을 도입해 2035년까지 제조업 GDP 비중을 20%로 높이는 것을 목표로 한다. 2026년 12월 3일 이사회 논의에서는 전기차·부품의 역외 파트너 인정 범위를 두고 회원국 이견이 남았다.
@@ -124,3 +126,6 @@ ACEA의 2026년 12월 2일 기준 예비 타당성 보고서는 지리적 인정
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 산업가속화법안 (EU Industrial Accelerator Act)." 버전 1f27665e, 2026-12-04. https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act)

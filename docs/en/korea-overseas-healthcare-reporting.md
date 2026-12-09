@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/wiki/korea-overseas-healthcare-reporting)
+
 # Korean Healthcare Overseas Expansion Reporting
 
 > South Korea's Medical Overseas Expansion Reporting system (enacted in 2016 and administered by the Ministry of Health and Welfare with KHIDI) records nine distinct forms of cross-border healthcare business, ranging from opening clinics abroad to consulting, staff dispatch, and medical training. According to KHIDI's 2025 statistical report highlighted in December 2026, annual filings rose 4.5-fold from 10 in 2016 to 45 in 2025 (294 cumulative filings across 36 countries), though filing counts aggregate varied contract types rather than standalone hospital scale.
@@ -120,3 +122,6 @@ Annual filings rose 4.5-fold from 10 in 2016 to 45 in 2025 across 19 countries, 
 ## Cite this page
 
 Mimirwiki. "Korean Healthcare Overseas Expansion Reporting." Version f5809ce6, 2026-12-06. https://mimirwiki.com/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/wiki/korea-overseas-healthcare-reporting)

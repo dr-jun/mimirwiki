@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ulta-beauty](https://mimirwiki.com/wiki/ulta-beauty)
+
 # Ulta Beauty
 
 > Ulta Beauty is the largest specialty beauty retailer in the United States, founded in 1990 and operating over 1,500 U.S. stores alongside Ulta.com, its mobile app, and international operations including Space NK in the U.K. and Ireland. On December 3, 2026, it reported third-quarter fiscal 2026 net sales of $3,081.5 million (+7.8% year-on-year), comparable sales growth of 5.8%, and diluted EPS of $5.90 (+14.8%), while raising its full-year fiscal 2026 guidance.
@@ -128,3 +130,6 @@ Ulta Beauty operates internationally through its subsidiary Space NK in the U.K.
 ## Cite this page
 
 Mimirwiki. "Ulta Beauty." Version 7f81ad81, 2026-12-06. https://mimirwiki.com/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ulta-beauty](https://mimirwiki.com/wiki/ulta-beauty)

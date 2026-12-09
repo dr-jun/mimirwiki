@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lean-theorem-prover
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/lean-theorem-prover](https://mimirwiki.com/ja/wiki/lean-theorem-prover)
+
 # Lean（定理証明支援系）
 
 > Lean（Lean 4）は、Apache-2.0ライセンスの下で公開され、Lean Focused Research Organizationが開発を支援するオープンソースのプログラミング言語かつ定理証明支援系である。2026-11-24時点の最新安定版はv4.36.0（2026-11-16）、リリース候補版はv4.37.0-rc1（2026-11-18）であり、2026-11-23にはGoogle DeepMindがLean 4による量子プログラム検証ライブラリ、仕様、および証明をオープンソース化した。
@@ -138,3 +140,6 @@ Google DeepMindは2026-11-23に、2026年11月のプレプリントに由来す�
 ## このページを引用する
 
 Mimirwiki. "Lean（定理証明支援系）." 版 c2f5a58e, 2026-11-24. https://mimirwiki.com/ja/wiki/lean-theorem-prover
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/lean-theorem-prover](https://mimirwiki.com/ja/wiki/lean-theorem-prover)

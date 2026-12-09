@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ko/wiki/wallis-annenberg-wildlife-crossing)
+
 # 월리스 애넌버그 야생동물 육교
 
 > 월리스 애넌버그 야생동물 육교는 미국 로스앤젤레스 카운티 US 101 고속도로 10개 차선 위로 산타모니카 산맥과 시미 힐스 서식지를 다시 잇는 야생동물 육교이다. 캘리포니아 교통국(Caltrans)과 민관 협력으로 건설되어 2026년 12월 2일 공식 개통됐다. 미국 국립공원관리청(NPS)은 개통에 맞춰 원격 야생동물 카메라 등을 활용한 과학 모니터링을 시작해 종별 통과와 서식지 연결 효과를 측정한다.
@@ -114,3 +116,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "월리스 애넌버그 야생동물 육교." 버전 455eb0c7, 2026-12-05. https://mimirwiki.com/ko/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ko/wiki/wallis-annenberg-wildlife-crossing)

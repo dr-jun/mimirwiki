@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-ai-for-all](https://mimirwiki.com/ar/wiki/korea-ai-for-all)
+
 # الذكاء الاصطناعي للجميع في كوريا الجنوبية
 
 > «الذكاء الاصطناعي للجميع في كوريا الجنوبية» (모두의 AI) هو برنامج من MSIT وNIPA لتوسيع وصول الجمهور إلى روبوتات الدردشة المحلية ووكلاء الذكاء الاصطناعي الحكوميين. في 28 أغسطس 2026 اختارت الوزارة ائتلافات SKT وKakao وKT (بدعم 512 وحدة GPU B200 في 2026)، وأعلنت في 30 نوفمبر 2026 مذكرة تفاهم مع KORAIL والمشغلين الثلاثة لحجز تذاكر القطارات عبر الدردشة والصوت.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الذكاء الاصطناعي للجميع في كوريا الجنوبية." الإصدار 0d74dc5a, 2026-12-01. https://mimirwiki.com/ar/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-ai-for-all](https://mimirwiki.com/ar/wiki/korea-ai-for-all)

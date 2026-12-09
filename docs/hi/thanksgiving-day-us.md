@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/thanksgiving-day-us](https://mimirwiki.com/hi/wiki/thanksgiving-day-us)
+
 # थैंक्सगिविंग डे (संयुक्त राज्य अमेरिका)
 
 > थैंक्सगिविंग डे संयुक्त राज्य अमेरिका का एक संघीय अवकाश है, जो नवंबर के चौथे गुरुवार को मनाया जाता है (2026 में 2026-11-26 को) और जिसे दिसंबर 1941 में कांग्रेस ने तय किया था। 2026 में मेसीज़ अपनी 100वीं थैंक्सगिविंग डे परेड का प्रसारण NBC, Telemundo और Peacock पर करेगा, जबकि AAA के अनुमान के अनुसार 8.15 करोड़ अमेरिकी कम से कम 50 मील की यात्रा करेंगे।
@@ -129,3 +131,6 @@ AAA ने 2026-11-16 को अनुमान लगाया कि 2026-11-2
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "थैंक्सगिविंग डे (संयुक्त राज्य अमेरिका)." संस्करण df1aa0b0, 2026-11-25. https://mimirwiki.com/hi/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/thanksgiving-day-us](https://mimirwiki.com/hi/wiki/thanksgiving-day-us)

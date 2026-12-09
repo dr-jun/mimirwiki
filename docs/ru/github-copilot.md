@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/github-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/github-copilot](https://mimirwiki.com/ru/wiki/github-copilot)
+
 # GitHub Copilot
 
 > GitHub Copilot представляет собой ИИ-помощник для программирования и платформу для ИИ-агентов, разработанные GitHub. Облачные сервисы GitHub входят в сегмент Intelligent Cloud корпорации Microsoft. Предварительная техническая версия вышла 29 июня 2021 года, а общедоступная версия стала доступна 21 июня 2022 года. Copilot работает в средах разработки, терминалах, настольных приложениях и на github.com. По состоянию на 23 ноября 2026 года он поддерживает модели нескольких поставщиков и использует GitHub AI Credits для тарификации.
@@ -203,3 +205,6 @@ GitHub Copilot также позволяет подключать сторонн
 ## Цитировать эту страницу
 
 Mimirwiki. "GitHub Copilot." Версия 61992bae, 2026-11-23. https://mimirwiki.com/ru/wiki/github-copilot
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/github-copilot](https://mimirwiki.com/ru/wiki/github-copilot)

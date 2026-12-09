@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/tsmc-arizona](https://mimirwiki.com/ko/wiki/tsmc-arizona)
+
 # TSMC 애리조나 (TSMC Arizona)
 
 > TSMC 애리조나는 대만 TSMC가 미국 애리조나주 피닉스 2,000에이커 부지에 총 2,650억 달러 투자를 발표해 팹 10곳, 첨단 패키징 2곳, R&D 센터 1곳을 추진 중인 반도체 생산 거점이다. 제1공장은 2024년 4분기 4nm 양산을 시작했고 제2공장은 2027년 3분기 3nm 양산을 목표로 하며, 2026년 12월 4일 신규 확장 기공식이 예정되어 있다.
@@ -127,3 +129,6 @@ TSMC 애리조나 단지는 이미 양산에 들어간 시설과 건설·계획 
 ## 이 문서 인용하기
 
 Mimirwiki. "TSMC 애리조나 (TSMC Arizona)." 버전 ba498a97, 2026-11-26. https://mimirwiki.com/ko/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/tsmc-arizona](https://mimirwiki.com/ko/wiki/tsmc-arizona)

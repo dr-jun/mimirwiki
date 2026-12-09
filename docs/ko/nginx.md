@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nginx
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nginx](https://mimirwiki.com/ko/wiki/nginx)
+
 # 엔진엑스 (nginx)
 
 > 2026년 11월 23일 기준 최신 오픈소스 릴리스는 메인라인(mainline) 브랜치인 nginx 1.31.10(2026년 11월 23일 출시)과 스테이블(stable) 브랜치인 nginx 1.30.8로, TLS 1.3에서 ssl_early_data 지시어 사용 시 클라이언트가 과도한 CPU 사용을 유발할 수 있는 중위험 취약점(CVE-2026-132779)을 패치했다. 이에 앞서 2026년 11월 18일 출시된 nginx 1.31.9(메인라인)와 1.30.7(스테이블)은 총 10건의 보안 취약점(스테이블 1.30.7은 9건 해당)을 해결했으며, 특히 CVSS v4.0 9.2점(Critical) / CVSS v3.1 8.1점(High)으로 평가된 2건의 미인증 HTTP/2 원격 코드 실행(RCE) 취약점인 CVE-2026-123007(nginx 1.9.5부터 10년간 존재한 HTTP/2 send_window 정수 언더플로 및 힙 버퍼 오버플로)과 CVE-2026-123633(HTTP/2 프록시 worker_connections Use-After-Free)을 패치했다.
@@ -142,3 +144,6 @@ CVE-2026-123007과 CVE-2026-123633은 위즈 리서치(Wiz Research)가 분석�
 ## 이 문서 인용하기
 
 Mimirwiki. "엔진엑스 (nginx)." 버전 bc73a157, 2026-11-23. https://mimirwiki.com/ko/wiki/nginx
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nginx](https://mimirwiki.com/ko/wiki/nginx)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/caitlin-clark](https://mimirwiki.com/pt/wiki/caitlin-clark)
+
 # Caitlin Clark
 
 > Caitlin Clark é uma armadora norte-americana do Indiana Fever, da WNBA. Destaque da Universidade de Iowa, bateu o recorde histórico de pontos do basquete feminino da NCAA em fevereiro de 2024. Em 2026, teve médias de 22,3 pontos e 8,3 assistências em 40 jogos da temporada regular e foi escolhida para a All-WNBA First Team.
@@ -118,3 +120,6 @@ Sim. A WNBA incluiu Caitlin Clark na All-WNBA First Team de 2026 em seu anúncio
 ## Citar esta página
 
 Mimirwiki. "Caitlin Clark." Versão a3d918ab, 2026-12-03. https://mimirwiki.com/pt/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/caitlin-clark](https://mimirwiki.com/pt/wiki/caitlin-clark)

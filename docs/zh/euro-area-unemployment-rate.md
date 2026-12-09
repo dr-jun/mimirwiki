@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/euro-area-unemployment-rate](https://mimirwiki.com/zh/wiki/euro-area-unemployment-rate)
+
 # 欧元区失业率
 
 > 欧元区失业率是欧盟统计局按国际劳工组织标准编制的月度指标，反映采用欧元的国家中15至74岁失业人口占同年龄段劳动力的比例，并经过季节调整。2026年12月2日公布的数据显示，2026年10月欧元区失业率升至6.6%，失业人数为1163.2万，欧盟整体失业率维持在6.2%。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧元区失业率." 版本 3d154c26, 2026-12-03. https://mimirwiki.com/zh/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/euro-area-unemployment-rate](https://mimirwiki.com/zh/wiki/euro-area-unemployment-rate)

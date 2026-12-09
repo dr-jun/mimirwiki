@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/sara-brenner](https://mimirwiki.com/ar/wiki/sara-brenner)
+
 # سارا برينر
 
 > سارا برينر طبيبة متخصصة في الطب الوقائي والنائبة الأولى لمفوض إدارة الغذاء والدواء الأمريكية. وتدرجها الإدارة بصفتها مفوضة الغذاء والدواء بالإنابة اعتبارًا من 7 ديسمبر 2026. وسبق أن شغلت المنصب بالإنابة من 24 يناير إلى 26 مارس 2025، وتولت مناصب عليا في مجال السياسات الصحية في الإدارة ووزارة الصحة والخدمات الإنسانية والبيت الأبيض والأوساط الأكاديمية.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سارا برينر." الإصدار 765b7937, 2026-12-08. https://mimirwiki.com/ar/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/sara-brenner](https://mimirwiki.com/ar/wiki/sara-brenner)

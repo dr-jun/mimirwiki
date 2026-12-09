@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ja/wiki/healthcare-provider-taxonomy)
+
 # 医療提供者分類コードセット
 
 > 医療提供者分類コードセットは、米国の全米統一請求委員会（NUCC）が管理する英数字10文字の事務用コードセットで、大分類、分類、専門分野の3階層からなる。医療提供者は、NPPESを通じて全米医療提供者識別番号（NPI）を申請する際にコードを選択する。改訂版は年2回、1月と7月に公開され、それぞれ4月1日と10月1日に適用される。現行版は2026年7月1日公開のバージョン26.1である。
@@ -123,3 +125,6 @@ NUCCは年2回、1月と7月に改訂版を公開する。CMSによると、適�
 ## このページを引用する
 
 Mimirwiki. "医療提供者分類コードセット." 版 b9ed008f, 2026-12-04. https://mimirwiki.com/ja/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ja/wiki/healthcare-provider-taxonomy)

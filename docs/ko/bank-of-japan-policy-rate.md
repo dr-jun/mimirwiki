@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate)
+
 # 일본은행 정책금리
 
 > 일본은행은 2024년 3월 10년 넘게 이어진 대규모 금융완화 체제를 종료한 뒤 정책금리를 점진적으로 인상해 2026년 11월 30일 기준 약 1.25% 수준에 이르렀다. 우에다 가즈오(Ueda Kazuo) 총재는 2026년 11월 30일 나고야 연설에서 일본의 금융 여건이 여전히 완화적이며 기조적 물가상승률이 2% 목표에 대체로 부합하는 만큼 경제·물가 흐름에 맞춰 정책금리 인상과 완화 정도 조정을 이어가겠다고 밝혔다. 공식 일정상 2026년 마지막 금융정책결정회의는 12월 17~18일이며, 총재 발언·시장 예상·장기국채 매입 일정은 실제 정책금리 결정과 구분된다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "일본은행 정책금리." 버전 e1819b80, 2026-12-02. https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate)

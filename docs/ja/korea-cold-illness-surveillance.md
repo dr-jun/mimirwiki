@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ja/wiki/korea-cold-illness-surveillance)
+
 # 韓国寒冷疾患救急室監視システム
 
 > 韓国寒冷疾患救急室監視システムは、KDCAが毎年12月1日から2月28日まで全国約500か所の病院救急室と連携し、低体温症、凍傷、しもやけおよび寒冷関連の死亡疑い例の集計を毎日公開する冬季監視ネットワークである。2025〜2026年シーズンは364件（死亡疑い14件）が報告され、低体温症が79.7%、65歳以上が57.4%を占めた。2026〜2027年シーズンは2026年12月1日に開始された。
@@ -122,3 +124,6 @@ KDCAは2026年12月1日に2026〜2027年寒冷疾患救急室監視システム�
 ## このページを引用する
 
 Mimirwiki. "韓国寒冷疾患救急室監視システム." 版 2cb82d66, 2026-12-01. https://mimirwiki.com/ja/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ja/wiki/korea-cold-illness-surveillance)

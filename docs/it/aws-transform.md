@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-transform
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/aws-transform](https://mimirwiki.com/it/wiki/aws-transform)
+
 # AWS Transform
 
 > AWS Transform è un servizio AWS per la migrazione al cloud di carichi legacy, la modernizzazione di mainframe e Windows e la risoluzione continua del debito tecnico nei repository GitHub, GitLab e Bitbucket. La modernizzazione continua ha raggiunto la disponibilità generale il 3 agosto 2026 e gli aggiornamenti di re:Invent di novembre 2026 hanno aggiunto la migrazione centrata sulle applicazioni, i collegamenti agli eventi del ciclo di vita di AWS Health, un agente di compilazione mainframe in anteprima e il supporto ad Amazon EBS Adaptive Volumes (gp3a e io2a) il 30 novembre 2026.
@@ -122,3 +124,6 @@ La modernizzazione continua di AWS Transform si collega a GitHub, GitLab e Bitbu
 ## Cita questa pagina
 
 Mimirwiki. "AWS Transform." Versione 1489faec, 2026-12-01. https://mimirwiki.com/it/wiki/aws-transform
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/aws-transform](https://mimirwiki.com/it/wiki/aws-transform)

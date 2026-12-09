@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ko/wiki/eu-pharmaceutical-legislation)
+
 # EU 의약품법 패키지
 
 > EU 의약품법 패키지는 2026년 12월 3일 EU 관보에 게재된 규정 (EU) 2026/2648과 지침 (EU) 2026/2649로 구성된 20여 년 만의 대규모 인체용 의약품 법제 개편안이다. 2026년 12월 23일 발효되며 24개월의 전환 기간을 거쳐 2028년 12월 전면 적용된다. 유럽의약품청(EMA)은 12월 4일 공지를 갱신해 개별 조항의 단계적 적용일을 명확히 했으며, 신약 표준 심사 기간을 210일에서 180일로 단축한다.
@@ -121,3 +123,6 @@ EU 중앙집중 허가·감독 및 EMA 규칙을 담은 규정 (EU) 2026/2648과
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 의약품법 패키지." 버전 efc8607d, 2026-12-05. https://mimirwiki.com/ko/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ko/wiki/eu-pharmaceutical-legislation)

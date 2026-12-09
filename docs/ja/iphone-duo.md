@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/iphone-duo
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/iphone-duo](https://mimirwiki.com/ja/wiki/iphone-duo)
+
 # iPhone Duo
 
 > iPhone Duoは、Appleとして初のブック型折りたたみスマートフォンです。2026年9月9日に発表され、2026年10月23日に世界で発売されました。米国での開始価格は1,999ドルです。折りたたみ時の5.4インチ外側Super Retina XDRカバーディスプレイと、ナノテクスチャ仕上げの展開時7.6インチ内側Super Retina XDR OLEDディスプレイを備え、Apple A20 ProチップとiOS 27を搭載します。
@@ -114,3 +116,6 @@ Appleは2026年9月9日にiPhone Duoを発表し、2026年10月23日から世界
 ## このページを引用する
 
 Mimirwiki. "iPhone Duo." 版 a4e9484b, 2026-11-28. https://mimirwiki.com/ja/wiki/iphone-duo
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/iphone-duo](https://mimirwiki.com/ja/wiki/iphone-duo)

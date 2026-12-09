@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-gaia
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/esa-gaia](https://mimirwiki.com/zh/wiki/esa-gaia)
+
 # 欧洲空间局盖亚任务
 
 > 2026年12月2日，欧洲空间局发布了盖亚第四次数据发布（DR4），这是该任务基于2014年7月至2020年1月期间收集的66个月观测数据推出的首个主要数据发布。该数据集超过400太字节，包含对28亿颗恒星及其他天体的1.5万亿次观测；其中标题中的约20亿指恒星数量，而28亿涵盖所有观测天体。DR4重点介绍了23个新发现的休眠恒星质量黑洞和数千颗系外行星候选体，数据通过ESA盖亚档案库分发。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧洲空间局盖亚任务." 版本 337579a8, 2026-12-02. https://mimirwiki.com/zh/wiki/esa-gaia
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/esa-gaia](https://mimirwiki.com/zh/wiki/esa-gaia)

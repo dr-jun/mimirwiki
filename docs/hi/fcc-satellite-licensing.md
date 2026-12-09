@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/fcc-satellite-licensing](https://mimirwiki.com/hi/wiki/fcc-satellite-licensing)
+
 # FCC का उपग्रह लाइसेंसिंग ढाँचा
 
 > 47 U.S.C. 301 और 47 CFR भाग 25 के तहत FCC सशर्त अनुमति देने से पहले उपग्रह आवेदन, स्पेक्ट्रम साझाकरण, कक्षीय मलबे को कम करने के उपाय और तैनाती की समय-सीमाएँ जाँचता है। 25 नवंबर 2026 को अंतरिक्ष ब्यूरो ने आदेश DA 26-1273 के तहत SpaceX के ‘Starmind’ कक्षीय डेटा केंद्र समूह के अधिकतम 10 लाख गैर-भूस्थिर कक्षा (NGSO) उपग्रहों के लिए बैकअप Ka-बैंड टेलीमेट्री, ट्रैकिंग और कमांड (TT&C) की सशर्त अनुमति दी। पहले उपग्रह के प्रक्षेपण की समय-सीमा 25 नवंबर 2033 है।
@@ -117,3 +119,6 @@ DA 26-1273 के तहत 18.8-19.3 GHz और 28.6-29.1 GHz बैंड म�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "FCC का उपग्रह लाइसेंसिंग ढाँचा." संस्करण c31b82bd, 2026-11-30. https://mimirwiki.com/hi/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/fcc-satellite-licensing](https://mimirwiki.com/hi/wiki/fcc-satellite-licensing)

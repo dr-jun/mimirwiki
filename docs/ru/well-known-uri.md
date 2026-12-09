@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/well-known-uri](https://mimirwiki.com/ru/wiki/well-known-uri)
+
 # Общеизвестные URI (Well-Known URIs)
 
 > Общеизвестные URI начинаются с /.well-known/ и используются для размещения метаданных всего источника и обнаружения служб. Их определяет RFC 8615 (IETF, май 2019 года), заменивший RFC 5785. Они применяются в HTTP, HTTPS, WS и WSS. IANA ведёт реестр суффиксов, включая security.txt, acme-challenge и openid-configuration, по правилам «Требуется спецификация».
@@ -197,3 +199,6 @@ RFC 8615 (май 2019 года) заменяет RFC 5785 (апрель 2010 г�
 ## Цитировать эту страницу
 
 Mimirwiki. "Общеизвестные URI (Well-Known URIs)." Версия 39d630ce, 2026-11-23. https://mimirwiki.com/ru/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/well-known-uri](https://mimirwiki.com/ru/wiki/well-known-uri)

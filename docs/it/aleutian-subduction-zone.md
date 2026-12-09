@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/aleutian-subduction-zone](https://mimirwiki.com/it/wiki/aleutian-subduction-zone)
+
 # Zona di subduzione delle Aleutine
 
 > La zona di subduzione delle Aleutine è un margine convergente attivo dove la placca pacifica sprofonda sotto quella nordamericana, causando frequenti terremoti di forte magnitudo e un rischio di tsunami nel Pacifico settentrionale. Il 30 novembre 2026 UTC (29 novembre, ora locale), l’USGS ha registrato un terremoto di magnitudo 7,4 a 295 km a est-sud-est di Attu Station, in Alaska, a 10 km di profondità.
@@ -116,3 +118,6 @@ La magnitudo esprime l’energia liberata alla sorgente del terremoto. La formaz
 ## Cita questa pagina
 
 Mimirwiki. "Zona di subduzione delle Aleutine." Versione 405259c2, 2026-11-30. https://mimirwiki.com/it/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/aleutian-subduction-zone](https://mimirwiki.com/it/wiki/aleutian-subduction-zone)

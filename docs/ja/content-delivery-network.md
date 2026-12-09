@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/content-delivery-network](https://mimirwiki.com/ja/wiki/content-delivery-network)
+
 # コンテンツデリバリーネットワーク
 
 > コンテンツデリバリーネットワーク（CDN）は、ウェブコンテンツの複製をエンドユーザーに近い拠点に保存する分散サーバー群である。クライアントとオリジンサーバーの間でマネージド共有HTTPキャッシュとして機能し、遅延を低減し、オリジンサーバーの負荷を抑え、可用性を高める。関連するIETFの文書は、HTTPキャッシング、対象指定キャッシュヘッダー、エニーキャストサービス分散、およびCDN相互接続を扱っている。
@@ -192,3 +194,6 @@ MDN Web Docsは、静的アセットのセルフホスティングと比較し�
 ## このページを引用する
 
 Mimirwiki. "コンテンツデリバリーネットワーク." 版 76c54011, 2026-11-25. https://mimirwiki.com/ja/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/content-delivery-network](https://mimirwiki.com/ja/wiki/content-delivery-network)

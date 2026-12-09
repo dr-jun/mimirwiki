@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ru/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # Система наблюдения за вспышками пищевых заболеваний (FDOSS)
 
 > CDC определяет вспышку пищевого заболевания как два или более случая схожего заболевания, вызванного общим загрязненным продуктом питания или напитком. Через NORS FDOSS фиксирует даты и места вспышек, число случаев, причастные продукты (классифицированные по схеме IFSAC), возбудителей, места приготовления и употребления, а также способствующие факторы: контаминацию, размножение и выживание. В 2024 году CDC перевел публичный доступ к данным NORS на панель BEAM Dashboard. В сводке MMWR, опубликованной в марте 2025 года и охватывающей 2014-2022 годы, отмечено примерно 800 пищевых вспышек в США ежегодно.
@@ -121,3 +123,6 @@ FDOSS - это программа CDC по наблюдению за вспыш�
 ## Цитировать эту страницу
 
 Mimirwiki. "Система наблюдения за вспышками пищевых заболеваний (FDOSS)." Версия 661a5888, 2026-11-29. https://mimirwiki.com/ru/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ru/wiki/foodborne-disease-outbreak-surveillance-system)

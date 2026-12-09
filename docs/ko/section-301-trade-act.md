@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/section-301-trade-act](https://mimirwiki.com/ko/wiki/section-301-trade-act)
+
 # 미국 1974년 무역법 301조 (Section 301 of the Trade Act of 1974)
 
 > 미국 1974년 무역법 301조는 USTR이 미국 상거래를 제약하는 외국 관행을 조사해 관세 등 대응 조치를 제안·부과하는 법률 근거이다. 2026년 11월 25일 USTR은 제조업 과잉생산과 관련해 한국·중국·EU·일본 등 14개 경제권에 조치 가능 판정과 관세안을 제시했으며, 2027년 1월 의견 수렴과 공청회를 거쳐 최종 확정한다.
@@ -119,3 +121,6 @@ USTR은 각 경제권별 보고서를 함께 공개하며 제조업 육성 정�
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 1974년 무역법 301조 (Section 301 of the Trade Act of 1974)." 버전 e1ba2aa3, 2026-11-27. https://mimirwiki.com/ko/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/section-301-trade-act](https://mimirwiki.com/ko/wiki/section-301-trade-act)

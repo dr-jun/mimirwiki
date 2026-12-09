@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/obicetrapib](https://mimirwiki.com/zh/wiki/obicetrapib)
+
 # Obicetrapib
 
 > Obicetrapib是由NewAmsterdam Pharma与Menarini合作研发的口服胆固醇酯转运蛋白（CETP）抑制剂，用于降低LDL胆固醇。2026年11月26日，英国MHRA批准obicetrapib以单药（Ubeslo）及与依泽替米贝固定剂量复方（Evlarco）的形式，用于原发性高胆固醇血症或混合型血脂异常的成人患者，而3期PREVAIL心血管结局试验仍在进行中。
@@ -119,3 +121,6 @@ Ubeslo是含obicetrapib 10 mg的单药片剂，而Evlarco是单片固定剂量�
 ## 引用本页
 
 Mimirwiki. "Obicetrapib." 版本 83789b86, 2026-11-28. https://mimirwiki.com/zh/wiki/obicetrapib
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/obicetrapib](https://mimirwiki.com/zh/wiki/obicetrapib)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/amazon-transcribe-turbo](https://mimirwiki.com/pt/wiki/amazon-transcribe-turbo)
+
 # Amazon Transcribe Turbo
 
 > Lançado em pré-visualização pública na região US East (Ohio) em 25 de novembro de 2026, o Amazon Transcribe Turbo visa maior precisão de transcrição e respostas mais ágeis de agentes de voz, nos modos em lote e em streaming. Segundo a AWS, nos trabalhos em lote há cerca de 16% menos erros de palavras em seis idiomas europeus e no árabe, e 6% menos erros de caracteres em chinês, japonês e coreano. A prévia de streaming acrescenta Detecção Semântica de Turnos (Semantic Turn-Taking) e Dicas de ASR em Tempo de Execução (Runtime ASR Hints) para inglês e cinco idiomas europeus.
@@ -119,3 +121,6 @@ A pré-visualização pública foi lançada em 25 de novembro de 2026 na Região
 ## Citar esta página
 
 Mimirwiki. "Amazon Transcribe Turbo." Versão 77001eb5, 2026-11-29. https://mimirwiki.com/pt/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/amazon-transcribe-turbo](https://mimirwiki.com/pt/wiki/amazon-transcribe-turbo)

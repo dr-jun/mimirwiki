@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-gaia
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/esa-gaia](https://mimirwiki.com/ko/wiki/esa-gaia)
+
 # 유럽우주국 가이아
 
 > 2026년 12월 2일 유럽우주국(ESA)은 2014년 7월부터 2020년 1월까지 66개월간 수집한 관측을 토대로 임무의 첫 본 카탈로그인 제4차 데이터 공개(Gaia DR4)를 발표했다. 총 400테라바이트(TB)가 넘는 자료에 별과 기타 천체 28억 개에 대한 1조 5,000억 건의 관측이 담겼으며, 28억은 전체 관측 대상이고 발표 제목의 약 20억은 별의 수를 가리킨다. DR4는 휴면 항성질량 블랙홀 23개 추가 발견과 수천 개의 외계행성 후보를 포함하며 ESA 가이아 아카이브를 통해 공개된다.
@@ -123,3 +125,6 @@ ESA 가이아 아카이브(Gaia ESA Archive)와 협력 데이터 센터, 그리�
 ## 이 문서 인용하기
 
 Mimirwiki. "유럽우주국 가이아." 버전 cab6b2d0, 2026-12-02. https://mimirwiki.com/ko/wiki/esa-gaia
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/esa-gaia](https://mimirwiki.com/ko/wiki/esa-gaia)

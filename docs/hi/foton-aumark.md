@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foton-aumark
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/foton-aumark](https://mimirwiki.com/hi/wiki/foton-aumark)
+
 # Foton Aumark
 
 > Foton Aumark चीन की Beiqi Foton Motor Co., Ltd. के हल्के वाणिज्यिक ट्रकों की श्रृंखला है। इसमें Cummins इंजन वाले डीज़ल मॉडल, जिनमें Aumark S शामिल है, और इलेक्ट्रिक eAUMARK संस्करण उपलब्ध हैं। 7 दिसंबर 2026 को BAIC Foton ने इंडोनेशिया में कृषि माल ढुलाई के लिए 10,000 से अधिक Aumark ट्रकों की आपूर्ति की घोषणा की। कंपनी ने स्थानीय असेंबली, डीलरशिप और इलेक्ट्रिक वाणिज्यिक वाहनों के विस्तार की अलग योजनाएँ भी बताईं।
@@ -124,3 +126,6 @@ BAIC Foton ने घोषणा की कि उसने इंडोने�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Foton Aumark." संस्करण 9967136c, 2026-12-07. https://mimirwiki.com/hi/wiki/foton-aumark
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/foton-aumark](https://mimirwiki.com/hi/wiki/foton-aumark)

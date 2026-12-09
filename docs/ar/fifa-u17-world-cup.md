@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/fifa-u17-world-cup](https://mimirwiki.com/ar/wiki/fifa-u17-world-cup)
+
 # كأس العالم لكرة القدم تحت 17 عامًا (FIFA U-17 World Cup)
 
 > كأس العالم تحت 17 عامًا هي البطولة الدولية السنوية للمنتخبات الرجالية تحت 17 عامًا التي ينظمها الاتحاد الدولي لكرة القدم، وتُلعب بصيغة موسعة من 48 منتخبًا و104 مباريات. تستضيفها قطر من 19 نوفمبر إلى 13 ديسمبر 2026، إذ تُقسَّم المنتخبات إلى 12 مجموعة من أربعة منتخبات، ويتأهل أول منتخبين من كل مجموعة إضافةً إلى أفضل ثمانية منتخبات في المركز الثالث إلى دور الـ32، وقد أكّد الاتحاد الدولي لكرة القدم مواجهات هذا الدور في 27 نوفمبر.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "كأس العالم لكرة القدم تحت 17 عامًا (FIFA U-17 World Cup)." الإصدار 6be960c3, 2026-11-28. https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/fifa-u17-world-cup](https://mimirwiki.com/ar/wiki/fifa-u17-world-cup)

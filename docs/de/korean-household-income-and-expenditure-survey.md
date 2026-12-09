@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/de/wiki/korean-household-income-and-expenditure-survey)
+
 # Haushaltseinkommens- und Haushaltsausgabenerhebung (Südkorea)
 
 > Die Haushaltseinkommens- und Haushaltsausgabenerhebung ist Südkoreas vierteljährliche nationale Erhebung zu monatlichem Haushaltseinkommen, Ausgaben und Einkommensverteilung, die alle Haushalte mit einer oder mehreren Personen erfasst. Im Bericht für das dritte Quartal 2026 vom 26. November 2026 stieg das nominale monatliche Haushaltseinkommen im Jahresvergleich um 0,8 % auf 5.480.000 KRW, während das reale Einkommen um 2,1 % sank. Das verfügbare Einkommen ging um 1,7 % auf 4.306.000 KRW zurück.
@@ -117,3 +119,6 @@ Im dritten Quartal 2026 lag das Quintilsverhältnis des äquivalisierten verfüg
 ## Diese Seite zitieren
 
 Mimirwiki. "Haushaltseinkommens- und Haushaltsausgabenerhebung (Südkorea)." Version 41b60c9b, 2026-11-26. https://mimirwiki.com/de/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/de/wiki/korean-household-income-and-expenditure-survey)

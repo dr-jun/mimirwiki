@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # Sistema de Vigilância de Surtos de Doenças Transmitidas por Alimentos (FDOSS)
 
 > O CDC define surto de doença transmitida por alimentos como dois ou mais casos de uma doença semelhante causados por um alimento ou bebida contaminados em comum. Por meio do NORS, o FDOSS registra datas, locais, número de casos, alimentos implicados (classificados segundo o esquema IFSAC), patógenos, ambientes e fatores contribuintes, como contaminação, proliferação e sobrevivência. Em 2024, o CDC migrou a exploração pública do NORS para o BEAM Dashboard, e um resumo do MMWR de março de 2025, que abrange 2014 a 2022, indicou cerca de 800 surtos alimentares por ano nos EUA.
@@ -121,3 +123,6 @@ Um Surveillance Summary do MMWR do CDC, de março de 2025, que abrange 2014 a 20
 ## Citar esta página
 
 Mimirwiki. "Sistema de Vigilância de Surtos de Doenças Transmitidas por Alimentos (FDOSS)." Versão 749ccc94, 2026-11-29. https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system)

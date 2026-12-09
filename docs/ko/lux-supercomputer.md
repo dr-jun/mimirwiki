@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lux-supercomputer
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/lux-supercomputer](https://mimirwiki.com/ko/wiki/lux-supercomputer)
+
 # 럭스 슈퍼컴퓨터
 
 > 럭스 슈퍼컴퓨터(Lux Supercomputer)는 미국 에너지부 산하 오크리지 국립연구소(ORNL)에 설치된 AMD 기반 인공지능 및 고성능 컴퓨팅 시스템으로 휴렛팩커드 엔터프라이즈(HPE)가 제작했다. 2026년 11월 16일 과학 연구자에게 개방되었으며, 같은 날 발표된 2026년 11월 TOP500 목록에서 HPL 성능 220.79페타플롭스로 14위에 올랐다. 2026-11-23 기준 HPE ProLiant Compute XD685 노드 504대와 AMD Instinct MI355X GPU 4,032개로 구성되어 미국 에너지부의 제네시스 미션을 지원한다.
@@ -170,3 +172,6 @@ OLCF는 연간 350만 노드시간(node-hours)에 달하는 럭스 가용 자원
 ## 이 문서 인용하기
 
 Mimirwiki. "럭스 슈퍼컴퓨터." 버전 4d01a704, 2026-11-23. https://mimirwiki.com/ko/wiki/lux-supercomputer
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/lux-supercomputer](https://mimirwiki.com/ko/wiki/lux-supercomputer)

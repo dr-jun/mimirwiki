@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-food-allergen-labeling](https://mimirwiki.com/it/wiki/us-food-allergen-labeling)
+
 # Etichettatura degli allergeni alimentari negli Stati Uniti
 
 > Negli Stati Uniti, il FALCPA (2004) e il FASTER Act (2021) impongono di dichiarare nove allergeni principali (latte, uova, pesce, crostacei, frutta a guscio, arachidi, grano, soia e sesamo) nell'elenco degli ingredienti o in una dicitura «Contiene» sugli alimenti confezionati soggetti alla vigilanza della FDA. Le avvertenze come «può contenere» sono facoltative. La presenza di allergeni non dichiarati comporta richiami sotto la supervisione della FDA.
@@ -123,3 +125,6 @@ Abdallah Candies ha richiamato volontariamente il lotto 0BE1 di Plain Chocolate 
 ## Cita questa pagina
 
 Mimirwiki. "Etichettatura degli allergeni alimentari negli Stati Uniti." Versione 759faa94, 2026-11-30. https://mimirwiki.com/it/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-food-allergen-labeling](https://mimirwiki.com/it/wiki/us-food-allergen-labeling)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/poweramerica-institute](https://mimirwiki.com/wiki/poweramerica-institute)
+
 # PowerAmerica Institute
 
 > PowerAmerica Institute is a Department of Energy Manufacturing USA institute headquartered at North Carolina State University connecting semiconductor manufacturers, universities, and national labs around silicon carbide (SiC) and gallium nitride (GaN) power electronics. On December 3, 2026, DOE and PowerAmerica announced $20.8 million in total funding (including $11.3 million in cost-share) across 24 collaborative projects spanning materials, chips, packaging, and equipment.
@@ -118,3 +120,6 @@ PowerAmerica was founded in 2015 by the U.S. Department of Energy as a Manufactu
 ## Cite this page
 
 Mimirwiki. "PowerAmerica Institute." Version bf346529, 2026-12-08. https://mimirwiki.com/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/wiki/poweramerica-institute](https://mimirwiki.com/wiki/poweramerica-institute)

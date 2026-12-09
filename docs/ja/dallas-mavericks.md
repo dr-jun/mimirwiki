@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dallas-mavericks](https://mimirwiki.com/ja/wiki/dallas-mavericks)
+
 # ダラス・マーベリックス
 
 > ダラス・マーベリックスは、ダラスを本拠とするNBAウエスタン・カンファレンスのチームである(2026年11月25日時点で11勝7敗)。2026年11月24日、ダラスはデンバー・ナゲッツに120対101で勝利し、クーパー・フラッグが24得点、12アシストを記録した。これにより連勝は4に伸び、エミレーツNBAカップのウエスト・グループAでは3勝0敗となった。
@@ -130,3 +132,6 @@ NBAカップのウエスト・グループAでは、ダラスとデンバーが�
 ## このページを引用する
 
 Mimirwiki. "ダラス・マーベリックス." 版 fc9096c4, 2026-11-25. https://mimirwiki.com/ja/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dallas-mavericks](https://mimirwiki.com/ja/wiki/dallas-mavericks)

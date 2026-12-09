@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-security-clearance](https://mimirwiki.com/ja/wiki/us-security-clearance)
+
 # 米国のセキュリティ・クリアランス
 
 > 米国のセキュリティ・クリアランスは、大統領令第12968号に基づく連邦政府の裁量的な資格認定であり、業務上知る必要がある場合に、Confidential、Secret、Top Secretのいずれかの区分の情報へのアクセスを認める。契約業者のアクセスには連邦規則集第32編第2004部の国家産業保全プログラム（NISP）が適用される。2026年12月、ロイターは、米国家安全保障局（NSA）が民間の機微なAI暗号研究に資格要件を設けることを検討していると報じた。正式な規則は制定されていない。
@@ -123,3 +125,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "米国のセキュリティ・クリアランス." 版 6edd5f29, 2026-12-08. https://mimirwiki.com/ja/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-security-clearance](https://mimirwiki.com/ja/wiki/us-security-clearance)

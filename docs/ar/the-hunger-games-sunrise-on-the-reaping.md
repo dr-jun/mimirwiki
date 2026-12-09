@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # ذا هنغر غيمز: شروق على الحصاد (The Hunger Games: Sunrise on the Reaping)
 
 > عُرض فيلم ذا هنغر غيمز: شروق على الحصاد (The Hunger Games: Sunrise on the Reaping) في دور السينما بأمريكا الشمالية بتاريخ 2026-11-20 بوصفه الفيلم السادس في السلسلة والجزء السابق الثاني، ويركز على هايميتش أبرناثي (Haymitch Abernathy) في شبابه، يؤديه جوزيف زادا (Joseph Zada)، خلال الدورة الخمسين من ألعاب الجوع قبل 24 عامًا من أحداث السلسلة الأصلية. وافتتح الفيلم بإيرادات تقديرية بلغت 120 مليون دولار في أمريكا الشمالية و225 مليون دولار عالميًا.
@@ -112,3 +114,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ذا هنغر غيمز: شروق على الحصاد (The Hunger Games: Sunrise on the Reaping)." الإصدار a6646de7, 2026-11-25. https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/pt/wiki/korea-heritage-place-regeneration)
+
 # Revitalização de sítios patrimoniais na Coreia do Sul
 
 > O programa do Serviço do Patrimônio da Coreia prevê selecionar dez áreas até 2031 e oferecer dois anos de apoio ao planejamento, à conservação e ao desenvolvimento de conteúdo turístico. Em 8 de dezembro de 2026, o serviço anunciou as três primeiras áreas, que receberão apoio de 2027 a 2028: os túmulos de Jisan-dong, em Goryeong, o Espaço Histórico e Cultural Moderno do Porto Interior, em Gunsan, e o entorno do Pavilhão Yeongnamnu, em Miryang.
@@ -121,3 +123,6 @@ Não. A Revitalização de Sítios Patrimoniais é um programa de apoio à revit
 ## Citar esta página
 
 Mimirwiki. "Revitalização de sítios patrimoniais na Coreia do Sul." Versão 1bdc851f, 2026-12-08. https://mimirwiki.com/pt/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/pt/wiki/korea-heritage-place-regeneration)

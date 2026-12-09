@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/bel-0](https://mimirwiki.com/pt/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0 é uma prévia de pesquisa da Belfort Labs, lançada em 30 de novembro de 2026, que executa o Llama 3.1 8B Instruct da Meta sobre entradas criptografadas por meio de criptografia totalmente homomórfica (FHE) com segurança de 128 bits. Em oito GPUs NVIDIA B200, a Belfort registrou 4,8 segundos até o primeiro token e 1,7 token por segundo na decodificação. A prévia aceita até 128 tokens no prompt e 513 no total, usa uma chave secreta compartilhada, destina-se apenas a dados de teste e não fornece prova de execução correta.
@@ -116,3 +118,6 @@ Não. A Belfort distingue confidencialidade de verificabilidade. O servidor não
 ## Citar esta página
 
 Mimirwiki. "Bel-0." Versão 29feed62, 2026-12-01. https://mimirwiki.com/pt/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/bel-0](https://mimirwiki.com/pt/wiki/bel-0)

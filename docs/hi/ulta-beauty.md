@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ulta-beauty](https://mimirwiki.com/hi/wiki/ulta-beauty)
+
 # अल्टा ब्यूटी (Ulta Beauty)
 
 > अल्टा ब्यूटी अमेरिका की सबसे बड़ी विशिष्ट सौंदर्य खुदरा कंपनी है। इसकी स्थापना 1990 में हुई थी। यह अमेरिका में 1,500 से अधिक स्टोर, Ulta.com और अपना मोबाइल ऐप संचालित करती है। इसके अंतरराष्ट्रीय कारोबार में यूनाइटेड किंगडम और आयरलैंड की स्पेस एनके (Space NK) शामिल है। 3 दिसंबर 2026 को कंपनी ने वित्त वर्ष 2026 की तीसरी तिमाही में 3,081.5 मिलियन डॉलर की शुद्ध बिक्री (सालाना 7.8% की वृद्धि), तुलनीय बिक्री में 5.8% की वृद्धि और 5.90 डॉलर की प्रति शेयर समायोजित आय (diluted EPS, 14.8% की वृद्धि) दर्ज की। कंपनी ने पूरे वित्त वर्ष 2026 के लिए अपने अनुमान भी बढ़ाए।
@@ -128,3 +130,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अल्टा ब्यूटी (Ulta Beauty)." संस्करण 661f4d5b, 2026-12-06. https://mimirwiki.com/hi/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ulta-beauty](https://mimirwiki.com/hi/wiki/ulta-beauty)

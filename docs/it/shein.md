@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shein
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/shein](https://mimirwiki.com/it/wiki/shein)
+
 # SHEIN
 
 > SHEIN è un rivenditore online di fast fashion con sede a Singapore che spedisce circa un milione di pacchi al giorno negli Stati Uniti. Il 24 novembre 2026 la Federal Trade Commission statunitense ha presentato una denuncia e una proposta di rimborso ai consumatori da 100 milioni di dollari, sostenendo promesse di spedizione ingannevoli, ostacoli al servizio clienti, soppressione di recensioni negative e dichiarazioni fuorvianti sulla catena di fornitura.
@@ -121,3 +123,6 @@ No. Un portavoce di SHEIN ha dichiarato che l'accordo non costituisce un'ammissi
 ## Cita questa pagina
 
 Mimirwiki. "SHEIN." Versione a99d0fea, 2026-11-26. https://mimirwiki.com/it/wiki/shein
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/shein](https://mimirwiki.com/it/wiki/shein)

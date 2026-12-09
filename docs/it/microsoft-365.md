@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/microsoft-365](https://mimirwiki.com/it/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 raggruppa le app Office con servizi cloud come Exchange Online e Teams. Una copia pubblica del Post Incident Report di Microsoft del 20 novembre 2026 attribuisce il disservizio del 12 novembre 2026 (EX1550543/MO1550821) a un difetto latente nei server gateway di Exchange Online su Windows, combinato con la manutenzione programmata, lo spostamento del traffico di Teams e il carico di picco. Lo stato del servizio può essere verificato nel centro di amministrazione di Microsoft 365, nella pagina pubblica di stato del servizio di Microsoft o tramite @MSFT365status su X.
@@ -115,3 +117,6 @@ La copia pubblica del rapporto elenca interventi ingegneristici previsti per il 
 ## Cita questa pagina
 
 Mimirwiki. "Microsoft 365." Versione e0d3229f, 2026-11-25. https://mimirwiki.com/it/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/microsoft-365](https://mimirwiki.com/it/wiki/microsoft-365)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gpt-6-2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/gpt-6-2](https://mimirwiki.com/hi/wiki/gpt-6-2)
+
 # GPT-6.2
 
 > GPT-6.2 OpenAI द्वारा 17 नवंबर 2026 को ChatGPT Work, Codex और OpenAI API के लिए जारी किए गए दो बड़े भाषा मॉडलों की जोड़ी है: GPT-6.2 Astra और GPT-6.2 Sol। दोनों मॉडल टेक्स्ट और इमेज इनपुट स्वीकार करते हैं, अनिवार्य तर्क टोकन के साथ टेक्स्ट उत्पन्न करते हैं, और 1,050,000 टोकन के कॉन्टेक्स्ट विंडो के साथ 128,000 आउटपुट टोकन तक का समर्थन करते हैं। 2026-11-23 तक, प्रति 10 लाख टोकन मानक API मूल्य GPT-6.2 Astra के लिए $8.00 इनपुट और $40.00 आउटपुट है, तथा GPT-6.2 Sol के लिए $2.00 इनपुट और $10.00 आउटपुट है।
@@ -183,3 +185,6 @@ GPT-6.2 एक OpenAI भाषा मॉडल रिलीज़ है, ज�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "GPT-6.2." संस्करण daeee74f, 2026-11-23. https://mimirwiki.com/hi/wiki/gpt-6-2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/gpt-6-2](https://mimirwiki.com/hi/wiki/gpt-6-2)

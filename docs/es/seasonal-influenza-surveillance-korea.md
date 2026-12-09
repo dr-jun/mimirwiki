@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/es/wiki/seasonal-influenza-surveillance-korea)
+
 # Vigilancia de la influenza estacional en Corea del Sur
 
 > La vigilancia de la influenza estacional en Corea del Sur es un sistema centinela operado por la KDCA que monitorea las tasas de enfermedad tipo influenza (ILI) en consultas externas, la detección del virus en laboratorio y los ingresos en hospitales centinela. Para la semana 47 (15 a 21 de noviembre de 2026), la KDCA reportó 41.1 casos de ILI por cada 1,000 pacientes ambulatorios (quinto aumento semanal consecutivo) y una tasa de detección viral de 37.7%, frente a 33.1%.
@@ -126,3 +128,6 @@ No. Las cifras de la KDCA a nivel hospitalario (970) y de nivel terciario (135) 
 ## Citar esta página
 
 Mimirwiki. "Vigilancia de la influenza estacional en Corea del Sur." Versión 177d7679, 2026-11-27. https://mimirwiki.com/es/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/es/wiki/seasonal-influenza-surveillance-korea)

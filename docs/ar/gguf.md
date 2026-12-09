@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/gguf
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/gguf](https://mimirwiki.com/ar/wiki/gguf)
+
 # GGUF (ملف GGML الشامل GGML Universal File)
 
 > GGUF (GGML Universal File) صيغة ملف ثنائي مفرد تخزن تنسورات النموذج وبيانات الاستدلال لبيئات تشغيل قائمة على GGML مثل llama.cpp. وفي 27 نوفمبر 2026 أفادت Malspark بوجود خمسة مستودعات GGUF خبيثة على Hugging Face بلغ مجموع تنزيلاتها المسجلة 2,428 وقت الفحص، مع أن عدادات التنزيل على المنصة قد تحسب عمليات الجلب المتعددة للملفات أكثر من مرة، ولم يتم تأكيد عدد الإصابات الفعلي.
@@ -117,3 +119,6 @@ GGUF (GGML Universal File) صيغة ثنائية مفردة حددها مشرو�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "GGUF (ملف GGML الشامل GGML Universal File)." الإصدار 6a386cc3, 2026-11-29. https://mimirwiki.com/ar/wiki/gguf
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/gguf](https://mimirwiki.com/ar/wiki/gguf)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation)
+
 # Статус прорывной терапии FDA
 
 > Статус прорывной терапии FDA введён в США в 2012 году разделом 902 закона FDASIA, чтобы ускорить разработку и рассмотрение исследуемых препаратов для лечения серьёзных или угрожающих жизни состояний. Для его получения нужны предварительные клинические данные о возможном существенном преимуществе перед доступной терапией по клинически значимой конечной точке. FDA активно консультирует разработчика и привлекает руководителей высокого уровня. Разрешение на продажу выдаётся отдельно.
@@ -125,3 +127,6 @@ FDA рекомендует подавать запрос не позднее в�
 ## Цитировать эту страницу
 
 Mimirwiki. "Статус прорывной терапии FDA." Версия 90efddd7, 2026-12-03. https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation)

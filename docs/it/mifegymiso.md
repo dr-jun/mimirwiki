@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/mifegymiso](https://mimirwiki.com/it/wiki/mifegymiso)
+
 # Mifegymiso
 
 > Mifegymiso combina mifepristone e misoprostolo in un’unica confezione prodotta da Linepharma International Limited (gruppo Nordic Pharma). In commercio in Canada dal gennaio 2017, il 9 dicembre 2026 ha ottenuto dal Ministero sudcoreano per la sicurezza degli alimenti e dei farmaci (MFDS) la prima autorizzazione all’importazione e all’immissione in commercio di un farmaco orale per l’interruzione della gravidanza, utilizzabile fino a 9 settimane di gestazione nel rispetto di un rigoroso piano di gestione del rischio. Secondo il MFDS, la distribuzione potrebbe iniziare già nel primo trimestre del 2027. Restano da confermare la data di lancio, il rimborso assicurativo e la disponibilità presso le strutture sanitarie.
@@ -118,3 +120,6 @@ Il piano di gestione del rischio prevede che il farmaco sia fornito solo alle st
 ## Cita questa pagina
 
 Mimirwiki. "Mifegymiso." Versione c01f3441, 2026-12-09. https://mimirwiki.com/it/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/mifegymiso](https://mimirwiki.com/it/wiki/mifegymiso)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ja/wiki/korea-cardiac-arrest-survey)
+
 # 韓国の突然心停止調査
 
 > 韓国の突然心停止調査は、韓国疾病管理庁と消防庁が2008年に開始した、院外心停止の転帰を追跡する全国調査である。2026年12月3日公表の2025年統計では、患者は31,764人（人口10万人当たり62.3人）で、生存率は過去最高の9.5%、脳機能回復率は6.4%、現場に居合わせた人による心肺蘇生の実施率は33.8%だった。
@@ -133,3 +135,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の突然心停止調査." 版 ba743789, 2026-12-04. https://mimirwiki.com/ja/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ja/wiki/korea-cardiac-arrest-survey)

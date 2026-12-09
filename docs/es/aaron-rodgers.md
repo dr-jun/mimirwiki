@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/aaron-rodgers](https://mimirwiki.com/es/wiki/aaron-rodgers)
+
 # Aaron Rodgers
 
 > Aaron Rodgers es un mariscal de campo cuatro veces MVP de la NFL en su temporada 22, jugando para los Pittsburgh Steelers (6-4). El 2026-11-24, los Steelers anunciaron que Mason Rudolph será titular el viernes contra los Denver Broncos y que Rodgers quedará inactivo, tras dos derrotas consecutivas.
@@ -130,3 +132,6 @@ Al 2026-11-25, los Pittsburgh Steelers solo han anunciado que Rodgers estará in
 ## Citar esta página
 
 Mimirwiki. "Aaron Rodgers." Versión 36ca01b9, 2026-11-25. https://mimirwiki.com/es/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/aaron-rodgers](https://mimirwiki.com/es/wiki/aaron-rodgers)

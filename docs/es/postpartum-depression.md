@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/postpartum-depression](https://mimirwiki.com/es/wiki/postpartum-depression)
+
 # Depresión posparto
 
 > La tristeza posparto afecta a muchas madres y padres en los primeros días tras el parto y suele remitir en dos semanas. La depresión posparto causa síntomas más intensos o duraderos que interfieren con las tareas cotidianas y el cuidado del bebé. Los organismos sanitarios de Corea del Sur, Estados Unidos y el Reino Unido describen el uso de herramientas de detección como la Escala de Depresión Posnatal de Edimburgo (EPDS), así como opciones de psicoterapia y medicación y vías de derivación a servicios públicos de atención psicológica.
@@ -120,3 +122,6 @@ Entidades sanitarias como la KDCA, el NCMH, el ACOG y el NHS indican que la psic
 ## Citar esta página
 
 Mimirwiki. "Depresión posparto." Versión 51d0af9d, 2026-11-29. https://mimirwiki.com/es/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/postpartum-depression](https://mimirwiki.com/es/wiki/postpartum-depression)

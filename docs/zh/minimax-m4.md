@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/minimax-m4](https://mimirwiki.com/zh/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4 是 MiniMax 于 2026 年 12 月 3 日推出的原生多模态混合专家（MoE）旗舰模型。它拥有 2.74 万亿个参数，每个词元激活 660 亿个参数，上下文窗口为 100 万个词元，设计目标是在算力受限的条件下跨异构芯片生态运行。截至 2026 年 12 月 6 日，可通过 MiniMax API、M Plan 和 MiniMax Code 使用。API 每百万词元的输入和输出价格分别为 0.80 美元和 3.10 美元，官方已宣布后续将开放模型权重。
@@ -120,3 +122,6 @@ MiniMax M4 采用混合专家（MoE）架构，总参数量为 2.74 万亿，每
 ## 引用本页
 
 Mimirwiki. "MiniMax M4." 版本 e56c836f, 2026-12-06. https://mimirwiki.com/zh/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/minimax-m4](https://mimirwiki.com/zh/wiki/minimax-m4)

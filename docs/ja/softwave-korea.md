@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/softwave-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/softwave-korea](https://mimirwiki.com/ja/wiki/softwave-korea)
+
 # SoftWave（韓国ソフトウェア展示会）
 
 > SoftWaveは、2016年に始まった韓国のソフトウェア・AI分野の年次商談展示会で、開発者、企業の購買担当者、投資家、公的機関の交流の場となっている。第11回の「AI x SoftWave 2026」は、韓国科学技術情報通信部の第16回ソフトウェア週間の主要展示会として、2026年12月2日から4日までソウルのCOEXホールAで開催され、展示に加えてAI x SoftWave Summitや2026 AgeTech Seminarも行われた。
@@ -123,3 +125,6 @@ SoftWaveは、科学技術情報通信部が毎年実施するソフトウェア
 ## このページを引用する
 
 Mimirwiki. "SoftWave（韓国ソフトウェア展示会）." 版 cd3061e9, 2026-12-05. https://mimirwiki.com/ja/wiki/softwave-korea
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/softwave-korea](https://mimirwiki.com/ja/wiki/softwave-korea)

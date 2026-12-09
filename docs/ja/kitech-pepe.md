@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kitech-pepe
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/kitech-pepe](https://mimirwiki.com/ja/wiki/kitech-pepe)
+
 # KITECH PEPE
 
 > 2026年12月1日に公開されたKITECH PEPEは、体の約75%を覆う36カ所の主要接触部位に繊維型触覚センサーを埋め込んだ着脱式伸縮外皮と、ETRIのカメラベースAIビジョンシステムを組み合わせている。開発チームによると、なでる、たたく、抱きしめるなど5種類の接触パターンを95%の精度で分類し、人間の7種類の表情、視線接触、ジェスチャーを認識する。PEPEは大規模言語モデル（LLM）を活用したモーション生成に支えられ、耳、しっぽ、首、前足を使って10種類の猫らしい感情動作で応答する。
@@ -119,3 +121,6 @@ ETRIのカメラベースビジョンAIを用い、PEPEは7種類の表情（喜
 ## このページを引用する
 
 Mimirwiki. "KITECH PEPE." 版 7a9caf16, 2026-12-02. https://mimirwiki.com/ja/wiki/kitech-pepe
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/kitech-pepe](https://mimirwiki.com/ja/wiki/kitech-pepe)

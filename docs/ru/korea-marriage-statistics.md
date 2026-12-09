@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-marriage-statistics](https://mimirwiki.com/ru/wiki/korea-marriage-statistics)
+
 # Статистика браков в Южной Корее
 
 > Министерство данных и статистики Южной Кореи ежемесячно и ежеквартально публикует официальную статистику зарегистрированных браков (номер утверждения 101003). По предварительным данным от 25 ноября 2026 года, в сентябре 2026 года зарегистрировали 16 299 браков (−11,7% к сентябрю 2025 года, общий коэффициент брачности 3,9 на 1 000 жителей), а в III квартале 57 799 браков (−0,8% к III кварталу 2025 года).
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Статистика браков в Южной Корее." Версия f35b1015, 2026-11-30. https://mimirwiki.com/ru/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-marriage-statistics](https://mimirwiki.com/ru/wiki/korea-marriage-statistics)

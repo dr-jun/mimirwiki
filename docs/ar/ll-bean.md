@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ll-bean](https://mimirwiki.com/ar/wiki/ll-bean)
+
 # L.L.Bean
 
 > إل إل بين شركة أمريكية تبيع ملابس وأحذية ومعدات الأنشطة الخارجية، أسسها ليون ليونوود بين عام 1912 في فريبورت بولاية مين. وتشتهر بأحذية «بين بوتس» وحقائب الحمل القماشية، ودخلت السوق اليابانية عام 1992. وفي أواخر نوفمبر 2026، أعلن فرعها الياباني إنهاء عملياته المباشرة بحلول نهاية فبراير 2027، وإغلاق متاجره الخمسة عشر تباعًا وإيقاف قنوات البيع الإلكتروني المباشر.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "L.L.Bean." الإصدار 88dfd5a8, 2026-12-04. https://mimirwiki.com/ar/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ll-bean](https://mimirwiki.com/ar/wiki/ll-bean)

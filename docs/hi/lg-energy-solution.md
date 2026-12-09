@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/lg-energy-solution](https://mimirwiki.com/hi/wiki/lg-energy-solution)
+
 # एलजी एनर्जी सॉल्यूशन
 
 > एलजी एनर्जी सॉल्यूशन दक्षिण कोरिया, यूरोप और उत्तर अमेरिका में 15 उत्पादन संयंत्र चलाती है। उत्तर अमेरिका में ESS और इलेक्ट्रिक वाहनों के लिए आपूर्ति बढ़ने से 2026 की तीसरी तिमाही में इसका समेकित राजस्व पिछली तिमाही से 27.6% बढ़कर 9.6 ट्रिलियन दक्षिण कोरियाई वॉन (KRW) और परिचालन लाभ 756 अरब वॉन रहा। 6 दिसंबर 2026 की सुबह एक बाहरी साइबर हमले का पता चलने पर कंपनी ने एहतियातन सभी 15 संयंत्रों में उत्पादन रोक दिया। कंपनी ने 7 दिसंबर को बताया कि कोरियाई मानक समय (KST) के अनुसार दोपहर 3 बजे तक 7 संयंत्रों ने प्रणालियों की जाँच पूरी कर उत्पादन फिर शुरू कर दिया था।
@@ -114,3 +116,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एलजी एनर्जी सॉल्यूशन." संस्करण a74a4135, 2026-12-07. https://mimirwiki.com/hi/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/lg-energy-solution](https://mimirwiki.com/hi/wiki/lg-energy-solution)

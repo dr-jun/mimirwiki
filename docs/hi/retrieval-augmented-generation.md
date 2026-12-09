@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/retrieval-augmented-generation](https://mimirwiki.com/hi/wiki/retrieval-augmented-generation)
+
 # सूचना पुनर्प्राप्ति से संवर्धित पाठ生成 (Retrieval-Augmented Generation, RAG)
 
 > RAG बाहरी स्रोतों से जानकारी खोजने की प्रक्रिया को जनरेटिव भाषा मॉडल से जोड़ता है, ताकि उत्तर अद्यतन या विषय-विशेष के स्रोतों पर आधारित हों। मई 2020 में लुईस और सहलेखकों ने इसे सघन वेक्टर पुनर्प्राप्ति (DPR) और पूर्वप्रशिक्षित अनुक्रम-से-अनुक्रम मॉडल को जोड़कर प्रस्तुत किया। बाद में इसमें बिना पुनर्प्रशिक्षण के प्रॉम्प्ट में संदर्भ देना, Self-RAG में मॉडल द्वारा अपने उत्तर की समीक्षा और GraphRAG जैसे रूप शामिल हुए। Azure AI Search और AWS Bedrock जैसे उत्पादन प्लेटफ़ॉर्म पुनर्प्राप्त सामग्री की प्रासंगिकता और उत्तर की स्रोत के प्रति निष्ठा का अलग-अलग मूल्यांकन करते हैं।
@@ -120,3 +122,6 @@ In-Context RAG मॉडल को दोबारा प्रशिक्ष�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सूचना पुनर्प्राप्ति से संवर्धित पाठ生成 (Retrieval-Augmented Generation, RAG)." संस्करण 39833827, 2026-12-04. https://mimirwiki.com/hi/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/retrieval-augmented-generation](https://mimirwiki.com/hi/wiki/retrieval-augmented-generation)

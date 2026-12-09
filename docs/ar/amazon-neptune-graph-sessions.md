@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions)
+
 # جلسات الرسوم البيانية في Amazon Neptune
 
 > جلسات الرسوم البيانية في Amazon Neptune هي وضع حوسبة في Amazon Neptune Analytics أُتيح في 27 نوفمبر 2026، ويمكنه خفض موارد الحوسبة إلى الصفر. تبدأ الجلسات بسعة 4 s-NCU أو 8 s-NCU، ويمكن أن تبلغ سعة الذاكرة ضعف السعة الابتدائية. تتوقف الحوسبة تلقائيًا بعد 15 دقيقة من الخمول وتُستأنف في أقل من 20 ثانية، مع الاحتفاظ ببيانات الرسم البياني والفهارس المتجهية.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "جلسات الرسوم البيانية في Amazon Neptune." الإصدار 22a598d0, 2026-11-30. https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions)

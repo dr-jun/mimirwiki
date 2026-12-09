@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # Foodborne Disease Outbreak Surveillance System (FDOSS)
 
 > CDC defines a foodborne disease outbreak as two or more cases of a similar illness caused by a common contaminated food or drink. Through NORS, FDOSS captures outbreak dates, locations, case counts, implicated foods (classified under the IFSAC scheme), pathogens, settings, and contributing factors such as contamination, proliferation, and survival. In 2024, CDC migrated public NORS exploration to the BEAM Dashboard, while a March 2025 MMWR summary covering 2014 to 2022 noted roughly 800 U.S. foodborne outbreaks annually.
@@ -121,3 +123,6 @@ A March 2025 CDC MMWR Surveillance Summary covering 2014 to 2022 states that app
 ## Cite this page
 
 Mimirwiki. "Foodborne Disease Outbreak Surveillance System (FDOSS)." Version 7ce2b4fc, 2026-11-29. https://mimirwiki.com/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/wiki/foodborne-disease-outbreak-surveillance-system)

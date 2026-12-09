@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/who-world-malaria-report](https://mimirwiki.com/hi/wiki/who-world-malaria-report)
+
 # WHO की विश्व मलेरिया रिपोर्ट
 
 > WHO की वार्षिक विश्व मलेरिया रिपोर्ट मलेरिया के वैश्विक रोगभार का अनुमान देती है और मलेरिया के लिए वैश्विक तकनीकी रणनीति 2016-2030 के तहत हुई प्रगति का आकलन करती है। 9 दिसंबर 2026 को जारी संस्करण के अनुसार, 2025 में दुनिया भर में मलेरिया के अनुमानित 28.7 करोड़ मामले और 6,34,000 मौतें हुईं। इनमें 4,64,000 मौतें (73%) पाँच वर्ष से कम उम्र के बच्चों की थीं। नए मामलों की दर जोखिम वाले प्रति 1,000 लोगों पर 64.2 थी। नए मामलों और मृत्यु की दर घटाने के 2025 के वैश्विक लक्ष्य पूरे नहीं हुए। उपलब्ध 3.55 अरब अमेरिकी डॉलर अनुमानित वित्तीय ज़रूरतों के 38% के बराबर थे।
@@ -121,3 +123,6 @@ WHO ने संघर्ष, चरम जलवायु घटनाओं, 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "WHO की विश्व मलेरिया रिपोर्ट." संस्करण c2501102, 2026-12-09. https://mimirwiki.com/hi/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/who-world-malaria-report](https://mimirwiki.com/hi/wiki/who-world-malaria-report)

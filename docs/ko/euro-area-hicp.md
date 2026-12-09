@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/euro-area-hicp](https://mimirwiki.com/ko/wiki/euro-area-hicp)
+
 # 유로지역 소비자물가 조화지수 (HICP)
 
 > 유로지역 소비자물가 조화지수(HICP)는 유로스타트가 유럽 국가 간 물가를 비교하기 위해 공통 기준으로 집계하는 소비자물가지수이다. 매월 속보치와 확정치를 순차 발표하며, 2026년 10월 유로지역 연간 HICP 상승률은 4.0%(월간 0.5%)로 집계됐고 11월 속보치는 2026년 12월 1일 발표될 예정이다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "유로지역 소비자물가 조화지수 (HICP)." 버전 c6491fd5, 2026-11-30. https://mimirwiki.com/ko/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/euro-area-hicp](https://mimirwiki.com/ko/wiki/euro-area-hicp)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/world-aids-day](https://mimirwiki.com/ja/wiki/world-aids-day)
+
 # 世界エイズデー
 
 > 世界エイズデーは、HIVへの理解を深め、予防、検査、抗レトロウイルス治療を公平に受けられるようにするため、1988年から毎年12月1日に設けられている国際記念日である。WHOとUNAIDSは2026年のテーマを「エイズの終結はアクセスの確保から」とし、2025年に世界で4,100万人がHIVとともに生き、そのうち約900万人が依然として治療を受けられていなかったことに焦点を当てた。
@@ -129,3 +131,6 @@ UNAIDSの2025年のデータによると、HIVとともに生きる人の88%が�
 ## このページを引用する
 
 Mimirwiki. "世界エイズデー." 版 0438078d, 2026-11-30. https://mimirwiki.com/ja/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/world-aids-day](https://mimirwiki.com/ja/wiki/world-aids-day)

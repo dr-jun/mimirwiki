@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dollar-general
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dollar-general](https://mimirwiki.com/zh/wiki/dollar-general)
+
 # Dollar General
 
 > Dollar General是成立于1939年的美国社区折扣零售商，主营消耗品、季节性商品、服装和家居用品。截至2026年10月30日，公司在美国和墨西哥共有21,220家门店。公司于2026年12月3日公布2026财年第三季度业绩：净销售额111亿美元，同比增长4.5%；同店销售额增长3.1%；营业利润4.765亿美元，同比增长11.9%；稀释后每股收益1.49美元，同比增长16.4%。公司同时更新了2026财年业绩指引，并公布涵盖约4,725个项目的2027财年门店地产计划。
@@ -125,3 +127,6 @@ Dollar General在业绩披露中区分净销售总额增幅和同店销售额增
 ## 引用本页
 
 Mimirwiki. "Dollar General." 版本 5aad5f98, 2026-12-06. https://mimirwiki.com/zh/wiki/dollar-general
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dollar-general](https://mimirwiki.com/zh/wiki/dollar-general)

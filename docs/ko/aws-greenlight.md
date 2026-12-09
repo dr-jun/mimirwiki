@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-greenlight
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aws-greenlight](https://mimirwiki.com/ko/wiki/aws-greenlight)
+
 # AWS 그린라이트
 
 > 2026년 12월 1일 AWS re:Invent에서 프리뷰로 공개된 AWS 그린라이트는 자연어 또는 문서화된 업무 절차를 형식 논리로 변환한 뒤 도그우드 분석기(Dogwood analyzer)로 세션 내 가능한 모든 도구 호출 순서를 탐색해 규칙 위반 경로가 없는지 검증한다. 일부 사례만 확인하는 일반 테스트와 달리 검증됨(Verified), 미검증(Not verified, 반례 경로 제시), 판정 불가(Inconclusive) 결과를 전제 조건과 함께 제시하며 과거 호출 이력을 재실행해 영향도 미리 확인할 수 있다. 정식 출시일과 프리뷰 이후 지원 범위는 미공개다.
@@ -121,3 +123,6 @@ AWS 그린라이트는 AWS 서비스 약관상 프리뷰(Preview) 단계로 제�
 ## 이 문서 인용하기
 
 Mimirwiki. "AWS 그린라이트." 버전 86f4605c, 2026-12-02. https://mimirwiki.com/ko/wiki/aws-greenlight
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aws-greenlight](https://mimirwiki.com/ko/wiki/aws-greenlight)

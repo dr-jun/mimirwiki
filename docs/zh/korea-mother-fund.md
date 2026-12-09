@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-mother-fund](https://mimirwiki.com/zh/wiki/korea-mother-fund)
+
 # 韩国母基金
 
 > 韩国母基金是韩国政府支持的风险投资母基金，于2005年7月15日设立，由韩国风险投资公司运营。韩国各政府部门向该基金认缴公共资金，基金再以有限合伙人身份投资私营风险投资基金，由这些基金为小企业和初创企业提供融资。
@@ -125,3 +127,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国母基金." 版本 4dd15b9a, 2026-12-07. https://mimirwiki.com/zh/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-mother-fund](https://mimirwiki.com/zh/wiki/korea-mother-fund)

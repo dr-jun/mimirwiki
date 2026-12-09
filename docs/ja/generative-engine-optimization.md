@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/generative-engine-optimization
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/generative-engine-optimization](https://mimirwiki.com/ja/wiki/generative-engine-optimization)
+
 # 生成エンジン最適化
 
 > 生成エンジン最適化（GEO）とは、AI 検索システムが生成する回答において、ウェブ情報源の可視性および引用を高めることを目的としたコンテンツ・構造調整手法の総称である。2023年11月に Aggarwal らが GEO-bench ベンチマークとともに提唱した GEO は、多段階の検索・生成パイプラインを対象とし、測定される効果は検索取得の有無やドメインに依存する。
@@ -189,3 +191,6 @@ robots.txt は自動クローラーのアクセスルールを定める仕組み
 ## このページを引用する
 
 Mimirwiki. "生成エンジン最適化." 版 f3a86234, 2026-11-25. https://mimirwiki.com/ja/wiki/generative-engine-optimization
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/generative-engine-optimization](https://mimirwiki.com/ja/wiki/generative-engine-optimization)

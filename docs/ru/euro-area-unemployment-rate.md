@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ru/wiki/euro-area-unemployment-rate)
+
 # Уровень безработицы в еврозоне
 
 > Евростат ежемесячно рассчитывает уровень безработицы в еврозоне как долю безработных в возрасте от 15 до 74 лет в составе рабочей силы стран, использующих евро, по критериям МОТ и с поправкой на сезонность. По данным, опубликованным 2 декабря 2026 года, в октябре показатель в еврозоне вырос до 6,6 % (11,632 млн человек), а в ЕС в целом остался на уровне 6,2 %.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Уровень безработицы в еврозоне." Версия 2dde5110, 2026-12-03. https://mimirwiki.com/ru/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ru/wiki/euro-area-unemployment-rate)

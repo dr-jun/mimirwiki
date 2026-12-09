@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/tsmc-arizona](https://mimirwiki.com/pt/wiki/tsmc-arizona)
+
 # TSMC Arizona
 
 > A TSMC Arizona é o complexo de fabricação de semicondutores da TSMC em Phoenix, Arizona. Com área ampliada de 2.000 acres e 265 bilhões de dólares em investimento anunciado, o projeto prevê 10 fábricas planejadas, duas instalações de encapsulamento avançado e um centro de P&D. A Fábrica 1 iniciou a produção em massa de chips de 4 nm no 4º trimestre de 2024, a Fábrica 2 tem como meta a produção de 3 nm no 3º trimestre de 2027, e um novo início de obras está agendado para 4 de dezembro de 2026.
@@ -127,3 +129,6 @@ A Casa Branca e a TSMC confirmaram que o presidente Donald Trump está agendado 
 ## Citar esta página
 
 Mimirwiki. "TSMC Arizona." Versão c2891241, 2026-11-26. https://mimirwiki.com/pt/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/tsmc-arizona](https://mimirwiki.com/pt/wiki/tsmc-arizona)

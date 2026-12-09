@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/retrieval-augmented-generation](https://mimirwiki.com/fr/wiki/retrieval-augmented-generation)
+
 # Génération augmentée par la recherche d’information (RAG)
 
 > La RAG associe une recherche d’information dans des sources externes à un modèle de langage génératif pour produire des réponses fondées sur des sources à jour ou propres à un domaine. Présentée en mai 2020 par Lewis et al., elle associait la recherche vectorielle dense (DPR) à un modèle séquence à séquence préentraîné. Elle a ensuite évolué vers l’ajout de passages aux consignes sans réentraînement, l’autocritique avec Self-RAG et l’exploitation de graphes avec GraphRAG. Les plateformes de production comme Azure AI Search et AWS Bedrock évaluent séparément la pertinence des résultats de recherche et la fidélité des réponses générées.
@@ -120,3 +122,6 @@ Non. Les scores d’exactitude dépendent du corpus, du module de recherche, du 
 ## Citer cette page
 
 Mimirwiki. "Génération augmentée par la recherche d’information (RAG)." Version 62550441, 2026-12-04. https://mimirwiki.com/fr/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/retrieval-augmented-generation](https://mimirwiki.com/fr/wiki/retrieval-augmented-generation)

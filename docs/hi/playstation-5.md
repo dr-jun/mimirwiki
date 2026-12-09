@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-5
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/playstation-5](https://mimirwiki.com/hi/wiki/playstation-5)
+
 # प्लेस्टेशन 5 (PlayStation 5)
 
 > PlayStation 5 (PS5) सोनी इंटरएक्टिव एंटरटेनमेंट का होम वीडियो गेम कंसोल प्लेटफ़ॉर्म है, जो Disc, Digital Edition और PS5 Pro कॉन्फ़िगरेशन में उपलब्ध है। 16 नवंबर से शुरू होने वाले ब्लैक फ्राइडे 2026 में सोनी का आधिकारिक प्रचार PS5 गेम, DualSense कंट्रोलर, ऑडियो एक्सेसरी और PlayStation Plus सदस्यता पर केंद्रित है। स्वतंत्र खुदरा ट्रैकिंग के अनुसार नए स्टैंडअलोन PS5 या PS5 Pro कंसोल पर कोई आधिकारिक MSRP छूट नहीं है।
@@ -119,3 +121,6 @@ PlayStation.Blog के अनुसार (3 नवंबर को प्र�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "प्लेस्टेशन 5 (PlayStation 5)." संस्करण f3223c73, 2026-11-28. https://mimirwiki.com/hi/wiki/playstation-5
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/playstation-5](https://mimirwiki.com/hi/wiki/playstation-5)

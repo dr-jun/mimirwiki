@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/mda-chorus](https://mimirwiki.com/wiki/mda-chorus)
+
 # MDA CHORUS
 
 > MDA CHORUS is MDA Space's next-generation commercial synthetic aperture radar (SAR) Earth observation constellation built on RADARSAT heritage. On December 4, 2026, SpaceX's Falcon 9 launched its two new spacecraft (an MDA-built C-band satellite and a trailing ICEYE-supplied X-band satellite) from Cape Canaveral to join RADARSAT-2 on orbit. Flying the same mid-inclination ground track enables wide-area C-band detection ('tip') followed by 25 cm X-band zoom ('cue'), with commercial operations expected in 2027.
@@ -127,3 +129,6 @@ Vessel Detection Onboard Processing (VDOP) processes raw SAR signals directly ab
 ## Cite this page
 
 Mimirwiki. "MDA CHORUS." Version a8a1d508, 2026-12-06. https://mimirwiki.com/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/wiki/mda-chorus](https://mimirwiki.com/wiki/mda-chorus)

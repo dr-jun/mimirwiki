@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ru/wiki/new-york-times-v-spacex-super-intelligence)
+
 # The New York Times Company против SpaceX Super Intelligence LLC
 
 > 7 декабря 2026 года The New York Times Company подала в Северном округе Калифорнии иск к SpaceX Super Intelligence LLC (SpaceXSI), правопреемнику xAI Corp. и SpaceXAI Corp. и дочерней компании SpaceX. В иске заявлены два требования: о прямом нарушении авторских прав и об удалении информации об управлении авторскими правами в нарушение § 1202 DMCA. Иск касается обучения больших языковых моделей Grok, генерации с дополнением извлечёнными данными (RAG) в реальном времени и ответов чат-бота. 8 декабря дело передали судье Уильяму Х. Оррику. По состоянию на 9 декабря 2026 года дело оставалось на начальной стадии: ответчик не представил возражений, а суд не вынес решения по существу.
@@ -121,3 +123,6 @@ The New York Times просит взыскать предусмотренную 
 ## Цитировать эту страницу
 
 Mimirwiki. "The New York Times Company против SpaceX Super Intelligence LLC." Версия f2d419e4, 2026-12-09. https://mimirwiki.com/ru/wiki/new-york-times-v-spacex-super-intelligence
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ru/wiki/new-york-times-v-spacex-super-intelligence)

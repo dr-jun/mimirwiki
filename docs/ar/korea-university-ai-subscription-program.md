@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program)
+
 # برنامج الاشتراك الجماعي في خدمات الذكاء الاصطناعي لطلاب الجامعات في كوريا الجنوبية
 
 > برنامج لوزارة التعليم في كوريا الجنوبية بميزانية حكومية لعام 2027 قدرها 19.96 مليار وون كوري جنوبي (نحو 20 مليارًا)، تضاف إليها مساهمات الجامعات. وتتعاقد المؤسسات المشاركة جماعيًا، من خلال اتحادات تنسقها المؤسسة الكورية للنهوض بالمدارس (Korea Advancing Schools Foundation)، لإتاحة خدمات الذكاء الاصطناعي التوليدي المدفوعة للطلاب المسجلين في برامج البكالوريوس والدراسات العليا اعتبارًا من مارس 2027.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "برنامج الاشتراك الجماعي في خدمات الذكاء الاصطناعي لطلاب الجامعات في كوريا الجنوبية." الإصدار e1918d09, 2026-12-07. https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program)

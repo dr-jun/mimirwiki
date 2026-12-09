@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/modexus-solutions
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/modexus-solutions](https://mimirwiki.com/hi/wiki/modexus-solutions)
+
 # Modexus Solutions
 
 > रेसिन, विस्कॉन्सिन में मुख्यालय वाली Modexus Solutions पहले Modine Manufacturing Company के नाम से काम करती थी। यह AI डेटा सेंटरों और वाणिज्यिक HVAC बाज़ारों के लिए चिलर तथा वायु और तरल आधारित शीतलन प्रणालियाँ विकसित करती है। 8-9 दिसंबर 2026 को Samsung Electronics ने 267.35 अमेरिकी डॉलर प्रति शेयर नकद की दर से Modexus की 100% हिस्सेदारी खरीदने के लिए अंतिम विलय समझौते पर हस्ताक्षर किए। कुल इक्विटी मूल्य लगभग 14.5 अरब अमेरिकी डॉलर है, जबकि DART खुलासों में यह 14.46 अरब अमेरिकी डॉलर है। कम से कम दो-तिहाई मताधिकार वाले शेयरों के धारकों और नियामकों की मंज़ूरी मिलने पर सौदा 2027 के मध्य में पूरा होने की उम्मीद है।
@@ -120,3 +122,6 @@ Samsung की योजना Modexus को Samsung Electronics America के
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Modexus Solutions." संस्करण 7aa1b0ec, 2026-12-09. https://mimirwiki.com/hi/wiki/modexus-solutions
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/modexus-solutions](https://mimirwiki.com/hi/wiki/modexus-solutions)

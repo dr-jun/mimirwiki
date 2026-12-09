@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/grok-bot](https://mimirwiki.com/ko/wiki/grok-bot)
+
 # 그록 봇
 
 > 2026년 11월 30일 공개된 그록 봇 1.4.0 버전에는 앱에서 특정 신호가 발생할 때 정해진 작업을 즉시 시작하는 이벤트 트리거(event trigger)와 조건 필터가 추가됐다. 12월 1일에는 1.6.0 업데이트가 이어졌으며 외신은 초기 10% 사용자부터 순차 적용이 확대 중이라고 보도했다. 공식 문서는 Slack, GitHub, Teams, Linear, Sentry, PagerDuty, Gmail, 웹훅(webhook) 등의 트리거를 지원하되 Slack 다이렉트 메시지(DM)는 즉시 트리거 대상이 아니어서 주기 확인으로 처리된다고 명시한다. 전 계정 적용 완료 시점과 요금제별 제공 범위는 미확인 상태다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "그록 봇." 버전 23bcb5f3, 2026-12-02. https://mimirwiki.com/ko/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/grok-bot](https://mimirwiki.com/ko/wiki/grok-bot)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/wind-advisory](https://mimirwiki.com/zh/wiki/wind-advisory)
+
 # 风速提示（Wind Advisory）
 
 > 风速提示（“Take Action!”，即“请采取行动！”）警示强风可能使高车身车辆难以驾驶，并吹动户外松散物品；高风警告则针对更强、可能造成破坏的风力，通常指持续风速40 mph以上或阵风58 mph以上。
@@ -109,3 +111,6 @@ NWS建议固定小型或松散的户外物品，防止被风吹动，并在驾�
 ## 引用本页
 
 Mimirwiki. "风速提示（Wind Advisory）." 版本 225d0402, 2026-11-25. https://mimirwiki.com/zh/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/wind-advisory](https://mimirwiki.com/zh/wiki/wind-advisory)

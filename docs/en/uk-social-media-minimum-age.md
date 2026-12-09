@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/uk-social-media-minimum-age](https://mimirwiki.com/wiki/uk-social-media-minimum-age)
+
 # UK social media minimum age regulations
 
 > On December 8, 2026, the UK Department for Digital, Culture, Media and Sport (DCMS) laid draft regulations before Parliament to raise the minimum age for social media accounts to 16 across England, Wales, Scotland, and Northern Ireland. Subject to the draft affirmative parliamentary procedure, the core duties are scheduled to take effect on May 26, 2027, and will be enforced by Ofcom under the Online Safety Act 2023. Providers of in-scope services must apply highly effective age assurance (HEAA) and anti-circumvention measures, while messaging, educational, and music streaming apps remain exempt. Legal responsibility falls on platforms rather than children or parents.
@@ -121,3 +123,6 @@ No. Services whose primary function is private messaging (such as WhatsApp and S
 ## Cite this page
 
 Mimirwiki. "UK social media minimum age regulations." Version 5c9fd72e, 2026-12-09. https://mimirwiki.com/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/wiki/uk-social-media-minimum-age](https://mimirwiki.com/wiki/uk-social-media-minimum-age)

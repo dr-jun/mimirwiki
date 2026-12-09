@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/title-ix](https://mimirwiki.com/de/wiki/title-ix)
+
 # Title IX
 
 > Title IX (20 U.S.C. section 1681) ist ein US-Bundesgesetz von 1972, das Geschlechterdiskriminierung in Bildungsprogrammen oder -aktivitäten mit Bundesfinanzierung verbietet und gemäß 34 CFR Part 106 umgesetzt wird. Während der Oberste Gerichtshof 1982 (North Haven v. Bell) entschied, dass Title IX Beschäftigungsdiskriminierung verwaltungsrechtlich erfasst, hörte er am 30. November 2026 die mündliche Verhandlung in Crowther v. Board of Regents (No. 25-183) zur Frage, ob Beschäftigte ein privates Klagerecht nach Title IX haben.
@@ -123,3 +125,6 @@ Die Durchführungsverordnungen des US-Bildungsministeriums zu Title IX sind in T
 ## Diese Seite zitieren
 
 Mimirwiki. "Title IX." Version 383ea358, 2026-12-01. https://mimirwiki.com/de/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/title-ix](https://mimirwiki.com/de/wiki/title-ix)

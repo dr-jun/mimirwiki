@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/adobe-digital-insights](https://mimirwiki.com/ru/wiki/adobe-digital-insights)
+
 # Adobe Digital Insights
 
 > На основе данных Adobe Analytics, охватывающих более 1 трлн посещений сайтов американских ритейлеров, 100 млн SKU и 18 товарных категорий, Adobe Digital Insights отслеживает прямые онлайн-расходы потребителей в США и инфляцию онлайн-цен отдельно от продаж в физических магазинах. В сентябре 2026 года Adobe спрогнозировала онлайн-расходы в США в праздничный период с 1 ноября по 31 декабря 2026 года в размере 275,1 млрд долларов (+6,7% г/г), в том числе 47,5 млрд долларов за Cyber Week. Для сравнения, в праздничный сезон 2025 года было зафиксировано 257,8 млрд долларов.
@@ -123,3 +125,6 @@ Adobe сообщила об общих онлайн-расходах в США �
 ## Цитировать эту страницу
 
 Mimirwiki. "Adobe Digital Insights." Версия 1ad7e395, 2026-11-29. https://mimirwiki.com/ru/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/adobe-digital-insights](https://mimirwiki.com/ru/wiki/adobe-digital-insights)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/trump-accounts](https://mimirwiki.com/de/wiki/trump-accounts)
+
 # Trump-Konten
 
 > Trump-Konten sind steuerbegünstigte traditionelle US-IRA-Konten für Kinder unter 18 Jahren mit gültiger Sozialversicherungsnummer. Während der Wachstumsphase (bis zum 31. Dezember des Jahres vor dem 18. Geburtstag) müssen die Mittel in kostengünstigen US-Aktienindexfonds oder ETFs verbleiben, private Jahresbeiträge sind auf 5.000 US-Dollar begrenzt und Entnahmen weitgehend untersagt; zwischen 2025 und 2028 geborene US-Bürger können über Formular 4547 zudem einen einmaligen Pilotzuschuss von 1.000 US-Dollar wählen.
@@ -133,3 +135,6 @@ Reguläre Einzahlungen während der Wachstumsphase sind auf insgesamt 5.000 US-D
 ## Diese Seite zitieren
 
 Mimirwiki. "Trump-Konten." Version 0a48ae4c, 2026-12-01. https://mimirwiki.com/de/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/trump-accounts](https://mimirwiki.com/de/wiki/trump-accounts)

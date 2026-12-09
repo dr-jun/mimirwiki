@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ko/wiki/gyeongnam-aerospace-cluster)
+
 # 경남 우주항공 산업거점 (Gyeongnam Aerospace Cluster)
 
 > 경남 우주항공 산업거점은 사천·진주를 중심으로 항공기·부품·위성 기업과 인력을 잇는 지역 산업거점이다. 2026년 11월 23일 체결된 1조 5,000억 원 규모 투자협약에 따라 KAI는 2027~2031년 민항기 기술, 항공부품 국산화, 위성 인프라, 차세대 전투체계에 투자할 계획이다.
@@ -116,3 +118,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "경남 우주항공 산업거점 (Gyeongnam Aerospace Cluster)." 버전 285216fb, 2026-11-28. https://mimirwiki.com/ko/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ko/wiki/gyeongnam-aerospace-cluster)

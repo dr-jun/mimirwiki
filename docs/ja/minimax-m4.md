@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/minimax-m4](https://mimirwiki.com/ja/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4は、MiniMaxが2026年12月3日に発表した、設計段階からマルチモーダルに対応する混合専門家（MoE）型の旗艦モデルである。総パラメータ数は2兆7,400億、トークンあたりの活性パラメータ数は660億で、コンテキストウィンドウは100万トークン。計算資源に制約がある中で、異なる種類のチップを用いる環境で動作するよう設計された。2026年12月6日時点では、MiniMax API（100万トークンあたり入力0.80米ドル、出力3.10米ドル）、M Plan、MiniMax Codeで利用でき、モデルの重みは今後公開される予定である。
@@ -120,3 +122,6 @@ MiniMax M4は混合専門家（MoE）アーキテクチャを採用している�
 ## このページを引用する
 
 Mimirwiki. "MiniMax M4." 版 d5419a97, 2026-12-06. https://mimirwiki.com/ja/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/minimax-m4](https://mimirwiki.com/ja/wiki/minimax-m4)

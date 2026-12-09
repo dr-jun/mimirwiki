@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/saemangeum-port](https://mimirwiki.com/wiki/saemangeum-port)
+
 # Saemangeum Port
 
 > Saemangeum Port integrates South Korea's existing Gunsan Port and the newly built Saemangeum New Port into one nationally managed trade port in Jeonbuk State. On December 8, 2026, South Korea's Cabinet approved an amendment to the Enforcement Decree of the Harbor Act formally designating Saemangeum Port. Two 50,000-ton general cargo berths at Saemangeum New Port were completed in August 2026, with commercial opening scheduled for September 2027.
@@ -120,3 +122,6 @@ Yes. The Ministry of Oceans and Fisheries stated that the integrated regional tr
 ## Cite this page
 
 Mimirwiki. "Saemangeum Port." Version f7ebe564, 2026-12-08. https://mimirwiki.com/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/wiki/saemangeum-port](https://mimirwiki.com/wiki/saemangeum-port)

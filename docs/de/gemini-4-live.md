@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-live
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/gemini-4-live](https://mimirwiki.com/de/wiki/gemini-4-live)
+
 # Gemini 4 Live
 
 > Gemini 4 Live ist das multimodale KI-Modell von Google DeepMind für Sprachdialoge in Echtzeit. Es erschien am 2. Dezember 2026 zusammen mit dem eigenständigen Modell Gemini 4 Live Translate. Google nennt 0,39 Sekunden bis zur ersten Audioausgabe, einstellbare Denkstufen, proaktive Videoanalyse und mehr als 2.000 voreingestellte Stimmen. Das Angebot umfasst Google AI Studio, die Gemini Live API, die Gemini-App, Search Live und Antigravity.
@@ -141,3 +143,6 @@ Ja. Laut Google enthält jeder von Gemini 4 Live oder Gemini 4 Live Translate er
 ## Diese Seite zitieren
 
 Mimirwiki. "Gemini 4 Live." Version ded695e6, 2026-12-03. https://mimirwiki.com/de/wiki/gemini-4-live
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/gemini-4-live](https://mimirwiki.com/de/wiki/gemini-4-live)

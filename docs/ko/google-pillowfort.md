@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-pillowfort
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/google-pillowfort](https://mimirwiki.com/ko/wiki/google-pillowfort)
+
 # 구글 필로포트 (Google Pillowfort)
 
 > 구글 필로포트는 2026년 12월 3일 구글 랩스가 발표한 제미나이 4 기반 AI 협업 2D·3D 게임 제작 실험 웹 앱이다. 출시 시점 7개국 만 18세 이상 사용자를 대상으로 플레이·편집 모드 전환, 화면 직접 주석, 링크 공유·리믹스, ZIP 파일 내보내기 기능을 제공한다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "구글 필로포트 (Google Pillowfort)." 버전 fd56bf0a, 2026-12-04. https://mimirwiki.com/ko/wiki/google-pillowfort
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/google-pillowfort](https://mimirwiki.com/ko/wiki/google-pillowfort)

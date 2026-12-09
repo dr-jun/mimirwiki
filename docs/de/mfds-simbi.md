@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-simbi
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/mfds-simbi](https://mimirwiki.com/de/wiki/mfds-simbi)
+
 # MFDS SIMBI
 
 > Das am 2. Dezember 2026 offiziell gestartete System MFDS SIMBI entstand im Rahmen eines mehrjährigen Programms mit einem Volumen von 22,3 Milliarden KRW (2026 bis 2028) zur Unterstützung von Prüfbehörden und Pharmaunternehmen. Für Prüfer fasst SIMBI Einreichungen zusammen, übersetzt sie, durchsucht und vergleicht frühere Zulassungsunterlagen und erstellt Berichtsentwürfe gemäß Good Review Practice (GRP), während menschliche Fachkräfte die endgültige wissenschaftliche Entscheidung treffen. Für Antragsteller bietet es KI-Vorabprüfungen, Vorschriftensuche und DMF-Änderungshinweise. Der Start umfasst Qualitäts- und Äquivalenzprüfungen für neue Arzneimittel und Generika, gefolgt von einer Ausweitung auf alle Arzneimittelprüfbereiche bis 2028.
@@ -123,3 +125,6 @@ Das MFDS hat für das Projekt zum KI-Prüf- und Industrieunterstützungssystem f
 ## Diese Seite zitieren
 
 Mimirwiki. "MFDS SIMBI." Version 77a856ef, 2026-12-02. https://mimirwiki.com/de/wiki/mfds-simbi
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/mfds-simbi](https://mimirwiki.com/de/wiki/mfds-simbi)

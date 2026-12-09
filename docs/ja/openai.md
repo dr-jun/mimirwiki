@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/openai](https://mimirwiki.com/ja/wiki/openai)
+
 # OpenAI
 
 > OpenAIは、非営利法人OpenAI Foundationと、その傘下の営利の公益目的会社OpenAI Group PBCからなる米国のAI研究・製品開発組織である。2025年10月28日に再編し、GPTシリーズとChatGPTを開発している。2026年12月2日にはChatGPT DotsをPlus利用者に提供し、オンプレミス展開でAWS AI Factoriesと提携した。同月4日には、カリフォルニア州が1日に締結したSITeS協定を受け、州内の公共部門向け利用条件を公表した。
@@ -191,3 +193,6 @@ OpenAIはウェブクローラーを用途別に分けており、サイト運�
 ## このページを引用する
 
 Mimirwiki. "OpenAI." 版 3f82c579, 2026-12-05. https://mimirwiki.com/ja/wiki/openai
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/openai](https://mimirwiki.com/ja/wiki/openai)

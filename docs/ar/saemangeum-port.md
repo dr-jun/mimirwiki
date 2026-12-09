@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/saemangeum-port](https://mimirwiki.com/ar/wiki/saemangeum-port)
+
 # ميناء سايمانغوم
 
 > يضم ميناء سايمانغوم ميناء غونسان القائم وميناء سايمانغوم الجديد في ميناء تجاري واحد تديره الحكومة المركزية في مقاطعة جيونبوك بكوريا الجنوبية. وفي 8 ديسمبر 2026، وافق مجلس الوزراء الكوري الجنوبي على تعديل اللائحة التنفيذية لقانون الموانئ لتصنيف الميناء رسميًا. واكتمل في أغسطس 2026 إنشاء رصيفين للبضائع العامة في ميناء سايمانغوم الجديد، سعة كل منهما 50 ألف طن، ومن المقرر افتتاح الميناء تجاريًا في سبتمبر 2027.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ميناء سايمانغوم." الإصدار 935a1246, 2026-12-08. https://mimirwiki.com/ar/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/saemangeum-port](https://mimirwiki.com/ar/wiki/saemangeum-port)

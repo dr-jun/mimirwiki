@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/zh/wiki/noaa-geomagnetic-storm-scale)
+
 # NOAA 地磁暴等级
 
 > NOAA 地磁暴等级将地球磁场扰动分为 G1（轻微，Kp 5）至 G5（极端，Kp 9），与 R 级（无线电通信中断）和 S 级（太阳辐射暴）并列。即使媒体报道高纬度局部地区可能看到极光，Kp 低于 5 仍未达到地磁暴门槛。NOAA 空间天气预报中心 2026 年 12 月 6 日至 7 日（UTC）的业务公报显示，观测所得的 3 小时行星 Kp 在 12 月 4 日至 5 日最高为 3.33，6 日最高为 3.00，预计截至 9 日不会出现 G1 或更高等级的地磁暴。
@@ -125,3 +127,6 @@ NOAA 空间天气预报中心分别发布空间天气预报和地磁观测数据
 ## 引用本页
 
 Mimirwiki. "NOAA 地磁暴等级." 版本 bdeb5579, 2026-12-06. https://mimirwiki.com/zh/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/zh/wiki/noaa-geomagnetic-storm-scale)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/robots-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/robots-txt](https://mimirwiki.com/ja/wiki/robots-txt)
+
 # robots.txt
 
 > robots.txtは、ロボット排除プロトコル（RFC 9309）に基づきウェブサイトのルートパス（/robots.txt）に配置されるプレーンテキストファイルであり、自動化されたクローラーに対してアクセス可否の対象となるURIを伝える。Martijn Kosterが1994年に規約を初めて定義し、IETFが2022年9月に標準化した。ルールは勧告的なものであり、アクセス認可の機能は提供しない。
@@ -187,3 +189,6 @@ RFC 9309では、HTTP 400-499応答はrobots.txtが利用できないことを�
 ## このページを引用する
 
 Mimirwiki. "robots.txt." 版 db0a1741, 2026-11-23. https://mimirwiki.com/ja/wiki/robots-txt
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/robots-txt](https://mimirwiki.com/ja/wiki/robots-txt)

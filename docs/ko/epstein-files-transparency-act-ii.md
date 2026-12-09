@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ko/wiki/epstein-files-transparency-act-ii)
+
 # 엡스타인 파일 투명성법 II
 
 > 엡스타인 파일 투명성법 II(H.R. 185)는 2026년 12월 1일 미국 하원(찬성 419, 반대 4)과 12월 2일 상원(만장일치 동의)을 통과하고 12월 4일 연방 정부출판국에 양원 의결본이 등록된 초당적 법안이다. 기존 Public Law 119-38에 제4조를 신설해 주 법무장관·지방검사·피해자가 미국 법무장관을 상대로 연방 지방법원에 신속 재판을 청구할 수 있게 했다. 2026년 12월 6일 기준 대통령 서명과 발효 여부는 미확인 상태이다.
@@ -119,3 +121,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "엡스타인 파일 투명성법 II." 버전 5dd2beca, 2026-12-06. https://mimirwiki.com/ko/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ko/wiki/epstein-files-transparency-act-ii)

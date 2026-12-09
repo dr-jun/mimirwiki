@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/givingtuesday
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/givingtuesday](https://mimirwiki.com/ar/wiki/givingtuesday)
+
 # GivingTuesday
 
 > GivingTuesday هي حملة عالمية للعطاء أُطلقت عام 2012 وتُقام سنويًا يوم الثلاثاء الذي يلي عيد الشكر في الولايات المتحدة (1 ديسمبر 2026) عبر 111 دولة. المشاركة مجانية ومفتوحة دون تسجيل، وقدّر GivingTuesday Data Commons التبرعات الأمريكية لعام 2025 بنحو 4.0 مليارات دولار من 38.1 مليون مشارك (و22.5 مليار دولار تراكميًا منذ عام 2012).
@@ -120,3 +122,6 @@ GivingTuesday («ثلاثاء العطاء») هي حركة عالمية سنو�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "GivingTuesday." الإصدار 5de017c8, 2026-12-01. https://mimirwiki.com/ar/wiki/givingtuesday
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/givingtuesday](https://mimirwiki.com/ar/wiki/givingtuesday)

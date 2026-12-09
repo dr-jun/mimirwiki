@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/geminid-meteor-shower](https://mimirwiki.com/ar/wiki/geminid-meteor-shower)
+
 # زخة شهب التوأميات
 
 > التوأميات (004 GEM) زخة شهب سنوية تحدث في منتصف ديسمبر وتنشأ من الجسم 3200 فايثون، وهو كويكب أو مذنب صخري، وتبلغ سرعة شهبها 35 كيلومترًا في الثانية. وتتوقع المنظمة الدولية للشهب في عام 2026 ذروة ممتدة في غياب ضوء القمر تتمركز عند الساعة 14:00 بالتوقيت العالمي يوم 14 ديسمبر، بمعدل ساعي سمتي مثالي قدره 150 شهابًا. وتقدّر ناسا عدد الشهب المرئية في ظروف السماء المظلمة المعتادة بنحو 40 إلى 50 شهابًا في الساعة.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "زخة شهب التوأميات." الإصدار a2a79478, 2026-11-30. https://mimirwiki.com/ar/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/geminid-meteor-shower](https://mimirwiki.com/ar/wiki/geminid-meteor-shower)

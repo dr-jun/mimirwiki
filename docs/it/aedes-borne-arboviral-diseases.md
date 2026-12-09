@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/it/wiki/aedes-borne-arboviral-diseases)
+
 # Arbovirosi trasmesse da zanzare Aedes
 
 > Le principali arbovirosi trasmesse da zanzare Aedes sono dengue, chikungunya e malattia da virus Zika. Il 3 dicembre 2026 l’OMS ha valutato come moderato il rischio globale per la salute pubblica. Da gennaio a settembre 2026 ha segnalato circa 2,5 milioni di casi di dengue (1.503 decessi), 327.086 casi di chikungunya (98 decessi) e una trasmissione di Zika a bassi livelli.
@@ -129,3 +131,6 @@ Nel 2026 il virus Zika non ha causato focolai di rilievo a livello mondiale, ma 
 ## Cita questa pagina
 
 Mimirwiki. "Arbovirosi trasmesse da zanzare Aedes." Versione 49c86c5d, 2026-12-04. https://mimirwiki.com/it/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/it/wiki/aedes-borne-arboviral-diseases)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/youtube-ai-music-policy](https://mimirwiki.com/zh/wiki/youtube-ai-music-policy)
+
 # YouTube AI 音乐政策
 
 > YouTube AI 音乐政策涵盖主要由生成式 AI 创作的曲目的披露标签、音乐订阅收益分成规则，以及供艺人自愿启用的歌声相似性检测。YouTube 于 2026 年 10 月 14 日开始推出播放器内的 AI 音乐标签，并于 2026 年 12 月 4 日宣布逐步将完全由 AI 生成的曲目排除在音乐订阅收益分成之外，推出歌声相似性检测，并在推荐中优先展示由人类创作的音乐。
@@ -121,3 +123,6 @@ YouTube 于 2026 年 12 月 4 日发布的公告专门讨论了音乐订阅收�
 ## 引用本页
 
 Mimirwiki. "YouTube AI 音乐政策." 版本 ed224748, 2026-12-06. https://mimirwiki.com/zh/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/youtube-ai-music-policy](https://mimirwiki.com/zh/wiki/youtube-ai-music-policy)

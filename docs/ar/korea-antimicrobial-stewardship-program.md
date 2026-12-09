@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program)
+
 # البرنامج الكوري لترشيد استخدام مضادات الميكروبات
 
 > أطلقت الوكالة الكورية لمكافحة الأمراض والوقاية منها (KDCA) البرنامج الوطني لترشيد استخدام مضادات الميكروبات في المستشفيات (ASP) في نوفمبر 2024، بصفة تجريبية لمدة ثلاث سنوات وبتمويل من التأمين الصحي الوطني. وتراجع فرق متعددة التخصصات من الأطباء والصيادلة وصفات المضادات الحيوية وتتدخل لتعديلها. في السنة الأولى، نفّذ 78 مستشفى 321,661 تدخلًا، قُبل منها 81.9%. وفي 3 ديسمبر 2026، رفعت ميزانية الوكالة لعام 2027 تمويل الخطة الوطنية لمكافحة مقاومة مضادات الميكروبات إلى 3.7 مليارات وون كوري، بما يشمل بنية تحتية للبرنامج تراعي احتياجات المستشفيات.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "البرنامج الكوري لترشيد استخدام مضادات الميكروبات." الإصدار 47b5978c, 2026-12-05. https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program)

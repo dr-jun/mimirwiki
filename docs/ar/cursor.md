@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cursor
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cursor](https://mimirwiki.com/ar/wiki/cursor)
+
 # Cursor (كيرسر)
 
 > Cursor وكيل برمجة وبيئة تطوير من إنتاج Anysphere, Inc. تأسست عام 2022. في يونيو 2026 وافقت SpaceX على الاستحواذ على Cursor مقابل 60 مليار دولار بالأسهم. وحتى 2026-11-23، يُباع Cursor عبر اشتراك The X Subscription بأسعار تتراوح من 0 إلى 200 دولار شهرياً، ويدعم Agent وإكمالات Tab وCloud Agents وRules وSkills وMCP وCLI ومزودي نماذج متعددين.
@@ -232,3 +234,6 @@ Cursor وكيل برمجة بالذكاء الاصطناعي وبيئة تطوي
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Cursor (كيرسر)." الإصدار d0a43b76, 2026-11-25. https://mimirwiki.com/ar/wiki/cursor
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cursor](https://mimirwiki.com/ar/wiki/cursor)

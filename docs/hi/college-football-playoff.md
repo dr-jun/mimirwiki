@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/college-football-playoff
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/college-football-playoff](https://mimirwiki.com/hi/wiki/college-football-playoff)
+
 # कॉलेज फ़ुटबॉल प्लेऑफ़ (College Football Playoff, CFP)
 
 > 2026-27 सीज़न के लिए कॉलेज फ़ुटबॉल प्लेऑफ़ 12 टीमों के ब्रैकेट के साथ चलता है, जिसका समापन 25 जनवरी 2027 को लास वेगास में राष्ट्रीय चैंपियनशिप से होगा। इससे पहले नवंबर में साप्ताहिक रैंकिंग जारी होती है और अंतिम चयन होता है। 9 नवंबर 2026 को CFP प्रबंधन समिति ने सर्वसम्मति से 2027-28 सीज़न से प्लेऑफ़ को 24 टीमों तक बढ़ाने को मंज़ूरी दी। यह निर्णय 2031-32 तक के सभी 23 मैचों के लिए ESPN के एक्सक्लूसिव मीडिया अधिकार समझौते के तहत हुआ है।
@@ -127,3 +129,6 @@ CFP चयन समिति द्वारा जारी साप्ता
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कॉलेज फ़ुटबॉल प्लेऑफ़ (College Football Playoff, CFP)." संस्करण 4f7d868b, 2026-11-29. https://mimirwiki.com/hi/wiki/college-football-playoff
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/college-football-playoff](https://mimirwiki.com/hi/wiki/college-football-playoff)

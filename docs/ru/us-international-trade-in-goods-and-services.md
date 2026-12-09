@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ru/wiki/us-international-trade-in-goods-and-services)
+
 # Международная торговля США товарами и услугами
 
 > «Международная торговля США товарами и услугами» представляет собой совместный ежемесячный отчёт Бюро переписи населения США и Бюро экономического анализа США, который объединяет данные о торговле товарами и услугами по методологии платёжного баланса. По данным за октябрь 2026 года, опубликованным 8 декабря, торговый дефицит вырос на 15,7 млрд долл. США, до 120,3 млрд долл. США. Экспорт составил 331,4 млрд долл. США, импорт  -  451,6 млрд долл. США. Дефицит в торговле товарами в размере 150,3 млрд долл. США был частично компенсирован профицитом в торговле услугами в размере 30,0 млрд долл. США.
@@ -124,3 +126,6 @@ BEA и Бюро переписи населения рассчитывают и�
 ## Цитировать эту страницу
 
 Mimirwiki. "Международная торговля США товарами и услугами." Версия d7cf2c2c, 2026-12-08. https://mimirwiki.com/ru/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ru/wiki/us-international-trade-in-goods-and-services)

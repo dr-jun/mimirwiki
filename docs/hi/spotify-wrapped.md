@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spotify-wrapped
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/spotify-wrapped](https://mimirwiki.com/hi/wiki/spotify-wrapped)
+
 # Spotify Wrapped
 
 > Spotify Wrapped हर साल के अंत में ऐप के भीतर एक इंटरैक्टिव स्टोरी सारांश, व्यक्तिगत 'Your Top Songs' प्लेलिस्ट और संपादकीय वैश्विक रैंकिंग प्रदान करता है। 5 नवंबर 2026 की तैयारी मार्गदर्शिका और 30 नवंबर के टीज़र के बाद, Spotify ने 2 दिसंबर 2026 तक 2026 Wrapped के उत्पाद और सहायता पृष्ठ प्रकाशित किए, जिसमें बताया गया कि 2026 Wrapped में 1 जनवरी से 15 नवंबर 2026 तक की सुनने की गतिविधि शामिल है। व्यक्तिगत सारांश एकल खाते के श्रवण डेटा को जोड़ते हैं (उपयोगकर्ता की स्वाद प्रोफ़ाइल से हटाए गए ट्रैक को छोड़कर), जबकि वैश्विक सूचियां पूरे प्लेटफॉर्म की गतिविधि को मापती हैं।
@@ -125,3 +127,6 @@ Spotify सहायता के 2026 FAQ के अनुसार, 2026 Wrapp
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Spotify Wrapped." संस्करण 0e0894ba, 2026-12-02. https://mimirwiki.com/hi/wiki/spotify-wrapped
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/spotify-wrapped](https://mimirwiki.com/hi/wiki/spotify-wrapped)

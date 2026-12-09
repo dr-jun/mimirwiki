@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/miss-universe
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/miss-universe](https://mimirwiki.com/ja/wiki/miss-universe)
+
 # ミス・ユニバース
 
 > ミス・ユニバースは、ミス・ユニバース機構が運営する国際美人コンテストです。2026年11月24日にプエルトリコのサンフアンで行われた第75回大会では、116人の参加者の中から、プエルトリコ代表で27歳のジェニファー・バレトが優勝しました。既婚者かつ母親の女性がミス・ユニバースに選ばれたのは史上初です。
@@ -132,3 +134,6 @@ Telemundoは、ジェニファー・バレトが2026年11月26日（木曜日）
 ## このページを引用する
 
 Mimirwiki. "ミス・ユニバース." 版 18435fbe, 2026-11-25. https://mimirwiki.com/ja/wiki/miss-universe
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/miss-universe](https://mimirwiki.com/ja/wiki/miss-universe)

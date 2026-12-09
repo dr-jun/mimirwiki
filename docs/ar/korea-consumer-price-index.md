@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-consumer-price-index](https://mimirwiki.com/ar/wiki/korea-consumer-price-index)
+
 # مؤشر أسعار المستهلك في كوريا الجنوبية
 
 > مؤشر أسعار المستهلك هو المقياس الرسمي الشهري للتضخم في كوريا الجنوبية، وتعدّه وزارة البيانات والإحصاء. واستُخدم الأساس 2020 = 100 وأوزان 2022 حتى إصدار نوفمبر 2026، حين بلغ المؤشر 120.40، بانخفاض 0.3% شهريًا وارتفاع 2.7% سنويًا، فيما بلغ التضخم الأساسي 2.9%. وفي 8 ديسمبر 2026، أعلنت اللجنة الوطنية للإحصاء مراجعة على أساس 2025 تضيف اشتراكات البرمجيات ورسوم شحن المركبات الكهربائية وتعتمد على بيانات تسجيل عقود الإيجار، على أن تنتقل جداول KOSIS إلى الأساس الجديد في 18 ديسمبر 2026.
@@ -144,3 +146,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤشر أسعار المستهلك في كوريا الجنوبية." الإصدار dc49a676, 2026-12-08. https://mimirwiki.com/ar/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-consumer-price-index](https://mimirwiki.com/ar/wiki/korea-consumer-price-index)

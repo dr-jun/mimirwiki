@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/ebola-disease](https://mimirwiki.com/it/wiki/ebola-disease)
+
 # Malattia da Ebola
 
 > La malattia da Ebola è una grave infezione da filovirus con un tasso medio di letalità vicino al 50%. L'epidemia in corso del 2026 causata dal virus Bundibugyo nella RDC ha registrato 11.613 casi confermati e 5.678 decessi (letalità grezza del 48,9%) al 17 novembre 2026, mentre in tutti i Paesi colpiti i casi sono 11.645 e i decessi 5.683, secondo i dati dei CDC riportati da Contagion Live. Per la specie Bundibugyo non esistono vaccini approvati né trattamenti specifici.
@@ -117,3 +119,6 @@ I conteggi differiscono perché le agenzie usano date di chiusura dei dati diver
 ## Cita questa pagina
 
 Mimirwiki. "Malattia da Ebola." Versione 7d1a51fc, 2026-11-26. https://mimirwiki.com/it/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/ebola-disease](https://mimirwiki.com/it/wiki/ebola-disease)

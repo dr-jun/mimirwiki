@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ko/wiki/roman-coronagraph-instrument)
+
 # 로먼 코로나그래프
 
 > 광범위한 심우주를 촬영하는 광시야 장비(Wide Field Instrument, WFI)와 달리, 로먼 코로나그래프는 광학 마스크와 파면 제어('다크 홀 파기') 기법으로 인근 별의 눈부신 빛을 가리는 고대비 관측 실증 장비이다. 2026년 12월 7일 NASA와 JPL은 로먼 우주망원경 첫 영상 공개와 함께 남반구 밝은 별 베타 카리나이(Beta Carinae)의 별빛을 99.9999% 이상 억제하는 데 성공한 첫 실증 영상을 발표했다. 이 성과는 향후 더 오래되고 차갑고 어두운 외계행성을 직접 촬영하기 위한 핵심 기술을 우주에서 검증한 것이다.
@@ -114,3 +116,6 @@ NASA 제트추진연구소(JPL)가 개발·관리하며, 칼텍(Caltech) IPAC과
 ## 이 문서 인용하기
 
 Mimirwiki. "로먼 코로나그래프." 버전 ccb683b2, 2026-12-09. https://mimirwiki.com/ko/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ko/wiki/roman-coronagraph-instrument)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/givingtuesday
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/givingtuesday](https://mimirwiki.com/ko/wiki/givingtuesday)
+
 # 기빙 튜즈데이
 
 > 기빙 튜즈데이(GivingTuesday)는 2012년 시작되어 매년 미국 추수감사절 다음 화요일(2026년 12월 1일) 전 세계 111개국에서 진행되는 무료·개방형 국제 나눔 캠페인이다. GivingTuesday Data Commons는 2025년 미국 참여자 3,810만 명, 미국 기부액 40억 달러, 2012년 이후 미국 누적 기부액 225억 달러로 추산했다.
@@ -120,3 +122,6 @@ GivingTuesday Data Commons 추산 기준 미국 참여자는 3,810만 명, 미�
 ## 이 문서 인용하기
 
 Mimirwiki. "기빙 튜즈데이." 버전 5dc7d8af, 2026-12-01. https://mimirwiki.com/ko/wiki/givingtuesday
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/givingtuesday](https://mimirwiki.com/ko/wiki/givingtuesday)

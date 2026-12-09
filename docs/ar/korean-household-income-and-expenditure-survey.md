@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey)
+
 # مسح دخل الأسر والإنفاق (كوريا الجنوبية)
 
 > مسح دخل الأسر والإنفاق هو المسح الوطني الفصلي في كوريا الجنوبية لدخل الأسر الشهري والإنفاق وتوزيع الدخل، ويشمل جميع الأسر المكوّنة من فرد واحد أو أكثر. وفي تقرير الربع الثالث الصادر في 26 نوفمبر 2026، ارتفع متوسط الدخل الشهري الاسمي للأسرة بنسبة 0.8% على أساس سنوي ليبلغ 5,480,000 وون، بينما انخفض الدخل الحقيقي بنسبة 2.1%، وتراجع الدخل المتاح بنسبة 1.7% إلى 4,306,000 وون.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مسح دخل الأسر والإنفاق (كوريا الجنوبية)." الإصدار 6c58dc79, 2026-11-26. https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey)

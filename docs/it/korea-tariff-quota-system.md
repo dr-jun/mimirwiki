@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-tariff-quota-system](https://mimirwiki.com/it/wiki/korea-tariff-quota-system)
+
 # Sistema sudcoreano dei contingenti tariffari
 
 > Ai sensi dell’articolo 71 della legge doganale, la Corea del Sud può ridurre o aumentare i dazi all’importazione fino a 40 punti percentuali per periodi determinati, mediante decreto presidenziale. Il regime può applicarsi all’intero volume importato o entro un limite quantitativo, nel qual caso occorre una raccomandazione ministeriale. Il 2 dicembre 2026 il governo ha annunciato una proposta per il 2027 che prevede agevolazioni tariffarie per 927,8 miliardi di won sudcoreani (KRW) su 88 categorie di merci destinate all’industria o di interesse per le famiglie, con avvio previsto il 1º gennaio 2027, e l’esclusione dei trasgressori dalle raccomandazioni per un massimo di tre anni.
@@ -126,3 +128,6 @@ Ai sensi dell’articolo 71 della legge doganale, il governo può ridurre o aume
 ## Cita questa pagina
 
 Mimirwiki. "Sistema sudcoreano dei contingenti tariffari." Versione 19948d27, 2026-12-06. https://mimirwiki.com/it/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-tariff-quota-system](https://mimirwiki.com/it/wiki/korea-tariff-quota-system)

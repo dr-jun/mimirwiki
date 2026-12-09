@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/it/wiki/rbi-integrated-ombudsman-scheme)
+
 # Sistema integrato di ricorso all’ombudsman della RBI
 
 > Il RB-IOS è il sistema unificato e gratuito con cui la Reserve Bank of India gestisce, secondo il modello «Una nazione, un ombudsman», i reclami dei clienti delle banche incluse nel sistema, di determinate società finanziarie non bancarie, degli emittenti non bancari di strumenti di pagamento prepagati e delle società di informazione creditizia. Il RB-IOS, 2026 ha sostituito il RB-IOS, 2021 il 1º luglio 2026. Il 2 dicembre 2026 la RBI ha pubblicato la relazione annuale 2025-26, relativa alle attività svolte da aprile 2025 a marzo 2026 nell’ambito del RB-IOS, 2021.
@@ -121,3 +123,6 @@ No. Il sistema integrato di ricorso all’ombudsman della RBI è un meccanismo a
 ## Cita questa pagina
 
 Mimirwiki. "Sistema integrato di ricorso all’ombudsman della RBI." Versione 6665c282, 2026-12-05. https://mimirwiki.com/it/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/it/wiki/rbi-integrated-ombudsman-scheme)

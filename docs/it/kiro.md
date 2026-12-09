@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kiro
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/kiro](https://mimirwiki.com/it/wiki/kiro)
+
 # Kiro
 
 > Kiro è la suite di sviluppo software con IA agentica di AWS su IDE, VS Code, CLI, Web, mobile e Kiro Crew. Il 30 novembre e il 1° dicembre 2026, AWS ha lanciato Shared Kiro Crew per spazi di lavoro di team con memoria condivisa e attribuzione per utente, sincronizzazione della memoria tra dispositivi e gestione aziendale in disponibilità generale con policy in Kiro Governance Language (KGL) e metriche OpenTelemetry.
@@ -126,3 +128,6 @@ Sì. Kiro for VS Code (in disponibilità generale dal 20 novembre 2026 su macOS,
 ## Cita questa pagina
 
 Mimirwiki. "Kiro." Versione 2d1cc572, 2026-12-01. https://mimirwiki.com/it/wiki/kiro
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/kiro](https://mimirwiki.com/it/wiki/kiro)

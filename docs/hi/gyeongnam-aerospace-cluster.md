@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/hi/wiki/gyeongnam-aerospace-cluster)
+
 # ग्योंगनाम एयरोस्पेस क्लस्टर (Gyeongnam Aerospace Cluster)
 
 > ग्योंगनाम एयरोस्पेस क्लस्टर दक्षिण ग्योंगसांग प्रांत में सांचियोन और जिनजू पर केंद्रित दक्षिण कोरिया का क्षेत्रीय एयरोस्पेस और रक्षा औद्योगिक केंद्र है। 23 नवंबर 2026 को हस्ताक्षरित 1.5 ट्रिलियन वॉन के निवेश समझौता ज्ञापन के तहत कोरिया एयरोस्पेस इंडस्ट्रीज़ (KAI) 2027 से 2031 तक पाँच वर्षों में अगली पीढ़ी की वाणिज्यिक विमान प्रौद्योगिकी, उच्च मूल्य वाले विमानन पुर्जों के स्थानीयकरण, उपग्रह अवसंरचना और अगली पीढ़ी की युद्ध प्रणालियों में निवेश की योजना बना रही है।
@@ -116,3 +118,6 @@ KAI, K-SURE और वाणिज्यिक बैंकों ने एक 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ग्योंगनाम एयरोस्पेस क्लस्टर (Gyeongnam Aerospace Cluster)." संस्करण 37fc9bce, 2026-11-28. https://mimirwiki.com/hi/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/hi/wiki/gyeongnam-aerospace-cluster)

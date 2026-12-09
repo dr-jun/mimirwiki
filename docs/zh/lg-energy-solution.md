@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/lg-energy-solution](https://mimirwiki.com/zh/wiki/lg-energy-solution)
+
 # LG新能源
 
 > LG新能源在韩国、欧洲和北美设有15座生产工厂。受北美储能系统和电动汽车相关产品出货量增长推动，公司2026年第三季度合并营收达9.6万亿韩元，环比增长27.6%，营业利润为7560亿韩元。12月6日凌晨发现外部网络攻击后，公司出于预防暂停了全部15座工厂的生产。公司于12月7日表示，截至韩国标准时间当日15时，其中7座工厂已完成系统检查并恢复生产。
@@ -114,3 +116,6 @@ LG新能源表示，已向有关部门报告此次网络攻击，正在调查入
 ## 引用本页
 
 Mimirwiki. "LG新能源." 版本 32a2651f, 2026-12-07. https://mimirwiki.com/zh/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/lg-energy-solution](https://mimirwiki.com/zh/wiki/lg-energy-solution)

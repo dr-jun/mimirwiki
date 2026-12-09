@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/molmoweb-2](https://mimirwiki.com/ar/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > MolmoWeb 2 عائلة مفتوحة من وكلاء الويب البصريين، أصدرها معهد ألين للذكاء الاصطناعي (Ai2) في 2 ديسمبر 2026 بأحجام 4 مليارات و9 مليارات و27 مليار معلمة، بموجب ترخيص Apache-2.0. تستند إلى نماذج Qwen3.5 وQwen3.6 متعددة الوسائط، ودُرّبت بالضبط الدقيق الخاضع للإشراف على مرحلتين وبالتعلّم المعزّز على مواقع ويب فعلية. ويشمل الإصدار أوزان النماذج ومجموعات البيانات وشيفرة التدريب وأدوات التقييم.
@@ -128,3 +130,6 @@ MolmoWeb 2 عائلة من وكلاء الويب البصريين ذوي منه�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "MolmoWeb 2." الإصدار 812e3063, 2026-12-07. https://mimirwiki.com/ar/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/molmoweb-2](https://mimirwiki.com/ar/wiki/molmoweb-2)

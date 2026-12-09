@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/berkshire-hathaway
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/berkshire-hathaway](https://mimirwiki.com/zh/wiki/berkshire-hathaway)
+
 # 伯克希尔·哈撒韦
 
 > 伯克希尔·哈撒韦（NYSE: BRK.A, BRK.B）是一家多元化的美国控股公司，长期由沃伦·E·巴菲特领导。巴菲特自1970年起担任董事长，于2025年12月31日卸任首席执行官（CEO），并于2026年9月卸任董事长。2026年12月1日，伯克希尔宣布名誉董事长沃伦·巴菲特逝世，享年96岁。在发布公告时，格雷格·阿贝尔担任首席执行官，霍华德·巴菲特担任董事会主席，这两项职务此前已与巴菲特的名誉董事长头衔分离。
@@ -127,3 +129,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "伯克希尔·哈撒韦." 版本 955b8536, 2026-12-02. https://mimirwiki.com/zh/wiki/berkshire-hathaway
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/berkshire-hathaway](https://mimirwiki.com/zh/wiki/berkshire-hathaway)

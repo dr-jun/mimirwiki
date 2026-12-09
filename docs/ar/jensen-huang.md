@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/jensen-huang
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/jensen-huang](https://mimirwiki.com/ar/wiki/jensen-huang)
+
 # جنسن هوانغ
 
 > قاد هوانغ إنفيديا منذ تأسيسها، وأشرف على توسّعها من معالجات الرسوميات إلى عتاد مراكز بيانات الذكاء الاصطناعي وبرمجيات كودا (CUDA). استقال في 12 نوفمبر 2026، وأعاده مجلس الإدارة إلى منصبه بالإجماع في 23 نوفمبر. وفي مطلع ديسمبر، أدلى بإفادته أمام الكونغرس الأمريكي بشأن الرقابة على ضوابط التصدير. وكان الشاهد الوحيد في جلسة لجنة الشؤون المصرفية بمجلس الشيوخ في 3 ديسمبر. وفي 4 ديسمبر، نشر رئيسا لجنتين في مجلس النواب المحضر المؤلف من 253 صفحة لمقابلته المغلقة تحت القسم في 1 ديسمبر.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "جنسن هوانغ." الإصدار f40ac653, 2026-12-07. https://mimirwiki.com/ar/wiki/jensen-huang
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/jensen-huang](https://mimirwiki.com/ar/wiki/jensen-huang)

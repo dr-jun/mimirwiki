@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations)
+
 # تقييمات سلامة نماذج الذكاء الاصطناعي الأكثر تقدماً
 
 > تختبر هذه التقييمات ما إذا كانت أنظمة الذكاء الاصطناعي المتقدمة تشكل مخاطر جسيمة تتعلق بالأمن السيبراني أو فقدان السيطرة البشرية أو الإقناع أو الأمن القومي. ويجري معهد أمن الذكاء الاصطناعي البريطاني (AISI)، الذي تغير اسمه في فبراير 2025، والمركز الأمريكي لمعايير الذكاء الاصطناعي والابتكار (CAISI) التابع للمعهد الوطني للمعايير والتكنولوجيا (NIST)، تقييمات قبل النشر بموجب اتفاقات مع المطورين. وفي 8 ديسمبر 2026، نشرت مايكروسوفت إطار «سلامة الذكاء الاصطناعي لا تحتمل الانتظار»، داعيةً إلى توسيع الاختبارات، وفرض قيود تشريعية على القدرات الخطرة، وتطبيق ضوابط «اعرف عميلك» (KYC) بحسب المخاطر، وتنسيق النهج دولياً.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تقييمات سلامة نماذج الذكاء الاصطناعي الأكثر تقدماً." الإصدار affe642f, 2026-12-09. https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations)

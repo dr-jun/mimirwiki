@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/interoperable-context
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/interoperable-context](https://mimirwiki.com/hi/wiki/interoperable-context)
+
 # अंतरसंचालनीय संदर्भ (Interoperable Context)
 
 > अंतरसंचालनीय संदर्भ एक दृष्टिकोण है और 7 दिसंबर 2026 को OpenAI, Notion, Microsoft और NVIDIA द्वारा घोषित उद्योग पहल भी। इसका उद्देश्य उपयोगकर्ताओं को अलग-अलग एआई एजेंटों के बीच ज्ञान-भंडार, निर्देश, कौशल और दस्तावेज़ साझा करने देना है। यह पहल MCP, AGENTS.md, Agent Skills और Agent Plugins जैसे मौजूदा मानकों पर आधारित है। बातचीत का इतिहास, व्यक्तिगत स्मृतियाँ और मालिकाना प्रणाली की जानकारी निजी रखी जा सकती है।
@@ -118,3 +120,6 @@ Agent2Agent (A2A) एक अलग खुला मानक है। इसक
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अंतरसंचालनीय संदर्भ (Interoperable Context)." संस्करण ede49c91, 2026-12-08. https://mimirwiki.com/hi/wiki/interoperable-context
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/interoperable-context](https://mimirwiki.com/hi/wiki/interoperable-context)

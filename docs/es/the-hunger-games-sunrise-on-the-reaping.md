@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/es/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # Los juegos del hambre: Amanecer en la cosecha (The Hunger Games: Sunrise on the Reaping)
 
 > Los juegos del hambre: Amanecer en la cosecha se estrenó en las salas de Norteamérica el 20 de noviembre de 2026 como la sexta película de la saga y la segunda precuela. Se centra en el joven Haymitch Abernathy (interpretado por Joseph Zada) durante los 50.º Juegos del Hambre, 24 años antes de la serie original. Debutó con una recaudación estimada de 120 millones de dólares en Norteamérica y 225 millones a nivel mundial.
@@ -112,3 +114,6 @@ Sí. Adapta la quinta novela de Los juegos del hambre de Suzanne Collins, Amanec
 ## Citar esta página
 
 Mimirwiki. "Los juegos del hambre: Amanecer en la cosecha (The Hunger Games: Sunrise on the Reaping)." Versión baec4ef3, 2026-11-25. https://mimirwiki.com/es/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/es/wiki/the-hunger-games-sunrise-on-the-reaping)

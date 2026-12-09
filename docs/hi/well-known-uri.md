@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/well-known-uri](https://mimirwiki.com/hi/wiki/well-known-uri)
+
 # वेल-नोन URI (Well-Known URIs)
 
 > वेल-नोन URI के पथ /.well-known/ से शुरू होते हैं और पूरे ओरिजिन के मेटाडेटा तथा सेवाओं की खोज के लिए एक मानकीकृत स्थान देते हैं। IETF का RFC 8615 (मई 2019), जिसने RFC 5785 का स्थान लिया, HTTP, HTTPS, WS और WSS पर लागू होता है। IANA 'विनिर्देश आवश्यक' नीति के तहत security.txt, acme-challenge और openid-configuration जैसे प्रत्ययों की रजिस्ट्री रखती है।
@@ -197,3 +199,6 @@ llms.txt विनिर्देश के अनुसार RFC 8615 वे�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वेल-नोन URI (Well-Known URIs)." संस्करण ff325a75, 2026-11-23. https://mimirwiki.com/hi/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/well-known-uri](https://mimirwiki.com/hi/wiki/well-known-uri)

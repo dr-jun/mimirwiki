@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-merger-guidelines](https://mimirwiki.com/pt/wiki/eu-merger-guidelines)
+
 # Orientações da UE sobre concentrações
 
 > Em 7 de dezembro de 2026, a Comissão Europeia adotou novas orientações unificadas da UE sobre concentrações (C(2026) 8802 final), concluindo uma revisão de 20 meses e substituindo as orientações de 2004 sobre concentrações horizontais e as de 2008 sobre concentrações não horizontais. Aplicável às concentrações notificadas a partir de 1 de janeiro de 2027, o quadro revisto atualiza a forma como a Comissão tem em conta o poder de mercado, as vantagens de escala, os ganhos de eficiência, a concorrência potencial e a jurisprudência do TJUE em todos os setores da economia.
@@ -113,3 +115,6 @@ As autoridades nacionais da concorrência do EEE apoiaram, em geral, a atualiza�
 ## Citar esta página
 
 Mimirwiki. "Orientações da UE sobre concentrações." Versão f32bf80c, 2026-12-07. https://mimirwiki.com/pt/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-merger-guidelines](https://mimirwiki.com/pt/wiki/eu-merger-guidelines)

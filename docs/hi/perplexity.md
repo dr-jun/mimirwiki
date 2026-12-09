@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/perplexity](https://mimirwiki.com/hi/wiki/perplexity)
+
 # पर्प्लेक्सिटी (Perplexity)
 
 > पर्प्लेक्सिटी एक वेब-आधारित AI उत्तर इंजन और सात-सेवा वाला डेवलपर API प्लेटफ़ॉर्म चलाती है, जिसमें Agent API (`POST https://api.perplexity.ai/v1/agent`), Orchestrator API, Search API ($5.00 प्रति 1,000 मानक अनुरोध या $1.00 प्रति 1,000 Fast Search अनुरोध, प्रति अनुरोध अधिकतम 5 क्वेरी), Context API, Monitor API ($1.00 प्रति 1,000 रन या लाए गए URL), Embeddings API और Decisions API शामिल हैं। 27 सितंबर 2026 को पुराने Sonar Chat Completions समर्थन की समाप्ति के बाद, पर्प्लेक्सिटी ने डेवलपरों को Open Responses-संगत Agent API पर स्थानांतरित किया, जो OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, NVIDIA और Sonar मॉडलों तक एकीकृत पहुँच देता है, और इसमें अंतर्निहित वेब, वित्त और लोक-खोज (people search), कोड सैंडबॉक्स तथा MCP टूल उपलब्ध हैं।
@@ -142,3 +144,6 @@ PerplexityBot/1.0 पर्प्लेक्सिटी का स्वचा
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "पर्प्लेक्सिटी (Perplexity)." संस्करण 70722749, 2026-11-23. https://mimirwiki.com/hi/wiki/perplexity
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/perplexity](https://mimirwiki.com/hi/wiki/perplexity)

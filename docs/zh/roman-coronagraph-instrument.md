@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/roman-coronagraph-instrument](https://mimirwiki.com/zh/wiki/roman-coronagraph-instrument)
+
 # 罗曼日冕仪
 
 > 罗曼空间望远镜的主仪器广视场仪（WFI）用于大范围深空巡天，日冕仪则利用光学掩模和波前控制技术（“暗区挖掘”）抑制邻近恒星的强光。2026年12月7日，NASA和JPL公布了该仪器的首次星光抑制演示，显示它遮挡了南天亮星船底座β超过99.9999%的光。这项测试验证了罗曼空间望远镜及未来天文台对更古老、温度更低、亮度更暗的系外行星成像所需的高对比度成像技术。
@@ -114,3 +116,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "罗曼日冕仪." 版本 de072493, 2026-12-09. https://mimirwiki.com/zh/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/roman-coronagraph-instrument](https://mimirwiki.com/zh/wiki/roman-coronagraph-instrument)

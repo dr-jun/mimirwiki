@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates)
+
 # Japan Quarterly Estimates of GDP
 
 > Japan Quarterly Estimates of GDP are quarterly national accounts statistics published by the Cabinet Office's Economic and Social Research Institute (ESRI) in two stages: First Preliminary and Second Preliminary estimates. Released at 8:50 AM JST, they report quarter-to-quarter and annualized real (chained 2020 yen) and nominal GDP growth alongside demand-component contributions.
@@ -130,3 +132,6 @@ The July-September 2026 First Preliminary release on November 16, 2026 reported 
 ## Cite this page
 
 Mimirwiki. "Japan Quarterly Estimates of GDP." Version 325589e9, 2026-12-07. https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/tirabrutinib](https://mimirwiki.com/de/wiki/tirabrutinib)
+
 # Tirabrutinib
 
 > Tirabrutinib (Velexbru) ist ein oraler Hemmer der Bruton-Tyrosinkinase (BTK). Die FDA erteilte ihm am 3. Dezember 2026 eine beschleunigte Zulassung für Erwachsene mit primärem ZNS-Lymphom (PCNSL) nach mindestens einer Vorbehandlung mit hoch dosiertem Methotrexat. In Teil A der PROSPECT-Studie mit 47 Patienten betrug die Gesamtansprechrate 68 % und die mediane Ansprechdauer 9,3 Monate.
@@ -129,3 +131,6 @@ Die US-Fachinformation enthält Warnhinweise zu Infektionen, schweren Hautreakti
 ## Diese Seite zitieren
 
 Mimirwiki. "Tirabrutinib." Version 7738c1d7, 2026-12-04. https://mimirwiki.com/de/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/tirabrutinib](https://mimirwiki.com/de/wiki/tirabrutinib)

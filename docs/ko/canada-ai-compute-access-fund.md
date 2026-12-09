@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ko/wiki/canada-ai-compute-access-fund)
+
 # 캐나다 AI 연산 접근 기금 (AI Compute Access Fund)
 
 > 캐나다 AI 연산 접근 기금은 캐나다 혁신과학경제개발부(ISED)가 중소기업의 AI 클라우드 연산 비용을 보조하는 연방 프로그램이다. 2026년 11월 26일 7억 캐나다달러 증액으로 총 10억 캐나다달러 규모로 확대되었으며, 캐나다 주권 사업자 이용 시 최대 80%, 기타 캐나다 기반 사업자 이용 시 최대 50%를 지원한다.
@@ -116,3 +118,6 @@ ISED의 공식 프로그램 가이드와 2026년 11월 26일 발표에 따르면
 ## 이 문서 인용하기
 
 Mimirwiki. "캐나다 AI 연산 접근 기금 (AI Compute Access Fund)." 버전 36919442, 2026-11-28. https://mimirwiki.com/ko/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ko/wiki/canada-ai-compute-access-fund)

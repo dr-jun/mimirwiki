@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ko/wiki/korea-inclusive-finance-assessment)
+
 # 한국 포용금융 종합평가
 
 > 한국 포용금융 종합평가는 금융위원회가 2026년 10월 28일 도입을 발표한 국내 17개 은행 대상 연간 평가 제도이다. 자금공급(35%)과 채무조정(35%)을 중심으로 5개 부문을 평가해 S·A·B·C 등급을 매기며, 등급에 따라 서민금융진흥원 출연금 최대 20% 차등화, 금융소비자보호법 과징금 감경, 대외 공개를 적용한다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 포용금융 종합평가." 버전 54a88723, 2026-12-03. https://mimirwiki.com/ko/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ko/wiki/korea-inclusive-finance-assessment)

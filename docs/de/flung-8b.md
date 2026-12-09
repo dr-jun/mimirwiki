@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/flung-8b](https://mimirwiki.com/de/wiki/flung-8b)
+
 # FLUNG 8B
 
 > Black Forest Labs trainierte das Sprachmodell FLUNG 8B von Grund auf mit rund einer Billion Tokens aus Open-Source-Texten und veröffentlichte es am 3. Dezember 2026 mit offenen Gewichten unter CC-BY-NC-4.0. Autoregressive Modelle erzeugen pro Vorwärtsdurchlauf ein Token. FLUNG 8B entrauscht Blöcke mit je 128 Tokens parallel und erreicht in Benchmarks des Entwicklers 2 bis 4 Tokens pro Vorwärtsdurchlauf, mit vorzeitigem Abbruch bis zu 6,5.
@@ -117,3 +119,6 @@ Nein. Laut Black Forest Labs wurde FLUNG 8B mit Variational Flow Matching von Gr
 ## Diese Seite zitieren
 
 Mimirwiki. "FLUNG 8B." Version 7bd252bb, 2026-12-08. https://mimirwiki.com/de/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/flung-8b](https://mimirwiki.com/de/wiki/flung-8b)

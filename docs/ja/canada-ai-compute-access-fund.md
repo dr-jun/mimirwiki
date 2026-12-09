@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ja/wiki/canada-ai-compute-access-fund)
+
 # AIコンピュート・アクセス基金
 
 > カナダのAIコンピュート・アクセス基金は、AI製品を開発するカナダの中小企業のクラウド計算費用を補助する、イノベーション・科学・経済開発省による連邦プログラムです。2026年11月26日に7億カナダドル拡充され、総額は10億カナダドルとなりました。適格な計算費用は、主権を有するカナダ国内プロバイダーについては最大80%、その他のカナダ拠点プロバイダーについては最大50%まで補助されます。
@@ -116,3 +118,6 @@ ISEDの公式プログラムガイドおよび2026年11月26日付の拡充発�
 ## このページを引用する
 
 Mimirwiki. "AIコンピュート・アクセス基金." 版 cb2a9357, 2026-11-28. https://mimirwiki.com/ja/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ja/wiki/canada-ai-compute-access-fund)

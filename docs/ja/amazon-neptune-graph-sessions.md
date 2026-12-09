@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ja/wiki/amazon-neptune-graph-sessions)
+
 # Amazon Neptune Graph Sessions
 
 > Amazon Neptune Graph Sessionsは、2026年11月27日に提供が始まった、Amazon Neptune Analyticsのスケール・トゥ・ゼロ対応グラフコンピューティングモードである。初期容量は4 s-NCUまたは8 s-NCUで、メモリはその2倍まで拡張できる。15分間アクセスがないと計算処理を自動停止し、グラフデータとベクトルインデックスを保持したまま20秒未満で再開する。
@@ -127,3 +129,6 @@ Neptune Graph Sessionsは4 s-NCUまたは8 s-NCUから開始し、15分間アク
 ## このページを引用する
 
 Mimirwiki. "Amazon Neptune Graph Sessions." 版 11e90f71, 2026-11-30. https://mimirwiki.com/ja/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ja/wiki/amazon-neptune-graph-sessions)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cyber-monday
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cyber-monday](https://mimirwiki.com/zh/wiki/cyber-monday)
+
 # 网络星期一（Cyber Monday）
 
 > 网络星期一是美国每年感恩节后的星期一线上购物日，2005年由美国全国零售业联合会创造该词。Adobe Analytics统计2025年网络星期一美国线上消费为142.5亿美元，并预测2026年11月30日将达到151亿美元，但增速更快的部分已转向更早开始的黑色星期五优惠。
@@ -126,3 +128,6 @@ Salesforce于2026年11月19日预测，在3570亿美元的全球网络星期周�
 ## 引用本页
 
 Mimirwiki. "网络星期一（Cyber Monday）." 版本 06620309, 2026-11-27. https://mimirwiki.com/zh/wiki/cyber-monday
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cyber-monday](https://mimirwiki.com/zh/wiki/cyber-monday)

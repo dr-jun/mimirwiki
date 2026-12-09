@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hreflang
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/hreflang](https://mimirwiki.com/ru/wiki/hreflang)
+
 # hreflang
 
 > hreflang представляет собой атрибут HTML и параметр ссылки, который указывает язык и, при необходимости, регион целевого ресурса с помощью тегов BCP 47 из RFC 5646. Сайты размещают аннотации hreflang в элементах HTML `link`, заголовках HTTP `Link` или XML-картах сайта, чтобы Поиск Google мог показывать подходящую локализованную версию страницы.
@@ -190,3 +192,6 @@ hreflang представляет собой атрибут HTML и параме
 ## Цитировать эту страницу
 
 Mimirwiki. "hreflang." Версия e4c024eb, 2026-11-23. https://mimirwiki.com/ru/wiki/hreflang
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/hreflang](https://mimirwiki.com/ru/wiki/hreflang)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/content-delivery-network](https://mimirwiki.com/fr/wiki/content-delivery-network)
+
 # Réseau de diffusion de contenu
 
 > Un réseau de diffusion de contenu (CDN) est un ensemble distribué de serveurs qui stocke des copies de contenu web à des emplacements proches des utilisateurs finaux. Agissant comme un cache HTTP partagé et géré entre les clients et les serveurs d'origine, un CDN réduit la latence, diminue la charge des serveurs d'origine et améliore la disponibilité. Les documents de l'IETF associés couvrent la mise en cache HTTP, les en-têtes de cache ciblés, la distribution de services par anycast et l'interconnexion de CDN.
@@ -192,3 +194,6 @@ MDN Web Docs énumère trois inconvénients par rapport à l'hébergement autono
 ## Citer cette page
 
 Mimirwiki. "Réseau de diffusion de contenu." Version 0a1f1ed4, 2026-11-25. https://mimirwiki.com/fr/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/content-delivery-network](https://mimirwiki.com/fr/wiki/content-delivery-network)

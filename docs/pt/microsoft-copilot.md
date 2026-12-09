@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/microsoft-copilot](https://mimirwiki.com/pt/wiki/microsoft-copilot)
+
 # Microsoft Copilot
 
 > Em novembro de 2026, o Microsoft Copilot abrange o Copilot Chat gratuito, com fundamentação na web, em copilot.cloud.microsoft; licenças pagas por assento do Microsoft 365 Copilot (complemento empresarial de US$ 30 por usuário/mês; US$ 18 a US$ 32 por usuário/mês nos pacotes Microsoft Copilot Business para pequenas e médias empresas); o plano avançado Microsoft 365 E7; e agentes do Copilot Studio e Cowork com cobrança por uso. No fim de 2026, a Microsoft ampliou seu catálogo de modelos além da OpenAI, integrando os modelos Claude da Anthropic como subprocessador aprovado.
@@ -146,3 +148,6 @@ Não. Sob os compromissos de Proteção de Dados Empresarial (EDP) para usuário
 ## Citar esta página
 
 Mimirwiki. "Microsoft Copilot." Versão ba9172df, 2026-11-23. https://mimirwiki.com/pt/wiki/microsoft-copilot
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/microsoft-copilot](https://mimirwiki.com/pt/wiki/microsoft-copilot)

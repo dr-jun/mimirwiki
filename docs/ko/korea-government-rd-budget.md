@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-government-rd-budget](https://mimirwiki.com/ko/wiki/korea-government-rd-budget)
+
 # 한국 정부 연구개발 예산
 
 > 한국 정부 연구개발 예산은 전 부처의 국가연구개발사업에 투입되는 연간 공공예산이다. 2026년 12월 2일 국회에서 확정된 2027년도 정부 R&D 예산은 총 39조 4,000억 원(주요 R&D 33조 7,000억 원, 일반 R&D 5조 7,000억 원)으로 전년 대비 11.0% 늘었다. 과기정통부 자체 부처 예산(29조 7,290억 원)과는 별도 집계이다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 정부 연구개발 예산." 버전 4b6707e7, 2026-12-03. https://mimirwiki.com/ko/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-government-rd-budget](https://mimirwiki.com/ko/wiki/korea-government-rd-budget)

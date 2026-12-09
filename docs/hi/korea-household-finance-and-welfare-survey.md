@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/hi/wiki/korea-household-finance-and-welfare-survey)
+
 # कोरिया का घरेलू वित्त और जीवन-स्थितियों का सर्वेक्षण
 
 > दक्षिण कोरिया का डेटा और सांख्यिकी मंत्रालय, बैंक ऑफ कोरिया और वित्तीय पर्यवेक्षण सेवा यह वार्षिक राष्ट्रीय सांख्यिकीय सर्वेक्षण संयुक्त रूप से करते हैं। 3 दिसंबर 2026 को जारी नतीजों के अनुसार, मार्च 2026 के अंत में प्रति परिवार औसत संपत्ति 594.78 मिलियन दक्षिण कोरियाई वॉन और औसत देनदारी 96.79 मिलियन वॉन थी। 2025 में प्रति परिवार औसत आय 75.87 मिलियन वॉन और गिनी गुणांक 0.327 था।
@@ -123,3 +125,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया का घरेलू वित्त और जीवन-स्थितियों का सर्वेक्षण." संस्करण 72d07c4b, 2026-12-04. https://mimirwiki.com/hi/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/hi/wiki/korea-household-finance-and-welfare-survey)

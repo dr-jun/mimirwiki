@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/china-manufacturing-pmi](https://mimirwiki.com/ja/wiki/china-manufacturing-pmi)
+
 # 中国製造業PMI
 
 > 中国国家統計局(NBS)とCFLPが毎月公表する中国公式製造業PMIは、5つのサブ指数を50.0%の拡大・縮小分岐点で集計します。2026年11月分(11月30日および12月1日公表)は、生産が50.5%へ回復し、総合PMI産出指数が50.0%に達したものの、総合製造業PMIは10月の49.3%から0.1ポイント上昇の49.4%となり、依然として50を下回りました。
@@ -120,3 +122,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "中国製造業PMI." 版 3c519d25, 2026-12-01. https://mimirwiki.com/ja/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/china-manufacturing-pmi](https://mimirwiki.com/ja/wiki/china-manufacturing-pmi)

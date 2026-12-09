@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/yeti-holdings](https://mimirwiki.com/ja/wiki/yeti-holdings)
+
 # YETIホールディングス（YETI Holdings）
 
 > YETI Holdings, Inc.は、断熱クーラー、バッグ、ドリンクウェアを販売する米国のアウトドア消費財企業です。2026年10月3日終了の第3四半期は、純売上高が5億940万ドル（前年同期比4%増、ドリンクウェア8%増が牽引）、調整後EPSが0.91ドル（49%増）でした。また、2026年通期の調整後売上成長率の見通しを約6%に更新し、11月にはブラックフライデー割引を実施しました。
@@ -121,3 +123,6 @@ TechRadarとPopular Scienceは、一部YETIハードクーラーの25%割引、�
 ## このページを引用する
 
 Mimirwiki. "YETIホールディングス（YETI Holdings）." 版 cdcb628c, 2026-11-28. https://mimirwiki.com/ja/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/yeti-holdings](https://mimirwiki.com/ja/wiki/yeti-holdings)

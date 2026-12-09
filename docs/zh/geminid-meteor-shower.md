@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/geminid-meteor-shower](https://mimirwiki.com/zh/wiki/geminid-meteor-shower)
+
 # 双子座流星雨
 
 > 双子座流星雨（004 GEM）每年12月中旬出现，源自小行星或岩石彗星3200号法厄同，流星速度为35公里/秒。国际流星组织预测，2026年的极大期持续较长且无月光干扰，中心时刻为12月14日14:00世界时。理想化的天顶每小时流星数（ZHR）为150，美国国家航空航天局（NASA）估计，在典型的黑暗天空下每小时可见40至50颗。
@@ -117,3 +119,6 @@ IMO以世界时（UT）发布预报，观测者可将高峰时段换算为当地
 ## 引用本页
 
 Mimirwiki. "双子座流星雨." 版本 2153b2c6, 2026-11-30. https://mimirwiki.com/zh/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/geminid-meteor-shower](https://mimirwiki.com/zh/wiki/geminid-meteor-shower)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations)
+
 # مسح توقعات المستهلكين لبنك الاحتياطي الفيدرالي في نيويورك
 
 > يتتبع المسح توقعات نحو 1,200 من أرباب الأسر الأمريكية بشأن التضخم والتوظيف والأجور والائتمان، باستخدام عينة شهرية متناوبة. وفي مسح نوفمبر 2026، الذي أُجري من 1 إلى 30 نوفمبر ونُشرت نتائجه في 7 ديسمبر 2026، انخفض وسيط توقعات التضخم إلى 3.5% عند أفق سنة واحدة (بانخفاض 0.4 نقطة مئوية) وإلى 3.2% عند أفق ثلاث سنوات (بانخفاض 0.1 نقطة مئوية)، واستقر عند 3.0% عند أفق خمس سنوات.
@@ -128,3 +130,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مسح توقعات المستهلكين لبنك الاحتياطي الفيدرالي في نيويورك." الإصدار 90980fe1, 2026-12-08. https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations)

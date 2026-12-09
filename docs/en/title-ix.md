@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/title-ix](https://mimirwiki.com/wiki/title-ix)
+
 # Title IX
 
 > Title IX (20 U.S.C. section 1681) is a 1972 U.S. federal law barring sex discrimination in education programs or activities receiving federal financial assistance, implemented under 34 CFR Part 106. While the Supreme Court held in 1982 (North Haven v. Bell) that Title IX covers employment discrimination administratively, the Court heard oral argument on November 30, 2026 in Crowther v. Board of Regents (No. 25-183) over whether employees have a private right to sue under Title IX.
@@ -123,3 +125,6 @@ The U.S. Department of Education's implementing regulations for Title IX are cod
 ## Cite this page
 
 Mimirwiki. "Title IX." Version 8f31226f, 2026-12-01. https://mimirwiki.com/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/wiki/title-ix](https://mimirwiki.com/wiki/title-ix)

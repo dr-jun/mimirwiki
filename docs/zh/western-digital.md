@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/western-digital
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/western-digital](https://mimirwiki.com/zh/wiki/western-digital)
+
 # 西部数据
 
 > 西部数据公司(Nasdaq: WDC)是一家总部位于圣何塞的大容量数据中心硬盘制造商，通过UltraSMR、ePMR、OptiNAND和HelioSeal技术提供最高30TB(Ultrastar DC HC690)的硬盘产品。2027财年第一季度(截至2026年10月2日)营收同比增长55%至43.81亿美元，自由现金流为13.8亿美元，季度股息为每股0.175美元。
@@ -121,3 +123,6 @@ UltraSMR是西部数据的主机管理叠瓦式磁记录架构，结合了OptiNA
 ## 引用本页
 
 Mimirwiki. "西部数据." 版本 c1500e77, 2026-12-01. https://mimirwiki.com/zh/wiki/western-digital
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/western-digital](https://mimirwiki.com/zh/wiki/western-digital)

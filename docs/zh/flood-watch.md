@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/flood-watch](https://mimirwiki.com/zh/wiki/flood-watch)
+
 # 洪水监视 (Flood Watch)
 
 > 洪水监视意味着“做好准备”，表示条件有利于洪水发生，洪水有可能发生，但尚未确定或迫近。相比之下，洪水警告意味着“立即行动”，表示洪水迫近或已经发生。
@@ -111,3 +113,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "洪水监视 (Flood Watch)." 版本 5fe0243e, 2026-11-25. https://mimirwiki.com/zh/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/flood-watch](https://mimirwiki.com/zh/wiki/flood-watch)

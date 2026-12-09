@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets)
+
 # 美国联邦个人所得税税率档次
 
 > 美国联邦所得税实行累进税率，各档边际税率仅适用于落在该档区间内的应纳税所得额。2026年11月5日，美国国税局发布第2026-35号税收程序文件，确定2027纳税年度的通胀调整，通常适用于2028年提交的申报表。2027年的标准扣除额上调至单身申报者16,600美元、已婚联合申报夫妇33,200美元、户主24,925美元。37%的最高边际税率适用于单身申报者超过661,375美元、已婚联合申报夫妇超过793,650美元的应纳税所得额部分。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "美国联邦个人所得税税率档次." 版本 a6705cd7, 2026-12-09. https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets)

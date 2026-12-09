@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-quantum-act](https://mimirwiki.com/ko/wiki/eu-quantum-act)
+
 # EU 양자법안 (EU Quantum Act)
 
 > EU 양자법안은 유럽의 양자 연구를 2030년까지 산업 제품과 서비스로 전환하기 위해 2026년 11월 25일 유럽연합 집행위원회가 제안한 입법안이다. 유럽 양자 프레임워크 이니셔티브 신설, 공동 연구 인프라와 공급망 점검, 양자내성암호 전환 조율, 주권기술지분투자펀드 기반 마련을 핵심으로 한다.
@@ -125,3 +127,6 @@ EU 양자법안(COM(2026) 965)은 유럽의 양자 연구를 산업 역량으로
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 양자법안 (EU Quantum Act)." 버전 8560fe6b, 2026-11-26. https://mimirwiki.com/ko/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-quantum-act](https://mimirwiki.com/ko/wiki/eu-quantum-act)

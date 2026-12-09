@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/thanksgiving-day-us](https://mimirwiki.com/wiki/thanksgiving-day-us)
+
 # Thanksgiving Day (United States)
 
 > Thanksgiving Day is a U.S. federal holiday observed on the fourth Thursday of November (2026-11-26 in 2026), fixed by Congress in December 1941. In 2026, Macy's marks its 100th Thanksgiving Day Parade on NBC, Telemundo, and Peacock, while AAA projects 81.5 million Americans will travel at least 50 miles.
@@ -129,3 +131,6 @@ Congress passed a joint resolution establishing Thanksgiving Day as the fourth T
 ## Cite this page
 
 Mimirwiki. "Thanksgiving Day (United States)." Version 10a06021, 2026-11-25. https://mimirwiki.com/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/wiki/thanksgiving-day-us](https://mimirwiki.com/wiki/thanksgiving-day-us)

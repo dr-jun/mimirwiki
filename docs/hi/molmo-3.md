@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/molmo-3](https://mimirwiki.com/hi/wiki/molmo-3)
+
 # Molmo 3
 
 > Molmo 3, Apache 2.0 लाइसेंस के तहत उपलब्ध मुक्त विज़न-लैंग्वेज मॉडलों का परिवार है। एलन इंस्टीट्यूट फ़ॉर एआई (Ai2) ने इसके 4 अरब और 8 अरब पैरामीटर वाले संस्करण 3 दिसंबर 2026 को जारी किए। यह सामान्य छवि और वीडियो समझ के साथ 2D और 3D ग्राउंडिंग, मीट्रिक गहराई और सतह के अभिलंबों का अनुमान, वीडियो ट्रैकिंग और स्थानिक तर्क कर सकता है। इसमें बिंदु इंगित करने और खंडन के लिए समर्पित हेड हैं।
@@ -133,3 +135,6 @@ Ai2 ने Molmo3-4B और Molmo3-8B को Apache 2.0 लाइसेंस �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Molmo 3." संस्करण a64ab84d, 2026-12-04. https://mimirwiki.com/hi/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/molmo-3](https://mimirwiki.com/hi/wiki/molmo-3)

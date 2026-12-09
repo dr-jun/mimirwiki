@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/rust-programming-language](https://mimirwiki.com/hi/wiki/rust-programming-language)
+
 # Rust (प्रोग्रामिंग भाषा)
 
 > 12 नवंबर 2026 को, Rust Release Team ने अपनी छह-सप्ताह की release train के अंतर्गत मील का पत्थर Rust 1.100.0 स्थिर रिलीज़ जारी की। 10 वर्षों और पाँच पूर्व स्थिरीकरण प्रयासों के बाद, Rust 1.100.0 ने never type (!) को सभी type स्थितियों में स्थिर किया (core::convert::Infallible को ! का type alias बनाते हुए और सभी editions में never-type fallback को ! पर सेट करते हुए)। साथ ही इसने core Allocator trait (Box और Vec के लिए std::alloc::Allocator), core::mem::DropGuard, core::mem::conjure_zst, Cargo की [lints.cargo] unused_dependencies जाँच, एक नया मध्यवर्ती build-dir लेआउट, और Cargo dependency cooldowns (global-min-publish-age) को स्थिर किया।
@@ -136,3 +138,6 @@ Rust Editions (2015, 2018, 2021, और 2024) Cargo.toml में प्रत�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Rust (प्रोग्रामिंग भाषा)." संस्करण 275a29b6, 2026-11-24. https://mimirwiki.com/hi/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/rust-programming-language](https://mimirwiki.com/hi/wiki/rust-programming-language)

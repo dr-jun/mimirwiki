@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai-codex
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/openai-codex](https://mimirwiki.com/ja/wiki/openai-codex)
+
 # OpenAI Codex
 
 > OpenAI Codexは、Codex CLI、ChatGPTデスクトップアプリ、IDEでの開発作業、Codex Cloudのリモートワークスペースで利用できるOpenAIのソフトウェア開発向けAIエージェント製品群である。2025年5月に公開され、同年10月に一般提供が始まった。コーディング、デバッグ、プルリクエスト関連の作業を分離環境に委任でき、クラウドのブラウザーやデスクトップパネルを使えば、手元でPlaywrightをセットアップせずに稼働中のアプリをテストできる。
@@ -130,3 +132,6 @@ Enterpriseワークスペースでは、Browser UseとComputer UseにGlobal Agen
 ## このページを引用する
 
 Mimirwiki. "OpenAI Codex." 版 6c38bf0f, 2026-12-03. https://mimirwiki.com/ja/wiki/openai-codex
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/openai-codex](https://mimirwiki.com/ja/wiki/openai-codex)

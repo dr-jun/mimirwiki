@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/google-search-services-history](https://mimirwiki.com/it/wiki/google-search-services-history)
+
 # Cronologia dei servizi di ricerca di Google
 
 > La Cronologia dei servizi di ricerca di Google è un'impostazione dell'Account Google che regola il salvataggio dell'attività in Ricerca, Maps, Shopping, Voli, Hotel, Traduttore e News. Il 30 novembre 2026 Google ha annunciato che nei mesi successivi avrebbe introdotto in tutto il mondo un controllo per mantenere attiva la cronologia ed escludere l'attività futura dall'addestramento dei modelli di IA generativa.
@@ -114,3 +116,6 @@ Nell'annuncio del 30 novembre 2026 Google precisa che il nuovo controllo consent
 ## Cita questa pagina
 
 Mimirwiki. "Cronologia dei servizi di ricerca di Google." Versione a101d251, 2026-12-01. https://mimirwiki.com/it/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/google-search-services-history](https://mimirwiki.com/it/wiki/google-search-services-history)

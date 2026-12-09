@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/indonesian-rainy-season](https://mimirwiki.com/pt/wiki/indonesian-rainy-season)
+
 # Estação chuvosa da Indonésia
 
 > A estação chuvosa da Indonésia é o período de chuvas associado às monções, com início e intensidade que variam entre as ilhas. Na previsão de 3 de dezembro de 2026, válida de 4 a 10 de dezembro, a BMKG estimou que a estação já havia começado em 41,3% do território e registrou chuvas extremas de até 216 mm por dia em Kalimantan Ocidental. Em 4 de dezembro de 2026, a BNPB registrou inundações e eventos meteorológicos extremos em sete províncias.
@@ -131,3 +133,6 @@ O boletim diário da BNPB de 4 de dezembro de 2026 registrou inundações e even
 ## Citar esta página
 
 Mimirwiki. "Estação chuvosa da Indonésia." Versão 6215738b, 2026-12-04. https://mimirwiki.com/pt/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/indonesian-rainy-season](https://mimirwiki.com/pt/wiki/indonesian-rainy-season)

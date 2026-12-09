@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/digital-euro](https://mimirwiki.com/hi/wiki/digital-euro)
+
 # डिजिटल यूरो
 
 > डिजिटल यूरो एक खुदरा केंद्रीय बैंक डिजिटल मुद्रा (CBDC) है, जिसे ECB और यूरोसिस्टम के राष्ट्रीय केंद्रीय बैंक पूरे यूरो क्षेत्र में भौतिक नकदी के पूरक के रूप में तैयार कर रहे हैं। जुलाई 2026 में ECB ने 2027 की दूसरी छमाही में शुरू होने वाले 12 महीने के तकनीकी पायलट के लिए 36 भुगतान सेवा प्रदाताओं का चयन किया, जबकि अंतिम जारी करना यूरोपीय संघ के कानून पर निर्भर है।
@@ -127,3 +129,6 @@ ECB का भुगतान पायलट तकनीकी और पर�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डिजिटल यूरो." संस्करण 6145af7a, 2026-11-27. https://mimirwiki.com/hi/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/digital-euro](https://mimirwiki.com/hi/wiki/digital-euro)

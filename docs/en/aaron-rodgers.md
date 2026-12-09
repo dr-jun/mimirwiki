@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/aaron-rodgers](https://mimirwiki.com/wiki/aaron-rodgers)
+
 # Aaron Rodgers
 
 > Aaron Rodgers is a four-time NFL MVP quarterback in his 22nd season playing for the Pittsburgh Steelers (6-4). On 2026-11-24, the Steelers announced that Mason Rudolph will start Friday against the Denver Broncos and that Rodgers will be inactive, following two consecutive losses.
@@ -130,3 +132,6 @@ As of 2026-11-25, the Pittsburgh Steelers have only announced that Rodgers will 
 ## Cite this page
 
 Mimirwiki. "Aaron Rodgers." Version 5bf9589a, 2026-11-25. https://mimirwiki.com/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/wiki/aaron-rodgers](https://mimirwiki.com/wiki/aaron-rodgers)

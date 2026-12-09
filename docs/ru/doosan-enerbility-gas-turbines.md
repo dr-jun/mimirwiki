@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ru/wiki/doosan-enerbility-gas-turbines)
+
 # Газовые турбины Doosan Enerbility
 
 > Doosan Enerbility выпускает в Чхангвоне (Южная Корея) газовые турбины мощностью от 5 до 380 МВт. Флагманские модели: DGT6-300H S1 (270 МВт, класс H) и DGT6-300H S2 (380 МВт, класс H+). Модель мощностью 380 МВт применяется на электростанциях простого и парогазового цикла. В 2026 году её заказали KOSPO и американские заказчики из сферы центров обработки данных. 6 октября 2026 года компания сообщила об отгрузке одной турбины для SpaceXAI.
@@ -126,3 +128,6 @@ Doosan Enerbility указывает четыре основные модели 
 ## Цитировать эту страницу
 
 Mimirwiki. "Газовые турбины Doosan Enerbility." Версия 9e6fffaf, 2026-11-30. https://mimirwiki.com/ru/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ru/wiki/doosan-enerbility-gas-turbines)

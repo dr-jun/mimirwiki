@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/atmospheric-river](https://mimirwiki.com/it/wiki/atmospheric-river)
+
 # Fiume atmosferico
 
 > Un fiume atmosferico (AR) è un corridoio lungo e stretto che trasporta vapore acqueo concentrato dai tropici verso latitudini più elevate. In media il trasporto equivale alla portata del Mississippi e nei sistemi più intensi può raggiungere 15 volte quel valore. Quando raggiunge la terraferma, può portare piogge e nevicate utili alle riserve idriche oppure provocare gravi inondazioni.
@@ -123,3 +125,6 @@ Il 1º dicembre 2026, un fiume atmosferico di categoria AR 1 o AR 2, associato a
 ## Cita questa pagina
 
 Mimirwiki. "Fiume atmosferico." Versione 09535c48, 2026-12-03. https://mimirwiki.com/it/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/atmospheric-river](https://mimirwiki.com/it/wiki/atmospheric-river)

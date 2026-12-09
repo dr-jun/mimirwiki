@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/miss-universe
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/miss-universe](https://mimirwiki.com/wiki/miss-universe)
+
 # Miss Universe
 
 > Miss Universe is an international beauty pageant run by the Miss Universe Organization. At the 75th edition on 2026-11-24 in San Juan, Puerto Rico, 27-year-old Jennifer Barreto of Puerto Rico won the crown among 116 contestants, becoming the first mother and married woman to win Miss Universe.
@@ -132,3 +134,6 @@ Telemundo announced that Jennifer Barreto will make her first major television a
 ## Cite this page
 
 Mimirwiki. "Miss Universe." Version 0faa09cc, 2026-11-25. https://mimirwiki.com/wiki/miss-universe
+---
+
+Canonical page: [https://mimirwiki.com/wiki/miss-universe](https://mimirwiki.com/wiki/miss-universe)

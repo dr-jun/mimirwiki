@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/best-buy](https://mimirwiki.com/pt/wiki/best-buy)
+
 # Best Buy
 
 > Em 24 de novembro de 2026, a Best Buy divulgou a receita empresarial do terceiro trimestre do ano fiscal de 2027 (encerrado em 31 de outubro de 2026), de US$ 10,236 bilhões (ante US$ 9.672 milhões um ano antes), e crescimento de 6,1% nas vendas comparáveis empresariais, o maior em cinco anos. As vendas online comparáveis do Doméstico subiram 10,8%, o lucro diluído por ação GAAP foi de US$ 1,66 (ajustado: US$ 1,62), e o CEO Jason Bonfig elevou a projeção de receita do ano fiscal de 2027 para US$ 43,0 bilhões a US$ 43,3 bilhões, antes da temporada de festas de 2026.
@@ -130,3 +132,6 @@ A Best Buy anunciou em 17 de novembro de 2026 que sua promoção de Black Friday
 ## Citar esta página
 
 Mimirwiki. "Best Buy." Versão add65af5, 2026-11-29. https://mimirwiki.com/pt/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/best-buy](https://mimirwiki.com/pt/wiki/best-buy)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-semiconductor-exports](https://mimirwiki.com/pt/wiki/korea-semiconductor-exports)
+
 # Exportações de semicondutores da Coreia do Sul
 
 > O Serviço Aduaneiro da Coreia divulga balanços dos primeiros 10 e 20 dias do mês, e o MOTIR publica dados mensais provisórios das exportações de semicondutores com base no desembaraço aduaneiro. Em 1º de dezembro de 2026, o MOTIR informou que as exportações de semicondutores em novembro atingiram o recorde de US$ 62,98 bilhões, com alta anual de 264,9%. Elas representaram 51,8% do total mensal recorde de US$ 121,64 bilhões. De janeiro a novembro, as exportações totais chegaram a US$ 1,0518 trilhão.
@@ -122,3 +124,6 @@ Os dados parciais do Serviço Aduaneiro da Coreia, divulgados em 23 de novembro 
 ## Citar esta página
 
 Mimirwiki. "Exportações de semicondutores da Coreia do Sul." Versão 8a6196ad, 2026-12-01. https://mimirwiki.com/pt/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-semiconductor-exports](https://mimirwiki.com/pt/wiki/korea-semiconductor-exports)

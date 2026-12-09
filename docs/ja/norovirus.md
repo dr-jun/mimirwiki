@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/norovirus](https://mimirwiki.com/ja/wiki/norovirus)
+
 # ノロウイルス
 
 > ノロウイルスは、嘔吐や下痢を伴う急性胃腸炎を引き起こす感染力の強いウイルスである。米国CDCの船舶衛生プログラムは、クルーズ船の消化器系疾患の報告を管理し、3％の基準で公衆向けの報告と調査を行う。2026年11月24日、CDCはカリビアン・プリンセス号の集団感染を、症状を訴えた乗客233人（7.9％）と乗員35人（3.1％）に更新した。
@@ -118,3 +120,6 @@ CDCは、石けんと流水で手をよく洗うこと、汚染された表面�
 ## このページを引用する
 
 Mimirwiki. "ノロウイルス." 版 df23cc4c, 2026-11-28. https://mimirwiki.com/ja/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/norovirus](https://mimirwiki.com/ja/wiki/norovirus)

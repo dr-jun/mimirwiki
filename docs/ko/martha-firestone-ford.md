@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/martha-firestone-ford
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/martha-firestone-ford](https://mimirwiki.com/ko/wiki/martha-firestone-ford)
+
 # 마사 파이어스톤 포드
 
 > 마사 파이어스톤 포드는 1963년 남편 윌리엄 클레이 포드와 함께 디트로이트 라이언스를 인수해 60년 넘게 구단주로 함께했다. 2014년부터 2020년 6월 딸 실라 포드 햄프에게 경영권을 넘길 때까지 구단을 이끌었으며, 2026년 11월 24일 향년 101세로 별세했다.
@@ -113,3 +115,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "마사 파이어스톤 포드." 버전 0d1259ed, 2026-11-25. https://mimirwiki.com/ko/wiki/martha-firestone-ford
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/martha-firestone-ford](https://mimirwiki.com/ko/wiki/martha-firestone-ford)

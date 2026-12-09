@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/model-context-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/model-context-protocol](https://mimirwiki.com/zh/wiki/model-context-protocol)
+
 # 模型上下文协议
 
 > 模型上下文协议（MCP）是一种开放协议，让 AI 应用通过统一接口连接外部工具和数据源。它使用 JSON-RPC 2.0 消息，经 stdio 或 Streamable HTTP 传输。Anthropic 于 2024 年 11 月 25 日发布 MCP，自 2025 年 12 月起由 Linux 基金会旗下的 Agentic AI Foundation 托管。当前版本为 2026-07-28。
@@ -181,3 +183,6 @@ MCP 消息采用 UTF-8 编码的 JSON-RPC 2.0。标准传输方式有两种：�
 ## 引用本页
 
 Mimirwiki. "模型上下文协议." 版本 651eac15, 2026-11-21. https://mimirwiki.com/zh/wiki/model-context-protocol
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/model-context-protocol](https://mimirwiki.com/zh/wiki/model-context-protocol)

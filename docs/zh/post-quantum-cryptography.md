@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/post-quantum-cryptography](https://mimirwiki.com/zh/wiki/post-quantum-cryptography)
+
 # 后量子密码学
 
 > 后量子密码学（PQC）涵盖旨在抵御传统计算机和未来量子计算机攻击的加密和数字签名算法。NIST 于2024年8月正式发布主要标准 FIPS 203（ML-KEM）、FIPS 204（ML-DSA）和 FIPS 205（SLH-DSA），并于2026年10月发布迁移报告 NIST IR 8547。2026年12月，NIST 重申对其后量子密码标准安全性的信心，并着手加快淘汰易受量子攻击的标准。OpenAI 和 Anthropic 将各自的迁移目标提前至2027年上半年。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "后量子密码学." 版本 97d993a7, 2026-12-06. https://mimirwiki.com/zh/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/post-quantum-cryptography](https://mimirwiki.com/zh/wiki/post-quantum-cryptography)

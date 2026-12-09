@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/shakealert](https://mimirwiki.com/ar/wiki/shakealert)
+
 # ShakeAlert (نظام الإنذار المبكر بالزلازل)
 
 > يرصد ShakeAlert الزلازل بعد بدء الانكسار باستخدام شبكات الرصد الزلزالي الإقليمية، ويرسل رسائل ShakeAlert عبر شركاء توصيل مرخّصين إلى أكثر من 50 مليون مقيم وزائر في كاليفورنيا وأوريغون وواشنطن. تصل التنبيهات إلى الهواتف عبر تطبيقات مثل MyShake وتنبيهات الزلازل على أندرويد (Android Earthquake Alerts) وتنبيهات الطوارئ اللاسلكية (Wireless Emergency Alerts, WEA)، ويمكنها تشغيل إجراءات آلية مثل إبطاء القطارات. في 28 نوفمبر 2026 سجّل USGS زلزالاً مراجعاً بقوة M5.0 جنوب غرب مانهاتن بيتش في كاليفورنيا، مع سجل حدث ShakeAlert مرتبط به.
@@ -125,3 +127,6 @@ ShakeAlert هو نظام الإنذار المبكر العام بالزلازل
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ShakeAlert (نظام الإنذار المبكر بالزلازل)." الإصدار 687320ce, 2026-11-29. https://mimirwiki.com/ar/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/shakealert](https://mimirwiki.com/ar/wiki/shakealert)

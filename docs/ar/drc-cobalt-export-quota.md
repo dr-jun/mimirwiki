@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota](https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota)
+
 # حصة تصدير الكوبالت في جمهورية الكونغو الديمقراطية
 
 > بعد فرض حظر مؤقت على صادرات الكوبالت في فبراير 2025 (مُدِّد في يونيو 2025)، أدخلت جمهورية الكونغو الديمقراطية في أكتوبر 2025 نظام حصص تصدير حدد السقف السنوي لعامي 2026 و2027 عند 96,600 طن متري (87,000 طن مخصصة و9,600 طن لمخزون حكومي). واستنادا إلى استمرار انخفاض أسعار الكوبالت منذ منتصف عام 2026، اعتمدت هيئة ARECOMS القرار رقم 002/ARECOMS/2026 في 9 نوفمبر وأعلنت في البيان رقم 2026/004 بتاريخ 23 نوفمبر تعليقا شاملا لجميع صادرات الكوبالت اعتبارا من 30 نوفمبر 2026، مع تجميد الحصص غير المستخدمة وجدولة مراجعة بعد أربعة أشهر في أواخر مارس 2027.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "حصة تصدير الكوبالت في جمهورية الكونغو الديمقراطية." الإصدار 18260bce, 2026-12-02. https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota](https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota)

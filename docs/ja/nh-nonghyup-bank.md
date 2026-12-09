@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nh-nonghyup-bank](https://mimirwiki.com/ja/wiki/nh-nonghyup-bank)
+
 # NH農協銀行（NH NongHyup Bank）
 
 > NH農協銀行は、全国農業協同組合連合会（NACF）の信用事業の分離により2012年3月2日に設立され、農協金融持株グループの傘下で運営される韓国の商業銀行である。2026年11月27日、韓国メディアは、同行がAI活用可能な音声・テキストデータについて韓国最高等級の非定型データ品質認証（「Complex-type Class A」）を取得したと報じた。
@@ -119,3 +121,6 @@ NH農協銀行は、改正農業協同組合法に基づいてNACFが信用事�
 ## このページを引用する
 
 Mimirwiki. "NH農協銀行（NH NongHyup Bank）." 版 8d29112d, 2026-11-27. https://mimirwiki.com/ja/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nh-nonghyup-bank](https://mimirwiki.com/ja/wiki/nh-nonghyup-bank)

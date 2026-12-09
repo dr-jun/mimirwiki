@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/google-photos-recap](https://mimirwiki.com/hi/wiki/google-photos-recap)
+
 # गूगल फ़ोटो रिकैप
 
 > गूगल फ़ोटो रिकैप की शुरुआत दिसंबर 2024 में हुई। इसका तीसरा वार्षिक संस्करण 7 दिसंबर 2026 को Android और iOS पर जारी होना शुरू हुआ। दिसंबर में यह चुनिंदा यादों के कैरसेल और ‘संग्रह’ टैब में मिलता है। इसमें फ़ोटो बदलने, लोगों को छिपाने, साउंडट्रैक चुनने और CapCut टेम्पलेट से संपादन की सुविधा है। गूगल फ़ोटो में जेमिनी की सुविधाएँ चालू होने पर जेमिनी से बने कैप्शन और थीम पर आधारित कहानियाँ भी मिलती हैं।
@@ -122,3 +124,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "गूगल फ़ोटो रिकैप." संस्करण 463aa5f1, 2026-12-08. https://mimirwiki.com/hi/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/google-photos-recap](https://mimirwiki.com/hi/wiki/google-photos-recap)

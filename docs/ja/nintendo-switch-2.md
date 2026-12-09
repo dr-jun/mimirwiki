@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nintendo-switch-2](https://mimirwiki.com/ja/wiki/nintendo-switch-2)
+
 # Nintendo Switch 2
 
 > Nintendo Switch 2は、Nintendo Switchの後継として任天堂が開発・販売する、携帯型と据え置き型を兼ねたハイブリッド型ゲーム機です。2026年11月6日の上期決算説明会で、任天堂は同期間のSwitch 2のハードウェア販売台数が649万台、ソフトウェア販売本数が2,449万本だったと発表しました。米国では、2026年11月22日から12月5日まで、マリオカートワールド同梱版を499.99ドルで提供するブラックフライデーのプロモーションが行われました。
@@ -125,3 +127,6 @@ Nintendo Switch 2は、Nintendo Switchの後継となる、任天堂のハイブ
 ## このページを引用する
 
 Mimirwiki. "Nintendo Switch 2." 版 3089500e, 2026-11-27. https://mimirwiki.com/ja/wiki/nintendo-switch-2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nintendo-switch-2](https://mimirwiki.com/ja/wiki/nintendo-switch-2)

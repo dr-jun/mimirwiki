@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/generative-engine-optimization
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/generative-engine-optimization](https://mimirwiki.com/hi/wiki/generative-engine-optimization)
+
 # जेनरेटिव इंजन ऑप्टिमाइज़ेशन (Generative Engine Optimization)
 
 > जेनरेटिव इंजन ऑप्टिमाइज़ेशन (GEO) सामग्री और संरचना से जुड़े उन तरीकों का समूह है जिनका लक्ष्य AI सर्च सिस्टमों द्वारा तैयार उत्तरों में वेब स्रोतों की दृश्यता और उद्धरण बढ़ाना है। नवंबर 2023 में Aggarwal et al. ने GEO-bench बेंचमार्क के साथ इस शब्द को प्रस्तुत किया। GEO उन बहु-चरणीय रिट्रीवल और जनरेशन पाइपलाइनों से संबंधित है, जहाँ मापे गए प्रभाव रिट्रीवल की स्थिति और डोमेन पर निर्भर करते हैं।
@@ -189,3 +191,6 @@ robots.txt स्वचालित क्रॉलर पहुँच निय
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "जेनरेटिव इंजन ऑप्टिमाइज़ेशन (Generative Engine Optimization)." संस्करण 30002d06, 2026-11-25. https://mimirwiki.com/hi/wiki/generative-engine-optimization
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/generative-engine-optimization](https://mimirwiki.com/hi/wiki/generative-engine-optimization)

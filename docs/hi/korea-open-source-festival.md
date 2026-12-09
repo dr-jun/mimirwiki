@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-open-source-festival
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-open-source-festival](https://mimirwiki.com/hi/wiki/korea-open-source-festival)
+
 # कोरिया ओपन सोर्स फेस्टिवल
 
 > 2 दिसंबर 2026 को सियोल के COEX में आयोजित 2026 कोरिया ओपन सोर्स फेस्टिवल ने एजेंटिक एआई और रोबोटिक्स इकोसिस्टम के इर्द-गिर्द ओपन-सोर्स डेवलपर्स, उद्योग भागीदारों और सार्वजनिक एजेंसियों को एक मंच पर लाया। इस कार्यक्रम में ओपन सोर्स डेवलपर प्रतियोगिता की 20वीं वर्षगांठ मनाई गई, जिसमें 331 टीमों (738 प्रतिभागियों) ने भाग लिया और 24 विजेता टीमों को कुल 67.3 मिलियन KRW के पुरस्कार प्रदान किए गए। उत्सव के दौरान, NIPA ने ओपन-सोर्स लाइसेंस अनुपालन और ऑटोमोटिव सॉफ्टवेयर सप्लाई-चेन प्रबंधन पर हुंडई मोटर, किआ, हुंडई मोबिस और हुंडई ऑटोएवर के साथ एक समझौता ज्ञापन (MOU) पर हस्ताक्षर किए।
@@ -121,3 +123,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया ओपन सोर्स फेस्टिवल." संस्करण 017b6ff4, 2026-12-02. https://mimirwiki.com/hi/wiki/korea-open-source-festival
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-open-source-festival](https://mimirwiki.com/hi/wiki/korea-open-source-festival)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/perplexity-time-machine](https://mimirwiki.com/ru/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > Передав временную метку `snapshot_as_of` в формате RFC 3339 в `POST /search` и `POST /v1/context`, можно искать и читать сохранённые версии страниц за последние 365 дней без утечки данных из более поздних версий. Будущие даты отклоняются. На уровнях использования с 1-го по 5-й действует отдельная квота в 50 запросов Time Machine на каждый API.
@@ -113,3 +115,6 @@ Search API исключает такие страницы из выдачи, п�
 ## Цитировать эту страницу
 
 Mimirwiki. "Perplexity Time Machine." Версия b199c28f, 2026-11-30. https://mimirwiki.com/ru/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/perplexity-time-machine](https://mimirwiki.com/ru/wiki/perplexity-time-machine)

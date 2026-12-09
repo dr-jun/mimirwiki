@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/europa-clipper](https://mimirwiki.com/wiki/europa-clipper)
+
 # Europa Clipper
 
 > Europa Clipper is a NASA spacecraft launched on October 14, 2024, to study whether Jupiter's icy moon Europa has subsurface conditions capable of supporting life. After a Mars flyby in March 2025 and an Earth gravity assist at 2,006 miles altitude on December 3, 2026, it is scheduled to arrive at Jupiter in April 2030 for nearly 50 Europa flybys.
@@ -136,3 +138,6 @@ Europa Clipper is scheduled for Jupiter orbit insertion in April 2030, with its 
 ## Cite this page
 
 Mimirwiki. "Europa Clipper." Version c653d22a, 2026-12-04. https://mimirwiki.com/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/wiki/europa-clipper](https://mimirwiki.com/wiki/europa-clipper)

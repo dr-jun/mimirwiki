@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/hi/wiki/korea-inclusive-finance-assessment)
+
 # दक्षिण कोरिया का समावेशी वित्त मूल्यांकन
 
 > दक्षिण कोरिया के वित्तीय सेवा आयोग ने 28 अक्टूबर 2026 को 17 घरेलू बैंकों के लिए समावेशी वित्त की वार्षिक मूल्यांकन प्रणाली शुरू की। पाँच श्रेणियों में ऋण आपूर्ति और ऋण पुनर्गठन का भार सबसे अधिक, 35% प्रत्येक, है। S, A, B और C ग्रेड सार्वजनिक प्रकटीकरण, KINFA अंशदान में 20% तक के समायोजन और उपभोक्ता संरक्षण संबंधी जुर्मानों में कटौती से जुड़े हैं।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया का समावेशी वित्त मूल्यांकन." संस्करण 056a0525, 2026-12-03. https://mimirwiki.com/hi/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/hi/wiki/korea-inclusive-finance-assessment)

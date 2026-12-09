@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cursor
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cursor](https://mimirwiki.com/ru/wiki/cursor)
+
 # Cursor
 
 > Cursor это ИИ-агент и среда разработки от Anysphere, Inc., основанной в 2022 году. В июне 2026 года SpaceX согласилась приобрести Cursor за 60 миллиардов долларов в акциях. По состоянию на 2026-11-23 Cursor продаётся через The X Subscription по цене от $0 до $200 в месяц. Он поддерживает Agent, автодополнения Tab, Cloud Agents, Rules, Skills, MCP, CLI и моделей нескольких провайдеров.
@@ -232,3 +234,6 @@ Cursor разработан компанией Anysphere, Inc., основанн
 ## Цитировать эту страницу
 
 Mimirwiki. "Cursor." Версия f8164edf, 2026-11-25. https://mimirwiki.com/ru/wiki/cursor
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cursor](https://mimirwiki.com/ru/wiki/cursor)

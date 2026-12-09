@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/fc-barcelona](https://mimirwiki.com/hi/wiki/fc-barcelona)
+
 # एफ.सी. बार्सेलोना (FC Barcelona)
 
 > एफ.सी. बार्सेलोना हांसी फ्लिक के नेतृत्व वाला बार्सेलोना स्थित फुटबॉल क्लब है। 2026-11-25 को उसने 2026-27 UEFA चैंपियंस लीग के लीग चरण के मैचडे 5 में बाकू में सबाह FK को 4-1 से हराया। गोल एंथनी गॉर्डन (दो), कारीम एडेयेमी और गाब्रियल जीसस ने किए।
@@ -113,3 +115,6 @@ UEFA ने अगस्त 2026 में आठ मैचों के ली�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एफ.सी. बार्सेलोना (FC Barcelona)." संस्करण d71502ac, 2026-11-25. https://mimirwiki.com/hi/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/fc-barcelona](https://mimirwiki.com/hi/wiki/fc-barcelona)

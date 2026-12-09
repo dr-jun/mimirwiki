@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/es/wiki/national-rare-disease-designation-korea)
+
 # Sistema Nacional de Designación de Enfermedades Raras (Corea del Sur)
 
 > El Sistema Nacional de Designación de Enfermedades Raras de Corea del Sur es un programa anual de la KDCA que designa enfermedades raras para vincular a los pacientes con la reducción de copagos del seguro de salud, la ayuda para gastos médicos y el apoyo al diagnóstico genómico. El 24 de noviembre de 2026, la KDCA designó 77 enfermedades nuevas, con lo que el total asciende a 1.465 a la espera de la aprobación final del comité de seguros.
@@ -122,3 +124,6 @@ Entre los beneficios vinculados figuran la reducción de los copagos a cargo del
 ## Citar esta página
 
 Mimirwiki. "Sistema Nacional de Designación de Enfermedades Raras (Corea del Sur)." Versión a0f034a7, 2026-11-26. https://mimirwiki.com/es/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/es/wiki/national-rare-disease-designation-korea)

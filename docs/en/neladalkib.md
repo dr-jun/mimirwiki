@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neladalkib
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/neladalkib](https://mimirwiki.com/wiki/neladalkib)
+
 # Neladalkib (Nelkarmi)
 
 > On November 17, 2026, the U.S. Food and Drug Administration (FDA) granted accelerated approval to Nelkarmi (neladalkib, NDA 220936) at a recommended dosage of 150 mg orally once daily for adults with locally advanced or metastatic ALK-positive non-small cell lung cancer (NSCLC) who have previously received either one prior ALK TKI consisting of alectinib, or two or more prior ALK TKIs and platinum-based chemotherapy. Based on the Phase 1/2 ALKOVE-1 trial (NCT05384626), neladalkib achieved a 49% confirmed overall response rate (ORR; 55% intracranial ORR) in the post-alectinib cohort (N=67) and a 32% ORR (26% intracranial ORR) in the cohort with >=2 prior ALK TKIs plus platinum chemotherapy (N=155), with over half of responses lasting >=12 months.
@@ -141,3 +143,6 @@ Nelkarmi (neladalkib / NVL-655) was discovered and developed by Nuvalent, Inc., 
 ## Cite this page
 
 Mimirwiki. "Neladalkib (Nelkarmi)." Version 29344770, 2026-11-23. https://mimirwiki.com/wiki/neladalkib
+---
+
+Canonical page: [https://mimirwiki.com/wiki/neladalkib](https://mimirwiki.com/wiki/neladalkib)

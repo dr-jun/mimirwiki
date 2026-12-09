@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-korea-base-rate](https://mimirwiki.com/pt/wiki/bank-of-korea-base-rate)
+
 # Taxa Básica de Juros do Banco da Coreia
 
 > A Taxa Básica de Juros do Banco da Coreia é a taxa de política monetária da Coreia do Sul definida pelo Conselho de Política Monetária, que a elevou de 3,00% para 3,25% (+0,25 ponto percentual) em 26 de novembro de 2026, em meio à inflação de 2,8%, acima da meta, e ao forte crescimento liderado pelos semicondutores.
@@ -111,3 +113,6 @@ O aumento de 26 de novembro de 2026 foi a terceira alta do ano, após as elevaç
 ## Citar esta página
 
 Mimirwiki. "Taxa Básica de Juros do Banco da Coreia." Versão 14ecde4a, 2026-11-26. https://mimirwiki.com/pt/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-korea-base-rate](https://mimirwiki.com/pt/wiki/bank-of-korea-base-rate)

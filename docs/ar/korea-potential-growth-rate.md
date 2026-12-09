@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-potential-growth-rate](https://mimirwiki.com/ar/wiki/korea-potential-growth-rate)
+
 # معدل النمو المحتمل في كوريا الجنوبية
 
 > في مذكرة القضايا رقم 2026-33 الصادرة في 2 ديسمبر 2026، قدر بنك كوريا متوسط معدل النمو المحتمل السنوي لكوريا الجنوبية للفترة من 2026 إلى 2028 بنحو 2.4 في المائة، بارتفاع قدره 0.1 نقطة مئوية عن نحو 2.3 في المائة خلال 2021 إلى 2025. ووفقا للمنهجية الموحدة للبنك المركزي، يمثل هذا أول انتعاش منذ العقد الأول من الألفية، مدفوعا بقفزة في الإنتاجية الكلية للعوامل (من 0.8 إلى 1.3 نقطة مئوية) وسط طفرة الذكاء الاصطناعي وأشباه الموصلات. وتراجعت مساهمة رأس المال من 1.2 إلى 0.9 نقطة مئوية بسبب ضعف قطاع البناء، فيما استقر إسهام العمل عند 0.3 نقطة مئوية.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "معدل النمو المحتمل في كوريا الجنوبية." الإصدار e2fb60ed, 2026-12-02. https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-potential-growth-rate](https://mimirwiki.com/ar/wiki/korea-potential-growth-rate)

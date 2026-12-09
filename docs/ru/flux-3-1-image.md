@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flux-3-1-image
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/flux-3-1-image](https://mimirwiki.com/ru/wiki/flux-3-1-image)
+
 # FLUX 3.1 Image
 
 > Black Forest Labs выпустила модель генерации и редактирования изображений FLUX 3.1 Image 3 декабря 2026 года. Она поддерживает разрешения от 1K (1 Мп) до 4K (16 Мп), до 10 референсных изображений, нарисованные маски и до 32 ограничивающих рамок. Цена за изображение зависит от разрешения и режима Fast или Quality.
@@ -139,3 +141,6 @@ FLUX 3.1 Image представляет собой модель генераци
 ## Цитировать эту страницу
 
 Mimirwiki. "FLUX 3.1 Image." Версия 4685dc80, 2026-12-04. https://mimirwiki.com/ru/wiki/flux-3-1-image
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/flux-3-1-image](https://mimirwiki.com/ru/wiki/flux-3-1-image)

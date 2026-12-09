@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/perplexity-time-machine](https://mimirwiki.com/ko/wiki/perplexity-time-machine)
+
 # 퍼플렉시티 타임머신 (Perplexity Time Machine)
 
 > `POST /search`와 `POST /v1/context` 요청에 시간대가 포함된 RFC 3339 형식의 `snapshot_as_of`(미래 불가, 요청일 기준 최대 365일 과거)를 전달하면 에이전트 평가나 예측 백테스팅 시 미래 정보 유출 없이 과거 시점의 검색 결과와 저장 본문을 얻을 수 있다. 사용량 등급 Tier 1~5에서는 API별로 총 50회 별도 한도가 적용된다.
@@ -113,3 +115,6 @@ Search API에서는 해당 페이지가 결과에서 생략되어 `max_results`�
 ## 이 문서 인용하기
 
 Mimirwiki. "퍼플렉시티 타임머신 (Perplexity Time Machine)." 버전 d2628328, 2026-11-30. https://mimirwiki.com/ko/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/perplexity-time-machine](https://mimirwiki.com/ko/wiki/perplexity-time-machine)

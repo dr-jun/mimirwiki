@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-deforestation-regulation](https://mimirwiki.com/ja/wiki/eu-deforestation-regulation)
+
 # EU森林破壊防止規則
 
 > EU森林破壊防止規則（EUDR、規則 (EU) 2023/1115）は、EUで取引される牛、カカオ、コーヒー、アブラヤシ、大豆、木材、ゴムと、規則に列挙された派生製品について、2020年12月31日より後の森林破壊を伴わず、合法的に生産されていること、およびTRACES情報システムでの届出を義務づける。中規模・大規模事業者には2026年12月30日から、その他の零細・小規模事業者には2027年6月30日から適用される。
@@ -128,3 +130,6 @@ EUDRは、牛、カカオ、コーヒー、アブラヤシ、大豆、木材、�
 ## このページを引用する
 
 Mimirwiki. "EU森林破壊防止規則." 版 8091ec6e, 2026-11-30. https://mimirwiki.com/ja/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-deforestation-regulation](https://mimirwiki.com/ja/wiki/eu-deforestation-regulation)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/oauth
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/oauth](https://mimirwiki.com/ar/wiki/oauth)
+
 # OAuth
 
 > OAuth إطار للتفويض وضعته مجموعة عمل هندسة الإنترنت، يتيح للتطبيق الوصول إلى موارد عبر HTTP برمز يصدره خادم تفويض، من دون أن يتلقى بيانات اعتماد مالك المورد. نُشر OAuth 2.0 في RFC 6749 في أكتوبر 2012، وحدّثه RFC 9700 في يناير 2025. ويُستخدم OAuth في OpenID Connect وفي التفويض ضمن بروتوكول سياق النموذج (MCP).
@@ -212,3 +214,6 @@ OpenID Connect بروتوكول مصادقة مبني على OAuth 2.0 ‏(RFC 6
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "OAuth." الإصدار f4c7c077, 2026-11-23. https://mimirwiki.com/ar/wiki/oauth
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/oauth](https://mimirwiki.com/ar/wiki/oauth)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/youtube-ai-music-policy](https://mimirwiki.com/fr/wiki/youtube-ai-music-policy)
+
 # Politique de YouTube relative à la musique générée par l’IA
 
 > La politique de YouTube prévoit des mentions pour les titres principalement créés à l’aide de l’IA générative, des règles de rémunération liées aux abonnements de musique et un outil facultatif de détection des imitations de la voix chantée. Après avoir commencé à déployer ces mentions dans le lecteur le 14 octobre 2026, YouTube a annoncé le 4 décembre 2026 l’exclusion progressive des titres entièrement générés par l’IA de cette rémunération, le lancement de l’outil de détection et la mise en avant de la musique créée par des personnes dans les recommandations.
@@ -121,3 +123,6 @@ L’annonce de YouTube du 4 décembre 2026 portait sur les versements issus des 
 ## Citer cette page
 
 Mimirwiki. "Politique de YouTube relative à la musique générée par l’IA." Version c31e20dd, 2026-12-06. https://mimirwiki.com/fr/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/youtube-ai-music-policy](https://mimirwiki.com/fr/wiki/youtube-ai-music-policy)

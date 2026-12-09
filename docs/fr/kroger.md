@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/kroger](https://mimirwiki.com/fr/wiki/kroger)
+
 # The Kroger Co.
 
 > The Kroger Co. (NYSE: KR), distributeur alimentaire américain établi à Cincinnati, exploite plus de 2 700 magasins, 2 270 pharmacies, plus de 1 700 stations-service et 32 usines agroalimentaires. Le 3 décembre 2026, le groupe a annoncé pour le troisième trimestre de l’exercice 2026 un bénéfice ajusté par action de 1,23 dollar (+17 % sur un an), des ventes à magasins comparables hors carburant en hausse de 0,1 % et une nouvelle autorisation de rachat d’actions de 2 milliards de dollars. Il a relevé sa prévision annuelle de bénéfice ajusté par action à 5,20–5,35 dollars.
@@ -125,3 +127,6 @@ D’après la présentation officielle de ses activités au 3 décembre 2026, Kr
 ## Citer cette page
 
 Mimirwiki. "The Kroger Co.." Version dfb82cac, 2026-12-03. https://mimirwiki.com/fr/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/kroger](https://mimirwiki.com/fr/wiki/kroger)

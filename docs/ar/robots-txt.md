@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/robots-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/robots-txt](https://mimirwiki.com/ar/wiki/robots-txt)
+
 # robots.txt
 
 > robots.txt ملف نصي عادي يوضع في المسار الجذري للموقع (/robots.txt) وفق بروتوكول استبعاد الروبوتات (RFC 9309)، ويحدد معرّفات الموارد التي يجوز للزواحف الآلية الوصول إليها أو التي يُطلب منها تجنّبها. وضع مارتين كوستر هذه الآلية عام 1994، وقيّستها فرقة عمل هندسة الإنترنت في سبتمبر 2022. قواعده إرشادية ولا تمنح صلاحيات الوصول.
@@ -187,3 +189,6 @@ robots.txt ملف نصي عادي يُقدَّم في مسار على المست
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "robots.txt." الإصدار 641eed72, 2026-11-23. https://mimirwiki.com/ar/wiki/robots-txt
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/robots-txt](https://mimirwiki.com/ar/wiki/robots-txt)

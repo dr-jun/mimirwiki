@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/java4shell](https://mimirwiki.com/hi/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > CVE-2026-114938 में Base64 डिकोडिंग के दौरान लंबाई की गणना में अंडरफ़्लो होता है, जिससे डिकोडर हीप पर आवंटित बफ़र की सीमा से बाहर लिख सकता है। Oracle को इसकी सूचना Calif.io के Quang Luong और Albert Yang ने दी। इसके CVSS स्कोर v4.0 में 9.2 (अत्यंत गंभीर) और v3.1 में 8.1 (उच्च) हैं। यह AVX-512 VBMI वाले x86-64 प्रोसेसर पर OpenJDK और Oracle Java SE के 17.0.6 से शुरू होने वाले 17 संस्करणों तथा 21, 25 और 27 शृंखलाओं को प्रभावित करती है। Oracle GraalVM 8u511b33-perf भी प्रभावित है। OpenJDK ने 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 और 27.0.1.0.3 में इसे ठीक किया।
@@ -134,3 +136,6 @@ AVX-512 VBMI वाले Base64 डिकोडर में विकृत �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." संस्करण 56288625, 2026-11-24. https://mimirwiki.com/hi/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/java4shell](https://mimirwiki.com/hi/wiki/java4shell)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korean-national-research-data-system](https://mimirwiki.com/ru/wiki/korean-national-research-data-system)
+
 # Национальная система управления научными данными Южной Кореи
 
 > Национальная система научных данных Южной Кореи представляет собой законодательно закрепленную систему управления жизненным циклом данных, созданную в соответствии с Законом о национальных научных данных, который вступит в силу 10 июня 2027 года. Утвержденная 25-26 ноября 2026 года политика требует от вновь запускаемых национальных проектов НИОКР, начинающихся после июня 2027 года, представлять планы управления данными на этапах подачи заявки и подписания соглашения, а также регистрировать данные для верификации и данные крупных установок до итоговой оценки.
@@ -127,3 +129,6 @@ MSIT заявило, что финансируемые государством 
 ## Цитировать эту страницу
 
 Mimirwiki. "Национальная система управления научными данными Южной Кореи." Версия 915568f3, 2026-11-27. https://mimirwiki.com/ru/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korean-national-research-data-system](https://mimirwiki.com/ru/wiki/korean-national-research-data-system)

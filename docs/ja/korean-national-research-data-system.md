@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korean-national-research-data-system](https://mimirwiki.com/ja/wiki/korean-national-research-data-system)
+
 # 韓国の国家研究データシステム
 
 > 韓国の国家研究データ管理・活用制度は、2027年6月10日施行の国家研究データ法に基づくライフサイクル管理の枠組みである。2026年11月25日〜26日に承認された本政策により、2027年6月以降に新規開始される国家研究開発事業では、応募時にデータ管理計画を提出し、最終評価の前に検証データと指定大型施設のデータを登録することが求められる。
@@ -127,3 +129,6 @@ MSITによれば、公的資金による研究データは、論文や報告書�
 ## このページを引用する
 
 Mimirwiki. "韓国の国家研究データシステム." 版 83296d7f, 2026-11-27. https://mimirwiki.com/ja/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korean-national-research-data-system](https://mimirwiki.com/ja/wiki/korean-national-research-data-system)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/claude-opus-5-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/claude-opus-5-5](https://mimirwiki.com/ar/wiki/claude-opus-5-5)
+
 # Claude Opus 5.5
 
 > Claude Opus 5.5 (معرّف API: claude-opus-5-5) نموذج من عائلة Claude 5.5 أطلقته Anthropic في 22 سبتمبر 2026، يدعم المدخلات النصية والصورية والمخرجات النصية، ونافذة سياق تبلغ مليون رمز، وما يصل إلى 128,000 رمز مخرجات. وفي نوفمبر 2026، لاحظت دراسة أولية في البرمجة على مهام تصحيح أخطاء nanoGPT زيادة بنسبة 19% في أدوار النموذج عند تغيير صياغة المهمة، وهي نتيجة مختلفة عن حدود معدل استخدام API.
@@ -115,3 +117,6 @@ Claude Opus 5.5 (معرّف نموذج Claude API: claude-opus-5-5) نموذج �
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Claude Opus 5.5." الإصدار 9c5c83da, 2026-11-29. https://mimirwiki.com/ar/wiki/claude-opus-5-5
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/claude-opus-5-5](https://mimirwiki.com/ar/wiki/claude-opus-5-5)

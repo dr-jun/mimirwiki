@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/rba-cash-rate-target](https://mimirwiki.com/hi/wiki/rba-cash-rate-target)
+
 # आरबीए की लक्षित नकद दर
 
 > आरबीए की लक्षित नकद दर ऑस्ट्रेलिया की मौद्रिक नीति का प्रमुख साधन है। ऑस्ट्रेलिया के रिज़र्व बैंक का मौद्रिक नीति बोर्ड इसे साल में आठ बार तय करता है ताकि उपभोक्ता मूल्य मुद्रास्फीति 2 से 3 प्रतिशत के बीच रहे और पूर्ण रोज़गार को बढ़ावा मिले। 8 दिसंबर 2026 को बोर्ड ने व्यापक मुद्रास्फीति दबावों और ईंधन तथा घरेलू लागतों से कीमतें और बढ़ने के जोखिम का हवाला देते हुए सर्वसम्मति से लक्ष्य 4.85 प्रतिशत पर बरकरार रखा।
@@ -123,3 +125,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "आरबीए की लक्षित नकद दर." संस्करण 1018cdf4, 2026-12-08. https://mimirwiki.com/hi/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/rba-cash-rate-target](https://mimirwiki.com/hi/wiki/rba-cash-rate-target)

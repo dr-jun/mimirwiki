@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-third-generation-new-towns](https://mimirwiki.com/wiki/korea-third-generation-new-towns)
+
 # South Korea Third-Generation New Towns
 
 > South Korea Third-Generation New Towns are public housing districts developed in the Seoul metropolitan area under the Special Act on Public Housing by MOLIT and LH. Major districts include Namyangju Wangsuk, Namyangju Wangsuk 2, Hanam Gyosan, Incheon Gyeyang, Goyang Changneung, and Bucheon Daejang. Prospective buyers must distinguish master supply plans from individual block subscription notices and move-in schedules.
@@ -124,3 +126,6 @@ The official portal recorded public sale recruitment notices for Incheon Gyeyang
 ## Cite this page
 
 Mimirwiki. "South Korea Third-Generation New Towns." Version 7477f9d6, 2026-12-03. https://mimirwiki.com/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-third-generation-new-towns](https://mimirwiki.com/wiki/korea-third-generation-new-towns)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-senior-physician-support-program](https://mimirwiki.com/de/wiki/korea-senior-physician-support-program)
+
 # Koreanisches Förderprogramm für Senior-Ärzte
 
 > Das vom MOHW und dem NMC-Unterstützungszentrum für Senior-Ärzte betriebene Programm vermittelt Ärztinnen und Ärzte ab 60 Jahren, die festgelegte klinische Berufskriterien erfüllen, an regionale öffentliche Gesundheitseinrichtungen. Berechtigte einstellende Einrichtungen können gesondert Einstellungszuschüsse von 11 Millionen KRW pro Monat für bis zu 12 Monate bei Vollzeitbeschäftigung (mindestens 30 Wochenstunden) beantragen. Am 2. Dezember 2026 veranstalteten MOHW und NMC das Symposium 2026 des Programms, um den Betrieb nach der im August 2026 erfolgten Überarbeitung der Online-Vermittlungsplattform DoctorLink zu bilanzieren.
@@ -123,3 +125,6 @@ Das MOHW und das NMC hielten das Symposium 2026 des Förderprogramms für Senior
 ## Diese Seite zitieren
 
 Mimirwiki. "Koreanisches Förderprogramm für Senior-Ärzte." Version c99d6db6, 2026-12-02. https://mimirwiki.com/de/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-senior-physician-support-program](https://mimirwiki.com/de/wiki/korea-senior-physician-support-program)

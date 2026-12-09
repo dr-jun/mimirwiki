@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/black-friday](https://mimirwiki.com/zh/wiki/black-friday)
+
 # 黑色星期五（Black Friday）
 
 > 黑色星期五是美国每年感恩节次日（星期五）的零售购物活动，2026年为2026-11-27。美国全国零售联合会预计，在1.827亿感恩节周末购物者中，有1.26亿人计划在黑色星期五购物。Adobe Analytics 预测，2026年美国在线假日销售额将达2751亿美元。
@@ -121,3 +123,6 @@ Adobe Analytics 于2026-09-28预测，2026-11-01至2026-12-31期间，美国在�
 ## 引用本页
 
 Mimirwiki. "黑色星期五（Black Friday）." 版本 a9703c11, 2026-11-25. https://mimirwiki.com/zh/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/black-friday](https://mimirwiki.com/zh/wiki/black-friday)

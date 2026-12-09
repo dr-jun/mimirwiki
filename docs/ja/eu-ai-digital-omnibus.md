@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ai-digital-omnibus
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/ja/wiki/eu-ai-digital-omnibus)
+
 # EU AIデジタルオムニバス
 
 > 2025年11月19日に提案され、2026年7月に採択、2026年7月27日に発効したEU AIデジタルオムニバスは、中小企業（SME）向けのコンプライアンス緩和措置を小規模中堅企業（SMC）へ拡大し、高リスクAIの適用開始日（附属書IIIの規則は2027年12月2日開始など）を調整し、安全コンポーネントの規則を明確化する。欧州委員会の第50条ガイドラインで説明されている改正経過規定により、2026年8月2日より前にEU市場に投入された生成AIシステムには、第50条第2項の機械可読なマーキングおよび検出義務に適合するための移行期間が2026年12月2日まで認められた。
@@ -126,3 +128,6 @@ AI法第50条に基づく一般的な透明性規則は、欧州委員会AIオ�
 ## このページを引用する
 
 Mimirwiki. "EU AIデジタルオムニバス." 版 9d50c275, 2026-12-02. https://mimirwiki.com/ja/wiki/eu-ai-digital-omnibus
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/ja/wiki/eu-ai-digital-omnibus)

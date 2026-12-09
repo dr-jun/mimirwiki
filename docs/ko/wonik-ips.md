@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wonik-ips
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/wonik-ips](https://mimirwiki.com/ko/wiki/wonik-ips)
+
 # 원익IPS
 
 > 원익IPS(코스닥 240810)는 원익홀딩스(2026년 5월 공시 기준 지분 32.95%)가 최대주주인 반도체·디스플레이 공정 장비 제조사로, 원자층증착(ALD)·PECVD·LPCVD 등 증착 장비와 열처리 장비를 주력으로 한다. 2025년 감사보고서 기준 연결 매출 9,098억원, 영업이익 738억원을 기록했다. 2026년 12월 전자신문은 업계 소식통을 인용해 2027년 장비 공급 계약이 마무리 수순이라고 보도했으나 개별 계약은 회사 공시로 확정되지 않았다.
@@ -121,3 +123,6 @@ D램 회로 미세화와 3D 낸드 플래시 고단 적층이 진전될수록 �
 ## 이 문서 인용하기
 
 Mimirwiki. "원익IPS." 버전 2906a975, 2026-12-05. https://mimirwiki.com/ko/wiki/wonik-ips
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/wonik-ips](https://mimirwiki.com/ko/wiki/wonik-ips)

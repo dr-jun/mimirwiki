@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/title-ix](https://mimirwiki.com/ar/wiki/title-ix)
+
 # الباب التاسع (Title IX)
 
 > الباب التاسع (20 U.S.C. section 1681) هو قانون فيدرالي أمريكي لعام 1972 يحظر التمييز على أساس الجنس في البرامج أو الأنشطة التعليمية التي تتلقى مساعدة مالية فيدرالية، وينفذ بموجب 34 CFR Part 106. وبينما قضت المحكمة العليا عام 1982 (North Haven v. Bell) بأن الباب التاسع يشمل التمييز في التوظيف إداريا، استمعت المحكمة في 30 نوفمبر 2026 إلى المرافعات الشفوية في قضية Crowther v. Board of Regents (No. 25-183) حول ما إذا كان للموظفين حق خاص في التقاضي بموجب الباب التاسع.
@@ -123,3 +125,6 @@ Crowther v. Board of Regents of the University System of Georgia هي قضية �
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الباب التاسع (Title IX)." الإصدار c9b2f78b, 2026-12-01. https://mimirwiki.com/ar/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/title-ix](https://mimirwiki.com/ar/wiki/title-ix)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/federal-open-market-committee](https://mimirwiki.com/pt/wiki/federal-open-market-committee)
+
 # Comitê Federal de Mercado Aberto
 
 > O Comitê Federal de Mercado Aberto (FOMC) é o órgão de doze membros da Reserva Federal que dirige as operações de mercado aberto e define a faixa-alvo da taxa dos fundos federais. Reúne-se oito vezes por ano e busca cumprir os objetivos estabelecidos em lei pelo Congresso: máximo emprego, estabilidade de preços e taxas de juros moderadas no longo prazo.
@@ -124,3 +126,6 @@ A reunião do FOMC está marcada para 8 e 9 de dezembro de 2026. Em 9 de dezembr
 ## Citar esta página
 
 Mimirwiki. "Comitê Federal de Mercado Aberto." Versão ba7fd2ed, 2026-12-07. https://mimirwiki.com/pt/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/federal-open-market-committee](https://mimirwiki.com/pt/wiki/federal-open-market-committee)

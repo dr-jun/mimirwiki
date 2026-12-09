@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/el-nino
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/el-nino](https://mimirwiki.com/ja/wiki/el-nino)
+
 # エルニーニョ（El Niño）
 
 > エルニーニョは、太平洋のエルニーニョ・南方振動（ENSO）の暖かい位相であり、赤道域の海面水温が平年より高くなることで世界の天候が変化します。2026年11月12日、NOAA気候予測センターは、強い～非常に強いエルニーニョが2027年1～3月まで持続する確率を79%超と予測し、米国北部では暖かく、南部では湿潤になる見通しを示しました。
@@ -123,3 +125,6 @@ NOAA気候予測センターは、エルニーニョ注意報を維持し、Niñ
 ## このページを引用する
 
 Mimirwiki. "エルニーニョ（El Niño）." 版 4bca2551, 2026-11-27. https://mimirwiki.com/ja/wiki/el-nino
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/el-nino](https://mimirwiki.com/ja/wiki/el-nino)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/china-manufacturing-pmi](https://mimirwiki.com/de/wiki/china-manufacturing-pmi)
+
 # Chinesischer Einkaufsmanagerindex für das verarbeitende Gewerbe
 
 > Der offizielle chinesische Einkaufsmanagerindex für das verarbeitende Gewerbe, monatlich vom NBS und der CFLP erstellt, bündelt fünf Teilindizes um eine Expansions-Kontraktions-Schwelle von 50,0%. Für November 2026 (veröffentlicht am 30. November und 1. Dezember 2026) stieg der Gesamtindex um 0,1 Prozentpunkte von 49,3% im Oktober auf 49,4% und blieb unter 50, obwohl die Produktion auf 50,5% anzog und der zusammengesetzte PMI-Produktionsindex 50,0% erreichte.
@@ -120,3 +122,6 @@ Die offizielle Umfrage von NBS und CFLP erfasst eine breite nationale Stichprobe
 ## Diese Seite zitieren
 
 Mimirwiki. "Chinesischer Einkaufsmanagerindex für das verarbeitende Gewerbe." Version ef7ae76a, 2026-12-01. https://mimirwiki.com/de/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/china-manufacturing-pmi](https://mimirwiki.com/de/wiki/china-manufacturing-pmi)

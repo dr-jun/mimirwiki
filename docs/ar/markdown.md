@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/markdown
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/markdown](https://mimirwiki.com/ar/wiki/markdown)
+
 # ماركداون (Markdown)
 
 > ماركداون لغة ترميز خفيفة طوّرها جون غروبر عام 2004 بمساهمات من آرون شوارتز لكتابة نص عادي مقروء يمكن تحويله إلى HTML. ومن صيغها CommonMark وGitHub Flavored Markdown. سجّل فريق عمل هندسة الإنترنت نوع الوسائط text/markdown في RFC 7763 في مارس 2016، وتستخدم مقترحات مثل llms.txt ماركداون لتقديم الوثائق إلى وكلاء الذكاء الاصطناعي.
@@ -186,3 +188,6 @@ CommonMark مواصفة خالية من الالتباس لقواعد ماركد
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ماركداون (Markdown)." الإصدار 8164e8ce, 2026-11-23. https://mimirwiki.com/ar/wiki/markdown
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/markdown](https://mimirwiki.com/ar/wiki/markdown)

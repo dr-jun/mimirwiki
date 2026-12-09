@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ll-bean](https://mimirwiki.com/ko/wiki/ll-bean)
+
 # L.L.Bean(엘엘빈)
 
 > L.L.Bean(엘엘빈)은 1912년 레온 레온우드 빈(Leon Leonwood Bean)이 미국 메인주 프리포트에서 설립한 아웃도어 의류·신발·용품 소매 기업이다. 빈 부츠(Bean Boots)와 캔버스 토트백 등으로 알려져 있으며 1992년 일본에 진출했다. 2026년 11월 28일 일본 지사는 2027년 2월 말을 끝으로 일본 지사 사업을 종료하고 직영 15개 매장과 직영 온라인몰을 순차 폐점한다고 발표했다.
@@ -124,3 +126,6 @@ L.L.Bean 일본 지사는 2026년 12월 4일부터 직영 매장과 온라인몰
 ## 이 문서 인용하기
 
 Mimirwiki. "L.L.Bean(엘엘빈)." 버전 8ff2a74c, 2026-12-04. https://mimirwiki.com/ko/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ll-bean](https://mimirwiki.com/ko/wiki/ll-bean)

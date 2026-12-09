@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/best-buy](https://mimirwiki.com/de/wiki/best-buy)
+
 # Best Buy
 
 > Am 24. November 2026 meldete Best Buy für das dritte Quartal des Geschäftsjahres 2027 (Ende 31. Oktober 2026) einen Gesamtumsatz des Unternehmens von 10,236 Mrd. US-Dollar (Vorjahr: 9,672 Mrd. US-Dollar) und ein Wachstum der vergleichbaren Umsätze um 6,1 %, den höchsten Wert seit fünf Jahren. Der vergleichbare Online-Umsatz im Inland stieg um 10,8 %. Der verwässerte Gewinn je Aktie betrug nach GAAP 1,66 US-Dollar (bereinigt 1,62 US-Dollar). CEO Jason Bonfig hob die Umsatzprognose für das Geschäftsjahr 2027 (FY27) auf 43,0 bis 43,3 Mrd. US-Dollar an, kurz vor dem Weihnachtsgeschäft 2026.
@@ -130,3 +132,6 @@ Best Buy gab am 17. November 2026 bekannt, dass der Black-Friday-Verkauf 2026 am
 ## Diese Seite zitieren
 
 Mimirwiki. "Best Buy." Version 65eff384, 2026-11-29. https://mimirwiki.com/de/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/best-buy](https://mimirwiki.com/de/wiki/best-buy)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-senior-physician-support-program](https://mimirwiki.com/fr/wiki/korea-senior-physician-support-program)
+
 # Programme coréen de soutien aux médecins seniors
 
 > Géré par le MOHW et le Centre de soutien aux médecins seniors du NMC, le Programme coréen de soutien aux médecins seniors met en relation des médecins âgés de 60 ans ou plus répondant à des critères d'expérience clinique avec des établissements publics régionaux de santé. Les établissements recruteurs éligibles peuvent demander séparément une subvention à l'embauche de 11 millions de KRW par mois pendant 12 mois maximum pour un emploi à temps plein (au moins 30 heures par semaine). Le 2 décembre 2026, le MOHW et le NMC ont organisé le Symposium 2026 du programme pour dresser le bilan après la refonte en août 2026 de la plateforme de mise en relation en ligne DoctorLink.
@@ -123,3 +125,6 @@ Le MOHW et le NMC ont tenu le Symposium 2026 du Programme de soutien aux médeci
 ## Citer cette page
 
 Mimirwiki. "Programme coréen de soutien aux médecins seniors." Version 7e3e475a, 2026-12-02. https://mimirwiki.com/fr/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-senior-physician-support-program](https://mimirwiki.com/fr/wiki/korea-senior-physician-support-program)

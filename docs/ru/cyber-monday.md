@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cyber-monday
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cyber-monday](https://mimirwiki.com/ru/wiki/cyber-monday)
+
 # Киберпонедельник (Cyber Monday)
 
 > Киберпонедельник это ежегодный день онлайн-покупок в США, приходящийся на понедельник после Дня благодарения; термин введён Национальной федерацией розничной торговли в 2005 году. Adobe Analytics зафиксировала 14,25 млрд долларов американских онлайн-продаж в Киберпонедельник 2025 года и прогнозирует 15,1 млрд долларов на 30 ноября 2026 года, однако более быстрый рост смещается в сторону более ранних скидок Black Friday.
@@ -126,3 +128,6 @@ Salesforce 19 ноября 2026 года прогнозирует, что ИИ �
 ## Цитировать эту страницу
 
 Mimirwiki. "Киберпонедельник (Cyber Monday)." Версия d01374fe, 2026-11-27. https://mimirwiki.com/ru/wiki/cyber-monday
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cyber-monday](https://mimirwiki.com/ru/wiki/cyber-monday)

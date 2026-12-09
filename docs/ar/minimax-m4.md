@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/minimax-m4](https://mimirwiki.com/ar/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4 هو النموذج الرائد لشركة MiniMax، وقد كشفت عنه في 3 ديسمبر 2026. وهو متعدد الوسائط بطبيعته ويعتمد على معمارية مزيج الخبراء (MoE). يضم 2.74 تريليون معلمة إجمالًا، منها 66 مليار معلمة نشطة لكل رمز، وتبلغ سعة نافذة السياق فيه مليون رمز. صُمّم للعمل عبر منظومات رقاقات متباينة في ظل قيود على موارد الحوسبة. وحتى 6 ديسمبر 2026، كان متاحًا عبر واجهة MiniMax API بسعر 0.80 دولار لكل مليون رمز إدخال و3.10 دولارات لكل مليون رمز إخراج، وكذلك عبر M Plan وMiniMax Code، مع إعلان إتاحة أوزانه المفتوحة لاحقًا.
@@ -120,3 +122,6 @@ MiniMax M4 نموذج متعدد الوسائط بطبيعته يعتمد على
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "MiniMax M4." الإصدار acf89e0b, 2026-12-06. https://mimirwiki.com/ar/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/minimax-m4](https://mimirwiki.com/ar/wiki/minimax-m4)

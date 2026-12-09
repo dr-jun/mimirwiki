@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/kipris
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/kipris](https://mimirwiki.com/ar/wiki/kipris)
+
 # KIPRIS
 
 > KIPRIS بوابة عامة للبحث في الملكية الفكرية في كوريا الجنوبية، تشرف عليها وزارة الملكية الفكرية وتتولى تشغيلها بالتعاون مع المعهد الكوري لمعلومات البراءات. وتكملها منصة البيانات المفتوحة KIPRISPlus، التي تضم 124 مجموعة بيانات بنحو 1.37 مليار سجل للملكية الفكرية. وفي 8 ديسمبر 2026، عُرضت في اجتماع استشاري خطط تطوير لعام 2027 تشمل البحث بالصور عن العلامات التجارية والبحث عن العلامات التجارية الصينية، إلى جانب عروض توضيحية للمساعد المبسّط لمعلومات البراءات (Easy Patent Information Agent) وبوابة IPOP.
@@ -119,3 +121,6 @@ KIPRIS هي بوابة البحث العامة عبر الويب عن براءا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "KIPRIS." الإصدار b6f764de, 2026-12-08. https://mimirwiki.com/ar/wiki/kipris
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/kipris](https://mimirwiki.com/ar/wiki/kipris)

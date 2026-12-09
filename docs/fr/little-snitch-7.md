@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/little-snitch-7](https://mimirwiki.com/fr/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Publié par Objective Development le 7 décembre 2026, Little Snitch 7 (version 7.0, build 8100) est un pare-feu applicatif compatible avec macOS 15.4 à 27. Il ajoute aux alertes de connexion un assistant de recherche à la demande qui renseigne sur les destinations inconnues par l’intermédiaire d’un serveur proxy hébergé dans l’Union européenne. Le serveur interroge Anthropic en l’absence de réponse en cache. Un centre de contrôle interactif remplace l’ancien menu d’état.
@@ -118,3 +120,6 @@ Le centre de contrôle est une interface interactive entièrement repensée. Il 
 ## Citer cette page
 
 Mimirwiki. "Little Snitch 7." Version 66630f40, 2026-12-08. https://mimirwiki.com/fr/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/little-snitch-7](https://mimirwiki.com/fr/wiki/little-snitch-7)

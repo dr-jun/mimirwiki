@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/tirabrutinib](https://mimirwiki.com/zh/wiki/tirabrutinib)
+
 # 替拉布替尼
 
 > 替拉布替尼（商品名 Velexbru）是一种口服布鲁顿酪氨酸激酶（BTK）抑制剂，于2026年12月3日获美国 FDA 加速批准，用于治疗既往接受过至少一线治疗（其中包括以大剂量甲氨蝶呤为基础的方案）的成人原发性中枢神经系统淋巴瘤（PCNSL）患者。纳入47例患者的 PROSPECT A 部分试验中，总缓解率为68%，中位缓解持续时间为9.3个月。
@@ -129,3 +131,6 @@ FDA 批准的处方说明书列出的警告包括感染、严重皮肤不良反�
 ## 引用本页
 
 Mimirwiki. "替拉布替尼." 版本 599e76db, 2026-12-04. https://mimirwiki.com/zh/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/tirabrutinib](https://mimirwiki.com/zh/wiki/tirabrutinib)

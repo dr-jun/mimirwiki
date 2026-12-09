@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ko/wiki/korea-third-generation-new-towns)
+
 # 한국 3기 신도시
 
 > 한국 3기 신도시는 수도권 주택 공급을 목적으로 「공공주택특별법」에 따라 국토교통부와 LH가 조성하는 공공주택지구이다. 남양주 왕숙·왕숙2, 하남 교산, 인천 계양, 고양 창릉, 부천 대장 등이 주요 지구이며, 전체 공급계획과 블록별 본청약 모집공고, 실제 입주 일정은 단계별로 구분해 확인해야 한다.
@@ -124,3 +126,6 @@ LH청약플러스의 공급계획은 개략적인 예정 일정을 보여주며,
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 3기 신도시." 버전 76fce201, 2026-12-03. https://mimirwiki.com/ko/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ko/wiki/korea-third-generation-new-towns)

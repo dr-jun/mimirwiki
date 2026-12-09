@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/flung-8b](https://mimirwiki.com/zh/wiki/flung-8b)
+
 # FLUNG 8B
 
 > FLUNG 8B 是 Black Forest Labs 使用约 1 万亿个开源文本词元从头训练的开放权重语言流模型，于 2026 年 12 月 3 日按 CC-BY-NC-4.0 许可发布。自回归模型每次前向传播生成 1 个词元，FLUNG 8B 则对含 128 个词元的块进行并行去噪。在开发者基准测试中，该模型每次前向传播生成 2 至 4 个词元，启用提前停止后最高可达 6.5 个。
@@ -117,3 +119,6 @@ Black Forest Labs 于 2026 年 12 月 3 日至 4 日在 Hugging Face（`black-fo
 ## 引用本页
 
 Mimirwiki. "FLUNG 8B." 版本 579c8a0e, 2026-12-08. https://mimirwiki.com/zh/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/flung-8b](https://mimirwiki.com/zh/wiki/flung-8b)

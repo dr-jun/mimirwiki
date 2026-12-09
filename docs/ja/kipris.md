@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kipris
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/kipris](https://mimirwiki.com/ja/wiki/kipris)
+
 # KIPRIS
 
 > KIPRISは、韓国の知的財産処が所管し、韓国特許情報院が運営する公的な知的財産検索ポータルである。関連するオープンデータ基盤のKIPRISPlusは、124種類、約13億7,000万件の知的財産データを提供する。2026年12月8日の公開諮問会議では、商標画像検索や中国の商標検索を含む2027年の機能改善計画が示され、Easy Patent Information AgentとIPOPの実演が行われた。
@@ -119,3 +121,6 @@ IPOP（知的財産ワンストップポータル）は、複数の機関に分�
 ## このページを引用する
 
 Mimirwiki. "KIPRIS." 版 869c36c9, 2026-12-08. https://mimirwiki.com/ja/wiki/kipris
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/kipris](https://mimirwiki.com/ja/wiki/kipris)

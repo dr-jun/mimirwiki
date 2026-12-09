@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wi-fi-7
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/wi-fi-7](https://mimirwiki.com/fr/wiki/wi-fi-7)
+
 # Wi-Fi 7 (IEEE 802.11be)
 
 > Le Wi-Fi 7 (IEEE 802.11be) est une génération de réseau local sans fil dotée d'une largeur de canal de 320 MHz, d'un fonctionnement multi-liens sur plusieurs bandes de fréquences et d'une sécurité renforcée. Le 26 novembre 2026, le ministère sud-coréen des Sciences et des TIC a annoncé l'achèvement de la mise à niveau vers le Wi-Fi 7 de 32 847 bus urbains et métropolitains, portant les données mensuelles par bus à 330 Go et le débit minimum garanti à 100 Mbit/s.
@@ -122,3 +124,6 @@ Selon l'annonce du MSIT du 26 novembre 2026, 32 847 bus urbains et métropolitai
 ## Citer cette page
 
 Mimirwiki. "Wi-Fi 7 (IEEE 802.11be)." Version e9109e85, 2026-11-27. https://mimirwiki.com/fr/wiki/wi-fi-7
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/wi-fi-7](https://mimirwiki.com/fr/wiki/wi-fi-7)

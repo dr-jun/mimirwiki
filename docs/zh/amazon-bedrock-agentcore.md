@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/zh/wiki/amazon-bedrock-agentcore)
+
 # Amazon Bedrock AgentCore
 
 > Amazon Bedrock AgentCore 是 AWS 托管平台，为 AI 智能体提供运行时执行、策略执行、可观测性和评估功能。2026 年 11 月 12 日，AWS 将新一代运行时设为默认。12 月 1 日，AWS 在 re:Invent 2026 上宣布支持查看单个智能体和智能体集群的成本，降低评估成本，并在 AgentCore Policy 中集成第三方防护机制。根据 AWS 定价文档，AgentCore 运行相关功能与基础模型推理分别计费。
@@ -115,3 +117,6 @@ AWS 于 2026 年 11 月 12 日宣布，新一代 AgentCore 运行时已成为默
 ## 引用本页
 
 Mimirwiki. "Amazon Bedrock AgentCore." 版本 c3bbdf95, 2026-12-05. https://mimirwiki.com/zh/wiki/amazon-bedrock-agentcore
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/zh/wiki/amazon-bedrock-agentcore)

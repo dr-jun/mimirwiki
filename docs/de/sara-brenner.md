@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/sara-brenner](https://mimirwiki.com/de/wiki/sara-brenner)
+
 # Sara Brenner
 
 > Sara Brenner, M.D., M.P.H., ist Ärztin für Präventivmedizin und erste stellvertretende Leiterin der FDA. Mit Stand vom 7. Dezember 2026 führt die FDA sie als kommissarische Leiterin. Dieses Amt hatte sie bereits vom 24. Januar bis zum 26. März 2025 inne. Sie bekleidete leitende gesundheitspolitische Positionen bei der FDA, im US-Gesundheitsministerium, im Weißen Haus und im Hochschulwesen.
@@ -123,3 +125,6 @@ Die kommissarische Leitung nimmt die Leitungsaufgaben der FDA vorübergehend wah
 ## Diese Seite zitieren
 
 Mimirwiki. "Sara Brenner." Version 9ea60a86, 2026-12-08. https://mimirwiki.com/de/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/sara-brenner](https://mimirwiki.com/de/wiki/sara-brenner)

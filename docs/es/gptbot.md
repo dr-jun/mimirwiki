@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/gptbot](https://mimirwiki.com/es/wiki/gptbot)
+
 # GPTBot
 
 > A finales de 2026, GPTBot se identifica mediante el token de agente de usuario GPTBot/1.4 (+https://openai.com/gptbot) y publica sus prefijos IPv4 de salida verificables en openai.com/gptbot.json (18 bloques CIDR a fecha de 22 de septiembre de 2026). Los operadores de sitios web pueden bloquear de forma independiente el rastreo para entrenamiento de modelos mediante robots.txt (RFC 9309) desautorizando a GPTBot y permitiendo a OAI-SearchBot (39 bloques IPv4) para mantener su visibilidad en los resultados de búsqueda de ChatGPT, junto con los estándares emergentes IETF AI Preferences (aipref) y las firmas criptográficas de Web Bot Auth.
@@ -142,3 +144,6 @@ El cumplimiento de robots.txt por parte de GPTBot se rige por IETF RFC 9309 (Pro
 ## Citar esta página
 
 Mimirwiki. "GPTBot." Versión 7fde1535, 2026-11-24. https://mimirwiki.com/es/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/gptbot](https://mimirwiki.com/es/wiki/gptbot)

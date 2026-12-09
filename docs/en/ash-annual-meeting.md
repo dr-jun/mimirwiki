@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ash-annual-meeting](https://mimirwiki.com/wiki/ash-annual-meeting)
+
 # ASH Annual Meeting
 
 > The ASH Annual Meeting is the world's premier annual conference in classical and malignant hematology, typically reviewing over 8,000 submissions and accepting more than 5,000 oral and poster abstracts. The 68th ASH Annual Meeting is scheduled for December 12-15, 2026 in New Orleans and virtually. Regular abstracts were posted November 4, 2026, late-breaking abstracts are scheduled for online release on December 7, 2026 (9:00 a.m. ET), and conference abstracts remain preliminary relative to full peer-reviewed journal articles.
@@ -129,3 +131,6 @@ No. ASH presentations report investigational and clinical research findings; reg
 ## Cite this page
 
 Mimirwiki. "ASH Annual Meeting." Version 6eb24e85, 2026-12-06. https://mimirwiki.com/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ash-annual-meeting](https://mimirwiki.com/wiki/ash-annual-meeting)

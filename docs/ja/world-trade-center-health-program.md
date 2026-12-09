@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/world-trade-center-health-program](https://mimirwiki.com/ja/wiki/world-trade-center-health-program)
+
 # 世界貿易センター健康プログラム
 
 > 世界貿易センター健康プログラムは、2010年ジェームズ・ザドロガ9・11健康補償法第I編に基づいて設立された米国の連邦保健プログラムで、連邦規則集第42編第88部（42 CFR Part 88）の適用を受ける。米国保健福祉省（HHS）と米国疾病予防管理センター（CDC）の下で運営され、WTC関連健康障害リストに掲載された健康障害について、健康モニタリングと治療を提供する。2026年12月4日、プログラム管理者は、証拠が不十分として自己免疫疾患の追加を求める14件の申立てを退ける告示を連邦官報に掲載した。
@@ -125,3 +127,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "世界貿易センター健康プログラム." 版 99a469ff, 2026-12-05. https://mimirwiki.com/ja/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/world-trade-center-health-program](https://mimirwiki.com/ja/wiki/world-trade-center-health-program)

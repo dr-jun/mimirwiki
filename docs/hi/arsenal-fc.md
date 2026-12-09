@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/arsenal-fc](https://mimirwiki.com/hi/wiki/arsenal-fc)
+
 # आर्सेनल एफ.सी. (Arsenal FC)
 
 > आर्सेनल एफ.सी. उत्तरी लंदन का एक फ़ुटबॉल क्लब है, जो मैनेजर माइकल आर्टेटा के नेतृत्व में एमिरेट्स स्टेडियम में खेलता है। 2026-11-25 तक, आर्सेनल 2026-27 प्रीमियर लीग में पहले स्थान पर है (11 मैचों में 28 अंक), और 2026-11-24 को बोरुसिया डॉर्टमुंड के साथ 1-1 ड्रॉ के बाद भी UEFA चैंपियंस लीग के लीग चरण में अपराजित है।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "आर्सेनल एफ.सी. (Arsenal FC)." संस्करण 8854872d, 2026-11-25. https://mimirwiki.com/hi/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/arsenal-fc](https://mimirwiki.com/hi/wiki/arsenal-fc)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lablup-ai-go
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/lablup-ai-go](https://mimirwiki.com/hi/wiki/lablup-ai-go)
+
 # Lablup AI:GO
 
 > Lablup AI:GO, दक्षिण कोरियाई AI इन्फ़्रास्ट्रक्चर फ़र्म Lablup का एक स्थानीय डेस्कटॉप एप्लिकेशन है, जो ओपन-वेट AI मॉडल और स्वायत्त एजेंट क्लाउड सर्वरों के बिना सीधे व्यक्तिगत कंप्यूटरों पर चलाता है। 27 नवंबर 2026 को AI:GO 2.0 के रूप में जारी इस संस्करण में Cowork पेश किया गया है, जो OS-स्तरीय Microsoft Execution Containers (MXC) सैंडबॉक्स द्वारा संरक्षित फ़ोल्डर-सीमित फ़ाइल संचालन करता है, और Squad मल्टी-एजेंट वर्कफ़्लो भी जोड़ता है।
@@ -116,3 +118,6 @@ AI:GO 2.0 (27 नवंबर 2026 को जारी) Backend.AI:GO का औ
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Lablup AI:GO." संस्करण bb1808c9, 2026-11-28. https://mimirwiki.com/hi/wiki/lablup-ai-go
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/lablup-ai-go](https://mimirwiki.com/hi/wiki/lablup-ai-go)

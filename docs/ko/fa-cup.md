@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fa-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fa-cup](https://mimirwiki.com/ko/wiki/fa-cup)
+
 # FA컵
 
 > FA컵은 잉글랜드축구협회가 주관하는 다단계 토너먼트 축구 대회로, 6개 예선 라운드와 웸블리 스타디움 결승까지 이어지는 8개 본선 라운드로 구성된다. 프리미어리그와 EFL 챔피언십 구단은 본선 3라운드에서 합류한다. 2026-27시즌 본선 3라운드 32개 대진 추첨은 2026년 12월 7일 진행됐으며, 경기는 2027년 1월 9일 주말 전후, 결승은 2027년 5월 22일로 예정돼 있다.
@@ -133,3 +135,6 @@ FA컵은 잉글랜드축구협회가 하부 아마추어·세미프로 리그부
 ## 이 문서 인용하기
 
 Mimirwiki. "FA컵." 버전 2c4dab72, 2026-12-08. https://mimirwiki.com/ko/wiki/fa-cup
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fa-cup](https://mimirwiki.com/ko/wiki/fa-cup)

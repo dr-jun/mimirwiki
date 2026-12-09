@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund)
+
 # صندوق استقرار سوق الأسهم في كوريا الجنوبية
 
 > تدير الصندوق لجنة مستقلة لإدارة الاستثمار، ويُموَّل بطلب سداد الالتزامات الرأسمالية. بلغت الالتزامات 10.76 تريليون وون كوري عام 2020، وجرت الاستعدادات لإعادة تفعيله عام 2022 من دون تنفيذ عمليات شراء للأسهم. ومع اشتداد تقلبات السوق، أقرت اللجنة طلب سداد الالتزامات في 29 نوفمبر 2026. وبدأت المؤسسات المساهمة السداد نقدًا في 30 نوفمبر، واتفقت مع لجنة الخدمات المالية على زيادة حجم الصندوق.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "صندوق استقرار سوق الأسهم في كوريا الجنوبية." الإصدار a938cece, 2026-11-30. https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund)

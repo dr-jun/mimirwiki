@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/atmospheric-river](https://mimirwiki.com/zh/wiki/atmospheric-river)
+
 # 大气河
 
 > 大气河（AR）是将集中水汽从热带输送至较高纬度的狭长大气通道。其平均水汽输送量折算成液态水后，相当于密西西比河的平均流量，强大气河可达其15倍。登陆后可带来补充水资源的雨雪，也可能引发严重洪水。
@@ -123,3 +125,6 @@ NOAA使用GOES和JPSS卫星追踪海洋上空的水汽带，并通过7座长期�
 ## 引用本页
 
 Mimirwiki. "大气河." 版本 ebfcfff2, 2026-12-03. https://mimirwiki.com/zh/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/atmospheric-river](https://mimirwiki.com/zh/wiki/atmospheric-river)

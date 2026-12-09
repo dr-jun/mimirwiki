@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/1password
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/1password](https://mimirwiki.com/ar/wiki/1password)
+
 # 1Password
 
 > 1Password مدير كلمات مرور مشفّر يعتمد نموذج المفتاحين. أعلنت الشركة في 25 نوفمبر 2026 أنها رصدت في 19 نوفمبر 2026 اختراقاً عبر حساب GitHub مؤسسي لأحد الموظفين، وأن المهاجم نسخ أسماء وعناوين بريد لتسجيل الدخول ومعرّفات ومفاتيح عامة لمجموعة فرعية من العملاء، بينما بقيت محتويات الخزائن المشفّرة ومفاتيح فك التشفير سليمة.
@@ -110,3 +112,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "1Password." الإصدار 1915cfff, 2026-11-26. https://mimirwiki.com/ar/wiki/1password
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/1password](https://mimirwiki.com/ar/wiki/1password)

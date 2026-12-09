@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/rba-cash-rate-target](https://mimirwiki.com/ru/wiki/rba-cash-rate-target)
+
 # Целевая ставка овернайт Резервного банка Австралии
 
 > Целевая ставка овернайт является основным инструментом денежно-кредитной политики Австралии. Совет РБА устанавливает её восемь раз в год, чтобы удерживать рост потребительских цен в пределах 2–3 % и поддерживать полную занятость. 8 декабря 2026 года Совет единогласно сохранил ставку на уровне 4,85 %, сославшись на инфляционное давление в широком спектре товаров и услуг и на риск усиления инфляции из-за цен на топливо и роста внутренних издержек.
@@ -123,3 +125,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Целевая ставка овернайт Резервного банка Австралии." Версия d532cb2f, 2026-12-08. https://mimirwiki.com/ru/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/rba-cash-rate-target](https://mimirwiki.com/ru/wiki/rba-cash-rate-target)

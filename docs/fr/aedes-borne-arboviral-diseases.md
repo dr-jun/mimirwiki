@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/fr/wiki/aedes-borne-arboviral-diseases)
+
 # Arboviroses transmises par les moustiques Aedes
 
 > Les principales arboviroses transmises par les moustiques Aedes sont la dengue, le chikungunya et la maladie à virus Zika. Le 3 décembre 2026, l’OMS a jugé modéré le risque mondial pour la santé publique. De janvier à septembre 2026, elle a recensé environ 2,5 millions de cas de dengue (1 503 décès) et 327 086 cas de chikungunya (98 décès), tandis que la transmission du virus Zika est restée faible.
@@ -129,3 +131,6 @@ Si le virus Zika n’a provoqué aucune flambée majeure dans le monde en 2026, 
 ## Citer cette page
 
 Mimirwiki. "Arboviroses transmises par les moustiques Aedes." Version 8db6388f, 2026-12-04. https://mimirwiki.com/fr/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/fr/wiki/aedes-borne-arboviral-diseases)

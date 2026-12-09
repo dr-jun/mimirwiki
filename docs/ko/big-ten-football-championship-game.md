@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/big-ten-football-championship-game](https://mimirwiki.com/ko/wiki/big-ten-football-championship-game)
+
 # 빅텐 풋볼 챔피언십 경기 (Big Ten Football Championship Game)
 
 > 빅텐 풋볼 챔피언십 경기는 2011년부터 인디애나폴리스 루커스 오일 스타디움에서 열려 온 빅텐 콘퍼런스 우승 결정전이다. 대학 미식축구 플레이오프(CFP) 확대에 따라 2026년 12월 5일 1위 인디애나 대 2위 UCLA 경기가 제16회이자 마지막 대회로 개최되며, 승자는 트로피와 CFP 자동 진출권을 획득한다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "빅텐 풋볼 챔피언십 경기 (Big Ten Football Championship Game)." 버전 e715c01f, 2026-12-04. https://mimirwiki.com/ko/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/big-ten-football-championship-game](https://mimirwiki.com/ko/wiki/big-ten-football-championship-game)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/openai-codex
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/openai-codex](https://mimirwiki.com/ar/wiki/openai-codex)
+
 # OpenAI Codex
 
 > OpenAI Codex مجموعة وكلاء من OpenAI لهندسة البرمجيات، تشمل أداة سطر الأوامر Codex CLI وتطبيق ChatGPT لسطح المكتب وسير العمل في بيئات التطوير المتكاملة ومساحات العمل البعيدة في Codex Cloud. أُطلقت في مايو 2025 وأصبحت متاحة للجميع في أكتوبر 2025. تتيح تفويض مهام البرمجة وتصحيح الأخطاء وطلبات السحب إلى بيئات معزولة، واختبار التطبيقات أثناء تشغيلها باستخدام المتصفح ولوحة سطح المكتب في السحابة دون إعداد Playwright محليًا.
@@ -130,3 +132,6 @@ OpenAI Codex مجموعة من أدوات الوكلاء المعتمدة على
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "OpenAI Codex." الإصدار 63f815b3, 2026-12-03. https://mimirwiki.com/ar/wiki/openai-codex
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/openai-codex](https://mimirwiki.com/ar/wiki/openai-codex)

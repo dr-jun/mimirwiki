@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sitemaps
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/sitemaps](https://mimirwiki.com/ru/wiki/sitemaps)
+
 # Sitemaps
 
 > Sitemaps  -  протокол на основе XML, поддерживаемый Google, Yahoo и Microsoft. Он позволяет передавать поисковым системам список URL, доступных для сканирования, и их метаданные. По состоянию на 23 ноября 2026 года версия 0.9 допускает до 50 000 записей и до 50 МБ без сжатия на файл карты сайта или её индекса, поддерживает RSS, Atom, текстовые файлы и расширения. Карта сайта помогает обнаруживать URL, а решение об индексировании принимает поисковая система.
@@ -199,3 +201,6 @@ Google указывает, что не отдаёт предпочтения н�
 ## Цитировать эту страницу
 
 Mimirwiki. "Sitemaps." Версия ffa2941c, 2026-11-23. https://mimirwiki.com/ru/wiki/sitemaps
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/sitemaps](https://mimirwiki.com/ru/wiki/sitemaps)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/greg-abel](https://mimirwiki.com/ru/wiki/greg-abel)
+
 # Грег Абель
 
 > Грег Абель (Грегори Э. Абель) возглавляет Berkshire Hathaway Inc. с 1 января 2026 года, когда он сменил Уоррена Э. Баффетта на посту генерального директора. Абель входит в совет директоров с 2018 года и ранее руководил Berkshire Hathaway Energy. Он отвечает за операционную деятельность и ключевые решения по распределению капитала. После завершения смены руководства в сентябре 2026 года пост неисполнительного председателя совета директоров занимает Говард Г. Баффетт.
@@ -134,3 +136,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Грег Абель." Версия ded63197, 2026-12-03. https://mimirwiki.com/ru/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/greg-abel](https://mimirwiki.com/ru/wiki/greg-abel)

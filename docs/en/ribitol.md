@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ribitol](https://mimirwiki.com/wiki/ribitol)
+
 # Ribitol (Welgemda)
 
 > Ribitol (brand name Welgemda) is an oral solution developed by BridgeBio Pharma and approved by the U.S. FDA on November 23, 2026, as the first treatment for limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9). Approved for adult and pediatric patients weighing at least 30 kg, Welgemda demonstrated 12-month benefits over placebo on 100-meter timed-test velocity and forced vital capacity in the Phase 3 FORTIFY trial.
@@ -119,3 +121,6 @@ No. FDA approval was based on the 12-month interim analysis of FORTIFY, and long
 ## Cite this page
 
 Mimirwiki. "Ribitol (Welgemda)." Version 1e8f1fa9, 2026-11-27. https://mimirwiki.com/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ribitol](https://mimirwiki.com/wiki/ribitol)

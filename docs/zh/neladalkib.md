@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neladalkib
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/neladalkib](https://mimirwiki.com/zh/wiki/neladalkib)
+
 # Neladalkib（Nelkarmi）
 
 > 2026 年 11 月 17 日，美国食品药品监督管理局（FDA）加速批准 Nelkarmi（neladalkib，NDA 220936），推荐剂量为 150 mg 每日一次口服，用于治疗既往曾接受过仅含阿来替尼的 1 线 ALK TKI 治疗，或曾接受过至少 2 线 ALK TKI 及含铂化疗的局部晚期或转移性 ALK 阳性非小细胞肺癌（NSCLC）成人患者。基于 1/2 期 ALKOVE-1 试验（NCT05384626），neladalkib 在阿来替尼经治队列（N=67）中实现 49% 的确认客观缓解率（ORR；颅内 ORR 为 55%），在至少 2 线 ALK TKI 加含铂化疗经治队列（N=155）中实现 32% 的 ORR（颅内 ORR 为 26%），且两个队列中均有超过半数缓解者的缓解持续时间不少于 12 个月。
@@ -141,3 +143,6 @@ Nelkarmi（neladalkib / NVL-655）由 Nuvalent, Inc. 发现并研发，该公司
 ## 引用本页
 
 Mimirwiki. "Neladalkib（Nelkarmi）." 版本 a6649fb1, 2026-11-23. https://mimirwiki.com/zh/wiki/neladalkib
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/neladalkib](https://mimirwiki.com/zh/wiki/neladalkib)

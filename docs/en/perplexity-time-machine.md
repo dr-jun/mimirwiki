@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/perplexity-time-machine](https://mimirwiki.com/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > By passing an RFC 3339 `snapshot_as_of` timestamp (up to 365 days in the past, never in the future) to `POST /search` and `POST /v1/context`, developers can run leakage-free historical web searches and read the corresponding saved page snapshots. On usage Tiers 1 to 5, Time Machine has a separate quota of 50 total requests per API.
@@ -113,3 +115,6 @@ In the Search API, pages that cannot be shown as of the cutoff are omitted (whic
 ## Cite this page
 
 Mimirwiki. "Perplexity Time Machine." Version 42e4d9e3, 2026-11-30. https://mimirwiki.com/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/wiki/perplexity-time-machine](https://mimirwiki.com/wiki/perplexity-time-machine)

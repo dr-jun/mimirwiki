@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/small-business-saturday
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/small-business-saturday](https://mimirwiki.com/zh/wiki/small-business-saturday)
+
 # 小企业星期六
 
 > 小企业星期六是美国每年在感恩节后星期六举行的购物活动，2026年为11月28日，旨在鼓励消费者支持独立本地商家。该活动由美国运通于2010年发起，自2011年起由美国小企业管理局共同主办，位于黑色星期五与网络星期一之间，是感恩节假期购物周末的一部分。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "小企业星期六." 版本 07e73fdc, 2026-11-28. https://mimirwiki.com/zh/wiki/small-business-saturday
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/small-business-saturday](https://mimirwiki.com/zh/wiki/small-business-saturday)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/youtube-ai-music-policy](https://mimirwiki.com/de/wiki/youtube-ai-music-policy)
+
 # YouTube-Richtlinie zu KI-Musik
 
 > Die Richtlinie regelt die Kennzeichnung von Titeln, die überwiegend mit generativer KI erstellt wurden, die Vergütung aus Musikabonnements und die freiwillige Teilnahme an der Erkennung nachgeahmter Gesangsstimmen. Am 14. Oktober 2026 begann YouTube mit der Einführung von KI-Kennzeichnungen im Musikplayer. Am 4. Dezember 2026 kündigte YouTube an, vollständig KI-generierte Titel schrittweise von Auszahlungen aus Musikabonnements auszuschließen, die Erkennung nachgeahmter Gesangsstimmen einzuführen und von Menschen geschaffene Musik in Empfehlungen zu bevorzugen.
@@ -121,3 +123,6 @@ YouTubes Ankündigung vom 4. Dezember 2026 bezog sich ausdrücklich auf Auszahlu
 ## Diese Seite zitieren
 
 Mimirwiki. "YouTube-Richtlinie zu KI-Musik." Version 2585c104, 2026-12-06. https://mimirwiki.com/de/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/youtube-ai-music-policy](https://mimirwiki.com/de/wiki/youtube-ai-music-policy)

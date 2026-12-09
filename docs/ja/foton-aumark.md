@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foton-aumark
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/foton-aumark](https://mimirwiki.com/ja/wiki/foton-aumark)
+
 # Foton Aumark
 
 > Foton Aumarkは中国の北汽福田汽車の小型商用トラックで、カミンズ製エンジンを搭載するディーゼル車（Aumark Sなど）と電気トラックのeAUMARKがある。2026年12月7日、同社はインドネシアで農業物流向けに1万台超を納入したと発表し、これとは別に現地組立、販売店開設、電動商用車事業の拡大に関する計画も明らかにした。
@@ -124,3 +126,6 @@ PT Indomobil Global Transportasiは、2024年1月に締結されたIndomobil Gro
 ## このページを引用する
 
 Mimirwiki. "Foton Aumark." 版 57ddebc4, 2026-12-07. https://mimirwiki.com/ja/wiki/foton-aumark
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/foton-aumark](https://mimirwiki.com/ja/wiki/foton-aumark)

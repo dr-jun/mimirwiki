@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/qcd-instanton](https://mimirwiki.com/hi/wiki/qcd-instanton)
+
 # QCD इंस्टैंटन
 
 > मानक मॉडल में QCD इंस्टैंटन प्रबल बल के निर्वात के टोपोलॉजी की दृष्टि से भिन्न विन्यासों के बीच क्वांटम टनलिंग को दर्शाता है। इससे क्वार्कों की काइरैलिटी उलटती है, जबकि पदार्थ की कुल मात्रा नहीं बदलती। CERN के ATLAS सहयोग ने 17 नवंबर 2026 को जारी और 1 दिसंबर 2026 को संशोधित प्रीप्रिंट (arXiv:2611.22092) में LHC की पहली ऐसी खोज के परिणाम बताए। कम ल्यूमिनोसिटी वाले 13 TeV प्रोटॉन–प्रोटॉन टक्करों के 1.6 nb^-1 डेटा में समदैशिक घटनाओं की 3.5 सिग्मा की अधिकता मिली। परिणाम की पुष्टि अभी बाकी है।
@@ -121,3 +123,6 @@ QCD इंस्टैंटन क्वार्कों की काइर�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "QCD इंस्टैंटन." संस्करण 7867b984, 2026-12-08. https://mimirwiki.com/hi/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/qcd-instanton](https://mimirwiki.com/hi/wiki/qcd-instanton)

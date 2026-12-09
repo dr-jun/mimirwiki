@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate)
+
 # 日本銀行の政策金利
 
 > 2024年3月に10年以上続いた大規模な金融緩和の枠組みを終了した後、日本銀行は政策金利を段階的に引き上げ、2026年11月30日時点で1.25%程度としています。2026年11月30日に名古屋で行った講演で、植田和男総裁は金融環境は依然として緩和的であり、経済・物価情勢に応じて政策金利の引き上げと金融緩和度合いの調整を続ける方針を示しました。次の金融政策決定会合は2026年12月17日から18日に予定されており、実際の政策決定は総裁の発言、市場の予想、国債買入れの予定とは区別されます。
@@ -123,3 +125,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "日本銀行の政策金利." 版 5ae1a6ec, 2026-12-02. https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate)

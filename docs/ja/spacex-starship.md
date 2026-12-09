@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/spacex-starship](https://mimirwiki.com/ja/wiki/spacex-starship)
+
 # SpaceX スターシップ（SpaceX Starship）
 
 > 2026年11月13日から14日にかけて、SpaceXは米国テキサス州ボカチカのスターベース（Starbase）第2発射台（Pad 2）から、改良型のスターシップ V3（ブースター22および「Don't Panic」と記されたシップ42）による第15回統合飛行試験（IFT-15）を実施した。離陸推力1,800万ポンド超を発生するラプター3エンジン33基で打ち上げられたIFT-15は、22時間のミッション中にスターリンク V3（Starlink V3）衛星26機を投入し、地球を14周回したのち、2026年11月14日21:20:02 UTC（米国東部標準時午後4時20分）に軌道飛行後のスターシップ第2段を史上初めて発射塔の「チョップスティックス（箸）」アームで捕獲することに成功した。一方、ブースター22は燃料低下警報および誘導・航法・制御（GNC）の中止判断により、メキシコ湾沖合への着水へと自律的に進路を変更した。
@@ -130,3 +132,6 @@ SpaceXは現在、テキサス州ボカチカのスターベース施設（第2�
 ## このページを引用する
 
 Mimirwiki. "SpaceX スターシップ（SpaceX Starship）." 版 7037a682, 2026-11-23. https://mimirwiki.com/ja/wiki/spacex-starship
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/spacex-starship](https://mimirwiki.com/ja/wiki/spacex-starship)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/glm-5-4](https://mimirwiki.com/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4 is Z.ai's flagship multimodal language model for software development, reasoning, and agentic tasks. Built on a Loop Transformer architecture that runs 28 shared GLM-5 layers across two passes, it supports a 1M-token context window, 128K output tokens, and native vision input. As of December 3, 2026, it is available via Z.ai's API, ZCode, AutoClaw, Vercel AI Gateway, and Mistral Cloud.
@@ -122,3 +124,6 @@ While Mistral Cloud describes its catalog as hosting Mistral models and select t
 ## Cite this page
 
 Mimirwiki. "GLM-5.4." Version 33bb1974, 2026-12-03. https://mimirwiki.com/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/wiki/glm-5-4](https://mimirwiki.com/wiki/glm-5-4)

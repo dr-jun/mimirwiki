@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/supermoon](https://mimirwiki.com/it/wiki/supermoon)
+
 # Superluna
 
 > Una superluna si verifica quando una luna piena coincide con il perigeo, facendo apparire la Luna fino al 14 percento più grande e al 30 percento più luminosa della luna piena più debole dell'anno, all'apogeo. La NASA indica la superluna di novembre 2026 il 2026-11-24 alle 14:54 UTC e la successiva il 2026-12-24 alle 01:28 UTC.
@@ -112,3 +114,6 @@ Secondo timeanddate.com, le fonti tradizionali associano la luna piena di novemb
 ## Cita questa pagina
 
 Mimirwiki. "Superluna." Versione 6558dc96, 2026-11-25. https://mimirwiki.com/it/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/supermoon](https://mimirwiki.com/it/wiki/supermoon)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ja/wiki/pablo-hernandez-de-cos)
+
 # パブロ・エルナンデス・デ・コス
 
 > パブロ・エルナンデス・デ・コスはスペインの中央銀行家で、2025年7月から国際決済銀行(BIS)の総支配人を務めています。2018年から2024年まではスペイン銀行総裁でした。2026年11月26日、ユーロ圏加盟国は彼をクリスティーヌ・ラガルドの後任となる次期欧州中央銀行(ECB)総裁として推薦することで合意しました。
@@ -122,3 +124,6 @@ ECB理事会の理事は、欧州理事会が特定多数決により正式に�
 ## このページを引用する
 
 Mimirwiki. "パブロ・エルナンデス・デ・コス." 版 477c624a, 2026-11-27. https://mimirwiki.com/ja/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ja/wiki/pablo-hernandez-de-cos)

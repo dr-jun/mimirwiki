@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/analog-devices](https://mimirwiki.com/pt/wiki/analog-devices)
+
 # Analog Devices
 
 > A Analog Devices (ADI) divulgou em 24 de novembro de 2026 receita recorde de US$ 4,37 bilhões no 4T FY26 (+42% a/a) e de US$ 15,2 bilhões no ano fiscal de 2026 (+38%), impulsionada pela demanda de Data Center e Industrial. Para o 1T FY27, projetou receita de US$ 4,4 bilhões (+/- US$ 150 milhões) e LPA ajustado de US$ 3,82 (+/- US$ 0,20).
@@ -111,3 +113,6 @@ No ano fiscal de 2026, a Analog Devices gerou US$ 6,2 bilhões em fluxo de caixa
 ## Citar esta página
 
 Mimirwiki. "Analog Devices." Versão cd328eef, 2026-11-26. https://mimirwiki.com/pt/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/analog-devices](https://mimirwiki.com/pt/wiki/analog-devices)

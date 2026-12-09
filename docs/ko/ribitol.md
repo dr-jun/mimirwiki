@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ribitol](https://mimirwiki.com/ko/wiki/ribitol)
+
 # 리비톨 (웰젬다, Ribitol / Welgemda)
 
 > 리비톨(상품명 웰젬다)은 브리지바이오 파마가 개발해 2026년 11월 23일 미국 FDA가 체중 30kg 이상 LGMD2I/R9 성인·소아 환자 치료제로 최초 승인한 경구 약물이다. 제3상 FORTIFY 임상 12개월 중간분석에서 위약 대비 100미터 보행 속도와 노력성 폐활량 개선을 입증했다.
@@ -119,3 +121,6 @@ FDA는 이번 승인과 함께 브리지바이오에 희귀소아질환 우선�
 ## 이 문서 인용하기
 
 Mimirwiki. "리비톨 (웰젬다, Ribitol / Welgemda)." 버전 0faf943f, 2026-11-27. https://mimirwiki.com/ko/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ribitol](https://mimirwiki.com/ko/wiki/ribitol)

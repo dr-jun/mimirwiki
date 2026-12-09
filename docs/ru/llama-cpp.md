@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/llama-cpp](https://mimirwiki.com/ru/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp это открытый движок инференса на C/C++, который поддерживает ggml-org и позволяет локально запускать большие языковые модели на потребительском и рабочем оборудовании. 26 ноября 2026 года ggml-org выпустила на Hugging Face панель бенчмарков AMD Ryzen и Radeon, которая измеряет PP512 (обработка промпта) и TG128 (генерация токенов) отдельно, начиная с нулевой глубины контекста, для разных моделей, сборок и квантизаций.
@@ -116,3 +118,6 @@ llama.cpp это открытый движок инференса на C/C++, к
 ## Цитировать эту страницу
 
 Mimirwiki. "llama.cpp." Версия 076f3fc1, 2026-11-28. https://mimirwiki.com/ru/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/llama-cpp](https://mimirwiki.com/ru/wiki/llama-cpp)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/kroger](https://mimirwiki.com/ru/wiki/kroger)
+
 # The Kroger Co.
 
 > The Kroger Co. (NYSE: KR)  -  американская продуктовая розничная компания из Цинциннати, управляющая более чем 2 700 магазинами, 2 270 аптеками, более чем 1 700 АЗС и 32 предприятиями пищевой промышленности. 3 декабря 2026 года Kroger сообщила, что по итогам третьего квартала 2026 финансового года скорректированная прибыль на акцию (EPS) составила 1,23 долл. США (+17% год к году), а сопоставимые продажи без учёта топлива выросли на 0,1%. Компания утвердила новый выкуп акций на сумму до 2 млрд долл. США и повысила прогноз скорректированной EPS на 2026 финансовый год до 5,20–5,35 долл. США.
@@ -125,3 +127,6 @@ Kroger повысила годовой прогноз скорректирова
 ## Цитировать эту страницу
 
 Mimirwiki. "The Kroger Co.." Версия e9bc8760, 2026-12-03. https://mimirwiki.com/ru/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/kroger](https://mimirwiki.com/ru/wiki/kroger)

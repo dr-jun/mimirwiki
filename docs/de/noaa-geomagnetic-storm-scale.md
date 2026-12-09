@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/de/wiki/noaa-geomagnetic-storm-scale)
+
 # NOAA-Skala für geomagnetische Stürme
 
 > Die NOAA-Skala stuft Störungen des Erdmagnetfelds von G1 (gering, Kp 5) bis G5 (extrem, Kp 9) ein. Sie ergänzt die R-Skala für Funkausfälle und die S-Skala für solare Strahlungsstürme. Kp-Werte unter 5 liegen unterhalb der Sturmschwelle, auch wenn Medien über örtlich sichtbare Polarlichter in hohen Breiten berichten. Laut NOAA-SWPC-Bulletins vom 6. und 7. Dezember 2026 (UTC) erreichte der beobachtete planetare 3-Stunden-Kp am 4. und 5. Dezember jeweils 3,33 und am 6. Dezember 3,00. Bis zum 9. Dezember wurde kein Sturm der Stufe G1 oder höher erwartet.
@@ -125,3 +127,6 @@ Ja. Bei Kp 3 bis 4 können in hohen Breiten örtlich Polarlichter auftreten. Des
 ## Diese Seite zitieren
 
 Mimirwiki. "NOAA-Skala für geomagnetische Stürme." Version 4b681fe8, 2026-12-06. https://mimirwiki.com/de/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/de/wiki/noaa-geomagnetic-storm-scale)

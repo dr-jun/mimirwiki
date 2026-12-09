@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/adobe-digital-insights](https://mimirwiki.com/pt/wiki/adobe-digital-insights)
+
 # Adobe Digital Insights
 
 > Com base no Adobe Analytics, que abrange mais de 1 trilhão de visitas a sites de varejo nos EUA, 100 milhões de SKUs e 18 categorias de produtos, o Adobe Digital Insights acompanha os gastos diretos dos consumidores online nos EUA e a inflação online separadamente das vendas em lojas físicas. Em setembro de 2026, a Adobe previu US$ 275,1 bilhões em gastos online nos EUA no período de fim de ano, de 1º de novembro a 31 de dezembro de 2026 (+6,7% a/a), incluindo US$ 47,5 bilhões durante a Cyber Week, após os US$ 257,8 bilhões registrados na temporada de fim de ano de 2025.
@@ -123,3 +125,6 @@ A Adobe registrou US$ 257,8 bilhões em gastos online totais nos EUA na temporad
 ## Citar esta página
 
 Mimirwiki. "Adobe Digital Insights." Versão 7a5fa335, 2026-11-29. https://mimirwiki.com/pt/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/adobe-digital-insights](https://mimirwiki.com/pt/wiki/adobe-digital-insights)

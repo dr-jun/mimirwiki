@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/zh/wiki/canada-ai-compute-access-fund)
+
 # AI算力接入基金
 
 > 加拿大AI算力接入基金是由加拿大创新、科学和经济发展部管理的联邦计划，为开发AI产品的加拿大中小企业补贴云计算成本。2026年11月26日，该基金追加7亿加元，总额增至10亿加元。对于符合条件的算力支出，使用加拿大主权提供商最高可补贴80%，使用其他加拿大本土提供商最高可补贴50%。
@@ -116,3 +118,6 @@ AI算力接入基金是加拿大联邦资助计划，由加拿大创新、科学
 ## 引用本页
 
 Mimirwiki. "AI算力接入基金." 版本 e2b560f4, 2026-11-28. https://mimirwiki.com/zh/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/zh/wiki/canada-ai-compute-access-fund)

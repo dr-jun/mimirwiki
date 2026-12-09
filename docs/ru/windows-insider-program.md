@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/windows-insider-program](https://mimirwiki.com/ru/wiki/windows-insider-program)
+
 # Программа предварительной оценки Windows
 
 > Microsoft распространяет предварительные сборки Windows 11 через приложение «Параметры» по каналам Beta, Experimental, Release Preview и Experimental (Future Platforms). Сборки отслеживаются в Flight Hub на Microsoft Learn. Многие функции включаются поэтапно с помощью Controlled Feature Rollout и могут быть изменены или удалены до общедоступного выпуска. 4 декабря 2026 года Microsoft выпустила пять сборок для 26H2, 26H1 и Future Platforms, включая предварительную версию RDMA через USB4 для разработчиков.
@@ -123,3 +125,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Программа предварительной оценки Windows." Версия 126c0a51, 2026-12-06. https://mimirwiki.com/ru/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/windows-insider-program](https://mimirwiki.com/ru/wiki/windows-insider-program)

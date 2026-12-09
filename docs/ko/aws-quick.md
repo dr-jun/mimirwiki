@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-quick
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aws-quick](https://mimirwiki.com/ko/wiki/aws-quick)
+
 # AWS 퀵 (AWS Quick)
 
 > AWS 퀵(옛 Amazon Quick Suite, 2025-10-09 출시·2026-11-09 개명)은 검색·분석(AWS Quick Sight)·업무 자동화를 통합한 AWS 기업용 AI 업무 공간이다. 2026년 11월 30일 Quick Docs(12월 프리뷰), Quick Sheets·Quick Slides(2027년 1월 프리뷰), 선제적 에이전트 기능 및 HP AI PC 연동 계획이 발표됐다.
@@ -121,3 +123,6 @@ HIPAA 적격 및 FedRAMP·SOC 2·ISO 27001 인증을 보유하며, 고객 데이
 ## 이 문서 인용하기
 
 Mimirwiki. "AWS 퀵 (AWS Quick)." 버전 e50be93c, 2026-12-01. https://mimirwiki.com/ko/wiki/aws-quick
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aws-quick](https://mimirwiki.com/ko/wiki/aws-quick)

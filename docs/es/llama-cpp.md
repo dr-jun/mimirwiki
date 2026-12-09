@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/llama-cpp](https://mimirwiki.com/es/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp es un motor de inferencia de código abierto en C/C++, mantenido por ggml-org, para ejecutar modelos de lenguaje grandes de forma local en hardware de consumo y de estación de trabajo. El 26 de noviembre de 2026, ggml-org publicó en Hugging Face un panel de pruebas para AMD Ryzen y Radeon que mide por separado el procesamiento de prompts PP512 y la generación de tokens TG128, desde profundidad de contexto cero, para distintos modelos, compilaciones y cuantizaciones.
@@ -116,3 +118,6 @@ No. PP512 y TG128 miden el rendimiento de ejecución con configuraciones especí
 ## Citar esta página
 
 Mimirwiki. "llama.cpp." Versión 5e2f3cb3, 2026-11-28. https://mimirwiki.com/es/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/llama-cpp](https://mimirwiki.com/es/wiki/llama-cpp)

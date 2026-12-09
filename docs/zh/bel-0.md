@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/bel-0](https://mimirwiki.com/zh/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0 是 Belfort Labs 于 2026 年 11 月 30 日发布的研究预览版，使用具备 128 位安全性的全同态加密（FHE），在加密输入上运行 Meta 的 Llama 3.1 8B Instruct。据 Belfort 测量，使用 8 块 NVIDIA B200 GPU 时，首个词元耗时 4.8 秒，解码速度为每秒 1.7 个词元。预览版的提示词上限为 128 个词元，总上限为 513 个词元，采用共享秘密密钥，仅供测试数据使用，且不提供计算正确性证明。
@@ -116,3 +118,6 @@ Bel-0 是 Belfort Labs 于 2026 年 11 月 30 日发布的公开研究预览版�
 ## 引用本页
 
 Mimirwiki. "Bel-0." 版本 03ac8de3, 2026-12-01. https://mimirwiki.com/zh/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/bel-0](https://mimirwiki.com/zh/wiki/bel-0)

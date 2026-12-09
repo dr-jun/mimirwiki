@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/google-gemini](https://mimirwiki.com/ar/wiki/google-gemini)
+
 # غوغل جيميني (Google Gemini)
 
 > غوغل جيميني عائلة نماذج ذكاء اصطناعي متعددة الوسائط بطبيعتها طورتها غوغل ديب مايند، وتشمل منظومتها اشتراكات Google One للذكاء الاصطناعي، وGoogle Workspace للأعمال، ومنصتي Google AI Studio وGemini Developer API للمطورين. وحتى نوفمبر 2026، تدعم نماذج Gemini 4 الأربعة، Carbon وNeon وArgon وHydrogen، نافذة سياق تبلغ مليون رمز. ووسّعت غوغل استخدام جيميني لدى المؤسسات، بما في ذلك توسيع شراكتها مع غولدن ستايت في 24 نوفمبر 2026.
@@ -176,3 +178,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "غوغل جيميني (Google Gemini)." الإصدار 2457fe68, 2026-11-30. https://mimirwiki.com/ar/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/google-gemini](https://mimirwiki.com/ar/wiki/google-gemini)

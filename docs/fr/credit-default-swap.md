@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/credit-default-swap](https://mimirwiki.com/fr/wiki/credit-default-swap)
+
 # Swap sur défaut de crédit (CDS)
 
 > Dans un swap sur défaut de crédit (CDS), l'acheteur de protection verse au vendeur une prime périodique cotée sous forme de spread. Le vendeur règle le contrat si un événement de crédit défini, comme un défaut ou une restructuration, touche l'emprunteur de référence. L'ISDA, la BRI et le Trade Information Warehouse de la DTCC assurent le suivi des données de marché et du cycle de vie des contrats. Un élargissement du spread, comme celui du CDS à cinq ans d'Oracle rapporté par Reuters le 4 décembre 2026, signale une hausse du risque de crédit perçu. Le spread intègre aussi la liquidité et les hypothèses de recouvrement, ce qui exclut une lecture directe de la probabilité de défaut.
@@ -117,3 +119,6 @@ Les CDS se négocient de gré à gré. Les spreads publiés varient donc selon l
 ## Citer cette page
 
 Mimirwiki. "Swap sur défaut de crédit (CDS)." Version a494549c, 2026-12-05. https://mimirwiki.com/fr/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/credit-default-swap](https://mimirwiki.com/fr/wiki/credit-default-swap)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/mflusiva](https://mimirwiki.com/es/wiki/mflusiva)
+
 # MFLUSIVA
 
 > MFLUSIVA (mRNA-1010) es una vacuna de ARNm de ModernaTX, Inc. contra la gripe estacional, aprobada por la FDA de Estados Unidos el 5 de agosto de 2026 para adultos de 50 años o más. Una dosis intramuscular de 0,38 mL contiene 37,5 microgramos de ARNm que codifica tres glucoproteínas de hemaglutinina del virus de la gripe. Para los adultos de 65 años o más, la FDA concedió la aprobación acelerada basándose en la respuesta inmunitaria y exige un estudio confirmatorio.
@@ -125,3 +127,6 @@ Las reacciones adversas más frecuentes en los ensayos clínicos fueron dolor en
 ## Citar esta página
 
 Mimirwiki. "MFLUSIVA." Versión 24026f7a, 2026-12-07. https://mimirwiki.com/es/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/mflusiva](https://mimirwiki.com/es/wiki/mflusiva)

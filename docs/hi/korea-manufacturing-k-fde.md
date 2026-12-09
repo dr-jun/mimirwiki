@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/hi/wiki/korea-manufacturing-k-fde)
+
 # कोरिया की विनिर्माण K-FDE पहल
 
 > दक्षिण कोरिया के व्यापार, उद्योग और संसाधन मंत्रालय (MOTIR) ने 3 दिसंबर 2026 को विनिर्माण K-FDE पहल की घोषणा की। औद्योगिक एआई रूपांतरण में तेजी लाने के लिए योजना का लक्ष्य 2027 से हर साल लगभग 5,000 की दर से 2030 तक 20,000 विनिर्माण एआई विशेषज्ञों को प्रशिक्षित करना और उसी वर्ष तक उनमें से 10,000 से अधिक को कारखानों में तैनात करना है।
@@ -119,3 +121,6 @@ MOTIR ने बताया कि दक्षिण कोरिया के
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया की विनिर्माण K-FDE पहल." संस्करण 0f493862, 2026-12-04. https://mimirwiki.com/hi/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/hi/wiki/korea-manufacturing-k-fde)

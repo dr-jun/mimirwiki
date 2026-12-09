@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-mother-fund](https://mimirwiki.com/ko/wiki/korea-mother-fund)
+
 # 한국모태펀드
 
 > 한국모태펀드는 2005년 7월 15일 결성되어 한국벤처투자가 운용하는 정부 출자 벤처투자 재간접 펀드이다. 여러 부처의 공공 재원을 모아 민간 벤처투자조합(자펀드)에 유한책임조합원(LP)으로 출자하고, 자펀드가 중소·벤처기업에 투자하는 구조로 운영된다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국모태펀드." 버전 b5e75e60, 2026-12-07. https://mimirwiki.com/ko/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-mother-fund](https://mimirwiki.com/ko/wiki/korea-mother-fund)

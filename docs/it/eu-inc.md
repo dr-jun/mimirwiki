@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-inc
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/eu-inc](https://mimirwiki.com/it/wiki/eu-inc)
+
 # EU Inc.
 
 > Il 18 marzo 2026 la Commissione europea ha presentato la proposta di regolamento EU Inc. ai sensi dell'articolo 114 TFUE per ridurre la frammentazione del mercato unico per le startup e le imprese in crescita. La proposta affianca ai 27 regimi societari nazionali un 28º regime facoltativo che prevede la costituzione online entro 48 ore, un costo massimo di 100 euro e nessun capitale minimo. Al 6 dicembre 2026 prosegue l'esame dei testi di compromesso in Consiglio e il lavoro della commissione JURI del Parlamento europeo. L'adozione definitiva e l'entrata in vigore restano da confermare.
@@ -128,3 +130,6 @@ No. Al 6 dicembre 2026, la procedura 2026/0074(COD) è ancora in fase di negozia
 ## Cita questa pagina
 
 Mimirwiki. "EU Inc.." Versione b78068cf, 2026-12-06. https://mimirwiki.com/it/wiki/eu-inc
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/eu-inc](https://mimirwiki.com/it/wiki/eu-inc)

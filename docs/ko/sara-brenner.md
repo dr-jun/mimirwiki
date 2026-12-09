@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/sara-brenner](https://mimirwiki.com/ko/wiki/sara-brenner)
+
 # 사라 브레너
 
 > 사라 브레너는 예방의학 전문의이자 FDA 수석부청장(Principal Deputy Commissioner)으로, 2026년 12월 7일 갱신된 FDA 공식 소개와 조직도에 청장 대행으로 등재됐다. 2025년 1월 24일부터 3월 26일까지도 FDA 청장 대행을 지냈으며 FDA, 미국 보건복지부(HHS), 백악관, 학계에서 보건정책·규제과학 직무를 수행했다.
@@ -123,3 +125,6 @@ FDA 기록에 등재된 주요 포상으로는 2021년 HHS 코로나19 팬데믹
 ## 이 문서 인용하기
 
 Mimirwiki. "사라 브레너." 버전 9c4f2128, 2026-12-08. https://mimirwiki.com/ko/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/sara-brenner](https://mimirwiki.com/ko/wiki/sara-brenner)

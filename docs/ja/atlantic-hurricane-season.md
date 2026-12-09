@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/atlantic-hurricane-season](https://mimirwiki.com/ja/wiki/atlantic-hurricane-season)
+
 # 大西洋ハリケーン・シーズン
 
 > 大西洋ハリケーン・シーズンは公式には6月1日から11月30日までで、NOAAの平年値では名前付きストーム14個、ハリケーン7個、大型ハリケーン3個が発生する。非常に強いエルニーニョ現象の影響を受けた2026年大西洋シーズンは2026年11月30日に平年を下回って終了し、NOAAの8月予報(名前付きストーム7〜13個)に対し、名前付きストーム10個、ハリケーン1個(最大風速120mphの大型ハリケーン・イザイアス)となった。
@@ -123,3 +125,6 @@ NOAAおよびNESDISは、非常に強いエルニーニョ現象が大西洋海�
 ## このページを引用する
 
 Mimirwiki. "大西洋ハリケーン・シーズン." 版 4f6f864e, 2026-12-01. https://mimirwiki.com/ja/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/atlantic-hurricane-season](https://mimirwiki.com/ja/wiki/atlantic-hurricane-season)

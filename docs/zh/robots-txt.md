@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/robots-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/robots-txt](https://mimirwiki.com/zh/wiki/robots-txt)
+
 # robots.txt
 
 > robots.txt 是依据机器人排除协议（RFC 9309）放置在网站根路径（/robots.txt）下的纯文本文件，用于告知自动化爬虫可以或不可以访问哪些 URI。Martijn Koster 于 1994 年最初定义了这一惯例，IETF 于 2022 年 9 月将其标准化。其规则仅为建议性质，不提供访问授权功能。
@@ -187,3 +189,6 @@ RFC 9309 标准化了三条核心指令：User-agent、Allow 和 Disallow，以�
 ## 引用本页
 
 Mimirwiki. "robots.txt." 版本 b3c3721a, 2026-11-23. https://mimirwiki.com/zh/wiki/robots-txt
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/robots-txt](https://mimirwiki.com/zh/wiki/robots-txt)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-statutory-retirement-age](https://mimirwiki.com/fr/wiki/korea-statutory-retirement-age)
+
 # Âge légal de départ à la retraite en Corée du Sud
 
 > En Corée du Sud, l’âge minimal légal de départ à la retraite est de 60 ans, conformément à l’article 19 de la loi sur l’emploi des travailleurs âgés. Déposée le 3 décembre 2026, la proposition de loi n° 2223544 prévoit une obligation de réembauche en principe de 2028 à 2037 et un relèvement progressif de l’âge légal à 65 ans entre 2029 et 2037, sous réserve de l’examen parlementaire.
@@ -131,3 +133,6 @@ Selon la proposition, l’employeur doit notifier sa décision par écrit et en 
 ## Citer cette page
 
 Mimirwiki. "Âge légal de départ à la retraite en Corée du Sud." Version 97307fcb, 2026-12-04. https://mimirwiki.com/fr/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-statutory-retirement-age](https://mimirwiki.com/fr/wiki/korea-statutory-retirement-age)

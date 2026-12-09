@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea)
+
 # نظام تحديد الأمراض النادرة الوطني (كوريا الجنوبية)
 
 > نظام تحديد الأمراض النادرة الوطني في كوريا الجنوبية برنامج سنوي تديره وكالة كوريا لمراقبة الأمراض والوقاية منها لتحديد الأمراض النادرة، بهدف ربط المرضى بتخفيف نسبة المشاركة في التأمين الصحي والمساعدة في النفقات الطبية ودعم التشخيص الجيني. وفي 24 نوفمبر 2026 حددت الوكالة 77 مرضا جديدا، ليصل الإجمالي إلى 1,465 مرضا بانتظار الموافقة النهائية من لجنة مداولة سياسات التأمين الصحي.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نظام تحديد الأمراض النادرة الوطني (كوريا الجنوبية)." الإصدار 2887b2ea, 2026-11-26. https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea)

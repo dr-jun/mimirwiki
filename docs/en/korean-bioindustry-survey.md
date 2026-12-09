@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korean-bioindustry-survey](https://mimirwiki.com/wiki/korean-bioindustry-survey)
+
 # South Korean Bioindustry Survey
 
 > The South Korean Bioindustry Survey is an annual national statistic overseen by South Korea's industry ministry and the Korea Biotechnology Industry Organization covering eight bioindustry sectors. Published on November 26, 2026, the 2026 survey aggregates full-year 2025 results from 1,343 companies, reporting 26.8236 trillion won in production (+14.2%) and 16.9556 trillion won in exports (+21.4%), while bio-sector investment fell 12.7%.
@@ -126,3 +128,6 @@ Bio-sector investment fell 12.7% to 4.7898 trillion won because facility investm
 ## Cite this page
 
 Mimirwiki. "South Korean Bioindustry Survey." Version 97582a0f, 2026-11-27. https://mimirwiki.com/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korean-bioindustry-survey](https://mimirwiki.com/wiki/korean-bioindustry-survey)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates)
+
 # Квартальные оценки ВВП Японии
 
 > Квартальные оценки ВВП Японии входят в систему национальных счетов и публикуются Институтом экономических и социальных исследований (ESRI) Управления кабинета министров в 08:50 по японскому стандартному времени (JST). В первой и второй предварительных оценках приводятся квартальные темпы роста реального ВВП (в ценах 2020 года по методу цепного связывания) и номинального ВВП, их пересчёт на год и вклад компонентов спроса.
@@ -130,3 +132,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Квартальные оценки ВВП Японии." Версия f1ea1472, 2026-12-07. https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates)

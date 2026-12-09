@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/adobe-digital-insights](https://mimirwiki.com/hi/wiki/adobe-digital-insights)
+
 # एडोब डिजिटल इनसाइट्स (Adobe Digital Insights)
 
 > Adobe Analytics द्वारा संचालित, जो अमेरिकी खुदरा साइटों की 1 ट्रिलियन से अधिक विज़िट, 100 मिलियन SKU और 18 उत्पाद श्रेणियों पर आधारित है, Adobe Digital Insights अमेरिकी प्रत्यक्ष ऑनलाइन उपभोक्ता खर्च और ऑनलाइन महंगाई को भौतिक स्टोर की बिक्री से अलग करके ट्रैक करता है। सितंबर 2026 में, Adobe ने 1 नवंबर से 31 दिसंबर 2026 के बीच अमेरिका में ऑनलाइन होलिडे खर्च $275.1 बिलियन रहने का पूर्वानुमान लगाया (YoY +6.7%), जिसमें साइबर वीक के दौरान $47.5 बिलियन शामिल है। 2025 होलिडे सीज़न में $257.8 बिलियन दर्ज हुआ था।
@@ -123,3 +125,6 @@ Adobe ने 2025 होलिडे सीज़न के लिए कुल 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एडोब डिजिटल इनसाइट्स (Adobe Digital Insights)." संस्करण 8e12e0cc, 2026-11-29. https://mimirwiki.com/hi/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/adobe-digital-insights](https://mimirwiki.com/hi/wiki/adobe-digital-insights)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/washington-initiative-638](https://mimirwiki.com/ar/wiki/washington-initiative-638)
+
 # مبادرة ولاية واشنطن رقم 638 (IL26-638)
 
 > تنظّم مبادرة ولاية واشنطن رقم 638، واسمها الرسمي «المبادرة المقدّمة إلى الهيئة التشريعية IL26-638»، أهلية المشاركة في الرياضة المدرسية للفتيات. وصُدّق عليها في 3 ديسمبر 2026 ضمن نتائج الانتخابات العامة التي أُجريت في 3 نوفمبر 2026. وفي اليوم نفسه، أصدرت القاضية مورين ماكي في المحكمة العليا لمقاطعة كينغ أمرًا قضائيًا أوليًا أوقف تنفيذ المبادرة وأبقى قواعد الأهلية القائمة سارية أثناء نظر الدعوى. وفي 4 ديسمبر 2026، قُدّمت إخطارات استئناف لطلب مراجعة الأمر أمام المحكمة العليا لولاية واشنطن.
@@ -116,3 +118,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مبادرة ولاية واشنطن رقم 638 (IL26-638)." الإصدار bd5f7e46, 2026-12-05. https://mimirwiki.com/ar/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/washington-initiative-638](https://mimirwiki.com/ar/wiki/washington-initiative-638)

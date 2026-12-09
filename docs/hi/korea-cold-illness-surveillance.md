@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/hi/wiki/korea-cold-illness-surveillance)
+
 # दक्षिण कोरिया शीत-जनित रोग निगरानी प्रणाली
 
 > दक्षिण कोरिया की शीत-जनित रोग निगरानी प्रणाली केडीसीए का एक शीतकालीन आपातकालीन कक्ष नेटवर्क (~500 अस्पताल) है जो 1 दिसंबर से 28 फरवरी तक हाइपोथर्मिया, शीतदंश, बिवाई और ठंड से जुड़ी संदिग्ध मौतों के दैनिक आंकड़े प्रकाशित करता है। 2025-2026 सत्र में 364 मामले और 14 संदिग्ध मौतें दर्ज की गईं, जिनमें 79.7% हाइपोथर्मिया और 57.4% 65 वर्ष या उससे अधिक आयु के थे; 2026-2027 सत्र 1 दिसंबर 2026 को शुरू हुआ।
@@ -122,3 +124,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया शीत-जनित रोग निगरानी प्रणाली." संस्करण 6ec464c3, 2026-12-01. https://mimirwiki.com/hi/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/hi/wiki/korea-cold-illness-surveillance)

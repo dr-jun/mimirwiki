@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-deforestation-regulation](https://mimirwiki.com/hi/wiki/eu-deforestation-regulation)
+
 # यूरोपीय संघ का वनों की कटाई संबंधी विनियमन
 
 > यूरोपीय संघ के वनों की कटाई संबंधी विनियमन (EUDR, विनियमन (EU) 2023/1115) के तहत, संघ में व्यापार किए जाने वाले गोवंश, कोको, कॉफ़ी, तेल ताड़, सोयाबीन, लकड़ी, रबर और इनसे बने सूचीबद्ध उत्पादों का उत्पादन कानूनी रूप से होना चाहिए और 31 दिसंबर 2020 के बाद हुई वनों की कटाई से उनका संबंध नहीं होना चाहिए। इनका विवरण TRACES सूचना प्रणाली में दर्ज करना अनिवार्य है। यह विनियमन मध्यम और बड़े कारोबारियों पर 30 दिसंबर 2026 से और अन्य सूक्ष्म और छोटे कारोबारियों पर 30 जून 2027 से लागू होगा।
@@ -128,3 +130,6 @@ EUDR बड़े और मध्यम आकार के कारोबा�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ का वनों की कटाई संबंधी विनियमन." संस्करण d895209a, 2026-11-30. https://mimirwiki.com/hi/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-deforestation-regulation](https://mimirwiki.com/hi/wiki/eu-deforestation-regulation)

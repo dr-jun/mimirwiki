@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/5g-standalone
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/5g-standalone](https://mimirwiki.com/ru/wiki/5g-standalone)
+
 # 5G Standalone (SA)
 
 > В отличие от 5G Non-Standalone (NSA), которая сочетает радиодоступ 5G с ядром LTE, 5G Standalone (SA) работает на технологиях 5G как на базовых станциях, так и в базовой сети, что обеспечивает сетевые срезы и сверхнизкую задержку. В Южной Корее после KT (июль 2021 года) LG Uplus запускает 5G SA по всей стране 30 ноября 2026 года, а SK Telecom 1 декабря 2026 года.
@@ -113,3 +115,6 @@ KT запустила 5G SA в июле 2021 года, LG Uplus начинает
 ## Цитировать эту страницу
 
 Mimirwiki. "5G Standalone (SA)." Версия 1418257d, 2026-11-26. https://mimirwiki.com/ru/wiki/5g-standalone
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/5g-standalone](https://mimirwiki.com/ru/wiki/5g-standalone)

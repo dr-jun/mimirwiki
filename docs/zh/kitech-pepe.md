@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kitech-pepe
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/kitech-pepe](https://mimirwiki.com/zh/wiki/kitech-pepe)
+
 # KITECH PEPE
 
 > 于2026年12月1日发布的KITECH PEPE将覆盖机身约75%表面积、分布在36个高频接触区域的织物触觉传感器可拆卸弹性表皮，与ETRI基于摄像头的AI视觉系统结合在一起。据研发人员报告，该系统可对抚摸、轻拍、拥抱等5种接触类型实现95%的分类准确率，并能识别7种人类面部表情、目光接触和手势。PEPE通过大语言模型（LLM）辅助动作生成技术，利用耳朵、尾巴、颈部和前爪做出10种类似猫咪的情感动作作出回应。
@@ -119,3 +121,6 @@ PEPE采用可拆卸弹性外皮，在覆盖全身约75%的36个高频接触区�
 ## 引用本页
 
 Mimirwiki. "KITECH PEPE." 版本 19ea4895, 2026-12-02. https://mimirwiki.com/zh/wiki/kitech-pepe
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/kitech-pepe](https://mimirwiki.com/zh/wiki/kitech-pepe)

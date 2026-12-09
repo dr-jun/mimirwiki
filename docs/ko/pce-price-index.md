@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/pce-price-index](https://mimirwiki.com/ko/wiki/pce-price-index)
+
 # 개인소비지출 물가지수 (PCE Price Index)
 
 > PCE 물가지수는 미국 소비지출의 가격 변동을 측정하는 지표로, 명목 소비지출 증가율과 구분된다. 2026년 11월 25일 BEA 발표에 따르면 10월 PCE 물가지수는 전월 대비 0.3%(전년 대비 3.8%), 근원 PCE는 전월 대비 0.3%(전년 대비 3.3%) 상승했으며, 명목 PCE 지출은 0.3% 늘고 실질 PCE는 0.0%로 보합을 기록했다.
@@ -113,3 +115,6 @@ BEA 발표 기준으로 10월 전체 PCE 물가지수는 전월 대비 0.3%, 전
 ## 이 문서 인용하기
 
 Mimirwiki. "개인소비지출 물가지수 (PCE Price Index)." 버전 b9e7ccd1, 2026-11-26. https://mimirwiki.com/ko/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/pce-price-index](https://mimirwiki.com/ko/wiki/pce-price-index)

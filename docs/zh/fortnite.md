@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fortnite](https://mimirwiki.com/zh/wiki/fortnite)
+
 # 堡垒之夜（Fortnite）
 
 > 《堡垒之夜》由 Epic Games 运营，从合作建造堡垒的游戏发展出大逃杀和零建造模式，并借助创意模式、堡垒之夜虚幻编辑器（UEFN）和 Verse 编程语言扩展为创作者平台。章节终幕活动是预定的游戏内容过渡，平台服务会继续运营。服务器实时状态可在 Epic Games 公开状态页查询。
@@ -112,3 +114,6 @@ Epic Games 通过三种不同层级的工具和一个网页管理门户，为《
 ## 引用本页
 
 Mimirwiki. "堡垒之夜（Fortnite）." 版本 d5c40daa, 2026-11-30. https://mimirwiki.com/zh/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fortnite](https://mimirwiki.com/zh/wiki/fortnite)

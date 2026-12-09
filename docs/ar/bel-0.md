@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/bel-0](https://mimirwiki.com/ar/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0 نسخة بحثية تجريبية أطلقتها مختبرات بلفورت في 30 نوفمبر 2026 لتشغيل نموذج Llama 3.1 8B Instruct من ميتا على مدخلات مشفّرة بتشفير متماثل شكليًا بالكامل (FHE) بمستوى أمان قدره 128 بت. وباستخدام ثماني وحدات معالجة رسومية NVIDIA B200، سجّلت بلفورت 4.8 ثانية لإنتاج أول رمز ومعدل توليد قدره 1.7 رمز في الثانية. وتقتصر النسخة على 128 رمزًا للمدخل و513 رمزًا إجمالًا، وتستخدم مفتاحًا سريًا مشتركًا، وهي مخصّصة لبيانات الاختبار فقط ولا تقدّم إثباتًا لصحة الحساب.
@@ -116,3 +118,6 @@ Bel-0 نسخة بحثية تجريبية متاحة للعموم أطلقتها 
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Bel-0." الإصدار 442de2f1, 2026-12-01. https://mimirwiki.com/ar/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/bel-0](https://mimirwiki.com/ar/wiki/bel-0)

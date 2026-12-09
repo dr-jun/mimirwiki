@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/boston-celtics
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/boston-celtics](https://mimirwiki.com/ko/wiki/boston-celtics)
+
 # 보스턴 셀틱스 (Boston Celtics)
 
 > 보스턴 셀틱스는 보스턴을 연고로 하는 NBA 동부 콘퍼런스 구단이다. 2026-11-24 제이슨 테이텀(41점)과 폴 조지(28점)의 활약으로 워싱턴 위저즈를 131-116으로 이겨 4연패를 끊고 NBA 컵 동부 C조 3승 무패에 올랐다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "보스턴 셀틱스 (Boston Celtics)." 버전 9ec17e7c, 2026-11-25. https://mimirwiki.com/ko/wiki/boston-celtics
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/boston-celtics](https://mimirwiki.com/ko/wiki/boston-celtics)

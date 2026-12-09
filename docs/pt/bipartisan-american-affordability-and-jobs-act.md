@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026
 
 > A Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026 (H.R. 2347, BAAJA) é uma lei federal sobre licenciamento e energia, sancionada em 3 de dezembro de 2026. Altera a Lei Nacional de Política Ambiental, a Lei da Água Limpa, a Lei de Espécies Ameaçadas, a Lei Federal de Energia Elétrica e a Lei Nacional de Preservação Histórica. Fixa prazos de 150 dias para determinadas impugnações judiciais, amplia para 10 anos a vigência máxima das licenças do NPDES e estabelece regras de alocação dos custos do fornecimento de energia elétrica a centros de dados.
@@ -124,3 +126,6 @@ O H.R. 2347 foi aprovado originalmente com o título Survivor Justice Tax Preven
 ## Citar esta página
 
 Mimirwiki. "Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026." Versão 6da32a47, 2026-12-07. https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act)

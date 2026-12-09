@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # نظام مراقبة تفشي الأمراض المنقولة بالغذاء (FDOSS)
 
 > تعرّف CDC تفشي المرض المنقول بالغذاء بأنه إصابة شخصين أو أكثر بمرض مماثل بسبب طعام أو شراب ملوث مشترك. ويرصد FDOSS عبر NORS تواريخ التفشي ومواقعه وأعداد الحالات والأغذية المتورطة (المصنفة وفق مخطط IFSAC) والمسببات المرضية وبيئات الحدوث والعوامل المساهمة، مثل التلوث والتكاثر والبقاء. وفي عام 2024 نقلت CDC الوصول العام إلى بيانات NORS إلى لوحة BEAM، بينما قدّر ملخص صادر عن MMWR في مارس 2025 يغطي الفترة 2014 إلى 2022 نحو 800 تفشٍ غذائي سنوياً في الولايات المتحدة.
@@ -121,3 +123,6 @@ FDOSS هو برنامج CDC لمراقبة تفشي الأمراض المنقو�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نظام مراقبة تفشي الأمراض المنقولة بالغذاء (FDOSS)." الإصدار 86925f72, 2026-11-29. https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system)

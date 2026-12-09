@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shein
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/shein](https://mimirwiki.com/zh/wiki/shein)
+
 # 希音（SHEIN）
 
 > 希音是一家总部位于新加坡的在线快时尚零售商，每天向美国发运约100万个包裹。2026年11月24日，美国联邦贸易委员会提起诉讼，并提议达成1亿美元的消费者赔偿和解，指控其存在欺骗性配送承诺、客户服务障碍、压制负面评论以及误导性供应链声明。
@@ -121,3 +123,6 @@ FTC诉状还指称，尽管希音每天向美国发运近100万个包裹，但�
 ## 引用本页
 
 Mimirwiki. "希音（SHEIN）." 版本 0549c6b1, 2026-11-26. https://mimirwiki.com/zh/wiki/shein
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/shein](https://mimirwiki.com/zh/wiki/shein)

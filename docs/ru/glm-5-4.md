@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/glm-5-4](https://mimirwiki.com/ru/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4 является флагманской мультимодальной языковой моделью Z.ai для разработки ПО, рассуждений и агентных задач. В архитектуре Loop Transformer одни и те же 28 слоёв GLM-5 задействуются в двух итерациях. Модель поддерживает контекст на 1 млн токенов, вывод до 128 тыс. токенов и встроенную обработку изображений. По состоянию на 3 декабря 2026 года она доступна через API Z.ai, ZCode, AutoClaw, Vercel AI Gateway и Mistral Cloud.
@@ -122,3 +124,6 @@ GLM-5.4 поддерживает контекстное окно на 1 млн �
 ## Цитировать эту страницу
 
 Mimirwiki. "GLM-5.4." Версия a664a2b7, 2026-12-03. https://mimirwiki.com/ru/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/glm-5-4](https://mimirwiki.com/ru/wiki/glm-5-4)

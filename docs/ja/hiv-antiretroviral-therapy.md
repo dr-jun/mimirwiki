@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ja/wiki/hiv-antiretroviral-therapy)
+
 # HIV抗レトロウイルス療法
 
 > HIV抗レトロウイルス療法（ART）はHIVの複製を抑制し、免疫の健康を守り、エイズ発症や感染を防ぐ標準治療である。UNAIDSの2026年推計では、2025年に世界のHIV陽性者4,100万人のうち3,210万人（78%）がARTを受け、治療中の人の95%がウイルス学的抑制を達成したが、約880万人は未治療のままだった。WHOの2026年1月指針ではドルテグラビルベースのレジメンが引き続き優先されている。
@@ -123,3 +125,6 @@ UNAIDSの2025年推計では、治療アクセス率は成人で79%（成人女�
 ## このページを引用する
 
 Mimirwiki. "HIV抗レトロウイルス療法." 版 f3824473, 2026-12-01. https://mimirwiki.com/ja/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ja/wiki/hiv-antiretroviral-therapy)

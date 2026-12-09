@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/sipearl-rhea1](https://mimirwiki.com/ko/wiki/sipearl-rhea1)
+
 # 시펄 레아1 (SiPearl Rhea1)
 
 > 시펄 레아1은 TSMC N6 공정·610억 트랜지스터로 구현된 유럽 1세대 고성능 서버 CPU로, 80개 Arm Neoverse V1 코어, 패키지 내 HBM 4스택, DDR5 4채널, PCIe Gen5 104레인을 통합했다. 2026년 9월 유럽 슈퍼컴퓨터 JUPITER 통합용 첫 물량이 Bull에 인도됐으며, 12월 3일에는 네덜란드 악셀레라 AI(Axelera AI)와 함께 레아1 CPU와 Europa AI 가속기 4개를 결합한 유럽형 AI 서버를 공개했다.
@@ -123,3 +125,6 @@ JUPITER 같은 고성능컴퓨팅(HPC) 환경에서 레아1은 높은 메모리 
 ## 이 문서 인용하기
 
 Mimirwiki. "시펄 레아1 (SiPearl Rhea1)." 버전 845e1278, 2026-12-06. https://mimirwiki.com/ko/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/sipearl-rhea1](https://mimirwiki.com/ko/wiki/sipearl-rhea1)

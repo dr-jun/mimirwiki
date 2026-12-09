@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/h3-launch-vehicle](https://mimirwiki.com/pt/wiki/h3-launch-vehicle)
+
 # Veículo Lançador H3 (H3 Launch Vehicle)
 
 > O H3 é o foguete orbital japonês de dois estágios e combustível líquido, desenvolvido em conjunto pela JAXA e pela Mitsubishi Heavy Industries (MHI) para suceder os H-IIA e H-IIB. Em 20 de novembro de 2026, a JAXA e a MHI acordaram transferir à MHI a responsabilidade legal de operadora de lançamento dos foguetes H3-22 com motores LE-9 Tipo 1A, a partir do Voo 11, programado para 11 de janeiro de 2027.
@@ -123,3 +125,6 @@ Não. A transferência inicial abrange apenas a configuração H3-22, com motore
 ## Citar esta página
 
 Mimirwiki. "Veículo Lançador H3 (H3 Launch Vehicle)." Versão 7774104c, 2026-11-27. https://mimirwiki.com/pt/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/h3-launch-vehicle](https://mimirwiki.com/pt/wiki/h3-launch-vehicle)

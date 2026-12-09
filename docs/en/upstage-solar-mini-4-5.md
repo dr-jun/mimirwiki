@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/wiki/upstage-solar-mini-4-5)
+
 # Upstage Solar Mini 4.5
 
 > Following its November 23, 2026 preview (then listed as 35B/3B), Upstage launched Solar Mini 4.5 GA on December 3, 2026, with documented specifications of 34B total and 3B active parameters, a 512K context window (524K on OpenRouter), 128K max output, an August 2026 cutoff, and EN/KO/JA support. Requests to solar-mini-4-5-preview and solar-mini-4 auto-route to solar-mini-4-5-261203, while pinned solar-mini-4-260922 remains callable until December 30, 2026 (KST). A 90% launch discount ($0.01 in / $0.04 out per 1M tokens) runs through December 15, 2026 (UTC).
@@ -116,3 +118,6 @@ Upstage shared a Terminal-Bench 2.1 score of 82.4 at launch, while full GA bench
 ## Cite this page
 
 Mimirwiki. "Upstage Solar Mini 4.5." Version 39055c42, 2026-12-07. https://mimirwiki.com/wiki/upstage-solar-mini-4-5
+---
+
+Canonical page: [https://mimirwiki.com/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/wiki/upstage-solar-mini-4-5)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/deepseek
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/deepseek](https://mimirwiki.com/ar/wiki/deepseek)
+
 # DeepSeek
 
 > حتى نوفمبر 2026، تسرد واجهة DeepSeek البرمجية نموذجين بسعة سياق 1 مليون رمز وحد أقصى للمخرجات 384 ألف رمز: deepseek-flash (DeepSeek-V4.1-Flash-1017) وdeepseek-v4-pro (DeepSeek-V4-Pro-0813). أسعار ساعات خارج الذروة تساوي نصف أسعار ساعات الذروة، وتُقدَّم واجهات البحث والجلب (Fetch) والتعرف الضوئي على الحروف (OCR) والكلام بشكل منفصل. ومنذ الساعة 12:00 بتوقيت بكين في 18 نوفمبر 2026، لا تُحتسب استدعاءات البحث وجلب الويب التي تُنفَّذ من جانب الخادم أثناء استدعاء النموذج. ومن النماذج السابقة DeepSeek-V3 (671 مليار معامل إجمالاً و37 مليار معامل مفعّل) ونموذج الاستدلال DeepSeek-R1.
@@ -142,3 +144,6 @@ DeepSeek شركة صينية للذكاء الاصطناعي تُقدَّم خد
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "DeepSeek." الإصدار 860ff352, 2026-11-25. https://mimirwiki.com/ar/wiki/deepseek
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/deepseek](https://mimirwiki.com/ar/wiki/deepseek)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/llama-cpp](https://mimirwiki.com/ja/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp は、ggml-org が保守するオープンソースの C/C++ 推論エンジンで、一般向けおよびワークステーション向けのハードウェア上で大規模言語モデルをローカル実行するためのものです。2026年11月26日、ggml-org は Hugging Face 上で AMD Ryzen および Radeon 向けのベンチマークダッシュボードを公開しました。このダッシュボードは、モデル、ビルド、量子化形式ごとに、コンテキスト深度ゼロからの PP512 プロンプト処理と TG128 トークン生成を個別に測定します。
@@ -116,3 +118,6 @@ Hugging Face のダッシュボードで最初に選択可能なハードウェ�
 ## このページを引用する
 
 Mimirwiki. "llama.cpp." 版 c5fbfd34, 2026-11-28. https://mimirwiki.com/ja/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/llama-cpp](https://mimirwiki.com/ja/wiki/llama-cpp)

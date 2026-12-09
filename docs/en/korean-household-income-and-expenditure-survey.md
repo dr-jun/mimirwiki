@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/wiki/korean-household-income-and-expenditure-survey)
+
 # Household Income and Expenditure Survey (South Korea)
 
 > The Household Income and Expenditure Survey is South Korea's quarterly national survey of monthly household income, spending, and income distribution covering all households of one or more persons. In its November 26, 2026 third-quarter report, nominal monthly household income rose 0.8% year on year to 5,480,000 KRW while real income fell 2.1%, and disposable income declined 1.7% to 4,306,000 KRW.
@@ -117,3 +119,6 @@ In Q3 2026, the equivalized disposable income quintile share ratio was 5.39. Mon
 ## Cite this page
 
 Mimirwiki. "Household Income and Expenditure Survey (South Korea)." Version 1b5ebaf5, 2026-11-26. https://mimirwiki.com/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/wiki/korean-household-income-and-expenditure-survey)

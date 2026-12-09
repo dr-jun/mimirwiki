@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nppes-npi-registry
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nppes-npi-registry](https://mimirwiki.com/ja/wiki/nppes-npi-registry)
+
 # NPPESと全米医療提供者識別子（NPI）
 
 > NPPESは、米国メディケア・メディケイド・サービス・センター（CMS）が医療提供者向けの10桁のHIPAA標準識別子である全米医療提供者識別子（NPI）を付与するシステムである。公開データはNPIレジストリでの検索、読み取り専用APIによる照会、および月次・週次ファイルのダウンロードで利用できる。NPIの保有は、医療提供者が免許や資格を有していることの確認にはならない。
@@ -191,3 +193,6 @@ CMSはNPIレジストリが毎日更新されると説明しており、APIもNP
 ## このページを引用する
 
 Mimirwiki. "NPPESと全米医療提供者識別子（NPI）." 版 3416bcbd, 2026-11-24. https://mimirwiki.com/ja/wiki/nppes-npi-registry
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nppes-npi-registry](https://mimirwiki.com/ja/wiki/nppes-npi-registry)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/json-ld
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/json-ld](https://mimirwiki.com/ar/wiki/json-ld)
+
 # JSON-LD
 
 > JSON-LD توصية من اتحاد شبكة الويب العالمية (W3C) لتسلسل البيانات المترابطة بصيغة JSON صالحة. تربط مفاتيح الكائنات بمعرّفات عالمية عبر سياق، مما يتيح للتطبيقات تفسير البيانات وربطها عبر المواقع. اعتُمدت في 2014 وحُدّثت إلى الإصدار 1.1 في 2020، وتدعم الرسوم البيانية في RDF والتحويلات البرمجية والبيانات المنظّمة في HTML باستخدام مفردات مثل Schema.org.
@@ -180,3 +182,6 @@ JSON-LD (اختصار لـ JSON for Linking Data، أي JSON لربط البيا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "JSON-LD." الإصدار 84e7a666, 2026-11-23. https://mimirwiki.com/ar/wiki/json-ld
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/json-ld](https://mimirwiki.com/ar/wiki/json-ld)

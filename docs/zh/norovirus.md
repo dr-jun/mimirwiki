@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/norovirus](https://mimirwiki.com/zh/wiki/norovirus)
+
 # 诺如病毒
 
 > 诺如病毒是一种高度传染性的病毒，可引起以呕吐和腹泻为主要表现的急性肠胃炎。根据美国CDC船舶卫生计划，邮轮会报告胃肠道疾病病例，当比例达到3%时会触发公开疫情报告和调查。2026年11月24日，CDC将加勒比公主号疫情更新为233名乘客（7.9%）和35名船员（3.1%）患病。
@@ -118,3 +120,6 @@ CDC建议用肥皂和流动水彻底洗手、对受污染的物体表面进行�
 ## 引用本页
 
 Mimirwiki. "诺如病毒." 版本 a12f7179, 2026-11-28. https://mimirwiki.com/zh/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/norovirus](https://mimirwiki.com/zh/wiki/norovirus)

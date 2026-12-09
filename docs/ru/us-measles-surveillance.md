@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-measles-surveillance](https://mimirwiki.com/ru/wiki/us-measles-surveillance)
+
 # Эпиднадзор за корью в США
 
 > CDC публикуют сводные данные по подтвержденным случаям кори и вспышкам в США, поступившим от органов здравоохранения юрисдикций, которые ежегодно оцениваются на соответствие критериям элиминации Панамериканской организации здравоохранения (PAHO). По состоянию на 24 ноября 2026 года (опубликовано на странице надзора CDC от 1 декабря 2026 года) в 2026 году в 47 юрисдикциях было зарегистрировано 6 039 подтвержденных случаев в США и 43 новые вспышки против 2 289 случаев в 2025 году. 17 ноября 2026 года CDC и PAHO объявили, что Соединенные Штаты утратили статус страны, свободной от эндемичной кори, после того как единая цепочка передачи, начавшаяся 20 января 2025 года, продолжалась более 12 месяцев.
@@ -127,3 +129,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Эпиднадзор за корью в США." Версия 6f772517, 2026-12-02. https://mimirwiki.com/ru/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-measles-surveillance](https://mimirwiki.com/ru/wiki/us-measles-surveillance)

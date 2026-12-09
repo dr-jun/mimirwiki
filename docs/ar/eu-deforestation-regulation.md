@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-deforestation-regulation](https://mimirwiki.com/ar/wiki/eu-deforestation-regulation)
+
 # لائحة الاتحاد الأوروبي بشأن إزالة الغابات
 
 > تشترط لائحة الاتحاد الأوروبي بشأن إزالة الغابات (EUDR، اللائحة رقم 2023/1115) ألا ترتبط الأبقار والكاكاو والبن ونخيل الزيت وفول الصويا والخشب والمطاط والمنتجات المشتقة المدرجة، عند تداولها في الاتحاد، بإزالة الغابات بعد 31 ديسمبر 2020، وأن تُنتج بصورة قانونية وتُسجّل في نظام المعلومات TRACES. ويبدأ تطبيقها في 30 ديسمبر 2026 على المشغّلين المتوسطين والكبار، وفي 30 يونيو 2027 على سائر المشغّلين من المنشآت المتناهية الصغر والصغيرة.
@@ -128,3 +130,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "لائحة الاتحاد الأوروبي بشأن إزالة الغابات." الإصدار c3fe1784, 2026-11-30. https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-deforestation-regulation](https://mimirwiki.com/ar/wiki/eu-deforestation-regulation)

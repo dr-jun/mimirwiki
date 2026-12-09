@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/giredestrant
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/giredestrant](https://mimirwiki.com/ar/wiki/giredestrant)
+
 # جيريدسترانت (Wilserdly)
 
 > في 16 نوفمبر 2026، وافقت إدارة الغذاء والدواء الأمريكية (FDA) على Wilserdly (جيريدسترانت، NDA 220791) بالاقتران مع إيفيروليموس لعلاج البالغين المصابين بسرطان الثدي الموضعي المتقدم أو النقيلي الإيجابي لمستقبِلات الإستروجين والسلبي لـ HER2 والمتحوّر في *ESR1*، وذلك بحسب الاختبار التشخيصي المرافق FoundationOne Liquid CDx، ممن تكرّر لديهم المرض أثناء العلاج الهرموني المساعد أو بعده، أو تقدّم لديهم المرض بعد خضوعهم لنظام هرموني نقيلي واحد على الأقل. وفي تجربة evERA للمرحلة الثالثة (NCT05306340)، خفّض جيريدسترانت مع إيفيروليموس خطر تقدم المرض أو الوفاة بنسبة 62% لدى المرضى ذوي الطفرات في ESR1 (HR 0.38؛ p < 0.0001؛ متوسط PFS 10.0 مقابل 5.5 شهراً). أما طلب الترخيص المنفصل لاستخدامه علاجاً هرمونياً مساعداً في المراحل I-III (تجربة lidERA) بالمراجعة ذات الأولوية، فتاريخه المستهدف للبت فيه هو 30 نوفمبر 2026.
@@ -141,3 +143,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "جيريدسترانت (Wilserdly)." الإصدار a372352c, 2026-11-25. https://mimirwiki.com/ar/wiki/giredestrant
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/giredestrant](https://mimirwiki.com/ar/wiki/giredestrant)

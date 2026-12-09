@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dancing-with-the-stars
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dancing-with-the-stars](https://mimirwiki.com/ko/wiki/dancing-with-the-stars)
+
 # Dancing with the Stars
 
 > Dancing with the Stars는 BBC Studios가 제작해 ABC와 Disney+로 방송하는 미국의 유명인·프로 댄서 경연 프로그램이다. 2026-11-24 시즌 35 결승에서 패럴림피언 에즈라 프레치와 다니엘라 카라가치가 우승했고, 앰버 글렌과 파샤 파시코프가 준우승을 차지했다.
@@ -129,3 +131,6 @@ NBC Sports 보도에 따르면 에즈라 프레치는 미국판 Dancing with the
 ## 이 문서 인용하기
 
 Mimirwiki. "Dancing with the Stars." 버전 71bf24d5, 2026-11-25. https://mimirwiki.com/ko/wiki/dancing-with-the-stars
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dancing-with-the-stars](https://mimirwiki.com/ko/wiki/dancing-with-the-stars)

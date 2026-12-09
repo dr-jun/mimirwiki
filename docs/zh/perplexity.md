@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/perplexity](https://mimirwiki.com/zh/wiki/perplexity)
+
 # Perplexity
 
 > Perplexity 运营基于实时网页检索的 AI 回答引擎以及包含七项服务的开发者 API 平台，涵盖 Agent API（`POST https://api.perplexity.ai/v1/agent`）、Orchestrator API、Search API（每 1,000 次标准请求 5.00 美元，或每 1,000 次 Fast Search 请求 1.00 美元，每次请求最多可包含 5 条查询）、Context API、Monitor API（每 1,000 次运行或抓取 URL 1.00 美元）、Embeddings API 和 Decisions API。在 2026 年 9 月 27 日结束对旧版 Sonar Chat Completions 的支持后，Perplexity 引导开发者迁移至兼容 Open Responses 标准的 Agent API。该接口统一支持 OpenAI、Anthropic、Google、xAI、Z.AI、Moonshot AI、NVIDIA 与 Sonar 模型，并内置网页、金融和人物搜索、代码沙箱以及 MCP 工具。
@@ -142,3 +144,6 @@ PerplexityBot/1.0 是 Perplexity 的自动搜索爬虫，用于索引网站以�
 ## 引用本页
 
 Mimirwiki. "Perplexity." 版本 fd90e6ee, 2026-11-23. https://mimirwiki.com/zh/wiki/perplexity
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/perplexity](https://mimirwiki.com/zh/wiki/perplexity)

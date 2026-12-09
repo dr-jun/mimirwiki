@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sensenova-roborsi
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sensenova-roborsi](https://mimirwiki.com/ja/wiki/sensenova-roborsi)
+
 # SenseNova RoboRSI
 
 > SenseNova RoboRSIは、SenseTimeが2026年11月に公開した身体性AIフレームワークと270億パラメータのモデル（SenseNova-RoboRSI-27B）である。視覚・言語・行動（VLA）ポリシーとコードによるロボットの直接制御を組み合わせる。SenseTimeの報告では、RoboDojoのシミュレーションで平均34.7点（プレビュー版は10.0点）、実機ではPiper Xのブロック積み上げで10回中9回、Piperの把持・配置で10回中6回成功した。
@@ -116,3 +118,6 @@ SenseTimeの報告では、シミュレーションでは双腕ロボット向�
 ## このページを引用する
 
 Mimirwiki. "SenseNova RoboRSI." 版 f0425fe1, 2026-11-30. https://mimirwiki.com/ja/wiki/sensenova-roborsi
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sensenova-roborsi](https://mimirwiki.com/ja/wiki/sensenova-roborsi)

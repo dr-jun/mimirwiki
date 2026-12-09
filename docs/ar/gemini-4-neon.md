@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/gemini-4-neon
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/gemini-4-neon](https://mimirwiki.com/ar/wiki/gemini-4-neon)
+
 # جيميني 4 نيون (Gemini 4 Neon)
 
 > جيميني 4 نيون (`gemini-4-neon`) نموذج لغوي كبير متعدد الوسائط للاستدلال، أطلقته Google DeepMind في 18 نوفمبر 2026. وهو مُكيَّف من Gemini 4 Carbon، ويعالج النصوص والصور والصوت والفيديو وملفات PDF ضمن نافذة سياق موحدة بحجم 1,000,000 رمز، مع حد أقصى 64,000 رمز إخراج متزامن (أو 1,000,000 رمز عبر فك الترميز الطويل في الخلفية)، وتاريخ انتهاء معرفة في مارس 2026. واعتباراً من 2026-11-23، تبلغ التسعيرة القياسية لواجهة البرمجة 3.00 دولار لكل مليون رمز إدخال، و0.15 دولار لكل مليون رمز إدخال مخزَّن مؤقتاً، و15.00 دولار لكل مليون رمز إخراج.
@@ -185,3 +187,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "جيميني 4 نيون (Gemini 4 Neon)." الإصدار 700c5f7e, 2026-11-23. https://mimirwiki.com/ar/wiki/gemini-4-neon
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/gemini-4-neon](https://mimirwiki.com/ar/wiki/gemini-4-neon)

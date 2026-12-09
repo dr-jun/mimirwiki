@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/de/wiki/us-international-trade-in-goods-and-services)
+
 # Außenhandel der USA mit Waren und Dienstleistungen
 
 > Das U.S. Census Bureau und das Bureau of Economic Analysis veröffentlichen monatlich einen gemeinsamen Bericht, der den Waren- und Dienstleistungshandel auf Zahlungsbilanzbasis zusammenführt. Laut dem am 8. Dezember 2026 veröffentlichten Bericht für Oktober 2026 stieg das Handelsdefizit um 15,7 Mrd. US-Dollar auf 120,3 Mrd. US-Dollar. Die Ausfuhren betrugen 331,4 Mrd. US-Dollar, die Einfuhren 451,6 Mrd. US-Dollar. Ein Überschuss von 30,0 Mrd. US-Dollar im Dienstleistungshandel glich das Warendefizit von 150,3 Mrd. US-Dollar teilweise aus.
@@ -124,3 +126,6 @@ Der gemeinsame Bericht von BEA und Census Bureau für November 2026 soll am Donn
 ## Diese Seite zitieren
 
 Mimirwiki. "Außenhandel der USA mit Waren und Dienstleistungen." Version 8b3a1d59, 2026-12-08. https://mimirwiki.com/de/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/de/wiki/us-international-trade-in-goods-and-services)

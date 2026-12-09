@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/fc-barcelona](https://mimirwiki.com/ar/wiki/fc-barcelona)
+
 # نادي برشلونة (FC Barcelona)
 
 > نادي برشلونة نادٍ لكرة القدم مقره في برشلونة، ويدربه هانزي فليك (Hansi Flick). وفي 25 نوفمبر 2026، فاز برشلونة على صباح إف كيه بنتيجة 4-1 خارج أرضه في باكو، في الجولة الخامسة من مرحلة الدوري في دوري أبطال أوروبا 2026-27. سجّل أنتوني غوردون (Anthony Gordon) هدفين، وسجّل كريم أديمي (Karim Adeyemi) وغابرييل جيسوس (Gabriel Jesus) هدفاً لكل منهما.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نادي برشلونة (FC Barcelona)." الإصدار 38999ff6, 2026-11-25. https://mimirwiki.com/ar/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/fc-barcelona](https://mimirwiki.com/ar/wiki/fc-barcelona)

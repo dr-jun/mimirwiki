@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/5g-standalone
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/5g-standalone](https://mimirwiki.com/zh/wiki/5g-standalone)
+
 # 5G 独立组网（5G SA）
 
 > 与将5G无线电与LTE核心网搭配使用的5G非独立组网（NSA）不同，5G独立组网（SA）的基站和核心网均采用5G，可支持网络切片和超低时延服务。在韩国，继KT于2021年7月推出后，LG U+将于2026年11月30日、SK电讯将于2026年12月1日推出全国性5G SA。
@@ -113,3 +115,6 @@ KT于2021年7月推出5G SA；LG U+将于2026年11月30日开始全国5G SA商�
 ## 引用本页
 
 Mimirwiki. "5G 独立组网（5G SA）." 版本 0cced286, 2026-11-26. https://mimirwiki.com/zh/wiki/5g-standalone
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/5g-standalone](https://mimirwiki.com/zh/wiki/5g-standalone)

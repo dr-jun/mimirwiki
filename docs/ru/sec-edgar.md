@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-edgar
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/sec-edgar](https://mimirwiki.com/ru/wiki/sec-edgar)
+
 # SEC EDGAR
 
 > EDGAR (Electronic Data Gathering, Analysis, and Retrieval)  -  основная система Комиссии по ценным бумагам и биржам США для подачи документов по ценным бумагам, в том числе форм 10-K, 10-Q и 8-K. Поиск в общедоступной базе бесплатный. Каждому подателю документов присваивается идентификатор Central Index Key (CIK). API на data.sec.gov возвращают данные в формате JSON, не требуют ключа и допускают до 10 автоматизированных запросов в секунду.
@@ -193,3 +195,6 @@ EDGAR Next  -  пакет поправок к правилам и формам, 
 ## Цитировать эту страницу
 
 Mimirwiki. "SEC EDGAR." Версия 0033ba50, 2026-11-21. https://mimirwiki.com/ru/wiki/sec-edgar
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/sec-edgar](https://mimirwiki.com/ru/wiki/sec-edgar)

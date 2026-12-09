@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/microsoft-365](https://mimirwiki.com/pt/wiki/microsoft-365)
+
 # Microsoft 365
 
 > O Microsoft 365 reúne aplicativos do Office com serviços em nuvem, incluindo Exchange Online e Teams. Uma cópia pública do Relatório Pós-Incidente da Microsoft, de 20 de novembro de 2026, atribui a interrupção de 12 de novembro de 2026 (EX1550543/MO1550821) a um defeito latente do Windows nos servidores de gateway do Exchange Online, combinado com manutenção, redirecionamento de tráfego do Teams e pico de carga. O status do serviço pode ser consultado no Centro de administração do Microsoft 365, na página pública de status do serviço da Microsoft ou pelo @MSFT365status no X.
@@ -115,3 +117,6 @@ A cópia pública do relatório lista ações de engenharia para o 4º trimestre
 ## Citar esta página
 
 Mimirwiki. "Microsoft 365." Versão c52704f2, 2026-11-25. https://mimirwiki.com/pt/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/microsoft-365](https://mimirwiki.com/pt/wiki/microsoft-365)

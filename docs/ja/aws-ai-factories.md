@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/aws-ai-factories](https://mimirwiki.com/ja/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factoriesは、専用のフルマネージドAIハードウェアとAWSサービスを顧客のデータセンター内に導入するサービスである。顧客が設置スペース、電力、冷却設備を提供し、AWSがTrainiumとNVIDIA GPUのクラスター、ネットワーク、Amazon Bedrockを運用する。2026年12月2日、AWSはAmazon Bedrockを通じて、AnthropicのClaudeとOpenAIのモデルのオンプレミス提供を開始した。
@@ -142,3 +144,6 @@ AWSは、顧客のデータセンターの準備が整い、AWSへの引き渡�
 ## このページを引用する
 
 Mimirwiki. "AWS AI Factories." 版 f8796152, 2026-12-03. https://mimirwiki.com/ja/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/aws-ai-factories](https://mimirwiki.com/ja/wiki/aws-ai-factories)

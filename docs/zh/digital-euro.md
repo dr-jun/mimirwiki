@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/digital-euro](https://mimirwiki.com/zh/wiki/digital-euro)
+
 # 数字欧元
 
 > 数字欧元是由欧洲中央银行（ECB）和欧元体系各国央行筹备的零售型央行数字货币（CBDC），用于补充整个欧元区的实体现金。2026年7月，欧洲央行选定36家支付服务提供商参加为期12个月的技术试点，试点计划于2027年下半年开始；最终是否发行取决于欧盟立法。
@@ -127,3 +129,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "数字欧元." 版本 3226bbf1, 2026-11-27. https://mimirwiki.com/zh/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/digital-euro](https://mimirwiki.com/zh/wiki/digital-euro)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ko/wiki/international-day-of-persons-with-disabilities)
+
 # 세계 장애인의 날
 
 > 1992년 유엔 총회 결의 47/3에 따라 제정된 세계 장애인의 날은 매년 12월 3일에 기념된다. 2026년 기념일은 유엔 장애인권리협약(CRPD) 채택 20주년을 맞으며, 유엔 본부는 2026년 12월 3일 오전 10시부터 오후 1시(미국 동부표준시)까지 온라인 기념행사를 예정했다. 안토니우 구테흐스 유엔 사무총장은 2026년 메시지에서 전 세계 국가의 90% 이상이 장애인 권리를 보장하는 법률을 갖추게 되었으나, 현장 이행의 진전은 여전히 고르지 않다고 밝혔다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "세계 장애인의 날." 버전 d29587f9, 2026-12-02. https://mimirwiki.com/ko/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ko/wiki/international-day-of-persons-with-disabilities)

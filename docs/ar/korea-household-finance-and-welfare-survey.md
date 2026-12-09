@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey)
+
 # مسح مالية الأسر وظروف معيشتها في كوريا الجنوبية
 
 > مسح مالية الأسر وظروف معيشتها مسح إحصائي وطني سنوي تجريه بالاشتراك وزارة البيانات والإحصاء في كوريا الجنوبية، وبنك كوريا، وهيئة الرقابة المالية. وأظهرت نتائج مسح 2026، الصادرة في 3 ديسمبر 2026، أن متوسط أصول الأسرة بلغ 594.78 مليون وون كوري ومتوسط التزاماتها 96.79 مليون وون في نهاية مارس 2026، وأن متوسط دخل الأسرة في 2025 بلغ 75.87 مليون وون ومعامل جيني 0.327.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مسح مالية الأسر وظروف معيشتها في كوريا الجنوبية." الإصدار b63dec7e, 2026-12-04. https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey)

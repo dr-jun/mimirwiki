@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/planktomya-kiiensis](https://mimirwiki.com/zh/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis
 
 > Planktomya kiiensis（Kiino-kohazegai）是一种在日本纪伊半岛潮间带发现的微小共生双壳类，由京都大学研究人员于2026年正式描述。研究团队结合线粒体COI与核ITS DNA分析、贝壳形态及星虫宿主鉴定，将其与Planktomya amamiensis复合体区分为独立的隐存种。
@@ -116,3 +118,6 @@ Planktomya kiiensis栖息于和歌山县纪伊半岛的潮间带泥沙滩，与�
 ## 引用本页
 
 Mimirwiki. "Planktomya kiiensis." 版本 3fe21279, 2026-11-28. https://mimirwiki.com/zh/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/planktomya-kiiensis](https://mimirwiki.com/zh/wiki/planktomya-kiiensis)

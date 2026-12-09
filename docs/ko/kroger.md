@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/kroger](https://mimirwiki.com/ko/wiki/kroger)
+
 # 크로거
 
 > 크로거(The Kroger Co., NYSE: KR)는 2,700곳 이상의 식료품점, 2,270개 약국, 1,700곳 이상의 주유소와 32개 식품 공장을 운영하는 미국 신시내티 기반 소매기업이다. 2026년 12월 3일 발표된 2026회계연도 3분기 실적에서 조정 EPS 1.23달러(전년 동기 대비 +17%), 연료 제외 동일점포 매출 +0.1%를 기록하고 20억 달러 자사주 매입 및 연간 조정 EPS 가이던스 5.20~5.35달러 상향을 발표했다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "크로거." 버전 443ae1c9, 2026-12-03. https://mimirwiki.com/ko/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/kroger](https://mimirwiki.com/ko/wiki/kroger)

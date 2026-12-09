@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ja/wiki/formula-one-2026-technical-regulations)
+
 # 2026年F1技術規則
 
 > 2026年規則では、空力とパワーユニットが異例の同時改定を受けた。グラウンドエフェクト用のベンチュリートンネルは、より平坦なフロア、大型ディフューザー、可動式のアクティブエアロに置き換えられた。パワーユニットは先進持続可能燃料を使用し、電動系と内燃機関の出力比をおおむね50対50とし、リチャージとブーストを備える。F1委員会は2026年9月に2027年に向けた一部修正に合意し、新規則の初年度は2026年12月6日のアブダビGPで終了した。
@@ -114,3 +116,6 @@ F1委員会は2026年9月21日の会合で、WMSCの承認を条件に、燃料�
 ## このページを引用する
 
 Mimirwiki. "2026年F1技術規則." 版 d17b9850, 2026-12-07. https://mimirwiki.com/ja/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ja/wiki/formula-one-2026-technical-regulations)

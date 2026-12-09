@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/it/wiki/us-international-trade-in-goods-and-services)
+
 # Commercio internazionale di beni e servizi degli Stati Uniti
 
 > Il rapporto mensile congiunto dello U.S. Census Bureau e del Bureau of Economic Analysis riunisce i dati sugli scambi di beni e servizi secondo i criteri della bilancia dei pagamenti. Il rapporto di ottobre 2026, pubblicato l’8 dicembre 2026, ha registrato un aumento del disavanzo commerciale di 15,7 miliardi di dollari, a 120,3 miliardi, con esportazioni per 331,4 miliardi e importazioni per 451,6 miliardi. Il disavanzo dei beni, pari a 150,3 miliardi, è stato parzialmente compensato da un avanzo dei servizi di 30,0 miliardi.
@@ -124,3 +126,6 @@ La pubblicazione congiunta del BEA e del Census Bureau relativa a novembre 2026 
 ## Cita questa pagina
 
 Mimirwiki. "Commercio internazionale di beni e servizi degli Stati Uniti." Versione 6e402a99, 2026-12-08. https://mimirwiki.com/it/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/it/wiki/us-international-trade-in-goods-and-services)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/environmental-lead-monitoring](https://mimirwiki.com/es/wiki/environmental-lead-monitoring)
+
 # Monitoreo ambiental de plomo
 
 > El monitoreo ambiental de plomo mide las concentraciones de plomo en el aire, el suelo, el polvo y el agua mediante monitores continuos y muestras de laboratorio, para rastrear la contaminación externa y orientar las acciones de salud pública. En Estados Unidos, las normas de aire de la EPA fijan un límite de promedio de 3 meses de 0.15 microgramos por metro cúbico, mientras que los Centros para el Control y la Prevención de Enfermedades (CDC) utilizan un valor de referencia de plomo en sangre (BLRV) de 3.5 microgramos por decilitro para las pruebas clínicas individuales de sangre.
@@ -123,3 +125,6 @@ El 26 de noviembre de 2026, la EPA informó que todos los monitores de aire Xact
 ## Citar esta página
 
 Mimirwiki. "Monitoreo ambiental de plomo." Versión 79991a84, 2026-11-26. https://mimirwiki.com/es/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/environmental-lead-monitoring](https://mimirwiki.com/es/wiki/environmental-lead-monitoring)

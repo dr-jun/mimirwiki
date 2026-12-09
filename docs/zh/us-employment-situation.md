@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-employment-situation](https://mimirwiki.com/zh/wiki/us-employment-situation)
+
 # 美国就业形势报告
 
 > 《美国就业形势报告》是美国劳工统计局依据住户调查和机构调查编制的月度报告，涵盖非农就业、失业率、工时和薪资。2026年12月4日发布的11月报告显示，非农就业人数小幅减少6,000人，失业率为4.0%。
@@ -132,3 +134,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "美国就业形势报告." 版本 4e4129ce, 2026-12-04. https://mimirwiki.com/zh/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-employment-situation](https://mimirwiki.com/zh/wiki/us-employment-situation)

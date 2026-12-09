@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ssd-backed-gpu-memory
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory)
+
 # توسيع ذاكرة GPU المدعوم بأقراص SSD
 
 > يوسّع توسيع ذاكرة GPU المدعوم بأقراص SSD الذاكرة الفعالة لوحدات GPU إلى ما بعد ذاكرة النطاق الترددي العالي (HBM)، عبر السماح لوحدات GPU بالوصول إلى بيانات دقيقة مخزنة على أقراص NVMe SSD عالية السرعة. وفي أواخر نوفمبر 2026، أجرت Kioxia وNVIDIA عرضاً لإثبات المفهوم باستخدام رف NVIDIA GB200 NVL72، و144 قرص Kioxia XD8 سعة 7.68 TB (بسعة خام تقارب 1.1 PB)، وبرنامج NVIDIA SCADA يستهدف قاعدة بيانات بحجم 2 تريليون متجه.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "توسيع ذاكرة GPU المدعوم بأقراص SSD." الإصدار 15952c3a, 2026-11-28. https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory)

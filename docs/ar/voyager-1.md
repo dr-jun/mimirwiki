@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/voyager-1](https://mimirwiki.com/ar/wiki/voyager-1)
+
 # فوياجر 1
 
 > فوياجر 1 مسبار فضائي تابع لناسا أُطلق عام 1977، واستكشف كوكبي المشتري وزحل ودخل الفضاء بين النجمي في أغسطس 2012. وفي 2026-11-18 الساعة 10:16:07 بالتوقيت العالمي المنسق أصبح أول جسم من صنع الإنسان يبلغ مسافة يوم ضوئي واحد من الأرض (نحو 16.1 مليار ميل، أو 25.9 مليار كيلومتر)، وأكدت ناسا ذلك في 2026-11-19 عبر الإشارة الحاملة وحسابات المسار.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "فوياجر 1." الإصدار 725800ed, 2026-11-25. https://mimirwiki.com/ar/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/voyager-1](https://mimirwiki.com/ar/wiki/voyager-1)

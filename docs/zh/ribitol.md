@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ribitol](https://mimirwiki.com/zh/wiki/ribitol)
+
 # 核糖醇(Ribitol / Welgemda)
 
 > 核糖醇(商品名Welgemda)是一种由BridgeBio Pharma开发的口服溶液，于2026年11月23日获美国FDA批准，成为首个治疗2I/R9型肢带型肌营养不良症(LGMD2I/R9)的药物。该药适用于体重至少30 kg的成人及儿童患者。在3期FORTIFY试验中，12个月的数据显示，与安慰剂相比，患者在100米计时测试速度和用力肺活量方面均有获益。
@@ -119,3 +121,6 @@ Welgemda需配制成口服溶液，每日两次：体重30至50 kg的患者每�
 ## 引用本页
 
 Mimirwiki. "核糖醇(Ribitol / Welgemda)." 版本 5eb0cf7c, 2026-11-27. https://mimirwiki.com/zh/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ribitol](https://mimirwiki.com/zh/wiki/ribitol)

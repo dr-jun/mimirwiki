@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/wiki/wallis-annenberg-wildlife-crossing)
+
 # Wallis Annenberg Wildlife Crossing
 
 > The Wallis Annenberg Wildlife Crossing is a wildlife overpass built across 10 lanes of the U.S. 101 freeway at Liberty Canyon in Los Angeles County, California, to reconnect the Santa Monica Mountains and the Simi Hills. Officially opened with a ribbon-cutting ceremony on December 2, 2026, the Caltrans and public-private partnership structure is now under scientific monitoring led by the U.S. National Park Service (NPS) using remote wildlife cameras to evaluate species crossings and habitat connectivity.
@@ -114,3 +116,6 @@ Not as of December 5, 2026; scientific monitoring has just begun following the D
 ## Cite this page
 
 Mimirwiki. "Wallis Annenberg Wildlife Crossing." Version 96507d4f, 2026-12-05. https://mimirwiki.com/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/wiki/wallis-annenberg-wildlife-crossing)

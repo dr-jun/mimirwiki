@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/wiki/korea-university-ai-subscription-program)
+
 # Korean University AI Group Subscription Program
 
 > The Korean University AI Group Subscription Program is a 2027 South Korean Ministry of Education program with a 19.96 billion KRW national budget (about 20 billion KRW) plus university matching funds. Through university consortia coordinated by the Korea Advancing Schools Foundation, participating institutions jointly contract paid generative AI services for enrolled undergraduate and graduate students starting in March 2027.
@@ -122,3 +124,6 @@ Following university applications and consortium formation in December 2026 and 
 ## Cite this page
 
 Mimirwiki. "Korean University AI Group Subscription Program." Version c852165f, 2026-12-07. https://mimirwiki.com/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/wiki/korea-university-ai-subscription-program)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sara-brenner](https://mimirwiki.com/ja/wiki/sara-brenner)
+
 # サラ・ブレンナー
 
 > サラ・ブレンナー（M.D.、M.P.H.）は予防医学医で、FDAの筆頭副長官を務める。FDAは2026年12月7日時点で、ブレンナーを長官代行として掲載している。2025年1月24日から3月26日にもFDA長官代行を務め、FDA、米国保健福祉省、ホワイトハウス、学術機関で保健政策の要職を歴任した。
@@ -123,3 +125,6 @@ FDAが掲載する連邦政府からの表彰には、米国保健福祉省のCO
 ## このページを引用する
 
 Mimirwiki. "サラ・ブレンナー." 版 8bc955db, 2026-12-08. https://mimirwiki.com/ja/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sara-brenner](https://mimirwiki.com/ja/wiki/sara-brenner)

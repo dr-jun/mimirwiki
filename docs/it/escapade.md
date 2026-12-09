@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/escapade](https://mimirwiki.com/it/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE è una missione NASA e UC Berkeley con due veicoli spaziali (Blue e Gold) che studia come il vento solare sottragga atmosfera a Marte. Lanciata il 2025-11-13 con il New Glenn di Blue Origin, gli orbiter costruiti da Rocket Lab hanno completato sorvoli terrestri con propulsione il 2026-11-07 e il 2026-11-09; la NASA ha diffuso le immagini di commiato della Terra il 2026-11-23, in vista dell'arrivo su Marte previsto per settembre 2027.
@@ -132,3 +134,6 @@ No. Al 2026-11-24 entrambi i veicoli sono in una crociera di 10 mesi verso Marte
 ## Cita questa pagina
 
 Mimirwiki. "ESCAPADE." Versione 7009e1ab, 2026-11-24. https://mimirwiki.com/it/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/escapade](https://mimirwiki.com/it/wiki/escapade)

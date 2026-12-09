@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-climate-stress-testing](https://mimirwiki.com/ko/wiki/korea-climate-stress-testing)
+
 # 한국 기후 스트레스 테스트
 
 > 한국 기후 스트레스 테스트는 한국은행, 금융감독원, 기상청이 공동으로 기후변화의 경제·금융 파급 경로를 점검하는 시나리오 분석 체계이다. 기존 2025~2100년 장기 테스트와 달리 2026년 단기 스트레스 테스트는 2026~2030년을 대상으로 국내 은행·보험사 39개 기관을 포괄했다. 2026년 12월 4일 발표된 한국은행 복합 시나리오에서는 2028년 GDP가 기준 시나리오 대비 2.5% 감소하고 물가상승률이 0.96%포인트 상승하는 것으로 추정됐다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 기후 스트레스 테스트." 버전 5473ab65, 2026-12-05. https://mimirwiki.com/ko/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-climate-stress-testing](https://mimirwiki.com/ko/wiki/korea-climate-stress-testing)

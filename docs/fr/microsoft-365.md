@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/microsoft-365](https://mimirwiki.com/fr/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 regroupe les applications Office et des services en nuage, dont Exchange Online et Teams. Selon une copie publique du rapport post-incident de Microsoft daté du 20 novembre 2026, la panne du 12 novembre 2026 (EX1550543/MO1550821) résulte d'un défaut latent de Windows dans les serveurs de passerelle d'Exchange Online, combiné à une maintenance, à un transfert du trafic Teams et à une charge de pointe. L'état du service se consulte dans le centre d'administration Microsoft 365, sur la page publique d'état du service de Microsoft, ou via @MSFT365status sur X.
@@ -115,3 +117,6 @@ La copie publique du rapport répertorie des actions d'ingénierie pour le CY26 
 ## Citer cette page
 
 Mimirwiki. "Microsoft 365." Version 2db9f7ce, 2026-11-25. https://mimirwiki.com/fr/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/microsoft-365](https://mimirwiki.com/fr/wiki/microsoft-365)

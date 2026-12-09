@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/minimax-m4](https://mimirwiki.com/ru/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4 представляет собой флагманскую изначально мультимодальную модель с архитектурой смеси экспертов (MoE), представленную MiniMax 3 декабря 2026 года. Она содержит 2,74 трлн параметров, активирует 66 млрд на токен, поддерживает контекстное окно в 1 млн токенов и рассчитана на работу на чипах разных семейств при ограниченных вычислительных ресурсах. На 6 декабря 2026 года модель доступна через MiniMax API, M Plan и MiniMax Code. API стоит 0,80 долл. США за миллион входных токенов и 3,10 долл. США за миллион выходных. Публикация открытых весов анонсирована.
@@ -120,3 +122,6 @@ MiniMax M4 использует архитектуру смеси эксперт
 ## Цитировать эту страницу
 
 Mimirwiki. "MiniMax M4." Версия 6d72f459, 2026-12-06. https://mimirwiki.com/ru/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/minimax-m4](https://mimirwiki.com/ru/wiki/minimax-m4)

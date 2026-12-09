@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/well-known-uri](https://mimirwiki.com/ar/wiki/well-known-uri)
+
 # معرّفات الموارد الموحّدة المعروفة
 
 > معرّفات الموارد الموحّدة المعروفة هي معرّفات يبدأ مسارها بـ /.well-known/، وتُستخدم للبيانات الوصفية على مستوى الأصل ولاكتشاف الخدمات. تحدّدها مواصفة IETF RFC 8615 الصادرة في مايو 2019، التي حلّت محل RFC 5785، وهي تنطبق على HTTP وHTTPS وWS وWSS. وتدير IANA سجل اللواحق وفق سياسة «اشتراط مواصفة»، ومن لواحقه security.txt وacme-challenge وopenid-configuration.
@@ -197,3 +199,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "معرّفات الموارد الموحّدة المعروفة." الإصدار bbb9c416, 2026-11-23. https://mimirwiki.com/ar/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/well-known-uri](https://mimirwiki.com/ar/wiki/well-known-uri)

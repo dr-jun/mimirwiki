@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/little-snitch-7](https://mimirwiki.com/ja/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Little Snitch 7（バージョン7.0、ビルド8100）は、Objective Developmentが2026年12月7日に公開した、macOS 15.4からmacOS 27までに対応するアプリケーションファイアウォールである。接続アラートから呼び出せる調査アシスタントを追加し、EU域内のプロキシサーバーを経由して見慣れない接続先を解説する。キャッシュに情報がない場合はAnthropicを利用する。従来のステータスメニューは、操作可能なコントロールセンターに置き換えられた。
@@ -118,3 +120,6 @@ Little Snitch 7.0はmacOS 15.4からmacOS 27 Golden Gateまでに対応する。
 ## このページを引用する
 
 Mimirwiki. "Little Snitch 7." 版 cb7490f5, 2026-12-08. https://mimirwiki.com/ja/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/little-snitch-7](https://mimirwiki.com/ja/wiki/little-snitch-7)

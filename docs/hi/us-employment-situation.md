@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-employment-situation](https://mimirwiki.com/hi/wiki/us-employment-situation)
+
 # अमेरिका में रोज़गार की स्थिति
 
 > ‘अमेरिका में रोज़गार की स्थिति’ अमेरिकी श्रम सांख्यिकी ब्यूरो की मासिक रिपोर्ट है। यह अलग-अलग परिवार और प्रतिष्ठान सर्वेक्षणों के आधार पर गैर-कृषि वेतनभोगी रोज़गार, बेरोज़गारी दर, काम के घंटे और कमाई के आँकड़े देती है। 4 दिसंबर 2026 को जारी नवंबर की रिपोर्ट में गैर-कृषि वेतनभोगी नौकरियाँ 6,000 घटीं और बेरोज़गारी दर 4.0 प्रतिशत रही।
@@ -132,3 +134,6 @@ BLS ने दिसंबर 2026 की रोज़गार स्थित�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अमेरिका में रोज़गार की स्थिति." संस्करण a2e0caff, 2026-12-04. https://mimirwiki.com/hi/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-employment-situation](https://mimirwiki.com/hi/wiki/us-employment-situation)

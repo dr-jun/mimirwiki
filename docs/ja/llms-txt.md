@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llms-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/llms-txt](https://mimirwiki.com/ja/wiki/llms-txt)
+
 # llms.txt
 
 > llms.txtは、通常/llms.txtに配置するMarkdownファイルを用いて、AIエージェントにウェブサイトの簡潔な概要と主要ページのクリーンなMarkdown版へのリンクを提供するウェブ慣例の提案である。ジェレミー・ハワードが2024年9月3日に公開し、2026年8月にバージョン2をリリースした。コミュニティによる提案であり、ファイルの公開は任意である。
@@ -171,3 +173,6 @@ RFC 9309で規定されているrobots.txtは、クローラーに対してサ�
 ## このページを引用する
 
 Mimirwiki. "llms.txt." 版 2d0dfaa8, 2026-11-21. https://mimirwiki.com/ja/wiki/llms-txt
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/llms-txt](https://mimirwiki.com/ja/wiki/llms-txt)

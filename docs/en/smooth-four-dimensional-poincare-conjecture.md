@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # Smooth Four-Dimensional Poincare Conjecture
 
 > In 1982, Michael H. Freedman proved the topological 4D Poincare conjecture, showing every topological 4-manifold homotopy-equivalent to S^4 is homeomorphic to S^4, while smooth equivalence (diffeomorphism) remained open. A counterexample is called an exotic 4-sphere. On December 4, 2026, OpenAI added six preprints (family 381) and an accompanying Lean formalization to github.com/openai/math, claiming an internal AI model constructed exotic 4-spheres via Khovanov homology and nonabelian monopoles; independent verification, peer review, and a Lean axiom audit remain unconfirmed.
@@ -118,3 +120,6 @@ Even when Lean type-checks a proof, independent mathematicians and Lean experts 
 ## Cite this page
 
 Mimirwiki. "Smooth Four-Dimensional Poincare Conjecture." Version 7a6d1b4b, 2026-12-07. https://mimirwiki.com/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/wiki/smooth-four-dimensional-poincare-conjecture)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/riemann-hypothesis](https://mimirwiki.com/hi/wiki/riemann-hypothesis)
+
 # रीमान परिकल्पना
 
 > 20 नवंबर 2026 को Anthropic के गणितज्ञ Levent Alpoge ने रीमान परिकल्पना और डिरिक्ले L-फ़ंक्शनों के लिए सामान्यीकृत रीमान परिकल्पना (GRH) के पूर्ण औपचारिक प्रमाण को 17 मिलियन लाइन की Lean 4 लाइब्रेरी (Lean v4.33.1 और Mathlib v4.33.1 पर 175,187 मॉड्यूल) के रूप में जारी किया। यह प्रमाण Claude AI के साथ छह सप्ताह में विकसित हुआ और इसमें sqrt(X) लंबाई के परिभाषित यूनिटरी समूहों पर पुनरावृत्त थीटा लिफ्ट का उपयोग हुआ। 21-22 नवंबर 2026 को Lean FRO, Mathlib Initiative और MIT के गणितज्ञ Andrew Sutherland ने पुष्टि की कि लाइब्रेरी बिना त्रुटि के compile होती है, केवल तीन मानक Lean axioms का उपयोग करती है, Mathlib की सटीक RiemannHypothesis परिभाषा से मेल खाती है और nanoda, con-leche, con-ron तथा lean4lean जैसे स्वतंत्र प्रूफ कर्नेल पास करती है। Alessandro Masullo का एक अलग, AI-रहित प्रीप्रिंट आठ घंटे के भीतर अंतरालों (gaps) के साथ पाया गया।
@@ -144,3 +146,6 @@ Mathlib की $\zeta(s)$ की विश्लेषणात्मक पर�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "रीमान परिकल्पना." संस्करण 1f912da1, 2026-11-24. https://mimirwiki.com/hi/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/riemann-hypothesis](https://mimirwiki.com/hi/wiki/riemann-hypothesis)

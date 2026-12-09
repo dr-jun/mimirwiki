@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/wiki/hiv-antiretroviral-therapy)
+
 # HIV Antiretroviral Therapy
 
 > HIV Antiretroviral Therapy (ART) suppresses HIV replication to protect immune health and prevent AIDS and transmission. UNAIDS 2026 estimates show 32.1 million of 41.0 million people living with HIV (78%) accessed ART in 2025, with 95% of those on treatment achieving viral suppression, while about 8.8 million remained untreated; WHO's January 2026 guidelines reaffirm dolutegravir-based regimens as preferred therapy.
@@ -123,3 +125,6 @@ UNAIDS 2025 estimates show treatment access reached 79% among adults (84% of adu
 ## Cite this page
 
 Mimirwiki. "HIV Antiretroviral Therapy." Version 1f4044d4, 2026-12-01. https://mimirwiki.com/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/wiki/hiv-antiretroviral-therapy)

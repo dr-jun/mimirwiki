@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/hi/wiki/wallis-annenberg-wildlife-crossing)
+
 # वॉलिस ऐननबर्ग वन्यजीव पारपथ
 
 > वॉलिस ऐननबर्ग वन्यजीव पारपथ कैलिफ़ोर्निया की लॉस एंजिलिस काउंटी में लिबर्टी कैन्यन के पास यू.एस. 101 फ़्रीवे की 10 लेनों के ऊपर बना पुल है। यह सांता मोनिका पर्वतमाला और सिमी पहाड़ियों को फिर से जोड़ता है। कैलट्रांस की भागीदारी वाली सार्वजनिक-निजी साझेदारी के तहत बने इस पुल का औपचारिक उद्घाटन 2 दिसंबर 2026 को फ़ीता काटकर किया गया। अमेरिकी राष्ट्रीय उद्यान सेवा (NPS) अब दूरस्थ कैमरों से निगरानी का नेतृत्व कर रही है ताकि पता चले कि कौन-सी प्रजातियाँ पुल पार करती हैं और दोनों आवासों के बीच संपर्क कितना बहाल हुआ है।
@@ -114,3 +116,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वॉलिस ऐननबर्ग वन्यजीव पारपथ." संस्करण a214c371, 2026-12-05. https://mimirwiki.com/hi/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/hi/wiki/wallis-annenberg-wildlife-crossing)

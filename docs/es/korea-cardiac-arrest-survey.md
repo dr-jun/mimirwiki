@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/es/wiki/korea-cardiac-arrest-survey)
+
 # Encuesta de Corea del Sur sobre el paro cardíaco súbito
 
 > La encuesta es un programa nacional de vigilancia que la KDCA y la Agencia Nacional de Bomberos pusieron en marcha en 2008 para seguir la evolución de los pacientes con paro cardíaco extrahospitalario. Las cifras de 2025, publicadas el 3 de diciembre de 2026, registraron 31.764 casos (62,3 por cada 100.000 habitantes), una tasa de supervivencia récord del 9,5 %, una tasa de recuperación de la función cerebral del 6,4 % y una tasa de reanimación cardiopulmonar (RCP) por testigos del 33,8 %.
@@ -133,3 +135,6 @@ En 2025, el 65,8 % de los casos ocurrió en lugares no públicos y el 47,1 % de 
 ## Citar esta página
 
 Mimirwiki. "Encuesta de Corea del Sur sobre el paro cardíaco súbito." Versión 2ae30cf9, 2026-12-04. https://mimirwiki.com/es/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/es/wiki/korea-cardiac-arrest-survey)

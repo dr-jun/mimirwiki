@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-greenlight
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/aws-greenlight](https://mimirwiki.com/ru/wiki/aws-greenlight)
+
 # AWS Greenlight
 
 > Анонсированный в предварительной версии 1 декабря 2026 года на AWS re:Invent, сервис AWS Greenlight переводит описанные на естественном языке или документированные процедуры в формальную логику и использует анализатор Dogwood для перебора каждой возможной последовательности вызовов инструментов агента в рамках сессии до активации политик. В отличие от модульных тестов, проверяющих лишь написанные примеры, Greenlight сообщает, имеет ли правило статус Verified, Not verified (с трассировкой контрпримера) или Inconclusive, и может воспроизводить прежние журналы вызовов для оценки последствий. Сроки общедоступности и объем после этапа превью не объявлены.
@@ -121,3 +123,6 @@ AWS отмечает, что Greenlight не может видеть, что и�
 ## Цитировать эту страницу
 
 Mimirwiki. "AWS Greenlight." Версия 6c953c78, 2026-12-02. https://mimirwiki.com/ru/wiki/aws-greenlight
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/aws-greenlight](https://mimirwiki.com/ru/wiki/aws-greenlight)

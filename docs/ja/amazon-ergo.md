@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-ergo
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/amazon-ergo](https://mimirwiki.com/ja/wiki/amazon-ergo)
+
 # Amazon Ergo
 
 > 2026年12月1日に発表された Amazon Ergo は、Amazon が自社開発した初のオープンウェイトモデルであり、総パラメータ数 1.1兆、トークンあたりのアクティブパラメータ数 550億で構成されている。100万トークンのコンテキストウィンドウと最大 131,072 トークンの出力に対応する。重みは Amazon Ergo Open-Weights License のもとで Hugging Face からダウンロード可能であり、AWS は Amazon Bedrock 上で入力100万トークンあたり 1.00ドル、出力100万トークンあたり 3.00ドル（Global CRIS Standard ティア）のマネージドホスティングを提供している。発売と同時に SGLang および Miles が Day-0 の推論および事後学習サポートを公開した。
@@ -131,3 +133,6 @@ AWS Bedrock モデルカードでは 2026年5月と記載されている一方�
 ## このページを引用する
 
 Mimirwiki. "Amazon Ergo." 版 70244ea5, 2026-12-02. https://mimirwiki.com/ja/wiki/amazon-ergo
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/amazon-ergo](https://mimirwiki.com/ja/wiki/amazon-ergo)

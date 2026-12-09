@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-harness
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/deepseek-harness](https://mimirwiki.com/ko/wiki/deepseek-harness)
+
 # 딥시크 하네스 (DeepSeek Harness)
 
 > 딥시크 하네스(dsh)는 딥시크 AI가 코디스 플러그인 구조로 공개한 개발자 프리뷰 단계의 오픈소스 에이전트 실행 프레임워크이다. 2026년 11월 28일 `dsh-v0.2.3-alpha.3` 프리릴리스에서 Feishu/Lark·QQ 어댑터를 포함한 실험적 메신저 패키지(@deepseek-ai/dsh-im·dsh-im-bundle)와 MCP 커넥터 관리, 음성 플러그인을 선보였다.
@@ -117,3 +119,6 @@ dsh-v0.2.3-alpha.3 문서 기준으로 Satori IM 코어와 Feishu/Lark 및 QQ �
 ## 이 문서 인용하기
 
 Mimirwiki. "딥시크 하네스 (DeepSeek Harness)." 버전 5f355f23, 2026-11-30. https://mimirwiki.com/ko/wiki/deepseek-harness
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/deepseek-harness](https://mimirwiki.com/ko/wiki/deepseek-harness)

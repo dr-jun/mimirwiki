@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-climate-stress-testing](https://mimirwiki.com/fr/wiki/korea-climate-stress-testing)
+
 # Tests de résistance climatique en Corée du Sud
 
 > La Banque de Corée (BOK), le Service de supervision financière (FSS) et l’Administration météorologique coréenne (KMA) mènent conjointement ces tests. Les exercices précédents couvraient la période 2025 à 2100. Le test à court terme de 2026 porte sur les risques physiques, de transition et combinés de 2026 à 2030 et couvre 39 banques et assureurs sud-coréens. Selon les résultats publiés le 4 décembre 2026, le scénario de chocs combinés pourrait placer le PIB de 2028 à 2,5 % sous son niveau de référence et l’inflation à 0,96 point de pourcentage au-dessus de son niveau de référence.
@@ -124,3 +126,6 @@ Non. Ces estimations proviennent de simulations fondées sur des hypothèses de 
 ## Citer cette page
 
 Mimirwiki. "Tests de résistance climatique en Corée du Sud." Version 0d3f1b80, 2026-12-05. https://mimirwiki.com/fr/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-climate-stress-testing](https://mimirwiki.com/fr/wiki/korea-climate-stress-testing)

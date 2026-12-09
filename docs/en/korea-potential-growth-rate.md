@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-potential-growth-rate](https://mimirwiki.com/wiki/korea-potential-growth-rate)
+
 # South Korea potential growth rate
 
 > In Issue Note No. 2026-33 published on December 2, 2026, the Bank of Korea estimated South Korea's average annual potential growth rate for 2026 to 2028 at around 2.4 percent, up 0.1 percentage point from roughly 2.3 percent in 2021 to 2025. Under the central bank's consistent methodology, this marks the first rebound since the 2000s, driven by a surge in total factor productivity (from 0.8 to 1.3 percentage points) amid the AI and semiconductor boom. Capital contribution dipped from 1.2 to 0.9 percentage points due to construction weakness, while labor input held steady at 0.3 percentage points.
@@ -121,3 +123,6 @@ In its November 2026 Economic Outlook, the Bank of Korea forecast actual real GD
 ## Cite this page
 
 Mimirwiki. "South Korea potential growth rate." Version b9fcb8f2, 2026-12-02. https://mimirwiki.com/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-potential-growth-rate](https://mimirwiki.com/wiki/korea-potential-growth-rate)

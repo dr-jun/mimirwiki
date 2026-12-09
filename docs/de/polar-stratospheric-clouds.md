@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/polar-stratospheric-clouds](https://mimirwiki.com/de/wiki/polar-stratospheric-clouds)
+
 # Polare Stratosphärenwolken
 
 > Polare Stratosphärenwolken (PSCs) entstehen im Winter in 15 bis 30 km Höhe in der polaren Stratosphäre bei Temperaturen unter rund 195 K. Sie bestehen aus Tröpfchen einer unterkühlten ternären Lösung, Kristallen aus Salpetersäuretrihydrat oder Wassereis. In Perlmuttwolken erzeugen Beugung und Interferenz des Lichts ein perlmuttartiges Schillern. Heterogene Reaktionen an den Oberflächen von PSC-Partikeln aktivieren Chlor und tragen zum Abbau stratosphärischen Ozons bei.
@@ -124,3 +126,6 @@ Laut Spaceweather.com wurden die Wolken am 6. Dezember 2026 gesichtet, noch vor 
 ## Diese Seite zitieren
 
 Mimirwiki. "Polare Stratosphärenwolken." Version d2f8da13, 2026-12-07. https://mimirwiki.com/de/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/polar-stratospheric-clouds](https://mimirwiki.com/de/wiki/polar-stratospheric-clouds)

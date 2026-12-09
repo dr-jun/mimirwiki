@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/robots-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/robots-txt](https://mimirwiki.com/hi/wiki/robots-txt)
+
 # robots.txt
 
 > robots.txt सादे पाठ की फ़ाइल है, जिसे वेबसाइट के मूल पथ (/robots.txt) पर रखा जाता है। यह Robots Exclusion Protocol (RFC 9309) के तहत स्वचालित क्रॉलरों को बताती है कि वे किन URI तक पहुँच सकते हैं और किन तक नहीं। मार्टिन कोस्टर ने 1994 में इस प्रथा को परिभाषित किया और IETF ने सितंबर 2022 में इसे मानकीकृत किया। इसके नियम पालन के लिए दिए गए निर्देश हैं और पहुँच का अधिकार नहीं देते।
@@ -187,3 +189,6 @@ RFC 9309 के अनुसार HTTP 400-499 उत्तर मिलने 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "robots.txt." संस्करण c1618842, 2026-11-23. https://mimirwiki.com/hi/wiki/robots-txt
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/robots-txt](https://mimirwiki.com/hi/wiki/robots-txt)

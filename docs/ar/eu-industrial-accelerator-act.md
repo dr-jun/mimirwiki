@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act)
+
 # قانون تسريع الصناعة في الاتحاد الأوروبي
 
 > قانون تسريع الصناعة (IAA) مقترح تشريعي اعتمدته المفوضية الأوروبية في 4 مارس 2026، ويهدف إلى رفع حصة التصنيع إلى 20% من الناتج المحلي الإجمالي للاتحاد بحلول 2035. ويضع معايير للتصنيع في الاتحاد وانخفاض الانبعاثات الكربونية في المشتريات العامة والدعم للصلب والأسمنت والألومنيوم والسيارات والتقنيات النظيفة. وفي 3 ديسمبر 2026، ظلّت الدول الأعضاء منقسمة بشأن أهلية الدول غير الأعضاء لتوريد المركبات الكهربائية ومكوّناتها.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "قانون تسريع الصناعة في الاتحاد الأوروبي." الإصدار 39c10f9b, 2026-12-04. https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act)

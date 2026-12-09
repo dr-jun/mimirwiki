@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/mini-frontier-lab](https://mimirwiki.com/de/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Mini-Frontier-Lab (MFL) ist ein im Dezember 2026 von Meta und beteiligten Hochschulen veröffentlichter Benchmark. Er prüft KI-Agenten anhand von 29 ergebnisoffenen LLM-Forschungsaufgaben auf einem Knoten mit acht GPUs sowie anhand von Aufgabenketten. Eine Kette führt in fünf Schritten von zufälligen Gewichten zu einem Chatmodell. Unter acht getesteten Spitzenmodellen lag die höchste Trefferquote beim Erreichen des von menschlichen Fachleuten vorgegebenen Leistungsniveaus bei 3,4 % (pass@1).
@@ -118,3 +120,6 @@ Die abschließenden Checkpoints werden mit dem mini-AA-Index bewertet. Er kombin
 ## Diese Seite zitieren
 
 Mimirwiki. "Mini-Frontier-Lab." Version d9440c7a, 2026-12-07. https://mimirwiki.com/de/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/mini-frontier-lab](https://mimirwiki.com/de/wiki/mini-frontier-lab)

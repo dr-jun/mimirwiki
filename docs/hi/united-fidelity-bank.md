@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/united-fidelity-bank](https://mimirwiki.com/hi/wiki/united-fidelity-bank)
+
 # यूनाइटेड फिडेलिटी बैंक (United Fidelity Bank)
 
 > United Fidelity Bank, F.S.B. इंडियाना के इवांसविल स्थित एक संघीय बचत बैंक था, जिसकी परिसंपत्तियाँ लगभग 5.9 अरब अमेरिकी डॉलर थीं। 27 नवंबर 2026 को OCC ने इसे बंद किया और FDIC को रिसीवर नियुक्त किया गया। क्रय-और-अधिग्रहण समझौते के तहत First-Citizens Bank & Trust Company ने लगभग सभी जमाराशियाँ और परिसंपत्तियाँ अपने हाथ में लीं और सभी 22 शाखाएँ First Citizens के स्थानों के रूप में फिर से खोल दीं।
@@ -118,3 +120,6 @@ First-Citizens Bank & Trust Company ने लगभग सभी जमार�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूनाइटेड फिडेलिटी बैंक (United Fidelity Bank)." संस्करण 969d7c80, 2026-11-28. https://mimirwiki.com/hi/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/united-fidelity-bank](https://mimirwiki.com/hi/wiki/united-fidelity-bank)

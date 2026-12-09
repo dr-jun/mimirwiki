@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/fr/wiki/amazon-neptune-graph-sessions)
+
 # Amazon Neptune Graph Sessions
 
 > Amazon Neptune Graph Sessions est un mode de calcul pour les graphes d’Amazon Neptune Analytics, disponible depuis le 27 novembre 2026. Les sessions démarrent à 4 ou 8 s-NCU et peuvent doubler leur capacité mémoire initiale. Le calcul s’arrête après 15 minutes d’inactivité et reprend en moins de 20 secondes. Les données du graphe et les index vectoriels sont conservés.
@@ -127,3 +129,6 @@ Les quotas par défaut, ajustables pour chaque région, autorisent jusqu’à 25
 ## Citer cette page
 
 Mimirwiki. "Amazon Neptune Graph Sessions." Version f8a7fbe5, 2026-11-30. https://mimirwiki.com/fr/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/fr/wiki/amazon-neptune-graph-sessions)

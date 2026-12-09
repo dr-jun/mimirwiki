@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/it/wiki/eu-ngt-plant-regulation)
+
 # Regolamento dell'UE sulle piante ottenute mediante nuove tecniche genomiche
 
 > Il regolamento (UE) 2026/1388, adottato il 17 giugno 2026, disciplina le piante ottenute mediante mutagenesi mirata e cisgenesi, entrambe nuove tecniche genomiche (NGT), e i prodotti da esse derivati. È entrato in vigore il 16 luglio 2026 e si applicherà dal 17 luglio 2028. Per le piante NGT-1 prevede l'etichettatura delle sementi e l'iscrizione in una banca dati pubblica. Alle piante NGT-2 si applicano integralmente le norme vigenti sulla tracciabilità e sull'etichettatura degli OGM.
@@ -132,3 +134,6 @@ Sì. Le piante NGT possono essere brevettate, ad eccezione dei caratteri o delle
 ## Cita questa pagina
 
 Mimirwiki. "Regolamento dell'UE sulle piante ottenute mediante nuove tecniche genomiche." Versione 08158aa9, 2026-12-03. https://mimirwiki.com/it/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/it/wiki/eu-ngt-plant-regulation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/h3-launch-vehicle](https://mimirwiki.com/ko/wiki/h3-launch-vehicle)
+
 # H3 발사체 (H3 Launch Vehicle)
 
 > H3 발사체는 H-IIA·H-IIB의 후속으로 JAXA와 미쓰비시중공업(MHI)이 공동 개발한 일본의 2단 액체연료 주력 로켓이다. 2026년 11월 20일 양 기관은 LE-9 Type 1A 엔진 적용 H3 22형태의 법적 발사 실시자 권한을 11호기(2027년 1월 11일 예정)부터 MHI로 단계 이관하기로 합의했다.
@@ -123,3 +125,6 @@ H3 11호기(H3-F11)로, 2027년 1월 11일 오전 8시~10시(일본 시각) 다�
 ## 이 문서 인용하기
 
 Mimirwiki. "H3 발사체 (H3 Launch Vehicle)." 버전 a27f5ecf, 2026-11-27. https://mimirwiki.com/ko/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/h3-launch-vehicle](https://mimirwiki.com/ko/wiki/h3-launch-vehicle)

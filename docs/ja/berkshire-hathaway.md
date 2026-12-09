@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/berkshire-hathaway
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/berkshire-hathaway](https://mimirwiki.com/ja/wiki/berkshire-hathaway)
+
 # バークシャー・ハサウェイ
 
 > バークシャー・ハサウェイ（NYSE: BRK.A, BRK.B）は、1970年から取締役会長を務め、2025年12月31日に最高経営責任者（CEO）を、2026年9月に取締役会長をそれぞれ退任したウォーレン・E・バフェット氏が長年にわたり率いてきた米国の多角化持株会社である。2026年12月1日、同社は名誉会長であったウォーレン・バフェット氏が96歳で死去したと発表した。発表時点で、グレッグ・アベル氏がCEOを、ハワード・バフェット氏が取締役会長を務めており、経営陣および取締役会の役割はすでにバフェット氏の名誉会長職から分離されていた。
@@ -127,3 +129,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "バークシャー・ハサウェイ." 版 637939cd, 2026-12-02. https://mimirwiki.com/ja/wiki/berkshire-hathaway
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/berkshire-hathaway](https://mimirwiki.com/ja/wiki/berkshire-hathaway)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xbrl
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/xbrl](https://mimirwiki.com/ja/wiki/xbrl)
+
 # XBRL（拡張可能な事業報告言語）
 
 > XBRLは、財務・事業の開示情報にタグを付け、ソフトウェアで報告値を自動的に読み取り、検証・比較できるようにするオープンな電子報告標準である。タクソノミが報告項目とその関係を定義し、インスタンス文書が各項目に値、期間、単位を対応付ける。インラインXBRL（iXBRL）はHTMLやXHTML文書にXBRLタグを直接埋め込む方式で、米国証券取引委員会（SEC）の規則や欧州連合（EU）のESEFなど、主要な開示制度で義務付けられている。
@@ -121,3 +123,6 @@ SECは17 CFR §232.405に基づき、インラインXBRL形式でインタラク
 ## このページを引用する
 
 Mimirwiki. "XBRL（拡張可能な事業報告言語）." 版 49a9a4b1, 2026-12-04. https://mimirwiki.com/ja/wiki/xbrl
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/xbrl](https://mimirwiki.com/ja/wiki/xbrl)

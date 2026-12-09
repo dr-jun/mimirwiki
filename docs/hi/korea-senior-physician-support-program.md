@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-senior-physician-support-program](https://mimirwiki.com/hi/wiki/korea-senior-physician-support-program)
+
 # कोरिया वरिष्ठ चिकित्सक सहायता कार्यक्रम
 
 > MOHW और NMC वरिष्ठ चिकित्सक सहायता केंद्र द्वारा संचालित कोरिया वरिष्ठ चिकित्सक सहायता कार्यक्रम नैदानिक करियर मानकों को पूरा करने वाले 60 वर्ष या उससे अधिक आयु के चिकित्सकों को क्षेत्रीय सार्वजनिक स्वास्थ्य संस्थानों से जोड़ता है। पात्र भर्ती संस्थान पूर्णकालिक रोजगार (प्रति सप्ताह कम से कम 30 घंटे) के लिए अधिकतम 12 महीनों तक 11 मिलियन KRW प्रति माह के भर्ती अनुदान हेतु अलग से आवेदन कर सकते हैं। 2 दिसंबर 2026 को, MOHW और NMC ने DoctorLink ऑनलाइन मिलान मंच के अगस्त 2026 के नवीनीकरण के बाद कार्यक्रम संचालन की समीक्षा हेतु 2026 वरिष्ठ चिकित्सक सहायता कार्यक्रम संगोष्ठी का आयोजन किया।
@@ -123,3 +125,6 @@ MOHW और NMC ने परिचालन परिणामों की स
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया वरिष्ठ चिकित्सक सहायता कार्यक्रम." संस्करण 68bdd042, 2026-12-02. https://mimirwiki.com/hi/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-senior-physician-support-program](https://mimirwiki.com/hi/wiki/korea-senior-physician-support-program)

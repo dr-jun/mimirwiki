@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/de/wiki/korea-public-policy-health-benefits)
+
 # Gesundheitsleistungen im Rahmen öffentlicher Politik in Südkorea (Public Policy Health Benefits in South Korea)
 
 > Gesundheitsleistungen im Rahmen öffentlicher Politik in Südkorea sind ein vorgeschlagener Erstattungsrahmen der Nationalen Krankenversicherung, den das Gesundheits- und Sozialministerium am 27. November 2026 angekündigt hat. Er soll am 1. Januar 2027 in Kraft treten. Krankenhäuser werden für den Erhalt der Grundversorgung in den Regionen vergütet, und Patienten müssen auf ausgewiesene regionale Gebührenzuschläge keine Zuzahlungen leisten.
@@ -119,3 +121,6 @@ Ab 1. Mai 2027 übernimmt die Nationale Krankenversicherung die Kosten für Blut
 ## Diese Seite zitieren
 
 Mimirwiki. "Gesundheitsleistungen im Rahmen öffentlicher Politik in Südkorea (Public Policy Health Benefits in South Korea)." Version 4db6eec5, 2026-11-28. https://mimirwiki.com/de/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/de/wiki/korea-public-policy-health-benefits)

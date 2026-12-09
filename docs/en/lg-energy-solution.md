@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/lg-energy-solution](https://mimirwiki.com/wiki/lg-energy-solution)
+
 # LG Energy Solution
 
 > Operating 15 global manufacturing facilities across South Korea, Europe, and North America, LG Energy Solution posted KRW 9.6 trillion in consolidated Q3 2026 revenue (+27.6% QoQ) and KRW 756 billion in operating profit, driven by expanding North American ESS and EV shipments. After detecting an external cyberattack early on December 6, 2026, and preemptively halting all 15 plants, the company stated on December 7 that 7 of its 15 global facilities had completed system inspections and resumed production as of 3:00 p.m. KST.
@@ -114,3 +116,6 @@ The company is scaling localized North American LFP ESS production to over 50 GW
 ## Cite this page
 
 Mimirwiki. "LG Energy Solution." Version 0dc0ced2, 2026-12-07. https://mimirwiki.com/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/wiki/lg-energy-solution](https://mimirwiki.com/wiki/lg-energy-solution)

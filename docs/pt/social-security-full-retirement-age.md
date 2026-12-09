@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/social-security-full-retirement-age](https://mimirwiki.com/pt/wiki/social-security-full-retirement-age)
+
 # Idade Plena de Aposentadoria da Seguridade Social
 
 > Pela legislação federal da Seguridade Social (42 U.S.C. §416 e 20 CFR §404.409), a Idade Plena de Aposentadoria subiu gradualmente de 65 anos, para quem nasceu antes de 1938, para 67 anos, para quem nasceu em 1960 ou depois. Requerer já aos 62 anos reduz permanentemente o benefício mensal, enquanto adiar além da FRA aumenta o benefício até os 70 anos. Em 20 de novembro de 2026, a Lei Claiming Age Clarity (H.R. 5284) foi sancionada, determinando que a Administração da Seguridade Social substitua o termo 'full retirement age' por 'standard monthly benefit age' nos materiais da agência, sem alterar as idades de benefício previstas em lei.
@@ -119,3 +121,6 @@ Pela Seção 2 da H.R. 5284, o Comissário da Seguridade Social deve implementar
 ## Citar esta página
 
 Mimirwiki. "Idade Plena de Aposentadoria da Seguridade Social." Versão 99731df1, 2026-11-29. https://mimirwiki.com/pt/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/social-security-full-retirement-age](https://mimirwiki.com/pt/wiki/social-security-full-retirement-age)

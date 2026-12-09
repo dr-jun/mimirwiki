@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lumentum
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/lumentum](https://mimirwiki.com/it/wiki/lumentum)
+
 # Lumentum Holdings
 
 > Il 1° novembre 2026 (annunciato il 2 novembre), Marvell Technology (NASDAQ: MRVL) e Lumentum hanno firmato un accordo definitivo di fusione interamente in azioni in base al quale gli azionisti di Lumentum riceveranno 4,500 azioni Marvell per ogni azione Lumentum, implicando un valore d'impresa di 115 miliardi di dollari (circa 1.132 dollari per azione, un premio del 23,9% rispetto ai prezzi di chiusura del 28 ottobre 2026). Dopo il closing, gli azionisti di Marvell e Lumentum deterrebbero rispettivamente circa il 67% e il 33% della società combinata. Il 1° dicembre 2026 Marvell ha depositato presso la SEC la dichiarazione di registrazione Form S-4 e la delega congiunta; il closing resta soggetto alle approvazioni degli azionisti e delle autorità regolatorie.
@@ -122,3 +124,6 @@ No. Al 2 dicembre 2026 l'operazione rimane pendente e soggetta alle approvazioni
 ## Cita questa pagina
 
 Mimirwiki. "Lumentum Holdings." Versione 0ccfdcf2, 2026-12-02. https://mimirwiki.com/it/wiki/lumentum
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/lumentum](https://mimirwiki.com/it/wiki/lumentum)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits)
+
 # Prestazioni sanitarie di politica pubblica in Corea del Sud
 
 > Le prestazioni sanitarie di politica pubblica in Corea del Sud sono un sistema di rimborso dell’assicurazione sanitaria nazionale proposto dal Ministero della Salute e del Welfare il 27 novembre 2026. La riforma, con entrata in vigore prevista per il 1° gennaio 2027, remunera gli ospedali che garantiscono l’assistenza essenziale a livello regionale ed esenta i pazienti dalla compartecipazione al costo delle maggiorazioni tariffarie regionali designate.
@@ -119,3 +121,6 @@ Dal 1° maggio 2027 l’assicurazione sanitaria nazionale coprirà, tra le spese
 ## Cita questa pagina
 
 Mimirwiki. "Prestazioni sanitarie di politica pubblica in Corea del Sud." Versione dff431ba, 2026-11-28. https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/wiki/korea-antimicrobial-stewardship-program)
+
 # Korea Antimicrobial Stewardship Program
 
 > The Korea Antimicrobial Stewardship Program (ASP) is a national hospital-based program launched as a three-year pilot in November 2024 by the Korea Disease Control and Prevention Agency (KDCA) with National Health Insurance financing. Multidisciplinary physician-pharmacist teams review and intervene in antibiotic prescriptions. In Year 1, 78 hospitals performed 321,661 interventions with an 81.9% acceptance rate; on December 3, 2026, KDCA's 2027 budget raised national AMR plan funding to KRW 3.7 billion including field-tailored ASP infrastructure.
@@ -125,3 +127,6 @@ KDCA's finalized 2027 budget raised National AMR Action Plan funding from KRW 2.
 ## Cite this page
 
 Mimirwiki. "Korea Antimicrobial Stewardship Program." Version 1f7ff5bc, 2026-12-05. https://mimirwiki.com/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/wiki/korea-antimicrobial-stewardship-program)

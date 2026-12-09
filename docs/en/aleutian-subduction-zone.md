@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/aleutian-subduction-zone](https://mimirwiki.com/wiki/aleutian-subduction-zone)
+
 # Aleutian Subduction Zone
 
 > The Aleutian Subduction Zone is an active convergent margin where the Pacific Plate dives under the North American Plate, generating frequent large earthquakes and tsunami risk across the North Pacific. On November 30, 2026 UTC (November 29 local time), the USGS recorded a magnitude 7.4 earthquake 295 km east-southeast of Attu Station, Alaska, at a depth of 10 km.
@@ -116,3 +118,6 @@ Magnitude reflects energy released at the earthquake source, while tsunami gener
 ## Cite this page
 
 Mimirwiki. "Aleutian Subduction Zone." Version 6a19965f, 2026-11-30. https://mimirwiki.com/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/wiki/aleutian-subduction-zone](https://mimirwiki.com/wiki/aleutian-subduction-zone)

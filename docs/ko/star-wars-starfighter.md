@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/star-wars-starfighter
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/star-wars-starfighter](https://mimirwiki.com/ko/wiki/star-wars-starfighter)
+
 # 스타워즈: 스타파이터
 
 > 스타워즈: 스타파이터는 숀 레비 감독, 조너선 트로퍼 각본, 라이언 고슬링 주연(케이드 오베론 역)의 루카스필름 독립 극장용 스타워즈 영화이다. 《라이즈 오브 스카이워커》 약 5년 뒤를 배경으로 2025년 8월 영국에서 촬영을 시작했으며, 2026년 11월 30일 첫 티저 예고편을 공개했고 2027년 5월 28일 일반 극장과 IMAX 70mm로 개봉할 예정이다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "스타워즈: 스타파이터." 버전 0e0e440b, 2026-12-01. https://mimirwiki.com/ko/wiki/star-wars-starfighter
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/star-wars-starfighter](https://mimirwiki.com/ko/wiki/star-wars-starfighter)

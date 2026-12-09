@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ko/wiki/korea-research-institute-spin-offs)
+
 # 한국 연구소기업 제도
 
 > 한국 연구소기업 제도는 「연구개발특구의 육성에 관한 특별법」 제9조의3에 따라 공공연구기관이나 대학 등이 자본금의 10% 이상을 출자해 연구개발특구 내에 설립하는 공공기술 사업화 기업 제도이다. 2026년 11월 말 기준 전국 19개 광역·강소특구에서 1,389개 사가 운영 중이다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 연구소기업 제도." 버전 ef6422b6, 2026-12-07. https://mimirwiki.com/ko/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ko/wiki/korea-research-institute-spin-offs)

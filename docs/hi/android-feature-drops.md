@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/android-feature-drops
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/android-feature-drops](https://mimirwiki.com/hi/wiki/android-feature-drops)
+
 # Android फ़ीचर ड्रॉप्स
 
 > Android फ़ीचर ड्रॉप्स उपयोगकर्ताओं के लिए नई सुविधाओं के अपडेट हैं, जिन्हें Google बड़े वार्षिक Android अपग्रेड की प्रतीक्षा किए बिना Google System Services और ऐप अपडेट के ज़रिए जारी करता है। 1 दिसंबर 2026 को घोषित Android ड्रॉप में सात नए अपडेट शामिल थे। इनमें पास के डिवाइस पर सामग्री भेजने के लिए Tap to Share, फ़ोटो से वीडियो बनाने के टूल और परिवार की सेटिंग में सुधार शामिल थे। डिवाइस की पात्रता और सुविधाएँ मिलने का समय हार्डवेयर, क्षेत्र और खाते के अनुसार अलग-अलग होते हैं।
@@ -112,3 +114,6 @@ Google फ़ीचर ड्रॉप की कई सुविधाएँ Go
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Android फ़ीचर ड्रॉप्स." संस्करण e2d10806, 2026-12-05. https://mimirwiki.com/hi/wiki/android-feature-drops
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/android-feature-drops](https://mimirwiki.com/hi/wiki/android-feature-drops)

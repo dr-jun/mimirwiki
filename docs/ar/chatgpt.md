@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/chatgpt
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/chatgpt](https://mimirwiki.com/ar/wiki/chatgpt)
+
 # ChatGPT (شات جي بي تي)
 
 > ChatGPT تطبيق ذكاء اصطناعي حواري من تطوير OpenAI، أُطلق في 30 نوفمبر 2022. واعتباراً من 2026-11-23، يجمع بين المحادثة والبحث على الويب وChatGPT Work للمستندات والجداول الإلكترونية، ووكيل البرمجة Codex، وذلك عبر تطبيقات الويب وسطح المكتب والهاتف. وتقدم OpenAI خطط Free وGo وPlus وPro بثلاثة مستويات وBusiness وEnterprise وEdu.
@@ -207,3 +209,6 @@ ChatGPT Search هو قدرة البحث على الويب المدمجة داخ�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ChatGPT (شات جي بي تي)." الإصدار fddff1c5, 2026-11-28. https://mimirwiki.com/ar/wiki/chatgpt
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/chatgpt](https://mimirwiki.com/ar/wiki/chatgpt)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ru/wiki/frontier-ai-safety-evaluations)
+
 # Оценка безопасности передовых моделей ИИ
 
 > Оценка безопасности передовых моделей ИИ выявляет серьёзные риски, связанные с кибербезопасностью, утратой контроля со стороны человека, способностью убеждать и национальной безопасностью. Британский Институт безопасности ИИ (AISI, переименован в феврале 2025 года) и американский Центр стандартов и инноваций в области ИИ (CAISI) при NIST проводят испытания до внедрения по соглашениям с разработчиками. 8 декабря 2026 года Microsoft опубликовала доклад «AI Safety Can't Wait», предложив расширить испытания, законодательно ограничить опасные возможности, ввести проверку клиентов (KYC) с учётом риска и согласовать подходы на международном уровне.
@@ -120,3 +122,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Оценка безопасности передовых моделей ИИ." Версия 31a2ed98, 2026-12-09. https://mimirwiki.com/ru/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ru/wiki/frontier-ai-safety-evaluations)

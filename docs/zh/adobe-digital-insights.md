@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/adobe-digital-insights](https://mimirwiki.com/zh/wiki/adobe-digital-insights)
+
 # Adobe 数字洞察（Adobe Digital Insights）
 
 > 依托 Adobe Analytics 覆盖美国零售网站超过1万亿次访问、1亿个SKU和18个产品类别，Adobe 数字洞察将美国直接线上消费和线上通胀与实体店销售分开追踪。2026年9月，Adobe 预测2026年11月1日至12月31日美国线上假日消费为2751亿美元（同比增长6.7%），其中网络星期为475亿美元；2025年假日季的记录为2578亿美元。
@@ -123,3 +125,6 @@ Adobe 报告2025年美国假日季线上消费总额为2578亿美元，其中为
 ## 引用本页
 
 Mimirwiki. "Adobe 数字洞察（Adobe Digital Insights）." 版本 ef2632bf, 2026-11-29. https://mimirwiki.com/zh/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/adobe-digital-insights](https://mimirwiki.com/zh/wiki/adobe-digital-insights)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/it/wiki/fda-breakthrough-therapy-designation)
+
 # Designazione di terapia innovativa della FDA
 
 > La designazione di terapia innovativa della FDA è un programma regolatorio statunitense istituito nel 2012 dalla sezione 902 del FDASIA per accelerare lo sviluppo e la valutazione di farmaci sperimentali per patologie gravi o potenzialmente letali. Richiede dati clinici preliminari che suggeriscano un miglioramento sostanziale rispetto alla terapia disponibile per un endpoint clinicamente significativo. Prevede una consulenza intensiva della FDA e il coinvolgimento dei suoi dirigenti. L'autorizzazione all'immissione in commercio segue un iter distinto.
@@ -125,3 +127,6 @@ Il 2 dicembre 2026, Targeted Oncology ha riferito che la FDA ha concesso la desi
 ## Cita questa pagina
 
 Mimirwiki. "Designazione di terapia innovativa della FDA." Versione 733c6108, 2026-12-03. https://mimirwiki.com/it/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/it/wiki/fda-breakthrough-therapy-designation)

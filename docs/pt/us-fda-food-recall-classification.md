@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-fda-food-recall-classification](https://mimirwiki.com/pt/wiki/us-fda-food-recall-classification)
+
 # Classificação dos recolhimentos de alimentos pela FDA
 
 > Nos termos da subparte C da parte 7 do 21 CFR, a FDA classifica os recolhimentos de alimentos e outros produtos que regula em classe I (probabilidade razoável de efeitos graves à saúde ou morte), classe II (efeitos temporários ou clinicamente reversíveis, ou risco remoto de efeitos graves) ou classe III (efeitos adversos à saúde improváveis).
@@ -132,3 +134,6 @@ A seção 423 da Lei Federal de Alimentos, Medicamentos e Cosméticos (21 U.S.C.
 ## Citar esta página
 
 Mimirwiki. "Classificação dos recolhimentos de alimentos pela FDA." Versão 70796254, 2026-12-07. https://mimirwiki.com/pt/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-fda-food-recall-classification](https://mimirwiki.com/pt/wiki/us-fda-food-recall-classification)

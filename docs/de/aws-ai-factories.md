@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/aws-ai-factories](https://mimirwiki.com/de/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factories stellt dedizierte, vollständig verwaltete KI-Hardware und AWS-Dienste im Kundenrechenzentrum bereit. Der Kunde stellt Fläche, Strom und Kühlung bereit, AWS betreibt Trainium- und NVIDIA-GPU-Cluster, das Netzwerk und Amazon Bedrock. Seit dem 2. Dezember 2026 sind dort über Amazon Bedrock auch Modelle von Anthropic (Claude) und OpenAI lokal verfügbar.
@@ -142,3 +144,6 @@ Laut den AWS AI Factories FAQ (Stand Dezember 2026) gehören AWS Trainium (Trn3 
 ## Diese Seite zitieren
 
 Mimirwiki. "AWS AI Factories." Version 4e850623, 2026-12-03. https://mimirwiki.com/de/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/aws-ai-factories](https://mimirwiki.com/de/wiki/aws-ai-factories)

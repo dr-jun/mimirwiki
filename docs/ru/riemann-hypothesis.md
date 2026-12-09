@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/riemann-hypothesis](https://mimirwiki.com/ru/wiki/riemann-hypothesis)
+
 # Гипотеза Римана
 
 > 20 ноября 2026 года математик Anthropic Левент Альпоге опубликовал полное формальное доказательство гипотезы Римана и обобщённой гипотезы Римана (GRH) для L-функций Дирихле в виде библиотеки на Lean 4 объёмом 17 миллионов строк (175 187 модулей, Lean v4.33.1 и Mathlib v4.33.1). Работа велась шесть недель совместно с ИИ Claude и использовала итерированные тета-подъёмы через вполне определённые унитарные группы длины, пропорциональной sqrt(X). 21–22 ноября 2026 года Lean FRO, Mathlib Initiative и математик MIT Эндрю Сазерленд подтвердили, что библиотека компилируется без ошибок, использует только три стандартные аксиомы Lean, соответствует точной формулировке RiemannHypothesis из Mathlib и проходит независимые проверочные ядра (nanoda, con-leche, con-ron и lean4lean). Отдельный препринт Алессандро Масулло, созданный без ИИ, содержал пробелы, выявленные в течение восьми часов.
@@ -144,3 +146,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Гипотеза Римана." Версия 0a7bfe3a, 2026-11-24. https://mimirwiki.com/ru/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/riemann-hypothesis](https://mimirwiki.com/ru/wiki/riemann-hypothesis)

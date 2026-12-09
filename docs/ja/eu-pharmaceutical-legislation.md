@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ja/wiki/eu-pharmaceutical-legislation)
+
 # EU医薬品法制パッケージ（2026年）
 
 > EU医薬品法制パッケージは、規則（EU）2026/2648と指令（EU）2026/2649からなり、EUのヒト用医薬品法制では20年余りで最大の改革として、2026年12月3日にEU官報で公布された。2026年12月23日に発効し、24か月の移行期間を経て、原則として2028年12月から適用される。欧州医薬品庁（EMA）は2026年12月4日、個別規定の段階的な適用開始日を明示した。
@@ -121,3 +123,6 @@ EMAによる新薬の標準的な科学的審査期間を210日から180日に�
 ## このページを引用する
 
 Mimirwiki. "EU医薬品法制パッケージ（2026年）." 版 415c538e, 2026-12-05. https://mimirwiki.com/ja/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ja/wiki/eu-pharmaceutical-legislation)

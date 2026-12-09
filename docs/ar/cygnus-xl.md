@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cygnus-xl](https://mimirwiki.com/ar/wiki/cygnus-xl)
+
 # سيغنوس إكس إل (Cygnus XL)
 
 > سيغنوس إكس إل مركبة شحن فضائية غير مأهولة من نورثروب غرومان، تعمل بالطاقة الشمسية وتتميز بسعة أكبر، وتعيد إمداد محطة الفضاء الدولية بموجب عقد مع ناسا. انطلقت في رحلتها الثالثة ضمن مهمة نورثروب غرومان CRS-25 في 29 نوفمبر 2026 على متن صاروخ فالكون 9 التابع لسبيس إكس، حاملة نحو 11,000 رطل من التجارب العلمية ومؤن الطاقم. وسُمّيت المركبة تكريمًا لرائد الفضاء جيم لوفيل.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سيغنوس إكس إل (Cygnus XL)." الإصدار b17955dc, 2026-11-30. https://mimirwiki.com/ar/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cygnus-xl](https://mimirwiki.com/ar/wiki/cygnus-xl)

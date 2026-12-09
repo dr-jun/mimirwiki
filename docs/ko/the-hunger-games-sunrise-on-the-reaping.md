@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ko/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # 헝거게임: 50번째 추첨의 날 (The Hunger Games: Sunrise on the Reaping)
 
 > 헝거게임: 50번째 추첨의 날은 2026년 11월 20일 북미 개봉한 헝거게임 여섯 번째 영화이자 두 번째 프리퀄로, 원작 3부작 24년 전 제50회 헝거게임에 참가한 젊은 헤이미치 애버나시(조셉 자다)의 이야기를 다룬다. 첫 주말 북미 1억 2,000만 달러, 글로벌 2억 2,500만 달러로 출발했다.
@@ -112,3 +114,6 @@ TheWrap에 따르면 북미 4,018개 극장에서 올린 1억 2,000만 달러는
 ## 이 문서 인용하기
 
 Mimirwiki. "헝거게임: 50번째 추첨의 날 (The Hunger Games: Sunrise on the Reaping)." 버전 ddbe46a2, 2026-11-25. https://mimirwiki.com/ko/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ko/wiki/the-hunger-games-sunrise-on-the-reaping)

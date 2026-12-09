@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gpt-6-cyber
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/gpt-6-cyber](https://mimirwiki.com/de/wiki/gpt-6-cyber)
+
 # GPT-6 Cyber
 
 > GPT-6 Cyber wurde am 5. November 2026 erstmals von OpenAI vorgestellt und ist eine sicherheitsfokussierte Variante von GPT-6 Astra sowie der Nachfolger von GPT-5.6 Cyber im Rahmen des Programms Daybreak Red von OpenAI. Am 1. Dezember 2026 erweiterten OpenAI und AWS auf der AWS re:Invent die Verfügbarkeit von GPT-6 Cyber auf Amazon Bedrock für berechtigte, freigeschaltete Kunden neben den Daybreak-Blue-Modellen GPT-6 Sol und GPT-6 Luna. OpenAI kündigte zudem bis zu 25 Millionen US-Dollar an von OpenAI finanzierten AWS-Guthaben an (50.000 US-Dollar pro berechtigtem Kunden aus wesentlichen Dienstleistungssektoren, gültig bis 31. März 2027) sowie eine geplante Integration mit AWS Continuum.
@@ -125,3 +127,6 @@ OpenAI kündigte bis zu 25 Millionen US-Dollar an von OpenAI finanzierten AWS-Gu
 ## Diese Seite zitieren
 
 Mimirwiki. "GPT-6 Cyber." Version 9bd7f460, 2026-12-02. https://mimirwiki.com/de/wiki/gpt-6-cyber
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/gpt-6-cyber](https://mimirwiki.com/de/wiki/gpt-6-cyber)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-government-rd-budget](https://mimirwiki.com/it/wiki/korea-government-rd-budget)
+
 # Bilancio pubblico della Corea del Sud per la ricerca e lo sviluppo
 
 > Il bilancio pubblico sudcoreano per la R&S finanzia annualmente la ricerca e lo sviluppo di tutti i ministeri. Il 2 dicembre 2026 l’Assemblea nazionale ha approvato 39.400 miliardi di won per il 2027, di cui 33.700 miliardi per i programmi principali e 5.700 miliardi per quelli generali, con un aumento dell’11,0% rispetto al 2026. Il bilancio del solo Ministero della scienza e delle TIC è distinto e ammonta a 29.730 miliardi di won.
@@ -124,3 +126,6 @@ Il Comitato deliberativo del Consiglio consultivo presidenziale per la scienza e
 ## Cita questa pagina
 
 Mimirwiki. "Bilancio pubblico della Corea del Sud per la ricerca e lo sviluppo." Versione 5724cc59, 2026-12-03. https://mimirwiki.com/it/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-government-rd-budget](https://mimirwiki.com/it/wiki/korea-government-rd-budget)

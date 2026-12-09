@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-rpc
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/json-rpc](https://mimirwiki.com/hi/wiki/json-rpc)
+
 # JSON-RPC
 
 > JSON-RPC एक स्टेटलेस, हल्का दूरस्थ प्रक्रिया कॉल (RPC) प्रोटोकॉल है, जो अनुरोधों, प्रतिक्रियाओं, अधिसूचनाओं, त्रुटियों और बैच कॉल को JSON में एन्कोड करता है। JSON-RPC कार्य समूह ने संस्करण 2.0 को 2010 में प्रकाशित और 2013 में अद्यतन किया। यह परिवहन-स्वतंत्र है और HTTP, सॉकेट या एक ही प्रक्रिया के भीतर काम करता है। MCP, LSP और Ethereum क्लाइंट संदेशों के आदान-प्रदान के लिए इसका उपयोग करते हैं।
@@ -195,3 +197,6 @@ JSON-RPC 2.0 ने अनिवार्य संस्करण फ़ील�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "JSON-RPC." संस्करण 8398c1f0, 2026-11-23. https://mimirwiki.com/hi/wiki/json-rpc
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/json-rpc](https://mimirwiki.com/hi/wiki/json-rpc)

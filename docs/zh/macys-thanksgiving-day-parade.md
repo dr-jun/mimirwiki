@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/zh/wiki/macys-thanksgiving-day-parade)
+
 # 梅西百货感恩节大游行
 
 > 梅西百货感恩节大游行是自1924年起由梅西百货主办的纽约市年度游行，并在NBC、Telemundo和Peacock播出。由于严重风暴与强风预警，梅西百货与纽约市政府宣布，第100届游行由2026年11月26日（星期四）推迟至2026年11月28日（星期六）上午8:30（美东时间）举行。
@@ -123,3 +125,6 @@ NBCUniversal是梅西百货感恩节大游行的主要转播合作方，除在NB
 ## 引用本页
 
 Mimirwiki. "梅西百货感恩节大游行." 版本 ea9af5ee, 2026-11-27. https://mimirwiki.com/zh/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/zh/wiki/macys-thanksgiving-day-parade)

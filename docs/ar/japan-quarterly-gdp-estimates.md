@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates)
+
 # التقديرات الفصلية للناتج المحلي الإجمالي في اليابان
 
 > التقديرات الفصلية للناتج المحلي الإجمالي في اليابان إحصاءات للحسابات القومية ينشرها معهد البحوث الاقتصادية والاجتماعية (ESRI) التابع لمكتب مجلس الوزراء على مرحلتين، هما التقدير الأولي الأول والتقدير الأولي الثاني. وتصدر الساعة 8:50 صباحًا بتوقيت اليابان، وتعرض معدلات النمو الفصلي والمعدلات المحوّلة إلى أساس سنوي للناتج الحقيقي بأسعار الين المتسلسلة لعام 2020 وللناتج الاسمي، إلى جانب مساهمات مكونات الطلب.
@@ -130,3 +132,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "التقديرات الفصلية للناتج المحلي الإجمالي في اليابان." الإصدار 12309a88, 2026-12-07. https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates)

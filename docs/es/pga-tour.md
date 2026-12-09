@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pga-tour
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/pga-tour](https://mimirwiki.com/es/wiki/pga-tour)
+
 # PGA TOUR
 
 > La PGA TOUR es la principal organizadora de torneos profesionales masculinos de golf en Estados Unidos. Determina los privilegios de juego de la siguiente temporada mediante las clasificaciones finales de la FedExCup, que culminan con la FedExCup Fall en The RSM Classic. Según su Programa de Miembros que Regresan, anunciado en enero de 2026, el circuito estipula que la clasificación final de un jugador que regresa, incluido el resultado de Brooks Koepka en 2026, no desplaza la elegibilidad de 2027 de otros miembros.
@@ -118,3 +120,6 @@ The RSM Classic cerró la FedExCup Fall de 2026 en noviembre de 2026, fijando la
 ## Citar esta página
 
 Mimirwiki. "PGA TOUR." Versión a7d34861, 2026-11-27. https://mimirwiki.com/es/wiki/pga-tour
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/pga-tour](https://mimirwiki.com/es/wiki/pga-tour)

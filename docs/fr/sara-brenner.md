@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/sara-brenner](https://mimirwiki.com/fr/wiki/sara-brenner)
+
 # Sara Brenner
 
 > Sara Brenner, M.D., M.P.H., est médecin spécialiste de la médecine préventive et première commissaire adjointe de la FDA. L’agence la présente comme commissaire par intérim au 7 décembre 2026. Elle a déjà assuré cet intérim du 24 janvier au 26 mars 2025 et a occupé de hautes fonctions en politique de santé à la FDA, au HHS, à la Maison-Blanche et dans le milieu universitaire.
@@ -123,3 +125,6 @@ Une commissaire par intérim exerce temporairement les fonctions de direction de
 ## Citer cette page
 
 Mimirwiki. "Sara Brenner." Version b43f350d, 2026-12-08. https://mimirwiki.com/fr/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/sara-brenner](https://mimirwiki.com/fr/wiki/sara-brenner)

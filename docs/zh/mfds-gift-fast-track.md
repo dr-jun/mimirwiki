@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mfds-gift-fast-track](https://mimirwiki.com/zh/wiki/mfds-gift-fast-track)
+
 # 韩国食品医药品安全处 GIFT 快速审评计划
 
 > GIFT 是韩国食品医药品安全处（MFDS）于2022年9月推出的监管通道，旨在缩短针对严重疾病、罕见病或治疗需求尚未得到充分满足的疾病的创新疗法审评时间。进入该通道须先获得 GIFT 资格认定，上市许可另行审批。据 MFDS 于2026年11月底及12月发布的四年成效简报，截至2026年9月，共有62种药物经该通道获批，其中84%用于严重疾病或罕见病，平均审评用时为66个工作日。
@@ -130,3 +132,6 @@ GIFT 资格认定使符合条件的候选产品获得优先审评和监管支持
 ## 引用本页
 
 Mimirwiki. "韩国食品医药品安全处 GIFT 快速审评计划." 版本 57ce16c4, 2026-12-06. https://mimirwiki.com/zh/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mfds-gift-fast-track](https://mimirwiki.com/zh/wiki/mfds-gift-fast-track)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/who-world-malaria-report](https://mimirwiki.com/de/wiki/who-world-malaria-report)
+
 # Welt-Malaria-Bericht der WHO
 
 > Der jährlich erscheinende Welt-Malaria-Bericht der WHO schätzt die weltweite Malariakrankheitslast und bewertet die Fortschritte im Rahmen der Globalen technischen Strategie für Malaria 2016–2030. Die am 9. Dezember 2026 veröffentlichte Ausgabe schätzte für 2025 weltweit 287 Millionen Malariafälle und 634.000 Todesfälle, darunter 464.000 bei Kindern unter fünf Jahren (73 %). Die globalen Zwischenziele für Inzidenz und Sterblichkeit wurden laut WHO verfehlt. Die Inzidenz lag bei 64,2 Fällen je 1.000 gefährdete Personen, und die verfügbaren 3,55 Milliarden US-Dollar deckten 38 % des geschätzten Finanzierungsbedarfs.
@@ -121,3 +123,6 @@ Laut einem redaktionellen Hinweis im Bericht von 2026 waren Malariaimpfstoffe im
 ## Diese Seite zitieren
 
 Mimirwiki. "Welt-Malaria-Bericht der WHO." Version e7cbf3c8, 2026-12-09. https://mimirwiki.com/de/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/who-world-malaria-report](https://mimirwiki.com/de/wiki/who-world-malaria-report)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/rust-programming-language](https://mimirwiki.com/ar/wiki/rust-programming-language)
+
 # رست (لغة البرمجة Rust)
 
 > في 12 نوفمبر 2026، أصدر فريق الإصدارات في Rust الإصدار المستقر الرئيسي Rust 1.100.0 ضمن دورة الإصدارات كل ستة أسابيع. وبعد 10 سنوات و5 محاولات تثبيت سابقة، ثبّت Rust 1.100.0 النوع never (!) في جميع مواضع الأنواع، فجعل core::convert::Infallible اسماً مستعاراً (type alias) للنوع !، وضبط الرجوع الافتراضي (fallback) لنوع never على ! عبر جميع الإصدارات (editions). كما ثبّت واجهة المخصّص الأساسية Allocator (std::alloc::Allocator) لكل من Box وVec، وcore::mem::DropGuard، وcore::mem::conjure_zst، وفحص Cargo لـ [lints.cargo] unused_dependencies، وتخطيط build-dir وسيطاً جديداً، وفترات تهدئة لتبعيات Cargo (global-min-publish-age).
@@ -136,3 +138,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "رست (لغة البرمجة Rust)." الإصدار fb66539f, 2026-11-24. https://mimirwiki.com/ar/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/rust-programming-language](https://mimirwiki.com/ar/wiki/rust-programming-language)

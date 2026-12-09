@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/atlantic-hurricane-season](https://mimirwiki.com/ru/wiki/atlantic-hurricane-season)
+
 # Сезон атлантических ураганов
 
 > Сезон атлантических ураганов официально длится с 1 июня по 30 ноября и по климатологии NOAA в среднем включает 14 именованных штормов, 7 ураганов и 3 крупных урагана. Под влиянием очень сильного Эль-Ниньо атлантический сезон 2026 года завершился 30 ноября 2026 года ниже нормы с 10 именованными штормами и 1 ураганом (крупный ураган Исаиас с максимальным ветром 120 миль в час) по сравнению с августовским прогнозом NOAA в 7-13 именованных штормов.
@@ -123,3 +125,6 @@ NOAA и NESDIS сообщили, что очень сильное явление
 ## Цитировать эту страницу
 
 Mimirwiki. "Сезон атлантических ураганов." Версия 645d2cc6, 2026-12-01. https://mimirwiki.com/ru/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/atlantic-hurricane-season](https://mimirwiki.com/ru/wiki/atlantic-hurricane-season)

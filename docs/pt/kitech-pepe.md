@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kitech-pepe
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/kitech-pepe](https://mimirwiki.com/pt/wiki/kitech-pepe)
+
 # KITECH PEPE
 
 > Revelado em 1º de dezembro de 2026, o KITECH PEPE combina uma pele externa elástica e removível equipada com sensores táteis têxteis em 36 zonas de contato frequente (cobrindo cerca de 75% de seu corpo) com o sistema de visão por IA baseada em câmera do ETRI. Os desenvolvedores relatam 95% de precisão na classificação de cinco tipos de toque, como acariciar, dar tapinhas e abraçar, além do reconhecimento de sete expressões faciais humanas, contato visual e gestos. O PEPE responde com dez movimentos emocionais felinos usando orelhas, cauda, pescoço e patas, com apoio de geração de movimentos baseada em modelos de linguagem.
@@ -119,3 +121,6 @@ Não. Em 2 de dezembro de 2026, o PEPE é um protótipo de pesquisa, e cronogram
 ## Citar esta página
 
 Mimirwiki. "KITECH PEPE." Versão cc604f80, 2026-12-02. https://mimirwiki.com/pt/wiki/kitech-pepe
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/kitech-pepe](https://mimirwiki.com/pt/wiki/kitech-pepe)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/environmental-lead-monitoring](https://mimirwiki.com/pt/wiki/environmental-lead-monitoring)
+
 # Monitoramento ambiental de chumbo
 
 > O monitoramento ambiental de chumbo mede as concentrações de chumbo no ar, no solo, na poeira e na água, com monitores contínuos e amostras laboratoriais, para acompanhar a contaminação externa e orientar ações de saúde pública. Nos Estados Unidos, os padrões de ar da EPA fixam o limite de 0,15 microgramas por metro cúbico como média de 3 meses, enquanto os Centros de Controle e Prevenção de Doenças (CDC) usam o Valor de Referência de Chumbo no Sangue (Blood Lead Reference Value, BLRV) de 3,5 microgramas por decilitro para testes clínicos individuais de sangue.
@@ -123,3 +125,6 @@ Em 26 de novembro de 2026, a EPA informou zero detecções de chumbo no ar em to
 ## Citar esta página
 
 Mimirwiki. "Monitoramento ambiental de chumbo." Versão efc8e384, 2026-11-26. https://mimirwiki.com/pt/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/environmental-lead-monitoring](https://mimirwiki.com/pt/wiki/environmental-lead-monitoring)

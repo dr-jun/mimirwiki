@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mifegymiso](https://mimirwiki.com/ja/wiki/mifegymiso)
+
 # Mifegymiso
 
 > Mifegymisoは、Nordic PharmaグループのLinepharma International Limitedが製造するミフェプリストンとミソプロストールのセット製剤である。カナダでは2017年1月から販売されている。韓国の食品医薬品安全処（MFDS）は2026年12月9日、厳格なリスク管理計画のもとで妊娠9週まで使用できる国内初の経口妊娠中絶薬として、輸入販売を承認した。供給開始は早ければ2027年第1四半期とされ、正式な発売時期、保険適用、各医療機関での取り扱いは未確定である。
@@ -118,3 +120,6 @@ Mifegymisoは、ミフェプリストン200 mg錠とミソプロストール200 
 ## このページを引用する
 
 Mimirwiki. "Mifegymiso." 版 7615012e, 2026-12-09. https://mimirwiki.com/ja/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mifegymiso](https://mimirwiki.com/ja/wiki/mifegymiso)

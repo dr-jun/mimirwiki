@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/coreweave](https://mimirwiki.com/fr/wiki/coreweave)
+
 # CoreWeave
 
 > CoreWeave figure parmi les principaux fournisseurs de cloud spécialisés dans l’IA, dits « néoclouds ». La société associe des grappes de GPU NVIDIA Hopper, Blackwell et Vera Rubin à Kubernetes, Slurm et CoreWeave Forge. Au troisième trimestre 2026, clos le 30 septembre, elle a annoncé un chiffre d’affaires de 3,7 milliards de dollars américains (+168 % sur un an), un résultat d’exploitation ajusté de 379 millions, un carnet de commandes d’environ 133 milliards et une puissance électrique en service supérieure à 1,7 GW. Son expansion, qui exige d’importants investissements, repose sur des emprunts garantis, des avances de clients et des flux de trésorerie d’exploitation.
@@ -112,3 +114,6 @@ Selon son formulaire 10-Q du troisième trimestre 2026, CoreWeave comptait, au 3
 ## Citer cette page
 
 Mimirwiki. "CoreWeave." Version 04e7a6c4, 2026-12-07. https://mimirwiki.com/fr/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/coreweave](https://mimirwiki.com/fr/wiki/coreweave)

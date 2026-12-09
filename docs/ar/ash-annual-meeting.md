@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ash-annual-meeting](https://mimirwiki.com/ar/wiki/ash-annual-meeting)
+
 # الاجتماع السنوي للجمعية الأمريكية لأمراض الدم
 
 > الاجتماع السنوي للجمعية الأمريكية لأمراض الدم هو أبرز مؤتمر سنوي عالمي في مجال أمراض الدم غير الخبيثة والخبيثة. يراجع عادةً أكثر من 8,000 ملخص ويقبل أكثر من 5,000 منها للعروض الشفهية أو عروض الملصقات. ومن المقرر عقد دورته الثامنة والستين من 12 إلى 15 ديسمبر 2026 في نيو أورليانز وعبر الإنترنت. نُشرت الملخصات الاعتيادية في 4 نوفمبر 2026، ومن المقرر نشر ملخصات النتائج المستجدة عبر الإنترنت في 7 ديسمبر 2026 الساعة 9:00 صباحًا بالتوقيت الشرقي. وتظل نتائج ملخصات المؤتمر أولية مقارنةً بنتائج المقالات الكاملة المنشورة في مجلات علمية بعد التحكيم.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الاجتماع السنوي للجمعية الأمريكية لأمراض الدم." الإصدار 83876cdb, 2026-12-06. https://mimirwiki.com/ar/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ash-annual-meeting](https://mimirwiki.com/ar/wiki/ash-annual-meeting)

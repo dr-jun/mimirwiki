@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/salesforce](https://mimirwiki.com/ko/wiki/salesforce)
+
 # 세일즈포스 (Salesforce)
 
 > 세일즈포스(NYSE: CRM)는 고객관계관리(CRM), 분석, 협업 및 AI 에이전트 소프트웨어(Agentforce, Slack, Tableau, Informatica)를 공급하는 미국 클라우드 기업이다. 2026년 7월 31일 마감된 FY2027 2분기 매출은 113억 달러이며, 2026년 11월 30일 AWS re:Invent에서 AWS와의 신규 데이터·AI 워크플로 연동을 발표했다.
@@ -123,3 +125,6 @@ AWS re:Invent에서 AWS Quick, Slack, Kiro, Amazon Bedrock AgentCore, AWS Agent 
 ## 이 문서 인용하기
 
 Mimirwiki. "세일즈포스 (Salesforce)." 버전 4e4decb2, 2026-11-30. https://mimirwiki.com/ko/wiki/salesforce
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/salesforce](https://mimirwiki.com/ko/wiki/salesforce)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aaron-rodgers](https://mimirwiki.com/zh/wiki/aaron-rodgers)
+
 # 亚伦·罗杰斯
 
 > 亚伦·罗杰斯是四次NFL最有价值球员，正效力于匹兹堡钢人队的第22个赛季，球队战绩为6胜4负。2026年11月24日，钢人队宣布梅森·鲁道夫将在周五对阵丹佛野马队的比赛中首发，罗杰斯不参赛，此前球队已连败两场。
@@ -130,3 +132,6 @@ CNN报道，罗杰斯86.6的传球评分是其职业生涯最低。[5] 在两连
 ## 引用本页
 
 Mimirwiki. "亚伦·罗杰斯." 版本 4536d32d, 2026-11-25. https://mimirwiki.com/zh/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aaron-rodgers](https://mimirwiki.com/zh/wiki/aaron-rodgers)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ebola-disease](https://mimirwiki.com/de/wiki/ebola-disease)
+
 # Ebola-Krankheit
 
 > Die Ebola-Krankheit ist eine schwere Filovirus-Infektion mit einer durchschnittlichen Fallsterblichkeit von nahezu 50 %. Der laufende Ausbruch des Bundibugyo-Virus 2026 in der DRK hat bis zum 17. November 2026 11.613 bestätigte Fälle und 5.678 Todesfälle erreicht (rohe Fallsterblichkeit 48,9 %). Laut CDC-Zahlen, die Contagion Live zitierte, lag die Gesamtzahl in allen betroffenen Ländern bei 11.645 Fällen und 5.683 Todesfällen. Für die Bundibugyo-Art gibt es keinen zugelassenen Impfstoff und keine spezifische Behandlung.
@@ -117,3 +119,6 @@ Die Zahlen unterscheiden sich, weil Organisationen unterschiedliche Stichtage ve
 ## Diese Seite zitieren
 
 Mimirwiki. "Ebola-Krankheit." Version 5672c362, 2026-11-26. https://mimirwiki.com/de/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ebola-disease](https://mimirwiki.com/de/wiki/ebola-disease)

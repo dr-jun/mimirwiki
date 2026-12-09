@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-tariff-quota-system](https://mimirwiki.com/wiki/korea-tariff-quota-system)
+
 # Korean Tariff Quota System
 
 > South Korea's Tariff Quota System (Customs Act Article 71) lowers or raises import tariffs by up to 40 percentage points via Presidential Decree for specified periods, either across total import volume or up to a capped quota requiring ministry recommendation. On December 2, 2026, the government announced a proposed 2027 plan covering 88 industrial and livelihood items (KRW 927.8 billion in tariff relief, effective January 1, 2027) alongside up to 3-year bans on quota recommendations for violators.
@@ -126,3 +128,6 @@ Under Customs Act Article 71, the government may reduce or raise rates by up to 
 ## Cite this page
 
 Mimirwiki. "Korean Tariff Quota System." Version bf37a16c, 2026-12-06. https://mimirwiki.com/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-tariff-quota-system](https://mimirwiki.com/wiki/korea-tariff-quota-system)

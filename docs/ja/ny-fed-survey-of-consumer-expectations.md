@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ja/wiki/ny-fed-survey-of-consumer-expectations)
+
 # ニューヨーク連銀の消費者期待調査
 
 > ニューヨーク連銀の消費者期待調査は、約1,200人の世帯主を順次入れ替えながら毎月調査し、物価、雇用、所得、信用に関する見通しを追跡する。2026年11月調査（11月1日～30日実施、12月7日公表）では、予想インフレ率の中央値が1年先で3.5%（0.4ポイント低下）、3年先で3.2%（0.1ポイント低下）となり、5年先は3.0%で横ばいだった。
@@ -128,3 +130,6 @@ SCEは全米の家計を代表するオンライン調査で、米国の世帯�
 ## このページを引用する
 
 Mimirwiki. "ニューヨーク連銀の消費者期待調査." 版 788531ff, 2026-12-08. https://mimirwiki.com/ja/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/ja/wiki/ny-fed-survey-of-consumer-expectations)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-trainium
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/aws-trainium](https://mimirwiki.com/ja/wiki/aws-trainium)
+
 # AWS Trainium
 
 > Trn1、Trn2、そして3nmプロセスのTrainium3世代（Trn3 UltraServerあたり最大144チップ構成）へと展開するAWS Trainiumは、PyTorch、JAX、HuggingFace、vLLMに対応するAWS Neuron SDKを通じて開発・実行される。2026年12月1日のAWS re:Inventにおいて、Amazonはプロンプトのプリフィル処理をTrainium3が担い、トークンのデコード処理を専用のSRAMベースチップが担うTrainium3SRを限定プレビューとして発表し、Amazon Ergoモデルで毎秒最大2,200出力トークンを達成したと報告した。また、2027年発売予定のTrainium4ではTrainium3比10倍の演算性能を目標としていることも明らかにした。
@@ -123,3 +125,6 @@ Amazonは2026年12月1日、Trainium4がTrainium3比10倍の演算性能を目�
 ## このページを引用する
 
 Mimirwiki. "AWS Trainium." 版 7c77226a, 2026-12-02. https://mimirwiki.com/ja/wiki/aws-trainium
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/aws-trainium](https://mimirwiki.com/ja/wiki/aws-trainium)

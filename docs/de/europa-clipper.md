@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/europa-clipper](https://mimirwiki.com/de/wiki/europa-clipper)
+
 # Europa Clipper
 
 > Die NASA-Raumsonde Europa Clipper startete am 14. Oktober 2024. Sie soll untersuchen, ob unter der Oberfläche des eisbedeckten Jupitermonds Europa lebensfreundliche Bedingungen herrschen. Nach einem Vorbeiflug am Mars im März 2025 und einem Swing-by-Manöver an der Erde am 3. Dezember 2026 in 2.006 Meilen Höhe soll sie im April 2030 Jupiter erreichen und Europa bei knapp 50 Vorbeiflügen untersuchen.
@@ -136,3 +138,6 @@ Europa Clipper soll im April 2030 in eine Jupiterumlaufbahn einschwenken. Der er
 ## Diese Seite zitieren
 
 Mimirwiki. "Europa Clipper." Version 0685d99c, 2026-12-04. https://mimirwiki.com/de/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/europa-clipper](https://mimirwiki.com/de/wiki/europa-clipper)

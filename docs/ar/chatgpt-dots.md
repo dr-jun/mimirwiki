@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/chatgpt-dots
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/chatgpt-dots](https://mimirwiki.com/ar/wiki/chatgpt-dots)
+
 # ChatGPT Dots
 
 > ChatGPT Dots مساعد شخصي من OpenAI يعمل باستمرار داخل ChatGPT ويتولى المهام المتكررة ومتعددة الخطوات بين المحادثات. يعمل كل مساعد على حاسوب سحابي مخصص ويدعم أكثر من 10,000 إضافة، مع إمكانية الوصول إلى حاسوب محلي ضمن الأذونات وقواعد الموافقة التي يحددها المستخدم. في 2 ديسمبر 2026، وسّعت OpenAI إتاحة الميزة لمشتركي Plus عالميًا، وعبر عدة خطط في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا.
@@ -142,3 +144,6 @@ ChatGPT Dots مساعد شخصي يعمل باستمرار، أدمجته [OpenA
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ChatGPT Dots." الإصدار e0a90b7f, 2026-12-03. https://mimirwiki.com/ar/wiki/chatgpt-dots
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/chatgpt-dots](https://mimirwiki.com/ar/wiki/chatgpt-dots)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/atmospheric-river](https://mimirwiki.com/de/wiki/atmospheric-river)
+
 # Atmosphärischer Fluss
 
 > Ein atmosphärischer Fluss (AR) ist ein langer, schmaler Korridor, der große Mengen Wasserdampf aus den Tropen in höhere Breiten transportiert. Seine mittlere Transportrate entspricht dem mittleren Abfluss des Mississippi. Starke Systeme erreichen bis zum Fünfzehnfachen. Beim Auftreffen auf Land können atmosphärische Flüsse Regen und Schnee zur Wasserversorgung beitragen oder schwere Überschwemmungen auslösen.
@@ -123,3 +125,6 @@ Ein atmosphärischer Fluss der Stufe AR 1 bis AR 2 brachte zusammen mit einem kr
 ## Diese Seite zitieren
 
 Mimirwiki. "Atmosphärischer Fluss." Version 960f218d, 2026-12-03. https://mimirwiki.com/de/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/atmospheric-river](https://mimirwiki.com/de/wiki/atmospheric-river)

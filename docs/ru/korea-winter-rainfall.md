@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-winter-rainfall](https://mimirwiki.com/ru/wiki/korea-winter-rainfall)
+
 # Зимние осадки в Южной Корее
 
 > Зимой в Южной Корее выпадают дождь и снег. При температуре выше нормы встреча тёплого влажного воздуха с юго-запада с холодным воздухом с севера может вызвать сильные дожди. 4 декабря 2026 года KMA спрогнозировало дожди по всей стране с 5 по 8 декабря и более 120 мм осадков местами в Канвондо, Северной Чолле и горах Чеджудо при декабрьской норме 19,8–28,6 мм.
@@ -132,3 +134,6 @@ KMA предупреждало о подтоплении низин из-за з
 ## Цитировать эту страницу
 
 Mimirwiki. "Зимние осадки в Южной Корее." Версия 01bd3fd5, 2026-12-04. https://mimirwiki.com/ru/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-winter-rainfall](https://mimirwiki.com/ru/wiki/korea-winter-rainfall)

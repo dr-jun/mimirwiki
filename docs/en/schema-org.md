@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/schema-org
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/schema-org](https://mimirwiki.com/wiki/schema-org)
+
 # Schema.org
 
 > Schema.org is a shared structured data vocabulary founded in 2011 by Google, Microsoft, Yahoo, and Yandex for describing entities such as products, recipes, events, and organizations on web pages. Publishers encode it with JSON-LD, Microdata, or RDFa. As of Version 30.1 (2026-09-16), the vocabulary defines 826 types and 1,540 properties under CC BY-SA 3.0.
@@ -213,3 +215,6 @@ No. According to the Schema.org FAQ, search engines do not surface every type of
 ## Cite this page
 
 Mimirwiki. "Schema.org." Version 991456cc, 2026-11-24. https://mimirwiki.com/wiki/schema-org
+---
+
+Canonical page: [https://mimirwiki.com/wiki/schema-org](https://mimirwiki.com/wiki/schema-org)

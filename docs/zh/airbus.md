@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/airbus
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/airbus](https://mimirwiki.com/zh/wiki/airbus)
+
 # 空中客车
 
 > 空中客车（Airbus SE）是总部位于法国图卢兹的欧洲航空航天制造商，设有商用飞机、直升机、国防与航天三个业务部门。截至2026年9月30日，公司当年前九个月交付了547架商用飞机，录得1105架净订单，积压订单为9310架，并维持全年交付约870架商用飞机的目标。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "空中客车." 版本 b600237d, 2026-12-03. https://mimirwiki.com/zh/wiki/airbus
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/airbus](https://mimirwiki.com/zh/wiki/airbus)

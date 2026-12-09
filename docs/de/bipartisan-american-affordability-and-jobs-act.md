@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/de/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # Bipartisan American Affordability and Jobs Act of 2026
 
 > Der Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347, BAAJA) ist ein am 3. Dezember 2026 unterzeichnetes US-Bundesgesetz zum Genehmigungs- und Energierecht. Es ändert den National Environmental Policy Act, den Clean Water Act, den Endangered Species Act, den Federal Power Act und den National Historic Preservation Act. Es setzt für bestimmte Klagen eine Frist von 150 Tagen, verlängert die Höchstlaufzeit von NPDES-Genehmigungen auf zehn Jahre und regelt, wer die Kosten der Stromversorgung von Rechenzentren trägt.
@@ -124,3 +126,6 @@ H.R. 2347 wurde ursprünglich als Survivor Justice Tax Prevention Act verabschie
 ## Diese Seite zitieren
 
 Mimirwiki. "Bipartisan American Affordability and Jobs Act of 2026." Version c63a08d3, 2026-12-07. https://mimirwiki.com/de/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/de/wiki/bipartisan-american-affordability-and-jobs-act)

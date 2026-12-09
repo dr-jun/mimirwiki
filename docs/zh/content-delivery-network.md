@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/content-delivery-network](https://mimirwiki.com/zh/wiki/content-delivery-network)
+
 # 内容分发网络
 
 > 内容分发网络（CDN）是一组在靠近终端用户的位置存储网页内容副本的分布式服务器。作为客户端与源站服务器之间的托管共享 HTTP 缓存，CDN 能够降低延迟、减轻源站服务器负载并提升可用性。相关的 IETF 文档涵盖 HTTP 缓存、定向缓存标头、任播服务分发以及 CDN 互联。
@@ -192,3 +194,6 @@ MDN Web Docs 列出了与自托管静态资源相比的三项缺点：第三方�
 ## 引用本页
 
 Mimirwiki. "内容分发网络." 版本 6b8fdf60, 2026-11-25. https://mimirwiki.com/zh/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/content-delivery-network](https://mimirwiki.com/zh/wiki/content-delivery-network)

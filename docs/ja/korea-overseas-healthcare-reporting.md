@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ja/wiki/korea-overseas-healthcare-reporting)
+
 # 韓国の医療海外進出届出制度
 
 > 2016年に法制化された韓国の医療海外進出届出制度は、保健福祉部と韓国保健産業振興院（KHIDI）が運用し、海外での診療所開設、コンサルティング、人員派遣、医療従事者の教育など、9類型の事業を記録する。2026年12月に報じられたKHIDIの2025年統計報告書によると、年間届出件数は2016年の10件から2025年の45件へと4.5倍に増え、累計は36か国で294件に達した。届出件数にはさまざまな契約形態が含まれ、個々の病院の規模は示さない。
@@ -120,3 +122,6 @@ KHIDIの2025年統計分析報告書（2026年11月17日登録、同年12月6日
 ## このページを引用する
 
 Mimirwiki. "韓国の医療海外進出届出制度." 版 260c4a8e, 2026-12-06. https://mimirwiki.com/ja/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ja/wiki/korea-overseas-healthcare-reporting)

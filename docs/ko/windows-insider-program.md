@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/windows-insider-program](https://mimirwiki.com/ko/wiki/windows-insider-program)
+
 # 윈도우 인사이더 프로그램
 
 > 윈도우 인사이더 프로그램은 정품 윈도우 11 기기에서 마이크로소프트·업무 계정을 등록해 Beta, Experimental, Release Preview, Experimental(Future Platforms) 등 채널별 시험 빌드를 받는 프로그램이다. 다수 기능은 제어된 기능 출시(Controlled Feature Rollout)로 점진 배포되며 정식판에 채택되지 않을 수도 있다. 2026년 12월 4일에는 26H2·26H1·Future Platforms용 5개 빌드와 RDMA over USB4 개발자 프리뷰가 공개됐다.
@@ -123,3 +125,6 @@ USB4로 연결한 여러 윈도우 PC가 NetworkDirect RDMA API를 통해 메모
 ## 이 문서 인용하기
 
 Mimirwiki. "윈도우 인사이더 프로그램." 버전 5e01211d, 2026-12-06. https://mimirwiki.com/ko/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/windows-insider-program](https://mimirwiki.com/ko/wiki/windows-insider-program)

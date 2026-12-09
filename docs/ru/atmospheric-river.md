@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/atmospheric-river](https://mimirwiki.com/ru/wiki/atmospheric-river)
+
 # Атмосферная река
 
 > Атмосферная река (AR) представляет собой длинный узкий коридор в атмосфере, по которому концентрированный водяной пар переносится из тропиков в более высокие широты. В пересчёте на жидкую воду средняя атмосферная река переносит столько же воды, сколько в среднем несёт Миссисипи, а самые мощные системы могут переносить до 15 раз больше. При выходе на сушу они могут приносить дождь и снег, пополняющие запасы воды, или вызывать сильные наводнения.
@@ -123,3 +125,6 @@ NOAA отслеживает полосы влажного воздуха над 
 ## Цитировать эту страницу
 
 Mimirwiki. "Атмосферная река." Версия 7be52e5b, 2026-12-03. https://mimirwiki.com/ru/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/atmospheric-river](https://mimirwiki.com/ru/wiki/atmospheric-river)

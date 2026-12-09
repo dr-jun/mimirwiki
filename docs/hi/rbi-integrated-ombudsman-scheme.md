@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/hi/wiki/rbi-integrated-ombudsman-scheme)
+
 # आरबीआई एकीकृत लोकपाल योजना
 
 > आरबीआई एकीकृत लोकपाल योजना (RB-IOS) ‘एक राष्ट्र, एक लोकपाल’ मॉडल के तहत योजना में शामिल बैंकों, निर्दिष्ट गैर-बैंकिंग वित्तीय कंपनियों, गैर-बैंक प्रीपेड भुगतान लिखत जारीकर्ताओं और ऋण सूचना कंपनियों के ग्राहकों के लिए भारतीय रिज़र्व बैंक की एकीकृत, निःशुल्क शिकायत निवारण व्यवस्था है। RB-IOS, 2026 ने 1 जुलाई 2026 से RB-IOS, 2021 की जगह ली। आरबीआई ने 2 दिसंबर 2026 को लोकपाल योजना की 2025-26 की वार्षिक रिपोर्ट जारी की, जिसमें RB-IOS, 2021 के तहत अप्रैल 2025 से मार्च 2026 तक की अवधि शामिल है।
@@ -121,3 +123,6 @@ RB-IOS, 2026 के तहत आरबीआई लोकपाल परिण
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "आरबीआई एकीकृत लोकपाल योजना." संस्करण 20d8eca2, 2026-12-05. https://mimirwiki.com/hi/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/hi/wiki/rbi-integrated-ombudsman-scheme)

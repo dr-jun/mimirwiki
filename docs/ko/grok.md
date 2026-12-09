@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/grok](https://mimirwiki.com/ko/wiki/grok)
+
 # 그록 (Grok)
 
 > xAI(SpaceX Super Intelligence LLC)가 개발한 그록은 3,140억 파라미터 오픈웨이트 모델 그록-1(Apache 2.0)과 그록-2(2024년)를 거쳐 2026년 말 주력 플래그십 모델인 그록 4.7(`grok-4.7`, 50만 토큰 컨텍스트, 2026년 5월 지식 기준일, 입력 $2.00/출력 $6.00)로 발전했다. 2026년 10월 12일에는 그록, 그록 봇(Grok Bot), 커서(Cursor) 코딩 에이전트, X 프리미엄을 주간 공유 AI 사용량 풀 하나로 묶은 '더 X 서브스크립션'(무료 $0, 플러스 $8, 프리미엄 $30, 슈퍼 $100, 울트라 $200/월)을 출시했다.
@@ -165,3 +167,6 @@ xAI API는 모델별로 초당 요청 수(RPS, 분당 예산 RPM/48로 산출, �
 ## 이 문서 인용하기
 
 Mimirwiki. "그록 (Grok)." 버전 52a0d3ef, 2026-11-23. https://mimirwiki.com/ko/wiki/grok
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/grok](https://mimirwiki.com/ko/wiki/grok)

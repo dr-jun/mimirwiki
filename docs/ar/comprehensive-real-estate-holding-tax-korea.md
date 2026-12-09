@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # ضريبة الحيازة العقارية الشاملة (كوريا الجنوبية)
 
 > تنطبق ضريبة العقارات الشاملة الكورية على المساكن التي تتجاوز قيمتها المقدَّرة 900 مليون وون (و1.2 مليار وون لمالكي منزل واحد لأسرة واحدة)، وعلى الأراضي التي تتجاوز الحدود القانونية في 1 يونيو. لعام 2026 أُشعر نحو 820,000 مكلف بالضريبة بإجمالي 6.0 تريليون وون، ويُستحق السداد وطلبات التقسيط في 2026-12-15، وتُقدَّم طلبات التأجيل في موعد أقصاه 2026-12-12.
@@ -110,3 +112,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ضريبة الحيازة العقارية الشاملة (كوريا الجنوبية)." الإصدار 2562f3d1, 2026-11-26. https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea)

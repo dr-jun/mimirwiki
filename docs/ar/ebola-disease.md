@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ebola-disease](https://mimirwiki.com/ar/wiki/ebola-disease)
+
 # مرض الإيبولا
 
 > مرض الإيبولا مرض فيروسي حاد من فيروسات الفيلو (filovirus) بمتوسط معدل وفيات يقارب 50%. وبلغ تفشي فيروس بونديبوغيو الجاري في الكونغو الديمقراطية عام 2026 ما مجموعه 11,613 حالة مؤكدة و5,678 وفاة (معدل وفيات خام 48.9%) حتى 2026-11-17. وبحسب أرقام مراكز السيطرة على الأمراض الأمريكية (CDC) كما نشرتها Contagion Live، بلغ الإجمالي في جميع الدول المتأثرة 11,645 حالة و5,683 وفاة. ولا يوجد لقاح معتمد أو علاج محدد لنوع بونديبوغيو.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مرض الإيبولا." الإصدار 9580a4a1, 2026-11-26. https://mimirwiki.com/ar/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ebola-disease](https://mimirwiki.com/ar/wiki/ebola-disease)

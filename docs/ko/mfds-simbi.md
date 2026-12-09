@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-simbi
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mfds-simbi](https://mimirwiki.com/ko/wiki/mfds-simbi)
+
 # 식약처 의약품 AI 심사 보조시스템 심비
 
 > 2026년 12월 2일 공식 개통된 심비는 2026년부터 2028년까지 총 223억 원이 투입되는 '의약품 AI 심사 및 산업지원 체계 구축' 사업의 일환으로 마련됐다. 심사자에게는 허가 자료 요약·번역, 기존 허가 자료 검색·비교, 우수심사기준(GRP) 기반 검토서 초안 작성을 지원하되 최종 과학적 판단은 전문 심사자가 맡는다. 제약사에는 제출 전 AI 자가검증, 법령·지침 검색, 원료의약품(DMF) 변경 연계 알림을 제공하며, 2026년 신약·제네릭 품질·동등성 심사를 시작으로 2028년 전체 의약품 분야로 확대할 계획이다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "식약처 의약품 AI 심사 보조시스템 심비." 버전 e1f986bc, 2026-12-02. https://mimirwiki.com/ko/wiki/mfds-simbi
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mfds-simbi](https://mimirwiki.com/ko/wiki/mfds-simbi)

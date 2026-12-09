@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oauth
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/oauth](https://mimirwiki.com/it/wiki/oauth)
+
 # OAuth
 
 > OAuth è un framework di autorizzazione dell’IETF che consente a un’applicazione di accedere a risorse HTTP mediante un token di accesso emesso da un server di autorizzazione, senza ricevere le credenziali del titolare della risorsa. Pubblicato come OAuth 2.0 nella RFC 6749 nell’ottobre 2012 e aggiornato dalla RFC 9700 nel gennaio 2025, è utilizzato da OpenID Connect e per l’autorizzazione nel Model Context Protocol.
@@ -212,3 +214,6 @@ OpenID Connect è un protocollo di autenticazione basato su OAuth 2.0 (RFC 6749 
 ## Cita questa pagina
 
 Mimirwiki. "OAuth." Versione 3c8a023d, 2026-11-23. https://mimirwiki.com/it/wiki/oauth
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/oauth](https://mimirwiki.com/it/wiki/oauth)

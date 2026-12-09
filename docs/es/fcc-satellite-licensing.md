@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/fcc-satellite-licensing](https://mimirwiki.com/es/wiki/fcc-satellite-licensing)
+
 # Licencias de satélites de la FCC
 
 > Conforme a 47 U.S.C. 301 y a la Parte 25 del título 47 del CFR, la FCC evalúa las solicitudes de licencia, el uso compartido del espectro, la mitigación de desechos orbitales y los plazos de despliegue antes de conceder autorizaciones condicionadas. El 25 de noviembre de 2026, la Oficina Espacial emitió la orden DA 26-1273, que autorizó de forma condicionada la telemetría, el seguimiento y el mando (TT&C) de respaldo en banda Ka para Starmind, la constelación de centros de datos orbitales de SpaceX de hasta un millón de satélites en órbita no geoestacionaria (NGSO), con plazo hasta el 25 de noviembre de 2033 para el primer lanzamiento.
@@ -117,3 +119,6 @@ La orden DA 26-1273 autoriza el uso de las bandas de 18,8 a 19,3 GHz y de 28,6 a
 ## Citar esta página
 
 Mimirwiki. "Licencias de satélites de la FCC." Versión 20199404, 2026-11-30. https://mimirwiki.com/es/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/fcc-satellite-licensing](https://mimirwiki.com/es/wiki/fcc-satellite-licensing)

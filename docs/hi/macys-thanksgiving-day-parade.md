@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/hi/wiki/macys-thanksgiving-day-parade)
+
 # मेसीज़ थैंक्सगिविंग डे परेड (Macy's Thanksgiving Day Parade)
 
 > मेसीज़ थैंक्सगिविंग डे परेड न्यूयॉर्क शहर की एक वार्षिक परेड है, जिसका आयोजन 1924 से मेसीज़ करता आ रहा है और जिसका प्रसारण NBC, Telemundo और Peacock पर होता है। गंभीर तूफ़ान और तेज़ हवाओं की चेतावनियों के कारण मेसीज़ और न्यूयॉर्क शहर के अधिकारियों ने 100वीं परेड को गुरुवार, 26 नवंबर से शनिवार, 28 नवंबर 2026 को सुबह 8:30 बजे ET तक स्थगित कर दिया।
@@ -121,3 +123,6 @@ NBCUniversal के अनुसार, 2025 में 99वें परेड 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मेसीज़ थैंक्सगिविंग डे परेड (Macy's Thanksgiving Day Parade)." संस्करण 75fa92cd, 2026-11-27. https://mimirwiki.com/hi/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/hi/wiki/macys-thanksgiving-day-parade)

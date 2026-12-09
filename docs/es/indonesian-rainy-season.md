@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/indonesian-rainy-season](https://mimirwiki.com/es/wiki/indonesian-rainy-season)
+
 # Temporada de lluvias en Indonesia
 
 > La temporada de lluvias en Indonesia está ligada al monzón y varía en inicio e intensidad según la isla. En su boletín del 3 de diciembre de 2026, válido del 4 al 10 de diciembre, la BMKG estimó que ya había comenzado en el 41,3 % del país e informó de lluvias de hasta 216 mm al día en Kalimantan Occidental. El 4 de diciembre, la BNPB registró inundaciones y fenómenos meteorológicos extremos en siete provincias.
@@ -131,3 +133,6 @@ El informe diario de la BNPB del 4 de diciembre de 2026 recogió inundaciones y 
 ## Citar esta página
 
 Mimirwiki. "Temporada de lluvias en Indonesia." Versión 50cbac4f, 2026-12-04. https://mimirwiki.com/es/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/indonesian-rainy-season](https://mimirwiki.com/es/wiki/indonesian-rainy-season)

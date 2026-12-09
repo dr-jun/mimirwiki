@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration)
+
 # إحياء المواقع التراثية في كوريا
 
 > تعتزم هيئة التراث الكورية اختيار 10 مواقع بحلول عام 2031 ضمن برنامج إحياء المواقع التراثية، وتقديم دعم لكل موقع لمدة عامين في مجالات التخطيط وصون التراث وتطوير المحتوى السياحي. وفي 8 ديسمبر 2026، أعلنت الهيئة أول ثلاثة مواقع تتلقى الدعم من 2027 إلى 2028: منطقة المدافن التلية في جيسان دونغ بغوريونغ، والفضاء التاريخي والثقافي الحديث في الميناء الداخلي لمدينة غونسان، ومنطقة جناح يونغنامنو في ميريانغ.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إحياء المواقع التراثية في كوريا." الإصدار 233f37c8, 2026-12-08. https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration)

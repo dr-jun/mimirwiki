@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-food-allergen-labeling](https://mimirwiki.com/pt/wiki/us-food-allergen-labeling)
+
 # Rotulagem de alérgenos alimentares nos Estados Unidos
 
 > A FALCPA (2004) e a Lei FASTER (2021) exigem que alimentos embalados sob regulação da FDA declarem nove alérgenos principais (leite, ovo, peixe, crustáceos, frutos de casca rija, amendoim, trigo, soja e gergelim) na lista de ingredientes ou em uma declaração de "Contém". Advertências como "pode conter" são voluntárias. Alérgenos não declarados levam a recolhimentos acompanhados pela FDA.
@@ -123,3 +125,6 @@ A Abdallah Candies recolheu voluntariamente o lote 0BE1 de Plain Chocolate Fudge
 ## Citar esta página
 
 Mimirwiki. "Rotulagem de alérgenos alimentares nos Estados Unidos." Versão 787bc49c, 2026-11-30. https://mimirwiki.com/pt/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-food-allergen-labeling](https://mimirwiki.com/pt/wiki/us-food-allergen-labeling)

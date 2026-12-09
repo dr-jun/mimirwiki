@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/pt/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # Quadro Financeiro Plurianual da UE para 2028-2034
 
 > Proposto pela Comissão Europeia em 16 de julho de 2025 (COM(2025) 571 final) para suceder ao orçamento de longo prazo de 2021-2027, o QFP para 2028-2034 exige a aprovação unânime dos Estados-Membros no Conselho e a aprovação do Parlamento Europeu. Após a reunião extraordinária do Conselho Europeu de 26 e 27 de novembro de 2026, a presidente da Comissão, Ursula von der Leyen, assinalou progressos em matéria de novos recursos próprios, incluindo um amplo apoio a um imposto sobre os serviços digitais, e indicou que ainda havia muito trabalho a fazer para chegar a um acordo final.
@@ -117,3 +119,6 @@ A pedido do Parlamento Europeu e nos termos do artigo 287.º, n.º 4, do TFUE, o
 ## Citar esta página
 
 Mimirwiki. "Quadro Financeiro Plurianual da UE para 2028-2034." Versão adbaa6e6, 2026-11-29. https://mimirwiki.com/pt/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/pt/wiki/eu-multiannual-financial-framework-2028-2034)

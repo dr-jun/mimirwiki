@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-ship
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/claude-ship](https://mimirwiki.com/ja/wiki/claude-ship)
+
 # Claude Ship
 
 > Claude Shipは、Claude TeamおよびEnterpriseプラン向けにAnthropicが提供する3つのGitHubプルリクエスト向けエージェント群であり、Code Review（一般提供）、PR Steward（パブリックベータ）、Claude Approvals（パブリックベータ）で構成される。2026-11-23に発表され、コードレビューの指摘、修正コミット、ポリシーに基づく承認チェックを自動化する一方、マージの強制はリポジトリ設定とGitHubルールに委ねる。
@@ -140,3 +142,6 @@ observeモードでは、Claude Approvalsチェックがプルリクエスト上
 ## このページを引用する
 
 Mimirwiki. "Claude Ship." 版 fb74e70e, 2026-11-24. https://mimirwiki.com/ja/wiki/claude-ship
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/claude-ship](https://mimirwiki.com/ja/wiki/claude-ship)

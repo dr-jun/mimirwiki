@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mai-transcribe-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mai-transcribe-2-5](https://mimirwiki.com/ar/wiki/mai-transcribe-2-5)
+
 # MAI-Transcribe-2.5
 
 > MAI-Transcribe-2.5 هو نموذج متعدد اللغات للتعرّف الآلي على الكلام (ASR)، طوّره فريق Microsoft AI داخليًا خلفًا لنموذج MAI-Transcribe-2. وفقًا لبطاقة النموذج المؤرخة في 1 ديسمبر 2026، يدعم 65 لغة مع تحديد اللغة تلقائيًا، وتمييز المتحدثين، وطوابع زمنية لكل كلمة، وترجيح ما يصل إلى 10,000 كلمة مفتاحية. وبلغ متوسط معدل أخطاء الكلمات (WER) 7.45% في اختبار مايكروسوفت المعياري الذي شمل 21 لغة. وفي 3 ديسمبر 2026، أدرجت OpenRouter واجهة برمجة التطبيقات بسعر 0.10 دولار للساعة وذكرت أنها تدعم 60 لغة.
@@ -119,3 +121,6 @@ MAI-Transcribe-2.5 هو نموذج مملوك لتحويل الكلام إلى �
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "MAI-Transcribe-2.5." الإصدار 96f219c8, 2026-12-04. https://mimirwiki.com/ar/wiki/mai-transcribe-2-5
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mai-transcribe-2-5](https://mimirwiki.com/ar/wiki/mai-transcribe-2-5)

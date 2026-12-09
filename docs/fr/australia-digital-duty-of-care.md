@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/australia-digital-duty-of-care](https://mimirwiki.com/fr/wiki/australia-digital-duty-of-care)
+
 # Devoir de diligence numérique en Australie
 
 > Le devoir de diligence numérique australien est un cadre légal instauré par le projet de loi de 2026 modifiant la loi sur la sécurité en ligne (Devoir de diligence numérique), adopté par le Parlement le 25 novembre 2026. Il oblige les plateformes, applications, jeux et chatbots d'IA à prévenir proactivement les préjudices graves pour les utilisateurs, avec des sanctions pouvant atteindre 5 % du chiffre d'affaires mondial et une période de transition de 12 mois après la sanction royale.
@@ -117,3 +119,6 @@ Il remplace une régulation réactive fondée sur des codes sectoriels et des re
 ## Citer cette page
 
 Mimirwiki. "Devoir de diligence numérique en Australie." Version d4bab426, 2026-11-28. https://mimirwiki.com/fr/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/australia-digital-duty-of-care](https://mimirwiki.com/fr/wiki/australia-digital-duty-of-care)

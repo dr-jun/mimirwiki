@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/europa-clipper](https://mimirwiki.com/fr/wiki/europa-clipper)
+
 # Europa Clipper
 
 > Lanc​​ée le 14 octobre 2024, la sonde Europa Clipper de la NASA étudiera si les conditions sous la surface glacée d’Europe, lune de Jupiter, sont propices à la vie. Après un survol de Mars en mars 2025 et une assistance gravitationnelle terrestre à 2 006 miles d’altitude le 3 décembre 2026, elle doit atteindre Jupiter en avril 2030 et effectuer près de 50 survols d’Europe.
@@ -136,3 +138,6 @@ La mise en orbite d’Europa Clipper autour de Jupiter est prévue en avril 2030
 ## Citer cette page
 
 Mimirwiki. "Europa Clipper." Version 82869ab0, 2026-12-04. https://mimirwiki.com/fr/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/europa-clipper](https://mimirwiki.com/fr/wiki/europa-clipper)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/molmoweb-2](https://mimirwiki.com/ja/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > MolmoWeb 2は、Ai2が2026年12月2日にApache-2.0ライセンスで公開した、40億、90億、270億パラメータの視覚型ウェブエージェント群である。マルチモーダルモデルQwen3.5とQwen3.6を基盤とし、2段階の教師ありファインチューニングと実際のウェブサイト上での強化学習を経ている。モデルの重み、データセット、訓練コード、評価ツールが公開されている。
@@ -128,3 +130,6 @@ Ai2の技術報告書によると、実際のウェブサイト上での非同�
 ## このページを引用する
 
 Mimirwiki. "MolmoWeb 2." 版 429f4467, 2026-12-07. https://mimirwiki.com/ja/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/molmoweb-2](https://mimirwiki.com/ja/wiki/molmoweb-2)

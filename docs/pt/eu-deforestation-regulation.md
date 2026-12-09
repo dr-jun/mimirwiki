@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-deforestation-regulation](https://mimirwiki.com/pt/wiki/eu-deforestation-regulation)
+
 # Regulamento da UE relativo à desflorestação
 
 > O Regulamento da UE relativo à desflorestação (EUDR, Regulamento (UE) 2023/1115) exige que o gado bovino, o cacau, o café, a palma de óleo, a soja, a madeira, a borracha e os produtos derivados enumerados, quando comercializados na UE, sejam livres de desflorestação após 31 de dezembro de 2020, tenham sido produzidos legalmente e sejam declarados no sistema de informação TRACES. Aplica-se a partir de 30 de dezembro de 2026 aos médios e grandes operadores e a partir de 30 de junho de 2027 aos demais micro e pequenos operadores.
@@ -128,3 +130,6 @@ O ato delegado manteve as sete matérias-primas de base e retirou do anexo I det
 ## Citar esta página
 
 Mimirwiki. "Regulamento da UE relativo à desflorestação." Versão 017ee80c, 2026-11-30. https://mimirwiki.com/pt/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-deforestation-regulation](https://mimirwiki.com/pt/wiki/eu-deforestation-regulation)

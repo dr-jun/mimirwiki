@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/nvidia](https://mimirwiki.com/pt/wiki/nvidia)
+
 # NVIDIA
 
 > A NVIDIA Corporation (Nasdaq: NVDA) desenvolve GPUs, aceleradores de IA, sistemas de data center e software CUDA. Após a renúncia do fundador Jensen Huang em 12 de novembro de 2026 e a nomeação de Colette Kress como CEO interina, a AWS e a NVIDIA disponibilizaram ao público as instâncias EC2 baseadas na plataforma Vera Rubin em 1º de dezembro de 2026. Em 4 de dezembro de 2026, a NVIDIA apresentou o Formulário 12b-25 para comunicar o atraso do Formulário 10-Q referente ao trimestre encerrado em 25 de outubro de 2026 e divulgar deficiências significativas no controle interno sobre a elaboração de relatórios financeiros. Segundo a empresa, essas deficiências não causaram erros nas demonstrações financeiras consolidadas anteriores.
@@ -168,3 +170,6 @@ A NVIDIA apresentou o Formulário 12b-25 para comunicar o atraso na entrega do F
 ## Citar esta página
 
 Mimirwiki. "NVIDIA." Versão 80ef320a, 2026-12-05. https://mimirwiki.com/pt/wiki/nvidia
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/nvidia](https://mimirwiki.com/pt/wiki/nvidia)

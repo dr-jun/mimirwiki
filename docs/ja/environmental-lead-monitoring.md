@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/environmental-lead-monitoring](https://mimirwiki.com/ja/wiki/environmental-lead-monitoring)
+
 # 環境中の鉛モニタリング
 
 > 環境中の鉛モニタリングは、連続監視装置や実験室分析用の試料を用いて大気、土壌、ダスト、水中の鉛濃度を測定し、外部汚染を把握して公衆衛生上の対応を導くものです。米国では、EPAの大気環境基準が3か月平均で1立方メートルあたり0.15マイクログラムと定められており、個人の臨床血液検査にはCDCが血中鉛基準値(BLRV)として1デシリットルあたり3.5マイクログラムを用いています。
@@ -123,3 +125,6 @@ EPAは2026年11月26日、すべてのリアルタイムXact大気モニター�
 ## このページを引用する
 
 Mimirwiki. "環境中の鉛モニタリング." 版 5d6804e6, 2026-11-26. https://mimirwiki.com/ja/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/environmental-lead-monitoring](https://mimirwiki.com/ja/wiki/environmental-lead-monitoring)

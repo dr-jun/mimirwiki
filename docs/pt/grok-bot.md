@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/grok-bot](https://mimirwiki.com/pt/wiki/grok-bot)
+
 # Grok Bot
 
 > No Grok Bot 1.4.0 (lançado em 30 de novembro de 2026), a Grok adicionou gatilhos de eventos e filtros para que as rotinas iniciem imediatamente quando chega um e-mail, mensagem no Slack, atualização no GitHub ou webhook, em vez de consultar em horários fixos. A versão 1.6.0 veio em seguida em 1º de dezembro de 2026 com aprimoramentos em rotinas e chamadas de voz, enquanto a cobertura da mídia apontou que os gatilhos de eventos foram liberados em etapas a partir de 10% dos usuários. A documentação oficial detalha os gatilhos de aplicativos compatíveis e observa que mensagens diretas no Slack não disparam gatilhos instantâneos, usando verificações em intervalos. A conclusão total da distribuição e a disponibilidade por plano permanecem sem confirmação.
@@ -124,3 +126,6 @@ A cobertura da imprensa em 1º de dezembro de 2026 informou que os gatilhos de e
 ## Citar esta página
 
 Mimirwiki. "Grok Bot." Versão b0eb89de, 2026-12-02. https://mimirwiki.com/pt/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/grok-bot](https://mimirwiki.com/pt/wiki/grok-bot)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/shakealert](https://mimirwiki.com/de/wiki/shakealert)
+
 # ShakeAlert
 
 > ShakeAlert erkennt Erdbeben, nachdem der Bruch begonnen hat, mithilfe regionaler seismischer Netze und verteilt ShakeAlert-Nachrichten über lizenzierte Alert Delivery Partner an mehr als 50 Millionen Einwohner und Besucher in Kalifornien, Oregon und Washington. Warnungen erreichen Mobiltelefone über Apps wie MyShake, Android Earthquake Alerts und Wireless Emergency Alerts (WEAs) und können automatisierte Aktionen auslösen, etwa das Verlangsamen von Zügen. Am 28. November 2026 verzeichnete das USGS ein geprüftes Beben der Stärke M5,0 südwestlich von Manhattan Beach, Kalifornien, mit einem zugehörigen ShakeAlert-Ereignisdatensatz.
@@ -125,3 +127,6 @@ Das USGS erfasste das geprüfte Ereignis ci41581136 als Erdbeben der Stärke M5,
 ## Diese Seite zitieren
 
 Mimirwiki. "ShakeAlert." Version b9f7ba5c, 2026-11-29. https://mimirwiki.com/de/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/shakealert](https://mimirwiki.com/de/wiki/shakealert)

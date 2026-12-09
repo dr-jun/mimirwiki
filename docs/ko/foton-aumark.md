@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foton-aumark
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/foton-aumark](https://mimirwiki.com/ko/wiki/foton-aumark)
+
 # 포톤 오마크
 
 > 포톤 오마크(Foton Aumark)는 중국 BAIC Foton의 경량 상용 트럭 제품군으로, 커민스 디젤 엔진을 장착한 오마크 S와 전기 트럭 eAUMARK 등으로 구성된다. 2026년 12월 7일 BAIC Foton은 인도네시아에서 농업 물류용으로 1만 대가 넘는 오마크 트럭을 인도했다고 발표했으며, 별도의 현지 조립·딜러망·전기 상용차 확장 일정도 함께 공개했다.
@@ -124,3 +126,6 @@ BAIC Foton이 인도네시아에서 농업 물류용으로 1만 대가 넘는 �
 ## 이 문서 인용하기
 
 Mimirwiki. "포톤 오마크." 버전 82f95f91, 2026-12-07. https://mimirwiki.com/ko/wiki/foton-aumark
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/foton-aumark](https://mimirwiki.com/ko/wiki/foton-aumark)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing)
+
 # معبر واليس أننبرغ للحياة البرية
 
 > يصل معبر واليس أننبرغ للحياة البرية بين جبال سانتا مونيكا وتلال سيمي عبر جسر يمتد فوق عشرة مسارات من الطريق السريع الأمريكي 101 عند وادي ليبرتي في مقاطعة لوس أنجلوس بولاية كاليفورنيا. ونُفذ المشروع بمشاركة إدارة النقل في كاليفورنيا (Caltrans) ضمن شراكة بين القطاعين العام والخاص، وافتُتح رسميًا بقص الشريط في 2 ديسمبر 2026. وتتولى إدارة المتنزهات الوطنية الأمريكية (NPS) رصده علميًا بكاميرات تعمل عن بُعد لتقييم عبور الأنواع البرية وترابط الموائل.
@@ -114,3 +116,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "معبر واليس أننبرغ للحياة البرية." الإصدار 6925a293, 2026-12-05. https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/google-search-services-history](https://mimirwiki.com/hi/wiki/google-search-services-history)
+
 # Google Search सेवाओं का इतिहास
 
 > Google Search सेवाओं का इतिहास, Search, Maps, Shopping, Flights, Hotels, Translate और News की गतिविधि सहेजने की Google खाता सेटिंग है। 30 नवंबर 2026 को Google ने घोषणा की कि आने वाले महीनों में दुनिया भर में एक ऐसा नियंत्रण उपलब्ध कराया जाएगा जिससे उपयोगकर्ता इतिहास सहेजना जारी रखते हुए भविष्य की गतिविधि को जनरेटिव एआई मॉडल के प्रशिक्षण से बाहर रख सकेंगे।
@@ -114,3 +116,6 @@ Google की 30 नवंबर 2026 की घोषणा के अनुस
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Google Search सेवाओं का इतिहास." संस्करण bd61df47, 2026-12-01. https://mimirwiki.com/hi/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/google-search-services-history](https://mimirwiki.com/hi/wiki/google-search-services-history)

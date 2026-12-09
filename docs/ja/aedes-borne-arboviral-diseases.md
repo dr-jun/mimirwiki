@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ja/wiki/aedes-borne-arboviral-diseases)
+
 # ヤブカ属の蚊が媒介するアルボウイルス感染症
 
 > ヤブカ属の蚊が媒介する主なアルボウイルス感染症には、デング熱、チクングニア熱、ジカウイルス感染症がある。WHOは2026年12月3日、世界の公衆衛生上のリスクを中程度と評価した。同年1月から9月にかけて、デング熱は約250万例（死亡1,503例）、チクングニア熱は327,086例（死亡98例）が報告され、ジカウイルスの伝播は低水準だった。
@@ -129,3 +131,6 @@ WHOは感染症発生情報2026-DON631で、複数の地域で流行が続き、
 ## このページを引用する
 
 Mimirwiki. "ヤブカ属の蚊が媒介するアルボウイルス感染症." 版 dc068215, 2026-12-04. https://mimirwiki.com/ja/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ja/wiki/aedes-borne-arboviral-diseases)

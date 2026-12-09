@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ru/wiki/wallis-annenberg-wildlife-crossing)
+
 # Экодук имени Уоллис Анненберг
 
 > Экодук имени Уоллис Анненберг соединяет горы Санта-Моника и холмы Сими над десятью полосами автомагистрали U.S. 101 в каньоне Либерти, округ Лос-Анджелес, штат Калифорния. Переход построили при участии Caltrans в рамках государственно-частного партнёрства и официально открыли 2 декабря 2026 года церемонией перерезания ленты. Служба национальных парков США (NPS) ведёт научный мониторинг с помощью фотоловушек, чтобы установить, какие виды пользуются переходом, и оценить связность местообитаний.
@@ -114,3 +116,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Экодук имени Уоллис Анненберг." Версия 38d7b8d2, 2026-12-05. https://mimirwiki.com/ru/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ru/wiki/wallis-annenberg-wildlife-crossing)

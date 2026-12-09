@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wonik-ips
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/wonik-ips](https://mimirwiki.com/hi/wiki/wonik-ips)
+
 # Wonik IPS
 
 > Wonik IPS (KOSDAQ: 240810) अर्धचालक वेफरों पर परतें जमाने और उनका तापीय उपचार करने के उपकरणों के साथ-साथ डिस्प्ले और सौर सेल निर्माण की मशीनें बनाती है। दक्षिण कोरिया की इस कंपनी का नियंत्रण मूल कंपनी Wonik Holdings के पास है, जिसकी मई 2026 में 32.95% हिस्सेदारी थी। वित्त वर्ष 2025 के लेखापरीक्षित समेकित परिणामों में इसका राजस्व 909.8 अरब दक्षिण कोरियाई वॉन और परिचालन लाभ 73.8 अरब वॉन रहा। दिसंबर 2026 में Electronic Times ने उद्योग सूत्रों के हवाले से बताया कि कंपनी 2027 के अधिकांश उपकरण आपूर्ति अनुबंधों को अंतिम रूप दे रही थी। अलग-अलग अनुबंधों की पुष्टि नियामकीय दस्तावेज़ों से नहीं हुई थी।
@@ -121,3 +123,6 @@ Wonik Holdings Co., Ltd. इसकी सबसे बड़ी शेयरध�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Wonik IPS." संस्करण 63cfeb13, 2026-12-05. https://mimirwiki.com/hi/wiki/wonik-ips
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/wonik-ips](https://mimirwiki.com/hi/wiki/wonik-ips)

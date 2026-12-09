@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/hi/wiki/korea-heritage-place-regeneration)
+
 # कोरिया में विरासत स्थलों का पुनरोद्धार
 
 > कोरिया विरासत सेवा की योजना 2031 तक 10 क्षेत्रीय स्थलों का चयन करने और योजना निर्माण, संरक्षण तथा पर्यटन सामग्री के विकास के लिए दो साल की सहायता देने की है। 8 दिसंबर 2026 को उसने 2027 से 2028 तक सहायता पाने वाले पहले तीन स्थलों की घोषणा की। ये हैं गोर्योंग में जिसान-दोंग के समाधि टीलों का क्षेत्र, गुनसान का आंतरिक बंदरगाह आधुनिक ऐतिहासिक और सांस्कृतिक क्षेत्र तथा मिरयांग में योंगनामनु मंडप का क्षेत्र।
@@ -121,3 +123,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया में विरासत स्थलों का पुनरोद्धार." संस्करण 9be5ac49, 2026-12-08. https://mimirwiki.com/hi/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/hi/wiki/korea-heritage-place-regeneration)

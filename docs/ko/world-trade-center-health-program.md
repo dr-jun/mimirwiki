@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/world-trade-center-health-program](https://mimirwiki.com/ko/wiki/world-trade-center-health-program)
+
 # 세계무역센터 건강 프로그램
 
 > 세계무역센터 건강 프로그램은 2010년 제임스 자드로가 9·11 보건·보상법(Public Law 111-347)에 따라 설립되고 연방규정집 42 CFR Part 88로 규율되는 미국 연방 보건 프로그램이다. 미국 보건복지부(HHS)와 질병통제예방센터(CDC)가 관장하며 지정 목록에 포함된 9·11 관련 질환의 모니터링과 진료를 제공한다. 2026년 12월 4일 연방관보는 자가면역질환 추가 청원 14건에 대해 과학적 근거가 불충분하다는 기각 결정을 공고했다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "세계무역센터 건강 프로그램." 버전 e79c3341, 2026-12-05. https://mimirwiki.com/ko/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/world-trade-center-health-program](https://mimirwiki.com/ko/wiki/world-trade-center-health-program)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/zh/wiki/university-of-michigan-consumer-sentiment-index)
+
 # 密歇根大学消费者信心指数
 
 > 密歇根大学消费者信心指数（ICS）是衡量美国消费者经济看法的月度调查指标，由自1946年起追踪消费者趋势的密歇根大学调查研究中心发布。每月公布初值和终值，涵盖总体消费者信心、当前经济状况指数、消费者预期指数及通胀预期。2026年12月4日发布的专题图表显示，12月消费者信心回升，但仍低于同年1月和2月的水平。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "密歇根大学消费者信心指数." 版本 557a4a66, 2026-12-05. https://mimirwiki.com/zh/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/zh/wiki/university-of-michigan-consumer-sentiment-index)

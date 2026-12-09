@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sipearl-rhea1](https://mimirwiki.com/ja/wiki/sipearl-rhea1)
+
 # SiPearl Rhea1
 
 > SiPearl Rhea1は欧州の第1世代高性能サーバーCPUで、TSMCのN6プロセスで製造される。610億個のトランジスタ、80基のArm Neoverse V1コア、4基のパッケージ内HBMスタック、4チャネルのDDR5、104レーンのPCIe Gen5を備える。2026年9月にSiPearlは欧州のスーパーコンピューターJUPITERへの組み込み用として初回分をBullに納入した。同年12月3日には、オランダの新興企業Axelera AIと共同で、Rhea1と4基のEuropa PCIe AIアクセラレーターを組み合わせた、欧州のデジタル主権を重視するAIサーバーを公開した。
@@ -123,3 +125,6 @@ Rhea1の実チップの初期動作確認、JUPITER向けのBullへの初回納�
 ## このページを引用する
 
 Mimirwiki. "SiPearl Rhea1." 版 476e9598, 2026-12-06. https://mimirwiki.com/ja/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sipearl-rhea1](https://mimirwiki.com/ja/wiki/sipearl-rhea1)

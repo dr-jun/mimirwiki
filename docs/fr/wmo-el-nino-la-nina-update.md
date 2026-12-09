@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/fr/wiki/wmo-el-nino-la-nina-update)
+
 # Bulletin El Niño/La Niña de l’OMM
 
 > Le Bulletin El Niño/La Niña de l’OMM présente des prévisions climatiques saisonnières internationales à partir des données de ses centres mondiaux de production de prévisions saisonnières. Dans l’édition de novembre 2026, publiée le 3 décembre, l’OMM a qualifié l’épisode El Niño de plus intense depuis le début des relevés modernes en 1950. Elle estimait sa probabilité de persistance à près de 100 % jusqu’en mars 2027, à 90 % pour la période de février à avril et à 80 % pour celle de mars à mai.
@@ -126,3 +128,6 @@ Dans sa publication du 3 décembre 2026, l’OMM a indiqué qu’il s’agissait
 ## Citer cette page
 
 Mimirwiki. "Bulletin El Niño/La Niña de l’OMM." Version 726ca8bb, 2026-12-08. https://mimirwiki.com/fr/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/fr/wiki/wmo-el-nino-la-nina-update)

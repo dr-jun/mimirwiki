@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dr-tulu-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dr-tulu-2](https://mimirwiki.com/ar/wiki/dr-tulu-2)
+
 # DR Tulu 2
 
 > أُعلن عن DR Tulu 2 في 1 ديسمبر 2026، وهو يجمع بين نموذج DR-Tulu2-4B ذي 4 مليارات معامل (المُدرَّب لاحقًا مباشرة من Qwen3.5-4B عبر التعلم المعزز دون ضبط دقيق خاضع للإشراف أو تقطير) وبين DR-Anything، وهو إطار عمل منفصل يبني بيئات بحث محاكاة محلية. أطلق معهد Ai2 الأوزان بموجب رخصة Apache 2.0، وشيفرة التدريب والتقييم على GitHub، وتقريرًا تقنيًا، وثلاث مجموعات بيانات مجالية برخصة ODC-By (الويب العام، والعلوم، والمالية). وأفاد Ai2 بتحقيق أعلى النتائج بين وكلاء البحث العميق المفتوحين المقارنين في 9 من أصل 10 معايير قياس وعدم ملاحظة فجوة بين المحاكاة والواقع.
@@ -123,3 +125,6 @@ DR Tulu 2 (المُصدر باسم DR-Tulu2-4B) هو نموذج وكيل الب�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "DR Tulu 2." الإصدار 5e25accd, 2026-12-02. https://mimirwiki.com/ar/wiki/dr-tulu-2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dr-tulu-2](https://mimirwiki.com/ar/wiki/dr-tulu-2)

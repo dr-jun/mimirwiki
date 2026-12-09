@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # الإطار المالي متعدد السنوات للاتحاد الأوروبي للفترة 2028-2034
 
 > اقترحت المفوضية الأوروبية الإطار المالي للفترة 2028-2034 في 16 يوليو 2025 بموجب الوثيقة COM(2025) 571 final، ليخلف الميزانية طويلة الأجل للفترة 2021-2027. ويتطلب اعتماده إجماع الدول الأعضاء في مجلس الاتحاد الأوروبي وموافقة البرلمان الأوروبي. وعقب الاجتماع الخاص للمجلس الأوروبي يومي 26 و27 نوفمبر 2026، أفادت رئيسة المفوضية أورسولا فون دير لاين بإحراز تقدم بشأن الموارد الذاتية الجديدة، بما في ذلك تأييد واسع لضريبة على الخدمات الرقمية، وأشارت إلى أن الوصول إلى اتفاق نهائي ما زال يتطلب عملاً ملموساً.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الإطار المالي متعدد السنوات للاتحاد الأوروبي للفترة 2028-2034." الإصدار 5ad43577, 2026-11-29. https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034)

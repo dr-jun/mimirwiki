@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lablup-ai-go
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/lablup-ai-go](https://mimirwiki.com/de/wiki/lablup-ai-go)
+
 # Lablup AI:GO
 
 > Lablup AI:GO ist eine lokale Desktop-Anwendung des südkoreanischen KI-Infrastrukturunternehmens Lablup, die Open-Weight-KI-Modelle und autonome Agenten direkt auf persönlichen Computern ohne Cloud-Server ausführt. Die am 27. November 2026 als AI:GO 2.0 veröffentlichte Version führt Cowork für ordnerbezogene Dateioperationen ein, die durch eine Sandbox auf Basis von Microsoft Execution Containers (MXC) auf Betriebssystemebene geschützt sind, sowie Squad für Multi-Agenten-Workflows.
@@ -116,3 +118,6 @@ AI:GO 2.0 (veröffentlicht am 27. November 2026) ist der offizielle Nachfolger v
 ## Diese Seite zitieren
 
 Mimirwiki. "Lablup AI:GO." Version 7cf40284, 2026-11-28. https://mimirwiki.com/de/wiki/lablup-ai-go
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/lablup-ai-go](https://mimirwiki.com/de/wiki/lablup-ai-go)

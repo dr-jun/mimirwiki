@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/supermoon](https://mimirwiki.com/ko/wiki/supermoon)
+
 # 슈퍼문 (Supermoon)
 
 > 슈퍼문은 보름달이 지구 근지점과 겹쳐 원지점 보름달보다 최대 14% 크고 30% 밝게 보이는 현상이다. NASA 목록 기준 2026년 11월 슈퍼문은 2026-11-24 14:54 UTC였으며 다음 슈퍼문은 2026-12-24 01:28 UTC다.
@@ -112,3 +114,6 @@ timeanddate.com에 따르면 11월은 비버가 겨울을 앞두고 댐을 활�
 ## 이 문서 인용하기
 
 Mimirwiki. "슈퍼문 (Supermoon)." 버전 984df548, 2026-11-25. https://mimirwiki.com/ko/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/supermoon](https://mimirwiki.com/ko/wiki/supermoon)

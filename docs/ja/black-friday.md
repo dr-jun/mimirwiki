@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/black-friday](https://mimirwiki.com/ja/wiki/black-friday)
+
 # ブラックフライデー
 
 > ブラックフライデーは、感謝祭の翌金曜日に行われる米国の年次小売ショッピングイベントで、2026年は2026-11-27にあたります。全米小売業協会(NRF)は、感謝祭週末に買い物をする1億8,270万人のうち1億2,600万人がブラックフライデーに買い物をすると予測しています。Adobe Analyticsは、2026年のオンライン年末商戦の売上高を2,751億ドルと予測しています。
@@ -121,3 +123,6 @@ Adobe Analyticsは2026-09-28に、2026-11-01から2026-12-31までの米国の�
 ## このページを引用する
 
 Mimirwiki. "ブラックフライデー." 版 0f1c8cb1, 2026-11-25. https://mimirwiki.com/ja/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/black-friday](https://mimirwiki.com/ja/wiki/black-friday)

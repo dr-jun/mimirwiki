@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5)
+
 # Upstage Solar Mini 4.5
 
 > Dopo l'anteprima del 23 novembre 2026, che indicava 35 miliardi di parametri totali e 3 miliardi attivi, Upstage ha reso Solar Mini 4.5 disponibile al pubblico il 3 dicembre 2026. Le specifiche ufficiali indicano 34 miliardi di parametri totali e 3 miliardi attivi, una finestra di contesto di 512K token (524K su OpenRouter), un massimo di 128K token in uscita, conoscenze aggiornate ad agosto 2026 e supporto per inglese, coreano e giapponese. Le richieste a solar-mini-4-5-preview e solar-mini-4 vengono instradate automaticamente a solar-mini-4-5-261203. La versione precedente solar-mini-4-260922 resta accessibile fino al 30 dicembre 2026 (KST). Lo sconto di lancio del 90% si applica fino al 15 dicembre 2026 (UTC), con tariffe di 0,01 USD in ingresso e 0,04 USD in uscita per milione di token.
@@ -116,3 +118,6 @@ Al lancio, Upstage ha comunicato un punteggio di 82,4 in Terminal-Bench 2.1. La 
 ## Cita questa pagina
 
 Mimirwiki. "Upstage Solar Mini 4.5." Versione 8d3eb58c, 2026-12-07. https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5)

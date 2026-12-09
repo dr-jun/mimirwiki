@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/euro-area-hicp](https://mimirwiki.com/it/wiki/euro-area-hicp)
+
 # Indice armonizzato dei prezzi al consumo dell’area dell’euro
 
 > L’IPCA dell’area dell’euro è la misura standardizzata di Eurostat per confrontare l’inflazione al consumo tra i paesi dell’area. Eurostat pubblica prima una stima preliminare, poi i dati completi. A ottobre 2026 l’inflazione annua è salita al 4,0% dal 3,8% di settembre, con un aumento mensile dello 0,5%. La stima preliminare di novembre era prevista per il 1° dicembre 2026.
@@ -126,3 +128,6 @@ Secondo il calendario di Eurostat, la stima preliminare per l’area dell’euro
 ## Cita questa pagina
 
 Mimirwiki. "Indice armonizzato dei prezzi al consumo dell’area dell’euro." Versione c24b8b51, 2026-11-30. https://mimirwiki.com/it/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/euro-area-hicp](https://mimirwiki.com/it/wiki/euro-area-hicp)

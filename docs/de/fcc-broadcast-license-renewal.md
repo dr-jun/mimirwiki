@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/de/wiki/fcc-broadcast-license-renewal)
+
 # Verlängerung von Rundfunklizenzen durch die FCC
 
 > Nach 47 U.S.C. 307 und 309(k) verlängert die FCC die Lizenzen von Hörfunk- und Fernsehsendern in den USA um bis zu acht Jahre. Sie muss die Verlängerung gewähren, wenn der Sender dem öffentlichen Interesse gedient hat und weder schwerwiegende Gesetzesverstöße noch ein Muster missbräuchlichen Verhaltens vorliegen. Am 25. November 2026 untersagte eine Bundesrichterin der FCC einstweilig, die vorzeitige Prüfung der Lizenzverlängerung für acht ABC-Sender fortzuführen.
@@ -123,3 +125,6 @@ Bundesrichterin Loren AliKhan wies den Antrag der FCC auf Klageabweisung zurück
 ## Diese Seite zitieren
 
 Mimirwiki. "Verlängerung von Rundfunklizenzen durch die FCC." Version e6713db5, 2026-12-03. https://mimirwiki.com/de/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/de/wiki/fcc-broadcast-license-renewal)

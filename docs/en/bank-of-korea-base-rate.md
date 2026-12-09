@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/bank-of-korea-base-rate](https://mimirwiki.com/wiki/bank-of-korea-base-rate)
+
 # Bank of Korea Base Rate
 
 > The Bank of Korea Base Rate is South Korea's central bank policy rate set by the Monetary Policy Board, which raised it from 3.00% to 3.25% (+0.25 percentage points) on 2026-11-26 amid above-target 2.8% inflation and strong semiconductor-led growth.
@@ -111,3 +113,6 @@ The November 26, 2026 increase was the third hike of 2026, following consecutive
 ## Cite this page
 
 Mimirwiki. "Bank of Korea Base Rate." Version 4944a4f0, 2026-11-26. https://mimirwiki.com/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/wiki/bank-of-korea-base-rate](https://mimirwiki.com/wiki/bank-of-korea-base-rate)

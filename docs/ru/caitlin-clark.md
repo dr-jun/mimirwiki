@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/caitlin-clark](https://mimirwiki.com/ru/wiki/caitlin-clark)
+
 # Кейтлин Кларк
 
 > Кейтлин Кларк выступает за «Индиану Фивер» на позиции защитника. В феврале 2024 года, играя за Айовский университет, она побила рекорд NCAA по очкам за карьеру в женском баскетболе. В 40 матчах регулярного сезона ЖНБА 2026 года она набирала в среднем 22,3 очка и отдавала 8,3 результативной передачи за игру и вошла в первую символическую сборную лиги.
@@ -118,3 +120,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Кейтлин Кларк." Версия 34bf1b2a, 2026-12-03. https://mimirwiki.com/ru/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/caitlin-clark](https://mimirwiki.com/ru/wiki/caitlin-clark)

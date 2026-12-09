@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ru/wiki/dun-aonghasa-quasar)
+
 # Квазар Дун-Энгус
 
 > Квазар Дун-Энгус (EUCL J150452.291+625224.39, или J1504+6252) - первый спектроскопически подтвержденный квазар за пределами красного смещения z = 8, обнаруженный телескопом Euclid ЕКА и подтвержденный с помощью Keck, LBT, HST и JWST в ноябре 2026 года. Находясь на z = 8.129 (около 630 млн лет после Большого взрыва), он содержит сверхмассивную черную дыру массой около 360 млн масс Солнца.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Квазар Дун-Энгус." Версия 30453d91, 2026-12-01. https://mimirwiki.com/ru/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ru/wiki/dun-aonghasa-quasar)

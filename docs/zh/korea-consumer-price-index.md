@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-consumer-price-index](https://mimirwiki.com/zh/wiki/korea-consumer-price-index)
+
 # 韩国消费者价格指数
 
 > 韩国消费者价格指数是韩国国家数据处编制的官方月度通胀指标。截至2026年11月数据发布，指数采用2020年＝100和2022年支出权重。11月指数为120.40，环比下降0.3%，同比上涨2.7%，核心指数同比上涨2.9%。2026年12月8日，韩国国家统计委员会公布了以2025年为基期的修订方案，新增软件订阅费、电动汽车充电费等项目，住房租金改用租赁合同申报数据。韩国国家统计门户（KOSIS）定于2026年12月18日切换统计表。
@@ -144,3 +146,6 @@ KOSIS宣布，将于2026年12月18日公布2025年基期修订结果和以2025�
 ## 引用本页
 
 Mimirwiki. "韩国消费者价格指数." 版本 a672101f, 2026-12-08. https://mimirwiki.com/zh/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-consumer-price-index](https://mimirwiki.com/zh/wiki/korea-consumer-price-index)

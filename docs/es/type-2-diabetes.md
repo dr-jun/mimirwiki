@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/type-2-diabetes](https://mimirwiki.com/es/wiki/type-2-diabetes)
+
 # Diabetes tipo 2
 
 > La diabetes tipo 2 es una enfermedad metabólica crónica en la que la resistencia a la insulina y su deficiencia relativa elevan de forma persistente la glucosa en sangre. Representa la mayoría de los casos de diabetes en el mundo y suele aparecer de forma gradual, sin síntomas iniciales. Se diagnostica mediante análisis de sangre (A1C ≥ 6,5 %, glucemia en ayunas ≥ 126 mg/dL o glucemia a las 2 horas de una prueba de tolerancia oral a la glucosa ≥ 200 mg/dL).
@@ -136,3 +138,6 @@ No. El NIDDK señala que los glucómetros de venta libre no sirven para diagnost
 ## Citar esta página
 
 Mimirwiki. "Diabetes tipo 2." Versión ff6110e6, 2026-11-30. https://mimirwiki.com/es/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/type-2-diabetes](https://mimirwiki.com/es/wiki/type-2-diabetes)

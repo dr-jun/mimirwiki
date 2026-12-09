@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/obicetrapib](https://mimirwiki.com/pt/wiki/obicetrapib)
+
 # Obicetrapib
 
 > O obicetrapib é um inibidor oral da proteína de transferência de ésteres de colesterol (CETP) desenvolvido pela NewAmsterdam Pharma com a Menarini para reduzir o colesterol LDL. Em 26 de novembro de 2026, a MHRA do Reino Unido aprovou o obicetrapib em monoterapia (Ubeslo) e em combinação de dose fixa com ezetimiba (Evlarco) para adultos com hipercolesterolemia primária ou dislipidemia mista, enquanto o ensaio de desfechos cardiovasculares de fase 3 PREVAIL segue em andamento.
@@ -119,3 +121,6 @@ O Ubeslo é um comprimido de obicetrapib 10 mg em monoterapia, enquanto o Evlarc
 ## Citar esta página
 
 Mimirwiki. "Obicetrapib." Versão 3c662037, 2026-11-28. https://mimirwiki.com/pt/wiki/obicetrapib
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/obicetrapib](https://mimirwiki.com/pt/wiki/obicetrapib)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korean-bioindustry-survey](https://mimirwiki.com/es/wiki/korean-bioindustry-survey)
+
 # Encuesta sobre la industria biotecnológica de Corea del Sur
 
 > La Encuesta sobre la industria biotecnológica de Corea del Sur es una estadística nacional anual supervisada por el ministerio de industria del país y por la Korea Biotechnology Industry Organization, que abarca ocho sectores de la bioindustria. Publicada el 26 de noviembre de 2026, la encuesta de 2026 agrega los resultados completos de 2025 de 1,343 empresas: reporta una producción de 26.8236 billones de wones (+14.2%) y exportaciones de 16.9556 billones de wones (+21.4%), mientras que la inversión en el sector bio cayó 12.7%.
@@ -126,3 +128,6 @@ La inversión en el sector bio cayó 12.7% hasta 4.7898 billones de wones porque
 ## Citar esta página
 
 Mimirwiki. "Encuesta sobre la industria biotecnológica de Corea del Sur." Versión 341387fa, 2026-11-27. https://mimirwiki.com/es/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korean-bioindustry-survey](https://mimirwiki.com/es/wiki/korean-bioindustry-survey)

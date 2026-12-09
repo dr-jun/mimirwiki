@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt-dots
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/chatgpt-dots](https://mimirwiki.com/hi/wiki/chatgpt-dots)
+
 # ChatGPT Dots
 
 > ChatGPT Dots, ChatGPT में OpenAI का हमेशा सक्रिय रहने वाला व्यक्तिगत AI सहायक है। यह बातचीत के बीच भी दोहराए जाने वाले और कई चरणों वाले काम संभालता है। हर डॉट अपने क्लाउड कंप्यूटर पर काम करता है और उपयोगकर्ता की तय अनुमतियों व मंज़ूरी के नियमों के तहत 10,000 से अधिक प्लगइन और वैकल्पिक स्थानीय कंप्यूटर एक्सेस का इस्तेमाल कर सकता है। 2 दिसंबर 2026 को यह सुविधा दुनिया भर के ChatGPT Plus ग्राहकों तथा यूरोपीय आर्थिक क्षेत्र, यूनाइटेड किंगडम और स्विट्ज़रलैंड में विभिन्न प्लान के उपयोगकर्ताओं तक पहुँची।
@@ -142,3 +144,6 @@ OpenAI के अनुसार, वह डॉट की पहल पर प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ChatGPT Dots." संस्करण a1ad92d6, 2026-12-03. https://mimirwiki.com/hi/wiki/chatgpt-dots
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/chatgpt-dots](https://mimirwiki.com/hi/wiki/chatgpt-dots)

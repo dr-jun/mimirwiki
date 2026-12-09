@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/trump-accounts](https://mimirwiki.com/ru/wiki/trump-accounts)
+
 # Счета Трампа
 
 > Счета Трампа - это американские традиционные счета IRA с налоговыми льготами для детей младше 18 лет, имеющих действительный номер SSN. В течение периода роста (по 31 декабря года перед достижением 18 лет) средства должны оставаться в индексных фондах или ETF акций США с низкими комиссиями, годовой лимит частных взносов составляет $5,000, а снятие средств в основном ограничено; граждане США 2025-2028 годов рождения также могут выбрать единовременный федеральный пилотный взнос $1,000 по форме 4547.
@@ -133,3 +135,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Счета Трампа." Версия f388dc92, 2026-12-01. https://mimirwiki.com/ru/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/trump-accounts](https://mimirwiki.com/ru/wiki/trump-accounts)

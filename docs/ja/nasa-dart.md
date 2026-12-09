@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasa-dart
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nasa-dart](https://mimirwiki.com/ja/wiki/nasa-dart)
+
 # NASA DART
 
 > DARTは2022年9月26日、直径730mの小惑星ディディモスを周回する直径151mの衛星ディモルフォスに衝突し、ディディモス周りの公転周期を33分短縮した。2026年3月、NASAはこの衝突によって二重小惑星系全体の770日周期の太陽周回軌道も1秒未満ながら変化したとする研究結果を報告し、人類が天体の太陽周回軌道を測定可能な形で変更した初の事例となった。4年後の2026年11月下旬から12月初旬には、ESAの探査機ヘラ（Hera）の到着に伴う観測結果（NASA APODやJAXA TIRIの公開資料を含む）により、ディモルフォスの片面を平らにするスタジアム規模のクレーター、不規則な回転、周回する数百個の岩塊が明らかになった。
@@ -124,3 +126,6 @@ NASA DARTは2022年にディモルフォスへ衝突した運動エネルギー�
 ## このページを引用する
 
 Mimirwiki. "NASA DART." 版 0e4f89e5, 2026-12-02. https://mimirwiki.com/ja/wiki/nasa-dart
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nasa-dart](https://mimirwiki.com/ja/wiki/nasa-dart)

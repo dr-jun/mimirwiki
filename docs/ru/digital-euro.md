@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/digital-euro](https://mimirwiki.com/ru/wiki/digital-euro)
+
 # Цифровой евро
 
 > Цифровой евро - розничная цифровая валюта центрального банка (CBDC), которую Европейский центральный банк (ЕЦБ) и национальные центральные банки Евросистемы готовят как дополнение к наличным деньгам в еврозоне. В июле 2026 года ЕЦБ отобрал 36 поставщиков платежных услуг для 12-месячного технического пилота, который начнется во второй половине 2027 года. Окончательный выпуск зависит от законодательства ЕС.
@@ -127,3 +129,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Цифровой евро." Версия 44c5437d, 2026-11-27. https://mimirwiki.com/ru/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/digital-euro](https://mimirwiki.com/ru/wiki/digital-euro)

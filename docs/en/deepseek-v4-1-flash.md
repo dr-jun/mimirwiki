@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/deepseek-v4-1-flash](https://mimirwiki.com/wiki/deepseek-v4-1-flash)
+
 # DeepSeek-V4.1-Flash
 
 > DeepSeek-V4.1-Flash is a multimodal Mixture-of-Experts (MoE) model with MIT-licensed open weights released by DeepSeek on September 10, 2026, followed by its technical report on September 17 (arXiv:2609.19969) and the 1017 update on October 17, 2026 (API name: deepseek-flash). Its asymmetric Causal Encoder-Decoder architecture combines 552B base parameters (8B active input, 16B active output) and 196B Engram parameters (748B total) with a 1M-token context window. On December 3, 2026, Axel Labs demonstrated running the 1017 weights on one 24GB RTX 4090 plus 468.1 GiB of server RAM.
@@ -118,3 +120,6 @@ Released on October 17, 2026, DeepSeek-V4.1-Flash-1017 is an updated checkpoint 
 ## Cite this page
 
 Mimirwiki. "DeepSeek-V4.1-Flash." Version 0fe5bfdc, 2026-12-05. https://mimirwiki.com/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/wiki/deepseek-v4-1-flash](https://mimirwiki.com/wiki/deepseek-v4-1-flash)

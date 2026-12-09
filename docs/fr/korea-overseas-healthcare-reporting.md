@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/fr/wiki/korea-overseas-healthcare-reporting)
+
 # Déclaration des activités de santé sud-coréennes à l’étranger
 
 > Mis en place en 2016, le dispositif sud-coréen est administré par le ministère de la Santé et des Affaires sociales avec le KHIDI. Il recense neuf types d’activités de santé à l’étranger, dont l’ouverture de cliniques, le conseil, l’envoi de personnel et la formation médicale. Selon le rapport statistique 2025 du KHIDI, relayé en décembre 2026, les déclarations annuelles ont été multipliées par 4,5, passant de 10 en 2016 à 45 en 2025, pour un total de 294 déclarations dans 36 pays. Ces chiffres regroupent divers types de contrats et ne mesurent pas à eux seuls l’ampleur des implantations hospitalières.
@@ -120,3 +122,6 @@ Le nombre annuel de déclarations a été multiplié par 4,5, passant de 10 en 2
 ## Citer cette page
 
 Mimirwiki. "Déclaration des activités de santé sud-coréennes à l’étranger." Version 5fa51808, 2026-12-06. https://mimirwiki.com/fr/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/fr/wiki/korea-overseas-healthcare-reporting)

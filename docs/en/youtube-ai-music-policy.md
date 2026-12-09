@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/youtube-ai-music-policy](https://mimirwiki.com/wiki/youtube-ai-music-policy)
+
 # YouTube AI Music Policy
 
 > YouTube AI music policy encompasses disclosure labels for tracks created primarily with generative AI, music subscription payout rules, and opt-in vocal likeness detection for participating artists. After rolling out AI music player labels on October 14, 2026, YouTube announced on December 4, 2026 that it is rolling out changes to exclude 'fully AI' tracks from music subscription payouts, launching singing-voice likeness detection, and prioritizing human-made music in recommendations.
@@ -121,3 +123,6 @@ YouTube's December 4, 2026 announcement specifically addressed music subscriptio
 ## Cite this page
 
 Mimirwiki. "YouTube AI Music Policy." Version b74a2595, 2026-12-06. https://mimirwiki.com/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/wiki/youtube-ai-music-policy](https://mimirwiki.com/wiki/youtube-ai-music-policy)

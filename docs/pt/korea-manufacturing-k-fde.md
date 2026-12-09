@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/pt/wiki/korea-manufacturing-k-fde)
+
 # Iniciativa K-FDE para a indústria manufatureira sul-coreana
 
 > A iniciativa K-FDE é uma política sul-coreana de formação de profissionais para a indústria, anunciada em 3 de dezembro de 2026 pelo Ministério do Comércio, da Indústria e dos Recursos (MOTIR). Até 2030, o plano prevê formar 20.000 especialistas em inteligência artificial (IA) aplicada à manufatura, cerca de 5.000 por ano a partir de 2027, e enviar mais de 10.000 deles para atuar em fábricas, a fim de acelerar a adoção da IA na indústria.
@@ -119,3 +121,6 @@ O MOTIR citou dados segundo os quais 82,3% das empresas manufatureiras sul-corea
 ## Citar esta página
 
 Mimirwiki. "Iniciativa K-FDE para a indústria manufatureira sul-coreana." Versão 4a438695, 2026-12-04. https://mimirwiki.com/pt/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/pt/wiki/korea-manufacturing-k-fde)

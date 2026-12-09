@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nginx
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nginx](https://mimirwiki.com/zh/wiki/nginx)
+
 # nginx
 
 > 截至 2026 年 11 月 23 日，nginx 当前的开源发布分支为 nginx 1.31.10（主线版，发布于 2026 年 11 月 23 日）与 nginx 1.30.8（稳定版），这两个版本修复了 CVE-2026-132779（一项中危漏洞，在 TLS 1.3 中使用 ssl_early_data 指令时，客户端可能导致 CPU 占用过高）。此前，nginx 于 2026 年 11 月 18 日发布了 1.31.9（主线版）与 1.30.7（稳定版），共修复 10 个安全漏洞（其中 9 个影响稳定版 1.30.7），其中最严重的是两项 CVSS v4.0 评分 9.2（严重）/ CVSS v3.1 评分 8.1（高危）的未认证 HTTP/2 远程代码执行漏洞：CVE-2026-123007（自 nginx 1.9.5 引入、潜伏达 10 年的 HTTP/2 send_window 整数下溢与堆缓冲区溢出漏洞）与 CVE-2026-123633（HTTP/2 上游代理 worker_connections 释放后使用漏洞）。
@@ -142,3 +144,6 @@ nginx 主线分支（奇数次版本号，例如 1.31.x）接收所有新功能�
 ## 引用本页
 
 Mimirwiki. "nginx." 版本 625385b5, 2026-11-23. https://mimirwiki.com/zh/wiki/nginx
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nginx](https://mimirwiki.com/zh/wiki/nginx)

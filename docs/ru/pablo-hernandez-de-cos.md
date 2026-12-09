@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ru/wiki/pablo-hernandez-de-cos)
+
 # Пабло Эрнандес де Кос
 
 > Пабло Эрнандес де Кос является испанским банкиром, с 1 июля 2025 года генеральным директором Банка международных расчетов и бывшим управляющим Банка Испании (с 2018 по 2024 год). 26 ноября 2026 года государства еврозоны согласились рекомендовать его на пост следующего президента ЕЦБ вместо Кристин Лагард.
@@ -122,3 +124,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Пабло Эрнандес де Кос." Версия 8bd9443e, 2026-11-27. https://mimirwiki.com/ru/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ru/wiki/pablo-hernandez-de-cos)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/cohere-transcribe-2](https://mimirwiki.com/it/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > Cohere Transcribe 2 è una famiglia di modelli per il riconoscimento del parlato pubblicata il 7 dicembre 2026 con licenza Apache 2.0. La versione base (cohere-transcribe-2.0) ha 2 miliardi di parametri e la versione Nano (cohere-transcribe-2.0-nano) ne ha 450 milioni. Entrambe trascrivono 14 lingue, tra cui il coreano, generano marcature temporali per parola con risoluzione di 10 ms nello stesso passaggio dell’encoder e offrono modalità di trascrizione letterale o ripulita. Per l’inglese, Cohere riporta un tasso di errore sulle parole (WER) del 4,39% per il modello base e del 5,22% per Nano.
@@ -119,3 +121,6 @@ Sì. I pesi di cohere-transcribe-2.0 e cohere-transcribe-2.0-nano sono disponibi
 ## Cita questa pagina
 
 Mimirwiki. "Cohere Transcribe 2." Versione acdae616, 2026-12-08. https://mimirwiki.com/it/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/cohere-transcribe-2](https://mimirwiki.com/it/wiki/cohere-transcribe-2)

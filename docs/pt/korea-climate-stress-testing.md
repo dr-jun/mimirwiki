@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-climate-stress-testing](https://mimirwiki.com/pt/wiki/korea-climate-stress-testing)
+
 # Testes de estresse climático na Coreia do Sul
 
 > O Banco da Coreia (BOK), o Serviço de Supervisão Financeira (FSS) e a Administração Meteorológica da Coreia (KMA) conduzem conjuntamente os testes de estresse climático na Coreia do Sul. Os testes anteriores cobriam o período de 2025 a 2100. O teste de curto prazo de 2026 avalia riscos físicos, de transição e combinados entre 2026 e 2030 em 39 bancos e seguradoras do país. Os resultados, divulgados em 4 de dezembro de 2026, indicam que, no cenário de choque combinado, o PIB de 2028 poderia ficar 2,5% abaixo do cenário de referência e a inflação, 0,96 ponto percentual acima.
@@ -124,3 +126,6 @@ Não. São estimativas de simulações que adotam premissas de choques físicos 
 ## Citar esta página
 
 Mimirwiki. "Testes de estresse climático na Coreia do Sul." Versão da9c7ca3, 2026-12-05. https://mimirwiki.com/pt/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-climate-stress-testing](https://mimirwiki.com/pt/wiki/korea-climate-stress-testing)

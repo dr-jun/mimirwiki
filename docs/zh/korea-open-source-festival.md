@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-open-source-festival
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-open-source-festival](https://mimirwiki.com/zh/wiki/korea-open-source-festival)
+
 # 韩国开源节
 
 > 2026年韩国开源节于2026年12月2日在首尔COEX举行，汇聚开源开发者、行业合作伙伴与公共机构，聚焦智能体AI（Agentic AI）与机器人生态系统。活动同期举办了第20届开源开发者大赛颁奖典礼，本届大赛共吸引331支团队（738名参与者）参赛，最终24支获奖团队共获得6730万韩元奖金。活动期间，NIPA与现代汽车、起亚、现代摩比斯及现代AutoEver签署了关于开源许可证合规验证及汽车软件供应链管理的谅解备忘录（MOU）。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国开源节." 版本 1e5dfcfc, 2026-12-02. https://mimirwiki.com/zh/wiki/korea-open-source-festival
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-open-source-festival](https://mimirwiki.com/zh/wiki/korea-open-source-festival)

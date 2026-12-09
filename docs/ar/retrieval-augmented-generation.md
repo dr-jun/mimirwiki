@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/retrieval-augmented-generation](https://mimirwiki.com/ar/wiki/retrieval-augmented-generation)
+
 # التوليد المعزّز بالاسترجاع (RAG)
 
 > يجمع التوليد المعزّز بالاسترجاع (RAG) بين استرجاع المعلومات من مصادر خارجية وتوليد النص بنموذج لغوي، لتستند الإجابات إلى مصادر حديثة أو متخصصة. قدّم لويس وزملاؤه هذه التقنية في مايو 2020 بدمج استرجاع المقاطع بمتجهات كثيفة (DPR) مع نموذج مدرّب مسبقًا من تسلسل إلى تسلسل. وشملت التطورات اللاحقة تضمين المقاطع في الموجّه دون إعادة تدريب، والنقد الذاتي في Self-RAG، ونهج GraphRAG. وتقيّم منصات الإنتاج، مثل Azure AI Search وAWS Bedrock، مدى صلة المقاطع المسترجعة ومدى وفاء الإجابات للأدلة كلًا على حدة.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "التوليد المعزّز بالاسترجاع (RAG)." الإصدار e001b8a3, 2026-12-04. https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/retrieval-augmented-generation](https://mimirwiki.com/ar/wiki/retrieval-augmented-generation)

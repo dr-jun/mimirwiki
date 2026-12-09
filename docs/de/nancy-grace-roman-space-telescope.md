@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/de/wiki/nancy-grace-roman-space-telescope)
+
 # Nancy Grace Roman Space Telescope
 
 > Das Observatorium ist nach Dr. Nancy Grace Roman benannt, der ersten Leiterin des Bereichs Astronomie bei der NASA. Sein Wide Field Instrument erfasst mit 18 Infrarotdetektoren im Format 4K × 4K große Himmelsregionen und soll täglich 1,4 Terabyte frei zugänglicher Daten liefern. Nach dem Start am 30. August 2026 und der Inbetriebnahme der Instrumente setzten die NASA und die American Geophysical Union (AGU) die Premiere der ersten wissenschaftlich nutzbaren Aufnahmen für den 7. Dezember 2026 um 15:30 Uhr EST auf der AGU-Jahrestagung in San Francisco an. Der volle Wissenschaftsbetrieb sollte erst danach beginnen.
@@ -113,3 +115,6 @@ Bei der NASA-Aktion „Adopt a pixel“ können Interessierte einen Bildpunkt au
 ## Diese Seite zitieren
 
 Mimirwiki. "Nancy Grace Roman Space Telescope." Version 15c6efcc, 2026-12-07. https://mimirwiki.com/de/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/de/wiki/nancy-grace-roman-space-telescope)

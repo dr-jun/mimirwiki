@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/deepseek](https://mimirwiki.com/hi/wiki/deepseek)
+
 # DeepSeek
 
 > नवंबर 2026 तक, DeepSeek के API में दो मॉडल सूचीबद्ध हैं, जिनकी संदर्भ लंबाई 1M और अधिकतम आउटपुट 384K है: deepseek-flash (DeepSeek-V4.1-Flash-1017) और deepseek-v4-pro (DeepSeek-V4-Pro-0813)। ऑफ-पीक मूल्य पीक मूल्य का आधा है, और Search, Fetch, OCR तथा speech API अलग से उपलब्ध हैं। 18 नवंबर 2026 को 12:00 बीजिंग समय से, मॉडल कॉल के दौरान किए गए सर्वर-साइड search और web fetch टूल कॉल पर अब शुल्क नहीं लगता। पहले के मॉडलों में DeepSeek-V3 (कुल 671B / सक्रिय 37B पैरामीटर) और DeepSeek-R1 तर्क मॉडल शामिल हैं।
@@ -142,3 +144,6 @@ DeepSeek की गोपनीयता नीति के अनुसार,
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "DeepSeek." संस्करण 77901e01, 2026-11-25. https://mimirwiki.com/hi/wiki/deepseek
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/deepseek](https://mimirwiki.com/hi/wiki/deepseek)

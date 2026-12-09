@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/form-10-k](https://mimirwiki.com/ja/wiki/form-10-k)
+
 # フォーム10-K（Form 10-K）
 
 > フォーム10-Kは、米国連邦規則集第17編（17 CFR）§249.310および証券取引所法施行規則§240.13a-1、§240.15d-1に基づき、対象となる米国の公開報告会社に提出が義務付けられる正式な年次報告書である。事業概要、リスク要因、経営陣による討議と分析（MD&A）、監査済み年次財務諸表を開示する。現行規則では、事業年度末から大規模早期提出会社は60日以内、早期提出会社は75日以内、その他の登録会社は90日以内に提出する。
@@ -124,3 +126,6 @@ SECは2026年5月21日、連邦官報（Federal Register）に規則案（文書
 ## このページを引用する
 
 Mimirwiki. "フォーム10-K（Form 10-K）." 版 12c71ccb, 2026-12-04. https://mimirwiki.com/ja/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/form-10-k](https://mimirwiki.com/ja/wiki/form-10-k)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets)
+
 # Tramos del impuesto federal sobre la renta de las personas físicas en Estados Unidos
 
 > En el sistema federal progresivo de Estados Unidos, cada tasa marginal se aplica solo a la parte del ingreso tributable comprendida en su tramo. El 5 de noviembre de 2026, el IRS publicó el Procedimiento Tributario 2026-35, que fija los ajustes por inflación para el año tributario 2027, aplicables por lo general a las declaraciones presentadas en 2028. En 2027, la deducción estándar sube a $16,600 para solteros, $33,200 para matrimonios que presentan una declaración conjunta y $24,925 para cabezas de familia. La tasa marginal máxima del 37 % se aplica al ingreso tributable que supere $661,375 para solteros y $793,650 para matrimonios que presentan una declaración conjunta.
@@ -124,3 +126,6 @@ No. El impuesto federal sobre la renta de Estados Unidos utiliza tasas marginale
 ## Citar esta página
 
 Mimirwiki. "Tramos del impuesto federal sobre la renta de las personas físicas en Estados Unidos." Versión 3a9fda5b, 2026-12-09. https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets)

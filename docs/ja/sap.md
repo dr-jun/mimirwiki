@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sap](https://mimirwiki.com/ja/wiki/sap)
+
 # SAP
 
 > 1972年設立のSAP SEは、世界で11万人超を雇用し、2025年度の非IFRSベースの売上高は368億ユーロだった。2026年第3四半期には、クラウド売上高66億6,800万ユーロをけん引役に、四半期売上高が初めて100億ユーロを超え、102億7,000万ユーロとなった。今後12か月分のクラウド受注残高は241億4,400万ユーロだった。2026年11月29日時点で、米証券取引委員会（SEC）へのフォーム6-K提出資料と第3四半期の開示資料には、クラウド移行の進捗と100億ユーロの自社株買い計画が記載されている。
@@ -131,3 +133,6 @@ SAPは2026年1月に、2027年12月31日までに最大100億ユーロの自社�
 ## このページを引用する
 
 Mimirwiki. "SAP." 版 abeee957, 2026-11-29. https://mimirwiki.com/ja/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sap](https://mimirwiki.com/ja/wiki/sap)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/hi/wiki/abu-dhabi-grand-prix)
+
 # अबू धाबी ग्रां प्री
 
 > अबू धाबी ग्रां प्री फ़ॉर्मूला 1 विश्व चैंपियनशिप की रेस है, जो संयुक्त अरब अमीरात के अबू धाबी में यास द्वीप के यास मरीना सर्किट में होती है। पहली रेस 2009 सीज़न की अंतिम रेस थी। 5.281 किमी लंबे सर्किट के 58 चक्करों में कुल 306.188 किमी की दूरी तय की जाती है। 2026 की फ़ॉर्मूला 1 एतिहाद एयरवेज़ अबू धाबी ग्रां प्री 4 से 6 दिसंबर तक है। क्वालिफ़ाइंग 5 दिसंबर को और 58 चक्करों की रेस 6 दिसंबर को निर्धारित है।
@@ -113,3 +115,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अबू धाबी ग्रां प्री." संस्करण 7ad00815, 2026-12-05. https://mimirwiki.com/hi/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/hi/wiki/abu-dhabi-grand-prix)

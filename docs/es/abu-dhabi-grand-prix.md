@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/es/wiki/abu-dhabi-grand-prix)
+
 # Gran Premio de Abu Dabi
 
 > El Gran Premio de Abu Dabi es una carrera del Campeonato Mundial de Fórmula 1 que se disputa en el circuito de Yas Marina, en la isla de Yas, Abu Dabi, Emiratos Árabes Unidos. Debutó en 2009 como última prueba de la temporada y consta de 58 vueltas a un trazado de 5,281 km, con una distancia total de 306,188 km. La edición de 2026, denominada Gran Premio de Abu Dabi de Fórmula 1 de Etihad Airways, se celebra del 4 al 6 de diciembre, con la clasificación el día 5 y la carrera de 58 vueltas el día 6.
@@ -113,3 +115,6 @@ Al 5 de diciembre de 2026, los resultados siguen pendientes. El Gran Premio de 5
 ## Citar esta página
 
 Mimirwiki. "Gran Premio de Abu Dabi." Versión b8bd580d, 2026-12-05. https://mimirwiki.com/es/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/es/wiki/abu-dhabi-grand-prix)

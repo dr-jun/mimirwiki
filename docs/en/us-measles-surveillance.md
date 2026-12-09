@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-measles-surveillance](https://mimirwiki.com/wiki/us-measles-surveillance)
+
 # U.S. Measles Surveillance
 
 > CDC publishes confirmed U.S. measles case and outbreak totals reported by health jurisdictions, which are reviewed annually against Pan American Health Organization (PAHO) elimination criteria. As of November 24, 2026 (published on CDC's December 1, 2026 surveillance page), 6,039 confirmed U.S. cases and 43 new outbreaks were reported in 2026 across 47 jurisdictions, up from 2,289 cases in 2025. On November 17, 2026, CDC and PAHO announced that the United States lost its measles elimination status after a single transmission chain beginning January 20, 2025 persisted for more than 12 months.
@@ -127,3 +129,6 @@ CDC's published totals include only confirmed cases reported by health jurisdict
 ## Cite this page
 
 Mimirwiki. "U.S. Measles Surveillance." Version 2df4ecdc, 2026-12-02. https://mimirwiki.com/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-measles-surveillance](https://mimirwiki.com/wiki/us-measles-surveillance)

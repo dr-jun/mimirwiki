@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korean-national-research-data-system](https://mimirwiki.com/zh/wiki/korean-national-research-data-system)
+
 # 韩国国家研究数据系统
 
 > 韩国国家研究数据系统是依据《国家研究数据管理与利用促进法》建立的法定全生命周期管理框架，该法将于2027年6月10日生效。该政策于2026年11月25日至26日获得批准，要求2027年6月后新启动的国家研发项目在申请阶段提交数据管理计划，并在最终评估前登记核实数据和指定大型设施数据集。
@@ -127,3 +129,6 @@ MSIT表示，公共资金资助的研究数据此前在论文和报告完成后�
 ## 引用本页
 
 Mimirwiki. "韩国国家研究数据系统." 版本 b7c392f2, 2026-11-27. https://mimirwiki.com/zh/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korean-national-research-data-system](https://mimirwiki.com/zh/wiki/korean-national-research-data-system)

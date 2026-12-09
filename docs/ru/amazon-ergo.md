@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-ergo
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/amazon-ergo](https://mimirwiki.com/ru/wiki/amazon-ergo)
+
 # Amazon Ergo
 
 > Анонсированная 1 декабря 2026 года модель Amazon Ergo стала первой собственной разработкой Amazon с открытыми весами, насчитывающей 1,1 триллиона общих параметров и 55 миллиардов активных параметров на токен. Она поддерживает контекстное окно в 1 миллион токенов и до 131 072 токенов вывода. Веса доступны для загрузки на Hugging Face по лицензии Amazon Ergo Open-Weights License, а AWS предлагает управляемый хостинг в Amazon Bedrock по цене 1,00 доллар за миллион входных токенов и 3,00 доллара за миллион выходных токенов (уровень Global CRIS Standard). SGLang и Miles одновременно представили поддержку инференса и дообучения с первого дня.
@@ -131,3 +133,6 @@ Amazon Ergo представляет собой трансформер со см
 ## Цитировать эту страницу
 
 Mimirwiki. "Amazon Ergo." Версия 1e7b68a3, 2026-12-02. https://mimirwiki.com/ru/wiki/amazon-ergo
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/amazon-ergo](https://mimirwiki.com/ru/wiki/amazon-ergo)

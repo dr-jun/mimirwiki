@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-harness
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/deepseek-harness](https://mimirwiki.com/it/wiki/deepseek-harness)
+
 # DeepSeek Harness
 
 > DeepSeek Harness (dsh) è un ambiente di esecuzione open source per agenti di IA, sviluppato da DeepSeek AI e basato sui plugin di Cordis. È disponibile in anteprima per sviluppatori. La versione preliminare dsh-v0.2.3-alpha.3 del 28 novembre 2026 ha introdotto i pacchetti sperimentali di messaggistica istantanea @deepseek-ai/dsh-im e @deepseek-ai/dsh-im-bundle per Feishu/Lark e QQ, la gestione dei connettori MCP e plugin vocali.
@@ -117,3 +119,6 @@ No. Il repository indica che DeepSeek Harness è in anteprima per sviluppatori e
 ## Cita questa pagina
 
 Mimirwiki. "DeepSeek Harness." Versione ad15c709, 2026-11-30. https://mimirwiki.com/it/wiki/deepseek-harness
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/deepseek-harness](https://mimirwiki.com/it/wiki/deepseek-harness)

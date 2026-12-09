@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cw-lrd-z10](https://mimirwiki.com/ja/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > 2026年11月24日付の『The Astrophysical Journal Letters』（ApJL）に掲載され、2026年11月25日に東京大学Kavli IPMUが発表した。測定された分光赤方偏移はz = 10.36で、ビッグバンからおよそ4億5000万年後の時期に当たる。研究者らはこれまでに観測された中で最も遠方のLRD候補としているが、最終的な分類、ブラックホールの有無、質量の確定には追加観測が必要である。
@@ -114,3 +116,6 @@ CW-LRD-z10はジェイムズ・ウェッブ宇宙望遠鏡（JWST）によって
 ## このページを引用する
 
 Mimirwiki. "CW-LRD-z10." 版 573bf9bf, 2026-11-29. https://mimirwiki.com/ja/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cw-lrd-z10](https://mimirwiki.com/ja/wiki/cw-lrd-z10)

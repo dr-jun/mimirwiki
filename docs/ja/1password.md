@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/1password
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/1password](https://mimirwiki.com/ja/wiki/1password)
+
 # 1Password
 
 > 1Password は、デュアルキー暗号化を採用したパスワードマネージャーです。2026年11月19日に検知された侵入は、従業員の GitHub アカウントの侵害を経由したものでした。11月25日の公表によると、一部の顧客の氏名、サインイン用メールアドレス、識別子、公開鍵がコピーされましたが、暗号化された保管庫の内容と復号鍵は影響を受けていないとされています。
@@ -110,3 +112,6 @@ TechCrunch と MacRumors が1Password の公表内容を引用して報じたと
 ## このページを引用する
 
 Mimirwiki. "1Password." 版 2cbf63e7, 2026-11-26. https://mimirwiki.com/ja/wiki/1password
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/1password](https://mimirwiki.com/ja/wiki/1password)

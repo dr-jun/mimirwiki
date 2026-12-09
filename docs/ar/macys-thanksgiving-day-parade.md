@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade)
+
 # موكب عيد الشكر من ماسيز (Macy's Thanksgiving Day Parade)
 
 > موكب عيد الشكر من ماسيز موكب سنوي في مدينة نيويورك تنظمه ماسيز منذ عام 1924 ويُبث عبر NBC وTelemundo وPeacock. وبسبب تحذيرات العواصف والرياح الشديدة، أعلنت ماسيز ومسؤولو المدينة تأجيل الدورة المئة من الموكب من يوم الخميس 26 نوفمبر إلى يوم السبت 28 نوفمبر 2026، الساعة 8:30 صباحًا بالتوقيت الشرقي (ET).
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "موكب عيد الشكر من ماسيز (Macy's Thanksgiving Day Parade)." الإصدار af1a5e62, 2026-11-27. https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade)

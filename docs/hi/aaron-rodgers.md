@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/aaron-rodgers](https://mimirwiki.com/hi/wiki/aaron-rodgers)
+
 # आरोन रॉजर्स (Aaron Rodgers)
 
 > आरोन रॉजर्स चार बार के NFL MVP क्वार्टरबैक हैं, जो पिट्सबर्ग स्टीलर्स (6-4) के लिए अपने 22वें सीज़न में खेल रहे हैं। 2026-11-24 को स्टीलर्स ने घोषणा की कि मेसन रुडॉल्फ़ शुक्रवार को डेनवर ब्रोंकोस के विरुद्ध शुरुआत करेंगे और रॉजर्स इनएक्टिव रहेंगे, यह निर्णय लगातार दो हार के बाद आया।
@@ -130,3 +132,6 @@ CNN ने रिपोर्ट किया कि रॉजर्स की 8
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "आरोन रॉजर्स (Aaron Rodgers)." संस्करण 5ffffcbb, 2026-11-25. https://mimirwiki.com/hi/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/aaron-rodgers](https://mimirwiki.com/hi/wiki/aaron-rodgers)

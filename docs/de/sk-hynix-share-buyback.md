@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/sk-hynix-share-buyback](https://mimirwiki.com/de/wiki/sk-hynix-share-buyback)
+
 # Aktienrückkaufprogramm von SK hynix
 
 > Im August 2026 beschloss SK hynix, eigene Aktien für 40 Billionen KRW zurückzukaufen und vollständig einzuziehen. Es handelte sich um die bislang größte Einziehung eigener Aktien bei einem börsennotierten Unternehmen in Südkorea. Zugleich erhöhte SK hynix das Vergütungsziel für 2025 bis 2027 auf mehr als 50 % des kumulierten freien Cashflows. Am 28. Oktober 2026 meldete das Unternehmen den Abschluss des Rückkaufs und beschloss einen weiteren Rückkauf für 20 Billionen KRW, je zur Hälfte für die Einziehung und die Mitarbeitervergütung. Laut Yonhap News verdoppelte SK hynix am 27. November 2026 das tägliche Kauflimit von rund 350.000 auf 700.000 Aktien.
@@ -120,3 +122,6 @@ Nein. Der Beschluss vom August 2026 sah die vollständige Einziehung aller im Ra
 ## Diese Seite zitieren
 
 Mimirwiki. "Aktienrückkaufprogramm von SK hynix." Version fc539add, 2026-11-29. https://mimirwiki.com/de/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/sk-hynix-share-buyback](https://mimirwiki.com/de/wiki/sk-hynix-share-buyback)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/china-manufacturing-pmi](https://mimirwiki.com/ru/wiki/china-manufacturing-pmi)
+
 # Индекс PMI в производственном секторе Китая
 
 > Официальный производственный PMI Китая, ежемесячно публикуемый Государственным статистическим управлением КНР (NBS) и CFLP, объединяет пять субиндексов относительно порогового уровня 50,0%. В ноябре 2026 года (опубликовано 30 ноября и 1 декабря 2026 года) сводный PMI вырос на 0,1 процентного пункта с 49,3% в октябре до 49,4%, оставаясь ниже 50, даже несмотря на восстановление производства до 50,5% и достижение композитным индексом выпуска PMI отметки 50,0%.
@@ -120,3 +122,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Индекс PMI в производственном секторе Китая." Версия 4111184d, 2026-12-01. https://mimirwiki.com/ru/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/china-manufacturing-pmi](https://mimirwiki.com/ru/wiki/china-manufacturing-pmi)

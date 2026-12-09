@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/indonesian-rainy-season](https://mimirwiki.com/ja/wiki/indonesian-rainy-season)
+
 # インドネシアの雨季
 
 > インドネシアの雨季はモンスーンの影響で雨が多くなる時期で、始まる時期や雨の強さは島によって異なる。BMKGは2026年12月3日発表の12月4日から10日までの見通しで、国土の41.3％が雨季に入ったと推定し、西カリマンタン州で最大216 mmの日降水量を報告した。BNPBは12月4日、7州で洪水や極端な気象現象を記録した。
@@ -131,3 +133,6 @@ BNPBは2026年12月4日の日報で、バンテン州、南東スラウェシ州
 ## このページを引用する
 
 Mimirwiki. "インドネシアの雨季." 版 e021dc11, 2026-12-04. https://mimirwiki.com/ja/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/indonesian-rainy-season](https://mimirwiki.com/ja/wiki/indonesian-rainy-season)

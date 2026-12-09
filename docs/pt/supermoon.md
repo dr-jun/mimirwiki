@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/supermoon](https://mimirwiki.com/pt/wiki/supermoon)
+
 # Superlua
 
 > Uma superlua ocorre quando uma Lua Cheia coincide com o perigeu lunar, parecendo até 14 por cento maior e 30 por cento mais brilhante que a Lua Cheia mais fraca do ano, que ocorre no apogeu. A NASA indica a superlua de novembro de 2026 em 2026-11-24 às 14:54 UTC e a próxima em 2026-12-24 às 01:28 UTC.
@@ -112,3 +114,6 @@ Segundo o timeanddate.com, fontes tradicionais nomeiam a Lua Cheia de novembro e
 ## Citar esta página
 
 Mimirwiki. "Superlua." Versão 94e855f7, 2026-11-25. https://mimirwiki.com/pt/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/supermoon](https://mimirwiki.com/pt/wiki/supermoon)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate)
+
 # Taux directeur de la Banque du Japon
 
 > Après avoir mis fin en mars 2024 à son cadre d'assouplissement monétaire à grande échelle en place depuis plus d'une décennie, la Banque du Japon a progressivement relevé son taux directeur à environ 1,25 % au 30 novembre 2026. Lors d'un discours prononcé le 30 novembre 2026 à Nagoya, le gouverneur de la BOJ, Kazuo Ueda, a indiqué que les conditions financières demeuraient accommodantes et que la banque continuerait de relever son taux directeur et d'ajuster le degré d'assouplissement monétaire selon l'évolution économique et des prix. La prochaine réunion de politique monétaire prévue aura lieu les 17 et 18 décembre 2026, et les décisions officielles restent distinctes des déclarations du gouverneur, des anticipations de marché et des calendriers d'achats de JGB.
@@ -123,3 +125,6 @@ Non. Les achats fermes d'obligations d'État japonaises suivent un calendrier tr
 ## Citer cette page
 
 Mimirwiki. "Taux directeur de la Banque du Japon." Version b2bba3b8, 2026-12-02. https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate)

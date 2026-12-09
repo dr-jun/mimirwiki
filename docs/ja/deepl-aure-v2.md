@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepl-aure-v2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/deepl-aure-v2](https://mimirwiki.com/ja/wiki/deepl-aure-v2)
+
 # DeepL Aure v2
 
 > Aure v2は、文字起こし、テキスト翻訳、音声合成の3段階を単一の音声間翻訳モデルに統合した。強化学習により、翻訳音声の出力を始めるのに十分な文脈がそろった時点を判断する。2026年11月26日に英語、ドイツ語、フランス語、スペイン語、日本語、韓国語で提供が始まり、DeepL Voice for Online Meetings、DeepL Voice for In-Person Conversations、DeepL Voice APIで自動的に有効になる。
@@ -115,3 +117,6 @@ DeepL Voice for Online Meetings（Microsoft Teams、Zoom、Google Meet）、Deep
 ## このページを引用する
 
 Mimirwiki. "DeepL Aure v2." 版 0cd35c61, 2026-11-30. https://mimirwiki.com/ja/wiki/deepl-aure-v2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/deepl-aure-v2](https://mimirwiki.com/ja/wiki/deepl-aure-v2)

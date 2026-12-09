@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/mfds-gift-fast-track](https://mimirwiki.com/pt/wiki/mfds-gift-fast-track)
+
 # Programa GIFT de Avaliação Acelerada do MFDS
 
 > O GIFT (Global Innovative Products on Fast Track) é um programa regulatório lançado pelo MFDS da Coreia do Sul em setembro de 2022 para reduzir o tempo de avaliação de terapias inovadoras destinadas a doenças graves, raras ou com opções de tratamento insuficientes. A designação GIFT é um requisito prévio do programa, distinto da autorização de comercialização. Segundo o balanço de quatro anos divulgado pelo MFDS no fim de novembro e no início de dezembro de 2026, 62 medicamentos foram aprovados até setembro de 2026, dos quais 84% eram destinados a doenças graves ou raras. O tempo médio de avaliação foi de 66 dias úteis.
@@ -130,3 +132,6 @@ Não. O GIFT abrange a avaliação regulatória pelo MFDS. A definição de pre�
 ## Citar esta página
 
 Mimirwiki. "Programa GIFT de Avaliação Acelerada do MFDS." Versão 51df91aa, 2026-12-06. https://mimirwiki.com/pt/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/mfds-gift-fast-track](https://mimirwiki.com/pt/wiki/mfds-gift-fast-track)

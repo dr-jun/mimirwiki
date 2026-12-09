@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-tariff-quota-system](https://mimirwiki.com/ru/wiki/korea-tariff-quota-system)
+
 # Система тарифных квот Республики Корея
 
 > По статье 71 Таможенного закона Республики Корея президентским указом на определённый срок можно снизить или повысить импортные пошлины не более чем на 40 процентных пунктов. Изменённая ставка может действовать на весь объём импорта или в пределах квоты, для которой требуется рекомендация профильного министерства. 2 декабря 2026 года правительство представило проект на 2027 год: тарифные льготы на 927,8 млрд вон для 88 товарных позиций промышленного и потребительского назначения с 1 января 2027 года и запрет на получение рекомендаций для нарушителей на срок до трёх лет.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Система тарифных квот Республики Корея." Версия ae323fcd, 2026-12-06. https://mimirwiki.com/ru/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-tariff-quota-system](https://mimirwiki.com/ru/wiki/korea-tariff-quota-system)

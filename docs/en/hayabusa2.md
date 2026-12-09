@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/hayabusa2](https://mimirwiki.com/wiki/hayabusa2)
+
 # Hayabusa2
 
 > Hayabusa2 is a Japanese asteroid exploration spacecraft operated by JAXA that returned samples from asteroid Ryugu to Earth in December 2020 and entered an extended mission. After completing a record 400-meter flyby of asteroid Torifune in July 2026, ion engine degradation forced JAXA on November 17, 2026, to replace its 2031 rendezvous target 1998 KY26 with an April 2028 flyby of asteroid 2015 BM510.
@@ -128,3 +130,6 @@ On July 5, 2026, Hayabusa2 passed approximately 400 meters from the surface of a
 ## Cite this page
 
 Mimirwiki. "Hayabusa2." Version b5fa4e66, 2026-11-27. https://mimirwiki.com/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/wiki/hayabusa2](https://mimirwiki.com/wiki/hayabusa2)

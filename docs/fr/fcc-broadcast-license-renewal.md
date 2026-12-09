@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal)
+
 # Renouvellement des licences de radiodiffusion par la FCC
 
 > Aux États-Unis, les dispositions 47 U.S.C. 307 et 309(k) régissent le renouvellement des licences des stations de radio et de télévision pour une durée maximale de huit ans. La FCC doit accorder le renouvellement si la station a servi l'intérêt public sans infraction grave à la loi ni pratique abusive récurrente. Le 25 novembre 2026, une juge fédérale a suspendu à titre provisoire l'examen anticipé des demandes de renouvellement visant huit stations d'ABC.
@@ -123,3 +125,6 @@ La juge fédérale de district Loren AliKhan a rejeté la demande de la FCC visa
 ## Citer cette page
 
 Mimirwiki. "Renouvellement des licences de radiodiffusion par la FCC." Version 611fab9a, 2026-12-03. https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal)

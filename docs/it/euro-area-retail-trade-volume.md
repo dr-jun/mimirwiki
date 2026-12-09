@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/it/wiki/euro-area-retail-trade-volume)
+
 # Indice del volume del commercio al dettaglio nell’area dell’euro
 
 > L’indice di Eurostat misura ogni mese il volume reale delle vendite al dettaglio nell’area dell’euro e nell’UE, al netto delle variazioni dei prezzi. Secondo le prime stime del 4 dicembre 2026, a ottobre il volume destagionalizzato è cresciuto dello 0,4% nell’area dell’euro e dello 0,3% nell’UE rispetto al mese precedente. Su base annua gli aumenti sono stati rispettivamente dello 0,1% e dello 0,7%.
@@ -127,3 +129,6 @@ Lussemburgo (+2,9%), Portogallo (+2,3%) e Cipro (+1,0%) hanno registrato i maggi
 ## Cita questa pagina
 
 Mimirwiki. "Indice del volume del commercio al dettaglio nell’area dell’euro." Versione 048695cf, 2026-12-04. https://mimirwiki.com/it/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/it/wiki/euro-area-retail-trade-volume)

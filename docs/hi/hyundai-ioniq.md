@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hyundai-ioniq
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/hyundai-ioniq](https://mimirwiki.com/hi/wiki/hyundai-ioniq)
+
 # ह्युंडई आयोनिक (Hyundai IONIQ)
 
 > ह्युंडई IONIQ में वैश्विक बैटरी-इलेक्ट्रिक मॉडल शामिल हैं, जिनमें IONIQ 5 क्रॉसओवर, IONIQ 6 विद्युतीकृत स्ट्रीमलाइनर सेडान और तीन-पंक्ति वाली IONIQ 9 SUV हैं। इसके अलावा यूरोप-केंद्रित IONIQ 3 कॉम्पैक्ट Aero Hatch जैसे क्षेत्रीय विकल्प भी हैं, जिसे अप्रैल 2026 में 400-वोल्ट E-GMP आर्किटेक्चर पर पेश किया गया। 27 नवंबर 2026 को Auto Guangzhou 2026 में ह्युंडई ने IONIQ ब्रांड की चीन योजना प्रस्तुत की, जिसमें MERCURY Concept के साथ EARTH Concept और IONIQ V विस्तारित-रेंज इलेक्ट्रिक वाहन (EREV) का अनावरण किया गया।
@@ -124,3 +126,6 @@ IONIQ 3 एक पूरी तरह इलेक्ट्रिक कॉम�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ह्युंडई आयोनिक (Hyundai IONIQ)." संस्करण db94f9cb, 2026-11-29. https://mimirwiki.com/hi/wiki/hyundai-ioniq
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/hyundai-ioniq](https://mimirwiki.com/hi/wiki/hyundai-ioniq)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shein
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/shein](https://mimirwiki.com/ko/wiki/shein)
+
 # 쉬인 (SHEIN)
 
 > 쉬인(SHEIN)은 싱가포르에 본사를 두고 미국으로 하루 약 100만 건의 소포를 배송하는 온라인 패스트패션 소매 플랫폼이다. 2026년 11월 24일 미국 FTC는 배송 약속 미이행, 고객 응대 미흡, 부정적 후기 차단, 공급망 허위 표시 혐의로 소장과 1억 달러 소비자 구제 합의 명령안을 연방법원에 제출했다.
@@ -121,3 +123,6 @@ FTC는 2026년 11월 24일 소장에서 배송 약속 미이행과 법정 지연
 ## 이 문서 인용하기
 
 Mimirwiki. "쉬인 (SHEIN)." 버전 5c639df2, 2026-11-26. https://mimirwiki.com/ko/wiki/shein
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/shein](https://mimirwiki.com/ko/wiki/shein)

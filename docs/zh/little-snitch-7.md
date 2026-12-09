@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/little-snitch-7](https://mimirwiki.com/zh/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Little Snitch 7（版本 7.0，构建号 8100）是 Objective Development 于 2026 年 12 月 7 日发布的 macOS 应用防火墙，支持 macOS 15.4 至 27。它在连接警报中加入按需使用的研究助手，通过位于欧盟的代理服务器解释陌生的连接目标，仅在没有缓存时查询 Anthropic。新版还以交互式控制中心取代原有的状态菜单。
@@ -118,3 +120,6 @@ Little Snitch 7.0 支持 macOS 15.4 至 macOS 27 Golden Gate，计划支持至 m
 ## 引用本页
 
 Mimirwiki. "Little Snitch 7." 版本 818b1750, 2026-12-08. https://mimirwiki.com/zh/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/little-snitch-7](https://mimirwiki.com/zh/wiki/little-snitch-7)

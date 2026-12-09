@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/jensen-huang
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/jensen-huang](https://mimirwiki.com/ko/wiki/jensen-huang)
+
 # 젠슨 황
 
 > 창업 이래 엔비디아를 이끌며 그래픽 프로세서(GPU) 기업을 AI 데이터센터 반도체 및 CUDA 소프트웨어 생태계의 핵심 기업으로 성장시켰다. 2026년 11월 12일 사임했다가 11월 23일 이사회 만장일치로 복귀한 이후, 12월 초 미국 의회의 AI 수출통제 감독 절차에 출석했다. 12월 3일 상원 은행위원회 공개 청문회에 단독 증인으로 서면·구두 증언했으며, 12월 4일에는 하원 외교위와 중국특위 위원장이 12월 1일 비공개 선서 인터뷰의 253쪽 전문 녹취록을 공개했다.
@@ -118,3 +120,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "젠슨 황." 버전 6ccdae04, 2026-12-07. https://mimirwiki.com/ko/wiki/jensen-huang
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/jensen-huang](https://mimirwiki.com/ko/wiki/jensen-huang)

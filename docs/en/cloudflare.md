@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cloudflare](https://mimirwiki.com/wiki/cloudflare)
+
 # Cloudflare
 
 > Cloudflare, Inc. is a San Francisco-based technology company listed on the New York Stock Exchange as NET. It runs a global network that provides CDN, DNS, DDoS protection, web application firewall, Zero Trust and serverless developer services such as Workers and R2. Its Form 10-K reports fiscal year 2025 revenue of $2,167.9 million and 5,156 full-time employees.
@@ -244,3 +246,6 @@ Cloudflare, Inc. Class A common stock has been listed on the New York Stock Exch
 ## Cite this page
 
 Mimirwiki. "Cloudflare." Version 49f0e67c, 2026-11-21. https://mimirwiki.com/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cloudflare](https://mimirwiki.com/wiki/cloudflare)

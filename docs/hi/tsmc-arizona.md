@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/tsmc-arizona](https://mimirwiki.com/hi/wiki/tsmc-arizona)
+
 # TSMC Arizona
 
 > TSMC Arizona, फीनिक्स, एरिज़ोना में TSMC का सेमीकंडक्टर निर्माण परिसर है, जो विस्तारित 2,000 एकड़ क्षेत्र में फैला है और 10 नियोजित फैब, दो उन्नत पैकेजिंग सुविधाओं तथा एक R&D केंद्र को कवर करने वाले 265 अरब डॉलर के घोषित निवेश से समर्थित है। फैब 1 ने 2024 की चौथी तिमाही में 4nm बड़े पैमाने पर उत्पादन शुरू किया, फैब 2 का लक्ष्य 2027 की तीसरी तिमाही में 3nm उत्पादन है, और 4 दिसंबर 2026 को एक नया शिलान्यास निर्धारित है।
@@ -127,3 +129,6 @@ CHIPS and Science Act के तहत, अमेरिकी वाणिज्
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "TSMC Arizona." संस्करण eeecbf0f, 2026-11-26. https://mimirwiki.com/hi/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/tsmc-arizona](https://mimirwiki.com/hi/wiki/tsmc-arizona)

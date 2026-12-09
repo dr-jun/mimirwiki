@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-transform
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aws-transform](https://mimirwiki.com/ko/wiki/aws-transform)
+
 # AWS 트랜스폼
 
 > AWS 트랜스폼은 레거시 클라우드 이전, 메인프레임·윈도우 현대화, GitHub·GitLab·Bitbucket 코드 저장소의 지속적 기술 부채 개선을 자동화하는 AWS 서비스이다. 지속적 현대화는 2026년 8월 3일 정식 출시되었고, 11월 re:Invent 업데이트로 애플리케이션 중심 이전, AWS Health 연동, 메인프레임 빌드 에이전트(프리뷰), 11월 30일 EBS Adaptive Volumes(gp3a·io2a) 지원이 추가되었다.
@@ -122,3 +124,6 @@ GitHub, GitLab, Bitbucket 저장소를 OAuth로 연결할 수 있으며, AWS Tra
 ## 이 문서 인용하기
 
 Mimirwiki. "AWS 트랜스폼." 버전 35aa4fe2, 2026-12-01. https://mimirwiki.com/ko/wiki/aws-transform
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aws-transform](https://mimirwiki.com/ko/wiki/aws-transform)

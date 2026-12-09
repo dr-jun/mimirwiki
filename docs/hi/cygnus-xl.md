@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cygnus-xl](https://mimirwiki.com/hi/wiki/cygnus-xl)
+
 # सिग्नस एक्सएल (Cygnus XL)
 
 > सिग्नस एक्सएल नॉर्थ्रॉप ग्रुमन का बड़ा, सौर ऊर्जा चालित और चालक दल रहित मालवाहक अंतरिक्ष यान है, जो नासा के अनुबंध के तहत अंतरराष्ट्रीय अंतरिक्ष स्टेशन तक आपूर्ति पहुँचाता है। इसकी तीसरी उड़ान नॉर्थ्रॉप ग्रुमन CRS-25 मिशन के तहत 29 नवंबर 2026 को स्पेसएक्स के फ़ाल्कन 9 रॉकेट से शुरू हुई। अंतरिक्ष यात्री जिम लवेल के सम्मान में नामित इस यान में लगभग 11,000 पाउंड के वैज्ञानिक प्रयोग और चालक दल के लिए आपूर्ति सामग्री थी।
@@ -126,3 +128,6 @@ CRS-25 मिशन पर सिग्नस एक्सएल अंतरर
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सिग्नस एक्सएल (Cygnus XL)." संस्करण 786bfd18, 2026-11-30. https://mimirwiki.com/hi/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cygnus-xl](https://mimirwiki.com/hi/wiki/cygnus-xl)

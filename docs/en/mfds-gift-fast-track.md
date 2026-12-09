@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/mfds-gift-fast-track](https://mimirwiki.com/wiki/mfds-gift-fast-track)
+
 # MFDS GIFT Fast-Track Program
 
 > GIFT (Global Innovative Products on Fast Track) is South Korea's MFDS regulatory pathway launched in September 2022 to shorten review timelines for innovative therapies addressing serious, rare, or underserved diseases. Designation under GIFT is a separate prerequisite from marketing authorization. According to the MFDS four-year performance brief released in late November and December 2026, 62 drugs (84% for serious or rare diseases) were approved through September 2026 with an average review time of 66 working days.
@@ -130,3 +132,6 @@ No. GIFT covers regulatory review by MFDS; pricing, national health insurance re
 ## Cite this page
 
 Mimirwiki. "MFDS GIFT Fast-Track Program." Version cbeaa3e4, 2026-12-06. https://mimirwiki.com/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/wiki/mfds-gift-fast-track](https://mimirwiki.com/wiki/mfds-gift-fast-track)

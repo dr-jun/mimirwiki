@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-consumer-price-index](https://mimirwiki.com/pt/wiki/korea-consumer-price-index)
+
 # Índice de Preços ao Consumidor da Coreia do Sul
 
 > O IPC da Coreia do Sul é o indicador mensal oficial de inflação, calculado pelo Ministério de Dados e Estatísticas. Até a divulgação de novembro de 2026 (120,40 pontos, −0,3% no mês, +2,7% em 12 meses e núcleo de +2,9% em 12 meses), o índice usava a base 2020 = 100 e pesos de 2022. Em 8 de dezembro de 2026, o Comitê Nacional de Estatística anunciou a revisão para a base 2025, com a inclusão de assinaturas de software e tarifas de recarga de veículos elétricos e o uso de registros de contratos de locação para medir aluguéis. A mudança nas tabelas do KOSIS foi marcada para 18 de dezembro de 2026.
@@ -144,3 +146,6 @@ A variação mensal compara os preços com os do mês anterior e pode refletir q
 ## Citar esta página
 
 Mimirwiki. "Índice de Preços ao Consumidor da Coreia do Sul." Versão f0775e3c, 2026-12-08. https://mimirwiki.com/pt/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-consumer-price-index](https://mimirwiki.com/pt/wiki/korea-consumer-price-index)

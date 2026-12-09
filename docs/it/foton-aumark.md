@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foton-aumark
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/foton-aumark](https://mimirwiki.com/it/wiki/foton-aumark)
+
 # Foton Aumark
 
 > Foton Aumark è una gamma di autocarri commerciali leggeri della cinese Beiqi Foton Motor Co., Ltd., disponibile in versioni diesel con motori Cummins, tra cui l’Aumark S, e in varianti elettriche eAUMARK. Il 7 dicembre 2026 BAIC Foton ha annunciato la consegna in Indonesia di oltre 10.000 autocarri Aumark destinati alla logistica agricola, oltre a iniziative distinte per l’assemblaggio locale, la rete di concessionari e l’espansione nel settore dei veicoli commerciali elettrici.
@@ -124,3 +126,6 @@ PT Indomobil Global Transportasi distribuisce i veicoli commerciali elettrici Fo
 ## Cita questa pagina
 
 Mimirwiki. "Foton Aumark." Versione 6b6a8569, 2026-12-07. https://mimirwiki.com/it/wiki/foton-aumark
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/foton-aumark](https://mimirwiki.com/it/wiki/foton-aumark)

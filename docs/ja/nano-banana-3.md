@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nano-banana-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nano-banana-3](https://mimirwiki.com/ja/wiki/nano-banana-3)
+
 # Nano Banana 3
 
 > Google DeepMindは2026年12月8日、Geminiの画像モデル群を更新し、Nano Banana 3を公開した。画像内のオブジェクトの切り出し、単一レイヤーの画像から編集可能な背景・オブジェクト・テキストの各レイヤーへの分離、16進カラーコードで指定した色への変更、透過背景での書き出し、テキストを編集できるSVG出力、最大8Kへの高解像度化に対応する。Geminiアプリ、Google AI Studio、Gemini API、Google Flow、Google検索、Google Workspace（Google Pics、Googleドライブ、Googleスライド）、AdobeやFigmaなどの外部ツールで同時に提供が始まった。生成画像にはSynthID電子透かしとC2PA Content Credentialsが埋め込まれる。
@@ -118,3 +120,6 @@ Geminiアプリ、Google AI Studio、Gemini API、Google Flow、Google検索、G
 ## このページを引用する
 
 Mimirwiki. "Nano Banana 3." 版 bd4c4344, 2026-12-09. https://mimirwiki.com/ja/wiki/nano-banana-3
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nano-banana-3](https://mimirwiki.com/ja/wiki/nano-banana-3)

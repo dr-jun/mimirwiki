@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/fifa-u17-world-cup](https://mimirwiki.com/es/wiki/fifa-u17-world-cup)
+
 # Copa Mundial Sub-17 de la FIFA
 
 > La Copa Mundial Sub-17 de la FIFA es el torneo internacional anual de selecciones masculinas sub-17 de la FIFA, disputado en un formato ampliado de 48 equipos y 104 partidos. Se celebra en Catar del 19 de noviembre al 13 de diciembre de 2026. Los equipos se reparten en 12 grupos de cuatro; avanzan los dos primeros de cada grupo y los ocho mejores terceros hasta la ronda de 32, confirmada el 27 de noviembre.
@@ -118,3 +120,6 @@ No. En las rondas de eliminación directa, los partidos empatados tras 90 minuto
 ## Citar esta página
 
 Mimirwiki. "Copa Mundial Sub-17 de la FIFA." Versión 8254478d, 2026-11-28. https://mimirwiki.com/es/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/fifa-u17-world-cup](https://mimirwiki.com/es/wiki/fifa-u17-world-cup)

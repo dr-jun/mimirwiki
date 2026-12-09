@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/rust-programming-language](https://mimirwiki.com/it/wiki/rust-programming-language)
+
 # Rust (linguaggio di programmazione)
 
 > Il 12 novembre 2026 il Rust Release Team ha pubblicato la versione stabile Rust 1.100.0, una release di rilievo nel ciclo di rilasci ogni sei settimane. Dopo 10 anni e cinque precedenti tentativi di stabilizzazione, Rust 1.100.0 stabilizza il tipo never (!) in tutte le posizioni di tipo. Core::convert::Infallible diventa un alias di tipo per ! e il fallback del tipo never è impostato a ! in tutte le edizioni. Sono stabilizzati inoltre il trait core Allocator (std::alloc::Allocator per Box e Vec), core::mem::DropGuard, core::mem::conjure_zst, il controllo unused_dependencies della sezione [lints.cargo] di Cargo, un nuovo layout intermedio della build-dir e i cooldown delle dipendenze di Cargo (global-min-publish-age).
@@ -136,3 +138,6 @@ Le Edizioni di Rust (2015, 2018, 2021 e 2024) sono configurazioni opt-in per sin
 ## Cita questa pagina
 
 Mimirwiki. "Rust (linguaggio di programmazione)." Versione 1c51b77c, 2026-11-24. https://mimirwiki.com/it/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/rust-programming-language](https://mimirwiki.com/it/wiki/rust-programming-language)

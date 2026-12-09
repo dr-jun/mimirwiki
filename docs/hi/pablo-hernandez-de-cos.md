@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/hi/wiki/pablo-hernandez-de-cos)
+
 # पाब्लो हेर्नांडेज़ दे कोस
 
 > पाब्लो हेर्नांडेज़ दे कोस एक स्पेनिश केंद्रीय बैंकर हैं, जो जुलाई 2025 से अंतरराष्ट्रीय निपटान बैंक के महाप्रबंधक हैं और 2018 से 2024 तक बैंक ऑफ़ स्पेन के गवर्नर रहे। 26 नवंबर 2026 को यूरो क्षेत्र के सदस्य देशों ने क्रिस्टीन लागार्ड के उत्तराधिकारी के रूप में उन्हें यूरोपीय सेंट्रल बैंक का अगला अध्यक्ष बनाने की सिफ़ारिश करने पर सहमति दी।
@@ -122,3 +124,6 @@ ECB कार्यकारी बोर्ड के सदस्यों क
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "पाब्लो हेर्नांडेज़ दे कोस." संस्करण a7b90118, 2026-11-27. https://mimirwiki.com/hi/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/hi/wiki/pablo-hernandez-de-cos)

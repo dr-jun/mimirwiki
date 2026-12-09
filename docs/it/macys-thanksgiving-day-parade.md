@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/it/wiki/macys-thanksgiving-day-parade)
+
 # Parata del Ringraziamento di Macy's (Macy's Thanksgiving Day Parade)
 
 > La Parata del Ringraziamento di Macy's è una parata annuale di New York organizzata da Macy's dal 1924 e trasmessa su NBC, Telemundo e Peacock. A causa di allerte per tempeste e forti venti, i funzionari di Macy's e della città di New York hanno rinviato la 100ª parata da giovedì 26 novembre a sabato 28 novembre 2026, alle 8:30 ET.
@@ -121,3 +123,6 @@ La parata viene trasmessa in diretta su NBC e Telemundo e in streaming su Peacoc
 ## Cita questa pagina
 
 Mimirwiki. "Parata del Ringraziamento di Macy's (Macy's Thanksgiving Day Parade)." Versione ddf37187, 2026-11-27. https://mimirwiki.com/it/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/it/wiki/macys-thanksgiving-day-parade)

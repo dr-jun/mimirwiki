@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/rust-programming-language](https://mimirwiki.com/ja/wiki/rust-programming-language)
+
 # Rust（プログラミング言語）
 
 > 2026年11月12日、Rustリリースチームは6週間ごとのリリーストレインに基づき、節目の安定版リリースであるRust 1.100.0を公開した。10年の歳月と5回の安定化試行を経て、Rust 1.100.0ではすべての型位置でnever型（!）が安定化され、core::convert::Infallibleが!の型エイリアスになるとともに、すべてのエディションでnever型のフォールバックが!に統一された。あわせて、BoxおよびVec向けのコアAllocatorトレイト（std::alloc::Allocator）、core::mem::DropGuard、core::mem::conjure_zst、Cargoの[lints.cargo]におけるunused_dependenciesチェック、新しい中間build-dirレイアウト、およびCargoの依存関係クールダウン機能（global-min-publish-age）も安定化された。
@@ -136,3 +138,6 @@ Rustエディション（2015、2018、2021、2024）は、Cargo.tomlでクレ�
 ## このページを引用する
 
 Mimirwiki. "Rust（プログラミング言語）." 版 857456ae, 2026-11-24. https://mimirwiki.com/ja/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/rust-programming-language](https://mimirwiki.com/ja/wiki/rust-programming-language)

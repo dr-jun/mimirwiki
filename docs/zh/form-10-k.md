@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/form-10-k](https://mimirwiki.com/zh/wiki/form-10-k)
+
 # 10-K 表格
 
 > 根据《美国联邦法规汇编》第 17 编 §249.310 及《证券交易法》实施规则 §240.13a-1 和 §240.15d-1，适用申报义务的美国公众公司须提交 10-K 表格作为正式年度报告。报告披露业务概况、风险因素、管理层讨论与分析（MD&A）及经审计的年度财务报表。按现行规定，大型加速申报人、加速申报人及其他注册人的提交期限分别为财年结束后 60 天、75 天和 90 天。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "10-K 表格." 版本 7306b04e, 2026-12-04. https://mimirwiki.com/zh/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/form-10-k](https://mimirwiki.com/zh/wiki/form-10-k)

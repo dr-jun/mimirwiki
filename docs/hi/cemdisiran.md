@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cemdisiran](https://mimirwiki.com/hi/wiki/cemdisiran)
+
 # सेमदिसिरन (Livsayis)
 
 > 18 नवंबर 2026 को, U.S. Food and Drug Administration (FDA) ने प्रायॉरिटी रिव्यू के तहत Livsayis (cemdisiran, NDA 221251) को उन वयस्क रोगियों में सामान्यीकृत मायस्थीनिया ग्रेविस (gMG) के उपचार के लिए मंजूरी दी जो एंटी-एसिटाइलकोलीन रिसेप्टर (AChR) एंटीबॉडी-पॉजिटिव हैं। इस प्रकार यह gMG के लिए FDA-अनुमोदित पहली siRNA चिकित्सा बनी और Alnylam के RNAi प्लेटफ़ॉर्म से उत्पन्न होने वाली सातवीं FDA-अनुमोदित दवा है। इस मंजूरी का समर्थन Phase 3 NIMBLE ट्रायल (NCT05070858) ने किया, जिसमें सप्ताह 24 तक, 12 सप्ताह में एक बार दी गई cemdisiran 600 mg मोनोथेरेपी ने MG-ADL कुल स्कोर को प्लेसीबो-समायोजित 2.3 अंक घटाया (p = 0.0005)। चूँकि कॉम्प्लिमेंट अवरोध Neisseria meningitidis के प्रति संवेदनशीलता बढ़ाता है, Livsayis पर गंभीर मेनिंगोकोकल संक्रमण के लिए बॉक्स्ड चेतावनी है और इसे केवल प्रतिबंधित Livsayis REMS कार्यक्रम के माध्यम से वितरित किया जाता है।
@@ -139,3 +141,6 @@ Cemdisiran की खोज Alnylam Pharmaceuticals ने की और Phase 2
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सेमदिसिरन (Livsayis)." संस्करण bdf366e0, 2026-11-25. https://mimirwiki.com/hi/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cemdisiran](https://mimirwiki.com/hi/wiki/cemdisiran)

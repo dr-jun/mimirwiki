@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/huawei-mate-x8
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/huawei-mate-x8](https://mimirwiki.com/wiki/huawei-mate-x8)
+
 # HUAWEI Mate X8
 
 > The HUAWEI Mate X8 is a book-style foldable smartphone unveiled by Huawei in China on November 24, 2026, featuring an 8.2-inch inner OLED display, a 6.54-inch cover screen, a Kirin 9050 Pro processor, HarmonyOS 7.0, and a 6,200 mAh battery. China launch prices start at CNY 12,999, with general sales beginning December 4, 2026.
@@ -133,3 +135,6 @@ No. As of November 26, 2026, Huawei has only announced pricing and sale dates fo
 ## Cite this page
 
 Mimirwiki. "HUAWEI Mate X8." Version a2bdcdd9, 2026-11-26. https://mimirwiki.com/wiki/huawei-mate-x8
+---
+
+Canonical page: [https://mimirwiki.com/wiki/huawei-mate-x8](https://mimirwiki.com/wiki/huawei-mate-x8)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/cloudflare-r2](https://mimirwiki.com/fr/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > Cloudflare R2 est un service de stockage d’objets géré, annoncé le 28 septembre 2021 et disponible à tous depuis le 21 septembre 2022. Les objets sont stockés dans des compartiments accessibles via une API compatible avec Amazon S3 ou des liaisons natives à Cloudflare Workers. Les transferts sortants vers Internet sont gratuits. La facturation dépend du volume stocké et des opérations de classe A et B, auxquels s’ajoutent des frais de récupération pour le stockage à accès peu fréquent. Les opérations directes sur les objets bénéficient d’une cohérence forte à l’échelle mondiale.
@@ -124,3 +126,6 @@ Les Workers peuvent accéder directement aux compartiments R2 via des liaisons n
 ## Citer cette page
 
 Mimirwiki. "Cloudflare R2." Version 90447300, 2026-12-04. https://mimirwiki.com/fr/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/cloudflare-r2](https://mimirwiki.com/fr/wiki/cloudflare-r2)

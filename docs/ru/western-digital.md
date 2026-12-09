@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/western-digital
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/western-digital](https://mimirwiki.com/ru/wiki/western-digital)
+
 # Western Digital
 
 > Western Digital Corporation (Nasdaq: WDC) - производитель жестких дисков высокой емкости для дата-центров из Сан-Хосе, применяющий технологии UltraSMR, ePMR, OptiNAND и HelioSeal в накопителях объемом до 30ТБ (Ultrastar DC HC690). В 1 квартале FY27 (завершившемся 2 октября 2026 года) выручка выросла на 55% год к году до 4,381 млрд долларов при свободном денежном потоке 1,38 млрд долларов и квартальных дивидендах 0,175 доллара.
@@ -121,3 +123,6 @@ UltraSMR - это архитектура управляемой хостом ч�
 ## Цитировать эту страницу
 
 Mimirwiki. "Western Digital." Версия 62016689, 2026-12-01. https://mimirwiki.com/ru/wiki/western-digital
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/western-digital](https://mimirwiki.com/ru/wiki/western-digital)

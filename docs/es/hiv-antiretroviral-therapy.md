@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/es/wiki/hiv-antiretroviral-therapy)
+
 # Terapia antirretroviral contra el VIH
 
 > La terapia antirretroviral contra el VIH (TAR) suprime la replicación del VIH para proteger la salud inmunitaria y prevenir el sida y la transmisión. Las estimaciones de ONUSIDA de 2026 muestran que 32,1 millones de 41,0 millones de personas con VIH (78%) accedieron a la TAR en 2025, con un 95% de supresión viral entre quienes reciben tratamiento, aunque unos 8,8 millones permanecieron sin tratar; las guías de la OMS de enero de 2026 reafirman los regímenes basados en dolutegravir como terapia preferente.
@@ -123,3 +125,6 @@ Las estimaciones de ONUSIDA para 2025 muestran que el acceso al tratamiento alca
 ## Citar esta página
 
 Mimirwiki. "Terapia antirretroviral contra el VIH." Versión b7f1a3a3, 2026-12-01. https://mimirwiki.com/es/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/es/wiki/hiv-antiretroviral-therapy)

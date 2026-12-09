@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/cemdisiran](https://mimirwiki.com/it/wiki/cemdisiran)
+
 # Cemdisiran (Livsayis)
 
 > Il 18 novembre 2026 la Food and Drug Administration (FDA) statunitense ha approvato Livsayis (cemdisiran, NDA 221251) con procedura di revisione prioritaria per gli adulti con miastenia gravis generalizzata (gMG) e anticorpi contro il recettore dell'acetilcolina (AChR). È la prima terapia a base di siRNA approvata dalla FDA per la gMG e il settimo farmaco approvato dalla FDA derivato dalla piattaforma RNAi di Alnylam. Nello studio di fase 3 NIMBLE (NCT05070858), la monoterapia con cemdisiran a 600 mg ogni 12 settimane ha ridotto il punteggio totale MG-ADL alla settimana 24 di 2,3 punti rispetto al placebo (p = 0,0005). Poiché l'inibizione del complemento aumenta la suscettibilità a Neisseria meningitidis, Livsayis reca un'avvertenza riquadrata (Boxed Warning) per le infezioni meningococciche gravi ed è dispensato esclusivamente tramite il programma a distribuzione limitata Livsayis REMS.
@@ -139,3 +141,6 @@ Alnylam Pharmaceuticals ha scoperto cemdisiran e ne ha portato lo sviluppo alla 
 ## Cita questa pagina
 
 Mimirwiki. "Cemdisiran (Livsayis)." Versione e090b5b5, 2026-11-25. https://mimirwiki.com/it/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/cemdisiran](https://mimirwiki.com/it/wiki/cemdisiran)

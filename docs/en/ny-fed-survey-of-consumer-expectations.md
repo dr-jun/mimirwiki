@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/wiki/ny-fed-survey-of-consumer-expectations)
+
 # New York Fed Survey of Consumer Expectations
 
 > The New York Fed Survey of Consumer Expectations tracks U.S. household views on future inflation, employment, earnings, and credit using a rotating monthly panel of about 1,200 household heads. In the November 2026 survey (fielded November 1-30, released December 7, 2026), median inflation expectations fell to 3.5% at the one-year horizon (-0.4 pp) and 3.2% at the three-year horizon (-0.1 pp), while the five-year median held unchanged at 3.0%.
@@ -128,3 +130,6 @@ The SCE is a nationally representative internet-based rotating panel of approxim
 ## Cite this page
 
 Mimirwiki. "New York Fed Survey of Consumer Expectations." Version 8d7ef75a, 2026-12-08. https://mimirwiki.com/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/wiki/ny-fed-survey-of-consumer-expectations)

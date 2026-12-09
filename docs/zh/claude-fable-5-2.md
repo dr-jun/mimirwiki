@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-fable-5-2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/claude-fable-5-2](https://mimirwiki.com/zh/wiki/claude-fable-5-2)
+
 # Claude Fable 5.2
 
 > 于 2026 年 11 月 9 日发布的 Claude Fable 5.2（`claude-fable-5-2`）是 Anthropic 面向公众开放的前沿推理与编程模型，与需经审核访问的 Claude Mythos 5.2 配置共享完全相同的底层权重，但执行严格的网络安全与生物安全防护措施。该模型支持 100 万 token 上下文窗口、128K 最大输出 token 与 2026 年 6 月知识截止日期，标准定价为每百万输入/输出 token 8 美元/40 美元（2.5 倍快速模式下为 16 美元/80 美元），在 FrontierCode 2.0（Xhigh 努力度）上取得 49.1%，在 FrontierSWE v2 上取得 69.9%，在 SWE-bench Pro 上取得 93.0%。
@@ -180,3 +182,6 @@ Claude Fable 5.2 支持 1,000,000 token 上下文窗口（约 555,000 词），�
 ## 引用本页
 
 Mimirwiki. "Claude Fable 5.2." 版本 6cfce44b, 2026-11-23. https://mimirwiki.com/zh/wiki/claude-fable-5-2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/claude-fable-5-2](https://mimirwiki.com/zh/wiki/claude-fable-5-2)

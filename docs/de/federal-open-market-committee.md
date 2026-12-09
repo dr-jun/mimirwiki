@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/federal-open-market-committee](https://mimirwiki.com/de/wiki/federal-open-market-committee)
+
 # Federal Open Market Committee
 
 > Das Federal Open Market Committee (FOMC) ist das zwölfköpfige Gremium des Federal Reserve System, das die Offenmarktgeschäfte steuert und den Zielkorridor für die Federal Funds Rate festlegt. Es tagt achtmal jährlich und verfolgt die vom US-Kongress gesetzlich festgelegten Ziele: maximale Beschäftigung, stabile Preise und moderate langfristige Zinssätze.
@@ -124,3 +126,6 @@ Die FOMC-Sitzung ist für den 8. bis 9. Dezember 2026 angesetzt. Am 9. Dezember 
 ## Diese Seite zitieren
 
 Mimirwiki. "Federal Open Market Committee." Version cc71b67d, 2026-12-07. https://mimirwiki.com/de/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/federal-open-market-committee](https://mimirwiki.com/de/wiki/federal-open-market-committee)

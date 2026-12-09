@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qps-sar
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/qps-sar](https://mimirwiki.com/wiki/qps-sar)
+
 # QPS-SAR
 
 > Using a patented 3.6-meter lightweight deployable parabolic antenna and 9.6 GHz X-band radar, QPS-SAR satellites observe Earth day and night through clouds at up to 0.46-meter resolution in Spotlight mode. iQPS aims to build a 24-satellite constellation by May 2028 and expand further by 2030 to deliver near-real-time observations averaging every 10 minutes, following recent 2026 launches including QPS-SAR-20 and QPS-SAR-19.
@@ -121,3 +123,6 @@ QPS-SAR-20 (WADATSUMI-II) launched on Rocket Lab's Electron on November 3, 2026 
 ## Cite this page
 
 Mimirwiki. "QPS-SAR." Version 475e890d, 2026-11-29. https://mimirwiki.com/wiki/qps-sar
+---
+
+Canonical page: [https://mimirwiki.com/wiki/qps-sar](https://mimirwiki.com/wiki/qps-sar)

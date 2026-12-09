@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/grok-bot](https://mimirwiki.com/ja/wiki/grok-bot)
+
 # Grok Bot
 
 > 2026年11月30日に公開されたGrok Bot 1.4.0では、固定スケジュールのポーリングではなく、メール、Slackメッセージ、GitHubの更新、またはWebhookの受信時にルーティンを即座に開始できるイベントトリガーとフィルターが追加された。続いて2026年12月1日にルーティンおよび音声通話の改善を含むバージョン1.6.0が公開され、メディア報道ではイベントトリガーがユーザーの10%から段階的に展開されていると伝えられた。公式ドキュメントには対応アプリのトリガーが記載されている一方、Slackのダイレクトメッセージでは即時トリガーを発火できず、一定間隔でのチェックが使われると記されている。全体展開の完了時期やプラン別の提供範囲は未確認である。
@@ -124,3 +126,6 @@ Grok Botの公式ドキュメントでは、Slack、GitHub、Microsoft Teams、L
 ## このページを引用する
 
 Mimirwiki. "Grok Bot." 版 4a9ba0d3, 2026-12-02. https://mimirwiki.com/ja/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/grok-bot](https://mimirwiki.com/ja/wiki/grok-bot)

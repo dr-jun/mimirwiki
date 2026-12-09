@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/java4shell](https://mimirwiki.com/it/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > Segnalata a Oracle da Quang Luong di Calif.io e Albert Yang, CVE-2026-114938 ha un punteggio di 9,2 in CVSS v4.0 (criticità critica) e di 8,1 in CVSS v3.1 (criticità alta). Un errore di calcolo nella decodifica Base64 vettoriale può causare una scrittura oltre i limiti del buffer nell'heap Java. La falla interessa alcune versioni di OpenJDK, Oracle Java SE e Oracle GraalVM su CPU x86-64 con AVX-512 VBMI. È corretta in OpenJDK 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 e 27.0.1.0.3.
@@ -134,3 +136,6 @@ Gli amministratori possono disabilitare la funzione intrinseca vulnerabile aggiu
 ## Cita questa pagina
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." Versione 29c655c2, 2026-11-24. https://mimirwiki.com/it/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/java4shell](https://mimirwiki.com/it/wiki/java4shell)

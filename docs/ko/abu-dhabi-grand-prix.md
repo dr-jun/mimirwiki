@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ko/wiki/abu-dhabi-grand-prix)
+
 # 아부다비 그랑프리
 
 > 아부다비 그랑프리(Abu Dhabi Grand Prix)는 아랍에미리트 야스 마리나 서킷에서 열리는 포뮬러 원(F1) 그랑프리이다. 2009년 시즌 최종전으로 첫 대회를 열었으며 5.281km 서킷을 58랩(총 306.188km) 주행하는 본선으로 진행된다. 2026년 대회는 12월 4일부터 6일까지 열리며, 공식 일정 기준 5일 예선, 6일 본선으로 편성되어 있다.
@@ -113,3 +115,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "아부다비 그랑프리." 버전 94b70253, 2026-12-05. https://mimirwiki.com/ko/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ko/wiki/abu-dhabi-grand-prix)

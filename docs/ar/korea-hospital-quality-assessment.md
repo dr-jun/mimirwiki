@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment)
+
 # تقييم جودة المستشفيات في كوريا الجنوبية
 
 > تُصنّف وزارة الصحة والرعاية الاجتماعية في كوريا الجنوبية المستشفيات في ستة مجالات لتحديد مدفوعات الدعم ضمن التأمين الصحي الوطني. وفي 3 ديسمبر 2026، أقرت الحكومة أول إصلاح شامل للنظام منذ 13 عامًا. واعتبارًا من تقييم 2028، تُقيَّم المستشفيات العامة من المستوى الثالث وفق 57 مؤشرًا، والمستشفيات العامة وفق 60 مؤشرًا، مع التحول نحو التقييم بمعايير ثابتة وتعزيز دور المستشفيات في رعاية الحالات الشديدة والعمل كمراكز إقليمية.
@@ -132,3 +134,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تقييم جودة المستشفيات في كوريا الجنوبية." الإصدار f97c0575, 2026-12-03. https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment)

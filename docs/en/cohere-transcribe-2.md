@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cohere-transcribe-2](https://mimirwiki.com/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > Cohere Transcribe 2 is an Apache 2.0 speech recognition model family released on December 7, 2026 in 2B (cohere-transcribe-2.0) and 450M Nano (cohere-transcribe-2.0-nano) sizes. Both models transcribe 14 languages including Korean, output 10 ms word-level timestamps from the same encoder pass, and offer verbatim or clean transcript modes. Cohere reports 4.39% English WER for the 2B model and 5.22% for Nano.
@@ -119,3 +121,6 @@ Yes. Both cohere-transcribe-2.0 and cohere-transcribe-2.0-nano are released as o
 ## Cite this page
 
 Mimirwiki. "Cohere Transcribe 2." Version 76d035fe, 2026-12-08. https://mimirwiki.com/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cohere-transcribe-2](https://mimirwiki.com/wiki/cohere-transcribe-2)

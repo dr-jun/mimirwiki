@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/postpartum-depression](https://mimirwiki.com/wiki/postpartum-depression)
+
 # Postpartum Depression
 
 > Unlike baby blues, which affect many parents within days of delivery and typically resolve within 2 weeks, postpartum depression involves more severe or longer-lasting symptoms that interfere with daily tasks and infant care. Public health agencies in South Korea, the United States, and the United Kingdom describe screening with tools such as the Edinburgh Postnatal Depression Scale (EPDS), psychotherapy, medication options, and public counseling referral pathways.
@@ -120,3 +122,6 @@ Public health agencies including KDCA, NCMH, ACOG, and the NHS state that psycho
 ## Cite this page
 
 Mimirwiki. "Postpartum Depression." Version 829dfc84, 2026-11-29. https://mimirwiki.com/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/wiki/postpartum-depression](https://mimirwiki.com/wiki/postpartum-depression)

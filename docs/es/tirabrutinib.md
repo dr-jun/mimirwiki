@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/tirabrutinib](https://mimirwiki.com/es/wiki/tirabrutinib)
+
 # Tirabrutinib
 
 > El tirabrutinib (Velexbru) es un inhibidor oral de la tirosina cinasa de Bruton (BTK). El 3 de diciembre de 2026, la FDA le concedió la aprobación acelerada para adultos con linfoma primario del sistema nervioso central (PCNSL) tras al menos un tratamiento previo basado en metotrexato a dosis altas. En la parte A de PROSPECT, con 47 pacientes, la tasa de respuesta global fue del 68 % y la mediana de duración de la respuesta fue de 9,3 meses.
@@ -129,3 +131,6 @@ La información de prescripción de la FDA incluye advertencias sobre infeccione
 ## Citar esta página
 
 Mimirwiki. "Tirabrutinib." Versión 9066f468, 2026-12-04. https://mimirwiki.com/es/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/tirabrutinib](https://mimirwiki.com/es/wiki/tirabrutinib)

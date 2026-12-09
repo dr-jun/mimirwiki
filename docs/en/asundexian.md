@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/asundexian
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/asundexian](https://mimirwiki.com/wiki/asundexian)
+
 # Asundexian
 
 > Asundexian (marketed as Sunharbo) is an oral small-molecule activated factor XI (factor XIa) inhibitor developed by Bayer to prevent thrombotic stroke. On November 9, 2026, the U.S. Food and Drug Administration approved Sunharbo 50 mg once-daily tablets in combination with antiplatelet therapy to reduce stroke risk in adults after a recent mild-to-moderate non-cardioembolic ischemic stroke or high-risk transient ischemic attack. In the 12,327-patient Phase 3 OCEANIC-STROKE trial, asundexian reduced ischemic stroke risk by 26% versus placebo without increasing overall major bleeding.
@@ -187,3 +189,6 @@ China's National Medical Products Administration (NMPA) approved asundexian on O
 ## Cite this page
 
 Mimirwiki. "Asundexian." Version 8c637d5d, 2026-11-23. https://mimirwiki.com/wiki/asundexian
+---
+
+Canonical page: [https://mimirwiki.com/wiki/asundexian](https://mimirwiki.com/wiki/asundexian)

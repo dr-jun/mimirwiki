@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/thanksgiving-day-us](https://mimirwiki.com/ar/wiki/thanksgiving-day-us)
+
 # يوم عيد الشكر (الولايات المتحدة)
 
 > يوم عيد الشكر عطلة رسمية فيدرالية أمريكية تُحتفل في الخميس الرابع من شهر نوفمبر (2026-11-26 في عام 2026)، وقد حدّدها الكونغرس في ديسمبر 1941. وفي عام 2026، تبث متاجر ماسي الموكب المئة لعيد الشكر على شبكتي NBC وTelemundo وخدمة Peacock، بينما تتوقع AAA سفر 81.5 مليون أمريكي مسافة 50 ميلًا على الأقل.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "يوم عيد الشكر (الولايات المتحدة)." الإصدار a5da8814, 2026-11-25. https://mimirwiki.com/ar/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/thanksgiving-day-us](https://mimirwiki.com/ar/wiki/thanksgiving-day-us)

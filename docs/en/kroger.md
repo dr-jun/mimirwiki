@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/kroger](https://mimirwiki.com/wiki/kroger)
+
 # The Kroger Co.
 
 > The Kroger Co. (NYSE: KR) is a Cincinnati-based U.S. grocery retailer operating over 2,700 stores, 2,270 pharmacies, over 1,700 fuel centers, and 32 food manufacturing plants. On December 3, 2026, Kroger reported Q3 fiscal 2026 adjusted EPS of $1.23 (+17% YoY), identical sales without fuel up 0.1%, a new $2 billion buyback authorization, and raised FY2026 adjusted EPS guidance to $5.20-$5.35.
@@ -125,3 +127,6 @@ According to Kroger's official business overview as of December 3, 2026, the com
 ## Cite this page
 
 Mimirwiki. "The Kroger Co.." Version 8ef385e4, 2026-12-03. https://mimirwiki.com/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/wiki/kroger](https://mimirwiki.com/wiki/kroger)

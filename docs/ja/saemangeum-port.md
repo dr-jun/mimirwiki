@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/saemangeum-port](https://mimirwiki.com/ja/wiki/saemangeum-port)
+
 # セマングム港
 
 > セマングム港は、韓国・全北特別自治道の群山港とセマングム新港を統合した国家管理貿易港である。2026年12月8日、韓国の国務会議は、セマングム港を正式に指定する港湾法施行令の改正案を承認した。セマングム新港では、5万トン級の一般貨物バース2基が2026年8月に完成し、2027年9月に商業供用を開始する予定である。
@@ -120,3 +122,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "セマングム港." 版 d876d532, 2026-12-08. https://mimirwiki.com/ja/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/saemangeum-port](https://mimirwiki.com/ja/wiki/saemangeum-port)

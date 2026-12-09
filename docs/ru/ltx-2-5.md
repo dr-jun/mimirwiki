@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ltx-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ltx-2-5](https://mimirwiki.com/ru/wiki/ltx-2-5)
+
 # LTX-2.5
 
 > В LTX-2.5 появились диффузионный видеодекодер и встроенная генерация многоплановых сцен с сохранением внешности персонажей и их голосов при смене планов. Модели создают видео до 4K из текста, изображений или аудио в форматах 16:9, 9:16, 1:1, 3:2 и 2:3. Lightricks публикует открытые веса по лицензии LTX-2.x Community License и предоставляет рабочие процессы для ComfyUI и LTX-Desktop. В технической публикации Hugging Face от 27 ноября 2026 года показано создание 10-секундного видео со звуком за 22–23 секунды на половине вычислительных ресурсов инстанса AWS Trainium3.
@@ -119,3 +121,6 @@ LTX-2.5 представляет собой семейство генерати�
 ## Цитировать эту страницу
 
 Mimirwiki. "LTX-2.5." Версия 48bb03d2, 2026-11-29. https://mimirwiki.com/ru/wiki/ltx-2-5
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ltx-2-5](https://mimirwiki.com/ru/wiki/ltx-2-5)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-quick
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aws-quick](https://mimirwiki.com/zh/wiki/aws-quick)
+
 # AWS Quick
 
 > AWS Quick 是 AWS 的企业级 AI 工作空间，集搜索、分析（AWS Quick Sight）和工作流自动化于一体。它于2025年10月9日以 Amazon Quick Suite 的名称上线，2026年11月9日更名。2026年11月30日，亚马逊公布了 Quick Docs（2026年12月开始预览）、Quick Sheets 和 Quick Slides（2027年1月开始预览）、主动式智能体，以及在惠普 AI PC 上采用混合推理的计划。
@@ -121,3 +123,6 @@ AWS 表示，AWS Quick 符合 HIPAA 适用条件，并获得 FedRAMP、SOC 2 和
 ## 引用本页
 
 Mimirwiki. "AWS Quick." 版本 200f4251, 2026-12-01. https://mimirwiki.com/zh/wiki/aws-quick
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aws-quick](https://mimirwiki.com/zh/wiki/aws-quick)

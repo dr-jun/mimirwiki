@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/aws-ai-factories](https://mimirwiki.com/ru/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factories позволяет развёртывать в центре обработки данных клиента выделенное оборудование для ИИ и сервисы AWS под полным управлением Amazon Web Services. Клиент предоставляет площадку, электропитание и охлаждение, а AWS эксплуатирует кластеры с AWS Trainium и графическими процессорами NVIDIA, сетевую инфраструктуру и Amazon Bedrock. 2 декабря 2026 года AWS добавила возможность локального использования моделей Claude от Anthropic и моделей OpenAI через Amazon Bedrock.
@@ -142,3 +144,6 @@ AWS AI Factories развёртывает выделенную физическ�
 ## Цитировать эту страницу
 
 Mimirwiki. "AWS AI Factories." Версия f0bdf918, 2026-12-03. https://mimirwiki.com/ru/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/aws-ai-factories](https://mimirwiki.com/ru/wiki/aws-ai-factories)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/google-search-services-history](https://mimirwiki.com/fr/wiki/google-search-services-history)
+
 # Historique des services de recherche Google
 
 > L’historique des services de recherche Google gère l’enregistrement de l’activité dans Recherche Google, Maps, Shopping, Google Flights, Google Hotels, Traduction et Actualités. Le 30 novembre 2026, Google a annoncé le déploiement mondial, au cours des mois suivants, d’un réglage permettant de conserver cet historique tout en excluant l’activité future de l’entraînement des modèles d’IA générative.
@@ -114,3 +116,6 @@ Dans son annonce du 30 novembre 2026, Google précise que le nouveau réglage pe
 ## Citer cette page
 
 Mimirwiki. "Historique des services de recherche Google." Version 9b9c0a37, 2026-12-01. https://mimirwiki.com/fr/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/google-search-services-history](https://mimirwiki.com/fr/wiki/google-search-services-history)

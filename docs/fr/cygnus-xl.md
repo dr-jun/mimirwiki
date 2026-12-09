@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/cygnus-xl](https://mimirwiki.com/fr/wiki/cygnus-xl)
+
 # Cygnus XL
 
 > Cygnus XL est la version agrandie du vaisseau cargo sans équipage à énergie solaire de Northrop Grumman, qui ravitaille la Station spatiale internationale sous contrat avec la NASA. Le vaisseau de son troisième vol, Northrop Grumman CRS-25, porte le nom de l’astronaute Jim Lovell. Il a décollé le 29 novembre 2026 à bord d’une Falcon 9 de SpaceX avec environ 11 000 livres d’expériences scientifiques et de fournitures pour l’équipage.
@@ -126,3 +128,6 @@ Cygnus XL transporte environ 11 000 livres de fournitures pour l’équipage, de
 ## Citer cette page
 
 Mimirwiki. "Cygnus XL." Version 5f4d1b0c, 2026-11-30. https://mimirwiki.com/fr/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/cygnus-xl](https://mimirwiki.com/fr/wiki/cygnus-xl)

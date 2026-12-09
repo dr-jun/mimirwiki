@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cloudflare-r2](https://mimirwiki.com/ja/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > Cloudflare R2は、Cloudflareが2021年9月28日に発表し、2022年9月21日に一般提供を開始したマネージドオブジェクトストレージサービスである。バケット内のオブジェクトには、Amazon S3互換APIまたはCloudflare Workersのネイティブバインディングからアクセスできる。インターネットへのデータ転送は無料で、保存容量とクラスA・Bの操作に課金される。低頻度アクセスではデータ取り出し料金もかかる。R2に対する直接のオブジェクト操作には、世界全体で強い整合性が保証される。
@@ -124,3 +126,6 @@ Workersでは、ネイティブのR2バインディングを通じて、get、pu
 ## このページを引用する
 
 Mimirwiki. "Cloudflare R2." 版 c5b1dd06, 2026-12-04. https://mimirwiki.com/ja/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cloudflare-r2](https://mimirwiki.com/ja/wiki/cloudflare-r2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/wiki/eu-industrial-accelerator-act)
+
 # EU Industrial Accelerator Act
 
 > The EU Industrial Accelerator Act (IAA) is a March 4, 2026 European Commission legislative proposal aimed at lifting manufacturing to 20% of EU GDP by 2035 through Made in EU and low-carbon procurement and subsidy rules across steel, cement, aluminium, cars, and clean technologies. As of December 3, 2026, EU member states remain split over third-country eligibility for electric vehicles and components.
@@ -124,3 +126,6 @@ ACEA's preliminary study as of December 2, 2026 concluded that the IAA in its cu
 ## Cite this page
 
 Mimirwiki. "EU Industrial Accelerator Act." Version e56c2cdc, 2026-12-04. https://mimirwiki.com/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/wiki/eu-industrial-accelerator-act)

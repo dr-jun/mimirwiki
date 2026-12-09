@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/markdown
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/markdown](https://mimirwiki.com/ja/wiki/markdown)
+
 # Markdown
 
 > Markdownは、読みやすいプレーンテキストを記述してHTMLへ変換するために2004年にジョン・グルーバーがアーロン・スワーツの貢献を得て開発した軽量マークアップ言語である。主なバリアントにはCommonMarkやGitHub Flavored Markdownがある。IETFは2016年3月にRFC 7763でtext/markdownメディアタイプを登録し、llms.txtなどの提案ではAIエージェント向けにMarkdownが用いられている。
@@ -186,3 +188,6 @@ llms.txt提案では、/llms.txtや/docs/llms.txtなどのサブパスに一定�
 ## このページを引用する
 
 Mimirwiki. "Markdown." 版 e34755a3, 2026-11-23. https://mimirwiki.com/ja/wiki/markdown
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/markdown](https://mimirwiki.com/ja/wiki/markdown)

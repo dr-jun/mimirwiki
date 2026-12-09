@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepl-aure-v2
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/deepl-aure-v2](https://mimirwiki.com/es/wiki/deepl-aure-v2)
+
 # DeepL Aure v2
 
 > Aure v2 sustituye las tres etapas tradicionales de transcripción, traducción de texto y síntesis de voz por un único modelo de traducción directa de voz a voz. El modelo se entrenó mediante aprendizaje por refuerzo para decidir cuándo dispone de suficiente contexto para empezar a hablar. Se lanzó el 26 de noviembre de 2026 en inglés, alemán, francés, español, japonés y coreano, y se activa automáticamente en DeepL Voice for Online Meetings, DeepL Voice for In-Person Conversations y la API de DeepL Voice.
@@ -115,3 +117,6 @@ No. DeepL afirma que Aure y Aure v2 reproducen dinámicamente en memoria la voz 
 ## Citar esta página
 
 Mimirwiki. "DeepL Aure v2." Versión a245a1d2, 2026-11-30. https://mimirwiki.com/es/wiki/deepl-aure-v2
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/deepl-aure-v2](https://mimirwiki.com/es/wiki/deepl-aure-v2)

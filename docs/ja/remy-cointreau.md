@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/remy-cointreau](https://mimirwiki.com/ja/wiki/remy-cointreau)
+
 # レミー・コアントロー (Rémy Cointreau)
 
 > レミー・コアントローは、パリに本社を置くフランスのスピリッツグループです。コニャック（Rémy Martin、LOUIS XIII）やリキュール・スピリッツ（Cointreau、Mount Gay、Bruichladdich）などを展開しています。2026年11月25日、2026-27年度上半期の売上高は510.9百万ユーロ（報告ベース4.4%増、オーガニックベース2.9%増）、経常営業利益は126.7百万ユーロ（報告ベース16.6%増）でした。
@@ -116,3 +118,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "レミー・コアントロー (Rémy Cointreau)." 版 e8f5748f, 2026-11-26. https://mimirwiki.com/ja/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/remy-cointreau](https://mimirwiki.com/ja/wiki/remy-cointreau)

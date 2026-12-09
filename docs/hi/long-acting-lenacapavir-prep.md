@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/hi/wiki/long-acting-lenacapavir-prep)
+
 # दीर्घ-अवधि वाली लेनाकापाविर PrEP
 
 > 14 जुलाई 2025 को विश्व स्वास्थ्य संगठन (WHO) ने इंजेक्शन से दी जाने वाली लेनाकापाविर को HIV की रोकथाम के अतिरिक्त विकल्प के रूप में सुझाया और दीर्घ-अवधि वाली इंजेक्शन-आधारित PrEP के लिए अद्यतन HIV परीक्षण रणनीतियां जारी कीं। यूरोपीय औषधि एजेंसी (EMA) ने Yeytuo (लेनाकापाविर) की यूरोपीय सार्वजनिक मूल्यांकन रिपोर्ट प्रकाशित की। यह दवा HIV-1 के अधिक जोखिम वाले कम से कम 35 किलोग्राम वज़न के वयस्कों और किशोरों के लिए है। HIV-1 जांच दवा शुरू करने से पहले और हर छह महीने में लगने वाले प्रत्येक इंजेक्शन से पहले आवश्यक है।
@@ -115,3 +117,6 @@ WHO के 14 जुलाई 2025 के दिशानिर्देश र�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दीर्घ-अवधि वाली लेनाकापाविर PrEP." संस्करण 59801a2e, 2026-11-29. https://mimirwiki.com/hi/wiki/long-acting-lenacapavir-prep
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/hi/wiki/long-acting-lenacapavir-prep)

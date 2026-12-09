@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/dell-technologies](https://mimirwiki.com/pt/wiki/dell-technologies)
+
 # Dell Technologies
 
 > A Dell Technologies divulgou receita recorde de US$ 54,9 bilhões no terceiro trimestre do ano fiscal de 2027 (+103% a/a) em 24 de novembro de 2026, impulsionada pela receita de US$ 42,0 bilhões do Infrastructure Solutions Group (+198%) e por US$ 22,0 bilhões em vendas de servidores de IA (+291%). A empresa também elevou sua projeção de receita do ano fiscal de 2027 para US$ 202,0 bilhões (+78%), com uma carteira de pedidos de IA de US$ 132,3 bilhões.
@@ -111,3 +113,6 @@ A Dell elevou sua projeção para o ano fiscal de 2027 para US$ 202,0 bilhões e
 ## Citar esta página
 
 Mimirwiki. "Dell Technologies." Versão b65b4394, 2026-11-26. https://mimirwiki.com/pt/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/dell-technologies](https://mimirwiki.com/pt/wiki/dell-technologies)

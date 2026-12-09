@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/de/wiki/eu-hybrid-vehicle-safeguards)
+
 # EU-Schutzmaßnahmen für Hybridfahrzeuge (EU Hybrid Vehicle Safeguards)
 
 > Die EU-Schutzmaßnahmen für Hybridfahrzeuge sind vorläufige Einfuhrkontingente der Europäischen Union, die ab dem 1. Dezember 2026 für neue Hybrid- (HEV, einschließlich Mild-Hybride) und Plug-in-Hybrid-Pkw (PHEV) aus allen Herkunftsländern gelten. China erhält ein Kontingent von 191.780 Fahrzeugen bis zum 18. Juni 2027 (hochgerechnet 350.000 pro Jahr). Einfuhren über die zugeteilten Kontingente sind untersagt, solange die Kommission ihre Untersuchung abschließt.
@@ -118,3 +120,6 @@ China erhält für den vorläufigen Zeitraum vom 1. Dezember 2026 bis zum 18. Ju
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Schutzmaßnahmen für Hybridfahrzeuge (EU Hybrid Vehicle Safeguards)." Version c236c4d3, 2026-11-27. https://mimirwiki.com/de/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/de/wiki/eu-hybrid-vehicle-safeguards)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korean-bioindustry-survey](https://mimirwiki.com/ko/wiki/korean-bioindustry-survey)
+
 # 국내 바이오산업 실태조사 (South Korean Bioindustry Survey)
 
 > 국내 바이오산업 실태조사는 산업통상부와 한국바이오협회가 8개 바이오 분야 사업체의 생산·수출·인력·투자를 집계하는 국가승인통계이다. 2026년 11월 26일 공개된 2026년 조사는 1,343개사의 2025년 연간 실적을 반영해 생산 26조 8,236억 원(+14.2%), 수출 16조 9,556억 원(+21.4%)을 기록했으며, 바이오 부문 투자는 12.7% 감소했다.
@@ -126,3 +128,6 @@ KBIOIS 공표 자료와 연합뉴스·뉴시스 보도에 따르면 2025년 국�
 ## 이 문서 인용하기
 
 Mimirwiki. "국내 바이오산업 실태조사 (South Korean Bioindustry Survey)." 버전 16c77374, 2026-11-27. https://mimirwiki.com/ko/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korean-bioindustry-survey](https://mimirwiki.com/ko/wiki/korean-bioindustry-survey)

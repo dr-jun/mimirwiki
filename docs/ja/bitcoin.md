@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bitcoin
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/bitcoin](https://mimirwiki.com/ja/wiki/bitcoin)
+
 # ビットコイン
 
 > ビットコイン（BTC）は、2008年に発表された分散型のピアツーピア決済ネットワークおよびデジタル資産である。ハッシュに基づくプルーフ・オブ・ワークで二重支払いを防ぎ、楕円曲線secp256k1上のデジタル署名（ECDSAおよびBIP 340のシュノア署名）で支出の正当性を確認する。2026年12月、AIが発見した暗号技術上の弱点への懸念が市場に広がり、ビットコインは急落した。OpenAIとAnthropicはいずれもビットコインの署名方式を影響対象として挙げておらず、開発者はBIP 360などのソフトフォークによる対策案を引き続き議論している。
@@ -124,3 +126,6 @@ BIP 360は、Taprootの鍵パスによる支出を省くことで、公開鍵に
 ## このページを引用する
 
 Mimirwiki. "ビットコイン." 版 be3128cd, 2026-12-06. https://mimirwiki.com/ja/wiki/bitcoin
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/bitcoin](https://mimirwiki.com/ja/wiki/bitcoin)

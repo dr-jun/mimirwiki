@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cemdisiran](https://mimirwiki.com/ru/wiki/cemdisiran)
+
 # Цемдисиран (Livsayis)
 
 > 18 ноября 2026 года Управление по контролю за продуктами и лекарствами США (FDA) по итогам приоритетного рассмотрения одобрило Livsayis (цемдисиран, NDA 221251) для лечения генерализованной миастении (gMG) у взрослых с антителами к ацетилхолиновому рецептору (AChR). Livsayis стал первым одобренным FDA препаратом на основе миРНК для лечения gMG и седьмым одобренным FDA препаратом, созданным на платформе РНК-интерференции Alnylam. В исследовании III фазы NIMBLE (NCT05070858) монотерапия цемдисираном в дозе 600 мг каждые 12 недель снизила суммарный балл по шкале MG-ADL к 24-й неделе на 2,3 балла относительно плацебо (p = 0,0005). Поскольку ингибирование комплемента повышает восприимчивость к Neisseria meningitidis, инструкция Livsayis содержит предупреждение в рамке о тяжёлых менингококковых инфекциях, а препарат отпускается только по программе ограниченного доступа Livsayis REMS.
@@ -139,3 +141,6 @@ Alnylam Pharmaceuticals открыла цемдисиран и довела ег
 ## Цитировать эту страницу
 
 Mimirwiki. "Цемдисиран (Livsayis)." Версия a80ff1ba, 2026-11-25. https://mimirwiki.com/ru/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cemdisiran](https://mimirwiki.com/ru/wiki/cemdisiran)

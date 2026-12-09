@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fda-baa-program](https://mimirwiki.com/ja/wiki/fda-baa-program)
+
 # FDA広範公募（Broad Agency Announcement）
 
 > FDA広範公募は、米国食品医薬品局がFAR 35.016に基づく専門家審査または科学的審査を経て、レギュラトリーサイエンスの基礎・応用研究開発に関する契約を外部の企業、大学、研究機関と競争的に締結する制度である。FDAは、各センターの研究の重点分野と契約獲得に向けた応募手続きを説明する2027会計年度のBAA説明会を、2026年12月8日午後1時（米国東部標準時）に予定した。
@@ -124,3 +126,6 @@ FAR 35.016では、BAAの対象を科学的調査、基礎・応用研究、特�
 ## このページを引用する
 
 Mimirwiki. "FDA広範公募（Broad Agency Announcement）." 版 882507b0, 2026-12-08. https://mimirwiki.com/ja/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fda-baa-program](https://mimirwiki.com/ja/wiki/fda-baa-program)

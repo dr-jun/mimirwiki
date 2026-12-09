@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/indonesian-rainy-season](https://mimirwiki.com/ko/wiki/indonesian-rainy-season)
+
 # 인도네시아 우기 (Indonesian Rainy Season)
 
 > 인도네시아 우기는 계절풍 영향으로 강수가 집중되는 시기로, 섬과 지역마다 시작과 강도가 다르다. BMKG는 2026년 12월 3일 주간 전망에서 인도네시아 국토의 41.3%가 우기에 진입했고 서칼리만탄 일강수량이 216mm에 달했다고 밝혔으며, BNPB는 12월 4일 7개 주의 홍수·극한기상 상황을 기록했다.
@@ -131,3 +133,6 @@ BMKG는 열대저기압 씨앗 91W(12월 1일 소멸)와 븡쿨루 서쪽 인도
 ## 이 문서 인용하기
 
 Mimirwiki. "인도네시아 우기 (Indonesian Rainy Season)." 버전 b41ac3bd, 2026-12-04. https://mimirwiki.com/ko/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/indonesian-rainy-season](https://mimirwiki.com/ko/wiki/indonesian-rainy-season)

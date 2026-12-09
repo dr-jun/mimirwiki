@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-security-clearance](https://mimirwiki.com/ko/wiki/us-security-clearance)
+
 # 미국 보안 인가 (U.S. security clearance)
 
 > 미국 보안 인가는 행정명령 12968에 따라 개인의 기밀(Confidential·Secret·Top Secret) 접근 자격을 판단하는 연방 재량 결정이며, 민간 계약 인력은 32 CFR Part 2004(NISP) 규정을 따른다. 2026년 12월 로이터는 미국 국가안보국(NSA)이 민감한 민간 AI 암호 연구 인력에 보안 인가 적용을 검토 중이라고 보도했으나, 공식 규정이나 시행 근거는 확정되지 않았다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 보안 인가 (U.S. security clearance)." 버전 8320c09f, 2026-12-08. https://mimirwiki.com/ko/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-security-clearance](https://mimirwiki.com/ko/wiki/us-security-clearance)

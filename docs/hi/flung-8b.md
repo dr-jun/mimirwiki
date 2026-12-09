@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/flung-8b](https://mimirwiki.com/hi/wiki/flung-8b)
+
 # FLUNG 8B
 
 > FLUNG 8B खुले मॉडल भार वाला भाषा प्रवाह मॉडल है। Black Forest Labs ने इसे ओपन-सोर्स पाठ के लगभग 1 खरब टोकनों पर शुरू से प्रशिक्षित किया और 3 दिसंबर 2026 को CC-BY-NC-4.0 के तहत जारी किया। ऑटोरिग्रेसिव मॉडल हर फ़ॉरवर्ड पास में एक टोकन उत्पन्न करते हैं, जबकि FLUNG 8B 128 टोकन वाले ब्लॉकों से समानांतर रूप से शोर हटाता है। डेवलपर के बेंचमार्क में इसने प्रति फ़ॉरवर्ड पास 2 से 4 टोकन और प्रक्रिया जल्दी रोकने पर 6.5 तक टोकन उत्पन्न किए।
@@ -117,3 +119,6 @@ Black Forest Labs ने 3 से 4 दिसंबर 2026 के दौरा�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "FLUNG 8B." संस्करण ce8e5969, 2026-12-08. https://mimirwiki.com/hi/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/flung-8b](https://mimirwiki.com/hi/wiki/flung-8b)

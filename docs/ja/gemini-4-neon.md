@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-neon
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/gemini-4-neon](https://mimirwiki.com/ja/wiki/gemini-4-neon)
+
 # Gemini 4 Neon
 
 > Gemini 4 Neon（`gemini-4-neon`）は、Google DeepMindが2026年11月18日にリリースしたマルチモーダル推論大規模言語モデルである。Gemini 4 Carbonを基に調整されており、統合1,000,000トークンのコンテキストウィンドウでテキスト、画像、音声、動画、PDFを処理し、最大64,000の同期出力トークン（バックグラウンドロングデコードでは1,000,000トークン）と2026年3月の知識カットオフを備える。2026-11-23時点で、標準API料金は100万入力トークンあたり3.00ドル、100万キャッシュ入力トークンあたり0.15ドル、100万出力トークンあたり15.00ドルである。
@@ -185,3 +187,6 @@ Gemini 4 Neonは、統合1,000,000トークンの入出力コンテキストウ�
 ## このページを引用する
 
 Mimirwiki. "Gemini 4 Neon." 版 313825f3, 2026-11-23. https://mimirwiki.com/ja/wiki/gemini-4-neon
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/gemini-4-neon](https://mimirwiki.com/ja/wiki/gemini-4-neon)

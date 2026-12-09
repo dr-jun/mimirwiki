@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar)
+
 # كوازار دون أونغاسا
 
 > كوازار دون أونغاسا (EUCL J150452.291+625224.39، أو J1504+6252) هو أول كوازار مؤكد طيفيا يتجاوز الانزياح الأحمر z = 8، رصده تلسكوب إقليد التابع لوكالة الفضاء الأوروبية وأكدته مراصد كيك وLBT وهابل وجيمس ويب في نوفمبر 2026. يقع عند z = 8.129 (نحو 630 مليون سنة بعد الانفجار العظيم)، ويستضيف ثقبا أسود فائق الكتلة تُقدّر كتلته بنحو 360 مليون كتلة شمسية.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "كوازار دون أونغاسا." الإصدار 0cfc0bb1, 2026-12-01. https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar)

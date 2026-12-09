@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-consumer-price-index](https://mimirwiki.com/ru/wiki/korea-consumer-price-index)
+
 # Индекс потребительских цен Республики Корея
 
 > ИПЦ Республики Корея рассчитывает Министерство данных и статистики. В выпуске за ноябрь 2026 года индекс составил 120,40 (−0,3 % к октябрю, +2,7 % год к году, базовая инфляция +2,9 % год к году). До этого выпуска включительно применялись база 2020 = 100 и веса расходов за 2022 год. 8 декабря 2026 года Национальный статистический комитет объявил о переходе на базу 2025 = 100, включении в корзину подписок на программное обеспечение и платы за зарядку электромобилей, а также переходе на данные о зарегистрированных договорах аренды жилья. Обновление таблиц KOSIS запланировано на 18 декабря 2026 года.
@@ -144,3 +146,6 @@ KOSIS объявила, что результаты пересмотра и об
 ## Цитировать эту страницу
 
 Mimirwiki. "Индекс потребительских цен Республики Корея." Версия ae931fb3, 2026-12-08. https://mimirwiki.com/ru/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-consumer-price-index](https://mimirwiki.com/ru/wiki/korea-consumer-price-index)

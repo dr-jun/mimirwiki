@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cloudflare-r2](https://mimirwiki.com/hi/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > Cloudflare ने अपनी प्रबंधित ऑब्जेक्ट स्टोरेज सेवा R2 की घोषणा 28 सितंबर 2021 को की और इसे 21 सितंबर 2022 को आम तौर पर उपलब्ध कराया। इसके बकेट में रखे ऑब्जेक्ट Amazon S3-संगत API या Cloudflare Workers की नेटिव बाइंडिंग से एक्सेस किए जा सकते हैं। इंटरनेट इग्रेस निःशुल्क है। शुल्क संग्रहीत डेटा की मात्रा, क्लास A और B के ऑपरेशनों और Infrequent Access में डेटा पुनर्प्राप्ति पर आधारित है। R2 ऑब्जेक्ट पर सीधे किए गए ऑपरेशनों में विश्व स्तर पर सशक्त संगति (strong consistency) मिलती है।
@@ -124,3 +126,6 @@ Workers नेटिव R2 बाइंडिंग के ज़रिए `get`
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Cloudflare R2." संस्करण 7942b8c5, 2026-12-04. https://mimirwiki.com/hi/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cloudflare-r2](https://mimirwiki.com/hi/wiki/cloudflare-r2)

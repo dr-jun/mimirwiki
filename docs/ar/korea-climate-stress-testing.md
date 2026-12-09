@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-climate-stress-testing](https://mimirwiki.com/ar/wiki/korea-climate-stress-testing)
+
 # اختبارات الضغط المناخي في كوريا الجنوبية
 
 > يجري بنك كوريا (BOK) وهيئة الرقابة المالية (FSS) وإدارة الأرصاد الجوية الكورية (KMA) اختبارات الضغط المناخي ضمن برنامج مشترك لتحليل السيناريوهات. وغطت الاختبارات السابقة الفترة من 2025 إلى 2100، فيما يدرس اختبار 2026 قصير الأجل المخاطر المادية ومخاطر التحول والمخاطر المركبة بين عامي 2026 و2030 لدى 39 مصرفًا وشركة تأمين محلية. وتشير النتائج المنشورة في 4 ديسمبر 2026 إلى أن الناتج المحلي الإجمالي في 2028 قد يقل عن مستواه في السيناريو الأساسي بنسبة 2.5%، وأن التضخم قد يزيد بمقدار 0.96 نقطة مئوية في سيناريو الصدمة المركبة.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اختبارات الضغط المناخي في كوريا الجنوبية." الإصدار 87f4b46f, 2026-12-05. https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-climate-stress-testing](https://mimirwiki.com/ar/wiki/korea-climate-stress-testing)

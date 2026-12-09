@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dallas-mavericks](https://mimirwiki.com/ru/wiki/dallas-mavericks)
+
 # Даллас Маверикс
 
 > «Даллас Маверикс» - команда Западной конференции НБА из Далласа (11-7 по состоянию на 25 ноября 2026 года). 24 ноября «Даллас» обыграл «Денвер Наггетс» 120-101 благодаря 24 очкам и 12 передачам Купера Флэгга, серия побед выросла до четырёх игр, а в группе A Западной конференции Кубка NBA Emirates команда стала 3-0.
@@ -130,3 +132,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Даллас Маверикс." Версия d53372cc, 2026-11-25. https://mimirwiki.com/ru/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dallas-mavericks](https://mimirwiki.com/ru/wiki/dallas-mavericks)

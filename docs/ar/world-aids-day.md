@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/world-aids-day](https://mimirwiki.com/ar/wiki/world-aids-day)
+
 # اليوم العالمي للإيدز
 
 > اليوم العالمي للإيدز مناسبة صحية عالمية تُحيى في 1 ديسمبر من كل عام منذ 1988، وتهدف إلى التوعية بفيروس نقص المناعة البشرية وإتاحة الوقاية والفحص والعلاج بمضادات الفيروسات القهقرية على نحو منصف. واعتمدت منظمة الصحة العالمية وبرنامج الأمم المتحدة المشترك المعني بفيروس نقص المناعة البشرية/الإيدز لعام 2026 شعار «القضاء على الإيدز يبدأ بإتاحة الخدمات»، مسلّطَين الضوء على أن 41.0 مليون شخص كانوا يتعايشون مع الفيروس في العالم عام 2025، وأن نحو 9 ملايين منهم ظلوا دون علاج.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اليوم العالمي للإيدز." الإصدار 510ca6ac, 2026-11-30. https://mimirwiki.com/ar/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/world-aids-day](https://mimirwiki.com/ar/wiki/world-aids-day)

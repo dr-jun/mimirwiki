@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/3d-nand-flash](https://mimirwiki.com/es/wiki/3d-nand-flash)
+
 # Memoria flash NAND 3D
 
 > La memoria flash NAND 3D apila celdas verticalmente para aumentar la densidad de almacenamiento por unidad de superficie. Entre los productos comerciales están los SSD cliente QLC de 321 capas de SK hynix (1 TB y 2 TB). El programa preliminar de la ISSCC 2027 recoge investigaciones de SK hynix sobre memorias de 375 capas, de Samsung sobre memorias de 5XX capas y de Solidigm sobre memorias PLC de 240 capas.
@@ -122,3 +124,6 @@ La caché SLC configura temporalmente una parte de la memoria NAND flash de vari
 ## Citar esta página
 
 Mimirwiki. "Memoria flash NAND 3D." Versión cfff1476, 2026-11-30. https://mimirwiki.com/es/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/3d-nand-flash](https://mimirwiki.com/es/wiki/3d-nand-flash)

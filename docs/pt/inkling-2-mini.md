@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/inkling-2-mini](https://mimirwiki.com/pt/wiki/inkling-2-mini)
+
 # Inkling 2 Mini
 
 > Lançado em 20 de novembro de 2026 sob a licença Apache 2.0, o Inkling 2 Mini (`thinkingmachines/Inkling-2-Mini`) é um modelo de visão e linguagem com MoE iterativa, 26,4 bilhões de parâmetros, 3,4 bilhões de parâmetros ativos distintos, 5,4 bilhões de ativações efetivas por token e contexto de 1 milhão de tokens. Treinado nativamente em NVFP4/MXFP8, ocupa cerca de 20 GB e obteve 48,2% no DeepSWE v1.1 e 20,1 no AAv5. As implementações da comunidade incluem a configuração TensorFold v3 para DGX Spark do Mia's AI Lab e uma quantização EXL3 de 10,10 GB e 2,5 bits por peso.
@@ -191,3 +193,6 @@ O checkpoint original usa NVFP4/MXFP8 e ocupa cerca de 20 GB. A configuração v
 ## Citar esta página
 
 Mimirwiki. "Inkling 2 Mini." Versão 3d36c7e8, 2026-11-30. https://mimirwiki.com/pt/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/inkling-2-mini](https://mimirwiki.com/pt/wiki/inkling-2-mini)

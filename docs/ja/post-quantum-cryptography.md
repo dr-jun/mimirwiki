@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/post-quantum-cryptography](https://mimirwiki.com/ja/wiki/post-quantum-cryptography)
+
 # 耐量子計算機暗号
 
 > 耐量子計算機暗号（PQC）は、従来型コンピューターと将来の量子コンピューターによる攻撃に耐えるよう設計された暗号化およびデジタル署名のアルゴリズムである。NISTは2024年8月に主要標準のFIPS 203（ML-KEM）、FIPS 204（ML-DSA）、FIPS 205（SLH-DSA）を確定し、2026年10月に移行に関する報告書NIST IR 8547を公表した。2026年12月、NISTはPQC標準の安全性に対する信頼を改めて表明し、既存標準の廃止を前倒しする日程の策定を進めた。OpenAIとAnthropicは自社システムのPQC移行目標を2027年上半期に前倒しした。
@@ -126,3 +128,6 @@ NISTは2024年8月13日、FIPS 203（鍵カプセル化用のML-KEM）、FIPS 20
 ## このページを引用する
 
 Mimirwiki. "耐量子計算機暗号." 版 ab00de01, 2026-12-06. https://mimirwiki.com/ja/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/post-quantum-cryptography](https://mimirwiki.com/ja/wiki/post-quantum-cryptography)

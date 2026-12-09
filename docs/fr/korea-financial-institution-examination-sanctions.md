@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/fr/wiki/korea-financial-institution-examination-sanctions)
+
 # Contrôle et sanctions des établissements financiers en Corée du Sud
 
 > Fondé sur la loi relative à la création de la Commission des services financiers, dont l’article 38 définit les établissements assujettis, sur son décret d’application et sur le règlement relatif au contrôle et aux sanctions des établissements financiers, le dispositif sud-coréen encadre les inspections régulières et ponctuelles ainsi que les procédures de sanction. Le 27 novembre 2026, la FSC et le FSS ont annoncé un plan de réforme de l’administration financière qui recentre les inspections régulières sur l’évaluation préventive de la gestion et l’examen des domaines essentiels et vulnérables, porte le préavis des inspections ponctuelles à sept jours ouvrables et restreint les dispenses de préavis.
@@ -118,3 +120,6 @@ Non. Le communiqué du 27 novembre 2026 annonce une réforme. Au 29 novembre 202
 ## Citer cette page
 
 Mimirwiki. "Contrôle et sanctions des établissements financiers en Corée du Sud." Version 9bc0f7c4, 2026-11-29. https://mimirwiki.com/fr/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/fr/wiki/korea-financial-institution-examination-sanctions)

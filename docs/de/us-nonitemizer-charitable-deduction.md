@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/de/wiki/us-nonitemizer-charitable-deduction)
+
 # US-Spendenabzug ohne Einzelaufstellung
 
 > Die am 4. Juli 2025 durch Public Law 119-21 (Section 70424, Working Families Tax Cuts) eingeführte und ab dem Steuerjahr 2026 (Erklärungen ab 2027) geltende Regelung erlaubt es Steuerzahlern ohne Einzelaufstellung, bis zu 1.000 US-Dollar an qualifizierten Geldspenden abzusetzen (2.000 US-Dollar bei Zusammenveranlagung von Ehepaaren). Sachspenden sind nicht abzugsfähig, und 26 U.S.C. section 170(p) schließt Spenden an Unterstützungsorganisationen nach Section 509(a)(3) sowie an Donor-Advised Funds (DAF) aus. In einer Erinnerung vom 10. November 2026 (IR-2026-135) forderte der IRS zur Aufbewahrung der Spendennachweise für 2026 auf.
@@ -121,3 +123,6 @@ Der IRS empfiehlt, Quittungen, eingelöste Schecks, Bankunterlagen oder schriftl
 ## Diese Seite zitieren
 
 Mimirwiki. "US-Spendenabzug ohne Einzelaufstellung." Version 45eccd36, 2026-12-02. https://mimirwiki.com/de/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/de/wiki/us-nonitemizer-charitable-deduction)

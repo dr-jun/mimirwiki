@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/kiro
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/kiro](https://mimirwiki.com/ar/wiki/kiro)
+
 # Kiro
 
 > Kiro هي حزمة تطوير البرمجيات بالذكاء الاصطناعي الوكيل من AWS عبر IDE وVS Code وCLI والويب والهاتف وKiro Crew. في 30 نوفمبر و1 ديسمبر 2026، أطلقت AWS ميزة Shared Kiro Crew لمساحات عمل الفرق مع ذاكرة مشتركة ونسب الإجراءات لكل مستخدم، ومزامنة الذاكرة عبر الأجهزة، وإدارة المؤسسات المتاحة بشكل عام مع سياسات Kiro Governance Language (KGL) ومقاييس OpenTelemetry.
@@ -126,3 +128,6 @@ Kiro هي حزمة تطوير برمجيات بالذكاء الاصطناعي �
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Kiro." الإصدار 8c5ee77b, 2026-12-01. https://mimirwiki.com/ar/wiki/kiro
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/kiro](https://mimirwiki.com/ar/wiki/kiro)

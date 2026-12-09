@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/euro-area-hicp](https://mimirwiki.com/de/wiki/euro-area-hicp)
+
 # Harmonisierter Verbraucherpreisindex des Euroraums
 
 > Der Harmonisierte Verbraucherpreisindex (HVPI) ist Eurostats einheitliches Maß für die Verbraucherpreisinflation in den Ländern des Euroraums. Eurostat veröffentlicht zuerst eine Schnellschätzung und später die vollständigen Ergebnisse. Im Oktober 2026 stieg die jährliche Inflationsrate von 3,8 % im September auf 4,0 %. Gegenüber dem Vormonat stiegen die Preise um 0,5 %. Die Schnellschätzung für November war für den 1. Dezember 2026 vorgesehen.
@@ -126,3 +128,6 @@ Laut Eurostats Veröffentlichungshinweisen ist die Schnellschätzung für den Eu
 ## Diese Seite zitieren
 
 Mimirwiki. "Harmonisierter Verbraucherpreisindex des Euroraums." Version b321424a, 2026-11-30. https://mimirwiki.com/de/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/euro-area-hicp](https://mimirwiki.com/de/wiki/euro-area-hicp)

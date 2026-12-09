@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ko/wiki/korea-next-generation-launch-vehicle)
+
 # 한국 차세대발사체 (KSLV-III)
 
 > 한국 차세대발사체(KSLV-III)는 우주항공청과 한국항공우주연구원이 한화에어로스페이스와 함께 2023~2032년 추진하는 재사용 지향 우주발사체 사업이다. 80톤급 메탄 엔진을 1단 9기, 2단 1기 배치해 지구저궤도 10톤 이상과 달전이궤도 1.8톤 이상 수송 능력을 확보하는 것이 목표다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 차세대발사체 (KSLV-III)." 버전 69a40fb6, 2026-12-07. https://mimirwiki.com/ko/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ko/wiki/korea-next-generation-launch-vehicle)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/form-10-k](https://mimirwiki.com/ko/wiki/form-10-k)
+
 # 미국 SEC 연차보고서 양식 10-K
 
 > 양식 10-K(Form 10-K)는 미국 연방규정 17 CFR §249.310과 증권거래법 규칙 §240.13a-1·§240.15d-1에 따라 해당 신고인이 SEC에 제출하는 연차보고서이다. 사업 개요, 위험 요인, 경영진 논의·분석(MD&A), 감사받은 연간 재무제표 등을 담는다. 현행 제출 기한은 회계연도 종료 후 대형 신속 제출자 60일, 신속 제출자 75일, 기타 신고인 90일이며, 2026년 5월 21일 관보의 기한 연장안은 제안 단계 문서이다.
@@ -124,3 +126,6 @@ SEC 투자자 회보(10-K·10-Q 읽는 법)에 따르면 양식 10-K는 **사업
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 SEC 연차보고서 양식 10-K." 버전 984ab0e8, 2026-12-04. https://mimirwiki.com/ko/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/form-10-k](https://mimirwiki.com/ko/wiki/form-10-k)

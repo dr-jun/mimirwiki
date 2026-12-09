@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/minimax-m4](https://mimirwiki.com/it/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4 è un modello di punta nativamente multimodale con architettura Mixture-of-Experts (MoE), presentato da MiniMax il 3 dicembre 2026. Ha 2.740 miliardi di parametri totali, 66 miliardi di parametri attivi per token e una finestra di contesto di 1 milione di token. È progettato per funzionare su diverse famiglie di chip con risorse di calcolo limitate. Al 6 dicembre 2026 è disponibile tramite l’API di MiniMax (0,80 USD per milione di token in ingresso e 3,10 USD per milione di token in uscita), M Plan e MiniMax Code. Il rilascio dei pesi aperti è stato annunciato per una data successiva.
@@ -120,3 +122,6 @@ No. I punteggi delle 30 valutazioni provengono dal rapporto tecnico e dall’art
 ## Cita questa pagina
 
 Mimirwiki. "MiniMax M4." Versione 649dd457, 2026-12-06. https://mimirwiki.com/it/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/minimax-m4](https://mimirwiki.com/it/wiki/minimax-m4)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/environmental-lead-monitoring](https://mimirwiki.com/de/wiki/environmental-lead-monitoring)
+
 # Umweltbezogenes Bleimonitoring
 
 > Umweltbezogenes Bleimonitoring misst Bleikonzentrationen in Luft, Boden, Staub und Wasser mithilfe kontinuierlicher Messgeräte und Laborproben, um äußere Kontamination zu verfolgen und Maßnahmen des Gesundheitsschutzes zu steuern. In den Vereinigten Staaten setzen die EPA-Luftstandards einen Grenzwert von 0,15 Mikrogramm pro Kubikmeter als Dreimonatsmittel, während die CDC für die klinische Blutuntersuchung einzelner Personen einen Blutbleireferenzwert (Blood Lead Reference Value, BLRV) von 3,5 Mikrogramm pro Deziliter verwendet.
@@ -123,3 +125,6 @@ Am 26. November 2026 meldete die EPA keinen Nachweis von luftgetragenem Blei an 
 ## Diese Seite zitieren
 
 Mimirwiki. "Umweltbezogenes Bleimonitoring." Version 8d0fc844, 2026-11-26. https://mimirwiki.com/de/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/environmental-lead-monitoring](https://mimirwiki.com/de/wiki/environmental-lead-monitoring)

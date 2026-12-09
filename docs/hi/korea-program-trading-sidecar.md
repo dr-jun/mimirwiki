@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-program-trading-sidecar](https://mimirwiki.com/hi/wiki/korea-program-trading-sidecar)
+
 # कोरिया एक्सचेंज का प्रोग्राम ट्रेडिंग साइडकार
 
 > शेयर सूचकांक के वायदा भाव में तेज़ बदलाव होने पर कोरिया एक्सचेंज (KRX) का साइडकार हाजिर शेयर बाज़ार में प्रोग्राम ट्रेडिंग के खरीद या बिक्री भावों की प्रभावशीलता पाँच मिनट के लिए निलंबित करता है। KOSPI में यह तब सक्रिय होता है, जब KOSPI 200 के वायदा भाव में कम से कम 5% की बढ़त या गिरावट एक मिनट तक बनी रहे। KOSDAQ में इसके लिए KOSDAQ 150 के वायदा भाव में कम से कम 6% और उसके हाजिर सूचकांक में कम से कम 3% का बदलाव एक साथ एक मिनट तक बना रहना चाहिए। 4 दिसंबर 2026 को दोनों बाज़ारों में बिक्री साइडकार सक्रिय हुए।
@@ -121,3 +123,6 @@ KOSPI में KOSPI 200 के वायदा भाव में 5% या �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया एक्सचेंज का प्रोग्राम ट्रेडिंग साइडकार." संस्करण c78c2e5d, 2026-12-05. https://mimirwiki.com/hi/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-program-trading-sidecar](https://mimirwiki.com/hi/wiki/korea-program-trading-sidecar)

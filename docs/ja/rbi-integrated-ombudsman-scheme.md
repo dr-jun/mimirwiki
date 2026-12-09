@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ja/wiki/rbi-integrated-ombudsman-scheme)
+
 # インド準備銀行の統合オンブズマン制度
 
 > インド準備銀行の統合オンブズマン制度（RB-IOS）は、「一国一オンブズマン」のもと、対象銀行、所定のノンバンク金融会社、銀行以外の前払式支払手段発行業者、信用情報会社の利用者からの苦情に無料で対応する統一制度である。2026年版は2026年7月1日に施行され、2021年版に取って代わった。RBIは2026年12月2日、2021年版のもとでの2025年4月から2026年3月までの運用を扱う2025～26年度年次報告書を公表した。
@@ -121,3 +123,6 @@ RBIのオンブズマンは、苦情の原因となった不備に起因する�
 ## このページを引用する
 
 Mimirwiki. "インド準備銀行の統合オンブズマン制度." 版 b40de80d, 2026-12-05. https://mimirwiki.com/ja/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ja/wiki/rbi-integrated-ombudsman-scheme)

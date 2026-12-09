@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cohere-transcribe-2](https://mimirwiki.com/ko/wiki/cohere-transcribe-2)
+
 # 코히어 트랜스크라이브 2 (Cohere Transcribe 2)
 
 > 코히어 트랜스크라이브 2는 2026년 12월 7일 코히어가 Apache 2.0으로 공개한 2B 기본 모델과 450M Nano 모델의 음성 인식 모델군이다. 두 모델 모두 한국어를 포함한 14개 언어 전사, 별도 정렬기 없는 10 ms 단위 단어별 타임스탬프, 언어 자동 감지, verbatim·clean 전사 모드를 지원한다. 코히어 발표 기준 영어 7개 데이터셋 평균 단어 오류율(WER)은 기본 4.39%, Nano 5.22%이다.
@@ -119,3 +121,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "코히어 트랜스크라이브 2 (Cohere Transcribe 2)." 버전 76da41d8, 2026-12-08. https://mimirwiki.com/ko/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cohere-transcribe-2](https://mimirwiki.com/ko/wiki/cohere-transcribe-2)

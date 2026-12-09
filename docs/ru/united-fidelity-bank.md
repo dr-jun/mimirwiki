@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/united-fidelity-bank](https://mimirwiki.com/ru/wiki/united-fidelity-bank)
+
 # United Fidelity Bank (Юнайтед Фиделити Бэнк)
 
 > United Fidelity Bank, F.S.B., федеральный сберегательный банк из Эвансвилла (штат Индиана) с активами около 5,9 млрд долларов, был закрыт OCC 27 ноября 2026 года, а FDIC назначена конкурсным управляющим. По соглашению о покупке и принятии обязательств First-Citizens Bank & Trust Company приняла практически все депозиты и активы, а все 22 отделения открылись как отделения First Citizens.
@@ -118,3 +120,6 @@ First-Citizens Bank & Trust Company приняла практически все
 ## Цитировать эту страницу
 
 Mimirwiki. "United Fidelity Bank (Юнайтед Фиделити Бэнк)." Версия c456528d, 2026-11-28. https://mimirwiki.com/ru/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/united-fidelity-bank](https://mimirwiki.com/ru/wiki/united-fidelity-bank)

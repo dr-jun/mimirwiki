@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dancing-with-the-stars
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dancing-with-the-stars](https://mimirwiki.com/ar/wiki/dancing-with-the-stars)
+
 # الرقص مع النجوم (Dancing with the Stars)
 
 > الرقص مع النجوم (Dancing with the Stars) مسلسل مسابقات راقصة يُعرض على ABC وDisney+ ومن إنتاج استوديوهات بي بي سي، يتنافس فيه المشاهير والراقصون المحترفون على كأس الكرة المرآتية لين غودمان. وفي 2026-11-24، فاز عزرا فريش ودانييلا كاراغاتش بالموسم 35، وحلّ أمبر غلين (Amber Glenn) وباشا باشكوف (Pasha Pashkov) في المركز الثاني.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الرقص مع النجوم (Dancing with the Stars)." الإصدار 49254d22, 2026-11-25. https://mimirwiki.com/ar/wiki/dancing-with-the-stars
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dancing-with-the-stars](https://mimirwiki.com/ar/wiki/dancing-with-the-stars)

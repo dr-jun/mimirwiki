@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cloudflare-r2](https://mimirwiki.com/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > Cloudflare R2 is a managed object storage service announced by Cloudflare on September 28, 2021 and made generally available on September 21, 2022. It stores objects in buckets accessible via an Amazon S3-compatible API or native Cloudflare Workers bindings without charging internet egress bandwidth fees. Billing is based on storage volume and Class A/B operations, plus data retrieval fees for Infrequent Access storage. Direct R2 object operations are strongly consistent globally.
@@ -124,3 +126,6 @@ Workers can access R2 buckets directly through native R2 bindings using methods 
 ## Cite this page
 
 Mimirwiki. "Cloudflare R2." Version 2ff43e96, 2026-12-04. https://mimirwiki.com/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cloudflare-r2](https://mimirwiki.com/wiki/cloudflare-r2)

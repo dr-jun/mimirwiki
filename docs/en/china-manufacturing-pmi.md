@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/china-manufacturing-pmi](https://mimirwiki.com/wiki/china-manufacturing-pmi)
+
 # China Manufacturing PMI
 
 > China's official Manufacturing PMI, compiled monthly by the National Bureau of Statistics (NBS) and CFLP, aggregates five sub-indexes around a 50.0% expansion-contraction threshold. For November 2026 (released November 30 and December 1, 2026), the headline PMI rose 0.1 percentage points from October's 49.3% to 49.4%, staying below 50 even as production rebounded to 50.5% and the composite PMI output index reached 50.0%.
@@ -120,3 +122,6 @@ The official NBS and CFLP survey tracks a broad national sample disaggregated ac
 ## Cite this page
 
 Mimirwiki. "China Manufacturing PMI." Version f97fe266, 2026-12-01. https://mimirwiki.com/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/wiki/china-manufacturing-pmi](https://mimirwiki.com/wiki/china-manufacturing-pmi)

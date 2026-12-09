@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dl-group
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dl-group](https://mimirwiki.com/ar/wiki/dl-group)
+
 # مجموعة دي إل (DL Group)
 
 > مجموعة دي إل هي تكتل كوري جنوبي يعمل في الإنشاءات والبتروكيماويات، وينضوي تحت الشركة القابضة المدرجة DL Holdings (DL) وشركات تابعة تشغيلية مستقلة مثل DL E&C. في 30 نوفمبر 2026، أفادت يونهاب وهانكيوريه بأن وزارة التوظيف والعمل بدأت تحرياً لتقصي الحقائق بشأن استدعاء ليلي مزعوم لموظفي المصانع في DL E&C؛ وحتى 1 ديسمبر 2026، لم تتأكد أي نتائج تحقيق أو عقوبات إدارية.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مجموعة دي إل (DL Group)." الإصدار 1a13a943, 2026-12-01. https://mimirwiki.com/ar/wiki/dl-group
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dl-group](https://mimirwiki.com/ar/wiki/dl-group)

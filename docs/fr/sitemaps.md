@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sitemaps
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/sitemaps](https://mimirwiki.com/fr/wiki/sitemaps)
+
 # Sitemaps
 
 > Sitemaps est un protocole XML soutenu par Google, Yahoo et Microsoft qui permet aux sites de signaler aux moteurs de recherche les URL à explorer et leurs métadonnées. Au 23 novembre 2026, la version 0.9 limite chaque sitemap ou index à 50 000 entrées et à 50 Mo sans compression. Elle accepte les flux RSS et Atom, les fichiers texte et les extensions. Le sitemap facilite la découverte des URL, dont l’indexation reste à la discrétion des moteurs.
@@ -199,3 +201,6 @@ Selon la documentation de Google Search Central mise à jour le 10 décembre 202
 ## Citer cette page
 
 Mimirwiki. "Sitemaps." Version 3d58f6c5, 2026-11-23. https://mimirwiki.com/fr/wiki/sitemaps
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/sitemaps](https://mimirwiki.com/fr/wiki/sitemaps)

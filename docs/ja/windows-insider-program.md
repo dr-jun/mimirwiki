@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/windows-insider-program](https://mimirwiki.com/ja/wiki/windows-insider-program)
+
 # Windows Insider Program
 
 > Windows Insider Program は、Windows 11 のリリース前ビルドを「設定」アプリから Beta、Experimental、Release Preview、Experimental (Future Platforms) などのチャネルで配信する。各ビルドは Microsoft Learn の Flight Hub で確認できる。多くの機能は段階的な機能展開（Controlled Feature Rollout）で提供され、正式リリース前に変更または削除される場合がある。2026年12月4日、Microsoft は 26H2、26H1、Future Platforms 向けに、RDMA over USB4 の開発者向けプレビューを含む計5本のビルドを公開した。
@@ -123,3 +125,6 @@ Microsoft は段階的な機能展開（Controlled Feature Rollout）を用い�
 ## このページを引用する
 
 Mimirwiki. "Windows Insider Program." 版 38283bc2, 2026-12-06. https://mimirwiki.com/ja/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/windows-insider-program](https://mimirwiki.com/ja/wiki/windows-insider-program)

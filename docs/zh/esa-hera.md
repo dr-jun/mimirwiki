@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/esa-hera](https://mimirwiki.com/zh/wiki/esa-hera)
+
 # 欧洲航天局赫拉号（ESA Hera）
 
 > 欧洲航天局赫拉号是一艘航天器，于2026年10月抵达迪迪莫斯-迪莫弗斯双小行星系统，研究NASA于2022年9月进行的DART撞击后的情况。2026年11月25日公布的初步图像显示，迪莫弗斯的一面被压平，形成一个体育场大小的撞击坑，并且该天体翻滚混乱，周围有数百块绕行的巨石。
@@ -125,3 +127,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧洲航天局赫拉号（ESA Hera）." 版本 7e50bacf, 2026-11-26. https://mimirwiki.com/zh/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/esa-hera](https://mimirwiki.com/zh/wiki/esa-hera)

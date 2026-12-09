@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/samsung-electronics-dividends](https://mimirwiki.com/de/wiki/samsung-electronics-dividends)
+
 # Samsung Electronics Dividenden
 
 > Samsung-Electronics-Dividenden sind vierteljährliche und außerordentliche Bardividenden an Stamm- und Vorzugsaktionäre im Rahmen der Aktionärsrenditerichtlinie für 2024 bis 2026. Für das 3. Quartal 2026 beschloss der Verwaltungsrat am 29. Oktober 2026 eine Auszahlung von 4.601 Won je Aktie am 27. November 2026 an die zum 30. September 2026 eingetragenen Aktionäre.
@@ -119,3 +121,6 @@ Samsung Electronics gibt 50 % seines dreijährigen Free Cashflows (FCF) über re
 ## Diese Seite zitieren
 
 Mimirwiki. "Samsung Electronics Dividenden." Version c24c98ce, 2026-11-28. https://mimirwiki.com/de/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/samsung-electronics-dividends](https://mimirwiki.com/de/wiki/samsung-electronics-dividends)

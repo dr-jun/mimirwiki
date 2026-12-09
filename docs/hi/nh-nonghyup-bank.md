@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/nh-nonghyup-bank](https://mimirwiki.com/hi/wiki/nh-nonghyup-bank)
+
 # NH नोंगह्युप बैंक (NH NongHyup Bank)
 
 > NH नोंगह्युप बैंक एक दक्षिण कोरियाई वाणिज्यिक बैंक है, जो 2 मार्च 2012 को राष्ट्रीय कृषि सहकारी संघ के ऋण व्यवसाय के पृथक्करण से बना और नोंगह्युप फाइनेंशियल ग्रुप के अंतर्गत कार्य करता है। 27 नवंबर 2026 को कोरियाई मीडिया ने रिपोर्ट किया कि AI-तैयार आवाज़ और टेक्स्ट डेटा के लिए बैंक को दक्षिण कोरिया का सर्वोच्च असंरचित डेटा गुणवत्ता प्रमाणन ग्रेड ('Complex-type Class A') मिला है।
@@ -119,3 +121,6 @@ NH नोंगह्युप बैंक की स्थापना 2 म�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "NH नोंगह्युप बैंक (NH NongHyup Bank)." संस्करण 1cfb0e8a, 2026-11-27. https://mimirwiki.com/hi/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/nh-nonghyup-bank](https://mimirwiki.com/hi/wiki/nh-nonghyup-bank)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/de/wiki/rbi-integrated-ombudsman-scheme)
+
 # Integriertes Ombudsmannverfahren der RBI
 
 > Das RB-IOS ist das einheitliche, kostenlose Beschwerdeverfahren der Reserve Bank of India nach dem Modell „One Nation One Ombudsman“. Es gilt für Kunden erfasster Banken, bestimmter Nichtbank-Finanzgesellschaften, bankunabhängiger Emittenten vorausbezahlter Zahlungsinstrumente und Kreditauskunfteien. Das RB-IOS, 2026 löste am 1. Juli 2026 das RB-IOS, 2021 ab. Am 2. Dezember 2026 veröffentlichte die RBI den Jahresbericht 2025/26, der den Zeitraum von April 2025 bis März 2026 unter dem RB-IOS, 2021 abdeckt.
@@ -121,3 +123,6 @@ Nein. Das integrierte Ombudsmannverfahren der Reserve Bank of India ist ein kost
 ## Diese Seite zitieren
 
 Mimirwiki. "Integriertes Ombudsmannverfahren der RBI." Version 16fa24e9, 2026-12-05. https://mimirwiki.com/de/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/de/wiki/rbi-integrated-ombudsman-scheme)

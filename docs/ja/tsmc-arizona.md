@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/tsmc-arizona](https://mimirwiki.com/ja/wiki/tsmc-arizona)
+
 # TSMC アリゾナ
 
 > TSMC アリゾナは、アリゾナ州フェニックスにあるTSMCの半導体製造複合施設である。拡大後の敷地は2,000エーカーに及び、発表済み投資額2,650億ドルの下で、計画中のウェハー工場10棟、先端パッケージング施設2棟、研究開発センターを含む。第1工場は2024年第4四半期に4nmの量産を開始し、第2工場は2027年第3四半期の3nm量産を目指している。新たな起工式は2026年12月4日に予定されている。
@@ -127,3 +129,6 @@ CHIPS・サイエンス法の下で、米国商務省はTSMC アリゾナに対�
 ## このページを引用する
 
 Mimirwiki. "TSMC アリゾナ." 版 e7abf550, 2026-11-26. https://mimirwiki.com/ja/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/tsmc-arizona](https://mimirwiki.com/ja/wiki/tsmc-arizona)

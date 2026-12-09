@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/android-feature-drops
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/android-feature-drops](https://mimirwiki.com/ru/wiki/android-feature-drops)
+
 # Android Feature Drops
 
 > Google периодически анонсирует Android Feature Drops и распространяет эти пакеты функций для пользователей Android через системные сервисы Google и обновления приложений, не дожидаясь ежегодного выпуска новой версии ОС. 1 декабря 2026 года Google анонсировала декабрьский Android Drop с семью нововведениями, включая Tap to Share для обмена данными между находящимися рядом устройствами, инструменты создания видео из фотографий и улучшенные семейные настройки. Доступность функций и сроки их появления зависят от устройства, региона и аккаунта.
@@ -112,3 +114,6 @@ Tap to Share описана в справке Android. Эта функция п�
 ## Цитировать эту страницу
 
 Mimirwiki. "Android Feature Drops." Версия 5a1f926f, 2026-12-05. https://mimirwiki.com/ru/wiki/android-feature-drops
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/android-feature-drops](https://mimirwiki.com/ru/wiki/android-feature-drops)

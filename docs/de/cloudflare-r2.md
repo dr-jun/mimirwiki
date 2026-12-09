@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/cloudflare-r2](https://mimirwiki.com/de/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > Cloudflare kündigte den verwalteten Objektspeicherdienst R2 am 28. September 2021 an und machte ihn am 21. September 2022 allgemein verfügbar. Objekte in Buckets sind über eine Amazon-S3-kompatible API oder native Bindings für Cloudflare Workers zugänglich. Ausgehende Datenübertragungen ins Internet sind kostenlos. Abgerechnet werden das Speichervolumen und Vorgänge der Klassen A und B. Bei Infrequent Access kostet auch der Datenabruf. Direkte Objektoperationen sind weltweit stark konsistent.
@@ -124,3 +126,6 @@ Cloudflare Workers können über native R2-Bindings mit Methoden wie `get`, `put
 ## Diese Seite zitieren
 
 Mimirwiki. "Cloudflare R2." Version e3143933, 2026-12-04. https://mimirwiki.com/de/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/cloudflare-r2](https://mimirwiki.com/de/wiki/cloudflare-r2)

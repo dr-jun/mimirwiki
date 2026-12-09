@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-consumer-price-index](https://mimirwiki.com/hi/wiki/korea-consumer-price-index)
+
 # कोरिया का उपभोक्ता मूल्य सूचकांक
 
 > कोरिया का उपभोक्ता मूल्य सूचकांक दक्षिण कोरिया का आधिकारिक मासिक मुद्रास्फीति संकेतक है, जिसे डेटा और सांख्यिकी मंत्रालय तैयार करता है। नवंबर 2026 के प्रकाशन तक इसमें 2020 = 100 का आधार और 2022 के व्यय भार इस्तेमाल हुए। नवंबर में सूचकांक 120.40 रहा, जो पिछले महीने से 0.3% कम और एक साल पहले से 2.7% अधिक था। मूल मुद्रास्फीति 2.9% रही। 8 दिसंबर 2026 को राष्ट्रीय सांख्यिकी समिति ने 2025 के आधार पर संशोधन की घोषणा की। इसमें सॉफ़्टवेयर सदस्यता और इलेक्ट्रिक वाहन चार्जिंग शुल्क जोड़ने तथा किराये के लिए पट्टा अनुबंधों के अभिलेख इस्तेमाल करने का प्रावधान है। KOSIS की तालिकाओं में बदलाव 18 दिसंबर 2026 के लिए निर्धारित है।
@@ -144,3 +146,6 @@ KOSIS ने घोषणा की कि 2025 के आधार पर स�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया का उपभोक्ता मूल्य सूचकांक." संस्करण f23cba70, 2026-12-08. https://mimirwiki.com/hi/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-consumer-price-index](https://mimirwiki.com/hi/wiki/korea-consumer-price-index)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # حدسية بوانكاريه الملساء في أربعة أبعاد
 
 > أثبت مايكل هـ. فريدمان عام 1982 الصيغة الطوبولوجية للحدسية، فبيّن أن كل متشعب طوبولوجي رباعي الأبعاد يكافئ S^4 هوموتوبيًا يماثلها طوبولوجيًا. وظل التماثل التفاضلي مسألة مفتوحة. ويُسمّى المثال المضاد كرة رباعية الأبعاد دخيلة. في 4 ديسمبر 2026، أضافت OpenAI ست أوراق بحثية أولية (المجموعة 381) وصياغة صورية مرافقة في Lean إلى github.com/openai/math، وادّعت أن نموذجًا داخليًا للذكاء الاصطناعي بنى كرات رباعية الأبعاد دخيلة باستخدام هومولوجيا خوفانوف وأحاديات القطب غير الأبيلية. ولم يتأكد بعد التحقق المستقل أو تحكيم الأقران أو تدقيق مسلّمات Lean.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "حدسية بوانكاريه الملساء في أربعة أبعاد." الإصدار 3bc99355, 2026-12-07. https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture)

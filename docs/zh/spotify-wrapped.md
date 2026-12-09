@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spotify-wrapped
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/spotify-wrapped](https://mimirwiki.com/zh/wiki/spotify-wrapped)
+
 # Spotify Wrapped
 
 > Spotify Wrapped每年年底都会提供交互式应用内故事回顾、个性化“Your Top Songs”歌单以及平台官方全球榜单。继2026年11月5日发布准备指南及11月30日发布预告后，Spotify于2026年12月2日前上线了2026年Wrapped产品与支持页面，指出2026年Wrapped涵盖2026年1月1日至11月15日的收听活动。个人回顾仅汇总单一账户的收听记录（排除已从用户品味档案中移除的曲目），而全球榜单则衡量全平台范围的整体活跃度。
@@ -125,3 +127,6 @@ Spotify于2026年11月5日开始为用户准备2026年版Wrapped，建议听众�
 ## 引用本页
 
 Mimirwiki. "Spotify Wrapped." 版本 5abee0c2, 2026-12-02. https://mimirwiki.com/zh/wiki/spotify-wrapped
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/spotify-wrapped](https://mimirwiki.com/zh/wiki/spotify-wrapped)

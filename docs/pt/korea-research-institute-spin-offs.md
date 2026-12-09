@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/pt/wiki/korea-research-institute-spin-offs)
+
 # Spin-offs de institutos de pesquisa da Coreia do Sul
 
 > As spin-offs de institutos de pesquisa da Coreia do Sul são empresas registradas nas Zonas Especiais de P&D nos termos do artigo 9-3 da Lei Especial de Promoção das Zonas Especiais de Pesquisa e Desenvolvimento. Um instituto público de pesquisa ou uma universidade detém pelo menos 10% do capital para comercializar tecnologias oriundas da pesquisa pública. No fim de novembro de 2026, havia 1.389 empresas em atividade em 19 zonas do país.
@@ -126,3 +128,6 @@ Em 7 de dezembro de 2026, o MSIT selecionou 16 empresas em um novo sistema de de
 ## Citar esta página
 
 Mimirwiki. "Spin-offs de institutos de pesquisa da Coreia do Sul." Versão 941a2a75, 2026-12-07. https://mimirwiki.com/pt/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/pt/wiki/korea-research-institute-spin-offs)

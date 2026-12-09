@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/fifa-u17-world-cup](https://mimirwiki.com/fr/wiki/fifa-u17-world-cup)
+
 # Coupe du monde U-17 de la FIFA
 
 > La Coupe du monde U-17 de la FIFA est le tournoi international annuel de la FIFA pour les équipes nationales masculines des moins de 17 ans, disputé selon un format élargi à 48 équipes et 104 matchs. Accueillie par le Qatar du 19 novembre au 13 décembre 2026, la compétition répartit les équipes en 12 groupes de quatre. Les deux premières de chaque groupe ainsi que les huit meilleures troisièmes se qualifient pour les seizièmes de finale, dont les affiches ont été confirmées le 27 novembre.
@@ -118,3 +120,6 @@ Non. Dans les tours à élimination directe, les matchs toujours à égalité ap
 ## Citer cette page
 
 Mimirwiki. "Coupe du monde U-17 de la FIFA." Version 4596127d, 2026-11-28. https://mimirwiki.com/fr/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/fifa-u17-world-cup](https://mimirwiki.com/fr/wiki/fifa-u17-world-cup)

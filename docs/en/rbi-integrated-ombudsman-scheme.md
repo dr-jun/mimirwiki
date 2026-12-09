@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/wiki/rbi-integrated-ombudsman-scheme)
+
 # RBI Integrated Ombudsman Scheme
 
 > The RBI Integrated Ombudsman Scheme (RB-IOS) is the Reserve Bank of India's unified, cost-free grievance redress system for customers of covered banks, specified NBFCs, non-bank Prepaid Payment Instrument issuers, and Credit Information Companies under a 'One Nation One Ombudsman' model. RB-IOS, 2026 took effect on July 1, 2026, replacing RB-IOS, 2021. On December 2, 2026, the RBI released the 2025-26 Ombudsman Scheme Annual Report covering April 2025 to March 2026 under RB-IOS, 2021.
@@ -121,3 +123,6 @@ No. The Reserve Bank - Integrated Ombudsman Scheme is a cost-free alternate grie
 ## Cite this page
 
 Mimirwiki. "RBI Integrated Ombudsman Scheme." Version 918a0d4e, 2026-12-05. https://mimirwiki.com/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/wiki/rbi-integrated-ombudsman-scheme)

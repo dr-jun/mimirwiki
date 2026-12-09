@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/caitlin-clark](https://mimirwiki.com/ar/wiki/caitlin-clark)
+
 # كايتلين كلارك
 
 > كايتلين كلارك لاعبة خلف أمريكية في فريق إنديانا فيفر، وكانت من أبرز لاعبات جامعة آيوا، حيث حطمت الرقم القياسي التاريخي لإجمالي النقاط في كرة السلة الجامعية للسيدات في فبراير 2024. وفي موسم 2026 من دوري WNBA، بلغ متوسطها 22.3 نقطة و8.3 تمريرة حاسمة في 40 مباراة من الموسم العادي، واختيرت ضمن التشكيلة المثالية الأولى للدوري.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "كايتلين كلارك." الإصدار 59ea73c7, 2026-12-03. https://mimirwiki.com/ar/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/caitlin-clark](https://mimirwiki.com/ar/wiki/caitlin-clark)

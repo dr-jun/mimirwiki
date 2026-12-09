@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/microsoft-copilot](https://mimirwiki.com/ru/wiki/microsoft-copilot)
+
 # Microsoft Copilot
 
 > По состоянию на ноябрь 2026 года Microsoft Copilot включает бесплатный Copilot Chat с веб-поиском по адресу copilot.cloud.microsoft, платные лицензии на места Microsoft 365 Copilot (корпоративная надстройка за 30 долларов в месяц на пользователя; 18-32 доллара в месяц на пользователя для пакетов Microsoft Copilot Business для малого и среднего бизнеса), корпоративный план Microsoft 365 E7, а также агентов Copilot Studio и Cowork, оплачиваемых по факту использования. В конце 2026 года Microsoft расширила каталог моделей за пределы OpenAI, интегрировав модели Claude от Anthropic в качестве одобренного субподрядчика по обработке данных.
@@ -146,3 +148,6 @@ Microsoft Copilot Chat это базовый ассистент с веб-пои
 ## Цитировать эту страницу
 
 Mimirwiki. "Microsoft Copilot." Версия bf06a648, 2026-11-23. https://mimirwiki.com/ru/wiki/microsoft-copilot
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/microsoft-copilot](https://mimirwiki.com/ru/wiki/microsoft-copilot)

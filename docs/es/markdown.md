@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/markdown
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/markdown](https://mimirwiki.com/es/wiki/markdown)
+
 # Markdown
 
 > Markdown es un lenguaje de marcado ligero creado en 2004 por John Gruber con contribuciones de Aaron Swartz para escribir texto plano legible que se convierte en HTML. Entre sus variantes se encuentran CommonMark y GitHub Flavored Markdown. La IETF registró el tipo de medio text/markdown en el RFC 7763 en marzo de 2016, y propuestas como llms.txt emplean Markdown para agentes de IA.
@@ -186,3 +188,6 @@ La propuesta llms.txt emplea un archivo Markdown ubicado en /llms.txt o en una s
 ## Citar esta página
 
 Mimirwiki. "Markdown." Versión 801c7f25, 2026-11-23. https://mimirwiki.com/es/wiki/markdown
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/markdown](https://mimirwiki.com/es/wiki/markdown)

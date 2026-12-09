@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/amazon-chronos-3](https://mimirwiki.com/pt/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > Disponível em cinco tamanhos, do chronos-3-tiny (25 milhões de parâmetros) ao chronos-3-large (1,5 bilhão), o Chronos-3 faz previsões zero-shot univariadas, multivariadas e com covariáveis. Em relação ao Chronos-2, amplia o contexto máximo de 8.192 para 32.768 passos e passa de 21 para 103 níveis de quantis (de 0,001 a 0,999). Acrescenta orientação em linguagem natural por meio de um LLM separado que converte descrições de eventos em texto estruturado, além da previsão direta de distribuições para estatísticas agregadas (soma, máximo e mínimo). A publicação no blog, a tag v3.0.0 no GitHub, o pacote 3.0.0 no PyPI e as fichas dos modelos no Hugging Face são datados de 4 de dezembro de 2026. A entrada na seção News do README é de 6 de dezembro de 2026.
@@ -116,3 +118,6 @@ O Chronos-3 amplia o contexto máximo de 8.192 para 32.768 passos, aumenta a res
 ## Citar esta página
 
 Mimirwiki. "Amazon Chronos-3." Versão a57eeebd, 2026-12-07. https://mimirwiki.com/pt/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/amazon-chronos-3](https://mimirwiki.com/pt/wiki/amazon-chronos-3)

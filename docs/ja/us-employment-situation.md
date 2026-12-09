@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-employment-situation](https://mimirwiki.com/ja/wiki/us-employment-situation)
+
 # 米雇用統計
 
 > 米雇用統計は、米労働統計局が家計調査と事業所調査に基づき、非農業部門雇用者数、失業率、労働時間、賃金を毎月公表する報告である。2026年12月4日公表の11月分では、非農業部門雇用者数は6,000人減少し、失業率は4.0%だった。
@@ -132,3 +134,6 @@ BLSは、2026年12月分の米雇用統計を2027年1月8日（金）午前8時3
 ## このページを引用する
 
 Mimirwiki. "米雇用統計." 版 f9e791a8, 2026-12-04. https://mimirwiki.com/ja/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-employment-situation](https://mimirwiki.com/ja/wiki/us-employment-situation)

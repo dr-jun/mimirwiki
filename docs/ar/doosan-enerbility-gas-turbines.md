@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines)
+
 # توربينات دوسان إنربليتي الغازية
 
 > تصنّع دوسان إنربليتي في تشانغوون بكوريا الجنوبية توربينات غازية لتوليد الكهرباء بقدرات تتراوح بين 5 و380 ميغاواط، أبرزها DGT6-300H S1 بقدرة 270 ميغاواط من الفئة H، وDGT6-300H S2 بقدرة 380 ميغاواط من الفئة H+. وتُستخدم هذه التوربينات في محطات الدورة البسيطة والمركبة. وفي 2026، تلقت الشركة طلبات على طراز 380 ميغاواط من شركة كوريا الجنوبية للطاقة (KOSPO) وعملاء مراكز بيانات في الولايات المتحدة، وشحنت وحدة منه إلى SpaceXAI في 6 أكتوبر.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "توربينات دوسان إنربليتي الغازية." الإصدار 9fe3ddc1, 2026-11-30. https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines)

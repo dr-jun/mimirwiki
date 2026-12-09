@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/greg-abel](https://mimirwiki.com/ar/wiki/greg-abel)
+
 # غريغ أبيل
 
 > غريغ أبيل (غريغوري إي. أبيل) هو الرئيس التنفيذي لشركة بيركشاير هاثاواي منذ أن خلف وارن إي. بافيت في 1 يناير 2026. وهو عضو في مجلس إدارتها منذ 2018، وسبق أن تولى الرئاسة التنفيذية لشركة بيركشاير هاثاواي إنرجي. ويشرف على العمليات والقرارات الرئيسية لتخصيص رأس المال، فيما يتولى هوارد جي. بافيت رئاسة مجلس الإدارة بصفة غير تنفيذية عقب اكتمال انتقال القيادة في سبتمبر 2026.
@@ -134,3 +136,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "غريغ أبيل." الإصدار 0ea3a62e, 2026-12-03. https://mimirwiki.com/ar/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/greg-abel](https://mimirwiki.com/ar/wiki/greg-abel)

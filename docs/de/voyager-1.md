@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/voyager-1](https://mimirwiki.com/de/wiki/voyager-1)
+
 # Voyager 1
 
 > Voyager 1 ist eine 1977 gestartete NASA-Raumsonde, die Jupiter und Saturn erkundete und im August 2012 in den interstellaren Raum eintrat. Am 2026-11-18 um 10:16:07 UTC wurde sie als erstes von Menschen geschaffenes Objekt einen Lichttag von der Erde entfernt (etwa 16,1 Milliarden Meilen bzw. 25,9 Milliarden Kilometer). Die NASA bestätigte dies am 2026-11-19 anhand des Trägersignals und von Bahnberechnungen.
@@ -129,3 +131,6 @@ Voyager 1 wird von Radioisotopen-Thermoelektrischen Generatoren versorgt, die di
 ## Diese Seite zitieren
 
 Mimirwiki. "Voyager 1." Version 1a7e3d91, 2026-11-25. https://mimirwiki.com/de/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/voyager-1](https://mimirwiki.com/de/wiki/voyager-1)

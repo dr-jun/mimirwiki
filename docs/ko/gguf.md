@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gguf
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/gguf](https://mimirwiki.com/ko/wiki/gguf)
+
 # GGUF 모델 파일 형식 (GGUF)
 
 > GGUF(GGML Universal File)는 llama.cpp 등 GGML 기반 추론기에서 모델 텐서와 메타데이터를 단일 바이너리 파일에 담는 형식이다. 2026년 11월 27일 Malspark는 허깅페이스 악성 GGUF 저장소 5개·다운로드 2,428회를 보고했으나, 이는 조사 시점 집계이며 실제 감염 규모는 미확인이다.
@@ -117,3 +119,6 @@ GGML 프로젝트가 정의한 단일 바이너리 형식으로, llama.cpp 같�
 ## 이 문서 인용하기
 
 Mimirwiki. "GGUF 모델 파일 형식 (GGUF)." 버전 c322565d, 2026-11-29. https://mimirwiki.com/ko/wiki/gguf
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/gguf](https://mimirwiki.com/ko/wiki/gguf)

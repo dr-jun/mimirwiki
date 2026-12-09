@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nppes-npi-registry
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/nppes-npi-registry](https://mimirwiki.com/it/wiki/nppes-npi-registry)
+
 # NPPES e il National Provider Identifier (NPI)
 
 > NPPES è il sistema dei Centers for Medicare & Medicaid Services (CMS) statunitensi che assegna i National Provider Identifier (NPI), gli identificativi standard HIPAA a 10 cifre per i fornitori di assistenza sanitaria. I suoi dati pubblici sono consultabili nell'NPI Registry, interrogabili tramite un'API di sola lettura e scaricabili in file mensili e settimanali. Un NPI non conferma che un fornitore sia abilitato all'esercizio della professione o accreditato.
@@ -191,3 +193,6 @@ Il CMS descrive l'NPI Registry come aggiornato ogni giorno, e l'API recupera i d
 ## Cita questa pagina
 
 Mimirwiki. "NPPES e il National Provider Identifier (NPI)." Versione dee7d917, 2026-11-24. https://mimirwiki.com/it/wiki/nppes-npi-registry
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/nppes-npi-registry](https://mimirwiki.com/it/wiki/nppes-npi-registry)

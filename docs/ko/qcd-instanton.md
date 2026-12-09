@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/qcd-instanton](https://mimirwiki.com/ko/wiki/qcd-instanton)
+
 # 양자색역학 인스턴톤
 
 > 양자색역학 인스턴톤은 표준모형이 예측한 강한 상호작용 진공의 위상 전이 현상으로, 물질을 새로 생성하지는 않지만 쿼크의 손잡이성(chirality)을 뒤집고 등방성 입자 분포를 만든다. 유럽입자물리연구소(CERN) ATLAS 협력단은 2026년 11월 17일 공개(12월 1일 수정, arXiv:2611.22092)한 프리프린트에서 LHC 최초 탐색을 통해 13 TeV 저광도 양성자 충돌 1.6 nb^-1 자료에서 약 3.5시그마의 초과 사건을 보고했으나 확정 발견은 아니다.
@@ -121,3 +123,6 @@ QCD 인스턴톤 자체는 순 물질량을 생성하지 않지만 쿼크의 손
 ## 이 문서 인용하기
 
 Mimirwiki. "양자색역학 인스턴톤." 버전 aedaeb8a, 2026-12-08. https://mimirwiki.com/ko/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/qcd-instanton](https://mimirwiki.com/ko/wiki/qcd-instanton)

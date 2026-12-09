@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ltx-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ltx-2-5](https://mimirwiki.com/hi/wiki/ltx-2-5)
+
 # LTX-2.5
 
 > LTX-2.5 में डिफ्यूज़न वीडियो डिकोडर (Diffusion Video Decoder) और अंतर्निहित मल्टी-शॉट दृश्य निर्माण है, जो शॉट बदलने पर भी पात्रों और आवाज़ों में निरंतरता बनाए रखता है। यह टेक्स्ट, छवि या ऑडियो से पाँच पक्षानुपातों (16:9, 9:16, 1:1, 3:2 और 2:3) में 4K तक का वीडियो बना सकता है। Lightricks, ComfyUI और LTX-Desktop वर्कफ़्लो के साथ LTX-2.x Community License के तहत खुले मॉडल वेट्स उपलब्ध कराती है। Hugging Face की 27 नवंबर 2026 की तकनीकी पोस्ट में AWS Trainium3 इंस्टेंस के आधे संसाधनों से 10 सेकंड की ऑडियो-वीडियो क्लिप 22 से 23 सेकंड में बनाकर दिखाई गई।
@@ -119,3 +121,6 @@ Hugging Face पर Lightricks/LTX-2.5 रिपॉज़िटरी ltx-2.x-co
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "LTX-2.5." संस्करण 8b60ffac, 2026-11-29. https://mimirwiki.com/hi/wiki/ltx-2-5
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ltx-2-5](https://mimirwiki.com/hi/wiki/ltx-2-5)

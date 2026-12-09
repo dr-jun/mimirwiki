@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kreonet
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/kreonet](https://mimirwiki.com/ja/wiki/kreonet)
+
 # KREONET
 
 > KREONET（Korea Research Environment Open Network）は、KISTIが国内17の地域センターを拠点に運用する韓国の国家科学研究ネットワークで、世界の約3万の研究ネットワークに接続している。2026年12月1日、KISTIは国内基幹網の容量を6 Tbpsから11.1 Tbpsに増強し、ソウル・大田間に単一波長で1.6 Tbpsの光伝送を導入するとともに、1.8 TbpsのNDeX基幹網を整備したと発表した。
@@ -120,3 +122,6 @@ NDeXは、研究データとAI計算資源の共有を支えるために新設�
 ## このページを引用する
 
 Mimirwiki. "KREONET." 版 7a9ff911, 2026-12-03. https://mimirwiki.com/ja/wiki/kreonet
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/kreonet](https://mimirwiki.com/ja/wiki/kreonet)

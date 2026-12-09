@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/wiki/ship-sanitation-certificate-korea)
+
 # Ship Sanitation Certificate in South Korea
 
 > South Korea's Ship Sanitation Certificate (SSC) is an official six-month vessel hygiene certificate issued by the KDCA under Article 27 of the Quarantine Act and the WHO International Health Regulations. Effective December 1, 2026, South Korea's revised full-scale program standardizes pre-inspection document review (3 to 8 documents by ship type), a 9-area 58-item inspection checklist, and application timing restricted to vessels with under three months of remaining certificate validity.
@@ -125,3 +127,6 @@ Both certificate types are valid for six months under Article 27 of the Quaranti
 ## Cite this page
 
 Mimirwiki. "Ship Sanitation Certificate in South Korea." Version 7395268a, 2026-12-01. https://mimirwiki.com/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/wiki/ship-sanitation-certificate-korea)

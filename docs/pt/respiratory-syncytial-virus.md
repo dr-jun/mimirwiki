@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/respiratory-syncytial-virus](https://mimirwiki.com/pt/wiki/respiratory-syncytial-virus)
+
 # Vírus Sincicial Respiratório (VSR)
 
 > O vírus sincicial respiratório (VSR) é um vírus respiratório comum que pode causar doença grave do trato respiratório inferior em lactentes, adultos idosos e pessoas com condições subjacentes. No boletim da semana 47, publicado em 27 de novembro de 2026, o Centro Europeu de Prevenção e Controle de Doenças (ECDC) informou que a atividade do VSR na UE/EEE permanece muito baixa no conjunto, mas está aumentando.
@@ -122,3 +124,6 @@ Sim. A OMS observa que várias vacinas contra o VSR e um anticorpo monoclonal de
 ## Citar esta página
 
 Mimirwiki. "Vírus Sincicial Respiratório (VSR)." Versão ff6b54e9, 2026-11-27. https://mimirwiki.com/pt/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/respiratory-syncytial-virus](https://mimirwiki.com/pt/wiki/respiratory-syncytial-virus)

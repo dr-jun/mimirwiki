@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-consumer-price-index](https://mimirwiki.com/ja/wiki/korea-consumer-price-index)
+
 # 韓国の消費者物価指数
 
 > 韓国の消費者物価指数（CPI）は、国家データ処が作成する公式の月次インフレ指標である。2026年11月分までは2020年＝100、2022年の支出ウェイトを用い、同月の総合指数は120.40（前月比-0.3%、前年同月比+2.7%）、コア指数は前年同月比+2.9%だった。国家統計委員会は2026年12月8日、ソフトウェアのサブスクリプション料金や電気自動車の充電料金を追加し、家賃のデータを賃貸借契約の届出に切り替える2025年基準への改定を発表した。韓国国家統計ポータル（KOSIS）の統計表は同年12月18日に切り替わる予定である。
@@ -144,3 +146,6 @@ KOSISは、2026年12月18日に2025年基準への改定結果を公表し、202
 ## このページを引用する
 
 Mimirwiki. "韓国の消費者物価指数." 版 9b1cc2a5, 2026-12-08. https://mimirwiki.com/ja/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-consumer-price-index](https://mimirwiki.com/ja/wiki/korea-consumer-price-index)

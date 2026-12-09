@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/yeti-holdings](https://mimirwiki.com/ru/wiki/yeti-holdings)
+
 # YETI Holdings
 
 > YETI Holdings, Inc. является американской компанией, которая продает изотермические холодильники, сумки и посуду для напитков. В третьем квартале 2026 года, завершившемся 3 октября, компания сообщила о чистой выручке 509,4 млн долларов (+4% г/г, рост обеспечила посуда Drinkware с приростом 8%) и скорректированной прибыли на акцию 0,91 доллара (+49%). Прогноз роста скорректированной выручки за 2026 год снижен примерно до 6%. В ноябре также прошли сезонные скидки Black Friday.
@@ -121,3 +123,6 @@ Coolers & Equipment включает более дорогие и прочные
 ## Цитировать эту страницу
 
 Mimirwiki. "YETI Holdings." Версия 26dae0ab, 2026-11-28. https://mimirwiki.com/ru/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/yeti-holdings](https://mimirwiki.com/ru/wiki/yeti-holdings)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ko/wiki/euro-area-unemployment-rate)
+
 # 유로 지역 실업률
 
 > 유로 지역 실업률은 유로스타트(Eurostat)가 ILO 기준에 따라 15~74세 경제활동인구 중 실업자 비중을 매월 계절조정해 발표하는 유로화 사용국 통계다. 2026년 12월 2일 발표된 2026년 10월 유로 지역 실업률은 6.6%(1,163만 2천 명)로 상승했으며, EU 전체 실업률은 6.2%를 유지했다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "유로 지역 실업률." 버전 a7a0dfbf, 2026-12-03. https://mimirwiki.com/ko/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ko/wiki/euro-area-unemployment-rate)

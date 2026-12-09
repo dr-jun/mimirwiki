@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance)
+
 # نظام مراقبة الأمراض المرتبطة بالبرد في كوريا الجنوبية
 
 > نظام مراقبة الأمراض المرتبطة بالبرد في كوريا الجنوبية هو شبكة شتوية تابعة لـ KDCA (~500 قسم طوارئ) تعمل من 1 ديسمبر حتى 28 فبراير لنشر إحصاءات يومية عن انخفاض حرارة الجسم وقضمة الصقيع وتورم الأصابع والوفيات المشتبه في ارتباطها بالبرد. في موسم 2025-2026، أُبلغ عن 364 حالة و14 وفاة مشتبها بها، بنسبة 79.7% لانخفاض حرارة الجسم و57.4% لمن هم بعمر 65 عاما فأكثر؛ وبدأ موسم 2026-2027 في 1 ديسمبر 2026.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نظام مراقبة الأمراض المرتبطة بالبرد في كوريا الجنوبية." الإصدار cb79a925, 2026-12-01. https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/qcd-instanton](https://mimirwiki.com/ja/wiki/qcd-instanton)
+
 # QCDインスタントン
 
 > QCDインスタントンは、標準模型が予言する、強い相互作用のトポロジーが異なる真空配位間の量子トンネル効果を表す。クォークのカイラリティーを反転させるが、正味の物質量は増やさない。CERNのATLAS共同研究グループは、2026年11月17日公開、12月1日改訂のプレプリント（arXiv:2611.22092）で、低ルミノシティーで収集した13 TeVの陽子・陽子衝突データ1.6 nb^-1を用いたLHC初の探索を報告した。等方的な事象に3.5σの有意度で超過が見られたが、発見は確認されていない。
@@ -121,3 +123,6 @@ QCDインスタントン自体はクォークのカイラリティーを反転�
 ## このページを引用する
 
 Mimirwiki. "QCDインスタントン." 版 fe963035, 2026-12-08. https://mimirwiki.com/ja/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/qcd-instanton](https://mimirwiki.com/ja/wiki/qcd-instanton)

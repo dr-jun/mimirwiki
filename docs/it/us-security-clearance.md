@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-security-clearance](https://mimirwiki.com/it/wiki/us-security-clearance)
+
 # Nulla osta di sicurezza degli Stati Uniti
 
 > Il nulla osta di sicurezza statunitense è una decisione discrezionale di idoneità adottata a livello federale ai sensi dell’ordine esecutivo 12968. Autorizza l’accesso a informazioni classificate Confidential, Secret o Top Secret in base alla necessità di conoscerle. Per i contraenti si applica il 32 CFR, parte 2004 (NISP). Nel dicembre 2026 Reuters ha riferito che la NSA valutava l’obbligo del nulla osta per attività sensibili di crittografia con IA nel settore privato. Non è stata adottata alcuna norma formale.
@@ -123,3 +125,6 @@ Ai sensi della sezione 3.1 dell’ordine esecutivo 12968, l’idoneità è una d
 ## Cita questa pagina
 
 Mimirwiki. "Nulla osta di sicurezza degli Stati Uniti." Versione a1b7cf99, 2026-12-08. https://mimirwiki.com/it/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-security-clearance](https://mimirwiki.com/it/wiki/us-security-clearance)

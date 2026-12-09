@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cloudflare-workers](https://mimirwiki.com/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workers is a serverless compute platform by Cloudflare that executes JavaScript, TypeScript, Python, Rust, and WebAssembly across its global network using V8 isolates and the workerd runtime. Announced in 2017, it provides web standard APIs, Node.js compatibility, and storage bindings. As of 2026-11-23, Cloudflare offers Workers Free and Workers Paid starting at $5 per month.
@@ -235,3 +237,6 @@ Yes. As of 2026-11-23, Cloudflare Workers implements a subset of Node.js APIs na
 ## Cite this page
 
 Mimirwiki. "Cloudflare Workers." Version dd2857af, 2026-11-25. https://mimirwiki.com/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cloudflare-workers](https://mimirwiki.com/wiki/cloudflare-workers)

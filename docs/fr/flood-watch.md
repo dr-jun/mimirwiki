@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/flood-watch](https://mimirwiki.com/fr/wiki/flood-watch)
+
 # Veille d'inondation (Flood Watch)
 
 > Une veille d'inondation (« Be Prepared », soyez prêts) signifie que les conditions sont favorables aux inondations et que celles-ci sont possibles, mais ni certaines ni imminentes. À l'inverse, un avertissement d'inondation (« Take Action! », agissez) signifie que des inondations sont imminentes ou déjà en cours.
@@ -111,3 +113,6 @@ Les résidents doivent rester prêts en suivant les prévisions officielles du N
 ## Citer cette page
 
 Mimirwiki. "Veille d'inondation (Flood Watch)." Version 1e4d3975, 2026-11-25. https://mimirwiki.com/fr/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/flood-watch](https://mimirwiki.com/fr/wiki/flood-watch)

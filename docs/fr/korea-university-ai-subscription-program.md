@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/fr/wiki/korea-university-ai-subscription-program)
+
 # Programme sud-coréen d’abonnements groupés à l’IA pour les étudiants
 
 > Ce programme du ministère sud-coréen de l’Éducation dispose d’un budget national de 19,96 milliards de wons en 2027 (environ 20 milliards), complété par les contributions des établissements. À partir de mars 2027, les établissements participants, réunis en consortiums coordonnés par la Korea Advancing Schools Foundation, souscriront ensemble à des services payants d’IA générative pour leurs étudiants inscrits en licence, en master ou en doctorat.
@@ -122,3 +124,6 @@ Après le dépôt des candidatures et la constitution des consortiums en décemb
 ## Citer cette page
 
 Mimirwiki. "Programme sud-coréen d’abonnements groupés à l’IA pour les étudiants." Version 4a4236c3, 2026-12-07. https://mimirwiki.com/fr/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/fr/wiki/korea-university-ai-subscription-program)

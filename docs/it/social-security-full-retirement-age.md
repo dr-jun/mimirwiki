@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/social-security-full-retirement-age](https://mimirwiki.com/it/wiki/social-security-full-retirement-age)
+
 # Età Piena di Pensionamento della Previdenza Sociale (Social Security Full Retirement Age)
 
 > Ai sensi della legge federale sulla Previdenza Sociale (42 U.S.C. §416 e 20 CFR §404.409), la Full Retirement Age è aumentata gradualmente da 65 anni, per le persone nate prima del 1938, a 67 anni, per chi è nato nel 1960 o dopo. Richiedere la prestazione già a 62 anni riduce in modo permanente l'importo mensile, mentre rinviare la richiesta oltre la FRA aumenta la prestazione fino a 70 anni. Il 20 novembre 2026 è stato firmato in legge il Claiming Age Clarity Act (H.R. 5284), che impone alla Social Security Administration di sostituire, nei materiali dell'agenzia, il termine 'full retirement age' con 'standard monthly benefit age', senza modificare le età legali delle prestazioni.
@@ -119,3 +121,6 @@ Ai sensi della Sezione 2 della H.R. 5284, il Commissioner of Social Security dev
 ## Cita questa pagina
 
 Mimirwiki. "Età Piena di Pensionamento della Previdenza Sociale (Social Security Full Retirement Age)." Versione 91843cdf, 2026-11-29. https://mimirwiki.com/it/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/social-security-full-retirement-age](https://mimirwiki.com/it/wiki/social-security-full-retirement-age)

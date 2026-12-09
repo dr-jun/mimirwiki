@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/coreweave](https://mimirwiki.com/ko/wiki/coreweave)
+
 # 코어위브
 
 > 대표적인 AI 특화 '네오클라우드(neocloud)' 기업으로, 엔비디아 호퍼·블랙웰·베라 루빈 GPU 클러스터와 쿠버네티스·슬럼·CoreWeave Forge 소프트웨어를 결합해 제공한다. 2026년 3분기(9월 30일 종료) 매출 37억 달러(전년 대비 168% 증가), 조정 영업이익 3억 7,900만 달러, 매출 수주잔고 약 1,330억 달러, 가동 전력 1.7기가와트 초과를 기록했다. 대규모 설비 투자는 담보 대출, 고객 선수금, 영업현금흐름을 결합해 조달한다.
@@ -112,3 +114,6 @@ AI 모델 학습과 추론에 특화된 대규모 엔비디아 GPU 데이터센�
 ## 이 문서 인용하기
 
 Mimirwiki. "코어위브." 버전 369f1dbe, 2026-12-07. https://mimirwiki.com/ko/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/coreweave](https://mimirwiki.com/ko/wiki/coreweave)

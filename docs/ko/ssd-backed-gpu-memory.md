@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ko/wiki/ssd-backed-gpu-memory)
+
 # SSD 기반 GPU 메모리 확장 (SSD-backed GPU Memory Expansion)
 
 > SSD 기반 GPU 메모리 확장은 고속 NVMe SSD와 세밀한 데이터 접근 소프트웨어를 결합해 HBM 용량 한계 너머의 대용량 데이터를 GPU가 다루도록 돕는 방식이다. 2026년 11월 키옥시아와 엔비디아는 GB200 NVL72 랙, 7.68TB XD8 SSD 144개(원시 용량 약 1.1PB), SCADA 소프트웨어로 2조 벡터 처리 개념검증을 발표했다.
@@ -121,3 +123,6 @@ Scaled Accelerated Data Access의 약자로, GPU가 NVMe SSD에서 512바이트 
 ## 이 문서 인용하기
 
 Mimirwiki. "SSD 기반 GPU 메모리 확장 (SSD-backed GPU Memory Expansion)." 버전 59ef3b78, 2026-11-28. https://mimirwiki.com/ko/wiki/ssd-backed-gpu-memory
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ko/wiki/ssd-backed-gpu-memory)

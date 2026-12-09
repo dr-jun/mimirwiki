@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/detroit-pistons
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/detroit-pistons](https://mimirwiki.com/hi/wiki/detroit-pistons)
+
 # डेट्रॉइट पिस्टन्स (Detroit Pistons)
 
 > डेट्रॉइट पिस्टन्स (Detroit Pistons) मिशिगन के डेट्रॉइट स्थित एक एनबीए टीम है, जिसके मुख्य कोच जे.बी. बिकरस्टाफ (J.B. Bickerstaff) हैं। 24 नवंबर 2026 को, केड कनिंघम (Cade Cunningham), जेलेन डुरेन (Jalen Duren) और डंकन रॉबिन्सन (Duncan Robinson) के न खेलने के बावजूद, डेट्रॉइट ने एमिरेट्स एनबीए कप ईस्ट ग्रुप A मुकाबले में ऑरलैंडो मैजिक को 104-86 से हराया। इसमें आइज़ायाह जो (Isaiah Joe) ने 21 अंक बनाए, जबकि डैनिस जेंकिन्स (Daniss Jenkins) ने 15 अंक और 10 असिस्ट दिए।
@@ -114,3 +116,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डेट्रॉइट पिस्टन्स (Detroit Pistons)." संस्करण 1e96c106, 2026-11-25. https://mimirwiki.com/hi/wiki/detroit-pistons
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/detroit-pistons](https://mimirwiki.com/hi/wiki/detroit-pistons)

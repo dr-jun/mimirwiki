@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/hi/wiki/korea-university-ai-subscription-program)
+
 # कोरियाई विश्वविद्यालयों का एआई समूह सदस्यता कार्यक्रम
 
 > कोरियाई विश्वविद्यालयों का एआई समूह सदस्यता कार्यक्रम दक्षिण कोरिया के शिक्षा मंत्रालय की 2027 की पहल है। इसके लिए राष्ट्रीय बजट में 19.96 अरब वॉन (लगभग 20 अरब वॉन) का प्रावधान है, जिसके साथ विश्वविद्यालय भी समपूरक अंशदान देंगे। कोरिया एडवांसिंग स्कूल्स फ़ाउंडेशन के समन्वय में विश्वविद्यालय संघ मार्च 2027 से नामांकित स्नातक और स्नातकोत्तर छात्रों के लिए सशुल्क जनरेटिव एआई सेवाओं के संयुक्त अनुबंध करेंगे।
@@ -122,3 +124,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरियाई विश्वविद्यालयों का एआई समूह सदस्यता कार्यक्रम." संस्करण aa3cd082, 2026-12-07. https://mimirwiki.com/hi/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/hi/wiki/korea-university-ai-subscription-program)

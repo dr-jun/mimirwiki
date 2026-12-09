@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/spotify-wrapped
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/spotify-wrapped](https://mimirwiki.com/ar/wiki/spotify-wrapped)
+
 # Spotify Wrapped
 
 > يقدم Spotify Wrapped في نهاية كل عام ملخصا تفاعليا بنمط القصص داخل التطبيق، وقائمة تشغيل مخصصة بعنوان «Your Top Songs»، وتصنيفات عالمية تحريرية. وبعد نشر دليل الاستعداد في 5 نوفمبر 2026 وإعلان تشويقي في 30 نوفمبر، نشرت سبوتيفاي صفحات منتج ودعم Wrapped 2026 بحلول 2 ديسمبر 2026، موضحة أن إصدار 2026 يغطي نشاط الاستماع من 1 يناير إلى 15 نوفمبر 2026. وتجمع الملخصات الفردية استماع حساب واحد (باستثناء المقاطع المستبعدة من ملف الذوق الخاص بالمستخدم)، بينما تقيس القوائم العالمية النشاط عبر المنصة بأكملها.
@@ -125,3 +127,6 @@ Spotify Wrapped هي الحملة السنوية لنهاية العام من س
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Spotify Wrapped." الإصدار 04dbb97d, 2026-12-02. https://mimirwiki.com/ar/wiki/spotify-wrapped
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/spotify-wrapped](https://mimirwiki.com/ar/wiki/spotify-wrapped)

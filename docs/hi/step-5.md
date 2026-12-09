@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/step-5](https://mimirwiki.com/hi/wiki/step-5)
+
 # Step 5
 
 > Step 5 कोडिंग, एजेंट-आधारित कार्यप्रवाहों और लंबे संदर्भ के विश्लेषण के लिए StepFun का प्रमुख बहुमाध्यमीय तर्क मॉडल है। API में `step-5` नाम से उपलब्ध यह मॉडल पाठ, चित्र और वीडियो इनपुट लेता है। इसकी संदर्भ विंडो 10 लाख टोकन की है और आउटपुट सीमा 64 हज़ार टोकन है। प्रति 10 लाख टोकन इनपुट की दर $1.00 है (कैश में मिलने पर $0.10) और आउटपुट की दर $2.70 है। Artificial Analysis के Intelligence Index में Step 5 ने 40 अंक और 112 टोकन प्रति सेकंड की गति दर्ज की, जबकि Preview के लिए ये आँकड़े 29 अंक और 78 टोकन प्रति सेकंड थे।
@@ -122,3 +124,6 @@ API पर उपलब्धता और मॉडल वेट्स का �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Step 5." संस्करण bc9c6523, 2026-12-03. https://mimirwiki.com/hi/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/step-5](https://mimirwiki.com/hi/wiki/step-5)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oauth
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/oauth](https://mimirwiki.com/ru/wiki/oauth)
+
 # OAuth
 
 > OAuth позволяет приложению обращаться к HTTP-ресурсам по токену доступа, выданному сервером авторизации, без получения учётных данных владельца ресурса. IETF опубликовала OAuth 2.0 в RFC 6749 в октябре 2012 года и обновила его в RFC 9700 в январе 2025 года. OAuth используется в OpenID Connect и для авторизации в Model Context Protocol.
@@ -212,3 +214,6 @@ OpenID Connect представляет собой протокол аутент
 ## Цитировать эту страницу
 
 Mimirwiki. "OAuth." Версия f9bb505b, 2026-11-23. https://mimirwiki.com/ru/wiki/oauth
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/oauth](https://mimirwiki.com/ru/wiki/oauth)

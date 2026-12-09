@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/content-delivery-network](https://mimirwiki.com/ar/wiki/content-delivery-network)
+
 # شبكة توصيل المحتوى (Content Delivery Network)
 
 > شبكة توصيل المحتوى (CDN) مجموعة موزّعة من الخوادم تخزّن نسخاً من محتوى الويب في مواقع قريبة من المستخدمين النهائيين. تعمل الشبكة بوصفها ذاكرة تخزين مؤقت مشتركة مُدارة لـ HTTP بين العملاء وخوادم المصدر، فتخفض زمن الاستجابة وتقلل الحمل على خوادم المصدر وتحسّن التوفر. وتغطي وثائق IETF ذات الصلة تخزين HTTP المؤقت، وترويسات التحكم المستهدفة في التخزين المؤقت، وتوزيع الخدمات عبر البث الموجَّه، وربط شبكات CDN ببعضها.
@@ -192,3 +194,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شبكة توصيل المحتوى (Content Delivery Network)." الإصدار d734c43a, 2026-11-25. https://mimirwiki.com/ar/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/content-delivery-network](https://mimirwiki.com/ar/wiki/content-delivery-network)

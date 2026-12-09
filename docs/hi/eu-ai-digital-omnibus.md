@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ai-digital-omnibus
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/hi/wiki/eu-ai-digital-omnibus)
+
 # ईयू एआई डिजिटल ओम्निबस
 
 > 19 नवंबर 2025 को प्रस्तावित, जुलाई 2026 में अपनाया गया और 27 जुलाई 2026 को लागू हुआ ईयू एआई डिजिटल ओम्निबस, एसएमई (SMEs) के लिए अनुपालन राहत को स्मॉल मिड-कैप उद्यमों (SMCs) तक विस्तारित करता है, उच्च-जोखिम एआई लागू होने की तिथियों को समायोजित करता है (जैसे अनुलग्नक III नियम 2 दिसंबर 2027 से प्रारंभ), और सुरक्षा-घटक नियमों को स्पष्ट करता है। अनुच्छेद 50 पर यूरोपीय आयोग के दिशानिर्देशों में वर्णित संशोधित संक्रमणकालीन नियम के तहत, 2 अगस्त 2026 से पहले ईयू बाजार में रखे गए जनरेटिव एआई सिस्टम को अनुच्छेद 50(2) मशीन-पठनीय मार्किंग और पहचान दायित्वों का पालन करने के लिए 2 दिसंबर 2026 तक की संक्रमणकालीन अवधि दी गई।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ईयू एआई डिजिटल ओम्निबस." संस्करण 075b399c, 2026-12-02. https://mimirwiki.com/hi/wiki/eu-ai-digital-omnibus
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/hi/wiki/eu-ai-digital-omnibus)

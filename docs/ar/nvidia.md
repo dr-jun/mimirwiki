@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nvidia
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nvidia](https://mimirwiki.com/ar/wiki/nvidia)
+
 # إنفيديا (NVIDIA)
 
 > تصمّم إنفيديا (ناسداك: NVDA) وحدات معالجة الرسومات ومسرّعات الذكاء الاصطناعي وأنظمة مراكز البيانات وبرمجيات CUDA. عقب استقالة مؤسسها جنسن هوانغ في 12 نوفمبر 2026 وتعيين كوليت كريس رئيسة تنفيذية مؤقتة، أتاحت AWS وإنفيديا مثيلات EC2 القائمة على Vera Rubin لعامة العملاء في 1 ديسمبر 2026. وفي 4 ديسمبر، قدّمت إنفيديا النموذج 12b-25 للإخطار بتأخر تقريرها على النموذج 10-Q للربع المنتهي في 25 أكتوبر 2026، وأفصحت عن أوجه ضعف جوهرية في الرقابة الداخلية على التقارير المالية، موضحةً أنها لم تؤدِّ إلى أخطاء في القوائم المالية الموحدة السابقة.
@@ -168,3 +170,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إنفيديا (NVIDIA)." الإصدار 3f47e332, 2026-12-05. https://mimirwiki.com/ar/wiki/nvidia
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nvidia](https://mimirwiki.com/ar/wiki/nvidia)

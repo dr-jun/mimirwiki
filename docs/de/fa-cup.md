@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fa-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fa-cup](https://mimirwiki.com/de/wiki/fa-cup)
+
 # FA Cup
 
 > Der FA Cup ist Englands bedeutendster K.-o.-Wettbewerb im Männerfußball für Vereine aus mehreren Spielklassen. The Football Association richtet sechs Qualifikationsrunden und acht Hauptrunden aus. Vereine der Premier League und der EFL Championship steigen in der dritten Hauptrunde ein. Die 32 Begegnungen dieser Runde wurden am 7. Dezember 2026 ausgelost und sind für das Wochenende um den 9. Januar 2027 angesetzt. Das Finale der Saison 2026/27 ist für den 22. Mai 2027 im Wembley-Stadion vorgesehen.
@@ -133,3 +135,6 @@ Laut Prämientabelle der FA für 2026/27 erhalten die Sieger der dritten Hauptru
 ## Diese Seite zitieren
 
 Mimirwiki. "FA Cup." Version 1a190e98, 2026-12-08. https://mimirwiki.com/de/wiki/fa-cup
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fa-cup](https://mimirwiki.com/de/wiki/fa-cup)

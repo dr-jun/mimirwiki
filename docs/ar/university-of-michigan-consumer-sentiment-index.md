@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index)
+
 # مؤشر ثقة المستهلك لجامعة ميشيغان
 
 > مؤشر ثقة المستهلك لجامعة ميشيغان (ICS) مقياس شهري لآراء المستهلكين الأمريكيين يستند إلى مسح يجريه مركز بحوث المسوح بالجامعة، الذي يتابع اتجاهات المستهلكين منذ عام 1946. يصدر المسح شهريًا قراءات أولية ونهائية للمؤشر العام ومؤشري الأوضاع الاقتصادية الراهنة وتوقعات المستهلكين، إلى جانب توقعات التضخم. وفي 4 ديسمبر 2026، نشرت الجامعة رسمًا بيانيًا خاصًا أظهر ارتفاع الثقة في ديسمبر مع بقائها دون مستويي يناير وفبراير 2026.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤشر ثقة المستهلك لجامعة ميشيغان." الإصدار 494d36da, 2026-12-05. https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index)

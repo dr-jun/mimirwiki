@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/bel-0](https://mimirwiki.com/fr/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0 est une version de recherche préliminaire publiée par Belfort Labs le 30 novembre 2026. Elle exécute Llama 3.1 8B Instruct de Meta sur des entrées chiffrées par chiffrement entièrement homomorphe (FHE), avec un niveau de sécurité de 128 bits. Sur huit GPU NVIDIA B200, Belfort a mesuré un délai de 4,8 s avant le premier jeton et une vitesse de décodage de 1,7 jeton/s. La version est limitée à 128 jetons par requête et à 513 jetons au total, utilise une clé secrète commune (données de test uniquement) et ne fournit aucune preuve de l’exactitude du calcul.
@@ -116,3 +118,6 @@ Non. Belfort distingue la confidentialité de la vérifiabilité. Le serveur ne 
 ## Citer cette page
 
 Mimirwiki. "Bel-0." Version 6d4fd1be, 2026-12-01. https://mimirwiki.com/fr/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/bel-0](https://mimirwiki.com/fr/wiki/bel-0)

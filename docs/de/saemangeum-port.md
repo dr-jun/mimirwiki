@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/saemangeum-port](https://mimirwiki.com/de/wiki/saemangeum-port)
+
 # Hafen Saemangeum
 
 > Der Hafen Saemangeum vereint den bestehenden Hafen Gunsan und den neuen Hafen Saemangeum zu einem staatlich verwalteten Handelshafen in der südkoreanischen Provinz Jeonbuk. Am 8. Dezember 2026 billigte das südkoreanische Kabinett die Änderung der Durchführungsverordnung zum Hafengesetz, mit der der Hafen Saemangeum offiziell ausgewiesen wurde. Zwei Stückgutliegeplätze für Schiffe bis 50.000 Tonnen wurden im August 2026 fertiggestellt. Die kommerzielle Eröffnung des neuen Hafens ist für September 2027 vorgesehen.
@@ -120,3 +122,6 @@ Ja. Nach Angaben des Ministeriums für Meere und Fischerei trägt der gemeinsame
 ## Diese Seite zitieren
 
 Mimirwiki. "Hafen Saemangeum." Version eb0d75fd, 2026-12-08. https://mimirwiki.com/de/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/saemangeum-port](https://mimirwiki.com/de/wiki/saemangeum-port)

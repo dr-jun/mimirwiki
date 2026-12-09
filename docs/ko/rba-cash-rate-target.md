@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/rba-cash-rate-target](https://mimirwiki.com/ko/wiki/rba-cash-rate-target)
+
 # 호주중앙은행 목표 현금금리
 
 > 호주중앙은행 목표 현금금리는 호주중앙은행 통화정책위원회가 소비자물가 상승률 2~3%와 완전고용을 달성하기 위해 연 8회 결정하는 핵심 기준금리이다. 2026년 12월 8일 위원회는 연료·비용 압력과 광범위한 물가 상방 위험을 이유로 목표 현금금리를 연 4.85%로 만장일치 동결했다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "호주중앙은행 목표 현금금리." 버전 1419189f, 2026-12-08. https://mimirwiki.com/ko/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/rba-cash-rate-target](https://mimirwiki.com/ko/wiki/rba-cash-rate-target)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/postpartum-depression](https://mimirwiki.com/fr/wiki/postpartum-depression)
+
 # Dépression du post-partum
 
 > Le baby blues touche de nombreux parents dans les jours qui suivent l’accouchement et disparaît généralement en deux semaines. La dépression du post-partum se manifeste par des symptômes plus sévères ou plus durables, qui perturbent le quotidien et les soins au nourrisson. Les organismes de santé de Corée du Sud, des États-Unis et du Royaume-Uni décrivent le dépistage, notamment au moyen de l’échelle de dépression postnatale d’Édimbourg (EPDS), les options de psychothérapie et de traitement médicamenteux, ainsi que l’orientation vers des services publics de soutien psychologique.
@@ -120,3 +122,6 @@ La KDCA, le NCMH, l’ACOG et le NHS indiquent qu’une psychothérapie et certa
 ## Citer cette page
 
 Mimirwiki. "Dépression du post-partum." Version a822bcb4, 2026-11-29. https://mimirwiki.com/fr/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/postpartum-depression](https://mimirwiki.com/fr/wiki/postpartum-depression)

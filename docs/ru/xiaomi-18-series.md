@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xiaomi-18-series
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/xiaomi-18-series](https://mimirwiki.com/ru/wiki/xiaomi-18-series)
+
 # Серия Xiaomi 18
 
 > Xiaomi представила флагманскую серию Xiaomi 18 в конце 2026 года. Xiaomi и Leica официально анонсировали Xiaomi 18 Pro и 18 Pro Max 17 ноября. Эти модели получили 2-нм платформу Snapdragon 8 Elite Gen 6, две камеры по 200 Мп с оптикой Leica Summilux и задний экран диагональю 2,7 дюйма. Продажи в Японии начались 27 ноября. Модели также вышли на европейских рынках, включая Францию. Базовый Xiaomi 18 анонсировали 3 декабря с первоначальным выпуском в Китае. Точные розничные цены и доступность на международных рынках не подтверждены.
@@ -126,3 +128,6 @@ Xiaomi и Leica представили Xiaomi 18 Pro и 18 Pro Max 17 ноябр
 ## Цитировать эту страницу
 
 Mimirwiki. "Серия Xiaomi 18." Версия 85611e93, 2026-12-06. https://mimirwiki.com/ru/wiki/xiaomi-18-series
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/xiaomi-18-series](https://mimirwiki.com/ru/wiki/xiaomi-18-series)

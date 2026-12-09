@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/es/wiki/eu-hybrid-vehicle-safeguards)
+
 # Salvaguardias de la UE para vehículos híbridos
 
 > Las Salvaguardias de la UE para vehículos híbridos son contingentes provisionales de importación de la Unión Europea que entran en vigor el 1 de diciembre de 2026 para turismos nuevos híbridos (HEV, incluidos los híbridos suaves) e híbridos enchufables (PHEV) de todos los orígenes. China recibe un contingente de 191 780 vehículos hasta el 18 de junio de 2027 (350 000 anualizados), y las importaciones que superen los contingentes asignados están prohibidas mientras la Comisión completa su investigación.
@@ -118,3 +120,6 @@ A China se le asignan 191 780 vehículos para el periodo provisional desde el 1 
 ## Citar esta página
 
 Mimirwiki. "Salvaguardias de la UE para vehículos híbridos." Versión a56bf500, 2026-11-27. https://mimirwiki.com/es/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/es/wiki/eu-hybrid-vehicle-safeguards)

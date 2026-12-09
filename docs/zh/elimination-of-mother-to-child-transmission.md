@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/zh/wiki/elimination-of-mother-to-child-transmission)
+
 # 消除母婴传播（EMTCT）认证
 
 > 消除母婴传播（EMTCT）认证由世界卫生组织授予，确认一国通过持续开展产前保健、检测和治疗，将艾滋病病毒和梅毒的垂直传播降至公共卫生问题判定阈值以下。2026年12月1日，泛美卫生组织和联合国艾滋病规划署确认，圭亚那成为拉丁美洲和加勒比地区第16个获得该认证的国家或地区。
@@ -129,3 +131,6 @@ EMTCT 侧重消除艾滋病病毒和梅毒的母婴传播。泛美卫生组织�
 ## 引用本页
 
 Mimirwiki. "消除母婴传播（EMTCT）认证." 版本 14755ce0, 2026-12-03. https://mimirwiki.com/zh/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/zh/wiki/elimination-of-mother-to-child-transmission)

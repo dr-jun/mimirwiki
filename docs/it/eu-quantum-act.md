@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/eu-quantum-act](https://mimirwiki.com/it/wiki/eu-quantum-act)
+
 # EU Quantum Act (Atto europeo sulla tecnologia quantistica)
 
 > L'EU Quantum Act è una proposta legislativa della Commissione europea presentata il 25 novembre 2026 per trasformare la ricerca quantistica europea in prodotti industriali entro il 2030. Istituisce la Quantum Europe Framework Initiative, coordina le infrastrutture di ricerca condivise e il monitoraggio delle catene di approvvigionamento, promuove l'adozione della crittografia post-quantistica e pone le basi per il Sovereign Tech Equity Fund.
@@ -125,3 +127,6 @@ No. Alla data del 26 novembre 2026, l'EU Quantum Act è una proposta della Commi
 ## Cita questa pagina
 
 Mimirwiki. "EU Quantum Act (Atto europeo sulla tecnologia quantistica)." Versione 7fbb0535, 2026-11-26. https://mimirwiki.com/it/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/eu-quantum-act](https://mimirwiki.com/it/wiki/eu-quantum-act)

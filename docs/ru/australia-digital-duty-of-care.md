@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ru/wiki/australia-digital-duty-of-care)
+
 # Цифровая обязанность проявлять заботу в Австралии (Australia's Digital Duty of Care)
 
 > Цифровая обязанность проявлять заботу в Австралии представляет собой законодательную систему, установленную Законопроектом о поправке к Закону об онлайн-безопасности (Цифровая обязанность проявлять заботу) 2026 года, который парламент принял 25 ноября 2026 года. Она обязывает онлайн-платформы, приложения, игры и ИИ-чатботы проактивно снижать серьезный вред для пользователей. За нарушения предусмотрены штрафы до 5% глобального оборота, а переходный период составляет 12 месяцев после королевского одобрения.
@@ -117,3 +119,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Цифровая обязанность проявлять заботу в Австралии (Australia's Digital Duty of Care)." Версия fdcdae69, 2026-11-28. https://mimirwiki.com/ru/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ru/wiki/australia-digital-duty-of-care)

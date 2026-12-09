@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # 4次元滑らかなポアンカレ予想
 
 > 1982年、マイケル・H・フリードマンは、S^4 にホモトピー同値な位相4次元多様体が S^4 と同相であることを示し、位相的な4次元ポアンカレ予想を証明した。滑らかな場合の微分同相性は未解決であり、その反例はエキゾチック4次元球面と呼ばれる。2026年12月4日、OpenAIは github.com/openai/math に6本のプレプリント（family 381）と付随するLean形式化を追加し、社内のAIモデルがコバノフホモロジーと非可換モノポールを用いてエキゾチック4次元球面を構成したと主張した。独立した検証、査読、Leanで用いた公理の監査は確認されていない。
@@ -118,3 +120,6 @@ Leanが証明を型検査で受理した場合でも、形式化された定義�
 ## このページを引用する
 
 Mimirwiki. "4次元滑らかなポアンカレ予想." 版 5e844bba, 2026-12-07. https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture)

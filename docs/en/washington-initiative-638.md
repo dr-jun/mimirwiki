@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/washington-initiative-638](https://mimirwiki.com/wiki/washington-initiative-638)
+
 # Washington Initiative 638 (IL26-638)
 
 > Washington Initiative 638 (officially Initiative to the Legislature IL26-638) is a 2026 Washington state ballot measure addressing eligibility for girls' school sports, certified with the November 3, 2026 general election results on December 3, 2026. On the same day, King County Superior Court Judge Maureen McKee granted a preliminary injunction pausing implementation while litigation proceeds, preserving existing school eligibility rules. On December 4, 2026, notices of appeal were filed seeking Washington Supreme Court review.
@@ -116,3 +118,6 @@ Not as of December 5, 2026. The December 3 ruling was a temporary preliminary in
 ## Cite this page
 
 Mimirwiki. "Washington Initiative 638 (IL26-638)." Version 8c56c8a1, 2026-12-05. https://mimirwiki.com/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/wiki/washington-initiative-638](https://mimirwiki.com/wiki/washington-initiative-638)

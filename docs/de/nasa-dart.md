@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasa-dart
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/nasa-dart](https://mimirwiki.com/de/wiki/nasa-dart)
+
 # NASA DART
 
 > DART schlug am 26. September 2022 auf dem 151 Meter großen Mond Dimorphos (der den 730 Meter großen Asteroiden Didymos umkreist) ein und verkürzte dessen Umlaufzeit um Didymos um 33 Minuten. Im März 2026 berichtete die NASA über Forschungsergebnisse, wonach der Einschlag auch die 770-tägige Umlaufbahn des Doppelasteroiden um die Sonne um den Bruchteil einer Sekunde verschob, die erste messbare menschliche Veränderung der Sonnenumlaufbahn eines Himmelskörpers. Vier Jahre später traf die ESA-Raumsonde Hera ein und enthüllte Ende November und Anfang Dezember 2026 (mit Veröffentlichungen von NASA APOD und JAXA TIRI) einen stadiongroßen Krater, der eine Seite von Dimorphos abflacht, ein chaotisches Taumeln sowie Hunderte umlaufender Felsbrocken.
@@ -124,3 +126,6 @@ Nein. Die NASA wählte das Doppelsystem Didymos-Dimorphos als sicheres Testziel 
 ## Diese Seite zitieren
 
 Mimirwiki. "NASA DART." Version 3cd1ef78, 2026-12-02. https://mimirwiki.com/de/wiki/nasa-dart
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/nasa-dart](https://mimirwiki.com/de/wiki/nasa-dart)

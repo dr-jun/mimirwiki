@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ru/wiki/korea-research-institute-spin-offs)
+
 # Компании при исследовательских институтах Южной Кореи
 
 > Компании при исследовательских институтах Южной Кореи регистрируются в специальных зонах исследований и разработок в соответствии со статьёй 9-3 Специального закона о развитии таких зон. Для коммерциализации технологий государственного сектора не менее 10 % капитала компании принадлежит государственному исследовательскому институту или университету. На конец ноября 2026 года в 19 зонах страны действовало 1 389 таких компаний.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Компании при исследовательских институтах Южной Кореи." Версия f6ad3477, 2026-12-07. https://mimirwiki.com/ru/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/ru/wiki/korea-research-institute-spin-offs)

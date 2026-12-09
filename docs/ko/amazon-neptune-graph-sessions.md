@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ko/wiki/amazon-neptune-graph-sessions)
+
 # 아마존 넵튠 그래프 세션
 
 > 아마존 넵튠 그래프 세션은 2026년 11월 27일 AWS가 정식 출시한 Amazon Neptune Analytics의 스케일 투 제로(scale-to-zero) 그래프 컴퓨팅 모드이다. 4 또는 8 s-NCU로 시작해 최대 2배 메모리 여유를 제공하며, 15분 유휴 시 자동 정지되고 다음 쿼리 도착 시 20초 미만 내에 데이터 유지 상태로 자동 재개된다.
@@ -127,3 +129,6 @@ AWS 공식 문서는 아마존 넵튠 그래프 세션과 프로비저닝 그래
 ## 이 문서 인용하기
 
 Mimirwiki. "아마존 넵튠 그래프 세션." 버전 001b4d2e, 2026-11-30. https://mimirwiki.com/ko/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ko/wiki/amazon-neptune-graph-sessions)

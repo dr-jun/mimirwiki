@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-simbi
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/mfds-simbi](https://mimirwiki.com/wiki/mfds-simbi)
+
 # MFDS SIMBI
 
 > Officially launched on December 2, 2026, MFDS SIMBI was built under a KRW 22.3 billion multi-year program (2026 to 2028) to assist regulatory reviewers and pharmaceutical companies. For reviewers, SIMBI summarizes and translates submissions, searches and compares prior approval records, and drafts review reports under Good Review Practice (GRP) standards, while human specialists retain final scientific judgment. For applicants, it offers pre-submission AI self-checks, regulatory search, and DMF change alerts. Initial rollout covers quality and equivalence reviews for new and generic drugs, with expansion across all drug review areas planned by 2028.
@@ -123,3 +125,6 @@ MFDS allocated a total of KRW 22.3 billion from 2026 through 2028 for the Pharma
 ## Cite this page
 
 Mimirwiki. "MFDS SIMBI." Version da3fd9e5, 2026-12-02. https://mimirwiki.com/wiki/mfds-simbi
+---
+
+Canonical page: [https://mimirwiki.com/wiki/mfds-simbi](https://mimirwiki.com/wiki/mfds-simbi)

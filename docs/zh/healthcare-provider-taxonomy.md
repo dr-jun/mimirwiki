@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/zh/wiki/healthcare-provider-taxonomy)
+
 # 医疗服务提供者分类代码集
 
 > 医疗服务提供者分类代码集由美国全国统一理赔委员会（NUCC）维护，采用 10 位字母数字代码，分为大类、类别和专业领域三个层级。医疗服务提供者通过 NPPES 申请全国医疗服务提供者标识符（NPI）时须选择分类代码。代码集每年 1 月和 7 月更新，分别于 4 月 1 日和 10 月 1 日生效。现行版本为 26.1 版（2026 年 7 月 1 日发布）。
@@ -123,3 +125,6 @@ NUCC 每年在 1 月和 7 月发布两次更新。根据 CMS 的说明，两次�
 ## 引用本页
 
 Mimirwiki. "医疗服务提供者分类代码集." 版本 c074b264, 2026-12-04. https://mimirwiki.com/zh/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/zh/wiki/healthcare-provider-taxonomy)

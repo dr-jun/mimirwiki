@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/hi/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # यूरोपीय संघ का बहुवर्षीय वित्तीय ढाँचा 2028-2034
 
 > यूरोपीय आयोग ने 2021-2027 के दीर्घकालिक बजट के बाद लागू होने वाले 2028-2034 के एमएफएफ का प्रस्ताव 16 जुलाई 2025 को प्रस्तुत किया (COM(2025) 571 final)। इसे अपनाने के लिए परिषद में यूरोपीय संघ के सदस्य देशों की सर्वसम्मति और यूरोपीय संसद की सहमति आवश्यक है। 26 से 27 नवंबर 2026 की विशेष यूरोपीय परिषद बैठक के बाद आयोग की अध्यक्ष उर्सुला फ़ॉन डेयर लाएन ने संघ के नए स्वयं के राजस्व स्रोतों पर प्रगति और डिजिटल सेवा कर के लिए व्यापक समर्थन की जानकारी दी। उन्होंने कहा कि अंतिम समझौते से पहले अभी काफी काम बाकी है।
@@ -117,3 +119,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ का बहुवर्षीय वित्तीय ढाँचा 2028-2034." संस्करण 34d2a1a1, 2026-11-29. https://mimirwiki.com/hi/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/hi/wiki/eu-multiannual-financial-framework-2028-2034)

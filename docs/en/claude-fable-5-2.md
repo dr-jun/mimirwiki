@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-fable-5-2
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/claude-fable-5-2](https://mimirwiki.com/wiki/claude-fable-5-2)
+
 # Claude Fable 5.2
 
 > Released on November 9, 2026, Claude Fable 5.2 (`claude-fable-5-2`) is Anthropic's general-availability frontier reasoning and coding model, sharing its underlying weights with the vetted-access Claude Mythos 5.2 configuration while enforcing strict cybersecurity and biological safeguards. It supports a 1M-token context window, 128K max output tokens, a June 2026 knowledge cutoff, and standard pricing of $8/$40 per million input/output tokens ($16/$80 in 2.5x fast mode), achieving 49.1% on FrontierCode 2.0 (Xhigh effort), 69.9% on FrontierSWE v2, and 93.0% on SWE-bench Pro.
@@ -180,3 +182,6 @@ Claude Fable 5.2 supports a 1,000,000-token context window (roughly 555,000 word
 ## Cite this page
 
 Mimirwiki. "Claude Fable 5.2." Version 1016355e, 2026-11-23. https://mimirwiki.com/wiki/claude-fable-5-2
+---
+
+Canonical page: [https://mimirwiki.com/wiki/claude-fable-5-2](https://mimirwiki.com/wiki/claude-fable-5-2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/legged-robots](https://mimirwiki.com/hi/wiki/legged-robots)
+
 # पैरों वाले रोबोट (Legged Robots)
 
 > पैरों वाले रोबोट जोड़दार पैरों से चलने वाले मोबाइल रोबोट हैं, जिनमें द्विपाद ह्यूमनॉइड, चतुष्पाद और पहिया-पैर हाइब्रिड शामिल हैं। 30 नवंबर 2026 को चीन के MOFCOM और सीमा शुल्क ने घोषणा संख्या 63 (29 दिसंबर 2026 से प्रभावी) जारी कर उच्च-स्तरीय लेग्ड व व्हील-लेग्ड रोबोट (2B905.a), उच्च-टॉर्क एकीकृत जोड़ों (2B905.b) और विशिष्ट सॉफ्टवेयर व प्रौद्योगिकियों (2D905, 2E905) पर दोहरे उपयोग निर्यात नियंत्रण लागू किए, जबकि गैर-पुनर्गठनीय एक- या दो-पैर वाले रोबोट को 2B905.a से छूट दी।
@@ -118,3 +120,6 @@ MOFCOM और सीमा शुल्क घोषणा संख्या 63
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "पैरों वाले रोबोट (Legged Robots)." संस्करण 9ba32ea3, 2026-12-01. https://mimirwiki.com/hi/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/legged-robots](https://mimirwiki.com/hi/wiki/legged-robots)

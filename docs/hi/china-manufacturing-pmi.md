@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/china-manufacturing-pmi](https://mimirwiki.com/hi/wiki/china-manufacturing-pmi)
+
 # चीन विनिर्माण पीएमआई (China Manufacturing PMI)
 
 > राष्ट्रीय सांख्यिकी ब्यूरो (NBS) और CFLP द्वारा मासिक रूप से संकलित चीन का आधिकारिक विनिर्माण PMI 50.0% की विस्तार-संकुचन सीमा के आसपास पांच उप-सूचकांकों को एकत्रित करता है। नवंबर 2026 (30 नवंबर और 1 दिसंबर 2026 को जारी) के लिए, मुख्य PMI अक्टूबर के 49.3% से 0.1 प्रतिशत अंक बढ़कर 49.4% पर पहुंच गया और उत्पादन के 50.5% तक सुधरने तथा समग्र PMI आउटपुट सूचकांक के 50.0% पर पहुंचने के बावजूद 50 से नीचे रहा।
@@ -120,3 +122,6 @@ NBS के मुख्य सांख्यिकीविद् की 30 न
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "चीन विनिर्माण पीएमआई (China Manufacturing PMI)." संस्करण 764d89c9, 2026-12-01. https://mimirwiki.com/hi/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/china-manufacturing-pmi](https://mimirwiki.com/hi/wiki/china-manufacturing-pmi)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/luhn-algorithm](https://mimirwiki.com/ja/wiki/luhn-algorithm)
+
 # Luhnアルゴリズム
 
 > Luhnアルゴリズムは、数字からなる識別番号の入力誤りを検出する、10を法とするチェックディジット方式である。IBMのハンス・ペーター・ルーンが特許を出願した（US2950048A、1954年7月20日出願、1960年8月23日付与）。右から1桁おきに数字を2倍し、得られた各桁の数字を合計して、総和が10で割り切れるかを確認する。決済カードのPAN、携帯端末のIMEI、米国の医療提供者識別番号（NPI）に用いられ、確認できるのは形式上の妥当性に限られる。
@@ -121,3 +123,6 @@ CMSは、9桁の本体の先頭に接頭番号80840（医療用途と米国を�
 ## このページを引用する
 
 Mimirwiki. "Luhnアルゴリズム." 版 0db69535, 2026-12-04. https://mimirwiki.com/ja/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/luhn-algorithm](https://mimirwiki.com/ja/wiki/luhn-algorithm)

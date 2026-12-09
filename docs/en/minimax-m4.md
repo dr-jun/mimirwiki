@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/minimax-m4](https://mimirwiki.com/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4 is a natively multimodal Mixture-of-Experts (MoE) flagship model unveiled by MiniMax on December 3, 2026. It uses 2.74 trillion total parameters with 66 billion active parameters per token and a 1-million-token context window, engineered to run across heterogeneous chip ecosystems under compute constraints. As of December 6, 2026, it is accessible via the MiniMax API ($0.80 input / $3.10 output per million tokens), M Plan, and MiniMax Code, with open weights announced as forthcoming.
@@ -120,3 +122,6 @@ No. Reported scores across 30 evaluations come from MiniMax's own technical repo
 ## Cite this page
 
 Mimirwiki. "MiniMax M4." Version 1b374871, 2026-12-06. https://mimirwiki.com/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/wiki/minimax-m4](https://mimirwiki.com/wiki/minimax-m4)

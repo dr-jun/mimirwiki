@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/playstation-plus](https://mimirwiki.com/ko/wiki/playstation-plus)
+
 # PlayStation Plus
 
 > PlayStation Plus는 Essential, Extra, Premium 3단계로 구성된 소니의 게임 구독 서비스다. 2026년 12월 월간 게임은 Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker로 2026년 12월 1일부터 2027년 1월 4일까지 받을 수 있으며, 11월 월간 게임은 11월 30일까지 제공된다.
@@ -113,3 +115,6 @@ Essential은 온라인 멀티플레이·월간 게임·100GB 클라우드 저장
 ## 이 문서 인용하기
 
 Mimirwiki. "PlayStation Plus." 버전 14b4ec75, 2026-11-25. https://mimirwiki.com/ko/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/playstation-plus](https://mimirwiki.com/ko/wiki/playstation-plus)

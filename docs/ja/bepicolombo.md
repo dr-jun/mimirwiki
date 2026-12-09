@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/bepicolombo](https://mimirwiki.com/ja/wiki/bepicolombo)
+
 # ベピコロンボ
 
 > ベピコロンボは、約8年間の巡航を経て2026-11-21 UTCに水星周回軌道へ入った、ESAとJAXAの共同ミッションである。ESAのMPOは水星そのものを、JAXAのMioは水星の磁気圏を調査する。軌道投入時にスラスタの噴射が早期に終了したが、両探査機は健全な状態にあり、Mioの分離は2026-12-10 JSTに予定どおり行われる見込みである。
@@ -110,3 +112,6 @@ JAXA ISASは2026年11月26日、Mioの分離が2026年12月10日 JSTに予定ど
 ## このページを引用する
 
 Mimirwiki. "ベピコロンボ." 版 f59554ec, 2026-11-26. https://mimirwiki.com/ja/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/bepicolombo](https://mimirwiki.com/ja/wiki/bepicolombo)

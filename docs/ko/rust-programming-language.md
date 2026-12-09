@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/rust-programming-language](https://mimirwiki.com/ko/wiki/rust-programming-language)
+
 # 러스트 (Rust 프로그래밍 언어)
 
 > 2026년 11월 12일 러스트 릴리스 팀은 6주 주기의 릴리스 트레인에 따라 기념비적인 Rust 1.100.0 정식(Stable) 버전을 출시했다. Rust 1.100.0은 10년간 5차례의 시도 끝에 네버 타입(Never type, !)을 모든 타입 위치에서 완전히 안정화하여 core::convert::Infallible을 !의 타입 별칭으로 통합하고 전 에디션의 폴백(fallback)을 !로 일원화했으며, 커스텀 할당자 트레이트(std::alloc::Allocator), core::mem::DropGuard, core::mem::conjure_zst, 그리고 카고(Cargo)의 미사용 의존성 린트([lints.cargo])와 공급망 보안용 의존성 쿨다운(global-min-publish-age) 기능을 정식 도입했다.
@@ -136,3 +138,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "러스트 (Rust 프로그래밍 언어)." 버전 1a6792fc, 2026-11-24. https://mimirwiki.com/ko/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/rust-programming-language](https://mimirwiki.com/ko/wiki/rust-programming-language)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pga-tour
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/pga-tour](https://mimirwiki.com/ja/wiki/pga-tour)
+
 # PGA TOUR
 
 > PGA TOURは、米国における男子プロゴルフトーナメントの主要な主催団体であり、RSMクラシックで行われるFedExCupフォールで締めくくられる最終FedExCup順位によって翌シーズンの出場資格を決定する。2026年1月の復帰メンバープログラムにより、ブルックス・ケプカの2026年の最終順位を含め、復帰選手の最終順位が他のメンバーの2027年の資格を奪わないと定められている。
@@ -118,3 +120,6 @@ RSMクラシックで確定したFedExCupフォールの順位が、2027年の�
 ## このページを引用する
 
 Mimirwiki. "PGA TOUR." 版 d7ca7bee, 2026-11-27. https://mimirwiki.com/ja/wiki/pga-tour
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/pga-tour](https://mimirwiki.com/ja/wiki/pga-tour)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ja/wiki/macys-thanksgiving-day-parade)
+
 # メイシーズ感謝祭パレード（Macy's Thanksgiving Day Parade）
 
 > メイシーズ感謝祭パレードは、1924年からメイシーズが主催するニューヨーク市の年次パレードで、NBC、Telemundo、Peacockで放送されています。強風と暴風雨の警報を受けて、メイシーズとニューヨーク市当局は第100回大会を、11月26日（木）から2026年11月28日（土）午前8時30分（米国東部時間）へ延期しました。
@@ -121,3 +123,6 @@ NBCUniversalによると、2025年に行われた第99回パレードの放送�
 ## このページを引用する
 
 Mimirwiki. "メイシーズ感謝祭パレード（Macy's Thanksgiving Day Parade）." 版 cb2e7fc1, 2026-11-27. https://mimirwiki.com/ja/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ja/wiki/macys-thanksgiving-day-parade)

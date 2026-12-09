@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/samsung-electronics-dividends](https://mimirwiki.com/it/wiki/samsung-electronics-dividends)
+
 # Dividendi di Samsung Electronics
 
 > I dividendi di Samsung Electronics sono distribuzioni trimestrali e straordinarie in contanti corrisposte agli azionisti ordinari e privilegiati nell'ambito della politica di remunerazione 2024-2026. Per il terzo trimestre 2026, il consiglio ha deliberato il 29 ottobre 2026 di pagare 4.601 won per azione il 27 novembre 2026, agli azionisti iscritti alla data del 30 settembre 2026.
@@ -119,3 +121,6 @@ Samsung Electronics restituisce agli azionisti il 50% del proprio flusso di cass
 ## Cita questa pagina
 
 Mimirwiki. "Dividendi di Samsung Electronics." Versione c99b2aa1, 2026-11-28. https://mimirwiki.com/it/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/samsung-electronics-dividends](https://mimirwiki.com/it/wiki/samsung-electronics-dividends)

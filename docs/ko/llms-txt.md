@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llms-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/llms-txt](https://mimirwiki.com/ko/wiki/llms-txt)
+
 # llms.txt
 
 > llms.txt는 보통 /llms.txt 경로에 두는 마크다운 파일로, AI 에이전트에게 웹사이트의 간략한 개요와 주요 페이지의 마크다운 버전 링크를 제공하자는 웹 관례 제안이다. 제러미 하워드가 2024년 9월 3일 제안을 공개했고 2026년 8월 버전 2를 냈다. 커뮤니티 제안이며 파일 게시는 선택 사항이다.
@@ -171,3 +173,6 @@ RFC 9309로 규정된 robots.txt는 크롤러에게 사이트에 대한 어떤 �
 ## 이 문서 인용하기
 
 Mimirwiki. "llms.txt." 버전 d2d68766, 2026-11-21. https://mimirwiki.com/ko/wiki/llms-txt
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/llms-txt](https://mimirwiki.com/ko/wiki/llms-txt)

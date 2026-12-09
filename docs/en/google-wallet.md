@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/google-wallet](https://mimirwiki.com/wiki/google-wallet)
+
 # Google Wallet
 
 > On iPhone (launched in the U.S. on 2026-11-17), Google Wallet stores boarding passes, event tickets, loyalty and gym cards, receipts, package tracking from Gmail, and saved payment cards for online Google Pay checkout, but does not support in-store tap-to-pay.
@@ -108,3 +110,6 @@ According to Google Wallet Help, Android users must set up a screen lock and ver
 ## Cite this page
 
 Mimirwiki. "Google Wallet." Version 5e4a85a3, 2026-11-26. https://mimirwiki.com/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/wiki/google-wallet](https://mimirwiki.com/wiki/google-wallet)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kiro
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/kiro](https://mimirwiki.com/ja/wiki/kiro)
+
 # Kiro
 
 > Kiroは、IDE、VS Code、CLI、Web、モバイル、Kiro CrewにわたるAWSのエージェント型AIソフトウェア開発スイートである。2026年11月30日および12月1日に、AWSは共有メモリとユーザーごとの帰属記録を備えたチーム向けワークスペースであるShared Kiro Crew、クロスデバイスメモリ同期、Kiro Governance Language（KGL）ポリシーとOpenTelemetryメトリクスを備えた一般提供のエンタープライズ管理機能を発表した。
@@ -126,3 +128,6 @@ Shared Kiro Crewでは、チームメンバーが個人のエージェントセ�
 ## このページを引用する
 
 Mimirwiki. "Kiro." 版 6eab96f9, 2026-12-01. https://mimirwiki.com/ja/wiki/kiro
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/kiro](https://mimirwiki.com/ja/wiki/kiro)

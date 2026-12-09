@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/fda-baa-program](https://mimirwiki.com/ar/wiki/fda-baa-program)
+
 # الإعلان العام لإدارة الغذاء والدواء الأمريكية
 
 > يتيح الإعلان العام لإدارة الغذاء والدواء الأمريكية إرساء عقود بحث وتطوير تنافسية على شركات وجامعات ومؤسسات بحثية خارجية لإجراء أبحاث أساسية وتطبيقية في العلوم التنظيمية، بعد مراجعة الأقران أو المراجعة العلمية بموجب المادة 35.016 من لائحة المشتريات الفيدرالية. وحددت الإدارة يوم 8 ديسمبر 2026، الساعة 1:00 بعد الظهر بالتوقيت الشرقي القياسي، موعدًا للقاء التعريفي بإعلان السنة المالية 2027 لعرض أولويات مراكزها البحثية وإجراءات التقدم للحصول على العقود.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الإعلان العام لإدارة الغذاء والدواء الأمريكية." الإصدار 94a28c22, 2026-12-08. https://mimirwiki.com/ar/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/fda-baa-program](https://mimirwiki.com/ar/wiki/fda-baa-program)

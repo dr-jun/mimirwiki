@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/minimax-m4](https://mimirwiki.com/ko/wiki/minimax-m4)
+
 # 미니맥스 M4 (MiniMax M4)
 
 > 미니맥스 M4는 미니맥스가 2026년 12월 3일 공개한 플래그십 멀티모달 혼합전문가(MoE) 모델이다. 총 2조 7,400억 매개변수 중 토큰당 660억 개를 활성화하고 100만 토큰 문맥을 지원하며, 연산 제약 환경에서 이종 칩 생태계에 맞춰 설계됐다. 2026년 12월 6일 기준 MiniMax API(100만 토큰당 입력 0.80달러·출력 3.10달러), M Plan, MiniMax Code로 이용할 수 있으며 모델 가중치 공개는 예정 상태이다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미니맥스 M4 (MiniMax M4)." 버전 0aca20f6, 2026-12-06. https://mimirwiki.com/ko/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/minimax-m4](https://mimirwiki.com/ko/wiki/minimax-m4)

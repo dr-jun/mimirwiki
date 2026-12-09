@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/flung-8b](https://mimirwiki.com/ja/wiki/flung-8b)
+
 # FLUNG 8B
 
 > FLUNG 8Bは、Black Forest Labsが約1兆トークンのオープンソースのテキストでゼロから学習させ、2026年12月3日にCC BY-NC 4.0で公開した、重みが公開されている言語フローモデルである。自己回帰モデルは順伝播1回につき1トークンを出力するが、FLUNG 8Bは128トークンのブロック内で並列にノイズを除去し、開発元のベンチマークでは順伝播1回あたり2〜4トークン、早期停止を用いると最大6.5トークンを生成した。
@@ -117,3 +119,6 @@ Black Forest Labsは2026年12月3日から4日にかけて、FLUNG 8Bの重み�
 ## このページを引用する
 
 Mimirwiki. "FLUNG 8B." 版 62e92821, 2026-12-08. https://mimirwiki.com/ja/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/flung-8b](https://mimirwiki.com/ja/wiki/flung-8b)

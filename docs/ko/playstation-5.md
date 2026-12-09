@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/playstation-5](https://mimirwiki.com/ko/wiki/playstation-5)
+
 # 플레이스테이션 5 (PlayStation 5)
 
 > 플레이스테이션 5(PS5)는 디스크·디지털 에디션과 PS5 프로로 구성된 소니의 가정용 게임기 플랫폼이다. 2026년 11월 16일 시작된 블랙프라이데이 공식 행사는 게임·듀얼센스 컨트롤러·오디오 주변기기·PS Plus에 집중되었으며, 신품 단독 본체의 공식 정가 할인은 확인되지 않았다.
@@ -119,3 +121,6 @@ PlayStation.Blog(11월 3일 공지, 11월 18일 갱신)에 따르면 2026년 11�
 ## 이 문서 인용하기
 
 Mimirwiki. "플레이스테이션 5 (PlayStation 5)." 버전 4846b7ef, 2026-11-28. https://mimirwiki.com/ko/wiki/playstation-5
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/playstation-5](https://mimirwiki.com/ko/wiki/playstation-5)

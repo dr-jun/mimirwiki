@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/mflusiva](https://mimirwiki.com/ru/wiki/mflusiva)
+
 # MFLUSIVA
 
 > MFLUSIVA (mRNA-1010) представляет собой сезонную мРНК-вакцину против гриппа компании ModernaTX, Inc., одобренную FDA США 5 августа 2026 года для взрослых в возрасте 50 лет и старше. Одна внутримышечная доза объёмом 0,38 мл содержит 37,5 мкг мРНК, кодирующих три гликопротеина гемагглютинина вирусов гриппа. Для взрослых в возрасте 65 лет и старше вакцина получила ускоренное одобрение на основании данных об иммунном ответе. Для сохранения одобрения требуется подтверждающее исследование.
@@ -125,3 +127,6 @@ FDA США одобрило MFLUSIVA для активной иммунизац�
 ## Цитировать эту страницу
 
 Mimirwiki. "MFLUSIVA." Версия f87fe8c9, 2026-12-07. https://mimirwiki.com/ru/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/mflusiva](https://mimirwiki.com/ru/wiki/mflusiva)

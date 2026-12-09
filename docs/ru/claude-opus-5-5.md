@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-opus-5-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/claude-opus-5-5](https://mimirwiki.com/ru/wiki/claude-opus-5-5)
+
 # Claude Opus 5.5
 
 > Claude Opus 5.5 (API ID: claude-opus-5-5) - модель семейства Claude 5.5, выпущенная Anthropic 22 сентября 2026 года. Поддерживает текстовые и графические входные данные, текстовые выходные данные, контекстное окно в 1 миллион токенов и до 128 000 выходных токенов. В ноябре 2026 года предварительное исследование на задачах отладки nanoGPT зафиксировало рост числа ходов модели на 19% при изменённой постановке задачи. Это отличается от ограничений частоты запросов API.
@@ -115,3 +117,6 @@ Anthropic предоставляет документацию по управл�
 ## Цитировать эту страницу
 
 Mimirwiki. "Claude Opus 5.5." Версия b66a9f93, 2026-11-29. https://mimirwiki.com/ru/wiki/claude-opus-5-5
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/claude-opus-5-5](https://mimirwiki.com/ru/wiki/claude-opus-5-5)

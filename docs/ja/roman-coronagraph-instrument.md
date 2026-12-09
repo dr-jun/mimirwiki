@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ja/wiki/roman-coronagraph-instrument)
+
 # ローマン・コロナグラフ装置
 
 > 広域の深宇宙探査を担う主装置の広視野観測装置（WFI）に対し、ローマン・コロナグラフ装置は、光学マスクと波面制御（「ダークホール形成」）で近傍の恒星の光を抑える。2026年12月7日、NASAとJPLは初の恒星光抑制実証を公開し、南半球から見える明るい恒星、りゅうこつ座ベータ星の光を99.9999％超遮断したことを示した。この試験は、ローマンや将来の観測施設で、より古く、低温で暗い太陽系外惑星を直接撮像するために必要な高コントラスト撮像技術を実証した。
@@ -114,3 +116,6 @@ NASAのジェット推進研究所（JPL）が開発・管理を担い、Caltech
 ## このページを引用する
 
 Mimirwiki. "ローマン・コロナグラフ装置." 版 31eec99d, 2026-12-09. https://mimirwiki.com/ja/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/roman-coronagraph-instrument](https://mimirwiki.com/ja/wiki/roman-coronagraph-instrument)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/wiki/eu-pharmaceutical-legislation)
+
 # EU Pharmaceutical Legislation Package (2026)
 
 > The EU Pharmaceutical Legislation Package, comprising Regulation (EU) 2026/2648 and Directive (EU) 2026/2649, was published in the Official Journal of the European Union on December 3, 2026 as the largest reform of EU human medicines law in more than two decades. The package enters into force on December 23, 2026 and generally enters into application in December 2028 after a 24-month transition, with staggered dates for specific provisions clarified by the EMA on December 4, 2026.
@@ -121,3 +123,6 @@ No. As of December 5, 2026, individual EU member states must still transpose Dir
 ## Cite this page
 
 Mimirwiki. "EU Pharmaceutical Legislation Package (2026)." Version 0bc57b83, 2026-12-05. https://mimirwiki.com/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/wiki/eu-pharmaceutical-legislation)

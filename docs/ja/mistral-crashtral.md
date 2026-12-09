@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mistral-crashtral
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mistral-crashtral](https://mimirwiki.com/ja/wiki/mistral-crashtral)
+
 # Mistral Crash Dynamics（Crashtral）
 
 > Mistral Crash Dynamics（通称Crashtral）は、Mistral AI初の物理基盤モデルで、TimestralやClipstralとともに特化型モデル群「Forged models」に属する。2026年12月3日に早期プレビューとして発表され、関連論文はarXiv（2612.04257v1）で公開された。前面衝突時の車両全体の構造変形の時間推移を数秒で予測し、学習した衝突時の物理挙動を異なる車両にも適用できる。モデルの重みは2027年1月にHugging Faceで公開予定である。
@@ -121,3 +123,6 @@ arXiv:2612.04257v1によると、Crashtralは、車両のメッシュ要素、�
 ## このページを引用する
 
 Mimirwiki. "Mistral Crash Dynamics（Crashtral）." 版 6b47ae48, 2026-12-04. https://mimirwiki.com/ja/wiki/mistral-crashtral
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mistral-crashtral](https://mimirwiki.com/ja/wiki/mistral-crashtral)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-marriage-statistics](https://mimirwiki.com/zh/wiki/korea-marriage-statistics)
+
 # 韩国结婚统计
 
 > 韩国结婚统计是韩国国家数据处依据法定结婚登记编制的月度和季度官方人口动态统计（批准编号101003）。2026年11月25日发布的初步数据显示，2026年9月登记结婚16,299对，同比下降11.7%，粗结婚率为3.9‰；第三季度登记结婚57,799对，同比下降0.8%。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国结婚统计." 版本 2d83e2bf, 2026-11-30. https://mimirwiki.com/zh/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-marriage-statistics](https://mimirwiki.com/zh/wiki/korea-marriage-statistics)

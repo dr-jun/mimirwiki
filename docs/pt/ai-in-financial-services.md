@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/ai-in-financial-services](https://mimirwiki.com/pt/wiki/ai-in-financial-services)
+
 # IA em serviços financeiros
 
 > IA em serviços financeiros abrange o uso de aprendizado de máquina e IA generativa por empresas financeiras em operações, TI e tomada de decisões, bem como os riscos de estabilidade em escala de mercado decorrentes desse uso. Em outubro de 2026, 86% das empresas financeiras britânicas pesquisadas informaram usar IA e, em 26 de novembro de 2026, o Banco da Inglaterra alertou que o endividamento relacionado à IA e as dependências compartilhadas podem amplificar choques sistêmicos.
@@ -117,3 +119,6 @@ Em 15 de outubro de 2026, o Conselho de Estabilidade Financeira (FSB) finalizou 
 ## Citar esta página
 
 Mimirwiki. "IA em serviços financeiros." Versão 77fc3216, 2026-11-27. https://mimirwiki.com/pt/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/ai-in-financial-services](https://mimirwiki.com/pt/wiki/ai-in-financial-services)

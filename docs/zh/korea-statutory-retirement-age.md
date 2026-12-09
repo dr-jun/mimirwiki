@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-statutory-retirement-age](https://mimirwiki.com/zh/wiki/korea-statutory-retirement-age)
+
 # 韩国法定退休年龄
 
 > 根据韩国《老年人就业法》第19条，现行法定退休年龄下限为60周岁。2026年12月3日提出的第2223544号法案拟于2028年至2037年原则上实行强制再雇用，并于2029年至2037年分阶段将法定退休年龄提高至65周岁，尚待国会审议。
@@ -131,3 +133,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国法定退休年龄." 版本 a700c6fb, 2026-12-04. https://mimirwiki.com/zh/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-statutory-retirement-age](https://mimirwiki.com/zh/wiki/korea-statutory-retirement-age)

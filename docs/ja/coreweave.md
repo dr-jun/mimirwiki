@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/coreweave](https://mimirwiki.com/ja/wiki/coreweave)
+
 # CoreWeave
 
 > AI特化型クラウド（ネオクラウド）の主要事業者であるCoreWeaveは、NVIDIA Hopper、Blackwell、Vera Rubinのクラスターと、Kubernetes、Slurm、CoreWeave Forgeを組み合わせて提供する。2026年第3四半期（9月30日終了）の売上高は37億米ドル（前年同期比168％増）、調整後営業利益は3億7,900万米ドル、売上高の受注残高は約1,330億米ドルで、稼働中の電力容量は1.7ギガワットを超えた。多額の設備投資を伴う事業拡大は、担保付き借入、顧客からの前受金、営業活動によるキャッシュフローで賄っている。
@@ -112,3 +114,6 @@ CoreWeaveは、複数年の計算リソース提供契約（2026年第3四半期
 ## このページを引用する
 
 Mimirwiki. "CoreWeave." 版 1a31acee, 2026-12-07. https://mimirwiki.com/ja/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/coreweave](https://mimirwiki.com/ja/wiki/coreweave)

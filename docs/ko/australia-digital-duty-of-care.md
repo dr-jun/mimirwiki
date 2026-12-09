@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ko/wiki/australia-digital-duty-of-care)
+
 # 호주 디지털 안전주의의무 (Australia's Digital Duty of Care)
 
 > 호주 디지털 안전주의의무는 2026년 11월 25일 호주 의회를 통과한 온라인 안전법 개정 제도로, 소셜미디어·앱·게임·AI 챗봇에 사전적 위해 예방 의무를 부과한다. 위반 시 전 세계 연매출 최대 5% 과징금이 가능하며 국왕 재가 후 12개월 전환 기간을 거쳐 시행된다.
@@ -117,3 +119,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "호주 디지털 안전주의의무 (Australia's Digital Duty of Care)." 버전 5390f7fe, 2026-11-28. https://mimirwiki.com/ko/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ko/wiki/australia-digital-duty-of-care)

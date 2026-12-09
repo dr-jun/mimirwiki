@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/marvell-technology](https://mimirwiki.com/de/wiki/marvell-technology)
+
 # Marvell Technology
 
 > Marvell Technology, Inc. (NASDAQ: MRVL) ist ein US-Halbleiterentwickler mit Schwerpunkt auf Rechenzentren, Netzwerktechnik, Verbindungstechnik und kundenspezifischen Chips. Im zweiten Quartal des Geschäftsjahres 2027 (bis 1. August 2026) erzielte Marvell einen Rekord-Nettoumsatz von 2,739 Milliarden US-Dollar, davon 79 % mit Rechenzentren. Für das dritte Quartal prognostizierte Marvell 3,150 Milliarden US-Dollar Umsatz (±5 %). Die Veröffentlichung der Quartalsergebnisse ist für den 1. Dezember 2026 vorgesehen.
@@ -125,3 +127,6 @@ Am 27. August 2026 prognostizierte Marvell für das dritte Quartal des Geschäft
 ## Diese Seite zitieren
 
 Mimirwiki. "Marvell Technology." Version 1230f3bd, 2026-11-30. https://mimirwiki.com/de/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/marvell-technology](https://mimirwiki.com/de/wiki/marvell-technology)

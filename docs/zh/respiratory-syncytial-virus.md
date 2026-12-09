@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/respiratory-syncytial-virus](https://mimirwiki.com/zh/wiki/respiratory-syncytial-virus)
+
 # 呼吸道合胞病毒（RSV）
 
 > 呼吸道合胞病毒（RSV）是一种常见的呼吸道病毒，可导致婴幼儿、老年人及患有基础疾病者发生严重的下呼吸道疾病。在2026年11月27日发布的第47周更新中，欧洲疾病预防控制中心（ECDC）报告称，欧盟/欧洲经济区的RSV活动总体仍很低，但正在上升。
@@ -122,3 +124,6 @@ ECDC通过ERVISS汇总欧盟/欧洲经济区各国每周的初级医疗和医院
 ## 引用本页
 
 Mimirwiki. "呼吸道合胞病毒（RSV）." 版本 53ad1d12, 2026-11-27. https://mimirwiki.com/zh/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/respiratory-syncytial-virus](https://mimirwiki.com/zh/wiki/respiratory-syncytial-virus)

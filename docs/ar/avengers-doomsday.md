@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/avengers-doomsday](https://mimirwiki.com/ar/wiki/avengers-doomsday)
+
 # أفنجرز: يوم القيامة
 
 > يحمل فيلم أفنجرز: يوم القيامة، الذي أخرجه أنتوني وجو روسو وكتبه ستيفن ماكفيلي ومايكل والدرون، تصنيف PG-13، ويجمع أبطالا من ثلاثة أكوان مختلفة في مواجهة تهديد وجودي. أعلنت مارفل ستوديوز بدء الإنتاج وكشفت عن قائمة الممثلين الأولية في 26 مارس 2025، وعرضت مشاهد حصرية خلال إعادة طرح فيلم أفنجرز: نهاية اللعبة في دور العرض بتاريخ 25 سبتمبر 2026، كما أطلقت ميزة شراء التذاكر داخل تطبيق Disney+ بالتزامن مع عرض تشويقي رسمي جديد في 23 نوفمبر 2026.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أفنجرز: يوم القيامة." الإصدار 32486f78, 2026-12-02. https://mimirwiki.com/ar/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/avengers-doomsday](https://mimirwiki.com/ar/wiki/avengers-doomsday)

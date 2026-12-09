@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/world-trade-center-health-program](https://mimirwiki.com/ru/wiki/world-trade-center-health-program)
+
 # Медицинская программа Всемирного торгового центра
 
 > Медицинская программа Всемирного торгового центра учреждена разделом I Закона Джеймса Задроги 2010 года о медицинской помощи и компенсациях в связи с терактами 11 сентября и регулируется частью 88 раздела 42 Свода федеральных нормативных актов США (42 CFR). Программу ведут Центры по контролю и профилактике заболеваний (CDC) в составе Министерства здравоохранения и социальных служб США (HHS). Она обеспечивает медицинское наблюдение и лечение заболеваний из перечня состояний, связанных с событиями в ВТЦ. 4 декабря 2026 года администратор программы опубликовал в Федеральном реестре США уведомление об отклонении 14 ходатайств о включении в перечень аутоиммунных заболеваний из-за недостаточности доказательств.
@@ -125,3 +127,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Медицинская программа Всемирного торгового центра." Версия f4ef1dad, 2026-12-05. https://mimirwiki.com/ru/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/world-trade-center-health-program](https://mimirwiki.com/ru/wiki/world-trade-center-health-program)

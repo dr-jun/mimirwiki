@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flux-3-1-image
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/flux-3-1-image](https://mimirwiki.com/zh/wiki/flux-3-1-image)
+
 # FLUX 3.1 Image
 
 > FLUX 3.1 Image 是 Black Forest Labs 于 2026 年 12 月 3 日发布的图像生成与编辑模型。它支持 1K（100 万像素）至 4K（1600 万像素）的分辨率、最多 10 张参考图像、绘制式编辑蒙版和最多 32 个边界框。Fast 和 Quality 两种模式均按分辨率档位逐张计费。
@@ -139,3 +141,6 @@ FLUX 3.1 Image 是 Black Forest Labs 于 2026 年 12 月 3 日发布的文生图
 ## 引用本页
 
 Mimirwiki. "FLUX 3.1 Image." 版本 318791ca, 2026-12-04. https://mimirwiki.com/zh/wiki/flux-3-1-image
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/flux-3-1-image](https://mimirwiki.com/zh/wiki/flux-3-1-image)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korean-bioindustry-survey](https://mimirwiki.com/zh/wiki/korean-bioindustry-survey)
+
 # 韩国生物产业实态调查（South Korean Bioindustry Survey）
 
 > 韩国生物产业实态调查是由韩国产业主管部门与韩国生物产业协会监管的年度全国性统计，涵盖八大生物产业领域。2026年调查于2026年11月26日发布，汇总了1,343家企业2025年全年的结果：生产额为26.8236万亿韩元（同比+14.2%），出口额为16.9556万亿韩元（同比+21.4%），而生物领域投资同比下降12.7%。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国生物产业实态调查（South Korean Bioindustry Survey）." 版本 634a2591, 2026-11-27. https://mimirwiki.com/zh/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korean-bioindustry-survey](https://mimirwiki.com/zh/wiki/korean-bioindustry-survey)

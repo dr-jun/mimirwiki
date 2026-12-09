@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/asundexian
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/asundexian](https://mimirwiki.com/ar/wiki/asundexian)
+
 # أسوندكسيان (Asundexian)
 
 > أسوندكسيان (ويُسوّق باسم Sunharbo) مثبط دوائي جزيئي صغير يُؤخذ عن طريق الفم ويثبط عامل التخثر المنشط XI (عامل XIa)، وطورته شركة باير للوقاية من السكتة الدماغية الخثارية. وفي 9 نوفمبر 2026 وافقت إدارة الغذاء والدواء الأمريكية على أقراص Sunharbo بجرعة 50 ملغ مرة واحدة يوميا، مع مضادات الصفيحات، لتقليل خطر السكتة الدماغية لدى البالغين بعد سكتة إقفارية غير قلبية المنشأ حديثة بشدة خفيفة إلى متوسطة، أو بعد نوبة نقص تروية عابرة عالية الخطورة. وفي تجربة المرحلة الثالثة OCEANIC-STROKE التي شملت 12,327 مريضا، خفض أسوندكسيان خطر السكتة الإقفارية بنسبة 26% مقارنة بالدواء الوهمي، دون زيادة إجمالية في النزيف الكبير.
@@ -187,3 +189,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أسوندكسيان (Asundexian)." الإصدار b0de969b, 2026-11-23. https://mimirwiki.com/ar/wiki/asundexian
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/asundexian](https://mimirwiki.com/ar/wiki/asundexian)

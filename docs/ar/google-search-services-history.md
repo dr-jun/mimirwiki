@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/google-search-services-history](https://mimirwiki.com/ar/wiki/google-search-services-history)
+
 # سجلّ خدمات بحث Google
 
 > سجلّ خدمات بحث Google هو إعداد في حساب Google يدير حفظ النشاط على خدمات البحث والخرائط والتسوّق والرحلات الجوية والفنادق والترجمة والأخبار. في 30 نوفمبر 2026، أعلنت Google عن طرح عالمي خلال الأشهر التالية لخيار يتيح إبقاء السجلّ مفعّلًا واستبعاد النشاط المستقبلي على هذه الخدمات من تدريب نماذج الذكاء الاصطناعي التوليدي.
@@ -114,3 +116,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سجلّ خدمات بحث Google." الإصدار a9602752, 2026-12-01. https://mimirwiki.com/ar/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/google-search-services-history](https://mimirwiki.com/ar/wiki/google-search-services-history)

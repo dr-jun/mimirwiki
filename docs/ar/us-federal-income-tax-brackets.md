@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets)
+
 # شرائح ضريبة الدخل الفيدرالية على الأفراد في الولايات المتحدة
 
 > في نظام ضريبة الدخل الفيدرالية التصاعدي في الولايات المتحدة، يُطبّق كل معدل حدّي على الجزء من الدخل الخاضع للضريبة الذي يقع ضمن شريحته فقط. وفي 5 نوفمبر 2026، أصدرت مصلحة الضرائب الأمريكية إجراء الإيرادات 2026-35 لتحديد تعديلات التضخم للسنة الضريبية 2027، التي تنطبق عمومًا على الإقرارات المقدّمة في 2028. ويرتفع الخصم القياسي إلى 16,600 دولار للعزّاب، و33,200 دولار للزوجين اللذين يقدّمان إقرارًا مشتركًا، و24,925 دولارًا لمعيلي الأسر. ويُطبّق أعلى معدل حدّي، وهو 37%، على الدخل الخاضع للضريبة الذي يتجاوز 661,375 دولارًا للعزّاب و793,650 دولارًا للزوجين اللذين يقدّمان إقرارًا مشتركًا.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شرائح ضريبة الدخل الفيدرالية على الأفراد في الولايات المتحدة." الإصدار 8457867b, 2026-12-09. https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets)

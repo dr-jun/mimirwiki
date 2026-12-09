@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/giredestrant
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/giredestrant](https://mimirwiki.com/ko/wiki/giredestrant)
+
 # 기레데스트란트 (Giredestrant, 상품명 윌서들리/Wilserdly)
 
 > 2026년 11월 16일 미국 식품의약국(FDA)은 수술 후 보조 내분비 요법 중 또는 완료 후 재발했거나 전이성 단계에서 1회 이상의 내분비 기반 요법 후 진행된 에스트로겐 수용체(ER) 양성, 인간 표피성장인자 수용체 2(HER2) 음성, ESR1 변이 국소 진행성 또는 전이성 유방암 성인 환자의 치료를 위해 윌서들리(기레데스트란트, NDA 220791)와 에베로리무스 병용요법을 동반진단 기기(FoundationOne Liquid CDx)와 함께 승인했다. 확증 3상 evERA 임상시험(NCT05306340)에서 기레데스트란트+에베로리무스 병용군은 ESR1 변이 환자군에서 표준 내분비요법+에베로리무스 대비 질병 진행 또는 사망 위험을 62% 감소시켰으며(HR 0.38; p < 0.0001; 무진행 생존기간 중앙값 10.0개월 vs 5.5개월), 조기 유방암 수술 후 보조요법(lidERA 임상)에 대한 FDA 우선 심사 결정 기한은 2026년 11월 30일이다.
@@ -141,3 +143,6 @@ FDA는 윌서들리 승인과 동시에 환자의 혈장 순환 종양 DNA(ctDNA
 ## 이 문서 인용하기
 
 Mimirwiki. "기레데스트란트 (Giredestrant, 상품명 윌서들리/Wilserdly)." 버전 e05dc703, 2026-11-25. https://mimirwiki.com/ko/wiki/giredestrant
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/giredestrant](https://mimirwiki.com/ko/wiki/giredestrant)

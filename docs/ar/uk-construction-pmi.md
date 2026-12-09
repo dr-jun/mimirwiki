@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/uk-construction-pmi](https://mimirwiki.com/ar/wiki/uk-construction-pmi)
+
 # مؤشر مديري المشتريات لقطاع البناء في المملكة المتحدة
 
 > يقيس مؤشر إس آند بي غلوبال لمديري المشتريات اتجاه تغير نشاط بناء المساكن والبناء التجاري والهندسة المدنية في المملكة المتحدة من شهر إلى آخر. وتشير قراءة 50.0 إلى عدم تغير النشاط، فيما تدل القراءات الأعلى على التوسع والأدنى على الانكماش. وفي 4 ديسمبر 2026، أفادت منشورات متخصصة بأن المؤشر العام انخفض إلى 43.0 في نوفمبر، من 43.6 في أكتوبر، مدفوعًا بتراجع مؤشر بناء المساكن إلى 33.6. ويقيس مكتب الإحصاءات الوطنية (ONS) الحجم الفعلي لإنتاج قطاع البناء بصورة مستقلة.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤشر مديري المشتريات لقطاع البناء في المملكة المتحدة." الإصدار 146a0cd8, 2026-12-06. https://mimirwiki.com/ar/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/uk-construction-pmi](https://mimirwiki.com/ar/wiki/uk-construction-pmi)

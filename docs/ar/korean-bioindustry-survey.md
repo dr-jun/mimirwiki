@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korean-bioindustry-survey](https://mimirwiki.com/ar/wiki/korean-bioindustry-survey)
+
 # مسح صناعة التكنولوجيا الحيوية في كوريا الجنوبية
 
 > مسح صناعة التكنولوجيا الحيوية في كوريا الجنوبية إحصاء وطني سنوي تشرف عليه وزارة الصناعة في البلاد ومنظمة صناعة التكنولوجيا الحيوية الكورية، ويغطي ثمانية قطاعات. نُشر مسح عام 2026 في 26 نوفمبر 2026، ويجمع نتائج عام 2025 الكاملة من 1,343 شركة، مسجلاً إنتاجاً بقيمة 26.8236 تريليون وون (+14.2%) وصادرات بقيمة 16.9556 تريليون وون (+21.4%)، فيما انخفض الاستثمار في قطاع التكنولوجيا الحيوية بنسبة 12.7%.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مسح صناعة التكنولوجيا الحيوية في كوريا الجنوبية." الإصدار 24efffa4, 2026-11-27. https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korean-bioindustry-survey](https://mimirwiki.com/ar/wiki/korean-bioindustry-survey)

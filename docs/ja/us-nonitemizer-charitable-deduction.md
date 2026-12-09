@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ja/wiki/us-nonitemizer-charitable-deduction)
+
 # 米国標準控除適用者向け慈善寄付金控除
 
 > 2025年7月4日に公法第119-21号（第70424条、Working Families Tax Cuts）として成立し、2026課税年度（2027年申告分）から適用される本規定により、標準控除を選択する納税者は適格な現金寄付について最大1,000ドル（夫婦合算申告の場合は2,000ドル）を控除できる。非現金による寄付は対象外であり、26 U.S.C. section 170(p)は第509条(a)(3)の支援団体およびドナー・アドバイズド・ファンド（DAF）への寄付を除外している。2026年11月10日の通知（IR-2026-135）で、IRSは2026年の寄付記録を保存するよう納税者に呼びかけた。
@@ -121,3 +123,6 @@ IRSは、慈善団体の名称、寄付日、金額が記載された領収書�
 ## このページを引用する
 
 Mimirwiki. "米国標準控除適用者向け慈善寄付金控除." 版 4f7d89c8, 2026-12-02. https://mimirwiki.com/ja/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ja/wiki/us-nonitemizer-charitable-deduction)

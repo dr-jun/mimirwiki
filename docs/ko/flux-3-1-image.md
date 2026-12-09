@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flux-3-1-image
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/flux-3-1-image](https://mimirwiki.com/ko/wiki/flux-3-1-image)
+
 # 플럭스 3.1 이미지 (FLUX 3.1 Image)
 
 > 플럭스 3.1 이미지(FLUX 3.1 Image)는 블랙 포레스트 랩스가 2026년 12월 3일 발표한 이미지 생성·편집 모델이다. 1K(1MP)부터 4K(16MP)까지 6단계 해상도, 최대 10개 참조 이미지, 편집 마스크, 최대 32개 경계 상자를 지원하며, 빠른 모드와 품질 모드별로 해상도에 따른 이미지당 정액 요금이 적용된다.
@@ -139,3 +141,6 @@ BFL API(`POST https://api.bfl.ai/v1/flux-3.1-image`)는 비동기 방식으로 �
 ## 이 문서 인용하기
 
 Mimirwiki. "플럭스 3.1 이미지 (FLUX 3.1 Image)." 버전 73f92ce8, 2026-12-04. https://mimirwiki.com/ko/wiki/flux-3-1-image
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/flux-3-1-image](https://mimirwiki.com/ko/wiki/flux-3-1-image)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/de/wiki/korea-regional-doctor-support-centers)
+
 # Unterstützungszentren für Regionalärzte in Südkorea
 
 > Die Unterstützungszentren für Regionalärzte bilden ein landesweites, zweistufiges Netz nach Artikel 14 des südkoreanischen Regionalärztegesetzes. Das Gesundheits- und Sozialministerium kündigte am 8. Dezember 2026 an, dass ein von einem Konsortium aus NMC und KAMC betriebenes Zentralzentrum und acht Zentren an staatlichen Universitätskliniken im Januar 2027 vor Aufnahme des ersten regional ausgerichteten Studienjahrgangs eröffnet werden sollen. Für 2027 stehen 1,63 Milliarden KRW aus dem Staatshaushalt bereit.
@@ -124,3 +126,6 @@ Der verabschiedete Staatshaushalt sieht 1,63 Milliarden KRW vor. Davon entfallen
 ## Diese Seite zitieren
 
 Mimirwiki. "Unterstützungszentren für Regionalärzte in Südkorea." Version 8e6e39b3, 2026-12-08. https://mimirwiki.com/de/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/de/wiki/korea-regional-doctor-support-centers)

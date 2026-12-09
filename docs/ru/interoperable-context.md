@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/interoperable-context
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/interoperable-context](https://mimirwiki.com/ru/wiki/interoperable-context)
+
 # Совместимый контекст (Interoperable Context)
 
 > Interoperable Context представляет собой подход и отраслевую инициативу OpenAI, Notion, Microsoft и NVIDIA от 7 декабря 2026 года, призванную дать пользователям возможность использовать общие базы знаний, инструкции, навыки и документы в разных ИИ-агентах. Инициатива опирается на MCP, AGENTS.md, Agent Skills и Agent Plugins и допускает, что история диалогов, личные воспоминания и закрытые сведения об устройстве систем могут оставаться конфиденциальными.
@@ -118,3 +120,6 @@ Agent2Agent (A2A) представляет собой отдельный отк�
 ## Цитировать эту страницу
 
 Mimirwiki. "Совместимый контекст (Interoperable Context)." Версия d95541ae, 2026-12-08. https://mimirwiki.com/ru/wiki/interoperable-context
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/interoperable-context](https://mimirwiki.com/ru/wiki/interoperable-context)

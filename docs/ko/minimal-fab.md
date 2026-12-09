@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/minimal-fab](https://mimirwiki.com/ko/wiki/minimal-fab)
+
 # 미니멀 팹 (Minimal Fab)
 
 > 미니멀 팹은 대형 클린룸 대신 폭 30cm 규격의 소형 공정 장비와 밀폐 반송 용기를 결합해 국소 청정 환경에서 12.5mm 웨이퍼를 가공하며, 기존 메가팹 대비 약 1/1,000 수준의 투자비로 라인을 구성할 수 있다. 2007년 구상 이후 2019년 JAXA와의 1,000트랜지스터급 집적회로 시제품 실증과 2024년 공용시설 개방을 거쳐, 2026년 11월 트럭 탑재형 이동식 시스템인 모바일팹(mobileFab) 공개가 발표됐다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미니멀 팹 (Minimal Fab)." 버전 d9ae45ca, 2026-11-29. https://mimirwiki.com/ko/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/minimal-fab](https://mimirwiki.com/ko/wiki/minimal-fab)

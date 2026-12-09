@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/hi/wiki/amazon-neptune-graph-sessions)
+
 # Amazon Neptune Graph Sessions
 
 > Amazon Neptune Graph Sessions, कंप्यूट क्षमता शून्य तक घटाने वाला Amazon Neptune Analytics का ग्राफ़ कंप्यूट मोड है, जिसे 27 नवंबर 2026 को जारी किया गया। सत्र 4 या 8 s-NCU से शुरू होते हैं और मेमोरी शुरुआती क्षमता के दोगुने तक बढ़ सकती है। सत्र 15 मिनट की निष्क्रियता के बाद कंप्यूट अपने आप बंद कर देते हैं और ग्राफ़ डेटा व वेक्टर इंडेक्स सुरक्षित रखते हुए 20 सेकंड से कम समय में फिर शुरू हो जाते हैं।
@@ -127,3 +129,6 @@ Neptune Graph Sessions की शुरुआती क्षमता 4 या 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Amazon Neptune Graph Sessions." संस्करण 54dc5243, 2026-11-30. https://mimirwiki.com/hi/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/hi/wiki/amazon-neptune-graph-sessions)

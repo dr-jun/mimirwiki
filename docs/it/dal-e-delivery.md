@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dal-e-delivery
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/dal-e-delivery](https://mimirwiki.com/it/wiki/dal-e-delivery)
+
 # DAL-e Delivery
 
 > Presentato nella sua versione riprogettata nell'aprile 2024 e impiegato in ambienti di smart office a Seoul, tra cui Seongsu-dong e la sede di Yangjae di Hyundai Motor e Kia (maggio 2026), DAL-e Delivery si muove fino a 1,2 m/s e trasporta fino a 16 tazze di caffè o 10 kg di merce. Il 27 novembre 2026 LG Uplus e il Robotics LAB di Hyundai Motor e Kia hanno annunciato di aver completato una prova dal vivo di network slicing su rete 5G Standalone (5G SA) con unità DAL-e Delivery operative nella sede di Yangjae.
@@ -117,3 +119,6 @@ Svolta il 19 novembre e annunciata il 27 novembre 2026, la prova ha verificato c
 ## Cita questa pagina
 
 Mimirwiki. "DAL-e Delivery." Versione 066f7282, 2026-11-29. https://mimirwiki.com/it/wiki/dal-e-delivery
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/dal-e-delivery](https://mimirwiki.com/it/wiki/dal-e-delivery)

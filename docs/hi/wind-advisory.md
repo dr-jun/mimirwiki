@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/wind-advisory](https://mimirwiki.com/hi/wiki/wind-advisory)
+
 # विंड एडवाइज़री (Wind Advisory)
 
 > विंड एडवाइज़री ('Take Action!', यानी कार्रवाई करें!) तेज़ हवाओं की चेतावनी देती है, जिनसे ऊँचे वाहन चलाना कठिन हो सकता है और ढीली बाहरी वस्तुएँ उड़ सकती हैं। इसके विपरीत, High Wind Warning अधिक तेज़ और संभावित रूप से हानिकारक हवाओं पर लागू होती है, जो आमतौर पर 40+ mph स्थिर या 58+ mph झोंकों वाली होती हैं।
@@ -109,3 +111,6 @@ NWS सलाह देता है कि छोटी या ढीली ब
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "विंड एडवाइज़री (Wind Advisory)." संस्करण 148e96c0, 2026-11-25. https://mimirwiki.com/hi/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/wind-advisory](https://mimirwiki.com/hi/wiki/wind-advisory)

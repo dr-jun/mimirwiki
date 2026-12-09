@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/el-nino
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/el-nino](https://mimirwiki.com/ar/wiki/el-nino)
+
 # إل نينيو (El Niño)
 
 > إل نينيو هو الطور الدافئ من نمط التذبذب الجنوبي للنينيو (ENSO) في المحيط الهادئ، ويتميز بارتفاع درجات حرارة سطح البحر الاستوائي فوق المتوسط، ما يعيد تشكيل الطقس العالمي. وفي 12 نوفمبر 2026، توقع مركز التنبؤ المناخي التابع لـ NOAA احتمالًا يتجاوز 79% لاستمرار إل نينيو القوي إلى القوي جدًا خلال الفترة من يناير إلى مارس 2027، مع توقع طقس أدفأ في شمال الولايات المتحدة وأمطار أغزر في الجنوب.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إل نينيو (El Niño)." الإصدار d0ae9ece, 2026-11-27. https://mimirwiki.com/ar/wiki/el-nino
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/el-nino](https://mimirwiki.com/ar/wiki/el-nino)

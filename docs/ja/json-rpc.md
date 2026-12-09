@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-rpc
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/json-rpc](https://mimirwiki.com/ja/wiki/json-rpc)
+
 # JSON-RPC
 
 > JSON-RPCは、リクエスト、レスポンス、通知、エラー、およびバッチ呼び出しをJSONでエンコードするステートレスかつ軽量なリモートプロシージャコール（RPC）プロトコルである。2010年にJSON-RPC Working Groupによって公開され2013年に更新されたバージョン2.0は、トランスポート非依存でありHTTP、ソケット、単一プロセス内で動作する。MCP、LSP、イーサリアムクライアントのメッセージ交換に用いられている。
@@ -195,3 +197,6 @@ Model Context Protocol（MCP）、Language Server Protocol（LSP）、イーサ�
 ## このページを引用する
 
 Mimirwiki. "JSON-RPC." 版 1c346334, 2026-11-23. https://mimirwiki.com/ja/wiki/json-rpc
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/json-rpc](https://mimirwiki.com/ja/wiki/json-rpc)

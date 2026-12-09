@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-statutory-retirement-age](https://mimirwiki.com/pt/wiki/korea-statutory-retirement-age)
+
 # Idade legal de aposentadoria na Coreia do Sul
 
 > A idade mínima legal de aposentadoria compulsória na Coreia do Sul é de 60 anos, conforme o artigo 19 da Lei de Emprego de Pessoas Idosas. Apresentado em 3 de dezembro de 2026, o Projeto de Lei nº 2223544 propõe, como regra geral, a recontratação obrigatória de 2028 a 2037 e a elevação gradual da idade mínima para 65 anos entre 2029 e 2037, sujeitas à deliberação parlamentar.
@@ -131,3 +133,6 @@ Pelo projeto, o empregador deve informar o motivo da exclusão por escrito com p
 ## Citar esta página
 
 Mimirwiki. "Idade legal de aposentadoria na Coreia do Sul." Versão 641f1869, 2026-12-04. https://mimirwiki.com/pt/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-statutory-retirement-age](https://mimirwiki.com/pt/wiki/korea-statutory-retirement-age)

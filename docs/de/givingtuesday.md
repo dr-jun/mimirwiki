@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/givingtuesday
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/givingtuesday](https://mimirwiki.com/de/wiki/givingtuesday)
+
 # GivingTuesday
 
 > GivingTuesday ist eine 2012 gestartete weltweite Spendenkampagne, die jährlich am Dienstag nach dem US-Thanksgiving (1. Dezember 2026) in 111 Ländern stattfindet. Die Teilnahme ist kostenlos und ohne Registrierung möglich; die GivingTuesday Data Commons schätzte für 2025 US-Spenden in Höhe von 4,0 Milliarden US-Dollar durch 38,1 Millionen Teilnehmende (22,5 Milliarden US-Dollar kumuliert seit 2012).
@@ -120,3 +122,6 @@ Die GivingTuesday Data Commons schätzte, dass sich 38,1 Millionen Menschen in d
 ## Diese Seite zitieren
 
 Mimirwiki. "GivingTuesday." Version f428ca2f, 2026-12-01. https://mimirwiki.com/de/wiki/givingtuesday
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/givingtuesday](https://mimirwiki.com/de/wiki/givingtuesday)

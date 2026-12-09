@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ru/wiki/long-acting-lenacapavir-prep)
+
 # Доконтактная профилактика ВИЧ ленакапавиром длительного действия
 
 > 14 июля 2025 года Всемирная организация здравоохранения (ВОЗ) рекомендовала инъекционный ленакапавир как дополнительный вариант профилактики ВИЧ и представила обновлённые стратегии тестирования для инъекционной ДКП длительного действия. В ЕС Европейское агентство лекарственных средств (EMA) опубликовало отчёт об оценке препарата Yeytuo (ленакапавир) для взрослых и подростков с массой тела от 35 кг и повышенным риском заражения ВИЧ-1. Тестирование на ВИЧ-1 обязательно перед началом ДКП и перед каждой инъекцией, которую делают раз в шесть месяцев.
@@ -115,3 +117,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Доконтактная профилактика ВИЧ ленакапавиром длительного действия." Версия 2e12bc37, 2026-11-29. https://mimirwiki.com/ru/wiki/long-acting-lenacapavir-prep
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ru/wiki/long-acting-lenacapavir-prep)

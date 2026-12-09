@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ru/wiki/korea-inclusive-finance-assessment)
+
 # Оценка финансовой инклюзии в Южной Корее
 
 > 28 октября 2026 года Комиссия по финансовым услугам Южной Кореи представила систему ежегодной оценки финансовой инклюзии для 17 банков. Из пяти направлений наибольший вес имеют кредитование и реструктуризация задолженности (по 35 %). Оценки S, A, B и C влияют на раскрытие результатов, корректировку взносов в KINFA на величину до 20 % и снижение штрафов за нарушения законодательства о защите потребителей финансовых услуг.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Оценка финансовой инклюзии в Южной Корее." Версия 407fe802, 2026-12-03. https://mimirwiki.com/ru/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ru/wiki/korea-inclusive-finance-assessment)

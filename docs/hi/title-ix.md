@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/title-ix](https://mimirwiki.com/hi/wiki/title-ix)
+
 # टाइटल IX (Title IX)
 
 > टाइटल IX (20 U.S.C. section 1681) 1972 का अमेरिकी संघीय कानून है जो संघीय वित्तीय सहायता प्राप्त करने वाले शैक्षिक कार्यक्रमों या गतिविधियों में लिंग भेदभाव पर रोक लगाता है, और इसे 34 CFR Part 106 के तहत लागू किया जाता है। यद्यपि सुप्रीम कोर्ट ने 1982 (North Haven v. Bell) में माना था कि टाइटल IX प्रशासनिक रूप से रोजगार भेदभाव को कवर करता है, तथापि न्यायालय ने 30 नवंबर 2026 को Crowther v. Board of Regents (No. 25-183) में इस पर मौखिक बहस सुनी कि क्या कर्मचारियों को टाइटल IX के तहत निजी मुकदमा दायर करने का अधिकार है।
@@ -123,3 +125,6 @@ Crowther v. Board of Regents of the University System of Georgia ग्यार
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "टाइटल IX (Title IX)." संस्करण 70cea862, 2026-12-01. https://mimirwiki.com/hi/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/title-ix](https://mimirwiki.com/hi/wiki/title-ix)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/cygnus-xl](https://mimirwiki.com/de/wiki/cygnus-xl)
+
 # Cygnus XL
 
 > Cygnus XL ist das größere, solarbetriebene und unbemannte Frachtraumfahrzeug von Northrop Grumman zur Versorgung der Internationalen Raumstation im Auftrag der NASA. Beim dritten Flug, der Mission Northrop Grumman CRS-25, startete das nach Jim Lovell benannte Raumfahrzeug am 29. November 2026 an Bord einer Falcon 9 von SpaceX mit rund 11.000 Pfund an wissenschaftlichen Experimenten und Vorräten für die Besatzung.
@@ -126,3 +128,6 @@ Cygnus XL befördert rund 11.000 Pfund an Vorräten für die Besatzung, Ausrüst
 ## Diese Seite zitieren
 
 Mimirwiki. "Cygnus XL." Version 1cc65942, 2026-11-30. https://mimirwiki.com/de/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/cygnus-xl](https://mimirwiki.com/de/wiki/cygnus-xl)

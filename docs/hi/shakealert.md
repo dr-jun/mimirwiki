@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/shakealert](https://mimirwiki.com/hi/wiki/shakealert)
+
 # ShakeAlert
 
 > ShakeAlert भूकंपीय विदलन (rupture) शुरू होने के बाद क्षेत्रीय भूकंपीय नेटवर्कों के माध्यम से भूकंप का पता लगाता है और लाइसेंसप्राप्त Alert Delivery Partners के ज़रिए ShakeAlert Messages कैलिफ़ोर्निया, ओरेगन और वाशिंगटन के 50 लाख से अधिक निवासियों और पर्यटकों तक पहुँचाता है। ये चेतावनियाँ MyShake, Android Earthquake Alerts और Wireless Emergency Alerts (WEAs) जैसे माध्यमों से फ़ोन तक पहुँचती हैं और ट्रेनों को धीमा करने जैसी स्वचालित कार्रवाइयाँ भी शुरू कर सकती हैं। 28 नवंबर 2026 को USGS ने Manhattan Beach, कैलिफ़ोर्निया के दक्षिण-पश्चिम में समीक्षित M5.0 भूकंप दर्ज किया, जिसका संबद्ध ShakeAlert इवेंट रिकॉर्ड भी है।
@@ -125,3 +127,6 @@ USGS ने समीक्षित इवेंट ci41581136 को 28 नव
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ShakeAlert." संस्करण 9f9c97c0, 2026-11-29. https://mimirwiki.com/hi/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/shakealert](https://mimirwiki.com/hi/wiki/shakealert)

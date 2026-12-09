@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ru/wiki/epstein-files-transparency-act-ii)
+
 # Законопроект «О прозрачности материалов дела Эпштейна II»
 
 > H.R. 185, федеральный законопроект США, поддержанный обеими партиями, был принят Палатой представителей 1 декабря 2026 года (419 голосов против 4) и Сенатом 2 декабря 2026 года с единогласного согласия. Издательское управление правительства США опубликовало окончательный текст 4 декабря 2026 года. Законопроект добавляет в публичный закон № 119-38 раздел 4, позволяющий генеральным прокурорам штатов, окружным прокурорам и потерпевшим требовать защиты в федеральном суде в ускоренном порядке по искам к генеральному прокурору США. На 6 декабря 2026 года сведения о подписании президентом и вступлении законопроекта в силу не подтверждены.
@@ -119,3 +121,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Законопроект «О прозрачности материалов дела Эпштейна II»." Версия 387b6afa, 2026-12-06. https://mimirwiki.com/ru/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/ru/wiki/epstein-files-transparency-act-ii)

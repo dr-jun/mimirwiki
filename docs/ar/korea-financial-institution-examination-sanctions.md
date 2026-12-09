@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions)
+
 # تفتيش المؤسسات المالية والجزاءات المفروضة عليها في كوريا الجنوبية
 
 > ينظّم النظام الكوري الجنوبي التفتيش الدوري والطارئ وإجراءات فرض الجزاءات، ويستند إلى قانون إنشاء لجنة الخدمات المالية وما يتصل بذلك، ولا سيما المادة 38 التي تحدد المؤسسات الخاضعة للتفتيش، وإلى مرسومه التنفيذي ولائحة تفتيش المؤسسات المالية والجزاءات المفروضة عليها. وفي 27 نوفمبر 2026، أعلنت اللجنة والهيئة معًا خطة لإصلاح الإدارة المالية تركّز فيها عمليات التفتيش الدوري على تقييم الإدارة لأغراض وقائية وفحص المجالات الأساسية ومواطن الضعف، وتمدد مهلة الإخطار بالتفتيش الطارئ إلى سبعة أيام عمل، وتضيّق نطاق الإعفاء من الإخطار.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تفتيش المؤسسات المالية والجزاءات المفروضة عليها في كوريا الجنوبية." الإصدار ee5d9ea8, 2026-11-29. https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions)

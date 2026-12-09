@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/big-ten-football-championship-game](https://mimirwiki.com/it/wiki/big-ten-football-championship-game)
+
 # Big Ten Football Championship Game
 
 > Il Big Ten Football Championship Game è la finale annuale della Big Ten Conference, disputata dal 2011 al Lucas Oil Stadium di Indianapolis. Dopo l’ampliamento del College Football Playoff, la conference ha annunciato che la partita del 5 dicembre 2026 tra Indiana (1ª) e UCLA (2ª) sarà la 16ª e ultima edizione. La vincitrice riceve il trofeo Amos Alonzo Stagg e si qualifica automaticamente ai playoff.
@@ -123,3 +125,6 @@ Al 4 dicembre 2026, la Big Ten Conference e le istituzioni che ne fanno parte st
 ## Cita questa pagina
 
 Mimirwiki. "Big Ten Football Championship Game." Versione 4bc0381c, 2026-12-04. https://mimirwiki.com/it/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/big-ten-football-championship-game](https://mimirwiki.com/it/wiki/big-ten-football-championship-game)

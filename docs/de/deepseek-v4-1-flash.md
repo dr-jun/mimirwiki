@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/deepseek-v4-1-flash](https://mimirwiki.com/de/wiki/deepseek-v4-1-flash)
+
 # DeepSeek-V4.1-Flash
 
 > DeepSeek veröffentlichte das multimodale Mixture-of-Experts-Modell (MoE) DeepSeek-V4.1-Flash am 10. September 2026 mit offenen Gewichten unter der MIT-Lizenz. Der technische Bericht folgte am 17. September (arXiv:2609.19969), das Update 1017 am 17. Oktober 2026 (API-Modellname: deepseek-flash). Die asymmetrische kausale Encoder-Decoder-Architektur kombiniert 552 Milliarden Basisparameter (8 Milliarden für die Eingabe und 16 Milliarden für die Ausgabe aktiv) mit 196 Milliarden Engram-Parametern. Insgesamt hat das Modell 748 Milliarden Parameter und ein Kontextfenster von einer Million Tokens. Am 3. Dezember 2026 demonstrierte Axel Labs den Betrieb mit den Gewichten des Updates 1017 auf einer einzelnen RTX 4090 mit 24 GB Grafikspeicher und 468,1 GiB Server-Arbeitsspeicher.
@@ -118,3 +120,6 @@ DeepSeek-V4.1-Flash-1017 ist ein aktualisierter Checkpoint, den DeepSeek am 17. 
 ## Diese Seite zitieren
 
 Mimirwiki. "DeepSeek-V4.1-Flash." Version ae3377a8, 2026-12-05. https://mimirwiki.com/de/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/deepseek-v4-1-flash](https://mimirwiki.com/de/wiki/deepseek-v4-1-flash)

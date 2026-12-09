@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/fr/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # Système de surveillance des foyers de maladies d'origine alimentaire (FDOSS)
 
 > Le CDC définit un foyer de maladie d'origine alimentaire comme la survenue d'au moins deux cas d'une maladie similaire causée par un aliment ou une boisson contaminé commun. Via le NORS, le FDOSS enregistre les dates et lieux des foyers, le nombre de cas, les aliments impliqués (classés selon le schéma IFSAC), les agents pathogènes, les contextes et les facteurs contributifs tels que la contamination, la prolifération et la survie. En 2024, le CDC a migré l'accès public à l'exploration du NORS vers le BEAM Dashboard. Une synthèse du MMWR publiée en mars 2025, couvrant 2014 à 2022, indique qu'environ 800 foyers de maladies d'origine alimentaire surviennent chaque année aux États-Unis.
@@ -121,3 +123,6 @@ Une synthèse de surveillance du MMWR publiée par le CDC en mars 2025, couvrant
 ## Citer cette page
 
 Mimirwiki. "Système de surveillance des foyers de maladies d'origine alimentaire (FDOSS)." Version 92f9a888, 2026-11-29. https://mimirwiki.com/fr/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/fr/wiki/foodborne-disease-outbreak-surveillance-system)

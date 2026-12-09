@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey)
+
 # المسح الكوري الجنوبي لتوقف القلب المفاجئ
 
 > المسح الكوري الجنوبي لتوقف القلب المفاجئ برنامج رصد وطني أطلقته الوكالة الكورية لمكافحة الأمراض والوقاية منها والوكالة الوطنية للإطفاء عام 2008 لمتابعة مآلات توقف القلب خارج المستشفى. وأظهرت إحصاءات 2025، الصادرة في 3 ديسمبر 2026، تسجيل 31,764 حالة (62.3 لكل 100,000 نسمة)، وبلوغ معدل البقاء على قيد الحياة مستوى قياسيا قدره 9.5%، ومعدل استعادة وظائف الدماغ 6.4%، ومعدل الإنعاش القلبي الرئوي على يد الحاضرين 33.8%.
@@ -133,3 +135,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "المسح الكوري الجنوبي لتوقف القلب المفاجئ." الإصدار d0df3279, 2026-12-04. https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey)

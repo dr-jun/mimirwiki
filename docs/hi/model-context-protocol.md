@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/model-context-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/model-context-protocol](https://mimirwiki.com/hi/wiki/model-context-protocol)
+
 # मॉडल कॉन्टेक्स्ट प्रोटोकॉल
 
 > मॉडल कॉन्टेक्स्ट प्रोटोकॉल (MCP) एक खुला प्रोटोकॉल है, जिससे AI अनुप्रयोग एक साझा इंटरफ़ेस के ज़रिए बाहरी उपकरणों और डेटा स्रोतों से जुड़ते हैं। इसके JSON-RPC 2.0 संदेश stdio या Streamable HTTP से भेजे जाते हैं। Anthropic ने इसे 2024-11-25 को जारी किया और दिसंबर 2025 से इसे Linux Foundation का Agentic AI Foundation होस्ट करता है। वर्तमान संस्करण 2026-07-28 है।
@@ -181,3 +183,6 @@ MCP संदेश JSON-RPC 2.0 प्रारूप में होते �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मॉडल कॉन्टेक्स्ट प्रोटोकॉल." संस्करण b5d69c4a, 2026-11-21. https://mimirwiki.com/hi/wiki/model-context-protocol
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/model-context-protocol](https://mimirwiki.com/hi/wiki/model-context-protocol)

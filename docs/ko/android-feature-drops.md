@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/android-feature-drops
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/android-feature-drops](https://mimirwiki.com/ko/wiki/android-feature-drops)
+
 # 안드로이드 기능 드롭
 
 > 안드로이드 기능 드롭(Android Feature Drops)은 구글이 안드로이드 생태계에 새 기능을 주기적으로 묶어 안내하고 단계적으로 배포하는 업데이트 형식이다. 2026년 12월 1일 발표된 12월 안드로이드 드롭에는 호환 기기를 맞대어 연락처·사진·동영상·링크·위치를 보내는 탭 투 셰어(Tap to Share), 사진 영상 만들기(video maker), 가족 설정 개선 등 7가지 신규 기능이 포함됐다. 기기별 지원 여부와 형식은 안드로이드 도움말 및 Google 시스템 서비스 릴리스 노트에서 확인한다.
@@ -112,3 +114,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "안드로이드 기능 드롭." 버전 44b6da75, 2026-12-05. https://mimirwiki.com/ko/wiki/android-feature-drops
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/android-feature-drops](https://mimirwiki.com/ko/wiki/android-feature-drops)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/atmospheric-river](https://mimirwiki.com/wiki/atmospheric-river)
+
 # Atmospheric River
 
 > An atmospheric river (AR) is a long, narrow corridor in the atmosphere that carries concentrated water vapor from the tropics toward higher latitudes. An average atmospheric river transports water vapor equivalent to the Mississippi River's average flow, and strong systems can carry up to 15 times as much, producing beneficial rain and snow or severe flooding upon landfall.
@@ -123,3 +125,6 @@ An AR 1 to AR 2 atmospheric river paired with a strong low-pressure system dropp
 ## Cite this page
 
 Mimirwiki. "Atmospheric River." Version d19e5f18, 2026-12-03. https://mimirwiki.com/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/wiki/atmospheric-river](https://mimirwiki.com/wiki/atmospheric-river)

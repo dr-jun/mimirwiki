@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/de/wiki/elimination-of-mother-to-child-transmission)
+
 # Validierung der Eliminierung der Mutter-Kind-Übertragung (EMTCT)
 
 > Mit der EMTCT-Validierung bescheinigt die WHO, dass ein Land die vertikale Übertragung von HIV und Syphilis durch kontinuierliche Schwangerschaftsvorsorge, Tests und Behandlung unter die für die öffentliche Gesundheit maßgeblichen Schwellenwerte gesenkt hat. Am 1. Dezember 2026 würdigten PAHO und UNAIDS Guyana als das 16. Land oder Gebiet in Lateinamerika und der Karibik mit einer EMTCT-Zertifizierung.
@@ -129,3 +131,6 @@ Nein. PAHO und UNAIDS erklärten am 1. Dezember 2026, dass dauerhafte Investitio
 ## Diese Seite zitieren
 
 Mimirwiki. "Validierung der Eliminierung der Mutter-Kind-Übertragung (EMTCT)." Version 83e1d26b, 2026-12-03. https://mimirwiki.com/de/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/de/wiki/elimination-of-mother-to-child-transmission)

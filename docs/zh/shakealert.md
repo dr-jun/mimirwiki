@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/shakealert](https://mimirwiki.com/zh/wiki/shakealert)
+
 # ShakeAlert 地震预警系统
 
 > ShakeAlert 在震源破裂开始后，利用区域地震监测网探测地震，并通过获得许可的警报分发合作伙伴发送 ShakeAlert 消息，覆盖加利福尼亚州、俄勒冈州和华盛顿州超过5000万居民和游客。警报可通过 MyShake 等应用、Android 地震警报和无线紧急警报（Wireless Emergency Alerts，WEA）送达手机，也可触发列车减速等自动化操作。2026年11月28日，USGS 记录到一次经审核的 M5.0 地震，震中位于加利福尼亚州曼哈顿海滩西南方，并生成了对应的 ShakeAlert 事件记录。
@@ -125,3 +127,6 @@ USGS 将经审核的事件 ci41581136 记录为：2026年11月28日 UTC 17:30:29
 ## 引用本页
 
 Mimirwiki. "ShakeAlert 地震预警系统." 版本 c745c91b, 2026-11-29. https://mimirwiki.com/zh/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/shakealert](https://mimirwiki.com/zh/wiki/shakealert)

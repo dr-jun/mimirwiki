@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/5g-standalone
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/5g-standalone](https://mimirwiki.com/pt/wiki/5g-standalone)
+
 # 5G Standalone (SA)
 
 > Diferentemente do 5G Non-Standalone (NSA), que combina rádios 5G com um núcleo LTE, o 5G Standalone (SA) executa as estações-base e o núcleo da rede em 5G, possibilitando o network slicing e serviços de latência ultrabaixa. Na Coreia do Sul, após a KT (julho de 2021), a LG Uplus lança o 5G SA em nível nacional em 2026-11-30 e a SK Telecom em 2026-12-01.
@@ -113,3 +115,6 @@ O Ministério da Ciência e TIC anunciou que esclarecerá os critérios para ser
 ## Citar esta página
 
 Mimirwiki. "5G Standalone (SA)." Versão 6d9432e0, 2026-11-26. https://mimirwiki.com/pt/wiki/5g-standalone
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/5g-standalone](https://mimirwiki.com/pt/wiki/5g-standalone)

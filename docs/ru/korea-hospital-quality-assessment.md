@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ru/wiki/korea-hospital-quality-assessment)
+
 # Оценка качества больничной помощи в Южной Корее
 
 > Министерство здравоохранения и социального обеспечения Южной Кореи оценивает больницы по шести областям. От итоговой категории зависят выплаты из системы Национального медицинского страхования. 3 декабря 2026 года правительство одобрило первую за 13 лет комплексную реформу. С 2028 года многопрофильные больницы третичного уровня будут оцениваться по 57 показателям, а другие больницы общего профиля по 60. Реформа предусматривает переход к оценке по фиксированным критериям и усиление роли больниц в лечении тяжёлых пациентов и оказании помощи на региональном уровне.
@@ -132,3 +134,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Оценка качества больничной помощи в Южной Корее." Версия 73c79e1e, 2026-12-03. https://mimirwiki.com/ru/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ru/wiki/korea-hospital-quality-assessment)

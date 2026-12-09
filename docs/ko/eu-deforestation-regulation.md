@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-deforestation-regulation](https://mimirwiki.com/ko/wiki/eu-deforestation-regulation)
+
 # EU 산림전용 방지 규정 (EUDR)
 
 > EU 산림전용 방지 규정(EUDR, 규정 (EU) 2023/1115)은 소·코코아·커피·팜유·대두·목재·고무 및 지정 파생품의 EU 유통·수출 시 2020년 12월 31일 이후 산림전용 무관성, 합법적 생산, TRACES 정보시스템 실사 제출을 요구하는 법령이다. 중견·대기업은 2026년 12월 30일, 기타 영세·소기업은 2027년 6월 30일부터 적용된다.
@@ -128,3 +130,6 @@ EU 산림전용 방지 규정 제9조에 따라 사업자(operator)는 제품명
 ## 이 문서 인용하기
 
 Mimirwiki. "EU 산림전용 방지 규정 (EUDR)." 버전 ed451070, 2026-11-30. https://mimirwiki.com/ko/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-deforestation-regulation](https://mimirwiki.com/ko/wiki/eu-deforestation-regulation)

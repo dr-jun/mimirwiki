@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/google-wallet](https://mimirwiki.com/de/wiki/google-wallet)
+
 # Google Wallet
 
 > Auf dem iPhone (in den USA am 17.11.2026 eingeführt) speichert Google Wallet Bordkarten, Veranstaltungstickets, Treue- und Fitnesskarten, Belege, Paketverfolgung aus Gmail und gespeicherte Zahlungskarten für Online-Zahlungen mit Google Pay. Kontaktloses Bezahlen per Tap im Geschäft wird jedoch nicht unterstützt.
@@ -108,3 +110,6 @@ Laut der Google-Wallet-Hilfe müssen Android-Nutzer eine Bildschirmsperre einric
 ## Diese Seite zitieren
 
 Mimirwiki. "Google Wallet." Version 13f8cc2a, 2026-11-26. https://mimirwiki.com/de/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/google-wallet](https://mimirwiki.com/de/wiki/google-wallet)

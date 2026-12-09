@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/llama-cpp](https://mimirwiki.com/hi/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp ggml-org द्वारा अनुरक्षित एक ओपन-सोर्स C/C++ इन्फरेंस इंजन है, जो उपभोक्ता और वर्कस्टेशन हार्डवेयर पर बड़े भाषा मॉडल को स्थानीय रूप से चलाने के लिए बनाया गया है। 26 नवंबर 2026 को ggml-org ने Hugging Face पर AMD Ryzen और Radeon बेंचमार्क डैशबोर्ड जारी किया, जो मॉडलों, बिल्डों और क्वांटाइज़ेशन में शून्य संदर्भ गहराई से PP512 प्रॉम्प्ट प्रोसेसिंग और TG128 टोकन जनरेशन को अलग-अलग मापता है।
@@ -116,3 +118,6 @@ Hugging Face डैशबोर्ड पर शुरुआती हार्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "llama.cpp." संस्करण 05ac5691, 2026-11-28. https://mimirwiki.com/hi/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/llama-cpp](https://mimirwiki.com/hi/wiki/llama-cpp)

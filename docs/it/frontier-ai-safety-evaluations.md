@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/it/wiki/frontier-ai-safety-evaluations)
+
 # Valutazioni della sicurezza dell’IA di frontiera
 
 > Le valutazioni della sicurezza dell’IA di frontiera verificano se i sistemi avanzati comportano gravi rischi per la cybersicurezza o la sicurezza nazionale, legati alla persuasione o alla perdita del controllo umano. L’AI Security Institute britannico (AISI, rinominato nel febbraio 2025) e il Center for AI Standards and Innovation statunitense (CAISI, presso il NIST) conducono test prima della messa in servizio in base ad accordi con gli sviluppatori. L’8 dicembre 2026 Microsoft ha pubblicato «AI Safety Can't Wait», proponendo più test, limiti di legge alle capacità pericolose, controlli KYC basati sul rischio e un coordinamento internazionale.
@@ -120,3 +122,6 @@ No. Secondo l’AI Security Institute del Regno Unito, la scienza delle valutazi
 ## Cita questa pagina
 
 Mimirwiki. "Valutazioni della sicurezza dell’IA di frontiera." Versione 49b28bfd, 2026-12-09. https://mimirwiki.com/it/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/it/wiki/frontier-ai-safety-evaluations)

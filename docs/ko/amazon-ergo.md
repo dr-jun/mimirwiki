@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-ergo
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/amazon-ergo](https://mimirwiki.com/ko/wiki/amazon-ergo)
+
 # 아마존 에르고
 
 > 2026년 12월 1일 발표된 아마존 에르고는 아마존이 자체 개발해 가중치를 공개한 첫 모델로, 전체 1.1조 매개변수 중 토큰당 550억 개만 활성화하는 전문가 혼합(mixture of experts, MoE) 구조를 사용한다. 최대 100만 토큰 입력 문맥과 131,072토큰 출력을 지원하며, 허깅페이스(Hugging Face)에서 가중치를 내려받아 자체 운영하거나 아마존 베드록(Amazon Bedrock)에서 100만 토큰당 입력 1달러, 출력 3달러(Global CRIS 표준 기준)로 이용할 수 있다. 같은 날 SGLang과 Miles 개발진도 출시 당일(Day-0) 추론 및 후속 학습 지원을 발표했다.
@@ -131,3 +133,6 @@ AWS 베드록 모델 카드는 2026년 5월로, 허깅페이스 Amazon-FMR/Ergo 
 ## 이 문서 인용하기
 
 Mimirwiki. "아마존 에르고." 버전 2802f96e, 2026-12-02. https://mimirwiki.com/ko/wiki/amazon-ergo
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/amazon-ergo](https://mimirwiki.com/ko/wiki/amazon-ergo)

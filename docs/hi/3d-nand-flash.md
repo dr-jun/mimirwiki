@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/3d-nand-flash](https://mimirwiki.com/hi/wiki/3d-nand-flash)
+
 # 3D NAND फ़्लैश
 
 > 3D NAND फ़्लैश एक गैर-वाष्पशील मेमोरी तकनीक है, जिसमें प्रति इकाई क्षेत्र भंडारण घनत्व बढ़ाने के लिए फ़्लैश सेल ऊर्ध्वाधर परतों में रखे जाते हैं। SK hynix की 321-परत वाली QLC क्लाइंट SSD (1 TB और 2 TB) व्यावसायिक उत्पाद हैं। ISSCC 2027 के अग्रिम कार्यक्रम में SK hynix की 375-परत वाली, Samsung की 5XX-परत वाली और Solidigm की 240-परत वाली PLC मेमोरी पर शोधपत्र सूचीबद्ध हैं।
@@ -122,3 +124,6 @@ SLC कैशिंग में मल्टी-बिट NAND फ़्लै�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "3D NAND फ़्लैश." संस्करण 4b91ebb4, 2026-11-30. https://mimirwiki.com/hi/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/3d-nand-flash](https://mimirwiki.com/hi/wiki/3d-nand-flash)

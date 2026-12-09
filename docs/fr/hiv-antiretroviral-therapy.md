@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/fr/wiki/hiv-antiretroviral-therapy)
+
 # Traitement antirétroviral du VIH
 
 > Le traitement antirétroviral du VIH (TAR) supprime la réplication du VIH pour protéger l’immunité et prévenir le sida et la transmission. Les estimations 2026 de l’ONUSIDA montrent que 32,1 millions des 41,0 millions de personnes vivant avec le VIH (78%) recevaient un TAR en 2025, avec 95% de suppression virale parmi les patients traités, tandis qu’environ 8,8 millions restaient non traités ; les directives de l’OMS de janvier 2026 réaffirment les schémas à base de dolutégravir comme traitement privilégié.
@@ -123,3 +125,6 @@ Les estimations de l’ONUSIDA pour 2025 montrent que l’accès au traitement a
 ## Citer cette page
 
 Mimirwiki. "Traitement antirétroviral du VIH." Version 577c8f93, 2026-12-01. https://mimirwiki.com/fr/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/fr/wiki/hiv-antiretroviral-therapy)

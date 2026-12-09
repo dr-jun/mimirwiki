@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/iphone-duo
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/iphone-duo](https://mimirwiki.com/ar/wiki/iphone-duo)
+
 # آيفون ديو (iPhone Duo)
 
 > آيفون ديو هو أول هاتف ذكي من أبل قابل للطي على غرار الكتاب، أُعلن عنه في 9 سبتمبر 2026 وطُرح عالمياً في 23 أكتوبر 2026 بسعر يبدأ من 1,999 دولار. يجمع بين شاشة غلاف خارجية Super Retina XDR مقاس 5.4 بوصة وشاشة داخلية OLED مقاس 7.6 بوصة بتشطيب نانوي، ويعمل بشريحة Apple A20 Pro ونظام iOS 27.
@@ -114,3 +116,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "آيفون ديو (iPhone Duo)." الإصدار 98cc4597, 2026-11-28. https://mimirwiki.com/ar/wiki/iphone-duo
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/iphone-duo](https://mimirwiki.com/ar/wiki/iphone-duo)

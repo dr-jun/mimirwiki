@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ru/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # Двухпартийный закон США о доступности жизни и рабочих местах 2026 года
 
 > BAAJA (H.R. 2347) представляет собой федеральный закон США о разрешительных процедурах и энергетике, подписанный 3 декабря 2026 года. Он вносит поправки в законы о национальной экологической политике, чистой воде, исчезающих видах, электроэнергетике и охране исторического наследия, устанавливает 150-дневный срок для отдельных судебных обжалований, продлевает максимальный срок разрешений NPDES до 10 лет и вводит правила распределения расходов на электроснабжение центров обработки данных.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Двухпартийный закон США о доступности жизни и рабочих местах 2026 года." Версия 4096b896, 2026-12-07. https://mimirwiki.com/ru/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ru/wiki/bipartisan-american-affordability-and-jobs-act)

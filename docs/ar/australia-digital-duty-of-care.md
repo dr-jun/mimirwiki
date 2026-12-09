@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care)
+
 # واجب العناية الرقمية في أستراليا
 
 > واجب العناية الرقمية في أستراليا إطار قانوني أُقرّ بموجب مشروع قانون تعديل السلامة على الإنترنت (واجب العناية الرقمية) لعام 2026، الذي مرّره البرلمان في 25 نوفمبر 2026. يُلزم المنصات والتطبيقات والألعاب وروبوتات الدردشة بالذكاء الاصطناعي باتخاذ إجراءات استباقية للحد من الأضرار الجسيمة على المستخدمين، مع عقوبات تصل إلى 5% من الإيرادات السنوية العالمية، وفترة انتقالية مدتها 12 شهرًا بعد الموافقة الملكية.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "واجب العناية الرقمية في أستراليا." الإصدار b7895c78, 2026-11-28. https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care](https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care)

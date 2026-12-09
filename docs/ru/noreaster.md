@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/noreaster](https://mimirwiki.com/ru/wiki/noreaster)
+
 # Нор'истер (Nor'easter)
 
 > Нор'истер представляет собой крупномасштабный внетропический прибрежный циклон, формирующийся у восточного побережья США и названный по сильным ветрам, дующим против часовой стрелки с северо-востока. Чаще всего наблюдается с сентября по апрель. Один нор'истер может сочетать сильные прибрежные дожди, снег в глубине материка, разрушительный ветер и прибрежные наводнения, как в прогнозе NOAA о прибрежном шторме в неделю Дня благодарения в ноябре 2026 года.
@@ -115,3 +117,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Нор'истер (Nor'easter)." Версия 4a8b4ec3, 2026-11-28. https://mimirwiki.com/ru/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/noreaster](https://mimirwiki.com/ru/wiki/noreaster)

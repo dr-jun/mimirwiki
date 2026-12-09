@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/grok-bot](https://mimirwiki.com/hi/wiki/grok-bot)
+
 # Grok Bot
 
 > Grok Bot 1.4.0 (30 नवंबर 2026 को जारी) में Grok ने इवेंट ट्रिगर और फ़िल्टर जोड़े ताकि तय समय पर जाँच करने के बजाय ईमेल, Slack संदेश, GitHub अपडेट या वेबहुक आने पर रूटीन तुरंत शुरू हो सकें। 1 दिसंबर 2026 को संस्करण 1.6.0 रूटीन और वॉइस-कॉल सुधारों के साथ आया, जबकि मीडिया रिपोर्टों में बताया गया कि इवेंट ट्रिगर शुरुआत में 10% उपयोगकर्ताओं से चरणबद्ध तरीके से लागू किए जा रहे थे। आधिकारिक दस्तावेज़ समर्थित ऐप ट्रिगर का विवरण देता है और स्पष्ट करता है कि Slack डायरेक्ट संदेश तुरंत ट्रिगर नहीं कर सकते बल्कि अंतराल जाँच का उपयोग करते हैं। पूर्ण रोलआउट और प्रति-प्लान उपलब्धता अभी अपुष्ट हैं।
@@ -124,3 +126,6 @@ Grok Bot दोहराए जाने वाले कार्यों क�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Grok Bot." संस्करण f387a68b, 2026-12-02. https://mimirwiki.com/hi/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/grok-bot](https://mimirwiki.com/hi/wiki/grok-bot)

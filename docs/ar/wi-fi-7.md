@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/wi-fi-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/wi-fi-7](https://mimirwiki.com/ar/wiki/wi-fi-7)
+
 # واي فاي 7 (IEEE 802.11be)
 
 > الواي فاي 7 (IEEE 802.11be) جيل من الشبكات المحلية اللاسلكية يتميز بعرض قناة 320 ميغاهرتز، وتشغيل الروابط المتعددة عبر عدة نطاقات ترددية، وأمان محسّن. وفي 26 نوفمبر 2026 أعلنت وزارة العلوم وتكنولوجيا المعلومات والاتصالات في كوريا الجنوبية إتمام ترقية الواي فاي 7 في 32,847 حافلة للمدن والمناطق الحضرية، برفع حصة البيانات الشهرية لكل حافلة إلى 330 غيغابايت والحد الأدنى المضمون للسرعة إلى 100 ميغابت في الثانية.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "واي فاي 7 (IEEE 802.11be)." الإصدار 322b0871, 2026-11-27. https://mimirwiki.com/ar/wiki/wi-fi-7
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/wi-fi-7](https://mimirwiki.com/ar/wiki/wi-fi-7)

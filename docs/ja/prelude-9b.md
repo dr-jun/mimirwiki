@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/prelude-9b
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/prelude-9b](https://mimirwiki.com/ja/wiki/prelude-9b)
+
 # Prelude 9B
 
 > Prelude 9Bは、OpenEuroLLMコンソーシアムが開発した90億9500万パラメータの密な基盤言語モデルで、Apache 2.0ライセンスで公開されている。CINECAのスーパーコンピューターLeonardo上で、欧州の言語を中心とする35言語の約10兆トークンを用いて学習された。後続のファインチューニングに向けて、チェックポイント、学習データ、設定、評価結果が公開されている。
@@ -138,3 +140,6 @@ OpenEuroLLMは、そのまま使うことを推奨していない。Prelude 9B�
 ## このページを引用する
 
 Mimirwiki. "Prelude 9B." 版 12bfe017, 2026-12-04. https://mimirwiki.com/ja/wiki/prelude-9b
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/prelude-9b](https://mimirwiki.com/ja/wiki/prelude-9b)

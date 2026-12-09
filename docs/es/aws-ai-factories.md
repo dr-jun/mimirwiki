@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/aws-ai-factories](https://mimirwiki.com/es/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factories instala hardware de IA dedicado y servicios de AWS totalmente gestionados en el centro de datos del cliente. El cliente aporta espacio, electricidad y refrigeración, y AWS opera los clústeres de AWS Trainium y de GPU de NVIDIA, la red y Amazon Bedrock. El 2 de diciembre de 2026, AWS incorporó los modelos Claude de Anthropic y de OpenAI para su uso en las instalaciones del cliente a través de Amazon Bedrock.
@@ -142,3 +144,6 @@ Según las preguntas frecuentes de AWS AI Factories de diciembre de 2026, las op
 ## Citar esta página
 
 Mimirwiki. "AWS AI Factories." Versión ef8dcd1d, 2026-12-03. https://mimirwiki.com/es/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/aws-ai-factories](https://mimirwiki.com/es/wiki/aws-ai-factories)

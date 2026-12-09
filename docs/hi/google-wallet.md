@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/google-wallet](https://mimirwiki.com/hi/wiki/google-wallet)
+
 # Google वॉलेट (Google Wallet)
 
 > iPhone पर (जो 2026-11-17 को अमेरिका में लॉन्च हुआ), Google Wallet बोर्डिंग पास, इवेंट टिकट, लॉयल्टी और जिम कार्ड, रसीदें, Gmail से पैकेज ट्रैकिंग और ऑनलाइन Google Pay चेकआउट के लिए सेव किए गए भुगतान कार्ड संग्रहीत करता है, लेकिन स्टोर में टैप-टू-पे का समर्थन नहीं करता।
@@ -108,3 +110,6 @@ Google Wallet सहायता के अनुसार, Android उपयो
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Google वॉलेट (Google Wallet)." संस्करण 5060c05e, 2026-11-26. https://mimirwiki.com/hi/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/google-wallet](https://mimirwiki.com/hi/wiki/google-wallet)

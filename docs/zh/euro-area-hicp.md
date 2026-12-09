@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/euro-area-hicp](https://mimirwiki.com/zh/wiki/euro-area-hicp)
+
 # 欧元区协调消费者价格指数
 
 > 欧元区协调消费者价格指数（HICP）是欧盟统计局按统一方法衡量欧元区各国消费者价格通胀的指标。欧盟统计局先发布初步估计值，随后公布完整数据。2026年10月，欧元区HICP同比涨幅由9月的3.8%升至4.0%，环比上涨0.5%。11月初步估计值定于2026年12月1日发布。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧元区协调消费者价格指数." 版本 9fc91d87, 2026-11-30. https://mimirwiki.com/zh/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/euro-area-hicp](https://mimirwiki.com/zh/wiki/euro-area-hicp)

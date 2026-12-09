@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/meta-muse](https://mimirwiki.com/ko/wiki/meta-muse)
+
 # 메타 뮤즈 (Meta Muse)
 
 > 메타 뮤즈는 메타의 Muse Spark 모델을 기반으로 연결된 앱·웹사이트 및 월마트 등 유통 게이트웨이에서 사용자 승인 작업을 실행하는 개인 AI 에이전트이다. 2026년 9월 미국, 11월 영국 출시에 이어 12월 7일 EU 18세 이상 이용자에게 iOS·Android·웹(muse.ai)·WhatsApp으로 무료 및 선택형 유료 플랜과 함께 출시되었다.
@@ -133,3 +135,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "메타 뮤즈 (Meta Muse)." 버전 a20aba79, 2026-12-08. https://mimirwiki.com/ko/wiki/meta-muse
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/meta-muse](https://mimirwiki.com/ko/wiki/meta-muse)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dignity-act](https://mimirwiki.com/ja/wiki/dignity-act)
+
 # Dignity Act（H.R. 4393）
 
 > Dignity Act（H.R. 4393）は、第119期米国連邦議会下院のサラザール議員とエスコバル議員が提出した超党派の移民法案です。国境警備と義務的E-Verifyに加え、適格な無登録移民を対象とする7年間の更新制「尊厳プログラム」を提案しており、2026年11月には共同提出議員が56名に達しました。ただし、現時点では提案段階の法案であり、成立した法律ではありません。
@@ -116,3 +118,6 @@ H.R. 4393は、国境警備の強化と義務的E-Verifyに加え、2020年12月
 ## このページを引用する
 
 Mimirwiki. "Dignity Act（H.R. 4393）." 版 ee94f2c2, 2026-11-28. https://mimirwiki.com/ja/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dignity-act](https://mimirwiki.com/ja/wiki/dignity-act)

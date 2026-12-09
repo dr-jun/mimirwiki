@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-antigravity-cli
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/google-antigravity-cli](https://mimirwiki.com/hi/wiki/google-antigravity-cli)
+
 # Google Antigravity CLI
 
 > Antigravity CLI, Google Cloud इंटीग्रेशन के साथ Google Antigravity के डेवलपर इकोसिस्टम का हिस्सा है। यह टर्मिनल से कोडिंग के काम, कस्टम Skills और विनिर्देश-आधारित एजेंट कार्यप्रक्रियाएँ चलाने की सुविधा देता है। 26 नवंबर 2026 को एक उपयोगकर्ता ने GitHub इश्यू #1890 में बताया कि `agy acp --agent` से कस्टम एजेंट चलाने पर v1.5.17 में v1.5.16 की तुलना में लगभग चार गुना Gemini कोटा खर्च हुआ। परियोजना के एक अनुरक्षक ने बताया कि कस्टम एजेंटों के लिए कोटा कटौती की दर अधिक है। सभी खातों और मॉडलों पर लागू कोई निश्चित गुणक प्रकाशित नहीं किया गया है।
@@ -112,3 +114,6 @@ Google Codelabs के आधिकारिक ट्यूटोरियल �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Google Antigravity CLI." संस्करण 1b39b822, 2026-11-29. https://mimirwiki.com/hi/wiki/google-antigravity-cli
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/google-antigravity-cli](https://mimirwiki.com/hi/wiki/google-antigravity-cli)

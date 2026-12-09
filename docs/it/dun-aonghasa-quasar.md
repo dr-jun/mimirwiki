@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/dun-aonghasa-quasar](https://mimirwiki.com/it/wiki/dun-aonghasa-quasar)
+
 # Quasar Dún Aonghasa
 
 > Il Quasar Dún Aonghasa (EUCL J150452.291+625224.39, o J1504+6252) è il primo quasar confermato spettroscopicamente oltre il redshift z = 8, individuato da Euclid dell'ESA e confermato con Keck, LBT, HST e JWST nel novembre 2026. Situato a z = 8.129 (circa 630 milioni di anni dopo il Big Bang), ospita un buco nero supermassiccio stimato in 360 milioni di masse solari.
@@ -121,3 +123,6 @@ No. Sulla base delle calibrazioni H-beta e Mg II, l'articolo della scoperta stim
 ## Cita questa pagina
 
 Mimirwiki. "Quasar Dún Aonghasa." Versione 753c9b35, 2026-12-01. https://mimirwiki.com/it/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/dun-aonghasa-quasar](https://mimirwiki.com/it/wiki/dun-aonghasa-quasar)

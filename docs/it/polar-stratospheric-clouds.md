@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/polar-stratospheric-clouds](https://mimirwiki.com/it/wiki/polar-stratospheric-clouds)
+
 # Nubi stratosferiche polari
 
 > Le nubi stratosferiche polari (PSC) si formano in inverno tra 15 e 30 km di quota, quando l'aria della stratosfera polare scende al di sotto di circa 195 K. Sono costituite da goccioline di soluzione ternaria sopraffusa, cristalli di acido nitrico triidrato o ghiaccio d'acqua. Nelle nubi di ghiaccio, dette madreperlacee, la diffrazione e l'interferenza della luce producono iridescenza. Sulla superficie delle particelle delle PSC avvengono reazioni eterogenee che attivano il cloro e riducono l'ozono stratosferico.
@@ -124,3 +126,6 @@ Secondo Spaceweather.com, il fenomeno del 6 dicembre 2026 ha preceduto il raffre
 ## Cita questa pagina
 
 Mimirwiki. "Nubi stratosferiche polari." Versione 22a41b6b, 2026-12-07. https://mimirwiki.com/it/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/polar-stratospheric-clouds](https://mimirwiki.com/it/wiki/polar-stratospheric-clouds)

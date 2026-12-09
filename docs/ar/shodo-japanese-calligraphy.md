@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/shodo-japanese-calligraphy
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy)
+
 # شودو (فن الخط الياباني)
 
 > شودو فن الخط الياباني التقليدي وممارسة اجتماعية تشمل كتابة الكانجي والكانا بالفرشاة والحبر وحجر طحن الحبر والورق، ونقش الأختام (تينكوكو). وهو جزء من الحياة اليومية والمراسم، كما في تقليد كاكيزومي في رأس السنة وكتابة الرسائل والتوقيع في سجلات الضيوف. وفي 1 ديسمبر 2026، أُدرج «شودو، فن الخط في اليابان» (رقم 02263) رسميًا في القائمة التمثيلية للتراث الثقافي غير المادي للبشرية لدى اليونسكو، ليصبح العنصر الياباني الرابع والعشرين فيها.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شودو (فن الخط الياباني)." الإصدار 97d6a41f, 2026-12-05. https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy)

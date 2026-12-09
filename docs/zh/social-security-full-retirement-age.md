@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/social-security-full-retirement-age](https://mimirwiki.com/zh/wiki/social-security-full-retirement-age)
+
 # 社会保障全额退休年龄
 
 > 根据联邦社会保障法（42 U.S.C. §416 及 20 CFR §404.409），全额退休年龄由1938年以前出生者的65岁，逐步提高至1960年及以后出生者的67岁。最早于62岁申领会永久减少月度福利，超过全额退休年龄延后申领，福利最多可增加至70岁。2026年11月20日，《申领年龄清晰化法案》（Claiming Age Clarity Act，H.R. 5284）签署成为法律，指示社会保障局在机构材料中以“标准月度福利年龄”取代“全额退休年龄”一词，但不改变法定福利年龄。
@@ -119,3 +121,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "社会保障全额退休年龄." 版本 ac9f4a83, 2026-11-29. https://mimirwiki.com/zh/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/social-security-full-retirement-age](https://mimirwiki.com/zh/wiki/social-security-full-retirement-age)

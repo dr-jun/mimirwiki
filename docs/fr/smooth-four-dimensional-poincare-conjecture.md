@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # Conjecture de Poincaré lisse en dimension quatre
 
 > En 1982, Michael H. Freedman a démontré la conjecture topologique de Poincaré en dimension 4 : toute variété topologique de dimension 4 homotopiquement équivalente à S^4 lui est homéomorphe. La question de l’équivalence lisse (difféomorphisme) est restée ouverte. Un contre-exemple est appelé sphère exotique de dimension 4. Le 4 décembre 2026, OpenAI a ajouté six prépublications (famille 381) et une formalisation en Lean à github.com/openai/math, affirmant qu’un modèle d’IA interne avait construit des sphères exotiques de dimension 4 à l’aide de l’homologie de Khovanov et de monopôles non abéliens. La vérification indépendante, l’évaluation par les pairs et l’audit des axiomes utilisés dans Lean restent à confirmer.
@@ -118,3 +120,6 @@ Même lorsque la preuve passe la vérification de types de Lean, des mathématic
 ## Citer cette page
 
 Mimirwiki. "Conjecture de Poincaré lisse en dimension quatre." Version 336c36a3, 2026-12-07. https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture)

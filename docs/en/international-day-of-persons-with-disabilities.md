@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/wiki/international-day-of-persons-with-disabilities)
+
 # International Day of Persons with Disabilities
 
 > Proclaimed by United Nations General Assembly Resolution 47/3 in 1992, the International Day of Persons with Disabilities is observed each year on December 3. The 2026 observance marks the 20th anniversary of the adoption of the Convention on the Rights of Persons with Disabilities (CRPD), with UN Headquarters scheduling a virtual commemorative event on December 3, 2026, from 10:00 AM to 1:00 PM EST. In his 2026 message, UN Secretary-General Antonio Guterres notes that over 90 percent of countries now have laws guaranteeing disability rights, while warning that real-world progress remains uneven.
@@ -122,3 +124,6 @@ The December 3 observance is a non-binding annual awareness and advocacy campaig
 ## Cite this page
 
 Mimirwiki. "International Day of Persons with Disabilities." Version 7a8bc350, 2026-12-02. https://mimirwiki.com/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/wiki/international-day-of-persons-with-disabilities)

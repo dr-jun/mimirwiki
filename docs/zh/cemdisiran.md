@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cemdisiran](https://mimirwiki.com/zh/wiki/cemdisiran)
+
 # Cemdisiran（Livsayis）
 
 > 2026 年 11 月 18 日，美国食品药品监督管理局（FDA）通过优先审评批准 Livsayis（cemdisiran，NDA 221251）用于治疗抗乙酰胆碱受体（AChR）抗体阳性的成人全身型重症肌无力（gMG），使其成为首个获 FDA 批准用于 gMG 的 siRNA 疗法，也是源自 Alnylam RNAi 平台的第七款获 FDA 批准药物。该批准基于 3 期 NIMBLE 试验（NCT05070858），在该试验中，每 12 周单药给药 cemdisiran 600 mg 在第 24 周将 MG-ADL 总分较安慰剂校正后降低了 2.3 分（p = 0.0005）。由于补体抑制会增加对脑膜炎奈瑟菌（Neisseria meningitidis）的易感性，Livsayis 带有针对严重脑膜炎球菌感染的黑框警告，且仅通过受限的 Livsayis REMS 计划配发。
@@ -139,3 +141,6 @@ Cemdisiran 由 Alnylam Pharmaceuticals 发现并推进至 2 期开发阶段，�
 ## 引用本页
 
 Mimirwiki. "Cemdisiran（Livsayis）." 版本 0a2accdf, 2026-11-25. https://mimirwiki.com/zh/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cemdisiran](https://mimirwiki.com/zh/wiki/cemdisiran)

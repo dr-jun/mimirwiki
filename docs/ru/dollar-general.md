@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dollar-general
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dollar-general](https://mimirwiki.com/ru/wiki/dollar-general)
+
 # Dollar General
 
 > Dollar General – американская сеть магазинов низких цен у дома, основанная в 1939 году. На 30 октября 2026 года сеть насчитывала 21 220 магазинов в США и Мексике. Основу ассортимента составляют расходные и сезонные товары, одежда и товары для дома. 3 декабря 2026 года компания сообщила, что в III квартале 2026 финансового года чистая выручка составила 11,1 млрд долл. США (+4,5% год к году), сопоставимые продажи выросли на 3,1%, операционная прибыль достигла 476,5 млн долл. США (+11,9%), а разводнённая прибыль на акцию составила 1,49 долл. США (+16,4%). Компания также обновила прогноз на 2026 финансовый год и представила план примерно на 4 725 проектов в сфере недвижимости на 2027 финансовый год.
@@ -125,3 +127,6 @@ Dollar General Corporation была основана в 1939 году. Её шт
 ## Цитировать эту страницу
 
 Mimirwiki. "Dollar General." Версия f907a4b2, 2026-12-06. https://mimirwiki.com/ru/wiki/dollar-general
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dollar-general](https://mimirwiki.com/ru/wiki/dollar-general)

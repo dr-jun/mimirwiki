@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/type-2-diabetes](https://mimirwiki.com/wiki/type-2-diabetes)
+
 # Type 2 Diabetes
 
 > Type 2 diabetes is a chronic metabolic disease caused by insulin resistance and relative insulin deficiency, leading to persistently elevated blood glucose. Accounting for most diabetes cases worldwide, it often develops gradually without early symptoms and is diagnosed through clinical blood tests (A1C >= 6.5%, fasting blood sugar >= 126 mg/dL, or 2-hour OGTT >= 200 mg/dL).
@@ -136,3 +138,6 @@ No. NIDDK states that over-the-counter blood glucose meters cannot diagnose diab
 ## Cite this page
 
 Mimirwiki. "Type 2 Diabetes." Version f0eb7899, 2026-11-30. https://mimirwiki.com/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/wiki/type-2-diabetes](https://mimirwiki.com/wiki/type-2-diabetes)

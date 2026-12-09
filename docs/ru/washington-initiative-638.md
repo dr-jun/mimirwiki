@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/washington-initiative-638](https://mimirwiki.com/ru/wiki/washington-initiative-638)
+
 # Инициатива № 638 штата Вашингтон (IL26-638)
 
 > Инициатива № 638 штата Вашингтон (официально «Инициатива, внесённая в законодательное собрание штата, IL26-638») регулирует допуск к школьным спортивным соревнованиям среди девушек. Итоги голосования по инициативе на всеобщих выборах 3 ноября 2026 года официально утвердили 3 декабря. В тот же день судья Высшего суда округа Кинг Морин Макки вынесла предварительный запрет, сохранивший действие прежних правил допуска на время разбирательства. 4 декабря 2026 года были поданы уведомления об обжаловании запрета в Верховном суде штата Вашингтон.
@@ -116,3 +118,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Инициатива № 638 штата Вашингтон (IL26-638)." Версия a3786299, 2026-12-05. https://mimirwiki.com/ru/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/washington-initiative-638](https://mimirwiki.com/ru/wiki/washington-initiative-638)

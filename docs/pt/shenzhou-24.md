@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shenzhou-24
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/shenzhou-24](https://mimirwiki.com/pt/wiki/shenzhou-24)
+
 # Shenzhou-24
 
 > Shenzhou-24 é um voo espacial tripulado chinês lançado em 25 de novembro de 2026 de Jiuquan para a estação espacial Tiangong, transportando o comandante Tang Hongbo, Wu Yi e o primeiro astronauta estrangeiro de Tiangong, o especialista de carga útil paquistanês Muhammad Zeeshan Ali. Após uma missão científica conjunta de cinco dias e a troca em 28 de novembro, Ali retornou em 30 de novembro na Shenzhou-23, enquanto Zhu Yangzhu permaneceu em Tiangong para um experimento orbital de um ano com Tang Hongbo e Wu Yi.
@@ -121,3 +123,6 @@ A Shenzhou-23 pousou no Sítio de Pouso de Dongfeng às 05:21 (horário de Pequi
 ## Citar esta página
 
 Mimirwiki. "Shenzhou-24." Versão d4c8f34a, 2026-12-01. https://mimirwiki.com/pt/wiki/shenzhou-24
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/shenzhou-24](https://mimirwiki.com/pt/wiki/shenzhou-24)

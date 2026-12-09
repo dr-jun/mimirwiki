@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/postpartum-depression](https://mimirwiki.com/zh/wiki/postpartum-depression)
+
 # 产后抑郁症
 
 > 不少父母在孩子出生后数天内出现短暂的情绪低落，通常在两周内缓解。产后抑郁症的症状更严重或持续更久，会影响日常活动和婴儿照护。韩国、美国和英国的公共卫生机构介绍了爱丁堡产后抑郁量表（EPDS）等筛查工具、心理治疗和药物治疗选项，以及公共心理咨询转介渠道。
@@ -120,3 +122,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "产后抑郁症." 版本 a960c7a6, 2026-11-29. https://mimirwiki.com/zh/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/postpartum-depression](https://mimirwiki.com/zh/wiki/postpartum-depression)

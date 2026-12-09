@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korean-bioindustry-survey](https://mimirwiki.com/de/wiki/korean-bioindustry-survey)
+
 # Südkoreanische Bioindustrie-Erhebung
 
 > Die südkoreanische Bioindustrie-Erhebung ist eine jährliche nationale Statistik, die vom Industrieministerium und der Korea Biotechnology Industry Organization erstellt wird und acht Bioindustrie-Sektoren abdeckt. Die am 26. November 2026 veröffentlichte Erhebung 2026 fasst die Gesamtjahresergebnisse 2025 von 1.343 Unternehmen zusammen: 26,8236 Billionen Won Produktion (+14,2 %) und 16,9556 Billionen Won Exporte (+21,4 %), während die Investitionen im Bio-Sektor um 12,7 % sanken.
@@ -126,3 +128,6 @@ Die Investitionen im Bio-Sektor fielen um 12,7 % auf 4,7898 Billionen Won, weil 
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanische Bioindustrie-Erhebung." Version 0ba38caa, 2026-11-27. https://mimirwiki.com/de/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korean-bioindustry-survey](https://mimirwiki.com/de/wiki/korean-bioindustry-survey)

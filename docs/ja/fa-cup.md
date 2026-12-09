@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fa-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fa-cup](https://mimirwiki.com/ja/wiki/fa-cup)
+
 # FAカップ
 
 > FAカップは、イングランドサッカー協会が主催する同国を代表する男子サッカーの勝ち抜き戦で、複数のリーグ階層のクラブが参加する。予選6ラウンドと本戦8ラウンドで構成され、決勝はウェンブリー・スタジアムで行われる。プレミアリーグとEFLチャンピオンシップのクラブは本戦3回戦から出場する。2026-27シーズンは、2026年12月7日に本戦3回戦の32試合の組み合わせ抽選が行われ、試合は2027年1月9日の週末を中心に、決勝は同年5月22日に予定されている。
@@ -133,3 +135,6 @@ FAの2026-27シーズンの賞金表によると、本戦3回戦では勝者に1
 ## このページを引用する
 
 Mimirwiki. "FAカップ." 版 6d0f7dc1, 2026-12-08. https://mimirwiki.com/ja/wiki/fa-cup
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fa-cup](https://mimirwiki.com/ja/wiki/fa-cup)

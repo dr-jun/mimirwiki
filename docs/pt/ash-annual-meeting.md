@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/ash-annual-meeting](https://mimirwiki.com/pt/wiki/ash-annual-meeting)
+
 # Reunião Anual da ASH
 
 > A Reunião Anual da ASH é a principal conferência anual do mundo em hematologia clássica e onco-hematologia. A organização costuma avaliar mais de 8.000 submissões e aceitar mais de 5.000 resumos para apresentações orais ou em pôster. A 68ª edição está prevista para 12 a 15 de dezembro de 2026, em Nova Orleans e on-line. Os resumos regulares foram publicados em 4 de novembro de 2026, e os resumos de última hora têm divulgação prevista para 7 de dezembro de 2026, às 9h no horário do leste dos EUA (ET). Os resumos da conferência têm caráter preliminar em relação aos artigos completos publicados em periódicos com revisão por pares.
@@ -129,3 +131,6 @@ Não. As apresentações da ASH divulgam resultados de estudos investigacionais 
 ## Citar esta página
 
 Mimirwiki. "Reunião Anual da ASH." Versão d4e86f02, 2026-12-06. https://mimirwiki.com/pt/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/ash-annual-meeting](https://mimirwiki.com/pt/wiki/ash-annual-meeting)

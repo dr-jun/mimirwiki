@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/qwen4-35b-a3b](https://mimirwiki.com/ja/wiki/qwen4-35b-a3b)
+
 # Qwen4-35B-A3B
 
 > Hugging Face、GitHub、QwenCloudで公開されたQwen4-35B-A3Bは、テキスト、画像、動画を入力でき、標準で100万トークンのコンテキストウィンドウを備える。40層のハイブリッド構成はGated DeltaNet 30層とQwen Sparse Attention 10層からなり、ルーティング対象のエキスパート256個のうち8個と、共有エキスパート1個を使用する。ISTA-DASLabは16 GB GPU向けのGGUF版を公開し、Atomic Chatはフラッシュストレージへのオフロードにより、2ビット版をiPhone 16 Pro上でローカル実行したとするデモを公開した。
@@ -122,3 +124,6 @@ Qwen4-35B-A3BとQwen4-35B-A3B-FP8はいずれもApache 2.0ライセンスで公�
 ## このページを引用する
 
 Mimirwiki. "Qwen4-35B-A3B." 版 87939c89, 2026-12-08. https://mimirwiki.com/ja/wiki/qwen4-35b-a3b
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/qwen4-35b-a3b](https://mimirwiki.com/ja/wiki/qwen4-35b-a3b)

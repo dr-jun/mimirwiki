@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age)
+
 # سن التقاعد القانوني في كوريا الجنوبية
 
 > الحد الأدنى القانوني لسن التقاعد في كوريا الجنوبية حاليًا هو 60 عامًا بموجب المادة 19 من قانون توظيف كبار السن. وفي 3 ديسمبر 2026، قدّم نواب مشروع القانون رقم 2223544، الذي يقترح جعل إعادة التوظيف إلزامية من حيث المبدأ من 2028 إلى 2037، ورفع سن التقاعد تدريجيًا إلى 65 عامًا بين 2029 و2037، رهنًا بالمداولات البرلمانية.
@@ -131,3 +133,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سن التقاعد القانوني في كوريا الجنوبية." الإصدار df526b31, 2026-12-04. https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age)

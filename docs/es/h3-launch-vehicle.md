@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/h3-launch-vehicle](https://mimirwiki.com/es/wiki/h3-launch-vehicle)
+
 # Vehículo de lanzamiento H3
 
 > El vehículo de lanzamiento H3 es el cohete orbital insignia de Japón, de dos etapas y propulsado por combustible líquido, desarrollado conjuntamente por JAXA y Mitsubishi Heavy Industries (MHI) como sucesor de los H-IIA y H-IIB. El 20 de noviembre de 2026, JAXA y MHI acordaron transferir a MHI la responsabilidad legal de operador de lanzamientos de los cohetes H3-22 con motores LE-9 Tipo 1A, a partir del Vuelo 11, programado para el 11 de enero de 2027.
@@ -123,3 +125,6 @@ No. La transferencia inicial abarca solo la configuración H3-22 con motores LE-
 ## Citar esta página
 
 Mimirwiki. "Vehículo de lanzamiento H3." Versión 98e76073, 2026-11-27. https://mimirwiki.com/es/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/h3-launch-vehicle](https://mimirwiki.com/es/wiki/h3-launch-vehicle)

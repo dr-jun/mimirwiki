@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ja/wiki/us-fda-food-recall-classification)
+
 # FDAの食品リコール分類
 
 > FDAは21 CFR Part 7 Subpart Cに基づき、規制対象の食品などのリコールを3段階に分類する。クラスIは重篤な健康被害や死亡が生じる相応の可能性がある場合、クラスIIは一時的または医学的に回復可能な健康被害のおそれがあるか、重篤な健康被害のおそれがごく低い場合、クラスIIIは健康被害が生じる可能性が低い場合である。
@@ -132,3 +134,6 @@ FDAは、2011年にFDA食品安全強化法（FSMA）第206条により追加さ
 ## このページを引用する
 
 Mimirwiki. "FDAの食品リコール分類." 版 b9b0600a, 2026-12-07. https://mimirwiki.com/ja/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ja/wiki/us-fda-food-recall-classification)

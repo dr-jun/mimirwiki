@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/google-search-services-history](https://mimirwiki.com/ru/wiki/google-search-services-history)
+
 # История сервисов Google Поиска
 
 > История сервисов Google Поиска определяет, сохраняются ли в аккаунте Google действия в Поиске, Картах, Покупках, Авиабилетах, Отелях, Переводчике и Новостях. 30 ноября 2026 года Google объявила о поэтапном внедрении по всему миру в ближайшие месяцы настройки, позволяющей сохранять историю и отказаться от использования будущих действий для обучения моделей генеративного ИИ.
@@ -114,3 +116,6 @@ Google объявила, что в ближайшие месяцы по всем
 ## Цитировать эту страницу
 
 Mimirwiki. "История сервисов Google Поиска." Версия d90109cb, 2026-12-01. https://mimirwiki.com/ru/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/google-search-services-history](https://mimirwiki.com/ru/wiki/google-search-services-history)

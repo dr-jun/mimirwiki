@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-employment-situation](https://mimirwiki.com/ru/wiki/us-employment-situation)
+
 # Ситуация с занятостью в США
 
 > «Ситуация с занятостью в США» представляет собой ежемесячный отчёт Бюро трудовой статистики США о числе рабочих мест вне сельского хозяйства, уровне безработицы, рабочем времени и заработке по данным отдельных обследований домохозяйств и работодателей. По отчёту за ноябрь 2026 года, опубликованному 4 декабря 2026 года, число рабочих мест вне сельского хозяйства сократилось на 6 000, а уровень безработицы составил 4,0 %.
@@ -132,3 +134,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Ситуация с занятостью в США." Версия d99a7247, 2026-12-04. https://mimirwiki.com/ru/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-employment-situation](https://mimirwiki.com/ru/wiki/us-employment-situation)

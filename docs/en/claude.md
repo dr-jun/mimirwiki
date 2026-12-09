@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/claude](https://mimirwiki.com/wiki/claude)
+
 # Claude
 
 > Claude is Anthropic's flagship family of large language models and assistant applications, launched in March 2023 and trained with Constitutional AI. Its lineup includes Haiku, Sonnet, Opus, Fable 5.2, and Mythos 5.2, accessible via claude.ai, Claude Code, the Anthropic API, Amazon Bedrock, and Google Cloud Vertex AI. Anthropic also created the Model Context Protocol (MCP) in November 2024. On December 8, 2026, Anthropic updated its Usage Policy and deployed cryptanalysis cyber safeguards on Opus 5.5, Fable 5.2, and Mythos 5.2 to prohibit developing novel methods to break widely used cryptography.
@@ -220,3 +222,6 @@ On December 8, 2026, Anthropic updated its Usage Policy and activated cyber safe
 ## Cite this page
 
 Mimirwiki. "Claude." Version 3b4f6b5d, 2026-12-09. https://mimirwiki.com/wiki/claude
+---
+
+Canonical page: [https://mimirwiki.com/wiki/claude](https://mimirwiki.com/wiki/claude)

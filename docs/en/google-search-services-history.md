@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/google-search-services-history](https://mimirwiki.com/wiki/google-search-services-history)
+
 # Google Search Services History
 
 > Google Search Services History is a Google Account setting managing saved activity across Search, Maps, Shopping, Flights, Hotels, Translate, and News. On November 30, 2026, Google announced a global rollout over the coming months of a control letting users keep history saved while opting out of future Search services activity being used for generative AI model training.
@@ -114,3 +116,6 @@ Google's November 30, 2026 announcement specifies that the new control lets user
 ## Cite this page
 
 Mimirwiki. "Google Search Services History." Version 1d1ba4e1, 2026-12-01. https://mimirwiki.com/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/wiki/google-search-services-history](https://mimirwiki.com/wiki/google-search-services-history)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/amazon-chronos-3](https://mimirwiki.com/ru/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > Chronos-3 доступна в пяти размерах, от chronos-3-tiny (25 млн параметров) до chronos-3-large (1,5 млрд), и поддерживает одномерное и многомерное прогнозирование, а также прогнозирование с учётом ковариат без дополнительного обучения (zero-shot). По сравнению с Chronos-2 максимальная длина контекста выросла с 8 192 до 32 768 шагов, а число уровней квантилей увеличилось с 21 до 103 (от 0,001 до 0,999). Модель позволяет учитывать описания событий на естественном языке, которые отдельная большая языковая модель преобразует в структурированный текст, и напрямую прогнозирует распределения суммы, максимума и минимума. Запись в блоге, тег v3.0.0 на GitHub, пакет PyPI версии 3.0.0 и карточки моделей на Hugging Face датированы 4 декабря 2026 года, а запись в разделе News файла README датирована 6 декабря 2026 года.
@@ -116,3 +118,6 @@ Chronos-3 выпускается в пяти вариантах с разным 
 ## Цитировать эту страницу
 
 Mimirwiki. "Amazon Chronos-3." Версия d637b74e, 2026-12-07. https://mimirwiki.com/ru/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/amazon-chronos-3](https://mimirwiki.com/ru/wiki/amazon-chronos-3)

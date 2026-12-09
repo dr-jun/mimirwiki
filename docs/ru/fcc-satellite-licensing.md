@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/fcc-satellite-licensing](https://mimirwiki.com/ru/wiki/fcc-satellite-licensing)
+
 # Лицензирование спутниковых систем FCC
 
 > В соответствии с 47 U.S.C. 301 и 47 CFR Part 25 FCC рассматривает заявки на спутниковые системы, вопросы совместного использования спектра, меры по сокращению образования космического мусора и сроки развёртывания, прежде чем выдать разрешение с условиями. 25 ноября 2026 года Бюро космической связи издало постановление DA 26-1273, разрешившее при соблюдении условий использовать резервные радиолинии телеметрии, слежения и управления (TT&C) в диапазоне Ka для группировки орбитальных центров обработки данных Starmind компании SpaceX численностью до 1 000 000 спутников на негеостационарных орбитах (NGSO). Срок запуска первого спутника установлен на 25 ноября 2033 года.
@@ -117,3 +119,6 @@ DA 26-1273 разрешает использовать полосы 18,8–19,3 
 ## Цитировать эту страницу
 
 Mimirwiki. "Лицензирование спутниковых систем FCC." Версия 2e157258, 2026-11-30. https://mimirwiki.com/ru/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/fcc-satellite-licensing](https://mimirwiki.com/ru/wiki/fcc-satellite-licensing)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/hi/wiki/elimination-of-mother-to-child-transmission)
+
 # माँ से बच्चे में संक्रमण के संचरण के उन्मूलन (EMTCT) का प्रमाणीकरण
 
 > EMTCT का WHO प्रमाणीकरण पुष्टि करता है कि किसी देश ने निरंतर प्रसवपूर्व देखभाल, जाँच और उपचार के माध्यम से माँ से बच्चे में एचआईवी और सिफिलिस के संचरण को जनस्वास्थ्य समस्या माने जाने की सीमाओं से नीचे ला दिया है। 1 दिसंबर 2026 को PAHO और UNAIDS ने गुयाना को यह प्रमाणीकरण पाने वाला लैटिन अमेरिका और कैरिबियन का 16वाँ देश या क्षेत्र बताया।
@@ -129,3 +131,6 @@ WHO ने 2022-2025 के लिए गुयाना में माँ स
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "माँ से बच्चे में संक्रमण के संचरण के उन्मूलन (EMTCT) का प्रमाणीकरण." संस्करण 27126e23, 2026-12-03. https://mimirwiki.com/hi/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/hi/wiki/elimination-of-mother-to-child-transmission)

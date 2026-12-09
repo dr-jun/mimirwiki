@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-quick
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/aws-quick](https://mimirwiki.com/ru/wiki/aws-quick)
+
 # AWS Quick
 
 > AWS Quick (ранее Amazon Quick Suite, общедоступен с 9 октября 2025 года, переименован 9 ноября 2026 года) объединяет поиск, аналитику (AWS Quick Sight) и автоматизацию рабочих процессов в корпоративной среде AWS с ИИ. 30 ноября 2026 года Amazon представила Quick Docs (предварительный доступ с декабря 2026 года), Quick Sheets и Quick Slides (предварительный доступ в январе 2027 года), а также проактивных агентов и планы гибридного запуска моделей на ПК HP с ИИ.
@@ -121,3 +123,6 @@ AWS Quick представляет собой корпоративную раб�
 ## Цитировать эту страницу
 
 Mimirwiki. "AWS Quick." Версия 43106a7f, 2026-12-01. https://mimirwiki.com/ru/wiki/aws-quick
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/aws-quick](https://mimirwiki.com/ru/wiki/aws-quick)

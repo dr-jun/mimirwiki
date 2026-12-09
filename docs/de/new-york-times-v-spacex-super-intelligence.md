@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/de/wiki/new-york-times-v-spacex-super-intelligence)
+
 # The New York Times Company v. SpaceX Super Intelligence LLC
 
 > The New York Times Company verklagte am 7. Dezember 2026 SpaceX Super Intelligence LLC (SpaceXSI), eine SpaceX-Tochtergesellschaft und Nachfolgerin von xAI Corp. und SpaceXAI Corp., im nördlichen Bezirk von Kalifornien. Die Klage macht eine unmittelbare Urheberrechtsverletzung beim Training der Grok-Sprachmodelle, beim Abruf von Quellen in Echtzeit (RAG) und bei Chatbot-Ausgaben sowie die Entfernung von Informationen zur Rechteverwaltung nach § 1202 des DMCA geltend. Das Verfahren wurde am 8. Dezember 2026 Richter William H. Orrick zugewiesen. Bis zum 9. Dezember 2026 lagen weder eine Erwiderung der Beklagten noch eine gerichtliche Entscheidung in der Sache vor.
@@ -121,3 +123,6 @@ Nein. Die Klage wurde am 7. Dezember 2026 eingereicht und das Verfahren am 8. De
 ## Diese Seite zitieren
 
 Mimirwiki. "The New York Times Company v. SpaceX Super Intelligence LLC." Version 99e8886f, 2026-12-09. https://mimirwiki.com/de/wiki/new-york-times-v-spacex-super-intelligence
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/de/wiki/new-york-times-v-spacex-super-intelligence)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/martha-firestone-ford
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/martha-firestone-ford](https://mimirwiki.com/es/wiki/martha-firestone-ford)
+
 # Martha Firestone Ford
 
 > Martha Firestone Ford fue propietaria de los Detroit Lions durante más de 60 años, después de que ella y su esposo, William Clay Ford, compraran el equipo en 1963. Dirigió la franquicia como propietaria principal desde 2014 hasta junio de 2020, cuando su hija Sheila Ford Hamp la sucedió. Falleció el 2026-11-24 a los 101 años.
@@ -113,3 +115,6 @@ Nacida en Akron, Ohio, Martha Firestone Ford era nieta de Harvey S. Firestone, s
 ## Citar esta página
 
 Mimirwiki. "Martha Firestone Ford." Versión 558acfc6, 2026-11-25. https://mimirwiki.com/es/wiki/martha-firestone-ford
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/martha-firestone-ford](https://mimirwiki.com/es/wiki/martha-firestone-ford)

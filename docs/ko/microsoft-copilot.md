@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/microsoft-copilot](https://mimirwiki.com/ko/wiki/microsoft-copilot)
+
 # 마이크로소프트 코파일럿 (Microsoft Copilot)
 
 > 2026년 11월 기준 마이크로소프트 코파일럿은 웹 기반 무료/기본형인 코파일럿 챗(Copilot Chat, copilot.cloud.microsoft), 유료 좌석 라이선스인 마이크로소프트 365 코파일럿(엔터프라이즈 월 30달러 추가 옵션; 중소기업용 Microsoft Copilot Business 월 18~32달러), 최상위 엔터프라이즈 플랜인 Microsoft 365 E7, 그리고 사용량 기반 요금제가 적용되는 코파일럿 스튜디오 및 코워크(Cowork) 에이전트로 구성된다. 2026년 후반에는 오픈AI 외에도 앤트로픽의 클로드(Claude) 모델을 공식 하위 처리자(Subprocessor)로 통합하여 멀티모델 아키텍처를 확장했다.
@@ -146,3 +148,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "마이크로소프트 코파일럿 (Microsoft Copilot)." 버전 28a69477, 2026-11-23. https://mimirwiki.com/ko/wiki/microsoft-copilot
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/microsoft-copilot](https://mimirwiki.com/ko/wiki/microsoft-copilot)

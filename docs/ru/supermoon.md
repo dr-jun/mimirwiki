@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/supermoon](https://mimirwiki.com/ru/wiki/supermoon)
+
 # Суперлуна
 
 > Суперлуна возникает, когда полнолуние совпадает с перигеем Луны, и тогда она выглядит до 14 процентов крупнее и до 30 процентов ярче самого тусклого полнолуния года, случающегося в апогее. NASA указывает суперлуну ноября 2026 года на 2026-11-24 14:54 UTC, а следующую на 2026-12-24 01:28 UTC.
@@ -112,3 +114,6 @@ NASA Science указывает суперлуну ноября 2026 года н
 ## Цитировать эту страницу
 
 Mimirwiki. "Суперлуна." Версия 8dffc10c, 2026-11-25. https://mimirwiki.com/ru/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/supermoon](https://mimirwiki.com/ru/wiki/supermoon)

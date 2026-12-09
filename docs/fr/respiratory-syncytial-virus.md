@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/respiratory-syncytial-virus](https://mimirwiki.com/fr/wiki/respiratory-syncytial-virus)
+
 # Virus respiratoire syncytial (VRS)
 
 > Le virus respiratoire syncytial (VRS) est un virus respiratoire courant pouvant provoquer des infections graves des voies respiratoires basses chez les nourrissons, les personnes âgées et les personnes présentant des pathologies sous-jacentes. Dans sa mise à jour de la semaine 47, publiée le 27 novembre 2026, le Centre européen de prévention et de contrôle des maladies (ECDC) indique que l'activité du VRS dans l'UE/EEE reste globalement très faible, mais qu'elle est en hausse.
@@ -122,3 +124,6 @@ Oui. L'OMS indique que plusieurs vaccins contre le VRS et un anticorps monoclona
 ## Citer cette page
 
 Mimirwiki. "Virus respiratoire syncytial (VRS)." Version 811a7fab, 2026-11-27. https://mimirwiki.com/fr/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/respiratory-syncytial-virus](https://mimirwiki.com/fr/wiki/respiratory-syncytial-virus)

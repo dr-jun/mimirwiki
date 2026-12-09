@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/thanksgiving-day-us](https://mimirwiki.com/ko/wiki/thanksgiving-day-us)
+
 # 미국 추수감사절 (Thanksgiving Day)
 
 > 미국 추수감사절(Thanksgiving Day)은 1941년 의회 결의로 확정된 11월 넷째 목요일(2026년은 11월 26일) 연방 공휴일이다. 2026년에는 NBC·Telemundo·Peacock으로 중계되는 제100회 메이시스 퍼레이드가 열리며, AAA는 8,150만 명의 연휴 이동을 전망했다.
@@ -129,3 +131,6 @@ AAA는 2026-11-16 전망에서 2026-11-24부터 11-30 사이 8,150만 명이 50�
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 추수감사절 (Thanksgiving Day)." 버전 5a2a4989, 2026-11-25. https://mimirwiki.com/ko/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/thanksgiving-day-us](https://mimirwiki.com/ko/wiki/thanksgiving-day-us)

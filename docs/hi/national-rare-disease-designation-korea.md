@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/hi/wiki/national-rare-disease-designation-korea)
+
 # राष्ट्रीय दुर्लभ रोग पदनाम प्रणाली (दक्षिण कोरिया)
 
 > दक्षिण कोरिया की राष्ट्रीय दुर्लभ रोग पदनाम प्रणाली KDCA का वार्षिक कार्यक्रम है, जो रोगियों को स्वास्थ्य बीमा सह-भुगतान राहत, चिकित्सा व्यय सहायता और जीनोमिक निदान सहायता से जोड़ने के लिए दुर्लभ रोगों को पदनामित करता है। 24 नवंबर 2026 को KDCA ने 77 रोगों को नए सिरे से पदनामित किया, जिससे कुल संख्या बढ़कर 1,465 हो गई, जो अभी अंतिम बीमा समिति की मंज़ूरी के अधीन है।
@@ -122,3 +124,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "राष्ट्रीय दुर्लभ रोग पदनाम प्रणाली (दक्षिण कोरिया)." संस्करण 92253c59, 2026-11-26. https://mimirwiki.com/hi/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/hi/wiki/national-rare-disease-designation-korea)

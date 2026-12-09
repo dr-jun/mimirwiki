@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ru/wiki/korea-cardiac-arrest-survey)
+
 # Национальное обследование случаев внезапной остановки сердца в Южной Корее
 
 > KDCA и Национальное пожарное агентство с 2008 года ведут национальный мониторинг исходов внебольничной остановки сердца. По данным за 2025 год, опубликованным 3 декабря 2026 года, зарегистрировано 31 764 случая (62,3 на 100 000 населения). Выживаемость достигла рекордных 9,5%, функции мозга восстановились у 6,4% пациентов, а очевидцы провели сердечно-лёгочную реанимацию в 33,8% случаев.
@@ -133,3 +135,6 @@ KDCA и Национальное пожарное агентство совме�
 ## Цитировать эту страницу
 
 Mimirwiki. "Национальное обследование случаев внезапной остановки сердца в Южной Корее." Версия c2a06caa, 2026-12-04. https://mimirwiki.com/ru/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ru/wiki/korea-cardiac-arrest-survey)

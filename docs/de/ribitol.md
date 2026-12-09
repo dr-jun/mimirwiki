@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ribitol](https://mimirwiki.com/de/wiki/ribitol)
+
 # Ribitol (Welgemda)
 
 > Ribitol (Handelsname Welgemda) ist eine orale Lösung von BridgeBio Pharma, die am 23. November 2026 von der U.S. FDA als erste Behandlung für die Gliedergürtelmuskeldystrophie Typ 2I/R9 (LGMD2I/R9) zugelassen wurde. Zugelassen für erwachsene und pädiatrische Patienten mit einem Körpergewicht von mindestens 30 kg, zeigte Welgemda in der Phase-3-Studie FORTIFY nach 12 Monaten gegenüber Placebo einen Vorteil bei der Geschwindigkeit im 100-Meter-Timed-Test und bei der forcierten Vitalkapazität.
@@ -119,3 +121,6 @@ Nein. Die Zulassung beruhte auf der 12-Monats-Zwischenanalyse der FORTIFY-Studie
 ## Diese Seite zitieren
 
 Mimirwiki. "Ribitol (Welgemda)." Version ff6338c2, 2026-11-27. https://mimirwiki.com/de/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ribitol](https://mimirwiki.com/de/wiki/ribitol)

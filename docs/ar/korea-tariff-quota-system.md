@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-tariff-quota-system](https://mimirwiki.com/ar/wiki/korea-tariff-quota-system)
+
 # نظام الحصص التعريفية في كوريا الجنوبية
 
 > تتيح المادة 71 من قانون الجمارك الكوري الجنوبي خفض رسوم الاستيراد أو رفعها بما يصل إلى 40 نقطة مئوية بمرسوم رئاسي ولفترات محددة. ويسري التعديل إما على كامل كمية الواردات أو في حدود حصة كمية يتطلب الانتفاع بها توصية من الوزارة المختصة. وفي 2 ديسمبر 2026، أعلنت الحكومة خطة مقترحة لعام 2027 تشمل 88 صنفًا للقطاع الصناعي والمعيشة، بتخفيف جمركي قدره 927.8 مليار وون كوري اعتبارًا من 1 يناير 2027، وبحرمان المخالفين من توصيات الحصص لمدة تصل إلى ثلاث سنوات.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نظام الحصص التعريفية في كوريا الجنوبية." الإصدار e4f9e46c, 2026-12-06. https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-tariff-quota-system](https://mimirwiki.com/ar/wiki/korea-tariff-quota-system)

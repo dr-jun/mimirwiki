@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lean-theorem-prover
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/lean-theorem-prover](https://mimirwiki.com/ko/wiki/lean-theorem-prover)
+
 # Lean 정리 증명기 (Lean 4)
 
 > Lean(Lean 4)은 Apache-2.0 라이선스로 공개되고 Lean FRO가 지원하는 오픈소스 프로그래밍 언어이자 정리 증명기이다. 2026-11-24 기준 최신 정식판은 v4.36.0(2026-11-16), 최신 시험판은 v4.37.0-rc1(2026-11-18)이며, 2026-11-23 Google DeepMind가 Lean 4 양자 프로그램 검증 라이브러리·문제 명세·해답을 공개했다.
@@ -138,3 +140,6 @@ Google DeepMind는 2026년 11월 프리프린트에서 다룬 양자 프로그�
 ## 이 문서 인용하기
 
 Mimirwiki. "Lean 정리 증명기 (Lean 4)." 버전 9e947be6, 2026-11-24. https://mimirwiki.com/ko/wiki/lean-theorem-prover
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/lean-theorem-prover](https://mimirwiki.com/ko/wiki/lean-theorem-prover)

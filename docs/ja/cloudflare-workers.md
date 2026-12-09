@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cloudflare-workers](https://mimirwiki.com/ja/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workersは、V8アイソレートとworkerdランタイムを用いてCloudflareのグローバルネットワーク上でJavaScript、TypeScript、Python、Rust、WebAssemblyを実行するCloudflareのサーバーレスコンピュートプラットフォームである。2017年に発表され、Web標準API、Node.js互換性、ストレージバインディングを提供する。2026-11-23時点で、Workers Freeプランおよび月額最低5米ドルのWorkers Paidプランが提供されている。
@@ -235,3 +237,6 @@ workerd（発音は「ワーカーディー」）は、Cloudflare Workersを支�
 ## このページを引用する
 
 Mimirwiki. "Cloudflare Workers." 版 2db4e821, 2026-11-25. https://mimirwiki.com/ja/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cloudflare-workers](https://mimirwiki.com/ja/wiki/cloudflare-workers)

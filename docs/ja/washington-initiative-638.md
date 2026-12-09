@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/washington-initiative-638](https://mimirwiki.com/ja/wiki/washington-initiative-638)
+
 # ワシントン州住民発案第638号（IL26-638）
 
 > ワシントン州住民発案第638号（正式名称は州議会提出型住民発案IL26-638）は、学校スポーツの女子部門への参加資格を定める住民投票案で、2026年11月3日の総選挙の結果とともに同年12月3日に正式認定された。同日、キング郡上級裁判所のモーリーン・マッキー判事が仮差止命令を出したため、訴訟の審理中は施行が停止され、従来の参加資格規則が引き続き適用される。12月4日には、ワシントン州最高裁判所の審査を求める上訴通知書が提出された。
@@ -116,3 +118,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ワシントン州住民発案第638号（IL26-638）." 版 e4d8b83b, 2026-12-05. https://mimirwiki.com/ja/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/washington-initiative-638](https://mimirwiki.com/ja/wiki/washington-initiative-638)

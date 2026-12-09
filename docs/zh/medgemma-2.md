@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/medgemma-2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/medgemma-2](https://mimirwiki.com/zh/wiki/medgemma-2)
+
 # MedGemma 2
 
 > MedGemma 2 是谷歌于2026年12月3日发布的开放权重多模态基础模型系列，面向医疗人工智能开发者，基于 Gemma 4 架构，原生支持医疗工具调用和依据外部信息生成回答（grounding）。该系列有两个版本：面向服务器的 26B 混合专家模型（每个词元激活40亿个参数），以及可通过 LiteRT-LM 在约4至5 GB 内存下离线运行的轻量级 E4B 模型。谷歌将其定位为开发基础，需针对具体任务进行微调和验证，不能作为独立的临床工具使用。
@@ -123,3 +125,6 @@ MedGemma 2 26B MoE 是面向服务器的混合专家模型，共有260亿个参�
 ## 引用本页
 
 Mimirwiki. "MedGemma 2." 版本 5290d93d, 2026-12-06. https://mimirwiki.com/zh/wiki/medgemma-2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/medgemma-2](https://mimirwiki.com/zh/wiki/medgemma-2)

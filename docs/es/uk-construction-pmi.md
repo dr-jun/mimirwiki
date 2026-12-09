@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/uk-construction-pmi](https://mimirwiki.com/es/wiki/uk-construction-pmi)
+
 # PMI de la construcción del Reino Unido
 
 > El PMI de la construcción del Reino Unido de S&P Global indica cómo varía la actividad de la construcción residencial, comercial y de ingeniería civil respecto al mes anterior. Un valor de 50,0 indica estabilidad, uno superior a 50 indica expansión y uno inferior a 50 indica contracción. El 4 de diciembre de 2026, la prensa sectorial informó de que el índice general de noviembre había bajado de 43,6 en octubre a 43,0, con la construcción de viviendas a la cabeza de la caída, en 33,6. La ONS mide por separado el volumen efectivo de producción del sector.
@@ -123,3 +125,6 @@ La ONS publicó el 12 de noviembre de 2026 los datos de septiembre y del tercer 
 ## Citar esta página
 
 Mimirwiki. "PMI de la construcción del Reino Unido." Versión 9acea1ed, 2026-12-06. https://mimirwiki.com/es/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/uk-construction-pmi](https://mimirwiki.com/es/wiki/uk-construction-pmi)

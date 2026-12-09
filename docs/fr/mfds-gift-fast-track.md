@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/mfds-gift-fast-track](https://mimirwiki.com/fr/wiki/mfds-gift-fast-track)
+
 # Programme d’examen accéléré GIFT du MFDS
 
 > Lancé en septembre 2022 par le ministère sud-coréen de la Sécurité des aliments et des médicaments (MFDS), le programme GIFT accélère l’examen des thérapies innovantes destinées aux maladies graves ou rares, ou pour lesquelles les options thérapeutiques sont insuffisantes. La désignation GIFT est un préalable à l’examen accéléré, distinct de l’autorisation de mise sur le marché. Selon le bilan quadriennal publié par le MFDS fin novembre et en décembre 2026, 62 médicaments avaient été autorisés à fin septembre 2026, dont 84 % contre des maladies graves ou rares, avec un délai moyen d’examen de 66 jours ouvrés.
@@ -130,3 +132,6 @@ Non. Le programme GIFT porte sur l’examen réglementaire par le MFDS. La fixat
 ## Citer cette page
 
 Mimirwiki. "Programme d’examen accéléré GIFT du MFDS." Version f984b1a0, 2026-12-06. https://mimirwiki.com/fr/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/mfds-gift-fast-track](https://mimirwiki.com/fr/wiki/mfds-gift-fast-track)

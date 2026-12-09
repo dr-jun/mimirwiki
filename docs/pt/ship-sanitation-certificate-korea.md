@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/pt/wiki/ship-sanitation-certificate-korea)
+
 # Certificado de Controle Sanitário de Bordo na Coreia do Sul
 
 > Na Coreia do Sul, a KDCA emite o Certificado de Controle Sanitário de Bordo com validade de seis meses, conforme o artigo 27 da Lei de Quarentena e o Regulamento Sanitário Internacional da OMS. Desde 1º de dezembro de 2026, o programa padroniza a análise prévia de 3 a 8 tipos de documentos conforme o tipo de embarcação e a inspeção de 58 itens em 9 áreas. Um novo certificado só pode ser solicitado quando faltam menos de três meses para o vencimento do atual.
@@ -125,3 +127,6 @@ Nos termos do artigo 27 da Lei de Quarentena, ambos os tipos de certificado são
 ## Citar esta página
 
 Mimirwiki. "Certificado de Controle Sanitário de Bordo na Coreia do Sul." Versão 1d675b0f, 2026-12-01. https://mimirwiki.com/pt/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/pt/wiki/ship-sanitation-certificate-korea)

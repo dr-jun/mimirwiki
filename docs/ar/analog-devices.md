@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/analog-devices](https://mimirwiki.com/ar/wiki/analog-devices)
+
 # أنالوج ديفايسز (Analog Devices)
 
 > أعلنت Analog Devices (ADI) في 24 نوفمبر 2026 إيرادات قياسية للربع الرابع من السنة المالية 2026 بلغت 4.37 مليار دولار (بزيادة 42% على أساس سنوي)، وإيرادات للسنة المالية 2026 كاملة بلغت 15.2 مليار دولار (بزيادة 38%)، مدفوعة بالطلب من مراكز البيانات والصناعة. وتوقعت الشركة إيرادات الربع الأول من السنة المالية 2027 عند 4.4 مليار دولار (± 150 مليون دولار)، وربحية السهم المعدلة عند 3.82 دولار (± 0.20 دولار).
@@ -111,3 +113,6 @@ Analog Devices, Inc. (ناسداك: ADI) شركة عالمية لتصنيع أش
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أنالوج ديفايسز (Analog Devices)." الإصدار 75633a42, 2026-11-26. https://mimirwiki.com/ar/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/analog-devices](https://mimirwiki.com/ar/wiki/analog-devices)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/google-gemini](https://mimirwiki.com/fr/wiki/google-gemini)
+
 # Google Gemini
 
 > Développé par Google DeepMind, Google Gemini regroupe des modèles d’IA nativement multimodaux et un écosystème de produits qui comprend les abonnements IA grand public de Google One, Google Workspace pour les entreprises et les plateformes de développement Google AI Studio et API Gemini. En novembre 2026, la famille Gemini 4 (Carbon, Neon, Argon et Hydrogen) prend en charge un contexte d’un million de jetons. Google a étendu ses déploiements en entreprise, notamment par un partenariat avec la franchise Golden State annoncé le 24 novembre 2026.
@@ -176,3 +178,6 @@ Dans le cadre du partenariat du 24 novembre 2026 avec les Golden State Warriors,
 ## Citer cette page
 
 Mimirwiki. "Google Gemini." Version 15a1e4b3, 2026-11-30. https://mimirwiki.com/fr/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/google-gemini](https://mimirwiki.com/fr/wiki/google-gemini)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neuralink-link
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/neuralink-link](https://mimirwiki.com/hi/wiki/neuralink-link)
+
 # Neuralink LINK
 
 > Neuralink LINK एक प्रायोगिक इम्प्लांटेबल ब्रेन-कंप्यूटर इंटरफेस है जो मोटर क्षेत्र के तंत्रिका संकेतों को डिकोड कर गंभीर पक्षाघात वाले लोगों को विचार से डिजिटल उपकरण नियंत्रित करने में सक्षम बनाता है। 25 नवंबर 2026 को Neuralink ने ALS के कारण गंभीर पक्षाघात वाले रोगियों में सुरक्षा, विश्वसनीयता और कार्यात्मक उपकरण-नियंत्रण परिणामों का मूल्यांकन करने के लिए LINK Pivotal Study शुरू करने हेतु FDA अनुमोदन की घोषणा की।
@@ -124,3 +126,6 @@ Neuralink ने संयुक्त राज्य अमेरिका, �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Neuralink LINK." संस्करण fc60cb95, 2026-12-01. https://mimirwiki.com/hi/wiki/neuralink-link
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/neuralink-link](https://mimirwiki.com/hi/wiki/neuralink-link)

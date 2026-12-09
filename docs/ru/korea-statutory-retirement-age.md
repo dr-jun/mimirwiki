@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ru/wiki/korea-statutory-retirement-age)
+
 # Установленный законом возраст выхода на пенсию в Южной Корее
 
 > Статья 19 Закона о занятости пожилых людей устанавливает в Южной Корее минимальный возраст выхода на пенсию в 60 лет. Внесённый 3 декабря 2026 года законопроект № 2223544 предусматривает, как общее правило, обязательное повторное трудоустройство с 2028 по 2037 год и поэтапное повышение минимального возраста до 65 лет в период с 2029 по 2037 год. Законопроекту предстоит рассмотрение в парламенте.
@@ -131,3 +133,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Установленный законом возраст выхода на пенсию в Южной Корее." Версия 43c4aa7e, 2026-12-04. https://mimirwiki.com/ru/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ru/wiki/korea-statutory-retirement-age)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cygnus-xl](https://mimirwiki.com/ja/wiki/cygnus-xl)
+
 # シグナスXL（Cygnus XL）
 
 > シグナスXLは、NASAとの契約に基づいて国際宇宙ステーションに物資を補給する、ノースロップ・グラマンの太陽電池駆動の大型無人貨物宇宙船である。3回目の飛行となるCRS-25では、宇宙飛行士ジム・ラベルにちなんで命名された機体が、科学実験機材と乗員向け物資を約11,000ポンド積み、2026年11月29日にスペースXのファルコン9で打ち上げられた。
@@ -126,3 +128,6 @@ ISSの宇宙飛行士が、ランデブー時にロボットアーム「カナ�
 ## このページを引用する
 
 Mimirwiki. "シグナスXL（Cygnus XL）." 版 f5867015, 2026-11-30. https://mimirwiki.com/ja/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cygnus-xl](https://mimirwiki.com/ja/wiki/cygnus-xl)

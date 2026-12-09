@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ko/wiki/hiv-antiretroviral-therapy)
+
 # HIV 항레트로바이러스 치료
 
 > HIV 항레트로바이러스 치료(ART)는 HIV 증식을 억제해 면역 기능을 지키고 에이즈 진행과 전파를 막는 표준 치료이다. UNAIDS 2026년 집계에 따르면 2025년 전 세계 HIV 감염인 4,100만 명 중 3,210만 명(78%)이 치료를 받았고 치료자 중 95%가 바이러스 억제에 도달했으나 약 880만 명은 미접근 상태였다. WHO 2026년 지침은 돌루테그라비르 기반 요법을 우선 권고한다.
@@ -123,3 +125,6 @@ WHO는 2026년 1월 7일 개정 권고에서 돌루테그라비르(dolutegravir)
 ## 이 문서 인용하기
 
 Mimirwiki. "HIV 항레트로바이러스 치료." 버전 7e1fc7c8, 2026-12-01. https://mimirwiki.com/ko/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ko/wiki/hiv-antiretroviral-therapy)

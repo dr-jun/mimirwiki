@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/credit-default-swap](https://mimirwiki.com/ko/wiki/credit-default-swap)
+
 # 신용부도스와프(CDS)
 
 > 신용부도스와프(Credit Default Swap, CDS)는 보장 매수자가 정기 프리미엄(스프레드)을 지급하고 준거 주체에 부도·채무조정 등 약정된 신용 사건이 발생할 때 보장 매도자로부터 정산받는 신용파생계약이다. 거래 생애주기와 공시 통계는 DTCC 거래정보저장소(TIW), 국제결제은행(BIS), ISDA SwapsInfo가 집계한다. 2026년 12월 4일 로이터가 오라클 5년물 CDS 확대와 채권 금리 상승을 보도하며 주목받았으나, CDS 스프레드는 유동성과 회수율 가정이 섞여 있어 단순 부도확률과는 구분된다.
@@ -117,3 +119,6 @@ CDS는 장외에서 거래되므로 만기, 호가 시각, 딜러 호가와 실�
 ## 이 문서 인용하기
 
 Mimirwiki. "신용부도스와프(CDS)." 버전 77616527, 2026-12-05. https://mimirwiki.com/ko/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/credit-default-swap](https://mimirwiki.com/ko/wiki/credit-default-swap)

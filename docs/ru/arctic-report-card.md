@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arctic-report-card
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/arctic-report-card](https://mimirwiki.com/ru/wiki/arctic-report-card)
+
 # Доклад о состоянии Арктики
 
 > Доклад о состоянии Арктики представляет собой ежегодную рецензируемую оценку климата, которую с 2006 года публиковало NOAA. Независимое научное рецензирование координирует Программа арктического мониторинга и оценки (AMAP). После прекращения основной поддержки со стороны NOAA Американский геофизический союз (AGU) 9 сентября 2026 года объявил, что предоставит инфраструктуру и поможет с распространением доклада и организацией мероприятий, чтобы независимая редакция могла выпустить 21-й ежегодный доклад в декабре 2026 года.
@@ -121,3 +123,6 @@ AGU предоставляет инфраструктуру, помогает р
 ## Цитировать эту страницу
 
 Mimirwiki. "Доклад о состоянии Арктики." Версия 2a6bb8ad, 2026-12-08. https://mimirwiki.com/ru/wiki/arctic-report-card
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/arctic-report-card](https://mimirwiki.com/ru/wiki/arctic-report-card)

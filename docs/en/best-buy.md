@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/best-buy](https://mimirwiki.com/wiki/best-buy)
+
 # Best Buy
 
 > On November 24, 2026, Best Buy reported third-quarter fiscal 2027 (ended October 31, 2026) enterprise revenue of $10.236 billion (up from $9.672 billion a year earlier) and enterprise comparable sales growth of 6.1%, its highest in five years. Domestic comparable online sales rose 10.8%, GAAP diluted EPS reached $1.66 (adjusted $1.62), and CEO Jason Bonfig raised full-year FY27 revenue guidance to $43.0 billion to $43.3 billion ahead of the 2026 holiday season.
@@ -130,3 +132,6 @@ Best Buy announced on November 17, 2026 that its 2026 Black Friday sale would be
 ## Cite this page
 
 Mimirwiki. "Best Buy." Version 3dfa8ea7, 2026-11-29. https://mimirwiki.com/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/wiki/best-buy](https://mimirwiki.com/wiki/best-buy)

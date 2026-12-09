@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mflusiva](https://mimirwiki.com/ja/wiki/mflusiva)
+
 # MFLUSIVA
 
 > MFLUSIVA（mRNA-1010）は、米国FDAが2026年8月5日に50歳以上の成人を対象に承認したModernaTX, Inc.の季節性インフルエンザmRNAワクチンである。1回0.38 mLを筋肉内に接種し、インフルエンザウイルスの3種類のヘマグルチニン糖タンパク質をコードするmRNAを計37.5 µg含む。65歳以上への適応は免疫応答に基づく迅速承認であり、確認試験が必要である。
@@ -125,3 +127,6 @@ FDAのMFLUSIVA添付文書にまとめられた臨床試験では、50～64歳�
 ## このページを引用する
 
 Mimirwiki. "MFLUSIVA." 版 e3803926, 2026-12-07. https://mimirwiki.com/ja/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mflusiva](https://mimirwiki.com/ja/wiki/mflusiva)

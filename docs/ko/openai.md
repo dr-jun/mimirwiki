@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/openai](https://mimirwiki.com/ko/wiki/openai)
+
 # 오픈AI (OpenAI)
 
 > 오픈AI(OpenAI)는 비영리 오픈AI 재단과 영리 공익법인 OpenAI Group PBC(2025년 10월 28일 개편)로 구성된 미국 인공지능 연구·제품 조직으로 GPT 모델과 ChatGPT를 개발한다. 2026년 12월에는 ChatGPT Dots의 Plus 확대(12월 2일), AWS AI Factories 온프레미스 제공(12월 2일)에 이어 캘리포니아 기술부 SITeS 계약(12월 1일)과 연계한 주·지방기관 이용 조건(12월 4일)을 공개했다.
@@ -191,3 +193,6 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 ## 이 문서 인용하기
 
 Mimirwiki. "오픈AI (OpenAI)." 버전 a66802bc, 2026-12-05. https://mimirwiki.com/ko/wiki/openai
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/openai](https://mimirwiki.com/ko/wiki/openai)

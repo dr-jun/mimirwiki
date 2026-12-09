@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/drc-cobalt-export-quota](https://mimirwiki.com/fr/wiki/drc-cobalt-export-quota)
+
 # Quota d'exportation de cobalt de la RDC
 
 > Après avoir imposé une interdiction temporaire d'exportation du cobalt en février 2025 (prolongée en juin 2025), la RDC a instauré en octobre 2025 un système de quotas plafonnant les exportations annuelles de 2026 et 2027 à 96 600 tonnes métriques (87 000 tonnes allouées et 9 600 tonnes pour une réserve publique). Invoquant une baisse soutenue des prix du cobalt depuis la mi-2026, l'ARECOMS a adopté la décision n° 002/ARECOMS/2026 le 9 novembre et annoncé par le communiqué n° 2026/004 du 23 novembre une suspension générale de toutes les exportations de cobalt à compter du 30 novembre 2026, gelant les quotas inutilisés et prévoyant un réexamen au bout de quatre mois, fin mars 2027.
@@ -123,3 +125,6 @@ L'ARECOMS a invoqué une baisse soutenue des prix internationaux du cobalt depui
 ## Citer cette page
 
 Mimirwiki. "Quota d'exportation de cobalt de la RDC." Version 5b81d10e, 2026-12-02. https://mimirwiki.com/fr/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/drc-cobalt-export-quota](https://mimirwiki.com/fr/wiki/drc-cobalt-export-quota)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/sk-hynix-share-buyback](https://mimirwiki.com/zh/wiki/sk-hynix-share-buyback)
+
 # SK海力士股份回购计划
 
 > 2026年8月，SK海力士批准回购并全数注销价值40万亿韩元的股份，规模为韩国上市公司历来最大，并将2025至2027年股东回报目标提高至累计自由现金流的50%以上（不含50%）。同年10月28日，公司宣布已完成这笔回购，并批准新一轮20万亿韩元的回购，其中10万亿韩元用于注销，另10万亿韩元用于员工薪酬。据韩联社11月27日报道，公司将每日回购申报上限从约35万股提高至约70万股。
@@ -120,3 +122,6 @@ SK海力士在2026年10月28日发布的第三季度业绩公告中表示，计�
 ## 引用本页
 
 Mimirwiki. "SK海力士股份回购计划." 版本 6359242a, 2026-11-29. https://mimirwiki.com/zh/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/sk-hynix-share-buyback](https://mimirwiki.com/zh/wiki/sk-hynix-share-buyback)

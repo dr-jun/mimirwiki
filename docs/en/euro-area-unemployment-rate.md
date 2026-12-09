@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/euro-area-unemployment-rate](https://mimirwiki.com/wiki/euro-area-unemployment-rate)
+
 # Euro area unemployment rate
 
 > The euro area unemployment rate is Eurostat's monthly seasonally adjusted measure of unemployed people aged 15 to 74 as a share of the labour force in euro-using countries, based on ILO criteria. In October 2026 (released December 2, 2026), the euro area rate rose to 6.6% (11.632 million people), while the overall EU rate held at 6.2%.
@@ -124,3 +126,6 @@ Yes. Monthly headcounts and rates can be revised in later releases as updated na
 ## Cite this page
 
 Mimirwiki. "Euro area unemployment rate." Version 1bdc89bf, 2026-12-03. https://mimirwiki.com/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/wiki/euro-area-unemployment-rate](https://mimirwiki.com/wiki/euro-area-unemployment-rate)

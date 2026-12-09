@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/java4shell](https://mimirwiki.com/ja/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > Calif.io の Quang Luong（AI 支援による「ケンタウロス・ハッキング（centaur hacking）」手法で本脆弱性を解析）および Albert Yang によって Oracle に報告され、CVSS v4.0 9.2（緊急）および CVSS v3.1 8.1（重要）と評価された CVE-2026-114938 は、C2 JIT の AVX-512 Base64 デコードブロック組み込み関数が 64 バイトの SIMD ブロック内で予期しない '=' パディングバイトに遭遇した際に発生する。このとき残余長の計算が -1 にアンダーフローし、evmovdqub（VMOVDQU8）命令に対して全ビットが 1 の 64 ビット書き込みマスク（0xFFFFFFFFFFFFFFFF）が生成される。65 文字の入力（'A' * 64 + '='）では、50 バイトの出力バッファのオフセット 48 から 64 バイトが書き込まれ、配列末尾を超えて 62 バイトのヒープオーバーフローが生じる。Intel Ice Lake 以降および AMD Zen 4 以降の CPU 上の OpenJDK および Oracle Java SE 17.0.6+、21、25、27（ならびに Oracle GraalVM 8u511b33-perf）が影響を受け、OpenJDK 17.0.21.0.3、21.0.13.0.3、25.0.5.0.3、27.0.1.0.3 で修正された。
@@ -134,3 +136,6 @@ AVX-512 VBMI Base64 decodeBlock 組み込み関数が 64 バイトの SIMD チ�
 ## このページを引用する
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." 版 4eba41b5, 2026-11-24. https://mimirwiki.com/ja/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/java4shell](https://mimirwiki.com/ja/wiki/java4shell)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/hi/wiki/us-international-trade-in-goods-and-services)
+
 # वस्तुओं और सेवाओं में अमेरिका का अंतरराष्ट्रीय व्यापार
 
 > अमेरिकी जनगणना ब्यूरो और आर्थिक विश्लेषण ब्यूरो की यह संयुक्त मासिक रिपोर्ट भुगतान संतुलन के आधार पर वस्तुओं और सेवाओं के व्यापार को एक साथ प्रस्तुत करती है। 8 दिसंबर 2026 को प्रकाशित अक्टूबर की रिपोर्ट में व्यापार घाटा 15.7 अरब डॉलर बढ़कर 120.3 अरब डॉलर हो गया। निर्यात 331.4 अरब डॉलर और आयात 451.6 अरब डॉलर रहा। वस्तुओं के 150.3 अरब डॉलर के घाटे को सेवाओं के 30.0 अरब डॉलर के अधिशेष ने आंशिक रूप से संतुलित किया।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वस्तुओं और सेवाओं में अमेरिका का अंतरराष्ट्रीय व्यापार." संस्करण 40321a13, 2026-12-08. https://mimirwiki.com/hi/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/hi/wiki/us-international-trade-in-goods-and-services)

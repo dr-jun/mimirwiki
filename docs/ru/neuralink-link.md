@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neuralink-link
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/neuralink-link](https://mimirwiki.com/ru/wiki/neuralink-link)
+
 # Neuralink LINK
 
 > Neuralink LINK - это экспериментальный имплантируемый интерфейс мозг-компьютер, декодирующий нейронные сигналы двигательной коры, чтобы люди с тяжелым параличом могли управлять цифровыми устройствами силой мысли. 25 ноября 2026 года Neuralink объявила об одобрении FDA запуска исследования LINK Pivotal Study среди пациентов с тяжелым параличом при БАС для оценки безопасности, надежности и функциональных результатов управления устройствами.
@@ -124,3 +126,6 @@ Neuralink провела ранние исследования осуществ�
 ## Цитировать эту страницу
 
 Mimirwiki. "Neuralink LINK." Версия d03b19f4, 2026-12-01. https://mimirwiki.com/ru/wiki/neuralink-link
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/neuralink-link](https://mimirwiki.com/ru/wiki/neuralink-link)

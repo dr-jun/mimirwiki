@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ru/wiki/amazon-transcribe-turbo)
+
 # Amazon Transcribe Turbo
 
 > Запущена в публичной предварительной версии в регионе US East (Ohio) 25 ноября 2026 года. Turbo призвана повысить точность транскрибации и скорость отклика голосовых агентов в пакетном и потоковом режимах. По данным AWS, в пакетном режиме количество ошибок на уровне слов снижено примерно на 16% для шести языков (европейских и арабского), а количество ошибок на уровне символов снижено примерно на 6% для китайского, японского и корейского. Потоковая предварительная версия добавляет Semantic Turn-Taking и Runtime ASR Hints для английского и пяти европейских языков.
@@ -119,3 +121,6 @@ Turbo добавляет Semantic Turn-Taking, который определяе
 ## Цитировать эту страницу
 
 Mimirwiki. "Amazon Transcribe Turbo." Версия f03aaab4, 2026-11-29. https://mimirwiki.com/ru/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ru/wiki/amazon-transcribe-turbo)

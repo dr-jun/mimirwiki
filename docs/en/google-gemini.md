@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/google-gemini](https://mimirwiki.com/wiki/google-gemini)
+
 # Google Gemini
 
 > Developed by Google DeepMind, Google Gemini is a natively multimodal AI model series and product ecosystem spanning consumer Google One AI plans, Google Workspace for business, and developer platforms (Google AI Studio and Gemini Developer API). As of November 2026, the Gemini 4 family (Carbon, Neon, Argon, Hydrogen) supports a 1M-token context window, and Google expanded enterprise deployments including a November 24, 2026 Golden State franchise partnership.
@@ -176,3 +178,6 @@ Under the November 24, 2026 partnership with the Golden State Warriors, Valkyrie
 ## Cite this page
 
 Mimirwiki. "Google Gemini." Version 12f318ea, 2026-11-30. https://mimirwiki.com/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/wiki/google-gemini](https://mimirwiki.com/wiki/google-gemini)

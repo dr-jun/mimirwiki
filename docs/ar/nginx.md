@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nginx
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nginx](https://mimirwiki.com/ar/wiki/nginx)
+
 # nginx
 
 > حتى 23 نوفمبر 2026، تتمثل فروع الإصدار المفتوحة المصدر الحالية في nginx 1.31.10 (الفرع الرئيسي mainline، صدر في 23 نوفمبر 2026) وnginx 1.30.8 (الفرع المستقر stable). وقد عالج هذان الإصداران الثغرة CVE-2026-132779، وهي ثغرة متوسطة الخطورة قد تتيح للعميل التسبب في استهلاك مفرط لوحدة المعالجة المركزية عند استخدام التوجيه ssl_early_data في TLS 1.3. وجاءا بعد إصدارات 18 نوفمبر 2026: nginx 1.31.9 (الفرع الرئيسي) و1.30.7 (المستقر)، اللذين عالجا 10 ثغرات أمنية (9 منها تؤثر في الفرع المستقر 1.30.7). وتصدّرت هذه الثغرات ثغرتان حرجتان للتنفيذ عن بُعد دون مصادقة عبر HTTP/2، صُنّفتا بدرجة CVSS v4.0 تساوي 9.2 (حرجة) وCVSS v3.1 تساوي 8.1 (عالية): CVE-2026-123007 (فيض عددي سفلي في send_window ضمن HTTP/2 وفيض في المخزن المؤقت على الكومة، وهي ثغرة عمرها 10 سنوات أُدخلت مع nginx 1.9.5) وCVE-2026-123633 (استخدام بعد التحرير في وكيل HTTP/2 العلوي المرتبط بالتوجيه worker_connections).
@@ -142,3 +144,6 @@ nginx (ويُكتب NGINX وينطق «engine-x») خادم ويب مفتوح ا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "nginx." الإصدار 433ff0c8, 2026-11-23. https://mimirwiki.com/ar/wiki/nginx
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nginx](https://mimirwiki.com/ar/wiki/nginx)

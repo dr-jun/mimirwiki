@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/exoplanet-transit-method](https://mimirwiki.com/zh/wiki/exoplanet-transit-method)
+
 # 系外行星凌日法
 
 > 系外行星凌日法通过测量行星经过恒星前方时造成的恒星亮度周期性下降，来探测太阳系之外的候选行星。开普勒和TESS任务均采用该方法，凌日信号需要后续分析以排除假阳性。2026年11月，OpenAI报告称，业余天文爱好者的搜索标记出200多个开普勒信号，另有49个独立候选体。
@@ -120,3 +122,6 @@ NASA的开普勒/K2任务和凌日系外行星巡天卫星（TESS）等太空巡
 ## 引用本页
 
 Mimirwiki. "系外行星凌日法." 版本 8de1101d, 2026-11-28. https://mimirwiki.com/zh/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/exoplanet-transit-method](https://mimirwiki.com/zh/wiki/exoplanet-transit-method)

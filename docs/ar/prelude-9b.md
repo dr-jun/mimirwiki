@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/prelude-9b
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/prelude-9b](https://mimirwiki.com/ar/wiki/prelude-9b)
+
 # Prelude 9B
 
 > Prelude 9B نموذج لغوي أساسي كثيف ومفتوح المصدر من ائتلاف OpenEuroLLM، يضم 9.095 مليار معلمة ويُوزّع بموجب ترخيص Apache 2.0. دُرّب على نحو 10 تريليونات رمز موزعة على 35 لغة، مع التركيز على اللغات الأوروبية، باستخدام الحاسوب الفائق Leonardo التابع لـ CINECA. نُشرت نقاط حفظ النموذج وبيانات التدريب وإعداداته ونتائج تقييمه لتكون أساسًا للضبط الدقيق اللاحق.
@@ -138,3 +140,6 @@ Prelude 9B هو أول نموذج لغوي أساسي رسمي مفتوح الم
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Prelude 9B." الإصدار 6cba94f8, 2026-12-04. https://mimirwiki.com/ar/wiki/prelude-9b
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/prelude-9b](https://mimirwiki.com/ar/wiki/prelude-9b)

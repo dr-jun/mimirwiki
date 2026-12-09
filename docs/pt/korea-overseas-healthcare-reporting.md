@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/pt/wiki/korea-overseas-healthcare-reporting)
+
 # Notificação da expansão internacional dos serviços de saúde sul-coreanos
 
 > Instituído em 2016 e administrado pelo Ministério da Saúde e do Bem-Estar em conjunto com o KHIDI, o sistema sul-coreano registra nove modalidades de atuação no exterior, como abertura de clínicas, consultoria, envio de profissionais e formação de pessoal de saúde. Segundo o relatório estatístico de 2025 do KHIDI, divulgado em dezembro de 2026, as notificações anuais passaram de 10 em 2016 para 45 em 2025, atingindo 4,5 vezes o valor inicial. Foram 294 notificações em 36 países no total. A contagem reúne diferentes tipos de contrato e, por si só, não mede o porte dos hospitais.
@@ -120,3 +122,6 @@ As notificações anuais passaram de 10 em 2016 para 45 em 2025, atingindo 4,5 v
 ## Citar esta página
 
 Mimirwiki. "Notificação da expansão internacional dos serviços de saúde sul-coreanos." Versão eb2f3ea2, 2026-12-06. https://mimirwiki.com/pt/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/pt/wiki/korea-overseas-healthcare-reporting)

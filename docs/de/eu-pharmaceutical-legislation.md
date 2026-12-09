@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/de/wiki/eu-pharmaceutical-legislation)
+
 # EU-Arzneimittelpaket (2026)
 
 > Das EU-Arzneimittelpaket aus der Verordnung (EU) 2026/2648 und der Richtlinie (EU) 2026/2649 wurde am 3. Dezember 2026 im Amtsblatt der Europäischen Union veröffentlicht. Es ist die umfassendste Reform des EU-Rechts für Humanarzneimittel seit mehr als zwei Jahrzehnten. Das Paket tritt am 23. Dezember 2026 in Kraft und gilt nach einer 24-monatigen Übergangsfrist grundsätzlich ab Dezember 2028. Die Europäische Arzneimittel-Agentur (EMA) präzisierte am 4. Dezember 2026 die gestaffelten Anwendungszeitpunkte einzelner Bestimmungen.
@@ -121,3 +123,6 @@ Nein. Mit Stand vom 5. Dezember 2026 müssen die einzelnen EU-Mitgliedstaaten di
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Arzneimittelpaket (2026)." Version 250b63c6, 2026-12-05. https://mimirwiki.com/de/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/de/wiki/eu-pharmaceutical-legislation)

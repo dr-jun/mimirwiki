@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/meta-muse
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/meta-muse](https://mimirwiki.com/ar/wiki/meta-muse)
+
 # ميتا ميوز (Meta Muse)
 
 > ميتا ميوز وكيل ذكاء اصطناعي شخصي يعمل بنموذج ميوز سبارك من ميتا، وينفّذ المهام التي يوافق عليها المستخدم عبر تطبيقات ومواقع إلكترونية وبوابات تسوّق متصلة، مثل بوابة وول مارت. أُطلق في الولايات المتحدة في سبتمبر 2026، وفي المملكة المتحدة في نوفمبر 2026، وفي الاتحاد الأوروبي في 7 ديسمبر 2026 للبالغين من سن 18 عامًا فما فوق، عبر iOS وأندرويد وmuse.ai وواتساب، مع إتاحة مجانية واشتراكات مدفوعة اختيارية.
@@ -133,3 +135,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ميتا ميوز (Meta Muse)." الإصدار bf65e3ea, 2026-12-08. https://mimirwiki.com/ar/wiki/meta-muse
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/meta-muse](https://mimirwiki.com/ar/wiki/meta-muse)

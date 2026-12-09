@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/es/wiki/korea-antimicrobial-stewardship-program)
+
 # Programa de Optimización del Uso de Antimicrobianos de Corea del Sur
 
 > La KDCA puso en marcha en noviembre de 2024 el Programa de Optimización del Uso de Antimicrobianos de Corea del Sur (ASP), un piloto hospitalario nacional de tres años financiado por el Seguro Nacional de Salud. Equipos multidisciplinarios de médicos y farmacéuticos revisan las prescripciones de antibióticos e intervienen para optimizarlas. En el primer año, 78 hospitales realizaron 321.661 intervenciones, con una tasa de aceptación del 81,9 %. El 3 de diciembre de 2026, la KDCA anunció que su presupuesto de 2027 elevaba a 3.700 millones de wones la financiación del plan nacional contra la resistencia a los antimicrobianos, incluida la infraestructura del ASP adaptada a las necesidades de los centros.
@@ -125,3 +127,6 @@ El presupuesto definitivo de la KDCA para 2027 elevó de 2.000 a 3.700 millones 
 ## Citar esta página
 
 Mimirwiki. "Programa de Optimización del Uso de Antimicrobianos de Corea del Sur." Versión 593ef966, 2026-12-05. https://mimirwiki.com/es/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/es/wiki/korea-antimicrobial-stewardship-program)

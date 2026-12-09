@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-rpc
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/json-rpc](https://mimirwiki.com/ru/wiki/json-rpc)
+
 # JSON-RPC
 
 > JSON-RPC представляет собой легковесный протокол удалённого вызова процедур (RPC) без сохранения состояния. Запросы, ответы, уведомления, ошибки и пакеты вызовов кодируются в JSON. Рабочая группа JSON-RPC выпустила версию 2.0 в 2010 году и обновила её в 2013 году. Она не зависит от транспорта и работает через HTTP, сокеты или внутри одного процесса. JSON-RPC используется для обмена сообщениями в MCP, LSP и клиентах Ethereum.
@@ -195,3 +197,6 @@ JSON-RPC представляет собой легковесный проток
 ## Цитировать эту страницу
 
 Mimirwiki. "JSON-RPC." Версия 9d5c1ee0, 2026-11-23. https://mimirwiki.com/ru/wiki/json-rpc
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/json-rpc](https://mimirwiki.com/ru/wiki/json-rpc)

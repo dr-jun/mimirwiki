@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/amazon-chronos-3](https://mimirwiki.com/ko/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > chronos-3-tiny(25M)부터 chronos-3-large(1.5B)까지 5가지 크기로 출시된 Chronos-3는 단변량·다변량·공변량 반영 제로샷 예측을 지원한다. Chronos-2 대비 최대 컨텍스트 길이를 8,192에서 32,768 스텝으로 4배 늘리고 분위수 출력을 21개에서 103개(0.001~0.999)로 세분화했다. 별도 LLM이 이벤트·휴일 설명을 구조화된 텍스트로 변환해 수치 시계열과 함께 반영하는 자연어 제어 기능과 합계·최댓값·최솟값 분포의 직접 집계 예측을 추가했다. 블로그, GitHub v3.0.0, PyPI 3.0.0, Hugging Face 카드는 2026년 12월 4일자이며, GitHub README News 항목은 12월 6일자로 기재되어 있다.
@@ -116,3 +118,6 @@ Apache 2.0 라이선스로 tiny(25M, 49.5 MB), mini(46M, 92.9 MB), small(156M, 3
 ## 이 문서 인용하기
 
 Mimirwiki. "Amazon Chronos-3." 버전 56fa7844, 2026-12-07. https://mimirwiki.com/ko/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/amazon-chronos-3](https://mimirwiki.com/ko/wiki/amazon-chronos-3)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/riemann-hypothesis](https://mimirwiki.com/ar/wiki/riemann-hypothesis)
+
 # فرضية ريمان
 
 > في 20 نوفمبر 2026 أعلن عالم الرياضيات Levent Alpoge من Anthropic عن برهان رسمي كامل لفرضية ريمان وللفرضية المعممة لريمان (GRH) بالنسبة إلى دوال L لديريشليه، في مكتبة بلغة Lean 4 تضم نحو 17 مليون سطر في 175,187 وحدة برمجية، وذلك على إصداري Lean v4.33.1 وMathlib v4.33.1. طُوّر البرهان على مدى ستة أسابيع بمساعدة الذكاء الاصطناعي Claude، باستخدام سلسلة متكررة من الرفعات التيتا (theta lifts) عبر زمر وحدوية معرّفة تأخذ طولاً يتناسب مع الجذر التربيعي للعدد X. وفي 21 و22 نوفمبر 2026 أكدت منظمة Lean FRO ومبادرة Mathlib وعالم الرياضيات Andrew Sutherland من MIT أن المكتبة تُترجم دون أخطاء، وأنها تعتمد على البديهيات الثلاث القياسية في Lean فقط، وتطابق التعريف الرسمي RiemannHypothesis في Mathlib، وتجتاز نوى تحقق مستقلة (nanoda وcon-leche وcon-ron وlean4lean). في المقابل، حُددت ثغرات في مسودة منفصلة غير مولّدة بالذكاء الاصطناعي لأليساندرو ماسولو خلال ثماني ساعات.
@@ -144,3 +146,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "فرضية ريمان." الإصدار 50153838, 2026-11-24. https://mimirwiki.com/ar/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/riemann-hypothesis](https://mimirwiki.com/ar/wiki/riemann-hypothesis)

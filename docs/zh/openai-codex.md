@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai-codex
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/openai-codex](https://mimirwiki.com/zh/wiki/openai-codex)
+
 # OpenAI Codex
 
 > OpenAI Codex 是 OpenAI 的软件工程智能体套件，涵盖 Codex CLI、ChatGPT 桌面应用、IDE 工作流程和 Codex Cloud 远程工作区。Codex 于 2025 年 5 月推出，10 月正式开放。用户可将编码、调试和拉取请求相关任务交给 Codex 在隔离环境中执行，也可通过云端浏览器和桌面面板测试正在运行的应用，无需在本地配置 Playwright。
@@ -130,3 +132,6 @@ OpenAI Codex 与 ChatGPT Work 采用相同的用量机制，专门面向软件�
 ## 引用本页
 
 Mimirwiki. "OpenAI Codex." 版本 52df7800, 2026-12-03. https://mimirwiki.com/zh/wiki/openai-codex
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/openai-codex](https://mimirwiki.com/zh/wiki/openai-codex)

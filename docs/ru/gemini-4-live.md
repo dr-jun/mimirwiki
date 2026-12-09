@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-live
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/gemini-4-live](https://mimirwiki.com/ru/wiki/gemini-4-live)
+
 # Gemini 4 Live
 
 > Gemini 4 Live представляет собой голосовую и мультимодальную диалоговую модель Google DeepMind, выпущенную 2 декабря 2026 года вместе с отдельной моделью Gemini 4 Live Translate. По данным Google, задержка до начала голосового ответа составляет 0,39 секунды. Среди возможностей модели есть настраиваемые уровни рассуждения, проактивный анализ видео и более 2 000 предустановленных голосов. Модель внедряют в Google AI Studio, Gemini Live API, приложение Gemini, Search Live и Antigravity.
@@ -141,3 +143,6 @@ Gemini 4 Live доступна в приложении Gemini и в Antigravity,
 ## Цитировать эту страницу
 
 Mimirwiki. "Gemini 4 Live." Версия efbf39bc, 2026-12-03. https://mimirwiki.com/ru/wiki/gemini-4-live
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/gemini-4-live](https://mimirwiki.com/ru/wiki/gemini-4-live)

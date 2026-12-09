@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/3d-nand-flash](https://mimirwiki.com/ko/wiki/3d-nand-flash)
+
 # 3차원 낸드 플래시 (3D NAND)
 
 > 3차원 낸드 플래시(3D NAND)는 메모리 셀을 수직 적층해 저장 밀도를 높이는 비휘발성 메모리 기술이다. SK하이닉스의 321단 QLC 클라이언트 SSD(1TB·2TB) 상용 공급과 별개로, ISSCC 2027 사전 프로그램에는 SK하이닉스 375단, 삼성전자 5XX단, 솔리다임 240단 PLC 연구 논문이 등재됐다.
@@ -122,3 +124,6 @@ SLC 캐싱은 저장 공간 일부를 1비트 SLC 모드로 활용해 데이터�
 ## 이 문서 인용하기
 
 Mimirwiki. "3차원 낸드 플래시 (3D NAND)." 버전 18d25e99, 2026-11-30. https://mimirwiki.com/ko/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/3d-nand-flash](https://mimirwiki.com/ko/wiki/3d-nand-flash)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/pt/wiki/eu-pharmaceutical-legislation)
+
 # Pacote legislativo farmacêutico da UE (2026)
 
 > O pacote legislativo farmacêutico da UE, composto pelo Regulamento (UE) 2026/2648 e pela Diretiva (UE) 2026/2649, foi publicado no Jornal Oficial da União Europeia em 3 de dezembro de 2026. É a maior reforma da legislação da UE sobre medicamentos para uso humano em mais de duas décadas. Entra em vigor em 23 de dezembro de 2026 e tem aplicação geral a partir de dezembro de 2028, após uma transição de 24 meses. A EMA esclareceu, em 4 de dezembro de 2026, as datas de aplicação escalonada de disposições específicas.
@@ -121,3 +123,6 @@ Não. Em 5 de dezembro de 2026, os Estados-Membros da UE ainda tinham de transpo
 ## Citar esta página
 
 Mimirwiki. "Pacote legislativo farmacêutico da UE (2026)." Versão ea916f08, 2026-12-05. https://mimirwiki.com/pt/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/pt/wiki/eu-pharmaceutical-legislation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fc-barcelona](https://mimirwiki.com/de/wiki/fc-barcelona)
+
 # FC Barcelona
 
 > Der FC Barcelona ist ein Fußballverein mit Sitz in Barcelona, der von Hansi Flick trainiert wird. Am 25. November 2026 gewann der FC Barcelona auswärts in Baku mit 4:1 gegen Sabah FK am 5. Spieltag der Ligaphase der UEFA Champions League 2026/27, mit zwei Toren von Anthony Gordon sowie Treffern von Karim Adeyemi und Gabriel Jesus.
@@ -113,3 +115,6 @@ Nach dem 4:1-Sieg gegen Sabah FK am 25. November 2026 hat der FC Barcelona vier 
 ## Diese Seite zitieren
 
 Mimirwiki. "FC Barcelona." Version 821328f8, 2026-11-25. https://mimirwiki.com/de/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fc-barcelona](https://mimirwiki.com/de/wiki/fc-barcelona)

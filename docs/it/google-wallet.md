@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/google-wallet](https://mimirwiki.com/it/wiki/google-wallet)
+
 # Google Wallet
 
 > Su iPhone (lanciato negli Stati Uniti il 17 novembre 2026), Google Wallet archivia carte d'imbarco, biglietti per eventi, carte fedeltà e per la palestra, ricevute, tracciamento dei pacchi da Gmail e carte di pagamento salvate per il checkout online con Google Pay, ma non supporta il pagamento tap-to-pay in negozio.
@@ -108,3 +110,6 @@ Secondo la Guida di Google Wallet, gli utenti Android devono impostare un blocco
 ## Cita questa pagina
 
 Mimirwiki. "Google Wallet." Versione dbe17123, 2026-11-26. https://mimirwiki.com/it/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/google-wallet](https://mimirwiki.com/it/wiki/google-wallet)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mexico-minimum-wage](https://mimirwiki.com/ar/wiki/mexico-minimum-wage)
+
 # الحد الأدنى للأجور في المكسيك
 
 > تحدد اللجنة الوطنية الثلاثية للحد الأدنى للأجور (CONASAMI) الحد الأدنى القانوني للأجر اليومي في المكسيك للمنطقة العامة والمنطقة الحرة للحدود الشمالية (ZLFN)، وتحدد أيضًا معدلات خاصة بمهن معينة. وفي 7 ديسمبر 2026، أعلنت الحكومة الاتحادية زيادات عام 2027 التي أُقرت بالإجماع وتسري اعتبارًا من 1 يناير 2027. ويزيد الأجر في المنطقة العامة بنسبة 10.5%، من 315.04 إلى 348.12 بيزو يوميًا، أي ما يعادل 10,588.65 بيزو شهريًا، وفي المنطقة الحرة للحدود الشمالية بنسبة 5%، من 440.87 إلى 462.91 بيزو يوميًا، أي ما يعادل 14,080.18 بيزو شهريًا.
@@ -130,3 +132,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الحد الأدنى للأجور في المكسيك." الإصدار 2b0d0fef, 2026-12-08. https://mimirwiki.com/ar/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mexico-minimum-wage](https://mimirwiki.com/ar/wiki/mexico-minimum-wage)

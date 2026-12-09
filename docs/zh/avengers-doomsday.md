@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/avengers-doomsday](https://mimirwiki.com/zh/wiki/avengers-doomsday)
+
 # 复仇者联盟：毁灭之日
 
 > 《复仇者联盟：毁灭之日》由安东尼·罗素和乔·罗素执导，斯蒂芬·麦克菲利和迈克尔·沃尔德伦编剧，分级为PG-13，讲述来自三个不同宇宙的英雄共同应对生存危机的故事。漫威影业于2025年3月26日宣布开机并公布首批演员阵容，于2026年9月25日在《复仇者联盟：终局之战》重映期间推出独家抢先片段，并于2026年11月23日发布全新官方预告片，同时在Disney+上线应用内购票功能。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "复仇者联盟：毁灭之日." 版本 798e93a2, 2026-12-02. https://mimirwiki.com/zh/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/avengers-doomsday](https://mimirwiki.com/zh/wiki/avengers-doomsday)

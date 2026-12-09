@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korean-national-research-data-system](https://mimirwiki.com/ar/wiki/korean-national-research-data-system)
+
 # نظام بيانات البحث الوطني في كوريا الجنوبية
 
 > نظام بيانات البحث الوطني في كوريا الجنوبية إطار قانوني لإدارة دورة حياة البيانات، أُنشئ بموجب قانون بيانات البحث الوطني الساري من 10 يونيو 2027. وقد أُقرّت السياسة في 25-26 نوفمبر 2026، وتشترط على مشاريع البحث والتطوير الوطنية الجديدة التي تبدأ بعد يونيو 2027 تقديم خطط إدارة البيانات عند التقديم، وتسجيل بيانات التحقق والمجموعات المحددة لمرافق الأجهزة الكبيرة قبل التقييم النهائي.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نظام بيانات البحث الوطني في كوريا الجنوبية." الإصدار 785f2011, 2026-11-27. https://mimirwiki.com/ar/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korean-national-research-data-system](https://mimirwiki.com/ar/wiki/korean-national-research-data-system)

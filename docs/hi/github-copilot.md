@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/github-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/github-copilot](https://mimirwiki.com/hi/wiki/github-copilot)
+
 # GitHub Copilot
 
 > GitHub Copilot, GitHub का AI कोडिंग सहायक और एजेंट प्लेटफ़ॉर्म है। GitHub की क्लाउड सेवाएँ Microsoft Corporation के Intelligent Cloud खंड में दर्ज हैं। Copilot का तकनीकी पूर्वावलोकन 29 जून 2021 को शुरू हुआ और 21 जून 2022 को यह सामान्य रूप से उपलब्ध हुआ। यह IDE, टर्मिनल, डेस्कटॉप ऐप और github.com पर चलता है। 23 नवंबर 2026 तक, इसमें कई प्रदाताओं के मॉडल उपलब्ध हैं और उपयोग का बिल AI Credits के ज़रिए बनता है।
@@ -203,3 +205,6 @@ GitHub Copilot उपयोगकर्ताओं को अपनी API क�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "GitHub Copilot." संस्करण 5770876b, 2026-11-23. https://mimirwiki.com/hi/wiki/github-copilot
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/github-copilot](https://mimirwiki.com/hi/wiki/github-copilot)

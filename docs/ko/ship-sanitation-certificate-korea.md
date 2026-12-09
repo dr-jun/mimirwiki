@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ko/wiki/ship-sanitation-certificate-korea)
+
 # 한국 선박위생증명서
 
 > 한국 선박위생증명서(SSC)는 「검역법」 제27조와 WHO 국제보건규칙(IHR)에 따라 질병관리청이 발급하는 6개월 유효 선박 위생 공인 증명서이다. 2026년 12월 1일 정식 시행된 개편 제도는 선박 유형별 사전 서류심사(3~8종), 9개 영역 58개 항목의 표준 현장 점검표, 기존 증명서 유효기간이 3개월 미만 남은 경우로 발급 신청 시기를 제한하는 기준을 도입했다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 선박위생증명서." 버전 586c7eac, 2026-12-01. https://mimirwiki.com/ko/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ko/wiki/ship-sanitation-certificate-korea)

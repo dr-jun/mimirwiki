@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/little-snitch-7](https://mimirwiki.com/es/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Little Snitch 7 (versión 7.0, compilación 8100) es un cortafuegos de aplicaciones que Objective Development publicó el 7 de diciembre de 2026. Es compatible con macOS 15.4 a 27. Incorpora a las alertas de conexión un asistente de investigación bajo demanda que explica los destinos desconocidos mediante un servidor proxy alojado en la UE, que consulta a Anthropic si no hay una respuesta en caché. También sustituye el antiguo menú de estado por un centro de control interactivo.
@@ -118,3 +120,6 @@ El centro de control se diseñó desde cero como sustituto interactivo del menú
 ## Citar esta página
 
 Mimirwiki. "Little Snitch 7." Versión f5239d85, 2026-12-08. https://mimirwiki.com/es/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/little-snitch-7](https://mimirwiki.com/es/wiki/little-snitch-7)

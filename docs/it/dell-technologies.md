@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/dell-technologies](https://mimirwiki.com/it/wiki/dell-technologies)
+
 # Dell Technologies
 
 > Dell Technologies ha riportato ricavi record nel Q3 FY27 pari a 54,9 miliardi di dollari (+103% su base annua) il 24 novembre 2026, trainati dai ricavi dell'Infrastructure Solutions Group pari a 42,0 miliardi di dollari (+198% su base annua) e da 22,0 miliardi di dollari di vendite di server AI (+291% su base annua). L'azienda ha inoltre alzato la guidance dei ricavi per l'intero FY27 a 202,0 miliardi di dollari (+78% su base annua), con un backlog AI di 132,3 miliardi di dollari.
@@ -111,3 +113,6 @@ Dell ha alzato la guidance per l'intero FY27 a 202,0 miliardi di dollari di rica
 ## Cita questa pagina
 
 Mimirwiki. "Dell Technologies." Versione d3fbd345, 2026-11-26. https://mimirwiki.com/it/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/dell-technologies](https://mimirwiki.com/it/wiki/dell-technologies)

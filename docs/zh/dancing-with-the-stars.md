@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dancing-with-the-stars
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dancing-with-the-stars](https://mimirwiki.com/zh/wiki/dancing-with-the-stars)
+
 # 与星共舞（Dancing with the Stars）
 
 > 《与星共舞》是由 BBC Studios 制作、在 ABC 和 Disney+ 播出的舞蹈竞技节目，名人与职业舞者在节目中争夺伦·古德曼水晶球奖杯。2026-11-24，残奥选手埃兹拉·弗雷奇与丹妮拉·卡拉加奇夺得第 35 季冠军，安伯·格伦（Amber Glenn）与帕夏·帕什科夫（Pasha Pashkov）获得亚军。
@@ -129,3 +131,6 @@ NBC Sports 报道，弗雷奇成为首位夺得美国版《与星共舞》冠军
 ## 引用本页
 
 Mimirwiki. "与星共舞（Dancing with the Stars）." 版本 e9389c0c, 2026-11-25. https://mimirwiki.com/zh/wiki/dancing-with-the-stars
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dancing-with-the-stars](https://mimirwiki.com/zh/wiki/dancing-with-the-stars)

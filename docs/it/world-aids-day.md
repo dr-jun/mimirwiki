@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/world-aids-day](https://mimirwiki.com/it/wiki/world-aids-day)
+
 # Giornata mondiale contro l’AIDS
 
 > La Giornata mondiale contro l’AIDS si celebra ogni anno il 1º dicembre dal 1988 per sensibilizzare sull’HIV e promuovere un accesso equo alla prevenzione, ai test diagnostici e alla terapia antiretrovirale. Con il tema 2026 «Porre fine all’AIDS comincia dall’accesso», l’OMS e UNAIDS evidenziano che nel 2025, dei 41,0 milioni di persone che vivevano con l’HIV nel mondo, quasi 9 milioni erano ancora senza trattamento.
@@ -129,3 +131,6 @@ Il 30 novembre 2026, l’ECDC e l’Ufficio regionale dell’OMS per l’Europa 
 ## Cita questa pagina
 
 Mimirwiki. "Giornata mondiale contro l’AIDS." Versione f6b03bee, 2026-11-30. https://mimirwiki.com/it/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/world-aids-day](https://mimirwiki.com/it/wiki/world-aids-day)

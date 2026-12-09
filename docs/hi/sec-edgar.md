@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-edgar
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/sec-edgar](https://mimirwiki.com/hi/wiki/sec-edgar)
+
 # SEC EDGAR
 
 > EDGAR (Electronic Data Gathering, Analysis, and Retrieval) अमेरिकी प्रतिभूति और विनिमय आयोग की मुख्य प्रणाली है, जिसके माध्यम से प्रतिभूतियों से जुड़े फ़ॉर्म 10-K, 10-Q और 8-K जैसे दस्तावेज़ दाखिल किए जाते हैं। इसके सार्वजनिक डेटाबेस में खोज निःशुल्क है। प्रत्येक दाखिलकर्ता की पहचान केंद्रीय सूचकांक कुंजी (CIK) से होती है। data.sec.gov के JSON API के लिए API कुंजी की आवश्यकता नहीं है। स्वचालित पहुँच की सीमा प्रति सेकंड 10 अनुरोध है।
@@ -193,3 +195,6 @@ EDGAR Next, दाखिलकर्ताओं की पहुँच और �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "SEC EDGAR." संस्करण d9e83bed, 2026-11-21. https://mimirwiki.com/hi/wiki/sec-edgar
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/sec-edgar](https://mimirwiki.com/hi/wiki/sec-edgar)

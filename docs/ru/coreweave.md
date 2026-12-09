@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/coreweave](https://mimirwiki.com/ru/wiki/coreweave)
+
 # CoreWeave
 
 > CoreWeave, крупный поставщик специализированных облачных услуг для ИИ («неооблако»), объединяет кластеры NVIDIA Hopper, Blackwell и Vera Rubin с Kubernetes, Slurm и CoreWeave Forge. За III квартал 2026 года, завершившийся 30 сентября, компания сообщила о выручке в 3,7 млрд долл. США (рост на 168 % год к году), скорректированной операционной прибыли в 379 млн долл. США, портфеле заказов на сумму около 133 млрд долл. США и мощности действующих ЦОД свыше 1,7 ГВт. Капиталоёмкое расширение финансируется за счёт обеспеченных займов, предоплат клиентов и денежных потоков от операционной деятельности.
@@ -112,3 +114,6 @@ CoreWeave заключает многолетние контракты на пр
 ## Цитировать эту страницу
 
 Mimirwiki. "CoreWeave." Версия bfec99e9, 2026-12-07. https://mimirwiki.com/ru/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/coreweave](https://mimirwiki.com/ru/wiki/coreweave)

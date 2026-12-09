@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mifegymiso](https://mimirwiki.com/ar/wiki/mifegymiso)
+
 # ميفيجيميسو (Mifegymiso)
 
 > تُصنّع شركة Linepharma International Limited، التابعة لمجموعة Nordic Pharma، ميفيجيميسو، الذي يجمع الميفيبريستون والميزوبروستول في عبوة واحدة. ويُسوَّق في كندا منذ يناير 2017. وفي 9 ديسمبر 2026، منحت وزارة سلامة الأغذية والأدوية في كوريا الجنوبية (MFDS) ميفيجيميسو أول ترخيص لاستيراد وتسويق دواء فموي للإجهاض في البلاد، لاستخدامه حتى الأسبوع التاسع من الحمل وفق خطة صارمة لإدارة المخاطر. وأشارت الوزارة إلى أن التوريد التجاري قد يبدأ في الربع الأول من 2027، فيما لم يتأكد بعد موعد الطرح أو التغطية التأمينية أو التوافر في العيادات.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ميفيجيميسو (Mifegymiso)." الإصدار 0f1c6382, 2026-12-09. https://mimirwiki.com/ar/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mifegymiso](https://mimirwiki.com/ar/wiki/mifegymiso)

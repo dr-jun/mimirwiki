@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/biosphere-change-rate](https://mimirwiki.com/pt/wiki/biosphere-change-rate)
+
 # Taxa de mudança da biosfera
 
 > A taxa de mudança da biosfera mede a rapidez com que a biodiversidade, a biomassa e as funções ecológicas da Terra mudam em escalas de tempo geológicas e modernas. Em estudo publicado em 2 de dezembro de 2026 na Proceedings of the Royal Society B (DOI 10.1098/rspb.2026.1941), uma equipe liderada pela Universidade de Leicester comparou os impactos humanos atuais com 31 episódios geológicos e concluiu que a humanidade está causando a segunda degradação mais rápida da biosfera na história da Terra, superada apenas pela decorrente do impacto do asteroide do Cretáceo-Paleógeno, há 66 milhões de anos.
@@ -125,3 +127,6 @@ A Avaliação Global da IPBES examina as tendências da biodiversidade mundial. 
 ## Citar esta página
 
 Mimirwiki. "Taxa de mudança da biosfera." Versão 28477814, 2026-12-05. https://mimirwiki.com/pt/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/biosphere-change-rate](https://mimirwiki.com/pt/wiki/biosphere-change-rate)

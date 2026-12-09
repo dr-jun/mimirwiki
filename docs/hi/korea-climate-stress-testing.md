@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-climate-stress-testing](https://mimirwiki.com/hi/wiki/korea-climate-stress-testing)
+
 # दक्षिण कोरिया का जलवायु तनाव परीक्षण
 
 > बैंक ऑफ कोरिया (BOK), वित्तीय पर्यवेक्षण सेवा (FSS) और कोरिया मौसम विज्ञान प्रशासन (KMA) संयुक्त रूप से दक्षिण कोरिया का जलवायु तनाव परीक्षण संचालित करते हैं। पहले के दीर्घकालिक परीक्षणों की अवधि 2025 से 2100 तक थी। 2026 का अल्पकालिक परीक्षण 2026 से 2030 तक 39 घरेलू बैंकों और बीमा कंपनियों के लिए भौतिक, संक्रमण और संयुक्त जलवायु जोखिमों का आकलन करता है। 4 दिसंबर 2026 को जारी नतीजों के अनुसार, संयुक्त झटके के परिदृश्य में 2028 का GDP आधार परिदृश्य से 2.5% कम और मुद्रास्फीति 0.96 प्रतिशत अंक अधिक हो सकती है।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया का जलवायु तनाव परीक्षण." संस्करण 7ac02fb3, 2026-12-05. https://mimirwiki.com/hi/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-climate-stress-testing](https://mimirwiki.com/hi/wiki/korea-climate-stress-testing)

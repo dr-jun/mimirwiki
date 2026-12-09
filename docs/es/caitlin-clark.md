@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/caitlin-clark](https://mimirwiki.com/es/wiki/caitlin-clark)
+
 # Caitlin Clark
 
 > Caitlin Clark es una base estadounidense de las Indiana Fever de la WNBA. En febrero de 2024, cuando jugaba en la Universidad de Iowa, batió el récord histórico de anotación del baloncesto femenino de la NCAA. En 2026 promedió 22,3 puntos y 8,3 asistencias en 40 partidos de temporada regular y fue elegida para el mejor quinteto de la WNBA.
@@ -118,3 +120,6 @@ Sí. La WNBA incluyó a Caitlin Clark en el mejor quinteto de 2026 en su anuncio
 ## Citar esta página
 
 Mimirwiki. "Caitlin Clark." Versión b0246524, 2026-12-03. https://mimirwiki.com/es/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/caitlin-clark](https://mimirwiki.com/es/wiki/caitlin-clark)

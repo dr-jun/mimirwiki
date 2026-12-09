@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/tsmc-arizona](https://mimirwiki.com/de/wiki/tsmc-arizona)
+
 # TSMC Arizona
 
 > TSMC Arizona ist der Halbleiterfertigungskomplex von TSMC in Phoenix, Arizona, auf einer erweiterten Fläche von 2.000 Acres. Die angekündigte Investition beträgt 265 Milliarden US-Dollar für 10 geplante Fabs, zwei Anlagen für fortschrittliches Packaging und ein F&E-Zentrum. Fab 1 begann im vierten Quartal 2024 mit der 4-Nanometer-Serienfertigung, Fab 2 zielt auf die 3-Nanometer-Fertigung im dritten Quartal 2027, und ein neuer Spatenstich ist für den 4. Dezember 2026 geplant.
@@ -127,3 +129,6 @@ Das Weiße Haus und TSMC bestätigten beide, dass Präsident Donald Trump am 4. 
 ## Diese Seite zitieren
 
 Mimirwiki. "TSMC Arizona." Version c4a9f6f4, 2026-11-26. https://mimirwiki.com/de/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/tsmc-arizona](https://mimirwiki.com/de/wiki/tsmc-arizona)

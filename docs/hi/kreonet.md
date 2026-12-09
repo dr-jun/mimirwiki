@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kreonet
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/kreonet](https://mimirwiki.com/hi/wiki/kreonet)
+
 # KREONET
 
 > KREONET (Korea Research Environment Open Network) दक्षिण कोरिया का राष्ट्रीय वैज्ञानिक अनुसंधान नेटवर्क है। KISTI इसे 17 क्षेत्रीय केंद्रों के माध्यम से संचालित करता है और यह दुनिया भर के लगभग 30,000 अनुसंधान नेटवर्कों से जुड़ा है। 1 दिसंबर 2026 को KISTI ने घरेलू बैकबोन की क्षमता 6 से 11.1 Tbps करने, सियोल और डेजॉन के बीच एक ही तरंगदैर्घ्य पर 1.6 Tbps का प्रकाशीय संचरण शुरू करने और 1.8 Tbps का NDeX बैकबोन बनाने की घोषणा की।
@@ -120,3 +122,6 @@ NDeX का नया 1.8 Tbps समर्पित बैकबोन अन�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "KREONET." संस्करण b862ca38, 2026-12-03. https://mimirwiki.com/hi/wiki/kreonet
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/kreonet](https://mimirwiki.com/hi/wiki/kreonet)

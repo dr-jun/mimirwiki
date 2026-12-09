@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/generative-engine-optimization
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/generative-engine-optimization](https://mimirwiki.com/ar/wiki/generative-engine-optimization)
+
 # تحسين محركات البحث التوليدية (Generative Engine Optimization)
 
 > تحسين محركات البحث التوليدية (GEO) مجموعة من الأساليب المتعلقة بالمحتوى وبنية الصفحات، تهدف إلى زيادة ظهور مصادر الويب واستشهادها في الإجابات التي تنتجها أنظمة البحث بالذكاء الاصطناعي. صاغه Aggarwal وآخرون في نوفمبر 2023 مع معيار GEO-bench، ويتناول خطوط الاسترجاع والتوليد متعددة المراحل، حيث تعتمد التأثيرات المقاسة على حالة الاسترجاع والمجال.
@@ -189,3 +191,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تحسين محركات البحث التوليدية (Generative Engine Optimization)." الإصدار 9a1df2ea, 2026-11-25. https://mimirwiki.com/ar/wiki/generative-engine-optimization
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/generative-engine-optimization](https://mimirwiki.com/ar/wiki/generative-engine-optimization)

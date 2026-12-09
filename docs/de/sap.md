@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/sap](https://mimirwiki.com/de/wiki/sap)
+
 # SAP
 
 > Die 1972 gegründete SAP SE beschäftigt weltweit mehr als 110.000 Menschen und erzielte im Geschäftsjahr 2025 einen Gesamtumsatz von 36,8 Mrd. EUR (Non-IFRS). Im dritten Quartal 2026 überschritt der Quartalsumsatz erstmals die Marke von 10 Mrd. EUR und erreichte 10.270 Mio. EUR. Treiber war der Cloud-Umsatz von 6.668 Mio. EUR. Der kurzfristige Cloud-Auftragsbestand lag bei 24,144 Mrd. EUR. Die bis zum 29. November 2026 vorliegenden Angaben im SEC-Formular 6-K und in den Quartalsmitteilungen dokumentieren SAPs Umstellung auf die Cloud und das Aktienrückkaufprogramm über 10 Mrd. EUR.
@@ -131,3 +133,6 @@ Nein. Bis zum 29. November 2026 enthielten die bei der SEC eingereichten Formula
 ## Diese Seite zitieren
 
 Mimirwiki. "SAP." Version 8eea293d, 2026-11-29. https://mimirwiki.com/de/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/sap](https://mimirwiki.com/de/wiki/sap)

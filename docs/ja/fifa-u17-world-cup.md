@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fifa-u17-world-cup](https://mimirwiki.com/ja/wiki/fifa-u17-world-cup)
+
 # FIFA U-17ワールドカップ
 
 > FIFA U-17ワールドカップは、17歳以下の男子代表チームによるFIFAの年次国際サッカー大会である。48チーム・104試合の拡大形式で行われる。2026年大会は2026年11月19日から12月13日までカタールで開催される。チームは4チームずつ12グループに分かれ、各グループの上位2チームと3位チームの上位8チームがラウンド・オブ32に進出する。対戦カードは11月27日に確定した。
@@ -118,3 +120,6 @@ FIFAがU-17ワールドカップを年次開催に移行したことを受け、
 ## このページを引用する
 
 Mimirwiki. "FIFA U-17ワールドカップ." 版 be4e2b83, 2026-11-28. https://mimirwiki.com/ja/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fifa-u17-world-cup](https://mimirwiki.com/ja/wiki/fifa-u17-world-cup)

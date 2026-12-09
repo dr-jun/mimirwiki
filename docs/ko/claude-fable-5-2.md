@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-fable-5-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/claude-fable-5-2](https://mimirwiki.com/ko/wiki/claude-fable-5-2)
+
 # 클로드 페이블 5.2 (Claude Fable 5.2)
 
 > 2026년 11월 9일 출시된 클로드 페이블 5.2(`claude-fable-5-2`)는 검증된 기관에만 개방되는 클로드 미소스 5.2와 동일한 기반 가중치를 공유하면서 사이버 보안 및 생물학 안전장치를 강화해 일반에 공개된 앤스로픽의 최상위 추론·코딩 모델이다. 100만 토큰 컨텍스트와 12.8만 최대 출력, 2026년 6월 지식 기준일을 갖추었으며 표준 요금 8달러/40달러(2.5배 고속 모드 시 16달러/80달러)로 프런티어코드(FrontierCode) 2.0 49.1%(Xhigh), 프런티어SWE(FrontierSWE) v2 69.9%, SWE-벤치 프로(SWE-bench Pro) 93.0%를 기록했다.
@@ -180,3 +182,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "클로드 페이블 5.2 (Claude Fable 5.2)." 버전 3273b492, 2026-11-23. https://mimirwiki.com/ko/wiki/claude-fable-5-2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/claude-fable-5-2](https://mimirwiki.com/ko/wiki/claude-fable-5-2)

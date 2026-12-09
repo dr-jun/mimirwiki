@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ribitol](https://mimirwiki.com/ja/wiki/ribitol)
+
 # リビトール（Welgemda）
 
 > リビトール（商品名Welgemda）は、BridgeBio Pharmaが開発した経口溶液で、2026年11月23日に米国FDAから肢帯型筋ジストロフィー2I/R9型（LGMD2I/R9）の初の治療薬として承認された。体重30 kg以上の成人および小児が対象であり、第3相FORTIFY試験では、12か月時点でプラセボと比較して100メートル計時試験の速度と努力肺活量の改善が示された。
@@ -119,3 +121,6 @@ Welgemdaは再構成して経口溶液とし、1日2回服用する。用量は�
 ## このページを引用する
 
 Mimirwiki. "リビトール（Welgemda）." 版 8cf1af64, 2026-11-27. https://mimirwiki.com/ja/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ribitol](https://mimirwiki.com/ja/wiki/ribitol)

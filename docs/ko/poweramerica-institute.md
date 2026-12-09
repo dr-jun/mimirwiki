@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/poweramerica-institute](https://mimirwiki.com/ko/wiki/poweramerica-institute)
+
 # 파워아메리카 연구소
 
 > 파워아메리카 연구소는 노스캐롤라이나주립대에 본부를 둔 미국 에너지부 Manufacturing USA 연구소로, 실리콘카바이드(SiC)와 질화갈륨(GaN) 전력전자 기술의 상용화를 촉진한다. 2026년 12월 3일 미국 에너지부와 파워아메리카는 기업·대학·국립연구소가 참여하는 24개 공동 프로젝트에 총 2,080만 달러(민간 분담금 1,130만 달러 포함)를 지원한다고 발표했다.
@@ -118,3 +120,6 @@ SiC·GaN 전력반도체는 기존 실리콘 소자보다 더 작고 빠르며 �
 ## 이 문서 인용하기
 
 Mimirwiki. "파워아메리카 연구소." 버전 717d5359, 2026-12-08. https://mimirwiki.com/ko/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/poweramerica-institute](https://mimirwiki.com/ko/wiki/poweramerica-institute)

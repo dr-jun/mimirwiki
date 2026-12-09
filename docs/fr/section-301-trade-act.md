@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/section-301-trade-act](https://mimirwiki.com/fr/wiki/section-301-trade-act)
+
 # Section 301 du Trade Act of 1974
 
 > La section 301 du Trade Act of 1974 permet au représentant américain au commerce d'enquêter sur les pratiques commerciales déraisonnables de pays étrangers qui restreignent le commerce américain, et de proposer des droits de douane de riposte. Le 25 novembre 2026, l'USTR a rendu des déterminations positives et proposé des droits de douane visant 14 partenaires commerciaux, au sujet de la capacité excédentaire dans le secteur manufacturier. Les commentaires sont ouverts jusqu'au 5 janvier 2027 et les audiences débutent le 25 janvier 2027.
@@ -119,3 +121,6 @@ Les commentaires écrits et les demandes de témoigner doivent être remis au pl
 ## Citer cette page
 
 Mimirwiki. "Section 301 du Trade Act of 1974." Version d9c33e0d, 2026-11-27. https://mimirwiki.com/fr/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/section-301-trade-act](https://mimirwiki.com/fr/wiki/section-301-trade-act)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/dumfries-house-principles](https://mimirwiki.com/es/wiki/dumfries-house-principles)
+
 # Principios de Dumfries House sobre la IA
 
 > La Fundación Ditchley publicó los diez Principios de Dumfries House sobre la inteligencia artificial, de carácter voluntario y no vinculante, el 4 de diciembre de 2026. La publicación se conmemoró en una recepción ofrecida por el rey Carlos III en el Palacio de Buckingham. Surgidos de una cumbre sobre IA celebrada el 17 de septiembre de 2026 en Dumfries House, Escocia, los principios promueven la prudencia en el desarrollo de sistemas de vanguardia, la seguridad, la honestidad y la transparencia desde el diseño, la responsabilidad humana en decisiones de máxima trascendencia y el reparto equitativo de los beneficios y las cargas de la IA.
@@ -117,3 +119,6 @@ Al 5 de diciembre de 2026, seguían sin confirmarse la identidad exacta de los f
 ## Citar esta página
 
 Mimirwiki. "Principios de Dumfries House sobre la IA." Versión 32d54f47, 2026-12-05. https://mimirwiki.com/es/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/dumfries-house-principles](https://mimirwiki.com/es/wiki/dumfries-house-principles)

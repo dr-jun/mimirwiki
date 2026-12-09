@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/schema-org
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/schema-org](https://mimirwiki.com/ko/wiki/schema-org)
+
 # Schema.org
 
 > Schema.org는 웹 페이지의 제품, 레시피, 이벤트, 조직 같은 개체를 기계가 읽을 수 있게 기술하기 위해 2011년 Google, Microsoft, Yahoo, Yandex가 공동 설립한 공유 구조화 데이터(structured data) 어휘다. 게시자는 JSON-LD, Microdata, RDFa 형식으로 이를 작성할 수 있다. 2026년 9월 16일 발표된 버전 30.1(2026-11-23 기준)에는 826개 유형과 1,540개 속성이 정의되어 있으며 CC BY-SA 3.0 라이선스로 제공된다.
@@ -213,3 +215,6 @@ Schema.org의 스키마, 사이트 문서, 블로그 글, 마크업 예제는 �
 ## 이 문서 인용하기
 
 Mimirwiki. "Schema.org." 버전 0641d8e4, 2026-11-24. https://mimirwiki.com/ko/wiki/schema-org
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/schema-org](https://mimirwiki.com/ko/wiki/schema-org)

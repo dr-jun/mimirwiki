@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ru/wiki/formula-one-2026-technical-regulations)
+
 # Технический регламент «Формулы-1» 2026 года
 
 > В 2026 году «Формула-1» одновременно пересмотрела требования к аэродинамике и силовым установкам. Туннели Вентури, создававшие граунд-эффект, уступили место более плоскому днищу, увеличенному диффузору и подвижным элементам Active Aero. Гибридные установки работают на усовершенствованном устойчивом топливе и примерно поровну делят мощность между электрической частью и двигателем внутреннего сгорания. Для управления энергией предусмотрены режимы Recharge и Boost. Первый сезон по этим правилам завершился 6 декабря 2026 года Гран-при Абу-Даби. В сентябре Комиссия «Формулы-1» согласовала отдельные поправки на 2027 год.
@@ -114,3 +116,6 @@ Recharge позволяет запасать электроэнергию при
 ## Цитировать эту страницу
 
 Mimirwiki. "Технический регламент «Формулы-1» 2026 года." Версия 273ddfad, 2026-12-07. https://mimirwiki.com/ru/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ru/wiki/formula-one-2026-technical-regulations)

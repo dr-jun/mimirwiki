@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-government-rd-budget](https://mimirwiki.com/fr/wiki/korea-government-rd-budget)
+
 # Budget public de recherche et développement de la Corée du Sud
 
 > Le budget public de R&D de la Corée du Sud fixe le financement annuel de la recherche et développement dans l’ensemble des ministères. Le 2 décembre 2026, l’Assemblée nationale a approuvé 39 400 milliards de wons pour 2027, dont 33 700 milliards pour les grands programmes de R&D et 5 700 milliards pour la R&D générale, soit une hausse de 11,0 % par rapport à 2026. Ce montant est distinct du budget propre au ministère des Sciences et des TIC, qui s’élève à 29 730 milliards de wons.
@@ -124,3 +126,6 @@ Le comité de délibération du Conseil consultatif présidentiel pour la scienc
 ## Citer cette page
 
 Mimirwiki. "Budget public de recherche et développement de la Corée du Sud." Version 6742c262, 2026-12-03. https://mimirwiki.com/fr/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-government-rd-budget](https://mimirwiki.com/fr/wiki/korea-government-rd-budget)

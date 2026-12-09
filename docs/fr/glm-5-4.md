@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/glm-5-4](https://mimirwiki.com/fr/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4 est le modèle de langage multimodal phare de Z.ai pour le développement logiciel, le raisonnement et les tâches exécutées par des agents. Son architecture Transformer en boucle réutilise 28 couches de GLM-5 sur deux itérations. Il traite nativement les images, avec une fenêtre de contexte d’un million de jetons et une sortie maximale de 128 000 jetons. Au 3 décembre 2026, il est accessible via l’API de Z.ai, ZCode, AutoClaw, Vercel AI Gateway et Mistral Cloud.
@@ -122,3 +124,6 @@ Mistral Cloud indique que son catalogue comprend des modèles Mistral et une sé
 ## Citer cette page
 
 Mimirwiki. "GLM-5.4." Version e7b251ae, 2026-12-03. https://mimirwiki.com/fr/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/glm-5-4](https://mimirwiki.com/fr/wiki/glm-5-4)

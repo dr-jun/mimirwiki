@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/zh/wiki/korea-research-institute-spin-offs)
+
 # 韩国研究所企业
 
 > 韩国研究所企业依据《研究开发特区促进特别法》第9条之3在研发特区内登记，由公共研究机构或大学持股至少10%，负责将公共研发技术商业化。截至2026年11月底，韩国全国19个研发特区共有1,389家研究所企业在运营。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国研究所企业." 版本 649529e5, 2026-12-07. https://mimirwiki.com/zh/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/zh/wiki/korea-research-institute-spin-offs)

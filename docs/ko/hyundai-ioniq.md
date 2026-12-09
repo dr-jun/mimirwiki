@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hyundai-ioniq
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/hyundai-ioniq](https://mimirwiki.com/ko/wiki/hyundai-ioniq)
+
 # 현대 아이오닉 (Hyundai IONIQ)
 
 > 현대 아이오닉은 글로벌 시장의 아이오닉 5, 스트림라이너 세단 아이오닉 6, 3열 SUV 아이오닉 9과 함께 2026년 4월 400V E-GMP 기반으로 공개된 유럽 특화 소형 해치백 아이오닉 3까지 다양한 차급으로 구성된다. 2026년 11월 27일 광저우 국제모터쇼(Auto Guangzhou 2026)에서 현대자동차는 머큐리(MERCURY) 콘셉트, 어스(EARTH) 콘셉트, 주행거리 연장형 전기차(EREV) 아이오닉 V를 전시하며 2027~2029년 중국 전동화 로드맵을 공개했다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "현대 아이오닉 (Hyundai IONIQ)." 버전 13c00ea4, 2026-11-29. https://mimirwiki.com/ko/wiki/hyundai-ioniq
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/hyundai-ioniq](https://mimirwiki.com/ko/wiki/hyundai-ioniq)

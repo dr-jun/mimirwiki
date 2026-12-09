@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ja/wiki/korea-antimicrobial-stewardship-program)
+
 # 韓国の抗菌薬適正使用支援プログラム
 
 > 韓国の抗菌薬適正使用支援プログラム（ASP）は、韓国疾病管理庁（KDCA）が国民健康保険の財源を活用し、2024年11月に3年間の試行事業として開始した全国規模の病院事業である。医師と薬剤師のチームが抗菌薬の処方を評価し、介入する。初年度は78病院で32万1,661件の介入が行われ、81.9％が受け入れられた。2026年12月3日に発表されたKDCAの2027年予算では、医療現場の実情に即したASPの基盤整備を含む国の薬剤耐性対策計画の予算が37億ウォンに増額された。
@@ -125,3 +127,6 @@ KDCAの公告第2026-380号に基づき、許可病床数が300床を超え、�
 ## このページを引用する
 
 Mimirwiki. "韓国の抗菌薬適正使用支援プログラム." 版 52795be0, 2026-12-05. https://mimirwiki.com/ja/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ja/wiki/korea-antimicrobial-stewardship-program)

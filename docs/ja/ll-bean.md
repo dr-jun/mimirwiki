@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ll-bean](https://mimirwiki.com/ja/wiki/ll-bean)
+
 # L.L.Bean
 
 > L.L.Beanは、1912年にレオン・レオンウッド・ビーンが米国メイン州フリーポートで創業したアウトドア用品小売企業である。ビーン・ブーツやキャンバス製トートバッグで知られ、1992年に日本へ進出した。日本支社は2026年11月下旬、直営15店舗と直営オンライン販売を順次終了し、2027年2月末までに直営事業を終了すると発表した。
@@ -124,3 +126,6 @@ L.L.Bean日本支社は、2026年12月4日に実店舗とオンラインの両�
 ## このページを引用する
 
 Mimirwiki. "L.L.Bean." 版 8a9e324f, 2026-12-04. https://mimirwiki.com/ja/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ll-bean](https://mimirwiki.com/ja/wiki/ll-bean)

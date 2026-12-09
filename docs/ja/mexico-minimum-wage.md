@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mexico-minimum-wage](https://mimirwiki.com/ja/wiki/mexico-minimum-wage)
+
 # メキシコの最低賃金
 
 > メキシコの法定最低賃金は、労働者・使用者・政府の三者で構成される国家最低賃金委員会（CONASAMI）が、一般地域と北部国境自由地域（ZLFN）の2地域について日額で定める。職種別最低賃金も設けられている。連邦政府は2026年12月7日、2027年1月1日からの引き上げが全会一致で決まったと発表した。一般地域は10.5％増の348.12ペソ（従来は315.04ペソ、月額換算10,588.65ペソ）、北部国境自由地域は5％増の462.91ペソ（従来は440.87ペソ、月額換算14,080.18ペソ）となる。
@@ -130,3 +132,6 @@ CONASAMIは、一般最低賃金に加え、両地域の特定の業種・職種
 ## このページを引用する
 
 Mimirwiki. "メキシコの最低賃金." 版 9d58db70, 2026-12-08. https://mimirwiki.com/ja/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mexico-minimum-wage](https://mimirwiki.com/ja/wiki/mexico-minimum-wage)

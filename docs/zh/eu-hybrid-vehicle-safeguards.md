@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/zh/wiki/eu-hybrid-vehicle-safeguards)
+
 # 欧盟混合动力汽车保障措施
 
 > 欧盟混合动力汽车保障措施是欧盟自2026年12月1日起实施的临时进口配额，适用于所有来源地的新售混合动力（HEV，包括轻度混合动力）及插电式混合动力（PHEV）乘用车。中国获得的配额为191,780辆，有效期至2027年6月18日（年化350,000辆）。在欧盟委员会完成调查期间，超出已分配配额的进口将被禁止。
@@ -118,3 +120,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟混合动力汽车保障措施." 版本 6dd07996, 2026-11-27. https://mimirwiki.com/zh/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/zh/wiki/eu-hybrid-vehicle-safeguards)

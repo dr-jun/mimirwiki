@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/it/wiki/abu-dhabi-grand-prix)
+
 # Gran Premio di Abu Dhabi
 
 > Il Gran Premio di Abu Dhabi è una gara del Campionato mondiale di Formula 1 che si disputa sul circuito di Yas Marina, sull'isola di Yas ad Abu Dhabi, negli Emirati Arabi Uniti. Disputato per la prima volta nel 2009 come ultima gara della stagione, il Gran Premio si corre su 58 giri del circuito di 5,281 km, per una distanza complessiva di 306,188 km. L'edizione 2026, denominata Formula 1 Etihad Airways Abu Dhabi Grand Prix, si svolge dal 4 al 6 dicembre, con le qualifiche il 5 dicembre e la gara di 58 giri il 6 dicembre.
@@ -113,3 +115,6 @@ Al 5 dicembre 2026 i risultati non sono ancora disponibili. Il Gran Premio di 58
 ## Cita questa pagina
 
 Mimirwiki. "Gran Premio di Abu Dhabi." Versione 03021173, 2026-12-05. https://mimirwiki.com/it/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/it/wiki/abu-dhabi-grand-prix)

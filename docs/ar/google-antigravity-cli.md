@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/google-antigravity-cli
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/google-antigravity-cli](https://mimirwiki.com/ar/wiki/google-antigravity-cli)
+
 # واجهة سطر الأوامر لـ Google Antigravity
 
 > تندرج واجهة Antigravity CLI ضمن منظومة Google Antigravity للمطورين إلى جانب عمليات التكامل مع Google Cloud، وتدعم مهام البرمجة من الطرفية والمهارات المخصصة وسير عمل الوكلاء القائم على المواصفات. في 26 نوفمبر 2026، فتح مستخدم البلاغ رقم 1890 على GitHub وأفاد بأن استدعاء الوكلاء المخصصين عبر `agy acp --agent` في الإصدار 1.5.17 استهلك نحو أربعة أمثال ما استهلكه من حصة استخدام Gemini في الإصدار 1.5.16. وأوضح أحد القائمين على صيانة المشروع أن استخدام الوكلاء المخصصين يُخصم من الحصة بمعدل أعلى. ولم يُنشر معامل ثابت يسري على جميع الحسابات والنماذج.
@@ -112,3 +114,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "واجهة سطر الأوامر لـ Google Antigravity." الإصدار f2a8a1ab, 2026-11-29. https://mimirwiki.com/ar/wiki/google-antigravity-cli
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/google-antigravity-cli](https://mimirwiki.com/ar/wiki/google-antigravity-cli)

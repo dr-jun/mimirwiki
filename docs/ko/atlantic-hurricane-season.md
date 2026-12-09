@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/atlantic-hurricane-season](https://mimirwiki.com/ko/wiki/atlantic-hurricane-season)
+
 # 대서양 허리케인 시즌
 
 > 대서양 허리케인 시즌은 매년 6월 1일~11월 30일로, NOAA 평년 기준 이름 붙은 폭풍 14개·허리케인 7개·대형 허리케인 3개가 발생한다. 매우 강한 엘니뇨의 영향을 받은 2026년 시즌은 11월 30일 종료 기준 이름 붙은 폭풍 10개, 허리케인 1개(대형 허리케인 이사야스, 시속 120마일)로 평년 아래 수준을 기록했다.
@@ -123,3 +125,6 @@ NOAA와 NESDIS는 매우 강한 엘니뇨가 태평양의 기록적인 폭풍 �
 ## 이 문서 인용하기
 
 Mimirwiki. "대서양 허리케인 시즌." 버전 33f70e78, 2026-12-01. https://mimirwiki.com/ko/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/atlantic-hurricane-season](https://mimirwiki.com/ko/wiki/atlantic-hurricane-season)

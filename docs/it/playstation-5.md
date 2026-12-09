@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-5
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/playstation-5](https://mimirwiki.com/it/wiki/playstation-5)
+
 # PlayStation 5
 
 > PlayStation 5 (PS5) è la piattaforma di console per videogiochi domestici di Sony Interactive Entertainment, disponibile nelle configurazioni Disc, Digital Edition e PS5 Pro. Per il Black Friday 2026, a partire dal 16 novembre, la promozione ufficiale di Sony riguarda giochi PS5, controller DualSense, accessori audio e abbonamenti PlayStation Plus. Il monitoraggio indipendente dei rivenditori segnala invece l'assenza di sconti ufficiali sul prezzo di listino per le console PS5 o PS5 Pro nuove.
@@ -119,3 +121,6 @@ No. Non è stato annunciato alcuno sconto ufficiale sul prezzo di listino per la
 ## Cita questa pagina
 
 Mimirwiki. "PlayStation 5." Versione e800e319, 2026-11-28. https://mimirwiki.com/it/wiki/playstation-5
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/playstation-5](https://mimirwiki.com/it/wiki/playstation-5)

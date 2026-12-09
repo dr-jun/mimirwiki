@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ru/wiki/korean-household-income-and-expenditure-survey)
+
 # Обследование доходов и расходов домохозяйств (Республика Корея)
 
 > Обследование доходов и расходов домохозяйств - ежеквартальное национальное обследование Республики Корея о ежемесячных доходах, расходах и распределении доходов домохозяйств, охватывающее все домохозяйства из одного и более человек. В отчёте за третий квартал 2026 года, опубликованном 26 ноября 2026 года, номинальный среднемесячный доход домохозяйства вырос на 0,8% в годовом исчислении, до 5 480 000 вон, а в реальном выражении снизился на 2,1%. Располагаемый доход сократился на 1,7%, до 4 306 000 вон.
@@ -117,3 +119,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Обследование доходов и расходов домохозяйств (Республика Корея)." Версия 52e017ec, 2026-11-26. https://mimirwiki.com/ru/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/ru/wiki/korean-household-income-and-expenditure-survey)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/trachoma-elimination](https://mimirwiki.com/ko/wiki/trachoma-elimination)
+
 # 트라코마 공중보건 문제 퇴치
 
 > 트라코마는 세계 1위 감염성 실명 원인으로, 약 190만 명의 실명·시각장애를 유발하며 2026년 3월 자료 기준 9,200만 명이 유행 지역에서 위험에 노출돼 있다. 2026년 12월 2일 WHO는 나미비아의 트라코마 공중보건 문제 퇴치를 공식 검증했으며, 이로써 나미비아는 WHO 아프리카 지역 12번째, 전 세계 35번째 검증국(2026년 9월 동티모르에 이은 성과)이 됐다. 공중보건 문제 퇴치는 문턱값 충족에 따른 국가 검증으로, 검증 이후에도 기존 안과·보건 체계를 통한 감시와 환자 관리는 계속된다.
@@ -126,3 +128,6 @@ WHO 검증은 2026년 말까지의 조사 근거와 보건체계 문서를 토�
 ## 이 문서 인용하기
 
 Mimirwiki. "트라코마 공중보건 문제 퇴치." 버전 fdbef0dc, 2026-12-02. https://mimirwiki.com/ko/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/trachoma-elimination](https://mimirwiki.com/ko/wiki/trachoma-elimination)

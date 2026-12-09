@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/agentic-ai-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/agentic-ai-foundation](https://mimirwiki.com/ko/wiki/agentic-ai-foundation)
+
 # 에이전틱 AI 재단(AAIF)
 
 > 에이전틱 AI 재단(Agentic AI Foundation, AAIF)은 2025년 12월 9일 리눅스 재단(Linux Foundation) 산하 지정기금으로 출범했다. 출범 당시 앤트로픽의 모델 컨텍스트 프로토콜(MCP), 블록(Block)의 에이전트 프레임워크 goose, 오픈AI의 AGENTS.md가 창립 프로젝트로 기여됐다. 이후 2026년 8월 17일 에이전트 간 통신 규격 A2A가 합류했고, 10월 22일 앤트로픽이 에이전트 스킬(Agent Skills) 기부를 발표했다.
@@ -125,3 +127,6 @@ A2A는 2026년 8월 17일 호스팅 프로젝트로 합류했고, Agent Skills�
 ## 이 문서 인용하기
 
 Mimirwiki. "에이전틱 AI 재단(AAIF)." 버전 de576c8b, 2026-12-04. https://mimirwiki.com/ko/wiki/agentic-ai-foundation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/agentic-ai-foundation](https://mimirwiki.com/ko/wiki/agentic-ai-foundation)

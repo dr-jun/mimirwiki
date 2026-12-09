@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/remy-cointreau](https://mimirwiki.com/wiki/remy-cointreau)
+
 # Rémy Cointreau
 
 > Rémy Cointreau is a Paris-headquartered French spirits group whose portfolio spans cognac (Rémy Martin, LOUIS XIII) and liqueurs and spirits (Cointreau, Mount Gay, Bruichladdich). On November 25, 2026, it reported H1 2026-27 sales of 510.9 million euros (+4.4% reported, +2.9% organic) and current operating profit of 126.7 million euros (+16.6% reported).
@@ -116,3 +118,6 @@ Rémy Cointreau kept its target for a return to organic sales growth, upgraded i
 ## Cite this page
 
 Mimirwiki. "Rémy Cointreau." Version 0134c29d, 2026-11-26. https://mimirwiki.com/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/wiki/remy-cointreau](https://mimirwiki.com/wiki/remy-cointreau)

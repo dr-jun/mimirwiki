@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/giredestrant
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/giredestrant](https://mimirwiki.com/zh/wiki/giredestrant)
+
 # 吉瑞司群（Wilserdly）
 
 > 2026 年 11 月 16 日，美国食品药品监督管理局（FDA）批准 Wilserdly（吉瑞司群，NDA 220791）联合依维莫司用于治疗经伴随诊断检测产品 FoundationOne Liquid CDx 检出携带 ESR1 突变的 ER 阳性、HER2 阴性局部晚期或转移性乳腺癌成人患者，适用人群为在辅助内分泌治疗期间或之后复发，或在转移性阶段接受至少一种内分泌方案治疗后发生进展的患者。在 3 期 evERA 乳腺癌试验（NCT05306340）中，吉瑞司群联合依维莫司使 ESR1 突变人群的疾病进展或死亡风险降低了 62%（HR 0.38；p < 0.0001；中位 PFS 为 10.0 个月对比 5.5 个月）。另有一项针对 I-III 期乳腺癌辅助治疗（lidERA 试验）的优先审评新药申请，其 PDUFA 目标日期为 2026 年 11 月 30 日。
@@ -141,3 +143,6 @@ Wilserdly 带有心动过缓（心率减慢）和胚胎-胎儿毒性（治疗期
 ## 引用本页
 
 Mimirwiki. "吉瑞司群（Wilserdly）." 版本 0de3457f, 2026-11-25. https://mimirwiki.com/zh/wiki/giredestrant
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/giredestrant](https://mimirwiki.com/zh/wiki/giredestrant)

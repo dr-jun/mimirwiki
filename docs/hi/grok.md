@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/grok](https://mimirwiki.com/hi/wiki/grok)
+
 # Grok
 
 > xAI (SpaceX Super Intelligence LLC) द्वारा विकसित Grok, खुले-वेट वाले 314-बिलियन पैरामीटर Grok-1 Mixture-of-Experts संस्करण (Apache 2.0) और Grok-2 (2024) से लेकर 2026 के अंत के फ्लैगशिप Grok 4.7 (`grok-4.7`) तक फैला है। Grok 4.7 में 500,000-टोकन कॉन्टेक्स्ट विंडो, मई 2026 की knowledge cutoff, कॉन्फ़िगरेबल एन्क्रिप्टेड reasoning है, और API मूल्य $2.00 प्रति मिलियन इनपुट टोकन तथा $6.00 प्रति मिलियन आउटपुट टोकन है। 12 अक्टूबर 2026 को xAI ने The X Subscription लॉन्च किया, जिसकी कीमत $0 (Free), $8 (Plus), $30 (Premium), $100 (Super) और $200 (Ultra) प्रति माह है। यह Grok, Grok Bot, Cursor कोडिंग एजेंट और X Premium को एक साझा साप्ताहिक AI उपयोग पूल में जोड़ता है।
@@ -165,3 +167,6 @@ xAI API दर सीमाएँ प्रति मॉडल लागू ह�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Grok." संस्करण 8fe83746, 2026-11-23. https://mimirwiki.com/hi/wiki/grok
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/grok](https://mimirwiki.com/hi/wiki/grok)

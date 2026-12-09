@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt-dots
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/chatgpt-dots](https://mimirwiki.com/ko/wiki/chatgpt-dots)
+
 # 챗GPT 닷츠 (ChatGPT Dots)
 
 > 챗GPT 닷츠(ChatGPT Dots)는 오픈AI가 ChatGPT 안에서 제공하는 상시 작동 개인용 AI 비서이다. 전용 클라우드 컴퓨터와 선택적 로컬 컴퓨터 연결, 1만 개 이상의 플러그인을 바탕으로 반복·다단계 업무를 사용자 승인 규칙 내에서 이어서 처리한다. 2026년 12월 2일 전 세계 ChatGPT Plus와 EEA·영국·스위스로 제공이 확대되었다.
@@ -142,3 +144,6 @@ ChatGPT Plus에는 일시적으로 상향된 일일 작업 한도와 함께 닷�
 ## 이 문서 인용하기
 
 Mimirwiki. "챗GPT 닷츠 (ChatGPT Dots)." 버전 842dbe61, 2026-12-03. https://mimirwiki.com/ko/wiki/chatgpt-dots
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/chatgpt-dots](https://mimirwiki.com/ko/wiki/chatgpt-dots)

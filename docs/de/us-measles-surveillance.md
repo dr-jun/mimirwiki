@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-measles-surveillance](https://mimirwiki.com/de/wiki/us-measles-surveillance)
+
 # Masern-Überwachung in den USA
 
 > Die CDC veröffentlichen die von den Gesundheitsbehörden gemeldeten Gesamtzahlen bestätigter Masernfälle und Ausbrüche in den USA, die jährlich anhand der Eliminationskriterien der Panamerikanischen Gesundheitsorganisation (PAHO) geprüft werden. Mit Stand vom 24. November 2026 (veröffentlicht auf der CDC-Surveillance-Seite vom 1. Dezember 2026) wurden im Jahr 2026 in 47 Jurisdiktionen 6.039 bestätigte US-Fälle und 43 neue Ausbrüche gemeldet, gegenüber 2.289 Fällen im Jahr 2025. Am 17. November 2026 gaben CDC und PAHO bekannt, dass die Vereinigten Staaten ihren Masern-Eliminationsstatus verloren haben, nachdem eine am 20. Januar 2025 begonnene einzelne Infektionskette länger als 12 Monate andauerte.
@@ -127,3 +129,6 @@ Die von den CDC veröffentlichten Gesamtzahlen umfassen nur bestätigte Fälle, 
 ## Diese Seite zitieren
 
 Mimirwiki. "Masern-Überwachung in den USA." Version aac1ab57, 2026-12-02. https://mimirwiki.com/de/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-measles-surveillance](https://mimirwiki.com/de/wiki/us-measles-surveillance)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/microsoft-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/microsoft-copilot](https://mimirwiki.com/ar/wiki/microsoft-copilot)
+
 # مايكروسوفت كوبايلوت (Microsoft Copilot)
 
 > حتى نوفمبر 2026، تشمل مايكروسوفت كوبايلوت محادثة Copilot Chat المجانية المرتكزة على الويب عبر copilot.cloud.microsoft، وتراخيص المقاعد المدفوعة لـMicrosoft 365 Copilot (إضافة مؤسسية بسعر 30 دولاراً للمستخدم شهرياً؛ و18 إلى 32 دولاراً للمستخدم شهرياً لحزم Microsoft Copilot Business للشركات الصغيرة والمتوسطة)، وخطة Microsoft 365 E7 المتقدمة، ووكلاء Copilot Studio وCowork المحسوبين حسب الاستخدام. وفي أواخر 2026، وسعت Microsoft كتالوج نماذجها ليشمل نماذج Claude من Anthropic بوصفها معالجاً فرعياً معتمداً.
@@ -146,3 +148,6 @@ Microsoft Copilot Chat هو المساعد الأساسي المرتكز على 
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مايكروسوفت كوبايلوت (Microsoft Copilot)." الإصدار cd79e0af, 2026-11-23. https://mimirwiki.com/ar/wiki/microsoft-copilot
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/microsoft-copilot](https://mimirwiki.com/ar/wiki/microsoft-copilot)

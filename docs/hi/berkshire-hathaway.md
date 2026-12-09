@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/berkshire-hathaway
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/berkshire-hathaway](https://mimirwiki.com/hi/wiki/berkshire-hathaway)
+
 # बर्कशायर हैथवे
 
 > बर्कशायर हैथवे (NYSE: BRK.A, BRK.B) एक विविध अमेरिकी होल्डिंग कंपनी है जिसका नेतृत्व लंबे समय तक वॉरेन ई. बफेट ने किया। वे 1970 से अध्यक्ष रहे, 31 दिसंबर 2025 को सीईओ पद से सेवानिवृत्त हुए और सितंबर 2026 में बोर्ड अध्यक्ष पद से हट गए। 1 दिसंबर 2026 को बर्कशायर ने घोषणा की कि मानद अध्यक्ष वॉरेन बफेट का 96 वर्ष की आयु में निधन हो गया। घोषणा के समय, ग्रेग एबेल मुख्य कार्यकारी अधिकारी थे और हॉवर्ड बफेट निदेशक मंडल के अध्यक्ष थे; ये पद पहले से ही बफेट के मानद पद से अलग थे।
@@ -127,3 +129,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बर्कशायर हैथवे." संस्करण 0676abea, 2026-12-02. https://mimirwiki.com/hi/wiki/berkshire-hathaway
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/berkshire-hathaway](https://mimirwiki.com/hi/wiki/berkshire-hathaway)

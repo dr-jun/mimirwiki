@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/es/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # Sistema de Vigilancia de Brotes de Enfermedades Transmitidas por Alimentos (FDOSS)
 
 > El CDC define un brote de enfermedad transmitida por alimentos como dos o más casos de una enfermedad similar causada por un alimento o bebida contaminados en común. A través de NORS, FDOSS registra las fechas y ubicaciones de los brotes, el número de casos, los alimentos implicados (clasificados según el esquema IFSAC), los patógenos, los entornos y los factores contribuyentes, como la contaminación, la proliferación y la supervivencia. En 2024, el CDC trasladó el acceso público a la exploración de NORS al BEAM Dashboard, mientras que un resumen del MMWR de marzo de 2025, que abarca de 2014 a 2022, señaló unos 800 brotes alimentarios anuales en EE. UU.
@@ -121,3 +123,6 @@ Un resumen de vigilancia del MMWR del CDC publicado en marzo de 2025, que abarca
 ## Citar esta página
 
 Mimirwiki. "Sistema de Vigilancia de Brotes de Enfermedades Transmitidas por Alimentos (FDOSS)." Versión 88a0c463, 2026-11-29. https://mimirwiki.com/es/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/es/wiki/foodborne-disease-outbreak-surveillance-system)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dl-group
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dl-group](https://mimirwiki.com/hi/wiki/dl-group)
+
 # डीएल ग्रुप (DL Group)
 
 > डीएल ग्रुप एक दक्षिण कोरियाई कॉर्पोरेट समूह है जो निर्माण और पेट्रोकेमिकल क्षेत्रों में कार्य करता है और सूचीबद्ध होल्डिंग कंपनी DL Holdings (DL) तथा DL E&C जैसी स्वतंत्र परिचालन सहायक कंपनियों के अधीन संगठित है। 30 नवंबर 2026 को योनहाप और द हनक्योरेह ने बताया कि रोजगार और श्रम मंत्रालय ने DL E&C के प्लांट कर्मचारियों को देर रात बुलाए जाने की खबरों की तथ्य-जांच शुरू की है; 1 दिसंबर 2026 तक किसी निष्कर्ष या प्रशासनिक दंड की पुष्टि नहीं हुई है।
@@ -118,3 +120,6 @@ DL Holdings वित्तीय पर्यवेक्षण सेवा �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डीएल ग्रुप (DL Group)." संस्करण 5fbd7d06, 2026-12-01. https://mimirwiki.com/hi/wiki/dl-group
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dl-group](https://mimirwiki.com/hi/wiki/dl-group)

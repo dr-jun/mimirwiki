@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasa-dart
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/nasa-dart](https://mimirwiki.com/wiki/nasa-dart)
+
 # NASA DART
 
 > DART impacted the 151-meter moonlet Dimorphos (orbiting the 730-meter asteroid Didymos) on September 26, 2022, shortening Dimorphos's orbital period around Didymos by 33 minutes. In March 2026, NASA reported research showing the crash also shifted the binary pair's 770-day orbit around the Sun by a fraction of a second, the first measurable human alteration of a celestial body's solar orbit. Four years later, ESA's Hera spacecraft arrived and revealed in late November and early December 2026 (with NASA APOD and JAXA TIRI releases) a stadium-sized crater flattening one face of Dimorphos, chaotic tumbling, and hundreds of orbiting boulders.
@@ -124,3 +126,6 @@ No. NASA selected the Didymos-Dimorphos binary system as a safe planetary defens
 ## Cite this page
 
 Mimirwiki. "NASA DART." Version 62e3cdf1, 2026-12-02. https://mimirwiki.com/wiki/nasa-dart
+---
+
+Canonical page: [https://mimirwiki.com/wiki/nasa-dart](https://mimirwiki.com/wiki/nasa-dart)

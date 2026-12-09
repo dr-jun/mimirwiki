@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/1password
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/1password](https://mimirwiki.com/ru/wiki/1password)
+
 # 1Password
 
 > 1Password: менеджер паролей с двухключевым шифрованием. После вторжения, обнаруженного 19 ноября 2026 года через скомпрометированную корпоративную учётную запись сотрудника на GitHub, 25 ноября 2026 года компания сообщила, что у части клиентов были скопированы имена, адреса электронной почты для входа, идентификаторы, открытые ключи и связанные метаданные, тогда как зашифрованное содержимое хранилищ и ключи расшифровки не затронуты.
@@ -110,3 +112,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "1Password." Версия f92caf67, 2026-11-26. https://mimirwiki.com/ru/wiki/1password
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/1password](https://mimirwiki.com/ru/wiki/1password)

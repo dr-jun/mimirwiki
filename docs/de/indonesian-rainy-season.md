@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/indonesian-rainy-season](https://mimirwiki.com/de/wiki/indonesian-rainy-season)
+
 # Regenzeit in Indonesien
 
 > Die Regenzeit in Indonesien ist vom Monsun geprägt. Ihr Beginn und ihre Intensität variieren je nach Insel. In ihrer Prognose vom 3. Dezember 2026 für den 4. bis 10. Dezember schätzte die BMKG, dass in 41,3 % des Staatsgebiets die Regenzeit begonnen hatte, und meldete für Westkalimantan extreme Niederschläge von bis zu 216 mm pro Tag. Die BNPB erfasste am 4. Dezember 2026 Überschwemmungen und Extremwetter in sieben Provinzen.
@@ -131,3 +133,6 @@ Im Tagesbericht vom 4. Dezember 2026 verzeichnete die BNPB Überschwemmungen und
 ## Diese Seite zitieren
 
 Mimirwiki. "Regenzeit in Indonesien." Version 8647484a, 2026-12-04. https://mimirwiki.com/de/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/indonesian-rainy-season](https://mimirwiki.com/de/wiki/indonesian-rainy-season)

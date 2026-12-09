@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ru/wiki/university-of-michigan-consumer-sentiment-index)
+
 # Индекс потребительских настроений Мичиганского университета
 
 > Индекс потребительских настроений Мичиганского университета (ICS) отражает настроения американских потребителей по данным ежемесячного опроса. Центр опросных исследований университета отслеживает потребительские настроения с 1946 года. Каждый месяц он публикует предварительные и окончательные значения общего индекса, индекса текущих экономических условий и индекса потребительских ожиданий, а также данные об инфляционных ожиданиях. На отдельном графике от 4 декабря 2026 года отмечен рост потребительских настроений в декабре, однако они остались ниже уровней января и февраля 2026 года.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Индекс потребительских настроений Мичиганского университета." Версия 212a41ed, 2026-12-05. https://mimirwiki.com/ru/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ru/wiki/university-of-michigan-consumer-sentiment-index)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-consumer-price-index](https://mimirwiki.com/de/wiki/korea-consumer-price-index)
+
 # Verbraucherpreisindex Südkoreas
 
 > Der Verbraucherpreisindex Südkoreas ist der amtliche monatliche Inflationsindikator des Ministeriums für Daten und Statistik. Bis einschließlich November 2026 galt die Basis 2020 = 100 mit Ausgabengewichten von 2022. Der Index lag im November bei 120,40 (−0,3 % zum Vormonat, +2,7 % zum Vorjahresmonat, Kerninflation +2,9 % zum Vorjahresmonat). Am 8. Dezember 2026 kündigte der Nationale Statistikausschuss die Umstellung auf die Basis 2025 an. Der Warenkorb nimmt Softwareabonnements und Ladegebühren für Elektrofahrzeuge auf, und Wohnungsmieten werden anhand gemeldeter Mietverträge erfasst. Die KOSIS-Tabellen sollen am 18. Dezember 2026 umgestellt werden.
@@ -144,3 +146,6 @@ Der Vormonatsvergleich erfasst auch kurzfristige saisonale Preisrückgänge, etw
 ## Diese Seite zitieren
 
 Mimirwiki. "Verbraucherpreisindex Südkoreas." Version 5ebe44e8, 2026-12-08. https://mimirwiki.com/de/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-consumer-price-index](https://mimirwiki.com/de/wiki/korea-consumer-price-index)

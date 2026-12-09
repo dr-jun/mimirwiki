@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/postpartum-depression](https://mimirwiki.com/pt/wiki/postpartum-depression)
+
 # Depressão pós-parto
 
 > A tristeza puerperal (baby blues) afeta muitas mães e muitos pais nos primeiros dias após o parto e geralmente desaparece em até 2 semanas. Na depressão pós-parto, os sintomas são mais intensos ou duradouros e interferem nas atividades diárias e nos cuidados com o bebê. Órgãos de saúde da Coreia do Sul, dos Estados Unidos e do Reino Unido descrevem o uso de instrumentos de rastreamento como a Escala de Depressão Pós-Natal de Edimburgo (EPDS), opções de psicoterapia e medicamentos, e formas de encaminhamento para serviços públicos de apoio psicológico.
@@ -120,3 +122,6 @@ Instituições de saúde como a KDCA, o NCMH, o ACOG e o NHS indicam que a psico
 ## Citar esta página
 
 Mimirwiki. "Depressão pós-parto." Versão 8e9781b1, 2026-11-29. https://mimirwiki.com/pt/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/postpartum-depression](https://mimirwiki.com/pt/wiki/postpartum-depression)

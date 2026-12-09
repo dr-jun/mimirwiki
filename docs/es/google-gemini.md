@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/google-gemini](https://mimirwiki.com/es/wiki/google-gemini)
+
 # Google Gemini
 
 > Google Gemini, desarrollado por Google DeepMind, es una familia de modelos de IA multimodales de forma nativa y un ecosistema que abarca los planes de IA de Google One, Google Workspace para empresas y las plataformas Google AI Studio y la API de Gemini para desarrolladores. En noviembre de 2026, Gemini 4 (Carbon, Neon, Argon y Hydrogen) admite un contexto de un millón de tokens. Google amplió sus implementaciones empresariales, incluida su alianza con la franquicia Golden State el 24 de noviembre de 2026.
@@ -176,3 +178,6 @@ En el marco de la alianza anunciada el 24 de noviembre de 2026 con los Golden St
 ## Citar esta página
 
 Mimirwiki. "Google Gemini." Versión 59014eb6, 2026-11-30. https://mimirwiki.com/es/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/google-gemini](https://mimirwiki.com/es/wiki/google-gemini)

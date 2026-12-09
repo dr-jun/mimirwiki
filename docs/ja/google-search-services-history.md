@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/google-search-services-history](https://mimirwiki.com/ja/wiki/google-search-services-history)
+
 # Google 検索サービスの履歴
 
 > Google 検索サービスの履歴は、検索、マップ、ショッピング、フライト、ホテル、翻訳、ニュースでのアクティビティの保存を管理する Google アカウント設定である。2026年11月30日、Google は、履歴の保存を続けながら、今後のアクティビティを生成 AI モデルの学習に利用しないよう選択できる設定を、今後数か月かけて世界各地に順次提供すると発表した。
@@ -114,3 +116,6 @@ Google の2026年11月30日の発表では、検索サービスの履歴をオ�
 ## このページを引用する
 
 Mimirwiki. "Google 検索サービスの履歴." 版 594c02d2, 2026-12-01. https://mimirwiki.com/ja/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/google-search-services-history](https://mimirwiki.com/ja/wiki/google-search-services-history)

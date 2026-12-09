@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/neuralink-link
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/neuralink-link](https://mimirwiki.com/ar/wiki/neuralink-link)
+
 # Neuralink LINK
 
 > Neuralink LINK هي واجهة دماغ-حاسوب تجريبية قابلة للزرع تفك تشفير الإشارات العصبية من المنطقة الحركية لتمكين المصابين بشلل شديد من التحكم في الأجهزة الرقمية بالتفكير. في 25 نوفمبر 2026، أعلنت Neuralink موافقة إدارة الغذاء والدواء الأمريكية على إطلاق دراسة LINK المحورية لدى مرضى الشلل الشديد الناتج عن ALS لتقييم السلامة والموثوقية ونتائج التحكم الوظيفي في الأجهزة.
@@ -124,3 +126,6 @@ Neuralink LINK هو نظام تجريبي لواجهة دماغ-حاسوب (BCI)
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Neuralink LINK." الإصدار 15bca0f9, 2026-12-01. https://mimirwiki.com/ar/wiki/neuralink-link
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/neuralink-link](https://mimirwiki.com/ar/wiki/neuralink-link)

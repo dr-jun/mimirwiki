@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/postpartum-depression](https://mimirwiki.com/ko/wiki/postpartum-depression)
+
 # 산후우울증 (Postpartum Depression)
 
 > 출산 직후 며칠 내 시작해 대개 열흘~2주 안에 호전되는 일시적 산후우울감(baby blues)과 달리, 산후우울증은 증상이 2주 이상 이어지거나 심해져 일상 수행을 방해한다. 한국 질병관리청·국립정신건강센터·보건복지부와 미국 NIMH·ACOG, 영국 NHS는 에든버러 산후우울 척도(EPDS) 선별검사, 정신치료·약물치료 및 공공 상담 연계 체계를 안내한다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "산후우울증 (Postpartum Depression)." 버전 c48610b1, 2026-11-29. https://mimirwiki.com/ko/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/postpartum-depression](https://mimirwiki.com/ko/wiki/postpartum-depression)

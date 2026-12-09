@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/who-world-malaria-report](https://mimirwiki.com/zh/wiki/who-world-malaria-report)
+
 # 世界卫生组织《世界疟疾报告》
 
 > 世界卫生组织每年发布《世界疟疾报告》，提供全球疟疾负担的统计估计，并评估《2016-2030年全球疟疾技术战略》的实施进展。2026年版于2026年12月9日发布，估计2025年全球有2.87亿例疟疾病例、63.4万人死亡，其中46.4万名为5岁以下儿童（占73%）。世卫组织指出，2025年全球疟疾发病率和死亡率均未达到阶段性目标。发病率为每千名面临疟疾风险的人口64.2例，35.5亿美元的资金仅满足估计需求的38%。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "世界卫生组织《世界疟疾报告》." 版本 da4f488a, 2026-12-09. https://mimirwiki.com/zh/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/who-world-malaria-report](https://mimirwiki.com/zh/wiki/who-world-malaria-report)

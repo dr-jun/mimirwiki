@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/rokits](https://mimirwiki.com/es/wiki/rokits)
+
 # ROKITS
 
 > ROKITS es una carga útil de observación meteorológica espacial de gran campo, desarrollada por el Instituto Coreano de Astronomía y Ciencias Espaciales (KASI). Se lanzó a bordo del CAS500-3 el 27 de noviembre de 2025, en el cuarto vuelo del cohete Nuri. Con tres objetivos en el espectro visible (557,7 nm, 630,0 nm y banda ancha) y un campo de visión de 90°, capta imágenes bidimensionales de más de 700 km de ancho con unos 200 m de resolución. El 3 de diciembre de 2026, KASI publicó los resultados del primer año de observación de auroras polares y confirmó la prórroga de la misión hasta mayo de 2028.
@@ -121,3 +123,6 @@ Con motivo del primer aniversario del lanzamiento, KASI dio a conocer imágenes 
 ## Citar esta página
 
 Mimirwiki. "ROKITS." Versión 2ef2f178, 2026-12-06. https://mimirwiki.com/es/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/rokits](https://mimirwiki.com/es/wiki/rokits)

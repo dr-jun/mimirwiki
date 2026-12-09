@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/detroit-pistons
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/detroit-pistons](https://mimirwiki.com/ko/wiki/detroit-pistons)
+
 # 디트로이트 피스턴스
 
 > 디트로이트 피스턴스는 J.B. 비커스태프 감독이 이끄는 미시간주 디트로이트 연고 NBA 구단이다. 2026년 11월 24일 케이드 커닝햄, 제일런 듀런, 던컨 로빈슨이 결장한 가운데 아이제이아 조의 21득점과 대니스 젠킨스의 15득점 10어시스트에 힘입어 올랜도 매직을 104-86으로 이겼다.
@@ -114,3 +116,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "디트로이트 피스턴스." 버전 db8435ed, 2026-11-25. https://mimirwiki.com/ko/wiki/detroit-pistons
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/detroit-pistons](https://mimirwiki.com/ko/wiki/detroit-pistons)

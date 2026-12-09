@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/geminid-meteor-shower](https://mimirwiki.com/wiki/geminid-meteor-shower)
+
 # Geminid Meteor Shower
 
 > The Geminid meteor shower (004 GEM) is an annual mid-December meteor shower originating from the asteroid or rock comet 3200 Phaethon, with meteors traveling at 35 km/s. For 2026, the IMO predicts a broad, moon-free maximum centered on December 14 at 14:00 UT (idealized ZHR 150; NASA notes 40 to 50 visible per hour under typical dark skies).
@@ -117,3 +119,6 @@ ZHR is a theoretical maximum assuming a completely dark, unobstructed sky with t
 ## Cite this page
 
 Mimirwiki. "Geminid Meteor Shower." Version ccab344e, 2026-11-30. https://mimirwiki.com/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/wiki/geminid-meteor-shower](https://mimirwiki.com/wiki/geminid-meteor-shower)

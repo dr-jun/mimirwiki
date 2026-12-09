@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/western-digital
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/western-digital](https://mimirwiki.com/hi/wiki/western-digital)
+
 # वेस्टर्न डिजिटल
 
 > वेस्टर्न डिजिटल कॉरपोरेशन (Nasdaq: WDC) सैन जोस स्थित उच्च क्षमता वाली डेटा सेंटर हार्ड डिस्क ड्राइव निर्माता कंपनी है जो 30TB तक की ड्राइव (Ultrastar DC HC690) में UltraSMR, ePMR, OptiNAND और HelioSeal तकनीकों का उपयोग करती है। Q1 FY27 (2 अक्टूबर 2026 को समाप्त) में राजस्व साल-दर-साल 55% बढ़कर 4.381 बिलियन डॉलर रहा, फ्री कैश फ्लो 1.38 बिलियन डॉलर और त्रैमासिक लाभांश 0.175 डॉलर रहा।
@@ -121,3 +123,6 @@ UltraSMR वेस्टर्न डिजिटल का होस्ट-प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वेस्टर्न डिजिटल." संस्करण 7a5cfa38, 2026-12-01. https://mimirwiki.com/hi/wiki/western-digital
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/western-digital](https://mimirwiki.com/hi/wiki/western-digital)

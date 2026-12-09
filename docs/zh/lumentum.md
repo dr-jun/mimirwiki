@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lumentum
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/lumentum](https://mimirwiki.com/zh/wiki/lumentum)
+
 # Lumentum Holdings
 
 > 2026年11月1日（11月2日公布），迈威尔科技（Marvell Technology，NASDAQ: MRVL）与Lumentum签署最终全股票合并协议。根据协议，Lumentum股东每股可获得4.500股迈威尔股票，对应Lumentum隐含企业价值为1,150亿美元（每股约1,132美元，较2026年10月28日收盘价溢价23.9%）。交易完成后，迈威尔和Lumentum股东将分别持有合并后公司约67%和33%的股份。2026年12月1日，迈威尔向美国证券交易委员会（SEC）提交了Form S-4注册声明及联合委托书；交易完成仍需获得股东和监管机构批准。
@@ -122,3 +124,6 @@ Lumentum Holdings 为电信网络和人工智能云数据中心提供高性能�
 ## 引用本页
 
 Mimirwiki. "Lumentum Holdings." 版本 894df525, 2026-12-02. https://mimirwiki.com/zh/wiki/lumentum
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/lumentum](https://mimirwiki.com/zh/wiki/lumentum)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aws-ai-factories](https://mimirwiki.com/zh/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factories 在客户数据中心内部署由 AWS 全托管的专用 AI 硬件和服务。客户提供场地、电力和冷却设施，AWS 负责运行 Trainium 和 NVIDIA GPU 集群、网络及 Amazon Bedrock。2026 年 12 月 2 日起，该服务通过 Amazon Bedrock 支持在本地运行 Anthropic Claude 和 OpenAI 模型。
@@ -142,3 +144,6 @@ AWS 估计，从客户完成数据中心准备并将其移交给 AWS 算起，�
 ## 引用本页
 
 Mimirwiki. "AWS AI Factories." 版本 912f9b07, 2026-12-03. https://mimirwiki.com/zh/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aws-ai-factories](https://mimirwiki.com/zh/wiki/aws-ai-factories)

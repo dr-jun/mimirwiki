@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/big-ten-football-championship-game](https://mimirwiki.com/es/wiki/big-ten-football-championship-game)
+
 # Final de fútbol americano de la Big Ten
 
 > La final de fútbol americano de la Big Ten se disputa anualmente desde 2011 en el Lucas Oil Stadium de Indianápolis. Tras la ampliación del College Football Playoff, la conferencia anunció que el partido del 5 de diciembre de 2026 entre Indiana (1.º) y UCLA (2.º) sería la 16.ª y última edición. El ganador recibe el Trofeo Amos Alonzo Stagg y una plaza automática en el College Football Playoff.
@@ -123,3 +125,6 @@ Al 4 de diciembre de 2026, la Conferencia Big Ten y sus instituciones miembros a
 ## Citar esta página
 
 Mimirwiki. "Final de fútbol americano de la Big Ten." Versión 5184ca95, 2026-12-04. https://mimirwiki.com/es/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/big-ten-football-championship-game](https://mimirwiki.com/es/wiki/big-ten-football-championship-game)

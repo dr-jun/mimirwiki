@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/de/wiki/frontier-ai-safety-evaluations)
+
 # Sicherheitsbewertungen für Spitzenmodelle der KI
 
 > Sicherheitsbewertungen prüfen, ob fortgeschrittene KI-Systeme durch Cyberangriffe, den Verlust menschlicher Kontrolle oder ihre Überzeugungsfähigkeit schwerwiegende Risiken bergen oder die nationale Sicherheit gefährden. Staatlich unterstützte Einrichtungen wie das britische AI Security Institute (AISI, im Februar 2025 umbenannt) und das Center for AI Standards and Innovation (CAISI) des US-amerikanischen NIST testen Modelle vor der Bereitstellung auf Grundlage von Vereinbarungen mit den Entwicklern. Am 8. Dezember 2026 veröffentlichte Microsoft „AI Safety Can't Wait“ und forderte umfangreichere Tests, gesetzliche Grenzen für gefährliche Fähigkeiten, risikobasierte Kundenprüfungen (KYC) und internationale Abstimmung.
@@ -120,3 +122,6 @@ Nein. Nach Einschätzung des britischen AI Security Institute ist die Evaluierun
 ## Diese Seite zitieren
 
 Mimirwiki. "Sicherheitsbewertungen für Spitzenmodelle der KI." Version 0fa869d3, 2026-12-09. https://mimirwiki.com/de/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/de/wiki/frontier-ai-safety-evaluations)

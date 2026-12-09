@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wonik-ips
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/wonik-ips](https://mimirwiki.com/zh/wiki/wonik-ips)
+
 # Wonik IPS
 
 > Wonik IPS（KOSDAQ: 240810）是韩国一家半导体晶圆沉积和热处理设备、显示器及太阳能电池制造设备生产商，由母公司 Wonik Holdings 控制（截至2026年5月持股32.95%）。2025财年经审计的合并营收为9,098亿韩元，营业利润为738亿韩元。2026年12月，韩国《电子新闻》（Electronic Times）援引业内消息称，该公司正敲定2027年的大部分设备供应合同。各项合同尚未得到监管披露文件的证实。
@@ -121,3 +123,6 @@ Wonik Holdings Co., Ltd. 是最大股东。根据该公司于2026年5月15日通
 ## 引用本页
 
 Mimirwiki. "Wonik IPS." 版本 661d98f5, 2026-12-05. https://mimirwiki.com/zh/wiki/wonik-ips
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/wonik-ips](https://mimirwiki.com/zh/wiki/wonik-ips)

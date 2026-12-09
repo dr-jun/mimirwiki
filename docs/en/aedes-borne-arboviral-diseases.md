@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/wiki/aedes-borne-arboviral-diseases)
+
 # Aedes-borne Arboviral Diseases
 
 > Aedes-borne arboviral diseases are viral infections spread by Aedes mosquitoes, principally dengue, chikungunya, and Zika virus disease. On December 3, 2026, WHO assessed their global public health risk as moderate, reporting about 2.5 million dengue cases (1,503 deaths) and 327,086 chikungunya cases (98 deaths) from January through September 2026 alongside low-level Zika transmission.
@@ -129,3 +131,6 @@ Although Zika caused no major global outbreaks in 2026, sporadic cases and low-l
 ## Cite this page
 
 Mimirwiki. "Aedes-borne Arboviral Diseases." Version a5d6da01, 2026-12-04. https://mimirwiki.com/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/wiki/aedes-borne-arboviral-diseases)

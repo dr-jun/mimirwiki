@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/euro-area-hicp](https://mimirwiki.com/ja/wiki/euro-area-hicp)
+
 # ユーロ圏のEU基準消費者物価指数
 
 > ユーロ圏のEU基準消費者物価指数（HICP）は、ユーロスタットが共通の手法でユーロ圏各国の消費者物価上昇率を測る指標である。速報値に続いて詳細な統計が公表される。2026年10月のユーロ圏の上昇率は前年同月比4.0%（前月比0.5%）で、9月の3.8%から上昇した。11月の速報値は2026年12月1日に公表予定である。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ユーロ圏のEU基準消費者物価指数." 版 dc841fa3, 2026-11-30. https://mimirwiki.com/ja/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/euro-area-hicp](https://mimirwiki.com/ja/wiki/euro-area-hicp)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/caitlin-clark](https://mimirwiki.com/zh/wiki/caitlin-clark)
+
 # 凯特琳·克拉克
 
 > 凯特琳·克拉克是WNBA印第安纳狂热队的美国后卫，曾是爱荷华大学的主力球员，于2024年2月打破NCAA女子篮球历史总得分纪录。2026赛季，她在40场WNBA常规赛中场均得到22.3分、送出8.3次助攻，并入选联盟最佳阵容一阵。
@@ -118,3 +120,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "凯特琳·克拉克." 版本 39fa877c, 2026-12-03. https://mimirwiki.com/zh/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/caitlin-clark](https://mimirwiki.com/zh/wiki/caitlin-clark)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/airbus
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/airbus](https://mimirwiki.com/ar/wiki/airbus)
+
 # إيرباص
 
 > إيرباص (Airbus SE) شركة أوروبية لصناعة الطيران والفضاء مقرها في تولوز بفرنسا، وتعمل في قطاعات الطائرات التجارية والمروحيات والدفاع والفضاء. وحتى 30 سبتمبر 2026، سلمت الشركة 547 طائرة تجارية خلال الأشهر التسعة الأولى من العام، وسجلت 1,105 طلبات صافية، وبلغ رصيد طلباتها القائمة 9,310 طائرات. وأبقت على هدفها السنوي لتسليم نحو 870 طائرة تجارية في 2026.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إيرباص." الإصدار ee8e2879, 2026-12-03. https://mimirwiki.com/ar/wiki/airbus
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/airbus](https://mimirwiki.com/ar/wiki/airbus)

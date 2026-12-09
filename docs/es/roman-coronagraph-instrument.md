@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/roman-coronagraph-instrument](https://mimirwiki.com/es/wiki/roman-coronagraph-instrument)
+
 # Instrumento coronográfico del telescopio Roman
 
 > El instrumento de campo amplio (WFI), el principal del telescopio Roman, realiza estudios panorámicos del espacio profundo. El coronógrafo emplea máscaras ópticas y técnicas de control del frente de onda para crear una zona oscura alrededor de estrellas cercanas. El 7 de diciembre de 2026, la NASA y el JPL presentaron la primera demostración de supresión de luz estelar del instrumento, que bloqueó más del 99,9999 % de la luz de Beta Carinae, una estrella brillante del hemisferio sur. La prueba valida la tecnología de obtención de imágenes de alto contraste que Roman y futuros observatorios necesitan para fotografiar exoplanetas más antiguos, fríos y tenues.
@@ -114,3 +116,6 @@ El Laboratorio de Propulsión a Chorro (JPL) de la NASA construyó el instrument
 ## Citar esta página
 
 Mimirwiki. "Instrumento coronográfico del telescopio Roman." Versión cdea32cd, 2026-12-09. https://mimirwiki.com/es/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/roman-coronagraph-instrument](https://mimirwiki.com/es/wiki/roman-coronagraph-instrument)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/hi/wiki/amazon-bedrock-agentcore)
+
 # Amazon Bedrock AgentCore
 
 > Amazon Bedrock AgentCore, AI एजेंटों को चलाने, नीतियाँ लागू करने, उनके संचालन की निगरानी (ऑब्ज़र्वेबिलिटी) और मूल्यांकन के लिए AWS का प्रबंधित प्लेटफ़ॉर्म है। 12 नवंबर 2026 को अगली पीढ़ी का रनटाइम डिफ़ॉल्ट बना। 1 दिसंबर 2026 को AWS ने re:Invent में हर एजेंट और पूरे एजेंट समूह का खर्च देखने की सुविधा, कम लागत वाले मूल्यांकन और AgentCore Policy में तृतीय-पक्ष सुरक्षा नियंत्रणों के एकीकरण की घोषणा की। AWS के मूल्य निर्धारण दस्तावेज़ों के अनुसार, AgentCore की परिचालन सुविधाओं और आधारभूत मॉडल के इन्फ़रेंस के शुल्क अलग-अलग हैं।
@@ -115,3 +117,6 @@ AWS ने 12 नवंबर 2026 को घोषणा की कि अग�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Amazon Bedrock AgentCore." संस्करण 95e8fb87, 2026-12-05. https://mimirwiki.com/hi/wiki/amazon-bedrock-agentcore
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/hi/wiki/amazon-bedrock-agentcore)

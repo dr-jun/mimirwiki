@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets)
+
 # अमेरिका में व्यक्तिगत संघीय आयकर की श्रेणियाँ
 
 > अमेरिका की प्रगतिशील संघीय आयकर प्रणाली में हर सीमांत दर केवल अपनी श्रेणी में आने वाली करयोग्य आय पर लागू होती है। आईआरएस ने 5 नवंबर 2026 को राजस्व प्रक्रिया 2026-35 जारी कर कर वर्ष 2027 के मुद्रास्फीति समायोजन तय किए। ये आम तौर पर 2028 में दाखिल रिटर्न पर लागू होते हैं। 2027 में मानक कटौती बढ़कर अविवाहित करदाताओं के लिए $16,600, संयुक्त रिटर्न दाखिल करने वाले विवाहित दंपतियों के लिए $33,200 और परिवार के मुखिया के रूप में रिटर्न दाखिल करने वालों के लिए $24,925 हो जाती है। 37% की शीर्ष सीमांत दर अविवाहित करदाताओं की $661,375 से अधिक और संयुक्त रिटर्न दाखिल करने वाले विवाहित दंपतियों की $793,650 से अधिक करयोग्य आय पर लागू होती है।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अमेरिका में व्यक्तिगत संघीय आयकर की श्रेणियाँ." संस्करण 1ecdb3c1, 2026-12-09. https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets)

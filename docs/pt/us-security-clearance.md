@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-security-clearance](https://mimirwiki.com/pt/wiki/us-security-clearance)
+
 # Credencial de segurança dos Estados Unidos
 
 > A credencial de segurança dos EUA é uma decisão federal discricionária de elegibilidade, prevista na Ordem Executiva 12968, que autoriza o acesso a informações confidenciais, secretas ou ultrassecretas conforme a necessidade de conhecê-las. O acesso de contratados é regido pela Parte 2004 do Título 32 do Código de Regulamentos Federais (32 CFR), no âmbito do NISP. Em dezembro de 2026, a Reuters informou que a NSA avaliava exigir credenciais para trabalhos sensíveis de criptografia com IA no setor privado. Nenhuma regra formal foi adotada.
@@ -123,3 +125,6 @@ Nos termos da seção 3.1 da Ordem Executiva 12968, a elegibilidade é uma decis
 ## Citar esta página
 
 Mimirwiki. "Credencial de segurança dos Estados Unidos." Versão cee71721, 2026-12-08. https://mimirwiki.com/pt/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-security-clearance](https://mimirwiki.com/pt/wiki/us-security-clearance)

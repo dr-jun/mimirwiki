@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/fr/wiki/macys-thanksgiving-day-parade)
+
 # Parade de Thanksgiving de Macy's
 
 > La parade de Thanksgiving de Macy's est une parade annuelle new-yorkaise organisée par Macy's depuis 1924 et diffusée sur NBC, Telemundo et Peacock. En raison d'alertes de tempête et de vents violents, Macy's et les autorités de la ville de New York ont reporté la 100e parade du jeudi 26 novembre au samedi 28 novembre 2026, à 8 h 30 (heure de l'Est).
@@ -121,3 +123,6 @@ La parade est diffusée en direct sur NBC et Telemundo et disponible en streamin
 ## Citer cette page
 
 Mimirwiki. "Parade de Thanksgiving de Macy's." Version 03525b02, 2026-11-27. https://mimirwiki.com/fr/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/fr/wiki/macys-thanksgiving-day-parade)

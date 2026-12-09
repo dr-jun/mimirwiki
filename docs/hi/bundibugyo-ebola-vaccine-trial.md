@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/hi/wiki/bundibugyo-ebola-vaccine-trial)
+
 # तुमाइनी बुंडिबुग्यो इबोला टीका परीक्षण
 
 > तुमाइनी DRC के नेतृत्व वाला अनुकूली चरण 2/3 प्लेटफ़ॉर्म परीक्षण है, जिसमें रिंग टीकाकरण के ज़रिए बुंडिबुग्यो वायरस रोग के विरुद्ध टीकों की जाँच की जा रही है। परीक्षण अक्टूबर 2026 में Ervebo के साथ शुरू हुआ। 30 नवंबर 2026 को प्रतिभागियों को ChAdOx1 BDBV देना शुरू किया गया, जो बुंडिबुग्यो इबोलावायरस के लिए विशेष रूप से विकसित पहला प्रायोगिक टीका है। बुंडिबुग्यो वायरस के विरुद्ध अभी किसी टीके को लाइसेंस नहीं मिला है और प्रभावकारिता के परिणाम लंबित हैं।
@@ -123,3 +125,6 @@ Ervebo और ChAdOx1 BDBV के अलावा, WHO के TAG-CVP ने Mod
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "तुमाइनी बुंडिबुग्यो इबोला टीका परीक्षण." संस्करण dfb2e7fb, 2026-12-07. https://mimirwiki.com/hi/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/hi/wiki/bundibugyo-ebola-vaccine-trial)

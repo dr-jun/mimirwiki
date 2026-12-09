@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ru/wiki/ship-sanitation-certificate-korea)
+
 # Судовое санитарное свидетельство в Южной Корее
 
 > Судовое санитарное свидетельство (SSC) в Южной Корее - это официальный шестимесячный документ о санитарном состоянии судна, выдаваемый KDCA согласно статье 27 Закона о карантине и Международным медико-санитарным правилам ВОЗ. С 1 декабря 2026 года пересмотренная полномасштабная программа Южной Кореи стандартизирует предварительную проверку документов (от 3 до 8 видов документов в зависимости от типа судна), контрольный перечень осмотра из 9 разделов и 58 пунктов, а также сроки подачи заявлений для судов с оставшимся сроком действия свидетельства менее трех месяцев.
@@ -125,3 +127,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Судовое санитарное свидетельство в Южной Корее." Версия d3e0697b, 2026-12-01. https://mimirwiki.com/ru/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ru/wiki/ship-sanitation-certificate-korea)

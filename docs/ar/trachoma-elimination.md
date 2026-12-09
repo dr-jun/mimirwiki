@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/trachoma-elimination](https://mimirwiki.com/ar/wiki/trachoma-elimination)
+
 # القضاء على التراخوما بوصفها مشكلة صحية عامة
 
 > تعد التراخوما السبب المعدي الأول للعمى في العالم، حيث تؤثر على نحو 1.9 مليون شخص بضعف البصر أو العمى وتضع 92 مليون شخص تحت الخطر في المناطق الموبوءة حتى مارس 2026. وفي 2 ديسمبر 2026، تحققت منظمة الصحة العالمية من قضاء ناميبيا على التراخوما بوصفها مشكلة صحية عامة، لتصبح ناميبيا البلد الثاني عشر في إقليم أفريقيا التابع للمنظمة والبلد الخامس والثلاثين عالمياً الذي يحقق هذا التحقق (بعد تيمور الشرقية في سبتمبر 2026). ولا يعني التحقق من القضاء على المرض استئصاله تماماً؛ إذ تواصل البلدان الرصد الروتيني ورعاية حالات انحراف الأهداب (الشعرة).
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "القضاء على التراخوما بوصفها مشكلة صحية عامة." الإصدار 94359966, 2026-12-02. https://mimirwiki.com/ar/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/trachoma-elimination](https://mimirwiki.com/ar/wiki/trachoma-elimination)

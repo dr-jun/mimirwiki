@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ibuprofen](https://mimirwiki.com/zh/wiki/ibuprofen)
+
 # 布洛芬（Ibuprofen）
 
 > 布洛芬是一种用于治疗疼痛、炎症和发热的非甾体抗炎药（NSAID），非处方规格为200毫克，处方规格有400毫克、600毫克和800毫克片剂。2026年11月，GSMS自愿召回美国一个处方800毫克片剂批次（GS069303，NDC 51407-841-05），原因是片剂表面可能存在铝颗粒。
@@ -134,3 +136,6 @@ FDA处方信息和MedlinePlus均列出了黑框警告：布洛芬等NSAID会增�
 ## 引用本页
 
 Mimirwiki. "布洛芬（Ibuprofen）." 版本 7584a2de, 2026-11-26. https://mimirwiki.com/zh/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ibuprofen](https://mimirwiki.com/zh/wiki/ibuprofen)

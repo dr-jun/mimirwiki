@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ll-bean](https://mimirwiki.com/ru/wiki/ll-bean)
+
 # L.L.Bean
 
 > L.L.Bean  -  американский продавец одежды, обуви и снаряжения для активного отдыха, основанный Леоном Леонвудом Бином в 1912 году во Фрипорте, штат Мэн. Компания, известная ботинками Bean Boots и холщовыми сумками, вышла на японский рынок в 1992 году. В конце ноября 2026 года её японское подразделение объявило, что прекратит работу к концу февраля 2027 года, поэтапно закрыв все 15 собственных магазинов и каналы прямых онлайн-продаж.
@@ -124,3 +126,6 @@ L.L.Bean  -  американская компания розничной тор
 ## Цитировать эту страницу
 
 Mimirwiki. "L.L.Bean." Версия 837d80bd, 2026-12-04. https://mimirwiki.com/ru/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ll-bean](https://mimirwiki.com/ru/wiki/ll-bean)

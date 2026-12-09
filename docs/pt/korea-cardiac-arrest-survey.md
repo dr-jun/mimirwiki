@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/pt/wiki/korea-cardiac-arrest-survey)
+
 # Inquérito sobre Parada Cardíaca Súbita na Coreia do Sul
 
 > Criado em 2008 pela KDCA e pela Agência Nacional de Bombeiros, o inquérito nacional acompanha os desfechos das paradas cardíacas extra-hospitalares na Coreia do Sul. As estatísticas de 2025, divulgadas em 3 de dezembro de 2026, registraram 31.764 casos (62,3 por 100.000 habitantes), sobrevida recorde de 9,5%, recuperação da função cerebral de 6,4% e reanimação cardiopulmonar (RCP) por testemunhas em 33,8% dos casos.
@@ -133,3 +135,6 @@ Em 2025, 65,8% dos casos ocorreram em locais não públicos. Os domicílios conc
 ## Citar esta página
 
 Mimirwiki. "Inquérito sobre Parada Cardíaca Súbita na Coreia do Sul." Versão 810011ec, 2026-12-04. https://mimirwiki.com/pt/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/pt/wiki/korea-cardiac-arrest-survey)

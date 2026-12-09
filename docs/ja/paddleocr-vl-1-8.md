@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ja/wiki/paddleocr-vl-1-8)
+
 # PaddleOCR-VL-1.8
 
 > PaddleOCR-VL-1.8は、PaddlePaddleチームが2026年12月にApache-2.0ライセンスで公開したオープンソースの文書解析モデルで、PaddleOCR 3.8.0の既定のパイプラインである。PP-DocLayoutV4によるレイアウト解析と9億パラメータの視覚言語モデルによる認識の2段階で処理し、撮影されたページや変形のあるページ、まれな漢字、中国の少数民族の文字体系に対応することを重視している。
@@ -129,3 +131,6 @@ PaddlePaddleチームは、OmniDocBench v1.6で97.44、Real5-OmniDocBenchで94.6
 ## このページを引用する
 
 Mimirwiki. "PaddleOCR-VL-1.8." 版 1bbeeb92, 2026-12-07. https://mimirwiki.com/ja/wiki/paddleocr-vl-1-8
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ja/wiki/paddleocr-vl-1-8)

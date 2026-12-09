@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/fr/wiki/korea-regional-doctor-support-centers)
+
 # Centres de soutien aux médecins régionaux en Corée du Sud
 
 > Institués par l’article 14 de la loi sur les médecins régionaux, ces centres forment un réseau national à deux niveaux dont l’ouverture est prévue en janvier 2027, avant l’arrivée de la première promotion de la filière régionale de médecine. Annoncé le 8 décembre 2026 par le ministère de la Santé et des Affaires sociales, le réseau comprend un centre central confié à un consortium du National Medical Center (NMC) et de la Korea Association of Medical Colleges (KAMC), ainsi que huit centres régionaux hébergés dans des hôpitaux universitaires nationaux. L’État y consacre 1,63 milliard de wons sud-coréens en 2027.
@@ -124,3 +126,6 @@ Le budget de l’État pour 2027 s’élève à 1,63 milliard de wons sud-corée
 ## Citer cette page
 
 Mimirwiki. "Centres de soutien aux médecins régionaux en Corée du Sud." Version 75fe2548, 2026-12-08. https://mimirwiki.com/fr/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/fr/wiki/korea-regional-doctor-support-centers)

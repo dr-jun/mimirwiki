@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/supermoon](https://mimirwiki.com/ar/wiki/supermoon)
+
 # القمر العملاق
 
 > يحدث القمر العملاق عندما يتزامن البدر مع الحضيض، فيبدو أكبر بنسبة تصل إلى 14 في المئة وأسطع بنسبة تصل إلى 30 في المئة من البدر الأخفت في العام عند الأوج. وتدرج ناسا قمر نوفمبر 2026 العملاق في 2026-11-24 الساعة 14:54 بتوقيت UTC، والقمر التالي في 2026-12-24 الساعة 01:28 بتوقيت UTC.
@@ -112,3 +114,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "القمر العملاق." الإصدار b9196b55, 2026-11-25. https://mimirwiki.com/ar/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/supermoon](https://mimirwiki.com/ar/wiki/supermoon)

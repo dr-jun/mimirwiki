@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-potential-growth-rate](https://mimirwiki.com/zh/wiki/korea-potential-growth-rate)
+
 # 韩国潜在增长率
 
 > 在2026年12月2日发布的第2026-33号BOK专题报告中，韩国银行将2026年至2028年韩国年均潜在增长率估算为约2.4%，较2021年至2025年的约2.3%上升0.1个百分点。在央行一致的估算方法下，这是自2000年代以来的首次回升，主要受人工智能与半导体繁荣带动全要素生产率贡献率大幅上升（从0.8个百分点增至1.3个百分点）的推动。受建筑业疲软影响，资本贡献率从1.2个百分点降至0.9个百分点，而劳动投入贡献率稳定在0.3个百分点。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国潜在增长率." 版本 c85716cb, 2026-12-02. https://mimirwiki.com/zh/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-potential-growth-rate](https://mimirwiki.com/zh/wiki/korea-potential-growth-rate)

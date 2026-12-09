@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/zh/wiki/international-day-of-persons-with-disabilities)
+
 # 国际残疾人日
 
 > 国际残疾人日由联合国大会于1992年通过第47/3号决议设立，每年12月3日举行。2026年的纪念活动适逢《残疾人权利公约》（CRPD）通过20周年，联合国总部定于2026年12月3日上午10:00至下午1:00（美国东部标准时间）举办线上纪念活动。联合国秘书长安东尼奥·古特雷斯在2026年致辞中指出，目前已有90%以上的国家制定了保障残疾人权利的法律，同时提醒现实进展仍不均衡。
@@ -122,3 +124,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "国际残疾人日." 版本 9472c061, 2026-12-02. https://mimirwiki.com/zh/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/zh/wiki/international-day-of-persons-with-disabilities)

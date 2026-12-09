@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/detroit-pistons
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/detroit-pistons](https://mimirwiki.com/ja/wiki/detroit-pistons)
+
 # デトロイト・ピストンズ
 
 > デトロイト・ピストンズは、ミシガン州デトロイトを本拠地とするNBAチームで、ヘッドコーチはJ.B.・ビッカースタッフである。2026年11月24日、ケイド・カニンガム、ジェイレン・デュレン、ダンカン・ロビンソンを欠きながら、エミレーツNBAカップ・イースト・グループA(East Group A)の試合でオーランド・マジックに104対86で勝利した。アイザイア・ジョーが21得点、ダニス・ジェンキンスが15得点と10アシストを記録した。
@@ -114,3 +116,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "デトロイト・ピストンズ." 版 55716676, 2026-11-25. https://mimirwiki.com/ja/wiki/detroit-pistons
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/detroit-pistons](https://mimirwiki.com/ja/wiki/detroit-pistons)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mai-transcribe-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mai-transcribe-2-5](https://mimirwiki.com/ko/wiki/mai-transcribe-2-5)
+
 # MAI-Transcribe-2.5
 
 > MAI-Transcribe-2.5는 마이크로소프트 AI(Microsoft AI)가 MAI-Transcribe-2의 후속으로 자체 개발한 다국어 음성 인식(ASR) 모델이다. 2026년 12월 1일 모델 카드 기준 65개 언어 자동 언어 식별, 화자 분리(diarization), 단어 단위 타임스탬프, 최대 1만 단어 키워드 바이어싱을 지원하며 자체 21개 언어 벤치마크 평균 단어 오류율(WER)은 7.45%이다. 12월 3일 오픈라우터(OpenRouter)에 시간당 0.10달러로 등록됐으며, 오픈라우터 안내에는 60개 언어 지원으로 표기되어 있다.
@@ -119,3 +121,6 @@ MAI-Transcribe-2.5는 영상 자막, 회의록 작성, 접근성 도구, 콜센�
 ## 이 문서 인용하기
 
 Mimirwiki. "MAI-Transcribe-2.5." 버전 0aca3aa1, 2026-12-04. https://mimirwiki.com/ko/wiki/mai-transcribe-2-5
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mai-transcribe-2-5](https://mimirwiki.com/ko/wiki/mai-transcribe-2-5)

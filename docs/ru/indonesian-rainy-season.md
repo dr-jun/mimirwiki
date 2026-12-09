@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/indonesian-rainy-season](https://mimirwiki.com/ru/wiki/indonesian-rainy-season)
+
 # Сезон дождей в Индонезии
 
 > Сезон дождей в Индонезии обусловлен муссонами. Сроки его начала и интенсивность осадков различаются по островам. В прогнозе от 3 декабря 2026 года на 4–10 декабря BMKG сообщило, что сезон начался на 41,3 % территории страны, а в Западном Калимантане выпало до 216 мм осадков за сутки. 4 декабря 2026 года BNPB зарегистрировало наводнения и экстремальные погодные явления в семи провинциях.
@@ -131,3 +133,6 @@ BMKG указало на тропическое возмущение 91W, кот
 ## Цитировать эту страницу
 
 Mimirwiki. "Сезон дождей в Индонезии." Версия 4a5048f5, 2026-12-04. https://mimirwiki.com/ru/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/indonesian-rainy-season](https://mimirwiki.com/ru/wiki/indonesian-rainy-season)

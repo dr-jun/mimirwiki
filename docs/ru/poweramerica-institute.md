@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/poweramerica-institute](https://mimirwiki.com/ru/wiki/poweramerica-institute)
+
 # Институт PowerAmerica
 
 > Институт PowerAmerica входит в сеть Manufacturing USA Министерства энергетики США и базируется в Университете штата Северная Каролина. Он объединяет производителей полупроводников, университеты и национальные лаборатории для развития силовой электроники на основе карбида кремния (SiC) и нитрида галлия (GaN). 3 декабря 2026 года министерство и PowerAmerica объявили о выделении 20,8 млн долларов США на 24 совместных проекта в области материалов, микросхем, корпусирования и оборудования. Из этой суммы 11,3 млн долларов приходится на софинансирование.
@@ -118,3 +120,6 @@ PowerAmerica финансирует совместные докоммерчес�
 ## Цитировать эту страницу
 
 Mimirwiki. "Институт PowerAmerica." Версия 3ea69bae, 2026-12-08. https://mimirwiki.com/ru/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/poweramerica-institute](https://mimirwiki.com/ru/wiki/poweramerica-institute)

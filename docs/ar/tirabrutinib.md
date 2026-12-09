@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/tirabrutinib](https://mimirwiki.com/ar/wiki/tirabrutinib)
+
 # تيرابروتينيب
 
 > تيرابروتينيب (Velexbru) مثبط فموي لكيناز التيروزين لبروتون (BTK) حصل على موافقة أمريكية معجّلة في 3 ديسمبر 2026 لعلاج البالغين المصابين باللمفوما الأولية للجهاز العصبي المركزي (PCNSL) بعد تلقي علاج سابق واحد على الأقل قائم على جرعة عالية من الميثوتريكسات. في الجزء أ من تجربة PROSPECT، التي شملت 47 مريضًا، بلغ معدل الاستجابة الإجمالي 68% وبلغت مدة الاستجابة الوسيطة 9.3 أشهر.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تيرابروتينيب." الإصدار 371cb63b, 2026-12-04. https://mimirwiki.com/ar/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/tirabrutinib](https://mimirwiki.com/ar/wiki/tirabrutinib)

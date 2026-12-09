@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cyber-monday
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cyber-monday](https://mimirwiki.com/ar/wiki/cyber-monday)
+
 # الاثنين الإلكتروني (Cyber Monday)
 
 > الاثنين الإلكتروني هو يوم التسوق الإلكتروني السنوي في الولايات المتحدة، ويقع يوم الاثنين بعد عيد الشكر، وصاغ الاتحاد الوطني لتجارة التجزئة المصطلح عام 2005. قاست Adobe Analytics إنفاقًا إلكترونيًا في الولايات المتحدة بلغ 14.25 مليار دولار يوم الاثنين الإلكتروني لعام 2025، وتتوقع 15.1 مليار دولار في 30 نوفمبر 2026، غير أن النمو الأسرع انتقل إلى عروض الجمعة السوداء المبكرة.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الاثنين الإلكتروني (Cyber Monday)." الإصدار 4a0db191, 2026-11-27. https://mimirwiki.com/ar/wiki/cyber-monday
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cyber-monday](https://mimirwiki.com/ar/wiki/cyber-monday)

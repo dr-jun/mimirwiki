@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/hayabusa2](https://mimirwiki.com/ja/wiki/hayabusa2)
+
 # はやぶさ2（Hayabusa2）
 
 > はやぶさ2は、JAXAが運用する日本の小惑星探査機である。2020年12月に小惑星リュウグウの試料を地球に帰還させ、拡張ミッションに入った。2026年7月には小惑星Torifuneを表面から約400メートルの距離で通過する記録的なフライバイを行った。その後、イオンエンジンの劣化を受けて、JAXAは2026年11月17日に、2031年のランデブー目標だった1998 KY26を、2028年4月に小惑星2015 BM510をフライバイする計画に変更した。
@@ -128,3 +130,6 @@ JAXAが2026年11月17日に発表した改定計画では、はやぶさ2は地�
 ## このページを引用する
 
 Mimirwiki. "はやぶさ2（Hayabusa2）." 版 2598ae25, 2026-11-27. https://mimirwiki.com/ja/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/hayabusa2](https://mimirwiki.com/ja/wiki/hayabusa2)

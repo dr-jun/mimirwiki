@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/section-301-trade-act](https://mimirwiki.com/wiki/section-301-trade-act)
+
 # Section 301 of the Trade Act of 1974
 
 > Section 301 of the Trade Act of 1974 empowers the U.S. Trade Representative to investigate unreasonable foreign trade practices that restrict U.S. commerce and propose responsive tariffs. On November 25, 2026, USTR made affirmative determinations and proposed tariffs across 14 trading partners over manufacturing excess capacity, opening comments until January 5, 2027, and hearings starting January 25, 2027.
@@ -119,3 +121,6 @@ Written comments and requests to testify are due January 5, 2027, and the Sectio
 ## Cite this page
 
 Mimirwiki. "Section 301 of the Trade Act of 1974." Version 5f63ac2b, 2026-11-27. https://mimirwiki.com/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/wiki/section-301-trade-act](https://mimirwiki.com/wiki/section-301-trade-act)

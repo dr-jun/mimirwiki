@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/molmoweb-2](https://mimirwiki.com/ru/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > MolmoWeb 2 представляет собой открытое семейство визуальных веб-агентов с 4, 9 и 27 млрд параметров, выпущенное Ai2 2 декабря 2026 года под лицензией Apache-2.0. Модели на основе мультимодальных Qwen3.5 и Qwen3.6 прошли двухэтапную донастройку с учителем и обучение с подкреплением на действующих сайтах. Опубликованы веса, наборы данных, код обучения и инструменты оценки.
@@ -128,3 +130,6 @@ MolmoWeb 2 представляет собой семейство визуаль
 ## Цитировать эту страницу
 
 Mimirwiki. "MolmoWeb 2." Версия 52a48d04, 2026-12-07. https://mimirwiki.com/ru/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/molmoweb-2](https://mimirwiki.com/ru/wiki/molmoweb-2)

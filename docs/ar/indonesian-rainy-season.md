@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/indonesian-rainy-season](https://mimirwiki.com/ar/wiki/indonesian-rainy-season)
+
 # موسم الأمطار في إندونيسيا
 
 > موسم الأمطار في إندونيسيا فترة ماطرة تحركها الرياح الموسمية، ويختلف موعد بدايتها وشدتها بين جزر الأرخبيل. وفي نشرة 3 ديسمبر 2026 للفترة من 4 إلى 10 ديسمبر، قدّرت وكالة الأرصاد (BMKG) أن الموسم بدأ في 41.3% من أراضي البلاد، وسجلت هطولًا بلغ 216 ملم يوميًا في كاليمانتان الغربية. وفي 4 ديسمبر 2026، وثّقت وكالة إدارة الكوارث (BNPB) فيضانات وظواهر جوية متطرفة في سبع مقاطعات.
@@ -131,3 +133,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "موسم الأمطار في إندونيسيا." الإصدار d98edc38, 2026-12-04. https://mimirwiki.com/ar/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/indonesian-rainy-season](https://mimirwiki.com/ar/wiki/indonesian-rainy-season)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/supermoon](https://mimirwiki.com/wiki/supermoon)
+
 # Supermoon
 
 > A supermoon occurs when a full Moon aligns with lunar perigee, making it appear up to 14 percent larger and 30 percent brighter than the year's faintest full Moon at apogee. NASA lists the November 2026 supermoon at 2026-11-24 14:54 UTC and the next at 2026-12-24 01:28 UTC.
@@ -112,3 +114,6 @@ According to timeanddate.com, traditional sources name the November full Moon af
 ## Cite this page
 
 Mimirwiki. "Supermoon." Version 583ad47d, 2026-11-25. https://mimirwiki.com/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/wiki/supermoon](https://mimirwiki.com/wiki/supermoon)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ru/wiki/gyeongnam-aerospace-cluster)
+
 # Аэрокосмический кластер Кёнам (Gyeongnam Aerospace Cluster)
 
 > Аэрокосмический кластер Кёнам является региональным промышленным центром аэрокосмической и оборонной отраслей Южной Кореи с центром в Сачхоне и Чинджу, провинция Южный Кёнсан. Согласно меморандуму о взаимопонимании по инвестициям на 1,5 трлн вон, подписанному 23 ноября 2026 года, Korea Aerospace Industries (KAI) планирует пятилетние инвестиции в 2027-2031 годах. Они охватывают технологии перспективных гражданских самолетов, локализацию высокотехнологичных авиационных комплектующих, спутниковую инфраструктуру и боевые системы нового поколения.
@@ -116,3 +118,6 @@ KAI, K-SURE и коммерческие банки подписали сопут
 ## Цитировать эту страницу
 
 Mimirwiki. "Аэрокосмический кластер Кёнам (Gyeongnam Aerospace Cluster)." Версия e9e27317, 2026-11-28. https://mimirwiki.com/ru/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ru/wiki/gyeongnam-aerospace-cluster)

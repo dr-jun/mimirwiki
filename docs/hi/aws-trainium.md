@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-trainium
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/aws-trainium](https://mimirwiki.com/hi/wiki/aws-trainium)
+
 # AWS Trainium
 
 > Trn1, Trn2 और 3nm Trainium3 पीढ़ी (प्रति Trn3 UltraServer अधिकतम 144 चिप्स तक स्केल करने योग्य) तक फैले AWS Trainium को PyTorch, JAX, HuggingFace और vLLM को सपोर्ट करने वाले AWS Neuron SDK के माध्यम से प्रोग्राम किया जाता है। 1 दिसंबर 2026 को AWS re:Invent में Amazon ने सीमित प्रीव्यू में Trainium3SR पेश किया, जिसमें प्रॉम्प्ट प्रीफिल के लिए Trainium3 को टोकन डिकोड के लिए विशेष SRAM-आधारित चिप के साथ जोड़ा गया है और Amazon Ergo पर प्रति सेकंड 2,200 तक आउटपुट टोकन की गति दर्ज की गई है। Amazon ने यह भी कहा कि 2027 में प्रस्तावित लॉन्च से पहले Trainium4 का लक्ष्य Trainium3 की तुलना में 10 गुना कंप्यूट क्षमता है।
@@ -123,3 +125,6 @@ Amazon ने 1 दिसंबर 2026 को कहा कि Trainium4 का
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "AWS Trainium." संस्करण 0377d96e, 2026-12-02. https://mimirwiki.com/hi/wiki/aws-trainium
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/aws-trainium](https://mimirwiki.com/hi/wiki/aws-trainium)

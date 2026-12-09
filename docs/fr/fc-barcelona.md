@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/fc-barcelona](https://mimirwiki.com/fr/wiki/fc-barcelona)
+
 # FC Barcelone
 
 > Le FC Barcelone est un club de football basé à Barcelone, entraîné par Hansi Flick. Le 25 novembre 2026, le club a battu le Sabah FK 4-1 à l'extérieur, à Bakou, lors de la 5e journée de la phase de ligue de la Ligue des champions de l'UEFA 2026-27, avec deux buts d'Anthony Gordon et des réalisations de Karim Adeyemi et Gabriel Jesus.
@@ -113,3 +115,6 @@ Après sa victoire 4-1 contre le Sabah FK le 25 novembre 2026, le FC Barcelone c
 ## Citer cette page
 
 Mimirwiki. "FC Barcelone." Version 92250628, 2026-11-25. https://mimirwiki.com/fr/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/fc-barcelona](https://mimirwiki.com/fr/wiki/fc-barcelona)

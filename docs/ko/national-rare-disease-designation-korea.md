@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ko/wiki/national-rare-disease-designation-korea)
+
 # 국가관리대상 희귀질환 지정제도
 
 > 국가관리대상 희귀질환 지정제도는 질병관리청이 매년 희귀질환을 지정해 건강보험 산정특례, 의료비 지원, 유전자 진단 지원과 연계하는 제도이다. 2026년 11월 24일 77개 질환이 신규 지정되어 총 1,465개로 확대되었으며, 신규 질환의 비용 지원 적용은 건강보험정책심의위원회 심의로 확정된다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "국가관리대상 희귀질환 지정제도." 버전 24ae0e25, 2026-11-26. https://mimirwiki.com/ko/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ko/wiki/national-rare-disease-designation-korea)

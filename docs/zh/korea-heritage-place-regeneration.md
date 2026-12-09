@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/zh/wiki/korea-heritage-place-regeneration)
+
 # 韩国国家遗产空间再生
 
 > 韩国国家遗产厅计划到2031年在全国选定10个国家遗产空间再生项目区，为各项目区提供两年的规划、保护和旅游内容开发支持。2026年12月8日公布的首批项目区为高灵池山洞古坟群一带、群山内港近代历史文化空间和密阳岭南楼一带，支持期为2027年至2028年。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国国家遗产空间再生." 版本 a8b9b4f5, 2026-12-08. https://mimirwiki.com/zh/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/zh/wiki/korea-heritage-place-regeneration)

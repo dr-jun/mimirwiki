@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/hi/wiki/nancy-grace-roman-space-telescope)
+
 # नैन्सी ग्रेस रोमन अंतरिक्ष दूरबीन
 
 > नासा की पहली खगोल विज्ञान प्रमुख डॉ. नैन्सी ग्रेस रोमन के नाम पर बनी इस वेधशाला के वाइड फ़ील्ड इंस्ट्रूमेंट में 4K × 4K के 18 अवरक्त डिटेक्टर हैं। इसे आकाश के बड़े हिस्सों का मानचित्रण करने और प्रतिदिन 1.4 टेराबाइट डेटा तैयार करने के लिए बनाया गया है, जो सभी के लिए निःशुल्क उपलब्ध होगा। 30 अगस्त 2026 के प्रक्षेपण और उपकरणों की प्रारंभिक जाँच के बाद, नासा और अमेरिकन जियोफिजिकल यूनियन (AGU) ने पूर्ण वैज्ञानिक संचालन शुरू होने से पहले रोमन की वैज्ञानिक अध्ययन के योग्य पहली छवियों का अनावरण 7 दिसंबर 2026 को दोपहर 3:30 बजे EST पर सैन फ़्रांसिस्को में AGU की वार्षिक बैठक में तय किया।
@@ -113,3 +115,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "नैन्सी ग्रेस रोमन अंतरिक्ष दूरबीन." संस्करण 5467916c, 2026-12-07. https://mimirwiki.com/hi/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/hi/wiki/nancy-grace-roman-space-telescope)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/trachoma-elimination](https://mimirwiki.com/de/wiki/trachoma-elimination)
+
 # Eliminierung des Trachoms als Problem der öffentlichen Gesundheit
 
 > Das Trachom ist weltweit die häufigste infektiöse Erblindungsursache: Rund 1,9 Millionen Menschen sind von Sehbehinderung oder Erblindung betroffen, und mit Stand März 2026 lebten 92 Millionen Menschen in Endemiegebieten mit Infektionsrisiko. Am 2. Dezember 2026 validierte die WHO Namibia als Land, das das Trachom als Problem der öffentlichen Gesundheit eliminiert hat. Damit ist Namibia das 12. Land in der WHO-Region Afrika und das 35. Land weltweit mit dieser Validierung (nach Timor-Leste im September 2026). Die Validierung der Eliminierung bedeutet keine Ausrottung; die Länder führen routinemäßige Überwachung und Trichiasis-Versorgung fort.
@@ -126,3 +128,6 @@ SAFE steht für Chirurgie (Surgery) zur Behandlung fortgeschrittener Lidvernarbu
 ## Diese Seite zitieren
 
 Mimirwiki. "Eliminierung des Trachoms als Problem der öffentlichen Gesundheit." Version 72379b7d, 2026-12-02. https://mimirwiki.com/de/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/trachoma-elimination](https://mimirwiki.com/de/wiki/trachoma-elimination)

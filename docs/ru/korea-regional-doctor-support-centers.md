@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ru/wiki/korea-regional-doctor-support-centers)
+
 # Центры поддержки региональных врачей в Республике Корея
 
 > Центры образуют двухуровневую национальную систему поддержки, предусмотренную статьёй 14 Закона о региональных врачах. В объявленную Министерством здравоохранения и социального обеспечения 8 декабря 2026 года сеть входят один центральный центр под управлением консорциума NMC и KAMC и восемь региональных центров при больницах государственных университетов. Открытие запланировано на январь 2027 года, до первого набора на региональную программу. Государственное финансирование на 2027 год составляет 1,63 млрд южнокорейских вон.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Центры поддержки региональных врачей в Республике Корея." Версия c363e0b4, 2026-12-08. https://mimirwiki.com/ru/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ru/wiki/korea-regional-doctor-support-centers)

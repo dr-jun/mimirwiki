@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/social-security-full-retirement-age](https://mimirwiki.com/ar/wiki/social-security-full-retirement-age)
+
 # سن التقاعد الكامل في الضمان الاجتماعي (Social Security Full Retirement Age)
 
 > بموجب قانون الضمان الاجتماعي الفيدرالي (42 U.S.C. §416 و20 CFR §404.409)، ارتفع سن التقاعد الكامل تدريجياً من 65 عاماً للأشخاص المولودين قبل 1938 إلى 67 عاماً للمولودين في 1960 أو بعد ذلك. ويؤدي المطالبة بالمزايا مبكراً من سن 62 إلى تخفيض دائم في المزايا الشهرية، بينما يؤدي تأجيل المطالبة بعد سن التقاعد الكامل إلى زيادة المزايا حتى سن 70. وفي 20 نوفمبر 2026 وُقّع قانون توضيح سن المطالبة (Claiming Age Clarity Act, H.R. 5284) ليصبح قانوناً، ويوجّه إدارة الضمان الاجتماعي (SSA) إلى استبدال مصطلح 'سن التقاعد الكامل' بمصطلح 'سن الاستحقاق الشهري القياسي' في المواد الصادرة عن الوكالة، دون تغيير أعمار المزايا القانونية.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سن التقاعد الكامل في الضمان الاجتماعي (Social Security Full Retirement Age)." الإصدار feb2b5b0, 2026-11-29. https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/social-security-full-retirement-age](https://mimirwiki.com/ar/wiki/social-security-full-retirement-age)

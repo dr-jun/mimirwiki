@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/de/wiki/korea-manufacturing-k-fde)
+
 # Südkoreanische K-FDE-Initiative für die Fertigungsindustrie
 
 > Das südkoreanische Ministerium für Handel, Industrie und Ressourcen (MOTIR) kündigte die K-FDE-Initiative am 3. Dezember 2026 an. Ab 2027 sollen jährlich rund 5.000 und bis 2030 insgesamt 20.000 KI-Fachkräfte für die Fertigung ausgebildet werden. Mehr als 10.000 von ihnen sollen bis 2030 direkt in der Produktion eingesetzt werden, um die Einführung von KI in der Industrie zu beschleunigen.
@@ -119,3 +121,6 @@ Das MOTIR verwies darauf, dass 82,3 % der südkoreanischen Fertigungsunternehmen
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanische K-FDE-Initiative für die Fertigungsindustrie." Version 045ba7bd, 2026-12-04. https://mimirwiki.com/de/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/de/wiki/korea-manufacturing-k-fde)

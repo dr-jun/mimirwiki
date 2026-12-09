@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission)
+
 # اعتماد القضاء على انتقال العدوى من الأم إلى الطفل (EMTCT)
 
 > اعتماد القضاء على انتقال العدوى من الأم إلى الطفل (EMTCT) شهادة من منظمة الصحة العالمية تؤكد أن بلدًا خفّض انتقال فيروس نقص المناعة البشرية والزهري من الأم إلى الطفل إلى ما دون عتبات الصحة العامة بفضل استمرار الرعاية السابقة للولادة والفحوص والعلاج. وفي 1 ديسمبر 2026، أعلنت منظمة الصحة للبلدان الأمريكية وبرنامج الأمم المتحدة المشترك المعني بفيروس نقص المناعة البشرية والإيدز أن غيانا أصبحت البلد أو الإقليم السادس عشر في أمريكا اللاتينية ومنطقة البحر الكاريبي الذي يحصل على هذا الاعتماد.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اعتماد القضاء على انتقال العدوى من الأم إلى الطفل (EMTCT)." الإصدار 1660d9af, 2026-12-03. https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission)

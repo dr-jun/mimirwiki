@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ulta-beauty](https://mimirwiki.com/ru/wiki/ulta-beauty)
+
 # Ulta Beauty
 
 > Ulta Beauty, основанная в 1990 году, является крупнейшей специализированной розничной сетью косметики в США. У компании более 1 500 магазинов в США, сайт Ulta.com, мобильное приложение и зарубежные подразделения, включая Space NK в Великобритании и Ирландии. 3 декабря 2026 года компания сообщила, что в III квартале 2026 финансового года чистые продажи выросли на 7,8 % в годовом выражении до 3 081,5 млн долл. США, сопоставимые продажи выросли на 5,8 %, а разводнённая прибыль на акцию увеличилась на 14,8 % до 5,90 долл. США. Компания также повысила прогноз на весь финансовый год.
@@ -128,3 +130,6 @@ Ulta Beauty повысила годовой прогноз роста чисты
 ## Цитировать эту страницу
 
 Mimirwiki. "Ulta Beauty." Версия ccf63192, 2026-12-06. https://mimirwiki.com/ru/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ulta-beauty](https://mimirwiki.com/ru/wiki/ulta-beauty)

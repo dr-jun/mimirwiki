@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate)
+
 # 日本银行政策利率
 
 > 在2024年3月结束持续十余年的大规模货币宽松框架后，日本银行逐步上调政策利率，截至2026年11月30日维持在1.25%左右。2026年11月30日在名古屋发表演讲时，日本银行行长植田和男表示，当前金融环境依然宽松，央行将继续根据经济和物价走势上调政策利率并调整货币宽松程度。下一次例行货币政策会议定于2026年12月17日至18日举行，实际的政策决定与行长表态、市场预期及日本国债购买安排相互独立。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "日本银行政策利率." 版本 15007793, 2026-12-02. https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate)

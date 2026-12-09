@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar)
+
 # آلية سايدكار للتداول المبرمج في بورصة كوريا
 
 > تعلّق آلية سايدكار في بورصة كوريا (KRX) سريان أوامر الشراء أو البيع المبرمجة في سوق الأسهم الفورية لمدة خمس دقائق عند تحرّك العقود الآجلة للمؤشرات بحدة. وتُفعّل في سوق KOSPI عند ارتفاع أو انخفاض العقود الآجلة لمؤشر KOSPI 200 بنسبة 5% على الأقل لمدة دقيقة، وفي سوق KOSDAQ عند تحرّك العقود الآجلة لمؤشر KOSDAQ 150 بنسبة 6% على الأقل بالتزامن مع تحرّك المؤشر الفوري نفسه بنسبة 3% على الأقل لمدة دقيقة. وفي 4 ديسمبر 2026، فُعّلت آلية سايدكار للبيع في السوقين.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "آلية سايدكار للتداول المبرمج في بورصة كوريا." الإصدار fd95947e, 2026-12-05. https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar)

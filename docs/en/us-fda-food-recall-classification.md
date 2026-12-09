@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-fda-food-recall-classification](https://mimirwiki.com/wiki/us-fda-food-recall-classification)
+
 # FDA Food Recall Classification
 
 > FDA Food Recall Classification assigns recalled FDA-regulated foods and other products to Class I (reasonable probability of serious adverse health consequences or death), Class II (temporary or medically reversible harm, or remote risk of serious harm), or Class III (not likely to cause adverse health consequences) under 21 CFR Part 7 Subpart C.
@@ -132,3 +134,6 @@ Under section 423 of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 350l), 
 ## Cite this page
 
 Mimirwiki. "FDA Food Recall Classification." Version 4053a2ae, 2026-12-07. https://mimirwiki.com/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-fda-food-recall-classification](https://mimirwiki.com/wiki/us-fda-food-recall-classification)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/title-ix](https://mimirwiki.com/it/wiki/title-ix)
+
 # Titolo IX (Title IX)
 
 > Il Titolo IX (20 U.S.C. section 1681) è una legge federale statunitense del 1972 che vieta la discriminazione sessuale nei programmi o nelle attività educative che ricevono assistenza finanziaria federale, attuata ai sensi di 34 CFR Part 106. Sebbene la Corte Suprema abbia stabilito nel 1982 (North Haven v. Bell) che il Titolo IX copre in via amministrativa la discriminazione lavorativa, il 30 novembre 2026 ha ascoltato la discussione orale in Crowther v. Board of Regents (No. 25-183) per stabilire se i dipendenti abbiano un diritto privato di agire in giudizio ai sensi del Titolo IX.
@@ -123,3 +125,6 @@ I regolamenti attuativi del Dipartimento dell'Istruzione degli Stati Uniti per i
 ## Cita questa pagina
 
 Mimirwiki. "Titolo IX (Title IX)." Versione a1f1c4b5, 2026-12-01. https://mimirwiki.com/it/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/title-ix](https://mimirwiki.com/it/wiki/title-ix)

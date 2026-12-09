@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ja/wiki/bank-of-korea-base-rate)
+
 # 韓国銀行 基準金利（Bank of Korea Base Rate）
 
 > 韓国銀行 基準金利は、金融通貨委員会が決定する韓国の中央銀行の政策金利です。2026年11月26日、2026年10月の消費者物価上昇率が2.8%と目標を上回り、半導体主導の強い成長を背景に、3.00%から3.25%（0.25パーセントポイント上昇）へ引き上げられました。
@@ -111,3 +113,6 @@ MBCニュースは、金融通貨委員会の委員7人のうち2人が、基準
 ## このページを引用する
 
 Mimirwiki. "韓国銀行 基準金利（Bank of Korea Base Rate）." 版 a172da07, 2026-11-26. https://mimirwiki.com/ja/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ja/wiki/bank-of-korea-base-rate)

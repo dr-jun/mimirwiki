@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/tirabrutinib](https://mimirwiki.com/ru/wiki/tirabrutinib)
+
 # Тирабрутиниб
 
 > Тирабрутиниб (Velexbru) представляет собой пероральный ингибитор тирозинкиназы Брутона (BTK). 3 декабря 2026 года FDA США одобрило его по ускоренной процедуре для лечения взрослых с первичной лимфомой центральной нервной системы (ПЛЦНС) после как минимум одного курса терапии по схеме на основе высоких доз метотрексата. В части A исследования PROSPECT с участием 47 пациентов частота общего ответа составила 68%, а медиана длительности ответа составила 9,3 месяца.
@@ -129,3 +131,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Тирабрутиниб." Версия 98d4b7d8, 2026-12-04. https://mimirwiki.com/ru/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/tirabrutinib](https://mimirwiki.com/ru/wiki/tirabrutinib)

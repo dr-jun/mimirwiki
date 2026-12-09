@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation)
+
 # تعيين التقنيات الفضائية الجديدة في كوريا الجنوبية
 
 > تعيين التقنيات الفضائية الجديدة في كوريا الجنوبية برنامج اعتماد تديره إدارة كوريا للفضاء (KASA) لتقييم التقنيات الفضائية المطوّرة محلياً ودعم تسويقها وشرائها من القطاع العام. وفي 25 نوفمبر 2026، أعلنت KASA أربعة تعيينات في الجولة الثالثة تشمل الأقمار الصناعية ومركبات الإطلاق وفئة جديدة للأحياء الفضائية، موسعةً نطاق الاعتماد إلى ما يتجاوز قطاعات العتاد التقليدية.
@@ -115,3 +117,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تعيين التقنيات الفضائية الجديدة في كوريا الجنوبية." الإصدار 28e62634, 2026-11-28. https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation)

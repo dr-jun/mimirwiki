@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-opus-5-5
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/claude-opus-5-5](https://mimirwiki.com/wiki/claude-opus-5-5)
+
 # Claude Opus 5.5
 
 > Claude Opus 5.5 (API ID: claude-opus-5-5) is a Claude 5.5 family model released by Anthropic on September 22, 2026 supporting text and image inputs, text outputs, a 1 million token context window, and up to 128,000 output tokens. In November 2026, a preliminary coding study on nanoGPT debugging tasks observed 19% more model turns under altered task framing, distinct from API rate limits.
@@ -115,3 +117,6 @@ Anthropic provides documentation on steering extended thinking and cost controls
 ## Cite this page
 
 Mimirwiki. "Claude Opus 5.5." Version f14a6b2e, 2026-11-29. https://mimirwiki.com/wiki/claude-opus-5-5
+---
+
+Canonical page: [https://mimirwiki.com/wiki/claude-opus-5-5](https://mimirwiki.com/wiki/claude-opus-5-5)

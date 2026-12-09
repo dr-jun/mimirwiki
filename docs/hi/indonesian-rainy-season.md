@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/indonesian-rainy-season](https://mimirwiki.com/hi/wiki/indonesian-rainy-season)
+
 # इंडोनेशिया का वर्षा ऋतु काल
 
 > इंडोनेशिया में मानसून से आने वाली वर्षा ऋतु की शुरुआत और तीव्रता द्वीपों के अनुसार बदलती है। 4 से 10 दिसंबर के लिए 3 दिसंबर 2026 को जारी पूर्वानुमान में BMKG ने अनुमान लगाया कि देश के 41.3% भूभाग में वर्षा ऋतु शुरू हो चुकी थी और पश्चिम कालिमंतान में 216 मिमी प्रतिदिन तक की चरम वर्षा दर्ज हुई थी। BNPB ने 4 दिसंबर 2026 को सात प्रांतों में बाढ़ और चरम मौसम की घटनाएँ दर्ज कीं।
@@ -131,3 +133,6 @@ BNPB की 4 दिसंबर 2026 की दैनिक रिपोर्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "इंडोनेशिया का वर्षा ऋतु काल." संस्करण b8128101, 2026-12-04. https://mimirwiki.com/hi/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/indonesian-rainy-season](https://mimirwiki.com/hi/wiki/indonesian-rainy-season)

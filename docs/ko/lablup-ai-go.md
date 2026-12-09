@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lablup-ai-go
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/lablup-ai-go](https://mimirwiki.com/ko/wiki/lablup-ai-go)
+
 # 래블업 에이아이고 (Lablup AI:GO)
 
 > 래블업 에이아이고(AI:GO)는 외부 클라우드 없이 개인 PC에서 오픈웨이트 AI 모델과 에이전트를 실행하는 로컬 데스크톱 앱이다. 2026년 11월 27일 출시된 AI:GO 2.0은 MXC 샌드박스로 보호되는 지정 폴더 작업 기능 '코워크(Cowork)'와 다중 에이전트 '스쿼드(Squad)'를 지원한다.
@@ -116,3 +118,6 @@ AI:GO 2.0은 외부 클라우드 API로 파일을 전송하지 않고 사용자 
 ## 이 문서 인용하기
 
 Mimirwiki. "래블업 에이아이고 (Lablup AI:GO)." 버전 f7443d5b, 2026-11-28. https://mimirwiki.com/ko/wiki/lablup-ai-go
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/lablup-ai-go](https://mimirwiki.com/ko/wiki/lablup-ai-go)

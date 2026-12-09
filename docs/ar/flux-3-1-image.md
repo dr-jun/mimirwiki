@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/flux-3-1-image
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/flux-3-1-image](https://mimirwiki.com/ar/wiki/flux-3-1-image)
+
 # FLUX 3.1 Image
 
 > FLUX 3.1 Image نموذج لتوليد الصور وتحريرها أطلقته شركة Black Forest Labs في 3 ديسمبر 2026. يدعم دقات من 1K (1 ميغابكسل) إلى 4K (16 ميغابكسل)، وما يصل إلى 10 صور مرجعية و32 مربع إحاطة، إضافة إلى أقنعة التحرير المرسومة. يُحتسب السعر لكل صورة بحسب الدقة والوضع المختار، السريع أو الجودة.
@@ -139,3 +141,6 @@ FLUX 3.1 Image نموذج لتوليد الصور من النص وتحريرها
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "FLUX 3.1 Image." الإصدار 880216b5, 2026-12-04. https://mimirwiki.com/ar/wiki/flux-3-1-image
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/flux-3-1-image](https://mimirwiki.com/ar/wiki/flux-3-1-image)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/geminid-meteor-shower](https://mimirwiki.com/hi/wiki/geminid-meteor-shower)
+
 # जेमिनिड उल्का वर्षा
 
 > जेमिनिड उल्का वर्षा (004 GEM) हर साल दिसंबर के मध्य में होती है। यह क्षुद्रग्रह या चट्टानी धूमकेतु 3200 फेथॉन से उत्पन्न होती है और इसकी उल्काओं की गति 35 किमी/सेकंड है। IMO के अनुसार, 2026 में चाँदनी से मुक्त लंबी चरम अवधि का केंद्र 14 दिसंबर को 14:00 UT पर होगा। आदर्श ZHR 150 है। नासा के अनुसार, सामान्य अँधेरे आसमान में प्रति घंटे 40 से 50 उल्काएँ दिख सकती हैं।
@@ -117,3 +119,6 @@ ZHR एक सैद्धांतिक अधिकतम दर है, ज�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "जेमिनिड उल्का वर्षा." संस्करण a3b3bb77, 2026-11-30. https://mimirwiki.com/hi/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/geminid-meteor-shower](https://mimirwiki.com/hi/wiki/geminid-meteor-shower)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/world-trade-center-health-program](https://mimirwiki.com/wiki/world-trade-center-health-program)
+
 # World Trade Center Health Program
 
 > The World Trade Center Health Program is a U.S. federal health program established under Title I of the James Zadroga 9/11 Health and Compensation Act of 2010 and governed by 42 CFR Part 88. Administered within the Department of Health and Human Services (HHS) and the Centers for Disease Control and Prevention (CDC), it provides medical monitoring and treatment for conditions on the List of WTC-Related Health Conditions. On December 4, 2026, the Program Administrator published a Federal Register notice denying 14 petitions to add autoimmune diseases due to insufficient evidence.
@@ -125,3 +127,6 @@ No. Under 42 CFR 88.9 through 88.11, a screening-eligible survivor undergoes an 
 ## Cite this page
 
 Mimirwiki. "World Trade Center Health Program." Version 602c0573, 2026-12-05. https://mimirwiki.com/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/wiki/world-trade-center-health-program](https://mimirwiki.com/wiki/world-trade-center-health-program)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics)
+
 # المنظمة العالمية لإحصاءات تجارة أشباه الموصلات
 
 > تأسست المنظمة العالمية لإحصاءات تجارة أشباه الموصلات (WSTS) عام 1986 بوصفها منظمة قطاعية غير ربحية. وتجمع مباشرة من الشركات الأعضاء بيانات الإيرادات والشحنات الشهرية والفصلية والسنوية لأكثر من 150 فئة من المنتجات في أربع مناطق عالمية، وتنشر توقعات مبنية على توافق آراء الأعضاء في الربيع والخريف. وفي 1 ديسمبر 2026، أصدرت توقعات خريف 2026 التي قدرت أن تبلغ المبيعات العالمية لأشباه الموصلات 1.8 تريليون دولار أمريكي في 2026 (+127%) و2.6 تريليون دولار أمريكي في 2027 (+44.1%).
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "المنظمة العالمية لإحصاءات تجارة أشباه الموصلات." الإصدار 6ff5f4fb, 2026-12-05. https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics)

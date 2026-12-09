@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/flood-watch](https://mimirwiki.com/ja/wiki/flood-watch)
+
 # 洪水注意報（Flood Watch）
 
 > 洪水注意報（「備えよ」（Be Prepared））は、洪水が発生しやすい条件がそろっており、洪水の可能性があることを意味します。ただし、まだ確実でも差し迫ってもいません。一方、洪水警報（「行動せよ」（Take Action!））は、洪水が差し迫っているか、すでに発生していることを意味します。
@@ -111,3 +113,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "洪水注意報（Flood Watch）." 版 4300a69b, 2026-11-25. https://mimirwiki.com/ja/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/flood-watch](https://mimirwiki.com/ja/wiki/flood-watch)

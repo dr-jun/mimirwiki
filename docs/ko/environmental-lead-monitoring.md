@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/environmental-lead-monitoring](https://mimirwiki.com/ko/wiki/environmental-lead-monitoring)
+
 # 환경 중 납 모니터링
 
 > 환경 중 납 모니터링은 연속 측정기와 실험실 시료 분석으로 대기, 토양, 먼지, 수질의 납 농도를 측정해 외부 오염을 추적하고 보건 대응을 지원하는 조사이다. 미국 EPA 대기 기준은 3개월 평균 세제곱미터당 0.15마이크로그램이며, 미국 질병통제예방센터(CDC)는 개인 혈중 납 검사 기준으로 데시리터당 3.5마이크로그램을 적용한다.
@@ -123,3 +125,6 @@ EPA는 2026년 11월 26일 기준 모든 실시간 Xact 대기 측정기에서 �
 ## 이 문서 인용하기
 
 Mimirwiki. "환경 중 납 모니터링." 버전 d2a3d2ab, 2026-11-26. https://mimirwiki.com/ko/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/environmental-lead-monitoring](https://mimirwiki.com/ko/wiki/environmental-lead-monitoring)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/hayabusa2](https://mimirwiki.com/de/wiki/hayabusa2)
+
 # Hayabusa2
 
 > Hayabusa2 ist eine japanische Asteroiden-Raumsonde der JAXA. Sie brachte im Dezember 2020 Proben vom Asteroiden Ryugu zur Erde zurück und ging danach in eine erweiterte Mission über. Nach einem Vorbeiflug in etwa 400 Metern Höhe am Asteroiden Torifune im Juli 2026, einem Rekordwert, zwang die Degradation der Ionentriebwerke die JAXA am 17. November 2026, das Rendezvous-Ziel 1998 KY26 für 2031 durch einen Vorbeiflug am Asteroiden 2015 BM510 im April 2028 zu ersetzen.
@@ -128,3 +130,6 @@ Am 5. Juli 2026 passierte Hayabusa2 die Oberfläche des Asteroiden Torifune in e
 ## Diese Seite zitieren
 
 Mimirwiki. "Hayabusa2." Version 4bbad275, 2026-11-27. https://mimirwiki.com/de/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/hayabusa2](https://mimirwiki.com/de/wiki/hayabusa2)

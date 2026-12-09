@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act)
+
 # Legge dell’UE sull’accelerazione industriale (Industrial Accelerator Act)
 
 > La proposta della Commissione europea del 4 marzo 2026 mira a portare il settore manifatturiero al 20% del PIL dell’UE entro il 2035. Introduce criteri di produzione nell’UE e a basse emissioni di carbonio per appalti e sovvenzioni nei settori dell’acciaio, del cemento, dell’alluminio, delle automobili e delle tecnologie pulite. Al 3 dicembre 2026, gli Stati membri restano divisi sull’ammissione dei paesi terzi per i veicoli elettrici e i relativi componenti.
@@ -124,3 +126,6 @@ Lo studio preliminare dell’ACEA al 2 dicembre 2026 ha concluso che la proposta
 ## Cita questa pagina
 
 Mimirwiki. "Legge dell’UE sull’accelerazione industriale (Industrial Accelerator Act)." Versione 5a78d5a6, 2026-12-04. https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act)

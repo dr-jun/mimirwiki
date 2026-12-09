@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/minimax-m4](https://mimirwiki.com/pt/wiki/minimax-m4)
+
 # MiniMax M4
 
 > O MiniMax M4 é o modelo principal da MiniMax, apresentado em 3 de dezembro de 2026. Nativamente multimodal, usa uma arquitetura de mistura de especialistas (MoE) com 2,74 trilhões de parâmetros, dos quais 66 bilhões são ativados por token, e uma janela de contexto de 1 milhão de tokens. Foi projetado para operar em ecossistemas com diferentes tipos de chips sob restrições de capacidade computacional. Em 6 de dezembro de 2026, estava disponível pela API da MiniMax (US$ 0,80 por milhão de tokens de entrada e US$ 3,10 por milhão de tokens de saída), pelo M Plan e pelo MiniMax Code, com a disponibilização dos pesos abertos anunciada para uma data posterior.
@@ -120,3 +122,6 @@ Não. Os resultados divulgados para as 30 avaliações vêm do relatório técni
 ## Citar esta página
 
 Mimirwiki. "MiniMax M4." Versão 8cbe8b04, 2026-12-06. https://mimirwiki.com/pt/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/minimax-m4](https://mimirwiki.com/pt/wiki/minimax-m4)

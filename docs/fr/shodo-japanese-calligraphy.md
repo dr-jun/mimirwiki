@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/fr/wiki/shodo-japanese-calligraphy)
+
 # Shodō (calligraphie japonaise)
 
 > Le shodō est un art calligraphique et une pratique sociale du Japon qui consiste à tracer des kanji et des kana sur du papier à l’aide de pinceaux, d’encre et de pierres à encre. Il comprend aussi la gravure de sceaux (tenkoku) et s’inscrit dans la vie quotidienne et cérémonielle à travers le kakizome du Nouvel An, la correspondance et la signature de livres d’or. Le 1er décembre 2026, « Le shodō, calligraphie au Japon » (dossier no 02263) est devenu le 24e élément japonais inscrit sur la Liste représentative du patrimoine culturel immatériel de l’humanité de l’UNESCO.
@@ -121,3 +123,6 @@ Le Japon a soumis sa première proposition en mars 2024, puis a redéposé sa ca
 ## Citer cette page
 
 Mimirwiki. "Shodō (calligraphie japonaise)." Version 0f47e2ab, 2026-12-05. https://mimirwiki.com/fr/wiki/shodo-japanese-calligraphy
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/fr/wiki/shodo-japanese-calligraphy)

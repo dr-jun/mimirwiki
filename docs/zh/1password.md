@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/1password
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/1password](https://mimirwiki.com/zh/wiki/1password)
+
 # 1Password
 
 > 1Password 是一款双密钥加密密码管理器。2026年11月19日，攻击者通过被入侵的员工 GitHub 账户获得入侵途径，事件于当日被发现。1Password 于2026年11月25日披露，部分客户的姓名、登录邮箱、标识符及公钥被复制，而加密的保险库内容和解密密钥未受影响。
@@ -110,3 +112,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "1Password." 版本 6df8d4b8, 2026-11-26. https://mimirwiki.com/zh/wiki/1password
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/1password](https://mimirwiki.com/zh/wiki/1password)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/rba-cash-rate-target](https://mimirwiki.com/it/wiki/rba-cash-rate-target)
+
 # Tasso obiettivo della RBA (Cash Rate Target)
 
 > Il tasso obiettivo della RBA è il principale strumento di politica monetaria dell’Australia. Il Consiglio di politica monetaria della Reserve Bank of Australia lo fissa otto volte l’anno per mantenere l’inflazione dei prezzi al consumo tra il 2% e il 3% e sostenere la piena occupazione. L’8 dicembre 2026 il Consiglio lo ha lasciato invariato all’unanimità al 4,85%, citando pressioni inflazionistiche diffuse e rischi al rialzo legati ai carburanti e ai costi interni.
@@ -123,3 +125,6 @@ In base alla dichiarazione sulla conduzione della politica monetaria (Statement 
 ## Cita questa pagina
 
 Mimirwiki. "Tasso obiettivo della RBA (Cash Rate Target)." Versione 6a3a144c, 2026-12-08. https://mimirwiki.com/it/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/rba-cash-rate-target](https://mimirwiki.com/it/wiki/rba-cash-rate-target)

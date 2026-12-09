@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-ergo
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/amazon-ergo](https://mimirwiki.com/hi/wiki/amazon-ergo)
+
 # Amazon Ergo
 
 > 1 दिसंबर 2026 को घोषित Amazon Ergo, Amazon का पहला आंतरिक रूप से विकसित ओपन-वेट मॉडल है, जिसे 1.1 ट्रिलियन कुल पैरामीटर और प्रति टोकन 55 बिलियन सक्रिय पैरामीटर के साथ बनाया गया है। यह 1 मिलियन टोकन की कॉन्टेक्स्ट विंडो और अधिकतम 131,072 आउटपुट टोकन का समर्थन करता है। इसके वेट Amazon Ergo Open-Weights License के तहत Hugging Face से डाउनलोड के लिए उपलब्ध हैं, और AWS, Amazon Bedrock पर $1.00 प्रति मिलियन इनपुट टोकन और $3.00 प्रति मिलियन आउटपुट टोकन (Global CRIS Standard टियर) पर प्रबंधित होस्टिंग प्रदान करता है। लॉन्च के साथ ही SGLang और Miles ने पहले दिन से ही रनटाइम और पोस्ट-ट्रेनिंग सहायता जारी की।
@@ -131,3 +133,6 @@ AWS Bedrock मॉडल कार्ड में मई 2026 का ज्ञ�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Amazon Ergo." संस्करण f087ba9a, 2026-12-02. https://mimirwiki.com/hi/wiki/amazon-ergo
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/amazon-ergo](https://mimirwiki.com/hi/wiki/amazon-ergo)

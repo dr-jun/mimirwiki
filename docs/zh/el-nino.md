@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/el-nino
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/el-nino](https://mimirwiki.com/zh/wiki/el-nino)
+
 # 厄尔尼诺
 
 > 厄尔尼诺是太平洋厄尔尼诺-南方涛动（ENSO）气候模式的暖位相，其特征是赤道海表温度高于平均水平，并重塑全球天气。2026年11月12日，NOAA气候预测中心预测，2027年1月至3月期间强至极强厄尔尼诺持续的概率超过79%，并有利于美国北部偏暖、南部偏湿。
@@ -123,3 +125,6 @@ NOAA气候预测中心维持厄尔尼诺预警，报告Niño-3.4为+2.5°C、Ni�
 ## 引用本页
 
 Mimirwiki. "厄尔尼诺." 版本 f070586f, 2026-11-27. https://mimirwiki.com/zh/wiki/el-nino
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/el-nino](https://mimirwiki.com/zh/wiki/el-nino)

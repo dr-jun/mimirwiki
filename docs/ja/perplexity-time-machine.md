@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/perplexity-time-machine](https://mimirwiki.com/ja/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > `POST /search`と`POST /v1/context`にRFC 3339形式の` snapshot_as_of`タイムスタンプを渡すと、指定時点より後の情報が混入しないウェブ検索を実行し、対応する保存済みスナップショットを取得できる。指定できるのはリクエスト時点から過去365日以内で、未来の日時は指定できない。利用ティア1〜5では、Time Machine専用の利用枠がAPIごとに合計50リクエスト設けられている。
@@ -113,3 +115,6 @@ Search APIでは、基準時点の内容を表示できないページが除外�
 ## このページを引用する
 
 Mimirwiki. "Perplexity Time Machine." 版 596378f2, 2026-11-30. https://mimirwiki.com/ja/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/perplexity-time-machine](https://mimirwiki.com/ja/wiki/perplexity-time-machine)

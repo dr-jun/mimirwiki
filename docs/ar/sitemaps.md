@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/sitemaps
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/sitemaps](https://mimirwiki.com/ar/wiki/sitemaps)
+
 # خرائط المواقع (Sitemaps)
 
 > خرائط المواقع (Sitemaps) بروتوكول XML ترعاه غوغل وياهو ومايكروسوفت، ويتيح للمواقع إبلاغ محركات البحث بعناوين URL المتاحة للزحف وبياناتها الوصفية. حتى 2026-11-23، يحدد الإصدار 0.9 سقفًا قدره 50,000 إدخال و50 ميغابايت قبل الضغط لكل ملف خريطة أو فهرس، ويدعم RSS وAtom والملفات النصية ويتيح استخدام الامتدادات. يساعد إدراج العناوين على اكتشافها، وتظل فهرستها اختيارية.
@@ -199,3 +201,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "خرائط المواقع (Sitemaps)." الإصدار 587205b2, 2026-11-23. https://mimirwiki.com/ar/wiki/sitemaps
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/sitemaps](https://mimirwiki.com/ar/wiki/sitemaps)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aleutian-subduction-zone](https://mimirwiki.com/zh/wiki/aleutian-subduction-zone)
+
 # 阿留申俯冲带
 
 > 阿留申俯冲带是太平洋板块向北美板块下方俯冲的活动汇聚边缘。这里频繁发生大地震，给北太平洋带来海啸风险。2026年11月30日（UTC，当地时间11月29日），美国地质调查局记录到阿拉斯加州阿图站（Attu Station）东南偏东295千米处发生7.4级地震，震源深度为10千米。
@@ -116,3 +118,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "阿留申俯冲带." 版本 7fe531cc, 2026-11-30. https://mimirwiki.com/zh/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aleutian-subduction-zone](https://mimirwiki.com/zh/wiki/aleutian-subduction-zone)

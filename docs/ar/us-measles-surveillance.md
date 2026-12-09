@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-measles-surveillance](https://mimirwiki.com/ar/wiki/us-measles-surveillance)
+
 # مراقبة الحصبة في الولايات المتحدة
 
 > تنشر مراكز السيطرة على الأمراض والوقاية منها (CDC) إجماليات حالات الحصبة المؤكدة والفاشيات في الولايات المتحدة المبلغ عنها من قبل الولايات القضائية الصحية، والتي تتم مراجعتها سنويا وفق معايير القضاء على الحصبة لدى منظمة الصحة للبلدان الأمريكية (PAHO). وحتى 24 نوفمبر 2026 (المنشورة على صفحة المراقبة الخاصة بـ CDC بتاريخ 1 ديسمبر 2026)، تم الإبلاغ عن 6,039 حالة مؤكدة في الولايات المتحدة و43 فاشية جديدة في عام 2026 عبر 47 ولاية قضائية، ارتفاعا من 2,289 حالة في عام 2025. وفي 17 نوفمبر 2026، أعلنت CDC وPAHO أن الولايات المتحدة فقدت وضع القضاء على الحصبة بعد استمرار سلسلة انتقال واحدة بدأت في 20 يناير 2025 لأكثر من 12 شهرا.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مراقبة الحصبة في الولايات المتحدة." الإصدار f8649338, 2026-12-02. https://mimirwiki.com/ar/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-measles-surveillance](https://mimirwiki.com/ar/wiki/us-measles-surveillance)

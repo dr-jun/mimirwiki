@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/paddleocr-vl-1-8](https://mimirwiki.com/zh/wiki/paddleocr-vl-1-8)
+
 # PaddleOCR-VL-1.8
 
 > PaddleOCR-VL-1.8 是飞桨团队于 2026 年 12 月以 Apache-2.0 许可证发布的开源文档解析模型，也是 PaddleOCR 3.8.0 的默认解析流程。它采用两阶段架构，将 PP-DocLayoutV4 版面分析模型与 9 亿参数的视觉语言识别模型相结合，重点处理拍摄或变形的页面、生僻字和中国少数民族文字。
@@ -129,3 +131,6 @@ PaddleOCR-VL-1.8 是飞桨团队于 2026 年 12 月发布的两阶段视觉语�
 ## 引用本页
 
 Mimirwiki. "PaddleOCR-VL-1.8." 版本 ac3ab4d8, 2026-12-07. https://mimirwiki.com/zh/wiki/paddleocr-vl-1-8
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/paddleocr-vl-1-8](https://mimirwiki.com/zh/wiki/paddleocr-vl-1-8)

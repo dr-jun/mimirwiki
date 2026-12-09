@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/euro-area-hicp](https://mimirwiki.com/ru/wiki/euro-area-hicp)
+
 # Гармонизированный индекс потребительских цен еврозоны
 
 > Гармонизированный индекс потребительских цен еврозоны (ГИПЦ) измеряет потребительскую инфляцию в странах еврозоны по единой методологии. Евростат сначала публикует предварительную оценку, затем полные данные. В октябре 2026 года годовая инфляция выросла с 3,8 % в сентябре до 4,0 %, месячная составила 0,5 %. Предварительная оценка за ноябрь запланирована на 1 декабря 2026 года.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Гармонизированный индекс потребительских цен еврозоны." Версия f5fa648c, 2026-11-30. https://mimirwiki.com/ru/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/euro-area-hicp](https://mimirwiki.com/ru/wiki/euro-area-hicp)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/flood-watch](https://mimirwiki.com/wiki/flood-watch)
+
 # Flood Watch
 
 > A Flood Watch ('Be Prepared') means conditions are favorable for flooding and flooding is possible, not yet certain or imminent. By contrast, a Flood Warning ('Take Action!') means flooding is imminent or already occurring.
@@ -111,3 +113,6 @@ Residents should stay prepared by monitoring official NWS forecasts, NOAA Weathe
 ## Cite this page
 
 Mimirwiki. "Flood Watch." Version 56f88878, 2026-11-25. https://mimirwiki.com/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/wiki/flood-watch](https://mimirwiki.com/wiki/flood-watch)

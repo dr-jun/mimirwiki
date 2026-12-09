@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/youtube-ai-music-policy](https://mimirwiki.com/ja/wiki/youtube-ai-music-policy)
+
 # YouTubeのAI音楽ポリシー
 
 > YouTubeのAI音楽ポリシーには、主に生成AIで作られた楽曲へのラベル表示、音楽サブスクリプション収益の分配ルール、希望するアーティストを対象とした歌声の類似性検出が含まれる。2026年10月14日に音楽プレーヤーでのAIラベルの段階的な導入を開始した後、同年12月4日には、全面的にAIで生成された楽曲を音楽サブスクリプション収益の分配対象から除外する措置の段階的な適用、歌声の類似性検出の導入、おすすめでの人間が制作した楽曲の優先を発表した。
@@ -121,3 +123,6 @@ YouTubeの2026年12月4日の発表は音楽サブスクリプション収益の
 ## このページを引用する
 
 Mimirwiki. "YouTubeのAI音楽ポリシー." 版 82529a8d, 2026-12-06. https://mimirwiki.com/ja/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/youtube-ai-music-policy](https://mimirwiki.com/ja/wiki/youtube-ai-music-policy)

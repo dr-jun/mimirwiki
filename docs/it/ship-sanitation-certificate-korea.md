@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/it/wiki/ship-sanitation-certificate-korea)
+
 # Certificato di controllo sanitario delle navi in Corea del Sud
 
 > Il Certificato sanitario di nave (SSC) della Corea del Sud è un certificato ufficiale di igiene navale valido sei mesi, rilasciato dalla KDCA ai sensi dell'articolo 27 della Legge sulla quarantena e del Regolamento sanitario internazionale dell'OMS. Dal 1° dicembre 2026, il programma completo rivisto della Corea del Sud standardizza la verifica documentale preventiva (da 3 a 8 documenti per tipologia di nave), una lista di controllo ispettiva in 9 aree e 58 voci e i termini di domanda limitati alle navi con meno di tre mesi di validità residua del certificato.
@@ -125,3 +127,6 @@ Entrambi i tipi di certificato sono validi per sei mesi ai sensi dell'articolo 2
 ## Cita questa pagina
 
 Mimirwiki. "Certificato di controllo sanitario delle navi in Corea del Sud." Versione 40d8519e, 2026-12-01. https://mimirwiki.com/it/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/it/wiki/ship-sanitation-certificate-korea)

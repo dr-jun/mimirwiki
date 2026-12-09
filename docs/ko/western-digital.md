@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/western-digital
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/western-digital](https://mimirwiki.com/ko/wiki/western-digital)
+
 # 웨스턴 디지털
 
 > 웨스턴 디지털(Nasdaq: WDC)은 UltraSMR, ePMR, OptiNAND, HelioSeal 기술을 적용해 최대 30TB(Ultrastar DC HC690) 데이터센터용 HDD를 공급하는 미국 스토리지 기업이다. 회계연도 2027년 1분기(2026년 10월 2일 마감) 매출은 전년 대비 55% 늘어난 43억 8,100만 달러, 잉여현금흐름은 13억 8,000만 달러를 기록했고 분기 배당을 주당 0.175달러로 인상했다.
@@ -121,3 +123,6 @@ UltraSMR은 OptiNAND 내장 플래시, 대용량 블록 인코딩, 고급 오류
 ## 이 문서 인용하기
 
 Mimirwiki. "웨스턴 디지털." 버전 4be03d8a, 2026-12-01. https://mimirwiki.com/ko/wiki/western-digital
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/western-digital](https://mimirwiki.com/ko/wiki/western-digital)

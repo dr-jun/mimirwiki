@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets)
+
 # Tarifstufen der US-Bundeseinkommensteuer für natürliche Personen
 
 > Bei der progressiven US-Bundeseinkommensteuer gilt jeder Grenzsteuersatz nur für den Teil des zu versteuernden Einkommens in der jeweiligen Tarifstufe. Am 5. November 2026 legte der IRS mit Revenue Procedure 2026-35 die Inflationsanpassungen für das Steuerjahr 2027 fest. Die entsprechenden Steuererklärungen werden in der Regel 2028 eingereicht. Der Pauschalabzug steigt auf 16.600 US-Dollar für Alleinstehende, 33.200 US-Dollar für zusammen veranlagte Ehepaare und 24.925 US-Dollar für Personen mit dem Veranlagungsstatus „Head of Household“. Der Spitzensteuersatz von 37 % gilt oberhalb von 661.375 US-Dollar für Alleinstehende und 793.650 US-Dollar für zusammen veranlagte Ehepaare.
@@ -124,3 +126,6 @@ Nein. Die US-Bundeseinkommensteuer hat progressive Grenzsteuersätze. Jeder Satz
 ## Diese Seite zitieren
 
 Mimirwiki. "Tarifstufen der US-Bundeseinkommensteuer für natürliche Personen." Version 7c3361d0, 2026-12-09. https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets)

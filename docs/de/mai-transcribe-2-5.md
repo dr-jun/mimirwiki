@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mai-transcribe-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/mai-transcribe-2-5](https://mimirwiki.com/de/wiki/mai-transcribe-2-5)
+
 # MAI-Transcribe-2.5
 
 > MAI-Transcribe-2.5 ist ein von Microsoft AI intern entwickeltes mehrsprachiges Modell für die automatische Spracherkennung und der Nachfolger von MAI-Transcribe-2. Laut Modellkarte vom 1. Dezember 2026 unterstützt es 65 Sprachen mit automatischer Spracherkennung, Sprecherdiarisierung, Zeitstempeln auf Wortebene und bevorzugter Erkennung von bis zu 10.000 Schlüsselwörtern. Im Microsoft-Benchmark für 21 Sprachen lag die mittlere Wortfehlerrate (WER) bei 7,45 %. OpenRouter führte die API am 3. Dezember 2026 für 0,10 US-Dollar pro Stunde mit einer Angabe von 60 Sprachen.
@@ -119,3 +121,6 @@ Nein. Mit Stand vom 4. Dezember 2026 ist MAI-Transcribe-2.5 ein proprietäres AP
 ## Diese Seite zitieren
 
 Mimirwiki. "MAI-Transcribe-2.5." Version 517eee53, 2026-12-04. https://mimirwiki.com/de/wiki/mai-transcribe-2-5
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/mai-transcribe-2-5](https://mimirwiki.com/de/wiki/mai-transcribe-2-5)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/saemangeum-port](https://mimirwiki.com/es/wiki/saemangeum-port)
+
 # Puerto de Saemangeum
 
 > El puerto de Saemangeum integra el puerto de Gunsan y el nuevo puerto de Saemangeum en un único puerto comercial de gestión nacional en Jeonbuk, Corea del Sur. El 8 de diciembre de 2026, el Gobierno surcoreano aprobó una modificación del Decreto de aplicación de la Ley de Puertos que formaliza su designación. En agosto de 2026 se completaron dos puestos de atraque de 50.000 toneladas para carga general en el nuevo puerto, cuya apertura comercial está prevista para septiembre de 2027.
@@ -120,3 +122,6 @@ Sí. El Ministerio de Océanos y Pesca indicó que el puerto comercial regional 
 ## Citar esta página
 
 Mimirwiki. "Puerto de Saemangeum." Versión a33b90f8, 2026-12-08. https://mimirwiki.com/es/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/saemangeum-port](https://mimirwiki.com/es/wiki/saemangeum-port)

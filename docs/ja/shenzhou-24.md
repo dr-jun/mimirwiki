@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shenzhou-24
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/shenzhou-24](https://mimirwiki.com/ja/wiki/shenzhou-24)
+
 # 神舟24号
 
 > 神舟24号は、2026年11月25日に酒泉から天宮宇宙ステーションへ向けて打ち上げられた中国の有人宇宙飛行ミッションで、湯洪波船長、Wu Yi、そして天宮初の外国人宇宙飛行士であるパキスタン人ペイロードスペシャリストのムハンマド・ジーシャン・アリが搭乗した。5日間の共同科学ミッションと11月28日の引き継ぎを経て、アリは11月30日に神舟23号で帰還し、朱楊柱が湯洪波、Wu Yiとともに1年間の軌道上滞在試験のため天宮に残った。
@@ -121,3 +123,6 @@ CMSAは、完了した5日間の共同飛行について、宇宙科学実験お
 ## このページを引用する
 
 Mimirwiki. "神舟24号." 版 2db43fe8, 2026-12-01. https://mimirwiki.com/ja/wiki/shenzhou-24
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/shenzhou-24](https://mimirwiki.com/ja/wiki/shenzhou-24)

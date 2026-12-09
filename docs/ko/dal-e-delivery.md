@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dal-e-delivery
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dal-e-delivery](https://mimirwiki.com/ko/wiki/dal-e-delivery)
+
 # 달이 딜리버리 (DAL-e Delivery)
 
 > 2024년 4월 신형 디자인이 공개되고 2024년 6월 서울 스마트 오피스와 2026년 5월 현대차·기아 양재사옥에 투입된 달이 딜리버리는 최고 속도 1.2m/s로 이동하며 커피 최대 16잔 또는 10kg 화물을 운반한다. 2026년 11월 27일 LG유플러스와 현대차·기아 로보틱스랩은 양재사옥에서 실제 운행 중인 달이 딜리버리에 5G 단독모드(5G SA)와 네트워크 슬라이싱 기술을 적용한 실증을 완료했다고 발표했다.
@@ -117,3 +119,6 @@ LTE 망을 병용하는 5G 비단독모드(NSA)와 달리 5G 기지국과 5G 코
 ## 이 문서 인용하기
 
 Mimirwiki. "달이 딜리버리 (DAL-e Delivery)." 버전 5254bbec, 2026-11-29. https://mimirwiki.com/ko/wiki/dal-e-delivery
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dal-e-delivery](https://mimirwiki.com/ko/wiki/dal-e-delivery)

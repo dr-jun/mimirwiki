@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/section-301-trade-act](https://mimirwiki.com/zh/wiki/section-301-trade-act)
+
 # 1974年贸易法第301条
 
 > 《1974年贸易法》第301条授权美国贸易代表调查损害美国商业的不合理外国贸易做法，并提出相应的关税措施。2026年11月25日，USTR就制造业产能过剩问题对14个贸易伙伴作出肯定性裁定并提出拟议关税，意见征询期至2027年1月5日，听证会自2027年1月25日开始。
@@ -119,3 +121,6 @@ USTR对孟加拉国、柬埔寨、中国、欧盟、印度、印度尼西亚、�
 ## 引用本页
 
 Mimirwiki. "1974年贸易法第301条." 版本 75d2f381, 2026-11-27. https://mimirwiki.com/zh/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/section-301-trade-act](https://mimirwiki.com/zh/wiki/section-301-trade-act)

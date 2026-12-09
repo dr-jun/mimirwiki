@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-inc
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/eu-inc](https://mimirwiki.com/es/wiki/eu-inc)
+
 # EU Inc.
 
 > EU Inc. es una propuesta de Reglamento que la Comisión Europea presentó el 18 de marzo de 2026 al amparo del artículo 114 del TFUE para reducir la fragmentación del mercado único que afecta a las empresas emergentes y en crecimiento. El 28.º régimen coexistiría con los 27 regímenes nacionales y permitiría constituir sociedades en línea en 48 horas, con una tasa máxima de 100 euros y sin capital mínimo. A 6 de diciembre de 2026, el Consejo negocia textos transaccionales y la Comisión JURI del Parlamento Europeo sigue examinando la propuesta. La adopción definitiva y la entrada en vigor siguen pendientes de confirmación.
@@ -128,3 +130,6 @@ No. A 6 de diciembre de 2026, el procedimiento 2026/0074(COD) sigue en negociaci
 ## Citar esta página
 
 Mimirwiki. "EU Inc.." Versión 46f4c90d, 2026-12-06. https://mimirwiki.com/es/wiki/eu-inc
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/eu-inc](https://mimirwiki.com/es/wiki/eu-inc)

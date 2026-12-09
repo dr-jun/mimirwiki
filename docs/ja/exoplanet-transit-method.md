@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/exoplanet-transit-method](https://mimirwiki.com/ja/wiki/exoplanet-transit-method)
+
 # 系外惑星トランジット法
 
 > 系外惑星トランジット法は、公転する惑星が恒星の手前を通過する際に生じる恒星の明るさの周期的減光を測定することで、太陽系外の惑星候補を検出する。ケプラーやTESSのミッションで用いられ、トランジット信号は偽陽性を除外するため追観測による解析が必要である。2026年11月、OpenAIは、アマチュアによる探索で200件を超えるケプラー信号と、別の探索による49の候補が検出されたと報告した。
@@ -120,3 +122,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "系外惑星トランジット法." 版 f050e5e6, 2026-11-28. https://mimirwiki.com/ja/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/exoplanet-transit-method](https://mimirwiki.com/ja/wiki/exoplanet-transit-method)

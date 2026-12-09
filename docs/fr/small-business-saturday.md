@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/small-business-saturday
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/small-business-saturday](https://mimirwiki.com/fr/wiki/small-business-saturday)
+
 # Small Business Saturday
 
 > Small Business Saturday est une journée annuelle de promotion des achats aux États-Unis, qui tombe le samedi suivant Thanksgiving, soit le 28 novembre 2026, afin d'encourager les consommateurs à soutenir les commerces locaux indépendants. Créée par American Express en 2010 et parrainée conjointement par la SBA depuis 2011, elle se situe entre le Black Friday et le Cyber Monday, dans le cadre du week-end des achats de fêtes de Thanksgiving.
@@ -117,3 +119,6 @@ Non. Au 28 novembre 2026, les totaux réels des dépenses et de la fréquentatio
 ## Citer cette page
 
 Mimirwiki. "Small Business Saturday." Version e8e252e1, 2026-11-28. https://mimirwiki.com/fr/wiki/small-business-saturday
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/small-business-saturday](https://mimirwiki.com/fr/wiki/small-business-saturday)

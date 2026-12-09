@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ko/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # 미국 초당적 생활비·일자리법
 
 > 미국 초당적 생활비·일자리법(BAAJA, H.R. 2347)은 2026년 12월 3일 서명된 미국의 연방 인허가 및 에너지 관련 법률이다. 국가환경정책법(NEPA), 청정수법(CWA), 멸종위기종법(ESA), 연방전력법(Federal Power Act), 국가역사보존법(NHPA)을 개정하며, 일부 사법심사 제소 기한을 150일로 설정하고 NPDES 허가 유효기간을 10년으로 연장하며 데이터센터 전력망 비용 부담 원칙을 규정한다.
@@ -123,3 +125,6 @@ H.R. 2347은 본래 생존자 정의 세제방지법(Survivor Justice Tax Preven
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 초당적 생활비·일자리법." 버전 5df7885f, 2026-12-07. https://mimirwiki.com/ko/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ko/wiki/bipartisan-american-affordability-and-jobs-act)

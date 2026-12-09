@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/playstation-plus](https://mimirwiki.com/ru/wiki/playstation-plus)
+
 # PlayStation Plus
 
 > PlayStation Plus это трёхуровневая игровая подписка Sony (Essential, Extra, Premium). Ежемесячные игры на декабрь 2026 года для всех тарифов: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 и Amnesia: The Bunker. Их можно получить с 1 декабря 2026 года по 4 января 2027 года, а ноябрьские ежемесячные игры доступны до 30 ноября 2026 года.
@@ -113,3 +115,6 @@ PlayStation Plus предлагает Essential (сетевая игра, еже
 ## Цитировать эту страницу
 
 Mimirwiki. "PlayStation Plus." Версия 61df0f36, 2026-11-25. https://mimirwiki.com/ru/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/playstation-plus](https://mimirwiki.com/ru/wiki/playstation-plus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/drc-cobalt-export-quota](https://mimirwiki.com/ja/wiki/drc-cobalt-export-quota)
+
 # コンゴ民主共和国（DRC）コバルト輸出割当制度
 
 > コンゴ民主共和国は2025年2月に一時的なコバルト輸出禁止措置を導入（同年6月に延長）した後、2025年10月に輸出割当制度を導入し、2026年および2027年の年間輸出上限を96,600トン（生産者への配分87,000トン、政府備蓄9,600トン）に設定した。2026年半ば以降の国際コバルト価格の継続的な下落を受け、ARECOMSは11月9日に決定第002/ARECOMS/2026号を採択し、11月23日の公告第2026/004号で2026年11月30日からすべてのコバルト輸出を全面停止すると発表した。未使用割当は凍結され、4カ月後の2027年3月下旬に見直しが予定されている。
@@ -123,3 +125,6 @@ ARECOMSは、2026年半ば以降の国際コバルト価格の継続的な下落
 ## このページを引用する
 
 Mimirwiki. "コンゴ民主共和国（DRC）コバルト輸出割当制度." 版 072cd583, 2026-12-02. https://mimirwiki.com/ja/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/drc-cobalt-export-quota](https://mimirwiki.com/ja/wiki/drc-cobalt-export-quota)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/perplexity-time-machine](https://mimirwiki.com/hi/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > `POST /search` और `POST /v1/context` में RFC 3339 प्रारूप का `snapshot_as_of` टाइमस्टैम्प देकर डेवलपर बाद की जानकारी शामिल किए बिना बीते समय के अनुसार वेब खोज सकते हैं और संबंधित सहेजे गए स्नैपशॉट पढ़ सकते हैं। टाइमस्टैम्प पिछले 365 दिनों के भीतर होना चाहिए। उपयोग के स्तर 1 से 5 में हर API के लिए Time Machine के कुल 50 अनुरोधों का अलग कोटा है।
@@ -113,3 +115,6 @@ Search API ऐसे पेजों को परिणामों से ह�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Perplexity Time Machine." संस्करण 0c0646fc, 2026-11-30. https://mimirwiki.com/hi/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/perplexity-time-machine](https://mimirwiki.com/hi/wiki/perplexity-time-machine)

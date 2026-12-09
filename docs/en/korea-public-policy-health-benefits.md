@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/wiki/korea-public-policy-health-benefits)
+
 # Public Policy Health Benefits in South Korea
 
 > Public Policy Health Benefits in South Korea are a proposed National Health Insurance reimbursement framework announced by the Ministry of Health and Welfare on November 27, 2026. Targeted to take effect on January 1, 2027, it rewards hospitals for maintaining essential regional care while exempting patients from out-of-pocket charges on designated regional fee add-ons.
@@ -119,3 +121,6 @@ Starting May 1, 2027, National Health Insurance medical-care expenses will cover
 ## Cite this page
 
 Mimirwiki. "Public Policy Health Benefits in South Korea." Version fc185e8f, 2026-11-28. https://mimirwiki.com/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/wiki/korea-public-policy-health-benefits)

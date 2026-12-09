@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/pt/wiki/nancy-grace-roman-space-telescope)
+
 # Telescópio Espacial Nancy Grace Roman
 
 > Batizado em homenagem à Dra. Nancy Grace Roman, primeira chefe de astronomia da NASA, o observatório conta com um Instrumento de Campo Amplo equipado com 18 detectores infravermelhos de 4K × 4K, projetado para mapear grandes regiões do céu e gerar 1,4 terabyte de dados de acesso livre por dia. Após o lançamento em 30 de agosto de 2026 e o comissionamento dos instrumentos, a NASA e a União Geofísica Americana (AGU) marcaram a divulgação das primeiras imagens com qualidade científica para 7 de dezembro de 2026, às 15h30 EST, durante a reunião anual da AGU em São Francisco, antes do início das operações científicas plenas.
@@ -113,3 +115,6 @@ A NASA lançou a campanha «Adote um pixel», que permite ao público adotar um 
 ## Citar esta página
 
 Mimirwiki. "Telescópio Espacial Nancy Grace Roman." Versão 5f5c7d6e, 2026-12-07. https://mimirwiki.com/pt/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/pt/wiki/nancy-grace-roman-space-telescope)

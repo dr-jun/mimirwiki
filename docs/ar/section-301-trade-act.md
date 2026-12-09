@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/section-301-trade-act](https://mimirwiki.com/ar/wiki/section-301-trade-act)
+
 # المادة 301 من قانون التجارة لعام 1974
 
 > تخوّل المادة 301 من قانون التجارة لعام 1974 الممثل التجاري للولايات المتحدة التحقيق في الممارسات التجارية الأجنبية غير المعقولة التي تقيّد التجارة الأمريكية، واقتراح رسوم جمركية مضادة لها. وفي 25 نوفمبر 2026، أصدر مكتب الممثل التجاري قرارات إيجابية واقترح رسومًا على 14 شريكًا تجاريًا بشأن الطاقة الإنتاجية الفائضة في التصنيع، وفُتح باب التعليقات حتى 5 يناير 2027، وتبدأ جلسات الاستماع في 25 يناير 2027.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "المادة 301 من قانون التجارة لعام 1974." الإصدار bdddde86, 2026-11-27. https://mimirwiki.com/ar/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/section-301-trade-act](https://mimirwiki.com/ar/wiki/section-301-trade-act)

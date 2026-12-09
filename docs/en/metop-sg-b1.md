@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/metop-sg-b1](https://mimirwiki.com/wiki/metop-sg-b1)
+
 # Metop-SG B1
 
 > Metop-SG B1 is a European polar-orbiting weather satellite built by Airbus Defence and Space for ESA and operated by EUMETSAT under the EPS-SG program. Carrying five instruments to observe winds, precipitation, soil moisture, ice clouds, and sea ice, it complements Metop-SG A1. Arianespace scheduled its Ariane 62 launch (mission VA272) from Kourou for December 17, 2026.
@@ -122,3 +124,6 @@ No. As of December 3, 2026, Metop-SG B1 is undergoing pre-launch preparations in
 ## Cite this page
 
 Mimirwiki. "Metop-SG B1." Version dd0032ee, 2026-12-03. https://mimirwiki.com/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/wiki/metop-sg-b1](https://mimirwiki.com/wiki/metop-sg-b1)

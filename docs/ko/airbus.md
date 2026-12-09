@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/airbus
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/airbus](https://mimirwiki.com/ko/wiki/airbus)
+
 # 에어버스
 
 > 에어버스(Airbus SE)는 프랑스 툴루즈에 본사를 둔 유럽 항공우주 기업으로, 상업용 항공기·헬리콥터·방산우주 부문을 운영한다. 2026년 9월 30일 기준 1~9월 상업용 항공기 547대를 인도하고 순수주 1,105대, 수주잔고 9,310대를 기록했으며, 2026년 연간 상업용 항공기 인도 목표를 약 870대로 유지했다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "에어버스." 버전 8ecf8fa5, 2026-12-03. https://mimirwiki.com/ko/wiki/airbus
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/airbus](https://mimirwiki.com/ko/wiki/airbus)

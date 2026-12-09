@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-open-source-festival
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-open-source-festival](https://mimirwiki.com/ko/wiki/korea-open-source-festival)
+
 # 오픈소스 페스티벌
 
 > 2026년 오픈소스 페스티벌은 2026년 12월 2일 서울 코엑스에서 열려 오픈소스 기반 에이전틱 AI와 로봇 생태계 확산, 기술 콘퍼런스, AI 커리어 워크숍을 진행했다. 행사에서는 제20회 공개SW 개발자대회 시상식이 열려 331개 팀(738명) 출품작 가운데 24개 수상 팀에 총 6,730만 원의 상금이 수여되었다. 또한 NIPA는 현대자동차·기아·현대모비스·현대오토에버와 오픈소스 라이선스 검증, 자동차·로봇 소프트웨어 공급망 관리, 개발자 양성을 위한 업무협약(MOU)을 체결했다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "오픈소스 페스티벌." 버전 2c013054, 2026-12-02. https://mimirwiki.com/ko/wiki/korea-open-source-festival
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-open-source-festival](https://mimirwiki.com/ko/wiki/korea-open-source-festival)

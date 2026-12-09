@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kiro
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/kiro](https://mimirwiki.com/ru/wiki/kiro)
+
 # Kiro
 
 > Kiro - это агентный пакет разработки ПО с ИИ от AWS, охватывающий IDE, VS Code, CLI, Web, мобильные устройства и Kiro Crew. 30 ноября и 1 декабря 2026 года AWS выпустила Shared Kiro Crew для командных рабочих пространств с общей памятью и атрибуцией по пользователям, кросс-девайсную синхронизацию памяти и общедоступное корпоративное управление с политиками Kiro Governance Language (KGL) и метриками OpenTelemetry.
@@ -126,3 +128,6 @@ Kiro - это агентный пакет разработки программ�
 ## Цитировать эту страницу
 
 Mimirwiki. "Kiro." Версия 60a81e10, 2026-12-01. https://mimirwiki.com/ru/wiki/kiro
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/kiro](https://mimirwiki.com/ru/wiki/kiro)

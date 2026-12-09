@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/uk-construction-pmi](https://mimirwiki.com/it/wiki/uk-construction-pmi)
+
 # PMI delle costruzioni del Regno Unito
 
 > Il PMI S&P Global delle costruzioni del Regno Unito rileva l’andamento mensile dell’attività nell’edilizia residenziale, nell’edilizia commerciale e nelle opere civili. Un valore di 50,0 indica stabilità, valori superiori indicano espansione e valori inferiori indicano contrazione. Il 4 dicembre 2026 la stampa di settore ha riportato che l’indice complessivo di novembre era sceso a 43,0 da 43,6 in ottobre, con il calo più marcato nell’edilizia residenziale, a 33,6. L’ONS misura separatamente il volume effettivo della produzione del settore.
@@ -123,3 +125,6 @@ L’ONS ha pubblicato i dati di settembre e del terzo trimestre 2026 il 12 novem
 ## Cita questa pagina
 
 Mimirwiki. "PMI delle costruzioni del Regno Unito." Versione c35c26ef, 2026-12-06. https://mimirwiki.com/it/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/uk-construction-pmi](https://mimirwiki.com/it/wiki/uk-construction-pmi)

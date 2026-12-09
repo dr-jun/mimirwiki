@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/salesforce](https://mimirwiki.com/ru/wiki/salesforce)
+
 # Salesforce
 
 > Salesforce, Inc. (NYSE: CRM) – американский разработчик облачного ПО для управления взаимоотношениями с клиентами (CRM), аналитики, совместной работы и создания ИИ-агентов. Среди её продуктов – Agentforce, Slack, Tableau и Informatica. Выручка за II квартал 2027 финансового года, завершившийся 31 июля 2026 года, составила 11,3 млрд долларов США. 30 ноября 2026 года на AWS re:Invent компания объявила о новых интеграциях с AWS для работы с данными и ИИ.
@@ -123,3 +125,6 @@ Salesforce разрабатывает корпоративное облачно�
 ## Цитировать эту страницу
 
 Mimirwiki. "Salesforce." Версия 9bb91065, 2026-11-30. https://mimirwiki.com/ru/wiki/salesforce
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/salesforce](https://mimirwiki.com/ru/wiki/salesforce)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/voyager-1](https://mimirwiki.com/ru/wiki/voyager-1)
+
 # Вояджер-1
 
 > «Вояджер-1» это космический зонд NASA, запущенный в 1977 году, который исследовал Юпитер и Сатурн и вошел в межзвездное пространство в августе 2012 года. 2026-11-18 в 10:16:07 UTC он стал первым созданным человеком объектом, достигшим расстояния в один световой день от Земли (примерно 16,1 миллиарда миль, или 25,9 миллиарда километров). NASA подтвердило это 2026-11-19 по несущему сигналу и расчетам траектории.
@@ -129,3 +131,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Вояджер-1." Версия e6fa9b31, 2026-11-25. https://mimirwiki.com/ru/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/voyager-1](https://mimirwiki.com/ru/wiki/voyager-1)

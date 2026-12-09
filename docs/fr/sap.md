@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/sap](https://mimirwiki.com/fr/wiki/sap)
+
 # SAP
 
 > Fondée en 1972, SAP SE emploie plus de 110 000 personnes dans le monde. Son chiffre d’affaires total hors IFRS s’est élevé à 36,8 milliards d’euros pour l’exercice 2025. Au troisième trimestre 2026, son chiffre d’affaires trimestriel a dépassé pour la première fois 10 milliards d’euros, atteignant 10 270 millions d’euros, dont 6 668 millions dans le cloud. Le carnet de commandes cloud à court terme s’établissait à 24,144 milliards d’euros. Au 29 novembre 2026, le formulaire 6-K déposé auprès de la SEC et les publications du troisième trimestre rendent compte de la transition vers le cloud et du programme de rachat d’actions de 10 milliards d’euros.
@@ -131,3 +133,6 @@ Non. Au 29 novembre 2026, les formulaires 6-K transmis par SAP SE à la SEC et s
 ## Citer cette page
 
 Mimirwiki. "SAP." Version b3618c20, 2026-11-29. https://mimirwiki.com/fr/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/sap](https://mimirwiki.com/fr/wiki/sap)

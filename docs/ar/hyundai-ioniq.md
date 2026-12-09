@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/hyundai-ioniq
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/hyundai-ioniq](https://mimirwiki.com/ar/wiki/hyundai-ioniq)
+
 # هيونداي IONIQ
 
 > تشمل هيونداي IONIQ طرازات عالمية تعمل بالبطاريات، منها كروس أوفر IONIQ 5 وسيدان IONIQ 6 الانسيابية وSUV IONIQ 9 ذات الصفوف الثلاثة، إلى جانب طرازات إقليمية مثل هاتشباك IONIQ 3 المدمج Aero Hatch الموجّه للسوق الأوروبية، الذي قُدّم في أبريل 2026 على بنية E-GMP بجهد 400 فولت. وفي معرض قوانغتشو للسيارات 2026 في 27 نوفمبر 2026، كشفت هيونداي عن خارطة طريق IONIQ في الصين، بما في ذلك MERCURY Concept وEARTH Concept والمركبة الكهربائية ذات المدى الممتد IONIQ V (EREV).
@@ -124,3 +126,6 @@ IONIQ 3 هاتشباك Aero Hatch مدمج كهربائي بالكامل مبن�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "هيونداي IONIQ." الإصدار a4c2e575, 2026-11-29. https://mimirwiki.com/ar/wiki/hyundai-ioniq
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/hyundai-ioniq](https://mimirwiki.com/ar/wiki/hyundai-ioniq)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/section-301-trade-act](https://mimirwiki.com/pt/wiki/section-301-trade-act)
+
 # Seção 301 da Lei de Comércio de 1974 (Section 301 of the Trade Act of 1974)
 
 > A Seção 301 da Lei de Comércio de 1974 dá ao USTR poderes para investigar práticas comerciais estrangeiras não razoáveis que restrinjam o comércio dos EUA e para propor tarifas de resposta. Em 25 de novembro de 2026, o USTR emitiu determinações afirmativas e propôs tarifas para 14 parceiros comerciais por excesso de capacidade manufatureira, com comentários abertos até 5 de janeiro de 2027 e audiências a partir de 25 de janeiro de 2027.
@@ -119,3 +121,6 @@ Comentários por escrito e pedidos de participação como depoente devem ser apr
 ## Citar esta página
 
 Mimirwiki. "Seção 301 da Lei de Comércio de 1974 (Section 301 of the Trade Act of 1974)." Versão ae214065, 2026-11-27. https://mimirwiki.com/pt/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/section-301-trade-act](https://mimirwiki.com/pt/wiki/section-301-trade-act)

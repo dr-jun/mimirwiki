@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-mother-fund](https://mimirwiki.com/ja/wiki/korea-mother-fund)
+
 # 韓国母胎ファンド
 
 > 韓国母胎ファンド（Korea Mother Fund）は、2005年7月15日に設立された韓国政府の支援によるベンチャーキャピタル向けファンド・オブ・ファンズで、韓国ベンチャー投資株式会社が運用する。政府各省庁からの公的資金を原資に、中小企業やスタートアップに資金を供給する民間ベンチャーファンドに有限責任組合員として出資する。
@@ -125,3 +127,6 @@ KVICが挙げる有限責任組合員には、中小ベンチャー企業部（M
 ## このページを引用する
 
 Mimirwiki. "韓国母胎ファンド." 版 bd3fe7d8, 2026-12-07. https://mimirwiki.com/ja/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-mother-fund](https://mimirwiki.com/ja/wiki/korea-mother-fund)

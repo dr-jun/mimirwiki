@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qps-sar
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/qps-sar](https://mimirwiki.com/hi/wiki/qps-sar)
+
 # QPS-SAR
 
 > QPS-SAR उपग्रह 3.6 मीटर के पेटेंटयुक्त, हल्के, खुलने योग्य परवलयिक एंटीना और 9.6 गीगाहर्ट्ज़ X-बैंड रडार से दिन-रात बादलों के पार पृथ्वी का अवलोकन करते हैं। स्पॉटलाइट मोड में इनका विभेदन 0.46 मीटर तक है। 2026 में QPS-SAR-20 और QPS-SAR-19 सहित हालिया प्रक्षेपणों के बाद iQPS का लक्ष्य मई 2028 तक 24 उपग्रह तैनात करना और 2030 तक समूह का और विस्तार करना है, ताकि औसतन हर 10 मिनट में लगभग वास्तविक समय का अवलोकन उपलब्ध हो सके।
@@ -121,3 +123,6 @@ iQPS के उत्पाद विनिर्देशों के अन�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "QPS-SAR." संस्करण 6138ee0a, 2026-11-29. https://mimirwiki.com/hi/wiki/qps-sar
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/qps-sar](https://mimirwiki.com/hi/wiki/qps-sar)

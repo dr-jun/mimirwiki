@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/retrieval-augmented-generation](https://mimirwiki.com/ru/wiki/retrieval-augmented-generation)
+
 # Генерация с дополнением на основе поиска (RAG)
 
 > RAG сочетает поиск во внешних источниках с генеративной языковой моделью, чтобы ответы опирались на актуальные или специализированные сведения. В мае 2020 года Льюис и соавторы предложили сочетать поиск по плотным векторам (DPR) с предобученной моделью преобразования последовательностей. Позже появились RAG с добавлением найденных фрагментов в контекст без дообучения, Self-RAG с самопроверкой и GraphRAG. В Azure AI Search и AWS Bedrock релевантность найденных материалов и соответствие ответа этим материалам оценивают отдельно.
@@ -120,3 +122,6 @@ In-Context RAG добавляет найденный текст непосред
 ## Цитировать эту страницу
 
 Mimirwiki. "Генерация с дополнением на основе поиска (RAG)." Версия 6c957a0f, 2026-12-04. https://mimirwiki.com/ru/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/retrieval-augmented-generation](https://mimirwiki.com/ru/wiki/retrieval-augmented-generation)

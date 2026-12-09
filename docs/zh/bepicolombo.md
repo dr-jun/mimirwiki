@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/bepicolombo](https://mimirwiki.com/zh/wiki/bepicolombo)
+
 # BepiColombo
 
 > BepiColombo是ESA与JAXA联合任务，在经历八年巡航后于2026-11-21 UTC进入水星轨道。ESA的MPO研究水星本体，JAXA的Mio研究水星磁层。尽管入轨期间推进器提前关机，两颗轨道器目前状态良好，Mio的分离仍定于2026-12-10 JST。
@@ -110,3 +112,6 @@ JAXA ISAS于2026年11月26日宣布，Mio的分离仍按计划定于2026年12月
 ## 引用本页
 
 Mimirwiki. "BepiColombo." 版本 5a7979af, 2026-11-26. https://mimirwiki.com/zh/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/bepicolombo](https://mimirwiki.com/zh/wiki/bepicolombo)

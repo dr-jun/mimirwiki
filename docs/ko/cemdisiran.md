@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cemdisiran](https://mimirwiki.com/ko/wiki/cemdisiran)
+
 # 셈디시란 (Cemdisiran, 상품명 리브세이스/Livsayis)
 
 > 2026년 11월 18일 미국 식품의약국(FDA)은 우선 심사(Priority Review)를 거쳐 항아세틸콜린 수용체(AChR) 항체 양성 성인 전신 중증근무력증(gMG) 환자의 치료제로 리브세이스(셈디시란, NDA 221251)를 승인했다. 이는 중증근무력증 분야에서 최초로 승인된 siRNA 치료제이자 앨나일람의 RNAi 플랫폼에서 유래해 FDA 승인을 받은 일곱 번째 신약이다. 3상 NIMBLE 임상시험(NCT05070858)에서 12주 간격 셈디시란 600mg 단독요법은 24주 차 중증근무력증 일상생활 수행능력(MG-ADL) 총점을 위약 대비 2.3점 유의하게 개선(p = 0.0005)했다. 말단 보체 억제에 따른 수막구균(Neisseria meningitidis) 감염 위험 때문에 돌출 주의문(Boxed Warning)이 부착되어 있으며 제한적 유통 프로그램인 Livsayis REMS를 통해서만 조제된다.
@@ -139,3 +141,6 @@ NIMBLE 시험은 증상이 있는 성인 gMG 환자를 모집하여(총 288명 �
 ## 이 문서 인용하기
 
 Mimirwiki. "셈디시란 (Cemdisiran, 상품명 리브세이스/Livsayis)." 버전 5bf05adb, 2026-11-25. https://mimirwiki.com/ko/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cemdisiran](https://mimirwiki.com/ko/wiki/cemdisiran)

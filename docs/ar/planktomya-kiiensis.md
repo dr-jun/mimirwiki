@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/planktomya-kiiensis](https://mimirwiki.com/ar/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis
 
 > Planktomya kiiensis (كيينو-كوهازيغاي) نوع من المحارات الصغيرة المتعايشة، اكتُشف في المسطحات المدية بشبه جزيرة كي باليابان، ووصفه باحثو جامعة كيوتو رسميًا في عام 2026. وباستخدام تحليلات الحمض النووي الميتوكوندري COI والنووي ITS، وتحليل الصدفة وتحديد عائل ديدان الفول البحرية، فصل الفريق هذا النوع بوصفه نوعًا خفيًا مستقلًا عن مجموعة Planktomya amamiensis.
@@ -116,3 +118,6 @@ Planktomya kiiensis (الاسم الياباني الشائع: كيينو-كوه
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Planktomya kiiensis." الإصدار b1b79064, 2026-11-28. https://mimirwiki.com/ar/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/planktomya-kiiensis](https://mimirwiki.com/ar/wiki/planktomya-kiiensis)

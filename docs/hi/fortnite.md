@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/fortnite](https://mimirwiki.com/hi/wiki/fortnite)
+
 # Fortnite
 
 > Epic Games का Fortnite किले बनाने वाले सहकारी गेम से विकसित होकर Battle Royale और Zero Build जैसे मोड वाला एक व्यापक रचनाकार मंच बन गया। इसके रचना उपकरणों में Fortnite Creative, Unreal Editor for Fortnite (UEFN) और Verse प्रोग्रामिंग भाषा शामिल हैं। चैप्टर के समापन आयोजन गेम में तय बदलावों का हिस्सा हैं और इनका अर्थ सेवा का स्थायी बंद होना नहीं है। सर्वर की मौजूदा उपलब्धता Epic Games Public Status पर देखी जा सकती है।
@@ -112,3 +114,6 @@ Fortnite Creative गेम के भीतर का सैंडबॉक्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Fortnite." संस्करण e0ec004a, 2026-11-30. https://mimirwiki.com/hi/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/fortnite](https://mimirwiki.com/hi/wiki/fortnite)

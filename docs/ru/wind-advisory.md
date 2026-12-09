@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/wind-advisory](https://mimirwiki.com/ru/wiki/wind-advisory)
+
 # Wind Advisory (предупреждение о сильном ветре)
 
 > Wind Advisory («Примите меры!») предупреждает о сильном ветре, который может затруднить вождение высоких транспортных средств и разносить незакрепленные предметы на улице. High Wind Warning относится к более сильному, потенциально разрушительному ветру (обычно устойчивый ветер от 40 миль в час или порывы от 58 миль в час и выше).
@@ -109,3 +111,6 @@ NWS рекомендует закрепить небольшие или неза
 ## Цитировать эту страницу
 
 Mimirwiki. "Wind Advisory (предупреждение о сильном ветре)." Версия 1ca7ff4c, 2026-11-25. https://mimirwiki.com/ru/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/wind-advisory](https://mimirwiki.com/ru/wiki/wind-advisory)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/sec-football-championship-game](https://mimirwiki.com/zh/wiki/sec-football-championship-game)
+
 # 东南联盟大学橄榄球冠军赛
 
 > 东南联盟大学橄榄球冠军赛于1992年至2026年每年举办。2026年11月9日，随着大学橄榄球季后赛（CFP）扩至24支球队，东南联盟宣布第35届为最后一届。12月5日，排名第一的佐治亚大学队在亚特兰大的梅赛德斯-奔驰体育场击败排名第三的得克萨斯大学队，连续第三次夺得联盟冠军。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "东南联盟大学橄榄球冠军赛." 版本 92738e1c, 2026-12-06. https://mimirwiki.com/zh/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/sec-football-championship-game](https://mimirwiki.com/zh/wiki/sec-football-championship-game)

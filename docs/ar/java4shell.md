@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/java4shell](https://mimirwiki.com/ar/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > أبلغ كوانغ لونغ (Quang Luong) من Calif.io وألبرت يانغ (Albert Yang) شركة أوراكل بالثغرة. حلّلها لونغ بأسلوب «الاختراق الهجين» بمساعدة الذكاء الاصطناعي. حصلت على 9.2 وفق CVSS v4.0 (حرجة) و8.1 وفق CVSS v3.1 (عالية). يؤدي خطأ في حساب الطول أثناء فك ترميز Base64 إلى كتابة بيانات خارج حدود المخزن المؤقت. تتأثر إصدارات OpenJDK وOracle Java SE ‏17 بدءًا من 17.0.6، و21 و25 و27، إضافة إلى Oracle GraalVM ‏8u511b33-perf، على معالجات Intel Ice Lake وAMD Zen 4 وما تلاهما. أُصلحت الثغرة في OpenJDK ‏17.0.21.0.3 و21.0.13.0.3 و25.0.5.0.3 و27.0.1.0.3.
@@ -136,3 +138,6 @@ Java4Shell ‏(CVE-2026-114938) ثغرة حرجة من نوع تجاوز سعة 
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." الإصدار 2e70f14c, 2026-11-24. https://mimirwiki.com/ar/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/java4shell](https://mimirwiki.com/ar/wiki/java4shell)

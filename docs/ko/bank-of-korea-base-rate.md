@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ko/wiki/bank-of-korea-base-rate)
+
 # 한국은행 기준금리 (Bank of Korea Base Rate)
 
 > 한국은행 기준금리는 금융통화위원회가 결정하는 대한민국의 정책금리로, 2026년 11월 26일 목표치(2.0%)를 웃도는 2.8% 물가 상승률과 반도체 수출 중심의 강한 성장세 속에 연 3.00%에서 3.25%로 0.25%포인트 인상됐다.
@@ -111,3 +113,6 @@ MBC 뉴스 보도에 따르면 금융통화위원 7명 가운데 2명은 기준�
 ## 이 문서 인용하기
 
 Mimirwiki. "한국은행 기준금리 (Bank of Korea Base Rate)." 버전 a8f85abe, 2026-11-26. https://mimirwiki.com/ko/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/bank-of-korea-base-rate](https://mimirwiki.com/ko/wiki/bank-of-korea-base-rate)

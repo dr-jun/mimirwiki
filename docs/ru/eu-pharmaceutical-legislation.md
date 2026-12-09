@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ru/wiki/eu-pharmaceutical-legislation)
+
 # Пакет законодательных актов ЕС о лекарственных средствах (2026)
 
 > Пакет законодательных актов ЕС о лекарственных средствах, включающий Регламент (ЕС) 2026/2648 и Директиву (ЕС) 2026/2649, опубликован в «Официальном журнале Европейского союза» 3 декабря 2026 года. Это крупнейшая за более чем два десятилетия реформа законодательства ЕС о лекарственных препаратах для медицинского применения. Пакет вступает в силу 23 декабря 2026 года. Основные положения начинают применяться в декабре 2028 года после 24-месячного переходного периода. Даты начала применения отдельных положений Европейское агентство по лекарственным средствам (EMA) уточнило 4 декабря 2026 года.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Пакет законодательных актов ЕС о лекарственных средствах (2026)." Версия 3be9bb05, 2026-12-05. https://mimirwiki.com/ru/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ru/wiki/eu-pharmaceutical-legislation)

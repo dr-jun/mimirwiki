@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nano-banana-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nano-banana-3](https://mimirwiki.com/ar/wiki/nano-banana-3)
+
 # Nano Banana 3
 
 > أصدرت غوغل ديب مايند نموذج Nano Banana 3 في 8 ديسمبر 2026 لتحديث مجموعة نماذج الصور في Gemini. يتيح النموذج عزل العناصر بحسب مواضعها، وفصل الصور المسطحة إلى طبقات قابلة للتحرير للخلفية والعناصر والنص، وتغيير الألوان بدقة باستخدام رموز الألوان السداسية العشرية، وتصدير الصور بخلفيات شفافة، وإخراج ملفات SVG بنص قابل للتحرير مباشرة، ورفع دقة الصور حتى 8K. أُتيح في الوقت نفسه عبر تطبيق Gemini وGoogle AI Studio وواجهة Gemini API وGoogle Flow وبحث غوغل وGoogle Workspace ‏(Google Pics وDrive وSlides)، وأدوات خارجية منها Adobe وFigma. وتتضمن الصور المولّدة علامات SynthID المائية وبيانات اعتماد المحتوى وفق معيار C2PA.
@@ -118,3 +120,6 @@ Nano Banana 3 هو نموذج ذكاء اصطناعي من غوغل ديب ما�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Nano Banana 3." الإصدار 870c734a, 2026-12-09. https://mimirwiki.com/ar/wiki/nano-banana-3
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nano-banana-3](https://mimirwiki.com/ar/wiki/nano-banana-3)

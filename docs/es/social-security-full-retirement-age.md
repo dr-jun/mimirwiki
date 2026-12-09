@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/social-security-full-retirement-age](https://mimirwiki.com/es/wiki/social-security-full-retirement-age)
+
 # Edad de Jubilación Plena del Seguro Social (Social Security Full Retirement Age)
 
 > Según la ley federal del Seguro Social (42 U.S.C. §416 y 20 CFR §404.409), la Edad de Jubilación Plena aumentó gradualmente de 65 años para las personas nacidas antes de 1938 a 67 años para las nacidas en 1960 o después. Solicitar a partir de los 62 años reduce de forma permanente el beneficio mensual, mientras que retrasar la solicitud más allá de la FRA aumenta el beneficio hasta los 70 años. El 20 de noviembre de 2026 se promulgó la Ley Claiming Age Clarity (Claiming Age Clarity Act, H.R. 5284), que ordena a la Administración del Seguro Social (SSA) sustituir en sus materiales el término 'full retirement age' por 'standard monthly benefit age', sin modificar las edades legales de beneficio.
@@ -119,3 +121,6 @@ Según la Sección 2 de H.R. 5284, el Comisionado del Seguro Social debe aplicar
 ## Citar esta página
 
 Mimirwiki. "Edad de Jubilación Plena del Seguro Social (Social Security Full Retirement Age)." Versión eb7cbe9b, 2026-11-29. https://mimirwiki.com/es/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/social-security-full-retirement-age](https://mimirwiki.com/es/wiki/social-security-full-retirement-age)

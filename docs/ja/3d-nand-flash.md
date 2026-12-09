@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/3d-nand-flash](https://mimirwiki.com/ja/wiki/3d-nand-flash)
+
 # 3D NANDフラッシュメモリ
 
 > 3D NANDフラッシュは、メモリセルを垂直方向に積層して単位面積当たりの記憶密度を高める不揮発性メモリ技術である。商用製品にはSK hynixの321層QLCクライアント向けSSD（1 TB、2 TB）があり、ISSCC 2027の事前プログラムにはSK hynixの375層、サムスン電子の5XX層、Solidigmの240層PLCに関する研究論文が掲載されている。
@@ -122,3 +124,6 @@ SLCキャッシュは、多ビットNANDフラッシュを搭載するドライ�
 ## このページを引用する
 
 Mimirwiki. "3D NANDフラッシュメモリ." 版 359aafa2, 2026-11-30. https://mimirwiki.com/ja/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/3d-nand-flash](https://mimirwiki.com/ja/wiki/3d-nand-flash)

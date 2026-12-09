@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ko/wiki/doosan-enerbility-gas-turbines)
+
 # 두산에너빌리티 발전용 가스터빈
 
 > 두산에너빌리티 발전용 가스터빈은 창원에서 제작되는 5MW~380MW급 발전 설비 제품군으로, 270MW H급(DGT6-300H S1)과 380MW H+급(DGT6-300H S2)이 주력이다. 단독 발전과 복합화력발전에 쓰이며, 2026년 한국남부발전·미국 데이터센터 수주와 10월 6일 SpaceXAI용 380MW 기체 출하가 발표됐다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "두산에너빌리티 발전용 가스터빈." 버전 ca1e125e, 2026-11-30. https://mimirwiki.com/ko/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/ko/wiki/doosan-enerbility-gas-turbines)

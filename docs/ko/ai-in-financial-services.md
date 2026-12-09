@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ai-in-financial-services](https://mimirwiki.com/ko/wiki/ai-in-financial-services)
+
 # 금융서비스의 인공지능 (AI in Financial Services)
 
 > 금융서비스의 인공지능은 금융기관이 운영·IT·의사결정에 머신러닝과 생성형 AI를 활용하는 방식과 그에 따른 시장 전체의 위험을 뜻한다. 2026년 10월 영국 금융사 응답자의 86%가 AI를 사용 중이며, 11월 26일 영란은행은 AI 관련 차입과 공통 기술 의존이 시스템 충격을 증폭할 수 있다고 경고했다.
@@ -117,3 +119,6 @@ AI 기업의 미래 수익 기대 변동과 심화되는 AI 관련 금융 상호
 ## 이 문서 인용하기
 
 Mimirwiki. "금융서비스의 인공지능 (AI in Financial Services)." 버전 af681de4, 2026-11-27. https://mimirwiki.com/ko/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ai-in-financial-services](https://mimirwiki.com/ko/wiki/ai-in-financial-services)

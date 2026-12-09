@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-government-rd-budget](https://mimirwiki.com/de/wiki/korea-government-rd-budget)
+
 # Staatlicher FuE-Haushalt Südkoreas
 
 > Der staatliche FuE-Haushalt Südkoreas legt jedes Jahr die öffentlichen Mittel für Forschung und Entwicklung über alle Ministerien hinweg fest. Am 2. Dezember 2026 bewilligte die Nationalversammlung für 2027 insgesamt 39,4 Billionen Won, 11,0 % mehr als 2026. Davon entfielen 33,7 Billionen Won auf große und 5,7 Billionen Won auf allgemeine FuE-Programme. Der gesonderte Haushalt des Ministeriums für Wissenschaft und IKT belief sich auf 29,73 Billionen Won.
@@ -124,3 +126,6 @@ Der Beratungsausschuss des Präsidialen Beirats für Wissenschaft und Technologi
 ## Diese Seite zitieren
 
 Mimirwiki. "Staatlicher FuE-Haushalt Südkoreas." Version f2fb134c, 2026-12-03. https://mimirwiki.com/de/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-government-rd-budget](https://mimirwiki.com/de/wiki/korea-government-rd-budget)

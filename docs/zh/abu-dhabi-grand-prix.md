@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/zh/wiki/abu-dhabi-grand-prix)
+
 # 阿布扎比大奖赛
 
 > 阿布扎比大奖赛是一级方程式世界锦标赛的一站，在阿联酋阿布扎比亚斯岛的亚斯码头赛道举行。首届赛事于2009年作为当季收官站举行。赛道单圈长5.281公里，正赛共58圈，总里程306.188公里。2026年一级方程式阿提哈德航空阿布扎比大奖赛于12月4日至6日举行，排位赛和58圈正赛分别安排在12月5日和6日。
@@ -113,3 +115,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "阿布扎比大奖赛." 版本 d9007137, 2026-12-05. https://mimirwiki.com/zh/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/zh/wiki/abu-dhabi-grand-prix)

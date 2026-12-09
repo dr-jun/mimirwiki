@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/credit-default-swap](https://mimirwiki.com/ja/wiki/credit-default-swap)
+
 # クレジット・デフォルト・スワップ（CDS）
 
 > クレジット・デフォルト・スワップ（CDS）は、買い手がスプレッドで示されるプレミアムを定期的に支払い、参照先の債務者に債務不履行や債務再編など所定の信用事由が生じた場合に売り手から決済を受ける契約である。市場データの把握と取引後の契約管理には、ISDA、BIS、DTCCの取引情報ウェアハウスが関わる。ロイターが2026年12月4日に報じたオラクルの5年物CDSのように、スプレッドの拡大は市場が認識する信用リスクの上昇を示す。スプレッドには流動性や回収率の想定も反映されるため、デフォルト確率を直接示す指標ではない。
@@ -117,3 +119,6 @@ CDSは店頭取引であるため、契約の満期、観測時刻、数値が�
 ## このページを引用する
 
 Mimirwiki. "クレジット・デフォルト・スワップ（CDS）." 版 1d86fd11, 2026-12-05. https://mimirwiki.com/ja/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/credit-default-swap](https://mimirwiki.com/ja/wiki/credit-default-swap)

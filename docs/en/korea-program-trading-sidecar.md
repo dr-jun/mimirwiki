@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-program-trading-sidecar](https://mimirwiki.com/wiki/korea-program-trading-sidecar)
+
 # Korea Exchange Program-Trading Sidecar
 
 > The Korea Exchange (KRX) sidecar temporarily suspends the effectiveness of program-trading buy or sell quotes in the cash equity market for five minutes when index futures move sharply. On KOSPI, a sidecar triggers when KOSPI 200 futures rise or fall at least 5% for one minute; on KOSDAQ, it triggers when KOSDAQ 150 futures move at least 6% and the KOSDAQ 150 spot index moves at least 3% simultaneously for one minute. On December 4, 2026, sell sidecars were triggered on both KOSDAQ and KOSPI.
@@ -121,3 +123,6 @@ A sidecar only pauses program-trading quotes for five minutes to curb futures-dr
 ## Cite this page
 
 Mimirwiki. "Korea Exchange Program-Trading Sidecar." Version 5da56c39, 2026-12-05. https://mimirwiki.com/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-program-trading-sidecar](https://mimirwiki.com/wiki/korea-program-trading-sidecar)

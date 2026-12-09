@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/grok-bot](https://mimirwiki.com/es/wiki/grok-bot)
+
 # Grok Bot
 
 > En Grok Bot 1.4.0 (publicado el 30 de noviembre de 2026), Grok incorporó activadores por eventos y filtros para que las rutinas puedan iniciarse de inmediato cuando llega un correo, un mensaje de Slack, una actualización de GitHub o un webhook, en lugar de consultar según un horario fijo. La versión 1.6.0 siguió el 1 de diciembre de 2026 con ajustes en rutinas y llamadas de voz, mientras que la cobertura mediática señaló que los activadores por eventos se desplegaron por etapas comenzando con el 10% de los usuarios. La documentación oficial detalla los activadores compatibles por aplicación y advierte que los mensajes directos de Slack no pueden activar ejecuciones instantáneas y usan comprobaciones por intervalos. Aún no se confirman la finalización total del despliegue ni la disponibilidad por plan.
@@ -124,3 +126,6 @@ La cobertura mediática del 1 de diciembre de 2026 informó que los activadores 
 ## Citar esta página
 
 Mimirwiki. "Grok Bot." Versión dee2658e, 2026-12-02. https://mimirwiki.com/es/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/grok-bot](https://mimirwiki.com/es/wiki/grok-bot)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ja/wiki/korea-statutory-retirement-age)
+
 # 韓国の法定定年
 
 > 韓国の法定定年は、高齢者雇用法第19条により現行では60歳以上である。2026年12月3日に提出された議案第2223544号は、2028年から2037年まで原則として再雇用を義務付け、2029年から2037年にかけて定年を段階的に65歳へ引き上げるもので、今後の国会審議に付される。
@@ -131,3 +133,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の法定定年." 版 f75394e8, 2026-12-04. https://mimirwiki.com/ja/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-statutory-retirement-age](https://mimirwiki.com/ja/wiki/korea-statutory-retirement-age)

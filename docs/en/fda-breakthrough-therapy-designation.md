@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/wiki/fda-breakthrough-therapy-designation)
+
 # FDA Breakthrough Therapy Designation
 
 > FDA Breakthrough Therapy Designation is a U.S. regulatory program created under FDASIA Section 902 in 2012 to expedite the development and review of investigational drugs for serious or life-threatening conditions. Qualifying requires preliminary clinical evidence suggesting substantial improvement over available therapy on a clinically significant endpoint. Designation provides intensive FDA guidance and senior-level involvement, while remaining separate from final marketing approval.
@@ -125,3 +127,6 @@ On December 2, 2026, Targeted Oncology reported that the FDA granted the designa
 ## Cite this page
 
 Mimirwiki. "FDA Breakthrough Therapy Designation." Version 20dfe963, 2026-12-03. https://mimirwiki.com/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/wiki/fda-breakthrough-therapy-designation)

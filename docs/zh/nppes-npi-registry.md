@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nppes-npi-registry
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nppes-npi-registry](https://mimirwiki.com/zh/wiki/nppes-npi-registry)
+
 # NPPES 与国家医疗服务提供者标识符（NPI）
 
 > NPPES 是美国医疗保险和医疗补助服务中心（CMS）用于分配国家医疗服务提供者标识符（NPI）的系统，NPI 是遵循 HIPAA 标准的 10 位医疗服务提供者标识符。其公开数据可在 NPI 注册库中搜索、通过只读 API 查询，或以月度和周度文件形式下载。拥有 NPI 并不代表医疗服务提供者的执业执照或资质已获确认。
@@ -191,3 +193,6 @@ CMS 说明 NPI 注册库每日更新，API 也每天从 NPPES 获取数据。可
 ## 引用本页
 
 Mimirwiki. "NPPES 与国家医疗服务提供者标识符（NPI）." 版本 11f358bf, 2026-11-24. https://mimirwiki.com/zh/wiki/nppes-npi-registry
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nppes-npi-registry](https://mimirwiki.com/zh/wiki/nppes-npi-registry)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/environmental-lead-monitoring](https://mimirwiki.com/ru/wiki/environmental-lead-monitoring)
+
 # Мониторинг содержания свинца в окружающей среде
 
 > Мониторинг свинца в окружающей среде измеряет его концентрацию в воздухе, почве, пыли и воде с помощью непрерывных мониторов и лабораторных проб, чтобы отслеживать внешнее загрязнение и определять меры общественного здравоохранения. В США стандарты EPA для воздуха устанавливают предел 0,15 мкг/м³ как среднее за 3 месяца, а CDC использует референтное значение 3,5 мкг/дл для индивидуального клинического анализа крови.
@@ -123,3 +125,6 @@ CDC использует референтное значение содержа�
 ## Цитировать эту страницу
 
 Mimirwiki. "Мониторинг содержания свинца в окружающей среде." Версия 7d78f838, 2026-11-26. https://mimirwiki.com/ru/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/environmental-lead-monitoring](https://mimirwiki.com/ru/wiki/environmental-lead-monitoring)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/airbus
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/airbus](https://mimirwiki.com/wiki/airbus)
+
 # Airbus
 
 > Airbus SE is a European aerospace manufacturer headquartered in Toulouse, France, operating Commercial Aircraft, Helicopters, and Defence and Space divisions. As of September 30, 2026, Airbus delivered 547 commercial aircraft in the first nine months of 2026, recorded 1,105 net orders, held a backlog of 9,310 aircraft, and maintained its full-year 2026 target of around 870 commercial deliveries.
@@ -126,3 +128,6 @@ Airbus operates ten A320 Family Final Assembly Lines worldwide: four in Hamburg,
 ## Cite this page
 
 Mimirwiki. "Airbus." Version 1dd48036, 2026-12-03. https://mimirwiki.com/wiki/airbus
+---
+
+Canonical page: [https://mimirwiki.com/wiki/airbus](https://mimirwiki.com/wiki/airbus)

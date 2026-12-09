@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/form-10-k](https://mimirwiki.com/it/wiki/form-10-k)
+
 # Modulo 10-K
 
 > Il modulo 10-K è la relazione annuale ufficiale che le società pubbliche statunitensi soggette all'obbligo di informativa devono depositare ai sensi del 17 CFR §249.310 e delle norme di attuazione del Securities Exchange Act, §240.13a-1 e §240.15d-1. Illustra l'attività della società, i fattori di rischio, l'analisi della direzione (MD&A) e il bilancio annuale sottoposto a revisione contabile. I termini vigenti dalla chiusura dell'esercizio sono di 60 giorni per i soggetti di grandi dimensioni con obbligo di deposito accelerato, 75 per gli altri soggetti con obbligo di deposito accelerato e 90 per tutti gli altri soggetti registrati.
@@ -124,3 +126,6 @@ Il documento pubblicato nel Federal Register il 21 maggio 2026 è una proposta d
 ## Cita questa pagina
 
 Mimirwiki. "Modulo 10-K." Versione 4ea1c12a, 2026-12-04. https://mimirwiki.com/it/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/form-10-k](https://mimirwiki.com/it/wiki/form-10-k)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/h3-launch-vehicle](https://mimirwiki.com/ja/wiki/h3-launch-vehicle)
+
 # H3ロケット (H3 Launch Vehicle)
 
 > H3ロケットは、H-IIAおよびH-IIBの後継としてJAXAと三菱重工業（MHI）が共同開発した、二段式液体燃料の日本の基幹軌道ロケットである。2026年11月20日、JAXAとMHIは、LE-9 Type 1Aエンジンを搭載するH3-22について、2027年1月11日に予定されたフライト11から法的な打ち上げ事業者の責任をMHIへ移管することで合意した。
@@ -123,3 +125,6 @@ MHIはH3フライト11（H3-F11）を2027年1月11日の08:00〜10:00 JSTに、�
 ## このページを引用する
 
 Mimirwiki. "H3ロケット (H3 Launch Vehicle)." 版 7e20658d, 2026-11-27. https://mimirwiki.com/ja/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/h3-launch-vehicle](https://mimirwiki.com/ja/wiki/h3-launch-vehicle)

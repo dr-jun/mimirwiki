@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lablup-ai-go
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/lablup-ai-go](https://mimirwiki.com/pt/wiki/lablup-ai-go)
+
 # Lablup AI:GO
 
 > O Lablup AI:GO é um aplicativo de desktop local da empresa sul-coreana de infraestrutura de IA Lablup, que executa modelos de IA de pesos abertos e agentes autônomos diretamente em computadores pessoais, sem servidores de nuvem. Lançado como AI:GO 2.0 em 27 de novembro de 2026, introduz o Cowork, para operações de arquivos restritas a pastas e protegidas por um sandbox no nível do sistema operacional baseado no Microsoft Execution Containers (MXC), e fluxos de trabalho multiagente do Squad.
@@ -116,3 +118,6 @@ O AI:GO 2.0 (lançado em 27 de novembro de 2026) é o sucessor formal do Backend
 ## Citar esta página
 
 Mimirwiki. "Lablup AI:GO." Versão 4c7c394a, 2026-11-28. https://mimirwiki.com/pt/wiki/lablup-ai-go
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/lablup-ai-go](https://mimirwiki.com/pt/wiki/lablup-ai-go)

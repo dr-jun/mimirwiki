@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-quantum-act](https://mimirwiki.com/de/wiki/eu-quantum-act)
+
 # EU-Quantengesetz
 
 > Das EU-Quantengesetz ist ein am 25. November 2026 vorgelegter Gesetzgebungsvorschlag der Europäischen Kommission, der die europäische Quantenforschung bis 2030 in industrielle Produkte überführen soll. Er richtet die Quantum Europe Framework Initiative ein, koordiniert gemeinsame Forschungsinfrastrukturen und die Überwachung von Lieferketten, fördert die Einführung post-quantensicherer Kryptografie und schafft die Grundlagen für den Sovereign Tech Equity Fund.
@@ -125,3 +127,6 @@ Nein. Stand 26. November 2026 ist das EU-Quantengesetz ein Vorschlag der Europä
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Quantengesetz." Version 5cd3b48b, 2026-11-26. https://mimirwiki.com/de/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-quantum-act](https://mimirwiki.com/de/wiki/eu-quantum-act)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ru/wiki/nancy-grace-roman-space-telescope)
+
 # Космический телескоп имени Нэнси Грейс Роман
 
 > Обсерватория названа в честь доктора Нэнси Грейс Роман, первой руководительницы астрономических программ NASA. Её широкоугольная камера с 18 инфракрасными детекторами формата 4K × 4K предназначена для обзора обширных участков неба и получения 1,4 ТБ данных в сутки с открытым доступом. После запуска 30 августа 2026 года и наладки приборов NASA и Американский геофизический союз (AGU) запланировали показ первых снимков научного качества на 7 декабря 2026 года в 15:30 по восточному стандартному времени США (EST) на ежегодной конференции AGU в Сан-Франциско, до начала полноценной научной работы.
@@ -113,3 +115,6 @@ NASA и Американский геофизический союз запла�
 ## Цитировать эту страницу
 
 Mimirwiki. "Космический телескоп имени Нэнси Грейс Роман." Версия 4b1e01d7, 2026-12-07. https://mimirwiki.com/ru/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ru/wiki/nancy-grace-roman-space-telescope)

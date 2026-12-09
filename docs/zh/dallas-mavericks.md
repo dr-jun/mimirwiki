@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dallas-mavericks](https://mimirwiki.com/zh/wiki/dallas-mavericks)
+
 # 达拉斯独行侠
 
 > 达拉斯独行侠是NBA西部联盟球队，总部位于达拉斯（截至2026-11-25战绩为11胜7负）。2026-11-24，独行侠客场以120比101击败丹佛掘金，库珀·弗拉格贡献24分和12次助攻，连胜场次延长至四场，并在阿联酋NBA杯西部A组中以3胜0负位居前列。
@@ -130,3 +132,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "达拉斯独行侠." 版本 5821cce8, 2026-11-25. https://mimirwiki.com/zh/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dallas-mavericks](https://mimirwiki.com/zh/wiki/dallas-mavericks)

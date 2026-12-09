@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dun-aonghasa-quasar](https://mimirwiki.com/zh/wiki/dun-aonghasa-quasar)
+
 # Dún Aonghasa 类星体
 
 > Dún Aonghasa 类星体（EUCL J150452.291+625224.39，简称 J1504+6252）是首个经光谱确认红移超过 z = 8 的类星体，于 2026 年 11 月由 ESA 欧几里得望远镜发现，并由凯克、LBT、HST 和 JWST 确认。其位于 z = 8.129（大爆炸后约 6.3 亿年），中心拥有一个估计质量约为 3.6 亿倍太阳质量的超大质量黑洞。
@@ -121,3 +123,6 @@ Dún Aonghasa 类星体（正式编号 EUCL J150452.291+625224.39，简称 J1504
 ## 引用本页
 
 Mimirwiki. "Dún Aonghasa 类星体." 版本 ccb8377f, 2026-12-01. https://mimirwiki.com/zh/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dun-aonghasa-quasar](https://mimirwiki.com/zh/wiki/dun-aonghasa-quasar)

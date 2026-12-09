@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/5g-standalone
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/5g-standalone](https://mimirwiki.com/ja/wiki/5g-standalone)
+
 # 5G Standalone (SA)
 
 > 5G非単独（NSA）が5G無線とLTEコアを組み合わせるのに対し、5G Standalone（SA）は基地局とコアネットワークの双方を5Gで動作させ、ネットワークスライシングや超低遅延サービスを可能にする。韓国では、KTに続き、LGユープラスが2026年11月30日、SKテレコムが2026年12月1日に全国規模の5G SAを開始する。
@@ -113,3 +115,6 @@ KTは2021年7月に5G SAを開始した。LGユープラスは2026年11月30日�
 ## このページを引用する
 
 Mimirwiki. "5G Standalone (SA)." 版 25b7a943, 2026-11-26. https://mimirwiki.com/ja/wiki/5g-standalone
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/5g-standalone](https://mimirwiki.com/ja/wiki/5g-standalone)

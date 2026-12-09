@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/pt/wiki/doosan-enerbility-gas-turbines)
+
 # Turbinas a gás da Doosan Enerbility
 
 > A Doosan Enerbility fabrica em Changwon, na Coreia do Sul, turbinas a gás de 5 a 380 MW para geração elétrica em ciclo simples e combinado. Os principais modelos são a DGT6-300H S1 de 270 MW (classe H) e a DGT6-300H S2 de 380 MW (classe H+). Em 2026, a KOSPO e clientes de centros de dados nos Estados Unidos encomendaram o modelo de 380 MW. Uma unidade foi enviada à SpaceXAI em 6 de outubro de 2026.
@@ -126,3 +128,6 @@ Em 11 de fevereiro de 2026, a Doosan Enerbility assinou um contrato com a Korea 
 ## Citar esta página
 
 Mimirwiki. "Turbinas a gás da Doosan Enerbility." Versão dfb3521d, 2026-11-30. https://mimirwiki.com/pt/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/pt/wiki/doosan-enerbility-gas-turbines)

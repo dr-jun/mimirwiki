@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/pydantic-pax
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/pydantic-pax](https://mimirwiki.com/ar/wiki/pydantic-pax)
+
 # بيدانتيك باكس (Pydantic Pax)
 
 > بيدانتيك باكس (pydantic-ai-pax) هو وكيل البرمجة الطرفي الرسمي المبني على حزمة Pydantic AI Harness SDK التجريبية، وأطلقه فريق Pydantic في 25 نوفمبر 2026. صُمم بهندسة معيارية تقوم على الإضافات أولاً، ويجمع بين حزمة قدرات Coder الافتراضية وأدوات مساحة عمل معزولة، مع دعم الوكلاء المخصصين لـ Pydantic AI وخوادم MCP وتتبّع Logfire وتبديل مزودي النماذج.
@@ -115,3 +117,6 @@ Pydantic AI Harness (pydantic-ai-harness) هي حزمة SDK تجريبية لق�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بيدانتيك باكس (Pydantic Pax)." الإصدار ca07246e, 2026-11-28. https://mimirwiki.com/ar/wiki/pydantic-pax
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/pydantic-pax](https://mimirwiki.com/ar/wiki/pydantic-pax)

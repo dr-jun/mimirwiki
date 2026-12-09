@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-quantum-act](https://mimirwiki.com/ru/wiki/eu-quantum-act)
+
 # Квантовый акт ЕС (EU Quantum Act)
 
 > Квантовый акт ЕС (EU Quantum Act) является законодательным предложением Европейской комиссии, представленным 25 ноября 2026 года, для превращения европейских квантовых исследований в промышленные продукты к 2030 году. Он учреждает Рамочную инициативу «Квантовая Европа», координирует общие исследовательские инфраструктуры и мониторинг цепочек поставок, продвигает внедрение постквантовой криптографии и закладывает основу для Фонда долевого финансирования технологического суверенитета (STEF).
@@ -125,3 +127,6 @@ Optics & Photonics News отметил, что ни предложение Кв�
 ## Цитировать эту страницу
 
 Mimirwiki. "Квантовый акт ЕС (EU Quantum Act)." Версия e3537920, 2026-11-26. https://mimirwiki.com/ru/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-quantum-act](https://mimirwiki.com/ru/wiki/eu-quantum-act)

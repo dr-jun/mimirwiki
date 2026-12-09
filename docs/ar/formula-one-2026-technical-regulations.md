@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/formula-one-2026-technical-regulations
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations)
+
 # اللوائح الفنية للفورمولا 1 لعام 2026
 
 > في تغيير متزامن غير معتاد للديناميكا الهوائية ووحدات الطاقة، استبدلت لوائح 2026 أنفاق فنتوري ذات التأثير الأرضي بأرضيات أكثر تسطحًا وناشرات هواء أكبر وعناصر ديناميكية هوائية نشطة قابلة للحركة. واعتمدت وحدات طاقة هجينة تتوزع قدرتها بالتقريب مناصفةً بين الطاقة الكهربائية والاحتراق الداخلي، وتعمل بوقود مستدام متقدم وبوضعي إعادة الشحن (Recharge) والتعزيز (Boost). واختُتم أول موسم بهذه اللوائح في جائزة أبوظبي الكبرى في 6 ديسمبر 2026، بعد اتفاق لجنة الفورمولا 1 في سبتمبر 2026 على تعديلات محددة لعام 2027.
@@ -114,3 +116,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اللوائح الفنية للفورمولا 1 لعام 2026." الإصدار acca14eb, 2026-12-07. https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations](https://mimirwiki.com/ar/wiki/formula-one-2026-technical-regulations)

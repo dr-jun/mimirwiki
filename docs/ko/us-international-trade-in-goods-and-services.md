@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ko/wiki/us-international-trade-in-goods-and-services)
+
 # 미국 상품·서비스 국제무역통계
 
 > 미국 상품·서비스 국제무역통계는 인구조사국의 상품 무역 자료와 경제분석국의 국제수지 조정·서비스 무역 통계를 결합한 월간 지표이다. 2026년 12월 8일 발표된 10월 통계에서 미국 무역적자는 1,203억 달러로 수정된 9월(1,045억 달러)보다 157억 달러 확대됐으며(수출 3,314억 달러, 수입 4,516억 달러), 상품수지 적자 1,503억 달러와 서비스수지 흑자 300억 달러로 구성됐다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 상품·서비스 국제무역통계." 버전 0f1361a2, 2026-12-08. https://mimirwiki.com/ko/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ko/wiki/us-international-trade-in-goods-and-services)

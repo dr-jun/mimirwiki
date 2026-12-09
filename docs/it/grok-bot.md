@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/grok-bot](https://mimirwiki.com/it/wiki/grok-bot)
+
 # Grok Bot
 
 > In Grok Bot 1.4.0 (rilasciato il 30 novembre 2026), Grok ha aggiunto trigger basati su eventi e filtri affinché le routine possano avviarsi subito all'arrivo di un'e-mail, un messaggio Slack, un aggiornamento GitHub o un webhook anziché eseguire controlli a orari fissi. La versione 1.6.0 è seguita il 1º dicembre 2026 con miglioramenti a routine e chiamate vocali, mentre la stampa ha riferito che i trigger basati su eventi sono stati distribuiti per fasi partendo dal 10% degli utenti. La documentazione ufficiale elenca i trigger supportati per le app e segnala che i messaggi diretti di Slack non attivano trigger istantanei ma usano verifiche periodiche. Il completamento del rollout e la disponibilità per piano restano non confermati.
@@ -124,3 +126,6 @@ Secondo quanto riportato dalla stampa il 1º dicembre 2026, i trigger basati su 
 ## Cita questa pagina
 
 Mimirwiki. "Grok Bot." Versione d467820b, 2026-12-02. https://mimirwiki.com/it/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/grok-bot](https://mimirwiki.com/it/wiki/grok-bot)

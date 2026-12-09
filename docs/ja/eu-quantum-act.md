@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-quantum-act](https://mimirwiki.com/ja/wiki/eu-quantum-act)
+
 # EU量子法
 
 > EU量子法は、2026年11月25日に提案された欧州委員会の立法案で、2030年までに欧州の量子研究を産業製品へと転換することを目指しています。量子欧州フレームワーク・イニシアチブを設立し、共有研究インフラとサプライチェーン監視を調整し、耐量子暗号の導入を推進するとともに、主権テクノロジー株式基金の基盤を整えます。
@@ -125,3 +127,6 @@ EU量子法（COM(2026) 965）は、2026年11月25日に欧州委員会が提案
 ## このページを引用する
 
 Mimirwiki. "EU量子法." 版 518e29ca, 2026-11-26. https://mimirwiki.com/ja/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-quantum-act](https://mimirwiki.com/ja/wiki/eu-quantum-act)

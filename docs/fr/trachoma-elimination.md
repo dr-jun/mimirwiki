@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/trachoma-elimination](https://mimirwiki.com/fr/wiki/trachoma-elimination)
+
 # Élimination du trachome en tant que problème de santé publique
 
 > Le trachome est la première cause infectieuse de cécité dans le monde, touchant environ 1,9 million de personnes atteintes de déficience visuelle ou de cécité et exposant 92 millions de personnes dans les zones d'endémie en mars 2026. Le 2 décembre 2026, l'OMS a validé l'élimination du trachome en tant que problème de santé publique en Namibie, faisant de ce pays le 12e de la Région africaine de l'OMS et le 35e dans le monde à obtenir cette validation (après le Timor-Leste en septembre 2026). La validation de l'élimination ne signifie pas l'éradication; les pays poursuivent la surveillance de routine et la prise en charge du trichiasis.
@@ -126,3 +128,6 @@ SAFE désigne la chirurgie (Surgery) pour traiter les cicatrices avancées de la
 ## Citer cette page
 
 Mimirwiki. "Élimination du trachome en tant que problème de santé publique." Version 8517152a, 2026-12-02. https://mimirwiki.com/fr/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/trachoma-elimination](https://mimirwiki.com/fr/wiki/trachoma-elimination)

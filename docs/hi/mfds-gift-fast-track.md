@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mfds-gift-fast-track](https://mimirwiki.com/hi/wiki/mfds-gift-fast-track)
+
 # MFDS का GIFT त्वरित समीक्षा कार्यक्रम
 
 > दक्षिण कोरिया के MFDS ने गंभीर, दुर्लभ या अपर्याप्त उपचार विकल्पों वाले रोगों के लिए नवोन्मेषी उपचारों की समीक्षा में लगने वाला समय घटाने के लिए सितंबर 2022 में GIFT (Global Innovative Products on Fast Track) शुरू किया। GIFT के तहत नामांकन एक अलग पूर्वशर्त है और विपणन की अनुमति अलग से दी जाती है। नवंबर 2026 के अंत और दिसंबर 2026 में जारी MFDS के चार वर्षीय प्रगति विवरण के अनुसार, सितंबर 2026 तक 62 दवाओं को मंज़ूरी मिली। इनमें 84% गंभीर या दुर्लभ रोगों के लिए थीं और समीक्षा में औसतन 66 कार्यदिवस लगे।
@@ -130,3 +132,6 @@ GIFT नामांकन से पात्र उत्पाद को प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "MFDS का GIFT त्वरित समीक्षा कार्यक्रम." संस्करण 5b927194, 2026-12-06. https://mimirwiki.com/hi/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mfds-gift-fast-track](https://mimirwiki.com/hi/wiki/mfds-gift-fast-track)

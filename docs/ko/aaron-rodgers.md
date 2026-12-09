@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aaron-rodgers](https://mimirwiki.com/ko/wiki/aaron-rodgers)
+
 # 애런 로저스 (Aaron Rodgers)
 
 > 애런 로저스는 NFL 22년 차이자 MVP 4회 수상 경력의 피츠버그 스틸러스 쿼터백이다. 스틸러스는 2연패(6승 4패) 뒤인 2026-11-24 덴버 브롱코스전 선발로 메이슨 루돌프를 지명하고 로저스를 비활성 명단에 올린다고 발표했다.
@@ -130,3 +132,6 @@ CNN은 로저스의 패서 레이팅 86.6이 개인 커리어 최저치라고 �
 ## 이 문서 인용하기
 
 Mimirwiki. "애런 로저스 (Aaron Rodgers)." 버전 69ad864d, 2026-11-25. https://mimirwiki.com/ko/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aaron-rodgers](https://mimirwiki.com/ko/wiki/aaron-rodgers)

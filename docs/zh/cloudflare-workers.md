@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare-workers](https://mimirwiki.com/zh/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workers 是由 Cloudflare 运营的无服务器计算平台，通过 V8 隔离实例和 workerd 运行时在其全球网络上执行 JavaScript、TypeScript、Python、Rust 和 WebAssembly 代码。该平台于 2017 年发布，提供 Web 标准 API、Node.js 兼容性及存储绑定。截至 2026-11-23，Cloudflare 提供 Workers Free 方案及每月最低 5 美元的 Workers Paid 方案。
@@ -235,3 +237,6 @@ workerd（发音为“worker-dee”）是基于驱动 Cloudflare Workers 的同�
 ## 引用本页
 
 Mimirwiki. "Cloudflare Workers." 版本 4332636d, 2026-11-25. https://mimirwiki.com/zh/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare-workers](https://mimirwiki.com/zh/wiki/cloudflare-workers)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/rba-cash-rate-target](https://mimirwiki.com/wiki/rba-cash-rate-target)
+
 # RBA Cash Rate Target
 
 > The RBA Cash Rate Target is Australia's primary monetary policy instrument, set eight times a year by the Reserve Bank of Australia's Monetary Policy Board to maintain consumer price inflation within 2 to 3 percent and support full employment. On December 8, 2026, the Board unanimously held the target unchanged at 4.85 percent, citing broadly based inflation pressures and upside risks from fuel and domestic costs.
@@ -123,3 +125,6 @@ Under the Statement on the Conduct of Monetary Policy, the RBA targets consumer 
 ## Cite this page
 
 Mimirwiki. "RBA Cash Rate Target." Version 6676e3c3, 2026-12-08. https://mimirwiki.com/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/wiki/rba-cash-rate-target](https://mimirwiki.com/wiki/rba-cash-rate-target)

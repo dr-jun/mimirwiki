@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/europa-clipper](https://mimirwiki.com/ru/wiki/europa-clipper)
+
 # Europa Clipper
 
 > Europa Clipper запущен НАСА 14 октября 2024 года для изучения условий, пригодных для жизни под поверхностью Европы, ледяного спутника Юпитера. После пролёта Марса в марте 2025 года и гравитационного манёвра у Земли 3 декабря 2026 года на высоте 2 006 миль аппарат должен прибыть к Юпитеру в апреле 2030 года и совершить почти 50 пролётов Европы.
@@ -136,3 +138,6 @@ Europa Clipper должен совершить почти 50 близких пр
 ## Цитировать эту страницу
 
 Mimirwiki. "Europa Clipper." Версия 062a06bf, 2026-12-04. https://mimirwiki.com/ru/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/europa-clipper](https://mimirwiki.com/ru/wiki/europa-clipper)

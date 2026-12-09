@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/arsenal-fc](https://mimirwiki.com/ru/wiki/arsenal-fc)
+
 # Арсенал (ФК)
 
 > ФК «Арсенал» - футбольный клуб из северного Лондона, домашние матчи которого проходят на стадионе «Эмирейтс». Главный тренер - Микель Артета. По состоянию на 2026-11-25 «Арсенал» занимает первое место в Премьер-лиге 2026-27 (28 очков в 11 матчах). После ничьей 1:1 с «Боруссией» из Дортмунда 2026-11-24 клуб не проиграл ни одного матча в групповом этапе Лиги чемпионов UEFA.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Арсенал (ФК)." Версия 512854e5, 2026-11-25. https://mimirwiki.com/ru/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/arsenal-fc](https://mimirwiki.com/ru/wiki/arsenal-fc)

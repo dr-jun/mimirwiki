@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/euro-area-unemployment-rate](https://mimirwiki.com/it/wiki/euro-area-unemployment-rate)
+
 # Tasso di disoccupazione dell’area dell’euro
 
 > Il tasso di disoccupazione dell’area dell’euro misura la quota mensile destagionalizzata di disoccupati tra i 15 e i 74 anni sul totale delle forze di lavoro nei paesi che adottano l’euro. Eurostat lo calcola secondo i criteri dell’OIL. Nell’ottobre 2026 è salito al 6,6% (11,632 milioni di persone), mentre il tasso dell’UE è rimasto al 6,2%, secondo i dati pubblicati il 2 dicembre 2026.
@@ -124,3 +126,6 @@ Sì. Il numero di disoccupati e i tassi mensili possono essere rivisti nelle pub
 ## Cita questa pagina
 
 Mimirwiki. "Tasso di disoccupazione dell’area dell’euro." Versione 7cc58ce8, 2026-12-03. https://mimirwiki.com/it/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/euro-area-unemployment-rate](https://mimirwiki.com/it/wiki/euro-area-unemployment-rate)

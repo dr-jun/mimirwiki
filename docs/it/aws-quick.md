@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-quick
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/aws-quick](https://mimirwiki.com/it/wiki/aws-quick)
+
 # AWS Quick
 
 > AWS Quick è l'ambiente di lavoro aziendale di AWS che integra ricerca, analisi (AWS Quick Sight) e automazione dei flussi di lavoro. Lanciato come Amazon Quick Suite il 9 ottobre 2025, ha assunto il nome attuale il 9 novembre 2026. Il 30 novembre 2026 Amazon ha annunciato Quick Docs (anteprima da dicembre 2026), Quick Sheets e Quick Slides (anteprime a gennaio 2027), agenti proattivi e un progetto di inferenza ibrida sui PC HP con IA.
@@ -121,3 +123,6 @@ AWS dichiara che AWS Quick è idoneo all'uso in contesti soggetti all'HIPAA, dis
 ## Cita questa pagina
 
 Mimirwiki. "AWS Quick." Versione 1469a219, 2026-12-01. https://mimirwiki.com/it/wiki/aws-quick
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/aws-quick](https://mimirwiki.com/it/wiki/aws-quick)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea)
+
 # شهادة الإصحاح البحري للسفن في كوريا الجنوبية
 
 > شهادة الإصحاح البحري للسفن (SSC) في كوريا الجنوبية هي شهادة رسمية لنظافة السفن صالحة لمدة ستة أشهر، تصدرها الوكالة الكورية لمكافحة الأمراض والوقاية منها (KDCA) بموجب المادة 27 من قانون الحجر الصحي واللوائح الصحية الدولية لمنظمة الصحة العالمية. واعتبارا من 1 ديسمبر 2026، يوحد البرنامج الكامل المعدل في كوريا الجنوبية مراجعة المستندات قبل التفتيش (من 3 إلى 8 مستندات حسب نوع السفينة)، وقائمة تفتيش من 9 مجالات و58 بندا، وتوقيت التقديم المقتصر على السفن التي تقل الصلاحية المتبقية لشهادتها عن ثلاثة أشهر.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شهادة الإصحاح البحري للسفن في كوريا الجنوبية." الإصدار 41dd995f, 2026-12-01. https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea)

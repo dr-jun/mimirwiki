@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/sec-football-championship-game](https://mimirwiki.com/pt/wiki/sec-football-championship-game)
+
 # Final de futebol americano da SEC
 
 > A final de futebol americano da Southeastern Conference (SEC) foi disputada anualmente de 1992 a 2026. Em 9 de novembro de 2026, a SEC anunciou que a 35ª edição seria a última, em razão da expansão do College Football Playoff para 24 equipes. Na última edição, disputada em 5 de dezembro de 2026 no Mercedes-Benz Stadium, em Atlanta, Georgia, primeira colocada no ranking, derrotou Texas, terceira colocada, e conquistou seu terceiro título consecutivo da SEC.
@@ -121,3 +123,6 @@ Em 6 de dezembro de 2026, o anúncio oficial de 9 de novembro ainda era omisso q
 ## Citar esta página
 
 Mimirwiki. "Final de futebol americano da SEC." Versão 47c9c650, 2026-12-06. https://mimirwiki.com/pt/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/sec-football-championship-game](https://mimirwiki.com/pt/wiki/sec-football-championship-game)

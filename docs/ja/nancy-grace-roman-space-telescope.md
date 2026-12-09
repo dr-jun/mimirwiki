@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ja/wiki/nancy-grace-roman-space-telescope)
+
 # ナンシー・グレース・ローマン宇宙望遠鏡
 
 > NASAの初代天文学部門責任者、ナンシー・グレース・ローマン博士にちなんで命名された。4K×4Kの赤外線検出器18基を備える広視野観測装置で広範囲の天空を観測し、1日あたり1.4テラバイトのデータを無償で公開する設計である。2026年8月30日の打ち上げと観測装置の初期調整を経て、本格的な科学観測に先立ち、NASAと米国地球物理学連合（AGU）は、同年12月7日午後3時30分（米国東部標準時）にサンフランシスコのAGU年次大会で、科学研究に利用できる初の観測画像を公開する予定を組んだ。
@@ -113,3 +115,6 @@ NASAは、ローマンの初公開画像のいずれかから1画素を選び、
 ## このページを引用する
 
 Mimirwiki. "ナンシー・グレース・ローマン宇宙望遠鏡." 版 1279991a, 2026-12-07. https://mimirwiki.com/ja/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/ja/wiki/nancy-grace-roman-space-telescope)

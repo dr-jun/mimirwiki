@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/windows-insider-program](https://mimirwiki.com/zh/wiki/windows-insider-program)
+
 # Windows 预览体验计划
 
 > Windows 预览体验计划通过 Windows 的“设置”应用，在 Beta、实验性、发布预览和实验性（未来平台）等渠道分发 Windows 11 预发行版本。Microsoft Learn 的 Flight Hub 记录各渠道的版本。微软通常通过受控功能推出机制逐步开放功能，这些功能可能在正式发布前调整或移除。2026 年 12 月 4 日，微软在 26H2、26H1 和未来平台发布了五个版本，其中包括通过 USB4 实现远程直接内存访问（RDMA）的开发者预览。
@@ -123,3 +125,6 @@ Beta 和实验性渠道测试与当前 Windows 11 开发分支相关的功能，
 ## 引用本页
 
 Mimirwiki. "Windows 预览体验计划." 版本 88caa750, 2026-12-06. https://mimirwiki.com/zh/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/windows-insider-program](https://mimirwiki.com/zh/wiki/windows-insider-program)

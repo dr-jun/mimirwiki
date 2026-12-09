@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/opec-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/opec-plus](https://mimirwiki.com/ko/wiki/opec-plus)
+
 # OPEC+
 
 > OPEC+는 2016년 12월 10일 협력선언(DoC)을 기반으로 장관회의와 격월 JMMC를 통해 원유 생산을 조율하는 OPEC·비OPEC 산유국 협력체이다. 2026년 11월 29일 제42차 장관회의는 최대 지속 생산능력(MSC) 평가를 2027년 생산 기준선 참고자료로 채택했으며 일부 국가의 추가 협의 시한을 2027년 3월 말로 명시했다.
@@ -121,3 +123,6 @@ OPEC 사무국의 지원을 받아 2개월마다 국제 원유시장 상황, 생
 ## 이 문서 인용하기
 
 Mimirwiki. "OPEC+." 버전 70d07292, 2026-12-01. https://mimirwiki.com/ko/wiki/opec-plus
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/opec-plus](https://mimirwiki.com/ko/wiki/opec-plus)

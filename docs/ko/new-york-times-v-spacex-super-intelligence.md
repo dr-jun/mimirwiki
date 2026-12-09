@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ko/wiki/new-york-times-v-spacex-super-intelligence)
+
 # 뉴욕타임스 대 스페이스X 슈퍼 인텔리전스 소송
 
 > 2026년 12월 7일 뉴욕타임스 컴퍼니(The New York Times Company)는 xAI Corp. 및 SpaceXAI Corp.의 승계 법인이자 스페이스X(SpaceX)의 완전자회사인 스페이스X 슈퍼 인텔리전스(SpaceX Super Intelligence LLC, SpaceXSI)를 상대로 연방 민사 소송을 제기했다. 소장은 그록(Grok) 대규모 언어 모델 학습, 실시간 검색 증강 생성(RAG) 그라운딩 및 출력물에 관한 직접 저작권 침해(제1청구)와 디지털 밀레니엄 저작권법(DMCA, 17 U.S.C. § 1202)상 저작권 관리 정보(CMI) 제거(제2청구)를 주장한다. 사건은 2026년 12월 8일 윌리엄 H. 오릭(William H. Orrick) 연방판사에게 배당되었으며, 12월 9일 기준 초기 소장 접수 단계로 피고 답변서나 법원의 본안 판단은 나오지 않았다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "뉴욕타임스 대 스페이스X 슈퍼 인텔리전스 소송." 버전 79164e39, 2026-12-09. https://mimirwiki.com/ko/wiki/new-york-times-v-spacex-super-intelligence
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ko/wiki/new-york-times-v-spacex-super-intelligence)

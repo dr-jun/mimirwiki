@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/luhn-algorithm](https://mimirwiki.com/zh/wiki/luhn-algorithm)
+
 # 卢恩算法（Luhn 算法）
 
 > 卢恩算法是 IBM 科学家汉斯·彼得·卢恩取得专利的一种模 10 校验位公式，用于检测数字标识符的误输入。其美国专利 US2950048A 于 1954 年 7 月 20 日申请，1960 年 8 月 23 日获授权。算法从右向左将每隔一位的数字乘以 2，再将所得各位数字相加，检查总和能否被 10 整除。它用于支付卡主账号（PAN）、移动设备国际移动设备识别码（IMEI）和美国国家医疗服务提供者标识符（NPI），仅验证号码格式。
@@ -121,3 +123,6 @@ CMS 计算 NPI 校验位时，视同 9 位基础号码前带有前缀 80840（�
 ## 引用本页
 
 Mimirwiki. "卢恩算法（Luhn 算法）." 版本 6afa9152, 2026-12-04. https://mimirwiki.com/zh/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/luhn-algorithm](https://mimirwiki.com/zh/wiki/luhn-algorithm)

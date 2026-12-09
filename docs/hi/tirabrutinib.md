@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/tirabrutinib](https://mimirwiki.com/hi/wiki/tirabrutinib)
+
 # टिराब्रुटिनिब
 
 > टिराब्रुटिनिब (ब्रांड नाम Velexbru) मुँह से लिया जाने वाला ब्रूटन टायरोसिन काइनेज़ (BTK) अवरोधक है। अमेरिकी FDA ने 3 दिसंबर 2026 को इसे प्राथमिक केंद्रीय तंत्रिका तंत्र लिंफोमा (PCNSL) से ग्रस्त उन वयस्कों के लिए त्वरित मंज़ूरी दी, जो पहले कम से कम एक उच्च खुराक वाले मेथोट्रेक्सेट पर आधारित उपचार ले चुके थे। 47 रोगियों वाले PROSPECT भाग A परीक्षण में समग्र प्रतिक्रिया दर 68% और प्रतिक्रिया की मध्यिका अवधि 9.3 महीने थी।
@@ -129,3 +131,6 @@ FDA की औषधि-निर्देशिका में संक्र
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "टिराब्रुटिनिब." संस्करण 6ef6133e, 2026-12-04. https://mimirwiki.com/hi/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/tirabrutinib](https://mimirwiki.com/hi/wiki/tirabrutinib)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal)
+
 # تجديد تراخيص البث لدى لجنة الاتصالات الفيدرالية
 
 > ينظم 47 U.S.C. 307 و47 U.S.C. 309(k) تجديد تراخيص محطات الإذاعة والتلفزيون الأمريكية لمدد تصل إلى ثماني سنوات. ويتعين على لجنة الاتصالات الفيدرالية الموافقة على التجديد إذا خدمت المحطة المصلحة العامة من دون مخالفات قانونية جسيمة أو نمط من التجاوزات. وفي 25 نوفمبر 2026، أصدر قاضٍ فيدرالي أمرًا قضائيًا أوليًا يمنع اللجنة من مواصلة مراجعة طلبات التجديد المبكر لثماني محطات تابعة لـ ABC.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تجديد تراخيص البث لدى لجنة الاتصالات الفيدرالية." الإصدار 94203d5a, 2026-12-03. https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal)

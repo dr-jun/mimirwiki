@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fcc-satellite-licensing](https://mimirwiki.com/de/wiki/fcc-satellite-licensing)
+
 # Satellitengenehmigungen der FCC
 
 > Vor einer Genehmigung unter Auflagen prüft die FCC nach 47 U.S.C. 301 und 47 CFR Part 25 die Anträge, die gemeinsame Frequenznutzung, Maßnahmen zur Vermeidung von Weltraummüll und die Fristen für den Aufbau des Satellitensystems. Am 25. November 2026 genehmigte das Space Bureau mit DA 26-1273 unter Auflagen Ka-Band-Reservefunkverbindungen für Telemetrie, Bahnverfolgung und Steuerung (TT&C) für bis zu 1.000.000 nicht geostationäre Satelliten (NGSO) der orbitalen Rechenzentrumskonstellation „Starmind“ von SpaceX. Der erste Satellit muss bis zum 25. November 2033 gestartet und in Betrieb genommen werden.
@@ -117,3 +119,6 @@ DA 26-1273 genehmigt die TT&C-Reservefunkverbindungen in den Bändern 18,8 bis 1
 ## Diese Seite zitieren
 
 Mimirwiki. "Satellitengenehmigungen der FCC." Version e76ac15e, 2026-11-30. https://mimirwiki.com/de/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fcc-satellite-licensing](https://mimirwiki.com/de/wiki/fcc-satellite-licensing)

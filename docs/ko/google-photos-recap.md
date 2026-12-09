@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/google-photos-recap](https://mimirwiki.com/ko/wiki/google-photos-recap)
+
 # 구글 포토 리캡
 
 > 구글 포토 리캡은 2024년 12월 처음 도입된 구글 포토의 연말 회고 기능으로, 2026년 12월 7일 세 번째 연례 버전인 2026년판이 Android와 iOS 앱에 글로벌 순차 배포되기 시작했다. 12월 한 달간 대표 추억 캐러셀과 컬렉션 탭에서 확인할 수 있으며, 사진 교체·특정 인물 숨기기·배경 음악 변경·CapCut 템플릿 편집을 지원하고, Gemini 기능을 켠 이용자에게는 맞춤형 설명과 테마 이야기를 추가로 제공한다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "구글 포토 리캡." 버전 c48687a5, 2026-12-08. https://mimirwiki.com/ko/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/google-photos-recap](https://mimirwiki.com/ko/wiki/google-photos-recap)

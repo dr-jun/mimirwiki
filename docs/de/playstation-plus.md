@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/playstation-plus](https://mimirwiki.com/de/wiki/playstation-plus)
+
 # PlayStation Plus
 
 > PlayStation Plus ist Sonys Gaming-Abo mit drei Stufen (Essential, Extra, Premium). Die Monatlichen Spiele für Dezember 2026 in allen Stufen sind Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 und Amnesia: The Bunker. Sie können vom 1. Dezember 2026 bis 4. Januar 2027 beansprucht werden, während die Monatlichen Spiele für November bis einschließlich 30. November 2026 verfügbar bleiben.
@@ -113,3 +115,6 @@ Sonys US-amerikanische PlayStation-Plus-Seite gibt an, dass das Black-Friday-Ang
 ## Diese Seite zitieren
 
 Mimirwiki. "PlayStation Plus." Version ab315c12, 2026-11-25. https://mimirwiki.com/de/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/playstation-plus](https://mimirwiki.com/de/wiki/playstation-plus)

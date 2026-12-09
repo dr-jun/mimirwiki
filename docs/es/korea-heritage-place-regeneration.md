@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/es/wiki/korea-heritage-place-regeneration)
+
 # Regeneración de entornos patrimoniales en Corea
 
 > El Servicio del Patrimonio de Corea prevé seleccionar 10 zonas hasta 2031 y prestarles dos años de apoyo para la planificación, la conservación y el desarrollo de contenidos turísticos. El 8 de diciembre de 2026 anunció las tres primeras zonas, que recibirán apoyo de 2027 a 2028: el entorno de los túmulos de Jisan-dong en Goryeong, el Espacio Histórico y Cultural Moderno del Puerto Interior de Gunsan y el entorno del pabellón Yeongnamnu en Miryang.
@@ -121,3 +123,6 @@ Los bienes conservan su categoría legal de protección. La Regeneración de ent
 ## Citar esta página
 
 Mimirwiki. "Regeneración de entornos patrimoniales en Corea." Versión d108c42b, 2026-12-08. https://mimirwiki.com/es/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/es/wiki/korea-heritage-place-regeneration)

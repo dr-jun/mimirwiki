@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/kroger](https://mimirwiki.com/ar/wiki/kroger)
+
 # شركة كروغر (The Kroger Co.)
 
 > كروغر (NYSE: KR) شركة أمريكية لبيع المواد الغذائية بالتجزئة مقرها سينسيناتي، وتدير أكثر من 2,700 متجر، و2,270 صيدلية، وأكثر من 1,700 محطة وقود، و32 مصنعًا للأغذية. وفي 3 ديسمبر 2026، أعلنت أن ربحية السهم المعدّلة في الربع الثالث من السنة المالية 2026 بلغت 1.23 دولار، بزيادة 17% على أساس سنوي، وأن مبيعات المتاجر المماثلة باستثناء الوقود ارتفعت 0.1%. كما أعلنت تفويضًا جديدًا لإعادة شراء أسهم بقيمة ملياري دولار، ورفعت توقعاتها لربحية السهم المعدّلة للسنة المالية 2026 إلى ما بين 5.20 و5.35 دولار.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شركة كروغر (The Kroger Co.)." الإصدار ba093fc6, 2026-12-03. https://mimirwiki.com/ar/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/kroger](https://mimirwiki.com/ar/wiki/kroger)

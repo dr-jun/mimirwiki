@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lumentum
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/lumentum](https://mimirwiki.com/wiki/lumentum)
+
 # Lumentum Holdings
 
 > On November 1, 2026 (announced November 2), Marvell Technology (NASDAQ: MRVL) and Lumentum signed a definitive all-stock merger agreement under which Lumentum stockholders are set to receive 4.500 Marvell shares per Lumentum share, implying an enterprise value of $115 billion (about $1,132 per share, a 23.9% premium to October 28, 2026 closing prices). Post-closing, Marvell and Lumentum stockholders would own roughly 67% and 33% of the combined company. On December 1, 2026, Marvell filed its Form S-4 registration statement and joint proxy with the SEC; closing remains subject to shareholder and regulatory approvals.
@@ -122,3 +124,6 @@ No. As of December 2, 2026, the transaction remains pending and subject to stock
 ## Cite this page
 
 Mimirwiki. "Lumentum Holdings." Version 9babce03, 2026-12-02. https://mimirwiki.com/wiki/lumentum
+---
+
+Canonical page: [https://mimirwiki.com/wiki/lumentum](https://mimirwiki.com/wiki/lumentum)

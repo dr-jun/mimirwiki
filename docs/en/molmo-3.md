@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/molmo-3](https://mimirwiki.com/wiki/molmo-3)
+
 # Molmo 3
 
 > Molmo 3 is an Apache 2.0 open vision-language model family (4B and 8B) released by the Allen Institute for AI (Ai2) on December 3, 2026. Equipped with dedicated pointing and segmentation heads, it performs 2D/3D grounding, metric depth and surface-normal estimation, video tracking, and spatial reasoning while retaining general image and video understanding.
@@ -133,3 +135,6 @@ Yes. Users can pass input points (in pixels or normalized coordinates) via `proc
 ## Cite this page
 
 Mimirwiki. "Molmo 3." Version 60c4b632, 2026-12-04. https://mimirwiki.com/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/wiki/molmo-3](https://mimirwiki.com/wiki/molmo-3)

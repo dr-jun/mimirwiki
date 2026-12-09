@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates)
+
 # 日本季度GDP初步估算
 
 > 日本季度GDP初步估算是内阁府经济社会综合研究所（ESRI）分两次发布的季度国民账户统计。数据于日本标准时间上午8:50发布，列出实际GDP（以2020年为参考年的链式日元计价）和名义GDP的环比及折年增长率，以及各需求分项的贡献。
@@ -130,3 +132,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "日本季度GDP初步估算." 版本 2649d918, 2026-12-07. https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation)
+
 # تصنيف العلاج الاختراقي لدى إدارة الغذاء والدواء الأمريكية
 
 > تصنيف العلاج الاختراقي برنامج تنظيمي أمريكي أُنشئ عام 2012 بموجب المادة 902 من قانون FDASIA لتسريع تطوير الأدوية قيد الدراسة ومراجعتها لعلاج الحالات الخطيرة أو المهددة للحياة. ويشترط وجود أدلة سريرية أولية تشير إلى احتمال تحقيق تحسن ملموس مقارنة بالعلاج المتاح في مقياس نتيجة ذي أهمية سريرية. ويتيح التصنيف إرشادًا مكثفًا من إدارة الغذاء والدواء ومشاركة كبار مسؤوليها، وهو إجراء منفصل عن الموافقة النهائية على التسويق.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تصنيف العلاج الاختراقي لدى إدارة الغذاء والدواء الأمريكية." الإصدار c6bea6d0, 2026-12-03. https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation)

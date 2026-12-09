@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/prelude-9b
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/prelude-9b](https://mimirwiki.com/ko/wiki/prelude-9b)
+
 # 프렐류드 9B (Prelude 9B)
 
 > 프렐류드 9B(Prelude 9B)는 오픈유로LLM 컨소시엄이 아파치 2.0 라이선스로 공개한 90억 9,500만 매개변수 밀집형 기초 언어 모델이다. 레오나르도 슈퍼컴퓨터에서 35개 유럽 중심 언어 약 10조 토큰으로 학습했으며, 후속 미세조정 연구를 위해 모델 체크포인트·학습 자료·설정·평가 결과를 함께 제공한다.
@@ -138,3 +140,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "프렐류드 9B (Prelude 9B)." 버전 8072346d, 2026-12-04. https://mimirwiki.com/ko/wiki/prelude-9b
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/prelude-9b](https://mimirwiki.com/ko/wiki/prelude-9b)

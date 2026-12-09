@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/riemann-hypothesis](https://mimirwiki.com/zh/wiki/riemann-hypothesis)
+
 # 黎曼猜想
 
 > 2026 年 11 月 20 日，Anthropic 数学家莱文特·阿尔波格（Levent Alpoge）发布了黎曼猜想以及狄利克雷 L 函数广义黎曼猜想（GRH）的完整形式化证明，该证明以包含 1700 万行代码的 Lean 4 库形式发布（基于 Lean v4.33.1 和 Mathlib v4.33.1，共 175,187 个模块），由其与 Claude AI 历时六周合作完成，核心方法是在定酉群之间构造长度与 sqrt(X) 成正比的迭代 θ 提升。2026 年 11 月 21 日至 22 日，Lean FRO、Mathlib 计划以及麻省理工学院数学家安德鲁·萨瑟兰认证该库能够无错编译、仅使用 Lean 的三条标准公理、与 Mathlib 中精确的 RiemannHypothesis 命题完全一致，并通过了多个独立证明内核（nanoda、con-leche、con-ron 和 lean4lean）的检验；而同期发布的另一篇由亚历山德罗·马苏洛撰写的非 AI 预印本则在八小时内被指出存在论证漏洞。
@@ -144,3 +146,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "黎曼猜想." 版本 72c57dfe, 2026-11-24. https://mimirwiki.com/zh/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/riemann-hypothesis](https://mimirwiki.com/zh/wiki/riemann-hypothesis)

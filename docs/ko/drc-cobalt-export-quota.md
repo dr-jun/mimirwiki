@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/drc-cobalt-export-quota](https://mimirwiki.com/ko/wiki/drc-cobalt-export-quota)
+
 # 콩고민주공화국 코발트 수출 할당제
 
 > 콩고민주공화국은 2025년 2월 코발트 수출 일시금지(6월 3개월 연장)를 거친 뒤 2025년 10월 수출 할당제로 전환해 2026~2027년 연간 수출 상한을 96,600톤(기업 배정 87,000톤, 정부 비축 9,600톤)으로 설정했다. 그러나 2026년 중반 이후 국제 코발트 가격 하락이 이어지자 ARECOMS는 11월 9일 결정 제002/ARECOMS/2026호 및 11월 23일 공지 제2026/004호를 통해 2026년 11월 30일부터 별도 통지까지 모든 코발트 수출을 잠정 중단하고 미사용 할당량을 동결했으며, 4개월 뒤인 2027년 3월 말 재검토를 예고했다.
@@ -123,3 +125,6 @@ ARECOMS 공지 제2026/004호 보도에 따르면 11월 29일까지 출국하지
 ## 이 문서 인용하기
 
 Mimirwiki. "콩고민주공화국 코발트 수출 할당제." 버전 9c1646b1, 2026-12-02. https://mimirwiki.com/ko/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/drc-cobalt-export-quota](https://mimirwiki.com/ko/wiki/drc-cobalt-export-quota)

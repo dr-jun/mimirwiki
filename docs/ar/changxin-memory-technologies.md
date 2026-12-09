@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/changxin-memory-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/changxin-memory-technologies](https://mimirwiki.com/ar/wiki/changxin-memory-technologies)
+
 # شركة تشانغشين لتقنيات الذاكرة (ChangXin Memory Technologies)
 
 > شركة تشانغشين لتقنيات الذاكرة (CXMT) هي أكبر شركة صينية محلية لتصنيع ذاكرة DRAM، وتدير منشآت في هفاي وبكين وشنغهاي، وتزوّد ذاكرة تقليدية وللأجهزة المحمولة وDDR5. أُدرجت في سوق STAR بشنغهاي في 27 يوليو 2026 بعد جمع 57.92 مليار يوان، وتنشر الشركة إفصاحات رسمية في البورصة، بينما تبقى مزاعم وسائل الإعلام عن الإنتاج التجاري لذاكرة HBM والتأهيل لدى العملاء غير مثبتة في الوثائق الأولية للشركة.
@@ -117,3 +119,6 @@ CXMT هي أكبر منتج محلي لذاكرة DRAM في الصين، وتن�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شركة تشانغشين لتقنيات الذاكرة (ChangXin Memory Technologies)." الإصدار d1eb0b78, 2026-11-28. https://mimirwiki.com/ar/wiki/changxin-memory-technologies
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/changxin-memory-technologies](https://mimirwiki.com/ar/wiki/changxin-memory-technologies)

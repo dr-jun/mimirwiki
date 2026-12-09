@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gguf
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/gguf](https://mimirwiki.com/zh/wiki/gguf)
+
 # GGUF（GGML Universal File，GGML 通用文件格式）
 
 > GGUF（GGML Universal File）是一种单文件二进制格式，用于存储模型张量和 llama.cpp 等基于 GGML 运行时的推理元数据。2026 年 11 月 27 日，Malspark 报告称 Hugging Face 上有五个恶意 GGUF 仓库，扫描时记录的下载次数合计 2,428 次；但平台下载计数可能因多文件获取而重复计算，实际感染数量尚未证实。
@@ -117,3 +119,6 @@ Hugging Face 记录了其 Hub 的安全实践，包括恶意软件扫描和 pick
 ## 引用本页
 
 Mimirwiki. "GGUF（GGML Universal File，GGML 通用文件格式）." 版本 4f2df2be, 2026-11-29. https://mimirwiki.com/zh/wiki/gguf
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/gguf](https://mimirwiki.com/zh/wiki/gguf)

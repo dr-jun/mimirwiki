@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/insmed
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/insmed](https://mimirwiki.com/it/wiki/insmed)
+
 # Insmed Incorporated
 
 > Insmed Incorporated (Nasdaq: INSM) è una società biofarmaceutica con sede a Bridgewater, New Jersey, che commercializza Brinsupri e Arikayce, con ricavi di 524,4 milioni di dollari nel terzo trimestre del 2026. Il 2026-11-23 Insmed ha firmato un accordo di fusione con Sanofi a 175,00 dollari per azione in contanti (valore del capitale di circa 41,0 miliardi di dollari), annunciato il 2026-11-24. Il comunicato indica che la chiusura è prevista nella prima metà del 2027.
@@ -144,3 +146,6 @@ Per il terzo trimestre chiuso il 2026-09-30, Insmed ha riportato ricavi totali d
 ## Cita questa pagina
 
 Mimirwiki. "Insmed Incorporated." Versione 8ff0c17e, 2026-11-25. https://mimirwiki.com/it/wiki/insmed
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/insmed](https://mimirwiki.com/it/wiki/insmed)

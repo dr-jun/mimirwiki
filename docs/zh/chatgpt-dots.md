@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt-dots
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/chatgpt-dots](https://mimirwiki.com/zh/wiki/chatgpt-dots)
+
 # ChatGPT Dots
 
 > ChatGPT Dots 是 OpenAI 内置于 ChatGPT 的常驻个人 AI 助手，可在对话之间处理周期性任务和多步骤任务。每个 dot 都使用专用云端电脑，可选择连接本地电脑，并支持超过 10,000 个插件，其操作受用户设置的权限和审批规则约束。2026 年 12 月 2 日，OpenAI 将该功能扩展至全球 ChatGPT Plus 用户，并扩大在欧洲经济区、英国和瑞士各套餐中的可用范围。
@@ -142,3 +144,6 @@ OpenAI 表示，不会直接使用后台主动研究会话或其中的私密笔�
 ## 引用本页
 
 Mimirwiki. "ChatGPT Dots." 版本 f91ccc5d, 2026-12-03. https://mimirwiki.com/zh/wiki/chatgpt-dots
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/chatgpt-dots](https://mimirwiki.com/zh/wiki/chatgpt-dots)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kreonet
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/kreonet](https://mimirwiki.com/ru/wiki/kreonet)
+
 # KREONET
 
 > KREONET (Korea Research Environment Open Network) – национальная научно-исследовательская сеть Республики Корея под управлением KISTI. Она объединяет 17 региональных центров и связана примерно с 30 000 исследовательских сетей по всему миру. 1 декабря 2026 года KISTI сообщил об увеличении пропускной способности национальной магистрали с 6 до 11,1 Тбит/с, внедрении оптической передачи на одной длине волны со скоростью 1,6 Тбит/с между Сеулом и Тэджоном и создании магистрали NDeX на 1,8 Тбит/с.
@@ -120,3 +122,6 @@ NDeX – новая выделенная магистраль пропускно
 ## Цитировать эту страницу
 
 Mimirwiki. "KREONET." Версия d9bfc2fe, 2026-12-03. https://mimirwiki.com/ru/wiki/kreonet
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/kreonet](https://mimirwiki.com/ru/wiki/kreonet)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial)
+
 # تجربة توميني للقاحات ضد فيروس إيبولا بونديبوغيو
 
 > توميني تجربة بمنصة تكيفية تقودها جمهورية الكونغو الديمقراطية لتقييم لقاحات ضد مرض فيروس بونديبوغيو في المرحلتين الثانية والثالثة باستخدام التطعيم الحلقي. بدأت التجربة في أكتوبر 2026 بلقاح إرفيبو، وفي 30 نوفمبر 2026 بدأ تطعيم المشاركين بلقاح ChAdOx1 BDBV، وهو أول لقاح مرشح صُمم خصيصًا ضد فيروس إيبولا بونديبوغيو. لا يوجد لقاح مرخص ضد هذا الفيروس حتى الآن، ولا تزال نتائج الفعالية قيد الانتظار.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تجربة توميني للقاحات ضد فيروس إيبولا بونديبوغيو." الإصدار a74f743e, 2026-12-07. https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial)

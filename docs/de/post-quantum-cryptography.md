@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/post-quantum-cryptography](https://mimirwiki.com/de/wiki/post-quantum-cryptography)
+
 # Post-Quanten-Kryptografie
 
 > Post-Quanten-Kryptografie (PQC) umfasst Verschlüsselungs- und Signaturalgorithmen, die Angriffen mit klassischen und künftigen Quantencomputern standhalten sollen. Das NIST verabschiedete im August 2024 seine wichtigsten Standards (FIPS 203 ML-KEM, FIPS 204 ML-DSA und FIPS 205 SLH-DSA) und veröffentlichte im Oktober 2026 den Umstellungsbericht NIST IR 8547. Im Dezember 2026 bekräftigte das NIST sein Vertrauen in die Standards und bereitete einen kürzeren Zeitplan für die Ablösung älterer Verfahren vor. OpenAI und Anthropic zogen ihr eigenes PQC-Umstellungsziel auf das erste Halbjahr 2027 vor.
@@ -126,3 +128,6 @@ Am 3. Dezember 2026 bekräftigte das NIST sein Vertrauen in seine PQC-Standards.
 ## Diese Seite zitieren
 
 Mimirwiki. "Post-Quanten-Kryptografie." Version 270d60c8, 2026-12-06. https://mimirwiki.com/de/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/post-quantum-cryptography](https://mimirwiki.com/de/wiki/post-quantum-cryptography)

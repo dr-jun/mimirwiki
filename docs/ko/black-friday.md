@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/black-friday](https://mimirwiki.com/ko/wiki/black-friday)
+
 # 블랙프라이데이 (Black Friday)
 
 > 블랙프라이데이(Black Friday)는 미국 추수감사절 다음 날 금요일(2026년 11월 27일)에 열리는 연례 소매 할인 행사이다. NRF 설문상 1억 2,600만 명이 당일 쇼핑을 계획 중이며, Adobe Analytics는 2026년 미국 연말 온라인 매출을 2,751억 달러로 전망했다.
@@ -121,3 +123,6 @@ Adobe Analytics는 2026-09-28 발표에서 2026-11-01~12-31 미국 온라인 연
 ## 이 문서 인용하기
 
 Mimirwiki. "블랙프라이데이 (Black Friday)." 버전 d0c12b93, 2026-11-25. https://mimirwiki.com/ko/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/black-friday](https://mimirwiki.com/ko/wiki/black-friday)

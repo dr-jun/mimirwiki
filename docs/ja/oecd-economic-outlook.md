@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/oecd-economic-outlook](https://mimirwiki.com/ja/wiki/oecd-economic-outlook)
+
 # OECD経済見通し
 
 > 『OECD経済見通し』は、世界、OECD加盟国、G20諸国のマクロ経済予測を示す年2回刊行の報告書である。2026年12月4日公表の2026年第2号（通巻第120号）では、世界の成長率を2026年に3.2%、2027年に3.3%と予測し、韓国の成長率予測をそれぞれ3.8%と3.1%に引き上げた。
@@ -131,3 +133,6 @@ OECDは、未来対応基金の財政規律の強化、一時的なエネルギ�
 ## このページを引用する
 
 Mimirwiki. "OECD経済見通し." 版 6b7120db, 2026-12-04. https://mimirwiki.com/ja/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/oecd-economic-outlook](https://mimirwiki.com/ja/wiki/oecd-economic-outlook)

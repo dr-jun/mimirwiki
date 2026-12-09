@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cyber-monday
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/cyber-monday](https://mimirwiki.com/pt/wiki/cyber-monday)
+
 # Cyber Monday
 
 > A Cyber Monday é o dia anual de compras online nos EUA, realizado na segunda-feira após o Dia de Ação de Graças. O termo foi criado pela National Retail Federation em 2005. A Adobe Analytics mediu US$ 14,25 bilhões em gastos online nos EUA na Cyber Monday de 2025 e projetou US$ 15,1 bilhões para 30 de novembro de 2026, embora o crescimento mais rápido tenha se deslocado para as ofertas antecipadas da Black Friday.
@@ -126,3 +128,6 @@ A Salesforce previu, em 19 de novembro de 2026, que IA e agentes de compra influ
 ## Citar esta página
 
 Mimirwiki. "Cyber Monday." Versão 95d2026f, 2026-11-27. https://mimirwiki.com/pt/wiki/cyber-monday
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/cyber-monday](https://mimirwiki.com/pt/wiki/cyber-monday)

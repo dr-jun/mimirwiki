@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/fr/wiki/korea-inclusive-finance-assessment)
+
 # Évaluation de la finance inclusive en Corée du Sud
 
 > Annoncée le 28 octobre 2026 par la Commission des services financiers, l’évaluation annuelle de la finance inclusive couvre 17 banques sud-coréennes. Elle porte sur cinq domaines, dont l’octroi de crédits (35 %) et la restructuration des dettes (35 %). Les notes S, A, B et C sont liées à la publication des résultats, à une modulation des contributions à la KINFA pouvant atteindre 20 % et à des réductions d’amendes en matière de protection des consommateurs de services financiers.
@@ -124,3 +126,6 @@ La FSC a indiqué que l’évaluation combine des données quantitatives et des 
 ## Citer cette page
 
 Mimirwiki. "Évaluation de la finance inclusive en Corée du Sud." Version f4490f06, 2026-12-03. https://mimirwiki.com/fr/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/fr/wiki/korea-inclusive-finance-assessment)

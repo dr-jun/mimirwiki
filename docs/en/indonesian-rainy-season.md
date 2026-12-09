@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/indonesian-rainy-season](https://mimirwiki.com/wiki/indonesian-rainy-season)
+
 # Indonesian Rainy Season
 
 > The Indonesian rainy season is the archipelago's monsoon-driven wet period, whose onset and severity vary across islands. In its December 3, 2026 outlook for December 4 to 10, BMKG estimated that 41.3% of Indonesia had entered the rainy season with extreme rainfall up to 216 mm/day in West Kalimantan, while BNPB logged floods and extreme weather across seven provinces on December 4, 2026.
@@ -131,3 +133,6 @@ BNPB's December 4, 2026 daily report listed floods and extreme weather across Ba
 ## Cite this page
 
 Mimirwiki. "Indonesian Rainy Season." Version c9b232b6, 2026-12-04. https://mimirwiki.com/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/wiki/indonesian-rainy-season](https://mimirwiki.com/wiki/indonesian-rainy-season)

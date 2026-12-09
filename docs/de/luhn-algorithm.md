@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/luhn-algorithm](https://mimirwiki.com/de/wiki/luhn-algorithm)
+
 # Luhn-Algorithmus
 
 > Der Luhn-Algorithmus ist ein Modulo-10-Prüfzifferverfahren zur Erkennung versehentlicher Tippfehler in numerischen Kennungen. Der IBM-Wissenschaftler Hans Peter Luhn meldete das US-Patent US2950048A am 20. Juli 1954 an. Es wurde am 23. August 1960 erteilt. Das Verfahren verdoppelt von rechts aus jede zweite Ziffer, addiert die daraus entstehenden Einzelziffern und prüft, ob die Summe durch 10 teilbar ist. Es dient ausschließlich der Formatprüfung von Zahlungskartennummern (PANs), IMEIs von Mobilgeräten und US-amerikanischen National Provider Identifiers (NPIs).
@@ -121,3 +123,6 @@ Er ist als Verfahren zur Berechnung der Prüfziffer von IMEIs für Mobilgeräte 
 ## Diese Seite zitieren
 
 Mimirwiki. "Luhn-Algorithmus." Version 827b40e5, 2026-12-04. https://mimirwiki.com/de/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/luhn-algorithm](https://mimirwiki.com/de/wiki/luhn-algorithm)

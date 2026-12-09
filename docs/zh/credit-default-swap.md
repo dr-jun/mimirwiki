@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/credit-default-swap](https://mimirwiki.com/zh/wiki/credit-default-swap)
+
 # 信用违约互换（CDS）
 
 > 信用违约互换（CDS）的保护买方定期支付保费，保费以利差报价。参考借款人发生违约、债务重组等约定的信用事件时，保护卖方按合约结算。ISDA、BIS 和 DTCC 的交易信息仓库分别跟踪市场数据或提供合约存续期服务。利差扩大表明市场认为信用风险上升，路透社于2026年12月4日报道的甲骨文五年期 CDS 即为一例。利差也受流动性和回收率假设影响，无法直接等同于违约概率。
@@ -117,3 +119,6 @@ CDS 合约在场外交易，报道中的数值会因合约期限、观测时点�
 ## 引用本页
 
 Mimirwiki. "信用违约互换（CDS）." 版本 cbae878f, 2026-12-05. https://mimirwiki.com/zh/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/credit-default-swap](https://mimirwiki.com/zh/wiki/credit-default-swap)

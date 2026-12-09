@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/atmospheric-river](https://mimirwiki.com/hi/wiki/atmospheric-river)
+
 # वायुमंडलीय नदी
 
 > वायुमंडलीय नदी (AR) वायुमंडल का एक लंबा, संकरा गलियारा है, जो उष्णकटिबंधीय क्षेत्रों से उच्च अक्षांशों की ओर सघन जलवाष्प ले जाता है। एक औसत वायुमंडलीय नदी का जलवाष्प प्रवाह तरल जल के रूप में मिसिसिपी नदी के औसत प्रवाह के बराबर होता है। प्रबल प्रणालियाँ इससे 15 गुना तक जलवाष्प ले जा सकती हैं और तट पर पहुँचने पर लाभकारी वर्षा और हिमपात या गंभीर बाढ़ ला सकती हैं।
@@ -123,3 +125,6 @@ AR 1 से AR 2 श्रेणी की एक वायुमंडलीय
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वायुमंडलीय नदी." संस्करण fd17114b, 2026-12-03. https://mimirwiki.com/hi/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/atmospheric-river](https://mimirwiki.com/hi/wiki/atmospheric-river)

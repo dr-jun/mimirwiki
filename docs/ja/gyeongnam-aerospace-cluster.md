@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ja/wiki/gyeongnam-aerospace-cluster)
+
 # 慶尚南道宇宙航空産業クラスター
 
 > 慶尚南道宇宙航空産業クラスターは、慶尚南道の泗川市と晋州市を中心とする韓国の地域宇宙航空・防衛産業拠点である。2026年11月23日に署名された1.5兆ウォンの投資覚書に基づき、韓国航空宇宙産業(KAI)は2027年から2031年にかけて、次世代民間航空機技術、高付加価値航空部品の国産化、衛星インフラ、次世代戦闘システムにわたる5年間の投資を計画している。
@@ -116,3 +118,6 @@ KAI、K-SURE、商業銀行は、宇宙航空・防衛サプライヤー向け�
 ## このページを引用する
 
 Mimirwiki. "慶尚南道宇宙航空産業クラスター." 版 5744949d, 2026-11-28. https://mimirwiki.com/ja/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/ja/wiki/gyeongnam-aerospace-cluster)

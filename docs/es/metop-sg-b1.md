@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/metop-sg-b1](https://mimirwiki.com/es/wiki/metop-sg-b1)
+
 # Metop-SG B1
 
 > Metop-SG B1 es un satélite meteorológico europeo de órbita polar construido por Airbus Defence and Space para la ESA y operado por EUMETSAT en el marco del programa EPS-SG. Sus cinco instrumentos complementan los del Metop-SG A1 y observan los vientos, las precipitaciones, la humedad del suelo, las nubes de hielo y el hielo marino. Arianespace programó su lanzamiento desde Kourou para el 17 de diciembre de 2026 a bordo de un Ariane 62 (misión VA272).
@@ -122,3 +124,6 @@ No. Al 3 de diciembre de 2026, Metop-SG B1 se encuentra en la Guayana Francesa e
 ## Citar esta página
 
 Mimirwiki. "Metop-SG B1." Versión 1b112d91, 2026-12-03. https://mimirwiki.com/es/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/metop-sg-b1](https://mimirwiki.com/es/wiki/metop-sg-b1)

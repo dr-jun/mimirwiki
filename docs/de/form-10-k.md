@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/form-10-k](https://mimirwiki.com/de/wiki/form-10-k)
+
 # Formular 10-K
 
 > Das Formular 10-K ist der vorgeschriebene Jahresbericht für US-Publikumsgesellschaften, die unter die Berichtspflichten nach 17 CFR §249.310 und den Vorschriften §240.13a-1 und §240.15d-1 zum Securities Exchange Act fallen. Es enthält einen Überblick über die Geschäftstätigkeit, Risikofaktoren, die Erläuterungen und Analysen der Unternehmensleitung (MD&A) sowie geprüfte Jahresabschlüsse. Die geltende Einreichungsfrist nach Geschäftsjahresende beträgt 60 Tage für große Unternehmen mit beschleunigter Berichtspflicht (Large Accelerated Filers), 75 Tage für Unternehmen mit beschleunigter Berichtspflicht (Accelerated Filers) und 90 Tage für alle übrigen registrierten Unternehmen.
@@ -124,3 +126,6 @@ Nein. Das am 21. Mai 2026 im Federal Register veröffentlichte Dokument ist ein 
 ## Diese Seite zitieren
 
 Mimirwiki. "Formular 10-K." Version 4cf79703, 2026-12-04. https://mimirwiki.com/de/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/form-10-k](https://mimirwiki.com/de/wiki/form-10-k)

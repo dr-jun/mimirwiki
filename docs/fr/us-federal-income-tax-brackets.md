@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets)
+
 # Tranches de l’impôt fédéral américain sur le revenu des particuliers
 
 > Dans le barème progressif de l’impôt fédéral américain sur le revenu, chaque taux marginal s’applique uniquement à la part du revenu imposable comprise dans la tranche correspondante. Le 5 novembre 2026, l’IRS a publié la Revenue Procedure 2026-35, qui fixe les ajustements à l’inflation pour l’année fiscale 2027, dont les déclarations sont généralement déposées en 2028. En 2027, la déduction forfaitaire passe à 16 600 $ pour les célibataires, à 33 200 $ pour les couples mariés qui déposent une déclaration commune et à 24 925 $ pour les chefs de famille. Le taux marginal maximal de 37 % s’applique au-delà de 661 375 $ pour les célibataires et de 793 650 $ pour les couples mariés qui déclarent conjointement.
@@ -124,3 +126,6 @@ Non. Le barème de l’impôt fédéral américain sur le revenu est progressif 
 ## Citer cette page
 
 Mimirwiki. "Tranches de l’impôt fédéral américain sur le revenu des particuliers." Version 1c48a29c, 2026-12-09. https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets)

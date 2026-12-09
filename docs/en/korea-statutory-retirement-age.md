@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-statutory-retirement-age](https://mimirwiki.com/wiki/korea-statutory-retirement-age)
+
 # Statutory Retirement Age in South Korea
 
 > South Korea's statutory retirement age is currently at least 60 years under Article 19 of the Elderly Employment Act. On December 3, 2026, lawmakers introduced Bill No. 2223544 proposing mandatory re-employment in principle from 2028 through 2037 and a phased rise in the statutory retirement age to 65 between 2029 and 2037, subject to parliamentary deliberation.
@@ -131,3 +133,6 @@ Under the bill, employers must give written notice stating the reason at least 3
 ## Cite this page
 
 Mimirwiki. "Statutory Retirement Age in South Korea." Version e2b77fd0, 2026-12-04. https://mimirwiki.com/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-statutory-retirement-age](https://mimirwiki.com/wiki/korea-statutory-retirement-age)

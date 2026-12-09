@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/type-2-diabetes](https://mimirwiki.com/ja/wiki/type-2-diabetes)
+
 # 2型糖尿病
 
 > 2型糖尿病は、インスリン抵抗性と相対的なインスリン不足により高血糖が持続する慢性代謝疾患である。世界の糖尿病患者の大半を占め、初期には症状がないまま徐々に進行することが多い。診断には血液検査を用い、HbA1c 6.5%以上、空腹時血糖値126 mg/dL以上、または経口ブドウ糖負荷試験（OGTT）の2時間値200 mg/dL以上が基準となる。
@@ -136,3 +138,6 @@ CDCの基準では、HbA1c 6.5%以上、空腹時血糖値126 mg/dL以上、ま�
 ## このページを引用する
 
 Mimirwiki. "2型糖尿病." 版 8c7f263c, 2026-11-30. https://mimirwiki.com/ja/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/type-2-diabetes](https://mimirwiki.com/ja/wiki/type-2-diabetes)

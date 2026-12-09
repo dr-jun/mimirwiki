@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/post-quantum-cryptography](https://mimirwiki.com/ru/wiki/post-quantum-cryptography)
+
 # Постквантовая криптография
 
 > Постквантовая криптография (PQC) охватывает алгоритмы шифрования и цифровой подписи, рассчитанные на противодействие атакам классических и будущих квантовых компьютеров. В августе 2024 года NIST утвердил основные стандарты FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) и FIPS 205 (SLH-DSA), а в октябре 2026 года выпустил отчёт о переходе NIST IR 8547. В декабре 2026 года NIST подтвердил уверенность в безопасности этих стандартов и начал готовить ускоренный график вывода из эксплуатации уязвимых стандартов. OpenAI и Anthropic перенесли целевой срок собственного перехода на первую половину 2027 года.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Постквантовая криптография." Версия a4ce6f63, 2026-12-06. https://mimirwiki.com/ru/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/post-quantum-cryptography](https://mimirwiki.com/ru/wiki/post-quantum-cryptography)

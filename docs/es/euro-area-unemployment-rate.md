@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/euro-area-unemployment-rate](https://mimirwiki.com/es/wiki/euro-area-unemployment-rate)
+
 # Tasa de desempleo de la zona del euro
 
 > Eurostat mide cada mes, según los criterios de la OIT, el porcentaje desestacionalizado de personas desempleadas de 15 a 74 años en la población activa de los países que utilizan el euro. En octubre de 2026, la tasa de la zona del euro subió al 6,6 % (11,632 millones de personas) y la de la UE se mantuvo en el 6,2 %, según los datos publicados el 2 de diciembre de 2026.
@@ -124,3 +126,6 @@ Sí. Las cifras y tasas mensuales pueden revisarse en publicaciones posteriores 
 ## Citar esta página
 
 Mimirwiki. "Tasa de desempleo de la zona del euro." Versión 8180e7c7, 2026-12-03. https://mimirwiki.com/es/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/euro-area-unemployment-rate](https://mimirwiki.com/es/wiki/euro-area-unemployment-rate)

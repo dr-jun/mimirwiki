@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-measles-surveillance](https://mimirwiki.com/pt/wiki/us-measles-surveillance)
+
 # Vigilância do sarampo nos EUA
 
 > Os CDC publicam os totais de casos confirmados e surtos de sarampo nos EUA notificados pelas jurisdições de saúde, que são revisados anualmente de acordo com os critérios de eliminação da Organização Pan-Americana da Saúde (OPAS/PAHO). Em 24 de novembro de 2026 (publicado na página de vigilância dos CDC de 1º de dezembro de 2026), foram notificados 6.039 casos confirmados nos EUA e 43 novos surtos em 2026 em 47 jurisdições, ante 2.289 casos em 2025. Em 17 de novembro de 2026, os CDC e a OPAS anunciaram que os Estados Unidos perderam seu status de eliminação do sarampo após uma única cadeia de transmissão iniciada em 20 de janeiro de 2025 persistir por mais de 12 meses.
@@ -127,3 +129,6 @@ Os totais publicados pelos CDC incluem apenas casos confirmados notificados pela
 ## Citar esta página
 
 Mimirwiki. "Vigilância do sarampo nos EUA." Versão 5f99802f, 2026-12-02. https://mimirwiki.com/pt/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-measles-surveillance](https://mimirwiki.com/pt/wiki/us-measles-surveillance)

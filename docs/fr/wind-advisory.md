@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/wind-advisory](https://mimirwiki.com/fr/wiki/wind-advisory)
+
 # Wind Advisory (avis de vent)
 
 > Un Wind Advisory (« Take Action! », passez à l'action) avertit de vents forts qui peuvent rendre la conduite de véhicules hauts difficile et emporter des objets extérieurs non fixés. Un High Wind Warning concerne des vents plus forts et potentiellement dommageables (généralement 40 mph ou plus de vent soutenu, ou 58 mph ou plus en rafales).
@@ -109,3 +111,6 @@ Oui. Par exemple, le 25 novembre 2026, le NWS de New York a étendu un Wind Advi
 ## Citer cette page
 
 Mimirwiki. "Wind Advisory (avis de vent)." Version 831d6717, 2026-11-25. https://mimirwiki.com/fr/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/wind-advisory](https://mimirwiki.com/fr/wiki/wind-advisory)

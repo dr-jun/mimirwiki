@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lean-theorem-prover
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/lean-theorem-prover](https://mimirwiki.com/hi/wiki/lean-theorem-prover)
+
 # Lean (प्रमेय सिद्धकर्ता)
 
 > Lean (Lean 4) एक ओपन-सोर्स प्रोग्रामिंग भाषा और प्रूफ़ असिस्टेंट है, जो Apache-2.0 लाइसेंस के तहत प्रकाशित है और Lean Focused Research Organization द्वारा समर्थित है। 2026-11-24 तक इसका नवीनतम स्थिर संस्करण v4.36.0 (2026-11-16) है, और v4.37.0-rc1 (2026-11-18) एक रिलीज़ उम्मीदवार है। 2026-11-23 को Google DeepMind ने Lean 4 क्वांटम-प्रोग्राम सत्यापन लाइब्रेरी, विनिर्देश और प्रमाण ओपन-सोर्स किए।
@@ -138,3 +140,6 @@ Mathlib (mathlib4) Lean की प्रमुख गणितीय लाइ�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Lean (प्रमेय सिद्धकर्ता)." संस्करण a4981e9a, 2026-11-24. https://mimirwiki.com/hi/wiki/lean-theorem-prover
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/lean-theorem-prover](https://mimirwiki.com/hi/wiki/lean-theorem-prover)

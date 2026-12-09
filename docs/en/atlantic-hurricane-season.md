@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/atlantic-hurricane-season](https://mimirwiki.com/wiki/atlantic-hurricane-season)
+
 # Atlantic Hurricane Season
 
 > The Atlantic Hurricane Season runs officially from June 1 to November 30, averaging 14 named storms, 7 hurricanes, and 3 major hurricanes per NOAA climatology. Influenced by a very strong El Nino, the 2026 Atlantic season closed on November 30, 2026 below normal with 10 named storms and 1 hurricane (major Hurricane Isaias at 120 mph peak winds), compared with NOAA's August forecast of 7 to 13 named storms.
@@ -123,3 +125,6 @@ After the season closes on November 30, the National Hurricane Center publishes 
 ## Cite this page
 
 Mimirwiki. "Atlantic Hurricane Season." Version c9320a7c, 2026-12-01. https://mimirwiki.com/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/wiki/atlantic-hurricane-season](https://mimirwiki.com/wiki/atlantic-hurricane-season)

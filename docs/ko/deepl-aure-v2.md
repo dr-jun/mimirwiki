@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepl-aure-v2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/deepl-aure-v2](https://mimirwiki.com/ko/wiki/deepl-aure-v2)
+
 # 딥엘 오러 v2 (DeepL Aure v2)
 
 > 오러 v2는 음성 인식·텍스트 번역·음성 합성의 3단계 파이프라인을 단일 음성 대 음성 구조로 통합하고 강화학습으로 발화 시작 시점을 최적화해 이전 모델 대비 중앙 지연 시간을 절반으로 줄였다. 2026년 11월 26일 영어·독일어·프랑스어·스페인어·일본어·한국어 6개 언어로 출시되어 온라인 회의, 대면 대화 및 Voice API에 자동 적용된다.
@@ -115,3 +117,6 @@ DeepL Voice 전체는 음성 번역 30개 언어와 실시간 자막 40개 이�
 ## 이 문서 인용하기
 
 Mimirwiki. "딥엘 오러 v2 (DeepL Aure v2)." 버전 dab93ce4, 2026-11-30. https://mimirwiki.com/ko/wiki/deepl-aure-v2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/deepl-aure-v2](https://mimirwiki.com/ko/wiki/deepl-aure-v2)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/martha-firestone-ford
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/martha-firestone-ford](https://mimirwiki.com/ar/wiki/martha-firestone-ford)
+
 # مارثا فايرستون فورد
 
 > امتلكت مارثا فايرستون فورد فريق ديترويت لايونز لأكثر من 60 عاماً، بعد أن اشترت هي وزوجها ويليام كلاي فورد الفريق عام 1963. قادت الفريق بصفتها المالكة الرئيسية من 2014 حتى يونيو 2020، حين خلفتها ابنتها شيلا فورد هامب، وتوفيت في 2026-11-24 عن عمر 101 عاماً.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مارثا فايرستون فورد." الإصدار 841c0b18, 2026-11-25. https://mimirwiki.com/ar/wiki/martha-firestone-ford
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/martha-firestone-ford](https://mimirwiki.com/ar/wiki/martha-firestone-ford)

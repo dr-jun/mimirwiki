@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cloudflare](https://mimirwiki.com/ar/wiki/cloudflare)
+
 # كلاود فلير (Cloudflare)
 
 > كلاود فلير شركة تقنية مقرها سان فرانسيسكو، ومدرجة في بورصة نيويورك بالرمز NET. تدير شبكة عالمية تقدم خدمات شبكة توصيل المحتوى (CDN)، ونظام أسماء النطاقات (DNS)، والحماية من هجمات حجب الخدمة الموزعة (DDoS)، وجدار حماية تطبيقات الويب، وخدمات الثقة الصفرية، وخدمات للمطورين دون إدارة خوادم، مثل Workers وR2. ووفقًا لتقريرها السنوي على النموذج 10-K، بلغت إيرادات السنة المالية 2025 نحو 2,167.9 مليون دولار، وبلغ عدد موظفيها بدوام كامل 5,156.
@@ -244,3 +246,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "كلاود فلير (Cloudflare)." الإصدار a21d8152, 2026-11-21. https://mimirwiki.com/ar/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cloudflare](https://mimirwiki.com/ar/wiki/cloudflare)

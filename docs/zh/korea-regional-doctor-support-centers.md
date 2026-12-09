@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/zh/wiki/korea-regional-doctor-support-centers)
+
 # 韩国地区医生支援中心
 
 > 韩国地区医生支援中心是依据《地区医生培养与支援法》第14条设立的全国性两级支援体系。韩国保健福祉部于2026年12月8日宣布，该体系计划于2027年1月启用，早于2027学年首批地区医生专项医学生入学。体系包括1个委托国立中央医疗院（NMC）与韩国医学院协会（KAMC）联合运营的中央中心，以及8个依托国立大学医院设立的地区中心。2027年国家拨款为16.3亿韩元。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国地区医生支援中心." 版本 9e11209c, 2026-12-08. https://mimirwiki.com/zh/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/zh/wiki/korea-regional-doctor-support-centers)

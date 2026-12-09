@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/arsenal-fc](https://mimirwiki.com/ar/wiki/arsenal-fc)
+
 # أرسنال إف سي
 
 > أرسنال إف سي نادٍ كروي من شمال لندن يلعب على ملعب الإمارات بقيادة المدرب ميكيل أرتيتا. حتى 2026-11-25، يتصدر أرسنال الدوري الإنجليزي الممتاز للموسم 2026-27 برصيد 28 نقطة من 11 مباراة، وبقي دون هزيمة في مرحلة الدوري بدوري أبطال أوروبا بعد تعادله 1-1 مع بوروسيا دورتموند في 2026-11-24.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أرسنال إف سي." الإصدار aab03e37, 2026-11-25. https://mimirwiki.com/ar/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/arsenal-fc](https://mimirwiki.com/ar/wiki/arsenal-fc)

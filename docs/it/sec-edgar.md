@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-edgar
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/sec-edgar](https://mimirwiki.com/it/wiki/sec-edgar)
+
 # SEC EDGAR
 
 > EDGAR (Electronic Data Gathering, Analysis, and Retrieval) è il principale sistema della Securities and Exchange Commission statunitense per il deposito di documenti in materia di titoli, come i moduli 10-K, 10-Q e 8-K. La banca dati pubblica è consultabile gratuitamente e ogni depositante è identificato da un Central Index Key (CIK). Le API JSON di data.sec.gov non richiedono una chiave API e l’accesso automatizzato è limitato a 10 richieste al secondo.
@@ -193,3 +195,6 @@ Il modulo 10-K è la relazione annuale con il bilancio sottoposto a revisione co
 ## Cita questa pagina
 
 Mimirwiki. "SEC EDGAR." Versione d47dbb4d, 2026-11-21. https://mimirwiki.com/it/wiki/sec-edgar
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/sec-edgar](https://mimirwiki.com/it/wiki/sec-edgar)

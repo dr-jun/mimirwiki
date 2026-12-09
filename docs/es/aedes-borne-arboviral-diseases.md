@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/es/wiki/aedes-borne-arboviral-diseases)
+
 # Enfermedades arbovirales transmitidas por mosquitos Aedes
 
 > Las enfermedades arbovirales transmitidas por mosquitos Aedes incluyen principalmente el dengue, la chikunguña y la enfermedad por el virus del Zika. El 3 de diciembre de 2026, la OMS calificó de moderado su riesgo mundial para la salud pública. Entre enero y septiembre de 2026 se notificaron unos 2,5 millones de casos de dengue (1503 muertes) y 327 086 casos de chikunguña (98 muertes), mientras que la transmisión del virus del Zika se mantuvo en niveles bajos.
@@ -129,3 +131,6 @@ En 2026 no se registraron brotes importantes de zika a escala mundial. Persisten
 ## Citar esta página
 
 Mimirwiki. "Enfermedades arbovirales transmitidas por mosquitos Aedes." Versión 9fb29621, 2026-12-04. https://mimirwiki.com/es/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/es/wiki/aedes-borne-arboviral-diseases)

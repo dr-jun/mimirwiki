@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/prelude-9b
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/prelude-9b](https://mimirwiki.com/zh/wiki/prelude-9b)
+
 # Prelude 9B
 
 > Prelude 9B 是 OpenEuroLLM 联盟以 Apache 2.0 许可证开源的稠密基础语言模型，拥有 90.95 亿参数。该模型在 CINECA 的 Leonardo 超级计算机上使用约 10 万亿个词元训练，涵盖以欧洲语言为主的 35 种语言，并公开检查点、训练数据、配置和评测结果，供后续微调使用。
@@ -138,3 +140,6 @@ Prelude 9B 使用约 10 万亿个词元训练，其中预热与稳定阶段使�
 ## 引用本页
 
 Mimirwiki. "Prelude 9B." 版本 9acc341a, 2026-12-04. https://mimirwiki.com/zh/wiki/prelude-9b
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/prelude-9b](https://mimirwiki.com/zh/wiki/prelude-9b)

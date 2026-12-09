@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/agentic-ai-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/agentic-ai-foundation](https://mimirwiki.com/hi/wiki/agentic-ai-foundation)
+
 # एजेंटिक एआई फ़ाउंडेशन (AAIF)
 
 > लिनक्स फ़ाउंडेशन ने एआई एजेंटों के ओपन-सोर्स बुनियादी ढाँचे और अंतरसंचालनीयता मानकों की देखरेख के लिए 9 दिसंबर 2025 को एजेंटिक एआई फ़ाउंडेशन (AAIF) को एक उद्देश्य-निर्दिष्ट कोष के रूप में स्थापित किया। इसके तीन संस्थापक योगदान थे: Anthropic का Model Context Protocol (MCP), Block का goose एजेंट फ़्रेमवर्क और OpenAI का AGENTS.md प्रारूप। 17 अगस्त 2026 को Agent2Agent (A2A) प्रोटोकॉल जुड़ा और 22 अक्टूबर 2026 को Anthropic ने Agent Skills दान करने की घोषणा की।
@@ -125,3 +127,6 @@ MCP एआई अनुप्रयोगों को बाहरी उपक
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एजेंटिक एआई फ़ाउंडेशन (AAIF)." संस्करण 62f397ec, 2026-12-04. https://mimirwiki.com/hi/wiki/agentic-ai-foundation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/agentic-ai-foundation](https://mimirwiki.com/hi/wiki/agentic-ai-foundation)

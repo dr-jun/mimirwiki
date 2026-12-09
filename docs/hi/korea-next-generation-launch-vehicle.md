@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/hi/wiki/korea-next-generation-launch-vehicle)
+
 # कोरियाई अगली पीढ़ी का प्रक्षेपण यान (KSLV-III)
 
 > KSLV-III दक्षिण कोरिया का 2023-2032 का प्रक्षेपण यान कार्यक्रम है। इसका नेतृत्व KASA और KARI करते हैं तथा हानव्हा एयरोस्पेस प्रणाली एकीकरण की ज़िम्मेदारी संभालती है। कार्यक्रम ने 80 टन श्रेणी के मीथेन इंजनों पर आधारित पुनः प्रयोज्य विन्यास अपनाया है। इसके लक्ष्य निम्न पृथ्वी कक्षा में 10 टन से अधिक पेलोड पहुँचाना और 2032 तक 1.8 टन के चंद्र लैंडर का प्रक्षेपण करना हैं।
@@ -125,3 +127,6 @@ KARI ने 2023-2032 के कार्यक्रम में तीन प
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरियाई अगली पीढ़ी का प्रक्षेपण यान (KSLV-III)." संस्करण 6aedf694, 2026-12-07. https://mimirwiki.com/hi/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/hi/wiki/korea-next-generation-launch-vehicle)

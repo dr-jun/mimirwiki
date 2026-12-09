@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/caitlin-clark](https://mimirwiki.com/wiki/caitlin-clark)
+
 # Caitlin Clark
 
 > Caitlin Clark is an American guard for the WNBA's Indiana Fever and a former University of Iowa standout who broke the NCAA women's all-time scoring record in February 2024. In the 2026 WNBA season, she averaged 22.3 points and 8.3 assists across 40 regular-season games and earned All-WNBA First Team honors.
@@ -118,3 +120,6 @@ Yes. The WNBA named Caitlin Clark to the 2026 All-WNBA First Team in its officia
 ## Cite this page
 
 Mimirwiki. "Caitlin Clark." Version efc7aa19, 2026-12-03. https://mimirwiki.com/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/wiki/caitlin-clark](https://mimirwiki.com/wiki/caitlin-clark)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/zh/wiki/long-acting-lenacapavir-prep)
+
 # 长效来那卡帕韦暴露前预防（PrEP）
 
 > 2025年7月14日，世界卫生组织（WHO）推荐将注射用来那卡帕韦作为新增的 HIV 预防选择，并发布了更新的长效注射型暴露前预防检测策略。欧洲药品管理局（EMA）发布了 Yeytuo（来那卡帕韦）的欧洲公开评估报告。该药适用于体重至少35千克、HIV-1 感染风险较高的成人和青少年，要求在开始用药前及此后每六个月注射前进行 HIV-1 检测。
@@ -115,3 +117,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "长效来那卡帕韦暴露前预防（PrEP）." 版本 c76ee97c, 2026-11-29. https://mimirwiki.com/zh/wiki/long-acting-lenacapavir-prep
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/zh/wiki/long-acting-lenacapavir-prep)

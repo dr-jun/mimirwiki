@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/eu-deforestation-regulation](https://mimirwiki.com/es/wiki/eu-deforestation-regulation)
+
 # Reglamento de la UE sobre deforestación
 
 > El Reglamento de la UE sobre deforestación (EUDR, Reglamento (UE) 2023/1115) exige que el ganado bovino, el cacao, el café, la palma aceitera, la soja, la madera, el caucho y los productos derivados enumerados que se comercialicen en la UE estén libres de deforestación posterior al 31 de diciembre de 2020, se produzcan legalmente y se declaren en el sistema de información TRACES. Se aplica desde el 30 de diciembre de 2026 a los operadores medianos y grandes, y desde el 30 de junio de 2027 a los demás microoperadores y pequeños operadores.
@@ -128,3 +130,6 @@ El acto delegado mantuvo las siete materias primas principales y retiró del ane
 ## Citar esta página
 
 Mimirwiki. "Reglamento de la UE sobre deforestación." Versión 57ce9d5d, 2026-11-30. https://mimirwiki.com/es/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/eu-deforestation-regulation](https://mimirwiki.com/es/wiki/eu-deforestation-regulation)

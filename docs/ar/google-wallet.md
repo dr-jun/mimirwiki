@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/google-wallet](https://mimirwiki.com/ar/wiki/google-wallet)
+
 # محفظة Google (Google Wallet)
 
 > على iPhone (أُطلقت في الولايات المتحدة في 17 نوفمبر 2026)، تخزن محفظة Google بطاقات الصعود والتذاكر وبطاقات الولاء واللياقة والإيصالات وتتبع الطرود من Gmail والبطاقات المحفوظة للدفع عبر Google Pay في عمليات الشراء الإلكترونية، لكنها لا تدعم الدفع بالنقر في المتاجر.
@@ -108,3 +110,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "محفظة Google (Google Wallet)." الإصدار da199c04, 2026-11-26. https://mimirwiki.com/ar/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/google-wallet](https://mimirwiki.com/ar/wiki/google-wallet)

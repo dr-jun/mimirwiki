@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/berkshire-hathaway
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/berkshire-hathaway](https://mimirwiki.com/fr/wiki/berkshire-hathaway)
+
 # Berkshire Hathaway
 
 > Berkshire Hathaway (NYSE : BRK.A, BRK.B) est une société holding américaine diversifiée longtemps dirigée par Warren E. Buffett, qui en a été le président à partir de 1970 avant de quitter ses fonctions de directeur général (CEO) le 31 décembre 2025, puis la présidence du conseil en septembre 2026. Le 1er décembre 2026, Berkshire a annoncé le décès de son président émérite Warren Buffett à l'âge de 96 ans. Au moment de l'annonce, Greg Abel occupait le poste de directeur général et Howard Buffett celui de président du conseil d'administration, des fonctions déjà distinctes du titre émérite de Buffett.
@@ -127,3 +129,6 @@ Pour les neuf premiers mois de 2026, Berkshire Hathaway a publié 37 034 million
 ## Citer cette page
 
 Mimirwiki. "Berkshire Hathaway." Version c2cba4b4, 2026-12-02. https://mimirwiki.com/fr/wiki/berkshire-hathaway
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/berkshire-hathaway](https://mimirwiki.com/fr/wiki/berkshire-hathaway)

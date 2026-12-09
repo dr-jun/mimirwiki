@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neladalkib
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/neladalkib](https://mimirwiki.com/ja/wiki/neladalkib)
+
 # Neladalkib（Nelkarmi）
 
 > 2026年11月17日、米国食品医薬品局（FDA）は、アレクチニブのみの1レジメンのALK TKI前治療歴を有する、または2レジメン以上のALK TKIおよび白金製剤ベース化学療法の前治療歴を有する局所進行性または転移性ALK陽性非小細胞肺癌（NSCLC）の成人患者を対象として、Nelkarmi（neladalkib、NDA 220936、推奨用量：150 mgを1日1回経口投与）を迅速承認した。第1/2相ALKOVE-1試験（NCT05384626）において、neladalkibはアレクチニブ後コホート（N=67）で確定全奏効率（ORR）49%（頭蓋内ORR 55%）、2レジメン以上のALK TKIおよび白金化学療法後コホート（N=155）でORR 32%（頭蓋内ORR 26%）を達成し、両コホートとも奏効例の半数以上で12か月以上の奏効持続が認められた。
@@ -141,3 +143,6 @@ Nelkarmi（neladalkib / NVL-655）はNuvalent, Inc.によって創製・開発�
 ## このページを引用する
 
 Mimirwiki. "Neladalkib（Nelkarmi）." 版 faded304, 2026-11-23. https://mimirwiki.com/ja/wiki/neladalkib
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/neladalkib](https://mimirwiki.com/ja/wiki/neladalkib)

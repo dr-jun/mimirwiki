@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/luhn-algorithm](https://mimirwiki.com/hi/wiki/luhn-algorithm)
+
 # लून एल्गोरिदम (Luhn Algorithm)
 
 > लून एल्गोरिदम संख्यात्मक पहचानकर्ताओं में टाइपिंग की अनजानी गलतियाँ पकड़ने का मॉड्यूलस-10 जाँच अंक सूत्र है। IBM के वैज्ञानिक हांस पीटर लून ने इसके अमेरिकी पेटेंट US2950048A का आवेदन 20 जुलाई 1954 को दाखिल किया था। पेटेंट 23 अगस्त 1960 को दिया गया। यह विधि दाईं ओर से एक छोड़कर हर दूसरे अंक को दोगुना करती है और सभी परिणामी अंकों का योग 10 से विभाज्य है या नहीं, यह जाँचती है। भुगतान कार्ड के PAN, मोबाइल उपकरणों के IMEI और अमेरिकी राष्ट्रीय प्रदाता पहचानकर्ताओं (NPI) में इसका उपयोग केवल प्रारूप की वैधता जाँचने के लिए होता है।
@@ -121,3 +123,6 @@ CMS, NPI का जाँच अंक ऐसे निकालता है �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "लून एल्गोरिदम (Luhn Algorithm)." संस्करण 7f11eb3c, 2026-12-04. https://mimirwiki.com/hi/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/luhn-algorithm](https://mimirwiki.com/hi/wiki/luhn-algorithm)

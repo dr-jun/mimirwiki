@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/microsoft-copilot](https://mimirwiki.com/hi/wiki/microsoft-copilot)
+
 # माइक्रोसॉफ्ट कोपायलट (Microsoft Copilot)
 
 > नवंबर 2026 तक, माइक्रोसॉफ्ट कोपायलट में copilot.cloud.microsoft पर निःशुल्क वेब-आधारित Copilot Chat, प्रति उपयोगकर्ता प्रति माह $30 का भुगतान वाला Microsoft 365 Copilot सीट लाइसेंस (एंटरप्राइज़ ऐड-ऑन), SMB के लिए Microsoft Copilot Business बंडल ($18-$32 प्रति उपयोगकर्ता प्रति माह), उच्च स्तरीय Microsoft 365 E7 योजना, तथा उपयोग के आधार पर शुल्क वाले Copilot Studio और Cowork एजेंट शामिल हैं। 2026 के अंत में, Microsoft ने अपनी मॉडल सूची OpenAI से आगे बढ़ाते हुए Anthropic के Claude मॉडलों को स्वीकृत उप-प्रोसेसर के रूप में जोड़ा।
@@ -146,3 +148,6 @@ Microsoft Copilot Chat बुनियादी वेब-आधारित स
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "माइक्रोसॉफ्ट कोपायलट (Microsoft Copilot)." संस्करण b3e2bc66, 2026-11-23. https://mimirwiki.com/hi/wiki/microsoft-copilot
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/microsoft-copilot](https://mimirwiki.com/hi/wiki/microsoft-copilot)

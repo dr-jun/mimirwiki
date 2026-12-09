@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/sap](https://mimirwiki.com/es/wiki/sap)
+
 # SAP
 
 > Fundada en 1972, SAP SE emplea a más de 110.000 personas en todo el mundo. En el ejercicio 2025 registró ingresos totales de 36.800 millones de euros según criterios distintos de las NIIF. En el tercer trimestre de 2026 superó por primera vez los 10.000 millones de euros en ingresos trimestrales, con un total de 10.270 millones, impulsados por 6.668 millones en ingresos de la nube. Su cartera de pedidos de servicios en la nube a corto plazo ascendió a 24.144 millones de euros. Al 29 de noviembre de 2026, el formulario 6-K de SAP SE ante la SEC y sus publicaciones del tercer trimestre documentan la transición a la nube y el programa de recompra de acciones de 10.000 millones de euros.
@@ -130,3 +132,6 @@ No. Al 29 de noviembre de 2026, los formularios 6-K presentados por SAP SE ante 
 ## Citar esta página
 
 Mimirwiki. "SAP." Versión 37f6db98, 2026-11-29. https://mimirwiki.com/es/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/sap](https://mimirwiki.com/es/wiki/sap)

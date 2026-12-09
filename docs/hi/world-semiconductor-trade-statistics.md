@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/hi/wiki/world-semiconductor-trade-statistics)
+
 # World Semiconductor Trade Statistics
 
 > 1986 में स्थापित गैर-लाभकारी उद्योग संगठन WSTS चार वैश्विक क्षेत्रों में 150 से अधिक उत्पाद श्रेणियों के मासिक, तिमाही और वार्षिक राजस्व तथा आपूर्ति के आँकड़े सीधे सदस्य अर्धचालक कंपनियों से जुटाता है। यह वसंत और शरद ऋतु में आम सहमति पर आधारित पूर्वानुमान जारी करता है। 1 दिसंबर 2026 को जारी शरद 2026 के पूर्वानुमान में वैश्विक अर्धचालक बिक्री 2026 में 1.8 ट्रिलियन अमेरिकी डॉलर (+127%) और 2027 में 2.6 ट्रिलियन अमेरिकी डॉलर (+44.1%) तक पहुँचने का अनुमान था।
@@ -125,3 +127,6 @@ Blue Book जैसी WSTS की मासिक रिपोर्टों �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "World Semiconductor Trade Statistics." संस्करण a3bb3b07, 2026-12-05. https://mimirwiki.com/hi/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/hi/wiki/world-semiconductor-trade-statistics)

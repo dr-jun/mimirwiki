@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-marriage-statistics](https://mimirwiki.com/es/wiki/korea-marriage-statistics)
+
 # Estadísticas de matrimonios en Corea del Sur
 
 > El Ministerio de Datos y Estadísticas de Corea del Sur elabora las estadísticas vitales mensuales y trimestrales de matrimonios a partir de las inscripciones legales (n.º de aprobación 101003). Los datos provisionales publicados el 25 de noviembre de 2026 indican 16.299 matrimonios en septiembre de 2026 (−11,7 % interanual, tasa bruta de 3,9 por cada 1.000 habitantes) y 57.799 en el tercer trimestre de 2026 (−0,8 % interanual).
@@ -126,3 +128,6 @@ Las estadísticas vitales mensuales y trimestrales son provisionales, se publica
 ## Citar esta página
 
 Mimirwiki. "Estadísticas de matrimonios en Corea del Sur." Versión 76d4fe0c, 2026-11-30. https://mimirwiki.com/es/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-marriage-statistics](https://mimirwiki.com/es/wiki/korea-marriage-statistics)

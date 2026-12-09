@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/zh/wiki/new-york-times-v-spacex-super-intelligence)
+
 # 纽约时报公司诉 SpaceX Super Intelligence LLC 案
 
 > 2026年12月7日，纽约时报公司在美国加利福尼亚北区联邦地区法院起诉 SpaceX 子公司 SpaceX Super Intelligence LLC（SpaceXSI）。该公司是 xAI Corp. 和 SpaceXAI Corp. 的继承实体。起诉状提出两项主张：直接侵犯版权，以及违反《数字千年版权法》（DMCA）第1202条移除版权管理信息，涉及 Grok 大语言模型训练、实时检索增强生成（RAG）及聊天机器人输出。案件于12月8日交由威廉·H·奥里克法官审理。截至12月9日，案件仍处于起诉初期，被告尚未回应，法院也尚未就实体问题作出裁决。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "纽约时报公司诉 SpaceX Super Intelligence LLC 案." 版本 26d19221, 2026-12-09. https://mimirwiki.com/zh/wiki/new-york-times-v-spacex-super-intelligence
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/zh/wiki/new-york-times-v-spacex-super-intelligence)

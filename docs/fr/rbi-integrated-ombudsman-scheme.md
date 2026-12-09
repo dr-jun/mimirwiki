@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/fr/wiki/rbi-integrated-ombudsman-scheme)
+
 # Dispositif intégré de médiation de la RBI
 
 > Le RB-IOS est le dispositif unifié et gratuit de la Banque de réserve de l’Inde pour traiter les réclamations des clients des banques, de certaines sociétés financières non bancaires (NBFC), des émetteurs non bancaires d’instruments de paiement prépayés et des sociétés d’information sur le crédit. Il repose sur le principe « Un pays, un médiateur ». Le RB-IOS de 2026 a remplacé celui de 2021 le 1er juillet 2026. Publié le 2 décembre 2026, le rapport annuel 2025-2026 couvre la période d’avril 2025 à mars 2026, régie par le dispositif de 2021.
@@ -121,3 +123,6 @@ Non. Le dispositif intégré de médiation de la Banque de réserve de l’Inde 
 ## Citer cette page
 
 Mimirwiki. "Dispositif intégré de médiation de la RBI." Version 38038a82, 2026-12-05. https://mimirwiki.com/fr/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/fr/wiki/rbi-integrated-ombudsman-scheme)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/deepseek](https://mimirwiki.com/pt/wiki/deepseek)
+
 # DeepSeek
 
 > Em novembro de 2026, a API da DeepSeek oferece dois modelos com contexto de 1 milhão de tokens e saída máxima de 384 mil tokens: deepseek-flash (DeepSeek-V4.1-Flash-1017) e deepseek-v4-pro (DeepSeek-V4-Pro-0813). Os preços fora de pico correspondem à metade dos preços de pico, e as APIs de Busca, Fetch, OCR e voz são cobradas à parte. Desde as 12:00 (horário de Pequim) de 18 de novembro de 2026, as chamadas de ferramentas de busca e de obtenção de páginas web no servidor, feitas durante a chamada a um modelo, não são mais cobradas. Modelos anteriores incluem o DeepSeek-V3 (671 bilhões de parâmetros totais e 37 bilhões ativados) e o modelo de raciocínio DeepSeek-R1.
@@ -142,3 +144,6 @@ A Política de Privacidade da DeepSeek afirma que a empresa coleta, processa e a
 ## Citar esta página
 
 Mimirwiki. "DeepSeek." Versão 81a9b3f6, 2026-11-25. https://mimirwiki.com/pt/wiki/deepseek
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/deepseek](https://mimirwiki.com/pt/wiki/deepseek)

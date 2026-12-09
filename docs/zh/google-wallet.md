@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/google-wallet](https://mimirwiki.com/zh/wiki/google-wallet)
+
 # Google Wallet（谷歌钱包）
 
 > 在美国于2026-11-17推出的 iPhone 版 Google Wallet 可存放登机牌、活动票券、会员卡和健身卡、收据、来自 Gmail 的包裹追踪信息，以及用于 Google Pay 线上结账的已保存支付卡，但不支持线下碰一碰支付。
@@ -108,3 +110,6 @@ iPhone 用户可以存放电子登机牌、活动票券、会员卡和健身房�
 ## 引用本页
 
 Mimirwiki. "Google Wallet（谷歌钱包）." 版本 cf7562b6, 2026-11-26. https://mimirwiki.com/zh/wiki/google-wallet
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/google-wallet](https://mimirwiki.com/zh/wiki/google-wallet)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/hi/wiki/frontier-ai-safety-evaluations)
+
 # अत्याधुनिक एआई के सुरक्षा मूल्यांकन
 
 > अत्याधुनिक एआई के सुरक्षा मूल्यांकन जाँचते हैं कि उन्नत प्रणालियाँ साइबर सुरक्षा, मानव नियंत्रण खोने, लोगों को प्रभावित करने या राष्ट्रीय सुरक्षा के लिहाज से गंभीर जोखिम पैदा करती हैं या नहीं। ब्रिटेन का एआई सुरक्षा संस्थान (AISI, जिसका नाम फ़रवरी 2025 में बदला गया) और अमेरिका में NIST का एआई मानक और नवाचार केंद्र (CAISI) जैसे सरकार-समर्थित संस्थान डेवलपरों के साथ समझौतों के तहत तैनाती से पहले मूल्यांकन करते हैं। 8 दिसंबर 2026 को माइक्रोसॉफ्ट ने 'AI Safety Can't Wait' प्रकाशित किया, जिसमें अधिक व्यापक परीक्षण, खतरनाक क्षमताओं पर वैधानिक सीमाएँ, जोखिम-आधारित ग्राहक पहचान (KYC) नियंत्रण और अंतरराष्ट्रीय समन्वय की माँग की गई।
@@ -120,3 +122,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अत्याधुनिक एआई के सुरक्षा मूल्यांकन." संस्करण eb4d59ac, 2026-12-09. https://mimirwiki.com/hi/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/hi/wiki/frontier-ai-safety-evaluations)

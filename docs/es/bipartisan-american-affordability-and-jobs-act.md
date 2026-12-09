@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026
 
 > La Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026 (H.R. 2347, BAAJA) es una ley federal sobre permisos y energía promulgada el 3 de diciembre de 2026. Modifica las leyes de Política Ambiental Nacional, de Agua Limpia, de Especies en Peligro de Extinción, Federal de Electricidad y Nacional de Preservación Histórica. Fija plazos de 150 días para presentar determinadas impugnaciones judiciales, amplía a 10 años la vigencia máxima de los permisos NPDES y establece reglas para repartir entre los usuarios del servicio eléctrico los costos asociados a los centros de datos.
@@ -124,3 +126,6 @@ El proyecto H.R. 2347 se aprobó originalmente con el título Survivor Justice T
 ## Citar esta página
 
 Mimirwiki. "Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026." Versión f9dda11d, 2026-12-07. https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act)

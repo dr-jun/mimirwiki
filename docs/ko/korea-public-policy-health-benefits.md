@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ko/wiki/korea-public-policy-health-benefits)
+
 # 한국 건강보험 공공정책급여 (Public Policy Health Benefits in South Korea)
 
 > 한국 건강보험 공공정책급여는 2026년 11월 27일 보건복지부가 입법예고한 보상 제도로 2027년 1월 1일 시행을 목표로 한다. 필수진료체계 유지와 협력 성과를 차등 보상하는 동시에, 지역 의료기관 진료비의 지정 지역 가산분에 대한 환자 본인부담을 전액 면제한다.
@@ -119,3 +121,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 건강보험 공공정책급여 (Public Policy Health Benefits in South Korea)." 버전 e9990d6b, 2026-11-28. https://mimirwiki.com/ko/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ko/wiki/korea-public-policy-health-benefits)

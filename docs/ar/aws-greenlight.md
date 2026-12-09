@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/aws-greenlight
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/aws-greenlight](https://mimirwiki.com/ar/wiki/aws-greenlight)
+
 # AWS Greenlight
 
 > أُعلن عن AWS Greenlight في إصدار المعاينة بتاريخ 1 ديسمبر 2026 خلال مؤتمر AWS re:Invent، وهي تترجم الإجراءات المكتوبة باللغة الطبيعية أو الموثقة إلى منطق صوري وتستخدم محللها Dogwood analyzer للبحث في كل تسلسل ممكن لاستدعاءات أدوات الوكيل داخل الجلسة قبل تفعيل السياسات. وعلى عكس اختبارات الوحدة التي تفحص الأمثلة المكتوبة فقط، تحدد Greenlight ما إذا كانت القاعدة Verified أو Not verified (مع تتبع مثال مضاد) أو Inconclusive، ويمكنها إعادة تشغيل سجلات الاستدعاء السابقة لمعاينة أثر التطبيق. ولا يزال موعد الإتاحة العامة ونطاق ما بعد المعاينة غير معلنين.
@@ -121,3 +123,6 @@ AWS Greenlight (الموثقة رسميا باسم AWS Greenlight for Agents) ه
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "AWS Greenlight." الإصدار e0139001, 2026-12-02. https://mimirwiki.com/ar/wiki/aws-greenlight
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/aws-greenlight](https://mimirwiki.com/ar/wiki/aws-greenlight)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation)
+
 # Система присвоения статуса космических новых технологий Южной Кореи
 
 > Система присвоения статуса космических новых технологий Южной Кореи (Space New Technology Designation) является программой сертификации, которую администрирует Корейское аэрокосмическое управление (KASA). Она оценивает отечественные космические технологии и поддерживает их коммерциализацию и государственные закупки. 25 ноября 2026 года KASA объявило о присвоении четырёх статусов третьего раунда в категориях спутников, ракет-носителей и новой категории космической биотехнологии, что расширяет сертификацию за пределы традиционных аппаратных сегментов.
@@ -115,3 +117,6 @@ KASA присвоило статус компактному блоку SAR-си�
 ## Цитировать эту страницу
 
 Mimirwiki. "Система присвоения статуса космических новых технологий Южной Кореи." Версия 59e52f8b, 2026-11-28. https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cloudflare](https://mimirwiki.com/hi/wiki/cloudflare)
+
 # Cloudflare
 
 > Cloudflare, Inc. सैन फ़्रांसिस्को स्थित प्रौद्योगिकी कंपनी है, जो न्यूयॉर्क स्टॉक एक्सचेंज में NET प्रतीक के तहत सूचीबद्ध है। इसका वैश्विक नेटवर्क CDN, DNS, DDoS से सुरक्षा, वेब अनुप्रयोग फ़ायरवॉल, Zero Trust और Workers व R2 जैसी सर्वररहित डेवलपर सेवाएँ उपलब्ध कराता है। इसके फ़ॉर्म 10-K के अनुसार वित्त वर्ष 2025 में राजस्व 2,167.9 मिलियन अमेरिकी डॉलर था और पूर्णकालिक कर्मचारियों की संख्या 5,156 थी।
@@ -244,3 +246,6 @@ Cloudflare, Inc. के श्रेणी A के साधारण शेय
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Cloudflare." संस्करण c90a717f, 2026-11-21. https://mimirwiki.com/hi/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cloudflare](https://mimirwiki.com/hi/wiki/cloudflare)

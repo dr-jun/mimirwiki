@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/minimal-fab](https://mimirwiki.com/ru/wiki/minimal-fab)
+
 # Minimal Fab
 
 > Minimal Fab обрабатывает пластины диаметром 12,5 мм в локальных чистых зонах внутри стандартных установок шириной 30 см. Между установками пластины перемещаются в герметичных контейнерах. Капитальные затраты составляют около 1/1000 от затрат на традиционную крупную фабрику. AIST начал разработку в 2007 году, а в 2019 году совместно с JAXA продемонстрировал работоспособную микросхему класса 1000 транзисторов. В ноябре 2026 года был анонсирован мобильный комплекс mobileFab на базе грузовика для практического обучения по всей Японии.
@@ -122,3 +124,6 @@ mobileFab представляет собой разработанный орг�
 ## Цитировать эту страницу
 
 Mimirwiki. "Minimal Fab." Версия 28ef9fad, 2026-11-29. https://mimirwiki.com/ru/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/minimal-fab](https://mimirwiki.com/ru/wiki/minimal-fab)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/deepseek-harness
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/deepseek-harness](https://mimirwiki.com/ar/wiki/deepseek-harness)
+
 # DeepSeek Harness
 
 > DeepSeek Harness ‏(dsh) هو إطار تشغيل مفتوح المصدر لوكلاء الذكاء الاصطناعي من DeepSeek AI، يعتمد على إضافات Cordis ويتوفر في إصدار معاينة للمطوّرين. قدّم الإصدار التمهيدي dsh-v0.2.3-alpha.3 في 28 نوفمبر 2026 حزمتي المراسلة الفورية التجريبيتين @deepseek-ai/dsh-im و@deepseek-ai/dsh-im-bundle لمنصتَي Feishu/Lark وQQ، إلى جانب إدارة موصّلات MCP وإضافات صوتية.
@@ -117,3 +119,6 @@ DeepSeek Harness (`dsh`) هو بيئة تشغيل مفتوحة المصدر لت
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "DeepSeek Harness." الإصدار 2adcc5e2, 2026-11-30. https://mimirwiki.com/ar/wiki/deepseek-harness
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/deepseek-harness](https://mimirwiki.com/ar/wiki/deepseek-harness)

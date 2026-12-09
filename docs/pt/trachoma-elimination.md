@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/trachoma-elimination](https://mimirwiki.com/pt/wiki/trachoma-elimination)
+
 # Eliminação do tracoma como problema de saúde pública
 
 > O tracoma é a principal causa infecciosa de cegueira no mundo, afetando cerca de 1,9 milhão de pessoas com deficiência visual ou cegueira e deixando 92 milhões em risco em áreas endêmicas até março de 2026. Em 2 de dezembro de 2026, a OMS validou a Namíbia por ter eliminado o tracoma como problema de saúde pública, tornando a Namíbia o 12.º país da Região Africana da OMS e o 35.º globalmente a alcançar a validação (após Timor-Leste em setembro de 2026). A validação da eliminação não significa erradicação; os países mantêm vigilância de rotina e cuidados para triquíase.
@@ -126,3 +128,6 @@ SAFE significa Cirurgia (Surgery) para tratar cicatrizes palpebrais avançadas (
 ## Citar esta página
 
 Mimirwiki. "Eliminação do tracoma como problema de saúde pública." Versão 2d7462d2, 2026-12-02. https://mimirwiki.com/pt/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/trachoma-elimination](https://mimirwiki.com/pt/wiki/trachoma-elimination)

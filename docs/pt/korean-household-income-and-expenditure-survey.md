@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/pt/wiki/korean-household-income-and-expenditure-survey)
+
 # Pesquisa de Renda e Despesas das Famílias (Coreia do Sul)
 
 > A Pesquisa de Renda e Despesas das Famílias é a pesquisa nacional trimestral da Coreia do Sul sobre renda mensal, gastos e distribuição de renda das famílias, abrangendo todas as famílias com uma ou mais pessoas. No relatório do terceiro trimestre de 2026, divulgado em 26 de novembro de 2026, a renda familiar nominal mensal cresceu 0.8% em relação ao ano anterior, chegando a 5.480.000 KRW, enquanto a renda real caiu 2.1%. A renda disponível recuou 1.7%, para 4.306.000 KRW.
@@ -117,3 +119,6 @@ No terceiro trimestre de 2026, a razão quintílica de participação na renda d
 ## Citar esta página
 
 Mimirwiki. "Pesquisa de Renda e Despesas das Famílias (Coreia do Sul)." Versão ca8b79f8, 2026-11-26. https://mimirwiki.com/pt/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/pt/wiki/korean-household-income-and-expenditure-survey)

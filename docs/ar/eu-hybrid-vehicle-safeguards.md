@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards)
+
 # إجراءات وقائية للمركبات الهجينة في الاتحاد الأوروبي (EU Hybrid Vehicle Safeguards)
 
 > الإجراءات الوقائية للمركبات الهجينة في الاتحاد الأوروبي حصص استيراد مؤقتة للاتحاد الأوروبي تسري اعتباراً من 1 ديسمبر 2026 على سيارات الركاب الهجينة الجديدة (HEV، بما في ذلك الهجينة الخفيفة) والهجينة القابلة للشحن (PHEV) من جميع بلدان المنشأ. تُخصَّص للصين حصة قدرها 191,780 مركبة حتى 18 يونيو 2027 (350,000 مركبة سنوياً)، ويُحظر استيراد ما يتجاوز الحصص المخصصة بينما تستكمل المفوضية تحقيقها.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إجراءات وقائية للمركبات الهجينة في الاتحاد الأوروبي (EU Hybrid Vehicle Safeguards)." الإصدار 0ffca535, 2026-11-27. https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards)

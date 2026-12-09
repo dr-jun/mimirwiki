@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-open-source-festival
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-open-source-festival](https://mimirwiki.com/ar/wiki/korea-open-source-festival)
+
 # مهرجان كوريا للمصادر المفتوحة
 
 > أقيم مهرجان كوريا للمصادر المفتوحة 2026 في 2 ديسمبر 2026 بمركز COEX في سيول، وجمع مطوري المصادر المفتوحة وشركاء الصناعة والهيئات العامة حول منظومات الذكاء الاصطناعي الوكيل والروبوتات. وشهد الحدث الذكرى العشرين لمسابقة مطوري المصادر المفتوحة، التي استقطبت 331 فريقًا (738 مشاركًا) ومنحت 24 فريقًا فائزًا جوائز بإجمالي 67.3 مليون وون كوري. وخلال المهرجان، وقعت NIPA مذكرة تفاهم مع هيونداي موتور وكيا وهيونداي موبيس وهيونداي أوتوإيفر بشأن الامتثال لتراخيص المصادر المفتوحة وإدارة سلسلة توريد برمجيات السيارات.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مهرجان كوريا للمصادر المفتوحة." الإصدار 905068e7, 2026-12-02. https://mimirwiki.com/ar/wiki/korea-open-source-festival
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-open-source-festival](https://mimirwiki.com/ar/wiki/korea-open-source-festival)

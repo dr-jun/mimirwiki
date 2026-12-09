@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/wiki/us-federal-income-tax-brackets)
+
 # U.S. federal individual income tax brackets
 
 > Under the progressive U.S. federal income tax system, each marginal rate applies only to taxable income within its bracket rather than to a taxpayer's entire income. On November 5, 2026, the IRS issued Revenue Procedure 2026-35 setting tax year 2027 inflation adjustments (generally for returns filed in 2028). For 2027, the standard deduction rises to $16,600 for single filers, $33,200 for married couples filing jointly, and $24,925 for heads of household, while the 37% top marginal rate begins above $661,375 for single filers ($793,650 married filing jointly).
@@ -124,3 +126,6 @@ No. U.S. federal income tax brackets are progressive marginal rates, meaning eac
 ## Cite this page
 
 Mimirwiki. "U.S. federal individual income tax brackets." Version f830402b, 2026-12-09. https://mimirwiki.com/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/wiki/us-federal-income-tax-brackets)

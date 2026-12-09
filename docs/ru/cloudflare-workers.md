@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cloudflare-workers](https://mimirwiki.com/ru/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workers это платформа бессерверных вычислений от Cloudflare, которая выполняет JavaScript, TypeScript, Python, Rust и WebAssembly в глобальной сети с помощью изолятов V8 и среды выполнения workerd. Анонсирована в 2017 году, предоставляет стандартные веб-API, совместимость с Node.js и привязки к хранилищам. По состоянию на 2026-11-23 Cloudflare предлагает тарифы Workers Free и Workers Paid от 5 долларов США в месяц.
@@ -235,3 +237,6 @@ workerd (произносится «уоркер-ди») это серверна
 ## Цитировать эту страницу
 
 Mimirwiki. "Cloudflare Workers." Версия b55ae0cb, 2026-11-25. https://mimirwiki.com/ru/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cloudflare-workers](https://mimirwiki.com/ru/wiki/cloudflare-workers)

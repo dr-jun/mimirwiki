@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/anthropic
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/anthropic](https://mimirwiki.com/pt/wiki/anthropic)
+
 # Anthropic
 
 > A Anthropic, PBC é uma sociedade de benefício público de Delaware (Nasdaq: ANT) que desenvolve a família de modelos de IA Claude sob sua Política de Escalonamento Responsável. Após a oferta pública inicial de novembro de 2026 e a pausa de seis semanas no pré-treinamento, a Anthropic e a AWS anunciaram, em 2 de dezembro de 2026, a execução de inferência com Claude em centros de dados dos clientes por meio do AWS AI Factories. Em 4 de dezembro, o diretor científico Jared Kaplan publicou a tendência da perda no pré-treinamento da Anthropic e propôs combinar métricas de perda, testes de referência de capacidades e avaliações independentes para orientar o ritmo de desenvolvimento da IA de fronteira.
@@ -179,3 +181,6 @@ O diretor científico Jared Kaplan divulgou a curva de perda no pré-treinamento
 ## Citar esta página
 
 Mimirwiki. "Anthropic." Versão 62871e62, 2026-12-05. https://mimirwiki.com/pt/wiki/anthropic
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/anthropic](https://mimirwiki.com/pt/wiki/anthropic)

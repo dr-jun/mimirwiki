@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates)
+
 # जापान के सकल घरेलू उत्पाद के तिमाही अनुमान
 
 > जापान के कैबिनेट कार्यालय का आर्थिक एवं सामाजिक अनुसंधान संस्थान (ESRI) तिमाही राष्ट्रीय लेखा आँकड़े दो चरणों में जारी करता है। जापान मानक समय (JST) के अनुसार सुबह 8:50 बजे जारी इन अनुमानों में वास्तविक GDP (2020 के श्रृंखला-संबद्ध येन) और नाममात्र GDP की पिछली तिमाही के मुकाबले वृद्धि, उसकी वार्षिकीकृत दर और माँग के घटकों का योगदान दिया जाता है।
@@ -130,3 +132,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "जापान के सकल घरेलू उत्पाद के तिमाही अनुमान." संस्करण 47537602, 2026-12-07. https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates)

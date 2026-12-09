@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/rokits](https://mimirwiki.com/hi/wiki/rokits)
+
 # ROKITS
 
 > KASI का अंतरिक्ष मौसम इमेजिंग उपकरण ROKITS 27 नवंबर 2025 को नूरी रॉकेट की चौथी उड़ान में CAS500-3 के साथ प्रक्षेपित हुआ। दृश्य प्रकाश के तीन लेंसों (557.7 nm, 630.0 nm और दृश्य प्रकाश का विस्तृत वर्णक्रमीय बैंड) और 90° के दृश्य क्षेत्र से यह लगभग 200 मीटर के विभेदन पर 700 किमी से अधिक चौड़ी द्विविमीय छवियाँ लेता है। 3 दिसंबर 2026 को KASI ने ध्रुवीय ज्योति के एक वर्ष के अवलोकन परिणाम जारी किए और मई 2028 तक मिशन के विस्तार की पुष्टि की।
@@ -121,3 +123,6 @@ ROKITS का प्रक्षेपण 27 नवंबर 2025 को नू�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ROKITS." संस्करण 14254a54, 2026-12-06. https://mimirwiki.com/hi/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/rokits](https://mimirwiki.com/hi/wiki/rokits)

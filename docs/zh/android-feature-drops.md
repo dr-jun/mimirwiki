@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/android-feature-drops
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/android-feature-drops](https://mimirwiki.com/zh/wiki/android-feature-drops)
+
 # Android 功能更新（Android Feature Drops）
 
 > Google 定期公布 Android 功能更新，并通过 Google 系统服务和应用更新向 Android 设备推送，无需等待年度系统大版本发布。2026 年 12 月 1 日公布的更新包含七项新功能，包括用于在附近设备间传输内容的 Tap to Share、照片转视频工具以及家庭设置改进。支持范围和推送时间因硬件、地区和账号而异。
@@ -112,3 +114,6 @@ Google 通过 Google 系统服务的模块化更新和 Google Play 应用更新�
 ## 引用本页
 
 Mimirwiki. "Android 功能更新（Android Feature Drops）." 版本 2120638c, 2026-12-05. https://mimirwiki.com/zh/wiki/android-feature-drops
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/android-feature-drops](https://mimirwiki.com/zh/wiki/android-feature-drops)

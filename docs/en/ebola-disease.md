@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ebola-disease](https://mimirwiki.com/wiki/ebola-disease)
+
 # Ebola disease
 
 > Ebola disease is a severe filovirus illness with an average case fatality rate near 50%; the ongoing 2026 Bundibugyo virus outbreak in the DRC reached 11,613 confirmed cases and 5,678 deaths (48.9% CFR) as of 2026-11-17 (11,645 cases and 5,683 deaths across all affected countries per CDC figures reported by Contagion Live), with no approved vaccine or specific treatment for the Bundibugyo species.
@@ -117,3 +119,6 @@ Counts differ because agencies use different data cut-off dates (for example, No
 ## Cite this page
 
 Mimirwiki. "Ebola disease." Version 65d61413, 2026-11-26. https://mimirwiki.com/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ebola-disease](https://mimirwiki.com/wiki/ebola-disease)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/it/wiki/healthcare-provider-taxonomy)
+
 # Sistema di codici della tassonomia degli operatori sanitari
 
 > Negli Stati Uniti, il National Uniform Claim Committee (NUCC) gestisce questa tassonomia amministrativa, basata su codici alfanumerici di 10 caratteri e articolata in tre livelli: raggruppamento, classificazione e area di specializzazione. Gli operatori scelgono i codici quando richiedono un National Provider Identifier (NPI) tramite il NPPES. Gli aggiornamenti escono a gennaio e luglio ed entrano in vigore rispettivamente il 1º aprile e il 1º ottobre. La versione corrente è la 26.1, pubblicata il 1º luglio 2026.
@@ -123,3 +125,6 @@ No. I codici di tassonomia sono classificazioni amministrative scelte dagli oper
 ## Cita questa pagina
 
 Mimirwiki. "Sistema di codici della tassonomia degli operatori sanitari." Versione caa1cf9c, 2026-12-04. https://mimirwiki.com/it/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/it/wiki/healthcare-provider-taxonomy)

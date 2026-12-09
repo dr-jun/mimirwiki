@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/form-10-q](https://mimirwiki.com/wiki/form-10-q)
+
 # Form 10-Q
 
 > Form 10-Q is the quarterly report required of covered U.S. reporting companies under 17 CFR §249.308a, §240.13a-13, and §240.15d-13 for each of the first three fiscal quarters (no separate Form 10-Q is required for the fourth quarter). Filing deadlines are 40 days after quarter-end for large accelerated and accelerated filers and 45 days for other registrants. Although its interim financial statements are generally unaudited, Regulation S-X §210.10-01(d) requires prior review by an independent public accountant.
@@ -123,3 +125,6 @@ Form 10-Q covers a single interim quarter with condensed, unaudited (but account
 ## Cite this page
 
 Mimirwiki. "Form 10-Q." Version 683f2e54, 2026-12-04. https://mimirwiki.com/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/wiki/form-10-q](https://mimirwiki.com/wiki/form-10-q)

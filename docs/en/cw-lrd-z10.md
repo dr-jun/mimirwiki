@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cw-lrd-z10](https://mimirwiki.com/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > Reported in The Astrophysical Journal Letters (November 24, 2026) and announced by the University of Tokyo's Kavli IPMU on November 25, 2026, CW-LRD-z10 has a measured spectroscopic redshift of z = 10.36, placing it roughly 450 million years after the Big Bang. Researchers describe it as the most distant Little Red Dot candidate observed to date, though follow-up observations are still needed to confirm its final classification, black hole presence, and mass.
@@ -114,3 +116,6 @@ CW-LRD-z10 was observed with the James Webb Space Telescope (JWST) and reported 
 ## Cite this page
 
 Mimirwiki. "CW-LRD-z10." Version aa5e5d21, 2026-11-29. https://mimirwiki.com/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cw-lrd-z10](https://mimirwiki.com/wiki/cw-lrd-z10)

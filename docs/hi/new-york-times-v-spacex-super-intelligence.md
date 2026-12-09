@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/hi/wiki/new-york-times-v-spacex-super-intelligence)
+
 # द न्यूयॉर्क टाइम्स कंपनी बनाम स्पेसएक्स सुपर इंटेलिजेंस एलएलसी
 
 > 7 दिसंबर 2026 को द न्यूयॉर्क टाइम्स कंपनी ने कैलिफ़ोर्निया के उत्तरी ज़िले में स्पेसएक्स की सहायक कंपनी स्पेसएक्स सुपर इंटेलिजेंस एलएलसी (SpaceXSI) पर मुकदमा दायर किया। SpaceXSI, xAI Corp. और SpaceXAI Corp. की उत्तराधिकारी है। शिकायत में Grok के बड़े भाषा मॉडल (LLM) के प्रशिक्षण, वास्तविक समय में बाहरी सामग्री प्राप्त कर उत्तर तैयार करने (RAG) और चैटबॉट के उत्तरों के संबंध में दो दावे हैं। ये सीधे कॉपीराइट उल्लंघन और DMCA की धारा 1202 के तहत कॉपीराइट प्रबंधन संबंधी जानकारी हटाने के दावे हैं। मामला 8 दिसंबर 2026 को न्यायाधीश विलियम एच. ऑरिक को सौंपा गया। 9 दिसंबर 2026 तक यह प्रारंभिक शिकायत के चरण में था और प्रतिवादी का जवाब या मामले के गुण-दोष पर कोई अदालती निर्णय नहीं आया था।
@@ -121,3 +123,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "द न्यूयॉर्क टाइम्स कंपनी बनाम स्पेसएक्स सुपर इंटेलिजेंस एलएलसी." संस्करण 78d9d78e, 2026-12-09. https://mimirwiki.com/hi/wiki/new-york-times-v-spacex-super-intelligence
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/hi/wiki/new-york-times-v-spacex-super-intelligence)

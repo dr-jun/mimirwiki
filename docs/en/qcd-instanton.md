@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/qcd-instanton](https://mimirwiki.com/wiki/qcd-instanton)
+
 # QCD Instanton
 
 > A QCD instanton represents quantum tunneling between distinct topological configurations of the strong-force vacuum predicted within the Standard Model, flipping quark handedness without creating net matter. In a preprint posted November 17, 2026 (revised December 1, 2026, arXiv:2611.22092), CERN's ATLAS Collaboration reported the first LHC search using 1.6 nb^-1 of low-luminosity 13 TeV proton-proton data, finding an isotropic event excess at 3.5 sigma significance, which is not a confirmed discovery.
@@ -121,3 +123,6 @@ Low instantaneous luminosity minimizes simultaneous overlapping proton collision
 ## Cite this page
 
 Mimirwiki. "QCD Instanton." Version 21c6b5bc, 2026-12-08. https://mimirwiki.com/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/wiki/qcd-instanton](https://mimirwiki.com/wiki/qcd-instanton)

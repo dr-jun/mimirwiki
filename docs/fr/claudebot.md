@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claudebot
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/claudebot](https://mimirwiki.com/fr/wiki/claudebot)
+
 # ClaudeBot
 
 > ClaudeBot est le robot d'exploration utilisé par Anthropic pour collecter du contenu web public destiné à l'entraînement de ses modèles d'IA générative. Anthropic le distingue de Claude-SearchBot, dédié à l'indexation pour la recherche, et de Claude-User, qui intervient sur requête de l'utilisateur. Les responsables de sites peuvent bloquer ou limiter ClaudeBot via robots.txt. Depuis le 30 octobre 2026, Anthropic reconnaît également un signal d'opposition à l'entraînement, issu d'un projet de l'IETF (aipref).
@@ -198,3 +200,6 @@ Dans l'amendement n° 3 au formulaire S-1 déposé auprès de la SEC le 17 novem
 ## Citer cette page
 
 Mimirwiki. "ClaudeBot." Version 2c17239a, 2026-11-25. https://mimirwiki.com/fr/wiki/claudebot
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/claudebot](https://mimirwiki.com/fr/wiki/claudebot)

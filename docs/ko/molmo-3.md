@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/molmo-3](https://mimirwiki.com/ko/wiki/molmo-3)
+
 # 몰모 3 (Molmo 3)
 
 > 몰모 3(Molmo 3)는 앨런 AI 연구소(Ai2)가 2026년 12월 3일 아파치 2.0 라이선스로 공개한 4B·8B 규모 오픈소스 시각언어 모델 계열이다. 전용 포인팅·분할 헤드로 2D·3D 물체 가리키기, 미터 단위 깊이·표면 법선 추정, 분할 마스크, 3D 경계 상자 출력과 공간 추론을 수행한다.
@@ -133,3 +135,6 @@ Ai2는 2026년 12월 3일 공개 블로그에서 자체 평가한 점 기반 깊
 ## 이 문서 인용하기
 
 Mimirwiki. "몰모 3 (Molmo 3)." 버전 50f7f69b, 2026-12-04. https://mimirwiki.com/ko/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/molmo-3](https://mimirwiki.com/ko/wiki/molmo-3)

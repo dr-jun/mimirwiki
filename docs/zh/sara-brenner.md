@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/sara-brenner](https://mimirwiki.com/zh/wiki/sara-brenner)
+
 # 萨拉·布伦纳
 
 > 萨拉·布伦纳是预防医学医师、美国食品药品监督管理局（FDA）首席副局长。截至2026年12月7日，FDA将她列为代理局长。她曾于2025年1月24日至3月26日代理局长，并曾在FDA、美国卫生与公众服务部、白宫和学术界担任卫生政策高级职务。
@@ -123,3 +125,6 @@ FDA列出的联邦荣誉包括美国卫生与公众服务部颁发的新冠疫�
 ## 引用本页
 
 Mimirwiki. "萨拉·布伦纳." 版本 2553ef73, 2026-12-08. https://mimirwiki.com/zh/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/sara-brenner](https://mimirwiki.com/zh/wiki/sara-brenner)

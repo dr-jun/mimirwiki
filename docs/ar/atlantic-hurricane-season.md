@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/atlantic-hurricane-season](https://mimirwiki.com/ar/wiki/atlantic-hurricane-season)
+
 # موسم أعاصير المحيط الأطلسي
 
 > يمتد موسم أعاصير المحيط الأطلسي رسمياً من 1 يونيو إلى 30 نوفمبر، بمعدل 14 عاصفة مسماة و7 أعاصير و3 أعاصير كبرى وفقاً لعلم المناخ لدى NOAA. وبسبب تأثره بظاهرة النينيو القوية جداً، اختتم موسم الأطلسي لعام 2026 في 30 نوفمبر 2026 دون المعدل الطبيعي بواقع 10 عواصف مسماة وإعصار واحد (الإعصار الكبير إيساياس بسرعة رياح قصوى بلغت 120 ميلاً في الساعة)، مقارنة بتوقعات NOAA في أغسطس التي رجحت 7 إلى 13 عاصفة مسماة.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "موسم أعاصير المحيط الأطلسي." الإصدار b6dc1661, 2026-12-01. https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/atlantic-hurricane-season](https://mimirwiki.com/ar/wiki/atlantic-hurricane-season)

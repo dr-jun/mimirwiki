@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/form-10-q](https://mimirwiki.com/it/wiki/form-10-q)
+
 # Modulo 10-Q
 
 > Il modulo 10-Q è obbligatorio per le società statunitensi soggette al 17 CFR §249.308a, §240.13a-13 e §240.15d-13 per ciascuno dei primi tre trimestri dell’esercizio. Per il quarto trimestre non è richiesto un modulo 10-Q separato. Il termine dalla chiusura del trimestre è di 40 giorni per i large accelerated filers e gli accelerated filers e di 45 giorni per gli altri soggetti registrati. I bilanci intermedi, in genere privi di revisione contabile completa, devono essere sottoposti a revisione limitata da un revisore contabile indipendente prima del deposito, ai sensi del §210.10-01(d) della Regulation S-X.
@@ -123,3 +125,6 @@ Il modulo 10-Q riguarda un singolo trimestre infrannuale e contiene bilanci in f
 ## Cita questa pagina
 
 Mimirwiki. "Modulo 10-Q." Versione e8b92db5, 2026-12-04. https://mimirwiki.com/it/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/form-10-q](https://mimirwiki.com/it/wiki/form-10-q)

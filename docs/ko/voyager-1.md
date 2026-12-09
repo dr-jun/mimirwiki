@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/voyager-1](https://mimirwiki.com/ko/wiki/voyager-1)
+
 # 보이저 1호 (Voyager 1)
 
 > 보이저 1호(Voyager 1)는 1977년 발사돼 목성과 토성을 거쳐 2012년 8월 성간 공간에 들어선 NASA 탐사선이다. 2026-11-18 10:16:07 UTC에 지구에서 1광일(약 161억 마일, 259억 km) 거리에 도달한 최초의 인공 물체가 되었으며, NASA는 11-19 반송파 신호와 궤적 계산으로 이를 확인했다.
@@ -129,3 +131,6 @@ NASA의 2026-11-18 공지에 따르면 반송파 신호가 잡힌다는 점은 �
 ## 이 문서 인용하기
 
 Mimirwiki. "보이저 1호 (Voyager 1)." 버전 9bbf29b4, 2026-11-25. https://mimirwiki.com/ko/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/voyager-1](https://mimirwiki.com/ko/wiki/voyager-1)

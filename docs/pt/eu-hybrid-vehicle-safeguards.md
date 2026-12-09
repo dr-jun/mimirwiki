@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/pt/wiki/eu-hybrid-vehicle-safeguards)
+
 # Salvaguardas da UE para Veículos Híbridos
 
 > As Salvaguardas da UE para Veículos Híbridos são cotas provisórias de importação da União Europeia que entram em vigor a 1 de dezembro de 2026 para automóveis de passageiros novos híbridos (HEV, incluindo híbridos leves) e híbridos plug-in (PHEV), de todas as origens. A China recebe uma cota de 191.780 veículos até 18 de junho de 2027 (350.000 por ano), e as importações que excedam as cotas atribuídas são proibidas enquanto a Comissão conclui a sua investigação.
@@ -118,3 +120,6 @@ A China tem atribuídos 191.780 veículos para o período provisório de 1 de de
 ## Citar esta página
 
 Mimirwiki. "Salvaguardas da UE para Veículos Híbridos." Versão 8d09351a, 2026-11-27. https://mimirwiki.com/pt/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/pt/wiki/eu-hybrid-vehicle-safeguards)

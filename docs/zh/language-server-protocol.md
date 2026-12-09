@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/language-server-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/language-server-protocol](https://mimirwiki.com/zh/wiki/language-server-protocol)
+
 # 语言服务器协议（LSP）
 
 > 语言服务器协议（LSP）是微软、红帽和 Codenvy 于 2016 年共同创建的标准协议，基于 JSON-RPC 2.0，旨在将编程语言工具与特定的代码编辑器或 IDE 解耦。编辑器作为客户端，与独立运行的语言服务器在初始化时协商各自支持的功能，使 clangd 等语言服务器可供多个编辑器使用。最新发布的规范为 3.18 版（2026 年 6 月 4 日）。
@@ -121,3 +123,6 @@ LLVM 的 clangd 是一个广泛使用的开源语言服务器，可为兼容 LSP
 ## 引用本页
 
 Mimirwiki. "语言服务器协议（LSP）." 版本 17d3250f, 2026-12-04. https://mimirwiki.com/zh/wiki/language-server-protocol
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/language-server-protocol](https://mimirwiki.com/zh/wiki/language-server-protocol)

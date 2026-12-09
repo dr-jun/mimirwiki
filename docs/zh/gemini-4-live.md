@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-live
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/gemini-4-live](https://mimirwiki.com/zh/wiki/gemini-4-live)
+
 # Gemini 4 Live
 
 > Gemini 4 Live 是 Google DeepMind 的实时语音与多模态对话 AI 模型，于 2026 年 12 月 2 日与独立的 Gemini 4 Live Translate 模型一同发布。Google 测得其首段音频延迟为 0.39 秒。模型支持可调节的思考等级、主动视频分析和 2,000 多种预设音色，发布渠道包括 Google AI Studio、Gemini Live API、Gemini 应用、Search Live 和 Antigravity。
@@ -141,3 +143,6 @@ Gemini 4 Live 已在 Gemini 应用和 Antigravity 中提供，正陆续在 Searc
 ## 引用本页
 
 Mimirwiki. "Gemini 4 Live." 版本 9027827d, 2026-12-03. https://mimirwiki.com/zh/wiki/gemini-4-live
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/gemini-4-live](https://mimirwiki.com/zh/wiki/gemini-4-live)

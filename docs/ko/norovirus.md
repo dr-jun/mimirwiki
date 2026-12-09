@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/norovirus](https://mimirwiki.com/ko/wiki/norovirus)
+
 # 노로바이러스 (Norovirus)
 
 > 노로바이러스는 구토와 설사를 동반하는 급성 위장관염 원인 바이러스다. 미국 CDC 선박위생프로그램은 크루즈선 승객·승무원의 3% 이상이 증상을 보고하면 공개 보고와 조사를 진행하며, 2026년 11월 24일 캐리비안 프린세스호에서 승객 233명(7.9%)과 승무원 35명(3.1%)의 증상 신고를 집계했다.
@@ -118,3 +120,6 @@ CDC는 비누와 물로 철저히 손 씻기, 오염 표면 소독, 안전한 �
 ## 이 문서 인용하기
 
 Mimirwiki. "노로바이러스 (Norovirus)." 버전 b1030f64, 2026-11-28. https://mimirwiki.com/ko/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/norovirus](https://mimirwiki.com/ko/wiki/norovirus)

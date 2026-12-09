@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/luhn-algorithm](https://mimirwiki.com/pt/wiki/luhn-algorithm)
+
 # Algoritmo de Luhn
 
 > O algoritmo de Luhn é uma fórmula de dígito verificador por módulo 10 patenteada pelo cientista da IBM Hans Peter Luhn (US2950048A, depositada em 20 de julho de 1954 e concedida em 23 de agosto de 1960). Para detectar erros de digitação, o algoritmo duplica dígitos alternados a partir da direita, soma os algarismos resultantes e verifica se o total é divisível por 10. É usado em números de cartões de pagamento (PAN), nos IMEIs de dispositivos móveis e nos identificadores nacionais de prestadores de serviços de saúde dos EUA (NPI), com validação limitada ao formato.
@@ -121,3 +123,6 @@ O algoritmo é padronizado para calcular o dígito verificador do IMEI de dispos
 ## Citar esta página
 
 Mimirwiki. "Algoritmo de Luhn." Versão 10bfae8f, 2026-12-04. https://mimirwiki.com/pt/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/luhn-algorithm](https://mimirwiki.com/pt/wiki/luhn-algorithm)

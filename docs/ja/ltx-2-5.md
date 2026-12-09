@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ltx-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ltx-2-5](https://mimirwiki.com/ja/wiki/ltx-2-5)
+
 # LTX-2.5
 
 > LTX-2.5は、拡散型映像デコーダー（Diffusion Video Decoder）と、カットをまたいで登場人物や声の一貫性を保つネイティブなマルチショット生成を導入した。テキスト、画像、音声から、5種類のアスペクト比（16:9、9:16、1:1、3:2、2:3）で最大4Kの映像を生成できる。LightricksはLTX-2.x Community Licenseの下で重みを公開し、ComfyUIとLTX-Desktop向けのワークフローも提供している。2026年11月27日付のHugging Faceの技術記事では、AWS Trainium3インスタンスの半分を使い、音声付きの10秒の映像を22～23秒で生成した。
@@ -119,3 +121,6 @@ Hugging Faceの `Lightricks/LTX-2.5` リポジトリは、`ltx-2.x-community-lic
 ## このページを引用する
 
 Mimirwiki. "LTX-2.5." 版 dd0a3d41, 2026-11-29. https://mimirwiki.com/ja/wiki/ltx-2-5
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ltx-2-5](https://mimirwiki.com/ja/wiki/ltx-2-5)

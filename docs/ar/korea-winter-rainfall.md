@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-winter-rainfall](https://mimirwiki.com/ar/wiki/korea-winter-rainfall)
+
 # الهطول الشتوي في كوريا الجنوبية
 
 > يشمل الهطول الشتوي في كوريا الجنوبية الأمطار والثلوج. وقد تهطل أمطار غزيرة عندما يلتقي هواء دافئ ورطب قادم من الجنوب الغربي بهواء بارد من الشمال في ظل درجات حرارة أعلى من المعتاد. وفي 4 ديسمبر 2026، توقعت هيئة الأرصاد الجوية الكورية هطول أمطار في أنحاء البلاد من 5 إلى 8 ديسمبر، بكميات تتجاوز محليًا 120 ملم في أجزاء من غانغوون وجولا الشمالية وجبال جيجو، فيما يتراوح المعدل المناخي لهطول ديسمبر بين 19.8 و28.6 ملم.
@@ -132,3 +134,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الهطول الشتوي في كوريا الجنوبية." الإصدار b2087c84, 2026-12-04. https://mimirwiki.com/ar/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-winter-rainfall](https://mimirwiki.com/ar/wiki/korea-winter-rainfall)

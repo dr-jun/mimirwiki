@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/norovirus](https://mimirwiki.com/hi/wiki/norovirus)
+
 # नोरोवायरस (Norovirus)
 
 > नोरोवायरस एक अत्यधिक संक्रामक वायरस है जो उल्टी और दस्त के साथ तीव्र जठरांत्रशोथ पैदा करता है। अमेरिकी CDC के वेसल सैनिटेशन प्रोग्राम के तहत, क्रूज़ जहाज़ आंत्र संबंधी रोग के मामलों की रिपोर्ट करते हैं और 3% की सीमा पर सार्वजनिक प्रकोप रिपोर्ट और जाँच शुरू होती है। 24 नवंबर 2026 को, CDC ने Caribbean Princess के प्रकोप को अपडेट करते हुए 233 बीमार यात्री (7.9%) और 35 चालक दल के सदस्य (3.1%) बताए।
@@ -118,3 +120,6 @@ CDC साबुन और पानी से अच्छी तरह हा�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "नोरोवायरस (Norovirus)." संस्करण 727ef35a, 2026-11-28. https://mimirwiki.com/hi/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/norovirus](https://mimirwiki.com/hi/wiki/norovirus)

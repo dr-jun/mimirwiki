@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/openai](https://mimirwiki.com/it/wiki/openai)
+
 # OpenAI
 
 > OpenAI è un'organizzazione statunitense che svolge ricerca e sviluppa prodotti di intelligenza artificiale, tra cui i modelli GPT e ChatGPT. Ristrutturata il 28 ottobre 2025, comprende la OpenAI Foundation, senza scopo di lucro, e la sua controllata a scopo di lucro OpenAI Group PBC, una public benefit corporation. Il 2 dicembre 2026 ha esteso ChatGPT Dots agli abbonati Plus e avviato una collaborazione con AWS AI Factories per l'implementazione su infrastrutture locali. Il 4 dicembre ha pubblicato le condizioni di accesso per il settore pubblico californiano, a seguito dell'accordo SITeS del 1º dicembre.
@@ -191,3 +193,6 @@ A seguito dell'accordo SITeS del 1º dicembre del Dipartimento della tecnologia 
 ## Cita questa pagina
 
 Mimirwiki. "OpenAI." Versione 1083d078, 2026-12-05. https://mimirwiki.com/it/wiki/openai
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/openai](https://mimirwiki.com/it/wiki/openai)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ai-in-financial-services](https://mimirwiki.com/wiki/ai-in-financial-services)
+
 # AI in financial services
 
 > AI in financial services covers financial firms' use of machine learning and generative AI across operations, IT, and decision-making, as well as resulting market-wide stability risks. In October 2026, 86% of surveyed UK financial firms reported using AI, and on November 26, 2026, the Bank of England warned that AI-related borrowing and shared dependencies could amplify systemic shocks.
@@ -117,3 +119,6 @@ On October 15, 2026, the Financial Stability Board (FSB) finalized sound practic
 ## Cite this page
 
 Mimirwiki. "AI in financial services." Version e9e1a791, 2026-11-27. https://mimirwiki.com/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ai-in-financial-services](https://mimirwiki.com/wiki/ai-in-financial-services)

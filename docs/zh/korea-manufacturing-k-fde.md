@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/zh/wiki/korea-manufacturing-k-fde)
+
 # 韩国制造业 K-FDE 计划
 
 > 韩国产业通商资源部（MOTIR）于2026年12月3日公布 K-FDE（韩国驻场工程师）计划，拟从2027年起每年培养约5000名制造业人工智能人才，到2030年累计培养2万人，并安排其中超过1万人进驻生产一线，以加快工业人工智能转型。
@@ -119,3 +121,6 @@ K-FDE 是直接派驻工厂生产一线的制造业人工智能专业人员，�
 ## 引用本页
 
 Mimirwiki. "韩国制造业 K-FDE 计划." 版本 728f23c1, 2026-12-04. https://mimirwiki.com/zh/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/zh/wiki/korea-manufacturing-k-fde)

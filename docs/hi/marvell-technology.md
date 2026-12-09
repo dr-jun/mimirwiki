@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/marvell-technology](https://mimirwiki.com/hi/wiki/marvell-technology)
+
 # मार्वेल टेक्नोलॉजी (Marvell Technology)
 
 > मार्वेल टेक्नोलॉजी (NASDAQ: MRVL) डेटा सेंटर, नेटवर्किंग, कनेक्टिविटी और कस्टम चिप अवसंरचना के लिए सेमीकंडक्टर डिज़ाइन करने वाली अमेरिकी कंपनी है। 1 अगस्त 2026 को समाप्त वित्त वर्ष 2027 की दूसरी तिमाही में इसका रिकॉर्ड शुद्ध राजस्व 2.739 अरब अमेरिकी डॉलर रहा, जिसमें 79% डेटा सेंटर से आया। 1 दिसंबर 2026 को नतीजे जारी करने से पहले कंपनी ने तीसरी तिमाही के लिए 3.150 अरब अमेरिकी डॉलर (±5%) के राजस्व का अनुमान दिया।
@@ -125,3 +127,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मार्वेल टेक्नोलॉजी (Marvell Technology)." संस्करण 9b2830c4, 2026-11-30. https://mimirwiki.com/hi/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/marvell-technology](https://mimirwiki.com/hi/wiki/marvell-technology)

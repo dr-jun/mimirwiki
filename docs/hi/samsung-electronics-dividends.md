@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/samsung-electronics-dividends](https://mimirwiki.com/hi/wiki/samsung-electronics-dividends)
+
 # सैमसंग इलेक्ट्रॉनिक्स लाभांश
 
 > सैमसंग इलेक्ट्रॉनिक्स लाभांश 2024 से 2026 की शेयरधारक प्रतिफल नीति के तहत साधारण और अधिमान्य शेयरधारकों को दिए जाने वाले त्रैमासिक और विशेष नकद भुगतान हैं। 2026 की तीसरी तिमाही के लिए, निदेशक मंडल ने 29 अक्टूबर 2026 को 30 सितंबर 2026 तक के पंजीकृत शेयरधारकों को 27 नवंबर 2026 को प्रति शेयर 4,601 वॉन भुगतान करने का निर्णय लिया।
@@ -119,3 +121,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सैमसंग इलेक्ट्रॉनिक्स लाभांश." संस्करण 97735553, 2026-11-28. https://mimirwiki.com/hi/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/samsung-electronics-dividends](https://mimirwiki.com/hi/wiki/samsung-electronics-dividends)

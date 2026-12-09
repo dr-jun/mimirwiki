@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/airbus
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/airbus](https://mimirwiki.com/ru/wiki/airbus)
+
 # Airbus
 
 > Airbus SE  -  европейская аэрокосмическая компания со штаб-квартирой в Тулузе (Франция). Её три подразделения занимаются коммерческими самолётами, вертолётами, оборонными и космическими системами. За первые девять месяцев 2026 года Airbus поставила 547 коммерческих самолётов и получила 1 105 чистых заказов. На 30 сентября портфель заказов составлял 9 310 самолётов. Компания сохранила годовую цель в размере около 870 поставок.
@@ -126,3 +128,6 @@ Airbus располагает десятью линиями окончатель
 ## Цитировать эту страницу
 
 Mimirwiki. "Airbus." Версия 7a09922f, 2026-12-03. https://mimirwiki.com/ru/wiki/airbus
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/airbus](https://mimirwiki.com/ru/wiki/airbus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/remy-cointreau](https://mimirwiki.com/pt/wiki/remy-cointreau)
+
 # Rémy Cointreau
 
 > A Rémy Cointreau é um grupo de bebidas espirituosas com sede em Paris, cujo portfólio abrange conhaque (Rémy Martin, LOUIS XIII) e licores e destilados (Cointreau, Mount Gay, Bruichladdich). Em 25 de novembro de 2026, a empresa divulgou vendas do primeiro semestre de 2026-27 de 510,9 milhões de euros (+4,4% reportados, +2,9% orgânicos) e resultado operacional corrente de 126,7 milhões de euros (+16,6% reportados).
@@ -116,3 +118,6 @@ A Rémy Cointreau manteve sua meta de retorno ao crescimento orgânico das venda
 ## Citar esta página
 
 Mimirwiki. "Rémy Cointreau." Versão 41a10a1f, 2026-11-26. https://mimirwiki.com/pt/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/remy-cointreau](https://mimirwiki.com/pt/wiki/remy-cointreau)

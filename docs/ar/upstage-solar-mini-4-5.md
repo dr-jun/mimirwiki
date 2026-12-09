@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5)
+
 # Upstage Solar Mini 4.5
 
 > أطلقت Upstage نموذج Solar Mini 4.5 للإتاحة العامة في 3 ديسمبر 2026، بعد إتاحة نسخة معاينة في 23 نوفمبر 2026 كانت مواصفاتها تشير إلى 35 مليار معلمة إجمالًا و3 مليارات نشطة. وتحدد وثائق الإصدار العام 34 مليار معلمة إجمالًا و3 مليارات نشطة، ونافذة سياق من 512 ألف رمز (524 ألفًا على OpenRouter)، وحدًا أقصى للمخرجات يبلغ 128 ألف رمز، وحدًا زمنيًا للمعرفة في أغسطس 2026، ودعمًا للإنجليزية والكورية واليابانية. تُوجَّه طلبات solar-mini-4-5-preview وsolar-mini-4 تلقائيًا إلى solar-mini-4-5-261203، ويظل الإصدار المثبّت solar-mini-4-260922 قابلًا للاستدعاء حتى 30 ديسمبر 2026 بتوقيت كوريا الرسمي (KST). ويسري خصم الإطلاق البالغ 90% حتى نهاية 15 ديسمبر 2026 بالتوقيت العالمي المنسق (UTC)، بسعر 0.01 دولار لكل مليون رمز إدخال و0.04 دولار لكل مليون رمز إخراج.
@@ -116,3 +118,6 @@ Upstage Solar Mini 4.5 ‏(solar-mini-4-5-261203) نموذج لغوي ببنية
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Upstage Solar Mini 4.5." الإصدار f42b2ee9, 2026-12-07. https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5)

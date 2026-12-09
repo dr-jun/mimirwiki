@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/youtube-ai-music-policy](https://mimirwiki.com/ko/wiki/youtube-ai-music-policy)
+
 # 유튜브 AI 음악 정책
 
 > 유튜브 AI 음악 정책은 생성형 AI로 제작된 음원의 표시 기준, 음악 구독 정산 자격, 아티스트 목소리 보호 도구를 규정한다. 유튜브는 2026년 10월 14일 AI 음악 라벨을 도입한 데 이어, 2026년 12월 4일 전적으로 AI로 생성된 곡(fully AI)을 음악 구독료 배분에서 제외하는 정책 변경과 참여 아티스트 대상 가창 목소리 모사 탐지 기능, 인간 제작 음악 우선 추천을 순차 적용한다고 발표했다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "유튜브 AI 음악 정책." 버전 312e9842, 2026-12-06. https://mimirwiki.com/ko/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/youtube-ai-music-policy](https://mimirwiki.com/ko/wiki/youtube-ai-music-policy)

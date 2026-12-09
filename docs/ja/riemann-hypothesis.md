@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/riemann-hypothesis](https://mimirwiki.com/ja/wiki/riemann-hypothesis)
+
 # リーマン予想
 
 > 2026年11月20日、Anthropic所属の数学者レヴェント・アルポゲ（Levent Alpoge）は、Claude AIと6週間にわたり共同で構築した、リーマン予想およびディリクレL関数に対する一般化リーマン予想（GRH）の完全な形式証明を、1,700万行規模のLean 4ライブラリ（Lean v4.33.1およびMathlib v4.33.1上の175,187モジュール）として公開した。証明では、定値ユニタリ群の間で長さ sqrt(X) に比例する反復テータリフトを用いている。2026年11月21〜22日、Lean FRO、Mathlibイニシアティブ、およびMITの数学者アンドリュー・サザーランドは、このライブラリがエラーなくコンパイルされ、Leanの3つの標準公理のみを使用し、Mathlibの厳密なRiemannHypothesisの定式化と一致し、独立した複数の証明カーネル（nanoda、con-leche、con-ron、lean4lean）を通過したことを認定した。一方、同日に公開されたアレッサンドロ・マスッロによる非AIのプレプリントには、公開から8時間以内に論理的間隙が指摘された。
@@ -144,3 +146,6 @@ AI支援による数学コードベースでは、形式化された定理の主
 ## このページを引用する
 
 Mimirwiki. "リーマン予想." 版 03ec4cee, 2026-11-24. https://mimirwiki.com/ja/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/riemann-hypothesis](https://mimirwiki.com/ja/wiki/riemann-hypothesis)

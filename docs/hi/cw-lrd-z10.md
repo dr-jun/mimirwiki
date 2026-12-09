@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cw-lrd-z10](https://mimirwiki.com/hi/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > द एस्ट्रोफिजिकल जर्नल लेटर्स (The Astrophysical Journal Letters) में 24 नवंबर 2026 को प्रकाशित और 25 नवंबर 2026 को टोक्यो विश्वविद्यालय के Kavli IPMU द्वारा घोषित इस अध्ययन में CW-LRD-z10 का मापा गया स्पेक्ट्रोस्कोपिक रेडशिफ्ट z = 10.36 है, जो बिग बैंग के लगभग 45 करोड़ वर्ष बाद के समय से मेल खाता है। शोधकर्ता इसे अब तक देखा गया सबसे दूर का लिटिल रेड डॉट उम्मीदवार बताते हैं, हालाँकि इसके अंतिम वर्गीकरण, ब्लैक होल की उपस्थिति और द्रव्यमान की पुष्टि के लिए आगे के अवलोकन आवश्यक हैं।
@@ -114,3 +116,6 @@ CW-LRD-z10 का प्रेक्षण जेम्स वेब स्प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "CW-LRD-z10." संस्करण 0427f96a, 2026-11-29. https://mimirwiki.com/hi/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cw-lrd-z10](https://mimirwiki.com/hi/wiki/cw-lrd-z10)

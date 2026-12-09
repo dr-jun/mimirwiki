@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/insmed
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/insmed](https://mimirwiki.com/zh/wiki/insmed)
+
 # Insmed Incorporated（英赛德公司）
 
 > Insmed Incorporated（纳斯达克代码：INSM）是一家总部位于新泽西州布里奇沃特的生物制药公司，销售Brinsupri和Arikayce，2026年第三季度营收为5.244亿美元（$524.4 million）。2026年11月23日，Insmed与赛诺菲签订合并协议，每股现金对价175.00美元（股权价值约410亿美元），该协议于2026年11月24日公告。公告称，交易预计将于2027年上半年完成。
@@ -144,3 +146,6 @@ Insmed目前销售两款已商业化的呼吸系统药物：Brinsupri（brensoca
 ## 引用本页
 
 Mimirwiki. "Insmed Incorporated（英赛德公司）." 版本 5c070d8d, 2026-11-25. https://mimirwiki.com/zh/wiki/insmed
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/insmed](https://mimirwiki.com/zh/wiki/insmed)

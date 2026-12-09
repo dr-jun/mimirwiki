@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/de/wiki/wmo-el-nino-la-nina-update)
+
 # WMO-Update zu El Niño und La Niña
 
 > Das WMO-Update zu El Niño und La Niña ist eine internationale saisonale Klimaprognose auf Grundlage der Vorhersagen der globalen WMO-Zentren für saisonale Vorhersagen. In der am 3. Dezember 2026 veröffentlichten Novemberausgabe meldete die WMO den stärksten El Niño seit Beginn der modernen Messaufzeichnungen 1950. Die Wahrscheinlichkeit für sein Fortbestehen lag für Januar bis März 2027 bei nahezu 100 %, für Februar bis April bei 90 % und für März bis Mai bei 80 %.
@@ -126,3 +128,6 @@ In ihrer Mitteilung vom 3. Dezember 2026 bezeichnete die WMO das Ereignis als st
 ## Diese Seite zitieren
 
 Mimirwiki. "WMO-Update zu El Niño und La Niña." Version 7016bbce, 2026-12-08. https://mimirwiki.com/de/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/de/wiki/wmo-el-nino-la-nina-update)

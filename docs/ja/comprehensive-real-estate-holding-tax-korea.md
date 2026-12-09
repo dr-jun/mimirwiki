@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # 総合不動産保有税（韓国）
 
 > 韓国の総合不動産保有税は、6月1日時点で公的評価額が住宅9億ウォン超（1世帯1住宅は12億ウォン超）、土地が法定基準超の場合に課される。2026年度は約82万人に総額6.0兆ウォンの税額が通知された。納付および分割納付の申請期限は2026年12月15日、納税猶予の申請期限は2026年12月12日である。
@@ -110,3 +112,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "総合不動産保有税（韓国）." 版 56d27dd3, 2026-11-26. https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea)

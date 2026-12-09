@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/luhn-algorithm](https://mimirwiki.com/ko/wiki/luhn-algorithm)
+
 # 룬 알고리즘
 
 > 룬 알고리즘(Luhn algorithm)은 IBM 연구원 한스 페터 룬(Hans Peter Luhn)이 고안해 1954년 출원하고 1960년 등록한 미국 특허(US2950048A)에 기반한 검사 숫자 계산 방식이다. 오른쪽 두 번째 자리부터 번갈아 2배로 곱하고 두 자릿수 결과의 각 자릿수를 더한 전체 합이 10으로 나누어떨어지는지 확인한다. 결제카드 기본계좌번호(PAN), 휴대 단말 IMEI, 미국 의료제공자 식별번호(NPI) 등에 쓰이며 형식 적합성만 검증한다.
@@ -121,3 +123,6 @@ CMS 규정에 따라 의료·미국 접두부 80840이 붙은 것으로 간주�
 ## 이 문서 인용하기
 
 Mimirwiki. "룬 알고리즘." 버전 3b47a729, 2026-12-04. https://mimirwiki.com/ko/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/luhn-algorithm](https://mimirwiki.com/ko/wiki/luhn-algorithm)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/noreaster](https://mimirwiki.com/ko/wiki/noreaster)
+
 # 미국 동해안 북동풍 폭풍 (Nor'easter)
 
 > 미국 동해안 북동풍 폭풍(Nor'easter)은 미국 동부 해안을 따라 반시계 방향으로 회전하며 강한 북동풍을 일으키는 대형 해안 저기압이다. 주로 9~4월에 발달하며 2026년 11월 추수감사절 주간 NOAA 예보 사례처럼 하나의 폭풍 안에서 해안 폭우, 내륙 폭설, 강풍, 해안 침수가 함께 발생할 수 있다.
@@ -115,3 +117,6 @@ NOAA와 국립기상청에 따르면 저기압이 반시계 방향으로 회전�
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 동해안 북동풍 폭풍 (Nor'easter)." 버전 7f31ba4a, 2026-11-28. https://mimirwiki.com/ko/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/noreaster](https://mimirwiki.com/ko/wiki/noreaster)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases)
+
 # الأمراض الناجمة عن الفيروسات المنقولة ببعوض الزاعجة
 
 > ينقل بعوض الزاعجة عدة أمراض فيروسية، أبرزها حمى الضنك والشيكونغونيا ومرض فيروس زيكا. وفي 3 ديسمبر 2026، قيّمت منظمة الصحة العالمية خطرها على الصحة العامة عالميًا بأنه متوسط. وأفادت بتسجيل نحو 2.5 مليون حالة إصابة بحمى الضنك (1,503 وفيات) و327,086 حالة إصابة بالشيكونغونيا (98 وفاة) بين يناير وسبتمبر 2026، مع استمرار انتقال فيروس زيكا على نطاق محدود.
@@ -129,3 +131,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الأمراض الناجمة عن الفيروسات المنقولة ببعوض الزاعجة." الإصدار 0abf8114, 2026-12-04. https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases)

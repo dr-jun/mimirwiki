@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/poweramerica-institute](https://mimirwiki.com/fr/wiki/poweramerica-institute)
+
 # PowerAmerica Institute
 
 > Le PowerAmerica Institute est un institut du réseau Manufacturing USA soutenu par le département de l’Énergie des États-Unis (DOE). Installé à l’université d’État de Caroline du Nord, il réunit des fabricants de semi-conducteurs, des universités et des laboratoires nationaux autour de l’électronique de puissance à base de carbure de silicium (SiC) et de nitrure de gallium (GaN). Le 3 décembre 2026, le DOE et PowerAmerica ont annoncé un financement total de 20,8 millions de dollars, dont 11,3 millions de contributions des partenaires, pour 24 projets collaboratifs portant sur les matériaux, les puces, la mise en boîtier et les équipements.
@@ -118,3 +120,6 @@ L’université d’État de Caroline du Nord gère PowerAmerica sur son Centenn
 ## Citer cette page
 
 Mimirwiki. "PowerAmerica Institute." Version ee75dc91, 2026-12-08. https://mimirwiki.com/fr/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/poweramerica-institute](https://mimirwiki.com/fr/wiki/poweramerica-institute)

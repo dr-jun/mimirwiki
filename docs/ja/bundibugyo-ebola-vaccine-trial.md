@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ja/wiki/bundibugyo-ebola-vaccine-trial)
+
 # Tumainiブンディブギョ・エボラワクチン試験
 
 > Tumaini試験は、コンゴ民主共和国が主導し、リングワクチン接種によってブンディブギョウイルス病に対するワクチンを評価する適応型第2/3相プラットフォーム試験である。2026年10月にErveboの評価を開始し、同年11月30日にブンディブギョエボラウイルスを標的として初めて設計された候補ワクチン、ChAdOx1 BDBVの接種を始めた。同ウイルスに対する承認済みワクチンはなく、有効性の結果はまだ出ていない。
@@ -123,3 +125,6 @@ ErveboとChAdOx1 BDBVに加え、WHOのTAG-CVPはモデルナのmRNA-1469を推�
 ## このページを引用する
 
 Mimirwiki. "Tumainiブンディブギョ・エボラワクチン試験." 版 1c9aeede, 2026-12-07. https://mimirwiki.com/ja/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ja/wiki/bundibugyo-ebola-vaccine-trial)

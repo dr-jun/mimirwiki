@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wonik-ips
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/wonik-ips](https://mimirwiki.com/wiki/wonik-ips)
+
 # Wonik IPS
 
 > Wonik IPS (KOSDAQ: 240810) is a South Korean manufacturer of semiconductor wafer-process deposition and thermal treatment equipment as well as display and solar cell machinery, controlled by parent company Wonik Holdings (32.95% stake as of May 2026). In FY2025 audited consolidated results, Wonik IPS recorded KRW 909.8 billion in revenue and KRW 73.8 billion in operating profit. In December 2026, Electronic Times reported industry accounts that the company is finalizing most of its 2027 equipment supply contracts, though individual contracts have not been confirmed by regulatory filings.
@@ -121,3 +123,6 @@ Wonik Holdings Co., Ltd. is the largest shareholder, holding 16,171,572 shares (
 ## Cite this page
 
 Mimirwiki. "Wonik IPS." Version babb3769, 2026-12-05. https://mimirwiki.com/wiki/wonik-ips
+---
+
+Canonical page: [https://mimirwiki.com/wiki/wonik-ips](https://mimirwiki.com/wiki/wonik-ips)

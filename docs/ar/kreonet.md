@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/kreonet
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/kreonet](https://mimirwiki.com/ar/wiki/kreonet)
+
 # KREONET
 
 > KREONET (الشبكة المفتوحة لبيئة البحث في كوريا) هي شبكة كوريا الجنوبية الوطنية للبحوث العلمية. يشغّلها المعهد الكوري لمعلومات العلوم والتكنولوجيا (KISTI) عبر 17 مركزًا إقليميًا، وتتصل بنحو 30,000 شبكة بحثية حول العالم. وفي 1 ديسمبر 2026، أعلن المعهد رفع سعة شبكتها الأساسية المحلية من 6 إلى 11.1 تيرابت/ثانية، وتشغيل وصلة ضوئية بطول موجي واحد بين سيول ودايجون بمعدل 1.6 تيرابت/ثانية، إلى جانب شبكة NDeX الأساسية بسعة 1.8 تيرابت/ثانية.
@@ -120,3 +122,6 @@ NDeX شبكة أساسية مخصصة أُنشئت بسعة 1.8 تيرابت/ث�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "KREONET." الإصدار 162072d4, 2026-12-03. https://mimirwiki.com/ar/wiki/kreonet
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/kreonet](https://mimirwiki.com/ar/wiki/kreonet)

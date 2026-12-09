@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates)
+
 # Stime trimestrali del PIL del Giappone
 
 > L'ESRI dell'Ufficio di Gabinetto del Giappone pubblica le stime trimestrali del PIL in due edizioni preliminari, entrambe diffuse alle 08:50 JST. Le stime riportano le variazioni trimestrali e annualizzate del PIL reale (in yen a valori concatenati, con anno di riferimento 2020) e nominale, nonché il contributo delle componenti della domanda.
@@ -130,3 +132,6 @@ La prima stima preliminare per luglio-settembre 2026, pubblicata il 16 novembre 
 ## Cita questa pagina
 
 Mimirwiki. "Stime trimestrali del PIL del Giappone." Versione a1ea318e, 2026-12-07. https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates)

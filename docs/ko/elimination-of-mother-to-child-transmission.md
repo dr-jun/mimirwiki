@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ko/wiki/elimination-of-mother-to-child-transmission)
+
 # HIV·매독 모자감염 퇴치 검증
 
 > HIV·매독 모자감염 퇴치 검증(EMTCT)은 산전 관리·검사·치료를 통해 HIV와 매독의 모자감염을 공중보건 문제 기준 이하로 낮춘 국가를 WHO가 공식 인증하는 제도다. 2026년 12월 1일 PAHO와 UNAIDS는 가이아나가 중남미·카리브해 지역 16번째로 검증을 받았다고 발표했다.
@@ -129,3 +131,6 @@ EMTCT는 HIV와 매독의 모자감염 퇴치를 다루며, PAHO의 EMTCT Plus�
 ## 이 문서 인용하기
 
 Mimirwiki. "HIV·매독 모자감염 퇴치 검증." 버전 7e4855b5, 2026-12-03. https://mimirwiki.com/ko/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/ko/wiki/elimination-of-mother-to-child-transmission)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/thanksgiving-day-us](https://mimirwiki.com/ru/wiki/thanksgiving-day-us)
+
 # День благодарения (США)
 
 > День благодарения является федеральным праздником США, который отмечается в четвёртый четверг ноября (26 ноября 2026 года). Дата закреплена Конгрессом в декабре 1941 года. В 2026 году Macy's проводит 100-й Парад в честь Дня благодарения на каналах NBC, Telemundo и в сервисе Peacock, а AAA прогнозирует, что 81,5 млн американцев отправятся в поездку не менее чем на 50 миль.
@@ -129,3 +131,6 @@ Macy's сообщила, что 100-й Парад в честь Дня благ�
 ## Цитировать эту страницу
 
 Mimirwiki. "День благодарения (США)." Версия f2ff0a9b, 2026-11-25. https://mimirwiki.com/ru/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/thanksgiving-day-us](https://mimirwiki.com/ru/wiki/thanksgiving-day-us)

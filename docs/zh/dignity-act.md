@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dignity-act](https://mimirwiki.com/zh/wiki/dignity-act)
+
 # 尊严法案（Dignity Act，H.R. 4393）
 
 > 《尊严法案》（H.R. 4393）是由众议员萨拉松与埃斯科瓦尔在美国第119届国会众议院提出的两党移民法案。该法案拟将边境执法与强制E-Verify相结合，并为符合条件的无证移民设立为期七年、可续期的尊严计划。截至2026年11月，该法案已有56名国会联署议员，但仍属拟议法案，尚未成为正式法律。
@@ -116,3 +118,6 @@ H.R. 4393拟将强化边境安全与强制E-Verify相结合，并设立为期七
 ## 引用本页
 
 Mimirwiki. "尊严法案（Dignity Act，H.R. 4393）." 版本 87526cc0, 2026-11-28. https://mimirwiki.com/zh/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dignity-act](https://mimirwiki.com/zh/wiki/dignity-act)

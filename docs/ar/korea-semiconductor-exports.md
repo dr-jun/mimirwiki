@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-semiconductor-exports](https://mimirwiki.com/ar/wiki/korea-semiconductor-exports)
+
 # صادرات أشباه الموصلات في كوريا الجنوبية
 
 > تتبع إحصاءات صادرات أشباه الموصلات في كوريا الجنوبية شحنات الرقائق المخلصة جمركياً عبر البيانات المرحلية لدائرة الجمارك الكورية كل 10 أيام وكل 20 يوماً والتقارير الشهرية المؤقتة لوزارة التجارة والصناعة والموارد. في 1 ديسمبر 2026، أعلنت الوزارة أن صادرات أشباه الموصلات في نوفمبر 2026 سجلت رقماً قياسياً بلغ 62.98 مليار دولار (+264.9% سنوياً)، متجاوزة نصف (51.8%) إجمالي الصادرات الشهرية القياسية البالغة 121.64 مليار دولار مع تخطي الصادرات التراكمية لعام 2026 مبلغ 1.0518 تريليون دولار.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "صادرات أشباه الموصلات في كوريا الجنوبية." الإصدار cfaadfff, 2026-12-01. https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-semiconductor-exports](https://mimirwiki.com/ar/wiki/korea-semiconductor-exports)

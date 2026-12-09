@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/inkling-2-mini](https://mimirwiki.com/wiki/inkling-2-mini)
+
 # Inkling 2 Mini
 
 > Released on November 20, 2026, under Apache 2.0, Inkling 2 Mini (`thinkingmachines/Inkling-2-Mini`) is a 26.4B-parameter looped MoE vision-language model (3.4B unique active, 5.4B effective activations, 1M context) trained natively in NVFP4/MXFP8 (~20 GB). It scores 48.2% on DeepSWE v1.1 and 20.1 on AAv5, with community deployments including Mia's AI Lab DGX Spark TensorFold v3 and a 10.10 GB 2.5 bpw EXL3 quantization.
@@ -191,3 +193,6 @@ The upstream checkpoint is an approximately 20 GB NVFP4/MXFP8 release. Mia's AI 
 ## Cite this page
 
 Mimirwiki. "Inkling 2 Mini." Version b1f227cb, 2026-11-30. https://mimirwiki.com/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/wiki/inkling-2-mini](https://mimirwiki.com/wiki/inkling-2-mini)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/el-nino
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/el-nino](https://mimirwiki.com/ko/wiki/el-nino)
+
 # 엘니뇨 (El Niño)
 
 > 엘니뇨는 열대 중·동부 태평양 해수면 온도가 평년보다 높아지는 ENSO의 온난기 기후 현상이다. 2026년 11월 12일 미국 NOAA 기후예측센터는 2027년 1~3월까지 강하거나 매우 강한 엘니뇨가 이어질 확률을 79% 초과로 진단했으며, 미국 북부는 따뜻하고 남부와 동부 해안은 습할 가능성이 높다고 전망했다.
@@ -123,3 +125,6 @@ NOAA 기후예측센터는 엘니뇨 주의보를 유지하며 니뇨-3.4 +2.5°
 ## 이 문서 인용하기
 
 Mimirwiki. "엘니뇨 (El Niño)." 버전 d96c6ae9, 2026-11-27. https://mimirwiki.com/ko/wiki/el-nino
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/el-nino](https://mimirwiki.com/ko/wiki/el-nino)

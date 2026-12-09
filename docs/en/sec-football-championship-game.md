@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/sec-football-championship-game](https://mimirwiki.com/wiki/sec-football-championship-game)
+
 # SEC Football Championship Game
 
 > The SEC Football Championship Game was the annual conference title game of the Southeastern Conference, operating from 1992 to 2026. On November 9, 2026, the SEC announced that the 35th edition would be the game's final installment as the College Football Playoff expands to a 24-team format. Played on December 5, 2026 at Mercedes-Benz Stadium in Atlanta, No. 1 Georgia defeated No. 3 Texas to claim its third consecutive SEC title.
@@ -121,3 +123,6 @@ As of December 6, 2026, detailed procedures for awarding the SEC title and deter
 ## Cite this page
 
 Mimirwiki. "SEC Football Championship Game." Version 885505ab, 2026-12-06. https://mimirwiki.com/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/wiki/sec-football-championship-game](https://mimirwiki.com/wiki/sec-football-championship-game)

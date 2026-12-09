@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/sk-hynix-share-buyback](https://mimirwiki.com/hi/wiki/sk-hynix-share-buyback)
+
 # SK hynix का शेयर पुनर्खरीद कार्यक्रम
 
 > अगस्त 2026 में SK hynix ने 40 लाख करोड़ दक्षिण कोरियाई वॉन (KRW) की शेयर पुनर्खरीद और उन सभी शेयरों के निरस्तीकरण को मंजूरी दी। यह दक्षिण कोरिया की सूचीबद्ध कंपनियों के इतिहास का सबसे बड़ा ऐसा कार्यक्रम था। कंपनी ने 2025 से 2027 के लिए प्रतिफल का लक्ष्य संचयी FCF के 50% से अधिक कर दिया। 28 अक्टूबर 2026 को कंपनी ने 40 लाख करोड़ वॉन की पुनर्खरीद पूरी होने की सूचना दी और 20 लाख करोड़ वॉन की नई पुनर्खरीद को मंजूरी दी, जिसमें 10 लाख करोड़ वॉन निरस्तीकरण और 10 लाख करोड़ वॉन कर्मचारियों के पारिश्रमिक के लिए थे। योनहाप न्यूज़ के अनुसार, 27 नवंबर को कंपनी ने दैनिक खरीद आदेश की सीमा लगभग 3,50,000 से बढ़ाकर 7,00,000 शेयर कर दी।
@@ -120,3 +122,6 @@ AI के लिए इस्तेमाल होने वाली मेम
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "SK hynix का शेयर पुनर्खरीद कार्यक्रम." संस्करण 33c8f453, 2026-11-29. https://mimirwiki.com/hi/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/sk-hynix-share-buyback](https://mimirwiki.com/hi/wiki/sk-hynix-share-buyback)

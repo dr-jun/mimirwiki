@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/tsmc-arizona](https://mimirwiki.com/ru/wiki/tsmc-arizona)
+
 # TSMC Arizona
 
 > Комплекс TSMC по производству полупроводников в Финиксе, штат Аризона, расширенная территория которого составляет 2000 акров, поддерживается объявленными инвестициями в размере 265 млрд долларов. Он охватывает 10 запланированных фабрик, два предприятия передовой упаковки и центр НИОКР. Фабрика 1 начала серийное производство по техпроцессу 4 нм в четвёртом квартале 2024 года, фабрика 2 нацелена на производство по техпроцессу 3 нм в третьем квартале 2027 года, а новая церемония закладки фундамента запланирована на 4 декабря 2026 года.
@@ -127,3 +129,6 @@ TrendForce сообщила, что после приобретения TSMC з�
 ## Цитировать эту страницу
 
 Mimirwiki. "TSMC Arizona." Версия 3932e181, 2026-11-26. https://mimirwiki.com/ru/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/tsmc-arizona](https://mimirwiki.com/ru/wiki/tsmc-arizona)

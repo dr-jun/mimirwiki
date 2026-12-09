@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/gptbot](https://mimirwiki.com/ko/wiki/gptbot)
+
 # GPTBot
 
 > 2026년 11월 기준 GPTBot은 HTTP 요청 시 GPTBot/1.4 (+https://openai.com/gptbot) 사용자 에이전트(User-Agent) 토큰을 사용하며, openai.com/gptbot.json(2026년 9월 22일 기준 18개 IPv4 CIDR 블록)을 통해 공식 발신 IP 대역을 공개한다. 웹사이트 운영자는 robots.txt(RFC 9309)에서 GPTBot만 차단하여 AI 모델 학습을 거부하면서도 OAI-SearchBot(39개 IPv4 블록)은 허용해 챗GPT 검색 결과 노출을 유지할 수 있으며, IETF의 AI 선호도(aipref) 및 웹 봇 인증(webbotauth) 표준과 연동된다.
@@ -142,3 +144,6 @@ ChatGPT-User(ChatGPT-User/1.0)는 실제 사용자가 챗GPT 대화창이나 커
 ## 이 문서 인용하기
 
 Mimirwiki. "GPTBot." 버전 1ce108e8, 2026-11-24. https://mimirwiki.com/ko/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/gptbot](https://mimirwiki.com/ko/wiki/gptbot)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/sap](https://mimirwiki.com/pt/wiki/sap)
+
 # SAP
 
 > Fundada em 1972, a SAP SE tem mais de 110 mil funcionários no mundo e registrou receita total de 36,8 bilhões de euros em 2025, em base não IFRS. No terceiro trimestre de 2026, superou pela primeira vez 10 bilhões de euros em receita trimestral, com 10.270 milhões de euros no total, dos quais 6.668 milhões vieram da nuvem. A carteira de contratos de nuvem de curto prazo atingiu 24,144 bilhões de euros. Até 29 de novembro de 2026, o Formulário 6-K apresentado à SEC e os comunicados do trimestre documentavam a transição para a nuvem e o programa de recompra de ações de 10 bilhões de euros.
@@ -131,3 +133,6 @@ Não. Até 29 de novembro de 2026, os Formulários 6-K apresentados pela SAP SE 
 ## Citar esta página
 
 Mimirwiki. "SAP." Versão 5ad57c52, 2026-11-29. https://mimirwiki.com/pt/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/sap](https://mimirwiki.com/pt/wiki/sap)

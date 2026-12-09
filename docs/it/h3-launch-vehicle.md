@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/h3-launch-vehicle](https://mimirwiki.com/it/wiki/h3-launch-vehicle)
+
 # Razzo H3
 
 > Il razzo H3 è il vettore orbitale di punta giapponese a due stadi e propellente liquido, sviluppato congiuntamente da JAXA e Mitsubishi Heavy Industries (MHI) per succedere a H-IIA e H-IIB. Il 20 novembre 2026 JAXA e MHI hanno concordato il trasferimento a MHI della responsabilità legale di operatore di lancio per i razzi H3-22 con motori LE-9 Type 1A, a partire dal Volo 11, previsto per l'11 gennaio 2027.
@@ -123,3 +125,6 @@ No. Il trasferimento iniziale riguarda solo la configurazione H3-22 con motori L
 ## Cita questa pagina
 
 Mimirwiki. "Razzo H3." Versione a30eb2c9, 2026-11-27. https://mimirwiki.com/it/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/h3-launch-vehicle](https://mimirwiki.com/it/wiki/h3-launch-vehicle)

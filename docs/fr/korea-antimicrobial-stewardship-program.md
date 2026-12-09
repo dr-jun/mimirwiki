@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/fr/wiki/korea-antimicrobial-stewardship-program)
+
 # Programme sud-coréen de bon usage des antimicrobiens
 
 > La KDCA a lancé en novembre 2024 un programme pilote hospitalier national de bon usage des antimicrobiens (ASP), prévu pour trois ans et financé par l’assurance maladie nationale. Des équipes de médecins et de pharmaciens examinent les prescriptions d’antibiotiques et interviennent auprès des prescripteurs. La première année, 78 hôpitaux ont réalisé 321 661 interventions, dont 81,9 % ont été acceptées. Le 3 décembre 2026, la KDCA a annoncé que son budget 2027 portait à 3,7 milliards de wons le financement du plan national de lutte contre la résistance aux antimicrobiens, notamment pour des infrastructures de l’ASP adaptées aux besoins du terrain.
@@ -125,3 +127,6 @@ Le budget définitif de la KDCA pour 2027 a porté de 2,0 à 3,7 milliards de wo
 ## Citer cette page
 
 Mimirwiki. "Programme sud-coréen de bon usage des antimicrobiens." Version 45b2f626, 2026-12-05. https://mimirwiki.com/fr/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/fr/wiki/korea-antimicrobial-stewardship-program)

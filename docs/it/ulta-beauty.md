@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/ulta-beauty](https://mimirwiki.com/it/wiki/ulta-beauty)
+
 # Ulta Beauty
 
 > Fondata nel 1990, Ulta Beauty è la maggiore catena specializzata nel settore della bellezza negli Stati Uniti. Gestisce oltre 1.500 negozi statunitensi, il sito Ulta.com, un’app mobile e attività internazionali, tra cui Space NK nel Regno Unito e in Irlanda. Il 3 dicembre 2026 ha comunicato per il terzo trimestre dell’esercizio 2026 vendite nette di 3.081,5 milioni di dollari (+7,8% su base annua), una crescita delle vendite comparabili del 5,8% e un utile diluito per azione di 5,90 dollari (+14,8%), rivedendo al rialzo le previsioni per l’intero esercizio.
@@ -128,3 +130,6 @@ Ulta Beauty opera a livello internazionale attraverso la controllata Space NK ne
 ## Cita questa pagina
 
 Mimirwiki. "Ulta Beauty." Versione 2350eaa7, 2026-12-06. https://mimirwiki.com/it/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/ulta-beauty](https://mimirwiki.com/it/wiki/ulta-beauty)

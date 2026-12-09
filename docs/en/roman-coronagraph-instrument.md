@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/roman-coronagraph-instrument
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/roman-coronagraph-instrument](https://mimirwiki.com/wiki/roman-coronagraph-instrument)
+
 # Roman Coronagraph Instrument
 
 > Unlike Roman's primary Wide Field Instrument (WFI) used for panoramic deep-space surveys, the Roman Coronagraph Instrument uses optical masks and wavefront-control ('dark hole digging') techniques to cancel out glare from nearby stars. On December 7, 2026, NASA and JPL unveiled its first starlight-suppression demonstration, showing the instrument blocking more than 99.9999% of light from the bright Southern Hemisphere star Beta Carinae. The test validates high-contrast imaging technology needed to photograph older, colder, and dimmer exoplanets on Roman and future observatories.
@@ -114,3 +116,6 @@ The instrument was built and is managed by NASA's Jet Propulsion Laboratory (JPL
 ## Cite this page
 
 Mimirwiki. "Roman Coronagraph Instrument." Version acebdfe8, 2026-12-09. https://mimirwiki.com/wiki/roman-coronagraph-instrument
+---
+
+Canonical page: [https://mimirwiki.com/wiki/roman-coronagraph-instrument](https://mimirwiki.com/wiki/roman-coronagraph-instrument)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mifegymiso](https://mimirwiki.com/ko/wiki/mifegymiso)
+
 # 미프지미소
 
 > 미프지미소는 라인파마 인터내셔널(Linepharma International Limited, 노르딕파마 계열)의 복합 포장 의약품으로 캐나다에서는 2017년 1월 출시되었다. 대한민국 식품의약품안전처(식약처)는 2026년 12월 9일 국내 첫 먹는 임신중지 의약품으로 미프지미소의 수입 품목허가를 발표했으며, 임신 9주까지 사용과 엄격한 위해성 관리계획(RMP)을 조건으로 부여했다. 식약처는 이르면 2027년 1분기 국내 도입을 예상했으나, 실제 출시일·건강보험 급여 여부·비용·의료기관별 이용 시점은 아직 확정되지 않았다.
@@ -118,3 +120,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미프지미소." 버전 ad8196cb, 2026-12-09. https://mimirwiki.com/ko/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mifegymiso](https://mimirwiki.com/ko/wiki/mifegymiso)

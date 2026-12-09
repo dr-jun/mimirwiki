@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/playstation-5](https://mimirwiki.com/ru/wiki/playstation-5)
+
 # PlayStation 5
 
 > PlayStation 5 (PS5) является домашней игровой консольной платформой Sony Interactive Entertainment, выпускаемой в конфигурациях Disc, Digital Edition и PS5 Pro. Официальная промоакция Sony на Черную пятницу 2026, начинающаяся 16 ноября, касается игр PS5, контроллеров DualSense, аудиоаксессуаров и подписок PlayStation Plus. Независимый розничный мониторинг сообщает об отсутствии официальных скидок от MSRP на новые отдельные консоли PS5 и PS5 Pro.
@@ -119,3 +121,6 @@ PlayStation 5 (PS5) является домашней игровой консо�
 ## Цитировать эту страницу
 
 Mimirwiki. "PlayStation 5." Версия 2af7a605, 2026-11-28. https://mimirwiki.com/ru/wiki/playstation-5
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/playstation-5](https://mimirwiki.com/ru/wiki/playstation-5)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/eu-digital-services-act](https://mimirwiki.com/fr/wiki/eu-digital-services-act)
+
 # Règlement européen sur les services numériques
 
 > Le règlement européen sur les services numériques (DSA) impose aux intermédiaires en ligne et aux grandes plateformes des obligations de transparence, de communication d’informations et de gestion des risques systémiques. Les manquements avérés peuvent entraîner une amende atteignant 6 % du chiffre d’affaires annuel mondial. Le 3 décembre 2026, la Commission européenne a conclu à titre préliminaire que Meta avait enfreint le DSA au sujet des publicités frauduleuses sur Facebook et Instagram.
@@ -126,3 +128,6 @@ Si la Commission européenne confirme un manquement, elle peut infliger une amen
 ## Citer cette page
 
 Mimirwiki. "Règlement européen sur les services numériques." Version ef84cc35, 2026-12-04. https://mimirwiki.com/fr/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/eu-digital-services-act](https://mimirwiki.com/fr/wiki/eu-digital-services-act)

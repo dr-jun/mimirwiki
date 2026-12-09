@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-fable-5-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/claude-fable-5-2](https://mimirwiki.com/ja/wiki/claude-fable-5-2)
+
 # Claude Fable 5.2
 
 > 2026年11月9日に公開されたClaude Fable 5.2（`claude-fable-5-2`）は、審査制アクセスのClaude Mythos 5.2構成と同一の基盤重みを共有しながら、厳格なサイバーセキュリティおよび生物学上のセーフガードを適用したAnthropicの一般提供フロンティア推論・コーディングモデルである。100万トークンのコンテキストウィンドウ、最大128,000出力トークン、2026年6月の知識カットオフに対応し、標準料金は入力8ドル／出力40ドル（100万トークンあたり、2.5倍高速モード時は16ドル／80ドル）となっている。主要ベンチマークではFrontierCode 2.0（Xhigh）で49.1%、FrontierSWE v2で69.9%、SWE-bench Proで93.0%を記録している。
@@ -180,3 +182,6 @@ Claude Fable 5.2は1,000,000トークン（約555,000語）のコンテキスト
 ## このページを引用する
 
 Mimirwiki. "Claude Fable 5.2." 版 8328f5ec, 2026-11-23. https://mimirwiki.com/ja/wiki/claude-fable-5-2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/claude-fable-5-2](https://mimirwiki.com/ja/wiki/claude-fable-5-2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/big-ten-football-championship-game](https://mimirwiki.com/hi/wiki/big-ten-football-championship-game)
+
 # बिग टेन फ़ुटबॉल चैंपियनशिप मैच
 
 > बिग टेन फ़ुटबॉल चैंपियनशिप मैच कॉन्फ़्रेंस का वार्षिक खिताबी मुकाबला है, जो 2011 से इंडियानापोलिस के लुकास ऑयल स्टेडियम में खेला जाता है। कॉलेज फ़ुटबॉल प्लेऑफ़ के विस्तार के बाद कॉन्फ़्रेंस ने 5 दिसंबर 2026 को शीर्ष दो टीमों, इंडियाना और यूसीएलए, के बीच होने वाले 16वें संस्करण को अंतिम घोषित किया। विजेता को एमस अलॉन्ज़ो स्टैग ट्रॉफ़ी और प्लेऑफ़ में स्वतः प्रवेश मिलेगा।
@@ -123,3 +125,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बिग टेन फ़ुटबॉल चैंपियनशिप मैच." संस्करण bbb3cea7, 2026-12-04. https://mimirwiki.com/hi/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/big-ten-football-championship-game](https://mimirwiki.com/hi/wiki/big-ten-football-championship-game)

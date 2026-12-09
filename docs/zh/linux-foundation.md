@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/linux-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/linux-foundation](https://mimirwiki.com/zh/wiki/linux-foundation)
+
 # Linux 基金会
 
 > Linux 基金会是由开源开发实验室（OSDL）与自由标准组织（FSG）于 2007 年合并成立的非营利技术联盟。它为开源社区提供独立于厂商的项目托管、法律和运营支持体系、培训、认证及活动服务。基金会负责提供组织运营支持，Linux 内核补丁的技术审查和合并仍由内核维护者体系负责。
@@ -122,3 +124,6 @@ Linux 基金会为协作开发的开源软件、开放硬件、开放标准和�
 ## 引用本页
 
 Mimirwiki. "Linux 基金会." 版本 a5c5abb9, 2026-12-04. https://mimirwiki.com/zh/wiki/linux-foundation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/linux-foundation](https://mimirwiki.com/zh/wiki/linux-foundation)

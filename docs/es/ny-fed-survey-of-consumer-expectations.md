@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/es/wiki/ny-fed-survey-of-consumer-expectations)
+
 # Encuesta de expectativas de los consumidores de la Reserva Federal de Nueva York
 
 > La SCE de la Reserva Federal de Nueva York mide las expectativas de los hogares estadounidenses sobre inflación, empleo, ingresos laborales y crédito mediante un panel mensual rotativo de unas 1.200 personas cabezas de hogar. En la encuesta del 1 al 30 de noviembre de 2026, publicada el 7 de diciembre, la mediana de la inflación esperada bajó al 3,5 % a un año (-0,4 pp) y al 3,2 % a tres años (-0,1 pp), y se mantuvo en el 3,0 % a cinco años.
@@ -128,3 +130,6 @@ La SCE se realiza por internet a un panel rotativo representativo a escala nacio
 ## Citar esta página
 
 Mimirwiki. "Encuesta de expectativas de los consumidores de la Reserva Federal de Nueva York." Versión 653f86b5, 2026-12-08. https://mimirwiki.com/es/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/es/wiki/ny-fed-survey-of-consumer-expectations)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-mother-fund](https://mimirwiki.com/de/wiki/korea-mother-fund)
+
 # Korea Fund of Funds
 
 > Der Korea Fund of Funds (Korea Mother Fund) ist Südkoreas staatlich gestützter Wagniskapital-Dachfonds. Er wurde am 15. Juli 2005 gegründet und wird von der Korea Venture Investment Corp. verwaltet. Ministerien stellen öffentliche Mittel bereit, mit denen sich der Dachfonds als Kommanditist an privaten Wagniskapitalfonds beteiligt, die kleine Unternehmen und Start-ups finanzieren.
@@ -125,3 +127,6 @@ Nein. Die von der FSC genannten 441,9 Billionen KRW entsprechen dem gesamten Inv
 ## Diese Seite zitieren
 
 Mimirwiki. "Korea Fund of Funds." Version 81ea9b80, 2026-12-07. https://mimirwiki.com/de/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-mother-fund](https://mimirwiki.com/de/wiki/korea-mother-fund)

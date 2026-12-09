@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/bel-0](https://mimirwiki.com/hi/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0 बेलफोर्ट लैब्स का 30 नवंबर 2026 का शोध पूर्वावलोकन है। यह 128-बिट पूर्णतः समरूपी एन्क्रिप्शन (FHE) से मेटा के Llama 3.1 8B Instruct को एन्क्रिप्ट किए गए इनपुट पर चलाता है। बेलफोर्ट ने आठ NVIDIA B200 GPU पर पहले टोकन के लिए 4.8 सेकंड और उसके बाद 1.7 टोकन प्रति सेकंड की गति दर्ज की। पूर्वावलोकन में प्रॉम्प्ट की सीमा 128 टोकन और कुल सीमा 513 टोकन है। साझा गुप्त कुंजी के कारण यह केवल परीक्षण डेटा के लिए है। इसमें सही गणना का प्रमाण उपलब्ध नहीं है।
@@ -116,3 +118,6 @@ Bel-0 बेलफोर्ट लैब्स का सार्वजनि�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Bel-0." संस्करण 2a81cc77, 2026-12-01. https://mimirwiki.com/hi/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/bel-0](https://mimirwiki.com/hi/wiki/bel-0)

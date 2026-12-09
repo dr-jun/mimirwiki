@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ja/wiki/korea-senior-physician-support-program)
+
 # 韓国シニア医師活用支援事業
 
 > 保健福祉部と国立中央医療院シニア医師支援センターが運営する韓国シニア医師活用支援事業は、一定の臨床経歴基準を満たす満60歳以上の医師と地域の公的医療機関をマッチングする。対象となる採用機関は、常勤雇用（週30時間以上）について、別途申請により月額1,100万ウォンの採用支援金を最長12か月間受給できる。2026年12月2日、保健福祉部と国立中央医療院は「2026年シニア医師活用支援事業シンポジウム」を開催し、2026年8月のオンラインマッチングプラットフォーム「DoctorLink」全面改編後の事業運営状況を点検した。
@@ -123,3 +125,6 @@ DoctorLinkへの登録とは別に、要件を満たすシニア医師を常勤�
 ## このページを引用する
 
 Mimirwiki. "韓国シニア医師活用支援事業." 版 18ed8fa1, 2026-12-02. https://mimirwiki.com/ja/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ja/wiki/korea-senior-physician-support-program)

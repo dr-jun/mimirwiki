@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/noreaster](https://mimirwiki.com/wiki/noreaster)
+
 # Nor'easter
 
 > A nor'easter is a large-scale extratropical coastal cyclone that forms along the U.S. East Coast, named for its counter-clockwise winds blowing strongly from the northeast. Most common between September and April, a single nor'easter can combine heavy coastal rain, inland snow, damaging winds, and coastal flooding, as seen in the Thanksgiving week coastal storm forecast by NOAA in November 2026.
@@ -115,3 +117,6 @@ On November 24, 2026, NOAA warned of potent Thanksgiving week coastal storms wit
 ## Cite this page
 
 Mimirwiki. "Nor'easter." Version cff09480, 2026-11-28. https://mimirwiki.com/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/wiki/noreaster](https://mimirwiki.com/wiki/noreaster)

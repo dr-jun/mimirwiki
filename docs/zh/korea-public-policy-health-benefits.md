@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/zh/wiki/korea-public-policy-health-benefits)
+
 # 韩国公共政策健康给付
 
 > 韩国公共政策健康给付是保健福祉部于2026年11月27日公布的一项拟议国民健康保险报销框架。目标实施日期为2027年1月1日，该框架奖励医院维持必要的区域医疗服务，并对指定的区域收费加成项目免除患者自付费用。
@@ -119,3 +121,6 @@ NHIS不再严格按次就诊付费，而是与医院签订最长五年的合同�
 ## 引用本页
 
 Mimirwiki. "韩国公共政策健康给付." 版本 c24c95ea, 2026-11-28. https://mimirwiki.com/zh/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/zh/wiki/korea-public-policy-health-benefits)

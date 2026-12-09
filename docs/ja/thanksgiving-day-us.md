@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/thanksgiving-day-us](https://mimirwiki.com/ja/wiki/thanksgiving-day-us)
+
 # 感謝祭（Thanksgiving Day、アメリカ合衆国）
 
 > 感謝祭は、11月の第4木曜日に観察される米国の連邦祝日です（2026年は2026-11-26）。日程は1941年12月に議会によって定められました。2026年は、メイシーズが第100回感謝祭パレードをNBC、Telemundo、Peacockで放送し、AAAは50マイル以上移動する米国人を8150万人と予測しています。
@@ -129,3 +131,6 @@ AAAは2026-11-16、2026-11-24から2026-11-30までの間に、自宅から50マ
 ## このページを引用する
 
 Mimirwiki. "感謝祭（Thanksgiving Day、アメリカ合衆国）." 版 9cc58a40, 2026-11-25. https://mimirwiki.com/ja/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/thanksgiving-day-us](https://mimirwiki.com/ja/wiki/thanksgiving-day-us)

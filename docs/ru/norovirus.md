@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/norovirus](https://mimirwiki.com/ru/wiki/norovirus)
+
 # Норовирус
 
 > Норовирус является высококонтагиозным вирусом, который вызывает острый гастроэнтерит с рвотой и диареей. Программа санитарного контроля судов CDC США регистрирует на круизных судах случаи желудочно-кишечных заболеваний и публикует сообщения о вспышках при пороге 3%. 24 ноября 2026 года CDC обновил данные о вспышке на Caribbean Princess: 233 заболевших пассажира (7,9%) и 35 членов экипажа (3,1%).
@@ -118,3 +120,6 @@ CDC рекомендует тщательно мыть руки с мылом и
 ## Цитировать эту страницу
 
 Mimirwiki. "Норовирус." Версия a8466839, 2026-11-28. https://mimirwiki.com/ru/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/norovirus](https://mimirwiki.com/ru/wiki/norovirus)

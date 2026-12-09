@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-merger-guidelines](https://mimirwiki.com/hi/wiki/eu-merger-guidelines)
+
 # यूरोपीय संघ के विलय दिशानिर्देश
 
 > यूरोपीय आयोग ने 7 दिसंबर 2026 को 20 महीने की समीक्षा पूरी कर यूरोपीय संघ के नए एकीकृत विलय दिशानिर्देश (C(2026) 8802 final) अपनाए। ये 2004 के क्षैतिज और 2008 के गैर-क्षैतिज विलय दिशानिर्देशों की जगह लेते हैं और 1 जनवरी 2027 से अधिसूचित विलयों पर लागू होंगे। संशोधित रूपरेखा सभी आर्थिक क्षेत्रों में बाज़ार शक्ति, बड़े पैमाने से मिलने वाले लाभ, दक्षता लाभ, संभावित प्रतिस्पर्धा और यूरोपीय संघ के न्यायालय (CJEU) के न्यायिक निर्णयों को ध्यान में रखने के आयोग के तरीके को अद्यतन करती है।
@@ -113,3 +115,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ के विलय दिशानिर्देश." संस्करण 96f8fee5, 2026-12-07. https://mimirwiki.com/hi/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-merger-guidelines](https://mimirwiki.com/hi/wiki/eu-merger-guidelines)

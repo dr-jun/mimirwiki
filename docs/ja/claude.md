@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/claude](https://mimirwiki.com/ja/wiki/claude)
+
 # Claude
 
 > Claudeは、Anthropicが2023年3月に公開した主力の大規模言語モデル群およびアシスタントアプリ群で、モデルの学習にはConstitutional AIが使われている。Haiku、Sonnet、Opus、Fable 5.2、Mythos 5.2などがあり、claude.ai、Claude Code、Anthropic API、Amazon Bedrock、Google Cloud Vertex AIを通じて利用できる。Anthropicは2024年11月にModel Context Protocol（MCP）も開発した。2026年12月8日には利用ポリシーを更新し、広く使われている暗号を破る新たな手法の開発を禁止するため、Opus 5.5、Fable 5.2、Mythos 5.2に暗号解読に関するサイバー安全対策を導入した。
@@ -220,3 +222,6 @@ Anthropicの研究者が2022年12月に発表したConstitutional AIは、明文
 ## このページを引用する
 
 Mimirwiki. "Claude." 版 0fd71b44, 2026-12-09. https://mimirwiki.com/ja/wiki/claude
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/claude](https://mimirwiki.com/ja/wiki/claude)

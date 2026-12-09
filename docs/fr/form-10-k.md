@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/form-10-k](https://mimirwiki.com/fr/wiki/form-10-k)
+
 # Formulaire 10-K
 
 > Le formulaire 10-K est le rapport annuel réglementaire que les sociétés ouvertes américaines assujetties doivent déposer en vertu du 17 CFR §249.310 et des règles §240.13a-1 et §240.15d-1 prises en application du Securities Exchange Act. Il présente les activités de la société, les facteurs de risque, le rapport de gestion (MD&A) et les états financiers annuels audités. Après la clôture de l’exercice, le délai de dépôt est de 60 jours pour les grands déclarants soumis au régime accéléré, de 75 jours pour les autres déclarants soumis à ce régime et de 90 jours pour tous les autres déclarants.
@@ -124,3 +126,6 @@ Non. Le document publié le 21 mai 2026 dans le Federal Register reste un projet
 ## Citer cette page
 
 Mimirwiki. "Formulaire 10-K." Version cc4b63e9, 2026-12-04. https://mimirwiki.com/fr/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/form-10-k](https://mimirwiki.com/fr/wiki/form-10-k)

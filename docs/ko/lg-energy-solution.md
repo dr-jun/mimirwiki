@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/lg-energy-solution](https://mimirwiki.com/ko/wiki/lg-energy-solution)
+
 # LG에너지솔루션
 
 > 한국·유럽·북미 등 전 세계 15개 생산 거점을 운영하며, 2026년 3분기 북미 ESS와 전기차 출하 증가에 힘입어 연결 매출 9조 6,000억 원(전분기 대비 27.6% 증가), 영업이익 7,560억 원을 기록했다. 2026년 12월 6일 새벽 외부 사이버 공격을 인지해 전 세계 15개 공장의 생산을 선제 중단한 뒤, 12월 7일 오후 3시(KST) 기준 7개 공장이 시스템 점검을 마치고 생산을 재개했다고 밝혔다.
@@ -114,3 +116,6 @@ LG에너지솔루션은 이번 사고를 관계 당국에 신고하고 침해 �
 ## 이 문서 인용하기
 
 Mimirwiki. "LG에너지솔루션." 버전 a0832df4, 2026-12-07. https://mimirwiki.com/ko/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/lg-energy-solution](https://mimirwiki.com/ko/wiki/lg-energy-solution)

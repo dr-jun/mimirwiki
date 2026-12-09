@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/oecd-economic-outlook](https://mimirwiki.com/ar/wiki/oecd-economic-outlook)
+
 # الآفاق الاقتصادية لمنظمة التعاون والتنمية في الميدان الاقتصادي
 
 > الآفاق الاقتصادية تقرير تصدره منظمة التعاون والتنمية في الميدان الاقتصادي مرتين سنويًا، ويقدم توقعات الاقتصاد الكلي للعالم والدول الأعضاء واقتصادات مجموعة العشرين. وفي العدد الثاني من مجلد 2026 (العدد 120)، الصادر في 4 ديسمبر 2026، توقعت المنظمة نموًا عالميًا بنسبة 3.2% في 2026 و3.3% في 2027، ورفعت توقعات نمو كوريا الجنوبية إلى 3.8% في 2026 و3.1% في 2027.
@@ -131,3 +133,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الآفاق الاقتصادية لمنظمة التعاون والتنمية في الميدان الاقتصادي." الإصدار affbb7b2, 2026-12-04. https://mimirwiki.com/ar/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/oecd-economic-outlook](https://mimirwiki.com/ar/wiki/oecd-economic-outlook)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dell-technologies](https://mimirwiki.com/hi/wiki/dell-technologies)
+
 # डेल टेक्नोलॉजीज़ (Dell Technologies)
 
 > डेल टेक्नोलॉजीज़ ने 2026-11-24 को तीसरी तिमाही FY27 में 54.9 अरब डॉलर का रिकॉर्ड राजस्व (YoY +103%) घोषित किया। इसमें इंफ्रास्ट्रक्चर सॉल्यूशंस ग्रुप (ISG) का राजस्व 42.0 अरब डॉलर (YoY +198%) और AI सर्वर बिक्री 22.0 अरब डॉलर (YoY +291%) रही। कंपनी ने पूर्ण वित्त वर्ष FY27 के लिए राजस्व अनुमान बढ़ाकर 202.0 अरब डॉलर (YoY +78%) किया, और AI बैकलॉग 132.3 अरब डॉलर रहा।
@@ -111,3 +113,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डेल टेक्नोलॉजीज़ (Dell Technologies)." संस्करण 88f0a9df, 2026-11-26. https://mimirwiki.com/hi/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dell-technologies](https://mimirwiki.com/hi/wiki/dell-technologies)

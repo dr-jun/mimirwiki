@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/greg-abel](https://mimirwiki.com/wiki/greg-abel)
+
 # Greg Abel
 
 > Greg Abel (Gregory E. Abel) is the Chief Executive Officer of Berkshire Hathaway Inc., having succeeded Warren E. Buffett on January 1, 2026. A Berkshire director since 2018 and former CEO of Berkshire Hathaway Energy, Abel oversees major capital allocation and company operations while Howard G. Buffett serves as non-executive Chairman of the Board following the governance transition completed in September 2026.
@@ -134,3 +136,6 @@ According to Berkshire Hathaway's 2025 Form 10-K, Ajit Jain (Vice Chairman of In
 ## Cite this page
 
 Mimirwiki. "Greg Abel." Version 5f9d7616, 2026-12-03. https://mimirwiki.com/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/wiki/greg-abel](https://mimirwiki.com/wiki/greg-abel)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/fr/wiki/noaa-geomagnetic-storm-scale)
+
 # Échelle des tempêtes géomagnétiques de la NOAA
 
 > L’échelle G de la NOAA classe les perturbations du champ magnétique terrestre de G1 (mineure, Kp de 5) à G5 (extrême, Kp de 9) et complète les échelles R (coupures radio) et S (rayonnement solaire). Un Kp inférieur à 5 reste sous le seuil de tempête, même lorsque les médias évoquent la possibilité d’aurores localisées aux hautes latitudes. Selon les bulletins opérationnels du SWPC des 6 et 7 décembre 2026 (UTC), le Kp planétaire sur trois heures a culminé à 3,33 les 4 et 5 décembre et à 3,00 le 6 décembre. Aucune tempête de niveau G1 ou supérieur n’était prévue jusqu’au 9 décembre.
@@ -125,3 +127,6 @@ Oui. Des aurores localisées peuvent apparaître aux hautes latitudes avec un Kp
 ## Citer cette page
 
 Mimirwiki. "Échelle des tempêtes géomagnétiques de la NOAA." Version 0a65dc6c, 2026-12-06. https://mimirwiki.com/fr/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/fr/wiki/noaa-geomagnetic-storm-scale)

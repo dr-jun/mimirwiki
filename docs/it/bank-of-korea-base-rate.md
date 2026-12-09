@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/bank-of-korea-base-rate](https://mimirwiki.com/it/wiki/bank-of-korea-base-rate)
+
 # Tasso di riferimento della Banca di Corea
 
 > Il tasso di riferimento della Banca di Corea è il tasso di politica monetaria della banca centrale sudcoreana, portato dal Comitato di politica monetaria dal 3,00% al 3,25% (+0,25 punti percentuali) il 26 novembre 2026, in un contesto di inflazione al 2,8%, superiore all'obiettivo, e di forte crescita trainata dai semiconduttori.
@@ -111,3 +113,6 @@ L'aumento del 26 novembre 2026 è stato il terzo rialzo del 2026, dopo i rialzi 
 ## Cita questa pagina
 
 Mimirwiki. "Tasso di riferimento della Banca di Corea." Versione 7f4e3e3a, 2026-11-26. https://mimirwiki.com/it/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/bank-of-korea-base-rate](https://mimirwiki.com/it/wiki/bank-of-korea-base-rate)

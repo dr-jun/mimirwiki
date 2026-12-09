@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mifegymiso](https://mimirwiki.com/zh/wiki/mifegymiso)
+
 # Mifegymiso
 
 > Mifegymiso 由 Nordic Pharma 集团旗下的 Linepharma International Limited 生产，将米非司酮与米索前列醇合装，自 2017 年 1 月起在加拿大销售。2026 年 12 月 9 日，韩国食品医药品安全处（MFDS）批准该药进口上市。这是韩国首款获准进口上市的口服流产药，适用于孕 9 周及以内，须遵循严格的风险管理计划。MFDS 表示最早可于 2027 年第一季度供货，具体上市时间、医保报销情况及各诊所能否提供该药仍未确认。
@@ -118,3 +120,6 @@ MFDS 估计，韩国国内最早可于 2027 年第一季度开始供货，具体
 ## 引用本页
 
 Mimirwiki. "Mifegymiso." 版本 ee5a511e, 2026-12-09. https://mimirwiki.com/zh/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mifegymiso](https://mimirwiki.com/zh/wiki/mifegymiso)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/llms-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/llms-txt](https://mimirwiki.com/ar/wiki/llms-txt)
+
 # llms.txt
 
 > llms.txt اصطلاح مقترح للويب يقوم على نشر ملف Markdown، عادةً في المسار /llms.txt، يقدم لوكلاء الذكاء الاصطناعي لمحة موجزة عن الموقع وروابط إلى نسخ مبسطة بصيغة Markdown من صفحاته الرئيسية. نشر جيريمي هوارد المقترح في 2024-09-03 وأصدر نسخته الثانية في أغسطس 2026. المقترح مفتوح لمساهمات المجتمع، ونشر الملف اختياري.
@@ -171,3 +173,6 @@ llms.txt ملف مقترح بصيغة Markdown ينشره موقع الويب ل
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "llms.txt." الإصدار ff060d3b, 2026-11-21. https://mimirwiki.com/ar/wiki/llms-txt
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/llms-txt](https://mimirwiki.com/ar/wiki/llms-txt)

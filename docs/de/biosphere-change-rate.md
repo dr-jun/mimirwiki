@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/biosphere-change-rate](https://mimirwiki.com/de/wiki/biosphere-change-rate)
+
 # Veränderungsrate der Biosphäre
 
 > Die Veränderungsrate der Biosphäre erfasst, wie schnell sich Biodiversität, Biomasse und ökologische Funktionen auf erdgeschichtlichen und heutigen Zeitskalen verändern. In einer am 2. Dezember 2026 in Proceedings of the Royal Society B veröffentlichten Studie (DOI 10.1098/rspb.2026.1941) verglich ein Forschungsteam unter Leitung der University of Leicester heutige menschliche Einflüsse mit 31 erdgeschichtlichen Episoden. Demnach verursacht der Mensch die zweitschnellste Verschlechterung der Biosphäre in der Erdgeschichte. Nur nach dem Asteroideneinschlag an der Kreide-Paläogen-Grenze vor 66 Millionen Jahren verlief sie schneller.
@@ -125,3 +127,6 @@ Der globale Bericht des IPBES bewertet weltweite Entwicklungen der biologischen 
 ## Diese Seite zitieren
 
 Mimirwiki. "Veränderungsrate der Biosphäre." Version 761149e9, 2026-12-05. https://mimirwiki.com/de/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/biosphere-change-rate](https://mimirwiki.com/de/wiki/biosphere-change-rate)

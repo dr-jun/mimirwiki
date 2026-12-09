@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ltx-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ltx-2-5](https://mimirwiki.com/ar/wiki/ltx-2-5)
+
 # LTX-2.5
 
 > تقدّم LTX-2.5 وحدة لفك ترميز الفيديو بالانتشار، وتولّد مشاهد متعددة اللقطات مباشرةً مع الحفاظ على اتساق الشخصيات والأصوات بين اللقطات. وتنتج فيديو بدقة تصل إلى 4K من النصوص أو الصور أو الصوت، بنسب أبعاد 16:9 و9:16 و1:1 و3:2 و2:3. تتيح Lightricks الأوزان المفتوحة بموجب ترخيص مجتمع LTX-2.x، إلى جانب مسارات عمل في ComfyUI وLTX-Desktop. وفي 27 نوفمبر 2026، عرض فريق Hugging Face الهندسي توليد مقطع مدته 10 ثوانٍ بصوت متزامن خلال 22 إلى 23 ثانية باستخدام نصف موارد مثيل AWS Trainium3.
@@ -119,3 +121,6 @@ LTX-2.5 عائلة نماذج ذكاء اصطناعي توليدي طورتها 
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "LTX-2.5." الإصدار 263a286a, 2026-11-29. https://mimirwiki.com/ar/wiki/ltx-2-5
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ltx-2-5](https://mimirwiki.com/ar/wiki/ltx-2-5)

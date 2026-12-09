@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ulta-beauty](https://mimirwiki.com/ar/wiki/ulta-beauty)
+
 # ألتا بيوتي
 
 > ألتا بيوتي أكبر شركة متخصصة في بيع منتجات التجميل بالتجزئة في الولايات المتحدة. تأسست عام 1990 وتدير أكثر من 1,500 متجر في البلاد، إلى جانب موقع Ulta.com وتطبيقها وعمليات دولية تشمل سبيس إن كيه (Space NK) في المملكة المتحدة وأيرلندا. وفي 3 ديسمبر 2026، أعلنت أن صافي مبيعات الربع الثالث من سنتها المالية 2026 بلغ 3,081.5 مليون دولار (+7.8% على أساس سنوي)، وأن المبيعات المماثلة نمت 5.8% وربحية السهم المخفّضة بلغت 5.90 دولارات (+14.8%)، ورفعت توقعاتها للسنة المالية بأكملها.
@@ -128,3 +130,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ألتا بيوتي." الإصدار 1d2c80b8, 2026-12-06. https://mimirwiki.com/ar/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ulta-beauty](https://mimirwiki.com/ar/wiki/ulta-beauty)

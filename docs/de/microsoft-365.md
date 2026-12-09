@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/microsoft-365](https://mimirwiki.com/de/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 bündelt Office-Apps mit Cloud-Diensten wie Exchange Online und Teams. Eine öffentlich verfügbare Kopie des Post Incident Report von Microsoft vom 20. November 2026 führt den Ausfall vom 12. November 2026 (EX1550543/MO1550821) auf einen latenten Windows-Fehler in Exchange-Online-Gateway-Servern zurück, der durch kombinierte Wartungsarbeiten, verlagerten Teams-Datenverkehr und Lastspitzen ausgelöst wurde. Den Dienststatus prüfen Administratoren im Microsoft 365 Admin Center, auf der öffentlichen Statusseite von Microsoft oder über @MSFT365status auf X.
@@ -115,3 +117,6 @@ Die öffentliche Kopie des Berichts nennt Engineering-Maßnahmen für CY26 Q4 un
 ## Diese Seite zitieren
 
 Mimirwiki. "Microsoft 365." Version 355a4071, 2026-11-25. https://mimirwiki.com/de/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/microsoft-365](https://mimirwiki.com/de/wiki/microsoft-365)

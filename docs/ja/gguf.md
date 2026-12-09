@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gguf
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/gguf](https://mimirwiki.com/ja/wiki/gguf)
+
 # GGUF（GGML Universal File）
 
 > GGUF（GGML Universal File）は、llama.cppなどGGMLベースのランタイム向けに、モデルのテンソルと推論メタデータを格納する単一ファイルのバイナリ形式です。2026年11月27日、Malsparkは、Hugging Face上の5件の悪意あるGGUFリポジトリを報告しました。スキャン時点で記録されていたダウンロード数は合計2,428件です。ただし、プラットフォームのダウンロード数は複数ファイルの取得で重複計上されることがあり、実際の感染数は確認されていません。
@@ -117,3 +119,6 @@ Hugging Faceは、マルウェアスキャンやpickleスキャンを含むHub�
 ## このページを引用する
 
 Mimirwiki. "GGUF（GGML Universal File）." 版 d13df7b1, 2026-11-29. https://mimirwiki.com/ja/wiki/gguf
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/gguf](https://mimirwiki.com/ja/wiki/gguf)

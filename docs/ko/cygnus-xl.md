@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cygnus-xl](https://mimirwiki.com/ko/wiki/cygnus-xl)
+
 # 시그너스 XL 화물 우주선
 
 > 시그너스 XL(Cygnus XL)은 NASA 계약으로 국제우주정거장(ISS)에 보급품을 나르는 노스럽그러먼의 대형 태양광 무인 화물선이다. 세 번째 비행인 CRS-25 임무(짐 러벨 명명)는 2026년 11월 29일 스페이스X 팰컨 9 로켓으로 발사돼 약 1만 1,000파운드의 과학 실험과 승무원 보급품을 운송하고 있다.
@@ -126,3 +128,6 @@ ISS 승무원이 캐나다암2 로봇팔로 접근한 시그너스 XL을 포획�
 ## 이 문서 인용하기
 
 Mimirwiki. "시그너스 XL 화물 우주선." 버전 030e316f, 2026-11-30. https://mimirwiki.com/ko/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cygnus-xl](https://mimirwiki.com/ko/wiki/cygnus-xl)

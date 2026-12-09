@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/planktomya-kiiensis](https://mimirwiki.com/it/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis
 
 > Planktomya kiiensis (Kiino-kohazegai) è una specie di bivalve commensale minuscola scoperta nelle piane tidali della penisola di Kii, in Giappone, e descritta formalmente nel 2026 dai ricercatori dell'Università di Kyoto. Analizzando il DNA mitocondriale COI e nucleare ITS, la morfologia della conchiglia e l'identificazione dell'ospite (vermi peanut), il team l'ha separata come specie crittica distinta dal complesso Planktomya amamiensis.
@@ -116,3 +118,6 @@ Dopo il comunicato stampa dell'Università di Kyoto del 9 ottobre 2026, Science 
 ## Cita questa pagina
 
 Mimirwiki. "Planktomya kiiensis." Versione 6182802b, 2026-11-28. https://mimirwiki.com/it/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/planktomya-kiiensis](https://mimirwiki.com/it/wiki/planktomya-kiiensis)

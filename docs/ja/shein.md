@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shein
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/shein](https://mimirwiki.com/ja/wiki/shein)
+
 # SHEIN
 
 > SHEINは、米国へ1日あたり約100万個の荷物を発送しているシンガポール拠点のオンラインファストファッション小売業者である。2026年11月24日、米連邦取引委員会は、配送の約束に関する欺瞞、顧客サービスへの障壁、否定的レビューの抑制、サプライチェーンに関する誤解を招く主張を理由として、1億ドルの消費者救済金を支払う和解案に関する訴状を提出した。
@@ -121,3 +123,6 @@ FTCによる連邦訴訟に先立ち、テキサス州のケン・パクスト�
 ## このページを引用する
 
 Mimirwiki. "SHEIN." 版 748fad72, 2026-11-26. https://mimirwiki.com/ja/wiki/shein
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/shein](https://mimirwiki.com/ja/wiki/shein)

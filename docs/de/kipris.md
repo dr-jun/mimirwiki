@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kipris
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/kipris](https://mimirwiki.com/de/wiki/kipris)
+
 # KIPRIS
 
 > KIPRIS ist Südkoreas öffentliches Rechercheportal für Rechte des geistigen Eigentums. Es steht unter der Aufsicht des Ministeriums für geistiges Eigentum und wird unter Mitwirkung des Koreanischen Instituts für Patentinformation betrieben. Die ergänzende Open-Data-Plattform KIPRISPlus bietet 124 Datensätze mit rund 1,37 Milliarden Einträgen. Bei einer öffentlichen Beratung am 8. Dezember 2026 stellte das Ministerium für 2027 geplante Neuerungen vor, darunter eine KI-gestützte Markenbildsuche und die Suche nach chinesischen Marken. Zudem wurden der Easy Patent Information Agent und das Portal IPOP vorgeführt.
@@ -119,3 +121,6 @@ IPOP (Intellectual Property One-stop Portal) soll Daten zu gewerblichen Schutzre
 ## Diese Seite zitieren
 
 Mimirwiki. "KIPRIS." Version 75bec3b6, 2026-12-08. https://mimirwiki.com/de/wiki/kipris
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/kipris](https://mimirwiki.com/de/wiki/kipris)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-space-new-technology-designation](https://mimirwiki.com/hi/wiki/korea-space-new-technology-designation)
+
 # दक्षिण कोरिया का अंतरिक्ष नई प्रौद्योगिकी पदनाम
 
 > दक्षिण कोरिया का अंतरिक्ष नई प्रौद्योगिकी पदनाम एक प्रमाणन कार्यक्रम है, जिसे KASA घरेलू अंतरिक्ष प्रौद्योगिकियों के मूल्यांकन और उनके व्यावसायीकरण तथा सार्वजनिक खरीद के समर्थन के लिए चलाता है। 25 नवंबर 2026 को KASA ने उपग्रहों, प्रक्षेपण यानों और नई जोड़ी गई स्पेस-बायो श्रेणी में चार तीसरे दौर के पदनामों की घोषणा की, जिससे प्रमाणन पारंपरिक हार्डवेयर क्षेत्रों से आगे बढ़ा है।
@@ -115,3 +117,6 @@ KASA ने Edelway की कॉम्पैक्ट SAR उपग्रह �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया का अंतरिक्ष नई प्रौद्योगिकी पदनाम." संस्करण d7894fd6, 2026-11-28. https://mimirwiki.com/hi/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-space-new-technology-designation](https://mimirwiki.com/hi/wiki/korea-space-new-technology-designation)

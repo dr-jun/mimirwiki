@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ja/wiki/korea-inclusive-finance-assessment)
+
 # 韓国の包摂的金融総合評価制度
 
 > 韓国の包摂的金融総合評価制度は、金融委員会が2026年10月28日に導入した国内17行の年次評価制度である。融資供給と債務再編を各35％とする5分野で銀行を評価し、S、A、B、Cの評価格付けを、庶民金融振興院（KINFA）への拠出金の最大20％の増減、金融消費者保護法に基づく過料の減額、評価結果の公表に反映する。
@@ -124,3 +126,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の包摂的金融総合評価制度." 版 806d2904, 2026-12-03. https://mimirwiki.com/ja/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ja/wiki/korea-inclusive-finance-assessment)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bitcoin
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/bitcoin](https://mimirwiki.com/ko/wiki/bitcoin)
+
 # 비트코인
 
 > 비트코인(BTC)은 해시 기반 작업증명(Proof-of-Work)으로 이중지불을 방지하고 타원곡선 전자서명(secp256k1 기반 ECDSA 및 BIP 340 슈노르 서명)으로 지출 권한을 검증하는 공개 결제 네트워크이자 디지털 자산이다. 2026년 12월 AI의 암호 약점 발견 우려와 맞물려 급락세가 나타났으나 오픈AI·앤트로픽 성명은 비트코인 서명 방식을 지목하지 않았으며, 개발자들은 BIP 360 같은 초안 제안을 논의 중이다.
@@ -124,3 +126,6 @@ BIP 360은 탭루트(P2TR)에서 키 경로(key path) 지출을 제거해 공개
 ## 이 문서 인용하기
 
 Mimirwiki. "비트코인." 버전 6d058f80, 2026-12-06. https://mimirwiki.com/ko/wiki/bitcoin
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/bitcoin](https://mimirwiki.com/ko/wiki/bitcoin)

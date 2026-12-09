@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/pt/wiki/korea-public-policy-health-benefits)
+
 # Benefícios de Saúde de Políticas Públicas na Coreia do Sul
 
 > Os Benefícios de Saúde de Políticas Públicas na Coreia do Sul são uma estrutura proposta de reembolso do Seguro Nacional de Saúde, anunciada pelo Ministério da Saúde e Bem-Estar em 27 de novembro de 2026. Com vigência prevista para 1º de janeiro de 2027, ela recompensa hospitais que mantêm o atendimento regional essencial e isenta os pacientes de desembolsos diretos nos adicionais regionais de honorários designados.
@@ -119,3 +121,6 @@ A partir de 1º de maio de 2027, as despesas médicas do Seguro Nacional de Saú
 ## Citar esta página
 
 Mimirwiki. "Benefícios de Saúde de Políticas Públicas na Coreia do Sul." Versão 3f35857a, 2026-11-28. https://mimirwiki.com/pt/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/pt/wiki/korea-public-policy-health-benefits)

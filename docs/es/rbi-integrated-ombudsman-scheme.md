@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/es/wiki/rbi-integrated-ombudsman-scheme)
+
 # Programa Integrado del Defensor del Cliente del Banco de la Reserva de la India
 
 > El RB-IOS es el sistema unificado y gratuito del Banco de la Reserva de la India para resolver reclamaciones de clientes de los bancos, determinadas entidades financieras no bancarias, emisores no bancarios de instrumentos de pago prepagados y sociedades de información crediticia incluidos en el programa. Se rige por el modelo «Una nación, un defensor del cliente». El RB-IOS, 2026 entró en vigor el 1 de julio de 2026 y sustituyó al RB-IOS, 2021. El 2 de diciembre de 2026, el RBI publicó el informe anual de 2025-26, que abarca de abril de 2025 a marzo de 2026, bajo el RB-IOS, 2021.
@@ -121,3 +123,6 @@ No. El Programa Integrado del Defensor del Cliente del Banco de la Reserva es un
 ## Citar esta página
 
 Mimirwiki. "Programa Integrado del Defensor del Cliente del Banco de la Reserva de la India." Versión ef2a0ad1, 2026-12-05. https://mimirwiki.com/es/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/es/wiki/rbi-integrated-ombudsman-scheme)

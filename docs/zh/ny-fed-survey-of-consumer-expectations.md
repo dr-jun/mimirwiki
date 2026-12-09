@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/zh/wiki/ny-fed-survey-of-consumer-expectations)
+
 # 纽约联储消费者预期调查
 
 > 纽约联储消费者预期调查每月通过约1,200名户主组成的轮换样本，追踪美国家庭对未来通胀、就业、劳动收入和信贷的看法。2026年11月调查于11月1日至30日开展，结果于12月7日发布。一年期和三年期通胀预期中位数分别下降0.4和0.1个百分点，至3.5%和3.2%，五年期中位数维持在3.0%。
@@ -128,3 +130,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "纽约联储消费者预期调查." 版本 7d5bf0e9, 2026-12-08. https://mimirwiki.com/zh/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/zh/wiki/ny-fed-survey-of-consumer-expectations)

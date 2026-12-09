@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt-dots
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/chatgpt-dots](https://mimirwiki.com/ja/wiki/chatgpt-dots)
+
 # ChatGPT Dots
 
 > ChatGPT Dotsは、会話の合間にも定期タスクや複数の手順からなる作業を進める、OpenAIの常時稼働型AIアシスタントである。専用クラウドコンピューター上で動作し、ユーザーが設定した権限と承認ルールの範囲内で、1万以上のプラグインや、任意で接続したローカルコンピューターを利用できる。2026年12月2日、世界各地のChatGPT Plus加入者に提供が拡大され、欧州経済領域、英国、スイスでも利用可能になった。
@@ -142,3 +144,6 @@ OpenAIによると、dotがバックグラウンドで自発的に行った調�
 ## このページを引用する
 
 Mimirwiki. "ChatGPT Dots." 版 66ea0944, 2026-12-03. https://mimirwiki.com/ja/wiki/chatgpt-dots
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/chatgpt-dots](https://mimirwiki.com/ja/wiki/chatgpt-dots)

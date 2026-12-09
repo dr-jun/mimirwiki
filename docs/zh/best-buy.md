@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/best-buy](https://mimirwiki.com/zh/wiki/best-buy)
+
 # 百思买
 
 > 2026年11月24日，百思买公布2027财年第三季度（截至2026年10月31日）业绩：企业营收为102.36亿美元（上年同期为96.72亿美元），企业可比销售额增长6.1%，为五年来最高。国内可比线上销售额增长10.8%，GAAP稀释后每股收益为1.66美元（调整后为1.62美元）。首席执行官杰森·邦菲格（Jason Bonfig）在2026年假日季前上调了2027财年全年营收指引，至430亿至433亿美元。
@@ -130,3 +132,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "百思买." 版本 3fc28c9f, 2026-11-29. https://mimirwiki.com/zh/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/best-buy](https://mimirwiki.com/zh/wiki/best-buy)

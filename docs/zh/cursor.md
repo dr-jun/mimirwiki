@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cursor
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cursor](https://mimirwiki.com/zh/wiki/cursor)
+
 # Cursor
 
 > Cursor 是由成立于 2022 年的 Anysphere, Inc. 开发的 AI 编程代理与软件开发环境。2026 年 6 月，SpaceX 同意以 600 亿美元股票收购 Cursor。截至 2026-11-23，Cursor 通过 The X Subscription 以每月 0 至 200 美元的价格销售，支持 Agent、Tab 自动补全、Cloud Agents、Rules、Skills、MCP、CLI 以及多家提供商的模型。
@@ -232,3 +234,6 @@ Cursor 由成立于 2022 年的 Anysphere, Inc. 开发。2026 年 6 月 16 日�
 ## 引用本页
 
 Mimirwiki. "Cursor." 版本 d713a2ad, 2026-11-25. https://mimirwiki.com/zh/wiki/cursor
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cursor](https://mimirwiki.com/zh/wiki/cursor)

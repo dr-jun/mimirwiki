@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cerebras-systems
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cerebras-systems](https://mimirwiki.com/ko/wiki/cerebras-systems)
+
 # 세레브라스 시스템즈
 
 > 세레브라스 시스템즈(NASDAQ: CBRS)는 웨이퍼 크기 AI 칩(WSE)과 CS-3 시스템을 개발하는 미국 캘리포니아주 서니베일 소재 기업이다. 2026년 12월 1일 엔비디아와 다년 협력을 발표해 엔비디아 GB300 NVL72가 입력 처리를, 세레브라스 CS-3가 토큰 생성을 맡고 엔비디아 다이나모가 이를 조율하는 분리형 추론을 추진한다.
@@ -120,3 +122,6 @@ AI 추론을 두 단계로 나누어 입력을 먼저 읽는 프리필(prefill)�
 ## 이 문서 인용하기
 
 Mimirwiki. "세레브라스 시스템즈." 버전 f55e4366, 2026-12-03. https://mimirwiki.com/ko/wiki/cerebras-systems
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cerebras-systems](https://mimirwiki.com/ko/wiki/cerebras-systems)

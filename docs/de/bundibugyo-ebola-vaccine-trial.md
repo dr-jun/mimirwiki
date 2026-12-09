@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/de/wiki/bundibugyo-ebola-vaccine-trial)
+
 # Tumaini-Studie zu Ebola-Impfstoffen gegen das Bundibugyo-Virus
 
 > Die von der DR Kongo geleitete adaptive Plattformstudie Tumaini prüft in Phase 2/3 Impfstoffe gegen die Bundibugyo-Viruskrankheit mittels Ringimpfung. Die Studie begann im Oktober 2026 mit Ervebo. Am 30. November 2026 erhielten die ersten Teilnehmenden ChAdOx1 BDBV, den ersten eigens gegen das Bundibugyo-Ebolavirus entwickelten Impfstoffkandidaten. Für die Bundibugyo-Viruskrankheit ist bislang kein Impfstoff zugelassen. Die Wirksamkeitsergebnisse stehen noch aus.
@@ -123,3 +125,6 @@ Neben Ervebo und ChAdOx1 BDBV empfahl die WHO-Beratungsgruppe TAG-CVP auch mRNA-
 ## Diese Seite zitieren
 
 Mimirwiki. "Tumaini-Studie zu Ebola-Impfstoffen gegen das Bundibugyo-Virus." Version dd313062, 2026-12-07. https://mimirwiki.com/de/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/de/wiki/bundibugyo-ebola-vaccine-trial)

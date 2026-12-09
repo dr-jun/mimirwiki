@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/small-business-saturday
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/small-business-saturday](https://mimirwiki.com/ja/wiki/small-business-saturday)
+
 # スモール・ビジネス・サタデー
 
 > スモール・ビジネス・サタデーは、感謝祭後の土曜日（2026年11月28日）に行われる米国の年次ショッピング啓発キャンペーンで、独立系の地元企業の利用を促す。2010年にアメリカン・エキスプレスが創設し、2011年から米国中小企業庁（SBA）が共同後援している。感謝祭のホリデーショッピング週末の一部として、ブラックフライデーとサイバーマンデーの間に位置している。
@@ -117,3 +119,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "スモール・ビジネス・サタデー." 版 cfa6c83d, 2026-11-28. https://mimirwiki.com/ja/wiki/small-business-saturday
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/small-business-saturday](https://mimirwiki.com/ja/wiki/small-business-saturday)

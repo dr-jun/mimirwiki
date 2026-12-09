@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok-bot
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/grok-bot](https://mimirwiki.com/fr/wiki/grok-bot)
+
 # Grok Bot
 
 > Dans Grok Bot 1.4.0 (publié le 30 novembre 2026), Grok a ajouté des déclencheurs événementiels et des filtres afin que les routines démarrent immédiatement à l'arrivée d'un e-mail, d'un message Slack, d'une mise à jour GitHub ou d'un webhook au lieu d'interroger à intervalle fixe. La version 1.6.0 a suivi le 1er décembre 2026 avec des améliorations des routines et des appels vocaux, tandis que la presse a indiqué que les déclencheurs événementiels étaient déployés par étapes à partir de 10 % des utilisateurs. La documentation officielle détaille les déclencheurs d'applications pris en charge et précise que les messages directs Slack ne peuvent pas déclencher d'exécution instantanée et reposent sur des vérifications périodiques. La date d'achèvement du déploiement complet et la disponibilité par forfait restent non confirmées.
@@ -124,3 +126,6 @@ Selon la presse du 1er décembre 2026, les déclencheurs événementiels ont com
 ## Citer cette page
 
 Mimirwiki. "Grok Bot." Version ea0885a0, 2026-12-02. https://mimirwiki.com/fr/wiki/grok-bot
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/grok-bot](https://mimirwiki.com/fr/wiki/grok-bot)

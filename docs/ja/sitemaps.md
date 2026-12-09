@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sitemaps
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sitemaps](https://mimirwiki.com/ja/wiki/sitemaps)
+
 # サイトマップ
 
 > サイトマップ（Sitemaps）は、Google、Yahoo、Microsoftが後援するXMLプロトコルであり、ウェブサイトがクロール可能なURLとメタデータを検索エンジンに一覧提示できるようにする仕組みである。2026-11-23時点で、バージョン0.9は各サイトマップまたはインデックスファイルの上限を50,000エントリおよび非圧縮50 MBと定めており、RSS、Atom、テキストファイルや各種拡張機能にも対応する。URLの記載は発見を支援するが、インデックス登録自体は任意である。
@@ -199,3 +201,6 @@ sitemaps.org FAQでは、検索エンジンへの直接送信、検索エンジ�
 ## このページを引用する
 
 Mimirwiki. "サイトマップ." 版 e676d279, 2026-11-23. https://mimirwiki.com/ja/wiki/sitemaps
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sitemaps](https://mimirwiki.com/ja/wiki/sitemaps)

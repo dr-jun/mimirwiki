@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ibuprofen](https://mimirwiki.com/ko/wiki/ibuprofen)
+
 # 이부프로펜 (Ibuprofen)
 
 > 이부프로펜은 통증·염증·발열 완화에 쓰이는 비스테로이드성 소염진통제(NSAID)로, 일반의약품 200mg과 전문의약품 400mg·600mg·800mg 정제가 있다. 2026년 11월 GSMS는 정제 표면 알루미늄 입자 혼입 가능성으로 미국 처방용 800mg 정제 1개 제조번호(GS069303, NDC 51407-841-05)를 자발적 회수했다.
@@ -134,3 +136,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "이부프로펜 (Ibuprofen)." 버전 c608277c, 2026-11-26. https://mimirwiki.com/ko/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ibuprofen](https://mimirwiki.com/ko/wiki/ibuprofen)

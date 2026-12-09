@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/esa-hera](https://mimirwiki.com/ja/wiki/esa-hera)
+
 # ESA ヘラ
 
 > ESA ヘラは、2026年10月に連星小惑星系ディディモス・ディモルフォスへ到着した欧州宇宙機関の探査機で、2022年9月のNASA DART衝突の影響を調べています。2026年11月25日に公表された初期画像では、ディモルフォスの片面にあるスタジアム規模のクレーター、不規則な回転、そして周回する数百個の岩塊が確認されました。
@@ -125,3 +127,6 @@ ESA ヘラは、小惑星フレーミングカメラ（AFC）や熱赤外イメ�
 ## このページを引用する
 
 Mimirwiki. "ESA ヘラ." 版 e76e33aa, 2026-11-26. https://mimirwiki.com/ja/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/esa-hera](https://mimirwiki.com/ja/wiki/esa-hera)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-government-rd-budget](https://mimirwiki.com/pt/wiki/korea-government-rd-budget)
+
 # Orçamento governamental de P&D da Coreia do Sul
 
 > O orçamento governamental de P&D da Coreia do Sul é o plano anual de financiamento público de pesquisa e desenvolvimento que abrange os ministérios. Em 2 de dezembro de 2026, a Assembleia Nacional aprovou 39,4 trilhões de won para 2027, alta de 11,0% em relação a 2026. Desse total, 33,7 trilhões destinam-se à P&D da categoria principal e 5,7 trilhões à P&D geral. O orçamento próprio do MSIT, de 29,73 trilhões de won, é separado.
@@ -124,3 +126,6 @@ O Comitê Deliberativo do Conselho Consultivo Presidencial de Ciência e Tecnolo
 ## Citar esta página
 
 Mimirwiki. "Orçamento governamental de P&D da Coreia do Sul." Versão ec5b626e, 2026-12-03. https://mimirwiki.com/pt/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-government-rd-budget](https://mimirwiki.com/pt/wiki/korea-government-rd-budget)

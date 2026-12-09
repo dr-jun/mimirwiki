@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ai-digital-omnibus
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/zh/wiki/eu-ai-digital-omnibus)
+
 # 欧盟人工智能数字综合条例
 
 > 欧盟人工智能数字综合条例于2025年11月19日提出，2026年7月通过，并于2026年7月27日生效。该条例将中小企业（SME）的合规减免措施扩展至小型中型企业（SMC），调整了高风险AI规则的适用日期（例如附件III规则自2027年12月2日起适用），并澄清了安全组件规则。根据欧盟委员会第50条指南中说明的修订后过渡规则，在2026年8月2日之前已投放欧盟市场的生成式AI系统获得了截至2026年12月2日的过渡期，以履行第50条第2款规定的机器可读标记和检测义务。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟人工智能数字综合条例." 版本 5c777209, 2026-12-02. https://mimirwiki.com/zh/wiki/eu-ai-digital-omnibus
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-ai-digital-omnibus](https://mimirwiki.com/zh/wiki/eu-ai-digital-omnibus)

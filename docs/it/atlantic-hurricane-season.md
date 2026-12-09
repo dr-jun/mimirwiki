@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/atlantic-hurricane-season](https://mimirwiki.com/it/wiki/atlantic-hurricane-season)
+
 # Stagione degli uragani atlantici
 
 > La stagione degli uragani atlantici va ufficialmente dal 1° giugno al 30 novembre, con una media climatologica NOAA di 14 tempeste con nome, 7 uragani e 3 uragani maggiori. Influenzata da un El Niño molto forte, la stagione atlantica 2026 si è chiusa il 30 novembre 2026 sotto la norma con 10 tempeste con nome e 1 uragano (l'uragano maggiore Isaias con venti massimi di 120 mph), rispetto alla previsione di agosto della NOAA di 7-13 tempeste con nome.
@@ -123,3 +125,6 @@ Dopo la chiusura della stagione il 30 novembre, il National Hurricane Center pub
 ## Cita questa pagina
 
 Mimirwiki. "Stagione degli uragani atlantici." Versione 5bfa4877, 2026-12-01. https://mimirwiki.com/it/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/atlantic-hurricane-season](https://mimirwiki.com/it/wiki/atlantic-hurricane-season)

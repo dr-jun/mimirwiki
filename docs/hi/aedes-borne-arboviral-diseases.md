@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/hi/wiki/aedes-borne-arboviral-diseases)
+
 # एडीज़ मच्छरों से फैलने वाले आर्बोवायरस रोग
 
 > एडीज़ मच्छरों से फैलने वाले प्रमुख आर्बोवायरस रोग डेंगू, चिकनगुनिया और ज़ीका वायरस रोग हैं। 3 दिसंबर 2026 को WHO ने इनका वैश्विक जनस्वास्थ्य जोखिम मध्यम आँका। जनवरी से सितंबर 2026 तक डेंगू के लगभग 25 लाख मामले (1,503 मौतें) और चिकनगुनिया के 327,086 मामले (98 मौतें) दर्ज हुए। ज़ीका का संचरण कम स्तर पर जारी रहा।
@@ -129,3 +131,6 @@ WHO के अनुसार, अंतरराष्ट्रीय प्र
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एडीज़ मच्छरों से फैलने वाले आर्बोवायरस रोग." संस्करण 8f8c7935, 2026-12-04. https://mimirwiki.com/hi/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/hi/wiki/aedes-borne-arboviral-diseases)

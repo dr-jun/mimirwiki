@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/de/wiki/korea-next-generation-launch-vehicle)
+
 # Südkoreanische Trägerrakete der nächsten Generation (KSLV-III)
 
 > KSLV-III ist Südkoreas Trägerraketenprogramm für den Zeitraum 2023 bis 2032. KASA und KARI leiten das Programm, Hanwha Aerospace ist Systemintegrator. Nach der Umstellung auf ein wiederverwendbares Konzept mit Methantriebwerken der 80-Tonnen-Schubklasse soll die Rakete mehr als 10 Tonnen in eine niedrige Erdumlaufbahn befördern und bis 2032 einen 1,8 Tonnen schweren Mondlander starten.
@@ -125,3 +127,6 @@ Das KARI plant drei Starts im Programmzeitraum von 2023 bis 2032. Für 2031 ist 
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanische Trägerrakete der nächsten Generation (KSLV-III)." Version 7b5bbfab, 2026-12-07. https://mimirwiki.com/de/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/de/wiki/korea-next-generation-launch-vehicle)

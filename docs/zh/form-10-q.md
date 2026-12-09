@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/form-10-q](https://mimirwiki.com/zh/wiki/form-10-q)
+
 # 10-Q表格
 
 > 根据17 CFR §249.308a、§240.13a-13和§240.15d-13，适用规定的美国报告公司须就每个财年的前三个季度分别提交10-Q表格，第四季度无需单独提交。大型加速申报人和加速申报人的提交期限为季度结束后40天，其他注册人则为45天。中期财务报表通常未经审计，但《S-X条例》§210.10-01(d)要求独立公共会计师在提交前进行审阅。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "10-Q表格." 版本 132e6048, 2026-12-04. https://mimirwiki.com/zh/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/form-10-q](https://mimirwiki.com/zh/wiki/form-10-q)

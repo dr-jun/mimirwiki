@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dancing-with-the-stars
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dancing-with-the-stars](https://mimirwiki.com/ja/wiki/dancing-with-the-stars)
+
 # ダンシング・ウィズ・ザ・スターズ (Dancing with the Stars)
 
 > ダンシング・ウィズ・ザ・スターズは、BBC Studios が制作し ABC と Disney+ で放送されるダンス競技番組で、著名人とプロダンサーがレン・グッドマン・ミラーボール・トロフィーを争う。2026年11月24日、パラリンピアンのエズラ・フレッチとダニエラ・カラガッチがシーズン35で優勝し、アンバー・グレンとパーシャ・パシュコフが準優勝した。
@@ -129,3 +131,6 @@ NBC Sports によると、エズラ・フレッチはアメリカ版のダンシ
 ## このページを引用する
 
 Mimirwiki. "ダンシング・ウィズ・ザ・スターズ (Dancing with the Stars)." 版 5de68231, 2026-11-25. https://mimirwiki.com/ja/wiki/dancing-with-the-stars
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dancing-with-the-stars](https://mimirwiki.com/ja/wiki/dancing-with-the-stars)

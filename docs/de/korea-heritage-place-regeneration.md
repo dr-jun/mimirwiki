@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/de/wiki/korea-heritage-place-regeneration)
+
 # Revitalisierung von Kulturerbestätten in Südkorea
 
 > Die südkoreanische Kulturerbebehörde (KHS) will bis 2031 zehn Gebiete auswählen und jeweils zwei Jahre lang bei der Planung, Erhaltung und Entwicklung touristischer Angebote unterstützen. Am 8. Dezember 2026 gab sie die ersten drei Fördergebiete für 2027 bis 2028 bekannt: das Umfeld der Grabhügel von Jisan-dong in Goryeong, das modernzeitliche Geschichts- und Kulturareal am Binnenhafen von Gunsan und das Umfeld des Yeongnamnu-Pavillons in Miryang.
@@ -121,3 +123,6 @@ Der gesetzliche Schutzstatus bleibt unverändert. Das Programm zur Revitalisieru
 ## Diese Seite zitieren
 
 Mimirwiki. "Revitalisierung von Kulturerbestätten in Südkorea." Version 5a6ea078, 2026-12-08. https://mimirwiki.com/de/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/de/wiki/korea-heritage-place-regeneration)

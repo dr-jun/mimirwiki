@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/adobe-digital-insights](https://mimirwiki.com/ar/wiki/adobe-digital-insights)
+
 # أدوبي للرؤى الرقمية (Adobe Digital Insights)
 
 > مدعوماً بأدوبي أنالتيكس، الذي يغطي أكثر من تريليون زيارة لمواقع التجزئة الأمريكية، و100 مليون وحدة تخزين (SKU)، و18 فئة منتجات، يتتبع أدوبي للرؤى الرقمية الإنفاق الاستهلاكي الإلكتروني المباشر في الولايات المتحدة، والتضخم في الأسعار الإلكترونية، بشكل منفصل عن مبيعات المتاجر الفعلية. وفي سبتمبر 2026 توقعت أدوبي أن يبلغ الإنفاق الإلكتروني الأمريكي خلال موسم الأعياد من 1 نوفمبر إلى 31 ديسمبر 2026 نحو 275.1 مليار دولار (بزيادة 6.7% على أساس سنوي)، منها 47.5 مليار دولار خلال أسبوع السيبر، بعد تسجيل 257.8 مليار دولار في موسم أعياد 2025.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أدوبي للرؤى الرقمية (Adobe Digital Insights)." الإصدار 18a36064, 2026-11-29. https://mimirwiki.com/ar/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/adobe-digital-insights](https://mimirwiki.com/ar/wiki/adobe-digital-insights)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/geminid-meteor-shower](https://mimirwiki.com/de/wiki/geminid-meteor-shower)
+
 # Geminiden
 
 > Die Geminiden (004 GEM) sind ein jährlicher Meteorstrom Mitte Dezember, der vom Asteroiden oder Gesteinskometen 3200 Phaethon ausgeht. Die Meteore erreichen 35 km/s. Für 2026 erwartet die IMO ein breites, mondfreies Maximum um den 14. Dezember, 14:00 UT (idealisierte ZHR: 150). Die NASA nennt unter typischen Bedingungen bei dunklem Himmel 40 bis 50 sichtbare Meteore pro Stunde.
@@ -117,3 +119,6 @@ Die ZHR ist ein theoretischer Höchstwert für einen vollkommen dunklen Himmel m
 ## Diese Seite zitieren
 
 Mimirwiki. "Geminiden." Version 8a8333a5, 2026-11-30. https://mimirwiki.com/de/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/geminid-meteor-shower](https://mimirwiki.com/de/wiki/geminid-meteor-shower)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/marvell-technology](https://mimirwiki.com/ja/wiki/marvell-technology)
+
 # マーベル・テクノロジー
 
 > マーベル・テクノロジー（NASDAQ: MRVL）は、データセンター、ネットワーク、接続技術、カスタムシリコンを主力とする米国の半導体設計企業である。2027会計年度第2四半期（2026年8月1日終了）の純売上高は過去最高の27億3,900万ドルで、データセンター向けが79%を占めた。2026年12月1日の第3四半期決算発表を前に、同四半期の売上高見通しを31億5,000万ドル±5%とした。
@@ -125,3 +127,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "マーベル・テクノロジー." 版 99303380, 2026-11-30. https://mimirwiki.com/ja/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/marvell-technology](https://mimirwiki.com/ja/wiki/marvell-technology)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/zh/wiki/bundibugyo-ebola-vaccine-trial)
+
 # Tumaini本迪布焦埃博拉疫苗试验
 
 > Tumaini是由刚果（金）主导的适应性Ⅱ/Ⅲ期平台试验，采用环形接种策略评估本迪布焦病毒病疫苗。试验于2026年10月启动，首先评估Ervebo。2026年11月30日，首款专门针对本迪布焦埃博拉病毒设计的候选疫苗ChAdOx1 BDBV开始用于受试者接种。目前尚无针对本迪布焦病毒获批上市的疫苗，保护效力结果仍待公布。
@@ -123,3 +125,6 @@ ACOREP批准ChAdOx1 BDBV进入Tumaini试验的Ⅱ/Ⅲ期临床评估，以测定
 ## 引用本页
 
 Mimirwiki. "Tumaini本迪布焦埃博拉疫苗试验." 版本 28354133, 2026-12-07. https://mimirwiki.com/zh/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/zh/wiki/bundibugyo-ebola-vaccine-trial)

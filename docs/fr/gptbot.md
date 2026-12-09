@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/gptbot](https://mimirwiki.com/fr/wiki/gptbot)
+
 # GPTBot
 
 > Fin 2026, GPTBot s’identifie par GPTBot/1.4 (+https://openai.com/gptbot) dans l’en-tête User-Agent. OpenAI publie ses plages IPv4 de sortie vérifiables à l’adresse openai.com/gptbot.json (18 blocs CIDR au 22 septembre 2026). Un site peut bloquer GPTBot dans son fichier robots.txt (RFC 9309) pour exclure la collecte à des fins d’entraînement tout en autorisant OAI-SearchBot (39 blocs IPv4) pour rester visible dans la recherche ChatGPT. L’IETF élabore également les spécifications AI Preferences (aipref) et Web Bot Auth, cette dernière portant sur les signatures cryptographiques.
@@ -142,3 +144,6 @@ La RFC 9309 de l’IETF, qui définit le protocole d’exclusion des robots, ré
 ## Citer cette page
 
 Mimirwiki. "GPTBot." Version d4f8c98e, 2026-11-24. https://mimirwiki.com/fr/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/gptbot](https://mimirwiki.com/fr/wiki/gptbot)

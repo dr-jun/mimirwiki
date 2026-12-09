@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/rokits](https://mimirwiki.com/de/wiki/rokits)
+
 # ROKITS
 
 > ROKITS ist eine Weitwinkel-Nutzlast des Korea Astronomy and Space Science Institute (KASI) zur Beobachtung des Weltraumwetters. Sie startete am 27. November 2025 an Bord von CAS500-3 beim vierten Flug der Nuri-Rakete. Mit drei Objektiven für den sichtbaren Spektralbereich (557,7 nm, 630,0 nm und breitbandig) und einem Sichtfeld von 90 Grad erfasst sie zweidimensionale Bilder mit einer Streifenbreite von mehr als 700 km und rund 200 m Auflösung. Am 3. Dezember 2026 veröffentlichte das KASI die Ergebnisse der Polarlichtbeobachtungen aus dem ersten Jahr und bestätigte die Missionsverlängerung bis Mai 2028.
@@ -121,3 +123,6 @@ Zum ersten Jahrestag des Starts veröffentlichte das KASI Aufnahmen antarktische
 ## Diese Seite zitieren
 
 Mimirwiki. "ROKITS." Version 45462380, 2026-12-06. https://mimirwiki.com/de/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/rokits](https://mimirwiki.com/de/wiki/rokits)

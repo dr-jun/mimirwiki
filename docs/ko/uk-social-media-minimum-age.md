@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/uk-social-media-minimum-age](https://mimirwiki.com/ko/wiki/uk-social-media-minimum-age)
+
 # 영국 소셜미디어 최소 이용 연령 규정
 
 > 2026년 12월 8일 영국 디지털문화미디어스포츠부(DCMS)는 잉글랜드·웨일스·스코틀랜드·북아일랜드 전역에서 소셜미디어 계정 개설·보유 최소 연령을 만 16세로 상향하는 규정안(draft regulations)을 의회에 제출했다. 이 규정안은 적극적 의회 승인 절차(draft affirmative procedure)를 거쳐 2027년 5월 26일 발효될 예정이며, 방송통신규제청 오프콤(Ofcom)이 2023년 온라인 안전법(Online Safety Act 2023) 권한으로 집행한다. 적용 대상 플랫폼은 고신뢰 연령 확인(HEAA)과 우회 방지 조치를 도입해야 하며, 메신저·교육·음악 스트리밍 앱은 제외된다. 법적 책임은 아동이나 학부모가 아닌 플랫폼 사업자에게 부여된다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "영국 소셜미디어 최소 이용 연령 규정." 버전 b081a333, 2026-12-09. https://mimirwiki.com/ko/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/uk-social-media-minimum-age](https://mimirwiki.com/ko/wiki/uk-social-media-minimum-age)

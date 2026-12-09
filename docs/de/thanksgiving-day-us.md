@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/thanksgiving-day-us](https://mimirwiki.com/de/wiki/thanksgiving-day-us)
+
 # Thanksgiving Day (Vereinigte Staaten)
 
 > Der Thanksgiving Day ist ein Bundesfeiertag der USA, der am vierten Donnerstag im November begangen wird (2026 am 2026-11-26). Der Kongress legte diese Regelung im Dezember 1941 fest. 2026 feiert die Macy's Thanksgiving Day Parade ihre 100. Ausgabe auf NBC, Telemundo und Peacock, während die AAA prognostiziert, dass 81,5 Millionen Amerikaner mindestens 50 Meilen reisen werden.
@@ -129,3 +131,6 @@ Der Kongress verabschiedete 1941 eine gemeinsame Resolution, die den Thanksgivin
 ## Diese Seite zitieren
 
 Mimirwiki. "Thanksgiving Day (Vereinigte Staaten)." Version 812fb8a1, 2026-11-25. https://mimirwiki.com/de/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/thanksgiving-day-us](https://mimirwiki.com/de/wiki/thanksgiving-day-us)

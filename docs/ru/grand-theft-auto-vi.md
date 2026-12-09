@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/grand-theft-auto-vi](https://mimirwiki.com/ru/wiki/grand-theft-auto-vi)
+
 # Grand Theft Auto VI
 
 > Выпущенная по всему миру 19 ноября 2026 года для PlayStation 5 и Xbox Series X|S, Grand Theft Auto VI принесла 3,79 млрд долларов розничных продаж в первый день и 32,5 млн проданных предзаказных копий, побив мировые рекорды кассовых сборов во всех развлекательных медиа. Стандартное издание стоит 79,99 доллара, издание Ultimate Edition стоит 99,99 доллара. Игра дебютировала с оценкой 99 на Metacritic после масштабной маркетинговой кампании, которая включала открытие предзаказов в июне 2026 года и почти 30-минутный геймплейный спецвыпуск Extended Look на Netflix.
@@ -134,3 +136,6 @@ Grand Theft Auto VI вышла по всему миру 19 ноября 2026 г�
 ## Цитировать эту страницу
 
 Mimirwiki. "Grand Theft Auto VI." Версия 0e079a58, 2026-11-24. https://mimirwiki.com/ru/wiki/grand-theft-auto-vi
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/grand-theft-auto-vi](https://mimirwiki.com/ru/wiki/grand-theft-auto-vi)

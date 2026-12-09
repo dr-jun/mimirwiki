@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dignity-act](https://mimirwiki.com/hi/wiki/dignity-act)
+
 # डिग्निटी एक्ट (H.R. 4393)
 
 > डिग्निटी एक्ट (H.R. 4393) 119वीं अमेरिकी प्रतिनिधि सभा में प्रतिनिधि मारिया एल्विरा सालाज़ार और वेरोनिका एस्कोबार द्वारा प्रस्तुत एक द्विदलीय आव्रजन विधेयक है। इसमें सीमा प्रवर्तन और अनिवार्य E-Verify के साथ योग्य अप्रलेखित आप्रवासियों के लिए सात वर्षीय नवीकरणीय डिग्निटी प्रोग्राम का प्रस्ताव है। नवंबर 2026 तक इसके 56 कांग्रेस सह-प्रायोजक हो गए, फिर भी यह प्रस्तावित विधेयक है, अधिनियमित कानून नहीं।
@@ -116,3 +118,6 @@ H.R. 4393 सुदृढ़ सीमा सुरक्षा और अनि
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डिग्निटी एक्ट (H.R. 4393)." संस्करण 65e1c20a, 2026-11-28. https://mimirwiki.com/hi/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dignity-act](https://mimirwiki.com/hi/wiki/dignity-act)

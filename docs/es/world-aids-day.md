@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/world-aids-day](https://mimirwiki.com/es/wiki/world-aids-day)
+
 # Día Mundial del Sida
 
 > El Día Mundial del Sida se conmemora cada 1 de diciembre desde 1988 para sensibilizar sobre el VIH y promover el acceso equitativo a la prevención, las pruebas de detección y el tratamiento antirretroviral. En 2026, la OMS y ONUSIDA eligieron el lema «Poner fin al sida empieza por el acceso». En 2025, 41,0 millones de personas vivían con el VIH en todo el mundo y casi 9 millones seguían sin tratamiento.
@@ -129,3 +131,6 @@ El 30 de noviembre de 2026, el ECDC y la Oficina Regional de la OMS para Europa 
 ## Citar esta página
 
 Mimirwiki. "Día Mundial del Sida." Versión 0aa707ec, 2026-11-30. https://mimirwiki.com/es/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/world-aids-day](https://mimirwiki.com/es/wiki/world-aids-day)

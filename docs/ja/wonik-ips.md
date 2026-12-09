@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wonik-ips
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/wonik-ips](https://mimirwiki.com/ja/wiki/wonik-ips)
+
 # Wonik IPS
 
 > Wonik IPS（KOSDAQ: 240810）は、半導体ウェハー向けの成膜・熱処理装置と、ディスプレイ・太陽電池の製造装置を手がける韓国企業である。親会社のWonik Holdingsが支配しており、2026年5月時点の持株比率は32.95％。2025年度の監査済み連結決算では、売上高は9,098億ウォン、営業利益は738億ウォンだった。2026年12月、電子新聞（Electronic Times）は業界筋の情報として、同社の2027年向け装置供給契約の大半が締結に近づいていると報じた。個別の契約は法定開示で確認されていない。
@@ -121,3 +123,6 @@ Wonik IPSは、ALD、PECVD、LPCVDなどの半導体前工程用ウェハー成�
 ## このページを引用する
 
 Mimirwiki. "Wonik IPS." 版 a8fc6d0a, 2026-12-05. https://mimirwiki.com/ja/wiki/wonik-ips
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/wonik-ips](https://mimirwiki.com/ja/wiki/wonik-ips)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dr-tulu-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/dr-tulu-2](https://mimirwiki.com/ja/wiki/dr-tulu-2)
+
 # DR Tulu 2
 
 > 2026年12月1日に発表されたDR Tulu 2は、Qwen3.5-4Bを教師ありファインチューニング（SFT）や蒸留なしで強化学習により直接事後学習した40億パラメータモデルDR-Tulu2-4Bと、ローカルの模擬検索環境を構築する別個のフレームワークDR-Anythingを組み合わせたものである。Ai2はモデル重みをApache 2.0で公開し、学習・評価コードをGitHubで、さらに技術報告書とODC-Byライセンスの3つのドメインデータセット（一般Web、科学、金融）を公開した。Ai2は、比較対象の公開DRエージェントの中で10個中9個のベンチマークにおいて最高スコアを達成し、sim-to-realギャップは観測されなかったと報告している。
@@ -123,3 +125,6 @@ DR-Tulu2-4Bのモデル重みとGitHubリポジトリはApache 2.0ライセン�
 ## このページを引用する
 
 Mimirwiki. "DR Tulu 2." 版 a2aeb5ba, 2026-12-02. https://mimirwiki.com/ja/wiki/dr-tulu-2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/dr-tulu-2](https://mimirwiki.com/ja/wiki/dr-tulu-2)

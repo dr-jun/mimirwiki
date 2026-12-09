@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/perplexity-time-machine](https://mimirwiki.com/de/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > Mit dem RFC-3339-Zeitstempel `snapshot_as_of` können Entwickler über `POST /search` und `POST /v1/context` historische Websuchen durchführen und die dazugehörigen gespeicherten Seiten abrufen, ohne dass später gespeicherte Informationen einfließen. Der Zeitstempel darf höchstens 365 Tage zurückliegen. Für die Nutzungsstufen 1 bis 5 gilt je API ein separates Kontingent von insgesamt 50 Time-Machine-Anfragen.
@@ -113,3 +115,6 @@ Die Search API lässt Seiten aus, für die zum Stichtag keine Kopie vorliegt. Da
 ## Diese Seite zitieren
 
 Mimirwiki. "Perplexity Time Machine." Version 12a99f55, 2026-11-30. https://mimirwiki.com/de/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/perplexity-time-machine](https://mimirwiki.com/de/wiki/perplexity-time-machine)

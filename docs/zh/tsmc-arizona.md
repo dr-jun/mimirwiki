@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/tsmc-arizona](https://mimirwiki.com/zh/wiki/tsmc-arizona)
+
 # 台积电亚利桑那（TSMC Arizona）
 
 > 台积电亚利桑那是台积电位于亚利桑那州凤凰城的半导体制造综合基地，占地扩展至2000英亩，已宣布投资2650亿美元，涵盖10座规划晶圆厂、两座先进封装设施和一个研发中心。一号晶圆厂于2024年第四季度开始4纳米量产，二号晶圆厂目标于2027年第三季度实现3纳米量产，新的动工仪式定于2026年12月4日举行。
@@ -127,3 +129,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "台积电亚利桑那（TSMC Arizona）." 版本 1b235e7d, 2026-11-26. https://mimirwiki.com/zh/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/tsmc-arizona](https://mimirwiki.com/zh/wiki/tsmc-arizona)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sap
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/sap](https://mimirwiki.com/ko/wiki/sap)
+
 # SAP
 
 > 1972년 설립되어 전 세계 11만 명 이상을 고용한 SAP SE는 2025회계연도 비국제회계기준(Non-IFRS) 총매출 368억 유로를 기록했고, 2026년 3분기에는 클라우드 매출 66억 6,800만 유로와 현재 클라우드 수주잔고 241억 4,400만 유로에 힘입어 사상 처음 분기 총매출 100억 유로(102억 7,000만 유로)를 넘어섰다. 2026년 11월 29일 기준 SEC Form 6-K 및 3분기 공시에서는 클라우드 전환 지표와 100억 유로 자사주 매입 현황을 확인할 수 있다.
@@ -131,3 +133,6 @@ SAP SE는 독일 발도르프에 본사를 둔 기업용 소프트웨어 기업�
 ## 이 문서 인용하기
 
 Mimirwiki. "SAP." 버전 f22d90f9, 2026-11-29. https://mimirwiki.com/ko/wiki/sap
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/sap](https://mimirwiki.com/ko/wiki/sap)

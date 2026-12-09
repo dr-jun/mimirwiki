@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/euro-area-hicp](https://mimirwiki.com/ar/wiki/euro-area-hicp)
+
 # المؤشر المنسق لأسعار المستهلك في منطقة اليورو
 
 > المؤشر المنسق لأسعار المستهلك (HICP) هو مقياس يوروستات الموحد لتضخم أسعار المستهلك في دول منطقة اليورو. وينشر يوروستات تقديرًا أوليًا تليه البيانات الكاملة. وفي أكتوبر 2026، ارتفع التضخم السنوي إلى 4.0% (0.5% على أساس شهري) من 3.8% في سبتمبر 2026. وكان من المقرر نشر التقدير الأولي لشهر نوفمبر في 1 ديسمبر 2026.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "المؤشر المنسق لأسعار المستهلك في منطقة اليورو." الإصدار 1347497c, 2026-11-30. https://mimirwiki.com/ar/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/euro-area-hicp](https://mimirwiki.com/ar/wiki/euro-area-hicp)

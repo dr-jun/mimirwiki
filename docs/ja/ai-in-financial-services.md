@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ai-in-financial-services](https://mimirwiki.com/ja/wiki/ai-in-financial-services)
+
 # 金融サービスにおけるAI
 
 > 金融サービスにおけるAIとは、金融機関による機械学習と生成AIの業務、IT、意思決定への利用と、それに伴う市場全体の安定リスクを指す。2026年10月、調査対象の英国金融機関の86%がAIを利用していると報告された。2026年11月26日、イングランド銀行は、AI関連の借入と共通の依存関係がシステミックなショックを増幅させうると警告した。
@@ -117,3 +119,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "金融サービスにおけるAI." 版 d415dc4b, 2026-11-27. https://mimirwiki.com/ja/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ai-in-financial-services](https://mimirwiki.com/ja/wiki/ai-in-financial-services)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/tirabrutinib](https://mimirwiki.com/wiki/tirabrutinib)
+
 # Tirabrutinib
 
 > Tirabrutinib (brand name Velexbru) is an oral Bruton tyrosine kinase (BTK) inhibitor granted U.S. FDA accelerated approval on December 3, 2026, for adults with primary central nervous system lymphoma (PCNSL) after at least one prior high-dose methotrexate-based therapy. In the 47-patient PROSPECT Part A trial, it achieved a 68% overall response rate and 9.3-month median duration of response.
@@ -129,3 +131,6 @@ FDA prescribing information includes warnings for infections, severe cutaneous a
 ## Cite this page
 
 Mimirwiki. "Tirabrutinib." Version 5fdabbb3, 2026-12-04. https://mimirwiki.com/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/wiki/tirabrutinib](https://mimirwiki.com/wiki/tirabrutinib)

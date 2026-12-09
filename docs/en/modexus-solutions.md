@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/modexus-solutions
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/modexus-solutions](https://mimirwiki.com/wiki/modexus-solutions)
+
 # Modexus Solutions
 
 > Modexus Solutions, headquartered in Racine, Wisconsin and formerly operating as Modine Manufacturing Company, develops chiller, air, and liquid cooling systems for AI data centers and commercial HVAC markets. On December 8-9, 2026, Samsung Electronics signed a definitive merger agreement to acquire 100% of Modexus for $267.35 per share in cash (an equity value of roughly $14.5 billion, or $14.46 billion in DART filings). Subject to approval by holders of at least two-thirds of voting shares and regulatory clearances, closing is expected in mid-2027.
@@ -120,3 +122,6 @@ Samsung plans to operate Modexus as a wholly owned, standalone subsidiary under 
 ## Cite this page
 
 Mimirwiki. "Modexus Solutions." Version 68c9ad6d, 2026-12-09. https://mimirwiki.com/wiki/modexus-solutions
+---
+
+Canonical page: [https://mimirwiki.com/wiki/modexus-solutions](https://mimirwiki.com/wiki/modexus-solutions)

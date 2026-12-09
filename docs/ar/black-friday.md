@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/black-friday
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/black-friday](https://mimirwiki.com/ar/wiki/black-friday)
+
 # الجمعة السوداء (Black Friday)
 
 > الجمعة السوداء هي فعالية التسوق السنوية في الولايات المتحدة التي تُقام يوم الجمعة بعد عيد الشكر، وتصادف 2026-11-27 في عام 2026. يتوقع الاتحاد الوطني لتجارة التجزئة (NRF) أن يتسوق 126 مليون شخص في الجمعة السوداء ضمن 182.7 مليون متسوق في عطلة عيد الشكر، فيما تتوقع Adobe Analytics أن تبلغ مبيعات العطلات الإلكترونية في 2026 نحو 275.1 مليار دولار.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الجمعة السوداء (Black Friday)." الإصدار fddc8fac, 2026-11-25. https://mimirwiki.com/ar/wiki/black-friday
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/black-friday](https://mimirwiki.com/ar/wiki/black-friday)

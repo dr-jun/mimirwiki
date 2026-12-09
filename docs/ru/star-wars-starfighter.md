@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/star-wars-starfighter
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/star-wars-starfighter](https://mimirwiki.com/ru/wiki/star-wars-starfighter)
+
 # Звёздные войны: Звёздный истребитель
 
 > «Звёздные войны: Звёздный истребитель» - отдельный кинотеатральный фильм Lucasfilm режиссёра Шона Леви и сценариста Джонатана Троппера с Райаном Гослингом в роли Кейда Оберона. Действие происходит примерно через пять лет после «Звёздных войн: Скайуокер. Восход»; съёмки начались в Великобритании в августе 2025 года, первый тизер-трейлер и постер вышли 30 ноября 2026 года, а премьера в кинотеатрах и формате IMAX 70 мм намечена на 28 мая 2027 года.
@@ -123,3 +125,6 @@ Lucasfilm объявила, что «Звёздные войны: Звёздны
 ## Цитировать эту страницу
 
 Mimirwiki. "Звёздные войны: Звёздный истребитель." Версия e5b7e37e, 2026-12-01. https://mimirwiki.com/ru/wiki/star-wars-starfighter
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/star-wars-starfighter](https://mimirwiki.com/ru/wiki/star-wars-starfighter)

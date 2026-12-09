@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/uk-construction-pmi](https://mimirwiki.com/hi/wiki/uk-construction-pmi)
+
 # यूके निर्माण पीएमआई
 
 > एसएंडपी ग्लोबल का यूके निर्माण पीएमआई आवासीय निर्माण, वाणिज्यिक निर्माण और सिविल इंजीनियरिंग की गतिविधि में पिछले महीने की तुलना में बदलाव की समग्र दिशा बताता है। 50.0 का अर्थ है कोई बदलाव नहीं, 50 से अधिक का अर्थ विस्तार और 50 से कम का अर्थ संकुचन है। 4 दिसंबर 2026 की उद्योग रिपोर्टों के अनुसार, मुख्य सूचकांक अक्टूबर के 43.6 से गिरकर नवंबर में 43.0 पर आ गया। सबसे बड़ी गिरावट आवास निर्माण में रही, जिसका सूचकांक 33.6 था। ओएनएस के आधिकारिक आँकड़े निर्माण की वास्तविक मात्रा को अलग से मापते हैं।
@@ -123,3 +125,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूके निर्माण पीएमआई." संस्करण 0566532c, 2026-12-06. https://mimirwiki.com/hi/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/uk-construction-pmi](https://mimirwiki.com/hi/wiki/uk-construction-pmi)

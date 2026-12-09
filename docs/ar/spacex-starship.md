@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/spacex-starship
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/spacex-starship](https://mimirwiki.com/ar/wiki/spacex-starship)
+
 # ستارشيب (SpaceX Starship)
 
 > في 13 و14 نوفمبر 2026، أكملت SpaceX رحلة الاختبار المتكاملة 15 (IFT-15) لصاروخ Starship V3 المطوَّر (المعزز 22 والمركبة 42، وعليها عبارة 'Don't Panic') من المنصة 2 في Starbase ببوكا تشيكا بولاية تكساس. اعتمدت الرحلة على 33 محركًا من طراز Raptor 3 تولد أكثر من 18 مليون رطل من قوة الدفع عند الإقلاع، ونشرت 26 قمرًا صناعيًا من Starlink V3، وأتمت 14 مدارًا خلال مهمة استغرقت 22 ساعة. ثم نفذت أول عملية التقاط في التاريخ لمرحلة علوية مدارية من Starship بواسطة 'أذرع العيدان' (chopsticks) في برج الإطلاق يوم 14 نوفمبر 2026 الساعة 21:20:02 بالتوقيت العالمي (4:20 مساءً بتوقيت EST). في المقابل، هبط المعزز 22 في الخليج قبالة الساحل بعد إجهاض المهمة بسبب انخفاض الوقود وخلل في نظام التوجيه والملاحة والتحكم (GNC).
@@ -130,3 +132,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ستارشيب (SpaceX Starship)." الإصدار 0b372e2c, 2026-11-23. https://mimirwiki.com/ar/wiki/spacex-starship
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/spacex-starship](https://mimirwiki.com/ar/wiki/spacex-starship)

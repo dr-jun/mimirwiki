@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/glm-5-4](https://mimirwiki.com/zh/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4 是智谱面向软件开发、推理和智能体任务推出的旗舰多模态语言模型。它采用循环 Transformer 架构，在两轮迭代中共享 GLM-5 的 28 层，支持 100 万词元上下文、最多 128K 词元输出及原生视觉输入。截至 2026 年 12 月 3 日，可通过智谱 API、ZCode、AutoClaw、Vercel AI Gateway 和 Mistral Cloud 使用。
@@ -122,3 +124,6 @@ Mistral Cloud 称其模型目录包含 Mistral 自有模型和部分第三方开
 ## 引用本页
 
 Mimirwiki. "GLM-5.4." 版本 e1e1f6ce, 2026-12-03. https://mimirwiki.com/zh/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/glm-5-4](https://mimirwiki.com/zh/wiki/glm-5-4)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nginx
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/nginx](https://mimirwiki.com/wiki/nginx)
+
 # nginx
 
 > As of November 23, 2026, the current open-source release branches are nginx 1.31.10 (mainline, released November 23, 2026) and nginx 1.30.8 (stable), which patched CVE-2026-132779 (a medium-severity vulnerability where using the ssl_early_data directive in TLS 1.3 could allow a client to cause excessive CPU usage). They followed the November 18, 2026 releases of nginx 1.31.9 (mainline) and 1.30.7 (stable), which patched 10 security vulnerabilities (9 affecting stable 1.30.7) led by two critical unauthenticated HTTP/2 remote code execution flaws rated CVSS v4.0 9.2 (Critical) / CVSS v3.1 8.1 (High): CVE-2026-123007 (a 10-year-old HTTP/2 send_window integer underflow and heap buffer overflow introduced in nginx 1.9.5) and CVE-2026-123633 (an HTTP/2 upstream proxy worker_connections use-after-free).
@@ -142,3 +144,6 @@ The only complete fix is upgrading to nginx 1.31.10+ or 1.30.8+. As a temporary 
 ## Cite this page
 
 Mimirwiki. "nginx." Version 83a52c6e, 2026-11-23. https://mimirwiki.com/wiki/nginx
+---
+
+Canonical page: [https://mimirwiki.com/wiki/nginx](https://mimirwiki.com/wiki/nginx)

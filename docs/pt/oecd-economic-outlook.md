@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/oecd-economic-outlook](https://mimirwiki.com/pt/wiki/oecd-economic-outlook)
+
 # Perspetivas Económicas da OCDE
 
 > As Perspetivas Económicas da OCDE são um relatório semestral com projeções macroeconómicas para o mundo, os países membros da OCDE e as economias do G20. Na edição de 4 de dezembro de 2026 (volume 2026/2, n.º 120), a OCDE projetou um crescimento mundial de 3,2% em 2026 e de 3,3% em 2027 e reviu em alta as previsões para a Coreia do Sul, para 3,8% e 3,1%, respetivamente.
@@ -131,3 +133,6 @@ A OCDE recomendou reforçar a disciplina orçamental na gestão do Fundo de Resp
 ## Citar esta página
 
 Mimirwiki. "Perspetivas Económicas da OCDE." Versão cdca5666, 2026-12-04. https://mimirwiki.com/pt/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/oecd-economic-outlook](https://mimirwiki.com/pt/wiki/oecd-economic-outlook)

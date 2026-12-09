@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-food-allergen-labeling](https://mimirwiki.com/hi/wiki/us-food-allergen-labeling)
+
 # अमेरिका में खाद्य एलर्जेन की लेबलिंग
 
 > FALCPA (2004) और FASTER अधिनियम (2021) के तहत FDA के नियमन वाले पैकेटबंद खाद्य पदार्थों में मौजूद नौ प्रमुख एलर्जेन का उल्लेख सामग्री सूची या "शामिल हैं" (Contains) कथन में करना अनिवार्य है। ये एलर्जेन हैं दूध, अंडा, मछली, क्रस्टेशियन वर्ग के जलीय जीव, पेड़ों पर उगने वाले मेवे, मूंगफली, गेहूँ, सोयाबीन और तिल। "हो सकता है कि इसमें ... हो" जैसी चेतावनियाँ स्वैच्छिक हैं। लेबल पर किसी एलर्जेन का उल्लेख छूटने पर FDA की निगरानी में उत्पाद वापस लिया जाता है।
@@ -123,3 +125,6 @@ FALCPA (2004) और FASTER अधिनियम (1 जनवरी 2023 से
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अमेरिका में खाद्य एलर्जेन की लेबलिंग." संस्करण 2361bb08, 2026-11-30. https://mimirwiki.com/hi/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-food-allergen-labeling](https://mimirwiki.com/hi/wiki/us-food-allergen-labeling)

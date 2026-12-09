@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/bel-0](https://mimirwiki.com/ja/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0は、Belfort Labsが2026年11月30日に公開した研究プレビューで、128ビットの安全性を持つ完全準同型暗号（FHE）を用いて、暗号化された入力に対しMetaのLlama 3.1 8B Instructを実行する。同社の測定では、NVIDIA B200 GPU 8基で最初のトークンまで4.8秒、その後の生成速度は毎秒1.7トークンだった。入力は最大128トークン、入出力の合計は最大513トークンで、共有秘密鍵を使うためテストデータ専用である。計算の正しさを証明する機能はない。
@@ -116,3 +118,6 @@ Belfort Labsの測定では、NVIDIA B200 GPU 8基を用いた128ビットの安
 ## このページを引用する
 
 Mimirwiki. "Bel-0." 版 8b5060b9, 2026-12-01. https://mimirwiki.com/ja/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/bel-0](https://mimirwiki.com/ja/wiki/bel-0)

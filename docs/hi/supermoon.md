@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/supermoon](https://mimirwiki.com/hi/wiki/supermoon)
+
 # सुपरमून
 
 > जब पूर्णिमा पेरिजी के साथ मेल खाती है, तब सुपरमून होता है, जिससे चंद्रमा वर्ष की सबसे दूर और सबसे मंद पूर्णिमा (एपोजी पर) की तुलना में लगभग 14 प्रतिशत बड़ा और 30 प्रतिशत अधिक चमकीला दिखता है। NASA नवंबर 2026 का सुपरमून 2026-11-24 14:54 UTC और अगला 2026-12-24 01:28 UTC सूचीबद्ध करता है।
@@ -112,3 +114,6 @@ timeanddate.com के अनुसार, पारंपरिक स्रो
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सुपरमून." संस्करण dba6e1fd, 2026-11-25. https://mimirwiki.com/hi/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/supermoon](https://mimirwiki.com/hi/wiki/supermoon)

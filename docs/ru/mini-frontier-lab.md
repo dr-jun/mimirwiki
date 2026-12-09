@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/mini-frontier-lab](https://mimirwiki.com/ru/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Mini-Frontier-Lab (MFL) позволяет оценивать ИИ-агентов на 29 исследовательских задачах по большим языковым моделям (LLM) с открытым решением на узле с восемью GPU, а также в цепочках задач, включая полный цикл из пяти этапов от случайных весов до диалоговой модели. Бенчмарк выпустили Meta и исследователи из университетов в декабре 2026 года. Среди восьми испытанных передовых моделей лучший показатель достижения экспертного порога Frontier с первой попытки (pass@1) составил 3,4%.
@@ -118,3 +120,6 @@ Mini-Frontier-Lab (MFL) был представлен в техническом 
 ## Цитировать эту страницу
 
 Mimirwiki. "Mini-Frontier-Lab." Версия 0094b47a, 2026-12-07. https://mimirwiki.com/ru/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/mini-frontier-lab](https://mimirwiki.com/ru/wiki/mini-frontier-lab)

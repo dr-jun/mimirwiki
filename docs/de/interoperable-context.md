@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/interoperable-context
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/interoperable-context](https://mimirwiki.com/de/wiki/interoperable-context)
+
 # Interoperable Context
 
 > Interoperable Context ist ein Ansatz und eine am 7. Dezember 2026 vorgestellte Brancheninitiative von OpenAI, Notion, Microsoft und NVIDIA. Sie soll es ermöglichen, Wissensdatenbanken, Anweisungen, Skills und Dokumente mit verschiedenen KI-Agenten zu nutzen. Sie baut unter anderem auf MCP, AGENTS.md, Agent Skills und Agent Plugins auf. Gesprächsverläufe, persönliche Erinnerungen und proprietäre Systemdetails können privat bleiben.
@@ -118,3 +120,6 @@ Nein. Mit Stand vom 8. Dezember 2026 wurde nur die gemeinsame Absichtserklärung
 ## Diese Seite zitieren
 
 Mimirwiki. "Interoperable Context." Version cce3be4c, 2026-12-08. https://mimirwiki.com/de/wiki/interoperable-context
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/interoperable-context](https://mimirwiki.com/de/wiki/interoperable-context)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kipris
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/kipris](https://mimirwiki.com/ko/wiki/kipris)
+
 # 키프리스 지식재산 검색 서비스
 
 > 키프리스(KIPRIS)는 지식재산처와 한국특허정보원이 운영하는 대국민 지식재산 검색 포털이며, 외부 활용과 AI 개발을 위한 데이터 개방 서비스인 KIPRISPlus(16개 국가·기관 124종, 약 13.7억 건)와 구분된다. 2026년 12월 8일 지식재산처는 국민참여 자문회의를 열어 상표 사진 검색·중국 상표 검색 등 2027년 개편 방향을 공유하고 이지(Easy) 특허정보 대리인과 지식재산 종합포털(IPOP)을 시연했다.
@@ -119,3 +121,6 @@ KIPRIS는 일반 이용자가 특허·실용신안·상표·디자인을 웹에�
 ## 이 문서 인용하기
 
 Mimirwiki. "키프리스 지식재산 검색 서비스." 버전 92b1b473, 2026-12-08. https://mimirwiki.com/ko/wiki/kipris
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/kipris](https://mimirwiki.com/ko/wiki/kipris)

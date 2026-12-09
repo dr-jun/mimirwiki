@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/salesforce
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/salesforce](https://mimirwiki.com/ar/wiki/salesforce)
+
 # سيلزفورس
 
 > سيلزفورس (رمز التداول في بورصة نيويورك: CRM) شركة أمريكية للبرمجيات السحابية تقدم منتجات لإدارة علاقات العملاء (CRM) والتحليلات والتعاون ووكلاء الذكاء الاصطناعي، منها Agentforce وSlack وTableau وInformatica. بلغت إيراداتها 11.3 مليار دولار في الربع الثاني من السنة المالية 2027، المنتهي في 31 يوليو 2026. وفي 30 نوفمبر 2026، أعلنت في مؤتمر AWS re:Invent عن عمليات تكامل جديدة مع AWS للبيانات وسير عمل الذكاء الاصطناعي.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سيلزفورس." الإصدار fa0a8699, 2026-11-30. https://mimirwiki.com/ar/wiki/salesforce
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/salesforce](https://mimirwiki.com/ar/wiki/salesforce)

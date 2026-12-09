@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/hi/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # द हंगर गेम्स: सनराइज़ ऑन द रीपिंग
 
 > द हंगर गेम्स: सनराइज़ ऑन द रीपिंग 2026-11-20 को उत्तरी अमेरिकी सिनेमाघरों में छठी हंगर गेम्स फ़िल्म और दूसरी प्रीक्वल के रूप में प्रदर्शित हुई। इसका केंद्र युवा हैमिच एबरनैथी (Haymitch Abernathy) हैं, जिनकी भूमिका जोसेफ़ ज़ाडा (Joseph Zada) ने निभाई है। कहानी मूल श्रृंखला से 24 वर्ष पहले के 50वें हंगर गेम्स पर केंद्रित है। फ़िल्म ने उत्तरी अमेरिका में अनुमानित 120 मिलियन डॉलर और वैश्विक स्तर पर 225 मिलियन डॉलर की शुरुआत की।
@@ -112,3 +114,6 @@ Lionsgate ने द हंगर गेम्स: सनराइज़ ऑन 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "द हंगर गेम्स: सनराइज़ ऑन द रीपिंग." संस्करण b4d1799b, 2026-11-25. https://mimirwiki.com/hi/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/hi/wiki/the-hunger-games-sunrise-on-the-reaping)

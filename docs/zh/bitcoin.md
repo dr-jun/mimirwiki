@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bitcoin
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/bitcoin](https://mimirwiki.com/zh/wiki/bitcoin)
+
 # 比特币
 
 > 比特币（BTC）于2008年提出，是一种去中心化的点对点支付网络及其原生数字资产。它通过基于哈希的工作量证明防止双重支付，并用椭圆曲线数字签名验证支出授权，包括基于 secp256k1 的 ECDSA 和 BIP 340 Schnorr 签名。2026年12月，市场担忧人工智能发现的密码学弱点，比特币遭遇大幅抛售。OpenAI 和 Anthropic 均未指出比特币的签名方案受到影响，开发者仍在讨论 BIP 360 等旨在降低风险的软分叉草案。
@@ -124,3 +126,6 @@ BIP 360 是一项软分叉提案草案，于2024年12月18日获分配编号。�
 ## 引用本页
 
 Mimirwiki. "比特币." 版本 f8fc44d9, 2026-12-06. https://mimirwiki.com/zh/wiki/bitcoin
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/bitcoin](https://mimirwiki.com/zh/wiki/bitcoin)

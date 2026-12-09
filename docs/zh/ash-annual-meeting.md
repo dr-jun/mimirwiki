@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ash-annual-meeting](https://mimirwiki.com/zh/wiki/ash-annual-meeting)
+
 # 美国血液学会年会
 
 > 美国血液学会年会是经典血液学和恶性血液病领域全球首屈一指的年度会议，通常审阅逾8,000篇投稿，并录取逾5,000篇摘要用于口头或壁报展示。第68届年会定于2026年12月12日至15日在新奥尔良举行，同步开放线上参会。常规摘要已于2026年11月4日上线，最新突破性摘要定于美国东部时间2026年12月7日上午9时上线。与经同行评审的期刊全文相比，会议摘要所报告的结果仍属初步。
@@ -129,3 +131,6 @@ ECOG-ACRIN、PrECOG等合作研究组织，以及Blood Cancer United，也发布
 ## 引用本页
 
 Mimirwiki. "美国血液学会年会." 版本 8ea6999c, 2026-12-06. https://mimirwiki.com/zh/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ash-annual-meeting](https://mimirwiki.com/zh/wiki/ash-annual-meeting)

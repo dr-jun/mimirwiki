@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ulta-beauty](https://mimirwiki.com/zh/wiki/ulta-beauty)
+
 # Ulta Beauty
 
 > Ulta Beauty成立于1990年，是美国最大的专业美妆零售商，在美国拥有逾1,500家门店，并运营Ulta.com、移动应用及英国和爱尔兰的Space NK等海外业务。2026年12月3日，公司公布2026财年第三季度净销售额为30.815亿美元，同比增长7.8%，可比销售额增长5.8%，摊薄每股收益为5.90美元，同比增长14.8%，同时上调了2026财年全年业绩指引。
@@ -128,3 +130,6 @@ Ulta Beauty通过子公司Space NK在英国和爱尔兰开展业务，在墨西�
 ## 引用本页
 
 Mimirwiki. "Ulta Beauty." 版本 08e1af6d, 2026-12-06. https://mimirwiki.com/zh/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ulta-beauty](https://mimirwiki.com/zh/wiki/ulta-beauty)

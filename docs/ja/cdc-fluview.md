@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cdc-fluview
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cdc-fluview](https://mimirwiki.com/ja/wiki/cdc-fluview)
+
 # CDC FluView
 
 > CDC FluViewは、米国疾病予防管理センター（CDC）が運用するインフルエンザの週次サーベイランスシステムである。対話型ダッシュボードと州の報告との連携を通じて、臨床検査の陽性率、インフルエンザ様疾患（ILI）による外来受診、検査で確定したインフルエンザによる入院率（FluSurv-NET）、小児の死亡を追跡する。2026年12月4日公表の第47週（11月28日終了）の報告では、全米で流行活動が拡大し、外来受診の約5％をILIが占め、当シーズンの推計患者数は少なくとも640万人に達した。
@@ -120,3 +122,6 @@ CDCやミネソタ州保健局などの州保健当局が公表する週次サ�
 ## このページを引用する
 
 Mimirwiki. "CDC FluView." 版 d04914b4, 2026-12-05. https://mimirwiki.com/ja/wiki/cdc-fluview
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cdc-fluview](https://mimirwiki.com/ja/wiki/cdc-fluview)

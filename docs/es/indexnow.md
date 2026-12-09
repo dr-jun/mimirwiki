@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indexnow
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/indexnow](https://mimirwiki.com/es/wiki/indexnow)
+
 # IndexNow
 
 > IndexNow es un protocolo HTTP abierto lanzado por Microsoft Bing y Yandex en octubre de 2021 para notificar a los motores de búsqueda sobre URL agregadas, actualizadas o eliminadas. Los sitios verifican su propiedad mediante un archivo de texto con clave alojado en el servidor y envían una URL por GET o hasta 10 000 por POST al 23 de noviembre de 2026. Cada punto de conexión participante comparte los envíos con todos los demás.
@@ -193,3 +195,6 @@ No. La documentación de IndexNow indica que los sitios web deben usar IndexNow 
 ## Citar esta página
 
 Mimirwiki. "IndexNow." Versión 9c70852c, 2026-11-23. https://mimirwiki.com/es/wiki/indexnow
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/indexnow](https://mimirwiki.com/es/wiki/indexnow)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/h3-launch-vehicle](https://mimirwiki.com/hi/wiki/h3-launch-vehicle)
+
 # H3 प्रक्षेपण यान (H3 Launch Vehicle)
 
 > H3 प्रक्षेपण यान (H3 Launch Vehicle) जापान का दो-चरणीय, तरल-ईंधन वाला प्रमुख कक्षीय रॉकेट है, जिसे जाक्सा (JAXA) और मित्सुबिशी हेवी इंडस्ट्रीज़ (MHI) ने H-IIA और H-IIB की जगह लेने के लिए संयुक्त रूप से विकसित किया है। 20 नवंबर 2026 को जाक्सा और MHI इस पर सहमत हुए कि LE-9 Type 1A इंजन वाले H3-22 रॉकेटों के लिए कानूनी प्रक्षेपण संचालक की जिम्मेदारी उड़ान 11 से MHI को हस्तांतरित की जाएगी, जिसे 11 जनवरी 2027 के लिए निर्धारित किया गया है।
@@ -123,3 +125,6 @@ MHI ने H3 उड़ान 11 (H3-F11) को 11 जनवरी 2027 को,
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "H3 प्रक्षेपण यान (H3 Launch Vehicle)." संस्करण d60c7dc5, 2026-11-27. https://mimirwiki.com/hi/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/h3-launch-vehicle](https://mimirwiki.com/hi/wiki/h3-launch-vehicle)

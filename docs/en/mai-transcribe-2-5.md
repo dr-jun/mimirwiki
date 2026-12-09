@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mai-transcribe-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/mai-transcribe-2-5](https://mimirwiki.com/wiki/mai-transcribe-2-5)
+
 # MAI-Transcribe-2.5
 
 > MAI-Transcribe-2.5 is a multilingual automatic speech recognition (ASR) model developed in-house by Microsoft AI as the successor to MAI-Transcribe-2. According to its December 1, 2026 model card, it supports 65 languages with automatic language identification, speaker diarization, word-level timestamps, keyword biasing up to 10,000 words, and a 7.45% mean word error rate (WER) across Microsoft's 21-language benchmark. OpenRouter listed the API on December 3, 2026 at $0.10 per hour while displaying a 60-language specification.
@@ -119,3 +121,6 @@ No. As of December 4, 2026, MAI-Transcribe-2.5 is a proprietary API model and Mi
 ## Cite this page
 
 Mimirwiki. "MAI-Transcribe-2.5." Version 812cb990, 2026-12-04. https://mimirwiki.com/wiki/mai-transcribe-2-5
+---
+
+Canonical page: [https://mimirwiki.com/wiki/mai-transcribe-2-5](https://mimirwiki.com/wiki/mai-transcribe-2-5)

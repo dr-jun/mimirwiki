@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update)
+
 # تحديث المنظمة العالمية للأرصاد الجوية بشأن النينيو واللانينيا
 
 > تنشر المنظمة العالمية للأرصاد الجوية توقعات مناخية موسمية دولية تستند إلى توقعات مراكز الإنتاج العالمية للتنبؤات الموسمية. وفي عدد نوفمبر 2026، الصادر في 3 ديسمبر 2026، أفادت بأن النينيو بلغ أقوى مستوياته منذ بدء السجلات الحديثة عام 1950، وقدّرت احتمال استمراره حتى نهاية مارس 2027 بنحو 100%، وبـ90% للفترة من فبراير إلى أبريل 2027، وبـ80% للفترة من مارس إلى مايو 2027.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تحديث المنظمة العالمية للأرصاد الجوية بشأن النينيو واللانينيا." الإصدار 3be247be, 2026-12-08. https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/type-2-diabetes](https://mimirwiki.com/ru/wiki/type-2-diabetes)
+
 # Сахарный диабет 2 типа
 
 > Сахарный диабет 2 типа представляет собой хроническое заболевание обмена веществ, при котором инсулинорезистентность и относительный дефицит инсулина приводят к стойкому повышению уровня глюкозы в крови. На него приходится большинство случаев диабета в мире. Заболевание часто развивается постепенно, без ранних симптомов. Диагноз ставят по результатам лабораторных исследований крови: HbA1c ≥ 6,5%, глюкоза натощак ≥ 126 мг/дл или глюкоза через 2 часа при пероральном глюкозотолерантном тесте ≥ 200 мг/дл.
@@ -136,3 +138,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Сахарный диабет 2 типа." Версия ef24939c, 2026-11-30. https://mimirwiki.com/ru/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/type-2-diabetes](https://mimirwiki.com/ru/wiki/type-2-diabetes)

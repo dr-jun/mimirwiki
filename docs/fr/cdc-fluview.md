@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cdc-fluview
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/cdc-fluview](https://mimirwiki.com/fr/wiki/cdc-fluview)
+
 # CDC FluView
 
 > CDC FluView est le système hebdomadaire de surveillance de la grippe des Centres américains de contrôle et de prévention des maladies (CDC). Il s’appuie sur des tableaux de bord interactifs et les données transmises par les États pour suivre la positivité des tests en laboratoire clinique, les consultations ambulatoires pour syndrome grippal, les taux d’hospitalisation pour grippe confirmée en laboratoire (FluSurv-NET) et les décès pédiatriques. Le bulletin du 4 décembre 2026, couvrant la semaine 47, close le 28 novembre, faisait état d’une hausse de l’activité grippale à l’échelle nationale, d’environ 5 % de consultations ambulatoires pour syndrome grippal et d’au moins 6,4 millions de cas estimés depuis le début de la saison.
@@ -120,3 +122,6 @@ Non. FluView est un système de surveillance de santé publique qui présente de
 ## Citer cette page
 
 Mimirwiki. "CDC FluView." Version daca65bc, 2026-12-05. https://mimirwiki.com/fr/wiki/cdc-fluview
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/cdc-fluview](https://mimirwiki.com/fr/wiki/cdc-fluview)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ru/wiki/fcc-broadcast-license-renewal)
+
 # Продление лицензий на вещание FCC
 
 > В США порядок продления лицензий радио- и телестанций на срок до восьми лет установлен 47 U.S.C. 307 и 309(k). FCC обязана продлить лицензию, если станция действовала в общественных интересах и не допускала серьёзных нарушений закона или систематических злоупотреблений. 25 ноября 2026 года федеральный судья вынес предварительный запрет, приостановивший досрочное рассмотрение FCC заявлений о продлении лицензий восьми станций ABC.
@@ -123,3 +125,6 @@ American Broadcasting Companies, Inc., The Walt Disney Company и восемь �
 ## Цитировать эту страницу
 
 Mimirwiki. "Продление лицензий на вещание FCC." Версия 9db5870b, 2026-12-03. https://mimirwiki.com/ru/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ru/wiki/fcc-broadcast-license-renewal)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/de/wiki/korea-overseas-healthcare-reporting)
+
 # Südkoreanisches Meldeverfahren für Gesundheitsprojekte im Ausland
 
 > Das 2016 gesetzlich eingeführte Meldesystem erfasst neun Arten medizinischer Auslandsaktivitäten, darunter Klinikeröffnungen, Beratung, Personalentsendung und medizinische Fortbildung. Zuständig sind das südkoreanische Ministerium für Gesundheit und Wohlfahrt und das KHIDI. Laut dem im Dezember 2026 aufgegriffenen KHIDI-Statistikbericht für 2025 stieg die Zahl der jährlichen Meldungen von 10 im Jahr 2016 auf 45 im Jahr 2025 und damit auf das 4,5-Fache. Insgesamt gingen 294 Meldungen für 36 Länder ein. Die Zahlen erfassen unterschiedliche Vertragsarten und lassen für sich genommen keinen Rückschluss auf die Größe einzelner Krankenhäuser zu.
@@ -120,3 +122,6 @@ Die jährliche Zahl stieg auf das 4,5-Fache, von 10 Meldungen im Jahr 2016 auf 4
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanisches Meldeverfahren für Gesundheitsprojekte im Ausland." Version fb3c6b41, 2026-12-06. https://mimirwiki.com/de/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/de/wiki/korea-overseas-healthcare-reporting)

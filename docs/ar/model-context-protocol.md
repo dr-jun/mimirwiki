@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/model-context-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/model-context-protocol](https://mimirwiki.com/ar/wiki/model-context-protocol)
+
 # بروتوكول سياق النموذج
 
 > بروتوكول سياق النموذج (MCP) بروتوكول مفتوح يتيح لتطبيقات الذكاء الاصطناعي الاتصال بأدوات ومصادر بيانات خارجية عبر واجهة موحّدة. يستخدم رسائل JSON-RPC 2.0 عبر stdio أو Streamable HTTP. أصدرته أنثروبيك في 2024-11-25، وتستضيفه مؤسسة الذكاء الاصطناعي الوكيلي التابعة لمؤسسة لينكس منذ ديسمبر 2025. الإصدار الحالي هو 2026-07-28.
@@ -181,3 +183,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بروتوكول سياق النموذج." الإصدار 1ec8df15, 2026-11-21. https://mimirwiki.com/ar/wiki/model-context-protocol
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/model-context-protocol](https://mimirwiki.com/ar/wiki/model-context-protocol)

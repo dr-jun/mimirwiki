@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nancy-grace-roman-space-telescope
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/wiki/nancy-grace-roman-space-telescope)
+
 # Nancy Grace Roman Space Telescope
 
 > Named for NASA's first Chief of Astronomy, Dr. Nancy Grace Roman, the observatory carries a Wide Field Instrument with 18 4K x 4K infrared detectors designed to map sweeping regions of the sky and generate 1.4 terabytes of freely accessible data daily. Following its August 30, 2026 launch and instrument commissioning, NASA and the American Geophysical Union (AGU) scheduled the premiere of Roman's first science-quality images for December 7, 2026, at 3:30 p.m. EST during the AGU Annual Meeting in San Francisco, ahead of full science operations.
@@ -113,3 +115,6 @@ NASA introduced an 'Adopt a pixel' campaign allowing the public to claim a pixel
 ## Cite this page
 
 Mimirwiki. "Nancy Grace Roman Space Telescope." Version d51537b2, 2026-12-07. https://mimirwiki.com/wiki/nancy-grace-roman-space-telescope
+---
+
+Canonical page: [https://mimirwiki.com/wiki/nancy-grace-roman-space-telescope](https://mimirwiki.com/wiki/nancy-grace-roman-space-telescope)

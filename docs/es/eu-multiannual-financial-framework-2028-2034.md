@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/es/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # Marco financiero plurianual de la UE 2028-2034
 
 > La Comisión Europea propuso el MFP 2028-2034 el 16 de julio de 2025 (COM(2025) 571 final) para suceder al presupuesto a largo plazo de 2021-2027. Su adopción exige la unanimidad de los Estados miembros en el Consejo y la aprobación del Parlamento Europeo. Tras la reunión extraordinaria del Consejo Europeo del 26 y 27 de noviembre de 2026, la presidenta de la Comisión, Ursula von der Leyen, informó de avances en los nuevos recursos propios y de un amplio respaldo a un impuesto sobre los servicios digitales. Señaló que aún quedaba mucho trabajo para alcanzar un acuerdo definitivo.
@@ -117,3 +119,6 @@ A petición del Parlamento Europeo y con arreglo al artículo 287, apartado 4, d
 ## Citar esta página
 
 Mimirwiki. "Marco financiero plurianual de la UE 2028-2034." Versión d7a6e145, 2026-11-29. https://mimirwiki.com/es/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/es/wiki/eu-multiannual-financial-framework-2028-2034)

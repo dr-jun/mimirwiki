@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/amazon-transcribe-turbo](https://mimirwiki.com/hi/wiki/amazon-transcribe-turbo)
+
 # एमेज़ॉन ट्रांसक्राइब टर्बो (Amazon Transcribe Turbo)
 
 > 25 नवंबर 2026 को US East (Ohio) Region में सार्वजनिक पूर्वावलोकन के रूप में लॉन्च हुआ एमेज़ॉन ट्रांसक्राइब टर्बो बैच और स्ट्रीमिंग, दोनों तरीकों में बेहतर ट्रांसक्रिप्शन सटीकता और वॉइस एजेंट की प्रतिक्रिया-गति का लक्ष्य रखता है। AWS के अनुसार, बैच जॉब्स में छह यूरोपीय और अरबी भाषाओं में शब्द-त्रुटियाँ लगभग 16% और चीनी, जापानी तथा कोरियाई में वर्ण-त्रुटियाँ लगभग 6% कम हैं। स्ट्रीमिंग पूर्वावलोकन में अंग्रेज़ी और पाँच यूरोपीय भाषाओं के लिए Semantic Turn-Taking और Runtime ASR Hints जोड़े गए हैं।
@@ -119,3 +121,6 @@ Turbo में Semantic Turn-Taking जुड़ता है, जो केव
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एमेज़ॉन ट्रांसक्राइब टर्बो (Amazon Transcribe Turbo)." संस्करण 0c83a16f, 2026-11-29. https://mimirwiki.com/hi/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/amazon-transcribe-turbo](https://mimirwiki.com/hi/wiki/amazon-transcribe-turbo)

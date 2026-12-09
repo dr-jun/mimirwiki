@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/playstation-plus](https://mimirwiki.com/it/wiki/playstation-plus)
+
 # PlayStation Plus
 
 > PlayStation Plus è l'abbonamento di Sony su tre livelli (Essential, Extra, Premium). I Monthly Games di dicembre 2026 per tutti i piani sono Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker, riscattabili dal 1° dicembre 2026 al 4 gennaio 2027, mentre quelli di novembre restano disponibili fino al 30 novembre 2026.
@@ -113,3 +115,6 @@ La pagina ufficiale di PlayStation Plus per gli Stati Uniti indica che l'offerta
 ## Cita questa pagina
 
 Mimirwiki. "PlayStation Plus." Versione 54d1ce8d, 2026-11-25. https://mimirwiki.com/it/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/playstation-plus](https://mimirwiki.com/it/wiki/playstation-plus)

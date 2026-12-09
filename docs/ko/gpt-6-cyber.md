@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gpt-6-cyber
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/gpt-6-cyber](https://mimirwiki.com/ko/wiki/gpt-6-cyber)
+
 # GPT-6 사이버
 
 > 2026년 11월 5일 오픈AI가 최초 공개한 GPT-6 사이버는 GPT-6 아스트라(GPT-6 Astra)의 보안 특화 변형이자 GPT-5.6 사이버의 후속 모델로, 오픈AI 보안 프로그램 데이브레이크(Daybreak)의 레드(Red) 계열에 속한다. 2026년 12월 1일 AWS re:Invent에서 오픈AI와 AWS는 승인된 적격 고객을 대상으로 아마존 베드록(Amazon Bedrock) 제공 확대를 발표했으며, 데이브레이크 블루(Blue) 계열의 GPT-6 Sol·GPT-6 Luna와 함께 최대 2,500만 달러 규모의 AWS 크레딧(적격 고객당 최대 5만 달러, 2027년 3월 31일 만료) 및 AWS Continuum 연계 계획을 공개했다.
@@ -125,3 +127,6 @@ GPT-6 사이버는 오픈AI가 허가된 보안 연구와 기업 방어 검증�
 ## 이 문서 인용하기
 
 Mimirwiki. "GPT-6 사이버." 버전 2889900f, 2026-12-02. https://mimirwiki.com/ko/wiki/gpt-6-cyber
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/gpt-6-cyber](https://mimirwiki.com/ko/wiki/gpt-6-cyber)

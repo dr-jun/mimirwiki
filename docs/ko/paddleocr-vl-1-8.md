@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ko/wiki/paddleocr-vl-1-8)
+
 # 패들OCR-VL 1.8
 
 > 패들OCR-VL 1.8은 PaddlePaddle 팀이 2026년 12월 Apache-2.0 라이선스로 공개한 오픈소스 문서 파싱 모델이며 PaddleOCR 3.8.0의 기본 파이프라인이다. PP-DocLayoutV4 레이아웃 분석과 0.9B 시각언어 영역 인식을 분리한 2단계 구조로, 촬영·왜곡 문서와 희귀 문자·소수민족 문자 인식을 강화했다.
@@ -129,3 +131,6 @@ PaddleOCR v3.8.0 릴리스 노트에 따르면 희귀 한자 인식 정확도는
 ## 이 문서 인용하기
 
 Mimirwiki. "패들OCR-VL 1.8." 버전 255b9193, 2026-12-07. https://mimirwiki.com/ko/wiki/paddleocr-vl-1-8
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ko/wiki/paddleocr-vl-1-8)

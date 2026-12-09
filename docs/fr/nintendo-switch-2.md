@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/nintendo-switch-2](https://mimirwiki.com/fr/wiki/nintendo-switch-2)
+
 # Nintendo Switch 2
 
 > La Nintendo Switch 2 est la console hybride portable et de salon de Nintendo, qui succède à la Nintendo Switch d'origine. Lors de sa présentation du 6 novembre 2026, Nintendo a annoncé avoir vendu 6,49 millions d'unités de Switch 2 et 24,49 millions d'unités de logiciels sur la période, et proposé aux États-Unis, du 22 novembre au 5 décembre 2026, un pack Mario Kart World à 499,99 $ pour le Black Friday.
@@ -125,3 +127,6 @@ Selon Nintendo et la presse spécialisée, le pack est proposé par plusieurs d�
 ## Citer cette page
 
 Mimirwiki. "Nintendo Switch 2." Version 6eb9e362, 2026-11-27. https://mimirwiki.com/fr/wiki/nintendo-switch-2
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/nintendo-switch-2](https://mimirwiki.com/fr/wiki/nintendo-switch-2)

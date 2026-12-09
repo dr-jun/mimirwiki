@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/ibuprofen](https://mimirwiki.com/fr/wiki/ibuprofen)
+
 # Ibuprofène
 
 > L'ibuprofène est un anti-inflammatoire non stéroïdien (AINS) utilisé contre la douleur, l'inflammation et la fièvre. Il est disponible sans ordonnance en dosage de 200 mg et sur ordonnance en comprimés de 400 mg, 600 mg et 800 mg. En novembre 2026, GSMS a rappelé volontairement aux États-Unis un lot de comprimés de 800 mg sur ordonnance (GS069303, NDC 51407-841-05) en raison de particules d'aluminium potentiellement présentes en surface.
@@ -134,3 +136,6 @@ La notice de prescription de la FDA et MedlinePlus comportent des avertissements
 ## Citer cette page
 
 Mimirwiki. "Ibuprofène." Version 89ce0640, 2026-11-26. https://mimirwiki.com/fr/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/ibuprofen](https://mimirwiki.com/fr/wiki/ibuprofen)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-rpc
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/json-rpc](https://mimirwiki.com/zh/wiki/json-rpc)
+
 # JSON-RPC
 
 > JSON-RPC 是一种无状态、轻量级的远程过程调用（RPC）协议，使用 JSON 对请求、响应、通知、错误和批处理调用进行编码。JSON-RPC 工作组于 2010 年发布并于 2013 年更新的 2.0 版本与传输层无关，可在 HTTP、套接字或单进程内运行，广泛应用于 MCP、LSP 和以太坊客户端的消息交换。
@@ -195,3 +197,6 @@ JSON-RPC 2.0 新增了必填的 "jsonrpc": "2.0" 版本字段、基于 JSON 对�
 ## 引用本页
 
 Mimirwiki. "JSON-RPC." 版本 623fa58c, 2026-11-23. https://mimirwiki.com/zh/wiki/json-rpc
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/json-rpc](https://mimirwiki.com/zh/wiki/json-rpc)

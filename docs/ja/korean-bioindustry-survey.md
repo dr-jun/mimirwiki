@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korean-bioindustry-survey](https://mimirwiki.com/ja/wiki/korean-bioindustry-survey)
+
 # 韓国バイオ産業実態調査
 
 > 韓国バイオ産業実態調査は、産業通商資源部と韓国バイオ産業協会が所管・実施する、8つのバイオ産業分野を対象とした年次全国統計である。2026年11月26日に公表された2026年調査は、1,343社の2025年通年実績を集計しており、生産額は26兆8,236億ウォン（+14.2%）、輸出額は16兆9,556億ウォン（+21.4%）であった。一方、バイオ分野投資は12.7%減少した。
@@ -126,3 +128,6 @@ KBIOISで公表され、聯合ニュースおよびNewsisが報じた2026年調�
 ## このページを引用する
 
 Mimirwiki. "韓国バイオ産業実態調査." 版 34528c4a, 2026-11-27. https://mimirwiki.com/ja/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korean-bioindustry-survey](https://mimirwiki.com/ja/wiki/korean-bioindustry-survey)

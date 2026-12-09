@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/supermoon](https://mimirwiki.com/zh/wiki/supermoon)
+
 # 超级月亮
 
 > 当满月与近地点重合时即出现超级月亮，其外观最多可比当年最暗的满月（远地点时）大14%、亮30%。NASA列出的2026年11月超级月亮时间为2026-11-24 14:54 UTC，下一次为2026-12-24 01:28 UTC。
@@ -112,3 +114,6 @@ NASA科学网站列出2026年11月超级月亮时间为2026-11-24 14:54 UTC（ti
 ## 引用本页
 
 Mimirwiki. "超级月亮." 版本 338244f6, 2026-11-25. https://mimirwiki.com/zh/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/supermoon](https://mimirwiki.com/zh/wiki/supermoon)

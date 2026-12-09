@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ko/wiki/korea-antimicrobial-stewardship-program)
+
 # 한국 항생제 적정사용 관리 사업
 
 > 한국 항생제 적정사용 관리 사업(ASP)은 질병관리청이 2024년 11월 건강보험 재정 기반으로 시작한 3개년 시범사업으로, 병원 내 다학제 전담팀이 항생제 처방을 검토·중재한다. 1차 연도에는 78개 기관이 32만 1,661건을 중재해 81.9%의 수용률을 기록했으며, 2026년 12월 3일 확정된 질병관리청 2027년 예산에는 현장 맞춤형 ASP 인프라 확충을 포함한 국가 항생제 내성 관리대책 예산 37억원이 반영됐다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 항생제 적정사용 관리 사업." 버전 85541216, 2026-12-05. https://mimirwiki.com/ko/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/ko/wiki/korea-antimicrobial-stewardship-program)

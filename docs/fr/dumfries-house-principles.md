@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/dumfries-house-principles](https://mimirwiki.com/fr/wiki/dumfries-house-principles)
+
 # Principes de Dumfries House sur l’IA
 
 > Issus d’un sommet sur l’IA tenu le 17 septembre 2026 à Dumfries House, en Écosse, ces dix principes volontaires et non contraignants ont été publiés le 4 décembre 2026 par la fondation Ditchley. Leur lancement a été marqué par une réception donnée par le roi Charles III au palais de Buckingham. Ils préconisent la prudence dans les développements les plus avancés de l’IA, la sûreté, l’honnêteté et la transparence dès la conception, la responsabilité humaine lorsque les enjeux sont décisifs, et une répartition équitable des avantages et des charges liés à l’IA.
@@ -117,3 +119,6 @@ Au 5 décembre 2026, la liste exacte des signataires officiels, les résultats d
 ## Citer cette page
 
 Mimirwiki. "Principes de Dumfries House sur l’IA." Version cc830047, 2026-12-05. https://mimirwiki.com/fr/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/dumfries-house-principles](https://mimirwiki.com/fr/wiki/dumfries-house-principles)

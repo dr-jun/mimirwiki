@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korean-national-research-data-system](https://mimirwiki.com/wiki/korean-national-research-data-system)
+
 # South Korea's National Research Data System
 
 > South Korea's National Research Data System is a statutory lifecycle management framework established under the National Research Data Act taking effect on June 10, 2027. Approved on November 25-26, 2026, the policy requires newly launched national R&D projects from after June 2027 to submit Data Management Plans at application and register verification and designated large-facility datasets before final evaluation.
@@ -127,3 +129,6 @@ Open disclosure is the default principle with attribution-based international st
 ## Cite this page
 
 Mimirwiki. "South Korea's National Research Data System." Version b47c3c1f, 2026-11-27. https://mimirwiki.com/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korean-national-research-data-system](https://mimirwiki.com/wiki/korean-national-research-data-system)

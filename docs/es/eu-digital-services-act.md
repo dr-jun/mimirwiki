@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/eu-digital-services-act](https://mimirwiki.com/es/wiki/eu-digital-services-act)
+
 # Reglamento de Servicios Digitales de la UE
 
 > El Reglamento de Servicios Digitales de la UE (DSA) regula a los intermediarios en línea y a las grandes plataformas mediante obligaciones de transparencia, presentación de informes y gestión de riesgos sistémicos. Las infracciones confirmadas pueden acarrear multas de hasta el 6 % del volumen de negocios anual mundial. El 3 de diciembre de 2026, la Comisión Europea concluyó preliminarmente que Meta había infringido el DSA en relación con anuncios fraudulentos en Facebook e Instagram.
@@ -126,3 +128,6 @@ Si la Comisión Europea confirma el incumplimiento, puede imponer una multa de h
 ## Citar esta página
 
 Mimirwiki. "Reglamento de Servicios Digitales de la UE." Versión 8d2d6d9b, 2026-12-04. https://mimirwiki.com/es/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/eu-digital-services-act](https://mimirwiki.com/es/wiki/eu-digital-services-act)

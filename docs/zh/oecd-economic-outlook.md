@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/oecd-economic-outlook](https://mimirwiki.com/zh/wiki/oecd-economic-outlook)
+
 # 经合组织经济展望
 
 > 《经合组织经济展望》每年发布两期，提供全球经济、经合组织成员国和G20经济体的宏观经济预测。2026年12月4日发布的2026年第2期（总第120期）预计，全球经济2026年增长3.2%、2027年增长3.3%，并将韩国同期增长预期分别上调至3.8%和3.1%。
@@ -131,3 +133,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "经合组织经济展望." 版本 62956f3d, 2026-12-04. https://mimirwiki.com/zh/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/oecd-economic-outlook](https://mimirwiki.com/zh/wiki/oecd-economic-outlook)

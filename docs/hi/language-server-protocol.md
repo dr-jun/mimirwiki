@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/language-server-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/language-server-protocol](https://mimirwiki.com/hi/wiki/language-server-protocol)
+
 # लैंग्वेज सर्वर प्रोटोकॉल (LSP)
 
 > लैंग्वेज सर्वर प्रोटोकॉल (LSP) एक मानक JSON-RPC 2.0 प्रोटोकॉल है। Microsoft, Red Hat और Codenvy ने इसे 2016 में प्रोग्रामिंग भाषाओं के उपकरणों को अलग-अलग कोड एडिटर और IDE पर निर्भरता से मुक्त करने के लिए बनाया। एडिटर क्लाइंट के रूप में काम करता है और विश्लेषण एक अलग लैंग्वेज सर्वर प्रक्रिया में होता है। आरंभीकरण के समय दोनों अपनी क्षमताएँ बताते हैं, इसलिए clangd जैसे एक ही सर्वर का उपयोग कई एडिटर में किया जा सकता है। संस्करण 3.18 (4 जून 2026) नवीनतम प्रकाशित विनिर्देश है।
@@ -121,3 +123,6 @@ LLVM का clangd एक प्रमुख मुक्त स्रोत ल
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "लैंग्वेज सर्वर प्रोटोकॉल (LSP)." संस्करण fab406eb, 2026-12-04. https://mimirwiki.com/hi/wiki/language-server-protocol
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/language-server-protocol](https://mimirwiki.com/hi/wiki/language-server-protocol)

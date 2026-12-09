@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lean-theorem-prover
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/lean-theorem-prover](https://mimirwiki.com/fr/wiki/lean-theorem-prover)
+
 # Lean (prouveur de théorèmes)
 
 > Lean (Lean 4) est un langage de programmation et un assistant de preuve open source publié sous licence Apache-2.0 et soutenu par la Lean Focused Research Organization. Au 2026-11-24, sa dernière version stable est la v4.36.0 (2026-11-16) et la v4.37.0-rc1 (2026-11-18) est une candidate à la sortie ; le 2026-11-23, Google DeepMind a publié en open source une bibliothèque de vérification de programmes quantiques en Lean 4, ainsi que leurs spécifications et preuves.
@@ -138,3 +140,6 @@ Non. L'annonce du 2026-11-23 portait sur la publication de matériels de vérifi
 ## Citer cette page
 
 Mimirwiki. "Lean (prouveur de théorèmes)." Version c8c25ea7, 2026-11-24. https://mimirwiki.com/fr/wiki/lean-theorem-prover
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/lean-theorem-prover](https://mimirwiki.com/fr/wiki/lean-theorem-prover)

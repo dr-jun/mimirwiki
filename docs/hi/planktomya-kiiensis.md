@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/planktomya-kiiensis](https://mimirwiki.com/hi/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis
 
 > Planktomya kiiensis (Kiino-kohazegai) जापान के किई प्रायद्वीप के ज्वारीय मैदानों में पाई जाने वाली एक अत्यंत छोटी सहभोजी द्विकपाटी प्रजाति है, जिसे 2026 में क्योटो विश्वविद्यालय के शोधकर्ताओं ने औपचारिक रूप से वर्णित किया। मिटोकॉन्ड्रियल COI और न्यूक्लियर ITS डीएनए विश्लेषण, खोल की आकारिकी और मूँगफली कृमियों की परपोषी पहचान के आधार पर इसे Planktomya amamiensis समूह से अलग छिपी प्रजाति के रूप में पहचाना गया।
@@ -116,3 +118,6 @@ Planktomya kiiensis वाकायामा प्रीफेक्चर म�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Planktomya kiiensis." संस्करण 19afbfee, 2026-11-28. https://mimirwiki.com/hi/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/planktomya-kiiensis](https://mimirwiki.com/hi/wiki/planktomya-kiiensis)

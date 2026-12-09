@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/yeti-holdings](https://mimirwiki.com/es/wiki/yeti-holdings)
+
 # YETI Holdings
 
 > YETI Holdings, Inc. es una empresa estadounidense de productos de consumo para exteriores que vende neveras térmicas, bolsas y vasos de acero inoxidable. En su tercer trimestre finalizado el 3 de octubre de 2026, YETI reportó ventas netas de 509,4 millones de dólares (+4 % interanual, impulsadas por un crecimiento del 8 % en Drinkware) y un BPA ajustado de 0,91 dólares (+49 %). Actualizó su guía de crecimiento de ventas ajustadas para todo 2026 a aproximadamente 6 %, y en noviembre aplicó descuentos del Black Friday.
@@ -121,3 +123,6 @@ La cobertura de TechRadar y Popular Science de noviembre de 2026 informó de des
 ## Citar esta página
 
 Mimirwiki. "YETI Holdings." Versión 12b6251f, 2026-11-28. https://mimirwiki.com/es/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/yeti-holdings](https://mimirwiki.com/es/wiki/yeti-holdings)

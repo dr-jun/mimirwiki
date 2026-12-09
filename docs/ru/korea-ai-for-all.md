@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-ai-for-all](https://mimirwiki.com/ru/wiki/korea-ai-for-all)
+
 # ИИ для всех в Южной Корее
 
 > «ИИ для всех в Южной Корее» (모두의 AI) является программой MSIT и NIPA по расширению общественного доступа к отечественным ИИ-чат-ботам и государственным ИИ-агентам. 28 августа 2026 года MSIT выбрало консорциумы SKT, Kakao и KT (с поддержкой 512 GPU B200 в 2026 году), а 30 ноября 2026 года объявило о MOU с KORAIL и тремя операторами для заказа ж/д билетов через чат и голос.
@@ -119,3 +121,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "ИИ для всех в Южной Корее." Версия fcaa04e4, 2026-12-01. https://mimirwiki.com/ru/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-ai-for-all](https://mimirwiki.com/ru/wiki/korea-ai-for-all)

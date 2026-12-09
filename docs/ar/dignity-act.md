@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dignity-act](https://mimirwiki.com/ar/wiki/dignity-act)
+
 # قانون الكرامة (H.R. 4393)
 
 > قانون الكرامة (H.R. 4393) مشروع قانون هجرة ثنائي الحزبية قُدِّم في مجلس النواب الأمريكي خلال الكونغرس 119 من قبل ماريا إلفيرا سالازار وفيرونيكا إسكوبار. يقترح الجمع بين إنفاذ أمن الحدود والتحقق الإلزامي عبر E-Verify وبرنامج كرامة قابل للتجديد لمدة سبع سنوات للمهاجرين غير الموثقين المؤهلين، وبلغ عدد الرعاة المشاركين 56 في نوفمبر 2026، غير أنه ما زال مشروع قانون مقترحًا ولم يصبح قانونًا نافذًا.
@@ -116,3 +118,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "قانون الكرامة (H.R. 4393)." الإصدار 81eef2bb, 2026-11-28. https://mimirwiki.com/ar/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dignity-act](https://mimirwiki.com/ar/wiki/dignity-act)

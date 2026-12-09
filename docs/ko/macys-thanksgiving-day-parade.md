@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ko/wiki/macys-thanksgiving-day-parade)
+
 # 메이시스 추수감사절 퍼레이드 (Macy's Thanksgiving Day Parade)
 
 > 메이시스 추수감사절 퍼레이드는 1924년부터 뉴욕시에서 메이시스가 주최하고 NBC·텔레문도·피콕이 중계하는 연례 퍼레이드이다. 2026년 100회 행사는 강풍과 악천후 예보로 메이시스와 뉴욕시 당국의 협의를 거쳐 11월 26일에서 11월 28일(토) 오전 8시 30분(동부표준시)으로 연기되었다.
@@ -121,3 +123,6 @@ NBC유니버설 발표에 따르면 2025년 제99회 메이시스 추수감사�
 ## 이 문서 인용하기
 
 Mimirwiki. "메이시스 추수감사절 퍼레이드 (Macy's Thanksgiving Day Parade)." 버전 ba145419, 2026-11-27. https://mimirwiki.com/ko/wiki/macys-thanksgiving-day-parade
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/macys-thanksgiving-day-parade](https://mimirwiki.com/ko/wiki/macys-thanksgiving-day-parade)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/analog-devices](https://mimirwiki.com/de/wiki/analog-devices)
+
 # Analog Devices
 
 > Analog Devices (ADI) meldete am 24.11.2026 einen Rekordumsatz von 4,37 Mrd. USD für das vierte Quartal GJ26 (+42 % gg. Vorjahr) und 15,2 Mrd. USD für das Gesamtjahr GJ26 (+38 %). Getragen wurde das Wachstum von der Nachfrage aus Data Center und Industrie. Für das erste Quartal GJ27 stellt das Unternehmen einen Umsatz von 4,4 Mrd. USD (± 150 Mio. USD) und ein bereinigtes Ergebnis je Aktie von 3,82 USD (± 0,20 USD) in Aussicht.
@@ -111,3 +113,6 @@ Im Geschäftsjahr 2026 erzielte Analog Devices einen operativen Cashflow von 6,2
 ## Diese Seite zitieren
 
 Mimirwiki. "Analog Devices." Version c8d17e3d, 2026-11-26. https://mimirwiki.com/de/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/analog-devices](https://mimirwiki.com/de/wiki/analog-devices)

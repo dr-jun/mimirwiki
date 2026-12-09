@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/inkling-2-mini](https://mimirwiki.com/zh/wiki/inkling-2-mini)
+
 # Inkling 2 Mini
 
 > Inkling 2 Mini（`thinkingmachines/Inkling-2-Mini`）于 2026 年 11 月 20 日以 Apache 2.0 许可证发布，是一个拥有 264 亿参数的循环 MoE 视觉语言模型。每个词元涉及 34 亿个不同的活跃参数和 54 亿次有效权重激活，上下文窗口为 100 万词元。模型原生采用 NVFP4/MXFP8 训练，约占 20 GB，在 DeepSWE v1.1 上得分 48.2%，在 AAv5 上得分 20.1。社区部署包括 Mia's AI Lab 的 DGX Spark TensorFold v3 方案，以及 10.10 GB、每权重 2.5 位的 EXL3 量化版本。
@@ -191,3 +193,6 @@ TML-d24-varloop-research 是一个开放权重研究检查点，采用与 Inklin
 ## 引用本页
 
 Mimirwiki. "Inkling 2 Mini." 版本 0b2b0471, 2026-11-30. https://mimirwiki.com/zh/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/inkling-2-mini](https://mimirwiki.com/zh/wiki/inkling-2-mini)

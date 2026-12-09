@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-ergo
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/amazon-ergo](https://mimirwiki.com/fr/wiki/amazon-ergo)
+
 # Amazon Ergo
 
 > Annoncé le 1er décembre 2026, Amazon Ergo est le premier modèle à poids ouverts développé en interne par Amazon, avec 1 100 milliards de paramètres au total et 55 milliards de paramètres actifs par jeton. Il prend en charge une fenêtre contextuelle d'un million de jetons et jusqu'à 131 072 jetons en sortie. Les poids sont téléchargeables sur Hugging Face sous la licence Amazon Ergo Open-Weights License, et AWS propose un hébergement géré sur Amazon Bedrock à 1,00 $ par million de jetons en entrée et 3,00 $ par million de jetons en sortie (niveau Global CRIS Standard). SGLang et Miles ont publié dès le lancement une prise en charge de l'inférence et du post-entraînement dès le premier jour.
@@ -131,3 +133,6 @@ La fiche du modèle AWS Bedrock indique mai 2026 comme date limite des connaissa
 ## Citer cette page
 
 Mimirwiki. "Amazon Ergo." Version 82390f9a, 2026-12-02. https://mimirwiki.com/fr/wiki/amazon-ergo
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/amazon-ergo](https://mimirwiki.com/fr/wiki/amazon-ergo)

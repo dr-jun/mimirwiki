@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ko/wiki/korea-heritage-place-regeneration)
+
 # 국가유산 기반 명소재생
 
 > 국가유산 기반 명소재생은 2031년까지 전국 10개소를 선정해 보수정비·계획 수립·콘텐츠 운영을 2년간 지원하는 국가유산청 사업이다. 2026년 12월 8일 첫 사업 대상지로 경북 고령 지산동 고분군 일원, 전북 군산 내항 역사문화공간 일원, 경남 밀양 영남루 일원 3개소가 선정됐으며 2027년부터 2028년까지 지원이 이뤄질 예정이다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "국가유산 기반 명소재생." 버전 2c4ca9ad, 2026-12-08. https://mimirwiki.com/ko/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ko/wiki/korea-heritage-place-regeneration)

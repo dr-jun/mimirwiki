@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/minimal-fab](https://mimirwiki.com/zh/wiki/minimal-fab)
+
 # Minimal Fab
 
 > Minimal Fab 采用宽 30 厘米的标准化工艺设备和密封晶圆传送容器，在局部洁净环境中加工 12.5 毫米晶圆，无需建设大型晶圆厂所用的洁净室，产线投资约为传统大型晶圆厂的千分之一。日本产业技术综合研究所于 2007 年启动研发，2019 年与日本宇宙航空研究开发机构共同演示了千晶体管级集成电路。2026 年 11 月公布的车载 mobileFab 系统面向日本全国的半导体教学。
@@ -122,3 +124,6 @@ mobileFab 是 Minimal Fab 推进机构开发的车载集装箱系统，内置三
 ## 引用本页
 
 Mimirwiki. "Minimal Fab." 版本 5ffcfc82, 2026-11-29. https://mimirwiki.com/zh/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/minimal-fab](https://mimirwiki.com/zh/wiki/minimal-fab)

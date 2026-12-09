@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/caitlin-clark](https://mimirwiki.com/hi/wiki/caitlin-clark)
+
 # केटलिन क्लार्क
 
 > केटलिन क्लार्क WNBA की इंडियाना फीवर की अमेरिकी गार्ड हैं। आयोवा विश्वविद्यालय की प्रमुख खिलाड़ी रहीं क्लार्क ने फ़रवरी 2024 में NCAA महिला बास्केटबॉल में करियर के सर्वाधिक अंकों का रिकॉर्ड तोड़ा। 2026 WNBA नियमित सत्र के 40 मैचों में उन्होंने प्रति मैच औसतन 22.3 अंक और 8.3 असिस्ट दर्ज किए और ऑल-WNBA प्रथम टीम में जगह बनाई।
@@ -118,3 +120,6 @@ WNBA ने अपने 30वें सत्र के दौरान 24 अ�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "केटलिन क्लार्क." संस्करण 177b79c3, 2026-12-03. https://mimirwiki.com/hi/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/caitlin-clark](https://mimirwiki.com/hi/wiki/caitlin-clark)

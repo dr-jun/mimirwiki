@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index)
+
 # Índice de confianza del consumidor de la Universidad de Míchigan
 
 > El índice de confianza del consumidor (ICS) mide mensualmente la percepción de los consumidores estadounidenses a partir de encuestas del Centro de Investigación de Encuestas de la Universidad de Míchigan, que sigue estas tendencias desde 1946. Cada mes se publican datos preliminares y definitivos sobre la confianza general, las condiciones económicas actuales y las expectativas de los consumidores, además de sus expectativas de inflación. Un gráfico especial publicado el 4 de diciembre de 2026 mostró que la confianza repuntó en diciembre, aunque seguía por debajo de los niveles de enero y febrero de 2026.
@@ -126,3 +128,6 @@ Sí. Las publicaciones mensuales incluyen las expectativas de inflación de los 
 ## Citar esta página
 
 Mimirwiki. "Índice de confianza del consumidor de la Universidad de Míchigan." Versión 772685ab, 2026-12-05. https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index)

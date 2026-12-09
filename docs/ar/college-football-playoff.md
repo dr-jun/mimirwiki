@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/college-football-playoff
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/college-football-playoff](https://mimirwiki.com/ar/wiki/college-football-playoff)
+
 # بطولة التصفيات النهائية لكرة القدم الجامعية (College Football Playoff - CFP)
 
 > للموسم 2026-27، تعمل بطولة التصفيات النهائية وفق قالب من 12 فريقاً تُختتم بالمباراة النهائية للبطولة في 25 يناير 2027 في لاس فيغاس، مع تصنيفات أسبوعية في نوفمبر تمهيداً للاختيار النهائي. وفي 9 نوفمبر 2026، وافقت لجنة إدارة CFP بالإجماع على توسيع البطولة إلى 24 فريقاً بدءاً من موسم 2027-28، ضمن اتفاقية حقوق إعلامية حصرية مع ESPN تشمل جميع المباريات الـ23 حتى موسم 2031-32.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بطولة التصفيات النهائية لكرة القدم الجامعية (College Football Playoff - CFP)." الإصدار 3be9820f, 2026-11-29. https://mimirwiki.com/ar/wiki/college-football-playoff
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/college-football-playoff](https://mimirwiki.com/ar/wiki/college-football-playoff)

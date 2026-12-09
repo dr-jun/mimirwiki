@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-digital-services-act](https://mimirwiki.com/wiki/eu-digital-services-act)
+
 # EU Digital Services Act
 
 > The EU Digital Services Act (DSA) is an EU regulation governing online intermediaries and major platforms through transparency, reporting, and systemic risk-management obligations, with penalties up to 6% of global annual turnover for confirmed breaches. On December 3, 2026, the European Commission issued preliminary findings that Meta breached the DSA over scam ads on Facebook and Instagram.
@@ -126,3 +128,6 @@ If the European Commission confirms non-compliance, it can impose a fine of up t
 ## Cite this page
 
 Mimirwiki. "EU Digital Services Act." Version 873deaa7, 2026-12-04. https://mimirwiki.com/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-digital-services-act](https://mimirwiki.com/wiki/eu-digital-services-act)

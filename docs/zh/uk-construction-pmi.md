@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/uk-construction-pmi](https://mimirwiki.com/zh/wiki/uk-construction-pmi)
+
 # 英国建筑业采购经理指数（PMI）
 
 > 标普全球英国建筑业PMI衡量住宅建设、商业建筑和土木工程活动较上月的总体变动方向。50.0表示持平，高于50表示扩张，低于50表示收缩。据2026年12月4日的行业报道，11月总体指数由10月的43.6降至43.0，主要受住宅建设指数降至33.6拖累。英国国家统计局另行发布衡量建筑业实际产出量的官方数据。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "英国建筑业采购经理指数（PMI）." 版本 51234708, 2026-12-06. https://mimirwiki.com/zh/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/uk-construction-pmi](https://mimirwiki.com/zh/wiki/uk-construction-pmi)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wi-fi-7
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/wi-fi-7](https://mimirwiki.com/zh/wiki/wi-fi-7)
+
 # Wi-Fi 7（IEEE 802.11be）
 
 > Wi-Fi 7（IEEE 802.11be）是一代无线局域网技术，具有320 MHz信道带宽、跨多个频段的多链路操作以及增强的安全性。2026年11月26日，韩国科学技术信息通信部宣布已完成32,847辆市内及都会区公交车的Wi-Fi 7升级，每辆巴士的月度数据额度提高至330 GB，最低保障速率提高至100 Mbps。
@@ -122,3 +124,6 @@ Wi-Fi 7（IEEE 802.11be）是一代无线局域网技术，可将最大信道带
 ## 引用本页
 
 Mimirwiki. "Wi-Fi 7（IEEE 802.11be）." 版本 b2289ef5, 2026-11-27. https://mimirwiki.com/zh/wiki/wi-fi-7
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/wi-fi-7](https://mimirwiki.com/zh/wiki/wi-fi-7)

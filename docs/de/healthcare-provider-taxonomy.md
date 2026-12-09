@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/de/wiki/healthcare-provider-taxonomy)
+
 # Codesatz zur Klassifikation von Gesundheitsdienstleistern
 
 > Das National Uniform Claim Committee (NUCC) pflegt den US-amerikanischen Codesatz mit zehnstelligen alphanumerischen Codes für Anbietergruppe, Klassifikation und Spezialisierungsgebiet. Anbieter wählen die Codes bei der Beantragung eines National Provider Identifier (NPI) über NPPES aus. Aktualisierungen erscheinen im Januar und Juli und gelten ab dem 1. April bzw. 1. Oktober. Aktuell ist Version 26.1 vom 1. Juli 2026.
@@ -123,3 +125,6 @@ Nein. Taxonomiecodes sind administrative Selbsteinstufungen und belegen weder ei
 ## Diese Seite zitieren
 
 Mimirwiki. "Codesatz zur Klassifikation von Gesundheitsdienstleistern." Version 712943e0, 2026-12-04. https://mimirwiki.com/de/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/de/wiki/healthcare-provider-taxonomy)

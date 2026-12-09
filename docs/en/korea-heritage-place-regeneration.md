@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/wiki/korea-heritage-place-regeneration)
+
 # Heritage Place Regeneration in Korea
 
 > Heritage Place Regeneration in Korea is a Korea Heritage Service program planning to select 10 regional sites through 2031 and provide two-year support for planning, conservation, and tourism content. On December 8, 2026, KHS announced the first three sites (supported from 2027 through 2028): the Jisan-dong Tumuli area in Goryeong, the Inner Port Modern Historical and Cultural Space in Gunsan, and the Yeongnamnu Pavilion area in Miryang.
@@ -121,3 +123,6 @@ No. Heritage Place Regeneration is a regional revitalization and tourism support
 ## Cite this page
 
 Mimirwiki. "Heritage Place Regeneration in Korea." Version 2d5fbaca, 2026-12-08. https://mimirwiki.com/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/wiki/korea-heritage-place-regeneration)

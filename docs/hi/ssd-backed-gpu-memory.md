@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/hi/wiki/ssd-backed-gpu-memory)
+
 # SSD-आधारित GPU मेमोरी विस्तार
 
 > SSD-आधारित GPU मेमोरी विस्तार बारीक-दानेदार डेटा तक GPU की पहुँच के माध्यम से हाई-बैंडविड्थ मेमोरी (HBM) से आगे प्रभावी GPU मेमोरी बढ़ाता है। नवंबर 2026 के अंत में Kioxia और NVIDIA ने एक प्रूफ़-ऑफ़-कॉन्सेप्ट दिखाया: NVIDIA GB200 NVL72 रैक, 144 Kioxia XD8 7.68 TB SSD (लगभग 1.1 PB कच्ची SSD क्षमता) और NVIDIA SCADA सॉफ़्टवेयर, जिसका लक्ष्य 2 ट्रिलियन वेक्टर है।
@@ -121,3 +123,6 @@ NVIDIA की Scaled Accelerated Data Access (SCADA) सॉफ़्टवेय
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "SSD-आधारित GPU मेमोरी विस्तार." संस्करण 5775d15a, 2026-11-28. https://mimirwiki.com/hi/wiki/ssd-backed-gpu-memory
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/hi/wiki/ssd-backed-gpu-memory)

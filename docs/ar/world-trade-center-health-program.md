@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/world-trade-center-health-program](https://mimirwiki.com/ar/wiki/world-trade-center-health-program)
+
 # البرنامج الصحي لمركز التجارة العالمي
 
 > أُنشئ البرنامج الصحي لمركز التجارة العالمي بموجب الباب الأول من قانون جيمس زادروغا للصحة والتعويضات المتعلقة بهجمات 11 سبتمبر لعام 2010، ويخضع للجزء 88 من الباب 42 من مدونة اللوائح الاتحادية (42 CFR). وتديره وزارة الصحة والخدمات الإنسانية الأمريكية (HHS) من خلال مراكز السيطرة على الأمراض والوقاية منها (CDC)، ويوفر المتابعة الطبية والعلاج للحالات المدرجة في قائمة الحالات الصحية المرتبطة بمركز التجارة العالمي. وفي 4 ديسمبر 2026، نشر مدير البرنامج إشعارًا في السجل الاتحادي برفض 14 طلبًا لإدراج أمراض المناعة الذاتية لعدم كفاية الأدلة.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "البرنامج الصحي لمركز التجارة العالمي." الإصدار b2999c5b, 2026-12-05. https://mimirwiki.com/ar/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/world-trade-center-health-program](https://mimirwiki.com/ar/wiki/world-trade-center-health-program)

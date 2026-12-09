@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ru/wiki/hiv-antiretroviral-therapy)
+
 # Антиретровирусная терапия ВИЧ
 
 > Антиретровирусная терапия ВИЧ (АРТ) подавляет репликацию ВИЧ, защищая иммунитет и предотвращая СПИД и передачу вируса. По оценкам ЮНЭЙДС 2026 года, в 2025 году АРТ получали 32,1 миллиона из 41,0 миллиона людей с ВИЧ (78%), причем у 95% получающих лечение достигнута вирусная супрессия, однако около 8,8 миллиона оставались без терапии; рекомендации ВОЗ от января 2026 года подтверждают схемы на основе долутегравира как предпочтительные.
@@ -123,3 +125,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Антиретровирусная терапия ВИЧ." Версия 739d7ab2, 2026-12-01. https://mimirwiki.com/ru/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ru/wiki/hiv-antiretroviral-therapy)

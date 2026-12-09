@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/claudebot
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/claudebot](https://mimirwiki.com/ar/wiki/claudebot)
+
 # ClaudeBot
 
 > ClaudeBot هو زاحف الويب الخاص بالتدريب الذي تديره Anthropic لجمع محتوى الويب العام لنماذج الذكاء الاصطناعي التوليدية. وتفصله Anthropic عن Claude-SearchBot المخصص لفهرسة البحث، وعن Claude-User المخصص للطلبات التي يبدأها المستخدم. ويمكن لمالكي المواقع حظر ClaudeBot أو تقييد وتيرة زياراته عبر robots.txt، كما تعترف Anthropic اعتبارًا من 30 أكتوبر 2026 بإشارة تفضيل التدريب المستندة إلى مسودة aipref التابعة لـ IETF.
@@ -198,3 +200,6 @@ ClaudeBot هو زاحف الويب الخاص بالتدريب الذي تدير
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ClaudeBot." الإصدار 7d7226aa, 2026-11-25. https://mimirwiki.com/ar/wiki/claudebot
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/claudebot](https://mimirwiki.com/ar/wiki/claudebot)

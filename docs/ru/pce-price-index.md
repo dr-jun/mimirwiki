@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/pce-price-index](https://mimirwiki.com/ru/wiki/pce-price-index)
+
 # Индекс цен на личные потребительские расходы (PCE Price Index)
 
 > Индекс цен PCE измеряет изменение цен на потребительские расходы в США (это не то же самое, что номинальный рост расходов PCE). За октябрь 2026 года (опубликовано 25 ноября 2026 года) BEA зафиксировало рост общей инфляции PCE на 0,3% за месяц и на 3,8% в годовом выражении, а базовой инфляции PCE на 0,3% за месяц и на 3,3% в годовом выражении. Расходы PCE в текущих ценах выросли на 0,3%, а реальные расходы PCE не изменились (0,0%).
@@ -113,3 +115,6 @@ BEA запланировало выпуск «Личные доходы и ра�
 ## Цитировать эту страницу
 
 Mimirwiki. "Индекс цен на личные потребительские расходы (PCE Price Index)." Версия 21b5a0cc, 2026-11-26. https://mimirwiki.com/ru/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/pce-price-index](https://mimirwiki.com/ru/wiki/pce-price-index)

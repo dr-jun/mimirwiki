@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-open-source-festival
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-open-source-festival](https://mimirwiki.com/it/wiki/korea-open-source-festival)
+
 # Korea Open Source Festival
 
 > Svoltosi il 2 dicembre 2026 presso il centro COEX di Seul, il Korea Open Source Festival 2026 ha riunito sviluppatori open source, partner industriali ed enti pubblici attorno agli ecosistemi di IA agentica e robotica. L'evento ha segnato il 20º anniversario della Open Source Developer Competition, che ha visto la partecipazione di 331 team (738 partecipanti) e ha assegnato un totale di 67,3 milioni di KRW in premi a 24 team vincitori. Durante il festival, la NIPA ha firmato un memorandum d'intesa (MOU) con Hyundai Motor, Kia, Hyundai Mobis e Hyundai AutoEver sulla conformità delle licenze open source e sulla gestione della catena di fornitura del software automobilistico.
@@ -121,3 +123,6 @@ Il programma 2026 era incentrato sugli ecosistemi open source di IA agentica e r
 ## Cita questa pagina
 
 Mimirwiki. "Korea Open Source Festival." Versione 3aad400a, 2026-12-02. https://mimirwiki.com/it/wiki/korea-open-source-festival
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-open-source-festival](https://mimirwiki.com/it/wiki/korea-open-source-festival)

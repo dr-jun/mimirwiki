@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/meta-muse](https://mimirwiki.com/ru/wiki/meta-muse)
+
 # Meta Muse
 
 > Meta Muse представляет собой персонального ИИ-агента на базе модели Muse Spark от Meta. Он выполняет одобренные пользователем задачи в подключённых приложениях, на сайтах и через торговые шлюзы, в том числе Walmart. После запуска в США в сентябре 2026 года и в Великобритании в ноябре 2026 года Muse стал доступен в ЕС 7 декабря 2026 года пользователям от 18 лет на iOS, Android, сайте muse.ai и в WhatsApp. Доступ бесплатный, также предусмотрены платные подписки.
@@ -133,3 +135,6 @@ Muse передаёт список покупок или запрос польз
 ## Цитировать эту страницу
 
 Mimirwiki. "Meta Muse." Версия 9e47953b, 2026-12-08. https://mimirwiki.com/ru/wiki/meta-muse
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/meta-muse](https://mimirwiki.com/ru/wiki/meta-muse)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/rokits](https://mimirwiki.com/fr/wiki/rokits)
+
 # ROKITS
 
 > ROKITS est un instrument d’imagerie à grand champ pour l’étude de la météorologie spatiale, développé par le KASI et lancé à bord de CAS500-3 le 27 novembre 2025, lors du quatrième vol du lanceur Nuri. Ses trois objectifs couvrent les bandes à 557,7 nm et à 630,0 nm ainsi qu’une large bande du visible. Avec un champ de vision de 90°, la caméra produit des images 2D de plus de 700 km de large à une résolution d’environ 200 m. Le 3 décembre 2026, le KASI a publié les résultats d’un an d’observation des aurores polaires et confirmé la prolongation de la mission jusqu’en mai 2028.
@@ -121,3 +123,6 @@ ROKITS a été lancé le 27 novembre 2025 à bord de CAS500-3 lors du quatrième
 ## Citer cette page
 
 Mimirwiki. "ROKITS." Version 1648ac07, 2026-12-06. https://mimirwiki.com/fr/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/rokits](https://mimirwiki.com/fr/wiki/rokits)

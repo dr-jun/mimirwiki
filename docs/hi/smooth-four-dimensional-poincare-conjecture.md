@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/hi/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # चार-आयामी चिकनी प्वांकारे प्रतिज्ञप्ति
 
 > 1982 में माइकल एच. फ़्रीडमैन ने सिद्ध किया कि S^4 के समोटोपिक रूप से तुल्य हर टोपोलॉजिकल 4-बहुविध S^4 से समाकृतिक है। चिकनी तुल्यता (अवकलसमाकृतिकता) का प्रश्न खुला रहा। इसके प्रति-उदाहरण को विलक्षण 4-गोला कहते हैं। 4 दिसंबर 2026 को OpenAI ने github.com/openai/math में छह प्रीप्रिंट (परिवार 381) और एक Lean औपचारिकीकरण जोड़ा। इनमें दावा किया गया कि एक आंतरिक AI मॉडल ने खोवानोव होमोलॉजी और गैर-आबेली मोनोपोलों से विलक्षण 4-गोले बनाए। स्वतंत्र सत्यापन, समकक्ष समीक्षा और Lean के अभिगृहीतों की जाँच की पुष्टि बाकी है।
@@ -118,3 +120,6 @@ Lean में किसी प्रमाण की प्रकार-जा�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "चार-आयामी चिकनी प्वांकारे प्रतिज्ञप्ति." संस्करण 85c3e355, 2026-12-07. https://mimirwiki.com/hi/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/hi/wiki/smooth-four-dimensional-poincare-conjecture)

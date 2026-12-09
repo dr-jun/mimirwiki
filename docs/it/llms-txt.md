@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llms-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/llms-txt](https://mimirwiki.com/it/wiki/llms-txt)
+
 # llms.txt
 
 > llms.txt è una proposta di convenzione per il web. Prevede un file Markdown, di solito all’indirizzo /llms.txt, che offre agli agenti di IA una breve panoramica del sito e rimanda a versioni Markdown essenziali delle pagine principali. Jeremy Howard ha pubblicato la proposta il 3 settembre 2024 e la versione 2 nell’agosto 2026. La proposta è aperta alla comunità e la pubblicazione del file è facoltativa.
@@ -171,3 +173,6 @@ La versione 2, pubblicata nell’agosto 2026, ha introdotto l’individuazione t
 ## Cita questa pagina
 
 Mimirwiki. "llms.txt." Versione a473d166, 2026-11-21. https://mimirwiki.com/it/wiki/llms-txt
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/llms-txt](https://mimirwiki.com/it/wiki/llms-txt)

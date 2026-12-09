@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation)
+
 # حزمة تشريعات الاتحاد الأوروبي بشأن الأدوية (2026)
 
 > نُشرت حزمة تشريعات الاتحاد الأوروبي بشأن الأدوية، التي تضم اللائحة (EU) 2026/2648 والتوجيه (EU) 2026/2649، في الجريدة الرسمية للاتحاد الأوروبي في 3 ديسمبر 2026، وهي أكبر إصلاح لتشريعات الأدوية البشرية في الاتحاد منذ أكثر من عقدين. تدخل الحزمة حيز النفاذ في 23 ديسمبر 2026، ويبدأ تطبيقها بوجه عام في ديسمبر 2028 بعد فترة انتقالية مدتها 24 شهرًا. وأوضحت الوكالة الأوروبية للأدوية (EMA) في 4 ديسمبر 2026 مواعيد التطبيق المتدرجة لأحكام محددة.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "حزمة تشريعات الاتحاد الأوروبي بشأن الأدوية (2026)." الإصدار 7080ddc7, 2026-12-05. https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation)

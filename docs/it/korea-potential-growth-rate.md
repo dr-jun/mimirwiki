@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-potential-growth-rate](https://mimirwiki.com/it/wiki/korea-potential-growth-rate)
+
 # Tasso di crescita potenziale della Corea del Sud
 
 > Nella Nota Tematica n. 2026-33 pubblicata il 2 dicembre 2026, la Banca di Corea ha stimato il tasso medio annuo di crescita potenziale della Corea del Sud per il 2026-2028 intorno al 2,4%, in aumento di 0,1 punti percentuali rispetto a circa il 2,3% del 2021-2025. Con la metodologia coerente della banca centrale, ciò segna il primo rimbalzo dagli anni 2000, trainato da un'impennata della produttività totale dei fattori (da 0,8 a 1,3 punti percentuali) nel pieno del boom di IA e semiconduttori. Il contributo del capitale è sceso da 1,2 a 0,9 punti percentuali per la debolezza delle costruzioni, mentre l'apporto del lavoro è rimasto stabile a 0,3 punti.
@@ -121,3 +123,6 @@ Nelle Prospettive Economiche di novembre 2026, la Banca di Corea ha previsto una
 ## Cita questa pagina
 
 Mimirwiki. "Tasso di crescita potenziale della Corea del Sud." Versione cfe26d0e, 2026-12-02. https://mimirwiki.com/it/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-potential-growth-rate](https://mimirwiki.com/it/wiki/korea-potential-growth-rate)

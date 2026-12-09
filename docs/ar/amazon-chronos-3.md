@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/amazon-chronos-3](https://mimirwiki.com/ar/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > تتوفر Chronos-3 بخمسة أحجام، من chronos-3-tiny بـ25 مليون معلمة إلى chronos-3-large بـ1.5 مليار معلمة. وهي تدعم التنبؤ دون تدريب خاص بالمهمة، سواء لسلسلة أحادية المتغير أو لسلاسل متعددة المتغيرات أو بالاستعانة بمتغيرات مصاحبة. مقارنةً بـChronos-2، ارتفع الحد الأقصى لطول السياق من 8,192 إلى 32,768 خطوة، وارتفع عدد مستويات الكميات الإحصائية من 21 إلى 103 (من 0.001 إلى 0.999). وتضيف توجيه التنبؤ باللغة الطبيعية عبر نموذج لغوي كبير منفصل يحوّل أوصاف الأحداث إلى نص مهيكل، والتنبؤ المباشر بتوزيعات المجموع والقيمة العظمى والقيمة الصغرى. تحمل تدوينة الإعلان ووسم الإصدار v3.0.0 على GitHub والحزمة 3.0.0 على PyPI وبطاقات النماذج على Hugging Face تاريخ 4 ديسمبر 2026، فيما يحمل بند الإعلان في قسم الأخبار بملف README تاريخ 6 ديسمبر 2026.
@@ -116,3 +118,6 @@ Amazon Chronos-3 هي عائلة نماذج تأسيسية احتمالية لل
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Amazon Chronos-3." الإصدار 123fc99f, 2026-12-07. https://mimirwiki.com/ar/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/amazon-chronos-3](https://mimirwiki.com/ar/wiki/amazon-chronos-3)

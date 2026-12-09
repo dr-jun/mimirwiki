@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/uk-construction-pmi](https://mimirwiki.com/de/wiki/uk-construction-pmi)
+
 # Einkaufsmanagerindex für das britische Baugewerbe (UK Construction PMI)
 
 > Der UK Construction PMI von S&P Global zeigt die Entwicklung der Bautätigkeit gegenüber dem Vormonat im Wohnungsbau, im gewerblichen Bau und im Tiefbau. 50,0 steht für unveränderte Aktivität, höhere Werte für Wachstum und niedrigere Werte für einen Rückgang. Laut Fachmedien vom 4. Dezember 2026 sank der Gesamtindex im November von 43,6 auf 43,0 Punkte, vor allem wegen des Rückgangs im Wohnungsbau auf 33,6 Punkte. Das britische Statistikamt ONS erfasst das tatsächliche Bauvolumen separat.
@@ -123,3 +125,6 @@ Das ONS veröffentlichte die Zahlen für September und das dritte Quartal 2026 a
 ## Diese Seite zitieren
 
 Mimirwiki. "Einkaufsmanagerindex für das britische Baugewerbe (UK Construction PMI)." Version eab92df4, 2026-12-06. https://mimirwiki.com/de/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/uk-construction-pmi](https://mimirwiki.com/de/wiki/uk-construction-pmi)

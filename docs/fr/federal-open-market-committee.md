@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/federal-open-market-committee](https://mimirwiki.com/fr/wiki/federal-open-market-committee)
+
 # Comité fédéral de l’open market
 
 > Le Comité fédéral de l’open market (FOMC) est l’organe de la Réserve fédérale qui dirige les opérations d’open market et fixe la fourchette cible du taux des fonds fédéraux. Composé de douze membres votants, il se réunit huit fois par an et poursuit les objectifs fixés par le Congrès : un niveau d’emploi maximal, des prix stables et des taux d’intérêt à long terme modérés.
@@ -124,3 +126,6 @@ La réunion du FOMC est prévue les 8 et 9 décembre 2026. Le 9 décembre, la d�
 ## Citer cette page
 
 Mimirwiki. "Comité fédéral de l’open market." Version c770b47c, 2026-12-07. https://mimirwiki.com/fr/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/federal-open-market-committee](https://mimirwiki.com/fr/wiki/federal-open-market-committee)

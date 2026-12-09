@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/es/wiki/eu-industrial-accelerator-act)
+
 # Ley de Aceleración Industrial de la UE
 
 > La Ley de Aceleración Industrial de la UE (IAA), propuesta por la Comisión Europea el 4 de marzo de 2026, busca que la industria manufacturera alcance el 20 % del PIB de la UE en 2035 mediante criterios de fabricación en la UE y de bajas emisiones de carbono en la contratación pública y las subvenciones para el acero, el cemento, el aluminio, el automóvil y las tecnologías limpias. Al 3 de diciembre de 2026, los Estados miembros seguían divididos sobre qué terceros países podrían acogerse a las normas aplicables a los vehículos eléctricos y sus componentes.
@@ -124,3 +126,6 @@ El estudio preliminar de la ACEA al 2 de diciembre de 2026 concluyó que la IAA,
 ## Citar esta página
 
 Mimirwiki. "Ley de Aceleración Industrial de la UE." Versión 09df8e29, 2026-12-04. https://mimirwiki.com/es/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/es/wiki/eu-industrial-accelerator-act)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/form-10-k](https://mimirwiki.com/pt/wiki/form-10-k)
+
 # Formulário 10-K
 
 > O Formulário 10-K é o relatório anual oficial exigido das companhias abertas dos Estados Unidos abrangidas pelo 17 CFR §249.310 e pelas regras §240.13a-1 e §240.15d-1. Inclui uma visão geral dos negócios, fatores de risco, discussão e análise da administração (MD&A) e demonstrações financeiras anuais auditadas. Pelas regras vigentes, os prazos após o encerramento do exercício social são de 60 dias para grandes emissores sujeitos a prazos abreviados, 75 dias para os demais emissores dessa categoria e 90 dias para todos os outros emissores registrados.
@@ -124,3 +126,6 @@ Os prazos de 60, 75 e 90 dias estabelecidos no 17 CFR §249.310 continuam em vig
 ## Citar esta página
 
 Mimirwiki. "Formulário 10-K." Versão fc5daea8, 2026-12-04. https://mimirwiki.com/pt/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/form-10-k](https://mimirwiki.com/pt/wiki/form-10-k)

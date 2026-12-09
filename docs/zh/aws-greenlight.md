@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-greenlight
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aws-greenlight](https://mimirwiki.com/zh/wiki/aws-greenlight)
+
 # AWS Greenlight
 
 > AWS Greenlight 于 2026 年 12 月 1 日在 AWS re:Invent 上以预览版发布，可将自然语言或书面流程转换为形式逻辑，并在策略启用前利用其 Dogwood analyzer 搜索会话中所有可能的工具调用序列。与仅检查已编写示例的单元测试不同，Greenlight 会报告规则是 Verified、Not verified（附带反例追踪）还是 Inconclusive，并可重放历史调用日志以预览执行影响。正式发布（GA）时间及预览后的支持范围尚未公布。
@@ -121,3 +123,6 @@ AWS 指出，Greenlight 无法查看外部工具调用内部实际返回的内�
 ## 引用本页
 
 Mimirwiki. "AWS Greenlight." 版本 345d3e0b, 2026-12-02. https://mimirwiki.com/zh/wiki/aws-greenlight
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aws-greenlight](https://mimirwiki.com/zh/wiki/aws-greenlight)

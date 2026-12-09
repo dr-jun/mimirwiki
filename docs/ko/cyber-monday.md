@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cyber-monday
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cyber-monday](https://mimirwiki.com/ko/wiki/cyber-monday)
+
 # 사이버 먼데이 (Cyber Monday)
 
 > 사이버 먼데이는 2005년 전미소매협회가 명명한 미국 추수감사절 다음 월요일의 온라인 쇼핑 판촉일이다. 어도비 애널리틱스 실측 2025년 미국 당일 매출은 142억 5,000만 달러였으며 2026년 11월 30일 전망은 151억 달러이나, 조기 할인 확산으로 블랙프라이데이 성장률이 더 빠르게 나타나고 있다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "사이버 먼데이 (Cyber Monday)." 버전 9fac0e54, 2026-11-27. https://mimirwiki.com/ko/wiki/cyber-monday
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cyber-monday](https://mimirwiki.com/ko/wiki/cyber-monday)

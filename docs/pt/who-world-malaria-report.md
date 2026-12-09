@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/who-world-malaria-report](https://mimirwiki.com/pt/wiki/who-world-malaria-report)
+
 # Relatório Mundial sobre a Malária da OMS
 
 > Publicado anualmente pela OMS, o relatório apresenta estimativas da carga mundial da malária e avalia os avanços da Estratégia Técnica Global para a Malária 2016-2030. A edição de 9 de dezembro de 2026 estimou 287 milhões de casos e 634 mil mortes em 2025, das quais 464 mil (73%) ocorreram entre crianças menores de cinco anos. As metas mundiais de incidência e mortalidade para 2025 não foram atingidas. A incidência foi de 64,2 casos por mil pessoas em risco, e os US$ 3,55 bilhões disponíveis cobriram 38% das necessidades estimadas de financiamento.
@@ -121,3 +123,6 @@ Segundo a nota editorial do relatório de 2026, as vacinas contra a malária já
 ## Citar esta página
 
 Mimirwiki. "Relatório Mundial sobre a Malária da OMS." Versão aafcaa6a, 2026-12-09. https://mimirwiki.com/pt/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/who-world-malaria-report](https://mimirwiki.com/pt/wiki/who-world-malaria-report)

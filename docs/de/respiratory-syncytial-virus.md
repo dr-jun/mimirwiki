@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/respiratory-syncytial-virus](https://mimirwiki.com/de/wiki/respiratory-syncytial-virus)
+
 # Respiratorisches Synzytial-Virus (RSV)
 
 > Das Respiratorische Synzytial-Virus (RSV) ist ein verbreitetes Atemwegsvirus, das bei Säuglingen, älteren Menschen und Personen mit Grunderkrankungen schwere Erkrankungen der unteren Atemwege verursachen kann. Im Update zur Woche 47, veröffentlicht am 27. November 2026, berichtete das Europäische Zentrum für die Prävention und die Kontrolle von Krankheiten (ECDC), dass die RSV-Aktivität im EU/EWR insgesamt weiterhin sehr niedrig, aber im Anstieg begriffen ist.
@@ -122,3 +124,6 @@ Ja. Laut WHO wurden in den letzten Jahren mehrere RSV-Impfstoffe und ein langwir
 ## Diese Seite zitieren
 
 Mimirwiki. "Respiratorisches Synzytial-Virus (RSV)." Version 31434c57, 2026-11-27. https://mimirwiki.com/de/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/respiratory-syncytial-virus](https://mimirwiki.com/de/wiki/respiratory-syncytial-virus)

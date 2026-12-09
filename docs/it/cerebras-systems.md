@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cerebras-systems
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/cerebras-systems](https://mimirwiki.com/it/wiki/cerebras-systems)
+
 # Cerebras Systems
 
 > Cerebras Systems (NASDAQ: CBRS) è un'azienda di semiconduttori e sistemi per l'IA con sede a Sunnyvale, in California, nota per i processori Wafer-Scale Engine e i sistemi CS-3. Il 1° dicembre 2026 Cerebras e NVIDIA hanno annunciato una collaborazione pluriennale che, tramite NVIDIA Dynamo, abbina i rack NVIDIA GB300 NVL72 per l'elaborazione dei prompt ai sistemi Cerebras CS-3 per la generazione dei token.
@@ -120,3 +122,6 @@ Il 1° dicembre 2026 le due aziende hanno annunciato che le installazioni nei ce
 ## Cita questa pagina
 
 Mimirwiki. "Cerebras Systems." Versione e3dc0e77, 2026-12-03. https://mimirwiki.com/it/wiki/cerebras-systems
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/cerebras-systems](https://mimirwiki.com/it/wiki/cerebras-systems)

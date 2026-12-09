@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/chatgpt](https://mimirwiki.com/zh/wiki/chatgpt)
+
 # ChatGPT
 
 > ChatGPT 是由 OpenAI 开发并于 2022 年 11 月 30 日推出的对话式 AI 应用。截至 2026-11-23，它在网页端、桌面端和移动端客户端中整合了聊天、网页搜索、用于文档与电子表格处理的 ChatGPT Work 以及 Codex 编程代理。OpenAI 提供 Free、Go、Plus、三档 Pro、Business、Enterprise 和 Edu 订阅方案。
@@ -207,3 +209,6 @@ OpenAI 于 2022 年 11 月 30 日推出 ChatGPT，作为在 Azure AI 超级计�
 ## 引用本页
 
 Mimirwiki. "ChatGPT." 版本 83c7452e, 2026-11-28. https://mimirwiki.com/zh/wiki/chatgpt
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/chatgpt](https://mimirwiki.com/zh/wiki/chatgpt)

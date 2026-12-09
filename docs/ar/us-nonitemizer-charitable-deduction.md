@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction)
+
 # الخصم الضريبي الأمريكي للتبرعات الخيرية دون تفصيل البنود
 
 > أُقر هذا الحكم في 4 يوليو 2025 بموجب القانون العام 119-21 (القسم 70424، Working Families Tax Cuts) ويسري اعتبارا من السنة الضريبية 2026 (الإقرارات المقدمة في عام 2027)، ويتيح لدافعي الضرائب الذين لا يفصلون خصوماتهم خصم ما يصل إلى 1,000 دولار من المساهمات النقدية المؤهلة (2,000 دولار للمتزوجين الذين يقدمون إقرارا مشتركا). لا تتأهل التبرعات غير النقدية، ويستثني 26 U.S.C. section 170(p) المساهمات المقدمة لمنظمات الدعم في القسم 509(a)(3) والصناديق الموجهة من المانحين (DAF). وفي تذكير بتاريخ 10 نوفمبر 2026 (IR-2026-135)، حثت مصلحة الضرائب الأمريكية على الاحتفاظ بسجلات تبرعات عام 2026.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الخصم الضريبي الأمريكي للتبرعات الخيرية دون تفصيل البنود." الإصدار 06871198, 2026-12-02. https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction)

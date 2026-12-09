@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kreonet
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/kreonet](https://mimirwiki.com/es/wiki/kreonet)
+
 # KREONET
 
 > KREONET (Korea Research Environment Open Network) es la red nacional de investigación científica de Corea del Sur. El KISTI la opera a través de 17 centros regionales y la conecta con unas 30.000 redes de investigación de todo el mundo. El 1 de diciembre de 2026, el KISTI anunció que había ampliado la capacidad de la red troncal nacional de 6 a 11,1 Tbps y desplegado un enlace óptico de 1,6 Tbps en una sola longitud de onda entre Seúl y Daejeon, junto con una red troncal NDeX de 1,8 Tbps.
@@ -120,3 +122,6 @@ NDeX es una red troncal dedicada de nueva construcción con una capacidad de 1,8
 ## Citar esta página
 
 Mimirwiki. "KREONET." Versión e9b0a7f6, 2026-12-03. https://mimirwiki.com/es/wiki/kreonet
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/kreonet](https://mimirwiki.com/es/wiki/kreonet)

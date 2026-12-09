@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claudebot
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/claudebot](https://mimirwiki.com/ru/wiki/claudebot)
+
 # ClaudeBot
 
 > ClaudeBot  -  краулер для обучения, который компания Anthropic использует для сбора общедоступного веб-контента для генеративных моделей ИИ. Anthropic отличает его от Claude-SearchBot, предназначенного для индексирования поиска, и от Claude-User, предназначенного для запросов, инициированных пользователем. Владельцы сайтов могут заблокировать или ограничить ClaudeBot через robots.txt, а с 30 октября 2026 года Anthropic также распознаёт черновой сигнал предпочтений обучения IETF aipref.
@@ -198,3 +200,6 @@ ClaudeBot вызвал публичные сообщения администр�
 ## Цитировать эту страницу
 
 Mimirwiki. "ClaudeBot." Версия 35423f95, 2026-11-25. https://mimirwiki.com/ru/wiki/claudebot
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/claudebot](https://mimirwiki.com/ru/wiki/claudebot)

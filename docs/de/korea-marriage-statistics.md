@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-marriage-statistics](https://mimirwiki.com/de/wiki/korea-marriage-statistics)
+
 # Eheschließungsstatistik Südkoreas
 
 > Das südkoreanische Ministerium für Daten und Statistik erstellt die amtliche monatliche und vierteljährliche Eheschließungsstatistik (Genehmigungsnummer 101003) anhand rechtswirksam registrierter Eheschließungen. Nach den am 25. November 2026 veröffentlichten vorläufigen Zahlen gab es im September 2026 insgesamt 16.299 Eheschließungen (−11,7 % zum Vorjahresmonat, rohe Eheschließungsziffer 3,9 je 1.000 Einwohner) und im dritten Quartal 57.799 (−0,8 % zum Vorjahresquartal).
@@ -126,3 +128,6 @@ Die monatlichen und vierteljährlichen Statistiken zur natürlichen Bevölkerung
 ## Diese Seite zitieren
 
 Mimirwiki. "Eheschließungsstatistik Südkoreas." Version fb73e372, 2026-11-30. https://mimirwiki.com/de/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-marriage-statistics](https://mimirwiki.com/de/wiki/korea-marriage-statistics)

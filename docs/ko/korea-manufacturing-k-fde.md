@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ko/wiki/korea-manufacturing-k-fde)
+
 # 한국 제조업 K-FDE(한국형 현장 배치 엔지니어) 양성 정책
 
 > 한국 제조업 K-FDE(Korean Forward Deployed Engineer, 한국형 현장 배치 엔지니어) 양성 정책은 산업통상부가 2026년 12월 3일 발표한 제조 인공지능(AI) 인재 육성 로드맵이다. 2027년부터 매년 약 5,000명씩 2030년까지 2만 명을 양성하고, 이 중 1만 명 이상을 실제 제조 현장에 배치해 공장의 AI 전환을 지원하는 것이 핵심이다.
@@ -119,3 +121,6 @@ K-FDE는 연구실 중심의 이론 인력이 아니라 공장 내부에서 기�
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 제조업 K-FDE(한국형 현장 배치 엔지니어) 양성 정책." 버전 10d7c235, 2026-12-04. https://mimirwiki.com/ko/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ko/wiki/korea-manufacturing-k-fde)

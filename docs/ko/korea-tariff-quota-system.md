@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-tariff-quota-system](https://mimirwiki.com/ko/wiki/korea-tariff-quota-system)
+
 # 한국 할당관세 제도
 
 > 할당관세는 관세법 제71조에 따라 일정 기간 정해진 품목(필요 시 한계수량 및 추천 요건 부여)에 인하된 세율을 적용하는 제도이다. 2026년 12월 2일 입법예고된 2027년 운용안은 반도체·이차전지·철강·에너지·식품 등 88개 품목에 총 9,278억 원 규모 지원(2027년 1월 1일 시행 추진)과 함께 부정행위 업체 최대 3년 추천 배제, 전량 적용 품목 비중 83.0% 확대 방안을 담았다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 할당관세 제도." 버전 395a441a, 2026-12-06. https://mimirwiki.com/ko/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-tariff-quota-system](https://mimirwiki.com/ko/wiki/korea-tariff-quota-system)

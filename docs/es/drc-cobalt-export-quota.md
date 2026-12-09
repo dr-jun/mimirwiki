@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/drc-cobalt-export-quota](https://mimirwiki.com/es/wiki/drc-cobalt-export-quota)
+
 # Cuota de exportación de cobalto de la RDC
 
 > Tras imponer una prohibición temporal de exportación de cobalto en febrero de 2025 (prorrogada en junio de 2025), la RDC introdujo en octubre de 2025 un sistema de cuotas que limitó las exportaciones anuales de 2026 y 2027 a 96.600 toneladas métricas (87.000 toneladas asignadas y 9.600 toneladas para reserva estatal). Citando una caída sostenida del precio del cobalto desde mediados de 2026, ARECOMS adoptó la Decisión n.º 002/ARECOMS/2026 el 9 de noviembre y anunció en el Comunicado n.º 2026/004 del 23 de noviembre una suspensión total de todas las exportaciones de cobalto a partir del 30 de noviembre de 2026, congelando las cuotas no utilizadas y programando una revisión a los cuatro meses, a finales de marzo de 2027.
@@ -123,3 +125,6 @@ ARECOMS citó un descenso sostenido de los precios internacionales del cobalto d
 ## Citar esta página
 
 Mimirwiki. "Cuota de exportación de cobalto de la RDC." Versión 6134125e, 2026-12-02. https://mimirwiki.com/es/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/drc-cobalt-export-quota](https://mimirwiki.com/es/wiki/drc-cobalt-export-quota)

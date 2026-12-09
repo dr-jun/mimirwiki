@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/us-employment-situation](https://mimirwiki.com/es/wiki/us-employment-situation)
+
 # Situación del empleo en Estados Unidos
 
 > La Situación del empleo en Estados Unidos es el informe mensual de la Oficina de Estadísticas Laborales de Estados Unidos sobre el empleo en nóminas no agrícolas, el desempleo, las horas trabajadas y los salarios, basado en dos encuestas independientes, una de hogares y otra de establecimientos. Según el informe de noviembre de 2026, publicado el 4 de diciembre de 2026, el empleo en nóminas no agrícolas disminuyó en 6.000 puestos y la tasa de desempleo se situó en el 4,0 %.
@@ -132,3 +134,6 @@ La BLS programó la publicación del informe de diciembre de 2026 para el vierne
 ## Citar esta página
 
 Mimirwiki. "Situación del empleo en Estados Unidos." Versión 5be74965, 2026-12-04. https://mimirwiki.com/es/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/us-employment-situation](https://mimirwiki.com/es/wiki/us-employment-situation)

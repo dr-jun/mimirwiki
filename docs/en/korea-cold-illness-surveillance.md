@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/wiki/korea-cold-illness-surveillance)
+
 # South Korea Cold-Related Illness Surveillance System
 
 > South Korea's Cold-Related Illness Surveillance System is a KDCA winter emergency-room network (~500 hospitals) operating December 1 through February 28 to publish daily tallies of hypothermia, frostbite, chilblains, and suspected cold-related deaths. In the 2025-2026 season, 364 cases and 14 suspected deaths were reported, with 79.7% hypothermia and 57.4% aged 65 or older; the 2026-2027 season began December 1, 2026.
@@ -122,3 +124,6 @@ The KDCA activated the 2026-2027 Cold-Related Illness Surveillance System on Dec
 ## Cite this page
 
 Mimirwiki. "South Korea Cold-Related Illness Surveillance System." Version 9407516e, 2026-12-01. https://mimirwiki.com/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/wiki/korea-cold-illness-surveillance)

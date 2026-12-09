@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-opus-5-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/claude-opus-5-5](https://mimirwiki.com/ko/wiki/claude-opus-5-5)
+
 # 클로드 오퍼스 5.5 (Claude Opus 5.5)
 
 > 클로드 오퍼스 5.5(API ID: claude-opus-5-5)는 2026년 9월 22일 앤트로픽이 공개한 모델로 텍스트·이미지 입력, 텍스트 출력, 100만 토큰 컨텍스트 창, 최대 12만 8,000토큰 출력을 지원한다. 2026년 11월 예비 코딩 실험에서 작업 설명 조건에 따라 모델 턴 수가 19% 증가한 결과가 보고되었으며, 이는 API 속도 제한이나 구독 한도와는 별개 지표다.
@@ -115,3 +117,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "클로드 오퍼스 5.5 (Claude Opus 5.5)." 버전 a1fb9e0f, 2026-11-29. https://mimirwiki.com/ko/wiki/claude-opus-5-5
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/claude-opus-5-5](https://mimirwiki.com/ko/wiki/claude-opus-5-5)

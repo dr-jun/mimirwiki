@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/polar-stratospheric-clouds](https://mimirwiki.com/wiki/polar-stratospheric-clouds)
+
 # Polar stratospheric clouds
 
 > Polar stratospheric clouds (PSCs) are winter high-altitude clouds forming at 15 to 30 km in extremely cold polar stratospheric air below roughly 195 K. They consist of liquid supercooled ternary solution droplets, nitric acid trihydrate crystals, or water ice. Ice PSCs (nacreous clouds) produce mother-of-pearl iridescence via light diffraction and interference, while PSC particle surfaces drive heterogeneous chemical reactions that activate chlorine and deplete stratospheric ozone.
@@ -124,3 +126,6 @@ Spaceweather.com reported that the December 6, 2026 display occurred earlier tha
 ## Cite this page
 
 Mimirwiki. "Polar stratospheric clouds." Version e87d2dfa, 2026-12-07. https://mimirwiki.com/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/wiki/polar-stratospheric-clouds](https://mimirwiki.com/wiki/polar-stratospheric-clouds)

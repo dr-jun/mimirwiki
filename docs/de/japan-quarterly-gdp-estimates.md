@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates)
+
 # Vierteljährliche Schätzungen des Bruttoinlandsprodukts Japans
 
 > Das Economic and Social Research Institute (ESRI) des japanischen Kabinettsamts veröffentlicht die vierteljährlichen BIP-Schätzungen jeweils um 8:50 Uhr japanischer Standardzeit (JST) in zwei vorläufigen Fassungen. Sie enthalten reale (in verketteten Yen mit Referenzjahr 2020) und nominale BIP-Wachstumsraten gegenüber dem Vorquartal, auch auf Jahresrate hochgerechnet, sowie die Wachstumsbeiträge der Nachfragekomponenten.
@@ -130,3 +132,6 @@ Die erste vorläufige Veröffentlichung vom 16. November 2026 wies für Juli bis
 ## Diese Seite zitieren
 
 Mimirwiki. "Vierteljährliche Schätzungen des Bruttoinlandsprodukts Japans." Version fa5c3d10, 2026-12-07. https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates)

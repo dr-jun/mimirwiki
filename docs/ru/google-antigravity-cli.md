@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-antigravity-cli
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/google-antigravity-cli](https://mimirwiki.com/ru/wiki/google-antigravity-cli)
+
 # Google Antigravity CLI
 
 > Antigravity CLI входит в экосистему Google Antigravity наряду с интеграциями Google Cloud. Он поддерживает выполнение задач разработки из терминала, пользовательские Skills и работу агентов по спецификациям. 26 ноября 2026 года в задаче GitHub № 1890 пользователь сообщил, что при вызове пользовательских агентов через `agy acp --agent` расход квоты Gemini в v1.5.17 был примерно в четыре раза выше, чем в v1.5.16. Сопровождающий проекта пояснил, что для пользовательских агентов предусмотрено повышенное списание квоты. Единый фиксированный коэффициент для всех аккаунтов и моделей не опубликован.
@@ -112,3 +114,6 @@ Google Codelabs публикует официальные пошаговые р�
 ## Цитировать эту страницу
 
 Mimirwiki. "Google Antigravity CLI." Версия 1040a58a, 2026-11-29. https://mimirwiki.com/ru/wiki/google-antigravity-cli
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/google-antigravity-cli](https://mimirwiki.com/ru/wiki/google-antigravity-cli)

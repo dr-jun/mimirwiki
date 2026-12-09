@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dal-e-delivery
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dal-e-delivery](https://mimirwiki.com/ru/wiki/dal-e-delivery)
+
 # DAL-e Delivery
 
 > Представлен в обновленном виде в апреле 2024 года и развернут в офисных зданиях Сеула, включая Сонсу-дон и штаб-квартиру Hyundai Motor и Kia в Янчжэ (май 2026 года). Робот движется со скоростью до 1,2 м/с и перевозит до 16 стаканчиков кофе или до 10 кг груза. 27 ноября 2026 года компания LG Uplus и Лаборатория робототехники Hyundai Motor и Kia объявили о завершении испытания сетевого слайсинга в сети 5G Standalone (5G SA) на работающих роботах DAL-e Delivery в штаб-квартире в Янчжэ.
@@ -117,3 +119,6 @@ Hyundai Motor Group объявила о внедрении в смарт-офи�
 ## Цитировать эту страницу
 
 Mimirwiki. "DAL-e Delivery." Версия e19d425f, 2026-11-29. https://mimirwiki.com/ru/wiki/dal-e-delivery
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dal-e-delivery](https://mimirwiki.com/ru/wiki/dal-e-delivery)

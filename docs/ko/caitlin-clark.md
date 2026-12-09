@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/caitlin-clark](https://mimirwiki.com/ko/wiki/caitlin-clark)
+
 # 케이틀린 클라크
 
 > 케이틀린 클라크는 WNBA 인디애나 피버 소속 미국 가드로, 2024년 2월 아이오와대 시절 NCAA 여자 농구 통산 득점 기록을 경신했다. 2026년 WNBA 정규시즌 40경기에서 경기당 평균 22.3득점과 8.3어시스트를 기록하며 올-WNBA 퍼스트팀에 이름을 올렸다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "케이틀린 클라크." 버전 b4707970, 2026-12-03. https://mimirwiki.com/ko/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/caitlin-clark](https://mimirwiki.com/ko/wiki/caitlin-clark)

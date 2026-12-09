@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dal-e-delivery
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dal-e-delivery](https://mimirwiki.com/zh/wiki/dal-e-delivery)
+
 # DAL-e Delivery
 
 > 该机器人于2024年4月以改进版设计发布，已在首尔智能办公环境中部署，包括圣水洞以及现代汽车与起亚良才总部（2026年5月）。DAL-e Delivery 最高速度可达 1.2 米/秒，最多可运载 16 杯咖啡或 10 公斤货物。2026年11月27日，LG Uplus 与现代汽车与起亚机器人实验室宣布，双方已在良才总部对实际运行中的 DAL-e Delivery 机器人完成 5G 独立组网（5G SA）网络切片的现场测试。
@@ -117,3 +119,6 @@ DAL-e Delivery 可在货舱内运载最多 16 杯咖啡或重达 10 公斤的包
 ## 引用本页
 
 Mimirwiki. "DAL-e Delivery." 版本 228ac790, 2026-11-29. https://mimirwiki.com/zh/wiki/dal-e-delivery
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dal-e-delivery](https://mimirwiki.com/zh/wiki/dal-e-delivery)

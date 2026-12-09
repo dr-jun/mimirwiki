@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/fifa-u17-world-cup](https://mimirwiki.com/wiki/fifa-u17-world-cup)
+
 # FIFA U-17 World Cup
 
 > The FIFA U-17 World Cup is FIFA's annual international football tournament for men's under-17 national teams, played in an expanded 48-team, 104-match format. Hosted in Qatar from November 19 to December 13, 2026, the tournament divides teams into 12 groups of four, advancing the top two per group plus the eight best third-placed teams to the Round of 32 confirmed on November 27.
@@ -118,3 +120,6 @@ No. In the knockout rounds, matches level after 90 minutes go straight to a pena
 ## Cite this page
 
 Mimirwiki. "FIFA U-17 World Cup." Version da2e854e, 2026-11-28. https://mimirwiki.com/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/wiki/fifa-u17-world-cup](https://mimirwiki.com/wiki/fifa-u17-world-cup)

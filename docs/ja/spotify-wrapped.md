@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spotify-wrapped
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/spotify-wrapped](https://mimirwiki.com/ja/wiki/spotify-wrapped)
+
 # Spotify まとめ (Spotify Wrapped)
 
 > Spotify Wrappedは毎年年末に、アプリ内のインタラクティブなストーリー振り返り、パーソナライズされたプレイリスト「Your Top Songs」、およびプラットフォーム全体のグローバルランキングを提供する。Spotifyは2026年11月5日に事前準備ガイド、11月30日に予告を公開した後、2026年12月2日までに2026年版Wrappedの製品ページとサポートページを公開し、2026年版の集計対象期間が2026年1月1日から11月15日までであることを明記した。個人向けまとめは単一アカウントの再生履歴（テイストプロフィールから除外された楽曲を除く）を集計する一方、グローバルランキングはプラットフォーム全体の利用動向を測定している。
@@ -125,3 +127,6 @@ Spotifyサポートの2026年版FAQによると、2026年版Wrappedは2026年1�
 ## このページを引用する
 
 Mimirwiki. "Spotify まとめ (Spotify Wrapped)." 版 bce71e6c, 2026-12-02. https://mimirwiki.com/ja/wiki/spotify-wrapped
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/spotify-wrapped](https://mimirwiki.com/ja/wiki/spotify-wrapped)

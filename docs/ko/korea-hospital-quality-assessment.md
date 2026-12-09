@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ko/wiki/korea-hospital-quality-assessment)
+
 # 한국 의료질평가
 
 > 한국 의료질평가는 보건복지부가 병원의 의료 질과 역할을 6개 영역으로 평가해 건강보험 의료질평가지원금을 산정하는 제도이다. 2026년 12월 3일 13년 만의 전면 개편안이 의결되어 2028년도 평가부터 상급종합병원(57개 지표)과 종합병원(60개 지표)을 분리 평가하고 절대평가 전환과 중증·지역 거점 기능 강화를 추진한다.
@@ -132,3 +134,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 의료질평가." 버전 a7cb9ca5, 2026-12-03. https://mimirwiki.com/ko/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/ko/wiki/korea-hospital-quality-assessment)

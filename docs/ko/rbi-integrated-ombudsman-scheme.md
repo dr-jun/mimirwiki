@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ko/wiki/rbi-integrated-ombudsman-scheme)
+
 # 인도중앙은행 통합 옴부즈맨 제도
 
 > 인도중앙은행 통합 옴부즈맨 제도(RB-IOS)는 '하나의 국가, 하나의 옴부즈맨(One Nation One Ombudsman)' 원칙 아래 은행, 지정 비은행금융회사(NBFC), 비은행 선불지급수단(PPI) 발행사, 신용정보회사(CIC) 고객의 민원을 무료로 처리하는 제도이다. 2026년 7월 1일 RB-IOS 2026이 시행되어 2021년 제도를 대체했다. 인도중앙은행은 2026년 12월 2일 2021년 제도 운영 실적을 집계한 2025~26년 연차보고서를 공개했다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "인도중앙은행 통합 옴부즈맨 제도." 버전 109938f0, 2026-12-05. https://mimirwiki.com/ko/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ko/wiki/rbi-integrated-ombudsman-scheme)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/environmental-lead-monitoring](https://mimirwiki.com/zh/wiki/environmental-lead-monitoring)
+
 # 环境铅监测
 
 > 环境铅监测通过连续监测仪和实验室样本，测定空气、土壤、灰尘和水体中的铅浓度，以追踪外部污染并为公共卫生行动提供依据。在美国，EPA的空气标准规定铅的3个月平均限值为每立方米0.15微克；美国疾病控制与预防中心（CDC）则在个体临床血液检测中采用每分升3.5微克的血铅参考值（Blood Lead Reference Value）。
@@ -123,3 +125,6 @@ CDC采用每分升3.5微克的血铅参考值（BLRV）来识别需要后续处�
 ## 引用本页
 
 Mimirwiki. "环境铅监测." 版本 ac1ae971, 2026-11-26. https://mimirwiki.com/zh/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/environmental-lead-monitoring](https://mimirwiki.com/zh/wiki/environmental-lead-monitoring)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/noreaster](https://mimirwiki.com/de/wiki/noreaster)
+
 # Nor'easter
 
 > Ein Nor'easter ist eine großräumige außertropische Küstenzyklone an der US-Ostküste, benannt nach ihren gegen den Uhrzeigersinn drehenden, kräftigen Nordostwinden. Am häufigsten zwischen September und April, kann ein einzelner Nor'easter gleichzeitig starken Küstenregen, Schneefall im Landesinneren, schädliche Winde und Küstenüberflutungen bringen, wie die von der NOAA im November 2026 prognostizierte Küstensturmlage in der Thanksgiving-Woche zeigt.
@@ -115,3 +117,6 @@ Am 24. November 2026 warnte die NOAA vor heftigen Küstenstürmen mit Regen und 
 ## Diese Seite zitieren
 
 Mimirwiki. "Nor'easter." Version 1b5336c0, 2026-11-28. https://mimirwiki.com/de/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/noreaster](https://mimirwiki.com/de/wiki/noreaster)

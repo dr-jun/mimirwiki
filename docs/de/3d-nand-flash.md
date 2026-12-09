@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/3d-nand-flash](https://mimirwiki.com/de/wiki/3d-nand-flash)
+
 # 3D-NAND-Flash
 
 > 3D-NAND-Flash ist eine nichtflüchtige Speichertechnologie, die Flash-Zellen vertikal stapelt und so die Speicherdichte pro Flächeneinheit erhöht. Zu den kommerziellen Produkten zählen die QLC-Client-SSDs von SK hynix mit 321 Schichten und 1 oder 2 TB. Das Vorabprogramm der ISSCC 2027 führt Forschungsbeiträge von SK hynix zu 375 Schichten, von Samsung zu 5XX Schichten und von Solidigm zu PLC mit 240 Schichten auf.
@@ -122,3 +124,6 @@ Beim SLC-Caching arbeitet ein Teil des NAND-Flash-Speichers, dessen Zellen mehre
 ## Diese Seite zitieren
 
 Mimirwiki. "3D-NAND-Flash." Version 8ad4020a, 2026-11-30. https://mimirwiki.com/de/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/3d-nand-flash](https://mimirwiki.com/de/wiki/3d-nand-flash)

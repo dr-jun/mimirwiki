@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/trump-accounts](https://mimirwiki.com/ja/wiki/trump-accounts)
+
 # トランプ・アカウント
 
 > トランプ・アカウントは、有効なSSNを持つ18歳未満の米国児童を対象とした税制優遇型の従来型IRAである。成長期間（18歳になる年の前年12月31日まで）中、資金は低手数料の米国株式インデックスファンドまたはETFのみで運用する必要があり、年間の民間拠出上限は5,000ドルで、引き出しは原則制限される。2025年から2028年生まれの米国籍児童は、Form 4547を通じて1回限り1,000ドルの連邦試験拠出金も選択できる。
@@ -133,3 +135,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "トランプ・アカウント." 版 d3a3db06, 2026-12-01. https://mimirwiki.com/ja/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/trump-accounts](https://mimirwiki.com/ja/wiki/trump-accounts)

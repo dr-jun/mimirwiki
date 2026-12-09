@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/arsenal-fc](https://mimirwiki.com/zh/wiki/arsenal-fc)
+
 # 阿森纳足球俱乐部 (Arsenal FC)
 
 > 阿森纳足球俱乐部是一家位于伦敦北部的足球俱乐部，主场为酋长球场，主帅为米克尔·阿尔特塔。截至2026-11-25，阿森纳以28分（11场）位列2026-27赛季英超第一，并在2026-11-24与多特蒙德1-1战平后，在欧冠联赛阶段保持不败。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "阿森纳足球俱乐部 (Arsenal FC)." 版本 f08183dd, 2026-11-25. https://mimirwiki.com/zh/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/arsenal-fc](https://mimirwiki.com/zh/wiki/arsenal-fc)

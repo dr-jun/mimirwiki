@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/legged-robots](https://mimirwiki.com/it/wiki/legged-robots)
+
 # Robot dotati di gambe
 
 > I robot dotati di gambe sono robot mobili che si muovono tramite gambe articolate, inclusi umanoidi bipedi, quadrupedi e ibridi ruote-gambe. Il 30 novembre 2026, MOFCOM e Dogane cinesi hanno emanato l'Avviso n. 63 (in vigore dal 29 dicembre 2026) imponendo controlli all'esportazione a duplice uso su robot a gambe e ruote-gambe ad alte prestazioni (2B905.a), giunti integrati ad alta coppia (2B905.b) e software e tecnologie specializzati (2D905, 2E905), escludendo da 2B905.a i robot a una o due gambe non riconfigurabili.
@@ -118,3 +120,6 @@ Emanato il 30 novembre 2026 dal Ministero del Commercio e dall'Amministrazione G
 ## Cita questa pagina
 
 Mimirwiki. "Robot dotati di gambe." Versione 215506d2, 2026-12-01. https://mimirwiki.com/it/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/legged-robots](https://mimirwiki.com/it/wiki/legged-robots)

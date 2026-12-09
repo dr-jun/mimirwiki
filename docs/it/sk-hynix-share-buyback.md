@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/sk-hynix-share-buyback](https://mimirwiki.com/it/wiki/sk-hynix-share-buyback)
+
 # Programma di riacquisto di azioni proprie di SK hynix
 
 > Nell’agosto 2026 SK hynix ha approvato un riacquisto di azioni proprie da 40.000 miliardi di won sudcoreani (KRW), con annullamento integrale, la maggiore operazione di questo tipo nella storia delle società quotate sudcoreane. Ha inoltre innalzato l’obiettivo di remunerazione degli azionisti per il 2025-2027 a oltre il 50% del FCF cumulato. Il 28 ottobre 2026 la società ha comunicato di aver completato il riacquisto e ne ha deliberato un altro da 20.000 miliardi di KRW, metà destinati all’annullamento e metà alla remunerazione dei dipendenti. Il 27 novembre Yonhap News ha riferito che il limite giornaliero degli ordini di acquisto era raddoppiato, da circa 350.000 a 700.000 azioni.
@@ -120,3 +122,6 @@ No. Tutte le azioni oggetto del riacquisto da 40.000 miliardi di KRW deliberato 
 ## Cita questa pagina
 
 Mimirwiki. "Programma di riacquisto di azioni proprie di SK hynix." Versione c8dcd1a6, 2026-11-29. https://mimirwiki.com/it/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/sk-hynix-share-buyback](https://mimirwiki.com/it/wiki/sk-hynix-share-buyback)

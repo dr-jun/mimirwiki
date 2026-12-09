@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/college-football-playoff
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/college-football-playoff](https://mimirwiki.com/ru/wiki/college-football-playoff)
+
 # Плей-офф колледж-футбола (CFP)
 
 > В сезоне 2026-27 Плей-офф колледж-футбола проводится по сетке из 12 команд и завершится национальным чемпионатом 25 января 2027 года в Лас-Вегасе. Перед окончательным отбором публикуются еженедельные рейтинги в ноябре. 9 ноября 2026 года Комитет по управлению CFP единогласно одобрил расширение плей-офф до 24 команд начиная с сезона 2027-28. Права на трансляцию всех 23 игр до сезона 2031-32 включительно переданы ESPN по эксклюзивному соглашению.
@@ -127,3 +129,6 @@ CFP также заявил, что ни одна игра плей-офф не 
 ## Цитировать эту страницу
 
 Mimirwiki. "Плей-офф колледж-футбола (CFP)." Версия a6b5feb0, 2026-11-29. https://mimirwiki.com/ru/wiki/college-football-playoff
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/college-football-playoff](https://mimirwiki.com/ru/wiki/college-football-playoff)

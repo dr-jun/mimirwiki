@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates)
+
 # 일본 분기 GDP 속보
 
 > 일본 분기 GDP 속보는 일본 내각부 ESRI가 매 분기 1차 속보와 2차 속보로 나누어 오전 8시 50분(JST)에 발표하는 공식 국민경제계산 통계이다. 2020년 연쇄가격 기준 실질 GDP와 명목 GDP의 계절조정 전기비·연율 환산 성장률 및 수요 항목별 기여도를 제공한다.
@@ -130,3 +132,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "일본 분기 GDP 속보." 버전 83c75eab, 2026-12-07. https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates)

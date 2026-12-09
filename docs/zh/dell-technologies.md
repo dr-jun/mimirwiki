@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dell-technologies](https://mimirwiki.com/zh/wiki/dell-technologies)
+
 # 戴尔科技
 
 > 戴尔科技于2026年11月24日公布2027财年第三季度（Q3 FY27）营收创纪录，达549亿美元（同比增长103%）。其中，基础设施解决方案集团营收为420亿美元（同比增长198%），AI服务器销售额为220亿美元（同比增长291%）。公司同时将2027财年全年营收指引上调至2020亿美元（同比增长78%），AI积压订单为1323亿美元。
@@ -111,3 +113,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "戴尔科技." 版本 7c248234, 2026-11-26. https://mimirwiki.com/zh/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dell-technologies](https://mimirwiki.com/zh/wiki/dell-technologies)

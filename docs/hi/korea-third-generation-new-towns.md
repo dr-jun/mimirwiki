@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-third-generation-new-towns](https://mimirwiki.com/hi/wiki/korea-third-generation-new-towns)
+
 # दक्षिण कोरिया के तीसरी पीढ़ी के नए नगर
 
 > दक्षिण कोरिया के तीसरी पीढ़ी के नए नगर सियोल महानगरीय क्षेत्र के सार्वजनिक आवास क्षेत्र हैं, जिन्हें MOLIT और LH सार्वजनिक आवास संबंधी विशेष अधिनियम के तहत विकसित करते हैं। प्रमुख क्षेत्र नामयांगजू वांगसुक, नामयांगजू वांगसुक 2, हानाम ग्योसान, इंचॉन ग्येयांग, गोयांग चांगनुंग और बुचॉन डेजांग हैं। संभावित खरीदारों को समग्र आपूर्ति योजनाओं, ब्लॉकवार आवेदन सूचनाओं और प्रवेश की समय-सारिणी के बीच अंतर समझना होता है।
@@ -124,3 +126,6 @@ LH Apply Plus पर उपलब्ध क्षेत्रीय आपूर
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया के तीसरी पीढ़ी के नए नगर." संस्करण 3d4fc5ea, 2026-12-03. https://mimirwiki.com/hi/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-third-generation-new-towns](https://mimirwiki.com/hi/wiki/korea-third-generation-new-towns)

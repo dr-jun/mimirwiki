@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/it/wiki/fcc-broadcast-license-renewal)
+
 # Rinnovo delle licenze radiotelevisive della FCC
 
 > Il rinnovo delle licenze radiotelevisive è la procedura statunitense prevista dal 47 U.S.C. 307 e 309(k) per prorogare fino a otto anni le licenze delle emittenti radiofoniche e televisive. La FCC deve concederlo se l'emittente ha operato nell'interesse pubblico senza gravi violazioni di legge o condotte abusive sistematiche. Il 25 novembre 2026 una giudice federale ha bloccato in via cautelare l'esame anticipato del rinnovo delle licenze di otto emittenti ABC.
@@ -123,3 +125,6 @@ La giudice distrettuale federale Loren AliKhan ha respinto l'istanza della FCC d
 ## Cita questa pagina
 
 Mimirwiki. "Rinnovo delle licenze radiotelevisive della FCC." Versione b8dbe666, 2026-12-03. https://mimirwiki.com/it/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/it/wiki/fcc-broadcast-license-renewal)

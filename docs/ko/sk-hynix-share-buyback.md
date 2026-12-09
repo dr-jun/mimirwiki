@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ko/wiki/sk-hynix-share-buyback)
+
 # SK하이닉스 자기주식 매입 프로그램
 
 > SK하이닉스는 2026년 8월 19일 국내 상장사 최대 규모인 40조 원 자사주 매입·전량 소각을 결의하고 2025~2027년 주주환원 목표를 누적 FCF의 50% 이상으로 상향했다. 10월 28일 40조 원 매입 완료와 함께 20조 원 신규 매입(소각 10조 원·임직원 보상 10조 원)을 추가 결의했고, 연합뉴스에 따르면 11월 27일 하루 매수 주문 수량을 약 35만 주에서 약 70만 주로 확대 공시했다.
@@ -120,3 +122,6 @@ SK하이닉스 자기주식 매입 프로그램(SK hynix Share Repurchase Progra
 ## 이 문서 인용하기
 
 Mimirwiki. "SK하이닉스 자기주식 매입 프로그램." 버전 07c2e5a1, 2026-11-29. https://mimirwiki.com/ko/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ko/wiki/sk-hynix-share-buyback)

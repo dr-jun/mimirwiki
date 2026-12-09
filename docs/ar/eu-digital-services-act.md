@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-digital-services-act](https://mimirwiki.com/ar/wiki/eu-digital-services-act)
+
 # قانون الخدمات الرقمية للاتحاد الأوروبي
 
 > قانون الخدمات الرقمية (DSA) لائحة أوروبية تفرض على الوسطاء عبر الإنترنت والمنصات الكبرى التزامات بالشفافية والإبلاغ وإدارة المخاطر النظامية، وتجيز فرض غرامات تصل إلى 6% من رقم الأعمال السنوي العالمي عند ثبوت المخالفة. وفي 3 ديسمبر 2026، خلصت المفوضية الأوروبية مبدئياً إلى أن ميتا خالفت القانون في ما يتعلق بالإعلانات الاحتيالية على فيسبوك وإنستغرام.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "قانون الخدمات الرقمية للاتحاد الأوروبي." الإصدار ab1bf8f4, 2026-12-04. https://mimirwiki.com/ar/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-digital-services-act](https://mimirwiki.com/ar/wiki/eu-digital-services-act)

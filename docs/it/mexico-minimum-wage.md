@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/mexico-minimum-wage](https://mimirwiki.com/it/wiki/mexico-minimum-wage)
+
 # Salario minimo in Messico
 
 > In Messico la commissione tripartita CONASAMI fissa il salario minimo legale su base giornaliera per due aree, la zona generale e la zona franca della frontiera settentrionale (ZLFN), e stabilisce anche gli importi per le singole professioni. Il 7 dicembre 2026 il governo federale ha annunciato gli aumenti approvati all'unanimità, con decorrenza dal 1º gennaio 2027: +10,5% nella zona generale (da 315,04 a 348,12 pesos al giorno, pari a 10.588,65 pesos al mese) e +5% nella ZLFN (da 440,87 a 462,91 pesos al giorno, pari a 14.080,18 pesos al mese).
@@ -130,3 +132,6 @@ Ai sensi dell'articolo 90 della Legge federale sul lavoro, i salari minimi in Me
 ## Cita questa pagina
 
 Mimirwiki. "Salario minimo in Messico." Versione 050f7e49, 2026-12-08. https://mimirwiki.com/it/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/mexico-minimum-wage](https://mimirwiki.com/it/wiki/mexico-minimum-wage)

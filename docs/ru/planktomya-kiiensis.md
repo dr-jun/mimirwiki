@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/planktomya-kiiensis](https://mimirwiki.com/ru/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis
 
 > Planktomya kiiensis (Киино-кохадзэгай) - мелкий комменсальный двустворчатый моллюск, обнаруженный на приливных отмелях полуострова Кии в Японии и формально описанный исследователями Киотского университета в 2026 году. Анализ митохондриальной ДНК (COI) и ядерной ДНК (ITS), морфологии раковины и определения хозяина (морского червя-арахиса) позволил выделить его как самостоятельный криптический вид из комплекса Planktomya amamiensis.
@@ -116,3 +118,6 @@ Planktomya kiiensis обитает на песчано-илистых отмел
 ## Цитировать эту страницу
 
 Mimirwiki. "Planktomya kiiensis." Версия 05e3152e, 2026-11-28. https://mimirwiki.com/ru/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/planktomya-kiiensis](https://mimirwiki.com/ru/wiki/planktomya-kiiensis)

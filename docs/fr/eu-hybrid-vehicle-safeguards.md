@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/fr/wiki/eu-hybrid-vehicle-safeguards)
+
 # Mesures de sauvegarde de l'UE applicables aux véhicules hybrides (EU Hybrid Vehicle Safeguards)
 
 > Les mesures de sauvegarde de l'UE applicables aux véhicules hybrides sont des contingents d'importation provisoires de l'Union européenne, applicables à partir du 1er décembre 2026, pour les voitures particulières neuves hybrides (HEV, y compris les hybrides légers) et hybrides rechargeables (PHEV), quelle que soit leur origine. La Chine reçoit un contingent de 191 780 véhicules jusqu'au 18 juin 2027 (350 000 par an en rythme annualisé), et les importations au-delà des contingents attribués sont interdites pendant que la Commission achève son enquête.
@@ -118,3 +120,6 @@ La Chine se voit attribuer 191 780 véhicules pour la période provisoire du 1er
 ## Citer cette page
 
 Mimirwiki. "Mesures de sauvegarde de l'UE applicables aux véhicules hybrides (EU Hybrid Vehicle Safeguards)." Version 67840164, 2026-11-27. https://mimirwiki.com/fr/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/fr/wiki/eu-hybrid-vehicle-safeguards)

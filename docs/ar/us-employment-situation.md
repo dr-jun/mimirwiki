@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-employment-situation](https://mimirwiki.com/ar/wiki/us-employment-situation)
+
 # حالة التوظيف في الولايات المتحدة
 
 > تقرير حالة التوظيف في الولايات المتحدة نشرة شهرية يصدرها مكتب إحصاءات العمل الأمريكي، وتستند إلى مسحين منفصلين للأسر والمنشآت لتغطية الوظائف غير الزراعية ومعدل البطالة وساعات العمل والأجور. وفي تقرير نوفمبر 2026، الصادر في 4 ديسمبر 2026، انخفض عدد الوظائف غير الزراعية بمقدار 6,000 وظيفة، وبلغ معدل البطالة 4.0%.
@@ -132,3 +134,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "حالة التوظيف في الولايات المتحدة." الإصدار 4720de58, 2026-12-04. https://mimirwiki.com/ar/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-employment-situation](https://mimirwiki.com/ar/wiki/us-employment-situation)

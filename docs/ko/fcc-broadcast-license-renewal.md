@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ko/wiki/fcc-broadcast-license-renewal)
+
 # 미국 방송국 면허 갱신
 
 > 미국 방송국 면허 갱신은 미국 연방법전 47 U.S.C. 307 및 309(k)에 따라 연방통신위원회(FCC)가 라디오·텔레비전 방송국의 면허를 최대 8년 단위로 연장 심사하는 절차이다. 직전 기간 공익 기준을 충족하고 중대한 위반이나 남용 양상이 없으면 갱신이 승인된다. 2026년 11월 25일 연방지방법원은 ABC 방송국 8곳에 대한 FCC의 조기 갱신 심사를 예비금지명령으로 중단시켰다.
@@ -123,3 +125,6 @@ FCC 미디어국은 공고 DA 26-541에서 조사 수행에 필수적이라고 �
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 방송국 면허 갱신." 버전 f8b07746, 2026-12-03. https://mimirwiki.com/ko/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/ko/wiki/fcc-broadcast-license-renewal)

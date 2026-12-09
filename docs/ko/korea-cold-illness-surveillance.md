@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ko/wiki/korea-cold-illness-surveillance)
+
 # 한랭질환 응급실감시체계
 
 > 한랭질환 응급실감시체계는 질병관리청이 매년 12월 1일~2월 28일 전국 500여 응급실과 연계해 저체온증·동상·동창 환자 및 추정 사망자를 매일 공개하는 감시 체계이다. 직전 2025~2026절기에는 364명(추정 사망 14명)이 신고되어 저체온증 79.7%, 65세 이상 57.4%를 기록했으며 2026년 12월 1일 새 절기 운영을 시작했다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한랭질환 응급실감시체계." 버전 efbb590b, 2026-12-01. https://mimirwiki.com/ko/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ko/wiki/korea-cold-illness-surveillance)

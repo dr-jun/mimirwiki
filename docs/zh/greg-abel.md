@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/greg-abel](https://mimirwiki.com/zh/wiki/greg-abel)
+
 # 格雷格·阿贝尔
 
 > 格雷格·阿贝尔（Gregory E. Abel）于2026年1月1日接替沃伦·E·巴菲特，出任伯克希尔·哈撒韦公司首席执行官。他自2018年起担任公司董事，曾任伯克希尔·哈撒韦能源公司首席执行官。2026年9月公司治理交接完成后，阿贝尔负责公司运营和重大资本配置，霍华德·G·巴菲特担任非执行董事长。
@@ -134,3 +136,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "格雷格·阿贝尔." 版本 0f931fd3, 2026-12-03. https://mimirwiki.com/zh/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/greg-abel](https://mimirwiki.com/zh/wiki/greg-abel)

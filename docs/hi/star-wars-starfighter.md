@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/star-wars-starfighter
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/star-wars-starfighter](https://mimirwiki.com/hi/wiki/star-wars-starfighter)
+
 # स्टार वार्स: स्टारफाइटर
 
 > स्टार वार्स: स्टारफाइटर शॉन लेवी के निर्देशन, जोनाथन ट्रॉपर की पटकथा और केड ऑबेरॉन के रूप में रायन गोसलिंग के अभिनय वाली लुकासफिल्म की एक स्वतंत्र सिनेमाई फिल्म है। 'स्टार वार्स: द राइज़ ऑफ स्काईवॉकर' के लगभग पांच साल बाद की पृष्ठभूमि पर आधारित इस फिल्म का निर्माण अगस्त 2025 में यू.के. में शुरू हुआ, इसका पहला टीज़र ट्रेलर और पोस्टर 30 नवंबर 2026 को जारी हुआ, और यह 28 मई 2027 को सिनेमाघरों और IMAX 70mm में रिलीज होने वाली है।
@@ -123,3 +125,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "स्टार वार्स: स्टारफाइटर." संस्करण 3c063020, 2026-12-01. https://mimirwiki.com/hi/wiki/star-wars-starfighter
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/star-wars-starfighter](https://mimirwiki.com/hi/wiki/star-wars-starfighter)

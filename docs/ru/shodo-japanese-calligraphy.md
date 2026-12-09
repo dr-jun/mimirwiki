@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ru/wiki/shodo-japanese-calligraphy)
+
 # Сёдо (японская каллиграфия)
 
 > Сёдо представляет собой традиционное японское искусство письма кандзи и каной на бумаге с помощью кистей, туши и тушечниц, а также общественную практику, включающую резьбу печатей (тэнкоку). Сёдо входит в повседневную и обрядовую жизнь Японии, в том числе в новогодний обычай какидзомэ, написание писем и ведение гостевых книг. 1 декабря 2026 года «Сёдо, каллиграфия в Японии» (№ 02263) официально стало 24-м японским элементом в Репрезентативном списке нематериального культурного наследия человечества ЮНЕСКО.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Сёдо (японская каллиграфия)." Версия 8d7a06d5, 2026-12-05. https://mimirwiki.com/ru/wiki/shodo-japanese-calligraphy
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/ru/wiki/shodo-japanese-calligraphy)

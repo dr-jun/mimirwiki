@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-harness
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/deepseek-harness](https://mimirwiki.com/ru/wiki/deepseek-harness)
+
 # DeepSeek Harness
 
 > DeepSeek Harness (dsh) представляет собой предварительную версию открытой среды выполнения ИИ-агентов от DeepSeek AI с архитектурой плагинов на базе Cordis. В выпуске dsh-v0.2.3-alpha.3 от 28 ноября 2026 года появились экспериментальные пакеты для обмена сообщениями через Feishu/Lark и QQ (@deepseek-ai/dsh-im и @deepseek-ai/dsh-im-bundle), управление коннекторами MCP и голосовые плагины.
@@ -117,3 +119,6 @@ DeepSeek Harness (`dsh`) представляет собой среду выпо
 ## Цитировать эту страницу
 
 Mimirwiki. "DeepSeek Harness." Версия b91ccd9b, 2026-11-30. https://mimirwiki.com/ru/wiki/deepseek-harness
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/deepseek-harness](https://mimirwiki.com/ru/wiki/deepseek-harness)

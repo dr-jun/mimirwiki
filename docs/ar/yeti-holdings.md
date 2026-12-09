@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/yeti-holdings](https://mimirwiki.com/ar/wiki/yeti-holdings)
+
 # ييتي هولدينغز (YETI Holdings)
 
 > ييتي هولدينغز شركة أمريكية لمنتجات الهواء الطلق تبيع صناديق التبريد المعزولة والحقائب وأدوات الشرب. في الربع الثالث المنتهي في 3 أكتوبر 2026، سجلت الشركة صافي مبيعات بلغ 509.4 مليون دولار (بزيادة 4% على أساس سنوي، مدفوعة بنمو 8% في أدوات الشرب)، وربحية معدلة للسهم بلغت 0.91 دولار (بزيادة 49%)، مع تحديث توقعات نمو المبيعات المعدلة للعام 2026 إلى نحو 6%، إلى جانب تخفيضات الجمعة السوداء في نوفمبر.
@@ -121,3 +123,6 @@ YETI Holdings شركة أمريكية لمنتجات المستهلك في ال�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ييتي هولدينغز (YETI Holdings)." الإصدار 67836201, 2026-11-28. https://mimirwiki.com/ar/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/yeti-holdings](https://mimirwiki.com/ar/wiki/yeti-holdings)

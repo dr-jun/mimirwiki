@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/step-5](https://mimirwiki.com/zh/wiki/step-5)
+
 # Step 5
 
 > Step 5 是阶跃星辰面向编程、智能体工作流和长上下文分析的旗舰多模态推理模型。其 API 模型 ID 为 `step-5`，支持 100 万 token 的上下文窗口、最多 64K token 的输出，以及文本、图像和视频输入。每 100 万 token 的输入费用为 1.00 美元（缓存命中时为 0.10 美元），输出费用为 2.70 美元。在 Artificial Analysis 评测中，正式版的智能指数和输出速度分别为 40 分和 112 token/秒，预览版分别为 29 分和 78 token/秒。
@@ -122,3 +124,6 @@ API 上线与公开发布模型权重是两个独立事项。截至 2026 年 12 
 ## 引用本页
 
 Mimirwiki. "Step 5." 版本 2bd7f9a0, 2026-12-03. https://mimirwiki.com/zh/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/step-5](https://mimirwiki.com/zh/wiki/step-5)

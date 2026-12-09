@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/norovirus](https://mimirwiki.com/pt/wiki/norovirus)
+
 # Norovírus
 
 > O norovírus é um vírus altamente contagioso que causa gastroenterite aguda com vômitos e diarreia. No Programa de Saneamento de Embarcações (VSP) do CDC dos EUA, os navios de cruzeiro registram casos de doenças gastrointestinais, e surtos com 3% de casos acionam avisos públicos e investigações. Em 24 de novembro de 2026, o CDC atualizou um surto no Caribbean Princess para 233 passageiros doentes (7,9%) e 35 tripulantes (3,1%).
@@ -118,3 +120,6 @@ O CDC recomenda lavar bem as mãos com sabão e água, desinfetar superfícies c
 ## Citar esta página
 
 Mimirwiki. "Norovírus." Versão 70c04926, 2026-11-28. https://mimirwiki.com/pt/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/norovirus](https://mimirwiki.com/pt/wiki/norovirus)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/luhn-algorithm](https://mimirwiki.com/ar/wiki/luhn-algorithm)
+
 # خوارزمية لون
 
 > ابتكر خوارزمية لون هانس بيتر لون، الباحث في آي بي إم (IBM)، وأودع طلب براءتها الأمريكية US2950048A في 20 يوليو 1954، ومُنحت في 23 أغسطس 1960. تضاعف الخوارزمية الأرقام بالتناوب من اليمين، وتجمع الخانات الناتجة كلًّا على حدة، وتتحقق من قابلية المجموع للقسمة على 10. وتُستخدم لكشف أخطاء الإدخال في أرقام الحسابات الأساسية لبطاقات الدفع (PAN)، ومعرّفات الأجهزة المحمولة (IMEI)، والمعرّفات الوطنية لمقدمي الرعاية الصحية في الولايات المتحدة (NPI). ويقتصر التحقق على صحة الصيغة.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "خوارزمية لون." الإصدار d44f07dd, 2026-12-04. https://mimirwiki.com/ar/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/luhn-algorithm](https://mimirwiki.com/ar/wiki/luhn-algorithm)

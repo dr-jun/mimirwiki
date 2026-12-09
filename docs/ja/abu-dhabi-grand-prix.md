@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ja/wiki/abu-dhabi-grand-prix)
+
 # アブダビグランプリ
 
 > アブダビグランプリは、アラブ首長国連邦のアブダビにあるヤス島のヤス・マリーナ・サーキットで開催されるF1世界選手権のレースである。初開催は2009年シーズンの最終戦で、レースは1周5.281 kmのコースを58周し、総距離は306.188 km。2026年のF1エティハド航空アブダビグランプリは12月4日から6日まで開催され、5日に予選、6日に58周の決勝が行われる。
@@ -113,3 +115,6 @@ F1とFIAが公表した2026年F1エティハド航空アブダビグランプリ
 ## このページを引用する
 
 Mimirwiki. "アブダビグランプリ." 版 b892e71b, 2026-12-05. https://mimirwiki.com/ja/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ja/wiki/abu-dhabi-grand-prix)

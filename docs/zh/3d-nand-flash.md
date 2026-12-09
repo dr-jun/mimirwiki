@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/3d-nand-flash](https://mimirwiki.com/zh/wiki/3d-nand-flash)
+
 # 3D NAND 闪存
 
 > 3D NAND 闪存通过垂直堆叠存储单元提高单位面积的存储密度，断电后仍可保留数据。SK 海力士 321 层 QLC 客户端 SSD（1 TB 和 2 TB）已商业供货。ISSCC 2027 预告议程列出的研究论文涉及 SK 海力士的 375 层器件、三星的 5XX 层器件和 Solidigm 的 240 层 PLC 器件。
@@ -122,3 +124,6 @@ SLC 缓存将采用多比特 NAND 闪存的固态硬盘中的一部分存储单�
 ## 引用本页
 
 Mimirwiki. "3D NAND 闪存." 版本 e47bd123, 2026-11-30. https://mimirwiki.com/zh/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/3d-nand-flash](https://mimirwiki.com/zh/wiki/3d-nand-flash)

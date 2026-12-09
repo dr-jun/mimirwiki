@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-government-rd-budget](https://mimirwiki.com/wiki/korea-government-rd-budget)
+
 # South Korea government R&D budget
 
 > The South Korea government R&D budget is the annual national funding plan for public research and development across government ministries. On December 2, 2026, the National Assembly approved 39.4 trillion won for 2027 (33.7 trillion won for major R&D and 5.7 trillion won for general R&D), an 11.0% increase over 2026. It is separate from the Ministry of Science and ICT's own 29.73 trillion won departmental budget.
@@ -124,3 +126,6 @@ The Deliberation Committee of the Presidential Advisory Council on Science and T
 ## Cite this page
 
 Mimirwiki. "South Korea government R&D budget." Version f3c1ff16, 2026-12-03. https://mimirwiki.com/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-government-rd-budget](https://mimirwiki.com/wiki/korea-government-rd-budget)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos)
+
 # بابلو هيرنانديز دي كوس
 
 > بابلو هيرنانديز دي كوس مصرفي مركزي إسباني، ومدير عام بنك التسويات الدولية منذ يوليو 2025، وكان محافظ بنك إسبانيا (2018 إلى 2024). وفي 26 نوفمبر 2026، وافقت دول منطقة اليورو على التوصية به ليكون الرئيس القادم للبنك المركزي الأوروبي خلفاً لكريستين لاغارد.
@@ -122,3 +124,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بابلو هيرنانديز دي كوس." الإصدار 7b5e9e12, 2026-11-27. https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos)

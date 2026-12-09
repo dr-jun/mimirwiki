@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume)
+
 # مؤشر حجم تجارة التجزئة في منطقة اليورو
 
 > يقيس مؤشر يوروستات شهريًا الحجم الحقيقي لمبيعات التجزئة في منطقة اليورو والاتحاد الأوروبي بعد استبعاد أثر تغير الأسعار. ووفقًا للتقديرات الأولية المنشورة في 4 ديسمبر 2026، ارتفع حجم التجزئة في أكتوبر 2026 بنسبة 0.4% شهريًا بعد التعديل الموسمي و0.1% سنويًا في منطقة اليورو، مقابل 0.3% و0.7% على التوالي في الاتحاد الأوروبي.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤشر حجم تجارة التجزئة في منطقة اليورو." الإصدار b0753735, 2026-12-04. https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume)

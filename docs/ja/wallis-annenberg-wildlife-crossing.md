@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ja/wiki/wallis-annenberg-wildlife-crossing)
+
 # ウォリス・アネンバーグ野生動物横断橋
 
 > ウォリス・アネンバーグ野生動物横断橋は、カリフォルニア州ロサンゼルス郡のリバティ・キャニオンで米国国道101号の10車線をまたぎ、サンタモニカ山地とシミ・ヒルズを再びつなぐ。カリフォルニア州運輸局（Caltrans）が参画する官民連携事業で整備され、2026年12月2日にテープカット式典をもって正式に開通した。米国国立公園局（NPS）が遠隔カメラを用いた調査を主導し、種ごとの横断状況と生息地の連結性を評価している。
@@ -114,3 +116,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ウォリス・アネンバーグ野生動物横断橋." 版 aea4d38b, 2026-12-05. https://mimirwiki.com/ja/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/ja/wiki/wallis-annenberg-wildlife-crossing)

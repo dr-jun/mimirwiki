@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-deforestation-regulation](https://mimirwiki.com/wiki/eu-deforestation-regulation)
+
 # EU Deforestation Regulation
 
 > The EU Deforestation Regulation (EUDR, Regulation (EU) 2023/1115) mandates that cattle, cocoa, coffee, oil palm, soya, wood, rubber, and listed derived products traded in the EU be deforestation-free after December 31, 2020, legally produced, and filed in the TRACES Information System. It applies from December 30, 2026 for medium and large operators and June 30, 2027 for other micro and small operators.
@@ -128,3 +130,6 @@ While keeping all seven core commodities, the Delegated Act removed certain deri
 ## Cite this page
 
 Mimirwiki. "EU Deforestation Regulation." Version f488309c, 2026-11-30. https://mimirwiki.com/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-deforestation-regulation](https://mimirwiki.com/wiki/eu-deforestation-regulation)

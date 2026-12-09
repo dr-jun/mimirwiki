@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/java4shell](https://mimirwiki.com/ko/wiki/java4shell)
+
 # 자바포셸 (Java4Shell, CVE-2026-114938)
 
 > 오라클(Oracle)의 2026년 11월 긴급 보안 패치(CSPU) 권고문에 보안 기업 Calif.io의 연구원 꽝 루옹(Quang Luong, 인간과 AI 에이전트를 결합한 '켄타우로스 해킹' 기법으로 취약점 분석)과 앨버트 양(Albert Yang)이 공동 제보자로 등재되었으며, CVSS v4.0 9.2점(Critical) 및 CVSS v3.1 8.1점(High)이 부여되었다. C2 JIT의 AVX-512 Base64 디코딩 루틴이 64바이트 SIMD 블록을 처리한 뒤 예상치 못한 '=' 패딩 바이트를 만났을 때 잔여 출력 길이 계산이 -1로 언더플로(underflow)되면서 evmovdqub(VMOVDQU8) 명령어의 64비트 쓰기 마스크가 모두 1(0xFFFFFFFFFFFFFFFF)로 설정되어 50바이트 버퍼의 오프셋 48부터 64바이트를 기록(배열 끝을 넘어 62바이트 힙 오버플로)하는 원리이다. 인텔 아이스레이크(Ice Lake) 이상 및 AMD 젠 4(Zen 4) 이상 CPU에서 구동되는 OpenJDK·Oracle JDK 17.0.6+, 21, 25, 27에 영향을 미치며, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3 버전에서 패치되었다.
@@ -134,3 +136,6 @@ JVM 시작 옵션에 '-XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics' (
 ## 이 문서 인용하기
 
 Mimirwiki. "자바포셸 (Java4Shell, CVE-2026-114938)." 버전 f651d59e, 2026-11-24. https://mimirwiki.com/ko/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/java4shell](https://mimirwiki.com/ko/wiki/java4shell)

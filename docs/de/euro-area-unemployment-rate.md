@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/euro-area-unemployment-rate](https://mimirwiki.com/de/wiki/euro-area-unemployment-rate)
+
 # Erwerbslosenquote im Euroraum
 
 > Eurostat ermittelt monatlich nach ILO-Kriterien den saisonbereinigten Anteil der Erwerbslosen im Alter von 15 bis 74 Jahren an den Erwerbspersonen im Euroraum. Laut Veröffentlichung vom 2. Dezember 2026 stieg die Quote im Oktober 2026 auf 6,6 % (11,632 Millionen Erwerbslose). In der EU insgesamt blieb sie bei 6,2 %.
@@ -124,3 +126,6 @@ Ja. Sobald aktualisierte nationale Daten vorliegen, kann Eurostat die monatliche
 ## Diese Seite zitieren
 
 Mimirwiki. "Erwerbslosenquote im Euroraum." Version b62e43ed, 2026-12-03. https://mimirwiki.com/de/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/euro-area-unemployment-rate](https://mimirwiki.com/de/wiki/euro-area-unemployment-rate)

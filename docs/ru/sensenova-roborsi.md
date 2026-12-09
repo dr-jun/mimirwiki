@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sensenova-roborsi
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/sensenova-roborsi](https://mimirwiki.com/ru/wiki/sensenova-roborsi)
+
 # SenseNova RoboRSI
 
 > SenseNova RoboRSI представляет собой открытый фреймворк воплощённого ИИ и модель SenseNova-RoboRSI-27B с 27 млрд параметров. SenseTime выпустила их в ноябре 2026 года, объединив политики VLA («зрение, язык, действие») с прямым управлением роботом через код. По данным SenseTime, модель набрала 34,7 балла в симуляционном тесте RoboDojo против 10,0 у версии Preview. На физических манипуляторах она успешно выполнила 9 из 10 попыток укладки блоков на Piper X и 6 из 10 попыток захвата и перемещения объектов на Piper.
@@ -116,3 +118,6 @@ SenseNova RoboRSI представляет собой фреймворк воп�
 ## Цитировать эту страницу
 
 Mimirwiki. "SenseNova RoboRSI." Версия 42912553, 2026-11-30. https://mimirwiki.com/ru/wiki/sensenova-roborsi
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/sensenova-roborsi](https://mimirwiki.com/ru/wiki/sensenova-roborsi)

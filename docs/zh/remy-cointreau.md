@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/remy-cointreau](https://mimirwiki.com/zh/wiki/remy-cointreau)
+
 # 人头马君度集团（Rémy Cointreau）
 
 > 人头马君度集团是一家总部位于巴黎的法国烈酒集团，产品组合涵盖干邑（人头马、路易十三）以及利口酒和烈酒（君度、Mount Gay、Bruichladdich）。2026年11月25日，该集团公布2026-27财年上半年销售额为5.109亿欧元（按报告口径+4.4%，按有机口径+2.9%），当期经营利润为1.267亿欧元（按报告口径+16.6%）。
@@ -116,3 +118,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "人头马君度集团（Rémy Cointreau）." 版本 2036dc5f, 2026-11-26. https://mimirwiki.com/zh/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/remy-cointreau](https://mimirwiki.com/zh/wiki/remy-cointreau)

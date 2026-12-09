@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/euro-area-hicp](https://mimirwiki.com/pt/wiki/euro-area-hicp)
+
 # Índice Harmonizado de Preços no Consumidor da Área do Euro
 
 > O IHPC da área do euro é o indicador harmonizado do Eurostat para medir a inflação dos preços no consumidor nos países da área do euro. Em outubro de 2026, a taxa homóloga subiu de 3,8% em setembro para 4,0%, e a variação mensal foi de 0,5%. O Eurostat publica primeiro uma estimativa rápida e depois os resultados completos. A estimativa rápida de novembro estava prevista para 1 de dezembro de 2026.
@@ -126,3 +128,6 @@ Segundo os avisos de publicação do Eurostat, a estimativa rápida da área do 
 ## Citar esta página
 
 Mimirwiki. "Índice Harmonizado de Preços no Consumidor da Área do Euro." Versão 7e8a3f5a, 2026-11-30. https://mimirwiki.com/pt/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/euro-area-hicp](https://mimirwiki.com/pt/wiki/euro-area-hicp)

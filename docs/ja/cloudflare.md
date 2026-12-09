@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cloudflare](https://mimirwiki.com/ja/wiki/cloudflare)
+
 # Cloudflare
 
 > Cloudflare, Inc.はサンフランシスコに本社を置き、ニューヨーク証券取引所にティッカーシンボルNETで上場しているテクノロジー企業である。グローバルネットワークを通じてCDN、DNS、DDoS対策、Webアプリケーションファイアウォール、Zero Trust、ならびにWorkersやR2などのサーバーレス開発者サービスを提供している。Form 10-Kによると、2025会計年度の売上高は21億6,790万ドル、正社員数は5,156人である。
@@ -244,3 +246,6 @@ Cloudflare, Inc.のクラスA普通株式は、2019年9月13日よりニュー�
 ## このページを引用する
 
 Mimirwiki. "Cloudflare." 版 f2637fbb, 2026-11-21. https://mimirwiki.com/ja/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cloudflare](https://mimirwiki.com/ja/wiki/cloudflare)

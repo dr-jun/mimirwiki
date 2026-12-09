@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arctic-report-card
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/arctic-report-card](https://mimirwiki.com/ko/wiki/arctic-report-card)
+
 # 북극 보고 카드
 
 > 북극 보고 카드는 2006년 시작돼 미국 해양대기청(NOAA)이 발행해 온 연례 북극 기후 평가서이며, 독립 동료 검토는 북극감시평가프로그램(AMAP)이 조율한다. NOAA의 핵심 지원 중단 이후 미국지구물리학회(AGU)가 2026년 9월 9일 인프라·유통·회의 지원을 발표하면서, 기존 독립 편집진이 2026년 12월 제21차 연례판을 이어서 발행하는 체제로 전환됐다.
@@ -121,3 +123,6 @@ AGU와 편집진은 2026년 9월 공동 발표에서 향후 장기 거버넌스 
 ## 이 문서 인용하기
 
 Mimirwiki. "북극 보고 카드." 버전 4e0217d1, 2026-12-08. https://mimirwiki.com/ko/wiki/arctic-report-card
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/arctic-report-card](https://mimirwiki.com/ko/wiki/arctic-report-card)

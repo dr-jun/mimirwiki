@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/oecd-economic-outlook](https://mimirwiki.com/ko/wiki/oecd-economic-outlook)
+
 # OECD 경제전망 (OECD Economic Outlook)
 
 > OECD 경제전망은 경제협력개발기구가 세계·회원국·G20의 성장률과 물가를 연 2회 정례 발표(3·9월 중간전망 병행)하는 거시경제 보고서이다. 2026년 12월 4일 발표된 2026년 제2호(제120호)는 세계 성장률을 2026년 3.2%, 2027년 3.3%로 전망했고, 한국 성장률 전망을 2026년 3.8%, 2027년 3.1%로 높였다.
@@ -131,3 +133,6 @@ OECD 경제전망은 연 4회(정례 2회·중간 2회) 갱신되므로 국민�
 ## 이 문서 인용하기
 
 Mimirwiki. "OECD 경제전망 (OECD Economic Outlook)." 버전 fa597ffe, 2026-12-04. https://mimirwiki.com/ko/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/oecd-economic-outlook](https://mimirwiki.com/ko/wiki/oecd-economic-outlook)

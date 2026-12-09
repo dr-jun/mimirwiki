@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/uk-construction-pmi](https://mimirwiki.com/ja/wiki/uk-construction-pmi)
+
 # 英国建設業PMI
 
 > S&Pグローバル英国建設業PMIは、住宅建設、商業建設、土木の活動が前月からどの方向に変化したかを示す。50.0は横ばい、50超は拡大、50未満は縮小を表す。2026年12月4日の業界報道によると、11月の総合指数は10月の43.6から43.0に低下し、住宅建設が33.6に落ち込んだことが主因だった。英国国家統計局（ONS）は実際の建設生産量を別途集計している。
@@ -123,3 +125,6 @@ ONSは2026年9月と第3四半期の数値を2026年11月12日に公表した。
 ## このページを引用する
 
 Mimirwiki. "英国建設業PMI." 版 313934be, 2026-12-06. https://mimirwiki.com/ja/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/uk-construction-pmi](https://mimirwiki.com/ja/wiki/uk-construction-pmi)

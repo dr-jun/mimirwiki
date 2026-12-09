@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/web-bot-auth
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/web-bot-auth](https://mimirwiki.com/ar/wiki/web-bot-auth)
+
 # Web Bot Auth
 
 > Web Bot Auth بروتوكول مصادقة تشفيرية لعملاء HTTP الآليين، ومنهم زواحف الويب ووكلاء الذكاء الاصطناعي، يستند إلى توقيعات رسائل HTTP في RFC 9421. يوقّع العملاء طلباتهم الصادرة بمفتاح خاص وينشرون مفاتيحهم العامة في دليل JWKS، عادةً على المسار /.well-known/http-message-signatures-directory، لتتمكن الخوادم من التحقق من هويتهم. ويطوّر فريق webbotauth التابع لـ IETF المواصفة.
@@ -181,3 +183,6 @@ Web Bot Auth بروتوكول مصادقة يعمل على طبقة HTTP ويت�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Web Bot Auth." الإصدار 6c4fd2bb, 2026-11-23. https://mimirwiki.com/ar/wiki/web-bot-auth
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/web-bot-auth](https://mimirwiki.com/ar/wiki/web-bot-auth)

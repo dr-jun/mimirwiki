@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fda-baa-program](https://mimirwiki.com/de/wiki/fda-baa-program)
+
 # FDA Broad Agency Announcement
 
 > Über das FDA Broad Agency Announcement vergibt die US-amerikanische Food and Drug Administration im Wettbewerb Aufträge an externe Unternehmen, Hochschulen und Forschungseinrichtungen für Grundlagenforschung und angewandte Forschung in den Regulierungswissenschaften. Die Anträge werden gemäß FAR 35.016 von Fachkollegen oder wissenschaftlichen Gutachtern geprüft. Für den 8. Dezember 2026 um 13:00 Uhr EST setzte die FDA den BAA Day für das Haushaltsjahr 2027 an, um die Forschungsschwerpunkte ihrer Zentren und das Verfahren zur Beantragung von Aufträgen vorzustellen.
@@ -124,3 +126,6 @@ Nach FAR 35.016 ist ein BAA auf wissenschaftliche Studien, Grundlagenforschung, 
 ## Diese Seite zitieren
 
 Mimirwiki. "FDA Broad Agency Announcement." Version a751790f, 2026-12-08. https://mimirwiki.com/de/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fda-baa-program](https://mimirwiki.com/de/wiki/fda-baa-program)

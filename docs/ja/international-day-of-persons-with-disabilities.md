@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ja/wiki/international-day-of-persons-with-disabilities)
+
 # 国際障害者デー
 
 > 1992年の国連総会決議47/3によって宣言された国際障害者デーは、毎年12月3日に実施されています。2026年の記念日は障害者権利条約（CRPD）採択20周年にあたり、国連本部は2026年12月3日午前10時〜午後1時（米国東部標準時）にオンライン記念行事を開催する予定です。アントニオ・グテーレス国連事務総長は2026年のメッセージで、現在90％以上の国が障害者の権利を保障する法律を整備している一方、実際の進展は依然として不均一であると指摘しています。
@@ -122,3 +124,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "国際障害者デー." 版 82796dd0, 2026-12-02. https://mimirwiki.com/ja/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ja/wiki/international-day-of-persons-with-disabilities)

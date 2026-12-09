@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/arctic-report-card
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/arctic-report-card](https://mimirwiki.com/ar/wiki/arctic-report-card)
+
 # تقرير حالة القطب الشمالي
 
 > تقرير حالة القطب الشمالي تقييم مناخي سنوي محكّم بدأ صدوره عام 2006، وتولّت الإدارة الوطنية للمحيطات والغلاف الجوي (NOAA) نشره تاريخيًا، فيما ينسّق برنامج رصد القطب الشمالي وتقييمه (AMAP) تحكيمه العلمي المستقل. وبعد فقدان الدعم الأساسي من NOAA، أعلن الاتحاد الجيوفيزيائي الأمريكي (AGU) في 9 سبتمبر 2026 أنه سيوفّر البنية التحتية ودعم التوزيع وتنظيم اللقاءات لتمكين فريق التحرير المستقل من إصدار الطبعة السنوية الحادية والعشرين في ديسمبر 2026.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تقرير حالة القطب الشمالي." الإصدار a5c6f2c2, 2026-12-08. https://mimirwiki.com/ar/wiki/arctic-report-card
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/arctic-report-card](https://mimirwiki.com/ar/wiki/arctic-report-card)

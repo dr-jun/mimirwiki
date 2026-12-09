@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/postpartum-depression](https://mimirwiki.com/ar/wiki/postpartum-depression)
+
 # اكتئاب ما بعد الولادة
 
 > تصيب كآبة النفاس كثيرًا من الآباء والأمهات خلال أيام من الولادة، وتزول عادةً خلال أسبوعين. أما اكتئاب ما بعد الولادة فتكون أعراضه أشد أو أطول أمدًا، وتعيق أداء المهام اليومية ورعاية الرضيع. وتوضح هيئات الصحة العامة في كوريا الجنوبية والولايات المتحدة والمملكة المتحدة طرق التحري بأدوات مثل مقياس إدنبرة لاكتئاب ما بعد الولادة (EPDS)، وخيارات العلاج النفسي والدوائي، وسبل الإحالة إلى خدمات الإرشاد النفسي العامة.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اكتئاب ما بعد الولادة." الإصدار ef508252, 2026-11-29. https://mimirwiki.com/ar/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/postpartum-depression](https://mimirwiki.com/ar/wiki/postpartum-depression)

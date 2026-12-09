@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-security-clearance](https://mimirwiki.com/wiki/us-security-clearance)
+
 # U.S. security clearance
 
 > A U.S. security clearance is a discretionary federal eligibility determination under Executive Order 12968 authorizing access to Confidential, Secret, or Top Secret information on a need-to-know basis, with contractor access governed under 32 CFR Part 2004 (NISP). In December 2026, Reuters reported that the NSA was weighing clearance requirements for sensitive private-sector AI cryptography work, though no formal rule has been enacted.
@@ -123,3 +125,6 @@ Under Executive Order 12968 Section 3.1, eligibility is a discretionary decision
 ## Cite this page
 
 Mimirwiki. "U.S. security clearance." Version ce052cb0, 2026-12-08. https://mimirwiki.com/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-security-clearance](https://mimirwiki.com/wiki/us-security-clearance)

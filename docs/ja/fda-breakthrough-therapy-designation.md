@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-breakthrough-therapy-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ja/wiki/fda-breakthrough-therapy-designation)
+
 # FDAの画期的治療薬指定（Breakthrough Therapy Designation）
 
 > FDAの画期的治療薬指定は、2012年にFDASIA第902条に基づいて設けられた米国の制度で、重篤または生命を脅かす疾患・病態を対象とする医薬品の開発と審査を迅速化する。臨床的に重要な評価項目で、利用可能な治療法を大幅に上回る可能性を示す予備的な臨床データが必要である。指定によりFDAの集中的な指導と幹部職員の関与が得られる。販売承認には別途審査が必要である。
@@ -125,3 +127,6 @@ FDAによると、遅くとも第2相終了時の面談までに申請するこ�
 ## このページを引用する
 
 Mimirwiki. "FDAの画期的治療薬指定（Breakthrough Therapy Designation）." 版 6ecd22c4, 2026-12-03. https://mimirwiki.com/ja/wiki/fda-breakthrough-therapy-designation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ja/wiki/fda-breakthrough-therapy-designation)

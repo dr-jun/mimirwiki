@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-greenlight
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/aws-greenlight](https://mimirwiki.com/ja/wiki/aws-greenlight)
+
 # AWS Greenlight
 
 > 2026年12月1日の AWS re:Invent でプレビュー版が発表された AWS Greenlight は、自然言語や文書化された手順を形式論理に変換し、ポリシー有効化前に Dogwood analyzer を用いてセッション内で起こり得るすべてのツール呼び出し順序を探索・検証する。記述された例のみを確認する単体テストとは異なり、ルールが Verified、Not verified（反例トレース付き）、または Inconclusive のいずれかを判定して報告し、過去の呼び出しログを再生して適用時の影響を事前確認できる。一般提供（GA）の時期やプレビュー後の提供範囲は未発表である。
@@ -121,3 +123,6 @@ AWS は、外部ツール呼び出しが内部で実際に返す値を Greenligh
 ## このページを引用する
 
 Mimirwiki. "AWS Greenlight." 版 264927d0, 2026-12-02. https://mimirwiki.com/ja/wiki/aws-greenlight
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/aws-greenlight](https://mimirwiki.com/ja/wiki/aws-greenlight)

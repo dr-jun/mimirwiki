@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/sensenova-roborsi
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/sensenova-roborsi](https://mimirwiki.com/ar/wiki/sensenova-roborsi)
+
 # SenseNova RoboRSI
 
 > SenseNova RoboRSI إطار مفتوح للذكاء الاصطناعي المتجسّد ونموذج من SenseTime يضم 27 مليار معلمة (SenseNova-RoboRSI-27B)، صدر في نوفمبر 2026 ويجمع بين سياسات الرؤية واللغة والفعل (VLA) والتحكّم المباشر بالروبوت باستخدام الشيفرة بوصفها سياسة تحكّم. وأفادت الشركة بتحقيق 34.7 نقطة في اختبار RoboDojo للمحاكاة مقابل 10.0 للإصدار التجريبي، وبنجاح تكديس المكعبات في 9 من 10 محاولات بذراع Piper X، والتقاط الأجسام ووضعها في 6 من 10 محاولات بذراع Piper.
@@ -116,3 +118,6 @@ SenseNova RoboRSI إطار عمل مفتوح المصدر للذكاء الاص�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "SenseNova RoboRSI." الإصدار c14e5b87, 2026-11-30. https://mimirwiki.com/ar/wiki/sensenova-roborsi
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/sensenova-roborsi](https://mimirwiki.com/ar/wiki/sensenova-roborsi)

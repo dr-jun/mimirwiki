@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/perplexity](https://mimirwiki.com/ko/wiki/perplexity)
+
 # 퍼플렉시티 (Perplexity)
 
 > 퍼플렉시티는 실시간 웹 그라운딩 기반의 AI 답변 엔진과 7종 개발자 API(Agent, Orchestrator, Search, Context, Monitor, Embeddings, Decisions API)를 운영한다. 2026년 9월 27일 소나 챗 컴플리션 지원을 종료하고 오픈 리스폰스(Open Responses) 표준과 호환되는 에이전트 API(`POST https://api.perplexity.ai/v1/agent`)로 전환했으며, 이를 통해 소나(Sonar)뿐만 아니라 오픈AI·앤스로픽·구글·xAI·Z.AI·문샷AI·엔비디아 모델을 단일 API에서 웹·금융·인물 검색, 코드 샌드박스, MCP 도구와 결합해 호출할 수 있다. 서치 API는 토큰 과금 없이 1,000건당 표준 5달러(고속 검색 1달러, 요청당 최대 5개 쿼리 묶음 가능)로 제공된다.
@@ -142,3 +144,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "퍼플렉시티 (Perplexity)." 버전 486ea364, 2026-11-23. https://mimirwiki.com/ko/wiki/perplexity
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/perplexity](https://mimirwiki.com/ko/wiki/perplexity)

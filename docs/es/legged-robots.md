@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/legged-robots](https://mimirwiki.com/es/wiki/legged-robots)
+
 # Robots con patas
 
 > Los robots con patas son robots móviles que se desplazan con patas articuladas, incluidos humanoides bípedos, cuadrúpedos e híbridos de ruedas y patas. El 30 de noviembre de 2026, el MOFCOM y las Aduanas de China emitieron el Anuncio N.º 63 (vigente desde el 29 de diciembre de 2026), imponiendo controles de exportación de doble uso a robots con patas y de ruedas-patas de altas prestaciones (2B905.a), articulaciones integradas de alto par (2B905.b) y software y tecnologías especializados (2D905, 2E905), eximiendo de 2B905.a a los robots de una o dos patas no reconfigurables.
@@ -118,3 +120,6 @@ Emitido el 30 de noviembre de 2026 por el Ministerio de Comercio y la Administra
 ## Citar esta página
 
 Mimirwiki. "Robots con patas." Versión 3ce1c94e, 2026-12-01. https://mimirwiki.com/es/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/legged-robots](https://mimirwiki.com/es/wiki/legged-robots)

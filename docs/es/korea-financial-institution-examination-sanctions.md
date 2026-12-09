@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/es/wiki/korea-financial-institution-examination-sanctions)
+
 # Inspección y sanciones de las entidades financieras en Corea del Sur
 
 > El sistema surcoreano regula las inspecciones ordinarias y extraordinarias y los procedimientos sancionadores. Se basa en la Ley sobre el Establecimiento de la Comisión de Servicios Financieros y otras disposiciones, cuyo artículo 38 define las entidades sujetas a inspección, en su decreto de aplicación y en el Reglamento de Inspección y Sanciones de las Entidades Financieras. El 27 de noviembre de 2026, la FSC y el FSS anunciaron un plan de reforma que reorienta las inspecciones ordinarias hacia la evaluación preventiva de la gestión y la revisión de áreas clave y vulnerables, amplía a siete días hábiles el preaviso de las inspecciones extraordinarias y restringe las excepciones a ese preaviso.
@@ -118,3 +120,6 @@ No. El comunicado del 27 de noviembre de 2026 anuncia un plan de reforma. Al 29 
 ## Citar esta página
 
 Mimirwiki. "Inspección y sanciones de las entidades financieras en Corea del Sur." Versión 9d357b7e, 2026-11-29. https://mimirwiki.com/es/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/es/wiki/korea-financial-institution-examination-sanctions)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/federal-open-market-committee](https://mimirwiki.com/zh/wiki/federal-open-market-committee)
+
 # 联邦公开市场委员会
 
 > 联邦公开市场委员会（FOMC）是美国联邦储备系统内由12名有表决权的成员组成的机构，负责指导公开市场操作并设定联邦基金利率目标区间。委员会每年举行8次例会，以实现美国国会规定的最大就业、物价稳定和适度的长期利率三项法定目标。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "联邦公开市场委员会." 版本 3ba8fb8e, 2026-12-07. https://mimirwiki.com/zh/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/federal-open-market-committee](https://mimirwiki.com/zh/wiki/federal-open-market-committee)

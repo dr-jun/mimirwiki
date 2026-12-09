@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/paddleocr-vl-1-8](https://mimirwiki.com/hi/wiki/paddleocr-vl-1-8)
+
 # PaddleOCR-VL-1.8
 
 > PaddleOCR-VL-1.8 दस्तावेज़ पार्सिंग का एक ओपन-सोर्स मॉडल है, जिसे PaddlePaddle की टीम ने दिसंबर 2026 में Apache-2.0 लाइसेंस के तहत PaddleOCR 3.8.0 की डिफ़ॉल्ट पाइपलाइन के रूप में जारी किया। यह दो चरणों में PP-DocLayoutV4 से लेआउट का विश्लेषण और 0.9 अरब पैरामीटर वाले दृश्य-भाषा मॉडल से पहचान करता है। इसे ख़ास तौर पर फ़ोटो में कैद या विकृत पन्नों, दुर्लभ वर्णों और चीन के जातीय अल्पसंख्यकों की लिपियों के लिए बनाया गया है।
@@ -129,3 +131,6 @@ PaddlePaddle की टीम ने OmniDocBench v1.6 पर 97.44, Real5-OmniD
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "PaddleOCR-VL-1.8." संस्करण a32e8d9e, 2026-12-07. https://mimirwiki.com/hi/wiki/paddleocr-vl-1-8
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/paddleocr-vl-1-8](https://mimirwiki.com/hi/wiki/paddleocr-vl-1-8)

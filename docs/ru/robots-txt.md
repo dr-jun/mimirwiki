@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/robots-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/robots-txt](https://mimirwiki.com/ru/wiki/robots-txt)
+
 # robots.txt
 
 > robots.txt представляет собой текстовый файл в корне сайта (/robots.txt), который по протоколу исключения роботов (RFC 9309) указывает, к каким URI роботам разрешено или запрещено обращаться. Мартейн Костер описал соглашение в 1994 году, а IETF стандартизировал его в сентябре 2022 года. Правила носят рекомендательный характер и не предоставляют прав доступа.
@@ -187,3 +189,6 @@ RFC 9309 стандартизирует три основные директив
 ## Цитировать эту страницу
 
 Mimirwiki. "robots.txt." Версия 482847b9, 2026-11-23. https://mimirwiki.com/ru/wiki/robots-txt
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/robots-txt](https://mimirwiki.com/ru/wiki/robots-txt)

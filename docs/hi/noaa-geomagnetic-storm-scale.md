@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/hi/wiki/noaa-geomagnetic-storm-scale)
+
 # NOAA का भूचुंबकीय तूफ़ान पैमाना
 
 > NOAA का भूचुंबकीय तूफ़ान पैमाना पृथ्वी के चुंबकीय क्षेत्र में होने वाली गड़बड़ियों को G1 (मामूली, Kp 5) से G5 (चरम, Kp 9) तक वर्गीकृत करता है। इसके साथ R (रेडियो संचार ठप होना) और S (सौर विकिरण) पैमाने भी हैं। Kp 5 से कम के मान NOAA के G पैमाने पर तूफ़ान की सीमा से नीचे रहते हैं, भले ही मीडिया में ऊँचे अक्षांशों पर कुछ स्थानों में ध्रुवीय ज्योति दिखने की चर्चा हो। NOAA SWPC के 6-7 दिसंबर 2026 UTC के परिचालन बुलेटिनों के अनुसार, प्रेक्षणों पर आधारित 3 घंटे का ग्रहीय Kp 4-5 दिसंबर को अधिकतम 3.33 और 6 दिसंबर को अधिकतम 3.00 रहा। 9 दिसंबर तक G1 या उससे ऊँचे स्तर के तूफ़ान का पूर्वानुमान नहीं था।
@@ -125,3 +127,6 @@ SWPC का तीन दिवसीय पूर्वानुमान स�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "NOAA का भूचुंबकीय तूफ़ान पैमाना." संस्करण 67f4c8dd, 2026-12-06. https://mimirwiki.com/hi/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/hi/wiki/noaa-geomagnetic-storm-scale)

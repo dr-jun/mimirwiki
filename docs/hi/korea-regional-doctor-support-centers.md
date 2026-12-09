@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/hi/wiki/korea-regional-doctor-support-centers)
+
 # कोरिया में क्षेत्रीय चिकित्सक सहायता केंद्र
 
 > क्षेत्रीय चिकित्सक अधिनियम के अनुच्छेद 14 के तहत बने इस दो-स्तरीय राष्ट्रीय नेटवर्क को जनवरी 2027 में, चिकित्सा महाविद्यालयों में क्षेत्रीय श्रेणी के पहले प्रवेश से पहले, शुरू करने की योजना है। स्वास्थ्य और कल्याण मंत्रालय ने 8 दिसंबर 2026 को इसकी घोषणा की। नेटवर्क में राष्ट्रीय चिकित्सा केंद्र (NMC) और KAMC के संघ द्वारा संचालित एक केंद्रीय केंद्र और राष्ट्रीय विश्वविद्यालय अस्पतालों में आठ क्षेत्रीय केंद्र शामिल हैं। इनके लिए 2027 का राष्ट्रीय आवंटन 1.63 अरब दक्षिण कोरियाई वॉन है।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया में क्षेत्रीय चिकित्सक सहायता केंद्र." संस्करण 7fa9408a, 2026-12-08. https://mimirwiki.com/hi/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/hi/wiki/korea-regional-doctor-support-centers)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/linux-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/linux-foundation](https://mimirwiki.com/ko/wiki/linux-foundation)
+
 # 리눅스 재단
 
 > 리눅스 재단(Linux Foundation)은 2007년 오픈소스 개발 연구소(OSDL)와 프리 스탠더즈 그룹(FSG)의 합병으로 출범한 비영리 오픈소스 컨소시엄이다. 특정 기업에 치우치지 않는 중립적 호스팅, 운영 인프라, 교육·인증, 국제 행사를 제공한다. 재단은 조직 운영을 지원하며, 리눅스 커널 패치의 기술적 검토와 병합은 커널 공식 개발 문서가 정한 독립 유지관리자 체계를 따른다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "리눅스 재단." 버전 c9ee4a29, 2026-12-04. https://mimirwiki.com/ko/wiki/linux-foundation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/linux-foundation](https://mimirwiki.com/ko/wiki/linux-foundation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/modexus-solutions
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/modexus-solutions](https://mimirwiki.com/ko/wiki/modexus-solutions)
+
 # 모덱서스 솔루션스
 
 > 모덱서스 솔루션스는 모딘 매뉴팩처링(Modine Manufacturing)을 전신으로 둔 열관리·상업용 HVAC 전문 기업이다. 2026년 12월 8~9일 삼성전자는 모덱서스 보통주 전량을 주당 현금 267.35달러(지분 가치 약 145억 달러, DART 공시 예정 취득가액 약 144.6억 달러·약 19조 199억 원)에 인수하는 본계약을 체결했다. 양사 이사회가 만장일치로 승인했으며, 의결권 있는 보통주 3분의 2 이상 찬성과 규제 당국 승인 등을 거쳐 2027년 중반 종결을 예상하고 있다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "모덱서스 솔루션스." 버전 0dff18df, 2026-12-09. https://mimirwiki.com/ko/wiki/modexus-solutions
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/modexus-solutions](https://mimirwiki.com/ko/wiki/modexus-solutions)

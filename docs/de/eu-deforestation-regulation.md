@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-deforestation-regulation](https://mimirwiki.com/de/wiki/eu-deforestation-regulation)
+
 # EU-Verordnung über entwaldungsfreie Produkte
 
 > Die EU-Verordnung über entwaldungsfreie Produkte (EUDR, Verordnung (EU) 2023/1115) verlangt für den Handel mit Rindern, Kakao, Kaffee, Ölpalme, Soja, Holz, Kautschuk und den gelisteten Folgeerzeugnissen in der EU Entwaldungsfreiheit ab dem Stichtag 31. Dezember 2020, rechtmäßige Erzeugung und eine Meldung im TRACES-Informationssystem. Sie gilt für mittlere und große Marktteilnehmer ab dem 30. Dezember 2026 und für die übrigen Kleinst- und kleinen Marktteilnehmer ab dem 30. Juni 2027.
@@ -128,3 +130,6 @@ Der delegierte Rechtsakt behielt alle sieben Rohstoffe bei und strich bestimmte 
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Verordnung über entwaldungsfreie Produkte." Version 7f117267, 2026-11-30. https://mimirwiki.com/de/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-deforestation-regulation](https://mimirwiki.com/de/wiki/eu-deforestation-regulation)

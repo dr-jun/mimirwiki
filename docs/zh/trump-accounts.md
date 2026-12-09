@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/trump-accounts](https://mimirwiki.com/zh/wiki/trump-accounts)
+
 # 特朗普账户
 
 > 特朗普账户是为拥有有效社会保障号（SSN）的18岁以下儿童设立的美国税收优惠传统IRA。在成长期（截至年满18岁前一年的12月31日）内，资金必须留在低费率的美国股票指数基金或ETF中，私人年度供款上限为5,000美元，且支取受到严格限制；2025年至2028年出生的美国公民儿童还可通过Form 4547选择获得一次性1,000美元的联邦试点供款。
@@ -133,3 +135,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "特朗普账户." 版本 2120395b, 2026-12-01. https://mimirwiki.com/zh/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/trump-accounts](https://mimirwiki.com/zh/wiki/trump-accounts)

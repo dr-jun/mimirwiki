@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/analog-devices](https://mimirwiki.com/ja/wiki/analog-devices)
+
 # Analog Devices
 
 > 아날로그 디바이시스(ADI)는 2026년 11월 24일, 데이터센터 및 산업 부문 수요에 힘입어 2026 회계연도 4분기 매출 43억 7천만 달러(전년 대비 42% 증가)와 연간 매출 152억 달러(38% 증가)를 발표했으며, 2027 회계연도 1분기 매출은 44억 달러(±1억 5천만 달러), 조정 주당순이익은 3.82달러(±0.20달러)를 전망했습니다.
@@ -111,3 +113,6 @@ Analog Devices는 2027 회계연도 1분기 매출을 44억 달러(±1억 5천�
 ## このページを引用する
 
 Mimirwiki. "Analog Devices." 版 e2858609, 2026-11-26. https://mimirwiki.com/ja/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/analog-devices](https://mimirwiki.com/ja/wiki/analog-devices)

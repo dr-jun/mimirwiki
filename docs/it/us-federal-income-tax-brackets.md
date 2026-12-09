@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets)
+
 # Scaglioni dell’imposta federale sul reddito delle persone fisiche negli Stati Uniti
 
 > Nel sistema federale statunitense di imposizione progressiva sul reddito, ogni aliquota marginale si applica soltanto alla quota di reddito imponibile compresa nel relativo scaglione. Il 5 novembre 2026 l’IRS ha pubblicato la Revenue Procedure 2026-35, che fissa gli adeguamenti all’inflazione per l’anno fiscale 2027, generalmente applicabili alle dichiarazioni presentate nel 2028. Per il 2027, la deduzione standard sale a 16.600 dollari per i contribuenti non coniugati, a 33.200 dollari per i coniugi che presentano una dichiarazione congiunta e a 24.925 dollari per i capifamiglia. L’aliquota marginale massima del 37% si applica oltre 661.375 dollari per i non coniugati e oltre 793.650 dollari per i coniugi con dichiarazione congiunta.
@@ -124,3 +126,6 @@ No. L’imposta federale statunitense sul reddito prevede aliquote marginali pro
 ## Cita questa pagina
 
 Mimirwiki. "Scaglioni dell’imposta federale sul reddito delle persone fisiche negli Stati Uniti." Versione 3e448b78, 2026-12-09. https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets)

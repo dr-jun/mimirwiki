@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/tsmc-arizona](https://mimirwiki.com/wiki/tsmc-arizona)
+
 # TSMC Arizona
 
 > TSMC Arizona is TSMC's semiconductor manufacturing complex in Phoenix, Arizona, spanning an expanded 2,000-acre footprint backed by $265 billion in announced investment covering 10 planned fabs, two advanced packaging facilities, and an R&D center. Fab 1 began 4nm mass production in Q4 2024, Fab 2 targets 3nm production in Q3 2027, and a new groundbreaking is scheduled for December 4, 2026.
@@ -127,3 +129,6 @@ Both the White House and TSMC confirmed that President Donald Trump is scheduled
 ## Cite this page
 
 Mimirwiki. "TSMC Arizona." Version 200ccd17, 2026-11-26. https://mimirwiki.com/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/wiki/tsmc-arizona](https://mimirwiki.com/wiki/tsmc-arizona)

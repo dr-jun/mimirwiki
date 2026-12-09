@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/tirabrutinib](https://mimirwiki.com/ja/wiki/tirabrutinib)
+
 # チラブルチニブ
 
 > チラブルチニブ（製品名Velexbru）は経口ブルトン型チロシンキナーゼ（BTK）阻害薬である。2026年12月3日、米国FDAは、高用量メトトレキサートを用いた治療を少なくとも1回受けた成人の中枢神経系原発リンパ腫（PCNSL）に対し、同薬を迅速承認した。47例を対象としたPROSPECT Part Aでは、全奏効率は68%、奏効期間中央値は9.3カ月だった。
@@ -129,3 +131,6 @@ FDAの添付文書には、感染症、重度の皮膚有害反応、血球減�
 ## このページを引用する
 
 Mimirwiki. "チラブルチニブ." 版 272c3af4, 2026-12-04. https://mimirwiki.com/ja/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/tirabrutinib](https://mimirwiki.com/ja/wiki/tirabrutinib)

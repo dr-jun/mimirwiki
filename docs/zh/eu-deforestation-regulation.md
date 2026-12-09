@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-deforestation-regulation](https://mimirwiki.com/zh/wiki/eu-deforestation-regulation)
+
 # 欧盟零毁林条例
 
 > 《欧盟零毁林条例》（EUDR，即（EU）2023/1115号条例）要求，在欧盟市场交易的牛、可可、咖啡、油棕、大豆、木材、橡胶及所列衍生产品须符合以2020年12月31日为截止日期的零毁林要求，依法生产，并通过TRACES信息系统申报。该条例自2026年12月30日起适用于大中型经营者，自2027年6月30日起适用于其他微型和小型经营者。
@@ -128,3 +130,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟零毁林条例." 版本 214197c8, 2026-11-30. https://mimirwiki.com/zh/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-deforestation-regulation](https://mimirwiki.com/zh/wiki/eu-deforestation-regulation)

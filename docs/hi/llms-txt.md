@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llms-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/llms-txt](https://mimirwiki.com/hi/wiki/llms-txt)
+
 # llms.txt
 
 > llms.txt एक प्रस्तावित वेब परंपरा है। इसमें आम तौर पर /llms.txt पर रखी Markdown फ़ाइल AI एजेंटों को वेबसाइट का संक्षिप्त परिचय और उसके प्रमुख पृष्ठों के साफ़-सुथरे Markdown संस्करणों के लिंक देती है। जेरेमी हॉवर्ड ने 2024-09-03 को प्रस्ताव प्रकाशित किया और अगस्त 2026 में इसका दूसरा संस्करण जारी किया। यह सामुदायिक प्रस्ताव है और फ़ाइल प्रकाशित करना वैकल्पिक है।
@@ -171,3 +173,6 @@ RFC 9309 में निर्दिष्ट robots.txt क्रॉलरो�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "llms.txt." संस्करण 17ae3ea9, 2026-11-21. https://mimirwiki.com/hi/wiki/llms-txt
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/llms-txt](https://mimirwiki.com/hi/wiki/llms-txt)

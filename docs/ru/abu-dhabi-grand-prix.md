@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ru/wiki/abu-dhabi-grand-prix)
+
 # Гран-при Абу-Даби
 
 > Гран-при Абу-Даби – гонка чемпионата мира «Формула-1» на трассе «Яс-Марина» на острове Яс в Абу-Даби (ОАЭ). Впервые гонка прошла в 2009 году и завершила сезон. Дистанция гонки составляет 58 кругов по 5,281 км, всего 306,188 км. Гран-при Абу-Даби Формулы-1 Etihad Airways 2026 года проходит с 4 по 6 декабря: квалификация состоится 5 декабря, а гонка из 58 кругов – 6 декабря.
@@ -113,3 +115,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Гран-при Абу-Даби." Версия fda5ff0d, 2026-12-05. https://mimirwiki.com/ru/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ru/wiki/abu-dhabi-grand-prix)

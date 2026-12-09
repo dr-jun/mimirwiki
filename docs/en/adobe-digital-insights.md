@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/adobe-digital-insights](https://mimirwiki.com/wiki/adobe-digital-insights)
+
 # Adobe Digital Insights
 
 > Powered by Adobe Analytics across more than 1 trillion visits to U.S. retail sites, 100 million SKUs, and 18 product categories, Adobe Digital Insights tracks direct U.S. online consumer spending and online inflation separately from brick-and-mortar store sales. In September 2026, Adobe forecast $275.1 billion in U.S. online holiday spending for November 1 to December 31, 2026 (+6.7% YoY), including $47.5 billion during Cyber Week, following $257.8 billion recorded in the 2025 holiday season.
@@ -123,3 +125,6 @@ Adobe reported $257.8 billion in total U.S. online spending for the 2025 holiday
 ## Cite this page
 
 Mimirwiki. "Adobe Digital Insights." Version 9ab756d1, 2026-11-29. https://mimirwiki.com/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/wiki/adobe-digital-insights](https://mimirwiki.com/wiki/adobe-digital-insights)

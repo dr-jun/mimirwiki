@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/minimal-fab](https://mimirwiki.com/es/wiki/minimal-fab)
+
 # Minimal Fab
 
 > Minimal Fab sustituye las salas limpias de las grandes plantas por equipos estandarizados de 30 cm de ancho y contenedores herméticos de transferencia. Procesa obleas de 12,5 mm en entornos limpios localizados con una inversión de capital de alrededor de una milésima de la de una planta convencional. El AIST comenzó a desarrollarlo en 2007 y en 2019 demostró con la JAXA la fabricación de circuitos integrados de la clase de 1000 transistores. En noviembre de 2026 se anunció mobileFab, una versión montada en un camión para la formación en semiconductores en todo Japón.
@@ -122,3 +124,6 @@ Sí. En enero de 2024, el AIST inauguró la instalación compartida Creative Min
 ## Citar esta página
 
 Mimirwiki. "Minimal Fab." Versión 3f800630, 2026-11-29. https://mimirwiki.com/es/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/minimal-fab](https://mimirwiki.com/es/wiki/minimal-fab)

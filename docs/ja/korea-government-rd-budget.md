@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-government-rd-budget](https://mimirwiki.com/ja/wiki/korea-government-rd-budget)
+
 # 韓国政府の研究開発予算
 
 > 韓国政府の研究開発予算は、各省庁の公的研究開発に充てる年間予算である。国会は2026年12月2日、2027年分を前年比11.0％増の39兆4000億ウォン（主要R&D 33兆7000億ウォン、一般R&D 5兆7000億ウォン）で承認した。科学技術情報通信部単独の予算（29兆7300億ウォン）とは別に集計される。
@@ -124,3 +126,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国政府の研究開発予算." 版 0c00c206, 2026-12-03. https://mimirwiki.com/ja/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-government-rd-budget](https://mimirwiki.com/ja/wiki/korea-government-rd-budget)

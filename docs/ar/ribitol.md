@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ribitol](https://mimirwiki.com/ar/wiki/ribitol)
+
 # ريبيتول (ويلجيمدا Welgemda)
 
 > ريبيتول (اسمه التجاري ويلجيمدا Welgemda) محلول فموي طورته شركة BridgeBio Pharma ووافقت عليه إدارة الغذاء والدواء الأمريكية (FDA) في 23 نوفمبر 2026 كأول علاج لضمور العضلات الطرفي من النوع 2I/R9 (LGMD2I/R9). وهو معتمد للبالغين والمرضى الأطفال الذين يبلغ وزنهم 30 كيلوغراما على الأقل، وأظهر في التجربة السريرية من المرحلة الثالثة FORTIFY فوائد لمدة 12 شهرا مقارنة بالدواء الوهمي في سرعة اختبار المشي لمسافة 100 متر الموقوت والسعة الحيوية القسرية.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ريبيتول (ويلجيمدا Welgemda)." الإصدار 53b983c4, 2026-11-27. https://mimirwiki.com/ar/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ribitol](https://mimirwiki.com/ar/wiki/ribitol)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-food-allergen-labeling](https://mimirwiki.com/de/wiki/us-food-allergen-labeling)
+
 # Kennzeichnung von Lebensmittelallergenen in den USA
 
 > Nach FALCPA (2004) und dem FASTER Act (2021) müssen bei verpackten Lebensmitteln im Zuständigkeitsbereich der FDA neun Hauptallergene im Zutatenverzeichnis oder mit einem „Enthält“-Hinweis angegeben werden: Milch, Eier, Fisch, Krebstiere, Schalenfrüchte, Erdnüsse, Weizen, Sojabohnen und Sesam. Hinweise wie „Kann … enthalten“ sind freiwillig. Nicht deklarierte Allergene führen zu Rückrufen unter Aufsicht der FDA.
@@ -123,3 +125,6 @@ Abdallah Candies rief die Charge 0BE1 von Plain Chocolate Fudge in der 8-oz-Pack
 ## Diese Seite zitieren
 
 Mimirwiki. "Kennzeichnung von Lebensmittelallergenen in den USA." Version cbead4a2, 2026-11-30. https://mimirwiki.com/de/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-food-allergen-labeling](https://mimirwiki.com/de/wiki/us-food-allergen-labeling)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/language-server-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/language-server-protocol](https://mimirwiki.com/ru/wiki/language-server-protocol)
+
 # Протокол языкового сервера (LSP)
 
 > LSP представляет собой стандартный протокол на основе JSON-RPC 2.0, созданный Microsoft, Red Hat и Codenvy в 2016 году, чтобы инструменты поддержки языков программирования могли работать с разными редакторами кода и IDE. Редактор выступает клиентом, анализ кода выполняется в отдельном процессе языкового сервера, а поддерживаемые возможности согласуются при инициализации. Это позволяет использовать один языковой сервер, например clangd, в нескольких редакторах. Последняя опубликованная версия спецификации 3.18 датирована 4 июня 2026 года.
@@ -121,3 +123,6 @@ clangd из проекта LLVM является одним из известн�
 ## Цитировать эту страницу
 
 Mimirwiki. "Протокол языкового сервера (LSP)." Версия 050bab3a, 2026-12-04. https://mimirwiki.com/ru/wiki/language-server-protocol
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/language-server-protocol](https://mimirwiki.com/ru/wiki/language-server-protocol)

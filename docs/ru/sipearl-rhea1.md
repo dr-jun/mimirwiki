@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/sipearl-rhea1](https://mimirwiki.com/ru/wiki/sipearl-rhea1)
+
 # SiPearl Rhea1
 
 > SiPearl Rhea1 относится к первому поколению европейских высокопроизводительных серверных процессоров. Он производится по техпроцессу TSMC N6, содержит 61 млрд транзисторов и оснащён 80 ядрами Arm Neoverse V1, четырьмя стеками HBM в корпусе процессора, четырьмя каналами DDR5 и 104 линиями PCIe Gen5. В сентябре 2026 года SiPearl поставила Bull первые процессоры Rhea1 для европейского суперкомпьютера JUPITER. 3 декабря 2026 года SiPearl и нидерландский стартап Axelera AI представили суверенный европейский сервер для ИИ с процессорами Rhea1 и четырьмя ускорителями Europa PCIe.
@@ -123,3 +125,6 @@ SiPearl Rhea1 представляет собой 80-ядерный сервер
 ## Цитировать эту страницу
 
 Mimirwiki. "SiPearl Rhea1." Версия 24383289, 2026-12-06. https://mimirwiki.com/ru/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/sipearl-rhea1](https://mimirwiki.com/ru/wiki/sipearl-rhea1)

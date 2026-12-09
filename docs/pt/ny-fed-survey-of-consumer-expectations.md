@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ny-fed-survey-of-consumer-expectations
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/pt/wiki/ny-fed-survey-of-consumer-expectations)
+
 # Pesquisa de Expectativas dos Consumidores do Fed de Nova York
 
 > A SCE do Fed de Nova York acompanha as expectativas das famílias dos Estados Unidos sobre inflação, emprego, rendimentos e crédito por meio de um painel mensal rotativo de cerca de 1.200 responsáveis por domicílios. Na edição de novembro de 2026, com coleta de 1 a 30 de novembro e divulgação em 7 de dezembro de 2026, as medianas das expectativas de inflação caíram para 3,5% no horizonte de um ano (-0,4 p.p.) e para 3,2% no de três anos (-0,1 p.p.). No horizonte de cinco anos, a mediana permaneceu em 3,0%.
@@ -128,3 +130,6 @@ A SCE é realizada pela internet com um painel rotativo de aproximadamente 1.200
 ## Citar esta página
 
 Mimirwiki. "Pesquisa de Expectativas dos Consumidores do Fed de Nova York." Versão d0e3cc36, 2026-12-08. https://mimirwiki.com/pt/wiki/ny-fed-survey-of-consumer-expectations
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/ny-fed-survey-of-consumer-expectations](https://mimirwiki.com/pt/wiki/ny-fed-survey-of-consumer-expectations)

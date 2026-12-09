@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-semiconductor-exports](https://mimirwiki.com/zh/wiki/korea-semiconductor-exports)
+
 # 韩国半导体出口
 
 > 韩国半导体出口统计采用海关通关口径。韩国关税厅公布每月前10天和前20天的初值，产业通商资源部（MOTIR）发布全月初值。该部于2026年12月1日公布，11月半导体出口额创纪录地达到629.8亿美元，同比增长264.9%，占同期创纪录的1216.4亿美元出口总额的51.8%。2026年前11个月累计出口额达到1.0518万亿美元。
@@ -122,3 +124,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国半导体出口." 版本 5c499deb, 2026-12-01. https://mimirwiki.com/zh/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-semiconductor-exports](https://mimirwiki.com/zh/wiki/korea-semiconductor-exports)

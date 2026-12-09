@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mda-chorus](https://mimirwiki.com/hi/wiki/mda-chorus)
+
 # MDA CHORUS
 
 > MDA CHORUS, RADARSAT की विरासत पर आधारित, पृथ्वी अवलोकन के लिए MDA Space का अगली पीढ़ी का वाणिज्यिक सिंथेटिक अपर्चर रडार (SAR) उपग्रह समूह है। 4 दिसंबर 2026 को SpaceX के Falcon 9 ने केप कैनावेरल से इसके दो नए उपग्रह प्रक्षेपित किए, ताकि वे कक्षा में RADARSAT-2 के साथ जुड़ सकें। एक ही मध्यम झुकाव वाली कक्षा में समान भू-पथ पर चलते हुए, MDA का C-बैंड उपग्रह विस्तृत क्षेत्र में लक्ष्यों का पता लगाता है (‘टिप’) और उसके पीछे चलने वाला ICEYE का X-बैंड उपग्रह उनकी 25 सेमी तक के विभेदन वाली छवियाँ लेता है (‘क्यू’)। वाणिज्यिक संचालन 2027 में शुरू होने की उम्मीद है।
@@ -127,3 +129,6 @@ MDA के C-बैंड और ICEYE के X-बैंड उपग्रह�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "MDA CHORUS." संस्करण 0ba3edb5, 2026-12-06. https://mimirwiki.com/hi/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mda-chorus](https://mimirwiki.com/hi/wiki/mda-chorus)

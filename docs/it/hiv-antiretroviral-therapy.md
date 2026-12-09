@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/it/wiki/hiv-antiretroviral-therapy)
+
 # Terapia antiretrovirale per l’HIV
 
 > La terapia antiretrovirale per l’HIV (ART) sopprime la replicazione dell’HIV per proteggere la salute immunitaria e prevenire AIDS e trasmissione. Le stime UNAIDS 2026 mostrano che nel 2025 32,1 milioni di 41,0 milioni di persone con HIV (78%) accedevano all’ART, con il 95% dei pazienti trattati in soppressione virale, mentre circa 8,8 milioni rimanevano non trattati; le linee guida OMS di gennaio 2026 riaffermano i regimi a base di dolutegravir come terapia preferita.
@@ -123,3 +125,6 @@ Le stime UNAIDS 2025 mostrano che l’accesso alle cure ha raggiunto il 79% tra 
 ## Cita questa pagina
 
 Mimirwiki. "Terapia antiretrovirale per l’HIV." Versione 6c4bce0c, 2026-12-01. https://mimirwiki.com/it/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/it/wiki/hiv-antiretroviral-therapy)

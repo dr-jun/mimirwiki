@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ko/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # 유럽연합 2028~2034 다년재정계획 (MFF)
 
 > 유럽위원회는 2021~2027년 장기 예산의 후속으로 2025년 7월 16일 2028~2034년 MFF 규정안(COM(2025) 571 final)을 제안했으며, 최종 채택에는 유럽의회 동의와 EU 회원국 만장일치 승인이 필요하다. 2026년 11월 26~27일 유럽이사회 특별회의 직후 우르줄라 폰데어라이엔 집행위원장은 디지털서비스세 등 신규 자체 재원 논의에서 진전이 있었으나 최종 합의까지는 상당한 작업이 남아 있다고 밝혔다.
@@ -117,3 +119,6 @@ MFF는 7년간 EU 정책 분야별 최대 지출 상한을 법으로 정하며, 
 ## 이 문서 인용하기
 
 Mimirwiki. "유럽연합 2028~2034 다년재정계획 (MFF)." 버전 53e834bc, 2026-11-29. https://mimirwiki.com/ko/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ko/wiki/eu-multiannual-financial-framework-2028-2034)

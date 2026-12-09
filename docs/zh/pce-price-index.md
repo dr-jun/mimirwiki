@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/pce-price-index](https://mimirwiki.com/zh/wiki/pce-price-index)
+
 # 个人消费支出价格指数
 
 > PCE价格指数衡量美国消费支出的价格变化，不同于PCE支出的名义增长。2026年10月数据（2026年11月25日发布）显示，总体PCE通胀环比上涨0.3%、同比上涨3.8%；核心PCE通胀环比上涨0.3%、同比上涨3.3%。同期，以现价计算的PCE支出增长0.3%，实际PCE为0.0%。
@@ -113,3 +115,6 @@ BEA安排2026年11月的《个人收入与支出》报告于2026年12月23日美
 ## 引用本页
 
 Mimirwiki. "个人消费支出价格指数." 版本 b3688216, 2026-11-26. https://mimirwiki.com/zh/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/pce-price-index](https://mimirwiki.com/zh/wiki/pce-price-index)

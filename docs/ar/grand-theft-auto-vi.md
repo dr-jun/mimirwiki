@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/grand-theft-auto-vi
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/grand-theft-auto-vi](https://mimirwiki.com/ar/wiki/grand-theft-auto-vi)
+
 # Grand Theft Auto VI (غراند ثفت أوتو VI)
 
 > صدرت اللعبة عالمياً في 19 نوفمبر 2026 على PlayStation 5 وXbox Series X|S، وحققت مبيعات تجزئة في يوم الإصدار الأول بلغت 3.79 مليار دولار، وبيعت منها 32.5 مليون نسخة قبل الإصدار، متجاوزةً أرقام شباك التذاكر القياسية عالمياً في جميع وسائط الترفيه. يبلغ سعر النسخة القياسية 79.99 دولاراً والنسخة النهائية 99.99 دولاراً، وحصلت اللعبة عند إطلاقها على تقييم 99 على Metacritic، وسبقها حملة تسويقية واسعة شملت فتح الحجز المسبق في يونيو 2026 وعرض «An Extended Look» للعب مدته نحو 30 دقيقة على Netflix.
@@ -134,3 +136,6 @@ Grand Theft Auto VI (ويُختصر عادةً بـ GTA VI أو GTA 6) هي لع
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Grand Theft Auto VI (غراند ثفت أوتو VI)." الإصدار 5243d255, 2026-11-24. https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/grand-theft-auto-vi](https://mimirwiki.com/ar/wiki/grand-theft-auto-vi)

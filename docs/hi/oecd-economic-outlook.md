@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/oecd-economic-outlook](https://mimirwiki.com/hi/wiki/oecd-economic-outlook)
+
 # ओईसीडी आर्थिक परिदृश्य
 
 > ओईसीडी आर्थिक परिदृश्य साल में दो बार प्रकाशित होने वाली रिपोर्ट है, जिसमें विश्व अर्थव्यवस्था, ओईसीडी सदस्य देशों और जी20 अर्थव्यवस्थाओं के लिए समष्टि आर्थिक पूर्वानुमान दिए जाते हैं। 4 दिसंबर 2026 को जारी खंड 2026, अंक 2 (संख्या 120) में ओईसीडी ने वैश्विक वृद्धि 2026 में 3.2% और 2027 में 3.3% रहने का अनुमान लगाया तथा दक्षिण कोरिया का वृद्धि पूर्वानुमान क्रमशः 3.8% और 3.1% कर दिया।
@@ -131,3 +133,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ओईसीडी आर्थिक परिदृश्य." संस्करण 0f74cc49, 2026-12-04. https://mimirwiki.com/hi/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/oecd-economic-outlook](https://mimirwiki.com/hi/wiki/oecd-economic-outlook)

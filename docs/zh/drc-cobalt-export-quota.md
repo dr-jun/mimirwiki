@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/drc-cobalt-export-quota](https://mimirwiki.com/zh/wiki/drc-cobalt-export-quota)
+
 # 刚果（金）钴出口配额制度
 
 > 继2025年2月实施临时钴出口禁令（并于2025年6月延长）之后，刚果（金）于2025年10月推出出口配额制度，将2026年和2027年的年度出口上限设定为96,600公吨（其中87,000吨用于分配，9,600吨用于政府战略储备）。鉴于自2026年年中以来钴价持续下跌，ARECOMS于11月9日通过第002/ARECOMS/2026号决定，并于11月23日在第2026/004号公报中宣布，自2026年11月30日起全面暂停所有钴出口，冻结未使用配额，并计划于2027年3月下旬进行为期四个月后的审查。
@@ -123,3 +125,6 @@ ARECOMS指出，原因包括自2026年年中以来国际钴价持续下跌、全
 ## 引用本页
 
 Mimirwiki. "刚果（金）钴出口配额制度." 版本 ec124fbb, 2026-12-02. https://mimirwiki.com/zh/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/drc-cobalt-export-quota](https://mimirwiki.com/zh/wiki/drc-cobalt-export-quota)

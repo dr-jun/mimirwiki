@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/grand-theft-auto-vi](https://mimirwiki.com/hi/wiki/grand-theft-auto-vi)
+
 # ग्रैंड थेफ्ट ऑटो VI (Grand Theft Auto VI)
 
 > 19 नवंबर 2026 को PlayStation 5 और Xbox Series X|S के लिए दुनिया भर में जारी Grand Theft AutoVI ने पहले दिन $3.79 अरब की खुदरा बिक्री और रिलीज़ से पहले 32.5 मिलियन यूनिट की बिक्री दर्ज की, और सभी मनोरंजन माध्यमों में वैश्विक बॉक्स-ऑफिस रिकॉर्ड तोड़े। Standard Edition ($79.99) और Ultimate Edition ($99.99) में उपलब्ध इस गेम को जून 2026 में प्री-ऑर्डर की शुरुआत और Netflix पर लगभग 30 मिनट के Extended Look गेमप्ले विशेष सहित एक व्यापक मार्केटिंग अभियान के बाद Metacritic पर 99 स्कोर मिला।
@@ -134,3 +136,6 @@ Grand Theft Auto VI वाइस सिटी और अमेरिका क�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ग्रैंड थेफ्ट ऑटो VI (Grand Theft Auto VI)." संस्करण dad47063, 2026-11-24. https://mimirwiki.com/hi/wiki/grand-theft-auto-vi
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/grand-theft-auto-vi](https://mimirwiki.com/hi/wiki/grand-theft-auto-vi)

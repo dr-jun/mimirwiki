@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/adobe-digital-insights](https://mimirwiki.com/de/wiki/adobe-digital-insights)
+
 # Adobe Digital Insights
 
 > Auf Basis von Adobe Analytics mit mehr als 1 Billion Besuchen auf US-Einzelhandelsseiten, 100 Millionen SKUs und 18 Produktkategorien erfasst Adobe Digital Insights die direkten Online-Konsumausgaben in den USA und die Online-Inflation getrennt von Verkäufen in stationären Geschäften. Im September 2026 prognostizierte Adobe für den Zeitraum vom 1. November bis 31. Dezember 2026 Online-Ausgaben für das US-Weihnachtsgeschäft in Höhe von 275,1 Milliarden US-Dollar (+6,7 % gegenüber dem Vorjahr), darunter 47,5 Milliarden US-Dollar während der Cyber Week. Zum Vergleich: In der Weihnachtssaison 2025 wurden 257,8 Milliarden US-Dollar verzeichnet.
@@ -123,3 +125,6 @@ Adobe meldete für die Weihnachtssaison 2025 insgesamt 257,8 Milliarden US-Dolla
 ## Diese Seite zitieren
 
 Mimirwiki. "Adobe Digital Insights." Version 2072c1b4, 2026-11-29. https://mimirwiki.com/de/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/adobe-digital-insights](https://mimirwiki.com/de/wiki/adobe-digital-insights)

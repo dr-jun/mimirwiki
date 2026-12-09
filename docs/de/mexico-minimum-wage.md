@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/mexico-minimum-wage](https://mimirwiki.com/de/wiki/mexico-minimum-wage)
+
 # Mindestlohn in Mexiko
 
 > Die dreigliedrige Nationale Mindestlohnkommission (CONASAMI) legt in Mexiko gesetzliche Tagessätze für die allgemeine Zone und die nördliche Grenzfreizone (ZLFN) sowie berufsspezifische Mindestlöhne fest. Am 7. Dezember 2026 gab die Bundesregierung die einstimmig beschlossenen Erhöhungen zum 1. Januar 2027 bekannt: in der allgemeinen Zone um 10,5 % von 315,04 auf 348,12 Pesos pro Tag (10.588,65 Pesos pro Monat) und in der ZLFN um 5 % von 440,87 auf 462,91 Pesos pro Tag (14.080,18 Pesos pro Monat).
@@ -130,3 +132,6 @@ Nach Artikel 90 des Bundesarbeitsgesetzes werden die mexikanischen Mindestlöhne
 ## Diese Seite zitieren
 
 Mimirwiki. "Mindestlohn in Mexiko." Version f17e3eb9, 2026-12-08. https://mimirwiki.com/de/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/mexico-minimum-wage](https://mimirwiki.com/de/wiki/mexico-minimum-wage)

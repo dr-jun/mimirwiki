@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/wiki/eu-hybrid-vehicle-safeguards)
+
 # EU Hybrid Vehicle Safeguards
 
 > EU Hybrid Vehicle Safeguards are provisional European Union import quotas taking effect on December 1, 2026, for new hybrid (HEV, including mild hybrids) and plug-in hybrid (PHEV) passenger cars from all origins. China receives a 191,780-vehicle quota through June 18, 2027 (350,000 annualized), and imports exceeding allocated quotas are prohibited while the Commission completes its investigation.
@@ -118,3 +120,6 @@ China is allocated 191,780 vehicles for the provisional period from December 1, 
 ## Cite this page
 
 Mimirwiki. "EU Hybrid Vehicle Safeguards." Version ab412066, 2026-11-27. https://mimirwiki.com/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/wiki/eu-hybrid-vehicle-safeguards)

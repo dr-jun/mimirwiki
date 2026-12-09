@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/grand-theft-auto-vi](https://mimirwiki.com/ko/wiki/grand-theft-auto-vi)
+
 # 그랜드 테프트 오토 VI (Grand Theft Auto VI)
 
 > 2026년 11월 19일 플레이스테이션 5(PlayStation 5)와 엑스박스 시리즈 X|S(Xbox Series X|S)로 전 세계 동시 출시된 GTA VI는 출시 첫날(Day One) 소매 매출 37억 9,000만 달러($3.79B)와 사전 판매량 3,250만 장을 기록하며 영화·음악·게임을 통틀어 엔터테인먼트 역사상 최대 출시 흥행 기록을 경신했다. 스탠다드 에디션 79.99달러, 얼티밋 에디션 99.99달러로 책정되었으며, 2026년 6월 사전 예약 개시와 넷플릭스(Netflix)를 통한 약 30분 분량의 게임플레이 스페셜('An Extended Look') 공개에 이어 출시 직후 메타크리틱(Metacritic) 평점 99점을 달성했다.
@@ -134,3 +136,6 @@ GTA 6는 출시와 함께 메타크리틱(Metacritic) 평점 100점 만점에 99
 ## 이 문서 인용하기
 
 Mimirwiki. "그랜드 테프트 오토 VI (Grand Theft Auto VI)." 버전 319d7386, 2026-11-24. https://mimirwiki.com/ko/wiki/grand-theft-auto-vi
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/grand-theft-auto-vi](https://mimirwiki.com/ko/wiki/grand-theft-auto-vi)

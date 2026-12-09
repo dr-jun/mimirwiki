@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-pillowfort
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/google-pillowfort](https://mimirwiki.com/ja/wiki/google-pillowfort)
+
 # Google Pillowfort
 
 > Google Pillowfortは、Google Labsが2026年12月3日に公開した実験的なウェブアプリで、Gemini 4モデルファミリーを使い、プロンプトやスケッチをもとに2D・3Dゲームを制作し、共同で編集できる。公開時は7か国の18歳以上が対象で、プレイと編集の切り替え、画面への注釈、リンク共有、リミックス、ZIP形式での書き出しに対応する。
@@ -122,3 +124,6 @@ Google Pillowfortは、Google Labsが2026年12月3日に公開した実験的な
 ## このページを引用する
 
 Mimirwiki. "Google Pillowfort." 版 dc510a2f, 2026-12-04. https://mimirwiki.com/ja/wiki/google-pillowfort
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/google-pillowfort](https://mimirwiki.com/ja/wiki/google-pillowfort)

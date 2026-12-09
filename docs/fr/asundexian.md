@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/asundexian
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/asundexian](https://mimirwiki.com/fr/wiki/asundexian)
+
 # Asundexian
 
 > L'asundexian (commercialisé sous le nom de Sunharbo) est un inhibiteur oral à petite molécule du facteur XI de coagulation activé (facteur XIa), développé par Bayer pour prévenir les AVC thrombotiques. Le 9 novembre 2026, la FDA américaine a approuvé le Sunharbo 50 mg, à prendre une fois par jour, en association avec un traitement antiplaquettaire, pour réduire le risque d'AVC chez les adultes ayant présenté récemment un AVC ischémique non cardioembolique d'intensité légère à modérée ou un AIT à haut risque. Dans l'essai de phase 3 OCEANIC-STROKE, qui a inclus 12 327 patients, l'asundexian a réduit le risque d'AVC ischémique de 26 % par rapport au placebo, sans augmenter le taux global de saignements majeurs.
@@ -187,3 +189,6 @@ La National Medical Products Administration (NMPA) chinoise a approuvé l'asunde
 ## Citer cette page
 
 Mimirwiki. "Asundexian." Version b36296e8, 2026-11-23. https://mimirwiki.com/fr/wiki/asundexian
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/asundexian](https://mimirwiki.com/fr/wiki/asundexian)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/atlantic-hurricane-season](https://mimirwiki.com/fr/wiki/atlantic-hurricane-season)
+
 # Saison des ouragans dans l'Atlantique
 
 > La saison des ouragans dans l'Atlantique s'étend officiellement du 1er juin au 30 novembre, avec en moyenne 14 tempêtes nommées, 7 ouragans et 3 ouragans majeurs selon la climatologie de la NOAA. Influencée par un El Niño très intense, la saison atlantique 2026 s'est achevée le 30 novembre 2026 sous la normale avec 10 tempêtes nommées et 1 ouragan (l'ouragan majeur Isaias à 120 mph de vents maximaux), contre une prévision d'août de la NOAA de 7 à 13 tempêtes nommées.
@@ -123,3 +125,6 @@ Après la clôture de la saison le 30 novembre, le National Hurricane Center pub
 ## Citer cette page
 
 Mimirwiki. "Saison des ouragans dans l'Atlantique." Version 0661068e, 2026-12-01. https://mimirwiki.com/fr/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/atlantic-hurricane-season](https://mimirwiki.com/fr/wiki/atlantic-hurricane-season)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/post-quantum-cryptography
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/post-quantum-cryptography](https://mimirwiki.com/ar/wiki/post-quantum-cryptography)
+
 # التشفير ما بعد الكم
 
 > يشمل التشفير ما بعد الكم (PQC) خوارزميات تشفير وتوقيع رقمي تقاوم هجمات الحواسيب التقليدية والكمومية المستقبلية. أقرّ المعهد الوطني الأمريكي للمعايير والتكنولوجيا (NIST) معاييره الرئيسية (FIPS 203 ‏ML-KEM وFIPS 204 ‏ML-DSA وFIPS 205 ‏SLH-DSA) في أغسطس 2024، وأصدر تقرير الانتقال NIST IR 8547 في أكتوبر 2026. وفي ديسمبر 2026، أكّد المعهد ثقته بمعاييره وبدأ إعداد جدول زمني أسرع للتخلي عن المعايير المعرّضة للهجمات الكمومية، فيما قدّمت أوبن إيه آي وأنثروبيك موعد انتقالهما إلى النصف الأول من 2027.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "التشفير ما بعد الكم." الإصدار dc7ba0cd, 2026-12-06. https://mimirwiki.com/ar/wiki/post-quantum-cryptography
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/post-quantum-cryptography](https://mimirwiki.com/ar/wiki/post-quantum-cryptography)

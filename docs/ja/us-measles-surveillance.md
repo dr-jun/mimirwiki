@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-measles-surveillance](https://mimirwiki.com/ja/wiki/us-measles-surveillance)
+
 # 米国の麻疹サーベイランス
 
 > CDCは各保健管轄区域から報告された米国の麻疹確定症例数および集団感染数を公表しており、これらは毎年、汎米保健機構（PAHO）の排除基準に照らして審査されます。2026年11月24日時点（CDCの2026年12月1日付サーベイランスページで公表）で、2026年には47管轄区域で6,039例の確定症例と43件の新規集団感染が報告されており、2025年の2,289例から増加しました。2026年11月17日、CDCとPAHOは、2025年1月20日に始まった単一の感染連鎖が12か月以上持続したため、米国が麻疹排除国としての地位を失ったと発表しました。
@@ -127,3 +129,6 @@ CDCが公表する集計には、最新の週次締め切り時点（2026年11�
 ## このページを引用する
 
 Mimirwiki. "米国の麻疹サーベイランス." 版 b0e2fab5, 2026-12-02. https://mimirwiki.com/ja/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-measles-surveillance](https://mimirwiki.com/ja/wiki/us-measles-surveillance)

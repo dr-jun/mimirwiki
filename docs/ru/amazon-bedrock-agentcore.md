@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ru/wiki/amazon-bedrock-agentcore)
+
 # Amazon Bedrock AgentCore
 
 > Amazon Bedrock AgentCore предоставляет управляемую среду выполнения ИИ-агентов и средства применения политик, наблюдаемости и оценки. 12 ноября 2026 года среда выполнения нового поколения стала стандартной. 1 декабря на re:Invent 2026 AWS объявила об учёте расходов по отдельным агентам и группам агентов, снижении стоимости оценок и подключении сторонних средств контроля в AgentCore Policy. Согласно документации AWS, функции AgentCore и инференс базовых моделей тарифицируются отдельно.
@@ -115,3 +117,6 @@ Amazon Bedrock AgentCore предназначена для эксплуатац�
 ## Цитировать эту страницу
 
 Mimirwiki. "Amazon Bedrock AgentCore." Версия 75656908, 2026-12-05. https://mimirwiki.com/ru/wiki/amazon-bedrock-agentcore
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ru/wiki/amazon-bedrock-agentcore)

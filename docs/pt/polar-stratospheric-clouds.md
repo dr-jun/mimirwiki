@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/polar-stratospheric-clouds](https://mimirwiki.com/pt/wiki/polar-stratospheric-clouds)
+
 # Nuvens estratosféricas polares
 
 > As nuvens estratosféricas polares (PSCs) formam-se no inverno, entre 15 e 30 km de altitude, quando o ar da estratosfera polar esfria abaixo de cerca de 195 K. São compostas por gotículas de solução ternária super-resfriada, cristais de tri-hidrato de ácido nítrico ou gelo de água. As PSCs de gelo, chamadas nuvens nacaradas, exibem iridescência por difração e interferência da luz. Na superfície das partículas das PSCs ocorrem reações heterogêneas que ativam o cloro e reduzem o ozônio estratosférico.
@@ -124,3 +126,6 @@ O Spaceweather.com informou que o fenômeno de 6 de dezembro de 2026 ocorreu ant
 ## Citar esta página
 
 Mimirwiki. "Nuvens estratosféricas polares." Versão dd2207d2, 2026-12-07. https://mimirwiki.com/pt/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/polar-stratospheric-clouds](https://mimirwiki.com/pt/wiki/polar-stratospheric-clouds)

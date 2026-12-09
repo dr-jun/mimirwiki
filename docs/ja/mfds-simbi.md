@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-simbi
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mfds-simbi](https://mimirwiki.com/ja/wiki/mfds-simbi)
+
 # MFDS SIMBI
 
 > 2026年12月2日に正式稼働したMFDS SIMBIは、2026年から2028年にかけて総額223億ウォンが投じられる複数年事業の一環として構築され、審査官と製薬企業の双方を支援する。審査官向けには提出資料の要約・翻訳、過去の承認記録の検索・比較、優秀審査基準（GRP）に沿った審査報告書案の作成を行う一方、最終的な科学的判断は専門審査官が担う。企業向けには申請前のAI自己点検、法令・指針検索、原薬登録（DMF）変更連携通知を提供する。2026年は新薬およびジェネリック医薬品の品質・同等性審査から開始し、2028年までに全医薬品審査分野へ拡大する計画である。
@@ -123,3 +125,6 @@ MFDSは2026年から2028年にかけて、医薬品AI審査および産業支援
 ## このページを引用する
 
 Mimirwiki. "MFDS SIMBI." 版 e0a4f465, 2026-12-02. https://mimirwiki.com/ja/wiki/mfds-simbi
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mfds-simbi](https://mimirwiki.com/ja/wiki/mfds-simbi)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/gptbot
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/gptbot](https://mimirwiki.com/ar/wiki/gptbot)
+
 # GPTBot
 
 > حتى أواخر 2026، يعرّف GPTBot نفسه بالمعرّف GPTBot/1.4 (+https://openai.com/gptbot)، وتنشر OpenAI بادئات عناوين IPv4 الصادرة عنه للتحقق منها في openai.com/gptbot.json (18 نطاقًا بصيغة CIDR في 22 سبتمبر 2026). يمكن للمواقع منع جمع محتواها للتدريب عبر robots.txt (RFC 9309) بحظر GPTBot، مع السماح لـ OAI-SearchBot (39 نطاق IPv4) للحفاظ على ظهورها في نتائج بحث ChatGPT. وتشمل المعايير الناشئة لدى IETF تفضيلات استخدام المحتوى في الذكاء الاصطناعي (aipref) والتوقيعات التشفيرية لمصادقة روبوتات الويب (Web Bot Auth).
@@ -142,3 +144,6 @@ User-agent: OAI-SearchBot Allow: / ```
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "GPTBot." الإصدار 34b07aa7, 2026-11-24. https://mimirwiki.com/ar/wiki/gptbot
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/gptbot](https://mimirwiki.com/ar/wiki/gptbot)

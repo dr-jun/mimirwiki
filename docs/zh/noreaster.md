@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/noreaster](https://mimirwiki.com/zh/wiki/noreaster)
+
 # 东北风暴（Nor'easter）
 
 > 东北风暴是形成于美国东海岸的大型温带沿海气旋，因其逆时针旋转、从东北方向强劲吹来的风而得名。它多见于9月至次年4月，一场东北风暴可同时带来沿海强降雨、内陆降雪、猛烈大风和沿海洪水。2026年11月NOAA对感恩节周沿海风暴的预报即为例证。
@@ -115,3 +117,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "东北风暴（Nor'easter）." 版本 2c0de684, 2026-11-28. https://mimirwiki.com/zh/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/noreaster](https://mimirwiki.com/zh/wiki/noreaster)

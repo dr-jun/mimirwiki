@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/wiki/frontier-ai-safety-evaluations)
+
 # Frontier AI safety evaluations
 
 > Frontier AI safety evaluations test whether advanced AI systems pose severe risks in cybersecurity, loss of human control, persuasion, or national security. State-backed institutes including the UK AI Security Institute (AISI, renamed in February 2025) and US NIST Center for AI Standards and Innovation (CAISI) conduct pre-deployment evaluations under developer agreements. On December 8, 2026, Microsoft published 'AI Safety Can't Wait', calling for expanded testing, statutory limits on dangerous capabilities, risk-based KYC controls, and international alignment.
@@ -120,3 +122,6 @@ No. The UK AI Security Institute states that evaluation science is still too nas
 ## Cite this page
 
 Mimirwiki. "Frontier AI safety evaluations." Version 09568edf, 2026-12-09. https://mimirwiki.com/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/wiki/frontier-ai-safety-evaluations)

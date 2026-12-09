@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # Gesamtimmobilienbesitzsteuer (Comprehensive Real Estate Holding Tax, Südkorea)
 
 > Die Gesamtimmobilienbesitzsteuer Südkoreas gilt für Wohnimmobilien mit einem amtlichen Wert über 900 Mio. KRW (1,2 Mrd. KRW für Eigentümer eines einzigen Hauses im Haushalt) und für Grundstücke oberhalb der gesetzlichen Freibeträge zum 1. Juni. Für 2026 benachrichtigte die NTS rund 820.000 Steuerpflichtige (insgesamt 6,0 Billionen KRW). Zahlung und Antrag auf Ratenzahlung sind bis 2026-12-15 fällig, Stundungsanträge bis 2026-12-12.
@@ -110,3 +112,6 @@ Steuerpflichtige können bis zum 15. Dezember 2026 über Hometax eine freiwillig
 ## Diese Seite zitieren
 
 Mimirwiki. "Gesamtimmobilienbesitzsteuer (Comprehensive Real Estate Holding Tax, Südkorea)." Version 59a7de0b, 2026-11-26. https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea)

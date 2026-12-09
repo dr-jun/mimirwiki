@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xiaomi-18-series
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/xiaomi-18-series](https://mimirwiki.com/hi/wiki/xiaomi-18-series)
+
 # Xiaomi 18 सीरीज़
 
 > Xiaomi 18 सीरीज़ को 2026 के अंत में पेश किया गया। Xiaomi और Leica ने 17 नवंबर को Xiaomi 18 Pro और 18 Pro Max का आधिकारिक अनावरण किया। ये मॉडल 27 नवंबर को जापान में बिक्री के लिए आए और फ़्रांस जैसे यूरोपीय बाज़ारों में भी जारी किए गए। दोनों Pro मॉडलों में 2 नैनोमीटर वाला Snapdragon 8 Elite Gen 6 प्लेटफ़ॉर्म, Leica Summilux ऑप्टिक्स वाले दो 200 मेगापिक्सेल कैमरे और पीछे 2.7 इंच की स्क्रीन है। मानक Xiaomi 18 की घोषणा 3 दिसंबर को पहले चीन के लिए हुई। इसकी सटीक खुदरा कीमत और वैश्विक उपलब्धता की पुष्टि नहीं हुई थी।
@@ -126,3 +128,6 @@ Xiaomi और Leica ने 17 नवंबर 2026 को Xiaomi 18 Pro और 1
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Xiaomi 18 सीरीज़." संस्करण 9ffe7d4d, 2026-12-06. https://mimirwiki.com/hi/wiki/xiaomi-18-series
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/xiaomi-18-series](https://mimirwiki.com/hi/wiki/xiaomi-18-series)

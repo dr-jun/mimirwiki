@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/fc-barcelona](https://mimirwiki.com/ja/wiki/fc-barcelona)
+
 # FCバルセロナ
 
 > FCバルセロナは、ハンジ・フリック（Hansi Flick）が指揮するバルセロナ拠点のサッカークラブである。2026年11月25日、2026-27シーズンのUEFAチャンピオンズリーグ リーグフェーズ第5節でアウェーのバクーにおいてサバーFKに4-1で勝利した。得点は、アンソニー・ゴードン（Anthony Gordon）の2得点と、カリム・アデイェミ（Karim Adeyemi）およびガブリエル・ジェズス（Gabriel Jesus）の各1得点である。
@@ -113,3 +115,6 @@ FCバルセロナがアウェーのバクーで4-1で勝利しました。アン
 ## このページを引用する
 
 Mimirwiki. "FCバルセロナ." 版 c95f2565, 2026-11-25. https://mimirwiki.com/ja/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/fc-barcelona](https://mimirwiki.com/ja/wiki/fc-barcelona)

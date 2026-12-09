@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/molmoweb-2](https://mimirwiki.com/zh/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > MolmoWeb 2 是艾伦人工智能研究所（Ai2）于 2026 年 12 月 2 日以 Apache-2.0 许可证发布的开放视觉网页智能体系列，提供 40 亿、90 亿和 270 亿参数版本。该系列基于 Qwen3.5 和 Qwen3.6 多模态模型，经过两阶段监督微调和真实网站上的强化学习，并公开了模型权重、数据集、训练代码和评测工具。
@@ -128,3 +130,6 @@ MolmoWeb 2 是艾伦人工智能研究所（Ai2）于 2026 年 12 月 2 日发�
 ## 引用本页
 
 Mimirwiki. "MolmoWeb 2." 版本 cdcb54a4, 2026-12-07. https://mimirwiki.com/zh/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/molmoweb-2](https://mimirwiki.com/zh/wiki/molmoweb-2)

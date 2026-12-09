@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/cw-lrd-z10](https://mimirwiki.com/de/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > CW-LRD-z10 wurde am 24. November 2026 in The Astrophysical Journal Letters veröffentlicht und am 25. November 2026 vom Kavli IPMU der Universität Tokio bekanntgegeben. Die gemessene spektroskopische Rotverschiebung beträgt z = 10,36, was etwa 450 Millionen Jahren nach dem Urknall entspricht. Forschende beschreiben ihn als bislang am weitesten entfernten LRD-Kandidaten. Für seine endgültige Einordnung, den Nachweis eines Schwarzen Lochs und dessen Masse sind jedoch weitere Beobachtungen nötig.
@@ -114,3 +116,6 @@ CW-LRD-z10 wurde mit dem James-Webb-Weltraumteleskop (JWST) beobachtet. Ein inte
 ## Diese Seite zitieren
 
 Mimirwiki. "CW-LRD-z10." Version 5bba0b68, 2026-11-29. https://mimirwiki.com/de/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/cw-lrd-z10](https://mimirwiki.com/de/wiki/cw-lrd-z10)

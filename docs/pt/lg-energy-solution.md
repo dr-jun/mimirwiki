@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/lg-energy-solution](https://mimirwiki.com/pt/wiki/lg-energy-solution)
+
 # LG Energy Solution
 
 > Com 15 fábricas na Coreia do Sul, na Europa e na América do Norte, a LG Energy Solution registrou receita consolidada de 9,6 trilhões de won sul-coreanos (KRW) no terceiro trimestre de 2026, alta de 27,6% ante o trimestre anterior, e lucro operacional de 756 bilhões de KRW. O resultado foi impulsionado pelo aumento dos embarques de produtos para armazenamento de energia e veículos elétricos na América do Norte. Após detectar um ataque cibernético externo na madrugada de 6 de dezembro de 2026, a empresa suspendeu preventivamente a produção nas 15 fábricas. Em 7 de dezembro, informou que 7 delas haviam concluído as inspeções dos sistemas e retomado a produção até as 15h, no horário da Coreia do Sul (KST).
@@ -114,3 +116,6 @@ A empresa está ampliando a capacidade de produção local de baterias LFP para 
 ## Citar esta página
 
 Mimirwiki. "LG Energy Solution." Versão 3e8bdff7, 2026-12-07. https://mimirwiki.com/pt/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/lg-energy-solution](https://mimirwiki.com/pt/wiki/lg-energy-solution)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-climate-stress-testing](https://mimirwiki.com/ru/wiki/korea-climate-stress-testing)
+
 # Климатическое стресс-тестирование в Южной Корее
 
 > Банк Кореи (BOK), Служба финансового надзора (FSS) и Метеорологическое управление Кореи (KMA) совместно проводят климатическое стресс-тестирование. Предыдущие тесты охватывали период с 2025 по 2100 год. Краткосрочный тест 2026 года оценивает физические, переходные и комбинированные климатические риски для 39 южнокорейских банков и страховщиков в 2026–2030 годах. По результатам, опубликованным 4 декабря 2026 года, при комбинированном шоке ВВП в 2028 году может оказаться на 2,5 % ниже базового уровня, а инфляция на 0,96 процентного пункта выше.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Климатическое стресс-тестирование в Южной Корее." Версия e9d3388f, 2026-12-05. https://mimirwiki.com/ru/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-climate-stress-testing](https://mimirwiki.com/ru/wiki/korea-climate-stress-testing)

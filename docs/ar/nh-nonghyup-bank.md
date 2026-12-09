@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nh-nonghyup-bank](https://mimirwiki.com/ar/wiki/nh-nonghyup-bank)
+
 # بنك NH نونغهيوب (NH NongHyup Bank)
 
 > بنك NH نونغهيوب بنك تجاري كوري جنوبي تأسس في 2 مارس 2012 من خلال فصل نشاط الائتمان في الاتحاد الوطني للتعاونيات الزراعية ضمن مجموعة نونغهيوب المالية. وفي 27 نوفمبر 2026، أفادت وسائل الإعلام الكورية بأن البنك حصل على أعلى درجة في كوريا الجنوبية لشهادة جودة البيانات غير المنظمة («الفئة أ من النوع المركّب» (Complex-type Class A)) للبيانات الصوتية والنصية الجاهزة للذكاء الاصطناعي.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بنك NH نونغهيوب (NH NongHyup Bank)." الإصدار 963f4af2, 2026-11-27. https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nh-nonghyup-bank](https://mimirwiki.com/ar/wiki/nh-nonghyup-bank)

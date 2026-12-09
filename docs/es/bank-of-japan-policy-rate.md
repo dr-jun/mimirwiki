@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate)
+
 # Tasa de política del Banco de Japón
 
 > Tras poner fin en marzo de 2024 a su marco de flexibilización monetaria a gran escala vigente durante más de una década, el Banco de Japón elevó gradualmente su tasa de interés de política hasta alrededor del 1,25 por ciento al 30 de noviembre de 2026. En un discurso pronunciado el 30 de noviembre de 2026 en Nagoya, el gobernador del BOJ, Kazuo Ueda, señaló que las condiciones financieras siguen siendo acomodaticias y que el banco continuará subiendo la tasa de política y ajustando el grado de estímulo monetario según la evolución de la economía y los precios. La próxima Reunión de Política Monetaria programada se celebrará del 17 al 18 de diciembre de 2026, y las decisiones oficiales de política siguen siendo distintas de las declaraciones del gobernador, las expectativas del mercado y los calendarios de compra de bonos JGB.
@@ -123,3 +125,6 @@ No. Las compras directas de Bonos del Gobierno de Japón siguen un calendario tr
 ## Citar esta página
 
 Mimirwiki. "Tasa de política del Banco de Japón." Versión fbe0be98, 2026-12-02. https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate)

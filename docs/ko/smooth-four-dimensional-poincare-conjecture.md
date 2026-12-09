@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ko/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # 4차원 매끄러운 푸앵카레 추측
 
 > 1982년 마이클 프리드먼은 위상적 4차원 푸앵카레 추측을 증명해 해당 다양체가 S^4와 위상동형(homeomorphic)임을 보였으나, 매끄러운 미분동형 여부는 미해결로 남았다. 반례가 존재한다면 이를 이국적 4차원 구면(exotic 4-sphere)이라 부른다. 2026년 12월 4일 OpenAI는 github.com/openai/math 저장소에 내부 AI 모델이 생성한 프리프린트 6편(family 381)과 Lean 형식화를 게시하며 호바노프 호몰로지와 비가환 모노폴을 통한 이국적 4차원 구면 구성을 주장했으나, 독립 검증과 동료 심사, Lean 공리·의존성 감사는 아직 확인되지 않았다.
@@ -118,3 +120,6 @@ family 381 묶음의 6편은 호바노프 호몰로지 및 스카인 폭 스윕 
 ## 이 문서 인용하기
 
 Mimirwiki. "4차원 매끄러운 푸앵카레 추측." 버전 35a992c9, 2026-12-07. https://mimirwiki.com/ko/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ko/wiki/smooth-four-dimensional-poincare-conjecture)

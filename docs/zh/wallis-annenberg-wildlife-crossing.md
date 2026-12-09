@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/zh/wiki/wallis-annenberg-wildlife-crossing)
+
 # 沃利斯·安嫩伯格野生动物通道
 
 > 沃利斯·安嫩伯格野生动物通道位于加利福尼亚州洛杉矶县利伯蒂峡谷，横跨美国101号高速公路的10条车道，重新连通圣莫尼卡山脉和西米丘陵。该通道由加州交通局与公私合作伙伴共同建设，于2026年12月2日举行剪彩仪式并正式开放。美国国家公园管理局（NPS）正牵头使用远程野生动物摄像机开展科学监测，评估各物种的通行情况与栖息地连通性。
@@ -114,3 +116,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "沃利斯·安嫩伯格野生动物通道." 版本 71a8d475, 2026-12-05. https://mimirwiki.com/zh/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/zh/wiki/wallis-annenberg-wildlife-crossing)

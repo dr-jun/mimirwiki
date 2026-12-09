@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/flung-8b](https://mimirwiki.com/pt/wiki/flung-8b)
+
 # FLUNG 8B
 
 > FLUNG 8B é um modelo de fluxo de linguagem com pesos abertos, treinado do zero pela Black Forest Labs com cerca de 1 trilhão de tokens de texto de código aberto e lançado em 3 de dezembro de 2026 sob a licença CC-BY-NC-4.0. Enquanto modelos autorregressivos geram um token por passagem direta, o FLUNG 8B remove ruído em paralelo em blocos de 128 tokens. Nos testes dos desenvolvedores, atingiu de 2 a 4 tokens por passagem direta e até 6,5 com parada antecipada.
@@ -117,3 +119,6 @@ Não. Segundo a Black Forest Labs, o FLUNG 8B foi treinado do zero por correspon
 ## Citar esta página
 
 Mimirwiki. "FLUNG 8B." Versão a5f726eb, 2026-12-08. https://mimirwiki.com/pt/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/flung-8b](https://mimirwiki.com/pt/wiki/flung-8b)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ibuprofen](https://mimirwiki.com/de/wiki/ibuprofen)
+
 # Ibuprofen
 
 > Ibuprofen ist ein nichtsteroidales Antirheumatikum (NSAID) zur Behandlung von Schmerzen, Entzündungen und Fieber. Es ist rezeptfrei in 200-mg-Dosierungen und verschreibungspflichtig in 400-, 600- und 800-mg-Tabletten erhältlich. Im November 2026 hat GSMS eine in den USA verschreibungspflichtige Charge (GS069303, NDC 51407-841-05) mit 800-mg-Tabletten freiwillig zurückgerufen, da möglicherweise Aluminiumpartikel an der Oberfläche vorhanden sind.
@@ -134,3 +136,6 @@ Die Fachinformation der FDA und MedlinePlus enthalten Warnhinweise (Boxed Warnin
 ## Diese Seite zitieren
 
 Mimirwiki. "Ibuprofen." Version 9e3637d4, 2026-11-26. https://mimirwiki.com/de/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ibuprofen](https://mimirwiki.com/de/wiki/ibuprofen)

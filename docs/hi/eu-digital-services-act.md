@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-digital-services-act](https://mimirwiki.com/hi/wiki/eu-digital-services-act)
+
 # यूरोपीय संघ का डिजिटल सेवा अधिनियम
 
 > यूरोपीय संघ का डिजिटल सेवा अधिनियम (DSA) ऑनलाइन मध्यस्थों और बड़े मंचों के लिए पारदर्शिता, रिपोर्टिंग और प्रणालीगत जोखिम प्रबंधन के दायित्व तय करता है। उल्लंघन की पुष्टि पर वैश्विक वार्षिक कारोबार का 6% तक जुर्माना लग सकता है। 3 दिसंबर 2026 को यूरोपीय आयोग ने प्रारंभिक निष्कर्ष जारी किए कि मेटा ने फ़ेसबुक और इंस्टाग्राम पर धोखाधड़ी वाले विज्ञापनों के मामले में DSA का उल्लंघन किया।
@@ -126,3 +128,6 @@ DSA की प्रवर्तन व्यवस्था के तहत �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ का डिजिटल सेवा अधिनियम." संस्करण 0304c680, 2026-12-04. https://mimirwiki.com/hi/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-digital-services-act](https://mimirwiki.com/hi/wiki/eu-digital-services-act)

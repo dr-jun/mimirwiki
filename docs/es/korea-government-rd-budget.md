@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-government-rd-budget](https://mimirwiki.com/es/wiki/korea-government-rd-budget)
+
 # Presupuesto público de I+D de Corea del Sur
 
 > El presupuesto público de I+D de Corea del Sur financia anualmente la investigación y el desarrollo en los distintos ministerios. El 2 de diciembre de 2026, la Asamblea Nacional aprobó 39,4 billones de wones para 2027 (33,7 billones para I+D principal y 5,7 billones para I+D general), un 11,0 % más que en 2026. El Ministerio de Ciencia y TIC tiene un presupuesto propio de 29,73 billones de wones.
@@ -124,3 +126,6 @@ El Comité de Deliberación del Consejo Asesor Presidencial de Ciencia y Tecnolo
 ## Citar esta página
 
 Mimirwiki. "Presupuesto público de I+D de Corea del Sur." Versión 500621ad, 2026-12-03. https://mimirwiki.com/es/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-government-rd-budget](https://mimirwiki.com/es/wiki/korea-government-rd-budget)

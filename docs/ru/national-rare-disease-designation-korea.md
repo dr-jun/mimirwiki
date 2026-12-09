@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ru/wiki/national-rare-disease-designation-korea)
+
 # Национальная система признания редких заболеваний (Южная Корея)
 
 > Национальная система признания редких заболеваний Южной Кореи представляет собой ежегодную программу KDCA, которая признаёт редкие заболевания, чтобы обеспечить пациентам снижение соплаты по медицинскому страхованию, помощь в оплате лечения и поддержку генетической диагностики. 24 ноября 2026 года KDCA признало 77 заболеваний, доведя общее число до 1 465 в ожидании окончательного одобрения страховым комитетом.
@@ -122,3 +124,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Национальная система признания редких заболеваний (Южная Корея)." Версия e5e5082c, 2026-11-26. https://mimirwiki.com/ru/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ru/wiki/national-rare-disease-designation-korea)

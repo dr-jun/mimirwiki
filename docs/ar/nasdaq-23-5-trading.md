@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading)
+
 # التداول بنظام 23/5 في ناسداك
 
 > يمتد التداول بنظام 23/5 في سوق ناسداك للأوراق المالية من الساعة 9:00 مساء الأحد إلى الساعة 8:00 مساء الجمعة بالتوقيت الشرقي للولايات المتحدة، مع توقف للصيانة من الساعة 8:00 إلى 9:00 مساءً من الاثنين إلى الخميس. وافقت هيئة الأوراق المالية والبورصات الأمريكية على النظام في أبريل 2026 (SR-NASDAQ-2025-109)، وبدأ العمل به في 6 ديسمبر 2026. ويضيف جلسة ليلية من الساعة 9:00 مساءً إلى 4:00 صباحًا تعمل بمحرك مستقل ثانٍ لمطابقة الأوامر، إلى جانب الجلسة النهارية القائمة من الساعة 4:00 صباحًا إلى 8:00 مساءً.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "التداول بنظام 23/5 في ناسداك." الإصدار e87b369d, 2026-12-08. https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading)

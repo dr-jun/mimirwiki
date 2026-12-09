@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/coreweave](https://mimirwiki.com/zh/wiki/coreweave)
+
 # CoreWeave
 
 > CoreWeave 是一家主要面向人工智能的专业云服务商（neocloud），将 NVIDIA Hopper、Blackwell 和 Vera Rubin GPU 集群与 Kubernetes、Slurm 和 CoreWeave Forge 软件结合使用。截至 2026 年 9 月 30 日的第三季度，公司报告营收 37 亿美元，同比增长 168%，调整后营业利润为 3.79 亿美元，待确认收入的合同金额约为 1,330 亿美元，已投入运营的数据中心电力容量超过 1.7 吉瓦。其高资本投入的扩张依靠有担保贷款、客户预付款和经营活动现金流。
@@ -112,3 +114,6 @@ CoreWeave 通过多年期算力合同获得了部分待确认收入，这类合�
 ## 引用本页
 
 Mimirwiki. "CoreWeave." 版本 17aebf42, 2026-12-07. https://mimirwiki.com/zh/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/coreweave](https://mimirwiki.com/zh/wiki/coreweave)

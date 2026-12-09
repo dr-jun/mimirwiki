@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/robots-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/robots-txt](https://mimirwiki.com/ko/wiki/robots-txt)
+
 # robots.txt
 
 > robots.txt는 로봇 배제 프로토콜(RFC 9309)에 따라 웹사이트의 루트 경로(/robots.txt)에 두는 일반 텍스트 파일로, 자동화된 크롤러가 어떤 URI에 접근할 수 있는지 알려 준다. Martijn Koster가 1994년 처음 정리했고, IETF가 2022년 9월 표준화했다. 규칙은 권고 성격이며 접근 인가 기능을 제공하지 않는다.
@@ -187,3 +189,6 @@ RFC 9309에서 HTTP 400-499 응답은 robots.txt를 사용할 수 없음을 뜻�
 ## 이 문서 인용하기
 
 Mimirwiki. "robots.txt." 버전 880ddf57, 2026-11-23. https://mimirwiki.com/ko/wiki/robots-txt
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/robots-txt](https://mimirwiki.com/ko/wiki/robots-txt)

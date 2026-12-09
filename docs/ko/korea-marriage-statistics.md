@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-marriage-statistics](https://mimirwiki.com/ko/wiki/korea-marriage-statistics)
+
 # 한국 혼인 통계
 
 > 한국 혼인 통계는 국가데이터처가 혼인 신고월 기준으로 집계해 매월·매분기 공표하는 공식 인구동향조사(승인번호 제101003호) 통계이다. 2026년 11월 25일 발표된 잠정치 기준 2026년 9월 혼인은 16,299건(전년 동월 대비 -11.7%, 조혼인율 3.9건), 3분기 혼인은 57,799건(전년 동기 대비 -0.8%)이다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 혼인 통계." 버전 8dc5fb9d, 2026-11-30. https://mimirwiki.com/ko/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-marriage-statistics](https://mimirwiki.com/ko/wiki/korea-marriage-statistics)

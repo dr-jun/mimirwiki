@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sitemaps
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/sitemaps](https://mimirwiki.com/hi/wiki/sitemaps)
+
 # साइटमैप (Sitemaps)
 
 > साइटमैप (Sitemaps), Google, Yahoo और Microsoft द्वारा प्रायोजित XML प्रोटोकॉल है। इससे वेबसाइटें क्रॉलिंग के लिए उपलब्ध URL और उनके मेटाडेटा सूचीबद्ध कर सकती हैं। 23 नवंबर 2026 तक, संस्करण 0.9 में हर साइटमैप या इंडेक्स फ़ाइल की सीमा 50,000 प्रविष्टियाँ और संपीड़न के बिना 50 MB है। यह RSS, Atom, टेक्स्ट फ़ाइलों और एक्सटेंशन का समर्थन करता है। सूची से URL खोजने में मदद मिलती है और इंडेक्सिंग का निर्णय सर्च इंजन लेता है।
@@ -199,3 +201,6 @@ sitemaps.org के अक्सर पूछे जाने वाले प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "साइटमैप (Sitemaps)." संस्करण 425d437b, 2026-11-23. https://mimirwiki.com/hi/wiki/sitemaps
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/sitemaps](https://mimirwiki.com/hi/wiki/sitemaps)

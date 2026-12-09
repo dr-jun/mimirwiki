@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/inkling-2-mini](https://mimirwiki.com/ko/wiki/inkling-2-mini)
+
 # 인클링 2 미니 (Inkling 2 Mini)
 
 > 2026년 11월 20일 아파치 2.0으로 공개된 인클링 2 미니(`thinkingmachines/Inkling-2-Mini`)는 100만 토큰 컨텍스트를 지원하는 264억 파라미터 루프형 MoE 비전-언어 모델(유효 활성 5.4B, NVFP4/MXFP8 약 20GB)이다. DeepSWE v1.1 48.2%와 AAv5 20.1점을 기록했으며, 11월 29일 기준 DGX Spark용 TensorFold v3 구성과 10.10GB 2.5 bpw EXL3 파생 압축판이 공개됐다.
@@ -191,3 +193,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "인클링 2 미니 (Inkling 2 Mini)." 버전 5c3c2ee0, 2026-11-30. https://mimirwiki.com/ko/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/inkling-2-mini](https://mimirwiki.com/ko/wiki/inkling-2-mini)

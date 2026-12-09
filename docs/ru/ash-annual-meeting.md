@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ash-annual-meeting](https://mimirwiki.com/ru/wiki/ash-annual-meeting)
+
 # Ежегодный конгресс ASH
 
 > Ежегодный конгресс ASH является ведущей в мире ежегодной конференцией по классической гематологии и онкогематологии. Обычно на рассмотрение поступает более 8 000 заявок, а свыше 5 000 тезисов принимают для устных и стендовых докладов. 68-й конгресс запланирован на 12–15 декабря 2026 года в Новом Орлеане и онлайн. Тезисы основного приёма опубликованы 4 ноября 2026 года, а публикация тезисов с новыми результатами запланирована на 7 декабря 2026 года в 09:00 по восточному времени США. Тезисы конференции содержат предварительные данные по сравнению с полноформатными рецензируемыми статьями.
@@ -129,3 +131,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Ежегодный конгресс ASH." Версия d94fee08, 2026-12-06. https://mimirwiki.com/ru/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ash-annual-meeting](https://mimirwiki.com/ru/wiki/ash-annual-meeting)

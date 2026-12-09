@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/big-ten-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/big-ten-football-championship-game](https://mimirwiki.com/ru/wiki/big-ten-football-championship-game)
+
 # Матч за чемпионство конференции Big Ten по американскому футболу
 
 > Матч за чемпионство Big Ten по американскому футболу ежегодно проводится с 2011 года на стадионе «Лукас Ойл Стэдиум» в Индианаполисе. После расширения College Football Playoff конференция объявила, что матч 5 декабря 2026 года между лидером таблицы «Индианой» и занявшей второе место командой UCLA станет 16-м и последним. Победитель получит трофей имени Эймоса Алонзо Стэгга и автоматически выйдет в плей-офф.
@@ -123,3 +125,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Матч за чемпионство конференции Big Ten по американскому футболу." Версия a5490a88, 2026-12-04. https://mimirwiki.com/ru/wiki/big-ten-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/big-ten-football-championship-game](https://mimirwiki.com/ru/wiki/big-ten-football-championship-game)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/es/wiki/korea-cold-illness-surveillance)
+
 # Sistema de Vigilancia de Enfermedades por Frío de Corea del Sur
 
 > El Sistema de Vigilancia de Enfermedades por Frío de Corea del Sur es una red invernal de la KDCA en ~500 salas de urgencias hospitalarias que opera del 1 de diciembre al 28 de febrero para publicar cifras diarias de hipotermia, congelación, sabañones y muertes sospechosas por frío. En la temporada 2025-2026 se notificaron 364 casos y 14 muertes sospechosas, con un 79,7 % de hipotermia y un 57,4 % en mayores de 65 años; la temporada 2026-2027 comenzó el 1 de diciembre de 2026.
@@ -122,3 +124,6 @@ La KDCA activó el Sistema de Vigilancia de Enfermedades por Frío 2026-2027 el 
 ## Citar esta página
 
 Mimirwiki. "Sistema de Vigilancia de Enfermedades por Frío de Corea del Sur." Versión a3fd3513, 2026-12-01. https://mimirwiki.com/es/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/es/wiki/korea-cold-illness-surveillance)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/hi/wiki/korea-financial-institution-examination-sanctions)
+
 # दक्षिण कोरिया में वित्तीय संस्थाओं का निरीक्षण और दंडात्मक कार्रवाई
 
 > दक्षिण कोरिया में नियमित और तदर्थ निरीक्षण तथा दंडात्मक कार्रवाई की प्रक्रियाएँ वित्तीय सेवा आयोग की स्थापना आदि संबंधी अधिनियम (जिसकी धारा 38 निरीक्षण के अधीन संस्थाओं को परिभाषित करती है), उसके कार्यान्वयन आदेश और वित्तीय संस्थाओं के निरीक्षण तथा दंडात्मक कार्रवाई संबंधी विनियम के अधीन हैं। 27 नवंबर 2026 को FSC और FSS ने संयुक्त रूप से वित्तीय प्रशासन सुधार योजना की घोषणा की। इसमें नियमित निरीक्षणों को निवारक प्रबंधन मूल्यांकन और प्रमुख कमजोरियों की जाँच पर केंद्रित करने, तदर्थ निरीक्षणों की पूर्व सूचना की अवधि सात कार्यदिवस करने और पूर्व सूचना से छूट के आधार सीमित करने का प्रस्ताव था।
@@ -118,3 +120,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में वित्तीय संस्थाओं का निरीक्षण और दंडात्मक कार्रवाई." संस्करण 4998c0c1, 2026-11-29. https://mimirwiki.com/hi/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/hi/wiki/korea-financial-institution-examination-sanctions)

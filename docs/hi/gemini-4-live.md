@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gemini-4-live
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/gemini-4-live](https://mimirwiki.com/hi/wiki/gemini-4-live)
+
 # Gemini 4 Live
 
 > Gemini 4 Live, Google DeepMind का रियल-टाइम मल्टीमॉडल वॉइस मॉडल है, जिसे अलग मॉडल Gemini 4 Live Translate के साथ 2 दिसंबर 2026 को जारी किया गया। Google के अनुसार, यह 0.39 सेकंड में बोलना शुरू करता है। इसमें तर्क-विचार के समायोज्य स्तर, सक्रिय वीडियो विश्लेषण और 2,000 से अधिक पूर्वनिर्धारित आवाज़ें हैं। इसे Google AI Studio, Gemini Live API, Gemini ऐप, Search Live और Antigravity में उपलब्ध कराया जा रहा है।
@@ -141,3 +143,6 @@ Gemini 4 Live, Gemini ऐप और Antigravity में उपलब्ध ह
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Gemini 4 Live." संस्करण f7b246e3, 2026-12-03. https://mimirwiki.com/hi/wiki/gemini-4-live
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/gemini-4-live](https://mimirwiki.com/hi/wiki/gemini-4-live)

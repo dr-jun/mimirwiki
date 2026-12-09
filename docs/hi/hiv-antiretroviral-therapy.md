@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/hi/wiki/hiv-antiretroviral-therapy)
+
 # एचआईवी एंटीरेट्रोवायरल थेरेपी
 
 > एचआईवी एंटीरेट्रोवायरल थेरेपी (ART) प्रतिरक्षा स्वास्थ्य की रक्षा करने तथा एड्स और संचरण को रोकने के लिए एचआईवी प्रतिकृति को दबाती है। UNAIDS के 2026 अनुमानों के अनुसार 2025 में एचआईवी के साथ जी रहे 4.10 करोड़ लोगों में से 3.21 करोड़ (78%) को ART मिल रही थी और उपचार पर मौजूद 95% लोगों में वायरल दमन हासिल हुआ, जबकि लगभग 88 लाख लोग अनुपचारित रहे; WHO के जनवरी 2026 दिशानिर्देश डोल्यूटेग्राविर-आधारित रेजीमेन को पसंदीदा उपचार के रूप में पुनः पुष्ट करते हैं।
@@ -123,3 +125,6 @@ UNAIDS के 2025 अनुमान दिखाते हैं कि वय
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एचआईवी एंटीरेट्रोवायरल थेरेपी." संस्करण 8b6c0e5b, 2026-12-01. https://mimirwiki.com/hi/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/hi/wiki/hiv-antiretroviral-therapy)

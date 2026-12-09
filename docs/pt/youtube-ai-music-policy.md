@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/youtube-ai-music-policy](https://mimirwiki.com/pt/wiki/youtube-ai-music-policy)
+
 # Política do YouTube para músicas geradas por IA
 
 > A política do YouTube prevê rótulos para faixas criadas principalmente com IA generativa, regras de repasse de receitas de assinaturas de música e detecção de semelhança vocal por adesão voluntária. Após iniciar a exibição de rótulos no player em 14 de outubro de 2026, o YouTube anunciou, em 4 de dezembro de 2026, a implementação gradual de mudanças para excluir faixas inteiramente geradas por IA dos repasses, lançar a detecção de semelhança em vozes cantadas e priorizar músicas feitas por pessoas nas recomendações.
@@ -121,3 +123,6 @@ O anúncio do YouTube de 4 de dezembro de 2026 tratou especificamente dos repass
 ## Citar esta página
 
 Mimirwiki. "Política do YouTube para músicas geradas por IA." Versão 1d53cd10, 2026-12-06. https://mimirwiki.com/pt/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/youtube-ai-music-policy](https://mimirwiki.com/pt/wiki/youtube-ai-music-policy)

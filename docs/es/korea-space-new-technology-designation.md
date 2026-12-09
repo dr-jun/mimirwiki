@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-space-new-technology-designation](https://mimirwiki.com/es/wiki/korea-space-new-technology-designation)
+
 # Designación de Nueva Tecnología Espacial de Corea del Sur
 
 > La Designación de Nueva Tecnología Espacial de Corea del Sur es un programa de certificación administrado por la Administración Aeroespacial de Corea (KASA) para evaluar tecnologías espaciales desarrolladas en el país y respaldar su comercialización y adquisición pública. El 25 de noviembre de 2026, KASA anunció cuatro designaciones de la tercera ronda en las categorías de satélites y vehículos de lanzamiento, además de una nueva categoría de space-bio, lo que amplía la certificación más allá de los segmentos tradicionales de hardware.
@@ -115,3 +117,6 @@ El programa es administrado por la Administración Aeroespacial de Corea (KASA).
 ## Citar esta página
 
 Mimirwiki. "Designación de Nueva Tecnología Espacial de Corea del Sur." Versión fb4cbe38, 2026-11-28. https://mimirwiki.com/es/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-space-new-technology-designation](https://mimirwiki.com/es/wiki/korea-space-new-technology-designation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/hi/wiki/us-nonitemizer-charitable-deduction)
+
 # अमेरिकी गैर-आइटमाइज़र धर्मार्थ दान कटौती
 
 > 4 जुलाई 2025 को पब्लिक लॉ 119-21 (धारा 70424, Working Families Tax Cuts) के तहत अधिनियमित और कर वर्ष 2026 (2027 में दाखिल रिटर्न) से प्रभावी यह प्रावधान गैर-आइटमाइज़ करने वाले करदाताओं को पात्र नकद योगदान में 1,000 डॉलर तक (संयुक्त रूप से दाखिल करने वाले विवाहित जोड़ों के लिए 2,000 डॉलर) की कटौती की अनुमति देता है। गैर-नकद दान पात्र नहीं हैं, और 26 U.S.C. section 170(p) धारा 509(a)(3) सहायक संगठनों तथा डोनर-एडवाइज्ड फंड्स (DAF) को दिए गए योगदान को बाहर रखता है। 10 नवंबर 2026 के अनुस्मारक (IR-2026-135) में, IRS ने करदाताओं से 2026 के दान के रिकॉर्ड सुरक्षित रखने का आग्रह किया।
@@ -121,3 +123,6 @@ IRS धर्मार्थ संस्था का नाम, तिथि �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अमेरिकी गैर-आइटमाइज़र धर्मार्थ दान कटौती." संस्करण 69fc15b3, 2026-12-02. https://mimirwiki.com/hi/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/hi/wiki/us-nonitemizer-charitable-deduction)

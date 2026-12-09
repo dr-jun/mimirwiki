@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/title-ix](https://mimirwiki.com/ru/wiki/title-ix)
+
 # Раздел IX (Title IX)
 
 > Раздел IX (20 U.S.C. section 1681) - это федеральный закон США 1972 года, запрещающий дискриминацию по признаку пола в образовательных программах или деятельности с федеральной финансовой поддержкой, применяемый согласно 34 CFR Part 106. Хотя в 1982 году (North Haven v. Bell) Верховный суд постановил, что Раздел IX охватывает дискриминацию в сфере занятости в административном порядке, 30 ноября 2026 года Суд заслушал устные прения по делу Crowther v. Board of Regents (No. 25-183) о наличии у сотрудников частного права на подачу иска по Разделу IX.
@@ -123,3 +125,6 @@ Crowther v. Board of Regents of the University System of Georgia - это дел
 ## Цитировать эту страницу
 
 Mimirwiki. "Раздел IX (Title IX)." Версия d2b8870d, 2026-12-01. https://mimirwiki.com/ru/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/title-ix](https://mimirwiki.com/ru/wiki/title-ix)

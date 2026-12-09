@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/llama-cpp](https://mimirwiki.com/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp is an open-source C/C++ inference engine maintained by ggml-org for running large language models locally on consumer and workstation hardware. On November 26, 2026, ggml-org released an AMD Ryzen and Radeon benchmark dashboard on Hugging Face measuring PP512 prompt processing and TG128 token generation separately from zero context depth across models, builds, and quantizations.
@@ -116,3 +118,6 @@ No. PP512 and TG128 measure execution throughput under specific hardware, build,
 ## Cite this page
 
 Mimirwiki. "llama.cpp." Version 2dac9379, 2026-11-28. https://mimirwiki.com/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/wiki/llama-cpp](https://mimirwiki.com/wiki/llama-cpp)

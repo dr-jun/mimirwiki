@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/digital-euro](https://mimirwiki.com/ko/wiki/digital-euro)
+
 # 디지털 유로 (Digital Euro)
 
 > 디지털 유로는 유럽중앙은행(ECB)과 유로시스템이 유로존의 실물 현금을 보완하기 위해 준비 중인 소매 중앙은행 디지털화폐(CBDC)이다. ECB는 2026년 7월 2027년 하반기 시작하는 12개월 기술·운영 시범 사업 참여사 36곳을 선정했으며, 실제 발행은 유럽연합(EU) 입법 완료와 별도 발행 결정에 달려 있다.
@@ -127,3 +129,6 @@ ECB는 2026년 7월 14일 50건 넘는 신청 중 유로존 36개 결제서비�
 ## 이 문서 인용하기
 
 Mimirwiki. "디지털 유로 (Digital Euro)." 버전 0254ad62, 2026-11-27. https://mimirwiki.com/ko/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/digital-euro](https://mimirwiki.com/ko/wiki/digital-euro)

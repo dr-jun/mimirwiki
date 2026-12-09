@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/3d-nand-flash](https://mimirwiki.com/wiki/3d-nand-flash)
+
 # 3D NAND Flash
 
 > 3D NAND flash is a non-volatile memory technology that stacks flash cells vertically to increase storage density per unit area. Commercial products such as SK hynix's 321-layer QLC client SSDs (1TB and 2TB) differ from research disclosures in the ISSCC 2027 Advance Program, which list 375-layer SK hynix, 5XX-layer Samsung, and 240-layer PLC Solidigm papers.
@@ -122,3 +124,6 @@ SLC caching configures a portion of a multi-bit NAND flash drive to operate temp
 ## Cite this page
 
 Mimirwiki. "3D NAND Flash." Version fe836d53, 2026-11-30. https://mimirwiki.com/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/wiki/3d-nand-flash](https://mimirwiki.com/wiki/3d-nand-flash)

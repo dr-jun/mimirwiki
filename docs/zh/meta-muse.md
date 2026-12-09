@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/meta-muse](https://mimirwiki.com/zh/wiki/meta-muse)
+
 # Meta Muse
 
 > Meta Muse 是由 Meta 的 Muse Spark 模型驱动的个人 AI 智能体，可通过已连接的应用、网站及沃尔玛等零售商的网关执行用户授权的任务。Muse 于 2026 年 9 月在美国上线，11 月扩展至英国，12 月 7 日向欧盟年满 18 岁的用户开放，可通过 iOS、Android、muse.ai 和 WhatsApp 免费使用，并提供可选付费方案。
@@ -133,3 +135,6 @@ Muse 将用户的购物清单或指令转交给沃尔玛智能体网关。沃尔
 ## 引用本页
 
 Mimirwiki. "Meta Muse." 版本 8a976e19, 2026-12-08. https://mimirwiki.com/zh/wiki/meta-muse
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/meta-muse](https://mimirwiki.com/zh/wiki/meta-muse)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sitemaps
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/sitemaps](https://mimirwiki.com/ko/wiki/sitemaps)
+
 # 사이트맵
 
 > 사이트맵(Sitemaps)은 웹사이트가 크롤링 가능한 URL과 메타데이터를 검색엔진에 알리기 위해 사용하는 XML 프로토콜로, Google, Yahoo, Microsoft가 공동 후원한다. 2026-11-23 기준 0.9 버전은 사이트맵과 색인 파일당 최대 50,000개 항목과 압축 해제 기준 50MB를 한도로 정하며, RSS, Atom, 텍스트 파일과 확장을 지원한다. URL 기재는 탐색을 돕지만 색인은 보장되지 않는다.
@@ -199,3 +201,6 @@ sitemaps.org FAQ는 검색엔진에 직접 제출하기, 핑(ping) 보내기, ro
 ## 이 문서 인용하기
 
 Mimirwiki. "사이트맵." 버전 2adc345c, 2026-11-23. https://mimirwiki.com/ko/wiki/sitemaps
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/sitemaps](https://mimirwiki.com/ko/wiki/sitemaps)

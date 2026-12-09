@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nppes-npi-registry
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/nppes-npi-registry](https://mimirwiki.com/ru/wiki/nppes-npi-registry)
+
 # NPPES и национальный идентификатор поставщика (NPI)
 
 > Система NPPES Центров услуг Medicare и Medicaid (CMS) США присваивает национальные идентификаторы поставщиков (NPI), 10-значные стандартные идентификаторы HIPAA для поставщиков медицинских услуг. Публичные данные доступны для поиска в реестре NPI, через API только для чтения и в виде ежемесячных и еженедельных файлов для загрузки. Наличие NPI не подтверждает, что поставщик имеет лицензию или аккредитацию.
@@ -191,3 +193,6 @@ CMS описывает реестр NPI как обновляемый ежедн
 ## Цитировать эту страницу
 
 Mimirwiki. "NPPES и национальный идентификатор поставщика (NPI)." Версия 351045a4, 2026-11-24. https://mimirwiki.com/ru/wiki/nppes-npi-registry
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/nppes-npi-registry](https://mimirwiki.com/ru/wiki/nppes-npi-registry)

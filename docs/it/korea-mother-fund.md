@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-mother-fund](https://mimirwiki.com/it/wiki/korea-mother-fund)
+
 # Korea Fund of Funds
 
 > Il Korea Fund of Funds (Korea Mother Fund) è un fondo di fondi di venture capital sostenuto dal governo sudcoreano, costituito il 15 luglio 2005 e gestito da Korea Venture Investment Corp. I ministeri conferiscono capitale pubblico al fondo, che partecipa come socio a responsabilità limitata a fondi privati di venture capital che finanziano piccole imprese e startup.
@@ -125,3 +127,6 @@ No. I 441.900 miliardi di won citati dalla FSC rappresentano il saldo complessiv
 ## Cita questa pagina
 
 Mimirwiki. "Korea Fund of Funds." Versione 190df793, 2026-12-07. https://mimirwiki.com/it/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-mother-fund](https://mimirwiki.com/it/wiki/korea-mother-fund)

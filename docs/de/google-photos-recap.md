@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/google-photos-recap](https://mimirwiki.com/de/wiki/google-photos-recap)
+
 # Google Fotos Recap
 
 > Google Fotos Recap wurde im Dezember 2024 eingeführt. Die dritte Ausgabe erschien am 7. Dezember 2026 für Android und iOS und ist im Dezember im Karussell der empfohlenen Erinnerungen und im Tab „Sammlungen“ verfügbar. Nutzer können Fotos austauschen, Personen ausblenden, Musik auswählen und Clips mit CapCut-Vorlagen bearbeiten. Bei aktivierten Gemini-Funktionen in Google Fotos stehen zusätzlich von Gemini erstellte Bildunterschriften und thematische Storys zur Verfügung.
@@ -122,3 +124,6 @@ Laut dem Datenschutzbereich für Gemini-Funktionen in Google Fotos werden person
 ## Diese Seite zitieren
 
 Mimirwiki. "Google Fotos Recap." Version ba648c6b, 2026-12-08. https://mimirwiki.com/de/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/google-photos-recap](https://mimirwiki.com/de/wiki/google-photos-recap)

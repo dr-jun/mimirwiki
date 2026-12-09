@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/fr/wiki/seasonal-influenza-surveillance-korea)
+
 # Surveillance saisonnière de la grippe en Corée du Sud
 
 > La surveillance saisonnière de la grippe en Corée du Sud est un système de surveillance sentinelle géré par la Korea Disease Control and Prevention Agency (KDCA). Il suit les taux de syndromes grippaux (ILI) en consultation externe, les taux de détection virale en laboratoire et les hospitalisations sentinelles. Pour la semaine 47 (du 15 au 21 novembre 2026), le KDCA a relevé 41,1 cas d'ILI pour 1 000 consultants (cinquième hausse hebdomadaire consécutive) et un taux de détection virale de 37,7 %, contre 33,1 % la semaine précédente.
@@ -126,3 +128,6 @@ Non. Les chiffres du KDCA pour les hôpitaux de niveau standard (970) et tertiai
 ## Citer cette page
 
 Mimirwiki. "Surveillance saisonnière de la grippe en Corée du Sud." Version 577f87b1, 2026-11-27. https://mimirwiki.com/fr/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/fr/wiki/seasonal-influenza-surveillance-korea)

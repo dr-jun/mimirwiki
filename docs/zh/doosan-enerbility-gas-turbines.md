@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/zh/wiki/doosan-enerbility-gas-turbines)
+
 # 斗山能源燃气轮机
 
 > 斗山能源在韩国昌原制造功率为5至380兆瓦的发电用燃气轮机，主力型号为270兆瓦的H级DGT6-300H S1和380兆瓦的H+级DGT6-300H S2。380兆瓦型号适用于简单循环和联合循环发电。该型号于2026年获得韩国南部发电公司（KOSPO）及美国数据中心客户的订单，斗山能源于同年10月6日宣布向SpaceXAI发运一台该型号机组。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "斗山能源燃气轮机." 版本 2028ce57, 2026-11-30. https://mimirwiki.com/zh/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/zh/wiki/doosan-enerbility-gas-turbines)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/sk-hynix-share-buyback](https://mimirwiki.com/pt/wiki/sk-hynix-share-buyback)
+
 # Programa de recompra de ações da SK hynix
 
 > Em agosto de 2026, a SK hynix aprovou uma recompra de 40 trilhões de KRW com cancelamento integral das ações, a maior operação do tipo na história das empresas listadas na Coreia do Sul, e elevou sua meta de remuneração para 2025 a 2027 a mais de 50% do FCF acumulado. Em 28 de outubro, informou ter concluído a recompra e aprovou outra de 20 trilhões de KRW, metade para cancelamento e metade para remuneração de funcionários. Em 27 de novembro, a Yonhap News informou que a empresa dobrou o limite diário de ordens de compra de cerca de 350 mil para 700 mil ações.
@@ -120,3 +122,6 @@ Não. Todas as ações da recompra de 40 trilhões de KRW aprovada em agosto de 
 ## Citar esta página
 
 Mimirwiki. "Programa de recompra de ações da SK hynix." Versão 8d19247f, 2026-11-29. https://mimirwiki.com/pt/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/sk-hynix-share-buyback](https://mimirwiki.com/pt/wiki/sk-hynix-share-buyback)

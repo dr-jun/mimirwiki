@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cw-lrd-z10](https://mimirwiki.com/ar/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > نُشر في The Astrophysical Journal Letters بتاريخ 24 نوفمبر 2026، وأعلن معهد Kavli للفيزياء والرياضيات الكونية (Kavli IPMU) التابع لجامعة طوكيو النتيجة في 25 نوفمبر 2026. بلغ الانزياح الأحمر الطيفي المقاس z = 10.36، أي نحو 450 مليون سنة بعد الانفجار الكبير، ويصفه الباحثون بأنه أبعد مرشح لنقطة حمراء صغيرة رُصد حتى الآن. ولا تزال هناك حاجة إلى رصدات لاحقة لتأكيد تصنيفه النهائي ووجود ثقب أسود فيه وكتلته.
@@ -114,3 +116,6 @@ CW-LRD-z10 مرشح فلكي عالي الانزياح الأحمر لنقطة �
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "CW-LRD-z10." الإصدار af1900e9, 2026-11-29. https://mimirwiki.com/ar/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cw-lrd-z10](https://mimirwiki.com/ar/wiki/cw-lrd-z10)

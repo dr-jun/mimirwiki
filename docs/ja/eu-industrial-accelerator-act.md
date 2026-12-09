@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act)
+
 # EU産業加速法案
 
 > EU産業加速法案（IAA）は、欧州委員会が2026年3月4日に提案した法案である。鉄鋼、セメント、アルミニウム、自動車、クリーン技術の公共調達や補助金にEU域内生産と低炭素の基準を導入し、EUのGDPに占める製造業の割合を2035年までに20%に引き上げることを目指す。2026年12月3日時点で、電気自動車と部品について対象とする域外国を巡り、加盟国の意見は分かれている。
@@ -124,3 +126,6 @@ IAA法案では、電気自動車の公共調達、補助金、車両群のCO2�
 ## このページを引用する
 
 Mimirwiki. "EU産業加速法案." 版 7a09a209, 2026-12-04. https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act)

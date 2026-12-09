@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-antigravity-cli
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/google-antigravity-cli](https://mimirwiki.com/zh/wiki/google-antigravity-cli)
+
 # Google Antigravity CLI
 
 > Antigravity CLI 与 Google Cloud 集成同属 Google Antigravity 开发生态，支持在终端执行编程任务、使用自定义技能和运行规格驱动的智能体工作流程。2026 年 11 月 26 日，一名用户在 GitHub 问题 #1890 中报告，通过 `agy acp --agent` 调用自定义智能体时，v1.5.17 的 Gemini 配额消耗约为 v1.5.16 的 4 倍。项目维护者解释，自定义智能体适用较高的配额扣减率。官方尚未公布适用于所有账户和模型的统一固定倍数。
@@ -112,3 +114,6 @@ Google Codelabs 提供官方分步教程，涵盖 Antigravity CLI 基础知识�
 ## 引用本页
 
 Mimirwiki. "Google Antigravity CLI." 版本 48ed5736, 2026-11-29. https://mimirwiki.com/zh/wiki/google-antigravity-cli
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/google-antigravity-cli](https://mimirwiki.com/zh/wiki/google-antigravity-cli)

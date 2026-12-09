@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/caitlin-clark](https://mimirwiki.com/fr/wiki/caitlin-clark)
+
 # Caitlin Clark
 
 > Caitlin Clark est une arrière américaine du Fever de l’Indiana. Elle a battu le record historique de points en carrière du basket-ball féminin de la NCAA en février 2024, alors qu’elle jouait pour l’université de l’Iowa. En 2026, elle a enregistré 22,3 points et 8,3 passes décisives en moyenne sur 40 matchs de saison régulière et a été sélectionnée dans le premier cinq de la WNBA.
@@ -118,3 +120,6 @@ Oui. La WNBA a annoncé officiellement le 24 octobre 2026 la sélection de Caitl
 ## Citer cette page
 
 Mimirwiki. "Caitlin Clark." Version 4b093028, 2026-12-03. https://mimirwiki.com/fr/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/caitlin-clark](https://mimirwiki.com/fr/wiki/caitlin-clark)

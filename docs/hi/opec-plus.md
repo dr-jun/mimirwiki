@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/opec-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/opec-plus](https://mimirwiki.com/hi/wiki/opec-plus)
+
 # OPEC+
 
 > OPEC+ 10 दिसंबर 2016 के सहयोग घोषणापत्र के तहत स्थापित OPEC और गैर-OPEC तेल उत्पादकों का गठबंधन है, जो मंत्रिस्तरीय बैठकों और द्विमासिक JMMC के माध्यम से कच्चे तेल के उत्पादन का समन्वय करता है। 29 नवंबर 2026 को 42वीं मंत्रिस्तरीय बैठक ने 2027 की आधार रेखाओं के संदर्भ के रूप में अपनी अधिकतम सतत उत्पादन क्षमता (MSC) मूल्यांकन को मंजूरी दी, जबकि कुछ देशों के लिए स्वतंत्र सलाहकारों की अतिरिक्त समीक्षा मार्च 2027 के अंत तक चलेगी।
@@ -121,3 +123,6 @@ OPEC सचिवालय की सहायता से, JMMC वैश्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "OPEC+." संस्करण 93c246a6, 2026-12-01. https://mimirwiki.com/hi/wiki/opec-plus
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/opec-plus](https://mimirwiki.com/hi/wiki/opec-plus)

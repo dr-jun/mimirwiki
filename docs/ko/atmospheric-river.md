@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/atmospheric-river](https://mimirwiki.com/ko/wiki/atmospheric-river)
+
 # 대기의 강 (Atmospheric River, AR)
 
 > 대기의 강(Atmospheric River, AR)은 열대 해역의 수증기를 중위도로 집중 수송하는 좁고 긴 대기 통로이다. 평균적으로 미시시피강 하구 유량에 맞먹는 수증기를 운반하며 강한 사례는 최대 15배에 이르러, 상륙 시 유익한 강수를 공급하거나 폭우·돌발 홍수를 유발한다.
@@ -123,3 +125,6 @@ AR 1~AR 2 등급 대기의 강과 저기압이 겹쳐 사우전드오크스 10.3
 ## 이 문서 인용하기
 
 Mimirwiki. "대기의 강 (Atmospheric River, AR)." 버전 2c7d0987, 2026-12-03. https://mimirwiki.com/ko/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/atmospheric-river](https://mimirwiki.com/ko/wiki/atmospheric-river)

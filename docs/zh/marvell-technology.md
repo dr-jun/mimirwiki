@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/marvell-technology](https://mimirwiki.com/zh/wiki/marvell-technology)
+
 # 迈威尔科技（Marvell Technology）
 
 > 迈威尔科技（纳斯达克股票代码：MRVL）是一家美国半导体设计公司，专注于数据中心、网络、互连和定制芯片基础设施。截至2026年8月1日的2027财年第二季度，公司净营收创下27.39亿美元的新高，数据中心业务占79%。公司预计第三季度营收为31.50亿美元，上下浮动5%，并定于2026年12月1日公布业绩。
@@ -125,3 +127,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "迈威尔科技（Marvell Technology）." 版本 60026b6c, 2026-11-30. https://mimirwiki.com/zh/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/marvell-technology](https://mimirwiki.com/zh/wiki/marvell-technology)

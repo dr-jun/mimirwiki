@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/noreaster](https://mimirwiki.com/hi/wiki/noreaster)
+
 # नॉर'ईस्टर (Nor'easter)
 
 > नॉर'ईस्टर एक विशाल पैमाने का बहिरुष्णकटिबंधीय तटीय चक्रवात है जो अमेरिका के पूर्वी तट पर बनता है और अपनी वामावर्त, उत्तर-पूर्व से तेज़ बहने वाली हवाओं के कारण इसका यह नाम पड़ा है। सितंबर से अप्रैल के बीच सबसे आम, एक ही नॉर'ईस्टर में भारी तटीय वर्षा, अंतर्देशीय बर्फ़बारी, विनाशकारी हवाएँ और तटीय बाढ़ एक साथ हो सकती हैं, जैसा कि नवंबर 2026 में NOAA द्वारा थैंक्सगिविंग सप्ताह के तटीय तूफ़ान के पूर्वानुमान में देखा गया।
@@ -115,3 +117,6 @@ NOAA और राष्ट्रीय मौसम सेवा के अन�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "नॉर'ईस्टर (Nor'easter)." संस्करण 08d2a890, 2026-11-28. https://mimirwiki.com/hi/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/noreaster](https://mimirwiki.com/hi/wiki/noreaster)

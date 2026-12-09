@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/poweramerica-institute](https://mimirwiki.com/ar/wiki/poweramerica-institute)
+
 # معهد باور أمريكا (PowerAmerica Institute)
 
 > معهد باور أمريكا معهد تابع لوزارة الطاقة الأمريكية ضمن شبكة Manufacturing USA، مقره جامعة ولاية كارولاينا الشمالية. يجمع مصنّعي أشباه الموصلات والجامعات والمختبرات الوطنية للعمل على إلكترونيات القدرة القائمة على كربيد السيليكون (SiC) ونتريد الغاليوم (GaN). وفي 3 ديسمبر 2026، أعلنت الوزارة والمعهد عن تمويل إجمالي قدره 20.8 مليون دولار لـ24 مشروعًا تعاونيًا في مجالات المواد والرقائق والتغليف والمعدات، منها 11.3 مليون دولار مساهمات من الشركاء في التكاليف.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "معهد باور أمريكا (PowerAmerica Institute)." الإصدار cc3abb19, 2026-12-08. https://mimirwiki.com/ar/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/poweramerica-institute](https://mimirwiki.com/ar/wiki/poweramerica-institute)

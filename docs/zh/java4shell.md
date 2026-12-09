@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/java4shell](https://mimirwiki.com/zh/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > CVE-2026-114938 由 Calif.io 的 Quang Luong（借助 AI 辅助的“半人马黑客攻击”分析该缺陷）和 Albert Yang 向 Oracle 报告，获评 CVSS v4.0 9.2 分（严重）与 CVSS v3.1 8.1 分（高危）。当 C2 JIT 的 AVX-512 Base64 解码块内联函数在 64 字节 SIMD 块内遇到意外的 '=' 填充字节时，剩余长度计算会下溢至 -1，进而为 evmovdqub（VMOVDQU8）指令生成全 1 的 64 位写掩码（0xFFFFFFFFFFFFFFFF）。对于 65 字符输入（'A' * 64 + '='），该指令会从 50 字节目标缓冲区的偏移 48 处开始写入 64 字节（超出数组末尾 62 字节的堆溢出）。该漏洞影响运行在 Intel Ice Lake 及更新型号、AMD Zen 4 及更新型号 CPU 上的 OpenJDK 与 Oracle Java SE 17.0.6+、21、25 和 27（以及 Oracle GraalVM 8u511b33-perf），已在 OpenJDK 17.0.21.0.3、21.0.13.0.3、25.0.5.0.3 和 27.0.1.0.3 中修复。
@@ -134,3 +136,6 @@ Java4Shell（CVE-2026-114938）是 OpenJDK HotSpot C2 JIT 编译器中 java.util
 ## 引用本页
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." 版本 9e6846d2, 2026-11-24. https://mimirwiki.com/zh/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/java4shell](https://mimirwiki.com/zh/wiki/java4shell)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-harness
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/deepseek-harness](https://mimirwiki.com/hi/wiki/deepseek-harness)
+
 # DeepSeek Harness
 
 > DeepSeek Harness (dsh) DeepSeek AI का Cordis-आधारित, ओपन-सोर्स एजेंट रनटाइम है, जो डेवलपर पूर्वावलोकन में है। 28 नवंबर 2026 के पूर्व-रिलीज़ संस्करण (dsh-v0.2.3-alpha.3) में Feishu/Lark और QQ के लिए प्रायोगिक इंस्टेंट मैसेजिंग पैकेज (@deepseek-ai/dsh-im और @deepseek-ai/dsh-im-bundle), MCP कनेक्टर प्रबंधन और आवाज़ से जुड़े प्लगइन जोड़े गए।
@@ -117,3 +119,6 @@ dsh-v0.2.3-alpha.3 टैग पर @deepseek-ai/dsh-im-bundle में Satori 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "DeepSeek Harness." संस्करण 9d0b921f, 2026-11-30. https://mimirwiki.com/hi/wiki/deepseek-harness
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/deepseek-harness](https://mimirwiki.com/hi/wiki/deepseek-harness)

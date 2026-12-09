@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/miss-universe
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/miss-universe](https://mimirwiki.com/ru/wiki/miss-universe)
+
 # Miss Universe
 
 > Miss Universe это международный конкурс красоты, которым управляет Организация Miss Universe. На 75-м конкурсе 2026-11-24 в Сан-Хуане (Пуэрто-Рико) 27-летняя Дженнифер Барето из Пуэрто-Рико победила среди 116 участниц и стала первой матерью и первой замужней женщиной, выигравшей Miss Universe.
@@ -132,3 +134,6 @@ Telemundo объявил, что Дженнифер Барето появитс�
 ## Цитировать эту страницу
 
 Mimirwiki. "Miss Universe." Версия b02a34c4, 2026-11-25. https://mimirwiki.com/ru/wiki/miss-universe
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/miss-universe](https://mimirwiki.com/ru/wiki/miss-universe)

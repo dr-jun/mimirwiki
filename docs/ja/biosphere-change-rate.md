@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/biosphere-change-rate](https://mimirwiki.com/ja/wiki/biosphere-change-rate)
+
 # 生物圏の変化速度
 
 > 生物圏の変化速度は、地質時代から現代までのさまざまな時間尺度で、地球の生物多様性、生物量、生態系機能が変化する速さを示す。2026年12月2日付の『Proceedings of the Royal Society B』掲載論文（DOI: 10.1098/rspb.2026.1941）で、レスター大学を中心とする研究チームは、現代の人間活動の影響を地質時代の31事例と比較し、人間活動による生物圏の劣化は、6600万年前の白亜紀・古第三紀境界の小惑星衝突に次いで地球史上2番目に速いと結論づけた。
@@ -125,3 +127,6 @@ IPBESの地球規模評価は、世界の生物多様性の動向を評価する
 ## このページを引用する
 
 Mimirwiki. "生物圏の変化速度." 版 3fd64066, 2026-12-05. https://mimirwiki.com/ja/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/biosphere-change-rate](https://mimirwiki.com/ja/wiki/biosphere-change-rate)

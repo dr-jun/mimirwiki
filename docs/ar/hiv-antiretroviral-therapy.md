@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy)
+
 # العلاج بمضادات الفيروسات القهقرية لفيروس نقص المناعة البشرية
 
 > يثبط العلاج بمضادات الفيروسات القهقرية (ART) تكاثر فيروس نقص المناعة البشرية لحماية الصحة المناعية ومنع الإيدز والانتقال. وتظهر تقديرات UNAIDS لعام 2026 أن 32.1 مليون من أصل 41.0 مليون متعايش مع الفيروس (78%) تلقوا العلاج في 2025، مع تحقيق 95% من الخاضعين للعلاج كبتا فيروسيا، بينما بقي نحو 8.8 مليون دون علاج؛ وتؤكد إرشادات منظمة الصحة العالمية في يناير 2026 الأنظمة المعتمدة على دولوتيغرافير كعلاج مفضل.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "العلاج بمضادات الفيروسات القهقرية لفيروس نقص المناعة البشرية." الإصدار ac6ad759, 2026-12-01. https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy)

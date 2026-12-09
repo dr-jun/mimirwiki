@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/esa-hera](https://mimirwiki.com/ar/wiki/esa-hera)
+
 # مركبة هيرا التابعة لوكالة الفضاء الأوروبية
 
 > هيرا مركبة وكالة الفضاء الأوروبية التي وصلت إلى نظام ديديموس-ديمورفوس الثنائي في أكتوبر 2026 لدراسة نتائج اصطدام DART التابع لناسا في سبتمبر 2022. وأظهرت الصور الأولية المنشورة في 25 نوفمبر 2026 حفرة بحجم ملعب رياضي على أحد وجهي ديمورفوس المسطّح، ودورانًا فوضويًا، ومئات الصخور المدارية.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مركبة هيرا التابعة لوكالة الفضاء الأوروبية." الإصدار 8a3a2aef, 2026-11-26. https://mimirwiki.com/ar/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/esa-hera](https://mimirwiki.com/ar/wiki/esa-hera)

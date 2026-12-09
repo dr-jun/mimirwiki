@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/interoperable-context
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/interoperable-context](https://mimirwiki.com/zh/wiki/interoperable-context)
+
 # 可互操作上下文
 
 > 可互操作上下文是一种跨智能体共享上下文的方法，也是 OpenAI、Notion、微软和英伟达于 2026 年 12 月 7 日发起的行业倡议。它以 MCP、AGENTS.md、Agent Skills 和 Agent Plugins 为基础，旨在让用户在不同 AI 智能体之间共享知识库、指令、技能和文档。对话记录、个人记忆和专有系统细节可继续保密。
@@ -118,3 +120,6 @@ Agent2Agent（A2A）协议是另一项独立的开放标准，面向内部实现
 ## 引用本页
 
 Mimirwiki. "可互操作上下文." 版本 ba6841a8, 2026-12-08. https://mimirwiki.com/zh/wiki/interoperable-context
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/interoperable-context](https://mimirwiki.com/zh/wiki/interoperable-context)

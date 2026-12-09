@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-employment-situation](https://mimirwiki.com/it/wiki/us-employment-situation)
+
 # Situazione occupazionale negli Stati Uniti (U.S. Employment Situation)
 
 > La Situazione occupazionale negli Stati Uniti è il rapporto mensile del Bureau of Labor Statistics su occupazione dipendente non agricola, disoccupazione, orari di lavoro e retribuzioni. Si basa su due indagini distinte, presso le famiglie e presso i datori di lavoro. Nel rapporto di novembre 2026, pubblicato il 4 dicembre 2026, i posti di lavoro dipendente nei settori non agricoli sono diminuiti di 6.000 unità e il tasso di disoccupazione si è attestato al 4,0%.
@@ -132,3 +134,6 @@ Il BLS ha fissato la pubblicazione del rapporto sulla situazione occupazionale d
 ## Cita questa pagina
 
 Mimirwiki. "Situazione occupazionale negli Stati Uniti (U.S. Employment Situation)." Versione 5d5d09ab, 2026-12-04. https://mimirwiki.com/it/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-employment-situation](https://mimirwiki.com/it/wiki/us-employment-situation)

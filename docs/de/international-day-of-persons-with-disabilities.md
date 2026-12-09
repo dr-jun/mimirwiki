@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/de/wiki/international-day-of-persons-with-disabilities)
+
 # Internationaler Tag der Menschen mit Behinderungen
 
 > Der Internationale Tag der Menschen mit Behinderungen wurde 1992 durch die Resolution 47/3 der UN-Generalversammlung ausgerufen und wird jedes Jahr am 3. Dezember begangen. Der Gedenktag 2026 markiert den 20. Jahrestag der Verabschiedung der UN-Behindertenrechtskonvention (BRK/CRPD); das UN-Hauptquartier hat für den 3. Dezember 2026 von 10:00 bis 13:00 Uhr EST eine virtuelle Gedenkveranstaltung angesetzt. In seiner Botschaft für 2026 weist UN-Generalsekretär António Guterres darauf hin, dass mittlerweile über 90 Prozent der Länder Gesetze zur Gewährleistung der Rechte von Menschen mit Behinderungen haben, warnt jedoch, dass die tatsächlichen Fortschritte ungleichmäßig bleiben.
@@ -122,3 +124,6 @@ Der Gedenktag am 3. Dezember ist eine rechtlich unverbindliche jährliche Aufkl�
 ## Diese Seite zitieren
 
 Mimirwiki. "Internationaler Tag der Menschen mit Behinderungen." Version 9da8ae11, 2026-12-02. https://mimirwiki.com/de/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/de/wiki/international-day-of-persons-with-disabilities)

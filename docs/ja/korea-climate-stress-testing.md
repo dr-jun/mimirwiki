@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-climate-stress-testing
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-climate-stress-testing](https://mimirwiki.com/ja/wiki/korea-climate-stress-testing)
+
 # 韓国の気候ストレステスト
 
 > 韓国の気候ストレステストは、韓国銀行（BOK）、金融監督院（FSS）、韓国気象庁（KMA）が共同で実施するシナリオ分析である。従来の長期テストは2025年から2100年までを対象とし、2026年の短期テストは2026年から2030年までの物理的リスク、移行リスク、複合リスクを国内の銀行・保険会社39社について評価した。2026年12月4日公表の結果では、複合ショックの下で2028年のGDPがベースラインを2.5％下回り、物価上昇率が0.96パーセントポイント上回る可能性が示された。
@@ -124,3 +126,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の気候ストレステスト." 版 9f1b49b6, 2026-12-05. https://mimirwiki.com/ja/wiki/korea-climate-stress-testing
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-climate-stress-testing](https://mimirwiki.com/ja/wiki/korea-climate-stress-testing)

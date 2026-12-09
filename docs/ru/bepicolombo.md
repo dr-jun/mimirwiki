@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/bepicolombo](https://mimirwiki.com/ru/wiki/bepicolombo)
+
 # BepiColombo
 
 > BepiColombo  -  совместная миссия ESA и JAXA, которая вышла на орбиту Меркурия 2026-11-21 UTC после восьмилетнего перелёта. Орбитер MPO от ESA изучает саму планету, а Mio от JAXA исследует магнитосферу Меркурия. Несмотря на досрочное прекращение работы двигателя при выходе на орбиту, оба аппарата исправны, а отделение Mio по-прежнему запланировано на 2026-12-10 JST.
@@ -110,3 +112,6 @@ ISAS JAXA объявил 26 ноября 2026 года, что отделени�
 ## Цитировать эту страницу
 
 Mimirwiki. "BepiColombo." Версия 7265dc22, 2026-11-26. https://mimirwiki.com/ru/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/bepicolombo](https://mimirwiki.com/ru/wiki/bepicolombo)

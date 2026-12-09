@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cohere-transcribe-2](https://mimirwiki.com/ru/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > Cohere Transcribe 2 выпущено 7 декабря 2026 года под лицензией Apache 2.0 в двух вариантах: базовая модель с 2 млрд параметров (cohere-transcribe-2.0) и Nano с 450 млн параметров (cohere-transcribe-2.0-nano). Обе модели распознают речь на 14 языках, включая корейский, за один проход кодировщика формируют временные метки слов с разрешением 10 мс и поддерживают дословную и очищенную транскрипцию. По данным Cohere, доля ошибок на уровне слов (WER) для английского языка составляет 4,39 % у базовой модели и 5,22 % у Nano.
@@ -119,3 +121,6 @@ Cohere Transcribe 2 (cohere-transcribe-2.0) имеет 2 млрд парамет
 ## Цитировать эту страницу
 
 Mimirwiki. "Cohere Transcribe 2." Версия e68fec42, 2026-12-08. https://mimirwiki.com/ru/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cohere-transcribe-2](https://mimirwiki.com/ru/wiki/cohere-transcribe-2)

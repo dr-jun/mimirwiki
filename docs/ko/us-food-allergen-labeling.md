@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-food-allergen-labeling](https://mimirwiki.com/ko/wiki/us-food-allergen-labeling)
+
 # 미국 식품 알레르기 유발물질 표시
 
 > 미국 식품 알레르기 유발물질 표시는 FALCPA(2004)와 FASTER법(2021)에 따라 FDA 관할 포장식품에 우유·달걀·생선·갑각류·견과류·땅콩·밀·대두·참깨 등 9대 유발물질을 원재료 괄호 표기 또는 'Contains' 문구로 명시하도록 의무화하는 제도이다. '함유 가능(may contain)' 같은 교차접촉 문구는 법적 의무가 아니며, 미표기 시 회수 대상이 된다.
@@ -123,3 +125,6 @@ FALCPA(2004)와 FASTER법(2023년 1월 1일 시행)에 따라 우유, 달걀, �
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 식품 알레르기 유발물질 표시." 버전 10678aee, 2026-11-30. https://mimirwiki.com/ko/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-food-allergen-labeling](https://mimirwiki.com/ko/wiki/us-food-allergen-labeling)

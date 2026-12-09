@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ko/wiki/nasdaq-23-5-trading)
+
 # 나스닥 23시간 거래 제도
 
 > 나스닥 23시간 거래 제도는 미 동부 시간(ET) 기준 일요일 오후 9시부터 금요일 오후 8시까지 주 5일·하루 23시간 거래를 허용하며, 월~목요일 오후 8시~9시에는 1시간 시스템 휴지 시간을 둔다. 2026년 4월 미국 증권거래위원회(SEC) 승인(SR-NASDAQ-2025-109)을 거쳐 12월 6일 시행됐으며, 기존 오전 4시~오후 8시 주간 세션(Day Session)과 별도의 독립 매칭 엔진으로 오후 9시~오전 4시 야간 세션(Night Session)을 운영한다.
@@ -127,3 +129,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "나스닥 23시간 거래 제도." 버전 bbc1c7b6, 2026-12-08. https://mimirwiki.com/ko/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ko/wiki/nasdaq-23-5-trading)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/bel-0](https://mimirwiki.com/ko/wiki/bel-0)
+
 # 벨제로 (Bel-0)
 
 > 벨제로(Bel-0)는 2026년 11월 30일 벨포트 랩스가 공개한 128비트 완전 동형 암호(FHE) 기반 Llama 3.1 8B Instruct 연구 프리뷰이다. NVIDIA B200 GPU 8개 기준 첫 토큰 4.8초·초당 1.7토큰을 보고했으며, 입력 128토큰·총 513토큰 제한, 공유 키 사용(테스트 데이터용), 계산 정확성 증명 미제공이라는 한계를 갖는다.
@@ -116,3 +118,6 @@ NVIDIA B200 GPU 8개·128비트 보안 기준 개발사 측정에서 첫 토큰�
 ## 이 문서 인용하기
 
 Mimirwiki. "벨제로 (Bel-0)." 버전 e57d8f78, 2026-12-01. https://mimirwiki.com/ko/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/bel-0](https://mimirwiki.com/ko/wiki/bel-0)

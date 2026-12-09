@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/zh/wiki/amazon-neptune-graph-sessions)
+
 # Amazon Neptune 图会话（Graph Sessions）
 
 > Amazon Neptune 图会话是 Amazon Neptune Analytics 于 2026 年 11 月 27 日推出的可缩容至零的图计算模式。起始容量为 4 s-NCU 或 8 s-NCU，内存可扩展至起始容量的两倍。会话空闲 15 分钟后自动停止计算，查询到达后不到 20 秒即可恢复，期间保留图数据和向量索引。
@@ -127,3 +129,6 @@ Neptune 图会话的起始容量为 4 s-NCU 或 8 s-NCU，空闲 15 分钟后自
 ## 引用本页
 
 Mimirwiki. "Amazon Neptune 图会话（Graph Sessions）." 版本 44d942e6, 2026-11-30. https://mimirwiki.com/zh/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/zh/wiki/amazon-neptune-graph-sessions)

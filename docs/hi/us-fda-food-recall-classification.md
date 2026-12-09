@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/us-fda-food-recall-classification](https://mimirwiki.com/hi/wiki/us-fda-food-recall-classification)
+
 # एफडीए का खाद्य रिकॉल वर्गीकरण
 
 > 21 CFR के भाग 7 के उपभाग C के तहत एफडीए अपने नियमन के दायरे में आने वाले खाद्य और अन्य उत्पादों के रिकॉल को तीन श्रेणियों में रखता है। श्रेणी I में स्वास्थ्य पर गंभीर प्रतिकूल प्रभाव या मृत्यु की वास्तविक संभावना होती है। श्रेणी II में अस्थायी या उपचार से ठीक हो सकने वाले प्रभाव संभव हैं, या गंभीर नुकसान की संभावना बहुत कम है। श्रेणी III में स्वास्थ्य पर प्रतिकूल प्रभाव पड़ने की संभावना नहीं होती।
@@ -132,3 +134,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एफडीए का खाद्य रिकॉल वर्गीकरण." संस्करण 1f5b321d, 2026-12-07. https://mimirwiki.com/hi/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/us-fda-food-recall-classification](https://mimirwiki.com/hi/wiki/us-fda-food-recall-classification)

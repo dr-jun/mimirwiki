@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/es/wiki/ship-sanitation-certificate-korea)
+
 # Certificado de sanidad a bordo en Corea del Sur
 
 > El certificado de sanidad a bordo de Corea del Sur es un documento oficial con seis meses de validez que expide la KDCA conforme al artículo 27 de la Ley de Cuarentena y al Reglamento Sanitario Internacional de la OMS. Desde el 1 de diciembre de 2026, el programa revisado, ya plenamente implantado, normaliza la revisión previa de 3 a 8 tipos de documentos según el buque y la inspección de 58 puntos en 9 áreas. Solo se admite solicitar un nuevo certificado cuando al vigente le quedan menos de tres meses de validez.
@@ -125,3 +127,6 @@ Ambos tipos de certificado tienen una validez de seis meses conforme al artícul
 ## Citar esta página
 
 Mimirwiki. "Certificado de sanidad a bordo en Corea del Sur." Versión 2bba647d, 2026-12-01. https://mimirwiki.com/es/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/es/wiki/ship-sanitation-certificate-korea)

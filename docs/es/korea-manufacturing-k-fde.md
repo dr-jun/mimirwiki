@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/es/wiki/korea-manufacturing-k-fde)
+
 # Iniciativa K-FDE para la industria manufacturera de Corea del Sur
 
 > El Ministerio de Comercio, Industria y Recursos de Corea del Sur (MOTIR) anunció la iniciativa K-FDE el 3 de diciembre de 2026. El plan prevé formar a 20.000 especialistas en IA aplicada a la manufactura de aquí a 2030, a un ritmo de unos 5.000 al año desde 2027, y destinar a más de 10.000 de ellos a plantas de producción para ese mismo año, con el fin de acelerar la transformación industrial mediante la IA.
@@ -119,3 +121,6 @@ El MOTIR señaló que el 82,3 % de las empresas manufactureras surcoreanas aún 
 ## Citar esta página
 
 Mimirwiki. "Iniciativa K-FDE para la industria manufacturera de Corea del Sur." Versión 5b28e0e8, 2026-12-04. https://mimirwiki.com/es/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/es/wiki/korea-manufacturing-k-fde)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/aws-ai-factories](https://mimirwiki.com/hi/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factories, Amazon Web Services की एक सेवा है जो ग्राहक के अपने डेटा केंद्र में समर्पित AI हार्डवेयर और AWS सेवाएँ तैनात करती है और उनका पूरा प्रबंधन करती है। ग्राहक जगह, बिजली और शीतलन उपलब्ध कराता है। AWS, Trainium और NVIDIA GPU क्लस्टर, नेटवर्किंग और Amazon Bedrock का संचालन करता है। 2 दिसंबर 2026 को AWS ने Amazon Bedrock के ज़रिए ग्राहक के परिसर में Anthropic के Claude और OpenAI के मॉडल उपलब्ध कराए।
@@ -142,3 +144,6 @@ AWS का अनुमान है कि ग्राहक का डेट�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "AWS AI Factories." संस्करण ddfed520, 2026-12-03. https://mimirwiki.com/hi/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/aws-ai-factories](https://mimirwiki.com/hi/wiki/aws-ai-factories)

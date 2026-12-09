@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/oecd-economic-outlook](https://mimirwiki.com/it/wiki/oecd-economic-outlook)
+
 # Prospettive economiche dell’OCSE (OECD Economic Outlook)
 
 > Le Prospettive economiche dell’OCSE sono un rapporto semestrale con proiezioni macroeconomiche per il mondo, i paesi membri dell’OCSE e le economie del G20. Nel volume 2026, fascicolo 2 (n. 120), pubblicato il 4 dicembre 2026, l’OCSE ha previsto una crescita mondiale del 3,2% nel 2026 e del 3,3% nel 2027 e ha rivisto al rialzo le stime per la Corea del Sud, al 3,8% nel 2026 e al 3,1% nel 2027.
@@ -131,3 +133,6 @@ L’OCSE ha raccomandato di rafforzare la disciplina di bilancio nella gestione 
 ## Cita questa pagina
 
 Mimirwiki. "Prospettive economiche dell’OCSE (OECD Economic Outlook)." Versione fd697b99, 2026-12-04. https://mimirwiki.com/it/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/oecd-economic-outlook](https://mimirwiki.com/it/wiki/oecd-economic-outlook)

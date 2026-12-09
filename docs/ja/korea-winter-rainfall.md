@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-winter-rainfall](https://mimirwiki.com/ja/wiki/korea-winter-rainfall)
+
 # 韓国の冬季降水
 
 > 韓国では冬に雨も雪も降る。気温が平年を上回り、暖かく湿った南西気流が北からの寒気とぶつかると、大雨になることがある。韓国気象庁は2026年12月4日、5日から8日にかけて全国で雨が降り、江原道、全北、済州の山地の一部で総雨量が120 mmを超えると予報した。12月の降水量の平年値は19.8～28.6 mmである。
@@ -132,3 +134,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の冬季降水." 版 e7977a41, 2026-12-04. https://mimirwiki.com/ja/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-winter-rainfall](https://mimirwiki.com/ja/wiki/korea-winter-rainfall)

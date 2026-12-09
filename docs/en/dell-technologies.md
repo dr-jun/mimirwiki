@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/dell-technologies](https://mimirwiki.com/wiki/dell-technologies)
+
 # Dell Technologies
 
 > Dell Technologies reported record Q3 FY27 revenue of $54.9 billion (+103% YoY) on 2026-11-24, led by Infrastructure Solutions Group revenue of $42.0 billion (+198% YoY) and $22.0 billion in AI server sales (+291% YoY), while raising full-year FY27 revenue guidance to $202.0 billion (+78% YoY) alongside a $132.3 billion AI backlog.
@@ -111,3 +113,6 @@ Dell raised its full-year FY27 outlook to $202.0 billion in revenue (+78% YoY), 
 ## Cite this page
 
 Mimirwiki. "Dell Technologies." Version 0001f4ea, 2026-11-26. https://mimirwiki.com/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/wiki/dell-technologies](https://mimirwiki.com/wiki/dell-technologies)

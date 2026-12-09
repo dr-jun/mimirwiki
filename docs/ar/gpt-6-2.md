@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/gpt-6-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/gpt-6-2](https://mimirwiki.com/ar/wiki/gpt-6-2)
+
 # GPT-6.2
 
 > GPT-6.2 زوج من نماذج اللغة الكبيرة هما GPT-6.2 Astra وGPT-6.2 Sol، أطلقته OpenAI في 17 نوفمبر 2026 لخدمات ChatGPT Work وCodex وواجهة برمجة تطبيقات OpenAI. يقبل النموذجان مدخلات نصية وصورًا، وينتجان نصًا مع رموز استدلال إلزامية، ويدعمان نافذة سياق بحجم 1,050,000 رمز وحتى 128,000 رمز مخرجات. واعتبارًا من 2026-11-23، يبلغ السعر القياسي لكل مليون رمز في واجهة البرمجة 8.00 دولار للمدخلات و40.00 دولار للمخرجات في GPT-6.2 Astra، و2.00 دولار للمدخلات و10.00 دولار للمخرجات في GPT-6.2 Sol.
@@ -183,3 +185,6 @@ GPT-6.2 إصدار من نماذج لغة OpenAI أُعلن في 17 نوفمبر
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "GPT-6.2." الإصدار 6ddf25ab, 2026-11-23. https://mimirwiki.com/ar/wiki/gpt-6-2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/gpt-6-2](https://mimirwiki.com/ar/wiki/gpt-6-2)

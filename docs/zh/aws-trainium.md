@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-trainium
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aws-trainium](https://mimirwiki.com/zh/wiki/aws-trainium)
+
 # AWS Trainium
 
 > 涵盖Trn1、Trn2及3nm工艺的Trainium3代（每台Trn3 UltraServer最多可扩展至144颗芯片），AWS Trainium通过支持PyTorch、JAX、HuggingFace和vLLM的AWS Neuron SDK进行编程。2026年12月1日，在AWS re:Invent大会上，亚马逊推出了限量预览版Trainium3SR，将负责提示词预填充（prefill）的Trainium3与专为词元解码（decode）设计的SRAM芯片配对，据报告在Amazon Ergo模型上每秒最高可输出2,200个词元。亚马逊还表示，Trainium4计划于2027年推出，算力目标是Trainium3的10倍。
@@ -123,3 +125,6 @@ Trainium3SR的独立第三方基准测试、全面上市（GA）日期、实际�
 ## 引用本页
 
 Mimirwiki. "AWS Trainium." 版本 b7d8d25a, 2026-12-02. https://mimirwiki.com/zh/wiki/aws-trainium
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aws-trainium](https://mimirwiki.com/zh/wiki/aws-trainium)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/postpartum-depression](https://mimirwiki.com/ja/wiki/postpartum-depression)
+
 # 産後うつ病
 
 > マタニティブルーズは出産後数日以内に多くの親にみられ、通常は2週間以内に治まる。産後うつ病では、症状がより重いか長引き、日常生活や乳児の世話に支障をきたす。韓国、米国、英国の公衆衛生機関は、エジンバラ産後うつ病質問票（EPDS）などによるスクリーニング、心理療法、薬物療法、公的な相談窓口への紹介について案内している。
@@ -120,3 +122,6 @@ KDCA、NCMH、ACOG、NHSなどの機関は、治療の利点と乳児への安�
 ## このページを引用する
 
 Mimirwiki. "産後うつ病." 版 44a33004, 2026-11-29. https://mimirwiki.com/ja/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/postpartum-depression](https://mimirwiki.com/ja/wiki/postpartum-depression)

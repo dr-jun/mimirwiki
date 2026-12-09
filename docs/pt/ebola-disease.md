@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/ebola-disease](https://mimirwiki.com/pt/wiki/ebola-disease)
+
 # Doença de Ebola
 
 > A doença de Ebola é uma enfermidade grave causada por filovírus, com letalidade média próxima de 50%. O surto de 2026 causado pelo vírus Bundibugyo na RDC chegou a 11.613 casos confirmados e 5.678 mortes (CFR bruta de 48,9%) até 17/11/2026 (11.645 casos e 5.683 mortes em todos os países afetados, segundo dados do CDC divulgados pelo Contagion Live). Não há vacina aprovada nem tratamento específico para a espécie Bundibugyo.
@@ -117,3 +119,6 @@ Os números diferem porque as agências usam datas de corte de dados diferentes 
 ## Citar esta página
 
 Mimirwiki. "Doença de Ebola." Versão 8daa295e, 2026-11-26. https://mimirwiki.com/pt/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/ebola-disease](https://mimirwiki.com/pt/wiki/ebola-disease)

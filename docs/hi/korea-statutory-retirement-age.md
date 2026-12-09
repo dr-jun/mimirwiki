@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-statutory-retirement-age](https://mimirwiki.com/hi/wiki/korea-statutory-retirement-age)
+
 # दक्षिण कोरिया में वैधानिक सेवानिवृत्ति आयु
 
 > वृद्धजन रोजगार अधिनियम के अनुच्छेद 19 के तहत दक्षिण कोरिया में वैधानिक सेवानिवृत्ति आयु कम से कम 60 वर्ष है। 3 दिसंबर 2026 को पेश विधेयक संख्या 2223544 में 2028 से 2037 तक सिद्धांततः अनिवार्य पुनर्नियोजन और 2029 से 2037 के बीच सेवानिवृत्ति आयु चरणबद्ध तरीके से बढ़ाकर 65 वर्ष करने का प्रस्ताव है। इस पर संसदीय विचार-विमर्श बाकी है।
@@ -131,3 +133,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में वैधानिक सेवानिवृत्ति आयु." संस्करण 79c6d476, 2026-12-04. https://mimirwiki.com/hi/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-statutory-retirement-age](https://mimirwiki.com/hi/wiki/korea-statutory-retirement-age)

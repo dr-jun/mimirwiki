@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/glm-5-4
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/glm-5-4](https://mimirwiki.com/hi/wiki/glm-5-4)
+
 # GLM-5.4
 
 > GLM-5.4 सॉफ़्टवेयर विकास, तर्क और एजेंट-आधारित कार्यों के लिए Z.ai का प्रमुख बहुमाध्यमीय भाषा मॉडल है। इसका लूप ट्रांसफ़ॉर्मर GLM-5 की 28 साझा परतों को दो बार चलाता है। यह 10 लाख टोकन की संदर्भ विंडो, अधिकतम 128 हज़ार आउटपुट टोकन और सीधे दृश्य इनपुट का समर्थन करता है। 3 दिसंबर 2026 तक यह Z.ai के API, ZCode, AutoClaw, Vercel AI Gateway और Mistral Cloud पर उपलब्ध है।
@@ -122,3 +124,6 @@ Mistral Cloud के अनुसार, उसकी सूची में Mis
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "GLM-5.4." संस्करण ab3490b4, 2026-12-03. https://mimirwiki.com/hi/wiki/glm-5-4
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/glm-5-4](https://mimirwiki.com/hi/wiki/glm-5-4)

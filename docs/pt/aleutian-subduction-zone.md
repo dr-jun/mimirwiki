@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/aleutian-subduction-zone](https://mimirwiki.com/pt/wiki/aleutian-subduction-zone)
+
 # Zona de Subducção das Aleutas
 
 > A Zona de Subducção das Aleutas é uma margem convergente ativa onde a Placa do Pacífico mergulha sob a Placa Norte-Americana, gerando terremotos frequentes de grande magnitude e risco de tsunamis em todo o Pacífico Norte. Em 30 de novembro de 2026 (UTC), 29 de novembro no horário local, o USGS registrou um terremoto de magnitude 7,4 a 295 km a leste-sudeste de Attu Station, no Alasca, a 10 km de profundidade.
@@ -116,3 +118,6 @@ A magnitude reflete a energia liberada na fonte do terremoto. A geração de um 
 ## Citar esta página
 
 Mimirwiki. "Zona de Subducção das Aleutas." Versão 839a42a3, 2026-11-30. https://mimirwiki.com/pt/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/aleutian-subduction-zone](https://mimirwiki.com/pt/wiki/aleutian-subduction-zone)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nginx
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/nginx](https://mimirwiki.com/hi/wiki/nginx)
+
 # nginx
 
 > 23 नवंबर 2026 तक, ओपन-सोर्स की वर्तमान रिलीज़ शाखाएँ nginx 1.31.10 (मेननलाइन, 23 नवंबर 2026 को जारी) और nginx 1.30.8 (स्टेबल) हैं। इन्होंने CVE-2026-132779 को ठीक किया है, जो एक मध्यम गंभीरता की भेद्यता है। इसमें TLS 1.3 में ssl_early_data डायरेक्टिव का उपयोग करने से क्लाइंट अत्यधिक CPU उपयोग करा सकता था। ये रिलीज़ 18 नवंबर 2026 की nginx 1.31.9 (मेननलाइन) और 1.30.7 (स्टेबल) रिलीज़ के बाद आईं, जिन्होंने 10 सुरक्षा भेद्यताएँ ठीक की थीं (जिनमें से 9 स्टेबल 1.30.7 को प्रभावित करती थीं)। इनमें दो गंभीर, बिना प्रमाणीकरण वाली HTTP/2 रिमोट कोड एक्जीक्यूशन खामियाँ शामिल थीं, जिन्हें CVSS v4.0 9.2 (Critical) / CVSS v3.1 8.1 (High) रेट किया गया था: CVE-2026-123007 (HTTP/2 send_window में 10 साल पुराना इंटीजर अंडरफ्लो और हीप बफर ओवरफ्लो, जो nginx 1.9.5 में आया था) और CVE-2026-123633 (HTTP/2 अपस्ट्रीम प्रॉक्सी में worker_connections से संबंधित use-after-free)।
@@ -142,3 +144,6 @@ nginx की मेननलाइन शाखा (विषम माइनर
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "nginx." संस्करण 3c41422a, 2026-11-23. https://mimirwiki.com/hi/wiki/nginx
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/nginx](https://mimirwiki.com/hi/wiki/nginx)

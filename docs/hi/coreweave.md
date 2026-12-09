@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/coreweave](https://mimirwiki.com/hi/wiki/coreweave)
+
 # CoreWeave
 
 > एआई पर केंद्रित एक प्रमुख ‘नियोक्लाउड’ प्रदाता CoreWeave, NVIDIA के Hopper, Blackwell और Vera Rubin क्लस्टरों के साथ Kubernetes, Slurm और CoreWeave Forge सॉफ़्टवेयर का उपयोग करती है। 30 सितंबर 2026 को समाप्त तीसरी तिमाही में कंपनी ने 3.7 अरब डॉलर का राजस्व (सालाना 168% वृद्धि), 37.9 करोड़ डॉलर की समायोजित परिचालन आय, लगभग 133 अरब डॉलर का लंबित अनुबंधित राजस्व और 1.7 गीगावाट से अधिक की सक्रिय विद्युत क्षमता दर्ज की। इसके पूंजी-गहन विस्तार का वित्तपोषण प्रतिभूति-समर्थित ऋण, ग्राहकों के अग्रिम भुगतान और परिचालन नकदी प्रवाह से होता है।
@@ -112,3 +114,6 @@ CoreWeave GPU और विद्युत अवसंरचना पर श�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "CoreWeave." संस्करण f50d8d46, 2026-12-07. https://mimirwiki.com/hi/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/coreweave](https://mimirwiki.com/hi/wiki/coreweave)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/who-world-malaria-report](https://mimirwiki.com/fr/wiki/who-world-malaria-report)
+
 # Rapport mondial de l’OMS sur le paludisme
 
 > Publié chaque année par l’OMS, le Rapport mondial sur le paludisme estime la charge mondiale de la maladie et évalue les progrès au regard de la Stratégie technique mondiale de lutte contre le paludisme 2016-2030. Parue le 9 décembre 2026, l’édition 2026 estime à 287 millions le nombre de cas et à 634 000 le nombre de décès dans le monde en 2025, dont 464 000 (73 %) chez les enfants de moins de cinq ans. Les objectifs intermédiaires mondiaux de réduction de l’incidence et de la mortalité pour 2025 n’ont pas été atteints. L’incidence s’élevait à 64,2 cas pour 1 000 personnes exposées au risque, et les 3,55 milliards de dollars des États-Unis mobilisés couvraient 38 % des besoins estimés.
@@ -121,3 +123,6 @@ Selon une note de la rédaction du rapport de 2026, les vaccins antipaludiques a
 ## Citer cette page
 
 Mimirwiki. "Rapport mondial de l’OMS sur le paludisme." Version a1476207, 2026-12-09. https://mimirwiki.com/fr/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/who-world-malaria-report](https://mimirwiki.com/fr/wiki/who-world-malaria-report)

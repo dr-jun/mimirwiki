@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ru/wiki/korea-overseas-healthcare-reporting)
+
 # Уведомления о зарубежной деятельности медицинских учреждений Южной Кореи
 
 > Система, введённая законом в 2016 году, находится в ведении Министерства здравоохранения и социального обеспечения Южной Кореи и KHIDI. Она охватывает девять видов зарубежной деятельности, включая открытие клиник, консультирование, направление сотрудников и обучение медперсонала. Согласно статистическому отчёту KHIDI за 2025 год, освещённому в декабре 2026 года, число уведомлений выросло в 4,5 раза: с 10 в 2016 году до 45 в 2025 году. Всего за десять лет подано 294 уведомления по проектам в 36 странах. В эту статистику входят разные виды договоров, поэтому по ней нельзя судить о масштабах отдельных больниц.
@@ -120,3 +122,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Уведомления о зарубежной деятельности медицинских учреждений Южной Кореи." Версия c2f0a36a, 2026-12-06. https://mimirwiki.com/ru/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ru/wiki/korea-overseas-healthcare-reporting)

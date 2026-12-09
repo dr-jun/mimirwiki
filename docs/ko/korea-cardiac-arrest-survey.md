@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ko/wiki/korea-cardiac-arrest-survey)
+
 # 한국 급성심장정지조사 (South Korea Sudden Cardiac Arrest Survey)
 
 > 한국 급성심장정지조사는 질병관리청과 소방청이 2008년부터 공동 수행하는 병원 밖 급성심장정지 국가 통계 조사이다. 2026년 12월 3일 공표된 2025년 통계에서 환자는 31,764명(인구 10만 명당 62.3명)이었고, 생존율 9.5%, 뇌기능회복률 6.4%, 일반인 심폐소생술 시행률 33.8%를 기록했다.
@@ -133,3 +135,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 급성심장정지조사 (South Korea Sudden Cardiac Arrest Survey)." 버전 148e462a, 2026-12-04. https://mimirwiki.com/ko/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/ko/wiki/korea-cardiac-arrest-survey)

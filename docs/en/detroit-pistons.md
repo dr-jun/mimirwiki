@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/detroit-pistons
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/detroit-pistons](https://mimirwiki.com/wiki/detroit-pistons)
+
 # Detroit Pistons
 
 > The Detroit Pistons are an NBA team based in Detroit, Michigan, coached by J.B. Bickerstaff. On 2026-11-24, despite missing Cade Cunningham, Jalen Duren, and Duncan Robinson, Detroit defeated the Orlando Magic 104-86 in Emirates NBA Cup East Group A play behind 21 points from Isaiah Joe and 15 points and 10 assists from Daniss Jenkins.
@@ -114,3 +116,6 @@ After defeating the Orlando Magic on November 24, 2026, the Detroit Pistons impr
 ## Cite this page
 
 Mimirwiki. "Detroit Pistons." Version b8c0804c, 2026-11-25. https://mimirwiki.com/wiki/detroit-pistons
+---
+
+Canonical page: [https://mimirwiki.com/wiki/detroit-pistons](https://mimirwiki.com/wiki/detroit-pistons)

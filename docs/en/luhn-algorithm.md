@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/luhn-algorithm
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/luhn-algorithm](https://mimirwiki.com/wiki/luhn-algorithm)
+
 # Luhn Algorithm
 
 > The Luhn algorithm, patented by IBM scientist Hans Peter Luhn (US2950048A, filed July 20, 1954; granted August 23, 1960), is a modulus-10 check-digit formula used to catch accidental typing errors in numeric identifiers. It doubles alternate digits from the right, sums the resulting individual digits, and checks whether the total is divisible by 10. It is used in payment card PANs, mobile IMEIs, and U.S. National Provider Identifiers (NPIs), verifying format validity only.
@@ -121,3 +123,6 @@ It is standardized for the check digit of mobile device IMEI numbers (GSMA and E
 ## Cite this page
 
 Mimirwiki. "Luhn Algorithm." Version c7aa5de0, 2026-12-04. https://mimirwiki.com/wiki/luhn-algorithm
+---
+
+Canonical page: [https://mimirwiki.com/wiki/luhn-algorithm](https://mimirwiki.com/wiki/luhn-algorithm)

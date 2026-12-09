@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dumfries-house-principles](https://mimirwiki.com/ko/wiki/dumfries-house-principles)
+
 # 덤프리스 하우스 AI 원칙
 
 > 덤프리스 하우스 AI 원칙(Dumfries House Principles)은 2026년 9월 17일 스코틀랜드 덤프리스 하우스에서 열린 AI 정상회의 논의를 바탕으로 딧칠리 재단이 조율해 2026년 12월 4일 버킹엄궁 행사에서 공개한 10대 자발적 원칙이다. 최전선 개발의 신중함, 설계 단계의 안전성·정직성·투명성, 중대 사안에서의 인간 책임성 유지, 사회·환경 기여와 교육·일자리 기회 확대를 강조하며 법적 구속력은 없다.
@@ -117,3 +119,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "덤프리스 하우스 AI 원칙." 버전 26de74df, 2026-12-05. https://mimirwiki.com/ko/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dumfries-house-principles](https://mimirwiki.com/ko/wiki/dumfries-house-principles)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/pce-price-index](https://mimirwiki.com/ja/wiki/pce-price-index)
+
 # 個人消費支出物価指数 (Personal Consumption Expenditures Price Index)
 
 > PCE物価指数は、米国の個人消費支出における価格変動を測る指標であり、名目のPCE支出の伸びとは区別される。2026年10月(2026年11月25日公表)について、BEAは総合PCEインフレ率が前月比+0.3%(前年同月比+3.8%)、コアPCEインフレ率が前月比+0.3%(前年同月比+3.3%)と報告した。また、名目のPCE支出は0.3%増、実質PCEは横ばい(0.0%)だった。
@@ -113,3 +115,6 @@ BEAは2026年11月分の「個人所得と支出」報告を2026年12月23日午
 ## このページを引用する
 
 Mimirwiki. "個人消費支出物価指数 (Personal Consumption Expenditures Price Index)." 版 1f946695, 2026-11-26. https://mimirwiki.com/ja/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/pce-price-index](https://mimirwiki.com/ja/wiki/pce-price-index)

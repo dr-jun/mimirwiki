@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-security-clearance](https://mimirwiki.com/de/wiki/us-security-clearance)
+
 # Sicherheitsfreigabe der Vereinigten Staaten
 
 > Eine US-Sicherheitsfreigabe ist eine Ermessensentscheidung des Bundes nach der Executive Order 12968. Sie ermöglicht bei dienstlichem Kenntnisbedarf den Zugang zu Informationen der Stufen Confidential, Secret oder Top Secret. Für Auftragnehmer gilt 32 CFR Part 2004 (NISP). Im Dezember 2026 berichtete Reuters, die NSA prüfe eine Freigabepflicht für sensible KI-gestützte Kryptografiearbeiten in der Privatwirtschaft. Eine förmliche Regelung wurde bislang nicht erlassen.
@@ -123,3 +125,6 @@ Nach Abschnitt 3.1 der Executive Order 12968 ist die Zugangsberechtigung eine Er
 ## Diese Seite zitieren
 
 Mimirwiki. "Sicherheitsfreigabe der Vereinigten Staaten." Version 46f850cd, 2026-12-08. https://mimirwiki.com/de/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-security-clearance](https://mimirwiki.com/de/wiki/us-security-clearance)

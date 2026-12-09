@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/fda-baa-program](https://mimirwiki.com/hi/wiki/fda-baa-program)
+
 # एफडीए की व्यापक एजेंसी घोषणा (FDA Broad Agency Announcement)
 
 > एफडीए की व्यापक एजेंसी घोषणा के तहत बाहरी कंपनियों, विश्वविद्यालयों और शोध संस्थानों को नियामक विज्ञान में बुनियादी और अनुप्रयुक्त अनुसंधान एवं विकास के लिए प्रतिस्पर्धी अनुबंध दिए जाते हैं। प्रस्तावों की सहकर्मी या वैज्ञानिक समीक्षा FAR 35.016 के तहत होती है। एफडीए ने अपने केंद्रों की शोध प्राथमिकताएँ और अनुबंध के लिए आवेदन प्रक्रिया बताने हेतु वित्त वर्ष 2027 का BAA दिवस 8 दिसंबर 2026 को दोपहर 1 बजे (EST) निर्धारित किया।
@@ -124,3 +126,6 @@ FAR 35.016 के तहत BAA का दायरा वैज्ञानि�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एफडीए की व्यापक एजेंसी घोषणा (FDA Broad Agency Announcement)." संस्करण 83bf3afa, 2026-12-08. https://mimirwiki.com/hi/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/fda-baa-program](https://mimirwiki.com/hi/wiki/fda-baa-program)

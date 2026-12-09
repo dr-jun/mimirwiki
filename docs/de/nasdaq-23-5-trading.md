@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/nasdaq-23-5-trading](https://mimirwiki.com/de/wiki/nasdaq-23-5-trading)
+
 # Nasdaq-23/5-Handel
 
 > Seit dem 6. Dezember 2026 läuft der Handel am Nasdaq Stock Market von Sonntag, 21:00 Uhr, bis Freitag, 20:00 Uhr (jeweils ET), mit einer Wartungspause von Montag bis Donnerstag jeweils von 20:00 bis 21:00 Uhr ET. Die SEC genehmigte die Regelung im April 2026 (SR-NASDAQ-2025-109). Neben der bestehenden Tagessitzung von 04:00 bis 20:00 Uhr ET gibt es eine Nachtsitzung von 21:00 bis 04:00 Uhr ET mit einem zweiten, unabhängigen System zur Zusammenführung von Kauf- und Verkaufsaufträgen.
@@ -127,3 +129,6 @@ Nein. Nach Angaben des Nasdaq Economic Institute können sich börsennotierte Un
 ## Diese Seite zitieren
 
 Mimirwiki. "Nasdaq-23/5-Handel." Version f880cd62, 2026-12-08. https://mimirwiki.com/de/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/nasdaq-23-5-trading](https://mimirwiki.com/de/wiki/nasdaq-23-5-trading)

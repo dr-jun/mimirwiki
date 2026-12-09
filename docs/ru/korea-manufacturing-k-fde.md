@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ru/wiki/korea-manufacturing-k-fde)
+
 # Южнокорейская инициатива K-FDE для обрабатывающей промышленности
 
 > Министерство торговли, промышленности и ресурсов Южной Кореи (MOTIR) объявило о кадровой инициативе K-FDE 3 декабря 2026 года. К 2030 году планируется подготовить 20 000 специалистов по промышленному ИИ, примерно по 5 000 в год начиная с 2027 года, и направить более 10 000 из них на предприятия, чтобы ускорить внедрение ИИ в промышленности.
@@ -119,3 +121,6 @@ MOTIR намерено подготовить 20 000 инженеров K-FDE к
 ## Цитировать эту страницу
 
 Mimirwiki. "Южнокорейская инициатива K-FDE для обрабатывающей промышленности." Версия 364b8292, 2026-12-04. https://mimirwiki.com/ru/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/ru/wiki/korea-manufacturing-k-fde)

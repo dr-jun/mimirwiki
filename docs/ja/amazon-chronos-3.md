@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/amazon-chronos-3](https://mimirwiki.com/ja/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > Chronos-3は、chronos-3-tiny（2,500万パラメータ）からchronos-3-large（15億パラメータ）までの5サイズで提供され、単変量・多変量の予測や共変量を考慮した予測をゼロショットで行う。Chronos-2に比べ、最大コンテキスト長は8,192から32,768ステップに、出力する分位点は21から103水準（0.001〜0.999）に増えた。別の大規模言語モデル（LLM）がイベントの記述を構造化テキストに変換し、自然言語で予測を調整できる。合計・最大値・最小値の確率分布も直接予測できる。告知ブログ、GitHubのv3.0.0タグ、PyPIの3.0.0、Hugging Faceのモデルカードの日付は2026年12月4日で、READMEのNews欄の告知は同年12月6日付である。
@@ -116,3 +118,6 @@ Apache 2.0ライセンスで5種類のモデルチェックポイントが提供
 ## このページを引用する
 
 Mimirwiki. "Amazon Chronos-3." 版 d44694a3, 2026-12-07. https://mimirwiki.com/ja/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/amazon-chronos-3](https://mimirwiki.com/ja/wiki/amazon-chronos-3)

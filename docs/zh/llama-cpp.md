@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/llama-cpp](https://mimirwiki.com/zh/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp 是由 ggml-org 维护的开源 C/C++ 推理引擎，用于在消费级和工作站硬件上本地运行大型语言模型。2026 年 11 月 26 日，ggml-org 在 Hugging Face 上发布了 AMD Ryzen 和 Radeon 基准测试仪表板，从零上下文深度出发，分别测量不同模型、构建版本和量化方式下的 PP512 提示处理和 TG128 token 生成性能。
@@ -116,3 +118,6 @@ Hugging Face 仪表板的首批硬件为 AMD Radeon 8060S (gfx1151) 和 Radeon A
 ## 引用本页
 
 Mimirwiki. "llama.cpp." 版本 c5067c4c, 2026-11-28. https://mimirwiki.com/zh/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/llama-cpp](https://mimirwiki.com/zh/wiki/llama-cpp)

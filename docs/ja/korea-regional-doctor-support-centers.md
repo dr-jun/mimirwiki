@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ja/wiki/korea-regional-doctor-support-centers)
+
 # 韓国の地域医師支援センター
 
 > 韓国の地域医師支援センターは、地域医師法第14条に基づく中央・地域の二層の全国支援体制で、2027年の医学部地域医師枠の初回入学に先立ち、同年1月に開設予定である。保健福祉部が2026年12月8日に発表した計画では、国立中央医療院（NMC）と韓国医科大学協会（KAMC）の共同事業体に運営を委託する中央センター1か所と、国立大学病院に設置する地域センター8か所で構成される。2027年の国費は16億3,000万ウォンである。
@@ -124,3 +126,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の地域医師支援センター." 版 27ec10ca, 2026-12-08. https://mimirwiki.com/ja/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ja/wiki/korea-regional-doctor-support-centers)

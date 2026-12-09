@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act)
+
 # यूरोपीय संघ का औद्योगिक त्वरक अधिनियम
 
 > 4 मार्च 2026 के यूरोपीय आयोग के इस विधायी प्रस्ताव का लक्ष्य 2035 तक यूरोपीय संघ के GDP में विनिर्माण की हिस्सेदारी 20% करना है। इसके लिए इस्पात, सीमेंट, एल्युमिनियम, कारों और स्वच्छ प्रौद्योगिकियों की सार्वजनिक खरीद और सब्सिडी पर ‘यूरोपीय संघ में निर्मित’ और कम कार्बन उत्सर्जन के मानदंड प्रस्तावित हैं। 3 दिसंबर 2026 तक इलेक्ट्रिक वाहनों और उनके पुर्जों के लिए संघ से बाहर के देशों की पात्रता पर सदस्य देशों में मतभेद बना हुआ था।
@@ -124,3 +126,6 @@ IAA प्रस्ताव इलेक्ट्रिक वाहनों �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ का औद्योगिक त्वरक अधिनियम." संस्करण dd7bc4c6, 2026-12-04. https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act)

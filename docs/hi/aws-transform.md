@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-transform
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/aws-transform](https://mimirwiki.com/hi/wiki/aws-transform)
+
 # AWS Transform
 
 > AWS Transform पुराने क्लाउड माइग्रेशन, मेनफ्रेम और Windows आधुनिकीकरण तथा GitHub, GitLab और Bitbucket रिपॉजिटरी में निरंतर तकनीकी ऋण सुधार के लिए एक AWS सेवा है। निरंतर आधुनिकीकरण 3 अगस्त 2026 को सामान्य उपलब्धता तक पहुंचा, और नवंबर 2026 के re:Invent अपडेट में एप्लिकेशन-केंद्रित माइग्रेशन, AWS Health जीवनचक्र-इवेंट लिंक, मेनफ्रेम बिल्ड एजेंट पूर्वावलोकन और 30 नवंबर 2026 को Amazon EBS Adaptive Volumes (gp3a और io2a) समर्थन जोड़ा गया।
@@ -122,3 +124,6 @@ AWS Transform निरंतर आधुनिकीकरण OAuth के म
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "AWS Transform." संस्करण 5f9731d9, 2026-12-01. https://mimirwiki.com/hi/wiki/aws-transform
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/aws-transform](https://mimirwiki.com/hi/wiki/aws-transform)

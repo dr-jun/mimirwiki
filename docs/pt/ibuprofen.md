@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/ibuprofen](https://mimirwiki.com/pt/wiki/ibuprofen)
+
 # Ibuprofeno
 
 > O ibuprofeno é um anti-inflamatório não esteroide (AINE) utilizado para tratar a dor, a inflamação e a febre, disponível sem receita médica na dose de 200 mg e, com receita médica, em comprimidos de 400 mg, 600 mg e 800 mg. Em novembro de 2026, a GSMS recolheu voluntariamente, nos Estados Unidos, um lote de receita médica (GS069303, NDC 51407-841-05) de comprimidos de 800 mg, por possíveis partículas de alumínio na superfície.
@@ -134,3 +136,6 @@ A informação de prescrição da FDA e o MedlinePlus incluem advertências em c
 ## Citar esta página
 
 Mimirwiki. "Ibuprofeno." Versão 355dba87, 2026-11-26. https://mimirwiki.com/pt/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/ibuprofen](https://mimirwiki.com/pt/wiki/ibuprofen)

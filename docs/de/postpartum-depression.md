@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/postpartum-depression](https://mimirwiki.com/de/wiki/postpartum-depression)
+
 # Postpartale Depression
 
 > Der Babyblues betrifft viele Eltern in den ersten Tagen nach der Geburt und klingt meist innerhalb von zwei Wochen ab. Bei einer postpartalen Depression beeinträchtigen stärkere oder länger anhaltende Symptome den Alltag und die Versorgung des Säuglings. Gesundheitsbehörden in Südkorea, den USA und dem Vereinigten Königreich beschreiben Screeningverfahren wie die Edinburgh Postnatal Depression Scale (EPDS), Psychotherapie, medikamentöse Behandlung und die Vermittlung an öffentliche Beratungsangebote.
@@ -120,3 +122,6 @@ Nach Angaben von Gesundheitsinstitutionen wie KDCA, NCMH, ACOG und NHS können P
 ## Diese Seite zitieren
 
 Mimirwiki. "Postpartale Depression." Version 7e98c3eb, 2026-11-29. https://mimirwiki.com/de/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/postpartum-depression](https://mimirwiki.com/de/wiki/postpartum-depression)

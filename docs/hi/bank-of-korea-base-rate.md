@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/bank-of-korea-base-rate](https://mimirwiki.com/hi/wiki/bank-of-korea-base-rate)
+
 # बैंक ऑफ कोरिया बेस रेट
 
 > बैंक ऑफ कोरिया बेस रेट दक्षिण कोरिया की केंद्रीय बैंक नीति दर है, जिसे मौद्रिक नीति समिति ने 2026-11-26 को 3.00% से बढ़ाकर 3.25% (+0.25 प्रतिशत अंक) किया। यह निर्णय लक्ष्य से ऊपर 2.8% मुद्रास्फीति और सेमीकंडक्टर-आधारित मज़बूत वृद्धि के बीच लिया गया।
@@ -111,3 +113,6 @@ MBC न्यूज़ ने बताया कि सात मौद्र�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बैंक ऑफ कोरिया बेस रेट." संस्करण 1de9d35b, 2026-11-26. https://mimirwiki.com/hi/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/bank-of-korea-base-rate](https://mimirwiki.com/hi/wiki/bank-of-korea-base-rate)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ko/wiki/university-of-michigan-consumer-sentiment-index)
+
 # 미시간대 소비자심리지수
 
 > 미시간대 소비자심리지수(ICS)는 미국 미시간대학교 조사연구센터가 1946년부터 운영해 온 소비자조사(Surveys of Consumers)를 통해 매월 발표하는 가계 경제심리 지표이다. 매월 예비치와 확정치를 순차 공개하며 종합 지수 외에 현재경제여건지수, 소비자기대지수, 단기·장기 인플레이션 기대치를 함께 제공한다. 2026년 12월 4일 공개된 특별 도표는 12월 소비심리가 반등했으나 2026년 1~2월 수준에는 미달한다고 표시했다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미시간대 소비자심리지수." 버전 6bcdddfc, 2026-12-05. https://mimirwiki.com/ko/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/ko/wiki/university-of-michigan-consumer-sentiment-index)

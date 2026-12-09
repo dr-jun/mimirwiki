@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/de/wiki/korea-household-finance-and-welfare-survey)
+
 # Südkoreanische Erhebung zu Haushaltsfinanzen und Lebensbedingungen
 
 > Das südkoreanische Ministerium für Daten und Statistik, die Bank of Korea und der Financial Supervisory Service führen die Erhebung jährlich gemeinsam durch. Die am 3. Dezember 2026 veröffentlichten Ergebnisse weisen für Ende März 2026 durchschnittliche Vermögenswerte von 594,78 Mio. KRW und Verbindlichkeiten von 96,79 Mio. KRW je Haushalt aus. Für 2025 lag das durchschnittliche Haushaltseinkommen bei 75,87 Mio. KRW und der Gini-Koeffizient bei 0,327.
@@ -123,3 +125,6 @@ Das südkoreanische Ministerium für Daten und Statistik, die Bank of Korea und 
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanische Erhebung zu Haushaltsfinanzen und Lebensbedingungen." Version 1f7a91d0, 2026-12-04. https://mimirwiki.com/de/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/de/wiki/korea-household-finance-and-welfare-survey)

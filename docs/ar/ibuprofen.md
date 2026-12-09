@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ibuprofen](https://mimirwiki.com/ar/wiki/ibuprofen)
+
 # إيبوبروفين (Ibuprofen)
 
 > الإيبوبروفين دواء مضاد للالتهاب غير ستيرويدي (NSAID) يُستخدم لعلاج الألم والالتهاب والحمى، ويتوفر دون وصفة طبية بجرعة 200 ملغ، وبوصفة طبية بجرعات 400 ملغ و600 ملغ و800 ملغ. وفي نوفمبر 2026، استدعت شركة GSMS طوعيًا دفعة وصفة أمريكية واحدة (GS069303، رمز NDC 51407-841-05) من أقراص 800 ملغ بسبب احتمال وجود جسيمات ألومنيوم على السطح.
@@ -134,3 +136,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إيبوبروفين (Ibuprofen)." الإصدار 70cfae80, 2026-11-26. https://mimirwiki.com/ar/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ibuprofen](https://mimirwiki.com/ar/wiki/ibuprofen)

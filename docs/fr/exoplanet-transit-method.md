@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/exoplanet-transit-method](https://mimirwiki.com/fr/wiki/exoplanet-transit-method)
+
 # Méthode du transit exoplanétaire
 
 > La méthode du transit exoplanétaire détecte des planètes candidates hors du Système solaire en mesurant les baisses périodiques de la luminosité d'une étoile lorsqu'une planète en orbite passe devant elle. Utilisés par les missions Kepler et TESS de la NASA, les signaux de transit nécessitent une analyse de suivi pour écarter les faux positifs. En novembre 2026, OpenAI a indiqué que des recherches amateurs avaient signalé plus de 200 signaux Kepler et 49 candidats dans une recherche distincte.
@@ -120,3 +122,6 @@ Selon les données de la NASA Exoplanet Archive citées jusqu'au 24 novembre 202
 ## Citer cette page
 
 Mimirwiki. "Méthode du transit exoplanétaire." Version af9977ba, 2026-11-28. https://mimirwiki.com/fr/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/exoplanet-transit-method](https://mimirwiki.com/fr/wiki/exoplanet-transit-method)

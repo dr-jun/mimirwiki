@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/zh/wiki/world-semiconductor-trade-statistics)
+
 # 世界半导体贸易统计组织
 
 > 世界半导体贸易统计组织（WSTS）成立于1986年，是一家非营利行业组织。它直接向会员企业收集月度、季度和年度销售额及出货量数据，覆盖全球四大地区的150多类半导体产品，并于每年春、秋两季发布市场共识预测。其于2026年12月1日发布的秋季预测显示，全球半导体销售额预计在2026年增至1.8万亿美元（同比增长127%），2027年增至2.6万亿美元（同比增长44.1%）。
@@ -125,3 +127,6 @@ WSTS的《蓝皮书》等月度报告汇总会员企业提交的历史实际出�
 ## 引用本页
 
 Mimirwiki. "世界半导体贸易统计组织." 版本 b1c2b5a2, 2026-12-05. https://mimirwiki.com/zh/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/zh/wiki/world-semiconductor-trade-statistics)

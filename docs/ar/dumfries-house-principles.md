@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dumfries-house-principles](https://mimirwiki.com/ar/wiki/dumfries-house-principles)
+
 # مبادئ دامفريز هاوس بشأن الذكاء الاصطناعي
 
 > نشرت مؤسسة ديتشلي مبادئ دامفريز هاوس العشرة الطوعية وغير الملزمة في 4 ديسمبر 2026، وأقيم بمناسبة إطلاقها حفل استقبال استضافه الملك تشارلز الثالث في قصر باكنغهام. انبثقت المبادئ من قمة للذكاء الاصطناعي عُقدت في دامفريز هاوس باسكتلندا في 17 سبتمبر 2026. وتؤكد توخي الحذر عند تطوير أحدث الأنظمة، ومراعاة السلامة والصدق والشفافية منذ التصميم، وضمان المساءلة البشرية في المسائل المصيرية، والتوزيع العادل لمنافع الذكاء الاصطناعي وأعبائه.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مبادئ دامفريز هاوس بشأن الذكاء الاصطناعي." الإصدار bd88cadf, 2026-12-05. https://mimirwiki.com/ar/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dumfries-house-principles](https://mimirwiki.com/ar/wiki/dumfries-house-principles)

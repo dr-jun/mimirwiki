@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/washington-initiative-638](https://mimirwiki.com/hi/wiki/washington-initiative-638)
+
 # वॉशिंगटन पहल 638 (IL26-638)
 
 > वॉशिंगटन पहल 638 (आधिकारिक नाम: विधानमंडल के लिए पहल IL26-638) लड़कियों के स्कूली खेलों की पात्रता से जुड़ा 2026 का राज्य मतपत्र प्रस्ताव है। इसे 3 नवंबर 2026 के आम चुनाव के परिणामों के साथ 3 दिसंबर 2026 को प्रमाणित किया गया। उसी दिन किंग काउंटी के सुपीरियर कोर्ट की न्यायाधीश मॉरीन मैकी ने मुकदमे की सुनवाई के दौरान इसके क्रियान्वयन पर प्रारंभिक रोक लगा दी, जिससे पहले से लागू पात्रता नियम प्रभावी रहे। 4 दिसंबर 2026 को वॉशिंगटन राज्य के सर्वोच्च न्यायालय से इस आदेश की समीक्षा का अनुरोध करते हुए अपील की सूचनाएँ दाखिल की गईं।
@@ -116,3 +118,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वॉशिंगटन पहल 638 (IL26-638)." संस्करण ad1f919d, 2026-12-05. https://mimirwiki.com/hi/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/washington-initiative-638](https://mimirwiki.com/hi/wiki/washington-initiative-638)

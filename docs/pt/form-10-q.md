@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/form-10-q](https://mimirwiki.com/pt/wiki/form-10-q)
+
 # Formulário 10-Q
 
 > O Formulário 10-Q é exigido das empresas dos Estados Unidos abrangidas pelo 17 CFR §249.308a, §240.13a-13 e §240.15d-13 para cada um dos três primeiros trimestres do exercício fiscal. Não se exige um 10-Q separado para o quarto trimestre. O prazo é de 40 dias após o encerramento do trimestre para empresas das categorias de apresentação acelerada e de grande porte com apresentação acelerada, e de 45 dias para as demais entidades registradas. As demonstrações intermediárias geralmente não são auditadas e devem passar por revisão prévia de um contador público independente, conforme o Regulamento S-X, §210.10-01(d).
@@ -123,3 +125,6 @@ O Formulário 10-Q abrange um único trimestre intermediário e apresenta demons
 ## Citar esta página
 
 Mimirwiki. "Formulário 10-Q." Versão 43290d17, 2026-12-04. https://mimirwiki.com/pt/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/form-10-q](https://mimirwiki.com/pt/wiki/form-10-q)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mda-chorus](https://mimirwiki.com/ar/wiki/mda-chorus)
+
 # MDA CHORUS
 
 > تمثل MDA CHORUS الجيل التالي من كوكبات MDA Space التجارية لرصد الأرض بالرادار ذي الفتحة الاصطناعية (SAR)، وتستند إلى خبرة برنامج RADARSAT. في 4 ديسمبر 2026، أطلق صاروخ فالكون 9 التابع لشركة سبيس إكس من كيب كانافيرال قمرين جديدين لينضما إلى RADARSAT-2 في المدار. يرصد القمر الذي صنعته MDA أهدافًا على مساحات واسعة في النطاق C، ثم يصوّر القمر التابع له على المسار الأرضي نفسه، الذي وفّرته ICEYE ويعمل في النطاق X، تلك الأهداف بدقة تصل إلى 25 سم. ويحلق القمران في مدار متوسط الميل، ومن المتوقع بدء التشغيل التجاري في 2027.
@@ -127,3 +129,6 @@ MDA CHORUS هي كوكبة تجارية من أقمار رصد الأرض بال
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "MDA CHORUS." الإصدار e8c97e72, 2026-12-06. https://mimirwiki.com/ar/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mda-chorus](https://mimirwiki.com/ar/wiki/mda-chorus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/trump-accounts](https://mimirwiki.com/wiki/trump-accounts)
+
 # Trump Accounts
 
 > Trump Accounts are U.S. tax-advantaged traditional IRAs for children under 18 with a valid Social Security number. During the growth period (through December 31 of the year before age 18), funds must stay in low-fee U.S. equity index funds or ETFs, annual private contributions are capped at $5,000, and withdrawals are largely restricted; U.S. citizens born 2025 through 2028 may also elect a one-time $1,000 federal pilot contribution via Form 4547.
@@ -133,3 +135,6 @@ Regular contributions during the growth period are capped at $5,000 per year in 
 ## Cite this page
 
 Mimirwiki. "Trump Accounts." Version 0ba868eb, 2026-12-01. https://mimirwiki.com/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/wiki/trump-accounts](https://mimirwiki.com/wiki/trump-accounts)

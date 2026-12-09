@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-program-trading-sidecar
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ja/wiki/korea-program-trading-sidecar)
+
 # 韓国取引所のプログラム取引サイドカー
 
 > 韓国取引所（KRX）のサイドカーは、株価指数先物が急変した際に、株式現物市場のプログラム取引の買い注文または売り注文の効力を5分間停止する。KOSPIではKOSPI 200先物が5％以上上昇または下落した状態が1分間続くと発動する。KOSDAQではKOSDAQ 150先物の変動率が6％以上、KOSDAQ 150現物指数の変動率が3％以上となる状態が同時に1分間続くと発動する。2026年12月4日には両市場で売りサイドカーが発動した。
@@ -121,3 +123,6 @@ KOSPIでは、KOSPI 200先物の変動率が5％以上の状態が1分間続く�
 ## このページを引用する
 
 Mimirwiki. "韓国取引所のプログラム取引サイドカー." 版 b2a70057, 2026-12-05. https://mimirwiki.com/ja/wiki/korea-program-trading-sidecar
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-program-trading-sidecar](https://mimirwiki.com/ja/wiki/korea-program-trading-sidecar)

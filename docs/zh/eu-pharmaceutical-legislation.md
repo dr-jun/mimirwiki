@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-pharmaceutical-legislation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/zh/wiki/eu-pharmaceutical-legislation)
+
 # 欧盟药品立法一揽子方案（2026年）
 
 > 欧盟药品立法一揽子方案由《（欧盟）2026/2648号条例》和《（欧盟）2026/2649号指令》组成，于2026年12月3日在《欧盟官方公报》公布，是二十多年来欧盟人用药品法规规模最大的一次改革。方案于2026年12月23日生效，经过24个月的过渡期后，于2028年12月普遍适用。欧洲药品管理局（EMA）于2026年12月4日明确了部分条款各自的适用日期。
@@ -121,3 +123,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟药品立法一揽子方案（2026年）." 版本 0caa32f9, 2026-12-05. https://mimirwiki.com/zh/wiki/eu-pharmaceutical-legislation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-pharmaceutical-legislation](https://mimirwiki.com/zh/wiki/eu-pharmaceutical-legislation)

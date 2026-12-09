@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate)
+
 # बैंक ऑफ जापान की नीतिगत दर
 
 > मार्च 2024 में एक दशक से अधिक समय से चल रहे बड़े पैमाने के मौद्रिक सहजता ढांचे को समाप्त करने के बाद, बैंक ऑफ जापान ने अपनी नीतिगत ब्याज दर को धीरे-धीरे बढ़ाकर 30 नवंबर 2026 तक लगभग 1.25 प्रतिशत कर दिया। 30 नवंबर 2026 को नागोया में एक भाषण में, BOJ गवर्नर काजुओ उएदा ने कहा कि वित्तीय स्थितियां अब भी उदार बनी हुई हैं और बैंक आर्थिक तथा मूल्य गतिविधियों के अनुरूप नीतिगत दर बढ़ाना और मौद्रिक सहजता को समायोजित करना जारी रखेगा। अगली निर्धारित मौद्रिक नीति बैठक 17 से 18 दिसंबर 2026 को है, और वास्तविक नीतिगत निर्णय गवर्नर की टिप्पणियों, बाजार अपेक्षाओं तथा JGB खरीद कार्यक्रम से अलग रहते हैं।
@@ -123,3 +125,6 @@ BOJ के 2026 के आधिकारिक कार्यक्रम क�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बैंक ऑफ जापान की नीतिगत दर." संस्करण 4027f643, 2026-12-02. https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate)

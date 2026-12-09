@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/environmental-lead-monitoring](https://mimirwiki.com/fr/wiki/environmental-lead-monitoring)
+
 # Surveillance du plomb dans l'environnement
 
 > La surveillance environnementale du plomb mesure les concentrations de plomb dans l'air, les sols, les poussières et l'eau à l'aide de moniteurs en continu et d'échantillons analysés en laboratoire, afin de suivre la contamination externe et d'orienter les actions de santé publique. Aux États-Unis, l'EPA fixe une limite de 0,15 microgramme par mètre cube en moyenne sur 3 mois pour l'air, tandis que les Centers for Disease Control and Prevention (CDC) utilisent une valeur de référence du plomb sanguin de 3,5 microgrammes par décilitre pour le dépistage clinique individuel.
@@ -123,3 +125,6 @@ Le 26 novembre 2026, l'EPA a signalé qu'aucune détection de plomb aéroporté 
 ## Citer cette page
 
 Mimirwiki. "Surveillance du plomb dans l'environnement." Version f7178998, 2026-11-26. https://mimirwiki.com/fr/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/environmental-lead-monitoring](https://mimirwiki.com/fr/wiki/environmental-lead-monitoring)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/saemangeum-port](https://mimirwiki.com/ru/wiki/saemangeum-port)
+
 # Порт Сэмангым
 
 > Порт Сэмангым объединяет действующий порт Кунсан и новый порт Сэмангым в единый торговый порт государственного управления в южнокорейской провинции Чонбук. 8 декабря 2026 года кабинет министров Республики Корея утвердил поправку к указу о применении Закона о портах, официально закрепляющую этот статус. В августе 2026 года в новом порту Сэмангым завершили строительство двух причалов для судов дедвейтом 50 000 тонн, перевозящих генеральные грузы. Начало коммерческой эксплуатации запланировано на сентябрь 2027 года.
@@ -120,3 +122,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Порт Сэмангым." Версия f0dcdce2, 2026-12-08. https://mimirwiki.com/ru/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/saemangeum-port](https://mimirwiki.com/ru/wiki/saemangeum-port)

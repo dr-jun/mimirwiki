@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/noreaster](https://mimirwiki.com/ja/wiki/noreaster)
+
 # ノーイースター (Nor'easter)
 
 > ノーイースターは、米国東海岸で発達する大規模な温帯沿岸低気圧で、北東から強く吹く反時計回りの風にちなんで名付けられた。9月から4月にかけて最も多く発生し、1つの嵐で沿岸部の大雨、内陸部の降雪、強風による被害、沿岸洪水が同時に起こることがある。2026年11月にNOAAが予報した感謝祭週の沿岸暴風は、その一例である。
@@ -115,3 +117,6 @@ NOAAと米国国立気象局によると、最も強い沿岸風の吹く方向�
 ## このページを引用する
 
 Mimirwiki. "ノーイースター (Nor'easter)." 版 c2224afe, 2026-11-28. https://mimirwiki.com/ja/wiki/noreaster
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/noreaster](https://mimirwiki.com/ja/wiki/noreaster)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/who-world-malaria-report](https://mimirwiki.com/es/wiki/who-world-malaria-report)
+
 # Informe mundial sobre el paludismo de la OMS
 
 > El informe anual de la OMS estima la carga mundial del paludismo y evalúa los avances de la Estrategia técnica mundial contra la malaria 2016-2030. La edición del 9 de diciembre de 2026 estimó que en 2025 hubo 287 millones de casos y 634 000 muertes en todo el mundo, de las cuales 464 000 (73 %) correspondieron a menores de cinco años. Según la OMS, no se alcanzaron las metas mundiales de incidencia y mortalidad de 2025. La incidencia fue de 64,2 casos por cada 1000 personas en riesgo y los 3550 millones de dólares estadounidenses disponibles cubrieron el 38 % de las necesidades estimadas.
@@ -121,3 +123,6 @@ Según la nota editorial del informe de 2026, en 2025 se habían introducido vac
 ## Citar esta página
 
 Mimirwiki. "Informe mundial sobre el paludismo de la OMS." Versión 91cb7596, 2026-12-09. https://mimirwiki.com/es/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/who-world-malaria-report](https://mimirwiki.com/es/wiki/who-world-malaria-report)

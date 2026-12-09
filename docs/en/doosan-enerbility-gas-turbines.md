@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/wiki/doosan-enerbility-gas-turbines)
+
 # Doosan Enerbility Gas Turbines
 
 > Doosan Enerbility's gas turbine lineup spans 5MW to 380MW power-generation turbines built in Changwon, South Korea, led by the 270MW DGT6-300H S1 (H-class) and 380MW DGT6-300H S2 (H+ class). Used in simple-cycle and combined-cycle power plants, the 380MW model recorded 2026 orders from KOSPO and U.S. data center clients, including an October 6, 2026 shipment to SpaceXAI.
@@ -126,3 +128,6 @@ Doosan Enerbility signed a February 11, 2026 contract with Korea Southern Power 
 ## Cite this page
 
 Mimirwiki. "Doosan Enerbility Gas Turbines." Version bbdee6f8, 2026-11-30. https://mimirwiki.com/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/wiki/doosan-enerbility-gas-turbines)

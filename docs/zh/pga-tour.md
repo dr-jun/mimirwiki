@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pga-tour
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/pga-tour](https://mimirwiki.com/zh/wiki/pga-tour)
+
 # PGA TOUR（美国职业高尔夫巡回赛）
 
 > PGA TOUR是美国男子职业高尔夫锦标赛的主要组织者，通过在RSM经典赛收官的FedExCup秋季赛最终排名决定次赛季的参赛权利。根据其2026年1月推出的返回队员计划，该巡回赛规定返回球员的最终排名（包括布鲁克斯·科普卡2026年的成绩）不会取代其他队员2027赛季的资格。
@@ -118,3 +120,6 @@ RSM经典赛于2026年11月结束了2026年FedExCup秋季赛，并确定了2027�
 ## 引用本页
 
 Mimirwiki. "PGA TOUR（美国职业高尔夫巡回赛）." 版本 3632b6b9, 2026-11-27. https://mimirwiki.com/zh/wiki/pga-tour
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/pga-tour](https://mimirwiki.com/zh/wiki/pga-tour)

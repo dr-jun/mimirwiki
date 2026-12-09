@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/boston-celtics
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/boston-celtics](https://mimirwiki.com/hi/wiki/boston-celtics)
+
 # बोस्टन सेल्टिक्स (Boston Celtics)
 
 > बोस्टन सेल्टिक्स बोस्टन स्थित NBA ईस्टर्न कॉन्फ़्रेंस की टीम है। 2026-11-24 को बोस्टन ने वाशिंगटन विज़ार्ड्स को 131-116 से हराया, जिसमें जेसन टेटम के 41 और पॉल जॉर्ज (Paul George) के 28 अंक शामिल थे। इस जीत से चार मैचों की हार की लकीर टूटी और एमिरेट्स NBA कप ईस्ट ग्रुप C में टीम 3-0 हो गई।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "बोस्टन सेल्टिक्स (Boston Celtics)." संस्करण f2957f12, 2026-11-25. https://mimirwiki.com/hi/wiki/boston-celtics
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/boston-celtics](https://mimirwiki.com/hi/wiki/boston-celtics)

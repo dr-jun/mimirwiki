@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ru/wiki/polar-stratospheric-clouds)
+
 # Полярные стратосферные облака
 
 > Полярные стратосферные облака (ПСО) образуются зимой на высотах 15–30 км при температуре полярной стратосферы ниже примерно 195 К. Они состоят из капель переохлаждённого тройного раствора, кристаллов тригидрата азотной кислоты или водяного льда. Дифракция и интерференция света создают перламутровую иризацию ледяных ПСО, а гетерогенные реакции на поверхности частиц ПСО активируют хлор и приводят к истощению стратосферного озона.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Полярные стратосферные облака." Версия 10db772d, 2026-12-07. https://mimirwiki.com/ru/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ru/wiki/polar-stratospheric-clouds)

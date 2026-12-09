@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/form-10-q](https://mimirwiki.com/de/wiki/form-10-q)
+
 # Form 10-Q
 
 > Die betroffenen berichtspflichtigen US-Unternehmen müssen gemäß 17 CFR §249.308a, §240.13a-13 und §240.15d-13 für jedes der ersten drei Geschäftsquartale ein Form 10-Q einreichen. Für das vierte Quartal ist kein gesonderter Bericht auf Form 10-Q erforderlich. Die Frist nach Quartalsende beträgt 40 Tage für Large Accelerated Filers und Accelerated Filers und 45 Tage für die übrigen registrierten Emittenten. Die Zwischenabschlüsse sind in der Regel ungeprüft, müssen aber gemäß Regulation S-X §210.10-01(d) vor der Einreichung einer prüferischen Durchsicht durch einen unabhängigen Wirtschaftsprüfer unterzogen werden.
@@ -123,3 +125,6 @@ Form 10-Q deckt ein einzelnes Geschäftsquartal ab und enthält verkürzte, unge
 ## Diese Seite zitieren
 
 Mimirwiki. "Form 10-Q." Version 60b3e7e1, 2026-12-04. https://mimirwiki.com/de/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/form-10-q](https://mimirwiki.com/de/wiki/form-10-q)

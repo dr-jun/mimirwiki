@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/aleutian-subduction-zone](https://mimirwiki.com/de/wiki/aleutian-subduction-zone)
+
 # Aleutische Subduktionszone
 
 > An der aktiven Aleutischen Subduktionszone taucht die Pazifische Platte unter die Nordamerikanische Platte ab. Dabei kommt es häufig zu starken Erdbeben, die im gesamten Nordpazifik eine Tsunamigefahr darstellen. Am 30. November 2026 (UTC, vor Ort am 29. November) registrierte der USGS 295 km ostsüdöstlich von Attu Station in Alaska ein Erdbeben der Magnitude 7,4 in 10 km Tiefe.
@@ -116,3 +118,6 @@ Die Magnitude gibt an, wie viel Energie am Erdbebenherd freigesetzt wurde. Ob ei
 ## Diese Seite zitieren
 
 Mimirwiki. "Aleutische Subduktionszone." Version 53b98e57, 2026-11-30. https://mimirwiki.com/de/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/aleutian-subduction-zone](https://mimirwiki.com/de/wiki/aleutian-subduction-zone)

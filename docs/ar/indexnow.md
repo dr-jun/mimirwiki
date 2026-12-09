@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/indexnow
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/indexnow](https://mimirwiki.com/ar/wiki/indexnow)
+
 # IndexNow
 
 > IndexNow بروتوكول HTTP مفتوح أطلقه مايكروسوفت بينغ وياندكس في أكتوبر 2021 لإخطار محركات البحث بإضافة عناوين URL أو تحديثها أو حذفها. وحتى 23 نوفمبر 2026، كان بإمكان المواقع إثبات الملكية بملف مفتاح نصي تستضيفه، وإرسال عنوان واحد بطلب GET أو ما يصل إلى 10,000 عنوان بطلب POST. وتشارك كل نقطة نهاية مشاركة العناوين التي تتلقاها مع سائر النقاط المشاركة.
@@ -193,3 +195,6 @@ IndexNow بروتوكول HTTP مجاني ومفتوح أطلقه مايكروس
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "IndexNow." الإصدار 2d2b160e, 2026-11-23. https://mimirwiki.com/ar/wiki/indexnow
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/indexnow](https://mimirwiki.com/ar/wiki/indexnow)

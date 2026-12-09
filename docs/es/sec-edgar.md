@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-edgar
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/sec-edgar](https://mimirwiki.com/es/wiki/sec-edgar)
+
 # SEC EDGAR
 
 > EDGAR (Electronic Data Gathering, Analysis, and Retrieval) es el sistema principal de la Comisión de Bolsa y Valores de Estados Unidos para presentar informes bursátiles como los formularios 10-K, 10-Q y 8-K. Su base de datos pública es de consulta gratuita y cada declarante se identifica mediante una Central Index Key (CIK). Las API JSON de data.sec.gov no requieren clave de API, y el acceso automatizado está limitado a 10 solicitudes por segundo.
@@ -193,3 +195,6 @@ El Formulario 10-K es el informe anual con estados financieros auditados y el Fo
 ## Citar esta página
 
 Mimirwiki. "SEC EDGAR." Versión 869f0a9b, 2026-11-21. https://mimirwiki.com/es/wiki/sec-edgar
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/sec-edgar](https://mimirwiki.com/es/wiki/sec-edgar)

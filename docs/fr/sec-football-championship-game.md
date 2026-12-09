@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/sec-football-championship-game](https://mimirwiki.com/fr/wiki/sec-football-championship-game)
+
 # Finale de football américain de la SEC
 
 > La Southeastern Conference a organisé sa finale annuelle de football américain de 1992 à 2026. Le 9 novembre 2026, elle a annoncé que la 35e édition serait la dernière en raison du passage du College Football Playoff à 24 équipes. Le 5 décembre 2026, au Mercedes-Benz Stadium d’Atlanta, Georgia, classée première, a battu Texas, classée troisième, et remporté son troisième titre consécutif de la SEC.
@@ -121,3 +123,6 @@ Au 6 décembre 2026, l’annonce officielle du 9 novembre ne précisait pas les 
 ## Citer cette page
 
 Mimirwiki. "Finale de football américain de la SEC." Version f2b2f281, 2026-12-06. https://mimirwiki.com/fr/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/sec-football-championship-game](https://mimirwiki.com/fr/wiki/sec-football-championship-game)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-merger-guidelines](https://mimirwiki.com/ja/wiki/eu-merger-guidelines)
+
 # EU企業結合ガイドライン
 
 > 欧州委員会は2026年12月7日、20か月にわたる見直しを終え、2004年の水平的企業結合ガイドラインと2008年の非水平的企業結合ガイドラインに代わる統一ガイドライン（C(2026) 8802 final）を採択した。2027年1月1日以降に届け出られる企業結合に適用され、全経済分野を対象に、市場支配力、規模の利点、効率性、潜在的競争、欧州連合司法裁判所の判例を審査でどう考慮するかを見直している。
@@ -113,3 +115,6 @@ EEAの複数の国の競争当局は、競争上の弊害に関する理論と�
 ## このページを引用する
 
 Mimirwiki. "EU企業結合ガイドライン." 版 ded55a21, 2026-12-07. https://mimirwiki.com/ja/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-merger-guidelines](https://mimirwiki.com/ja/wiki/eu-merger-guidelines)

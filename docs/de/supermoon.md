@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/supermoon](https://mimirwiki.com/de/wiki/supermoon)
+
 # Supermond
 
 > Ein Supermond entsteht, wenn ein Vollmond mit dem Perigäum des Mondes zusammenfällt. Dadurch erscheint er bis zu 14 Prozent größer und 30 Prozent heller als der lichtschwächste Vollmond des Jahres im Apogäum. Die NASA nennt für November 2026 den Supermond am 24.11.2026 um 14:54 UTC und den nächsten am 24.12.2026 um 01:28 UTC.
@@ -112,3 +114,6 @@ Laut timeanddate.com benennen traditionelle Quellen den Vollmond im November nac
 ## Diese Seite zitieren
 
 Mimirwiki. "Supermond." Version 63451482, 2026-11-25. https://mimirwiki.com/de/wiki/supermoon
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/supermoon](https://mimirwiki.com/de/wiki/supermoon)

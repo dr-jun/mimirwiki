@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-rpc
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/json-rpc](https://mimirwiki.com/wiki/json-rpc)
+
 # JSON-RPC
 
 > JSON-RPC is a stateless, lightweight remote procedure call (RPC) protocol that encodes requests, responses, notifications, errors, and batch calls in JSON. Published by the JSON-RPC Working Group in 2010 and updated in 2013, version 2.0 is transport-agnostic and works over HTTP, sockets, or within a single process. MCP, LSP, and Ethereum clients use it for message exchange.
@@ -195,3 +197,6 @@ The Model Context Protocol (MCP), the Language Server Protocol (LSP), and Ethere
 ## Cite this page
 
 Mimirwiki. "JSON-RPC." Version 63336d54, 2026-11-23. https://mimirwiki.com/wiki/json-rpc
+---
+
+Canonical page: [https://mimirwiki.com/wiki/json-rpc](https://mimirwiki.com/wiki/json-rpc)

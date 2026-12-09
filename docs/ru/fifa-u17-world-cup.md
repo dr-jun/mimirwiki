@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/fifa-u17-world-cup](https://mimirwiki.com/ru/wiki/fifa-u17-world-cup)
+
 # Чемпионат мира ФИФА среди юношей до 17 лет (U-17)
 
 > Чемпионат мира ФИФА U-17 это ежегодный международный турнир ФИФА для мужских сборных до 17 лет в расширенном формате: 48 команд и 104 матча. Турнир пройдет в Катаре с 19 ноября по 13 декабря 2026 года. Команды делятся на 12 групп по четыре, а в плей-офф выходят две лучшие команды из каждой группы и восемь лучших команд, занявших третье место. Пары 1/16 финала подтверждены 27 ноября.
@@ -118,3 +120,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Чемпионат мира ФИФА среди юношей до 17 лет (U-17)." Версия 04bdc5f5, 2026-11-28. https://mimirwiki.com/ru/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/fifa-u17-world-cup](https://mimirwiki.com/ru/wiki/fifa-u17-world-cup)

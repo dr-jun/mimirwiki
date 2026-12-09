@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-deforestation-regulation](https://mimirwiki.com/ru/wiki/eu-deforestation-regulation)
+
 # Регламент ЕС о борьбе с обезлесением
 
 > Регламент ЕС о борьбе с обезлесением (EUDR, Регламент (ЕС) 2023/1115) требует, чтобы обращающиеся на рынке ЕС крупный рогатый скот, какао, кофе, продукция масличной пальмы, соя, древесина, каучук и перечисленные продукты их переработки были произведены законно и не были связаны с обезлесением после 31 декабря 2020 года. Сведения о продукции подаются через систему TRACES. Регламент применяется к средним и крупным операторам с 30 декабря 2026 года, а к остальным микро- и малым операторам с 30 июня 2027 года.
@@ -128,3 +130,6 @@ EUDR применяется с 30 декабря 2026 года к крупным
 ## Цитировать эту страницу
 
 Mimirwiki. "Регламент ЕС о борьбе с обезлесением." Версия 7b6e25ae, 2026-11-30. https://mimirwiki.com/ru/wiki/eu-deforestation-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-deforestation-regulation](https://mimirwiki.com/ru/wiki/eu-deforestation-regulation)

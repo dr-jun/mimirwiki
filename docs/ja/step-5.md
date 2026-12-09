@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/step-5](https://mimirwiki.com/ja/wiki/step-5)
+
 # Step 5
 
 > Step 5は、コーディング、エージェントによる作業、長文脈の分析を対象とするStepFunの主力マルチモーダル推論モデルである。APIのモデルIDは `step-5` で、100万トークンのコンテキストウィンドウ、最大64Kトークンの出力、テキスト・画像・動画の入力に対応する。料金は100万トークンあたり入力1.00米ドル（キャッシュヒット時は0.10米ドル）、出力2.70米ドル。Artificial AnalysisのIntelligence Indexは40、出力速度は毎秒112トークンで、Step 5 Previewの29、毎秒78トークンを上回った。
@@ -122,3 +124,6 @@ APIでの提供とモデル重みの一般公開は別である。2026年12月3�
 ## このページを引用する
 
 Mimirwiki. "Step 5." 版 86dcb6db, 2026-12-03. https://mimirwiki.com/ja/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/step-5](https://mimirwiki.com/ja/wiki/step-5)

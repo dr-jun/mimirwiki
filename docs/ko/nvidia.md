@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nvidia](https://mimirwiki.com/ko/wiki/nvidia)
+
 # 엔비디아 (NVIDIA)
 
 > 엔비디아(NVIDIA, Nasdaq: NVDA)는 GPU, AI 가속기, 데이터센터 시스템 및 CUDA 소프트웨어를 설계하는 미국 기업이다. 2026년 11월 12일 젠슨 황 사임과 콜레트 크레스 임시 CEO 선임 이후, 12월 1일 AWS와 Vera Rubin 기반 EC2 인스턴스 일반 제공을 발표했다. 12월 4일에는 10월 25일 종료 분기 Form 10-Q 지연 통지(Form 12b-25)를 제출하며 재무보고 내부통제(ICFR)의 중대한 취약점을 공시했다.
@@ -168,3 +170,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "엔비디아 (NVIDIA)." 버전 104d3763, 2026-12-05. https://mimirwiki.com/ko/wiki/nvidia
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nvidia](https://mimirwiki.com/ko/wiki/nvidia)

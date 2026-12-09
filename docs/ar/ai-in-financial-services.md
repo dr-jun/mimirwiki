@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/ai-in-financial-services](https://mimirwiki.com/ar/wiki/ai-in-financial-services)
+
 # الذكاء الاصطناعي في الخدمات المالية
 
 > يشمل الذكاء الاصطناعي في الخدمات المالية استخدام الشركات المالية للتعلم الآلي والذكاء الاصطناعي التوليدي في العمليات وتقنية المعلومات واتخاذ القرار، إلى جانب المخاطر المترتبة على استقرار السوق ككل. ففي أكتوبر 2026 أفادت 86% من الشركات المالية البريطانية المشاركة في المسح باستخدام الذكاء الاصطناعي، وفي 26 نوفمبر 2026 حذّر بنك إنجلترا من أن الاقتراض المرتبط بالذكاء الاصطناعي والاعتماديات المشتركة قد تضخّم الصدمات النظامية.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الذكاء الاصطناعي في الخدمات المالية." الإصدار fe20b297, 2026-11-27. https://mimirwiki.com/ar/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/ai-in-financial-services](https://mimirwiki.com/ar/wiki/ai-in-financial-services)

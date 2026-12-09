@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/esa-hera](https://mimirwiki.com/hi/wiki/esa-hera)
+
 # ESA हेरा
 
 > ESA हेरा यूरोपीय अंतरिक्ष एजेंसी का अंतरिक्ष यान है, जो सितंबर 2022 के NASA DART प्रभाव के परिणामों का अध्ययन करने के लिए अक्टूबर 2026 में डिडिमोस-डिमोर्फोस द्विआधारी क्षुद्रग्रह प्रणाली तक पहुँचा। 25 नवंबर 2026 को जारी प्रारंभिक चित्रों में डिमोर्फोस के एक समतल पक्ष पर स्टेडियम के आकार का गड्ढा, अव्यवस्थित लुढ़कना और कक्षा में घूमते सैकड़ों शिलाखंड दिखे।
@@ -125,3 +127,6 @@ DLR और IAC द्वारा 25 नवंबर 2026 को जारी �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ESA हेरा." संस्करण e8acedf8, 2026-11-26. https://mimirwiki.com/hi/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/esa-hera](https://mimirwiki.com/hi/wiki/esa-hera)

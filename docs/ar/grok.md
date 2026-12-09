@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/grok
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/grok](https://mimirwiki.com/ar/wiki/grok)
+
 # غروك (Grok)
 
 > طورت شركة xAI (SpaceX Super Intelligence LLC) عائلة غروك، وتشمل من إصدار الأوزان المفتوحة Grok-1 بنموذج الخبراء المختلطين (Mixture-of-Experts) ذي 314 مليار معامل وترخيص Apache 2.0، إلى Grok-2 (2024)، وصولاً إلى النموذج الرائد لعام 2026 Grok 4.7 (`grok-4.7`). يتميز الأخير بنافذة سياق من 500,000 رمز، وحد معرفي في مايو 2026، واستدلال مشفر قابل للضبط، وتسعير في واجهة البرمجة بقيمة 2.00 دولار لكل مليون رمز إدخال و6.00 دولار لكل مليون رمز إخراج. وفي 12 أكتوبر 2026 أطلقت xAI اشتراك The X Subscription بأسعار 0 دولار (مجاني) و8 دولارات (Plus) و30 دولاراً (Premium) و100 دولار (Super) و200 دولار (Ultra) شهرياً، يجمع Grok وGrok Bot ووكلاء البرمجة في Cursor واشتراك X Premium في مجموعة استخدام أسبوعية مشتركة للذكاء الاصطناعي.
@@ -165,3 +167,6 @@ Grok 4.7 (`grok-4.7`) هو النموذج الرائد لـ xAI في اللغة 
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "غروك (Grok)." الإصدار 497f13ba, 2026-11-23. https://mimirwiki.com/ar/wiki/grok
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/grok](https://mimirwiki.com/ar/wiki/grok)

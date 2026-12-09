@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/world-aids-day](https://mimirwiki.com/pt/wiki/world-aids-day)
+
 # Dia Mundial de Combate à AIDS
 
 > Celebrado em 1º de dezembro desde 1988, o Dia Mundial de Combate à AIDS promove a conscientização e o acesso equitativo à prevenção do HIV, à testagem e ao tratamento antirretroviral. Para 2026, a OMS e o UNAIDS adotaram o tema "Acabar com a AIDS começa pelo acesso", destacando que, em 2025, 41,0 milhões de pessoas viviam com HIV no mundo e quase 9 milhões ainda estavam sem tratamento.
@@ -129,3 +131,6 @@ Em 30 de novembro de 2026, o ECDC e a OMS Europa informaram que, em 2025, houve 
 ## Citar esta página
 
 Mimirwiki. "Dia Mundial de Combate à AIDS." Versão bb4fb80f, 2026-11-30. https://mimirwiki.com/pt/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/world-aids-day](https://mimirwiki.com/pt/wiki/world-aids-day)

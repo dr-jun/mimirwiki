@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-ai-for-all](https://mimirwiki.com/zh/wiki/korea-ai-for-all)
+
 # 韩国“全民AI”（AI for All）
 
 > 韩国“全民AI”（모두의 AI）是MSIT和NIPA推进的扩大公众对本土AI聊天机器人及公共AI代理访问权限的项目。2026年8月28日，MSIT选定了SKT、Kakao和KT联合体（2026年获512块B200 GPU支持），并于11月30日宣布与KORAIL及三家运营商签署聊天与语音火车票预订MOU。
@@ -119,3 +121,6 @@ MSIT于2026年8月28日表示，入选的3个联合体将在2026年获得512块B
 ## 引用本页
 
 Mimirwiki. "韩国“全民AI”（AI for All）." 版本 466d7e52, 2026-12-01. https://mimirwiki.com/zh/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-ai-for-all](https://mimirwiki.com/zh/wiki/korea-ai-for-all)

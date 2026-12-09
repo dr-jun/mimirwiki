@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mfds-gift-fast-track](https://mimirwiki.com/ko/wiki/mfds-gift-fast-track)
+
 # 글로벌 혁신제품 신속심사 지원체계 (GIFT)
 
 > GIFT는 치료 대안이 부족한 중증·희귀질환 혁신 신약 등을 신속히 심사·허가하기 위해 식품의약품안전처가 2022년 9월 도입한 규제 지원체계이다. 신속심사 대상 지정과 최종 품목허가는 별도 절차로 진행된다. 2026년 11월 30일~12월 1일 공개된 4년 성과브리프에 따르면 2026년 9월까지 62개 의약품(84%가 중증·희귀질환 치료제)이 허가됐으며, 평균 심사 기간은 66근무일(법정기한 90일의 73%)로 집계됐다.
@@ -129,3 +131,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "글로벌 혁신제품 신속심사 지원체계 (GIFT)." 버전 90306ec7, 2026-12-06. https://mimirwiki.com/ko/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mfds-gift-fast-track](https://mimirwiki.com/ko/wiki/mfds-gift-fast-track)

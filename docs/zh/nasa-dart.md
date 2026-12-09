@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasa-dart
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nasa-dart](https://mimirwiki.com/zh/wiki/nasa-dart)
+
 # NASA DART
 
 > 2022年9月26日，DART撞击了围绕直径730米小行星迪迪莫斯（Didymos）运行的直径151米卫星迪莫弗斯，使迪莫弗斯绕迪迪莫斯的公转周期缩短了33分钟。2026年3月，NASA报告研究表明此次撞击还将这对双小行星围绕太阳运行的770天公转周期改变了不到一秒，成为人类首次可测量地改变天体绕日轨道的案例。四年后的2026年11月下旬至12月初，欧洲航天局（ESA）赫拉（Hera）探测器抵达该系统，并在NASA APOD和JAXA TIRI发布的数据中揭示出一个使迪莫弗斯一侧变平的体育场大小撞击坑、混沌翻滚状态以及数百块环绕运行的巨石。
@@ -124,3 +126,6 @@ NASA DART是2022年撞击迪莫弗斯的动能撞击航天器，而ESA赫拉是2
 ## 引用本页
 
 Mimirwiki. "NASA DART." 版本 510115a0, 2026-12-02. https://mimirwiki.com/zh/wiki/nasa-dart
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nasa-dart](https://mimirwiki.com/zh/wiki/nasa-dart)

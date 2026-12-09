@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/martha-firestone-ford
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/martha-firestone-ford](https://mimirwiki.com/ru/wiki/martha-firestone-ford)
+
 # Марта Файрстоун Форд
 
 > Марта Файрстоун Форд владела «Детройт Лайонс» более 60 лет: в 1963 году она вместе с мужем Уильямом Клеем Фордом приобрела клуб. В 2014 году она возглавила команду как главная владелица, а в июне 2020 года её сменила дочь Шейла Форд Хэмп. Умерла 24 ноября 2026 года в возрасте 101 года.
@@ -113,3 +115,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Марта Файрстоун Форд." Версия 2e070a2f, 2026-11-25. https://mimirwiki.com/ru/wiki/martha-firestone-ford
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/martha-firestone-ford](https://mimirwiki.com/ru/wiki/martha-firestone-ford)

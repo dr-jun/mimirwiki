@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/sec-football-championship-game](https://mimirwiki.com/ar/wiki/sec-football-championship-game)
+
 # مباراة بطولة مؤتمر الجنوب الشرقي لكرة القدم الأمريكية الجامعية
 
 > أُقيمت مباراة بطولة مؤتمر الجنوب الشرقي لكرة القدم الأمريكية الجامعية سنويًا من 1992 إلى 2026. وفي 9 نوفمبر 2026، أعلن المؤتمر أن النسخة الخامسة والثلاثين ستكون الأخيرة مع توسع الأدوار الإقصائية لكرة القدم الأمريكية الجامعية لتشمل 24 فريقًا. وفي المباراة الأخيرة، التي أُقيمت في 5 ديسمبر 2026 على ملعب مرسيدس بنز في أتلانتا، تغلبت جورجيا المصنفة أولى على تكساس المصنفة ثالثة وأحرزت لقب المؤتمر للمرة الثالثة تواليًا.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مباراة بطولة مؤتمر الجنوب الشرقي لكرة القدم الأمريكية الجامعية." الإصدار b25080e4, 2026-12-06. https://mimirwiki.com/ar/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/sec-football-championship-game](https://mimirwiki.com/ar/wiki/sec-football-championship-game)

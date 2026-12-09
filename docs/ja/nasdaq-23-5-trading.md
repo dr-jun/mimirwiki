@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ja/wiki/nasdaq-23-5-trading)
+
 # ナスダックの23時間・週5日取引
 
 > ナスダック株式市場は、2026年4月に米国証券取引委員会（SEC）の承認（SR-NASDAQ-2025-109）を受け、同年12月6日に23時間・週5日取引を開始した。取引時間は米東部時間で日曜21:00から金曜20:00までで、月曜から木曜は20:00から21:00まで保守のため休止する。従来の昼間セッション（4:00から20:00）に加え、夜間セッション（21:00から翌4:00）を独立した第2のマッチングエンジンで運用する。
@@ -127,3 +129,6 @@ SECが承認した規則の枠組み（証券取引所法リリース第105199�
 ## このページを引用する
 
 Mimirwiki. "ナスダックの23時間・週5日取引." 版 372f72d8, 2026-12-08. https://mimirwiki.com/ja/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nasdaq-23-5-trading](https://mimirwiki.com/ja/wiki/nasdaq-23-5-trading)

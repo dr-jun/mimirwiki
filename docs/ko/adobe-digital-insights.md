@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/adobe-digital-insights](https://mimirwiki.com/ko/wiki/adobe-digital-insights)
+
 # 어도비 디지털 인사이트 (Adobe Digital Insights)
 
 > 어도비 디지털 인사이트는 미국 소매 웹사이트 방문 1조 회 이상, 1억 개 상품(SKU), 18개 품목군의 Adobe Analytics 데이터를 바탕으로 실물 매장 매출과 구분되는 미국 온라인 소비와 온라인 물가를 추적한다. 어도비는 2026년 9월 28일 2026년 미국 연말(11월 1일~12월 31일) 온라인 지출을 전년 대비 6.7% 증가한 2,751억 달러(사이버 위크 475억 달러 포함)로 전망했으며, 2025년 연말 시즌 확정 온라인 지출은 2,578억 달러였다.
@@ -123,3 +125,6 @@ Adobe Analytics가 추적하는 미국 소매 사이트 방문 1조 회 이상, 
 ## 이 문서 인용하기
 
 Mimirwiki. "어도비 디지털 인사이트 (Adobe Digital Insights)." 버전 4a37643a, 2026-11-29. https://mimirwiki.com/ko/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/adobe-digital-insights](https://mimirwiki.com/ko/wiki/adobe-digital-insights)

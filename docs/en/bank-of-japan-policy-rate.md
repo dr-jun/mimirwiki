@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/wiki/bank-of-japan-policy-rate)
+
 # Bank of Japan Policy Rate
 
 > After ending its decade-long large-scale monetary easing framework in March 2024, the Bank of Japan gradually raised its policy interest rate to around 1.25 percent as of November 30, 2026. In a November 30, 2026 speech in Nagoya, BOJ Governor Kazuo Ueda stated that financial conditions remain accommodative and that the Bank will continue raising the policy interest rate and adjusting monetary accommodation in line with economic and price developments. The next scheduled Monetary Policy Meeting is December 17 to 18, 2026, and actual policy decisions remain distinct from governor remarks, market expectations, and JGB purchase schedules.
@@ -123,3 +125,6 @@ No. Outright purchases of Japanese Government Bonds follow a separate quarterly 
 ## Cite this page
 
 Mimirwiki. "Bank of Japan Policy Rate." Version e08a04d6, 2026-12-02. https://mimirwiki.com/wiki/bank-of-japan-policy-rate
+---
+
+Canonical page: [https://mimirwiki.com/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/wiki/bank-of-japan-policy-rate)

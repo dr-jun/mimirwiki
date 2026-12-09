@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-tariff-quota-system](https://mimirwiki.com/pt/wiki/korea-tariff-quota-system)
+
 # Sistema de Cotas Tarifárias da Coreia do Sul
 
 > O sistema sul-coreano de cotas tarifárias (artigo 71 da Lei Aduaneira) permite reduzir ou elevar tarifas de importação em até 40 pontos percentuais por decreto presidencial, por períodos determinados. O ajuste pode abranger todo o volume importado ou se limitar a uma cota que exige recomendação ministerial. Em 2 de dezembro de 2026, o governo anunciou uma proposta para 2027 que abrange 88 itens industriais e de consumo essencial, com alívio tarifário de 927,8 bilhões de won sul-coreanos (KRW) e início previsto para 1º de janeiro de 2027. A proposta prevê excluir infratores das recomendações de cota por até três anos.
@@ -126,3 +128,6 @@ Nos termos do artigo 71 da Lei Aduaneira, o governo pode reduzir ou elevar as al
 ## Citar esta página
 
 Mimirwiki. "Sistema de Cotas Tarifárias da Coreia do Sul." Versão 1237be94, 2026-12-06. https://mimirwiki.com/pt/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-tariff-quota-system](https://mimirwiki.com/pt/wiki/korea-tariff-quota-system)

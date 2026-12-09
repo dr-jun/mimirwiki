@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/rokits](https://mimirwiki.com/zh/wiki/rokits)
+
 # ROKITS
 
 > ROKITS 是韩国天文研究院（KASI）研制的宽视场空间天气成像载荷，于 2025 年 11 月 27 日随“世界”号（Nuri）运载火箭第四次发射搭载 CAS500-3 升空。它配有三个可见光镜头（557.7 nm、630.0 nm 和宽带可见光），视场为 90°，可拍摄覆盖宽度超过 700 公里、空间分辨率约 200 米的二维图像。2026 年 12 月 3 日，KASI 公布了发射一周年的极区极光观测成果，并确认任务延长至 2028 年 5 月。
@@ -121,3 +123,6 @@ ROKITS 于 2025 年 11 月 27 日搭载 CAS500-3，在“世界”号运载火�
 ## 引用本页
 
 Mimirwiki. "ROKITS." 版本 615c1b74, 2026-12-06. https://mimirwiki.com/zh/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/rokits](https://mimirwiki.com/zh/wiki/rokits)

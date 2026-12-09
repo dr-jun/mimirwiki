@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/it/wiki/wallis-annenberg-wildlife-crossing)
+
 # Wallis Annenberg Wildlife Crossing
 
 > Il Wallis Annenberg Wildlife Crossing scavalca 10 corsie della U.S. 101 a Liberty Canyon, nella contea di Los Angeles, in California, e ricollega i monti di Santa Monica alle colline di Simi. Realizzato da Caltrans nell'ambito di un partenariato pubblico-privato, è stato inaugurato il 2 dicembre 2026 con il taglio del nastro. Il National Park Service (NPS) degli Stati Uniti coordina il monitoraggio scientifico con fototrappole per valutare i passaggi delle diverse specie e la connettività degli habitat.
@@ -114,3 +116,6 @@ Al 5 dicembre 2026 non erano ancora disponibili. Il monitoraggio scientifico era
 ## Cita questa pagina
 
 Mimirwiki. "Wallis Annenberg Wildlife Crossing." Versione d8123a1d, 2026-12-05. https://mimirwiki.com/it/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/it/wiki/wallis-annenberg-wildlife-crossing)

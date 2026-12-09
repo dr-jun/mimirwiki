@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/voyager-1](https://mimirwiki.com/hi/wiki/voyager-1)
+
 # वॉयेजर 1 (Voyager 1)
 
 > वॉयेजर 1 NASA का 1977 में प्रक्षेपित अंतरिक्ष यान है, जिसने बृहस्पति और शनि की खोज की और अगस्त 2012 में अंतरतारकीय अंतरिक्ष में प्रवेश किया। 2026-11-18 को 10:16:07 UTC पर यह पृथ्वी से एक प्रकाश-दिवस की दूरी (लगभग 16.1 अरब मील, या 25.9 अरब किलोमीटर) तक पहुँचने वाली पहली मानव-निर्मित वस्तु बन गया। NASA ने 2026-11-19 को वाहक संकेत और प्रक्षेप-पथ गणनाओं के माध्यम से इसकी पुष्टि की।
@@ -129,3 +131,6 @@ NASA के 2026-11-25 तक के नवीनतम अद्यतनों
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वॉयेजर 1 (Voyager 1)." संस्करण 832274fc, 2026-11-25. https://mimirwiki.com/hi/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/voyager-1](https://mimirwiki.com/hi/wiki/voyager-1)

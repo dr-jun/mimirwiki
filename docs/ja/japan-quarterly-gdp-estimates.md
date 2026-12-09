@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates)
+
 # 日本の四半期別GDP速報
 
 > 四半期別GDP速報は、内閣府経済社会総合研究所（ESRI）が1次速報と2次速報の2段階で公表する国民経済計算の統計である。日本時間の午前8時50分に公表され、実質（2020暦年連鎖価格）・名目GDPの前期比と年率換算値、需要項目別の寄与度を示す。
@@ -130,3 +132,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "日本の四半期別GDP速報." 版 ab3ec10b, 2026-12-07. https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates)

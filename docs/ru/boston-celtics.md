@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/boston-celtics
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/boston-celtics](https://mimirwiki.com/ru/wiki/boston-celtics)
+
 # Бостон Селтикс (Boston Celtics)
 
 > Бостон Селтикс (Boston Celtics) - клуб NBA из Восточной конференции, базирующийся в Бостоне. 2026-11-24 «Бостон» обыграл «Вашингтон Уизардс» со счетом 131-116: 41 очко набрал Джейсон Тейтум (Jayson Tatum), 28 очков добавил Пол Джордж (Paul George). Победа прервала серию из четырех поражений подряд и позволила команде улучшить показатель до 3-0 в восточной группе C Кубка NBA Emirates (Emirates NBA Cup).
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Бостон Селтикс (Boston Celtics)." Версия 3791c48e, 2026-11-25. https://mimirwiki.com/ru/wiki/boston-celtics
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/boston-celtics](https://mimirwiki.com/ru/wiki/boston-celtics)

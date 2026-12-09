@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/prelude-9b
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/prelude-9b](https://mimirwiki.com/pt/wiki/prelude-9b)
+
 # Prelude 9B
 
 > O Prelude 9B é um modelo de linguagem base denso de código aberto, com 9,095 bilhões de parâmetros, desenvolvido pelo consórcio OpenEuroLLM e licenciado sob Apache 2.0. Foi treinado no supercomputador Leonardo, do CINECA, com cerca de 10 trilhões de tokens em 35 idiomas, com foco nas línguas europeias. Seus checkpoints, dados de treinamento, configurações e resultados de avaliação foram publicados para permitir ajustes finos posteriores.
@@ -138,3 +140,6 @@ O modelo base, os checkpoints anteriores e posteriores ao recozimento, os checkp
 ## Citar esta página
 
 Mimirwiki. "Prelude 9B." Versão c4c33936, 2026-12-04. https://mimirwiki.com/pt/wiki/prelude-9b
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/prelude-9b](https://mimirwiki.com/pt/wiki/prelude-9b)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ja/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # 2026年超党派米国生活費負担軽減・雇用法
 
 > 2026年超党派米国生活費負担軽減・雇用法（H.R. 2347、BAAJA）は、2026年12月3日に大統領署名により成立した米国の許認可・エネルギー関連連邦法である。国家環境政策法、水質浄化法、絶滅危惧種法、連邦電力法、国家歴史保存法を改正し、一部の司法審査請求に150日の提起期限を設け、NPDES許可の最長期間を10年に延長し、データセンター向けの電力供給費用の負担ルールを定める。
@@ -124,3 +126,6 @@ H.R. 2347は当初、Survivor Justice Tax Prevention Actとして可決された
 ## このページを引用する
 
 Mimirwiki. "2026年超党派米国生活費負担軽減・雇用法." 版 ec93b6dc, 2026-12-07. https://mimirwiki.com/ja/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/ja/wiki/bipartisan-american-affordability-and-jobs-act)

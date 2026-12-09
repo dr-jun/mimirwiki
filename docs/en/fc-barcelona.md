@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/fc-barcelona](https://mimirwiki.com/wiki/fc-barcelona)
+
 # FC Barcelona
 
 > FC Barcelona is a Barcelona-based football club managed by Hansi Flick. On 2026-11-25, FC Barcelona beat Sabah FK 4-1 away in Baku in Matchday 5 of the 2026-27 UEFA Champions League league phase, with two goals from Anthony Gordon and goals from Karim Adeyemi and Gabriel Jesus.
@@ -113,3 +115,6 @@ After defeating Sabah FK 4-1 on November 25, 2026, FC Barcelona have four victor
 ## Cite this page
 
 Mimirwiki. "FC Barcelona." Version 3c92d10b, 2026-11-25. https://mimirwiki.com/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/wiki/fc-barcelona](https://mimirwiki.com/wiki/fc-barcelona)

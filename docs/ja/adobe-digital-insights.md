@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/adobe-digital-insights](https://mimirwiki.com/ja/wiki/adobe-digital-insights)
+
 # Adobe Digital Insights（アドビ・デジタル・インサイツ）
 
 > Adobe Analyticsを基盤に、米国の小売サイト1兆回超の訪問、1億SKU、18の商品カテゴリーを対象とするAdobe Digital Insightsは、実店舗の売上とは別に、米国のオンライン消費者による直接的な支出額と、オンライン上のインフレ率を追跡している。2026年9月、Adobeは2026年11月1日から12月31日までの米国のオンラインホリデー支出を2,751億ドルと予測した（前年比+6.7%）。このうちサイバーウィークは475億ドルを占めると見込まれている。2025年のホリデーシーズンの実績は2,578億ドルだった。
@@ -123,3 +125,6 @@ Adobeは、2025年のホリデーシーズンの米国のオンライン支出�
 ## このページを引用する
 
 Mimirwiki. "Adobe Digital Insights（アドビ・デジタル・インサイツ）." 版 ab1ef71d, 2026-11-29. https://mimirwiki.com/ja/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/adobe-digital-insights](https://mimirwiki.com/ja/wiki/adobe-digital-insights)

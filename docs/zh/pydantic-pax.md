@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pydantic-pax
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/pydantic-pax](https://mimirwiki.com/zh/wiki/pydantic-pax)
+
 # Pydantic Pax
 
 > Pydantic Pax（pydantic-ai-pax）是基于测试版 Pydantic AI Harness SDK 构建的官方终端编程智能体，由 Pydantic 团队于 2026 年 11 月 25 日发布。它采用模块化、插件优先的架构，提供默认的 Coder 能力包和沙箱化工作区工具，并支持自定义 Pydantic AI 智能体、MCP 服务器、Logfire 追踪以及可切换的模型提供商。
@@ -115,3 +117,6 @@ Pydantic AI Harness（pydantic-ai-harness）是处于测试阶段的能力与智
 ## 引用本页
 
 Mimirwiki. "Pydantic Pax." 版本 db54c254, 2026-11-28. https://mimirwiki.com/zh/wiki/pydantic-pax
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/pydantic-pax](https://mimirwiki.com/zh/wiki/pydantic-pax)

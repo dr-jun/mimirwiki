@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ru/wiki/paddleocr-vl-1-8)
+
 # PaddleOCR-VL-1.8
 
 > PaddleOCR-VL-1.8 представляет собой модель разбора документов с открытым исходным кодом под лицензией Apache-2.0, выпущенную командой PaddlePaddle в декабре 2026 года. Она используется по умолчанию в PaddleOCR 3.8.0. Два этапа, анализ макета с помощью PP-DocLayoutV4 и визуально-языковое распознавание моделью с 900 млн параметров, рассчитаны на обработку сфотографированных или деформированных страниц, редких символов и письменностей этнических меньшинств Китая.
@@ -129,3 +131,6 @@ PaddleOCR-VL-1.8 представляет собой двухэтапную ви
 ## Цитировать эту страницу
 
 Mimirwiki. "PaddleOCR-VL-1.8." Версия 2e179050, 2026-12-07. https://mimirwiki.com/ru/wiki/paddleocr-vl-1-8
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ru/wiki/paddleocr-vl-1-8)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/us-security-clearance](https://mimirwiki.com/fr/wiki/us-security-clearance)
+
 # Habilitation de sécurité aux États-Unis
 
 > Aux États-Unis, l’habilitation de sécurité est une décision fédérale discrétionnaire prise en vertu du décret présidentiel 12968. Elle autorise l’accès aux informations classifiées aux niveaux Confidential, Secret ou Top Secret selon le besoin d’en connaître. L’accès des prestataires est régi par la partie 2004 du titre 32 du Code of Federal Regulations (32 CFR, programme NISP). En décembre 2026, Reuters a rapporté que la NSA envisageait d’exiger une habilitation pour certains travaux sensibles de cryptographie faisant appel à l’IA dans le secteur privé. Aucune règle officielle n’a été adoptée.
@@ -123,3 +125,6 @@ Selon la section 3.1 du décret présidentiel 12968, l’admissibilité relève 
 ## Citer cette page
 
 Mimirwiki. "Habilitation de sécurité aux États-Unis." Version 555e4e5b, 2026-12-08. https://mimirwiki.com/fr/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/us-security-clearance](https://mimirwiki.com/fr/wiki/us-security-clearance)

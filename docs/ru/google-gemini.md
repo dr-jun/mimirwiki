@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/google-gemini](https://mimirwiki.com/ru/wiki/google-gemini)
+
 # Google Gemini
 
 > Google Gemini представляет собой семейство изначально мультимодальных моделей ИИ от Google DeepMind и экосистему продуктов, включающую подписки Google One с ИИ, Google Workspace для бизнеса, Google AI Studio и Gemini Developer API. По состоянию на ноябрь 2026 года модели Gemini 4 (Carbon, Neon, Argon и Hydrogen) поддерживают контекстное окно в 1 млн токенов. Google расширила корпоративное внедрение Gemini, в том числе в рамках партнёрства с Golden State, объявленного 24 ноября 2026 года.
@@ -176,3 +178,6 @@ Google AI Plus с 400 ГБ хранилища включает Gemini 4 Hydrogen
 ## Цитировать эту страницу
 
 Mimirwiki. "Google Gemini." Версия a2836a7e, 2026-11-30. https://mimirwiki.com/ru/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/google-gemini](https://mimirwiki.com/ru/wiki/google-gemini)

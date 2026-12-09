@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dl-group
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dl-group](https://mimirwiki.com/ru/wiki/dl-group)
+
 # DL Group
 
 > DL Group представляет собой южнокорейский конгломерат в области строительства и нефтехимии, объединенный под управлением публичной холдинговой компании DL Holdings (DL) и самостоятельных операционных компаний, таких как DL E&C. 30 ноября 2026 года Yonhap и The Hankyoreh сообщили, что Министерство занятости и труда начало проверку обстоятельств предполагаемого ночного вызова сотрудников подразделения промышленных установок DL E&C; по состоянию на 1 декабря 2026 года выводы проверки или административные взыскания не подтверждены.
@@ -118,3 +120,6 @@ DL Holdings публикует консолидированные квартал
 ## Цитировать эту страницу
 
 Mimirwiki. "DL Group." Версия f49f9cf2, 2026-12-01. https://mimirwiki.com/ru/wiki/dl-group
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dl-group](https://mimirwiki.com/ru/wiki/dl-group)

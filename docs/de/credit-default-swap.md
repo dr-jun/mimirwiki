@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/credit-default-swap](https://mimirwiki.com/de/wiki/credit-default-swap)
+
 # Credit Default Swap (CDS)
 
 > Bei einem Credit Default Swap (CDS) zahlt der Sicherungsnehmer regelmäßig eine als Spread angegebene Prämie. Der Sicherungsgeber leistet einen Ausgleich, wenn beim Referenzschuldner ein festgelegtes Kreditereignis wie ein Zahlungsausfall oder eine Umschuldung eintritt. ISDA, BIZ und das Trade Information Warehouse der DTCC erfassen Marktdaten beziehungsweise begleiten die Vertragsabwicklung. Ein steigender CDS-Spread signalisiert ein höher eingeschätztes Kreditrisiko, wie der Reuters-Bericht vom 4. Dezember 2026 über fünfjährige Oracle-CDS zeigt. Da auch Liquidität und Annahmen zur Rückgewinnungsquote in den Spread einfließen, lässt sich daraus keine unmittelbare Ausfallwahrscheinlichkeit ablesen.
@@ -117,3 +119,6 @@ CDS werden außerbörslich gehandelt. Die gemeldeten Werte hängen von der Vertr
 ## Diese Seite zitieren
 
 Mimirwiki. "Credit Default Swap (CDS)." Version a879171b, 2026-12-05. https://mimirwiki.com/de/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/credit-default-swap](https://mimirwiki.com/de/wiki/credit-default-swap)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/who-world-malaria-report](https://mimirwiki.com/ko/wiki/who-world-malaria-report)
+
 # WHO 세계 말라리아 보고서
 
 > WHO 세계 말라리아 보고서는 글로벌 말라리아 기술전략(2016~2030)의 이행 현황과 추정 질병 부담을 매년 집계한다. 2026년 12월 9일 발간된 2026년판은 2025년 전 세계에서 약 2억 8,700만 건의 감염과 약 63만 4,000명의 사망이 발생했으며, 5세 미만 아동 사망이 46만 4,000명(전체 사망의 73%)을 차지했다고 추정했다. WHO는 2025년 발생률(위험인구 1,000명당 64.2건)이 중간 목표치의 4배를 넘어 2025년 글로벌 중간 목표가 미달되었으며, 2025년 확보 재원 35억 5,000만 달러는 필요 규모의 38%에 그쳤다고 밝혔다.
@@ -121,3 +123,6 @@ WHO 세계 말라리아 보고서(World Malaria Report)는 세계보건기구(WH
 ## 이 문서 인용하기
 
 Mimirwiki. "WHO 세계 말라리아 보고서." 버전 5dcddb81, 2026-12-09. https://mimirwiki.com/ko/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/who-world-malaria-report](https://mimirwiki.com/ko/wiki/who-world-malaria-report)

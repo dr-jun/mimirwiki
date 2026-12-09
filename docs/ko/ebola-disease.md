@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/ebola-disease](https://mimirwiki.com/ko/wiki/ebola-disease)
+
 # 에볼라병
 
 > 에볼라병은 평균 치명률이 약 50%에 이르는 중증 바이러스 질환이며, 2026년 콩고민주공화국 중심의 분디부교 바이러스병 유행은 2026년 11월 17일 기준 DRC 확진 11,613명·사망 5,678명(치명률 48.9%), 다국가 합산 11,645명·사망 5,683명(CDC 인용 보도) 규모에 달했다. 분디부교 종에 승인된 백신이나 특이 치료제는 아직 없다.
@@ -117,3 +119,6 @@ WHO와 국경없는의사회(MSF)는 DRC 북동부의 무력 분쟁, 치안 악�
 ## 이 문서 인용하기
 
 Mimirwiki. "에볼라병." 버전 394e300f, 2026-11-26. https://mimirwiki.com/ko/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/ebola-disease](https://mimirwiki.com/ko/wiki/ebola-disease)

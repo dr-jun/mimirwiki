@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/small-business-saturday
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/small-business-saturday](https://mimirwiki.com/ar/wiki/small-business-saturday)
+
 # السبت للأعمال الصغيرة (Small Business Saturday)
 
 > السبت للأعمال الصغيرة احتفالية أمريكية سنوية للتسوق تُقام في السبت بعد عيد الشكر، أي في 28 نوفمبر 2026، لتشجيع المستهلكين على دعم المتاجر المحلية المستقلة. أطلقته شركة أمريكان إكسبريس عام 2010، وتشارك في رعايته إدارة الأعمال الصغيرة الأمريكية منذ عام 2011، ويقع بين الجمعة السوداء والاثنين الإلكتروني ضمن عطلة التسوق في نهاية أسبوع عيد الشكر.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "السبت للأعمال الصغيرة (Small Business Saturday)." الإصدار 6b1d39cc, 2026-11-28. https://mimirwiki.com/ar/wiki/small-business-saturday
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/small-business-saturday](https://mimirwiki.com/ar/wiki/small-business-saturday)

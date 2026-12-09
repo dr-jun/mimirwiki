@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/berkshire-hathaway
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/berkshire-hathaway](https://mimirwiki.com/ar/wiki/berkshire-hathaway)
+
 # بيركشاير هاثاواي
 
 > بيركشاير هاثاواي (NYSE: BRK.A, BRK.B) هي شركة قابضة أمريكية متنوعة الأنشطة قادها لفترة طويلة وارن إي. بافيت، الذي شغل منصب رئيس مجلس الإدارة منذ عام 1970 حتى تقاعده من منصب الرئيس التنفيذي في 31 ديسمبر 2025، وتنحيه عن رئاسة المجلس في سبتمبر 2026. وفي 1 ديسمبر 2026، أعلنت بيركشاير وفاة الرئيس الفخري لمجلس الإدارة وارن بافيت عن عمر ناهز 96 عاما. وعند صدور الإعلان، كان غريغ أبيل يشغل منصب الرئيس التنفيذي وهوارد بافيت يشغل منصب رئيس مجلس الإدارة، وهما منصبان مفصولان مسبقا عن اللقب الفخري لبافيت.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بيركشاير هاثاواي." الإصدار bb310938, 2026-12-02. https://mimirwiki.com/ar/wiki/berkshire-hathaway
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/berkshire-hathaway](https://mimirwiki.com/ar/wiki/berkshire-hathaway)

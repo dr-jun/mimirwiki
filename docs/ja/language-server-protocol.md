@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/language-server-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/language-server-protocol](https://mimirwiki.com/ja/wiki/language-server-protocol)
+
 # 言語サーバープロトコル（Language Server Protocol、LSP）
 
 > 言語サーバープロトコル（LSP）は、プログラミング言語向けの支援ツールを個々のコードエディターやIDEから切り離すため、Microsoft、Red Hat、Codenvyが2016年に策定したJSON-RPC 2.0ベースの標準プロトコルである。エディター（クライアント）と言語解析を担う独立したプロセス（言語サーバー）を分離し、初期化時に対応機能をすり合わせることで、clangdなどの言語サーバーを複数のエディターで利用できる。公開されている最新の仕様はバージョン3.18（2026年6月4日）である。
@@ -121,3 +123,6 @@ LLVMのclangdは代表的なオープンソースの言語サーバーであり�
 ## このページを引用する
 
 Mimirwiki. "言語サーバープロトコル（Language Server Protocol、LSP）." 版 40f059e8, 2026-12-04. https://mimirwiki.com/ja/wiki/language-server-protocol
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/language-server-protocol](https://mimirwiki.com/ja/wiki/language-server-protocol)

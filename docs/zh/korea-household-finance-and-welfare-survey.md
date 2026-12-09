@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/zh/wiki/korea-household-finance-and-welfare-survey)
+
 # 韩国家庭金融与福利调查
 
 > 家庭金融与福利调查由韩国国家数据处、韩国银行和金融监督院每年联合开展。2026年调查结果于2026年12月3日发布。截至2026年3月底，户均资产为5.9478亿韩元，户均负债为9679万韩元。2025年户均收入为7587万韩元，基尼系数为0.327。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国家庭金融与福利调查." 版本 73de3ba7, 2026-12-04. https://mimirwiki.com/zh/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/zh/wiki/korea-household-finance-and-welfare-survey)

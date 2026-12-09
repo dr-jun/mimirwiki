@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/hi/wiki/korea-cardiac-arrest-survey)
+
 # दक्षिण कोरिया का अचानक हृदयगति रुकने संबंधी सर्वेक्षण
 
 > दक्षिण कोरिया ने अस्पताल के बाहर हृदयगति रुकने के मामलों के परिणामों की निगरानी के लिए 2008 में यह राष्ट्रीय सर्वेक्षण शुरू किया। इसे KDCA और राष्ट्रीय अग्निशमन एजेंसी संयुक्त रूप से संचालित करती हैं। 3 दिसंबर 2026 को जारी 2025 के आँकड़ों में 31,764 मामले (प्रति 100,000 आबादी पर 62.3), जीवित बचने की रिकॉर्ड 9.5% दर, मस्तिष्क की कार्यक्षमता की बहाली की 6.4% दर और घटनास्थल पर मौजूद लोगों द्वारा CPR देने की 33.8% दर दर्ज की गई।
@@ -133,3 +135,6 @@ KDCA और राष्ट्रीय अग्निशमन एजेंस
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया का अचानक हृदयगति रुकने संबंधी सर्वेक्षण." संस्करण 5ed060c2, 2026-12-04. https://mimirwiki.com/hi/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/hi/wiki/korea-cardiac-arrest-survey)

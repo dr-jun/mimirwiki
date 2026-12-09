@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pydantic-pax
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/pydantic-pax](https://mimirwiki.com/hi/wiki/pydantic-pax)
+
 # Pydantic Pax
 
 > Pydantic Pax (pydantic-ai-pax) बीटा Pydantic AI Harness SDK पर बना आधिकारिक टर्मिनल कोडिंग एजेंट है, जिसे Pydantic टीम ने 25 नवंबर 2026 को जारी किया। मॉड्यूलर, प्लगइन-प्रथम आर्किटेक्चर के साथ यह डिफ़ॉल्ट Coder क्षमता बंडल और सैंडबॉक्स्ड वर्कस्पेस टूल्स देता है, साथ ही कस्टम Pydantic AI एजेंट, MCP सर्वर, Logfire ट्रेसिंग और बदले जा सकने वाले मॉडल प्रदाताओं का समर्थन करता है।
@@ -115,3 +117,6 @@ Python 3.11+ और uv के साथ, आप uvx pydantic-ai-pax सीधे
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Pydantic Pax." संस्करण e3dfb899, 2026-11-28. https://mimirwiki.com/hi/wiki/pydantic-pax
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/pydantic-pax](https://mimirwiki.com/hi/wiki/pydantic-pax)

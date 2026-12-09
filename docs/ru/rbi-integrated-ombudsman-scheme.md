@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ru/wiki/rbi-integrated-ombudsman-scheme)
+
 # Единая программа финансового омбудсмена Резервного банка Индии
 
 > RB-IOS представляет собой единую бесплатную систему Резервного банка Индии для рассмотрения жалоб клиентов банков, отдельных небанковских финансовых компаний, небанковских эмитентов предоплаченных платёжных инструментов и бюро кредитных историй. Система действует по принципу «Одна страна, один омбудсмен». RB-IOS, 2026 вступила в силу 1 июля 2026 года, сменив RB-IOS, 2021. 2 декабря 2026 года RBI опубликовал годовой отчёт за 2025–2026 годы, охватывающий работу по программе RB-IOS, 2021 с апреля 2025 года по март 2026 года.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Единая программа финансового омбудсмена Резервного банка Индии." Версия 0a3dca8d, 2026-12-05. https://mimirwiki.com/ru/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ru/wiki/rbi-integrated-ombudsman-scheme)

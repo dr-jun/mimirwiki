@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/nh-nonghyup-bank](https://mimirwiki.com/ru/wiki/nh-nonghyup-bank)
+
 # Банк NH Нонхёп (NH NongHyup Bank)
 
 > Банк NH Нонхёп (NH NongHyup Bank) - южнокорейский коммерческий банк, образованный 2 марта 2012 года в результате выделения кредитного бизнеса Национальной федерации сельскохозяйственных кооперативов в составе NongHyup Financial Group. 27 ноября 2026 года корейские СМИ сообщили, что банк получил высшую в Южной Корее оценку качества неструктурированных данных («Complex-type Class A») для подготовленных к использованию ИИ голосовых и текстовых данных.
@@ -119,3 +121,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Банк NH Нонхёп (NH NongHyup Bank)." Версия 8aad8d44, 2026-11-27. https://mimirwiki.com/ru/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/nh-nonghyup-bank](https://mimirwiki.com/ru/wiki/nh-nonghyup-bank)

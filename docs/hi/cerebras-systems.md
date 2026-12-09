@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cerebras-systems
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/cerebras-systems](https://mimirwiki.com/hi/wiki/cerebras-systems)
+
 # सेरेब्रस सिस्टम्स
 
 > सेरेब्रस सिस्टम्स (NASDAQ: CBRS) कैलिफ़ोर्निया के सनीवेल स्थित एआई अर्धचालक और कंप्यूटिंग प्रणाली कंपनी है, जो अपने वेफ़र-स्केल इंजन प्रोसेसर और CS-3 प्रणालियों के लिए जानी जाती है। 1 दिसंबर 2026 को सेरेब्रस और एनवीडिया ने बहुवर्षीय साझेदारी की घोषणा की, जिसमें NVIDIA Dynamo के ज़रिए प्रॉम्प्ट प्रसंस्करण के लिए NVIDIA GB300 NVL72 रैक और टोकन उत्पादन के लिए सेरेब्रस CS-3 प्रणालियाँ साथ काम करती हैं।
@@ -120,3 +122,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सेरेब्रस सिस्टम्स." संस्करण 33fbdd87, 2026-12-03. https://mimirwiki.com/hi/wiki/cerebras-systems
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/cerebras-systems](https://mimirwiki.com/hi/wiki/cerebras-systems)

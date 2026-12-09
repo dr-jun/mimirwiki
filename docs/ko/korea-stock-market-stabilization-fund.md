@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ko/wiki/korea-stock-market-stabilization-fund)
+
 # 한국 증권시장안정펀드 (증안펀드)
 
 > 출자를 먼저 약정하고 필요 시 자금을 납입하는 캐피탈콜(capital-call) 구조와 민간 전문가 중심 투자관리위원회 의결로 운영되며, 2020년과 2022년에는 실제 주식 매입 없이 유지됐다. 2026년 11월 29일 투자관리위원회가 캐피탈콜을 의결함에 따라 11월 30일부터 출자기관의 자금 납입이 개시됐고, 금융위원회와 금융권은 기존 10조 7,600억 원 규모의 추가 확대도 추진하기로 했다.
@@ -117,3 +119,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 증권시장안정펀드 (증안펀드)." 버전 2e91f57b, 2026-11-30. https://mimirwiki.com/ko/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ko/wiki/korea-stock-market-stabilization-fund)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ko/wiki/deepseek-v4-1-flash)
+
 # 딥시크 V4.1 플래시
 
 > 딥시크 V4.1 플래시(DeepSeek-V4.1-Flash)는 딥시크가 2026년 9월 10일 공개한 MIT 라이선스 멀티모달 혼합전문가(MoE) 모델이다. 9월 17일 기술 보고서(arXiv:2609.19969)는 기본망 5,520억 개(입력 활성 80억·출력 활성 160억)와 Engram 1,960억 개 파라미터(합계 7,480억 개), 최대 100만 토큰 문맥을 기술한다. 10월 17일 1017 갱신판(API명 deepseek-flash)이 나왔으며, 12월 3일 Axel Labs가 단일 RTX 4090과 468.1GiB 서버 RAM 구동 시연을 공개했다.
@@ -118,3 +120,6 @@ Axel Labs가 보고한 처리량은 해당 서버용 EPYC CPU, 468.1GiB 대용�
 ## 이 문서 인용하기
 
 Mimirwiki. "딥시크 V4.1 플래시." 버전 6e257e9e, 2026-12-05. https://mimirwiki.com/ko/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ko/wiki/deepseek-v4-1-flash)

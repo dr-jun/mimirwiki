@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/pt/wiki/epstein-files-transparency-act-ii)
+
 # Epstein Files Transparency Act II
 
 > O Epstein Files Transparency Act II (H.R. 185) é um projeto de lei federal bipartidário aprovado pela Câmara dos Representantes em 1º de dezembro de 2026, por 419 votos a 4, e pelo Senado por consentimento unânime em 2 de dezembro. A Imprensa Oficial do Governo dos Estados Unidos publicou o texto final aprovado em 4 de dezembro. O projeto acrescenta a Seção 4 à Lei Pública 119-38 e permite a procuradores-gerais estaduais, promotores distritais e vítimas buscar tutela judicial em rito acelerado contra o procurador-geral dos Estados Unidos. Em 6 de dezembro de 2026, a assinatura presidencial e a conversão do projeto em lei ainda não estavam confirmadas.
@@ -119,3 +121,6 @@ O texto final foi registrado em 4 de dezembro, após a aprovação pelas duas c�
 ## Citar esta página
 
 Mimirwiki. "Epstein Files Transparency Act II." Versão 4b324bc2, 2026-12-06. https://mimirwiki.com/pt/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/pt/wiki/epstein-files-transparency-act-ii)

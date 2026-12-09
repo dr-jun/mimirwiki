@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/mexico-minimum-wage](https://mimirwiki.com/es/wiki/mexico-minimum-wage)
+
 # Salario mínimo en México
 
 > La Comisión Nacional de los Salarios Mínimos (CONASAMI), de composición tripartita, fija los salarios mínimos diarios de México para la Zona General y la Zona Libre de la Frontera Norte (ZLFN), además de los salarios mínimos por ocupación. El 7 de diciembre de 2026, el Gobierno federal anunció aumentos acordados por unanimidad con vigencia a partir del 1 de enero de 2027: 10,5 % en la Zona General (de 315,04 a 348,12 pesos diarios, equivalentes a 10.588,65 pesos mensuales) y 5 % en la ZLFN (de 440,87 a 462,91 pesos diarios, equivalentes a 14.080,18 pesos mensuales).
@@ -130,3 +132,6 @@ Conforme al artículo 90 de la Ley Federal del Trabajo, los salarios mínimos en
 ## Citar esta página
 
 Mimirwiki. "Salario mínimo en México." Versión 0a842e09, 2026-12-08. https://mimirwiki.com/es/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/mexico-minimum-wage](https://mimirwiki.com/es/wiki/mexico-minimum-wage)

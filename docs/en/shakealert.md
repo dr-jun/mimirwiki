@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/shakealert](https://mimirwiki.com/wiki/shakealert)
+
 # ShakeAlert
 
 > ShakeAlert detects earthquakes after rupture begins using regional seismic networks and delivers ShakeAlert Messages through licensed Alert Delivery Partners to more than 50 million residents and visitors across California, Oregon, and Washington. Alerts reach phones via apps such as MyShake, Android Earthquake Alerts, and Wireless Emergency Alerts (WEAs), and can trigger automated actions like slowing trains. On November 28, 2026, USGS recorded a reviewed M5.0 earthquake southwest of Manhattan Beach, California with an associated ShakeAlert event record.
@@ -125,3 +127,6 @@ USGS recorded reviewed event ci41581136 as an M5.01 (Mw) earthquake 5 km southwe
 ## Cite this page
 
 Mimirwiki. "ShakeAlert." Version bbc3b86c, 2026-11-29. https://mimirwiki.com/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/wiki/shakealert](https://mimirwiki.com/wiki/shakealert)

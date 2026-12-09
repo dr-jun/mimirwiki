@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ko/wiki/frontier-ai-safety-evaluations)
+
 # 프론티어 AI 안전성 평가
 
 > 프론티어 AI 안전성 평가는 고성능 범용 AI 모델이 사이버 공격, 인간 통제 이탈, 설득력 악용 또는 국가안보 위협 등 중대한 위험을 초래하는지 사전에 검증하는 핵심 수단이다. 영국 AI 보안연구소(AISI, 2025년 2월 기존 AI 안전연구소에서 개칭)와 미국 상무부 NIST 산하 AI 표준·혁신센터(CAISI) 등 국가 기관은 주요 개발사와의 협약을 통해 배포 전 평가를 수행한다. 2026년 12월 8일에는 마이크로소프트(Microsoft)가 'AI 안전은 기다릴 수 없다(AI Safety Can't Wait)' 프레임워크를 발표해 프론티어 모델 평가 확대, 위험 역량에 대한 법적 한계 설정, 위험 기반 고객확인(KYC), 국제 평가 공조를 제안했다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "프론티어 AI 안전성 평가." 버전 81f44da9, 2026-12-09. https://mimirwiki.com/ko/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ko/wiki/frontier-ai-safety-evaluations)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/us-fda-food-recall-classification](https://mimirwiki.com/fr/wiki/us-fda-food-recall-classification)
+
 # Classification des rappels alimentaires par la FDA
 
 > En vertu du 21 CFR, partie 7, sous-partie C, la FDA classe les rappels d’aliments et d’autres produits relevant de sa compétence en trois catégories : classe I (probabilité raisonnable d’effets graves sur la santé ou de décès), classe II (effets temporaires ou médicalement réversibles, ou faible probabilité d’effets graves) et classe III (effets nocifs sur la santé peu probables).
@@ -132,3 +134,6 @@ L’article 423 du Federal Food, Drug, and Cosmetic Act (21 U.S.C. 350l), ajout�
 ## Citer cette page
 
 Mimirwiki. "Classification des rappels alimentaires par la FDA." Version d426b940, 2026-12-07. https://mimirwiki.com/fr/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/us-fda-food-recall-classification](https://mimirwiki.com/fr/wiki/us-fda-food-recall-classification)

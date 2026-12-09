@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/credit-default-swap](https://mimirwiki.com/wiki/credit-default-swap)
+
 # Credit Default Swap (CDS)
 
 > A credit default swap (CDS) is a credit derivative contract in which a protection buyer pays periodic premiums (quoted as a spread) to a protection seller in exchange for settlement if a defined credit event, such as default or restructuring, hits a reference borrower. Market data and lifecycle servicing are tracked by ISDA, BIS, and DTCC's Trade Information Warehouse. While widening CDS spreads signal higher perceived credit risk (as seen in Reuters' December 4, 2026 report on Oracle's five-year CDS), spreads reflect liquidity and recovery assumptions rather than a direct default probability.
@@ -117,3 +119,6 @@ CDS contracts trade over the counter, so reported levels vary depending on contr
 ## Cite this page
 
 Mimirwiki. "Credit Default Swap (CDS)." Version 9038fad0, 2026-12-05. https://mimirwiki.com/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/wiki/credit-default-swap](https://mimirwiki.com/wiki/credit-default-swap)

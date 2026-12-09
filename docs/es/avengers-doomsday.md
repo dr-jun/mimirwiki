@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/avengers-doomsday](https://mimirwiki.com/es/wiki/avengers-doomsday)
+
 # Vengadores: Doomsday
 
 > Dirigida por Anthony y Joe Russo y escrita por Stephen McFeely y Michael Waldron, Vengadores: Doomsday cuenta con clasificación PG-13 y reúne a héroes de tres universos distintos frente a una amenaza existencial. Marvel Studios inició la producción y reveló el reparto inicial el 26 de marzo de 2025, presentó un avance durante el reestreno en cines de Avengers: Endgame el 25 de septiembre de 2026 y lanzó la compra de entradas dentro de Disney+ junto con un nuevo tráiler oficial el 23 de noviembre de 2026.
@@ -124,3 +126,6 @@ El 23 de noviembre de 2026, Disney lanzó una función de compra de entradas den
 ## Citar esta página
 
 Mimirwiki. "Vengadores: Doomsday." Versión e11dd69b, 2026-12-02. https://mimirwiki.com/es/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/avengers-doomsday](https://mimirwiki.com/es/wiki/avengers-doomsday)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/5g-standalone
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/5g-standalone](https://mimirwiki.com/ar/wiki/5g-standalone)
+
 # الجيل الخامس المستقل (5G Standalone, SA)
 
 > على عكس الجيل الخامس غير المستقل (NSA) الذي يربط راديوات 5G بنواة LTE، تعمل محطات الراديو والشبكة الأساسية في الجيل الخامس المستقل (SA) على تقنية 5G، مما يتيح تقسيم الشبكة (Network Slicing) وخدمات زمن انتقال فائق الانخفاض. في كوريا الجنوبية، وبعد KT (يوليو 2021)، تطلق LG Uplus الجيل الخامس المستقل على المستوى الوطني في 2026-11-30 وSK Telecom في 2026-12-01.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الجيل الخامس المستقل (5G Standalone, SA)." الإصدار ba7fe5ea, 2026-11-26. https://mimirwiki.com/ar/wiki/5g-standalone
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/5g-standalone](https://mimirwiki.com/ar/wiki/5g-standalone)

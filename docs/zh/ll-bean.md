@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ll-bean](https://mimirwiki.com/zh/wiki/ll-bean)
+
 # L.L.Bean
 
 > L.L.Bean是利昂·利昂伍德·比恩于1912年在美国缅因州弗里波特创立的户外服装、鞋靴和装备零售商，以Bean Boots和帆布托特包闻名。该公司于1992年进入日本市场。2026年11月下旬，其日本分公司宣布将于2027年2月底前结束直营业务，陆续关闭全部15家直营门店及直营电商渠道。
@@ -124,3 +126,6 @@ L.L.Bean日本分公司于2026年12月4日在实体门店和线上渠道启动�
 ## 引用本页
 
 Mimirwiki. "L.L.Bean." 版本 9cef4b19, 2026-12-04. https://mimirwiki.com/zh/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ll-bean](https://mimirwiki.com/zh/wiki/ll-bean)

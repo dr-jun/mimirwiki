@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-semiconductor-exports](https://mimirwiki.com/de/wiki/korea-semiconductor-exports)
+
 # Südkoreas Halbleiterexporte
 
 > Südkoreas Halbleiterexportstatistik erfasst zollabgefertigte Chiplieferungen über 10-Tage- und 20-Tage-Zwischenberichte des Koreanischen Zolldienstes sowie monatliche vorläufige Berichte des MOTIR. Am 1. Dezember 2026 meldete das MOTIR für November 2026 einen Rekordwert von 62,98 Milliarden US-Dollar (+264,9 % im Jahresvergleich), was mehr als die Hälfte (51,8 %) der Rekord-Gesamtexporte von 121,64 Milliarden US-Dollar ausmachte, während die kumulierten Exporte 2026 auf 1,0518 Billionen US-Dollar stiegen.
@@ -122,3 +124,6 @@ Zwischendaten des Koreanischen Zolldienstes vom 23. November 2026 zeigten kumuli
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreas Halbleiterexporte." Version e7986ccb, 2026-12-01. https://mimirwiki.com/de/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-semiconductor-exports](https://mimirwiki.com/de/wiki/korea-semiconductor-exports)

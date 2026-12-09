@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/zh/wiki/gyeongnam-aerospace-cluster)
+
 # 庆尚南道航空航天产业集群
 
 > 庆尚南道航空航天产业集群是韩国庆尚南道以泗川市和晋州市为中心的区域性航空航天与国防产业枢纽。根据2026年11月23日签署的1.5万亿韩元投资谅解备忘录，韩国航空航天工业公司（KAI）计划在2027至2031年间进行五年期投资，涵盖下一代商用飞机技术、高附加值航空零部件本土化、卫星基础设施以及下一代作战系统。
@@ -116,3 +118,6 @@ KAI、韩国贸易保险公司（K-SURE）和商业银行签署了配套的共�
 ## 引用本页
 
 Mimirwiki. "庆尚南道航空航天产业集群." 版本 e141258a, 2026-11-28. https://mimirwiki.com/zh/wiki/gyeongnam-aerospace-cluster
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/zh/wiki/gyeongnam-aerospace-cluster)

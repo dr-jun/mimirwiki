@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/respiratory-syncytial-virus](https://mimirwiki.com/it/wiki/respiratory-syncytial-virus)
+
 # Virus respiratorio sinciziale (RSV)
 
 > Il virus respiratorio sinciziale (RSV) è un virus respiratorio comune che può causare gravi infezioni delle basse vie respiratorie in neonati, anziani e persone con patologie preesistenti. Nel suo aggiornamento della Settimana 47, pubblicato il 27 novembre 2026, il Centro europeo per la prevenzione e il controllo delle malattie (ECDC) ha riferito che l'attività dell'RSV nell'UE/SEE resta complessivamente molto bassa, ma è in aumento.
@@ -122,3 +124,6 @@ Sì. L'OMS osserva che negli ultimi anni sono stati autorizzati diversi vaccini 
 ## Cita questa pagina
 
 Mimirwiki. "Virus respiratorio sinciziale (RSV)." Versione 800e96ef, 2026-11-27. https://mimirwiki.com/it/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/respiratory-syncytial-virus](https://mimirwiki.com/it/wiki/respiratory-syncytial-virus)

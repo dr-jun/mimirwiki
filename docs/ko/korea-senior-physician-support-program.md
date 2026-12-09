@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-senior-physician-support-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ko/wiki/korea-senior-physician-support-program)
+
 # 시니어의사 활용 지원사업
 
 > 보건복지부와 국립중앙의료원 시니어의사지원센터가 운영하는 시니어의사 활용 지원사업은 종합병원급 이상 전문의 경력 10년 이상 등 요건을 갖춘 만 60세 이상 의사를 지역 공공의료기관과 연결한다. 전일제(주 30시간 이상) 채용 기관은 별도 신청을 통해 12개월간 월 1,100만 원의 채용지원금을 받을 수 있으며, 온라인 매칭은 2026년 8월 개편된 닥터링크(DoctorLink) 플랫폼으로 지원된다. 2026년 12월 2일에는 복지부와 국립중앙의료원이 2026년 심포지엄을 열어 사업 성과와 지역 의료인력 정책을 논의했다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "시니어의사 활용 지원사업." 버전 2bff5bfb, 2026-12-02. https://mimirwiki.com/ko/wiki/korea-senior-physician-support-program
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-senior-physician-support-program](https://mimirwiki.com/ko/wiki/korea-senior-physician-support-program)

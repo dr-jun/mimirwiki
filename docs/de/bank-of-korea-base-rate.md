@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/bank-of-korea-base-rate](https://mimirwiki.com/de/wiki/bank-of-korea-base-rate)
+
 # Leitzins der Bank von Korea (Bank of Korea Base Rate)
 
 > Der Leitzins der Bank von Korea ist der geldpolitische Zinssatz Südkoreas. Der Geldpolitische Ausschuss erhöhte ihn am 26.11.2026 um 0,25 Prozentpunkte von 3,00 % auf 3,25 %. Hintergrund waren eine Inflation von 2,8 % oberhalb des Zielwerts und ein starkes, von Halbleitern getragenes Wachstum.
@@ -111,3 +113,6 @@ Die Erhöhung vom 26.11.2026 war die dritte im Jahr 2026, nach zwei aufeinanderf
 ## Diese Seite zitieren
 
 Mimirwiki. "Leitzins der Bank von Korea (Bank of Korea Base Rate)." Version fb31b58b, 2026-11-26. https://mimirwiki.com/de/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/bank-of-korea-base-rate](https://mimirwiki.com/de/wiki/bank-of-korea-base-rate)

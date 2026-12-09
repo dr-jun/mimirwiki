@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/wiki/bundibugyo-ebola-vaccine-trial)
+
 # Tumaini Bundibugyo Ebola vaccine trial
 
 > The Tumaini trial is a DRC-led adaptive Phase 2/3 platform trial testing vaccines against Bundibugyo virus disease using ring vaccination. Launched in October 2026 with Ervebo, the trial began vaccinating participants on November 30, 2026 with ChAdOx1 BDBV, the first candidate specifically designed against Bundibugyo ebolavirus. No vaccine is currently licensed for Bundibugyo virus, and efficacy results are still pending.
@@ -123,3 +125,6 @@ In addition to Ervebo and ChAdOx1 BDBV, Moderna's mRNA-1469 was recommended by W
 ## Cite this page
 
 Mimirwiki. "Tumaini Bundibugyo Ebola vaccine trial." Version 1ae3b9d0, 2026-12-07. https://mimirwiki.com/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/wiki/bundibugyo-ebola-vaccine-trial)

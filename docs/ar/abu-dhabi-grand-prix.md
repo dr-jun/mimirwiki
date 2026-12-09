@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/abu-dhabi-grand-prix
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix)
+
 # جائزة أبوظبي الكبرى
 
 > جائزة أبوظبي الكبرى سباق ضمن بطولة العالم للفورمولا 1 يُقام على حلبة مرسى ياس في جزيرة ياس بأبوظبي، الإمارات العربية المتحدة. أُقيم للمرة الأولى في ختام موسم 2009، ويتألف من 58 لفة على حلبة طولها 5.281 كم، بإجمالي 306.188 كم. تُقام جائزة الاتحاد للطيران الكبرى للفورمولا 1 في أبوظبي من 4 إلى 6 ديسمبر 2026، وتُجرى التجارب التأهيلية في 5 ديسمبر والسباق في 6 ديسمبر.
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "جائزة أبوظبي الكبرى." الإصدار 364816b4, 2026-12-05. https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix](https://mimirwiki.com/ar/wiki/abu-dhabi-grand-prix)

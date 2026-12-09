@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/mexico-minimum-wage](https://mimirwiki.com/ru/wiki/mexico-minimum-wage)
+
 # Минимальная заработная плата в Мексике
 
 > Трёхсторонняя Национальная комиссия по минимальной заработной плате (CONASAMI) устанавливает дневные ставки для двух зон Мексики, общей зоны и Северной приграничной свободной зоны (ZLFN), а также ставки по отдельным профессиям. 7 декабря 2026 года федеральное правительство объявило о единогласно согласованном повышении с 1 января 2027 года: в общей зоне на 10,5 %, с 315,04 до 348,12 песо в день (10 588,65 песо в месяц), а в ZLFN на 5 %, с 440,87 до 462,91 песо в день (14 080,18 песо в месяц).
@@ -130,3 +132,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Минимальная заработная плата в Мексике." Версия bd094bf9, 2026-12-08. https://mimirwiki.com/ru/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/mexico-minimum-wage](https://mimirwiki.com/ru/wiki/mexico-minimum-wage)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/wiki/national-rare-disease-designation-korea)
+
 # National Rare Disease Designation System (South Korea)
 
 > South Korea's National Rare Disease Designation System is an annual Korea Disease Control and Prevention Agency program that designates rare diseases to link patients to health insurance copayment relief, medical expense aid, and genomic diagnostic support. On November 24, 2026, KDCA newly designated 77 diseases, expanding the total to 1,465 pending final insurance committee approval.
@@ -122,3 +124,6 @@ Linked benefits include NHIS Special Calculation reducing out-of-pocket copaymen
 ## Cite this page
 
 Mimirwiki. "National Rare Disease Designation System (South Korea)." Version 1a8145c0, 2026-11-26. https://mimirwiki.com/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/wiki/national-rare-disease-designation-korea)

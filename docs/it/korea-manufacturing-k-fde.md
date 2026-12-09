@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-manufacturing-k-fde
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/it/wiki/korea-manufacturing-k-fde)
+
 # Iniziativa K-FDE per il settore manifatturiero sudcoreano
 
 > Il Ministero sudcoreano del Commercio, dell’Industria e delle Risorse (MOTIR) ha annunciato l’iniziativa K-FDE (Korean Forward Deployed Engineer) il 3 dicembre 2026. Per accelerare l’adozione dell’IA nell’industria, il piano punta a formare 20.000 specialisti entro il 2030, circa 5.000 all’anno dal 2027, e a impiegarne oltre 10.000 nei reparti produttivi entro lo stesso anno.
@@ -119,3 +121,6 @@ Il MOTIR ha citato tre dati: l’82,3% delle imprese manifatturiere sudcoreane n
 ## Cita questa pagina
 
 Mimirwiki. "Iniziativa K-FDE per il settore manifatturiero sudcoreano." Versione 9c178aeb, 2026-12-04. https://mimirwiki.com/it/wiki/korea-manufacturing-k-fde
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-manufacturing-k-fde](https://mimirwiki.com/it/wiki/korea-manufacturing-k-fde)

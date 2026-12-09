@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/united-fidelity-bank](https://mimirwiki.com/ko/wiki/united-fidelity-bank)
+
 # 유나이티드 피델리티 뱅크 (United Fidelity Bank)
 
 > 유나이티드 피델리티 뱅크는 자산 약 59억 달러 규모의 미국 인디애나주 연방 저축은행으로, 2026년 11월 27일 OCC가 폐쇄하고 FDIC를 관재인으로 지정했다. 자산부채인수 계약에 따라 퍼스트 시티즌스 뱅크가 예금 대부분과 자산을 인수하며 22개 지점이 퍼스트 시티즌스 지점으로 재개점한다.
@@ -118,3 +120,6 @@ FDIC는 유나이티드 피델리티 뱅크 파산에 따른 예금보험기금(
 ## 이 문서 인용하기
 
 Mimirwiki. "유나이티드 피델리티 뱅크 (United Fidelity Bank)." 버전 c5373c1e, 2026-11-28. https://mimirwiki.com/ko/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/united-fidelity-bank](https://mimirwiki.com/ko/wiki/united-fidelity-bank)

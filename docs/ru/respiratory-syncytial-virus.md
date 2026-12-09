@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ru/wiki/respiratory-syncytial-virus)
+
 # Респираторно-синцитиальный вирус (RSV)
 
 > Респираторно-синцитиальный вирус (RSV) является распространённым респираторным вирусом, который может вызывать тяжёлые инфекции нижних дыхательных путей у младенцев, пожилых людей и людей с сопутствующими заболеваниями. В обновлении за 47-ю неделю, опубликованном 27 ноября 2026 года, Европейский центр профилактики и контроля заболеваний (ECDC) сообщил, что активность RSV в ЕС/ЕЭЗ в целом остаётся очень низкой, но растёт.
@@ -122,3 +124,6 @@ ECDC еженедельно собирает через ERVISS данные о �
 ## Цитировать эту страницу
 
 Mimirwiki. "Респираторно-синцитиальный вирус (RSV)." Версия a62f3d61, 2026-11-27. https://mimirwiki.com/ru/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ru/wiki/respiratory-syncytial-virus)

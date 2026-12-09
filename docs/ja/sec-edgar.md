@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-edgar
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/sec-edgar](https://mimirwiki.com/ja/wiki/sec-edgar)
+
 # SEC EDGAR
 
 > EDGAR（Electronic Data Gathering, Analysis, and Retrieval）は、Form 10-K、10-Q、8-Kなどの証券開示書類を提出するための米国証券取引委員会（SEC）の主要システムである。公開データベースは無料で検索でき、各提出者は中央インデックスキー（CIK）によって識別される。data.sec.govのJSON APIはAPIキー不要で利用でき、自動アクセスは毎秒10リクエストに制限されている。
@@ -193,3 +195,6 @@ Form 10-Kは監査済み財務諸表を含む年次報告書であり、Form 10-
 ## このページを引用する
 
 Mimirwiki. "SEC EDGAR." 版 066ed7b5, 2026-11-21. https://mimirwiki.com/ja/wiki/sec-edgar
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/sec-edgar](https://mimirwiki.com/ja/wiki/sec-edgar)

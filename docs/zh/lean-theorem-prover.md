@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lean-theorem-prover
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/lean-theorem-prover](https://mimirwiki.com/zh/wiki/lean-theorem-prover)
+
 # Lean（定理证明器）
 
 > Lean（Lean 4）是一种采用 Apache-2.0 许可证发布、由 Lean Focused Research Organization 支持的开源编程语言与证明助手。截至 2026-11-24，其最新稳定版本为 v4.36.0（2026-11-16），v4.37.0-rc1（2026-11-18）为候选发布版本；2026-11-23，Google DeepMind 开源了一套 Lean 4 量子程序验证库、形式化规范及证明。
@@ -138,3 +140,6 @@ Mathlib（mathlib4）是 Lean 的主要数学库。2026-11-19，Mathlib 代码�
 ## 引用本页
 
 Mimirwiki. "Lean（定理证明器）." 版本 c077807b, 2026-11-24. https://mimirwiki.com/zh/wiki/lean-theorem-prover
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/lean-theorem-prover](https://mimirwiki.com/zh/wiki/lean-theorem-prover)

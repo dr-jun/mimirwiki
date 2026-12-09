@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kitech-pepe
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/kitech-pepe](https://mimirwiki.com/hi/wiki/kitech-pepe)
+
 # KITECH PEPE
 
 > 1 दिसंबर 2026 को प्रदर्शित KITECH PEPE में 36 बार-बार छूए जाने वाले क्षेत्रों (शरीर के लगभग 75 प्रतिशत हिस्से) में टेक्सटाइल स्पर्श सेंसर वाली एक हटाने योग्य खिंचावदार बाहरी त्वचा को ETRI की कैमरा-आधारित एआई विजन प्रणाली के साथ जोड़ा गया है। डेवलपर्स के अनुसार यह सहलाने, थपथपाने और गले लगाने जैसे पांच प्रकार के स्पर्श को 95 प्रतिशत सटीकता के साथ वर्गीकृत करता है, साथ ही सात मानव चेहरे के भावों, नजर के संपर्क और इशारों की पहचान करता है। PEPE लार्ज लैंग्वेज मॉडल आधारित गति निर्माण की सहायता से अपने कानों, पूंछ, गर्दन और पंजों का उपयोग करके बिल्ली जैसे दस भावनात्मक हाव-भाव से प्रतिक्रिया देता है।
@@ -119,3 +121,6 @@ ETRI के कैमरा-आधारित विजन एआई का उ
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "KITECH PEPE." संस्करण a25239ca, 2026-12-02. https://mimirwiki.com/hi/wiki/kitech-pepe
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/kitech-pepe](https://mimirwiki.com/hi/wiki/kitech-pepe)

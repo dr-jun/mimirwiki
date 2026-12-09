@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/shakealert](https://mimirwiki.com/ja/wiki/shakealert)
+
 # ShakeAlert
 
 > ShakeAlertは、震源で破壊が始まった後に地震を検知し、地域の地震観測網を利用する。認可を受けたアラート配信パートナーを通じてShakeAlertメッセージを配信し、対象はカリフォルニア州、オレゴン州、ワシントン州の5,000万人以上の住民と来訪者である。警報はMyShake、Android Earthquake Alerts、Wireless Emergency Alerts（WEA）などを通じて携帯電話に届き、列車の減速などの自動措置を作動させることもできる。2026年11月28日、USGSはカリフォルニア州マンハッタンビーチの南西で、査読済みのM5.0地震を記録した。関連するShakeAlertイベント記録も存在する。
@@ -125,3 +127,6 @@ USGSは、2026年11月28日17:30:29 UTCに、カリフォルニア州マンハ�
 ## このページを引用する
 
 Mimirwiki. "ShakeAlert." 版 4927d44e, 2026-11-29. https://mimirwiki.com/ja/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/shakealert](https://mimirwiki.com/ja/wiki/shakealert)

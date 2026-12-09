@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/rokits](https://mimirwiki.com/wiki/rokits)
+
 # ROKITS
 
 > ROKITS is a wide-field space weather imaging payload built by the Korea Astronomy and Space Science Institute (KASI) and launched aboard CAS500-3 on the fourth Nuri rocket flight on November 27, 2025. Using three visible-band lenses (557.7 nm, 630.0 nm, and broadband visible) with a 90-degree field of view, it captures 2D frames over 700 km wide at ~200 m resolution. On December 3, 2026, KASI released one-year polar aurora results and confirmed a mission extension through May 2028.
@@ -121,3 +123,6 @@ Marking one year since launch, KASI unveiled Antarctic and Arctic aurora imagery
 ## Cite this page
 
 Mimirwiki. "ROKITS." Version 36cf73f3, 2026-12-06. https://mimirwiki.com/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/wiki/rokits](https://mimirwiki.com/wiki/rokits)

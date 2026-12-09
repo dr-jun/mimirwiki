@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-social-media-minimum-age
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/uk-social-media-minimum-age](https://mimirwiki.com/it/wiki/uk-social-media-minimum-age)
+
 # Norme britanniche sull’età minima per l’uso dei social media
 
 > L’8 dicembre 2026 il Dipartimento britannico per il digitale, la cultura, i media e lo sport (DCMS) ha presentato al Parlamento un progetto di regolamento per innalzare a 16 anni l’età minima per avere un account sui social media in Inghilterra, Galles, Scozia e Irlanda del Nord. Gli obblighi principali dovrebbero entrare in vigore il 26 maggio 2027, previa approvazione parlamentare con procedura affermativa. Ofcom ne farà rispettare l’applicazione ai sensi dell’Online Safety Act 2023. I fornitori interessati dovranno adottare sistemi altamente efficaci di accertamento dell’età (HEAA) e misure contro l’elusione del limite. Le app di messaggistica, didattiche e di streaming musicale restano esenti. La responsabilità giuridica ricade sulle piattaforme. Minori e genitori sono esclusi da tali obblighi.
@@ -121,3 +123,6 @@ No. Sono esenti dal divieto di account per i minori di 16 anni i servizi la cui 
 ## Cita questa pagina
 
 Mimirwiki. "Norme britanniche sull’età minima per l’uso dei social media." Versione 547be8ca, 2026-12-09. https://mimirwiki.com/it/wiki/uk-social-media-minimum-age
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/uk-social-media-minimum-age](https://mimirwiki.com/it/wiki/uk-social-media-minimum-age)

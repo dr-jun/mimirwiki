@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/washington-initiative-638](https://mimirwiki.com/de/wiki/washington-initiative-638)
+
 # Initiative 638 des Bundesstaats Washington (IL26-638)
 
 > Die Initiative 638 des Bundesstaats Washington (offiziell Initiative to the Legislature IL26-638) regelt die Teilnahme am Mädchenschulsport. Ihr Abstimmungsergebnis wurde am 3. Dezember 2026 mit den Ergebnissen der allgemeinen Wahl vom 3. November 2026 amtlich festgestellt. Am selben Tag setzte Richterin Maureen McKee vom King County Superior Court die Umsetzung für die Dauer des laufenden Verfahrens einstweilig aus. Die bisherigen Teilnahmeregeln blieben damit in Kraft. Am 4. Dezember 2026 wurden Rechtsmittel eingelegt, um eine Überprüfung durch den Obersten Gerichtshof des Bundesstaats Washington zu erwirken.
@@ -116,3 +118,6 @@ Mit Stand vom 5. Dezember 2026 stand eine endgültige Entscheidung noch aus. Am 
 ## Diese Seite zitieren
 
 Mimirwiki. "Initiative 638 des Bundesstaats Washington (IL26-638)." Version 0f810240, 2026-12-05. https://mimirwiki.com/de/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/washington-initiative-638](https://mimirwiki.com/de/wiki/washington-initiative-638)

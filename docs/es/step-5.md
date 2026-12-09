@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/step-5](https://mimirwiki.com/es/wiki/step-5)
+
 # Step 5
 
 > Step 5 es el modelo insignia de razonamiento multimodal de StepFun para programación, flujos de trabajo con agentes y análisis de contextos largos. Disponible en la API como `step-5`, admite un millón de tokens de contexto, hasta 64 000 de salida y entradas de texto, imagen y vídeo. Por millón de tokens, cuesta 1,00 USD de entrada (0,10 USD con acierto de caché) y 2,70 USD de salida. En Artificial Analysis, alcanzó 40 puntos en el índice de inteligencia y 112 tokens/s, frente a 29 puntos y 78 tokens/s de Step 5 Preview.
@@ -122,3 +124,6 @@ La disponibilidad mediante la API y la distribución pública de los pesos son c
 ## Citar esta página
 
 Mimirwiki. "Step 5." Versión 3cb959cf, 2026-12-03. https://mimirwiki.com/es/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/step-5](https://mimirwiki.com/es/wiki/step-5)

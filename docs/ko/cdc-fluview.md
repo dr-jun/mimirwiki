@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cdc-fluview
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cdc-fluview](https://mimirwiki.com/ko/wiki/cdc-fluview)
+
 # CDC 플루뷰(FluView)
 
 > CDC 플루뷰(FluView)는 미국 질병통제예방센터(CDC)가 운영하는 주간 인플루엔자 감시 체계이다. 대화형 대시보드(FluView Interactive)와 주 보건부 연계를 통해 검사 양성률, 외래 의사환자 비율, 입원 감시(FluSurv-NET), 소아 사망을 추적한다. 2026년 12월 4일 발표된 47주차(11월 28일 종료) 자료에서는 전국 외래 진료의 약 5%가 독감 유사 증상이었고, 시즌 누적 추정치는 감염 640만 건·입원 8만 5,000건·사망 4,800건 이상으로 보고됐다.
@@ -120,3 +122,6 @@ CDC와 미네소타 주 보건부 등 주 단위 주간 감시 통계는 지연 
 ## 이 문서 인용하기
 
 Mimirwiki. "CDC 플루뷰(FluView)." 버전 03e51200, 2026-12-05. https://mimirwiki.com/ko/wiki/cdc-fluview
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cdc-fluview](https://mimirwiki.com/ko/wiki/cdc-fluview)

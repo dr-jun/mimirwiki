@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/lablup-ai-go
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/lablup-ai-go](https://mimirwiki.com/ar/wiki/lablup-ai-go)
+
 # Lablup AI:GO
 
 > لابلاب AI:GO تطبيق محلي لسطح المكتب من شركة لابلاب الكورية الجنوبية لبنية الذكاء الاصطناعي التحتية، يشغّل نماذج الذكاء الاصطناعي مفتوحة الأوزان والوكلاء المستقلين مباشرة على الحواسيب الشخصية دون خوادم سحابية. صدر بصيغة AI:GO 2.0 في 27 نوفمبر 2026، ويقدّم Cowork لعمليات الملفات المقيّدة بالمجلدات المحددة، محمية بعزل على مستوى نظام التشغيل من حاويات التنفيذ من مايكروسوفت (MXC)، وسير عمل Squad متعدد الوكلاء.
@@ -116,3 +118,6 @@ AI:GO 2.0 (الذي صدر في 27 نوفمبر 2026) هو الخلف الرسم
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Lablup AI:GO." الإصدار 2c6da220, 2026-11-28. https://mimirwiki.com/ar/wiki/lablup-ai-go
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/lablup-ai-go](https://mimirwiki.com/ar/wiki/lablup-ai-go)

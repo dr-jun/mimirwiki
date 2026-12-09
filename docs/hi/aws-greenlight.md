@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-greenlight
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/aws-greenlight](https://mimirwiki.com/hi/wiki/aws-greenlight)
+
 # AWS Greenlight
 
 > 1 दिसंबर 2026 को AWS re:Invent में पूर्वावलोकन (preview) के रूप में घोषित, AWS Greenlight प्राकृतिक भाषा या प्रलेखित प्रक्रियाओं को औपचारिक तर्क (formal logic) में अनुवादित करता है और नीतियों के सक्रिय होने से पहले एक सत्र में एजेंट टूल कॉल के प्रत्येक संभावित क्रम की खोज करने के लिए अपने Dogwood analyzer का उपयोग करता है। केवल लिखे गए उदाहरणों की जांच करने वाले यूनिट परीक्षणों के विपरीत, Greenlight बताता है कि कोई नियम Verified है, Not verified (प्रति-उदाहरण ट्रेस के साथ) है, या Inconclusive है, और प्रवर्तन प्रभाव का पूर्वावलोकन करने के लिए पिछले कॉल लॉग को फिर से चला सकता है। सामान्य उपलब्धता (GA) का समय और पूर्वावलोकन के बाद का दायरा अभी तक अघोषित हैं।
@@ -121,3 +123,6 @@ AWS का कहना है कि Greenlight यह नहीं देख �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "AWS Greenlight." संस्करण c2c4bf5c, 2026-12-02. https://mimirwiki.com/hi/wiki/aws-greenlight
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/aws-greenlight](https://mimirwiki.com/hi/wiki/aws-greenlight)

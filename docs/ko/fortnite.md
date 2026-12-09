@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fortnite](https://mimirwiki.com/ko/wiki/fortnite)
+
 # 포트나이트 (Fortnite)
 
 > 에픽게임즈의 포트나이트는 협동 요새 건설 게임에서 출발해 배틀로얄·제로 빌드와 포트나이트 크리에이티브, 포트나이트 언리얼 에디터(UEFN), 버스(Verse) 프로그래밍 언어 기반의 창작 생태계로 확장됐다. 시즌·챕터 피날레 이벤트는 라이브 서비스 전환 행사이며 게임 전체 종료와는 구분되고, 실시간 서버 상태는 Epic Games Public Status에서 확인한다.
@@ -112,3 +114,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "포트나이트 (Fortnite)." 버전 c21c9e7d, 2026-11-30. https://mimirwiki.com/ko/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fortnite](https://mimirwiki.com/ko/wiki/fortnite)

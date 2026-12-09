@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spotify-wrapped
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/spotify-wrapped](https://mimirwiki.com/de/wiki/spotify-wrapped)
+
 # Spotify Wrapped
 
 > Spotify Wrapped bietet jedes Jahresende einen interaktiven Story-Rückblick in der App, eine personalisierte Playlist 'Your Top Songs' sowie redaktionelle globale Rankings. Nach einem Vorbereitungsleitfaden am 5. November 2026 und einem Teaser am 30. November veröffentlichte Spotify bis zum 2. Dezember 2026 seine Produkt- und Support-Seiten für Wrapped 2026 und gab an, dass Wrapped 2026 die Höraktivitäten vom 1. Januar bis zum 15. November 2026 erfasst. Individuelle Rückblicke werten die Wiedergaben eines einzelnen Kontos aus (ohne Titel, die aus dem Geschmacksprofil ausgeschlossen wurden), während globale Listen die Aktivität auf der gesamten Plattform messen.
@@ -125,3 +127,6 @@ Ja. Die Auswahl von 'Aus deinem Geschmacksprofil ausschließen' bei einem Titel 
 ## Diese Seite zitieren
 
 Mimirwiki. "Spotify Wrapped." Version ba126a09, 2026-12-02. https://mimirwiki.com/de/wiki/spotify-wrapped
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/spotify-wrapped](https://mimirwiki.com/de/wiki/spotify-wrapped)

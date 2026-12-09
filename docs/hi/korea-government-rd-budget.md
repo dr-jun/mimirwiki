@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-government-rd-budget
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-government-rd-budget](https://mimirwiki.com/hi/wiki/korea-government-rd-budget)
+
 # दक्षिण कोरिया का सरकारी अनुसंधान एवं विकास बजट
 
 > दक्षिण कोरिया का सरकारी R&D बजट विभिन्न मंत्रालयों में सार्वजनिक अनुसंधान एवं विकास के वित्तपोषण की वार्षिक राष्ट्रीय योजना है। 2 दिसंबर 2026 को राष्ट्रीय सभा ने 2027 के लिए 39.4 ट्रिलियन वॉन मंज़ूर किए, जो 2026 से 11.0% अधिक हैं। इनमें प्रमुख R&D के लिए 33.7 ट्रिलियन और सामान्य R&D के लिए 5.7 ट्रिलियन वॉन हैं। विज्ञान और सूचना एवं संचार प्रौद्योगिकी मंत्रालय का अपना 29.73 ट्रिलियन वॉन का बजट इससे अलग है।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया का सरकारी अनुसंधान एवं विकास बजट." संस्करण cbfea416, 2026-12-03. https://mimirwiki.com/hi/wiki/korea-government-rd-budget
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-government-rd-budget](https://mimirwiki.com/hi/wiki/korea-government-rd-budget)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare-r2](https://mimirwiki.com/zh/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > Cloudflare R2 是 Cloudflare 于 2021 年 9 月 28 日公布、2022 年 9 月 21 日正式推出的托管对象存储服务。对象存放在存储桶中，可通过兼容 Amazon S3 的 API 或 Cloudflare Workers 原生绑定访问，互联网出站流量免费。服务按存储量及 A 类和 B 类操作次数计费，低频访问存储另收数据检索费。直接对 R2 对象执行的操作在全球范围内具有强一致性。
@@ -124,3 +126,6 @@ Workers 可通过原生 R2 绑定直接访问存储桶，调用 get、put、dele
 ## 引用本页
 
 Mimirwiki. "Cloudflare R2." 版本 4faeb793, 2026-12-04. https://mimirwiki.com/zh/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare-r2](https://mimirwiki.com/zh/wiki/cloudflare-r2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/us-employment-situation](https://mimirwiki.com/de/wiki/us-employment-situation)
+
 # US-Arbeitsmarktbericht
 
 > Der monatliche US-Arbeitsmarktbericht des Bureau of Labor Statistics erfasst anhand getrennter Haushalts- und Betriebserhebungen die Beschäftigung außerhalb der Landwirtschaft, die Arbeitslosenquote, die Arbeitszeit und die Verdienste. Laut dem am 4. Dezember 2026 veröffentlichten Novemberbericht sank die Beschäftigung um 6.000 Stellen, und die Arbeitslosenquote lag bei 4,0 Prozent.
@@ -132,3 +134,6 @@ Das BLS hat den Arbeitsmarktbericht für Dezember 2026 für Freitag, den 8. Janu
 ## Diese Seite zitieren
 
 Mimirwiki. "US-Arbeitsmarktbericht." Version 7712f184, 2026-12-04. https://mimirwiki.com/de/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/us-employment-situation](https://mimirwiki.com/de/wiki/us-employment-situation)

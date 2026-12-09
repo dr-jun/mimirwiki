@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/hi/wiki/epstein-files-transparency-act-ii)
+
 # एपस्टीन फ़ाइल पारदर्शिता अधिनियम II
 
 > एपस्टीन फ़ाइल पारदर्शिता अधिनियम II (H.R. 185) दोनों प्रमुख दलों के समर्थन वाला अमेरिकी संघीय विधेयक है। प्रतिनिधि सभा ने इसे 1 दिसंबर 2026 को 419-4 मतों से और सीनेट ने 2 दिसंबर 2026 को सर्वसम्मति से पारित किया। अमेरिकी सरकारी प्रकाशन कार्यालय ने 4 दिसंबर 2026 को विधेयक का अंतिम पाठ प्रकाशित किया। यह सार्वजनिक कानून 119-38 में धारा 4 जोड़ता है, जिसके तहत राज्यों के अटॉर्नी जनरल, ज़िला अभियोजक और पीड़ित अमेरिकी अटॉर्नी जनरल के विरुद्ध संघीय अदालत से त्वरित राहत मांग सकते हैं। 6 दिसंबर 2026 तक राष्ट्रपति के हस्ताक्षर और विधेयक के कानून बनने की पुष्टि नहीं हुई थी।
@@ -119,3 +121,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एपस्टीन फ़ाइल पारदर्शिता अधिनियम II." संस्करण d8daeef5, 2026-12-06. https://mimirwiki.com/hi/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/hi/wiki/epstein-files-transparency-act-ii)

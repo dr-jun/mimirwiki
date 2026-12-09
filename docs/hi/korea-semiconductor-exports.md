@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-semiconductor-exports](https://mimirwiki.com/hi/wiki/korea-semiconductor-exports)
+
 # दक्षिण कोरिया सेमीकंडक्टर निर्यात
 
 > दक्षिण कोरिया के सेमीकंडक्टर निर्यात आँकड़े कोरिया सीमा शुल्क सेवा के 10-दिवसीय और 20-दिवसीय अंतरिम विवरणों तथा MOTIR की मासिक अनंतिम रिपोर्टों के माध्यम से सीमा-शुल्क से निकले चिप शिपमेंट को ट्रैक करते हैं। 1 दिसंबर 2026 को MOTIR ने बताया कि नवंबर 2026 का सेमीकंडक्टर निर्यात रिकॉर्ड 62.98 अरब डॉलर (+264.9% सालाना) रहा, जो रिकॉर्ड 121.64 अरब डॉलर के मासिक निर्यात के आधे से अधिक (51.8%) था, जबकि 2026 का संचयी निर्यात 1.0518 ट्रिलियन डॉलर से ऊपर पहुँच गया।
@@ -122,3 +124,6 @@ MOTIR की 1 दिसंबर 2026 की अनंतिम विज्ञ
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया सेमीकंडक्टर निर्यात." संस्करण 48a4017b, 2026-12-01. https://mimirwiki.com/hi/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-semiconductor-exports](https://mimirwiki.com/hi/wiki/korea-semiconductor-exports)

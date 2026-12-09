@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/playstation-5](https://mimirwiki.com/ja/wiki/playstation-5)
+
 # PlayStation 5
 
 > PlayStation 5（PS5）は、Sony Interactive Entertainmentの家庭用ゲーム機プラットフォームで、ディスク版、デジタル・エディション、PS5 Proの構成で提供されています。11月16日から始まる2026年のブラックフライデーでは、Sonyの公式プロモーションはPS5用ゲーム、DualSenseコントローラー、オーディオ関連製品、PlayStation Plusの会員資格を中心としています。独立系の小売動向調査では、新品の単体PS5およびPS5 Proに公式のMSRP値下げはないと報告されています。
@@ -119,3 +121,6 @@ PlayStation.Blog（11月3日に公開、2026年11月18日に更新）による�
 ## このページを引用する
 
 Mimirwiki. "PlayStation 5." 版 5eccfd95, 2026-11-28. https://mimirwiki.com/ja/wiki/playstation-5
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/playstation-5](https://mimirwiki.com/ja/wiki/playstation-5)

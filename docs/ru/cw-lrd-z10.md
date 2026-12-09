@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cw-lrd-z10](https://mimirwiki.com/ru/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > Результаты опубликованы в The Astrophysical Journal Letters 24 ноября 2026 года и объявлены Институтом физики и математики Вселенной Токийского университета (Kavli IPMU) 25 ноября 2026 года. Измеренное спектроскопическое красное смещение составляет z = 10,36, что соответствует примерно 450 миллионам лет после Большого взрыва. Исследователи называют CW-LRD-z10 самым удаленным из известных на сегодня кандидатов в Little Red Dot. Для подтверждения окончательной классификации, наличия черной дыры и ее массы необходимы дополнительные наблюдения.
@@ -114,3 +116,6 @@ CW-LRD-z10 наблюдался с помощью космического те�
 ## Цитировать эту страницу
 
 Mimirwiki. "CW-LRD-z10." Версия 1a8ad191, 2026-11-29. https://mimirwiki.com/ru/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cw-lrd-z10](https://mimirwiki.com/ru/wiki/cw-lrd-z10)

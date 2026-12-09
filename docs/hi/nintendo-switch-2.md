@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/nintendo-switch-2](https://mimirwiki.com/hi/wiki/nintendo-switch-2)
+
 # निंटेंडो स्विच 2
 
 > निंटेंडो स्विच 2 निंटेंडो का हाइब्रिड हैंडहेल्ड और होम वीडियो गेम कंसोल है, जो मूल निंटेंडो स्विच का उत्तराधिकारी है। 6 नवंबर 2026 की छमाही प्रस्तुति में निंटेंडो ने इस अवधि में 6.49 मिलियन स्विच 2 हार्डवेयर यूनिट और 24.49 मिलियन सॉफ़्टवेयर यूनिट बिकने की जानकारी दी। अमेरिका में 22 नवंबर से 5 दिसंबर 2026 तक Mario Kart World बंडल 499.99 डॉलर में उपलब्ध रहा।
@@ -125,3 +127,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "निंटेंडो स्विच 2." संस्करण f84a7823, 2026-11-27. https://mimirwiki.com/hi/wiki/nintendo-switch-2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/nintendo-switch-2](https://mimirwiki.com/hi/wiki/nintendo-switch-2)

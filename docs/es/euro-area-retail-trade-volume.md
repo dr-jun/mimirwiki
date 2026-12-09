@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/es/wiki/euro-area-retail-trade-volume)
+
 # Índice del volumen del comercio minorista de la zona del euro
 
 > El índice mide mensualmente el volumen real de ventas minoristas en la zona del euro y la UE, una vez descontado el efecto de los precios. Según las primeras estimaciones de Eurostat, publicadas el 4 de diciembre de 2026, en octubre el volumen desestacionalizado subió un 0,4 % mensual en la zona del euro y un 0,3 % en la UE. Los aumentos interanuales fueron del 0,1 % y del 0,7 %, respectivamente.
@@ -127,3 +129,6 @@ Luxemburgo (+2,9 %), Portugal (+2,3 %) y Chipre (+1,0 %) registraron los mayores
 ## Citar esta página
 
 Mimirwiki. "Índice del volumen del comercio minorista de la zona del euro." Versión e5e9da12, 2026-12-04. https://mimirwiki.com/es/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/es/wiki/euro-area-retail-trade-volume)

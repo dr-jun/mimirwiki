@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/zh/wiki/korea-overseas-healthcare-reporting)
+
 # 韩国医疗海外拓展申报制度
 
 > 韩国医疗海外拓展申报制度于2016年立法确立，由韩国保健福祉部和韩国保健产业振兴院（KHIDI）负责实施，涵盖境外开设诊所、咨询、人员派遣和医务人员培训等9类业务。据2026年12月受到关注的KHIDI《2025年统计分析报告》，年度申报量从2016年的10件增至2025年的45件，为原来的4.5倍，累计294件，涉及36个国家。申报总量涵盖多种合同类型，不能单独用于衡量境外医院的规模。
@@ -120,3 +122,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国医疗海外拓展申报制度." 版本 dc256770, 2026-12-06. https://mimirwiki.com/zh/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/zh/wiki/korea-overseas-healthcare-reporting)

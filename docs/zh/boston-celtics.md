@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/boston-celtics
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/boston-celtics](https://mimirwiki.com/zh/wiki/boston-celtics)
+
 # 波士顿凯尔特人（Boston Celtics）
 
 > 波士顿凯尔特人是位于波士顿的NBA东部联盟球队。2026-11-24，凯尔特人以131-116击败华盛顿奇才队，杰森·塔图姆得41分，保罗·乔治（Paul George）得28分，球队结束四连败，并在Emirates NBA杯东部C组中升至3胜0负。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "波士顿凯尔特人（Boston Celtics）." 版本 83d91801, 2026-11-25. https://mimirwiki.com/zh/wiki/boston-celtics
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/boston-celtics](https://mimirwiki.com/zh/wiki/boston-celtics)

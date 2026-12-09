@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/postpartum-depression](https://mimirwiki.com/ru/wiki/postpartum-depression)
+
 # Послеродовая депрессия
 
 > Послеродовая хандра возникает у многих родителей в первые дни после родов и обычно проходит в течение двух недель. При послеродовой депрессии симптомы выражены сильнее или сохраняются дольше, затрудняя повседневные дела и уход за ребёнком. Органы здравоохранения Южной Кореи, США и Великобритании описывают скрининг, в том числе по Эдинбургской шкале послеродовой депрессии (EPDS), психотерапию, лекарственное лечение и порядок направления на консультации в государственных службах.
@@ -120,3 +122,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Послеродовая депрессия." Версия 205176e7, 2026-11-29. https://mimirwiki.com/ru/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/postpartum-depression](https://mimirwiki.com/ru/wiki/postpartum-depression)

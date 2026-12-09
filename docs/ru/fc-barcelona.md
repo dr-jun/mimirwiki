@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/fc-barcelona](https://mimirwiki.com/ru/wiki/fc-barcelona)
+
 # ФК «Барселона» (FC Barcelona)
 
 > ФК «Барселона» это футбольный клуб из Барселоны, которым руководит Ханси Флик (Hansi Flick). 25 ноября 2026 года «Барселона» выиграла на выезде в Баку у «Сабаха» со счетом 4:1 в 5-м туре этапа лиги Лиги чемпионов УЕФА 2026/27. Голы забили Энтони Гордон (Anthony Gordon), дважды, Карим Адейеми (Karim Adeyemi) и Габриэл Жезус (Gabriel Jesus).
@@ -113,3 +115,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "ФК «Барселона» (FC Barcelona)." Версия 60d3058a, 2026-11-25. https://mimirwiki.com/ru/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/fc-barcelona](https://mimirwiki.com/ru/wiki/fc-barcelona)

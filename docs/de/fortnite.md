@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fortnite](https://mimirwiki.com/de/wiki/fortnite)
+
 # Fortnite
 
 > Das von Epic Games betriebene Fortnite entwickelte sich von einem kooperativen Festungsbauspiel zu einem Angebot mit Battle Royale, Null Bauen und einer Plattform für eigene Inhalte mit Fortnite Creative, dem Unreal Editor für Fortnite (UEFN) und der Programmiersprache Verse. Kapitel-Finals markieren geplante Übergänge im Spiel. Die aktuelle Serververfügbarkeit lässt sich auf Epic Games Public Status prüfen.
@@ -112,3 +114,6 @@ Spieler und Entwickler finden den aktuellen Betriebsstatus und Meldungen zu Stö
 ## Diese Seite zitieren
 
 Mimirwiki. "Fortnite." Version 2f7838c4, 2026-11-30. https://mimirwiki.com/de/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fortnite](https://mimirwiki.com/de/wiki/fortnite)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shein
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/shein](https://mimirwiki.com/es/wiki/shein)
+
 # SHEIN
 
 > SHEIN es un minorista de moda rápida en línea con sede en Singapur que envía aproximadamente un millón de paquetes diarios a Estados Unidos. El 24 de noviembre de 2026, la Comisión Federal de Comercio de EE. UU. presentó una demanda y un acuerdo propuesto de 100 millones de dólares en compensación a consumidores, en el que alega promesas de envío engañosas, barreras en la atención al cliente, supresión de reseñas negativas y afirmaciones engañosas sobre la cadena de suministro.
@@ -121,3 +123,6 @@ No. Un portavoz de SHEIN declaró que el acuerdo no constituye una admisión de 
 ## Citar esta página
 
 Mimirwiki. "SHEIN." Versión 56e47b03, 2026-11-26. https://mimirwiki.com/es/wiki/shein
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/shein](https://mimirwiki.com/es/wiki/shein)

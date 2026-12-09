@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai-codex
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/openai-codex](https://mimirwiki.com/hi/wiki/openai-codex)
+
 # OpenAI Codex
 
 > OpenAI Codex, OpenAI के सॉफ़्टवेयर इंजीनियरिंग एजेंट उत्पादों का समूह है। यह Codex CLI, ChatGPT के डेस्कटॉप ऐप, IDE कार्यप्रवाहों और Codex Cloud के दूरस्थ कार्यक्षेत्रों में उपलब्ध है। इसे मई 2025 में पेश किया गया और अक्टूबर 2025 में सामान्य रूप से उपलब्ध कराया गया। यह कोडिंग, डीबगिंग और पुल रिक्वेस्ट से जुड़े कार्य पृथक परिवेशों को सौंपता है। क्लाउड ब्राउज़र और डेस्कटॉप पैनल से स्थानीय तौर पर Playwright सेट किए बिना चल रहे अनुप्रयोगों का परीक्षण किया जा सकता है।
@@ -130,3 +132,6 @@ Enterprise कार्यक्षेत्रों में Browser Use औ�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "OpenAI Codex." संस्करण 71ddc8f6, 2026-12-03. https://mimirwiki.com/hi/wiki/openai-codex
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/openai-codex](https://mimirwiki.com/hi/wiki/openai-codex)

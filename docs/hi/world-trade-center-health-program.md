@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/world-trade-center-health-program](https://mimirwiki.com/hi/wiki/world-trade-center-health-program)
+
 # वर्ल्ड ट्रेड सेंटर स्वास्थ्य कार्यक्रम
 
 > वर्ल्ड ट्रेड सेंटर स्वास्थ्य कार्यक्रम की स्थापना 2010 के जेम्स ज़ैड्रोगा 9/11 स्वास्थ्य और मुआवज़ा अधिनियम के शीर्षक I के तहत हुई थी। अमेरिकी स्वास्थ्य और मानव सेवा विभाग (HHS) के अंतर्गत रोग नियंत्रण एवं रोकथाम केंद्र (CDC) इसे 42 CFR भाग 88 के अनुसार संचालित करते हैं। कार्यक्रम WTC-संबंधी स्वास्थ्य स्थितियों की सूची में शामिल स्थितियों की चिकित्सकीय निगरानी और उपचार उपलब्ध कराता है। 4 दिसंबर 2026 को कार्यक्रम प्रशासक ने संघीय रजिस्टर में एक सूचना प्रकाशित कर बताया कि पर्याप्त साक्ष्य के अभाव में स्वप्रतिरक्षी रोगों को सूची में जोड़ने की 14 याचिकाएँ अस्वीकार कर दी गईं।
@@ -125,3 +127,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वर्ल्ड ट्रेड सेंटर स्वास्थ्य कार्यक्रम." संस्करण aed31a3a, 2026-12-05. https://mimirwiki.com/hi/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/world-trade-center-health-program](https://mimirwiki.com/hi/wiki/world-trade-center-health-program)

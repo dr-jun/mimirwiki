@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/analog-devices](https://mimirwiki.com/ru/wiki/analog-devices)
+
 # Analog Devices
 
 > Analog Devices (ADI) 24 ноября 2026 года сообщила о рекордной выручке за четвёртый квартал FY26 в размере 4,37 млрд долларов США (+42% г/г) и о выручке за весь FY26 в размере 15,2 млрд долларов США (+38%), что было обеспечено спросом со стороны дата-центров и промышленности. Компания прогнозирует выручку за первый квартал FY27 в размере 4,4 млрд долларов США (±150 млн долларов США) и скорректированную прибыль на акцию в размере 3,82 доллара США (±0,20 доллара США).
@@ -111,3 +113,6 @@ Analog Devices прогнозирует выручку за первый ква�
 ## Цитировать эту страницу
 
 Mimirwiki. "Analog Devices." Версия 4b620ace, 2026-11-26. https://mimirwiki.com/ru/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/analog-devices](https://mimirwiki.com/ru/wiki/analog-devices)

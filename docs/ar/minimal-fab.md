@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/minimal-fab
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/minimal-fab](https://mimirwiki.com/ar/wiki/minimal-fab)
+
 # Minimal Fab
 
 > يستعيض Minimal Fab عن الغرف النظيفة في المصانع الضخمة بوحدات معالجة موحّدة عرضها 30 سم، تُنقل بينها رقاقات بقطر 12.5 مم في حاويات محكمة الإغلاق، مع الحفاظ على بيئة نظيفة موضعية. وتبلغ تكلفته الرأسمالية نحو واحد من ألف من تكلفة المصانع التقليدية. بدأ المعهد الوطني للعلوم والتكنولوجيا الصناعية المتقدمة (AIST) تطويره في 2007، وأثبت بالتعاون مع وكالة استكشاف الفضاء اليابانية (JAXA) في 2019 قدرته على تصنيع دوائر متكاملة من فئة 1,000 ترانزستور. وفي نوفمبر 2026، توسّع المشروع ليشمل نظام mobileFab المثبّت على شاحنة لتعليم تصنيع أشباه الموصلات في أنحاء اليابان.
@@ -122,3 +124,6 @@ Minimal Fab هو نظام مدمج لتصنيع أشباه الموصلات من
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Minimal Fab." الإصدار 8f2807ab, 2026-11-29. https://mimirwiki.com/ar/wiki/minimal-fab
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/minimal-fab](https://mimirwiki.com/ar/wiki/minimal-fab)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/arsenal-fc](https://mimirwiki.com/de/wiki/arsenal-fc)
+
 # Arsenal FC
 
 > Arsenal FC ist ein Fußballverein aus Nordlondon, der im Emirates Stadium spielt und von Trainer Mikel Arteta betreut wird. Zum Stand 2026-11-25 liegt Arsenal mit 28 Punkten aus 11 Spielen auf Platz eins der Premier League 2026/27. In der Ligaphase der UEFA Champions League blieb der Verein nach dem 1:1 gegen Borussia Dortmund am 2026-11-24 ungeschlagen.
@@ -126,3 +128,6 @@ Arsenal trifft im 12. Spieltag der Premier League am Sonntag, dem 2026-11-29, um
 ## Diese Seite zitieren
 
 Mimirwiki. "Arsenal FC." Version d599449b, 2026-11-25. https://mimirwiki.com/de/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/arsenal-fc](https://mimirwiki.com/de/wiki/arsenal-fc)

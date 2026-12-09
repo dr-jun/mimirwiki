@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/esa-hera](https://mimirwiki.com/it/wiki/esa-hera)
+
 # ESA Hera
 
 > ESA Hera è la sonda dell'Agenzia Spaziale Europea giunta nel sistema binario di asteroidi Didymos-Dimorphos nell'ottobre 2026 per studiare le conseguenze dell'impatto DART della NASA del settembre 2022. Le immagini iniziali pubblicate il 25 novembre 2026 mostrano un cratere grande quanto uno stadio su una faccia appiattita di Dimorphos, una rotazione caotica e centinaia di massi in orbita.
@@ -125,3 +127,6 @@ Secondo i confronti di DLR e IAC tra le immagini DART pre-impatto e quelle AFC d
 ## Cita questa pagina
 
 Mimirwiki. "ESA Hera." Versione 7b81a152, 2026-11-26. https://mimirwiki.com/it/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/esa-hera](https://mimirwiki.com/it/wiki/esa-hera)

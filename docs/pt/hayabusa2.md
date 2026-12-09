@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/hayabusa2](https://mimirwiki.com/pt/wiki/hayabusa2)
+
 # Hayabusa2
 
 > A Hayabusa2 é uma sonda japonesa de exploração de asteroides, operada pela JAXA, que trouxe amostras do asteroide Ryugu para a Terra em dezembro de 2020 e entrou em missão estendida. Após concluir, em julho de 2026, um sobrevoo recorde a 400 metros do asteroide Torifune, a degradação dos motores iônicos levou a JAXA, em 17 de novembro de 2026, a substituir seu alvo de encontro de 2031, o 1998 KY26, por um sobrevoo, em abril de 2028, do asteroide 2015 BM510.
@@ -128,3 +130,6 @@ Em 5 de julho de 2026, a Hayabusa2 passou a aproximadamente 400 metros da superf
 ## Citar esta página
 
 Mimirwiki. "Hayabusa2." Versão 716f92de, 2026-11-27. https://mimirwiki.com/pt/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/hayabusa2](https://mimirwiki.com/pt/wiki/hayabusa2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/deepseek-v4-1-flash](https://mimirwiki.com/zh/wiki/deepseek-v4-1-flash)
+
 # DeepSeek-V4.1-Flash
 
 > DeepSeek 于 2026 年 9 月 10 日发布多模态混合专家（MoE）模型 DeepSeek-V4.1-Flash，以 MIT 许可证开放权重，随后于 9 月 17 日发布技术报告（arXiv:2609.19969），并于 10 月 17 日发布 1017 更新（API 模型名为 deepseek-flash）。该模型采用非对称因果编码器–解码器架构，含 5520 亿基础参数（输入激活 80 亿，输出激活 160 亿）和 1960 亿 Engram 参数，共 7480 亿参数，上下文窗口为 100 万个词元。2026 年 12 月 3 日，Axel Labs 演示了使用单块 24 GB RTX 4090 和 468.1 GiB 服务器内存运行 1017 版权重。
@@ -118,3 +120,6 @@ DeepSeek-V4.1-Flash-1017 是 2026 年 10 月 17 日在 Hugging Face 上发布的
 ## 引用本页
 
 Mimirwiki. "DeepSeek-V4.1-Flash." 版本 f56e8b7a, 2026-12-05. https://mimirwiki.com/zh/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/deepseek-v4-1-flash](https://mimirwiki.com/zh/wiki/deepseek-v4-1-flash)

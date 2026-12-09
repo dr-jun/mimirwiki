@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mda-chorus](https://mimirwiki.com/ja/wiki/mda-chorus)
+
 # MDA CHORUS
 
 > MDA CHORUSは、RADARSATシリーズの実績を受け継ぐMDA Spaceの次世代商用SAR地球観測衛星コンステレーションである。2026年12月4日、SpaceXのファルコン9がケープカナベラルからMDA製のCバンド衛星と、その後方を飛行するICEYE供給のXバンド衛星を打ち上げ、既に軌道上にあるRADARSAT-2に加えた。新衛星2機は同じ中傾斜角の軌道を飛び、同一の地上軌跡に沿ってCバンドで広域を探知（tip）した後、Xバンドで分解能25 cmの詳細画像を取得する（cue）。商用運用は2027年に始まる見込みである。
@@ -127,3 +129,6 @@ MDAのCバンド衛星とICEYEのXバンド衛星は、2026年12月4日午前7�
 ## このページを引用する
 
 Mimirwiki. "MDA CHORUS." 版 2cb76abf, 2026-12-06. https://mimirwiki.com/ja/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mda-chorus](https://mimirwiki.com/ja/wiki/mda-chorus)

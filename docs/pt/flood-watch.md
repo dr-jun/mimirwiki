@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/flood-watch](https://mimirwiki.com/pt/wiki/flood-watch)
+
 # Flood Watch (Alerta de Inundação)
 
 > Um Flood Watch ('Esteja Preparado') significa que as condições são favoráveis a inundações e que estas são possíveis, mas ainda não certas nem iminentes. Já um Flood Warning ('Aja Agora!') significa que a inundação é iminente ou já está ocorrendo.
@@ -111,3 +113,6 @@ Os moradores devem permanecer preparados acompanhando as previsões oficiais do 
 ## Citar esta página
 
 Mimirwiki. "Flood Watch (Alerta de Inundação)." Versão a4885be9, 2026-11-25. https://mimirwiki.com/pt/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/flood-watch](https://mimirwiki.com/pt/wiki/flood-watch)

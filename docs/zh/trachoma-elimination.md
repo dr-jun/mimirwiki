@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/trachoma-elimination](https://mimirwiki.com/zh/wiki/trachoma-elimination)
+
 # 消除沙眼作为公共卫生问题
 
 > 沙眼是全球最主要的传染性致盲原因，造成约190万人视力受损或失明，截至2026年3月仍有9,200万人处于流行区风险之中。2026年12月2日，世卫组织认证纳米比亚消除了沙眼作为公共卫生问题，使纳米比亚成为世卫组织非洲区第12个、全球第35个获得该认证的国家（继2026年9月东帝汶之后）。消除认证并不意味着彻底根除，各国仍需继续开展常规监测和倒睫护理。
@@ -126,3 +128,6 @@ SAFE代表治疗晚期眼睑瘢痕（倒睫）的手术（Surgery）、清除沙
 ## 引用本页
 
 Mimirwiki. "消除沙眼作为公共卫生问题." 版本 bed70b00, 2026-12-02. https://mimirwiki.com/zh/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/trachoma-elimination](https://mimirwiki.com/zh/wiki/trachoma-elimination)

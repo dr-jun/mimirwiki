@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/perplexity-time-machine](https://mimirwiki.com/es/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > Con `snapshot_as_of`, las solicitudes `POST /search` y `POST /v1/context` permiten buscar en la web y consultar copias guardadas sin incorporar información posterior a la fecha de corte. El parámetro acepta marcas de tiempo RFC 3339 de hasta 365 días de antigüedad y rechaza fechas futuras. En los niveles de uso del 1 al 5, cada API tiene una cuota propia de 50 solicitudes de Time Machine en total.
@@ -113,3 +115,6 @@ La API de búsqueda omite las páginas sin una copia válida para el corte, por 
 ## Citar esta página
 
 Mimirwiki. "Perplexity Time Machine." Versión f8a02c4a, 2026-11-30. https://mimirwiki.com/es/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/perplexity-time-machine](https://mimirwiki.com/es/wiki/perplexity-time-machine)

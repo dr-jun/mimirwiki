@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/world-aids-day](https://mimirwiki.com/fr/wiki/world-aids-day)
+
 # Journée mondiale de lutte contre le sida
 
 > Célébrée chaque année le 1er décembre depuis 1988, la Journée mondiale de lutte contre le sida vise à sensibiliser au VIH et à favoriser un accès équitable à la prévention, au dépistage et au traitement antirétroviral. En 2026, l’OMS et l’ONUSIDA ont choisi le thème « Mettre fin au sida commence par l’accès ». En 2025, 41,0 millions de personnes vivaient avec le VIH dans le monde et près de 9 millions étaient toujours sans traitement.
@@ -129,3 +131,6 @@ Le 30 novembre 2026, l’ECDC et l’OMS Europe ont fait état de 96 971 diagnos
 ## Citer cette page
 
 Mimirwiki. "Journée mondiale de lutte contre le sida." Version 88aa5653, 2026-11-30. https://mimirwiki.com/fr/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/world-aids-day](https://mimirwiki.com/fr/wiki/world-aids-day)

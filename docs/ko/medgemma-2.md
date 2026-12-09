@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/medgemma-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/medgemma-2](https://mimirwiki.com/ko/wiki/medgemma-2)
+
 # 메드젬마 2 (MedGemma 2)
 
 > 메드젬마 2는 구글이 2026년 12월 3일 Gemma 4 기반으로 공개한 헬스케어 AI 개발자용 오픈 웨이트 멀티모달 모델 계열이다. 서버용 26B 혼합전문가(MoE, 토큰당 4B 활성)와 오프라인 온디바이스 실행(LiteRT-LM, 약 4~5GB RAM)을 지원하는 경량 E4B 두 가지 크기로 제공된다. 구글은 이 모델이 의료 조언이나 단독 임상 도구가 아니라 사용 사례별 미세조정과 검증이 필요한 개발 출발점임을 명시하고 있다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "메드젬마 2 (MedGemma 2)." 버전 776d774b, 2026-12-06. https://mimirwiki.com/ko/wiki/medgemma-2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/medgemma-2](https://mimirwiki.com/ko/wiki/medgemma-2)

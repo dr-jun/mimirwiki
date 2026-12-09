@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/wiki/noaa-geomagnetic-storm-scale)
+
 # NOAA Geomagnetic Storm Scale
 
 > The NOAA Geomagnetic Storm Scale classifies disturbances in Earth's magnetic field from G1 (Minor, Kp 5) to G5 (Extreme, Kp 9), accompanying the R (radio blackout) and S (solar radiation) scales. Readings below Kp 5 remain below NOAA G-scale storm thresholds even if localized high-latitude aurora visibility is discussed in media. In NOAA SWPC's December 6-7, 2026 UTC operational bulletins, observed 3-hour planetary Kp peaked at 3.33 on December 4-5 and 3.00 on December 6, with no G1 or greater storm forecast through December 9.
@@ -125,3 +127,6 @@ Yes, localized high-latitude aurora can occur at Kp 3-4, which is why media auro
 ## Cite this page
 
 Mimirwiki. "NOAA Geomagnetic Storm Scale." Version 9b00dffb, 2026-12-06. https://mimirwiki.com/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/wiki/noaa-geomagnetic-storm-scale)

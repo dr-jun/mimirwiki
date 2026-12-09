@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dr-tulu-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dr-tulu-2](https://mimirwiki.com/ko/wiki/dr-tulu-2)
+
 # DR Tulu 2
 
 > 2026년 12월 1일 발표된 DR Tulu 2는 Qwen3.5-4B 기반의 40억 매개변수 모델 DR-Tulu2-4B를 지도 미세조정(SFT)이나 증류(distillation) 없이 강화학습(reinforcement learning, RL)으로 직접 후속 훈련한 에이전트이며, 학습용 모의 검색 환경을 자동 생성하는 별도 프레임워크 DR-Anything과 함께 공개됐다. 모델 가중치와 코드는 Apache 2.0으로, 범용 웹·과학 문헌·금융공시 3개 데이터셋은 ODC-By 라이선스로 배포됐다. Ai2는 비교한 공개 심층 조사 에이전트 중 벤치마크 10개 가운데 9개에서 최고 성적을 기록했고 모의 환경과 실시간 웹 간 성능 격차가 관찰되지 않았다고 보고했다.
@@ -123,3 +125,6 @@ Ai2 기술 보고서 Figure 4(a)의 3개 과제 200회 업데이트 기준 모�
 ## 이 문서 인용하기
 
 Mimirwiki. "DR Tulu 2." 버전 c371fba1, 2026-12-02. https://mimirwiki.com/ko/wiki/dr-tulu-2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dr-tulu-2](https://mimirwiki.com/ko/wiki/dr-tulu-2)

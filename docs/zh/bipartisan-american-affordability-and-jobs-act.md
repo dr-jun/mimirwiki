@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/zh/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # 2026年美国两党生活成本与就业法
 
 > 《2026年美国两党生活成本与就业法》（H.R. 2347，BAAJA）是于2026年12月3日签署成法的美国联邦许可与能源法律。该法修订《国家环境政策法》《清洁水法》《濒危物种法》《联邦电力法》和《国家历史保护法》，将部分司法审查请求的提出期限设为150天，将NPDES许可证的最长期限延至10年，并规定数据中心与其他电力用户之间的费用分摊规则。
@@ -124,3 +126,6 @@ H.R. 2347最初以《幸存者司法救济免税法案》的名义获得通过�
 ## 引用本页
 
 Mimirwiki. "2026年美国两党生活成本与就业法." 版本 e1980cca, 2026-12-07. https://mimirwiki.com/zh/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/zh/wiki/bipartisan-american-affordability-and-jobs-act)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sensenova-roborsi
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/sensenova-roborsi](https://mimirwiki.com/pt/wiki/sensenova-roborsi)
+
 # SenseNova RoboRSI
 
 > SenseNova RoboRSI é o framework aberto de IA incorporada da SenseTime e seu modelo de 27 bilhões de parâmetros (SenseNova-RoboRSI-27B), lançados em novembro de 2026. O sistema combina políticas de visão, linguagem e ação (VLA) com controle robótico direto por código. A SenseTime informou 34,7 pontos no RoboDojo, ante 10,0 da versão Preview, e êxito em 9 de 10 testes de empilhamento de blocos no Piper X e em 6 de 10 testes de pegar e posicionar objetos no Piper.
@@ -116,3 +118,6 @@ O framework, a documentação técnica e a integração com o RoboDojo estão no
 ## Citar esta página
 
 Mimirwiki. "SenseNova RoboRSI." Versão d2ea405b, 2026-11-30. https://mimirwiki.com/pt/wiki/sensenova-roborsi
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/sensenova-roborsi](https://mimirwiki.com/pt/wiki/sensenova-roborsi)

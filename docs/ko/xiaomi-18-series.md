@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xiaomi-18-series
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/xiaomi-18-series](https://mimirwiki.com/ko/wiki/xiaomi-18-series)
+
 # 샤오미 18 시리즈
 
 > 샤오미 18 시리즈는 2026년 하반기 공개된 샤오미의 주력 스마트폰 라인업이다. 샤오미와 라이카는 11월 17일 2nm 스냅드래곤 8 엘리트 6세대, 듀얼 2억 화소 라이카 주미룩스(Summilux) 카메라, 2.7인치 후면 디스플레이를 탑재한 18 프로·18 프로 맥스를 발표해 11월 27일 일본 출시 및 유럽 판매를 진행했다. 표준형 샤오미 18은 12월 3일 중국 시장을 우선으로 발표됐으며, 정확한 가격과 해외 출시 일정은 미확인 상태이다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "샤오미 18 시리즈." 버전 0ffd857f, 2026-12-06. https://mimirwiki.com/ko/wiki/xiaomi-18-series
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/xiaomi-18-series](https://mimirwiki.com/ko/wiki/xiaomi-18-series)

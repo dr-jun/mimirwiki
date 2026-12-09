@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-third-generation-new-towns
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns)
+
 # مدن الجيل الثالث الجديدة في كوريا الجنوبية
 
 > مدن الجيل الثالث الجديدة هي مناطق إسكان عام تطورها وزارة الأراضي والبنية التحتية والنقل (MOLIT) والمؤسسة الكورية للأراضي والإسكان (LH) في منطقة سيول الكبرى بموجب القانون الخاص بالإسكان العام. وتشمل مناطقها الرئيسية ناميانغجو وانغسوك، وناميانغجو وانغسوك 2، وهانام غيوسان، وإنتشون غييانغ، وغويانغ تشانغنونغ، وبوتشون دايجانغ. وعلى الراغبين في الشراء التمييز بين خطط الإمداد العامة وإعلانات التقديم لكل مجمع ومواعيد الانتقال إلى المساكن.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مدن الجيل الثالث الجديدة في كوريا الجنوبية." الإصدار aef97dbb, 2026-12-03. https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns](https://mimirwiki.com/ar/wiki/korea-third-generation-new-towns)

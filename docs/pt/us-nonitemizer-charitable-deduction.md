@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/pt/wiki/us-nonitemizer-charitable-deduction)
+
 # Dedução por doações beneficentes nos EUA para contribuintes sem discriminação
 
 > Promulgada em 4 de julho de 2025 pela Lei Pública 119-21 (Seção 70424, Working Families Tax Cuts) e aplicável a partir do ano fiscal de 2026 (declarações entregues em 2027), a norma permite que contribuintes que não discriminam deduções deduzam até US$ 1.000 em contribuições em dinheiro qualificadas (US$ 2.000 para casais em declaração conjunta). Doações não monetárias não são elegíveis, e 26 U.S.C. section 170(p) exclui doações a organizações de apoio da seção 509(a)(3) e a fundos orientados por doadores (DAF). Em lembrete de 10 de novembro de 2026 (IR-2026-135), o IRS recomendou guardar registros das doações de 2026.
@@ -121,3 +123,6 @@ O IRS orienta guardar recibos, cheques compensados, extratos bancários ou decla
 ## Citar esta página
 
 Mimirwiki. "Dedução por doações beneficentes nos EUA para contribuintes sem discriminação." Versão 40242e42, 2026-12-02. https://mimirwiki.com/pt/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/pt/wiki/us-nonitemizer-charitable-deduction)

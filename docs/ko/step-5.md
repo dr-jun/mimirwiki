@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/step-5](https://mimirwiki.com/ko/wiki/step-5)
+
 # 스텝 5
 
 > 스텝 5(Step 5)는 StepFun이 코딩·에이전트 작업·장문 멀티모달 분석용으로 개발한 주력 추론 모델이다. API 모델 ID `step-5`로 1M 토큰 문맥, 최대 64K 출력, 텍스트·이미지·영상 입력을 지원하며 100만 토큰당 입력 $1.00(캐시 적중 $0.10)·출력 $2.70에 과금된다. Artificial Analysis 기준 정식판은 지능 지수 40, 초당 112토큰으로 프리뷰(29점, 초당 78토큰) 대비 향상되었다.
@@ -122,3 +124,6 @@ API 서비스 제공과 다운로드 가능한 모델 가중치 파일 공개는
 ## 이 문서 인용하기
 
 Mimirwiki. "스텝 5." 버전 8074c806, 2026-12-03. https://mimirwiki.com/ko/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/step-5](https://mimirwiki.com/ko/wiki/step-5)

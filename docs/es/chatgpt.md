@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/chatgpt
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/chatgpt](https://mimirwiki.com/es/wiki/chatgpt)
+
 # ChatGPT
 
 > ChatGPT es una aplicación de inteligencia artificial conversacional desarrollada por OpenAI y lanzada el 30 de noviembre de 2022. A fecha de 23 de noviembre de 2026, combina chat, búsqueda web, ChatGPT Work para tareas con documentos y hojas de cálculo, y el agente de programación Codex en clientes web, de escritorio y móviles. OpenAI ofrece los planes Free, Go, Plus, Pro en tres niveles, Business, Enterprise y Edu.
@@ -207,3 +209,6 @@ A fecha de 23 de noviembre de 2026, OpenAI incluye ChatGPT Work y Codex en los p
 ## Citar esta página
 
 Mimirwiki. "ChatGPT." Versión a3d1539e, 2026-11-28. https://mimirwiki.com/es/wiki/chatgpt
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/chatgpt](https://mimirwiki.com/es/wiki/chatgpt)

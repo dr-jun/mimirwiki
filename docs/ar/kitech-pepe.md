@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/kitech-pepe
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/kitech-pepe](https://mimirwiki.com/ar/wiki/kitech-pepe)
+
 # KITECH PEPE
 
 > كُشف عن KITECH PEPE في 1 ديسمبر 2026، وهو يجمع بين غلاف جلدي خارجي قابل للإزالة والتمدد مزود بمستشعرات لمسية نسيجية عبر 36 منطقة متكررة التلامس (تغطي نحو 75 بالمئة من جسمه) وبين نظام الرؤية بالذكاء الاصطناعي المعتمد على الكاميرا من ETRI. ويفيد المطورون بتحقيق دقة تبلغ 95 بالمئة في تصنيف خمسة أنواع من اللمس مثل التربيت والمداعبة والعناق، إلى جانب التعرف على سبعة تعبيرات وجه بشرية والتواصل البصري والإيماءات. ويستجيب PEPE بعشر حركات عاطفية شبيهة بالقطط باستخدام أذنيه وذيله وعنقه وكفوفه، بدعم من توليد الحركة القائم على النماذج اللغوية الكبيرة.
@@ -119,3 +121,6 @@ KITECH PEPE (페페) هو نموذج أولي لروبوت مرافق على ش�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "KITECH PEPE." الإصدار 46922286, 2026-12-02. https://mimirwiki.com/ar/wiki/kitech-pepe
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/kitech-pepe](https://mimirwiki.com/ar/wiki/kitech-pepe)

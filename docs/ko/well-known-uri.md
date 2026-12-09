@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/well-known-uri](https://mimirwiki.com/ko/wiki/well-known-uri)
+
 # 웰노운 URI
 
 > 웰노운 URI(Well-Known URI)는 오리진 단위의 메타데이터와 서비스 탐색 경로를 제공하기 위해 /.well-known/ 접두사로 시작하는 통합 자원 식별자(URI)이다. 2019년 5월 발행된 IETF RFC 8615가 RFC 5785를 대체해 규격화했으며 HTTP, HTTPS, WS, WSS 스킴에 적용된다. IANA가 사양 필수(Specification Required) 정책으로 레지스트리를 관리하며 security.txt, acme-challenge, openid-configuration 등의 접미사가 등록되어 있다.
@@ -197,3 +199,6 @@ llms.txt 사양은 RFC 8615가 웰노운 URI를 오리진 루트로 제한하기
 ## 이 문서 인용하기
 
 Mimirwiki. "웰노운 URI." 버전 841af16f, 2026-11-23. https://mimirwiki.com/ko/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/well-known-uri](https://mimirwiki.com/ko/wiki/well-known-uri)

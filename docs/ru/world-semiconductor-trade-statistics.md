@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ru/wiki/world-semiconductor-trade-statistics)
+
 # World Semiconductor Trade Statistics
 
 > World Semiconductor Trade Statistics (WSTS)  -  некоммерческая отраслевая организация, основанная в 1986 году. Она получает непосредственно от компаний-участниц ежемесячные, квартальные и годовые данные о выручке и поставках по более чем 150 категориям продукции в четырёх регионах мира. WSTS публикует согласованные прогнозы весной и осенью. В осеннем прогнозе от 1 декабря 2026 года мировые продажи полупроводников оценивались в 1,8 трлн долларов США в 2026 году (+127%) и 2,6 трлн в 2027 году (+44,1%).
@@ -125,3 +127,6 @@ World Semiconductor Trade Statistics публикует фактическую �
 ## Цитировать эту страницу
 
 Mimirwiki. "World Semiconductor Trade Statistics." Версия cfd04cd1, 2026-12-05. https://mimirwiki.com/ru/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/ru/wiki/world-semiconductor-trade-statistics)

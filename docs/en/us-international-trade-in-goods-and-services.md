@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/wiki/us-international-trade-in-goods-and-services)
+
 # U.S. International Trade in Goods and Services
 
 > U.S. International Trade in Goods and Services is a joint monthly report from the U.S. Census Bureau and the Bureau of Economic Analysis combining balance-of-payments goods and services trade. In the October 2026 release (published December 8, 2026), the trade deficit widened $15.7 billion to $120.3 billion (exports $331.4 billion, imports $451.6 billion), reflecting a $150.3 billion goods deficit offset by a $30.0 billion services surplus.
@@ -124,3 +126,6 @@ The November 2026 joint BEA-Census release is scheduled for Thursday, January 7,
 ## Cite this page
 
 Mimirwiki. "U.S. International Trade in Goods and Services." Version 0fc3d279, 2026-12-08. https://mimirwiki.com/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/wiki/us-international-trade-in-goods-and-services)

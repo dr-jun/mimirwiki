@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/microsoft-copilot](https://mimirwiki.com/ja/wiki/microsoft-copilot)
+
 # Microsoft Copilot
 
 > 2026年11月時点で、Microsoft Copilotはcopilot.cloud.microsoftで提供される無料のWebグラウンディング版Copilot Chat、有償のシートライセンスであるMicrosoft 365 Copilot（エンタープライズ向けアドオンは1ユーザーあたり月額30ドル、中小企業向けバンドルのMicrosoft Copilot Businessは1ユーザーあたり月額18〜32ドル）、最上位のMicrosoft 365 E7プラン、および従量課金制のCopilot StudioとCoworkエージェントで構成されている。2026年後半には、MicrosoftはOpenAI以外のモデルカタログを拡充し、AnthropicのClaudeモデルを公式の復委託先（サブプロセッサー）として統合した。
@@ -146,3 +148,6 @@ Microsoft Copilot Chatは、対象のMicrosoft Entra ID法人・教育機関ア�
 ## このページを引用する
 
 Mimirwiki. "Microsoft Copilot." 版 972607ac, 2026-11-23. https://mimirwiki.com/ja/wiki/microsoft-copilot
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/microsoft-copilot](https://mimirwiki.com/ja/wiki/microsoft-copilot)

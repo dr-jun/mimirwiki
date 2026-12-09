@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasa-dart
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nasa-dart](https://mimirwiki.com/ko/wiki/nasa-dart)
+
 # NASA 소행성 궤도 변경 실험
 
 > DART는 2022년 9월 26일 지름 730m 소행성 디디모스(Didymos)를 도는 지름 151m 위성 디모르포스에 충돌해 공전주기를 33분 단축했다. 2026년 3월 6일 NASA는 이 충돌이 두 소행성계의 770일 태양 공전 궤도까지 수분의 1초 수준으로 미세하게 바꿨다는 연구 결과를 발표해 인류가 천체의 태양 주회 궤도를 측정 가능하게 변경한 첫 사례로 기록했다. 4년 뒤인 2026년 11월 말~12월 초 유럽우주국(ESA) 헤라(Hera) 탐사선과 일본우주항공연구개발기구(JAXA) TIRI 열적외선 관측을 통해 디모르포스 한 면을 평탄하게 깎아낸 축구장·경기장 크기의 충돌구와 불규칙 자전, 수백 개의 암괴가 공개됐다.
@@ -124,3 +126,6 @@ NASA DART는 2022년 디모르포스에 직접 충돌한 선행 실험 우주선
 ## 이 문서 인용하기
 
 Mimirwiki. "NASA 소행성 궤도 변경 실험." 버전 467c7851, 2026-12-02. https://mimirwiki.com/ko/wiki/nasa-dart
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nasa-dart](https://mimirwiki.com/ko/wiki/nasa-dart)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hyundai-ioniq
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/hyundai-ioniq](https://mimirwiki.com/fr/wiki/hyundai-ioniq)
+
 # Hyundai IONIQ
 
 > Hyundai IONIQ regroupe des modèles entièrement électriques destinés au marché mondial, dont le crossover IONIQ 5, la berline fuselée électrifiée IONIQ 6 et le SUV à trois rangées IONIQ 9, ainsi que des offres régionales comme la compacte IONIQ 3 Aero Hatch, destinée au marché européen, présentée en avril 2026 sur une architecture E-GMP de 400 volts. Au Salon international de l'automobile de Guangzhou 2026, le 27 novembre 2026, Hyundai a présenté la feuille de route chinoise de la marque IONIQ, avec le concept MERCURY, le concept EARTH et le véhicule électrique à prolongateur d'autonomie (EREV) IONIQ V.
@@ -124,3 +126,6 @@ L'IONIQ 3 est une berline compacte Aero Hatch entièrement électrique, construi
 ## Citer cette page
 
 Mimirwiki. "Hyundai IONIQ." Version f187f9b1, 2026-11-29. https://mimirwiki.com/fr/wiki/hyundai-ioniq
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/hyundai-ioniq](https://mimirwiki.com/fr/wiki/hyundai-ioniq)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xiaomi-18-series
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/xiaomi-18-series](https://mimirwiki.com/fr/wiki/xiaomi-18-series)
+
 # Série Xiaomi 18
 
 > La série Xiaomi 18 est la gamme de smartphones haut de gamme lancée par Xiaomi fin 2026. Xiaomi et Leica ont dévoilé les Xiaomi 18 Pro et 18 Pro Max le 17 novembre 2026. Commercialisés au Japon à partir du 27 novembre et sur des marchés européens comme la France, les modèles Pro associent une puce Snapdragon 8 Elite Gen 6 gravée en 2 nm, deux appareils photo de 200 Mpx à optiques Leica Summilux et un écran arrière de 2,7 pouces. Annoncé le 3 décembre 2026, le Xiaomi 18 standard est prévu d’abord en Chine. Son prix de vente exact et sa disponibilité internationale restent à confirmer.
@@ -126,3 +128,6 @@ Non. Au 6 décembre 2026, les dates exactes de mise en vente, les prix, la fiche
 ## Citer cette page
 
 Mimirwiki. "Série Xiaomi 18." Version 5669bf4b, 2026-12-06. https://mimirwiki.com/fr/wiki/xiaomi-18-series
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/xiaomi-18-series](https://mimirwiki.com/fr/wiki/xiaomi-18-series)

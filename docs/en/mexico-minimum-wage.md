@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/mexico-minimum-wage](https://mimirwiki.com/wiki/mexico-minimum-wage)
+
 # Minimum Wage in Mexico
 
 > Mexico's statutory minimum wage is set on a daily basis by the tripartite National Minimum Wage Commission (CONASAMI) across two geographic zones: the General Zone and the Northern Border Free Zone (ZLFN), alongside occupational schedules. On December 7, 2026, the federal government announced unanimous 2027 increases effective January 1, 2027: +10.5% in the General Zone (from 315.04 to 348.12 pesos/day, 10,588.65 pesos/month) and +5% in the ZLFN (from 440.87 to 462.91 pesos/day, 14,080.18 pesos/month).
@@ -130,3 +132,6 @@ Under Article 90 of the Federal Labor Law, Mexican minimum wages are legally set
 ## Cite this page
 
 Mimirwiki. "Minimum Wage in Mexico." Version 14354ea5, 2026-12-08. https://mimirwiki.com/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/wiki/mexico-minimum-wage](https://mimirwiki.com/wiki/mexico-minimum-wage)

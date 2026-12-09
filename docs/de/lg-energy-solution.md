@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/lg-energy-solution](https://mimirwiki.com/de/wiki/lg-energy-solution)
+
 # LG Energy Solution
 
 > LG Energy Solution betreibt 15 Werke in Südkorea, Europa und Nordamerika. Im dritten Quartal 2026 erzielte das Unternehmen einen Konzernumsatz von 9,6 Billionen KRW (27,6 % mehr als im Vorquartal) und einen operativen Gewinn von 756 Milliarden KRW. Dazu trugen gestiegene Batterielieferungen für Energiespeicher und Elektrofahrzeuge in Nordamerika bei. Nach einem externen Cyberangriff in den frühen Stunden des 6. Dezember 2026 stoppte das Unternehmen vorsorglich die Produktion in allen 15 Werken. Am 7. Dezember meldete es, dass sieben Werke die Systemprüfungen abgeschlossen und die Produktion bis 15:00 Uhr KST wieder aufgenommen hatten.
@@ -114,3 +116,6 @@ Das Unternehmen baut die lokale Produktion von LFP-Batterien für Energiespeiche
 ## Diese Seite zitieren
 
 Mimirwiki. "LG Energy Solution." Version f6dfde21, 2026-12-07. https://mimirwiki.com/de/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/lg-energy-solution](https://mimirwiki.com/de/wiki/lg-energy-solution)

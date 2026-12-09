@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ko/wiki/amazon-transcribe-turbo)
+
 # 아마존 트랜스크라이브 터보 (Amazon Transcribe Turbo)
 
 > 2026년 11월 25일 미국 동부(오하이오) 리전에서 공개 프리뷰를 시작한 아마존 트랜스크라이브 터보는 배치(파일)와 스트리밍 음성 인식 정확도를 높이고 음성 에이전트용 기능을 추가했다. AWS 발표 기준 배치 모드에서는 유럽 5개국어·아랍어 단어 오류가 약 16%, 한국어·중국어·일본어 문자 오류가 약 6% 줄었으며, 스트리밍 프리뷰는 영어 및 유럽 5개국어에 의미 기반 발화 전환(Semantic Turn-Taking)과 런타임 ASR 힌트를 제공한다.
@@ -119,3 +121,6 @@ Amazon Transcribe는 저장된 음성 파일을 처리하는 비동기 **배치(
 ## 이 문서 인용하기
 
 Mimirwiki. "아마존 트랜스크라이브 터보 (Amazon Transcribe Turbo)." 버전 f557832f, 2026-11-29. https://mimirwiki.com/ko/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ko/wiki/amazon-transcribe-turbo)

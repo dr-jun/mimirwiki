@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/uk-construction-pmi](https://mimirwiki.com/ko/wiki/uk-construction-pmi)
+
 # 영국 건설 구매관리자지수
 
 > 영국 건설 PMI는 주택·상업·토목 건설 업황의 전월 대비 변화 방향을 50.0을 기준선(50 초과 확장, 50 미만 위축)으로 나타내는 월간 설문 지표이다. 2026년 12월 4일 업계 보도에 따르면 2026년 11월 헤드라인 지수는 43.0으로 10월(43.6)보다 하락했으며, 주택 건설(33.6)이 가장 가파른 위축을 보였다. 실제 건설 산출액은 영국 통계청(ONS) 공식 통계가 별도로 집계한다.
@@ -123,3 +125,6 @@ PMI는 구매 담당자 설문으로 전월 대비 변화 방향을 빠르게 �
 ## 이 문서 인용하기
 
 Mimirwiki. "영국 건설 구매관리자지수." 버전 8419f2c7, 2026-12-06. https://mimirwiki.com/ko/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/uk-construction-pmi](https://mimirwiki.com/ko/wiki/uk-construction-pmi)

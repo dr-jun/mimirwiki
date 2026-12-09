@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ltx-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ltx-2-5](https://mimirwiki.com/zh/wiki/ltx-2-5)
+
 # LTX-2.5
 
 > LTX-2.5 引入了扩散视频解码器和原生多镜头生成，可在切换镜头时保持角色和声音一致。它支持从文本、图像或音频生成最高 4K 的视频，宽高比包括 16:9、9:16、1:1、3:2 和 2:3。Lightricks 按 LTX-2.x 社区许可协议发布开放权重，并提供 ComfyUI 和 LTX-Desktop 工作流。Hugging Face 于 2026 年 11 月 27 日发布的技术文章展示了如何使用 AWS Trainium3 实例的一半资源，在 22 至 23 秒内生成一段 10 秒的音视频片段。
@@ -119,3 +121,6 @@ Hugging Face 上的 Lightricks/LTX-2.5 存储库按 ltx-2.x-community-license-ag
 ## 引用本页
 
 Mimirwiki. "LTX-2.5." 版本 0f94fbc9, 2026-11-29. https://mimirwiki.com/zh/wiki/ltx-2-5
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ltx-2-5](https://mimirwiki.com/zh/wiki/ltx-2-5)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/cohere-transcribe-2](https://mimirwiki.com/de/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > Cohere veröffentlichte Transcribe 2 am 7. Dezember 2026 unter Apache 2.0 in zwei Größen: mit 2 Milliarden Parametern (cohere-transcribe-2.0) und als Nano-Modell mit 450 Millionen Parametern (cohere-transcribe-2.0-nano). Beide Modelle transkribieren 14 Sprachen einschließlich Koreanisch, erzeugen im selben Encoder-Durchlauf Zeitstempel auf Wortebene mit 10 ms Auflösung und bieten einen wortgetreuen sowie einen bereinigten Transkriptionsmodus. Cohere gibt für Englisch eine Wortfehlerrate (WER) von 4,39 % für das Basismodell und 5,22 % für Nano an.
@@ -119,3 +121,6 @@ Ja. Die Modellgewichte von cohere-transcribe-2.0 und cohere-transcribe-2.0-nano 
 ## Diese Seite zitieren
 
 Mimirwiki. "Cohere Transcribe 2." Version 47a58641, 2026-12-08. https://mimirwiki.com/de/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/cohere-transcribe-2](https://mimirwiki.com/de/wiki/cohere-transcribe-2)

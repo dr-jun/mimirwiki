@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nasdaq-23-5-trading](https://mimirwiki.com/zh/wiki/nasdaq-23-5-trading)
+
 # 纳斯达克23/5交易
 
 > 纳斯达克23/5交易于2026年4月获美国证券交易委员会（SEC）批准（SR-NASDAQ-2025-109），并于2026年12月6日启动。交易时间为美国东部时间周日21:00至周五20:00，周一至周四每天20:00至21:00暂停交易以进行维护。新增的21:00至次日04:00夜间交易时段由第二套独立撮合引擎运行，与原有的04:00至20:00日间交易时段并行设置。
@@ -127,3 +129,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "纳斯达克23/5交易." 版本 9c25e898, 2026-12-08. https://mimirwiki.com/zh/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nasdaq-23-5-trading](https://mimirwiki.com/zh/wiki/nasdaq-23-5-trading)

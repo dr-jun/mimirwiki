@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/dignity-act](https://mimirwiki.com/wiki/dignity-act)
+
 # Dignity Act (H.R. 4393)
 
 > The Dignity Act (H.R. 4393) is a bipartisan immigration bill introduced in the 119th U.S. House of Representatives by Reps. María Elvira Salazar and Veronica Escobar. It proposes pairing border enforcement and mandatory E-Verify with a seven-year renewable Dignity Program for qualifying undocumented immigrants, reaching 56 congressional co-sponsors in November 2026, though it remains a proposed bill and not enacted law.
@@ -116,3 +118,6 @@ The bill is co-led by Republican Rep. María Elvira Salazar of Florida and Democ
 ## Cite this page
 
 Mimirwiki. "Dignity Act (H.R. 4393)." Version 11095025, 2026-11-28. https://mimirwiki.com/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/wiki/dignity-act](https://mimirwiki.com/wiki/dignity-act)

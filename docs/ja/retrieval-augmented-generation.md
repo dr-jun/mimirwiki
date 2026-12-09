@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/retrieval-augmented-generation](https://mimirwiki.com/ja/wiki/retrieval-augmented-generation)
+
 # 検索拡張生成（Retrieval-Augmented Generation、RAG）
 
 > 検索拡張生成（RAG）は、外部情報の検索と生成型言語モデルを組み合わせ、最新の情報源や特定分野の資料に基づく応答を生成する。Lewisらは2020年5月の論文で、密ベクトル検索（DPR）と事前学習済みの系列変換モデルを組み合わせたRAGを提案した。その後、追加学習を要しないインコンテキスト型の手法、出力を自己評価するSelf-RAG、GraphRAGへと発展した。Azure AI SearchやAmazon Bedrockなどの実運用向けプラットフォームでは、検索結果の関連性と生成結果の根拠への忠実性を個別に評価する。
@@ -120,3 +122,6 @@ RAGシステムでは、検索と生成の二つの段階で異なる問題が�
 ## このページを引用する
 
 Mimirwiki. "検索拡張生成（Retrieval-Augmented Generation、RAG）." 版 a6b9917e, 2026-12-04. https://mimirwiki.com/ja/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/retrieval-augmented-generation](https://mimirwiki.com/ja/wiki/retrieval-augmented-generation)

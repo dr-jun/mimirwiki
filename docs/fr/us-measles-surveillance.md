@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/us-measles-surveillance](https://mimirwiki.com/fr/wiki/us-measles-surveillance)
+
 # Surveillance de la rougeole aux États-Unis
 
 > Les CDC publient les totaux de cas confirmés et de flambées de rougeole aux États-Unis déclarés par les juridictions sanitaires, qui sont examinés chaque année selon les critères d'élimination de l'Organisation panaméricaine de la santé (OPS/PAHO). Au 24 novembre 2026 (publié sur la page de surveillance des CDC du 1er décembre 2026), 6 039 cas confirmés aux États-Unis et 43 nouvelles flambées ont été signalés en 2026 dans 47 juridictions, contre 2 289 cas en 2025. Le 17 novembre 2026, les CDC et la PAHO ont annoncé que les États-Unis avaient perdu leur statut d'élimination de la rougeole après qu'une seule chaîne de transmission débutée le 20 janvier 2025 eut persisté pendant plus de 12 mois.
@@ -127,3 +129,6 @@ Les totaux publiés par les CDC n'incluent que les cas confirmés déclarés par
 ## Citer cette page
 
 Mimirwiki. "Surveillance de la rougeole aux États-Unis." Version 66f30dad, 2026-12-02. https://mimirwiki.com/fr/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/us-measles-surveillance](https://mimirwiki.com/fr/wiki/us-measles-surveillance)

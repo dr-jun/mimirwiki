@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/wiki/korea-cardiac-arrest-survey)
+
 # South Korea Sudden Cardiac Arrest Survey
 
 > The South Korea Sudden Cardiac Arrest Survey is a joint KDCA and National Fire Agency national surveillance program launched in 2008 to monitor out-of-hospital cardiac arrest outcomes. The 2025 statistics released on December 3, 2026 reported 31,764 cases (62.3 per 100,000), a record 9.5% survival rate, a 6.4% brain-function recovery rate, and a 33.8% bystander CPR rate.
@@ -133,3 +135,6 @@ In 2025, 65.8% of cases occurred in non-public locations, with homes accounting 
 ## Cite this page
 
 Mimirwiki. "South Korea Sudden Cardiac Arrest Survey." Version 1e07622d, 2026-12-04. https://mimirwiki.com/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/wiki/korea-cardiac-arrest-survey)

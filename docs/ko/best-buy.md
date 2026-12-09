@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/best-buy](https://mimirwiki.com/ko/wiki/best-buy)
+
 # 베스트바이 (Best Buy)
 
 > 2026년 11월 24일 베스트바이는 2027 회계연도 3분기(2026년 10월 31일 종료) 전사 매출 102억 3,600만 달러(전년 동기 96억 7,200만 달러)와 전사 비교가능 매출 6.1% 증가(5년 만의 최고치)를 발표했다. 미국 비교가능 온라인 매출은 10.8% 증가했고 희석 EPS는 1.66달러(조정 1.62달러)를 기록했으며, 제이슨 본피그(Jason Bonfig) CEO는 연말 쇼핑 시즌을 앞두고 FY27 연간 매출 가이던스를 430억~433억 달러로 상향했다.
@@ -130,3 +132,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "베스트바이 (Best Buy)." 버전 126d2745, 2026-11-29. https://mimirwiki.com/ko/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/best-buy](https://mimirwiki.com/ko/wiki/best-buy)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/cygnus-xl](https://mimirwiki.com/wiki/cygnus-xl)
+
 # Cygnus XL
 
 > Cygnus XL is Northrop Grumman's larger, solar-powered uncrewed cargo spacecraft for resupplying the International Space Station under NASA contract. Its third flight, Northrop Grumman CRS-25 (named for astronaut Jim Lovell), launched on November 29, 2026 aboard a SpaceX Falcon 9 with roughly 11,000 pounds of science experiments and crew supplies.
@@ -126,3 +128,6 @@ Cygnus XL is carrying approximately 11,000 pounds of crew supplies, hardware, an
 ## Cite this page
 
 Mimirwiki. "Cygnus XL." Version 972fcab7, 2026-11-30. https://mimirwiki.com/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/wiki/cygnus-xl](https://mimirwiki.com/wiki/cygnus-xl)

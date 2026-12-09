@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/google-search-services-history](https://mimirwiki.com/pt/wiki/google-search-services-history)
+
 # Histórico dos Serviços de Pesquisa do Google
 
 > O Histórico dos Serviços de Pesquisa do Google é uma configuração da Conta do Google que gerencia o registro de atividades na Pesquisa, no Maps, no Shopping, no Voos, no Hotéis, no Tradutor e no Notícias. Em 30 de novembro de 2026, o Google anunciou que disponibilizaria gradualmente em todo o mundo, nos meses seguintes, um controle para manter o histórico ativado e excluir a atividade futura nesses serviços do treinamento de modelos de IA generativa.
@@ -114,3 +116,6 @@ No anúncio de 30 de novembro de 2026, o Google informou que o novo controle per
 ## Citar esta página
 
 Mimirwiki. "Histórico dos Serviços de Pesquisa do Google." Versão 0dd71287, 2026-12-01. https://mimirwiki.com/pt/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/google-search-services-history](https://mimirwiki.com/pt/wiki/google-search-services-history)

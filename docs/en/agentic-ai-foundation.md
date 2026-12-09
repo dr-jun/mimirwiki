@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/agentic-ai-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/agentic-ai-foundation](https://mimirwiki.com/wiki/agentic-ai-foundation)
+
 # Agentic AI Foundation (AAIF)
 
 > The Agentic AI Foundation (AAIF) is a directed fund under the Linux Foundation established on December 9, 2025 to steward open-source infrastructure and interoperability standards for AI agents. It launched with three founding project contributions: Anthropic's Model Context Protocol (MCP), Block's goose agent framework, and OpenAI's AGENTS.md format. In 2026, AAIF expanded with the Agent2Agent (A2A) protocol (August 17, 2026) and Anthropic's Agent Skills donation (October 22, 2026).
@@ -125,3 +127,6 @@ Each hosted project operates under its own charter and technical specification w
 ## Cite this page
 
 Mimirwiki. "Agentic AI Foundation (AAIF)." Version 00b637a6, 2026-12-04. https://mimirwiki.com/wiki/agentic-ai-foundation
+---
+
+Canonical page: [https://mimirwiki.com/wiki/agentic-ai-foundation](https://mimirwiki.com/wiki/agentic-ai-foundation)

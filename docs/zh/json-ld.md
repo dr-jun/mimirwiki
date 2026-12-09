@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-ld
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/json-ld](https://mimirwiki.com/zh/wiki/json-ld)
+
 # JSON-LD
 
 > JSON-LD 是用于在有效 JSON 中序列化关联数据的 W3C 推荐标准。它通过上下文将对象键名映射到全局标识符，使应用程序能够跨网站理解和关联数据。JSON-LD 于 2014 年实现标准化，并于 2020 年更新至 1.1 版本，支持 RDF 图、程序化文档转换以及 Schema.org 等 HTML 结构化数据。
@@ -180,3 +182,6 @@ JSON-LD 1.1 Processing Algorithms and API 定义了 JsonLdProcessor 接口以及
 ## 引用本页
 
 Mimirwiki. "JSON-LD." 版本 ee5045fa, 2026-11-23. https://mimirwiki.com/zh/wiki/json-ld
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/json-ld](https://mimirwiki.com/zh/wiki/json-ld)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/llama-cpp](https://mimirwiki.com/fr/wiki/llama-cpp)
+
 # llama.cpp
 
 > llama.cpp est un moteur d'inférence open source en C/C++ maintenu par ggml-org pour exécuter localement de grands modèles de langage sur du matériel grand public et des stations de travail. Le 26 novembre 2026, ggml-org a publié sur Hugging Face un tableau de bord de benchmarks AMD Ryzen et Radeon mesurant séparément le traitement du prompt PP512 et la génération de tokens TG128, à partir d'une profondeur de contexte nulle, selon les modèles, les builds et les quantifications.
@@ -116,3 +118,6 @@ Non. PP512 et TG128 mesurent le débit d'exécution selon des réglages précis 
 ## Citer cette page
 
 Mimirwiki. "llama.cpp." Version 6f699505, 2026-11-28. https://mimirwiki.com/fr/wiki/llama-cpp
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/llama-cpp](https://mimirwiki.com/fr/wiki/llama-cpp)

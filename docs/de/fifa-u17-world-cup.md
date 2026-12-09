@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/fifa-u17-world-cup](https://mimirwiki.com/de/wiki/fifa-u17-world-cup)
+
 # FIFA-U-17-Weltmeisterschaft
 
 > Die FIFA-U-17-Weltmeisterschaft ist der jährliche internationale Fußballwettbewerb der FIFA für Männer-Nationalmannschaften bis 17 Jahren, ausgetragen im erweiterten Format mit 48 Teams und 104 Spielen. Das Turnier findet vom 19. November bis 13. Dezember 2026 in Katar statt. Die Teams spielen in 12 Gruppen zu je vier Mannschaften. Die beiden Erstplatzierten jeder Gruppe sowie die acht besten Drittplatzierten qualifizieren sich für die Runde der 32, deren Paarungen am 27. November bestätigt wurden.
@@ -118,3 +120,6 @@ Nein. In der K.-o.-Phase geht ein nach 90 Minuten unentschiedenes Spiel direkt i
 ## Diese Seite zitieren
 
 Mimirwiki. "FIFA-U-17-Weltmeisterschaft." Version 2f4f9b0c, 2026-11-28. https://mimirwiki.com/de/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/fifa-u17-world-cup](https://mimirwiki.com/de/wiki/fifa-u17-world-cup)

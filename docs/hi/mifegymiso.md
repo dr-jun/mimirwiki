@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mifegymiso](https://mimirwiki.com/hi/wiki/mifegymiso)
+
 # Mifegymiso
 
 > Mifegymiso में मिफेप्रिस्टोन और मिसोप्रोस्टोल एक ही पैक में होते हैं। इसका निर्माण नॉर्डिक फार्मा समूह की कंपनी Linepharma International Limited करती है। कनाडा में यह जनवरी 2017 से बिक्री में है। 9 दिसंबर 2026 को दक्षिण कोरिया के खाद्य एवं औषधि सुरक्षा मंत्रालय (MFDS) ने इसे सख्त जोखिम प्रबंधन योजना के तहत गर्भावस्था के 9 सप्ताह तक उपयोग के लिए आयात और बिक्री की मंजूरी दी। यह दक्षिण कोरिया में मुँह से ली जाने वाली गर्भसमापन की किसी दवा को मिली ऐसी पहली मंजूरी थी। MFDS के अनुसार, आपूर्ति 2027 की पहली तिमाही में शुरू हो सकती है। बिक्री शुरू होने की सटीक तारीख, बीमा प्रतिपूर्ति और क्लिनिकों में उपलब्धता की पुष्टि बाकी है।
@@ -118,3 +120,6 @@ MFDS का अनुमान है कि विदेश में उत्
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Mifegymiso." संस्करण 8b01c9b6, 2026-12-09. https://mimirwiki.com/hi/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mifegymiso](https://mimirwiki.com/hi/wiki/mifegymiso)

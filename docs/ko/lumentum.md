@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lumentum
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/lumentum](https://mimirwiki.com/ko/wiki/lumentum)
+
 # 루멘텀 홀딩스
 
 > 2026년 11월 1일(11월 2일 발표) 마벨 테크놀로지(NASDAQ: MRVL)와 루멘텀은 전액 주식 교환 인수 본계약을 체결했다. 루멘텀 주주는 1주당 마벨 보통주 4.500주를 받게 되며, 루멘텀의 내재 기업가치는 1,150억 달러(주당 약 1,132달러, 2026년 10월 28일 종가 대비 약 23.9% 프리미엄)로 산정됐다. 거래 완료 시 합병법인 지분은 마벨 주주 약 67%, 루멘텀 주주 약 33%가 된다. 2026년 12월 1일 마벨이 미국 증권거래위원회(SEC)에 공동 위임장·투자설명서를 담은 Form S-4 등록서를 제출했으며, 최종 종결은 주주·규제 승인에 달려 있다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "루멘텀 홀딩스." 버전 970d3e0c, 2026-12-02. https://mimirwiki.com/ko/wiki/lumentum
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/lumentum](https://mimirwiki.com/ko/wiki/lumentum)

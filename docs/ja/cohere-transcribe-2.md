@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cohere-transcribe-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/cohere-transcribe-2](https://mimirwiki.com/ja/wiki/cohere-transcribe-2)
+
 # Cohere Transcribe 2
 
 > Cohere Transcribe 2は、2026年12月7日にApache 2.0ライセンスで公開された音声認識モデル群で、20億パラメータ版（cohere-transcribe-2.0）と4億5,000万パラメータのNano版（cohere-transcribe-2.0-nano）がある。両モデルとも韓国語を含む14言語に対応し、同じエンコーダ処理で10 ms分解能の単語タイムスタンプを出力する。逐語モードとフィラーを除くモードを選択できる。Cohereが報告した英語の単語誤り率（WER）は、20億パラメータ版が4.39%、Nano版が5.22%である。
@@ -119,3 +121,6 @@ Cohere Transcribe 2（cohere-transcribe-2.0）は20億パラメータで、認�
 ## このページを引用する
 
 Mimirwiki. "Cohere Transcribe 2." 版 06631867, 2026-12-08. https://mimirwiki.com/ja/wiki/cohere-transcribe-2
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/cohere-transcribe-2](https://mimirwiki.com/ja/wiki/cohere-transcribe-2)

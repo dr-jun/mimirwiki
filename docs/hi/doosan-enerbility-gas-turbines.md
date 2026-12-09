@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/doosan-enerbility-gas-turbines
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/hi/wiki/doosan-enerbility-gas-turbines)
+
 # दूसान एनरबिलिटी के गैस टर्बाइन
 
 > दूसान एनरबिलिटी दक्षिण कोरिया के चांगवॉन में बिजली उत्पादन के लिए 5 से 380 मेगावाट तक के गैस टर्बाइन बनाती है। इसके प्रमुख मॉडल 270 मेगावाट का DGT6-300H S1 (H श्रेणी) और 380 मेगावाट का DGT6-300H S2 (H+ श्रेणी) हैं। सरल और संयुक्त चक्र संयंत्रों में इस्तेमाल होने वाले 380 मेगावाट मॉडल के लिए 2026 में KOSPO और अमेरिकी डेटा सेंटर ग्राहकों से ऑर्डर मिले। 6 अक्टूबर 2026 को इस मॉडल की एक इकाई SpaceXAI के लिए भेजी गई।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दूसान एनरबिलिटी के गैस टर्बाइन." संस्करण cce1b1dc, 2026-11-30. https://mimirwiki.com/hi/wiki/doosan-enerbility-gas-turbines
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/doosan-enerbility-gas-turbines](https://mimirwiki.com/hi/wiki/doosan-enerbility-gas-turbines)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cemdisiran
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cemdisiran](https://mimirwiki.com/ar/wiki/cemdisiran)
+
 # سيمديراسيران (Livsayis)
 
 > في 18 نوفمبر 2026، وافقت إدارة الغذاء والدواء الأمريكية (FDA) على دواء Livsayis (سيمديراسيران، رقم الطلب NDA 221251) ضمن المراجعة ذات الأولوية (Priority Review) لعلاج الوهن العضلي المعمَّم (gMG) لدى البالغين المصابين بأجسام مضادة لمستقبلات الأسيتيلكولين (anti-AChR) الإيجابية. وهو أول علاج بـ siRNA تعتمده FDA للوهن العضلي المعمَّم، وسابع دواء معتمد من FDA ينشأ من منصة RNAi التابعة لشركة Alnylam. استندت الموافقة إلى تجربة NIMBLE من المرحلة الثالثة (NCT05070858)، إذ خفّض سيمديراسيران بجرعة 600 ملغ كعلاج أحادي كل 12 أسبوعًا درجة MG-ADL الإجمالية في الأسبوع 24 بمقدار 2.3 نقطة بعد تعديلها بالدواء الوهمي (p = 0.0005). ولأن تثبيط المتممة يزيد القابلية للإصابة بالمكورات السحائية (Neisseria meningitidis)، يحمل Livsayis تحذيرًا إطاريًا (Boxed Warning) بشأن العدوى السحائية الخطيرة، ولا يُصرف إلا عبر برنامج Livsayis REMS المقيِّد.
@@ -139,3 +141,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سيمديراسيران (Livsayis)." الإصدار 31a11ff4, 2026-11-25. https://mimirwiki.com/ar/wiki/cemdisiran
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cemdisiran](https://mimirwiki.com/ar/wiki/cemdisiran)

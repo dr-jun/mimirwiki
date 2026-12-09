@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/europa-clipper](https://mimirwiki.com/it/wiki/europa-clipper)
+
 # Europa Clipper
 
 > Europa Clipper è una sonda della NASA lanciata il 14 ottobre 2024 per studiare se sotto la superficie ghiacciata di Europa, luna di Giove, esistano condizioni adatte alla vita. Dopo aver sorvolato Marte nel marzo 2025 e aver sfruttato l'assistenza gravitazionale della Terra il 3 dicembre 2026 a una quota di 2.006 miglia, dovrebbe raggiungere Giove nell'aprile 2030 ed effettuare quasi 50 sorvoli di Europa.
@@ -136,3 +138,6 @@ L'inserimento di Europa Clipper in orbita attorno a Giove è previsto per aprile
 ## Cita questa pagina
 
 Mimirwiki. "Europa Clipper." Versione c2a7a608, 2026-12-04. https://mimirwiki.com/it/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/europa-clipper](https://mimirwiki.com/it/wiki/europa-clipper)

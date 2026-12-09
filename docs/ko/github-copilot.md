@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/github-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/github-copilot](https://mimirwiki.com/ko/wiki/github-copilot)
+
 # GitHub Copilot
 
 > GitHub Copilot은 GitHub이 개발한 AI 코딩 어시스턴트 및 에이전트 플랫폼으로, GitHub의 클라우드 서비스는 Microsoft Corporation의 Intelligent Cloud 부문으로 보고된다. 2021년 6월 29일 기술 미리보기로 공개되었고 2022년 6월 21일 일반 공개되었으며, IDE, 터미널, 데스크톱 앱, github.com에서 동작한다. 2026-11-23 기준으로 다중 제공사 AI 모델과 GitHub AI Credits 과금 체계를 제공한다.
@@ -203,3 +205,6 @@ Microsoft Corporation의 2026년 6월 30일 종료 회계연도 Form 10-K에서 
 ## 이 문서 인용하기
 
 Mimirwiki. "GitHub Copilot." 버전 915782d7, 2026-11-23. https://mimirwiki.com/ko/wiki/github-copilot
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/github-copilot](https://mimirwiki.com/ko/wiki/github-copilot)

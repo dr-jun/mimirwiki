@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-hospital-quality-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/es/wiki/korea-hospital-quality-assessment)
+
 # Evaluación de la calidad hospitalaria en Corea del Sur
 
 > La evaluación de la calidad hospitalaria de Corea del Sur es un programa del Ministerio de Salud y Bienestar que califica a los hospitales en seis ámbitos para calcular los pagos de apoyo del Seguro Nacional de Salud. El 3 de diciembre de 2026, el Gobierno aprobó la primera reforma integral en 13 años. A partir de 2028, se evaluará por separado a los hospitales generales de nivel terciario (57 indicadores) y a los hospitales generales (60 indicadores), con una transición hacia criterios absolutos y un refuerzo de sus funciones en la atención de casos graves y como centros de referencia regional.
@@ -132,3 +134,6 @@ De conformidad con la disposición del Ministerio de Salud y Bienestar, la direc
 ## Citar esta página
 
 Mimirwiki. "Evaluación de la calidad hospitalaria en Corea del Sur." Versión c358cfaa, 2026-12-03. https://mimirwiki.com/es/wiki/korea-hospital-quality-assessment
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-hospital-quality-assessment](https://mimirwiki.com/es/wiki/korea-hospital-quality-assessment)

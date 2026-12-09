@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/cloudflare](https://mimirwiki.com/de/wiki/cloudflare)
+
 # Cloudflare
 
 > Cloudflare, Inc. ist ein Technologieunternehmen mit Sitz in San Francisco und dem Börsenkürzel NET an der New York Stock Exchange. Sein globales Netzwerk bietet CDN, DNS, DDoS-Schutz, eine Web Application Firewall, Zero Trust sowie serverlose Entwicklerdienste wie Workers und R2. Im Form 10-K für das Geschäftsjahr 2025 weist Cloudflare 2.167,9 Millionen US-Dollar Umsatz und 5.156 Vollzeitbeschäftigte aus.
@@ -244,3 +246,6 @@ Die Stammaktien der Klasse A von Cloudflare, Inc. sind seit dem 13. September 20
 ## Diese Seite zitieren
 
 Mimirwiki. "Cloudflare." Version 3f45796e, 2026-11-21. https://mimirwiki.com/de/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/cloudflare](https://mimirwiki.com/de/wiki/cloudflare)

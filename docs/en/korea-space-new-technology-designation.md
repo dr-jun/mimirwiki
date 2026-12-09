@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-space-new-technology-designation](https://mimirwiki.com/wiki/korea-space-new-technology-designation)
+
 # South Korea's Space New Technology Designation
 
 > South Korea's Space New Technology Designation is a certification program administered by the Korea AeroSpace Administration (KASA) to evaluate domestically developed space technologies and support their commercialization and public procurement. On November 25, 2026, KASA announced four third-round designations across satellites, launch vehicles, and a newly added space-bio category, expanding certification beyond traditional hardware segments.
@@ -115,3 +117,6 @@ The program is administered by the Korea AeroSpace Administration (KASA). [1][2]
 ## Cite this page
 
 Mimirwiki. "South Korea's Space New Technology Designation." Version 9179005f, 2026-11-28. https://mimirwiki.com/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-space-new-technology-designation](https://mimirwiki.com/wiki/korea-space-new-technology-designation)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/deepseek](https://mimirwiki.com/zh/wiki/deepseek)
+
 # DeepSeek
 
 > 截至 2026 年 11 月，DeepSeek 的 API 列出两个模型，上下文长度均为 1M，最大输出均为 384K：deepseek-flash（DeepSeek-V4.1-Flash-1017）与 deepseek-v4-pro（DeepSeek-V4-Pro-0813）。低谷时段价格为高峰时段的一半，另单独提供 Search、Fetch、OCR 与语音 API。自 2026 年 11 月 18 日 12:00（北京时间）起，调用模型时触发的服务器端搜索与网页抓取工具调用不再计费。此前的模型包括 DeepSeek-V3（总参数 671B，激活参数 37B）与推理模型 DeepSeek-R1。
@@ -142,3 +144,6 @@ DeepSeek 隐私政策称，其在中华人民共和国收集、处理和存储�
 ## 引用本页
 
 Mimirwiki. "DeepSeek." 版本 8decd9b1, 2026-11-25. https://mimirwiki.com/zh/wiki/deepseek
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/deepseek](https://mimirwiki.com/zh/wiki/deepseek)

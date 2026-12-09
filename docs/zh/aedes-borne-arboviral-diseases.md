@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/zh/wiki/aedes-borne-arboviral-diseases)
+
 # 伊蚊传播的虫媒病毒病
 
 > 伊蚊传播的虫媒病毒病主要包括登革热、基孔肯雅热和寨卡病毒病。世卫组织于2026年12月3日将其全球公共卫生风险评估为中等。2026年1月至9月，全球报告约250万例登革热病例（死亡1,503例）和327,086例基孔肯雅热病例（死亡98例），寨卡病毒仍处于低水平传播。
@@ -129,3 +131,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "伊蚊传播的虫媒病毒病." 版本 dad234e4, 2026-12-04. https://mimirwiki.com/zh/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/zh/wiki/aedes-borne-arboviral-diseases)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/title-ix](https://mimirwiki.com/ja/wiki/title-ix)
+
 # タイトルIX (Title IX)
 
 > タイトルIX (20 U.S.C. section 1681) は、連邦政府の財政支援を受ける教育プログラムまたは活動における性差別を禁止する1972年の米国連邦法であり、34 CFR Part 106 に基づいて施行されています。連邦最高裁判所は1982年 (North Haven v. Bell) にタイトルIXが行政手続上の雇用差別を適用対象とすることを認めましたが、2026年11月30日には Crowther v. Board of Regents (No. 25-183) において、職員がタイトルIXに基づき私的訴訟を提起する権利を有するかについて口頭弁論を行いました。
@@ -123,3 +125,6 @@ Crowther v. Board of Regents of the University System of Georgia は第11巡回�
 ## このページを引用する
 
 Mimirwiki. "タイトルIX (Title IX)." 版 21851cb2, 2026-12-01. https://mimirwiki.com/ja/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/title-ix](https://mimirwiki.com/ja/wiki/title-ix)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/hi/wiki/bipartisan-american-affordability-and-jobs-act)
+
 # वर्ष 2026 का द्विदलीय अमेरिकी किफ़ायत और रोज़गार अधिनियम (Bipartisan American Affordability and Jobs Act of 2026)
 
 > H.R. 2347 (BAAJA) संघीय परमिट और ऊर्जा से संबंधित अमेरिकी कानून है, जिस पर 3 दिसंबर 2026 को हस्ताक्षर किए गए। यह राष्ट्रीय पर्यावरण नीति अधिनियम, स्वच्छ जल अधिनियम, संकटग्रस्त प्रजाति अधिनियम, संघीय विद्युत अधिनियम और राष्ट्रीय ऐतिहासिक संरक्षण अधिनियम में संशोधन करता है। यह कुछ न्यायिक चुनौतियाँ दायर करने के लिए 150 दिन की सीमा तय करता है, NPDES परमिट की अधिकतम अवधि बढ़ाकर 10 वर्ष करता है और डेटा केंद्रों की बिजली संबंधी लागत के आवंटन के नियम तय करता है।
@@ -124,3 +126,6 @@ H.R. 2347 मूल रूप से सर्वाइवर जस्टिस
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वर्ष 2026 का द्विदलीय अमेरिकी किफ़ायत और रोज़गार अधिनियम (Bipartisan American Affordability and Jobs Act of 2026)." संस्करण 075e831d, 2026-12-07. https://mimirwiki.com/hi/wiki/bipartisan-american-affordability-and-jobs-act
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/hi/wiki/bipartisan-american-affordability-and-jobs-act)

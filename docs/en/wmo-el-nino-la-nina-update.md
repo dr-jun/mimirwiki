@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/wiki/wmo-el-nino-la-nina-update)
+
 # WMO El Nino/La Nina Update
 
 > The WMO El Nino/La Nina Update is an international seasonal climate outlook published by the World Meteorological Organization based on Global Producing Centres for Seasonal Prediction. In its November 2026 edition released December 3, 2026, WMO reported the strongest El Nino since modern records began in 1950, with near-100% probability of El Nino persisting through March 2027, 90% for February to April 2027, and 80% for March to May 2027.
@@ -126,3 +128,6 @@ In its December 3, 2026 release, WMO stated that the event is the strongest El N
 ## Cite this page
 
 Mimirwiki. "WMO El Nino/La Nina Update." Version 08351600, 2026-12-08. https://mimirwiki.com/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/wiki/wmo-el-nino-la-nina-update)

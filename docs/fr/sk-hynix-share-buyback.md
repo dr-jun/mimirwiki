@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/sk-hynix-share-buyback](https://mimirwiki.com/fr/wiki/sk-hynix-share-buyback)
+
 # Programme de rachat d’actions de SK hynix
 
 > En août 2026, SK hynix a approuvé un rachat de 40 000 milliards de wons sud-coréens (KRW) suivi d’une annulation intégrale, une opération sans précédent parmi les sociétés cotées en Corée du Sud. Le groupe a également relevé son objectif de redistribution pour 2025 à 2027 à plus de 50 % du FCF cumulé. Le 28 octobre, il a annoncé avoir achevé ce rachat et approuvé une nouvelle tranche de 20 000 milliards de KRW, répartie à parts égales entre annulation et rémunération des salariés. Selon Yonhap News, le plafond quotidien des ordres d’achat est passé d’environ 350 000 à 700 000 actions le 27 novembre.
@@ -120,3 +122,6 @@ Non. La décision d’août 2026 prévoyait l’annulation de toutes les actions
 ## Citer cette page
 
 Mimirwiki. "Programme de rachat d’actions de SK hynix." Version 87c4a06e, 2026-11-29. https://mimirwiki.com/fr/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/sk-hynix-share-buyback](https://mimirwiki.com/fr/wiki/sk-hynix-share-buyback)

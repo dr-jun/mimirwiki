@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-research-institute-spin-offs
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/hi/wiki/korea-research-institute-spin-offs)
+
 # दक्षिण कोरिया की अनुसंधान संस्थान स्पिन-ऑफ कंपनियाँ
 
 > दक्षिण कोरिया की अनुसंधान संस्थान स्पिन-ऑफ कंपनियाँ विशेष अनुसंधान एवं विकास क्षेत्रों के संवर्धन संबंधी विशेष अधिनियम के अनुच्छेद 9-3 के तहत इन क्षेत्रों में पंजीकृत होती हैं। सार्वजनिक अनुसंधान से विकसित प्रौद्योगिकी के व्यावसायीकरण के लिए इनमें किसी सार्वजनिक अनुसंधान संस्थान या विश्वविद्यालय की कम से कम 10% इक्विटी हिस्सेदारी होती है। नवंबर 2026 के अंत में देश के 19 क्षेत्रों में 1,389 कंपनियाँ सक्रिय थीं।
@@ -126,3 +128,6 @@ MSIT के अनुसार, नवंबर 2026 के अंत में 
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया की अनुसंधान संस्थान स्पिन-ऑफ कंपनियाँ." संस्करण 3163f412, 2026-12-07. https://mimirwiki.com/hi/wiki/korea-research-institute-spin-offs
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/hi/wiki/korea-research-institute-spin-offs)

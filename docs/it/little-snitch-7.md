@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/little-snitch-7](https://mimirwiki.com/it/wiki/little-snitch-7)
+
 # Little Snitch 7
 
 > Little Snitch 7 (versione 7.0, build 8100) è un firewall per applicazioni pubblicato da Objective Development il 7 dicembre 2026 e compatibile con le versioni da macOS 15.4 a macOS 27. Introduce negli avvisi di connessione la funzione Research Assistant, che su richiesta fornisce spiegazioni sulle destinazioni sconosciute tramite un server proxy nell’UE, consultando Anthropic quando la risposta non è in cache. Sostituisce inoltre il precedente menu di stato con un Centro di Controllo interattivo.
@@ -118,3 +120,6 @@ Il Centro di Controllo è un’interfaccia interattiva riprogettata da zero. Con
 ## Cita questa pagina
 
 Mimirwiki. "Little Snitch 7." Versione c747771d, 2026-12-08. https://mimirwiki.com/it/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/little-snitch-7](https://mimirwiki.com/it/wiki/little-snitch-7)

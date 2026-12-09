@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/lg-energy-solution](https://mimirwiki.com/ar/wiki/lg-energy-solution)
+
 # إل جي إنرجي سوليوشن (LG Energy Solution)
 
 > تشغّل إل جي إنرجي سوليوشن 15 منشأة إنتاج في كوريا الجنوبية وأوروبا وأمريكا الشمالية. وسجلت في الربع الثالث من 2026 إيرادات موحّدة بلغت 9.6 تريليون وون كوري، بزيادة 27.6% عن الربع السابق، وأرباحًا تشغيلية بلغت 756 مليار وون، مدفوعة بزيادة شحنات بطاريات المركبات الكهربائية وأنظمة تخزين الطاقة في أمريكا الشمالية. وبعد رصد هجوم سيبراني خارجي في الساعات الأولى من 6 ديسمبر 2026 وإيقاف الإنتاج احترازيًا في جميع مصانعها، أعلنت الشركة في 7 ديسمبر أن 7 من منشآتها الـ15 أتمّت فحص الأنظمة واستأنفت الإنتاج بحلول الساعة الثالثة عصرًا بتوقيت كوريا.
@@ -114,3 +116,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إل جي إنرجي سوليوشن (LG Energy Solution)." الإصدار b0e7a755, 2026-12-07. https://mimirwiki.com/ar/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/lg-energy-solution](https://mimirwiki.com/ar/wiki/lg-energy-solution)

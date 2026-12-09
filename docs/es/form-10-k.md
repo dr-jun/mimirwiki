@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-k
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/form-10-k](https://mimirwiki.com/es/wiki/form-10-k)
+
 # Formulario 10-K
 
 > El Formulario 10-K es el informe anual oficial que deben presentar las empresas estadounidenses que cotizan en bolsa y están sujetas a las obligaciones de información previstas en 17 CFR §249.310 y en las reglas §240.13a-1 y §240.15d-1. Incluye una descripción de la actividad empresarial, los factores de riesgo, el análisis de la dirección (MD&A) y los estados financieros anuales auditados. Los plazos vigentes desde el cierre del ejercicio fiscal son de 60 días para las grandes entidades de presentación acelerada, 75 días para las entidades de presentación acelerada y 90 días para las demás entidades registradas.
@@ -124,3 +126,6 @@ No. El documento publicado en el Registro Federal el 21 de mayo de 2026 es una p
 ## Citar esta página
 
 Mimirwiki. "Formulario 10-K." Versión b625a825, 2026-12-04. https://mimirwiki.com/es/wiki/form-10-k
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/form-10-k](https://mimirwiki.com/es/wiki/form-10-k)

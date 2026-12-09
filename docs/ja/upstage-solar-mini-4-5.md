@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5)
+
 # Upstage Solar Mini 4.5
 
 > Upstageは2026年11月23日のプレビュー公開（当時の公表値は総340億ではなく350億、アクティブ30億）を経て、12月3日にSolar Mini 4.5の正式提供を開始した。正式版の仕様は、総パラメータ数340億、アクティブパラメータ数30億、コンテキストウィンドウ512Kトークン（OpenRouterでは524K）、最大出力128Kトークン、知識のカットオフは2026年8月で、英語・韓国語・日本語に対応する。solar-mini-4-5-previewとsolar-mini-4へのリクエストはsolar-mini-4-5-261203に自動転送され、バージョン固定のsolar-mini-4-260922は2026年12月30日（韓国標準時）まで呼び出せる。提供開始記念の90%割引は2026年12月15日（UTC）までで、100万トークンあたり入力0.01米ドル、出力0.04米ドルとなる。
@@ -116,3 +118,6 @@ Upstageは正式提供開始時に、Terminal-Bench 2.1のスコア82.4を公表
 ## このページを引用する
 
 Mimirwiki. "Upstage Solar Mini 4.5." 版 83bd3fbc, 2026-12-07. https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5)

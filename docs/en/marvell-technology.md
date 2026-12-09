@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/marvell-technology](https://mimirwiki.com/wiki/marvell-technology)
+
 # Marvell Technology
 
 > Marvell Technology, Inc. (NASDAQ: MRVL) is a U.S. semiconductor designer focused on data center, networking, connectivity, and custom silicon infrastructure. In Q2 FY2027 (ended August 1, 2026), Marvell posted record net revenue of $2.739 billion (79% from data centers) and guided Q3 FY2027 revenue to $3.150 billion +/- 5% ahead of its December 1, 2026 earnings release.
@@ -125,3 +127,6 @@ On August 27, 2026, Marvell guided Q3 FY2027 net revenue to $3.150 billion +/- 5
 ## Cite this page
 
 Mimirwiki. "Marvell Technology." Version 7170df92, 2026-11-30. https://mimirwiki.com/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/wiki/marvell-technology](https://mimirwiki.com/wiki/marvell-technology)

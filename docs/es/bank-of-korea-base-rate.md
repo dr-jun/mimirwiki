@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/bank-of-korea-base-rate](https://mimirwiki.com/es/wiki/bank-of-korea-base-rate)
+
 # Tipo base del Banco de Corea
 
 > El tipo base del Banco de Corea es el tipo de interés de política monetaria de Corea del Sur que fija la Junta de Política Monetaria. El 26 de noviembre de 2026 lo elevó del 3,00 % al 3,25 % (+0,25 puntos porcentuales), con una inflación del 2,8 % por encima del objetivo y un fuerte crecimiento impulsado por los semiconductores.
@@ -111,3 +113,6 @@ La subida del 26 de noviembre de 2026 fue la tercera de 2026, tras las subidas c
 ## Citar esta página
 
 Mimirwiki. "Tipo base del Banco de Corea." Versión bb0e5d41, 2026-11-26. https://mimirwiki.com/es/wiki/bank-of-korea-base-rate
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/bank-of-korea-base-rate](https://mimirwiki.com/es/wiki/bank-of-korea-base-rate)

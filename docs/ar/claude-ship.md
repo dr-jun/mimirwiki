@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/claude-ship
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/claude-ship](https://mimirwiki.com/ar/wiki/claude-ship)
+
 # Claude Ship
 
 > Claude Ship مجموعة أنثروبيك المكونة من ثلاثة وكلاء لطلبات السحب في GitHub، وهي متاحة لخطتي Claude Team وEnterprise: Code Review (متاح عموماً)، وPR Steward (نسخة تجريبية عامة)، وClaude Approvals (نسخة تجريبية عامة). أُعلن عنها في 2026-11-23، وتؤتمت نتائج مراجعة الكود، وcommits الإصلاح، وفحوصات الموافقة القائمة على السياسات، بينما يبقى فرض الدمج من مسؤولية إعدادات المستودع وقواعد GitHub.
@@ -140,3 +142,6 @@ Claude Ship متاح لخطتي Claude Team وEnterprise لمستودعات GitH
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Claude Ship." الإصدار 35a3ce17, 2026-11-24. https://mimirwiki.com/ar/wiki/claude-ship
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/claude-ship](https://mimirwiki.com/ar/wiki/claude-ship)

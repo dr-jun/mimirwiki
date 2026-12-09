@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/openai-codex
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/openai-codex](https://mimirwiki.com/ko/wiki/openai-codex)
+
 # 오픈AI 코덱스 (OpenAI Codex)
 
 > 오픈AI 코덱스(OpenAI Codex)는 Codex CLI, ChatGPT 데스크톱 앱, IDE, 원격 Codex Cloud를 아우르는 오픈AI의 소프트웨어 개발 에이전트 제품군이다. 2025년 5월 공개되고 10월 정식 출시되었으며, 격리된 클라우드 작업공간에서 코드 수정·테스트와 내장 브라우저·데스크톱 패널 기반 앱 동작 확인을 지원한다.
@@ -130,3 +132,6 @@ Enterprise 워크스페이스에서는 전역 Agent Security 정책이 상속되
 ## 이 문서 인용하기
 
 Mimirwiki. "오픈AI 코덱스 (OpenAI Codex)." 버전 ce120ff2, 2026-12-03. https://mimirwiki.com/ko/wiki/openai-codex
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/openai-codex](https://mimirwiki.com/ko/wiki/openai-codex)

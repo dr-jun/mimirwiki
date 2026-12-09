@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ll-bean](https://mimirwiki.com/hi/wiki/ll-bean)
+
 # L.L.Bean
 
 > आउटडोर कपड़ों, जूतों और उपकरणों की अमेरिकी खुदरा कंपनी L.L.Bean की स्थापना लियोन लियोनवुड बीन ने 1912 में मेन के फ्रीपोर्ट में की थी। Bean Boots और कैनवास के टोट बैग के लिए जानी जाने वाली कंपनी ने 1992 में जापान के बाज़ार में प्रवेश किया। नवंबर 2026 के अंत में इसकी जापान शाखा ने घोषणा की कि वह फरवरी 2027 के अंत तक अपना प्रत्यक्ष कारोबार समाप्त कर देगी। इसके तहत कंपनी के सीधे संचालन वाले सभी 15 स्टोर चरणबद्ध तरीके से बंद होंगे और प्रत्यक्ष ऑनलाइन बिक्री भी बंद हो जाएगी।
@@ -124,3 +126,6 @@ L.L.Bean Japan ने 4 दिसंबर 2026 को अपने स्टो
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "L.L.Bean." संस्करण 20e75e4f, 2026-12-04. https://mimirwiki.com/hi/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ll-bean](https://mimirwiki.com/hi/wiki/ll-bean)

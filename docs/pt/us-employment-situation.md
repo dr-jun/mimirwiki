@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-employment-situation
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/us-employment-situation](https://mimirwiki.com/pt/wiki/us-employment-situation)
+
 # Relatório sobre a situação do emprego nos Estados Unidos
 
 > O relatório mensal de emprego do Bureau de Estatísticas do Trabalho dos EUA reúne dados de pesquisas domiciliares e com estabelecimentos sobre emprego não agrícola, desemprego, jornada e remuneração. Na edição de novembro de 2026, divulgada em 4 de dezembro, o emprego não agrícola recuou em 6.000 postos e a taxa de desemprego ficou em 4,0%.
@@ -132,3 +134,6 @@ O BLS programou a divulgação do relatório de emprego de dezembro de 2026 para
 ## Citar esta página
 
 Mimirwiki. "Relatório sobre a situação do emprego nos Estados Unidos." Versão fcdfce12, 2026-12-04. https://mimirwiki.com/pt/wiki/us-employment-situation
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/us-employment-situation](https://mimirwiki.com/pt/wiki/us-employment-situation)

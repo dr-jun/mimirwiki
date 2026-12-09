@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/sipearl-rhea1
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/sipearl-rhea1](https://mimirwiki.com/ar/wiki/sipearl-rhea1)
+
 # SiPearl Rhea1
 
 > SiPearl Rhea1 هو معالج خوادم أوروبي من الجيل الأول للحوسبة عالية الأداء، يُصنَّع بتقنية N6 من TSMC ويضم 61 مليار ترانزستور و80 نواة Arm Neoverse V1، إلى جانب أربع مكدسات ذاكرة HBM داخل الحزمة وأربع قنوات DDR5 و104 مسارات PCIe من الجيل الخامس. في سبتمبر 2026، سلّمت SiPearl أول معالجات Rhea1 إلى Bull لدمجها في الحاسوب الفائق الأوروبي JUPITER. وفي 3 ديسمبر 2026، كشفت SiPearl والشركة الهولندية الناشئة Axelera AI عن خادم أوروبي سيادي للذكاء الاصطناعي يجمع بين معالجات Rhea1 وأربعة مسرّعات Europa بواجهة PCIe.
@@ -123,3 +125,6 @@ SiPearl Rhea1 هو وحدة معالجة مركزية (CPU) للخوادم تض�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "SiPearl Rhea1." الإصدار c10789ff, 2026-12-06. https://mimirwiki.com/ar/wiki/sipearl-rhea1
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/sipearl-rhea1](https://mimirwiki.com/ar/wiki/sipearl-rhea1)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-university-ai-subscription-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ru/wiki/korea-university-ai-subscription-program)
+
 # Южнокорейская программа коллективной подписки на ИИ для студентов
 
 > Министерство образования Республики Корея планирует запустить программу в марте 2027 года. На неё выделено 19,96 млрд южнокорейских вон (около 20 млрд вон) из государственного бюджета с софинансированием со стороны вузов. Консорциумы вузов при координации фонда Korea Advancing Schools Foundation совместно заключают договоры на доступ к платным сервисам генеративного ИИ для студентов бакалавриата, магистратуры и докторантуры.
@@ -122,3 +124,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Южнокорейская программа коллективной подписки на ИИ для студентов." Версия ce59e336, 2026-12-07. https://mimirwiki.com/ru/wiki/korea-university-ai-subscription-program
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/ru/wiki/korea-university-ai-subscription-program)

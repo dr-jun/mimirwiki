@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/rust-programming-language](https://mimirwiki.com/zh/wiki/rust-programming-language)
+
 # Rust（编程语言）
 
 > 2026 年 11 月 12 日，Rust 发布团队按 6 周发布列车周期推出了里程碑式的 Rust 1.100.0 稳定版。历经 10 年与五次先前的稳定化尝试后，Rust 1.100.0 在所有类型位置稳定了 never 类型（!），使 core::convert::Infallible 成为 ! 的类型别名，并在所有版次（Edition）中将 never 类型回退（fallback）统一为 !；同时稳定了用于 Box 与 Vec 的核心 Allocator trait（std::alloc::Allocator）、core::mem::DropGuard、core::mem::conjure_zst、Cargo 的 [lints.cargo] unused_dependencies 检查、全新的中间 build-dir 目录布局以及 Cargo 依赖冷却期（global-min-publish-age）。
@@ -136,3 +138,6 @@ Rust 版次（2015、2018、2021 与 2024）是在 Cargo.toml 中按 crate 可�
 ## 引用本页
 
 Mimirwiki. "Rust（编程语言）." 版本 54f9c1d6, 2026-11-24. https://mimirwiki.com/zh/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/rust-programming-language](https://mimirwiki.com/zh/wiki/rust-programming-language)

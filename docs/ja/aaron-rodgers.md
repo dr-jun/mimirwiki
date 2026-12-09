@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/aaron-rodgers](https://mimirwiki.com/ja/wiki/aaron-rodgers)
+
 # アーロン・ロジャーズ (Aaron Rodgers)
 
 > アーロン・ロジャーズは、NFL MVPに4度選ばれたクォーターバックで、ピッツバーグ・スティーラーズでのキャリア22年目(成績6勝4敗)。2026年11月24日、スティーラーズは2連敗の後、金曜日のデンバー・ブロンコス戦でメイソン・ルドルフが先発し、ロジャーズは出場登録外になると発表した。
@@ -130,3 +132,6 @@ CNNは、ロジャーズのパサーレーティング86.6がキャリア最低�
 ## このページを引用する
 
 Mimirwiki. "アーロン・ロジャーズ (Aaron Rodgers)." 版 7a5f64a5, 2026-11-25. https://mimirwiki.com/ja/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/aaron-rodgers](https://mimirwiki.com/ja/wiki/aaron-rodgers)

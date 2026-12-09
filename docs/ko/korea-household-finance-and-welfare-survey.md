@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ko/wiki/korea-household-finance-and-welfare-survey)
+
 # 한국 가계금융복지조사
 
 > 가계금융복지조사(Survey of Household Finances and Living Conditions, SFLC)는 국가데이터처, 한국은행, 금융감독원이 공동으로 실시하는 한국의 대표 연례 가계 통계이다. 2026년 12월 3일 발표된 2026년 조사 결과에 따르면 2026년 3월 말 기준 가구 평균 자산은 5억 9,478만원, 평균 부채는 9,679만원, 순자산은 4억 9,799만원이며 2025년 연간 가구 평균 소득은 7,587만원, 지니계수는 0.327이다.
@@ -123,3 +125,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 가계금융복지조사." 버전 482e0ff4, 2026-12-04. https://mimirwiki.com/ko/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/ko/wiki/korea-household-finance-and-welfare-survey)

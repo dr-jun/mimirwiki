@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/biosphere-change-rate](https://mimirwiki.com/ru/wiki/biosphere-change-rate)
+
 # Темп изменения биосферы
 
 > Темп изменения биосферы показывает, как быстро меняются биоразнообразие, биомасса и экологические функции живых систем Земли в геологических и современных масштабах времени. В исследовании, опубликованном 2 декабря 2026 года в Proceedings of the Royal Society B (DOI 10.1098/rspb.2026.1941), группа под руководством учёных Лестерского университета сопоставила современное воздействие человека с 31 геологическим эпизодом. По её оценке, вызванная человеком деградация биосферы занимает второе место по темпу в истории Земли, уступая лишь деградации после падения астероида на границе мела и палеогена 66 млн лет назад.
@@ -125,3 +127,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Темп изменения биосферы." Версия 11dc1542, 2026-12-05. https://mimirwiki.com/ru/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/biosphere-change-rate](https://mimirwiki.com/ru/wiki/biosphere-change-rate)

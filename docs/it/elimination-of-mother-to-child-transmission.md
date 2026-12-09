@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/it/wiki/elimination-of-mother-to-child-transmission)
+
 # Validazione dell’eliminazione della trasmissione materno-infantile (EMTCT)
 
 > La validazione EMTCT è una certificazione dell’OMS che attesta la riduzione della trasmissione verticale dell’HIV e della sifilide al di sotto delle soglie di sanità pubblica grazie alla continuità dell’assistenza prenatale, dei test e dei trattamenti. Il 1º dicembre 2026 l’OPS e l’UNAIDS hanno riconosciuto la Guyana come il sedicesimo paese o territorio dell’America Latina e dei Caraibi a ottenere la certificazione.
@@ -129,3 +131,6 @@ No. Il 1º dicembre 2026 l’OPS e l’UNAIDS hanno affermato che, per mantenere
 ## Cita questa pagina
 
 Mimirwiki. "Validazione dell’eliminazione della trasmissione materno-infantile (EMTCT)." Versione 0ba5a357, 2026-12-03. https://mimirwiki.com/it/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/it/wiki/elimination-of-mother-to-child-transmission)

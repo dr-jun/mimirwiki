@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rokits
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/rokits](https://mimirwiki.com/ko/wiki/rokits)
+
 # 로키츠 (ROKITS)
 
 > 로키츠는 2025년 11월 27일 누리호 4차 발사로 차세대중형위성 3호에 실려 우주로 올라간 한국천문연구원의 우주환경 영상 관측 탑재체이다. 557.7nm·630.0nm·가시광 전 파장 3개 렌즈와 90도 광시야각으로 폭 700km 이상 영역을 한 번에 2차원 영상으로 담으면서 약 200m급 미세 구조를 구분한다. 2026년 12월 3일 발사 1주년 오로라 관측 성과가 공개됐으며 임무 기간은 2028년 5월까지 연장됐다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "로키츠 (ROKITS)." 버전 2dcd59d3, 2026-12-06. https://mimirwiki.com/ko/wiki/rokits
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/rokits](https://mimirwiki.com/ko/wiki/rokits)

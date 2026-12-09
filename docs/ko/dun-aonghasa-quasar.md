@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dun-aonghasa-quasar
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ko/wiki/dun-aonghasa-quasar)
+
 # 둔 앙거사 퀘이사
 
 > 둔 앙거사 퀘이사(J1504+6252)는 ESA 유클리드가 발견하고 켁·LBT·허블·JWST가 2026년 11월 분광 검증한 최초의 적색편이 z > 8 퀘이사이다. 적색편이 z = 8.129(빅뱅 약 6억 3,000만 년 후)에 위치하며 중심 블랙홀 추정 질량은 태양의 약 3억 6,000만 배이다.
@@ -121,3 +123,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "둔 앙거사 퀘이사." 버전 fa0a6b43, 2026-12-01. https://mimirwiki.com/ko/wiki/dun-aonghasa-quasar
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dun-aonghasa-quasar](https://mimirwiki.com/ko/wiki/dun-aonghasa-quasar)

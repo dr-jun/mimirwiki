@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/planktomya-kiiensis](https://mimirwiki.com/es/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis
 
 > Planktomya kiiensis (Kiino-kohazegai) es una especie de bivalvo comensal diminuto descubierta en las marismas mareales de la península de Kii (Japón) y descrita formalmente por investigadores de la Universidad de Kioto en 2026. Mediante análisis de ADN de los genes mitocondrial COI y nuclear ITS, morfología de la concha e identificación del gusano cacahuete hospedador, el equipo la separó como especie críptica distinta del complejo Planktomya amamiensis.
@@ -116,3 +118,6 @@ Tras el comunicado de prensa de la Universidad de Kioto del 9 de octubre de 2026
 ## Citar esta página
 
 Mimirwiki. "Planktomya kiiensis." Versión 1c9a1e4b, 2026-11-28. https://mimirwiki.com/es/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/planktomya-kiiensis](https://mimirwiki.com/es/wiki/planktomya-kiiensis)

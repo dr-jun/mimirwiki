@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/de/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # Glatte vierdimensionale Poincaré-Vermutung
 
 > Michael H. Freedman bewies 1982 die topologische vierdimensionale Poincaré-Vermutung: Jede zu S^4 homotopieäquivalente topologische 4-Mannigfaltigkeit ist zu S^4 homöomorph. Die glatte Version, in der es um Diffeomorphie geht, blieb offen. Ein Gegenbeispiel heißt exotische 4-Sphäre. Am 4. Dezember 2026 veröffentlichte OpenAI auf github.com/openai/math sechs Preprints (Familie 381) und eine begleitende Lean-Formalisierung. OpenAI gab an, ein internes KI-Modell habe mithilfe von Khovanov-Homologie und nichtabelschen Monopolen exotische 4-Sphären konstruiert. Eine unabhängige Überprüfung, eine fachliche Begutachtung (Peer-Review) und eine Prüfung der in Lean verwendeten Axiome sind bislang unbestätigt.
@@ -118,3 +120,6 @@ Auch wenn ein Beweis die Typprüfung in Lean besteht, müssen unabhängige Mathe
 ## Diese Seite zitieren
 
 Mimirwiki. "Glatte vierdimensionale Poincaré-Vermutung." Version dfe55785, 2026-12-07. https://mimirwiki.com/de/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/de/wiki/smooth-four-dimensional-poincare-conjecture)

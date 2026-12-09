@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/legged-robots](https://mimirwiki.com/ko/wiki/legged-robots)
+
 # 보행 로봇
 
 > 보행 로봇은 관절형 다리로 이동하는 로봇으로 이족 휴머노이드, 사족형, 바퀴다리 혼합형을 포함한다. 2026년 11월 30일 중국 상무부·해관총서는 12월 29일 시행되는 공고 제63호를 통해 고사양 보행·바퀴다리 로봇(2B905.a), 고토크 일체형 관절(2B905.b), 전용 소프트웨어·기술(2D905·2E905) 수출통제를 발표했으며, 결합·분리 불가능한 단족·이족 로봇은 2B905.a 대상에서 제외했다.
@@ -118,3 +120,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "보행 로봇." 버전 36f15bfe, 2026-12-01. https://mimirwiki.com/ko/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/legged-robots](https://mimirwiki.com/ko/wiki/legged-robots)

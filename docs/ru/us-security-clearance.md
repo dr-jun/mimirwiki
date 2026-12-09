@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-security-clearance](https://mimirwiki.com/ru/wiki/us-security-clearance)
+
 # Допуск к секретной информации в США
 
 > Допуск к секретной информации в США предоставляется по усмотрению федеральных органов в соответствии с указом президента № 12968. Он позволяет получать сведения степени секретности Confidential, Secret или Top Secret при наличии служебной необходимости. Доступ подрядчиков регулируется частью 2004 раздела 32 Свода федеральных правил США (программа NISP). В декабре 2026 года Reuters сообщило, что АНБ рассматривает возможность требовать допуск для работ частного сектора с применением ИИ в чувствительных областях криптографии. Официальных правил пока не принято.
@@ -123,3 +125,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Допуск к секретной информации в США." Версия 4af25755, 2026-12-08. https://mimirwiki.com/ru/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-security-clearance](https://mimirwiki.com/ru/wiki/us-security-clearance)

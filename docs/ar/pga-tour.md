@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/pga-tour
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/pga-tour](https://mimirwiki.com/ar/wiki/pga-tour)
+
 # جولة PGA (PGA TOUR)
 
 > جولة PGA هي المنظم الرئيسي لبطولات الغولف الاحترافية للرجال في الولايات المتحدة، وتحدد امتيازات اللعب للموسم التالي من خلال التصنيفات النهائية لـ FedExCup التي تُختتم بـ FedExCup Fall في بطولة The RSM Classic. وبموجب برنامج العائدين الأعضاء الصادر في يناير 2026، تنص الجولة على أن المركز النهائي للاعب العائد، بما في ذلك نتيجة بروكس كوبكا في 2026، لا يُقصي أعضاء آخرين من أهليتهم للموسم 2027.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "جولة PGA (PGA TOUR)." الإصدار 492d5f34, 2026-11-27. https://mimirwiki.com/ar/wiki/pga-tour
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/pga-tour](https://mimirwiki.com/ar/wiki/pga-tour)

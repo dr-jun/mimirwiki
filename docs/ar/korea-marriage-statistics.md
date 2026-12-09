@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-marriage-statistics](https://mimirwiki.com/ar/wiki/korea-marriage-statistics)
+
 # إحصاءات الزواج في كوريا الجنوبية
 
 > إحصاءات الزواج في كوريا الجنوبية إحصاءات حيوية رسمية شهرية وربع سنوية تعدّها وزارة البيانات والإحصاء من سجلات الزواج القانونية (رقم الاعتماد 101003). وتُظهر البيانات المؤقتة الصادرة في 25 نوفمبر 2026 تسجيل 16,299 حالة زواج في سبتمبر 2026 (بانخفاض سنوي قدره 11.7%، وبمعدل زواج خام بلغ 3.9 لكل 1,000 نسمة)، و57,799 حالة في الربع الثالث (بانخفاض سنوي قدره 0.8%).
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "إحصاءات الزواج في كوريا الجنوبية." الإصدار 8cef72db, 2026-11-30. https://mimirwiki.com/ar/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-marriage-statistics](https://mimirwiki.com/ar/wiki/korea-marriage-statistics)

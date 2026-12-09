@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/zh/wiki/korean-household-income-and-expenditure-survey)
+
 # 家计动向调查（韩国）
 
 > 家计动向调查是韩国的全国性季度调查，涵盖所有一人及以上家庭的月度收入、支出及收入分配情况。在2026年11月26日发布的第三季度报告中，家庭月均名义收入同比增长0.8%，至5,480,000韩元，实际收入下降2.1%；可支配收入下降1.7%，至4,306,000韩元。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "家计动向调查（韩国）." 版本 f3d38df5, 2026-11-26. https://mimirwiki.com/zh/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/zh/wiki/korean-household-income-and-expenditure-survey)

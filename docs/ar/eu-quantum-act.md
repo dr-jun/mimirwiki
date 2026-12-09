@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-quantum-act](https://mimirwiki.com/ar/wiki/eu-quantum-act)
+
 # قانون الكم الأوروبي (EU Quantum Act)
 
 > قانون الكم الأوروبي مقترح تشريعي قدّمته المفوضية الأوروبية في 25 نوفمبر 2026، بهدف تحويل البحث الكمومي الأوروبي إلى منتجات صناعية بحلول عام 2030. يُنشئ المقترح مبادرة إطار أوروبا الكمومية، وينسّق البنى التحتية البحثية المشتركة ومراقبة سلاسل التوريد، ويعزز اعتماد التشفير ما بعد الكم، ويمهّد الطريق لصندوق الأسهم التقنية السيادية.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "قانون الكم الأوروبي (EU Quantum Act)." الإصدار a5f32c03, 2026-11-26. https://mimirwiki.com/ar/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-quantum-act](https://mimirwiki.com/ar/wiki/eu-quantum-act)

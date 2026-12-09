@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/obicetrapib](https://mimirwiki.com/ru/wiki/obicetrapib)
+
 # Обицетрапиб (Obicetrapib)
 
 > Обицетрапиб - пероральный ингибитор белка-переносчика эфиров холестерина (CETP), разработанный компанией NewAmsterdam Pharma совместно с Menarini для снижения холестерина ЛПНП. 26 ноября 2026 года MHRA Великобритании одобрило обицетрапиб в виде монотерапии (Ubeslo) и в фиксированной комбинации с эзетимибом (Evlarco) для взрослых с первичной гиперхолестеринемией или смешанной дислипидемией. Исследование PREVAIL III фазы по сердечно-сосудистым исходам продолжается.
@@ -119,3 +121,6 @@ Ubeslo - таблетка с монотерапией обицетрапибом
 ## Цитировать эту страницу
 
 Mimirwiki. "Обицетрапиб (Obicetrapib)." Версия 3602b14b, 2026-11-28. https://mimirwiki.com/ru/wiki/obicetrapib
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/obicetrapib](https://mimirwiki.com/ru/wiki/obicetrapib)

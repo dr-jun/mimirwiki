@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-winter-rainfall](https://mimirwiki.com/es/wiki/korea-winter-rainfall)
+
 # Precipitación invernal en Corea del Sur
 
 > En Corea del Sur, la precipitación invernal puede caer como lluvia o nieve. El encuentro de aire cálido y húmedo del suroeste con aire frío del norte puede provocar lluvias intensas si las temperaturas superan lo normal. El 4 de diciembre de 2026, la KMA pronosticó lluvias en todo el país del 5 al 8 de diciembre, con acumulados locales superiores a 120 mm en Gangwon, Jeolla del Norte y las montañas de Jeju. La media climatológica de diciembre oscila entre 19,8 y 28,6 mm.
@@ -132,3 +134,6 @@ La KMA advirtió de inundaciones en zonas bajas por la obstrucción de desagües
 ## Citar esta página
 
 Mimirwiki. "Precipitación invernal en Corea del Sur." Versión 140e466e, 2026-12-04. https://mimirwiki.com/es/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-winter-rainfall](https://mimirwiki.com/es/wiki/korea-winter-rainfall)

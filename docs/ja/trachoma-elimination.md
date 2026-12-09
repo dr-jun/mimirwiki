@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trachoma-elimination
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/trachoma-elimination](https://mimirwiki.com/ja/wiki/trachoma-elimination)
+
 # 公衆衛生上の問題としてのトラコーマ制圧
 
 > トラコーマは感染症による失明の世界最大の原因であり、約190万人に視覚障害や失明をもたらし、2026年3月時点で流行地域の9,200万人が感染リスクにさらされている。2026年12月2日、WHOはナミビアにおける公衆衛生上の問題としてのトラコーマ制圧を認証した。ナミビアはWHOアフリカ地域で12番目、世界全体で35番目の認証国となった（2026年9月の東ティモールに続く成果）。制圧の認証は根絶を意味するものではなく、各国は通常のサーベイランスと睫毛乱生（さかさまつげ）のケアを継続する。
@@ -126,3 +128,6 @@ SAFEとは、進行したまぶたの瘢痕（睫毛乱生）を治療する手�
 ## このページを引用する
 
 Mimirwiki. "公衆衛生上の問題としてのトラコーマ制圧." 版 bf6fc876, 2026-12-02. https://mimirwiki.com/ja/wiki/trachoma-elimination
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/trachoma-elimination](https://mimirwiki.com/ja/wiki/trachoma-elimination)

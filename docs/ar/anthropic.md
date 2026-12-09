@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/anthropic
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/anthropic](https://mimirwiki.com/ar/wiki/anthropic)
+
 # أنثروبيك
 
 > أنثروبيك شركة ذات منفعة عامة مسجلة في ديلاوير ومدرجة في ناسداك بالرمز ANT، وتطوّر عائلة نماذج كلود وفق سياسة التوسّع المسؤول. بعد طرحها العام الأولي في نوفمبر 2026 وإرجاء التدريب المسبق ستة أسابيع، أعلنت الشركة وAWS في 2 ديسمبر 2026 إتاحة تشغيل كلود لأغراض الاستدلال داخل مراكز بيانات العملاء عبر AWS AI Factories. وفي 4 ديسمبر، نشر كبير المسؤولين العلميين جاريد كابلان اتجاه خسارة التدريب المسبق، واقترح الجمع بين مقاييس الخسارة واختبارات القدرات والتقييمات المستقلة لضبط وتيرة تطوير النماذج الرائدة.
@@ -179,3 +181,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أنثروبيك." الإصدار 176d9585, 2026-12-05. https://mimirwiki.com/ar/wiki/anthropic
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/anthropic](https://mimirwiki.com/ar/wiki/anthropic)

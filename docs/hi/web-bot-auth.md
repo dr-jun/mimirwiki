@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/web-bot-auth
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/web-bot-auth](https://mimirwiki.com/hi/wiki/web-bot-auth)
+
 # Web Bot Auth
 
 > Web Bot Auth स्वचालित HTTP क्लाइंटों, जैसे क्रॉलर और एआई एजेंटों, के लिए RFC 9421 पर आधारित क्रिप्टोग्राफ़िक प्रमाणीकरण प्रोटोकॉल है। क्लाइंट निजी कुंजी से अनुरोधों पर हस्ताक्षर करते हैं और सार्वजनिक कुंजियाँ JWKS डायरेक्टरी में प्रकाशित करते हैं, जो आम तौर पर /.well-known/http-message-signatures-directory पर होती है। सर्वर इन कुंजियों से क्लाइंट की पहचान सत्यापित करते हैं। IETF का webbotauth कार्य समूह इसका विनिर्देश विकसित कर रहा है।
@@ -181,3 +183,6 @@ draft-ietf-webbotauth-httpsig-protocol-01 में सत्यापित Sig
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Web Bot Auth." संस्करण c927b472, 2026-11-23. https://mimirwiki.com/hi/wiki/web-bot-auth
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/web-bot-auth](https://mimirwiki.com/hi/wiki/web-bot-auth)

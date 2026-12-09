@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/dignity-act](https://mimirwiki.com/pt/wiki/dignity-act)
+
 # Lei Dignity (H.R. 4393)
 
 > A Lei Dignity (H.R. 4393) é um projeto de lei bipartidário de imigração apresentado na Câmara dos Representantes dos EUA, no 119º Congresso, pelas deputadas María Elvira Salazar e Veronica Escobar. Ele propõe combinar a fiscalização de fronteira e o E-Verify obrigatório com um Programa Dignity renovável de sete anos para imigrantes indocumentados que se qualifiquem. Em novembro de 2026, chegou a 56 coautores no Congresso, mas continua sendo um projeto de lei e não uma lei promulgada.
@@ -116,3 +118,6 @@ O projeto tem a liderança conjunta da deputada republicana María Elvira Salaza
 ## Citar esta página
 
 Mimirwiki. "Lei Dignity (H.R. 4393)." Versão 7767e992, 2026-11-28. https://mimirwiki.com/pt/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/dignity-act](https://mimirwiki.com/pt/wiki/dignity-act)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/postpartum-depression
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/postpartum-depression](https://mimirwiki.com/hi/wiki/postpartum-depression)
+
 # प्रसवोत्तर अवसाद
 
 > बेबी ब्लूज़ प्रसव के कुछ दिनों के भीतर कई माता-पिता को प्रभावित करते हैं और आम तौर पर 2 सप्ताह में ठीक हो जाते हैं। प्रसवोत्तर अवसाद में लक्षण अधिक गंभीर होते हैं या अधिक समय तक रहते हैं और रोज़मर्रा के काम तथा शिशु की देखभाल में बाधा डालते हैं। दक्षिण कोरिया, अमेरिका और यूनाइटेड किंगडम की सार्वजनिक स्वास्थ्य संस्थाएँ एडिनबरा प्रसवोत्तर अवसाद मापनी (EPDS) जैसे जांच उपकरणों, मनोचिकित्सा, दवाओं के विकल्पों और सार्वजनिक परामर्श सेवाओं तक पहुँच के लिए रेफ़रल की जानकारी देती हैं।
@@ -120,3 +122,6 @@ KDCA, NCMH, ACOG और NHS सहित स्वास्थ्य संस�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "प्रसवोत्तर अवसाद." संस्करण 8c06afdd, 2026-11-29. https://mimirwiki.com/hi/wiki/postpartum-depression
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/postpartum-depression](https://mimirwiki.com/hi/wiki/postpartum-depression)

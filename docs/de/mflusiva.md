@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/mflusiva](https://mimirwiki.com/de/wiki/mflusiva)
+
 # MFLUSIVA
 
 > MFLUSIVA (mRNA-1010) ist ein saisonaler mRNA-Influenzaimpfstoff von ModernaTX, Inc., den die US-amerikanische FDA am 5. August 2026 für Erwachsene ab 50 Jahren zuließ. Eine intramuskuläre Einzeldosis von 0,38 ml enthält 37,5 Mikrogramm mRNA, die für drei Influenza-Hämagglutinin-Glykoproteine kodiert. Für Erwachsene ab 65 Jahren erfolgte die beschleunigte Zulassung auf Grundlage von Immunantworten und setzt eine Bestätigungsstudie voraus.
@@ -125,3 +127,6 @@ In klinischen Studien wurden am häufigsten Schmerzen an der Injektionsstelle, M
 ## Diese Seite zitieren
 
 Mimirwiki. "MFLUSIVA." Version 308793b2, 2026-12-07. https://mimirwiki.com/de/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/mflusiva](https://mimirwiki.com/de/wiki/mflusiva)

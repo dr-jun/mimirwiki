@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-consumer-price-index](https://mimirwiki.com/ko/wiki/korea-consumer-price-index)
+
 # 한국 소비자물가지수
 
 > 한국 소비자물가지수(CPI)는 국가데이터처가 매월 공표하는 공식 인플레이션 지표이다. 2026년 11월 발표치(120.40, 전월비 -0.3%, 전년 동월비 +2.7%, 근원물가 +2.9%)까지는 2020년=100 기준연도와 2022년 가중치를 적용했다. 2026년 12월 8일 국가통계위원회는 기준연도를 2025년으로 바꾸고 소프트웨어 구독료·전기차 충전료 등을 추가하며 주택임차료 조사를 임대차계약 신고자료로 전환하는 개편안을 공개했고, KOSIS 통계표는 12월 18일 전환될 예정이다.
@@ -144,3 +146,6 @@ KOSIS 공지에 따르면 2025년 기준 개편 결과 공표와 통계표 전�
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 소비자물가지수." 버전 77211ad7, 2026-12-08. https://mimirwiki.com/ko/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-consumer-price-index](https://mimirwiki.com/ko/wiki/korea-consumer-price-index)

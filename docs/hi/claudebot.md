@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claudebot
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/claudebot](https://mimirwiki.com/hi/wiki/claudebot)
+
 # ClaudeBot
 
 > ClaudeBot, Anthropic द्वारा संचालित प्रशिक्षण वेब क्रॉलर है, जो जेनरेटिव AI मॉडलों के लिए सार्वजनिक वेब सामग्री एकत्र करता है। Anthropic इसे खोज सूचीकरण के लिए Claude-SearchBot और उपयोगकर्ता-आरंभित अनुरोधों के लिए Claude-User से अलग करता है। साइट स्वामी robots.txt के माध्यम से ClaudeBot को अवरुद्ध या धीमा कर सकते हैं, और 30 अक्टूबर 2026 से Anthropic draft IETF aipref प्रशिक्षण प्राथमिकता संकेत को भी मान्यता देता है।
@@ -198,3 +200,6 @@ iFixit की उपयोग की शर्तें साइट साम�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ClaudeBot." संस्करण 1193fe88, 2026-11-25. https://mimirwiki.com/hi/wiki/claudebot
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/claudebot](https://mimirwiki.com/hi/wiki/claudebot)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/json-rpc
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/json-rpc](https://mimirwiki.com/ar/wiki/json-rpc)
+
 # JSON-RPC
 
 > JSON-RPC بروتوكول خفيف وعديم الحالة لاستدعاء الإجراءات عن بُعد (RPC)، يرمّز الطلبات والاستجابات والإشعارات والأخطاء والاستدعاءات المجمّعة بصيغة JSON. نشر فريق عمل JSON-RPC الإصدار 2.0 عام 2010 وحدّثه عام 2013. وهو مستقل عن وسيلة النقل، ويعمل عبر HTTP أو المقابس أو داخل عملية واحدة. يستخدمه بروتوكولا MCP وLSP وعملاء إيثريوم لتبادل الرسائل.
@@ -195,3 +197,6 @@ JSON-RPC بروتوكول خفيف وعديم الحالة لاستدعاء ال
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "JSON-RPC." الإصدار 09cb0712, 2026-11-23. https://mimirwiki.com/ar/wiki/json-rpc
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/json-rpc](https://mimirwiki.com/ar/wiki/json-rpc)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/flung-8b](https://mimirwiki.com/fr/wiki/flung-8b)
+
 # FLUNG 8B
 
 > FLUNG 8B est un modèle de langage à flux à poids ouverts, entraîné à partir de zéro par Black Forest Labs sur environ 1 000 milliards de jetons de texte provenant de sources ouvertes et publié le 3 décembre 2026 sous licence CC-BY-NC-4.0. En débruitant en parallèle les jetons de blocs de 128, il produit 2 à 4 jetons par passe avant, contre un seul pour les modèles autorégressifs, et jusqu’à 6,5 avec l’arrêt anticipé selon les essais du développeur.
@@ -117,3 +119,6 @@ Non. Black Forest Labs indique que FLUNG 8B a été entraîné à partir de zér
 ## Citer cette page
 
 Mimirwiki. "FLUNG 8B." Version 01b33376, 2026-12-08. https://mimirwiki.com/fr/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/flung-8b](https://mimirwiki.com/fr/wiki/flung-8b)

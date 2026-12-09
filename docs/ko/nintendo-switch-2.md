@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/nintendo-switch-2](https://mimirwiki.com/ko/wiki/nintendo-switch-2)
+
 # 닌텐도 스위치 2 (Nintendo Switch 2)
 
 > 닌텐도 스위치 2는 닌텐도의 휴대용·거치형 겸용 후속 게임기이다. 2026년 11월 6일 반기 실적 설명에서 반기 하드웨어 649만 대·소프트웨어 2,449만 대 판매를 보고했으며, 미국에서는 2026년 11월 22일부터 12월 5일까지 마리오 카트 월드 번들을 499.99달러에 판매하는 블랙프라이데이 행사를 진행했다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "닌텐도 스위치 2 (Nintendo Switch 2)." 버전 2bedff4a, 2026-11-27. https://mimirwiki.com/ko/wiki/nintendo-switch-2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/nintendo-switch-2](https://mimirwiki.com/ko/wiki/nintendo-switch-2)

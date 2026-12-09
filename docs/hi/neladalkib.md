@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/neladalkib
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/neladalkib](https://mimirwiki.com/hi/wiki/neladalkib)
+
 # नेलाडालकिब (Nelkarmi)
 
 > 17 नवंबर 2026 को U.S. Food and Drug Administration (FDA) ने Nelkarmi (neladalkib, NDA 220936) को वयस्क रोगियों में स्थानीय रूप से उन्नत या मेटास्टैटिक ALK-पॉज़िटिव नॉन-स्मॉल सेल लंग कैंसर (NSCLC) के उपचार हेतु त्वरित अनुमोदन (accelerated approval) प्रदान किया। अनुशंसित खुराक 150 mg मौखिक रूप से दिन में एक बार है। यह उन रोगियों के लिए है जिन्हें पूर्व में या तो alectinib से युक्त एक ALK TKI मिली हो, या दो या अधिक ALK TKI और प्लैटिनम-आधारित कीमोथेरेपी मिली हो। Phase 1/2 ALKOVE-1 ट्रायल (NCT05384626) के आधार पर, alectinib के बाद वाले समूह (N=67) में पुष्ट समग्र प्रतिक्रिया दर (ORR) 49% रही। जिस समूह में दो या अधिक पूर्व ALK TKI और प्लैटिनम कीमोथेरेपी दी गई थी (N=155), वहाँ ORR 32% रही (इंट्राक्रेनियल ORR 26%)। आधे से अधिक प्रतिक्रियाएँ >=12 महीने तक चलीं।
@@ -141,3 +143,6 @@ Nelkarmi (neladalkib / NVL-655) की खोज और विकास Nuvalent
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "नेलाडालकिब (Nelkarmi)." संस्करण cd7dec08, 2026-11-23. https://mimirwiki.com/hi/wiki/neladalkib
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/neladalkib](https://mimirwiki.com/hi/wiki/neladalkib)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/remy-cointreau](https://mimirwiki.com/ru/wiki/remy-cointreau)
+
 # Реми Кантро (Rémy Cointreau)
 
 > Реми Кантро (Rémy Cointreau) - парижская группа, портфель которой охватывает коньяк (Rémy Martin, LOUIS XIII), ликеры и крепкие спиртные напитки (Cointreau, Mount Gay, Bruichladdich). 25 ноября 2026 г. компания сообщила о продажах за H1 2026-27 в размере 510,9 млн евро (+4,4% в отчетных данных, +2,9% органически) и о текущей операционной прибыли в 126,7 млн евро (+16,6% в отчетных данных).
@@ -116,3 +118,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Реми Кантро (Rémy Cointreau)." Версия 8b269c15, 2026-11-26. https://mimirwiki.com/ru/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/remy-cointreau](https://mimirwiki.com/ru/wiki/remy-cointreau)

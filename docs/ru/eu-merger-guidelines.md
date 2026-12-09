@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-merger-guidelines](https://mimirwiki.com/ru/wiki/eu-merger-guidelines)
+
 # Руководящие принципы ЕС по оценке слияний
 
 > 7 декабря 2026 года Европейская комиссия завершила 20-месячный пересмотр и приняла единые руководящие принципы ЕС по оценке слияний (C(2026) 8802 final). Они заменяют руководящие принципы 2004 года по горизонтальным слияниям и 2008 года по негоризонтальным слияниям и применяются к сделкам, о которых Комиссию уведомляют с 1 января 2027 года. Во всех отраслях экономики новая методика уточняет, как Комиссия учитывает рыночную власть, преимущества масштаба, повышение эффективности, потенциальную конкуренцию и практику Суда Европейского союза.
@@ -113,3 +115,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Руководящие принципы ЕС по оценке слияний." Версия a15881f6, 2026-12-07. https://mimirwiki.com/ru/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-merger-guidelines](https://mimirwiki.com/ru/wiki/eu-merger-guidelines)

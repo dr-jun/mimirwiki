@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/analog-devices](https://mimirwiki.com/it/wiki/analog-devices)
+
 # Analog Devices
 
 > Analog Devices (ADI) ha riportato il 24 novembre 2026 ricavi record nel quarto trimestre dell'esercizio fiscale 2026 pari a 4,37 miliardi di dollari (+42% a/a) e ricavi dell'intero esercizio fiscale 2026 pari a 15,2 miliardi di dollari (+38%), trainati dalla domanda di Data Center e Industrial. Per il primo trimestre fiscale 2027 la società ha fornito una guidance di ricavi pari a 4,4 miliardi di dollari (+/- 150 milioni) e di utile per azione rettificato pari a 3,82 dollari (+/- 0,20).
@@ -111,3 +113,6 @@ Nell'esercizio fiscale 2026 Analog Devices ha generato 6,2 miliardi di dollari d
 ## Cita questa pagina
 
 Mimirwiki. "Analog Devices." Versione ac641b78, 2026-11-26. https://mimirwiki.com/it/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/analog-devices](https://mimirwiki.com/it/wiki/analog-devices)

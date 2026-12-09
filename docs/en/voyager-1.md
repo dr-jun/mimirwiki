@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/voyager-1](https://mimirwiki.com/wiki/voyager-1)
+
 # Voyager 1
 
 > Voyager 1 is a NASA space probe launched in 1977 that explored Jupiter and Saturn and entered interstellar space in August 2012. On 2026-11-18 at 10:16:07 UTC, it became the first human-made object to reach one light-day from Earth (about 16.1 billion miles, or 25.9 billion kilometers), confirmed by NASA on 2026-11-19 via its carrier signal and trajectory calculations.
@@ -129,3 +131,6 @@ Voyager 1 is powered by radioisotope thermoelectric generators that convert heat
 ## Cite this page
 
 Mimirwiki. "Voyager 1." Version 7d4756e1, 2026-11-25. https://mimirwiki.com/wiki/voyager-1
+---
+
+Canonical page: [https://mimirwiki.com/wiki/voyager-1](https://mimirwiki.com/wiki/voyager-1)

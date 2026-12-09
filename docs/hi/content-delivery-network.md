@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/content-delivery-network](https://mimirwiki.com/hi/wiki/content-delivery-network)
+
 # कंटेंट डिलीवरी नेटवर्क
 
 > कंटेंट डिलीवरी नेटवर्क (CDN) सर्वरों का एक वितरित समूह है, जो वेब सामग्री की प्रतियाँ अंतिम उपयोगकर्ताओं के निकट स्थानों पर संग्रहीत करता है। क्लाइंट और ओरिजिन सर्वरों के बीच एक प्रबंधित साझा HTTP कैश के रूप में कार्य करते हुए, CDN विलंबता घटाता है, ओरिजिन सर्वर पर भार कम करता है और उपलब्धता बढ़ाता है। संबंधित IETF दस्तावेज़ HTTP कैशिंग, लक्षित कैश हेडर, एनीकास्ट सेवा वितरण और CDN इंटरकनेक्शन को कवर करते हैं।
@@ -192,3 +194,6 @@ MDN Web Docs स्थिर संपत्तियों को स्वय�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कंटेंट डिलीवरी नेटवर्क." संस्करण facced09, 2026-11-25. https://mimirwiki.com/hi/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/content-delivery-network](https://mimirwiki.com/hi/wiki/content-delivery-network)

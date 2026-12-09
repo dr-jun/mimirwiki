@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/asundexian
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/asundexian](https://mimirwiki.com/ko/wiki/asundexian)
+
 # 아순덱시안
 
 > 아순덱시안(asundexian, 상품명 Sunharbo)은 바이엘(Bayer)이 이차 허혈성 뇌졸중 예방을 위해 개발한 경구용 저분자 활성화 제XI인자(제XIa인자, FXIa) 억제제이다. 2026년 11월 9일 미국 식품의약국(FDA)은 최근 경증~중등도 비심장색전성 허혈성 뇌졸중 또는 고위험 일과성 허혈 발작을 겪은 성인의 뇌졸중 위험을 낮추기 위해 항혈소판 요법과 병용하는 용도로 Sunharbo 50 mg 정제를 승인했다. 12,327명이 참여한 3상 OCEANIC-STROKE 임상시험에서 아순덱시안은 전체 주요 출혈 증가 없이 허혈성 뇌졸중 위험을 위약 대비 26% 낮추었다.
@@ -187,3 +189,6 @@ FDA 처방 정보에 명시된 금기 사항(contraindications)은 없으나, �
 ## 이 문서 인용하기
 
 Mimirwiki. "아순덱시안." 버전 85e7d8f1, 2026-11-23. https://mimirwiki.com/ko/wiki/asundexian
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/asundexian](https://mimirwiki.com/ko/wiki/asundexian)

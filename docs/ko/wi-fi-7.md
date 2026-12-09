@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wi-fi-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/wi-fi-7](https://mimirwiki.com/ko/wiki/wi-fi-7)
+
 # 와이파이 7 (Wi-Fi 7, IEEE 802.11be)
 
 > 와이파이 7(IEEE 802.11be)은 320MHz 채널 대역폭, 여러 주파수 대역 동시 활용(MLO), 강화된 보안을 갖춘 차세대 무선랜 규격이다. 2026년 11월 26일 과학기술정보통신부는 전국 시내·광역버스 3만 2,847대의 와이파이 7 고도화 완료를 발표하며 월 데이터 제공량을 330GB, 최저 보장속도를 100Mbps로 높였다.
@@ -122,3 +124,6 @@ IEEE 802.11be 기반 차세대 무선랜 규격으로, 최대 채널 대역폭�
 ## 이 문서 인용하기
 
 Mimirwiki. "와이파이 7 (Wi-Fi 7, IEEE 802.11be)." 버전 a72f2809, 2026-11-27. https://mimirwiki.com/ko/wiki/wi-fi-7
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/wi-fi-7](https://mimirwiki.com/ko/wiki/wi-fi-7)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/model-context-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/model-context-protocol](https://mimirwiki.com/it/wiki/model-context-protocol)
+
 # Model Context Protocol
 
 > Il Model Context Protocol (MCP) è un protocollo aperto che consente alle applicazioni di IA di accedere a strumenti e fonti di dati esterni tramite un'interfaccia comune. Usa messaggi JSON-RPC 2.0 su stdio o Streamable HTTP. Anthropic lo ha pubblicato il 25 novembre 2024 e da dicembre 2025 il progetto è ospitato dalla Agentic AI Foundation della Linux Foundation. La versione corrente è la 2026-07-28.
@@ -181,3 +183,6 @@ Al 21 novembre 2026, il progetto elenca SDK ufficiali per TypeScript, Python, C#
 ## Cita questa pagina
 
 Mimirwiki. "Model Context Protocol." Versione 80c81759, 2026-11-21. https://mimirwiki.com/it/wiki/model-context-protocol
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/model-context-protocol](https://mimirwiki.com/it/wiki/model-context-protocol)

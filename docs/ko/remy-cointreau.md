@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/remy-cointreau](https://mimirwiki.com/ko/wiki/remy-cointreau)
+
 # 레미 쿠앵트로 (Rémy Cointreau)
 
 > 레미 쿠앵트로는 코냑(레미 마르탱, 루이 13세)과 리큐르·증류주(쿠앵트로, 마운트 게이, 브룩라디 등)를 생산하는 프랑스 파리 본사의 주류 기업이다. 2026년 11월 25일 공개한 2026-27 회계연도 상반기 매출은 5억 1,090만 유로(공시 +4.4%, 유기적 +2.9%), 경상영업이익은 1억 2,670만 유로(공시 +16.6%)였다.
@@ -116,3 +118,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "레미 쿠앵트로 (Rémy Cointreau)." 버전 c558faad, 2026-11-26. https://mimirwiki.com/ko/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/remy-cointreau](https://mimirwiki.com/ko/wiki/remy-cointreau)

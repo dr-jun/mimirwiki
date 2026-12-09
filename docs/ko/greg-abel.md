@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/greg-abel](https://mimirwiki.com/ko/wiki/greg-abel)
+
 # 그레그 에이블 (Greg Abel)
 
 > 그레그 에이블(Greg Abel)은 2026년 1월 1일 워런 버핏의 뒤를 이어 버크셔 해서웨이(Berkshire Hathaway) 최고경영자(CEO)에 취임한 경영자이다. 버크셔 해서웨이 에너지 CEO와 그룹 비보험 부문 부회장을 거쳐 주요 자본 배분과 경영을 총괄하며, 2026년 9월 이후 하워드 버핏 비상임 이사회 의장과 역할을 분담하고 있다.
@@ -134,3 +136,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "그레그 에이블 (Greg Abel)." 버전 ee4d3301, 2026-12-03. https://mimirwiki.com/ko/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/greg-abel](https://mimirwiki.com/ko/wiki/greg-abel)

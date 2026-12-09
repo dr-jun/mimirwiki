@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mflusiva](https://mimirwiki.com/ar/wiki/mflusiva)
+
 # MFLUSIVA
 
 > MFLUSIVA (mRNA-1010) لقاح موسمي للإنفلونزا بتقنية الرنا المرسال من شركة ModernaTX, Inc.، اعتمدته إدارة الغذاء والدواء الأمريكية في 5 أغسطس 2026 للبالغين بعمر 50 عامًا فأكثر. تحتوي الجرعة العضلية الواحدة، وحجمها 0.38 مل، على 37.5 ميكروغرامًا من الرنا المرسال الذي يشفّر ثلاثة بروتينات سكرية من نوع الهيماجلوتينين لفيروسات الإنفلونزا. يستند الاعتماد المعجّل لمن تبلغ أعمارهم 65 عامًا فأكثر إلى الاستجابات المناعية، ويشترط إجراء دراسة تأكيدية.
@@ -125,3 +127,6 @@ MFLUSIVA (الاسم الرسمي: لقاح الإنفلونزا بتقنية ا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "MFLUSIVA." الإصدار 3c891e53, 2026-12-07. https://mimirwiki.com/ar/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mflusiva](https://mimirwiki.com/ar/wiki/mflusiva)

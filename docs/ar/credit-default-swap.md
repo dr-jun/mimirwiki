@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/credit-default-swap](https://mimirwiki.com/ar/wiki/credit-default-swap)
+
 # مبادلة مخاطر التخلف عن السداد (CDS)
 
 > يدفع مشتري الحماية في مبادلة مخاطر التخلف عن السداد (CDS) أقساطًا دورية تُسعَّر على هيئة هامش، مقابل تسوية العقد إذا تعرض المقترض المرجعي لحدث ائتماني محدد، مثل التخلف عن السداد أو إعادة هيكلة الدين. وتتابع الجمعية الدولية للمبادلات والمشتقات (ISDA) وبنك التسويات الدولية (BIS) ومستودع معلومات الصفقات التابع لمؤسسة DTCC بيانات السوق وخدمات دورة حياة العقود. ويشير اتساع الهامش إلى ارتفاع المخاطر الائتمانية المتصورة، كما في تقرير رويترز في 4 ديسمبر 2026 عن مبادلات أوراكل لأجل خمس سنوات. ويتأثر الهامش أيضًا بالسيولة وافتراضات الاسترداد، لذا فهو ليس مقياسًا مباشرًا لاحتمال التخلف عن السداد.
@@ -117,3 +119,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مبادلة مخاطر التخلف عن السداد (CDS)." الإصدار 15a23838, 2026-12-05. https://mimirwiki.com/ar/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/credit-default-swap](https://mimirwiki.com/ar/wiki/credit-default-swap)

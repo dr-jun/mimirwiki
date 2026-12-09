@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/credit-default-swap](https://mimirwiki.com/es/wiki/credit-default-swap)
+
 # Permuta de incumplimiento crediticio (CDS)
 
 > En una permuta de incumplimiento crediticio (CDS), el comprador paga primas periódicas, cotizadas como diferencial, y el vendedor liquida el contrato si el prestatario de referencia incurre en un evento de crédito definido, como un incumplimiento o una reestructuración. ISDA, el BPI y el Trade Information Warehouse de DTCC realizan el seguimiento de los datos del mercado y del ciclo de vida de los contratos. Un diferencial más amplio indica un mayor riesgo crediticio percibido, como en el caso del CDS a cinco años de Oracle del que informó Reuters el 4 de diciembre de 2026. El diferencial también refleja la liquidez y los supuestos sobre la tasa de recuperación, por lo que no equivale a una probabilidad directa de incumplimiento.
@@ -117,3 +119,6 @@ Los CDS se negocian en mercados extrabursátiles. Por eso, las cifras publicadas
 ## Citar esta página
 
 Mimirwiki. "Permuta de incumplimiento crediticio (CDS)." Versión 20635b59, 2026-12-05. https://mimirwiki.com/es/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/credit-default-swap](https://mimirwiki.com/es/wiki/credit-default-swap)

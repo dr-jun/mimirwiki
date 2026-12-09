@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ko/wiki/respiratory-syncytial-virus)
+
 # 호흡기세포융합바이러스 (Respiratory Syncytial Virus, RSV)
 
 > 호흡기세포융합바이러스(RSV)는 영유아·고령층·기저질환자에서 중증 호흡기 질환 위험이 큰 계절성 호흡기 바이러스이다. 유럽질병예방통제센터(ECDC)는 2026년 11월 27일 47주차 주간 보고서에서 EU·유럽경제지역의 RSV 활동이 아직 매우 낮은 수준이나 증가 추세에 들어섰다고 발표했다.
@@ -122,3 +124,6 @@ WHO에 따르면 생후 6개월 미만 영아를 포함한 영유아, 65세 이�
 ## 이 문서 인용하기
 
 Mimirwiki. "호흡기세포융합바이러스 (Respiratory Syncytial Virus, RSV)." 버전 f54b35a2, 2026-11-27. https://mimirwiki.com/ko/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ko/wiki/respiratory-syncytial-virus)

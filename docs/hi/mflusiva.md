@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mflusiva](https://mimirwiki.com/hi/wiki/mflusiva)
+
 # MFLUSIVA
 
 > MFLUSIVA (mRNA-1010) ModernaTX, Inc. का मौसमी इन्फ्लूएंजा mRNA टीका है, जिसे अमेरिकी FDA ने 5 अगस्त 2026 को 50 वर्ष और उससे अधिक आयु के वयस्कों के लिए अनुमोदित किया। मांसपेशी में दी जाने वाली इसकी एकल 0.38 mL खुराक में 37.5 माइक्रोग्राम mRNA होता है, जो इन्फ्लूएंजा के तीन हीमएग्लूटिनिन ग्लाइकोप्रोटीन को कूटबद्ध करता है। 65 वर्ष और उससे अधिक आयु के वयस्कों के लिए त्वरित अनुमोदन प्रतिरक्षा प्रतिक्रियाओं के आधार पर दिया गया है और इसके लिए एक पुष्टिकरण अध्ययन आवश्यक है।
@@ -125,3 +127,6 @@ FDA की MFLUSIVA संबंधी औषधि-निर्देश जा
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "MFLUSIVA." संस्करण 6338b853, 2026-12-07. https://mimirwiki.com/hi/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mflusiva](https://mimirwiki.com/hi/wiki/mflusiva)

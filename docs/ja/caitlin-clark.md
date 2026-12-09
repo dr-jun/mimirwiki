@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/caitlin-clark
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/caitlin-clark](https://mimirwiki.com/ja/wiki/caitlin-clark)
+
 # ケイトリン・クラーク
 
 > ケイトリン・クラークは、WNBAのインディアナ・フィーバーに所属する米国のガード。アイオワ大学の主力選手として、2024年2月にNCAA女子バスケットボールの通算得点記録を更新した。2026年のWNBAレギュラーシーズンでは40試合で平均22.3得点、8.3アシストを記録し、オールWNBAファーストチームに選ばれた。
@@ -118,3 +120,6 @@ WNBAのインディアナ・フィーバーに所属し、背番号22のガー�
 ## このページを引用する
 
 Mimirwiki. "ケイトリン・クラーク." 版 69834b3c, 2026-12-03. https://mimirwiki.com/ja/wiki/caitlin-clark
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/caitlin-clark](https://mimirwiki.com/ja/wiki/caitlin-clark)

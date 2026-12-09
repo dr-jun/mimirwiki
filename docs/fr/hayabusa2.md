@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/hayabusa2](https://mimirwiki.com/fr/wiki/hayabusa2)
+
 # Hayabusa2
 
 > Hayabusa2 est un vaisseau spatial japonais d'exploration d'astéroïdes exploité par la JAXA. Il a renvoyé des échantillons de l'astéroïde Ryugu sur Terre en décembre 2020, puis est entré dans une mission étendue. Après un survol record à environ 400 mètres de l'astéroïde Torifune en juillet 2026, la dégradation de ses moteurs ioniques a conduit la JAXA, le 17 novembre 2026, à remplacer sa cible de rendez-vous de 2031, 1998 KY26, par un survol de l'astéroïde 2015 BM510 en avril 2028.
@@ -128,3 +130,6 @@ Le 5 juillet 2026, Hayabusa2 est passé à environ 400 mètres de la surface de 
 ## Citer cette page
 
 Mimirwiki. "Hayabusa2." Version 678fa1de, 2026-11-27. https://mimirwiki.com/fr/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/hayabusa2](https://mimirwiki.com/fr/wiki/hayabusa2)

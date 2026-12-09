@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nginx
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/nginx](https://mimirwiki.com/ja/wiki/nginx)
+
 # nginx
 
 > 2026年11月23日現在、オープンソース版の最新リリースブランチはnginx 1.31.10（メインライン版、2026年11月23日リリース）およびnginx 1.30.8（安定版）であり、CVE-2026-132779（TLS 1.3でssl_early_dataディレクティブを使用した場合にクライアントが過剰なCPU使用率を引き起こす可能性がある中程度の脆弱性）が修正されている。これらに先立ち、2026年11月18日にリリースされたnginx 1.31.9（メインライン版）および1.30.7（安定版）では、CVSS v4.0スコア9.2（緊急）/ CVSS v3.1スコア8.1（重要）の2件の未認証HTTP/2リモートコード実行脆弱性であるCVE-2026-123007（nginx 1.9.5で導入され10年間潜在していたHTTP/2のsend_window整数アンダーフローおよびヒープバッファオーバーフロー）とCVE-2026-123633（HTTP/2アップストリームプロキシにおけるworker_connections解放後使用）をはじめとする計10件のセキュリティ脆弱性（安定版1.30.7では9件が対象）が修正された。
@@ -142,3 +144,6 @@ nginxのメインラインブランチ（1.31.xなどの奇数マイナーバー
 ## このページを引用する
 
 Mimirwiki. "nginx." 版 790ed871, 2026-11-23. https://mimirwiki.com/ja/wiki/nginx
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/nginx](https://mimirwiki.com/ja/wiki/nginx)

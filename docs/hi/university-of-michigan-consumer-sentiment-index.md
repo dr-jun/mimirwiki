@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/hi/wiki/university-of-michigan-consumer-sentiment-index)
+
 # मिशिगन विश्वविद्यालय का उपभोक्ता धारणा सूचकांक
 
 > मिशिगन विश्वविद्यालय का उपभोक्ता धारणा सूचकांक (ICS) अमेरिकी उपभोक्ताओं के दृष्टिकोण का मासिक, सर्वेक्षण-आधारित माप है। इसे विश्वविद्यालय का सर्वेक्षण अनुसंधान केंद्र प्रकाशित करता है, जो 1946 से उपभोक्ता रुझानों पर नज़र रख रहा है। हर महीने समग्र धारणा, वर्तमान आर्थिक परिस्थितियों, उपभोक्ता अपेक्षा सूचकांक और मुद्रास्फीति की अपेक्षाओं के प्रारंभिक और अंतिम आँकड़े जारी होते हैं। 4 दिसंबर 2026 को जारी एक विशेष चार्ट में दिसंबर की उपभोक्ता धारणा में सुधार दिखा, हालांकि उसका स्तर जनवरी और फ़रवरी 2026 से नीचे रहा।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मिशिगन विश्वविद्यालय का उपभोक्ता धारणा सूचकांक." संस्करण d9dff2ae, 2026-12-05. https://mimirwiki.com/hi/wiki/university-of-michigan-consumer-sentiment-index
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/hi/wiki/university-of-michigan-consumer-sentiment-index)

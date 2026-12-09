@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/interoperable-context
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/interoperable-context](https://mimirwiki.com/ja/wiki/interoperable-context)
+
 # 相互運用可能なコンテキスト（Interoperable Context）
 
 > Interoperable Contextは、知識ベース、指示、スキル、文書を異なるAIエージェント間で共有できるようにする考え方であり、OpenAI、Notion、Microsoft、NVIDIAが2026年12月7日に発表した業界イニシアチブでもある。MCP、AGENTS.md、Agent Skills、Agent Pluginsを基盤とし、会話履歴、個人のメモリ、独自のシステム情報は非公開のままにできるとしている。
@@ -118,3 +120,6 @@ Agent2Agent（A2A）は別個のオープン標準であり、静的な共有コ
 ## このページを引用する
 
 Mimirwiki. "相互運用可能なコンテキスト（Interoperable Context）." 版 e6d294cd, 2026-12-08. https://mimirwiki.com/ja/wiki/interoperable-context
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/interoperable-context](https://mimirwiki.com/ja/wiki/interoperable-context)

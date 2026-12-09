@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/escapade](https://mimirwiki.com/pt/wiki/escapade)
+
 # ESCAPADE
 
 > A ESCAPADE é uma missão de duas espaçonaves da NASA e da UC Berkeley (Blue e Gold) que estuda como o vento solar remove a atmosfera de Marte. Lançados em 2025-11-13 a bordo do New Glenn, da Blue Origin, os orbitadores construídos pela Rocket Lab concluíram sobrevoos terrestres com propulsão em 2026-11-07 e 2026-11-09. A NASA divulgou imagens de despedida da Terra em 2026-11-23, antes da chegada a Marte prevista para setembro de 2027.
@@ -132,3 +134,6 @@ Não. Em 2026-11-24, as duas espaçonaves estão em um cruzeiro de 10 meses rumo
 ## Citar esta página
 
 Mimirwiki. "ESCAPADE." Versão 6f0a9145, 2026-11-24. https://mimirwiki.com/pt/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/escapade](https://mimirwiki.com/pt/wiki/escapade)

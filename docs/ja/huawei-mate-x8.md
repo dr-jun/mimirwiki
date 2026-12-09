@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/huawei-mate-x8
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/huawei-mate-x8](https://mimirwiki.com/ja/wiki/huawei-mate-x8)
+
 # HUAWEI Mate X8
 
 > HUAWEI Mate X8は、ファーウェイが2026年11月24日に中国で発表したブック型の折りたたみスマートフォンです。8.2インチの内側OLEDディスプレイ、6.54インチのカバーディスプレイ、Kirin 9050 Proプロセッサ、HarmonyOS 7.0、6,200 mAhのバッテリーを備えます。中国での発売価格は12,999人民元（CNY）からで、一般販売は2026年12月4日に始まります。
@@ -133,3 +135,6 @@ HUAWEI Mate X8は、8.2インチの折りたたみ式内側OLEDディスプレ�
 ## このページを引用する
 
 Mimirwiki. "HUAWEI Mate X8." 版 d0a0f505, 2026-11-26. https://mimirwiki.com/ja/wiki/huawei-mate-x8
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/huawei-mate-x8](https://mimirwiki.com/ja/wiki/huawei-mate-x8)

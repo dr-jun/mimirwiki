@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/oecd-economic-outlook](https://mimirwiki.com/wiki/oecd-economic-outlook)
+
 # OECD Economic Outlook
 
 > The OECD Economic Outlook is a twice-yearly OECD report presenting macroeconomic projections for the world, OECD member states, and G20 economies. In Volume 2026, Issue 2 (No. 120) released on December 4, 2026, the OECD projected global growth of 3.2% in 2026 and 3.3% in 2027, while raising South Korea's growth outlook to 3.8% in 2026 and 3.1% in 2027.
@@ -131,3 +133,6 @@ The OECD recommended strengthening fiscal discipline around the Future Response 
 ## Cite this page
 
 Mimirwiki. "OECD Economic Outlook." Version 8616b886, 2026-12-04. https://mimirwiki.com/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/wiki/oecd-economic-outlook](https://mimirwiki.com/wiki/oecd-economic-outlook)

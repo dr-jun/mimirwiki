@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepseek
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/deepseek](https://mimirwiki.com/ko/wiki/deepseek)
+
 # 딥시크 (DeepSeek)
 
 > 2026년 11월 기준 딥시크 API에는 컨텍스트 길이 1M, 최대 출력 384K인 두 모델 deepseek-flash(DeepSeek-V4.1-Flash-1017)와 deepseek-v4-pro(DeepSeek-V4-Pro-0813)가 있다. 비피크 요금은 피크 요금의 절반이며, Search, Fetch, OCR, 음성 API를 따로 제공한다. 2026년 11월 18일 12시(베이징 시간)부터 모델 호출 중에 실행되는 서버 측 검색과 웹 가져오기 도구 호출에는 요금을 받지 않는다. 이전 모델로는 DeepSeek-V3(전체 671B, 활성 37B 파라미터)와 추론 모델 DeepSeek-R1이 있다.
@@ -142,3 +144,6 @@ DeepSeek-V3(총 671B, 활성 37B 파라미터)는 KV 캐시 메모리를 대폭 
 ## 이 문서 인용하기
 
 Mimirwiki. "딥시크 (DeepSeek)." 버전 722ff314, 2026-11-25. https://mimirwiki.com/ko/wiki/deepseek
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/deepseek](https://mimirwiki.com/ko/wiki/deepseek)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/zh/wiki/fcc-broadcast-license-renewal)
+
 # FCC广播电台和电视台许可证续期
 
 > FCC广播电台和电视台许可证续期是《美国法典》第47编第307条和第309(k)条规定的程序，续期最长八年。电台或电视台如符合公共利益要求，且没有严重违法行为或反复违规情形，FCC必须批准续期。2026年11月25日，一名联邦法官发布初步禁令，禁止FCC继续审查ABC旗下八家电视台的提前续期申请。
@@ -123,3 +125,6 @@ FCC媒体局在第DA 26-541号公告中援引《美国联邦法规汇编》第47
 ## 引用本页
 
 Mimirwiki. "FCC广播电台和电视台许可证续期." 版本 11896c3b, 2026-12-03. https://mimirwiki.com/zh/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/zh/wiki/fcc-broadcast-license-renewal)

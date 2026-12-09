@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/adobe-digital-insights](https://mimirwiki.com/fr/wiki/adobe-digital-insights)
+
 # Adobe Digital Insights
 
 > Alimenté par Adobe Analytics, qui couvre plus de 1 000 milliards de visites sur des sites de commerce de détail américains, 100 millions de SKU et 18 catégories de produits, Adobe Digital Insights suit séparément les dépenses directes des consommateurs américains en ligne et l'inflation en ligne, distinctes des ventes en magasin physique. En septembre 2026, Adobe a prévu 275,1 milliards de dollars de dépenses en ligne américaines pour les fêtes, du 1er novembre au 31 décembre 2026 (+6,7 % sur un an), dont 47,5 milliards de dollars pendant la Cyber Week, après 257,8 milliards de dollars enregistrés pendant la saison des fêtes 2025.
@@ -123,3 +125,6 @@ Adobe a rapporté 257,8 milliards de dollars de dépenses totales en ligne aux �
 ## Citer cette page
 
 Mimirwiki. "Adobe Digital Insights." Version 74e3d8f0, 2026-11-29. https://mimirwiki.com/fr/wiki/adobe-digital-insights
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/adobe-digital-insights](https://mimirwiki.com/fr/wiki/adobe-digital-insights)

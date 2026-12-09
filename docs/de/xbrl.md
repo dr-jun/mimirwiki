@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xbrl
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/xbrl](https://mimirwiki.com/de/wiki/xbrl)
+
 # XBRL (Extensible Business Reporting Language)
 
 > XBRL ist ein offener Standard für die digitale Berichterstattung. Er zeichnet Finanz- und Geschäftsangaben so aus, dass Software die gemeldeten Zahlen automatisch auslesen, validieren und vergleichen kann. Eine Taxonomie definiert Berichtsbegriffe und ihre Beziehungen. Ein Instanzdokument ordnet diesen Begriffen Werte, Berichtszeiträume und Einheiten zu. Inline XBRL (iXBRL) bettet die Kennzeichnungen direkt in HTML- oder XHTML-Dokumente ein und ist unter anderem nach den Vorschriften der US-Börsenaufsicht SEC und dem europäischen ESEF-Regelwerk vorgeschrieben.
@@ -121,3 +123,6 @@ Nein. XBRL standardisiert die Datenstruktur. Die Genauigkeit der Auszeichnung un
 ## Diese Seite zitieren
 
 Mimirwiki. "XBRL (Extensible Business Reporting Language)." Version 785b2eda, 2026-12-04. https://mimirwiki.com/de/wiki/xbrl
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/xbrl](https://mimirwiki.com/de/wiki/xbrl)

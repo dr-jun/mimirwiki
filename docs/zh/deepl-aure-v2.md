@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/deepl-aure-v2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/deepl-aure-v2](https://mimirwiki.com/zh/wiki/deepl-aure-v2)
+
 # DeepL Aure v2
 
 > Aure v2 用单一模型直接进行语音到语音翻译，取代传统的语音转写、文本翻译和语音合成三个阶段。该模型通过强化学习判断何时已有足够的上下文来开始输出译文。Aure v2 于 2026 年 11 月 26 日发布，首发支持英语、德语、法语、西班牙语、日语和韩语，并在 DeepL Voice 在线会议版、面对面交谈版和语音 API 中自动启用。
@@ -115,3 +117,6 @@ DeepL Voice 在线会议版（Microsoft Teams、Zoom、Google Meet）、DeepL Vo
 ## 引用本页
 
 Mimirwiki. "DeepL Aure v2." 版本 0d05a356, 2026-11-30. https://mimirwiki.com/zh/wiki/deepl-aure-v2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/deepl-aure-v2](https://mimirwiki.com/zh/wiki/deepl-aure-v2)

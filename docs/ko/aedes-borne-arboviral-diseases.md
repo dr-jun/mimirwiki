@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aedes-borne-arboviral-diseases
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ko/wiki/aedes-borne-arboviral-diseases)
+
 # 숲모기 매개 바이러스 질환 (Aedes-borne Arboviral Diseases)
 
 > 숲모기 매개 바이러스 질환은 숲모기속 모기가 전파하는 뎅기열·치쿤구니야·지카바이러스 감염증을 아우른다. WHO는 2026년 12월 3일 세계 공중보건 위험도를 '중간'으로 평가했으며, 2026년 1~9월 전 세계에서 뎅기 약 250만 건(사망 1,503명)과 치쿤구니야 327,086건(사망 98명)이 신고되었다고 밝혔다.
@@ -129,3 +131,6 @@ WHO는 감염병 발생 소식(2026-DON631)에서 여러 권역의 지속적 유
 ## 이 문서 인용하기
 
 Mimirwiki. "숲모기 매개 바이러스 질환 (Aedes-borne Arboviral Diseases)." 버전 10b849fc, 2026-12-04. https://mimirwiki.com/ko/wiki/aedes-borne-arboviral-diseases
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/aedes-borne-arboviral-diseases](https://mimirwiki.com/ko/wiki/aedes-borne-arboviral-diseases)

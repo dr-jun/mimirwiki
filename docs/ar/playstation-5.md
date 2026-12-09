@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/playstation-5
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/playstation-5](https://mimirwiki.com/ar/wiki/playstation-5)
+
 # بلاي ستيشن 5 (PlayStation 5)
 
 > بلاي ستيشن 5 (PS5) هي منصة وحدة ألعاب الفيديو المنزلية التابعة لشركة سوني إنتراكتيف إنترتينمنت، وتتوفر في تكوينات Disc وDigital Edition وPS5 Pro. أما عروض الجمعة السوداء 2026 الرسمية التي بدأت في 16 نوفمبر فتركز على ألعاب PS5 ووحدات التحكم DualSense وملحقات الصوت واشتراكات بلاي ستيشن بلس، بينما تفيد متابعة تجار التجزئة المستقلين بعدم وجود خصومات رسمية على السعر الموصى به لأجهزة PS5 أو PS5 Pro الجديدة المستقلة.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "بلاي ستيشن 5 (PlayStation 5)." الإصدار b7406365, 2026-11-28. https://mimirwiki.com/ar/wiki/playstation-5
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/playstation-5](https://mimirwiki.com/ar/wiki/playstation-5)

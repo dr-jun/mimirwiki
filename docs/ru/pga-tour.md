@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pga-tour
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/pga-tour](https://mimirwiki.com/ru/wiki/pga-tour)
+
 # PGA TOUR
 
 > PGA TOUR является главным организатором профессиональных мужских турниров по гольфу в США. Право играть в следующем сезоне определяется итоговыми таблицами FedExCup, которые завершаются FedExCup Fall на турнире The RSM Classic. По Программе возвращения участников, объявленной в январе 2026 года, итоговое место возвращающегося игрока, включая результат Брукса Кёпки в 2026 году, не лишает других участников их статуса на 2027 год.
@@ -118,3 +120,6 @@ PGA TOUR является главным организатором мужски
 ## Цитировать эту страницу
 
 Mimirwiki. "PGA TOUR." Версия 21b541ef, 2026-11-27. https://mimirwiki.com/ru/wiki/pga-tour
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/pga-tour](https://mimirwiki.com/ru/wiki/pga-tour)

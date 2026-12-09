@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/linux-foundation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/linux-foundation](https://mimirwiki.com/hi/wiki/linux-foundation)
+
 # लिनक्स फ़ाउंडेशन
 
 > लिनक्स फ़ाउंडेशन एक गैर-लाभकारी प्रौद्योगिकी संघ है, जिसकी स्थापना 2007 में ओपन सोर्स डेवलपमेंट लैब्स (OSDL) और फ़्री स्टैंडर्ड्स ग्रुप (FSG) के विलय से हुई। यह ओपन सोर्स समुदायों को विक्रेता-निरपेक्ष होस्टिंग, कानूनी और संचालन संबंधी बुनियादी ढाँचा, प्रशिक्षण, प्रमाणन और आयोजन उपलब्ध कराता है। फ़ाउंडेशन संगठनात्मक संचालन में सहायता करता है, जबकि लिनक्स कर्नेल के पैच की तकनीकी समीक्षा और उनका विलय कर्नेल अनुरक्षकों की अपनी पदानुक्रमित व्यवस्था के तहत होता है।
@@ -122,3 +124,6 @@ ISO/IEC JTC 1/SC 22/WG14 को सौंपी गई 23 अप्रैल 200
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "लिनक्स फ़ाउंडेशन." संस्करण c42fe434, 2026-12-04. https://mimirwiki.com/hi/wiki/linux-foundation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/linux-foundation](https://mimirwiki.com/hi/wiki/linux-foundation)

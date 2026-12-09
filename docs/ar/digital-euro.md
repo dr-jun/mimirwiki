@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/digital-euro](https://mimirwiki.com/ar/wiki/digital-euro)
+
 # اليورو الرقمي
 
 > اليورو الرقمي عملة رقمية للبنك المركزي للتجزئة قيد الإعداد من قبل البنك المركزي الأوروبي والبنوك المركزية الوطنية في نظام اليورو، لتكمل النقد المادي في منطقة اليورو. وفي يوليو 2026 اختار البنك المركزي الأوروبي 36 مزودا لخدمات الدفع لتجربة تقنية مدتها 12 شهرا تبدأ في النصف الثاني من عام 2027، بينما يتوقف أي إصدار نهائي على التشريع الأوروبي.
@@ -127,3 +129,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اليورو الرقمي." الإصدار 96f687a2, 2026-11-27. https://mimirwiki.com/ar/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/digital-euro](https://mimirwiki.com/ar/wiki/digital-euro)

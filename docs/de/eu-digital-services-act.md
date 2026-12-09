@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-digital-services-act
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-digital-services-act](https://mimirwiki.com/de/wiki/eu-digital-services-act)
+
 # EU-Gesetz über digitale Dienste
 
 > Das EU-Gesetz über digitale Dienste (DSA) verpflichtet Online-Vermittlungsdienste und große Plattformen zu Transparenz, Berichterstattung und zum Umgang mit systemischen Risiken. Bei festgestellten Verstößen drohen Geldbußen von bis zu 6 % des weltweiten Jahresumsatzes. Am 3. Dezember 2026 stellte die Europäische Kommission vorläufig einen DSA-Verstoß von Meta im Zusammenhang mit betrügerischer Werbung auf Facebook und Instagram fest.
@@ -126,3 +128,6 @@ Stellt die Europäische Kommission einen Verstoß fest, kann sie eine Geldbuße 
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Gesetz über digitale Dienste." Version a41142fc, 2026-12-04. https://mimirwiki.com/de/wiki/eu-digital-services-act
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-digital-services-act](https://mimirwiki.com/de/wiki/eu-digital-services-act)

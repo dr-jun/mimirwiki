@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/salesforce](https://mimirwiki.com/pt/wiki/salesforce)
+
 # Salesforce
 
 > A Salesforce, Inc. (NYSE: CRM) é uma empresa americana de software em nuvem que oferece produtos de CRM, análise de dados, colaboração e agentes de IA, como Agentforce, Slack, Tableau e Informatica. Registrou receita de US$ 11,3 bilhões no segundo trimestre do ano fiscal de 2027, encerrado em 31 de julho de 2026. Em 30 de novembro de 2026, anunciou no AWS re:Invent novas integrações com a AWS para fluxos de trabalho de dados e IA.
@@ -123,3 +125,6 @@ Em 30 de novembro de 2026, tinham disponibilidade geral os plug-ins do Tableau e
 ## Citar esta página
 
 Mimirwiki. "Salesforce." Versão b8403c1a, 2026-11-30. https://mimirwiki.com/pt/wiki/salesforce
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/salesforce](https://mimirwiki.com/pt/wiki/salesforce)

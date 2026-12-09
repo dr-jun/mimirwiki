@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/title-ix
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/title-ix](https://mimirwiki.com/zh/wiki/title-ix)
+
 # 第九条 (Title IX)
 
 > 第九条 (20 U.S.C. section 1681) 是1972年美国联邦法律，禁止在接受联邦财政资助的教育项目或活动中发生性别歧视，依据 34 CFR Part 106 实施。尽管最高法院于1982年 (North Haven v. Bell 案) 裁定第九条在行政执法上涵盖就业歧视，但法院于2026年11月30日就 Crowther v. Board of Regents 案 (No. 25-183) 举行口头辩论，审理雇员是否拥有依据第九条提起私人诉讼的权利。
@@ -123,3 +125,6 @@ Crowther v. Board of Regents of the University System of Georgia 是一宗源自
 ## 引用本页
 
 Mimirwiki. "第九条 (Title IX)." 版本 43a3130a, 2026-12-01. https://mimirwiki.com/zh/wiki/title-ix
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/title-ix](https://mimirwiki.com/zh/wiki/title-ix)

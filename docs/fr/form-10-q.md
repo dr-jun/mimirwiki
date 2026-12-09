@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/form-10-q](https://mimirwiki.com/fr/wiki/form-10-q)
+
 # Formulaire 10-Q
 
 > En vertu du 17 CFR §249.308a, §240.13a-13 et §240.15d-13, les sociétés américaines assujetties déposent un formulaire 10-Q pour chacun des trois premiers trimestres de leur exercice. Aucun formulaire 10-Q distinct n’est exigé pour le quatrième trimestre. Le délai de dépôt est de 40 jours après la clôture du trimestre pour les grandes sociétés soumises au régime accéléré et les autres sociétés relevant de ce régime, et de 45 jours pour les autres entités inscrites. Les états financiers intermédiaires sont généralement non audités, mais le §210.10-01(d) du règlement S-X impose leur examen par un expert-comptable indépendant avant le dépôt.
@@ -123,3 +125,6 @@ Le formulaire 10-Q couvre un seul trimestre intermédiaire et contient des état
 ## Citer cette page
 
 Mimirwiki. "Formulaire 10-Q." Version 551e9b8e, 2026-12-04. https://mimirwiki.com/fr/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/form-10-q](https://mimirwiki.com/fr/wiki/form-10-q)

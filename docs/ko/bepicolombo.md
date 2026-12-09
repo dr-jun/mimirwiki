@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/bepicolombo](https://mimirwiki.com/ko/wiki/bepicolombo)
+
 # 베피콜롬보 (BepiColombo)
 
 > 베피콜롬보는 8년 비행 끝에 2026년 11월 21일(UTC) 수성 궤도에 진입한 ESA-JAXA 공동 탐사선이다. ESA의 MPO는 행성 본체를, JAXA의 미오(Mio)는 수성 자기권을 관측하며, 궤도 진입 중 조기 연소 종료가 있었으나 탐사선은 정상 상태이고 미오 분리 일정(2026-12-10 일본시간)도 유지된다.
@@ -110,3 +112,6 @@ JAXA ISAS는 2026년 11월 26일 발표에서 미오의 분리 일정을 기존 
 ## 이 문서 인용하기
 
 Mimirwiki. "베피콜롬보 (BepiColombo)." 버전 dfc5bb5e, 2026-11-26. https://mimirwiki.com/ko/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/bepicolombo](https://mimirwiki.com/ko/wiki/bepicolombo)

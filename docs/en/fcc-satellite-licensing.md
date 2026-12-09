@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/fcc-satellite-licensing](https://mimirwiki.com/wiki/fcc-satellite-licensing)
+
 # FCC Satellite Licensing
 
 > Under 47 U.S.C. 301 and 47 CFR Part 25, the FCC reviews satellite applications, spectrum sharing, orbital debris mitigation, and deployment milestones before issuing conditional grants. On November 25, 2026, the Space Bureau issued Order DA 26-1273 conditionally authorizing SpaceX's 'Starmind' orbital data center constellation of up to 1,000,000 NGSO satellites for backup Ka-band TT&C, with an initial satellite launch milestone of November 25, 2033.
@@ -117,3 +119,6 @@ Because DA 26-1273 authorizes the 18.8-19.3 GHz and 28.6-29.1 GHz backup TT&C ba
 ## Cite this page
 
 Mimirwiki. "FCC Satellite Licensing." Version a770a9af, 2026-11-30. https://mimirwiki.com/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/wiki/fcc-satellite-licensing](https://mimirwiki.com/wiki/fcc-satellite-licensing)

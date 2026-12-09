@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/us-food-allergen-labeling](https://mimirwiki.com/ja/wiki/us-food-allergen-labeling)
+
 # 米国の食品アレルゲン表示
 
 > 米国では、FALCPA（2004年）とFASTER法（2021年）に基づき、FDAの規制対象となる包装済み食品に含まれる9種類の主要アレルゲン（乳、卵、魚類、甲殻類、木の実類、落花生、小麦、大豆、ごま）を、原材料一覧または「Contains（含有）」欄に表示する義務がある。「含む可能性がある」などの注意表示は任意で、表示漏れがあればFDAの監督の下で回収が行われる。
@@ -123,3 +125,6 @@ FALCPA（2004年）およびFASTER法（2023年1月1日適用開始）に基づ�
 ## このページを引用する
 
 Mimirwiki. "米国の食品アレルゲン表示." 版 0adc6b72, 2026-11-30. https://mimirwiki.com/ja/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/us-food-allergen-labeling](https://mimirwiki.com/ja/wiki/us-food-allergen-labeling)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/world-aids-day](https://mimirwiki.com/de/wiki/world-aids-day)
+
 # Welt-AIDS-Tag
 
 > Der Welt-AIDS-Tag wird seit 1988 jährlich am 1. Dezember begangen. Er dient der Aufklärung über HIV und fördert den gerechten Zugang zu Prävention, Tests und antiretroviraler Therapie. Mit ihrem Motto „AIDS zu beenden beginnt mit dem Zugang zur Versorgung“ machen WHO und UNAIDS 2026 darauf aufmerksam, dass 2025 weltweit 41,0 Millionen Menschen mit HIV lebten und fast 9 Millionen ohne Behandlung blieben.
@@ -129,3 +131,6 @@ Am 30. November 2026 meldeten das ECDC und das WHO-Regionalbüro für Europa fü
 ## Diese Seite zitieren
 
 Mimirwiki. "Welt-AIDS-Tag." Version 1171d633, 2026-11-30. https://mimirwiki.com/de/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/world-aids-day](https://mimirwiki.com/de/wiki/world-aids-day)

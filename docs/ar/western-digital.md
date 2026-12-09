@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/western-digital
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/western-digital](https://mimirwiki.com/ar/wiki/western-digital)
+
 # ويسترن ديجيتال
 
 > ويسترن ديجيتال كوربوريشن (Nasdaq: WDC) هي شركة تصنيع مقرها سان خوسيه لمحركات الأقراص الصلبة عالية السعة لمراكز البيانات، وتستخدم تقنيات UltraSMR وePMR وOptiNAND وHelioSeal في محركات تصل سعتها إلى 30 تيرابايت (Ultrastar DC HC690). في الربع الأول من السنة المالية 2027 (المنتهي في 2 أكتوبر 2026)، ارتفعت الإيرادات بنسبة 55% على أساس سنوي إلى 4.381 مليار دولار مع تدفق نقدي حر بقيمة 1.38 مليار دولار وتوزيعات أرباح فصلية قدرها 0.175 دولار.
@@ -121,3 +123,6 @@ UltraSMR هي بنية التسجيل المغناطيسي المتراكب ال
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ويسترن ديجيتال." الإصدار 4f0eff5c, 2026-12-01. https://mimirwiki.com/ar/wiki/western-digital
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/western-digital](https://mimirwiki.com/ar/wiki/western-digital)

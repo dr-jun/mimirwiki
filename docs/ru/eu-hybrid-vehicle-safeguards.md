@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ru/wiki/eu-hybrid-vehicle-safeguards)
+
 # Защитные меры ЕС в отношении гибридных автомобилей
 
 > Защитные меры ЕС в отношении гибридных автомобилей это временные квоты Европейского союза на импорт новых легковых гибридов (HEV, включая мягкие гибриды) и подключаемых гибридов (PHEV) из всех стран, вступающие в силу 1 декабря 2026 года. Китаю выделена квота в 191 780 автомобилей на период до 18 июня 2027 года (350 000 в годовом исчислении). Ввоз сверх выделенных квот запрещен, пока Комиссия завершает расследование.
@@ -118,3 +120,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Защитные меры ЕС в отношении гибридных автомобилей." Версия 975f42e7, 2026-11-27. https://mimirwiki.com/ru/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ru/wiki/eu-hybrid-vehicle-safeguards)

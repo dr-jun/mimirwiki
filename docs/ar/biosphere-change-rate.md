@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/biosphere-change-rate](https://mimirwiki.com/ar/wiki/biosphere-change-rate)
+
 # معدل تغير الغلاف الحيوي
 
 > يقيس معدل تغير الغلاف الحيوي سرعة تغير التنوع البيولوجي والكتلة الحيوية والوظائف البيئية على المقاييس الزمنية الجيولوجية والحديثة. وفي دراسة نشرتها دورية Proceedings of the Royal Society B في 2 ديسمبر 2026 (DOI: 10.1098/rspb.2026.1941)، قارن باحثون بقيادة جامعة ليستر آثار الأنشطة البشرية المعاصرة بـ31 فترة تغير جيولوجية، وخلصوا إلى أن البشرية تتسبب في ثاني أسرع معدل لتدهور الغلاف الحيوي في تاريخ الأرض، ولم يتجاوزه سوى معدل التدهور الناجم عن اصطدام كويكب عند الحد الفاصل بين العصر الطباشيري والباليوجين قبل 66 مليون سنة.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "معدل تغير الغلاف الحيوي." الإصدار f5f7e4c4, 2026-12-05. https://mimirwiki.com/ar/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/biosphere-change-rate](https://mimirwiki.com/ar/wiki/biosphere-change-rate)

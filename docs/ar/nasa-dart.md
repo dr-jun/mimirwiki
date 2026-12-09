@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nasa-dart
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nasa-dart](https://mimirwiki.com/ar/wiki/nasa-dart)
+
 # NASA DART
 
 > اصطدمت مركبة DART بالقمر ديمورفوس البالغ قطره 151 مترا (والذي يدور حول الكويكب ديديموس البالغ قطره 730 مترا) في 26 سبتمبر 2022، مما قصر الفترة المدارية لديمورفوس حول ديديموس بمقدار 33 دقيقة. وفي مارس 2026، أبلغت ناسا عن أبحاث أظهرت أن الاصطدام أزاح أيضا مدار النظام الثنائي البالغ 770 يوما حول الشمس بمقدار جزء من الثانية، وهو أول تغيير بشري قابل للقياس للمدار الشمسي لجرم سماوي. وبعد أربع سنوات، وصلت مركبة هيرا (Hera) التابعة لوكالة الفضاء الأوروبية وكشفت في أواخر نوفمبر وأوائل ديسمبر 2026 (بالتزامن مع منشورات NASA APOD وJAXA TIRI) عن فوهة بحجم ملعب تسطح أحد أوجه ديمورفوس، ودوران عشوائي، ومئات الصخور المدارية.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "NASA DART." الإصدار 3ac524cd, 2026-12-02. https://mimirwiki.com/ar/wiki/nasa-dart
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nasa-dart](https://mimirwiki.com/ar/wiki/nasa-dart)

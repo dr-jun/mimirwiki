@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/microsoft-365](https://mimirwiki.com/ja/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 は、Office アプリと Exchange Online、Teams などのクラウドサービスを束ねたものです。Microsoft の2026年11月20日付 Post Incident Report の公開写しによると、2026年11月12日の障害（EX1550543/MO1550821）は、メンテナンスの重なり、Teams トラフィックの移行、ピーク時の負荷が重なった際に、Exchange Online のゲートウェイサーバーに潜在していた Windows の欠陥によるものとされています。サービスの状況は、Microsoft 365 管理センター、Microsoft の公開サービスステータスページ、または X の @MSFT365status で確認できます。
@@ -115,3 +117,6 @@ Microsoft の2026年11月20日付 Post Incident Report の公開写し（EX15505
 ## このページを引用する
 
 Mimirwiki. "Microsoft 365." 版 dea52361, 2026-11-25. https://mimirwiki.com/ja/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/microsoft-365](https://mimirwiki.com/ja/wiki/microsoft-365)

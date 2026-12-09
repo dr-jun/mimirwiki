@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/bepicolombo](https://mimirwiki.com/es/wiki/bepicolombo)
+
 # BepiColombo
 
 > BepiColombo es una misión conjunta ESA-JAXA que entró en órbita de Mercurio el 21 de noviembre de 2026 (UTC), tras un crucero de ocho años. El MPO de la ESA estudia el planeta, mientras que el Mio de la JAXA investiga la magnetosfera de Mercurio. Pese a un corte temprano del propulsor durante la inserción orbital, ambos orbitadores están en buen estado y la separación de Mio sigue programada para el 10 de diciembre de 2026 (JST).
@@ -110,3 +112,6 @@ El ISAS de la JAXA anunció el 26 de noviembre de 2026 que la separación de Mio
 ## Citar esta página
 
 Mimirwiki. "BepiColombo." Versión 78ff680f, 2026-11-26. https://mimirwiki.com/es/wiki/bepicolombo
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/bepicolombo](https://mimirwiki.com/es/wiki/bepicolombo)

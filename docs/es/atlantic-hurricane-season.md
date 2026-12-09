@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atlantic-hurricane-season
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/atlantic-hurricane-season](https://mimirwiki.com/es/wiki/atlantic-hurricane-season)
+
 # Temporada de huracanes en el Atlántico
 
 > La temporada de huracanes en el Atlántico se extiende oficialmente del 1 de junio al 30 de noviembre, con un promedio de 14 tormentas con nombre, 7 huracanes y 3 huracanes mayores según la climatología de la NOAA. Influida por un El Niño muy intenso, la temporada atlántica de 2026 cerró el 30 de noviembre de 2026 por debajo de lo normal con 10 tormentas con nombre y 1 huracán (el huracán mayor Isaias con vientos máximos de 120 mph), frente al pronóstico de agosto de la NOAA de 7 a 13 tormentas con nombre.
@@ -123,3 +125,6 @@ Después del cierre de la temporada el 30 de noviembre, el Centro Nacional de Hu
 ## Citar esta página
 
 Mimirwiki. "Temporada de huracanes en el Atlántico." Versión aac0d649, 2026-12-01. https://mimirwiki.com/es/wiki/atlantic-hurricane-season
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/atlantic-hurricane-season](https://mimirwiki.com/es/wiki/atlantic-hurricane-season)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/pce-price-index](https://mimirwiki.com/hi/wiki/pce-price-index)
+
 # व्यक्तिगत उपभोग व्यय मूल्य सूचकांक (Personal Consumption Expenditures Price Index)
 
 > PCE मूल्य सूचकांक अमेरिकी उपभोक्ता खर्च में मूल्य परिवर्तनों को मापता है (यह नाममात्र PCE खर्च वृद्धि से अलग है)। अक्टूबर 2026 (2026-11-25 को जारी) के लिए BEA ने समग्र PCE मुद्रास्फीति +0.3% मासिक (+3.8% वार्षिक) और कोर PCE मुद्रास्फीति +0.3% मासिक (+3.3% वार्षिक) बताई। मौजूदा डॉलर में PCE खर्च 0.3% बढ़ा और वास्तविक PCE सपाट रहा (0.0%)।
@@ -113,3 +115,6 @@ BEA ने नवंबर 2026 की व्यक्तिगत आय और
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "व्यक्तिगत उपभोग व्यय मूल्य सूचकांक (Personal Consumption Expenditures Price Index)." संस्करण eb1d742b, 2026-11-26. https://mimirwiki.com/hi/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/pce-price-index](https://mimirwiki.com/hi/wiki/pce-price-index)

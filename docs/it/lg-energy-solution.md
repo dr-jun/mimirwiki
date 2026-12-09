@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/lg-energy-solution](https://mimirwiki.com/it/wiki/lg-energy-solution)
+
 # LG Energy Solution
 
 > LG Energy Solution gestisce 15 stabilimenti in Corea del Sud, Europa e Nord America. Nel terzo trimestre del 2026 ha registrato ricavi consolidati di 9.600 miliardi di won sudcoreani (+27,6% sul trimestre precedente) e un utile operativo di 756 miliardi, grazie all'aumento delle consegne di batterie per sistemi di accumulo e veicoli elettrici in Nord America. Dopo aver rilevato un attacco informatico esterno nelle prime ore del 6 dicembre 2026, ha fermato per precauzione tutti e 15 gli stabilimenti. Il 7 dicembre ha comunicato che, alle 15:00 (KST), 7 stabilimenti avevano completato i controlli dei sistemi e ripreso la produzione.
@@ -114,3 +116,6 @@ La società punta a portare la capacità produttiva nordamericana di batterie LF
 ## Cita questa pagina
 
 Mimirwiki. "LG Energy Solution." Versione cf77604b, 2026-12-07. https://mimirwiki.com/it/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/lg-energy-solution](https://mimirwiki.com/it/wiki/lg-energy-solution)

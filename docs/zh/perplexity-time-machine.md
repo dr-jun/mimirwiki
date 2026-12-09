@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/perplexity-time-machine](https://mimirwiki.com/zh/wiki/perplexity-time-machine)
+
 # Perplexity 时间机器
 
 > 开发者可向 `POST /search` 和 `POST /v1/context` 传入 RFC 3339 格式的 `snapshot_as_of` 时间戳，执行不泄漏未来信息的历史网页搜索，并读取相应的网页快照。时间戳最多可回溯 365 天，且不得晚于请求时间。用量等级 1 至 5 的用户在每个 API 上各有 50 次时间机器请求配额。
@@ -113,3 +115,6 @@ Perplexity 时间机器接受 RFC 3339 格式的时间戳，最多可回溯至�
 ## 引用本页
 
 Mimirwiki. "Perplexity 时间机器." 版本 2acd1589, 2026-11-30. https://mimirwiki.com/zh/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/perplexity-time-machine](https://mimirwiki.com/zh/wiki/perplexity-time-machine)

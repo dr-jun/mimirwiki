@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mflusiva
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mflusiva](https://mimirwiki.com/zh/wiki/mflusiva)
+
 # MFLUSIVA
 
 > MFLUSIVA（mRNA-1010）是 ModernaTX, Inc. 生产的季节性流感 mRNA 疫苗，于 2026 年 8 月 5 日获美国 FDA 批准用于 50 岁及以上成人。单次肌内注射剂量为 0.38 mL，含 37.5 微克编码三种流感病毒血凝素糖蛋白的 mRNA。65 岁及以上成人的适应证基于免疫应答数据获得加速批准，须开展确证性试验。
@@ -125,3 +127,6 @@ MFLUSIVA 为注射用混悬液，单次肌内注射 0.38 mL。[3][5] 2026 至 20
 ## 引用本页
 
 Mimirwiki. "MFLUSIVA." 版本 7a06f751, 2026-12-07. https://mimirwiki.com/zh/wiki/mflusiva
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mflusiva](https://mimirwiki.com/zh/wiki/mflusiva)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gguf
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/gguf](https://mimirwiki.com/fr/wiki/gguf)
+
 # GGUF (GGML Universal File)
 
 > GGUF (GGML Universal File) est un format de fichier binaire unique qui stocke les tenseurs de modèles et les métadonnées d'inférence pour les environnements d'exécution basés sur GGML, tels que llama.cpp. Le 27 novembre 2026, Malspark a signalé cinq dépôts GGUF malveillants sur Hugging Face totalisant 2 428 téléchargements enregistrés au moment de l'analyse, bien que les compteurs de téléchargement des plateformes puissent compter plusieurs fois les récupérations de fichiers multiples et que le nombre réel d'infections reste non confirmé.
@@ -117,3 +119,6 @@ Hugging Face documente des pratiques de sécurité pour son Hub, incluant l'anal
 ## Citer cette page
 
 Mimirwiki. "GGUF (GGML Universal File)." Version fa1ddbf9, 2026-11-29. https://mimirwiki.com/fr/wiki/gguf
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/gguf](https://mimirwiki.com/fr/wiki/gguf)

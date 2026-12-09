@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pydantic-pax
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/pydantic-pax](https://mimirwiki.com/es/wiki/pydantic-pax)
+
 # Pydantic Pax
 
 > Pydantic Pax (pydantic-ai-pax) es el agente oficial de programación para terminal construido sobre el SDK beta Pydantic AI Harness, publicado por el equipo de Pydantic el 25 de noviembre de 2026. Con una arquitectura modular basada en plugins, combina un paquete de capacidades Coder por defecto y herramientas de espacio de trabajo en entornos aislados con soporte para agentes personalizados de Pydantic AI, servidores MCP, trazado con Logfire y proveedores de modelos intercambiables.
@@ -115,3 +117,6 @@ Con Python 3.11 o superior y uv, puedes ejecutar directamente uvx pydantic-ai-pa
 ## Citar esta página
 
 Mimirwiki. "Pydantic Pax." Versión 74365313, 2026-11-28. https://mimirwiki.com/es/wiki/pydantic-pax
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/pydantic-pax](https://mimirwiki.com/es/wiki/pydantic-pax)

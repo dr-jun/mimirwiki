@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ru/wiki/seasonal-influenza-surveillance-korea)
+
 # Сезонный надзор за гриппом в Республике Корея
 
 > Сезонный надзор за гриппом в Корее представляет собой систему сентинельного мониторинга под управлением KDCA. Она отслеживает показатели ILI среди амбулаторных пациентов, долю лабораторно выявленного вируса и госпитализации в сентинельные больницы. За 47-ю неделю (15–21 ноября 2026 года) KDCA зафиксировало 41,1 случая ILI на 1000 амбулаторных пациентов (пятый недельный рост подряд) и долю выявления вируса 37,7% против 33,1% неделей ранее.
@@ -126,3 +128,6 @@ KDCA сообщило о 41,1 случая ILI на 1000 амбулаторны�
 ## Цитировать эту страницу
 
 Mimirwiki. "Сезонный надзор за гриппом в Республике Корея." Версия ac9c0b32, 2026-11-27. https://mimirwiki.com/ru/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ru/wiki/seasonal-influenza-surveillance-korea)

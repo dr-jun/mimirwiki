@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-ai-factories
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/aws-ai-factories](https://mimirwiki.com/it/wiki/aws-ai-factories)
+
 # AWS AI Factories
 
 > AWS AI Factories è un’offerta di Amazon Web Services che installa hardware dedicato per l’IA e servizi AWS interamente gestiti nel data center del cliente. Il cliente fornisce spazio, alimentazione e raffreddamento, mentre AWS gestisce i cluster con acceleratori Trainium e GPU NVIDIA, la rete e Amazon Bedrock. Il 2 dicembre 2026 AWS ha aggiunto l’accesso on-premises ai modelli Claude di Anthropic e OpenAI tramite Amazon Bedrock.
@@ -142,3 +144,6 @@ Secondo le domande frequenti di AWS AI Factories consultabili al dicembre 2026, 
 ## Cita questa pagina
 
 Mimirwiki. "AWS AI Factories." Versione 02fabc35, 2026-12-03. https://mimirwiki.com/it/wiki/aws-ai-factories
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/aws-ai-factories](https://mimirwiki.com/it/wiki/aws-ai-factories)

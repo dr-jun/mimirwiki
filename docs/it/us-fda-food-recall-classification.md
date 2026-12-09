@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-fda-food-recall-classification](https://mimirwiki.com/it/wiki/us-fda-food-recall-classification)
+
 # Classificazione FDA dei richiami alimentari
 
 > Ai sensi del 21 CFR, parte 7, sottoparte C, la FDA classifica i richiami di alimenti e altri prodotti di sua competenza in classe I (ragionevole probabilità di gravi conseguenze per la salute o di morte), classe II (danni temporanei o reversibili con cure mediche, oppure rischio remoto di danni gravi) o classe III (conseguenze negative per la salute improbabili).
@@ -132,3 +134,6 @@ Ai sensi della sezione 423 del Federal Food, Drug, and Cosmetic Act (21 U.S.C. 3
 ## Cita questa pagina
 
 Mimirwiki. "Classificazione FDA dei richiami alimentari." Versione aeddfbe3, 2026-12-07. https://mimirwiki.com/it/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-fda-food-recall-classification](https://mimirwiki.com/it/wiki/us-fda-food-recall-classification)

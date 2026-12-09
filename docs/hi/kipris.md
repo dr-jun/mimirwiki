@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kipris
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/kipris](https://mimirwiki.com/hi/wiki/kipris)
+
 # KIPRIS
 
 > KIPRIS दक्षिण कोरिया का सार्वजनिक बौद्धिक संपदा खोज पोर्टल है। इसकी देखरेख बौद्धिक संपदा मंत्रालय करता है और संचालन में कोरिया पेटेंट सूचना संस्थान की भागीदारी है। इससे जुड़े खुले डेटा मंच KIPRISPlus पर 124 डेटासेट में लगभग 1.37 अरब बौद्धिक संपदा अभिलेख उपलब्ध हैं। 8 दिसंबर 2026 की एक परामर्श बैठक में 2027 के लिए एआई संबंधी सुधार पेश किए गए, जिनमें चित्र के आधार पर ट्रेडमार्क खोज और चीनी ट्रेडमार्क की खोज शामिल थीं। बैठक में Easy Patent Information Agent और IPOP पोर्टल का प्रदर्शन भी किया गया।
@@ -119,3 +121,6 @@ IPOP (Intellectual Property One-stop Portal) को अलग-अलग सं�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "KIPRIS." संस्करण 477460da, 2026-12-08. https://mimirwiki.com/hi/wiki/kipris
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/kipris](https://mimirwiki.com/hi/wiki/kipris)

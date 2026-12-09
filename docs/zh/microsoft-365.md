@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/microsoft-365](https://mimirwiki.com/zh/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365 将 Office 应用与 Exchange Online、Teams 等云服务整合在一起。微软公开的2026年11月20日《事件后报告》（Post Incident Report）副本显示，2026年11月12日的中断（EX1550543/MO1550821）由 Exchange Online 网关服务器中一个潜在的 Windows 缺陷引起，并受维护、Teams 流量迁移和高峰负载的共同影响。服务状态可在 Microsoft 365 管理中心、微软公开的服务状态页面，或通过 X 平台的 @MSFT365status 查询。
@@ -115,3 +117,6 @@ Microsoft 365 管理员可以在 admin.microsoft.com 的 Microsoft 365 管理中
 ## 引用本页
 
 Mimirwiki. "Microsoft 365." 版本 a59b2b3d, 2026-11-25. https://mimirwiki.com/zh/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/microsoft-365](https://mimirwiki.com/zh/wiki/microsoft-365)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/thanksgiving-day-us](https://mimirwiki.com/fr/wiki/thanksgiving-day-us)
+
 # Jour de Thanksgiving (États-Unis)
 
 > Le jour de Thanksgiving est un jour férié fédéral américain célébré le quatrième jeudi de novembre (le 2026-11-26 en 2026), date fixée par le Congrès en décembre 1941. En 2026, Macy's célèbre le 100e défilé de Thanksgiving, diffusé sur NBC, Telemundo et Peacock, tandis que l'AAA prévoit que 81,5 millions d'Américains voyageront à au moins 50 miles.
@@ -129,3 +131,6 @@ Le Congrès a adopté en 1941 une résolution conjointe fixant le jour de Thanks
 ## Citer cette page
 
 Mimirwiki. "Jour de Thanksgiving (États-Unis)." Version 88ddce6a, 2026-11-25. https://mimirwiki.com/fr/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/thanksgiving-day-us](https://mimirwiki.com/fr/wiki/thanksgiving-day-us)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ai-in-financial-services](https://mimirwiki.com/de/wiki/ai-in-financial-services)
+
 # KI in Finanzdienstleistungen
 
 > KI in Finanzdienstleistungen umfasst den Einsatz von maschinellem Lernen und generativer KI durch Finanzunternehmen in Betrieb, IT und Entscheidungsprozessen sowie die daraus entstehenden marktweiten Stabilitätsrisiken. Im Oktober 2026 gaben 86 % der befragten britischen Finanzunternehmen an, KI zu nutzen. Am 26. November 2026 warnte die Bank of England, dass KI-bezogene Kreditaufnahme und gemeinsame Abhängigkeiten systemische Schocks verstärken könnten.
@@ -117,3 +119,6 @@ Am 15. Oktober 2026 schloss der Finanzstabilitätsrat (FSB) seine Grundsätze be
 ## Diese Seite zitieren
 
 Mimirwiki. "KI in Finanzdienstleistungen." Version dfd170d9, 2026-11-27. https://mimirwiki.com/de/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ai-in-financial-services](https://mimirwiki.com/de/wiki/ai-in-financial-services)

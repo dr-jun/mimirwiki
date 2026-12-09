@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/atmospheric-river
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/atmospheric-river](https://mimirwiki.com/es/wiki/atmospheric-river)
+
 # Río atmosférico
 
 > Un río atmosférico (AR) es un corredor largo y estrecho de la atmósfera que transporta vapor de agua concentrado desde los trópicos hacia latitudes más altas. Su transporte medio equivale al caudal medio del Misisipi y puede alcanzar hasta 15 veces ese caudal en los sistemas más intensos. Al llegar a tierra, puede aportar lluvias y nevadas beneficiosas o provocar inundaciones graves.
@@ -123,3 +125,6 @@ El 1 de diciembre de 2026, un río atmosférico de categoría AR 1 a AR 2, combi
 ## Citar esta página
 
 Mimirwiki. "Río atmosférico." Versión 598b1309, 2026-12-03. https://mimirwiki.com/es/wiki/atmospheric-river
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/atmospheric-river](https://mimirwiki.com/es/wiki/atmospheric-river)

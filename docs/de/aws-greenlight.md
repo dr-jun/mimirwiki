@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aws-greenlight
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/aws-greenlight](https://mimirwiki.com/de/wiki/aws-greenlight)
+
 # AWS Greenlight
 
 > AWS Greenlight wurde am 1. Dezember 2026 auf der AWS re:Invent als Vorschauversion angekündigt. Der Dienst übersetzt natürlichsprachliche oder dokumentierte Verfahren in formale Logik und nutzt seinen Dogwood-Analyzer, um jede mögliche Abfolge von Agenten-Tool-Aufrufen in einer Sitzung zu prüfen, bevor Richtlinien aktiviert werden. Anders als Unit-Tests, die nur geschriebene Beispiele prüfen, meldet Greenlight, ob eine Regel Verified, Not verified (mit Gegenbeispiel-Trace) oder Inconclusive ist, und kann frühere Aufrufprotokolle erneut abspielen, um die Auswirkungen vorab anzuzeigen. Zeitplan für die allgemeine Verfügbarkeit und der Umfang nach der Vorschau sind noch nicht angekündigt.
@@ -121,3 +123,6 @@ Nein. Mit Stand vom 2. Dezember 2026 befindet sich AWS Greenlight for Agents als
 ## Diese Seite zitieren
 
 Mimirwiki. "AWS Greenlight." Version d98b1e4d, 2026-12-02. https://mimirwiki.com/de/wiki/aws-greenlight
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/aws-greenlight](https://mimirwiki.com/de/wiki/aws-greenlight)

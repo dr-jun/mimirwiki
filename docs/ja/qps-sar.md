@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qps-sar
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/qps-sar](https://mimirwiki.com/ja/wiki/qps-sar)
+
 # QPS-SAR
 
 > QPS-SARは、特許を取得した直径3.6 mの軽量展開式パラボラアンテナと9.6 GHzのXバンドレーダーを用い、昼夜を問わず雲を通して地表を観測できる。スポットライトモードでの最高分解能は0.46 m。2026年にQPS-SAR-20やQPS-SAR-19などを打ち上げたiQPSは、2028年5月までに24機体制を構築し、2030年までにさらに拡充して、平均10分間隔の準リアルタイム観測を目指している。
@@ -121,3 +123,6 @@ QPS-SAR-20（WADATSUMI-II）は、2026年11月3日（日本標準時）にロケ
 ## このページを引用する
 
 Mimirwiki. "QPS-SAR." 版 0804491e, 2026-11-29. https://mimirwiki.com/ja/wiki/qps-sar
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/qps-sar](https://mimirwiki.com/ja/wiki/qps-sar)

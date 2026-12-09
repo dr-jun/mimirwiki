@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/tirabrutinib
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/tirabrutinib](https://mimirwiki.com/ko/wiki/tirabrutinib)
+
 # 티라브루티닙 (Tirabrutinib)
 
 > 티라브루티닙(상품명 Velexbru)은 2026년 12월 3일 고용량 메토트렉세이트 기반 치료를 포함해 1회 이상 치료받은 성인 원발성 중추신경계 림프종(PCNSL)에 대해 미국 FDA 가속승인을 받은 경구용 BTK 억제제이다. 47명 대상 PROSPECT Part A 임상에서 전반적 반응률 68%, 반응 지속기간 중앙값 9.3개월을 기록했다.
@@ -129,3 +131,6 @@ FDA 처방정보의 경고 및 주의사항에는 감염, 중증 피부 이상�
 ## 이 문서 인용하기
 
 Mimirwiki. "티라브루티닙 (Tirabrutinib)." 버전 6f798c03, 2026-12-04. https://mimirwiki.com/ko/wiki/tirabrutinib
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/tirabrutinib](https://mimirwiki.com/ko/wiki/tirabrutinib)

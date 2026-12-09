@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/step-5
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/step-5](https://mimirwiki.com/fr/wiki/step-5)
+
 # Step 5
 
 > Step 5 est le modèle de raisonnement multimodal phare de StepFun pour la programmation, les flux de travail agentiques et l’analyse de contextes longs. Accessible via l’API sous l’identifiant `step-5`, il accepte du texte, des images et des vidéos, avec un contexte d’un million de jetons et une sortie maximale de 64 000 jetons. Le tarif par million de jetons est de 1,00 $ en entrée (0,10 $ avec cache) et de 2,70 $ en sortie. Artificial Analysis lui attribue un score de 40 à son indice d’intelligence et une vitesse de 112 jetons/s, contre 29 et 78 jetons/s pour Step 5 Preview.
@@ -122,3 +124,6 @@ L’accès via l’API et la diffusion publique des poids relèvent de deux moda
 ## Citer cette page
 
 Mimirwiki. "Step 5." Version 2e9cffaf, 2026-12-03. https://mimirwiki.com/fr/wiki/step-5
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/step-5](https://mimirwiki.com/fr/wiki/step-5)

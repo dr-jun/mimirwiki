@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ltx-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/ltx-2-5](https://mimirwiki.com/wiki/ltx-2-5)
+
 # LTX-2.5
 
 > LTX-2.5 introduces a Diffusion Video Decoder, native multi-shot scene generation keeping characters and voices consistent across cuts, and video output up to 4K in multiple aspect ratios (16:9, 9:16, 1:1, 3:2, and 2:3) across text-, image-, and audio-to-video tasks. Lightricks distributes open weights under the LTX-2.x Community License alongside ComfyUI and LTX-Desktop workflows, while a November 27, 2026 Hugging Face engineering post demonstrated generating a 10-second audio-video clip in 22 to 23 seconds on half of an AWS Trainium3 instance.
@@ -119,3 +121,6 @@ The Lightricks/LTX-2.5 repository on Hugging Face is distributed under the ltx-2
 ## Cite this page
 
 Mimirwiki. "LTX-2.5." Version f3af1551, 2026-11-29. https://mimirwiki.com/wiki/ltx-2-5
+---
+
+Canonical page: [https://mimirwiki.com/wiki/ltx-2-5](https://mimirwiki.com/wiki/ltx-2-5)

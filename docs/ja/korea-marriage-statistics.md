@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-marriage-statistics](https://mimirwiki.com/ja/wiki/korea-marriage-statistics)
+
 # 韓国の婚姻統計
 
 > 韓国の婚姻統計は、国家データ処が婚姻届に基づき、月別および四半期別に集計する公式の人口動態統計（承認番号第101003号）である。2026年11月25日公表の暫定値では、同年9月は16,299件（前年同月比11.7%減、粗婚姻率は人口1,000人当たり3.9件）、第3四半期は57,799件（前年同期比0.8%減）だった。
@@ -126,3 +128,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の婚姻統計." 版 e583a9ee, 2026-11-30. https://mimirwiki.com/ja/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-marriage-statistics](https://mimirwiki.com/ja/wiki/korea-marriage-statistics)

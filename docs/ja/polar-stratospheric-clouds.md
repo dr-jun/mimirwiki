@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ja/wiki/polar-stratospheric-clouds)
+
 # 極成層圏雲
 
 > 極成層圏雲（PSCs）は、冬季に極域の成層圏の高度15～30 kmで、気温が約195 Kを下回ると形成される。粒子は過冷却三成分溶液の液滴、硝酸三水和物の結晶、または水の氷からなる。氷からなる真珠母雲は光の回折と干渉で虹色に輝く。雲粒子の表面では不均一反応が進み、塩素が活性化されて成層圏オゾンが減少する。
@@ -124,3 +126,6 @@ Spaceweather.comによると、2026年12月6日の出現は、通常12月下旬�
 ## このページを引用する
 
 Mimirwiki. "極成層圏雲." 版 07bfa579, 2026-12-07. https://mimirwiki.com/ja/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/polar-stratospheric-clouds](https://mimirwiki.com/ja/wiki/polar-stratospheric-clouds)

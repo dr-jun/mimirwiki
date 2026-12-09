@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/metop-sg-b1](https://mimirwiki.com/ar/wiki/metop-sg-b1)
+
 # Metop-SG B1
 
 > Metop-SG B1 قمر أوروبي للأرصاد الجوية في مدار قطبي صنعته إيرباص للدفاع والفضاء لصالح وكالة الفضاء الأوروبية، وتشغّله يومتسات ضمن برنامج EPS-SG. ويحمل خمسة أجهزة تكمّل رصد القمر Metop-SG A1 للرياح والهطول ورطوبة التربة والسحب الجليدية والجليد البحري. وحددت أريان سبيس 17 ديسمبر 2026 موعدًا لإطلاقه من كورو على متن أريان 62 (المهمة VA272).
@@ -122,3 +124,6 @@ Metop-SG B1، ويُكتب أيضًا Metop-SGB1 أو MetOp-SG-B1، قمر اص�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Metop-SG B1." الإصدار 27ebd527, 2026-12-03. https://mimirwiki.com/ar/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/metop-sg-b1](https://mimirwiki.com/ar/wiki/metop-sg-b1)

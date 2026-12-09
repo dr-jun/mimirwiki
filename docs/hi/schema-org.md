@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/schema-org
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/schema-org](https://mimirwiki.com/hi/wiki/schema-org)
+
 # Schema.org
 
 > Schema.org एक साझा संरचित डेटा शब्दावली है, जिसे 2011 में Google, Microsoft, Yahoo और Yandex ने उत्पादों, रेसिपी, इवेंट और संगठनों जैसी इकाइयों का वर्णन करने के लिए स्थापित किया था। प्रकाशक इसे JSON-LD, Microdata या RDFa से एन्कोड करते हैं। संस्करण 30.1 (2026-09-16) के अनुसार, यह CC BY-SA 3.0 लाइसेंस के तहत 826 प्रकार और 1,540 गुण परिभाषित करती है।
@@ -213,3 +215,6 @@ Schema.org की स्कीमा, साइट दस्तावेज़�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Schema.org." संस्करण 8e9b5ac8, 2026-11-24. https://mimirwiki.com/hi/wiki/schema-org
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/schema-org](https://mimirwiki.com/hi/wiki/schema-org)

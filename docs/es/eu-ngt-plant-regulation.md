@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/es/wiki/eu-ngt-plant-regulation)
+
 # Reglamento de la UE sobre plantas obtenidas mediante nuevas técnicas genómicas
 
 > El Reglamento (UE) 2026/1388, adoptado el 17 de junio de 2026, regula las plantas obtenidas mediante mutagénesis dirigida y cisgénesis y sus productos. Entró en vigor el 16 de julio de 2026 y se aplicará desde el 17 de julio de 2028. Para las plantas NTG-1, exige el etiquetado de las semillas y la inscripción en una base de datos pública. Para las NTG-2, mantiene todos los requisitos vigentes de trazabilidad y etiquetado de los organismos modificados genéticamente (OMG).
@@ -132,3 +134,6 @@ Sí. Pueden patentarse, salvo los rasgos o las secuencias que se dan en la natur
 ## Citar esta página
 
 Mimirwiki. "Reglamento de la UE sobre plantas obtenidas mediante nuevas técnicas genómicas." Versión 4845fe83, 2026-12-03. https://mimirwiki.com/es/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/es/wiki/eu-ngt-plant-regulation)

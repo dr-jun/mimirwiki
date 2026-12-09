@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-regional-doctor-support-centers
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ko/wiki/korea-regional-doctor-support-centers)
+
 # 지역의사지원센터
 
 > 지역의사지원센터는 2027학년도 첫 지역의사선발전형 입학생 맞이에 앞서 2027년 1월 출범하는 중앙·권역 2단계 지원 체계이다. 2026년 12월 8일 보건복지부 발표에 따르면 국립중앙의료원(NMC)과 한국의과대학·의학전문대학원협회(KAMC) 컨소시엄이 중앙지원센터(1개소) 수탁기관으로 지정됐고, 8개 권역지원센터가 국립대학병원에 설치되며 2027년 국비 16억 3천만 원이 확정됐다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "지역의사지원센터." 버전 a313251e, 2026-12-08. https://mimirwiki.com/ko/wiki/korea-regional-doctor-support-centers
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-regional-doctor-support-centers](https://mimirwiki.com/ko/wiki/korea-regional-doctor-support-centers)

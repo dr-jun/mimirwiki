@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/insmed
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/insmed](https://mimirwiki.com/hi/wiki/insmed)
+
 # इन्स्मेड इनकॉर्पोरेटेड (Insmed Incorporated)
 
 > Insmed Incorporated (Nasdaq: INSM) न्यू जर्सी के ब्रिजवॉटर स्थित जैवफार्मास्युटिकल कंपनी है, जो Brinsupri और Arikayce का विपणन करती है, और 2026 की तीसरी तिमाही में उसका राजस्व $524.4 मिलियन रहा। 2026-11-23 को Insmed ने Sanofi के साथ प्रति शेयर $175.00 नकद पर विलय समझौते पर हस्ताक्षर किए (लगभग $41.0 बिलियन इक्विटी मूल्य), जिसकी घोषणा 2026-11-24 को हुई। घोषणा के अनुसार, समापन 2027 की पहली छमाही में अपेक्षित है।
@@ -144,3 +146,6 @@ Insmed दो वाणिज्यिक श्वसन दवाओं का
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "इन्स्मेड इनकॉर्पोरेटेड (Insmed Incorporated)." संस्करण 96177439, 2026-11-25. https://mimirwiki.com/hi/wiki/insmed
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/insmed](https://mimirwiki.com/hi/wiki/insmed)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-bedrock-agentcore
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ja/wiki/amazon-bedrock-agentcore)
+
 # Amazon Bedrock AgentCore
 
 > Amazon Bedrock AgentCoreは、AIエージェントの実行環境、ポリシーの適用、オブザーバビリティ、評価機能を提供するAWSのマネージドプラットフォームである。2026年11月12日に次世代ランタイムが標準となり、同年12月1日のAWS re:Invent 2026では、エージェント単位とフリート単位でのコストの可視化、低コストでの評価、AgentCore Policyへのサードパーティ製ガードレールの統合が発表された。AWSの料金資料では、AgentCoreの運用機能と基盤モデルの推論は別々に課金される。
@@ -115,3 +117,6 @@ AWSは2026年11月12日、次世代のAgentCoreランタイムが標準になっ
 ## このページを引用する
 
 Mimirwiki. "Amazon Bedrock AgentCore." 版 df521003, 2026-12-05. https://mimirwiki.com/ja/wiki/amazon-bedrock-agentcore
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/amazon-bedrock-agentcore](https://mimirwiki.com/ja/wiki/amazon-bedrock-agentcore)

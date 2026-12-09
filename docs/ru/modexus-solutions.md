@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/modexus-solutions
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/modexus-solutions](https://mimirwiki.com/ru/wiki/modexus-solutions)
+
 # Modexus Solutions
 
 > Modexus Solutions со штаб-квартирой в Расине, штат Висконсин, ранее работала под названием Modine Manufacturing Company. Компания разрабатывает чиллеры и системы воздушного и жидкостного охлаждения для центров обработки данных, обслуживающих системы ИИ, и для рынка коммерческого климатического оборудования. 8–9 декабря 2026 года Samsung Electronics подписала окончательное соглашение о слиянии, предусматривающее приобретение 100 % акций Modexus по 267,35 доллара США за акцию с оплатой денежными средствами. Весь акционерный капитал оценён примерно в 14,5 млрд долларов США, или в 14,46 млрд по данным DART. Закрытие сделки ожидается в середине 2027 года при условии одобрения владельцами не менее двух третей голосующих акций и получения разрешений регулирующих органов.
@@ -120,3 +122,6 @@ Samsung планирует сохранить Modexus как самостоят�
 ## Цитировать эту страницу
 
 Mimirwiki. "Modexus Solutions." Версия fb70ae0f, 2026-12-09. https://mimirwiki.com/ru/wiki/modexus-solutions
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/modexus-solutions](https://mimirwiki.com/ru/wiki/modexus-solutions)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ja/wiki/korea-stock-market-stabilization-fund)
+
 # 韓国の株式市場安定化基金
 
 > 独立した投資運用委員会が運用を担うキャピタルコール方式の基金で、2020年に10兆7,600億ウォンの拠出が約束された。2022年には再稼働の準備が進められたが、株式の買い入れは行われなかった。市場の変動が拡大したことを受け、委員会は2026年11月29日に資金拠出の要請を決議した。参加金融機関は翌30日に払い込みを開始し、金融委員会と基金の規模拡大で合意した。
@@ -117,3 +119,6 @@ KCMIのレビューによると、韓国の市場安定化基金に関する実�
 ## このページを引用する
 
 Mimirwiki. "韓国の株式市場安定化基金." 版 378aac80, 2026-11-30. https://mimirwiki.com/ja/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/ja/wiki/korea-stock-market-stabilization-fund)

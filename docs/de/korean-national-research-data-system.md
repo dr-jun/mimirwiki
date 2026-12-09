@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korean-national-research-data-system](https://mimirwiki.com/de/wiki/korean-national-research-data-system)
+
 # Nationales Forschungsdatensystem Südkoreas
 
 > Das Nationale Forschungsdatensystem Südkoreas ist ein gesetzlicher Rahmen für das Management von Forschungsdaten über den gesamten Lebenszyklus, der mit dem Gesetz zur Förderung der Verwaltung und Nutzung nationaler Forschungsdaten eingeführt wird und am 10. Juni 2027 in Kraft tritt. Die Ministerkonferenz billigte die Politik am 25. bis 26. November 2026. Sie verlangt von neuen nationalen F&E-Projekten, die nach Juni 2027 beginnen, die Einreichung eines Datenmanagementplans in der Antragsphase sowie die Registrierung von Verifizierungsdaten und Daten großer Forschungsgeräte vor der Schlussevaluierung.
@@ -127,3 +129,6 @@ Offenheit ist der Grundsatz, und internationale Standardlizenzen mit Namensnennu
 ## Diese Seite zitieren
 
 Mimirwiki. "Nationales Forschungsdatensystem Südkoreas." Version 9b3d464f, 2026-11-27. https://mimirwiki.com/de/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korean-national-research-data-system](https://mimirwiki.com/de/wiki/korean-national-research-data-system)

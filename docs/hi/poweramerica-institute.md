@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/poweramerica-institute](https://mimirwiki.com/hi/wiki/poweramerica-institute)
+
 # पावरअमेरिका संस्थान (PowerAmerica Institute)
 
 > पावरअमेरिका अमेरिकी ऊर्जा विभाग के मैन्युफैक्चरिंग यूएसए नेटवर्क का संस्थान है। इसका मुख्यालय नॉर्थ कैरोलाइना स्टेट यूनिवर्सिटी में है और यह सिलिकॉन कार्बाइड (SiC) और गैलियम नाइट्राइड (GaN) पावर इलेक्ट्रॉनिक्स पर काम करने वाले अर्धचालक निर्माताओं, विश्वविद्यालयों और राष्ट्रीय प्रयोगशालाओं को एक साथ लाता है। 3 दिसंबर 2026 को विभाग और पावरअमेरिका ने सामग्री, चिप, पैकेजिंग और उपकरणों से जुड़ी 24 सहयोगी परियोजनाओं के लिए कुल 20.8 मिलियन अमेरिकी डॉलर की घोषणा की, जिसमें लागत में भागीदारों का 11.3 मिलियन डॉलर का योगदान शामिल है।
@@ -118,3 +120,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "पावरअमेरिका संस्थान (PowerAmerica Institute)." संस्करण f2c3c4dd, 2026-12-08. https://mimirwiki.com/hi/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/poweramerica-institute](https://mimirwiki.com/hi/wiki/poweramerica-institute)

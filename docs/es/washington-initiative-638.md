@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/washington-initiative-638](https://mimirwiki.com/es/wiki/washington-initiative-638)
+
 # Iniciativa 638 del estado de Washington (IL26-638)
 
 > La Iniciativa 638 del estado de Washington, denominada oficialmente Iniciativa ante la Legislatura IL26-638, regula quién puede participar en el deporte escolar femenino. Quedó certificada el 3 de diciembre de 2026 con los resultados de las elecciones generales del 3 de noviembre. Ese mismo día, la jueza Maureen McKee, del Tribunal Superior del condado de King, suspendió cautelarmente su aplicación mientras se tramita el litigio, por lo que siguen vigentes las reglas anteriores. El 4 de diciembre se presentaron escritos de apelación para solicitar la revisión de la medida cautelar por la Corte Suprema del estado de Washington.
@@ -116,3 +118,6 @@ Al 5 de diciembre de 2026, aún no. La resolución del 3 de diciembre fue una me
 ## Citar esta página
 
 Mimirwiki. "Iniciativa 638 del estado de Washington (IL26-638)." Versión 079d679d, 2026-12-05. https://mimirwiki.com/es/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/washington-initiative-638](https://mimirwiki.com/es/wiki/washington-initiative-638)

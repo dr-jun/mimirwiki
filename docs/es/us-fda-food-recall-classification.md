@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/us-fda-food-recall-classification](https://mimirwiki.com/es/wiki/us-fda-food-recall-classification)
+
 # Clasificación de las retiradas de alimentos de la FDA
 
 > Según la subparte C de la parte 7 del 21 CFR, la FDA clasifica las retiradas de alimentos y otros productos que regula en tres clases: I, si existe una probabilidad razonable de consecuencias graves para la salud o de muerte; II, si el daño puede ser temporal o médicamente reversible, o el riesgo de daño grave es remoto; y III, si es improbable que el producto cause efectos adversos para la salud.
@@ -132,3 +134,6 @@ La sección 423 de la Ley Federal de Alimentos, Medicamentos y Cosméticos (21 U
 ## Citar esta página
 
 Mimirwiki. "Clasificación de las retiradas de alimentos de la FDA." Versión 5eb98018, 2026-12-07. https://mimirwiki.com/es/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/us-fda-food-recall-classification](https://mimirwiki.com/es/wiki/us-fda-food-recall-classification)

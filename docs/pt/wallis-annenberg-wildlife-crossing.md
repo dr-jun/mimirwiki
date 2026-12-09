@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wallis-annenberg-wildlife-crossing
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/pt/wiki/wallis-annenberg-wildlife-crossing)
+
 # Passagem de fauna Wallis Annenberg
 
 > A passagem de fauna Wallis Annenberg atravessa 10 faixas da rodovia U.S. 101 em Liberty Canyon, no condado de Los Angeles, na Califórnia, e reconecta as montanhas de Santa Mônica às colinas de Simi. Construída em uma parceria público-privada com a Caltrans, foi inaugurada em 2 de dezembro de 2026 com uma cerimônia de corte de fita. O Serviço Nacional de Parques dos Estados Unidos (NPS) coordena o monitoramento científico com câmeras remotas para avaliar a travessia de espécies e a conectividade entre os habitats.
@@ -114,3 +116,6 @@ Até 5 de dezembro de 2026, ainda não havia resultados de longo prazo. O monito
 ## Citar esta página
 
 Mimirwiki. "Passagem de fauna Wallis Annenberg." Versão 2ea11ce5, 2026-12-05. https://mimirwiki.com/pt/wiki/wallis-annenberg-wildlife-crossing
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/wallis-annenberg-wildlife-crossing](https://mimirwiki.com/pt/wiki/wallis-annenberg-wildlife-crossing)

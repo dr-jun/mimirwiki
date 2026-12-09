@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/it/wiki/korea-household-finance-and-welfare-survey)
+
 # Indagine sulle finanze e sulle condizioni di vita delle famiglie in Corea del Sud
 
 > L'Indagine sulle finanze e sulle condizioni di vita delle famiglie è un'indagine statistica nazionale annuale condotta dal Ministero dei dati e della statistica della Corea del Sud, dalla Banca di Corea e dal Servizio di vigilanza finanziaria. I risultati del 2026, pubblicati il 3 dicembre 2026, riportano attività medie per famiglia di 594,78 milioni di won sudcoreani (KRW) e passività medie di 96,79 milioni a fine marzo 2026. Per il 2025, il reddito medio familiare è stato di 75,87 milioni di KRW e il coefficiente di Gini è stato pari a 0,327.
@@ -123,3 +125,6 @@ L'indagine è elaborata congiuntamente dal Ministero dei dati e della statistica
 ## Cita questa pagina
 
 Mimirwiki. "Indagine sulle finanze e sulle condizioni di vita delle famiglie in Corea del Sud." Versione f0d0501a, 2026-12-04. https://mimirwiki.com/it/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/it/wiki/korea-household-finance-and-welfare-survey)

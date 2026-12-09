@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shodo-japanese-calligraphy
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/hi/wiki/shodo-japanese-calligraphy)
+
 # शोदो (जापानी सुलेख)
 
 > शोदो कूची, स्याही, स्याही घिसने की शिला और कागज़ से कांजी और काना लिखने की पारंपरिक जापानी कला और सामाजिक प्रथा है। इसमें मुहरों की नक्काशी (तेन्कोकु), नववर्ष का काकिज़ोमे, पत्र लेखन और अतिथि पुस्तिकाओं में हस्ताक्षर शामिल हैं। 1 दिसंबर 2026 को यूनेस्को ने 'शोदो, जापान में सुलेख' (संख्या 02263) को मानवता की अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में जापान की 24वीं प्रविष्टि के रूप में दर्ज किया।
@@ -121,3 +123,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "शोदो (जापानी सुलेख)." संस्करण 6e5f2e57, 2026-12-05. https://mimirwiki.com/hi/wiki/shodo-japanese-calligraphy
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/shodo-japanese-calligraphy](https://mimirwiki.com/hi/wiki/shodo-japanese-calligraphy)

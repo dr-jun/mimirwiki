@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-photos-recap
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/google-photos-recap](https://mimirwiki.com/ru/wiki/google-photos-recap)
+
 # Итоги года в Google Фото
 
 > Функция «Итоги года» появилась в Google Фото в декабре 2024 года. Третий выпуск начал распространяться 7 декабря 2026 года в приложениях для Android и iOS. В декабре он доступен в карусели избранных воспоминаний и на вкладке «Коллекции». В выпуске 2026 года можно заменять фотографии, скрывать отдельных людей, выбирать музыку и редактировать ролики с помощью шаблонов CapCut. Пользователям, включившим функции Gemini в Google Фото, также доступны созданные Gemini подписи и тематические истории.
@@ -122,3 +124,6 @@ Google распространяет «Итоги 2026 года» поэтапн�
 ## Цитировать эту страницу
 
 Mimirwiki. "Итоги года в Google Фото." Версия 2c60ba9e, 2026-12-08. https://mimirwiki.com/ru/wiki/google-photos-recap
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/google-photos-recap](https://mimirwiki.com/ru/wiki/google-photos-recap)

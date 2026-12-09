@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-food-allergen-labeling
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/us-food-allergen-labeling](https://mimirwiki.com/wiki/us-food-allergen-labeling)
+
 # U.S. Food Allergen Labeling
 
 > U.S. food allergen labeling under FALCPA (2004) and the FASTER Act (2021) requires FDA-regulated packaged foods to declare nine major allergens (milk, egg, fish, Crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and sesame) in the ingredient list or a "Contains" statement. Voluntary advisory statements (such as "may contain") are not legally required, while undeclared allergens trigger FDA-monitored recalls.
@@ -123,3 +125,6 @@ Abdallah Candies voluntarily recalled lot 0BE1 of 8 oz Plain Chocolate Fudge (UP
 ## Cite this page
 
 Mimirwiki. "U.S. Food Allergen Labeling." Version 7a1e27f1, 2026-11-30. https://mimirwiki.com/wiki/us-food-allergen-labeling
+---
+
+Canonical page: [https://mimirwiki.com/wiki/us-food-allergen-labeling](https://mimirwiki.com/wiki/us-food-allergen-labeling)

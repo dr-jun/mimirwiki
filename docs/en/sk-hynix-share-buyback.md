@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/sk-hynix-share-buyback](https://mimirwiki.com/wiki/sk-hynix-share-buyback)
+
 # SK hynix Share Repurchase Program
 
 > In August 2026, SK hynix approved a KRW 40 trillion share repurchase and full cancellation, the largest in South Korean listed company history, and raised its 2025 to 2027 return target to over 50% of cumulative FCF. By October 28, 2026, SK hynix reported completing the KRW 40 trillion buyback, resolved a new KRW 20 trillion repurchase (KRW 10 trillion for cancellation, KRW 10 trillion for employee compensation), and according to Yonhap News on November 27 doubled its daily purchase order limit from about 350,000 to 700,000 shares.
@@ -120,3 +122,6 @@ No. All KRW 40 trillion of shares under the August 2026 resolution were designat
 ## Cite this page
 
 Mimirwiki. "SK hynix Share Repurchase Program." Version ea09a7cc, 2026-11-29. https://mimirwiki.com/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/wiki/sk-hynix-share-buyback](https://mimirwiki.com/wiki/sk-hynix-share-buyback)

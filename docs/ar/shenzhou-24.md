@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/shenzhou-24
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/shenzhou-24](https://mimirwiki.com/ar/wiki/shenzhou-24)
+
 # شنتشو-24
 
 > شنتشو-24 هي رحلة فضائية صينية مأهولة أُطلقت في 25 نوفمبر 2026 من جيوتشيوان إلى محطة تيانقونغ الفضائية، وعلى متنها القائد تانغ هونغبو، ووو يي، وأول رائد فضاء أجنبي في تيانقونغ، أخصائي الحمولة الباكستاني محمد زيشان علي. وبعد مهمة علمية مشتركة لمدة خمسة أيام وتسليم المهام في 28 نوفمبر، عاد علي في 30 نوفمبر على متن شنتشو-23، بينما بقي تشو يانغتشو في تيانقونغ لإجراء تجربة مدارية لمدة عام واحد مع تانغ هونغبو ووو يي.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شنتشو-24." الإصدار f2f6a57b, 2026-12-01. https://mimirwiki.com/ar/wiki/shenzhou-24
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/shenzhou-24](https://mimirwiki.com/ar/wiki/shenzhou-24)

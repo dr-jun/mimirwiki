@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/prelude-9b
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/prelude-9b](https://mimirwiki.com/hi/wiki/prelude-9b)
+
 # Prelude 9B
 
 > Prelude 9B, OpenEuroLLM का 9.095 अरब पैरामीटर वाला डेंस आधार भाषा मॉडल है, जो Apache 2.0 के तहत ओपन-सोर्स है। इसे CINECA के Leonardo सुपरकंप्यूटर पर मुख्यतः यूरोपीय भाषाओं पर केंद्रित 35 भाषा समूहों के लगभग 10 ट्रिलियन टोकन पर प्रशिक्षित किया गया। आगे की फ़ाइन-ट्यूनिंग के लिए इसके चेकपॉइंट, प्रशिक्षण डेटा, कॉन्फ़िगरेशन और मूल्यांकन परिणाम उपलब्ध हैं।
@@ -138,3 +140,6 @@ Prelude 9B को लगभग 10 ट्रिलियन टोकन पर �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Prelude 9B." संस्करण 7861ea89, 2026-12-04. https://mimirwiki.com/hi/wiki/prelude-9b
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/prelude-9b](https://mimirwiki.com/hi/wiki/prelude-9b)

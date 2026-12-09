@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund)
+
 # 韩国股市稳定基金
 
 > 该基金采用按需缴资机制，由独立的投资管理委员会负责投资决策。基金于2020年认缴10.76万亿韩元，2022年曾筹备重启，两次均未实际买入股票。市场波动加剧后，委员会于2026年11月29日通过出资调用决议，出资机构于11月30日开始缴款，并与韩国金融委员会就扩大基金规模达成一致。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国股市稳定基金." 版本 99b973a8, 2026-11-30. https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund)

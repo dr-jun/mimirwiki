@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/indonesian-rainy-season
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/indonesian-rainy-season](https://mimirwiki.com/fr/wiki/indonesian-rainy-season)
+
 # Saison des pluies en Indonésie
 
 > La saison des pluies en Indonésie est la période humide liée à la mousson. Son début et son intensité varient selon les îles. Dans son bulletin du 3 décembre 2026 pour la période du 4 au 10 décembre, la BMKG a estimé qu’elle avait commencé sur 41,3 % du territoire et signalé des précipitations atteignant 216 mm par jour au Kalimantan occidental. Le 4 décembre, la BNPB a recensé des inondations et des phénomènes météorologiques extrêmes dans sept provinces.
@@ -131,3 +133,6 @@ Le bulletin quotidien de la BNPB du 4 décembre 2026 a recensé des inondations 
 ## Citer cette page
 
 Mimirwiki. "Saison des pluies en Indonésie." Version d5b6c523, 2026-12-04. https://mimirwiki.com/fr/wiki/indonesian-rainy-season
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/indonesian-rainy-season](https://mimirwiki.com/fr/wiki/indonesian-rainy-season)

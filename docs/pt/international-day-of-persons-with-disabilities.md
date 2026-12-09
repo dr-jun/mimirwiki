@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/pt/wiki/international-day-of-persons-with-disabilities)
+
 # Dia Internacional das Pessoas com Deficiência
 
 > Proclamado pela Resolução 47/3 da Assembleia Geral das Nações Unidas em 1992, o Dia Internacional das Pessoas com Deficiência é celebrado anualmente em 3 de dezembro. A edição de 2026 marca o 20.º aniversário da adoção da Convenção sobre os Direitos das Pessoas com Deficiência (CDPD), com a Sede da ONU programando um evento comemorativo virtual em 3 de dezembro de 2026, das 10h00 às 13h00 EST. Em sua mensagem de 2026, o secretário-geral da ONU, António Guterres, destaca que mais de 90% dos países contam hoje com leis que garantem os direitos das pessoas com deficiência, alertando ao mesmo tempo que o progresso real continua desigual.
@@ -122,3 +124,6 @@ A celebração de 3 de dezembro é uma campanha anual não vinculante de conscie
 ## Citar esta página
 
 Mimirwiki. "Dia Internacional das Pessoas com Deficiência." Versão cf5d6630, 2026-12-02. https://mimirwiki.com/pt/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/pt/wiki/international-day-of-persons-with-disabilities)

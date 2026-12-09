@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/rba-cash-rate-target](https://mimirwiki.com/ar/wiki/rba-cash-rate-target)
+
 # المستوى المستهدف لسعر الفائدة النقدية لدى بنك الاحتياطي الأسترالي
 
 > المستوى المستهدف لسعر الفائدة النقدية هو الأداة الرئيسية للسياسة النقدية في أستراليا. ويحدده مجلس السياسة النقدية في بنك الاحتياطي الأسترالي ثماني مرات سنويًا لإبقاء تضخم أسعار المستهلكين بين 2% و3% ودعم تحقيق التوظيف الكامل. وفي 8 ديسمبر 2026، أبقى المجلس هذا المستوى بالإجماع عند 4.85%، مشيرًا إلى ضغوط تضخمية واسعة النطاق ومخاطر ارتفاع التضخم بفعل أسعار الوقود والتكاليف المحلية.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "المستوى المستهدف لسعر الفائدة النقدية لدى بنك الاحتياطي الأسترالي." الإصدار 71bfad44, 2026-12-08. https://mimirwiki.com/ar/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/rba-cash-rate-target](https://mimirwiki.com/ar/wiki/rba-cash-rate-target)

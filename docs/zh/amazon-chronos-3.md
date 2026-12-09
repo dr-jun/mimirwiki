@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-chronos-3
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/amazon-chronos-3](https://mimirwiki.com/zh/wiki/amazon-chronos-3)
+
 # Amazon Chronos-3
 
 > Chronos-3 提供五种规格，从 2500 万参数的 chronos-3-tiny 到 15 亿参数的 chronos-3-large，支持单变量、多变量及纳入协变量的零样本预测。与 Chronos-2 相比，最大上下文长度从 8,192 个时间步增至 32,768 个，输出分位数从 21 个增至 103 个（0.001 至 0.999）。它新增自然语言引导，由独立的大语言模型将事件描述转换为结构化文本，并可直接预测总和、最大值和最小值的概率分布。发布博客、GitHub v3.0.0 标签、PyPI 3.0.0 软件包及 Hugging Face 模型卡均标注为 2026 年 12 月 4 日，README 的 News 条目则标注为 12 月 6 日。
@@ -116,3 +118,6 @@ Chronos-3 将最大上下文长度从 8,192 个时间步增至 32,768 个，将�
 ## 引用本页
 
 Mimirwiki. "Amazon Chronos-3." 版本 584e716c, 2026-12-07. https://mimirwiki.com/zh/wiki/amazon-chronos-3
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/amazon-chronos-3](https://mimirwiki.com/zh/wiki/amazon-chronos-3)

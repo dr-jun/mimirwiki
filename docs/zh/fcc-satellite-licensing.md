@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-satellite-licensing
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/fcc-satellite-licensing](https://mimirwiki.com/zh/wiki/fcc-satellite-licensing)
+
 # 美国联邦通信委员会卫星许可
 
 > FCC依据《美国法典》第47编第301条和《美国联邦法规汇编》第47篇第25部分，在作出附条件批准前审查卫星申请、频谱共享、轨道碎片减缓措施及部署里程碑。2026年11月25日，FCC太空局发布DA 26-1273号命令，有条件地授权SpaceX由最多100万颗非地球静止轨道（NGSO）卫星组成的Starmind轨道数据中心星座使用Ka波段开展备用遥测、跟踪与指令（TT&C），并将首颗卫星的发射期限定为2033年11月25日。
@@ -117,3 +119,6 @@ DA 26-1273号命令授权使用18.8至19.3 GHz和28.6至29.1 GHz频段开展备�
 ## 引用本页
 
 Mimirwiki. "美国联邦通信委员会卫星许可." 版本 cca26c30, 2026-11-30. https://mimirwiki.com/zh/wiki/fcc-satellite-licensing
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/fcc-satellite-licensing](https://mimirwiki.com/zh/wiki/fcc-satellite-licensing)

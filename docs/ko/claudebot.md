@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claudebot
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/claudebot](https://mimirwiki.com/ko/wiki/claudebot)
+
 # ClaudeBot
 
 > ClaudeBot은 Anthropic이 생성형 AI 모델용 공개 웹 콘텐츠를 수집하기 위해 운영하는 학습용 웹 크롤러이다. Anthropic은 검색 색인을 담당하는 Claude-SearchBot과 사용자 요청에 따라 페이지를 불러오는 Claude-User를 ClaudeBot과 구분해 운영한다. 사이트 소유자는 robots.txt 지시문으로 ClaudeBot을 차단하거나 속도를 제한할 수 있으며, Anthropic은 2026년 10월 30일부터 IETF aipref 초안 기반의 학습 선호 신호도 인식한다.
@@ -198,3 +200,6 @@ Anthropic, PBC는 2026년 11월 17일 SEC에 제출한 Form S-1 수정신고서 
 ## 이 문서 인용하기
 
 Mimirwiki. "ClaudeBot." 버전 4fd4f3a0, 2026-11-25. https://mimirwiki.com/ko/wiki/claudebot
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/claudebot](https://mimirwiki.com/ko/wiki/claudebot)

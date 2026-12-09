@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/section-301-trade-act](https://mimirwiki.com/hi/wiki/section-301-trade-act)
+
 # 1974 के व्यापार अधिनियम की धारा 301 (Section 301 of the Trade Act of 1974)
 
 > 1974 के व्यापार अधिनियम की धारा 301 संयुक्त राज्य व्यापार प्रतिनिधि (USTR) को अमेरिकी वाणिज्य को प्रतिबंधित करने वाली अनुचित विदेशी व्यापार प्रथाओं की जांच करने और प्रतिक्रियात्मक शुल्कों का प्रस्ताव करने का अधिकार देती है। 25 नवंबर 2026 को, USTR ने विनिर्माण में अतिरिक्त क्षमता के विषय पर 14 व्यापारिक भागीदारों के लिए सकारात्मक निर्धारण और शुल्क प्रस्ताव जारी किए। टिप्पणियां 5 जनवरी 2027 तक स्वीकार की जाएंगी और सुनवाई 25 जनवरी 2027 से शुरू होगी।
@@ -119,3 +121,6 @@ USTR ने बांग्लादेश, कंबोडिया, चीन,
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "1974 के व्यापार अधिनियम की धारा 301 (Section 301 of the Trade Act of 1974)." संस्करण 33c45552, 2026-11-27. https://mimirwiki.com/hi/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/section-301-trade-act](https://mimirwiki.com/hi/wiki/section-301-trade-act)

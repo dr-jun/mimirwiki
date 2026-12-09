@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/changxin-memory-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/changxin-memory-technologies](https://mimirwiki.com/de/wiki/changxin-memory-technologies)
+
 # ChangXin Memory Technologies
 
 > ChangXin Memory Technologies (CXMT) ist Chinas größter inländischer DRAM-Hersteller mit Fabriken in Hefei, Peking und Shanghai und liefert konventionellen, mobilen und DDR5-Speicher. Nach der Notierung an der STAR-Market der Shanghai Stock Exchange am 27. Juli 2026, bei der 57,92 Milliarden Yuan eingeworben wurden, veröffentlicht CXMT offizielle Börsenmeldungen. Medienberichte über eine kommerzielle HBM-Serienfertigung und Kundenqualifizierung sind in den Primärdokumenten des Unternehmens jedoch nicht belegt.
@@ -117,3 +119,6 @@ Nein. Stand 28. November 2026 werden Berichte über eine kommerzielle HBM-Serien
 ## Diese Seite zitieren
 
 Mimirwiki. "ChangXin Memory Technologies." Version 96823e80, 2026-11-28. https://mimirwiki.com/de/wiki/changxin-memory-technologies
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/changxin-memory-technologies](https://mimirwiki.com/de/wiki/changxin-memory-technologies)

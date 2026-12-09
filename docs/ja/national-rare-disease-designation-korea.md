@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ja/wiki/national-rare-disease-designation-korea)
+
 # 韓国の国家管理対象希少疾患指定制度
 
 > 韓国の国家管理対象希少疾患指定制度は、疾病管理庁（KDCA）が毎年希少疾患を指定し、患者を国民健康保険の自己負担軽減、医療費支援、ゲノム診断支援に結びつける制度である。2026年11月24日、KDCAは77疾患を新たに指定し、健康保険政策審議委員会による最終審議を待つ状態で、指定総数は1,465に拡大した。
@@ -122,3 +124,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の国家管理対象希少疾患指定制度." 版 cc4d480b, 2026-11-26. https://mimirwiki.com/ja/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/ja/wiki/national-rare-disease-designation-korea)

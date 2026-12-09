@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cerebras-systems
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cerebras-systems](https://mimirwiki.com/ru/wiki/cerebras-systems)
+
 # Cerebras Systems
 
 > Cerebras Systems (NASDAQ: CBRS)  -  компания из Саннивейла, штат Калифорния, разрабатывающая процессоры Wafer-Scale Engine и системы CS-3 для ИИ. 1 декабря 2026 года Cerebras и NVIDIA объявили о многолетнем сотрудничестве: стойки NVIDIA GB300 NVL72 обрабатывают входные запросы, системы Cerebras CS-3 генерируют токены, а NVIDIA Dynamo координирует оба этапа.
@@ -120,3 +122,6 @@ Cerebras Systems выпускает процессоры для ИИ разме�
 ## Цитировать эту страницу
 
 Mimirwiki. "Cerebras Systems." Версия 6a3937af, 2026-12-03. https://mimirwiki.com/ru/wiki/cerebras-systems
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cerebras-systems](https://mimirwiki.com/ru/wiki/cerebras-systems)

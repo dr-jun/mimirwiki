@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/wiki/seasonal-influenza-surveillance-korea)
+
 # Seasonal Influenza Surveillance in South Korea
 
 > Seasonal influenza surveillance in South Korea is a sentinel monitoring system run by the Korea Disease Control and Prevention Agency (KDCA) tracking outpatient influenza-like illness (ILI) rates, laboratory virus detection rates, and sentinel hospitalizations. For Week 47 (November 15-21, 2026), KDCA reported 41.1 ILI cases per 1,000 outpatients (fifth straight weekly rise) and a 37.7% virus detection rate, up from 33.1%.
@@ -126,3 +128,6 @@ No. KDCA's hospital-level (970) and tertiary-hospital (135) figures count admiss
 ## Cite this page
 
 Mimirwiki. "Seasonal Influenza Surveillance in South Korea." Version aad0c9a2, 2026-11-27. https://mimirwiki.com/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/wiki/seasonal-influenza-surveillance-korea)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/little-snitch-7
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/little-snitch-7](https://mimirwiki.com/ko/wiki/little-snitch-7)
+
 # 리틀 스니치 7
 
 > 리틀 스니치 7(버전 7.0, 빌드 8100)은 macOS 15.4~27을 지원하는 macOS 앱 네트워크 감시·차단 도구이다. 낯선 연결 경고 시 이용자가 직접 요청할 때만 EU 서버(미캐시 시 Anthropic 활용)를 통해 목적지를 설명해 주는 Research Assistant를 추가했고, 기존 상태 메뉴를 대화형 Control Center로 전면 개편했다.
@@ -118,3 +120,6 @@ macOS 15.4부터 macOS 27 Golden Gate까지 지원하며, 개발사는 macOS 30�
 ## 이 문서 인용하기
 
 Mimirwiki. "리틀 스니치 7." 버전 edbd3655, 2026-12-08. https://mimirwiki.com/ko/wiki/little-snitch-7
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/little-snitch-7](https://mimirwiki.com/ko/wiki/little-snitch-7)

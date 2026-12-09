@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/ibuprofen](https://mimirwiki.com/it/wiki/ibuprofen)
+
 # Ibuprofene
 
 > L'ibuprofene è un FANS usato per trattare dolore, infiammazione e febbre, disponibile senza prescrizione in dosi da 200 mg e su prescrizione in compresse da 400 mg, 600 mg e 800 mg. Nel novembre 2026, GSMS ha richiamato volontariamente negli Stati Uniti un lotto su prescrizione (GS069303, NDC 51407-841-05) di compresse da 800 mg, per possibili particelle di alluminio sulla superficie.
@@ -134,3 +136,6 @@ Il foglio illustrativo della FDA e MedlinePlus riportano avvertenze in riquadro 
 ## Cita questa pagina
 
 Mimirwiki. "Ibuprofene." Versione 8b243bc8, 2026-11-26. https://mimirwiki.com/it/wiki/ibuprofen
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/ibuprofen](https://mimirwiki.com/it/wiki/ibuprofen)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/aaron-rodgers](https://mimirwiki.com/fr/wiki/aaron-rodgers)
+
 # Aaron Rodgers
 
 > Quadruple MVP de la NFL, Aaron Rodgers joue sa 22e saison sous le maillot des Steelers de Pittsburgh (6 victoires, 4 défaites). Le 2026-11-24, les Steelers ont annoncé que Mason Rudolph serait titulaire vendredi contre les Broncos de Denver et que Rodgers ne figurerait pas dans la feuille de match, après deux défaites consécutives.
@@ -130,3 +132,6 @@ Au 2026-11-25, les Steelers de Pittsburgh ont seulement annoncé que Rodgers ne 
 ## Citer cette page
 
 Mimirwiki. "Aaron Rodgers." Version c871dadc, 2026-11-25. https://mimirwiki.com/fr/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/aaron-rodgers](https://mimirwiki.com/fr/wiki/aaron-rodgers)

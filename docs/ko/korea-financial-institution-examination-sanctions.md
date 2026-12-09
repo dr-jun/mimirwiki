@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ko/wiki/korea-financial-institution-examination-sanctions)
+
 # 한국 금융기관 검사·제재 제도
 
 > 「금융위원회의 설치 등에 관한 법률」(제38조 검사 대상 기관)과 시행령, 「금융기관검사및제재에관한규정」에 근거해 정기검사와 수시검사 및 제재 절차가 운영된다. 2026년 11월 27일 금융위원회와 금융감독원은 합동으로 「금융행정 쇄신방안」을 발표해 정기검사를 경영실태평가·핵심취약부문 중심의 사전예방적 기능으로 명시하고, 수시검사 사전 통지를 7영업일 전으로 확대하며 긴급검사 통지 생략 사유를 좁히는 개편 방향을 제시했다.
@@ -118,3 +120,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 금융기관 검사·제재 제도." 버전 284ea95e, 2026-11-29. https://mimirwiki.com/ko/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ko/wiki/korea-financial-institution-examination-sanctions)

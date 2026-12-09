@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-quantum-act](https://mimirwiki.com/zh/wiki/eu-quantum-act)
+
 # 欧盟量子法案
 
 > 《欧盟量子法案》是欧盟委员会于2026年11月25日提出的立法提案，目标是到2030年把欧洲的量子研究转化为工业产品。该法案设立“欧洲量子框架倡议”，协调共享研究基础设施和供应链监测，推动后量子密码学的应用，并为主权技术股权基金奠定基础。
@@ -125,3 +127,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟量子法案." 版本 b7a835aa, 2026-11-26. https://mimirwiki.com/zh/wiki/eu-quantum-act
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-quantum-act](https://mimirwiki.com/zh/wiki/eu-quantum-act)

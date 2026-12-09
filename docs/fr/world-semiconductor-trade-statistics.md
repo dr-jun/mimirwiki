@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-semiconductor-trade-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/fr/wiki/world-semiconductor-trade-statistics)
+
 # World Semiconductor Trade Statistics
 
 > Fondée en 1986, World Semiconductor Trade Statistics (WSTS) est une organisation sectorielle à but non lucratif qui recueille directement auprès de ses membres des données mensuelles, trimestrielles et annuelles sur le chiffre d’affaires et les livraisons, pour plus de 150 catégories de produits dans quatre régions du monde. Elle publie des prévisions de marché établies par consensus au printemps et à l’automne. Dans ses prévisions d’automne publiées le 1er décembre 2026, elle tablait sur des ventes mondiales de semi-conducteurs de 1 800 milliards de dollars américains en 2026 (+127 %) et de 2 600 milliards en 2027 (+44,1 %).
@@ -125,3 +127,6 @@ Toute entreprise qui conçoit et commercialise des semi-conducteurs sous son pro
 ## Citer cette page
 
 Mimirwiki. "World Semiconductor Trade Statistics." Version 032bcc7c, 2026-12-05. https://mimirwiki.com/fr/wiki/world-semiconductor-trade-statistics
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/world-semiconductor-trade-statistics](https://mimirwiki.com/fr/wiki/world-semiconductor-trade-statistics)

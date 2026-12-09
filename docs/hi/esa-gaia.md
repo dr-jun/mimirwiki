@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-gaia
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/esa-gaia](https://mimirwiki.com/hi/wiki/esa-gaia)
+
 # ESA Gaia
 
 > 2 दिसंबर 2026 को ESA ने Gaia Data Release 4 (DR4) प्रकाशित किया, जो जुलाई 2014 से जनवरी 2020 के बीच एकत्रित 66 महीनों के अवलोकनों पर आधारित मिशन का पहला मुख्य डेटा रिलीज़ है। यह डेटासेट 400 टेराबाइट से अधिक का है और इसमें 2.8 अरब तारों व अन्य खगोलीय पिंडों के 1.5 ट्रिलियन अवलोकन शामिल हैं, जहाँ मुख्य शीर्षक में लगभग दो अरब की संख्या तारों को संदर्भित करती है जबकि 2.8 अरब में सभी देखे गए स्रोत शामिल हैं। DR4 में 23 नए खोजे गए निष्क्रिय तारकीय-द्रव्यमान वाले ब्लैक होल और हजारों संभावित बाह्यग्रहों को प्रमुखता दी गई है, और डेटा ESA Gaia Archive के माध्यम से वितरित किया जाता है।
@@ -123,3 +125,6 @@ Gaia DR4 कैटलॉग, सहायक फाइलें और दस्
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ESA Gaia." संस्करण 35cda348, 2026-12-02. https://mimirwiki.com/hi/wiki/esa-gaia
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/esa-gaia](https://mimirwiki.com/hi/wiki/esa-gaia)

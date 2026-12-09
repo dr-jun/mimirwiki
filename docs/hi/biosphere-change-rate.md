@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/biosphere-change-rate](https://mimirwiki.com/hi/wiki/biosphere-change-rate)
+
 # जीवमंडल में परिवर्तन की दर
 
 > जीवमंडल में परिवर्तन की दर बताती है कि भूवैज्ञानिक और आधुनिक कालमानों पर पृथ्वी के जीवित तंत्रों की जैव विविधता, जैवभार और पारिस्थितिक कार्य कितनी तेजी से बदलते हैं। 2 दिसंबर 2026 को Proceedings of the Royal Society B में प्रकाशित अध्ययन (DOI 10.1098/rspb.2026.1941) में लीसेस्टर विश्वविद्यालय के नेतृत्व वाले शोधकर्ताओं ने वर्तमान मानवजनित प्रभावों की तुलना 31 भूवैज्ञानिक प्रकरणों से की। उनके अनुसार, मानव गतिविधियों से जीवमंडल का क्षरण पृथ्वी के इतिहास में दूसरी सबसे तेज दर से हो रहा है। इससे अधिक दर केवल 6 करोड़ 60 लाख वर्ष पहले क्रिटेशस-पैलियोजीन काल के क्षुद्रग्रह टकराव के दौरान दर्ज हुई।
@@ -125,3 +127,6 @@ IPBES का वैश्विक आकलन दुनिया भर मे
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "जीवमंडल में परिवर्तन की दर." संस्करण 8c593edd, 2026-12-05. https://mimirwiki.com/hi/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/biosphere-change-rate](https://mimirwiki.com/hi/wiki/biosphere-change-rate)

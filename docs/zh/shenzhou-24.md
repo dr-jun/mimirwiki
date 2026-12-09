@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shenzhou-24
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/shenzhou-24](https://mimirwiki.com/zh/wiki/shenzhou-24)
+
 # 神舟二十四号
 
 > 神舟二十四号是2026年11月25日从酒泉发射前往天宫空间站的中国载人航天任务，乘组包括指令长汤洪波、Wu Yi及天宫首位外籍航天员 - 巴基斯坦载荷专家穆罕默德·齐尚·阿里。在完成5天联合科学任务并于11月28日交接后，阿里于11月30日搭乘神舟二十三号返回，朱杨柱留守天宫与汤洪波、Wu Yi开展一年期在轨试验。
@@ -121,3 +123,6 @@ CMSA评价此次圆满完成的5天联合飞行是将天宫空间站向国际合
 ## 引用本页
 
 Mimirwiki. "神舟二十四号." 版本 ed2e41b6, 2026-12-01. https://mimirwiki.com/zh/wiki/shenzhou-24
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/shenzhou-24](https://mimirwiki.com/zh/wiki/shenzhou-24)

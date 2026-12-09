@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/mfds-gift-fast-track](https://mimirwiki.com/ja/wiki/mfds-gift-fast-track)
+
 # 韓国食品医薬品安全処のGIFT迅速審査制度
 
 > GIFTは、重篤な疾患、希少疾患、治療の選択肢が乏しい疾患に対する革新的治療薬の審査期間を短縮するため、韓国の食品医薬品安全処（MFDS）が2022年9月に導入した制度である。GIFTの適用には、製造販売承認とは別に事前の指定が必要となる。2026年11月末と12月に公表された4年間の実績資料によると、2026年9月までに62品目が承認され、その84%が重篤な疾患または希少疾患を対象としていた。平均審査期間は66営業日だった。
@@ -130,3 +132,6 @@ GIFT指定を受けた候補品は、優先審査と規制上の支援を受け�
 ## このページを引用する
 
 Mimirwiki. "韓国食品医薬品安全処のGIFT迅速審査制度." 版 752623d9, 2026-12-06. https://mimirwiki.com/ja/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/mfds-gift-fast-track](https://mimirwiki.com/ja/wiki/mfds-gift-fast-track)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/content-delivery-network](https://mimirwiki.com/ko/wiki/content-delivery-network)
+
 # 콘텐츠 전송 네트워크
 
 > 콘텐츠 전송 네트워크(CDN)는 웹 콘텐츠의 사본을 최종 사용자와 가까운 여러 위치에 분산 저장해 전달하는 서버 네트워크이다. 클라이언트와 원본 서버 사이에서 관리형 공유 HTTP 캐시로 동작하며, 응답 지연을 낮추고 원본 서버 부하를 줄이며 가용성을 높인다. 관련된 IETF 문서는 HTTP 캐싱, 대상 지정 캐시 헤더, 애니캐스트 서비스 분산, CDN 상호 연결을 다룬다.
@@ -192,3 +194,6 @@ MDN Web Docs는 자체 호스팅과 비교해 세 가지 단점을 지적합니�
 ## 이 문서 인용하기
 
 Mimirwiki. "콘텐츠 전송 네트워크." 버전 ed5662f1, 2026-11-25. https://mimirwiki.com/ko/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/content-delivery-network](https://mimirwiki.com/ko/wiki/content-delivery-network)

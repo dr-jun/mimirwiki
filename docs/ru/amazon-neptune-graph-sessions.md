@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/amazon-neptune-graph-sessions
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ru/wiki/amazon-neptune-graph-sessions)
+
 # Amazon Neptune Graph Sessions
 
 > Amazon Neptune Graph Sessions представляет собой режим обработки графов в Amazon Neptune Analytics с масштабированием вычислительных ресурсов до нуля, выпущенный 27 ноября 2026 года. Сессии запускаются с 4 или 8 s-NCU и могут удваивать объём памяти. После 15 минут бездействия они автоматически останавливаются, сохраняя данные графа и векторные индексы, и возобновляют работу менее чем за 20 секунд.
@@ -127,3 +129,6 @@ Amazon Neptune Graph Sessions автоматически управляет жи
 ## Цитировать эту страницу
 
 Mimirwiki. "Amazon Neptune Graph Sessions." Версия e046b295, 2026-11-30. https://mimirwiki.com/ru/wiki/amazon-neptune-graph-sessions
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/amazon-neptune-graph-sessions](https://mimirwiki.com/ru/wiki/amazon-neptune-graph-sessions)

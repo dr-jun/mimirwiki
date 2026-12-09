@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-gaia
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/esa-gaia](https://mimirwiki.com/wiki/esa-gaia)
+
 # ESA Gaia
 
 > On December 2, 2026, ESA published Gaia Data Release 4 (DR4), the mission's first principal data release based on 66 months of observations collected between July 2014 and January 2020. The dataset exceeds 400 terabytes and comprises 1.5 trillion observations of 2.8 billion stars and other celestial objects, where the headline figure of roughly two billion refers to stars while 2.8 billion covers all observed sources. DR4 highlights 23 newly discovered dormant stellar-mass black holes and thousands of candidate exoplanets, with data distributed via the ESA Gaia Archive.
@@ -123,3 +125,6 @@ Gaia DR4 catalogs, auxiliary files, and documentation are available through the 
 ## Cite this page
 
 Mimirwiki. "ESA Gaia." Version 7243be10, 2026-12-02. https://mimirwiki.com/wiki/esa-gaia
+---
+
+Canonical page: [https://mimirwiki.com/wiki/esa-gaia](https://mimirwiki.com/wiki/esa-gaia)

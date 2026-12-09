@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/llms-txt
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/llms-txt](https://mimirwiki.com/ru/wiki/llms-txt)
+
 # llms.txt
 
 > llms.txt представляет собой предлагаемое веб-соглашение о публикации файла Markdown, обычно по адресу /llms.txt, с кратким обзором сайта для ИИ-агентов и ссылками на версии его основных страниц в Markdown без лишних элементов. Джереми Ховард опубликовал предложение 3 сентября 2024 года и выпустил вторую версию в августе 2026 года. Предложение открыто для обсуждения сообществом, а публикация файла необязательна.
@@ -171,3 +173,6 @@ llms.txt представляет собой предлагаемый файл �
 ## Цитировать эту страницу
 
 Mimirwiki. "llms.txt." Версия b3d3f3e5, 2026-11-21. https://mimirwiki.com/ru/wiki/llms-txt
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/llms-txt](https://mimirwiki.com/ru/wiki/llms-txt)

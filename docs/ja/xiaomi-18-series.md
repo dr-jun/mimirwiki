@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/xiaomi-18-series
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/xiaomi-18-series](https://mimirwiki.com/ja/wiki/xiaomi-18-series)
+
 # Xiaomi 18シリーズ
 
 > Xiaomi 18シリーズは、2026年末に発表されたXiaomiのフラッグシップスマートフォンシリーズである。Xiaomiとライカは11月17日にXiaomi 18 Proと18 Pro Maxを正式発表した。両機種は2 nmプロセスのSnapdragon 8 Elite Gen 6、ライカSummilux光学系を採用した2基の2億画素カメラ、2.7インチの背面ディスプレイを搭載する。日本では11月27日に発売され、フランスなど欧州市場でも展開された。標準モデルのXiaomi 18は12月3日に発表され、中国で先行発売される予定だが、正確な販売価格と世界各地での販売予定は未確認である。
@@ -126,3 +128,6 @@ Xiaomiとライカは2026年11月17日にXiaomi 18 Proと18 Pro Maxを発表し�
 ## このページを引用する
 
 Mimirwiki. "Xiaomi 18シリーズ." 版 7ed33e34, 2026-12-06. https://mimirwiki.com/ja/wiki/xiaomi-18-series
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/xiaomi-18-series](https://mimirwiki.com/ja/wiki/xiaomi-18-series)

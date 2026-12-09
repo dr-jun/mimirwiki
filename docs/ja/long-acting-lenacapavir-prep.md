@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ja/wiki/long-acting-lenacapavir-prep)
+
 # 長時間作用型レナカパビルによる曝露前予防（PrEP）
 
 > 世界保健機関（WHO）は2025年7月14日、注射用レナカパビルをHIV予防の新たな選択肢として推奨し、長時間作用型注射剤によるPrEPのHIV検査方針を更新した。欧州医薬品庁（EMA）は、HIV-1感染リスクが高い体重35 kg以上の成人と青少年を対象とするYeytuo（レナカパビル）の欧州公開審査報告書を公表した。投与開始前と6か月ごとの各注射前にHIV-1検査が必要である。
@@ -115,3 +117,6 @@ WHOの2025年7月14日のガイドラインは、各国の取り組みの指針�
 ## このページを引用する
 
 Mimirwiki. "長時間作用型レナカパビルによる曝露前予防（PrEP）." 版 f58c92ba, 2026-11-29. https://mimirwiki.com/ja/wiki/long-acting-lenacapavir-prep
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ja/wiki/long-acting-lenacapavir-prep)

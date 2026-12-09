@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus)
+
 # فيروس الجهاز التنفسي المخلوي (RSV)
 
 > فيروس الجهاز التنفسي المخلوي (RSV) فيروس تنفسي شائع قد يسبب التهاباً شديداً في الجهاز التنفسي السفلي لدى الرضع وكبار السن والأشخاص المصابين بحالات كامنة. وفي تحديثه للأسبوع 47 الصادر في 27 نوفمبر 2026، أفاد المركز الأوروبي للوقاية من الأمراض ومكافحتها (ECDC) بأن نشاط RSV في الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية لا يزال منخفضاً جداً بشكل عام، لكنه في ازدياد.
@@ -122,3 +124,6 @@ RSV فيروس تنفسي شائع يسبب عادةً أعراضاً خفيفة
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "فيروس الجهاز التنفسي المخلوي (RSV)." الإصدار 331e0e65, 2026-11-27. https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus)

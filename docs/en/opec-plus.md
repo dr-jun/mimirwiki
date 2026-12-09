@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/opec-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/opec-plus](https://mimirwiki.com/wiki/opec-plus)
+
 # OPEC+
 
 > OPEC+ is the coalition of OPEC and non-OPEC oil producers established under the December 10, 2016 Declaration of Cooperation to coordinate crude oil production via Ministerial Meetings and the bimonthly JMMC. On November 29, 2026, the 42nd Ministerial Meeting endorsed its Maximum Sustainable Production Capacity (MSC) assessment as a reference for 2027 baselines, with further consultant reviews for some countries running through March 2027.
@@ -121,3 +123,6 @@ Assisted by the OPEC Secretariat, the JMMC meets every two months to review glob
 ## Cite this page
 
 Mimirwiki. "OPEC+." Version d670fe02, 2026-12-01. https://mimirwiki.com/wiki/opec-plus
+---
+
+Canonical page: [https://mimirwiki.com/wiki/opec-plus](https://mimirwiki.com/wiki/opec-plus)

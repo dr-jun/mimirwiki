@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/pce-price-index](https://mimirwiki.com/wiki/pce-price-index)
+
 # Personal Consumption Expenditures Price Index
 
 > The PCE Price Index measures price changes in U.S. consumer spending (distinct from nominal PCE spending growth). For October 2026 (released 2026-11-25), BEA reported headline PCE inflation of +0.3% month over month (+3.8% year over year) and core PCE inflation of +0.3% month over month (+3.3% year over year), while current-dollar PCE spending rose 0.3% and real PCE was flat (0.0%).
@@ -113,3 +115,6 @@ BEA schedules the November 2026 Personal Income and Outlays release for December
 ## Cite this page
 
 Mimirwiki. "Personal Consumption Expenditures Price Index." Version 55fff4b3, 2026-11-26. https://mimirwiki.com/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/wiki/pce-price-index](https://mimirwiki.com/wiki/pce-price-index)

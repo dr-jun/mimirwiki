@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fortnite
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/fortnite](https://mimirwiki.com/it/wiki/fortnite)
+
 # Fortnite
 
 > Gestito da Epic Games, Fortnite è nato come gioco cooperativo di costruzione di fortini e si è ampliato con Battaglia reale, Zero costruzioni e una piattaforma per creatori basata su Fortnite Creativa, Unreal Editor per Fortnite (UEFN) e il linguaggio Verse. Gli eventi di fine capitolo segnano passaggi programmati nel gioco. La disponibilità dei server è consultabile in tempo reale su Epic Games Public Status.
@@ -112,3 +114,6 @@ Giocatori e sviluppatori possono consultare lo stato operativo in tempo reale e 
 ## Cita questa pagina
 
 Mimirwiki. "Fortnite." Versione 6b0f748b, 2026-11-30. https://mimirwiki.com/it/wiki/fortnite
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/fortnite](https://mimirwiki.com/it/wiki/fortnite)

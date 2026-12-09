@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ja/wiki/seasonal-influenza-surveillance-korea)
+
 # 韓国の季節性インフルエンザ監視
 
 > 韓国の季節性インフルエンザ監視は、韓国疾病管理予防庁（KDCA）が運営する定点監視システムで、外来のインフルエンザ様疾患（ILI）率、検査室でのウイルス検出率、定点病院の入院数を追跡している。2026年第47週（11月15日～21日）には、KDCAが外来患者1,000人あたり41.1のILI率（5週連続の上昇）と、33.1%から上昇した37.7%のウイルス検出率を報告した。
@@ -126,3 +128,6 @@ KDCAは、ILI率が外来患者1,000人あたり41.1（前週37.0から上昇）
 ## このページを引用する
 
 Mimirwiki. "韓国の季節性インフルエンザ監視." 版 7530eba2, 2026-11-27. https://mimirwiki.com/ja/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ja/wiki/seasonal-influenza-surveillance-korea)

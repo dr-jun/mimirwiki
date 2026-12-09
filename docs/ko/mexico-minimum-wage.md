@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mexico-minimum-wage](https://mimirwiki.com/ko/wiki/mexico-minimum-wage)
+
 # 멕시코 최저임금 제도
 
 > 멕시코 최저임금은 국가최저임금위원회(CONASAMI)가 일급 기준으로 결정하며 일반 지역과 북부 국경 자유지대(ZLFN), 직종별 기준을 구분한다. 2026년 12월 7일 멕시코 정부는 노·사·정 만장일치 합의로 2027년 1월 1일부터 일반 최저임금을 10.5%(일 315.04페소에서 348.12페소, 월환산 10,588.65페소), 북부 국경지대를 5%(일 440.87페소에서 462.91페소, 월환산 14,080.18페소) 인상한다고 발표했다.
@@ -130,3 +132,6 @@ CONASAMI의 연간 최저임금 의결 사항은 1월 1일 시행에 앞서 연�
 ## 이 문서 인용하기
 
 Mimirwiki. "멕시코 최저임금 제도." 버전 0f4a2b0a, 2026-12-08. https://mimirwiki.com/ko/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mexico-minimum-wage](https://mimirwiki.com/ko/wiki/mexico-minimum-wage)

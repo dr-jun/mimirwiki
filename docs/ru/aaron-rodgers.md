@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/aaron-rodgers](https://mimirwiki.com/ru/wiki/aaron-rodgers)
+
 # Аарон Роджерс
 
 > Аарон Роджерс  -  четырёхкратный самый ценный игрок НФЛ, квотербек «Питтсбург Стилерз» (6-4) в своём 22-м сезоне. 2026-11-24 «Стилерз» объявили, что в пятницу против «Денвер Бронкос» стартовать будет Мейсон Рудольф, а Роджерс не будет в составе, после двух поражений подряд.
@@ -130,3 +132,6 @@ CNN сообщил, что рейтинг пасователя Роджерса 
 ## Цитировать эту страницу
 
 Mimirwiki. "Аарон Роджерс." Версия b9a62b56, 2026-11-25. https://mimirwiki.com/ru/wiki/aaron-rodgers
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/aaron-rodgers](https://mimirwiki.com/ru/wiki/aaron-rodgers)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mini-frontier-lab](https://mimirwiki.com/ar/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Mini-Frontier-Lab (MFL) معيار أصدرته ميتا بالتعاون مع باحثين جامعيين في ديسمبر 2026. يختبر وكلاء الذكاء الاصطناعي في 29 مهمة بحثية مفتوحة في نماذج اللغة الكبيرة على عقدة بثماني وحدات معالجة رسومية، وفي تقييمات متسلسلة تشمل دورة كاملة من خمس مهام تبدأ بأوزان عشوائية وتنتهي بنموذج محادثة. وبين ثمانية نماذج متقدمة، بلغ أعلى معدل لبلوغ عتبة أداء الخبراء البشريين من محاولة واحدة (pass@1) 3.4%.
@@ -118,3 +120,6 @@ Mini-Frontier-Lab (MFL) هو معيار بحثي مفتوح المصدر أصد�
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Mini-Frontier-Lab." الإصدار 42209822, 2026-12-07. https://mimirwiki.com/ar/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mini-frontier-lab](https://mimirwiki.com/ar/wiki/mini-frontier-lab)

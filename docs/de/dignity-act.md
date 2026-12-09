@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/dignity-act](https://mimirwiki.com/de/wiki/dignity-act)
+
 # Dignity Act (H.R. 4393)
 
 > Der Dignity Act (H.R. 4393) ist ein überparteiliches Einwanderungsgesetz, das im 119. Kongress des US-Repräsentantenhauses von den Abgeordneten María Elvira Salazar und Veronica Escobar eingebracht wurde. Er sieht vor, Grenzdurchsetzung und verpflichtendes E-Verify mit einem siebenjährigen, verlängerbaren Dignity Program für berechtigte Einwanderer ohne Aufenthaltsstatus zu verbinden. Im November 2026 erreichte er 56 Mitunterzeichner im Kongress. Er ist jedoch weiterhin ein vorgeschlagenes Gesetz und kein verabschiedetes Recht.
@@ -116,3 +118,6 @@ Der Entwurf wird gemeinsam von der republikanischen Abg. María Elvira Salazar a
 ## Diese Seite zitieren
 
 Mimirwiki. "Dignity Act (H.R. 4393)." Version 4c6196b8, 2026-11-28. https://mimirwiki.com/de/wiki/dignity-act
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/dignity-act](https://mimirwiki.com/de/wiki/dignity-act)

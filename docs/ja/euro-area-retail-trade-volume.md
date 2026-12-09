@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ja/wiki/euro-area-retail-trade-volume)
+
 # ユーロ圏小売販売数量指数
 
 > ユーロ圏小売販売数量指数は、ユーロ圏とEUの小売売上高から物価変動の影響を除き、実質的な販売数量を測るEurostatの月次指標である。2026年12月4日公表の速報値では、同年10月の小売販売数量は、季節調整済みの前月比でユーロ圏が0.4%増、EUが0.3%増、前年同月比でユーロ圏が0.1%増、EUが0.7%増だった。
@@ -127,3 +129,6 @@ Eurostatは2026年12月4日、季節調整済みの小売販売数量が前月�
 ## このページを引用する
 
 Mimirwiki. "ユーロ圏小売販売数量指数." 版 7f55a82c, 2026-12-04. https://mimirwiki.com/ja/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ja/wiki/euro-area-retail-trade-volume)

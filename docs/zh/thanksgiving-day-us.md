@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/thanksgiving-day-us](https://mimirwiki.com/zh/wiki/thanksgiving-day-us)
+
 # 感恩节（美国）
 
 > 感恩节是美国联邦假日，定于每年十一月第四个星期四（2026年为2026年11月26日），该日期于1941年12月由国会确定。2026年，梅西百货推出第100届感恩节游行，并在NBC、Telemundo和Peacock播出；AAA预计将有8150万美国人出行至少50英里。
@@ -129,3 +131,6 @@ AAA于2026年11月16日预测，2026年11月24日至11月30日期间，将有815
 ## 引用本页
 
 Mimirwiki. "感恩节（美国）." 版本 5ca0f170, 2026-11-25. https://mimirwiki.com/zh/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/thanksgiving-day-us](https://mimirwiki.com/zh/wiki/thanksgiving-day-us)

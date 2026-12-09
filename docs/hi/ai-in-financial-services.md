@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ai-in-financial-services](https://mimirwiki.com/hi/wiki/ai-in-financial-services)
+
 # वित्तीय सेवाओं में AI
 
 > वित्तीय सेवाओं में AI से तात्पर्य संचालन, IT और निर्णय-प्रक्रिया में वित्तीय फर्मों द्वारा मशीन लर्निंग और जनरेटिव AI के उपयोग से है, और उससे उत्पन्न बाज़ार-व्यापी स्थिरता जोखिमों से भी। अक्टूबर 2026 में सर्वेक्षण में शामिल यूके की 86% वित्तीय फर्मों ने AI के उपयोग की सूचना दी, और 26 नवंबर 2026 को बैंक ऑफ इंग्लैंड ने चेतावनी दी कि AI-संबंधित उधारी और साझा निर्भरताएँ प्रणालीगत झटकों को बढ़ा सकती हैं।
@@ -117,3 +119,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "वित्तीय सेवाओं में AI." संस्करण 8e485daa, 2026-11-27. https://mimirwiki.com/hi/wiki/ai-in-financial-services
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ai-in-financial-services](https://mimirwiki.com/hi/wiki/ai-in-financial-services)

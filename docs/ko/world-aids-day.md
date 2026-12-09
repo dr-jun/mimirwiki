@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/world-aids-day](https://mimirwiki.com/ko/wiki/world-aids-day)
+
 # 세계 에이즈의 날
 
 > 세계 에이즈의 날은 1988년부터 매년 12월 1일 기념하는 국제 보건 캠페인으로, HIV 예방·검사·항레트로바이러스 치료 접근성 확대와 인식 개선을 목표로 한다. 2026년 WHO와 UNAIDS는 '에이즈 종식은 접근성에서 시작된다'를 주제로 삼아, 2025년 전 세계 HIV 감염인 4,100만 명 중 약 900만 명이 여전히 치료에 접근하지 못하는 격차를 강조했다.
@@ -129,3 +131,6 @@ ECDC와 WHO 유럽지역사무소는 2026년 11월 30일 보고서에서 2025년
 ## 이 문서 인용하기
 
 Mimirwiki. "세계 에이즈의 날." 버전 0b3e4705, 2026-11-30. https://mimirwiki.com/ko/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/world-aids-day](https://mimirwiki.com/ko/wiki/world-aids-day)

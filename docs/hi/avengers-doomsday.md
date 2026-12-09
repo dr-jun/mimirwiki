@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/avengers-doomsday
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/avengers-doomsday](https://mimirwiki.com/hi/wiki/avengers-doomsday)
+
 # एवेंजर्स: डूम्सडे
 
 > एंथनी और जो रूसो द्वारा निर्देशित तथा स्टीफन मैकफीली और माइकल वाल्ड्रॉन द्वारा लिखित एवेंजर्स: डूम्सडे को PG-13 रेटिंग मिली है और यह तीन अलग-अलग ब्रह्मांडों के नायकों को एक अस्तित्वगत खतरे के सामने एक साथ लाती है। मार्वल स्टूडियोज ने 26 मार्च 2025 को निर्माण शुरू होने और शुरुआती कलाकारों की घोषणा की, 25 सितंबर 2026 को एवेंजर्स: एंडगेम की सिनेमाघरों में पुनः रिलीज़ के दौरान इसकी विशेष झलक दिखाई और 23 नवंबर 2026 को नए आधिकारिक ट्रेलर के साथ Disney+ पर इन-ऐप टिकट खरीदारी सुविधा शुरू की।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एवेंजर्स: डूम्सडे." संस्करण ec85fad0, 2026-12-02. https://mimirwiki.com/hi/wiki/avengers-doomsday
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/avengers-doomsday](https://mimirwiki.com/hi/wiki/avengers-doomsday)

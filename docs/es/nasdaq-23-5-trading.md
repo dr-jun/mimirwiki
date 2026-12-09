@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nasdaq-23-5-trading
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/nasdaq-23-5-trading](https://mimirwiki.com/es/wiki/nasdaq-23-5-trading)
+
 # Negociación 23/5 de Nasdaq
 
 > La negociación 23/5 de Nasdaq, aprobada por la SEC en abril de 2026 (SR-NASDAQ-2025-109) e iniciada el 6 de diciembre de 2026, amplía el horario a 23 horas al día, desde el domingo a las 21:00 hasta el viernes a las 20:00, con una pausa de mantenimiento de 20:00 a 21:00 de lunes a jueves. Añade una sesión nocturna de 21:00 a 04:00 con un segundo motor independiente de casación de órdenes, junto a la sesión diurna existente de 04:00 a 20:00. Todos los horarios corresponden a la hora del este de EE. UU. (ET).
@@ -127,3 +129,6 @@ No. Según el Nasdaq Economic Institute, las empresas cotizadas no pueden exclui
 ## Citar esta página
 
 Mimirwiki. "Negociación 23/5 de Nasdaq." Versión 58ee0c5c, 2026-12-08. https://mimirwiki.com/es/wiki/nasdaq-23-5-trading
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/nasdaq-23-5-trading](https://mimirwiki.com/es/wiki/nasdaq-23-5-trading)

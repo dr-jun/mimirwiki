@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-ai-for-all](https://mimirwiki.com/wiki/korea-ai-for-all)
+
 # South Korea AI for All
 
 > South Korea AI for All (모두의 AI) is an MSIT and NIPA program expanding public access to domestic AI chatbots and public AI agents. On August 28, 2026, MSIT selected SKT, Kakao, and KT consortia (supported with 512 B200 GPUs in 2026), and on November 30, 2026 announced an MOU with KORAIL and the three operators for chat- and voice-based rail ticket booking.
@@ -119,3 +121,6 @@ The initiative supports general-purpose domestic AI chatbots, public AI agents d
 ## Cite this page
 
 Mimirwiki. "South Korea AI for All." Version 40d320f1, 2026-12-01. https://mimirwiki.com/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-ai-for-all](https://mimirwiki.com/wiki/korea-ai-for-all)

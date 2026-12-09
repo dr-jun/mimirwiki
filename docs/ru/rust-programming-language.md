@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/rust-programming-language](https://mimirwiki.com/ru/wiki/rust-programming-language)
+
 # Rust (язык программирования)
 
 > 12 ноября 2026 года команда выпуска Rust (Rust Release Team) выпустила стабильную версию Rust 1.100.0 в рамках шестинедельного релизного цикла. Спустя 10 лет и пять предыдущих попыток стабилизирован тип never (!) во всех позициях типов: core::convert::Infallible стал псевдонимом типа для !, а откат (fallback) типа never установлен на ! во всех редакциях. Также стабилизированы базовый трейт Allocator, std::alloc::Allocator для Box и Vec, core::mem::DropGuard, core::mem::conjure_zst, проверка unused_dependencies в таблице [lints.cargo] Cargo, новая промежуточная структура build-dir и ограничения на период охлаждения зависимостей Cargo (global-min-publish-age).
@@ -136,3 +138,6 @@ Rust применяет модель владения и заимствован�
 ## Цитировать эту страницу
 
 Mimirwiki. "Rust (язык программирования)." Версия 75e374f9, 2026-11-24. https://mimirwiki.com/ru/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/rust-programming-language](https://mimirwiki.com/ru/wiki/rust-programming-language)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback)
+
 # برنامج إس كيه هاينكس لإعادة شراء الأسهم
 
 > في أغسطس 2026، أقرت إس كيه هاينكس إعادة شراء أسهم بقيمة 40 تريليون وون كوري وإلغاءها بالكامل، في أكبر عملية من نوعها في تاريخ الشركات المدرجة في كوريا الجنوبية، ورفعت هدف عوائد المساهمين للفترة من 2025 إلى 2027 إلى أكثر من 50% من التدفق النقدي الحر التراكمي. وفي 28 أكتوبر 2026، أعلنت إتمام إعادة الشراء وأقرت عملية جديدة بقيمة 20 تريليون وون، منها 10 تريليونات للإلغاء و10 تريليونات لتعويضات الموظفين. وأفادت وكالة يونهاب في 27 نوفمبر بأن الشركة ضاعفت الحد اليومي لأوامر الشراء من نحو 350,000 إلى 700,000 سهم.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "برنامج إس كيه هاينكس لإعادة شراء الأسهم." الإصدار ad686178, 2026-11-29. https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-heritage-place-regeneration
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ja/wiki/korea-heritage-place-regeneration)
+
 # 韓国の国家遺産空間再生事業
 
 > 韓国国家遺産庁は、2031年までに全国で10地区を選定し、計画策定、保存管理、観光コンテンツの開発を各地区で2年間支援する予定である。2026年12月8日、2027年から2028年まで支援する最初の3地区として、高霊の池山洞古墳群周辺、群山の内港近代歴史文化空間、密陽の嶺南楼周辺を発表した。
@@ -121,3 +123,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国の国家遺産空間再生事業." 版 abaceced, 2026-12-08. https://mimirwiki.com/ja/wiki/korea-heritage-place-regeneration
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-heritage-place-regeneration](https://mimirwiki.com/ja/wiki/korea-heritage-place-regeneration)

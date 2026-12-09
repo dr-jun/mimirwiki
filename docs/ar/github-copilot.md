@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/github-copilot
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/github-copilot](https://mimirwiki.com/ar/wiki/github-copilot)
+
 # GitHub Copilot
 
 > GitHub Copilot مساعد برمجة بالذكاء الاصطناعي ومنصة للوكلاء طوّرتهما GitHub، وتندرج خدماتها السحابية ضمن قطاع السحابة الذكية في تقارير مايكروسوفت. بدأت المعاينة التقنية في 29 يونيو 2021، وأصبحت الخدمة متاحة عمومًا في 21 يونيو 2022. تعمل في بيئات التطوير المتكاملة والطرفيات وتطبيقات سطح المكتب وعلى github.com. وفي 23 نوفمبر 2026، كانت تدعم نماذج من عدة مزودين وتحتسب تكلفة الاستخدام بالأرصدة.
@@ -203,3 +205,6 @@ GitHub Copilot هو مساعد برمجة بالذكاء الاصطناعي وم
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "GitHub Copilot." الإصدار 4bde5511, 2026-11-23. https://mimirwiki.com/ar/wiki/github-copilot
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/github-copilot](https://mimirwiki.com/ar/wiki/github-copilot)

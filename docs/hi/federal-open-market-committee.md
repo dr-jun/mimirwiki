@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/federal-open-market-committee](https://mimirwiki.com/hi/wiki/federal-open-market-committee)
+
 # संघीय मुक्त बाज़ार समिति
 
 > फ़ेडरल रिज़र्व प्रणाली की 12 सदस्यीय संघीय मुक्त बाज़ार समिति (FOMC) खुले बाज़ार की कार्रवाइयों का संचालन करती है और संघीय निधि दर की लक्ष्य सीमा तय करती है। यह वर्ष में आठ बार बैठक करती है और अमेरिकी कांग्रेस द्वारा कानून में निर्धारित अधिकतम रोज़गार, स्थिर कीमतों और मध्यम स्तर की दीर्घकालीन ब्याज दरों के लक्ष्यों को साधती है।
@@ -124,3 +126,6 @@ FOMC की नियमित रूप से निर्धारित ब�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "संघीय मुक्त बाज़ार समिति." संस्करण 056122cd, 2026-12-07. https://mimirwiki.com/hi/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/federal-open-market-committee](https://mimirwiki.com/hi/wiki/federal-open-market-committee)

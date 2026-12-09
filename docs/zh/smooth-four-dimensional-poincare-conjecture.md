@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/zh/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # 光滑四维庞加莱猜想
 
 > 1982 年，迈克尔·H·弗里德曼证明了四维庞加莱猜想的拓扑版本：与 S^4 同伦等价的拓扑四维流形均与 S^4 同胚。光滑版本要求微分同胚，仍是未解问题，其反例称为异四维球面。2026 年 12 月 4 日，OpenAI 在 github.com/openai/math 发布六篇预印本（第 381 组）及配套的 Lean 形式化证明，声称其内部 AI 模型利用霍瓦诺夫同调和非阿贝尔单极子构造了异四维球面。独立验证、同行评审和 Lean 公理审计均尚未得到确认。
@@ -118,3 +120,6 @@ OpenAI 在代码库的 README 中明确指出，`github.com/openai/math` 中的�
 ## 引用本页
 
 Mimirwiki. "光滑四维庞加莱猜想." 版本 9a854d5c, 2026-12-07. https://mimirwiki.com/zh/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/zh/wiki/smooth-four-dimensional-poincare-conjecture)

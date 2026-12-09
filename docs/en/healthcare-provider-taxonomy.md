@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/wiki/healthcare-provider-taxonomy)
+
 # Health Care Provider Taxonomy Code Set
 
 > The Health Care Provider Taxonomy Code Set is a 10-character alphanumeric administrative code set maintained by the National Uniform Claim Committee (NUCC) in the United States. Structured into three levels (Grouping, Classification, and Area of Specialization), it is selected by providers when applying for a National Provider Identifier (NPI) through NPPES. Updated twice yearly in January and July (effective April 1 and October 1), Version 26.1 (July 1, 2026) is the current release.
@@ -123,3 +125,6 @@ No. Taxonomy codes are self-selected administrative classifications and do not p
 ## Cite this page
 
 Mimirwiki. "Health Care Provider Taxonomy Code Set." Version 8de894fd, 2026-12-04. https://mimirwiki.com/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/wiki/healthcare-provider-taxonomy)

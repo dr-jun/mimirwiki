@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/inkling-2-mini](https://mimirwiki.com/ru/wiki/inkling-2-mini)
+
 # Inkling 2 Mini
 
 > Inkling 2 Mini (`thinkingmachines/Inkling-2-Mini`) вышла 20 ноября 2026 года по лицензии Apache 2.0. Это циклическая визуально-языковая MoE-модель с 26,4 млрд параметров, 3,4 млрд уникальных активных параметров, 5,4 млрд эффективных активаций весов на токен и контекстом в 1 млн токенов. Она обучена непосредственно в NVFP4/MXFP8 и занимает около 20 ГБ. Результаты составляют 48,2% на DeepSWE v1.1 и 20,1 балла по AAv5. Сообщество выпустило конфигурацию TensorFold v3 для DGX Spark от Mia's AI Lab и квантизованную сборку EXL3 объёмом 10,10 ГБ с 2,5 бита на вес.
@@ -191,3 +193,6 @@ TML-d24-varloop-research представляет собой исследова�
 ## Цитировать эту страницу
 
 Mimirwiki. "Inkling 2 Mini." Версия ae6531bb, 2026-11-30. https://mimirwiki.com/ru/wiki/inkling-2-mini
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/inkling-2-mini](https://mimirwiki.com/ru/wiki/inkling-2-mini)

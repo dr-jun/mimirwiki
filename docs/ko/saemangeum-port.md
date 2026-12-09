@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/saemangeum-port](https://mimirwiki.com/ko/wiki/saemangeum-port)
+
 # 새만금항
 
 > 새만금항은 기존 군산항과 새롭게 건설된 새만금신항을 단일 국가관리무역항으로 묶는 전북권 광역 항만이다. 2026년 12월 8일 국무회의에서 새만금항 지정과 통합 수상 구역을 담은 항만법 시행령 일부개정령안이 의결됐다. 새만금신항의 5만 톤급 잡화부두 2개 선석은 2026년 8월 준공됐으며, 진입도로와 기반시설을 갖춰 2027년 9월 개장할 예정이다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "새만금항." 버전 5d6be1e3, 2026-12-08. https://mimirwiki.com/ko/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/saemangeum-port](https://mimirwiki.com/ko/wiki/saemangeum-port)

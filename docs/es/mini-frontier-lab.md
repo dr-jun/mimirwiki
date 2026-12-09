@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/mini-frontier-lab](https://mimirwiki.com/es/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Mini-Frontier-Lab (MFL) es un banco de pruebas publicado en diciembre de 2026 por Meta y colaboradores universitarios. Evalúa agentes de IA en 29 tareas abiertas de investigación sobre grandes modelos de lenguaje (LLM) con un nodo de 8 GPU y en evaluaciones encadenadas, como un ciclo completo de 5 tareas que parte de pesos aleatorios y produce un modelo conversacional. Entre los ocho modelos de frontera evaluados, la mayor tasa de éxito al primer intento (pass@1) para alcanzar el umbral de rendimiento experto denominado Frontier fue del 3,4 %.
@@ -118,3 +120,6 @@ Los puntos de control finales se evalúan con el índice mini-AA, que combina se
 ## Citar esta página
 
 Mimirwiki. "Mini-Frontier-Lab." Versión 16a17e53, 2026-12-07. https://mimirwiki.com/es/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/mini-frontier-lab](https://mimirwiki.com/es/wiki/mini-frontier-lab)

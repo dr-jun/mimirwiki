@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/metop-sg-b1](https://mimirwiki.com/hi/wiki/metop-sg-b1)
+
 # Metop-SG B1
 
 > Metop-SG B1 ध्रुवीय कक्षा वाला यूरोपीय मौसम उपग्रह है। इसे एयरबस डिफेंस एंड स्पेस ने ESA के लिए बनाया है और EPS-SG कार्यक्रम के तहत EUMETSAT इसका संचालन करेगा। इसके पाँच उपकरण हवाओं, वर्षण, मिट्टी की नमी, बर्फ़ के क्रिस्टलों से बने बादलों और समुद्री बर्फ़ का अवलोकन कर Metop-SG A1 के मापों को पूरक बनाएँगे। एरियानस्पेस ने कूरू से एरियान 62 पर इसका प्रक्षेपण (मिशन VA272) 17 दिसंबर 2026 के लिए निर्धारित किया है।
@@ -122,3 +124,6 @@ EUMETSAT के अनुसार, ध्रुवीय कक्षा वा
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Metop-SG B1." संस्करण 5f8a2a3e, 2026-12-03. https://mimirwiki.com/hi/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/metop-sg-b1](https://mimirwiki.com/hi/wiki/metop-sg-b1)

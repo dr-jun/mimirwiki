@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/fda-baa-program](https://mimirwiki.com/pt/wiki/fda-baa-program)
+
 # Anúncio Amplo da FDA (Broad Agency Announcement)
 
 > O Anúncio Amplo da FDA permite à agência conceder, por seleção competitiva, contratos de pesquisa e desenvolvimento (P&D) a empresas, universidades e instituições de pesquisa externas para estudos básicos e aplicados em ciência regulatória, com avaliação por pares ou avaliação científica nos termos da seção 35.016 do FAR. A FDA marcou a sessão informativa do BAA do ano fiscal de 2027 para 8 de dezembro de 2026, às 13h EST, para apresentar as prioridades de pesquisa dos centros e os procedimentos de candidatura aos contratos.
@@ -124,3 +126,6 @@ Nos termos da seção 35.016 do FAR, o BAA é restrito a estudos científicos, p
 ## Citar esta página
 
 Mimirwiki. "Anúncio Amplo da FDA (Broad Agency Announcement)." Versão 95cea22a, 2026-12-08. https://mimirwiki.com/pt/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/fda-baa-program](https://mimirwiki.com/pt/wiki/fda-baa-program)

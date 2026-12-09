@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/drc-cobalt-export-quota
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/drc-cobalt-export-quota](https://mimirwiki.com/de/wiki/drc-cobalt-export-quota)
+
 # Kobalt-Exportquote der DR Kongo
 
 > Nach einem im Februar 2025 verhängten vorübergehenden Kobalt-Exportverbot (im Juni 2025 verlängert) führte die DR Kongo im Oktober 2025 ein Exportquotensystem ein, das die jährlichen Exporte für 2026 und 2027 auf 96.600 Tonnen begrenzte (87.000 Tonnen zugeteilt und 9.600 Tonnen für eine staatliche Reserve). Unter Verweis auf einen anhaltenden Preisverfall bei Kobalt seit Mitte 2026 verabschiedete ARECOMS am 9. November den Beschluss Nr. 002/ARECOMS/2026 und kündigte im Kommuniqué Nr. 2026/004 vom 23. November eine vollständige Aussetzung aller Kobaltausfuhren ab dem 30. November 2026 an, fror ungenutzte Quoten ein und setzte eine Überprüfung nach vier Monaten für Ende März 2027 an.
@@ -123,3 +125,6 @@ ARECOMS nannte einen anhaltenden Rückgang der internationalen Kobaltpreise seit
 ## Diese Seite zitieren
 
 Mimirwiki. "Kobalt-Exportquote der DR Kongo." Version 48defebb, 2026-12-02. https://mimirwiki.com/de/wiki/drc-cobalt-export-quota
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/drc-cobalt-export-quota](https://mimirwiki.com/de/wiki/drc-cobalt-export-quota)

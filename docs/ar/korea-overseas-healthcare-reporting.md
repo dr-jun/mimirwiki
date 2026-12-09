@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting)
+
 # الإبلاغ عن توسع قطاع الرعاية الصحية الكوري في الخارج
 
 > أُقر نظام الإبلاغ عن التوسع الطبي في الخارج في كوريا الجنوبية عام 2016، وتشرف عليه وزارة الصحة والرعاية الاجتماعية بالتعاون مع المعهد الكوري لتنمية الصناعة الصحية (KHIDI). ويرصد تسعة أنواع من الأنشطة الصحية العابرة للحدود، منها افتتاح العيادات في الخارج وتقديم الاستشارات وإيفاد الكوادر والتدريب الطبي. ووفقا لتقرير المعهد الإحصائي لعام 2025، الذي سُلّط عليه الضوء في ديسمبر 2026، ارتفع العدد السنوي للبلاغات إلى 4.5 أمثاله، من 10 في 2016 إلى 45 في 2025، ليبلغ المجموع التراكمي 294 بلاغا في 36 دولة. ويجمع هذا العدد أنواعا مختلفة من العقود، لذا لا يقيس حجم المستشفيات القائمة بذاتها.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الإبلاغ عن توسع قطاع الرعاية الصحية الكوري في الخارج." الإصدار 8c428ae7, 2026-12-06. https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/escapade](https://mimirwiki.com/es/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE es una misión de la NASA y UC Berkeley compuesta por dos naves espaciales gemelas (Blue y Gold) que estudia cómo el viento solar erosiona la atmósfera de Marte. Lanzados el 2025-11-13 a bordo del cohete New Glenn de Blue Origin, los orbitadores construidos por Rocket Lab completaron sobrevuelos propulsados de la Tierra el 2026-11-07 y el 2026-11-09, y la NASA publicó imágenes de despedida de la Tierra el 2026-11-23 antes de la llegada prevista a Marte en septiembre de 2027.
@@ -132,3 +134,6 @@ No. A fecha de 2026-11-24, ambas naves espaciales se encuentran en un crucero de
 ## Citar esta página
 
 Mimirwiki. "ESCAPADE." Versión dae64905, 2026-11-24. https://mimirwiki.com/es/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/escapade](https://mimirwiki.com/es/wiki/escapade)

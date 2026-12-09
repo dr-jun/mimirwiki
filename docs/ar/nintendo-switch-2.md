@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nintendo-switch-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nintendo-switch-2](https://mimirwiki.com/ar/wiki/nintendo-switch-2)
+
 # نينتندو سويتش 2 (Nintendo Switch 2)
 
 > نينتندو سويتش 2 (Nintendo Switch 2) جهاز ألعاب فيديو هجين محمول ومنزلي من نينتندو، يخلف جهاز Nintendo Switch الأصلي. وأعلنت نينتندو في عرضها لنصف العام المنشور في 6 نوفمبر 2026 أنها باعت خلال الفترة 6.49 مليون وحدة من الجهاز و24.49 مليون وحدة من البرمجيات، وعرضت في الولايات المتحدة حزمة Mario Kart World للجمعة السوداء بسعر 499.99 دولارًا من 22 نوفمبر إلى 5 ديسمبر 2026.
@@ -125,3 +127,6 @@ Nintendo Switch 2 نظام ألعاب فيديو هجين، يجمع بين ال
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نينتندو سويتش 2 (Nintendo Switch 2)." الإصدار f78a7ed0, 2026-11-27. https://mimirwiki.com/ar/wiki/nintendo-switch-2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nintendo-switch-2](https://mimirwiki.com/ar/wiki/nintendo-switch-2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/es/wiki/korean-household-income-and-expenditure-survey)
+
 # Encuesta de Ingresos y Gastos de los Hogares (Corea del Sur)
 
 > La Encuesta de Ingresos y Gastos de los Hogares es la encuesta trimestral nacional de Corea del Sur sobre ingresos mensuales, gasto y distribución del ingreso de todos los hogares de una o más personas. En su informe del 26 de noviembre de 2026 sobre el tercer trimestre, el ingreso mensual nominal de los hogares subió 0,8 % interanual hasta 5.480.000 KRW, mientras que el ingreso real cayó 2,1 %, y el ingreso disponible disminuyó 1,7 % hasta 4.306.000 KRW.
@@ -117,3 +119,6 @@ En el 3T 2026, la razón de participación de los quintiles del ingreso disponib
 ## Citar esta página
 
 Mimirwiki. "Encuesta de Ingresos y Gastos de los Hogares (Corea del Sur)." Versión 50cfe31a, 2026-11-26. https://mimirwiki.com/es/wiki/korean-household-income-and-expenditure-survey
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korean-household-income-and-expenditure-survey](https://mimirwiki.com/es/wiki/korean-household-income-and-expenditure-survey)

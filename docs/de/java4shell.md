@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/java4shell](https://mimirwiki.com/de/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > Quang Luong von Calif.io und Albert Yang meldeten die Schwachstelle an Oracle. Luong analysierte sie mit einem KI-gestützten Verfahren, das er „Centaur Hacking“ nennt. Ein Fehler bei der Berechnung der Schreibmaske kann dazu führen, dass der AVX-512-Base64-Decoder über das Ende des Zielpuffers hinausschreibt. Die Schwachstelle ist nach CVSS v4.0 mit 9,2 (kritisch) und nach CVSS v3.1 mit 8,1 (hoch) bewertet. Betroffen sind OpenJDK und Oracle Java SE 17 ab 17.0.6 sowie die Versionsreihen 21, 25 und 27 und Oracle GraalVM 8u511b33-perf auf Prozessoren ab Intel Ice Lake oder AMD Zen 4. OpenJDK 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 und 27.0.1.0.3 beheben den Fehler.
@@ -134,3 +136,6 @@ Administratoren können den anfälligen Ausführungspfad deaktivieren, indem sie
 ## Diese Seite zitieren
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." Version 6a57be1d, 2026-11-24. https://mimirwiki.com/de/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/java4shell](https://mimirwiki.com/de/wiki/java4shell)

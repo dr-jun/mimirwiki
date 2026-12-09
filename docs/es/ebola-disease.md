@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/ebola-disease](https://mimirwiki.com/es/wiki/ebola-disease)
+
 # Enfermedad por el virus del Ébola
 
 > La enfermedad por el virus del Ébola es una enfermedad filovírica grave con una tasa media de letalidad cercana al 50 %. El brote de 2026 por el virus Bundibugyo en la RDC, aún en curso, registró 11.613 casos confirmados y 5.678 muertes (letalidad cruda del 48,9 %) al 17 de noviembre de 2026. Según cifras de los CDC citadas por Contagion Live, en todos los países afectados el total fue de 11.645 casos y 5.683 muertes. No existe vacuna aprobada ni tratamiento específico para la especie Bundibugyo.
@@ -117,3 +119,6 @@ Los recuentos difieren porque las agencias usan fechas de corte de datos distint
 ## Citar esta página
 
 Mimirwiki. "Enfermedad por el virus del Ébola." Versión 947f843c, 2026-11-26. https://mimirwiki.com/es/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/ebola-disease](https://mimirwiki.com/es/wiki/ebola-disease)

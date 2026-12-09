@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/miss-universe
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/miss-universe](https://mimirwiki.com/hi/wiki/miss-universe)
+
 # मिस यूनिवर्स
 
 > मिस यूनिवर्स, मिस यूनिवर्स ऑर्गनाइज़ेशन द्वारा आयोजित एक अंतरराष्ट्रीय सौंदर्य प्रतियोगिता है। 2026-11-24 को सैन जुआन, प्यूर्तो रिको में हुए 75वें संस्करण में 116 प्रतियोगियों के बीच, प्यूर्तो रिको की 27 वर्षीय जेनिफर बैरेटो ने खिताब जीता और मिस यूनिवर्स जीतने वाली पहली माँ और पहली विवाहित महिला बनीं।
@@ -132,3 +134,6 @@ HOLA! ने बताया कि बैरेटो ने मिस यू�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मिस यूनिवर्स." संस्करण 84c7a7b6, 2026-11-25. https://mimirwiki.com/hi/wiki/miss-universe
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/miss-universe](https://mimirwiki.com/hi/wiki/miss-universe)

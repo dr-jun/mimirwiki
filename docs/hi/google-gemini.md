@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/google-gemini](https://mimirwiki.com/hi/wiki/google-gemini)
+
 # Google Gemini
 
 > Google DeepMind द्वारा विकसित Google Gemini मूल रूप से बहुमाध्यमीय AI मॉडलों की शृंखला है। इसके उत्पादों में उपभोक्ताओं के लिए Google One AI प्लान, व्यवसायों के लिए Google Workspace और डेवलपरों के लिए Google AI Studio तथा Gemini Developer API शामिल हैं। नवंबर 2026 तक Gemini 4 परिवार (Carbon, Neon, Argon और Hydrogen) 10 लाख टोकन की संदर्भ विंडो का समर्थन करता था। Google ने व्यावसायिक इस्तेमाल का भी विस्तार किया, जिसमें 24 नवंबर 2026 को घोषित Golden State फ़्रैंचाइज़ी के साथ साझेदारी शामिल थी।
@@ -176,3 +178,6 @@ Golden State Warriors, Valkyries और Chase Center के साथ 24 नव�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Google Gemini." संस्करण 9b83ed00, 2026-11-30. https://mimirwiki.com/hi/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/google-gemini](https://mimirwiki.com/hi/wiki/google-gemini)

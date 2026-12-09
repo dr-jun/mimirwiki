@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/poweramerica-institute
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/poweramerica-institute](https://mimirwiki.com/ja/wiki/poweramerica-institute)
+
 # PowerAmerica Institute
 
 > PowerAmerica Instituteは、ノースカロライナ州立大学に本部を置く米国エネルギー省のManufacturing USA研究機関であり、炭化ケイ素（SiC）と窒化ガリウム（GaN）のパワーエレクトロニクス分野で半導体メーカー、大学、国立研究所を結びつける。2026年12月3日、同省とPowerAmericaは、材料、半導体チップ、実装、製造装置にわたる24件の共同プロジェクトに、参加機関の費用分担分1,130万ドルを含む総額2,080万ドルを投じると発表した。
@@ -118,3 +120,6 @@ PowerAmericaは、米国エネルギー省が2015年にManufacturing USAの研�
 ## このページを引用する
 
 Mimirwiki. "PowerAmerica Institute." 版 d3c59a22, 2026-12-08. https://mimirwiki.com/ja/wiki/poweramerica-institute
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/poweramerica-institute](https://mimirwiki.com/ja/wiki/poweramerica-institute)

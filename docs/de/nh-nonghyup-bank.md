@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/nh-nonghyup-bank](https://mimirwiki.com/de/wiki/nh-nonghyup-bank)
+
 # NH NongHyup Bank
 
 > NH NongHyup Bank ist eine südkoreanische Geschäftsbank, die am 2. März 2012 durch die Ausgliederung des Kreditgeschäfts des NACF innerhalb der NongHyup Financial Group entstand. Am 27. November 2026 berichteten koreanische Medien, dass die Bank für ihre KI-tauglichen Sprach- und Textdaten die höchste südkoreanische Qualitätsstufe für unstrukturierte Daten („Complex-type Class A“) erhalten hat.
@@ -119,3 +121,6 @@ Am 18. November zeichnete die Bank auf dem NH OPEN BUSINESS DAY 2026 CGInside f�
 ## Diese Seite zitieren
 
 Mimirwiki. "NH NongHyup Bank." Version da1e17d4, 2026-11-27. https://mimirwiki.com/de/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/nh-nonghyup-bank](https://mimirwiki.com/de/wiki/nh-nonghyup-bank)

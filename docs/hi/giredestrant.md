@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/giredestrant
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/giredestrant](https://mimirwiki.com/hi/wiki/giredestrant)
+
 # जिरेडेस्ट्रेंट (Wilserdly)
 
 > 16 नवंबर 2026 को, U.S. Food and Drug Administration (FDA) ने एवेरोलिमस के साथ संयोजन में Wilserdly (giredestrant, NDA 220791) को उन वयस्कों के लिए मंज़ूरी दी, जिनमें ER-पॉजिटिव, HER2-नेगेटिव, ESR1-म्यूटेटेड स्थानीय रूप से उन्नत या मेटास्टेटिक स्तन कैंसर है (जिसकी पुष्टि सहायक निदान परीक्षण FoundationOne Liquid CDx से होती है), और जिनमें रोग सहायक अंतःस्रावी चिकित्सा के दौरान या बाद में पुनरावृत्त हुआ, या कम से कम एक मेटास्टेटिक अंतःस्रावी व्यवस्था पर प्रगति हुई। Phase 3 evERA Breast Cancer परीक्षण (NCT05306340) में, ESR1-म्यूटेटेड आबादी में giredestrant के साथ everolimus ने रोग प्रगति या मृत्यु के जोखिम को 62% कम किया (HR 0.38; p < 0.0001; मीडियन PFS 10.0 बनाम 5.5 महीने)। सहायक चरण I-III स्तन कैंसर के लिए एक अलग Priority Review NDA (lidERA परीक्षण) की PDUFA लक्ष्य तिथि 30 नवंबर 2026 है।
@@ -141,3 +143,6 @@ Wilserdly में ब्रेडीकार्डिया (हृदय ग
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "जिरेडेस्ट्रेंट (Wilserdly)." संस्करण 5e69201e, 2026-11-25. https://mimirwiki.com/hi/wiki/giredestrant
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/giredestrant](https://mimirwiki.com/hi/wiki/giredestrant)

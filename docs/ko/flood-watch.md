@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/flood-watch](https://mimirwiki.com/ko/wiki/flood-watch)
+
 # 홍수 감시 특보 (Flood Watch)
 
 > 홍수 감시 특보(Flood Watch)는 '대비(Be Prepared)' 단계로 홍수 발생 조건이 형성되어 가능성은 있으나 확정·임박한 상태는 아니다. 반면 홍수 경보(Flood Warning)는 '즉시 행동(Take Action!)' 단계로 침수가 임박했거나 이미 발생 중임을 뜻한다.
@@ -111,3 +113,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "홍수 감시 특보 (Flood Watch)." 버전 94033d61, 2026-11-25. https://mimirwiki.com/ko/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/flood-watch](https://mimirwiki.com/ko/wiki/flood-watch)

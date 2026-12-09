@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/legged-robots](https://mimirwiki.com/pt/wiki/legged-robots)
+
 # Robôs com pernas
 
 > Robôs com pernas são robôs móveis que se deslocam com pernas articuladas, incluindo humanoides bípedes, quadrúpedes e híbridos de rodas e pernas. Em 30 de novembro de 2026, o MOFCOM e as Alfândegas da China emitiram o Anúncio nº 63 (vigente em 29 de dezembro de 2026), impondo controles de exportação de uso duplo para robôs com pernas e de rodas-pernas de alta especificação (2B905.a), articulações integradas de alto torque (2B905.b) e softwares e tecnologias especializados (2D905, 2E905), isentando robôs não reconfiguráveis de uma ou duas pernas de 2B905.a.
@@ -118,3 +120,6 @@ Emitido em 30 de novembro de 2026 pelo Ministério do Comércio e pela Administr
 ## Citar esta página
 
 Mimirwiki. "Robôs com pernas." Versão 3f6c612c, 2026-12-01. https://mimirwiki.com/pt/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/legged-robots](https://mimirwiki.com/pt/wiki/legged-robots)

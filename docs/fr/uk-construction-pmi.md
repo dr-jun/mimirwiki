@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/uk-construction-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/uk-construction-pmi](https://mimirwiki.com/fr/wiki/uk-construction-pmi)
+
 # Indice PMI de la construction au Royaume-Uni
 
 > Le PMI S&P Global de la construction au Royaume-Uni indique le sens de l'évolution mensuelle de l'activité dans la construction résidentielle, la construction commerciale et le génie civil. À 50,0, l'activité est stable. Au-dessus de ce seuil, elle progresse et en dessous, elle se contracte. Selon la presse spécialisée du 4 décembre 2026, l'indice global est passé de 43,6 en octobre à 43,0 en novembre 2026, sous l'effet du recul de la construction de logements, dont l'indice est tombé à 33,6. L'ONS mesure séparément le volume effectif de la production du secteur.
@@ -123,3 +125,6 @@ L'ONS a publié les chiffres de septembre et du troisième trimestre 2026 le 12 
 ## Citer cette page
 
 Mimirwiki. "Indice PMI de la construction au Royaume-Uni." Version 624eed1e, 2026-12-06. https://mimirwiki.com/fr/wiki/uk-construction-pmi
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/uk-construction-pmi](https://mimirwiki.com/fr/wiki/uk-construction-pmi)

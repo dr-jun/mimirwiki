@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-winter-rainfall
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-winter-rainfall](https://mimirwiki.com/wiki/korea-winter-rainfall)
+
 # Winter Precipitation in South Korea
 
 > Winter precipitation in South Korea includes both rain and snow, shifting toward heavy rain when warm, moist southwesterly air meets cold northern air amid above-normal temperatures. On December 4, 2026, KMA forecast nationwide rain across December 5 to 8, with localized forecast totals exceeding 120 mm in Gangwon, North Jeolla, and Jeju mountains compared with a normal December average of 19.8 to 28.6 mm.
@@ -132,3 +134,6 @@ KMA warned of low-lying flooding caused by fallen leaves clogging storm drains, 
 ## Cite this page
 
 Mimirwiki. "Winter Precipitation in South Korea." Version cadbde93, 2026-12-04. https://mimirwiki.com/wiki/korea-winter-rainfall
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-winter-rainfall](https://mimirwiki.com/wiki/korea-winter-rainfall)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/asundexian
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/asundexian](https://mimirwiki.com/zh/wiki/asundexian)
+
 # Asundexian
 
 > Asundexian（商品名 Sunharbo）是由拜耳研发的口服小分子活化因子 XI（因子 XIa）抑制剂，用于预防血栓性卒中。2026 年 11 月 9 日，美国食品药品监督管理局（FDA）批准 Sunharbo 50 mg 每日一次片剂与抗血小板治疗联合使用，以降低近期发生轻至中度非心源性栓塞性缺血性卒中或高危短暂性脑缺血发作的成人患者的卒中风险。在纳入 12,327 名患者的 3 期 OCEANIC-STROKE 试验中，Asundexian 在未增加总体大出血的情况下，将缺血性卒中风险较安慰剂降低了 26%。
@@ -187,3 +189,6 @@ FDA 说明书未列出 Sunharbo 的禁忌症，但建议避免与 P-糖蛋白（
 ## 引用本页
 
 Mimirwiki. "Asundexian." 版本 dd71e575, 2026-11-23. https://mimirwiki.com/zh/wiki/asundexian
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/asundexian](https://mimirwiki.com/zh/wiki/asundexian)

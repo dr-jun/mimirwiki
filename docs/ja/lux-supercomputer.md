@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lux-supercomputer
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/lux-supercomputer](https://mimirwiki.com/ja/wiki/lux-supercomputer)
+
 # Luxスーパーコンピュータ
 
 > Luxスーパーコンピュータは、米国エネルギー省オークリッジ国立研究所にヒューレット・パッカード・エンタープライズが構築した、AMDベースの人工知能および高性能計算システムである。2026年11月16日に科学研究者向けに公開され、2026年11月のTOP500リストでHigh Performance Linpack性能220.79ペタフロップスを記録して14位に初登場した。2026-11-23時点で504台のHPE ProLiant Compute XD685ノードと4,032基のAMD Instinct MI355X GPUで構成され、DOEのジェネシス・ミッションを支援している。
@@ -170,3 +172,6 @@ LuxはRed Hat Enterprise Linux（RHEL）9.8とAMD ROCmオープンソフトウ�
 ## このページを引用する
 
 Mimirwiki. "Luxスーパーコンピュータ." 版 63cc2d87, 2026-11-23. https://mimirwiki.com/ja/wiki/lux-supercomputer
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/lux-supercomputer](https://mimirwiki.com/ja/wiki/lux-supercomputer)

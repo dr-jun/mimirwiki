@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dr-tulu-2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dr-tulu-2](https://mimirwiki.com/zh/wiki/dr-tulu-2)
+
 # DR Tulu 2
 
 > DR Tulu 2 于 2026 年 12 月 1 日发布，将 40 亿参数模型 DR-Tulu2-4B（直接基于 Qwen3.5-4B 通过强化学习进行后训练，未使用监督微调或蒸馏）与用于构建本地模拟搜索环境的独立框架 DR-Anything 结合在一起。Ai2 以 Apache 2.0 协议发布了模型权重，在 GitHub 上公开了训练与评估代码，并发布了技术报告及三个采用 ODC-By 协议的领域数据集（通用网络、科学与金融）。Ai2 报告称，在所对比的开源 DR 智能体中，该模型在 10 项基准测试中的 9 项取得最优成绩，且未观察到模拟到现实（sim-to-real）的差距。
@@ -123,3 +125,6 @@ DR-Tulu2-4B 模型权重和 GitHub 代码库采用 Apache 2.0 协议许可，而
 ## 引用本页
 
 Mimirwiki. "DR Tulu 2." 版本 ea31a1ff, 2026-12-02. https://mimirwiki.com/zh/wiki/dr-tulu-2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dr-tulu-2](https://mimirwiki.com/zh/wiki/dr-tulu-2)

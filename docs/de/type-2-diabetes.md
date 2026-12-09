@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/type-2-diabetes](https://mimirwiki.com/de/wiki/type-2-diabetes)
+
 # Typ-2-Diabetes
 
 > Typ-2-Diabetes ist eine chronische Stoffwechselerkrankung, bei der Insulinresistenz und relativer Insulinmangel zu dauerhaft erhöhtem Blutzucker führen. Er macht weltweit den Großteil der Diabetesfälle aus und entwickelt sich häufig schleichend ohne frühe Symptome. Diagnostische Grenzwerte sind HbA1c ≥ 6,5 %, Nüchternblutzucker ≥ 126 mg/dL oder ein 2-Stunden-Wert im oGTT ≥ 200 mg/dL.
@@ -136,3 +138,6 @@ Nein. Laut NIDDK eignen sich frei verkäufliche Blutzuckermessgeräte nicht zur 
 ## Diese Seite zitieren
 
 Mimirwiki. "Typ-2-Diabetes." Version c80d6691, 2026-11-30. https://mimirwiki.com/de/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/type-2-diabetes](https://mimirwiki.com/de/wiki/type-2-diabetes)

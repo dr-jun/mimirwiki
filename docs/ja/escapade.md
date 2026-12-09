@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/escapade](https://mimirwiki.com/ja/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADEは、太陽風が火星の大気を剥ぎ取る仕組みをBlueとGoldの双子探査機で調査するNASAおよびUCバークレーのミッションである。2025年11月13日にBlue OriginのNew Glennで打ち上げられたRocket Lab製の両周回機は、2026年11月7日と2026年11月9日に動力付き地球フライバイを完了し、2027年9月の火星到着目標に先立ち、NASAは2026年11月23日に地球の離別画像を公開した。
@@ -132,3 +134,6 @@ ESCAPADEが2025年11月13日に打ち上げられた時点では、地球と火�
 ## このページを引用する
 
 Mimirwiki. "ESCAPADE." 版 eb0d1747, 2026-11-24. https://mimirwiki.com/ja/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/escapade](https://mimirwiki.com/ja/wiki/escapade)

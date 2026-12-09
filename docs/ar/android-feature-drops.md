@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/android-feature-drops
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/android-feature-drops](https://mimirwiki.com/ar/wiki/android-feature-drops)
+
 # تحديثات ميزات أندرويد (Android Feature Drops)
 
 > تطرح غوغل حزمًا دورية من الميزات للمستخدمين عبر خدمات نظام غوغل وتحديثات التطبيقات، من دون انتظار الإصدارات السنوية الرئيسية لأندرويد. وفي 1 ديسمبر 2026، أعلنت حزمة ديسمبر التي تضم سبعة تحديثات، منها المشاركة باللمس (Tap to Share) لنقل المحتوى بين الأجهزة القريبة، وأدوات لإنشاء فيديوهات من الصور، وتحسينات على إعدادات العائلة. ويختلف دعم الميزات وموعد طرحها بحسب الجهاز والمنطقة والحساب.
@@ -112,3 +114,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تحديثات ميزات أندرويد (Android Feature Drops)." الإصدار 39485bc8, 2026-12-05. https://mimirwiki.com/ar/wiki/android-feature-drops
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/android-feature-drops](https://mimirwiki.com/ar/wiki/android-feature-drops)

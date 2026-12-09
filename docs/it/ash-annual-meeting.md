@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/ash-annual-meeting](https://mimirwiki.com/it/wiki/ash-annual-meeting)
+
 # Congresso annuale dell’ASH
 
 > Il Congresso annuale dell’ASH è il principale congresso mondiale di ematologia classica e oncologica. In genere l’ASH esamina oltre 8.000 abstract e ne accetta più di 5.000 per presentazioni orali o poster. La 68ª edizione è in programma dal 12 al 15 dicembre 2026 a New Orleans e online. Gli abstract ordinari sono stati pubblicati il 4 novembre 2026 e quelli dell’ultima ora (late-breaking) sono attesi online il 7 dicembre 2026 alle 9:00 (ora della costa orientale degli Stati Uniti, ET). Gli abstract congressuali hanno carattere preliminare rispetto agli articoli integrali sottoposti a revisione paritaria.
@@ -129,3 +131,6 @@ No. Le presentazioni dell’ASH riportano risultati di studi sperimentali e di r
 ## Cita questa pagina
 
 Mimirwiki. "Congresso annuale dell’ASH." Versione cf8eac9d, 2026-12-06. https://mimirwiki.com/it/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/ash-annual-meeting](https://mimirwiki.com/it/wiki/ash-annual-meeting)

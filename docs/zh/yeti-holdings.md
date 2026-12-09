@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/yeti-holdings](https://mimirwiki.com/zh/wiki/yeti-holdings)
+
 # YETI Holdings
 
 > YETI Holdings, Inc.是一家美国户外消费品公司，销售保温冷藏箱、包袋和饮具。在截至2026年10月3日的第三季度，YETI实现净销售额5.094亿美元（同比增长4%，其中饮具业务增长8%），经调整稀释每股收益为0.91美元（增长49%），并将2026财年全年经调整销售增长指引更新为约6%。同期，公司参与了11月的黑色星期五折扣促销。
@@ -121,3 +123,6 @@ TechRadar和Popular Science于2026年11月的报道显示，部分YETI硬壳冷�
 ## 引用本页
 
 Mimirwiki. "YETI Holdings." 版本 b0d28811, 2026-11-28. https://mimirwiki.com/zh/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/yeti-holdings](https://mimirwiki.com/zh/wiki/yeti-holdings)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/new-york-times-v-spacex-super-intelligence
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence)
+
 # شركة نيويورك تايمز ضد سبيس إكس سوبر إنتليجنس ذ.م.م.
 
 > في 7 ديسمبر 2026، رفعت شركة نيويورك تايمز دعوى في المنطقة الشمالية من كاليفورنيا ضد سبيس إكس سوبر إنتليجنس ذ.م.م. (SpaceXSI)، خليفة شركتي xAI Corp. وSpaceXAI Corp. وإحدى الشركات التابعة لسبيس إكس. تتضمن الدعوى ادعاءين: الانتهاك المباشر لحقوق المؤلف وإزالة معلومات إدارة حقوق المؤلف بموجب المادة 1202 من قانون الألفية الرقمية لحقوق المؤلف. وتتناول تدريب نماذج غروك اللغوية الكبيرة، والتوليد المعزَّز بالاسترجاع (RAG) في الوقت الفعلي، ومخرجات روبوت المحادثة. أُسندت القضية إلى القاضي ويليام إتش. أوريك في 8 ديسمبر 2026، وظلت حتى 9 ديسمبر 2026 في مرحلة إيداع صحيفة الدعوى، دون رد من المدعى عليها أو حكم في الموضوع.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شركة نيويورك تايمز ضد سبيس إكس سوبر إنتليجنس ذ.م.م.." الإصدار 28093911, 2026-12-09. https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence)

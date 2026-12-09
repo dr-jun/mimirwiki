@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/norovirus](https://mimirwiki.com/de/wiki/norovirus)
+
 # Norovirus
 
 > Norovirus ist ein hochansteckendes Virus, das eine akute Gastroenteritis mit Erbrechen und Durchfall verursacht. Im Vessel Sanitation Program der U.S. CDC melden Kreuzfahrtschiffe Fälle von Magen-Darm-Erkrankungen; ab einer Schwelle von 3 % werden öffentliche Ausbruchsmitteilungen veröffentlicht und Untersuchungen eingeleitet. Am 24. November 2026 aktualisierte die CDC den Ausbruch auf der Caribbean Princess auf 233 erkrankte Passagiere (7,9 %) und 35 Besatzungsmitglieder (3,1 %).
@@ -118,3 +120,6 @@ Die CDC empfiehlt gründliches Händewaschen mit Seife und Wasser, die Desinfekt
 ## Diese Seite zitieren
 
 Mimirwiki. "Norovirus." Version fa845b93, 2026-11-28. https://mimirwiki.com/de/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/norovirus](https://mimirwiki.com/de/wiki/norovirus)

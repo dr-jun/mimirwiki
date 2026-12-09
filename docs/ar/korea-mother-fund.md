@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-mother-fund](https://mimirwiki.com/ar/wiki/korea-mother-fund)
+
 # صندوق الصناديق الكوري
 
 > صندوق الصناديق الكوري، المعروف أيضًا بالصندوق الأم الكوري، هو صندوق صناديق لرأس المال الجريء تدعمه حكومة كوريا الجنوبية. أُنشئ في 15 يوليو 2005 وتديره المؤسسة الكورية للاستثمار الجريء. تخصص الوزارات أموالًا عامة للصندوق، الذي يستثمر بصفته شريكًا محدود المسؤولية في صناديق رأس مال جريء خاصة تموّل الشركات الصغيرة والناشئة.
@@ -125,3 +127,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "صندوق الصناديق الكوري." الإصدار ed35a2c4, 2026-12-07. https://mimirwiki.com/ar/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-mother-fund](https://mimirwiki.com/ar/wiki/korea-mother-fund)

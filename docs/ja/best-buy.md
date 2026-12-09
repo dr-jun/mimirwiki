@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/best-buy
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/best-buy](https://mimirwiki.com/ja/wiki/best-buy)
+
 # ベストバイ（Best Buy）
 
 > 2026年11月24日、ベストバイは2027会計年度第3四半期（2026年10月31日終了）の決算を発表した。企業全体の売上高は102億3,600万ドル（前年同期は96億7,200万ドル）、企業全体の比較可能売上高の伸び率は6.1%で、過去5年で最高となった。国内のオンライン比較可能売上高は10.8%増、GAAPベースの希薄化後EPSは1.66ドル（調整後1.62ドル）だった。CEOのジェイソン・ボンフィグは、2026年のホリデーシーズンを前に、2027会計年度の売上高見通しを430億ドルから433億ドルへ引き上げた。
@@ -130,3 +132,6 @@ CEOの**ジェイソン・ボンフィグ**は、企業全体の比較可能売�
 ## このページを引用する
 
 Mimirwiki. "ベストバイ（Best Buy）." 版 85226ba9, 2026-11-29. https://mimirwiki.com/ja/wiki/best-buy
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/best-buy](https://mimirwiki.com/ja/wiki/best-buy)

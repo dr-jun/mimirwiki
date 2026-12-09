@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korean-bioindustry-survey](https://mimirwiki.com/pt/wiki/korean-bioindustry-survey)
+
 # Levantamento Sul-Coreano sobre a Bioindústria
 
 > O Levantamento sobre a Bioindústria da Coreia do Sul é uma estatística nacional anual supervisionada pelo ministério da indústria do país e pela Organização da Indústria Biotecnológica da Coreia, que abrange oito setores da bioindústria. Divulgado em 26 de novembro de 2026, o levantamento de 2026 reúne os resultados completos de 2025 de 1.343 empresas, com produção de 26,8236 trilhões de wons (+14,2%) e exportações de 16,9556 trilhões de wons (+21,4%), enquanto o investimento no setor bio caiu 12,7%.
@@ -126,3 +128,6 @@ O investimento no setor bio caiu 12,7%, para 4,7898 trilhões de wons, porque o 
 ## Citar esta página
 
 Mimirwiki. "Levantamento Sul-Coreano sobre a Bioindústria." Versão 804a78a3, 2026-11-27. https://mimirwiki.com/pt/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korean-bioindustry-survey](https://mimirwiki.com/pt/wiki/korean-bioindustry-survey)

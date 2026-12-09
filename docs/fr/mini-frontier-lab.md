@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mini-frontier-lab
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/mini-frontier-lab](https://mimirwiki.com/fr/wiki/mini-frontier-lab)
+
 # Mini-Frontier-Lab
 
 > Publié en décembre 2026 par Meta et ses partenaires universitaires, Mini-Frontier-Lab évalue les agents d’IA sur 29 tâches ouvertes de recherche sur les LLM, exécutées sur un nœud à 8 GPU, ainsi que sur des suites de tâches. L’une d’elles enchaîne cinq tâches pour passer de poids aléatoires à un modèle conversationnel. Parmi les huit modèles de pointe testés, le meilleur taux d’atteinte en un essai (pass@1) du seuil de performance d’un expert humain, appelé Frontier, était de 3,4 %.
@@ -118,3 +120,6 @@ Les points de contrôle finaux sont évalués avec l’indice mini-AA, qui combi
 ## Citer cette page
 
 Mimirwiki. "Mini-Frontier-Lab." Version 54de297f, 2026-12-07. https://mimirwiki.com/fr/wiki/mini-frontier-lab
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/mini-frontier-lab](https://mimirwiki.com/fr/wiki/mini-frontier-lab)

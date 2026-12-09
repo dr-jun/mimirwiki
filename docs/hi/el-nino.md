@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/el-nino
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/el-nino](https://mimirwiki.com/hi/wiki/el-nino)
+
 # एल नीनो (El Niño)
 
 > एल नीनो प्रशांत महासागर के El Niño-Southern Oscillation (ENSO) जलवायु प्रतिरूप का ऊष्ण चरण है, जिसमें भूमध्यरेखीय समुद्री सतह तापमान औसत से अधिक होता है और यह वैश्विक मौसम को बदलता है। 12 नवंबर 2026 को NOAA के Climate Prediction Center ने जनवरी से मार्च 2027 तक मजबूत से अत्यंत मजबूत एल नीनो के बने रहने की संभावना 79% से अधिक बताई, और संयुक्त राज्य के उत्तरी भाग में गर्म तथा दक्षिण में अधिक वर्षा वाले शीतकाल का अनुमान दिया।
@@ -123,3 +125,6 @@ NOAA के Climate Prediction Center ने El Niño Advisory बनाए र�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एल नीनो (El Niño)." संस्करण f67b2c41, 2026-11-27. https://mimirwiki.com/hi/wiki/el-nino
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/el-nino](https://mimirwiki.com/hi/wiki/el-nino)

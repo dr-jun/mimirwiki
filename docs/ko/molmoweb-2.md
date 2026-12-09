@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/molmoweb-2](https://mimirwiki.com/ko/wiki/molmoweb-2)
+
 # 몰모웹 2
 
 > 몰모웹 2는 앨런 AI 연구소(Ai2)가 2026년 12월 2일 Apache-2.0 라이선스로 공개한 4B·9B·27B 규모의 시각 기반 웹 에이전트이다. Qwen3.5·Qwen3.6 멀티모달 기반 모델에 2단계 지도 미세조정과 실시간 웹사이트 강화학습을 적용했으며, 가중치·학습 데이터·코드·평가 도구를 모두 공개했다.
@@ -128,3 +130,6 @@ Ai2 기술보고서에 따르면 실시간 웹사이트 비동기 강화학습�
 ## 이 문서 인용하기
 
 Mimirwiki. "몰모웹 2." 버전 043f9f47, 2026-12-07. https://mimirwiki.com/ko/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/molmoweb-2](https://mimirwiki.com/ko/wiki/molmoweb-2)

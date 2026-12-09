@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # Impôt global sur la détention de biens immobiliers (Corée du Sud)
 
 > En Corée du Sud, l'impôt global sur la détention de biens immobiliers s'applique aux logements dont la valeur estimée dépasse 900 millions de KRW (1,2 milliard de KRW pour les propriétaires d'un logement unique dans un foyer unique) et aux terrains au-dessus des seuils légaux au 1er juin. Pour 2026, le NTS a notifié environ 820 000 contribuables (6 000 milliards de KRW au total). Le paiement et la demande de paiement échelonné sont exigibles au 15 décembre 2026, et la demande de report au 12 décembre 2026.
@@ -110,3 +112,6 @@ Le contribuable peut déposer une déclaration spontanée via Hometax avant le 1
 ## Citer cette page
 
 Mimirwiki. "Impôt global sur la détention de biens immobiliers (Corée du Sud)." Version d9248ac4, 2026-11-26. https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea)

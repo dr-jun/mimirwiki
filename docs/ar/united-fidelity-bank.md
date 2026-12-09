@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/united-fidelity-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/united-fidelity-bank](https://mimirwiki.com/ar/wiki/united-fidelity-bank)
+
 # يونايتد فيدليتي بنك (United Fidelity Bank)
 
 > كان يونايتد فيدليتي بنك، إف.إس.بي.، وهو بنك ادخار فيدرالي مقره في إيفانزفيل بولاية إنديانا بأصول تقارب 5.9 مليار دولار، قد أغلقه مكتب مراقب العملة (OCC) في 27 نوفمبر 2026، وعُيّنت هيئة التأمين على الودائع الفيدرالية (FDIC) وصياً عليه. وبموجب اتفاقية شراء وتحمّل، تولّت فيرست سيتيزنز بنك آند تراست كومباني معظم الودائع والأصول، وأعادت فتح جميع الفروع الـ22 بوصفها فروعاً لفيرست سيتيزنز.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "يونايتد فيدليتي بنك (United Fidelity Bank)." الإصدار 0267c9ab, 2026-11-28. https://mimirwiki.com/ar/wiki/united-fidelity-bank
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/united-fidelity-bank](https://mimirwiki.com/ar/wiki/united-fidelity-bank)

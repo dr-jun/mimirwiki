@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bel-0
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/bel-0](https://mimirwiki.com/es/wiki/bel-0)
+
 # Bel-0
 
 > Bel-0 es una versión preliminar de investigación presentada por Belfort Labs el 30 de noviembre de 2026. Ejecuta Llama 3.1 8B Instruct de Meta sobre entradas cifradas mediante cifrado totalmente homomórfico (FHE) con 128 bits de seguridad. Con ocho GPU NVIDIA B200, Belfort registró 4,8 segundos hasta el primer token y una velocidad de decodificación de 1,7 tokens por segundo. Admite hasta 128 tokens de entrada y 513 en total, usa una clave secreta compartida, se destina solo a datos de prueba y carece de una prueba de ejecución correcta.
@@ -116,3 +118,6 @@ No. Belfort distingue entre confidencialidad y verificabilidad. Aunque el servid
 ## Citar esta página
 
 Mimirwiki. "Bel-0." Versión 5eb542f6, 2026-12-01. https://mimirwiki.com/es/wiki/bel-0
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/bel-0](https://mimirwiki.com/es/wiki/bel-0)

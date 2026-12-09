@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/aleutian-subduction-zone](https://mimirwiki.com/ru/wiki/aleutian-subduction-zone)
+
 # Алеутская зона субдукции
 
 > Алеутская зона субдукции представляет собой активную конвергентную границу, где Тихоокеанская плита погружается под Североамериканскую. Здесь часто происходят сильные землетрясения, создающие угрозу цунами в северной части Тихого океана. 30 ноября 2026 года по UTC (29 ноября по местному времени) Геологическая служба США (USGS) зарегистрировала землетрясение магнитудой 7,4 на глубине 10 км в 295 км к востоку-юго-востоку от станции Атту на Аляске.
@@ -116,3 +118,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Алеутская зона субдукции." Версия 35750f88, 2026-11-30. https://mimirwiki.com/ru/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/aleutian-subduction-zone](https://mimirwiki.com/ru/wiki/aleutian-subduction-zone)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/zh/wiki/epstein-files-transparency-act-ii)
+
 # 《爱泼斯坦档案透明法案（二）》
 
 > 《爱泼斯坦档案透明法案（二）》（H.R. 185）是一项获两党支持的美国联邦法案。众议院于2026年12月1日以419票赞成、4票反对通过该法案，参议院于12月2日以一致同意方式通过。美国政府出版局于12月4日公布了两院通过后的正式文本。法案在第119-38号公法中增设第4条，允许州总检察长、地方检察官和受害者在联邦法院起诉美国司法部长并寻求加速救济。截至2026年12月6日，总统是否签署及法案是否成为法律仍未获确认。
@@ -119,3 +121,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "《爱泼斯坦档案透明法案（二）》." 版本 5a39d6d0, 2026-12-06. https://mimirwiki.com/zh/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/zh/wiki/epstein-files-transparency-act-ii)

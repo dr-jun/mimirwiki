@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/nh-nonghyup-bank](https://mimirwiki.com/zh/wiki/nh-nonghyup-bank)
+
 # NH农协银行（NH NongHyup Bank）
 
 > NH农协银行是一家韩国商业银行，于2012年3月2日由韩国农业协同组合中央会的信贷业务分拆设立，隶属农协金融控股集团。2026年11月27日，韩国媒体报道称，该行获得韩国最高等级的非结构化数据质量认证（“复合型A级”），认证范围涵盖用于AI就绪的语音和文本数据。
@@ -119,3 +121,6 @@ NH农协银行于2012年3月2日设立，是根据修订后的《农业协同组
 ## 引用本页
 
 Mimirwiki. "NH农协银行（NH NongHyup Bank）." 版本 11fb0da0, 2026-11-27. https://mimirwiki.com/zh/wiki/nh-nonghyup-bank
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/nh-nonghyup-bank](https://mimirwiki.com/zh/wiki/nh-nonghyup-bank)

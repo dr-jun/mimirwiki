@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment)
+
 # تقييم التمويل الشامل في كوريا الجنوبية
 
 > تقييم التمويل الشامل في كوريا الجنوبية نظام سنوي أعلنته لجنة الخدمات المالية في 28 أكتوبر 2026 ويشمل 17 بنكًا محليًا. ويقيّم البنوك في خمسة محاور، أهمها توفير الائتمان (35%) وإعادة هيكلة الديون (35%)، ويمنحها درجات S وA وB وC ترتبط بتعديل المساهمات لدى الوكالة الكورية للتمويل الشامل بنسبة تصل إلى 20%، وتخفيض غرامات حماية المستهلك المالي، والإفصاح العلني.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تقييم التمويل الشامل في كوريا الجنوبية." الإصدار 2e2d9fab, 2026-12-03. https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment)

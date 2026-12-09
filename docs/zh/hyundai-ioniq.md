@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hyundai-ioniq
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/hyundai-ioniq](https://mimirwiki.com/zh/wiki/hyundai-ioniq)
+
 # 现代 IONIQ (Hyundai IONIQ)
 
 > 现代 IONIQ 涵盖多款全球纯电动车型,包括 IONIQ 5 跨界车、IONIQ 6 电动流线型轿车以及三排座 IONIQ 9 SUV,同时还有面向地区市场的车型,例如专注欧洲市场的 IONIQ 3 紧凑型 Aero Hatch,该车于 2026 年 4 月推出,采用 400 伏 E-GMP 架构。2026 年 11 月 27 日,现代汽车在 2026 广州国际汽车展(Auto Guangzhou 2026)上展示了 IONIQ 品牌的中国发展规划,并发布了 MERCURY 概念车、EARTH 概念车以及 IONIQ V 增程式电动车(EREV)。
@@ -124,3 +126,6 @@ IONIQ 3 是一款纯电动紧凑型 Aero Hatch,基于 400 伏 E-GMP 架构打造
 ## 引用本页
 
 Mimirwiki. "现代 IONIQ (Hyundai IONIQ)." 版本 5ba85682, 2026-11-29. https://mimirwiki.com/zh/wiki/hyundai-ioniq
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/hyundai-ioniq](https://mimirwiki.com/zh/wiki/hyundai-ioniq)

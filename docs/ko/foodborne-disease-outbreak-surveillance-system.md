@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ko/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # 미국 식품매개질환 집단발생 감시체계 (FDOSS)
 
 > CDC는 동일한 오염 식품·음료로 인해 2명 이상이 유사한 질환을 겪는 경우를 식품매개질환 집단발생으로 정의한다. FDOSS는 NORS를 통해 발생 일시·지역, 환자 수, IFSAC 분류 기준 추정 식품, 병원체, 조리·섭취 장소 및 오염·증식·생존 기여 요인을 집계한다. CDC는 2024년 공개 조회 창구를 BEAM 대시보드로 이전했으며, 2025년 3월 MMWR 보고서는 2014~2022년 기준 미국 내 연간 약 800건의 식품매개 집단발생을 기록했다.
@@ -121,3 +123,6 @@ CDC는 2024년 공개 조회 창구를 기존 NORS 대시보드에서 BEAM 대�
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 식품매개질환 집단발생 감시체계 (FDOSS)." 버전 5b90d282, 2026-11-29. https://mimirwiki.com/ko/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/ko/wiki/foodborne-disease-outbreak-surveillance-system)

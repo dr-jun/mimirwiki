@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/generative-engine-optimization
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/generative-engine-optimization](https://mimirwiki.com/fr/wiki/generative-engine-optimization)
+
 # Optimisation pour les moteurs génératifs (Generative Engine Optimization)
 
 > L'optimisation pour les moteurs génératifs (GEO) désigne un ensemble de méthodes de contenu et de structure visant à accroître la visibilité et la citation des sources web dans les réponses produites par les systèmes de recherche par IA. Le terme a été proposé en novembre 2023 par Aggarwal et al., avec le benchmark GEO-bench. La GEO concerne des pipelines de recherche et de génération à plusieurs étapes, où les effets mesurés dépendent du statut de récupération des sources et du domaine.
@@ -189,3 +191,6 @@ robots.txt définit les règles d'accès des robots automatisés, et Google exig
 ## Citer cette page
 
 Mimirwiki. "Optimisation pour les moteurs génératifs (Generative Engine Optimization)." Version 9f96ed4c, 2026-11-25. https://mimirwiki.com/fr/wiki/generative-engine-optimization
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/generative-engine-optimization](https://mimirwiki.com/fr/wiki/generative-engine-optimization)

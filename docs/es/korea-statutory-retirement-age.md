@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-statutory-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-statutory-retirement-age](https://mimirwiki.com/es/wiki/korea-statutory-retirement-age)
+
 # Edad legal de jubilación en Corea del Sur
 
 > El artículo 19 de la Ley de Empleo de las Personas Mayores fija en 60 años la edad mínima de jubilación en Corea del Sur. El proyecto n.º 2223544, presentado el 3 de diciembre de 2026 y pendiente de debate parlamentario, propone la recontratación obligatoria como regla general de 2028 a 2037 y un aumento gradual de la edad legal de jubilación hasta los 65 años entre 2029 y 2037.
@@ -131,3 +133,6 @@ Según el proyecto, el empleador debe comunicar por escrito el motivo de la excl
 ## Citar esta página
 
 Mimirwiki. "Edad legal de jubilación en Corea del Sur." Versión dd1a5e5f, 2026-12-04. https://mimirwiki.com/es/wiki/korea-statutory-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-statutory-retirement-age](https://mimirwiki.com/es/wiki/korea-statutory-retirement-age)

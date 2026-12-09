@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pga-tour
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/pga-tour](https://mimirwiki.com/hi/wiki/pga-tour)
+
 # पीजीए टूर (PGA TOUR)
 
 > पीजीए टूर संयुक्त राज्य अमेरिका में पुरुषों के पेशेवर गोल्फ़ टूर्नामेंटों का प्रमुख आयोजक है। वह द RSM क्लासिक में समाप्त होने वाले FedExCup फ़ॉल की अंतिम FedExCup स्टैंडिंग के माध्यम से अगले सत्र के खेल अधिकार तय करता है। जनवरी 2026 के रिटर्निंग मेंबर प्रोग्राम के तहत, टूर की शर्त है कि लौटने वाले खिलाड़ी की अंतिम स्थिति, ब्रुक्स कोएप्का के 2026 के परिणाम सहित, अन्य सदस्यों की 2027 की पात्रता को विस्थापित नहीं करती।
@@ -118,3 +120,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "पीजीए टूर (PGA TOUR)." संस्करण 65e13069, 2026-11-27. https://mimirwiki.com/hi/wiki/pga-tour
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/pga-tour](https://mimirwiki.com/hi/wiki/pga-tour)

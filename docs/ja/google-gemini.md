@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/google-gemini](https://mimirwiki.com/ja/wiki/google-gemini)
+
 # Google Gemini
 
 > Google Geminiは、Google DeepMindが開発したネイティブマルチモーダルAIモデル群とその関連製品の総称で、個人向けのGoogle One AIプラン、法人向けのGoogle Workspace、開発者向けのGoogle AI StudioとGemini Developer APIに展開されている。2026年11月時点で、Gemini 4の4モデル（Carbon、Neon、Argon、Hydrogen）は100万トークンのコンテキストに対応する。Googleは法人導入も拡大しており、同年11月24日にはゴールデンステートとの提携拡大を発表した。
@@ -176,3 +178,6 @@ Gemini APIはGoogle Cloudのプロジェクト単位でRPM、TPM、RPDを制限�
 ## このページを引用する
 
 Mimirwiki. "Google Gemini." 版 b0285bbd, 2026-11-30. https://mimirwiki.com/ja/wiki/google-gemini
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/google-gemini](https://mimirwiki.com/ja/wiki/google-gemini)

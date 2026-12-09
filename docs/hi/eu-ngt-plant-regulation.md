@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/hi/wiki/eu-ngt-plant-regulation)
+
 # यूरोपीय संघ का NGT पादप विनियम
 
 > 17 जून 2026 को अपनाया गया विनियम (EU) 2026/1388 लक्षित उत्परिवर्तन और सिसजेनेसिस जैसी नई जीनोमिक तकनीकों (NGTs) से प्राप्त पौधों और उनके उत्पादों को नियंत्रित करता है। यह 16 जुलाई 2026 को प्रभावी हुआ और 17 जुलाई 2028 से लागू होगा। NGT-1 किस्मों के लिए सार्वजनिक डेटाबेस में सूचीकरण और बीजों पर लेबल अनिवार्य हैं। NGT-2 पौधों पर आनुवंशिक रूप से संशोधित जीवों (GMO) के स्रोत और आपूर्ति शृंखला का पता लगाने तथा लेबल लगाने के मौजूदा नियम पूरी तरह लागू रहते हैं।
@@ -132,3 +134,6 @@ NGT-1 पौधों का सत्यापन किया जाता ह
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ का NGT पादप विनियम." संस्करण 96d31630, 2026-12-03. https://mimirwiki.com/hi/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/hi/wiki/eu-ngt-plant-regulation)

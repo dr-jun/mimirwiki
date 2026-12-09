@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flux-3-1-image
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/flux-3-1-image](https://mimirwiki.com/hi/wiki/flux-3-1-image)
+
 # FLUX 3.1 Image
 
 > FLUX 3.1 Image चित्र बनाने और संपादित करने वाला मॉडल है, जिसे ब्लैक फ़ॉरेस्ट लैब्स ने 3 दिसंबर 2026 को जारी किया। यह 1K (1 MP) से 4K (16 MP) तक के रिज़ॉल्यूशन, अधिकतम 10 संदर्भ चित्रों, रंगकर बनाए गए संपादन मास्क और अधिकतम 32 सीमा-बक्सों का समर्थन करता है। Fast और Quality मोड में प्रति चित्र शुल्क रिज़ॉल्यूशन स्तर के अनुसार तय होता है।
@@ -139,3 +141,6 @@ FLUX 3.1 Image पाठ से चित्र बनाने और चित
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "FLUX 3.1 Image." संस्करण 277116a0, 2026-12-04. https://mimirwiki.com/hi/wiki/flux-3-1-image
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/flux-3-1-image](https://mimirwiki.com/hi/wiki/flux-3-1-image)

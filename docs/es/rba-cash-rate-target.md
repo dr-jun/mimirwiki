@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/rba-cash-rate-target](https://mimirwiki.com/es/wiki/rba-cash-rate-target)
+
 # Objetivo del tipo de interés interbancario a un día del RBA
 
 > El objetivo del tipo de interés interbancario a un día es el principal instrumento de política monetaria de Australia. El Consejo de Política Monetaria del Banco de la Reserva de Australia lo fija ocho veces al año para mantener la inflación de los precios al consumo entre el 2 % y el 3 % y favorecer el pleno empleo. El 8 de diciembre de 2026, el Consejo lo mantuvo por unanimidad en el 4,85 %, ante presiones inflacionarias generalizadas y riesgos al alza asociados al combustible y a los costes internos.
@@ -123,3 +125,6 @@ En virtud de la Declaración sobre la Conducción de la Política Monetaria, el 
 ## Citar esta página
 
 Mimirwiki. "Objetivo del tipo de interés interbancario a un día del RBA." Versión f18ccf08, 2026-12-08. https://mimirwiki.com/es/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/rba-cash-rate-target](https://mimirwiki.com/es/wiki/rba-cash-rate-target)

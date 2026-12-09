@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-potential-growth-rate](https://mimirwiki.com/ja/wiki/korea-potential-growth-rate)
+
 # 韓国の潜在成長率
 
 > 韓国銀行は2026年12月2日に公表した「BOKイシューノート第2026-33号」で、2026年から2028年における韓国の年平均潜在成長率を約2.4%と推計した。これは2021年から2025年の約2.3%から0.1ポイントの上昇となる。中央銀行の一貫した推計手法のもとで2000年代以降初の反発であり、AIおよび半導体ブームを背景とした全要素生産性（TFP）寄与度の急上昇（0.8ポイントから1.3ポイント）が牽引した。建設投資の低迷により資本投入寄与度は1.2ポイントから0.9ポイントへ低下した一方、労働投入寄与度は0.3ポイントで横ばいとなった。
@@ -121,3 +123,6 @@ AI関連設備や知的財産投資の増加を、建設投資の長期的な低
 ## このページを引用する
 
 Mimirwiki. "韓国の潜在成長率." 版 a10e11bc, 2026-12-02. https://mimirwiki.com/ja/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-potential-growth-rate](https://mimirwiki.com/ja/wiki/korea-potential-growth-rate)

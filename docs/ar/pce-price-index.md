@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/pce-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/pce-price-index](https://mimirwiki.com/ar/wiki/pce-price-index)
+
 # مؤشر أسعار الإنفاق الاستهلاكي الشخصي
 
 > يقيس مؤشر أسعار PCE تغيرات أسعار الإنفاق الاستهلاكي في الولايات المتحدة، وهو يختلف عن نمو الإنفاق الاسمي. ففي أكتوبر 2026 (صدر في 2026-11-25)، أعلن BEA أن التضخم الإجمالي لمؤشر PCE بلغ 0.3% شهرياً و3.8% سنوياً، وأن التضخم الأساسي بلغ 0.3% شهرياً و3.3% سنوياً، بينما ارتفع إنفاق PCE بالدولار الجاري بنسبة 0.3%، وبقي PCE الحقيقي دون تغيير (0.0%).
@@ -113,3 +115,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤشر أسعار الإنفاق الاستهلاكي الشخصي." الإصدار 504a32b8, 2026-11-26. https://mimirwiki.com/ar/wiki/pce-price-index
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/pce-price-index](https://mimirwiki.com/ar/wiki/pce-price-index)

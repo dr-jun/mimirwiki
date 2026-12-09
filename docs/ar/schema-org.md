@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/schema-org
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/schema-org](https://mimirwiki.com/ar/wiki/schema-org)
+
 # Schema.org
 
 > Schema.org مفردات بيانات منظمة مشتركة أُسست عام 2011 على يد Google وMicrosoft وYahoo وYandex، لوصف كيانات مثل المنتجات والوصفات والفعاليات والمنظمات في صفحات الويب. يُرمَّز باستخدام JSON-LD أو Microdata أو RDFa. وحتى الإصدار 30.1 (2026-09-16) تعرّف المفردات 826 نوعًا و1,540 خاصية، وذلك بموجب ترخيص CC BY-SA 3.0.
@@ -213,3 +215,6 @@ Schema.org مفردات تعاونية من الأنواع والخصائص تُ
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Schema.org." الإصدار 348f4969, 2026-11-24. https://mimirwiki.com/ar/wiki/schema-org
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/schema-org](https://mimirwiki.com/ar/wiki/schema-org)

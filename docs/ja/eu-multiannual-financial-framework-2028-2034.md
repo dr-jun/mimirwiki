@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ja/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # EU多年度財政枠組み（2028～2034年）
 
 > 欧州委員会は2025年7月16日、2021～2027年の長期予算に続く2028～2034年のMFFを提案した（COM(2025) 571 final）。採択には、欧州議会の同意とEU理事会での加盟国の全会一致が必要である。2026年11月26～27日の欧州理事会特別会合後、ウルズラ・フォン・デア・ライエン欧州委員会委員長は、デジタルサービス税への幅広い支持など、新たなEU独自財源をめぐる進展を報告し、最終合意までにはなお多くの作業が残ると述べた。
@@ -117,3 +119,6 @@ MFFは、7年間にわたりEUの政策分野別に法的拘束力のある歳�
 ## このページを引用する
 
 Mimirwiki. "EU多年度財政枠組み（2028～2034年）." 版 fc8545ac, 2026-11-29. https://mimirwiki.com/ja/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/ja/wiki/eu-multiannual-financial-framework-2028-2034)

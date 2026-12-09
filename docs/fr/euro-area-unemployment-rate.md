@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/euro-area-unemployment-rate](https://mimirwiki.com/fr/wiki/euro-area-unemployment-rate)
+
 # Taux de chômage dans la zone euro
 
 > Eurostat mesure chaque mois la part des chômeurs de 15 à 74 ans dans la population active de la zone euro, selon les critères de l’OIT et après correction des variations saisonnières. D’après les données publiées le 2 décembre 2026, le taux a augmenté à 6,6 % en octobre 2026 (11,632 millions de personnes), tandis que celui de l’UE est resté à 6,2 %.
@@ -124,3 +126,6 @@ Oui. Les effectifs et les taux mensuels peuvent être révisés dans des publica
 ## Citer cette page
 
 Mimirwiki. "Taux de chômage dans la zone euro." Version fcccae56, 2026-12-03. https://mimirwiki.com/fr/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/euro-area-unemployment-rate](https://mimirwiki.com/fr/wiki/euro-area-unemployment-rate)

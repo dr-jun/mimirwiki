@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ru/wiki/international-day-of-persons-with-disabilities)
+
 # Международный день инвалидов
 
 > Провозглашенный резолюцией 47/3 Генеральной Ассамблеи ООН в 1992 году, Международный день инвалидов ежегодно отмечается 3 декабря. Памятная дата 2026 года знаменует 20-ю годовщину принятия Конвенции о правах инвалидов (КПИ/CRPD); Штаб-квартира ООН запланировала виртуальное памятное мероприятие на 3 декабря 2026 года с 10:00 до 13:00 по восточному стандартному времени (EST). В своем послании 2026 года Генеральный секретарь ООН Антониу Гутерриш отмечает, что более 90 процентов стран уже приняли законы, гарантирующие права людей с инвалидностью, однако предупреждает, что реальный прогресс остается неравномерным.
@@ -122,3 +124,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Международный день инвалидов." Версия 710637cb, 2026-12-02. https://mimirwiki.com/ru/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/ru/wiki/international-day-of-persons-with-disabilities)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-financial-institution-examination-sanctions
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ru/wiki/korea-financial-institution-examination-sanctions)
+
 # Проверки финансовых организаций и применение санкций в Республике Корея
 
 > Порядок плановых и внеплановых проверок и применения санкций в Республике Корея определяется Законом об учреждении Комиссии по финансовым услугам и связанных вопросах, статья 38 которого определяет круг проверяемых организаций, указом о его применении и Положением о проверках финансовых организаций и применении санкций. 27 ноября 2026 года FSC и FSS совместно представили План реформы финансового администрирования. Он предусматривает переход к превентивной оценке управления и проверке ключевых и уязвимых направлений в рамках плановых проверок, увеличение срока предварительного уведомления о внеплановых проверках до семи рабочих дней и сокращение числа оснований для проведения проверки без уведомления.
@@ -118,3 +120,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Проверки финансовых организаций и применение санкций в Республике Корея." Версия 80c35a2e, 2026-11-29. https://mimirwiki.com/ru/wiki/korea-financial-institution-examination-sanctions
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/ru/wiki/korea-financial-institution-examination-sanctions)

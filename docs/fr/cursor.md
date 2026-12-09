@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cursor
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/cursor](https://mimirwiki.com/fr/wiki/cursor)
+
 # Cursor
 
 > Cursor est un agent de codage IA et un environnement de développement créé par Anysphere, Inc., fondée en 2022. En juin 2026, SpaceX a accepté d'acquérir Cursor pour 60 milliards de dollars en actions. Au 2026-11-23, Cursor est vendu via The X Subscription, entre 0 et 200 dollars par mois, et prend en charge Agent, les complétions Tab, les Cloud Agents, Rules, Skills, MCP, la CLI et plusieurs fournisseurs de modèles.
@@ -232,3 +234,6 @@ Cursor a été développé par Anysphere, Inc., fondée en 2022. Le 16 juin 2026
 ## Citer cette page
 
 Mimirwiki. "Cursor." Version d6d6ce01, 2026-11-25. https://mimirwiki.com/fr/wiki/cursor
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/cursor](https://mimirwiki.com/fr/wiki/cursor)

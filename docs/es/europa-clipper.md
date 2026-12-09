@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/europa-clipper
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/europa-clipper](https://mimirwiki.com/es/wiki/europa-clipper)
+
 # Europa Clipper
 
 > Europa Clipper es una nave de la NASA lanzada el 14 de octubre de 2024 para estudiar si bajo la superficie helada de Europa, luna de Júpiter, existen condiciones para la vida. Tras sobrevolar Marte en marzo de 2025 y recibir asistencia gravitatoria de la Tierra a 2.006 millas de altitud el 3 de diciembre de 2026, está previsto que llegue a Júpiter en abril de 2030 y realice casi 50 sobrevuelos de Europa.
@@ -136,3 +138,6 @@ Está previsto que Europa Clipper entre en órbita de Júpiter en abril de 2030,
 ## Citar esta página
 
 Mimirwiki. "Europa Clipper." Versión 68e89e04, 2026-12-04. https://mimirwiki.com/es/wiki/europa-clipper
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/europa-clipper](https://mimirwiki.com/es/wiki/europa-clipper)

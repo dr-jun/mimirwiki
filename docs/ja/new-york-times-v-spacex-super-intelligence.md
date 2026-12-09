@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/new-york-times-v-spacex-super-intelligence
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ja/wiki/new-york-times-v-spacex-super-intelligence)
+
 # ニューヨーク・タイムズ社対SpaceX Super Intelligence LLC事件
 
 > 2026年12月7日、ニューヨーク・タイムズ社は、xAI Corp.とSpaceXAI Corp.の承継会社でSpaceXの子会社であるSpaceX Super Intelligence LLC（SpaceXSI）を、カリフォルニア北部地区連邦地方裁判所に提訴した。訴状は、Grokの大規模言語モデルの学習、リアルタイムの検索拡張生成（RAG）、チャットボットの出力をめぐり、著作権の直接侵害とDMCA第1202条に基づく著作権管理情報の除去の2件を主張している。12月8日にウィリアム・H・オリック判事が担当に指定され、12月9日時点で訴状提出後の初期段階にあり、被告の応答も本案に関する裁判所の判断もない。
@@ -121,3 +123,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "ニューヨーク・タイムズ社対SpaceX Super Intelligence LLC事件." 版 345621db, 2026-12-09. https://mimirwiki.com/ja/wiki/new-york-times-v-spacex-super-intelligence
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/new-york-times-v-spacex-super-intelligence](https://mimirwiki.com/ja/wiki/new-york-times-v-spacex-super-intelligence)

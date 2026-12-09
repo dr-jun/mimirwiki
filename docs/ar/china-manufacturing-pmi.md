@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/china-manufacturing-pmi
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/china-manufacturing-pmi](https://mimirwiki.com/ar/wiki/china-manufacturing-pmi)
+
 # مؤشر مديري المشتريات التصنيعي في الصين
 
 > يجمع مؤشر مديري المشتريات التصنيعي الرسمي في الصين، الذي يعده شهريا المكتب الوطني للإحصاء (NBS) وCFLP، خمسة مؤشرات فرعية حول حد التوسع والانكماش البالغ 50.0%. في نوفمبر 2026 (نشر في 30 نوفمبر و1 ديسمبر 2026)، ارتفع المؤشر العام بمقدار 0.1 نقطة مئوية من 49.3% في أكتوبر إلى 49.4%، وبقي دون 50 رغم انتعاش الإنتاج إلى 50.5% ووصول مؤشر الإنتاج المركب PMI إلى 50.0%.
@@ -120,3 +122,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مؤشر مديري المشتريات التصنيعي في الصين." الإصدار 63d76c31, 2026-12-01. https://mimirwiki.com/ar/wiki/china-manufacturing-pmi
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/china-manufacturing-pmi](https://mimirwiki.com/ar/wiki/china-manufacturing-pmi)

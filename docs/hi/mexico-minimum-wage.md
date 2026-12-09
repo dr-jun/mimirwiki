@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mexico-minimum-wage
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mexico-minimum-wage](https://mimirwiki.com/hi/wiki/mexico-minimum-wage)
+
 # मेक्सिको में न्यूनतम वेतन
 
 > मेक्सिको का त्रिपक्षीय राष्ट्रीय न्यूनतम वेतन आयोग (CONASAMI) सामान्य क्षेत्र और उत्तरी सीमा मुक्त क्षेत्र (ZLFN) के लिए दैनिक वैधानिक न्यूनतम वेतन और अलग से पेशावार दरें तय करता है। संघीय सरकार ने 7 दिसंबर 2026 को सर्वसम्मति से तय बढ़ोतरी की घोषणा की, जो 1 जनवरी 2027 से लागू होगी। सामान्य क्षेत्र में दर 10.5% बढ़कर 315.04 से 348.12 पेसो प्रतिदिन (10,588.65 पेसो प्रति माह) और ZLFN में 5% बढ़कर 440.87 से 462.91 पेसो प्रतिदिन (14,080.18 पेसो प्रति माह) होगी।
@@ -130,3 +132,6 @@ CONASAMI का स्थायी सत्र 26 नवंबर 2026 को �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मेक्सिको में न्यूनतम वेतन." संस्करण 4aabef0a, 2026-12-08. https://mimirwiki.com/hi/wiki/mexico-minimum-wage
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mexico-minimum-wage](https://mimirwiki.com/hi/wiki/mexico-minimum-wage)

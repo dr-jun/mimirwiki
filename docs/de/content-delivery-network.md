@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/content-delivery-network](https://mimirwiki.com/de/wiki/content-delivery-network)
+
 # Content Delivery Network
 
 > Ein Content Delivery Network (CDN) ist eine verteilte Gruppe von Servern, die Kopien von Webinhalten an Standorten nahe den Endnutzern speichert. Als verwalteter, gemeinsam genutzter HTTP-Cache zwischen Clients und Origin-Servern senkt ein CDN die Latenz, verringert die Last auf den Origin-Servern und verbessert die Verfügbarkeit. Einschlägige IETF-Dokumente behandeln HTTP-Caching, gezielte Cache-Header, Anycast-Dienstverteilung und CDN-Interkonnektion.
@@ -192,3 +194,6 @@ MDN Web Docs nennt drei Nachteile im Vergleich zum Selbsthosting statischer Asse
 ## Diese Seite zitieren
 
 Mimirwiki. "Content Delivery Network." Version c9703c92, 2026-11-25. https://mimirwiki.com/de/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/content-delivery-network](https://mimirwiki.com/de/wiki/content-delivery-network)

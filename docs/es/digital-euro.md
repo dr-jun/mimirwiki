@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/digital-euro](https://mimirwiki.com/es/wiki/digital-euro)
+
 # Euro digital (Digital euro)
 
 > El euro digital es una moneda digital de banco central (CBDC) minorista que el Banco Central Europeo (BCE) y los bancos centrales nacionales del Eurosistema preparan para complementar el efectivo físico en toda la zona del euro. En julio de 2026, el BCE seleccionó a 36 proveedores de servicios de pago para un piloto técnico de 12 meses que comenzará en el segundo semestre de 2027; la emisión final depende de la legislación de la UE.
@@ -127,3 +129,6 @@ No. A 27 de noviembre de 2026, no se ha confirmado ninguna decisión final de em
 ## Citar esta página
 
 Mimirwiki. "Euro digital (Digital euro)." Versión d4084b09, 2026-11-27. https://mimirwiki.com/es/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/digital-euro](https://mimirwiki.com/es/wiki/digital-euro)

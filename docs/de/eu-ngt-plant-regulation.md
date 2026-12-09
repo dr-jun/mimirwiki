@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/de/wiki/eu-ngt-plant-regulation)
+
 # EU-Verordnung über NGT-Pflanzen
 
 > Die am 17. Juni 2026 erlassene Verordnung (EU) 2026/1388 regelt Pflanzen, die durch gezielte Mutagenese oder Cisgenese gewonnen wurden, und die daraus gewonnenen Erzeugnisse. Sie trat am 16. Juli 2026 in Kraft und gilt ab dem 17. Juli 2028. Für NGT-1 gelten die Kennzeichnung von Saatgut und der Eintrag in eine öffentliche Datenbank. Für NGT-2 gelten weiterhin sämtliche bestehenden Vorschriften zur Rückverfolgbarkeit und Kennzeichnung gentechnisch veränderter Organismen (GVO).
@@ -132,3 +134,6 @@ Ja. NGT-Pflanzen können patentiert werden. Ausgenommen sind Merkmale oder Seque
 ## Diese Seite zitieren
 
 Mimirwiki. "EU-Verordnung über NGT-Pflanzen." Version 9c33afad, 2026-12-03. https://mimirwiki.com/de/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/de/wiki/eu-ngt-plant-regulation)

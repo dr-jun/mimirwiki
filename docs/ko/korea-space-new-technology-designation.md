@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ko/wiki/korea-space-new-technology-designation)
+
 # 한국 우주신기술 지정제 (South Korea's Space New Technology Designation)
 
 > 한국 우주신기술 지정제는 우주항공청이 국내 개발 우주기술을 심사·지정해 시험·사업화·공공조달을 지원하는 제도다. 2026년 11월 25일 제3차 지정에서는 신설된 우주바이오 분야를 포함해 위성 2건, 발사체 1건, 우주바이오 1건 등 총 4건이 선정되었다.
@@ -115,3 +117,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 우주신기술 지정제 (South Korea's Space New Technology Designation)." 버전 56c20327, 2026-11-28. https://mimirwiki.com/ko/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ko/wiki/korea-space-new-technology-designation)

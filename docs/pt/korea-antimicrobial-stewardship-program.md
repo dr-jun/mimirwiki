@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/pt/wiki/korea-antimicrobial-stewardship-program)
+
 # Programa de Gestão do Uso de Antimicrobianos da Coreia do Sul
 
 > O ASP é um programa hospitalar nacional que a KDCA lançou em novembro de 2024 como projeto piloto de três anos, com financiamento do Seguro Nacional de Saúde. Equipes de médicos e farmacêuticos avaliam prescrições de antibióticos e intervêm quando necessário. No primeiro ano, 78 hospitais realizaram 321.661 intervenções, com aceitação de 81,9%. Em 3 de dezembro de 2026, a KDCA anunciou que seu orçamento de 2027 elevou para 3,7 bilhões de wons sul-coreanos o financiamento do plano nacional de combate à resistência aos antimicrobianos, incluindo infraestrutura do ASP adaptada às necessidades locais.
@@ -125,3 +127,6 @@ O orçamento definitivo da KDCA para 2027 elevou de 2,0 bilhões para 3,7 bilhõ
 ## Citar esta página
 
 Mimirwiki. "Programa de Gestão do Uso de Antimicrobianos da Coreia do Sul." Versão 3bd0fc5b, 2026-12-05. https://mimirwiki.com/pt/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/pt/wiki/korea-antimicrobial-stewardship-program)

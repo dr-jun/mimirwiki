@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-inc
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-inc](https://mimirwiki.com/ja/wiki/eu-inc)
+
 # EU Inc.
 
 > EU Inc.は、スタートアップや成長企業にとっての単一市場の分断を緩和するため、欧州委員会が2026年3月18日に欧州連合運営条約第114条に基づき提出した規則案である。加盟27か国の会社法制を維持しつつ、48時間以内にオンラインで設立でき、手数料は100ユーロ以下で最低資本金の要件がない「第28の制度」を設ける。2026年12月6日時点で、EU理事会では妥協案の協議が、欧州議会では法務委員会の審議が進んでおり、最終採択と発効は確定していない。
@@ -128,3 +130,6 @@ EU加盟27か国の既存の国内会社法を維持したまま、それらと�
 ## このページを引用する
 
 Mimirwiki. "EU Inc.." 版 2d082b3a, 2026-12-06. https://mimirwiki.com/ja/wiki/eu-inc
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-inc](https://mimirwiki.com/ja/wiki/eu-inc)

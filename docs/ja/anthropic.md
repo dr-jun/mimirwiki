@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/anthropic
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/anthropic](https://mimirwiki.com/ja/wiki/anthropic)
+
 # Anthropic
 
 > Anthropic, PBCは、デラウェア州の公益法人（Nasdaq: ANT）で、責任あるスケーリング方針（RSP）に基づきClaudeシリーズのAIモデルを開発する。2026年11月のIPOと6週間の事前学習延期を経て、同年12月2日にAWSと共同で、AWS AI Factoriesを通じて顧客のデータセンター内でClaudeの推論を実行できると発表した。12月4日には、ジャレッド・カプラン最高科学責任者が事前学習の損失の推移を公開し、損失指標、能力ベンチマーク、独立評価を組み合わせて最先端AIの開発ペースを調整することを提案した。
@@ -179,3 +181,6 @@ LTBTはデラウェア州の独立した目的信託です。クラスT株式を
 ## このページを引用する
 
 Mimirwiki. "Anthropic." 版 695a3a7e, 2026-12-05. https://mimirwiki.com/ja/wiki/anthropic
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/anthropic](https://mimirwiki.com/ja/wiki/anthropic)

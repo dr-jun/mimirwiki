@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fcc-broadcast-license-renewal
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/pt/wiki/fcc-broadcast-license-renewal)
+
 # Renovação de licenças de radiodifusão pela FCC
 
 > A legislação dos Estados Unidos, em 47 U.S.C. 307 e 309(k), prevê a renovação das licenças de emissoras de rádio e televisão pela FCC por até oito anos. A FCC deve conceder a renovação se a emissora tiver atendido ao interesse público sem infrações legais graves nem um padrão de conduta abusiva. Em 25 de novembro de 2026, uma juíza federal suspendeu por liminar a análise antecipada das renovações de oito emissoras da ABC.
@@ -123,3 +125,6 @@ A juíza federal distrital Loren AliKhan rejeitou o pedido da FCC de extinção 
 ## Citar esta página
 
 Mimirwiki. "Renovação de licenças de radiodifusão pela FCC." Versão f353c2e2, 2026-12-03. https://mimirwiki.com/pt/wiki/fcc-broadcast-license-renewal
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/pt/wiki/fcc-broadcast-license-renewal)

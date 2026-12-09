@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/arsenal-fc](https://mimirwiki.com/es/wiki/arsenal-fc)
+
 # Arsenal FC
 
 > El Arsenal FC es un club de fútbol del norte de Londres que juega en el Emirates Stadium bajo la dirección del entrenador Mikel Arteta. A fecha de 2026-11-25, el Arsenal ocupa el primer puesto de la Premier League 2026-27 (28 puntos en 11 partidos) y se mantiene invicto en la fase de liga de la Liga de Campeones de la UEFA tras empatar 1-1 con el Borussia Dortmund el 2026-11-24.
@@ -126,3 +128,6 @@ El Arsenal se enfrentará al Manchester City en la Jornada 12 de la Premier Leag
 ## Citar esta página
 
 Mimirwiki. "Arsenal FC." Versión cd13fbb3, 2026-11-25. https://mimirwiki.com/es/wiki/arsenal-fc
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/arsenal-fc](https://mimirwiki.com/es/wiki/arsenal-fc)

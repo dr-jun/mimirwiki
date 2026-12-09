@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ash-annual-meeting](https://mimirwiki.com/de/wiki/ash-annual-meeting)
+
 # ASH-Jahrestagung
 
 > Die ASH-Jahrestagung ist die weltweit führende jährliche Fachkonferenz für klassische und maligne Hämatologie. Üblicherweise werden mehr als 8.000 Einreichungen begutachtet und mehr als 5.000 Abstracts für Vorträge oder Poster angenommen. Die 68. Jahrestagung ist vom 12. bis 15. Dezember 2026 in New Orleans und online geplant. Die regulären Abstracts wurden am 4. November 2026 online veröffentlicht. Die Online-Veröffentlichung der Late-Breaking-Abstracts ist für den 7. Dezember 2026 um 9:00 Uhr US-Ostküstenzeit (ET) vorgesehen. Tagungsabstracts haben gegenüber vollständigen, fachlich begutachteten Zeitschriftenartikeln vorläufigen Charakter.
@@ -129,3 +131,6 @@ Nein. ASH-Präsentationen berichten über Ergebnisse aus Prüfungen und klinisch
 ## Diese Seite zitieren
 
 Mimirwiki. "ASH-Jahrestagung." Version 6f524d7c, 2026-12-06. https://mimirwiki.com/de/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ash-annual-meeting](https://mimirwiki.com/de/wiki/ash-annual-meeting)

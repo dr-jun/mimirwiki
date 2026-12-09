@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/well-known-uri](https://mimirwiki.com/zh/wiki/well-known-uri)
+
 # Well-Known URI
 
 > Well-Known URI 是路径以 /.well-known/ 开头、用于源级元数据和服务发现的统一资源标识符。该标准由 2019 年 5 月发布的 IETF RFC 8615 规范定义，废止了 RFC 5785，适用于 HTTP、HTTPS、WS 和 WSS。IANA 按“需要规范”（Specification Required）策略维护相关注册表，收录了 security.txt、acme-challenge 和 openid-configuration 等后缀。
@@ -197,3 +199,6 @@ llms.txt 规范指出，RFC 8615 将 Well-Known URI 限制在源根目录，这�
 ## 引用本页
 
 Mimirwiki. "Well-Known URI." 版本 5aa19c3e, 2026-11-23. https://mimirwiki.com/zh/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/well-known-uri](https://mimirwiki.com/zh/wiki/well-known-uri)

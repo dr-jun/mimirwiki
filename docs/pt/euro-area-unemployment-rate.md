@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/euro-area-unemployment-rate](https://mimirwiki.com/pt/wiki/euro-area-unemployment-rate)
+
 # Taxa de desemprego da área do euro
 
 > A taxa de desemprego da área do euro mede mensalmente a proporção de desempregados dos 15 aos 74 anos na população ativa dos países que utilizam o euro. O Eurostat calcula-a segundo os critérios da OIT e aplica um ajuste sazonal. Em outubro de 2026, a taxa subiu para 6,6% na área do euro (11,632 milhões de pessoas) e manteve-se em 6,2% no conjunto da UE, segundo os dados divulgados em 2 de dezembro de 2026.
@@ -124,3 +126,6 @@ Sim. Os totais e as taxas mensais podem ser revistos em divulgações posteriore
 ## Citar esta página
 
 Mimirwiki. "Taxa de desemprego da área do euro." Versão 9b1376c7, 2026-12-03. https://mimirwiki.com/pt/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/euro-area-unemployment-rate](https://mimirwiki.com/pt/wiki/euro-area-unemployment-rate)

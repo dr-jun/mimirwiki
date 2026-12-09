@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/section-301-trade-act](https://mimirwiki.com/de/wiki/section-301-trade-act)
+
 # Section 301 des Trade Act of 1974
 
 > Section 301 des Trade Act of 1974 ermächtigt das U.S. Trade Representative, unangemessene ausländische Handelspraktiken zu untersuchen, die den US-Handel einschränken, und darauf reagierende Zölle vorzuschlagen. Am 25. November 2026 traf das USTR positive Feststellungen und schlug Zölle gegen 14 Handelspartner wegen Überkapazitäten im verarbeitenden Gewerbe vor. Stellungnahmen sind bis zum 5. Januar 2027 möglich, Anhörungen beginnen am 25. Januar 2027.
@@ -119,3 +121,6 @@ Schriftliche Stellungnahmen und Anträge auf Aussage sind bis zum 5. Januar 2027
 ## Diese Seite zitieren
 
 Mimirwiki. "Section 301 des Trade Act of 1974." Version ade1bf8e, 2026-11-27. https://mimirwiki.com/de/wiki/section-301-trade-act
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/section-301-trade-act](https://mimirwiki.com/de/wiki/section-301-trade-act)

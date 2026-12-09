@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ru/wiki/the-hunger-games-sunrise-on-the-reaping)
+
 # Голодные игры: Рассвет на жатве (The Hunger Games: Sunrise on the Reaping)
 
 > «Голодные игры: Рассвет на жатве» вышли в прокат в Северной Америке 20 ноября 2026 года. Это шестой фильм франшизы и второй приквел, в центре которого молодой Хеймитч Эбернати (Джозеф Зада) на 50-х Голодных играх, за 24 года до событий оригинальной серии. По оценкам, премьера принесла 120 млн долларов в Северной Америке и 225 млн долларов по всему миру.
@@ -112,3 +114,6 @@ Lionsgate выпустила фильм в кинотеатрах Северно
 ## Цитировать эту страницу
 
 Mimirwiki. "Голодные игры: Рассвет на жатве (The Hunger Games: Sunrise on the Reaping)." Версия 1294546f, 2026-11-25. https://mimirwiki.com/ru/wiki/the-hunger-games-sunrise-on-the-reaping
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/the-hunger-games-sunrise-on-the-reaping](https://mimirwiki.com/ru/wiki/the-hunger-games-sunrise-on-the-reaping)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/detroit-pistons
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/detroit-pistons](https://mimirwiki.com/zh/wiki/detroit-pistons)
+
 # 底特律活塞队
 
 > 底特律活塞队是总部位于密歇根州底特律的 NBA 球队，主教练为 J.B. 比克斯塔夫（J.B. Bickerstaff）。2026 年 11 月 24 日，在缺少凯德·坎宁安（Cade Cunningham）、杰伦·杜伦（Jalen Duren）和邓肯·罗宾逊（Duncan Robinson）的情况下，活塞队在 Emirates NBA Cup 东部 A 组比赛中以 104-86 击败奥兰多魔术队。以赛亚·乔（Isaiah Joe）贡献 21 分，达尼斯·詹金斯（Daniss Jenkins）贡献 15 分和 10 次助攻。
@@ -114,3 +116,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "底特律活塞队." 版本 460c9ff0, 2026-11-25. https://mimirwiki.com/zh/wiki/detroit-pistons
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/detroit-pistons](https://mimirwiki.com/zh/wiki/detroit-pistons)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/shein
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/shein](https://mimirwiki.com/ar/wiki/shein)
+
 # شي إن (SHEIN)
 
 > شي إن منصة تجزئة إلكترونية للأزياء السريعة مقرها سنغافورة، وتشحن ما يقارب مليون طرد يوميًا إلى الولايات المتحدة. في 24 نوفمبر 2026، قدمت لجنة التجارة الفيدرالية الأمريكية شكوى واقتراح تسوية بقيمة 100 مليون دولار لتعويض المستهلكين، تتهم فيها الشركة بوعود شحن مضللة، وعوائق أمام خدمة العملاء، وإخفاء المراجعات السلبية، وادعاءات مضللة بشأن سلسلة الإمداد.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "شي إن (SHEIN)." الإصدار 30a6c98a, 2026-11-26. https://mimirwiki.com/ar/wiki/shein
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/shein](https://mimirwiki.com/ar/wiki/shein)

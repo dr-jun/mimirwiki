@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kiro
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/kiro](https://mimirwiki.com/zh/wiki/kiro)
+
 # Kiro
 
 > Kiro是AWS推出的智能体AI软件开发套件，涵盖IDE、VS Code、CLI、Web、移动端和Kiro Crew。2026年11月30日至12月1日，AWS发布了支持共享记忆与按用户归属记录的团队工作区Shared Kiro Crew、跨设备记忆同步，以及提供Kiro治理语言（KGL）策略和OpenTelemetry指标的企业管理正式版。
@@ -126,3 +128,6 @@ Kiro是由Amazon Web Services（AWS）开发的智能体AI软件开发套件，�
 ## 引用本页
 
 Mimirwiki. "Kiro." 版本 29ae1e45, 2026-12-01. https://mimirwiki.com/zh/wiki/kiro
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/kiro](https://mimirwiki.com/zh/wiki/kiro)

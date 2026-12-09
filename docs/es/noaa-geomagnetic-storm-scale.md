@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/noaa-geomagnetic-storm-scale
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/es/wiki/noaa-geomagnetic-storm-scale)
+
 # Escala de tormentas geomagnéticas de la NOAA
 
 > La escala G de la NOAA clasifica las perturbaciones del campo magnético terrestre de G1 (menor, Kp 5) a G5 (extrema, Kp 9) y complementa las escalas R (apagones de radio) y S (radiación solar). Los valores inferiores a Kp 5 quedan por debajo del umbral de tormenta, aunque los medios informen sobre la posible visibilidad local de auroras en latitudes altas. Según los boletines operativos del SWPC del 6 y 7 de diciembre de 2026 (UTC), el Kp planetario de tres horas observado alcanzó un máximo de 3,33 los días 4 y 5 y de 3,00 el día 6. Hasta el 9 de diciembre no se preveían tormentas de nivel G1 o superior.
@@ -125,3 +127,6 @@ Sí. En latitudes altas pueden producirse auroras localizadas con valores de Kp 
 ## Citar esta página
 
 Mimirwiki. "Escala de tormentas geomagnéticas de la NOAA." Versión 55db7b14, 2026-12-06. https://mimirwiki.com/es/wiki/noaa-geomagnetic-storm-scale
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/es/wiki/noaa-geomagnetic-storm-scale)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fifa-u17-world-cup](https://mimirwiki.com/ko/wiki/fifa-u17-world-cup)
+
 # FIFA U-17 월드컵 (FIFA U-17 World Cup)
 
 > FIFA U-17 월드컵은 17세 이하 남자 대표팀이 출전하는 연례 48개국(총 104경기) 국제 축구 대회이다. 2026년 11월 19일부터 12월 13일까지 카타르에서 열리며, 12개 조의 각 조 1·2위 24팀과 3위 상위 8팀이 11월 27일 확정된 32강 토너먼트에 진출한다.
@@ -118,3 +120,6 @@ FIFA는 2026년 11월 27일 카타르 대회의 32강 진출국과 대진표를 
 ## 이 문서 인용하기
 
 Mimirwiki. "FIFA U-17 월드컵 (FIFA U-17 World Cup)." 버전 11cfde5e, 2026-11-28. https://mimirwiki.com/ko/wiki/fifa-u17-world-cup
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fifa-u17-world-cup](https://mimirwiki.com/ko/wiki/fifa-u17-world-cup)

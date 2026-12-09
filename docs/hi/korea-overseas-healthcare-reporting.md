@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-overseas-healthcare-reporting
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/hi/wiki/korea-overseas-healthcare-reporting)
+
 # दक्षिण कोरिया की विदेशों में स्वास्थ्य सेवा विस्तार की रिपोर्टिंग प्रणाली
 
 > दक्षिण कोरिया में 2016 में कानून के तहत स्थापित इस प्रणाली का संचालन स्वास्थ्य एवं कल्याण मंत्रालय और KHIDI करते हैं। इसमें विदेशों में क्लिनिक खोलने, परामर्श देने, कर्मचारी भेजने और चिकित्सा प्रशिक्षण देने समेत नौ प्रकार की गतिविधियाँ दर्ज होती हैं। दिसंबर 2026 में चर्चा में आई KHIDI की 2025 की सांख्यिकीय रिपोर्ट के अनुसार, सालाना दाखिल रिपोर्टों की संख्या 2016 में 10 से बढ़कर 2025 में 45 हो गई, यानी 4.5 गुना। कुल 36 देशों के लिए 294 रिपोर्टें दाखिल हुईं। इन आँकड़ों में अलग-अलग तरह के अनुबंध शामिल हैं, इसलिए इनसे अलग-अलग अस्पतालों के आकार का पता नहीं चलता।
@@ -120,3 +122,6 @@ KHIDI की 2025 की सांख्यिकीय विश्लेषण
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया की विदेशों में स्वास्थ्य सेवा विस्तार की रिपोर्टिंग प्रणाली." संस्करण 54f0e7c5, 2026-12-06. https://mimirwiki.com/hi/wiki/korea-overseas-healthcare-reporting
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-overseas-healthcare-reporting](https://mimirwiki.com/hi/wiki/korea-overseas-healthcare-reporting)

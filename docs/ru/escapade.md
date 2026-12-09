@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/escapade](https://mimirwiki.com/ru/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE: двухспутниковая миссия NASA и Калифорнийского университета в Беркли (Blue и Gold), изучающая, как солнечный ветер уносит атмосферу Марса. Запущенные 2025-11-13 на New Glenn компании Blue Origin, аппараты, построенные Rocket Lab, выполнили маневры у Земли с работающими двигателями 2026-11-07 и 2026-11-09. NASA опубликовало прощальные снимки Земли 2026-11-23. Прибытие к Марсу запланировано на сентябрь 2027 года.
@@ -132,3 +134,6 @@ Blue выполнил маневр у Земли с работающими дв�
 ## Цитировать эту страницу
 
 Mimirwiki. "ESCAPADE." Версия 2aa31def, 2026-11-24. https://mimirwiki.com/ru/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/escapade](https://mimirwiki.com/ru/wiki/escapade)

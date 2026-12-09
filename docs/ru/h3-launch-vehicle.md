@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/h3-launch-vehicle](https://mimirwiki.com/ru/wiki/h3-launch-vehicle)
+
 # Ракета-носитель H3 (H3 Launch Vehicle)
 
 > Ракета-носитель H3 - двухступенчатая жидкостная орбитальная ракета Японии, совместно разработанная JAXA и Mitsubishi Heavy Industries (MHI) для замены H-IIA и H-IIB. 20 ноября 2026 года JAXA и MHI договорились о передаче MHI юридической ответственности оператора запуска для ракет H3-22 с двигателями LE-9 Type 1A, начиная с полёта 11, запланированного на 11 января 2027 года.
@@ -123,3 +125,6 @@ MHI запланировала полёт H3 11 (H3-F11) на 11 января 20
 ## Цитировать эту страницу
 
 Mimirwiki. "Ракета-носитель H3 (H3 Launch Vehicle)." Версия 926ff400, 2026-11-27. https://mimirwiki.com/ru/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/h3-launch-vehicle](https://mimirwiki.com/ru/wiki/h3-launch-vehicle)

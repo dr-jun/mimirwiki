@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/flood-watch](https://mimirwiki.com/ru/wiki/flood-watch)
+
 # Flood Watch (наблюдение за наводнением)
 
 > Flood Watch («Будьте готовы») означает, что условия благоприятствуют наводнению и оно возможно, но пока не определено и не неминуемо. Напротив, Flood Warning («Принимайте меры!») означает, что наводнение неминуемо или уже происходит.
@@ -111,3 +113,6 @@ Flood Watch означает «Будьте готовы», поскольку �
 ## Цитировать эту страницу
 
 Mimirwiki. "Flood Watch (наблюдение за наводнением)." Версия b754162f, 2026-11-25. https://mimirwiki.com/ru/wiki/flood-watch
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/flood-watch](https://mimirwiki.com/ru/wiki/flood-watch)

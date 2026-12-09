@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/miss-universe
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/miss-universe](https://mimirwiki.com/zh/wiki/miss-universe)
+
 # 环球小姐（Miss Universe）
 
 > 环球小姐是由环球小姐组织运营的国际选美赛事。2026-11-24，第75届赛事在波多黎各圣胡安举行，27岁的波多黎各代表珍妮弗·巴雷托从116名参赛者中胜出，成为首位已为人母且已婚的环球小姐冠军。
@@ -132,3 +134,6 @@ Telemundo宣布，珍妮弗·巴雷托将在2026-11-26（周四）东部时间�
 ## 引用本页
 
 Mimirwiki. "环球小姐（Miss Universe）." 版本 e7cbd3ee, 2026-11-25. https://mimirwiki.com/zh/wiki/miss-universe
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/miss-universe](https://mimirwiki.com/zh/wiki/miss-universe)

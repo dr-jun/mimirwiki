@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/1password
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/1password](https://mimirwiki.com/hi/wiki/1password)
+
 # 1Password
 
 > 1Password एक ड्यूल-की एन्क्रिप्टेड पासवर्ड मैनेजर है। 2026-11-19 को एक कर्मचारी के समझौता किए गए GitHub खाते के ज़रिए हुई घुसपैठ का पता चला। 2026-11-25 को 1Password ने खुलासा किया कि कुछ ग्राहकों के नाम, साइन-इन ईमेल, पहचानकर्ता और सार्वजनिक कुंजियों की प्रतिलिपि बनाई गई, जबकि एन्क्रिप्टेड वॉल्ट सामग्री और डिक्रिप्शन कुंजियां अप्रभावित रहीं।
@@ -110,3 +112,6 @@ TechCrunch और MacRumors ने 1Password के खुलासे का �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "1Password." संस्करण 2b5aec5c, 2026-11-26. https://mimirwiki.com/hi/wiki/1password
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/1password](https://mimirwiki.com/hi/wiki/1password)

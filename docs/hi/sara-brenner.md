@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sara-brenner
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/sara-brenner](https://mimirwiki.com/hi/wiki/sara-brenner)
+
 # सारा ब्रेनर
 
 > FDA ने 7 दिसंबर 2026 को निवारक चिकित्सा की चिकित्सक और अपनी प्रधान उप आयुक्त सारा ब्रेनर, एम.डी., एम.पी.एच., को खाद्य एवं औषधि की कार्यवाहक आयुक्त के रूप में सूचीबद्ध किया। वे 24 जनवरी से 26 मार्च 2025 तक भी FDA की कार्यवाहक आयुक्त रही थीं और FDA, HHS, व्हाइट हाउस तथा शैक्षणिक संस्थानों में स्वास्थ्य नीति से जुड़े वरिष्ठ पदों पर रह चुकी हैं।
@@ -123,3 +125,6 @@ FDA के अनुसार, उनके संघीय सम्मान�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सारा ब्रेनर." संस्करण e8df2d59, 2026-12-08. https://mimirwiki.com/hi/wiki/sara-brenner
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/sara-brenner](https://mimirwiki.com/hi/wiki/sara-brenner)

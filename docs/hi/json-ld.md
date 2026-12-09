@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-ld
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/json-ld](https://mimirwiki.com/hi/wiki/json-ld)
+
 # JSON-LD
 
 > JSON-LD वैध JSON में लिंक्ड डेटा को क्रमबद्ध करने की W3C अनुशंसा है। यह संदर्भ के ज़रिए ऑब्जेक्ट की कुंजियों को वैश्विक पहचानकर्ताओं से जोड़ता है, ताकि अनुप्रयोग अलग-अलग वेबसाइटों के डेटा का अर्थ समझ सकें और उन्हें आपस में जोड़ सकें। इसका मानकीकरण 2014 में हुआ और संस्करण 1.1 का प्रकाशन 2020 में हुआ। यह RDF ग्राफ़, प्रोग्राम द्वारा डेटा रूपांतरण और HTML में Schema.org जैसे संरचित डेटा का समर्थन करता है।
@@ -180,3 +182,6 @@ Schema.org जैसी शब्दावलियों का उपयोग
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "JSON-LD." संस्करण 517f010c, 2026-11-23. https://mimirwiki.com/hi/wiki/json-ld
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/json-ld](https://mimirwiki.com/hi/wiki/json-ld)

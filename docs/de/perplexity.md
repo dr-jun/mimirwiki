@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/perplexity](https://mimirwiki.com/de/wiki/perplexity)
+
 # Perplexity
 
 > Perplexity betreibt eine webgestützte KI-Antwortmaschine und eine Entwicklerplattform mit sieben Diensten: die Agent API (`POST https://api.perplexity.ai/v1/agent`), die Orchestrator API, die Search API (5,00 $ pro 1.000 Standardanfragen bzw. 1,00 $ pro 1.000 Fast-Search-Anfragen, mit bis zu 5 Abfragen pro Anfrage), die Context API, die Monitor API (1,00 $ pro 1.000 Läufe bzw. abgerufene URLs), die Embeddings API und die Decisions API. Nach dem Ende der Unterstützung für die älteren Sonar-Chat-Completions am 27. September 2026 wurden Entwickler auf die mit Open Responses kompatible Agent API umgestellt. Diese bietet einheitlichen Zugriff auf Modelle von OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, NVIDIA und Sonar, mit integrierter Web-, Finanz- und Personensuche, Code-Sandboxes und MCP-Werkzeugen.
@@ -142,3 +144,6 @@ PerplexityBot/1.0 ist der automatisierte Suchcrawler von Perplexity, der Website
 ## Diese Seite zitieren
 
 Mimirwiki. "Perplexity." Version 52ec9c80, 2026-11-23. https://mimirwiki.com/de/wiki/perplexity
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/perplexity](https://mimirwiki.com/de/wiki/perplexity)

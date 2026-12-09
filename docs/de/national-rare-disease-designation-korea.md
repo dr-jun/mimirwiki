@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/de/wiki/national-rare-disease-designation-korea)
+
 # Nationales Ausweisungssystem für seltene Erkrankungen (Südkorea)
 
 > Das nationale Ausweisungssystem für seltene Erkrankungen in Südkorea ist ein jährliches Programm der KDCA, das seltene Erkrankungen ausweist, um Patientinnen und Patienten Zugang zu Zuzahlungsermäßigungen der Krankenversicherung, Unterstützung bei Behandlungskosten und genomischer Diagnostik zu verschaffen. Am 24. November 2026 hat die KDCA 77 Erkrankungen neu ausgewiesen. Die Gesamtzahl steigt damit auf 1.465, vorbehaltlich der endgültigen Entscheidung des Versicherungsausschusses.
@@ -122,3 +124,6 @@ Zu den verbundenen Leistungen gehören die Senkung des Eigenanteils im NHIS-Sond
 ## Diese Seite zitieren
 
 Mimirwiki. "Nationales Ausweisungssystem für seltene Erkrankungen (Südkorea)." Version ddddbf76, 2026-11-26. https://mimirwiki.com/de/wiki/national-rare-disease-designation-korea
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/national-rare-disease-designation-korea](https://mimirwiki.com/de/wiki/national-rare-disease-designation-korea)

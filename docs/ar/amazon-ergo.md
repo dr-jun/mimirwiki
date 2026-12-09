@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/amazon-ergo
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/amazon-ergo](https://mimirwiki.com/ar/wiki/amazon-ergo)
+
 # Amazon Ergo
 
 > أُعلن عن Amazon Ergo في 1 ديسمبر 2026 بوصفه أول نموذج مفتوح الأوزان تطوره أمازون داخلياً، ويضم 1.1 تريليون معلمة إجمالية و55 مليار معلمة نشطة لكل رمز. يدعم النموذج نافذة سياق تصل إلى مليون رمز وما يصل إلى 131,072 رمزاً في المخرجات. تتوفر الأوزان للتنزيل عبر Hugging Face بموجب ترخيص Amazon Ergo Open-Weights License، كما توفر AWS استضافة مُدارة على Amazon Bedrock بسعر 1.00 دولار لكل مليون رمز إدخال و3.00 دولارات لكل مليون رمز إخراج (فئة Global CRIS Standard). وقد أطلق فريقا SGLang وMiles دعماً للتشغيل وما بعد التدريب منذ اليوم الأول للإطلاق.
@@ -131,3 +133,6 @@ Amazon Ergo (المعروف رسمياً باسم Amazon Ergo-1.0) هو نموذ
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Amazon Ergo." الإصدار 5dda0591, 2026-12-02. https://mimirwiki.com/ar/wiki/amazon-ergo
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/amazon-ergo](https://mimirwiki.com/ar/wiki/amazon-ergo)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-ai-for-all](https://mimirwiki.com/ja/wiki/korea-ai-for-all)
+
 # 韓国「みんなのAI」（AI for All）
 
 > 韓国「みんなのAI」（모두의 AI）は、MSITとNIPAが国内AIチャットボットおよび公共AIエージェントへの国民アクセスを拡大するために推進する事業である。2026年8月28日にMSITはSKT、カカオ、KTの3つのコンソーシアムを選定し（2026年にB200 GPU 512基を支援）、11月30日にはKORAILおよび3社とのチャット・音声による鉄道乗車券予約連携MOUを発表した。
@@ -119,3 +121,6 @@ MSITは2026年8月28日、選定された3つのコンソーシアムに対し�
 ## このページを引用する
 
 Mimirwiki. "韓国「みんなのAI」（AI for All）." 版 43df80f1, 2026-12-01. https://mimirwiki.com/ja/wiki/korea-ai-for-all
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-ai-for-all](https://mimirwiki.com/ja/wiki/korea-ai-for-all)

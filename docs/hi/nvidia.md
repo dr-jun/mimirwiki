@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/nvidia](https://mimirwiki.com/hi/wiki/nvidia)
+
 # NVIDIA
 
 > NVIDIA Corporation (Nasdaq: NVDA) GPU, एआई त्वरक, डेटा सेंटर प्रणालियाँ और CUDA सॉफ़्टवेयर डिज़ाइन करती है। 12 नवंबर 2026 को संस्थापक जेन्सेन हुआंग के इस्तीफ़े और कोलेट क्रेस की अंतरिम सीईओ के रूप में नियुक्ति के बाद, AWS और NVIDIA ने 1 दिसंबर को Vera Rubin EC2 इंस्टेंस सामान्य उपयोग के लिए उपलब्ध कराए। 4 दिसंबर को NVIDIA ने फ़ॉर्म 12b-25 दाखिल कर बताया कि 25 अक्टूबर 2026 को समाप्त तिमाही का फ़ॉर्म 10-Q देर से दाखिल होगा और वित्तीय रिपोर्टिंग पर आंतरिक नियंत्रण में गंभीर कमियाँ हैं। कंपनी के अनुसार, इन कमियों से पिछले समेकित वित्तीय विवरणों में कोई त्रुटि नहीं हुई।
@@ -168,3 +170,6 @@ Fleet Intelligence को 2025 में NVIDIA के क्लाउड सम
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "NVIDIA." संस्करण 8ca1417d, 2026-12-05. https://mimirwiki.com/hi/wiki/nvidia
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/nvidia](https://mimirwiki.com/hi/wiki/nvidia)

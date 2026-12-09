@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/digital-euro](https://mimirwiki.com/fr/wiki/digital-euro)
+
 # Euro numérique
 
 > L'euro numérique est une monnaie numérique de banque centrale de détail en préparation par la BCE et les banques centrales nationales de l'Eurosystème, destinée à compléter les espèces physiques dans toute la zone euro. En juillet 2026, la BCE a retenu 36 prestataires de services de paiement pour un pilote technique de 12 mois débutant au second semestre 2027. Toute émission finale dépend de la législation européenne.
@@ -127,3 +129,6 @@ Non. Au 27 novembre 2026, aucune décision finale d'émission ni date de lanceme
 ## Citer cette page
 
 Mimirwiki. "Euro numérique." Version 5c71f777, 2026-11-27. https://mimirwiki.com/fr/wiki/digital-euro
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/digital-euro](https://mimirwiki.com/fr/wiki/digital-euro)

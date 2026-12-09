@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/web-bot-auth
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/web-bot-auth](https://mimirwiki.com/it/wiki/web-bot-auth)
+
 # Web Bot Auth
 
 > Web Bot Auth autentica i client HTTP automatizzati, tra cui crawler e agenti di IA, mediante le firme dei messaggi HTTP della RFC 9421. I client firmano le richieste con una chiave privata e pubblicano le chiavi pubbliche in un repertorio JWKS, di norma presso /.well-known/http-message-signatures-directory, per consentire ai server di verificarne l'identità. Il gruppo di lavoro webbotauth dell'IETF elabora la specifica.
@@ -181,3 +183,6 @@ No. Il Robots Exclusion Protocol (RFC 9309) definisce regole di accesso per i cr
 ## Cita questa pagina
 
 Mimirwiki. "Web Bot Auth." Versione 79cf6d8e, 2026-11-23. https://mimirwiki.com/it/wiki/web-bot-auth
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/web-bot-auth](https://mimirwiki.com/it/wiki/web-bot-auth)

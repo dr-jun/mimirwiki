@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-semiconductor-exports](https://mimirwiki.com/fr/wiki/korea-semiconductor-exports)
+
 # Exportations de semi-conducteurs de la Corée du Sud
 
 > Les exportations sud-coréennes de semi-conducteurs sont mesurées à partir des dédouanements, avec des bilans intermédiaires des douanes à 10 et 20 jours et un bilan mensuel provisoire du MOTIR. Le 1er décembre 2026, le ministère a annoncé un record de 62,98 milliards de dollars en novembre (+264,9 % sur un an), soit 51,8 % du total mensuel record de 121,64 milliards. Les exportations cumulées depuis janvier ont atteint 1 051,8 milliards de dollars.
@@ -122,3 +124,6 @@ Les données intermédiaires du Service des douanes de Corée, publiées le 23 n
 ## Citer cette page
 
 Mimirwiki. "Exportations de semi-conducteurs de la Corée du Sud." Version efe22d3c, 2026-12-01. https://mimirwiki.com/fr/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-semiconductor-exports](https://mimirwiki.com/fr/wiki/korea-semiconductor-exports)

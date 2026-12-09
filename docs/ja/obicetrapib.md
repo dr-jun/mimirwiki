@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/obicetrapib](https://mimirwiki.com/ja/wiki/obicetrapib)
+
 # オビセトラピブ
 
 > オビセトラピブは、NewAmsterdam Pharmaが Menariniと共同開発したLDLコレステロール低下用の経口CETP阻害薬である。2026年11月26日、英国MHRAは、単剤（Ubeslo）およびエゼチミブとの固定用量配合剤（Evlarco）について、原発性高コレステロール血症または混合型脂質異常症の成人患者を対象として承認した。第3相PREVAIL心血管アウトカム試験は継続中である。
@@ -119,3 +121,6 @@ Ubesloはオビセトラピブ10 mgの単剤錠であるのに対し、Evlarco�
 ## このページを引用する
 
 Mimirwiki. "オビセトラピブ." 版 86420445, 2026-11-28. https://mimirwiki.com/ja/wiki/obicetrapib
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/obicetrapib](https://mimirwiki.com/ja/wiki/obicetrapib)

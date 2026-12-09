@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/de/wiki/pablo-hernandez-de-cos)
+
 # Pablo Hernández de Cos
 
 > Pablo Hernández de Cos ist ein spanischer Zentralbanker, seit dem 1. Juli 2025 Generaldirektor der Bank für Internationalen Zahlungsausgleich und von 2018 bis 2024 Gouverneur der Banco de España. Am 26. November 2026 verständigten sich die Mitgliedstaaten des Euroraums darauf, ihn als Nachfolger von Christine Lagarde für das Amt des EZB-Präsidenten zu empfehlen.
@@ -122,3 +124,6 @@ Die Mitglieder des EZB-Direktoriums werden vom Europäischen Rat mit qualifizier
 ## Diese Seite zitieren
 
 Mimirwiki. "Pablo Hernández de Cos." Version 186ccd58, 2026-11-27. https://mimirwiki.com/de/wiki/pablo-hernandez-de-cos
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/pablo-hernandez-de-cos](https://mimirwiki.com/de/wiki/pablo-hernandez-de-cos)

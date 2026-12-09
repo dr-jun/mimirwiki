@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kiro
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/kiro](https://mimirwiki.com/ko/wiki/kiro)
+
 # 키로
 
 > 키로(Kiro)는 IDE, VS Code, CLI, 웹, 모바일, 키로 크루로 구성된 AWS의 AI 개발 도구 제품군이다. 2026년 11월 30일~12월 1일 팀 공유 작업공간과 작성자 기록을 지원하는 Shared Kiro Crew, 기기 간 기억 동기화, KGL 코드형 정책과 OpenTelemetry 지표를 결합한 기업 관리 기능이 정식 공개되었다.
@@ -126,3 +128,6 @@ Shared Kiro Crew에서는 팀원들이 하나의 작업공간에서 기억, 스�
 ## 이 문서 인용하기
 
 Mimirwiki. "키로." 버전 ba535283, 2026-12-01. https://mimirwiki.com/ko/wiki/kiro
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/kiro](https://mimirwiki.com/ko/wiki/kiro)

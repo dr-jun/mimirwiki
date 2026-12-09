@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/opec-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/opec-plus](https://mimirwiki.com/ar/wiki/opec-plus)
+
 # أوبك+
 
 > أوبك+ هو تحالف منتجي النفط من أوبك وخارج أوبك الذي تأسس بموجب إعلان التعاون في 10 ديسمبر 2016 لتنسيق إنتاج النفط الخام عبر الاجتماعات الوزارية واجتماعات لجنة JMMC التي تُعقد كل شهرين. وفي 29 نوفمبر 2026، أقر الاجتماع الوزاري الثاني والأربعون تقييم الطاقة الإنتاجية المستدامة القصوى (MSC) كمرجع لمستويات الأساس لعام 2027، مع استمرار مراجعات إضافية من المستشارين لبعض الدول حتى نهاية مارس 2027.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أوبك+." الإصدار fbbd22b6, 2026-12-01. https://mimirwiki.com/ar/wiki/opec-plus
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/opec-plus](https://mimirwiki.com/ar/wiki/opec-plus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ru/wiki/us-fda-food-recall-classification)
+
 # Классификация FDA отзывов пищевых продуктов
 
 > Согласно подразделу C части 7 раздела 21 CFR, FDA относит отзывы пищевых продуктов и другой продукции в сфере своего регулирования к классу I (обоснованная вероятность серьёзных последствий для здоровья или смерти), II (временные или обратимые при медицинском вмешательстве последствия либо малая вероятность серьёзного вреда) или III (неблагоприятные последствия для здоровья маловероятны).
@@ -132,3 +134,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Классификация FDA отзывов пищевых продуктов." Версия e63af458, 2026-12-07. https://mimirwiki.com/ru/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ru/wiki/us-fda-food-recall-classification)

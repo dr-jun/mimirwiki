@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/perplexity](https://mimirwiki.com/ja/wiki/perplexity)
+
 # Perplexity
 
 > Perplexity は、ウェブ検索を根拠とする AI 回答エンジンと、Agent API（`POST https://api.perplexity.ai/v1/agent`）、Orchestrator API、Search API（標準リクエスト 1,000 件あたり 5.00 ドル、Fast Search リクエスト 1,000 件あたり 1.00 ドル、1 リクエストあたり最大 5 クエリ）、Context API、Monitor API（1,000 回の実行または取得 URL あたり 1.00 ドル）、Embeddings API、Decisions API の 7 サービスからなる開発者 API プラットフォームを運営している。2026年9月27日に旧 Sonar Chat Completions のサポートを終了した後、Perplexity は開発者を Open Responses 準拠の Agent API へ移行させた。Agent API では、組み込みのウェブ・金融・人物検索、コードサンドボックス、MCP ツールを活用しながら、OpenAI、Anthropic、Google、xAI、Z.AI、Moonshot AI、NVIDIA、および Sonar モデルへ統一的にアクセスできる。
@@ -142,3 +144,6 @@ PerplexityBot/1.0 は、Perplexity の検索結果にウェブサイトを表示
 ## このページを引用する
 
 Mimirwiki. "Perplexity." 版 0c4b73e0, 2026-11-23. https://mimirwiki.com/ja/wiki/perplexity
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/perplexity](https://mimirwiki.com/ja/wiki/perplexity)

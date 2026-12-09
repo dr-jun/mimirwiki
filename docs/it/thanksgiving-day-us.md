@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/thanksgiving-day-us](https://mimirwiki.com/it/wiki/thanksgiving-day-us)
+
 # Festa del Ringraziamento (Stati Uniti)
 
 > La Festa del Ringraziamento è una festività federale statunitense celebrata il quarto giovedì di novembre (giovedì 2026-11-26 nel 2026), fissata dal Congresso nel dicembre 1941. Nel 2026, Macy's celebra la 100ª parata del Ringraziamento su NBC, Telemundo e Peacock, mentre l'AAA prevede che 81,5 milioni di americani viaggeranno per almeno 50 miglia.
@@ -129,3 +131,6 @@ Il Congresso ha approvato nel 1941 una risoluzione congiunta che fissa la Festa 
 ## Cita questa pagina
 
 Mimirwiki. "Festa del Ringraziamento (Stati Uniti)." Versione 491f50fe, 2026-11-25. https://mimirwiki.com/it/wiki/thanksgiving-day-us
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/thanksgiving-day-us](https://mimirwiki.com/it/wiki/thanksgiving-day-us)

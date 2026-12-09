@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/federal-open-market-committee](https://mimirwiki.com/ar/wiki/federal-open-market-committee)
+
 # اللجنة الفيدرالية للسوق المفتوحة
 
 > اللجنة الفيدرالية للسوق المفتوحة (FOMC) هيئة من اثني عشر عضوًا في نظام الاحتياطي الفيدرالي، تدير عمليات السوق المفتوحة وتحدد النطاق المستهدف لسعر الفائدة على الأموال الفيدرالية. وتجتمع ثماني مرات سنويًا سعيًا إلى تحقيق الأهداف التي حددها الكونغرس بقانون، وهي بلوغ أقصى مستوى للتوظيف، واستقرار الأسعار، واعتدال أسعار الفائدة طويلة الأجل.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "اللجنة الفيدرالية للسوق المفتوحة." الإصدار 4a590943, 2026-12-07. https://mimirwiki.com/ar/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/federal-open-market-committee](https://mimirwiki.com/ar/wiki/federal-open-market-committee)

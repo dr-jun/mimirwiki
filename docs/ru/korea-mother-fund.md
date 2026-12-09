@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-mother-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-mother-fund](https://mimirwiki.com/ru/wiki/korea-mother-fund)
+
 # Корейский фонд фондов
 
 > Корейский фонд фондов (Korea Mother Fund) является южнокорейским фондом венчурных фондов с государственной поддержкой. Он создан 15 июля 2005 года и управляется Korea Venture Investment Corp. Министерства предоставляют фонду государственные средства, которые он вкладывает в качестве партнёра с ограниченной ответственностью в частные венчурные фонды, финансирующие малые предприятия и стартапы.
@@ -125,3 +127,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Корейский фонд фондов." Версия 7199a00b, 2026-12-07. https://mimirwiki.com/ru/wiki/korea-mother-fund
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-mother-fund](https://mimirwiki.com/ru/wiki/korea-mother-fund)

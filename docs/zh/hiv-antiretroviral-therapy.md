@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hiv-antiretroviral-therapy
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/zh/wiki/hiv-antiretroviral-therapy)
+
 # HIV抗逆转录病毒治疗
 
 > HIV抗逆转录病毒治疗（ART）通过抑制HIV复制来保护免疫健康，并防止发展为艾滋病和发生传播。UNAIDS 2026年估算显示，2025年全球4100万名HIV感染者中有3210万人（78%）获得了ART治疗，接受治疗者中95%实现病毒抑制，但仍有约880万人未接受治疗；WHO 2026年1月指南重申以多替拉韦为基础的方案为首选治疗。
@@ -123,3 +125,6 @@ UNAIDS 2025年估算显示，成人治疗可及率已达79%（成年女性84%，
 ## 引用本页
 
 Mimirwiki. "HIV抗逆转录病毒治疗." 版本 d4947455, 2026-12-01. https://mimirwiki.com/zh/wiki/hiv-antiretroviral-therapy
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/hiv-antiretroviral-therapy](https://mimirwiki.com/zh/wiki/hiv-antiretroviral-therapy)

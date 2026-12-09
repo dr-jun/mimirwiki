@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/marvell-technology](https://mimirwiki.com/pt/wiki/marvell-technology)
+
 # Marvell Technology
 
 > A Marvell Technology, Inc. (NASDAQ: MRVL) é uma empresa americana que projeta semicondutores para data centers, redes e conectividade, incluindo chips personalizados. No segundo trimestre do exercício fiscal de 2027, encerrado em 1º de agosto de 2026, registrou receita líquida recorde de US$ 2,739 bilhões, dos quais 79% vieram de data centers. Antes da divulgação dos resultados em 1º de dezembro de 2026, a empresa projetou receita de US$ 3,150 bilhões para o terceiro trimestre, com variação de ±5%.
@@ -125,3 +127,6 @@ Em 27 de agosto de 2026, a Marvell projetou para o terceiro trimestre do exercí
 ## Citar esta página
 
 Mimirwiki. "Marvell Technology." Versão 10422642, 2026-11-30. https://mimirwiki.com/pt/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/marvell-technology](https://mimirwiki.com/pt/wiki/marvell-technology)

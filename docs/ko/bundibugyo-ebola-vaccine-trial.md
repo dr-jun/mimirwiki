@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ko/wiki/bundibugyo-ebola-vaccine-trial)
+
 # 분디부교 에볼라 백신 임상연구 (Tumaini)
 
 > 분디부교 에볼라 백신 임상연구(Tumaini)는 콩고민주공화국 주도로 분디부교 바이러스 질병 백신을 평가하는 제2/3상 적응형 플랫폼 임상시험이다. 2026년 10월 에르베보(Ervebo)로 개시된 뒤 11월 30일 분디부교 특화 후보 백신 ChAdOx1 BDBV의 첫 접종이 시작되었다. 현재 분디부교에 정식 허가된 백신은 없으며, 효능과 안전성 최종 결과는 미확정이다.
@@ -123,3 +125,6 @@ WHO는 2026년 11월 4일 발표에서 Tumaini 백신 임상과 별개로 2026�
 ## 이 문서 인용하기
 
 Mimirwiki. "분디부교 에볼라 백신 임상연구 (Tumaini)." 버전 72ecec17, 2026-12-07. https://mimirwiki.com/ko/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ko/wiki/bundibugyo-ebola-vaccine-trial)

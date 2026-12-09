@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-open-source-festival
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-open-source-festival](https://mimirwiki.com/ja/wiki/korea-open-source-festival)
+
 # 韓国オープンソースフェスティバル
 
 > 2026年12月2日にソウルCOEXで開催された2026年韓国オープンソースフェスティバルには、オープンソース開発者、産業界パートナー、公共機関が集まり、エージェンティックAIおよびロボティクスエコシステムをテーマに交流しました。本イベントでは第20回オープンソース開発者大会の授賞式が行われ、応募331チーム（738名）から選ばれた24の受賞チームに総額6,730万ウォンの賞金が授与されました。会期中、NIPAは現代自動車、起亜、現代モービス、現代オートエバーと、オープンソースライセンスのコンプライアンスおよび自動車向けソフトウェアサプライチェーン管理に関する業務協約（MOU）を締結しました。
@@ -121,3 +123,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "韓国オープンソースフェスティバル." 版 05e51fae, 2026-12-02. https://mimirwiki.com/ja/wiki/korea-open-source-festival
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-open-source-festival](https://mimirwiki.com/ja/wiki/korea-open-source-festival)

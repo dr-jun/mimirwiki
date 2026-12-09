@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund)
+
 # صندوق الوصول إلى الحوسبة للذكاء الاصطناعي
 
 > صندوق الوصول إلى الحوسبة للذكاء الاصطناعي في كندا برنامج اتحادي تديره وزارة الابتكار والعلوم والتنمية الاقتصادية الكندية، يدعم تكاليف الحوسبة السحابية للشركات الصغيرة والمتوسطة الكندية التي تطور منتجات ذكاء اصطناعي. وقد وُسّع بمقدار 700 مليون دولار كندي ليبلغ 1 مليار دولار كندي في 26 نوفمبر 2026، ويغطي حتى 80% من تكاليف الحوسبة المؤهلة لدى مزودين سياديين كنديين، وحتى 50% لدى مزودين آخرين مؤهلين يتخذون من كندا مقرا لهم.
@@ -116,3 +118,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "صندوق الوصول إلى الحوسبة للذكاء الاصطناعي." الإصدار 33634eae, 2026-11-28. https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund)

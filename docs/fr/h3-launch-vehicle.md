@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/h3-launch-vehicle](https://mimirwiki.com/fr/wiki/h3-launch-vehicle)
+
 # Lanceur H3
 
 > Le lanceur H3 est la fusée orbitale phare japonaise, à deux étages et à propergols liquides, développée conjointement par la JAXA et Mitsubishi Heavy Industries (MHI) pour succéder aux H-IIA et H-IIB. Le 20 novembre 2026, la JAXA et MHI ont convenu de transférer à MHI la responsabilité juridique du lancement des fusées H3-22 équipées de moteurs LE-9 Type 1A, à partir du Vol 11, prévu pour le 11 janvier 2027.
@@ -123,3 +125,6 @@ Non. Le transfert initial ne concerne que la configuration H3-22 utilisant les m
 ## Citer cette page
 
 Mimirwiki. "Lanceur H3." Version e707ed3b, 2026-11-27. https://mimirwiki.com/fr/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/h3-launch-vehicle](https://mimirwiki.com/fr/wiki/h3-launch-vehicle)

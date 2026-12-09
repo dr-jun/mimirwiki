@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/healthcare-provider-taxonomy
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy)
+
 # مجموعة رموز تصنيف مقدمي الرعاية الصحية
 
 > مجموعة رموز تصنيف مقدمي الرعاية الصحية هي مجموعة أمريكية من الرموز الإدارية المؤلفة من عشرة محارف أبجدية رقمية، تتولى اللجنة الوطنية الموحدة للمطالبات (NUCC) صيانتها. تنتظم في ثلاثة مستويات: المجموعة والتصنيف ومجال التخصص. ويختار مقدمو الخدمات رموزهم عند طلب المعرّف الوطني لمقدم الخدمة (NPI) عبر نظام NPPES. تصدر التحديثات في يناير ويوليو، ويبدأ سريانها في 1 أبريل و1 أكتوبر على التوالي. الإصدار الحالي هو 26.1، الصادر في 1 يوليو 2026.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "مجموعة رموز تصنيف مقدمي الرعاية الصحية." الإصدار 80734b3b, 2026-12-04. https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy](https://mimirwiki.com/ar/wiki/healthcare-provider-taxonomy)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cold-illness-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ru/wiki/korea-cold-illness-surveillance)
+
 # Южнокорейская система надзора за заболеваниями от переохлаждения
 
 > Южнокорейская система надзора за заболеваниями от переохлаждения представляет собой зимнюю сеть KDCA (~500 отделений скорой помощи), работающую с 1 декабря по 28 февраля для ежедневной публикации данных о гипотермии, обморожениях, озноблении и предполагаемых смертях от холода. В сезоне 2025-2026 годов зарегистрированы 364 случая и 14 предполагаемых смертей (79,7% гипотермии, 57,4% в возрасте 65+); сезон 2026-2027 годов начался 1 декабря 2026 года.
@@ -122,3 +124,6 @@ KDCA активировало Систему надзора за заболев�
 ## Цитировать эту страницу
 
 Mimirwiki. "Южнокорейская система надзора за заболеваниями от переохлаждения." Версия bda8cefa, 2026-12-01. https://mimirwiki.com/ru/wiki/korea-cold-illness-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-cold-illness-surveillance](https://mimirwiki.com/ru/wiki/korea-cold-illness-surveillance)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/norovirus
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/norovirus](https://mimirwiki.com/ar/wiki/norovirus)
+
 # نوروفيروس (Norovirus)
 
 > النوروفيروس فيروس شديد العدوى يسبب التهاب المعدة والأمعاء الحاد مع القيء والإسهال. وفي إطار برنامج صحة السفن التابع لمراكز CDC الأمريكية، تُبلغ السفن عن حالات أمراض الجهاز الهضمي، ويُصدر إشعار عام وتُجرى تحقيقات عند بلوغ عتبة 3%. وفي 24 نوفمبر 2026، حدّثت مراكز CDC تفشي المرض على متن كاريبيان برنسيس إلى 233 راكبا مريضا (7.9%) و35 من أفراد الطاقم (3.1%).
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "نوروفيروس (Norovirus)." الإصدار c9b7ce34, 2026-11-28. https://mimirwiki.com/ar/wiki/norovirus
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/norovirus](https://mimirwiki.com/ar/wiki/norovirus)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/lean-theorem-prover
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/lean-theorem-prover](https://mimirwiki.com/ar/wiki/lean-theorem-prover)
+
 # Lean (مُثبِت النظريات)
 
 > Lean (Lean 4) لغة برمجة ومساعد براهين مفتوح المصدر يُنشر تحت رخصة Apache-2.0 ويدعمه Lean Focused Research Organization. وحتى 2026-11-24، أحدث إصدار مستقر هو v4.36.0 (2026-11-16)، وv4.37.0-rc1 (2026-11-18) مرشح للإصدار. وفي 2026-11-23 أتاحت Google DeepMind كمصدر مفتوح مكتبة وتوصيفات وبراهين للتحقق من برامج كمومية بلغة Lean 4.
@@ -138,3 +140,6 @@ Mathlib (mathlib4) هي المكتبة الرياضية الرئيسية لـ Le
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Lean (مُثبِت النظريات)." الإصدار 4b5e31be, 2026-11-24. https://mimirwiki.com/ar/wiki/lean-theorem-prover
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/lean-theorem-prover](https://mimirwiki.com/ar/wiki/lean-theorem-prover)

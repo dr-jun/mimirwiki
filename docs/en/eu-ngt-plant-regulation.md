@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/wiki/eu-ngt-plant-regulation)
+
 # EU NGT Plant Regulation
 
 > Regulation (EU) 2026/1388 is the European Union law adopted on June 17, 2026 governing plants obtained by targeted mutagenesis and cisgenesis (new genomic techniques, NGTs) and their products. Entering into force on July 16, 2026 and applying from July 17, 2028, it splits NGT plants into NGT-1 (seed-labelled, public database) and NGT-2 (full existing GMO traceability and labelling rules).
@@ -132,3 +134,6 @@ Yes, NGTs can be patented except for traits or sequences occurring in nature or 
 ## Cite this page
 
 Mimirwiki. "EU NGT Plant Regulation." Version cbf72863, 2026-12-03. https://mimirwiki.com/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/wiki/eu-ngt-plant-regulation)

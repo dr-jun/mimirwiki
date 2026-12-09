@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-ship
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/claude-ship](https://mimirwiki.com/hi/wiki/claude-ship)
+
 # Claude Ship
 
 > Claude Ship, Claude Team और Enterprise योजनाओं के लिए Anthropic का GitHub पुल रिक्वेस्ट एजेंटों का तीन-भागों वाला सूट है: Code Review (सामान्य रूप से उपलब्ध), PR Steward (सार्वजनिक बीटा) और Claude Approvals (सार्वजनिक बीटा)। 2026-11-23 को घोषित, यह समीक्षा के निष्कर्षों, सुधार commits और नीति-आधारित अनुमोदन जाँच को स्वचालित करता है, जबकि merge लागू करने का काम रिपॉज़िटरी सेटिंग्स और GitHub नियमों पर छोड़ता है।
@@ -140,3 +142,6 @@ observe मोड में Claude Approvals check पुल रिक्वे�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Claude Ship." संस्करण f489825c, 2026-11-24. https://mimirwiki.com/hi/wiki/claude-ship
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/claude-ship](https://mimirwiki.com/hi/wiki/claude-ship)

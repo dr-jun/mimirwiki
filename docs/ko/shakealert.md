@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/shakealert](https://mimirwiki.com/ko/wiki/shakealert)
+
 # 셰이크얼럿 (ShakeAlert)
 
 > 셰이크얼럿은 지진이 시작된 뒤 지진 관측망으로 지반 운동을 포착해 인가된 경보 전달 파트너를 거쳐 캘리포니아·오리건·워싱턴주 5,000만 명 이상의 주민과 방문객에게 메시지를 전달한다. 경보는 MyShake 앱, 안드로이드 지진 경보, 무선긴급경보(WEA) 등으로 발송되며 열차 감속 같은 자동 제어에도 쓰인다. 2026년 11월 28일 USGS는 캘리포니아 맨해튼비치 남서쪽 M5.0 지진(ci41581136)과 연계된 셰이크얼럿 기록을 공개했다.
@@ -125,3 +127,6 @@ USGS는 사건 ID ci41581136을 2026년 11월 28일 17:30:29 UTC 맨해튼비치
 ## 이 문서 인용하기
 
 Mimirwiki. "셰이크얼럿 (ShakeAlert)." 버전 d7591698, 2026-11-29. https://mimirwiki.com/ko/wiki/shakealert
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/shakealert](https://mimirwiki.com/ko/wiki/shakealert)

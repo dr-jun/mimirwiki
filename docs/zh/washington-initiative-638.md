@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/washington-initiative-638
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/washington-initiative-638](https://mimirwiki.com/zh/wiki/washington-initiative-638)
+
 # 华盛顿州第638号倡议（IL26-638）
 
 > 华盛顿州第638号倡议（正式名称为提交州议会的倡议 IL26-638）是2026年关于学校女生体育参赛资格的投票提案。2026年11月3日的普选结果于12月3日获正式确认。同日，金县高等法院法官莫琳·麦基（Maureen McKee）发布初步禁令，在诉讼期间暂缓实施该提案，学校原有的参赛资格规则继续适用。12月4日，有关方面提交上诉通知，请求华盛顿州最高法院审查该禁令。
@@ -116,3 +118,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "华盛顿州第638号倡议（IL26-638）." 版本 8c3e60ac, 2026-12-05. https://mimirwiki.com/zh/wiki/washington-initiative-638
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/washington-initiative-638](https://mimirwiki.com/zh/wiki/washington-initiative-638)

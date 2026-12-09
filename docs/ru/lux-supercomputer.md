@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lux-supercomputer
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/lux-supercomputer](https://mimirwiki.com/ru/wiki/lux-supercomputer)
+
 # Суперкомпьютер Lux
 
 > Суперкомпьютер Lux представляет собой систему для искусственного интеллекта и высокопроизводительных вычислений на базе AMD, построенную компанией Hewlett Packard Enterprise в Национальной лаборатории Ок-Ридж Министерства энергетики США. Открытый для научных пользователей 16 ноября 2026 года, Lux дебютировал на 14-м месте в списке TOP500 за ноябрь 2026 года с результатом 220,79 петафлопса в High Performance Linpack. По состоянию на 2026-11-23 он включает 504 узла HPE ProLiant Compute XD685 с 4 032 ускорителями AMD Instinct MI355X и поддерживает миссию Genesis Mission Министерства энергетики США.
@@ -170,3 +172,6 @@ Lux работает под управлением Red Hat Enterprise Linux (RHE
 ## Цитировать эту страницу
 
 Mimirwiki. "Суперкомпьютер Lux." Версия e082760a, 2026-11-23. https://mimirwiki.com/ru/wiki/lux-supercomputer
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/lux-supercomputer](https://mimirwiki.com/ru/wiki/lux-supercomputer)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/meta-muse](https://mimirwiki.com/hi/wiki/meta-muse)
+
 # Meta Muse
 
 > Meta Muse, Meta के Muse Spark मॉडल पर आधारित व्यक्तिगत AI एजेंट है। यह जुड़े हुए ऐप, वेबसाइट और Walmart जैसे खुदरा विक्रेताओं के गेटवे के ज़रिए उपयोगकर्ता की मंज़ूरी वाले काम करता है। सितंबर 2026 में अमेरिका और नवंबर 2026 में यूनाइटेड किंगडम में उपलब्ध होने के बाद, यह 7 दिसंबर 2026 को यूरोपीय संघ में 18 वर्ष और उससे अधिक उम्र के वयस्कों के लिए iOS, Android, muse.ai और WhatsApp पर उपलब्ध हुआ। इसका उपयोग मुफ़्त है और सशुल्क योजनाएँ वैकल्पिक हैं।
@@ -133,3 +135,6 @@ Reuters के अनुसार, 7 दिसंबर 2026 को यूरो
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Meta Muse." संस्करण bf8c283d, 2026-12-08. https://mimirwiki.com/hi/wiki/meta-muse
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/meta-muse](https://mimirwiki.com/hi/wiki/meta-muse)

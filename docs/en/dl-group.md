@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dl-group
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/dl-group](https://mimirwiki.com/wiki/dl-group)
+
 # DL Group
 
 > DL Group is a South Korean conglomerate spanning construction and petrochemicals, organized under listed holding company DL Holdings (DL) and separate operating affiliates such as DL E&C. On November 30, 2026, Yonhap and The Hankyoreh reported that the Ministry of Employment and Labor began a fact-finding inquiry into a reported late-night call-in of DL E&C plant staff; no findings or administrative sanctions have been confirmed as of December 1, 2026.
@@ -118,3 +120,6 @@ DL Holdings files consolidated quarterly reports and preliminary earnings disclo
 ## Cite this page
 
 Mimirwiki. "DL Group." Version 1b01363e, 2026-12-01. https://mimirwiki.com/wiki/dl-group
+---
+
+Canonical page: [https://mimirwiki.com/wiki/dl-group](https://mimirwiki.com/wiki/dl-group)

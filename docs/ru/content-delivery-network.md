@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/content-delivery-network](https://mimirwiki.com/ru/wiki/content-delivery-network)
+
 # Сеть доставки контента
 
 > Сеть доставки контента (CDN) представляет собой распределенную группу серверов, которые хранят копии веб-контента в местах, близких к конечным пользователям. Выступая управляемым общим HTTP-кэшем между клиентами и исходными серверами, CDN снижает задержку, уменьшает нагрузку на исходные серверы и повышает доступность. Связанные документы IETF описывают кэширование HTTP, целевые заголовки управления кэшем, распространение сервисов по anycast и взаимодействие CDN.
@@ -192,3 +194,6 @@ MDN Web Docs перечисляет три недостатка по сравн�
 ## Цитировать эту страницу
 
 Mimirwiki. "Сеть доставки контента." Версия 76d692fd, 2026-11-25. https://mimirwiki.com/ru/wiki/content-delivery-network
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/content-delivery-network](https://mimirwiki.com/ru/wiki/content-delivery-network)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ru/wiki/euro-area-retail-trade-volume)
+
 # Индекс физического объёма розничной торговли в еврозоне
 
 > Индекс физического объёма розничной торговли в еврозоне ежемесячно отражает динамику розничных продаж в еврозоне и ЕС с поправкой на инфляцию. По первым оценкам Евростата от 4 декабря 2026 года, в октябре объём продаж с сезонной корректировкой вырос к сентябрю на 0,4% в еврозоне и на 0,3% в ЕС. Годовой рост составил 0,1% и 0,7% соответственно.
@@ -127,3 +129,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Индекс физического объёма розничной торговли в еврозоне." Версия d980d7a7, 2026-12-04. https://mimirwiki.com/ru/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/ru/wiki/euro-area-retail-trade-volume)

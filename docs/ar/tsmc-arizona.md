@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/tsmc-arizona
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/tsmc-arizona](https://mimirwiki.com/ar/wiki/tsmc-arizona)
+
 # TSMC Arizona
 
 > TSMC Arizona هي مجمع تصنيع أشباه الموصلات التابع لشركة TSMC في فينيكس بولاية أريزونا، ويمتد على مساحة موسعة تبلغ 2000 إيكر، ويستند إلى استثمار معلن بقيمة 265 مليار دولار أمريكي يغطي 10 مصانع مخطط لها، ومنشأتين للتغليف المتقدم، ومركزاً للبحث والتطوير. بدأ المصنع الأول الإنتاج الكمي بتقنية 4 نانومتر في الربع الرابع من عام 2024، ويستهدف المصنع الثاني إنتاج رقائق 3 نانومتر في الربع الثالث من عام 2027، ومن المقرر إقامة مراسم بدء أعمال بناء جديدة في 4 ديسمبر 2026.
@@ -127,3 +129,6 @@ TSMC Arizona هي مركز تصنيع أشباه الموصلات المتقدم
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "TSMC Arizona." الإصدار b410ecc0, 2026-11-26. https://mimirwiki.com/ar/wiki/tsmc-arizona
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/tsmc-arizona](https://mimirwiki.com/ar/wiki/tsmc-arizona)

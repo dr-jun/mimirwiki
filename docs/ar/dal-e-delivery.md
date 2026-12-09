@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/dal-e-delivery
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/dal-e-delivery](https://mimirwiki.com/ar/wiki/dal-e-delivery)
+
 # DAL-e Delivery
 
 > كُشف عنه بتصميمه المعاد في أبريل 2024، ونُشر في بيئات المكاتب الذكية في سول، ومنها حي سونغسو-دونغ ومقر هيونداي موتور وكيا في يانغجاي (مايو 2026). يتحرك الروبوت بسرعة تصل إلى 1.2 م/ث ويحمل ما يصل إلى 16 كوبا من القهوة أو 10 كغ من الشحنات. وفي 27 نوفمبر 2026 أعلنت شركة إل جي يو بلس (LG Uplus) ومختبر الروبوتات التابع لهيونداي وكيا إتمام تجربة حية لتقسيم شبكة 5G المستقلة (5G SA) على وحدات DAL-e Delivery العاملة في مقر يانغجاي.
@@ -117,3 +119,6 @@ DAL-e Delivery روبوت توصيل ذاتي التشغيل داخل المبا
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "DAL-e Delivery." الإصدار d45f46ff, 2026-11-29. https://mimirwiki.com/ar/wiki/dal-e-delivery
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/dal-e-delivery](https://mimirwiki.com/ar/wiki/dal-e-delivery)

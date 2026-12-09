@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5)
+
 # Upstage Solar Mini 4.5
 
 > Upstage 于 2026 年 11 月 23 日推出 Solar Mini 4.5 预览版，当时标注的总参数量和激活参数量分别为 350 亿和 30 亿。12 月 3 日发布的正式版规格为总参数量 340 亿、激活参数量 30 亿、上下文窗口 512K（OpenRouter 标为 524K）、最大输出 128K、知识截止日期为 2026 年 8 月，支持英语、韩语和日语。发往 solar-mini-4-5-preview 和 solar-mini-4 的请求会自动转发至 solar-mini-4-5-261203。固定版本 solar-mini-4-260922 在 2026 年 12 月 30 日（韩国标准时间）完全停用前仍可调用。发布促销提供 90% 的折扣，每百万输入和输出词元分别为 0.01 和 0.04 美元，截至 2026 年 12 月 15 日（UTC）。
@@ -116,3 +118,6 @@ Upstage 在发布时公布了 Terminal-Bench 2.1 的 82.4 分成绩。正式版�
 ## 引用本页
 
 Mimirwiki. "Upstage Solar Mini 4.5." 版本 a22f155e, 2026-12-07. https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5)

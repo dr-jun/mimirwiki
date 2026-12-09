@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-measles-surveillance
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/us-measles-surveillance](https://mimirwiki.com/it/wiki/us-measles-surveillance)
+
 # Sorveglianza del morbillo negli Stati Uniti
 
 > I CDC pubblicano i totali dei casi confermati e dei focolai di morbillo negli Stati Uniti segnalati dalle giurisdizioni sanitarie, esaminati annualmente rispetto ai criteri di eliminazione dell'Organizzazione Panamericana della Sanità (PAHO). Al 24 novembre 2026 (pubblicato sulla pagina di sorveglianza dei CDC del 1° dicembre 2026), nel 2026 sono stati segnalati 6.039 casi confermati negli Stati Uniti e 43 nuovi focolai in 47 giurisdizioni, rispetto ai 2.289 casi del 2025. Il 17 novembre 2026 i CDC e la PAHO hanno annunciato che gli Stati Uniti hanno perso lo status di eliminazione del morbillo dopo che una singola catena di trasmissione iniziata il 20 gennaio 2025 è persistita per oltre 12 mesi.
@@ -127,3 +129,6 @@ I totali pubblicati dai CDC includono solo i casi confermati segnalati dalle giu
 ## Cita questa pagina
 
 Mimirwiki. "Sorveglianza del morbillo negli Stati Uniti." Versione 7c2146f0, 2026-12-02. https://mimirwiki.com/it/wiki/us-measles-surveillance
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/us-measles-surveillance](https://mimirwiki.com/it/wiki/us-measles-surveillance)

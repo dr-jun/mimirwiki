@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/esa-hera](https://mimirwiki.com/ru/wiki/esa-hera)
+
 # ESA Hera
 
 > ESA Hera: космический аппарат Европейского космического агентства, который в октябре 2026 года прибыл в двойную астероидную систему Дидимос-Диморфос, чтобы изучить последствия удара миссии DART (NASA) в сентябре 2022 года. Первые снимки, опубликованные 25 ноября 2026 года, показали кратер размером со стадион на одной сплющенной стороне Диморфоса, хаотичное вращение спутника и сотни валунов на орбите.
@@ -125,3 +127,6 @@ ESA Hera использует бортовые приборы, такие как
 ## Цитировать эту страницу
 
 Mimirwiki. "ESA Hera." Версия 92769bbf, 2026-11-26. https://mimirwiki.com/ru/wiki/esa-hera
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/esa-hera](https://mimirwiki.com/ru/wiki/esa-hera)

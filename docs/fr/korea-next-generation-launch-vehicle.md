@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/fr/wiki/korea-next-generation-launch-vehicle)
+
 # Lanceur sud-coréen de nouvelle génération (KSLV-III)
 
 > Le KSLV-III est un programme sud-coréen de développement d’un lanceur sur la période 2023-2032, piloté par la KASA et le KARI, avec Hanwha Aerospace comme intégrateur système. Le programme a adopté une architecture réutilisable à moteurs au méthane de la classe des 80 tonnes de poussée. Il vise une capacité de plus de 10 tonnes en orbite terrestre basse et le lancement d’un atterrisseur lunaire de 1,8 tonne d’ici à 2032.
@@ -125,3 +127,6 @@ Le KARI prévoit trois lancements au cours du programme 2023-2032 : une mission 
 ## Citer cette page
 
 Mimirwiki. "Lanceur sud-coréen de nouvelle génération (KSLV-III)." Version fbab3a63, 2026-12-07. https://mimirwiki.com/fr/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/fr/wiki/korea-next-generation-launch-vehicle)

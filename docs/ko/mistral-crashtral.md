@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mistral-crashtral
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/mistral-crashtral](https://mimirwiki.com/ko/wiki/mistral-crashtral)
+
 # 미스트랄 크래시 다이내믹스(Crashtral)
 
 > 미스트랄 크래시 다이내믹스(Mistral Crash Dynamics, 별칭 Crashtral)는 미스트랄 AI(Mistral AI)가 타임스트랄(Timestral)·클립스트랄(Clipstral)과 함께 특화 모델군 '포지드 모델(Forged models)'로 선보인 첫 물리 파운데이션 모델이다. 2026년 12월 3일 얼리 프리뷰로 공개됐으며, 유한요소해석(FEA) 충돌 시뮬레이션 데이터를 학습해 차량 전면 충돌 시 전체 차체 변형 궤적을 수 초 만에 예측한다. 오픈 가중치는 2027년 1월 허깅페이스(Hugging Face) 공개 예정이다.
@@ -121,3 +123,6 @@ Crashtral은 설계 초기 단계의 물리 시뮬레이션 가속을 목표로 
 ## 이 문서 인용하기
 
 Mimirwiki. "미스트랄 크래시 다이내믹스(Crashtral)." 버전 70a7151e, 2026-12-04. https://mimirwiki.com/ko/wiki/mistral-crashtral
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/mistral-crashtral](https://mimirwiki.com/ko/wiki/mistral-crashtral)

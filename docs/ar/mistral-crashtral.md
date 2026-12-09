@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/mistral-crashtral
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/mistral-crashtral](https://mimirwiki.com/ar/wiki/mistral-crashtral)
+
 # ميسترال لديناميكيات التصادم (كراشترال)
 
 > ميسترال لديناميكيات التصادم، المعروف باسم كراشترال، هو أول نموذج تأسيسي للفيزياء من ميسترال إيه آي، وينتمي إلى عائلة نماذج Forged المتخصصة إلى جانب تايمسترال وكليبسترال. أُعلن عنه في 3 ديسمبر 2026 بصفته نسخة معاينة مبكرة، مع ورقة بحثية مرافقة على arXiv ‏(2612.04257v1). يتنبأ النموذج خلال ثوانٍ بكيفية تشوّه البنية الكاملة للمركبة بمرور الزمن في التصادم الأمامي، ويعمّم ما تعلّمه عن فيزياء التصادم على مركبات أخرى. ومن المقرر نشر أوزانه المفتوحة على هاغينغ فيس في يناير 2027.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ميسترال لديناميكيات التصادم (كراشترال)." الإصدار 461ad0f4, 2026-12-04. https://mimirwiki.com/ar/wiki/mistral-crashtral
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/mistral-crashtral](https://mimirwiki.com/ar/wiki/mistral-crashtral)

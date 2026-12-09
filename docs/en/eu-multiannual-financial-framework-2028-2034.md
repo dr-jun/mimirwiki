@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # EU Multiannual Financial Framework 2028-2034
 
 > Proposed by the European Commission on July 16, 2025 (COM(2025) 571 final) to succeed the 2021-2027 long-term budget, the 2028-2034 MFF requires unanimous adoption by EU member states in the Council with the consent of the European Parliament. Following the Special European Council meeting on November 26 to 27, 2026, Commission President Ursula von der Leyen reported progress on new own resources (including broad support for a digital services tax) while noting substantial work remains before final agreement.
@@ -117,3 +119,6 @@ At the European Parliament's request under Article 287(4) TFEU, ECA Opinion 03/2
 ## Cite this page
 
 Mimirwiki. "EU Multiannual Financial Framework 2028-2034." Version d272c17a, 2026-11-29. https://mimirwiki.com/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/wiki/eu-multiannual-financial-framework-2028-2034)

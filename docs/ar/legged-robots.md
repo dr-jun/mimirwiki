@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/legged-robots
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/legged-robots](https://mimirwiki.com/ar/wiki/legged-robots)
+
 # الروبوتات ذات الأرجل
 
 > الروبوتات ذات الأرجل هي روبوتات متنقلة تتحرك بأرجل مفصلية، وتشمل الروبوتات البشرية ثنائية الأرجل ورباعية الأرجل والهجينة ذات العجلات والأرجل. في 30 نوفمبر 2026، أصدرت وزارة التجارة والجمارك الصينية الإعلان رقم 63 (يسري في 29 ديسمبر 2026) لفرض ضوابط تصدير مزدوجة الاستخدام على الروبوتات ذات الأرجل والهجينة عالية المواصفات (2B905.a) والمفاصل المدمجة عالية العزم (2B905.b) والبرمجيات والتقنيات المتخصصة (2D905 و2E905)، مع إعفاء الروبوتات غير القابلة لإعادة التشكيل ذات الساق الواحدة أو الساقين من 2B905.a.
@@ -118,3 +120,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "الروبوتات ذات الأرجل." الإصدار 514752e7, 2026-12-01. https://mimirwiki.com/ar/wiki/legged-robots
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/legged-robots](https://mimirwiki.com/ar/wiki/legged-robots)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/generative-engine-optimization
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/generative-engine-optimization](https://mimirwiki.com/ko/wiki/generative-engine-optimization)
+
 # 생성형 엔진 최적화
 
 > 생성형 엔진 최적화(Generative Engine Optimization, GEO)는 AI 검색 시스템이 생성하는 답변에서 웹 출처의 가시성과 인용 빈도를 높이기 위한 콘텐츠 및 구조 조정 기법이다. 2023년 11월 아가르왈(Aggarwal) 등의 연구진이 GEO-bench 벤치마크와 함께 용어를 제안했으며, 다단계 검색 및 생성 파이프라인에서 작동하므로 측정 효과는 사전 검색 여부와 도메인에 따라 달라진다.
@@ -189,3 +191,6 @@ robots.txt는 자동 크롤러의 접근 허용 범위를 지정하며, Google�
 ## 이 문서 인용하기
 
 Mimirwiki. "생성형 엔진 최적화." 버전 6df7d51e, 2026-11-25. https://mimirwiki.com/ko/wiki/generative-engine-optimization
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/generative-engine-optimization](https://mimirwiki.com/ko/wiki/generative-engine-optimization)

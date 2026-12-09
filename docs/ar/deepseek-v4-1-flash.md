@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/deepseek-v4-1-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash)
+
 # DeepSeek-V4.1-Flash
 
 > أطلقت DeepSeek نموذج DeepSeek-V4.1-Flash متعدد الوسائط بأوزان مفتوحة بموجب ترخيص MIT في 10 سبتمبر 2026، ونشرت تقريره التقني في 17 سبتمبر (arXiv:2609.19969)، ثم أصدرت تحديث 1017 في 17 أكتوبر 2026 باسم `deepseek-flash` في واجهة برمجة التطبيقات. يعتمد النموذج على بنية مزيج الخبراء (MoE) غير المتماثلة القائمة على مُرمِّز وفاكّ ترميز سببيين، ويضم 552 مليار معلمة أساسية (8 مليارات نشطة عند معالجة المدخلات و16 مليارًا عند توليد المخرجات) و196 مليار معلمة في مكوّن Engram، بإجمالي 748 مليار معلمة ونافذة سياق تبلغ مليون رمز. وفي 3 ديسمبر 2026، عرضت Axel Labs تشغيل أوزان الإصدار 1017 على بطاقة RTX 4090 واحدة بسعة 24 غيغابايت، مع 468.1 غيبيبايت من ذاكرة الخادم.
@@ -118,3 +120,6 @@ DeepSeek-V4.1-Flash-1017 نسخة محدّثة من الأوزان صدرت في
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "DeepSeek-V4.1-Flash." الإصدار 0b8cb690, 2026-12-05. https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash](https://mimirwiki.com/ar/wiki/deepseek-v4-1-flash)

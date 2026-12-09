@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lux-supercomputer
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/lux-supercomputer](https://mimirwiki.com/wiki/lux-supercomputer)
+
 # Lux Supercomputer
 
 > The Lux Supercomputer is an AMD-powered artificial intelligence and high-performance computing system built by Hewlett Packard Enterprise at the U.S. Department of Energy's Oak Ridge National Laboratory. Opened to scientific users on November 16, 2026, Lux debuted at No. 14 on the November 2026 TOP500 list with 220.79 petaflops on High Performance Linpack. As of 2026-11-23, it comprises 504 HPE ProLiant Compute XD685 nodes with 4,032 AMD Instinct MI355X GPUs and supports the DOE's Genesis Mission.
@@ -170,3 +172,6 @@ In announcements on November 16, 2026, ORNL and AMD highlighted three initial Ge
 ## Cite this page
 
 Mimirwiki. "Lux Supercomputer." Version 8707bcac, 2026-11-23. https://mimirwiki.com/wiki/lux-supercomputer
+---
+
+Canonical page: [https://mimirwiki.com/wiki/lux-supercomputer](https://mimirwiki.com/wiki/lux-supercomputer)

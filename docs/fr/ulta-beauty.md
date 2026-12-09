@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ulta-beauty
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/ulta-beauty](https://mimirwiki.com/fr/wiki/ulta-beauty)
+
 # Ulta Beauty
 
 > Fondée en 1990, Ulta Beauty est le premier détaillant spécialisé dans les produits de beauté aux États-Unis, où elle exploite plus de 1 500 magasins. Elle est aussi présente en ligne via Ulta.com et son application mobile, et à l’international, notamment avec Space NK au Royaume-Uni et en Irlande. Le 3 décembre 2026, elle a annoncé pour le troisième trimestre de l’exercice 2026 un chiffre d’affaires net de 3 081,5 millions de dollars américains (+7,8 % sur un an), une hausse des ventes comparables de 5,8 % et un bénéfice dilué par action de 5,90 dollars (+14,8 %). Elle a également relevé ses prévisions pour l’ensemble de l’exercice.
@@ -128,3 +130,6 @@ Ulta Beauty exerce ses activités à l’international par l’intermédiaire de
 ## Citer cette page
 
 Mimirwiki. "Ulta Beauty." Version 44e07e99, 2026-12-06. https://mimirwiki.com/fr/wiki/ulta-beauty
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/ulta-beauty](https://mimirwiki.com/fr/wiki/ulta-beauty)

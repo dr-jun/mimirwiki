@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/sec-football-championship-game](https://mimirwiki.com/it/wiki/sec-football-championship-game)
+
 # SEC Football Championship Game
 
 > Il SEC Football Championship Game ha assegnato ogni anno il titolo della Southeastern Conference dal 1992 al 2026. Il 9 novembre 2026 la SEC ha annunciato che la 35ª edizione sarebbe stata l'ultima, in concomitanza con l'allargamento del College Football Playoff a 24 squadre. Il 5 dicembre 2026, al Mercedes-Benz Stadium di Atlanta, Georgia, prima in classifica, ha battuto Texas, terza, conquistando il terzo titolo SEC consecutivo.
@@ -121,3 +123,6 @@ Al 6 dicembre 2026, l'annuncio ufficiale del 9 novembre non ha precisato le proc
 ## Cita questa pagina
 
 Mimirwiki. "SEC Football Championship Game." Versione 62391632, 2026-12-06. https://mimirwiki.com/it/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/sec-football-championship-game](https://mimirwiki.com/it/wiki/sec-football-championship-game)

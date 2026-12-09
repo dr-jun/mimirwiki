@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/dallas-mavericks](https://mimirwiki.com/es/wiki/dallas-mavericks)
+
 # Dallas Mavericks
 
 > Los Dallas Mavericks son un equipo de la Conferencia Oeste de la NBA con sede en Dallas (11-7 al 2026-11-25). El 2026-11-24, Dallas venció a los Denver Nuggets 120-101 con 24 puntos y 12 asistencias de Cooper Flagg, extendiendo su racha a cuatro victorias y logrando un récord de 3-0 en el Grupo A del Oeste de la Emirates NBA Cup.
@@ -130,3 +132,6 @@ Tras la victoria sobre Denver, Dallas tiene un récord general de 11-7 y ocupa e
 ## Citar esta página
 
 Mimirwiki. "Dallas Mavericks." Versión ca0262a8, 2026-11-25. https://mimirwiki.com/es/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/dallas-mavericks](https://mimirwiki.com/es/wiki/dallas-mavericks)

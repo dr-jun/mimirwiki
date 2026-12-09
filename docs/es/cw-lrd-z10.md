@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/cw-lrd-z10](https://mimirwiki.com/es/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > Publicado en The Astrophysical Journal Letters (24 de noviembre de 2026) y anunciado por el Kavli IPMU de la Universidad de Tokio el 25 de noviembre de 2026, CW-LRD-z10 tiene un corrimiento al rojo espectroscópico medido de z = 10,36, lo que lo sitúa unos 450 millones de años después del Big Bang. Los investigadores lo describen como el candidato a LRD más distante observado hasta la fecha, aunque aún se necesitan observaciones de seguimiento para confirmar su clasificación final, la presencia de un agujero negro y su masa.
@@ -114,3 +116,6 @@ CW-LRD-z10 se observó con el Telescopio Espacial James Webb (JWST) y lo dio a c
 ## Citar esta página
 
 Mimirwiki. "CW-LRD-z10." Versión 61fc2cdb, 2026-11-29. https://mimirwiki.com/es/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/cw-lrd-z10](https://mimirwiki.com/es/wiki/cw-lrd-z10)

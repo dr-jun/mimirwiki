@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spotify-wrapped
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/spotify-wrapped](https://mimirwiki.com/ko/wiki/spotify-wrapped)
+
 # 스포티파이 랩드
 
 > 스포티파이 랩드는 앱 내 인터랙티브 스토리 요약, 개인별 'Your Top Songs' 플레이리스트, 전 세계 인기 차트로 구성된다. 스포티파이는 2026년 11월 5일 사전 준비 안내와 11월 30일 예고에 이어 12월 2일 기준 2026 랩드 제품·고객지원 페이지를 게시했으며, 지원 문서상 2026년 집계 기간은 2026년 1월 1일부터 11월 15일까지다. 개인 결산은 취향 프로필 제외 설정을 반영한 개별 계정 기록을 집계하는 반면 전 세계 순위는 플랫폼 전체 이용량을 집계한다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "스포티파이 랩드." 버전 9ed482b5, 2026-12-02. https://mimirwiki.com/ko/wiki/spotify-wrapped
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/spotify-wrapped](https://mimirwiki.com/ko/wiki/spotify-wrapped)

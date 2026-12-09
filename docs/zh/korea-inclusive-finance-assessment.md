@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/zh/wiki/korea-inclusive-finance-assessment)
+
 # 韩国普惠金融评估
 
 > 韩国金融委员会于2026年10月28日公布面向17家国内银行的年度普惠金融评估制度。评估涵盖五个领域，其中信贷供给和债务重组各占35%。评估设S、A、B、C四档，评级与最高20%的普惠金融振兴院分摊款调整、金融消费者保护行政罚款减免及公开披露挂钩。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "韩国普惠金融评估." 版本 9a79da1d, 2026-12-03. https://mimirwiki.com/zh/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/zh/wiki/korea-inclusive-finance-assessment)

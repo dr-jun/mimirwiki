@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mistral-crashtral
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mistral-crashtral](https://mimirwiki.com/hi/wiki/mistral-crashtral)
+
 # मिस्ट्राल क्रैश डायनेमिक्स (Crashtral)
 
 > मिस्ट्राल क्रैश डायनेमिक्स, जिसे Crashtral भी कहा जाता है, मिस्ट्राल एआई का पहला भौतिकी आधार मॉडल है। यह Timestral और Clipstral के साथ विशेष प्रयोजन वाले Forged मॉडल परिवार का हिस्सा है। इसके प्रारंभिक पूर्वावलोकन की घोषणा 3 दिसंबर 2026 को संबंधित arXiv शोधपत्र (2612.04257v1) के साथ हुई। यह सेकंडों में अनुमान लगाता है कि सामने से टक्कर के दौरान पूरे वाहन की संरचना समय के साथ कैसे विकृत होगी, और टक्कर की सीखी हुई भौतिकी को अलग-अलग वाहनों पर लागू करता है। इसके खुले मॉडल भार जनवरी 2027 में Hugging Face पर जारी किए जाने हैं।
@@ -121,3 +123,6 @@ arXiv:2612.04257v1 के अनुसार, Crashtral Armadillo आर्क�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "मिस्ट्राल क्रैश डायनेमिक्स (Crashtral)." संस्करण 7c12e763, 2026-12-04. https://mimirwiki.com/hi/wiki/mistral-crashtral
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mistral-crashtral](https://mimirwiki.com/hi/wiki/mistral-crashtral)

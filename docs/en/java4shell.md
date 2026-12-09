@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/java4shell
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/java4shell](https://mimirwiki.com/wiki/java4shell)
+
 # Java4Shell (CVE-2026-114938)
 
 > Reported to Oracle by Quang Luong of Calif.io (who analyzed the flaw using AI-assisted 'centaur hacking') and Albert Yang, and assigned CVSS v4.0 9.2 (Critical) and CVSS v3.1 8.1 (High), CVE-2026-114938 occurs when the C2 JIT AVX-512 Base64 decode block intrinsic encounters an unexpected '=' padding byte inside a 64-byte SIMD block, causing the remaining length calculation to underflow to -1 and generating an all-ones 64-bit write mask (0xFFFFFFFFFFFFFFFF) for the evmovdqub (VMOVDQU8) instruction. For a 65-character input ('A' * 64 + '='), this writes 64 bytes starting at offset 48 of a 50-byte destination buffer (a 62-byte heap overflow past the end of the array). It affects OpenJDK and Oracle Java SE 17.0.6+, 21, 25, and 27 (plus Oracle GraalVM 8u511b33-perf) on Intel Ice Lake+ and AMD Zen 4+ CPUs, and is patched in OpenJDK 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, and 27.0.1.0.3.
@@ -134,3 +136,6 @@ Administrators can completely disable the vulnerable assembly intrinsic by passi
 ## Cite this page
 
 Mimirwiki. "Java4Shell (CVE-2026-114938)." Version c4188de0, 2026-11-24. https://mimirwiki.com/wiki/java4shell
+---
+
+Canonical page: [https://mimirwiki.com/wiki/java4shell](https://mimirwiki.com/wiki/java4shell)

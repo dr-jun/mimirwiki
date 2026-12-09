@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/remy-cointreau
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/remy-cointreau](https://mimirwiki.com/ar/wiki/remy-cointreau)
+
 # ريمي كوانترو (Rémy Cointreau)
 
 > ريمي كوانترو مجموعة فرنسية للمشروبات الروحية مقرها في باريس، وتشمل محفظتها الكونياك (ريمي مارتن ولوي الثالث عشر) والليكور والمشروبات الروحية (كوانترو وماونت غاي وبرويكلاديتش). وفي 25 نوفمبر 2026 أعلنت عن مبيعات للنصف الأول من 2026-2027 بلغت 510.9 مليون يورو (+4.4% كما هو معلن، +2.9% عضوياً) وربحاً تشغيلياً جارياً بلغ 126.7 مليون يورو (+16.6% كما هو معلن).
@@ -116,3 +118,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ريمي كوانترو (Rémy Cointreau)." الإصدار 2592c696, 2026-11-26. https://mimirwiki.com/ar/wiki/remy-cointreau
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/remy-cointreau](https://mimirwiki.com/ar/wiki/remy-cointreau)

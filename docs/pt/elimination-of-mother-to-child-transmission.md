@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/elimination-of-mother-to-child-transmission
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/pt/wiki/elimination-of-mother-to-child-transmission)
+
 # Validação da eliminação da transmissão vertical (EMTCT)
 
 > A validação da eliminação da transmissão vertical (EMTCT) é uma certificação da OMS que confirma que um país reduziu a transmissão vertical do HIV e da sífilis a níveis inferiores aos limiares de saúde pública, com assistência pré-natal, testagem e tratamento contínuos. Em 1º de dezembro de 2026, a OPAS e o UNAIDS reconheceram a Guiana como o 16º país ou território da América Latina e do Caribe a receber a certificação.
@@ -129,3 +131,6 @@ Não. Em 1º de dezembro de 2026, a OPAS e o UNAIDS afirmaram que manter a elimi
 ## Citar esta página
 
 Mimirwiki. "Validação da eliminação da transmissão vertical (EMTCT)." Versão 3d5405eb, 2026-12-03. https://mimirwiki.com/pt/wiki/elimination-of-mother-to-child-transmission
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/elimination-of-mother-to-child-transmission](https://mimirwiki.com/pt/wiki/elimination-of-mother-to-child-transmission)

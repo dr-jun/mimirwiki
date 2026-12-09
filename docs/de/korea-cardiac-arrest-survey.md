@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/de/wiki/korea-cardiac-arrest-survey)
+
 # Südkoreanische Erhebung zum plötzlichen Herzstillstand
 
 > Die KDCA und die National Fire Agency erfassen seit 2008 landesweit den Verlauf außerklinischer Herzstillstände. Die am 3. Dezember 2026 veröffentlichte Statistik für 2025 verzeichnete 31.764 Fälle (62,3 je 100.000 Einwohner), eine Rekordüberlebensrate von 9,5 %, eine Rate der Wiedererlangung der Hirnfunktion von 6,4 % und eine Laienreanimationsrate von 33,8 %.
@@ -133,3 +135,6 @@ Im Jahr 2025 ereigneten sich 65,8 % der Fälle an nicht öffentlichen Orten. Auf
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanische Erhebung zum plötzlichen Herzstillstand." Version f9d216b1, 2026-12-04. https://mimirwiki.com/de/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/de/wiki/korea-cardiac-arrest-survey)

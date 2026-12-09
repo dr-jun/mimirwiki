@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-hicp
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/euro-area-hicp](https://mimirwiki.com/hi/wiki/euro-area-hicp)
+
 # यूरो क्षेत्र का सामंजस्यीकृत उपभोक्ता मूल्य सूचकांक
 
 > यूरो क्षेत्र का HICP उपभोक्ता मुद्रास्फीति मापने के लिए यूरोस्टैट का मानकीकृत सूचकांक है। यूरोस्टैट पहले त्वरित अनुमान और बाद में पूरे आँकड़े जारी करता है। अक्टूबर 2026 में यूरो क्षेत्र की वार्षिक HICP मुद्रास्फीति सितंबर के 3.8% से बढ़कर 4.0% हो गई (मासिक दर 0.5%)। नवंबर का त्वरित अनुमान 1 दिसंबर 2026 को जारी होना निर्धारित था।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरो क्षेत्र का सामंजस्यीकृत उपभोक्ता मूल्य सूचकांक." संस्करण f4d39395, 2026-11-30. https://mimirwiki.com/hi/wiki/euro-area-hicp
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/euro-area-hicp](https://mimirwiki.com/hi/wiki/euro-area-hicp)

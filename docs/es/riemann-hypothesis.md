@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/riemann-hypothesis
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/riemann-hypothesis](https://mimirwiki.com/es/wiki/riemann-hypothesis)
+
 # Hipótesis de Riemann
 
 > El 20 de noviembre de 2026, el matemático de Anthropic Levent Alpoge publicó una demostración formal completa de la hipótesis de Riemann y la hipótesis generalizada de Riemann (GRH) para funciones L de Dirichlet en Lean 4 (17 millones de líneas, 175 187 módulos en Lean v4.33.1 y Mathlib v4.33.1), creada en seis semanas con Claude AI mediante levantamientos theta iterados en grupos unitarios definidos de longitud proporcional a sqrt(X). Los días 21 y 22 de noviembre de 2026, Lean FRO, Mathlib Initiative y el matemático del MIT Andrew Sutherland certificaron que compila sin errores, usa solo los tres axiomas estándar de Lean, coincide con el enunciado RiemannHypothesis de Mathlib y pasa núcleos independientes (nanoda, con-leche, con-ron y lean4lean), mientras que en un preimpreso sin IA de Alessandro Masullo se hallaron lagunas en ocho horas.
@@ -144,3 +146,6 @@ El 20 de noviembre de 2026, el profesor de Stanford Ravi Vakil publicó un manus
 ## Citar esta página
 
 Mimirwiki. "Hipótesis de Riemann." Versión 4c18bca2, 2026-11-24. https://mimirwiki.com/es/wiki/riemann-hypothesis
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/riemann-hypothesis](https://mimirwiki.com/es/wiki/riemann-hypothesis)

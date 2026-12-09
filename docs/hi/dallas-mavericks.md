@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dallas-mavericks](https://mimirwiki.com/hi/wiki/dallas-mavericks)
+
 # डलास मेवरिक्स
 
 > डलास मेवरिक्स डलास स्थित NBA वेस्टर्न कॉन्फ़रेंस की टीम है (2026-11-25 तक 11-7)। 2026-11-24 को डलास ने कूपर फ्लैग के 24 पॉइंट्स और 12 असिस्ट की बदौलत डेनवर नगेट्स को 120-101 से हराया, जिससे उसकी जीत की लगातार संख्या चार हो गई और एमिरेट्स NBA कप वेस्ट ग्रुप A में उसका रिकॉर्ड 3-0 हो गया।
@@ -130,3 +132,6 @@ NBA कप वेस्ट ग्रुप A में डलास और ड�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "डलास मेवरिक्स." संस्करण 784a5e41, 2026-11-25. https://mimirwiki.com/hi/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dallas-mavericks](https://mimirwiki.com/hi/wiki/dallas-mavericks)

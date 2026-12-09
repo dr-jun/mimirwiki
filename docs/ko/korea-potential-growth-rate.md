@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-potential-growth-rate](https://mimirwiki.com/ko/wiki/korea-potential-growth-rate)
+
 # 한국 잠재성장률
 
 > 한국은행은 2026년 12월 2일 발표한 BOK 이슈노트 제2026-33호에서 2026~2028년 한국 잠재성장률을 연평균 2.4% 수준으로 추정했다. 이는 2021~2025년(약 2.3%)보다 0.1%포인트 상승한 수치로, 한국은행의 일관된 추정 방법론 기준으로 2000년대 이후 첫 반등이다. AI와 반도체 호황에 힘입어 총요소생산성(TFP) 기여도가 0.8%포인트에서 1.3%포인트로 크게 높아진 반면, 자본투입 기여도는 건설투자 부진으로 1.2%포인트에서 0.9%포인트로 낮아졌고 노동투입 기여도는 0.3%포인트를 유지했다.
@@ -121,3 +123,6 @@ AI 설비와 지식재산생산물 투자 증가에도 불구하고 건설투자
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 잠재성장률." 버전 63ce4b52, 2026-12-02. https://mimirwiki.com/ko/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-potential-growth-rate](https://mimirwiki.com/ko/wiki/korea-potential-growth-rate)

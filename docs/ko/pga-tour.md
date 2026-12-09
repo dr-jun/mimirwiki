@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/pga-tour
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/pga-tour](https://mimirwiki.com/ko/wiki/pga-tour)
+
 # 미국프로골프투어 (PGA TOUR)
 
 > 미국프로골프투어(PGA TOUR)는 페덱스컵 순위와 RSM 클래식으로 마무리되는 가을 시리즈를 통해 차기 시즌 출전권을 결정하는 남자 프로 골프 투어이다. 2026년 1월 도입된 복귀 회원 프로그램은 브룩스 켑카 등 복귀 선수의 최종 순위가 다른 회원의 2027년 출전 자격을 빼앗지 않도록 규정한다.
@@ -118,3 +120,6 @@ RSM 클래식으로 끝나는 페덱스컵 가을 시리즈 최종 순위가 202
 ## 이 문서 인용하기
 
 Mimirwiki. "미국프로골프투어 (PGA TOUR)." 버전 13f3bd06, 2026-11-27. https://mimirwiki.com/ko/wiki/pga-tour
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/pga-tour](https://mimirwiki.com/ko/wiki/pga-tour)

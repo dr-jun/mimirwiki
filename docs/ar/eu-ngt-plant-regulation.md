@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/eu-ngt-plant-regulation
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation)
+
 # لائحة الاتحاد الأوروبي بشأن النباتات المستنبطة بالتقنيات الجينومية الجديدة
 
 > اللائحة (EU) 2026/1388 تشريع أوروبي اعتُمد في 17 يونيو 2026 لتنظيم النباتات المستنبطة بالتطفير الموجّه والنقل الجيني من النوع نفسه أو من نوع قابل للتهجين معه، وهما من التقنيات الجينومية الجديدة (NGTs)، والمنتجات المشتقة منها. دخلت حيز النفاذ في 16 يوليو 2026 ويبدأ تطبيقها في 17 يوليو 2028. وتُدرج نباتات الفئة NGT-1 في قاعدة بيانات عامة وتُوسم بذورها، فيما تخضع نباتات الفئة NGT-2 لجميع قواعد التتبع والوسم السارية على الكائنات المعدلة وراثياً.
@@ -132,3 +134,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "لائحة الاتحاد الأوروبي بشأن النباتات المستنبطة بالتقنيات الجينومية الجديدة." الإصدار b46a394b, 2026-12-03. https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation](https://mimirwiki.com/ar/wiki/eu-ngt-plant-regulation)

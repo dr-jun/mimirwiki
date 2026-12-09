@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/zh/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # 欧盟2028至2034年多年期财政框架
 
 > 欧盟委员会于2025年7月16日提出2028至2034年多年期财政框架（COM(2025) 571 final），拟接替2021至2027年长期预算。该框架须经欧洲议会同意，并由欧盟各成员国在欧盟理事会一致通过。2026年11月26日至27日欧洲理事会特别会议后，欧盟委员会主席乌尔苏拉·冯德莱恩表示，新增自有资源的谈判取得进展，数字服务税获得广泛支持，但达成最终协议仍需开展大量工作。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧盟2028至2034年多年期财政框架." 版本 322ed387, 2026-11-29. https://mimirwiki.com/zh/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/zh/wiki/eu-multiannual-financial-framework-2028-2034)

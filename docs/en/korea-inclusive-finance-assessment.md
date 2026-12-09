@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-inclusive-finance-assessment
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/wiki/korea-inclusive-finance-assessment)
+
 # South Korea inclusive finance assessment
 
 > The South Korea inclusive finance assessment is an annual evaluation system introduced by the Financial Services Commission on October 28, 2026 for 17 domestic banks. It scores banks across five domains led by credit supply (35%) and debt restructuring (35%) and assigns S, A, B, and C grades linked to KINFA contribution adjustments up to 20%, consumer protection fine reductions, and public disclosure.
@@ -124,3 +126,6 @@ The FSC stated that the assessment combines quantitative figures with qualitativ
 ## Cite this page
 
 Mimirwiki. "South Korea inclusive finance assessment." Version 47dc8b95, 2026-12-03. https://mimirwiki.com/wiki/korea-inclusive-finance-assessment
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-inclusive-finance-assessment](https://mimirwiki.com/wiki/korea-inclusive-finance-assessment)

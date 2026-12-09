@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/type-2-diabetes](https://mimirwiki.com/it/wiki/type-2-diabetes)
+
 # Diabete di tipo 2
 
 > Il diabete di tipo 2 è una malattia metabolica cronica in cui l’insulino-resistenza e il deficit relativo di insulina causano un aumento persistente della glicemia. Rappresenta la maggior parte dei casi di diabete nel mondo e spesso si sviluppa gradualmente, senza sintomi iniziali. La diagnosi si basa su esami del sangue clinici: A1C ≥ 6,5%, glicemia a digiuno ≥ 126 mg/dL o glicemia a 2 ore dal carico orale di glucosio (OGTT) ≥ 200 mg/dL.
@@ -136,3 +138,6 @@ No. Il NIDDK precisa che i glucometri acquistabili senza prescrizione non posson
 ## Cita questa pagina
 
 Mimirwiki. "Diabete di tipo 2." Versione dbd4face, 2026-11-30. https://mimirwiki.com/it/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/type-2-diabetes](https://mimirwiki.com/it/wiki/type-2-diabetes)

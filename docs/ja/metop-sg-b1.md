@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/metop-sg-b1](https://mimirwiki.com/ja/wiki/metop-sg-b1)
+
 # Metop-SG B1
 
 > Metop-SG B1は、EPS-SG計画の欧州極軌道気象衛星である。ESAの委託を受けたエアバス・ディフェンス・アンド・スペースが製造し、EUMETSATが運用する。5基の機器で風、降水、土壌水分、氷雲、海氷を観測し、Metop-SG A1の観測を補完する。アリアンスペースは、2026年12月17日にクールーからアリアン62で打ち上げる予定としている（VA272）。
@@ -122,3 +124,6 @@ EUMETSATによると、極軌道のMetop衛星は地球により近い高度約8
 ## このページを引用する
 
 Mimirwiki. "Metop-SG B1." 版 bd750aaf, 2026-12-03. https://mimirwiki.com/ja/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/metop-sg-b1](https://mimirwiki.com/ja/wiki/metop-sg-b1)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/fr/wiki/korea-household-finance-and-welfare-survey)
+
 # Enquête sur les finances et les conditions de vie des ménages en Corée du Sud
 
 > Cette enquête statistique nationale annuelle est menée conjointement par le ministère sud-coréen des Données et des Statistiques, la Banque de Corée et le Service de supervision financière. Publiés le 3 décembre 2026, les résultats de l’édition 2026 font état d’un actif moyen de 594,78 millions de wons sud-coréens (KRW) et d’un passif moyen de 96,79 millions de wons par ménage à fin mars 2026. Pour 2025, le revenu moyen des ménages s’établit à 75,87 millions de wons et le coefficient de Gini à 0,327.
@@ -123,3 +125,6 @@ L’enquête est réalisée conjointement par le ministère sud-coréen des Donn
 ## Citer cette page
 
 Mimirwiki. "Enquête sur les finances et les conditions de vie des ménages en Corée du Sud." Version 9b326f5e, 2026-12-04. https://mimirwiki.com/fr/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/fr/wiki/korea-household-finance-and-welfare-survey)

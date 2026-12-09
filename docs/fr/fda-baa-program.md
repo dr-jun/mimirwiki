@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/fda-baa-program](https://mimirwiki.com/fr/wiki/fda-baa-program)
+
 # FDA Broad Agency Announcement
 
 > Le FDA BAA permet à la FDA d’attribuer, après mise en concurrence, des contrats de R&D à des entreprises, universités et organismes de recherche externes pour des travaux de recherche fondamentale et appliquée en sciences réglementaires. Les propositions font l’objet d’une évaluation par les pairs ou d’un examen scientifique selon l’article 35.016 du FAR. La FDA a fixé au 8 décembre 2026 à 13 h (EST) la journée d’information de l’exercice 2027 sur les priorités de recherche de ses centres et les modalités de candidature aux contrats.
@@ -124,3 +126,6 @@ En vertu de l’article 35.016 du FAR, un BAA est réservé aux études scientif
 ## Citer cette page
 
 Mimirwiki. "FDA Broad Agency Announcement." Version e541f3a3, 2026-12-08. https://mimirwiki.com/fr/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/fda-baa-program](https://mimirwiki.com/fr/wiki/fda-baa-program)

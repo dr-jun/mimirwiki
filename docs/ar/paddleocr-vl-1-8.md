@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/paddleocr-vl-1-8
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8)
+
 # PaddleOCR-VL-1.8
 
 > PaddleOCR-VL-1.8 هو نموذج مفتوح المصدر لتحليل المستندات بترخيص Apache-2.0، أصدره فريق PaddlePaddle في ديسمبر 2026 بوصفه المسار الافتراضي في PaddleOCR 3.8.0. يعمل على مرحلتين باستخدام PP-DocLayoutV4 لتحليل التخطيط ونموذج للرؤية واللغة يضم 900 مليون معلَمة للتعرّف على المحتوى. ويستهدف الصفحات المصوّرة أو المشوّهة والمحارف النادرة وأنظمة كتابة الأقليات العرقية في الصين.
@@ -129,3 +131,6 @@ PaddleOCR-VL-1.8 هو نظام للرؤية واللغة يحلل المستند
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "PaddleOCR-VL-1.8." الإصدار a6e9518b, 2026-12-07. https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8](https://mimirwiki.com/ar/wiki/paddleocr-vl-1-8)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ru/wiki/canada-ai-compute-access-fund)
+
 # Фонд доступа к вычислениям для ИИ
 
 > Фонд доступа к вычислениям для ИИ Канады является федеральной программой, которую ведет Министерство инноваций, науки и экономического развития Канады. Она субсидирует облачные вычисления для малых и средних канадских предприятий, разрабатывающих продукты на базе ИИ. После расширения на 700 млн канадских долларов 26 ноября 2026 года общий объем составил 1 млрд канадских долларов. Программа покрывает до 80% затрат на подходящие вычисления у суверенных канадских провайдеров и до 50% у других канадских облачных провайдеров.
@@ -116,3 +118,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Фонд доступа к вычислениям для ИИ." Версия 1c21eaf2, 2026-11-28. https://mimirwiki.com/ru/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/ru/wiki/canada-ai-compute-access-fund)

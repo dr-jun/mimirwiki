@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/flung-8b
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/flung-8b](https://mimirwiki.com/ko/wiki/flung-8b)
+
 # 플렁 8B
 
 > 플렁 8B는 Black Forest Labs가 오픈소스 텍스트 약 1조 토큰으로 처음부터 학습해 2026년 12월 3일 비상업용 라이선스(CC-BY-NC-4.0)로 공개한 가중치 공개 모델이다. 한 번의 순전파에 1토큰씩 생성하는 자기회귀 모델과 달리 128토큰 블록을 병렬 디노이징하며, 개발팀 실험에서 순전파당 2~4토큰(조기 중단 시 최대 6.5토큰)을 보고했다.
@@ -117,3 +119,6 @@ Black Forest Labs는 2026년 12월 3~4일 Hugging Face(`black-forest-labs/flung-
 ## 이 문서 인용하기
 
 Mimirwiki. "플렁 8B." 버전 fe8ea6a2, 2026-12-08. https://mimirwiki.com/ko/wiki/flung-8b
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/flung-8b](https://mimirwiki.com/ko/wiki/flung-8b)

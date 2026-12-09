@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/oecd-economic-outlook
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/oecd-economic-outlook](https://mimirwiki.com/fr/wiki/oecd-economic-outlook)
+
 # Perspectives économiques de l’OCDE
 
 > Les Perspectives économiques de l’OCDE présentent deux fois par an des projections macroéconomiques pour le monde, les pays membres de l’OCDE et les économies du G20. Dans le volume 2026, numéro 2 (n° 120), paru le 4 décembre 2026, l’OCDE a prévu une croissance mondiale de 3,2 % en 2026 et de 3,3 % en 2027, et a relevé ses prévisions pour la Corée du Sud à 3,8 % en 2026 et à 3,1 % en 2027.
@@ -131,3 +133,6 @@ L’OCDE a recommandé de renforcer la discipline budgétaire dans la gestion du
 ## Citer cette page
 
 Mimirwiki. "Perspectives économiques de l’OCDE." Version d102470e, 2026-12-04. https://mimirwiki.com/fr/wiki/oecd-economic-outlook
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/oecd-economic-outlook](https://mimirwiki.com/fr/wiki/oecd-economic-outlook)

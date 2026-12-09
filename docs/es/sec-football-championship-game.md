@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sec-football-championship-game
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/sec-football-championship-game](https://mimirwiki.com/es/wiki/sec-football-championship-game)
+
 # Partido por el campeonato de fútbol americano de la SEC
 
 > La SEC celebró su partido anual por el título de fútbol americano de 1992 a 2026. El 9 de noviembre de 2026 anunció que la 35.ª edición sería la última debido a la ampliación del College Football Playoff a 24 equipos. El 5 de diciembre de 2026, Georgia, primera del ranking, venció a Texas, tercera, en el Mercedes-Benz Stadium de Atlanta y obtuvo su tercer título consecutivo de la SEC.
@@ -121,3 +123,6 @@ Al 6 de diciembre de 2026, el anuncio oficial del 9 de noviembre no especificaba
 ## Citar esta página
 
 Mimirwiki. "Partido por el campeonato de fútbol americano de la SEC." Versión c0bf9156, 2026-12-06. https://mimirwiki.com/es/wiki/sec-football-championship-game
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/sec-football-championship-game](https://mimirwiki.com/es/wiki/sec-football-championship-game)

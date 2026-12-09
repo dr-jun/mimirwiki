@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/es/wiki/korea-stock-market-stabilization-fund)
+
 # Fondo de Estabilización del Mercado Bursátil de Corea del Sur
 
 > El fondo, gestionado por un Comité de Gestión de Inversiones independiente, se constituyó en 2020 con compromisos por 10,76 billones de wones surcoreanos. En 2022 se preparó su reactivación, sin que llegara a comprar acciones. Ante el aumento de la volatilidad, el comité aprobó una solicitud de desembolso el 29 de noviembre de 2026. Las entidades participantes empezaron a aportar efectivo al día siguiente y acordaron con la Comisión de Servicios Financieros ampliar el fondo.
@@ -117,3 +119,6 @@ Según la FSC, las decisiones de inversión del Fondo de Estabilización del Mer
 ## Citar esta página
 
 Mimirwiki. "Fondo de Estabilización del Mercado Bursátil de Corea del Sur." Versión ddc1a0da, 2026-11-30. https://mimirwiki.com/es/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/es/wiki/korea-stock-market-stabilization-fund)

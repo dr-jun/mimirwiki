@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/zh/wiki/wmo-el-nino-la-nina-update)
+
 # 世界气象组织厄尔尼诺／拉尼娜最新通报
 
 > 《世界气象组织厄尔尼诺／拉尼娜最新通报》是世界气象组织综合各全球季节预测产品制作中心的预报后发布的国际季节气候展望。2026年12月3日发布的11月号指出，此次厄尔尼诺是1950年有现代记录以来最强的一次，预计持续至2027年3月的概率接近100%，2027年2月至4月和3月至5月出现厄尔尼诺的概率分别为90%和80%。
@@ -126,3 +128,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "世界气象组织厄尔尼诺／拉尼娜最新通报." 版本 3b0627d6, 2026-12-08. https://mimirwiki.com/zh/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/zh/wiki/wmo-el-nino-la-nina-update)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ebola-disease](https://mimirwiki.com/ja/wiki/ebola-disease)
+
 # エボラ病
 
 > エボラ病は、平均致死率が約50%に達する重篤なフィロウイルス感染症です。DRCで進行中の2026年ブンディブギョウイルス流行では、2026年11月17日時点で確定症例11,613例、死亡5,678人（粗致死率48.9%）に達しました（米国CDCの数値としてContagion Liveが報じた、影響を受けた全国の合計は症例11,645例、死亡5,683人）。ブンディブギョウイルス種に対して承認されたワクチンや特異的治療法はありません。
@@ -117,3 +119,6 @@ WHOと国境なき医師団（MSF）は、2026年のBVD流行が、DRC北東部�
 ## このページを引用する
 
 Mimirwiki. "エボラ病." 版 06497fac, 2026-11-26. https://mimirwiki.com/ja/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ebola-disease](https://mimirwiki.com/ja/wiki/ebola-disease)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/zh/wiki/ssd-backed-gpu-memory)
+
 # 基于SSD的GPU内存扩展
 
 > 基于SSD的GPU内存扩展通过让GPU访问存储在高速NVMe SSD上的细粒度数据，将有效GPU内存扩展到高带宽内存（HBM）之外。2026年11月下旬，铠侠与英伟达演示了一项概念验证：使用NVIDIA GB200 NVL72机架、144块铠侠XD8 7.68 TB SSD（原始SSD容量约1.1 PB）以及NVIDIA SCADA软件，目标规模为2万亿向量。
@@ -121,3 +123,6 @@ NVIDIA的规模化加速数据访问（SCADA，Scaled Accelerated Data Access）
 ## 引用本页
 
 Mimirwiki. "基于SSD的GPU内存扩展." 版本 b91d11ea, 2026-11-28. https://mimirwiki.com/zh/wiki/ssd-backed-gpu-memory
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/zh/wiki/ssd-backed-gpu-memory)

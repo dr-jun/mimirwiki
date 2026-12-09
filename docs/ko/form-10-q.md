@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/form-10-q](https://mimirwiki.com/ko/wiki/form-10-q)
+
 # 미국 SEC 분기보고서 양식 10-Q
 
 > 양식 10-Q(Form 10-Q)는 미국 연방규정 17 CFR §249.308a와 §240.13a-13·§240.15d-13에 따라 회계연도 첫 세 분기마다 제출하는 분기보고서로, 4분기에는 별도 10-Q를 제출하지 않는다. 현행 기한은 분기 종료 후 대형 신속·신속 제출자 40일, 기타 신고인 45일이다. 중간 재무제표는 통상 미감사(unaudited)이지만, Regulation S-X §210.10-01(d)에 따라 제출 전 독립 회계사의 검토가 필수이다.
@@ -123,3 +125,6 @@ SEC는 2026년 5월 연방관보를 통해 분기 보고와 관련된 두 건의
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 SEC 분기보고서 양식 10-Q." 버전 bc8616af, 2026-12-04. https://mimirwiki.com/ko/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/form-10-q](https://mimirwiki.com/ko/wiki/form-10-q)

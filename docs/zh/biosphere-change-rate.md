@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/biosphere-change-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/biosphere-change-rate](https://mimirwiki.com/zh/wiki/biosphere-change-rate)
+
 # 生物圈变化速率
 
 > 生物圈变化速率衡量地球生命系统的生物多样性、生物量和生态功能在地质与现代时间尺度上的变化快慢。2026年12月2日，莱斯特大学牵头的研究团队在《英国皇家学会会刊B辑》（DOI 10.1098/rspb.2026.1941）发表研究，将现代人类活动的影响与31次地质历史事件进行比较。研究认为，人类活动导致的生物圈退化速率在地球历史上居第二位，仅次于6600万年前白垩纪至古近纪之交的小行星撞击所致的退化。
@@ -125,3 +127,6 @@ IPBES全球评估报告评估全球生物多样性趋势。《生物多样性公
 ## 引用本页
 
 Mimirwiki. "生物圈变化速率." 版本 ed26e534, 2026-12-05. https://mimirwiki.com/zh/wiki/biosphere-change-rate
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/biosphere-change-rate](https://mimirwiki.com/zh/wiki/biosphere-change-rate)

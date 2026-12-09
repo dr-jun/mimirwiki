@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/polar-stratospheric-clouds
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/polar-stratospheric-clouds](https://mimirwiki.com/hi/wiki/polar-stratospheric-clouds)
+
 # ध्रुवीय समतापमंडलीय बादल
 
 > ध्रुवीय समतापमंडलीय बादल (PSCs) सर्दियों में 15 से 30 किमी की ऊँचाई पर बनते हैं, जब ध्रुवीय समतापमंडल की हवा का तापमान लगभग 195 K से नीचे होता है। ये अतिशीतित त्रिघटकीय विलयन की तरल बूंदों, नाइट्रिक अम्ल ट्राइहाइड्रेट के क्रिस्टलों या पानी की बर्फ से बने होते हैं। बर्फ वाले PSCs में प्रकाश के विवर्तन और व्यतिकरण से सीप जैसी इंद्रधनुषी चमक दिखती है। PSC कणों की सतह पर होने वाली विषमांगी अभिक्रियाएँ क्लोरीन को सक्रिय करती हैं और समतापमंडलीय ओज़ोन का क्षय करती हैं।
@@ -124,3 +126,6 @@ Spaceweather.com के अनुसार, ये बादल 6 दिसं�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ध्रुवीय समतापमंडलीय बादल." संस्करण 5f817247, 2026-12-07. https://mimirwiki.com/hi/wiki/polar-stratospheric-clouds
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/polar-stratospheric-clouds](https://mimirwiki.com/hi/wiki/polar-stratospheric-clouds)

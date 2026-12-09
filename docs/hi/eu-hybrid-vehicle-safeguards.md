@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/hi/wiki/eu-hybrid-vehicle-safeguards)
+
 # यूरोपीय संघ हाइब्रिड वाहन सुरक्षा उपाय
 
 > EU हाइब्रिड वाहन सुरक्षा उपाय यूरोपीय संघ के अस्थायी आयात कोटा हैं, जो 1 दिसंबर 2026 से सभी मूल देशों की नई हाइब्रिड (HEV, माइल्ड हाइब्रिड सहित) और प्लग-इन हाइब्रिड (PHEV) यात्री कारों पर लागू होंगे। चीन को 18 जून 2027 तक 191,780 वाहनों का कोटा मिला है (वार्षिक 350,000), और आयोग की जांच पूरी होने तक आवंटित कोटे से अधिक आयात प्रतिबंधित है।
@@ -118,3 +120,6 @@ WTO सुरक्षा नियमों के तहत सभी मू�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरोपीय संघ हाइब्रिड वाहन सुरक्षा उपाय." संस्करण 6764d4e8, 2026-11-27. https://mimirwiki.com/hi/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/hi/wiki/eu-hybrid-vehicle-safeguards)

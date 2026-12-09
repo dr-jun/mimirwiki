@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-cardiac-arrest-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/fr/wiki/korea-cardiac-arrest-survey)
+
 # Enquête sur les arrêts cardiaques soudains en Corée du Sud
 
 > Lancée en 2008 par la KDCA et l’Agence nationale des pompiers, cette enquête nationale suit le devenir des patients victimes d’un arrêt cardiaque extrahospitalier. Les statistiques de 2025, publiées le 3 décembre 2026, font état de 31 764 cas (62,3 pour 100 000 habitants), d’un taux de survie record de 9,5 %, d’un taux de récupération neurologique de 6,4 % et d’un taux de réanimation cardiopulmonaire par un témoin de 33,8 %.
@@ -133,3 +135,6 @@ En 2025, 65,8 % des arrêts sont survenus dans des lieux non publics. Les arrêt
 ## Citer cette page
 
 Mimirwiki. "Enquête sur les arrêts cardiaques soudains en Corée du Sud." Version 98a5c6f9, 2026-12-04. https://mimirwiki.com/fr/wiki/korea-cardiac-arrest-survey
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/korea-cardiac-arrest-survey](https://mimirwiki.com/fr/wiki/korea-cardiac-arrest-survey)

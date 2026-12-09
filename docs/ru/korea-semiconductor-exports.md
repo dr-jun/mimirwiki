@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-semiconductor-exports](https://mimirwiki.com/ru/wiki/korea-semiconductor-exports)
+
 # Экспорт полупроводников Южной Кореи
 
 > Экспорт полупроводников Южной Кореи учитывается по данным таможенного оформления. Таможенная служба публикует промежуточные сводки за первые 10 и 20 дней месяца, а MOTIR выпускает предварительные отчёты за месяц. По данным MOTIR от 1 декабря 2026 года, в ноябре экспорт полупроводников достиг рекордных 62,98 млрд долл. США (+264,9 % год к году), или 51,8 % рекордного месячного экспорта страны в 121,64 млрд долл. США. Совокупный экспорт с начала 2026 года превысил 1,0518 трлн долл. США.
@@ -122,3 +124,6 @@ MOTIR связало резкий рост **экспорта полупрово
 ## Цитировать эту страницу
 
 Mimirwiki. "Экспорт полупроводников Южной Кореи." Версия 1cf30d9a, 2026-12-01. https://mimirwiki.com/ru/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-semiconductor-exports](https://mimirwiki.com/ru/wiki/korea-semiconductor-exports)

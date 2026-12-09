@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-marriage-statistics
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-marriage-statistics](https://mimirwiki.com/wiki/korea-marriage-statistics)
+
 # South Korean Marriage Statistics
 
 > South Korean marriage statistics are official monthly and quarterly vital statistics compiled from legal marriage registrations by the Ministry of Data and Statistics (approval no. 101003). Released on November 25, 2026, provisional data show 16,299 marriages in September 2026 (-11.7% Y/Y, crude marriage rate 3.9 per 1,000) and 57,799 in Q3 2026 (-0.8% Y/Y).
@@ -126,3 +128,6 @@ Monthly and quarterly vital statistics are provisional releases published two mo
 ## Cite this page
 
 Mimirwiki. "South Korean Marriage Statistics." Version 951916eb, 2026-11-30. https://mimirwiki.com/wiki/korea-marriage-statistics
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-marriage-statistics](https://mimirwiki.com/wiki/korea-marriage-statistics)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmo-3
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/molmo-3](https://mimirwiki.com/ja/wiki/molmo-3)
+
 # Molmo 3
 
 > Molmo 3は、アレン人工知能研究所（Ai2）が2026年12月3日にApache 2.0ライセンスで公開した、40億および80億パラメータのオープンな視覚言語モデル群である。点の指定とセグメンテーションに特化したヘッドを備え、画像・動画の汎用的な理解に加え、2D・3Dグラウンディング、実寸スケールの深度と表面法線の推定、動画内の追跡、空間推論に対応する。
@@ -133,3 +135,6 @@ Ai2はMolmo3-4BとMolmo3-8BをApache 2.0ライセンスでHugging Faceに公開�
 ## このページを引用する
 
 Mimirwiki. "Molmo 3." 版 1cd97ec2, 2026-12-04. https://mimirwiki.com/ja/wiki/molmo-3
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/molmo-3](https://mimirwiki.com/ja/wiki/molmo-3)

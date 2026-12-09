@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-potential-growth-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korea-potential-growth-rate](https://mimirwiki.com/ru/wiki/korea-potential-growth-rate)
+
 # Потенциальный рост Южной Кореи
 
 > В тематическом докладе № 2026-33, опубликованном 2 декабря 2026 года, Банк Кореи оценил среднегодовой потенциальный рост Южной Кореи в 2026–2028 годах на уровне около 2,4%, что на 0,1 процентного пункта выше показателя примерно в 2,3% за 2021–2025 годы. В рамках единой методологии центрального банка это стало первым восстановлением с 2000-х годов, обеспеченным скачком совокупной факторной производительности (с 0,8 до 1,3 п.п.) на фоне бума ИИ и полупроводников. Вклад капитала снизился с 1,2 до 0,9 п.п. из-за спада в строительстве, тогда как вклад труда сохранился на уровне 0,3 п.п.
@@ -121,3 +123,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Потенциальный рост Южной Кореи." Версия 2a2d786b, 2026-12-02. https://mimirwiki.com/ru/wiki/korea-potential-growth-rate
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korea-potential-growth-rate](https://mimirwiki.com/ru/wiki/korea-potential-growth-rate)

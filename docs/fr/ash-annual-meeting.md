@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/ash-annual-meeting](https://mimirwiki.com/fr/wiki/ash-annual-meeting)
+
 # Congrès annuel de l’ASH
 
 > Le congrès annuel de l’ASH est le principal congrès mondial consacré à l’hématologie classique et aux hémopathies malignes. L’ASH examine généralement plus de 8 000 résumés et en retient plus de 5 000 pour des communications orales ou des affiches scientifiques. La 68e édition est prévue du 12 au 15 décembre 2026 à La Nouvelle-Orléans et en ligne. Les résumés ordinaires ont été mis en ligne le 4 novembre 2026. La publication des résumés de dernière minute est prévue le 7 décembre 2026 à 9 h, heure de l’Est. Les résumés du congrès présentent des résultats préliminaires par rapport aux articles scientifiques intégraux évalués par des pairs.
@@ -129,3 +131,6 @@ Non. Les communications de l’ASH présentent des résultats d’études sur de
 ## Citer cette page
 
 Mimirwiki. "Congrès annuel de l’ASH." Version f93179b4, 2026-12-06. https://mimirwiki.com/fr/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/ash-annual-meeting](https://mimirwiki.com/fr/wiki/ash-annual-meeting)

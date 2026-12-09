@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/greg-abel
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/greg-abel](https://mimirwiki.com/ja/wiki/greg-abel)
+
 # グレッグ・アベル
 
 > グレッグ・アベル（グレゴリー・E・アベル）は、2026年1月1日にウォーレン・E・バフェットの後任としてバークシャー・ハサウェイのCEOに就任した。2018年から同社の取締役を務め、バークシャー・ハサウェイ・エナジーのCEOも歴任した。2026年9月に移行が完了した体制では、アベルが事業運営と主要な資本配分を統括し、ハワード・G・バフェットが非業務執行の取締役会会長を務める。
@@ -134,3 +136,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "グレッグ・アベル." 版 8f143e42, 2026-12-03. https://mimirwiki.com/ja/wiki/greg-abel
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/greg-abel](https://mimirwiki.com/ja/wiki/greg-abel)

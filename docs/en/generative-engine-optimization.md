@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/generative-engine-optimization
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/generative-engine-optimization](https://mimirwiki.com/wiki/generative-engine-optimization)
+
 # Generative Engine Optimization
 
 > Generative Engine Optimization (GEO) is a set of content and structural methods aimed at increasing the visibility and citation of web sources in answers produced by AI search systems. Coined in November 2023 by Aggarwal et al. with the GEO-bench benchmark, GEO addresses multistage retrieval and generation pipelines, where measured effects depend on retrieval status and domain.
@@ -189,3 +191,6 @@ robots.txt sets automated crawler access rules, and Google requires allowing cra
 ## Cite this page
 
 Mimirwiki. "Generative Engine Optimization." Version eb2c50d0, 2026-11-25. https://mimirwiki.com/wiki/generative-engine-optimization
+---
+
+Canonical page: [https://mimirwiki.com/wiki/generative-engine-optimization](https://mimirwiki.com/wiki/generative-engine-optimization)

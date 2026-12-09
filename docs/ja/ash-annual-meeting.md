@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/ash-annual-meeting](https://mimirwiki.com/ja/wiki/ash-annual-meeting)
+
 # 米国血液学会年次総会（ASH Annual Meeting）
 
 > 米国血液学会年次総会は、非悪性および悪性の血液疾患を扱う世界有数の年次学会で、例年8,000件を超える抄録を審査し、口頭・ポスター発表に5,000件超を採択する。第68回は2026年12月12日から15日まで、ニューオーリンズとオンラインで開催予定。通常抄録は11月4日に公開され、レイトブレイキング抄録は12月7日午前9時（米国東部時間）にオンライン公開予定。学会抄録に示される知見は、査読付き原著論文と比べて予備的な段階にある。
@@ -129,3 +131,6 @@ ECOG-ACRINやPrECOGなどの共同研究組織や、Blood Cancer Unitedも、202
 ## このページを引用する
 
 Mimirwiki. "米国血液学会年次総会（ASH Annual Meeting）." 版 e027a109, 2026-12-06. https://mimirwiki.com/ja/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/ash-annual-meeting](https://mimirwiki.com/ja/wiki/ash-annual-meeting)

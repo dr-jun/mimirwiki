@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/xiaomi-18-series
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/xiaomi-18-series](https://mimirwiki.com/ar/wiki/xiaomi-18-series)
+
 # سلسلة شاومي 18
 
 > قدّمت شاومي سلسلة هواتفها الرائدة شاومي 18 في أواخر عام 2026. وكشفت بالتعاون مع لايكا عن طرازي شاومي 18 برو و18 برو ماكس في 17 نوفمبر 2026، وطُرحا للبيع في اليابان في 27 نوفمبر وفي أسواق أوروبية منها فرنسا. ويضم طرازا برو منصة Snapdragon 8 Elite Gen 6 بدقة تصنيع 2 نانومتر، وكاميرتين بعدسات لايكا Summilux بدقة 200 ميغابكسل لكل منهما، وشاشة خلفية قياسها 2.7 بوصة. وأُعلن عن شاومي 18 القياسي في 3 ديسمبر 2026 للسوق الصينية أولًا، ولم يتأكد بعد سعر البيع بالتجزئة أو مدى توافره عالميًا.
@@ -126,3 +128,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "سلسلة شاومي 18." الإصدار 76cc3f9d, 2026-12-06. https://mimirwiki.com/ar/wiki/xiaomi-18-series
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/xiaomi-18-series](https://mimirwiki.com/ar/wiki/xiaomi-18-series)

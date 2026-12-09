@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/ebola-disease](https://mimirwiki.com/zh/wiki/ebola-disease)
+
 # 埃博拉病毒病
 
 > 埃博拉病毒病是一种严重的丝状病毒感染性疾病，平均病死率接近50%。截至2026-11-17，刚果民主共和国正在进行的2026年布迪布焦病毒疫情已确诊11,613例，死亡5,678例（病死率48.9%）。据美国疾病控制与预防中心（CDC）数据（经Contagion Live报道），所有受影响国家合计确诊11,645例，死亡5,683例。目前尚无针对布迪布焦病毒的获批疫苗或特效治疗方法。
@@ -117,3 +119,6 @@ WHO和无国界医生组织（MSF）报告称，2026年布迪布焦病毒病疫�
 ## 引用本页
 
 Mimirwiki. "埃博拉病毒病." 版本 0d429a8e, 2026-11-26. https://mimirwiki.com/zh/wiki/ebola-disease
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/ebola-disease](https://mimirwiki.com/zh/wiki/ebola-disease)

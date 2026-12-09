@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/grok](https://mimirwiki.com/zh/wiki/grok)
+
 # Grok
 
 > Grok 由 xAI（SpaceX Super Intelligence LLC）开发，从采用 Apache 2.0 许可的 3140 亿参数开源权重混合专家模型 Grok-1 以及 Grok-2（2024 年）演进至 2026 年底的旗舰模型 Grok 4.7（`grok-4.7`）。Grok 4.7 具备 500,000 个 token 的上下文窗口、2026 年 5 月的知识截止日期和可配置的加密推理功能，API 定价为每百万输入 token 2.00 美元、每百万输出 token 6.00 美元。2026 年 10 月 12 日，xAI 推出 The X Subscription（每月 $0 Free、$8 Plus、$30 Premium、$100 Super 和 $200 Ultra），将 Grok、Grok Bot、Cursor 编程智能体和 X Premium 整合至单一的每周共享 AI 用量池中。
@@ -165,3 +167,6 @@ xAI API 按模型对每秒请求数（RPS，按 RPM / 48 计算，最低为 2）
 ## 引用本页
 
 Mimirwiki. "Grok." 版本 69915632, 2026-11-23. https://mimirwiki.com/zh/wiki/grok
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/grok](https://mimirwiki.com/zh/wiki/grok)

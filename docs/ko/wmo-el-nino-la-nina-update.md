@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ko/wiki/wmo-el-nino-la-nina-update)
+
 # 세계기상기구 엘니뇨·라니냐 전망
 
 > 세계기상기구 엘니뇨·라니냐 전망은 WMO 글로벌 계절 예측 센터의 모형을 취합해 겹치는 3개월 구간별 ENSO(엘니뇨·남방진동) 확률을 공표하는 국제 전망서이다. 2026년 12월 3일 공개된 11월호는 이번 엘니뇨를 1950년 현대 관측 이래 가장 강력한 사례로 평가하며, 2027년 3월까지 지속될 확률을 거의 100%, 2~4월 90%, 3~5월 80%로 제시했다.
@@ -126,3 +128,6 @@ WMO 전망은 전 세계 글로벌 계절 예측 센터의 모형을 종합한 �
 ## 이 문서 인용하기
 
 Mimirwiki. "세계기상기구 엘니뇨·라니냐 전망." 버전 ba5194c8, 2026-12-08. https://mimirwiki.com/ko/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ko/wiki/wmo-el-nino-la-nina-update)

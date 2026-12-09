@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/it/wiki/canada-ai-compute-access-fund)
+
 # Fondo di accesso al calcolo per l'IA
 
 > Il Fondo di accesso al calcolo per l'IA del Canada è un programma federale gestito da Innovation, Science and Economic Development Canada che sovvenziona i costi di cloud computing delle piccole e medie imprese canadesi che sviluppano prodotti basati sull'IA. Ampliato di 700 milioni di C$ fino a 1 miliardo di C$ il 26 novembre 2026, copre fino all'80% dei costi di calcolo idonei con fornitori canadesi sovrani e fino al 50% con altri fornitori con sede in Canada.
@@ -116,3 +118,6 @@ Il primo bando settoriale riguarda la salute e le scienze della vita, con dichia
 ## Cita questa pagina
 
 Mimirwiki. "Fondo di accesso al calcolo per l'IA." Versione 984c6cad, 2026-11-28. https://mimirwiki.com/it/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/it/wiki/canada-ai-compute-access-fund)

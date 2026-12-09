@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/3d-nand-flash
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/3d-nand-flash](https://mimirwiki.com/pt/wiki/3d-nand-flash)
+
 # Memória flash NAND 3D
 
 > A memória flash NAND 3D é uma tecnologia não volátil que empilha células verticalmente para aumentar a densidade de armazenamento por unidade de área. Os SSDs cliente QLC de 321 camadas da SK hynix (1 TB e 2 TB) são produtos comerciais. O programa preliminar da ISSCC 2027 lista trabalhos de pesquisa sobre NAND de 375 camadas da SK hynix, de 5XX camadas da Samsung e PLC de 240 camadas da Solidigm.
@@ -122,3 +124,6 @@ O cache SLC configura temporariamente uma parte da memória NAND flash de vário
 ## Citar esta página
 
 Mimirwiki. "Memória flash NAND 3D." Versão 4f145b7b, 2026-11-30. https://mimirwiki.com/pt/wiki/3d-nand-flash
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/3d-nand-flash](https://mimirwiki.com/pt/wiki/3d-nand-flash)

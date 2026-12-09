@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/korean-bioindustry-survey](https://mimirwiki.com/ru/wiki/korean-bioindustry-survey)
+
 # Обследование биоиндустрии Республики Корея
 
 > Обследование биоиндустрии Республики Корея - ежегодная национальная статистика, которую курирует министерство промышленности страны и Корейская организация биотехнологической индустрии, охватывающая восемь секторов биоиндустрии. Обследование 2026 года, опубликованное 26 ноября 2026 года, объединяет итоги работы за 2025 год 1 343 компаний. Производство составило 26,8236 трлн вон (+14,2%), экспорт - 16,9556 трлн вон (+21,4%), а инвестиции в биосектор сократились на 12,7%.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Обследование биоиндустрии Республики Корея." Версия 0a90a701, 2026-11-27. https://mimirwiki.com/ru/wiki/korean-bioindustry-survey
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/korean-bioindustry-survey](https://mimirwiki.com/ru/wiki/korean-bioindustry-survey)

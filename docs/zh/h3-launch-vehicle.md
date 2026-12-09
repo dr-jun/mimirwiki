@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/h3-launch-vehicle](https://mimirwiki.com/zh/wiki/h3-launch-vehicle)
+
 # H3运载火箭
 
 > H3运载火箭是日本两级液体燃料旗舰轨道运载火箭，由JAXA与三菱重工（MHI）联合研制，用以接替H-IIA和H-IIB。2026年11月20日，JAXA与MHI达成协议，自第11次发射（原定2027年1月11日）起，将配备LE-9 Type 1A发动机的H3-22火箭的法定发射运营方职责移交给MHI。
@@ -123,3 +125,6 @@ MHI原定将H3第11次发射（H3-F11）安排在2027年1月11日08:00至10:00�
 ## 引用本页
 
 Mimirwiki. "H3运载火箭." 版本 3df3d2f2, 2026-11-27. https://mimirwiki.com/zh/wiki/h3-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/h3-launch-vehicle](https://mimirwiki.com/zh/wiki/h3-launch-vehicle)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/qcd-instanton](https://mimirwiki.com/es/wiki/qcd-instanton)
+
 # Instantón de QCD
 
 > Un instantón de QCD representa una transición cuántica por efecto túnel entre configuraciones topológicamente distintas del vacío de la interacción fuerte, predicha por el Modelo Estándar. La transición invierte la quiralidad de los quarks sin generar materia neta. En una prepublicación del 17 de noviembre de 2026, revisada el 1 de diciembre de 2026 (arXiv:2611.22092), la colaboración ATLAS del CERN presentó la primera búsqueda en el LHC, basada en 1,6 nb^-1 de datos de colisiones protón-protón a 13 TeV y baja luminosidad. El exceso de sucesos isotrópicos alcanzó una significación de 3,5 sigma y sigue siendo un indicio sin confirmar.
@@ -121,3 +123,6 @@ Una luminosidad instantánea baja minimiza la superposición de colisiones simul
 ## Citar esta página
 
 Mimirwiki. "Instantón de QCD." Versión a10eeda6, 2026-12-08. https://mimirwiki.com/es/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/qcd-instanton](https://mimirwiki.com/es/wiki/qcd-instanton)

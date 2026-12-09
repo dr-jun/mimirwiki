@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-stock-market-stabilization-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/wiki/korea-stock-market-stabilization-fund)
+
 # South Korean Stock Market Stabilization Fund
 
 > Structured as a capital-call fund governed by an independent Investment Management Committee, the KRW 10.76 trillion fund was pledged in 2020 and prepared for reactivation in 2022 without executing equity purchases. Following heightened market volatility, the committee approved a capital call on November 29, 2026, prompting contributing institutions to begin cash pay-in on November 30 while agreeing with the Financial Services Commission to expand the fund's size.
@@ -117,3 +119,6 @@ According to the FSC, investment matters for the Stock Market Stabilization Fund
 ## Cite this page
 
 Mimirwiki. "South Korean Stock Market Stabilization Fund." Version af9eb167, 2026-11-30. https://mimirwiki.com/wiki/korea-stock-market-stabilization-fund
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/wiki/korea-stock-market-stabilization-fund)

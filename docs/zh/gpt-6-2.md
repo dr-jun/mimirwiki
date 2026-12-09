@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/gpt-6-2
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/gpt-6-2](https://mimirwiki.com/zh/wiki/gpt-6-2)
+
 # GPT-6.2
 
 > GPT-6.2 是 OpenAI 于 2026 年 11 月 17 日面向 ChatGPT Work、Codex 和 OpenAI API 发布的一对大语言模型，包括 GPT-6.2 Astra 和 GPT-6.2 Sol。两款模型均接受文本和图像输入，生成包含强制推理 token 的文本输出，并支持 1,050,000 个 token 的上下文窗口及最高 128,000 个输出 token。截至 2026-11-23，每百万 token 的标准 API 定价为 GPT-6.2 Astra 输入 8.00 美元、输出 40.00 美元，GPT-6.2 Sol 输入 2.00 美元、输出 10.00 美元。
@@ -183,3 +185,6 @@ GPT-6.2 是 OpenAI 于 2026 年 11 月 17 日发布的语言模型版本，包�
 ## 引用本页
 
 Mimirwiki. "GPT-6.2." 版本 6f1cbcf9, 2026-11-23. https://mimirwiki.com/zh/wiki/gpt-6-2
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/gpt-6-2](https://mimirwiki.com/zh/wiki/gpt-6-2)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/fr/wiki/canada-ai-compute-access-fund)
+
 # Fonds d'accès au calcul pour l'IA (AI Compute Access Fund)
 
 > Le Fonds d'accès au calcul pour l'IA est un programme fédéral administré par ISDE qui subventionne les coûts d'informatique en nuage des PME canadiennes qui développent des produits d'IA. Élargi de 700 millions de dollars canadiens pour atteindre 1 milliard de dollars canadiens le 26 novembre 2026, il couvre jusqu'à 80 % des coûts de calcul admissibles auprès de fournisseurs canadiens souverains et jusqu'à 50 % auprès d'autres fournisseurs basés au Canada.
@@ -116,3 +118,6 @@ Le premier appel sectoriel porte sur la santé et les sciences de la vie. Les d�
 ## Citer cette page
 
 Mimirwiki. "Fonds d'accès au calcul pour l'IA (AI Compute Access Fund)." Version 525ab5cd, 2026-11-28. https://mimirwiki.com/fr/wiki/canada-ai-compute-access-fund
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/canada-ai-compute-access-fund](https://mimirwiki.com/fr/wiki/canada-ai-compute-access-fund)

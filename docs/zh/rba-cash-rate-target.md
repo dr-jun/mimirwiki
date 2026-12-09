@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rba-cash-rate-target
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/rba-cash-rate-target](https://mimirwiki.com/zh/wiki/rba-cash-rate-target)
+
 # 澳大利亚储备银行现金利率目标
 
 > 现金利率目标是澳大利亚的主要货币政策工具，由澳大利亚储备银行货币政策委员会每年议定八次，旨在将消费者价格通胀率维持在2%至3%，并支持充分就业。2026年12月8日，委员会一致决定将目标维持在4.85%，理由是通胀压力广泛存在，燃料价格和国内成本带来通胀上行风险。
@@ -123,3 +125,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "澳大利亚储备银行现金利率目标." 版本 1924c1c8, 2026-12-08. https://mimirwiki.com/zh/wiki/rba-cash-rate-target
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/rba-cash-rate-target](https://mimirwiki.com/zh/wiki/rba-cash-rate-target)

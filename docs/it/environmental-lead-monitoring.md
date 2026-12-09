@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/environmental-lead-monitoring](https://mimirwiki.com/it/wiki/environmental-lead-monitoring)
+
 # Monitoraggio ambientale del piombo
 
 > Il monitoraggio ambientale del piombo misura le concentrazioni di piombo in aria, suolo, polvere e acqua mediante monitor continui e campioni di laboratorio, per tracciare la contaminazione esterna e orientare le azioni di sanità pubblica. Negli Stati Uniti, lo standard EPA per l'aria prevede un limite di 0,15 microgrammi per metro cubo come media su 3 mesi, mentre i Centers for Disease Control and Prevention (CDC) utilizzano un valore di riferimento per il piombo nel sangue (BLRV) di 3,5 microgrammi per decilitro per i test clinici individuali.
@@ -123,3 +125,6 @@ Il 26 novembre 2026 l'EPA ha riportato l'assenza di rilevamenti di piombo aerodi
 ## Cita questa pagina
 
 Mimirwiki. "Monitoraggio ambientale del piombo." Versione 7a240568, 2026-11-26. https://mimirwiki.com/it/wiki/environmental-lead-monitoring
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/environmental-lead-monitoring](https://mimirwiki.com/it/wiki/environmental-lead-monitoring)

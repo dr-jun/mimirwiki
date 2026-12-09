@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/windows-insider-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/windows-insider-program](https://mimirwiki.com/ar/wiki/windows-insider-program)
+
 # برنامج Windows Insider
 
 > يوزّع برنامج Windows Insider إصدارات Windows 11 التجريبية عبر تطبيق الإعدادات من خلال قنوات مثل Beta وExperimental وRelease Preview وExperimental (Future Platforms). ويتتبّع Flight Hub على Microsoft Learn هذه الإصدارات. غالبًا ما تُتاح الميزات تدريجيًا باستخدام آلية الطرح المتحكّم فيه، وقد تتغير أو تُزال قبل الطرح العام. وفي 4 ديسمبر 2026، طرحت Microsoft خمسة إصدارات تجريبية ضمن مسارات 26H2 و26H1 والمنصات المستقبلية، شملت معاينة للمطورين لتقنية RDMA عبر USB4.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "برنامج Windows Insider." الإصدار 33ac097d, 2026-12-06. https://mimirwiki.com/ar/wiki/windows-insider-program
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/windows-insider-program](https://mimirwiki.com/ar/wiki/windows-insider-program)

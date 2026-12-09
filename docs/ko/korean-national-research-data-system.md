@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korean-national-research-data-system](https://mimirwiki.com/ko/wiki/korean-national-research-data-system)
+
 # 국가연구데이터 관리·활용 제도 (South Korea's National Research Data System)
 
 > 국가연구데이터 관리·활용 제도는 2027년 6월 10일 시행되는 국가연구데이터법에 근거한 국가 R&D 데이터 전주기 관리 체계이다. 2026년 11월 25~26일 의결된 기본방향에 따라 2027년 6월 이후 신규 착수 과제는 신청·협약 시 데이터관리계획(DMP)을 제출하고 최종평가 전 검증용·지정 대형장비 데이터셋을 등록해야 한다.
@@ -127,3 +129,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "국가연구데이터 관리·활용 제도 (South Korea's National Research Data System)." 버전 247e3938, 2026-11-27. https://mimirwiki.com/ko/wiki/korean-national-research-data-system
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korean-national-research-data-system](https://mimirwiki.com/ko/wiki/korean-national-research-data-system)

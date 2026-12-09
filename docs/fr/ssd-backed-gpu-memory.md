@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/fr/wiki/ssd-backed-gpu-memory)
+
 # Extension de mémoire GPU adossée à des SSD
 
 > L'extension de mémoire GPU adossée à des SSD élargit la mémoire GPU effective au-delà de la HBM en permettant aux GPU d'accéder à des données à granularité fine stockées sur des SSD NVMe haute vitesse. Fin novembre 2026, Kioxia et NVIDIA ont présenté une preuve de concept utilisant un rack NVIDIA GB200 NVL72, 144 SSD Kioxia XD8 de 7,68 To (environ 1,1 Po de capacité SSD brute) et le logiciel NVIDIA SCADA, visant 2 000 milliards de vecteurs.
@@ -121,3 +123,6 @@ Non. Au 28 novembre 2026, Kioxia et NVIDIA présentent ce projet comme une démo
 ## Citer cette page
 
 Mimirwiki. "Extension de mémoire GPU adossée à des SSD." Version d9bce3af, 2026-11-28. https://mimirwiki.com/fr/wiki/ssd-backed-gpu-memory
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/fr/wiki/ssd-backed-gpu-memory)

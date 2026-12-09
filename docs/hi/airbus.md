@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/airbus
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/airbus](https://mimirwiki.com/hi/wiki/airbus)
+
 # एयरबस
 
 > एयरबस एसई एक यूरोपीय एयरोस्पेस कंपनी है, जिसका मुख्यालय फ्रांस के तुलूज़ में है। इसके तीन प्रभाग वाणिज्यिक विमान, हेलीकॉप्टर और रक्षा एवं अंतरिक्ष हैं। 30 सितंबर 2026 तक, वर्ष के पहले नौ महीनों में कंपनी ने 547 वाणिज्यिक विमान सौंपे और 1,105 शुद्ध ऑर्डर दर्ज किए। उसके पास 9,310 विमानों के लंबित ऑर्डर थे और पूरे 2026 के लिए लगभग 870 वाणिज्यिक विमान सौंपने का लक्ष्य कायम था।
@@ -126,3 +128,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "एयरबस." संस्करण f92a26c3, 2026-12-03. https://mimirwiki.com/hi/wiki/airbus
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/airbus](https://mimirwiki.com/hi/wiki/airbus)

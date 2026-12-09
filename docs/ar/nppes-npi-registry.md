@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/nppes-npi-registry
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/nppes-npi-registry](https://mimirwiki.com/ar/wiki/nppes-npi-registry)
+
 # NPPES والمعرّف الوطني لمقدم الرعاية الصحية (NPI)
 
 > NPPES هو نظام مراكز خدمات ميديكير وميديكيد الأمريكية (CMS) الذي يُصدر المعرّفات الوطنية لمقدمي الرعاية الصحية (NPI)، وهي معرّفات معيارية من 10 أرقام بموجب HIPAA. تُبحث بياناته العامة في سجل NPI، وتُستعلم عبر واجهة برمجية للقراءة فقط، وتُنزَّل في ملفات شهرية وأسبوعية. ولا يؤكد رقم NPI أن مقدم الرعاية مرخّص له أو معتمد.
@@ -191,3 +193,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "NPPES والمعرّف الوطني لمقدم الرعاية الصحية (NPI)." الإصدار 00b05515, 2026-11-24. https://mimirwiki.com/ar/wiki/nppes-npi-registry
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/nppes-npi-registry](https://mimirwiki.com/ar/wiki/nppes-npi-registry)

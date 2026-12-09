@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/cloudflare](https://mimirwiki.com/ru/wiki/cloudflare)
+
 # Cloudflare
 
 > Cloudflare, Inc. – технологическая компания из Сан-Франциско, акции которой торгуются на Нью-Йоркской фондовой бирже под тикером NET. Её глобальная сеть предоставляет CDN, DNS, защиту от DDoS-атак, межсетевой экран для веб-приложений, сервисы Zero Trust и бессерверные сервисы для разработчиков, в том числе Workers и R2. В отчёте по форме 10-K за 2025 финансовый год указаны выручка в 2 167,9 млн долларов США и 5 156 сотрудников с полной занятостью.
@@ -244,3 +246,6 @@ Cloudflare объявила о ряде средств, с помощью кот
 ## Цитировать эту страницу
 
 Mimirwiki. "Cloudflare." Версия 501a0e2a, 2026-11-21. https://mimirwiki.com/ru/wiki/cloudflare
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/cloudflare](https://mimirwiki.com/ru/wiki/cloudflare)

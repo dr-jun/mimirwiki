@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-nonitemizer-charitable-deduction
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ru/wiki/us-nonitemizer-charitable-deduction)
+
 # Налоговый вычет в США на благотворительность при стандартном вычете
 
 > Принятая 4 июля 2025 года в рамках Публичного закона 119-21 (раздел 70424, Working Families Tax Cuts) и действующая с 2026 налогового года (декларации подаются в 2027 году), эта норма позволяет налогоплательщикам со стандартным вычетом списывать до 1 000 долларов в виде допустимых денежных пожертвований (2 000 долларов для супругов при совместной подаче декларации). Неденежные пожертвования не учитываются, а 26 U.S.C. section 170(p) исключает взносы в организации поддержки по разделу 509(a)(3) и в фонды, управляемые донорами (DAF). В напоминании от 10 ноября 2026 года (IR-2026-135) IRS призвала хранить подтверждающие документы за 2026 год.
@@ -121,3 +123,6 @@ IRS советует сохранять квитанции, погашенные
 ## Цитировать эту страницу
 
 Mimirwiki. "Налоговый вычет в США на благотворительность при стандартном вычете." Версия e5fa26bb, 2026-12-02. https://mimirwiki.com/ru/wiki/us-nonitemizer-charitable-deduction
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/us-nonitemizer-charitable-deduction](https://mimirwiki.com/ru/wiki/us-nonitemizer-charitable-deduction)

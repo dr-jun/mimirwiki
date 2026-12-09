@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cygnus-xl
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/cygnus-xl](https://mimirwiki.com/pt/wiki/cygnus-xl)
+
 # Cygnus XL
 
 > A Cygnus XL é a versão maior da nave de carga não tripulada da Northrop Grumman, movida a energia solar e usada para reabastecer a Estação Espacial Internacional sob contrato com a NASA. Em seu terceiro voo, na missão Northrop Grumman CRS-25, a nave batizada em homenagem ao astronauta Jim Lovell decolou em 29 de novembro de 2026 a bordo de um Falcon 9 da SpaceX com cerca de 11 mil libras de experimentos científicos e suprimentos para a tripulação.
@@ -126,3 +128,6 @@ A Cygnus XL transporta cerca de 11 mil libras de suprimentos para a tripulação
 ## Citar esta página
 
 Mimirwiki. "Cygnus XL." Versão e6276598, 2026-11-30. https://mimirwiki.com/pt/wiki/cygnus-xl
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/cygnus-xl](https://mimirwiki.com/pt/wiki/cygnus-xl)

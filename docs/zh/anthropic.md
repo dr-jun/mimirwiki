@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/anthropic
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/anthropic](https://mimirwiki.com/zh/wiki/anthropic)
+
 # Anthropic
 
 > Anthropic, PBC 是一家在特拉华州注册的公益公司（纳斯达克：ANT），依据其《负责任扩展政策》开发 Claude 系列人工智能模型。2026年11月完成首次公开募股并将预训练推迟六周后，Anthropic 与 AWS 于12月2日宣布，可通过 AWS AI Factories 在客户数据中心本地运行 Claude 推理。12月4日，首席科学官贾里德·卡普兰公布了 Anthropic 的预训练损失趋势，并提议综合使用损失指标、能力基准和独立评估来调节前沿人工智能的研发节奏。
@@ -179,3 +181,6 @@ Anthropic 于2026年11月18日将发行价定为每股83.00美元，11月19日�
 ## 引用本页
 
 Mimirwiki. "Anthropic." 版本 b183e138, 2026-12-05. https://mimirwiki.com/zh/wiki/anthropic
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/anthropic](https://mimirwiki.com/zh/wiki/anthropic)

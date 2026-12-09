@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare-workers](https://mimirwiki.com/ko/wiki/cloudflare-workers)
+
 # Cloudflare Workers
 
 > Cloudflare Workers는 Cloudflare가 운영하는 서버리스(serverless) 컴퓨팅 플랫폼으로, V8 아이솔레이트(isolate)와 workerd 런타임을 사용해 전 세계 네트워크에서 JavaScript, TypeScript, Python, Rust, WebAssembly 코드를 실행한다. 2017년에 발표되었으며 웹 표준 API, Node.js 호환성, 스토리지 바인딩을 지원한다. 2026-11-23 기준 Workers Free 요금제와 월 최소 5달러의 Workers Paid 요금제로 제공된다.
@@ -235,3 +237,6 @@ workerd(발음: 워커디)는 Cloudflare Workers를 구동하는 코드에 기�
 ## 이 문서 인용하기
 
 Mimirwiki. "Cloudflare Workers." 버전 993b8c81, 2026-11-25. https://mimirwiki.com/ko/wiki/cloudflare-workers
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare-workers](https://mimirwiki.com/ko/wiki/cloudflare-workers)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/playstation-plus](https://mimirwiki.com/ja/wiki/playstation-plus)
+
 # PlayStation Plus
 
 > PlayStation Plusは、ソニーの3段階のゲームサブスクリプション（Essential、Extra、Premium）です。2026年12月の月替わりゲームは全プラン共通で、Tony Hawk's Pro Skater 3+4、Dragon Ball Xenoverse 2、Amnesia: The Bunkerであり、2026年12月1日から2027年1月4日まで受け取れます。11月の月替わりゲームは2026年11月30日まで引き続き受け取れます。
@@ -113,3 +115,6 @@ PlayStation Plusには、Essential（オンラインマルチプレイ、月替�
 ## このページを引用する
 
 Mimirwiki. "PlayStation Plus." 版 5d9d5f35, 2026-11-25. https://mimirwiki.com/ja/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/playstation-plus](https://mimirwiki.com/ja/wiki/playstation-plus)

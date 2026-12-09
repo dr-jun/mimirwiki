@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-fda-food-recall-classification
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification)
+
 # تصنيف عمليات استدعاء الأغذية لدى إدارة الغذاء والدواء الأمريكية
 
 > بموجب الباب 21 من مدونة اللوائح الفيدرالية، الجزء 7، القسم الفرعي C، تصنّف إدارة الغذاء والدواء الأمريكية استدعاءات الأغذية وغيرها من المنتجات الخاضعة لرقابتها ضمن ثلاث فئات: الأولى عند وجود احتمال معقول لضرر صحي جسيم أو الوفاة، والثانية عند احتمال حدوث ضرر مؤقت أو قابل للعكس طبياً، أو عند وجود احتمال بعيد لضرر جسيم، والثالثة عندما يكون حدوث ضرر صحي غير مرجح.
@@ -132,3 +134,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "تصنيف عمليات استدعاء الأغذية لدى إدارة الغذاء والدواء الأمريكية." الإصدار 09b70d96, 2026-12-07. https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification](https://mimirwiki.com/ar/wiki/us-fda-food-recall-classification)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/social-security-full-retirement-age](https://mimirwiki.com/ru/wiki/social-security-full-retirement-age)
+
 # Полный пенсионный возраст по социальному обеспечению (Social Security Full Retirement Age)
 
 > Согласно федеральному законодательству о социальном обеспечении (42 U.S.C. §416 и 20 CFR §404.409), полный пенсионный возраст постепенно повысился с 65 лет для людей, родившихся до 1938 года, до 67 лет для родившихся в 1960 году или позже. Оформление пособия уже в 62 года постоянно уменьшает ежемесячную выплату, а отсрочка после FRA увеличивает её до 70 лет. 20 ноября 2026 года был подписан Закон о ясности возраста назначения пособий (Claiming Age Clarity Act, H.R. 5284), который обязывает Администрацию социального обеспечения (SSA) заменить в материалах ведомства термин «полный пенсионный возраст» на «стандартный возраст ежемесячного пособия» без изменения установленных законом возрастов выплат.
@@ -119,3 +121,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Полный пенсионный возраст по социальному обеспечению (Social Security Full Retirement Age)." Версия 82ba6829, 2026-11-29. https://mimirwiki.com/ru/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/social-security-full-retirement-age](https://mimirwiki.com/ru/wiki/social-security-full-retirement-age)

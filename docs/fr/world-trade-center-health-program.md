@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/world-trade-center-health-program](https://mimirwiki.com/fr/wiki/world-trade-center-health-program)
+
 # Programme de santé du World Trade Center
 
 > Le programme de santé du World Trade Center est un programme fédéral américain créé par le titre I de la loi James Zadroga de 2010 sur la santé et l’indemnisation liées aux attentats du 11 septembre et régi par la partie 88 du titre 42 du Code des règlements fédéraux (42 CFR). Administré au sein du département de la Santé et des Services sociaux (HHS) par les Centres pour le contrôle et la prévention des maladies (CDC), il assure le suivi médical et le traitement des affections inscrites sur la liste des affections liées au WTC. Le 4 décembre 2026, l’administrateur du programme a publié au Federal Register un avis rejetant, faute de preuves suffisantes, 14 demandes d’ajout de maladies auto-immunes.
@@ -125,3 +127,6 @@ Non. En vertu des articles 88.9 à 88.11 du titre 42 du CFR, un survivant admiss
 ## Citer cette page
 
 Mimirwiki. "Programme de santé du World Trade Center." Version a3c70f94, 2026-12-05. https://mimirwiki.com/fr/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/world-trade-center-health-program](https://mimirwiki.com/fr/wiki/world-trade-center-health-program)

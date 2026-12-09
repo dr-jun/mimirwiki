@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/samsung-electronics-dividends](https://mimirwiki.com/ar/wiki/samsung-electronics-dividends)
+
 # توزيعات أرباح سامسونج إلكترونيكس
 
 > توزيعات أرباح سامسونج إلكترونيكس هي دفعات نقدية فصلية وخاصة تُوزَّع على المساهمين العاديين والممتازين بموجب سياسة عوائد المساهمين للفترة 2024 إلى 2026. وبالنسبة للربع الثالث من عام 2026، قرر مجلس الإدارة في 29 أكتوبر 2026 دفع 4,601 وون للسهم في 27 نوفمبر 2026 للمساهمين المسجلين حتى 30 سبتمبر 2026.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "توزيعات أرباح سامسونج إلكترونيكس." الإصدار 99dae1b0, 2026-11-28. https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/samsung-electronics-dividends](https://mimirwiki.com/ar/wiki/samsung-electronics-dividends)

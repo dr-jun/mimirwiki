@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-multiannual-financial-framework-2028-2034
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/de/wiki/eu-multiannual-financial-framework-2028-2034)
+
 # Mehrjähriger Finanzrahmen der EU 2028–2034
 
 > Die Europäische Kommission schlug den MFR 2028–2034 am 16. Juli 2025 als Nachfolger des langfristigen Haushalts 2021–2027 vor (COM(2025) 571 final). Die Mitgliedstaaten müssen ihn im Rat einstimmig verabschieden, und das Europäische Parlament muss zustimmen. Nach der außerordentlichen Tagung des Europäischen Rates am 26. und 27. November 2026 berichtete Kommissionspräsidentin Ursula von der Leyen von Fortschritten bei den neuen Eigenmitteln und breiter Unterstützung für eine Digitalsteuer. Bis zu einer endgültigen Einigung sei noch erhebliche Arbeit erforderlich.
@@ -117,3 +119,6 @@ Der Europäische Rechnungshof prüfte den Vorschlag COM(2025) 571 final auf Ersu
 ## Diese Seite zitieren
 
 Mimirwiki. "Mehrjähriger Finanzrahmen der EU 2028–2034." Version a5cd1230, 2026-11-29. https://mimirwiki.com/de/wiki/eu-multiannual-financial-framework-2028-2034
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/eu-multiannual-financial-framework-2028-2034](https://mimirwiki.com/de/wiki/eu-multiannual-financial-framework-2028-2034)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ll-bean](https://mimirwiki.com/de/wiki/ll-bean)
+
 # L.L.Bean
 
 > L.L.Bean ist ein US-amerikanischer Händler für Outdoorbekleidung, Schuhe und Ausrüstung, den Leon Leonwood Bean 1912 in Freeport (Maine) gründete. Das für Bean Boots und Tragetaschen aus Canvas bekannte Unternehmen trat 1992 in den japanischen Markt ein. Ende November 2026 kündigte die japanische Niederlassung an, ihren Betrieb bis Ende Februar 2027 einzustellen. Alle 15 selbst betriebenen Filialen werden schrittweise geschlossen. Auch die eigenen Online-Vertriebskanäle werden eingestellt.
@@ -124,3 +126,6 @@ Laut den FAQ der japanischen Niederlassung können Kunden in Japan derzeit keine
 ## Diese Seite zitieren
 
 Mimirwiki. "L.L.Bean." Version 6858051b, 2026-12-04. https://mimirwiki.com/de/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ll-bean](https://mimirwiki.com/de/wiki/ll-bean)

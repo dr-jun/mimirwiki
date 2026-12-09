@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mifegymiso
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/mifegymiso](https://mimirwiki.com/wiki/mifegymiso)
+
 # Mifegymiso
 
 > Mifegymiso pairs mifepristone and misoprostol in a single pack manufactured by Linepharma International Limited (Nordic Pharma group). Marketed in Canada since January 2017, it received South Korea's first import marketing authorization for an oral abortion medication from the Ministry of Food and Drug Safety (MFDS) on December 9, 2026, for use up to 9 weeks of gestation under a strict Risk Management Plan. MFDS indicated commercial supply could begin as early as Q1 2027, while exact launch timing, insurance reimbursement, and clinic availability remain unconfirmed.
@@ -118,3 +120,6 @@ Under the Risk Management Plan, it is supplied only to medical institutions that
 ## Cite this page
 
 Mimirwiki. "Mifegymiso." Version 40e7d35b, 2026-12-09. https://mimirwiki.com/wiki/mifegymiso
+---
+
+Canonical page: [https://mimirwiki.com/wiki/mifegymiso](https://mimirwiki.com/wiki/mifegymiso)

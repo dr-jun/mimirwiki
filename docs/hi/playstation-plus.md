@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/playstation-plus](https://mimirwiki.com/hi/wiki/playstation-plus)
+
 # PlayStation Plus
 
 > PlayStation Plus, Sony की तीन-स्तरीय गेमिंग सदस्यता है (Essential, Extra, Premium)। इसके सभी स्तरों के लिए दिसंबर 2026 के Monthly Games Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 और Amnesia: The Bunker हैं, जिन्हें 2026-12-01 से 2027-01-04 तक प्राप्त किया जा सकता है, जबकि नवंबर के Monthly Games 2026-11-30 तक उपलब्ध हैं।
@@ -113,3 +115,6 @@ Sony के आधिकारिक अमेरिकी PlayStation Plus प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "PlayStation Plus." संस्करण 38ecaa8d, 2026-11-25. https://mimirwiki.com/hi/wiki/playstation-plus
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/playstation-plus](https://mimirwiki.com/hi/wiki/playstation-plus)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ru/wiki/wmo-el-nino-la-nina-update)
+
 # Бюллетень ВМО об Эль-Ниньо и Ла-Нинье
 
 > Бюллетень ВМО об Эль-Ниньо и Ла-Нинье представляет международный сезонный климатический прогноз на основе данных глобальных центров по подготовке сезонных прогнозов. В ноябрьском выпуске, опубликованном 3 декабря 2026 года, ВМО назвала Эль-Ниньо самым сильным с начала современных наблюдений в 1950 году и оценила вероятность его сохранения до конца марта 2027 года почти в 100 %, в феврале–апреле 2027 года в 90 %, а в марте–мае 2027 года в 80 %.
@@ -126,3 +128,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Бюллетень ВМО об Эль-Ниньо и Ла-Нинье." Версия edeaf477, 2026-12-08. https://mimirwiki.com/ru/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ru/wiki/wmo-el-nino-la-nina-update)

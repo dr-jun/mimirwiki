@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/berkshire-hathaway
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/berkshire-hathaway](https://mimirwiki.com/ru/wiki/berkshire-hathaway)
+
 # Berkshire Hathaway
 
 > Berkshire Hathaway (NYSE: BRK.A, BRK.B) представляет собой диверсифицированный американский холдинг, которым на протяжении десятилетий руководил Уоррен Э. Баффетт: он занимал пост председателя совета директоров с 1970 года до ухода с должности генерального директора 31 декабря 2025 года и с поста председателя совета в сентябре 2026 года. 1 декабря 2026 года Berkshire объявила о смерти почетного председателя Уоррена Баффетта в возрасте 96 лет. На момент объявления генеральным директором был Грег Абель, а председателем совета директоров являлся Говард Баффетт, и эти должности уже были отделены от почетного титула Баффетта.
@@ -127,3 +129,6 @@ Berkshire Hathaway владеет операционными дочерними 
 ## Цитировать эту страницу
 
 Mimirwiki. "Berkshire Hathaway." Версия eb7b1556, 2026-12-02. https://mimirwiki.com/ru/wiki/berkshire-hathaway
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/berkshire-hathaway](https://mimirwiki.com/ru/wiki/berkshire-hathaway)

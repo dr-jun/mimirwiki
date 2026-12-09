@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/well-known-uri](https://mimirwiki.com/ja/wiki/well-known-uri)
+
 # Well-Known URI
 
 > Well-Known URIは、オリジン全体のメタデータおよびサービス探索のためにパスが /.well-known/ で始まるUniform Resource Identifierである。RFC 5785を廃止して2019年5月に発行されたIETF RFC 8615で規定され、HTTP、HTTPS、WS、WSSに適用される。IANAがSpecification Requiredポリシーのもとでレジストリを管理しており、security.txt、acme-challenge、openid-configurationなどのサフィックスが登録されている。
@@ -197,3 +199,6 @@ llms.txt仕様では、RFC 8615がWell-Known URIをオリジンルートに限�
 ## このページを引用する
 
 Mimirwiki. "Well-Known URI." 版 11a2ce70, 2026-11-23. https://mimirwiki.com/ja/wiki/well-known-uri
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/well-known-uri](https://mimirwiki.com/ja/wiki/well-known-uri)

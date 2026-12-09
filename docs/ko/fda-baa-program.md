@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fda-baa-program
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fda-baa-program](https://mimirwiki.com/ko/wiki/fda-baa-program)
+
 # FDA 광범위 기관 공고
 
 > FDA 광범위 기관 공고는 FDA가 기업·대학·연구기관 등 외부 제안자로부터 규제과학 기초·응용 연구를 경쟁 동료·과학 심사로 선정해 지원하는 기관 전체 공고 체계이다. FDA는 2026년 12월 8일(미 동부 오후 1시) FY2027 BAA Day 설명회를 열어 센터별 연구 우선순위와 신청·계약 절차를 안내했다.
@@ -124,3 +126,6 @@ FAR 35.016에 따라 특정 시스템이나 하드웨어 구매가 아니라 과
 ## 이 문서 인용하기
 
 Mimirwiki. "FDA 광범위 기관 공고." 버전 3fc7fc31, 2026-12-08. https://mimirwiki.com/ko/wiki/fda-baa-program
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fda-baa-program](https://mimirwiki.com/ko/wiki/fda-baa-program)

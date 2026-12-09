@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/escapade](https://mimirwiki.com/wiki/escapade)
+
 # ESCAPADE
 
 > ESCAPADE is a NASA and UC Berkeley twin-spacecraft mission (Blue and Gold) studying how the solar wind strips Mars's atmosphere. Launched on 2025-11-13 aboard Blue Origin's New Glenn, the Rocket Lab-built orbiters completed powered Earth flybys on 2026-11-07 and 2026-11-09, with NASA releasing parting Earth images on 2026-11-23 ahead of a targeted September 2027 Mars arrival.
@@ -132,3 +134,6 @@ No. As of 2026-11-24, both spacecraft are on a 10-month cruise toward Mars, with
 ## Cite this page
 
 Mimirwiki. "ESCAPADE." Version 513b95d4, 2026-11-24. https://mimirwiki.com/wiki/escapade
+---
+
+Canonical page: [https://mimirwiki.com/wiki/escapade](https://mimirwiki.com/wiki/escapade)

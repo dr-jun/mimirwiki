@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/youtube-ai-music-policy
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/youtube-ai-music-policy](https://mimirwiki.com/ru/wiki/youtube-ai-music-policy)
+
 # Политика YouTube в отношении музыки, созданной с помощью ИИ
 
 > Политика YouTube предусматривает маркировку треков, созданных преимущественно с помощью генеративного ИИ, правила выплат от музыкальных подписок и добровольное подключение функции выявления имитаций певческого голоса. 14 октября 2026 года YouTube начал внедрять маркировку в проигрывателе YouTube Music. 4 декабря 2026 года компания объявила о поэтапном исключении полностью сгенерированных ИИ треков из выплат, запуске функции выявления имитаций певческого голоса и приоритете музыки, созданной людьми, в рекомендациях.
@@ -121,3 +123,6 @@ Content ID выявляет совпадения с эталонными ауд�
 ## Цитировать эту страницу
 
 Mimirwiki. "Политика YouTube в отношении музыки, созданной с помощью ИИ." Версия f4243a52, 2026-12-06. https://mimirwiki.com/ru/wiki/youtube-ai-music-policy
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/youtube-ai-music-policy](https://mimirwiki.com/ru/wiki/youtube-ai-music-policy)

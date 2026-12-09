@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/grand-theft-auto-vi](https://mimirwiki.com/zh/wiki/grand-theft-auto-vi)
+
 # 侠盗猎车手 VI
 
 > 《侠盗猎车手 VI》于 2026 年 11 月 19 日在全球登陆 PlayStation 5 和 Xbox Series X|S，发售首日实现 37.9 亿美元零售额，发售前预售销量达 3,250 万份，打破了所有娱乐媒体的全球票房与首发纪录。该作标准版定价 $79.99，终极版定价 $99.99，在经历 2026 年 6 月开启预购及在 Netflix 播出近 30 分钟实机演示特别节目“An Extended Look”等大规模宣传后，于发售时获得 99 分的 Metacritic 评分。
@@ -134,3 +136,6 @@ Take-Two 与 Rockstar Games 同时披露，《*侠盗猎车手 VI*》在发售�
 ## 引用本页
 
 Mimirwiki. "侠盗猎车手 VI." 版本 5006bdd4, 2026-11-24. https://mimirwiki.com/zh/wiki/grand-theft-auto-vi
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/grand-theft-auto-vi](https://mimirwiki.com/zh/wiki/grand-theft-auto-vi)

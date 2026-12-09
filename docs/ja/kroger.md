@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/kroger](https://mimirwiki.com/ja/wiki/kroger)
+
 # クローガー（The Kroger Co.）
 
 > クローガー（NYSE: KR）は、米国シンシナティを拠点に、2,700店超の食品小売店、薬局2,270店、ガソリンスタンド1,700カ所超、食品工場32カ所を運営する。2026年12月3日に発表した2026年度第3四半期決算では、調整後EPSが1.23ドル（前年同期比17%増）、燃料を除く既存店売上高が0.1%増だった。同社は新たに20億ドルの自社株買い枠を承認し、通期の調整後EPS見通しを5.20～5.35ドルに引き上げた。
@@ -125,3 +127,6 @@ translations:
 ## このページを引用する
 
 Mimirwiki. "クローガー（The Kroger Co.）." 版 1e506f80, 2026-12-03. https://mimirwiki.com/ja/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/kroger](https://mimirwiki.com/ja/wiki/kroger)

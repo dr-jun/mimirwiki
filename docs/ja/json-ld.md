@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-ld
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/json-ld](https://mimirwiki.com/ja/wiki/json-ld)
+
 # JSON-LD
 
 > JSON-LDは、有効なJSON形式でLinked DataをシリアライズするためのW3C勧告である。コンテキストを通じてオブジェクトのキーをグローバルな識別子にマッピングすることで、アプリケーションが複数のウェブサイトにまたがるデータを解釈・連結できるようにする。2014年に標準化され、2020年にバージョン1.1へ更新されたJSON-LDは、RDFグラフ、プログラムによる文書変換、およびSchema.orgなどのHTML構造化データをサポートしている。
@@ -180,3 +182,6 @@ JSON-LDは、type属性にapplication/ld+jsonを指定したHTMLのscript要素�
 ## このページを引用する
 
 Mimirwiki. "JSON-LD." 版 6de73c68, 2026-11-23. https://mimirwiki.com/ja/wiki/json-ld
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/json-ld](https://mimirwiki.com/ja/wiki/json-ld)

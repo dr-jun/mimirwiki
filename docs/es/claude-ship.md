@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-ship
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/claude-ship](https://mimirwiki.com/es/wiki/claude-ship)
+
 # Claude Ship
 
 > Claude Ship es el conjunto de tres agentes de Anthropic para pull requests de GitHub en los planes Claude Team y Enterprise: Code Review (disponible de forma general), PR Steward (en beta pública) y Claude Approvals (en beta pública). Anunciado el 23 de noviembre de 2026, automatiza los hallazgos de revisión de código, los commits de corrección y las comprobaciones de aprobación basadas en políticas, dejando la aplicación de las fusiones en manos de la configuración del repositorio y las reglas de GitHub.
@@ -140,3 +142,6 @@ Al 24 de noviembre de 2026, Claude Ship no está disponible para organizaciones 
 ## Citar esta página
 
 Mimirwiki. "Claude Ship." Versión 64cc942d, 2026-11-24. https://mimirwiki.com/es/wiki/claude-ship
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/claude-ship](https://mimirwiki.com/es/wiki/claude-ship)

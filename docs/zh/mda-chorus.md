@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mda-chorus
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/mda-chorus](https://mimirwiki.com/zh/wiki/mda-chorus)
+
 # MDA CHORUS
 
 > MDA CHORUS 是 MDA Space 在 RADARSAT 系列基础上发展的新一代商业合成孔径雷达（SAR）对地观测星座。2026 年 12 月 4 日，SpaceX 的猎鹰 9 号火箭从卡纳维拉尔角发射了 MDA 研制的 C 波段卫星和由 ICEYE 提供、在其后方飞行的 X 波段卫星，与已在轨的 RADARSAT-2 组成星座。两颗新卫星沿同一中倾角轨道的地面轨迹飞行，由 C 波段雷达先进行广域探测并提示目标，再由 X 波段雷达以 25 厘米分辨率进行聚束成像。预计于 2027 年投入商业运营。
@@ -127,3 +129,6 @@ MDA Space 位于蒙特利尔附近的控制中心正在开展卫星在轨调试�
 ## 引用本页
 
 Mimirwiki. "MDA CHORUS." 版本 15cfecaf, 2026-12-06. https://mimirwiki.com/zh/wiki/mda-chorus
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/mda-chorus](https://mimirwiki.com/zh/wiki/mda-chorus)

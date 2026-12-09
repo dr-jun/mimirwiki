@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/amazon-transcribe-turbo
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo)
+
 # أمازون ترانسكرايب توربو (Amazon Transcribe Turbo)
 
 > أُطلق أمازون ترانسكرايب توربو في المعاينة العامة بمنطقة شرق الولايات المتحدة (أوهايو) في 25 نوفمبر 2026، ويستهدف دقة تفريغ أعلى واستجابة أسرع لوكلاء الصوت في وضعي المعالجة الدفعية والبث المباشر. تُفيد AWS بانخفاض نحو 16% في أخطاء الكلمات في ست لغات تشمل خمس لغات أوروبية والعربية، وانخفاض نحو 6% في أخطاء الحروف بالصينية واليابانية والكورية في المعالجة الدفعية. أما معاينة البث المباشر فتضيف تبادل الأدوار الدلالي (Semantic Turn-Taking) وتلميحات التعرف أثناء التشغيل (Runtime ASR Hints) للإنجليزية وخمس لغات أوروبية.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "أمازون ترانسكرايب توربو (Amazon Transcribe Turbo)." الإصدار 1e91f2cc, 2026-11-29. https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/saemangeum-port
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/saemangeum-port](https://mimirwiki.com/hi/wiki/saemangeum-port)
+
 # सेमांगुम बंदरगाह
 
 > सेमांगुम बंदरगाह दक्षिण कोरिया के जिओनबुक राज्य में मौजूदा गुनसान बंदरगाह और नवनिर्मित सेमांगुम नए बंदरगाह को एक राष्ट्रीय स्तर पर प्रबंधित व्यापारिक बंदरगाह में जोड़ता है। 8 दिसंबर 2026 को दक्षिण कोरिया की मंत्रिमंडल ने इसे औपचारिक दर्जा देने के लिए बंदरगाह अधिनियम के कार्यान्वयन आदेश में संशोधन को मंजूरी दी। सेमांगुम नए बंदरगाह में सामान्य माल के लिए 50,000 टन श्रेणी के दो बर्थ अगस्त 2026 में बनकर तैयार हुए। इसका वाणिज्यिक संचालन सितंबर 2027 में शुरू होना निर्धारित है।
@@ -120,3 +122,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "सेमांगुम बंदरगाह." संस्करण bf554db2, 2026-12-08. https://mimirwiki.com/hi/wiki/saemangeum-port
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/saemangeum-port](https://mimirwiki.com/hi/wiki/saemangeum-port)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/5g-standalone
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/5g-standalone](https://mimirwiki.com/hi/wiki/5g-standalone)
+
 # 5G स्टैंडअलोन (5G SA)
 
 > 5G Non-Standalone (NSA) में 5G रेडियो को LTE कोर से जोड़ा जाता है, जबकि 5G स्टैंडअलोन (SA) में बेस स्टेशन और कोर नेटवर्क दोनों 5G पर चलते हैं, जिससे नेटवर्क स्लाइसिंग और अति-निम्न विलंबता (ultra-low-latency) सेवाएँ संभव होती हैं। दक्षिण कोरिया में KT (जुलाई 2021) के बाद LG Uplus 2026-11-30 को और SK Telecom 2026-12-01 को देशव्यापी 5G SA शुरू करेगी।
@@ -113,3 +115,6 @@ KT ने जुलाई 2021 में 5G SA शुरू किया, LG Upl
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "5G स्टैंडअलोन (5G SA)." संस्करण c925ecc7, 2026-11-26. https://mimirwiki.com/hi/wiki/5g-standalone
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/5g-standalone](https://mimirwiki.com/hi/wiki/5g-standalone)

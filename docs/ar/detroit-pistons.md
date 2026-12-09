@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/detroit-pistons
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/detroit-pistons](https://mimirwiki.com/ar/wiki/detroit-pistons)
+
 # ديترويت بيستونز (Detroit Pistons)
 
 > ديترويت بيستونز فريق في NBA مقره ديترويت بولاية ميشيغان، ويدربه جي بي بيكرستاف (J.B. Bickerstaff). وفي 24 نوفمبر 2026، فاز الفريق 104-86 على أورلاندو ماجيك ضمن منافسات المجموعة A للمنطقة الشرقية في كأس NBA إمارتس، رغم غياب كيد كننغهام وجالين دورين ودنكان روبنسون، بفضل 21 نقطة من إيزايا جو، و15 نقطة و10 تمريرات حاسمة من دانيس جنكينز.
@@ -114,3 +116,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "ديترويت بيستونز (Detroit Pistons)." الإصدار 01fec8bd, 2026-11-25. https://mimirwiki.com/ar/wiki/detroit-pistons
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/detroit-pistons](https://mimirwiki.com/ar/wiki/detroit-pistons)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mfds-gift-fast-track
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/mfds-gift-fast-track](https://mimirwiki.com/de/wiki/mfds-gift-fast-track)
+
 # GIFT-Schnellverfahren des MFDS
 
 > Das südkoreanische MFDS führte GIFT im September 2022 ein, um die Prüfung innovativer Therapien für schwere oder seltene Erkrankungen sowie für Erkrankungen mit unzureichenden Behandlungsmöglichkeiten zu beschleunigen. Die Aufnahme in das Programm ist eine eigenständige Voraussetzung für die Zulassung im GIFT-Verfahren. Laut der Ende November und im Dezember 2026 veröffentlichten Vierjahresbilanz des MFDS wurden bis September 2026 insgesamt 62 Arzneimittel zugelassen, davon 84 % für schwere oder seltene Erkrankungen. Die Prüfung dauerte im Mittel 66 Arbeitstage.
@@ -130,3 +132,6 @@ Nein. GIFT betrifft die behördliche Prüfung durch das MFDS. Preisfestsetzung, 
 ## Diese Seite zitieren
 
 Mimirwiki. "GIFT-Schnellverfahren des MFDS." Version d88bc1ed, 2026-12-06. https://mimirwiki.com/de/wiki/mfds-gift-fast-track
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/mfds-gift-fast-track](https://mimirwiki.com/de/wiki/mfds-gift-fast-track)

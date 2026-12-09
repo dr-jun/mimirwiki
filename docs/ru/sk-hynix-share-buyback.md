@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/sk-hynix-share-buyback
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ru/wiki/sk-hynix-share-buyback)
+
 # Программа обратного выкупа акций SK hynix
 
 > В августе 2026 года SK hynix одобрила выкуп акций на 40 трлн южнокорейских вон с их полным погашением, крупнейшим в истории южнокорейских биржевых компаний, и повысила целевой объём возврата капитала за 2025–2027 годы до более чем 50% совокупного FCF. К 28 октября компания сообщила о завершении выкупа на 40 трлн вон и одобрила новый выкуп на 20 трлн вон, по 10 трлн вон на погашение акций и вознаграждение сотрудников. По сообщению агентства «Рёнхап» от 27 ноября, SK hynix удвоила дневной лимит заявок на покупку примерно с 350 000 до 700 000 акций.
@@ -120,3 +122,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Программа обратного выкупа акций SK hynix." Версия c3982b51, 2026-11-29. https://mimirwiki.com/ru/wiki/sk-hynix-share-buyback
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/sk-hynix-share-buyback](https://mimirwiki.com/ru/wiki/sk-hynix-share-buyback)

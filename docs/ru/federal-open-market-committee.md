@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/federal-open-market-committee
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/federal-open-market-committee](https://mimirwiki.com/ru/wiki/federal-open-market-committee)
+
 # Федеральный комитет по операциям на открытом рынке
 
 > Федеральный комитет по операциям на открытом рынке (FOMC) состоит из 12 членов с правом голоса, руководит операциями ФРС на открытом рынке и устанавливает целевой диапазон ставки по федеральным фондам. Комитет проводит восемь плановых заседаний в год и стремится к установленным Конгрессом целям: максимальной занятости, стабильным ценам и умеренным долгосрочным процентным ставкам.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Федеральный комитет по операциям на открытом рынке." Версия 4e2cabb6, 2026-12-07. https://mimirwiki.com/ru/wiki/federal-open-market-committee
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/federal-open-market-committee](https://mimirwiki.com/ru/wiki/federal-open-market-committee)

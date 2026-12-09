@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/qwen4-35b-a3b](https://mimirwiki.com/hi/wiki/qwen4-35b-a3b)
+
 # Qwen4-35B-A3B
 
 > Hugging Face, GitHub और QwenCloud पर जारी Qwen4-35B-A3B टेक्स्ट, चित्र और वीडियो इनपुट स्वीकार करता है और इसमें 10 लाख टोकन की अंतर्निहित संदर्भ विंडो है। इसकी 40-परत वाली मिश्रित संरचना में 30 Gated DeltaNet और 10 Qwen Sparse Attention परतें हैं। इसमें रूटिंग के लिए 256 विशेषज्ञ हैं, जिनमें से 8 सक्रिय होते हैं, और 1 साझा विशेषज्ञ है। ISTA-DASLab ने 16 GB GPU के लिए GGUF बिल्ड प्रकाशित किए। Atomic Chat ने फ्लैश स्टोरेज में डेटा स्थानांतरित करके 2-बिट संस्करण को iPhone 16 Pro पर स्थानीय रूप से चलाने का दावा किया और उसका प्रदर्शन साझा किया।
@@ -122,3 +124,6 @@ Qwen4-35B-A3B और Qwen4-35B-A3B-FP8, दोनों Apache 2.0 लाइस�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "Qwen4-35B-A3B." संस्करण b2809b6a, 2026-12-08. https://mimirwiki.com/hi/wiki/qwen4-35b-a3b
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/qwen4-35b-a3b](https://mimirwiki.com/hi/wiki/qwen4-35b-a3b)

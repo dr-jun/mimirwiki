@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ll-bean
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/ll-bean](https://mimirwiki.com/pt/wiki/ll-bean)
+
 # L.L.Bean
 
 > A L.L.Bean é uma varejista americana de roupas, calçados e equipamentos para atividades ao ar livre, fundada em 1912 por Leon Leonwood Bean em Freeport, no Maine. Conhecida pelas botas Bean Boots e pelas bolsas de lona, a empresa entrou no mercado japonês em 1992. No fim de novembro de 2026, a filial japonesa anunciou que encerrará as operações diretas até o fim de fevereiro de 2027, com o fechamento gradual das 15 lojas próprias e o encerramento dos canais próprios de comércio eletrônico.
@@ -124,3 +126,6 @@ Segundo a seção de perguntas frequentes da filial japonesa, atualmente os clie
 ## Citar esta página
 
 Mimirwiki. "L.L.Bean." Versão daec7d3e, 2026-12-04. https://mimirwiki.com/pt/wiki/ll-bean
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/ll-bean](https://mimirwiki.com/pt/wiki/ll-bean)

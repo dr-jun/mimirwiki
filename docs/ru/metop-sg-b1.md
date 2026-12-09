@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/metop-sg-b1
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/metop-sg-b1](https://mimirwiki.com/ru/wiki/metop-sg-b1)
+
 # Metop-SG B1
 
 > Metop-SG B1 представляет собой европейский метеорологический спутник на полярной орбите, построенный Airbus Defence and Space для ЕКА. Его оператором в рамках программы EPS-SG является EUMETSAT. Пять приборов спутника дополняют аппаратуру Metop-SG A1 и предназначены для наблюдений за ветром, осадками, влажностью почвы, ледяными облаками и морским льдом. Arianespace запланировала запуск из Куру на ракете-носителе Ariane 62 (миссия VA272) на 17 декабря 2026 года.
@@ -122,3 +124,6 @@ Metop-SG B1 входит в полярную спутниковую систем
 ## Цитировать эту страницу
 
 Mimirwiki. "Metop-SG B1." Версия 9fadcc79, 2026-12-03. https://mimirwiki.com/ru/wiki/metop-sg-b1
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/metop-sg-b1](https://mimirwiki.com/ru/wiki/metop-sg-b1)

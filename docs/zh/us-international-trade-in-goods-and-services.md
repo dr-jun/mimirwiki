@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/zh/wiki/us-international-trade-in-goods-and-services)
+
 # 美国货物和服务国际贸易
 
 > 《美国货物和服务国际贸易》由美国人口普查局和经济分析局联合按月发布，按国际收支口径汇总货物和服务贸易。2026年12月8日发布的10月报告显示，贸易逆差扩大157亿美元，至1203亿美元，出口额为3314亿美元，进口额为4516亿美元。货物贸易逆差为1503亿美元，服务贸易顺差为300亿美元，抵消了部分货物贸易逆差。
@@ -124,3 +126,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "美国货物和服务国际贸易." 版本 207a82e2, 2026-12-08. https://mimirwiki.com/zh/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/zh/wiki/us-international-trade-in-goods-and-services)

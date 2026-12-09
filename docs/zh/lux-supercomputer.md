@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lux-supercomputer
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/lux-supercomputer](https://mimirwiki.com/zh/wiki/lux-supercomputer)
+
 # Lux 超级计算机
 
 > Lux 超级计算机是由慧与（HPE）在美国能源部橡树岭国家实验室建造的基于 AMD 芯片的人工智能与高性能计算系统。Lux 于 2026 年 11 月 16 日向科研用户开放，并以 220.79 千万亿次每秒的 High Performance Linpack 成绩首次登上 2026 年 11 月 TOP500 榜单第 14 位。截至 2026-11-23，该系统由 504 个 HPE ProLiant Compute XD685 节点和 4,032 颗 AMD Instinct MI355X GPU 组成，用于支持美国能源部的创世纪计划。
@@ -170,3 +172,6 @@ Lux 运行 Red Hat Enterprise Linux（RHEL）9.8 与 AMD ROCm 开放软件栈，
 ## 引用本页
 
 Mimirwiki. "Lux 超级计算机." 版本 6b390453, 2026-11-23. https://mimirwiki.com/zh/wiki/lux-supercomputer
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/lux-supercomputer](https://mimirwiki.com/zh/wiki/lux-supercomputer)

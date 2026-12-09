@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lablup-ai-go
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/lablup-ai-go](https://mimirwiki.com/ja/wiki/lablup-ai-go)
+
 # Lablup AI:GO
 
 > Lablup AI:GOは、韓国のAIインフラ企業Lablupが開発したローカルデスクトップアプリで、クラウドサーバーを使わずに、オープンウェイトのAIモデルと自律エージェントを個人のPC上で実行します。2026年11月27日に公開されたAI:GO 2.0では、OSレベルのMicrosoft Execution Containers（MXC）サンドボックスで保護されたフォルダ単位のファイル操作機能Coworkと、マルチエージェントのワークフローであるSquadが導入されました。
@@ -116,3 +118,6 @@ AI:GO 2.0（2026年11月27日公開）は、Lablupが2026年のCESでオンデ�
 ## このページを引用する
 
 Mimirwiki. "Lablup AI:GO." 版 24592ef0, 2026-11-28. https://mimirwiki.com/ja/wiki/lablup-ai-go
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/lablup-ai-go](https://mimirwiki.com/ja/wiki/lablup-ai-go)

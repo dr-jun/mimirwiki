@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/json-ld
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/json-ld](https://mimirwiki.com/pt/wiki/json-ld)
+
 # JSON-LD
 
 > JSON-LD é uma Recomendação do W3C para serializar dados vinculados em JSON válido. Um contexto associa as chaves dos objetos a identificadores globais, permitindo interpretar e vincular dados entre sites. Padronizado em 2014 e atualizado para a versão 1.1 em 2020, o formato oferece suporte a grafos RDF, transformações programáticas e dados estruturados em HTML, como os do Schema.org.
@@ -180,3 +182,6 @@ O JSON-LD pode ser inserido em um elemento script do HTML com o atributo type de
 ## Citar esta página
 
 Mimirwiki. "JSON-LD." Versão ef5b8f25, 2026-11-23. https://mimirwiki.com/pt/wiki/json-ld
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/json-ld](https://mimirwiki.com/pt/wiki/json-ld)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/who-world-malaria-report
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/who-world-malaria-report](https://mimirwiki.com/ar/wiki/who-world-malaria-report)
+
 # التقرير العالمي عن الملاريا لمنظمة الصحة العالمية
 
 > تصدر منظمة الصحة العالمية التقرير العالمي عن الملاريا سنويا لتقدير عبء المرض عالميا وتقييم التقدم في إطار الاستراتيجية التقنية العالمية للملاريا للفترة 2016-2030. وقدّرت نسخة عام 2026، الصادرة في 9 ديسمبر 2026، وقوع 287 مليون إصابة و634 ألف وفاة في عام 2025، منها 464 ألف وفاة بين الأطفال دون الخامسة (73%). وأفادت المنظمة بعدم بلوغ الأهداف العالمية المرحلية لعام 2025 لخفض معدلي الإصابة والوفيات، إذ بلغ معدل الإصابة 64.2 حالة لكل ألف شخص معرض لخطر الإصابة، وغطّى التمويل البالغ 3.55 مليارات دولار أمريكي 38% من الاحتياجات المقدّرة.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "التقرير العالمي عن الملاريا لمنظمة الصحة العالمية." الإصدار a80c6bca, 2026-12-09. https://mimirwiki.com/ar/wiki/who-world-malaria-report
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/who-world-malaria-report](https://mimirwiki.com/ar/wiki/who-world-malaria-report)

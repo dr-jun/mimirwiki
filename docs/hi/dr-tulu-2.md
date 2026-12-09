@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dr-tulu-2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/dr-tulu-2](https://mimirwiki.com/hi/wiki/dr-tulu-2)
+
 # DR Tulu 2
 
 > 1 दिसंबर 2026 को घोषित, DR Tulu 2 4-अरब-पैरामीटर मॉडल DR-Tulu2-4B (जिसे सुपरवाइज्ड फाइन-ट्यूनिंग या डिस्टिलेशन के बिना सीधे Qwen3.5-4B से रीइन्फोर्समेंट लर्निंग द्वारा पोस्ट-ट्रेन किया गया है) को DR-Anything नामक एक अलग फ्रेमवर्क के साथ जोड़ता है जो स्थानीय सिम्युलेटेड खोज वातावरण तैयार करता है। Ai2 ने मॉडल वेट्स को Apache 2.0 के तहत, प्रशिक्षण और मूल्यांकन कोड को GitHub पर, एक तकनीकी रिपोर्ट और तीन ODC-By डोमेन डेटासेट (सामान्य वेब, विज्ञान और वित्त) जारी किए। Ai2 ने तुलना किए गए ओपन DR एजेंटों में 10 में से 9 बेंचमार्क पर अत्याधुनिक स्कोर और सिम-टू-रियल अंतर न दिखने की रिपोर्ट दी।
@@ -123,3 +125,6 @@ DR-Tulu2-4B मॉडल वेट्स और GitHub रिपॉजिटर�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "DR Tulu 2." संस्करण d8deab3c, 2026-12-02. https://mimirwiki.com/hi/wiki/dr-tulu-2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/dr-tulu-2](https://mimirwiki.com/hi/wiki/dr-tulu-2)

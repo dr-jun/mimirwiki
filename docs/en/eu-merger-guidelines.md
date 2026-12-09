@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-merger-guidelines
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/eu-merger-guidelines](https://mimirwiki.com/wiki/eu-merger-guidelines)
+
 # EU Merger Guidelines
 
 > On December 7, 2026, the European Commission adopted new unified EU Merger Guidelines (C(2026) 8802 final), concluding a 20-month review and replacing both the 2004 Horizontal Merger Guidelines and the 2008 Non-Horizontal Merger Guidelines. Applying to mergers notified from January 1, 2027, the revised framework updates how the Commission weighs market power, scale advantages, efficiencies, potential competition, and CJEU case law across all economic sectors.
@@ -113,3 +115,6 @@ While broadly supportive of modernized theories of harm and efficiency guidance,
 ## Cite this page
 
 Mimirwiki. "EU Merger Guidelines." Version 701ffa36, 2026-12-07. https://mimirwiki.com/wiki/eu-merger-guidelines
+---
+
+Canonical page: [https://mimirwiki.com/wiki/eu-merger-guidelines](https://mimirwiki.com/wiki/eu-merger-guidelines)

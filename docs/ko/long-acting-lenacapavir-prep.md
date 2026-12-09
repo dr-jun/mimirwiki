@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ko/wiki/long-acting-lenacapavir-prep)
+
 # 레나카파비르 장기지속형 노출 전 예방요법 (PrEP)
 
 > 세계보건기구(WHO)는 2025년 7월 14일 장기지속형 주사제 PrEP 검사 전략과 함께 주사형 레나카파비르를 HIV 예방 선택지로 권고했다. 유럽의약품청(EMA)은 2025년 7월 25일 체중 35kg 이상 성인·청소년의 HIV-1 예방용 의약품 Yeytuo(레나카파비르) 평가 보고서를 공개했으며, 투여 시작 전과 매 6개월 주사 전 HIV-1 음성 확인 검사를 필수 요건으로 명시했다.
@@ -115,3 +117,6 @@ WHO 권고(2025-07-14)는 각국 HIV 예방 정책을 돕는 국제 임상·검�
 ## 이 문서 인용하기
 
 Mimirwiki. "레나카파비르 장기지속형 노출 전 예방요법 (PrEP)." 버전 839277b5, 2026-11-29. https://mimirwiki.com/ko/wiki/long-acting-lenacapavir-prep
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/ko/wiki/long-acting-lenacapavir-prep)

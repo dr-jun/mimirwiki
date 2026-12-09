@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-retail-trade-volume
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/zh/wiki/euro-area-retail-trade-volume)
+
 # 欧元区零售贸易量指数
 
 > 欧元区零售贸易量指数是欧盟统计局按月发布的指标，通过价格平减衡量欧元区和欧盟实际零售销售量的变化。2026年12月4日发布的初步估计显示，2026年10月欧元区零售贸易量经季节调整后环比增长0.4%（欧盟增长0.3%），同比增长0.1%（欧盟增长0.7%）。
@@ -127,3 +129,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "欧元区零售贸易量指数." 版本 f60505b3, 2026-12-04. https://mimirwiki.com/zh/wiki/euro-area-retail-trade-volume
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/euro-area-retail-trade-volume](https://mimirwiki.com/zh/wiki/euro-area-retail-trade-volume)

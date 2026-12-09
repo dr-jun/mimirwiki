@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/analog-devices](https://mimirwiki.com/zh/wiki/analog-devices)
+
 # 亚德诺半导体（Analog Devices）
 
 > 亚德诺（ADI）于2026年11月24日公布创纪录的2026财年第四季度营收43.7亿美元（同比增长42%）及全年营收152亿美元（同比增长38%），主要由数据中心和工业需求推动；同时指引2027财年第一季度营收为44亿美元（±1.5亿美元），调整后每股收益为3.82美元（±0.20美元）。
@@ -111,3 +113,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "亚德诺半导体（Analog Devices）." 版本 fe35912c, 2026-11-26. https://mimirwiki.com/zh/wiki/analog-devices
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/analog-devices](https://mimirwiki.com/zh/wiki/analog-devices)

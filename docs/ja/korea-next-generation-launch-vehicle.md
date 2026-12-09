@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-next-generation-launch-vehicle
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ja/wiki/korea-next-generation-launch-vehicle)
+
 # 韓国の次世代打ち上げロケット（KSLV-III）
 
 > KSLV-IIIは、KASAとKARIが主導し、ハンファエアロスペースがシステム統合を担う韓国のロケット開発計画（2023年から2032年）である。80トン級メタンエンジンを用いる再使用型に設計を変更し、地球低軌道への10トン超の投入と、2032年までの1.8トンの月着陸機の打ち上げを目指す。
@@ -125,3 +127,6 @@ KARIは2023年から2032年までの計画期間中に3回の打ち上げを予�
 ## このページを引用する
 
 Mimirwiki. "韓国の次世代打ち上げロケット（KSLV-III）." 版 72f6a77d, 2026-12-07. https://mimirwiki.com/ja/wiki/korea-next-generation-launch-vehicle
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/korea-next-generation-launch-vehicle](https://mimirwiki.com/ja/wiki/korea-next-generation-launch-vehicle)

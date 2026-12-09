@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/spacex-starship](https://mimirwiki.com/ru/wiki/spacex-starship)
+
 # SpaceX Starship
 
 > 13 ноября 2026 года SpaceX провела испытательный полет IFT-15 (Integrated Flight Test 15) обновленной ракеты Starship V3 (ускоритель Booster 22 и корабль Ship 42, на котором нанесена надпись «Don't Panic») со стартовой площадки Pad 2 на базе Starbase в Бока-Чика, штат Техас. Ракета с 33 двигателями Raptor 3 развивает при старте более 18 миллионов фунтов тяги. Во время полета 26 спутников Starlink V3 были выведены на орбиту, а корабль совершил 14 витков за 22-часовую миссию. 14 ноября 2026 года в 21:20:02 UTC (16:20 по восточному стандартному времени, EST) корабль Starship на орбите был пойман башней запуска «chopsticks» (палочки), что произошло впервые в истории. Ускоритель Booster 22 прервал возвращение из-за низкого уровня топлива и проверки системы GNC и приводнился в Мексиканском заливе.
@@ -130,3 +132,6 @@ SpaceX имеет многомиллиардные контракты с Нац�
 ## Цитировать эту страницу
 
 Mimirwiki. "SpaceX Starship." Версия 4b7f09d3, 2026-11-23. https://mimirwiki.com/ru/wiki/spacex-starship
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/spacex-starship](https://mimirwiki.com/ru/wiki/spacex-starship)

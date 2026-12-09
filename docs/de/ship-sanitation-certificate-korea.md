@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ship-sanitation-certificate-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/de/wiki/ship-sanitation-certificate-korea)
+
 # Schiffshygienebescheinigung in Südkorea
 
 > Die südkoreanische Schiffshygienebescheinigung (SSC) ist ein amtliches, sechs Monate gültiges Schiffshygienedokument, das von der KDCA gemäß Artikel 27 des Quarantänegesetzes und den IGV der WHO ausgestellt wird. Seit dem 1. Dezember 2026 standardisiert das vollständig eingeführte überarbeitete Programm Südkoreas die Dokumentenprüfung vor der Inspektion (3 bis 8 Dokumente je nach Schiffstyp), eine Inspektionscheckliste mit 9 Bereichen und 58 Punkten sowie eine Antragsfrist, die auf Schiffe mit weniger als drei Monaten Restgültigkeit der Bescheinigung beschränkt ist.
@@ -125,3 +127,6 @@ Beide Bescheinigungstypen sind gemäß Artikel 27 des Quarantänegesetzes sechs 
 ## Diese Seite zitieren
 
 Mimirwiki. "Schiffshygienebescheinigung in Südkorea." Version 7a012ab8, 2026-12-01. https://mimirwiki.com/de/wiki/ship-sanitation-certificate-korea
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/de/wiki/ship-sanitation-certificate-korea)

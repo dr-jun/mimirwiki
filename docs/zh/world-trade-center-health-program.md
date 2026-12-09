@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-trade-center-health-program
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/world-trade-center-health-program](https://mimirwiki.com/zh/wiki/world-trade-center-health-program)
+
 # 世界贸易中心健康计划
 
 > 世界贸易中心健康计划是依据《2010年詹姆斯·扎德罗加九一一健康与赔偿法》第一编设立的美国联邦健康计划，适用《美国联邦法规》第42篇第88部分。该计划由美国卫生与公众服务部（HHS）下属的疾病控制与预防中心（CDC）管理，为《世贸中心相关疾病清单》所列疾病提供医学监测和治疗。2026年12月4日，计划主管在《联邦公报》发布公告，以证据不足为由驳回了14项将自身免疫性疾病列入清单的请愿。
@@ -125,3 +127,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "世界贸易中心健康计划." 版本 f0583b6b, 2026-12-05. https://mimirwiki.com/zh/wiki/world-trade-center-health-program
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/world-trade-center-health-program](https://mimirwiki.com/zh/wiki/world-trade-center-health-program)

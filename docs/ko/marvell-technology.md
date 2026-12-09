@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/marvell-technology](https://mimirwiki.com/ko/wiki/marvell-technology)
+
 # 마벨 테크놀로지 (Marvell Technology)
 
 > 마벨 테크놀로지(NASDAQ: MRVL)는 데이터센터·네트워크 연결·맞춤형 반도체(custom silicon)를 설계하는 미국 반도체 기업이다. 2026년 8월 1일 마감된 FY2027 2분기에 27억 3,900만 달러의 순매출(데이터센터 비중 79%)을 기록했으며, 12월 1일 3분기 실적 발표를 앞두고 3분기 매출 전망치로 31억 5,000만 달러(±5%)를 제시한 상태이다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "마벨 테크놀로지 (Marvell Technology)." 버전 0c376bda, 2026-11-30. https://mimirwiki.com/ko/wiki/marvell-technology
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/marvell-technology](https://mimirwiki.com/ko/wiki/marvell-technology)

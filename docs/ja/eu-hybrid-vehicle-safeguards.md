@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ja/wiki/eu-hybrid-vehicle-safeguards)
+
 # EUハイブリッド車セーフガード
 
 > EUハイブリッド車セーフガードは、2026年12月1日から適用される、全原産国からの新車ハイブリッド車（マイルドハイブリッドを含むHEV）およびプラグインハイブリッド車（PHEV）に対するEUの暫定輸入割当である。中国には2027年6月18日までの割当として191,780台（年換算35万台）が配分され、委員会が調査を完了するまで、割当を超える輸入は禁止される。
@@ -118,3 +120,6 @@ WTOのセーフガード規則は原産国間の無差別適用を求めるた�
 ## このページを引用する
 
 Mimirwiki. "EUハイブリッド車セーフガード." 版 31bb33d1, 2026-11-27. https://mimirwiki.com/ja/wiki/eu-hybrid-vehicle-safeguards
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/eu-hybrid-vehicle-safeguards](https://mimirwiki.com/ja/wiki/eu-hybrid-vehicle-safeguards)

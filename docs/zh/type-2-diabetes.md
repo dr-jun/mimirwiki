@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/type-2-diabetes
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/type-2-diabetes](https://mimirwiki.com/zh/wiki/type-2-diabetes)
+
 # 2型糖尿病
 
 > 2型糖尿病是由胰岛素抵抗和胰岛素相对不足引起的慢性代谢性疾病，可导致血糖持续升高。它占全球糖尿病病例的大多数，通常起病缓慢，早期可无症状。诊断依据临床血液检测：A1C ≥ 6.5%、空腹血糖 ≥ 126 mg/dL，或口服葡萄糖耐量试验（OGTT）2小时血糖 ≥ 200 mg/dL。
@@ -136,3 +138,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "2型糖尿病." 版本 dc0035e6, 2026-11-30. https://mimirwiki.com/zh/wiki/type-2-diabetes
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/type-2-diabetes](https://mimirwiki.com/zh/wiki/type-2-diabetes)

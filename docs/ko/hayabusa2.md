@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/hayabusa2](https://mimirwiki.com/ko/wiki/hayabusa2)
+
 # 하야부사2 (Hayabusa2)
 
 > 하야부사2는 소행성 류구의 표본을 2020년 12월 지구로 귀환시킨 일본 JAXA의 소행성 탐사선이다. 2026년 7월 소행성 토리후네 400m 근접 통과에 성공했으나 8월 이온 엔진 열화와 고장이 겹치면서, JAXA는 2026년 11월 17일 기존 2031년 1998 KY26 랑데부 대신 2028년 4월 소행성 2015 BM510 근접 통과로 계획을 바꿨다.
@@ -128,3 +130,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "하야부사2 (Hayabusa2)." 버전 83483ef7, 2026-11-27. https://mimirwiki.com/ko/wiki/hayabusa2
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/hayabusa2](https://mimirwiki.com/ko/wiki/hayabusa2)

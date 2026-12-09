@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # दक्षिण कोरिया का व्यापक अचल संपत्ति धारिता कर (Comprehensive Real Estate Holding Tax)
 
 > दक्षिण कोरिया का व्यापक अचल संपत्ति धारिता कर 1 जून तक KRW 900 million से अधिक मूल्यांकित आवास पर लागू होता है (एक-परिवार-एक-घर मालिकों के लिए KRW 1.2 billion) और वैधानिक सीमा से अधिक की भूमि पर भी। 2026 के लिए NTS ने लगभग 820,000 करदाताओं को सूचित किया (कुल KRW 6.0 trillion)। भुगतान और किस्त आवेदन की अंतिम तिथि 2026-12-15 है, जबकि स्थगन आवेदन की अंतिम तिथि 2026-12-12 है।
@@ -110,3 +112,6 @@ Korea Economic Daily और KBC News ने बताया कि कुल स
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया का व्यापक अचल संपत्ति धारिता कर (Comprehensive Real Estate Holding Tax)." संस्करण 3946fd11, 2026-11-26. https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea)

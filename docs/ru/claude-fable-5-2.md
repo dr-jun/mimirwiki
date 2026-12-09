@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claude-fable-5-2
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/claude-fable-5-2](https://mimirwiki.com/ru/wiki/claude-fable-5-2)
+
 # Claude Fable 5.2
 
 > Выпущенная 9 ноября 2026 года, Claude Fable 5.2 (`claude-fable-5-2`) является общедоступной фронтирной моделью Anthropic для рассуждений и программирования. Она использует те же базовые веса, что и конфигурация Claude Mythos 5.2 с проверенным доступом, но применяет строгие меры кибербезопасности и биологической безопасности. Модель поддерживает контекстное окно на 1 млн токенов, максимум 128 тыс. выходных токенов, дату отсечки знаний июнь 2026 года и стандартную цену 8/40 долларов США за миллион входных/выходных токенов (16/80 долларов США в быстром режиме 2.5x). Результаты: 49.1% на FrontierCode 2.0 (уровень усилий Xhigh), 69.9% на FrontierSWE v2 и 93.0% на SWE-bench Pro.
@@ -180,3 +182,6 @@ Claude Fable 5.2 поддерживает контекстное окно на 1
 ## Цитировать эту страницу
 
 Mimirwiki. "Claude Fable 5.2." Версия 025f526e, 2026-11-23. https://mimirwiki.com/ru/wiki/claude-fable-5-2
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/claude-fable-5-2](https://mimirwiki.com/ru/wiki/claude-fable-5-2)

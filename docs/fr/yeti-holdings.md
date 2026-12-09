@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/yeti-holdings](https://mimirwiki.com/fr/wiki/yeti-holdings)
+
 # YETI Holdings
 
 > YETI Holdings, Inc. est une entreprise américaine de produits de consommation pour le plein air, spécialisée dans les glacières isothermes, les sacs et les articles de boisson. Pour son troisième trimestre clos le 3 octobre 2026, YETI a publié un chiffre d'affaires net de 509,4 millions de dollars (+4 % en glissement annuel, porté par la croissance de 8 % de Drinkware) et un BPA ajusté de 0,91 $ (+49 %). L'entreprise a actualisé sa prévision de croissance ajustée du chiffre d'affaires pour l'exercice 2026 à environ 6 %, parallèlement aux remises du Black Friday de novembre.
@@ -121,3 +123,6 @@ En novembre 2026, TechRadar et Popular Science ont signalé des réductions de 2
 ## Citer cette page
 
 Mimirwiki. "YETI Holdings." Version d4b5d271, 2026-11-28. https://mimirwiki.com/fr/wiki/yeti-holdings
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/yeti-holdings](https://mimirwiki.com/fr/wiki/yeti-holdings)

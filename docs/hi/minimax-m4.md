@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/minimax-m4
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/minimax-m4](https://mimirwiki.com/hi/wiki/minimax-m4)
+
 # MiniMax M4
 
 > MiniMax M4 मूल रूप से बहुमाध्यमी मिक्सचर-ऑफ-एक्सपर्ट्स (MoE) का प्रमुख मॉडल है, जिसे MiniMax ने 3 दिसंबर 2026 को पेश किया। इसमें कुल 2.74 ट्रिलियन पैरामीटर, प्रति टोकन 66 अरब सक्रिय पैरामीटर और 10 लाख टोकन की संदर्भ विंडो है। इसे सीमित संगणन संसाधनों के साथ अलग-अलग प्रकार के चिप वाले परिवेशों में चलने के लिए बनाया गया है। 6 दिसंबर 2026 तक यह MiniMax API (प्रति 10 लाख इनपुट टोकन $0.80 और आउटपुट टोकन $3.10), M Plan और MiniMax Code के माध्यम से उपलब्ध था। इसके खुले मॉडल भार बाद में जारी करने की घोषणा की गई थी।
@@ -120,3 +122,6 @@ MiniMax M4 की मिक्सचर-ऑफ-एक्सपर्ट्स (M
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "MiniMax M4." संस्करण 679e60d3, 2026-12-06. https://mimirwiki.com/hi/wiki/minimax-m4
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/minimax-m4](https://mimirwiki.com/hi/wiki/minimax-m4)

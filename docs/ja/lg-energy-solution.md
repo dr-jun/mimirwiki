@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/lg-energy-solution
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/lg-energy-solution](https://mimirwiki.com/ja/wiki/lg-energy-solution)
+
 # LGエナジーソリューション
 
 > 韓国、欧州、北米で計15カ所の生産拠点を運営するLGエナジーソリューションは、北米でのESS・EV向け電池の出荷拡大により、2026年第3四半期の連結売上高が9兆6,000億ウォン（前四半期比27.6％増）、営業利益が7,560億ウォンとなった。2026年12月6日未明に外部からのサイバー攻撃を検知し、全15工場の生産を予防的に停止した。同社は翌7日、韓国標準時午後3時時点で15拠点のうち7拠点がシステムの点検を終え、生産を再開したと発表した。
@@ -114,3 +116,6 @@ LGエナジーソリューションは、サイバー攻撃を関係当局に報
 ## このページを引用する
 
 Mimirwiki. "LGエナジーソリューション." 版 bb376784, 2026-12-07. https://mimirwiki.com/ja/wiki/lg-energy-solution
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/lg-energy-solution](https://mimirwiki.com/ja/wiki/lg-energy-solution)

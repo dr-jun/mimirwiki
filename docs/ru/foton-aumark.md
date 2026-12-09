@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foton-aumark
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/foton-aumark](https://mimirwiki.com/ru/wiki/foton-aumark)
+
 # Foton Aumark
 
 > Foton Aumark представляет собой линейку малотоннажных грузовиков китайской компании Beiqi Foton Motor Co., Ltd. В неё входят дизельные версии с двигателями Cummins, включая Aumark S, и электрические версии eAUMARK. 7 декабря 2026 года BAIC Foton объявила о поставке в Индонезии более 10 000 грузовиков Aumark для сельскохозяйственных перевозок и отдельно сообщила о планах по местной сборке, развитию дилерской сети и расширению присутствия в сегменте электрического коммерческого транспорта.
@@ -124,3 +126,6 @@ PT Indomobil Global Transportasi занимается дистрибуцией �
 ## Цитировать эту страницу
 
 Mimirwiki. "Foton Aumark." Версия ac548453, 2026-12-07. https://mimirwiki.com/ru/wiki/foton-aumark
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/foton-aumark](https://mimirwiki.com/ru/wiki/foton-aumark)

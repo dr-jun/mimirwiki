@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/dallas-mavericks](https://mimirwiki.com/wiki/dallas-mavericks)
+
 # Dallas Mavericks
 
 > The Dallas Mavericks are an NBA Western Conference team based in Dallas (11-7 as of 2026-11-25). On 2026-11-24, Dallas defeated the Denver Nuggets 120-101 behind 24 points and 12 assists from Cooper Flagg, extending its win streak to four and improving to 3-0 in Emirates NBA Cup West Group A.
@@ -130,3 +132,6 @@ Following the win over Denver, Dallas holds an 11-7 overall record, ranking eigh
 ## Cite this page
 
 Mimirwiki. "Dallas Mavericks." Version 72bba521, 2026-11-25. https://mimirwiki.com/wiki/dallas-mavericks
+---
+
+Canonical page: [https://mimirwiki.com/wiki/dallas-mavericks](https://mimirwiki.com/wiki/dallas-mavericks)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act)
+
 # Акт ЕС об ускорении промышленного развития
 
 > Акт ЕС об ускорении промышленного развития (IAA) предложен Еврокомиссией 4 марта 2026 года. Его цель состоит в том, чтобы к 2035 году довести долю обрабатывающей промышленности до 20% ВВП ЕС. Для этого предложены критерии производства в ЕС и низких выбросов углерода при госзакупках и субсидировании в производстве стали, цемента, алюминия, автомобилей и чистых технологий. На 3 декабря 2026 года страны ЕС расходились во мнениях о допуске третьих стран к этим схемам в отношении электромобилей и компонентов.
@@ -124,3 +126,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Акт ЕС об ускорении промышленного развития." Версия c7844b00, 2026-12-04. https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act)

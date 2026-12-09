@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/social-security-full-retirement-age](https://mimirwiki.com/wiki/social-security-full-retirement-age)
+
 # Social Security Full Retirement Age
 
 > Under federal Social Security law (42 U.S.C. §416 and 20 CFR §404.409), Full Retirement Age rose gradually from 65 for people born before 1938 to 67 for those born in 1960 or later. Claiming as early as age 62 permanently reduces monthly benefits, while delaying past FRA increases benefits up to age 70. On November 20, 2026, the Claiming Age Clarity Act (H.R. 5284) was signed into law, directing the Social Security Administration to replace the term 'full retirement age' with 'standard monthly benefit age' in agency materials without changing statutory benefit ages.
@@ -119,3 +121,6 @@ Under Section 2 of H.R. 5284, the Commissioner of Social Security must implement
 ## Cite this page
 
 Mimirwiki. "Social Security Full Retirement Age." Version 98df8130, 2026-11-29. https://mimirwiki.com/wiki/social-security-full-retirement-age
+---
+
+Canonical page: [https://mimirwiki.com/wiki/social-security-full-retirement-age](https://mimirwiki.com/wiki/social-security-full-retirement-age)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/epstein-files-transparency-act-ii
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/es/wiki/epstein-files-transparency-act-ii)
+
 # Ley de Transparencia de los Archivos de Epstein II
 
 > La Ley de Transparencia de los Archivos de Epstein II (H.R. 185) es un proyecto federal bipartidista aprobado por la Cámara de Representantes el 1 de diciembre de 2026 por 419 votos contra 4 y por el Senado el 2 de diciembre por consentimiento unánime. La Oficina de Publicaciones del Gobierno publicó el texto definitivo el 4 de diciembre. El proyecto añade el artículo 4 a la Ley Pública 119-38 y permite a fiscales generales estatales, fiscales de distrito y víctimas solicitar medidas por vía acelerada contra el fiscal general de Estados Unidos ante tribunales federales. Al 6 de diciembre de 2026, la firma presidencial y la promulgación seguían sin confirmarse.
@@ -119,3 +121,6 @@ Al 6 de diciembre de 2026, constaba que el texto definitivo se había registrado
 ## Citar esta página
 
 Mimirwiki. "Ley de Transparencia de los Archivos de Epstein II." Versión 592b6877, 2026-12-06. https://mimirwiki.com/es/wiki/epstein-files-transparency-act-ii
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/epstein-files-transparency-act-ii](https://mimirwiki.com/es/wiki/epstein-files-transparency-act-ii)

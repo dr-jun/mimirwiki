@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/samsung-electronics-dividends](https://mimirwiki.com/ko/wiki/samsung-electronics-dividends)
+
 # 삼성전자 배당금 (Samsung Electronics Dividends)
 
 > 삼성전자 배당금은 2024~2026년 주주환원 정책에 따라 보통주·우선주 주주에게 지급되는 분기·특별 현금배당이다. 2026년 3분기 배당은 9월 30일 기준일 주주를 대상으로 10월 29일 이사회가 주당 4,601원(총 약 30조 원)을 결의해 11월 27일 지급하기로 공시했다.
@@ -119,3 +121,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "삼성전자 배당금 (Samsung Electronics Dividends)." 버전 17397d4a, 2026-11-28. https://mimirwiki.com/ko/wiki/samsung-electronics-dividends
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/samsung-electronics-dividends](https://mimirwiki.com/ko/wiki/samsung-electronics-dividends)

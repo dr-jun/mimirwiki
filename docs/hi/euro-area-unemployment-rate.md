@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/euro-area-unemployment-rate](https://mimirwiki.com/hi/wiki/euro-area-unemployment-rate)
+
 # यूरो क्षेत्र की बेरोज़गारी दर
 
 > यूरोस्टैट की यह मासिक दर ILO के मानदंडों के आधार पर यूरो का उपयोग करने वाले देशों के श्रम बल में 15 से 74 वर्ष के बेरोज़गार लोगों का मौसमी रूप से समायोजित अनुपात बताती है। 2 दिसंबर 2026 को जारी आँकड़ों के अनुसार, अक्टूबर 2026 में यूरो क्षेत्र की दर बढ़कर 6.6% (11.632 मिलियन लोग) हो गई, जबकि पूरे यूरोपीय संघ की दर 6.2% पर स्थिर रही।
@@ -124,3 +126,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "यूरो क्षेत्र की बेरोज़गारी दर." संस्करण 8a06f878, 2026-12-03. https://mimirwiki.com/hi/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/euro-area-unemployment-rate](https://mimirwiki.com/hi/wiki/euro-area-unemployment-rate)

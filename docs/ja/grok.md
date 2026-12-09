@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/grok
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/grok](https://mimirwiki.com/ja/wiki/grok)
+
 # Grok
 
 > xAI（SpaceX Super Intelligence LLC）が開発したGrokは、3,140億パラメータのオープンウェイトMixture-of-Expertsモデル「Grok-1」（Apache 2.0）およびGrok-2（2024年）から、2026年後半のフラッグシップモデルGrok 4.7（`grok-4.7`）へと発展した。Grok 4.7は50万トークンのコンテキストウィンドウ、2026年5月の知識カットオフ、設定可能な暗号化推論機能を備え、API料金は入力100万トークンあたり2.00ドル、出力100万トークンあたり6.00ドルである。2026年10月12日、xAIはGrok、Grok Bot、Cursorコーディングエージェント、X Premiumを単一の週間共有AI利用枠に統合した「The X Subscription」（月額$0 Free、$8 Plus、$30 Premium、$100 Super、$200 Ultra）を開始した。
@@ -165,3 +167,6 @@ xAI APIのレート制限は、1秒あたりリクエスト数（RPS：RPM / 48�
 ## このページを引用する
 
 Mimirwiki. "Grok." 版 a379dc75, 2026-11-23. https://mimirwiki.com/ja/wiki/grok
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/grok](https://mimirwiki.com/ja/wiki/grok)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/fc-barcelona](https://mimirwiki.com/ko/wiki/fc-barcelona)
+
 # FC 바르셀로나
 
 > FC 바르셀로나는 한지 플릭 감독이 이끄는 스페인 프로 축구 구단이다. 2026년 11월 25일 바쿠 원정으로 열린 UEFA 챔피언스리그 리그 단계 5차전에서 앤서니 고든의 멀티골과 카림 아데예미, 가브리엘 제주스의 득점으로 사바흐 FK에 4-1 승리를 거뒀다.
@@ -113,3 +115,6 @@ FC 바르셀로나가 원정에서 4-1로 승리했습니다. 앤서니 고든�
 ## 이 문서 인용하기
 
 Mimirwiki. "FC 바르셀로나." 버전 e183ed75, 2026-11-25. https://mimirwiki.com/ko/wiki/fc-barcelona
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/fc-barcelona](https://mimirwiki.com/ko/wiki/fc-barcelona)

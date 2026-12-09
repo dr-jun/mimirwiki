@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/aleutian-subduction-zone
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/aleutian-subduction-zone](https://mimirwiki.com/hi/wiki/aleutian-subduction-zone)
+
 # अल्यूशियन प्रविष्टन क्षेत्र
 
 > अल्यूशियन प्रविष्टन क्षेत्र एक सक्रिय अभिसारी सीमा है, जहाँ प्रशांत प्लेट उत्तर अमेरिकी प्लेट के नीचे धँसती है। इससे अक्सर बड़े भूकंप आते हैं और पूरे उत्तरी प्रशांत क्षेत्र में सुनामी का खतरा रहता है। 30 नवंबर 2026 UTC (स्थानीय समय के अनुसार 29 नवंबर) को USGS ने अलास्का के अट्टू स्टेशन से 295 किमी पूर्व-दक्षिणपूर्व में 10 किमी की गहराई पर 7.4 परिमाण का भूकंप दर्ज किया।
@@ -116,3 +118,6 @@ USGS के समीक्षित आँकड़ों (घटना `aka202
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "अल्यूशियन प्रविष्टन क्षेत्र." संस्करण cf125f3f, 2026-11-30. https://mimirwiki.com/hi/wiki/aleutian-subduction-zone
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/aleutian-subduction-zone](https://mimirwiki.com/hi/wiki/aleutian-subduction-zone)

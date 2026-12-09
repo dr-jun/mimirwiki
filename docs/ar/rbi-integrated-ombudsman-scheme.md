@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/rbi-integrated-ombudsman-scheme
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme)
+
 # النظام المتكامل لأمين المظالم لدى بنك الاحتياطي الهندي
 
 > يوفر النظام المتكامل لأمين المظالم لدى بنك الاحتياطي الهندي (RB-IOS) آلية موحدة ومجانية لمعالجة شكاوى عملاء المصارف المشمولة، وشركات التمويل غير المصرفية المحددة، والجهات غير المصرفية المصدرة لأدوات الدفع المسبق، وشركات المعلومات الائتمانية، وفق نموذج «أمة واحدة، أمين مظالم واحد». بدأ العمل بنسخة 2026 في 1 يوليو 2026، لتحل محل نسخة 2021. وفي 2 ديسمبر 2026، نشر البنك التقرير السنوي للنظام لعام 2025-2026، الذي يغطي الفترة من أبريل 2025 إلى مارس 2026 في ظل نسخة 2021.
@@ -121,3 +123,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "النظام المتكامل لأمين المظالم لدى بنك الاحتياطي الهندي." الإصدار 299585c4, 2026-12-05. https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme](https://mimirwiki.com/ar/wiki/rbi-integrated-ombudsman-scheme)

@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-international-trade-in-goods-and-services
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services)
+
 # التجارة الدولية للولايات المتحدة في السلع والخدمات
 
 > تقرير شهري مشترك يصدره مكتب الإحصاء الأمريكي ومكتب التحليل الاقتصادي، ويجمع بيانات تجارة السلع والخدمات على أساس ميزان المدفوعات. وأظهر تقرير أكتوبر 2026، الصادر في 8 ديسمبر 2026، اتساع العجز التجاري بمقدار 15.7 مليار دولار إلى 120.3 مليار دولار، مع صادرات بلغت 331.4 مليار دولار وواردات بلغت 451.6 مليار دولار. وبلغ عجز تجارة السلع 150.3 مليار دولار، قابله جزئياً فائض في تجارة الخدمات قدره 30.0 مليار دولار.
@@ -124,3 +126,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "التجارة الدولية للولايات المتحدة في السلع والخدمات." الإصدار 7fddd3a1, 2026-12-08. https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services](https://mimirwiki.com/ar/wiki/us-international-trade-in-goods-and-services)

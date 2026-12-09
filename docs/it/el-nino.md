@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/el-nino
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/el-nino](https://mimirwiki.com/it/wiki/el-nino)
+
 # El Niño
 
 > El Niño è la fase calda del modello climatico El Niño-Oscillazione Meridionale (ENSO) dell'Oceano Pacifico, caratterizzato da temperature superficiali del mare equatoriali sopra la media che rimodellano il tempo globale. Il 12 novembre 2026, il Climate Prediction Center della NOAA ha previsto una probabilità superiore al 79% che un El Niño da forte a molto forte persista da gennaio a marzo 2027, con condizioni favorevoli a un nord degli Stati Uniti più caldo e a un sud più piovoso.
@@ -123,3 +125,6 @@ No. La previsione della NOAA indica probabilità più elevate di condizioni più
 ## Cita questa pagina
 
 Mimirwiki. "El Niño." Versione e378808e, 2026-11-27. https://mimirwiki.com/it/wiki/el-nino
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/el-nino](https://mimirwiki.com/it/wiki/el-nino)

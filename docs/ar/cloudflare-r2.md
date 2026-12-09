@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/cloudflare-r2
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/cloudflare-r2](https://mimirwiki.com/ar/wiki/cloudflare-r2)
+
 # Cloudflare R2
 
 > أعلنت Cloudflare عن خدمة R2 المُدارة لتخزين الكائنات في 28 سبتمبر 2021، وأتاحتها للجميع في 21 سبتمبر 2022. تحفظ الخدمة الكائنات في حاويات يمكن الوصول إليها عبر واجهة متوافقة مع Amazon S3 أو عبر آليات الربط المدمجة في Cloudflare Workers، من دون رسوم لنقل البيانات الصادرة عبر الإنترنت. تُحسب التكلفة بحسب حجم البيانات المخزنة وعمليات الفئتين A وB، مع رسوم لاسترجاع البيانات من فئة التخزين قليل الوصول. وتتمتع العمليات المباشرة على كائنات R2 باتساق قوي عالميًا.
@@ -124,3 +126,6 @@ Cloudflare R2 خدمة مُدارة وموزعة لتخزين الكائنات،
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "Cloudflare R2." الإصدار 6059d0a7, 2026-12-04. https://mimirwiki.com/ar/wiki/cloudflare-r2
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/cloudflare-r2](https://mimirwiki.com/ar/wiki/cloudflare-r2)

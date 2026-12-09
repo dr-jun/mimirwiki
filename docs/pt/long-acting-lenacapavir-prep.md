@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/long-acting-lenacapavir-prep
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/pt/wiki/long-acting-lenacapavir-prep)
+
 # PrEP com lenacapavir de ação prolongada
 
 > Em 14 de julho de 2025, a Organização Mundial da Saúde (OMS) recomendou o lenacapavir injetável como opção adicional de prevenção do HIV e divulgou estratégias atualizadas de testagem para a PrEP injetável de ação prolongada. Na União Europeia, a Agência Europeia de Medicamentos (EMA) publicou o Relatório Público Europeu de Avaliação do Yeytuo (lenacapavir) para adultos e adolescentes com peso de pelo menos 35 kg e risco aumentado de infecção pelo HIV-1. A testagem para HIV-1 é obrigatória antes do início do esquema e de cada injeção semestral.
@@ -115,3 +117,6 @@ Não. A apresentação geral do Yeytuo publicada pela EMA afirma que a PrEP com 
 ## Citar esta página
 
 Mimirwiki. "PrEP com lenacapavir de ação prolongada." Versão 0bcad7d4, 2026-11-29. https://mimirwiki.com/pt/wiki/long-acting-lenacapavir-prep
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/long-acting-lenacapavir-prep](https://mimirwiki.com/pt/wiki/long-acting-lenacapavir-prep)

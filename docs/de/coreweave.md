@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/coreweave
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/coreweave](https://mimirwiki.com/de/wiki/coreweave)
+
 # CoreWeave
 
 > CoreWeave zählt zu den bedeutenden KI-Cloud-Anbietern der sogenannten Neoclouds und kombiniert NVIDIA-Cluster der Generationen Hopper, Blackwell und Vera Rubin mit Kubernetes, Slurm und CoreWeave Forge. Für das am 30. September 2026 beendete dritte Quartal meldete das Unternehmen 3,7 Mrd. US-Dollar Umsatz (+168 % gegenüber dem Vorjahresquartal), 379 Mio. US-Dollar bereinigtes operatives Ergebnis, einen Auftragsbestand von rund 133 Mrd. US-Dollar und mehr als 1,7 Gigawatt elektrische Leistung im laufenden Betrieb. Die kapitalintensive Expansion stützt sich auf besicherte Kredite, Kundenvorauszahlungen und operative Cashflows.
@@ -112,3 +114,6 @@ Laut dem Quartalsbericht auf Formblatt 10-Q für das dritte Quartal 2026 waren z
 ## Diese Seite zitieren
 
 Mimirwiki. "CoreWeave." Version 70c0ef37, 2026-12-07. https://mimirwiki.com/de/wiki/coreweave
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/coreweave](https://mimirwiki.com/de/wiki/coreweave)

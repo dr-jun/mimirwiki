@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-semiconductor-exports
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/korea-semiconductor-exports](https://mimirwiki.com/ko/wiki/korea-semiconductor-exports)
+
 # 한국 반도체 수출 통계
 
 > 한국 반도체 수출 통계는 관세청의 10일·20일 잠정치와 매월 1일 산업통상부 월간 수출입 동향으로 발표되는 통관 기준 공식 통계이다. 2026년 12월 1일 발표에서 11월 반도체 수출은 629억 8,000만 달러(+264.9%)로 사상 최대를 기록해 전체 수출(1,216억 4,000만 달러)의 51.8%를 넘겼으며, 연간 누적 수출도 1조 518억 달러를 돌파했다.
@@ -122,3 +124,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 반도체 수출 통계." 버전 4ca1f53a, 2026-12-01. https://mimirwiki.com/ko/wiki/korea-semiconductor-exports
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/korea-semiconductor-exports](https://mimirwiki.com/ko/wiki/korea-semiconductor-exports)

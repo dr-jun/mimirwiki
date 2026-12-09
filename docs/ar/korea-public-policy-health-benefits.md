@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/korea-public-policy-health-benefits
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits)
+
 # استحقاقات السياسات الصحية العامة في كوريا الجنوبية
 
 > استحقاقات السياسات الصحية العامة في كوريا الجنوبية إطار مقترح لسداد التأمين الصحي الوطني، أعلنته وزارة الصحة والرفاه في 27 نوفمبر 2026. يُستهدف تطبيقه في 1 يناير 2027، ويكافئ المستشفيات على الحفاظ على الرعاية الأساسية في المناطق، ويعفي المرضى من التكاليف المباشرة على الإضافات المحددة للرسوم الإقليمية.
@@ -119,3 +121,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "استحقاقات السياسات الصحية العامة في كوريا الجنوبية." الإصدار 9082f677, 2026-11-28. https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits)

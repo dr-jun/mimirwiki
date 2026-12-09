@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-household-finance-and-welfare-survey
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/pt/wiki/korea-household-finance-and-welfare-survey)
+
 # Pesquisa sobre Finanças e Condições de Vida dos Domicílios na Coreia do Sul
 
 > A Pesquisa sobre Finanças e Condições de Vida dos Domicílios é realizada anualmente pelo Ministério de Dados e Estatística da Coreia do Sul, pelo Banco da Coreia e pelo Serviço de Supervisão Financeira. Os resultados de 2026, divulgados em 3 de dezembro, apontam ativos médios de 594,78 milhões de wons sul-coreanos (KRW) e passivos médios de 96,79 milhões de KRW no fim de março de 2026. Em 2025, a renda domiciliar média foi de 75,87 milhões de KRW e o coeficiente de Gini foi de 0,327.
@@ -123,3 +125,6 @@ A pesquisa é elaborada em conjunto pelo Ministério de Dados e Estatística da 
 ## Citar esta página
 
 Mimirwiki. "Pesquisa sobre Finanças e Condições de Vida dos Domicílios na Coreia do Sul." Versão aff478db, 2026-12-04. https://mimirwiki.com/pt/wiki/korea-household-finance-and-welfare-survey
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/korea-household-finance-and-welfare-survey](https://mimirwiki.com/pt/wiki/korea-household-finance-and-welfare-survey)

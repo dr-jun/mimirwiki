@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/spacex-starship](https://mimirwiki.com/zh/wiki/spacex-starship)
+
 # SpaceX 星舰（SpaceX Starship）
 
 > 2026 年 11 月 13 日至 14 日，SpaceX 在得克萨斯州博卡奇卡星舰基地（Starbase）2 号发射台（Pad 2）完成了升级版星舰 V3 火箭（22 号助推器与箭体刻有“Don't Panic”字样的 42 号飞船）的第 15 次综合飞行测试（IFT-15）。在 33 台猛禽 3（Raptor 3）发动机提供超过 1800 万磅起飞推力的驱动下，IFT-15 部署了 26 颗星链 V3（Starlink V3）卫星，在长达 22 小时的任务中绕地球飞行 14 圈，随后于 2026 年 11 月 14 日 21:20:02 UTC（美国东部标准时间下午 4:20）完成了航天史上首次由发射塔“筷子”机械臂捕获轨道级星舰上面级的壮举；22 号助推器则因低燃料警报与制导导航控制（GNC）中止判定，自主改道至墨西哥湾近海溅落。
@@ -130,3 +132,6 @@ SpaceX 目前在得克萨斯州博卡奇卡的星舰基地（含 2 号发射台�
 ## 引用本页
 
 Mimirwiki. "SpaceX 星舰（SpaceX Starship）." 版本 a2bd7e50, 2026-11-23. https://mimirwiki.com/zh/wiki/spacex-starship
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/spacex-starship](https://mimirwiki.com/zh/wiki/spacex-starship)

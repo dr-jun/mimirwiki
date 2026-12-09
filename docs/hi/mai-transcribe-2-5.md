@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/mai-transcribe-2-5
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/mai-transcribe-2-5](https://mimirwiki.com/hi/wiki/mai-transcribe-2-5)
+
 # MAI-Transcribe-2.5
 
 > MAI-Transcribe-2.5 Microsoft AI द्वारा आंतरिक रूप से विकसित बहुभाषी स्वचालित वाक् पहचान (ASR) मॉडल है और MAI-Transcribe-2 का उत्तराधिकारी है। 1 दिसंबर 2026 के मॉडल कार्ड के अनुसार, यह 65 भाषाओं का समर्थन करता है और इसमें स्वचालित भाषा पहचान, वक्ताओं की अलग-अलग पहचान (स्पीकर डायरीज़ेशन), शब्द-स्तरीय टाइमस्टैम्प और 10,000 शब्दों तक को प्राथमिकता देने की सुविधा है। Microsoft के 21 भाषाओं वाले बेंचमार्क में इसकी औसत शब्द त्रुटि दर (WER) 7.45% रही। OpenRouter ने 3 दिसंबर 2026 को इसका API $0.10 प्रति घंटे की दर पर सूचीबद्ध किया और 60 भाषाओं का समर्थन बताया।
@@ -119,3 +121,6 @@ OpenRouter पर मॉडल की सूचीबद्ध दर $0.10 प�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "MAI-Transcribe-2.5." संस्करण 44ec794c, 2026-12-04. https://mimirwiki.com/hi/wiki/mai-transcribe-2-5
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/mai-transcribe-2-5](https://mimirwiki.com/hi/wiki/mai-transcribe-2-5)

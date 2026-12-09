@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/trump-accounts
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/trump-accounts](https://mimirwiki.com/hi/wiki/trump-accounts)
+
 # ट्रंप अकाउंट्स
 
 > ट्रंप अकाउंट्स वैध सोशल सिक्योरिटी नंबर वाले 18 वर्ष से कम उम्र के बच्चों के लिए कर-लाभ वाले अमेरिकी पारंपरिक IRA खाते हैं। विकास अवधि (18 वर्ष के होने से पहले के वर्ष की 31 दिसंबर तक) के दौरान धन को कम शुल्क वाले अमेरिकी इक्विटी इंडेक्स फंड या ETF में ही रखना होता है, वार्षिक निजी योगदान की सीमा $5,000 है और निकासी पर काफी हद तक रोक रहती है; 2025 से 2028 के बीच जन्मे अमेरिकी नागरिक फॉर्म 4547 के माध्यम से $1,000 के एकमुश्त संघीय पायलट योगदान का विकल्प भी चुन सकते हैं।
@@ -133,3 +135,6 @@ $1,000 के संघीय पायलट योगदान के लि�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ट्रंप अकाउंट्स." संस्करण f992e8fa, 2026-12-01. https://mimirwiki.com/hi/wiki/trump-accounts
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/trump-accounts](https://mimirwiki.com/hi/wiki/trump-accounts)

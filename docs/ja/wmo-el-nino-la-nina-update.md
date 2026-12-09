@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wmo-el-nino-la-nina-update
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ja/wiki/wmo-el-nino-la-nina-update)
+
 # WMOエルニーニョ／ラニーニャ最新情報
 
 > WMOエルニーニョ／ラニーニャ最新情報は、世界気象機関が全球季節予報作成センターの予測をもとに発表する国際的な季節気候見通しである。2026年12月3日公表の11月版で、WMOは今回のエルニーニョが1950年の近代的な観測記録開始以来最も強いと報告した。エルニーニョが続く確率は、2027年3月までがほぼ100%、同年2～4月が90%、3～5月が80%と予測された。
@@ -126,3 +128,6 @@ WMOは2026年12月3日の発表で、今回のエルニーニョが1950年に近
 ## このページを引用する
 
 Mimirwiki. "WMOエルニーニョ／ラニーニャ最新情報." 版 4743c5b0, 2026-12-08. https://mimirwiki.com/ja/wiki/wmo-el-nino-la-nina-update
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/wmo-el-nino-la-nina-update](https://mimirwiki.com/ja/wiki/wmo-el-nino-la-nina-update)

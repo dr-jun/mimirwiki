@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/cw-lrd-z10
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/cw-lrd-z10](https://mimirwiki.com/ko/wiki/cw-lrd-z10)
+
 # CW-LRD-z10
 
 > 2026년 11월 24일 천체물리학저널 레터스(ApJL)에 게재되고 11월 25일 도쿄대학교 Kavli IPMU가 발표한 CW-LRD-z10은 분광 적색편이 z = 10.36으로 빅뱅 약 4억 5,000만 년 뒤의 시기에 해당한다. 연구진은 현재까지 관측된 가장 먼 작은 붉은 점 후보로 제시했으나, 천체의 최종 분류와 초대질량 블랙홀 존재·질량 확정을 위해서는 추가 관측이 필요하다.
@@ -114,3 +116,6 @@ EMBER 연구와 Kavli IPMU 발표에 따르면 분광 적색편이 z = 10.36은 
 ## 이 문서 인용하기
 
 Mimirwiki. "CW-LRD-z10." 버전 b6210841, 2026-11-29. https://mimirwiki.com/ko/wiki/cw-lrd-z10
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/cw-lrd-z10](https://mimirwiki.com/ko/wiki/cw-lrd-z10)

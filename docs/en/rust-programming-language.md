@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/rust-programming-language](https://mimirwiki.com/wiki/rust-programming-language)
+
 # Rust (Programming Language)
 
 > On November 12, 2026, the Rust Release Team shipped the milestone Rust 1.100.0 stable release on its six-week release train. After 10 years and five prior stabilization attempts, Rust 1.100.0 stabilized the never type (!) in all type positions (making core::convert::Infallible a type alias for ! and setting the never-type fallback to ! across all editions), alongside the core Allocator trait (std::alloc::Allocator for Box and Vec), core::mem::DropGuard, core::mem::conjure_zst, Cargo's [lints.cargo] unused_dependencies check, a new intermediate build-dir layout, and Cargo dependency cooldowns (global-min-publish-age).
@@ -136,3 +138,6 @@ Rust Editions (2015, 2018, 2021, and 2024) are opt-in per-crate configurations i
 ## Cite this page
 
 Mimirwiki. "Rust (Programming Language)." Version b2420d8b, 2026-11-24. https://mimirwiki.com/wiki/rust-programming-language
+---
+
+Canonical page: [https://mimirwiki.com/wiki/rust-programming-language](https://mimirwiki.com/wiki/rust-programming-language)

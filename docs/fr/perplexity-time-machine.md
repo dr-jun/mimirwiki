@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/perplexity-time-machine
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/perplexity-time-machine](https://mimirwiki.com/fr/wiki/perplexity-time-machine)
+
 # Perplexity Time Machine
 
 > En transmettant à `POST /search` et à `POST /v1/context` un horodatage RFC 3339 dans `snapshot_as_of`, les développeurs peuvent effectuer des recherches web historiques sans fuite d’information provenant de données postérieures à cet instant et consulter les copies correspondantes. L’horodatage doit être compris entre la date de la requête et les 365 jours qui la précèdent. Pour les niveaux d’utilisation 1 à 5, Time Machine dispose d’un quota distinct de 50 requêtes au total par API.
@@ -113,3 +115,6 @@ L’API Search exclut les pages qui ne peuvent pas être affichées à l’insta
 ## Citer cette page
 
 Mimirwiki. "Perplexity Time Machine." Version 11b12c9b, 2026-11-30. https://mimirwiki.com/fr/wiki/perplexity-time-machine
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/perplexity-time-machine](https://mimirwiki.com/fr/wiki/perplexity-time-machine)

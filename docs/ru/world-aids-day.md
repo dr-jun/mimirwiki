@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/world-aids-day
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/world-aids-day](https://mimirwiki.com/ru/wiki/world-aids-day)
+
 # Всемирный день борьбы со СПИДом
 
 > Всемирный день борьбы со СПИДом отмечается 1 декабря с 1988 года. Он призван повышать осведомлённость о ВИЧ и содействовать равному доступу к профилактике, тестированию и антиретровирусной терапии. Тема ВОЗ и ЮНЭЙДС на 2026 год «Ликвидация СПИДа начинается с доступа к помощи» подчёркивает, что в 2025 году в мире 41,0 млн человек жили с ВИЧ, а почти 9 млн из них оставались без лечения.
@@ -129,3 +131,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Всемирный день борьбы со СПИДом." Версия 50fc866a, 2026-11-30. https://mimirwiki.com/ru/wiki/world-aids-day
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/world-aids-day](https://mimirwiki.com/ru/wiki/world-aids-day)

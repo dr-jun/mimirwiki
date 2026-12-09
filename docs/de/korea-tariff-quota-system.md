@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/korea-tariff-quota-system](https://mimirwiki.com/de/wiki/korea-tariff-quota-system)
+
 # Südkoreanisches Zollkontingentsystem
 
 > Nach Artikel 71 des südkoreanischen Zollgesetzes können Einfuhrzölle per Präsidialverordnung befristet um bis zu 40 Prozentpunkte gesenkt oder angehoben werden. Die Regelung gilt je nach Ware für die gesamte Einfuhrmenge oder bis zu einer Mengenobergrenze, für die eine Kontingentempfehlung des zuständigen Ministeriums erforderlich ist. Am 2. Dezember 2026 stellte die Regierung einen Entwurf für 2027 vor, der ab dem 1. Januar 2027 Zollentlastungen von 927,8 Milliarden KRW für 88 Waren der Industrie und des täglichen Bedarfs sowie einen Ausschluss von Kontingentempfehlungen für bis zu drei Jahre bei Verstößen vorsieht.
@@ -126,3 +128,6 @@ Nach Artikel 71 des Zollgesetzes kann die Regierung die Einfuhrzollsätze per Pr
 ## Diese Seite zitieren
 
 Mimirwiki. "Südkoreanisches Zollkontingentsystem." Version a676a732, 2026-12-06. https://mimirwiki.com/de/wiki/korea-tariff-quota-system
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/korea-tariff-quota-system](https://mimirwiki.com/de/wiki/korea-tariff-quota-system)

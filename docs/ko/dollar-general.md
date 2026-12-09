@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dollar-general
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/dollar-general](https://mimirwiki.com/ko/wiki/dollar-general)
+
 # 달러 제너럴
 
 > 달러 제너럴은 1939년 설립된 미국 대표 근린 할인점 기업으로, 2026년 10월 30일 기준 미국과 멕시코에 2만 1,220개 매장을 두고 소비재·식품·시즌 상품·기본 의류를 판매한다. 2026년 12월 3일 발표한 FY26 3분기(10월 30일 종료) 실적에서 순매출 111억 달러(+4.5%), 기존점 매출 +3.1%, 영업이익 4억 7,650만 달러(+11.9%), 희석 EPS 1.49달러(+16.4%)를 기록하고 연간 전망과 FY27 약 4,725건 부동산 계획을 제시했다.
@@ -125,3 +127,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "달러 제너럴." 버전 efcc7364, 2026-12-06. https://mimirwiki.com/ko/wiki/dollar-general
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/dollar-general](https://mimirwiki.com/ko/wiki/dollar-general)

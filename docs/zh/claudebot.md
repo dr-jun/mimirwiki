@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/claudebot
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/claudebot](https://mimirwiki.com/zh/wiki/claudebot)
+
 # ClaudeBot
 
 > ClaudeBot 是 Anthropic 运营的训练类网络爬虫，用于为生成式 AI 模型采集公开网络内容。Anthropic 将其与用于搜索索引的 Claude-SearchBot 以及用于用户发起请求的 Claude-User 区分开来。网站所有者可以通过 robots.txt 屏蔽或限制 ClaudeBot 的速率；自 2026 年 10 月 30 日起，Anthropic 也开始识别基于 IETF aipref 草案的训练偏好信号。
@@ -198,3 +200,6 @@ Anthropic, PBC 在 2026 年 11 月 17 日向 SEC 提交的 Form S-1 第 3 号修
 ## 引用本页
 
 Mimirwiki. "ClaudeBot." 版本 147eeb85, 2026-11-25. https://mimirwiki.com/zh/wiki/claudebot
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/claudebot](https://mimirwiki.com/zh/wiki/claudebot)

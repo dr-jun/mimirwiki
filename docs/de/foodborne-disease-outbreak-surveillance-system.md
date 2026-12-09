@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/de/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # Überwachungssystem für lebensmittelbedingte Krankheitsausbrüche (Foodborne Disease Outbreak Surveillance System, FDOSS)
 
 > Die CDC definiert einen lebensmittelbedingten Krankheitsausbruch als zwei oder mehr Fälle einer ähnlichen Erkrankung, die durch ein gemeinsames kontaminiertes Lebensmittel oder Getränk verursacht wurden. Über NORS erfasst FDOSS Ausbruchsdaten wie Zeitraum, Ort, Fallzahlen, verantwortliche Lebensmittel (klassifiziert nach dem IFSAC-Schema), Krankheitserreger, Setting (Umfeld) und Einflussfaktoren wie Kontamination, Vermehrung und Überleben. 2024 migrierte die CDC den öffentlichen NORS-Zugang zum BEAM Dashboard. Eine MMWR-Zusammenfassung vom März 2025 für die Jahre 2014 bis 2022 nennt rund 800 Ausbrüche pro Jahr in den USA.
@@ -121,3 +123,6 @@ Eine MMWR-Surveillance-Summary der CDC vom März 2025 für die Jahre 2014 bis 20
 ## Diese Seite zitieren
 
 Mimirwiki. "Überwachungssystem für lebensmittelbedingte Krankheitsausbrüche (Foodborne Disease Outbreak Surveillance System, FDOSS)." Version 2b261780, 2026-11-29. https://mimirwiki.com/de/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/de/wiki/foodborne-disease-outbreak-surveillance-system)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/language-server-protocol
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/language-server-protocol](https://mimirwiki.com/wiki/language-server-protocol)
+
 # Language Server Protocol (LSP)
 
 > The Language Server Protocol (LSP) is a standard JSON-RPC 2.0 protocol created by Microsoft, Red Hat, and Codenvy in 2016 to decouple programming-language tooling from individual code editors and IDEs. By separating the editor (client) from a standalone analysis process (language server) and negotiating capabilities during initialization, a single language server such as clangd can be reused across many editors. Version 3.18 (June 4, 2026) is the latest published specification.
@@ -121,3 +123,6 @@ LLVM's clangd is a prominent open-source language server that provides C and C++
 ## Cite this page
 
 Mimirwiki. "Language Server Protocol (LSP)." Version 54fb594c, 2026-12-04. https://mimirwiki.com/wiki/language-server-protocol
+---
+
+Canonical page: [https://mimirwiki.com/wiki/language-server-protocol](https://mimirwiki.com/wiki/language-server-protocol)

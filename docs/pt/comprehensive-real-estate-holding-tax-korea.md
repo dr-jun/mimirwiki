@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea)
+
 # Imposto Abrangente sobre Bens Imobiliários (Coreia do Sul)
 
 > O Imposto Abrangente sobre Bens Imobiliários da Coreia do Sul incide sobre imóveis residenciais com valor oficial acima de 900 milhões de wons (KRW) (1,2 bilhão de KRW para proprietários de uma única moradia por família) e sobre terrenos acima dos limites legais em 1º de junho. Para 2026, o NTS notificou cerca de 820.000 contribuintes (6,0 trilhões de KRW no total), com pagamento e pedidos de parcelamento até 15/12/2026 e pedidos de adiamento até 12/12/2026.
@@ -110,3 +112,6 @@ O contribuinte pode apresentar uma declaração voluntária pelo Hometax até 15
 ## Citar esta página
 
 Mimirwiki. "Imposto Abrangente sobre Bens Imobiliários (Coreia do Sul)." Versão 2465216e, 2026-11-26. https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-antimicrobial-stewardship-program
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/hi/wiki/korea-antimicrobial-stewardship-program)
+
 # कोरिया का रोगाणुरोधी दवाओं के विवेकपूर्ण उपयोग का कार्यक्रम
 
 > कोरिया रोग नियंत्रण और रोकथाम एजेंसी (KDCA) ने राष्ट्रीय स्वास्थ्य बीमा के वित्तपोषण से नवंबर 2024 में अस्पताल-आधारित एएसपी को तीन वर्षीय पायलट के रूप में शुरू किया। चिकित्सकों और फार्मासिस्टों की बहुविषयक टीमें एंटीबायोटिक पर्चों की समीक्षा करती हैं और आवश्यक हस्तक्षेप करती हैं। पहले वर्ष में 78 अस्पतालों ने 321,661 हस्तक्षेप किए, जिनमें 81.9% स्वीकार किए गए। 3 दिसंबर 2026 को घोषित KDCA के 2027 के बजट में राष्ट्रीय रोगाणुरोधी प्रतिरोध (AMR) कार्ययोजना का वित्तपोषण बढ़ाकर 3.7 अरब दक्षिण कोरियाई वॉन किया गया। इसमें स्थानीय जरूरतों के अनुरूप एएसपी की आधारभूत व्यवस्था के लिए धन शामिल है।
@@ -125,3 +127,6 @@ KDCA के 2027 के अंतिम बजट में राष्ट्�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "कोरिया का रोगाणुरोधी दवाओं के विवेकपूर्ण उपयोग का कार्यक्रम." संस्करण 9c97327c, 2026-12-05. https://mimirwiki.com/hi/wiki/korea-antimicrobial-stewardship-program
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/korea-antimicrobial-stewardship-program](https://mimirwiki.com/hi/wiki/korea-antimicrobial-stewardship-program)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/international-day-of-persons-with-disabilities
 ---
 
+> Canonical page: [https://mimirwiki.com/fr/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/fr/wiki/international-day-of-persons-with-disabilities)
+
 # Journée internationale des personnes handicapées
 
 > Proclamée en 1992 par la résolution 47/3 de l'Assemblée générale des Nations unies, la Journée internationale des personnes handicapées est observée chaque année le 3 décembre. L'édition 2026 marque le 20e anniversaire de l'adoption de la Convention relative aux droits des personnes handicapées (CDPH), le Siège de l'ONU ayant programmé un événement commémoratif virtuel le 3 décembre 2026, de 10 h 00 à 13 h 00 EST. Dans son message de 2026, le secrétaire général de l'ONU, António Guterres, relève que plus de 90 % des pays disposent désormais de lois garantissant les droits des personnes handicapées, tout en avertissant que les progrès concrets restent inégaux.
@@ -122,3 +124,6 @@ La journée du 3 décembre est une campagne annuelle non contraignante de sensib
 ## Citer cette page
 
 Mimirwiki. "Journée internationale des personnes handicapées." Version 754ea986, 2026-12-02. https://mimirwiki.com/fr/wiki/international-day-of-persons-with-disabilities
+---
+
+Canonical page: [https://mimirwiki.com/fr/wiki/international-day-of-persons-with-disabilities](https://mimirwiki.com/fr/wiki/international-day-of-persons-with-disabilities)

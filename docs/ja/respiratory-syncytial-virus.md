@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ja/wiki/respiratory-syncytial-virus)
+
 # 呼吸器合胞体ウイルス(RSV)
 
 > 呼吸器合胞体ウイルス(RSV)は、乳児、高齢者、基礎疾患のある人において重篤な下気道疾患を引き起こしうる一般的なウイルスです。2026年11月27日に公表された第47週の報告で、欧州疾病予防管理センター(ECDC)は、EU/EEAにおけるRSVの活動が全体としては依然として非常に低いものの、増加していると報告しました。
@@ -122,3 +124,6 @@ WHOによると、乳児(特に生後6か月未満)、65歳以上の高齢者、
 ## このページを引用する
 
 Mimirwiki. "呼吸器合胞体ウイルス(RSV)." 版 4b39ce4d, 2026-11-27. https://mimirwiki.com/ja/wiki/respiratory-syncytial-virus
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/respiratory-syncytial-virus](https://mimirwiki.com/ja/wiki/respiratory-syncytial-virus)

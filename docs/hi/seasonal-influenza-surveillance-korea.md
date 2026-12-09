@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/hi/wiki/seasonal-influenza-surveillance-korea)
+
 # दक्षिण कोरिया में मौसमी इन्फ्लुएंज़ा निगरानी
 
 > दक्षिण कोरिया में मौसमी इन्फ्लुएंज़ा निगरानी कोरिया रोग नियंत्रण और रोकथाम एजेंसी (KDCA) द्वारा चलाई जाने वाली सेंटिनल निगरानी प्रणाली है, जो बाह्य रोगी इन्फ्लुएंज़ा-जैसी बीमारी (ILI) दर, प्रयोगशाला वायरस पहचान दर और सेंटिनल अस्पताल भर्ती पर नज़र रखती है। सप्ताह 47 (15-21 नवंबर, 2026) के लिए KDCA ने प्रति 1,000 बाह्य रोगियों पर 41.1 ILI मामले बताए (लगातार पाँचवीं साप्ताहिक वृद्धि) और वायरस पहचान दर 33.1% से बढ़कर 37.7% हुई।
@@ -126,3 +128,6 @@ KDCA ने प्रति 1,000 बाह्य रोगियों पर 4
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "दक्षिण कोरिया में मौसमी इन्फ्लुएंज़ा निगरानी." संस्करण 54407fda, 2026-11-27. https://mimirwiki.com/hi/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/hi/wiki/seasonal-influenza-surveillance-korea)

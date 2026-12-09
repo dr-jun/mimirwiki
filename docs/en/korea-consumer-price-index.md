@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-consumer-price-index
 ---
 
+> Canonical page: [https://mimirwiki.com/wiki/korea-consumer-price-index](https://mimirwiki.com/wiki/korea-consumer-price-index)
+
 # Consumer Price Index of Korea
 
 > The Consumer Price Index of Korea is South Korea's official monthly inflation indicator compiled by the Ministry of Data and Statistics. Through the November 2026 release (120.40, -0.3% month-on-month, +2.7% year-on-year, core +2.9%), it used 2020 = 100 and 2022 weights. On December 8, 2026, the National Statistics Committee announced a 2025-base revision adding software subscriptions and EV charging fees and switching rent data to lease filings, with KOSIS tables transitioning on December 18, 2026.
@@ -144,3 +146,6 @@ Month-on-month change compares prices with the prior month (reflecting short-ter
 ## Cite this page
 
 Mimirwiki. "Consumer Price Index of Korea." Version b34a2db3, 2026-12-08. https://mimirwiki.com/wiki/korea-consumer-price-index
+---
+
+Canonical page: [https://mimirwiki.com/wiki/korea-consumer-price-index](https://mimirwiki.com/wiki/korea-consumer-price-index)

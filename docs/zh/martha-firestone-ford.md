@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/martha-firestone-ford
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/martha-firestone-ford](https://mimirwiki.com/zh/wiki/martha-firestone-ford)
+
 # 玛莎·费尔斯通·福特（Martha Firestone Ford）
 
 > 玛莎·费尔斯通·福特与丈夫威廉·克莱·福特于1963年买下底特律雄狮队，此后她拥有该球队超过60年。她于2014年至2020年6月担任主要所有人，之后由女儿希拉·福特·汉普接任。她于2026年11月24日去世，享年101岁。
@@ -113,3 +115,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "玛莎·费尔斯通·福特（Martha Firestone Ford）." 版本 3275164a, 2026-11-25. https://mimirwiki.com/zh/wiki/martha-firestone-ford
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/martha-firestone-ford](https://mimirwiki.com/zh/wiki/martha-firestone-ford)

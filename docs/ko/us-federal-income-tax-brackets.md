@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets)
+
 # 미국 연방 개인소득세 과세구간
 
 > 미국 연방 개인소득세는 전체 소득이 아니라 각 구간을 초과한 과세소득 부분에만 해당 한계세율(marginal rate)을 적용하는 누진 구조이다. 2026년 11월 5일 IRS는 세입절차(Revenue Procedure) 2026-35를 통해 2027 과세연도(통상 2028년 신고) 물가연동 조정을 공표했다. 2027년 표준공제는 단독 신고 16,600달러, 부부 합산 신고 33,200달러, 세대주 24,925달러로 상향되며, 최고 한계세율 37%는 단독 661,375달러 초과, 부부 합산 793,650달러 초과 과세소득에 적용된다.
@@ -124,3 +126,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "미국 연방 개인소득세 과세구간." 버전 ce552dc3, 2026-12-09. https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets)

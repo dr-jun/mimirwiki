@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/molmoweb-2
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/molmoweb-2](https://mimirwiki.com/hi/wiki/molmoweb-2)
+
 # MolmoWeb 2
 
 > MolmoWeb 2 खुले दृश्य वेब एजेंटों का परिवार है, जिसे एलन इंस्टीट्यूट फ़ॉर एआई (Ai2) ने 2 दिसंबर 2026 को Apache-2.0 लाइसेंस के तहत 4B, 9B और 27B संस्करणों में जारी किया। ये एजेंट Qwen3.5 और Qwen3.6 के बहुमाध्यमीय आधार मॉडलों पर बने हैं। इन्हें दो चरणों में पर्यवेक्षित फ़ाइन-ट्यूनिंग और फिर लाइव वेबसाइटों पर पुनर्बलन अधिगम से प्रशिक्षित किया गया। इनके मॉडल भार, डेटासेट, प्रशिक्षण कोड और मूल्यांकन उपकरण सार्वजनिक हैं।
@@ -128,3 +130,6 @@ Ai2 की तकनीकी रिपोर्ट के अनुसार, �
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "MolmoWeb 2." संस्करण f33983a5, 2026-12-07. https://mimirwiki.com/hi/wiki/molmoweb-2
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/molmoweb-2](https://mimirwiki.com/hi/wiki/molmoweb-2)

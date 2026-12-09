@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/google-search-services-history
 ---
 
+> Canonical page: [https://mimirwiki.com/es/wiki/google-search-services-history](https://mimirwiki.com/es/wiki/google-search-services-history)
+
 # Historial de los servicios de búsqueda de Google
 
 > El Historial de los servicios de búsqueda de Google permite gestionar la actividad guardada en Búsqueda, Maps, Shopping, Vuelos, Hoteles, Traductor y Noticias. El 30 de noviembre de 2026, Google anunció que durante los próximos meses implementaría en todo el mundo un control para seguir guardando el historial y excluir la actividad futura del entrenamiento de modelos de IA generativa.
@@ -114,3 +116,6 @@ El anuncio de Google del 30 de noviembre de 2026 especifica que el nuevo control
 ## Citar esta página
 
 Mimirwiki. "Historial de los servicios de búsqueda de Google." Versión 42b4f9ed, 2026-12-01. https://mimirwiki.com/es/wiki/google-search-services-history
+---
+
+Canonical page: [https://mimirwiki.com/es/wiki/google-search-services-history](https://mimirwiki.com/es/wiki/google-search-services-history)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qcd-instanton
 ---
 
+> Canonical page: [https://mimirwiki.com/it/wiki/qcd-instanton](https://mimirwiki.com/it/wiki/qcd-instanton)
+
 # Istantone della QCD
 
 > Un istantone della QCD rappresenta una transizione per effetto tunnel tra configurazioni topologicamente distinte del vuoto dell'interazione forte, prevista dal Modello standard. La transizione inverte la chiralità dei quark senza produrre materia netta. Nel preprint arXiv:2611.22092, pubblicato il 17 novembre 2026 e aggiornato il 1° dicembre 2026, la collaborazione ATLAS del CERN ha presentato la prima ricerca al LHC, basata su 1,6 nb^-1 di dati di collisioni protone-protone a 13 TeV a bassa luminosità. L'eccesso di eventi isotropi, con una significatività di 3,5 sigma, non costituisce una scoperta confermata.
@@ -121,3 +123,6 @@ Una bassa luminosità istantanea riduce al minimo la sovrapposizione di collisio
 ## Cita questa pagina
 
 Mimirwiki. "Istantone della QCD." Versione d4fc3dea, 2026-12-08. https://mimirwiki.com/it/wiki/qcd-instanton
+---
+
+Canonical page: [https://mimirwiki.com/it/wiki/qcd-instanton](https://mimirwiki.com/it/wiki/qcd-instanton)

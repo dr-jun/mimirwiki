@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/form-10-q
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/form-10-q](https://mimirwiki.com/ja/wiki/form-10-q)
+
 # Form 10-Q
 
 > Form 10-Qは、17 CFR §249.308a、§240.13a-13および§240.15d-13に基づき、対象となる米国企業が会計年度の最初の3四半期について提出する報告書である。第4四半期分の個別提出は不要である。提出期限は期末後、大規模早期提出会社と早期提出会社が40日以内、その他の登録会社が45日以内である。期中財務諸表は原則として未監査だが、Regulation S-X §210.10-01(d)により、提出前に独立した公認会計士によるレビューが必要となる。
@@ -123,3 +125,6 @@ Form 10-Qは1四半期を対象とし、会計士のレビューを受けた未�
 ## このページを引用する
 
 Mimirwiki. "Form 10-Q." 版 7a6b7bb9, 2026-12-04. https://mimirwiki.com/ja/wiki/form-10-q
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/form-10-q](https://mimirwiki.com/ja/wiki/form-10-q)

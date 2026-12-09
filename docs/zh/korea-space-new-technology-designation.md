@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/korea-space-new-technology-designation](https://mimirwiki.com/zh/wiki/korea-space-new-technology-designation)
+
 # 韩国太空新技术认定制度
 
 > 韩国太空新技术认定是由韩国航空宇宙院（KASA）管理的认证制度，旨在评估国产太空技术，并支持其商业化和政府采购。2026年11月25日，KASA公布第三轮四项认定，涉及卫星、运载火箭以及新增的太空生物类别，使认证范围超出了传统硬件领域。
@@ -115,3 +117,6 @@ KASA认定了Edelway的紧凑型SAR卫星信号单元、iOPS的卫星异常检�
 ## 引用本页
 
 Mimirwiki. "韩国太空新技术认定制度." 版本 a77a7cdb, 2026-11-28. https://mimirwiki.com/zh/wiki/korea-space-new-technology-designation
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/korea-space-new-technology-designation](https://mimirwiki.com/zh/wiki/korea-space-new-technology-designation)

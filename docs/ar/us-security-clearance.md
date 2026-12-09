@@ -27,6 +27,8 @@ translations:
   hi: https://mimirwiki.com/hi/wiki/us-security-clearance
 ---
 
+> Canonical page: [https://mimirwiki.com/ar/wiki/us-security-clearance](https://mimirwiki.com/ar/wiki/us-security-clearance)
+
 # التصريح الأمني في الولايات المتحدة
 
 > التصريح الأمني الأمريكي قرار فيدرالي تقديري بموجب الأمر التنفيذي 12968، يثبت الأهلية للاطلاع على المعلومات المصنفة في أحد مستويات السرية الثلاثة بحسب الحاجة إلى المعرفة. ويخضع اطلاع المتعاقدين للجزء 2004 من الباب 32 من مدونة اللوائح الفيدرالية، المنظّم للبرنامج الوطني للأمن الصناعي (NISP). وفي ديسمبر 2026، أفادت رويترز بأن وكالة الأمن القومي تدرس اشتراط تصاريح أمنية لأعمال التشفير الحساسة المعتمدة على الذكاء الاصطناعي في القطاع الخاص، ولم تُعتمد أي قاعدة رسمية بهذا الشأن.
@@ -123,3 +125,6 @@ translations:
 ## اقتبس هذه الصفحة
 
 Mimirwiki. "التصريح الأمني في الولايات المتحدة." الإصدار a3b24988, 2026-12-08. https://mimirwiki.com/ar/wiki/us-security-clearance
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/us-security-clearance](https://mimirwiki.com/ar/wiki/us-security-clearance)

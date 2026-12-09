@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/australia-digital-duty-of-care](https://mimirwiki.com/hi/wiki/australia-digital-duty-of-care)
+
 # ऑस्ट्रेलिया का डिजिटल देखभाल कर्तव्य (Digital Duty of Care)
 
 > ऑस्ट्रेलिया का डिजिटल देखभाल कर्तव्य ऑनलाइन सुरक्षा (संशोधन) (डिजिटल देखभाल कर्तव्य) विधेयक 2026 के तहत बनाया गया वैधानिक ढांचा है, जिसे संसद ने 25 नवंबर 2026 को पारित किया। इसके तहत प्लेटफ़ॉर्म, ऐप, गेम और AI चैटबॉट को उपयोगकर्ताओं को होने वाली गंभीर हानियों को सक्रिय रूप से कम करना होगा। इसके उल्लंघन पर वैश्विक टर्नओवर के 5% तक का दंड लग सकता है, और राजकीय स्वीकृति के बाद 12 महीने की संक्रमण अवधि है।
@@ -117,3 +119,6 @@ translations:
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ऑस्ट्रेलिया का डिजिटल देखभाल कर्तव्य (Digital Duty of Care)." संस्करण e8e13db0, 2026-11-28. https://mimirwiki.com/hi/wiki/australia-digital-duty-of-care
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/australia-digital-duty-of-care](https://mimirwiki.com/hi/wiki/australia-digital-duty-of-care)

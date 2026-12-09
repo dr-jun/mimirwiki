@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/euro-area-unemployment-rate
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ja/wiki/euro-area-unemployment-rate)
+
 # ユーロ圏の失業率
 
 > ユーロ圏の失業率は、ユーロ使用国の労働力人口に占める15～74歳の失業者の割合を、欧州統計局（Eurostat）がILO基準に基づいて毎月算出し、季節調整した指標である。2026年12月2日公表の同年10月分では、ユーロ圏は6.6%（失業者1,163万2,000人）に上昇し、EU全体は6.2%で横ばいだった。
@@ -124,3 +126,6 @@ Eurostatは国際労働機関（ILO）の基準に従い、調査対象週に就
 ## このページを引用する
 
 Mimirwiki. "ユーロ圏の失業率." 版 e8703d85, 2026-12-03. https://mimirwiki.com/ja/wiki/euro-area-unemployment-rate
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/euro-area-unemployment-rate](https://mimirwiki.com/ja/wiki/euro-area-unemployment-rate)

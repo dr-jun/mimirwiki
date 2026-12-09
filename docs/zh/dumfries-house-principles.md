@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dumfries-house-principles
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/dumfries-house-principles](https://mimirwiki.com/zh/wiki/dumfries-house-principles)
+
 # 邓弗里斯庄园人工智能原则
 
 > 《邓弗里斯庄园人工智能原则》源于2026年9月17日在苏格兰邓弗里斯庄园举行的人工智能峰会。迪奇利基金会于同年12月4日发布这十项自愿遵守、不具约束力的原则，英国国王查尔斯三世在白金汉宫主持招待会，以纪念其发布。原则强调审慎推进前沿技术，将安全、诚实和透明纳入设计，在事关重大的情形下由人承担责任，并公平分享人工智能带来的利益、分担其负担。
@@ -117,3 +119,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "邓弗里斯庄园人工智能原则." 版本 d0a39f53, 2026-12-05. https://mimirwiki.com/zh/wiki/dumfries-house-principles
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/dumfries-house-principles](https://mimirwiki.com/zh/wiki/dumfries-house-principles)

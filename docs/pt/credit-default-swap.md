@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/credit-default-swap
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/credit-default-swap](https://mimirwiki.com/pt/wiki/credit-default-swap)
+
 # Credit Default Swap (CDS)
 
 > Em um credit default swap (CDS), o comprador paga prêmios periódicos, cotados como um spread, ao vendedor de proteção, que liquida o contrato se o devedor de referência sofrer um evento de crédito definido, como inadimplência ou reestruturação. A ISDA, o BIS e o Trade Information Warehouse da DTCC acompanham dados de mercado e o ciclo de vida dos contratos. A alta do spread, como a do CDS de cinco anos da Oracle noticiada pela Reuters em 4 de dezembro de 2026, sinaliza maior risco de crédito percebido. A liquidez e as expectativas de recuperação também afetam o spread, o que impede interpretá-lo diretamente como probabilidade de inadimplência.
@@ -117,3 +119,6 @@ Como os CDS são negociados no mercado de balcão, os valores divulgados variam 
 ## Citar esta página
 
 Mimirwiki. "Credit Default Swap (CDS)." Versão b07dd783, 2026-12-05. https://mimirwiki.com/pt/wiki/credit-default-swap
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/credit-default-swap](https://mimirwiki.com/pt/wiki/credit-default-swap)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/microsoft-365](https://mimirwiki.com/ko/wiki/microsoft-365)
+
 # Microsoft 365
 
 > Microsoft 365는 Office 앱과 Exchange Online, Teams 등 클라우드 서비스를 묶은 제품군이다. 2026년 11월 20일자 사후 보고서 공개 사본(EX1550543/MO1550821)은 11월 12일 장애가 유지보수·Teams 트래픽 전환·피크 부하가 겹치며 드러난 Exchange Online 게이트웨이의 Windows 결함 때문이라고 밝혔으며, 장애 상태는 Microsoft 365 관리 센터, 공개 상태 페이지, X(@MSFT365status)에서 확인할 수 있다.
@@ -115,3 +117,6 @@ Microsoft 365 관리자는 Microsoft 365 관리 센터(admin.microsoft.com)의 �
 ## 이 문서 인용하기
 
 Mimirwiki. "Microsoft 365." 버전 ee0de2bd, 2026-11-25. https://mimirwiki.com/ko/wiki/microsoft-365
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/microsoft-365](https://mimirwiki.com/ko/wiki/microsoft-365)

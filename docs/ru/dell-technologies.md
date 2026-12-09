@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/dell-technologies](https://mimirwiki.com/ru/wiki/dell-technologies)
+
 # Dell Technologies
 
 > Dell Technologies сообщила 24 ноября 2026 года о рекордной выручке за 3 квартал FY27 в размере 54,9 млрд долларов США (+103 % г/г). Драйвером роста стал сегмент ISG с выручкой 42,0 млрд долларов США (+198 % г/г), включая 22,0 млрд долларов США продаж серверов для ИИ (+291 % г/г). Одновременно Dell повысила прогноз выручки на весь FY27 до 202,0 млрд долларов США (+78 % г/г), а портфель заказов на ИИ составил 132,3 млрд долларов США.
@@ -111,3 +113,6 @@ Dell повысила прогноз на FY27: выручка 202,0 млрд д
 ## Цитировать эту страницу
 
 Mimirwiki. "Dell Technologies." Версия 5ce8c558, 2026-11-26. https://mimirwiki.com/ru/wiki/dell-technologies
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/dell-technologies](https://mimirwiki.com/ru/wiki/dell-technologies)

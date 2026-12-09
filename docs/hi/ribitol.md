@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ribitol](https://mimirwiki.com/hi/wiki/ribitol)
+
 # रिबिटोल (Welgemda)
 
 > रिबिटोल (ब्रांड नाम Welgemda) BridgeBio Pharma द्वारा विकसित एक मौखिक घोल है, जिसे 23 नवंबर 2026 को U.S. FDA ने लिम्ब-गर्डल मस्कुलर डिस्ट्रॉफी टाइप 2I/R9 (LGMD2I/R9) के पहले उपचार के रूप में अनुमोदित किया। कम से कम 30 kg वजन वाले वयस्कों और बच्चों के लिए स्वीकृत Welgemda ने Phase 3 FORTIFY ट्रायल में 12 महीनों तक प्लेसबो की तुलना में 100 मीटर timed-test वेग और forced vital capacity में लाभ दिखाया।
@@ -119,3 +121,6 @@ Welgemda को घोलकर दिन में दो बार मौख�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "रिबिटोल (Welgemda)." संस्करण 7c097cf0, 2026-11-27. https://mimirwiki.com/hi/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ribitol](https://mimirwiki.com/hi/wiki/ribitol)

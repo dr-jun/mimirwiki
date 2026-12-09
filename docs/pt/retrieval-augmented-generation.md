@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/retrieval-augmented-generation
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/retrieval-augmented-generation](https://mimirwiki.com/pt/wiki/retrieval-augmented-generation)
+
 # Geração aumentada por recuperação (RAG)
 
 > A geração aumentada por recuperação (RAG) combina a recuperação de informações externas com um modelo generativo de linguagem para fundamentar as respostas em fontes atualizadas ou específicas de um domínio. Apresentada por Lewis et al. em maio de 2020, a técnica combinava recuperação vetorial densa (DPR) com um modelo sequência a sequência pré-treinado. A RAG passou a incluir o uso de trechos recuperados no prompt sem novo treinamento, a autocrítica do Self-RAG e o GraphRAG. Plataformas de produção como Azure AI Search e AWS Bedrock avaliam separadamente a relevância da recuperação e a fidelidade da geração.
@@ -120,3 +122,6 @@ Não. Os valores de acurácia dependem do corpus, do componente de recuperação
 ## Citar esta página
 
 Mimirwiki. "Geração aumentada por recuperação (RAG)." Versão de5f3978, 2026-12-04. https://mimirwiki.com/pt/wiki/retrieval-augmented-generation
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/retrieval-augmented-generation](https://mimirwiki.com/pt/wiki/retrieval-augmented-generation)

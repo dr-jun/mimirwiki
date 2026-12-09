@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/exoplanet-transit-method](https://mimirwiki.com/ko/wiki/exoplanet-transit-method)
+
 # 외계행성 통과법 (Exoplanet Transit Method)
 
 > 외계행성 통과법은 행성이 별 앞을 지날 때 별빛이 주기적으로 어두워지는 광도곡선 패턴으로 외계행성 후보를 찾는 관측법이다. NASA 케플러·TESS 임무의 핵심 방식이며 오탐 배제를 위한 후속 검증이 필요하다. 2026년 11월 OpenAI는 아마추어 탐색에서 200개 이상 케플러 신호와 별도 49개 후보가 표시되었다고 밝혔다.
@@ -120,3 +122,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "외계행성 통과법 (Exoplanet Transit Method)." 버전 b1d588cb, 2026-11-28. https://mimirwiki.com/ko/wiki/exoplanet-transit-method
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/exoplanet-transit-method](https://mimirwiki.com/ko/wiki/exoplanet-transit-method)

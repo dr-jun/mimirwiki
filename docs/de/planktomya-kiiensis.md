@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
+> Canonical page: [https://mimirwiki.com/de/wiki/planktomya-kiiensis](https://mimirwiki.com/de/wiki/planktomya-kiiensis)
+
 # Planktomya kiiensis
 
 > Planktomya kiiensis (Kiino-kohazegai) ist eine winzige kommensale Muschelart, die auf den Gezeitenwatten der japanischen Kii-Halbinsel entdeckt und 2026 von Forschern der Universität Kyoto formal beschrieben wurde. Anhand der Sequenzierung von mitochondrialer COI- und nukleärer ITS-DNA, der Schalenmorphologie und der Wirtsbestimmung bei Erdnusswürmern wurde sie als eigenständige kryptische Art aus dem Planktomya-amamiensis-Komplex abgetrennt.
@@ -116,3 +118,6 @@ Nach der Pressemitteilung der Universität Kyoto vom 9. Oktober 2026 stellte Sci
 ## Diese Seite zitieren
 
 Mimirwiki. "Planktomya kiiensis." Version 214b8970, 2026-11-28. https://mimirwiki.com/de/wiki/planktomya-kiiensis
+---
+
+Canonical page: [https://mimirwiki.com/de/wiki/planktomya-kiiensis](https://mimirwiki.com/de/wiki/planktomya-kiiensis)

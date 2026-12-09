@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/changxin-memory-technologies
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/changxin-memory-technologies](https://mimirwiki.com/ko/wiki/changxin-memory-technologies)
+
 # 창신메모리테크놀로지 (ChangXin Memory Technologies)
 
 > 창신메모리테크놀로지(CXMT)는 허페이·베이징·상하이에 거점을 둔 중국 최대 D램 제조기업으로 범용 D램·DDR5·LPDDR5X를 생산한다. 2026년 7월 27일 상하이 과창판에 약 579억 2,000만 위안 규모로 상장해 공식 반기보고서를 공시했으나, 최근 HBM 양산 및 고객 인증 보도는 회사 원문에서 확인되지 않았다.
@@ -117,3 +119,6 @@ CXMT는 2026년 7월 24일 상장 공고를 게시한 뒤 7월 27일 상하이�
 ## 이 문서 인용하기
 
 Mimirwiki. "창신메모리테크놀로지 (ChangXin Memory Technologies)." 버전 2a32c976, 2026-11-28. https://mimirwiki.com/ko/wiki/changxin-memory-technologies
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/changxin-memory-technologies](https://mimirwiki.com/ko/wiki/changxin-memory-technologies)

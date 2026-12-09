@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ash-annual-meeting
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/ash-annual-meeting](https://mimirwiki.com/hi/wiki/ash-annual-meeting)
+
 # ASH की वार्षिक बैठक
 
 > ASH की वार्षिक बैठक गैर-कैंसरकारी रक्त विकारों और रक्त संबंधी कैंसरों पर विश्व का प्रमुख वार्षिक सम्मेलन है। आम तौर पर 8,000 से अधिक शोध सारों की समीक्षा होती है और 5,000 से अधिक मौखिक या पोस्टर प्रस्तुति के लिए स्वीकार किए जाते हैं। 68वीं बैठक 12 से 15 दिसंबर 2026 तक न्यू ऑरलियन्स और ऑनलाइन निर्धारित है। नियमित शोध सार 4 नवंबर 2026 को ऑनलाइन जारी हुए और देर से प्राप्त महत्वपूर्ण शोध सार (लेट-ब्रेकिंग एब्स्ट्रैक्ट) 7 दिसंबर 2026 को अमेरिकी पूर्वी समयानुसार सुबह 9 बजे ऑनलाइन जारी होने हैं। विशेषज्ञों द्वारा समीक्षित पूर्ण जर्नल लेखों की तुलना में सम्मेलन के शोध सार प्रारंभिक माने जाते हैं।
@@ -129,3 +131,6 @@ ASH की 68वीं वार्षिक बैठक और प्रदर
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "ASH की वार्षिक बैठक." संस्करण b0057fb8, 2026-12-06. https://mimirwiki.com/hi/wiki/ash-annual-meeting
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/ash-annual-meeting](https://mimirwiki.com/hi/wiki/ash-annual-meeting)

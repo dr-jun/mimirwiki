@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/kroger
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/kroger](https://mimirwiki.com/zh/wiki/kroger)
+
 # 克罗格公司（The Kroger Co.）
 
 > 克罗格公司（NYSE: KR）是总部位于辛辛那提的美国杂货零售商，经营逾2,700家门店、2,270家药房、逾1,700座加油站及32家食品生产工厂。2026年12月3日，公司公布2026财年第三季度调整后每股收益为1.23美元，同比增长17%，不含燃油的同店销售额增长0.1%。公司还公布了新的20亿美元股票回购授权，并将全年调整后每股收益指引上调至5.20至5.35美元。
@@ -125,3 +127,6 @@ translations:
 ## 引用本页
 
 Mimirwiki. "克罗格公司（The Kroger Co.）." 版本 f977bc8d, 2026-12-03. https://mimirwiki.com/zh/wiki/kroger
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/kroger](https://mimirwiki.com/zh/wiki/kroger)

@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
+> Canonical page: [https://mimirwiki.com/hi/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/hi/wiki/foodborne-disease-outbreak-surveillance-system)
+
 # खाद्य-जनित रोग प्रकोप निगरानी प्रणाली (Foodborne Disease Outbreak Surveillance System, FDOSS)
 
 > CDC खाद्य-जनित रोग प्रकोप को दो या अधिक मामलों के रूप में परिभाषित करता है, जिनमें एक जैसी बीमारी किसी साझा दूषित भोजन या पेय से जुड़ी होती है। NORS के माध्यम से FDOSS प्रकोप की तारीखें, स्थान, मामलों की संख्या, संबंधित खाद्य पदार्थ (IFSAC योजना के तहत वर्गीकृत), रोगजनक, परिवेश तथा योगदानकारी कारक, जैसे संदूषण, प्रसार और उत्तरजीविता, दर्ज करता है। 2024 में CDC ने सार्वजनिक NORS अन्वेषण को BEAM डैशबोर्ड पर स्थानांतरित किया, जबकि मार्च 2025 के MMWR सारांश, जिसमें 2014 से 2022 तक का डेटा शामिल है, के अनुसार अमेरिका में हर साल लगभग 800 खाद्य-जनित प्रकोप होते हैं।
@@ -121,3 +123,6 @@ FDOSS CDC का खाद्य-जनित रोग प्रकोप न�
 ## इस पृष्ठ का उद्धरण दें
 
 Mimirwiki. "खाद्य-जनित रोग प्रकोप निगरानी प्रणाली (Foodborne Disease Outbreak Surveillance System, FDOSS)." संस्करण ed2884fa, 2026-11-29. https://mimirwiki.com/hi/wiki/foodborne-disease-outbreak-surveillance-system
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/hi/wiki/foodborne-disease-outbreak-surveillance-system)

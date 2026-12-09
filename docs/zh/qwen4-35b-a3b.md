@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
 ---
 
+> Canonical page: [https://mimirwiki.com/zh/wiki/qwen4-35b-a3b](https://mimirwiki.com/zh/wiki/qwen4-35b-a3b)
+
 # Qwen4-35B-A3B
 
 > Qwen4-35B-A3B 通过 Hugging Face、GitHub 和 QwenCloud 发布，支持文本、图像和视频输入，原生上下文窗口为 100 万个词元。其 40 层混合架构包含 30 层 Gated DeltaNet 和 10 层通义千问稀疏注意力，设有 256 个路由专家（每个词元激活 8 个）及 1 个共享专家。ISTA-DASLab 发布了适用于 16 GB 显存显卡的 GGUF 量化版本。Atomic Chat 发布演示，称通过将部分数据卸载至闪存，在 iPhone 16 Pro 上本地运行了 2 位量化版本。
@@ -122,3 +124,6 @@ Qwen4-35B-A3B 和 Qwen4-35B-A3B-FP8 均采用 Apache 2.0 许可证。QwenCloud �
 ## 引用本页
 
 Mimirwiki. "Qwen4-35B-A3B." 版本 d2a35729, 2026-12-08. https://mimirwiki.com/zh/wiki/qwen4-35b-a3b
+---
+
+Canonical page: [https://mimirwiki.com/zh/wiki/qwen4-35b-a3b](https://mimirwiki.com/zh/wiki/qwen4-35b-a3b)

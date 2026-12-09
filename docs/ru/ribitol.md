@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/ribitol](https://mimirwiki.com/ru/wiki/ribitol)
+
 # Рибитол (Велгемда)
 
 > Рибитол, торговое название Велгемда, является пероральным раствором, который разработала компания BridgeBio Pharma. FDA одобрило его 23 ноября 2026 года как первое средство для лечения поясно-конечностной мышечной дистрофии типа 2I/R9 (LGMD2I/R9). Препарат одобрен для взрослых и детей с массой тела не менее 30 кг. В исследовании фазы 3 FORTIFY через 12 месяцев Велгемда показал преимущество над плацебо по скорости в тесте с 100-метровой дистанцией на время и по форсированной жизненной емкости легких.
@@ -119,3 +121,6 @@ translations:
 ## Цитировать эту страницу
 
 Mimirwiki. "Рибитол (Велгемда)." Версия 44c02ff4, 2026-11-27. https://mimirwiki.com/ru/wiki/ribitol
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/ribitol](https://mimirwiki.com/ru/wiki/ribitol)

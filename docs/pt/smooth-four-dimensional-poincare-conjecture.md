@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/pt/wiki/smooth-four-dimensional-poincare-conjecture)
+
 # Conjectura de Poincaré suave em dimensão quatro
 
 > Em 1982, Michael H. Freedman provou a conjectura de Poincaré topológica em dimensão quatro ao mostrar que toda 4-variedade topológica homotopicamente equivalente a S^4 é homeomorfa a S^4. A questão da equivalência suave (difeomorfismo) permaneceu em aberto. Um contraexemplo é chamado de 4-esfera exótica. Em 4 de dezembro de 2026, a OpenAI adicionou seis preprints (família 381) e uma formalização em Lean a github.com/openai/math, afirmando que um modelo interno de IA construiu 4-esferas exóticas por meio da homologia de Khovanov e de monopolos não abelianos. A verificação independente, a revisão por pares e a auditoria dos axiomas usados em Lean continuam sem confirmação.
@@ -118,3 +120,6 @@ Mesmo quando uma prova passa pela verificação de tipos do Lean, matemáticos i
 ## Citar esta página
 
 Mimirwiki. "Conjectura de Poincaré suave em dimensão quatro." Versão 0b1e9d0d, 2026-12-07. https://mimirwiki.com/pt/wiki/smooth-four-dimensional-poincare-conjecture
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/pt/wiki/smooth-four-dimensional-poincare-conjecture)

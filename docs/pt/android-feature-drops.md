@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/android-feature-drops
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/android-feature-drops](https://mimirwiki.com/pt/wiki/android-feature-drops)
+
 # Android Feature Drops
 
 > Os Android Feature Drops são pacotes periódicos de novos recursos para usuários do Android. O Google os distribui por meio dos Serviços do Sistema do Google e de atualizações de aplicativos, independentemente das grandes atualizações anuais do Android. Em 1º de dezembro de 2026, o Google anunciou sete novidades no Android Drop daquele mês, entre elas o Tap to Share para compartilhar conteúdo por proximidade, ferramentas para criar vídeos a partir de fotos e melhorias nas configurações familiares. A compatibilidade e o cronograma de distribuição variam conforme o hardware, a região e a conta.
@@ -112,3 +114,6 @@ Não. O cronograma de distribuição varia conforme o país, o modelo do disposi
 ## Citar esta página
 
 Mimirwiki. "Android Feature Drops." Versão 6aa238f6, 2026-12-05. https://mimirwiki.com/pt/wiki/android-feature-drops
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/android-feature-drops](https://mimirwiki.com/pt/wiki/android-feature-drops)

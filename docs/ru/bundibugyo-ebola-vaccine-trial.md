@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/bundibugyo-ebola-vaccine-trial
 ---
 
+> Canonical page: [https://mimirwiki.com/ru/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ru/wiki/bundibugyo-ebola-vaccine-trial)
+
 # Испытание вакцин против вируса Эбола Бундибуджио Tumaini
 
 > Tumaini представляет собой адаптивное платформенное исследование фазы 2/3, в котором под руководством ДР Конго оценивают вакцины против вируса Бундибуджио методом кольцевой вакцинации. Исследование началось в октябре 2026 года с оценки Ervebo. 30 ноября 2026 года участникам начали вводить ChAdOx1 BDBV, первую вакцину-кандидат, разработанную специально против этого вируса. Вакцин, зарегистрированных для профилактики этой болезни, пока нет. Результаты оценки эффективности ещё ожидаются.
@@ -123,3 +125,6 @@ ACOREP разрешил оценивать безопасность, иммун�
 ## Цитировать эту страницу
 
 Mimirwiki. "Испытание вакцин против вируса Эбола Бундибуджио Tumaini." Версия ddd83ae2, 2026-12-07. https://mimirwiki.com/ru/wiki/bundibugyo-ebola-vaccine-trial
+---
+
+Canonical page: [https://mimirwiki.com/ru/wiki/bundibugyo-ebola-vaccine-trial](https://mimirwiki.com/ru/wiki/bundibugyo-ebola-vaccine-trial)

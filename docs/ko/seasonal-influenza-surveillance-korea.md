@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
+> Canonical page: [https://mimirwiki.com/ko/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ko/wiki/seasonal-influenza-surveillance-korea)
+
 # 한국 계절 인플루엔자 표본감시 (Seasonal Influenza Surveillance in South Korea)
 
 > 한국 계절 인플루엔자 표본감시는 질병관리청이 표본 의료기관의 외래 의사환자 분율, 검체 바이러스 검출률, 입원환자 수를 주간 집계하는 감시 체계이다. 2026년 47주차(11월 15~21일) 의사환자 분율은 외래 1,000명당 41.1명으로 5주 연속 늘었고, 바이러스 검출률은 33.1%에서 37.7%로 상승했다.
@@ -126,3 +128,6 @@ translations:
 ## 이 문서 인용하기
 
 Mimirwiki. "한국 계절 인플루엔자 표본감시 (Seasonal Influenza Surveillance in South Korea)." 버전 577233f3, 2026-11-27. https://mimirwiki.com/ko/wiki/seasonal-influenza-surveillance-korea
+---
+
+Canonical page: [https://mimirwiki.com/ko/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/ko/wiki/seasonal-influenza-surveillance-korea)

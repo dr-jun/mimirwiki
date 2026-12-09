@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/frontier-ai-safety-evaluations
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ja/wiki/frontier-ai-safety-evaluations)
+
 # 最先端AIの安全性評価
 
 > 最先端AIの安全性評価では、サイバーセキュリティ、人間による制御の喪失、説得、国家安全保障に関して、先進的なAIシステムが重大なリスクをもたらすかを調べる。英国AIセキュリティ研究所（AISI、2025年2月に改称）や米国NISTのAI標準・イノベーションセンター（CAISI）などの政府系機関は、開発者との合意に基づき導入前評価を行う。2026年12月8日、マイクロソフトは『AI Safety Can't Wait』を公表し、試験の拡充、危険な能力に対する法的制限、リスクに応じた顧客確認（KYC）、国際的な足並みの統一を提案した。
@@ -120,3 +122,6 @@ AI開発者、独立した監査機関、または政府機関が、先進的な
 ## このページを引用する
 
 Mimirwiki. "最先端AIの安全性評価." 版 47fcf666, 2026-12-09. https://mimirwiki.com/ja/wiki/frontier-ai-safety-evaluations
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/frontier-ai-safety-evaluations](https://mimirwiki.com/ja/wiki/frontier-ai-safety-evaluations)

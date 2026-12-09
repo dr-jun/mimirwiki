@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/airbus
 ---
 
+> Canonical page: [https://mimirwiki.com/ja/wiki/airbus](https://mimirwiki.com/ja/wiki/airbus)
+
 # エアバス
 
 > Airbus SEはフランスのトゥールーズに本社を置く欧州の航空宇宙メーカーで、民間航空機、ヘリコプター、防衛・宇宙の3部門を展開する。2026年1〜9月の民間航空機の引き渡しは547機、純受注は1,105機で、9月30日時点の受注残は9,310機だった。2026年通年の引き渡し目標は約870機に据え置いた。
@@ -126,3 +128,6 @@ Airbus SEには、外部顧客向け売上を計上する3つの事業部門が�
 ## このページを引用する
 
 Mimirwiki. "エアバス." 版 484a5e34, 2026-12-03. https://mimirwiki.com/ja/wiki/airbus
+---
+
+Canonical page: [https://mimirwiki.com/ja/wiki/airbus](https://mimirwiki.com/ja/wiki/airbus)

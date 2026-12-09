@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/geminid-meteor-shower
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/geminid-meteor-shower](https://mimirwiki.com/pt/wiki/geminid-meteor-shower)
+
 # Chuva de meteoros Geminídeas
 
 > As Geminídeas (004 GEM) são uma chuva anual de meteoros de meados de dezembro, originada de detritos de 3200 Phaethon, um asteroide ou possível cometa rochoso. Os meteoros atingem 35 km/s. Em 2026, a IMO prevê um máximo prolongado, sem interferência da Lua, centrado em 14 de dezembro às 14:00 UT. A taxa horária zenital idealizada é de 150, e a NASA estima de 40 a 50 meteoros visíveis por hora em condições típicas de céu escuro.
@@ -117,3 +119,6 @@ A taxa horária zenital (ZHR) é um máximo teórico que pressupõe um céu tota
 ## Citar esta página
 
 Mimirwiki. "Chuva de meteoros Geminídeas." Versão b52d7209, 2026-11-30. https://mimirwiki.com/pt/wiki/geminid-meteor-shower
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/geminid-meteor-shower](https://mimirwiki.com/pt/wiki/geminid-meteor-shower)

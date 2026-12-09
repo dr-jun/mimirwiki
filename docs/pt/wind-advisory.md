@@ -27,6 +27,8 @@ translations:
   ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
+> Canonical page: [https://mimirwiki.com/pt/wiki/wind-advisory](https://mimirwiki.com/pt/wiki/wind-advisory)
+
 # Alerta de Vento (Wind Advisory)
 
 > Um Alerta de Vento ('Tome providências!') avisa sobre ventos fortes que podem dificultar a condução de veículos altos e espalhar objetos soltos ao ar livre. Já um Alerta de Vento Forte (High Wind Warning) se aplica a ventos mais intensos e potencialmente danosos, geralmente acima de 40 mph sustentados ou rajadas acima de 58 mph.
@@ -109,3 +111,6 @@ Sim. Por exemplo, em 25 de novembro de 2026, o NWS Nova York ampliou um Alerta d
 ## Citar esta página
 
 Mimirwiki. "Alerta de Vento (Wind Advisory)." Versão 5bd096ee, 2026-11-25. https://mimirwiki.com/pt/wiki/wind-advisory
+---
+
+Canonical page: [https://mimirwiki.com/pt/wiki/wind-advisory](https://mimirwiki.com/pt/wiki/wind-advisory)
