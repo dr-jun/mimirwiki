@@ -4,10 +4,10 @@ subtitle: "AI assistant and family of large language models developed by Anthrop
 canonical_url: https://mimirwiki.com/wiki/claude
 language: en
 page_class: entity
-revision_sha256: 569e801dc001b9e94cc0eb2b2f83eef6ddb855a573cc59e58a7e392defc9cb1f
-date_modified: 2026-11-23
+revision_sha256: 3b4f6b5d5658e757b599287ade524e822e88d12959d644156a2c7675719b401e
+date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 18
 alternates:
   md: https://mimirwiki.com/wiki/claude.md
   txt: https://mimirwiki.com/wiki/claude.txt
@@ -29,9 +29,9 @@ translations:
 
 # Claude
 
-> Claude is an AI assistant and large language model family developed by Anthropic, PBC, first launched on March 14, 2023. As of 2026-11-23, its latest models are Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5, each supporting a 1 million token context window. Claude is available through subscriptions, API, Claude Code, and cloud platforms.
+> Claude is Anthropic's flagship family of large language models and assistant applications, launched in March 2023 and trained with Constitutional AI. Its lineup includes Haiku, Sonnet, Opus, Fable 5.2, and Mythos 5.2, accessible via claude.ai, Claude Code, the Anthropic API, Amazon Bedrock, and Google Cloud Vertex AI. Anthropic also created the Model Context Protocol (MCP) in November 2024. On December 8, 2026, Anthropic updated its Usage Policy and deployed cryptanalysis cyber safeguards on Opus 5.5, Fable 5.2, and Mythos 5.2 to prohibit developing novel methods to break widely used cryptography.
 
-Claude is an AI assistant and family of large language models developed by Anthropic, PBC, a Delaware Public Benefit Corporation headquartered in San Francisco, California. Anthropic publicly introduced Claude on March 14, 2023, through a chat interface and developer API, and later expanded the product line to include Claude Code for terminal and IDE software development, Claude Cowork for desktop workflows, and the Claude Platform API. As of 2026-11-23, the current model lineup consists of Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5, each offering a 1 million token context window and 128,000 maximum output tokens. Claude is available through Free, Pro, Max, Ultra, Team, Enterprise, and Education plans, through Anthropic's first-party API, and on Amazon Bedrock, Google Cloud, and Microsoft Foundry.
+Claude is a family of large language models and AI assistant products developed by Anthropic, PBC, first released in March 2023 and trained using Constitutional AI. Available via claude.ai, mobile apps, Claude Code, and cloud APIs, it spans consumer, coding, and enterprise workflows with active safety safeguards.
 
 **Also known as:** Claude AI, Claude.ai, Claude Platform
 
@@ -132,13 +132,15 @@ Outside Anthropic's first-party API, Claude models are distributed through major
 
 Cloud billing models vary by channel as of 2026-11-23.[5] On partner-operated platforms (Amazon Bedrock and Google-managed Claude Models on Google Cloud), the cloud provider invoices customers directly, and regional or multi-region endpoints include a 10% premium over global endpoints for Claude 4.5 and later models.[5] On Anthropic-operated marketplace platforms (Claude Platform on AWS via AWS Marketplace and Claude in Microsoft Foundry via Azure Marketplace), Anthropic rates token usage in US dollars at standard rates, converts the total into Claude Consumption Units (CCUs) at $0.01 USD per CCU, reports CCUs hourly, and bills monthly in arrears.[5]
 
-## Claude training with Constitutional AI and Model Context Protocol support
+## Constitutional AI, MCP, and Cyber Safeguards
 
 Claude models are aligned using Constitutional AI, a training method described by Yuntao Bai and 50 co-authors at Anthropic in the December 15, 2022 arXiv paper "Constitutional AI: Harmlessness from AI Feedback."[2][9] Under this method, human oversight is supplied through a written list of rules or principles, and training takes place in two stages.[2] In the supervised learning stage, an initial model generates outputs, critiques and revises those outputs against the written principles, and is fine-tuned on the revised responses.[2] In the reinforcement learning stage, called Reinforcement Learning from AI Feedback (RLAIF), an AI model evaluates pairs of sampled responses to create a preference dataset, a preference model is trained on that dataset, and reinforcement learning uses that preference model as its reward signal.[2] Both stages can use chain-of-thought reasoning so that the assistant explains its objections when responding to harmful queries.[2]
 
 In Anthropic's Form S-1/A-3 filed November 17, 2026, Constitutional AI is defined as training models against a set of written principles referred to as Claude's constitution, organized around four priorities: being broadly safe, broadly ethical, compliant with Anthropic's guidelines, and genuinely helpful.[1] Through this process, models evaluate, critique, and revise their own responses against auditable written principles.[1]
 
 Claude also connects to external tools and data systems through the [Model Context Protocol](https://mimirwiki.com/wiki/model-context-protocol) (MCP), an open standard created at Anthropic by David Soria Parra and Justin Spahr-Summers and open-sourced on November 25, 2024.[11] MCP defines a client-server architecture in which data sources expose access through MCP servers and AI applications act as MCP clients to maintain two-way connections.[11] At launch, Anthropic released the MCP specification and SDKs, added local MCP server support to the Claude Desktop applications across all Claude.ai plans, and published open-source pre-built MCP servers for systems including Google Drive, Slack, GitHub, Git, Postgres, and Puppeteer.[11] Anthropic's launch announcement named Block and Apollo as early adopters integrating MCP, along with developer tool companies Zed, Replit, Codeium, and Sourcegraph working with the protocol.[11]
+
+On December 8, 2026, Anthropic updated its Usage Policy (Acceptable Use Policy) and deployed expanded cyber safeguards to prohibit using Claude to develop novel or improved methods to break widely used cryptography or solve the underlying mathematical problems its security relies on [15][16]. The safeguards went live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 across all customers, including Cyber Verification Program participants, with Anthropic estimating an impact on fewer than 0.006% of sessions on Opus [15]. The update followed a December 2, 2026 joint U.S. government statement by ONCD, NSA, and CISA on frontier models' cryptographic capabilities and a December 5, 2026 joint Anthropic-OpenAI statement disclosing mathematical weaknesses discovered during testing of unreleased models that do not affect NIST post-quantum standards [17][18]. Anthropic noted that the controls are not intended to block standard encryption implementation or bug fixes in cryptography code, though some overlapping number-theory or complexity research may trigger false positives [15].
 
 ## Frequently asked questions
 
@@ -166,6 +168,10 @@ As of 2026-11-23, Claude models are available on Amazon Web Services through Ama
 
 Constitutional AI, introduced by Anthropic researchers in December 2022, trains Claude models to evaluate, critique, and revise their own outputs against a written set of principles through supervised learning and Reinforcement Learning from AI Feedback (RLAIF). The Model Context Protocol (MCP), open-sourced by Anthropic on November 25, 2024, is an open client-server standard that connects Claude applications, including Claude Desktop, to external data sources and tools. [1][2][11]
 
+### What are Claude's December 2026 cryptanalysis safeguards?
+
+On December 8, 2026, Anthropic updated its Usage Policy and activated cyber safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 prohibiting use of Claude to develop novel or improved methods to break widely used cryptography. Standard encryption implementation and bug fixes remain permitted. [15][16]
+
 ## Quotable sentences
 
 - Anthropic, PBC publicly introduced Claude and Claude Instant on March 14, 2023, through a chat interface and developer API. [3]
@@ -176,6 +182,7 @@ Constitutional AI, introduced by Anthropic researchers in December 2022, trains 
 - As of 2026-11-23, Claude models are available on Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry. [4][5][9][10]
 - Anthropic researchers submitted the Constitutional AI paper describing supervised self-revision and Reinforcement Learning from AI Feedback (RLAIF) to arXiv on December 15, 2022. [2]
 - Anthropic open-sourced the Model Context Protocol (MCP) specification, SDKs, and local Claude Desktop server support on November 25, 2024. [11]
+- On December 8, 2026, Anthropic updated its Usage Policy and deployed cryptanalysis safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 to block novel methods for breaking widely used cryptography, affecting an estimated under 0.006% of Opus sessions. [15][16]
 
 ## Timeline
 
@@ -186,24 +193,30 @@ Constitutional AI, introduced by Anthropic researchers in December 2022, trains 
 - 2026-01: Anthropic releases Claude Cowork for multi-step desktop workflows as a research preview. [1]
 - 2026-09: Anthropic begins merging Claude Cowork and Claude.ai into a unified application. [1]
 - 2026-11-17: Anthropic, PBC files Amendment No. 3 to its Form S-1 registration statement with the U.S. Securities and Exchange Commission. [1]
+- 2026-12-05: Anthropic and OpenAI issued a joint statement disclosing mathematical weaknesses found in widely used cryptography during unreleased model testing, following a December 2 U.S. government advisory. [17][18]
+- 2026-12-08: Anthropic updated its Usage Policy and deployed cryptanalysis cyber safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 across all customers. [15][16]
 
 ## Sources
 
-1. Anthropic, PBC - S-1/A-3. U.S. Securities and Exchange Commission (EDGAR). published 2026-11-17. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm (checked 2026-11-23; tier 1: government or public registry)
-2. [2212.08073] Constitutional AI: Harmlessness from AI Feedback. arXiv (Bai et al., Anthropic). published 2022-12-15. https://arxiv.org/abs/2212.08073 (checked 2026-11-23; tier 2: academic or news)
-3. Introducing Claude \ Anthropic. Anthropic. published 2023-03-14. https://www.anthropic.com/news/introducing-claude (checked 2026-11-23; tier 3: official site)
-4. Models overview - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/models/overview (checked 2026-11-23; tier 3: official site)
-5. Pricing - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/about-claude/pricing (checked 2026-11-23; tier 3: official site)
-6. Plans & pricing | Claude by Anthropic. Anthropic. https://claude.com/pricing (checked 2026-11-23; tier 3: official site)
-7. Claude | The AI assistant for work. Anthropic. https://claude.com/product/overview (checked 2026-11-23; tier 3: official site)
-8. GitHub - anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. · GitHub. Anthropic (GitHub). https://github.com/anthropics/claude-code (checked 2026-11-23; tier 3: official site)
-9. Claude by Anthropic - Models in Amazon Bedrock - AWS. Amazon Web Services. https://aws.amazon.com/bedrock/anthropic/ (checked 2026-11-23; tier 3: official site)
-10. Anthropic's Claude on Google Cloud models | Gemini Enterprise Agent Platform | Google Cloud Documentation. Google Cloud. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude (checked 2026-11-23; tier 3: official site)
-11. Introducing the Model Context Protocol \ Anthropic. Anthropic. published 2024-11-25. https://www.anthropic.com/news/model-context-protocol (checked 2026-11-23; tier 3: official site)
-12. Rate limits - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/rate-limits (checked 2026-11-23; tier 3: official site)
-13. IP addresses - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/ip-addresses (checked 2026-11-23; tier 3: official site)
-14. Supported Regions Policy \ Anthropic. Anthropic. published 2026-11-12. https://www.anthropic.com/supported-countries (checked 2026-11-23; tier 3: official site)
+1. Anthropic, PBC - S-1/A-3. U.S. Securities and Exchange Commission (EDGAR). published 2026-11-17. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm (checked 2026-12-09; tier 1: government or public registry)
+2. [2212.08073] Constitutional AI: Harmlessness from AI Feedback. arXiv (Bai et al., Anthropic). published 2022-12-15. https://arxiv.org/abs/2212.08073 (checked 2026-12-09; tier 2: academic or news)
+3. Introducing Claude \ Anthropic. Anthropic. published 2023-03-14. https://www.anthropic.com/news/introducing-claude (checked 2026-12-09; tier 3: official site)
+4. Models overview - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/models/overview (checked 2026-12-09; tier 3: official site)
+5. Pricing - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/about-claude/pricing (checked 2026-12-09; tier 3: official site)
+6. Plans & pricing | Claude by Anthropic. Anthropic. https://claude.com/pricing (checked 2026-12-09; tier 3: official site)
+7. Claude | The AI assistant for work. Anthropic. https://claude.com/product/overview (checked 2026-12-09; tier 3: official site)
+8. GitHub - anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. · GitHub. Anthropic (GitHub). https://github.com/anthropics/claude-code (checked 2026-12-09; tier 3: official site)
+9. Claude by Anthropic - Models in Amazon Bedrock - AWS. Amazon Web Services. https://aws.amazon.com/bedrock/anthropic/ (checked 2026-12-09; tier 3: official site)
+10. Anthropic's Claude on Google Cloud models | Gemini Enterprise Agent Platform | Google Cloud Documentation. Google Cloud. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude (checked 2026-12-09; tier 3: official site)
+11. Introducing the Model Context Protocol \ Anthropic. Anthropic. published 2024-11-25. https://www.anthropic.com/news/model-context-protocol (checked 2026-12-09; tier 3: official site)
+12. Rate limits - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/rate-limits (checked 2026-12-09; tier 3: official site)
+13. IP addresses - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/ip-addresses (checked 2026-12-09; tier 3: official site)
+14. Supported Regions Policy \ Anthropic. Anthropic. published 2026-11-12. https://www.anthropic.com/supported-countries (checked 2026-12-09; tier 3: official site)
+15. Updates to our Usage Policy and cyber safeguards for cryptanalysis. Anthropic (Claude Changelog). published 2026-12-08. https://claude.com/changelog/cyber-safeguards-cryptanalysis (checked 2026-12-09; tier 3: official site)
+16. Anthropic Usage Policy. Anthropic. published 2026-12-08. https://www.anthropic.com/legal/aup (checked 2026-12-09; tier 3: official site)
+17. Joint statement from Anthropic and OpenAI on recent advances in cryptography. Anthropic. published 2026-12-05. https://www.anthropic.com/news/joint-statement-cryptography (checked 2026-12-09; tier 3: official site)
+18. Joint Statement on Recent Advances in Cryptographic Capabilities and Importance of Coordination Across Industries. White House ONCD, NSA, and CISA. published 2026-12-02. https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf (checked 2026-12-09; tier 1: government or public registry)
 
 ## Cite this page
 
-Mimirwiki. "Claude." Version 569e801d, 2026-11-23. https://mimirwiki.com/wiki/claude
+Mimirwiki. "Claude." Version 3b4f6b5d, 2026-12-09. https://mimirwiki.com/wiki/claude

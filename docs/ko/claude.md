@@ -4,10 +4,10 @@ subtitle: "Anthropic, PBC가 개발한 AI 어시스턴트 및 대규모 언어 �
 canonical_url: https://mimirwiki.com/ko/wiki/claude
 language: ko
 page_class: entity
-revision_sha256: 9bc04e23822c9466438dcb73062fd1630c8e03c9c78c2bd5c51115227b1da4fb
-date_modified: 2026-11-23
+revision_sha256: bc2517260177b3ab8043bc910d6b0749a5f7fe3a7a5ade6ab28cf6323c86f64b
+date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 18
 alternates:
   md: https://mimirwiki.com/ko/wiki/claude.md
   txt: https://mimirwiki.com/ko/wiki/claude.txt
@@ -29,9 +29,9 @@ translations:
 
 # Claude
 
-> Claude는 Anthropic, PBC가 개발해 2023년 3월 14일 공개 출시한 AI 어시스턴트이자 대규모 언어 모델 제품군이다. 2026-11-23 기준 최신 모델은 Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5이며 각 모델은 100만 토큰 컨텍스트 윈도를 지원한다. 구독 요금제, API, Claude Code, 주요 클라우드 플랫폼을 통해 이용할 수 있다.
+> 클로드(Claude)는 앤트로픽이 2023년 3월 출시한 대표 대규모 언어 모델(LLM) 및 어시스턴트 제품군으로, 헌법적 AI(Constitutional AI) 방법론으로 정렬되었다. 하이쿠(Haiku)·소네트(Sonnet)·오푸스(Opus) 계층과 Fable 5.2·Mythos 5.2 모델로 구성되며 claude.ai, 클로드 코드, 앤트로픽 API, 아마존 베드록(Amazon Bedrock), 구글 클라우드 버텍스 AI(Vertex AI)에서 이용할 수 있다. 2024년 11월 모델 컨텍스트 프로토콜(MCP)을 공개했고, 2026년 12월 8일에는 널리 쓰이는 암호 체계를 깨는 신규 기법 개발을 금지하도록 이용 정책(Usage Policy)을 개정하고 Opus 5.5·Fable 5.2·Mythos 5.2에 암호 해독(cryptanalysis) 사이버 안전장치를 도입했다.
 
-Claude는 미국 캘리포니아주 샌프란시스코에 본사를 둔 델라웨어주 공익법인(Public Benefit Corporation) Anthropic, PBC가 개발한 AI 어시스턴트이자 대규모 언어 모델(Large Language Model, LLM) 제품군이다. Anthropic은 2023년 3월 14일 채팅 인터페이스와 개발자 API를 통해 Claude를 공개 출시했으며, 이후 터미널과 통합 개발 환경(IDE)용 코딩 에이전트인 Claude Code, 데스크톱 업무용 Claude Cowork, Claude Platform API로 제품군을 확장했다. 2026-11-23 기준 최신 모델은 Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5의 4종이며, 모두 100만 토큰 컨텍스트 윈도(context window)와 최대 12만 8,000 출력 토큰을 지원한다. Claude는 Free, Pro, Max, Ultra, Team, Enterprise, Education 요금제와 Anthropic 자체 API 외에도 Amazon Bedrock, Google Cloud, Microsoft Foundry에서 제공된다.
+클로드(Claude)는 앤트로픽(Anthropic, PBC)이 개발해 2023년 3월 처음 공개한 대규모 언어 모델(LLM) 및 AI 어시스턴트 제품군으로, 헌법적 AI(Constitutional AI) 기법으로 훈련되었다. 웹·모바일 앱, 클로드 코드(Claude Code), 클라우드 API로 제공되며 지속적인 안전장치가 적용된다.
 
 **다른 이름:** 클로드, Claude AI, Claude.ai, Claude Platform
 
@@ -132,13 +132,15 @@ Claude 모델은 Anthropic 자체 API 외에도 주요 클라우드 플랫폼에
 
 2026-11-23 기준 클라우드 과금 방식은 제공 경로에 따라 다르다.[5] 파트너가 운영하는 플랫폼(Amazon Bedrock 및 Google 관리형 Google Cloud)에서는 클라우드 사업자가 직접 청구하며, Claude 4.5 이후 모델의 리전 또는 멀티리전 엔드포인트에는 글로벌 엔드포인트 대비 10%의 추가 요율이 적용된다.[5] Anthropic이 마켓플레이스를 통해 운영하는 플랫폼(AWS Marketplace 기반 Claude Platform on AWS 및 Azure Marketplace 기반 Microsoft Foundry의 Claude)에서는 Anthropic이 표준 단가로 토큰 사용량을 달러로 산정한 뒤 1 CCU당 0.01달러 비율로 Claude Consumption Units(CCU)로 환산해 매시간 보고하고 월말 후불 청구한다.[5]
 
-## Claude의 Constitutional AI 학습 방식과 모델 컨텍스트 프로토콜 지원
+## 헌법적 AI, MCP 및 사이버 안전장치
 
 Claude 모델은 2022년 12월 15일 Anthropic의 Yuntao Bai 외 50명의 공동 저자가 arXiv에 발표한 논문 "Constitutional AI: Harmlessness from AI Feedback"에서 제시한 Constitutional AI 방식으로 정렬(alignment)된다.[2][9] 이 방식은 명문화된 규칙이나 원칙 목록을 통해 인간 감독을 제공하며 두 단계로 학습을 진행한다.[2] 지도 학습(supervised learning) 단계에서는 초기 모델이 응답을 생성한 뒤 명문화된 원칙에 따라 스스로 비평하고 수정하며, 원본 모델을 이 수정 데이터셋으로 미세 조정(fine-tuning)한다.[2] 이어지는 강화학습 단계인 AI 피드백 기반 강화학습(Reinforcement Learning from AI Feedback, RLAIF)에서는 AI 모델이 두 개의 샘플 응답 중 원칙에 더 부합하는 쪽을 평가해 선호도 데이터셋을 만들고, 이를 바탕으로 학습한 선호도 모델(preference model)을 강화학습의 보상 신호로 사용한다.[2] 두 단계 모두 연쇄 사고(chain-of-thought) 추론을 활용할 수 있으며, 유해한 요청을 거부할 때 그 이유를 설명하도록 학습한다.[2]
 
 2026년 11월 17일 제출된 Anthropic의 Form S-1/A-3은 Constitutional AI를 Claude의 헌법(Claude's constitution)이라 부르는 명문화된 원칙에 따라 모델을 학습시키는 방법으로 정의하며, 이 원칙이 광범위한 안전성(broadly safe), 광범위한 윤리성(broadly ethical), Anthropic 지침 준수, 실질적 유용성(genuinely helpful)의 네 가지 우선순위로 구성된다고 밝힌다.[1] 이 과정을 통해 모델은 감사 가능한 명문화된 원칙에 비추어 자신의 응답을 평가하고 비평하며 수정한다.[1]
 
 Claude는 Anthropic의 David Soria Parra와 Justin Spahr-Summers가 설계해 2024년 11월 25일 오픈소스로 공개한 [모델 컨텍스트 프로토콜](https://mimirwiki.com/ko/wiki/model-context-protocol)(Model Context Protocol, MCP)을 통해 외부 도구 및 데이터 시스템과 연동된다.[11] MCP는 데이터 소스가 MCP 서버로 기능을 노출하고 AI 애플리케이션이 MCP 클라이언트로 접속해 양방향 연결을 유지하는 개방형 클라이언트-서버 표준이다.[11] 공개 당시 Anthropic은 MCP 사양과 SDK, 모든 Claude.ai 요금제용 Claude Desktop 앱의 로컬 MCP 서버 지원, 그리고 Google Drive, Slack, GitHub, Git, Postgres, Puppeteer용 오픈소스 사전 구축 MCP 서버를 함께 발표했다.[11] Anthropic 발표문은 MCP 초기 도입 사례로 Block과 Apollo를, 프로토콜 연동 작업을 진행한 개발 도구 기업으로 Zed, Replit, Codeium, Sourcegraph를 들었다.[11]
+
+2026년 12월 8일 앤트로픽은 이용 정책(Usage Policy)을 개정하고, 널리 쓰이는 암호 체계를 깨는 새롭거나 개선된 기법이나 그 기반 수학 문제를 푸는 용도로 클로드를 사용하는 행위를 금지하는 사이버 안전장치를 확대 적용했다 [15][16]. 이 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 적용되며 사이버 검증 프로그램(Cyber Verification Program) 참여 고객을 포함한 전체 사용자에게 적용되고, 앤트로픽은 Opus 세션의 0.006% 미만에 영향을 줄 것으로 추산했다 [15]. 이 조치는 2026년 12월 2일 미국 백악관 국가사이버국장실(ONCD)·국가안보국(NSA)·사이버보안인프라보안국(CISA)의 공동 성명과, 12월 5일 앤트로픽·오픈AI가 미공개 모델 테스트 중 기존 암호의 수학적 약점을 발견했다고 밝힌 공동 성명(NIST 양자내성암호 표준에는 영향 없음)에 뒤이어 시행되었다 [17][18]. 앤트로픽은 일반적인 암호화 구현이나 암호 코드의 버그 수정은 차단 대상이 아니지만, 정수론이나 계산복잡도 이론 등 인접 수학 연구에서는 오탐이 발생할 수 있어 지속 개선하겠다고 밝혔다 [15].
 
 ## 자주 묻는 질문
 
@@ -166,6 +168,10 @@ Claude Code는 2025년 2월 리서치 프리뷰로 공개된 Anthropic의 에이
 
 Constitutional AI는 Anthropic 연구진이 2022년 12월 발표한 학습 방식으로, 지도 학습과 AI 피드백 기반 강화학습(RLAIF)을 통해 Claude 모델이 명문화된 원칙에 따라 자신의 응답을 평가하고 수정하도록 학습합니다. 2024년 11월 25일 Anthropic이 오픈소스로 공개한 모델 컨텍스트 프로토콜(MCP)은 Claude Desktop을 포함한 Claude 애플리케이션을 외부 데이터 소스와 도구에 연결하는 개방형 클라이언트-서버 표준입니다. [1][2][11]
 
+### 2026년 12월 도입된 클로드의 암호 해독 안전장치는 무엇인가요?
+
+2026년 12월 8일 앤트로픽은 이용 정책을 개정하고 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 널리 사용되는 암호 체계를 깨는 신규·개선 기법 개발을 차단하는 사이버 안전장치를 적용했습니다. 일반적인 암호화 구현이나 암호 코드 버그 수정은 계속 허용됩니다. [15][16]
+
 ## 인용 문장
 
 - Anthropic, PBC는 2023년 3월 14일 채팅 인터페이스와 개발자 API를 통해 Claude와 Claude Instant를 공개 출시했다. [3]
@@ -176,6 +182,7 @@ Constitutional AI는 Anthropic 연구진이 2022년 12월 발표한 학습 방�
 - 2026-11-23 기준 Claude 모델은 Amazon Bedrock, Claude Platform on AWS, Google Cloud, Microsoft Foundry에서 제공된다. [4][5][9][10]
 - Anthropic 연구진은 2022년 12월 15일 지도 자가 수정과 AI 피드백 기반 강화학습(RLAIF)을 다룬 Constitutional AI 논문을 arXiv에 제출했다. [2]
 - Anthropic은 2024년 11월 25일 모델 컨텍스트 프로토콜(MCP) 사양, SDK, Claude Desktop용 로컬 서버 지원을 오픈소스로 공개했다. [11]
+- 2026년 12월 8일 앤트로픽은 이용 정책을 개정하고 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 암호 해독(cryptanalysis) 안전장치를 도입했으며, Opus 세션의 0.006% 미만에 영향을 줄 것으로 추산했다. [15][16]
 
 ## 연표
 
@@ -186,24 +193,30 @@ Constitutional AI는 Anthropic 연구진이 2022년 12월 발표한 학습 방�
 - 2026-01: Anthropic이 다단계 데스크톱 업무용 Claude Cowork를 리서치 프리뷰로 공개했다. [1]
 - 2026-09: Anthropic이 Claude Cowork와 Claude.ai를 단일 애플리케이션으로 통합하기 시작했다. [1]
 - 2026-11-17: Anthropic, PBC가 미국 증권거래위원회(SEC)에 Form S-1 증권신고서 수정안 제3호(S-1/A-3)를 제출했다. [1]
+- 2026-12-05: 미국 정부(ONCD·NSA·CISA)의 12월 2일 성명에 이어 앤트로픽과 오픈AI가 미공개 모델 테스트 중 발견한 암호학 약점에 관한 공동 성명을 발표했다. [17][18]
+- 2026-12-08: 앤트로픽이 이용 정책을 개정하고 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 암호 해독(cryptanalysis) 사이버 안전장치를 전면 적용했다. [15][16]
 
 ## 출처
 
-1. Anthropic, PBC - S-1/A-3. U.S. Securities and Exchange Commission (EDGAR). 게시일 2026-11-17. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm (확인일 2026-11-23; tier 1: government or public registry)
-2. [2212.08073] Constitutional AI: Harmlessness from AI Feedback. arXiv (Bai et al., Anthropic). 게시일 2022-12-15. https://arxiv.org/abs/2212.08073 (확인일 2026-11-23; tier 2: academic or news)
-3. Introducing Claude \ Anthropic. Anthropic. 게시일 2023-03-14. https://www.anthropic.com/news/introducing-claude (확인일 2026-11-23; tier 3: official site)
-4. Models overview - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/models/overview (확인일 2026-11-23; tier 3: official site)
-5. Pricing - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/about-claude/pricing (확인일 2026-11-23; tier 3: official site)
-6. Plans & pricing | Claude by Anthropic. Anthropic. https://claude.com/pricing (확인일 2026-11-23; tier 3: official site)
-7. Claude | The AI assistant for work. Anthropic. https://claude.com/product/overview (확인일 2026-11-23; tier 3: official site)
-8. GitHub - anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. · GitHub. Anthropic (GitHub). https://github.com/anthropics/claude-code (확인일 2026-11-23; tier 3: official site)
-9. Claude by Anthropic - Models in Amazon Bedrock - AWS. Amazon Web Services. https://aws.amazon.com/bedrock/anthropic/ (확인일 2026-11-23; tier 3: official site)
-10. Anthropic's Claude on Google Cloud models | Gemini Enterprise Agent Platform | Google Cloud Documentation. Google Cloud. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude (확인일 2026-11-23; tier 3: official site)
-11. Introducing the Model Context Protocol \ Anthropic. Anthropic. 게시일 2024-11-25. https://www.anthropic.com/news/model-context-protocol (확인일 2026-11-23; tier 3: official site)
-12. Rate limits - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/rate-limits (확인일 2026-11-23; tier 3: official site)
-13. IP addresses - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/ip-addresses (확인일 2026-11-23; tier 3: official site)
-14. Supported Regions Policy \ Anthropic. Anthropic. 게시일 2026-11-12. https://www.anthropic.com/supported-countries (확인일 2026-11-23; tier 3: official site)
+1. Anthropic, PBC - S-1/A-3. U.S. Securities and Exchange Commission (EDGAR). 게시일 2026-11-17. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm (확인일 2026-12-09; tier 1: government or public registry)
+2. [2212.08073] Constitutional AI: Harmlessness from AI Feedback. arXiv (Bai et al., Anthropic). 게시일 2022-12-15. https://arxiv.org/abs/2212.08073 (확인일 2026-12-09; tier 2: academic or news)
+3. Introducing Claude \ Anthropic. Anthropic. 게시일 2023-03-14. https://www.anthropic.com/news/introducing-claude (확인일 2026-12-09; tier 3: official site)
+4. Models overview - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/models/overview (확인일 2026-12-09; tier 3: official site)
+5. Pricing - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/about-claude/pricing (확인일 2026-12-09; tier 3: official site)
+6. Plans & pricing | Claude by Anthropic. Anthropic. https://claude.com/pricing (확인일 2026-12-09; tier 3: official site)
+7. Claude | The AI assistant for work. Anthropic. https://claude.com/product/overview (확인일 2026-12-09; tier 3: official site)
+8. GitHub - anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. · GitHub. Anthropic (GitHub). https://github.com/anthropics/claude-code (확인일 2026-12-09; tier 3: official site)
+9. Claude by Anthropic - Models in Amazon Bedrock - AWS. Amazon Web Services. https://aws.amazon.com/bedrock/anthropic/ (확인일 2026-12-09; tier 3: official site)
+10. Anthropic's Claude on Google Cloud models | Gemini Enterprise Agent Platform | Google Cloud Documentation. Google Cloud. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude (확인일 2026-12-09; tier 3: official site)
+11. Introducing the Model Context Protocol \ Anthropic. Anthropic. 게시일 2024-11-25. https://www.anthropic.com/news/model-context-protocol (확인일 2026-12-09; tier 3: official site)
+12. Rate limits - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/rate-limits (확인일 2026-12-09; tier 3: official site)
+13. IP addresses - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/api/ip-addresses (확인일 2026-12-09; tier 3: official site)
+14. Supported Regions Policy \ Anthropic. Anthropic. 게시일 2026-11-12. https://www.anthropic.com/supported-countries (확인일 2026-12-09; tier 3: official site)
+15. Updates to our Usage Policy and cyber safeguards for cryptanalysis. Anthropic (Claude Changelog). 게시일 2026-12-08. https://claude.com/changelog/cyber-safeguards-cryptanalysis (확인일 2026-12-09; tier 3: official site)
+16. Anthropic Usage Policy. Anthropic. 게시일 2026-12-08. https://www.anthropic.com/legal/aup (확인일 2026-12-09; tier 3: official site)
+17. Joint statement from Anthropic and OpenAI on recent advances in cryptography. Anthropic. 게시일 2026-12-05. https://www.anthropic.com/news/joint-statement-cryptography (확인일 2026-12-09; tier 3: official site)
+18. Joint Statement on Recent Advances in Cryptographic Capabilities and Importance of Coordination Across Industries. White House ONCD, NSA, and CISA. 게시일 2026-12-02. https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf (확인일 2026-12-09; tier 1: government or public registry)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "Claude." 버전 9bc04e23, 2026-11-23. https://mimirwiki.com/ko/wiki/claude
+Mimirwiki. "Claude." 버전 bc251726, 2026-12-09. https://mimirwiki.com/ko/wiki/claude
