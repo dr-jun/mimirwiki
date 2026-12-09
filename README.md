@@ -79,15 +79,16 @@ We publish live crawler statistics at [mimirwiki.com/ai-visits](https://mimirwik
 
 ## Example pages
 
-| AI | Web standards | Other subjects |
+| AI & Models | Web & Data Standards | Science, Law & Industry |
 |---|---|---|
-| [ChatGPT](https://mimirwiki.com/wiki/chatgpt) | [JSON-RPC](https://mimirwiki.com/wiki/json-rpc) | [Nvidia](https://mimirwiki.com/wiki/nvidia) |
-| [Claude](https://mimirwiki.com/wiki/claude) | [JSON-LD](https://mimirwiki.com/wiki/json-ld) | [Asundexian](https://mimirwiki.com/wiki/asundexian) |
-| [Google Gemini](https://mimirwiki.com/wiki/google-gemini) | [robots.txt](https://mimirwiki.com/wiki/robots-txt) | [SpaceX Starship](https://mimirwiki.com/wiki/spacex-starship) |
-| [Grok](https://mimirwiki.com/wiki/grok) | [llms.txt](https://mimirwiki.com/wiki/llms-txt) | [Riemann hypothesis](https://mimirwiki.com/wiki/riemann-hypothesis) |
-| [Model Context Protocol](https://mimirwiki.com/wiki/model-context-protocol) | [Sitemaps](https://mimirwiki.com/wiki/sitemaps) | [Rust](https://mimirwiki.com/wiki/rust-programming-language) |
+| [ChatGPT](https://mimirwiki.com/wiki/chatgpt) · [GPT-6.2](https://mimirwiki.com/wiki/gpt-6-2) | [JSON-RPC](https://mimirwiki.com/wiki/json-rpc) | [Nvidia](https://mimirwiki.com/wiki/nvidia) |
+| [Claude](https://mimirwiki.com/wiki/claude) · [Anthropic](https://mimirwiki.com/wiki/anthropic) | [JSON-LD](https://mimirwiki.com/wiki/json-ld) · [Schema.org](https://mimirwiki.com/wiki/schema-org) | [SEC EDGAR](https://mimirwiki.com/wiki/sec-edgar) |
+| [Google Gemini](https://mimirwiki.com/wiki/google-gemini) · [Nano Banana 3](https://mimirwiki.com/wiki/nano-banana-3) | [robots.txt](https://mimirwiki.com/wiki/robots-txt) | [Asundexian](https://mimirwiki.com/wiki/asundexian) |
+| [Grok](https://mimirwiki.com/wiki/grok) · [DeepSeek](https://mimirwiki.com/wiki/deepseek) | [llms.txt](https://mimirwiki.com/wiki/llms-txt) | [SpaceX Starship](https://mimirwiki.com/wiki/spacex-starship) |
+| [Perplexity](https://mimirwiki.com/wiki/perplexity) · [Model Context Protocol](https://mimirwiki.com/wiki/model-context-protocol) | [Sitemaps](https://mimirwiki.com/wiki/sitemaps) · [IndexNow](https://mimirwiki.com/wiki/indexnow) | [Riemann hypothesis](https://mimirwiki.com/wiki/riemann-hypothesis) · [Lean](https://mimirwiki.com/wiki/lean-theorem-prover) |
+| [Frontier AI safety evaluations](https://mimirwiki.com/wiki/frontier-ai-safety-evaluations) | [Web Bot Auth](https://mimirwiki.com/wiki/web-bot-auth) | [Rust](https://mimirwiki.com/wiki/rust-programming-language) · [UK social media minimum age](https://mimirwiki.com/wiki/uk-social-media-minimum-age) |
 
-See [all pages](https://mimirwiki.com/wiki).
+See [all pages](https://mimirwiki.com/wiki) ([한국어](https://mimirwiki.com/ko/wiki) · [日本語](https://mimirwiki.com/ja/wiki) · [中文](https://mimirwiki.com/zh/wiki) · [Español](https://mimirwiki.com/es/wiki)).
 
 ## The website
 
