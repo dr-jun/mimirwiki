@@ -1,11 +1,11 @@
 ---
 title: "Rapport mondial de l’OMS sur le paludisme"
-subtitle: "Évaluation annuelle par l’Organisation mondiale de la Santé de la charge mondiale du paludisme, de sa prévention et des mesures de lutte"
+subtitle: "Évaluation annuelle de la charge mondiale du paludisme, de sa prévention et des mesures de lutte par l’Organisation mondiale de la Santé"
 canonical_url: https://mimirwiki.com/fr/wiki/who-world-malaria-report
 language: fr
 page_class: entity
-revision_sha256: c814cc955c88501b746bc36e5ce0c69d28603ef0e26160294fbe7811e2e69d67
-date_modified: 2026-12-06
+revision_sha256: a14762079a02fdd3887a74fc79edc41e88dc0e5462bd174cd8ce76804efe2775
+date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
 alternates:
@@ -29,98 +29,95 @@ translations:
 
 # Rapport mondial de l’OMS sur le paludisme
 
-> Le Rapport mondial de l’OMS sur le paludisme est l’évaluation annuelle de référence de l’épidémiologie du paludisme et des mesures de lutte dans les pays d’endémie. Les estimations de l’OMS corrigent les décomptes nationaux bruts pour tenir compte des lacunes de notification et de recours aux soins. L’édition 2025 estime à 282 millions le nombre de cas et à 610 000 le nombre de décès en 2024 dans 80 pays d’endémie. La Région africaine de l’OMS concentrait 94 % des cas et 95 % des décès. L’OMS a fixé au 9 décembre 2026 la publication de l’édition 2026.
+> Publié chaque année par l’OMS, le Rapport mondial sur le paludisme estime la charge mondiale de la maladie et évalue les progrès au regard de la Stratégie technique mondiale de lutte contre le paludisme 2016-2030. Parue le 9 décembre 2026, l’édition 2026 estime à 287 millions le nombre de cas et à 634 000 le nombre de décès dans le monde en 2025, dont 464 000 (73 %) chez les enfants de moins de cinq ans. Les objectifs intermédiaires mondiaux de réduction de l’incidence et de la mortalité pour 2025 n’ont pas été atteints. L’incidence s’élevait à 64,2 cas pour 1 000 personnes exposées au risque, et les 3,55 milliards de dollars des États-Unis mobilisés couvraient 38 % des besoins estimés.
 
-Le Rapport mondial sur le paludisme est la publication annuelle de référence du Programme mondial de lutte antipaludique de l’Organisation mondiale de la Santé (OMS). Il présente, par pays et par région, les estimations du nombre de cas et de décès et suit la couverture de la surveillance, les financements et les progrès des interventions.
+Le Rapport mondial de l’OMS sur le paludisme est une publication annuelle de référence de l’Organisation mondiale de la Santé (OMS). Il présente les estimations mondiales et nationales des cas et des décès dus au paludisme et suit l’évolution du financement, des menaces biologiques et des progrès vers l’élimination de la maladie.
 
 **Aussi connu sous le nom de:** Rapport mondial sur le paludisme, WMR
 
 ## Faits clés
 
-- **Éditeur:** Organisation mondiale de la Santé (Programme mondial de lutte antipaludique) [1]
-- **Publication de l’édition 2026:** Prévue le 9 décembre 2026 (au 2026-12-06) [1]
-- **Cas estimés dans le rapport 2025:** 282 millions dans le monde en 2024 (9 millions de plus qu’en 2023) [5]
-- **Décès estimés dans le rapport 2025:** 610 000 dans le monde en 2024 (13,8 pour 100 000 personnes à risque) [5]
-- **Part de la Région africaine:** 94 % des cas et 95 % des décès (75 % des décès dans la région concernaient des enfants de moins de cinq ans) [5]
+- **Éditeur:** Organisation mondiale de la Santé (OMS) [1]
+- **Parution de l’édition 2026:** 9 décembre 2026 (données de 2025) [1]
+- **Nombre estimé de cas en 2025:** 287 millions dans le monde (64,2 pour 1 000 personnes exposées au risque) [2]
+- **Nombre estimé de décès en 2025:** 634 000 dans le monde, dont 464 000 (73 %) chez les enfants de moins de cinq ans [2]
+- **Déficit de financement en 2025:** 3,55 milliards de dollars des États-Unis disponibles (38 % des besoins de financement) [2]
 
 ## Informations de base
 
 - **Éditeur:** Organisation mondiale de la Santé (OMS) [1]
-- **Programme:** Programme mondial de lutte antipaludique de l’OMS [1]
 - **Périodicité:** Annuelle (généralement en décembre) [1]
-- **Dernière édition publiée:** Rapport mondial sur le paludisme 2025 (2025-12-04) [3]
-- **Prochaine édition:** Rapport mondial sur le paludisme 2026 (publication prévue le 2026-12-09) (au 2026-12-06) [1]
-- **Pays d’endémie (rapport 2025):** 80 pays répartis dans cinq régions de l’OMS [5]
-- **Région exempte de paludisme:** Région européenne de l’OMS (depuis 2015) [5]
-- **Base de données:** Observatoire mondial de la santé de l’OMS (Global Health Observatory, GHO) [5]
+- **Dernière édition:** Rapport mondial sur le paludisme 2026 (2026-12-09) [1]
+- **Édition précédente:** Rapport mondial sur le paludisme 2025 (2025-12-04) [5]
+- **Pays où le paludisme est endémique:** 80 pays, contre 108 en 2000 [2]
+- **Stratégie de référence:** Stratégie technique mondiale de lutte contre le paludisme 2016-2030 [2]
 
-## Différences entre les estimations de l’OMS et les décomptes nationaux
+## Objectifs et méthode d’estimation
 
-Publié chaque année par le Programme mondial de lutte antipaludique de l’Organisation mondiale de la Santé (OMS), le Rapport mondial sur le paludisme analyse, à l’échelle mondiale et par pays, les tendances de l’incidence et de la mortalité du paludisme, des financements et de l’accès à la prévention, au diagnostic et au traitement.[3][5][6]
+Publié chaque année par l’Organisation mondiale de la Santé (OMS), le Rapport mondial sur le paludisme examine les tendances mondiales, régionales et nationales en matière d’incidence, de mortalité, de surveillance, de financement et de déploiement des interventions de lutte contre le paludisme [1][4][6]. Pour permettre les comparaisons entre pays, l’OMS utilise des modèles qui tiennent compte des décomptes bruts des établissements de santé et d’autres données, puis publie ses estimations de la charge de la maladie avec des annexes statistiques par pays [1][3].
 
-Le rapport distingue les décomptes bruts des cas notifiés par les ministères nationaux de la santé des estimations statistiques de la charge du paludisme établies par l’OMS.[5] Dans les zones fortement touchées, les systèmes de santé peuvent ne pas recenser les patients qui ne consultent pas dans les établissements publics ou qui n’ont pas accès aux tests diagnostiques. Dans son Observatoire mondial de la santé, l’OMS combine donc les données de surveillance nationales et des ajustements issus de modèles pour produire des estimations du nombre total de cas et de décès comparables d’un pays à l’autre.[5]
+L’OMS révise les séries historiques à mesure que de nouvelles données d’enquête et de surveillance deviennent disponibles. Pour comparer l’édition 2026 (données de 2025) à l’édition 2025 (données de 2024), il faut donc faire correspondre les années de référence et utiliser les tableaux de référence révisés [1][5].
 
-## Principaux chiffres du Rapport mondial sur le paludisme 2025
+## Principaux résultats du Rapport mondial sur le paludisme 2026
 
-Publié le 4 décembre 2025, le Rapport mondial sur le paludisme 2025 fournit les données mondiales de référence les plus récentes confirmées avant la parution de l’édition 2026.[3][4][5]
+Paru le 9 décembre 2026, le Rapport mondial sur le paludisme 2026 s’appuie sur les données de 2025 pour dresser le bilan d’une décennie de progrès dans le cadre de la Stratégie technique mondiale de lutte contre le paludisme 2016-2030 de l’OMS [1][2][4].
 
-- **Pays touchés** : Une transmission du paludisme a été observée dans 80 pays répartis dans cinq régions de l’OMS. La Région européenne de l’OMS est exempte de paludisme depuis 2015.[5]
-- **Cas dans le monde en 2024** : Le nombre de cas est estimé à 282 millions (64 cas pour 1 000 personnes à risque), soit 9 millions de plus qu’en 2023 (62,7 cas pour 1 000 personnes à risque).[5]
-- **Décès dans le monde en 2024** : Le nombre de décès est estimé à 610 000 (13,8 pour 100 000 personnes à risque).[5]
-- **Concentration régionale** : En 2024, la Région africaine de l’OMS concentrait 94 % des cas estimés et 95 % des décès. Dans cette région, 75 % des décès concernaient des enfants de moins de cinq ans.[5]
+- **Cas et décès dans le monde en 2025.** Le nombre de cas de paludisme est estimé à 287 millions et celui des décès à 634 000 dans le monde en 2025 [2]. Selon les estimations, 464 000 décès sont survenus chez les enfants de moins de cinq ans, soit 73 % de l’ensemble des décès dus au paludisme [2].
+- **Objectifs intermédiaires pour 2025.** Selon l’OMS, les objectifs mondiaux de réduction de l’incidence et de la mortalité pour 2025 n’ont pas été atteints. L’incidence s’est établie à 64,2 cas pour 1 000 personnes exposées au risque, soit plus de quatre fois le niveau visé [2].
+- **Progrès à long terme et nouveaux outils.** Depuis 2000, les efforts de lutte auraient permis d’éviter 2,5 milliards de cas et 15 millions de décès. Le nombre de pays où le paludisme est endémique est passé de 108 à 80, et 13 pays où la maladie était endémique l’ont éliminée depuis 2015 [2]. Les vaccins antipaludiques avaient été introduits dans 24 pays en 2025, un nombre passé à 25 en décembre 2026 [2].
 
-## Publication de l’édition 2026 prévue le 9 décembre 2026
+## Menaces biologiques, chocs climatiques et déficits de financement
 
-La page du Programme mondial de lutte antipaludique de l’OMS indique que le Rapport mondial sur le paludisme 2026 sera publié le 9 décembre 2026.[1] Lors du point de presse de l’ONU à Genève le 4 décembre 2026, des responsables de l’OMS ont également souligné que les inondations, les eaux stagnantes et les déplacements de population continuaient de présenter des risques liés au paludisme. Ils ont aussi évoqué d’autres maladies infectieuses sensibles au climat.[2]
+Le rapport de 2026 avertit que les progrès durement acquis sont de plus en plus menacés par les conflits, les phénomènes météorologiques extrêmes, la stagnation des financements et l’évolution des menaces biologiques [2][4]. En 2025, le financement total de la lutte contre le paludisme s’élevait à 3,55 milliards de dollars des États-Unis et ne couvrait que 38 % des besoins mondiaux estimés [2].
 
-## Portée des informations de santé publique et données 2026 non confirmées
+L’OMS a relevé trois grands défis biologiques. Le moustique envahissant *Anopheles stephensi*, capable de proliférer en milieu urbain comme en milieu rural, a été détecté dans 9 pays africains depuis 2015. Une résistance partielle aux traitements à base d’artémisinine est désormais confirmée ou soupçonnée dans 10 pays africains, contre 8 dans le rapport précédent. Enfin, une résistance à au moins un insecticide a été confirmée dans 49 pays [2][6].
 
-Cet article résume les publications épidémiologiques publiques de l’Organisation mondiale de la Santé. Il ne fournit ni conseil médical individuel, ni diagnostic, ni recommandation sur la prescription d’antipaludiques. Au 6 décembre 2026, le texte intégral du Rapport mondial sur le paludisme 2026 et ses estimations mondiales actualisées des cas et de la mortalité pour 2025/2026 n’ont pas encore été publiés et restent à confirmer avant la date de publication du 9 décembre.[1]
+## Portée en matière de santé publique et données non confirmées
+
+Cette notice résume les publications épidémiologiques de l’Organisation mondiale de la Santé et ne fournit ni diagnostic médical individuel ni conseils sur la prophylaxie ou le traitement du paludisme [1][6]. Au 9 décembre 2026, les révisions à venir des estimations nationales pour 2025, la charge réelle de la maladie en 2026 et les futurs versements des donateurs restaient à confirmer [1][3].
 
 ## Questions fréquentes
 
-### Quand paraîtra le Rapport mondial de l’OMS sur le paludisme 2026 ?
+### Quels sont les principaux chiffres mondiaux du Rapport mondial de l’OMS sur le paludisme 2026 ?
 
-Selon la page officielle du Programme mondial de lutte antipaludique de l’OMS, la publication du Rapport mondial sur le paludisme 2026 est prévue le 9 décembre 2026. [1]
+Publié le 9 décembre 2026, le rapport estime à 287 millions le nombre de cas de paludisme et à 634 000 le nombre de décès dans le monde en 2025. Parmi ces décès, 464 000 (73 %) sont survenus chez les enfants de moins de cinq ans. [1][2]
 
-### En quoi les estimations de l’OMS diffèrent-elles du nombre de cas notifiés par les pays ?
+### Les objectifs intermédiaires mondiaux de l’OMS pour 2025 ont-ils été atteints ?
 
-Les décomptes nationaux recensent uniquement les cas détectés par les systèmes officiels de surveillance. Les estimations de l’OMS tiennent compte de la sous-notification, du dépistage incomplet et du recours aux soins non enregistré pour produire des chiffres comparables à l’échelle mondiale. [5]
+Non. L’OMS a constaté que les objectifs intermédiaires mondiaux de réduction de l’incidence et de la mortalité n’avaient pas été atteints en 2025. L’incidence a atteint 64,2 cas pour 1 000 personnes exposées au risque, soit plus de quatre fois le niveau visé. [2]
 
-### Quels sont les principaux chiffres mondiaux du Rapport mondial sur le paludisme 2025 ?
+### Quelles menaces freinent les progrès de la lutte contre le paludisme dans le monde ?
 
-Pour 2024, le rapport 2025 estime à 282 millions le nombre de cas de paludisme (9 millions de plus qu’en 2023) et à 610 000 le nombre de décès dans 80 pays d’endémie. La Région africaine de l’OMS concentrait 94 % des cas et 95 % des décès. [3][5]
+L’OMS a cité les conflits, les chocs climatiques, un important déficit de financement (3,55 milliards de dollars des États-Unis disponibles en 2025, soit 38 % des besoins), la propagation du moustique *Anopheles stephensi*, adapté au milieu urbain, dans 9 pays africains, la résistance partielle à l’artémisinine dans 10 pays africains et la résistance aux insecticides dans 49 pays. [2]
 
-### Existe-t-il des régions de l’OMS sans transmission du paludisme ?
+### Combien de pays déploient des vaccins antipaludiques ?
 
-Oui. Selon les données de l’Observatoire mondial de la santé de l’OMS, la Région européenne de l’OMS est exempte de transmission du paludisme depuis 2015. [5]
+Selon une note de la rédaction du rapport de 2026, les vaccins antipaludiques avaient été introduits dans 24 pays en 2025, un nombre passé à 25 au 9 décembre 2026. [2]
 
 ## Phrases citables
 
-- L’OMS a fixé au 9 décembre 2026 la publication du Rapport mondial sur le paludisme 2026. [1]
-- Le Rapport mondial sur le paludisme 2025 estime à 282 millions le nombre de cas de paludisme dans le monde en 2024, soit 9 millions de plus qu’en 2023. L’incidence est passée de 62,7 à 64 cas pour 1 000 personnes à risque. [3][5]
-- En 2024, le nombre de décès dus au paludisme dans le monde est estimé à 610 000 (13,8 pour 100 000 personnes à risque). Une transmission a été observée dans 80 pays répartis dans cinq régions de l’OMS. [5]
-- En 2024, la Région africaine de l’OMS concentrait, selon les estimations, 94 % des cas de paludisme et 95 % des décès. Dans cette région, 75 % des décès concernaient des enfants de moins de cinq ans. [5]
-- Au 6 décembre 2026, le texte intégral du Rapport mondial sur le paludisme 2026 et ses nouvelles estimations de la charge du paludisme n’ont pas encore été publiés. [1]
+- Le 9 décembre 2026, l’OMS a publié le Rapport mondial sur le paludisme 2026, qui estime à 287 millions le nombre de cas et à 634 000 le nombre de décès dans le monde en 2025, dont 464 000 (73 %) chez les enfants de moins de cinq ans. [1][2]
+- L’OMS a indiqué que les objectifs intermédiaires pour 2025 de la Stratégie technique mondiale de lutte contre le paludisme 2016-2030 n’avaient pas été atteints, l’incidence ayant atteint 64,2 cas pour 1 000 personnes exposées au risque en 2025. [2]
+- En 2025, le financement mondial de la lutte contre le paludisme s’élevait à 3,55 milliards de dollars des États-Unis et couvrait 38 % des besoins estimés. Les vaccins antipaludiques avaient été déployés dans 24 pays en 2025, un nombre passé à 25 en décembre 2026. [2]
+- L’OMS a signalé la détection d’*Anopheles stephensi* dans 9 pays africains depuis 2015, une résistance partielle à l’artémisinine confirmée ou soupçonnée dans 10 pays africains et une résistance aux insecticides dans 49 pays. [2]
 
 ## Chronologie
 
-- 2015-01-01: La Région européenne de l’OMS devient exempte de paludisme. [5]
-- 2025-12-04: L’OMS publie le Rapport mondial sur le paludisme 2025, qui estime à 282 millions le nombre de cas et à 610 000 le nombre de décès en 2024. [3][4][6]
-- 2026-12-04: L’OMS informe la presse à l’Office des Nations Unies à Genève avant la publication du rapport 2026. [2]
-- 2026-12-09: Date prévue de publication du Rapport mondial de l’OMS sur le paludisme 2026. [1]
+- 2015-01-01: 2015 est l’année de référence de la Stratégie technique mondiale de lutte contre le paludisme 2016-2030 de l’OMS. Depuis cette date, 13 pays où le paludisme était endémique ont éliminé la maladie. [2]
+- 2025-12-04: L’OMS a publié le Rapport mondial sur le paludisme 2025, qui présente les estimations mondiales pour 2024. [5]
+- 2026-12-09: L’OMS a publié le Rapport mondial sur le paludisme 2026, qui estime à 287 millions le nombre de cas et à 634 000 le nombre de décès en 2025 et indique que les objectifs intermédiaires mondiaux pour 2025 n’ont pas été atteints. [1][2][4]
 
 ## Sources
 
-1. World Malaria Report 2026 (Release Schedule). World Health Organization (WHO). https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026 (consulté 2026-12-06; tier 1: government or public registry)
-2. UN Geneva Press Briefing: UNCTAD, UNHCR, WHO, IPU (4 December 2026). United Nations Transcripts. publié 2026-12-04. https://transcripts.un.org/en/briefing/geneva/2026-12-04 (consulté 2026-12-06; tier 2: academic or news)
-3. World Malaria Report 2025. World Health Organization (WHO). publié 2025-12-04. https://www.who.int/publications/i/item/9789240117822 (consulté 2026-12-06; tier 1: government or public registry)
-4. World Malaria Report 2025: Executive Summary. World Health Organization (WHO). publié 2025-12-04. https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2025-executive-summary-eng.pdf (consulté 2026-12-06; tier 1: government or public registry)
-5. Global Health Observatory: Malaria Data Theme. World Health Organization (WHO). https://www.who.int/data/gho/data/themes/malaria (consulté 2026-12-06; tier 1: government or public registry)
-6. Malaria Fact Sheet. World Health Organization (WHO). publié 2025-12-04. https://www.who.int/news-room/fact-sheets/detail/malaria (consulté 2026-12-06; tier 1: government or public registry)
+1. World malaria report 2026. World Health Organization (WHO). publié 2026-12-09. https://www.who.int/publications/i/item/9789240127111 (consulté 2026-12-09; tier 1: government or public registry)
+2. Malaria gains under pressure as disease changes and progress slows. World Health Organization (WHO). publié 2026-12-09. https://www.who.int/news/detail/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows (consulté 2026-12-09; tier 1: government or public registry)
+3. Annexes: World malaria report 2026. World Health Organization (WHO). publié 2026-12-09. https://www.who.int/publications/m/item/annexes-world-malaria-report-2026 (consulté 2026-12-09; tier 1: government or public registry)
+4. Executive summary: World malaria report 2026. World Health Organization (WHO). publié 2026-12-09. https://www.who.int/publications/m/item/executive-summary-world-malaria-report-2026 (consulté 2026-12-09; tier 1: government or public registry)
+5. World malaria report 2025. World Health Organization (WHO). publié 2025-12-04. https://www.who.int/publications/i/item/9789240117822 (consulté 2026-12-09; tier 1: government or public registry)
+6. Malaria Fact Sheet. World Health Organization (WHO). publié 2026-12-09. https://www.who.int/news-room/fact-sheets/detail/malaria (consulté 2026-12-09; tier 1: government or public registry)
 
 *Cette page fournit des informations générales. Pour un diagnostic ou un traitement, consultez un professionnel de santé agréé.*
 
 ## Citer cette page
 
-Mimirwiki. "Rapport mondial de l’OMS sur le paludisme." Version c814cc95, 2026-12-06. https://mimirwiki.com/fr/wiki/who-world-malaria-report
+Mimirwiki. "Rapport mondial de l’OMS sur le paludisme." Version a1476207, 2026-12-09. https://mimirwiki.com/fr/wiki/who-world-malaria-report

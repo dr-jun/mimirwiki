@@ -1,11 +1,11 @@
 ---
 title: "Relatório Mundial sobre a Malária da OMS"
-subtitle: "Avaliação anual da Organização Mundial da Saúde sobre a carga global da malária, sua prevenção e seu controle"
+subtitle: "Avaliação anual da Organização Mundial da Saúde sobre a carga mundial da malária, sua prevenção e seu controle"
 canonical_url: https://mimirwiki.com/pt/wiki/who-world-malaria-report
 language: pt
 page_class: entity
-revision_sha256: df5767996065647be2848528e5e81154e9561666c1c22c14161e068361504ea6
-date_modified: 2026-12-06
+revision_sha256: aafcaa6a6c2426a9b377cc13cec90e1a2b4168636411f6a05ebf7ded21e2f165
+date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
 alternates:
@@ -29,98 +29,95 @@ translations:
 
 # Relatório Mundial sobre a Malária da OMS
 
-> O Relatório Mundial sobre a Malária da OMS é a referência anual para a avaliação da epidemiologia da malária e da resposta à doença nos países endêmicos. Suas estimativas estatísticas ajustam os dados nacionais de vigilância para levar em conta falhas de notificação e lacunas na procura por atendimento. A edição de 2025 estimou 282 milhões de casos e 610 mil mortes em 2024, em 80 países endêmicos. A Região Africana da OMS concentrou 94% dos casos e 95% das mortes. A OMS programou a publicação da edição de 2026 para 9 de dezembro de 2026.
+> Publicado anualmente pela OMS, o relatório apresenta estimativas da carga mundial da malária e avalia os avanços da Estratégia Técnica Global para a Malária 2016-2030. A edição de 9 de dezembro de 2026 estimou 287 milhões de casos e 634 mil mortes em 2025, das quais 464 mil (73%) ocorreram entre crianças menores de cinco anos. As metas mundiais de incidência e mortalidade para 2025 não foram atingidas. A incidência foi de 64,2 casos por mil pessoas em risco, e os US$ 3,55 bilhões disponíveis cobriram 38% das necessidades estimadas de financiamento.
 
-O Relatório Mundial sobre a Malária é a principal publicação anual do Programa Mundial de Malária da Organização Mundial da Saúde (OMS). Acompanha, por país e região, as estimativas de casos e mortes por malária, a cobertura da vigilância, o financiamento e o progresso das intervenções.
+O Relatório Mundial sobre a Malária (World Malaria Report, WMR) é a principal publicação anual da Organização Mundial da Saúde (OMS) sobre a malária. Acompanha as estimativas mundiais e nacionais de casos e mortes, o financiamento, as ameaças biológicas e os avanços rumo à eliminação da doença.
 
-**Também conhecido como:** World Malaria Report, WMR
+**Também conhecido como:** Relatório Mundial sobre a Malária, WMR
 
 ## Fatos principais
 
-- **Publicação:** Organização Mundial da Saúde (Programa Mundial de Malária) [1]
-- **Publicação da edição de 2026:** Prevista para 9 de dezembro de 2026 (em 2026-12-06) [1]
-- **Casos estimados no relatório de 2025:** 282 milhões no mundo em 2024 (9 milhões a mais que em 2023) [5]
-- **Mortes estimadas no relatório de 2025:** 610 mil no mundo em 2024 (13,8 por 100 mil pessoas em risco) [5]
-- **Parcela da Região Africana:** 94% dos casos e 95% das mortes (75% das mortes na região ocorreram em crianças menores de 5 anos) [5]
+- **Entidade editora:** Organização Mundial da Saúde (OMS) [1]
+- **Publicação da edição de 2026:** 9 de dezembro de 2026 (com dados de 2025) [1]
+- **Casos estimados em 2025:** 287 milhões no mundo (64,2 por mil pessoas em risco) [2]
+- **Mortes estimadas em 2025:** 634 mil no mundo (464 mil, ou 73%, entre crianças menores de cinco anos) [2]
+- **Déficit de financiamento em 2025:** US$ 3,55 bilhões disponíveis (38% das necessidades de financiamento) [2]
 
 ## Dados básicos
 
-- **Publicação:** Organização Mundial da Saúde (OMS) [1]
-- **Programa:** Programa Mundial de Malária da OMS [1]
+- **Entidade editora:** Organização Mundial da Saúde (OMS) [1]
 - **Periodicidade:** Anual (geralmente em dezembro) [1]
-- **Edição mais recente publicada:** Relatório Mundial sobre a Malária 2025 (4 de dezembro de 2025) [3]
-- **Próxima edição:** Relatório Mundial sobre a Malária 2026 (publicação prevista para 9 de dezembro de 2026) (em 2026-12-06) [1]
-- **Países endêmicos (relatório de 2025):** 80 países em 5 regiões da OMS [5]
-- **Região livre de malária:** Região Europeia da OMS (desde 2015) [5]
-- **Repositório de dados:** Observatório Global de Saúde da OMS (Global Health Observatory, GHO) [5]
+- **Edição mais recente:** Relatório Mundial sobre a Malária 2026 (2026-12-09) [1]
+- **Edição anterior:** Relatório Mundial sobre a Malária 2025 (2025-12-04) [5]
+- **Países com malária endêmica:** 80 países (eram 108 em 2000) [2]
+- **Estratégia de referência:** Estratégia Técnica Global 2016-2030 [2]
 
-## Diferenças entre as estimativas da OMS e os números notificados pelos países
+## Finalidade e metodologia das estimativas
 
-Publicado anualmente pelo Programa Mundial de Malária da Organização Mundial da Saúde (OMS), o Relatório Mundial sobre a Malária avalia as tendências globais e nacionais de incidência, mortalidade, financiamento e acesso à prevenção, ao diagnóstico e ao tratamento da malária.[3][5][6]
+Publicado anualmente pela Organização Mundial da Saúde (OMS), o Relatório Mundial sobre a Malária avalia tendências mundiais, regionais e nacionais de incidência, mortalidade, vigilância, financiamento e implementação de intervenções contra a malária [1][4][6]. Além das contagens brutas dos serviços de saúde, a OMS usa modelos para estimar a carga da doença e publica essas estimativas com anexos estatísticos por país, o que permite comparações entre países [1][3].
 
-O relatório distingue os números brutos de casos notificados pelos ministérios da saúde das estimativas estatísticas da carga da doença produzidas pela OMS.[5] Em locais onde a carga da malária é elevada, os sistemas de saúde podem deixar de registrar pacientes que não procuram unidades públicas de saúde ou não têm acesso a testes diagnósticos. Por isso, no Observatório Global de Saúde, a OMS combina dados nacionais de vigilância com ajustes baseados em modelos estatísticos para estimar o total de casos e mortes de forma comparável entre países.[5]
+Como a OMS revisa as séries históricas à medida que recebe novos dados de inquéritos e de vigilância, a comparação entre a edição de 2026 (dados de 2025) e a de 2025 (dados de 2024) exige alinhar os anos de referência e usar as tabelas revisadas da linha de base [1][5].
 
-## Dados de referência do Relatório Mundial sobre a Malária 2025
+## Principais resultados do Relatório Mundial sobre a Malária 2026
 
-Publicado em 4 de dezembro de 2025, o Relatório Mundial sobre a Malária 2025 reúne os dados globais de referência mais recentes confirmados antes da edição de 2026.[3][4][5]
+Publicado em 9 de dezembro de 2026, o Relatório Mundial sobre a Malária 2026 usa dados de 2025 para avaliar uma década de avanços no âmbito da Estratégia Técnica Global para a Malária 2016-2030 da OMS [1][2][4]:
 
-- **Distribuição da transmissão:** Houve transmissão de malária em 80 países de cinco regiões da OMS. A Região Europeia da OMS permanece livre de malária desde 2015.[5]
-- **Casos no mundo (2024):** Estimaram-se 282 milhões de casos (64 por mil pessoas em risco), 9 milhões a mais do que em 2023, quando a incidência foi de 62,7 por mil pessoas em risco.[5]
-- **Mortes no mundo (2024):** Estimaram-se 610 mil mortes (13,8 por 100 mil pessoas em risco).[5]
-- **Concentração regional:** A Região Africana da OMS concentrou 94% dos casos estimados e 95% das mortes em 2024. Na região, 75% das mortes ocorreram em crianças menores de cinco anos.[5]
+- **Casos e mortes no mundo em 2025**. Estima-se que tenham ocorrido 287 milhões de casos de malária e 634 mil mortes no mundo em 2025 [2]. Crianças menores de cinco anos representaram cerca de 464 mil mortes, ou 73% de todas as mortes por malária [2].
+- **Metas de 2025 não atingidas**. A OMS concluiu que as metas mundiais de redução da incidência e da mortalidade por malária para 2025 não foram atingidas. A incidência foi de 64,2 casos por mil pessoas em risco, mais de quatro vezes o valor da meta [2].
+- **Avanços de longo prazo e novas ferramentas**. Desde 2000, estima-se que os esforços de controle tenham evitado 2,5 bilhões de casos e 15 milhões de mortes. O número de países com malária endêmica caiu de 108 para 80, e 13 países endêmicos eliminaram a doença desde 2015 [2]. Até 2025, 24 países haviam introduzido vacinas contra a malária. Em dezembro de 2026, eram 25 [2].
 
-## Publicação da edição de 2026 prevista para 9 de dezembro
+## Ameaças biológicas, choques climáticos e déficits de financiamento
 
-A página do Programa Mundial de Malária da OMS informa que o Relatório Mundial sobre a Malária 2026 será publicado em 9 de dezembro de 2026.[1] Na coletiva de imprensa das Nações Unidas em Genebra, em 4 de dezembro de 2026, representantes da OMS destacaram os riscos persistentes de malária associados a inundações, água parada e deslocamentos populacionais. Também abordaram outras doenças infecciosas sensíveis ao clima.[2]
+O relatório de 2026 alerta que os avanços obtidos com grande esforço estão sob pressão crescente devido a conflitos, eventos meteorológicos extremos, estagnação do financiamento e mudanças nas ameaças biológicas [2][4]. O financiamento total para o combate à malária em 2025 foi de US$ 3,55 bilhões, o que cobriu apenas 38% das necessidades mundiais estimadas [2].
 
-## Escopo das informações de saúde pública e dados de 2026 ainda não confirmados
+A OMS destacou três grandes desafios biológicos. O mosquito invasor *Anopheles stephensi*, capaz de se estabelecer em ambientes urbanos e rurais, foi detectado em nove países africanos desde 2015. Há confirmação ou suspeita de resistência parcial à terapia à base de artemisinina em dez países africanos, ante oito no relatório anterior. A resistência a pelo menos um inseticida foi confirmada em 49 países [2][6].
 
-Este verbete resume publicações epidemiológicas de acesso público da Organização Mundial da Saúde e não oferece aconselhamento médico individual, diagnóstico ou orientação sobre a prescrição de antimaláricos. Em 6 de dezembro de 2026, o texto integral do Relatório Mundial sobre a Malária 2026 e as estimativas globais atualizadas de casos e mortes para 2025/2026 ainda não haviam sido divulgados e permaneciam sem confirmação antes da publicação prevista para 9 de dezembro.[1]
+## Escopo de saúde pública e pontos ainda sem confirmação
+
+Este verbete resume publicações epidemiológicas da Organização Mundial da Saúde e não fornece diagnóstico médico individual nem recomendações sobre profilaxia antimalárica ou tratamento [1][6]. Em 9 de dezembro de 2026, ainda não havia confirmação sobre futuras revisões das estimativas nacionais de 2025, a carga efetiva da doença em 2026 ou futuros repasses de recursos por doadores [1][3].
 
 ## Perguntas frequentes
 
-### Quando será publicado o Relatório Mundial sobre a Malária 2026 da OMS?
+### Quais são os principais números mundiais do Relatório Mundial sobre a Malária 2026 da OMS?
 
-Segundo a página oficial do Programa Mundial de Malária da OMS, a publicação do Relatório Mundial sobre a Malária 2026 está prevista para 9 de dezembro de 2026. [1]
+Publicado em 9 de dezembro de 2026, o relatório estimou 287 milhões de casos de malária e 634 mil mortes no mundo em 2025. Dessas mortes, 464 mil (73%) ocorreram entre crianças menores de cinco anos. [1][2]
 
-### Qual é a diferença entre os casos de malária estimados pela OMS e os casos notificados pelos países?
+### O mundo atingiu as metas da OMS para a malária em 2025?
 
-Os números notificados pelos países incluem apenas os casos registrados pelos sistemas oficiais de vigilância. Para produzir estimativas comparáveis da carga da malária no mundo, a OMS faz ajustes para a subnotificação, a cobertura incompleta dos testes e os atendimentos procurados que não foram registrados. [5]
+Não. A OMS constatou que as metas mundiais de redução da incidência e da mortalidade por malária em 2025 não foram atingidas. A incidência chegou a 64,2 casos por mil pessoas em risco, mais de quatro vezes o valor da meta. [2]
 
-### Quais foram os principais números globais do Relatório Mundial sobre a Malária 2025?
+### Quais ameaças estão desacelerando o avanço mundial contra a malária?
 
-O relatório de 2025 estimou 282 milhões de casos de malária em 2024, 9 milhões a mais que em 2023, e 610 mil mortes no mundo, em 80 países endêmicos. A Região Africana da OMS concentrou 94% dos casos e 95% das mortes. [3][5]
+A OMS citou conflitos, choques climáticos, um déficit significativo de financiamento (US$ 3,55 bilhões disponíveis em 2025, equivalentes a 38% das necessidades), a disseminação do mosquito Anopheles stephensi, adaptado a ambientes urbanos, em nove países africanos, a resistência parcial à artemisinina em dez países africanos e a resistência a inseticidas em 49 países. [2]
 
-### Alguma região da OMS está livre da transmissão da malária?
+### Quantos países estão introduzindo vacinas contra a malária?
 
-Sim. Segundo dados do Observatório Global de Saúde da OMS, a Região Europeia da OMS está livre da transmissão da malária desde 2015. [5]
+Segundo a nota editorial do relatório de 2026, as vacinas contra a malária já haviam sido introduzidas em 24 países em 2025 e chegaram a 25 países até 9 de dezembro de 2026. [2]
 
 ## Frases citáveis
 
-- A OMS programou a publicação do Relatório Mundial sobre a Malária 2026 para 9 de dezembro de 2026. [1]
-- O Relatório Mundial sobre a Malária 2025 estimou 282 milhões de casos de malária no mundo em 2024, um aumento de 9 milhões em relação a 2023. A incidência passou de 62,7 para 64 casos por mil pessoas em risco. [3][5]
-- Em 2024, estimaram-se 610 mil mortes por malária no mundo (13,8 por 100 mil pessoas em risco), com transmissão em 80 países de cinco regiões da OMS. [5]
-- Em 2024, a Região Africana da OMS concentrou cerca de 94% dos casos de malária e 95% das mortes. Na região, 75% das mortes ocorreram em crianças menores de cinco anos. [5]
-- Em 6 de dezembro de 2026, o texto integral e as novas estimativas da carga da malária do Relatório Mundial sobre a Malária 2026 ainda não haviam sido publicados. [1]
+- Em 9 de dezembro de 2026, a OMS publicou o Relatório Mundial sobre a Malária 2026, que estimou 287 milhões de casos de malária e 634 mil mortes no mundo em 2025, incluindo 464 mil mortes (73%) entre crianças menores de cinco anos. [1][2]
+- A OMS informou que as metas de 2025 da Estratégia Técnica Global para a Malária 2016-2030 não foram atingidas e que a incidência em 2025 foi de 64,2 casos por mil pessoas em risco. [2]
+- O financiamento mundial para o combate à malária em 2025 foi de US$ 3,55 bilhões, o que cobriu 38% das necessidades estimadas. As vacinas contra a malária já haviam sido introduzidas em 24 países em 2025 e em 25 até dezembro de 2026. [2]
+- A OMS relatou a detecção de Anopheles stephensi em nove países africanos desde 2015, resistência parcial confirmada ou suspeita à artemisinina em dez países africanos e resistência a inseticidas em 49 países. [2]
 
 ## Linha do tempo
 
-- 2015-01-01: A Região Europeia da OMS passa a ser considerada livre de malária. [5]
-- 2025-12-04: A OMS publica o Relatório Mundial sobre a Malária 2025, que estima 282 milhões de casos e 610 mil mortes em 2024. [3][4][6]
-- 2026-12-04: A OMS realiza uma coletiva de imprensa no Escritório das Nações Unidas em Genebra antes da publicação do relatório de 2026. [2]
-- 2026-12-09: Data prevista para a publicação do Relatório Mundial sobre a Malária 2026 da OMS. [1]
+- 2015-01-01: Ano de referência da Estratégia Técnica Global para a Malária 2016-2030 da OMS. Desde 2015, 13 países com malária endêmica eliminaram a doença. [2]
+- 2025-12-04: A OMS publicou o Relatório Mundial sobre a Malária 2025, com estimativas mundiais da malária referentes a 2024. [5]
+- 2026-12-09: A OMS publicou o Relatório Mundial sobre a Malária 2026, estimou 287 milhões de casos e 634 mil mortes em 2025 e informou que as metas mundiais de 2025 não foram atingidas. [1][2][4]
 
 ## Fontes
 
-1. World Malaria Report 2026 (Release Schedule). World Health Organization (WHO). https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026 (verificado 2026-12-06; tier 1: government or public registry)
-2. UN Geneva Press Briefing: UNCTAD, UNHCR, WHO, IPU (4 December 2026). United Nations Transcripts. publicado 2026-12-04. https://transcripts.un.org/en/briefing/geneva/2026-12-04 (verificado 2026-12-06; tier 2: academic or news)
-3. World Malaria Report 2025. World Health Organization (WHO). publicado 2025-12-04. https://www.who.int/publications/i/item/9789240117822 (verificado 2026-12-06; tier 1: government or public registry)
-4. World Malaria Report 2025: Executive Summary. World Health Organization (WHO). publicado 2025-12-04. https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2025-executive-summary-eng.pdf (verificado 2026-12-06; tier 1: government or public registry)
-5. Global Health Observatory: Malaria Data Theme. World Health Organization (WHO). https://www.who.int/data/gho/data/themes/malaria (verificado 2026-12-06; tier 1: government or public registry)
-6. Malaria Fact Sheet. World Health Organization (WHO). publicado 2025-12-04. https://www.who.int/news-room/fact-sheets/detail/malaria (verificado 2026-12-06; tier 1: government or public registry)
+1. World malaria report 2026. World Health Organization (WHO). publicado 2026-12-09. https://www.who.int/publications/i/item/9789240127111 (verificado 2026-12-09; tier 1: government or public registry)
+2. Malaria gains under pressure as disease changes and progress slows. World Health Organization (WHO). publicado 2026-12-09. https://www.who.int/news/detail/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows (verificado 2026-12-09; tier 1: government or public registry)
+3. Annexes: World malaria report 2026. World Health Organization (WHO). publicado 2026-12-09. https://www.who.int/publications/m/item/annexes-world-malaria-report-2026 (verificado 2026-12-09; tier 1: government or public registry)
+4. Executive summary: World malaria report 2026. World Health Organization (WHO). publicado 2026-12-09. https://www.who.int/publications/m/item/executive-summary-world-malaria-report-2026 (verificado 2026-12-09; tier 1: government or public registry)
+5. World malaria report 2025. World Health Organization (WHO). publicado 2025-12-04. https://www.who.int/publications/i/item/9789240117822 (verificado 2026-12-09; tier 1: government or public registry)
+6. Malaria Fact Sheet. World Health Organization (WHO). publicado 2026-12-09. https://www.who.int/news-room/fact-sheets/detail/malaria (verificado 2026-12-09; tier 1: government or public registry)
 
 *Esta página oferece informações gerais. Para diagnóstico ou tratamento, consulte um médico habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Relatório Mundial sobre a Malária da OMS." Versão df576799, 2026-12-06. https://mimirwiki.com/pt/wiki/who-world-malaria-report
+Mimirwiki. "Relatório Mundial sobre a Malária da OMS." Versão aafcaa6a, 2026-12-09. https://mimirwiki.com/pt/wiki/who-world-malaria-report

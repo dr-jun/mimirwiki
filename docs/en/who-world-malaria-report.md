@@ -4,8 +4,8 @@ subtitle: "Annual World Health Organization assessment of global malaria burden,
 canonical_url: https://mimirwiki.com/wiki/who-world-malaria-report
 language: en
 page_class: entity
-revision_sha256: c3999384bfb6c5e9d2973e1342415c7af14812dff96eb0a417b297cc6b5c4ce0
-date_modified: 2026-12-06
+revision_sha256: a4db726eac23feb9df57b487cf11aa46554b10ea5e92256ec6cb32d052ef9699
+date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
 alternates:
@@ -29,98 +29,95 @@ translations:
 
 # WHO World Malaria Report
 
-> The WHO World Malaria Report provides the standard annual global assessment of malaria epidemiology and response across endemic countries. Unlike raw national surveillance counts, WHO publishes statistical burden estimates adjusting for incomplete reporting and care-seeking gaps. The 2025 edition estimated 282 million cases and 610,000 deaths in 2024 across 80 endemic countries (94% of cases and 95% of deaths in the WHO African Region), and WHO scheduled the 2026 edition for release on December 9, 2026.
+> Published annually by WHO, the World Malaria Report provides statistical estimates of global malaria burden and evaluates progress under WHO's Global Technical Strategy for Malaria 2016-2030. Released on December 9, 2026, the 2026 edition estimated 287 million malaria cases and 634,000 deaths globally in 2025, including 464,000 deaths among children under five (73%). WHO reported that the 2025 global incidence and mortality milestones were not met, with incidence at 64.2 cases per 1,000 people at risk and $3.55 billion in funding meeting 38% of estimated needs.
 
-The World Malaria Report is an annual flagship publication by the World Health Organization (WHO) Global Malaria Programme that tracks country- and region-level estimates of malaria cases, deaths, surveillance coverage, financing, and intervention progress.
+The WHO World Malaria Report is an annual flagship publication by the World Health Organization (WHO) that tracks global and country-level estimates of malaria cases, deaths, financing, biological threats, and progress toward elimination.
 
 **Also known as:** World Malaria Report, WMR
 
 ## Key facts
 
-- **Publisher:** World Health Organization (Global Malaria Programme) [1]
-- **2026 Edition Release:** Scheduled for December 9, 2026 (as of 2026-12-06) [1]
-- **WMR 2025 Est. Cases:** 282 million globally in 2024 (+9M vs 2023) [5]
-- **WMR 2025 Est. Deaths:** 610,000 globally in 2024 (13.8 per 100k at risk) [5]
-- **African Region Share:** 94% of cases, 95% of deaths (75% under age 5) [5]
+- **Publisher:** World Health Organization (WHO) [1]
+- **2026 Edition Release:** December 9, 2026 (reflecting 2025 data) [1]
+- **2025 Est. Cases:** 287 million globally (64.2 per 1,000 at risk) [2]
+- **2025 Est. Deaths:** 634,000 globally (464,000 or 73% under age 5) [2]
+- **2025 Funding Gap:** $3.55 billion available (38% of funding needs) [2]
 
 ## Basic facts
 
 - **Publisher:** World Health Organization (WHO) [1]
-- **Program:** WHO Global Malaria Programme [1]
 - **Frequency:** Annual (typically December) [1]
-- **Latest Published Edition:** World Malaria Report 2025 (2025-12-04) [3]
-- **Upcoming Edition:** World Malaria Report 2026 (scheduled 2026-12-09) (as of 2026-12-06) [1]
-- **Endemic Countries (WMR25):** 80 countries across 5 WHO regions [5]
-- **Malaria-Free Region:** WHO European Region (since 2015) [5]
-- **Data Repository:** WHO Global Health Observatory (GHO) [5]
+- **Latest Edition:** World Malaria Report 2026 (2026-12-09) [1]
+- **Previous Edition:** World Malaria Report 2025 (2025-12-04) [5]
+- **Endemic Countries:** 80 countries (down from 108 in 2000) [2]
+- **Strategy Benchmark:** Global Technical Strategy 2016-2030 [2]
 
-## How WHO Burden Estimates Differ From National Reported Counts
+## Purpose and Estimation Framework
 
-Published annually by the World Health Organization (WHO) Global Malaria Programme, the World Malaria Report evaluates global and country-level trends in malaria incidence, mortality, funding, and access to prevention, diagnosis, and treatment.[3][5][6]
+Published annually by the World Health Organization (WHO), the World Malaria Report evaluates global, regional, and national trends in malaria incidence, mortality, surveillance, financing, and intervention rollout [1][4][6]. Rather than relying solely on raw clinic counts, WHO publishes modeled burden estimates accompanied by country statistical annexes to allow cross-country comparison [1][3].
 
-A central feature of the report is the distinction between raw cases reported by national health ministries and WHO's statistical burden estimates.[5] Because routine health systems in high-burden settings may miss patients who do not visit public clinics or lack diagnostic testing, WHO combines national surveillance data with modeled adjustments in the Global Health Observatory to estimate total cases and deaths on a comparable international basis.[5]
+Because WHO revises historical series as new survey and surveillance inputs arrive, cross-edition comparisons between the 2026 edition (2025 data) and the 2025 edition (2024 data) require matching reference years and revised baseline tables [1][5].
 
-## Baseline Findings From the World Malaria Report 2025
+## Key Findings of the World Malaria Report 2026
 
-Published on December 4, 2025, the World Malaria Report 2025 provides the most recent confirmed global baseline ahead of the 2026 edition:[3][4][5]
+Released on December 9, 2026, the World Malaria Report 2026 reviews a decade of progress under WHO's Global Technical Strategy for Malaria 2016-2030 using 2025 data [1][2][4]:
 
-- **Endemic scope**: Malaria transmission occurred in 80 countries across five WHO regions, while the WHO European Region has remained malaria-free since 2015.[5]
-- **Global cases (2024)**: An estimated 282 million cases worldwide (64 cases per 1,000 population at risk), up 9 million cases from 2023 (62.7 per 1,000 at risk).[5]
-- **Global deaths (2024)**: An estimated 610,000 deaths worldwide (13.8 per 100,000 population at risk).[5]
-- **Regional concentration**: The WHO African Region bore 94% of estimated cases and 95% of deaths in 2024, with 75% of regional deaths occurring in children under five years old.[5]
+- **Global cases and deaths (2025)**: An estimated 287 million malaria cases and 634,000 deaths occurred worldwide in 2025 [2]. Children under five years of age accounted for an estimated 464,000 deaths, or 73% of all malaria deaths [2].
+- **2025 milestones missed**: WHO concluded that the 2025 global milestones for reducing malaria incidence and mortality were not met, with 2025 incidence at 64.2 cases per 1,000 people at risk, more than four times the target level [2].
+- **Long-term gains and new tools**: Since 2000, control efforts have averted an estimated 2.5 billion cases and 15 million deaths, while the number of malaria-endemic countries fell from 108 to 80 and 13 endemic countries eliminated malaria since 2015 [2]. Malaria vaccines had been introduced in 24 countries by 2025 and reached 25 countries as of December 2026 [2].
 
-## Scheduled December 9, 2026 Release of the 2026 Edition
+## Biological Threats, Climate Shocks, and Financing Gaps
 
-WHO's Global Malaria Programme page states that the World Malaria Report 2026 will be released on December 9, 2026.[1] At the December 4, 2026 UN Geneva press briefing, WHO officials also highlighted ongoing malaria risks linked to flooding, stagnant water, and population displacement alongside other climate-sensitive infectious diseases.[2]
+The 2026 report warns that hard-won gains face mounting pressure from conflict, extreme weather, stagnant funding, and evolving biological threats [2][4]. Total malaria funding in 2025 stood at US$3.55 billion, covering only 38% of estimated global financing needs [2].
 
-## Public Health Information Scope and Unconfirmed 2026 Data
+WHO highlighted three major biological challenges: the invasive mosquito Anopheles stephensi, capable of thriving in urban and rural settings, has been detected in 9 African countries since 2015; partial resistance to artemisinin-based therapy is now confirmed or suspected in 10 African countries (up from 8 in the previous report); and resistance to at least one insecticide has been confirmed in 49 countries [2][6].
 
-This entry summarizes public epidemiological publications from the World Health Organization and does not provide individual medical advice, diagnosis, or antimalarial prescribing guidance. As of December 6, 2026, the full text of the World Malaria Report 2026 and its updated 2025/2026 global case and mortality estimates have not yet been released and remain unconfirmed prior to the December 9 publication date.[1]
+## Public Health Scope and Unconfirmed Items
+
+This entry summarizes epidemiological publications from the World Health Organization and does not provide individual medical diagnosis, antimalarial prophylaxis, or treatment advice [1][6]. As of December 9, 2026, future revisions to country-level 2025 estimates, actual 2026 disease burden, and future donor disbursements remain unconfirmed [1][3].
 
 ## Frequently asked questions
 
-### When will the WHO World Malaria Report 2026 be released?
+### What are the headline global numbers in the WHO World Malaria Report 2026?
 
-According to WHO's official Global Malaria Programme page, the World Malaria Report 2026 is scheduled for release on December 9, 2026. [1]
+Published on December 9, 2026, the report estimated 287 million malaria cases and 634,000 deaths worldwide in 2025, with 464,000 deaths (73%) occurring among children under five. [1][2]
 
-### How do WHO estimated malaria cases differ from national reported cases?
+### Did the world meet WHO's 2025 malaria milestones?
 
-National reported counts reflect only cases captured by formal surveillance systems, whereas WHO estimates adjust for under-reporting, incomplete testing, and unrecorded care-seeking to provide comparable global burden figures. [5]
+No. WHO found that the 2025 global milestones for reducing malaria incidence and mortality were not met, as 2025 incidence reached 64.2 cases per 1,000 people at risk, over four times the milestone target. [2]
 
-### What were the headline global figures in the World Malaria Report 2025?
+### What threats are slowing global progress against malaria?
 
-The 2025 report estimated 282 million malaria cases (+9 million from 2023) and 610,000 deaths globally in 2024 across 80 endemic countries, with the WHO African Region accounting for 94% of cases and 95% of deaths. [3][5]
+WHO cited conflict, climate shocks, a major funding shortfall ($3.55 billion available in 2025, or 38% of needs), the spread of the urban-adapted mosquito Anopheles stephensi in 9 African countries, partial artemisinin resistance in 10 African countries, and insecticide resistance in 49 countries. [2]
 
-### Are any WHO regions free of malaria transmission?
+### How many countries are rolling out malaria vaccines?
 
-Yes. According to WHO Global Health Observatory data, the WHO European Region has been free of malaria transmission since 2015. [5]
+According to the 2026 report's editor note, malaria vaccines had been introduced in 24 countries during 2025 and reached 25 countries as of December 9, 2026. [2]
 
 ## Quotable sentences
 
-- WHO scheduled the release of the World Malaria Report 2026 for December 9, 2026. [1]
-- The World Malaria Report 2025 estimated 282 million malaria cases globally in 2024, an increase of 9 million from 2023 (incidence rising from 62.7 to 64 per 1,000 population at risk). [3][5]
-- Global malaria deaths in 2024 were estimated at 610,000 (13.8 per 100,000 population at risk), with 80 countries experiencing malaria transmission across five WHO regions. [5]
-- The WHO African Region accounted for an estimated 94% of malaria cases and 95% of deaths in 2024, with 75% of regional deaths in children under age five. [5]
-- As of December 6, 2026, the full text and new burden estimates of the World Malaria Report 2026 remain unpublished. [1]
+- On December 9, 2026, WHO published the World Malaria Report 2026, estimating 287 million malaria cases and 634,000 deaths globally in 2025, including 464,000 deaths (73%) in children under age five. [1][2]
+- WHO reported that the 2025 milestones of the Global Technical Strategy for Malaria 2016-2030 were not met, with 2025 incidence at 64.2 cases per 1,000 population at risk. [2]
+- Global malaria funding in 2025 was US$3.55 billion, meeting 38% of estimated needs, while malaria vaccines were rolled out in 24 countries in 2025 and 25 countries by December 2026. [2]
+- WHO reported Anopheles stephensi detection in 9 African countries since 2015, confirmed or suspected partial artemisinin resistance in 10 African countries, and insecticide resistance in 49 countries. [2]
 
 ## Timeline
 
-- 2015-01-01: The WHO European Region achieves malaria-free status. [5]
-- 2025-12-04: WHO publishes the World Malaria Report 2025 estimating 282 million cases and 610,000 deaths in 2024. [3][4][6]
-- 2026-12-04: WHO briefs reporters at the UN Office at Geneva ahead of the 2026 report release. [2]
-- 2026-12-09: Scheduled publication date for the WHO World Malaria Report 2026. [1]
+- 2015-01-01: Baseline year for WHO's Global Technical Strategy for Malaria 2016-2030; 13 malaria-endemic countries have eliminated the disease since 2015. [2]
+- 2025-12-04: WHO published the World Malaria Report 2025 covering 2024 global malaria estimates. [5]
+- 2026-12-09: WHO published the World Malaria Report 2026, estimating 287 million cases and 634,000 deaths in 2025 and reporting that 2025 global milestones were missed. [1][2][4]
 
 ## Sources
 
-1. World Malaria Report 2026 (Release Schedule). World Health Organization (WHO). https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026 (checked 2026-12-06; tier 1: government or public registry)
-2. UN Geneva Press Briefing: UNCTAD, UNHCR, WHO, IPU (4 December 2026). United Nations Transcripts. published 2026-12-04. https://transcripts.un.org/en/briefing/geneva/2026-12-04 (checked 2026-12-06; tier 2: academic or news)
-3. World Malaria Report 2025. World Health Organization (WHO). published 2025-12-04. https://www.who.int/publications/i/item/9789240117822 (checked 2026-12-06; tier 1: government or public registry)
-4. World Malaria Report 2025: Executive Summary. World Health Organization (WHO). published 2025-12-04. https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2025-executive-summary-eng.pdf (checked 2026-12-06; tier 1: government or public registry)
-5. Global Health Observatory: Malaria Data Theme. World Health Organization (WHO). https://www.who.int/data/gho/data/themes/malaria (checked 2026-12-06; tier 1: government or public registry)
-6. Malaria Fact Sheet. World Health Organization (WHO). published 2025-12-04. https://www.who.int/news-room/fact-sheets/detail/malaria (checked 2026-12-06; tier 1: government or public registry)
+1. World malaria report 2026. World Health Organization (WHO). published 2026-12-09. https://www.who.int/publications/i/item/9789240127111 (checked 2026-12-09; tier 1: government or public registry)
+2. Malaria gains under pressure as disease changes and progress slows. World Health Organization (WHO). published 2026-12-09. https://www.who.int/news/detail/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows (checked 2026-12-09; tier 1: government or public registry)
+3. Annexes: World malaria report 2026. World Health Organization (WHO). published 2026-12-09. https://www.who.int/publications/m/item/annexes-world-malaria-report-2026 (checked 2026-12-09; tier 1: government or public registry)
+4. Executive summary: World malaria report 2026. World Health Organization (WHO). published 2026-12-09. https://www.who.int/publications/m/item/executive-summary-world-malaria-report-2026 (checked 2026-12-09; tier 1: government or public registry)
+5. World malaria report 2025. World Health Organization (WHO). published 2025-12-04. https://www.who.int/publications/i/item/9789240117822 (checked 2026-12-09; tier 1: government or public registry)
+6. Malaria Fact Sheet. World Health Organization (WHO). published 2026-12-09. https://www.who.int/news-room/fact-sheets/detail/malaria (checked 2026-12-09; tier 1: government or public registry)
 
 *This page provides general information. For diagnosis or treatment, consult a licensed clinician.*
 
 ## Cite this page
 
-Mimirwiki. "WHO World Malaria Report." Version c3999384, 2026-12-06. https://mimirwiki.com/wiki/who-world-malaria-report
+Mimirwiki. "WHO World Malaria Report." Version a4db726e, 2026-12-09. https://mimirwiki.com/wiki/who-world-malaria-report
