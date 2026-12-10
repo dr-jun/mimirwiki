@@ -1,13 +1,13 @@
 ---
 title: "BepiColombo"
-subtitle: "Missão conjunta da ESA e da JAXA com dois orbitadores para explorar Mercúrio"
+subtitle: "Missão espacial conjunta da ESA e da JAXA com dois orbitadores para explorar Mercúrio"
 canonical_url: https://mimirwiki.com/pt/wiki/bepicolombo
 language: pt
 page_class: entity
-revision_sha256: 127655f03970e29aedadae32dd3ae534032d8af0958627270861d297122780a3
-date_modified: 2026-11-26
+revision_sha256: 6c6edf7256807514455f5ba1014bff39218601be686b98257ec23bae5d020b6d
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/pt/wiki/bepicolombo.md
   txt: https://mimirwiki.com/pt/wiki/bepicolombo.txt
@@ -31,87 +31,100 @@ translations:
 
 # BepiColombo
 
-> O BepiColombo é uma missão conjunta da ESA e da JAXA que entrou em órbita de Mercúrio em 2026-11-21 (UTC), após um cruzeiro de oito anos. O MPO da ESA estuda o próprio planeta, enquanto o Mio da JAXA investiga a magnetosfera de Mercúrio. Apesar de um corte antecipado dos propulsores durante a inserção orbital, ambos os orbitadores estão saudáveis, e a separação do Mio continua prevista para 2026-12-10 (JST).
+> BepiColombo é uma missão conjunta ESA-JAXA de exploração de Mercúrio que leva o Mercury Planetary Orbiter (MPO) da ESA, para estudar a superfície e o interior de Mercúrio, e o Mercury Magnetospheric Orbiter (Mio) da JAXA, para estudar a sua magnetosfera. Após um cruzeiro de oito anos e a chegada à órbita de Mercúrio em novembro de 2026, a JAXA confirmou em 2026-12-10 que a Mio se separou do MPO às 07:47 JST e transmitiu sinais de rádio por meio de sua antena de ganho médio.
 
-O BepiColombo é uma missão conjunta de exploração de Mercúrio da Agência Espacial Europeia (ESA) e da Agência de Exploração Aeroespacial do Japão (JAXA), que transporta dois orbitadores científicos: o Mercury Planetary Orbiter (MPO), da ESA, e o Mercury Magnetospheric Orbiter (Mio), da JAXA. Lançado em 2018-10-20 (UTC), o BepiColombo entrou em órbita de Mercúrio em 2026-11-21 (UTC), ou 2026-11-22 (JST), tornando-se a segunda missão a orbitar Mercúrio. Em 2026-11-26, a JAXA confirmou que a separação planejada do Mio continua prevista para 2026-12-10 (JST).
+BepiColombo é uma missão conjunta da ESA e da JAXA de exploração de Mercúrio que transporta o Mercury Planetary Orbiter (MPO) da ESA e o Mercury Magnetospheric Orbiter (Mio) da JAXA. Após um cruzeiro de oito anos, a BepiColombo entrou em órbita ao redor de Mercúrio em novembro de 2026. Em 2026-12-10 às 07:47 JST, a JAXA confirmou que a Mio se separou com sucesso do MPO em órbita ao redor de Mercúrio.
 
-**Também conhecido como:** BepiColombo ESA-JAXA
+**Também conhecido como:** ESA-JAXA BepiColombo
 
 ## Fatos principais
 
-- **Agências:** Agência Espacial Europeia (ESA) e Agência de Exploração Aeroespacial do Japão (JAXA) [2]
-- **Componentes da espaçonave:** Mercury Planetary Orbiter (MPO) da ESA, Mercury Magnetospheric Orbiter (Mio) da JAXA, Mercury Transport Module (MTM) [3]
-- **Lançamento e chegada à órbita de Mercúrio:** Lançado em 2018-10-20 (UTC) em um foguete Ariane 5; entrou em órbita de Mercúrio em 2026-11-21, às 18:24 UTC (2026-11-22 JST) (em 2026-11-26) [1]
-- **Cronograma de separação do Mio:** Previsto para 2026-12-10 (JST), com manobras de redução de órbita planejadas (em 2026-11-26) [2]
+- **Agências:** ESA e JAXA [3]
+- **Orbitadores científicos:** MPO da ESA e Mio da JAXA [3]
+- **Separação do MTM:** 2026-09-03 [6]
+- **Separação entre Mio e MPO:** 2026-12-10 07:47 JST (2026-12-09 17:47 EST) (em 2026-12-10) [3]
 
 ## Dados básicos
 
 - **Nome da missão:** BepiColombo [3]
-- **Operadores:** ESA e JAXA [2]
-- **Data e veículo de lançamento:** 2018-10-20, 01:45 GMT; Ariane 5 (Porto Espacial Europeu, Europe's Spaceport) [3]
-- **Massa de lançamento:** 4.100 kg (incluindo 1.230 kg do MPO, com 85 kg de carga científica, e 255 kg do Mio, com 45 kg de carga científica) [3]
-- **Inserção em órbita de Mercúrio:** 2026-11-21, a partir das 18:24 UTC (2026-11-22 JST) (em 2026-11-26) [1]
-- **Separação planejada do Mio:** 2026-12-10 (JST) (em 2026-11-26) [2]
+- **Operadores:** ESA e JAXA [3]
+- **Corpo-alvo:** Mercúrio [3]
+- **Duração do cruzeiro:** Oito anos [3]
+- **Separação do MTM:** 2026-09-03 [6]
+- **Chegada à órbita de Mercúrio:** Novembro de 2026 [5]
+- **Separação entre Mio e MPO:** 2026-12-10 07:47 JST (em 2026-12-10) [3]
+- **Sinal após a separação:** Recebido pela antena de ganho médio (MGA) da Mio (em 2026-12-10) [3]
 
-## Arquitetura de dupla espaçonave do BepiColombo e papéis científicos
+## Arquitetura de dois orbitadores e papéis científicos da BepiColombo
 
-O BepiColombo é uma missão internacional conjunta da Agência Espacial Europeia (ESA) e da Agência de Exploração Aeroespacial do Japão (JAXA) para investigar Mercúrio, o planeta mais interno e menos explorado do Sistema Solar interno.[2][3] Lançada em 20 de outubro de 2018 (01:45 GMT) a bordo de um foguete Ariane 5 a partir do Porto Espacial Europeu, a espaçonave composta tinha massa de lançamento de 4.100 kg, incluindo 1.400 kg de propelente.[3]
+BepiColombo é uma missão internacional conjunta da Agência Espacial Europeia (ESA) e da Agência Japonesa de Exploração Aeroespacial (JAXA) para estudar Mercúrio, o planeta mais interno do Sistema Solar.[3] A missão reúne dois orbitadores científicos dedicados que viajaram acoplados durante um cruzeiro interplanetário de oito anos.[3]
 
-A missão combina dois veículos científicos dedicados, transportados em conjunto durante o cruzeiro interplanetário de oito anos: o Mercury Planetary Orbiter (MPO) da ESA, com 1.230 kg e 85 kg de carga científica, e o Mercury Magnetospheric Orbiter (Mio) da JAXA, com 255 kg e 45 kg de carga científica, ambos transportados pelo Mercury Transport Module (MTM).[2][3] Juntos, foram projetados para estudar as propriedades planetárias de Mercúrio, bem como sua magnetosfera e o ambiente de plasma.[2][4]
+Os dois orbitadores da BepiColombo têm objetivos científicos complementares: o Mercury Planetary Orbiter (MPO) da ESA concentra-se na superfície e no interior de Mercúrio, enquanto o Mercury Magnetospheric Orbiter (Mio) da JAXA investiga a magnetosfera do planeta.[2][3] Durante a fase de cruzeiro, os orbitadores foram propulsionados pelo Mercury Transfer Module (MTM).[6]
 
-## Inserção em órbita de Mercúrio do BepiColombo em novembro de 2026
+## Sequência de chegada da BepiColombo a Mercúrio em 2026
 
-O BepiColombo realizou a inserção em órbita de Mercúrio (MOI, na sigla em inglês) a partir das 18:24 UTC de 21 de novembro de 2026 (22 de novembro de 2026, JST), marcando a primeira visita à órbita de Mercúrio por uma espaçonave europeia ou japonesa e a segunda missão já a orbitar o planeta.[1][2][5]
+A BepiColombo iniciou sua fase final de chegada a Mercúrio em setembro de 2026, quando o Mercury Transfer Module (MTM) se separou com sucesso da espaçonave composta em 2026-09-03, conforme informado pela ESA em 2026-09-07.[6]
 
-Quando as comunicações foram retomadas após uma perda de contato prevista, os controladores da missão no Centro Europeu de Operações Espaciais (ESOC, em Darmstadt, Alemanha) confirmaram que o conjunto de espaçonaves havia entrado em modo de segurança.[1][2] O Instituto de Ciência Espacial e Astronáutica (ISAS) da JAXA informou em 26 de novembro de 2026 que um problema no software de bordo do MPO fez com que a queima dos propulsores durante a inserção orbital fosse encerrada antes do previsto, deixando a espaçonave em uma órbita de altitude superior à originalmente planejada.[2]
+Após o descarte do MTM, a BepiColombo entrou em órbita ao redor de Mercúrio em novembro de 2026, com a ESA e a JAXA publicando atualizações sobre a chegada antes da janela de separação dos orbitadores em dezembro.[1][5] Em 2026-12-04, a ESA anunciou que os dois orbitadores científicos estavam programados para se separar em 9 e 10 de dezembro de 2026.[2]
 
-## Saúde da espaçonave BepiColombo e cronograma de separação do Mio
+## Separação entre Mio e MPO em dezembro de 2026
 
-Segundo a ESA e a JAXA, o BepiColombo permaneceu saudável após entrar em órbita de Mercúrio, apesar do corte antecipado da queima.[1][2] O ISAS da JAXA afirmou em 26 de novembro de 2026 que a órbita mais alta que o planejado será corrigida por meio de uma série de manobras de controle orbital, projetadas para reduzir gradualmente a altitude.[2]
+A BepiColombo concluiu a separação de seus dois orbitadores científicos em 2026-12-10 às 07:47 JST (2026-12-09 às 17:47 EST), quando a Mio da JAXA se desprendeu do MPO da ESA em órbita ao redor de Mercúrio.[3][4] A ESA também divulgou cobertura da separação documentando o marco em 2026-12-10.[7]
 
-Em especial, a JAXA confirmou que a separação e a operação planejadas do orbitador Mio continuam no cronograma e devem ocorrer em 10 de dezembro de 2026 (JST).[2]
+Após a separação, a JAXA confirmou o recebimento de sinais de rádio da Mio por comunicação semafórica usando a antena de ganho médio (MGA) da Mio.[3] O gerente de projeto da Mio, Ogawa Hiroyuki, destacou que o marco foi alcançado quase 26 anos após Europa e Japão iniciarem o planejamento da missão e oito anos após o lançamento.[3]
 
-## Próximos marcos do BepiColombo e status ainda não verificado
+## Próximos marcos e status ainda não verificado da BepiColombo
 
-Os dois orbitadores do BepiColombo permaneciam unidos em 26 de novembro de 2026, antes da separação programada para dezembro.[2] A separação efetiva em 10 de dezembro (JST), as queimas subsequentes para redução de órbita e o início das observações científicas plenas com os dois orbitadores ainda não ocorreram e permanecem sujeitos à execução da missão.[2][6]
+Os dois orbitadores recém-separados da BepiColombo, Mio e MPO, operam de forma independente na órbita de Mercúrio em 2026-12-10.[3][4]
+
+Em 2026-12-10, a entrada nas órbitas científicas finais, o início das observações científicas completas e os resultados científicos iniciais dos dois orbitadores ainda não ocorreram nem foram publicados.[1][3]
 
 ## Perguntas frequentes
 
-### Quais são os dois orbitadores do BepiColombo e o que estudam?
+### Quais são os dois orbitadores da BepiColombo e o que eles estudam?
 
-O BepiColombo transporta o Mercury Planetary Orbiter (MPO, 1.230 kg) da ESA, para estudar as características planetárias de Mercúrio, e o Mercury Magnetospheric Orbiter (Mio, 255 kg) da JAXA, para estudar a magnetosfera de Mercúrio e o ambiente de plasma. [2][3]
+A BepiColombo transporta o Mercury Planetary Orbiter (MPO) da ESA, dedicado ao estudo da superfície e do interior de Mercúrio, e o Mercury Magnetospheric Orbiter (Mio) da JAXA, voltado à investigação da magnetosfera do planeta. [2][3]
 
-### Quando o BepiColombo entrou em órbita de Mercúrio?
+### Quando a Mio se separou do MPO ao redor de Mercúrio?
 
-O BepiColombo realizou a inserção em órbita de Mercúrio a partir das 18:24 UTC de 21 de novembro de 2026 (22 de novembro de 2026, JST), após uma jornada de oito anos desde o lançamento em 20 de outubro de 2018. [1][2][3]
+A JAXA confirmou em 2026-12-10 que a Mio se separou do MPO da ESA em 2026-12-10 às 07:47 JST (2026-12-09 às 17:47 EST) em órbita ao redor de Mercúrio. [3][4]
 
-### O que aconteceu durante a inserção em órbita de Mercúrio do BepiColombo?
+### Como a JAXA confirmou o estado da Mio após a separação?
 
-Um problema no software de bordo do MPO da ESA fez com que a queima dos propulsores terminasse antes do previsto, colocando o conjunto de espaçonaves em modo de segurança e em uma órbita de altitude superior, embora ambas as agências tenham confirmado que a espaçonave está saudável. [1][2]
+Após a separação, a JAXA recebeu ondas de rádio da Mio por comunicação semafórica usando a antena de ganho médio (MGA) da Mio. [3]
 
-### Quando está previsto que o orbitador Mio da JAXA se separe?
+### Quando o Mercury Transfer Module (MTM) se separou da BepiColombo?
 
-O ISAS da JAXA anunciou em 26 de novembro de 2026 que a separação do Mio continua no cronograma para 10 de dezembro de 2026 (JST). [2]
+A ESA informou em 2026-09-07 que o Mercury Transfer Module se separou com sucesso em 2026-09-03, iniciando a sequência de chegada da missão a Mercúrio. [6]
 
 ## Frases citáveis
 
-- O BepiColombo é uma missão conjunta de exploração de Mercúrio da ESA e da JAXA, lançada em 2018-10-20 (UTC) a bordo de um Ariane 5 e que transporta o MPO da ESA e o Mio da JAXA. [2][3]
-- Em 2026-11-21, a partir das 18:24 UTC (2026-11-22 JST), o BepiColombo entrou em órbita de Mercúrio, tornando-se a segunda missão a orbitar o planeta. [1][2][5]
-- Um problema no software de bordo do MPO encerrou antecipadamente a queima de inserção orbital e levou ao modo de segurança em uma órbita de altitude superior, mas a ESA e a JAXA confirmaram que a espaçonave está saudável. [1][2]
-- O ISAS da JAXA confirmou em 2026-11-26 que estão previstas manobras graduais de redução de órbita e que a separação do Mio continua programada para 2026-12-10 (JST). [2]
+- BepiColombo é uma missão conjunta ESA-JAXA de exploração de Mercúrio que combina o Mercury Planetary Orbiter (MPO) da ESA e o Mercury Magnetospheric Orbiter (Mio) da JAXA. [3]
+- O Mercury Transfer Module (MTM) da BepiColombo separou-se em 2026-09-03, iniciando a sequência de chegada da espaçonave a Mercúrio. [6]
+- Em 2026-12-10 às 07:47 JST (2026-12-09 17:47 EST), o orbitador Mio da JAXA separou-se do MPO da ESA em órbita ao redor de Mercúrio. [3][4]
+- Após a separação em 2026-12-10, sinais de rádio da Mio foram recebidos por comunicação semafórica através da antena de ganho médio (MGA) da Mio. [3]
+- Em 2026-12-10, as órbitas científicas finais, o início das observações científicas completas e os resultados científicos iniciais ainda não haviam sido informados. [1][3]
+
+## Linha do tempo
+
+- 2026-09-03: O Mercury Transfer Module (MTM) separa-se com sucesso da BepiColombo antes da chegada a Mercúrio. [6]
+- 2026-11-27: O site da missão Mio da JAXA informa a chegada da BepiColombo a Mercúrio. [5]
+- 2026-12-04: A ESA anuncia os planos de separação dos orbitadores científicos da BepiColombo para 9 e 10 de dezembro. [2]
+- 2026-12-10: A Mio da JAXA separa-se do MPO da ESA às 07:47 JST na órbita de Mercúrio e transmite sinais de rádio por sua antena de ganho médio. [3][4][7]
 
 ## Fontes
 
-1. BepiColombo safely in Mercury orbit despite unexpected challenge. European Space Agency (ESA). publicado 2026-11-23. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge (verificado 2026-11-26; tier 1: government or public registry)
-2. The ESA-JAXA BepiColombo mission reaches Mercury. ISAS / JAXA. publicado 2026-11-26. https://www.isas.jaxa.jp/en/topics/004702.html (verificado 2026-11-26; tier 2: academic or news)
-3. BepiColombo factsheet. European Space Agency (ESA). publicado 2017-06-12. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-factsheet (verificado 2026-11-26; tier 1: government or public registry)
-4. Mercury Exploration Mission 'BepiColombo'. JAXA. https://global.jaxa.jp/projects/sas/bepi/ (verificado 2026-11-26; tier 2: academic or news)
-5. BepiColombo spacecraft becomes 2nd-ever mission to orbit Mercury after 8-year space odyssey. Live Science. publicado 2026-11-25. https://www.livescience.com/space/bepicolombo-spacecraft-becomes-2nd-ever-mission-to-orbit-mercury-ending-8-year-interplanetary-journey (verificado 2026-11-26; tier 2: academic or news)
-6. Spacecraft Reaches Mercury After Eight-Year, 6-Billion-Mile Journey. Newsweek. publicado 2026-11-25. https://www.newsweek.com/spacecraft-reaches-mercury-after-eight-year-6-billion-mile-journey-12753502 (verificado 2026-11-26; tier 2: academic or news)
+1. Latest updates: BepiColombo's arrival at Mercury. European Space Agency (ESA). publicado 2026-12-09. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury (verificado 2026-12-10; tier 1: government or public registry)
+2. BepiColombo orbiters to separate on 9-10 December. European Space Agency (ESA). publicado 2026-12-04. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december (verificado 2026-12-10; tier 1: government or public registry)
+3. The BepiColombo Mercury Magnetospheric Orbiter "Mio" successfully separates in orbit around Mercury. ISAS / JAXA. publicado 2026-12-10. https://www.isas.jaxa.jp/en/topics/004721.html (verificado 2026-12-10; tier 2: academic or news)
+4. BepiColombo Mercury Magnetospheric Orbiter Mio separation announcement (Japanese). ISAS / JAXA. publicado 2026-12-10. https://www.isas.jaxa.jp/topics/004720.html (verificado 2026-12-10; tier 2: academic or news)
+5. BepiColombo arrival at Mercury. Mio / ISAS / JAXA. publicado 2026-11-27. https://mio.isas.jaxa.jp/en/topics/news/000079.html (verificado 2026-12-10; tier 2: academic or news)
+6. BepiColombo begins Mercury arrival with MTM separation success. European Space Agency (ESA). publicado 2026-09-07. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success (verificado 2026-12-10; tier 1: government or public registry)
+7. ESA BepiColombo orbiter separation video. European Space Agency (ESA) / YouTube. publicado 2026-12-10. https://www.youtube.com/watch?v=IHPz5mKYnHQ (verificado 2026-12-10; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "BepiColombo." Versão 127655f0, 2026-11-26. https://mimirwiki.com/pt/wiki/bepicolombo
+Mimirwiki. "BepiColombo." Versão 6c6edf72, 2026-12-10. https://mimirwiki.com/pt/wiki/bepicolombo
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/bepicolombo](https://mimirwiki.com/pt/wiki/bepicolombo)

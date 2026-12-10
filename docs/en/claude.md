@@ -4,10 +4,10 @@ subtitle: "AI assistant and family of large language models developed by Anthrop
 canonical_url: https://mimirwiki.com/wiki/claude
 language: en
 page_class: entity
-revision_sha256: 3b4f6b5d5658e757b599287ade524e822e88d12959d644156a2c7675719b401e
-date_modified: 2026-12-09
+revision_sha256: 19ab6956f361f807482ab0ca81981954ea4818ec7e821b4070fa57d484211926
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 18
+source_count: 21
 alternates:
   md: https://mimirwiki.com/wiki/claude.md
   txt: https://mimirwiki.com/wiki/claude.txt
@@ -134,6 +134,8 @@ Outside Anthropic's first-party API, Claude models are distributed through major
 
 Cloud billing models vary by channel as of 2026-11-23.[5] On partner-operated platforms (Amazon Bedrock and Google-managed Claude Models on Google Cloud), the cloud provider invoices customers directly, and regional or multi-region endpoints include a 10% premium over global endpoints for Claude 4.5 and later models.[5] On Anthropic-operated marketplace platforms (Claude Platform on AWS via AWS Marketplace and Claude in Microsoft Foundry via Azure Marketplace), Anthropic rates token usage in US dollars at standard rates, converts the total into Claude Consumption Units (CCUs) at $0.01 USD per CCU, reports CCUs hourly, and bills monthly in arrears.[5]
 
+Anthropic has also published engineering guidance on agent harnesses (the software layer that supplies tools, prompts, and review steps around a model) for Claude 5 generation models.[19][20] In a July 24, 2026 engineering post, Anthropic reported removing over 80% of Claude Code's system prompt for models such as Claude Opus 5 and Claude Fable 5 without measurable loss on internal coding evaluations, shifting from fixed rules to context-based judgment and progressive disclosure through skills.[19][20] In a December 8, 2026 playbook, Anthropic evaluated harness anti-patterns on a 44-ticket simulated support-desk benchmark using Claude Opus 5.5: adding a reviewer model to check every tool call raised average cost per ticket by about 89% without improving accuracy, adding a verification ritual instructing re-lookup after refunds or escalations raised cost by about 23% with no accuracy gain, mandating specialist sub-agent delegation raised cost by about 55%, and an undersized 6,000-token shift budget resolved 41% (37 of 90) of late-shift tickets compared with 100% (90 of 90) under a 40,000-token budget.[19] Anthropic noted these figures are specific to its benchmark setup and introduced `/doctor prompt-audit`, `/claude-api prompt-audit`, and `/claude-api harness-audit` commands to inspect prompts and harnesses.[19]
+
 ## Constitutional AI, MCP, and Cyber Safeguards
 
 Claude models are aligned using Constitutional AI, a training method described by Yuntao Bai and 50 co-authors at Anthropic in the December 15, 2022 arXiv paper "Constitutional AI: Harmlessness from AI Feedback."[2][9] Under this method, human oversight is supplied through a written list of rules or principles, and training takes place in two stages.[2] In the supervised learning stage, an initial model generates outputs, critiques and revises those outputs against the written principles, and is fine-tuned on the revised responses.[2] In the reinforcement learning stage, called Reinforcement Learning from AI Feedback (RLAIF), an AI model evaluates pairs of sampled responses to create a preference dataset, a preference model is trained on that dataset, and reinforcement learning uses that preference model as its reward signal.[2] Both stages can use chain-of-thought reasoning so that the assistant explains its objections when responding to harmful queries.[2]
@@ -142,7 +144,7 @@ In Anthropic's Form S-1/A-3 filed November 17, 2026, Constitutional AI is define
 
 Claude also connects to external tools and data systems through the [Model Context Protocol](https://mimirwiki.com/wiki/model-context-protocol) (MCP), an open standard created at Anthropic by David Soria Parra and Justin Spahr-Summers and open-sourced on November 25, 2024.[11] MCP defines a client-server architecture in which data sources expose access through MCP servers and AI applications act as MCP clients to maintain two-way connections.[11] At launch, Anthropic released the MCP specification and SDKs, added local MCP server support to the Claude Desktop applications across all Claude.ai plans, and published open-source pre-built MCP servers for systems including Google Drive, Slack, GitHub, Git, Postgres, and Puppeteer.[11] Anthropic's launch announcement named Block and Apollo as early adopters integrating MCP, along with developer tool companies Zed, Replit, Codeium, and Sourcegraph working with the protocol.[11]
 
-On December 8, 2026, Anthropic updated its Usage Policy (Acceptable Use Policy) and deployed expanded cyber safeguards to prohibit using Claude to develop novel or improved methods to break widely used cryptography or solve the underlying mathematical problems its security relies on [15][16]. The safeguards went live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 across all customers, including Cyber Verification Program participants, with Anthropic estimating an impact on fewer than 0.006% of sessions on Opus [15]. The update followed a December 2, 2026 joint U.S. government statement by ONCD, NSA, and CISA on frontier models' cryptographic capabilities and a December 5, 2026 joint Anthropic-OpenAI statement disclosing mathematical weaknesses discovered during testing of unreleased models that do not affect NIST post-quantum standards [17][18]. Anthropic noted that the controls are not intended to block standard encryption implementation or bug fixes in cryptography code, though some overlapping number-theory or complexity research may trigger false positives [15].
+On December 8, 2026, Anthropic updated its Usage Policy (Acceptable Use Policy) and deployed expanded cyber safeguards to prohibit using Claude to develop novel or improved methods to break widely used cryptography or solve the underlying mathematical problems its security relies on.[15][16] The safeguards went live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 across all customers, including Cyber Verification Program participants, with Anthropic estimating an impact on fewer than 0.006% of sessions on Opus.[15] The update followed a December 2, 2026 joint U.S. government statement by ONCD, NSA, and CISA on frontier models' cryptographic capabilities and a December 5, 2026 joint Anthropic-OpenAI statement disclosing mathematical weaknesses discovered during testing of unreleased models that do not affect NIST post-quantum standards.[17][18] Anthropic noted that the controls are not intended to block standard encryption implementation or bug fixes in cryptography code, though some overlapping number-theory or complexity research may trigger false positives.[15] Independent coverage by BBC News on December 9, 2026 quoted Anthropic chief architect Sam McCandlish on keeping safeguards aligned with advancing cryptographic capabilities.[21]
 
 ## Frequently asked questions
 
@@ -185,6 +187,7 @@ On December 8, 2026, Anthropic updated its Usage Policy and activated cyber safe
 - Anthropic researchers submitted the Constitutional AI paper describing supervised self-revision and Reinforcement Learning from AI Feedback (RLAIF) to arXiv on December 15, 2022. [2]
 - Anthropic open-sourced the Model Context Protocol (MCP) specification, SDKs, and local Claude Desktop server support on November 25, 2024. [11]
 - On December 8, 2026, Anthropic updated its Usage Policy and deployed cryptanalysis safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 to block novel methods for breaking widely used cryptography, affecting an estimated under 0.006% of Opus sessions. [15][16]
+- On December 8, 2026, Anthropic reported on a 44-ticket simulated support-desk benchmark with Claude Opus 5.5 that reviewing every tool call raised average cost per ticket by about 89% without improving accuracy. [19]
 
 ## Timeline
 
@@ -197,6 +200,7 @@ On December 8, 2026, Anthropic updated its Usage Policy and activated cyber safe
 - 2026-11-17: Anthropic, PBC files Amendment No. 3 to its Form S-1 registration statement with the U.S. Securities and Exchange Commission. [1]
 - 2026-12-05: Anthropic and OpenAI issued a joint statement disclosing mathematical weaknesses found in widely used cryptography during unreleased model testing, following a December 2 U.S. government advisory. [17][18]
 - 2026-12-08: Anthropic updated its Usage Policy and deployed cryptanalysis cyber safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 across all customers. [15][16]
+- 2026-12-08: Anthropic publishes agent harness evaluation guidance showing that reviewing every tool call on a simulated support-desk benchmark raised cost per ticket by about 89% without accuracy gains, and releases harness-audit and prompt-audit commands. [19]
 
 ## Sources
 
@@ -218,10 +222,13 @@ On December 8, 2026, Anthropic updated its Usage Policy and activated cyber safe
 16. Anthropic Usage Policy. Anthropic. published 2026-12-08. https://www.anthropic.com/legal/aup (checked 2026-12-09; tier 3: official site)
 17. Joint statement from Anthropic and OpenAI on recent advances in cryptography. Anthropic. published 2026-12-05. https://www.anthropic.com/news/joint-statement-cryptography (checked 2026-12-09; tier 3: official site)
 18. Joint Statement on Recent Advances in Cryptographic Capabilities and Importance of Coordination Across Industries. White House ONCD, NSA, and CISA. published 2026-12-02. https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf (checked 2026-12-09; tier 1: government or public registry)
+19. Unhobbling agent harnesses / claude.dev Blog. Anthropic (claude.dev Blog). published 2026-12-08. https://claude.dev/blog/unhobbling-agent-harnesses/ (checked 2026-12-10; tier 3: official site)
+20. The new rules of context engineering for Claude 5 generation models / claude.dev Blog. Anthropic (claude.dev Blog). published 2026-07-24. https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/ (checked 2026-12-10; tier 3: official site)
+21. Anthropic tries to block Claude AI from being used to crack security systems - BBC News. BBC News. published 2026-12-09. https://www.bbc.co.uk/news/articles/cmg46px4gee7o (checked 2026-12-10; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Claude." Version 3b4f6b5d, 2026-12-09. https://mimirwiki.com/wiki/claude
+Mimirwiki. "Claude." Version 19ab6956, 2026-12-10. https://mimirwiki.com/wiki/claude
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/claude](https://mimirwiki.com/wiki/claude)

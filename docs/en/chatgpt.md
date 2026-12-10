@@ -4,10 +4,10 @@ subtitle: "Conversational AI application developed by OpenAI for chat, work task
 canonical_url: https://mimirwiki.com/wiki/chatgpt
 language: en
 page_class: entity
-revision_sha256: fa34c070e2254db83eb51643a6f0dfb749061a7393e854a417d40b0bfb51b4ce
-date_modified: 2026-11-28
+revision_sha256: c62404c5893d3acc9ffd59e5f85ee0651093f8aac8243420e2a60109131682a6
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 22
 alternates:
   md: https://mimirwiki.com/wiki/chatgpt.md
   txt: https://mimirwiki.com/wiki/chatgpt.txt
@@ -31,9 +31,9 @@ translations:
 
 # ChatGPT
 
-> ChatGPT is a conversational AI application developed by OpenAI and launched on November 30, 2022. As of 2026-11-23, it combines chat, web search, ChatGPT Work for document and spreadsheet tasks, and the Codex coding agent across web, desktop, and mobile clients. OpenAI offers Free, Go, Plus, three-tier Pro, Business, Enterprise, and Edu plans.
+> ChatGPT is a conversational AI application developed by OpenAI and launched on November 30, 2022. It combines chat, web search, ChatGPT Work for document and spreadsheet tasks, and the Codex coding agent across web, desktop, and mobile under Free, Go, Plus, three-tier Pro, Business, Enterprise, and Edu plans. On December 9, 2026, OpenAI announced earlier violence-prevention interventions developed with Moonshot for personal ChatGPT Chat mode.
 
-ChatGPT is a conversational artificial intelligence software application developed by OpenAI that provides text chat, web search, voice interaction, image generation, document creation through ChatGPT Work, and coding assistance through Codex. OpenAI launched ChatGPT on November 30, 2022, as a free research preview built on a model in the GPT-3.5 series trained with Reinforcement Learning from Human Feedback (RLHF) on Azure AI supercomputing infrastructure. As of 2026-11-23, ChatGPT is offered on the web, macOS, Windows, iOS, and Android across individual Free, Go, Plus, and three-tier Pro subscriptions, as well as Business, Enterprise, and Edu organizational plans. OpenAI states that customer workspace data in ChatGPT Business is excluded from model training under its Business Terms and Enterprise Privacy policies.
+ChatGPT is a conversational artificial intelligence application developed by OpenAI, launched on November 30, 2022, as a free research preview trained with RLHF. It combines text chat, web search, voice, image generation, ChatGPT Work, and Codex across web, desktop, and mobile under individual and organizational plans.
 
 **Also known as:** ChatGPT Work, ChatGPT Search, ChatGPT Business, ChatGPT Enterprise
 
@@ -137,6 +137,10 @@ OpenAI also maintains developer and web-ecosystem documentation tied to ChatGPT 
 
 As of 2026-11-23, OpenAI's official supported countries and territories directory lists 208 countries and territories for access to OpenAI services, and states that accessing or offering access from outside the listed locations may result in account blocking or suspension.[13]
 
+On December 9, 2026, OpenAI announced earlier violence-prevention interventions in ChatGPT developed with Moonshot's AI Safety Lab, building on its October 30, 2026 community safety update (which announced a semiannual Community Safety Report starting in early 2027 and reported over 200 law enforcement referrals in Q3 2026).[16][18][21] Rolling out gradually worldwide for personal ChatGPT accounts in Chat mode, the interventions include automated in-chat warnings, ending conversations that raise serious concerns about harm to others (removing them from chat history), and 24-hour temporary account suspensions when concerning use continues across conversations, with safety notifications for linked teen accounts.[16][17] OpenAI's help documentation specifies that these interventions do not apply to ChatGPT Business, Enterprise, Edu, or Healthcare workspaces, nor to Work mode, Codex, or voice mode.[17] In initial evaluations, OpenAI estimated that about 60% of accounts later qualifying for specialist safety review would have received an earlier intervention, and reported that accounts with the protections enabled sent 43% fewer messages indicating potential risk of harm to others.[16]
+
+Separately, ChatGPT safety escalation policies have been the subject of legal proceedings following the February 10, 2026 mass shooting in Tumbler Ridge, British Columbia.[19][22] In a February 26, 2026 letter to Canada's Minister of Artificial Intelligence and Digital Innovation Evan Solomon, OpenAI stated that it had banned a ChatGPT account belonging to the perpetrator in June 2025 without referring it to police under its threshold at the time, later discovered a second account after the attack, and committed to strengthening law enforcement referral criteria and repeat-violator detection.[20] On July 7, 2026, the Government of British Columbia announced it had retained legal counsel to explore legal options against OpenAI alongside separate lawsuits filed by victims' families in the U.S. District Court for the Northern District of California.[19] As reported by The Canadian Press via Global News on December 9, 2026, an amended complaint by plaintiff Mark Stacey alleged that OpenAI twice declined reviewer recommendations to alert Canadian police, while OpenAI stated in an amended motion to dismiss that ChatGPT refused prompts more than 1,800 times and provided over 500 responses recommending professional help; judicial rulings on liability remain pending.[22]
+
 ## Frequently asked questions
 
 ### When was ChatGPT launched and how was its first version trained?
@@ -163,6 +167,10 @@ Yes. After launching ChatGPT Search to paid and waitlist users on October 31, 20
 
 As of 2026-11-23, OpenAI includes ChatGPT Work and Codex across Free, Go, Plus, Pro, Business, Edu, and Enterprise plans, where both products share pricing, credits, and usage limits. Free and Go plans provide limited desktop access, while Plus, Pro, Business, Enterprise, and Edu provide expanded access across desktop, web, and mobile, with optional credit purchases for eligible usage beyond included allowances. [3][4][9]
 
+### What are ChatGPT's December 2026 violence-prevention interventions?
+
+Announced on December 9, 2026, with Moonshot, these interventions roll out gradually to personal ChatGPT accounts in Chat mode and add in-chat warnings, conversation endings, and 24-hour temporary account suspensions for persistent concerns about violence. They do not apply to Business, Enterprise, Edu, or Healthcare workspaces, or to Work mode, Codex, or voice mode. [16][17]
+
 ## Quotable sentences
 
 - OpenAI launched ChatGPT on November 30, 2022, as a free research preview fine-tuned from a GPT-3.5 series model using Reinforcement Learning from Human Feedback (RLHF). [2]
@@ -173,6 +181,7 @@ As of 2026-11-23, OpenAI includes ChatGPT Work and Codex across Free, Go, Plus, 
 - As of 2026-11-23, ChatGPT Business Standard seats are priced at $20 per user per month billed annually or $25 per user per month billed monthly, and Premium seats are priced at $100 per user per month billed annually or $125 per user per month billed monthly. [7]
 - As of 2026-11-23, OpenAI states that it does not train models on ChatGPT Business workspace data. [7]
 - On December 9, 2025, the Linux Foundation stated in its Agentic AI Foundation announcement that ChatGPT had adopted the Model Context Protocol (MCP). [12]
+- On December 9, 2026, OpenAI announced earlier violence-prevention interventions developed with Moonshot for personal ChatGPT Chat mode, including in-chat warnings, conversation endings, and 24-hour account suspensions, excluding Business, Enterprise, Edu, Healthcare, Work, Codex, and voice modes. [16][17]
 
 ## Timeline
 
@@ -187,6 +196,8 @@ As of 2026-11-23, OpenAI includes ChatGPT Work and Codex across Free, Go, Plus, 
 - 2026-01-16: OpenAI rolls out ChatGPT Go worldwide at $8 per month in the United States and announces plans to test advertisements in the Free and Go tiers. [5]
 - 2026-06-24: OpenAI stops offering the legacy Codex seat type to newly created ChatGPT Business workspaces. [7]
 - 2026-11-25: OpenAI begins an early rollout of unified ChatGPT and Codex shared usage limits (excluding Instant chats) ahead of broader December 2026 adoption for Plus, Pro, and Business plans. [14][15]
+- 2026-10-30: OpenAI announces plans for a semiannual Community Safety Report starting in early 2027, expanded teen restrictions on weapons content, and reports over 200 law enforcement referrals in Q3 2026. [18]
+- 2026-12-09: OpenAI and Moonshot announce earlier violence-prevention interventions for personal ChatGPT Chat mode, adding in-chat warnings, conversation endings, and 24-hour temporary account suspensions. [16][17]
 
 ## Sources
 
@@ -205,10 +216,17 @@ As of 2026-11-23, OpenAI includes ChatGPT Work and Codex across Free, Go, Plus, 
 13. Supported countries and territories | OpenAI API Documentation. OpenAI. https://developers.openai.com/api/docs/supported-countries (checked 2026-11-23; tier 3: official site)
 14. Understanding ChatGPT and Codex usage limits. OpenAI Help Center. https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits (checked 2026-11-28; tier 3: official site)
 15. OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work. TechCrunch. published 2026-11-25. https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/ (checked 2026-11-28; tier 2: academic or news)
+16. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm | OpenAI. OpenAI. published 2026-12-09. https://openai.com/index/violence-interventions-in-chatgpt/ (checked 2026-12-10; tier 3: official site)
+17. Why ChatGPT ended your conversation or temporarily suspended your account over concerns about violence | OpenAI Help Center. OpenAI Help Center. https://help.openai.com/en/articles/20001424-why-chatgpt-ended-your-conversation-or-temporarily-suspended-your-account-over-concerns-about-violence (checked 2026-12-10; tier 3: official site)
+18. Community safety report and new protections for teens | OpenAI. OpenAI. published 2026-10-30. https://openai.com/index/community-safety-report-and-new-protections-for-teens/ (checked 2026-12-10; tier 3: official site)
+19. Exploring legal options related to Tumbler Ridge tragedy. Government of British Columbia. published 2026-07-07. https://news.gov.bc.ca/releases/2026AG0050-000799 (checked 2026-12-10; tier 2: academic or news)
+20. OpenAI letter to Minister Solomon. OpenAI. published 2026-02-26. https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf (checked 2026-12-10; tier 3: official site)
+21. AI Safety Lab - Moonshot. Moonshot. https://moonshotteam.com/ai-safety-lab/ (checked 2026-12-10; tier 3: official site)
+22. Tumbler Ridge shooter displayed 'threat enhancers' used by FBI: court filing | Globalnews.ca. Global News (The Canadian Press). published 2026-12-09. https://globalnews.ca/news/12185506/tumbler-ridge-fbi-threat-enhancers/ (checked 2026-12-10; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "ChatGPT." Version fa34c070, 2026-11-28. https://mimirwiki.com/wiki/chatgpt
+Mimirwiki. "ChatGPT." Version c62404c5, 2026-12-10. https://mimirwiki.com/wiki/chatgpt
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/chatgpt](https://mimirwiki.com/wiki/chatgpt)

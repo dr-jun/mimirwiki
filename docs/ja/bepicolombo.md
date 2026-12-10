@@ -1,13 +1,13 @@
 ---
 title: "ベピコロンボ"
-subtitle: "水星を探査する欧州宇宙機関（ESA）と宇宙航空研究開発機構（JAXA）による共同の二機編成宇宙ミッション"
+subtitle: "ESAとJAXAによる水星探査の2機構成ミッション"
 canonical_url: https://mimirwiki.com/ja/wiki/bepicolombo
 language: ja
 page_class: entity
-revision_sha256: f59554ecf6011a847e8b025641f5c5ac421741bdcdb292694c92398e46adf331
-date_modified: 2026-11-26
+revision_sha256: 42ea7d5015131b540f47cb60810ee9cbcc2d10ed779552b2655c42083c2f048c
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/ja/wiki/bepicolombo.md
   txt: https://mimirwiki.com/ja/wiki/bepicolombo.txt
@@ -31,87 +31,100 @@ translations:
 
 # ベピコロンボ
 
-> ベピコロンボは、約8年間の巡航を経て2026-11-21 UTCに水星周回軌道へ入った、ESAとJAXAの共同ミッションである。ESAのMPOは水星そのものを、JAXAのMioは水星の磁気圏を調査する。軌道投入時にスラスタの噴射が早期に終了したが、両探査機は健全な状態にあり、Mioの分離は2026-12-10 JSTに予定どおり行われる見込みである。
+> ベピコロンボは、水星の表面と内部を調べるESAの水星表面探査機（MPO）と、水星の磁気圏を調べるJAXAの水星磁気圏探査機「みお」（Mio）を搭載したESAとJAXAの共同水星探査ミッションである。8年間の巡航と2026年11月の水星周回軌道到達を経て、JAXAは2026年12月10日、「みお」が07:47 JSTにMPOから分離し、中利得アンテナ（MGA）を通じて電波を受信したことを確認した。
 
-ベピコロンボ（BepiColombo）は、欧州宇宙機関（ESA）と宇宙航空研究開発機構（JAXA）による水星探査の共同ミッションであり、二機の科学探査機を搭載している。一機はESAの水星惑星探査機（Mercury Planetary Orbiter, MPO）、もう一機はJAXAの水星磁気圏探査機（Mercury Magnetospheric Orbiter, Mio）である。2018-10-20 UTCに打ち上げられ、2026-11-21 UTC（2026年11月22日 JST）に水星周回軌道へ投入された。これにより水星を周回した二番目の探査ミッションとなった。JAXAは2026-11-26に、Mioの分離が予定どおり2026-12-10 JSTに行われる見込みであることを確認した。
+ベピコロンボ（BepiColombo）は、欧州宇宙機関（ESA）の水星表面探査機（MPO）と宇宙航空研究開発機構（JAXA）の水星磁気圏探査機「みお」（Mio）を搭載した、ESAとJAXAの共同水星探査ミッションである。8年間の巡航を経て、ベピコロンボは2026年11月に水星周回軌道へ投入された。2026年12月10日07:47 JST、JAXAは「みお」が水星周回軌道上でMPOからの分離に成功したことを確認した。
 
 **別名:** ESA-JAXA ベピコロンボ
 
 ## 主要な事実
 
-- **運営機関:** 欧州宇宙機関（ESA）および宇宙航空研究開発機構（JAXA） [2]
-- **探査機の構成要素:** ESA水星惑星探査機（MPO）、JAXA水星磁気圏探査機（Mio）、水星輸送モジュール（Mercury Transport Module, MTM） [3]
-- **打ち上げと水星軌道投入:** 2018-10-20 UTCにアリアン5で打ち上げ。2026-11-21 18:24 UTC（2026年11月22日 JST）に水星周回軌道へ投入 (時点 2026-11-26) [1]
-- **Mio分離の予定:** 2026-12-10 JST に予定（軌道降下のための軌道制御マヌーバを計画中） (時点 2026-11-26) [2]
+- **実施機関:** ESAおよびJAXA [3]
+- **科学探査機:** ESAのMPOおよびJAXAの「みお」（Mio） [3]
+- **MTM分離:** 2026-09-03 [6]
+- **みお・MPO分離:** 2026-12-10 07:47 JST（2026-12-09 17:47 EST） (時点 2026-12-10) [3]
 
 ## ファクトシート
 
-- **ミッション名:** ベピコロンボ [3]
-- **運営:** ESAおよびJAXA [2]
-- **打ち上げ日時と打ち上げ機:** 2018-10-20 01:45 GMT、アリアン5（欧州宇宙港） [3]
-- **打ち上げ時質量:** 4,100 kg（MPO 1,230 kg（科学観測機器85 kgを含む）およびMio 255 kg（科学観測機器45 kgを含む）を含む） [3]
-- **水星周回軌道投入:** 2026-11-21 18:24 UTCに開始（2026年11月22日 JST） (時点 2026-11-26) [1]
-- **Mio分離の予定:** 2026-12-10 JST (時点 2026-11-26) [2]
+- **ミッション名:** ベピコロンボ（BepiColombo） [3]
+- **運用機関:** ESAおよびJAXA [3]
+- **探査対象:** 水星 [3]
+- **巡航期間:** 8年間 [3]
+- **MTM分離:** 2026-09-03 [6]
+- **水星周回軌道到達:** 2026年11月 [5]
+- **みお・MPO分離:** 2026-12-10 07:47 JST (時点 2026-12-10) [3]
+- **分離後の信号:** 「みお」の中利得アンテナ（MGA）経由で受信 (時点 2026-12-10) [3]
 
-## ベピコロンボの二機編成設計と科学的役割
+## ベピコロンボの2機構成と科学的役割
 
-ベピコロンボは、欧州宇宙機関（ESA）と宇宙航空研究開発機構（JAXA）が共同で実施する国際ミッションであり、太陽系の内側にあり最も探査が進んでいない惑星である水星を調査することを目的としている。[2][3] 2018年10月20日（01:45 GMT）に欧州宇宙港（Europe's Spaceport）からアリアン5ロケットで打ち上げられ、推進剤1,400 kgを含む複合探査機の打ち上げ時質量は4,100 kgであった。[3]
+ベピコロンボは、太陽系で最も内側を公転する惑星である水星を探査するため、欧州宇宙機関（ESA）と宇宙航空研究開発機構（JAXA）が共同で進める国際ミッションである。[3] 本ミッションでは、2機の専用科学探査機が結合した状態で8年間の惑星間巡航を行った。[3]
 
-このミッションでは、約8年間の惑星間巡航の間に同時に運ばれる二機の専用科学探査機を組み合わせている。ESAの1,230 kgの水星惑星探査機（MPO、科学観測機器85 kgを搭載）と、JAXAの255 kgの水星磁気圏探査機（Mio、科学観測機器45 kgを搭載）であり、両者は水星輸送モジュール（MTM）によって運ばれる。[2][3] 両者を合わせて、水星の惑星としての特性と、その磁気圏およびプラズマ環境を調査するよう設計されている。[2][4]
+ベピコロンボの2機の探査機は相補的な科学目標を担っている。ESAの水星表面探査機（MPO）は水星の表面と内部構造の観測を主目的とし、JAXAの水星磁気圏探査機「みお」（Mio）は水星の磁気圏を調査する。[2][3] 巡航フェーズでは、電気推進モジュール（MTM）が2機の探査機を推進した。[6]
 
-## 2026年11月のベピコロンボによる水星周回軌道投入
+## 2026年の水星到達シーケンス
 
-ベピコロンボは2026年11月21日18:24 UTC（2026年11月22日 JST）から水星周回軌道投入（Mercury Orbit Insertion, MOI）を開始した。欧州または日本の探査機が水星周回軌道に入ったのはこれが初めてであり、水星を周回した探査ミッションとしては二番目となった。[1][2][5]
+ベピコロンボは2026年9月に最終的な水星到達フェーズへ入り、2026年9月3日に電気推進モジュール（MTM）が複合探査機から正常に分離されたことが、ESAにより2026年9月7日に報告された。[6]
 
-予定されていた通信途絶の後に通信が再開されると、ドイツのダルムシュタットにあるESAの欧州宇宙運用センター（ESOC）の管制チームは、結合された二機の複合探査機がセーフモードに移行したことを確認した。[1][2] JAXAの宇宙科学研究所（ISAS）は2026年11月26日、MPOのオンボードソフトウェアの問題により、軌道投入時の噴射が予定より早く終了し、探査機が当初の目標より高い高度の軌道に留まったと発表した。[2]
+MTMの分離後、ベピコロンボは2026年11月に水星周回軌道へ投入され、ESAとJAXAは12月の探査機分離期間に向けて到達に関する最新情報を公表した。[1][5] 2026年12月4日、ESAは2機の科学探査機が2026年12月9日から10日にかけて分離される予定であると発表した。[2]
 
-## ベピコロンボの探査機の健全性とMio分離のスケジュール
+## 2026年12月の「みお」とMPOの分離
 
-ESAとJAXAの両機関によると、軌道投入時の噴射が早期に終了したにもかかわらず、ベピコロンボは水星周回軌道に入った後も健全な状態を保っている。[1][2] JAXA ISASは2026年11月26日、当初計画より高い軌道については、高度を段階的に下げるよう設計された一連の軌道制御マヌーバによって修正される予定であると述べた。[2]
+ベピコロンボは2026年12月10日07:47 JST（2026年12月9日17:47 EST）に2機の科学探査機の分離を完了し、JAXAの「みお」が水星周回軌道上でESAのMPOから切り離された。[3][4] ESAも2026年12月10日にこの節目を伝える分離記録を公開した。[7]
 
-特に重要な点として、JAXAは、Mio探査機の計画された分離と運用が予定どおり進んでおり、2026年12月10日 JSTに行われる見込みであることを確認した。[2]
+分離後、JAXAは「みお」の中利得アンテナ（MGA）を用いたセマフォ通信により、「みお」からの電波を受信したことを確認した。[3] 「みお」プロジェクトマネージャの小川博之氏は、この節目が日欧による計画開始から約26年、打ち上げから8年を経て達成されたものであると述べた。[3]
 
-## ベピコロンボの今後のマイルストーンと未確認の状況
+## 今後の予定と未確認の状況
 
-2026年11月26日時点で、ベピコロンボの二機は、予定されている12月の分離に先立ち、引き続き結合された状態にある。[2] 2026年12月10日 JSTの実際の探査機分離、その後の軌道降下噴射、そして二機体制による本格的な科学観測の開始はまだ行われておらず、ミッションの実行状況に左右される。[2][6]
+2026年12月10日時点で、新たに分離された2機の探査機「みお」とMPOは水星周回軌道上で独立して運用されている。[3][4]
+
+2026年12月10日時点では、最終的な科学観測軌道への投入、本格的な科学観測の開始、および2機同時観測による初期の科学成果はまだ完了または公表されていない。[1][3]
 
 ## よくある質問
 
-### ベピコロンボの二機の探査機は何か、また何を調査するのか？
+### ベピコロンボに搭載されている2機の探査機は何で、それぞれ何を観測しますか？
 
-ベピコロンボは、水星の惑星としての特性を調査するESAの水星惑星探査機（MPO、1,230 kg）と、水星の磁気圏およびプラズマ環境を調査するJAXAの水星磁気圏探査機（Mio、255 kg）を搭載している。 [2][3]
+ベピコロンボには、水星の表面と内部を観測するESAの水星表面探査機（MPO）と、水星の磁気圏を調査するJAXAの水星磁気圏探査機「みお」（Mio）が搭載されている。 [2][3]
 
-### ベピコロンボはいつ水星周回軌道に入ったのか？
+### 「みお」はいつ水星周回軌道でMPOから分離しましたか？
 
-2026年11月21日18:24 UTC（2026年11月22日 JST）に水星周回軌道投入を開始した。2018年10月20日の打ち上げから約8年の航行を経て到達した。 [1][2][3]
+JAXAは2026年12月10日、「みお」が2026年12月10日07:47 JST（2026年12月9日17:47 EST）に水星周回軌道上でESAのMPOから分離したことを確認した。 [3][4]
 
-### ベピコロンボの水星周回軌道投入では何が起きたのか？
+### JAXAは分離後の「みお」の状態をどのように確認しましたか？
 
-ESAのMPOのオンボードソフトウェアの問題により、噴射が予定より早く終了した。その結果、複合探査機はセーフモードに移行し、より高い高度の軌道に入ったが、両機関は探査機が健全であると確認している。 [1][2]
+分離後、JAXAは「みお」の中利得アンテナ（MGA）を用いたセマフォ通信によって「みお」からの電波を受信し、状態を確認した。 [3]
 
-### JAXAのMio探査機の分離はいつ予定されているか？
+### 電気推進モジュール（MTM）はいつベピコロンボから分離しましたか？
 
-JAXA ISASは2026年11月26日、Mioの分離が2026年12月10日 JSTに予定どおり行われる見込みであると発表した。 [2]
+ESAは2026年9月7日、電気推進モジュール（MTM）が2026年9月3日に正常に分離し、水星到達シーケンスが始まったと報告した。 [6]
 
 ## 引用できる文
 
-- ベピコロンボは、2018-10-20 UTCにアリアン5で打ち上げられた、ESAのMPOとJAXAのMioを搭載する、ESAとJAXAによる水星探査の共同ミッションである。 [2][3]
-- 2026-11-21 18:24 UTC（2026年11月22日 JST）から、ベピコロンボは水星周回軌道に入り、水星を周回した二番目の探査ミッションとなった。 [1][2][5]
-- MPOのオンボードソフトウェアの問題により軌道投入時の噴射が早期に終了し、より高い高度の軌道でセーフモードに入ったが、ESAとJAXAは探査機が健全であると確認している。 [1][2]
-- JAXA ISASは2026-11-26、段階的な軌道降下のマヌーバが計画されており、Mioの分離は2026-12-10 JSTに予定どおり行われる見込みであると確認した。 [2]
+- ベピコロンボは、ESAの水星表面探査機（MPO）とJAXAの水星磁気圏探査機「みお」（Mio）を組み合わせたESAとJAXAの共同水星探査ミッションである。 [3]
+- ベピコロンボの電気推進モジュール（MTM）は2026年9月3日に分離し、探査機の水星到達シーケンスが開始された。 [6]
+- 2026年12月10日07:47 JST（2026年12月9日17:47 EST）、JAXAの探査機「みお」が水星周回軌道上でESAのMPOから分離した。 [3][4]
+- 2026年12月10日の分離後、「みお」の中利得アンテナ（MGA）を通じたセマフォ通信により「みお」からの電波が受信された。 [3]
+- 2026年12月10日時点で、最終科学観測軌道への投入、本格的な科学観測の開始、および初期の科学成果はまだ報告されていない。 [1][3]
+
+## 年表
+
+- 2026-09-03: 水星到達に先立ち、電気推進モジュール（MTM）がベピコロンボから正常に分離。 [6]
+- 2026-11-27: JAXAの「みお」ミッションサイトがベピコロンボの水星到達を報告。 [5]
+- 2026-12-04: ESAが、ベピコロンボの科学探査機を12月9日と10日に分離する計画を発表。 [2]
+- 2026-12-10: JAXAの「みお」が07:47 JSTに水星周回軌道でESAのMPOから分離し、中利得アンテナ経由で電波を送信。 [3][4][7]
 
 ## 出典
 
-1. BepiColombo safely in Mercury orbit despite unexpected challenge. European Space Agency (ESA). 公開 2026-11-23. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge (閲覧 2026-11-26; tier 1: government or public registry)
-2. The ESA-JAXA BepiColombo mission reaches Mercury. ISAS / JAXA. 公開 2026-11-26. https://www.isas.jaxa.jp/en/topics/004702.html (閲覧 2026-11-26; tier 2: academic or news)
-3. BepiColombo factsheet. European Space Agency (ESA). 公開 2017-06-12. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-factsheet (閲覧 2026-11-26; tier 1: government or public registry)
-4. Mercury Exploration Mission 'BepiColombo'. JAXA. https://global.jaxa.jp/projects/sas/bepi/ (閲覧 2026-11-26; tier 2: academic or news)
-5. BepiColombo spacecraft becomes 2nd-ever mission to orbit Mercury after 8-year space odyssey. Live Science. 公開 2026-11-25. https://www.livescience.com/space/bepicolombo-spacecraft-becomes-2nd-ever-mission-to-orbit-mercury-ending-8-year-interplanetary-journey (閲覧 2026-11-26; tier 2: academic or news)
-6. Spacecraft Reaches Mercury After Eight-Year, 6-Billion-Mile Journey. Newsweek. 公開 2026-11-25. https://www.newsweek.com/spacecraft-reaches-mercury-after-eight-year-6-billion-mile-journey-12753502 (閲覧 2026-11-26; tier 2: academic or news)
+1. Latest updates: BepiColombo's arrival at Mercury. European Space Agency (ESA). 公開 2026-12-09. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury (閲覧 2026-12-10; tier 1: government or public registry)
+2. BepiColombo orbiters to separate on 9-10 December. European Space Agency (ESA). 公開 2026-12-04. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december (閲覧 2026-12-10; tier 1: government or public registry)
+3. The BepiColombo Mercury Magnetospheric Orbiter "Mio" successfully separates in orbit around Mercury. ISAS / JAXA. 公開 2026-12-10. https://www.isas.jaxa.jp/en/topics/004721.html (閲覧 2026-12-10; tier 2: academic or news)
+4. BepiColombo Mercury Magnetospheric Orbiter Mio separation announcement (Japanese). ISAS / JAXA. 公開 2026-12-10. https://www.isas.jaxa.jp/topics/004720.html (閲覧 2026-12-10; tier 2: academic or news)
+5. BepiColombo arrival at Mercury. Mio / ISAS / JAXA. 公開 2026-11-27. https://mio.isas.jaxa.jp/en/topics/news/000079.html (閲覧 2026-12-10; tier 2: academic or news)
+6. BepiColombo begins Mercury arrival with MTM separation success. European Space Agency (ESA). 公開 2026-09-07. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success (閲覧 2026-12-10; tier 1: government or public registry)
+7. ESA BepiColombo orbiter separation video. European Space Agency (ESA) / YouTube. 公開 2026-12-10. https://www.youtube.com/watch?v=IHPz5mKYnHQ (閲覧 2026-12-10; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "ベピコロンボ." 版 f59554ec, 2026-11-26. https://mimirwiki.com/ja/wiki/bepicolombo
+Mimirwiki. "ベピコロンボ." 版 42ea7d50, 2026-12-10. https://mimirwiki.com/ja/wiki/bepicolombo
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/bepicolombo](https://mimirwiki.com/ja/wiki/bepicolombo)

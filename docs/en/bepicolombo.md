@@ -4,10 +4,10 @@ subtitle: "Joint ESA and JAXA dual-orbiter space mission exploring Mercury"
 canonical_url: https://mimirwiki.com/wiki/bepicolombo
 language: en
 page_class: entity
-revision_sha256: 4bb4b99946dbc4dc0bf5e5726f7402ed851cb2fa6f15facbfceb4c722c04a43a
-date_modified: 2026-11-26
+revision_sha256: 3e6b7adfa14c8779acf31cfd0ce2607d66f0c8fe9084e84b993f9453c5a50201
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/wiki/bepicolombo.md
   txt: https://mimirwiki.com/wiki/bepicolombo.txt
@@ -31,87 +31,100 @@ translations:
 
 # BepiColombo
 
-> BepiColombo is a joint ESA-JAXA mission that entered Mercury orbit on 2026-11-21 UTC after an eight-year cruise. ESA's MPO studies the planet itself while JAXA's Mio investigates Mercury's magnetosphere; despite an early thruster cut-off during orbit insertion, both orbiters are healthy and Mio's separation remains scheduled for 2026-12-10 JST.
+> BepiColombo is a joint ESA-JAXA Mercury exploration mission carrying ESA's Mercury Planetary Orbiter (MPO) to study Mercury's surface and interior and JAXA's Mercury Magnetospheric Orbiter (Mio) to study its magnetosphere. After an eight-year cruise and Mercury orbit arrival in November 2026, JAXA confirmed on 2026-12-10 that Mio separated from MPO at 07:47 JST and transmitted radio signals via its Medium Gain Antenna.
 
-BepiColombo is a joint Mercury exploration mission by the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) carrying two science orbiters: ESA's Mercury Planetary Orbiter (MPO) and JAXA's Mercury Magnetospheric Orbiter (Mio). Launched on 2018-10-20 UTC, BepiColombo entered Mercury orbit on 2026-11-21 UTC (2026-11-22 JST), becoming the second mission ever to orbit Mercury, with JAXA confirming on 2026-11-26 that Mio's planned separation remains scheduled for 2026-12-10 JST.
+BepiColombo is a joint ESA and JAXA Mercury exploration mission carrying ESA's Mercury Planetary Orbiter (MPO) and JAXA's Mercury Magnetospheric Orbiter (Mio). After an eight-year cruise, BepiColombo entered Mercury orbit in November 2026. On 2026-12-10 at 07:47 JST, JAXA confirmed Mio successfully separated from MPO in orbit around Mercury.
 
 **Also known as:** ESA-JAXA BepiColombo
 
 ## Key facts
 
-- **Agencies:** European Space Agency (ESA) and Japan Aerospace Exploration Agency (JAXA) [2]
-- **Spacecraft components:** ESA Mercury Planetary Orbiter (MPO), JAXA Mercury Magnetospheric Orbiter (Mio), Mercury Transport Module (MTM) [3]
-- **Launch and Mercury orbit arrival:** Launched 2018-10-20 UTC on Ariane 5; entered Mercury orbit 2026-11-21 18:24 UTC (2026-11-22 JST) (as of 2026-11-26) [1]
-- **Mio separation schedule:** Expected on 2026-12-10 JST (orbit-lowering maneuvers planned) (as of 2026-11-26) [2]
+- **Agencies:** ESA and JAXA [3]
+- **Science orbiters:** ESA MPO and JAXA Mio [3]
+- **MTM separation:** 2026-09-03 [6]
+- **Mio-MPO separation:** 2026-12-10 07:47 JST (2026-12-09 17:47 EST) (as of 2026-12-10) [3]
 
 ## Basic facts
 
 - **Mission name:** BepiColombo [3]
-- **Operators:** ESA and JAXA [2]
-- **Launch date and vehicle:** 2018-10-20 01:45 GMT; Ariane 5 (Europe's Spaceport) [3]
-- **Launch mass:** 4,100 kg (including 1,230 kg MPO with 85 kg payload and 255 kg Mio with 45 kg payload) [3]
-- **Mercury orbit insertion:** 2026-11-21 starting at 18:24 UTC (2026-11-22 JST) (as of 2026-11-26) [1]
-- **Planned Mio separation:** 2026-12-10 JST (as of 2026-11-26) [2]
+- **Operators:** ESA and JAXA [3]
+- **Target body:** Mercury [3]
+- **Cruise duration:** Eight years [3]
+- **MTM separation:** 2026-09-03 [6]
+- **Mercury orbit arrival:** November 2026 [5]
+- **Mio-MPO separation:** 2026-12-10 07:47 JST (as of 2026-12-10) [3]
+- **Post-separation signal:** Received via Mio Medium Gain Antenna (MGA) (as of 2026-12-10) [3]
 
 ## BepiColombo dual-orbiter design and scientific roles
 
-BepiColombo is a joint international mission by the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) to investigate Mercury, the innermost and least explored planet in the inner Solar System.[2][3] Launched on October 20, 2018 (01:45 GMT) aboard an Ariane 5 rocket from Europe's Spaceport, the composite spacecraft had a launch mass of 4,100 kg, including 1,400 kg of propellant.[3]
+BepiColombo is a joint international mission by the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) to study Mercury, the innermost planet of the Solar System.[3] The mission combines two dedicated science orbiters that traveled connected together throughout an eight-year interplanetary cruise.[3]
 
-The mission combines two dedicated science spacecraft carried together during the eight-year interplanetary cruise: ESA's 1,230 kg Mercury Planetary Orbiter (MPO, carrying 85 kg of science payload) and JAXA's 255 kg Mercury Magnetospheric Orbiter (Mio, carrying 45 kg of science payload), transported by the Mercury Transport Module (MTM).[2][3] Together they are designed to study Mercury's planetary properties and its magnetosphere and plasma environment.[2][4]
+BepiColombo's two orbiters have complementary scientific objectives: ESA's Mercury Planetary Orbiter (MPO) focuses on Mercury's surface and interior, while JAXA's Mercury Magnetospheric Orbiter (Mio) investigates Mercury's magnetosphere.[2][3] During the cruise phase, the orbiters were propelled by the Mercury Transfer Module (MTM).[6]
 
-## BepiColombo November 2026 Mercury orbit insertion
+## BepiColombo 2026 Mercury arrival sequence
 
-BepiColombo achieved Mercury orbit insertion (MOI) starting at 18:24 UTC on November 21, 2026 (November 22, 2026 JST), marking the first visit to Mercury orbit by a European or Japanese spacecraft and the second mission ever to orbit Mercury.[1][2][5]
+BepiColombo began its final Mercury arrival phase in September 2026 when the Mercury Transfer Module (MTM) successfully separated from the composite spacecraft on 2026-09-03, as reported by ESA on 2026-09-07.[6]
 
-When communications resumed after a scheduled loss of contact, mission controllers at ESA's European Space Operations Centre (ESOC) in Darmstadt, Germany, confirmed that the combined spacecraft had entered safe mode.[1][2] JAXA's Institute of Space and Astronautical Science (ISAS) reported on November 26, 2026, that an onboard software issue on the MPO caused the thruster firing during orbit insertion to terminate earlier than planned, leaving the spacecraft in a higher-altitude orbit than originally targeted.[2]
+Following MTM jettison, BepiColombo entered orbit around Mercury in November 2026, with ESA and JAXA publishing arrival updates ahead of the December orbiter separation window.[1][5] On 2026-12-04, ESA announced that the two science orbiters were scheduled to separate on 9 and 10 December 2026.[2]
 
-## BepiColombo spacecraft health and Mio separation schedule
+## BepiColombo December 2026 Mio and MPO separation
 
-BepiColombo remained healthy after entering Mercury orbit despite the early burn cut-off, according to both ESA and JAXA.[1][2] JAXA ISAS stated on November 26, 2026, that the higher-than-planned orbit will be corrected through a series of orbit-control maneuvers designed to gradually lower altitude.[2]
+BepiColombo completed the separation of its two science orbiters on 2026-12-10 at 07:47 JST (2026-12-09 at 17:47 EST), when JAXA's Mio detached from ESA's MPO in orbit around Mercury.[3][4] ESA also released separation coverage documenting the milestone on 2026-12-10.[7]
 
-Crucially, JAXA confirmed that the planned separation and operation of the Mio orbiter remains on schedule and is expected to take place on December 10, 2026 JST.[2]
+Following separation, JAXA confirmed receipt of radio signals from Mio via semaphore communication using Mio's Medium Gain Antenna (MGA).[3] Mio Project Manager Ogawa Hiroyuki noted that the milestone arrived nearly 26 years after Europe and Japan began planning the mission and eight years after launch.[3]
 
 ## BepiColombo upcoming milestones and unverified status
 
-BepiColombo's two orbiters remain connected as of November 26, 2026, ahead of their scheduled December separation.[2] Actual orbiter separation on December 10 JST, subsequent orbit-lowering burns, and the start of full dual-orbiter science observations have not yet occurred and remain subject to mission execution.[2][6]
+BepiColombo's two newly separated orbiters, Mio and MPO, are operating independently in Mercury orbit as of 2026-12-10.[3][4]
+
+As of 2026-12-10, entry into final science orbits, the start of full science observations, and initial dual-orbiter scientific results have not yet occurred or been published.[1][3]
 
 ## Frequently asked questions
 
 ### What are the two orbiters on BepiColombo and what do they study?
 
-BepiColombo carries ESA's Mercury Planetary Orbiter (MPO, 1,230 kg) to study Mercury's planetary characteristics and JAXA's Mercury Magnetospheric Orbiter (Mio, 255 kg) to study Mercury's magnetosphere and plasma environment. [2][3]
+BepiColombo carries ESA's Mercury Planetary Orbiter (MPO) to study Mercury's surface and interior and JAXA's Mercury Magnetospheric Orbiter (Mio) to investigate Mercury's magnetosphere. [2][3]
 
-### When did BepiColombo enter Mercury orbit?
+### When did Mio separate from MPO around Mercury?
 
-BepiColombo achieved Mercury orbit insertion starting at 18:24 UTC on November 21, 2026 (November 22, 2026 JST), after an eight-year journey from its October 20, 2018 launch. [1][2][3]
+JAXA confirmed on 2026-12-10 that Mio separated from ESA's MPO on 2026-12-10 at 07:47 JST (2026-12-09 at 17:47 EST) in orbit around Mercury. [3][4]
 
-### What happened during BepiColombo's Mercury orbit insertion?
+### How did JAXA confirm Mio's status after separation?
 
-An onboard software issue on ESA's MPO caused the thruster burn to end earlier than planned, placing the combined spacecraft into safe mode and a higher-altitude orbit, though both agencies confirmed the spacecraft is healthy. [1][2]
+After separation, JAXA received radio waves from Mio via semaphore communication using Mio's Medium Gain Antenna (MGA). [3]
 
-### When is JAXA's Mio orbiter scheduled to separate?
+### When did the Mercury Transfer Module (MTM) separate from BepiColombo?
 
-JAXA ISAS announced on November 26, 2026, that Mio's separation remains on schedule for December 10, 2026 JST. [2]
+ESA reported on 2026-09-07 that the Mercury Transfer Module separated successfully on 2026-09-03, beginning the mission's Mercury arrival sequence. [6]
 
 ## Quotable sentences
 
-- BepiColombo is a joint ESA-JAXA Mercury exploration mission launched on 2018-10-20 UTC aboard an Ariane 5 carrying ESA's MPO and JAXA's Mio. [2][3]
-- On 2026-11-21 starting at 18:24 UTC (2026-11-22 JST), BepiColombo entered Mercury orbit, becoming the second mission ever to orbit Mercury. [1][2][5]
-- An MPO onboard software issue ended the orbit-insertion thruster burn early and triggered safe mode in a higher-altitude orbit, but ESA and JAXA confirmed the spacecraft is healthy. [1][2]
-- JAXA ISAS confirmed on 2026-11-26 that gradual orbit-lowering maneuvers are planned and Mio's separation remains scheduled for 2026-12-10 JST. [2]
+- BepiColombo is a joint ESA-JAXA Mercury exploration mission combining ESA's Mercury Planetary Orbiter (MPO) and JAXA's Mercury Magnetospheric Orbiter (Mio). [3]
+- BepiColombo's Mercury Transfer Module (MTM) separated on 2026-09-03, initiating the spacecraft's Mercury arrival sequence. [6]
+- On 2026-12-10 at 07:47 JST (2026-12-09 17:47 EST), JAXA's Mio orbiter separated from ESA's MPO in orbit around Mercury. [3][4]
+- After separation on 2026-12-10, radio signals from Mio were received via semaphore communication through Mio's Medium Gain Antenna (MGA). [3]
+- As of 2026-12-10, final science orbits, the start of full science observations, and initial science results have not yet been reported. [1][3]
+
+## Timeline
+
+- 2026-09-03: Mercury Transfer Module (MTM) successfully separates from BepiColombo ahead of Mercury arrival. [6]
+- 2026-11-27: JAXA Mio mission site reports BepiColombo's arrival at Mercury. [5]
+- 2026-12-04: ESA announces plans for the BepiColombo science orbiters to separate on 9 and 10 December. [2]
+- 2026-12-10: JAXA's Mio separates from ESA's MPO at 07:47 JST in Mercury orbit and transmits radio signals via its Medium Gain Antenna. [3][4][7]
 
 ## Sources
 
-1. BepiColombo safely in Mercury orbit despite unexpected challenge. European Space Agency (ESA). published 2026-11-23. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge (checked 2026-11-26; tier 1: government or public registry)
-2. The ESA-JAXA BepiColombo mission reaches Mercury. ISAS / JAXA. published 2026-11-26. https://www.isas.jaxa.jp/en/topics/004702.html (checked 2026-11-26; tier 2: academic or news)
-3. BepiColombo factsheet. European Space Agency (ESA). published 2017-06-12. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-factsheet (checked 2026-11-26; tier 1: government or public registry)
-4. Mercury Exploration Mission 'BepiColombo'. JAXA. https://global.jaxa.jp/projects/sas/bepi/ (checked 2026-11-26; tier 2: academic or news)
-5. BepiColombo spacecraft becomes 2nd-ever mission to orbit Mercury after 8-year space odyssey. Live Science. published 2026-11-25. https://www.livescience.com/space/bepicolombo-spacecraft-becomes-2nd-ever-mission-to-orbit-mercury-ending-8-year-interplanetary-journey (checked 2026-11-26; tier 2: academic or news)
-6. Spacecraft Reaches Mercury After Eight-Year, 6-Billion-Mile Journey. Newsweek. published 2026-11-25. https://www.newsweek.com/spacecraft-reaches-mercury-after-eight-year-6-billion-mile-journey-12753502 (checked 2026-11-26; tier 2: academic or news)
+1. Latest updates: BepiColombo's arrival at Mercury. European Space Agency (ESA). published 2026-12-09. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury (checked 2026-12-10; tier 1: government or public registry)
+2. BepiColombo orbiters to separate on 9-10 December. European Space Agency (ESA). published 2026-12-04. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december (checked 2026-12-10; tier 1: government or public registry)
+3. The BepiColombo Mercury Magnetospheric Orbiter "Mio" successfully separates in orbit around Mercury. ISAS / JAXA. published 2026-12-10. https://www.isas.jaxa.jp/en/topics/004721.html (checked 2026-12-10; tier 2: academic or news)
+4. BepiColombo Mercury Magnetospheric Orbiter Mio separation announcement (Japanese). ISAS / JAXA. published 2026-12-10. https://www.isas.jaxa.jp/topics/004720.html (checked 2026-12-10; tier 2: academic or news)
+5. BepiColombo arrival at Mercury. Mio / ISAS / JAXA. published 2026-11-27. https://mio.isas.jaxa.jp/en/topics/news/000079.html (checked 2026-12-10; tier 2: academic or news)
+6. BepiColombo begins Mercury arrival with MTM separation success. European Space Agency (ESA). published 2026-09-07. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success (checked 2026-12-10; tier 1: government or public registry)
+7. ESA BepiColombo orbiter separation video. European Space Agency (ESA) / YouTube. published 2026-12-10. https://www.youtube.com/watch?v=IHPz5mKYnHQ (checked 2026-12-10; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "BepiColombo." Version 4bb4b999, 2026-11-26. https://mimirwiki.com/wiki/bepicolombo
+Mimirwiki. "BepiColombo." Version 3e6b7adf, 2026-12-10. https://mimirwiki.com/wiki/bepicolombo
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/bepicolombo](https://mimirwiki.com/wiki/bepicolombo)

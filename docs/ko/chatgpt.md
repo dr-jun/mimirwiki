@@ -4,10 +4,10 @@ subtitle: "OpenAI가 개발한 대화, 업무 작업, 웹 검색, 소프트웨�
 canonical_url: https://mimirwiki.com/ko/wiki/chatgpt
 language: ko
 page_class: entity
-revision_sha256: 165629b6b614f62560339aaeafef0743abe371895ebff580d493d01fe424629c
-date_modified: 2026-11-28
+revision_sha256: d40d69577daef41e4fc6c74c9a7b49401c2ee969c8066ba9ea46e2fcb8a0f30d
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 22
 alternates:
   md: https://mimirwiki.com/ko/wiki/chatgpt.md
   txt: https://mimirwiki.com/ko/wiki/chatgpt.txt
@@ -31,9 +31,9 @@ translations:
 
 # ChatGPT
 
-> ChatGPT는 OpenAI가 개발하여 2022년 11월 30일에 출시한 대화형 AI 애플리케이션이다. 2026-11-23 기준으로 웹, 데스크톱, 모바일 클라이언트에서 일반 대화, 웹 검색, 문서와 스프레드시트 작업을 처리하는 ChatGPT Work, 코딩 에이전트인 Codex를 함께 제공한다. OpenAI는 Free, Go, Plus, 3단계 Pro, Business, Enterprise, Edu 요금제를 운영한다.
+> ChatGPT는 OpenAI가 개발하여 2022년 11월 30일에 출시한 대화형 AI 애플리케이션이다. 웹, 데스크톱, 모바일에서 대화, 웹 검색, 문서·스프레드시트 작업을 처리하는 ChatGPT Work, 코딩 에이전트 Codex를 Free, Go, Plus, 3단계 Pro, Business, Enterprise, Edu 요금제로 제공한다. 2026년 12월 9일 OpenAI는 Moonshot과 공동 개발한 개인용 ChatGPT Chat 모드 폭력 위험 조기 개입 조치를 발표했다.
 
-ChatGPT는 OpenAI가 개발한 대화형 인공지능 소프트웨어 애플리케이션으로, 텍스트 대화, 웹 검색, 음성 대화, 이미지 생성, ChatGPT Work를 통한 문서 작업, Codex를 통한 코딩 지원 기능을 제공한다. OpenAI는 2022년 11월 30일 Azure AI 슈퍼컴퓨팅 인프라에서 인간 피드백 기반 강화학습(Reinforcement Learning from Human Feedback, RLHF)으로 학습한 GPT-3.5 계열 모델 기반의 무료 연구 프리뷰로 ChatGPT를 출시했다. 2026-11-23 기준으로 ChatGPT는 웹, macOS, Windows, iOS, Android에서 개인용 Free, Go, Plus 및 3단계 Pro 구독 요금제와 조직용 Business, Enterprise, Edu 요금제로 제공된다. OpenAI는 비즈니스 약관(Business Terms)과 엔터프라이즈 개인정보 처리 정책(Enterprise Privacy)에 따라 ChatGPT Business 워크스페이스의 고객 데이터를 모델 학습에 사용하지 않는다고 밝힌다.
+ChatGPT는 OpenAI가 개발해 2022년 11월 30일 인간 피드백 기반 강화학습(RLHF) 기반 무료 연구 프리뷰로 출시한 대화형 인공지능 애플리케이션이다. 웹, 데스크톱, 모바일에서 텍스트 대화, 웹 검색, 음성, 이미지 생성, ChatGPT Work, Codex를 개인 및 조직용 요금제로 제공한다.
 
 **다른 이름:** 챗GPT, ChatGPT Work, ChatGPT Search, ChatGPT Business, ChatGPT Enterprise
 
@@ -137,6 +137,10 @@ OpenAI는 `developers.openai.com`과 `learn.chatgpt.com`에서 ChatGPT 관련 �
 
 2026-11-23 기준 OpenAI의 공식 지원 국가 및 영토 목록에는 208개 국가와 영토가 등재되어 있으며, 목록에 없는 지역에서 서비스에 접속하거나 접속을 제공할 경우 계정이 차단되거나 정지될 수 있다고 명시한다.[13]
 
+2026년 12월 9일 OpenAI는 온라인 안전·폭력 예방 기관 Moonshot의 AI Safety Lab과 공동 개발한 ChatGPT 폭력 위험 조기 개입 조치를 발표했다.[16][21] 이는 2026년 10월 30일 발표한 지역사회 안전 보고서(Community Safety Report, 2027년 초 첫 발간 후 반기별 갱신) 계획 및 청소년 무기 관련 제한 강화(2026년 3분기 법집행기관 통보 200건 이상 보고 포함)의 후속 조치이다.[18] 전 세계 개인 ChatGPT 계정의 Chat 모드에 단계적으로 적용되는 이 조치는 대화 중 자동 경고, 타인에 대한 심각한 위해 우려 시 대화 강제 종료(대화 기록에서 제거), 여러 대화에 걸쳐 우려 이용이 반복될 경우 24시간 일시 계정 정지(연동된 청소년 계정의 보호자 안전 알림 포함)로 구성된다.[16][17] OpenAI 도움말은 ChatGPT Business, Enterprise, Edu, Healthcare 워크스페이스와 Work 모드, Codex, 음성 모드는 적용 대상에서 제외된다고 명시한다.[17] OpenAI는 초기 평가에서 사후 안전 전문가 검토 대상이 된 계정의 약 60%가 그 이전에 조기 개입을 받았을 것으로 추산했으며, 보호 기능이 켜진 계정은 타인 위해 위험 신호 메시지가 평균 43% 적었다고 밝혔다.[16]
+
+이와 별개로 ChatGPT의 안전 에스컬레이션 정책은 2026년 2월 10일 캐나다 브리티시컬럼비아주 텀블러 리지(Tumbler Ridge) 총격 사건과 관련된 법적 분쟁의 대상이 되고 있다.[19][22] 2026년 2월 26일 캐나다 인공지능·디지털혁신부 장관 Evan Solomon에게 보낸 서한에서 OpenAI는 2025년 6월 가해자의 계정을 이용정책 위반으로 차단했으나 당시 기준상 경찰 통보에 이르지 않았고 사건 뒤 두 번째 계정을 확인해 법집행기관에 공유했다고 밝히며, 통보 기준과 반복 위반자 탐지를 강화하겠다고 약속했다.[20] 2026년 7월 7일 브리티시컬럼비아주 정부는 피해자 유족들이 미국 캘리포니아 북부 연방지방법원에 제기한 소송과 별도로 OpenAI 대상 법적 대응을 검토하기 위해 변호인단을 선임했다고 발표했다.[19] 2026년 12월 9일 The Canadian Press의 보도를 전한 Global News에 따르면, 원고 Mark Stacey의 수정 소장은 OpenAI가 검토자의 경찰 통보 권고를 두 차례 거부했다고 주장했으며, OpenAI는 수정 기각 신청서에서 ChatGPT가 1,800회 이상 요청을 거부하고 500회 이상 전문가 도움을 권고했다고 반박했다. 법원의 책임 판단은 아직 내려지지 않았다.[22]
+
 ## 자주 묻는 질문
 
 ### ChatGPT는 언제 출시되었고 첫 버전은 어떻게 학습되었나요?
@@ -163,6 +167,10 @@ OpenAI는 2022년 11월 30일 Azure AI 슈퍼컴퓨팅 인프라에서 GPT-3.5 �
 
 2026-11-23 기준으로 OpenAI는 Free, Go, Plus, Pro, Business, Edu, Enterprise 요금제 전반에 ChatGPT Work와 Codex를 포함하고 있으며, 두 제품은 가격, 크레딧, 사용량 한도를 공유합니다. Free와 Go에서는 데스크톱 앱 중심으로 제한된 사용이 가능하고, Plus, Pro, Business, Enterprise, Edu에서는 데스크톱, 웹, 모바일에서 확장된 사용과 함께 기본 한도 초과 시 크레딧 구매를 지원합니다. [3][4][9]
 
+### 2026년 12월 발표된 ChatGPT의 폭력 위험 조기 개입 조치는 무엇인가요?
+
+2026년 12월 9일 OpenAI가 Moonshot과 함께 발표한 조치로, 개인 ChatGPT 계정의 Chat 모드에 단계 적용됩니다. 폭력 위험이 지속될 때 대화 중 경고, 대화 종료, 24시간 일시 계정 정지를 수행하며, Business·Enterprise·Edu·Healthcare 워크스페이스와 Work·Codex·음성 모드에는 적용되지 않습니다. [16][17]
+
 ## 인용 문장
 
 - OpenAI는 2022년 11월 30일 인간 피드백 기반 강화학습(RLHF)으로 GPT-3.5 계열 모델을 미세조정한 무료 연구 프리뷰로 ChatGPT를 출시했다. [2]
@@ -173,6 +181,7 @@ OpenAI는 2022년 11월 30일 Azure AI 슈퍼컴퓨팅 인프라에서 GPT-3.5 �
 - 2026-11-23 기준 ChatGPT Business Standard 좌석은 연간 결제 시 사용자당 월 20달러(월간 25달러), Premium 좌석은 연간 결제 시 사용자당 월 100달러(월간 125달러)로 책정되어 있다. [7]
 - 2026-11-23 기준 OpenAI는 ChatGPT Business 워크스페이스 데이터를 모델 학습에 사용하지 않는다고 밝힌다. [7]
 - 2025년 12월 9일 Linux Foundation은 Agentic AI Foundation 발표에서 ChatGPT가 Model Context Protocol(MCP)을 채택했다고 밝혔다. [12]
+- 2026년 12월 9일 OpenAI는 Moonshot과 공동 개발한 개인용 ChatGPT Chat 모드 폭력 위험 조기 개입(대화 중 경고, 대화 종료, 24시간 일시 정지)을 발표했으며, 조직용 워크스페이스와 Work·Codex·음성 모드는 제외했다. [16][17]
 
 ## 연표
 
@@ -187,6 +196,8 @@ OpenAI는 2022년 11월 30일 Azure AI 슈퍼컴퓨팅 인프라에서 GPT-3.5 �
 - 2026-01-16: OpenAI가 ChatGPT Go를 전 세계에 미국 기준 월 8달러로 확대 출시하고 Free 및 Go 등급 광고 테스트 계획을 발표했다. [5]
 - 2026-06-24: OpenAI가 신규 생성되는 ChatGPT Business 워크스페이스에 대한 레거시 Codex 좌석 제공을 중단했다. [7]
 - 2026-11-25: OpenAI가 12월 Plus·Pro·Business 요금제의 ChatGPT·Codex 사용량 합산(Instant 채팅 제외) 확대에 앞서 일부 Pro 사용자 대상 조기 적용을 시작한다. [14][15]
+- 2026-10-30: OpenAI가 2027년 초 첫 발간 예정인 반기별 Community Safety Report와 청소년 무기 정보 제한 강화를 발표하고 2026년 3분기 법집행기관 통보 200건 이상을 보고했다. [18]
+- 2026-12-09: OpenAI와 Moonshot이 개인용 ChatGPT Chat 모드 대상 폭력 위험 조기 개입(대화 경고, 대화 종료, 24시간 일시 계정 정지)을 발표했다. [16][17]
 
 ## 출처
 
@@ -205,10 +216,17 @@ OpenAI는 2022년 11월 30일 Azure AI 슈퍼컴퓨팅 인프라에서 GPT-3.5 �
 13. Supported countries and territories | OpenAI API Documentation. OpenAI. https://developers.openai.com/api/docs/supported-countries (확인일 2026-11-23; tier 3: official site)
 14. Understanding ChatGPT and Codex usage limits. OpenAI Help Center. https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits (확인일 2026-11-28; tier 3: official site)
 15. OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work. TechCrunch. 게시일 2026-11-25. https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/ (확인일 2026-11-28; tier 2: academic or news)
+16. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm | OpenAI. OpenAI. 게시일 2026-12-09. https://openai.com/index/violence-interventions-in-chatgpt/ (확인일 2026-12-10; tier 3: official site)
+17. Why ChatGPT ended your conversation or temporarily suspended your account over concerns about violence | OpenAI Help Center. OpenAI Help Center. https://help.openai.com/en/articles/20001424-why-chatgpt-ended-your-conversation-or-temporarily-suspended-your-account-over-concerns-about-violence (확인일 2026-12-10; tier 3: official site)
+18. Community safety report and new protections for teens | OpenAI. OpenAI. 게시일 2026-10-30. https://openai.com/index/community-safety-report-and-new-protections-for-teens/ (확인일 2026-12-10; tier 3: official site)
+19. Exploring legal options related to Tumbler Ridge tragedy. Government of British Columbia. 게시일 2026-07-07. https://news.gov.bc.ca/releases/2026AG0050-000799 (확인일 2026-12-10; tier 2: academic or news)
+20. OpenAI letter to Minister Solomon. OpenAI. 게시일 2026-02-26. https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf (확인일 2026-12-10; tier 3: official site)
+21. AI Safety Lab - Moonshot. Moonshot. https://moonshotteam.com/ai-safety-lab/ (확인일 2026-12-10; tier 3: official site)
+22. Tumbler Ridge shooter displayed 'threat enhancers' used by FBI: court filing | Globalnews.ca. Global News (The Canadian Press). 게시일 2026-12-09. https://globalnews.ca/news/12185506/tumbler-ridge-fbi-threat-enhancers/ (확인일 2026-12-10; tier 2: academic or news)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "ChatGPT." 버전 165629b6, 2026-11-28. https://mimirwiki.com/ko/wiki/chatgpt
+Mimirwiki. "ChatGPT." 버전 d40d6957, 2026-12-10. https://mimirwiki.com/ko/wiki/chatgpt
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/chatgpt](https://mimirwiki.com/ko/wiki/chatgpt)

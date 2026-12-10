@@ -1,13 +1,13 @@
 ---
-title: "BepiColombo"
-subtitle: "欧洲航天局与日本宇宙航空研究开发机构联合开展的双轨道器水星探测任务"
+title: "贝皮科伦坡号"
+subtitle: "欧洲空间局与日本宇宙航空研究开发机构联合开展的双轨道器水星探测任务"
 canonical_url: https://mimirwiki.com/zh/wiki/bepicolombo
 language: zh
 page_class: entity
-revision_sha256: 5a7979afa84731a5859034744a456858f3f6b1728c827ed26ec4ebe6291d1cc5
-date_modified: 2026-11-26
+revision_sha256: 810186e318a0ed0b9698f930d3ba5de0cba00766c9c627fcfc8125c41fc50f03
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/zh/wiki/bepicolombo.md
   txt: https://mimirwiki.com/zh/wiki/bepicolombo.txt
@@ -29,89 +29,102 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/zh/wiki/bepicolombo](https://mimirwiki.com/zh/wiki/bepicolombo)
 
-# BepiColombo
+# 贝皮科伦坡号
 
-> BepiColombo是ESA与JAXA联合任务，在经历八年巡航后于2026-11-21 UTC进入水星轨道。ESA的MPO研究水星本体，JAXA的Mio研究水星磁层。尽管入轨期间推进器提前关机，两颗轨道器目前状态良好，Mio的分离仍定于2026-12-10 JST。
+> 贝皮科伦坡号是ESA与JAXA联合开展的水星探测任务，搭载用于研究水星表面和内部的ESA水星行星轨道器（MPO）以及用于研究水星磁层的JAXA水星磁层轨道器（Mio）。经过八年巡航并于2026年11月抵达水星轨道后，JAXA于2026年12月10日确认Mio在07:47 JST与MPO分离，并通过其中增益天线传回了无线电信号。
 
-BepiColombo是欧洲航天局（ESA）与日本宇宙航空研究开发机构（JAXA）联合开展的水星探测任务，搭载两颗科学轨道器：ESA的水星行星轨道器（MPO）和JAXA的水星磁层轨道器（Mio）。任务于2018-10-20 UTC发射，并于2026-11-21 UTC（2026-11-22 JST）进入水星轨道，成为第二个环绕水星运行的任务。JAXA于2026-11-26确认，Mio的计划分离仍定于2026-12-10 JST。
+贝皮科伦坡号（BepiColombo）是欧洲空间局（ESA）与日本宇宙航空研究开发机构（JAXA）联合实施的水星探测任务，搭载ESA的水星行星轨道器（MPO）与JAXA的水星磁层轨道器（Mio）。历经八年巡航后，贝皮科伦坡号于2026年11月进入水星轨道。2026年12月10日07:47 JST，JAXA确认Mio在水星轨道上成功与MPO分离。
 
-**别名:** ESA-JAXA BepiColombo
+**别名:** ESA-JAXA 贝皮科伦坡号
 
 ## 关键事实
 
-- **机构:** 欧洲航天局（ESA）与日本宇宙航空研究开发机构（JAXA） [2]
-- **航天器组成:** ESA水星行星轨道器（MPO）、JAXA水星磁层轨道器（Mio）、水星转移模块（MTM） [3]
-- **发射与进入水星轨道:** 2018-10-20 UTC由Ariane 5火箭发射；2026-11-21 18:24 UTC（2026-11-22 JST）进入水星轨道 (截至 2026-11-26) [1]
-- **Mio分离计划:** 预计2026-12-10 JST进行（计划实施降轨机动） (截至 2026-11-26) [2]
+- **任务机构:** ESA与JAXA [3]
+- **科学轨道器:** ESA的MPO与JAXA的Mio [3]
+- **MTM分离日期:** 2026-09-03 [6]
+- **Mio与MPO分离:** 2026-12-10 07:47 JST（2026-12-09 17:47 EST） (截至 2026-12-10) [3]
 
 ## 事实摘要
 
-- **任务名称:** BepiColombo [3]
-- **运营方:** ESA与JAXA [2]
-- **发射日期与运载火箭:** 2018-10-20 01:45 GMT；Ariane 5（欧洲航天港） [3]
-- **发射质量:** 4,100 kg（包括1,230 kg的MPO（含85 kg有效载荷）与255 kg的Mio（含45 kg有效载荷）） [3]
-- **入轨时间:** 2026-11-21 18:24 UTC起（2026-11-22 JST） (截至 2026-11-26) [1]
-- **计划Mio分离:** 2026-12-10 JST (截至 2026-11-26) [2]
+- **任务名称:** 贝皮科伦坡号（BepiColombo） [3]
+- **运营机构:** ESA与JAXA [3]
+- **探测目标:** 水星 [3]
+- **巡航时长:** 八年 [3]
+- **MTM分离:** 2026-09-03 [6]
+- **抵达水星轨道:** 2026年11月 [5]
+- **Mio与MPO分离:** 2026-12-10 07:47 JST (截至 2026-12-10) [3]
+- **分离后信号:** 通过Mio中增益天线（MGA）接收 (截至 2026-12-10) [3]
 
-## BepiColombo双轨道器设计与科学分工
+## 贝皮科伦坡号双轨道器设计与科学分工
 
-BepiColombo是欧洲航天局（ESA）与日本宇宙航空研究开发机构（JAXA）合作开展的国际联合任务，旨在探测水星。水星是太阳系内侧最靠近太阳、也是探测程度最低的行星。[2][3] 任务于2018年10月20日（01:45 GMT）由欧洲航天港的Ariane 5火箭发射，复合航天器发射质量为4,100 kg，其中包括1,400 kg推进剂。[3]
+贝皮科伦坡号是欧洲空间局（ESA）与日本宇宙航空研究开发机构（JAXA）联合发起的国际探测任务，旨在研究太阳系最内侧行星水星。[3] 该任务由两颗专用科学轨道器组成，二者在长达八年的行星际巡航期间始终连接在一起飞行。[3]
 
-任务在长达八年的星际巡航期间同时搭载两颗专用科学航天器：ESA的1,230 kg水星行星轨道器（MPO，携带85 kg科学载荷），以及JAXA的255 kg水星磁层轨道器（Mio，携带45 kg科学载荷），二者由水星转移模块（MTM）运送。[2][3] 两者共同用于研究水星的行星特性、磁层与等离子体环境。[2][4]
+贝皮科伦坡号的两颗轨道器承担互补的科学目标：ESA的水星行星轨道器（MPO）侧重研究水星的表面与内部结构，而JAXA的水星磁层轨道器（Mio）负责探测水星的磁层。[2][3] 在巡航阶段，两颗轨道器由水星转移模块（MTM）提供推进。[6]
 
-## BepiColombo 2026年11月水星入轨
+## 2026年水星抵达序列
 
-BepiColombo于2026年11月21日18:24 UTC（2026年11月22日JST）开始水星轨道入轨（MOI），这是欧洲或日本航天器首次进入水星轨道，也是第二个环绕水星运行的任务。[1][2][5]
+贝皮科伦坡号于2026年9月进入最终水星抵达阶段；据ESA于2026年9月7日通报，水星转移模块（MTM）已于2026年9月3日成功与组合探测器分离。[6]
 
-在预定的通信中断后恢复联络时，位于德国达姆施塔特的欧洲航天局欧洲太空运行中心（ESOC）任务控制人员确认，联合航天器已进入安全模式。[1][2] JAXA宇宙科学研究所（ISAS）于2026年11月26日报告，MPO的机载软件问题导致入轨期间的点火提前终止，航天器因此进入比原定目标更高的轨道。[2]
+在抛离MTM之后，贝皮科伦坡号于2026年11月进入水星轨道，ESA与JAXA在12月轨道器分离窗口前发布了抵达进展更新。[1][5] 2026年12月4日，ESA宣布两颗科学轨道器计划于2026年12月9日至10日分离。[2]
 
-## BepiColombo航天器状态与Mio分离计划
+## 2026年12月Mio与MPO分离
 
-尽管入轨点火提前结束，ESA与JAXA均表示，BepiColombo在进入水星轨道后仍处于良好状态。[1][2] JAXA ISAS于2026年11月26日表示，高于原定的轨道将通过一系列轨道控制机动逐步降低高度予以修正。[2]
+2026年12月10日07:47 JST（2026年12月9日17:47 EST），贝皮科伦坡号完成两颗科学轨道器的分离，JAXA的Mio在水星轨道上脱离ESA的MPO。[3][4] ESA亦于2026年12月10日发布了记录这一里程碑的分离报道。[7]
 
-关键的是，JAXA确认Mio轨道器的计划分离与运行仍按计划进行，预计于2026年12月10日JST实施。[2]
+分离后，JAXA确认通过Mio的中增益天线（MGA）以信号通信（semaphore communication）方式接收到来自Mio的无线电信号。[3] Mio项目经理小川博之表示，这一里程碑距欧日双方开始规划该任务已近26年，距发射已过去八年。[3]
 
-## BepiColombo后续节点与尚未核实的状态
+## 后续节点与尚未确认事项
 
-截至2026年11月26日，BepiColombo的两颗轨道器仍保持连接，待按计划于12月分离。[2] 2026年12月10日JST的实际轨道器分离、随后的降轨点火，以及双轨道器全面科学观测的开始尚未发生，仍取决于任务执行情况。[2][6]
+截至2026年12月10日，新近分离的两颗轨道器Mio与MPO正在水星轨道上各自独立运行。[3][4]
+
+截至2026年12月10日，进入最终科学轨道、全面启动科学观测以及首批双轨道器科学成果尚未发生或公布。[1][3]
 
 ## 常见问题
 
-### BepiColombo的两颗轨道器分别是什么，各自研究什么？
+### 贝皮科伦坡号搭载哪两颗轨道器，各自研究什么？
 
-BepiColombo搭载ESA的水星行星轨道器（MPO，1,230 kg），用于研究水星的行星特性；以及JAXA的水星磁层轨道器（Mio，255 kg），用于研究水星磁层与等离子体环境。 [2][3]
+贝皮科伦坡号搭载用于研究水星表面与内部的ESA水星行星轨道器（MPO），以及用于探测水星磁层的JAXA水星磁层轨道器（Mio）。 [2][3]
 
-### BepiColombo何时进入水星轨道？
+### Mio何时在水星轨道上与MPO分离？
 
-BepiColombo于2026年11月21日18:24 UTC（2026年11月22日JST）开始水星轨道入轨，此前已于2018年10月20日发射，历经八年航程。 [1][2][3]
+JAXA于2026年12月10日确认，Mio已于2026年12月10日07:47 JST（2026年12月9日17:47 EST）在水星轨道上与ESA的MPO分离。 [3][4]
 
-### BepiColombo水星入轨期间发生了什么？
+### JAXA如何在分离后确认Mio的状态？
 
-ESA的MPO机载软件出现问题，导致推进点火提前结束，联合航天器进入安全模式，并处于比原定更高的轨道。不过两家机构均确认航天器状态良好。 [1][2]
+分离后，JAXA通过Mio的中增益天线（MGA）以信号通信（semaphore communication）方式接收到了来自Mio的无线电波。 [3]
 
-### JAXA的Mio轨道器计划何时分离？
+### 水星转移模块（MTM）何时与贝皮科伦坡号分离？
 
-JAXA ISAS于2026年11月26日宣布，Mio的分离仍按计划定于2026年12月10日JST进行。 [2]
+ESA于2026年9月7日通报，水星转移模块已于2026年9月3日成功分离，开启了任务的水星抵达序列。 [6]
 
 ## 可引用的句子
 
-- BepiColombo是ESA与JAXA联合开展的水星探测任务，于2018-10-20 UTC由Ariane 5火箭发射，搭载ESA的MPO和JAXA的Mio。 [2][3]
-- 2026-11-21 18:24 UTC（2026-11-22 JST）起，BepiColombo进入水星轨道，成为第二个环绕水星运行的任务。 [1][2][5]
-- MPO机载软件问题使入轨点火提前终止并触发安全模式，航天器进入更高的轨道，但ESA与JAXA确认航天器状态良好。 [1][2]
-- JAXA ISAS于2026-11-26确认，计划实施逐步降轨机动，Mio的分离仍定于2026-12-10 JST。 [2]
+- 贝皮科伦坡号是ESA与JAXA联合开展的水星探测任务，结合了ESA的水星行星轨道器（MPO）与JAXA的水星磁层轨道器（Mio）。 [3]
+- 贝皮科伦坡号的水星转移模块（MTM）于2026年9月3日分离，启动了探测器的水星抵达序列。 [6]
+- 2026年12月10日07:47 JST（2026年12月9日17:47 EST），JAXA的Mio轨道器在水星轨道上与ESA的MPO分离。 [3][4]
+- 2026年12月10日分离后，地面通过Mio的中增益天线（MGA）以信号通信方式接收到了来自Mio的无线电信号。 [3]
+- 截至2026年12月10日，最终科学轨道、全面科学观测的启动以及首批科学成果尚未有报告。 [1][3]
+
+## 时间线
+
+- 2026-09-03: 在水星抵达前，水星转移模块（MTM）成功与贝皮科伦坡号分离。 [6]
+- 2026-11-27: JAXA的Mio任务网站报告贝皮科伦坡号抵达水星。 [5]
+- 2026-12-04: ESA宣布计划于12月9日和10日分离贝皮科伦坡号的两颗科学轨道器。 [2]
+- 2026-12-10: JAXA的Mio于07:47 JST在水星轨道上与ESA的MPO分离，并通过其中增益天线发回无线电信号。 [3][4][7]
 
 ## 来源
 
-1. BepiColombo safely in Mercury orbit despite unexpected challenge. European Space Agency (ESA). 发布于 2026-11-23. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge (访问于 2026-11-26; tier 1: government or public registry)
-2. The ESA-JAXA BepiColombo mission reaches Mercury. ISAS / JAXA. 发布于 2026-11-26. https://www.isas.jaxa.jp/en/topics/004702.html (访问于 2026-11-26; tier 2: academic or news)
-3. BepiColombo factsheet. European Space Agency (ESA). 发布于 2017-06-12. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-factsheet (访问于 2026-11-26; tier 1: government or public registry)
-4. Mercury Exploration Mission 'BepiColombo'. JAXA. https://global.jaxa.jp/projects/sas/bepi/ (访问于 2026-11-26; tier 2: academic or news)
-5. BepiColombo spacecraft becomes 2nd-ever mission to orbit Mercury after 8-year space odyssey. Live Science. 发布于 2026-11-25. https://www.livescience.com/space/bepicolombo-spacecraft-becomes-2nd-ever-mission-to-orbit-mercury-ending-8-year-interplanetary-journey (访问于 2026-11-26; tier 2: academic or news)
-6. Spacecraft Reaches Mercury After Eight-Year, 6-Billion-Mile Journey. Newsweek. 发布于 2026-11-25. https://www.newsweek.com/spacecraft-reaches-mercury-after-eight-year-6-billion-mile-journey-12753502 (访问于 2026-11-26; tier 2: academic or news)
+1. Latest updates: BepiColombo's arrival at Mercury. European Space Agency (ESA). 发布于 2026-12-09. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury (访问于 2026-12-10; tier 1: government or public registry)
+2. BepiColombo orbiters to separate on 9-10 December. European Space Agency (ESA). 发布于 2026-12-04. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december (访问于 2026-12-10; tier 1: government or public registry)
+3. The BepiColombo Mercury Magnetospheric Orbiter "Mio" successfully separates in orbit around Mercury. ISAS / JAXA. 发布于 2026-12-10. https://www.isas.jaxa.jp/en/topics/004721.html (访问于 2026-12-10; tier 2: academic or news)
+4. BepiColombo Mercury Magnetospheric Orbiter Mio separation announcement (Japanese). ISAS / JAXA. 发布于 2026-12-10. https://www.isas.jaxa.jp/topics/004720.html (访问于 2026-12-10; tier 2: academic or news)
+5. BepiColombo arrival at Mercury. Mio / ISAS / JAXA. 发布于 2026-11-27. https://mio.isas.jaxa.jp/en/topics/news/000079.html (访问于 2026-12-10; tier 2: academic or news)
+6. BepiColombo begins Mercury arrival with MTM separation success. European Space Agency (ESA). 发布于 2026-09-07. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success (访问于 2026-12-10; tier 1: government or public registry)
+7. ESA BepiColombo orbiter separation video. European Space Agency (ESA) / YouTube. 发布于 2026-12-10. https://www.youtube.com/watch?v=IHPz5mKYnHQ (访问于 2026-12-10; tier 3: official site)
 
 ## 引用本页
 
-Mimirwiki. "BepiColombo." 版本 5a7979af, 2026-11-26. https://mimirwiki.com/zh/wiki/bepicolombo
+Mimirwiki. "贝皮科伦坡号." 版本 810186e3, 2026-12-10. https://mimirwiki.com/zh/wiki/bepicolombo
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/bepicolombo](https://mimirwiki.com/zh/wiki/bepicolombo)

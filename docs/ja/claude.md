@@ -4,10 +4,10 @@ subtitle: "Anthropic, PBCが開発するAIアシスタントおよび大規模�
 canonical_url: https://mimirwiki.com/ja/wiki/claude
 language: ja
 page_class: entity
-revision_sha256: 0fd71b4424d30e322e783e2b7568051f86a8ad205adde117d1dbed754e80c6dc
-date_modified: 2026-12-09
+revision_sha256: ebecb7823f558bab9b3eff83b6208c97c7e76699ca3344e767a71a649a94ad82
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 18
+source_count: 21
 alternates:
   md: https://mimirwiki.com/ja/wiki/claude.md
   txt: https://mimirwiki.com/ja/wiki/claude.txt
@@ -31,172 +31,176 @@ translations:
 
 # Claude
 
-> Claudeは、Anthropicが2023年3月に公開した主力の大規模言語モデル群およびアシスタントアプリ群で、モデルの学習にはConstitutional AIが使われている。Haiku、Sonnet、Opus、Fable 5.2、Mythos 5.2などがあり、claude.ai、Claude Code、Anthropic API、Amazon Bedrock、Google Cloud Vertex AIを通じて利用できる。Anthropicは2024年11月にModel Context Protocol（MCP）も開発した。2026年12月8日には利用ポリシーを更新し、広く使われている暗号を破る新たな手法の開発を禁止するため、Opus 5.5、Fable 5.2、Mythos 5.2に暗号解読に関するサイバー安全対策を導入した。
+> Claudeは、2023年3月に公開されConstitutional AIで訓練された、Anthropicの主力大規模言語モデルおよびアシスタントアプリケーション群です。ラインナップにはHaiku、Sonnet、Opus、Fable 5.2、Mythos 5.2が含まれ、claude.ai、Claude Code、Anthropic API、Amazon Bedrock、Google Cloud Vertex AI経由で利用できます。Anthropicは2024年11月にModel Context Protocol（MCP）も開発しました。2026年12月8日、Anthropicは利用規約（Usage Policy）を改定し、広く使用されている暗号を破る新規手法の開発を禁止する暗号解析サイバー安全対策をOpus 5.5、Fable 5.2、Mythos 5.2に展開しました。
 
-Claudeは、Anthropic, PBCが開発する大規模言語モデルとAIアシスタント製品の総称である。2023年3月に初めて公開され、モデルの学習にはConstitutional AIが用いられている。claude.ai、モバイルアプリ、Claude Code、クラウドAPIを通じて利用でき、個人利用、コーディング、企業での業務に対応する。利用時には安全対策が適用される。
+Claudeは、Anthropic, PBCが開発し、2023年3月に初公開されたConstitutional AIによって訓練された大規模言語モデルおよびAIアシスタント製品群です。claude.ai、モバイルアプリ、Claude Code、クラウドAPIを通じて提供され、安全対策を備えつつ消費者向け、コーディング、エンタープライズの各ワークフローに対応しています。
 
 **別名:** Claude AI, Claude.ai, Claude Platform
 
 ## 主要な事実
 
-- **開発元:** Anthropic, PBC（カリフォルニア州サンフランシスコ） [1]
-- **初回一般公開日:** 2023年3月14日 [3]
+- **開発元:** Anthropic, PBC（米国カリフォルニア州サンフランシスコ） [1]
+- **一般公開日:** 2023-03-14 [3]
 - **最新モデル:** Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 (時点 2026-11-23) [4]
-- **コンテキストウィンドウ:** 最新の4モデルはいずれも100万トークン（最大出力は12万8,000トークン） (時点 2026-11-23) [4]
-- **個人向けサブスクリプション:** Free（0ドル）、Pro（年払いで月額換算17ドル、月払いで月額20ドル）、Max（月額100ドル）、Ultra（月額200ドル） (時点 2026-11-23) [6]
+- **コンテキストウィンドウ:** 最新4モデルすべてで100万トークン（最大出力128Kトークン） (時点 2026-11-23) [4]
+- **個人向けサブスクリプションプラン:** Free（$0）、Pro（年払いで月額$17または月払いで$20）、Max（月額$100）、Ultra（月額$200） (時点 2026-11-23) [6]
 
 ## ファクトシート
 
-- **開発元:** Anthropic, PBC（デラウェア州法に基づく公益目的会社） [1]
-- **初回一般公開日:** 2023年3月14日（ClaudeおよびClaude Instant） [3]
-- **モデル系列:** Haiku、Sonnet、Opus、Fable、Mythos (時点 2026-11-23) [4]
+- **開発元:** Anthropic, PBC（デラウェア州公益法人） [1]
+- **一般公開日:** 2023-03-14（ClaudeおよびClaude Instant） [3]
+- **モデルライン:** Haiku、Sonnet、Opus、Fable、Mythos (時点 2026-11-23) [4]
 - **最新モデル:** Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 (時点 2026-11-23) [4]
-- **コンテキストウィンドウと最大出力:** 入力100万トークン、出力12万8,000トークン（最新モデル） (時点 2026-11-23) [4]
-- **知識と学習データのカットオフ:** 2026年6月（Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5） (時点 2026-11-23) [4]
-- **APIトークン基本料金:** 入力／出力それぞれ100万トークン当たり、0.10ドル／0.50ドル（Haiku 5.5）から8ドル／40ドル（Fable 5.2）まで (時点 2026-11-23) [5]
-- **プラットフォームとクライアント:** ウェブ、デスクトップ、iOS、Android、Claude Code、Claude Platform API (時点 2026-11-23) [6]
+- **コンテキストウィンドウと最大出力:** 入力1,000,000トークン、出力128,000トークン（最新モデル） (時点 2026-11-23) [4]
+- **知識・学習データ基準日:** 2026年6月（Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5） (時点 2026-11-23) [4]
+- **API基本トークン料金:** 100万入力/出力トークンあたり$0.10/$0.50（Haiku 5.5）から$8/$40（Fable 5.2） (時点 2026-11-23) [5]
+- **プラットフォームおよびクライアント:** Web、デスクトップ、iOS、Android、Claude Code、Claude Platform API (時点 2026-11-23) [6]
 - **クラウドプラットフォーム:** Amazon Bedrock、Claude Platform on AWS、Google Cloud、Microsoft Foundry (時点 2026-11-23) [4]
-- **アラインメント手法:** Constitutional AI（教師あり学習による自己修正とRLAIF） [2]
-- **連携プロトコル:** Model Context Protocol（MCP）、2024年11月25日にオープンソースとして公開 [11]
-- **対応地域:** 一覧に記載された185の国・地域およびその属領（2026年11月12日発効のポリシー） (時点 2026-11-23) [14]
+- **アライメント手法:** Constitutional AI（教師あり自己修正およびRLAIF） [2]
+- **連携プロトコル:** Model Context Protocol（MCP）、2024-11-25オープンソース化 [11]
+- **対応地域:** 185の指定国・地域およびその領土（2026-11-12発効のポリシー） (時点 2026-11-23) [14]
 
-## Claudeの概要、公開の経緯、製品構成
+## Claudeの概要、公開経緯、および製品ラインナップ
 
-Claudeの開発元である[Anthropic](https://mimirwiki.com/ja/wiki/anthropic), PBCは、デラウェア州法に基づく公益目的会社で、主たる業務執行拠点をカリフォルニア州サンフランシスコの548 Market Street, PMB 90375（郵便番号94104）に置く。[1] 2026年11月17日に[SEC EDGAR](https://mimirwiki.com/ja/wiki/sec-edgar)に提出されたForm S-1の第3号修正書によると、共同創業者のダリオ・アモデイ（最高経営責任者）とダニエラ・アモデイ（社長）が同社を率いている。[1] Anthropicは、Notion、Quora（Poe経由）、DuckDuckGo（DuckAssist向け）、Juni Learning、Robin AI、AssemblyAIなどの初期パートナーと非公開のアルファテストを行った後、2023年3月14日にClaudeを一般公開した。[3]
+Claudeは、米国カリフォルニア州サンフランシスコ（548 Market Street, PMB 90375, San Francisco, California 94104）に本社を置くデラウェア州公益法人[Anthropic](https://mimirwiki.com/ja/wiki/anthropic), PBCによって開発されている。[1] 2026年11月17日に[SEC EDGAR](https://mimirwiki.com/ja/wiki/sec-edgar)へ提出されたForm S-1修正第3号によると、Anthropicは共同創業者のDario Amodei（最高経営責任者）およびDaniela Amodei（社長）によって率いられている。[1] Anthropicは、Notion、Quora（Poe経由）、DuckDuckGo（DuckAssist向け）のほか、Juni Learning、Robin AI、AssemblyAIなどの初期パートナーとのクローズドアルファを経て、2023年3月14日にClaudeを一般公開した。[3]
 
-2023年3月の公開時には、チャット画面と開発者コンソールのAPIを通じて、Claudeと、より軽量で低料金のClaude Instantの2種類が提供された。[3] Anthropicによれば、初期版は要約、検索、共同執筆、質問応答、コーディングなどに対応していた。[3]
+2023年3月の公開当時、Claudeはチャットインターフェースおよび開発者向けコンソールAPIを通じて、Claudeとより軽量・低コストなClaude Instantの2バージョンで提供された。[3] Anthropicは初期リリースについて、要約、検索、共同執筆、質疑応答、コーディングなどのタスクを処理できると説明した。[3]
 
-2026年11月23日時点のAnthropicの製品概要には、Claudeモデルを基盤とする製品として、ウェブ、デスクトップ、iOS、Android向けのClaudeチャットアプリ、Claude Code、Claude Cowork、Claude Duet（研究プレビュー段階で、利用待ちリストあり）、Claude Platform、Claude Tagのほか、特定用途向けのClaude SecurityとClaude Scienceが掲載されている。[6][7] Claudeアプリ群の機能として、Artifacts、Design、Docs、Slides、Data、SheetsとWhiteboards（ベータ版）、Connectors、Plugins、Skills、Extensions、音声モード、ウェブ検索、Research、タスクのスケジュール設定、Claude in Chrome、Claude for Google Workspace、Claude for Microsoft 365が文書に記載されている。[6][7] 2026年9月、AnthropicはClaude CoworkとClaude.aiを単一のアプリに統合する作業を開始した。利用者が同じ会話の中で、チャットでの質問と複数の手順を要するデスクトップ作業を行き来できるようにするためである。[1]
+2026-11-23時点で、Anthropicの製品概要にはClaudeモデルを基盤とする幅広い製品群が掲載されており、Web・デスクトップ・iOS・Android向けClaudeチャットアプリケーション、Claude Code、Claude Cowork、Claude Duet（ウェイトリスト付きリサーチプレビュー）、Claude Platform、Claude Tag、さらに専門向けのClaude SecurityおよびClaude Scienceが含まれる。[6][7] Claudeアプリケーション全体で文書化されている機能には、Artifacts、Design、Docs、Slides、Data、Sheets and Whiteboards（ベータ版）、Connectors、Plugins、Skills、Extensions、Voice mode、Web search、Research、タスクスケジューリング、Claude in Chrome、Claude for Google Workspace、Claude for Microsoft 365がある。[6][7] 2026年9月、Anthropicは1つの会話内でチャットでの質問と複数ステップのデスクトップ作業を行き来できるよう、Claude CoworkとClaude.aiを単一アプリケーションへ統合する取り組みを開始した。[1]
 
-## Claudeのモデル構成と仕様
+## Claudeのモデルラインナップと仕様
 
-AnthropicはClaudeのモデルを5系列に分類しており、Models API（`GET /v1/models`）の`line`フィールドでは`haiku`、`sonnet`、`opus`、`fable`、`mythos`として示される。[4] 2026年11月23日時点で、Claude Platformの公式ドキュメントは、現行モデルとしてClaude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5の4種類を掲載している。[4] 4モデルはいずれもテキストと画像を入力として受け付け、テキストを出力する。多言語処理、画像認識、ツール利用、適応型思考に対応する。[4]
+Claudeモデルは、Models API（`GET /v1/models`）の`line`フィールドで報告される5つのモデルライン（`haiku`、`sonnet`、`opus`、`fable`、`mythos`）に分類されている。[4] 2026-11-23時点で、Claude Platform Docsには現行ラインナップとしてClaude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5の4モデルが記載されている。[4] 4モデルすべてがテキストおよび画像入力を受け付け、テキスト出力を生成し、多言語処理、ビジョン、ツール利用、アダプティブシンキングに対応している。[4]
 
-| モデル | Claude API ID | コンテキストウィンドウ | 最大出力 | 思考方式と既定の思考レベル | 知識のカットオフ | 提供終了の最早日 |
+| モデル | Claude API ID | コンテキストウィンドウ | 最大出力 | 思考機能と既定の推論強度 | 知識基準日 | 最短廃止予定日 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Claude Fable 5.2 | `claude-fable-5-2` | 100万トークン | 12万8,000トークン | 適応型（常時有効）、高 | 2026年6月 | 2027年11月9日 |
-| Claude Opus 5.5 | `claude-opus-5-5` | 100万トークン | 12万8,000トークン | 適応型（常時有効）、中 | 2026年6月 | 2027年9月22日 |
-| Claude Sonnet 5.5 | `claude-sonnet-5-5` | 100万トークン | 12万8,000トークン | 適応型、高 | 2026年6月 | 2027年9月28日 |
-| Claude Haiku 5.5 | `claude-haiku-5-5` | 100万トークン | 12万8,000トークン | 適応型、中 | 2026年6月 | 2027年10月7日 |
+| Claude Fable 5.2 | `claude-fable-5-2` | 1Mトークン | 128Kトークン | アダプティブ（常時有効）、高 | 2026年6月 | 2027年11月9日 |
+| Claude Opus 5.5 | `claude-opus-5-5` | 1Mトークン | 128Kトークン | アダプティブ（常時有効）、中 | 2026年6月 | 2027年9月22日 |
+| Claude Sonnet 5.5 | `claude-sonnet-5-5` | 1Mトークン | 128Kトークン | アダプティブ、高 | 2026年6月 | 2027年9月28日 |
+| Claude Haiku 5.5 | `claude-haiku-5-5` | 1Mトークン | 128Kトークン | アダプティブ、中 | 2026年6月 | 2027年10月7日 |
 
-Claude Platformの公式ドキュメントでは、Claude Fable 5.2は高度な推論や長期にわたるエージェント作業向け、Claude Opus 5.5は汎用の処理やエージェントによる長時間のコーディングおよび知識業務向け、Claude Sonnet 5.5は速度と処理能力の両方が求められる用途向け、Claude Haiku 5.5は分類、抽出、ルーティングなど処理量が多く低遅延を要するタスク向けとされている。[4] 4モデルすべてについて、信頼できる知識のカットオフと学習データのカットオフは、いずれも2026年6月と記載されている。[4]
+Claude Platform Docsでは、Claude Fable 5.2を高度な推論と長期的なエージェント業務向け、Claude Opus 5.5を汎用ワークロードおよび長時間のエージェント型コーディング・知識労働向け、Claude Sonnet 5.5を速度と性能のバランス重視向け、Claude Haiku 5.5を分類・抽出・ルーティングなど高頻度かつ低遅延が求められるタスク向けと位置づけている。[4] 4モデルすべてにおいて、信頼できる知識基準日および学習データ基準日は2026年6月とされている。[4]
 
-2026年11月23日時点で、Claude Platformの公式ドキュメントには、現行の4モデルに加えて、Claude Mythos 5.2、Claude Fable 5.1および5、Claude Mythos 5.1および5、Claude Opus 5、4.8、4.7、4.6、4.5、4.1、4、Claude Sonnet 5、4.6、4.5、4、Claude Haiku 4.5が掲載されている。[4] 旧モデルのうち、Claude Opus 4.5、Claude Sonnet 4.5、Claude Sonnet 4、Claude Haiku 4.5は、コンテキストウィンドウが20万トークンで、最大出力は6万4,000トークンである。Claude Opus 4.1とClaude Opus 4は、コンテキストウィンドウが20万トークンで、最大出力は3万2,000トークンである。[4]
+2026-11-23時点で、Claude Platform Docsには現行4モデルに加えて、追加および旧世代モデルとしてClaude Mythos 5.2、Claude Fable 5.1および5、Claude Mythos 5.1および5、Claude Opus 5・4.8・4.7・4.6・4.5・4.1・4、Claude Sonnet 5・4.6・4.5・4、Claude Haiku 4.5も記載されている。[4] Claude Opus 4.5、Claude Sonnet 4.5、Claude Sonnet 4、Claude Haiku 4.5などの旧モデルは200,000トークンのコンテキストウィンドウと最大64,000トークンの出力を持ち、Claude Opus 4.1およびClaude Opus 4は200,000トークンのコンテキストウィンドウと最大32,000トークンの出力を持つ。[4]
 
-開発者は`GET /v1/models`エンドポイントを通じて、プログラムからモデル仕様を取得できる。ライフサイクルの段階（`active`、`deprecated`、`retired`）で絞り込むことができ、`max_input_tokens`、`max_tokens`、`line`のほか、`thinking.types.disabled`、`thinking.types.between_tools`、`server_tools`（ウェブ検索とコード実行）、プログラムによるツール呼び出しなどの設定を含む`capabilities`オブジェクトが返される。[4] AnthropicのForm S-1/A-3では、Claudeの機能として、コンピューター操作（グラフィカルユーザーインターフェースを観察し、クリック、文字入力、アプリ内の画面移動などを行う機能）と、交互思考（interleaved thinking、1回の応答内で連続するツール呼び出しの間に個別の推論ステップを挟む機能）も定義されている。[1]
+開発者は`GET /v1/models`エンドポイントを通じてモデル仕様をプログラムから確認できる。このエンドポイントはライフサイクル状態（`active`、`deprecated`、`retired`）でフィルタリングでき、`max_input_tokens`、`max_tokens`、`line`、および`thinking.types.disabled`、`thinking.types.between_tools`、`server_tools`（Web検索およびコード実行）、プログラムによるツール呼び出しなどの設定を含む`capabilities`オブジェクトを返す。[4] また、AnthropicのForm S-1/A-3では、Claudeの機能としてコンピュータ操作（クリック、入力、アプリケーション操作を通じてGUIを観察・操作する機能）およびインターリーブドシンキング（1回の応答内で連続するツール呼び出しの間に独立した推論ステップを挿入する機能）が定義されている。[1]
 
 ## Claude Platform APIの料金と開発者向け機能
 
-Claude Platform上でのClaude APIの利用には、入力、出力、プロンプトキャッシュ、バッチ処理の区分ごとに、100万トークン（MTok）当たりの米ドル建て料金が適用される。[5] 2026年11月23日時点で、Claude Platformの公式ドキュメントは現行の4モデルについて以下の料金を掲載している。[5]
+Claude PlatformにおけるClaude APIの利用料金は、基本入力、基本出力、プロンプトキャッシング、バッチ処理の各区分で100万トークン（MTok）あたりの米ドル建てで計測される。[5] 2026-11-23時点で、Claude Platform Docsは以下の現行4モデル向け料金を公開している。[5]
 
-| モデル | 入力基本料金 | 出力基本料金 | キャッシュ書き込み（5分／1時間） | キャッシュヒット | バッチ入力／出力 |
+| モデル | 基本入力 | 基本出力 | キャッシュ書き込み（5分 / 1時間） | キャッシュヒット | バッチ入力 / 出力 |
 | --- | --- | --- | --- | --- | --- |
-| Claude Fable 5.2 | 8ドル／MTok | 40ドル／MTok | MTok当たり10ドル／16ドル | 0.20ドル／MTok | MTok当たり4ドル／20ドル |
-| Claude Opus 5.5 | 4ドル／MTok | 20ドル／MTok | MTok当たり5ドル／8ドル | 0.20ドル／MTok | MTok当たり2ドル／10ドル |
-| Claude Sonnet 5.5 | 2ドル／MTok | 10ドル／MTok | MTok当たり2.50ドル／4ドル | 0.10ドル／MTok | MTok当たり1ドル／5ドル |
-| Claude Haiku 5.5（10万トークン以下のプロンプト） | 0.10ドル／MTok | 0.50ドル／MTok | MTok当たり0.125ドル／0.20ドル | 0.01ドル／MTok | MTok当たり0.05ドル／0.25ドル |
-| Claude Haiku 5.5（10万トークンを超えるプロンプト） | 0.50ドル／MTok | 2.50ドル／MTok | MTok当たり0.625ドル／1ドル | 0.05ドル／MTok | MTok当たり0.25ドル／1.25ドル |
+| Claude Fable 5.2 | $8 / MTok | $40 / MTok | $10 / $16 per MTok | $0.20 / MTok | $4 / $20 per MTok |
+| Claude Opus 5.5 | $4 / MTok | $20 / MTok | $5 / $8 per MTok | $0.20 / MTok | $2 / $10 per MTok |
+| Claude Sonnet 5.5 | $2 / MTok | $10 / MTok | $2.50 / $4 per MTok | $0.10 / MTok | $1 / $5 per MTok |
+| Claude Haiku 5.5（100Kトークン以下のプロンプト） | $0.10 / MTok | $0.50 / MTok | $0.125 / $0.20 per MTok | $0.01 / MTok | $0.05 / $0.25 per MTok |
+| Claude Haiku 5.5（100Kトークン超のプロンプト） | $0.50 / MTok | $2.50 / MTok | $0.625 / $1 per MTok | $0.05 / MTok | $0.25 / $1.25 per MTok |
 
-プロンプトキャッシュの料金は、入力基本料金に所定の倍率を掛けて算出する。書き込み料金は有効期間が5分の場合は1.25倍、1時間の場合は2倍である。読み出し料金は、Fable 5.2、Mythos 5.2、Fable 5.1、Mythos 5.1で0.025倍、Opus 5.5とSonnet 5.5で0.05倍、その他のモデルで0.1倍である。[5] Batch APIによる非同期リクエストでは、入力と出力のトークン料金がいずれも50%割引になる。[5] 高速モード（Fast mode）では、対応モデルで1秒当たりの出力トークン数が最大2.5倍になり、標準料金の2倍が適用される。MTok当たりの入力／出力料金は、Fable 5.2とMythos 5.2で16ドル／80ドル、Opus 5.5で8ドル／40ドル、Opus 5とOpus 4.8で10ドル／50ドルである。高速モードはBatch APIと併用できない。[5]
+プロンプトキャッシングでは基本入力料金に対して固定倍率が適用され、5分間キャッシュ書き込みは1.25倍、1時間キャッシュ書き込みは2倍となる。キャッシュ読み取り倍率はFable 5.2、Mythos 5.2、Fable 5.1、Mythos 5.1が0.025倍、Opus 5.5およびSonnet 5.5が0.05倍、その他のモデルが0.1倍である。[5] Batch APIは非同期リクエストに対して入力・出力トークンともに50%割引を提供する。[5] Fast modeは対応モデルで標準料金の2倍（Fable 5.2およびMythos 5.2は$16/$80 per MTok、Opus 5.5は$8/$40 per MTok、Opus 5およびOpus 4.8は$10/$50 per MTok）で毎秒最大2.5倍の出力トークン速度を提供するが、Batch APIとは併用できない。[5]
 
-Claude 4.6以降のモデルで`inference_geo: "us"`を指定して推論を米国内に限定すると、Anthropicの公式API、Claude Platform on AWS、Anthropicが管理するGoogle Cloudのデプロイメント、Microsoft FoundryのAzure US Data Zone Standardデプロイメントでは、すべてのトークン料金に1.1倍の倍率が適用される。[5] Anthropicの文書によれば、Claude 4.7以降のモデルとClaude Mythos Previewは新しいトークナイザーを使用しており、同じテキストでもClaude Sonnet 4.6以前のモデルと比べてトークン数が約30%多くなる。[5] 2026年11月23日時点で掲載されているその他のモデルのMTok当たりの入力／出力基本料金は、Claude Mythos 5.2が8ドル／40ドル、Fable 5.1、Fable 5、Mythos 5.1、Mythos 5が10ドル／50ドル、Opus 5からOpus 4.5までが5ドル／25ドル、Opus 4.1とOpus 4が15ドル／75ドル、Sonnet 5が2ドル／10ドル、Sonnet 4.6からSonnet 4までが3ドル／15ドル、Haiku 4.5が1ドル／5ドルである。[5]
+Claude 4.6以降のモデルで`inference_geo: "us"`パラメータにより米国限定推論を選択した場合、ファーストパーティAPI、Claude Platform on AWS、Anthropic管理のGoogle Cloudデプロイメント、およびMicrosoft FoundryのAzure US Data Zone Standardデプロイメントにおける全トークン料金区分に1.1倍の倍率が適用される。[5] Anthropicのドキュメントによると、Claude 4.7以降のモデル（およびClaude Mythos Preview）では新しいトークナイザーが採用されており、Claude Sonnet 4.6以前のモデルと比較して同じテキストで約30%多いトークンが生成される。[5] 2026-11-23時点で掲載されている追加モデルの100万トークンあたり基本入力・出力料金は、Claude Mythos 5.2が$8/$40、Fable 5.1・Fable 5・Mythos 5.1・Mythos 5が$10/$50、Opus 5からOpus 4.5までが$5/$25、Opus 4.1およびOpus 4が$15/$75、Sonnet 5が$2/$10、Sonnet 4.6からSonnet 4までが$3/$15、Haiku 4.5が$1/$5である。[5]
 
-2026年11月23日時点で、`claude.com/pricing`には、トークン料金とは別にClaude Platformの3機能の料金が掲載されている。Managed Agentsはセッションの実稼働1時間当たり0.08ドル（標準トークン料金は別途）、ウェブ検索は1,000件当たり10ドル（トークン利用料を除く）、サンドボックス内のPythonコード実行は組織当たり1日50時間まで無料で、以降はコンテナ1個につき1時間当たり0.05ドルである。[6]
+トークン料金に加え、`claude.com/pricing`には2026-11-23時点で3つのClaude Platform機能の個別料金が掲載されている。Managed Agentsはアクティブ実行1セッション時間あたり$0.08（標準トークン料金別）、Web searchは1,000検索あたり$10（トークン利用別）、サンドボックスPythonコード実行は1組織あたり1日50時間まで無料で超過分は1コンテナ1時間あたり$0.05である。[6]
 
-2026年11月23日時点で、Claude APIには組織単位の利用額上限に加え、1分当たりのリクエスト数（RPM）、入力トークン数（ITPM）、出力トークン数（OTPM）で計測するレート制限があり、上限を超えるとHTTP 429を返す。[12] 標準利用区分ごとの月間利用額の上限は、Startが500米ドル、Buildが1,000米ドル、Scaleが20万米ドルで、新規アカウントはEvaluation区分から始まる場合がある。既定のITPM制限では、キャッシュされていない`input_tokens`と`cache_creation_input_tokens`のみを計上し、`cache_read_input_tokens`は含めない。Managed Agentsのレート制限は、作成用エンドポイントが300 RPM、読み取り用エンドポイントが1,200 RPMである。[12] ファイアウォールの許可リストを設定するための情報として、Anthropicは2026年11月23日時点で、受信用の固定IP範囲に`160.79.104.0/23`、`153.61.224.0/22`、IPv6の`2607:6bc0::/48`を、MCPツール呼び出し、ウェブ検索、ウェブコンテンツの取得などの送信リクエストに使うIPv4範囲に`160.79.104.0/21`と`153.61.208.0/20`を記載している。[13]
+2026-11-23時点で、Claude APIは組織単位の利用上限および1分あたりのリクエスト数（RPM）、入力トークン数（ITPM）、出力トークン数（OTPM）で計測されるレート制限を適用しており、超過時にはHTTP 429レスポンスを返す。[12] 標準利用ティアごとの月間利用上限はStartが$500 USD、Buildが$1,000 USD、Scaleが$200,000 USDであり、新規アカウントはEvaluationティアから開始される場合がある。既定のITPM制限はキャッシュされていない`input_tokens`と`cache_creation_input_tokens`のみを集計し`cache_read_input_tokens`を除外する。またManaged Agentsは作成エンドポイントで300 RPM、読み取りエンドポイントで1,200 RPMの制限を課している。[12] 2026-11-23時点のファイアウォール許可リスト用として、Anthropicは固定インバウンドIP範囲に`160.79.104.0/23`、`153.61.224.0/22`およびIPv6の`2607:6bc0::/48`、MCPツール呼び出し・Web検索・Web取得などのアウトバウンド通信用IPv4範囲に`160.79.104.0/21`および`153.61.208.0/20`を公表している。[13]
 
-## Claudeの個人、チーム、企業、教育機関向けプラン
+## Claudeの個人、チーム、エンタープライズ、教育機関向けプラン
 
-Claudeは、個人、チーム、大規模組織、大学向けに提供されており、サブスクリプションプランは`claude.com/pricing`に掲載されている。[6] 2026年11月23日時点の料金ページには、個人向けの4プラン（Free、Pro、Max、Ultra）、StandardとPremiumの席種があるTeam、セルフサービスまたは営業担当者を通じて契約できるEnterprise、大学全体を対象とするEducationが掲載されている。[6]
+Claudeは`claude.com/pricing`で公開されているサブスクリプションプランを通じて、個人ユーザー、チーム、大企業、大学向けに提供されている。[6] 2026-11-23時点で、料金ページには4つの個人向けティア（Free、Pro、Max、Ultra）、StandardおよびPremiumシートを備えたTeamティア、セルフサービスおよび営業支援オプションがあるEnterpriseティア、大学全体向けのEducationプランが掲載されている。[6]
 
-| プラン | 掲載料金（米ドル） | 請求条件 | 記載されている利用枠と機能 |
+| プラン | 表示価格（USD） | 請求条件 | 文書化された利用枠と機能 |
 | --- | --- | --- | --- |
-| Free | 0ドル | 無料 | 5時間ごとおよび週ごとの利用上限、SonnetとHaikuのモデル、ウェブ・デスクトップ・iOS・Androidでのチャット、Artifacts、Design、Slides、Docs、ウェブ検索、コード実行、音声モード、Projectsは最大5件 |
-| Pro | 年払いで月額換算17ドル（200ドルを前払い）、月払いで月額20ドル | 月払いまたは年払い | 5時間ごとおよび週ごとの利用枠は基準の1倍。Opusの利用、利用クレジットによるFableの利用、Claude Code、Claude Science、Claude Data、SheetsとWhiteboards（ベータ版）、Research、タスクのスケジュール設定、Claude in Chrome、Microsoft 365とOutlookが追加される |
-| Max | 月額100ドル | 月払い | 5時間ごとおよび週ごとの利用枠はProの5倍、Fableは週の利用上限の50%まで、月額100ドル分のAPIクレジット、新機能の先行利用、混雑時の優先利用 |
-| Ultra | 月額200ドル | 月払い | 確認済みアカウントには5時間ごとの利用上限なし、週ごとの利用枠はProの10倍、Fableは週の利用上限の50%まで、月額200ドル分のAPIクレジット、新機能の先行利用、混雑時の優先利用 |
-| Team | Standardは年払いで1席当たり月額換算20ドル（月払いで25ドル）、Premiumは年払いで1席当たり月額換算100ドル（月払いで125ドル） | 月払いまたは年払い（2～150席） | 席種を組み合わせて契約可能。Premiumの利用枠はStandardの5倍で、Fableは週の利用上限の50%まで利用できる。Claude Cowork、Claude Tag、企業内検索、プロジェクト共有、SSO、ドメイン確認、一括請求、利用状況分析、月額最大500ドル分の共有APIクレジットが追加される |
-| Enterprise | 1席当たり月額20ドルの基本料金に加え、利用量に応じたAPI料金 | 年払い（最低20席） | 組織およびユーザーごとの利用額上限、ロールベースのアクセス制御、SCIM、監査ログ、Compliance API、データ保持期間のカスタマイズ、ドメインキャプチャ、ネットワークレベルのアクセス制御、IP許可リスト、HIPAA対応の提供形態、推論フック、Claude Security（ベータ版）が追加される |
+| Free | $0 | 無料 | 5時間および週次の利用制限あり、SonnetおよびHaikuモデル、Web・デスクトップ・iOS・Androidチャット、Artifacts、Design、Slides、Docs、Web検索、コード実行、Voice mode、最大5プロジェクト |
+| Pro | 年払い月額$17（一括$200）または月払い$20 | 月払いまたは年払い | 5時間・週次利用枠の基準値（1倍）、Opusアクセス、利用クレジット経由のFable、Claude Code、Claude Science、Claude Data、Sheets and Whiteboards（ベータ版）、Research、タスクスケジューリング、Claude in Chrome、Microsoft 365およびOutlookを追加 |
+| Max | 月額$100 | 月払い | Proの5倍の5時間・週次利用枠、週次上限の最大50%までFable利用可能、月額$100のAPIクレジット、新機能への早期アクセスおよび混雑時の優先アクセス |
+| Ultra | 月額$200 | 月払い | 認証済みアカウントで5時間制限なし、Proの10倍の週次利用枠、週次上限の最大50%までFable利用可能、月額$200のAPIクレジット、新機能への早期アクセスおよび混雑時の優先アクセス |
+| Team | Standard: 年払い1シート月額$20（月払い$25）、Premium: 年払い1シート月額$100（月払い$125） | 月払いまたは年払い（2～150シート） | シート種別の混在可能、PremiumはStandardの5倍の利用枠と週次上限の最大50%までのFableを提供、Claude Cowork、Claude Tag、Enterprise search、プロジェクト共有、SSO、ドメイン検証、一元請求、利用分析、最大月額$500の共有APIクレジットを追加 |
+| Enterprise | 基本1シート月額$20 + API料金での従量課金 | 年払い（最低20シート） | 組織・ユーザー別の利用上限、ロールベースアクセス制御、SCIM、監査ログ、Compliance API、カスタムデータ保持期間、ドメインキャプチャ、ネットワークレベルのアクセス制御、IP許可リスト、HIPAA対応プラン、推論フック、Claude Security（ベータ版）を追加 |
 
-Anthropicによると、個人向けプラン（Free、Pro、Max、Ultra）では、ユーザーはコンテンツがモデルの学習に使われることを拒否できる。TeamとEnterpriseでは、顧客のコンテンツは既定でモデルの学習対象から除外される。[6] すべてのプランで、モデルによっては最大100万トークンのコンテキストウィンドウを利用できる。利用上限は、選択したモデル、チャットの長さ、ファイルのサイズによって異なる。[6]
+個人プラン（Free、Pro、Max、Ultra）ではモデル学習への利用はオプトアウト方式とされている一方、TeamおよびEnterpriseプランでは顧客コンテンツは既定でモデル学習から除外される。[6] すべてのティアでモデルに応じた最大100万トークンのコンテキストウィンドウが記載されており、利用上限は選択モデル、チャットの長さ、ファイルサイズに依存する。[6]
 
-営業担当者を通じて契約するEnterpriseでは、セルフサービスのEnterpriseにない選択肢が提供される。AWS Marketplace経由の契約、コンサルティング、契約時に確約した利用額に応じた段階的な優遇、試用、所定の利用額に達した顧客へのカスタマーサクセス支援、支払期限を定めた請求書払いなどが含まれる。[6] Anthropicは大学向けに、学生、教員、職員を対象とする割引料金のEducationプランも提供している。このプランには学術研究・学習向けモードと専用のAPIクレジットが含まれ、料金は公開されていない。[6]
+営業支援付きのEnterpriseプランでは、セルフサービスEnterpriseにはないAWS Marketplace経由の提供、導入相談、コミット額に応じた段階的インセンティブ、トライアル、一定利用額以上でのカスタマーサクセス支援、掛け払い（ネット条件）請求書発行などのオプションが追加される。[6] Anthropicはまた、学生・教職員を対象とした割引料金の大学向けEducationプランを提供しており、学術研究・学習モードや専用APIクレジットが含まれる（価格は非公開）。[6]
 
-2026年11月12日発効のAnthropicの対応地域ポリシーに基づき、Claudeアプリ（Claude.ai、Claude Code、Cowork）、Claude API、クラウドプラットフォームおよび認定再販業者が提供するClaudeモデルは、一覧に記載された185の国・地域およびその属領・従属地域でのみ利用できる。[14] 一覧にない地域に実際に所在する個人や、法人設立地、本社所在地、過半数の所有権を持つ者の所在地、または支配権を持つ者の所在地が一覧にない地域にある組織による利用は、同ポリシーの対象外となる。[14]
+2026年11月12日発効のAnthropic対応地域ポリシー（Supported Regions Policy）に基づき、Claudeアプリケーション（Claude.ai、Claude Code、Cowork）、Claude API、およびクラウドプラットフォームや正規再販業者経由で提供されるClaudeモデルは、指定された185の国・地域およびその領土・属領でのみ利用可能である。[14] このポリシーは、非対象地域に物理的に所在する個人、および非対象地域で設立・本社所在・過半数所有または支配されている法人によるアクセスを除外している。[14]
 
-## Claude Code、Claude Cowork、クラウドプラットフォームでの提供
+## Claude Code、Claude Cowork、およびクラウドプラットフォーム提供状況
 
-Claude CodeはAnthropicのエージェント型コーディングツールで、2025年2月に研究プレビューとして初めて提供された。[1][8] AnthropicのForm S-1/A-3および公式GitHubリポジトリ（`anthropics/claude-code`）によると、Claude Codeはターミナルや統合開発環境（IDE）、またはGitHub上の`@claude`メンションを通じて動作する。継続利用できるローカル実行環境またはサンドボックス化されたクラウド実行環境で、自然言語による指示に従ってコードベースの調査、作業計画の作成、コードの作成・テスト・デバッグ、Gitワークフローの管理を行う。[1][8] AnthropicのForm S-1/A-3には、NASAの技術者が火星探査車パーサヴィアランスの走行指令を計画、作成するためにClaude Codeを使ったことが記載されている。[1]
+Claude Codeは2025年2月にリサーチプレビューとして初公開されたAnthropicのエージェント型コーディングツールである。[1][8] AnthropicのForm S-1/A-3および公式GitHubリポジトリ（`anthropics/claude-code`）によると、Claude Codeはターミナル、IDE、またはGitHub上の`@claude`メンション経由で動作し、永続的なローカル環境またはサンドボックス化されたクラウド実行環境において、自然言語コマンドでコードベースの調査、コードの設計・記述・テスト・デバッグ、Gitワークフロー管理を行う。[1][8] AnthropicのForm S-1/A-3では、NASAのエンジニアが火星探査車Perseveranceのナビゲーションコマンドの計画・作成にClaude Codeを使用したことが記載されている。[1]
 
-2026年11月23日時点で、GitHubの公開リポジトリ`anthropics/claude-code`は15万6,800件のスター、2万5,100件のフォーク、1,110件のコミットを記録していた。[8] 同日時点のリポジトリのREADMEには、macOSおよびLinux向けにシェルスクリプト（`curl -fsSL https://claude.ai/install.sh | bash`）とHomebrew cask（`brew install --cask claude-code`）、Windows向けにPowerShellスクリプト（`irm https://claude.ai/install.ps1 | iex`）とWinGet（`winget install Anthropic.ClaudeCode`）がインストール方法として掲載されている。npm（`@anthropic-ai/claude-code`）によるインストールは非推奨とされている。[8] Anthropicはこのエージェント型の仕組みをデスクトップ上の知識業務にも広げ、2026年1月にClaude Coworkを研究プレビューとして公開した。利用者のデスクトップ上でファイルの読み取り、アプリの操作、複数の手順を要する作業の実行を行うもので、Anthropicは同年9月にClaude.aiとの統合を開始した。[1]
+2026-11-23時点で、GitHub上の公開リポジトリ`anthropics/claude-code`は156.8kスター、25.1kフォーク、1,110コミットを記録している。[8] 2026-11-23時点のリポジトリREADMEに記載されたインストール方法には、macOSおよびLinux向けのシェルスクリプト（`curl -fsSL https://claude.ai/install.sh | bash`）およびHomebrew Cask（`brew install --cask claude-code`）、Windows向けのPowerShellスクリプト（`irm https://claude.ai/install.ps1 | iex`）およびWinGet（`winget install Anthropic.ClaudeCode`）があり、npm（`@anthropic-ai/claude-code`）経由のインストールは非推奨とされている。[8] このエージェント型アーキテクチャをデスクトップ上の知識労働へ拡張する形で、Anthropicは2026年1月にファイルの読み取りやアプリ操作、複数ステップのワークフロー実行を行うClaude Coworkをリサーチプレビューとして公開し、2026年9月にはClaude CoworkとClaude.aiの統合を開始した。[1]
 
-Claudeモデルは、Anthropicの公式APIに加え、主要なクラウドプラットフォームを通じて提供されている。[4][5] Amazon Web Servicesでは、Amazon BedrockとClaude Platform on AWSを通じて利用できる。Amazon BedrockにはClaude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5などの現行モデルが掲載されており、最大8時間動作する自律型エージェント向けのAmazon Bedrock AgentCoreと連携できる。[4][5][9] Google Cloudでは、Gemini Enterprise Agent PlatformのModel Gardenを通じて、Googleが管理する構成とAnthropicが管理する構成の両方でClaudeモデルが提供されている。2026年11月23日時点の対象は、Fable 5から5.2、Opus 4.5から5.5、Sonnet 4.5から5.5、Haiku 4.5と5.5である。[4][5][10] Claudeモデルは、Microsoft Foundryを通じてAzureでも利用できる。[4][5]
+AnthropicのファーストパーティAPI以外にも、Claudeモデルは主要クラウドプラットフォームを通じて提供されている。[4][5] Amazon Web Servicesでは、Amazon Bedrock（Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5などの現行リリースを掲載し、最大8時間稼働する自律エージェント向けのAmazon Bedrock AgentCoreと統合）およびClaude Platform on AWSを通じて利用できる。[4][5][9] Google Cloudでは、Gemini Enterprise Agent Platform上のModel GardenでGoogle管理およびAnthropic管理の両デプロイメントとして提供されており、2026-11-23時点でFable 5～5.2、Opus 4.5～5.5、Sonnet 4.5～5.5、Haiku 4.5および5.5をカバーしている。[4][5][10] また、AzureではMicrosoft Foundryを通じてClaudeモデルが提供されている。[4][5]
 
-2026年11月23日時点で、クラウドの請求方式は提供経路によって異なる。[5] パートナーが運営するプラットフォーム（Amazon BedrockおよびGoogle CloudでGoogleが管理するClaudeモデル）では、クラウド事業者が顧客に直接請求する。Claude 4.5以降のモデルでは、リージョンまたはマルチリージョンのエンドポイントの料金が、グローバルエンドポイントより10%高い。[5] Anthropicが運営し、マーケットプレイスを通じて提供するプラットフォーム（AWS Marketplace経由のClaude Platform on AWSと、Azure Marketplace経由のClaude in Microsoft Foundry）では、Anthropicが標準料金に基づいてトークン利用額を米ドルで算定し、1単位当たり0.01米ドルでClaude Consumption Units（CCU）に換算する。CCUは1時間ごとに報告され、料金は月ごとに後払いで請求される。[5]
+2026-11-23時点で、クラウド課金モデルはチャネルによって異なる。[5] パートナー運営プラットフォーム（Amazon BedrockおよびGoogle CloudのGoogle管理Claude Models）ではクラウド事業者が顧客へ直接請求し、Claude 4.5以降のモデルではリージョンまたはマルチリージョンエンドポイントにグローバルエンドポイント比10%の割増料金が適用される。[5] Anthropic運営のマーケットプレイスプラットフォーム（AWS Marketplace経由のClaude Platform on AWSおよびAzure Marketplace経由のMicrosoft Foundry内Claude）では、Anthropicが標準料金でトークン利用量を米ドル換算し、1 CCUあたり$0.01 USDでClaude Consumption Units（CCU）に変換して毎時報告し、月次後払いで請求する。[5]
 
-## Constitutional AI、MCP、サイバー安全対策
+Anthropicはまた、Claude 5世代モデル向けのエージェントハーネス（モデルの周囲でツール、プロンプト、レビュー手順を提供するソフトウェア層）に関するエンジニアリング指針も公開している。[19][20] 2026年7月24日のエンジニアリング記事では、Claude Opus 5やClaude Fable 5などのモデル向けにClaude Codeのシステムプロンプトを80%以上削減しても社内コーディング評価で測定可能な性能低下は見られず、固定ルールからコンテキストに基づく判断およびスキルによる段階的開示へ移行したと報告した。[19][20] 2026年12月8日のプレイブックでは、Claude Opus 5.5を用いた44チケットの模擬サポートデスクベンチマークでハーネスのアンチパターンを検証した。すべてのツール呼び出しを確認するレビューモデルを追加すると精度向上なしでチケットあたり平均コストが約89%上昇し、返金やエスカレーション後の再照会を指示する確認手順を追加すると精度向上なしでコストが約23%上昇し、専門サブエージェントへの委任を義務化するとコストが約55%上昇した。また、6,000トークンの過小なシフト予算ではシフト後半チケットの解決率が41%（90件中37件）にとどまったのに対し、40,000トークン予算では100%（90件中90件）であった。[19] Anthropicはこれらの数値が自社ベンチマーク条件に固有であると注記し、プロンプトやハーネスを検査するための`/doctor prompt-audit`、`/claude-api prompt-audit`、`/claude-api harness-audit`コマンドを導入した。[19]
 
-ClaudeモデルのアラインメントにはConstitutional AIが用いられている。この学習手法は、AnthropicのYuntao Baiと50人の共著者が2022年12月15日にarXivで公開した論文「Constitutional AI: Harmlessness from AI Feedback」で説明されている。[2][9] この手法では、規則や原則を明文化することで人間による監督を組み込み、学習を2段階で行う。[2] 教師あり学習の段階では、初期モデルが出力を生成し、明文化された原則に照らして自らの出力を批評、修正し、修正後の応答を使って微調整される。[2] AIのフィードバックによる強化学習（Reinforcement Learning from AI Feedback、RLAIF）の段階では、AIモデルがサンプリングされた応答を2つずつ比較評価して選好データセットを作る。そのデータで選好モデルを学習し、強化学習では選好モデルの出力を報酬信号として用いる。[2] どちらの段階でも思考の連鎖（chain-of-thought）を用いることができ、アシスタントが有害な質問に応答する際に、その要求に異議を示す理由を説明できる。[2]
+## Constitutional AI、MCP、およびサイバー安全対策
 
-2026年11月17日に提出されたAnthropicのForm S-1/A-3では、Constitutional AIを、Claudeの「憲法」と呼ばれる一連の明文化された原則に照らしてモデルを学習させる手法と定義している。その原則は、幅広い状況で安全であること、幅広い状況で倫理的であること、Anthropicのガイドラインに従うこと、実際に役立つことの4項目を重視している。[1] この過程を通じて、モデルは監査可能な形で明文化された原則に照らし、自らの応答を評価、批評、修正する。[1]
+Claudeモデルは、AnthropicのYuntao Baiら51名の共著者による2022年12月15日のarXiv論文「Constitutional AI: Harmlessness from AI Feedback」で記述された訓練手法Constitutional AIを用いてアライメントされている。[2][9] この手法では、明文化された規則・原則のリストによって人間の監督が与えられ、訓練は2段階で行われる。[2] 教師あり学習段階では、初期モデルが出力を生成し、明文化された原則に照らして自身の出力を批評・修正し、修正後の応答でファインチューニングされる。[2] AIフィードバックからの強化学習（RLAIF）と呼ばれる強化学習段階では、AIモデルがサンプリングされた応答ペアを評価して選好データセットを作成し、そのデータセットで選好モデルを訓練した上で、その選好モデルを報酬信号として強化学習を行う。[2] 両段階では思考連鎖（chain-of-thought）推論を用いることができ、有害な問い合わせに対してアシスタントが拒否理由を説明できるようにする。[2]
 
-Claudeは、[Model Context Protocol](https://mimirwiki.com/ja/wiki/model-context-protocol)（MCP）を通じて外部ツールやデータシステムにも接続する。MCPはAnthropicのDavid Soria ParraとJustin Spahr-Summersが開発したオープン標準で、2024年11月25日にオープンソースとして公開された。[11] MCPは、データソースがMCPサーバー経由でアクセスを提供し、AIアプリケーションがMCPクライアントとして双方向の接続を維持するクライアント・サーバー構成を定義する。[11] 公開時にAnthropicは、MCPの仕様とSDKを公開し、Claude.aiの全プランのClaude DesktopアプリにローカルMCPサーバーへの対応を追加した。また、Google Drive、Slack、GitHub、Git、Postgres、Puppeteerなどのシステム向けに、すぐに使えるMCPサーバーをオープンソースとして公開した。[11] Anthropicは公開時の発表で、MCPを組み込んだ初期導入企業としてBlockとApolloを、同プロトコルに取り組む開発者向けツール企業としてZed、Replit、Codeium、Sourcegraphを挙げた。[11]
+2026年11月17日に提出されたAnthropicのForm S-1/A-3では、Constitutional AIは「広く安全であること」「広く倫理的であること」「Anthropicのガイドラインに準拠すること」「真に有用であること」という4つの優先順位に基づいて構成されたClaudeの憲法（constitution）と呼ばれる明文化された原則集に沿ってモデルを訓練する手法と定義されている。[1] このプロセスを通じて、モデルは監査可能な明文化された原則に照らして自身の応答を評価、批評、修正する。[1]
 
-2026年12月8日、Anthropicは利用ポリシー（Acceptable Use Policy）を更新し、サイバー安全対策を拡充した。広く使われている暗号を破る新規または改良された手法の開発や、その安全性の根拠となる数学的問題の解決にClaudeを使うことを禁止するためである。[15][16] この対策はClaude Opus 5.5、Fable 5.2、Mythos 5.2で、Cyber Verification Programの参加者を含むすべての顧客に適用された。Anthropicは、影響を受けるOpusのセッションは0.006%未満と推定している。[15] この更新に先立ち、同年12月2日には米国のONCD、NSA、CISAが最先端モデルの暗号に関する能力について共同声明を出し、12月5日にはAnthropicとOpenAIが共同声明で、未公開モデルのテスト中に発見した数学的な弱点を公表した。これらの弱点はNISTの耐量子計算機暗号標準には影響しない。[17][18] Anthropicによれば、この制御は標準的な暗号化の実装や暗号コードのバグ修正を阻止することを目的としていないが、対象領域と重なる数論や計算量の研究の一部では誤検知が生じる可能性がある。[15]
+Claudeはまた、AnthropicのDavid Soria ParraおよびJustin Spahr-Summersが開発し、2024年11月25日にオープンソース化したオープン標準[Model Context Protocol](https://mimirwiki.com/ja/wiki/model-context-protocol)（MCP）を通じて外部ツールやデータシステムに接続する。[11] MCPは、データソースがMCPサーバーを通じてアクセスを公開し、AIアプリケーションがMCPクライアントとして双方向接続を維持するクライアント・サーバーアーキテクチャを定義している。[11] 公開時にAnthropicはMCP仕様とSDKをリリースし、すべてのClaude.aiプランのClaude DesktopアプリケーションにローカルMCPサーバーサポートを追加するとともに、Google Drive、Slack、GitHub、Git、Postgres、Puppeteerなどのシステム向けオープンソース既製MCPサーバーを公開した。[11] 発表記事では、MCPを早期導入した企業としてBlockとApollo、プロトコル連携に取り組む開発ツール企業としてZed、Replit、Codeium、Sourcegraphが挙げられた。[11]
+
+2026年12月8日、Anthropicは利用規約（Acceptable Use Policy）を改定し、広く使用されている暗号を破る新規または改良手法の開発や、その安全性の基盤となる数学的問題の解法開発にClaudeを使用することを禁止する拡張サイバー安全対策を展開した。[15][16] この安全対策はCyber Verification Program参加者を含むすべての顧客向けにClaude Opus 5.5、Fable 5.2、Mythos 5.2で有効化され、AnthropicはOpusセッションへの影響を0.006%未満と推定している。[15] この更新は、フロンティアモデルの暗号能力に関するONCD、NSA、CISAによる2026年12月2日の米国政府共同声明、および未公開モデルのテスト中に発見された数学的弱点（NIST耐量子標準には影響しない）を開示した2026年12月5日のAnthropic・OpenAI共同声明を受けたものである。[17][18] Anthropicは、この制御が標準的な暗号実装や暗号コードのバグ修正を遮断する意図はないとしつつ、重複する数論や計算複雑性の研究では誤検知が生じる可能性があると述べている。[15] 2026年12月9日のBBC Newsの独自報道では、進展する暗号能力に合わせて安全対策を維持することについてAnthropicチーフアーキテクトのSam McCandlishのコメントが引用された。[21]
 
 ## よくある質問
 
-### 2026年11月23日時点でのClaudeの最新モデルは何か？
+### 2026-11-23時点の最新のClaudeモデルは何ですか？
 
-2026年11月23日時点で、Claude Platformの公式ドキュメントには、現行モデルとしてClaude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5の4種類が掲載されている。いずれもコンテキストウィンドウは100万トークン、最大出力は12万8,000トークンで、適応型思考、画像認識、ツール利用に対応する。知識のカットオフは2026年6月である。 [4]
+2026-11-23時点で、Claude Platform Docsには現行ラインナップとしてClaude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5の4モデルが掲載されています。4モデルすべてが100万トークンのコンテキストウィンドウ、最大128,000出力トークン、アダプティブシンキング、ビジョン、ツール利用、および2026年6月の知識基準日を備えています。 [4]
 
-### Claudeのサブスクリプション料金はいくらか？
+### Claudeのサブスクリプションプランの料金はいくらですか？
 
-2026年11月23日時点で、個人向けにはFree（0ドル）、Pro（年払いで200ドルを前払いし、月額換算17ドル。月払いでは20ドル）、Max（月額100ドル）、Ultra（月額200ドル）の4プランがある。2～150席のTeamでは、Standardが年払いで1席当たり月額換算20ドル（月払いでは25ドル）、Premiumが年払いで1席当たり月額換算100ドル（月払いでは125ドル）である。Enterpriseは最低20席の年払い契約で、基本料金は1席当たり月額20ドルからとなり、利用量に応じてAPI料金が加算される。 [6]
+2026-11-23時点で、Claudeは4つの個人向けプランを提供しています。Free（$0）、Pro（年払い$200一括で月額$17、または月払い$20）、Max（月額$100）、Ultra（月額$200）です。2～150シート向けのTeamプランは、Standardシートが年払いで1シート月額$20（月払い$25）、Premiumシートが年払いで1シート月額$100（月払い$125）です。Enterpriseは最低20シートの年払いで1シート月額$20から始まり、API料金に基づく従量課金が加算されます。 [6]
 
-### Claude APIのトークン料金はいくらか？
+### Claude APIのトークン料金はいくらですか？
 
-2026年11月23日時点の入力／出力それぞれ100万トークン当たりの基本料金は、Claude Fable 5.2が8ドル／40ドル、Claude Opus 5.5が4ドル／20ドル、Claude Sonnet 5.5が2ドル／10ドルである。Claude Haiku 5.5は、プロンプトが10万トークン以下の場合は入力0.10ドル、出力0.50ドル、10万トークンを超える場合は入力0.50ドル、出力2.50ドルで、いずれも100万トークン当たりの料金である。Batch APIでは入力と出力のトークン料金が50%割引になる。 [5]
+2026-11-23時点で、Claude APIの100万入力・出力トークンあたりの基本料金は、Claude Fable 5.2が$8および$40、Claude Opus 5.5が$4および$20、Claude Sonnet 5.5が$2および$10です。Claude Haiku 5.5は、100,000トークン以下のプロンプトで入力$0.10・出力$0.50、100,000トークン超のプロンプトで入力$0.50・出力$2.50です。Batch APIでは入力・出力トークン料金の両方に50%割引が適用されます。 [5]
 
-### Claude Codeとは何か。どのプランに含まれるか？
+### Claude Codeとは何ですか？どのプランに含まれていますか？
 
-Claude Codeは、Anthropicが2025年2月に研究プレビューとして公開したエージェント型コーディングツールである。ターミナルや統合開発環境（IDE）、またはGitHub上の@claudeメンションを通じて動作し、作業計画の作成、コードの作成・テスト・デバッグ、Gitワークフローの管理を行う。2026年11月23日時点で、Pro、Max、Ultra、Team、Enterpriseに含まれ、Freeには含まれない。 [1][6][8]
+Claude Codeは2025年2月にリサーチプレビューとして公開されたAnthropicのエージェント型コーディングツールであり、ターミナル、IDE、またはGitHub上の@claudeメンションを通じてコードの設計、記述、テスト、デバッグやGitワークフロー管理を行います。2026-11-23時点で、Claude CodeはPro、Max、Ultra、Team、Enterpriseの各プランに含まれており、Freeプランには含まれていません。 [1][6][8]
 
-### Claudeモデルを利用できるクラウドプラットフォームはどれか？
+### Claudeモデルを提供しているクラウドプラットフォームはどこですか？
 
-2026年11月23日時点で、Amazon Web ServicesではAmazon BedrockとClaude Platform on AWS、Google CloudではGemini Enterprise Agent PlatformのModel Garden、AzureではMicrosoft Foundryを通じてClaudeモデルを利用できる。Google CloudにはGoogle管理とAnthropic管理の構成がある。Amazon BedrockとGoogle管理のGoogle Cloud環境では、Claude 4.5以降のモデルについて、リージョンまたはマルチリージョンのエンドポイントの料金がグローバルエンドポイントより10%高い。 [4][5][9][10]
+2026-11-23時点で、ClaudeモデルはAmazon Web ServicesではAmazon BedrockおよびClaude Platform on AWS、Google CloudではGemini Enterprise Agent Platform上のModel Garden（Google管理およびAnthropic管理デプロイメント）、AzureではMicrosoft Foundryを通じて利用できます。Amazon BedrockおよびGoogle管理のGoogle Cloudデプロイメントでは、Claude 4.5以降のモデルにおいてリージョンまたはマルチリージョンエンドポイントにグローバルエンドポイント比で10%の割増料金が適用されます。 [4][5][9][10]
 
-### Constitutional AIとModel Context ProtocolはClaudeにどう関係するか？
+### Constitutional AIとModel Context ProtocolはClaudeとどのように関係していますか？
 
-Anthropicの研究者が2022年12月に発表したConstitutional AIは、明文化された原則に照らして自らの出力を評価、批評、修正するようClaudeモデルを学習させる手法であり、教師あり学習とAIのフィードバックによる強化学習（RLAIF）を用いる。Anthropicが2024年11月25日にオープンソースとして公開したModel Context Protocol（MCP）は、Claude Desktopを含むClaudeアプリを外部のデータソースやツールにつなぐ、クライアント・サーバー方式のオープン標準である。 [1][2][11]
+2022年12月にAnthropicの研究者らが発表したConstitutional AIは、教師あり学習とAIフィードバックからの強化学習（RLAIF）を通じて、明文化された原則に基づきClaudeモデルが自身の出力を評価・批評・修正するよう訓練する手法です。2024年11月25日にAnthropicがオープンソース化したModel Context Protocol（MCP）は、Claude Desktopを含むClaudeアプリケーションを外部データソースやツールに接続するオープンなクライアント・サーバー標準です。 [1][2][11]
 
-### 2026年12月にClaudeへ導入された暗号解読に関する安全対策とは何か？
+### 2026年12月のClaudeの暗号解析安全対策とは何ですか？
 
-2026年12月8日、Anthropicは利用ポリシーを更新し、Claude Opus 5.5、Fable 5.2、Mythos 5.2にサイバー安全対策を適用した。これにより、広く使われている暗号を破る新規または改良された手法の開発にClaudeを使うことが禁止された。標準的な暗号化の実装やバグ修正は引き続き認められている。 [15][16]
+2026年12月8日、Anthropicは利用規約を更新し、広く使用されている暗号を破る新規または改良された手法の開発にClaudeを使用することを禁止するサイバー安全対策をClaude Opus 5.5、Fable 5.2、Mythos 5.2に導入しました。標準的な暗号実装やバグ修正は引き続き許可されています。 [15][16]
 
 ## 引用できる文
 
-- Anthropic, PBCは2023年3月14日、チャット画面と開発者向けAPIを通じてClaudeとClaude Instantを一般公開した。 [3]
-- 2026年11月23日時点のClaudeの最新モデルは、Claude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5である。いずれもコンテキストウィンドウは100万トークン、最大出力は12万8,000トークンである。 [4]
-- 2026年11月23日時点のClaude APIの標準料金は、入力／出力それぞれ100万トークン当たり、Fable 5.2が8ドル／40ドル、Opus 5.5が4ドル／20ドル、Sonnet 5.5が2ドル／10ドル、10万トークン以下のプロンプトに対するHaiku 5.5が0.10ドル／0.50ドルである。 [5]
-- 2026年11月23日時点のClaudeの個人向け料金は、Freeが0ドル、Proが年払いで月額換算17ドル（月払いでは月額20ドル）、Maxが月額100ドル、Ultraが月額200ドルである。 [6]
-- Anthropicは、2025年2月にClaude Codeを、2026年1月にClaude Coworkを、それぞれ研究プレビューとして公開した。 [1]
-- 2026年11月23日時点で、ClaudeモデルはAmazon Bedrock、Claude Platform on AWS、Google Cloud、Microsoft Foundryで利用できる。 [4][5][9][10]
-- Anthropicの研究者は、教師あり学習による自己修正とAIのフィードバックによる強化学習（RLAIF）を説明したConstitutional AIの論文を、2022年12月15日にarXivへ投稿した。 [2]
-- Anthropicは2024年11月25日、Model Context Protocol（MCP）の仕様、SDK、Claude Desktopのローカルサーバー対応をオープンソースとして公開した。 [11]
-- 2026年12月8日、Anthropicは利用ポリシーを更新し、広く使われている暗号を破る新たな手法の開発を阻止するため、Claude Opus 5.5、Fable 5.2、Mythos 5.2に暗号解読に関する安全対策を導入した。影響を受けるOpusのセッションは0.006%未満と推定されている。 [15][16]
+- Anthropic, PBCは2023年3月14日、チャットインターフェースおよび開発者向けAPIを通じてClaudeおよびClaude Instantを一般公開した。 [3]
+- 2026-11-23時点で、最新のClaudeモデルラインナップはClaude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5で構成されており、いずれも100万トークンのコンテキストウィンドウと最大128,000出力トークンを備えている。 [4]
+- 2026-11-23時点で、標準Claude APIの100万入力・出力トークンあたりの料金は、Fable 5.2が$8および$40、Opus 5.5が$4および$20、Sonnet 5.5が$2および$10、Haiku 5.5（100,000トークン以下のプロンプト）が$0.10および$0.50である。 [5]
+- 2026-11-23時点で、Claudeの個人向けサブスクリプションプランはFreeが$0、Proが年払いで月額$17（月払い$20）、Maxが月額$100、Ultraが月額$200である。 [6]
+- Anthropicは2025年2月にClaude Codeを、2026年1月にClaude Coworkをそれぞれリサーチプレビューとして公開した。 [1]
+- 2026-11-23時点で、ClaudeモデルはAmazon Bedrock、Claude Platform on AWS、Google Cloud、Microsoft Foundryで利用可能である。 [4][5][9][10]
+- Anthropicの研究者らは2022年12月15日、教師あり自己修正およびAIフィードバックからの強化学習（RLAIF）を記述したConstitutional AIの論文をarXivに投稿した。 [2]
+- Anthropicは2024年11月25日、Model Context Protocol（MCP）の仕様、SDK、およびローカルClaude Desktopサーバーサポートをオープンソース化した。 [11]
+- 2026年12月8日、Anthropicは利用規約を更新し、広く使用されている暗号を破る新規手法を遮断するため、Claude Opus 5.5、Fable 5.2、Mythos 5.2に暗号解析安全対策を展開した。Opusセッションへの影響は0.006%未満と推定されている。 [15][16]
+- 2026年12月8日、AnthropicはClaude Opus 5.5を用いた44チケットの模擬サポートデスクベンチマークにおいて、すべてのツール呼び出しをレビューすると精度を向上させることなくチケットあたりの平均コストが約89%増加したと報告した。 [19]
 
 ## 年表
 
-- 2022-12-15: AnthropicのYuntao Baiと50人の共著者が、論文「Constitutional AI: Harmlessness from AI Feedback」をarXivに投稿。 [2]
-- 2023-03-14: Anthropicが、初期パートナーとの非公開アルファテストを経て、チャット画面と開発者向けAPIを通じてClaudeとClaude Instantを一般公開。 [3]
-- 2024-11-25: AnthropicがModel Context Protocol（MCP）をオープンソース化し、仕様、SDK、構築済みサーバー、Claude DesktopでのローカルMCP対応を公開。 [11]
-- 2025-02: AnthropicがコーディングエージェントのClaude Codeを研究プレビューとして公開。 [1]
-- 2026-01: Anthropicがデスクトップ上で複数の手順を要する作業を行うClaude Coworkを研究プレビューとして公開。 [1]
-- 2026-09: AnthropicがClaude CoworkとClaude.aiを単一のアプリに統合する作業を開始。 [1]
-- 2026-11-17: Anthropic, PBCがForm S-1による登録届出書の第3号修正書を米国証券取引委員会に提出。 [1]
-- 2026-12-05: 12月2日の米国政府による注意喚起を受け、AnthropicとOpenAIが共同声明を発表し、未公開モデルのテスト中に見つかった、広く使われている暗号の数学的な弱点を公表。 [17][18]
-- 2026-12-08: Anthropicが利用ポリシーを更新し、全顧客を対象にClaude Opus 5.5、Fable 5.2、Mythos 5.2へ暗号解読に関するサイバー安全対策を導入。 [15][16]
+- 2022-12-15: AnthropicのYuntao Baiら51名の共著者が論文「Constitutional AI: Harmlessness from AI Feedback」をarXivに投稿。 [2]
+- 2023-03-14: 初期パートナーとのクローズドアルファを経て、Anthropicがチャットインターフェースおよび開発者向けAPIを通じてClaudeおよびClaude Instantを一般公開。 [3]
+- 2024-11-25: AnthropicがModel Context Protocol（MCP）をオープンソース化し、仕様、SDK、既製サーバー、およびClaude DesktopでのローカルMCPサポートを公開。 [11]
+- 2025-02: AnthropicがコーディングエージェントClaude Codeをリサーチプレビューとして公開。 [1]
+- 2026-01: Anthropicが複数ステップのデスクトップワークフロー向けClaude Coworkをリサーチプレビューとして公開。 [1]
+- 2026-09: AnthropicがClaude CoworkとClaude.aiを単一アプリケーションへ統合する作業を開始。 [1]
+- 2026-11-17: Anthropic, PBCが米国証券取引委員会（SEC）へForm S-1登録届出書の修正第3号を提出。 [1]
+- 2026-12-05: 12月2日の米国政府勧告を受け、AnthropicとOpenAIが未公開モデルのテスト中に広く使われている暗号の数学的弱点を発見したことを開示する共同声明を発表。 [17][18]
+- 2026-12-08: Anthropicが利用規約を更新し、全顧客向けにClaude Opus 5.5、Fable 5.2、Mythos 5.2へ暗号解析サイバー安全対策を展開。 [15][16]
+- 2026-12-08: Anthropicが模擬サポートデスクベンチマークですべてのツール呼び出しをレビューすると精度向上なしでチケットあたりコストが約89%上昇することを示すエージェントハーネス評価指針を公開し、harness-auditおよびprompt-auditコマンドをリリース。 [19]
 
 ## 出典
 
@@ -218,10 +222,13 @@ Anthropicの研究者が2022年12月に発表したConstitutional AIは、明文
 16. Anthropic Usage Policy. Anthropic. 公開 2026-12-08. https://www.anthropic.com/legal/aup (閲覧 2026-12-09; tier 3: official site)
 17. Joint statement from Anthropic and OpenAI on recent advances in cryptography. Anthropic. 公開 2026-12-05. https://www.anthropic.com/news/joint-statement-cryptography (閲覧 2026-12-09; tier 3: official site)
 18. Joint Statement on Recent Advances in Cryptographic Capabilities and Importance of Coordination Across Industries. White House ONCD, NSA, and CISA. 公開 2026-12-02. https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf (閲覧 2026-12-09; tier 1: government or public registry)
+19. Unhobbling agent harnesses / claude.dev Blog. Anthropic (claude.dev Blog). 公開 2026-12-08. https://claude.dev/blog/unhobbling-agent-harnesses/ (閲覧 2026-12-10; tier 3: official site)
+20. The new rules of context engineering for Claude 5 generation models / claude.dev Blog. Anthropic (claude.dev Blog). 公開 2026-07-24. https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/ (閲覧 2026-12-10; tier 3: official site)
+21. Anthropic tries to block Claude AI from being used to crack security systems - BBC News. BBC News. 公開 2026-12-09. https://www.bbc.co.uk/news/articles/cmg46px4gee7o (閲覧 2026-12-10; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "Claude." 版 0fd71b44, 2026-12-09. https://mimirwiki.com/ja/wiki/claude
+Mimirwiki. "Claude." 版 ebecb782, 2026-12-10. https://mimirwiki.com/ja/wiki/claude
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/claude](https://mimirwiki.com/ja/wiki/claude)

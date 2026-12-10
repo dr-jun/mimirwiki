@@ -1,13 +1,13 @@
 ---
 title: "ChatGPT"
-subtitle: "OpenAI 开发的用于聊天、办公任务、网页搜索与软件开发的对话式 AI 应用"
+subtitle: "由OpenAI开发的对话式人工智能应用，涵盖聊天、办公任务、网页搜索与软件开发"
 canonical_url: https://mimirwiki.com/zh/wiki/chatgpt
 language: zh
 page_class: entity
-revision_sha256: 83c7452e448095574efe8c00a15010cf27fb45fb00f1adb0705b9f80be3431b6
-date_modified: 2026-11-28
+revision_sha256: 8a5720feba166073e74140e8cfae28e37bf968f5624208b63690e831a00cf80a
+date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 22
 alternates:
   md: https://mimirwiki.com/zh/wiki/chatgpt.md
   txt: https://mimirwiki.com/zh/wiki/chatgpt.txt
@@ -31,87 +31,87 @@ translations:
 
 # ChatGPT
 
-> ChatGPT 是由 OpenAI 开发并于 2022 年 11 月 30 日推出的对话式 AI 应用。截至 2026-11-23，它在网页端、桌面端和移动端客户端中整合了聊天、网页搜索、用于文档与电子表格处理的 ChatGPT Work 以及 Codex 编程代理。OpenAI 提供 Free、Go、Plus、三档 Pro、Business、Enterprise 和 Edu 订阅方案。
+> ChatGPT是由OpenAI开发并于2022年11月30日发布的对话式人工智能应用。它在网页端、桌面端和移动端整合了聊天、网页搜索、面向文档与电子表格任务的ChatGPT Work以及编程智能体Codex，并提供Free、Go、Plus、三档Pro、Business、Enterprise和Edu方案。2026年12月9日，OpenAI宣布与Moonshot合作，在个人版ChatGPT的Chat模式中推出更早期的暴力预防干预措施。
 
-ChatGPT 是由 OpenAI 开发的对话式人工智能软件应用，提供文本对话、网页搜索、语音交互、图像生成、通过 ChatGPT Work 实现的文档创作以及通过 Codex 提供的编程辅助功能。OpenAI 于 2022 年 11 月 30 日推出 ChatGPT，最初是构建在 GPT-3.5 系列模型上的免费研究预览版，该模型在 Azure AI 超级计算基础设施上通过人类反馈强化学习（Reinforcement Learning from Human Feedback，RLHF）训练而成。截至 2026-11-23，ChatGPT 在网页端、macOS、Windows、iOS 和 Android 上提供服务，覆盖个人 Free、Go、Plus 与三档 Pro 订阅方案，以及面向组织的 Business、Enterprise 和 Edu 方案。OpenAI 声明，根据其商业条款和企业隐私政策，ChatGPT Business 中的客户工作区数据不用于模型训练。
+ChatGPT是由OpenAI开发的对话式人工智能应用，于2022年11月30日作为基于RLHF训练的免费研究预览版发布。它通过个人和组织订阅方案，在网页端、桌面端和移动端整合提供文本对话、网页搜索、语音、图像生成、ChatGPT Work以及Codex功能。
 
 **别名:** ChatGPT Work, ChatGPT Search, ChatGPT Business, ChatGPT Enterprise
 
 ## 关键事实
 
-- **开发商:** OpenAI [2]
+- **开发者:** OpenAI [2]
 - **首次发布:** 2022-11-30 [2]
-- **Pro 按月档位:** Pro 100（100 美元/月）、Pro 200（200 美元/月）、Pro 500（500 美元/月） (截至 2026-11-23) [6]
-- **Business Standard 席位:** 按年计费每用户每月 20 美元，按月计费每用户每月 25 美元 (截至 2026-11-23) [7]
-- **Business 数据训练政策:** OpenAI 不使用 ChatGPT Business 工作区数据训练模型 (截至 2026-11-23) [7]
+- **Pro月度档位:** Pro 100（100美元/月）、Pro 200（200美元/月）、Pro 500（500美元/月） (截至 2026-11-23) [6]
+- **Business Standard席位:** 按年计费20美元/用户/月，按月计费25美元/用户/月 (截至 2026-11-23) [7]
+- **Business数据训练政策:** OpenAI不使用ChatGPT Business工作区数据训练模型 (截至 2026-11-23) [7]
 
 ## 事实摘要
 
-- **开发商:** OpenAI [2]
-- **首次发布:** 2022 年 11 月 30 日 [2]
-- **初始基础模型:** GPT-3.5 系列（采用 RLHF 和 PPO 训练） [2]
+- **开发者:** OpenAI [2]
+- **首次发布:** 2022年11月30日 [2]
+- **初始基础模型:** GPT-3.5系列，采用RLHF和PPO训练 [2]
 - **官方网站:** https://chatgpt.com [3]
-- **支持平台:** 网页端、macOS 桌面端、Windows 桌面端及移动端 (截至 2026-11-23) [3]
-- **个人方案:** Free、Go、Plus 和 Pro（三个按月用量档位） (截至 2026-11-23) [4]
-- **Pro 按月定价:** Pro 100（100 美元/月）、Pro 200（200 美元/月）、Pro 500（500 美元/月） (截至 2026-11-23) [6]
-- **Business 席位定价:** Standard 年付 20 美元/用户/月（月付 25 美元）；Premium 年付 100 美元/用户/月（月付 125 美元） (截至 2026-11-23) [7]
-- **组织方案:** Business、Enterprise、Edu、Health、Gov 及 ChatGPT for Teachers (截至 2026-11-23) [8]
-- **ChatGPT Search 发布:** 2024 年 10 月 31 日（自 2025 年 2 月 5 日起支持免注册访问） [10]
-- **集成产品:** ChatGPT Work 与 Codex（涵盖 Free 至 Enterprise 全系列方案） (截至 2026-11-23) [9]
-- **开放协议采用:** Model Context Protocol（MCP） (截至 2025-12-09) [12]
-- **支持地区:** 列表收录 208 个国家和地区（OpenAI 官方支持国家目录） (截至 2026-11-23) [13]
+- **支持平台:** 网页端、macOS桌面端、Windows桌面端和移动端 (截至 2026-11-23) [3]
+- **个人方案:** Free、Go、Plus及Pro（三档月度用量方案） (截至 2026-11-23) [4]
+- **Pro月度定价:** Pro 100（100美元/月）、Pro 200（200美元/月）、Pro 500（500美元/月） (截至 2026-11-23) [6]
+- **Business席位定价:** Standard: 年付20美元/用户/月（月付25美元）；Premium: 年付100美元/用户/月（月付125美元） (截至 2026-11-23) [7]
+- **组织方案:** Business、Enterprise、Edu、Health、Gov及ChatGPT for Teachers (截至 2026-11-23) [8]
+- **ChatGPT Search发布时间:** 2024年10月31日（自2025年2月5日起免注册开放） [10]
+- **集成产品:** ChatGPT Work和Codex（涵盖Free至Enterprise各方案） (截至 2026-11-23) [9]
+- **采用的开放协议:** Model Context Protocol（MCP） (截至 2025-12-09) [12]
+- **支持地区:** 208个国家和地区（依据OpenAI支持国家和地区目录） (截至 2026-11-23) [13]
 
-## ChatGPT 发布、训练背景与核心产品支柱
+## ChatGPT的发布、训练背景与核心产品支柱
 
-ChatGPT 由 [OpenAI](https://mimirwiki.com/zh/wiki/openai) 于 2022 年 11 月 30 日推出，最初是面向对话交互打造的免费研究预览版。[2] OpenAI 将其初始版本描述为 InstructGPT 的姊妹模型，基于 2022 年初在 Azure AI 超级计算基础设施上完成训练的 GPT-3.5 系列模型微调而成。[2] 微软在以 CIK 0000789019 提交至 [SEC EDGAR](https://mimirwiki.com/zh/wiki/sec-edgar) 的截至 2026 年 6 月 30 日财年 Form 10-K 报告中，披露了其与 OpenAI 的长期战略合作伙伴关系。[1]
+ChatGPT由[OpenAI](https://mimirwiki.com/zh/wiki/openai)于2022年11月30日推出，最初作为面向对话交互的免费研究预览版发布。[2] OpenAI将首个版本描述为InstructGPT的姊妹模型，基于2022年初在Azure AI超级计算基础设施上完成训练的GPT-3.5系列模型微调而成。[2] 在提交至[SEC EDGAR](https://mimirwiki.com/zh/wiki/sec-edgar)（CIK 0000789019）、截至2026年6月30日财年的Form 10-K文件中，Microsoft披露了与OpenAI的长期战略合作关系。[1]
 
-OpenAI 采用人类反馈强化学习（RLHF）训练初始 ChatGPT 模型。[2] 人类 AI 训练师首先同时扮演用户和助手撰写对话，生成监督微调数据，OpenAI 将其与转换为对话格式的 InstructGPT 数据集合并。[2] 随后，OpenAI 收集对多个模型备选回复的排序比较数据以训练奖励模型，并使用近端策略优化（PPO）进行迭代微调。[2] 发布之初，OpenAI 指出了五项局限：生成看似合理实则错误或无意义的答案、对提示词措辞敏感、回复冗长并反复出现套话、面对模糊输入时自行猜测意图，以及即便通过 Moderation API 监测仍偶尔出现不安全或有偏见的输出。[2]
+OpenAI采用人类反馈强化学习（RLHF）训练初始版ChatGPT模型。[2] 人工AI训练师首先同时扮演用户和助手编写监督微调对话数据，OpenAI将其与转换为对话格式的InstructGPT数据集合并。[2] 随后，OpenAI收集不同模型输出之间的排序比较数据以训练奖励模型，并使用近端策略优化（PPO）进行迭代微调。[2] 发布时，OpenAI指出了五项局限性：可能生成听起来合理但错误或无意义的回答、对提示词表述敏感、回复冗长且反复出现套话、面对模糊输入时自行猜测意图，以及尽管通过Moderation API进行监控但偶尔仍会出现不安全或带有偏见的输出。[2]
 
-截至 2026-11-23，OpenAI 围绕三大核心产品领域组织 ChatGPT：用于日常问答、写作、网页搜索、语音对话和图像生成的 Chat；结合 Gmail 与 Slack 等已连接工具创建和编辑文档、幻灯片、电子表格、图表及 PDF 的 ChatGPT Work；以及覆盖规划、编码、测试、审查与发布全流程的软件工程工具 Codex。[3] ChatGPT 支持网页端、iOS 和 Android，其中整合了 Chat、Work 与 Codex 的体验在 macOS 和 Windows 桌面端面向所有方案开放，在网页端和移动端面向 Plus、Pro、Business、Enterprise 和 Edu 方案开放。[3][4][9] 截至 2026-11-23，ChatGPT 概览页面还列出了 Deep Research、Voice、Study Mode、Plugins、Sites、Space、Dots、Health 和 Finance 等其他产品领域。[3]
+截至2026-11-23，OpenAI围绕三大核心产品板块组织ChatGPT：面向日常问答、写作、网页搜索、语音对话和图像生成的Chat；结合Gmail、Slack等外部工具创建和编辑文档、演示文稿、电子表格、图表及PDF的ChatGPT Work；以及涵盖规划、编写、测试、审查和发布代码的软件工程工具Codex。[3] ChatGPT运行于网页端、iOS和Android，而整合了Chat、Work与Codex的体验在macOS和Windows桌面端面向所有方案开放，在网页端和移动端则面向Plus、Pro、Business、Enterprise和Edu方案开放。[3][4][9] 截至2026-11-23，ChatGPT概览页列出的其他产品领域还包括Deep Research、Voice、Study Mode、Plugins、Sites、Space、Dots、Health和Finance。[3]
 
-## ChatGPT 个人方案、模型与定价
+## ChatGPT个人方案、模型与定价
 
-截至 2026-11-23，ChatGPT 提供四个个人订阅档位：Free、Go、Plus 和 Pro，其中 Pro 按月度用量进一步划分为三个档位。[4][6] OpenAI 于 2025 年 8 月在印度率先推出 ChatGPT Go，随后扩展至另外 170 个国家，并于 2026 年 1 月 16 日在全球发布。[5] 在 2026 年 1 月 16 日的公告中，OpenAI 公布美国地区定价为 ChatGPT Go 每月 8 美元（部分市场采用本地化定价）、ChatGPT Plus 每月 20 美元、ChatGPT Pro 每月 200 美元。[5] 在同一公告中，OpenAI 表示计划在美国的 Free 档位和 ChatGPT Go 中开始测试广告，同时保持 Plus、Pro、Business 和 Enterprise 无广告。[5] 截至 2026-11-23，ChatGPT 定价页面在 Go 方案中显示有广告提示。[4]
+截至2026-11-23，ChatGPT提供四个个人订阅层级：Free、Go、Plus和Pro，其中Pro进一步细分为三档月度用量方案。[4][6] OpenAI于2025年8月率先在印度推出ChatGPT Go，随后扩展至另外170个国家，并于2026年1月16日面向全球发布。[5] 在2026年1月16日的公告中，OpenAI公布的美国月度定价为：ChatGPT Go每月8美元（部分市场采用本地化定价）、ChatGPT Plus每月20美元、ChatGPT Pro每月200美元。[5] 在同一公告中，OpenAI表示计划在美国对Free层级和ChatGPT Go启动广告测试，同时保持Plus、Pro、Business和Enterprise无广告。[5] 截至2026-11-23，ChatGPT定价页面在Go方案上显示了广告提示。[4]
 
-截至 2026-11-23，OpenAI 以三个仅支持按月计费、无按年计费选项的档位提供 ChatGPT Pro：每月 100 美元的 Pro 100、每月 200 美元的 Pro 200 和每月 500 美元的 Pro 500。[6] Pro 200 包含的用量高于 Pro 100，而 Pro 500 提供最高的包含额度，且是唯一支持 GPT-6 Astra 与 GPT-6.1 Sol 的 Ultrafast 模式的 Pro 档位。[6] 与同一模型的 Standard 模式相比，Fast 模式以 2.5 倍速率消耗包含额度，Ultrafast 模式以 8 倍速率消耗包含额度，超出后按 Standard 额度费率的 6 倍从已购买额度中扣除。[6] Pro 订阅者可在包含额度之外购买额度，用于 Codex、ChatGPT Work、ChatGPT for Word、ChatGPT for Excel 和 ChatGPT for PowerPoint 中符合条件的用量。[6]
+截至2026-11-23，OpenAI以三档仅支持按月计费（不提供年付选项）的方式提供ChatGPT Pro：Pro 100为100美元/月，Pro 200为200美元/月，Pro 500为500美元/月。[6] Pro 200的包含用量高于Pro 100，而Pro 500提供最高的包含额度，并且是唯一支持GPT-6 Astra和GPT-6.1 Sol Ultrafast模式的Pro档位。[6] 与同一模型的Standard模式相比，Fast模式按2.5倍速率消耗包含额度，Ultrafast模式则先按8倍速率消耗包含额度，超出后按Standard额度费率的6倍从已购额度中扣减。[6] Pro订阅用户可在Codex、ChatGPT Work、ChatGPT for Word、ChatGPT for Excel和ChatGPT for PowerPoint中为超出包含额度的符合条件用量购买额外额度。[6]
 
-| 方案 | 公布美国价格 | GPT Instant 上下文窗口（约最大输入） | GPT Reasoning 上下文窗口（约最大输入） | 模型与功能访问权限（截至 2026-11-23） |
+| 方案 | 美国标示价格 | GPT Instant上下文窗口（约最大输入） | GPT Reasoning上下文窗口（约最大输入） | 模型与功能权限（截至2026-11-23） |
 | --- | --- | --- | --- | --- |
-| Free | 每月 0 美元 | 27K token（约 12 页） | 动态变化 | 使用 GPT-6 进行无限制日常文本对话（受防滥用护栏约束）、GPT-6 Luna、GPT-5 Thinking Mini、Search、Voice、Projects、Plugins、受限文件上传、受限桌面端 Work 与 Codex |
-| Go | 每月 8 美元（2026-01-16 公布，部分市场本地化定价） | 54K token（约 40 页） | 256K token（约 320 页） | 包含 Free 全部功能，并提供更高的消息、上传和图像额度、更长记忆、支持视频的 Voice、定时任务；可能包含广告 |
-| Plus | 每月 20 美元（2026-01-16 公布） | 54K token（约 40 页） | 256K token（约 320 页） | 无广告的 Go 功能，外加 GPT-6.1 Sol、GPT-6 Astra、GPT-6 Sol、GPT-5.6 模型、旧版模型、Fast 响应速度、Sites、扩展版 Codex，以及桌面端、网页端和移动端 Work |
-| Pro（Pro 100 / Pro 200 / Pro 500） | 每月 100、200 或 500 美元（仅按月计费，截至 2026-11-23） | 128K token（约 250 页） | 400K token（约 680 页） | 包含 Plus 全部功能，外加 GPT-5.6 Sol Pro、扩展的 GPT-6 系列访问权限、Dots、ChatGPT Space、月度 API 额度，以及 Pro 500 专属的 Ultrafast 模式 |
+| Free | 0美元/月 | 27K tokens（约12页） | 视情况而定 | 使用GPT-6进行不限量日常文本对话（受防滥用护栏约束）、GPT-6 Luna、GPT-5 Thinking Mini、Search、Voice、Projects、Plugins、有限上传、桌面端有限Work和Codex |
+| Go | 8美元/月（2026-01-16公布；部分市场本地化定价） | 54K tokens（约40页） | 256K tokens（约320页） | 包含Free功能，并提供更高的消息、上传和图像额度、更长记忆、带视频的Voice、定时任务；可能包含广告 |
+| Plus | 20美元/月（2026-01-16公布） | 54K tokens（约40页） | 256K tokens（约320页） | 无广告的Go功能，外加GPT-6.1 Sol、GPT-6 Astra、GPT-6 Sol、GPT-5.6系列模型、旧版模型、Fast响应速度、Sites、扩展Codex，以及桌面端、网页端和移动端Work |
+| Pro（Pro 100 / Pro 200 / Pro 500） | 100美元、200美元或500美元/月（截至2026-11-23仅按月计费） | 128K tokens（约250页） | 400K tokens（约680页） | 包含Plus功能，外加GPT-5.6 Sol Pro、扩展的GPT-6系列访问、Dots、ChatGPT Space、月度API额度，以及Pro 500专属的Ultrafast模式 |
 
-在所有个人方案中，OpenAI 均声明无限制访问受防滥用护栏约束；ChatGPT Pro 文档同时明确，根据使用条款，禁止共享账号凭据、转售访问权限以及自动提取数据。[4][6] 截至 2026-11-23，ChatGPT 定价页面还列出了面向生命科学研究的 Rosalind Academic Plan。[4]
+在所有个人方案中，OpenAI均说明不限量访问受防滥用护栏约束，ChatGPT Pro文档亦明确指出，根据服务条款，禁止共享账号凭据、转售访问权限以及自动化抓取数据。[4][6] 截至2026-11-23，ChatGPT定价页面还列出了面向生命科学研究的Rosalind Academic Plan。[4]
 
-## ChatGPT Business、Enterprise、Edu 与基于额度的定价体系
+## ChatGPT Business、Enterprise、Edu与额度制计费
 
-ChatGPT Business 是 OpenAI 面向组织的自助式共享工作区方案，于 2025 年 8 月 29 日由 ChatGPT Team 更名而来。[7] 组织可从 1 个付费席位开始创建 ChatGPT Business 工作区，通过 Workspace settings 或 Admin Console 管理成员与角色，并在用户间分配或重新分配席位容量。[7] 截至 2026-11-23，ChatGPT Business 提供 Standard 席位和 Premium 席位，允许工作区混合配置两种席位，并支持购买工作区额度以突破包含的速率上限。[7] 2026 年 6 月 24 日之前创建的工作区还曾可使用旧版 Codex 席位类型。[7]
+ChatGPT Business是OpenAI面向组织的自助式共享工作区方案，于2025年8月29日由ChatGPT Team更名而来。[7] 组织只需1个付费席位即可创建ChatGPT Business工作区，通过Workspace设置或Admin Console管理成员与角色，并在用户之间分配或重新分配席位容量。[7] 截至2026-11-23，ChatGPT Business提供Standard席位和Premium席位，允许工作区混合配置两种席位，并支持购买工作区额度以突破包含的速率限制。[7] 在2026年6月24日之前创建的工作区还曾拥有旧版Codex席位类型。[7]
 
-| 席位类型 | 按月计费（USD） | 按年计费（USD） | 包含权限（截至 2026-11-23） |
+| 席位类型 | 按月计费（美元） | 按年计费（美元） | 包含的访问权限（截至2026-11-23） |
 | --- | --- | --- | --- |
-| Standard 席位 | 每用户每月 25 美元 | 每用户每月 20 美元 | ChatGPT、ChatGPT Work、Codex、GPTs、Projects、Apps、Company Knowledge、ChatGPT Agent 与 Deep Research |
-| Premium 席位 | 每用户每月 125 美元 | 每用户每月 100 美元 | 包含 Standard 席位权限，并提供更高的 ChatGPT Work 和 Codex 用量上限，且无 5 小时用量限制 |
+| Standard席位 | 25美元/用户/月 | 20美元/用户/月 | ChatGPT、ChatGPT Work、Codex、GPTs、Projects、Apps、Company Knowledge、ChatGPT Agent和Deep Research |
+| Premium席位 | 125美元/用户/月 | 100美元/用户/月 | 包含Standard席位权限，具备更高的ChatGPT Work和Codex用量上限，且无每五小时用量限制 |
 
-ChatGPT Enterprise、ChatGPT Edu、Health、Gov 和 ChatGPT for Teachers 服务于更大规模或特定领域的部署，其中 Enterprise 作为由销售团队主导的合同制方案，面向需要发票结算、采购订单、电汇或 ACH 转账、账期付款条件、零数据保留（Zero Data Retention）或商业伙伴协议（BAA）的组织。[7][8] ChatGPT 订阅独立于 OpenAI API 平台，API 用量单独计费。[7][8]
+ChatGPT Enterprise、ChatGPT Edu、Health、Gov和ChatGPT for Teachers面向更大规模或特定行业部署，其中Enterprise作为销售主导的签约方案，服务于需要发票结算、采购订单、电汇或ACH转账、账期付款条件、Zero Data Retention或Business Associate Agreements（BAA）的组织。[7][8] ChatGPT订阅与OpenAI API平台相互独立，API消耗单独计费。[7][8]
 
-针对采用基于额度的灵活定价（credit-based flexible pricing）的 ChatGPT Business、Enterprise、Edu、Health、Gov 和 ChatGPT for Teachers 工作区，OpenAI 发布了额度费率表，涵盖按单位固定计费的 Chat 项目以及按 token 计费的 Work 和 Codex 项目。[8] 采用基于额度灵活定价的 Enterprise 和 Edu 工作区可通过额度扩展用量而无固定速率限制，且 ChatGPT Edu 在消耗额度之前包含每日图像用量预算及每滚动 24 小时 5 次 Deep Research 查询。[8] 截至 2026-11-23，额度费率表列出的单次 Chat 与功能费率如下：Instant 消息在防滥用护栏约束下不限次数；GPT-6（GPT-6 Sol）和 GPT-5.6 Sol 为每条消息 10 额度；面向部分 Enterprise 方案的 GPT-5.5 Rosalind Research 与 Discovery 为每条消息 20 额度；GPT-6 Pro（由 GPT-6 Astra 驱动）和 GPT-5.6 Sol Pro 为每条消息 50 额度；Agent 模式为每条消息 30 额度；Deep Research 为每项任务 50 额度；Voice 为每分钟 1.25 额度。[8]
+对于采用额度制灵活计费的ChatGPT Business、Enterprise、Edu、Health、Gov和ChatGPT for Teachers工作区，OpenAI公布了涵盖按次固定计费的Chat费用以及按token计费的Work和Codex费用的额度费率表。[8] 采用额度制灵活计费的Enterprise和Edu工作区可通过额度扩展用量而不受固定速率限制，ChatGPT Edu在消耗额度前还包含每日图像使用预算以及每滚动24小时5次Deep Research查询。[8] 截至2026-11-23，额度费率表列出的Chat与功能单次费率如下：Instant消息在防滥用护栏约束下不限量；GPT-6（GPT-6 Sol）和GPT-5.6 Sol为每次消息10额度；GPT-5.5 Rosalind Research and Discovery（面向部分Enterprise方案）为每次消息20额度；GPT-6 Pro（由GPT-6 Astra驱动）和GPT-5.6 Sol Pro为每次消息50额度；Agent模式为每次消息30额度；Deep Research为每次任务50额度；Voice为每分钟1.25额度。[8]
 
-## ChatGPT Search 与出版商合作
+## ChatGPT Search与出版商合作
 
-ChatGPT Search 是内置于 ChatGPT 的网页搜索功能，继 2024 年 7 月 25 日公布 SearchGPT 原型后，由 OpenAI 于 2024 年 10 月 31 日正式推出。[10] 在 2024 年 10 月 31 日上线时，OpenAI 在 `chatgpt.com` 及桌面端和移动端应用中面向 ChatGPT Plus、Team 和 SearchGPT 候补名单用户推出搜索功能，同时发布了一款支持从浏览器地址栏直接搜索的 Chrome 扩展程序。[10] OpenAI 于 2024 年 12 月 16 日将 ChatGPT Search 扩展至受支持地区的所有登录用户，并于 2025 年 2 月 5 日在受支持地区向所有人免注册开放。[10] 截至 2026-11-23，Search 功能已包含在 Free、Go、Plus 和 Pro 方案中。[4]
+ChatGPT Search是集成在ChatGPT内部的网页搜索功能，继2024年7月25日公布SearchGPT原型之后，由OpenAI于2024年10月31日正式推出。[10] 2024年10月31日上线初期，OpenAI在`chatgpt.com`以及桌面端和移动端应用中向ChatGPT Plus、Team和SearchGPT候补名单用户推送了搜索功能，并同步发布了支持从浏览器地址栏直接搜索的Chrome扩展程序。[10] OpenAI随后于2024年12月16日将ChatGPT Search扩展至支持地区的所有登录用户，并于2025年2月5日在支持地区面向所有免注册用户开放。[10] 截至2026-11-23，Search已包含在Free、Go、Plus和Pro各方案中。[4]
 
-ChatGPT 会根据用户问题自动决定是否执行网页搜索，用户也可点击网页搜索图标手动触发搜索。[10] 搜索回复中包含指向新闻报道和博客文章等来源的内联链接，点击 Sources 按钮可在侧边栏查看引用的网页列表。[10] OpenAI 还与新闻及数据提供商合作，为天气、股票、体育、新闻和地图打造了结构化的可视化布局。[10]
+ChatGPT会根据用户的提问自动判断是否执行网页搜索，用户也可以通过网页搜索图标手动触发。[10] 搜索回答包含指向新闻报道、博客文章等来源的行内链接，并提供Sources按钮以打开列出参考页面的侧边栏。[10] OpenAI还与新闻和数据提供商合作，为天气、股票、体育、新闻和地图构建了结构化视觉展示布局。[10]
 
-OpenAI 表示，初始 ChatGPT Search 模型是 GPT-4o 的微调版本，采用包括从 OpenAI o1-preview 蒸馏输出在内的合成数据生成技术进行后训练，并结合第三方搜索提供商与合作伙伴直接提供的内容。[10] 上线时，OpenAI 公布了 14 家全球出版商合作伙伴：Associated Press、Axel Springer、Condé Nast、Dotdash Meredith、Financial Times、GEDI、Hearst、Le Monde、News Corp、Prisa（El País）、Reuters、The Atlantic、Time 和 Vox Media，同时说明任何网站或出版商均可自行选择是否出现在 ChatGPT Search 中。[10]
+OpenAI表示，初代ChatGPT Search模型是基于GPT-4o微调的版本，采用合成数据生成技术（包括蒸馏OpenAI o1-preview的输出）进行后训练，并将第三方搜索服务与合作伙伴的直接内容相结合。[10] 发布时，OpenAI公布了14家全球出版商合作伙伴：Associated Press、Axel Springer、Condé Nast、Dotdash Meredith、Financial Times、GEDI、Hearst、Le Monde、News Corp、Prisa（El País）、Reuters、The Atlantic、Time和Vox Media，同时声明任何网站或出版商均可自行选择是否出现在ChatGPT Search中。[10]
 
-## ChatGPT Work、Codex 集成与开放代理协议
+## ChatGPT Work、Codex集成与开放智能体协议
 
-ChatGPT 在 Free、Go、Plus、Pro、Business、Edu 和 Enterprise 方案中均包含 ChatGPT Work 与 Codex 编程代理，两款产品在 ChatGPT 订阅下共享定价、额度和用量上限。[9] 在 ChatGPT 生态中，Codex 运行于 ChatGPT 桌面端应用、Codex CLI、Codex IDE 扩展和 Codex Cloud，覆盖本地任务、云端任务、定时自动化、代码审查与委派工作进程（delegated workers）。[8][9] ChatGPT Work 用于生成和编辑文档、幻灯片、电子表格、图表及 PDF 等交付物，并与 Gmail 和 Slack 等外部办公工具连接。[3]
+ChatGPT在Free、Go、Plus、Pro、Business、Edu和Enterprise方案中均包含ChatGPT Work与编程智能体Codex，两款产品在ChatGPT订阅下共享定价、额度和用量上限。[9] 在ChatGPT生态内，Codex覆盖ChatGPT桌面应用、Codex CLI、Codex IDE扩展和Codex Cloud，支持本地任务、云端任务、定时自动化、代码审查以及委派工作节点。[8][9] ChatGPT Work用于生成和编辑文档、演示文稿、电子表格、图表与PDF等交付物，并可连接Gmail和Slack等外部办公工具。[3]
 
-在 Business、Enterprise 和 Edu 工作区的基于额度灵活定价下，ChatGPT Work 和 Codex 的用量按每 100 万输入 token、缓存输入 token 和输出 token 计算，缓存写入不收费，Fast 模式按 2 倍额度费率计费。[8] OpenAI 说明，GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.1 Terra、GPT-6.1 Sol 和 GPT-6 Luna 仅在 ChatGPT Work 和 Codex 中可用而不包含在常规 Chat 中，使用 GPT-6.2 Sol 的典型 Codex 任务消耗 2 至 15 额度，且使用 ChatGPT 登录的 Enterprise Codex 用量不设 272K 输入 token 分档加价门槛。[8] 截至 2026-11-23，Standard 模式额度费率表针对 Work 和 Codex 列出的 token 费率如下。[8]
+在面向Business、Enterprise和Edu工作区的额度制灵活计费模式下，ChatGPT Work和Codex用量按每100万输入tokens、缓存输入tokens和输出tokens计费，缓存写入不收费，Fast模式按2倍额度费率计费。[8] OpenAI指出，GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.1 Terra、GPT-6.1 Sol和GPT-6 Luna可在ChatGPT Work和Codex中使用，但不包含在常规Chat中；使用GPT-6.2 Sol的典型Codex任务消耗2至15额度；使用ChatGPT登录的Enterprise Codex用量不设272K输入token阶梯定价阈值。[8] 截至2026-11-23，Standard模式额度费率表列出的Work和Codex token费率如下。[8]
 
-| 模型 | 输入 token（每 100 万额度） | 缓存输入 token（每 100 万额度） | 输出 token（每 100 万额度） |
+| 模型 | 输入tokens（每100万tokens额度） | 缓存输入tokens（每100万tokens额度） | 输出tokens（每100万tokens额度） |
 | --- | --- | --- | --- |
 | GPT-6.2 Astra | 200 | 10 | 1,000 |
 | GPT-6.2 Sol / GPT-6.1 Sol | 50 | 2.5 | 250 |
@@ -123,70 +123,81 @@ ChatGPT 在 Free、Go、Plus、Pro、Business、Edu 和 Enterprise 方案中均�
 | GPT-5.6 Terra | 50 | 5 | 300 |
 | GPT-5.6 Luna | 5 | 0.5 | 30 |
 
-ChatGPT 和 Codex 也参与由 Linux Foundation 托管的开放代理标准体系。[12] 2025 年 12 月 9 日，Linux Foundation 宣布成立 Agentic AI Foundation（AAIF），OpenAI 与 Amazon Web Services、Anthropic、Block、Bloomberg、Cloudflare、Google 和 Microsoft 共同担任白金成员。[12] 公告指出，ChatGPT 采用了 Anthropic 推出的用于连接模型与工具、数据及应用的 [Model Context Protocol](https://mimirwiki.com/zh/wiki/model-context-protocol)（MCP），而 OpenAI 贡献了其基于 Markdown 的 `AGENTS.md` 规范（于 2025 年 8 月发布，已被包括 Codex 在内的逾 60,000 个开源项目和代理框架采用），以及 ACP、Codex CLI、Agents SDK 和 Apps SDK。[12]
+ChatGPT与Codex还参与了由Linux Foundation托管的开放智能体标准。[12] 2025年12月9日，Linux Foundation宣布成立Agentic AI Foundation（AAIF），OpenAI与Amazon Web Services、Anthropic、Block、Bloomberg、Cloudflare、Google和Microsoft共同成为白金成员。[12] 公告指出，ChatGPT采用了Anthropic的[Model Context Protocol](https://mimirwiki.com/zh/wiki/model-context-protocol)（MCP）以将模型连接至工具、数据和应用程序；OpenAI则贡献了其基于Markdown的`AGENTS.md`规范（于2025年8月发布，已被包括Codex在内的超过60,000个开源项目和智能体框架采用），以及ACP、Codex CLI、Agents SDK和Apps SDK。[12]
 
-根据OpenAI官方帮助文档，自2026年12月起，Plus、Pro与Business订阅方案将在企业积分费率表之外合并共享ChatGPT与Codex的按令牌计量额度，但Instant模型对话不计入共享扣减且在达到上限后仍可继续使用。[14][15] 据TechCrunch于2026年11月25日报道，部分Pro订阅者已提前开始体验合并计量，但各账户全面生效时间及各方案固定令牌配额尚未公布。[14][15]
+根据OpenAI指引，自2026年12月起，Plus、Pro和Business订阅将在ChatGPT和Codex之间共享统一的按token计量用量额度（区别于企业级额度费率表），而使用Instant模型的对话仍不计入共享扣减，达到上限后依然可以继续使用。[14][15] 此前已有部分用户在2026年11月25日被报道的Pro订阅者小范围推送中提前获得了统一的Chat与Work用量计量表，但各账号的具体推送日期以及各方案的固定token配额尚未公开。[14][15]
 
-## ChatGPT 数据训练政策、安全控制与开发者平台文档
+## ChatGPT数据训练政策、安全控制与开发者平台文档
 
-ChatGPT 对组织工作区与个人账号适用不同的数据治理条款。[7][3] 在 ChatGPT Business 概览文档中，OpenAI 声明 ChatGPT Business 遵循其商业条款和企业隐私政策，且 OpenAI 不会使用客户工作区数据训练模型。[7] 需要零数据保留（Zero Data Retention）或商业伙伴协议（BAA）的组织使用 ChatGPT Enterprise 等合同制方案。[7] 针对专业领域，OpenAI 费率表还列出了 Trusted Access 审批项目，包括面向法律领域的 Astra for Law、面向生命科学领域的 GPT-6 Rosalind Research，以及面向网络安全模型的 Daybreak（Trusted Access for Cyber）。[8]
+ChatGPT对组织工作区与个人账户适用不同的数据治理条款。[7][3] 在ChatGPT Business概览文档中，OpenAI声明ChatGPT Business遵循其Business Terms和Enterprise Privacy政策，且OpenAI不使用客户工作区数据训练模型。[7] 需要Zero Data Retention或Business Associate Agreements（BAA）的组织使用ChatGPT Enterprise等签约服务。[7] 针对专业领域，OpenAI费率表还记录了Trusted Access审批计划，包括面向法律领域的Astra for Law、面向生命科学的GPT-6 Rosalind Research，以及面向网络安全模型的Daybreak（Trusted Access for Cyber）。[8]
 
-对于个人用户，ChatGPT 概览页面指出，账号持有人可自主管理关于其数据使用方式的隐私设置，并提供家长控制（Parental Controls）功能以便家长为青少年用户配置安全防护措施。[3]
+对于个人用户，ChatGPT概览页指出账户持有人可自主控制数据使用的隐私选项，并提供Parental Controls功能，供家长为青少年用户配置安全防护。[3]
 
-OpenAI 还在 `developers.openai.com` 和 `learn.chatgpt.com` 上维护与 ChatGPT 相关的开发者与网络生态文档。[9][11] 截至 2026-11-23，OpenAI 的 ChatGPT 开发者文档涵盖基于 MCP 服务器构建的 Plugins、Sign in with ChatGPT、Commerce 集成、广告效果衡量与 Advertiser API、Workspace Agents、允许网站放行经验证 ChatGPT 浏览器访问的 Agent Access，以及 Overview of OpenAI Crawlers 参考页面。[11] `learn.chatgpt.com` 与 `developers.openai.com` 均发布 [llms.txt](https://mimirwiki.com/zh/wiki/llms-txt) 文档索引，并在页面 URL 末尾附加 `.md` 时提供文档的 Markdown 版本。[9][11]
+OpenAI还在`developers.openai.com`和`learn.chatgpt.com`上维护与ChatGPT相关的开发者和网页生态文档。[9][11] 截至2026-11-23，OpenAI的ChatGPT开发者文档涵盖基于MCP服务器构建的Plugins、Sign in with ChatGPT、Commerce集成、广告效果衡量与Advertiser APIs、Workspace Agents、允许经验证的ChatGPT浏览器访问网站的Agent Access，以及Overview of OpenAI Crawlers参考页面。[11] `learn.chatgpt.com`和`developers.openai.com`均发布了[llms.txt](https://mimirwiki.com/zh/wiki/llms-txt)文档索引，并在页面URL末尾附加`.md`时提供Markdown版本的文档页面。[9][11]
 
-截至 2026-11-23，OpenAI 官方支持国家和地区目录收录了 208 个可使用 OpenAI 服务的国家和地区，并声明从列表之外的地区访问或提供访问可能导致账号被封禁或暂停。[13]
+截至2026-11-23，OpenAI官方支持国家和地区目录列出了208个可访问OpenAI服务的国家和地区，并声明从所列范围之外访问或提供访问可能导致账号被封禁或停用。[13]
+
+2026年12月9日，OpenAI宣布与Moonshot的AI Safety Lab共同开发了ChatGPT更早期的暴力预防干预措施，该举措延续了其2026年10月30日的社区安全更新（该更新宣布自2027年初起发布半年度Community Safety Report，并报告称2026年第三季度向执法部门转介了200多起案件）。[16][18][21] 这些干预措施正逐步在全球面向个人ChatGPT账户的Chat模式推出，包括对话内自动警告、终止引发严重伤害他人担忧的对话（并将其从聊天记录中移除）、在跨对话持续出现令人担忧的使用行为时实施24小时临时账户停用，以及向关联的青少年账户发送安全通知。[16][17] OpenAI帮助文档明确说明，这些干预措施不适用于ChatGPT Business、Enterprise、Edu或Healthcare工作区，也不适用于Work模式、Codex或语音模式。[17] 在初步评估中，OpenAI估计约60%随后进入专家安全审查的账户本可在更早阶段收到干预，并报告称启用防护功能的账户发送显示潜在伤害他人风险的消息数量减少了43%。[16]
+
+另一方面，2026年2月10日加拿大不列颠哥伦比亚省坦布勒里奇（Tumbler Ridge）发生大规模枪击事件后，ChatGPT的安全升级通报政策成为法律程序关注的焦点。[19][22] 在2026年2月26日致加拿大人工智能与数字创新部长Evan Solomon的信函中，OpenAI表示其曾于2025年6月封禁了枪手名下的一个ChatGPT账户，但依据当时标准未向警方通报，并在袭击后发现了第二个账户，同时承诺加强执法通报标准和重复违规者检测。[20] 2026年7月7日，不列颠哥伦比亚省政府宣布已聘请法律顾问研究针对OpenAI的法律途径；与此同时，遇难者家属已在美国加利福尼亚北区联邦地区法院提起独立诉讼。[19] 据Global News于2026年12月9日援引The Canadian Press报道，原告Mark Stacey在修订后的诉状中指控OpenAI两次拒绝了审核人员向加拿大警方报警的建议，而OpenAI在修订后的驳回动议中称ChatGPT拒绝相关提示超过1,800次，并提供了超过500次建议寻求专业帮助的回复；关于法律责任的司法裁决目前仍待作出。[22]
 
 ## 常见问题
 
-### ChatGPT 何时发布？其首个版本是如何训练的？
+### ChatGPT何时发布，其首个版本是如何训练的？
 
-OpenAI 于 2022 年 11 月 30 日推出 ChatGPT，作为在 Azure AI 超级计算基础设施上基于 GPT-3.5 系列模型微调而成的免费研究预览版。OpenAI 采用人类反馈强化学习（RLHF）对其进行训练，将基于人类训练师对话的监督微调与奖励建模及近端策略优化（PPO）相结合。 [2]
+OpenAI于2022年11月30日发布ChatGPT，作为在Azure AI超级计算基础设施上基于GPT-3.5系列模型微调而成的免费研究预览版。OpenAI使用人类反馈强化学习（RLHF）进行训练，结合了人工训练师对话的监督微调、奖励建模以及近端策略优化（PPO）。 [2]
 
-### ChatGPT 提供哪些个人订阅方案和 Pro 档位？
+### ChatGPT提供哪些个人订阅方案及Pro档位？
 
-截至 2026-11-23，ChatGPT 提供四个个人订阅档位：Free、Go、Plus 和 Pro。OpenAI 于 2026 年 1 月 16 日公布美国地区 Go 月费为 8 美元、Plus 月费为 20 美元；截至 2026-11-23，Pro 以按月计费的三个档位提供，分别为每月 100 美元的 Pro 100、每月 200 美元的 Pro 200 和每月 500 美元的 Pro 500，其中 Pro 500 包含 Ultrafast 模式。 [4][5][6]
+截至2026-11-23，ChatGPT提供四个个人订阅级别：Free、Go、Plus和Pro。OpenAI于2026年1月16日公布美国月度定价为Go 8美元、Plus 20美元，截至2026-11-23则以三档按月计费形式提供Pro：Pro 100（100美元/月）、Pro 200（200美元/月）和Pro 500（500美元/月），其中Pro 500包含Ultrafast模式。 [4][5][6]
 
-### ChatGPT Business 每个席位的价格是多少？
+### ChatGPT Business每个席位的费用是多少？
 
-截至 2026-11-23，ChatGPT Business 的 Standard 席位按年计费为每用户每月 20 美元，按月计费为每用户每月 25 美元；Premium 席位按年计费为每用户每月 100 美元，按月计费为每用户每月 125 美元。工作区可从单个付费席位起步，支持混合配置 Standard 与 Premium 席位，并可购买工作区额度以扩展用量。 [7]
+截至2026-11-23，ChatGPT Business的Standard席位按年计费为20美元/用户/月，按月计费为25美元/用户/月；Premium席位按年计费为100美元/用户/月，按月计费为125美元/用户/月。工作区可从单个付费席位起步，支持混配Standard和Premium席位，并可购买工作区额度以获取额外用量。 [7]
 
-### OpenAI 会使用 ChatGPT Business 工作区数据训练模型吗？
+### OpenAI会使用ChatGPT Business工作区数据训练模型吗？
 
-不会。截至 2026-11-23，OpenAI 的 ChatGPT Business 概览文档明确指出，ChatGPT Business 遵循 OpenAI 的商业条款和企业隐私政策，OpenAI 不会使用客户工作区数据训练模型。需要零数据保留（Zero Data Retention）或商业伙伴协议（BAA）的组织可使用 ChatGPT Enterprise 等合同制方案。 [7]
+不会。截至2026-11-23，OpenAI的ChatGPT Business概览明确表示，ChatGPT Business遵循OpenAI的Business Terms和Enterprise Privacy政策，OpenAI不使用客户工作区数据训练模型。需要Zero Data Retention或Business Associate Agreement的组织可使用ChatGPT Enterprise等签约方案。 [7]
 
-### ChatGPT Search 可以不注册账号免费使用吗？
+### ChatGPT Search是否可以无需账号免费使用？
 
-可以。OpenAI 于 2024 年 10 月 31 日面向付费用户和候补名单用户推出 ChatGPT Search，于 2024 年 12 月 16 日向所有登录用户开放，并于 2025 年 2 月 5 日起在 ChatGPT 可用地区向所有人免注册免费开放。 [10]
+可以。继2024年10月31日向付费和候补名单用户推出、2024年12月16日向所有登录用户开放后，OpenAI于2025年2月5日在ChatGPT可用地区向所有人免注册开放了ChatGPT Search。 [10]
 
-### ChatGPT Work 和 Codex 是如何包含在 ChatGPT 方案中的？
+### ChatGPT Work和Codex如何包含在ChatGPT方案中？
 
-截至 2026-11-23，OpenAI 在 Free、Go、Plus、Pro、Business、Edu 和 Enterprise 方案中均包含 ChatGPT Work 和 Codex，两款产品共享定价、额度与用量上限。Free 和 Go 方案提供受限的桌面端访问，而 Plus、Pro、Business、Enterprise 和 Edu 方案在桌面端、网页端和移动端提供扩展访问，并支持在包含额度之外按需购买额度用于符合条件的用量。 [3][4][9]
+截至2026-11-23，OpenAI在Free、Go、Plus、Pro、Business、Edu和Enterprise方案中均包含ChatGPT Work和Codex，两款产品共享定价、额度和用量限制。Free和Go方案提供有限的桌面端访问权限，而Plus、Pro、Business、Enterprise和Edu提供覆盖桌面端、网页端和移动端的扩展访问，并支持在包含额度之外按需购买符合条件的额外额度。 [3][4][9]
+
+### ChatGPT于2026年12月推出的暴力预防干预措施是什么？
+
+该措施于2026年12月9日与Moonshot联合宣布，正逐步面向个人ChatGPT账户的Chat模式推送，针对持续存在的暴力风险增加对话内警告、终止对话和24小时临时停用账户等干预手段。这些措施不适用于Business、Enterprise、Edu或Healthcare工作区，也不适用于Work模式、Codex或语音模式。 [16][17]
 
 ## 可引用的句子
 
-- OpenAI 于 2022 年 11 月 30 日推出 ChatGPT，作为基于 GPT-3.5 系列模型并通过人类反馈强化学习（RLHF）微调而成的免费研究预览版。 [2]
-- OpenAI 于 2024 年 10 月 31 日推出 ChatGPT Search，并于 2025 年 2 月 5 日在受支持地区免注册开放。 [10]
-- OpenAI 于 2025 年 8 月 29 日将 ChatGPT Team 更名为 ChatGPT Business。 [7]
-- 2026 年 1 月 16 日，OpenAI 在全球范围内推出 ChatGPT Go，美国地区定价为每月 8 美元，同时列明 ChatGPT Plus 为每月 20 美元。 [5]
-- 截至 2026-11-23，OpenAI 以按月计费的三个档位提供 ChatGPT Pro：每月 100 美元的 Pro 100、每月 200 美元的 Pro 200 和每月 500 美元的 Pro 500。 [6]
-- 截至 2026-11-23，ChatGPT Business 的 Standard 席位按年计费为每用户每月 20 美元（按月计费为每用户每月 25 美元），Premium 席位按年计费为每用户每月 100 美元（按月计费为每用户每月 125 美元）。 [7]
-- 截至 2026-11-23，OpenAI 声明不会使用 ChatGPT Business 工作区数据来训练模型。 [7]
-- 2025 年 12 月 9 日，Linux Foundation 在成立 Agentic AI Foundation 的公告中表示，ChatGPT 已采用模型上下文协议（MCP）。 [12]
+- OpenAI于2022年11月30日发布ChatGPT，作为基于人类反馈强化学习（RLHF）对GPT-3.5系列模型进行微调的免费研究预览版。 [2]
+- OpenAI于2024年10月31日推出ChatGPT Search，并于2025年2月5日在支持地区面向免注册用户开放。 [10]
+- OpenAI于2025年8月29日将ChatGPT Team更名为ChatGPT Business。 [7]
+- 2026年1月16日，OpenAI在全球推出ChatGPT Go，美国定价为每月8美元，同时标明ChatGPT Plus定价为每月20美元。 [5]
+- 截至2026-11-23，OpenAI以三档按月计费方案提供ChatGPT Pro：Pro 100为100美元/月，Pro 200为200美元/月，Pro 500为500美元/月。 [6]
+- 截至2026-11-23，ChatGPT Business的Standard席位按年计费为20美元/用户/月，按月计费为25美元/用户/月；Premium席位按年计费为100美元/用户/月，按月计费为125美元/用户/月。 [7]
+- 截至2026-11-23，OpenAI声明其不使用ChatGPT Business工作区数据训练模型。 [7]
+- 2025年12月9日，Linux Foundation在Agentic AI Foundation成立公告中指出，ChatGPT已采用Model Context Protocol（MCP）。 [12]
+- 2026年12月9日，OpenAI宣布与Moonshot共同开发用于个人版ChatGPT Chat模式的更早期暴力预防干预措施，包括对话内警告、终止对话及24小时账户临时停用，不适用于Business、Enterprise、Edu、Healthcare、Work、Codex及语音模式。 [16][17]
 
 ## 时间线
 
-- 2022-11-30: OpenAI 推出 ChatGPT，作为基于 GPT-3.5 系列模型并采用 RLHF 微调而成的免费研究预览版。 [2]
-- 2024-07-25: OpenAI 发布后来集成到 ChatGPT 中的 AI 网页搜索原型 SearchGPT。 [10]
-- 2024-10-31: OpenAI 携手 14 家公布名单的出版商合作伙伴，面向 Plus、Team 及 SearchGPT 候补名单用户推出 ChatGPT Search。 [10]
-- 2024-12-16: OpenAI 将 ChatGPT Search 扩展至 ChatGPT 可用地区的所有登录用户。 [10]
-- 2025-02-05: OpenAI 在受支持地区向所有用户免注册开放 ChatGPT Search。 [10]
-- 2025-08: OpenAI 在印度推出 ChatGPT Go，并发布编程代理规范 AGENTS.md。 [5][12]
-- 2025-08-29: OpenAI 将 ChatGPT Team 更名为 ChatGPT Business。 [7]
-- 2025-12-09: Linux Foundation 宣布成立以 OpenAI 为白金成员的 Agentic AI Foundation（AAIF），并指出 ChatGPT 已采用模型上下文协议（MCP）。 [12]
-- 2026-01-16: OpenAI 以美国地区每月 8 美元的价格在全球推出 ChatGPT Go，并宣布计划在 Free 和 Go 档位中测试广告。 [5]
-- 2026-06-24: OpenAI 停止向新创建的 ChatGPT Business 工作区提供旧版 Codex 席位类型。 [7]
-- 2026-11-25: OpenAI在12月面向Plus、Pro与Business方案推行ChatGPT与Codex共享额度(不含Instant对话)前，面向部分Pro用户启动早期推出。 [14][15]
+- 2022-11-30: OpenAI发布ChatGPT，作为基于RLHF对GPT-3.5系列微调的免费研究预览版。 [2]
+- 2024-07-25: OpenAI公布AI网页搜索原型SearchGPT，后整合至ChatGPT中。 [10]
+- 2024-10-31: OpenAI携手14家公布名称的出版商合作伙伴，面向Plus、Team和SearchGPT候补名单用户推出ChatGPT Search。 [10]
+- 2024-12-16: OpenAI将ChatGPT Search扩展至ChatGPT可用地区的所有登录用户。 [10]
+- 2025-02-05: OpenAI在支持地区向所有用户免注册开放ChatGPT Search。 [10]
+- 2025-08: OpenAI在印度推出ChatGPT Go，并发布编程智能体规范AGENTS.md。 [5][12]
+- 2025-08-29: OpenAI将ChatGPT Team更名为ChatGPT Business。 [7]
+- 2025-12-09: Linux Foundation宣布成立Agentic AI Foundation（AAIF），OpenAI作为白金成员加入，并指出ChatGPT已采用Model Context Protocol（MCP）。 [12]
+- 2026-01-16: OpenAI以美国每月8美元的价格在全球推出ChatGPT Go，并宣布计划在Free和Go层级测试广告。 [5]
+- 2026-06-24: OpenAI停止向新创建的ChatGPT Business工作区提供旧版Codex席位类型。 [7]
+- 2026-11-25: 在2026年12月面向Plus、Pro和Business方案全面推广前，OpenAI启动ChatGPT与Codex统一共享用量上限（不含Instant对话）的早期推送。 [14][15]
+- 2026-10-30: OpenAI宣布自2027年初起发布半年度Community Safety Report、收紧青少年涉武器内容限制，并报告2026年第三季度完成超过200次执法部门转介。 [18]
+- 2026-12-09: OpenAI与Moonshot宣布在个人版ChatGPT的Chat模式中推出更早期的暴力预防干预措施，新增对话内警告、终止对话和24小时临时账户停用功能。 [16][17]
 
 ## 来源
 
@@ -205,10 +216,17 @@ OpenAI 于 2022 年 11 月 30 日推出 ChatGPT，作为在 Azure AI 超级计�
 13. Supported countries and territories | OpenAI API Documentation. OpenAI. https://developers.openai.com/api/docs/supported-countries (访问于 2026-11-23; tier 3: official site)
 14. Understanding ChatGPT and Codex usage limits. OpenAI Help Center. https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits (访问于 2026-11-28; tier 3: official site)
 15. OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work. TechCrunch. 发布于 2026-11-25. https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/ (访问于 2026-11-28; tier 2: academic or news)
+16. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm | OpenAI. OpenAI. 发布于 2026-12-09. https://openai.com/index/violence-interventions-in-chatgpt/ (访问于 2026-12-10; tier 3: official site)
+17. Why ChatGPT ended your conversation or temporarily suspended your account over concerns about violence | OpenAI Help Center. OpenAI Help Center. https://help.openai.com/en/articles/20001424-why-chatgpt-ended-your-conversation-or-temporarily-suspended-your-account-over-concerns-about-violence (访问于 2026-12-10; tier 3: official site)
+18. Community safety report and new protections for teens | OpenAI. OpenAI. 发布于 2026-10-30. https://openai.com/index/community-safety-report-and-new-protections-for-teens/ (访问于 2026-12-10; tier 3: official site)
+19. Exploring legal options related to Tumbler Ridge tragedy. Government of British Columbia. 发布于 2026-07-07. https://news.gov.bc.ca/releases/2026AG0050-000799 (访问于 2026-12-10; tier 2: academic or news)
+20. OpenAI letter to Minister Solomon. OpenAI. 发布于 2026-02-26. https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf (访问于 2026-12-10; tier 3: official site)
+21. AI Safety Lab - Moonshot. Moonshot. https://moonshotteam.com/ai-safety-lab/ (访问于 2026-12-10; tier 3: official site)
+22. Tumbler Ridge shooter displayed 'threat enhancers' used by FBI: court filing | Globalnews.ca. Global News (The Canadian Press). 发布于 2026-12-09. https://globalnews.ca/news/12185506/tumbler-ridge-fbi-threat-enhancers/ (访问于 2026-12-10; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "ChatGPT." 版本 83c7452e, 2026-11-28. https://mimirwiki.com/zh/wiki/chatgpt
+Mimirwiki. "ChatGPT." 版本 8a5720fe, 2026-12-10. https://mimirwiki.com/zh/wiki/chatgpt
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/chatgpt](https://mimirwiki.com/zh/wiki/chatgpt)
