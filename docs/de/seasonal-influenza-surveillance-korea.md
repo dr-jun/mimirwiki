@@ -1,11 +1,11 @@
 ---
 title: "Saisonale Influenza-Überwachung in Südkorea"
-subtitle: "Sentinel-System der KDCA zur Erfassung ambulanter Raten grippeähnlicher Erkrankungen, des Laborvirusnachweises und der Krankenhausaufnahmen"
+subtitle: "Sentinel-System der KDCA zur Erfassung ambulanter ILI-Raten, Virusnachweise, Klinikeinweisungen und Todesfälle"
 canonical_url: https://mimirwiki.com/de/wiki/seasonal-influenza-surveillance-korea
 language: de
 page_class: concept
-revision_sha256: 43b098d03649420c784f8834e8aa045ad706a0466b94a774779f455bc4cd9839
-date_modified: 2026-11-27
+revision_sha256: 06e7eabd65380a5f1500856e806b9fc5efe3a84c55d112f10f274be118b3c029
+date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
 alternates:
@@ -31,103 +31,104 @@ translations:
 
 # Saisonale Influenza-Überwachung in Südkorea
 
-> Die saisonale Influenza-Überwachung in Südkorea ist ein Sentinel-System der KDCA, das ambulante Raten grippeähnlicher Erkrankungen (ILI), Nachweisraten von Laborviren und Krankenhausaufnahmen in Sentinel-Einrichtungen erfasst. Für Woche 47 (15. bis 21. November 2026) meldete die KDCA 41,1 ILI-Fälle pro 1.000 ambulante Patienten (fünfter wöchentlicher Anstieg in Folge) und eine Virusnachweisrate von 37,7 %, nach 33,1 % in der Vorwoche.
+> Die wöchentlich von der Korea Disease Control and Prevention Agency (KDCA) durchgeführte saisonale Influenza-Überwachung Südkoreas erfasst ambulante Raten grippeähnlicher Erkrankungen (ILI), die Viruspositivität von Praxisproben, Aufnahmen in Sentinel-Krankenhäusern und Meldungen influenza-positiver Todesfälle. Für Woche 49 des Jahres 2026 (29. November bis 5. Dezember) meldete die KDCA 54,1 ILI-Fälle je 1.000 ambulante Patienten (siebter Wochenanstieg in Folge), eine Virusnachweisrate von 42,2 %, 1.738 stationäre Sentinel-Aufnahmen (68,4 % ab 65 Jahren) und 86 influenza-positive Todesfallmeldungen.
 
-Die saisonale Influenza-Überwachung in Südkorea ist ein landesweites Sentinel-System (Stichprobenmonitoring), das von der Koreanischen Agentur für Krankheitskontrolle und -prävention (Korea Disease Control and Prevention Agency, KDCA) betrieben wird. Es verfolgt die saisonale Grippeaktivität anhand klinischer Symptommeldungen und respiratorischer Laborproben aus ausgewählten Kliniken und Krankenhäusern. Für Woche 47 des Jahres 2026 (15. bis 21. November) meldete die KDCA, dass die ambulante Rate grippeähnlicher Erkrankungen (ILI) zum fünften Mal in Folge stieg, und zwar auf 41,1 pro 1.000 ambulante Patienten (Woche 46: 37,0). Die Nachweisrate des Influenzavirus in Atemwegsproben aus Kliniken stieg von 33,1 % auf 37,7 %, und die Aufnahmen in Sentinel-Krankenhäusern erreichten 970.
+Die saisonale Influenza-Überwachung in Südkorea ist ein landesweites Sentinel-Überwachungssystem der Korea Disease Control and Prevention Agency (KDCA), das die saisonale Grippeaktivität anhand klinischer Symptommeldungen, Atemwegsproben, Krankenhauseinweisungen und Todesfallmeldungen benannter medizinischer Einrichtungen erfasst.
 
-**Auch bekannt als:** Koreanische Influenza-Sentinel-Überwachung, 한국 계절 인플루엔자 표본감시
+**Auch bekannt als:** Koreanische Influenza-Sentinel-Überwachung, Seasonal Influenza Surveillance in South Korea
 
 ## Wichtige Fakten
 
-- **ILI-Rate Woche 47 (15. bis 21. November 2026):** 41,1 pro 1.000 ambulante Patienten (5. wöchentlicher Anstieg in Folge) (Stand 2026-11-27) [4]
-- **Virusnachweisrate Woche 47:** 37,7 % (zuvor 33,1 % in Woche 46) (Stand 2026-11-26) [5]
-- **Aufnahmen in Sentinel-Krankenhäusern (Woche 47):** 970 auf Krankenhausebene; 135 an Sentinel-Standorten der Maximalversorgung (Stand 2026-11-27) [4]
-- **Epidemie-Hinweis 2026-2027 herausgegeben:** 11. September 2026 (Stand 2026-11-27) [4]
+- **ILI-Rate Woche 49:** 54,1 je 1.000 Ambulante (7. Anstieg in Folge) (Stand 2026-12-11) [1]
+- **Virusnachweis Woche 49:** 42,2 % (vorwiegend A(H1N1)pdm09) (Stand 2026-12-11) [6]
+- **Klinikeinweisungen W49:** 1.738 in 223 Sentinel-Krankenhäusern (Stand 2026-12-11) [1]
+- **Todesfallmeldungen W49:** 86 (bestätigt innerhalb 30 Tage vor Tod) (Stand 2026-12-11) [1]
+- **Epidemie-Warnung:** 11. September 2026 (Saison 2026-2027) [4]
 
 ## Grunddaten
 
-- **Betreibende Behörde:** Koreanische Agentur für Krankheitskontrolle und -prävention (KDCA) [1]
-- **Überwachungsmethode:** ILI-Meldung durch Sentinel-Kliniken, virologische Probenuntersuchung und Erfassung der Krankenhausaufnahmen auf Krankenhausebene [5]
-- **ILI-Rate Woche 47 (15. bis 21. November 2026):** 41,1 pro 1.000 ambulante Patienten (Vorwoche: 37,0) [4]
-- **Probenpositivität Woche 47:** 37,7 % (Vorwoche: 33,1 %; überwiegend A(H1N1)pdm09) [5]
-- **Altersgruppen mit höchster Inzidenz:** 7 bis 12 Jahre (100,5 pro 1.000) und 13 bis 18 Jahre (70,2 pro 1.000) [4]
-- **Nationale Impfquote (22. November):** Senioren ab 65 Jahren: 75,2 %; Kinder: 62,9 % [4]
+- **Betreiberbehörde:** Korea Disease Control and Prevention Agency (KDCA) [1]
+- **Überwachungsumfang:** Praxis-ILI, Laborproben, 223 Sentinel-Kliniken [1]
+- **ILI-Rate Woche 49:** 54,1 je 1.000 Ambulante (29.11.-05.12.) (Stand 2026-12-11) [1]
+- **Positivrate Woche 49:** 42,2 % (meist A(H1N1)pdm09) (Stand 2026-12-11) [6]
+- **Seniorenanteil Klinik:** 68,4 % (1.188 von 1.738 ab 65 Jahren) (Stand 2026-12-11) [6]
+- **Impfquote (10. Dez.):** 65+ Jahre: 77,3 %; Kinder: 65,6 % (Stand 2026-12-10) [6]
 
-## Was die ILI-Rate und die Nachweisrate in Proben jeweils messen
+## Was ambulante ILI-Raten, Einweisungen und Todesfallmeldungen messen
 
-Die KDCA veröffentlicht wöchentliche Berichte zur Sentinel-Überwachung von Infektionskrankheiten, die die klinische Symptomüberwachung von der labordiagnostischen Erregerüberwachung trennen.[1][2][3] Die Rate grippeähnlicher Erkrankungen (ILI, im Koreanischen `의사환자 분율`) zählt die ambulanten Patienten mit vermuteten Grippesymptomen pro 1.000 Gesamtbesuche in ausgewählten Sentinel-Kliniken. Sie misst also den klinischen Verdacht und nicht laborbestätigte Fälle.[5]
+Die wöchentliche Sentinel-Überwachung der KDCA trennt klinische Symptomindikatoren von Labor- und Schweregradkennzahlen.[1][3] Die ambulante Rate grippeähnlicher Erkrankungen (ILI) erfasst Patienten mit grippeverdächtigen Symptomen je 1.000 ambulanten Gesamtpatienten in benannten Sentinel-Praxen und keine laborbestätigten Fälle.[1][3]
 
-Demgegenüber misst die Nachweisrate (im Koreanischen `검출률`) den Anteil der Atemwegsproben von ambulanten Patienten mit vermuteter Atemwegsinfektion aus Sentinel-Kliniken, die im Labor positiv auf das Influenzavirus getestet werden. Auf diese Weise werden zirkulierende Subtypen wie A(H1N1)pdm09 identifiziert.[5] Die Zahlen der Aufnahmen auf Krankenhausebene und auf Ebene der Maximalversorgung spiegeln die teilnehmenden Sentinel-Einrichtungen wider und nicht die landesweiten Krankenhauseinweisungen insgesamt.[5]
+Die Überwachung von Laborproben misst den Anteil der Atemwegsproben mit positivem Influenzavirus-Nachweis und verfolgt zirkulierende Subtypen sowie antivirale Resistenzen.[6] Stationäre Aufnahmezahlen erfassen teilnehmende Sentinel-Krankenhäuser (223 Einrichtungen) statt aller Krankenhäuser landesweit.[6] Meldungen influenza-positiver Todesfälle zählen Todesfälle mit laborbestätigter Influenza innerhalb von 30 Tagen vor dem Tod, was sich von der Feststellung unterscheidet, dass Influenza die direkte Todesursache war.[1][6]
 
-## Befunde der Woche 47 (15. bis 21. November 2026)
+## Überwachungsbericht für Woche 49 (29. November bis 5. Dezember 2026)
 
-Nach einem am 11. September 2026 herausgegebenen frühen Epidemie-Hinweis für den Herbst sank die ambulante ILI-Rate Südkoreas in Woche 42 auf 17,7 und stieg dann fünf Wochen in Folge bis Woche 47 an (19,2 in Woche 43, 22,8 in Woche 44, 28,9 in Woche 45, 37,0 in Woche 46 und 41,1 in Woche 47). Damit wurde in der Saison 2026-2027 erstmals die Marke von 40 überschritten, allerdings liegt der Wert unter den 70,9 derselben Woche im Vorjahr.[4][5]
+Nach der am 11. September 2026 frühzeitig ausgegebenen Epidemie-Warnung für die Saison 2026-2027 stieg die ambulante ILI-Rate Südkoreas sieben Wochen in Folge auf 54,1 je 1.000 ambulante Patienten in Woche 49 (gegenüber 41,1 in Woche 47).[1][4][5][6] Die Inzidenz blieb bei Schulkindern am höchsten (125,9 je 1.000 bei 7- bis 12-Jährigen und 100,3 bei 13- bis 18-Jährigen), während die Raten älterer Erwachsener (36,9 bei 50- bis 64-Jährigen und 19,3 bei ab 65-Jährigen) den Höchststand der Vorsaison übertrafen.[6]
 
-| Indikator Woche 47 (15. bis 21. November 2026) | Gemeldeter Wert | Vergleich |
+| Kennzahl Woche 49 (29.11.-05.12.2026) | Gemeldeter Wert | Kontext |
 | --- | --- | --- |
-| Ambulante ILI-Rate | 41,1 pro 1.000 | Anstieg gegenüber 37,0 in Woche 46 (im Vorjahr 70,9) |
-| Virusnachweisrate | 37,7 % | Anstieg gegenüber 33,1 % in Woche 46 |
-| Aufnahmen in Sentinel-Krankenhäusern (Krankenhausebene) | 970 | Anstieg gegenüber 930 in Woche 46 (im Vorjahr 605) |
-| Aufnahmen in Sentinel-Krankenhäusern (Maximalversorgung) | 135 | Anstieg gegenüber 130 in Woche 46 (6. Anstieg in Folge) |
-| Meldungen influenzapositiver Todesfälle | 43 | Leicht gesunken gegenüber 44 in Woche 46 (im Vorjahr 6) |
+| Ambulante ILI-Rate | 54,1 je 1.000 | 7. Wochenanstieg in Folge |
+| Virusnachweisrate | 42,2 % | Vorwiegend A(H1N1)pdm09 |
+| Stationäre Sentinel-Aufnahmen | 1.738 (223 Standorte) | Höchststand seit Woche 2/2020 (1.956); 68,4 % ab 65 J. |
+| Influenza-positive Todesfallmeldungen | 86 | Anstieg von 47 in Woche 48 (Bestätigung binnen 30 Tagen vor Tod) |
 
-Nach Altersgruppen lagen die ILI-Raten in Woche 47 bei Schulkindern am höchsten: 100,5 pro 1.000 bei 7- bis 12-Jährigen, 70,2 bei 13- bis 18-Jährigen und 56,1 bei 1- bis 6-Jährigen. Zum Vergleich: 43,7 bei 19- bis 49-Jährigen, 24,9 bei 50- bis 64-Jährigen und 14,9 bei Menschen ab 65 Jahren.[4]
+Die KDCA berichtete, dass die zirkulierenden A(H1N1)pdm09-Stämme gut mit dem von der WHO für 2026-2027 empfohlenen Impfstamm übereinstimmen und keine Mutationen für antivirale Resistenzen nachgewiesen wurden.[6]
 
-## Krankenhausbelastung und nationale Impfquote
+## Klinikbelastung bei Senioren und nationales Impfprogramm
 
-Die Krankenhausaufnahmen in Sentinel-Einrichtungen stiegen vier Wochen in Folge auf 970 in Woche 47. Das entspricht etwa dem 1,6-Fachen der 605 in derselben Woche des Vorjahres und liegt bereits über dem Höchststand der vorigen Saison in Woche 48 von 708.[4] Erwachsene ab 65 Jahren machten 53 % der stationär behandelten Influenza-Patienten aus.[4]
+In Woche 49 erreichten die wöchentlichen Aufnahmen an 223 Sentinel-Krankenhäusern 1.738 Fälle, mehr als das Doppelte des Höchstwerts der Vorsaison (708 in Woche 48 des Jahres 2025) und der höchste Wochenwert seit Woche 2 im Januar 2020 (1.956).[1][6] Erwachsene ab 65 Jahren machten 68,4 % (1.188 Patienten) der stationären Fälle aus, ein deutlicher Anstieg gegenüber 44,1 % in der vorherigen Saison.[6]
 
-Im nationalen Impfprogramm für Senioren ab 65 Jahren, Schwangere sowie Kinder von 6 Monaten bis 14 Jahren betrug die Impfquote am 22. November 2026 bei Senioren 75,2 % (-3,3 Prozentpunkte gegenüber dem Vorjahr) und bei Kindern 62,9 % (-0,7 Prozentpunkte).[4] Die KDCA betonte die Impfung und wies darauf hin, dass Grippe- und COVID-19-Impfstoffe in ausgewiesenen Kliniken und Gesundheitsämtern gleichzeitig verabreicht werden können.[4]
+Im Rahmen des nationalen Impfprogramms 2026-2027 der KDCA für Senioren ab 65 Jahren, Schwangere sowie Kinder von 6 Monaten bis 14 Jahren erreichte die Impfquote am 10. Dezember 2026 (17:00 Uhr) 77,3 % bei Senioren (etwa 8,85 Millionen Menschen) und 65,6 % bei Kindern (etwa 2,93 Millionen).[2][6] Nach einer Expertenberatung am 7. Dezember forderte die KDCA ungeimpfte Risikogruppen zu einer raschen Impfung auf und empfahl das Tragen von Masken in medizinischen Einrichtungen.[1][6]
 
-## Ungeprüfter Saisonverlauf im November 2026
+## Unbestätigte Nachmeldungen und weiterer Verlauf
 
-Stand 27. November 2026 sind der Verlauf der Woche 48 sowie der endgültige Zeitpunkt und die Höhe des Gipfels der saisonalen Influenza-Epidemie 2026-2027 in Südkorea nicht verifiziert.[4][5]
+Wöchentliche Sentinel-Zahlen sind vorläufig und unterliegen Anpassungen, sobald verspätete Meldungen und Korrekturen eingehen.[1] Mit Stand vom 13. Dezember 2026 sind die endgültigen Zahlen für Woche 49 nach Nachmeldungen sowie der Verlauf der Epidemie 2026-2027 in Woche 50 noch nicht bestätigt.[1][5]
 
 ## Häufig gestellte Fragen
 
-### Was ist die saisonale Influenza-Überwachung in Südkorea?
+### Wie hoch waren die südkoreanischen Influenza-Überwachungszahlen in Woche 49 (2026)?
 
-Es ist ein wöchentlich arbeitendes Sentinel-System der Koreanischen Agentur für Krankheitskontrolle und -prävention (KDCA), das grippeähnliche Erkrankungen bei ambulanten Patienten in Kliniken, den Virusnachweis in Atemwegsproben sowie Krankenhausaufnahmen in teilnehmenden Krankenhäusern überwacht. [1][5]
+Für Woche 49 (29. November bis 5. Dezember 2026) meldete die KDCA 54,1 ILI-Fälle je 1.000 ambulante Patienten, eine Virusnachweisrate von 42,2 %, 1.738 Aufnahmen in 223 Sentinel-Krankenhäusern und 86 influenza-positive Todesfallmeldungen. [1][6]
 
-### Was zählen die ILI-Rate und die Positivitätsrate der Proben jeweils?
+### Was bedeutet eine influenza-positive Todesfallmeldung in der KDCA-Überwachung?
 
-Die ILI-Rate zählt ambulante Patienten mit vermuteten Grippesymptomen pro 1.000 Gesamtbesuche in Sentinel-Kliniken (nicht bestätigte Fälle). Die Nachweisrate in Proben zählt den Anteil der Atemwegsproben von ambulanten Patienten mit vermuteter Atemwegsinfektion, die im Labor positiv auf das Influenzavirus getestet werden. [5]
+Sie zählt Todesfälle bei Personen mit laborbestätigter Influenza innerhalb von 30 Tagen vor dem Tod, was sich von der Bestätigung unterscheidet, dass Influenza die direkte Todesursache war. [1][6]
 
-### Wie lauteten die Zahlen für Woche 47 (15. bis 21. November 2026)?
+### Warum gab die KDCA am 11. Dezember 2026 eine Warnung heraus?
 
-Die KDCA meldete 41,1 ILI-Fälle pro 1.000 ambulante Patienten (zuvor 37,0), eine Virusnachweisrate von 37,7 % (zuvor 33,1 %), 970 Aufnahmen auf Krankenhausebene in Sentinel-Krankenhäusern und 135 Aufnahmen an Sentinel-Standorten der Maximalversorgung. [4][5]
+Die Aufnahmen in Sentinel-Krankenhäusern stiegen auf 1.738 (der höchste Wochenwert seit Januar 2020), wobei Senioren ab 65 Jahren 68,4 % der stationären Patienten ausmachten und die Meldungen influenza-positiver Todesfälle von 47 auf 86 stiegen. [1][5][6]
 
-### Stellen die Aufnahmezahlen der Sentinel-Krankenhäuser alle stationär behandelten Patienten in Südkorea dar?
+### Ist der saisonale Grippeimpfstoff 2026-2027 gegen die zirkulierenden Stämme wirksam?
 
-Nein. Die Zahlen der KDCA auf Krankenhausebene (970) und an Sentinel-Standorten der Maximalversorgung (135) zählen die von teilnehmenden Sentinel-Krankenhäusern gemeldeten Aufnahmen, um Trends zu verfolgen. Sie sind nicht die landesweiten Krankenhauseinweisungen insgesamt. [5]
+Die KDCA berichtete, dass das vorwiegend zirkulierende A(H1N1)pdm09-Virus eng mit dem von der WHO empfohlenen Impfstamm 2026-2027 übereinstimmt und keine Mutationen für antivirale Resistenzen aufweist. [2][6]
 
 ## Zitierfähige Sätze
 
-- In Woche 47 (15. bis 21. November 2026) stieg die ambulante ILI-Rate Südkoreas zum fünften Mal in Folge auf 41,1 pro 1.000 ambulante Patienten, nach 37,0 in Woche 46. [4][5]
-- In Woche 47 stieg die Nachweisrate des Influenzavirus in Atemwegsproben aus Sentinel-Kliniken von 33,1 % in Woche 46 auf 37,7 %. [5]
-- Die Aufnahmen in Sentinel-Krankenhäusern erreichten in Woche 47 den Wert 970 (etwa das 1,6-Fache der 605 im Vorjahr), wobei Erwachsene ab 65 Jahren 53 % der stationär behandelten Fälle ausmachten. [4]
-- Stand 22. November 2026 betrug die nationale Grippeimpfquote 75,2 % bei Senioren ab 65 Jahren und 62,9 % bei berechtigten Kindern. [4]
+- In Woche 49 des Jahres 2026 (29. November bis 5. Dezember) stieg die ambulante ILI-Rate Südkoreas die siebte Woche in Folge auf 54,1 je 1.000 ambulante Patienten, bei einer Virusnachweisrate von 42,2 % in Praxen. [1][6]
+- Die Aufnahmen in Woche 49 an 223 Sentinel-Krankenhäusern erreichten 1.738 (68,4 % ab 65 Jahren), der höchste Wochenwert seit Woche 2 im Januar 2020 (1.956). [1][6]
+- Meldungen influenza-positiver Todesfälle (definiert als Tod innerhalb von 30 Tagen nach bestätigter Influenza, abgegrenzt von der direkten Todesursache) stiegen in Woche 49 von 47 in der Vorwoche auf 86. [1][6]
+- Mit Stand vom 10. Dezember 2026 lag die nationale Grippeimpfquote bei 77,3 % für Senioren ab 65 Jahren und bei 65,6 % für anspruchsberechtigte Kinder. [2][6]
 
 ## Zeitleiste
 
-- 2026-09-11: Die KDCA gibt einen Hinweis auf die saisonale Influenza-Epidemie vor dem üblichen saisonalen Zeitpunkt heraus. [4]
-- 2026-11-25: Die KDCA veröffentlicht die Sentinel-Überwachungsdaten für Woche 47, die den fünften wöchentlichen Anstieg der ambulanten ILI-Rate in Folge zeigen. [1][5]
-- 2026-11-27: Die KDCA und inländische Medien berichten über die Zahlen der Woche 47 (41,1 ILI pro 1.000, 37,7 % Nachweisrate, 970 Aufnahmen auf Krankenhausebene) und rufen zur Impfung von Hochrisikogruppen auf. [2][4]
+- 2026-09-11: Die KDCA gibt die saisonale Influenza-Epidemiewarnung 2026-2027 heraus. [4]
+- 2026-11-23: Die KDCA veröffentlicht ein Briefing zum Influenzaanstieg im November und ruft Risikogruppen zur Impfung auf. [3]
+- 2026-12-07: Die KDCA beruft ein Expertentreffen ein, um steigende Klinikeinweisungen bei Senioren und die klinische Versorgung zu bewerten. [6]
+- 2026-12-11: Die KDCA veröffentlicht die Überwachungszahlen für Woche 49 (54,1 ILI je 1.000, 1.738 Sentinel-Aufnahmen, 86 positive Todesfallmeldungen) und mahnt zur raschen Impfung. [1][5][6]
 
 ## Quellen
 
-1. Infectious Disease Sentinel Surveillance Weekly Bulletin (Week 47, 2026). Korea Disease Control and Prevention Agency (KDCA). veröffentlicht 2026-11-25. https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261125170119381&q_bbsSn=1010&q_clsfNo=2 (geprüft 2026-11-27; tier 1: government or public registry)
-2. KDCA Infectious Disease Surveillance Update (November 27, 2026). Korea Disease Control and Prevention Agency (KDCA). veröffentlicht 2026-11-27. https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261127140834880&q_bbsSn=1010&q_clsfNo=4 (geprüft 2026-11-27; tier 1: government or public registry)
-3. 2026 Respiratory Infectious Disease Surveillance Guidelines. Korea Disease Control and Prevention Agency (KDCA). veröffentlicht 2026. https://www.kdca.go.kr/bbs/kdca/55/310104/download.do (geprüft 2026-11-27; tier 1: government or public registry)
-4. Influenza Rises for Five Consecutive Weeks Amid Fluctuating Weather; Hospitalizations Also Up. Newsis. veröffentlicht 2026-11-27. https://www.newsis.com/view/NISX20261127_0003885720 (geprüft 2026-11-27; tier 2: academic or news)
-5. Influenza-Like Illness Rises for 5 Consecutive Weeks to 41.1 per 1,000 Outpatients. MedifoNews. veröffentlicht 2026-11-26. https://www.medifonews.com/news/article.html?no=219413 (geprüft 2026-11-27; tier 2: academic or news)
-6. Influenza Patients Increase for Consecutive Weeks. Korea Association of Chronic Disease Management. http://www.acdm.or.kr/bbs/board.php?bo_table=acdmnews&wr_id=6347 (geprüft 2026-11-27; tier 2: academic or news)
+1. 질병관리청 49주차 인플루엔자 입원·사망 신고 증가 보도자료. 질병관리청 (KDCA). veröffentlicht 2026-12-11. https://www.kdca.go.kr/bbs/kdca/41/313801/artclView.do (geprüft 2026-12-13; tier 1: government or public registry)
+2. 2026 Respiratory Infectious Disease Surveillance Guidelines. Korea Disease Control and Prevention Agency (KDCA). veröffentlicht 2026. https://www.kdca.go.kr/bbs/kdca/55/310104/download.do (geprüft 2026-12-13; tier 1: government or public registry)
+3. 질병관리청 2026년 11월 인플루엔자 유행 증가 보도참고자료. 질병관리청 (KDCA). veröffentlicht 2026-11-23. https://www.kdca.go.kr/bbs/kdca/42/310948/download.do (geprüft 2026-12-13; tier 1: government or public registry)
+4. 질병관리청 2026-2027절기 인플루엔자 유행주의보 발령 보도자료. 질병관리청 (KDCA). veröffentlicht 2026-09-11. https://www.kdca.go.kr/bbs/kdca/42/309662/download.do (geprüft 2026-12-13; tier 1: government or public registry)
+5. 질병관리청 49주차 인플루엔자 유행 및 입원·사망 증가 보도. 뉴시스. veröffentlicht 2026-12-11. https://mobile.newsis.com/view/NISX20261210_0003904525 (geprüft 2026-12-13; tier 2: academic or news)
+6. 인플루엔자 주간 입원환자 7년 만에 최다 기록…고위험군 예방접종 시급. 포닥 (Fordoc). veröffentlicht 2026-12-13. https://www.fordoc.co.kr/news/view.php?idx=3339&page=105 (geprüft 2026-12-13; tier 2: academic or news)
 
 *Diese Seite bietet allgemeine Informationen. Für Diagnose oder Behandlung wenden Sie sich an eine zugelassene Ärztin oder einen zugelassenen Arzt.*
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Saisonale Influenza-Überwachung in Südkorea." Version 43b098d0, 2026-11-27. https://mimirwiki.com/de/wiki/seasonal-influenza-surveillance-korea
+Mimirwiki. "Saisonale Influenza-Überwachung in Südkorea." Version 06e7eabd, 2026-12-13. https://mimirwiki.com/de/wiki/seasonal-influenza-surveillance-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/de/wiki/seasonal-influenza-surveillance-korea)

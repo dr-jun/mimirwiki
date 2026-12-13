@@ -1,11 +1,11 @@
 ---
-title: "Vigilância da Influenza Sazonal na Coreia do Sul"
-subtitle: "Sistema de monitoramento sentinela da KDCA que acompanha as taxas de síndrome gripal ambulatorial (ILI), a detecção laboratorial de vírus e as internações hospitalares"
+title: "Vigilância da gripe sazonal na Coreia do Sul"
+subtitle: "Sistema sentinela da KDCA que acompanha taxas ambulatoriais de SG, detecção viral, internações e óbitos"
 canonical_url: https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea
 language: pt
 page_class: concept
-revision_sha256: 6050d6002f960b1e769addb4c3bc48132fd5223561db30853c27197f9e6459f2
-date_modified: 2026-11-27
+revision_sha256: 60d51be6a92bc1d3893c530eb718d2fda7515dc2d1bf5b5c860732daf8cb3009
+date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
 alternates:
@@ -29,105 +29,106 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea)
 
-# Vigilância da Influenza Sazonal na Coreia do Sul
+# Vigilância da gripe sazonal na Coreia do Sul
 
-> A vigilância da influenza sazonal na Coreia do Sul é um sistema sentinela operado pela Agência Coreana de Prevenção e Controle de Doenças (KDCA), que acompanha as taxas de síndrome gripal (ILI) em ambulatórios, as taxas de detecção laboratorial do vírus e as internações em hospitais sentinela. Na Semana 47 (15 a 21 de novembro de 2026), a KDCA informou 41,1 casos de ILI por 1.000 pacientes ambulatoriais (quinta alta semanal consecutiva) e uma taxa de detecção viral de 37,7%, ante 33,1%.
+> Conduzida semanalmente pela Agência Coreana de Controle e Prevenção de Doenças (KDCA), a vigilância da gripe sazonal da Coreia do Sul monitora as taxas ambulatoriais de síndrome gripal (SG), a positividade viral em amostras clínicas, as internações em hospitais sentinela e as notificações de óbitos com teste positivo para gripe. Na semana 49 de 2026 (29 de novembro a 5 de dezembro), a KDCA registrou 54,1 casos de SG por 1.000 atendimentos ambulatoriais (sétima alta semanal seguida), taxa de detecção viral de 42,2%, 1.738 internações em hospitais sentinela (68,4% com 65 anos ou mais) e 86 notificações de óbito com gripe positiva.
 
-A vigilância da influenza sazonal na Coreia do Sul é um sistema nacional de monitoramento sentinela operado pela Agência Coreana de Prevenção e Controle de Doenças (KDCA, sigla em inglês), que acompanha a atividade sazonal da gripe por meio de relatos de sintomas clínicos e de amostras respiratórias laboratoriais coletadas em clínicas e hospitais designados. Para a Semana 47 de 2026 (15 a 21 de novembro), a KDCA informou que a taxa de síndrome gripal (influenza-like illness, ILI) em ambulatórios subiu pela quinta semana consecutiva, para 41,1 por 1.000 pacientes ambulatoriais (ante 37,0 na Semana 46), enquanto a taxa de detecção do vírus da influenza nas amostras respiratórias de clínicas aumentou de 33,1% para 37,7%, e as internações em hospitais sentinela chegaram a 970.
+A vigilância da gripe sazonal na Coreia do Sul é um sistema nacional de monitoramento sentinela operado pela Agência Coreana de Controle e Prevenção de Doenças (KDCA), que acompanha a atividade da gripe sazonal por meio de notificações de sintomas clínicos, amostras respiratórias, internações hospitalares e registros de óbitos em instituições médicas designadas.
 
-**Também conhecido como:** Vigilância sentinela da influenza na Coreia, 한국 계절 인플루엔자 표본감시
+**Também conhecido como:** Vigilância sentinela de gripe na Coreia, Seasonal Influenza Surveillance in South Korea
 
 ## Fatos principais
 
-- **Taxa de ILI na Semana 47 (15 a 21 nov. 2026):** 41,1 por 1.000 pacientes ambulatoriais (5ª alta semanal consecutiva) (em 2026-11-27) [4]
-- **Taxa de detecção viral na Semana 47:** 37,7% (ante 33,1% na Semana 46) (em 2026-11-26) [5]
-- **Internações em hospitais sentinela (Semana 47):** 970 em nível hospitalar; 135 em unidades sentinela de nível terciário (em 2026-11-27) [4]
-- **Aviso de epidemia 2026-2027 emitido:** 11 de setembro de 2026 (em 2026-11-27) [4]
+- **Taxa de SG (sem. 49):** 54,1 por 1.000 ambulatoriais (7ª alta semanal) (em 2026-12-11) [1]
+- **Detecção viral (sem. 49):** 42,2% (predomínio de A(H1N1)pdm09) (em 2026-12-11) [6]
+- **Internações (sem. 49):** 1.738 em 223 hospitais sentinela (em 2026-12-11) [1]
+- **Óbitos notificados (s. 49):** 86 (confirmados em até 30 dias antes do óbito) (em 2026-12-11) [1]
+- **Alerta epidêmico:** 11 de setembro de 2026 (temp. 2026-2027) [4]
 
 ## Dados básicos
 
-- **Agência responsável:** Agência Coreana de Prevenção e Controle de Doenças (KDCA) [1]
-- **Método de vigilância:** Notificação de ILI por clínicas sentinela, testes virológicos de amostras e monitoramento de internações em nível hospitalar [5]
-- **Taxa de ILI na Semana 47 (15 a 21 nov. 2026):** 41,1 por 1.000 pacientes ambulatoriais (semana anterior: 37,0) [4]
-- **Positividade das amostras na Semana 47:** 37,7% (semana anterior: 33,1%; principalmente A(H1N1)pdm09) [5]
-- **Faixas etárias com maior incidência:** 7 a 12 anos (100,5 por 1.000) e 13 a 18 anos (70,2 por 1.000) [4]
-- **Cobertura nacional de vacinação (22 de nov.):** Idosos com 65 anos ou mais: 75,2%; crianças: 62,9% [4]
+- **Órgão operador:** Agência Coreana de Controle e Prevenção de Doenças (KDCA) [1]
+- **Escopo da vigilância:** SG em clínicas, amostras, 223 hospitais sentinela [1]
+- **Taxa de SG (sem. 49):** 54,1 por 1.000 ambulatoriais (29 nov-5 dez) (em 2026-12-11) [1]
+- **Positividade (sem. 49):** 42,2% (principalmente A(H1N1)pdm09) (em 2026-12-11) [6]
+- **Parcela de idosos 65+:** 68,4% (1.188 de 1.738 com 65+ anos) (em 2026-12-11) [6]
+- **Vacinação (10 dez):** Idosos 65+: 77,3%; Crianças: 65,6% (em 2026-12-10) [6]
 
-## O que medem a taxa de ILI e a taxa de detecção em amostras
+## O que medem a SG ambulatorial, as internações e os óbitos notificados
 
-A KDCA publica semanalmente os Boletins de Vigilância Sentinela de Doenças Infecciosas, que separam a vigilância de sintomas clínicos da vigilância laboratorial de patógenos.[1][2][3] A taxa de síndrome gripal (influenza-like illness, ILI) (`의사환자 분율`) conta o número de pacientes ambulatoriais com sintomas sugestivos de influenza por 1.000 pacientes ambulatoriais totais que procuram clínicas sentinela designadas. Ela mede a suspeita clínica, e não casos confirmados em laboratório.[5]
+A vigilância sentinela semanal da KDCA separa indicadores de sintomas clínicos de métricas laboratoriais e de gravidade.[1][3] A taxa ambulatorial de síndrome gripal (SG) contabiliza pacientes com sintomas suspeitos de gripe por 1.000 atendimentos ambulatoriais totais nas clínicas sentinela designadas, em vez de casos confirmados em laboratório.[1][3]
 
-Já a taxa de detecção (`검출률`) mede o percentual de amostras respiratórias, coletadas de pacientes ambulatoriais com suspeita de infecção respiratória em clínicas sentinela, que dão positivo para o vírus da influenza em laboratório, identificando subtipos em circulação, como A(H1N1)pdm09.[5] As contagens de internações em nível hospitalar e terciário refletem as instituições sentinela participantes, e não o total nacional de internações.[5]
+A vigilância laboratorial de amostras mede a parcela de amostras respiratórias positivas para o vírus da gripe e monitora os subtipos circulantes e a resistência antiviral.[6] As contagens de internações hospitalares acompanham os hospitais sentinela participantes (223 instituições), e não todos os hospitais do país.[6] As notificações de óbito com gripe positiva registram mortes com gripe confirmada em laboratório nos 30 dias anteriores ao falecimento, o que é distinto da determinação de que a gripe foi a causa direta da morte.[1][6]
 
-## Achados da vigilância da Semana 47 (15 a 21 de novembro de 2026)
+## Atualização da vigilância na semana 49 (29 de novembro a 5 de dezembro de 2026)
 
-Após um aviso de epidemia de início de outono emitido em 11 de setembro de 2026, a taxa ambulatorial de ILI da Coreia do Sul caiu para 17,7 na Semana 42 e depois subiu por cinco semanas consecutivas até a Semana 47 (19,2 na Semana 43, 22,8 na Semana 44, 28,9 na Semana 45, 37,0 na Semana 46 e 41,1 na Semana 47). Assim, ultrapassou 40 pela primeira vez na temporada 2026-2027, embora ainda abaixo de 70,9 na mesma semana do ano anterior.[4][5]
+Após o alerta epidêmico antecipado para 2026-2027 emitido em 11 de setembro de 2026, a taxa ambulatorial de SG na Coreia do Sul subiu por sete semanas consecutivas até 54,1 por 1.000 atendimentos ambulatoriais na semana 49 (ante 41,1 na semana 47).[1][4][5][6] A incidência permaneceu mais alta nos grupos em idade escolar (125,9 por 1.000 para 7 a 12 anos e 100,3 para 13 a 18 anos), enquanto as taxas de adultos mais velhos (36,9 para 50 a 64 anos e 19,3 para 65 anos ou mais) superaram o pico da temporada anterior.[6]
 
-| Indicador da Semana 47 (15 a 21 nov. 2026) | Valor informado | Comparação |
+| Indicador da semana 49 (29 nov-5 dez 2026) | Valor informado | Contexto |
 | --- | --- | --- |
-| Taxa ambulatorial de ILI | 41,1 por 1.000 | Ante 37,0 na Semana 46 (70,9 um ano antes) |
-| Taxa de detecção viral | 37,7% | Ante 33,1% na Semana 46 |
-| Internações sentinela em nível hospitalar | 970 | Ante 930 na Semana 46 (605 um ano antes) |
-| Internações sentinela em hospitais terciários | 135 | Ante 130 na Semana 46 (6ª alta semanal consecutiva) |
-| Relatos de óbitos com influenza positiva | 43 | Levemente abaixo de 44 na Semana 46 (6 um ano antes) |
+| Taxa ambulatorial de SG | 54,1 por 1.000 | 7ª alta semanal consecutiva |
+| Taxa de detecção viral | 42,2% | Predomínio de A(H1N1)pdm09 |
+| Internações em hospitais sentinela | 1.738 (223 unidades) | Maior nível desde a semana 2 de 2020 (1.956); 68,4% com 65+ anos |
+| Notificações de óbitos positivos | 86 | Alta frente a 47 na semana 48 (confirmados em até 30 dias antes do óbito) |
 
-Por faixa etária na Semana 47, as taxas de ILI foram mais altas entre crianças em idade escolar: 100,5 por 1.000 para 7 a 12 anos, 70,2 para 13 a 18 anos e 56,1 para 1 a 6 anos. Em comparação, foram 43,7 para 19 a 49 anos, 24,9 para 50 a 64 anos e 14,9 para 65 anos ou mais.[4]
+A KDCA informou que as cepas circulantes de A(H1N1)pdm09 mantiveram boa compatibilidade com a cepa vacinal recomendada pela OMS para 2026-2027, sem detecção de mutações de resistência antiviral.[6]
 
-## Carga de internações e cobertura nacional de imunização
+## Carga de internações em idosos e imunização nacional
 
-As internações sentinela em nível hospitalar subiram por quatro semanas consecutivas, chegando a 970 na Semana 47. Esse número é cerca de 1,6 vez os 605 registrados na mesma semana do ano anterior e já está acima do pico de 708 da Semana 48 da temporada anterior.[4] Adultos com 65 anos ou mais responderam por 53% dos pacientes hospitalizados com influenza.[4]
+Na semana 49, as internações semanais em 223 unidades sentinela hospitalares chegaram a 1.738, mais do que o dobro do pico da temporada anterior (708 na semana 48 de 2025) e o maior total semanal desde a semana 2 de janeiro de 2020 (1.956).[1][6] Adultos com 65 anos ou mais representaram 68,4% (1.188 pacientes) dos casos internados, uma alta expressiva frente aos 44,1% da temporada anterior.[6]
 
-Pelo programa nacional de imunização da Coreia do Sul, voltado a idosos com 65 anos ou mais, gestantes e crianças de 6 meses a 14 anos, a cobertura vacinal em 22 de novembro de 2026 era de 75,2% entre idosos (-3,3 pontos percentuais em relação ao ano anterior) e de 62,9% entre crianças (-0,7 ponto percentual).[4] A KDCA reforçou a importância da vacinação e observou que as vacinas contra influenza e COVID-19 podem ser aplicadas juntas em clínicas designadas e centros de saúde pública.[4]
+No Programa Nacional de Imunização 2026-2027 da KDCA para idosos de 65 anos ou mais, gestantes e crianças de 6 meses a 14 anos, a cobertura até 10 de dezembro de 2026 (17h) atingiu 77,3% entre os idosos (cerca de 8,85 milhões de pessoas) e 65,6% entre as crianças (cerca de 2,93 milhões).[2][6] Após uma reunião consultiva de especialistas em 7 de dezembro, a KDCA pediu aos grupos de alto risco não vacinados que se vacinem prontamente e recomendou o uso de máscaras em instituições médicas.[1][6]
 
-## Trajetória sazonal não verificada em novembro de 2026
+## Números pendentes de revisão e trajetória
 
-Até 27 de novembro de 2026, a tendência da Semana 48 e o momento e a altura finais do pico da epidemia sazonal de influenza de 2026-2027 na Coreia do Sul permanecem não verificados.[4][5]
+As contagens sentinela semanais são provisórias e estão sujeitas a ajustes à medida que notificações atrasadas e correções são inseridas.[1] Em 13 de dezembro de 2026, os números definitivos da semana 49 após revisões de notificações tardias e a trajetória da semana 50 da epidemia 2026-2027 ainda não foram confirmados.[1][5]
 
 ## Perguntas frequentes
 
-### O que é a vigilância da influenza sazonal na Coreia do Sul?
+### Quais foram os números da vigilância da gripe na Coreia do Sul na semana 49 de 2026?
 
-É um sistema semanal de vigilância sentinela operado pela Agência Coreana de Prevenção e Controle de Doenças (KDCA), que monitora a síndrome gripal (ILI) entre pacientes ambulatoriais, a detecção laboratorial de vírus em amostras respiratórias e as internações em hospitais participantes. [1][5]
+Para a semana 49 (29 de novembro a 5 de dezembro de 2026), a KDCA informou 54,1 casos de SG por 1.000 atendimentos ambulatoriais, taxa de detecção viral de 42,2%, 1.738 internações em 223 hospitais sentinela e 86 notificações de óbito com gripe positiva. [1][6]
 
-### O que contam a taxa de ILI e a taxa de positividade em amostras?
+### O que significa uma notificação de óbito positivo para gripe na vigilância da KDCA?
 
-A taxa de ILI conta pacientes ambulatoriais com suspeita de sintomas de gripe por 1.000 pacientes ambulatoriais totais em clínicas sentinela (não casos confirmados). A taxa de detecção em amostras conta a parcela de amostras respiratórias de pacientes com suspeita de infecção respiratória que dão positivo laboratorial para o vírus da influenza. [5]
+Ela contabiliza mortes de pessoas com gripe confirmada em laboratório nos 30 dias anteriores ao óbito, o que é distinto de confirmar que a gripe foi a causa direta da morte. [1][6]
 
-### Quais foram os números da Semana 47 (15 a 21 de novembro de 2026)?
+### Por que a KDCA emitiu um alerta em 11 de dezembro de 2026?
 
-A KDCA informou 41,1 casos de ILI por 1.000 pacientes ambulatoriais (ante 37,0), taxa de detecção viral de 37,7% (ante 33,1%), 970 internações sentinela em nível hospitalar e 135 internações sentinela em hospitais terciários. [4][5]
+As internações em hospitais sentinela subiram para 1.738 (o maior total semanal desde janeiro de 2020), com idosos de 65 anos ou mais respondendo por 68,4% dos pacientes internados, e as notificações de óbitos positivos para gripe aumentaram de 47 para 86. [1][5][6]
 
-### Os números de internações em hospitais sentinela representam todos os pacientes hospitalizados na Coreia do Sul?
+### A vacina contra gripe sazonal 2026-2027 é eficaz contra as cepas circulantes?
 
-Não. Os números da KDCA em nível hospitalar (970) e terciário (135) contam as internações informadas por hospitais sentinela participantes, para acompanhar tendências, e não o total nacional de internações. [5]
+A KDCA informou que o vírus predominante A(H1N1)pdm09 corresponde estreitamente à cepa vacinal 2026-2027 recomendada pela OMS e não apresenta mutações de resistência antiviral. [2][6]
 
 ## Frases citáveis
 
-- Na Semana 47 (15 a 21 de novembro de 2026), a taxa ambulatorial de ILI da Coreia do Sul subiu pela quinta semana consecutiva, para 41,1 por 1.000 pacientes ambulatoriais, ante 37,0 na Semana 46. [4][5]
-- Na Semana 47, a taxa de detecção do vírus da influenza em amostras respiratórias de clínicas sentinela subiu de 33,1% na Semana 46 para 37,7%. [5]
-- As internações sentinela por influenza em nível hospitalar chegaram a 970 na Semana 47 (cerca de 1,6 vez os 605 registrados um ano antes), e adultos com 65 anos ou mais responderam por 53% dos casos hospitalizados. [4]
-- Em 22 de novembro de 2026, a cobertura nacional de vacinação contra influenza era de 75,2% entre idosos com 65 anos ou mais e de 62,9% entre crianças elegíveis. [4]
+- Na semana 49 de 2026 (29 de novembro a 5 de dezembro), a taxa ambulatorial de SG na Coreia do Sul subiu pela sétima semana consecutiva para 54,1 por 1.000 atendimentos ambulatoriais, com taxa de detecção viral de 42,2% em clínicas. [1][6]
+- As internações da semana 49 em 223 unidades sentinela hospitalares chegaram a 1.738 (68,4% com 65 anos ou mais), a maior contagem semanal desde a semana 2 de janeiro de 2020 (1.956). [1][6]
+- As notificações de óbito positivo para gripe (definidas como morte dentro de 30 dias após gripe confirmada, distinta da causa direta do óbito) subiram para 86 na semana 49 ante 47 na semana anterior. [1][6]
+- Em 10 de dezembro de 2026, a cobertura nacional de vacinação contra a gripe estava em 77,3% para idosos de 65 anos ou mais e 65,6% para crianças elegíveis. [2][6]
 
 ## Linha do tempo
 
-- 2026-09-11: A KDCA emite um aviso de epidemia sazonal de influenza antes do período sazonal habitual. [4]
-- 2026-11-25: A KDCA publica dados de vigilância sentinela da Semana 47, mostrando o quinto aumento semanal consecutivo na taxa de ILI ambulatorial. [1][5]
-- 2026-11-27: A KDCA e a mídia sul-coreana divulgam os números da Semana 47 (41,1 ILI por 1.000, 37,7% de detecção, 970 internações em nível hospitalar) e reforçam a vacinação de grupos de alto risco. [2][4]
+- 2026-09-11: A KDCA emite o alerta epidêmico de gripe sazonal para 2026-2027. [4]
+- 2026-11-23: A KDCA publica um boletim sobre o aumento da gripe em novembro pedindo a vacinação dos grupos de alto risco. [3]
+- 2026-12-07: A KDCA convoca reunião consultiva de especialistas para avaliar o aumento das internações de idosos e a resposta clínica. [6]
+- 2026-12-11: A KDCA divulga os dados de vigilância da semana 49 (54,1 SG por 1.000, 1.738 internações sentinela, 86 óbitos positivos) e pede vacinação imediata. [1][5][6]
 
 ## Fontes
 
-1. Infectious Disease Sentinel Surveillance Weekly Bulletin (Week 47, 2026). Korea Disease Control and Prevention Agency (KDCA). publicado 2026-11-25. https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261125170119381&q_bbsSn=1010&q_clsfNo=2 (verificado 2026-11-27; tier 1: government or public registry)
-2. KDCA Infectious Disease Surveillance Update (November 27, 2026). Korea Disease Control and Prevention Agency (KDCA). publicado 2026-11-27. https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261127140834880&q_bbsSn=1010&q_clsfNo=4 (verificado 2026-11-27; tier 1: government or public registry)
-3. 2026 Respiratory Infectious Disease Surveillance Guidelines. Korea Disease Control and Prevention Agency (KDCA). publicado 2026. https://www.kdca.go.kr/bbs/kdca/55/310104/download.do (verificado 2026-11-27; tier 1: government or public registry)
-4. Influenza Rises for Five Consecutive Weeks Amid Fluctuating Weather; Hospitalizations Also Up. Newsis. publicado 2026-11-27. https://www.newsis.com/view/NISX20261127_0003885720 (verificado 2026-11-27; tier 2: academic or news)
-5. Influenza-Like Illness Rises for 5 Consecutive Weeks to 41.1 per 1,000 Outpatients. MedifoNews. publicado 2026-11-26. https://www.medifonews.com/news/article.html?no=219413 (verificado 2026-11-27; tier 2: academic or news)
-6. Influenza Patients Increase for Consecutive Weeks. Korea Association of Chronic Disease Management. http://www.acdm.or.kr/bbs/board.php?bo_table=acdmnews&wr_id=6347 (verificado 2026-11-27; tier 2: academic or news)
+1. 질병관리청 49주차 인플루엔자 입원·사망 신고 증가 보도자료. 질병관리청 (KDCA). publicado 2026-12-11. https://www.kdca.go.kr/bbs/kdca/41/313801/artclView.do (verificado 2026-12-13; tier 1: government or public registry)
+2. 2026 Respiratory Infectious Disease Surveillance Guidelines. Korea Disease Control and Prevention Agency (KDCA). publicado 2026. https://www.kdca.go.kr/bbs/kdca/55/310104/download.do (verificado 2026-12-13; tier 1: government or public registry)
+3. 질병관리청 2026년 11월 인플루엔자 유행 증가 보도참고자료. 질병관리청 (KDCA). publicado 2026-11-23. https://www.kdca.go.kr/bbs/kdca/42/310948/download.do (verificado 2026-12-13; tier 1: government or public registry)
+4. 질병관리청 2026-2027절기 인플루엔자 유행주의보 발령 보도자료. 질병관리청 (KDCA). publicado 2026-09-11. https://www.kdca.go.kr/bbs/kdca/42/309662/download.do (verificado 2026-12-13; tier 1: government or public registry)
+5. 질병관리청 49주차 인플루엔자 유행 및 입원·사망 증가 보도. 뉴시스. publicado 2026-12-11. https://mobile.newsis.com/view/NISX20261210_0003904525 (verificado 2026-12-13; tier 2: academic or news)
+6. 인플루엔자 주간 입원환자 7년 만에 최다 기록…고위험군 예방접종 시급. 포닥 (Fordoc). publicado 2026-12-13. https://www.fordoc.co.kr/news/view.php?idx=3339&page=105 (verificado 2026-12-13; tier 2: academic or news)
 
 *Esta página oferece informações gerais. Para diagnóstico ou tratamento, consulte um médico habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Vigilância da Influenza Sazonal na Coreia do Sul." Versão 6050d600, 2026-11-27. https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea
+Mimirwiki. "Vigilância da gripe sazonal na Coreia do Sul." Versão 60d51be6, 2026-12-13. https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea](https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea)
