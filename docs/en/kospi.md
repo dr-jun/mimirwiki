@@ -15,6 +15,14 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/kospi.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/kospi
+  ja: https://mimirwiki.com/ja/wiki/kospi
+  zh: https://mimirwiki.com/zh/wiki/kospi
+  es: https://mimirwiki.com/es/wiki/kospi
+  pt: https://mimirwiki.com/pt/wiki/kospi
+  ru: https://mimirwiki.com/ru/wiki/kospi
+  it: https://mimirwiki.com/it/wiki/kospi
+  hi: https://mimirwiki.com/hi/wiki/kospi
+  ar: https://mimirwiki.com/ar/wiki/kospi
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/kospi](https://mimirwiki.com/wiki/kospi)
