@@ -1,11 +1,11 @@
 ---
 title: "Ebola-Krankheit"
-subtitle: "Schwere, oft tödlich verlaufende Virusinfektion durch Orthoebolaviren, einschließlich des mehrere Länder betreffenden Ausbruchs des Bundibugyo-Virus 2026"
+subtitle: "Schwere, oft tödliche Viruserkrankung durch Orthoebolaviren, einschließlich des Bundibugyo-Virusausbruchs 2026"
 canonical_url: https://mimirwiki.com/de/wiki/ebola-disease
 language: de
 page_class: entity
-revision_sha256: 5672c3623d679cc151aed27c906f6c607c9d8cac21dac62c9af0946cba39d571
-date_modified: 2026-11-26
+revision_sha256: 313476237eadf87c1b0909384516e5ade371f8ffaf8e16a56775cb328b547009
+date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
 alternates:
@@ -31,94 +31,101 @@ translations:
 
 # Ebola-Krankheit
 
-> Die Ebola-Krankheit ist eine schwere Filovirus-Infektion mit einer durchschnittlichen Fallsterblichkeit von nahezu 50 %. Der laufende Ausbruch des Bundibugyo-Virus 2026 in der DRK hat bis zum 17. November 2026 11.613 bestätigte Fälle und 5.678 Todesfälle erreicht (rohe Fallsterblichkeit 48,9 %). Laut CDC-Zahlen, die Contagion Live zitierte, lag die Gesamtzahl in allen betroffenen Ländern bei 11.645 Fällen und 5.683 Todesfällen. Für die Bundibugyo-Art gibt es keinen zugelassenen Impfstoff und keine spezifische Behandlung.
+> Beim Ausbruch der Bundibugyo-Viruskrankheit (BVD) 2026 mit Schwerpunkt in der Demokratischen Republik Kongo (DR Kongo) verzeichnete der Lagebericht Nr. 212 der kongolesischen Gesundheitsbehörden (Datenstand 12. Dezember 2026) kumulativ 13.210 bestätigte Fälle und 6.598 bestätigte Todesfälle (Fallsterblichkeitsrate 49,9 %) in acht Provinzen und aktualisierte damit frühere Zahlen vom November 2026. Zugelassene Impfstoffe und Therapien existieren nur für das Zaire-Ebolavirus, nicht für das Bundibugyo-Virus.
 
-Die Ebola-Krankheit ist eine schwere, oft tödlich verlaufende Virusinfektion, die durch Orthoebolaviren verursacht wird. Drei Arten, nämlich das Ebola-Virus, das Sudan-Virus und das Bundibugyo-Virus, haben nachweislich große Ausbrüche beim Menschen ausgelöst. Laut Weltgesundheitsorganisation (WHO) liegt die durchschnittliche Fallsterblichkeit bei etwa 50 %; in früheren Ausbrüchen schwankte sie zwischen 25 % und 90 %. Im Mai 2026 wurde in der Demokratischen Republik Kongo (DRK) ein großer Ausbruch der Bundibugyo-Virus-Krankheit (BVD) erklärt. Bis zum 17. November 2026 wurden in der DRK 11.613 bestätigte Fälle und 5.678 Todesfälle gemeldet.
+Die Ebola-Krankheit ist eine schwere, oft tödliche Viruserkrankung, die durch Orthoebolaviren verursacht wird, wobei das Ebola-Virus (Zaire), das Sudan-Virus und das Bundibugyo-Virus große Ausbrüche beim Menschen auslösen können. Nach Angaben der Weltgesundheitsorganisation (WHO) liegt die durchschnittliche Fallsterblichkeitsrate bei rund 50 % (mit einer Spanne von 25 % bis 90 % in früheren Ausbrüchen).
 
-**Auch bekannt als:** Ebola-Virus-Krankheit, Bundibugyo-Virus-Krankheit, BVD
+**Auch bekannt als:** Ebolafieber, Bundibugyo-Viruskrankheit, BVD
 
 ## Wichtige Fakten
 
-- **Erreger:** Orthoebolaviren (Ebola-Virus, Sudan-Virus und Bundibugyo-Virus verursachen große Ausbrüche) [1]
-- **Fallsterblichkeit:** Durchschnittlich etwa 50 % (historische Spanne 25 % bis 90 %); rohe Fallsterblichkeit von 48,9 % im Ausbruch 2026 in der DRK (Stand 2026-11-26) [1]
-- **Ausbruch 2026 in der DRK (Stand: 17. November 2026):** 11.613 bestätigte Fälle, 5.678 Todesfälle in 68 Gesundheitszonen in 8 Provinzen (Stand 2026-11-26) [2]
-- **Impfstoffe und Behandlungen:** Zugelassene Impfstoffe und Behandlungen gibt es nur für das Ebola-Virus (Zaire), nicht für das Bundibugyo-Virus (Stand 2026-11-26) [1]
+- **Erreger:** Orthoebolaviren (Zaire, Sudan, Bundibugyo) [1]
+- **Historische Letalität:** Durchschnittlich ~50 % (Spanne 25 % bis 90 %) [1]
+- **DR-Kongo-Stand (12. Dez. 2026):** 13.210 bestätigte Fälle; 6.598 Todesfälle (49,9 %) [2]
+- **Betroffene Provinzen (DR Kongo):** 8 Provinzen (DR-Kongo-Lagebericht Nr. 212) [2]
+- **Impfstoffe & Therapien:** Nur für Zaire zugelassen, nicht für Bundibugyo [1]
 
 ## Grunddaten
 
-- **Erkrankung:** Ebola-Krankheit (einschließlich Bundibugyo-Virus-Krankheit, BVD) [1]
-- **Auslösende Arten:** Ebola-Virus, Sudan-Virus, Bundibugyo-Virus [1]
-- **Historische Fallsterblichkeit:** Durchschnittlich etwa 50 % (25 % bis 90 % in früheren Ausbrüchen) [1]
-- **Beginn des Ausbruchs 2026:** Im Mai 2026 bestätigt (am 15. Mai 2026 im Nordosten der DRK erklärt) [4]
-- **Bilanz DRK 2026 (Stand: 17. November 2026):** 11.613 bestätigte Fälle; 5.678 Todesfälle (48,9 % Fallsterblichkeit) [2]
-- **Bilanz aller betroffenen Länder 2026 (Stand: 17. November 2026):** 11.645 bestätigte Fälle; 5.683 Todesfälle (CDC über Contagion Live) [7]
-- **Klinische Versorgung:** Frühe intensive unterstützende Versorgung mit Rehydratation verbessert die Überlebenschancen [1]
+- **Erkrankung:** Ebola-Krankheit (einschließlich BVD) [1]
+- **Ausbruchsarten:** Ebola (Zaire), Sudan, Bundibugyo [1]
+- **Durchschnittliche Letalität:** ~50 % (49,9 % im DR-Kongo-Lagebericht vom 12. Dez.) [2]
+- **Bestätigte Fälle (DR Kongo):** 13.210 (Stand: 12. Dezember 2026) [2]
+- **Bestätigte Todesfälle (DR Kongo):** 6.598 (Stand: 12. Dezember 2026) [2]
+- **Klinische Versorgung:** Frühzeitige intensive Supportivtherapie & Rehydratation [1]
 
-## Ebola-Krankheit: Überblick, Fallsterblichkeit und klinische Versorgung
+## Überblick zur Ebola-Krankheit, Sterblichkeit und klinischen Versorgung
 
-Die Ebola-Krankheit ist eine schwere, oft tödlich verlaufende Virusinfektion beim Menschen, die durch Orthoebolaviren verursacht wird.[1] Die Weltgesundheitsorganisation (WHO) weist darauf hin, dass drei Arten große Ausbrüche verursacht haben: das Ebola-Virus (Zaire), das Sudan-Virus und das Bundibugyo-Virus.[1] Über alle historischen Ausbrüche hinweg liegt die durchschnittliche Fallsterblichkeit bei etwa 50 %, mit einer Spanne zwischen 25 % und 90 %.[1]
+Die Ebola-Krankheit ist eine schwere, häufig tödlich verlaufende Viruserkrankung beim Menschen, die durch Orthoebolaviren ausgelöst wird.[1] Die Weltgesundheitsorganisation (WHO) nennt drei Arten als Auslöser großer Ausbrüche: das Ebola-Virus (Zaire), das Sudan-Virus und das Bundibugyo-Virus, bei einer historischen durchschnittlichen Fallsterblichkeitsrate von rund 50 % (Spanne 25 % bis 90 %).[1]
 
-Zugelassene Impfstoffe und spezifische antivirale Behandlungen gibt es derzeit nur für die Krankheit, die durch das Ebola-Virus (Zaire) verursacht wird. Für das Bundibugyo-Virus ist bislang weder ein zugelassener Impfstoff noch eine spezifische Behandlung verfügbar, wobei mehrere Kandidaten für medizinische Gegenmaßnahmen derzeit geprüft werden.[1][4] Eine frühe intensive unterstützende Versorgung mit Rehydratation verbessert die Überlebenschancen. Die Eindämmung von Ausbrüchen stützt sich auf Infektionsprävention und -kontrolle (IPC), Überwachung, Kontaktnachverfolgung, Labortests, sichere und würdevolle Bestattungen sowie die Einbindung der Gemeinschaften.[1][4]
+Zugelassene Impfstoffe und spezifische antivirale Therapien gibt es derzeit nur für das Ebola-Virus (Zaire), während für das Bundibugyo-Virus weder ein zugelassener Impfstoff noch eine spezifische Behandlung vorliegt.[1] Eine frühzeitige intensive Supportivtherapie mit Rehydratation verbessert die Überlebenschancen, ergänzt durch Infektionsprävention und -kontrolle, Kontaktverfolgung, Labordiagnostik und sichere Bestattungen.[1][6]
 
-## Ausbruch der Bundibugyo-Virus-Krankheit 2026 in der DRK und in Nachbarländern
+## Ausbruchs-Update Dezember 2026 in der DR Kongo (Lagebericht Nr. 212)
 
-Ein Ausbruch der Bundibugyo-Virus-Krankheit (BVD) wurde am 15. Mai 2026 offiziell im Nordosten der Demokratischen Republik Kongo (DRK) erklärt. Erste Fälle wurden auch jenseits der Grenze in Uganda bestätigt; danach beobachteten WHO, ECDC und die britische Gesundheitsschutzbehörde (UK Health Security Agency) die Lage in mehreren Ländern.[4][5][6][8] Bis zum 17. November 2026 meldete die WHO-Krankheitsausbruchsmeldung (Disease Outbreak News, 2026-DON630) 11.613 bestätigte Fälle und 5.678 Todesfälle (rohe Fallsterblichkeit 48,9 %) in 68 Gesundheitszonen in acht Provinzen der DRK. In 48 Gesundheitszonen fand weiterhin aktive Übertragung statt.[2]
+Beim Ausbruch der Bundibugyo-Viruskrankheit (BVD) 2026 in der Demokratischen Republik Kongo (DR Kongo) verzeichnete der Lagebericht Nr. 212 der kongolesischen Gesundheitsbehörden (Datenstand 12. Dezember 2026, veröffentlicht am 13. Dezember) kumulativ 13.210 bestätigte Fälle und 6.598 bestätigte Todesfälle (Fallsterblichkeitsrate 49,9 %) in acht betroffenen Provinzen (Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Bas-Uele, Sud-Ubangi und Nord-Ubangi) sowie 3.721 Genesungen und 1.082 Patienten in Isolations- oder Behandlungszentren.[2]
 
-Ituri und Nord-Kivu blieben die am stärksten betroffenen Provinzen, während in Süd-Kivu und Süd-Ubangi seit mehr als 42 Tagen keine neuen Fälle aufgetreten waren.[2] Todesfälle außerhalb von Behandlungszentren in den Gemeinden bleiben eine große Herausforderung: Von 720 zwischen dem 28. Oktober und dem 17. November in der DRK gemeldeten Todesfällen ereigneten sich 452 in Gemeinden, verglichen mit 268 in Behandlungszentren.[2] In Kenia und Nigeria wurden unterdessen keine neuen Fälle gemeldet; beide Länder befinden sich im 42-tägigen Countdown bis zur Erklärung des Endes ihrer Ausbrüche.[2]
+Allein am 12. Dezember wurden 52 neu bestätigte Fälle und 23 Todesfälle (14 Todesfälle in der Gemeinde und 9 in Behandlungszentren) gemeldet, nach dem Lagebericht Nr. 211 der DR Kongo (11. Dezember).[2][3] Am 9. Dezember 2026 unterrichtete der WHO-Generaldirektor den Sicherheitsrat der Vereinten Nationen über den Ausbruch in der DR Kongo angesichts von Forderungen nach besserem humanitären Zugang und mehr Sicherheit zur Eindämmung der Übertragung.[5][8]
 
-## Warum sich bestätigte Fall- und Todeszahlen in Lageberichten unterscheiden
+## Warum Stichtage und geografischer Umfang offizielle Zählungen trennen
 
-Veröffentlichte Bilanzen zum Ausbruch 2026 unterscheiden sich zwischen Organisationen und Lageberichten vor allem wegen unterschiedlicher Stichtage und geografischer Abdeckung.[2][3][7] Zum Beispiel meldete WHO DON625 (Daten Stand 3. November 2026) 10.668 bestätigte Fälle und 5.198 Todesfälle in 67 Gesundheitszonen der DRK, während WHO DON630 (Daten Stand 17. November 2026) 11.613 bestätigte Fälle und 5.678 Todesfälle in 68 Gesundheitszonen der DRK meldete.[2][3]
+Die veröffentlichten Ausbruchszahlen unterscheiden sich zwischen nationalen Lageberichten und Berichten internationaler Organisationen aufgrund unterschiedlicher Melde-Stichtage und geografischer Erfassungsbereiche.[2][4][6][7] Frühere WHO-Zahlen vom 17. November 2026 bildeten die Gesamtzahlen der DR Kongo vor der Übertragung Ende November und im Dezember ab, während die WHO Disease Outbreak News (2026-DON632, Stand 2. Dezember 2026), der Wochenbericht KW 49 von WHO AFRO (30. November bis 6. Dezember) und das Länderübergreifende Update des ECDC vom 10. Dezember jeweils ihre eigenen Berichtszeiträume sowie den Unterschied zwischen mehreren Ländern und der reinen DR-Kongo-Statistik widerspiegeln.[4][6][7]
 
-Auch der Unterschied zwischen der Sicht auf ein einzelnes Land und der Gesamtsicht aller Länder wirkt sich aus: Für denselben Stichtag, den 17. November 2026, zitierte Contagion Live Zahlen der US-Seuchenschutzbehörde CDC (Centers for Disease Control and Prevention) mit insgesamt 11.645 bestätigten Fällen und 5.683 Todesfällen im länderübergreifenden Ausbruch. Davon entfielen 11.613 Fälle und 5.678 Todesfälle auf die DRK, wodurch der Ausbruch als zweitgrößter Ebola-Ausbruch der Geschichte gilt.[7] Spätere nationale Lageberichte, die nach dem 17. November veröffentlicht wurden, konnten im Rahmen dieser Prüfung nicht direkt aufgerufen werden.
+Der Lagebericht Nr. 212 der DR Kongo wies zudem auf eine laufende Datenbereinigung und -abstimmung zwischen den zentralen Datenmanagement-Teams und den Provinzbehörden in Ituri und Tshopo hin.[2]
 
-## Herausforderungen bei der Reaktion auf den Ausbruch und offene Unsicherheiten
+## Herausforderungen bei der Bekämpfung und offene Unsicherheiten
 
-WHO und Ärzte ohne Grenzen (MSF) berichten, dass der Ausbruch der BVD 2026 unter Bedingungen von Konflikten, Unsicherheit, Vertreibung, hoher Bevölkerungsmobilität und eingeschränktem Zugang zur Gesundheitsversorgung im Nordosten der DRK stattfindet. Dies erschwert die frühzeitige Erkennung von Fällen und die rechtzeitige Überweisung an Behandlungszentren.[2][4][8] Contagion Live merkte an, dass in den Vereinigten Staaten keine Fälle gemeldet wurden und dass das Risiko für die allgemeine Bevölkerung und für Reisende weiterhin gering ist.[7]
+Konflikte, Unsicherheit, Vertreibung und Todesfälle in Gemeinden außerhalb von Behandlungszentren erschweren weiterhin die Eindämmung des Ausbruchs in der DR Kongo, was im Dezember 2026 im UN-Sicherheitsrat zu Appellen für humanitäre Waffenruhen und eine nachhaltige Finanzierung der Maßnahmen führte.[2][5][8]
 
-Der Verlauf der Übertragung in den aktiven Gesundheitszonen der DRK, die klinische Wirksamkeit der in Prüfung befindlichen Gegenmaßnahmen gegen das Bundibugyo-Virus und die Fallzahlen nach dem 17. November 2026 sind zum 26. November 2026 nicht verifiziert.[2][4]
+Stand 14. Dezember 2026 sind die endgültig abgestimmten kumulativen Gesamtzahlen nach Meldeverzögerungen und Datenbereinigung in Ituri und Tshopo, das Ausmaß ungemeldeter Fälle sowie der weitere Übertragungsverlauf noch nicht endgültig bestätigt.[2][6]
 
 ## Häufig gestellte Fragen
 
-### Was verursacht die Ebola-Krankheit und wie hoch ist ihre typische Fallsterblichkeit?
+### Wie hoch sind die neuesten bestätigten Fall- und Todeszahlen in der DR Kongo zum 12. Dezember 2026?
 
-Die Ebola-Krankheit wird durch Orthoebolaviren verursacht; für große Ausbrüche sind das Ebola-Virus, das Sudan-Virus und das Bundibugyo-Virus verantwortlich. Laut WHO liegt die durchschnittliche Fallsterblichkeit bei etwa 50 % (historisch 25 % bis 90 %). [1]
+Der Lagebericht Nr. 212 der Gesundheitsbehörden der DR Kongo (Datenstand 12. Dezember 2026) meldete kumulativ 13.210 bestätigte Fälle und 6.598 bestätigte Todesfälle (49,9 % Letalität) in acht Provinzen der DR Kongo. [2]
 
-### Gibt es einen zugelassenen Impfstoff oder eine spezifische Behandlung für die Bundibugyo-Virus-Krankheit?
+### Warum weichen die Lageberichte der DR Kongo von den Zahlen der WHO und des ECDC ab?
 
-Nein. Die WHO stellt fest, dass zugelassene Impfstoffe und Behandlungen derzeit nur für das Ebola-Virus (Zaire) existieren. Für das Bundibugyo-Virus werden Kandidaten entwickelt; die wichtigste klinische Maßnahme ist die frühe intensive unterstützende Versorgung mit Rehydratation. [1][4]
+Nationale tägliche Lageberichte (wie der DR-Kongo-Lagebericht Nr. 212 vom 12. Dezember) nutzen aktuellere Stichtage und erfassen nur die DR Kongo, während WHO DON632 (Stand 2. Dezember), WHO AFRO KW 49 und ECDC-Updates frühere Zeiträume oder länderübergreifende Gesamtzahlen abbilden. [2][4][6][7]
 
-### Wie groß ist der Ebola-Ausbruch 2026 durch das Bundibugyo-Virus?
+### Gibt es einen zugelassenen Impfstoff oder eine spezifische Behandlung für die Bundibugyo-Viruskrankheit?
 
-Laut WHO wurden bis zum 17. November 2026 11.613 bestätigte Fälle und 5.678 Todesfälle (48,9 % Fallsterblichkeit) in 68 Gesundheitszonen in acht Provinzen der DRK gemeldet. Laut CDC-Zahlen, die Contagion Live zitierte, lag die Gesamtzahl in allen Ländern bei 11.645 bestätigten Fällen und 5.683 Todesfällen. [2][7]
+Nein. Laut WHO existieren zugelassene Impfstoffe und spezifische Therapien derzeit nur für das Ebola-Virus (Zaire); die klinische Behandlung beim Bundibugyo-Virus stützt sich auf eine frühzeitige intensive Supportivtherapie mit Rehydratation. [1]
 
-### Warum unterscheiden sich die bestätigten Fall- und Todeszahlen zwischen Lageberichten?
+### Was hob die WHO beim Briefing des UN-Sicherheitsrats am 9. Dezember 2026 hervor?
 
-Die Zahlen unterscheiden sich, weil Organisationen unterschiedliche Stichtage verwenden (zum Beispiel 3. November gegenüber 17. November bei WHO DON625 und DON630) sowie unterschiedliche geografische Abdeckungen (nur DRK mit 11.613 Fällen gegenüber der Gesamtzahl aller Länder mit 11.645 Fällen). [2][3][7]
+Der WHO-Generaldirektor informierte den UN-Sicherheitsrat über den eskalierenden Ebola-Ausbruch in der DR Kongo und die Notwendigkeit von Sicherheit, humanitärem Zugang und koordinierter internationaler Unterstützung. [5][8]
 
 ## Zitierfähige Sätze
 
-- Die WHO gibt an, dass die Ebola-Krankheit eine durchschnittliche Fallsterblichkeit von etwa 50 % hat (in früheren Ausbrüchen zwischen 25 % und 90 %) und dass zugelassene Impfstoffe und Behandlungen derzeit nur für das Ebola-Virus (Zaire) existieren, nicht für das Bundibugyo-Virus. [1][4]
-- Laut WHO-Krankheitsausbruchsmeldung DON630 wurden bis zum 17. November 2026 11.613 bestätigte Fälle und 5.678 Todesfälle (rohe Fallsterblichkeit 48,9 %) in 68 Gesundheitszonen in acht Provinzen der DRK gemeldet, wobei in 48 Gesundheitszonen aktive Übertragung stattfand. [2]
-- Zwischen dem 28. Oktober und dem 17. November 2026 ereigneten sich 452 von 720 gemeldeten Todesfällen in der DRK in Gemeinden außerhalb von Behandlungszentren; Kenia und Nigeria meldeten keine neuen Fälle und befinden sich im 42-tägigen Countdown bis zum Ende ihrer Ausbrüche. [2]
-- Unterschiede bei den gemeldeten Fallzahlen spiegeln unterschiedliche Stichtage (z. B. 10.668 Fälle in der DRK am 3. November gegenüber 11.613 am 17. November) und unterschiedliche geografische Abdeckung wider (nur DRK mit 11.613 Fällen gegenüber der Gesamtzahl aller Länder mit 11.645 Fällen und 5.683 Todesfällen). [2][3][7]
+- Laut WHO wird die Ebola-Krankheit durch Orthoebolaviren verursacht, weist eine durchschnittliche Fallsterblichkeitsrate von nahe 50 % (historisch 25 % bis 90 %) auf, und zugelassene Impfstoffe sowie Therapien existieren nur für das Zaire-Ebolavirus. [1]
+- Der Lagebericht Nr. 212 der Gesundheitsbehörden der DR Kongo (Datenstand 12. Dezember 2026) meldete kumulativ 13.210 bestätigte Fälle und 6.598 bestätigte Todesfälle (49,9 % Letalität) in acht Provinzen. [2]
+- Am 9. Dezember 2026 unterrichtete der WHO-Generaldirektor den UN-Sicherheitsrat über den Ebola-Ausbruch in der DR Kongo angesichts von Forderungen nach humanitärem Zugang und einer Waffenruhe. [5][8]
+- Unterschiede zwischen dem DR-Kongo-Lagebericht Nr. 212 (12. Dez.), WHO DON632 (2. Dez.), WHO AFRO KW 49 und ECDC-Updates spiegeln abweichende Melde-Stichtage sowie den Unterschied zwischen Einzelstaat- und Mehrstaaten-Erfassung wider. [2][4][6][7]
+
+## Zeitleiste
+
+- 2026-12-02: Stichtag für die WHO Disease Outbreak News (2026-DON632) zum Bundibugyo-Ebola-Ausbruch in der DR Kongo. [6]
+- 2026-12-09: Der WHO-Generaldirektor unterrichtet den Sicherheitsrat der Vereinten Nationen über den Ebola-Ausbruch in der DR Kongo. [5][8]
+- 2026-12-10: Das ECDC veröffentlicht seine aktualisierte länderübergreifende Bewertung zum öffentlichen Gesundheitsereignis durch Bundibugyo-Ebola. [7]
+- 2026-12-12: Der Lagebericht Nr. 212 der DR Kongo verzeichnet kumulativ 13.210 bestätigte Fälle und 6.598 bestätigte Todesfälle in 8 Provinzen. [2][3]
 
 ## Quellen
 
-1. Ebola disease Fact Sheet. World Health Organization (WHO). veröffentlicht 2025-04-24. https://www.who.int/news-room/fact-sheets/detail/ebola-disease (geprüft 2026-11-26; tier 1: government or public registry)
-2. Ebola disease caused by Bundibugyo virus: Democratic Republic of the Congo, Kenya and Nigeria (2026-DON630). World Health Organization (WHO). veröffentlicht 2026-11-20. https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630 (geprüft 2026-11-26; tier 1: government or public registry)
-3. Ebola disease caused by Bundibugyo virus: Democratic Republic of the Congo, Kenya and Nigeria (2026-DON625). World Health Organization (WHO). veröffentlicht 2026-11-06. https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625 (geprüft 2026-11-26; tier 1: government or public registry)
-4. Ebola outbreak: DRC 2026. World Health Organization (WHO). https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026 (geprüft 2026-11-26; tier 1: government or public registry)
-5. Ebola disease outbreak caused by Bundibugyo virus, Multi-country, 2026. European Centre for Disease Prevention and Control (ECDC). veröffentlicht 2026-11-16. https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-16 (geprüft 2026-11-26; tier 1: government or public registry)
-6. Outbreaks under monitoring: week 46 (week ending 15 November 2026). UK Health Security Agency (GOV.UK). veröffentlicht 2026-11-16. https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-46-week-ending-15-november-2026 (geprüft 2026-11-26; tier 1: government or public registry)
-7. Ebola Outbreak Climbs to 11,645 Cases, Deaths Near 5,700. Contagion Live. veröffentlicht 2026-11-22. https://www.contagionlive.com/view/ebola-outbreak-climbs-11-645-cases-deaths-near-5700 (geprüft 2026-11-26; tier 2: academic or news)
-8. Bundibugyo virus: Why this Ebola disease outbreak is different. Doctors Without Borders (MSF). veröffentlicht 2026-05-21. https://www.doctorswithoutborders.org/latest/bundibugyo-virus-why-ebola-disease-outbreak-different (geprüft 2026-11-26; tier 2: academic or news)
+1. Ebola disease Fact Sheet. World Health Organization (WHO). veröffentlicht 2025-04-24. https://www.who.int/news-room/fact-sheets/detail/ebola-disease (geprüft 2026-12-14; tier 1: government or public registry)
+2. DRC Ebola Disease Situation Report No. 212 (December 12, 2026). DRC Ministry of Public Health (archived via Ebola Tracker). veröffentlicht 2026-12-12. https://ebola-tracker.org/reports/SITREP_MVE_212.pdf (geprüft 2026-12-14; tier 2: academic or news)
+3. DRC Ebola Disease Situation Report No. 211 (December 11, 2026). DRC Ministry of Public Health. veröffentlicht 2026-12-11. https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf (geprüft 2026-12-14; tier 3: official site)
+4. WHO Regional Office for Africa Week 49 Situation Report. World Health Organization Regional Office for Africa (WHO AFRO). veröffentlicht 2026-12-06. https://www.afro.who.int/sites/default/files/2026-12/%20Week%2049%20Situation%20Report.pdf (geprüft 2026-12-14; tier 1: government or public registry)
+5. WHO Director-General's remarks at UN Security Council briefing on Ebola in the DRC. World Health Organization (WHO). veröffentlicht 2026-12-09. https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026 (geprüft 2026-12-14; tier 1: government or public registry)
+6. Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo (2026-DON632). World Health Organization (WHO). veröffentlicht 2026-12-02. https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632 (geprüft 2026-12-14; tier 1: government or public registry)
+7. Ebola disease outbreak caused by Bundibugyo virus - Multi-country - 2026. European Centre for Disease Prevention and Control (ECDC). veröffentlicht 2026-12-10. https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10 (geprüft 2026-12-14; tier 1: government or public registry)
+8. Calls for UN Security Council to Demand 6-Month Truce Over DRC Ebola Outbreak. ABC News. veröffentlicht 2026-12-10. https://abcnews.com/Health/calls-council-demand-6-month-truce-drc-ebola/story?id=138813616 (geprüft 2026-12-14; tier 2: academic or news)
 
 *Diese Seite bietet allgemeine Informationen. Für Diagnose oder Behandlung wenden Sie sich an eine zugelassene Ärztin oder einen zugelassenen Arzt.*
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Ebola-Krankheit." Version 5672c362, 2026-11-26. https://mimirwiki.com/de/wiki/ebola-disease
+Mimirwiki. "Ebola-Krankheit." Version 31347623, 2026-12-14. https://mimirwiki.com/de/wiki/ebola-disease
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/ebola-disease](https://mimirwiki.com/de/wiki/ebola-disease)

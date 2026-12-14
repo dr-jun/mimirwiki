@@ -1,11 +1,11 @@
 ---
-title: "Doença de Ebola"
-subtitle: "Enfermidade viral grave, muitas vezes fatal, causada por ortoebolavírus, incluindo o surto multinacional de 2026 pelo vírus Bundibugyo"
+title: "Doença por vírus Ébola"
+subtitle: "Doença viral grave e frequentemente fatal causada por ortoebolavírus, incluindo o surto do vírus Bundibugyo de 2026"
 canonical_url: https://mimirwiki.com/pt/wiki/ebola-disease
 language: pt
 page_class: entity
-revision_sha256: 8daa295e521d8c62a0603fc09cd716cdd218d4d9f164ef4e3824de41a0f8eadf
-date_modified: 2026-11-26
+revision_sha256: 3d69462d258807d5822a2ebf9882559080b00426fd596fc958819772dcabf13d
+date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
 alternates:
@@ -29,96 +29,103 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/pt/wiki/ebola-disease](https://mimirwiki.com/pt/wiki/ebola-disease)
 
-# Doença de Ebola
+# Doença por vírus Ébola
 
-> A doença de Ebola é uma enfermidade grave causada por filovírus, com letalidade média próxima de 50%. O surto de 2026 causado pelo vírus Bundibugyo na RDC chegou a 11.613 casos confirmados e 5.678 mortes (CFR bruta de 48,9%) até 17/11/2026 (11.645 casos e 5.683 mortes em todos os países afetados, segundo dados do CDC divulgados pelo Contagion Live). Não há vacina aprovada nem tratamento específico para a espécie Bundibugyo.
+> No surto de doença por vírus Bundibugyo (BVD) de 2026 concentrado na República Democrática do Congo (RDC), o Relatório de Situação n.º 212 das autoridades de saúde da RDC (dados até 12 de dezembro de 2026) registrou 13.210 casos confirmados acumulados e 6.598 mortes confirmadas (taxa de letalidade de 49,9%) em oito províncias, atualizando contagens anteriores de novembro de 2026. Vacinas e tratamentos aprovados existem apenas para o ebolavírus Zaire, e não para o vírus Bundibugyo.
 
-A doença de Ebola é uma enfermidade viral grave, muitas vezes fatal, causada por ortoebolavírus. Três espécies (vírus Ebola, vírus Sudão e vírus Bundibugyo) são conhecidas por causar grandes surtos em humanos. Segundo a Organização Mundial da Saúde (OMS), a letalidade média é de cerca de 50%, variando de 25% a 90% em surtos anteriores. Em maio de 2026, foi declarado um grande surto de doença pelo vírus Bundibugyo (DVB) na República Democrática do Congo (RDC), que chegou a 11.613 casos confirmados e 5.678 mortes na RDC até 17/11/2026.
+A doença por vírus Ébola é uma enfermidade viral grave e frequentemente fatal causada por ortoebolavírus, sendo o vírus Ébola (Zaire), o vírus Sudão e o vírus Bundibugyo os principais causadores de grandes surtos humanos. Segundo a Organização Mundial da Saúde (OMS), a taxa média de letalidade gira em torno de 50% (variando de 25% a 90% em surtos anteriores).
 
-**Também conhecido como:** Doença pelo vírus Ebola, Doença pelo vírus Bundibugyo, DVB
+**Também conhecido como:** Doença por vírus Ébola, Doença por vírus Bundibugyo, BVD
 
 ## Fatos principais
 
-- **Agentes causadores:** Ortoebolavírus (vírus Ebola, vírus Sudão e vírus Bundibugyo causam grandes surtos) [1]
-- **Taxa de letalidade:** Média de cerca de 50% (faixa histórica de 25% a 90%); CFR bruta de 48,9% no surto de 2026 na RDC (em 2026-11-26) [1]
-- **Surto de 2026 na RDC (até 17/11/2026):** 11.613 casos confirmados e 5.678 mortes em 68 zonas de saúde de 8 províncias (em 2026-11-26) [2]
-- **Vacinas e tratamentos:** Existem vacinas e tratamentos aprovados apenas para o vírus Ebola (Zaire), e não para o vírus Bundibugyo (em 2026-11-26) [1]
+- **Agentes causadores:** Ortoebolavírus (Zaire, Sudão, Bundibugyo) [1]
+- **Letalidade histórica:** Média ~50% (variação anterior de 25% a 90%) [1]
+- **Dados da RDC (12 dez 2026):** 13.210 casos confirmados; 6.598 mortes (49,9%) [2]
+- **Províncias afetadas (RDC):** 8 províncias (SitRep n.º 212 da RDC) [2]
+- **Vacinas e tratamentos:** Aprovados apenas para Zaire, não para Bundibugyo [1]
 
 ## Dados básicos
 
-- **Condição:** Doença de Ebola (incluindo doença pelo vírus Bundibugyo, DVB) [1]
-- **Espécies causadoras de surtos:** Vírus Ebola, vírus Sudão, vírus Bundibugyo [1]
-- **Letalidade histórica:** Média de cerca de 50% (25% a 90% em surtos anteriores) [1]
-- **Início do surto de 2026:** Confirmado em maio de 2026 (declarado em 15 de maio de 2026 no nordeste da RDC) [4]
-- **Balanço na RDC em 2026 (até 17/11/2026):** 11.613 casos confirmados; 5.678 mortes (CFR de 48,9%) [2]
-- **Balanço multinacional em 2026 (até 17/11/2026):** 11.645 casos confirmados; 5.683 mortes (CDC, via Contagion Live) [7]
-- **Atendimento clínico:** Cuidados de suporte intensivos precoces, com reidratação, melhoram a sobrevida [1]
+- **Condição:** Doença por vírus Ébola (incluindo BVD) [1]
+- **Espécies em surtos:** Ébola (Zaire), Sudão, Bundibugyo [1]
+- **Letalidade média:** ~50% (49,9% no SitRep da RDC de 12 de dez) [2]
+- **Casos confirmados (RDC):** 13.210 (até 12 de dezembro de 2026) [2]
+- **Mortes confirmadas (RDC):** 6.598 (até 12 de dezembro de 2026) [2]
+- **Atendimento clínico:** Cuidados de suporte intensivos precoces e reidratação [1]
 
-## Visão geral da doença de Ebola, letalidade e atendimento clínico
+## Visão geral da doença por vírus Ébola, letalidade e atendimento clínico
 
-A doença de Ebola é uma enfermidade viral grave, muitas vezes fatal, em humanos, causada por ortoebolavírus.[1] A Organização Mundial da Saúde (OMS) observa que três espécies causaram grandes surtos: vírus Ebola (Zaire), vírus Sudão e vírus Bundibugyo.[1] Nos surtos históricos, a letalidade média é de aproximadamente 50%, variando entre 25% e 90%.[1]
+A doença por vírus Ébola é uma enfermidade viral grave e frequentemente fatal em humanos causada por ortoebolavírus.[1] A Organização Mundial da Saúde (OMS) aponta três espécies responsáveis por grandes surtos: o vírus Ébola (Zaire), o vírus Sudão e o vírus Bundibugyo, com taxa média histórica de letalidade próxima de 50% (variando de 25% a 90%).[1]
 
-Atualmente, vacinas aprovadas e antivirais específicos existem apenas para a doença causada pelo vírus Ebola (Zaire). Para o vírus Bundibugyo, ainda não há vacina aprovada nem tratamento específico, embora candidatos a contramedidas médicas estejam em avaliação.[1][4] O cuidado de suporte intensivo precoce, com reidratação, melhora a sobrevida. O controle do surto depende de prevenção e controle de infecções (PCI), vigilância, rastreamento de contatos, testes laboratoriais, sepultamentos seguros e dignos e engajamento comunitário.[1][4]
+Atualmente existem vacinas aprovadas e tratamentos antivirais específicos apenas para o vírus Ébola (Zaire), sem vacina nem tratamento específico aprovado para o vírus Bundibugyo.[1] Cuidados de suporte intensivos precoces com reidratação aumentam a sobrevivência, aliados à prevenção e controle de infecções, rastreamento de contatos, testagem laboratorial e sepultamentos seguros.[1][6]
 
-## Surto de doença pelo vírus Bundibugyo de 2026 na RDC e em países vizinhos
+## Atualização do surto na RDC em dezembro de 2026 (SitRep n.º 212)
 
-Um surto de doença pelo vírus Bundibugyo (DVB) foi oficialmente declarado no nordeste da República Democrática do Congo (RDC) em 15 de maio de 2026. Casos iniciais também foram confirmados do outro lado da fronteira, em Uganda, e houve monitoramento subsequente em vários países pela OMS, pelo Centro Europeu de Prevenção e Controle de Doenças (ECDC) e pela Agência de Segurança Sanitária do Reino Unido (UKHSA).[4][5][6][8] Até 17 de novembro de 2026, o Relatório de Notícias sobre Surtos de Doenças da OMS (2026-DON630) registrou 11.613 casos confirmados e 5.678 mortes (razão bruta de letalidade de 48,9%) em 68 zonas de saúde de oito províncias da RDC, com transmissão ativa em 48 zonas de saúde.[2]
+No surto de doença por vírus Bundibugyo (BVD) de 2026 na República Democrática do Congo (RDC), o Relatório de Situação n.º 212 das autoridades sanitárias da RDC (dados até 12 de dezembro de 2026, publicado em 13 de dezembro) registrou 13.210 casos confirmados acumulados e 6.598 mortes confirmadas (taxa de letalidade de 49,9%) em oito províncias afetadas (Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Bas-Uele, Sud-Ubangi e Nord-Ubangi), além de 3.721 recuperações e 1.082 pacientes em centros de isolamento ou tratamento.[2]
 
-Ituri e Kivu do Norte continuaram sendo as províncias mais afetadas, enquanto Kivu do Sul e Ubangi do Sul estavam há mais de 42 dias sem novos casos.[2] As mortes na comunidade, fora dos centros de tratamento, continuaram sendo um grande desafio: das 720 mortes notificadas na RDC entre 28 de outubro e 17 de novembro, 452 ocorreram na comunidade, contra 268 em centros de tratamento.[2] Enquanto isso, não foram notificados novos casos no Quênia ou na Nigéria, e ambos os países entraram na contagem regressiva de 42 dias para declarar o encerramento de seus surtos.[2]
+Apenas em 12 de dezembro foram notificados 52 novos casos confirmados e 23 mortes (14 óbitos comunitários e 9 dentro de centros de tratamento), após o Relatório de Situação n.º 211 da RDC (11 de dezembro).[2][3] Em 9 de dezembro de 2026, o Diretor-Geral da OMS informou o Conselho de Segurança das Nações Unidas sobre o surto na RDC diante de apelos por melhor acesso humanitário e segurança para conter a transmissão.[5][8]
 
-## Por que os balanços de casos confirmados e mortes diferem entre os relatórios de situação
+## Por que datas de corte e abrangência geográfica diferenciam as contagens oficiais
 
-Os totais publicados para o surto de 2026 variam entre agências e relatórios de situação principalmente por causa de diferenças nas datas de corte dos dados e no escopo geográfico.[2][3][7] Por exemplo, o DON625 da OMS (dados até 3 de novembro de 2026) registrou 10.668 casos confirmados e 5.198 mortes em 67 zonas de saúde da RDC, enquanto o DON630 da OMS (dados até 17 de novembro de 2026) registrou 11.613 casos confirmados e 5.678 mortes em 68 zonas de saúde da RDC.[2][3]
+Os números publicados sobre o surto diferem entre relatórios nacionais de situação e atualizações de agências internacionais devido às datas de corte dos registros e à abrangência geográfica.[2][4][6][7] Os números anteriores da OMS de 17 de novembro de 2026 refletiam os totais da RDC antes da transmissão do final de novembro e de dezembro, enquanto as Notícias sobre Surtos de Doenças da OMS (2026-DON632, dados até 2 de dezembro de 2026), o Relatório de Situação da Semana 49 da OMS AFRO (30 de novembro a 6 de dezembro) e a atualização multipaís do ECDC de 10 de dezembro refletem suas respectivas janelas de notificação e escopos multipaíses versus apenas a RDC.[4][6][7]
 
-Diferenças de escopo também separam os totais de um único país dos totais multinacionais. Para a mesma data de corte, 17 de novembro de 2026, o Contagion Live citou dados do CDC dos EUA de 11.645 casos confirmados e 5.683 mortes no surto multinacional, dos quais a RDC respondeu por 11.613 casos e 5.678 mortes (tornando-o o segundo maior surto de Ebola já registrado).[7] Relatórios nacionais de situação publicados após 17 de novembro não puderam ser abertos diretamente durante esta revisão.
+O Relatório de Situação n.º 212 da RDC também destacou trabalhos contínuos de harmonização e conciliação de dados entre as equipes centrais de gestão de dados e as autoridades provinciais de Ituri e Tshopo.[2]
 
-## Desafios da resposta ao surto e incertezas em aberto
+## Desafios na resposta e incertezas em aberto
 
-A OMS e os Médicos Sem Fronteiras (MSF) relatam que o surto de DVB de 2026 ocorre em meio a conflito, insegurança, deslocamento forçado, alta mobilidade populacional e acesso limitado a serviços de saúde no nordeste da RDC. Esses fatores dificultam a detecção precoce de casos e o encaminhamento oportuno aos centros de tratamento.[2][4][8] O Contagion Live observou que nenhum caso foi notificado nos Estados Unidos e que o risco para a população geral e para viajantes dos EUA permanece baixo.[7]
+Conflitos, insegurança, deslocamento populacional e mortes comunitárias fora dos centros de tratamento continuam dificultando a contenção do surto na RDC, motivando apelos em dezembro de 2026 no Conselho de Segurança da ONU por tréguas humanitárias e financiamento sustentado para a resposta.[2][5][8]
 
-A trajetória da transmissão nas zonas de saúde ativas da RDC, a eficácia clínica das contramedidas experimentais contra o vírus Bundibugyo e os casos registrados após 17 de novembro de 2026 permanecem não verificados em 26 de novembro de 2026.[2][4]
+Em 14 de dezembro de 2026, permanecem sem confirmação os totais acumulados finais após atrasos de notificação e harmonização de dados em Ituri e Tshopo, a extensão dos casos não notificados e as trajetórias subsequentes de transmissão.[2][6]
 
 ## Perguntas frequentes
 
-### O que causa a doença de Ebola e qual é sua taxa de letalidade típica?
+### Quais são os totais mais recentes de casos e mortes confirmados na RDC até 12 de dezembro de 2026?
 
-A doença de Ebola é causada por ortoebolavírus, sendo o vírus Ebola, o vírus Sudão e o vírus Bundibugyo responsáveis por grandes surtos. Segundo a OMS, a letalidade média é de cerca de 50% (historicamente de 25% a 90%). [1]
+O Relatório de Situação n.º 212 das autoridades sanitárias da RDC (dados até 12 de dezembro de 2026) informou 13.210 casos confirmados acumulados e 6.598 mortes confirmadas (letalidade de 49,9%) em oito províncias da RDC. [2]
 
-### Existe vacina aprovada ou tratamento específico para a doença pelo vírus Bundibugyo?
+### Por que os relatórios de situação da RDC diferem dos números da OMS e do ECDC?
 
-Não. A OMS afirma que vacinas e tratamentos aprovados existem atualmente apenas para o vírus Ebola (Zaire). Para o vírus Bundibugyo, há candidatos em desenvolvimento, e o cuidado de suporte intensivo precoce, com reidratação, é a principal intervenção clínica. [1][4]
+Os relatórios diários nacionais (como o SitRep n.º 212 da RDC até 12 de dezembro) usam datas de corte mais recentes e escopo exclusivo da RDC, enquanto o OMS DON632 (até 2 de dezembro), a Semana 49 da OMS AFRO e as atualizações do ECDC cobrem janelas anteriores ou totais de vários países. [2][4][6][7]
 
-### Qual é a dimensão do surto de Ebola causado pelo vírus Bundibugyo em 2026?
+### Existe alguma vacina aprovada ou tratamento específico para a doença por vírus Bundibugyo?
 
-Até 17 de novembro de 2026, a OMS registrou 11.613 casos confirmados e 5.678 mortes (CFR de 48,9%) em 68 zonas de saúde de 8 províncias da RDC. Dados do CDC citados pelo Contagion Live indicam um total multinacional de 11.645 casos confirmados e 5.683 mortes. [2][7]
+Não. A OMS afirma que vacinas aprovadas e tratamentos específicos existem atualmente apenas para o vírus Ébola (Zaire); o manejo clínico do vírus Bundibugyo baseia-se em cuidados de suporte intensivos precoces com reidratação. [1]
 
-### Por que os números de casos confirmados e mortes diferem entre os relatórios de situação?
+### O que a OMS destacou na reunião informativa do Conselho de Segurança da ONU em 9 de dezembro de 2026?
 
-Os números diferem porque as agências usam datas de corte de dados diferentes (por exemplo, 3 de novembro e 17 de novembro nos relatórios DON625 e DON630 da OMS) e escopos geográficos diferentes (dados apenas da RDC, com 11.613 casos, em comparação com totais multinacionais de 11.645 casos). [2][3][7]
+O Diretor-Geral da OMS informou o Conselho de Segurança da ONU sobre o agravamento do surto de ébola na RDC e a necessidade de segurança, acesso humanitário e apoio internacional coordenado. [5][8]
 
 ## Frases citáveis
 
-- A OMS afirma que a doença de Ebola tem letalidade média de cerca de 50% (variando de 25% a 90% em surtos anteriores) e que vacinas e tratamentos aprovados existem atualmente apenas para o vírus Ebola (Zaire), não para o vírus Bundibugyo. [1][4]
-- Até 17/11/2026, o DON630 da OMS registrou 11.613 casos confirmados e 5.678 mortes (CFR bruta de 48,9%) em 68 zonas de saúde de oito províncias da RDC, com transmissão ativa em 48 zonas de saúde. [2]
-- Entre 28 de outubro e 17 de novembro de 2026, 452 das 720 mortes notificadas na RDC ocorreram na comunidade, fora dos centros de tratamento, enquanto Quênia e Nigéria não notificaram novos casos e entraram na contagem regressiva de 42 dias para o encerramento do surto. [2]
-- As diferenças nos números de casos notificados refletem datas de corte dos dados (por exemplo, 10.668 casos na RDC em 3 de novembro, contra 11.613 em 17 de novembro) e escopo geográfico (11.613 casos apenas na RDC, contra 11.645 casos e 5.683 mortes em todos os países). [2][3][7]
+- A OMS afirma que a doença por vírus Ébola é causada por ortoebolavírus com taxa média de letalidade próxima de 50% (historicamente de 25% a 90%), e que vacinas e tratamentos aprovados existem apenas para o ebolavírus Zaire. [1]
+- O Relatório de Situação n.º 212 das autoridades sanitárias da RDC (dados até 12 de dezembro de 2026) registrou 13.210 casos confirmados acumulados e 6.598 mortes confirmadas (letalidade de 49,9%) em oito províncias. [2]
+- Em 9 de dezembro de 2026, o Diretor-Geral da OMS informou o Conselho de Segurança da ONU sobre o surto de ébola na RDC em meio a apelos por acesso humanitário e uma trégua. [5][8]
+- Diferenças entre o SitRep n.º 212 da RDC (12 dez), OMS DON632 (2 dez), Semana 49 da OMS AFRO e atualizações do ECDC refletem datas de corte distintas e abrangências de um único país versus vários países. [2][4][6][7]
+
+## Linha do tempo
+
+- 2026-12-02: Data de corte das Notícias sobre Surtos de Doenças da OMS (2026-DON632) sobre o surto de ébola Bundibugyo na RDC. [6]
+- 2026-12-09: Diretor-Geral da OMS informa o Conselho de Segurança das Nações Unidas sobre o surto de ébola na RDC. [5][8]
+- 2026-12-10: ECDC publica sua avaliação atualizada do evento de saúde pública multipaís sobre o ébola Bundibugyo. [7]
+- 2026-12-12: Relatório de Situação n.º 212 da RDC registra 13.210 casos confirmados acumulados e 6.598 mortes confirmadas em 8 províncias. [2][3]
 
 ## Fontes
 
-1. Ebola disease Fact Sheet. World Health Organization (WHO). publicado 2025-04-24. https://www.who.int/news-room/fact-sheets/detail/ebola-disease (verificado 2026-11-26; tier 1: government or public registry)
-2. Ebola disease caused by Bundibugyo virus: Democratic Republic of the Congo, Kenya and Nigeria (2026-DON630). World Health Organization (WHO). publicado 2026-11-20. https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630 (verificado 2026-11-26; tier 1: government or public registry)
-3. Ebola disease caused by Bundibugyo virus: Democratic Republic of the Congo, Kenya and Nigeria (2026-DON625). World Health Organization (WHO). publicado 2026-11-06. https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625 (verificado 2026-11-26; tier 1: government or public registry)
-4. Ebola outbreak: DRC 2026. World Health Organization (WHO). https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026 (verificado 2026-11-26; tier 1: government or public registry)
-5. Ebola disease outbreak caused by Bundibugyo virus, Multi-country, 2026. European Centre for Disease Prevention and Control (ECDC). publicado 2026-11-16. https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-16 (verificado 2026-11-26; tier 1: government or public registry)
-6. Outbreaks under monitoring: week 46 (week ending 15 November 2026). UK Health Security Agency (GOV.UK). publicado 2026-11-16. https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-46-week-ending-15-november-2026 (verificado 2026-11-26; tier 1: government or public registry)
-7. Ebola Outbreak Climbs to 11,645 Cases, Deaths Near 5,700. Contagion Live. publicado 2026-11-22. https://www.contagionlive.com/view/ebola-outbreak-climbs-11-645-cases-deaths-near-5700 (verificado 2026-11-26; tier 2: academic or news)
-8. Bundibugyo virus: Why this Ebola disease outbreak is different. Doctors Without Borders (MSF). publicado 2026-05-21. https://www.doctorswithoutborders.org/latest/bundibugyo-virus-why-ebola-disease-outbreak-different (verificado 2026-11-26; tier 2: academic or news)
+1. Ebola disease Fact Sheet. World Health Organization (WHO). publicado 2025-04-24. https://www.who.int/news-room/fact-sheets/detail/ebola-disease (verificado 2026-12-14; tier 1: government or public registry)
+2. DRC Ebola Disease Situation Report No. 212 (December 12, 2026). DRC Ministry of Public Health (archived via Ebola Tracker). publicado 2026-12-12. https://ebola-tracker.org/reports/SITREP_MVE_212.pdf (verificado 2026-12-14; tier 2: academic or news)
+3. DRC Ebola Disease Situation Report No. 211 (December 11, 2026). DRC Ministry of Public Health. publicado 2026-12-11. https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf (verificado 2026-12-14; tier 3: official site)
+4. WHO Regional Office for Africa Week 49 Situation Report. World Health Organization Regional Office for Africa (WHO AFRO). publicado 2026-12-06. https://www.afro.who.int/sites/default/files/2026-12/%20Week%2049%20Situation%20Report.pdf (verificado 2026-12-14; tier 1: government or public registry)
+5. WHO Director-General's remarks at UN Security Council briefing on Ebola in the DRC. World Health Organization (WHO). publicado 2026-12-09. https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026 (verificado 2026-12-14; tier 1: government or public registry)
+6. Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo (2026-DON632). World Health Organization (WHO). publicado 2026-12-02. https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632 (verificado 2026-12-14; tier 1: government or public registry)
+7. Ebola disease outbreak caused by Bundibugyo virus - Multi-country - 2026. European Centre for Disease Prevention and Control (ECDC). publicado 2026-12-10. https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10 (verificado 2026-12-14; tier 1: government or public registry)
+8. Calls for UN Security Council to Demand 6-Month Truce Over DRC Ebola Outbreak. ABC News. publicado 2026-12-10. https://abcnews.com/Health/calls-council-demand-6-month-truce-drc-ebola/story?id=138813616 (verificado 2026-12-14; tier 2: academic or news)
 
 *Esta página oferece informações gerais. Para diagnóstico ou tratamento, consulte um médico habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Doença de Ebola." Versão 8daa295e, 2026-11-26. https://mimirwiki.com/pt/wiki/ebola-disease
+Mimirwiki. "Doença por vírus Ébola." Versão 3d69462d, 2026-12-14. https://mimirwiki.com/pt/wiki/ebola-disease
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/ebola-disease](https://mimirwiki.com/pt/wiki/ebola-disease)
