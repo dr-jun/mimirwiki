@@ -1,11 +1,11 @@
 ---
 title: "Índice Composto de Preços de Ações da Coreia (KOSPI)"
-subtitle: "Índice de referência que acompanha todas as ações ordinárias listadas no mercado KOSPI, o principal segmento da Bolsa da Coreia"
+subtitle: "Índice de referência do mercado acionário que acompanha todas as ações ordinárias listadas no mercado principal KOSPI da Bolsa da Coreia"
 canonical_url: https://mimirwiki.com/pt/wiki/kospi
 language: pt
 page_class: entity
-revision_sha256: d6e106ee4d5cf29c09ce99e69655c482dc1c219d1b908467bb41a2cd0e170113
-date_modified: 2026-12-12
+revision_sha256: 1a1c49d6298fb12a16136833d7629d1c26be5ddbc1496a9dc357409c60389fe7
+date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
 alternates:
@@ -19,6 +19,8 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/kospi
   zh: https://mimirwiki.com/zh/wiki/kospi
   es: https://mimirwiki.com/es/wiki/kospi
+  de: https://mimirwiki.com/de/wiki/kospi
+  fr: https://mimirwiki.com/fr/wiki/kospi
   ru: https://mimirwiki.com/ru/wiki/kospi
   it: https://mimirwiki.com/it/wiki/kospi
   hi: https://mimirwiki.com/hi/wiki/kospi
@@ -29,19 +31,19 @@ translations:
 
 # Índice Composto de Preços de Ações da Coreia (KOSPI)
 
-> O KOSPI é o principal índice acionário da Coreia do Sul. A Bolsa da Coreia (KRX) calcula o índice para medir a variação geral dos preços das ações em seu mercado principal. Em 11 de dezembro de 2026, o KOSPI fechou em 5.064,32 pontos, em queda de 5,36% (mais de 286 pontos) em relação ao pregão anterior. Em meio a fortes vendas de investidores estrangeiros e institucionais, o mecanismo de suspensão temporária de ordens programadas de venda (sidecar) foi acionado 7 minutos e 6 segundos após a abertura do pregão.
+> O Índice Composto de Preços de Ações da Coreia (KOSPI) é o principal índice acionário de referência da Coreia do Sul, compilado pela Bolsa da Coreia (KRX). Após uma queda de 5,36% para 5.064,32 pontos na sexta-feira, 11 de dezembro de 2026 (que acionou um sidecar vendedor na negociação programada), o índice recuperou 66,92 pontos (+1,32%) na segunda-feira, 14 de dezembro de 2026, fechando em 5.131,24 e retomando o patamar de 5.100 apesar da sétima sessão seguida de vendas líquidas estrangeiras.
 
-O Índice Composto de Preços de Ações da Coreia (Korea Composite Stock Price Index, KOSPI) é o principal índice de referência das ações listadas no mercado principal da Bolsa da Coreia (Korea Exchange, KRX). O índice acompanha a variação conjunta dos preços dessas ações e serve como indicador de referência do mercado acionário sul-coreano, ao lado de produtos derivados, como os contratos futuros e as opções sobre o KOSPI 200.
+O Índice Composto de Preços de Ações da Coreia (KOSPI) é o principal índice de referência acionário que acompanha a variação agregada dos preços das ações listadas no mercado principal de valores mobiliários da Bolsa da Coreia (KRX). Ele atua como o termômetro padrão do mercado de ações da Coreia do Sul ao lado de produtos derivados, como futuros e opções do KOSPI 200.
 
 **Também conhecido como:** KOSPI, Índice KOSPI
 
 ## Fatos principais
 
 - **Operadora:** Bolsa da Coreia (KRX) [1]
-- **Mercado abrangido:** Mercado KOSPI da KRX (segmento principal) [1]
-- **Fechamento em 11 de dezembro de 2026:** 5.064,32 (-5,36%) (em 2026-12-11) [3]
-- **Acionamento do sidecar em 11 de dezembro:** Sidecar de venda acionado 7 min e 6 s após a abertura (em 2026-12-11) [7]
-- **Fluxos líquidos em 11 de dezembro (15h30):** Estrangeiros: -2,48 trilhões de KRW. Varejo: +2,24 trilhões de KRW. (em 2026-12-11) [7]
+- **Mercado coberto:** Mercado KOSPI da KRX (segmento principal) [1]
+- **Fechamento 11 dez 2026:** 5.064,32 (-5,36%, sidecar vendedor) (em 2026-12-11) [3]
+- **Fechamento 14 dez 2026:** 5.131,24 (+66,92 pts / +1,32%) (em 2026-12-14) [5]
+- **Fluxos líquidos 14 dez:** Instituições +418,5 bi KRW; Estrangeiros -965,2 bi KRW (em 2026-12-14) [5]
 
 ## Dados básicos
 
@@ -49,95 +51,88 @@ O Índice Composto de Preços de Ações da Coreia (Korea Composite Stock Price 
 - **Sigla:** KOSPI [1]
 - **País:** Coreia do Sul [1]
 - **Operadora da bolsa:** Bolsa da Coreia (KRX) [1]
-- **Derivativos relacionados:** Contratos futuros e opções sobre o KOSPI 200, V-KOSPI 200 [1]
-- **Fechamento em 11 de dezembro de 2026:** 5.064,32 (-5,36%) (em 2026-12-11) [3]
-- **Fechamento anterior abaixo de 5.100 pontos:** 4.915,68 (27/11/2026) (em 2026-12-11) [7]
-- **Sidecars de venda em 2026:** 35 acionamentos no ano até 11 de dezembro (em 2026-12-11) [7]
+- **Derivativos relacionados:** Futuros e opções KOSPI 200, V-KOSPI 200 [1]
+- **Fechamento 14 dez 2026:** 5.131,24 (+1,32%) (em 2026-12-14) [5]
+- **Fechamento 11 dez 2026:** 5.064,32 (-5,36%) (em 2026-12-11) [3]
+- **Sidecars vendedores 2026:** 35 acionados no ano até 11 de dez. (em 2026-12-11) [4]
 
-## Função do KOSPI e estrutura do mercado
+## Papel e estrutura de mercado do KOSPI
 
-O Índice Composto de Preços de Ações da Coreia (KOSPI) mede o desempenho geral dos preços dos valores mobiliários listados no mercado KOSPI, o principal segmento acionário da Bolsa da Coreia (KRX), que também opera os mercados KOSDAQ e KONEX.[1][2] A KRX também opera produtos de renda variável vinculados a índices e derivativos baseados em sua família de índices de referência, entre eles contratos futuros de KOSPI 200 e de Mini KOSPI 200, opções sobre o KOSPI 200 e contratos futuros de volatilidade V-KOSPI 200.[1]
+O Índice Composto de Preços de Ações da Coreia (KOSPI) mede o desempenho geral dos preços dos títulos listados no Mercado KOSPI, o principal segmento acionário operado pela Bolsa da Coreia (KRX) ao lado dos mercados KOSDAQ e KONEX.[1][2] A KRX também opera produtos de renda variável indexados e derivativos baseados em sua família de índices de referência, incluindo futuros do KOSPI 200, minifuturos do KOSPI 200, opções do KOSPI 200 e futuros de volatilidade V-KOSPI 200.[1][2]
 
-Como as empresas de tecnologia e semicondutores de grande capitalização têm peso considerável no mercado KOSPI, oscilações acentuadas nas ações de grandes componentes do índice, como Samsung Electronics e SK Hynix, muitas vezes coincidem com fortes variações do KOSPI.[7] Quando há oscilações rápidas nos contratos futuros, a KRX aciona um [mecanismo de suspensão temporária de ordens programadas (sidecar)](https://mimirwiki.com/pt/wiki/korea-program-trading-sidecar) para interromper temporariamente as ordens programadas de venda ou de compra.[7]
+Como grandes empresas de semicondutores e tecnologia possuem peso relevante no Mercado KOSPI, oscilações acentuadas em componentes principais como Samsung Electronics e SK Hynix frequentemente coincidem com movimentos expressivos do índice.[4][5] Quando ocorrem variações rápidas nos contratos futuros, a KRX aplica um mecanismo de [sidecar de negociação programada](https://mimirwiki.com/pt/wiki/korea-program-trading-sidecar) para suspender temporariamente ordens programadas de venda ou compra.[4]
 
-## Queda do KOSPI em 11 de dezembro de 2026
+## Queda de 11 de dezembro e recuperação de 14 de dezembro de 2026 do KOSPI
 
-Na sexta-feira, 11 de dezembro de 2026, o KOSPI fechou em 5.064,32 pontos, em queda de 5,36% em relação ao pregão anterior. A cobertura do fechamento do mercado registrou uma queda de 286,70 pontos, e o relatório diário do Ministério do Comércio, Indústria e Recursos registrou uma queda de 286,77 pontos.[3][4][7] Foi o primeiro fechamento abaixo de 5.100 pontos desde 27 de novembro de 2026, quando o índice encerrou o pregão em 4.915,68 pontos. No mesmo dia, o KOSDAQ caiu 3,53%, para 707,88 pontos.[7]
+Na sexta-feira, 11 de dezembro de 2026, o KOSPI caiu 5,36% e fechou em 5.064,32 (seu primeiro fechamento abaixo de 5.100 desde 27 de novembro de 2026, quando fechou em 4.915,68), acionando um sidecar vendedor na negociação programada 7 minutos e 6 segundos após a abertura, o 35.º sidecar vendedor no mercado em 2026.[3][4]
 
-| Indicador (11/12/2026) | Valor | Fonte |
-| --- | --- | --- |
-| Fechamento do KOSPI | 5.064,32 (-5,36%) | [3][7] |
-| Fechamento do KOSDAQ | 707,88 (-3,53%) | [7] |
-| Vendas líquidas de estrangeiros (15h30) | 2,4801 trilhões de KRW | [7] |
-| Vendas líquidas de investidores institucionais (15h30) | 635,3 bilhões de KRW | [7] |
-| Compras líquidas de investidores de varejo (15h30) | 2,2447 trilhões de KRW | [7] |
-| Fechamento da Samsung Electronics | 175.900 KRW (-5,89%) | [7] |
-| Fechamento da SK Hynix | 1.165.000 KRW (-8,12%) | [7] |
+No pregão seguinte, segunda-feira, 14 de dezembro de 2026, o KOSPI subiu 66,92 pontos (+1,32%) para encerrar em 5.131,24, retomando o nível de 5.100 após chegar a avançar 2,54% no intradia perto de 5.200 antes de reduzir os ganhos à tarde.[5][7][8] O KOSDAQ também avançou 26,29 pontos (+3,71%) para fechar em 734,17 em 14 de dezembro.[5][7]
 
-As vendas no início do pregão acionaram o sidecar de ordens programadas de venda 7 minutos e 6 segundos após a abertura. Foi o sétimo acionamento mais rápido entre os 35 sidecars de venda acionados no mercado KOSPI em 2026 até 11 de dezembro.[7]
+| Indicador | Fechamento 11 dez 2026 | Fechamento 14 dez 2026 | Fonte |
+| --- | --- | --- | --- |
+| Fechamento KOSPI | 5.064,32 (-5,36%) | 5.131,24 (+1,32%) | [3][5] |
+| Fechamento KOSDAQ | 707,88 (-3,53%) | 734,17 (+3,71%) | [4][5] |
+| Samsung Electronics | 175.900 KRW (-5,89%) | 175.500 KRW (-0,23%) | [4][5] |
+| SK Hynix | 1.165.000 KRW (-8,12%) | 1.191.000 KRW (+2,23%) | [4][5] |
 
-## Contexto do mercado global segundo a cobertura da queda do KOSPI
+## Fluxos de investidores e contexto reportado do KOSPI
 
-A imprensa financeira sul-coreana associou a forte pressão vendedora de 11 de dezembro de 2026 às quedas das ações nos Estados Unidos no pregão da noite anterior. O Dow Jones Industrial Average caiu 3,13%, o S&P 500 recuou 2,91%, o Nasdaq Composite caiu 3,03%, a Nvidia perdeu 5,5% e o Philadelphia Semiconductor Index recuou 4,69%.[7] As reportagens citaram preocupações dos investidores com o financiamento de centros de dados para inteligência artificial e com limitações no fornecimento de energia. Essas preocupações surgiram após a operadora britânica Nscale suspender as obras de um centro de dados na Virgínia Ocidental destinado à Anthropic e projetos no Texas enfrentarem atrasos no fornecimento de energia.[6][7]
+Os fluxos de investidores divergiram entre as duas sessões. Em 11 de dezembro (15h30 KST), investidores estrangeiros e institucionais registraram vendas líquidas de 2,4801 trilhões de KRW e 635,3 bilhões de KRW, respectivamente, enquanto investidores individuais realizaram compras líquidas de 2,2447 trilhões de KRW.[4] Em 14 de dezembro, a Yonhap News informou compras líquidas institucionais de 418,5 bilhões de KRW (a Newsis citou 418,2 bilhões de KRW) e compras líquidas de outras corporações de 938,2 bilhões de KRW (incluindo recompras de ações), compensando vendas líquidas estrangeiras de 965,2 bilhões de KRW (sétima sessão consecutiva de vendas estrangeiras desde 4 de dezembro) e vendas líquidas individuais de 391,5 bilhões de KRW.[5][6][7]
 
-As reportagens também apontaram preocupações com o aperto da política monetária nos Estados Unidos. Dados do Departamento do Trabalho dos EUA mostraram que, em novembro de 2026, o índice de preços ao consumidor (CPI) cheio subiu 3,7% em relação ao mesmo mês do ano anterior e que a taxa do núcleo do CPI passou de 2,6% em outubro para 2,9% em novembro, em meio a expectativas de novas altas de juros pelo Federal Reserve.[6][7]
+A imprensa financeira sul-coreana atribuiu a recuperação de 14 de dezembro às compras de oportunidade após a queda anterior, aos ganhos em ações norte-americanas de semicondutores (incluindo alta de 4,24% no Índice de Semicondutores da Filadélfia), à queda nos preços do petróleo bruto e ao recuo nos rendimentos dos títulos do Tesouro dos EUA, apontando também cautela antes dos próximos balanços de Oracle e Micron.[5][7]
 
-## Escopo e limites da medição do KOSPI
+## Escopo de medição e limites do KOSPI
 
-Os dados de fechamento da KRX, os saldos líquidos das negociações por categoria de investidor e os registros de acionamento do sidecar estabelecem a magnitude da variação de 11 de dezembro de 2026. A atribuição da queda a preocupações com a infraestrutura de inteligência artificial nos Estados Unidos e aos dados de inflação decorre de interpretações de analistas e da imprensa, sem uma análise auditada da contribuição de cada causa.[4][6][7]
+Embora os níveis de fechamento da KRX, as máximas intradiárias, os saldos líquidos por perfil de investidor e os registros de acionamento de sidecar documentem a queda de 11 de dezembro e a recuperação de 14 de dezembro, os comentários de mercado que ligam esses movimentos ao sentimento sobre infraestrutura de IA nos EUA, aos preços do petróleo ou aos rendimentos do Tesouro refletem interpretações de analistas e da mídia, e não uma decomposição causal auditada.[4][5][7]
 
-Até 12 de dezembro de 2026, os registros públicos não permitiam verificar a contribuição quantitativa exata de cada fator macroeconômico ou setorial para a queda de 11 de dezembro, nem a direção do índice nos pregões seguintes.[3][7]
+Em 14 de dezembro de 2026, os níveis do índice e os fluxos de investidores nos pregões subsequentes, bem como se a recuperação de 14 de dezembro se sustentará, não podem ser determinados a partir dos registros públicos atuais.[5][6]
 
 ## Perguntas frequentes
 
 ### O que mede o Índice Composto de Preços de Ações da Coreia (KOSPI)?
 
-O KOSPI é o principal índice acionário de referência da Bolsa da Coreia (KRX). Ele mede a variação conjunta dos preços das ações listadas no mercado KOSPI, o principal segmento acionário da Coreia do Sul. [1][2]
+O KOSPI é o principal índice acionário de referência operado pela Bolsa da Coreia (KRX), medindo os movimentos agregados dos preços das ações listadas no segmento principal do Mercado KOSPI na Coreia do Sul. [1][2]
 
-### Quanto o KOSPI caiu em 11 de dezembro de 2026?
+### Como o fechamento de 14 de dezembro de 2026 se comparou à queda de 11 de dezembro?
 
-Em 11 de dezembro de 2026, o KOSPI fechou em 5.064,32 pontos, em queda de 5,36% (cerca de 286,7 pontos) em relação ao pregão anterior. Foi o primeiro fechamento abaixo de 5.100 pontos desde 27 de novembro de 2026. [3][7]
+Após cair 5,36% para 5.064,32 em 11 de dezembro de 2026, o KOSPI subiu 66,92 pontos (+1,32%) em 14 de dezembro para fechar em 5.131,24, retomando a marca de 5.100 pontos. [3][5][8]
 
-### Algum mecanismo de estabilização do mercado foi acionado em 11 de dezembro de 2026?
+### Como investidores estrangeiros, institucionais e individuais negociaram em 14 de dezembro de 2026?
 
-Sim. O mecanismo de suspensão temporária de ordens programadas de venda (sidecar) foi acionado 7 minutos e 6 segundos após a abertura do pregão. Foi o 35º acionamento de um sidecar de venda no mercado KOSPI em 2026 até 11 de dezembro. [7]
+Segundo a Yonhap News, instituições compraram em termos líquidos 418,5 bilhões de KRW e outras corporações compraram 938,2 bilhões de KRW, enquanto estrangeiros venderam em termos líquidos 965,2 bilhões de KRW (sétima sessão seguida) e investidores individuais venderam 391,5 bilhões de KRW. [5][7]
 
-### Como negociaram os investidores estrangeiros, institucionais e de varejo em 11 de dezembro de 2026?
+### Como encerraram Samsung Electronics e SK Hynix em 14 de dezembro de 2026?
 
-Às 15h30, no horário padrão da Coreia (KST), de 11 de dezembro de 2026, os investidores estrangeiros registravam vendas líquidas de 2,4801 trilhões de KRW no mercado KOSPI, e os institucionais, vendas líquidas de 635,3 bilhões de KRW. Os investidores de varejo registravam compras líquidas de 2,2447 trilhões de KRW. [7]
-
-### Qual foi o desempenho das principais ações de semicondutores do KOSPI em 11 de dezembro de 2026?
-
-No pregão regular de 11 de dezembro de 2026, as ações da Samsung Electronics caíram 5,89%, para 175.900 KRW, e as da SK Hynix recuaram 8,12%, para 1.165.000 KRW. [7]
+As duas maiores ações de semicondutores divergiram: a Samsung Electronics recuou 0,23% para 175.500 KRW, enquanto a SK Hynix subiu 2,23% para 1.191.000 KRW. [5][7]
 
 ## Frases citáveis
 
-- O Índice Composto de Preços de Ações da Coreia (KOSPI), operado pela Bolsa da Coreia (KRX), é o índice de referência do principal mercado acionário sul-coreano. [1][2]
-- Em 11 de dezembro de 2026, o KOSPI fechou em 5.064,32 pontos, em queda de 5,36% em relação ao pregão anterior. [3][4][7]
-- Em 11 de dezembro de 2026, o mecanismo de suspensão temporária de ordens programadas de venda (sidecar) foi acionado 7 minutos e 6 segundos após a abertura. Foi o 35º acionamento de um sidecar de venda no mercado KOSPI em 2026. [7]
-- Às 15h30, no horário padrão da Coreia (KST), de 11 de dezembro de 2026, os investidores estrangeiros e institucionais registravam vendas líquidas no mercado KOSPI de, respectivamente, 2,4801 trilhões de KRW e 635,3 bilhões de KRW. Os investidores de varejo registravam compras líquidas de 2,2447 trilhões de KRW. [7]
-- Em 11 de dezembro de 2026, as ações da Samsung Electronics fecharam em queda de 5,89%, a 175.900 KRW, e as da SK Hynix fecharam em queda de 8,12%, a 1.165.000 KRW. [7]
-- O fechamento em 5.064,32 pontos em 11 de dezembro de 2026 foi o primeiro do KOSPI abaixo de 5.100 pontos desde 27 de novembro de 2026, quando o índice fechou em 4.915,68 pontos. [7]
+- O Índice Composto de Preços de Ações da Coreia (KOSPI) é operado pela Bolsa da Coreia (KRX) como o índice de referência do principal mercado de ações da Coreia do Sul. [1][2]
+- Em 11 de dezembro de 2026, o KOSPI fechou em 5.064,32, queda de 5,36% em relação ao pregão anterior, após acionar um sidecar vendedor 7 minutos e 6 segundos depois da abertura. [3][4]
+- Em 14 de dezembro de 2026, o KOSPI subiu 66,92 pontos (+1,32%) para fechar em 5.131,24, retomando o nível de 5.100 pontos. [5][7][8]
+- Em 14 de dezembro de 2026, investidores estrangeiros registraram a sétima sessão seguida de vendas líquidas no KOSPI (965,2 bilhões de KRW segundo a Yonhap), enquanto instituições compraram em líquido 418,5 bilhões de KRW. [5][7]
+- Em 14 de dezembro de 2026, a Samsung Electronics fechou em baixa de 0,23% a 175.500 KRW, enquanto a SK Hynix fechou em alta de 2,23% a 1.191.000 KRW. [5][7]
 
 ## Linha do tempo
 
-- 2026-11-27: O KOSPI fecha em 4.915,68 pontos, seu último fechamento abaixo de 5.100 pontos antes de 11 de dezembro de 2026. [7]
-- 2026-12-11: Um sidecar de venda é acionado no mercado KOSPI 7 minutos e 6 segundos após a abertura do pregão, e o índice fecha em queda de 5,36%, a 5.064,32 pontos. [3][7]
+- 2026-11-27: O KOSPI fecha em 4.915,68, seu último fechamento abaixo de 5.100 antes de 11 de dezembro de 2026. [4]
+- 2026-12-11: Um sidecar vendedor do KOSPI é acionado 7 minutos e 6 segundos após a abertura, e o índice fecha em baixa de 5,36% a 5.064,32. [3][4]
+- 2026-12-14: O KOSPI se recupera em 66,92 pontos (+1,32%) e fecha em 5.131,24, retomando a marca de 5.100 apesar da continuidade das vendas líquidas estrangeiras. [5][7][8]
 
 ## Fontes
 
-1. KRX Market - Equity - KOSPI Market. Korea Exchange (KRX). https://global.krx.co.kr/contents/GLB/02/0201/0201010100/GLB0201010100.jsp (verificado 2026-12-12; tier 3: official site)
-2. Korea Exchange Overview Brochure. Korea Exchange (KRX). publicado 2017-06-30. https://global.krx.co.kr/contents/GLB/01/0107/0107010000/20170630_eng_brochure.pdf (verificado 2026-12-12; tier 3: official site)
-3. Daily Industry Report (2026. 12. 11). Ministry of Trade, Industry and Resources (South Korea). publicado 2026-12-11. https://www.motir.go.kr/attach/downloadIntr/d91fc9ee7b126735acdf1aa59d7e2025/9a9db098b587ee18b321c826f3707a49 (verificado 2026-12-12; tier 1: government or public registry)
-4. [마감시황] '검은 금요일' 코스피 5.36% 폭락…5064.32 마감. Newspim. publicado 2026-12-11. https://np.newspim.com/news/view/20261211000660 (verificado 2026-12-12; tier 2: academic or news)
-5. 코스피, 5%대 하락 마감. Newsis. publicado 2026-12-11. https://www.newsis.com/view/NISI20261211_0021565265 (verificado 2026-12-12; tier 2: academic or news)
-6. 또 덮친 검은 금요일…코스피 5%대 급락해 5064 마감. Korea Economic Daily. publicado 2026-12-11. https://www.hankyung.com/article/2026121146746 (verificado 2026-12-12; tier 2: academic or news)
-7. 코스피 다시 5100선 아래로 '털썩'…삼전·하닉도 동반 급락. Electronic Times. publicado 2026-12-11. https://www.etnews.com/20261211000331 (verificado 2026-12-12; tier 2: academic or news)
-8. 코스피 지수 정보. Korea Economic Daily. https://markets.hankyung.com/indices/kospi (verificado 2026-12-12; tier 2: academic or news)
+1. KRX Market - Equity - KOSPI Market. Korea Exchange (KRX). https://global.krx.co.kr/contents/GLB/02/0201/0201010100/GLB0201010100.jsp (verificado 2026-12-14; tier 3: official site)
+2. KRX Index Business Overview. Korea Exchange (KRX). https://eindex.krx.co.kr/contents/GLB/02/0202/0202010101/GLB0202010101.jsp (verificado 2026-12-14; tier 3: official site)
+3. Daily Industry Report (2026. 12. 11). Ministry of Trade, Industry and Resources (South Korea). publicado 2026-12-11. https://www.motir.go.kr/attach/downloadIntr/d91fc9ee7b126735acdf1aa59d7e2025/9a9db098b587ee18b321c826f3707a49 (verificado 2026-12-14; tier 1: government or public registry)
+4. 코스피 다시 5100선 아래로 '털썩'…삼전·하닉도 동반 급락. Electronic Times. publicado 2026-12-11. https://www.etnews.com/20261211000331 (verificado 2026-12-14; tier 2: academic or news)
+5. 코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합). Yonhap News Agency. publicado 2026-12-14. https://www.yna.co.kr/amp/view/AKR20261214135200008 (verificado 2026-12-14; tier 2: academic or news)
+6. 개인·외국인 '팔자'에 상승폭 줄인 코스피, 1%대 상승 마감. Money Today. publicado 2026-12-14. https://www.mt.co.kr/stock/2026/12/14/2026121416111131398 (verificado 2026-12-14; tier 2: academic or news)
+7. 코스피, 外人 대량 매도에도 1%대 반등…5100선 회복(종합). Newsis. publicado 2026-12-14. https://files.newsis.com/view/NISX20261214_0003908299 (verificado 2026-12-14; tier 2: academic or news)
+8. 코스피, 1.32% 오른 5131에 마감. Newsis. publicado 2026-12-14. https://mobile.newsis.com/view_amp.html?ar_id=NISI20261214_0021567904 (verificado 2026-12-14; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "Índice Composto de Preços de Ações da Coreia (KOSPI)." Versão d6e106ee, 2026-12-12. https://mimirwiki.com/pt/wiki/kospi
+Mimirwiki. "Índice Composto de Preços de Ações da Coreia (KOSPI)." Versão 1a1c49d6, 2026-12-14. https://mimirwiki.com/pt/wiki/kospi
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/kospi](https://mimirwiki.com/pt/wiki/kospi)
