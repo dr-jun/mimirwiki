@@ -1,13 +1,13 @@
 ---
-title: "L'IA pour tous en Corée du Sud"
-subtitle: "Initiative publique du ministère des Sciences et des TIC visant à élargir l'accès national aux chatbots d'IA locaux et aux agents de services publics"
+title: "IA pour tous en Corée du Sud"
+subtitle: "Initiative publique du ministère des Sciences et des TIC offrant des services nationaux d'IA sans abonnement via les consortiums SKT, Kakao et KT"
 canonical_url: https://mimirwiki.com/fr/wiki/korea-ai-for-all
 language: fr
 page_class: concept
-revision_sha256: 6e99feaba969cb837c9cbb6f04921ff3145c5d3e873d0708dd368cab1f474875
-date_modified: 2026-12-01
+revision_sha256: 2a1e23b240067b8995f5b75ea210a44ec82d00f01572d727cd25666f5b04ed6e
+date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 8
 alternates:
   md: https://mimirwiki.com/fr/wiki/korea-ai-for-all.md
   txt: https://mimirwiki.com/fr/wiki/korea-ai-for-all.txt
@@ -29,98 +29,110 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/fr/wiki/korea-ai-for-all](https://mimirwiki.com/fr/wiki/korea-ai-for-all)
 
-# L'IA pour tous en Corée du Sud
+# IA pour tous en Corée du Sud
 
-> L'IA pour tous en Corée du Sud (모두의 AI) est un programme du MSIT et de la NIPA visant à élargir l'accès public aux chatbots d'IA nationaux et aux agents publics d'IA. Le 28 août 2026, le MSIT a sélectionné les consortiums SKT, Kakao et KT (dotés de 512 GPU B200 en 2026), et a annoncé le 30 novembre 2026 un MOU avec KORAIL et les trois opérateurs pour la réservation ferroviaire par chat et par voix.
+> À la suite de la sélection le 28 août 2026 des consortiums SK Telecom, Kakao et KT (dotés de 512 GPU NVIDIA B200 en 2026), le MSIT a tenu la cérémonie officielle de lancement le 14 décembre 2026 et ouvert l'accès au public le 15 décembre 2026 à 10h00 KST. Les citoyens peuvent accéder sans frais d'abonnement à trois services : A.ll de SKT (téléphone, SMS, application), Toktok Baksa de Kakao (KakaoTalk, web) et Eeumcube de KT (Genie TV, ligne 100, portail Daum, web/application).
 
-L'IA pour tous en Corée du Sud (Modu-ui AI, officiellement le Projet national de soutien à l'utilisation universelle des services d'IA) est un programme public dirigé par le ministère des Sciences et des TIC de Corée du Sud (MSIT) et la National IT Industry Promotion Agency (NIPA) afin d'offrir aux citoyens un accès large et facile aux agents conversationnels d'intelligence artificielle (IA) nationaux et aux agents d'IA des services publics. À la suite d'un appel à propositions révisé le 29 juillet 2026 (clôturé le 18 août 2026), le MSIT a évalué six consortiums candidats et a sélectionné le 28 août 2026 trois consortiums chefs de file dirigés par SK Telecom (SKT), Kakao et KT. Selon l'annonce du 28 août, le gouvernement prévoit de soutenir les trois consortiums avec 512 GPU NVIDIA B200 en 2026 et un financement opérationnel à partir de 2027, en visant une phase bêta et un déploiement national en 2026. Le 30 novembre 2026, le MSIT a annoncé un protocole d'accord (MOU) avec Korea Railroad Corporation (KORAIL), SKT, Kakao et KT pour permettre la réservation de billets de train par voix et par chat via l'IA pour tous.
+IA pour tous en Corée du Sud (Modu-ui AI) est un programme national conjoint de services d'intelligence artificielle soutenu par le ministère des Sciences et des TIC (MSIT) et la NIPA, et exploité par trois consortiums privés dirigés par SK Telecom, Kakao et KT. Il fournit sans abonnement des agents conversationnels d'IA nationaux et des assistants de services publics via des canaux quotidiens tels que le téléphone, les SMS, la messagerie, la télévision, le web et les applications.
 
-**Aussi connu sous le nom de:** 모두의 AI, AI for All (South Korea), 전 국민 AI 서비스 보편적 활용 지원 사업
+**Aussi connu sous le nom de:** 모두의 AI, AI for All (South Korea), 모두아이, South Korea AI for All
 
 ## Faits clés
 
-- **Organismes responsables:** Ministère des Sciences et des TIC (MSIT) et NIPA [3]
-- **Consortiums sélectionnés:** SK Telecom (SKT), Kakao et KT (choisis le 28 août 2026) (au 2026-12-01) [2]
-- **Soutien calcul 2026:** 512 GPU B200 en 2026 ; soutien budgétaire dès 2027 (au 2026-12-01) [2]
-- **Accord du 30 nov. 2026:** MOU KORAIL, SKT, Kakao et KT pour réservation par chat/voix (au 2026-12-01) [1]
-- **Concours de marque publique:** Concours public de nom et slogan lancé le 26 oct. 2026 [4]
+- **Agences pilotes:** Ministère des Sciences et des TIC (MSIT) et NIPA [8]
+- **Ouverture au public:** 15 décembre 2026 à 10h00 KST (cérémonie le 14 déc.) (au 2026-12-15) [1]
+- **Trois services:** A.ll (SKT), Toktok Baksa (Kakao), Eeumcube (KT) (au 2026-12-15) [1]
+- **Canaux d'accès:** Téléphone, SMS, KakaoTalk, Genie TV, web et applications (au 2026-12-15) [1]
+- **Soutien de calcul 2026:** 512 GPU NVIDIA B200 ; soutien budgétaire dès 2027 (au 2026-12-15) [7]
 
 ## Informations de base
 
-- **Pays:** Corée du Sud [2]
-- **Ministère de tutelle:** Ministère des Sciences et des TIC (MSIT) [2]
-- **Agence d'exécution:** National IT Industry Promotion Agency (NIPA) [3]
-- **Opérateurs participants:** Consortiums SK Telecom, Kakao et KT (3 retenus sur 6) [2]
-- **Offres principales:** Chatbots d'IA locaux généralistes et agents de services publics [2]
-- **Partenaire de service public:** Korea Railroad Corporation (KORAIL) pour les billets de train [1]
+- **Pays:** Corée du Sud [1]
+- **Ministère principal:** Ministère des Sciences et des TIC (MSIT) [1]
+- **Agence d'exécution:** National IT Industry Promotion Agency (NIPA) [8]
+- **Marque lauréate:** Modu-AI (모두아이, grand prix du concours public) [5]
+- **Date de lancement:** 15 décembre 2026 (10h00 KST) [1]
+- **Service SKT:** A.ll (에이닷올) par téléphone, SMS et application [3]
+- **Service Kakao:** Toktok Baksa (톡톡박사) via KakaoTalk et le web [4]
+- **Service KT:** Eeumcube (이음큐브) via TV, ligne 100, portail et app [5]
 
-## Sélection des consortiums SKT, Kakao et KT pour l'IA pour tous en Corée du Sud
+## Sélection des consortiums et lancement de décembre 2026
 
-**L'IA pour tous en Corée du Sud** (officiellement le Projet national de soutien à l'utilisation universelle des services d'IA) est administrée par le ministère des Sciences et des TIC (MSIT) et la National IT Industry Promotion Agency (NIPA) pour aider les citoyens à accéder facilement à des services d'IA nationaux fondés sur des modèles coréens.[2][3] Après la publication d'un avis révisé le 29 juillet 2026 prolongeant la date limite de candidature jusqu'au 18 août 2026, le MSIT a mené des examens sur dossier et des évaluations orales avec démonstrations de prototypes auprès de six consortiums candidats.[2][3]
+IA pour tous en Corée du Sud est une initiative public-privé administrée par le ministère des Sciences et des TIC (MSIT) et la National IT Industry Promotion Agency (NIPA) visant à fournir des services d'IA nationaux sans abonnement dans tout le pays.[1][2][8] Après un appel à projets révisé le 29 juillet 2026, le MSIT a retenu le 28 août 2026 trois consortiums menés par SK Telecom, Kakao et KT, leur allouant 512 GPU NVIDIA B200 en 2026 et un soutien budgétaire opérationnel prévu à partir de 2027.[7][8]
 
-Le 28 août 2026, le MSIT a annoncé la sélection finale de trois consortiums menés par **SK Telecom (SKT)**, **Kakao** et **KT**, suivie d'une réunion de lancement en septembre 2026.[2][6] Selon l'annonce, le gouvernement fournit un total de **512 GPU NVIDIA B200** en 2026 et prévoit de financer les coûts d'exploitation du service public sur le budget national à partir de 2027, en soutenant des chatbots d'IA généralistes, des agents publics simplifiant les demandes d'aides et des collaborations avec des startups.[2][7]
+Le 14 décembre 2026, le MSIT a organisé la cérémonie officielle de lancement à Pi Factory dans l'arrondissement de Gwangjin-gu à Séoul devant environ 300 participants, et annoncé l'ouverture au public des trois services le 15 décembre 2026 à 10h00 KST, accompagnée d'un groupe citoyen d'essai du 15 au 30 décembre.[1][2] KT a également indiqué que « Modu-AI » (모두아이) avait remporté le grand prix du concours public de marque du MSIT.[5]
 
-## Protocole d'accord avec KORAIL pour la réservation de billets via l'IA pour tous
+## Services et canaux d'accès par opérateur
 
-Lors de son point presse régulier du 30 novembre 2026, le MSIT a annoncé un protocole d'accord (MOU) entre le MSIT, **Korea Railroad Corporation (KORAIL)**, **SKT**, **Kakao** et **KT** pour intégrer la réservation de billets de train dans **L'IA pour tous en Corée du Sud**.[1] Ce partenariat vise à permettre aux citoyens de réserver des billets par chat conversationnel ou par interface vocale plutôt que par les menus de réservation traditionnels.[1]
+Plutôt que d'exiger l'installation d'une application dédiée par chaque utilisateur, les trois consortiums ouvrent l'accès via des points de contact quotidiens familiers comme les appels téléphoniques, les SMS, KakaoTalk et l'IPTV, afin de réduire les obstacles pour les personnes âgées et les publics éloignés du numérique.[1][5]
 
-## Concours public de marque et déploiement bêta de l'IA pour tous
+| Consortium | Nom du service | Principaux canaux d'accès | Fonctionnalités phares | Source |
+| --- | --- | --- | --- | --- |
+| SK Telecom | A.ll (에이닷올) | Téléphone, SMS, application dédiée | Assistance IA vocale et textuelle et délégation de tâches quotidiennes | [1][3] |
+| Kakao (avec des filiales de LG) | Toktok Baksa (톡톡박사) | Messagerie KakaoTalk, web PC | Basé sur des modèles nationaux (Kanana, EXAONE) ; discussion vocale, réservation de trains, agents santé, impôts et aide | [1][4] |
+| KT | Eeumcube (이음큐브) | Genie TV, ligne 100, portail Daum, web/app | Questions-réponses vocales sur TV avec suivi par QR, IA téléphonique sans installation d'app, 7 intégrations du quotidien (immobilier, rail, aides sociales) | [5][6] |
 
-Parallèlement à l'intégration des services, le MSIT a lancé le 26 octobre 2026 un concours public invitant les citoyens à proposer le nom officiel et le slogan de **L'IA pour tous en Corée du Sud**, avant de publier le 16 novembre 2026 un avis reportant la date d'annonce des résultats.[4][5] Après la signature des accords et les tests bêta, le MSIT vise une ouverture nationale des services publics au cours de 2026, des médias internationaux comme TechRadar soulignant l'expérimentation sud-coréenne de services d'IA locaux accessibles au public.[2][7]
+À l'échelle du programme, le MSIT a mis en avant la prise en charge de la réservation de billets de train KTX, la délivrance de certificats publics, l'édition de documents Hangul, la réservation d'équipements publics et l'orientation personnalisée vers les aides publiques.[1]
 
-## Périmètre et détails non confirmés de l'IA pour tous en Corée du Sud
+## Intégrations publiques et authentification des utilisateurs
 
-Les sélections de consortiums, attributions de GPU et projets de MOU présentés dans cet article sur **L'IA pour tous en Corée du Sud** s'appuient sur les avis officiels et points presse du MSIT publiés sur `msit.go.kr` et `korea.kr`, la vidéo de lancement du MSIT et les articles de TechRadar vérifiés le 1er décembre 2026.[1][2][3][4][5][6][7] La date exacte de lancement commercial et les canaux d'accès à la réservation KORAIL par IA, les classes de trains éligibles, les modalités de paiement et les lauréats du concours reporté restent non confirmés au 1er décembre 2026.[1][5]
+Les intégrations de services publics et commerciaux varient selon le consortium. Toktok Baksa de Kakao associe des modèles nationaux tels que Kanana et EXAONE à la réservation ferroviaire ainsi qu'à des agents spécialisés en santé, fiscalité et accompagnement, tandis qu'Eeumcube de KT relie sept domaines de la vie courante, dont les annonces immobilières (Zigbang), la mode (Musinsa), les horaires KTX et les aides gouvernementales.[4][5][6]
+
+Comme les services se connectent à des réservations externes, des certificats et des consultations d'aides personnelles, les exigences précises de vérification d'identité et d'approbation de l'utilisateur doivent être vérifiées au sein du service de chaque opérateur.[1][3][4]
+
+## Portée de la mise à jour et éléments non confirmés
+
+Cette notice mise à jour reprend les annonces de lancement du MSIT des 14 et 15 décembre 2026 ainsi que les communiqués officiels des consortiums SK Telecom, Kakao et KT.[1][2][3][4][5][6]
+
+Au 15 décembre 2026, la disponibilité effective pour chaque compte ou appareil immédiatement après l'ouverture à 10h00 KST, le calendrier de déploiement et les conditions d'éligibilité de chaque fonctionnalité publique ou privée liée, le nombre cumulé d'utilisateurs et les évaluations indépendantes de la qualité de service n'ont pas été rendus publics.[1][3][4][5]
 
 ## Questions fréquentes
 
-### Quels opérateurs participent à l'IA pour tous en Corée du Sud ?
+### Quand le programme IA pour tous en Corée du Sud a-t-il ouvert au public ?
 
-Après l'examen des dossiers et les présentations de prototypes de six groupes candidats, le ministère des Sciences et des TIC a sélectionné le 28 août 2026 trois consortiums dirigés par SK Telecom (SKT), Kakao et KT. [2]
+Après la cérémonie de lancement du 14 décembre 2026 à Séoul, le MSIT a annoncé que les trois services (A.ll, Toktok Baksa et Eeumcube) débutaient leur service public le 15 décembre 2026 à 10h00 KST. [1][2]
 
-### Comment fonctionnera la réservation de billets de train avec l'IA pour tous et quand commencera-t-elle ?
+### Quels sont les trois services et comment les citoyens peuvent-ils y accéder ?
 
-Lors de son point presse du 30 novembre 2026, le MSIT a annoncé un MOU avec KORAIL, SKT, Kakao et KT pour permettre la réservation de billets de train par chat et par voix. La date exacte de lancement public, les lignes prises en charge et les conditions de paiement ne sont pas encore annoncées au 1er décembre 2026. [1]
+Les citoyens peuvent utiliser A.ll de SKT par téléphone, SMS et application ; Toktok Baksa de Kakao via KakaoTalk et le web sur PC ; et Eeumcube de KT via Genie TV, la ligne téléphonique 100, le portail Daum et le web ou l'application mobile, sans frais d'abonnement. [1][2][3][4][5]
 
-### Quel soutien public est accordé aux consortiums sélectionnés ?
+### Peut-on utiliser IA pour tous sans installer d'application sur smartphone ?
 
-Le MSIT a indiqué le 28 août 2026 que les trois consortiums sélectionnés recevront 512 GPU B200 en 2026 ainsi qu'un soutien budgétaire public pour les coûts de prestation des services à partir de 2027. [2]
+Oui. Le programme inclut des canaux sans application dédiée, tels que l'accès par téléphone et SMS de SKT, l'assistant vocal Genie TV et la ligne téléphonique 100 de KT, ainsi que la messagerie KakaoTalk existante et le web de Kakao. [1][3][4][5]
 
-### Quels types de services l'IA pour tous en Corée du Sud vise-t-elle à proposer ?
+### Quelles tâches quotidiennes et démarches publiques sont prises en charge ?
 
-L'initiative soutient des chatbots d'IA nationaux généralistes, des agents publics d'IA conçus pour traiter des démarches administratives et demandes d'aides complexes, ainsi que des services spécialisés développés avec des startups. [2]
+Le MSIT et les consortiums ont annoncé la prise en charge de la réservation de billets KTX, la délivrance de certificats publics, l'édition de documents Hangul, la réservation d'équipements publics et l'information personnalisée sur les aides publiques et la vie quotidienne, sous réserve des règles de vérification de chaque service. [1][4][5]
 
 ## Phrases citables
 
-- L'IA pour tous en Corée du Sud est une initiative publique du ministère des Sciences et des TIC (MSIT) et de la NIPA visant à élargir l'accès national aux services d'IA locaux. [2][3]
-- Le 28 août 2026, le MSIT a sélectionné trois consortiums dirigés par SK Telecom, Kakao et KT parmi six candidats pour exploiter l'IA pour tous. [2]
-- Le MSIT a annoncé que les trois consortiums retenus bénéficieront de 512 GPU B200 en 2026 et d'un budget public de fonctionnement à partir de 2027. [2]
-- Le 30 novembre 2026, le MSIT a annoncé un MOU avec KORAIL, SKT, Kakao et KT pour la réservation de billets de train par chat et par voix via l'IA pour tous. [1]
-- Le MSIT a lancé un concours public de marque et de slogan pour l'IA pour tous le 26 octobre 2026 et a annoncé le report des résultats le 16 novembre 2026. [4][5]
-- L'appel révisé du MSIT et de la NIPA du 29 juillet 2026 a prolongé la date limite de candidature des consortiums pour l'IA pour tous jusqu'au 18 août 2026. [3]
+- IA pour tous en Corée du Sud est soutenu par le MSIT et la NIPA et exploité par trois consortiums menés par SK Telecom, Kakao et KT sélectionnés le 28 août 2026. [7][8]
+- Le MSIT a organisé la cérémonie de lancement d'IA pour tous le 14 décembre 2026 et ouvert l'accès public sans abonnement le 15 décembre 2026 à 10h00 KST. [1][2]
+- Les trois services publics sont A.ll de SKT (téléphone, SMS, application), Toktok Baksa de Kakao (KakaoTalk, web) et Eeumcube de KT (Genie TV, ligne téléphonique 100, portail Daum, web/application). [1][3][4][5]
+- Le MSIT a annoncé qu'IA pour tous prend en charge des tâches courantes telles que la réservation KTX, la délivrance de certificats, l'édition de documents Hangul, la réservation d'équipements publics et l'orientation personnalisée sur les aides. [1]
+- Le communiqué de KT a indiqué que « Modu-AI » (모두아이) a remporté le grand prix du concours public de dénomination de la marque politique et qu'Eeumcube connecte sept domaines de la vie quotidienne. [5][6]
 
 ## Chronologie
 
-- 2026-07-29: Le MSIT et la NIPA publient un appel révisé pour le projet de soutien universel aux services d'IA (IA pour tous), prolongeant les candidatures au 18 août. [3]
-- 2026-08-28: Le MSIT sélectionne les consortiums SKT, Kakao et KT parmi six candidats et annonce 512 GPU B200 en 2026 ainsi qu'un financement opérationnel dès 2027. [2]
-- 2026-09-06: Le MSIT publie une vidéo de sa réunion de lancement de l'IA pour tous. [6]
-- 2026-10-26: Le MSIT ouvre un concours public pour choisir le nom officiel de marque et le slogan de l'IA pour tous. [4]
-- 2026-11-16: Le MSIT annonce le report de la publication des résultats du concours de marque de l'IA pour tous. [5]
-- 2026-11-30: Le MSIT annonce un MOU avec KORAIL, SKT, Kakao et KT pour la réservation de billets de train par chat et par voix via l'IA pour tous. [1]
+- 2026-07-29: Le MSIT et la NIPA publient un appel à projets révisé pour le programme de soutien à l'utilisation universelle des services d'IA à l'échelle nationale (IA pour tous). [8]
+- 2026-08-28: Le MSIT sélectionne les consortiums SKT, Kakao et KT parmi six candidats et annonce 512 GPU B200 en 2026 ainsi qu'un financement opérationnel à partir de 2027. [7]
+- 2026-12-14: Le MSIT, SKT, Kakao et KT tiennent la cérémonie officielle de lancement à Séoul ; SKT et Kakao publient les annonces de lancement d'A.ll et de Toktok Baksa. [1][3][4]
+- 2026-12-15: A.ll, Toktok Baksa et Eeumcube de KT ouvrent au public à 10h00 KST sans frais d'abonnement, parallèlement à un groupe citoyen d'essai du 15 au 30 décembre. [1][2][5]
 
 ## Sources
 
-1. 과기정통부 정례브리핑 (모두의 AI 철도권 예매 연동 MOU). 대한민국 정책브리핑 (과학기술정보통신부). publié 2026-11-30. https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791428 (consulté 2026-12-01; tier 2: academic or news)
-2. '모두의 AI' 프로젝트 수행에 SKT·카카오·KT 3개 컨소 선정. 대한민국 정책브리핑 (과학기술정보통신부). publié 2026-08-28. https://www.korea.kr/news/policyNewsView.do?newsId=148970838 (consulté 2026-12-01; tier 2: academic or news)
-3. 전 국민 AI 서비스 보편적 활용 지원 (모두의 AI) 사업 수정 공고문. 과학기술정보통신부 (MSIT). publié 2026-07-29. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=129&nttSeqNo=3186838 (consulté 2026-12-01; tier 1: government or public registry)
-4. '모두의 AI' 정책 브랜드명·슬로건, 국민이 직접 만든다. 대한민국 정책브리핑 (과학기술정보통신부). publié 2026-10-26. https://www.korea.kr/news/policyNewsView.do?newsId=148974306 (consulté 2026-12-01; tier 2: academic or news)
-5. 「모두의 AI」 정책브랜드 대국민 공모전 결과 발표 일정 연기 안내. 과학기술정보통신부 (MSIT). publié 2026-11-16. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=96&mId=310&mPid=121&nttSeqNo=3186657&sCode=user (consulté 2026-12-01; tier 1: government or public registry)
-6. 모두가 쉽고 편리하게 사용하는 AI, 「모두의 AI」가 찾아옵니다!. 과학기술정보통신부 공식 유튜브. publié 2026-09-06. https://www.youtube.com/watch?v=dcMPfogGTx4 (consulté 2026-12-01; tier 3: official site)
-7. Other governments will be watching this closely - South Korea starts testing free AI for the public. TechRadar. publié 2026-11-30. https://www.techradar.com/ai-platforms-assistants/other-governments-will-be-watching-this-closely-south-korea-starts-testing-free-ai-for-the-public (consulté 2026-12-01; tier 2: academic or news)
+1. 전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선. 대한민국 정책브리핑 (과학기술정보통신부). publié 2026-12-14. https://www.korea.kr/news/policyNewsView.do?newsId=148977912 (consulté 2026-12-15; tier 2: academic or news)
+2. 구독료 없는 전국민의 AI '모두의 AI' 출시. 대한민국 정책브리핑 (문화체육관광부 국민소통실). publié 2026-12-15. https://www.korea.kr/multi/visualNewsView.do?newsId=148977972 (consulté 2026-12-15; tier 2: academic or news)
+3. SKT, 모두의 AI ‘에이닷올’ 출시… 전화·문자로도 쉽게, 필요한 일은 안심하고 맡긴다. SK텔레콤 뉴스룸. publié 2026-12-14. https://news.sktelecom.com/233980 (consulté 2026-12-15; tier 3: official site)
+4. “매일쓰는 카톡에서 바로쓰는 5,000만 국민 모두의 AI” 카카오 컨소시엄, ‘톡톡박사’ 출시. 카카오. publié 2026-12-14. https://www.kakaocorp.com/page/detail/12228?lang=KOR (consulté 2026-12-15; tier 3: official site)
+5. “TV, 전화로도 만나는 AI 시대 연다” KT 컨소시엄, ‘모두의 AI’ 이음큐브 정식 출시. KT AX Biz Portal. publié 2026-12-15. https://ax.kt.com/insights/tv-ai-kt-ai (consulté 2026-12-15; tier 3: official site)
+6. 모두의 AI · 이음큐브. KT. https://ax.kt.com/eeumcube (consulté 2026-12-15; tier 3: official site)
+7. '모두의 AI' 프로젝트 수행에 SKT·카카오·KT 3개 컨소 선정. 대한민국 정책브리핑 (과학기술정보통신부). publié 2026-08-28. https://www.korea.kr/news/policyNewsView.do?newsId=148970838 (consulté 2026-12-15; tier 2: academic or news)
+8. 전 국민 AI 서비스 보편적 활용 지원 (모두의 AI) 사업 수정 공고문. 과학기술정보통신부 (MSIT). publié 2026-07-29. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=129&nttSeqNo=3186838 (consulté 2026-12-15; tier 1: government or public registry)
 
 ## Citer cette page
 
-Mimirwiki. "L'IA pour tous en Corée du Sud." Version 6e99feab, 2026-12-01. https://mimirwiki.com/fr/wiki/korea-ai-for-all
+Mimirwiki. "IA pour tous en Corée du Sud." Version 2a1e23b2, 2026-12-15. https://mimirwiki.com/fr/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-ai-for-all](https://mimirwiki.com/fr/wiki/korea-ai-for-all)

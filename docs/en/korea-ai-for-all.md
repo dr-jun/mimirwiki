@@ -1,13 +1,13 @@
 ---
 title: "South Korea AI for All"
-subtitle: "Ministry of Science and ICT public initiative expanding nationwide access to domestic AI chatbots and public-service agents"
+subtitle: "Ministry of Science and ICT public initiative offering subscription-free domestic AI services via SKT, Kakao, and KT consortia"
 canonical_url: https://mimirwiki.com/wiki/korea-ai-for-all
 language: en
 page_class: concept
-revision_sha256: 40d320f1c439f8666ee8d593e71670e0f3ae7ddc40041d52b32935c2bf4f91fe
-date_modified: 2026-12-01
+revision_sha256: 07c7631c12c32657c17f33f5d753d96ae5655228e3355bd6c13176805766b57b
+date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 8
 alternates:
   md: https://mimirwiki.com/wiki/korea-ai-for-all.md
   txt: https://mimirwiki.com/wiki/korea-ai-for-all.txt
@@ -31,96 +31,108 @@ translations:
 
 # South Korea AI for All
 
-> South Korea AI for All (모두의 AI) is an MSIT and NIPA program expanding public access to domestic AI chatbots and public AI agents. On August 28, 2026, MSIT selected SKT, Kakao, and KT consortia (supported with 512 B200 GPUs in 2026), and on November 30, 2026 announced an MOU with KORAIL and the three operators for chat- and voice-based rail ticket booking.
+> Following the August 28, 2026 selection of SK Telecom, Kakao, and KT consortia (backed by 512 NVIDIA B200 GPUs in 2026), MSIT held the official launch ceremony on December 14, 2026 and opened public access at 10:00 KST on December 15, 2026. Citizens can access three services without subscription fees: SKT's A.ll (phone, SMS, app), Kakao's Toktok Baksa (KakaoTalk, web), and KT's Eeumcube (Genie TV, 100 hotline, Daum portal, web/app).
 
-South Korea AI for All (Modu-ui AI, formally the Nationwide Universal AI Service Support Project) is a public program led by South Korea's Ministry of Science and ICT (MSIT) and the National IT Industry Promotion Agency (NIPA) to provide citizens with broad, accessible domestic artificial intelligence chatbots and public-service AI agents. Following a revised call for proposals on July 29, 2026 (closing August 18, 2026), MSIT evaluated six applicant consortia and on August 28, 2026 selected three lead consortia headed by SK Telecom (SKT), Kakao, and KT. Under the August 28 selection announcement, the government plans to support the three consortia with 512 NVIDIA B200 GPUs in 2026 and operational service funding from 2027, targeting a beta phase and nationwide rollout within 2026. On November 30, 2026, MSIT announced a memorandum of understanding (MOU) with Korea Railroad Corporation (KORAIL), SKT, Kakao, and KT to enable voice- and chat-based rail ticket booking through AI for All.
+South Korea AI for All (Modu-ui AI) is a joint nationwide AI service program backed by South Korea's Ministry of Science and ICT (MSIT) and NIPA and operated by three private consortia led by SK Telecom, Kakao, and KT. It delivers subscription-free domestic AI chatbots and public-service agents over everyday channels including phone, SMS, messenger, TV, web, and apps.
 
-**Also known as:** 모두의 AI, AI for All (South Korea), 전 국민 AI 서비스 보편적 활용 지원 사업
+**Also known as:** 모두의 AI, AI for All (South Korea), 모두아이
 
 ## Key facts
 
-- **Lead Agencies:** Ministry of Science and ICT (MSIT) and NIPA [3]
-- **Selected Consortia:** SK Telecom (SKT), Kakao, and KT (selected Aug. 28, 2026) (as of 2026-12-01) [2]
-- **2026 Compute Support:** 512 B200 GPUs across selected consortia in 2026; budget support from 2027 (as of 2026-12-01) [2]
-- **Nov. 30, 2026 Cooperation:** KORAIL, SKT, Kakao, and KT MOU for chat and voice rail booking (as of 2026-12-01) [1]
-- **Policy Brand Contest:** Public naming and slogan contest launched Oct. 26, 2026 [4]
+- **Lead Agencies:** Ministry of Science and ICT (MSIT) and NIPA [8]
+- **Public Launch:** December 15, 2026 at 10:00 KST (ceremony Dec 14) (as of 2026-12-15) [1]
+- **Three Services:** SKT A.ll, Kakao Toktok Baksa, KT Eeumcube (as of 2026-12-15) [1]
+- **Access Channels:** Phone, SMS, KakaoTalk, Genie TV, web, and apps (as of 2026-12-15) [1]
+- **2026 Compute Support:** 512 NVIDIA B200 GPUs; budget support from 2027 (as of 2026-12-15) [7]
 
 ## Basic facts
 
-- **Country:** South Korea [2]
-- **Lead Ministry:** Ministry of Science and ICT (MSIT) [2]
-- **Implementing Agency:** National IT Industry Promotion Agency (NIPA) [3]
-- **Participating Operators:** SK Telecom, Kakao, and KT consortia (3 of 6 applicants selected) [2]
-- **Core Offerings:** General-purpose domestic AI chatbots and public-service AI agents [2]
-- **Public Service Partner:** Korea Railroad Corporation (KORAIL) for rail ticket booking [1]
+- **Country:** South Korea [1]
+- **Lead Ministry:** Ministry of Science and ICT (MSIT) [1]
+- **Implementing Agency:** National IT Industry Promotion Agency (NIPA) [8]
+- **Policy Brand Winner:** Modu-AI (모두아이, public contest grand prize) [5]
+- **Launch Date:** December 15, 2026 (10:00 KST) [1]
+- **SKT Service:** A.ll (에이닷올) via phone, SMS, and app [3]
+- **Kakao Service:** Toktok Baksa (톡톡박사) via KakaoTalk and web [4]
+- **KT Service:** Eeumcube (이음큐브) via TV, 100 call, portal, app [5]
 
-## South Korea AI for All selection of SKT, Kakao, and KT consortia
+## South Korea AI for All consortium selection and December 2026 launch
 
-**South Korea AI for All** (formally the Nationwide Universal AI Service Support Project) is administered by the Ministry of Science and ICT (MSIT) and the National IT Industry Promotion Agency (NIPA) to help citizens easily access domestic AI services built on Korean AI models.[2][3] After publishing a revised notice on July 29, 2026 extending the application deadline to August 18, 2026, MSIT conducted document reviews and presentation evaluations with prototype demonstrations across six applicant consortia.[2][3]
+South Korea AI for All is a public-private initiative administered by the Ministry of Science and ICT (MSIT) and the National IT Industry Promotion Agency (NIPA) to provide subscription-free domestic AI services nationwide.[1][2][8] After a revised solicitation on July 29, 2026, MSIT selected three consortia led by SK Telecom, Kakao, and KT on August 28, 2026, supporting them with 512 NVIDIA B200 GPUs in 2026 and planned operational budget support starting in 2027.[7][8]
 
-On August 28, 2026, MSIT announced the final selection of three consortia led by **SK Telecom (SKT)**, **Kakao**, and **KT**, followed by a kickoff briefing in September 2026.[2][6] Under the announcement, the government provides a combined **512 NVIDIA B200 GPUs** in 2026 and plans to fund public-service operating costs from the national budget starting in 2027, supporting general-purpose AI chatbots, public AI agents that simplify benefit applications, and startup collaborations.[2][7]
+On December 14, 2026, MSIT hosted the official launch ceremony at Pi Factory in Gwangjin-gu, Seoul with about 300 attendees, and announced that all three services open to the public at 10:00 KST on December 15, 2026, alongside a citizen trial group running from December 15 to December 30.[1][2] KT also noted that 'Modu-AI' (모두아이) won the grand prize in MSIT's public policy-brand contest.[5]
 
-## South Korea AI for All KORAIL rail ticket booking MOU
+## South Korea AI for All services and access channels by operator
 
-During its November 30, 2026 regular policy briefing, MSIT announced a memorandum of understanding (MOU) among MSIT, **Korea Railroad Corporation (KORAIL)**, **SKT**, **Kakao**, and **KT** to integrate rail ticket reservations into **South Korea AI for All**.[1] The partnership aims to let citizens book train tickets through conversational chat or voice interfaces rather than navigating traditional booking menus.[1]
+Rather than requiring dedicated app installations for every user, the three consortia open access through familiar everyday touchpoints including phone calls, text messages, KakaoTalk, and IPTV, aiming to lower barriers for older adults and digitally underserved groups.[1][5]
 
-## South Korea AI for All public branding contest and beta rollout
+| Consortium | Service Name | Primary Access Channels | Highlighted Features | Source |
+| --- | --- | --- | --- | --- |
+| SK Telecom | A.ll (에이닷올) | Phone, SMS, dedicated app | Voice/text AI assistance and everyday task delegation | [1][3] |
+| Kakao (with LG affiliates) | Toktok Baksa (톡톡박사) | KakaoTalk messenger, PC web | Built on domestic models (Kanana, EXAONE); voice chat, rail booking, health/tax/care agents | [1][4] |
+| KT | Eeumcube (이음큐브) | Genie TV, 100 hotline, Daum portal, web/app | TV voice Q&A with QR follow-up, phone AI without app install, 7 lifestyle integrations (real estate, rail info, welfare) | [5][6] |
 
-Alongside service integration, MSIT launched a public contest on October 26, 2026 inviting citizens to propose the official policy brand name and slogan for **South Korea AI for All**, later posting a notice on November 16, 2026 postponing the contest result announcement schedule.[4][5] Following consortium agreements and beta testing, MSIT has targeted opening public services nationwide within 2026, with international media such as TechRadar noting South Korea's testing of publicly accessible domestic AI services.[2][7]
+Across the program, MSIT highlighted support for KTX train ticket booking, public certificate issuance, Hangul document editing, public facility reservations, and tailored public-benefit guidance.[1]
+
+## South Korea AI for All public integrations and user authentication
+
+Public-service and commercial integrations vary by consortium. Kakao's Toktok Baksa pairs domestic models including Kanana and EXAONE with train booking and specialized health, tax, and care agents, while KT's Eeumcube connects seven lifestyle domains including real estate listings (Zigbang), fashion (Musinsa), KTX schedule queries, and government benefits.[4][5][6]
+
+Because services link to external reservations, certificates, and personal benefit queries, specific identity-verification and user-approval requirements must be checked within each operator's service.[1][3][4]
 
 ## South Korea AI for All scope and unconfirmed details
 
-Consortium selections, GPU allocations, and MOU plans in this **South Korea AI for All** article are sourced from MSIT official notices and press briefings on `msit.go.kr` and `korea.kr`, MSIT's kickoff video, and TechRadar reporting verified on December 1, 2026.[1][2][3][4][5][6][7] The exact commercial launch date and user channels for AI-based KORAIL ticket booking, eligible train classes, payment terms, and the postponed policy-brand contest winners remain unconfirmed as of December 1, 2026.[1][5]
+This updated entry reflects MSIT's December 14 to 15, 2026 launch announcements and official consortium releases from SK Telecom, Kakao, and KT.[1][2][3][4][5][6]
+
+As of December 15, 2026, actual availability for individual accounts or devices immediately after the 10:00 KST launch, the rollout schedule and eligibility conditions for every linked public or private feature, cumulative user counts, and independent service-quality evaluations have not been publicly reported.[1][3][4][5]
 
 ## Frequently asked questions
 
-### Which operators participate in South Korea AI for All?
+### When did South Korea AI for All open to the public?
 
-Following written and prototype presentation evaluations of six applicant groups, the Ministry of Science and ICT selected three consortia led by SK Telecom (SKT), Kakao, and KT on August 28, 2026. [2]
+Following the December 14, 2026 launch ceremony in Seoul, MSIT announced that all three services (A.ll, Toktok Baksa, and Eeumcube) begin public service at 10:00 KST on December 15, 2026. [1][2]
 
-### How will rail ticket booking work under South Korea AI for All, and when does it start?
+### What are the three services under South Korea AI for All and how can citizens access them?
 
-In its November 30, 2026 briefing, MSIT announced an MOU with KORAIL, SKT, Kakao, and KT to enable rail ticket reservations via chat and voice. The exact public launch date, supported train routes, and payment terms have not yet been announced as of December 1, 2026. [1]
+Citizens can use SKT's A.ll via phone, SMS, and app; Kakao's Toktok Baksa via KakaoTalk and PC web; and KT's Eeumcube via Genie TV, the 100 phone hotline, Daum portal, and mobile web/app, without subscription fees. [1][2][3][4][5]
 
-### What government support is provided to the selected consortia?
+### Can people use AI for All without installing a smartphone app?
 
-MSIT stated on August 28, 2026 that the three selected consortia will receive 512 B200 GPUs in 2026 and government budget support for public-service delivery costs beginning in 2027. [2]
+Yes. The program includes non-app channels such as SKT's phone and SMS access, KT's Genie TV voice agent and 100 phone hotline, and Kakao's existing KakaoTalk messenger and web access. [1][3][4][5]
 
-### What types of services does South Korea AI for All aim to offer?
+### What everyday and public tasks are supported?
 
-The initiative supports general-purpose domestic AI chatbots, public AI agents designed to handle complex administrative and benefit application procedures, and specialized services built in collaboration with startups. [2]
+MSIT and the consortia announced support for KTX rail ticket booking, public certificate issuance, Hangul document editing, public facility reservations, and tailored public-benefit and lifestyle information, subject to each service's verification rules. [1][4][5]
 
 ## Quotable sentences
 
-- South Korea AI for All is a public initiative by the Ministry of Science and ICT (MSIT) and NIPA to expand nationwide access to domestic AI services. [2][3]
-- On August 28, 2026, MSIT selected three consortia led by SK Telecom, Kakao, and KT out of six applicants to operate AI for All. [2]
-- MSIT announced that the three selected consortia will be supported with 512 B200 GPUs in 2026 and government operational budget funding from 2027. [2]
-- On November 30, 2026, MSIT announced an MOU with KORAIL, SKT, Kakao, and KT to support chat- and voice-based rail ticket booking through AI for All. [1]
-- MSIT launched a public policy-brand and slogan contest for AI for All on October 26, 2026 and announced a schedule postponement for results on November 16, 2026. [4][5]
-- The July 29, 2026 revised MSIT/NIPA solicitation extended the AI for All consortium application deadline to August 18, 2026. [3]
+- South Korea AI for All is backed by MSIT and NIPA and operated by three consortia led by SK Telecom, Kakao, and KT selected on August 28, 2026. [7][8]
+- MSIT held the AI for All launch ceremony on December 14, 2026 and opened subscription-free public access at 10:00 KST on December 15, 2026. [1][2]
+- The three public services are SKT's A.ll (phone, SMS, app), Kakao's Toktok Baksa (KakaoTalk, web), and KT's Eeumcube (Genie TV, 100 phone hotline, Daum portal, web/app). [1][3][4][5]
+- MSIT announced that AI for All supports everyday tasks including KTX booking, certificate issuance, Hangul document editing, public facility reservations, and tailored benefit guidance. [1]
+- KT's release noted that 'Modu-AI' (모두아이) won the grand prize in the public policy-brand naming contest and that Eeumcube connects seven lifestyle domains. [5][6]
 
 ## Timeline
 
-- 2026-07-29: MSIT and NIPA issue a revised solicitation for the Nationwide Universal AI Service Support (AI for All) project extending applications to August 18. [3]
-- 2026-08-28: MSIT selects SKT, Kakao, and KT consortia out of six applicants, announcing 512 B200 GPUs in 2026 and operational funding from 2027. [2]
-- 2026-09-06: MSIT publishes video coverage of its AI for All launch briefing. [6]
-- 2026-10-26: MSIT opens a public contest to choose the official policy brand name and slogan for AI for All. [4]
-- 2026-11-16: MSIT announces a postponement of the AI for All policy-brand contest result announcement. [5]
-- 2026-11-30: MSIT announces an MOU with KORAIL, SKT, Kakao, and KT for chat- and voice-based rail ticket booking via AI for All. [1]
+- 2026-07-29: MSIT and NIPA issue a revised solicitation for the Nationwide Universal AI Service Support (AI for All) project. [8]
+- 2026-08-28: MSIT selects SKT, Kakao, and KT consortia out of six applicants, announcing 512 B200 GPUs in 2026 and operational funding from 2027. [7]
+- 2026-12-14: MSIT, SKT, Kakao, and KT hold the official AI for All launch ceremony in Seoul; SKT and Kakao publish launch announcements for A.ll and Toktok Baksa. [1][3][4]
+- 2026-12-15: A.ll, Toktok Baksa, and KT's Eeumcube open to the public at 10:00 KST without subscription fees alongside a December 15 to 30 citizen trial group. [1][2][5]
 
 ## Sources
 
-1. 과기정통부 정례브리핑 (모두의 AI 철도권 예매 연동 MOU). 대한민국 정책브리핑 (과학기술정보통신부). published 2026-11-30. https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791428 (checked 2026-12-01; tier 2: academic or news)
-2. '모두의 AI' 프로젝트 수행에 SKT·카카오·KT 3개 컨소 선정. 대한민국 정책브리핑 (과학기술정보통신부). published 2026-08-28. https://www.korea.kr/news/policyNewsView.do?newsId=148970838 (checked 2026-12-01; tier 2: academic or news)
-3. 전 국민 AI 서비스 보편적 활용 지원 (모두의 AI) 사업 수정 공고문. 과학기술정보통신부 (MSIT). published 2026-07-29. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=129&nttSeqNo=3186838 (checked 2026-12-01; tier 1: government or public registry)
-4. '모두의 AI' 정책 브랜드명·슬로건, 국민이 직접 만든다. 대한민국 정책브리핑 (과학기술정보통신부). published 2026-10-26. https://www.korea.kr/news/policyNewsView.do?newsId=148974306 (checked 2026-12-01; tier 2: academic or news)
-5. 「모두의 AI」 정책브랜드 대국민 공모전 결과 발표 일정 연기 안내. 과학기술정보통신부 (MSIT). published 2026-11-16. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=96&mId=310&mPid=121&nttSeqNo=3186657&sCode=user (checked 2026-12-01; tier 1: government or public registry)
-6. 모두가 쉽고 편리하게 사용하는 AI, 「모두의 AI」가 찾아옵니다!. 과학기술정보통신부 공식 유튜브. published 2026-09-06. https://www.youtube.com/watch?v=dcMPfogGTx4 (checked 2026-12-01; tier 3: official site)
-7. Other governments will be watching this closely - South Korea starts testing free AI for the public. TechRadar. published 2026-11-30. https://www.techradar.com/ai-platforms-assistants/other-governments-will-be-watching-this-closely-south-korea-starts-testing-free-ai-for-the-public (checked 2026-12-01; tier 2: academic or news)
+1. 전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선. 대한민국 정책브리핑 (과학기술정보통신부). published 2026-12-14. https://www.korea.kr/news/policyNewsView.do?newsId=148977912 (checked 2026-12-15; tier 2: academic or news)
+2. 구독료 없는 전국민의 AI '모두의 AI' 출시. 대한민국 정책브리핑 (문화체육관광부 국민소통실). published 2026-12-15. https://www.korea.kr/multi/visualNewsView.do?newsId=148977972 (checked 2026-12-15; tier 2: academic or news)
+3. SKT, 모두의 AI ‘에이닷올’ 출시… 전화·문자로도 쉽게, 필요한 일은 안심하고 맡긴다. SK텔레콤 뉴스룸. published 2026-12-14. https://news.sktelecom.com/233980 (checked 2026-12-15; tier 3: official site)
+4. “매일쓰는 카톡에서 바로쓰는 5,000만 국민 모두의 AI” 카카오 컨소시엄, ‘톡톡박사’ 출시. 카카오. published 2026-12-14. https://www.kakaocorp.com/page/detail/12228?lang=KOR (checked 2026-12-15; tier 3: official site)
+5. “TV, 전화로도 만나는 AI 시대 연다” KT 컨소시엄, ‘모두의 AI’ 이음큐브 정식 출시. KT AX Biz Portal. published 2026-12-15. https://ax.kt.com/insights/tv-ai-kt-ai (checked 2026-12-15; tier 3: official site)
+6. 모두의 AI · 이음큐브. KT. https://ax.kt.com/eeumcube (checked 2026-12-15; tier 3: official site)
+7. '모두의 AI' 프로젝트 수행에 SKT·카카오·KT 3개 컨소 선정. 대한민국 정책브리핑 (과학기술정보통신부). published 2026-08-28. https://www.korea.kr/news/policyNewsView.do?newsId=148970838 (checked 2026-12-15; tier 2: academic or news)
+8. 전 국민 AI 서비스 보편적 활용 지원 (모두의 AI) 사업 수정 공고문. 과학기술정보통신부 (MSIT). published 2026-07-29. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=129&nttSeqNo=3186838 (checked 2026-12-15; tier 1: government or public registry)
 
 ## Cite this page
 
-Mimirwiki. "South Korea AI for All." Version 40d320f1, 2026-12-01. https://mimirwiki.com/wiki/korea-ai-for-all
+Mimirwiki. "South Korea AI for All." Version 07c7631c, 2026-12-15. https://mimirwiki.com/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-ai-for-all](https://mimirwiki.com/wiki/korea-ai-for-all)

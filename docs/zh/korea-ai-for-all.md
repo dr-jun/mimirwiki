@@ -1,13 +1,13 @@
 ---
-title: "韩国“全民AI”（AI for All）"
-subtitle: "韩国科学技术信息通信部主导的扩大全国本土AI聊天机器人与公共服务AI代理普及计划"
+title: "韩国“全民AI”（South Korea AI for All）"
+subtitle: "韩国科学技术信息通信部支持的公共项目，通过SKT、Kakao和KT联合体提供免订阅费的韩国本土AI服务"
 canonical_url: https://mimirwiki.com/zh/wiki/korea-ai-for-all
 language: zh
 page_class: concept
-revision_sha256: 466d7e5210f1d316d3d6c378bda26183fc0b9d150fcc4a1cb5260795b02136f9
-date_modified: 2026-12-01
+revision_sha256: 4485e14baae7850167856b1034bdd7e08f9ac4ada7b1968df422a7c5aa7f88f9
+date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 8
 alternates:
   md: https://mimirwiki.com/zh/wiki/korea-ai-for-all.md
   txt: https://mimirwiki.com/zh/wiki/korea-ai-for-all.txt
@@ -29,98 +29,110 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/zh/wiki/korea-ai-for-all](https://mimirwiki.com/zh/wiki/korea-ai-for-all)
 
-# 韩国“全民AI”（AI for All）
+# 韩国“全民AI”（South Korea AI for All）
 
-> 韩国“全民AI”（모두의 AI）是MSIT和NIPA推进的扩大公众对本土AI聊天机器人及公共AI代理访问权限的项目。2026年8月28日，MSIT选定了SKT、Kakao和KT联合体（2026年获512块B200 GPU支持），并于11月30日宣布与KORAIL及三家运营商签署聊天与语音火车票预订MOU。
+> 继2026年8月28日选定SK电讯、Kakao和KT联合体（2026年获512张NVIDIA B200 GPU算力支持）后，科学技术信息通信部于2026年12月14日举行正式发布仪式，并于2026年12月15日韩国时间10:00向公众开放服务。韩国民众无需订阅费即可使用三大服务：SKT的“A.ll”（电话、短信、应用）、Kakao的“Toktok Baksa”（KakaoTalk、网页）和KT的“Eeumcube”（Genie TV、100热线、Daum门户、网页/应用）。
 
-韩国“全民AI”（모두의 AI，正式项目名称为“全国民AI服务普遍应用支持项目”）是由韩国科学技术信息通信部（MSIT）和韩国信息通信产业振兴院（NIPA）主导的公共项目，旨在让民众广泛、便捷地使用本土人工智能（AI）聊天机器人和公共服务AI代理。继2026年7月29日发布修订招标公告（8月18日截止）后，MSIT对6个申报联合体进行了评估，并于2026年8月28日选定了由SK电讯（SKT）、Kakao和KT牵头的3个主导联合体。根据8月28日的入选公告，政府计划在2026年向这3个联合体提供512块NVIDIA B200 GPU支持，并从2027年起提供运营服务经费预算支持，目标是在2026年内开展测试并实现全国推广。2026年11月30日，MSIT宣布与韩国铁道公社（KORAIL）、SKT、Kakao和KT签署谅解备忘录（MOU），通过“全民AI”实现基于语音和聊天的火车票预订服务。
+韩国“全民AI”（Modu-ui AI，모두의 AI）是由韩国科学技术信息通信部（MSIT）和信息通信产业振兴院（NIPA）支持、并由SK电讯、Kakao和KT分别牵头的三大民间联合体运营的全国性AI服务联合项目。该项目通过电话、短信、即时通讯、电视、网页和应用等日常渠道，向公众提供免订阅费的韩国本土AI聊天机器人与公共服务智能体。
 
-**别名:** 모두의 AI, AI for All (South Korea), 전 국민 AI 서비스 보편적 활용 지원 사업
+**别名:** 모두의 AI, AI for All (South Korea), 모두아이, 韩国全民AI
 
 ## 关键事实
 
-- **牵头机构:** 科学技术信息通信部（MSIT）与NIPA [3]
-- **入选联合体:** SK电讯（SKT）、Kakao与KT（2026年8月28日入选） (截至 2026-12-01) [2]
-- **2026年算力支持:** 2026年向入选联合体提供512块B200 GPU；2027年起提供预算支持 (截至 2026-12-01) [2]
-- **2026年11月30日合作:** KORAIL、SKT、Kakao与KT聊天及语音火车票预订MOU (截至 2026-12-01) [1]
-- **政策品牌征集赛:** 2026年10月26日启动公开名称与口号征集活动 [4]
+- **牵头机构:** 科学技术信息通信部（MSIT）与信息通信产业振兴院（NIPA） [8]
+- **面向公众上线:** 2026年12月15日 10:00 KST（12月14日举行发布仪式） (截至 2026-12-15) [1]
+- **三大服务:** SKT A.ll、Kakao Toktok Baksa、KT Eeumcube (截至 2026-12-15) [1]
+- **接入渠道:** 电话、短信、KakaoTalk、Genie TV、网页及应用 (截至 2026-12-15) [1]
+- **2026年算力支持:** 512张NVIDIA B200 GPU；2027年起提供运营预算支持 (截至 2026-12-15) [7]
 
 ## 事实摘要
 
-- **国家:** 韩国 [2]
-- **牵头部门:** 科学技术信息通信部（MSIT） [2]
-- **执行机构:** 信息通信产业振兴院（NIPA） [3]
-- **参与运营商:** SK电讯、Kakao与KT联合体（6家申报者中选出3家） [2]
-- **核心服务:** 通用本土AI聊天机器人与公共服务AI代理 [2]
-- **公共服务合作伙伴:** 韩国铁道公社（KORAIL）（火车票预订） [1]
+- **实施国家:** 韩国 [1]
+- **主管部门:** 科学技术信息通信部（MSIT） [1]
+- **执行机构:** 信息通信产业振兴院（NIPA） [8]
+- **政策品牌征集大奖:** Modu-AI（모두아이，公众征集大赛特等奖） [5]
+- **上线日期:** 2026年12月15日（10:00 KST） [1]
+- **SKT服务:** A.ll（에이닷올）：电话、短信与应用 [3]
+- **Kakao服务:** Toktok Baksa（톡톡박사）：KakaoTalk与网页 [4]
+- **KT服务:** Eeumcube（이음큐브）：电视、100电话、门户与应用 [5]
 
-## 韩国“全民AI”选定SKT、Kakao和KT联合体
+## 韩国全民AI联合体遴选与2026年12月正式上线
 
-**韩国“全民AI”**（正式名称为“全国民AI服务普遍应用支持项目”）由科学技术信息通信部（MSIT）和信息通信产业振兴院（NIPA）共同管理，旨在帮助民众轻松使用基于韩国本土AI模型开发的国内AI服务。[2][3] 在2026年7月29日发布修订公告并将申请截止日期延长至8月18日后，MSIT对6个申报联合体进行了书面评审以及包含原型演示在内的陈述评估。[2][3]
+韩国“全民AI”是由科学技术信息通信部（MSIT）和信息通信产业振兴院（NIPA）主导的政企合作项目，旨在全国范围内提供免订阅费的韩国本土AI服务。[1][2][8] 在2026年7月29日发布修订招标公告后，MSIT于2026年8月28日选定了由SK电讯、Kakao和KT牵头的三个联合体，2026年为其提供512张NVIDIA B200 GPU支持，并计划从2027年起提供运营预算支持。[7][8]
 
-2026年8月28日，MSIT宣布最终选定由**SK电讯（SKT）**、**Kakao**和**KT**牵头的3个联合体，并于2026年9月举行了项目启动说明会。[2][6] 根据公告，政府将在2026年合计提供**512块NVIDIA B200 GPU**，并计划自2027年起从国家预算中拨款支持公共服务运营成本，重点支持通用AI聊天机器人、简化福利申请流程的公共AI代理以及与初创企业的合作服务。[2][7]
+2026年12月14日，MSIT在首尔广津区Pi Factory举行了约300人参加的正式发布仪式，宣布三大服务于2026年12月15日韩国时间10:00向公众全面开放，并同步在12月15日至12月30日期间开展市民体验团活动。[1][2] KT同时指出，“Modu-AI”（모두아이）在MSIT的政策品牌公众征集大赛中获得大奖。[5]
 
-## 韩国“全民AI”与KORAIL签署火车票预订谅解备忘录
+## 各运营商的服务内容与接入渠道
 
-在2026年11月30日的例行政策吹风会上，MSIT宣布与**韩国铁道公社（KORAIL）**、**SKT**、**Kakao**及**KT**签署谅解备忘录（MOU），将火车票预订功能整合进**韩国“全民AI”**。[1] 该合作旨在让民众无需操作传统的订票菜单，即可通过对话式聊天或语音界面预订火车票。[1]
+三大联合体并非要求每位用户都下载专用应用，而是通过语音通话、短信、KakaoTalk和IPTV等熟悉的日常触点开放接入，旨在降低老年人及数字弱势群体的使用门槛。[1][5]
 
-## 韩国“全民AI”公开品牌征集与测试推广
+| 联合体 | 服务名称 | 主要接入渠道 | 重点功能 | 来源 |
+| --- | --- | --- | --- | --- |
+| SK电讯 | A.ll（에이닷올） | 电话、短信、专用应用 | 语音/文字AI协助与日常事务代办 | [1][3] |
+| Kakao（与LG旗下机构合作） | Toktok Baksa（톡톡박사） | KakaoTalk、PC网页 | 基于本土大模型（Kanana、EXAONE）；支持语音对话、火车票预订、健康/税务/照护智能体 | [1][4] |
+| KT | Eeumcube（이음큐브） | Genie TV、100热线、Daum门户、网页/应用 | 免安装应用的电视语音问答与二维码联动、电话AI、7项生活服务接入（房产、铁路信息、福利等） | [5][6] |
 
-在推进服务整合的同时，MSIT于2026年10月26日启动公开征集活动，邀请民众为**韩国“全民AI”**拟定官方政策品牌名称和口号，随后于11月16日发布公告推迟了征集结果的公布时间。[4][5] 在完成联合体协议签署和测试后，MSIT计划于2026年内在全国范围内开放公共服务；TechRadar等国际媒体也关注了韩国面向公众测试本土免费AI服务的进展。[2][7]
+在整体项目中，MSIT重点介绍了对KTX高铁订票、公共证明开具、韩文（Hangul）文档编辑、公共设施预订以及个性化公共福利指引的支持。[1]
 
-## 韩国“全民AI”信息范围与未确认细节
+## 公共与商业服务对接及身份核验说明
 
-这篇关于**韩国“全民AI”**的文章中所涉及的联合体入选、GPU分配及MOU计划，均源自2026年12月1日核实的`msit.go.kr`与`korea.kr`上的MSIT官方公告和新闻吹风会、MSIT官方启动视频以及TechRadar的报道。[1][2][3][4][5][6][7] 截至2026年12月1日，基于AI的KORAIL订票服务的具体商业上线日期、使用渠道、适用列车等级、支付条款以及延期后的政策品牌征集获胜名单仍有待确认。[1][5]
+各联合体的公共服务与商业对接范围有所不同。Kakao的Toktok Baksa结合了Kanana和EXAONE等本土模型，提供火车订票以及健康、税务和照护专用智能体；KT的Eeumcube则连接了房产挂牌（Zigbang）、时尚（Musinsa）、KTX时刻查询和政府福利等七大生活服务领域。[4][5][6]
+
+由于相关服务涉及外部预订、证明开具及个人福利查询，具体的实名核验与用户授权要求需在各运营商的服务界面内逐一确认。[1][3][4]
+
+## 更新范围与尚未确认的细节
+
+本次更新内容依据MSIT于2026年12月14日至15日发布的上线公告，以及SK电讯、Kakao和KT的官方发布资料。[1][2][3][4][5][6]
+
+截至2026年12月15日，上午10:00上线后具体个人账号或终端设备的实际可用情况、全部关联政企功能的具体落地时间表与适用条件、累计用户规模以及独立第三方服务质量评估，均尚未有公开报告。[1][3][4][5]
 
 ## 常见问题
 
-### 哪些运营商参与了韩国“全民AI”项目？
+### 韩国“全民AI”何时向公众开放？
 
-在对6个申报团队进行书面评审和原型演示评估后，科学技术信息通信部于2026年8月28日选定了由SK电讯（SKT）、Kakao和KT牵头的3个联合体。 [2]
+继2026年12月14日在首尔举行发布仪式后，MSIT宣布全部三项服务（A.ll、Toktok Baksa和Eeumcube）于2026年12月15日韩国时间10:00面向公众正式上线。 [1][2]
 
-### 韩国“全民AI”中的火车票预订将如何运作，何时上线？
+### 韩国“全民AI”包含哪三项服务，民众如何访问？
 
-在2026年11月30日的吹风会上，MSIT宣布与KORAIL、SKT、Kakao和KT签署MOU，支持通过聊天和语音预订火车票。截至2026年12月1日，具体的公开上线日期、支持线路和支付条款尚未公布。 [1]
+民众可免订阅费使用SKT的A.ll（电话、短信、应用）、Kakao的Toktok Baksa（KakaoTalk、PC网页）以及KT的Eeumcube（Genie TV、100电话热线、Daum门户、移动网页/应用）。 [1][2][3][4][5]
 
-### 入选联合体将获得哪些政府支持？
+### 不安装智能手机应用也可以使用“全民AI”吗？
 
-MSIT于2026年8月28日表示，入选的3个联合体将在2026年获得512块B200 GPU支持，并从2027年起获得用于公共服务交付成本的政府预算支持。 [2]
+可以。该项目提供了无需安装专用应用的渠道，包括SKT的电话与短信接入、KT的Genie TV语音助手与100电话热线，以及Kakao现有的KakaoTalk通讯工具和网页端。 [1][3][4][5]
 
-### 韩国“全民AI”旨在提供哪些类型的服务？
+### 目前支持哪些日常与公共事务？
 
-该计划支持通用本土AI聊天机器人、用于处理复杂行政和福利申请流程的公共AI代理，以及与初创企业合作开发的专项服务。 [2]
+MSIT及各联合体宣布支持KTX高铁订票、公共证明开具、韩文文档编辑、公共设施预订以及个性化公共福利与生活信息指引，具体受各服务身份核验规则约束。 [1][4][5]
 
 ## 可引用的句子
 
-- 韩国“全民AI”是科学技术信息通信部（MSIT）与NIPA为扩大全国范围本土AI服务普及而发起的公共倡议。 [2][3]
-- 2026年8月28日，MSIT从6家申报者中选定了由SK电讯、Kakao和KT牵头的3个联合体来运营“全民AI”。 [2]
-- MSIT宣布入选的3个联合体将在2026年获得512块B200 GPU支持，并从2027年起获得政府运营预算资金支持。 [2]
-- 2026年11月30日，MSIT宣布与KORAIL、SKT、Kakao和KT签署MOU，通过“全民AI”支持基于聊天和语音的火车票预订。 [1]
-- MSIT于2026年10月26日启动了“全民AI”公开政策品牌与口号征集比赛，并于11月16日宣布推迟结果公布日程。 [4][5]
-- 2026年7月29日发布的MSIT/NIPA修订招标公告将“全民AI”联合体申请截止日期延长至2026年8月18日。 [3]
+- 韩国“全民AI”由MSIT和NIPA支持，并由2026年8月28日选定的SK电讯、Kakao和KT牵头的三大联合体负责运营。 [7][8]
+- MSIT于2026年12月14日举行“全民AI”发布仪式，并于2026年12月15日韩国时间10:00开启免订阅费的公众服务。 [1][2]
+- 三大公共服务分别为SKT的A.ll（电话、短信、应用）、Kakao的Toktok Baksa（KakaoTalk、网页）和KT的Eeumcube（Genie TV、100电话热线、Daum门户、网页/应用）。 [1][3][4][5]
+- MSIT宣布“全民AI”支持KTX订票、证明开具、韩文文档编辑、公共设施预订及个性化福利指引等日常事务。 [1]
+- KT发布的资料显示，“Modu-AI”（모두아이）在政策品牌公众征名大赛中获得大奖，且Eeumcube接入了七大生活服务领域。 [5][6]
 
 ## 时间线
 
-- 2026-07-29: MSIT和NIPA发布“全国民AI服务普遍应用支持（全民AI）”项目修订招标公告，将申请截止日期延长至8月18日。 [3]
-- 2026-08-28: MSIT从6家申报者中选定SKT、Kakao和KT联合体，宣布2026年提供512块B200 GPU支持，并从2027年起提供运营资金。 [2]
-- 2026-09-06: MSIT发布“全民AI”启动说明会官方视频报道。 [6]
-- 2026-10-26: MSIT开启公开征集活动，为“全民AI”评选官方政策品牌名称和口号。 [4]
-- 2026-11-16: MSIT宣布推迟“全民AI”政策品牌征集赛结果的公布时间。 [5]
-- 2026-11-30: MSIT宣布与KORAIL、SKT、Kakao和KT签署MOU，通过“全民AI”实现聊天和语音火车票预订。 [1]
+- 2026-07-29: MSIT和NIPA发布“全国民AI服务普遍应用支持（全民AI）”项目修订招标公告。 [8]
+- 2026-08-28: MSIT从六家申请联合体中选定SKT、Kakao和KT联合体，宣布2026年提供512张B200 GPU支持及2027年起提供运营资金支持。 [7]
+- 2026-12-14: MSIT、SKT、Kakao和KT在首尔举行“全民AI”正式发布仪式；SKT和Kakao发布A.ll与Toktok Baksa上线公告。 [1][3][4]
+- 2026-12-15: A.ll、Toktok Baksa与KT的Eeumcube于韩国时间10:00向公众免订阅费开放，12月15日至30日市民体验团同步启动。 [1][2][5]
 
 ## 来源
 
-1. 과기정통부 정례브리핑 (모두의 AI 철도권 예매 연동 MOU). 대한민국 정책브리핑 (과학기술정보통신부). 发布于 2026-11-30. https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791428 (访问于 2026-12-01; tier 2: academic or news)
-2. '모두의 AI' 프로젝트 수행에 SKT·카카오·KT 3개 컨소 선정. 대한민국 정책브리핑 (과학기술정보통신부). 发布于 2026-08-28. https://www.korea.kr/news/policyNewsView.do?newsId=148970838 (访问于 2026-12-01; tier 2: academic or news)
-3. 전 국민 AI 서비스 보편적 활용 지원 (모두의 AI) 사업 수정 공고문. 과학기술정보통신부 (MSIT). 发布于 2026-07-29. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=129&nttSeqNo=3186838 (访问于 2026-12-01; tier 1: government or public registry)
-4. '모두의 AI' 정책 브랜드명·슬로건, 국민이 직접 만든다. 대한민국 정책브리핑 (과학기술정보통신부). 发布于 2026-10-26. https://www.korea.kr/news/policyNewsView.do?newsId=148974306 (访问于 2026-12-01; tier 2: academic or news)
-5. 「모두의 AI」 정책브랜드 대국민 공모전 결과 발표 일정 연기 안내. 과학기술정보통신부 (MSIT). 发布于 2026-11-16. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=96&mId=310&mPid=121&nttSeqNo=3186657&sCode=user (访问于 2026-12-01; tier 1: government or public registry)
-6. 모두가 쉽고 편리하게 사용하는 AI, 「모두의 AI」가 찾아옵니다!. 과학기술정보통신부 공식 유튜브. 发布于 2026-09-06. https://www.youtube.com/watch?v=dcMPfogGTx4 (访问于 2026-12-01; tier 3: official site)
-7. Other governments will be watching this closely - South Korea starts testing free AI for the public. TechRadar. 发布于 2026-11-30. https://www.techradar.com/ai-platforms-assistants/other-governments-will-be-watching-this-closely-south-korea-starts-testing-free-ai-for-the-public (访问于 2026-12-01; tier 2: academic or news)
+1. 전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선. 대한민국 정책브리핑 (과학기술정보통신부). 发布于 2026-12-14. https://www.korea.kr/news/policyNewsView.do?newsId=148977912 (访问于 2026-12-15; tier 2: academic or news)
+2. 구독료 없는 전국민의 AI '모두의 AI' 출시. 대한민국 정책브리핑 (문화체육관광부 국민소통실). 发布于 2026-12-15. https://www.korea.kr/multi/visualNewsView.do?newsId=148977972 (访问于 2026-12-15; tier 2: academic or news)
+3. SKT, 모두의 AI ‘에이닷올’ 출시… 전화·문자로도 쉽게, 필요한 일은 안심하고 맡긴다. SK텔레콤 뉴스룸. 发布于 2026-12-14. https://news.sktelecom.com/233980 (访问于 2026-12-15; tier 3: official site)
+4. “매일쓰는 카톡에서 바로쓰는 5,000만 국민 모두의 AI” 카카오 컨소시엄, ‘톡톡박사’ 출시. 카카오. 发布于 2026-12-14. https://www.kakaocorp.com/page/detail/12228?lang=KOR (访问于 2026-12-15; tier 3: official site)
+5. “TV, 전화로도 만나는 AI 시대 연다” KT 컨소시엄, ‘모두의 AI’ 이음큐브 정식 출시. KT AX Biz Portal. 发布于 2026-12-15. https://ax.kt.com/insights/tv-ai-kt-ai (访问于 2026-12-15; tier 3: official site)
+6. 모두의 AI · 이음큐브. KT. https://ax.kt.com/eeumcube (访问于 2026-12-15; tier 3: official site)
+7. '모두의 AI' 프로젝트 수행에 SKT·카카오·KT 3개 컨소 선정. 대한민국 정책브리핑 (과학기술정보통신부). 发布于 2026-08-28. https://www.korea.kr/news/policyNewsView.do?newsId=148970838 (访问于 2026-12-15; tier 2: academic or news)
+8. 전 국민 AI 서비스 보편적 활용 지원 (모두의 AI) 사업 수정 공고문. 과학기술정보통신부 (MSIT). 发布于 2026-07-29. https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=129&nttSeqNo=3186838 (访问于 2026-12-15; tier 1: government or public registry)
 
 ## 引用本页
 
-Mimirwiki. "韩国“全民AI”（AI for All）." 版本 466d7e52, 2026-12-01. https://mimirwiki.com/zh/wiki/korea-ai-for-all
+Mimirwiki. "韩国“全民AI”（South Korea AI for All）." 版本 4485e14b, 2026-12-15. https://mimirwiki.com/zh/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-ai-for-all](https://mimirwiki.com/zh/wiki/korea-ai-for-all)

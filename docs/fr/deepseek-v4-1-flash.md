@@ -1,13 +1,13 @@
 ---
 title: "DeepSeek-V4.1-Flash"
-subtitle: "Modèle multimodal de DeepSeek à mélange d’experts et à poids ouverts, doté de 552 milliards de paramètres de base et de 196 milliards de paramètres Engram"
+subtitle: "Famille de modèles multimodaux MoE à poids ouverts de DeepSeek, mise à jour vers DeepSeek-V4.1-Flash-1214 le 14 décembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/deepseek-v4-1-flash
 language: fr
 page_class: entity
-revision_sha256: 1f8c3de378ef1c288aab9b7f5ca8918c8b27a8fd841094cb6f552c1a79ea3240
-date_modified: 2026-12-05
+revision_sha256: 1a0888c65b89d9bdece09d1668d8a5d9614f741f1959646df2e57db33029693c
+date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 8
 alternates:
   md: https://mimirwiki.com/fr/wiki/deepseek-v4-1-flash.md
   txt: https://mimirwiki.com/fr/wiki/deepseek-v4-1-flash.txt
@@ -31,95 +31,109 @@ translations:
 
 # DeepSeek-V4.1-Flash
 
-> DeepSeek a publié les poids de son modèle multimodal à mélange d’experts (MoE) DeepSeek-V4.1-Flash sous licence MIT le 10 septembre 2026, puis son rapport technique le 17 septembre (arXiv:2609.19969) et la mise à jour 1017 le 17 octobre 2026 (nom dans l’API : deepseek-flash). Son architecture causale asymétrique à encodeur-décodeur totalise 748 milliards de paramètres : 552 milliards de base, dont 8 milliards actifs en entrée et 16 milliards en sortie, et 196 milliards de paramètres Engram. Sa fenêtre de contexte atteint un million de jetons. Le 3 décembre 2026, Axel Labs a exécuté la version 1017 sur une seule RTX 4090 de 24 Go avec 468,1 Gio de mémoire vive serveur.
+> Lancé le 10 septembre 2026 (avec 552B paramètres de base, 196B Engram et une fenêtre de contexte de 1M de tokens) puis mis à jour vers le checkpoint 1017 en octobre, DeepSeek-V4.1-Flash a été remplacé le 14 décembre 2026 par DeepSeek-V4.1-Flash-1214 sur Web, App et API tout en conservant le nom d'API deepseek-flash et sa tarification. Publiée sous licence MIT, la version 1214 améliore l'usage prolongé de l'ordinateur ainsi que les appels parallèles d'outils, et affiche 83.3 sur le sous-ensemble hors ligne de 82 tâches d'OSWorld V2.1.
 
-DeepSeek-V4.1-Flash est un modèle multimodal à mélange d’experts (MoE) dont DeepSeek a publié les poids sous licence MIT le 10 septembre 2026.
+DeepSeek-V4.1-Flash est une famille de modèles multimodaux à mélange d'experts (MoE) à poids ouverts publiée par DeepSeek sous licence MIT pour les entrées texte et vision, accessible via le nom d'API deepseek-flash.
 
-**Aussi connu sous le nom de:** DeepSeek 4.1 Flash, DeepSeek-V4.1-Flash-1017, deepseek-flash
+**Aussi connu sous le nom de:** DeepSeek 4.1 Flash, DeepSeek-V4.1-Flash-1214, deepseek-flash
 
 ## Faits clés
 
 - **Développeur:** DeepSeek [1]
-- **Première publication:** 10 septembre 2026 (mise à jour 1017 : 17 octobre 2026) [1]
-- **Architecture:** MoE causal asymétrique à encodeur-décodeur avec Engram [1]
-- **Nombre de paramètres:** 552 milliards de base et 196 milliards pour Engram (748 milliards au total) [2]
-- **Paramètres actifs:** 8 milliards en entrée, 16 milliards en sortie [1]
-- **Licence et contexte:** Licence MIT, jusqu’à un million de jetons [3]
+- **Dernier checkpoint:** DeepSeek-V4.1-Flash-1214 (14 déc. 2026) (au 2026-12-15) [1]
+- **Nom d'API et tarification:** deepseek-flash (inchangés lors de la mise à jour du 14 déc.) (au 2026-12-15) [2]
+- **Architecture:** 552B base + 196B Engram (748B au total), MoE [7]
+- **Licence et contexte:** Licence MIT / contexte 1M, sortie max. 384K (au 2026-12-15) [4]
 
 ## Informations de base
 
-- **Catégorie:** Modèle de langage multimodal à mélange d’experts (MoE) [1]
-- **Licence:** MIT (poids ouverts) [3]
-- **Rapport technique:** arXiv:2609.19969 (17 septembre 2026) [2]
-- **Nom du modèle dans l’API:** deepseek-flash [5]
-- **Version mise à jour des poids:** DeepSeek-V4.1-Flash-1017 (17 octobre 2026) [4]
-- **Démonstration de décembre 2026:** Axel Labs : une RTX 4090 et 468,1 Gio de mémoire vive de l’hôte [7]
+- **Famille de modèles:** DeepSeek-V4.1-Flash [1]
+- **Catégorie:** Modèle de langage multimodal MoE [4]
+- **Licence:** MIT (poids ouverts sur Hugging Face) [5]
+- **Nom de modèle API:** deepseek-flash (pointe vers 1214) [4]
+- **Version actuelle:** DeepSeek-V4.1-Flash-1214 (14 déc. 2026) [2]
+- **Version précédente:** DeepSeek-V4.1-Flash-1017 (17 oct. 2026) [2]
+- **Rapport technique:** arXiv:2609.19969 (17 septembre 2026) [7]
+- **Matériel d'entraînement:** Entraînement conjoint sur GPU NVIDIA et Ascend 950DT [2]
 
-## Architecture MoE asymétrique et répartition des paramètres
+## Architecture et répartition des paramètres de DeepSeek-V4.1-Flash
 
-Le 10 septembre 2026, DeepSeek a présenté DeepSeek-V4.1-Flash comme le plus petit modèle de sa nouvelle famille d’architectures multimodales à compréhension visuelle intégrée. Le rapport technique correspondant a été publié le 17 septembre 2026 (arXiv:2609.19969).[1][2]
+DeepSeek a présenté DeepSeek-V4.1-Flash le 10 septembre 2026 comme un modèle multimodal à mélange d'experts (MoE) doté d'une prise en charge native de la vision, suivi de son rapport technique le 17 septembre 2026 (arXiv:2609.19969) et du checkpoint 1017 le 17 octobre 2026.[1][7] Le rapport technique précise **552 milliards de paramètres de base** et **196 milliards de paramètres Engram** (748 milliards au total), avec une fenêtre de contexte de 1 million de tokens et jusqu'à 384K tokens en sortie sur l'API hébergée.[4][7]
 
-Le modèle repose sur une architecture causale asymétrique à encodeur-décodeur et à mélange d’experts (MoE). Il active 8 milliards de paramètres pour le traitement des entrées et 16 milliards pour la génération des sorties, tout en réduisant les besoins en mémoire du cache de clés et de valeurs (cache KV).[1] Le rapport technique distingue **552 milliards de paramètres du réseau de base** et **196 milliards de paramètres Engram**, soit 748 milliards au total. La fenêtre de contexte atteint un million de jetons.[2]
+Début décembre 2026, Axel Labs a également démontré l'exécution des poids 1017 (748B paramètres combinés en précision d'origine FP8 + MXFP4) sur un seul GPU RTX 4090 de 24 Go associé à un processeur AMD EPYC 9534 et à 468.1 GiB de RAM hôte résidente.[8]
 
-## Poids ouverts, mise à jour 1017 et accès par API
+## Mise à jour DeepSeek-V4.1-Flash-1214, benchmarks et contrôle d'ordinateur
 
-DeepSeek a publié les poids de la version initiale de DeepSeek-V4.1-Flash sur Hugging Face sous licence MIT.[3] Le 17 octobre 2026, l’entreprise a publié une version mise à jour des poids, `DeepSeek-V4.1-Flash-1017`, ainsi qu’une documentation désignant `deepseek-flash` comme le nom du modèle dans son API hébergée.[4][5][6] L’auto-hébergement à partir des poids ouverts et l’accès par l’API hébergée par DeepSeek constituent deux modes de déploiement distincts.[4][5]
+Le 14 décembre 2026, DeepSeek a remplacé la version 1017 par `DeepSeek-V4.1-Flash-1214` sur Web, App et API, en précisant que le modèle a été entraîné conjointement sur des GPU NVIDIA et Ascend 950DT et publié sous licence MIT sur Hugging Face.[1][2][5] Les utilisateurs de l'API continuent d'appeler `deepseek-flash` à tarification inchangée, avec prise en charge des modes avec réflexion (par défaut) et sans réflexion, de la vision et des appels d'outils.[2][4][6]
 
-## Démonstration du 3 décembre 2026 sur un serveur équipé d’une seule RTX 4090
+| Benchmark (déclaré par l'entreprise) | DeepSeek-V4.1-Flash-1214 | Condition de test déclarée | Source |
+| --- | --- | --- | --- |
+| Terminal Bench 4.1 | 61.1 | Scores d'agent de code obtenus avec le harnais Claude Code | [2] |
+| Terminal Bench Science 0.1 | 46.5 | Journal des modifications DeepSeek du 14 décembre | [2] |
+| SWE-sweep | 13.1 | Scores d'agent de code obtenus avec le harnais Claude Code | [2] |
+| OSWorld V2.1 | 83.3 | Sous-ensemble officiel hors ligne (82 tâches, sans accès internet) | [2] |
+| THU-ResearchMath | 65.7 | Jeu privé de 65 problèmes de l'Université Tsinghua | [2] |
 
-Début décembre 2026, DeepSeek-V4.1-Flash a de nouveau fait la une de la presse spécialisée à la suite d’une démonstration publiée le 3 décembre par Axel Labs. L’équipe y a exécuté `deepseek-ai/DeepSeek-V4.1-Flash-1017` (748 milliards de paramètres au total, dans les formats de précision d’origine FP8 et MXFP4, sans requantification) sur un seul processeur graphique NVIDIA GeForce RTX 4090 de 24 Go, associé à un processeur serveur AMD EPYC 9534.[7]
+DeepSeek indique que `1214` réduit le temps d'exécution réel grâce aux appels parallèles d'outils pour des longueurs de sortie comparables et renforce l'usage prolongé de l'ordinateur.[1][2] Le guide d'utilisation de l'ordinateur de DeepSeek sépare explicitement le raisonnement à l'écran et la planification d'actions du modèle du framework d'agent externe et de l'exécuteur local qui détient les autorisations et effectue les actions réelles sur le bureau.[1][3]
 
-Axel Labs a indiqué que son moteur Axel Engine utilisait 468,1 Gio de mémoire vive résidente sur l’hôte. Lors d’une exécution mesurée sur une seule requête conversationnelle en mode sans raisonnement, le modèle a généré 6 862 jetons en 91,61 secondes. Le débit était de 78,76 jetons par seconde pendant le décodage et de 74,91 jetons par seconde de bout en bout, en comptant les 4,50 secondes nécessaires à l’obtention du premier jeton.[7]
+## Poids ouverts et accès API de DeepSeek-V4.1-Flash
 
-## Portée de la démonstration et affirmations non vérifiées
+Les développeurs peuvent soit auto-héberger les poids sous licence MIT `deepseek-ai/DeepSeek-V4.1-Flash-1214` depuis Hugging Face, soit appeler le point de terminaison hébergé `deepseek-flash` via les formats compatibles OpenAI (`https://api.deepseek.com`) ou Anthropic (`https://api.deepseek.com/anthropic`).[4][5][6] La page tarifaire de DeepSeek indique pour `deepseek-flash` un contexte de 1M, une sortie maximale de 384K, la sortie JSON, les appels d'outils, l'API Responses et la prise en charge de la vision à des tarifs inchangés (à partir de $0.003 en heures creuses / $0.006 en heures pleines par million de tokens d'entrée avec succès de cache).[4]
 
-Le débit annoncé par Axel Labs correspond au processeur serveur utilisé, à une occupation de 468,1 Gio de mémoire vive sur l’hôte et à une configuration traitant une seule requête, avec le texte précis utilisé pour cette requête.[7] Au 5 décembre 2026, aucune reproduction indépendante par un tiers ni aucun débit équivalent sur un ordinateur de bureau grand public standard n’avait été vérifié.
+## Limites d'évaluation et éléments non vérifiés pour DeepSeek-V4.1-Flash
+
+Tous les résultats de benchmarks du 14 décembre 2026 proviennent des propres notes de version de DeepSeek et reflètent des harnais ou sous-ensembles spécifiques, notamment le sous-ensemble hors ligne de 82 tâches d'OSWorld V2.1 (sans accès internet) et un jeu privé de mathématiques de l'Université Tsinghua.[2] DeepSeek a lui-même indiqué que, bien que 1214 rivalise avec des modèles open source plus volumineux, un écart subsiste par rapport aux principaux modèles propriétaires.[1]
+
+Au 15 décembre 2026, les reproductions indépendantes par des tiers des benchmarks de 1214, les comparaisons sur suites complètes face aux modèles concurrents, les taux de réussite en automatisation bureautique réelle ainsi que la compatibilité avec les frameworks d'agents tiers n'ont pas été vérifiés.[2][3]
 
 ## Questions fréquentes
 
-### Pourquoi DeepSeek-V4.1-Flash est-il présenté comme un modèle de 552 milliards et de 748 milliards de paramètres ?
+### Qu'est-ce qui a changé dans la mise à jour DeepSeek-V4.1-Flash-1214 du 14 décembre 2026 ?
 
-Le rapport technique de DeepSeek distingue les 552 milliards de paramètres de base du MoE, dont 8 milliards sont actifs en entrée et 16 milliards en sortie, des 196 milliards de paramètres Engram. Les deux composants totalisent 748 milliards de paramètres. [1][2][7]
+DeepSeek a remplacé le checkpoint 1017 d'octobre par DeepSeek-V4.1-Flash-1214 sur Web, App et API, en renforçant le contrôle d'ordinateur sur de longues séquences et les appels parallèles d'outils tout en conservant le nom d'API deepseek-flash et la tarification inchangés. [1][2][4]
 
-### DeepSeek-V4.1-Flash est-il open source et comment y accéder par API ?
+### Sous quelle licence les poids de DeepSeek-V4.1-Flash-1214 sont-ils publiés ?
 
-DeepSeek a publié les poids de la version initiale et de la version 1017 sur Hugging Face sous licence MIT. Dans l’API hébergée, le modèle est accessible sous le nom deepseek-flash. [3][4][5]
+La fiche officielle du modèle sur Hugging Face pour deepseek-ai/DeepSeek-V4.1-Flash-1214 indique la licence MIT. [5]
 
-### La démonstration d’Axel Labs en décembre 2026 signifie-t-elle que DeepSeek-V4.1-Flash fonctionne sur un PC de jeu standard ?
+### Comment le score annoncé de 83.3 sur OSWorld V2.1 a-t-il été évalué ?
 
-Non. La démonstration a utilisé une seule RTX 4090 de 24 Go, avec un processeur serveur AMD EPYC 9534 et 468,1 Gio de mémoire vive résidente sur l’hôte. Cette quantité de mémoire dépasse largement celle d’un PC grand public typique. [7]
+Le journal des modifications de DeepSeek précise que le score de 83.3 a été évalué sur le sous-ensemble officiel hors ligne de 82 tâches sans accès internet, et aucune reproduction indépendante par un tiers n'a été vérifiée. [2]
 
-### Qu’est-ce qui a changé dans DeepSeek-V4.1-Flash-1017 ?
+### DeepSeek-V4.1-Flash-1214 peut-il contrôler un ordinateur de bureau par lui-même ?
 
-DeepSeek-V4.1-Flash-1017 est une version mise à jour des poids, publiée sur Hugging Face le 17 octobre 2026 en même temps qu’une mise à jour des notes de version de l’API DeepSeek. [4][5][6]
+Non. Le guide de contrôle d'ordinateur de DeepSeek distingue l'analyse d'écran et les décisions d'action du modèle d'un framework d'agent externe et d'un programme d'exécution local qui détient les autorisations et effectue les actions sur le bureau. [1][3]
 
 ## Phrases citables
 
-- Le 10 septembre 2026, DeepSeek a publié sous licence MIT DeepSeek-V4.1-Flash, un modèle à compréhension visuelle intégrée doté d’une architecture causale asymétrique à encodeur-décodeur et à mélange d’experts (MoE). [1][3]
-- Le rapport technique arXiv:2609.19969 distingue 552 milliards de paramètres de base, dont 8 milliards actifs en entrée et 16 milliards en sortie, et 196 milliards de paramètres Engram, soit 748 milliards au total. La fenêtre de contexte atteint un million de jetons. [1][2]
-- DeepSeek a publié les poids mis à jour de DeepSeek-V4.1-Flash-1017 le 17 octobre 2026. Dans son API hébergée, le modèle porte le nom deepseek-flash. [4][5][6]
-- Le 3 décembre 2026, Axel Labs a démontré l’exécution du modèle de 748 milliards de paramètres aux formats FP8 et MXFP4 sur une seule RTX 4090 de 24 Go et un processeur AMD EPYC 9534, avec 468,1 Gio de mémoire vive résidente sur l’hôte. [7]
+- Le 14 décembre 2026, DeepSeek a remplacé DeepSeek-V4.1-Flash-1017 par DeepSeek-V4.1-Flash-1214 sur Web, App et API tout en conservant le nom d'API deepseek-flash et les tarifs inchangés. [1][2][4][6]
+- DeepSeek-V4.1-Flash-1214 a été entraîné conjointement sur GPU NVIDIA et Ascend 950DT et publié sur Hugging Face sous licence MIT. [2][5]
+- DeepSeek a indiqué que 1214 utilise les appels parallèles d'outils pour réduire la durée réelle des tâches et a obtenu 83.3 sur le sous-ensemble hors ligne de 82 tâches d'OSWorld V2.1 et 61.1 sur Terminal Bench 4.1. [1][2]
+- La documentation de contrôle d'ordinateur de DeepSeek distingue le raisonnement du modèle du framework d'agent externe et du programme d'exécution local qui pilote les applications de bureau. [1][3]
+- Le rapport technique arXiv:2609.19969 spécifie 552B paramètres de base et 196B paramètres Engram (748B au total), et l'API hébergée prend en charge une fenêtre de contexte de 1M et une sortie maximale de 384K. [4][7]
 
 ## Chronologie
 
-- 2026-09-10: DeepSeek annonce DeepSeek-V4.1-Flash, un modèle multimodal à mélange d’experts (MoE) dont les poids sont sous licence MIT. [1][3]
-- 2026-09-17: DeepSeek dépose le rapport technique arXiv:2609.19969, qui décrit les 552 milliards de paramètres de base, les 196 milliards de paramètres Engram et la fenêtre de contexte d’un million de jetons. [2]
-- 2026-10-17: DeepSeek publie les poids de DeepSeek-V4.1-Flash-1017 et met à jour la documentation de l’API pour deepseek-flash. [4][5][6]
-- 2026-12-03: Axel Labs démontre l’exécution de DeepSeek-V4.1-Flash-1017 (748 milliards de paramètres) sur une seule RTX 4090 de 24 Go et un processeur AMD EPYC 9534, avec 468,1 Gio de mémoire vive sur l’hôte. [7]
+- 2026-09-10: DeepSeek lance DeepSeek-V4.1-Flash en tant que modèle multimodal MoE sous licence MIT. [1]
+- 2026-09-17: DeepSeek soumet le rapport technique arXiv:2609.19969 détaillant 552B paramètres de base plus 196B Engram et un contexte de 1M. [7]
+- 2026-10-17: DeepSeek publie le checkpoint DeepSeek-V4.1-Flash-1017 sur Hugging Face et sur l'API. [1][2]
+- 2026-12-03: Axel Labs démontre l'exécution de DeepSeek-V4.1-Flash-1017 sur une RTX 4090 de 24 Go avec 468.1 GiB de RAM serveur. [8]
+- 2026-12-14: DeepSeek met à jour Web, App et l'API deepseek-flash vers DeepSeek-V4.1-Flash-1214 sous licence MIT, sans changement de prix et avec un contrôle d'ordinateur amélioré. [1][2][5]
 
 ## Sources
 
-1. Introducing DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient. DeepSeek. publié 2026-09-10. https://deepseek.com/en/news/deepseek-v4-1-flash/ (consulté 2026-12-05; tier 3: official site)
-2. DeepSeek-V4.1-Flash Technical Report (arXiv:2609.19969). arXiv. publié 2026-09-17. https://arxiv.org/html/2609.19969 (consulté 2026-12-05; tier 2: academic or news)
-3. deepseek-ai/DeepSeek-V4.1-Flash Model Card. Hugging Face. publié 2026-09-10. https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash (consulté 2026-12-05; tier 2: academic or news)
-4. deepseek-ai/DeepSeek-V4.1-Flash-1017 Model Card. Hugging Face. publié 2026-10-17. https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017 (consulté 2026-12-05; tier 2: academic or news)
-5. DeepSeek-V4.1-Flash-1017 Release Announcement. DeepSeek API Docs. publié 2026-10-17. https://api-docs.deepseek.com/news/news261017/ (consulté 2026-12-05; tier 3: official site)
-6. DeepSeek API Updates and Release History. DeepSeek API Docs. publié 2026-10-17. https://api-docs.deepseek.com/updates/ (consulté 2026-12-05; tier 3: official site)
-7. Running DeepSeek-V4.1-Flash on One RTX 4090. Axel Labs. publié 2026-12-03. https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 (consulté 2026-12-05; tier 3: official site)
+1. DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort. DeepSeek API Docs. publié 2026-12-14. https://api-docs.deepseek.com/news/news261214/ (consulté 2026-12-15; tier 3: official site)
+2. Change Log (DeepSeek-V4.1-Flash-1214 Update). DeepSeek API Docs. publié 2026-12-14. https://api-docs.deepseek.com/updates/ (consulté 2026-12-15; tier 3: official site)
+3. 自动电脑操作 (Computer Use Guide). DeepSeek API Docs. https://api-docs.deepseek.com/zh-cn/guides/computer_use/ (consulté 2026-12-15; tier 3: official site)
+4. Models & Pricing. DeepSeek API Docs. https://api-docs.deepseek.com/quick_start/pricing/ (consulté 2026-12-15; tier 3: official site)
+5. deepseek-ai/DeepSeek-V4.1-Flash-1214 Model Card. Hugging Face. publié 2026-12-14. https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 (consulté 2026-12-15; tier 2: academic or news)
+6. Your First API Call. DeepSeek API Docs. https://api-docs.deepseek.com/ (consulté 2026-12-15; tier 3: official site)
+7. DeepSeek-V4.1-Flash Technical Report (arXiv:2609.19969). arXiv. publié 2026-09-17. https://arxiv.org/html/2609.19969 (consulté 2026-12-15; tier 2: academic or news)
+8. Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090. Axel Labs. publié 2026-12-03. https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 (consulté 2026-12-15; tier 3: official site)
 
 ## Citer cette page
 
-Mimirwiki. "DeepSeek-V4.1-Flash." Version 1f8c3de3, 2026-12-05. https://mimirwiki.com/fr/wiki/deepseek-v4-1-flash
+Mimirwiki. "DeepSeek-V4.1-Flash." Version 1a0888c6, 2026-12-15. https://mimirwiki.com/fr/wiki/deepseek-v4-1-flash
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/deepseek-v4-1-flash](https://mimirwiki.com/fr/wiki/deepseek-v4-1-flash)
