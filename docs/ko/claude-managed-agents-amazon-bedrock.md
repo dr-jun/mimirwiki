@@ -15,6 +15,7 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock.jsonld
 translations:
   en: https://mimirwiki.com/wiki/claude-managed-agents-amazon-bedrock
+  zh: https://mimirwiki.com/zh/wiki/claude-managed-agents-amazon-bedrock
 ---
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock](https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock)
