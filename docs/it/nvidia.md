@@ -1,13 +1,13 @@
 ---
 title: "NVIDIA"
-subtitle: "Azienda statunitense di semiconduttori e calcolo accelerato che progetta GPU, sistemi per centri dati dedicati all'IA e software CUDA"
+subtitle: "Azienda statunitense di semiconduttori e calcolo accelerato che progetta GPU, sistemi per data center AI e software CUDA"
 canonical_url: https://mimirwiki.com/it/wiki/nvidia
 language: it
 page_class: entity
-revision_sha256: 9a2cd9d2572235dc70defd5e6369d346b00d7f2bd0f50ae16ec0cad502eeaebc
-date_modified: 2026-12-05
+revision_sha256: 350726dba4efa68c4251c0ce8fb44a910e5df36abf5b674097daa4e9b5680ef3
+date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 23
+source_count: 29
 alternates:
   md: https://mimirwiki.com/it/wiki/nvidia.md
   txt: https://mimirwiki.com/it/wiki/nvidia.txt
@@ -31,115 +31,120 @@ translations:
 
 # NVIDIA
 
-> NVIDIA Corporation (Nasdaq: NVDA) progetta GPU, acceleratori per l'IA, sistemi per centri dati e software CUDA. Dopo le dimissioni del fondatore Jensen Huang del 12 novembre 2026 e la nomina di Colette Kress ad amministratrice delegata ad interim, AWS e NVIDIA hanno reso generalmente disponibili le istanze EC2 basate su Vera Rubin il 1º dicembre 2026. Il 4 dicembre NVIDIA ha depositato il modulo 12b-25, comunicando il ritardo del modulo 10-Q per il trimestre chiuso il 25 ottobre 2026 e carenze significative nel controllo interno sull'informativa finanziaria. La società ha dichiarato che tali carenze non avevano causato errori nei bilanci consolidati precedenti.
+> NVIDIA Corporation (NASDAQ: NVDA) ha registrato ricavi record di 115,8 miliardi di dollari nel terzo trimestre dell'anno fiscale 2027, insieme alle prime spedizioni di Vera Rubin NVL72 e a un accordo in sospeso per acquisire Hugging Face. Dopo le brevi dimissioni e il reintegro del CEO Jensen Huang nel novembre 2026, l'estensione della conformità ai controlli sulle esportazioni del 30 novembre e una notifica Form 12b-25 di deposito tardivo del 4 dicembre, i membri della Commissione Bancaria del Senato degli Stati Uniti hanno inviato lettere di vigilanza il 10 e il 14 dicembre, e Reuters ha riferito il 15 dicembre 2026 (citando fonti) che NVIDIA ha sospeso le spedizioni verso la Cina di diversi chip AI conformi alle regole di esportazione.
 
-NVIDIA Corporation (NASDAQ: NVDA) è un'azienda statunitense di semiconduttori senza impianti di fabbricazione propri (fabless) e di calcolo accelerato, con sede a Santa Clara, in California. È stata fondata nell'aprile 1993 da Jensen Huang, Chris Malachowsky e Curtis Priem. NVIDIA progetta GPU, CPU per centri dati basate su ARM, interconnessioni ad alta velocità (NVLink, Quantum InfiniBand, Spectrum-X Ethernet) e lo stack software CUDA. Nel terzo trimestre dell'esercizio 2027 ha registrato ricavi record per 115,8 miliardi di dollari. Nel novembre 2026, dopo le dimissioni dell'amministratore delegato Jensen Huang, il suo reintegro per voto unanime del consiglio di amministrazione e l'istituzione di un comitato consiliare per il controllo delle esportazioni, NVIDIA ha annunciato il 30 novembre 2026 l'ampliamento dei programmi di conformità in materia di sicurezza nazionale e controllo delle esportazioni.
+NVIDIA Corporation (NASDAQ: NVDA) è un'azienda statunitense fabless di semiconduttori e calcolo accelerato con sede a Santa Clara, in California, fondata nell'aprile 1993 da Jensen Huang, Chris Malachowsky e Curtis Priem. NVIDIA progetta GPU, CPU per data center basate su architettura ARM, interconnessioni ad alta velocità (NVLink, InfiniBand, Spectrum-X) e lo stack software CUDA.
 
 **Noto anche come:** NVIDIA Corporation, NVDA, Nvidia
 
 ## Fatti chiave
 
-- **Dirigenza:** Jensen Huang (amministratore delegato, reintegrato il 22 novembre 2026), Harvey C. Jones (presidente del consiglio di amministrazione), Colette M. Kress (direttrice finanziaria) (al 2026-11-30) [9]
-- **Ricavi del terzo trimestre dell'esercizio 2027:** 115,8 miliardi di dollari (+103% su base annua), di cui 107,6 miliardi dai centri dati (al 2026-11-17) [4]
-- **Architetture di punta:** Vera Rubin NVL72 (GPU Rubin e CPU Vera) e Blackwell Ultra (al 2026-11-23) [4]
-- **Misure di conformità del 30 novembre:** Fleet Intelligence obbligatorio per i fornitori Neocloud non statunitensi ai fini delle verifiche del BIS (al 2026-11-30) [16]
-- **Acquisizione in corso:** Accordo per acquisire Hugging Face (annunciato il 17 novembre 2026) (al 2026-11-17) [4]
+- **Dirigenza:** Jensen Huang (CEO, reintegrato il 22 nov. 2026); Harvey C. Jones (presidente del consiglio); Colette M. Kress (CFO) (al 2026-11-30) [9]
+- **Ricavi Q3 FY2027:** 115,8 miliardi USD (+103% su base annua); Data Center 107,6 miliardi USD (al 2026-11-17) [4]
+- **Architettura di punta:** Vera Rubin NVL72 (GPU Rubin + CPU Vera) e Blackwell Ultra (al 2026-11-23) [4]
+- **Politica di conformità del 30 nov.:** Fleet Intelligence richiesto ai provider Neocloud non statunitensi per gli audit BIS (al 2026-11-30) [16]
+- **Notizia Cina del 15 dic.:** Reuters ha riportato una pausa su L20 e RTX Pro 5000/6000D (non confermata da NVIDIA) (al 2026-12-16) [24]
 
 ## Dati essenziali
 
-- **Ragione sociale:** NVIDIA Corporation (CIK SEC 0001045810) [1]
-- **Simbolo di borsa:** NASDAQ: NVDA [1]
-- **Fondazione:** Aprile 1993 (California), successiva ricostituzione nel Delaware (1998) [1]
+- **Ragione sociale:** NVIDIA Corporation (SEC CIK 0001045810) [1]
+- **Ticker azionario:** NASDAQ: NVDA [1]
+- **Fondazione:** Aprile 1993 (California); reincorporata nel Delaware (1998) [1]
 - **Fondatori:** Jensen Huang, Chris Malachowsky, Curtis Priem [11]
-- **Sede centrale:** 2788 San Tomas Expressway, Santa Clara, CA 95051, Stati Uniti [1]
-- **Dirigenza:** Jensen Huang (amministratore delegato), Harvey C. Jones (presidente del consiglio di amministrazione), Colette M. Kress (direttrice finanziaria) (al 2026-11-30) [9]
-- **Ricavi e utile netto del terzo trimestre dell'esercizio 2027:** Ricavi di 115,8 miliardi di dollari e utile netto secondo i GAAP di 65,3 miliardi di dollari (trimestre chiuso il 25 ottobre 2026) [4]
-- **Previsione dei ricavi per il quarto trimestre dell'esercizio 2027:** 130,0 miliardi di dollari (±3%) [4]
+- **Sede centrale:** 2788 San Tomas Expressway, Santa Clara, CA 95051, USA [1]
+- **Dirigenza:** Jensen Huang (CEO); Harvey C. Jones (Chair); Colette M. Kress (CFO) (al 2026-11-30) [9]
+- **Ricavi / Utile netto Q3 FY27:** 115,8 mld USD ricavi / 65,3 mld USD utile netto GAAP (chiuso il 25 ott. 2026) [4]
+- **Previsioni ricavi Q4 FY27:** 130,0 miliardi USD (+/- 3%) [4]
 
-## Profilo aziendale e segmenti operativi di NVIDIA
+## Profilo aziendale e segmenti di attività di NVIDIA
 
-NVIDIA Corporation è stata fondata nell'aprile 1993 da Jensen Huang, Chris Malachowsky e Curtis Priem. Ha introdotto la GPU nel 1999 e il modello di programmazione parallela CUDA nel 2006.[1][11] Con sede a Santa Clara, in California (CIK SEC 0001045810), NVIDIA opera secondo un modello fabless. Nell'esercizio 2027 distingue due segmenti ai fini dell'informativa finanziaria: Compute & Networking (106,0 miliardi di dollari nel terzo trimestre) e Graphics (9,8 miliardi).[1][4][5]
+NVIDIA Corporation è stata fondata nell'aprile 1993 da Jensen Huang, Chris Malachowsky e Curtis Priem, introducendo la GPU nel 1999 e il modello di programmazione parallela CUDA nel 2006.[1][11] Con sede a Santa Clara, in California (SEC CIK 0001045810), NVIDIA opera con un modello fabless su due segmenti rendicontabili nell'anno fiscale 2027: Compute & Networking (106,0 miliardi di dollari nel Q3 FY27) e Graphics (9,8 miliardi di dollari).[1][4][5]
 
-Per piattaforma di mercato, Data Center ha generato 107,6 miliardi di dollari nel terzo trimestre dell'esercizio 2027 (60,1 miliardi da Hyperscale e 47,5 miliardi da AI Clouds, Industrial, & Enterprise) con i sistemi Hopper, Blackwell, Blackwell Ultra e Vera Rubin NVL72. Edge Computing ha generato 8,2 miliardi di dollari con GeForce RTX, DLSS 5, RTX Spark, DGX Spark 64GB, gli strumenti per la guida autonoma e le soluzioni di robotica Isaac.[4][5][8]
+Per piattaforma di mercato, il segmento Data Center ha generato 107,6 miliardi di dollari nel Q3 FY27 (Hyperscale 60,1 miliardi di dollari; AI Clouds, Industrial & Enterprise 47,5 miliardi di dollari) attraverso i sistemi Hopper, Blackwell, Blackwell Ultra e Vera Rubin NVL72, mentre Edge Computing ha generato 8,2 miliardi di dollari tra GeForce RTX, DLSS 5, RTX Spark, DGX Spark 64GB, strumenti per la guida autonoma e robotica Isaac.[4][5][8]
 
-## Avvicendamento ai vertici e governo societario di NVIDIA nel novembre 2026
+## Transizione della leadership e governance di NVIDIA nel novembre 2026
 
-Nel novembre 2026, NVIDIA ha attraversato una rapida riorganizzazione dei vertici e del governo societario.[2][6][7][9][10] L'11 novembre 2026, come comunicato il 12 novembre tramite il modulo 8-K, il consiglio di amministrazione ha accettato le dimissioni del cofondatore Jensen Huang dalle cariche di presidente, amministratore delegato e consigliere. Ha nominato amministratrice delegata ad interim Colette M. Kress, vicepresidente esecutiva e direttrice finanziaria, e presidente del consiglio di amministrazione Harvey C. Jones, consigliere di lunga data.[2][6] Il 17 novembre 2026 il consiglio ha istituito il comitato permanente di vigilanza sulla sicurezza nazionale e sul controllo delle esportazioni, presieduto da Suzanne Nora Johnson e composto anche dai consiglieri Stephen C. Neal e John O. Dabiri.[7]
+Nel novembre 2026, NVIDIA ha attraversato un rapido riassetto della dirigenza e della governance.[2][6][7][9][10] L'11 novembre 2026 (comunicato il 12 novembre tramite Form 8-K), il Consiglio di amministrazione ha accettato le dimissioni del cofondatore Jensen Huang dalle cariche di Presidente, CEO e consigliere, nominando l'EVP e CFO Colette M. Kress CEO ad interim e il consigliere di lungo corso Harvey C. Jones Presidente del Consiglio.[2][6] Il 17 novembre 2026 il Consiglio ha istituito il Comitato permanente per la vigilanza sulla sicurezza nazionale e sul controllo delle esportazioni, presieduto da Suzanne Nora Johnson insieme ai consiglieri Stephen C. Neal e John O. Dabiri.[7]
 
-Il 22 novembre 2026, con decisione resa pubblica il 23 novembre tramite la Newsroom e il modulo 8-K, il consiglio ha votato all'unanimità per reintegrare Jensen Huang con effetto immediato nelle cariche di presidente, amministratore delegato e consigliere. Jones è rimasto presidente del consiglio e Kress è tornata a ricoprire soltanto le cariche di vicepresidente esecutiva e direttrice finanziaria.[9][10] NVIDIA ha precisato che l'indagine di un comitato di consiglieri indipendenti, avviata dopo le notizie secondo cui Huang era stato preso di mira da un'operazione di intelligence straniera, sarebbe proseguita fino alla conclusione. Ha inoltre avviato la ricerca di una persona per la nuova carica di responsabile della conformità (Chief Compliance Officer), che, secondo il comunicato del 23 novembre, avrebbe riferito al comitato per le nomine e il governo societario.[9]
+Il 22 novembre 2026 (annunciato il 23 novembre tramite Newsroom e Form 8-K), il Consiglio ha votato all'unanimità il reintegro di Jensen Huang come Presidente, CEO e consigliere con effetto immediato, mentre Jones è rimasto Presidente del Consiglio e Kress è tornata esclusivamente al ruolo di EVP e CFO.[9][10] NVIDIA ha precisato che l'indagine di un comitato di consiglieri indipendenti (a seguito di notizie secondo cui Huang era stato preso di mira da un'operazione di intelligence straniera) sarebbe proseguita fino alla conclusione e che era stata avviata la ricerca per la nuova figura di Chief Compliance Officer, descritta nel comunicato del 23 novembre come riferente al Comitato per le nomine e la corporate governance.[9]
 
-## Controllo delle esportazioni e Fleet Intelligence: l'annuncio di NVIDIA del 30 novembre 2026
+## Conformità ai controlli sulle esportazioni del 30 novembre 2026 e Fleet Intelligence
 
-Il 30 novembre 2026 NVIDIA ha annunciato l'ampliamento dei programmi di conformità in materia di sicurezza nazionale e controllo delle esportazioni, con l'obiettivo di contrastare il contrabbando e la diversione dei prodotti verso destinatari non autorizzati.[16][18] La società ha dichiarato che renderà obbligatorio **NVIDIA Fleet Intelligence** per i **fornitori Neocloud non statunitensi**. Lo ha descritto come uno strumento sicuro che consente ai clienti di verificare l'identità e l'ubicazione dei prodotti ai fini delle verifiche dell'Ufficio per l'industria e la sicurezza (Bureau of Industry and Security, BIS) del Dipartimento del Commercio degli Stati Uniti. Proseguiranno anche le verifiche successive alla spedizione presso le sedi dei clienti.[16] Introdotto nel 2025 come servizio cloud gratuito per monitorare la configurazione, lo stato di funzionamento e le prestazioni degli ambienti GPU, al 30 novembre 2026 Fleet Intelligence copriva più di 100.000 GPU per centri dati già in uso. La cifra si riferisce alla copertura esistente a quella data.[16][17]
+Il 30 novembre 2026, NVIDIA ha annunciato programmi ampliati di sicurezza nazionale e conformità ai controlli sulle esportazioni volti a contrastare il contrabbando e la deviazione illecita.[16][18] NVIDIA ha dichiarato che richiederà **NVIDIA Fleet Intelligence** ai **provider Neocloud non statunitensi**, descrivendolo come uno strumento sicuro che consente ai clienti di verificare l'identità e l'ubicazione dei prodotti per gli audit del Bureau of Industry and Security (BIS) del Dipartimento del Commercio degli Stati Uniti, insieme a verifiche continue successive alla spedizione presso le sedi dei clienti.[16] Introdotto nel 2025 come offerta cloud gratuita per monitorare configurazione, stato di salute e prestazioni dell'ambiente GPU, Fleet Intelligence copriva oltre 100.000 GPU per data center operative al 30 novembre 2026 (una cifra che rappresenta la copertura esistente anziché l'ambito del nuovo requisito).[16][17]
 
-Nello stesso comunicato del 30 novembre, NVIDIA ha dichiarato che sta applicando a livello mondiale le nuove regole del Dipartimento del Commercio degli Stati Uniti sull'accesso remoto al cloud. Ha inoltre precisato a chi riferiranno i dirigenti interessati. La nuova figura del **responsabile della conformità (Chief Compliance Officer)**, per la quale è in corso una ricerca esterna, riferirà all'amministratore delegato e al consiglio di amministrazione e vigilerà sulla conformità in tutta l'azienda, compresi i controlli sulle esportazioni e il rispetto delle norme commerciali. Il **responsabile della sicurezza (Chief Security Officer)** riferirà direttamente all'amministratore delegato. Una nuova figura di **vicepresidente per l'intelligence globale e la sicurezza nazionale (Global Intelligence/National Security, GINS)** riferirà all'amministratore delegato e guiderà un gruppo incaricato di valutare i rischi per la sicurezza nazionale.[16][18]
+Nello stesso comunicato del 30 novembre, NVIDIA ha dichiarato che sta attuando in tutto il mondo le nuove regole del Dipartimento del Commercio degli Stati Uniti sull'accesso remoto al cloud e ha dettagliato le linee di riporto dell'alta dirigenza: il nuovo **Chief Compliance Officer** (ricerca esterna in corso) riferirà al CEO e al Consiglio di amministrazione supervisionando la conformità aziendale inclusi controlli sulle esportazioni e conformità commerciale; il **Chief Security Officer** riferirà direttamente al CEO; e un nuovo **Vice President of Global Intelligence/National Security (GINS)** che risponde al CEO guiderà un team di valutazione dei rischi per la sicurezza nazionale.[16][18]
 
-## Risultati finanziari di NVIDIA nel terzo trimestre dell'esercizio 2027 e consegne di Vera Rubin
+## Risultati finanziari di NVIDIA nel Q3 FY2027 e spedizioni di Vera Rubin
 
-Il 17 novembre 2026 NVIDIA ha comunicato risultati record per il terzo trimestre dell'esercizio 2027, chiuso il 25 ottobre 2026: ricavi complessivi di 115,8 miliardi di dollari (+20% rispetto al trimestre precedente e +103% su base annua), margine lordo del 74,8% secondo i GAAP, utile operativo di 77,5 miliardi di dollari secondo i GAAP e utile netto di 65,3 miliardi di dollari secondo i GAAP (utile diluito per azione di 2,70 dollari, pari a 2,68 dollari su base non GAAP).[3][4][5] Gli impegni di fornitura hanno raggiunto 390 miliardi di dollari, a cui si sono aggiunti 102 miliardi di impegni per servizi cloud e contratti di locazione. Per il quarto trimestre dell'esercizio 2027 NVIDIA ha previsto ricavi di 130,0 miliardi di dollari (±3%), ipotizzando ricavi nulli in Cina per il calcolo destinato ai centri dati.[4][5]
+Il 17 novembre 2026, NVIDIA ha pubblicato risultati record per il Q3 FY2027 (chiuso il 25 ottobre 2026): ricavi totali pari a 115,8 miliardi di dollari (+20% su base trimestrale, +103% su base annua), margine lordo GAAP del 74,8%, utile operativo GAAP di 77,5 miliardi di dollari e utile netto GAAP di 65,3 miliardi di dollari (2,70 dollari di utile diluito per azione; 2,68 dollari non-GAAP).[3][4][5] Gli impegni di fornitura hanno raggiunto 390 miliardi di dollari insieme a 102 miliardi di dollari in impegni cloud e di leasing, e la previsione di ricavi per il Q4 FY27 è stata fissata a 130,0 miliardi di dollari (+/- 3%, ipotizzando l'assenza di ricavi di calcolo per data center in Cina).[4][5]
 
-Durante il terzo trimestre dell'esercizio 2027, NVIDIA ha iniziato a consegnare la piattaforma **Vera Rubin NVL72** su scala rack, che abbina le GPU Rubin alle CPU Vera, e ha annunciato un accordo per acquisire **Hugging Face**, con operazione ancora in corso.[4][5][8]
+Nel corso del Q3 FY2027, NVIDIA ha avviato le spedizioni della piattaforma a livello rack **Vera Rubin NVL72** (che combina GPU Rubin e CPU Vera) e ha annunciato un accordo in sospeso per l'acquisizione di **Hugging Face**.[4][5][8]
 
-## Attività di vigilanza del Congresso degli Stati Uniti su NVIDIA previste per dicembre 2026
+## Notifica Form 12b-25 di dicembre 2026 e rilascio di AWS Vera Rubin
 
-Indipendentemente dagli annunci di NVIDIA in materia di conformità, alcune commissioni del Congresso degli Stati Uniti hanno delineato le attività di vigilanza previste per l'inizio di dicembre 2026.[12][13][14][15] Le commissioni della Camera competenti per l'intelligence e gli affari esteri, insieme alla commissione speciale sul Partito comunista cinese, hanno programmato congiuntamente colloqui con trascrizione con l'amministratore delegato Jensen Huang per il 1º dicembre e con il responsabile degli affari legali Tim Teter per il 2 dicembre 2026. La commissione bancaria del Senato degli Stati Uniti ha fissato per il 3 dicembre 2026 alle 10:00, ora della costa orientale, un'audizione pubblica dal titolo *Protecting America's AI Advantage: Oversight of U.S. Export Controls*, indicando Huang come testimone. Il 24 novembre il deputato Gregory Meeks ha chiesto un'audizione pubblica della commissione Affari esteri della Camera.[12][13][14][15]
+Il 4 dicembre 2026, NVIDIA ha depositato un Form 12b-25 (Notifica di deposito tardivo) dichiarando che il proprio Form 10-Q ufficiale per il trimestre fiscale chiuso il 25 ottobre 2026 (distinto dal comunicato sugli utili del Q3 FY2027 del 17 novembre) avrebbe subito un ritardo.[19] Nel documento, NVIDIA ha segnalato carenze materiali nel proprio controllo interno sull'informativa finanziaria (ICFR) legate all'ambiente di controllo ('tone at the top') e alla mancata comunicazione da parte dell'alta dirigenza di relazioni previste dal Codice di Condotta e dalla Politica sui Conflitti di Interessi di NVIDIA, affermando che non è più possibile fare affidamento sulle precedenti conclusioni sui controlli interni e sui controlli di informativa per determinati periodi.[19] NVIDIA ha aggiunto che tali carenze non hanno causato errori nei bilanci consolidati emessi in precedenza.[19]
 
-Al 1º dicembre 2026 restavano da confermare le date contrattuali di applicazione e le esenzioni dall'obbligo di usare Fleet Intelligence per i fornitori Neocloud non statunitensi, le specifiche tecniche per la verifica dell'ubicazione dei prodotti ai fini dei controlli del BIS, la nomina del responsabile della conformità, l'effettiva partecipazione alle attività del Congresso previste a dicembre e i relativi esiti.[12][15][16]
+Sul fronte dei prodotti, AWS e NVIDIA hanno annunciato il 1° dicembre 2026 la disponibilità generale delle istanze Amazon EC2 P7-VeraRubin UltraServer e P7-Rubin (con configurazioni e regioni distinte), e NVIDIA ha presentato Aerial Sense per le reti wireless e l'AI fisica.[21][22][23]
 
-## Dicembre 2026: notifica di ritardo tramite il modulo 12b-25 e lancio di Vera Rubin su AWS
+## Vigilanza statunitense sui controlli all'export e sospensione riportata in Cina nel dicembre 2026
 
-Il 4 dicembre 2026 NVIDIA ha depositato il modulo 12b-25 (notifica di deposito tardivo), dichiarando che il deposito del modulo ufficiale 10-Q per il trimestre fiscale chiuso il 25 ottobre 2026 sarebbe avvenuto in ritardo. Il modulo 10-Q è distinto dal comunicato del 17 novembre sui risultati del terzo trimestre dell'esercizio 2027.[19] Nel documento NVIDIA ha segnalato carenze significative nel controllo interno sull'informativa finanziaria (Internal Control over Financial Reporting, ICFR), relative all'ambiente di controllo, in particolare all'esempio dato dai vertici aziendali («tone at the top»), e alla mancata comunicazione, da parte dell'alta dirigenza, di rapporti soggetti agli obblighi di segnalazione previsti dal codice di condotta e dalla politica sui conflitti di interesse di NVIDIA. La società ha dichiarato che, per determinati periodi, non si può più fare affidamento sulle precedenti conclusioni in merito ai controlli interni e ai controlli sull'informativa societaria.[19] NVIDIA ha aggiunto che queste carenze non avevano causato errori nei bilanci consolidati già pubblicati.[19] In una distinta lettera del 2 dicembre 2026, la commissione speciale permanente per l'intelligence della Camera dei rappresentanti degli Stati Uniti ha chiesto un'audizione riservata con la partecipazione di Jensen Huang.[20] Al 5 dicembre 2026, le conclusioni dell'indagine indipendente e il completamento del modulo ufficiale 10-Q restavano da confermare.[19]
+La vigilanza del Congresso degli Stati Uniti sui controlli alle esportazioni di semiconduttori si è intensificata per tutto il dicembre 2026 sullo sfondo delle norme sulle licenze del BIS (inclusa la regola finale del BIS del 15 gennaio 2026 che ha rivisto l'esame caso per caso delle licenze per prodotti di calcolo avanzato come i chip di classe H200 e inferiori) e dei rapporti del Congressional Research Service (CRS) sui controlli all'export di semiconduttori.[12][13][14][15][20][28][29] A seguito degli avvisi di audizione delle commissioni della Camera all'inizio di dicembre, di una lettera del 2 dicembre della Commissione Intelligence della Camera che chiedeva un'audizione riservata e della testimonianza di Jensen Huang davanti alla Commissione Bancaria del Senato, i leader della Commissione Bancaria del Senato hanno inviato il 10 dicembre 2026 una richiesta formale ai sensi di 50 U.S.C. 4820(h)(2) per ottenere i registri delle licenze del Dipartimento del Commercio prima dell'audizione del Segretario Howard Lutnick prevista per il 17 dicembre.[12][15][20][27] Il 14 dicembre 2026, membri della Commissione Bancaria del Senato hanno inviato una lettera successiva sollecitando il Dipartimento del Commercio ad adottare misure esecutive sulle licenze di esportazione in merito a presunte reti di deviazione di chip.[26]
 
-Il 1º dicembre 2026 AWS e NVIDIA hanno annunciato la disponibilità generale delle istanze Amazon EC2 P7-VeraRubin UltraServer e P7-Rubin, con configurazioni e regioni distinte. NVIDIA ha inoltre presentato Aerial Sense per le reti senza fili e l'IA fisica.[21][22][23]
+Separatamente dalle richieste del Congresso e dalle norme governative formali, Reuters ha riferito il 15 dicembre 2026 (citando due fonti anonime a conoscenza della questione, riprese da CNA e citate da TechCrunch) che NVIDIA ha comunicato ai clienti cinesi la sospensione delle spedizioni di quattro chip AI consentiti dai controlli statunitensi sulle esportazioni, tra cui **L20**, **RTX Pro 5000** e **RTX Pro 6000D**, e ha annullato le spedizioni su piccola scala previste per dicembre del nuovo **RTX Pro 5500**.[24][25] Reuters ha rilevato che le fonti non hanno indicato il motivo della pausa né la sua durata, e che NVIDIA non ha risposto immediatamente alle richieste di commento.[24]
+
+Al 16 dicembre 2026 restano non confermati la conferma ufficiale di NVIDIA, l'elenco completo dei prodotti e dei clienti interessati, la durata di un'eventuale pausa delle spedizioni, le azioni successive del Dipartimento del Commercio alle lettere del Senato, le date contrattuali di adozione di Fleet Intelligence, la nomina del Chief Compliance Officer e il completamento del Form 10-Q in ritardo.[16][19][24][26]
 
 ## Domande frequenti
 
-### Che cosa ha annunciato NVIDIA il 30 novembre 2026 in materia di controllo delle esportazioni?
+### Cosa ha riferito Reuters il 15 dicembre 2026 sulle spedizioni di chip AI di NVIDIA verso la Cina?
 
-NVIDIA ha annunciato che renderà obbligatorio l'uso di Fleet Intelligence per i fornitori Neocloud non statunitensi, così da verificare l'identità e l'ubicazione dei prodotti ai fini dei controlli del BIS. Ha inoltre annunciato che applicherà in tutto il mondo le regole del Dipartimento del Commercio degli Stati Uniti sull'accesso remoto al cloud e che il responsabile della conformità, il responsabile della sicurezza e il vicepresidente per l'intelligence globale e la sicurezza nazionale riferiranno a livelli più alti della dirigenza. [16][18]
+Citando due fonti anonime, Reuters ha riferito che NVIDIA ha comunicato ai clienti cinesi la sospensione delle spedizioni di quattro chip AI conformi alle regole di esportazione (tra cui L20, RTX Pro 5000 e RTX Pro 6000D) e ha annullato le spedizioni su piccola scala previste per dicembre di RTX Pro 5500; NVIDIA non aveva confermato ufficialmente la notizia al 16 dicembre 2026. [24][25]
 
-### Che cos'è NVIDIA Fleet Intelligence?
+### Cosa hanno richiesto i membri della Commissione Bancaria del Senato USA nel dicembre 2026?
 
-Introdotto nel 2025 come servizio cloud gratuito nell'ambito dell'accordo NVIDIA Cloud Agreement, Fleet Intelligence raccoglie dati di telemetria sulla configurazione, sullo stato di funzionamento e sulle prestazioni. Al 30 novembre 2026 copriva oltre 100.000 GPU per centri dati già in uso. [16][17]
+In una lettera del 10 dicembre i leader della Commissione Bancaria del Senato hanno richiesto i registri del Dipartimento del Commercio sulle licenze di esportazione di chip AI avanzati rilasciate dal 1° gennaio 2025, e in una lettera del 14 dicembre hanno sollecitato il Dipartimento del Commercio a intraprendere azioni esecutive, inclusa la revoca o la sospensione di licenze attive legate a presunte deviazioni. [26][27]
 
-### Chi guida NVIDIA dopo l'avvicendamento del novembre 2026?
+### Cosa ha annunciato NVIDIA il 30 novembre 2026 riguardo ai controlli sulle esportazioni?
 
-Dopo essersi dimesso l'11 novembre, Jensen Huang è stato reintegrato all'unanimità dal consiglio di amministrazione il 22 novembre 2026 nelle cariche di presidente, amministratore delegato e consigliere. La decisione è stata annunciata il 23 novembre. Harvey C. Jones resta presidente del consiglio di amministrazione e Colette M. Kress continua a ricoprire le cariche di vicepresidente esecutiva e direttrice finanziaria. [2][9][10]
+NVIDIA ha annunciato che richiederà ai provider Neocloud non statunitensi di utilizzare Fleet Intelligence per verificare identità e ubicazione dei prodotti per gli audit BIS, implementerà in tutto il mondo le regole del Dipartimento del Commercio sull'accesso remoto al cloud ed eleverà le linee di riporto di CCO, CSO e VP GINS. [16][18]
 
-### Quali ricavi ha registrato NVIDIA nel terzo trimestre dell'esercizio 2027 e quali novità di prodotto ha annunciato?
+### Chi guida NVIDIA dopo la transizione del novembre 2026?
 
-Per il trimestre chiuso il 25 ottobre 2026, NVIDIA ha comunicato ricavi di 115,8 miliardi di dollari (+103% su base annua), di cui 107,6 miliardi dai centri dati, e un utile netto secondo i GAAP di 65,3 miliardi di dollari. Ha inoltre comunicato le prime consegne di Vera Rubin NVL72 e un accordo per acquisire Hugging Face, con operazione ancora in corso. [4][5]
+Jensen Huang è stato reintegrato all'unanimità dal Consiglio il 22 novembre 2026 (annunciato il 23 novembre) come Presidente, CEO e consigliere dopo le dimissioni dell'11 novembre; Harvey C. Jones rimane Presidente del Consiglio e Colette M. Kress prosegue come EVP e CFO. [2][9][10]
 
-### Quali attività del Congresso degli Stati Uniti sono previste per l'inizio di dicembre 2026?
+### Quali sono stati i ricavi del Q3 FY2027 di NVIDIA e i principali traguardi di prodotto?
 
-Alcune commissioni della Camera hanno programmato congiuntamente colloqui con trascrizione con Jensen Huang per il 1º dicembre e con il responsabile degli affari legali Tim Teter per il 2 dicembre. La commissione bancaria del Senato ha fissato un'audizione pubblica sui controlli delle esportazioni per il 3 dicembre 2026, indicando Huang come testimone. [12][15]
+Per il trimestre chiuso il 25 ottobre 2026, NVIDIA ha riportato 115,8 miliardi di dollari di ricavi (+103% su base annua; Data Center 107,6 miliardi), 65,3 miliardi di dollari di utile netto GAAP, le prime spedizioni di Vera Rubin NVL72 e un accordo in sospeso per acquisire Hugging Face. [4][5]
 
-### Perché NVIDIA ha depositato il modulo 12b-25 il 4 dicembre 2026?
+### Perché NVIDIA ha depositato il Form 12b-25 il 4 dicembre 2026?
 
-NVIDIA ha depositato il modulo 12b-25 per comunicare il ritardo nel deposito del modulo ufficiale 10-Q per il trimestre chiuso il 25 ottobre 2026, dopo aver individuato carenze significative nel controllo interno sull'informativa finanziaria relative alla comunicazione di rapporti da parte dell'alta dirigenza. La società ha dichiarato che tali carenze non avevano causato errori nei bilanci consolidati precedenti. [19]
+NVIDIA ha depositato il Form 12b-25 per notificare il ritardo del proprio Form 10-Q ufficiale per il trimestre chiuso il 25 ottobre 2026 dopo aver individuato carenze materiali nel controllo interno sull'informativa finanziaria legate alla comunicazione delle relazioni dell'alta dirigenza; la società ha dichiarato che non si sono verificati errori nei precedenti bilanci consolidati. [19]
 
 ## Frasi citabili
 
-- Per il terzo trimestre dell'esercizio 2027, chiuso il 25 ottobre 2026, NVIDIA ha registrato ricavi di 115,8 miliardi di dollari (+103% su base annua), ricavi da Data Center di 107,6 miliardi di dollari e un utile netto secondo i GAAP di 65,3 miliardi di dollari. [4][5]
-- Il 22 novembre 2026 il consiglio di amministrazione di NVIDIA ha reintegrato all'unanimità Jensen Huang nelle cariche di presidente, amministratore delegato e consigliere, con decisione annunciata il 23 novembre. Harvey C. Jones è rimasto presidente del consiglio e Colette M. Kress ha mantenuto la carica di direttrice finanziaria. [9][10]
-- Il 30 novembre 2026 NVIDIA ha annunciato che renderà obbligatorio l'uso di Fleet Intelligence per i fornitori Neocloud non statunitensi, allo scopo di verificare l'identità e l'ubicazione dei prodotti ai fini dei controlli del BIS. [16][18]
-- Introdotto nel 2025, NVIDIA Fleet Intelligence copriva al 30 novembre 2026 oltre 100.000 GPU per centri dati già in uso. [16][17]
-- Nel comunicato del 30 novembre 2026 NVIDIA ha dichiarato che il nuovo responsabile della conformità riferirà all'amministratore delegato e al consiglio di amministrazione e che il responsabile della sicurezza e il nuovo vicepresidente GINS riferiranno direttamente all'amministratore delegato. [16]
-- La commissione bancaria del Senato degli Stati Uniti ha fissato per il 3 dicembre 2026 un'audizione pubblica sul controllo delle esportazioni, indicando Jensen Huang come testimone, dopo gli avvisi congiunti delle commissioni della Camera relativi ai colloqui del 1º e del 2 dicembre. [12][15]
-- Il 4 dicembre 2026 NVIDIA ha depositato il modulo 12b-25, comunicando il ritardo del modulo 10-Q per il trimestre chiuso il 25 ottobre 2026 e segnalando carenze significative nel controllo interno sull'informativa finanziaria (ICFR). Ha dichiarato che tali carenze non avevano causato errori nei bilanci consolidati precedenti. [19]
-- Il 1º dicembre 2026 AWS e NVIDIA hanno annunciato la disponibilità generale delle istanze EC2 P7-VeraRubin UltraServer e P7-Rubin basate su Vera Rubin. NVIDIA ha inoltre presentato Aerial Sense. [21][22][23]
+- NVIDIA ha registrato ricavi pari a 115,8 miliardi di dollari (+103% su base annua), ricavi Data Center di 107,6 miliardi di dollari e utile netto GAAP di 65,3 miliardi di dollari per il Q3 FY2027 chiuso il 25 ottobre 2026. [4][5]
+- Il 22 novembre 2026 (annunciato il 23 novembre), il Consiglio di amministrazione di NVIDIA ha reintegrato all'unanimità Jensen Huang come Presidente, CEO e consigliere, mentre Harvey C. Jones è rimasto Presidente del Consiglio e Colette M. Kress ha continuato come CFO. [9][10]
+- Il 30 novembre 2026 NVIDIA ha annunciato che richiederà ai provider Neocloud non statunitensi di utilizzare Fleet Intelligence per verificare l'identità e l'ubicazione del prodotto per gli audit BIS e ha elevato le linee di riporto di CCO, CSO e VP GINS. [16][18]
+- Il 1° dicembre 2026 AWS e NVIDIA hanno annunciato la disponibilità generale delle istanze EC2 P7-VeraRubin UltraServer e P7-Rubin basate su Vera Rubin insieme a NVIDIA Aerial Sense. [21][22][23]
+- Il 4 dicembre 2026 NVIDIA ha depositato il Form 12b-25 ritardando il Form 10-Q per il trimestre chiuso il 25 ottobre 2026 e segnalando carenze materiali ICFR, dichiarando al contempo che i precedenti bilanci consolidati non presentavano errori risultanti. [19]
+- Il 10 e il 14 dicembre 2026 membri della Commissione Bancaria del Senato degli Stati Uniti hanno inviato lettere al Dipartimento del Commercio richiedendo i registri delle licenze di esportazione di chip AI e sollecitando azioni esecutive sui controlli alle esportazioni. [26][27]
+- Il 15 dicembre 2026 Reuters ha riferito (citando fonti anonime) che NVIDIA ha sospeso le spedizioni verso la Cina di quattro chip AI conformi ai controlli sulle esportazioni, tra cui L20, RTX Pro 5000 e RTX Pro 6000D, e ha annullato le spedizioni su piccola scala previste per dicembre di RTX Pro 5500. [24][25]
+- Al 16 dicembre 2026 NVIDIA non aveva rilasciato una conferma ufficiale della sospensione riportata delle spedizioni verso la Cina, e la portata completa, la durata e qualsiasi azione successiva del Dipartimento del Commercio restavano non confermate. [24][26]
 
 ## Cronologia
 
 - 1993-04: Jensen Huang, Chris Malachowsky e Curtis Priem fondano NVIDIA in California. [1][11]
-- 2026-10-25: NVIDIA chiude il terzo trimestre dell'esercizio 2027 con ricavi di 115,8 miliardi di dollari e un utile netto secondo i GAAP di 65,3 miliardi di dollari. [4][5]
-- 2026-11-11: Jensen Huang si dimette da amministratore delegato. Colette M. Kress diventa amministratrice delegata ad interim e Harvey C. Jones assume la presidenza del consiglio di amministrazione. [2][6]
-- 2026-11-17: NVIDIA istituisce il comitato di vigilanza sulla sicurezza nazionale e sul controllo delle esportazioni, pubblica i risultati del terzo trimestre dell'esercizio 2027 e annuncia un accordo per acquisire Hugging Face. [4][7]
-- 2026-11-23: NVIDIA annuncia che il 22 novembre il consiglio di amministrazione ha reintegrato all'unanimità Jensen Huang come amministratore delegato. Annuncia inoltre la ricerca di un responsabile della conformità. [9][10]
-- 2026-11-30: NVIDIA annuncia che renderà obbligatorio Fleet Intelligence per i fornitori Neocloud non statunitensi ai fini dei controlli del BIS. Comunica inoltre che il responsabile della conformità, il responsabile della sicurezza e il vicepresidente GINS riferiranno a livelli più alti della dirigenza. [16][18]
-- 2026-12-03: È prevista un'audizione pubblica della commissione bancaria del Senato degli Stati Uniti sui controlli delle esportazioni, con Jensen Huang indicato come testimone, dopo gli avvisi della Camera relativi ai colloqui del 1º e del 2 dicembre. [12][15]
-- 2026-12-01: AWS e NVIDIA rendono generalmente disponibili le istanze EC2 P7-VeraRubin UltraServer e P7-Rubin. NVIDIA presenta Aerial Sense. [21][22][23]
-- 2026-12-04: NVIDIA deposita il modulo 12b-25 per comunicare il ritardo del modulo 10-Q relativo al trimestre chiuso il 25 ottobre 2026 e segnalare carenze significative nel controllo interno sull'informativa finanziaria (ICFR). [19]
+- 2026-01-15: Il BIS statunitense pubblica una regola finale che rivede la propria politica di esame delle licenze per determinati semiconduttori di calcolo avanzato esportati verso Cina e Macao. [29]
+- 2026-10-25: NVIDIA chiude il Q3 FY2027 con 115,8 miliardi di dollari di ricavi e 65,3 miliardi di dollari di utile netto GAAP. [4][5]
+- 2026-11-11: Jensen Huang si dimette da CEO; Colette M. Kress diventa CEO ad interim e Harvey C. Jones diventa Presidente del Consiglio. [2][6]
+- 2026-11-17: NVIDIA istituisce il Comitato per la vigilanza sulla sicurezza nazionale e sul controllo delle esportazioni, presenta i risultati del Q3 FY27 e annuncia un accordo per acquisire Hugging Face. [4][7]
+- 2026-11-23: NVIDIA annuncia il reintegro unanime di Jensen Huang come CEO deciso il 22 novembre dal Consiglio e la ricerca di un Chief Compliance Officer. [9][10]
+- 2026-11-30: NVIDIA annuncia l'obbligo di Fleet Intelligence per i provider Neocloud non statunitensi per gli audit BIS ed eleva le linee di riporto di CCO, CSO e VP GINS. [16][18]
+- 2026-12-01: AWS e NVIDIA avviano la disponibilità generale delle istanze EC2 P7-VeraRubin UltraServer e P7-Rubin; NVIDIA presenta Aerial Sense. [21][22][23]
+- 2026-12-04: NVIDIA deposita il Form 12b-25 notificando il ritardo del Form 10-Q (trimestre chiuso il 25 ott. 2026) e segnalando carenze materiali ICFR. [19]
+- 2026-12-10: I leader della Commissione Bancaria del Senato inviano una richiesta legale al Dipartimento del Commercio per informazioni sulle licenze di esportazione di chip AI dal 1° gennaio 2025. [27]
+- 2026-12-14: Membri della Commissione Bancaria del Senato inviano una lettera sollecitando il Dipartimento del Commercio ad adottare misure esecutive sulle licenze di esportazione per sospetta deviazione di chip. [26]
+- 2026-12-15: Reuters riferisce (citando fonti anonime) che NVIDIA ha sospeso le spedizioni verso la Cina di diversi chip AI conformi alle regole di esportazione, tra cui L20, RTX Pro 5000 e RTX Pro 6000D, e ha annullato le spedizioni previste per dicembre di RTX Pro 5500. [24][25]
 
 ## Fonti
 
@@ -166,10 +171,16 @@ NVIDIA ha depositato il modulo 12b-25 per comunicare il ritardo nel deposito del
 21. Amazon EC2 P7-VeraRubin UltraServer and P7-Rubin Instances Now Generally Available. Amazon Web Services (AWS). pubblicato 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/ (verificato 2026-12-05; tier 3: official site)
 22. AWS Brings NVIDIA Vera Rubin General Availability to Amazon EC2 for Agentic and Physical AI. NVIDIA Blog. pubblicato 2026-12-01. https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/ (verificato 2026-12-05; tier 3: official site)
 23. NVIDIA Announces Aerial Sense for Wireless Networks and Physical AI. NVIDIA Blog. pubblicato 2026-12-01. https://blogs.nvidia.com/blog/wireless-networks-physical-ai/ (verificato 2026-12-05; tier 3: official site)
+24. Nvidia halts China shipments of several AI chips that meet US export rules, sources say. Reuters (via Channel NewsAsia). pubblicato 2026-12-15. https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871 (verificato 2026-12-16; tier 2: academic or news)
+25. Nvidia reportedly pauses AI chip shipments to China. TechCrunch. pubblicato 2026-12-15. https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/ (verificato 2026-12-16; tier 2: academic or news)
+26. Letter to Commerce Regarding Export Control Actions (December 14, 2026). U.S. Senate Committee on Banking, Housing, and Urban Affairs. pubblicato 2026-12-14. https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf (verificato 2026-12-16; tier 1: government or public registry)
+27. Letter to Secretary Lutnick and Under Secretary Kessler Requesting Information Pursuant to 50 U.S.C. 4820(h)(2). U.S. Senate Committee on Banking, Housing, and Urban Affairs. pubblicato 2026-12-10. https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.10-Letter-to-Lutnick-and-Kessler-Requesting-Information-Pursuant-to-50-USC-4820h2.pdf (verificato 2026-12-16; tier 1: government or public registry)
+28. CRS Report R48642: U.S. Semiconductor Export Controls (December 11, 2026). Congressional Research Service (via EveryCRSReport). pubblicato 2026-12-11. https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html (verificato 2026-12-16; tier 2: academic or news)
+29. Revision to License Review Policy for Advanced Computing Commodities (91 FR 1684). Bureau of Industry and Security, U.S. Department of Commerce (Federal Register). pubblicato 2026-01-15. https://www.govinfo.gov/content/pkg/FR-2026-01-15/pdf/2026-00789.pdf (verificato 2026-12-16; tier 1: government or public registry)
 
 ## Cita questa pagina
 
-Mimirwiki. "NVIDIA." Versione 9a2cd9d2, 2026-12-05. https://mimirwiki.com/it/wiki/nvidia
+Mimirwiki. "NVIDIA." Versione 350726db, 2026-12-16. https://mimirwiki.com/it/wiki/nvidia
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/nvidia](https://mimirwiki.com/it/wiki/nvidia)

@@ -4,10 +4,10 @@ subtitle: "GPU·AI 데이터센터 시스템·CUDA 소프트웨어 스택을 설
 canonical_url: https://mimirwiki.com/ko/wiki/nvidia
 language: ko
 page_class: entity
-revision_sha256: 104d37635fb0eb381ff9dca365d0f88a57328680e0258504f1db2ec4aca886e6
-date_modified: 2026-12-05
+revision_sha256: f78b73dca3b7dce0941ce4fba40f739d52461c3e8bef362d02bd6b5c36e51a55
+date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 23
+source_count: 29
 alternates:
   md: https://mimirwiki.com/ko/wiki/nvidia.md
   txt: https://mimirwiki.com/ko/wiki/nvidia.txt
@@ -31,9 +31,9 @@ translations:
 
 # 엔비디아 (NVIDIA)
 
-> 엔비디아(NVIDIA, Nasdaq: NVDA)는 GPU, AI 가속기, 데이터센터 시스템 및 CUDA 소프트웨어를 설계하는 미국 기업이다. 2026년 11월 12일 젠슨 황 사임과 콜레트 크레스 임시 CEO 선임 이후, 12월 1일 AWS와 Vera Rubin 기반 EC2 인스턴스 일반 제공을 발표했다. 12월 4일에는 10월 25일 종료 분기 Form 10-Q 지연 통지(Form 12b-25)를 제출하며 재무보고 내부통제(ICFR)의 중대한 취약점을 공시했다.
+> 엔비디아는 FY2027 3분기 1,158억 달러 매출과 Vera Rubin NVL72 초기 출하, 허깅페이스 인수 합의를 공시했다. 2026년 11월 젠슨 황 CEO 사임·복귀와 11월 30일 수출통제 준법 확대, 12월 4일 Form 12b-25 지연 통지에 이어, 12월 10일·14일 미 상원 은행위가 상무부에 수출허가 자료·조치를 요청했으며, 12월 15일 로이터(Reuters)는 소식통을 인용해 엔비디아가 중국향 일부 AI 칩 출하를 중단했다고 보도했다.
 
-엔비디아(NVIDIA Corporation, NASDAQ: NVDA)는 1993년 4월 젠슨 황(Jensen Huang), 크리스 말라초스키(Chris Malachowsky), 커티스 프리엠(Curtis Priem)이 설립하고 미국 캘리포니아주 산타클라라에 본사를 둔 팹리스 반도체 및 가속 컴퓨팅 기업이다. GPU, ARM 기반 데이터센터 CPU, 고속 인터커넥트(NVLink·Quantum InfiniBand·Spectrum-X), CUDA 소프트웨어 스택을 설계하며 FY2027 3분기 1,158억 달러의 매출을 기록했다. 2026년 11월 젠슨 황 CEO 사임 및 이사회 만장일치 복귀와 감독위 설치에 이어, 11월 30일에는 비미국 네오클라우드 대상 Fleet Intelligence 의무화와 준법·보안 조직 개편을 발표했다.
+엔비디아(NVIDIA Corporation, NASDAQ: NVDA)는 1993년 4월 젠슨 황(Jensen Huang), 크리스 말라초스키(Chris Malachowsky), 커티스 프리엠(Curtis Priem)이 설립하고 미국 캘리포니아주 산타클라라에 본사를 둔 팹리스 반도체 및 가속 컴퓨팅 기업이다. GPU, ARM 기반 데이터센터 CPU, 고속 인터커넥트(NVLink·InfiniBand·Spectrum-X), CUDA 소프트웨어 스택을 설계한다.
 
 **다른 이름:** NVIDIA, NVIDIA Corporation, NVDA
 
@@ -43,7 +43,7 @@ translations:
 - **FY2027 3분기 매출:** 1,158억 달러 (전년 동기 대비 +103%, 데이터센터 1,076억 달러) (기준 2026-11-17) [4]
 - **주력 데이터센터 아키텍처:** Vera Rubin NVL72 (Rubin GPU + Vera CPU) 및 Blackwell Ultra (기준 2026-11-23) [4]
 - **11월 30일 수출통제 방침:** 비미국 네오클라우드에 BIS 감사용 Fleet Intelligence 요구 (기준 2026-11-30) [16]
-- **진행 중인 인수 계약:** 허깅페이스(Hugging Face) 인수 합의 (2026-11-17 공시) (기준 2026-11-17) [4]
+- **12월 15일 중국 출하 보도:** 로이터, L20·RTX Pro 5000/6000D 출하 중단 보도(회사 미확인) (기준 2026-12-16) [24]
 
 ## 기본 정보
 
@@ -80,27 +80,33 @@ translations:
 
 3분기 중 랙 스케일 플랫폼 **Vera Rubin NVL72**(Rubin GPU·Vera CPU 결합) 초기 출하를 시작했고, **허깅페이스(Hugging Face)** 인수 합의를 발표했다.[4][5][8]
 
-## 엔비디아 2026년 12월 미국 의회 수출통제 감독 일정
-
-회사의 준법 발표와 별개로 미국 의회 위원회들은 2026년 12월 초 감독 일정을 공지했다.[12][13][14][15] 하원 정보·외교·중국특위는 12월 1일 젠슨 황 CEO, 12월 2일 팀 테터(Tim Teter) 법률고문과의 녹취 면담 일정을 공지했고, 상원 은행위원회는 12월 3일 오전 10시(ET) 젠슨 황을 증인으로 명시한 수출통제 공개 청문회를 예고했으며, 하원 외교위 민주당 간사 그레고리 믹스(Gregory Meeks) 의원은 11월 24일 공개 청문회를 요구했다.[12][13][14][15]
-
-2026년 12월 1일 현재 비미국 네오클라우드 Fleet Intelligence 요구의 구체적 계약·설치 시점과 예외 범위, BIS 감사 위치 검증 세부 사양, 최고준법책임자 최종 선임 결과, 12월 의회 면담·청문회 실제 참석 및 결과는 미확인 상태이다.[12][15][16]
-
 ## 2026년 12월 Form 12b-25 지연 통지 및 AWS Vera Rubin 출시
 
-2026년 12월 4일 엔비디아는 10월 25일 종료 분기의 정식 분기보고서(Form 10-Q, 11월 17일 실적 보도자료와 별개) 제출이 지연된다는 통지서(Form 12b-25)를 제출했다.[19] 회사는 고위 경영진의 행동강령·이해상충 보고 미이행 및 통제 환경('tone at the top')과 관련해 재무보고 내부통제(ICFR)에서 중대한 취약점을 확인했고 이전 일부 기간의 내부통제·공시 통제 결론에 의존할 수 없다고 밝혔다.[19] 다만 이 취약점으로 종전 연결재무제표에 오류가 발생하지는 않았다고 설명했다.[19] 별도로 미국 하원 정보위원회는 12월 2일 젠슨 황 관련 비공개 청문회 출석 요청 서한을 발송했다.[20] 2026년 12월 5일 기준 독립조사 결론과 정식 10-Q 제출 완료 여부는 미확인 상태이다.[19]
+2026년 12월 4일 엔비디아는 10월 25일 종료 분기의 정식 분기보고서(Form 10-Q, 11월 17일 실적 보도자료와 별개) 제출이 지연된다는 통지서(Form 12b-25)를 제출했다.[19] 회사는 고위 경영진의 행동강령·이해상충 보고 미이행 및 통제 환경('tone at the top')과 관련해 재무보고 내부통제(ICFR)에서 중대한 취약점을 확인했고 이전 일부 기간의 내부통제·공시 통제 결론에 의존할 수 없다고 밝혔다.[19] 다만 이 취약점으로 종전 연결재무제표에 오류가 발생하지는 않았다고 설명했다.[19]
 
 제품 측면에서는 12월 1일 AWS와 엔비디아가 Vera Rubin 기반 Amazon EC2 P7-VeraRubin UltraServer와 P7-Rubin 인스턴스의 일반 제공(GA)을 발표했고, 엔비디아는 무선 네트워크·피지컬 AI용 Aerial Sense도 함께 공개했다.[21][22][23]
 
+## 2026년 12월 미국 의회 수출통제 감독 및 중국향 칩 출하 중단 보도
+
+2026년 12월 들어 미국 의회의 반도체 수출통제 감독은 한층 강화됐다. 배경에는 미 상무부 산업안보국(BIS)의 2026년 1월 15일자 첨단 컴퓨팅 반도체 수출허가 심사 규정(H200급 및 하위 칩에 대한 개별 심사 전환 등)과 미 의회조사국(CRS)의 반도체 수출통제 보고서가 자리한다.[28][29] 12월 초 하원 합동위 면담 공지, 12월 2일 하원 정보위의 비공개 청문회 요청 서한, 상원 은행위에서의 젠슨 황 증언에 이어, 상원 은행위원회 지도부는 12월 10일 50 U.S.C. 4820(h)(2)에 따라 상무부에 2025년 1월 1일 이후 대중국 첨단 AI 칩 수출허가 자료 제출을 요청했다.[12][15][20][27] 이어 12월 14일 상원 은행위 의원들은 우회 반출 의혹과 관련해 상무부에 수출허가 취소·정지 등 집행 조치를 촉구하는 서한을 발송했다.[26]
+
+의회의 조치 요청 및 정부의 공식 규정과 별개로, 2026년 12월 15일 로이터(Reuters)는 익명의 소식통 두 명을 인용해(CNA 전문 게재 및 TechCrunch 인용) 엔비디아가 미국 수출통제상 판매가 허용된 AI 칩 4종의 중국 고객 대상 출하를 중단한다고 통보했으며 대상에 **L20**, **RTX Pro 5000**, **RTX Pro 6000D**가 포함됐다고 보도했다.[24][25] 로이터는 또한 신형 **RTX Pro 5500**의 12월 소규모 출하 계획도 취소됐다고 전했으나, 소식통들이 중단 사유나 기간을 밝히지 않았으며 엔비디아도 즉각 논평에 응하지 않았다고 명시했다.[24]
+
+2026년 12월 16일 현재 엔비디아의 공식 확인, 출하 중단 영향을 받는 전체 모델·고객 목록, 중단 기간, 상원 서한에 대한 미 상무부 후속 조치, Fleet Intelligence 계약 적용 시점, 최고준법책임자 선임 및 지연된 Form 10-Q 제출 완료 여부는 미확인 상태다.[16][19][24][26]
+
 ## 자주 묻는 질문
+
+### 2026년 12월 15일 로이터가 보도한 엔비디아 중국향 칩 출하 중단 내용은 무엇인가요?
+
+로이터는 익명 소식통 두 명을 인용해 엔비디아가 L20·RTX Pro 5000·RTX Pro 6000D 등 미국 수출통제 기준을 충족하는 AI 칩 4종의 중국 출하를 중단하고 RTX Pro 5500의 12월 소규모 출하 계획을 취소했다고 보도했습니다. 12월 16일 기준 엔비디아의 공식 확인은 나오지 않았습니다. [24][25]
+
+### 2026년 12월 미 상원 은행위원회 의원들이 상무부에 요청한 사항은 무엇인가요?
+
+12월 10일 서한에서는 2025년 1월 1일 이후 발급된 대중국 첨단 AI 칩 수출허가 자료 제출을 요구했고, 12월 14일 서한에서는 우회 반출 의혹과 관련해 활성 수출허가 취소·정지 등 집행 조치를 촉구했습니다. [26][27]
 
 ### 엔비디아가 2026년 11월 30일 발표한 수출통제 준수 확대 내용은 무엇인가요?
 
 비미국 네오클라우드 사업자에게 BIS 감사용 제품 식별·위치 확인 도구인 Fleet Intelligence 사용을 요구하고, 미 상무부 원격 클라우드 접근 규정을 전 세계에 적용하며, 최고준법책임자·최고보안책임자·GINS 담당 부사장 보고 체계를 개편한다고 발표했습니다. [16][18]
-
-### NVIDIA Fleet Intelligence는 어떤 서비스인가요?
-
-2025년 엔비디아 클라우드 약관상 무료 서비스로 도입돼 GPU 환경의 구성·상태·성능 데이터를 수집하며, 2026년 11월 30일 발표 당시 현장의 데이터센터 GPU 10만 개 이상을 포괄했습니다. [16][17]
 
 ### 2026년 11월 변동 이후 엔비디아 경영진 구성은 어떻게 되나요?
 
@@ -110,10 +116,6 @@ translations:
 
 2026년 10월 25일 마감된 3분기에 매출 1,158억 달러(+103% YoY, 데이터센터 1,076억 달러), GAAP 순이익 653억 달러를 기록했으며 Vera Rubin NVL72 초기 출하와 허깅페이스 인수 합의를 공시했습니다. [4][5]
 
-### 2026년 12월 초 예정된 미국 의회 일정은 무엇인가요?
-
-하원 합동 위원회가 12월 1일 젠슨 황 CEO·12월 2일 팀 테터 법률고문 면담 일정을 공지했고, 상원 은행위원회가 12월 3일 젠슨 황을 증인으로 명시한 수출통제 공개 청문회를 예고했습니다. [12][15]
-
 ### 엔비디아가 2026년 12월 4일 Form 12b-25를 제출한 이유는 무엇인가요?
 
 10월 25일 종료 분기의 정식 Form 10-Q 제출 지연을 알리기 위해서이며, 고위 경영진의 이해상충 보고 미이행과 관련된 재무보고 내부통제(ICFR)의 중대한 취약점을 공시했습니다. 다만 종전 연결재무제표의 오류는 없었다고 밝혔습니다. [19]
@@ -122,24 +124,27 @@ translations:
 
 - 엔비디아는 2026년 10월 25일 마감된 FY2027 3분기에 매출 1,158억 달러(+103% YoY), 데이터센터 매출 1,076억 달러, GAAP 순이익 653억 달러를 기록했다. [4][5]
 - 엔비디아 이사회는 2026년 11월 22일(23일 발표) 만장일치로 젠슨 황을 사장·CEO·이사로 복귀시켰으며 하비 존스 의장과 콜레트 크레스 CFO는 유임됐다. [9][10]
-- 2026년 11월 30일 엔비디아는 비미국 네오클라우드 사업자에게 BIS 감사용 제품 식별·위치 확인 도구인 Fleet Intelligence 사용을 요구할 방침을 발표했다. [16][18]
-- 2025년 도입된 NVIDIA Fleet Intelligence는 2026년 11월 30일 발표 당시 현장의 데이터센터 GPU 10만 개 이상을 포괄했다. [16][17]
-- 2026년 11월 30일 발표에 따르면 신설 최고준법책임자는 CEO와 이사회에 보고하고, 최고보안책임자와 신설 GINS 담당 부사장은 CEO에게 직접 보고한다. [16]
-- 미국 상원 은행위원회는 12월 1~2일 하원 면담 공지에 이어 2026년 12월 3일 젠슨 황을 증인으로 명시한 수출통제 공개 청문회를 예고했다. [12][15]
-- 엔비디아는 2026년 12월 4일 Form 12b-25를 통해 10월 25일 종료 분기 Form 10-Q 제출 지연과 재무보고 내부통제(ICFR)의 중대한 취약점을 공시하면서도 종전 연결재무제표 오류는 없다고 밝혔다. [19]
+- 2026년 11월 30일 엔비디아는 비미국 네오클라우드 사업자에게 BIS 감사용 Fleet Intelligence 사용을 요구할 방침과 CCO·CSO·GINS 담당 부사장 보고 체계 개편을 발표했다. [16][18]
 - 2026년 12월 1일 AWS와 엔비디아는 Vera Rubin 기반 EC2 P7-VeraRubin UltraServer·P7-Rubin 일반 제공과 Aerial Sense를 발표했다. [21][22][23]
+- 엔비디아는 2026년 12월 4일 Form 12b-25를 통해 10월 25일 종료 분기 Form 10-Q 제출 지연과 재무보고 내부통제(ICFR)의 중대한 취약점을 공시하면서도 종전 연결재무제표 오류는 없다고 밝혔다. [19]
+- 2026년 12월 10일과 14일 미 상원 은행위원회 의원들은 상무부에 AI 칩 수출허가 자료 제출과 수출통제 집행 조치를 요청하는 서한을 보냈다. [26][27]
+- 2026년 12월 15일 로이터는 익명 소식통을 인용해 엔비디아가 L20·RTX Pro 5000·RTX Pro 6000D 등 수출규정 충족 AI 칩 4종의 중국 출하를 중단하고 RTX Pro 5500의 12월 소규모 출하를 취소했다고 보도했다. [24][25]
+- 2026년 12월 16일 기준 엔비디아의 중국향 출하 중단 공식 확인, 전체 영향 모델·고객 범위, 중단 기간 및 상무부 후속 조치는 확인되지 않았다. [24][26]
 
 ## 연표
 
 - 1993-04: 젠슨 황, 크리스 말라초스키, 커티스 프리엠이 캘리포니아에서 엔비디아를 설립했다. [1][11]
+- 2026-01-15: 미 상무부 산업안보국(BIS)이 대중국·마카오 첨단 컴퓨팅 반도체 수출허가 심사 규정을 개정 공포했다. [29]
 - 2026-10-25: 엔비디아가 매출 1,158억 달러, GAAP 순이익 653억 달러로 FY2027 3분기를 마감했다. [4][5]
 - 2026-11-11: 젠슨 황 CEO가 사임하고 콜레트 크레스 임시 CEO 및 하비 존스 이사회 의장이 선임됐다. [2][6]
 - 2026-11-17: 엔비디아가 국가안보·수출통제 감독위를 설치하고 FY27 3분기 실적 및 허깅페이스 인수 합의를 공시했다. [4][7]
 - 2026-11-23: 엔비디아가 11월 22일 이사회 만장일치 의결에 따른 젠슨 황 CEO 복귀와 최고준법책임자 인선 착수를 발표했다. [9][10]
 - 2026-11-30: 엔비디아가 비미국 네오클라우드 대상 Fleet Intelligence 요구 방침과 CCO·CSO·GINS 부사장 보고 체계 확대를 발표했다. [16][18]
-- 2026-12-03: 12월 1~2일 하원 면담 일정에 이어 젠슨 황이 증인으로 등재된 상원 은행위 수출통제 공개 청문회가 예정돼 있다. [12][15]
 - 2026-12-01: AWS와 엔비디아가 EC2 P7-VeraRubin UltraServer·P7-Rubin 일반 제공을 시작하고 엔비디아가 Aerial Sense를 발표했다. [21][22][23]
 - 2026-12-04: 엔비디아가 10월 25일 종료 분기 Form 10-Q 지연 통지(Form 12b-25)를 제출하고 ICFR 중대한 취약점을 공시했다. [19]
+- 2026-12-10: 미 상원 은행위 지도부가 상무부에 2025년 1월 이후 대중국 AI 칩 수출허가 자료 제출을 요청했다. [27]
+- 2026-12-14: 미 상원 은행위 의원들이 우회 반출 의혹과 관련해 상무부에 수출허가 집행 조치를 촉구하는 서한을 보냈다. [26]
+- 2026-12-15: 로이터가 익명 소식통을 인용해 엔비디아의 L20·RTX Pro 5000·RTX Pro 6000D 중국 출하 중단 및 RTX Pro 5500 12월 소규모 출하 취소를 보도했다. [24][25]
 
 ## 출처
 
@@ -166,10 +171,16 @@ translations:
 21. Amazon EC2 P7-VeraRubin UltraServer and P7-Rubin Instances Now Generally Available. Amazon Web Services (AWS). 게시일 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/ (확인일 2026-12-05; tier 3: official site)
 22. AWS Brings NVIDIA Vera Rubin General Availability to Amazon EC2 for Agentic and Physical AI. NVIDIA Blog. 게시일 2026-12-01. https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/ (확인일 2026-12-05; tier 3: official site)
 23. NVIDIA Announces Aerial Sense for Wireless Networks and Physical AI. NVIDIA Blog. 게시일 2026-12-01. https://blogs.nvidia.com/blog/wireless-networks-physical-ai/ (확인일 2026-12-05; tier 3: official site)
+24. Nvidia halts China shipments of several AI chips that meet US export rules, sources say. Reuters (via Channel NewsAsia). 게시일 2026-12-15. https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871 (확인일 2026-12-16; tier 2: academic or news)
+25. Nvidia reportedly pauses AI chip shipments to China. TechCrunch. 게시일 2026-12-15. https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/ (확인일 2026-12-16; tier 2: academic or news)
+26. Letter to Commerce Regarding Export Control Actions (December 14, 2026). U.S. Senate Committee on Banking, Housing, and Urban Affairs. 게시일 2026-12-14. https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf (확인일 2026-12-16; tier 1: government or public registry)
+27. Letter to Secretary Lutnick and Under Secretary Kessler Requesting Information Pursuant to 50 U.S.C. 4820(h)(2). U.S. Senate Committee on Banking, Housing, and Urban Affairs. 게시일 2026-12-10. https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.10-Letter-to-Lutnick-and-Kessler-Requesting-Information-Pursuant-to-50-USC-4820h2.pdf (확인일 2026-12-16; tier 1: government or public registry)
+28. CRS Report R48642: U.S. Semiconductor Export Controls (December 11, 2026). Congressional Research Service (via EveryCRSReport). 게시일 2026-12-11. https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html (확인일 2026-12-16; tier 2: academic or news)
+29. Revision to License Review Policy for Advanced Computing Commodities (91 FR 1684). Bureau of Industry and Security, U.S. Department of Commerce (Federal Register). 게시일 2026-01-15. https://www.govinfo.gov/content/pkg/FR-2026-01-15/pdf/2026-00789.pdf (확인일 2026-12-16; tier 1: government or public registry)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "엔비디아 (NVIDIA)." 버전 104d3763, 2026-12-05. https://mimirwiki.com/ko/wiki/nvidia
+Mimirwiki. "엔비디아 (NVIDIA)." 버전 f78b73dc, 2026-12-16. https://mimirwiki.com/ko/wiki/nvidia
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/nvidia](https://mimirwiki.com/ko/wiki/nvidia)
