@@ -1,13 +1,13 @@
 ---
-title: "マイクロン・テクノロジー (Micron Technology)"
-subtitle: "DRAM、HBM、NANDフラッシュを生産する米国のメモリ・ストレージ半導体メーカー"
+title: "マイクロン・テクノロジー"
+subtitle: "DRAM、HBM、NANDフラッシュを製造する米国のメモリおよびストレージ半導体メーカー"
 canonical_url: https://mimirwiki.com/ja/wiki/micron-technology
 language: ja
 page_class: entity
-revision_sha256: 45d521ea670c943ecf33e8c64421422885a89ea7739f1de9dd65eb85759cb563
-date_modified: 2026-12-14
+revision_sha256: cec79ec3acb3afe95b2be4908f9192ba7039be879061ef3ad5c08506118e0cc8
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 6
 alternates:
   md: https://mimirwiki.com/ja/wiki/micron-technology.md
   txt: https://mimirwiki.com/ja/wiki/micron-technology.txt
@@ -29,97 +29,91 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ja/wiki/micron-technology](https://mimirwiki.com/ja/wiki/micron-technology)
 
-# マイクロン・テクノロジー (Micron Technology)
+# マイクロン・テクノロジー
 
-> マイクロン・テクノロジーは、2026年9月30日に開示した2026年度第4四半期のGAAP売上高542億3,000万ドル(過去最高)および2026年度通期売上高1,331億9,000万ドルに続き、2026年12月17日(木)の米国市場取引終了後に2027年度第1四半期決算を発表する予定です。また、2026年12月10日には、車載グレードLPDDR6メモリの認定サンプルを業界で初めて出荷したことを発表しました。
+> 2026年12月16日、マイクロンとアップルは、バージニア州マナッサスにあるマイクロン工場に関連する約85億ドルの直接的資金拠出、およびアップル独自の5Gセルラーモデム向けに共同開発された1-alpha LPDDR5Xメモリソリューションを含む、米国製メモリに関する大規模なパートナーシップの拡大を発表した。生産開始は2028年の予定である。これとは別に、マイクロンはFY2026のForm 10-K開示に続き、2027年第1四半期の決算発表を米国市場閉場後の2026年12月17日に予定した。この決算発表日は、2027年第1四半期の最終的な実績数値とは異なる。
 
-マイクロン・テクノロジー(Micron Technology, Inc.、NASDAQ: MU)は、データセンター、自動車、モバイル、PC市場向けにDRAM、高帯域幅メモリ(HBM)、LPDDR、NANDフラッシュなどのメモリおよびストレージ技術を設計・製造する米国の半導体メーカーです。
+マイクロン・テクノロジー (Micron Technology, Inc.、NASDAQ: MU) は、データセンター、モバイル機器、車載システム、パーソナルコンピュータ向けに、DRAM、低消費電力DRAM (LPDDR)、広帯域幅メモリ (HBM)、NAND型フラッシュストレージを設計・製造する米国の半導体メーカーである。
 
 **別名:** Micron Technology, Inc., マイクロン (NASDAQ: MU)
 
 ## 主要な事実
 
-- **ティッカー:** NASDAQ: MU [5]
-- **主力製品:** DRAM、HBM、LPDDR、NANDフラッシュ [3]
-- **FY2026第4四半期売上高:** 542億3,000万ドル (FY2026通期: 1,331億9,000万ドル) [2]
-- **FY2027第1四半期決算発表日:** 2026年12月17日 (米国市場取引終了後) [5]
-- **2026年12月10日の発表:** 業界初の車載グレードLPDDR6サンプル出荷 [6]
+- **Ticker:** NASDAQ: MU [6]
+- **Core Products:** DRAM, LPDDR, HBM, NAND flash [4]
+- **Apple Partnership (Dec 16):** Approx. $8.5B commitment for U.S.-made memory in Manassas, VA [1]
+- **Virginia Expansion:** Over $1B new investment ($3.5B+ total), production expected 2028+ [1]
+- **Q1 FY2027 Earnings Schedule:** Scheduled for December 17, 2026 [6]
 
 ## ファクトシート
 
-- **企業名:** Micron Technology, Inc. [1]
-- **証券コード:** NASDAQ: MU [5]
-- **業種:** メモリ・ストレージ半導体 [3]
-- **FY2026通期売上高:** 1,331億9,000万ドル (Form 8-K) [2]
-- **FY2026第4四半期売上高:** 542億3,000万ドル (GAAP) [2]
-- **次回決算発表:** 2027年度第1四半期 (2026年12月17日) [5]
+- **企業名:** マイクロン・テクノロジー (Micron Technology, Inc.) [4]
+- **証券コード:** NASDAQ: MU [6]
+- **業界:** メモリおよびストレージ半導体 [4]
+- **アップルとの合意金額:** 約85億ドル (2026年12月16日発表) [1]
+- **合意に含まれる米国拠点:** バージニア州マナッサス (1-alpha LPDDR5X) [1]
+- **2027年第1四半期レポート日:** 2026年12月17日 (予定) [6]
 
-## 事業領域とメモリ需給の背景
+## 事業範囲と財務報告書
 
-マイクロン・テクノロジー(Micron Technology, Inc.)は、AIデータセンター、車載エレクトロニクス、スマートフォン、パソコン向けにDRAM、低消費電力DRAM(LPDDR)、高帯域幅メモリ(HBM)、NANDフラッシュストレージ製品を設計・製造しています。[1][3][4]
+マイクロン・テクノロジーは、人工知能 (AI) サーバー、モバイル機器、車載用電子機器、パーソナルコンピュータ向けに、DRAM、広帯域幅メモリ (HBM)、低消費電力DRAM (LPDDR)、NANDフラッシュ製品を製造する米国拠点の半導体企業である[4][5]。同社の2026年度Form 10-Kおよび四半期決算のトランスクリプトには、2026年度におけるメモリ製造のフットプリント、設備投資計画、財務実績が記録されている[4][5]。
 
-2026年12月には、世界的なDRAM供給逼迫とAIサーバー向けメモリ需要の拡大により、マイクロンの決算および供給見通しに大きな注目が集まっており、PCやスマートフォン購入者に対するRAM価格上昇圧力の継続を警告する業界予測も報じられています。[5][7][8]
+## 2026年12月のアップルとの85億ドルのパートナーシップ
 
-## 報告済みFY2026実績と12月17日FY2027第1四半期発表予定の区別
+2026年12月16日、アップルとマイクロンは、アップルのアメリカ製造業プログラム (AMP) に基づく米国製メモリを中心としたパートナーシップの拡大を発表した[1][3]。この合意には、バージニア州マナッサスにあるマイクロン工場からのメモリ製品購入をカバーする約85億ドルの直接的資金拠出と、アップル独自の5Gセルラーモデムに統合されるメモリソリューションの共同開発が含まれている[1][3]。マイクロンの1-alphaプロセスノードを基盤とするこのモデム用メモリは、米国におけるLPDDR5Xの初の生産となり、生産は2028年に開始され2030年以降も継続される予定である[1]。マイクロンは、マナッサスの生産能力を拡大するために10億ドル以上を投資し、数年間でバージニア州への総投資額を35億ドル超に引き上げ、3,100件を超える直接的な製造および地域の雇⽤を支援すると表明した[1]。
 
-四半期決算の発表を控えたマイクロンを評価する際、アナリストは監査済みの過去期間の開示実績と、経営陣のガイダンスおよび今後の実績値とを区別しています。[2][5] 2026年9月30日提出のForm 8-K決算発表(および11月24日提出の年次報告書)において、マイクロンは2026年度第4四半期のGAAP売上高が542億2,900万ドル(542億3,000万ドル)、GAAP売上総利益率が86.8%、GAAP希薄化後EPSが32.87ドルであり、2026年度通期のGAAP売上高が1,331億8,800万ドル(1,331億9,000万ドル)に達したと報告しました。[1][2]
+## アップルとの合意と12月17日の決算スケジュールの違い
 
-マイクロンの2027年度第1四半期決算は、2026年12月17日(木)の米国市場取引終了後に発表される予定であり(電話会議は米国山岳部時間午後2時30分 / 東部時間午後4時30分)、経営陣の従来ガイダンスは売上高615億ドル(±15億ドル)を中心としています。[5][7]
+複数年にわたるアップルとの製造パートナーシップとは別に、マイクロンは2026年11月19日に、2027年第1四半期決算を2026年12月17日木曜日に発表すると発表した。この日付はキップリンガー (Kiplinger) などの米国の決算カレンダーでも取り上げられている[2][6]。12月16日のアップルとの供給合意は2028年の生産をターゲットとした長期的な国内製造および製品開発のパートナーシップであるのに対し、12月17日の決算イベントはマイクロンの完了した2027年第1四半期の実績を対象としている[1][6]。
 
-## 2026年12月の車載グレードLPDDR6出荷
+## 未確認の供給数量と決算への影響
 
-決算日程とは別に、マイクロンは2026年12月10日、1ガンマ(1-gamma)DRAMプロセスで製造した車載グレードLPDDR6メモリの認定サンプルをメモリサプライヤーとして初めて出荷したと発表しました。[4][6] 業界報道によると、この車載向けLPDDR6ソリューションは先進運転支援システム(ADAS)、ロボタクシー、AI対応車載コンピューティングを対象としており、同等のLPDDR5X構成と比べて大幅に高い帯域幅を実現しています。[6]
-
-## 未確定のFY2027第1四半期実績および今後のガイダンス
-
-2026年12月14日現在、マイクロンの2027年度第1四半期の実際の売上高、利益率、1株当たり利益(EPS)、および更新された今後のガイダンスはまだ報告されておらず、2026年12月17日の公式提出および発表をもって確定します。[5][7]
+2026年12月17日時点において、アップルとのパートナーシップに基づく実際の出荷数量、2028年の生産開始後の正確な年間売上高計上スケジュール、および将来の四半期決算への最終的な影響は未確認のままである[1][3]。同様に、マイクロンの2027年第1四半期の最終的な実績数値は、公式に開示されるまでは12月17日の事前発表スケジュールとは異なる[2][6]。
 
 ## よくある質問
 
-### マイクロン・テクノロジーの2027年度第1四半期決算はいつ発表されますか？
+### 2026年12月のマイクロンとアップルのパートナーシップには何が含まれますか？
 
-マイクロンは2026年12月17日(木)の米国市場取引終了後に2027年度第1四半期決算を発表する予定で、電話会議は米国東部時間午後4時30分(山岳部時間午後2時30分)に実施されます。 [5][7]
+2026年12月16日に発表されたこのパートナーシップには、バージニア州マナッサスにあるマイクロンの工場からのメモリ購入に関する約85億ドルの直接的資金拠出と、アップルの独自5Gセルラーモデム向け1-alpha LPDDR5Xメモリの共同開発が含まれている。 [1][3]
 
-### 報告済みのFY2026第4四半期数値とFY2027第1四半期見通しはどう異なりますか？
+### アップルとマイクロンとの合意に基づく米国での生産はいつ開始される予定ですか？
 
-2026年9月30日提出のFY2026第4四半期実績はGAAP売上高542億3,000万ドルを示す確定値であるのに対し、FY2027第1四半期の数値(経営陣の従来ガイダンスは615億ドル±15億ドル)は2026年12月17日まで未確定です。 [2][5]
+バージニア州マナッサスにあるマイクロン工場での1-alpha LPDDR5Xメモリソリューションの生産は、2028年に開始され、2030年以降も継続される予定である。 [1]
 
-### 2026年12月10日にマイクロンは何を発表しましたか？
+### マイクロンはバージニア州マナッサスの施設にいくら投資していますか？
 
-ADAS、ロボタクシー、AI対応車載コンピューティング向けの車載グレードLPDDR6メモリの認定サンプルを業界で初めて出荷したことを発表しました。 [4][6]
+マイクロンはマナッサスの生産能力を拡大するために10億ドル以上を投資する計画であり、数年間でバージニア州への総投資額は35億ドルを超えることになる。 [1]
 
-### マイクロンのFY2026通期のGAAP売上高と純利益はいくらでしたか？
+### アップルとの合意は、2026年12月17日のマイクロンの決算発表日とどのように異なりますか？
 
-2026年9月30日提出のForm 8-Kによると、FY2026通期のGAAP売上高は1,331億8,800万ドル(1,331億9,000万ドル)、GAAP純利益は849億6,900万ドルでした。 [2]
+アップルとのパートナーシップは2028年の生産をターゲットとした複数年の製造および開発契約である一方、2026年12月17日はマイクロンの2027年第1四半期決算の発表予定日である。 [1][2][6]
 
 ## 引用できる文
 
-- マイクロン・テクノロジーの2026年9月30日付Form 8-Kでは、2026年度第4四半期のGAAP売上高が542億3,000万ドル、2026年度通期のGAAP売上高が1,331億9,000万ドルと報告されました。 [1][2]
-- マイクロン・テクノロジーは、経営陣の従来売上高ガイダンスである615億ドル(±15億ドル)に続き、2026年12月17日の米国市場取引終了後に2027年度第1四半期決算を発表する予定です。 [5][7]
-- 2026年12月10日、マイクロンは車載グレードLPDDR6メモリの認定サンプルを出荷した最初のメモリサプライヤーになったと発表しました。 [4][6]
-- 2026年12月の業界報道は、マイクロンの見通しをDRAM供給の逼迫およびAIデータセンター向けメモリ需要の持続と関連付けています。 [5][8]
+- 2026年12月16日、アップルとマイクロンは、バージニア州マナッサスにあるマイクロン工場に関連する約85億ドルの直接的資金拠出を伴う、米国製メモリに関するパートナーシップの拡大を発表した。 [1][3]
+- このパートナーシップには、アップルの独自5Gセルラーモデム向け1-alpha LPDDR5Xメモリソリューションの共同開発が含まれており、生産は2028年に開始され2030年以降も継続される予定である。 [1]
+- マイクロンは、マナッサスの生産能力を拡大するために10億ドル以上を投資し、バージニア州への総投資額を35億ドル超に引き上げ、3,100件を超える直接的な製造および地域の雇用を支援すると表明した。 [1]
+- マイクロンは、複数年にわたるアップルの製造に関する発表とは別に、2027年第1四半期決算の発表を2026年12月17日に予定した。 [2][6]
 
 ## 年表
 
-- 2026-09-30: マイクロンがFY2026第4四半期の過去最高GAAP売上高542億3,000万ドルおよびFY2026通期売上高1,331億9,000万ドルを報告するForm 8-Kを提出。 [2]
-- 2026-11-24: マイクロンがFY2026年次報告書(ARS / 10-K写し)を米国SECに提出。 [1]
-- 2026-12-10: マイクロンが車載グレードLPDDR6メモリサンプルの初出荷を発表。 [4][6]
-- 2026-12-17: 米国市場取引終了後にマイクロン・テクノロジーの2027年度第1四半期決算が発表される予定日。 [5][7]
+- 2026-11-19: マイクロンが2027年第1四半期決算を2026年12月17日に発表すると発表。 [6]
+- 2026-12-16: アップルとマイクロンが、バージニア州マナッサスとアップルの5Gモデム向け1-alpha LPDDR5Xを中心とした、約85億ドルの米国メモリパートナーシップを発表。 [1][3]
+- 2026-12-17: マイクロン・テクノロジーの2027年第1四半期決算レポートの発表予定日。 [2][6]
+- 2028: アップルとのパートナーシップの下、バージニア州マナッサスにおける1-alpha LPDDR5Xメモリの国内生産の開始予定時期。 [1]
 
 ## 出典
 
-1. Micron Technology FY2026 Annual Report (Form 10-K Copy). U.S. Securities and Exchange Commission (EDGAR). 公開 2026-11-24. https://www.sec.gov/Archives/edgar/data/723125/000072312526000037/a202610karscopy.pdf (閲覧 2026-12-14; tier 1: government or public registry)
-2. Micron Technology Form 8-K: Fiscal Fourth Quarter and Full Year 2026 Results. Micron Technology, Inc.. 公開 2026-09-30. https://d18rn0p25nwr6d.cloudfront.net/CIK-0000723125/c30c4f37-f3f8-45a7-8d4b-19343f2a2381.pdf (閲覧 2026-12-14; tier 3: official site)
-3. About Micron Technology. Micron Technology, Inc.. https://www.micron.com/about/company (閲覧 2026-12-14; tier 3: official site)
-4. Micron Newsroom and Press Releases. Micron Technology, Inc.. https://www.micron.com/about/press/news (閲覧 2026-12-14; tier 3: official site)
-5. Micron Q1 FY2027 Earnings Preview: AI Memory Demand and Profit Margins. BYDFi Market Intelligence. 公開 2026-12-14. https://www.bydfi.com/market-intelligence/article/micron-earnings-preview-ai-memory-demand-profit-margins-december-2026-1-2584 (閲覧 2026-12-14; tier 2: academic or news)
-6. Micron First to Ship Automotive-Grade LPDDR6. TrendForce. 公開 2026-12-11. https://www.trendforce.com/news/2026/12/11/news-micron-first-to-ship-automotive-grade-lpddr6-mediatek-eyes-dimensity-ax-opportunities/ (閲覧 2026-12-14; tier 2: academic or news)
-7. Earnings Calendar for the Week of December 14, 2026. Kiplinger. 公開 2026-12-14. https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks (閲覧 2026-12-14; tier 2: academic or news)
-8. IDC Report Predicts Continued RAM Price Pressures. TechRadar Pro. 公開 2026-12-08. https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around (閲覧 2026-12-14; tier 2: academic or news)
+1. Micron and Apple expand partnership with American-made memory. Apple Newsroom. 公開 2026-12-16. https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ (閲覧 2026-12-17; tier 3: official site)
+2. Earnings Calendar and Analysis for This Week (December 14-18). Kiplinger. 公開 2026-12-16. https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks (閲覧 2026-12-17; tier 2: academic or news)
+3. Micron, Apple strike $8.5 billion deal for U.S.-made memory chips. Korea JoongAng Daily. 公開 2026-12-17. https://www.koreajoongangdaily.com/business/micron-apple-seal-85-billion-deal-for-usmade-iphone-memory-chips/13029074 (閲覧 2026-12-17; tier 2: academic or news)
+4. Micron Technology FY2026 Annual Report (Form 10-K As Filed). Micron Technology, Inc.. https://s2.q4cdn.com/470004039/files/doc_financials/2026/_10-K-2026-As-Filed.pdf (閲覧 2026-12-17; tier 3: official site)
+5. Micron Technology Q3 FY2026 Earnings Prepared Remarks. Micron Technology, Inc.. https://micron.gcs-web.com/static-files/631b1a32-5537-46ae-8f40-82e42fc79dfe (閲覧 2026-12-17; tier 3: official site)
+6. Micron Technology to Report Fiscal First Quarter Results on December 17, 2026. Micron Technology, Inc.. 公開 2026-11-19. https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7 (閲覧 2026-12-17; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "マイクロン・テクノロジー (Micron Technology)." 版 45d521ea, 2026-12-14. https://mimirwiki.com/ja/wiki/micron-technology
+Mimirwiki. "マイクロン・テクノロジー." 版 cec79ec3, 2026-12-17. https://mimirwiki.com/ja/wiki/micron-technology
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/micron-technology](https://mimirwiki.com/ja/wiki/micron-technology)

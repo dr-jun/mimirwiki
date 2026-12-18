@@ -4,7 +4,7 @@ subtitle: "Proposed European Union Rapid Enforcement Action and Deterrence Instr
 canonical_url: https://mimirwiki.com/wiki/readyeu
 language: en
 page_class: entity
-revision_sha256: 12832fa3d3a41407dcf9397d220d6c8c0f892116403c8aa77c0c1197351cb74d
+revision_sha256: 7d4415a68306fb5565576924b6465a4a410c4c881a74dd342a1d656e045f3f77
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/readyeu.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/readyeu
+  ja: https://mimirwiki.com/ja/wiki/readyeu
+  zh: https://mimirwiki.com/zh/wiki/readyeu
+  es: https://mimirwiki.com/es/wiki/readyeu
+  de: https://mimirwiki.com/de/wiki/readyeu
+  fr: https://mimirwiki.com/fr/wiki/readyeu
+  pt: https://mimirwiki.com/pt/wiki/readyeu
+  ru: https://mimirwiki.com/ru/wiki/readyeu
+  it: https://mimirwiki.com/it/wiki/readyeu
+  hi: https://mimirwiki.com/hi/wiki/readyeu
+  ar: https://mimirwiki.com/ar/wiki/readyeu
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/readyeu](https://mimirwiki.com/wiki/readyeu)
@@ -112,7 +122,7 @@ No. As of December 12, 2026, ReadyEU is a legislative proposal transmitted to th
 
 ## Cite this page
 
-Mimirwiki. "ReadyEU." Version 12832fa3, 2026-12-12. https://mimirwiki.com/wiki/readyeu
+Mimirwiki. "ReadyEU." Version 7d4415a6, 2026-12-12. https://mimirwiki.com/wiki/readyeu
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/readyeu](https://mimirwiki.com/wiki/readyeu)

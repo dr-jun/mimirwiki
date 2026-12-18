@@ -1,13 +1,13 @@
 ---
 title: "大气河"
-subtitle: "在热带以外输送集中水汽的狭长大气通道"
+subtitle: "输送热带以外浓厚水汽的狭长大气走廊"
 canonical_url: https://mimirwiki.com/zh/wiki/atmospheric-river
 language: zh
 page_class: concept
-revision_sha256: ebfcfff29aee67e44d531f56431cae0f1c5d5d1629433d78f75e185c4b21aaaf
-date_modified: 2026-12-03
+revision_sha256: e751fe1ca71a7eb156a7ba3e7e89ccee1176e0e3527f31cdb63daad5061c53f8
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/zh/wiki/atmospheric-river.md
   txt: https://mimirwiki.com/zh/wiki/atmospheric-river.txt
@@ -31,100 +31,89 @@ translations:
 
 # 大气河
 
-> 大气河（AR）是将集中水汽从热带输送至较高纬度的狭长大气通道。其平均水汽输送量折算成液态水后，相当于密西西比河的平均流量，强大气河可达其15倍。登陆后可带来补充水资源的雨雪，也可能引发严重洪水。
+> 根据美国国家海洋和大气管理局（NOAA）的数据，平均一条大气河输送的水汽大致相当于密西西比河河口的平均流量，而异常强劲的系统输送量可高达该数值的15倍，并根据AR 1至AR 5的强度与持续时间标尺进行分级。2026年12月16日，加州大学圣迭戈分校西部天气和极端水文中心（CW3E）发布了一份预测展望，预计在2026年12月17日至12月20日期间，将有一场多日持续的大气河为华盛顿州和俄勒冈州带来水汽输送、降雨和降雪；实际观测到的降雨量和当地洪水影响仍与预测展望有所区别。
 
-大气河（AR）是大气中相对狭长的区域，承担热带以外的大部分水汽输送。美国国家海洋和大气管理局（NOAA）指出，普通大气河输送的水汽折算成液态水后，流量大致相当于密西西比河河口的平均流量，特别强的大气河可达其15倍。大气河登陆时，尤其在遇到山地或与移动缓慢的低压系统叠加时，可带来强降雨或强降雪，补充水资源，也可能引发突发洪水和泥石流。2026年12月初，一条大气河与强低压风暴共同作用，致使南加州部分地区的单日降雨量创下纪录。洛杉矶县和文图拉县因此于2026年12月2日进入紧急状态。
+大气河（Atmospheric River，简称AR）是低层大气中一个相对狭长的区域，负责输送热带以外绝大多数水平运动的水汽，在登陆时通常会产生强降雨或降雪。
 
-**别名:** AR, 菠萝快车（Pineapple Express）
+**别名:** AR, 菠萝快车 (Pineapple Express)
 
 ## 关键事实
 
-- **平均水汽输送量:** 折算后与密西西比河河口的平均流量相当 [1]
-- **强大气河的水汽输送量:** 折算后最高可达密西西比河平均流量的15倍 [1]
-- **分级标准:** Ralph等人（2019年）提出的大气河等级量表（AR 1至AR 5） [4]
-- **美国沿海大气河观测网:** 7座长期运行的沿海观测站（NOAA物理科学实验室） [3]
-- **2026年12月最高降雨量:** 加利福尼亚州千橡市，10.37英寸 (截至 2026-12-03) [7]
+- **平均水汽输送量:** 相当于密西西比河河口的平均流量（NOAA） [5]
+- **强盛大气河输送量:** 最高可达密西西比河平均流量的15倍 [5]
+- **分级标尺:** AR 1 至 AR 5 强度与持续时间标尺（USGS / CW3E） [6]
+- **2026年12月16日 CW3E 展望:** 针对华盛顿州和俄勒冈州的多日大气河预报（2026年12月17日至20日） [1]
+- **监测机构:** NOAA、美国地质调查局（USGS）、加州大学圣迭戈分校 CW3E [1]
 
 ## 事实摘要
 
-- **所属领域:** 大气科学与气象学 [1]
-- **缩写:** AR [3]
-- **主要机制:** 低层大气中集中水汽的水平输送 [1]
-- **典型区域亚型:** 菠萝快车（Pineapple Express），将夏威夷附近的热带水汽输送至美国西海岸 [1]
-- **监测系统:** NOAA的GOES和JPSS卫星及大气河观测站（ARO） [2]
-- **近期重大事件:** 2026年12月初南加州风暴（2026年12月2日宣布进入紧急状态） (截至 2026-12-03) [5]
+- **学科领域:** 大气科学与气象学 [5]
+- **简称:** AR [5]
+- **主要机制:** 低层水平水汽的集中输送 [5]
+- **强度标尺:** AR 1（较弱/有益）至 AR 5（极端/具灾害性） [6]
+- **最新 CW3E 展望:** 2026年12月16日（太平洋西北地区大气河预报，2026年12月17日至20日） [1]
+- **预报范围:** 华盛顿州、俄勒冈州及不列颠哥伦比亚省的水汽走廊 [1]
 
-## 大气河的定义与物理机制
+## 定义与物理机制
 
-大气河（AR）是温带风暴中水汽集中、风力强劲的狭长带状区域，承担热带以外的大部分水平水汽输送。[1][3] 为了将水汽输送通量与河流的液态水流量进行比较，NOAA科学家用大气河单位时间内输送的水汽质量除以液态水的密度。结果表明，普通大气河的等效流量与密西西比河河口的平均流量相当，特别强的事件可达该流量的15倍。[1]
+大气河（AR）是低层大气中的一个长而窄的区域，将集中的水汽从热带输送至更高纬度地区[5]。NOAA解释称，平均一条大气河输送的水汽相当于密西西比河河口平均液态水流量，而异常强烈的事件输送的水汽量可达该体积的15倍[5]。当这些水汽羽流遇到沿海山脉时，地形抬升会使空气冷却并释放降雨或降雪，根据风暴的持续时间、强度和地形的不同，这些降水既可以补充水库，也可能引发洪水[5][6]。
 
-大气河登陆并沿沿海山脉抬升时，水汽随空气冷却而凝结，形成雨雪。[1][3] 多数大气河较弱，带来的降水和积雪有助于补充水资源。若大气河水汽含量高、风力强、零度层高度偏高，并在易受灾流域或山地上空缓慢移动，则可能造成极端降雨、突发洪水和泥石流。[1][4] 美国西海岸的典型例子是**菠萝快车（Pineapple Express）**，这类强大气河将夏威夷附近的热带水汽输送到北美西部。[1]
+## 大气河等级与业务展望
 
-## 大气河观测网络与强度分级
+为了传达有益的水资源供应和洪水灾害信息，加州大学圣迭戈分校西部天气和极端水文中心（CW3E）与美国地质调查局（USGS）的科学家推出了五级大气河标尺（AR 1 至 AR 5），该标尺将峰值积分水汽输送量（IVT）与事件持续时间结合起来[4][6]。CW3E发布业务化的大气河标尺预报和多日展望（包括2026年12月11日、12月14日和12月16日的更新），以帮助水资源管理者和预报员将例行降雨系统与长期、具灾害性的事件区分开来[1][2][3][4]。
 
-NOAA利用环境观测卫星追踪海洋上空的大气河。搭载于地球静止轨道卫星（GOES）和极轨卫星（JPSS）上的水汽传感器可在大气河登陆前探测到水汽带。[2][3] 由于卫星观测难以完整刻画大气河登陆时的结构以及沿海地形上的降水过程，NOAA物理科学实验室（PSL）建立了**大气河观测站（ARO）**。[3] 在NOAA水文气象试验平台的基础上，加利福尼亚州水资源部和美国能源部出资，在美国西海岸建设了由7座长期观测站组成的沿海网络。[3]
+## 2026年12月16日太平洋西北地区多日预报
 
-气象人员和水资源管理人员采用**Ralph等人（2019年）提出的大气河等级量表**，依据强度和持续时间对大气河分级。该量表将较弱且以有利影响为主的AR 1和AR 2事件与更强、危害更大的事件区分开来。加州大学圣迭戈分校西部天气与水文极端事件中心（CW3E）在业务展望中引用了该量表。[4] 业务预报综合考虑大气河强度、相关低压系统引起的动力抬升、零度层高度和流域饱和程度，以评估洪水风险。[4]
+在其2026年12月16日的大气河展望中，CW3E报道称，继一股移动迅速、较弱的大气河于12月16日穿过不列颠哥伦比亚省和太平洋西北地区之后，受阿拉斯加湾深厚地面低压以及来自北太平洋西部水汽羽流的影响，第二股更强、持续多日的大气河预计将于2026年12月17日一早开始向东移动[1]。CW3E预测，从2026年12月17日至12月20日，华盛顿州和俄勒冈州将持续出现水汽输送以及降雨和降雪影响，这延续了此前在12月11日和12月14日发布的12月中旬展望[1][2][3]。
 
-## 大气河对2026年12月南加州风暴的影响
+## 区分预报展望与观测影响
 
-2026年11月30日，加州大学圣迭戈分校CW3E发布大气河展望，预警一条按Ralph等人（2019年）的量表评为AR 1或AR 2的大气河将与强低压系统和偏高的零度层共同作用，给南加州及美国西南部部分内陆地区带来持续至2026年12月2日的强降雨。[4] CW3E指出，美国国家气象局天气预报中心将文图拉县和洛杉矶县列入过量降雨高风险区，并预计部分流域从这一次风暴中获得的降水量将超过常年全年降水量的20%。[4]
-
-据Weather.com援引NOAA天气预报中心的消息，这场移动缓慢的风暴于2026年12月1日带来强降雨，雨强为每小时1至2英寸。加利福尼亚州千橡市的降雨总量最高，达10.37英寸，洛杉矶市中心和圣迭戈等较低海拔地区的降雨量为2至4英寸。[7] 12月1日，洛杉矶盆地有两个观测站创下各自有记录以来的单日降雨量纪录。兰开斯特站录得4.67英寸（自1945年起有记录），长滩站录得4.06英寸（自1958年起有记录）。同时，共收到约100起洪水和突发洪水报告。[7] 《洛杉矶时报》指出，这场风暴发生在[厄尔尼诺](https://mimirwiki.com/zh/wiki/el-nino)气候形势下。[6]
-
-## 加利福尼亚州的应急响应与尚未核实的细节
-
-2026年12月2日，加利福尼亚州州长加文·纽森宣布洛杉矶县和文图拉县进入紧急状态，以支持2026年12月初风暴后的恢复工作。公告指出，局地强降雨、突发洪水以及泥流和碎屑流造成了基础设施损坏。[5] 公告授权加利福尼亚州州长应急服务办公室（Cal OES）依据《加利福尼亚州灾害援助法》协助地方政府，并允许加利福尼亚州交通运输部（Caltrans）通过美国联邦公路管理局的紧急救济计划申请联邦公路修复援助。[5]
-
-12月2日的公告延续了2026年9月21日为应对厄尔尼诺风暴季而发布的备灾紧急状态公告。根据此前的公告，州政府机构在南加州各县预先部署了210个防洪物资集装箱、600多万个沙袋、总长50,000英尺的便携式防洪屏障、400,000吨用于堤防的石料，以及约460名应急响应人员。[5] 截至2026年12月3日，全州最终灾损统计尚未完成，各项大气强迫因素对降雨量的具体贡献比例也尚未确定。[5][7]
+大气河展望描述的是预计的水汽输送走廊和时间窗口，而不是确定的降水量或河流水位[1][4]。截至2026年12月17日，华盛顿州和俄勒冈州的后续水文站观测数据、国家气象局洪水或冬季风暴预警的任何变更，以及针对12月17日至20日系统造成的当地水利或基础设施损坏的确切统计数据尚未得到最终证实[1][4]。
 
 ## 常见问题
 
-### 一条大气河能输送多少水汽？
+### 一条大气河输送多少水汽？
 
-据NOAA，普通大气河输送的水汽折算成液态水后，流量大致相当于密西西比河河口的平均流量，特别强的大气河可达其15倍。 [1]
+根据NOAA的数据，平均一条大气河输送的水汽大致相当于密西西比河河口的平均流量，而异常强劲的系统输送量可高达该数值的15倍。 [5]
 
-### 大气河在什么情况下会引发洪水，而非带来有益的降雨？
+### 大气河的强度是如何分类的？
 
-当大气河水汽含量高、风力强，在易受灾流域或山地流域上空停滞，与低压系统引起的强烈上升运动叠加，或因零度层偏高而使更多降水形成径流、积雪减少时，洪水风险会上升。 [1][4]
+由CW3E和USGS引入的 AR 1 至 AR 5 等级标尺根据峰值水汽输送强度和持续时间对事件进行排名，从而将大多具有积极意义的系统与危险的风暴区分开来。 [4][6]
 
-### 科学家如何观测大气河并对其分级？
+### CW3E在其2026年12月16日的展望中预测了什么？
 
-NOAA使用GOES和JPSS卫星追踪海洋上空的水汽带，并通过7座长期运行的大气河观测站（ARO）监测大气河在沿海登陆的过程。CW3E等预报机构使用Ralph等人（2019年）提出的大气河等级量表划分事件强度。 [2][3][4]
+CW3E预测，受阿拉斯加湾低压系统影响，第二股更强的多日大气河将于2026年12月17日至12月20日为华盛顿州和俄勒冈州带来水汽输送、降雨和降雪。 [1]
 
-### 2026年12月初南加州风暴期间发生了什么？
+### CW3E的大气河展望是否证实了实际洪灾的发生？
 
-2026年12月1日，一条强度为AR 1至AR 2级的大气河与强低压系统共同作用，使千橡市降雨量达到10.37英寸，兰开斯特和长滩的单日降雨量也创下纪录。12月2日，洛杉矶县和文图拉县因此进入紧急状态。 [4][5][7]
+没有。展望预测的是预期的水汽输送和风暴时间；实际的降雨量、河流泛滥、预警修正以及当地损失需要通过事后观测来确定。 [1][4]
 
 ## 可引用的句子
 
-- NOAA指出，普通大气河输送的水汽折算成液态水后，流量相当于密西西比河的平均流量，特别强的大气河可达其15倍。 [1]
-- NOAA物理科学实验室建立了大气河观测站（ARO），其中7座长期运行的沿海观测站由加利福尼亚州水资源部和美国能源部出资建设。 [3]
-- 2026年11月30日，加州大学圣迭戈分校CW3E预报，一条强度为AR 1至AR 2级的大气河将与强低压系统共同作用，给文图拉县和洛杉矶县带来过量降雨风险。 [4]
-- 2026年12月1日南加州风暴期间，千橡市录得10.37英寸降雨，兰开斯特（4.67英寸）和长滩（4.06英寸）均创下有记录以来的单日降雨量纪录。 [7]
-- 2026年12月2日，加利福尼亚州州长加文·纽森宣布洛杉矶县和文图拉县进入紧急状态，以支持2026年12月初风暴后的恢复工作。 [5]
+- NOAA指出，平均一条大气河输送的水汽大致相当于密西西比河的平均流量，异常强劲的系统输送量可高达该数值的15倍。 [5]
+- 由CW3E和USGS开发的 AR 1 至 AR 5 标尺根据峰值水汽输送强度和持续时间对大气河进行分类。 [4][6]
+- 在2026年12月16日的展望中，加州大学圣迭戈分校CW3E预测了一场更强的多日大气河，将在2026年12月17日至12月20日影响华盛顿州和俄勒冈州。 [1]
+- CW3E在2026年12月11日、14日和16日连续发布了12月中旬展望，在观测到降雨和水文影响之前追踪太平洋西北地区的水汽羽流。 [1][2][3]
 
 ## 时间线
 
-- 2025-02-21: NOAA更新面向公众的说明，详细介绍如何将大气河的水汽输送量与密西西比河的流量进行比较。 [1]
-- 2026-09-21: 加利福尼亚州州长加文·纽森在厄尔尼诺风暴季到来前宣布进入备灾紧急状态。 [5]
-- 2026-11-30: 加州大学圣迭戈分校CW3E发布大气河展望，预警南加州在截至12月2日的时段内可能出现极端降雨和突发洪水。 [4]
-- 2026-12-01: 与大气河相关的风暴缓慢移动，千橡市录得最高降雨量10.37英寸，兰开斯特和长滩均创下单日降雨量纪录。 [7]
-- 2026-12-02: 纽森州长宣布洛杉矶县和文图拉县进入紧急状态，以支持洪水和碎屑流灾后的恢复工作。 [5]
+- 2019: USGS和CW3E科学家引入五级大气河标尺（AR 1 至 AR 5）。 [6]
+- 2025-02-21: NOAA更新了关于大气河物理学及与密西西比河流量对比的公众科普说明。 [5]
+- 2026-12-11: CW3E发布12月中旬的大气河展望，随后于12月14日进行了更新。 [2][3]
+- 2026-12-16: CW3E发布展望，预测一场更强的多日大气河将为华盛顿州和俄勒冈州带来2026年12月17日至20日的降雨和降雪。 [1]
 
 ## 来源
 
-1. What are atmospheric rivers? | National Oceanic and Atmospheric Administration. NOAA. 发布于 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (访问于 2026-12-03; tier 1: government or public registry)
-2. What Is an Atmospheric River? | NESDIS. NOAA NESDIS. https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-atmospheric-river (访问于 2026-12-03; tier 1: government or public registry)
-3. Atmospheric River Observatories | NOAA Physical Sciences Laboratory. NOAA Physical Sciences Laboratory. https://psl.noaa.gov/technology/aro/ (访问于 2026-12-03; tier 1: government or public registry)
-4. CW3E Atmospheric River Outlook: 30 November 2026. Center for Western Weather and Water Extremes (UC San Diego). 发布于 2026-11-30. https://cw3e.ucsd.edu/wp-content/uploads/2026/11/30Nov2026_Outlook.pdf (访问于 2026-12-03; tier 2: academic or news)
-5. Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach. Office of Governor Gavin Newsom. 发布于 2026-12-02. https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/ (访问于 2026-12-03; tier 1: government or public registry)
-6. El Nino-powered storm soaks Southern California. Los Angeles Times. 发布于 2026-12-02. https://www.latimes.com/california/newsletter/2026-12-02/el-nino-powered-storm-soaks-southern-california (访问于 2026-12-03; tier 2: academic or news)
-7. Flash flood threat shifts from California to Southwest. The Weather Channel. 发布于 2026-12-02. https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles (访问于 2026-12-03; tier 2: academic or news)
+1. CW3E AR Outlook: 16 December 2026. Center for Western Weather and Water Extremes (UC San Diego). 发布于 2026-12-16. https://cw3e.ucsd.edu/cw3e-ar-outlook-16-december-2026/ (访问于 2026-12-17; tier 2: academic or news)
+2. CW3E AR Outlook: 14 December 2026. Center for Western Weather and Water Extremes (UC San Diego). 发布于 2026-12-14. https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/ (访问于 2026-12-17; tier 2: academic or news)
+3. CW3E AR Outlook: 11 December 2026. Center for Western Weather and Water Extremes (UC San Diego). 发布于 2026-12-11. https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026/ (访问于 2026-12-17; tier 2: academic or news)
+4. Atmospheric River Scale Forecasts. Center for Western Weather and Water Extremes (UC San Diego). https://cw3e.ucsd.edu/tools/forecasts/atmospheric-river-scale-forecasts/ (访问于 2026-12-17; tier 2: academic or news)
+5. What are atmospheric rivers?. National Oceanic and Atmospheric Administration (NOAA). 发布于 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (访问于 2026-12-17; tier 1: government or public registry)
+6. New Scale to Characterize Strength and Impacts of Atmospheric River Storms. U.S. Geological Survey (USGS). https://www.usgs.gov/news/new-scale-characterize-strength-and-impacts-atmospheric-river-storms (访问于 2026-12-17; tier 1: government or public registry)
 
 ## 引用本页
 
-Mimirwiki. "大气河." 版本 ebfcfff2, 2026-12-03. https://mimirwiki.com/zh/wiki/atmospheric-river
+Mimirwiki. "大气河." 版本 e751fe1c, 2026-12-17. https://mimirwiki.com/zh/wiki/atmospheric-river
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/atmospheric-river](https://mimirwiki.com/zh/wiki/atmospheric-river)

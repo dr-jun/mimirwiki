@@ -4,7 +4,7 @@ subtitle: "Famiglia di modelli linguistici aperti dell'Allen Institute for AI ch
 canonical_url: https://mimirwiki.com/it/wiki/olmo
 language: it
 page_class: entity
-revision_sha256: 1fb8bb46aaf0fbc581a6c8604ed59653ffe3686d43c29391f5253700fae3f73c
+revision_sha256: 139e1019352c070c3a28aa693e9fb3bfef82505b492a8876d1710266660967b3
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ No. Al 13 dicembre 2026 il post-addestramento è ancora in corso; l'inizio del 2
 
 ## Cita questa pagina
 
-Mimirwiki. "Olmo (Open Language Model, OLMo)." Versione 1fb8bb46, 2026-12-13. https://mimirwiki.com/it/wiki/olmo
+Mimirwiki. "Olmo (Open Language Model, OLMo)." Versione 139e1019, 2026-12-13. https://mimirwiki.com/it/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/olmo](https://mimirwiki.com/it/wiki/olmo)

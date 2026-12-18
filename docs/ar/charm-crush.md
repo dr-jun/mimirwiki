@@ -4,7 +4,7 @@ subtitle: "وكيل برمجة بالذكاء الاصطناعي في الطرف
 canonical_url: https://mimirwiki.com/ar/wiki/charm-crush
 language: ar
 page_class: entity
-revision_sha256: 393a3a3cd7b4bb316721884aef41ffe4de3737621adc87bba1c566a4fea8df1c
+revision_sha256: 4b8d7db8902e35776559427a060dd5f871652868c75637d74cb26d0b5e0d66cf
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush هو وكيل برمجة بالذكاء الاصطناعي يعمل في �
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Crush (Charm)." الإصدار 393a3a3c, 2026-12-13. https://mimirwiki.com/ar/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." الإصدار 4b8d7db8, 2026-12-13. https://mimirwiki.com/ar/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/charm-crush](https://mimirwiki.com/ar/wiki/charm-crush)

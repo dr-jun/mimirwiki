@@ -4,7 +4,7 @@ subtitle: "Кроссплатформенный терминальный ИИ-а
 canonical_url: https://mimirwiki.com/ru/wiki/charm-crush
 language: ru
 page_class: entity
-revision_sha256: 441b7c4f20dd559335f52b566c9da4aaec67cce68ed54dfd3308752c8a4b5f53
+revision_sha256: 45b44d0de2f36fb6d32aeaa06b7c0c80b21e3caa9e17092ade66283343a57420
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush v1.0.0 использует лицензию Functional Source License 1.1
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Crush (Charm)." Версия 441b7c4f, 2026-12-13. https://mimirwiki.com/ru/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." Версия 45b44d0d, 2026-12-13. https://mimirwiki.com/ru/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/charm-crush](https://mimirwiki.com/ru/wiki/charm-crush)

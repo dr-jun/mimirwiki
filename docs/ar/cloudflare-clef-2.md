@@ -4,7 +4,7 @@ subtitle: "نموذج اتخاذ القرار متعدد الوسائط مفتو
 canonical_url: https://mimirwiki.com/ar/wiki/cloudflare-clef-2
 language: ar
 page_class: entity
-revision_sha256: 588c1cd420eb501c7ee34530d46505365d838b6ee4c61edb30376e0fd3802fb1
+revision_sha256: 7aeff7d2aaedbf8fffee47a4a1f756eb78d50fdf8a2da7dfaacc4ae0bb3b3e42
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Clef 2 (@cf/cloudflare/clef-2) هو نموذج اتخاذ القرار متعد�
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Clef 2 (Cloudflare)." الإصدار 588c1cd4, 2026-12-13. https://mimirwiki.com/ar/wiki/cloudflare-clef-2
+Mimirwiki. "Clef 2 (Cloudflare)." الإصدار 7aeff7d2, 2026-12-13. https://mimirwiki.com/ar/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/cloudflare-clef-2](https://mimirwiki.com/ar/wiki/cloudflare-clef-2)

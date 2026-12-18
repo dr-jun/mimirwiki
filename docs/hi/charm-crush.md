@@ -4,7 +4,7 @@ subtitle: "Charmbracelet का क्रॉस-प्लेटफ़ॉर्�
 canonical_url: https://mimirwiki.com/hi/wiki/charm-crush
 language: hi
 page_class: entity
-revision_sha256: 385ef6ef0e208a3f522ddc81c3b31318a873a994b6f4cd7cd0cfc4c83b0c8448
+revision_sha256: 9fa54bf147ab106ddc979750697ebbce3dd6018a271714c7e071c093abf053eb
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush v1.0.0, Functional Source License 1.1 with MIT Future License (FSL-1.1-MIT
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Crush (Charm)." संस्करण 385ef6ef, 2026-12-13. https://mimirwiki.com/hi/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." संस्करण 9fa54bf1, 2026-12-13. https://mimirwiki.com/hi/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/charm-crush](https://mimirwiki.com/hi/wiki/charm-crush)

@@ -16,6 +16,7 @@ alternates:
 translations:
   en: https://mimirwiki.com/wiki/australian-heatwave-warning-service
   ko: https://mimirwiki.com/ko/wiki/australian-heatwave-warning-service
+  ja: https://mimirwiki.com/ja/wiki/australian-heatwave-warning-service
   zh: https://mimirwiki.com/zh/wiki/australian-heatwave-warning-service
   es: https://mimirwiki.com/es/wiki/australian-heatwave-warning-service
   de: https://mimirwiki.com/de/wiki/australian-heatwave-warning-service

@@ -4,7 +4,7 @@ subtitle: "عائلة نماذج لغوية مفتوحة من معهد ألين 
 canonical_url: https://mimirwiki.com/ar/wiki/olmo
 language: ar
 page_class: entity
-revision_sha256: c112a7387361bffbb55bbe9ce2eab323ff06a2a5880d87fd077234e9b17b3dd1
+revision_sha256: 68a06db0574752ee160cca3f63e5e5857bb40573486c32b9c181d948c2315aae
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ Olmo (Open Language Model، وكان يُكتب أصلاً OLMo) هي عائلة
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Olmo (Open Language Model، OLMo)." الإصدار c112a738, 2026-12-13. https://mimirwiki.com/ar/wiki/olmo
+Mimirwiki. "Olmo (Open Language Model، OLMo)." الإصدار 68a06db0, 2026-12-13. https://mimirwiki.com/ar/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/olmo](https://mimirwiki.com/ar/wiki/olmo)

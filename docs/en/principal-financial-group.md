@@ -4,7 +4,7 @@ subtitle: "U.S. retirement, insurance, and asset management company headquartere
 canonical_url: https://mimirwiki.com/wiki/principal-financial-group
 language: en
 page_class: entity
-revision_sha256: c90139c402eed3e0f76f0207f78a4e243628e2ad0e16bcd919f615abd5308cd0
+revision_sha256: 9109ab887493c7f06422024052c540b6bef1a9afea22b428639c21eb6ab66c33
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/principal-financial-group.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/principal-financial-group
+  ja: https://mimirwiki.com/ja/wiki/principal-financial-group
+  zh: https://mimirwiki.com/zh/wiki/principal-financial-group
+  es: https://mimirwiki.com/es/wiki/principal-financial-group
+  de: https://mimirwiki.com/de/wiki/principal-financial-group
+  fr: https://mimirwiki.com/fr/wiki/principal-financial-group
+  pt: https://mimirwiki.com/pt/wiki/principal-financial-group
+  ru: https://mimirwiki.com/ru/wiki/principal-financial-group
+  it: https://mimirwiki.com/it/wiki/principal-financial-group
+  hi: https://mimirwiki.com/hi/wiki/principal-financial-group
+  ar: https://mimirwiki.com/ar/wiki/principal-financial-group
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/principal-financial-group](https://mimirwiki.com/wiki/principal-financial-group)
@@ -114,7 +124,7 @@ No. As of December 12, 2026, Principal stated that the suspicious activity appea
 
 ## Cite this page
 
-Mimirwiki. "Principal Financial Group." Version c90139c4, 2026-12-12. https://mimirwiki.com/wiki/principal-financial-group
+Mimirwiki. "Principal Financial Group." Version 9109ab88, 2026-12-12. https://mimirwiki.com/wiki/principal-financial-group
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/principal-financial-group](https://mimirwiki.com/wiki/principal-financial-group)

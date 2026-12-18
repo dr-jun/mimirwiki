@@ -1,13 +1,13 @@
 ---
 title: "Rivière atmosphérique"
-subtitle: "Couloir atmosphérique long et étroit qui transporte de fortes concentrations de vapeur d’eau hors des tropiques"
+subtitle: "Long et étroit corridor atmosphérique transportant de la vapeur d'eau concentrée hors des tropics"
 canonical_url: https://mimirwiki.com/fr/wiki/atmospheric-river
 language: fr
 page_class: concept
-revision_sha256: e7f82abfbee9163b82be580a358d715d1e2e5877df04fcd0ad14ccea653a51c8
-date_modified: 2026-12-03
+revision_sha256: e923d4e3e8bc2f67b2e0760dd3d072a3847385c493e91a1259b36d9921e539eb
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/fr/wiki/atmospheric-river.md
   txt: https://mimirwiki.com/fr/wiki/atmospheric-river.txt
@@ -31,100 +31,89 @@ translations:
 
 # Rivière atmosphérique
 
-> Une rivière atmosphérique (AR) est un couloir long et étroit qui transporte de fortes concentrations de vapeur d’eau des tropiques vers des latitudes plus élevées. Exprimé en équivalent d’eau liquide, son débit moyen est comparable à celui du Mississippi, et les systèmes les plus puissants peuvent atteindre jusqu’à 15 fois ce débit. À leur arrivée sur les terres, ils peuvent apporter des pluies et des chutes de neige bénéfiques ou provoquer de graves inondations.
+> Selon la NOAA, une rivière atmosphérique moyenne transporte une quantité de vapeur d'eau approximativement égale au débit moyen à l'embouchure du fleuve Mississippi, tandis que les systèmes exceptionnellement puissants peuvent en transporter jusqu'à 15 fois plus et sont classés sur l'échelle d'intensité et de durée AR 1 à AR 5. Le 16 décembre 2026, le Center for Western Weather and Water Extremes (CW3E) de l'Université de Californie à San Diego (UC San Diego) a publié un bulletin prévoyant une rivière atmosphérique sur plusieurs jours apportant transport d'humidité, pluie et neige dans l'État de Washington et en Oregon du 17 au 20 décembre 2026; les cumuls de pluie réellement observés et les impacts d'inondations locales restent distincts des prévisions.
 
-Une rivière atmosphérique (AR, de l’anglais atmospheric river) est une région relativement longue et étroite de l’atmosphère qui assure l’essentiel du transport de vapeur d’eau hors des tropiques. Selon l’Administration nationale océanique et atmosphérique des États-Unis (NOAA), le débit de vapeur d’eau d’une rivière atmosphérique moyenne, exprimé en équivalent d’eau liquide, est à peu près égal au débit moyen du Mississippi à son embouchure. Les systèmes exceptionnellement puissants peuvent atteindre jusqu’à 15 fois ce débit. Lorsqu’une rivière atmosphérique atteint les terres, notamment si elle se heurte à un relief montagneux ou si elle est associée à une dépression qui se déplace lentement, elle peut donner lieu à de fortes pluies ou chutes de neige qui reconstituent les réserves d’eau ou provoquent des crues soudaines et des coulées de boue. Début décembre 2026, une rivière atmosphérique et une forte dépression ont entraîné des records de précipitations en une journée dans certaines parties du sud de la Californie, ce qui a conduit à la déclaration de l’état d’urgence le 2 décembre 2026 dans les comtés de Los Angeles et de Ventura.
+Une rivière atmosphérique (AR) est un corridor relativement long et étroit situé dans la basse atmosphère qui transporte la majeure partie de la vapeur d'eau horizontale se déplaçant hors des régions tropicales, produisant souvent de fortes pluies ou chutes de neige lorsqu'elle atteint les côtes.
 
 **Aussi connu sous le nom de:** AR, Pineapple Express
 
 ## Faits clés
 
-- **Débit moyen de vapeur d’eau:** Comparable au débit moyen du Mississippi à son embouchure [1]
-- **Débit des rivières atmosphériques intenses:** Jusqu’à 15 fois le débit moyen du Mississippi [1]
-- **Échelle de classification:** Échelle de Ralph et al. (2019), de AR 1 à AR 5 [4]
-- **Réseau côtier américain d’ARO:** 7 observatoires côtiers de suivi à long terme (NOAA PSL) [3]
-- **Cumul maximal de pluie en décembre 2026:** 10,37 pouces à Thousand Oaks, en Californie (au 2026-12-03) [7]
+- **Transport de vapeur moyen:** Comparable au débit moyen à l'embouchure du Mississippi (NOAA) [5]
+- **Transport pour les AR intenses:** Jusqu'à 15 fois le débit moyen du Mississippi [5]
+- **Échelle de classification:** Échelle d'intensité et de durée AR 1 à AR 5 (USGS / CW3E) [6]
+- **Prévision CW3E du 16 déc. 2026:** AR plurijournalière prévue pour Washington et l'Oregon (17-20 déc. 2026) [1]
+- **Institutions de surveillance:** NOAA, USGS, CW3E de l'UC San Diego [1]
 
 ## Informations de base
 
-- **Domaine:** Sciences de l’atmosphère et météorologie [1]
-- **Abréviation:** AR [3]
-- **Mécanisme principal:** Transport horizontal de fortes concentrations de vapeur d’eau dans les basses couches de l’atmosphère [1]
-- **Sous-type régional notable:** Pineapple Express (transport d’humidité des tropiques près d’Hawaï vers la côte ouest des États-Unis) [1]
-- **Systèmes de surveillance:** Satellites GOES et JPSS de la NOAA et observatoires des rivières atmosphériques (ARO) [2]
-- **Épisode majeur récent:** Tempête du début de décembre 2026 dans le sud de la Californie (état d’urgence déclaré le 2 décembre 2026) (au 2026-12-03) [5]
+- **Domaine:** Sciences de l'atmosphère et météorologie [5]
+- **Abréviation:** AR [5]
+- **Mécanisme principal:** Transport horizontal concentré de vapeur d'eau en basse altitude [5]
+- **Échelle d'intensité:** AR 1 (faible/bénéfique) à AR 5 (exceptionnelle/dangereuse) [6]
+- **Dernière prévision CW3E:** 16 décembre 2026 (prévision d'AR pour le Nord-Ouest pacifique du 17 au 20 décembre 2026) [1]
+- **Portée de la prévision:** Corridor d'humidité traversant Washington, l'Oregon et la Colombie-Britannique [1]
 
-## Définition et mécanisme physique des rivières atmosphériques
+## Définition et mécanisme physique
 
-Une rivière atmosphérique (AR) est une bande longue et étroite où se concentrent la vapeur d’eau et des vents forts au sein d’une tempête extratropicale. Les rivières atmosphériques assurent l’essentiel du transport horizontal de vapeur d’eau hors des tropiques.[1][3] Pour comparer ce flux d’humidité au débit d’un fleuve, les scientifiques de la NOAA divisent le débit massique de vapeur d’eau transportée par la masse volumique de l’eau liquide. Ils obtiennent, pour une rivière atmosphérique moyenne, un débit équivalent au débit moyen du Mississippi à son embouchure. Les épisodes exceptionnellement intenses atteignent jusqu’à 15 fois ce débit.[1]
+Une rivière atmosphérique (AR) est une région longue et étroite de la basse atmosphère qui transporte de la vapeur d'eau concentrée hors des tropiques vers les latitudes plus élevées.[5] La NOAA explique qu'une rivière atmosphérique moyenne transporte une quantité de vapeur d'eau équivalente au débit moyen d'eau liquide à l'embouchure du Mississippi, tandis que des épisodes exceptionnellement puissants peuvent transporter jusqu'à 15 fois ce volume.[5] Lorsque ces panaches d'humidité rencontrent des chaînes de montagnes côtières, le soulèvement orographique refroidit l'air et libère de la pluie ou de la neige qui peuvent recharger les réservoirs ou déclencher des inondations selon la durée, l'intensité de la tempête et le relief.[5][6]
 
-Lorsqu’une rivière atmosphérique atteint les terres et s’élève au-dessus des montagnes côtières, l’air se refroidit et la vapeur d’eau se condense, donnant lieu à des précipitations sous forme de pluie ou de neige.[1][3] La plupart des rivières atmosphériques sont des systèmes relativement faibles qui apportent des précipitations bénéfiques et contribuent à la formation du manteau neigeux. Les systèmes qui combinent une forte teneur en humidité, des vents forts, une altitude élevée de l’isotherme 0 °C et un déplacement lent au-dessus de bassins versants vulnérables ou de terrains montagneux peuvent provoquer des pluies extrêmes, des crues soudaines et des coulées de boue.[1][4] Sur la côte ouest des États-Unis, le **Pineapple Express** en est un exemple bien connu : cette puissante rivière atmosphérique achemine de l’humidité tropicale depuis les environs d’Hawaï vers l’ouest de l’Amérique du Nord.[1]
+## Échelle des rivières atmosphériques et prévisions opérationnelles
 
-## Réseaux d’observation et échelle d’intensité des rivières atmosphériques
+Afin de communiquer à la fois sur les ressources en eau bénéfiques et sur les risques d'inondation, des scientifiques du Center for Western Weather and Water Extremes (CW3E) de l'Université de Californie à San Diego (UC San Diego) et de l'Institut d'études géologiques des États-Unis (USGS) ont introduit l'échelle des rivières atmosphériques en cinq catégories (AR 1 à AR 5), qui combine le transport maximal intégré de vapeur d'eau (IVT) et la durée de l'événement.[4][6] Le CW3E publie des prévisions opérationnelles de l'échelle AR ainsi que des bulletins sur plusieurs jours (incluant des mises à jour les 11, 14 et 16 décembre 2026) pour aider les gestionnaires de l'eau et les prévisionnistes à distinguer les systèmes pluvieux de routine des événements prolongés et dangereux.[1][2][3][4]
 
-Au-dessus des océans, la NOAA suit les rivières atmosphériques grâce aux capteurs de vapeur d’eau de ses satellites environnementaux géostationnaires (GOES) et en orbite polaire (JPSS). Ces capteurs permettent de repérer les panaches d’humidité avant leur arrivée sur les terres.[2][3] Comme les observations satellitaires seules ne rendent pas pleinement compte de la structure des rivières atmosphériques à leur arrivée sur les terres ni des processus de précipitation au-dessus des reliefs côtiers, le laboratoire des sciences physiques de la NOAA (Physical Sciences Laboratory, PSL) a mis au point les **observatoires des rivières atmosphériques (Atmospheric River Observatories, ARO)**.[3] Dans le prolongement du programme d’expérimentation hydrométéorologique de la NOAA (Hydrometeorology Testbed), le département des ressources en eau de Californie et le département de l’Énergie des États-Unis ont financé un réseau de sept ARO destinés au suivi à long terme le long de la côte ouest des États-Unis.[3]
+## Prévision plurijournalière pour le Nord-Ouest pacifique du 16 décembre 2026
 
-Les météorologues et les gestionnaires des ressources en eau classent les rivières atmosphériques selon leur intensité et leur durée à l’aide de l’**échelle AR de Ralph et al. (2019)**. Cette échelle, citée dans les bulletins opérationnels du Center for Western Weather and Water Extremes (CW3E) de l’université de Californie à San Diego, distingue les épisodes plus faibles et principalement bénéfiques, classés AR 1 et AR 2, des systèmes plus intenses qui présentent davantage de risques.[4] Pour évaluer le risque d’inondation, les prévisions opérationnelles tiennent compte de l’intensité de la rivière atmosphérique, des mouvements ascendants de l’air liés aux dépressions associées, de l’altitude de l’isotherme 0 °C et du degré de saturation des bassins versants.[4]
+Dans son bulletin sur les rivières atmosphériques du 16 décembre 2026, le CW3E a indiqué qu'après le passage rapide d'une AR faible en Colombie-Britannique et dans le Nord-Ouest pacifique le 16 décembre, une deuxième AR plurijournalière plus intense, associée à une dépression de surface profonde sur le golfe d'Alaska et à un panache d'humidité provenant de l'ouest du Pacifique Nord, devait se décaler vers l'est à partir du début de la journée du 17 décembre 2026.[1] Le CW3E a anticipé un transport de vapeur d'eau persistant ainsi que des impacts de pluie et de neige dans l'État de Washington et en Oregon du 17 au 20 décembre 2026, s'appuyant sur de précédentes prévisions publiées à la mi-décembre les 11 et 14 décembre.[1][2][3]
 
-## Effets de la rivière atmosphérique lors de la tempête de décembre 2026 dans le sud de la Californie
+## Distinction entre prévisions et impacts observés
 
-Le 30 novembre 2026, le CW3E de l’université de Californie à San Diego a publié un bulletin de prévision annonçant qu’une rivière atmosphérique de catégorie AR 1 ou AR 2 sur l’échelle de Ralph et al. (2019), associée à une forte dépression et à une altitude élevée de l’isotherme 0 °C, apporterait de fortes pluies dans le sud de la Californie et dans certaines régions de l’intérieur du Sud-Ouest des États-Unis jusqu’au 2 décembre 2026.[4] Le CW3E a indiqué que le Weather Prediction Center du Service météorologique national des États-Unis (NWS) avait placé les comtés de Ventura et de Los Angeles en catégorie de risque élevé de pluies excessives. Selon les prévisions, certains bassins versants devaient recevoir plus de 20 % de leurs précipitations annuelles normales au cours de cette seule tempête.[4]
-
-Selon Weather.com, qui cite le Weather Prediction Center de la NOAA, la tempête, qui se déplaçait lentement, a donné lieu à de fortes pluies le 1er décembre 2026, à raison de 1 à 2 pouces par heure. Le cumul a atteint 10,37 pouces à Thousand Oaks, en Californie, et de 2 à 4 pouces dans les zones de plus basse altitude, notamment dans les centres-villes de Los Angeles et de San Diego.[7] Deux stations du bassin de Los Angeles ont enregistré le 1er décembre leur journée la plus pluvieuse depuis le début des relevés : Lancaster, avec 4,67 pouces (relevés depuis 1945), et Long Beach, avec 4,06 pouces (relevés depuis 1958). Environ 100 signalements d’inondations et de crues soudaines ont aussi été recensés.[7] Le *Los Angeles Times* a relevé que la tempête était survenue dans un contexte d’[El Niño](https://mimirwiki.com/fr/wiki/el-nino).[6]
-
-## Mesures d’urgence en Californie et éléments restant à établir
-
-Le 2 décembre 2026, le gouverneur de Californie, Gavin Newsom, a proclamé l’état d’urgence dans les comtés de Los Angeles et de Ventura pour soutenir le rétablissement après la tempête du début de décembre 2026. Il a cité de fortes pluies localisées, des crues soudaines et des coulées de boue et de débris qui avaient endommagé les infrastructures.[5] La proclamation a autorisé le service des situations d’urgence du gouverneur (Governor’s Office of Emergency Services, Cal OES) à aider les collectivités locales en vertu de la loi californienne sur l’assistance en cas de catastrophe (California Disaster Assistance Act). Elle a également permis à Caltrans de solliciter une aide fédérale pour réparer les routes au titre du programme de secours d’urgence de la Federal Highway Administration.[5]
-
-La proclamation du 2 décembre faisait suite à une déclaration d’état d’urgence préventive prise le 21 septembre 2026 à l’approche de la saison El Niño. Dans ce cadre, les organismes de l’État avaient prépositionné, dans les comtés du sud de la Californie, 210 conteneurs de matériel de lutte contre les inondations, plus de 6 millions de sacs de sable, 50 000 pieds de barrières anti-inondation mobiles, 400 000 tonnes américaines de roche destinée aux digues et environ 460 intervenants d’urgence.[5] Au 3 décembre 2026, le bilan définitif des dégâts à l’échelle de l’État et la part exacte des précipitations imputable à chacun des facteurs de forçage atmosphérique restaient à établir.[5][7]
+Les bulletins sur les rivières atmosphériques décrivent des couloirs de transport d'humidité prévus et des fenêtres temporelles plutôt que des cumuls de précipitations confirmés ou des hauteurs de rivières.[1][4] Au 17 décembre 2026, les observations de suivi des stations de mesure dans l'État de Washington et en Oregon, les modifications éventuelles des alertes de crues ou de tempêtes hivernales du National Weather Service, ainsi que le bilan officiel des dégâts matériels ou hydrologiques locaux liés au système du 17 au 20 décembre restent à confirmer.[1][4]
 
 ## Questions fréquentes
 
-### Quelle quantité de vapeur d’eau une rivière atmosphérique transporte-t-elle ?
+### Quelle quantité de vapeur d'eau une rivière atmosphérique transporte-t-elle ?
 
-Selon la NOAA, le débit de vapeur d’eau d’une rivière atmosphérique moyenne, exprimé en équivalent d’eau liquide, est à peu près égal au débit moyen du Mississippi à son embouchure. Les systèmes exceptionnellement puissants peuvent atteindre jusqu’à 15 fois ce débit. [1]
+Selon la NOAA, une rivière atmosphérique moyenne transporte une quantité de vapeur d'eau approximativement égale au débit moyen à l'embouchure du Mississippi, tandis que les systèmes exceptionnellement puissants peuvent en transporter jusqu'à 15 fois plus. [5]
 
-### Dans quelles conditions une rivière atmosphérique provoque-t-elle des inondations plutôt que des pluies bénéfiques ?
+### Comment classe-t-on l'intensité d'une rivière atmosphérique ?
 
-Le risque d’inondation augmente lorsque la rivière atmosphérique transporte beaucoup d’humidité et s’accompagne de vents forts, lorsqu’elle stagne au-dessus de bassins versants vulnérables ou montagneux, lorsqu’elle est associée à de forts mouvements ascendants de l’air liés à une dépression, ou lorsque l’isotherme 0 °C se situe à une altitude élevée, ce qui favorise le ruissellement au détriment de l’accumulation de neige. [1][4]
+L'échelle AR 1 à AR 5, introduite par le CW3E et l'USGS, classe les événements en fonction de l'intensité maximale du transport de vapeur d'eau et de leur durée, permettant de distinguer les systèmes majoritairement bénéfiques des tempêtes dangereuses. [4][6]
 
-### Comment les scientifiques observent-ils et classent-ils les rivières atmosphériques ?
+### Qu'a prévu le CW3E dans son bulletin du 16 décembre 2026 ?
 
-La NOAA suit les panaches d’humidité au-dessus des océans à l’aide des satellites GOES et JPSS et surveille leur arrivée sur les côtes grâce à sept observatoires des rivières atmosphériques (ARO) assurant un suivi à long terme. Les prévisionnistes, notamment ceux du CW3E, classent l’intensité des épisodes selon l’échelle AR de Ralph et al. (2019). [2][3][4]
+Le CW3E a prévu une seconde rivière atmosphérique plurijournalière plus puissante, associée à une basse pression dans le golfe d'Alaska, apportant transport d'humidité, pluie et neige dans l'État de Washington et en Oregon du 17 au 20 décembre 2026. [1]
 
-### Que s’est-il passé lors de la tempête du début de décembre 2026 dans le sud de la Californie ?
+### Un bulletin du CW3E sur une rivière atmosphérique confirme-t-il des inondations réelles ?
 
-Le 1er décembre 2026, une rivière atmosphérique de catégorie AR 1 à AR 2, associée à une forte dépression, a apporté jusqu’à 10,37 pouces de pluie à Thousand Oaks et établi des records de précipitations quotidiennes à Lancaster et à Long Beach. L’état d’urgence a été déclaré le 2 décembre dans les comtés de Los Angeles et de Ventura. [4][5][7]
+Non. Un bulletin prévoit le transport d'humidité estimé et le calendrier de la tempête; les cumuls de pluie réels, les inondations fluviales, les révisions d'alertes et les dommages locaux nécessitent des observations après l'événement. [1][4]
 
 ## Phrases citables
 
-- Selon la NOAA, le débit de vapeur d’eau d’une rivière atmosphérique moyenne, exprimé en équivalent d’eau liquide, est égal au débit moyen du Mississippi. Les systèmes exceptionnellement puissants peuvent atteindre jusqu’à 15 fois ce débit. [1]
-- Le laboratoire des sciences physiques de la NOAA a mis au point les observatoires des rivières atmosphériques (ARO), dont sept sites côtiers de suivi à long terme financés par le département des ressources en eau de Californie et le département de l’Énergie des États-Unis. [3]
-- Le 30 novembre 2026, le CW3E de l’université de Californie à San Diego a prévu qu’une rivière atmosphérique de catégorie AR 1 à AR 2 et une forte dépression entraîneraient un risque de pluies excessives dans les comtés de Ventura et de Los Angeles. [4]
-- Lors de la tempête du 1er décembre 2026 dans le sud de la Californie, Thousand Oaks a enregistré 10,37 pouces de pluie. Lancaster (4,67 pouces) et Long Beach (4,06 pouces) ont enregistré leur journée la plus pluvieuse depuis le début des relevés. [7]
-- Le 2 décembre 2026, le gouverneur de Californie, Gavin Newsom, a proclamé l’état d’urgence dans les comtés de Los Angeles et de Ventura pour soutenir le rétablissement après la tempête du début de décembre 2026. [5]
+- La NOAA indique qu'une rivière atmosphérique moyenne transporte une quantité de vapeur d'eau comparable au débit moyen du Mississippi, et que les systèmes exceptionnellement puissants peuvent en transporter jusqu'à 15 fois plus. [5]
+- L'échelle AR 1 à AR 5 développée par le CW3E et l'USGS classe les rivières atmosphériques selon l'intensité maximale de leur transport de vapeur d'eau et leur durée. [4][6]
+- Dans son bulletin du 16 décembre 2026, le CW3E de l'UC San Diego a prévu une rivière atmosphérique plurijournalière plus intense affectant l'État de Washington et l'Oregon du 17 au 20 décembre 2026. [1]
+- Le CW3E a émis des bulletins successifs à la mi-décembre les 11, 14 et 16 décembre 2026, suivant les panaches d'humidité du Nord-Ouest pacifique avant les précipitations et impacts hydrologiques observés. [1][2][3]
 
 ## Chronologie
 
-- 2025-02-21: La NOAA met à jour sa fiche grand public expliquant comment le débit de vapeur d’eau d’une rivière atmosphérique est comparé au débit du Mississippi. [1]
-- 2026-09-21: Le gouverneur de Californie, Gavin Newsom, proclame l’état d’urgence à titre préventif à l’approche de la saison des tempêtes associées à El Niño. [5]
-- 2026-11-30: Le CW3E de l’université de Californie à San Diego publie un bulletin de prévision sur une rivière atmosphérique, avertissant d’un risque de pluies extrêmes et de crues soudaines dans le sud de la Californie jusqu’au 2 décembre. [4]
-- 2026-12-01: Une tempête à déplacement lent, associée à une rivière atmosphérique, apporte un cumul maximal de 10,37 pouces de pluie à Thousand Oaks et des cumuls records en une journée à Lancaster et à Long Beach. [7]
-- 2026-12-02: Le gouverneur Newsom proclame l’état d’urgence dans les comtés de Los Angeles et de Ventura pour soutenir le rétablissement après les inondations et les coulées de débris. [5]
+- 2019: Des scientifiques de l'USGS et du CW3E introduisent l'échelle des rivières atmosphériques en cinq catégories (AR 1 à AR 5). [6]
+- 2025-02-21: La NOAA met à jour sa note d'information publique sur la physique des rivières atmosphériques et les comparaisons avec le débit du Mississippi. [5]
+- 2026-12-11: Le CW3E publie un bulletin sur les rivières atmosphériques à la mi-décembre, suivi d'une mise à jour le 14 décembre. [2][3]
+- 2026-12-16: Le CW3E émet un bulletin prévoyant une AR plurijournalière plus intense apportant pluie et neige dans l'État de Washington et en Oregon du 17 au 20 décembre 2026. [1]
 
 ## Sources
 
-1. What are atmospheric rivers? | National Oceanic and Atmospheric Administration. NOAA. publié 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (consulté 2026-12-03; tier 1: government or public registry)
-2. What Is an Atmospheric River? | NESDIS. NOAA NESDIS. https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-atmospheric-river (consulté 2026-12-03; tier 1: government or public registry)
-3. Atmospheric River Observatories | NOAA Physical Sciences Laboratory. NOAA Physical Sciences Laboratory. https://psl.noaa.gov/technology/aro/ (consulté 2026-12-03; tier 1: government or public registry)
-4. CW3E Atmospheric River Outlook: 30 November 2026. Center for Western Weather and Water Extremes (UC San Diego). publié 2026-11-30. https://cw3e.ucsd.edu/wp-content/uploads/2026/11/30Nov2026_Outlook.pdf (consulté 2026-12-03; tier 2: academic or news)
-5. Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach. Office of Governor Gavin Newsom. publié 2026-12-02. https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/ (consulté 2026-12-03; tier 1: government or public registry)
-6. El Nino-powered storm soaks Southern California. Los Angeles Times. publié 2026-12-02. https://www.latimes.com/california/newsletter/2026-12-02/el-nino-powered-storm-soaks-southern-california (consulté 2026-12-03; tier 2: academic or news)
-7. Flash flood threat shifts from California to Southwest. The Weather Channel. publié 2026-12-02. https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles (consulté 2026-12-03; tier 2: academic or news)
+1. CW3E AR Outlook: 16 December 2026. Center for Western Weather and Water Extremes (UC San Diego). publié 2026-12-16. https://cw3e.ucsd.edu/cw3e-ar-outlook-16-december-2026/ (consulté 2026-12-17; tier 2: academic or news)
+2. CW3E AR Outlook: 14 December 2026. Center for Western Weather and Water Extremes (UC San Diego). publié 2026-12-14. https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/ (consulté 2026-12-17; tier 2: academic or news)
+3. CW3E AR Outlook: 11 December 2026. Center for Western Weather and Water Extremes (UC San Diego). publié 2026-12-11. https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026/ (consulté 2026-12-17; tier 2: academic or news)
+4. Atmospheric River Scale Forecasts. Center for Western Weather and Water Extremes (UC San Diego). https://cw3e.ucsd.edu/tools/forecasts/atmospheric-river-scale-forecasts/ (consulté 2026-12-17; tier 2: academic or news)
+5. What are atmospheric rivers?. National Oceanic and Atmospheric Administration (NOAA). publié 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (consulté 2026-12-17; tier 1: government or public registry)
+6. New Scale to Characterize Strength and Impacts of Atmospheric River Storms. U.S. Geological Survey (USGS). https://www.usgs.gov/news/new-scale-characterize-strength-and-impacts-atmospheric-river-storms (consulté 2026-12-17; tier 1: government or public registry)
 
 ## Citer cette page
 
-Mimirwiki. "Rivière atmosphérique." Version e7f82abf, 2026-12-03. https://mimirwiki.com/fr/wiki/atmospheric-river
+Mimirwiki. "Rivière atmosphérique." Version e923d4e3, 2026-12-17. https://mimirwiki.com/fr/wiki/atmospheric-river
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/atmospheric-river](https://mimirwiki.com/fr/wiki/atmospheric-river)

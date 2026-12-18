@@ -4,7 +4,7 @@ subtitle: "Agente de programação com IA multiplataforma em terminal da Charmbr
 canonical_url: https://mimirwiki.com/pt/wiki/charm-crush
 language: pt
 page_class: entity
-revision_sha256: a730071b11be95077ed6135d4a238659712f9c77b3931bd54b02f6fb3243983c
+revision_sha256: e3cae2ae76698206b27c0d0ac503b0167d59d27ad4735d8488ba7e93dd934707
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ O Crush v1.0.0 utiliza a Functional Source License 1.1 com MIT Future License (F
 
 ## Citar esta página
 
-Mimirwiki. "Crush (Charm)." Versão a730071b, 2026-12-13. https://mimirwiki.com/pt/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." Versão e3cae2ae, 2026-12-13. https://mimirwiki.com/pt/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/charm-crush](https://mimirwiki.com/pt/wiki/charm-crush)

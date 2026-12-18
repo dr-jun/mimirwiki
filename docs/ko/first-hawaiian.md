@@ -4,7 +4,7 @@ subtitle: "하와이 최대 상업은행 퍼스트 하와이안 뱅크를 보유
 canonical_url: https://mimirwiki.com/ko/wiki/first-hawaiian
 language: ko
 page_class: entity
-revision_sha256: af94e73b28b296f640779fbe523ddbc6b96389e5afe6389760b070c9bf6505c6
+revision_sha256: 7e57a0d8481e2cb2d99396c900f7b13d3a6a69169a9ae5b0c59559a0569d2fa0
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/first-hawaiian.jsonld
 translations:
   en: https://mimirwiki.com/wiki/first-hawaiian
+  ja: https://mimirwiki.com/ja/wiki/first-hawaiian
+  zh: https://mimirwiki.com/zh/wiki/first-hawaiian
+  es: https://mimirwiki.com/es/wiki/first-hawaiian
+  de: https://mimirwiki.com/de/wiki/first-hawaiian
+  fr: https://mimirwiki.com/fr/wiki/first-hawaiian
+  pt: https://mimirwiki.com/pt/wiki/first-hawaiian
+  ru: https://mimirwiki.com/ru/wiki/first-hawaiian
+  it: https://mimirwiki.com/it/wiki/first-hawaiian
+  hi: https://mimirwiki.com/hi/wiki/first-hawaiian
+  ar: https://mimirwiki.com/ar/wiki/first-hawaiian
 ---
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/first-hawaiian](https://mimirwiki.com/ko/wiki/first-hawaiian)
@@ -114,7 +124,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "퍼스트 하와이안 (First Hawaiian, Inc.)." 버전 af94e73b, 2026-12-12. https://mimirwiki.com/ko/wiki/first-hawaiian
+Mimirwiki. "퍼스트 하와이안 (First Hawaiian, Inc.)." 버전 7e57a0d8, 2026-12-12. https://mimirwiki.com/ko/wiki/first-hawaiian
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/first-hawaiian](https://mimirwiki.com/ko/wiki/first-hawaiian)

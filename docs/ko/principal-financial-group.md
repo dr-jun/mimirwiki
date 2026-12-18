@@ -4,7 +4,7 @@ subtitle: "미국 아이오와주 디모인에 본사를 둔 퇴직연금·보�
 canonical_url: https://mimirwiki.com/ko/wiki/principal-financial-group
 language: ko
 page_class: entity
-revision_sha256: b5f4958b2444c6e6c1f68bead3132bb903687774d1ef68e36f15f95c025fed50
+revision_sha256: fdfbd49f5521f1a3fbf2811852ca1d4c3ab6f34f7705bec490a18bde587ea02d
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/principal-financial-group.jsonld
 translations:
   en: https://mimirwiki.com/wiki/principal-financial-group
+  ja: https://mimirwiki.com/ja/wiki/principal-financial-group
+  zh: https://mimirwiki.com/zh/wiki/principal-financial-group
+  es: https://mimirwiki.com/es/wiki/principal-financial-group
+  de: https://mimirwiki.com/de/wiki/principal-financial-group
+  fr: https://mimirwiki.com/fr/wiki/principal-financial-group
+  pt: https://mimirwiki.com/pt/wiki/principal-financial-group
+  ru: https://mimirwiki.com/ru/wiki/principal-financial-group
+  it: https://mimirwiki.com/it/wiki/principal-financial-group
+  hi: https://mimirwiki.com/hi/wiki/principal-financial-group
+  ar: https://mimirwiki.com/ar/wiki/principal-financial-group
 ---
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/principal-financial-group](https://mimirwiki.com/ko/wiki/principal-financial-group)
@@ -114,7 +124,7 @@ ERISA 및 SEC Form 8-K 항목 5.04 규정에 따라 직원 퇴직연금 거래�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "프린시펄 파이낸셜 그룹 (Principal Financial Group)." 버전 b5f4958b, 2026-12-12. https://mimirwiki.com/ko/wiki/principal-financial-group
+Mimirwiki. "프린시펄 파이낸셜 그룹 (Principal Financial Group)." 버전 fdfbd49f, 2026-12-12. https://mimirwiki.com/ko/wiki/principal-financial-group
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/principal-financial-group](https://mimirwiki.com/ko/wiki/principal-financial-group)

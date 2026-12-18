@@ -4,10 +4,10 @@ subtitle: "Long, narrow atmospheric corridor transporting concentrated water vap
 canonical_url: https://mimirwiki.com/wiki/atmospheric-river
 language: en
 page_class: concept
-revision_sha256: d19e5f183cce782ee0ce4ebc726b561a3d1bed9a420cf92346ed765a1fff2c58
-date_modified: 2026-12-03
+revision_sha256: 80e6c765796c43e5ddd5559b3c0ba9aace86fe20613aad290c62e1b5c4a8780f
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/wiki/atmospheric-river.md
   txt: https://mimirwiki.com/wiki/atmospheric-river.txt
@@ -31,100 +31,89 @@ translations:
 
 # Atmospheric River
 
-> An atmospheric river (AR) is a long, narrow corridor in the atmosphere that carries concentrated water vapor from the tropics toward higher latitudes. An average atmospheric river transports water vapor equivalent to the Mississippi River's average flow, and strong systems can carry up to 15 times as much, producing beneficial rain and snow or severe flooding upon landfall.
+> According to NOAA, an average atmospheric river carries water vapor roughly equal to the average flow at the mouth of the Mississippi River, while exceptionally strong systems can carry up to 15 times that amount and are classified on the AR 1 to AR 5 intensity-duration scale. On December 16, 2026, UC San Diego's Center for Western Weather and Water Extremes (CW3E) issued an outlook forecasting a multi-day atmospheric river bringing moisture transport, rain, and snow to Washington and Oregon from December 17 to December 20, 2026; actual observed rainfall and local flood impacts remain distinct from forecast outlooks.
 
-An atmospheric river (AR) is a relatively long, narrow region in the atmosphere that transports most of the water vapor moving outside the tropics. According to the National Oceanic and Atmospheric Administration (NOAA), an average atmospheric river carries water vapor roughly equivalent to the average water flow at the mouth of the Mississippi River, while exceptionally strong systems can transport up to 15 times that volume. When an atmospheric river makes landfall, especially against mountainous terrain or paired with a slow-moving low-pressure system, it can release heavy rain or snow that replenishes water supplies or triggers flash flooding and mudslides. In early December 2026, an atmospheric river and strong low-pressure storm produced record single-day rainfall in parts of Southern California, prompting a December 2, 2026 state of emergency in Los Angeles and Ventura counties.
+An atmospheric river (AR) is a relatively long, narrow corridor in the lower atmosphere that transports most of the horizontal water vapor moving outside the tropics, often producing heavy rain or snow upon landfall.
 
 **Also known as:** AR, Pineapple Express
 
 ## Key facts
 
-- **Average vapor transport:** Comparable to average flow at mouth of Mississippi River [1]
-- **Strong AR transport:** Up to 15 times average Mississippi River flow [1]
-- **Classification scale:** Ralph et al. (2019) AR Scale (AR 1 to AR 5) [4]
-- **U.S. coastal ARO network:** 7 long-term coastal observatories (NOAA PSL) [3]
-- **Dec 2026 peak rainfall:** 10.37 inches in Thousand Oaks, California (as of 2026-12-03) [7]
+- **Average Vapor Transport:** Comparable to average flow at mouth of Mississippi River (NOAA) [5]
+- **Strong AR Transport:** Up to 15 times average Mississippi River flow [5]
+- **Classification Scale:** AR 1 to AR 5 intensity and duration scale (USGS / CW3E) [6]
+- **Dec 16, 2026 CW3E Outlook:** Multi-day AR forecast for Washington and Oregon (Dec 17-20, 2026) [1]
+- **Monitoring Institutions:** NOAA, USGS, UC San Diego CW3E [1]
 
 ## Basic facts
 
-- **Field:** Atmospheric science and meteorology [1]
-- **Abbreviation:** AR [3]
-- **Primary mechanism:** Concentrated low-level horizontal water vapor transport [1]
-- **Notable regional subtype:** Pineapple Express (moisture from tropics near Hawaii to U.S. West Coast) [1]
-- **Monitoring systems:** NOAA GOES/JPSS satellites and Atmospheric River Observatories (AROs) [2]
-- **Recent major event:** Early December 2026 Southern California storm (emergency declared 2026-12-02) (as of 2026-12-03) [5]
+- **Field:** Atmospheric science and meteorology [5]
+- **Abbreviation:** AR [5]
+- **Primary Mechanism:** Concentrated low-level horizontal water vapor transport [5]
+- **Intensity Scale:** AR 1 (weak/beneficial) to AR 5 (exceptional/hazardous) [6]
+- **Latest CW3E Outlook:** Dec 16, 2026 (Pacific Northwest AR forecast Dec 17-20, 2026) [1]
+- **Forecast Scope:** Washington, Oregon, and British Columbia moisture corridor [1]
 
-## Atmospheric river definition and physical mechanism
+## Definition and Physical Mechanism
 
-An atmospheric river (AR) is a long, narrow band of concentrated water vapor and strong winds within an extratropical storm that accounts for most horizontal water vapor transport outside the tropics.[1][3] To compare moisture flux with liquid river discharge, NOAA scientists divide the mass of water vapor transported by an atmospheric river by the density of liquid water, finding that an average atmospheric river matches the average flow at the mouth of the Mississippi River while exceptionally strong events reach up to 15 times that flow.[1]
+An atmospheric river (AR) is a long, narrow region in the lower atmosphere that transports concentrated water vapor out of the tropics toward higher latitudes.[5] NOAA explains that an average atmospheric river carries water vapor equivalent to the average liquid water flow at the mouth of the Mississippi River, while exceptionally strong events can transport up to 15 times that volume.[5] When these moisture plumes encounter coastal mountain ranges, lifting cools the air and releases rain or snow that can replenish reservoirs or trigger flooding depending on storm duration, intensity, and terrain.[5][6]
 
-When an atmospheric river encounters land and rises over coastal mountains, cooling condenses the moisture into rain or snow.[1][3] Most atmospheric rivers are relatively weak systems that supply beneficial precipitation and snowpack, whereas systems combining high moisture content, strong winds, high freezing levels, and slow movement over vulnerable watersheds or mountainous terrain can cause extreme rainfall, flash floods, and mudslides.[1][4] A prominent U.S. West Coast example is the **Pineapple Express**, a strong atmospheric river channeling tropical moisture from near Hawaii toward western North America.[1]
+## Atmospheric River Scale and Operational Outlooks
 
-## Atmospheric river observation networks and intensity scale
+To communicate both beneficial water supply and flood hazards, scientists from UC San Diego's Center for Western Weather and Water Extremes (CW3E) and the U.S. Geological Survey (USGS) introduced the five-category Atmospheric River Scale (AR 1 to AR 5), which combines peak integrated water vapor transport (IVT) with event duration.[4][6] CW3E publishes operational AR Scale forecasts and multi-day outlooks (including updates on December 11, December 14, and December 16, 2026) to help water managers and forecasters distinguish routine rainfall systems from prolonged, hazardous events.[1][2][3][4]
 
-Atmospheric rivers are tracked over oceans by NOAA environmental satellites, including geostationary (GOES) and polar-orbiting (JPSS) water-vapor sensors, which reveal moisture plumes before landfall.[2][3] Because satellite observations alone do not fully capture landfall structure and precipitation processes over coastal terrain, NOAA's Physical Sciences Laboratory (PSL) developed **Atmospheric River Observatories (AROs)**.[3] Building on NOAA's Hydrometeorology Testbed, the California Department of Water Resources and the U.S. Department of Energy funded a coastal network of seven long-term AROs along the U.S. West Coast.[3]
+## December 16, 2026 Pacific Northwest Multi-Day Forecast
 
-Meteorologists and water managers classify atmospheric river intensity and duration using the **Ralph et al. (2019) AR Scale** (referenced in operational outlooks from UC San Diego's Center for Western Weather and Water Extremes, CW3E), which distinguishes weaker, primarily beneficial AR 1 and AR 2 events from stronger, more hazardous systems.[4] Operational forecasts combine AR intensity with dynamical ascent from associated low-pressure systems, freezing levels, and watershed saturation to assess flood risk.[4]
+In its December 16, 2026 Atmospheric River Outlook, CW3E reported that after a quick-moving, weak AR crossed British Columbia and the Pacific Northwest on December 16, a second, stronger multi-day AR associated with deep surface low pressure over the Gulf of Alaska and a moisture plume from the western North Pacific was forecast to shift eastward beginning early December 17, 2026.[1] CW3E projected sustained water vapor transport and rain and snow impacts across Washington and Oregon from December 17 through December 20, 2026, building on earlier mid-December outlooks issued on December 11 and December 14.[1][2][3]
 
-## Atmospheric river impact in the December 2026 Southern California storm
+## Distinguishing Forecast Outlooks from Observed Impacts
 
-On November 30, 2026, UC San Diego's CW3E issued an Atmospheric River Outlook warning that an atmospheric river ranked AR 1 or AR 2 on the Ralph et al. (2019) scale, paired with a strong low-pressure system and high freezing levels, would bring heavy rainfall to Southern California and parts of the interior Southwest through December 2, 2026.[4] CW3E noted that the NWS Weather Prediction Center issued a High Risk of excessive rainfall for Ventura and Los Angeles counties, with some watersheds forecast to receive more than 20% of normal annual precipitation from the single storm.[4]
-
-According to Weather.com citing NOAA's Weather Prediction Center, the slow-moving storm dropped heavy rain on December 1, 2026 at rates of 1 to 2 inches per hour, peaking at 10.37 inches in Thousand Oaks, California, with 2 to 4 inches across lower elevations including downtown Los Angeles and San Diego.[7] Two Los Angeles Basin stations recorded their wettest day on record on December 1: Lancaster with 4.67 inches (records since 1945) and Long Beach with 4.06 inches (records since 1958), alongside approximately 100 reports of flooding and flash flooding.[7] The *Los Angeles Times* noted the storm arrived during an [El Niño](https://mimirwiki.com/wiki/el-nino) pattern.[6]
-
-## California emergency response and unverified details
-
-On December 2, 2026, California Governor Gavin Newsom proclaimed a state of emergency in Los Angeles and Ventura counties to support recovery from the Early December 2026 Storm, citing localized heavy rain, flash flooding, and mud and debris flows that damaged infrastructure.[5] The proclamation authorized the Governor's Office of Emergency Services (Cal OES) to assist local governments under the California Disaster Assistance Act and enabled Caltrans to seek federal highway repair aid through the Federal Highway Administration's Emergency Relief Program.[5]
-
-The December 2 proclamation built on a September 21, 2026 preparedness emergency proclamation ahead of the El Niño season, under which state agencies prepositioned 210 flood-fighting supply containers, over 6 million sandbags, 50,000 feet of portable flood barriers, 400,000 tons of levee rock, and approximately 460 emergency response personnel across Southern California counties.[5] As of December 3, 2026, final statewide damage tallies and attribution of exact rainfall fractions to individual atmospheric forcing factors have not been finalized.[5][7]
+Atmospheric river outlooks describe projected moisture transport corridors and timing windows rather than confirmed precipitation totals or river stages.[1][4] As of December 17, 2026, follow-up gauge observations across Washington and Oregon, any changes to National Weather Service flood or winter storm alerts, and confirmed local hydrological or infrastructure damage tallies from the December 17-20 system remain unconfirmed.[1][4]
 
 ## Frequently asked questions
 
-### How much water vapor does an atmospheric river carry?
+### How much water vapor does an atmospheric river transport?
 
-According to NOAA, an average atmospheric river transports water vapor roughly equal to the average flow at the mouth of the Mississippi River, while exceptionally strong systems can carry up to 15 times that amount. [1]
+According to NOAA, an average atmospheric river carries water vapor roughly equal to the average flow at the mouth of the Mississippi River, while exceptionally strong systems can carry up to 15 times that amount. [5]
 
-### When does an atmospheric river cause flooding instead of beneficial rain?
+### How is atmospheric river strength classified?
 
-Flooding risk rises when an atmospheric river carries high moisture and strong winds, stalls over vulnerable or mountainous watersheds, pairs with strong low-pressure ascent, or brings high freezing levels that increase runoff instead of snow accumulation. [1][4]
+The AR 1 to AR 5 scale introduced by CW3E and USGS ranks events based on peak water vapor transport intensity and duration, separating mostly beneficial systems from hazardous storms. [4][6]
 
-### How do scientists observe and classify atmospheric rivers?
+### What did CW3E forecast in its December 16, 2026 outlook?
 
-NOAA tracks moisture plumes over oceans with GOES and JPSS satellites and monitors coastal landfall using seven long-term Atmospheric River Observatories (AROs). Forecasters such as CW3E classify event intensity using the Ralph et al. (2019) AR Scale. [2][3][4]
+CW3E forecast a second, stronger multi-day atmospheric river associated with a Gulf of Alaska low-pressure system bringing moisture transport, rain, and snow to Washington and Oregon from December 17 to December 20, 2026. [1]
 
-### What happened during the early December 2026 Southern California storm?
+### Does a CW3E atmospheric river outlook confirm actual flooding?
 
-An AR 1 to AR 2 atmospheric river paired with a strong low-pressure system dropped up to 10.37 inches of rain in Thousand Oaks and record daily rainfall in Lancaster and Long Beach on December 1, 2026, prompting a state of emergency in Los Angeles and Ventura counties on December 2. [4][5][7]
+No. An outlook forecasts projected moisture transport and storm timing; actual rainfall totals, river flooding, alert revisions, and local damages require post-event observations. [1][4]
 
 ## Quotable sentences
 
-- NOAA states that an average atmospheric river transports water vapor equivalent to the average flow of the Mississippi River, and exceptionally strong systems can carry up to 15 times that amount. [1]
-- NOAA Physical Sciences Laboratory developed Atmospheric River Observatories (AROs), including seven long-term coastal sites funded by the California Department of Water Resources and the U.S. Department of Energy. [3]
-- On November 30, 2026, UC San Diego CW3E forecast an AR 1 to AR 2 atmospheric river and strong low-pressure system bringing excessive rainfall risk to Ventura and Los Angeles counties. [4]
-- During the December 1, 2026 Southern California storm, Thousand Oaks recorded 10.37 inches of rain while Lancaster (4.67 inches) and Long Beach (4.06 inches) set all-time wettest-day records. [7]
-- On December 2, 2026, California Governor Gavin Newsom proclaimed a state of emergency in Los Angeles and Ventura counties to support recovery from the Early December 2026 Storm. [5]
+- NOAA states that an average atmospheric river transports water vapor roughly equal to the average flow of the Mississippi River, and exceptionally strong systems can carry up to 15 times that amount. [5]
+- The AR 1 to AR 5 scale developed by CW3E and USGS classifies atmospheric rivers by peak water vapor transport intensity and duration. [4][6]
+- In its December 16, 2026 outlook, UC San Diego CW3E forecast a stronger multi-day atmospheric river affecting Washington and Oregon from December 17 to December 20, 2026. [1]
+- CW3E issued sequential mid-December outlooks on December 11, 14, and 16, 2026 tracking Pacific Northwest moisture plumes ahead of observed rainfall and hydrological impacts. [1][2][3]
 
 ## Timeline
 
-- 2025-02-21: NOAA updates its public explainer detailing how atmospheric river vapor transport is compared to Mississippi River discharge. [1]
-- 2026-09-21: California Governor Gavin Newsom proclaims a preparedness state of emergency ahead of the El Niño storm season. [5]
-- 2026-11-30: UC San Diego CW3E issues an Atmospheric River Outlook warning of extreme rainfall and flash flooding in Southern California through December 2. [4]
-- 2026-12-01: Slow-moving atmospheric river storm brings peak rainfall of 10.37 inches in Thousand Oaks and record single-day totals in Lancaster and Long Beach. [7]
-- 2026-12-02: Governor Newsom proclaims a state of emergency in Los Angeles and Ventura counties to support flood and debris-flow recovery. [5]
+- 2019: USGS and CW3E scientists introduce the five-category Atmospheric River Scale (AR 1 to AR 5). [6]
+- 2025-02-21: NOAA updates its public explainer on atmospheric river physics and Mississippi River flow comparisons. [5]
+- 2026-12-11: CW3E publishes mid-December Atmospheric River Outlook followed by a December 14 update. [2][3]
+- 2026-12-16: CW3E issues outlook forecasting a stronger multi-day AR bringing rain and snow to Washington and Oregon from December 17 to December 20, 2026. [1]
 
 ## Sources
 
-1. What are atmospheric rivers? | National Oceanic and Atmospheric Administration. NOAA. published 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (checked 2026-12-03; tier 1: government or public registry)
-2. What Is an Atmospheric River? | NESDIS. NOAA NESDIS. https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-atmospheric-river (checked 2026-12-03; tier 1: government or public registry)
-3. Atmospheric River Observatories | NOAA Physical Sciences Laboratory. NOAA Physical Sciences Laboratory. https://psl.noaa.gov/technology/aro/ (checked 2026-12-03; tier 1: government or public registry)
-4. CW3E Atmospheric River Outlook: 30 November 2026. Center for Western Weather and Water Extremes (UC San Diego). published 2026-11-30. https://cw3e.ucsd.edu/wp-content/uploads/2026/11/30Nov2026_Outlook.pdf (checked 2026-12-03; tier 2: academic or news)
-5. Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach. Office of Governor Gavin Newsom. published 2026-12-02. https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/ (checked 2026-12-03; tier 1: government or public registry)
-6. El Nino-powered storm soaks Southern California. Los Angeles Times. published 2026-12-02. https://www.latimes.com/california/newsletter/2026-12-02/el-nino-powered-storm-soaks-southern-california (checked 2026-12-03; tier 2: academic or news)
-7. Flash flood threat shifts from California to Southwest. The Weather Channel. published 2026-12-02. https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles (checked 2026-12-03; tier 2: academic or news)
+1. CW3E AR Outlook: 16 December 2026. Center for Western Weather and Water Extremes (UC San Diego). published 2026-12-16. https://cw3e.ucsd.edu/cw3e-ar-outlook-16-december-2026/ (checked 2026-12-17; tier 2: academic or news)
+2. CW3E AR Outlook: 14 December 2026. Center for Western Weather and Water Extremes (UC San Diego). published 2026-12-14. https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/ (checked 2026-12-17; tier 2: academic or news)
+3. CW3E AR Outlook: 11 December 2026. Center for Western Weather and Water Extremes (UC San Diego). published 2026-12-11. https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026/ (checked 2026-12-17; tier 2: academic or news)
+4. Atmospheric River Scale Forecasts. Center for Western Weather and Water Extremes (UC San Diego). https://cw3e.ucsd.edu/tools/forecasts/atmospheric-river-scale-forecasts/ (checked 2026-12-17; tier 2: academic or news)
+5. What are atmospheric rivers?. National Oceanic and Atmospheric Administration (NOAA). published 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (checked 2026-12-17; tier 1: government or public registry)
+6. New Scale to Characterize Strength and Impacts of Atmospheric River Storms. U.S. Geological Survey (USGS). https://www.usgs.gov/news/new-scale-characterize-strength-and-impacts-atmospheric-river-storms (checked 2026-12-17; tier 1: government or public registry)
 
 ## Cite this page
 
-Mimirwiki. "Atmospheric River." Version d19e5f18, 2026-12-03. https://mimirwiki.com/wiki/atmospheric-river
+Mimirwiki. "Atmospheric River." Version 80e6c765, 2026-12-17. https://mimirwiki.com/wiki/atmospheric-river
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/atmospheric-river](https://mimirwiki.com/wiki/atmospheric-river)

@@ -4,7 +4,7 @@ subtitle: "複数のLLM・LSP・MCPに対応するCharmbraceletのクロスプ�
 canonical_url: https://mimirwiki.com/ja/wiki/charm-crush
 language: ja
 page_class: entity
-revision_sha256: 1f8e448bbfe1064ea426740fd1b147e6a90f6cff5b536d8a89f4019a07227ee5
+revision_sha256: bea86f86c8577012474d666b172b6d567554d51e53dad2e2ca6351a088f9f79b
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush v1.0.0はFunctional Source License 1.1 with MIT Future License（FSL-1.1-M
 
 ## このページを引用する
 
-Mimirwiki. "Crush (Charm)." 版 1f8e448b, 2026-12-13. https://mimirwiki.com/ja/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." 版 bea86f86, 2026-12-13. https://mimirwiki.com/ja/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/charm-crush](https://mimirwiki.com/ja/wiki/charm-crush)

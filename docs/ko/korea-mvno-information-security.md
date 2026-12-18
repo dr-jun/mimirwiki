@@ -4,7 +4,7 @@ subtitle: "도매제공 이동통신 재판매 사업자(MVNO)의 가입자 데�
 canonical_url: https://mimirwiki.com/ko/wiki/korea-mvno-information-security
 language: ko
 page_class: entity
-revision_sha256: fcc53203b37f7c2c79ad8459b854b260423ee6007f840055e4eeb4376ca6fab2
+revision_sha256: 3d8fe96c268fa5e0a96c85c51242360cdeee9555bf068bb4b02b1bd37c7fad97
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/korea-mvno-information-security.jsonld
 translations:
   en: https://mimirwiki.com/wiki/korea-mvno-information-security
+  ja: https://mimirwiki.com/ja/wiki/korea-mvno-information-security
+  zh: https://mimirwiki.com/zh/wiki/korea-mvno-information-security
+  es: https://mimirwiki.com/es/wiki/korea-mvno-information-security
+  de: https://mimirwiki.com/de/wiki/korea-mvno-information-security
+  fr: https://mimirwiki.com/fr/wiki/korea-mvno-information-security
+  pt: https://mimirwiki.com/pt/wiki/korea-mvno-information-security
+  ru: https://mimirwiki.com/ru/wiki/korea-mvno-information-security
+  it: https://mimirwiki.com/it/wiki/korea-mvno-information-security
+  hi: https://mimirwiki.com/hi/wiki/korea-mvno-information-security
+  ar: https://mimirwiki.com/ar/wiki/korea-mvno-information-security
 ---
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/korea-mvno-information-security](https://mimirwiki.com/ko/wiki/korea-mvno-information-security)
@@ -110,7 +120,7 @@ KISA 모의해킹을 포함해 주요 보안 취약점 보완 이행 여부, 정
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국 알뜰폰 사업자 정보보호." 버전 fcc53203, 2026-12-12. https://mimirwiki.com/ko/wiki/korea-mvno-information-security
+Mimirwiki. "한국 알뜰폰 사업자 정보보호." 버전 3d8fe96c, 2026-12-12. https://mimirwiki.com/ko/wiki/korea-mvno-information-security
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-mvno-information-security](https://mimirwiki.com/ko/wiki/korea-mvno-information-security)

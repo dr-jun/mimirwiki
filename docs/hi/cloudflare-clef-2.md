@@ -4,7 +4,7 @@ subtitle: "Workers AI पर Cloudflare का दूसरी पीढ़ी �
 canonical_url: https://mimirwiki.com/hi/wiki/cloudflare-clef-2
 language: hi
 page_class: entity
-revision_sha256: 97d4dcb10794ebab660956c1db967facdfbe727538c1822909b2a9c43d4b35ca
+revision_sha256: 748adcb7b9c50369247541d9aa9f661a6a519bfd94b57c5e26dd5812d7d75b02
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Clef 2 प्रति अनुरोध अधिकतम 32 छविया�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Clef 2 (Cloudflare)." संस्करण 97d4dcb1, 2026-12-13. https://mimirwiki.com/hi/wiki/cloudflare-clef-2
+Mimirwiki. "Clef 2 (Cloudflare)." संस्करण 748adcb7, 2026-12-13. https://mimirwiki.com/hi/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/cloudflare-clef-2](https://mimirwiki.com/hi/wiki/cloudflare-clef-2)

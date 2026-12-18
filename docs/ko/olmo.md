@@ -4,7 +4,7 @@ subtitle: "앨런 인공지능 연구소(Ai2)가 가중치·학습 데이터·�
 canonical_url: https://mimirwiki.com/ko/wiki/olmo
 language: ko
 page_class: entity
-revision_sha256: 4573a7a93fb1693131020f22a254f12aaca07e965aab2bc092eef519d97dce4f
+revision_sha256: 9f54a4a7fa4cebf93420116ea1ded4243abb1e5ec55df9c82bd03f2c772d78d7
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ Ai2는 차세대 올모 사전학습을 마친 뒤 2026년 12월 10일 발표 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "올모 (Olmo, Open Language Model)." 버전 4573a7a9, 2026-12-13. https://mimirwiki.com/ko/wiki/olmo
+Mimirwiki. "올모 (Olmo, Open Language Model)." 버전 9f54a4a7, 2026-12-13. https://mimirwiki.com/ko/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/olmo](https://mimirwiki.com/ko/wiki/olmo)

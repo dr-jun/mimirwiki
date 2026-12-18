@@ -4,7 +4,7 @@ subtitle: "Семейство открытых языковых моделей A
 canonical_url: https://mimirwiki.com/ru/wiki/olmo
 language: ru
 page_class: entity
-revision_sha256: 2bf8a8d48be8f9111cc242cffd243efffa4833c932cf3d33ad92ca7d798f9745
+revision_sha256: d74e50cd93894c12a28443c38ac52003e1823716112e6117ec16a870ac3cf1fe
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ Ai2 и Google Cloud предобучили ее на 14 трлн токенов 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Olmo (Open Language Model, OLMo)." Версия 2bf8a8d4, 2026-12-13. https://mimirwiki.com/ru/wiki/olmo
+Mimirwiki. "Olmo (Open Language Model, OLMo)." Версия d74e50cd, 2026-12-13. https://mimirwiki.com/ru/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/olmo](https://mimirwiki.com/ru/wiki/olmo)

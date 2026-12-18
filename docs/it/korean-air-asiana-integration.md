@@ -1,13 +1,13 @@
 ---
 title: "Integrazione tra Korean Air e Asiana Airlines"
-subtitle: "Integrazione societaria, operativa, dei codici di volo e delle miglia in vista del lancio unificato del 17 dicembre 2026"
+subtitle: "Integrazione aziendale e operativa culminata nel lancio della Korean Air unificata il 17 dicembre 2026"
 canonical_url: https://mimirwiki.com/it/wiki/korean-air-asiana-integration
 language: it
 page_class: entity
-revision_sha256: 33247a901e4857b33cb051dc0da383fbff9d13da699978713d2e516ca0dfc84f
-date_modified: 2026-12-13
+revision_sha256: 82e241d75562dbba912f6bfa9163aeab6ec84645d22e4c01dd01d538e7290bc4
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/it/wiki/korean-air-asiana-integration.md
   txt: https://mimirwiki.com/it/wiki/korean-air-asiana-integration.txt
@@ -31,98 +31,91 @@ translations:
 
 # Integrazione tra Korean Air e Asiana Airlines
 
-> Avviata nel novembre 2020 e autorizzata da 13 autorità estere della concorrenza e dalla Fair Trade Commission della Corea del Sud entro dicembre 2024, la fusione tra Korean Air e Asiana Airlines è entrata nella fase finale di integrazione societaria dopo l'approvazione del contratto di fusione da parte di entrambi i consigli di amministrazione nel maggio 2026 e l'autorizzazione condizionata del Ministero del Territorio, delle Infrastrutture e dei Trasporti il 25 giugno 2026. In vista del lancio del 17 dicembre 2026, Korean Air ha eseguito dal 2 novembre al 3 dicembre la migrazione delle prenotazioni e la riassegnazione dei codici di volo (REAC) per i biglietti Asiana in partenza dal 17 dicembre in poi.
+> Sei anni e un mese dopo la decisione di Korean Air di acquisire Asiana Airlines nel novembre 2020, il Ministero del Territorio, delle Infrastrutture e dei Trasporti della Corea del Sud (MOLIT) ha approvato il Certificato di Operatore Aereo (AOC) unificato il 16 dicembre 2026, e Korean Air ha annunciato ufficialmente il lancio della Korean Air unificata il 17 dicembre 2026. In vista del lancio, Korean Air ha firmato il contratto di fusione nel maggio 2026, ha tenuto riunioni informative per gli azionisti a giugno e ha effettuato la migrazione delle prenotazioni e la conversione dei numeri di volo per le partenze successive al 17 dicembre; le regole di conversione delle miglia seguono le comunicazioni ufficiali ai clienti.
 
-L'integrazione tra Korean Air e Asiana Airlines è il processo pluriennale di fusione societaria, operativa, dei sistemi di prenotazione e dei programmi fedeltà che unisce le due maggiori compagnie aeree tradizionali della Corea del Sud in una Korean Air unificata, il cui lancio è previsto per il 17 dicembre 2026.
+L'integrazione tra Korean Air e Asiana Airlines e la fusione aziendale, delle operazioni di volo, delle prenotazioni e dei programmi fedelta che unisce le attivita passeggeri e cargo dei due maggiori vettori aerei a servizio completo della Corea del Sud nella Korean Air unificata, ufficialmente lanciata il 17 dicembre 2026.
 
-**Noto anche come:** Fusione Korean Air Asiana, Lancio di Korean Air unificata
+**Noto anche come:** Fusione Korean Air Asiana, Lancio della Korean Air unificata
 
 ## Fatti chiave
 
-- **Data prevista di lancio:** 17 dicembre 2026 (Korean Air unificata) [1]
-- **Contratto di fusione:** Approvato dai CdA il 13 maggio; firmato il 14 maggio 2026 [1]
-- **Autorizzazione MOLIT:** Approvazione condizionata il 25 giugno 2026 [6]
-- **Finestra di migrazione REAC:** 2 nov. - 3 dic. 2026 (voli dal 17 dic. in poi) [2]
-- **Stato del piano miglia:** Piano finale di integrazione approvato a sett. 2026 [3]
+- **Data di lancio ufficiale:** 17 dicembre 2026 (Korean Air unificata) [1]
+- **Tempo trascorso:** 6 anni e 1 mese dalla delibera del novembre 2020 [1]
+- **Approvazione AOC:** Il MOLIT ha approvato il Certificato di Operatore Aereo unificato il 16 dic 2026 [4]
+- **Contratto di fusione:** Firmato nel maggio 2026 (annunciato il 13 maggio 2026) [2]
+- **Migrazione delle prenotazioni:** Prenotazioni e numeri di volo di Asiana trasferiti prima del 17 dic [3]
 
 ## Dati essenziali
 
-- **Compagnia incorporante:** Korean Air [1]
-- **Compagnia incorporata:** Asiana Airlines [1]
-- **Avvio del processo:** Novembre 2020 (accordo di sottoscrizione azioni KDB) [1]
-- **Via libera antitrust:** 13 autorità estere + FTC coreana (entro dic. 2024) [6]
-- **Autorizzazione MOLIT:** 25 giugno 2026 (condizionata) [6]
-- **Lancio programmato:** 17 dicembre 2026 (al 2026-12-13) [1]
+- **Vettore superstite:** Korean Air (Korean Air unificata) [1]
+- **Vettore incorporato:** Asiana Airlines [1]
+- **Processo avviato:** Novembre 2020 [1]
+- **Contratto di fusione:** Maggio 2026 [2]
+- **Approvazione AOC MOLIT:** 16 dicembre 2026 [4]
+- **Lancio ufficiale:** 17 dicembre 2026 [1]
 
-## Contesto e tappe regolatorie
+## Lancio della Korean Air unificata del 17 dicembre 2026
 
-L'integrazione tra Korean Air e Asiana Airlines è iniziata nel novembre 2020, quando la Korea Development Bank ha deciso di vendere Asiana Airlines, in difficoltà finanziarie, a Korean Air a seguito di finanziamenti pubblici pandemici per 3,6 trilioni di won.[1][6] Dopo aver ottenuto entro dicembre 2024 le autorizzazioni sul controllo delle concentrazioni da 13 autorità estere della concorrenza (tra cui Stati Uniti, Unione europea, Regno Unito e Giappone) e dalla Fair Trade Commission della Corea del Sud, Asiana ha operato come controllata di Korean Air durante il periodo di transizione.[5][6]
+Il 17 dicembre 2026, Korean Air ha annunciato ufficialmente il completamento delle procedure di integrazione con Asiana Airlines e il lancio della Korean Air unificata, segnando sei anni e un mese dalla delibera di acquisizione del novembre 2020 durante la crisi del settore aeronautico dovuta al COVID-19.[1][6] Il giorno precedente, il 16 dicembre 2026, il Ministero del Territorio, delle Infrastrutture e dei Trasporti della Corea del Sud (MOLIT) ha concesso l'approvazione del Certificato di Operatore Aereo (AOC) unificato, completando la preparazione operativa finale.[4] In un discorso inaugurale pubblicato sul sito web di Korean Air il 17 dicembre, il presidente del gruppo Hanjin Walter Cho ha sottolineato la sicurezza assoluta e il servizio incentrato sul cliente come valori fondamentali della compagnia di bandiera unificata.[1]
 
-Il 13 maggio 2026 i consigli di amministrazione di Korean Air e Asiana Airlines hanno approvato un contratto formale di fusione (firmato il 14 maggio) che fissa il 17 dicembre 2026 come data di lancio unificato, circa cinque anni e mezzo dopo l'accordo di sottoscrizione azionaria del novembre 2020.[1][6] Il 25 giugno 2026 il Ministero sudcoreano del Territorio, delle Infrastrutture e dei Trasporti (MOLIT) ha concesso l'approvazione condizionata alla fusione societaria ai sensi dell'Aviation Business Act, richiamando le ispezioni in corso sulla sicurezza operativa e i permessi aeronautici esteri.[6][7]
+## Contratto di fusione del 2026 e tappe per gli azionisti
 
-## Migrazione delle prenotazioni e cambio dei codici di volo
+A seguito di revisioni normative pluriennali, Korean Air e Asiana Airlines hanno stipulato un contratto di fusione formale annunciato il 13 maggio 2026, che ha fissato al 17 dicembre 2026 la data di lancio unificata.[2][6] Il 19 giugno 2026, Asiana Airlines ha tenuto una riunione informativa per gli azionisti illustrando in dettaglio la struttura, il calendario legale e i principali termini operativi della fusione aziendale.[5] L'agenzia di stampa Yonhap News ha documentato l'intera cronologia pluriennale che ha portato all'integrazione finale del 17 dicembre 2026.[6]
 
-Per preparare i passeggeri al passaggio operativo del 17 dicembre 2026, Korean Air ha annunciato il 14 settembre 2026 un programma di riprotezione (REAC) attivo dal 2 novembre al 3 dicembre 2026.[2] La procedura ha migrato nel sistema di Korean Air le prenotazioni esistenti e i biglietti emessi di Asiana Airlines con data di partenza uguale o successiva al 17 dicembre 2026 e ha convertito i numeri di volo Asiana in numeri di volo Korean Air.[2]
+## Trasferimento delle prenotazioni, numeri di volo e regole per le miglia
 
-Gli avvisi delle agenzie di viaggio diffusi a fine ottobre 2026 hanno analogamente informato i titolari dei biglietti che le prenotazioni Asiana per partenze dal 17 dicembre in avanti sarebbero state trasferite prima del lancio ai numeri di volo e ai record di prenotazione di Korean Air per garantire la continuità del servizio.[2][4]
+Per preparare i passeggeri alle operazioni unificate, il 14 settembre 2026 Korean Air ha annunciato un programma di migrazione delle prenotazioni e di conversione dei numeri di volo che trasferisce le prenotazioni e i numeri di volo di Asiana Airlines per le partenze successive al lancio nel sistema di Korean Air.[3] Si consiglia ai passeggeri in possesso di biglietti esistenti o di miglia frequent flyer accumulate di verificare i relativi standard sui numeri di volo, sui servizi aeroportuali e sulla conversione delle miglia tramite le comunicazioni ufficiali ai clienti del vettore.[1][3]
 
-## Integrazione delle miglia e conto alla rovescia finale
+## Metriche operative post-lancio non confermate
 
-Il 15 settembre 2026 Korean Air ha annunciato l'approvazione definitiva del piano di integrazione delle miglia Korean Air-Asiana, definendo il quadro per la gestione dei saldi miglia dei frequent flyer tra i due vettori.[3] Nel giugno 2026 Korean Air ha inoltre tenuto un briefing per gli azionisti illustrando le principali tappe legali, operative e di integrazione in vista della data di efficacia della fusione.[7]
-
-Al 13 dicembre 2026 (quattro giorni prima del lancio previsto per il 17 dicembre), i media nazionali hanno riepilogato i sei anni di cronologia della fusione, dal novembre 2020 fino ai preparativi finali pre-lancio.[5]
-
-## Esiti del giorno del lancio non ancora confermati
-
-Al 13 dicembre 2026 restano da confermare l'esecuzione effettiva nel giorno del lancio del 17 dicembre, l'andamento della transizione presso i terminal aeroportuali e i banchi check-in, nonché gli adeguamenti operativi in tempo reale per singola rotta dopo l'integrazione completa.[2][5][6]
+Poiche la Korean Air unificata e stata lanciata ufficialmente il 17 dicembre 2026, i progressi della transizione operativa rotta per rotta e i primi indicatori di performance in loco negli aeroporti dopo il lancio rimangono non confermati fino alla pubblicazione dei dati operativi successivi al lancio.[1][4][6]
 
 ## Domande frequenti
 
-### Quando è previsto il lancio della Korean Air unificata?
+### Quando e stata lanciata ufficialmente la Korean Air unificata?
 
-Korean Air e Asiana Airlines hanno firmato il contratto di fusione nel maggio 2026 e hanno fissato il lancio della Korean Air unificata per il 17 dicembre 2026. [1][6]
+Korean Air ha annunciato ufficialmente il lancio della Korean Air unificata il 17 dicembre 2026, in seguito all'approvazione da parte del MOLIT del Certificato di Operatore Aereo unificato il 16 dicembre 2026. [1][4]
 
-### Cosa succede alle prenotazioni esistenti di Asiana Airlines per voli dal 17 dicembre 2026 in poi?
+### Quanto tempo e durata l'integrazione tra Korean Air e Asiana Airlines?
 
-Dal 2 novembre al 3 dicembre 2026 Korean Air ha condotto la procedura di riprotezione (REAC) per migrare le prenotazioni e i biglietti Asiana in partenza dal 17 dicembre in poi nel sistema di Korean Air e convertire i numeri di volo verso Korean Air. [2][4]
+Il lancio ufficiale del 17 dicembre 2026 e avvenuto sei anni e un mese dopo la decisione di Korean Air del novembre 2020 di acquisire Asiana Airlines. [1][6]
 
-### Quali autorizzazioni regolatorie erano necessarie prima del lancio della fusione?
+### Come sono state gestite le prenotazioni e i numeri di volo di Asiana Airlines per il lancio?
 
-I via libera della concorrenza da parte di 13 autorità estere e della Fair Trade Commission della Corea si sono conclusi entro dicembre 2024, seguiti dall'approvazione condizionata alla fusione societaria da parte del Ministero del Territorio, delle Infrastrutture e dei Trasporti il 25 giugno 2026. [5][6]
+Korean Air ha annunciato nel settembre 2026 che i registri delle prenotazioni e i numeri di volo di Asiana Airlines per i viaggi successivi al lancio sarebbero stati migrati nel sistema di Korean Air, con i dettagli forniti nelle comunicazioni ufficiali ai clienti. [3]
 
-### Il piano di integrazione delle miglia è stato approvato?
+### Quale approvazione normativa ha preceduto immediatamente il lancio del 17 dicembre?
 
-Sì. Korean Air ha annunciato l'approvazione definitiva del piano di integrazione delle miglia Korean Air-Asiana il 15 settembre 2026, con i dettagli specifici di conversione e utilizzo pubblicati tramite avvisi ufficiali della compagnia. [3]
+Il 16 dicembre 2026, il Ministero del Territorio, delle Infrastrutture e dei Trasporti della Corea del Sud (MOLIT) ha approvato il Certificato di Operatore Aereo (AOC) unificato per la Korean Air unificata. [4]
 
 ## Frasi citabili
 
-- I consigli di amministrazione di Korean Air e Asiana Airlines hanno approvato il contratto di fusione il 13 maggio 2026, fissando il 17 dicembre 2026 come data di lancio della Korean Air unificata. [1][6]
-- Il Ministero sudcoreano del Territorio, delle Infrastrutture e dei Trasporti ha concesso l'approvazione condizionata alla fusione societaria il 25 giugno 2026, dopo i via libera della concorrenza di 13 autorità estere e della FTC coreana entro dicembre 2024. [5][6]
-- Dal 2 novembre al 3 dicembre 2026 Korean Air ha eseguito la migrazione REAC per trasferire le prenotazioni Asiana e convertire i numeri di volo per le partenze dal 17 dicembre 2026 in poi. [2][4]
-- Il 15 settembre 2026 Korean Air ha annunciato l'approvazione definitiva del piano di integrazione delle miglia con Asiana Airlines. [3]
+- Korean Air ha annunciato ufficialmente il lancio della Korean Air unificata il 17 dicembre 2026, sei anni e un mese dopo la delibera di acquisizione del novembre 2020. [1][6]
+- Il 16 dicembre 2026, il Ministero del Territorio, delle Infrastrutture e dei Trasporti della Corea del Sud (MOLIT) ha approvato il Certificato di Operatore Aereo (AOC) unificato in vista del lancio. [4]
+- Korean Air e Asiana Airlines hanno annunciato il loro contratto di fusione formale il 13 maggio 2026 e hanno tenuto una riunione informativa per gli azionisti il 19 giugno 2026 delineando i principali termini della fusione. [2][5]
+- Korean Air ha annunciato il 14 settembre 2026 la migrazione dei registri delle prenotazioni di Asiana Airlines e le conversioni dei numeri di volo in vista del lancio del 17 dicembre. [3]
 
 ## Cronologia
 
-- 2020-11-17: Korean Air e Asiana Airlines firmano un accordo di sottoscrizione di nuove azioni avviando il processo di acquisizione. [1][6]
-- 2026-05-13: I consigli di amministrazione di Korean Air e Asiana Airlines approvano il contratto di fusione puntando al lancio unificato del 17 dicembre 2026. [1]
-- 2026-06-25: Il Ministero del Territorio, delle Infrastrutture e dei Trasporti concede l'approvazione condizionata alla fusione societaria ai sensi dell'Aviation Business Act. [6]
-- 2026-09-14: Korean Air annuncia la migrazione delle prenotazioni REAC e la conversione dei codici di volo dal 2 novembre al 3 dicembre per i voli Asiana in partenza dal 17 dicembre in poi. [2]
-- 2026-09-15: Korean Air annuncia l'approvazione definitiva del piano di integrazione delle miglia tra Korean Air e Asiana. [3]
-- 2026-12-13: A quattro giorni dal lancio previsto per il 17 dicembre, i media sudcoreani ripercorrono i sei anni di cronologia dell'integrazione. [5]
+- 2020-11: Korean Air delibera di acquisire Asiana Airlines durante la crisi del settore aeronautico dovuta al COVID-19. [1][6]
+- 2026-05-13: Korean Air e Asiana Airlines annunciano il loro contratto di fusione fissando al 17 dicembre 2026 la data di lancio unificata. [2]
+- 2026-06-19: Asiana Airlines tiene una riunione informativa per gli azionisti dettagliando i principali termini e procedure della fusione. [5]
+- 2026-09-14: Korean Air annuncia la migrazione delle prenotazioni di Asiana e le modifiche ai numeri di volo in vista del lancio unificato. [3]
+- 2026-12-16: Il Ministero del Territorio, delle Infrastrutture e dei Trasporti (MOLIT) approva il Certificato di Operatore Aereo (AOC) della Korean Air unificata. [4]
+- 2026-12-17: La Korean Air unificata viene lanciata ufficialmente con un discorso inaugurale del presidente del gruppo Hanjin Walter Cho. [1][6]
 
 ## Fonti
 
-1. 대한항공, 아시아나항공 합병계약 체결…2026년 12월 17일 통합 대한항공 출범. 대한항공 뉴스룸. pubblicato 2026-05-13. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5-%ED%95%A9%EB%B3%91%EA%B3%84%EC%95%BD-%EC%B2%B4%EA%B2%B0-2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC/ (verificato 2026-12-13; tier 3: official site)
-2. 대한항공, 통합 항공사 출범 준비 본격화…아시아나항공 예약 이관 및 편명 변경(REAC) 안내. 대한항공 뉴스룸. pubblicato 2026-09-14. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%86%B5%ED%95%A9-%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%B6%9C%EB%B2%94-%EC%A4%80%EB%B9%84-%EB%B3%B8%EA%B2%A9%ED%99%94-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD/ (verificato 2026-12-13; tier 3: official site)
-3. 대한항공, 아시아나항공 마일리지 통합방안 최종 승인 발표. 대한항공 뉴스룸. pubblicato 2026-09-15. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5-%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80-%ED%86%B5%ED%95%A9%EB%B0%A9%EC%95%88-%EC%B5%9C%EC%A2%85-%EC%8A%B9 (verificato 2026-12-13; tier 3: official site)
-4. 아시아나항공 항공권 예약 정보 이전 안내. 와이페이모어. pubblicato 2026-10-30. https://www.whypaymore.co.kr/d/help/notices/1988 (verificato 2026-12-13; tier 2: academic or news)
-5. 통합 대한항공 출범 D-4 합병 일지. 연합뉴스. pubblicato 2026-12-13. https://www.yna.co.kr/view/AKR20261211146100003 (verificato 2026-12-13; tier 2: academic or news)
-6. 국토부, 대한항공·아시아나항공 법인 합병 조건부 인가. 연합뉴스. pubblicato 2026-06-25. https://www.yna.co.kr/view/AKR20260625144500003 (verificato 2026-12-13; tier 2: academic or news)
-7. 대한항공 합병 관련 주요 내용 설명 (주주간담회 IR 자료). 대한항공 (IR 자료). pubblicato 2026-06-19. https://file.alphasquare.co.kr/media/pdfs/company-ir/20260619%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5_%ED%95%A9%EB%B3%91_%EA%B4%80%EB%A0%A8_%EC%A3%BC%EC%9A%94_%EB%82%B4%EC%9A%A9_%EC%84%A4%EB%AA%85.pdf (verificato 2026-12-13; tier 3: official site)
+1. Unified Korean Air Launches on December 17, 2026. Korean Air Newsroom. pubblicato 2026-12-17. https://news.koreanair.com/2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC-%ED%86%B5%ED%95%A9-%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%B6%9C%EB%B2%94-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%ED%95%AD%EA%B3%B5%EC%82%B0%EC%97%85/ (verificato 2026-12-17; tier 3: official site)
+2. Korean Air Signs Merger Contract with Asiana Airlines for December 17, 2026 Launch. Korean Air Newsroom. pubblicato 2026-05-13. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5-%ED%95%A9%EB%B3%91%EA%B3%84%EC%95%BD-%EC%B2%B4%EA%B2%B0-2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC (verificato 2026-12-17; tier 3: official site)
+3. Korean Air Launches Integration Preparations: Asiana Reservation Migration and Flight Number Changes. Korean Air Newsroom. pubblicato 2026-09-14. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%86%B5%ED%95%A9-%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%B6%9C%EB%B2%94-%EC%A4%80%EB%B9%84-%EB%B3%B8%EA%B2%A9%ED%99%94-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD/ (verificato 2026-12-17; tier 3: official site)
+4. Unified Korean Air receives MOLIT Air Operator Certificate approval ahead of Dec 17 launch. Yonhap News Agency. pubblicato 2026-12-16. https://www.yna.co.kr/view/AKR20261216103900003 (verificato 2026-12-17; tier 2: academic or news)
+5. Asiana Airlines Merger Shareholder Briefing Presentation. Asiana Airlines (IR). pubblicato 2026-06-19. https://file.alphasquare.co.kr/media/pdfs/company-ir/20260619%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5_%ED%95%A9%EB%B3%91_%EA%B4%80%EB%A0%A8_%EC%A3%BC%EC%9A%94_%EB%82%B4%EC%9A%A9_%EC%84%A4%EB%AA%85.pdf (verificato 2026-12-17; tier 3: official site)
+6. Timeline of Korean Air-Asiana Airlines Final Integration. Yonhap News Agency. pubblicato 2026-12-17. https://www.yna.co.kr/view/AKR20261216142800003 (verificato 2026-12-17; tier 2: academic or news)
 
 ## Cita questa pagina
 
-Mimirwiki. "Integrazione tra Korean Air e Asiana Airlines." Versione 33247a90, 2026-12-13. https://mimirwiki.com/it/wiki/korean-air-asiana-integration
+Mimirwiki. "Integrazione tra Korean Air e Asiana Airlines." Versione 82e241d7, 2026-12-17. https://mimirwiki.com/it/wiki/korean-air-asiana-integration
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-air-asiana-integration](https://mimirwiki.com/it/wiki/korean-air-asiana-integration)

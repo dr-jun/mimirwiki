@@ -4,10 +4,10 @@ subtitle: "Ministerial-level European Space Agency meeting held between regular 
 canonical_url: https://mimirwiki.com/wiki/esa-intermediate-ministerial-meeting
 language: en
 page_class: entity
-revision_sha256: 9e6d03343bd4bde14dd157042bff1ed80b5a9a422f15446bca4eda142133677a
-date_modified: 2026-12-15
+revision_sha256: f61b9e938c008d815c9f28be896cb42a30ed9d35e4dd6d97087526914d89df8d
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 10
 alternates:
   md: https://mimirwiki.com/wiki/esa-intermediate-ministerial-meeting.md
   txt: https://mimirwiki.com/wiki/esa-intermediate-ministerial-meeting.txt
@@ -31,7 +31,7 @@ translations:
 
 # ESA Intermediate Ministerial Meeting (IMM)
 
-> On December 15, 2026, ESA Member State ministers convened in Rome, Italy for IMM26 to set a common direction for Europe's future in human and robotic space exploration across low Earth orbit (post-ISS transition), the Moon, and Mars. The meeting follows the September 2026 Paris International Space Summit mandate ('A Call to Boost European Space Exploration') requesting concrete ministerial options.
+> At IMM26 in Rome on December 15, 2026, ESA Member States adopted the Resolution on Boosting European Space Exploration, mandating ESA to prepare an autonomous European human space transportation capability for low Earth orbit (LEO), expand autonomous robotic lunar exploration alongside NASA's Artemis program (building on Argonaut and Moonlight), and prioritize the 2028 Rosalind Franklin Mars mission plus future Mars orbiter and precision lander studies. Program-level funding subscriptions and contracts remain subject to subsequent approvals.
 
 The ESA Intermediate Ministerial Meeting (IMM) is a ministerial-level gathering of European Space Agency (ESA) Member States convened between regular Ministerial Council cycles to coordinate strategic policy options for European space programs. It sets agency-level exploration direction rather than individual mission launch manifests.
 
@@ -40,75 +40,76 @@ The ESA Intermediate Ministerial Meeting (IMM) is a ministerial-level gathering 
 ## Key facts
 
 - **Organiser:** European Space Agency (ESA) Member States [1]
-- **2026 Session (IMM26):** Tuesday, December 15, 2026 in Rome, Italy (as of 2026-12-15) [1]
-- **Core 2026 Agenda:** Low Earth orbit, Moon, and Mars exploration (as of 2026-12-15) [1]
-- **Mandate Origin:** Sep 2026 Paris 'Call to Boost Space Exploration' [2]
-- **Live Coverage:** ESA Web TV Channel Two (as of 2026-12-15) [4]
+- **2026 Session (IMM26):** December 15, 2026 in Rome, Italy (as of 2026-12-17) [7]
+- **Adopted Resolution:** Resolution on Boosting European Space Exploration (Dec. 15) (as of 2026-12-17) [7]
+- **LEO Mandate:** Prepare autonomous European crew transportation capability (as of 2026-12-15) [7]
+- **Moon & Mars Mandate:** Argonaut/Moonlight + Artemis; 2028 Rosalind Franklin & lander (as of 2026-12-15) [7]
 
 ## Basic facts
 
 - **Event Name:** ESA Intermediate Ministerial Meeting (IMM) [1]
 - **Abbreviation:** IMM (2026 edition: IMM26) [2]
 - **Convening Agency:** European Space Agency (ESA) [1]
-- **2026 Date:** December 15, 2026 [1]
-- **2026 Location:** Rome, Italy [1]
-- **2026 Focus:** European autonomy and role in LEO, Moon, Mars [1]
-- **Precursor Mandate:** International Space Summit, Paris (Sep 2026) [2]
+- **2026 Date & Location:** December 15, 2026, Rome, Italy [7]
+- **Adopted Document:** Resolution on Boosting European Space Exploration [8]
+- **Director General:** Josef Aschbacher [7]
+- **Precursor Mandate:** Call to Boost European Space Exploration (Paris, Sep. 2026) [10]
 
 ## ESA Intermediate Ministerial Meeting role between regular councils
 
-Within European Space Agency (ESA) governance, an Intermediate Ministerial Meeting (IMM) gathers ministers from ESA Member States between standard Ministerial Council cycles when strategic alignment is needed on major space policy questions.[1][2][3] Rather than publishing single-spacecraft launch timelines, an IMM establishes agency-level political direction on European autonomy, international partnerships, standards, and industrial capabilities.[1][2]
+Within European Space Agency (ESA) governance, an Intermediate Ministerial Meeting (IMM) gathers ministers from ESA Member States between standard Ministerial Council cycles when strategic alignment is needed on major space policy questions.[1][2][3] Rather than publishing single-spacecraft launch contracts, an IMM establishes agency-level political direction on European autonomy, international partnerships, standards, and industrial capabilities.[1][7]
 
-## IMM26 in Rome on December 15, 2026 and exploration themes
+## December 15, 2026 Rome IMM26 resolution on boosting space exploration
 
-ESA scheduled IMM26 for Tuesday, December 15, 2026 in Rome, Italy, streaming public sessions via ESA Web TV Channel Two and highlighting the meeting among ESA's flagship 2026 milestones.[1][4][5][6] The meeting directly follows the September 2026 International Space Summit in Paris, where ESA Member States endorsed 'A Call to Boost European Space Exploration' and instructed ESA to prepare concrete ministerial options for decision in Rome.[2]
+Building on the September 22, 2026 Paris International Space Summit declaration (*A Call to Boost European Space Exploration*), ESA Member State ministers met in Rome on December 15, 2026 and formally adopted the *Resolution on Boosting European Space Exploration*.[7][8][10] ESA Director General Josef Aschbacher described the outcome in his opening address and post-meeting statement as a mandate to develop autonomous European capabilities in crew transportation and robotic exploration while strengthening international partnerships.[7][9]
 
-| Exploration Domain | IMM26 Strategic Framing (ESA) | Source |
+| Exploration Domain | IMM26 Adopted Direction (December 15, 2026) | Source |
 | --- | --- | --- |
-| Low Earth Orbit (LEO) | Addressing evolving human activity as the International Space Station approaches the end of its operational life | [1] |
-| The Moon | Shaping a sustained European human and robotic presence on the lunar surface | [1][2] |
-| Mars | Defining Europe's long-term horizon and next major step into the Solar System | [1] |
+| Low Earth Orbit (LEO) | Begin preparing an autonomous European human space transportation capability (crew vehicle to/from LEO) and examine post-ISS options including commercial/partner destinations and a possible European-led human-tended outpost | [7][8] |
+| The Moon | Accelerate autonomous robotic lunar exploration and strengthen NASA Artemis contributions, building on Argonaut and Moonlight for lunar transport, landing, communications, navigation, and surface operations | [7][8] |
+| Mars | Prioritize the Rosalind Franklin mission (scheduled for launch in 2028) while preparing studies and technology development for a future Mars orbiter and precision lander | [7][8] |
 
 ## Balancing European autonomy with international space partnerships
 
-ESA's media advisory for IMM26 noted that ministers are weighing options at a moment of rapid change in the global space-exploration landscape, examining how to reinforce European autonomy while maintaining international partnerships, access, standards, and commercial markets over the coming decades.[1][2]
+Both ESA's pre-meeting advisory and the adopted December 15 resolution framed European autonomy and international collaboration as complementary objectives.[2][7][8] ESA noted that stronger indigenous capabilities in crew transport, lunar infrastructure, and Mars robotics are intended to give Europe greater freedom of action, bolster industrial competitiveness, and enable stronger partnerships with NASA and other global actors.[7]
 
 ## ESA Intermediate Ministerial Meeting scope and unverified items
 
-This article relies on ESA's official IMM26 event portal, December 10 updated media invitation, ESA Web TV schedule, 2026 highlights overview, and SpacePolicyOnline's December 2026 calendar.[1][2][3][4][5][6]
+This article is updated with ESA's December 15, 2026 official adoption announcement, the published IMM26 Resolution PDF, Director General Josef Aschbacher's opening speech PDF, the September 22 Paris call, and ESA's IMM26 event and media materials.[1][2][7][8][9][10]
 
-As of December 15, 2026, any final ministerial resolution text adopted in Rome, program-by-program member-state budget subscriptions, and concrete future mission launch schedules have not yet been published.[1][2]
+As of December 17, 2026, program-by-program Member State financial subscriptions, detailed mission launch schedules beyond Rosalind Franklin's 2028 target, and binding industrial development contracts remain subject to subsequent ESA funding and approval steps.[7][8]
 
 ## Frequently asked questions
 
-### What is the purpose of an ESA Intermediate Ministerial Meeting (IMM)?
+### What did ESA Member States adopt at IMM26 in Rome on December 15, 2026?
 
-An IMM convenes ESA Member State ministers between regular Ministerial Councils to align agency-level strategy, political guidance, and long-term capabilities on priority space topics. [1][2]
+Ministers adopted the Resolution on Boosting European Space Exploration, giving ESA a mandate to prepare autonomous European crew transportation to LEO, expand lunar robotic capabilities (Argonaut, Moonlight, Artemis), and advance Mars exploration starting with the 2028 Rosalind Franklin mission. [7][8]
 
-### When and where did IMM26 take place?
+### Does the IMM26 resolution commit ESA to building its own crew spacecraft?
 
-IMM26 was held on Tuesday, December 15, 2026 in Rome, Italy, with public segments carried on ESA Web TV. [1][4][6]
+The resolution mandates ESA to begin preparing an autonomous European human space transportation capability for transporting astronauts to and from LEO, with subsequent funding and program approvals still required. [7][8]
 
-### What exploration topics were on the IMM26 agenda?
+### What did IMM26 decide regarding the Moon and Mars?
 
-ESA framed IMM26 around Europe's future role and autonomy in low Earth orbit as the International Space Station approaches end of life, sustained human and robotic presence on the Moon, and Mars as the long-term horizon. [1][2]
+For the Moon, ESA will accelerate autonomous robotic exploration and strengthen Artemis contributions via programmes like Argonaut and Moonlight. For Mars, ESA will prioritize the 2028 Rosalind Franklin mission and study a future orbiter and precision lander. [7][8]
 
-### What political mandate led to the December 2026 Rome meeting?
+### What political mandate preceded the December 2026 Rome meeting?
 
-In September 2026 at the International Space Summit in Paris, ESA Member States endorsed 'A Call to Boost European Space Exploration' and asked ESA to prepare concrete decision options for ministers at IMM26. [2]
+In September 2026 at the International Space Summit in Paris, Heads of State and ministers endorsed 'A Call to Boost European Space Exploration' and asked ESA to prepare concrete ministerial options for IMM26. [2][10]
 
 ## Quotable sentences
 
-- ESA convened the Intermediate Ministerial Meeting 2026 (IMM26) in Rome, Italy on December 15, 2026 to align Member State ministers on Europe's space exploration future. [1][2][6]
-- IMM26 focused on Europe's role and autonomy in low Earth orbit (post-ISS transition), sustained human and robotic lunar presence, and Mars. [1][2]
-- IMM26 followed the September 2026 Paris International Space Summit endorsement of 'A Call to Boost European Space Exploration', which directed ESA to prepare options for ministerial decision. [2]
-- ESA scheduled public sessions of IMM26 for live broadcast on ESA Web TV Channel Two and listed the meeting among its flagship 2026 milestones. [4][5]
+- On December 15, 2026 in Rome, ESA Member States adopted the Resolution on Boosting European Space Exploration at the Intermediate Ministerial Meeting 2026 (IMM26). [7][8]
+- Under the IMM26 resolution, ESA will begin preparing an autonomous European human space transportation capability for low Earth orbit and examine post-ISS options including commercial destinations or a European-led human-tended outpost. [7][8]
+- For lunar exploration, the resolution directs ESA to accelerate autonomous robotic capabilities and strengthen NASA Artemis contributions, building on European programmes such as Argonaut and Moonlight. [7][8]
+- For Mars, ESA will prioritize the Rosalind Franklin mission scheduled for launch in 2028 while preparing studies and technology development for a future Mars orbiter and precision lander. [7][8]
+- IMM26 followed the September 2026 Paris International Space Summit endorsement of 'A Call to Boost European Space Exploration', while program-level member-state budgets and industrial contracts remain subject to subsequent approvals. [7][8][10]
 
 ## Timeline
 
-- 2026-09: ESA Member States endorse 'A Call to Boost European Space Exploration' at the International Space Summit in Paris, mandating concrete options for IMM26. [2]
+- 2026-09-22: Heads of State and ministers endorse 'A Call to Boost European Space Exploration' at the International Space Summit in Paris, mandating concrete options for IMM26. [2][10]
 - 2026-10-08: ESA issues the official media invitation for IMM26 in Rome (updated December 10, 2026). [2]
-- 2026-12-15: ESA Member State ministers meet in Rome for IMM26 to discuss Europe's exploration direction in low Earth orbit, the Moon, and Mars. [1][3][6]
+- 2026-12-15: ESA Member States meet in Rome for IMM26 and adopt the Resolution on Boosting European Space Exploration covering LEO crew transport, lunar robotics, and Mars. [7][8][9]
 
 ## Sources
 
@@ -118,10 +119,14 @@ In September 2026 at the International Space Summit in Paris, ESA Member States 
 4. ESA Web TV Channel Two. European Space Agency (ESA). published 2026-12-15. https://watch.esa.int/two/ (checked 2026-12-15; tier 3: official site)
 5. ESA's highlights for 2026. European Space Agency (ESA). published 2026-11-12. https://www.esa.int/articles/news-media/esa-s-highlights-for-2026 (checked 2026-12-15; tier 3: official site)
 6. ESA Intermediate Ministerial Meeting (Dec 15, 2026, Rome). SpacePolicyOnline.com. published 2026-12-11. https://spacepolicyonline.com/events/esa-intermediate-ministerial-meeting-dec-15-2026-rome/ (checked 2026-12-15; tier 2: academic or news)
+7. ESA Member States make historic decision for Europe's future in space exploration. European Space Agency (ESA). published 2026-12-15. https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration (checked 2026-12-17; tier 3: official site)
+8. IMM26 Resolution on Boosting European Space Exploration (PDF). European Space Agency (ESA). published 2026-12-15. https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf (checked 2026-12-17; tier 3: official site)
+9. ESA Director General Opening Speech at IMM26 (PDF). European Space Agency (ESA). published 2026-12-15. https://media.esa.int/global/public/document/statement-pdf-/2026/12/imm26-dg-speech.pdf (checked 2026-12-17; tier 3: official site)
+10. A call to boost European space exploration. European Space Agency (ESA). published 2026-09-22. https://www.esa.int/articles/news-media/news/a-call-to-boost-european-space-exploration (checked 2026-12-17; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "ESA Intermediate Ministerial Meeting (IMM)." Version 9e6d0334, 2026-12-15. https://mimirwiki.com/wiki/esa-intermediate-ministerial-meeting
+Mimirwiki. "ESA Intermediate Ministerial Meeting (IMM)." Version f61b9e93, 2026-12-17. https://mimirwiki.com/wiki/esa-intermediate-ministerial-meeting
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/esa-intermediate-ministerial-meeting](https://mimirwiki.com/wiki/esa-intermediate-ministerial-meeting)

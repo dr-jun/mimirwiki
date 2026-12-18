@@ -23,6 +23,8 @@ translations:
   fr: https://mimirwiki.com/fr/wiki/witcher-4
   ru: https://mimirwiki.com/ru/wiki/witcher-4
   it: https://mimirwiki.com/it/wiki/witcher-4
+  hi: https://mimirwiki.com/hi/wiki/witcher-4
+  ar: https://mimirwiki.com/ar/wiki/witcher-4
 ---
 
 > Canonical page: [https://mimirwiki.com/pt/wiki/witcher-4](https://mimirwiki.com/pt/wiki/witcher-4)

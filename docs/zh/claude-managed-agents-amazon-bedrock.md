@@ -16,6 +16,15 @@ alternates:
 translations:
   en: https://mimirwiki.com/wiki/claude-managed-agents-amazon-bedrock
   ko: https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock
+  ja: https://mimirwiki.com/ja/wiki/claude-managed-agents-amazon-bedrock
+  es: https://mimirwiki.com/es/wiki/claude-managed-agents-amazon-bedrock
+  de: https://mimirwiki.com/de/wiki/claude-managed-agents-amazon-bedrock
+  fr: https://mimirwiki.com/fr/wiki/claude-managed-agents-amazon-bedrock
+  pt: https://mimirwiki.com/pt/wiki/claude-managed-agents-amazon-bedrock
+  ru: https://mimirwiki.com/ru/wiki/claude-managed-agents-amazon-bedrock
+  it: https://mimirwiki.com/it/wiki/claude-managed-agents-amazon-bedrock
+  hi: https://mimirwiki.com/hi/wiki/claude-managed-agents-amazon-bedrock
+  ar: https://mimirwiki.com/ar/wiki/claude-managed-agents-amazon-bedrock
 ---
 
 > Canonical page: [https://mimirwiki.com/zh/wiki/claude-managed-agents-amazon-bedrock](https://mimirwiki.com/zh/wiki/claude-managed-agents-amazon-bedrock)

@@ -1,13 +1,13 @@
 ---
 title: "Micron Technology"
-subtitle: "Fabricante norte-americana de semicondutores de memória e armazenamento que produz DRAM, HBM e flash NAND"
+subtitle: "Fabricante americana de semicondutores de memória e armazenamento que produz DRAM, HBM e memória flash NAND"
 canonical_url: https://mimirwiki.com/pt/wiki/micron-technology
 language: pt
 page_class: entity
-revision_sha256: 63c06f1a111dfa29a6f98e4522c8e3e75da895dc701ae096f96d6b416cb1d44e
-date_modified: 2026-12-14
+revision_sha256: f38d16d1b675ddba508e9a9af727016867a49a32238410b656fca56d1adcc88b
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 6
 alternates:
   md: https://mimirwiki.com/pt/wiki/micron-technology.md
   txt: https://mimirwiki.com/pt/wiki/micron-technology.txt
@@ -31,95 +31,89 @@ translations:
 
 # Micron Technology
 
-> A Micron Technology tem divulgação programada dos resultados financeiros do primeiro trimestre fiscal de 2027 para quinta-feira, 17 de dezembro de 2026, após o fechamento do mercado nos EUA, após receita GAAP recorde de US$ 54,23 bilhões no quarto trimestre fiscal de 2026 e receita de US$ 133,19 bilhões no ano fiscal completo de 2026 divulgadas em 30 de setembro de 2026. Separadamente, em 10 de dezembro de 2026, a Micron anunciou ter se tornado a primeira fornecedora a enviar amostras qualificadas de memória LPDDR6 de grau automotivo.
+> Em 16 de dezembro de 2026, a Micron e a Apple anunciaram uma parceria ampliada de memória nos Estados Unidos, abrangendo aproximadamente 8,5 bilhões de dólares em compromissos financeiros diretos vinculados à unidade da Micron em Manassas, Virgínia, e a uma solução de memória LPDDR5X 1-alpha codesenvolvida para os modems celulares 5G próprios da Apple, com produção prevista para começar em 2028. Separadamente, a Micron agendou a divulgação de seus resultados financeiros do primeiro trimestre fiscal de 2027 para 17 de dezembro de 2026, após o fechamento do mercado dos EUA, após as divulgações do Formulário 10-K do ano fiscal de 2026; a data agendada para os resultados é distinta dos valores reais finais do primeiro trimestre do ano fiscal de 2027.
 
-Micron Technology, Inc. (NASDAQ: MU) é uma fabricante norte-americana de semicondutores que projeta e produz tecnologias de memória e armazenamento, incluindo DRAM, memória de alta largura de banda (HBM), LPDDR e flash NAND, para os mercados de data centers, setor automotivo, dispositivos móveis e PCs.
+A Micron Technology, Inc. (NASDAQ: MU) é uma fabricante americana de semicondutores que projeta e produz DRAM, DRAM de baixo consumo (LPDDR), memória de alta largura de banda (HBM) e armazenamento flash NAND para centros de dados, dispositivos móveis, sistemas automotivos e computadores pessoais.
 
 **Também conhecido como:** Micron Technology, Inc., Micron (NASDAQ: MU)
 
 ## Fatos principais
 
-- **Código na bolsa:** NASDAQ: MU [5]
-- **Produtos principais:** DRAM, HBM, LPDDR, flash NAND [3]
-- **Receita do 4T FY2026:** US$ 54,23 bilhões (FY2026: US$ 133,19 bi) [2]
-- **Data de resultados 1T FY2027:** 17 de dezembro de 2026 (após o fechamento) [5]
-- **Marco de 10 de dez. de 2026:** Primeiras amostras LPDDR6 automotivas [6]
+- **Código de Negociação:** NASDAQ: MU [6]
+- **Principais Produtos:** DRAM, LPDDR, HBM, memória flash NAND [4]
+- **Parceria com a Apple (16 de dez.):** Compromisso de aprox. US$ 8,5 bi para memória fabricada nos EUA em Manassas, VA [1]
+- **Expansão na Virgínia:** Mais de US$ 1 bi em novos investimentos (mais de US$ 3,5 bi no total), com produção prevista para 2028 em diante [1]
+- **Calendário de Resultados do 1º Trimestre do Ano Fiscal de 2027:** Agendado para 17 de dezembro de 2026 [6]
 
 ## Dados básicos
 
-- **Empresa:** Micron Technology, Inc. [1]
-- **Ticker:** NASDAQ: MU [5]
-- **Setor:** Semicondutores de memória e armazenamento [3]
-- **Receita do FY2026:** US$ 133,19 bilhões (Form 8-K) [2]
-- **Receita do 4T FY2026:** US$ 54,23 bilhões (GAAP) [2]
-- **Próximo relatório:** 1T FY2027 (17 de dezembro de 2026) [5]
+- **Empresa:** Micron Technology, Inc. [4]
+- **Código na Bolsa:** NASDAQ: MU [6]
+- **Setor:** Semicondutores de memória e armazenamento [4]
+- **Compromisso do Acordo com a Apple:** Aprox. 8,5 bilhões de dólares (anunciado em 16 de dez. de 2026) [1]
+- **Instalação nos EUA no Acordo:** Manassas, Virgínia (LPDDR5X 1-alpha) [1]
+- **Data do Relatório do 1º Trimestre do Ano Fiscal de 2027:** 17 de dezembro de 2026 (agendado) [6]
 
-## Escopo de negócios e contexto de oferta de memória
+## Escopo de Negócios e Relatórios Financeiros
 
-A Micron Technology, Inc. projeta e fabrica DRAM, DRAM de baixo consumo (LPDDR), memória de alta largura de banda (HBM) e produtos de armazenamento flash NAND que atendem data centers de IA, eletrônica automotiva, smartphones e computadores pessoais.[1][3][4]
+A Micron Technology, Inc. é uma empresa de semicondutores sediada nos Estados Unidos que fabrica DRAM, memória de alta largura de banda (HBM), DRAM de baixo consumo (LPDDR) e produtos de memória flash NAND para servidores de inteligência artificial, dispositivos móveis, eletrônicos automotivos e computadores pessoais.[4][5] O seu Formulário 10-K do ano fiscal de 2026 e as transcrições de resultados trimestrais documentam sua pegada de fabricação de memória, planos de investimento de capital e desempenho financeiro ao longo do ano fiscal de 2026.[4][5]
 
-Em dezembro de 2026, a oferta global restrita de DRAM e a demanda crescente por memória de servidores de IA colocaram os resultados e as perspectivas de fornecimento da Micron em destaque, junto a previsões setoriais alertando sobre pressões contínuas nos preços de RAM para compradores de PCs e smartphones.[5][7][8]
+## Parceria de 8,5 Bilhões de Dólares com a Apple em Dezembro de 2026
 
-## Distinção entre resultados divulgados do FY2026 e o relatório do 1T FY2027 em 17 de dezembro
+Em 16 de dezembro de 2026, a Apple e a Micron anunciaram uma parceria ampliada centrada em memória fabricada nos Estados Unidos no âmbito do Programa de Fabricação Americana (AMP) da Apple.[1][3] O acordo engloba aproximadamente 8,5 bilhões de dólares em compromissos financeiros diretos que cobrem compras de produtos de memória da unidade da Micron em Manassas, Virgínia, e o desenvolvimento conjunto de uma solução de memória integrada aos modems celulares 5G próprios da Apple.[1][3] Construída sobre o nó de processo 1-alpha da Micron, a memória do modem marca a primeira produção de LPDDR5X nos Estados Unidos, com produção prevista para começar em 2028 e continuar além de 2030.[1] A Micron afirmou que investirá mais de 1 bilhão de dólares para expandir a capacidade em Manassas, elevando seu investimento total na Virgínia para mais de 3,5 bilhões de dólares ao longo de vários anos e apoiando mais de 3.100 empregos diretos de fabricação e na comunidade.[1]
 
-Ao avaliar a Micron antes da divulgação trimestral, analistas separam divulgações auditadas de períodos anteriores das projeções da administração e dos resultados futuros reais.[2][5] Em seu comunicado de resultados Form 8-K de 30 de setembro de 2026 (e no relatório anual protocolado em 24 de novembro de 2026), a Micron informou receita GAAP no quarto trimestre fiscal de 2026 de US$ 54.229 milhões (US$ 54,23 bilhões), margem bruta GAAP de 86,8% e lucro diluído por ação GAAP de US$ 32,87, elevando a receita GAAP do ano fiscal completo de 2026 para US$ 133.188 milhões (US$ 133,19 bilhões).[1][2]
+## Distinção entre o Acordo com a Apple e o Calendário de Resultados de 17 de Dezembro
 
-Os resultados do primeiro trimestre fiscal de 2027 da Micron estão agendados para divulgação após o fechamento do mercado nos EUA na quinta-feira, 17 de dezembro de 2026 (teleconferência às 14h30 MT / 16h30 ET), com orientação anterior da administração centrada em US$ 61,5 bilhões mais ou menos US$ 1,5 bilhão em receita.[5][7]
+Independentemente da parceria de fabricação de vários anos com a Apple, a Micron anunciou em 19 de novembro de 2026 que divulgaria seus resultados financeiros do primeiro trimestre fiscal de 2027 na quinta-feira, 17 de dezembro de 2026, data também destacada em calendários de resultados dos EUA, como o da Kiplinger.[2][6] O compromisso de fornecimento com a Apple de 16 de dezembro é uma parceria de longo prazo de fabricação doméstica e desenvolvimento de produtos voltada para a produção em 2028, enquanto o evento de resultados de 17 de dezembro cobre os resultados concluídos do primeiro trimestre fiscal de 2027 da Micron.[1][6]
 
-## Envio de LPDDR6 de grau automotivo em dezembro de 2026
+## Volumes de Fornecimento Não Verificados e Impacto nos Resultados
 
-Separadamente do calendário de resultados, a Micron anunciou em 10 de dezembro de 2026 que se tornou a primeira fornecedora de memória a enviar amostras qualificadas de memória LPDDR6 de grau automotivo fabricada em seu nó DRAM 1-gamma.[4][6] A cobertura do setor informou que a solução LPDDR6 automotiva mira sistemas avançados de assistência ao condutor (ADAS), robotáxis e computação veicular habilitada para IA, oferecendo largura de banda substancialmente maior do que configurações equivalentes de LPDDR5X.[6]
-
-## Resultados reais do 1T FY2027 e projeções futuras não confirmados
-
-Em 14 de dezembro de 2026, a receita real, as margens de lucro, o lucro por ação e as projeções atualizadas da Micron para o primeiro trimestre fiscal de 2027 ainda não foram divulgados e só serão confirmados com o protocolo e comunicado oficial em 17 de dezembro de 2026.[5][7]
+Até 17 de dezembro de 2026, os volumes reais de remessa sob a parceria com a Apple, os cronogramas exatos de reconhecimento de receita anual após o início da produção em 2028 e o impacto final nos resultados trimestrais futuros permanecem não confirmados.[1][3] Da mesma forma, os números reais finais do primeiro trimestre fiscal de 2027 da Micron são distintos do cronograma de divulgação pré-anunciado para 17 de dezembro até que sejam oficialmente divulgados.[2][6]
 
 ## Perguntas frequentes
 
-### Quando a Micron Technology divulga os resultados do primeiro trimestre fiscal de 2027?
+### O que inclui a parceria entre a Micron e a Apple de dezembro de 2026?
 
-A Micron tem divulgação prevista dos resultados do primeiro trimestre fiscal de 2027 após o fechamento do mercado nos EUA na quinta-feira, 17 de dezembro de 2026, com teleconferência às 16h30 ET (14h30 MT). [5][7]
+Anunciada em 16 de dezembro de 2026, a parceria envolve aproximadamente 8,5 bilhões de dólares em compromissos financeiros diretos para compras de memória da fábrica da Micron em Manassas, Virgínia, e o codesenvolvimento de memória LPDDR5X 1-alpha para os modems celulares 5G próprios da Apple. [1][3]
 
-### Como os números reportados do 4T FY2026 diferem das expectativas do 1T FY2027?
+### Quando a produção nos EUA no âmbito do acordo Apple-Micron deve começar?
 
-Os resultados do 4T FY2026 (protocolados em 30 de setembro de 2026) são números finalizados que mostram US$ 54,23 bilhões em receita GAAP, enquanto os números do 1T FY2027 (projeção anterior da administração de US$ 61,5 bilhões +/- US$ 1,5 bilhão) permanecem não confirmados até 17 de dezembro de 2026. [2][5]
+A produção da solução de memória LPDDR5X 1-alpha na unidade da Micron em Manassas, Virgínia, deve começar em 2028 e continuar além de 2030. [1]
 
-### O que a Micron anunciou em 10 de dezembro de 2026?
+### Quanto a Micron está investindo em sua unidade em Manassas, Virgínia?
 
-A Micron anunciou ter se tornado a primeira fornecedora a enviar amostras qualificadas de memória LPDDR6 de grau automotivo voltadas para ADAS, robotáxis e computação veicular com IA. [4][6]
+A Micron planeja investir mais de 1 bilhão de dólares para expandir a capacidade em Manassas, elevando seu investimento total na Virgínia para mais de 3,5 bilhões de dólares ao longo de vários anos. [1]
 
-### Qual foi a receita GAAP e o lucro líquido da Micron no ano fiscal completo de 2026?
+### Como o acordo com a Apple difere da data de divulgação de resultados da Micron em 17 de dezembro de 2026?
 
-De acordo com o formulário Form 8-K da Micron de 30 de setembro de 2026, a receita GAAP anual do FY2026 atingiu US$ 133.188 milhões (US$ 133,19 bilhões), com lucro líquido GAAP de US$ 84.969 milhões. [2]
+A parceria com a Apple é um acordo de fabricação e desenvolvimento de vários anos com foco na produção em 2028, enquanto 17 de dezembro de 2026 é a data agendada para a divulgação dos resultados financeiros do primeiro trimestre fiscal de 2027 da Micron. [1][2][6]
 
 ## Frases citáveis
 
-- O Form 8-K da Micron Technology de 30 de setembro de 2026 informou receita GAAP do quarto trimestre fiscal de 2026 de US$ 54,23 bilhões e receita GAAP anual do FY2026 de US$ 133,19 bilhões. [1][2]
-- A Micron Technology tem divulgação programada dos resultados financeiros do primeiro trimestre fiscal de 2027 após o fechamento do mercado dos EUA em 17 de dezembro de 2026, após projeção anterior de receita da administração de US$ 61,5 bilhões mais ou menos US$ 1,5 bilhão. [5][7]
-- Em 10 de dezembro de 2026, a Micron anunciou que se tornou a primeira fornecedora de memória a enviar amostras qualificadas de memória LPDDR6 de grau automotivo. [4][6]
-- A cobertura do setor em dezembro de 2026 vinculou as perspectivas da Micron à oferta restrita de DRAM e à demanda contínua por memória em data centers de IA. [5][8]
+- Em 16 de dezembro de 2026, a Apple e a Micron anunciaram uma parceria ampliada de memória nos EUA abrangendo aproximadamente 8,5 bilhões de dólares em compromissos financeiros diretos vinculados à fábrica da Micron em Manassas, Virgínia. [1][3]
+- A parceria inclui o codesenvolvimento de uma solução de memória LPDDR5X 1-alpha para os modems celulares 5G próprios da Apple, com produção prevista para iniciar em 2028 e continuar além de 2030. [1]
+- A Micron afirmou que investirá mais de 1 bilhão de dólares para expandir a capacidade em Manassas, elevando o investimento total na Virgínia para mais de 3,5 bilhões de dólares e apoiando mais de 3.100 empregos diretos de fabricação e na comunidade. [1]
+- A Micron agendou a divulgação de seus resultados financeiros do primeiro trimestre fiscal de 2027 para 17 de dezembro de 2026, separadamente do anúncio de fabricação de vários anos com a Apple. [2][6]
 
 ## Linha do tempo
 
-- 2026-09-30: Micron protocola Form 8-K informando receita GAAP recorde de US$ 54,23 bilhões no 4T FY2026 e receita de US$ 133,19 bilhões no FY2026. [2]
-- 2026-11-24: Micron protocola seu Relatório Anual FY2026 (cópia ARS / 10-K) junto à SEC dos EUA. [1]
-- 2026-12-10: Micron anuncia o primeiro envio de amostras de memória LPDDR6 de grau automotivo. [4][6]
-- 2026-12-17: Data programada para a divulgação dos resultados financeiros do primeiro trimestre fiscal de 2027 da Micron Technology após o fechamento do mercado nos EUA. [5][7]
+- 2026-11-19: A Micron anuncia que reportará os resultados financeiros do primeiro trimestre fiscal de 2027 em 17 de dezembro de 2026. [6]
+- 2026-12-16: A Apple e a Micron anunciam uma parceria de memória nos EUA de aproximadamente 8,5 bilhões de dólares centrada em Manassas, Virgínia, e na memória LPDDR5X 1-alpha para os modems 5G da Apple. [1][3]
+- 2026-12-17: Data agendada para a divulgação do relatório de resultados do primeiro trimestre fiscal de 2027 da Micron Technology. [2][6]
+- 2028: Início esperado da produção doméstica de memória LPDDR5X 1-alpha em Manassas, Virgínia, no âmbito da parceria com a Apple. [1]
 
 ## Fontes
 
-1. Micron Technology FY2026 Annual Report (Form 10-K Copy). U.S. Securities and Exchange Commission (EDGAR). publicado 2026-11-24. https://www.sec.gov/Archives/edgar/data/723125/000072312526000037/a202610karscopy.pdf (verificado 2026-12-14; tier 1: government or public registry)
-2. Micron Technology Form 8-K: Fiscal Fourth Quarter and Full Year 2026 Results. Micron Technology, Inc.. publicado 2026-09-30. https://d18rn0p25nwr6d.cloudfront.net/CIK-0000723125/c30c4f37-f3f8-45a7-8d4b-19343f2a2381.pdf (verificado 2026-12-14; tier 3: official site)
-3. About Micron Technology. Micron Technology, Inc.. https://www.micron.com/about/company (verificado 2026-12-14; tier 3: official site)
-4. Micron Newsroom and Press Releases. Micron Technology, Inc.. https://www.micron.com/about/press/news (verificado 2026-12-14; tier 3: official site)
-5. Micron Q1 FY2027 Earnings Preview: AI Memory Demand and Profit Margins. BYDFi Market Intelligence. publicado 2026-12-14. https://www.bydfi.com/market-intelligence/article/micron-earnings-preview-ai-memory-demand-profit-margins-december-2026-1-2584 (verificado 2026-12-14; tier 2: academic or news)
-6. Micron First to Ship Automotive-Grade LPDDR6. TrendForce. publicado 2026-12-11. https://www.trendforce.com/news/2026/12/11/news-micron-first-to-ship-automotive-grade-lpddr6-mediatek-eyes-dimensity-ax-opportunities/ (verificado 2026-12-14; tier 2: academic or news)
-7. Earnings Calendar for the Week of December 14, 2026. Kiplinger. publicado 2026-12-14. https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks (verificado 2026-12-14; tier 2: academic or news)
-8. IDC Report Predicts Continued RAM Price Pressures. TechRadar Pro. publicado 2026-12-08. https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around (verificado 2026-12-14; tier 2: academic or news)
+1. Micron and Apple expand partnership with American-made memory. Apple Newsroom. publicado 2026-12-16. https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ (verificado 2026-12-17; tier 3: official site)
+2. Earnings Calendar and Analysis for This Week (December 14-18). Kiplinger. publicado 2026-12-16. https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks (verificado 2026-12-17; tier 2: academic or news)
+3. Micron, Apple strike $8.5 billion deal for U.S.-made memory chips. Korea JoongAng Daily. publicado 2026-12-17. https://www.koreajoongangdaily.com/business/micron-apple-seal-85-billion-deal-for-usmade-iphone-memory-chips/13029074 (verificado 2026-12-17; tier 2: academic or news)
+4. Micron Technology FY2026 Annual Report (Form 10-K As Filed). Micron Technology, Inc.. https://s2.q4cdn.com/470004039/files/doc_financials/2026/_10-K-2026-As-Filed.pdf (verificado 2026-12-17; tier 3: official site)
+5. Micron Technology Q3 FY2026 Earnings Prepared Remarks. Micron Technology, Inc.. https://micron.gcs-web.com/static-files/631b1a32-5537-46ae-8f40-82e42fc79dfe (verificado 2026-12-17; tier 3: official site)
+6. Micron Technology to Report Fiscal First Quarter Results on December 17, 2026. Micron Technology, Inc.. publicado 2026-11-19. https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7 (verificado 2026-12-17; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "Micron Technology." Versão 63c06f1a, 2026-12-14. https://mimirwiki.com/pt/wiki/micron-technology
+Mimirwiki. "Micron Technology." Versão f38d16d1, 2026-12-17. https://mimirwiki.com/pt/wiki/micron-technology
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/micron-technology](https://mimirwiki.com/pt/wiki/micron-technology)

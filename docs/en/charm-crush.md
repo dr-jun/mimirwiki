@@ -4,7 +4,7 @@ subtitle: "Charmbracelet's cross-platform terminal AI coding agent supporting mu
 canonical_url: https://mimirwiki.com/wiki/charm-crush
 language: en
 page_class: entity
-revision_sha256: c83851281d6542bb7fa5c743e2994d871c4d9788dd87535eb90dcb07e779cc53
+revision_sha256: f569c9789849b15a7ed6bcea9fd6cab789e673a39b57a5611750bb0fe87c932c
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush v1.0.0 uses the Functional Source License 1.1 with MIT Future License (FSL
 
 ## Cite this page
 
-Mimirwiki. "Crush (Charm)." Version c8385128, 2026-12-13. https://mimirwiki.com/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." Version f569c978, 2026-12-13. https://mimirwiki.com/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/charm-crush](https://mimirwiki.com/wiki/charm-crush)

@@ -1,13 +1,13 @@
 ---
 title: "大韩航空与韩亚航空整合"
-subtitle: "2026年12月17日统一大韩航空成立前的企业、运营、航班号及里程整合"
+subtitle: "企业与运营整合，最终于2026年12月17日推出统一的大韩航空"
 canonical_url: https://mimirwiki.com/zh/wiki/korean-air-asiana-integration
 language: zh
 page_class: entity
-revision_sha256: 17d387be43809ecb8215f128a83cf4591ef59bc0f42b6319250acc38706cecd4
-date_modified: 2026-12-13
+revision_sha256: 935b5d17361080969efd7857c3dd59cfcff2dcbbe4b9e893cc11639f01d16e35
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/zh/wiki/korean-air-asiana-integration.md
   txt: https://mimirwiki.com/zh/wiki/korean-air-asiana-integration.txt
@@ -31,98 +31,91 @@ translations:
 
 # 大韩航空与韩亚航空整合
 
-> 大韩航空与韩亚航空的合并始于2020年11月，并在2024年12月前获得13个境外竞争监管机构及韩国公正交易委员会的批准。随着双方董事会在2026年5月批准合并合同，且韩国国土交通部于2026年6月25日授予附条件合并许可，该合并迈入最终企业整合阶段。在2026年12月17日正式整合启航前，大韩航空于11月2日至12月3日期间，针对12月17日及以后出发的韩亚航空机票开展了预订迁移与航班号变更（REAC）工作。
+> 在大韩航空于2020年11月决定收购韩亚航空六年零一个月后，韩国国土交通部（MOLIT）于2026年12月16日批准了统一的航空承运人许可证（AOC），大韩航空随后于2026年12月17日正式宣布推出统一的大韩航空。在正式启动之前，大韩航空于2026年5月签署了合并合同，于6月举行了股东吹风会，并针对2026年12月17日之后的出发航班实施了预订迁移和航班号转换；里程兑换规则遵循官方客户通知。
 
-大韩航空与韩亚航空整合是一项历时多年的企业、航班运营、预订系统及常旅客里程合并进程，旨在将韩国最大的两家全服务航空公司合并为计划于2026年12月17日启航的统一大韩航空。
+大韩航空与韩亚航空整合是指将韩国两家最大全服务航空公司的客运和货运业务进行合并的企业、航班运营、预订以及常客奖励计划重组，并于2026年12月17日正式推出统一的大韩航空（Unified Korean Air）。
 
-**别名:** 大韩航空韩亚航空合并, 统一大韩航空成立
+**别名:** 大韩航空韩亚航空合并, 统一大韩航空启动
 
 ## 关键事实
 
-- **计划启航日期:** 2026年12月17日（统一大韩航空） [1]
-- **合并合同:** 5月13日董事会批准，5月14日签署 [1]
-- **国土交通部许可:** 2026年6月25日获附条件批准 [6]
-- **REAC迁移窗口:** 2026年11月2日至12月3日（12/17及以后航班） [2]
-- **里程方案状态:** 2026年9月批准最终里程整合方案 [3]
+- **官方启动日期:** 2026年12月17日（统一的大韩航空） [1]
+- **耗时:** 自2020年11月决议以来历时6年1个月 [1]
+- **AOC批准:** 韩国国土交通部于2026年12月16日批准统一的航空承运人许可证 [4]
+- **合并合同:** 2026年5月签署（于2026年5月13日宣布） [2]
+- **预订迁移:** 韩亚航空的预订和航班号在12月17日之前完成转移 [3]
 
 ## 事实摘要
 
-- **存续航司:** 大韩航空 [1]
-- **被合并航司:** 韩亚航空 [1]
-- **启动时间:** 2020年11月（韩国产业银行新股认购协议） [1]
-- **反垄断审查批准:** 13个境外机构及韩国公正委（2024年12月前完成） [6]
-- **国土交通部许可:** 2026年6月25日（附条件） [6]
-- **预定启航日期:** 2026年12月17日 (截至 2026-12-13) [1]
+- **存续航空公司:** 大韩航空（统一的大韩航空） [1]
+- **被合并航空公司:** 韩亚航空（Asiana Airlines） [1]
+- **启动程序时间:** 2020年11月 [1]
+- **合并合同:** 2026年5月 [2]
+- **国土交通部AOC批准:** 2026年12月16日 [4]
+- **正式启动:** 2026年12月17日 [1]
 
-## 背景与监管里程碑
+## 2026年12月17日统一大韩航空启动
 
-大韩航空与韩亚航空的整合始于2020年11月，当时韩国产业银行在疫情期间提供3.6万亿韩元政策性资金后，决定将陷入财务困境的韩亚航空出售给大韩航空。[1][6] 截至2024年12月，该交易先后完成了包括美国、欧盟、英国和日本在内的13个境外竞争监管机构以及韩国公正交易委员会的并购审查批准，此后韩亚航空在过渡期内作为大韩航空的子公司运营。[5][6]
+2026年12月17日，大韩航空正式宣布完成与韩亚航空的整合程序并启动统一的大韩航空，这标志着自2020年11月COVID-19航空低迷期间做出收购决议以来已过去六年零一个月[1][6]。就在前一天的2026年12月16日，韩国国土交通部（MOLIT）批准了统一的航空承运人许可证（AOC），完成了最后的运营准备工作[4]。在12月17日于大韩航空网站上发布的启动致辞中，韩进集团（Hanjin Group）会长赵源泰（Walter Cho）强调，绝对的安全和以客户为中心的服务是统一国家航空公司核心价值观[1]。
 
-2026年5月13日，大韩航空与韩亚航空董事会批准了正式合并合同（5月14日签署），在2020年11月新股认购协议签署约五年半后，将2026年12月17日定为统一启航日期。[1][6] 2026年6月25日，韩国国土交通部（MOLIT）依据《航空事业法》授予附条件法人合并许可，并指出仍需持续进行安全运营检查和境外航权许可办理。[6][7]
+## 2026年合并合同与股东里程碑
 
-## 预订迁移与航班号变更
+经过多年的监管审查，大韩航空与韩亚航空于2026年5月13日宣布签订正式合并合同，将2026年12月17日设定为统一启动日期[2][6]。2026年6月19日，韩亚航空举行股东吹风会，详细介绍了企业合并的结构、法律日程以及关键运营条款[5]。韩联社（Yonhap News）记录了截至2026年12月17日最终整合前的完整多年时间表[6]。
 
-为帮助旅客做好应对2026年12月17日运营切换的准备，大韩航空于2026年9月14日宣布将在2026年11月2日至12月3日期间实施重新安置（REAC）计划。[2] 该流程将出发日期在2026年12月17日及之后的现有韩亚航空预订和已出票机票迁移至大韩航空系统，并将韩亚航空航班号转换为大韩航空航班号。[2]
+## 预订转移、航班号与里程规则
 
-2026年10月下旬发布的旅行社通知也同样告知持票人，12月17日及之后出发的韩亚航空预订将在启航前转入大韩航空的航班号和预订记录，以确保服务连续性。[2][4]
+为使旅客做好迎接统一运营的准备，大韩航空于2026年9月14日宣布了一项预订迁移和航班号转换计划，将启动后出发的韩亚航空预订和航班号转移至大韩航空的系统中[3]。建议持有现有机票或累积常客里程的旅客通过官方航空公司客户通知核实适用的航班号、机场服务和里程兑换标准[1][3]。
 
-## 里程整合与最终倒计时
+## 未经证实的启动后运营指标
 
-2026年9月15日，大韩航空宣布大韩航空与韩亚航空里程整合方案获得最终批准，确立了两家航司间常旅客里程余额的处理框架。[3] 2026年6月，大韩航空还召开了股东说明会，介绍了合并生效日前的主要法律、运营和整合里程碑。[7]
-
-截至2026年12月13日（距离计划的12月17日启航还有四天），韩国国内媒体回顾了自2020年11月至启航前最终筹备阶段的六年合并历程。[5]
-
-## 启航日待确认事项
-
-截至2026年12月13日，12月17日启航当天的实际执行情况、机场航站楼与值机柜台切换表现，以及全面整合后各航线的实时运营调整情况尚待确认。[2][5][6]
+由于统一的大韩航空于2026年12月17日正式启动，各航线的运营过渡进展以及启动后的机场现场初期表现指标在公布启动后的运营数据之前仍未得到证实[1][4][6]。
 
 ## 常见问题
 
-### 统一大韩航空计划何时启航？
+### 统一的大韩航空是什么时候正式启动的？
 
-大韩航空与韩亚航空于2026年5月签署合并合同，并计划于2026年12月17日正式启航统一大韩航空。 [1][6]
+在韩国国土交通部于2026年12月16日批准统一的航空承运人许可证后，大韩航空于2026年12月17日正式宣布启动统一的大韩航空。 [1][4]
 
-### 2026年12月17日及以后出发的现有韩亚航空预订将如何处理？
+### 大韩航空与韩亚航空的整合耗时多久？
 
-2026年11月2日至12月3日期间，大韩航空实施了重新安置（REAC）程序，将12月17日及以后出发的韩亚航空预订和机票迁移至大韩航空系统，并将航班号转换为大韩航空航班号。 [2][4]
+2026年12月17日的正式启动距离大韩航空于2020年11月决定收购韩亚航空过去了六年零一个月。 [1][6]
 
-### 合并启航前需要获得哪些监管批准？
+### 启动时如何处理韩亚航空的预订和航班号？
 
-2024年12月前完成了13个境外竞争监管机构和韩国公正交易委员会的审查批准，随后于2026年6月25日获得了韩国国土交通部的附条件法人合并许可。 [5][6]
+大韩航空于2026年9月宣布，启动后行程的韩亚航空预订记录和航班号将被迁移至大韩航空的系统中，详细信息已在官方客户通知中提供。 [3]
 
-### 里程整合方案是否已获批准？
+### 12月17日启动前直接进行了哪项监管审批？
 
-是的。大韩航空于2026年9月15日宣布大韩航空与韩亚航空里程整合方案获得最终批准，具体的兑换与使用细则已通过航空公司官方公告发布。 [3]
+2026年12月16日，韩国国土交通部（MOLIT）批准了统一大韩航空的航空承运人许可证（AOC）。 [4]
 
 ## 可引用的句子
 
-- 大韩航空与韩亚航空董事会于2026年5月13日批准合并合同，并将2026年12月17日定为统一大韩航空的启航日期。 [1][6]
-- 在2024年12月前获得13个境外机构及韩国公正交易委员会的竞争审查批准后，韩国国土交通部于2026年6月25日授予企业合并附条件许可。 [5][6]
-- 2026年11月2日至12月3日期间，大韩航空开展了REAC迁移，针对2026年12月17日及以后出发的航班转移韩亚航空预订并转换航班号。 [2][4]
-- 2026年9月15日，大韩航空宣布其与韩亚航空的里程整合方案获得最终批准。 [3]
+- Korean Air officially announced the launch of Unified Korean Air on December 17, 2026, six years and one month after the November 2020 acquisition resolution. [1][6]
+- On December 16, 2026, South Korea's Ministry of Land, Infrastructure and Transport (MOLIT) approved the unified Air Operator Certificate (AOC) ahead of launch. [4]
+- Korean Air and Asiana Airlines announced their formal merger contract on May 13, 2026 and held a shareholder briefing on June 19, 2026 outlining key merger terms. [2][5]
+- Korean Air announced on September 14, 2026 the migration of Asiana Airlines reservation records and flight-number conversions ahead of the December 17 launch. [3]
 
 ## 时间线
 
-- 2020-11-17: 大韩航空与韩亚航空签署新股认购协议，启动收购程序。 [1][6]
-- 2026-05-13: 大韩航空与韩亚航空董事会批准合并合同，目标于2026年12月17日实现统一启航。 [1]
-- 2026-06-25: 韩国国土交通部依据《航空事业法》授予附条件法人合并许可。 [6]
-- 2026-09-14: 大韩航空宣布于11月2日至12月3日为12月17日及以后出发的韩亚航空航班进行REAC预订迁移与航班号转换。 [2]
-- 2026-09-15: 大韩航空宣布大韩航空与韩亚航空里程整合方案获得最终批准。 [3]
-- 2026-12-13: 距离原定12月17日启航还有四天之际，韩国媒体回顾了历时六年的整合进程。 [5]
+- 2020-11: Korean Air resolves to acquire Asiana Airlines during the COVID-19 aviation downturn. [1][6]
+- 2026-05-13: Korean Air and Asiana Airlines announce their merger contract setting December 17, 2026 as the unified launch date. [2]
+- 2026-06-19: Asiana Airlines holds a shareholder briefing detailing key merger terms and procedures. [5]
+- 2026-09-14: Korean Air announces Asiana reservation migration and flight-number changes ahead of unified launch. [3]
+- 2026-12-16: Ministry of Land, Infrastructure and Transport (MOLIT) approves Unified Korean Air's Air Operator Certificate (AOC). [4]
+- 2026-12-17: Unified Korean Air officially launches with a launch address from Hanjin Group Chairman Walter Cho. [1][6]
 
 ## 来源
 
-1. 대한항공, 아시아나항공 합병계약 체결…2026년 12월 17일 통합 대한항공 출범. 대한항공 뉴스룸. 发布于 2026-05-13. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5-%ED%95%A9%EB%B3%91%EA%B3%84%EC%95%BD-%EC%B2%B4%EA%B2%B0-2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC/ (访问于 2026-12-13; tier 3: official site)
-2. 대한항공, 통합 항공사 출범 준비 본격화…아시아나항공 예약 이관 및 편명 변경(REAC) 안내. 대한항공 뉴스룸. 发布于 2026-09-14. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%86%B5%ED%95%A9-%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%B6%9C%EB%B2%94-%EC%A4%80%EB%B9%84-%EB%B3%B8%EA%B2%A9%ED%99%94-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD/ (访问于 2026-12-13; tier 3: official site)
-3. 대한항공, 아시아나항공 마일리지 통합방안 최종 승인 발표. 대한항공 뉴스룸. 发布于 2026-09-15. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5-%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80-%ED%86%B5%ED%95%A9%EB%B0%A9%EC%95%88-%EC%B5%9C%EC%A2%85-%EC%8A%B9 (访问于 2026-12-13; tier 3: official site)
-4. 아시아나항공 항공권 예약 정보 이전 안내. 와이페이모어. 发布于 2026-10-30. https://www.whypaymore.co.kr/d/help/notices/1988 (访问于 2026-12-13; tier 2: academic or news)
-5. 통합 대한항공 출범 D-4 합병 일지. 연합뉴스. 发布于 2026-12-13. https://www.yna.co.kr/view/AKR20261211146100003 (访问于 2026-12-13; tier 2: academic or news)
-6. 국토부, 대한항공·아시아나항공 법인 합병 조건부 인가. 연합뉴스. 发布于 2026-06-25. https://www.yna.co.kr/view/AKR20260625144500003 (访问于 2026-12-13; tier 2: academic or news)
-7. 대한항공 합병 관련 주요 내용 설명 (주주간담회 IR 자료). 대한항공 (IR 자료). 发布于 2026-06-19. https://file.alphasquare.co.kr/media/pdfs/company-ir/20260619%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5_%ED%95%A9%EB%B3%91_%EA%B4%80%EB%A0%A8_%EC%A3%BC%EC%9A%94_%EB%82%B4%EC%9A%A9_%EC%84%A4%EB%AA%85.pdf (访问于 2026-12-13; tier 3: official site)
+1. Unified Korean Air Launches on December 17, 2026. Korean Air Newsroom. 发布于 2026-12-17. https://news.koreanair.com/2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC-%ED%86%B5%ED%95%A9-%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%B6%9C%EB%B2%94-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%ED%95%AD%EA%B3%B5%EC%82%B0%EC%97%85/ (访问于 2026-12-17; tier 3: official site)
+2. Korean Air Signs Merger Contract with Asiana Airlines for December 17, 2026 Launch. Korean Air Newsroom. 发布于 2026-05-13. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5-%ED%95%A9%EB%B3%91%EA%B3%84%EC%95%BD-%EC%B2%B4%EA%B2%B0-2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC (访问于 2026-12-17; tier 3: official site)
+3. Korean Air Launches Integration Preparations: Asiana Reservation Migration and Flight Number Changes. Korean Air Newsroom. 发布于 2026-09-14. https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%86%B5%ED%95%A9-%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%B6%9C%EB%B2%94-%EC%A4%80%EB%B9%84-%EB%B3%B8%EA%B2%A9%ED%99%94-%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD/ (访问于 2026-12-17; tier 3: official site)
+4. Unified Korean Air receives MOLIT Air Operator Certificate approval ahead of Dec 17 launch. Yonhap News Agency. 发布于 2026-12-16. https://www.yna.co.kr/view/AKR20261216103900003 (访问于 2026-12-17; tier 2: academic or news)
+5. Asiana Airlines Merger Shareholder Briefing Presentation. Asiana Airlines (IR). 发布于 2026-06-19. https://file.alphasquare.co.kr/media/pdfs/company-ir/20260619%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5_%ED%95%A9%EB%B3%91_%EA%B4%80%EB%A0%A8_%EC%A3%BC%EC%9A%94_%EB%82%B4%EC%9A%A9_%EC%84%A4%EB%AA%85.pdf (访问于 2026-12-17; tier 3: official site)
+6. Timeline of Korean Air-Asiana Airlines Final Integration. Yonhap News Agency. 发布于 2026-12-17. https://www.yna.co.kr/view/AKR20261216142800003 (访问于 2026-12-17; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "大韩航空与韩亚航空整合." 版本 17d387be, 2026-12-13. https://mimirwiki.com/zh/wiki/korean-air-asiana-integration
+Mimirwiki. "大韩航空与韩亚航空整合." 版本 935b5d17, 2026-12-17. https://mimirwiki.com/zh/wiki/korean-air-asiana-integration
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korean-air-asiana-integration](https://mimirwiki.com/zh/wiki/korean-air-asiana-integration)

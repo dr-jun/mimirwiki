@@ -4,10 +4,10 @@ subtitle: "Corridoio atmosferico lungo e stretto che trasporta vapore acqueo con
 canonical_url: https://mimirwiki.com/it/wiki/atmospheric-river
 language: it
 page_class: concept
-revision_sha256: 09535c48ab282de8d60dcb8bfc89ddbb6ead625ab8b3505333a29c1af40ef886
-date_modified: 2026-12-03
+revision_sha256: d79f97b781a5eee2ed911b7ab57f08e1bb3ab35ce21d46be643d9d4ef4a10036
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/it/wiki/atmospheric-river.md
   txt: https://mimirwiki.com/it/wiki/atmospheric-river.txt
@@ -31,100 +31,89 @@ translations:
 
 # Fiume atmosferico
 
-> Un fiume atmosferico (AR) è un corridoio lungo e stretto che trasporta vapore acqueo concentrato dai tropici verso latitudini più elevate. In media il trasporto equivale alla portata del Mississippi e nei sistemi più intensi può raggiungere 15 volte quel valore. Quando raggiunge la terraferma, può portare piogge e nevicate utili alle riserve idriche oppure provocare gravi inondazioni.
+> Secondo la NOAA, un fiume atmosferico medio trasporta una quantità di vapore acqueo approssimativamente pari alla portata media alla foce del fiume Mississippi, mentre i sistemi eccezionalmente intensi possono trasportare fino a 15 volte tale quantità e vengono classificati sulla scala di intensità e durata da AR 1 a AR 5. Il 16 dicembre 2026, il Center for Western Weather and Water Extremes (CW3E) dell'UC San Diego ha emesso una previsione che preannunciava un fiume atmosferico plurigiornaliero, portatore di trasporto di umidità, pioggia e neve nello Stato di Washington e in Oregon dal 17 al 20 dicembre 2026; le precipitazioni effettivamente osservate e gli impatti locali delle inondazioni rimangono distinti dalle proiezioni previsionali.
 
-Un fiume atmosferico (AR) è una regione relativamente lunga e stretta dell’atmosfera che trasporta gran parte del vapore acqueo in movimento al di fuori dei tropici. Secondo la National Oceanic and Atmospheric Administration (NOAA), un fiume atmosferico medio trasporta una quantità di vapore acqueo all’incirca equivalente alla portata media del Mississippi alla foce. I sistemi eccezionalmente intensi possono trasportarne fino a 15 volte tanto. Quando un fiume atmosferico raggiunge la terraferma, soprattutto se incontra rilievi montuosi o è associato a un sistema di bassa pressione che si sposta lentamente, può produrre piogge o nevicate intense che alimentano le riserve idriche oppure provocano inondazioni improvvise e colate di fango. All’inizio di dicembre 2026, un fiume atmosferico associato a un’intensa perturbazione di bassa pressione ha prodotto precipitazioni giornaliere da record in alcune zone della California meridionale. Il 2 dicembre 2026 è stato quindi dichiarato lo stato di emergenza nelle contee di Los Angeles e Ventura.
+Un fiume atmosferico (in inglese atmospheric river, o AR) è un corridoio relativamente lungo e stretto nella bassa atmosfera che trasporta la maggior parte del vapore acqueo orizzontale in movimento al di fuori dei tropici, producendo spesso piogge o nevicate abbondanti al momento dell'approdo sulla terraferma.
 
 **Noto anche come:** AR, Pineapple Express
 
 ## Fatti chiave
 
-- **Trasporto medio di vapore:** Paragonabile alla portata media del Mississippi alla foce [1]
-- **Trasporto nei fiumi atmosferici più intensi:** Fino a 15 volte la portata media del Mississippi [1]
-- **Scala di classificazione:** Scala AR di Ralph et al. (2019), da AR 1 ad AR 5 [4]
-- **Rete costiera statunitense di ARO:** 7 osservatori costieri per il monitoraggio a lungo termine (NOAA PSL) [3]
-- **Massimo di precipitazione nel dicembre 2026:** 10,37 pollici a Thousand Oaks, in California (al 2026-12-03) [7]
+- **Trasporto medio di vapore:** Paragonabile alla portata media alla foce del fiume Mississippi (NOAA) [5]
+- **Trasporto in AR intense:** Fino a 15 volte la portata media del Mississippi [5]
+- **Scala di classificazione:** Scala di intensità e durata da AR 1 a AR 5 (USGS / CW3E) [6]
+- **Previsione CW3E del 16 dic 2026:** Previsione di AR plurigiornaliero per Washington e Oregon (17-20 dic 2026) [1]
+- **Istituzioni di monitoraggio:** NOAA, USGS, CW3E dell'UC San Diego [1]
 
 ## Dati essenziali
 
-- **Ambito:** Scienze dell’atmosfera e meteorologia [1]
-- **Abbreviazione:** AR [3]
-- **Meccanismo principale:** Trasporto orizzontale di vapore acqueo concentrato nei bassi strati dell’atmosfera [1]
-- **Sottotipo regionale di rilievo:** Pineapple Express (trasporta umidità dai tropici, in prossimità delle Hawaii, verso la costa occidentale degli Stati Uniti) [1]
-- **Sistemi di monitoraggio:** Satelliti GOES e JPSS della NOAA e osservatori dei fiumi atmosferici (Atmospheric River Observatories, ARO) [2]
-- **Evento recente di rilievo:** Perturbazione di inizio dicembre 2026 nella California meridionale (stato di emergenza dichiarato il 2 dicembre 2026) (al 2026-12-03) [5]
+- **Campo:** Scienze atmosferiche e meteorologia [5]
+- **Abbreviazione:** AR [5]
+- **Meccanismo primario:** Trasporto orizzontale concentrato di vapore acqueo nei bassi strati [5]
+- **Scala di intensità:** Da AR 1 (debole/benefico) a AR 5 (eccezionale/pericoloso) [6]
+- **Ultima previsione CW3E:** 16 dicembre 2026 (Previsione AR per il Pacifico nord-occidentale 17-20 dicembre 2026) [1]
+- **Ambito di previsione:** Corridoio di umidità per Washington, Oregon e Columbia Britannica [1]
 
-## Definizione e meccanismo fisico dei fiumi atmosferici
+## Definizione e meccanismo fisico
 
-Un fiume atmosferico (AR) è una fascia lunga e stretta, caratterizzata da un’elevata concentrazione di vapore acqueo e da venti forti, all’interno di una perturbazione extratropicale. I fiumi atmosferici sono responsabili della maggior parte del trasporto orizzontale di vapore acqueo al di fuori dei tropici.[1][3] Per confrontare il flusso di vapore con la portata di un fiume, gli scienziati della NOAA dividono la massa di vapore acqueo trasportata nell’unità di tempo per la densità dell’acqua liquida. Il valore ottenuto per un fiume atmosferico medio equivale alla portata media del Mississippi alla foce, mentre gli eventi eccezionalmente intensi raggiungono fino a 15 volte tale portata.[1]
+Un fiume atmosferico è una regione lunga e stretta nella bassa atmosfera che trasporta vapore acqueo concentrato fuori dai tropici verso latitudini più elevate.[5] La NOAA spiega che un fiume atmosferico medio trasporta vapore acqueo equivalente al flusso medio di acqua liquida alla foce del fiume Mississippi, mentre eventi eccezionalmente forti possono trasportare fino a 15 volte tale volume.[5] Quando questi pennacchi di umidità incontrano catene montuose costiere, il sollevamento raffredda l'aria e rilascia pioggia o neve che possono ricaricare i bacini idrici o scatenare inondazioni a seconda della durata, dell'intensità e del terreno della tempesta.[5][6]
 
-Quando un fiume atmosferico raggiunge la terraferma e l’aria risale lungo i rilievi costieri, il raffreddamento fa condensare il vapore acqueo, producendo pioggia o neve.[1][3] La maggior parte dei fiumi atmosferici è relativamente debole e apporta precipitazioni utili e contribuisce alla formazione del manto nevoso. I sistemi con un elevato contenuto di umidità, venti forti e una quota elevata dello zero termico, che si spostano lentamente su bacini idrografici vulnerabili o su terreni montuosi, possono causare piogge estreme, inondazioni improvvise e colate di fango.[1][4] Un esempio noto sulla costa occidentale degli Stati Uniti è il **Pineapple Express**, un intenso fiume atmosferico che trasporta umidità tropicale dalle vicinanze delle Hawaii verso la parte occidentale del Nord America.[1]
+## Scala dei fiumi atmosferici e previsioni operative
 
-## Reti di osservazione e scala di intensità dei fiumi atmosferici
+Per comunicare sia l'approvvigionamento idrico benefico sia i rischi di alluvione, gli scienziati del Center for Western Weather and Water Extremes (CW3E) dell'UC San Diego e dello U.S. Geological Survey (USGS) hanno introdotto la scala dei fiumi atmosferici a cinque categorie (da AR 1 a AR 5), che combina il trasporto integrato di vapore acqueo di picco (IVT) con la durata dell'evento.[4][6] Il CW3E pubblica previsioni operative della scala AR e proiezioni plurigiornaliere (inclusi gli aggiornamenti dell'11, 14 e 16 dicembre 2026) per aiutare i gestori delle risorse idriche e i meteorologi a distinguere i sistemi di pioggia di routine dagli eventi prolungati e pericolosi.[1][2][3][4]
 
-Sopra gli oceani, i fiumi atmosferici vengono monitorati dai satelliti di osservazione ambientale della NOAA. I sensori per il vapore acqueo a bordo dei satelliti geostazionari GOES e di quelli in orbita polare JPSS rilevano le fasce di umidità prima che raggiungano la terraferma.[2][3] Poiché le sole osservazioni satellitari descrivono solo in parte la struttura dei fiumi atmosferici al loro arrivo sulla terraferma e i processi che generano precipitazioni lungo la costa, il Physical Sciences Laboratory (PSL) della NOAA ha sviluppato gli **osservatori dei fiumi atmosferici (Atmospheric River Observatories, ARO)**.[3] Sulla base del programma Hydrometeorology Testbed della NOAA, il Dipartimento delle risorse idriche della California e il Dipartimento dell’energia degli Stati Uniti hanno finanziato una rete di sette ARO per il monitoraggio a lungo termine lungo la costa occidentale degli Stati Uniti.[3]
+## Previsione plurigiornaliera per il Pacifico nord-occidentale del 16 dicembre 2026
 
-I meteorologi e i responsabili della gestione delle risorse idriche classificano i fiumi atmosferici per intensità e durata secondo la **scala AR di Ralph et al. (2019)**, citata nei bollettini operativi del Center for Western Weather and Water Extremes (CW3E) dell’Università della California a San Diego. La scala distingue gli eventi AR 1 e AR 2, più deboli e dagli effetti prevalentemente benefici, dai sistemi più intensi e pericolosi.[4] Per valutare il rischio di inondazione, le previsioni operative tengono conto dell’intensità del fiume atmosferico, del moto ascendente dell’aria indotto dai sistemi di bassa pressione associati, della quota dello zero termico e del grado di saturazione dei suoli nei bacini idrografici.[4]
+Nella sua previsione sui fiumi atmosferici del 16 dicembre 2026, il CW3E ha riferito che, dopo il passaggio di un AR debole e in rapido movimento sulla Columbia Britannica e sul Pacifico nord-occidentale il 16 dicembre, un secondo AR plurigiornaliero più forte, associato a una profonda bassa pressione superficiale sul Golfo dell'Alaska e a un pennacchio di umidità proveniente dal Pacifico settentrionale occidentale, era previsto spostarsi verso est a partire dall'inizio del 17 dicembre 2026.[1] Il CW3E ha stimato un trasporto prolungato di vapore acqueo e impatti di pioggia e neve attraverso Washington e Oregon dal 17 al 20 dicembre 2026, basandosi sulle precedenti previsioni di metà dicembre emesse l'11 e il 14 dicembre.[1][2][3]
 
-## Effetti del fiume atmosferico nella perturbazione del dicembre 2026 in California meridionale
+## Distinzione tra previsioni e impatti osservati
 
-Il 30 novembre 2026, il CW3E dell’Università della California a San Diego ha pubblicato un bollettino sui fiumi atmosferici (Atmospheric River Outlook). Il bollettino avvertiva che un fiume atmosferico di categoria AR 1 o AR 2 sulla scala di Ralph et al. (2019), associato a un intenso sistema di bassa pressione e a una quota elevata dello zero termico, avrebbe portato piogge intense nella California meridionale e in alcune zone interne del Sud-ovest degli Stati Uniti fino al 2 dicembre 2026.[4] Il CW3E ha riferito che il Weather Prediction Center del National Weather Service (NWS) aveva indicato un rischio elevato (High Risk) di precipitazioni eccessive per le contee di Ventura e Los Angeles. In alcuni bacini idrografici, secondo le previsioni, la sola perturbazione avrebbe portato oltre il 20% delle precipitazioni annue medie.[4]
-
-Secondo Weather.com, che ha citato il Weather Prediction Center della NOAA, il 1º dicembre 2026 la perturbazione, muovendosi lentamente, ha prodotto piogge intense a un ritmo compreso tra 1 e 2 pollici all’ora. Il massimo è stato di 10,37 pollici a Thousand Oaks, in California. Alle quote più basse, tra cui il centro di Los Angeles e San Diego, sono caduti da 2 a 4 pollici di pioggia.[7] Il 1º dicembre due stazioni del bacino di Los Angeles hanno registrato la giornata più piovosa delle rispettive serie storiche: Lancaster con 4,67 pollici (dati dal 1945) e Long Beach con 4,06 pollici (dati dal 1958). Sono inoltre pervenute circa 100 segnalazioni di inondazioni, comprese quelle improvvise.[7] Il *Los Angeles Times* ha riferito che la perturbazione è arrivata in condizioni di [El Niño](https://mimirwiki.com/it/wiki/el-nino).[6]
-
-## Risposta all’emergenza in California e dati ancora da verificare
-
-Il 2 dicembre 2026, il governatore della California Gavin Newsom ha proclamato lo stato di emergenza nelle contee di Los Angeles e Ventura per sostenere gli interventi di ripristino dopo la perturbazione di inizio dicembre 2026. La dichiarazione ha citato piogge intense localizzate, inondazioni improvvise e colate di fango e detriti che hanno danneggiato le infrastrutture.[5] La proclamazione ha autorizzato l’Ufficio del governatore per i servizi di emergenza (Cal OES) ad assistere le amministrazioni locali ai sensi del California Disaster Assistance Act e ha consentito a Caltrans di chiedere aiuti federali per la riparazione delle strade attraverso l’Emergency Relief Program della Federal Highway Administration.[5]
-
-La proclamazione del 2 dicembre faceva seguito a quella del 21 settembre 2026, adottata per prepararsi alla stagione delle perturbazioni legate a El Niño. In base a quel provvedimento, le agenzie statali avevano dislocato in anticipo nelle contee della California meridionale 210 container di materiali per il contrasto alle inondazioni, oltre 6 milioni di sacchi di sabbia, 50.000 piedi di barriere antialluvione mobili, 400.000 tonnellate di roccia per gli argini e circa 460 addetti agli interventi di emergenza.[5] Al 3 dicembre 2026, il bilancio complessivo dei danni a livello statale e le quote esatte di precipitazione attribuibili ai singoli fattori atmosferici erano ancora da definire.[5][7]
+Le previsioni sui fiumi atmosferici descrivono i corridoi di trasporto dell'umidità previsti e le finestre temporali piuttosto che i totali di precipitazioni confermati o i livelli idrometrici dei fiumi.[1][4] Al 17 dicembre 2026, le osservazioni successive dei pluviometri nello Stato di Washington e in Oregon, le eventuali modifiche alle allerte per inondazioni o tempeste invernali del National Weather Service e i bilanci confermati dei danni locali alle infrastrutture o all'idrologia derivanti dal sistema del 17-20 dicembre rimangono da confermare.[1][4]
 
 ## Domande frequenti
 
-### Quanto vapore acqueo trasporta un fiume atmosferico?
+### Quanti vapore acqueo trasporta un fiume atmosferico?
 
-Secondo la NOAA, in media un fiume atmosferico trasporta una quantità di vapore acqueo all’incirca equivalente alla portata media del Mississippi alla foce. I sistemi eccezionalmente intensi possono trasportarne fino a 15 volte tanto. [1]
+Secondo la NOAA, un fiume atmosferico medio trasporta una quantità di vapore acqueo approssimativamente pari alla portata media alla foce del fiume Mississippi, mentre i sistemi eccezionalmente forti possono trasportare fino a 15 volte tale quantità. [5]
 
-### Quando le piogge di un fiume atmosferico provocano inondazioni anziché alimentare le riserve idriche?
+### Come viene classificata l'intensità di un fiume atmosferico?
 
-Il rischio di inondazione aumenta quando un fiume atmosferico trasporta molta umidità ed è accompagnato da venti forti, ristagna su bacini idrografici vulnerabili o montuosi, si associa a un sistema di bassa pressione con forti moti ascendenti, oppure presenta una quota dello zero termico elevata che favorisce il deflusso superficiale a scapito dell’accumulo di neve. [1][4]
+La scala da AR 1 a AR 5 introdotta dal CW3E e dall'USGS classifica gli eventi in base all'intensità e alla durata del trasporto di picco del vapore acqueo, separando i sistemi prevalentemente benefici dalle tempeste pericolose. [4][6]
 
-### Come vengono osservati e classificati i fiumi atmosferici?
+### Cosa ha previsto il CW3E nella sua previsione del 16 dicembre 2026?
 
-La NOAA segue le fasce di umidità sopra gli oceani con i satelliti GOES e JPSS e ne monitora l’arrivo sulla costa con sette osservatori dei fiumi atmosferici (ARO) dedicati al monitoraggio a lungo termine. I meteorologi, tra cui quelli del CW3E, classificano l’intensità degli eventi con la scala AR di Ralph et al. (2019). [2][3][4]
+Il CW3E ha previsto un secondo fiume atmosferico plurigiornaliero, più forte e associato a un sistema di bassa pressione del Golfo dell'Alaska, che avrebbe portato trasporto di umidità, pioggia e neve a Washington e in Oregon dal 17 al 20 dicembre 2026. [1]
 
-### Che cosa è accaduto durante la perturbazione di inizio dicembre 2026 nella California meridionale?
+### Una previsione di fiume atmosferico del CW3E conferma inondazioni reali?
 
-Il 1º dicembre 2026, un fiume atmosferico di categoria AR 1 o AR 2, associato a un intenso sistema di bassa pressione, ha portato fino a 10,37 pollici di pioggia a Thousand Oaks e precipitazioni giornaliere da record a Lancaster e Long Beach. Il 2 dicembre è stato quindi dichiarato lo stato di emergenza nelle contee di Los Angeles e Ventura. [4][5][7]
+No. Una previsione stima il trasporto di umidità previsto e la tempistica della tempesta; i totali effettivi delle piogge, le inondazioni fluviali, le revisioni delle allerte e i danni locali richiedono osservazioni successive all'evento. [1][4]
 
 ## Frasi citabili
 
-- Secondo la NOAA, un fiume atmosferico medio trasporta vapore acqueo in quantità equivalente alla portata media del Mississippi. I sistemi eccezionalmente intensi possono trasportarne fino a 15 volte tanto. [1]
-- Il Physical Sciences Laboratory della NOAA ha sviluppato gli osservatori dei fiumi atmosferici (ARO), tra cui sette siti costieri per il monitoraggio a lungo termine finanziati dal Dipartimento delle risorse idriche della California e dal Dipartimento dell’energia degli Stati Uniti. [3]
-- Il 30 novembre 2026, il CW3E dell’Università della California a San Diego ha previsto che un fiume atmosferico di categoria AR 1 o AR 2, associato a un intenso sistema di bassa pressione, avrebbe esposto le contee di Ventura e Los Angeles al rischio di precipitazioni eccessive. [4]
-- Durante la perturbazione del 1º dicembre 2026 nella California meridionale, a Thousand Oaks sono caduti 10,37 pollici di pioggia, mentre Lancaster (4,67 pollici) e Long Beach (4,06 pollici) hanno registrato i massimi giornalieri delle rispettive serie storiche. [7]
-- Il 2 dicembre 2026, il governatore della California Gavin Newsom ha proclamato lo stato di emergenza nelle contee di Los Angeles e Ventura per sostenere gli interventi di ripristino dopo la perturbazione di inizio dicembre 2026. [5]
+- La NOAA afferma che un fiume atmosferico medio trasporta vapore acqueo approssimativamente pari alla portata media del fiume Mississippi e che sistemi eccezionalmente forti possono trasportare fino a 15 volte tale quantità. [5]
+- La scala da AR 1 a AR 5 sviluppata da CW3E e USGS classifica i fiumi atmosferici in base all'intensità e alla durata del trasporto di picco del vapore acqueo. [4][6]
+- Nella sua previsione del 16 dicembre 2026, il CW3E dell'UC San Diego ha previsto un fiume atmosferico plurigiornaliero più forte che avrebbe colpito Washington e l'Oregon dal 17 al 20 dicembre 2026. [1]
+- Il CW3E ha emesso previsioni sequenziali a metà dicembre l'11, il 14 e il 16 dicembre 2026, monitorando i pennacchi di umidità del Pacifico nord-occidentale prima delle precipitazioni osservate e degli impatti idrologici. [1][2][3]
 
 ## Cronologia
 
-- 2025-02-21: La NOAA aggiorna la sua scheda divulgativa per illustrare come si confronta il trasporto di vapore di un fiume atmosferico con la portata del Mississippi. [1]
-- 2026-09-21: Il governatore della California Gavin Newsom proclama lo stato di emergenza per prepararsi alla stagione delle perturbazioni legate a El Niño. [5]
-- 2026-11-30: Il CW3E dell’Università della California a San Diego pubblica un bollettino sui fiumi atmosferici che avverte del rischio di piogge estreme e inondazioni improvvise nella California meridionale fino al 2 dicembre. [4]
-- 2026-12-01: Una perturbazione a lento spostamento associata a un fiume atmosferico porta un massimo di 10,37 pollici di pioggia a Thousand Oaks e precipitazioni giornaliere da record a Lancaster e Long Beach. [7]
-- 2026-12-02: Il governatore Newsom proclama lo stato di emergenza nelle contee di Los Angeles e Ventura per sostenere gli interventi di ripristino dopo le inondazioni e le colate di detriti. [5]
+- 2019: Scienziati di USGS e CW3E introducono la scala dei fiumi atmosferici a cinque categorie (da AR 1 a AR 5). [6]
+- 2025-02-21: La NOAA aggiorna la sua guida divulgativa sulla fisica dei fiumi atmosferici e sui confronti con la portata del fiume Mississippi. [5]
+- 2026-12-11: Il CW3E pubblica una previsione sui fiumi atmosferici di metà dicembre seguita da un aggiornamento il 14 dicembre. [2][3]
+- 2026-12-16: Il CW3E emette una previsione che preannuncia un AR plurigiornaliero più forte portatore di pioggia e neve a Washington e in Oregon dal 17 al 20 dicembre 2026. [1]
 
 ## Fonti
 
-1. What are atmospheric rivers? | National Oceanic and Atmospheric Administration. NOAA. pubblicato 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (verificato 2026-12-03; tier 1: government or public registry)
-2. What Is an Atmospheric River? | NESDIS. NOAA NESDIS. https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-atmospheric-river (verificato 2026-12-03; tier 1: government or public registry)
-3. Atmospheric River Observatories | NOAA Physical Sciences Laboratory. NOAA Physical Sciences Laboratory. https://psl.noaa.gov/technology/aro/ (verificato 2026-12-03; tier 1: government or public registry)
-4. CW3E Atmospheric River Outlook: 30 November 2026. Center for Western Weather and Water Extremes (UC San Diego). pubblicato 2026-11-30. https://cw3e.ucsd.edu/wp-content/uploads/2026/11/30Nov2026_Outlook.pdf (verificato 2026-12-03; tier 2: academic or news)
-5. Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach. Office of Governor Gavin Newsom. pubblicato 2026-12-02. https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/ (verificato 2026-12-03; tier 1: government or public registry)
-6. El Nino-powered storm soaks Southern California. Los Angeles Times. pubblicato 2026-12-02. https://www.latimes.com/california/newsletter/2026-12-02/el-nino-powered-storm-soaks-southern-california (verificato 2026-12-03; tier 2: academic or news)
-7. Flash flood threat shifts from California to Southwest. The Weather Channel. pubblicato 2026-12-02. https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles (verificato 2026-12-03; tier 2: academic or news)
+1. CW3E AR Outlook: 16 December 2026. Center for Western Weather and Water Extremes (UC San Diego). pubblicato 2026-12-16. https://cw3e.ucsd.edu/cw3e-ar-outlook-16-december-2026/ (verificato 2026-12-17; tier 2: academic or news)
+2. CW3E AR Outlook: 14 December 2026. Center for Western Weather and Water Extremes (UC San Diego). pubblicato 2026-12-14. https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/ (verificato 2026-12-17; tier 2: academic or news)
+3. CW3E AR Outlook: 11 December 2026. Center for Western Weather and Water Extremes (UC San Diego). pubblicato 2026-12-11. https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026/ (verificato 2026-12-17; tier 2: academic or news)
+4. Atmospheric River Scale Forecasts. Center for Western Weather and Water Extremes (UC San Diego). https://cw3e.ucsd.edu/tools/forecasts/atmospheric-river-scale-forecasts/ (verificato 2026-12-17; tier 2: academic or news)
+5. What are atmospheric rivers?. National Oceanic and Atmospheric Administration (NOAA). pubblicato 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (verificato 2026-12-17; tier 1: government or public registry)
+6. New Scale to Characterize Strength and Impacts of Atmospheric River Storms. U.S. Geological Survey (USGS). https://www.usgs.gov/news/new-scale-characterize-strength-and-impacts-atmospheric-river-storms (verificato 2026-12-17; tier 1: government or public registry)
 
 ## Cita questa pagina
 
-Mimirwiki. "Fiume atmosferico." Versione 09535c48, 2026-12-03. https://mimirwiki.com/it/wiki/atmospheric-river
+Mimirwiki. "Fiume atmosferico." Versione d79f97b7, 2026-12-17. https://mimirwiki.com/it/wiki/atmospheric-river
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/atmospheric-river](https://mimirwiki.com/it/wiki/atmospheric-river)

@@ -4,7 +4,7 @@ subtitle: "클라우드플레어가 Workers AI에 출시한 2세대 오픈웨이
 canonical_url: https://mimirwiki.com/ko/wiki/cloudflare-clef-2
 language: ko
 page_class: entity
-revision_sha256: e0f14f20ac935dcb9abd36976348b7694927f29642cdf07d1648252cdc46163a
+revision_sha256: 3f07dd856d617d2a7eb297d906f1d96ec7d4632298a96c76599bc4100866359d
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Qwen4 전문가 혼합(MoE) 구조를 기반으로 하며 허깅페이스(Cloudf
 
 ## 이 문서 인용하기
 
-Mimirwiki. "클레프 2 (Clef 2)." 버전 e0f14f20, 2026-12-13. https://mimirwiki.com/ko/wiki/cloudflare-clef-2
+Mimirwiki. "클레프 2 (Clef 2)." 버전 3f07dd85, 2026-12-13. https://mimirwiki.com/ko/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare-clef-2](https://mimirwiki.com/ko/wiki/cloudflare-clef-2)

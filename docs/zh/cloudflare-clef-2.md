@@ -4,7 +4,7 @@ subtitle: "Cloudflare 在 Workers AI 上发布的第二代开放权重多模态�
 canonical_url: https://mimirwiki.com/zh/wiki/cloudflare-clef-2
 language: zh
 page_class: entity
-revision_sha256: 48748b9d12a22f3bbdd31b965d418048524f5ebbe89fc321f854f82acfa6aa90
+revision_sha256: 154cf77815ec873fba2f1cf621a1e5a9115cffe1187ba73670f2837da9f3bb66
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Clef 2 每次请求最多支持 32 张图像（初代 Clef 为 4 张）；根据
 
 ## 引用本页
 
-Mimirwiki. "Clef 2（Cloudflare）." 版本 48748b9d, 2026-12-13. https://mimirwiki.com/zh/wiki/cloudflare-clef-2
+Mimirwiki. "Clef 2（Cloudflare）." 版本 154cf778, 2026-12-13. https://mimirwiki.com/zh/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare-clef-2](https://mimirwiki.com/zh/wiki/cloudflare-clef-2)

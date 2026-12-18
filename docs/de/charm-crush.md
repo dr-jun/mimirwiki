@@ -4,7 +4,7 @@ subtitle: "Plattformübergreifender Terminal-KI-Programmieragent von Charmbracel
 canonical_url: https://mimirwiki.com/de/wiki/charm-crush
 language: de
 page_class: entity
-revision_sha256: 04e5c60134ccdf0a61be389cf28778e6e02d8b5464060de04adcfbe4e6685d6f
+revision_sha256: a6c314e6009ce7862e67e61d7acf6f712d9034d568616615f65464ddba3d56f1
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush v1.0.0 nutzt die Functional Source License 1.1 mit MIT Future License (FSL
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Crush (Charm)." Version 04e5c601, 2026-12-13. https://mimirwiki.com/de/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." Version a6c314e6, 2026-12-13. https://mimirwiki.com/de/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/charm-crush](https://mimirwiki.com/de/wiki/charm-crush)

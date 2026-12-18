@@ -4,7 +4,7 @@ subtitle: "아마존 베드록에서 클로드 에이전트 루프·세션과 �
 canonical_url: https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock
 language: ko
 page_class: entity
-revision_sha256: 8ad34e99c2856f652d3d5fd45fee954cc1799c0574de312ac9c8fdc5406f5e91
+revision_sha256: 29cad4c5dbaada60a1ff6fe6e8fa547a4449eb1886acdd563b0ed02caaafd846
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -15,7 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock.jsonld
 translations:
   en: https://mimirwiki.com/wiki/claude-managed-agents-amazon-bedrock
+  ja: https://mimirwiki.com/ja/wiki/claude-managed-agents-amazon-bedrock
   zh: https://mimirwiki.com/zh/wiki/claude-managed-agents-amazon-bedrock
+  es: https://mimirwiki.com/es/wiki/claude-managed-agents-amazon-bedrock
+  de: https://mimirwiki.com/de/wiki/claude-managed-agents-amazon-bedrock
+  fr: https://mimirwiki.com/fr/wiki/claude-managed-agents-amazon-bedrock
+  pt: https://mimirwiki.com/pt/wiki/claude-managed-agents-amazon-bedrock
+  ru: https://mimirwiki.com/ru/wiki/claude-managed-agents-amazon-bedrock
+  it: https://mimirwiki.com/it/wiki/claude-managed-agents-amazon-bedrock
+  hi: https://mimirwiki.com/hi/wiki/claude-managed-agents-amazon-bedrock
+  ar: https://mimirwiki.com/ar/wiki/claude-managed-agents-amazon-bedrock
 ---
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock](https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock)
@@ -112,7 +121,7 @@ AWS는 콘솔과 AWS CloudFormation 템플릿을 통해 고객 계정에 필요�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "아마존 베드록용 클로드 매니지드 에이전트 (Claude Managed Agents for Amazon Bedrock)." 버전 8ad34e99, 2026-12-12. https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock
+Mimirwiki. "아마존 베드록용 클로드 매니지드 에이전트 (Claude Managed Agents for Amazon Bedrock)." 버전 29cad4c5, 2026-12-12. https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock](https://mimirwiki.com/ko/wiki/claude-managed-agents-amazon-bedrock)

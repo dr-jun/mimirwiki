@@ -4,7 +4,7 @@ subtitle: "Charmbracelet 推出的跨平台终端 AI 编程代理，支持多模
 canonical_url: https://mimirwiki.com/zh/wiki/charm-crush
 language: zh
 page_class: entity
-revision_sha256: 69206fc8030668254ef5a88ffbb22afeaafb8b007db7f15df6bf64d4f8d92ab9
+revision_sha256: 92625080c85535cd80b51150a9d658dffbe806b5f262d5ca85863dfb17117a41
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush v1.0.0 采用 Functional Source License 1.1 with MIT Future License（FSL-
 
 ## 引用本页
 
-Mimirwiki. "Crush (Charm)." 版本 69206fc8, 2026-12-13. https://mimirwiki.com/zh/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." 版本 92625080, 2026-12-13. https://mimirwiki.com/zh/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/charm-crush](https://mimirwiki.com/zh/wiki/charm-crush)

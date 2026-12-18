@@ -1,13 +1,13 @@
 ---
 title: "美光科技 (Micron Technology)"
-subtitle: "生产 DRAM、HBM 与 NAND 闪存的美国内存及存储半导体制造商"
+subtitle: "美国内存和存储半导体制造商，生产 DRAM、HBM 和 NAND 闪存"
 canonical_url: https://mimirwiki.com/zh/wiki/micron-technology
 language: zh
 page_class: entity
-revision_sha256: 5858b37de2479c5959a42927449e27dc8fbd31f1e0235c8d83570b1ddbd7f31a
-date_modified: 2026-12-14
+revision_sha256: b415d0c665a186ff6b380e2bd243e10bdce4467a7963d51450e2498f23b0cab8
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 6
 alternates:
   md: https://mimirwiki.com/zh/wiki/micron-technology.md
   txt: https://mimirwiki.com/zh/wiki/micron-technology.txt
@@ -31,95 +31,89 @@ translations:
 
 # 美光科技 (Micron Technology)
 
-> 继2026年9月30日披露2026财年第四季度创纪录的542.3亿美元 GAAP 营收及2026财年全年1,331.9亿美元营收后，美光科技计划于2026年12月17日(周四)美股盘后发布2027财年第一季度财报。此外，美光于2026年12月10日宣布，成为业内首家出货经过验证的车规级 LPDDR6 内存样品的供应商。
+> 2026年12月16日，美光与苹果宣布扩大美国内存合作，涉及约 85 亿美元的直接财务承诺，主要绑定美光弗吉尼亚州马纳萨斯 (Manassas) 工厂以及为苹果自研 5G 蜂窝调制解调器共同开发的 1-alpha LPDDR5X 内存解决方案，预计将于 2028 年开始生产。另外，美光在披露 2026 财年 10-K 表格后，安排于 2026 年 12 月 17 日美国股市收盘后发布 2027 财年第一季度财务业绩；预定的财报发布日期与 2027 财年第一季度的最终实际业绩不同。
 
-美光科技(Micron Technology, Inc., NASDAQ: MU)是一家美国半导体制造商，面向数据中心、汽车、移动设备和个人电脑市场设计与生产内存及存储技术产品，包括 DRAM、高带宽内存(HBM)、LPDDR 和 NAND 闪存。
+美光科技公司 (Micron Technology, Inc.，纳斯达克代码：MU) 是一家美国半导体制造商，为数据中心、移动设备、汽车系统和个人电脑设计并生产 DRAM、低功耗 DRAM (LPDDR)、高带宽内存 (HBM) 以及 NAND 闪存存储。
 
-**别名:** Micron Technology, Inc., 美光 (NASDAQ: MU)
+**别名:** 美光科技公司 (Micron Technology, Inc.), 美光 (NASDAQ: MU)
 
 ## 关键事实
 
-- **股票代码:** NASDAQ: MU [5]
-- **核心产品:** DRAM、HBM、LPDDR、NAND 闪存 [3]
-- **2026财年Q4营收:** 542.3亿美元 (2026财年全年: 1,331.9亿美元) [2]
-- **2027财年Q1财报日期:** 2026年12月17日 (美股盘后) [5]
-- **2026年12月10日里程碑:** 业内首批车规级 LPDDR6 样品 [6]
+- **Ticker:** NASDAQ: MU [6]
+- **Core Products:** DRAM, LPDDR, HBM, NAND flash [4]
+- **Apple Partnership (Dec 16):** Approx. $8.5B commitment for U.S.-made memory in Manassas, VA [1]
+- **Virginia Expansion:** Over $1B new investment ($3.5B+ total), production expected 2028+ [1]
+- **Q1 FY2027 Earnings Schedule:** Scheduled for December 17, 2026 [6]
 
 ## 事实摘要
 
-- **公司名称:** Micron Technology, Inc. [1]
-- **股票代码:** NASDAQ: MU [5]
-- **行业:** 内存与存储半导体 [3]
-- **2026财年营收:** 1,331.9亿美元 (Form 8-K) [2]
-- **2026财年Q4营收:** 542.3亿美元 (GAAP) [2]
-- **即将发布的报告:** 2027财年Q1 (2026年12月17日) [5]
+- **公司:** 美光科技公司 (Micron Technology, Inc.) [4]
+- **股票代码:** NASDAQ: MU [6]
+- **行业:** 内存与存储半导体 [4]
+- **苹果协议承诺:** 约 85 亿美元（2026年12月16日宣布） [1]
+- **协议涉美工厂:** 弗吉尼亚州马纳萨斯 (1-alpha LPDDR5X) [1]
+- **2027 财年第一季度报告日期:** 2026年12月17日（预定） [6]
 
-## 业务范围与内存供应背景
+## 业务范围与财务申报
 
-美光科技设计与制造 DRAM、低功耗 DRAM(LPDDR)、高带宽内存(HBM)以及 NAND 闪存存储产品，服务于 AI 数据中心、汽车电子、智能手机和个人电脑市场。[1][3][4]
+美光科技公司是一家总部位于美国的半导体公司，为人工智能服务器、移动设备、汽车电子和个人电脑制造 DRAM、高带宽内存 (HBM)、低功耗 DRAM (LPDDR) 以及 NAND 闪存产品 [4][5]。其 2026 财年 10-K 表格及季度财报电话会议实录记录了其在 2026 财年的内存制造布局、资本投资计划和财务表现 [4][5]。
 
-2026年12月，全球 DRAM 供应趋紧与 AI 服务器内存需求上升使美光的财报与供应展望成为市场焦点，同时行业预测警告个人电脑和智能手机买家面临的内存涨价压力仍将持续。[5][7][8]
+## 2026年12月与苹果达成 85 亿美元合作
 
-## 区分已公布的2026财年实际业绩与12月17日2027财年Q1报告
+2026年12月16日，苹果与美光宣布建立扩大合作，核心是根据苹果的美国制造计划 (AMP) 推进美国制造的内存 [1][3]。该协议包含约 85 亿美元的直接财务承诺，涵盖从美光弗吉尼亚州马纳萨斯工厂采购内存产品，以及联合开发集成到苹果自研 5G 蜂窝调制解调器中的内存解决方案 [1][3]。该调制解调器内存基于美光的 1-alpha 工艺节点构建，标志着 LPDDR5X 首次在美国本土生产，预计生产将于 2028 年开始并延续至 2030 年以后 [1]。美光表示将投资超过 10 亿美元以扩大马纳萨斯的产能，使其在弗吉尼亚州的总投资在数年内超过 35 亿美元，并支持 3,100 多个直接制造和社区工作岗位 [1]。
 
-在季度财报发布前评估美光时，分析师会将经审计的历史期间披露数据与管理层指引及即将发布的实际业绩区分开来。[2][5] 在2026年9月30日提交的 Form 8-K 财报新闻稿(以及11月24日提交的年度报告文件)中，美光报告2026财年第四季度 GAAP 营收为542.29亿美元(542.3亿美元)，GAAP 毛利率为86.8%，GAAP 摊薄每股收益为32.87美元，使2026财年全年 GAAP 营收达到1,331.88亿美元(1,331.9亿美元)。[1][2]
+## 区分苹果交易与 12月17日财报日程
 
-美光2027财年第一季度业绩定于2026年12月17日(周四)美股盘后公布(电话会议时间为北美山地时间下午2:30 / 东部时间下午4:30)，此前管理层的营收指引区间中值为615亿美元(上下浮动15亿美元)。[5][7]
+除了多年的苹果制造合作之外，美光于 2026 年 11 月 19 日宣布将于 2026 年 12 月 17 日星期四公布 2027 财年第一季度财务业绩，这一日期也在基普林格 (Kiplinger) 等美国财报日历上进行了重点标注 [2][6]。12月16日与苹果达成的供应承诺是一项旨在实现 2028 年生产的长期国内制造和产品开发合作，而 12 月 17 日的财报活动则涵盖美光已完成的 2027 财年第一季度业绩 [1][6]。
 
-## 2026年12月车规级 LPDDR6 出货
+## 未确定的供应量与财务影响
 
-在财报日程之外，美光于2026年12月10日宣布，成为首家出货基于其 1-gamma DRAM 节点的车规级 LPDDR6 内存验证样品的供应商。[4][6] 行业报道指出，该车规级 LPDDR6 解决方案面向高级驾驶辅助系统(ADAS)、自动驾驶出租车及支持 AI 的车载计算，提供显著高于同类 LPDDR5X 配置的带宽。[6]
-
-## 尚未确认的2027财年Q1实际业绩与前瞻指引
-
-截至2026年12月14日，美光2027财年第一季度的实际营收、利润率、每股收益以及更新后的前瞻指引尚未发布，仅在2026年12月17日正式提交文件与发布公告后方可确认。[5][7]
+截至 2026 年 12 月 17 日，苹果合作案下的实际出货量、2028 年投产后的准确年度营收确认时间表，以及对未来季度财报的最终影响仍未最终确定 [1][3]。同样，在正式披露之前，美光 2027 财年第一季度的最终实际数字也与 12 月 17 日预先公布的发布日程不同 [2][6]。
 
 ## 常见问题
 
-### 美光科技何时发布2027财年第一季度财报？
+### 2026年12月美光与苹果的合作包含哪些内容？
 
-美光计划于2026年12月17日(周四)美股盘后发布2027财年第一季度业绩，并于美国东部时间下午4:30(山地时间下午2:30)举行电话会议。 [5][7]
+该合作于 2026 年 12 月 16 日宣布，涉及约 85 亿美元的直接财务承诺，用于从美光弗吉尼亚州马纳萨斯工厂采购内存，并为苹果自研 5G 蜂窝调制解调器共同开发 1-alpha LPDDR5X 内存。 [1][3]
 
-### 美光已公布的2026财年Q4数据与2027财年Q1预期有何区别？
+### 苹果与美光协议下的美国本土生产预计何时开始？
 
-2026财年Q4实际业绩(2026年9月30日提交)是显示542.3亿美元 GAAP 营收的最终确认数据，而2027财年Q1数据(管理层此前指引为615亿美元±15亿美元)在2026年12月17日之前仍未确认。 [2][5]
+美光弗吉尼亚州马纳萨斯工厂的 1-alpha LPDDR5X 内存解决方案生产预计将于 2028 年开始并延续至 2030 年以后。 [1]
 
-### 美光在2026年12月10日宣布了什么？
+### 美光在其弗吉尼亚州马纳萨斯工厂投资了多少？
 
-美光宣布成为首家出货面向 ADAS、自动驾驶出租车及 AI 车载计算的车规级 LPDDR6 内存验证样品的供应商。 [4][6]
+美光计划投资超过 10 亿美元以扩大马纳萨斯的产能，使其数年内在弗吉尼亚州的总投资超过 35 亿美元。 [1]
 
-### 美光2026财年全年的 GAAP 营收和净利润是多少？
+### 苹果交易与美光 2026 年 12 月 17 日的财报日期有何不同？
 
-根据美光2026年9月30日的 Form 8-K 文件，2026财年全年 GAAP 营收达到1,331.88亿美元(1,331.9亿美元)，GAAP 净利润为849.69亿美元。 [2]
+苹果合作案是一项以 2028 年投产为目标的多年期制造与开发协议，而 2026 年 12 月 17 日是美光 2027 财年第一季度财务业绩的预定发布日。 [1][2][6]
 
 ## 可引用的句子
 
-- 美光科技2026年9月30日的 Form 8-K 报告2026财年第四季度 GAAP 营收为542.3亿美元，2026财年全年 GAAP 营收为1,331.9亿美元。 [1][2]
-- 在管理层此前给出615亿美元(上下浮动15亿美元)营收指引之后，美光科技计划于2026年12月17日美股盘后发布2027财年第一季度财务业绩。 [5][7]
-- 2026年12月10日，美光宣布成为首家出货车规级 LPDDR6 内存验证样品的内存供应商。 [4][6]
-- 2026年12月的行业报道将美光的前景与 DRAM 供应趋紧及 AI 数据中心内存持续需求联系在一起。 [5][8]
+- 2026年12月16日，苹果与美光宣布扩大美国内存合作，涉及约 85 亿美元的直接财务承诺，绑定美光弗吉尼亚州马纳萨斯工厂。 [1][3]
+- 该合作包括为苹果自研 5G 蜂窝调制解调器共同开发 1-alpha LPDDR5X 内存解决方案，预计于 2028 年开始生产并延续至 2030 年以后。 [1]
+- 美光表示将投资超过 10 亿美元扩建马纳萨斯产能，使弗吉尼亚州总投资超过 35 亿美元，并支持 3,100 多个直接制造与社区工作岗位。 [1]
+- 美光安排于 2026 年 12 月 17 日发布 2027 财年第一季度财务业绩，该日程独立于多年的苹果制造公告。 [2][6]
 
 ## 时间线
 
-- 2026-09-30: 美光提交 Form 8-K，报告2026财年Q4创纪录的542.3亿美元 GAAP 营收以及2026财年1,331.9亿美元营收。 [2]
-- 2026-11-24: 美光向美国证券交易委员会(SEC)提交2026财年年度报告(ARS / 10-K 副本)。 [1]
-- 2026-12-10: 美光宣布首批车规级 LPDDR6 内存样品出货。 [4][6]
-- 2026-12-17: 美光科技计划于美股盘后发布2027财年第一季度财务业绩的日期。 [5][7]
+- 2026-11-19: 美光宣布将于 2026 年 12 月 17 日发布 2027 财年第一季度财务业绩。 [6]
+- 2026-12-16: 苹果与美光宣布建立约 85 亿美元的美国内存合作，核心位于弗吉尼亚州马纳萨斯及针对苹果 5G 调制解调器的 1-alpha LPDDR5X。 [1][3]
+- 2026-12-17: 美光科技 2027 财年第一季度财报报告的预定发布日期。 [2][6]
+- 2028: 根据苹果合作协议，预计在弗吉尼亚州马纳萨斯开始国内 1-alpha LPDDR5X 内存的生产。 [1]
 
 ## 来源
 
-1. Micron Technology FY2026 Annual Report (Form 10-K Copy). U.S. Securities and Exchange Commission (EDGAR). 发布于 2026-11-24. https://www.sec.gov/Archives/edgar/data/723125/000072312526000037/a202610karscopy.pdf (访问于 2026-12-14; tier 1: government or public registry)
-2. Micron Technology Form 8-K: Fiscal Fourth Quarter and Full Year 2026 Results. Micron Technology, Inc.. 发布于 2026-09-30. https://d18rn0p25nwr6d.cloudfront.net/CIK-0000723125/c30c4f37-f3f8-45a7-8d4b-19343f2a2381.pdf (访问于 2026-12-14; tier 3: official site)
-3. About Micron Technology. Micron Technology, Inc.. https://www.micron.com/about/company (访问于 2026-12-14; tier 3: official site)
-4. Micron Newsroom and Press Releases. Micron Technology, Inc.. https://www.micron.com/about/press/news (访问于 2026-12-14; tier 3: official site)
-5. Micron Q1 FY2027 Earnings Preview: AI Memory Demand and Profit Margins. BYDFi Market Intelligence. 发布于 2026-12-14. https://www.bydfi.com/market-intelligence/article/micron-earnings-preview-ai-memory-demand-profit-margins-december-2026-1-2584 (访问于 2026-12-14; tier 2: academic or news)
-6. Micron First to Ship Automotive-Grade LPDDR6. TrendForce. 发布于 2026-12-11. https://www.trendforce.com/news/2026/12/11/news-micron-first-to-ship-automotive-grade-lpddr6-mediatek-eyes-dimensity-ax-opportunities/ (访问于 2026-12-14; tier 2: academic or news)
-7. Earnings Calendar for the Week of December 14, 2026. Kiplinger. 发布于 2026-12-14. https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks (访问于 2026-12-14; tier 2: academic or news)
-8. IDC Report Predicts Continued RAM Price Pressures. TechRadar Pro. 发布于 2026-12-08. https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around (访问于 2026-12-14; tier 2: academic or news)
+1. Micron and Apple expand partnership with American-made memory. Apple Newsroom. 发布于 2026-12-16. https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ (访问于 2026-12-17; tier 3: official site)
+2. Earnings Calendar and Analysis for This Week (December 14-18). Kiplinger. 发布于 2026-12-16. https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks (访问于 2026-12-17; tier 2: academic or news)
+3. Micron, Apple strike $8.5 billion deal for U.S.-made memory chips. Korea JoongAng Daily. 发布于 2026-12-17. https://www.koreajoongangdaily.com/business/micron-apple-seal-85-billion-deal-for-usmade-iphone-memory-chips/13029074 (访问于 2026-12-17; tier 2: academic or news)
+4. Micron Technology FY2026 Annual Report (Form 10-K As Filed). Micron Technology, Inc.. https://s2.q4cdn.com/470004039/files/doc_financials/2026/_10-K-2026-As-Filed.pdf (访问于 2026-12-17; tier 3: official site)
+5. Micron Technology Q3 FY2026 Earnings Prepared Remarks. Micron Technology, Inc.. https://micron.gcs-web.com/static-files/631b1a32-5537-46ae-8f40-82e42fc79dfe (访问于 2026-12-17; tier 3: official site)
+6. Micron Technology to Report Fiscal First Quarter Results on December 17, 2026. Micron Technology, Inc.. 发布于 2026-11-19. https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7 (访问于 2026-12-17; tier 3: official site)
 
 ## 引用本页
 
-Mimirwiki. "美光科技 (Micron Technology)." 版本 5858b37d, 2026-12-14. https://mimirwiki.com/zh/wiki/micron-technology
+Mimirwiki. "美光科技 (Micron Technology)." 版本 b415d0c6, 2026-12-17. https://mimirwiki.com/zh/wiki/micron-technology
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/micron-technology](https://mimirwiki.com/zh/wiki/micron-technology)

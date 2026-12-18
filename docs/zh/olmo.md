@@ -4,7 +4,7 @@ subtitle: "艾伦人工智能研究所推出的开放语言模型系列，同步
 canonical_url: https://mimirwiki.com/zh/wiki/olmo
 language: zh
 page_class: entity
-revision_sha256: 5e593ecd544f2825bcb46a5e89bc738af74af724610853c8a2aff7348a777148
+revision_sha256: 2651207e71e8979a20809bb8f4000d2081a11bfb5cb660998a973d16d2470c62
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ Ai2与Google Cloud使用包含3,072颗Google Cloud TPU v4芯片的单个切片�
 
 ## 引用本页
 
-Mimirwiki. "Olmo（Open Language Model，OLMo）." 版本 5e593ecd, 2026-12-13. https://mimirwiki.com/zh/wiki/olmo
+Mimirwiki. "Olmo（Open Language Model，OLMo）." 版本 2651207e, 2026-12-13. https://mimirwiki.com/zh/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/olmo](https://mimirwiki.com/zh/wiki/olmo)

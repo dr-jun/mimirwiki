@@ -4,7 +4,7 @@ subtitle: "Modello decisionale multimodale open-weight di seconda generazione di
 canonical_url: https://mimirwiki.com/it/wiki/cloudflare-clef-2
 language: it
 page_class: entity
-revision_sha256: fee18558c6139d1c06d0bb04991392c29bf9fb6528a584abd80b78d6ad79133d
+revision_sha256: 37a8008932f170ed22df6119cdc218a8169da8a5ca22c69c9876863d85a2d63a
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Clef 2 accetta fino a 32 immagini per richiesta (rispetto alle 4 di Clef di prim
 
 ## Cita questa pagina
 
-Mimirwiki. "Clef 2 (Cloudflare)." Versione fee18558, 2026-12-13. https://mimirwiki.com/it/wiki/cloudflare-clef-2
+Mimirwiki. "Clef 2 (Cloudflare)." Versione 37a80089, 2026-12-13. https://mimirwiki.com/it/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/cloudflare-clef-2](https://mimirwiki.com/it/wiki/cloudflare-clef-2)

@@ -4,7 +4,7 @@ subtitle: "Allen Institute for AI का ओपन लैंग्वेज म�
 canonical_url: https://mimirwiki.com/hi/wiki/olmo
 language: hi
 page_class: entity
-revision_sha256: a11cd32a1f960a77afa47a6cb1e7c7e98dd98361c7f572308134cf9476509afd
+revision_sha256: 5974b0dbb03d40a159ccde2bec1bb52565cedb488b5beab436efa84d6a7814c3
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ Ai2 और Google Cloud ने इसे JAX, MaxText, Cloud Pathways, Pallas �
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Olmo (Open Language Model, OLMo)." संस्करण a11cd32a, 2026-12-13. https://mimirwiki.com/hi/wiki/olmo
+Mimirwiki. "Olmo (Open Language Model, OLMo)." संस्करण 5974b0db, 2026-12-13. https://mimirwiki.com/hi/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/olmo](https://mimirwiki.com/hi/wiki/olmo)

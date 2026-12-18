@@ -4,7 +4,7 @@ subtitle: "Honolulu-based bank holding company of First Hawaiian Bank acquiring 
 canonical_url: https://mimirwiki.com/wiki/first-hawaiian
 language: en
 page_class: entity
-revision_sha256: 2a5a0273217a9ecb7b79997d46de8d9146750df58c71dccc507b0e0296eada8f
+revision_sha256: 1fe10e5b512d7775db4db34f54f1d95422d55a9e00bd11b6f9606f572a1cb5f2
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/first-hawaiian.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/first-hawaiian
+  ja: https://mimirwiki.com/ja/wiki/first-hawaiian
+  zh: https://mimirwiki.com/zh/wiki/first-hawaiian
+  es: https://mimirwiki.com/es/wiki/first-hawaiian
+  de: https://mimirwiki.com/de/wiki/first-hawaiian
+  fr: https://mimirwiki.com/fr/wiki/first-hawaiian
+  pt: https://mimirwiki.com/pt/wiki/first-hawaiian
+  ru: https://mimirwiki.com/ru/wiki/first-hawaiian
+  it: https://mimirwiki.com/it/wiki/first-hawaiian
+  hi: https://mimirwiki.com/hi/wiki/first-hawaiian
+  ar: https://mimirwiki.com/ar/wiki/first-hawaiian
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/first-hawaiian](https://mimirwiki.com/wiki/first-hawaiian)
@@ -114,7 +124,7 @@ Under the Hawaii DFI Decision and Order, Tri Counties Bank is set to operate as 
 
 ## Cite this page
 
-Mimirwiki. "First Hawaiian, Inc.." Version 2a5a0273, 2026-12-12. https://mimirwiki.com/wiki/first-hawaiian
+Mimirwiki. "First Hawaiian, Inc.." Version 1fe10e5b, 2026-12-12. https://mimirwiki.com/wiki/first-hawaiian
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/first-hawaiian](https://mimirwiki.com/wiki/first-hawaiian)

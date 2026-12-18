@@ -1,13 +1,13 @@
 ---
-title: "대기의 강 (Atmospheric River, AR)"
-subtitle: "열대 밖으로 집중된 수증기를 운반하는 좁고 긴 대기 통로"
+title: "대기의 강"
+subtitle: "대기 하층에서 막대한 수증기가 길고 좁은 통로를 따라 이동하는 기상 현상"
 canonical_url: https://mimirwiki.com/ko/wiki/atmospheric-river
 language: ko
 page_class: concept
-revision_sha256: 2c7d0987bb0ce4f066751a3aaec5b3b8a89dec4a84baef9c3e76165257f7bdcc
-date_modified: 2026-12-03
+revision_sha256: 002f7ce271f7f0c3ef24daf33c56e2780fba2dcab31260125502e038f33a60c2
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/ko/wiki/atmospheric-river.md
   txt: https://mimirwiki.com/ko/wiki/atmospheric-river.txt
@@ -29,102 +29,91 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/atmospheric-river](https://mimirwiki.com/ko/wiki/atmospheric-river)
 
-# 대기의 강 (Atmospheric River, AR)
+# 대기의 강
 
-> 대기의 강(Atmospheric River, AR)은 열대 해역의 수증기를 중위도로 집중 수송하는 좁고 긴 대기 통로이다. 평균적으로 미시시피강 하구 유량에 맞먹는 수증기를 운반하며 강한 사례는 최대 15배에 이르러, 상륙 시 유익한 강수를 공급하거나 폭우·돌발 홍수를 유발한다.
+> 미국 국립해양대기청(NOAA)에 따르면 평균적인 대기의 강은 미시시피강 하구 평균 유량에 맞먹는 수증기를 운반하며 강한 시스템은 그 최대 15배에 달해 AR 1~5 등급 척도로 분류된다. 2026년 12월 16일 UC 샌디에이고 서부기상수자원극한센터(CW3E)는 12월 17~20일 미국 워싱턴주와 오리건주에 수증기 수송과 비·눈 영향을 줄 다일(multi-day) 대기의 강을 예보했으며, 예보와 실제 강수·홍수 관측은 구분해 봐야 한다.
 
-대기의 강(Atmospheric River, AR)은 열대 지역 밖으로 이동하는 수증기의 대부분을 좁고 긴 띠 형태로 운반하는 대기 현상이다. 미국 국립해양대기청(NOAA)에 따르면 평균적인 대기의 강은 미시시피강 하구의 평균 유량과 비슷한 양의 수증기를 운반하며, 매우 강한 대기의 강은 그 최대 15배에 달하는 수증기를 수송할 수 있다. 대기의 강이 육지나 산악 지형에 상륙하거나 느리게 이동하는 저기압과 결합하면 수자원을 보충하는 비·눈을 내리거나 돌발 홍수와 산사태를 일으킬 수 있다. 2026년 12월 초 남부 캘리포니아에서는 대기의 강과 강한 저기압이 겹쳐 역대 최고 일강수량이 관측되었고, 12월 2일 로스앤젤레스·벤투라 카운티에 주정부 비상사태가 선포되었다.
+대기의 강(Atmospheric River, AR)은 대기 하층에서 열대 바깥으로 이동하는 막대한 수증기가 길고 좁은 구간을 따라 집중 수송되는 기상 현상으로, 상륙 시 많은 비나 눈을 내릴 수 있다.
 
-**다른 이름:** Atmospheric River, AR, 파인애플 익스프레스, Pineapple Express
+**다른 이름:** Atmospheric River, AR
 
 ## 핵심 정보
 
-- **평균 수증기 수송량:** 미시시피강 하구 평균 유량 수준 [1]
-- **강한 AR 수송량:** 미시시피강 평균 유량의 최대 15배 [1]
-- **강도 분류 척도:** Ralph et al.(2019) AR 척도(AR 1~AR 5) [4]
-- **미국 해안 관측망:** 장기 연안 ARO 관측소 7곳(NOAA PSL) [3]
-- **2026년 12월 최대 강수:** 캘리포니아 사우전드오크스 10.37인치 (기준 2026-12-03) [7]
+- **평균 수증기 수송량:** 미시시피강 하구 평균 유량 수준 (NOAA) [5]
+- **강한 대기의 강:** 미시시피강 평균 유량의 최대 15배 [5]
+- **강도 등급 척도:** AR 1~5 등급 (USGS·CW3E 강도·지속시간 기준) [6]
+- **12월 16일 CW3E 전망:** 2026년 12월 17~20일 워싱턴·오리건 다일 대기의 강 예보 [1]
+- **주요 관측·예보 기관:** NOAA, USGS, UC 샌디에이고 CW3E [1]
 
 ## 기본 정보
 
-- **학문 분야:** 대기과학·기상학 [1]
-- **약칭:** AR [3]
-- **핵심 기작:** 하층 대기 집중 수평 수증기 수송 [1]
-- **대표 지역 사례:** 파인애플 익스프레스(하와이 인근 열대 수증기의 미 서부 유입) [1]
-- **주요 관측 수단:** NOAA GOES·JPSS 위성 및 대기의 강 관측소(ARO) [2]
-- **최근 주요 사례:** 2026년 12월 초 남부 캘리포니아 폭풍(12-02 비상사태 선포) (기준 2026-12-03) [5]
+- **학문 분야:** 대기과학·기상학 [5]
+- **약어:** AR [5]
+- **핵심 기작:** 대기 하층 수평 수증기 집중 수송 [5]
+- **강도 척도:** AR 1(유익·약함) ~ AR 5(매우 강함·위험) [6]
+- **최신 CW3E 전망:** 2026년 12월 16일 (12월 17~20일 미 북서부 예보) [1]
+- **예보 영향 범위:** 워싱턴주, 오리건주, 브리티시컬럼비아 수증기 경로 [1]
 
-## 대기의 강 정의와 물리적 작동 원리
+## 정의와 물리적 작동 원리
 
-대기의 강(Atmospheric River, AR)은 온대 저기압 내에서 강풍과 수증기가 좁은 띠 형태로 집중되어 열대 지역 밖 수평 수증기 수송의 대부분을 담당하는 영역이다.[1][3] NOAA 연구진은 대기의 강이 운반하는 수증기 질량을 액체 물의 밀도로 나누어 실제 하천 유량과 비교하며, 평균적인 대기의 강은 미시시피강 하구의 평균 유량과 유사하고 매우 강한 대기의 강은 최대 15배에 이른다고 설명한다.[1]
+대기의 강(Atmospheric River, AR)은 대기 하층에서 열대 바깥의 수평 수증기 이동 대부분을 담당하는 길고 좁은 수증기 띠다.[5] 미국 국립해양대기청(NOAA)은 평균적인 대기의 강이 미시시피강 하구의 평균 유량과 비슷한 양의 수증기를 운반하고, 특히 강한 시스템은 그 최대 15배까지 수송할 수 있다고 설명한다.[5] 이 수증기 띠가 해안 산맥에 부딪혀 상승·냉각되면 비나 눈으로 바뀌어 수자원을 보충하거나 강도와 지속시간에 따라 홍수를 유발한다.[5][6]
 
-대기의 강이 육지에 상륙해 해안 산맥을 만나 상승하면 수증기가 응결해 비나 눈으로 내린다.[1][3] 대부분의 대기의 강은 약한 강도로 가뭄 해소와 적설 보충에 기여하지만, 많은 수증기와 강풍, 높은 빙점 고도가 결합하고 취약 유역이나 산악 지형 위에 정체할 경우 집중호우·돌발 홍수·산사태를 유발한다.[1][4] 하와이 부근 열대 해역에서 미국 서해안으로 수증기를 실어 나르는 **파인애플 익스프레스(Pineapple Express)**가 대표적인 사례이다.[1]
+## 대기의 강 척도와 운영 전망
 
-## 대기의 강 관측망과 강도 분류 척도
+수자원 공급 효과와 홍수 위험을 함께 전달하기 위해 UC 샌디에이고 서부기상수자원극한센터(CW3E)와 미국 지질조사국(USGS) 연구진은 최대 수증기 수송 강도와 지속시간을 결합한 AR 1~5 등급 척도를 도입했다.[4][6] CW3E는 AR 등급 예보 도구와 함께 2026년 12월 11일, 14일, 16일 등 연속 전망을 발표하며 수자원 관리자와 기상 당국의 판단을 지원한다.[1][2][3][4]
 
-해상에서 이동하는 대기의 강은 NOAA의 정지궤도(GOES) 및 극궤도(JPSS) 환경위성 수증기 관측으로 상륙 전에 추적한다.[2][3] 그러나 위성만으로는 연안 지형 상륙 이후의 강수 구조와 영향을 정밀하게 파악하기 어려워, NOAA 물리과학연구소(PSL)는 지상 기반 **대기의 강 관측소(Atmospheric River Observatories, ARO)** 개념을 개발했다.[3] 캘리포니아 수자원국과 미국 에너지부의 투자로 미국 서해안을 따라 7곳의 장기 연안 ARO 관측망이 구축되었다.[3]
+## 2026년 12월 16일 미국 북서부 다일 전망
 
-기상 당국과 수자원 기관은 UC 샌디에이고 서부기상·수자원극한센터(CW3E) 전망 등에서 활용하는 **Ralph et al.(2019) AR 척도**를 통해 대기의 강 강도와 지속 시간을 분류한다.[4] 실제 홍수 위험 평가는 AR 등급뿐 아니라 동반 저기압의 상승 기류, 빙점 고도, 유역 포화도를 함께 고려해 이뤄진다.[4]
+CW3E는 2026년 12월 16일 발표한 대기의 강 전망에서 당일 브리티시컬럼비아와 미국 북서부를 빠르게 통과한 약한 대기의 강에 이어, 알래스카만의 깊은 저기압과 북서태평양 수증기 띠가 결합한 두 번째이자 더 강한 다일 대기의 강이 12월 17일 이른 시각부터 동진할 것으로 예보했다.[1] 이에 따라 12월 17일부터 20일까지 워싱턴주와 오리건주에 수증기 수송과 비·눈 영향이 이어질 것으로 전망됐다.[1][2][3]
 
-## 2026년 12월 남부 캘리포니아 폭풍에서의 대기의 강 영향
+## 예보 경로와 실제 관측의 구분 및 미확인 사항
 
-2026년 11월 30일 UC 샌디에이고 CW3E는 남부 캘리포니아 연안에 Ralph et al.(2019) 척도 기준 AR 1~AR 2 등급의 대기의 강과 강한 저기압, 높은 빙점 고도가 결합해 12월 2일까지 극심한 강수와 홍수를 유발할 수 있다는 전망을 발표했다.[4] 당시 미국 국립기상청(NWS) 기상예측센터는 벤투라·로스앤젤레스 카운티에 과다 강수 고위험(High Risk)을 발령했으며, 일부 유역은 단일 폭풍으로 평년 연강수량의 20% 이상이 내릴 것으로 예상되었다.[4]
-
-Weather.com이 NWS 기상예측센터 자료를 인용해 보도한 바에 따르면 12월 1일 느리게 이동한 폭풍으로 시간당 1~2인치의 호우가 쏟아졌고 사우전드오크스(Thousand Oaks)에서 최대 10.37인치가 관측되었으며 로스앤젤레스 도심과 샌디에이고 등 저지대에도 2~4인치가 내렸다.[7] 12월 1일 하루 동안 랭커스터(4.67인치, 1945년 관측 이래 최고)와 롱비치(4.06인치, 1958년 이래 최고)가 역대 일강수량 기록을 경신했고 약 100건의 침수·돌발 홍수 신고가 접수되었다.[7] 로스앤젤레스 타임스는 이번 폭풍이 [엘니뇨](https://mimirwiki.com/ko/wiki/el-nino) 영향권에서 발생했다고 전했다.[6]
-
-## 캘리포니아 주정부 비상 대응과 미확인 사항
-
-2026년 12월 2일 개빈 뉴섬(Gavin Newsom) 캘리포니아 주지사는 2026년 12월 초 폭풍으로 인한 집중호우·돌발 홍수·토사 유출 피해를 복구하기 위해 로스앤젤레스 카운티와 벤투라 카운티에 비상사태를 선포했다.[5] 이 선포로 캘리포니아 비상관리국(Cal OES)은 주 재난지원법에 따라 지방정부를 지원할 수 있게 되었고, 캘리포니아 교통국(Caltrans)은 연방도로청 비상구호 프로그램에 도로 복구 지원을 요청할 수 있게 되었다.[5]
-
-이번 조치는 2026년 9월 21일 엘니뇨 시즌 대비 선제 비상사태 선포에 따른 사전 대비(홍수 대응 물자 컨테이너 210개, 모래주머니 600만 개 이상, 이동식 차수벽 5만 피트 이상, 제방 보수용 암석 40만 톤, 남부 캘리포니아 대응 인력 약 460명 사전 배치)를 토대로 시행되었다.[5] 2026년 12월 3일 기준으로 최종 피해 집계와 특정 지역 강수에서 개별 기상 요인이 차지한 정량적 기여도는 확정되지 않았다.[5][7]
+대기의 강 전망은 예상 수증기 수송 경로와 기간을 제시하는 예보 자료이며 실제 강수량이나 하천 수위 관측과는 구별된다.[1][4] 2026년 12월 17일 기준 12월 17~20일 시스템의 후속 강수·수문 관측치, 기상 경보 변경 사항, 지역별 피해의 확정 집계는 아직 확인되지 않았다.[1][4]
 
 ## 자주 묻는 질문
 
-### 대기의 강은 어느 정도의 수증기를 운반하나요?
+### 대기의 강은 수증기를 얼마나 많이 운반하나요?
 
-미국 국립해양대기청(NOAA)에 따르면 평균적인 대기의 강은 미시시피강 하구의 평균 유량과 비슷한 양의 수증기를 운반하며, 매우 강한 사례는 최대 15배까지 수송할 수 있습니다. [1]
+NOAA에 따르면 평균적인 대기의 강은 미시시피강 하구 평균 유량과 비슷한 양의 수증기를 운반하며, 매우 강한 경우 최대 15배까지 수송합니다. [5]
 
-### 어떤 조건에서 대기의 강이 홍수 피해로 이어지나요?
+### 대기의 강 강도는 어떻게 분류하나요?
 
-수증기량과 바람이 강하고, 산악 지형이나 홍수 취약 유역 위에 느리게 정체하며, 저기압 상승 기류와 높은 빙점 고도가 겹쳐 눈 대신 비로 유출이 급증할 때 침수와 돌발 홍수 위험이 커집니다. [1][4]
+CW3E와 USGS가 소개한 AR 1~5 등급 척도가 수증기 수송 강도와 지속시간을 함께 고려해 유익한 강수와 위험한 폭우를 구분합니다. [4][6]
 
-### 대기의 강은 어떻게 관측하고 분류하나요?
+### 2026년 12월 16일 CW3E 전망의 핵심 내용은 무엇인가요?
 
-NOAA GOES·JPSS 위성으로 해상 수증기 띠를 추적하고 미국 서해안 7곳의 장기 대기의 강 관측소(ARO)로 상륙 지점 자료를 보완하며, CW3E 등 예보 기관은 Ralph et al.(2019) AR 척도로 강도를 분류합니다. [2][3][4]
+알래스카만 저기압과 결합한 더 강한 다일 대기의 강이 12월 17~20일 워싱턴주와 오리건주에 수증기 수송과 비·눈 영향을 줄 것으로 예보했습니다. [1]
 
-### 2026년 12월 초 남부 캘리포니아 폭풍에서는 어떤 피해와 조치가 있었나요?
+### CW3E 전망 발표가 실제 홍수 피해를 확정하는 것은 아닌가요?
 
-AR 1~AR 2 등급 대기의 강과 저기압이 겹쳐 사우전드오크스 10.37인치, 랭커스터·롱비치 역대 최고 일강수량이 기록되었고, 12월 2일 로스앤젤레스·벤투라 카운티에 주정부 비상사태가 선포되었습니다. [4][5][7]
+네. 전망은 예상 수증기 경로와 기간을 보여주는 예보이며, 실제 강수량·경보 변경·지역별 피해는 사후 관측과 공식 집계로 확인해야 합니다. [1][4]
 
 ## 인용 문장
 
-- NOAA에 따르면 평균 대기의 강은 미시시피강 하구 평균 유량 수준의 수증기를 운반하며, 매우 강한 대기의 강은 최대 15배까지 수송한다. [1]
-- NOAA 물리과학연구소(PSL)는 캘리포니아 수자원국·미국 에너지부 투자로 미국 서해안에 7곳의 장기 대기의 강 관측소(ARO)를 구축했다. [3]
-- 2026년 11월 30일 UC 샌디에이고 CW3E는 AR 1~AR 2 등급 대기의 강과 저기압으로 벤투라·로스앤젤레스 카운티에 과다 강수 고위험이 발령되었다고 전망했다. [4]
-- 2026년 12월 1일 남부 캘리포니아 폭풍으로 사우전드오크스 10.37인치가 내렸으며 랭커스터(4.67인치)와 롱비치(4.06인치)는 역대 일강수량 최고치를 기록했다. [7]
-- 2026년 12월 2일 개빈 뉴섬 캘리포니아 주지사는 로스앤젤레스와 벤투라 카운티의 폭풍 복구를 위해 비상사태를 선포했다. [5]
+- NOAA는 평균적인 대기의 강이 미시시피강 하구 평균 유량에 맞먹는 수증기를 운반하며 강한 시스템은 최대 15배에 달한다고 설명한다. [5]
+- CW3E와 USGS가 도입한 AR 1~5 등급 척도는 수증기 수송 강도와 지속시간을 기준으로 대기의 강을 분류한다. [4][6]
+- UC 샌디에이고 CW3E는 2026년 12월 16일 전망에서 12월 17~20일 워싱턴·오리건에 영향을 줄 더 강한 다일 대기의 강을 예보했다. [1]
+- CW3E는 2026년 12월 11일·14일·16일 연속 전망을 통해 미국 북서부 수증기 수송 경로를 추적했다. [1][2][3]
 
 ## 연표
 
-- 2025-02-21: NOAA가 대기의 강 수증기 수송량과 미시시피강 유량 비교 산출 방식을 갱신해 공개했다. [1]
-- 2026-09-21: 개빈 뉴섬 캘리포니아 주지사가 엘니뇨 폭풍 시즌에 대비한 선제 비상사태를 선포했다. [5]
-- 2026-11-30: UC 샌디에이고 CW3E가 12월 2일까지 남부 캘리포니아 집중호우와 돌발 홍수를 경고하는 대기의 강 전망을 발표했다. [4]
-- 2026-12-01: 느리게 이동한 대기의 강 폭풍으로 사우전드오크스 10.37인치와 랭커스터·롱비치 역대 최고 일강수량이 관측되었다. [7]
-- 2026-12-02: 캘리포니아 주지사가 로스앤젤레스·벤투라 카운티의 침수 및 토사 피해 복구 비상사태를 선포했다. [5]
+- 2019: USGS와 CW3E 연구진이 5단계 대기의 강 척도(AR 1~5)를 소개. [6]
+- 2025-02-21: NOAA가 대기의 강 물리적 원리와 미시시피강 유량 비교 해설을 갱신. [5]
+- 2026-12-11: CW3E가 12월 중순 대기의 강 전망을 발표하고 12월 14일 후속 전망을 공개. [2][3]
+- 2026-12-16: CW3E가 12월 17~20일 워싱턴·오리건에 비와 눈을 내릴 더 강한 다일 대기의 강을 예보. [1]
 
 ## 출처
 
-1. What are atmospheric rivers? | National Oceanic and Atmospheric Administration. NOAA. 게시일 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (확인일 2026-12-03; tier 1: government or public registry)
-2. What Is an Atmospheric River? | NESDIS. NOAA NESDIS. https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-atmospheric-river (확인일 2026-12-03; tier 1: government or public registry)
-3. Atmospheric River Observatories | NOAA Physical Sciences Laboratory. NOAA Physical Sciences Laboratory. https://psl.noaa.gov/technology/aro/ (확인일 2026-12-03; tier 1: government or public registry)
-4. CW3E Atmospheric River Outlook: 30 November 2026. Center for Western Weather and Water Extremes (UC San Diego). 게시일 2026-11-30. https://cw3e.ucsd.edu/wp-content/uploads/2026/11/30Nov2026_Outlook.pdf (확인일 2026-12-03; tier 2: academic or news)
-5. Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach. Office of Governor Gavin Newsom. 게시일 2026-12-02. https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/ (확인일 2026-12-03; tier 1: government or public registry)
-6. El Nino-powered storm soaks Southern California. Los Angeles Times. 게시일 2026-12-02. https://www.latimes.com/california/newsletter/2026-12-02/el-nino-powered-storm-soaks-southern-california (확인일 2026-12-03; tier 2: academic or news)
-7. Flash flood threat shifts from California to Southwest. The Weather Channel. 게시일 2026-12-02. https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles (확인일 2026-12-03; tier 2: academic or news)
+1. CW3E AR Outlook: 16 December 2026. UC 샌디에이고 CW3E. 게시일 2026-12-16. https://cw3e.ucsd.edu/cw3e-ar-outlook-16-december-2026/ (확인일 2026-12-17; tier 2: academic or news)
+2. CW3E AR Outlook: 14 December 2026. UC 샌디에이고 CW3E. 게시일 2026-12-14. https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/ (확인일 2026-12-17; tier 2: academic or news)
+3. CW3E AR Outlook: 11 December 2026. UC 샌디에이고 CW3E. 게시일 2026-12-11. https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026/ (확인일 2026-12-17; tier 2: academic or news)
+4. Atmospheric River Scale Forecasts. UC 샌디에이고 CW3E. https://cw3e.ucsd.edu/tools/forecasts/atmospheric-river-scale-forecasts/ (확인일 2026-12-17; tier 2: academic or news)
+5. What are atmospheric rivers?. 미국 국립해양대기청 (NOAA). 게시일 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (확인일 2026-12-17; tier 1: government or public registry)
+6. New Scale to Characterize Strength and Impacts of Atmospheric River Storms. 미국 지질조사국 (USGS). https://www.usgs.gov/news/new-scale-characterize-strength-and-impacts-atmospheric-river-storms (확인일 2026-12-17; tier 1: government or public registry)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "대기의 강 (Atmospheric River, AR)." 버전 2c7d0987, 2026-12-03. https://mimirwiki.com/ko/wiki/atmospheric-river
+Mimirwiki. "대기의 강." 버전 002f7ce2, 2026-12-17. https://mimirwiki.com/ko/wiki/atmospheric-river
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/atmospheric-river](https://mimirwiki.com/ko/wiki/atmospheric-river)

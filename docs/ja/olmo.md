@@ -4,7 +4,7 @@ subtitle: "モデルの重み、学習データ、コードを公開するAllen 
 canonical_url: https://mimirwiki.com/ja/wiki/olmo
 language: ja
 page_class: entity
-revision_sha256: 27fde8e533a0f71a06f6501ff387e8224153edd88b9e94e3520d5cb27149d1f9
+revision_sha256: f8231a91904e5dacf1cefb4ec82ba83b473c01596100089932135faf6d660187
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ Ai2とGoogle CloudがJAX、MaxText、Cloud Pathways、Pallas、GKEを実行す�
 
 ## このページを引用する
 
-Mimirwiki. "Olmo (Open Language Model、OLMo)." 版 27fde8e5, 2026-12-13. https://mimirwiki.com/ja/wiki/olmo
+Mimirwiki. "Olmo (Open Language Model、OLMo)." 版 f8231a91, 2026-12-13. https://mimirwiki.com/ja/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/olmo](https://mimirwiki.com/ja/wiki/olmo)

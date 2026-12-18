@@ -4,10 +4,10 @@ subtitle: "Corredor atmosférico largo y estrecho que transporta vapor de agua c
 canonical_url: https://mimirwiki.com/es/wiki/atmospheric-river
 language: es
 page_class: concept
-revision_sha256: 598b13094e391a1e4cf8069bed400bd3b36dac141183e218d42a8d91b9d5e8d2
-date_modified: 2026-12-03
+revision_sha256: 5d6314fe1ed7094449dc70514cfaeb3fc309ee0d9a6fbadc0ac72264a06263eb
+date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/es/wiki/atmospheric-river.md
   txt: https://mimirwiki.com/es/wiki/atmospheric-river.txt
@@ -31,100 +31,89 @@ translations:
 
 # Río atmosférico
 
-> Un río atmosférico (AR) es un corredor largo y estrecho de la atmósfera que transporta vapor de agua concentrado desde los trópicos hacia latitudes más altas. Su transporte medio equivale al caudal medio del Misisipi y puede alcanzar hasta 15 veces ese caudal en los sistemas más intensos. Al llegar a tierra, puede aportar lluvias y nevadas beneficiosas o provocar inundaciones graves.
+> Según la NOAA, un río atmosférico promedio transporta vapor de agua equivalente al caudal medio en la desembocadura del río Misisipi, mientras que los sistemas excepcionalmente fuertes pueden transportar hasta 15 veces esa cantidad y se clasifican en la escala de intensidad y duración de AR 1 a AR 5. El 16 de diciembre de 2026, el Centro de Extremos Hídricos y Meteorológicos del Oeste (CW3E) de la Universidad de California en San Diego (UC San Diego) emitió un pronóstico de un río atmosférico de varios días que traería transporte de humedad, lluvia y nieve a Washington y Oregón del 17 al 20 de diciembre de 2026; las precipitaciones reales observadas y los impactos locales de inundaciones siguen siendo distintos de las previsiones pronosticadas.
 
-Un río atmosférico (AR, por sus siglas en inglés) es una región relativamente larga y estrecha de la atmósfera que transporta la mayor parte del vapor de agua que se desplaza fuera de los trópicos. Según la Administración Nacional Oceánica y Atmosférica de Estados Unidos (NOAA), un río atmosférico típico transporta vapor de agua a un ritmo aproximadamente equivalente al caudal medio del río Misisipi en su desembocadura, mientras que los sistemas excepcionalmente intensos pueden transportar hasta 15 veces esa cantidad. Cuando un río atmosférico llega a tierra, especialmente si encuentra terreno montañoso o coincide con un sistema de baja presión de lento desplazamiento, puede producir lluvias o nevadas intensas que reponen las reservas de agua o provocan inundaciones repentinas y deslizamientos de lodo. A principios de diciembre de 2026, un río atmosférico y una intensa tormenta asociada a un sistema de baja presión produjeron récords de precipitación en un solo día en partes del sur de California, lo que motivó la declaración del estado de emergencia el 2 de diciembre de 2026 en los condados de Los Ángeles y Ventura.
+Un río atmosférico (AR, por sus siglas en inglés) es un corredor relativamente largo y estrecho en la atmósfera inferior que transporta la mayor parte del vapor de agua horizontal que se mueve fuera de los trópicos, produciendo a menudo lluvias o nevadas intensas al tocar tierra.
 
-**También conocido como:** AR, Pineapple Express
+**También conocido como:** AR, Expreso de la Piña (Pineapple Express)
 
 ## Datos clave
 
-- **Transporte medio de vapor:** Comparable al caudal medio del río Misisipi en su desembocadura [1]
-- **Transporte de un AR intenso:** Hasta 15 veces el caudal medio del río Misisipi [1]
-- **Escala de clasificación:** Escala AR de Ralph et al. (2019), de AR 1 a AR 5 [4]
-- **Red costera de ARO en Estados Unidos:** 7 observatorios costeros de largo plazo (PSL de la NOAA) [3]
-- **Precipitación máxima en diciembre de 2026:** 10,37 pulgadas en Thousand Oaks, California (al 2026-12-03) [7]
+- **Transporte medio de vapor:** Comparable al caudal medio en la desembocadura del río Misisipi (NOAA) [5]
+- **Transporte de AR fuertes:** Hasta 15 veces el caudal medio del río Misisipi [5]
+- **Escala de clasificación:** Escala de intensidad y duración de AR 1 a AR 5 (USGS / CW3E) [6]
+- **Pronóstico del CW3E del 16 de dic. de 2026:** Pronóstico de AR de varios días para Washington y Oregón (17-20 de dic. de 2026) [1]
+- **Instituciones de seguimiento:** NOAA, USGS, CW3E de UC San Diego [1]
 
 ## Datos básicos
 
-- **Campo:** Ciencias atmosféricas y meteorología [1]
-- **Abreviatura:** AR [3]
-- **Mecanismo principal:** Transporte horizontal de vapor de agua concentrado en las capas bajas de la atmósfera [1]
-- **Subtipo regional destacado:** Pineapple Express (humedad procedente de los trópicos cerca de Hawái que llega a la costa oeste de Estados Unidos) [1]
-- **Sistemas de observación:** Satélites GOES y JPSS de la NOAA y observatorios de ríos atmosféricos (ARO) [2]
-- **Fenómeno reciente destacado:** Tormenta de principios de diciembre de 2026 en el sur de California (estado de emergencia declarado el 2 de diciembre de 2026) (al 2026-12-03) [5]
+- **Campo:** Ciencias atmosféricas y meteorología [5]
+- **Abreviatura:** AR [5]
+- **Mecanismo principal:** Transporte horizontal concentrado de vapor de agua en niveles bajos [5]
+- **Escala de intensidad:** AR 1 (débil/beneficioso) a AR 5 (excepcional/peligroso) [6]
+- **Último pronóstico del CW3E:** 16 de diciembre de 2026 (pronóstico de AR para el noroeste del Pacífico del 17 al 20 de diciembre de 2026) [1]
+- **Alcance del pronóstico:** Corredor de humedad de Washington, Oregón y la Columbia Británica [1]
 
-## Definición y mecanismo físico de los ríos atmosféricos
+## Definición y mecanismo físico
 
-Un río atmosférico (AR) es una franja larga y estrecha de vapor de agua concentrado y vientos intensos dentro de una tormenta extratropical. Estos corredores son responsables de la mayor parte del transporte horizontal de vapor de agua fuera de los trópicos.[1][3] Para comparar el flujo de humedad con el caudal de un río, los científicos de la NOAA dividen el flujo másico de vapor de agua que transporta un río atmosférico por la densidad del agua líquida. Así, calculan que un río atmosférico típico equivale al caudal medio del río Misisipi en su desembocadura, mientras que los fenómenos excepcionalmente intensos alcanzan hasta 15 veces ese caudal.[1]
+Un río atmosférico (AR) es una región larga y estrecha en la atmósfera inferior que transporta vapor de agua concentrado desde los trópicos hacia latitudes más altas.[5] La NOAA explica que un río atmosférico promedio transporta vapor de agua equivalente al caudal medio de agua líquida en la desembocadura del río Misisipi, mientras que los eventos excepcionalmente fuertes pueden transportar hasta 15 veces ese volumen.[5] Cuando estas columnas de humedad se encuentran con cadenas montañosas costeras, el ascenso enfría el aire y libera lluvia o nieve que puede reponer embalses o desencadenar inundaciones dependiendo de la duración, intensidad y el terreno de la tormenta.[5][6]
 
-Cuando un río atmosférico llega a tierra y asciende sobre las montañas costeras, el enfriamiento condensa la humedad y da lugar a lluvia o nieve.[1][3] La mayoría de los ríos atmosféricos son sistemas relativamente débiles que aportan precipitaciones beneficiosas y contribuyen a la acumulación de nieve. Los sistemas que combinan un alto contenido de humedad, vientos intensos, una cota de congelación elevada y un desplazamiento lento sobre cuencas vulnerables o terreno montañoso pueden causar lluvias extremas, inundaciones repentinas y deslizamientos de lodo.[1][4] Un ejemplo destacado de la costa oeste de Estados Unidos es el **Pineapple Express**, un río atmosférico intenso que canaliza humedad tropical desde las proximidades de Hawái hacia el oeste de América del Norte.[1]
+## Escala de ríos atmosféricos y pronósticos operativos
 
-## Redes de observación y escala de intensidad de los ríos atmosféricos
+Para comunicar tanto el suministro beneficioso de agua como los riesgos de inundación, científicos del Centro de Extremos Hídricos y Meteorológicos del Oeste (CW3E) de la UC San Diego y del Servicio Geológico de Estados Unidos (USGS) introdujeron la Escala de Ríos Atmosféricos de cinco categorías (AR 1 a AR 5), que combina el transporte integrado de vapor de agua (IVT, por sus siglas en inglés) máximo con la duración del evento.[4][6] El CW3E publica pronósticos operativos de la escala AR y perspectivas de varios días (incluidas actualizaciones el 11, 14 y 16 de diciembre de 2026) para ayudar a los gestores del agua y a los pronosticadores a distinguir los sistemas de lluvia rutinarios de los eventos prolongados y peligrosos.[1][2][3][4]
 
-Sobre los océanos, los ríos atmosféricos se siguen mediante satélites ambientales de la NOAA, entre ellos los geoestacionarios GOES y los de órbita polar JPSS. Sus sensores de vapor de agua permiten detectar las franjas de humedad antes de que lleguen a tierra.[2][3] Como las observaciones por satélite solo describen parcialmente la estructura de estos sistemas al llegar a tierra y los procesos de precipitación sobre el terreno costero, el Laboratorio de Ciencias Físicas (PSL) de la NOAA desarrolló los **observatorios de ríos atmosféricos (ARO, por sus siglas en inglés)**.[3] A partir del programa experimental de hidrometeorología de la NOAA (Hydrometeorology Testbed), el Departamento de Recursos Hídricos de California y el Departamento de Energía de Estados Unidos financiaron una red de siete ARO de largo plazo a lo largo de la costa oeste del país.[3]
+## Pronóstico multidiario para el noroeste del Pacífico del 16 de diciembre de 2026
 
-Los meteorólogos y los gestores de recursos hídricos clasifican la intensidad y la duración de los ríos atmosféricos mediante la **escala AR de Ralph et al. (2019)**. Esta escala, que el Centro de Fenómenos Meteorológicos e Hidrológicos Extremos del Oeste (CW3E) de la Universidad de California en San Diego utiliza como referencia en sus previsiones operativas, distingue los episodios AR 1 y AR 2, más débiles y principalmente beneficiosos, de los sistemas más intensos y peligrosos.[4] Para evaluar el riesgo de inundación, los pronósticos operativos tienen en cuenta la intensidad del río atmosférico, el ascenso dinámico del aire asociado a los sistemas de baja presión, la cota de congelación y el grado de saturación de las cuencas.[4]
+En su perspectiva de ríos atmosféricos del 16 de diciembre de 2026, el CW3E informó que, tras el paso de un AR débil y de rápido movimiento sobre la Columbia Británica y el noroeste del Pacífico el 16 de diciembre, se pronosticaba que un segundo AR multidiario más fuerte, asociado a una baja presión profunda en superficie sobre el golfo de Alaska y a una columna de humedad procedente del oeste del Pacífico norte, comenzaría a desplazarse hacia el este a principios del 17 de diciembre de 2026.[1] El CW3E proyectó un transporte sostenido de vapor de agua e impactos de lluvia y nieve en Washington y Oregón desde el 17 hasta el 20 de diciembre de 2026, basándose en perspectivas anteriores de mediados de diciembre emitidas el 11 y el 14 de diciembre.[1][2][3]
 
-## Efectos del río atmosférico en la tormenta de diciembre de 2026 en el sur de California
+## Diferencia entre pronósticos y impactos observados
 
-El 30 de noviembre de 2026, el CW3E de la Universidad de California en San Diego publicó un boletín de previsión de ríos atmosféricos en el que advirtió que un río atmosférico de categoría AR 1 o AR 2 en la escala de Ralph et al. (2019), combinado con un intenso sistema de baja presión y una cota de congelación elevada, provocaría lluvias intensas en el sur de California y en partes del interior del suroeste de Estados Unidos hasta el 2 de diciembre de 2026.[4] El CW3E señaló que el Centro de Predicción Meteorológica del Servicio Meteorológico Nacional (NWS) había emitido un aviso de riesgo alto de lluvias excesivas para los condados de Ventura y Los Ángeles. Se preveía que algunas cuencas recibieran más del 20 % de su precipitación anual habitual en esa sola tormenta.[4]
-
-Según Weather.com, que citó al Centro de Predicción Meteorológica de la NOAA, la tormenta, de lento desplazamiento, produjo lluvias intensas el 1 de diciembre de 2026, con intensidades de 1 a 2 pulgadas por hora. La precipitación acumulada alcanzó un máximo de 10,37 pulgadas en Thousand Oaks, California, y osciló entre 2 y 4 pulgadas en zonas de menor altitud, incluidos los centros de Los Ángeles y San Diego.[7] Dos estaciones de la cuenca de Los Ángeles registraron ese 1 de diciembre el día más lluvioso de sus respectivas series: Lancaster, con 4,67 pulgadas (registros desde 1945), y Long Beach, con 4,06 pulgadas (registros desde 1958). También se recibieron unos 100 informes de inundaciones e inundaciones repentinas.[7] El *Los Angeles Times* señaló que la tormenta llegó durante un episodio de [El Niño](https://mimirwiki.com/es/wiki/el-nino).[6]
-
-## Respuesta de emergencia en California y datos sin confirmar
-
-El 2 de diciembre de 2026, el gobernador de California, Gavin Newsom, declaró el estado de emergencia en los condados de Los Ángeles y Ventura para apoyar la recuperación tras la tormenta de principios de diciembre de 2026. La declaración citó lluvias intensas localizadas, inundaciones repentinas y flujos de lodo y escombros que dañaron infraestructuras.[5] La declaración autorizó a la Oficina de Servicios de Emergencia del Gobernador (Cal OES) a prestar asistencia a los gobiernos locales al amparo de la Ley de Asistencia en Casos de Desastre de California. También permitió que Caltrans solicitara ayuda federal para reparar carreteras a través del Programa de Ayuda de Emergencia de la Administración Federal de Carreteras.[5]
-
-La declaración del 2 de diciembre dio continuidad a la del 21 de septiembre de 2026, emitida para preparar la respuesta de emergencia ante la temporada de El Niño. En virtud de aquella declaración, los organismos estatales distribuyeron por adelantado entre los condados del sur de California 210 contenedores de suministros para combatir inundaciones, más de 6 millones de sacos de arena, 50.000 pies de barreras portátiles contra inundaciones, 400.000 toneladas de roca para diques y unos 460 efectivos de respuesta a emergencias.[5] Al 3 de diciembre de 2026, seguían pendientes el balance definitivo de daños en todo el estado y la determinación de la proporción exacta de precipitación atribuible a cada factor de forzamiento atmosférico.[5][7]
+Las perspectivas de ríos atmosféricos describen corredores proyectados de transporte de humedad y ventanas de tiempo en lugar de totales de precipitación confirmados o niveles fluviales.[1][4] A fecha del 17 de diciembre de 2026, las observaciones de seguimiento de los pluviómetros en Washington y Oregón, cualquier cambio en las alertas de inundación o tormenta invernal del Servicio Meteorológico Nacional (NWS), y los recuentos confirmados de daños locales a la infraestructura o hidrológicos del sistema del 17 al 20 de diciembre siguen sin confirmarse.[1][4]
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto vapor de agua transporta un río atmosférico?
 
-Según la NOAA, un río atmosférico típico transporta vapor de agua a un ritmo aproximadamente equivalente al caudal medio del río Misisipi en su desembocadura. Los sistemas excepcionalmente intensos pueden transportar hasta 15 veces esa cantidad. [1]
+Según la NOAA, un río atmosférico promedio transporta una cantidad de vapor de agua aproximadamente igual al caudal medio en la desembocadura del río Misisipi, mientras que los sistemas excepcionalmente fuertes pueden transportar hasta 15 veces esa cantidad. [5]
 
-### ¿Cuándo provoca un río atmosférico inundaciones en vez de lluvias beneficiosas?
+### ¿Cómo se clasifica la intensidad de un río atmosférico?
 
-El riesgo de inundación aumenta cuando un río atmosférico transporta mucha humedad y va acompañado de vientos intensos, se estanca sobre cuencas vulnerables o montañosas, coincide con un fuerte ascenso del aire asociado a un sistema de baja presión o presenta una cota de congelación elevada que favorece la escorrentía en lugar de la acumulación de nieve. [1][4]
+La escala de AR 1 a AR 5 introducida por el CW3E y el USGS clasifica los eventos según la intensidad y duración del transporte máximo de vapor de agua, separando los sistemas mayormente beneficiosos de las tormentas peligrosas. [4][6]
 
-### ¿Cómo observan y clasifican los científicos los ríos atmosféricos?
+### ¿Qué pronosticó el CW3E en su perspectiva del 16 de diciembre de 2026?
 
-La NOAA sigue las franjas de humedad sobre los océanos con los satélites GOES y JPSS y vigila su llegada a la costa con siete observatorios de ríos atmosféricos (ARO) de largo plazo. Los equipos de predicción, como el CW3E, clasifican la intensidad de los episodios mediante la escala AR de Ralph et al. (2019). [2][3][4]
+El CW3E pronosticó un segundo río atmosférico multidiario más fuerte asociado a un sistema de baja presión en el golfo de Alaska, el cual llevaría transporte de humedad, lluvia y nieve a Washington y Oregón del 17 al 20 de diciembre de 2026. [1]
 
-### ¿Qué ocurrió durante la tormenta de principios de diciembre de 2026 en el sur de California?
+### ¿Un pronóstico de río atmosférico del CW3E confirma inundaciones reales?
 
-El 1 de diciembre de 2026, un río atmosférico de categoría AR 1 a AR 2, combinado con un intenso sistema de baja presión, dejó hasta 10,37 pulgadas de lluvia en Thousand Oaks y produjo récords diarios de precipitación en Lancaster y Long Beach. Esto motivó la declaración del estado de emergencia en los condados de Los Ángeles y Ventura el 2 de diciembre. [4][5][7]
+No. Una perspectiva pronostica el transporte de humedad proyectado y el horario de la tormenta; los totales reales de lluvia, las inundaciones fluviales, las revisiones de alertas y los daños locales requieren observaciones posteriores al evento. [1][4]
 
 ## Frases citables
 
-- La NOAA indica que un río atmosférico típico transporta vapor de agua a un ritmo equivalente al caudal medio del río Misisipi y que los sistemas excepcionalmente intensos pueden transportar hasta 15 veces esa cantidad. [1]
-- El Laboratorio de Ciencias Físicas de la NOAA desarrolló los observatorios de ríos atmosféricos (ARO), entre ellos siete estaciones costeras de largo plazo financiadas por el Departamento de Recursos Hídricos de California y el Departamento de Energía de Estados Unidos. [3]
-- El 30 de noviembre de 2026, el CW3E de la Universidad de California en San Diego pronosticó que un río atmosférico de categoría AR 1 a AR 2 y un intenso sistema de baja presión generarían un riesgo de lluvias excesivas en los condados de Ventura y Los Ángeles. [4]
-- Durante la tormenta del 1 de diciembre de 2026 en el sur de California, Thousand Oaks registró 10,37 pulgadas de lluvia, mientras que Lancaster (4,67 pulgadas) y Long Beach (4,06 pulgadas) batieron sus récords históricos de precipitación en un solo día. [7]
-- El 2 de diciembre de 2026, el gobernador de California, Gavin Newsom, declaró el estado de emergencia en los condados de Los Ángeles y Ventura para apoyar la recuperación tras la tormenta de principios de diciembre de 2026. [5]
+- La NOAA afirma que un río atmosférico promedio transporta vapor de agua aproximadamente equivalente al caudal medio del río Misisipi, y los sistemas excepcionalmente fuertes pueden transportar hasta 15 veces esa cantidad. [5]
+- La escala de AR 1 a AR 5 desarrollada por el CW3E y el USGS clasifica los ríos atmosféricos según la intensidad y duración del transporte máximo de vapor de agua. [4][6]
+- En su perspectiva del 16 de diciembre de 2026, el CW3E de la UC San Diego pronosticó un río atmosférico multidiario más fuerte que afectaría a Washington y Oregón del 17 al 20 de diciembre de 2026. [1]
+- El CW3E emitió perspectivas secuenciales a mediados de diciembre los días 11, 14 y 16 de diciembre de 2026, realizando un seguimiento de las columnas de humedad en el noroeste del Pacífico antes de las precipitaciones observadas y los impactos hidrológicos. [1][2][3]
 
 ## Cronología
 
-- 2025-02-21: La NOAA actualiza su explicación pública sobre cómo se compara el transporte de vapor de agua de un río atmosférico con el caudal del río Misisipi. [1]
-- 2026-09-21: El gobernador de California, Gavin Newsom, declara el estado de emergencia como medida de preparación ante la temporada de tormentas asociadas a El Niño. [5]
-- 2026-11-30: El CW3E de la Universidad de California en San Diego publica un boletín de previsión de ríos atmosféricos que advierte de lluvias extremas e inundaciones repentinas en el sur de California hasta el 2 de diciembre. [4]
-- 2026-12-01: Una tormenta de lento desplazamiento asociada a un río atmosférico deja un máximo de 10,37 pulgadas de lluvia en Thousand Oaks y bate los récords de precipitación en un solo día en Lancaster y Long Beach. [7]
-- 2026-12-02: El gobernador Newsom declara el estado de emergencia en los condados de Los Ángeles y Ventura para apoyar la recuperación tras las inundaciones y los flujos de escombros. [5]
+- 2019: Científicos del USGS y del CW3E introducen la Escala de Ríos Atmosféricos de cinco categorías (AR 1 a AR 5). [6]
+- 2025-02-21: La NOAA actualiza su explicación pública sobre la física de los ríos atmosféricos y las comparaciones con el caudal del río Misisipi. [5]
+- 2026-12-11: El CW3E publica una perspectiva de ríos atmosféricos a mediados de diciembre seguida de una actualización el 14 de diciembre. [2][3]
+- 2026-12-16: El CW3E emite un pronóstico que anticipa un AR multidiario más fuerte que traerá lluvia y nieve a Washington y Oregón del 17 al 20 de diciembre de 2026. [1]
 
 ## Fuentes
 
-1. What are atmospheric rivers? | National Oceanic and Atmospheric Administration. NOAA. publicado 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (consultado 2026-12-03; tier 1: government or public registry)
-2. What Is an Atmospheric River? | NESDIS. NOAA NESDIS. https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-atmospheric-river (consultado 2026-12-03; tier 1: government or public registry)
-3. Atmospheric River Observatories | NOAA Physical Sciences Laboratory. NOAA Physical Sciences Laboratory. https://psl.noaa.gov/technology/aro/ (consultado 2026-12-03; tier 1: government or public registry)
-4. CW3E Atmospheric River Outlook: 30 November 2026. Center for Western Weather and Water Extremes (UC San Diego). publicado 2026-11-30. https://cw3e.ucsd.edu/wp-content/uploads/2026/11/30Nov2026_Outlook.pdf (consultado 2026-12-03; tier 2: academic or news)
-5. Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach. Office of Governor Gavin Newsom. publicado 2026-12-02. https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/ (consultado 2026-12-03; tier 1: government or public registry)
-6. El Nino-powered storm soaks Southern California. Los Angeles Times. publicado 2026-12-02. https://www.latimes.com/california/newsletter/2026-12-02/el-nino-powered-storm-soaks-southern-california (consultado 2026-12-03; tier 2: academic or news)
-7. Flash flood threat shifts from California to Southwest. The Weather Channel. publicado 2026-12-02. https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles (consultado 2026-12-03; tier 2: academic or news)
+1. CW3E AR Outlook: 16 December 2026. Center for Western Weather and Water Extremes (UC San Diego). publicado 2026-12-16. https://cw3e.ucsd.edu/cw3e-ar-outlook-16-december-2026/ (consultado 2026-12-17; tier 2: academic or news)
+2. CW3E AR Outlook: 14 December 2026. Center for Western Weather and Water Extremes (UC San Diego). publicado 2026-12-14. https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/ (consultado 2026-12-17; tier 2: academic or news)
+3. CW3E AR Outlook: 11 December 2026. Center for Western Weather and Water Extremes (UC San Diego). publicado 2026-12-11. https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026/ (consultado 2026-12-17; tier 2: academic or news)
+4. Atmospheric River Scale Forecasts. Center for Western Weather and Water Extremes (UC San Diego). https://cw3e.ucsd.edu/tools/forecasts/atmospheric-river-scale-forecasts/ (consultado 2026-12-17; tier 2: academic or news)
+5. What are atmospheric rivers?. National Oceanic and Atmospheric Administration (NOAA). publicado 2025-02-21. https://www.noaa.gov/stories/what-are-atmospheric-rivers (consultado 2026-12-17; tier 1: government or public registry)
+6. New Scale to Characterize Strength and Impacts of Atmospheric River Storms. U.S. Geological Survey (USGS). https://www.usgs.gov/news/new-scale-characterize-strength-and-impacts-atmospheric-river-storms (consultado 2026-12-17; tier 1: government or public registry)
 
 ## Citar esta página
 
-Mimirwiki. "Río atmosférico." Versión 598b1309, 2026-12-03. https://mimirwiki.com/es/wiki/atmospheric-river
+Mimirwiki. "Río atmosférico." Versión 5d6314fe, 2026-12-17. https://mimirwiki.com/es/wiki/atmospheric-river
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/atmospheric-river](https://mimirwiki.com/es/wiki/atmospheric-river)

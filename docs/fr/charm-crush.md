@@ -4,7 +4,7 @@ subtitle: "Agent de programmation IA en terminal multiplateforme de Charmbracele
 canonical_url: https://mimirwiki.com/fr/wiki/charm-crush
 language: fr
 page_class: entity
-revision_sha256: 6b4d9c7bac77fa1f4052e5b3eff8ab27bffd14fde070861650992e904be6e93e
+revision_sha256: 9ef78626091a4f826d18d742a1a80262240f921e8d4c9b9db5fc82d62c0f9fbb
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Crush v1.0.0 utilise la licence Functional Source License 1.1 avec MIT Future Li
 
 ## Citer cette page
 
-Mimirwiki. "Crush (Charm)." Version 6b4d9c7b, 2026-12-13. https://mimirwiki.com/fr/wiki/charm-crush
+Mimirwiki. "Crush (Charm)." Version 9ef78626, 2026-12-13. https://mimirwiki.com/fr/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/charm-crush](https://mimirwiki.com/fr/wiki/charm-crush)

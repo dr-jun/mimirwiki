@@ -4,7 +4,7 @@ subtitle: "참브레이슬릿이 개발한 멀티 모델·LSP·MCP 지원 터미
 canonical_url: https://mimirwiki.com/ko/wiki/charm-crush
 language: ko
 page_class: entity
-revision_sha256: fdcce622a9fadc0d7f949a116117ac83a220c6f741e9bb06b9faa965957e4a1e
+revision_sha256: 88b508e126692be5f64a50e25707ce4d9cb5016a89cad96d580c0e7b3ad51293
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ FSL-1.1-MIT(Functional Source License 1.1, MIT Future License)가 적용되며, 
 
 ## 이 문서 인용하기
 
-Mimirwiki. "크러시 (Crush)." 버전 fdcce622, 2026-12-13. https://mimirwiki.com/ko/wiki/charm-crush
+Mimirwiki. "크러시 (Crush)." 버전 88b508e1, 2026-12-13. https://mimirwiki.com/ko/wiki/charm-crush
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/charm-crush](https://mimirwiki.com/ko/wiki/charm-crush)

@@ -4,7 +4,7 @@ subtitle: "Allen Institute for AI's open language model family releasing weights
 canonical_url: https://mimirwiki.com/wiki/olmo
 language: en
 page_class: entity
-revision_sha256: ed95a5edb252be23c12ca7ee5efc95f3812aee03c1a069a9d83827d03e3001a5
+revision_sha256: 9fe2541033c9c03c39e746134f6849512791ba4b473c944a71c577b3be53a517
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -121,7 +121,7 @@ No. As of December 13, 2026, post-training is still underway; early 2027 is Ai2'
 
 ## Cite this page
 
-Mimirwiki. "Olmo (Open Language Model, OLMo)." Version ed95a5ed, 2026-12-13. https://mimirwiki.com/wiki/olmo
+Mimirwiki. "Olmo (Open Language Model, OLMo)." Version 9fe25410, 2026-12-13. https://mimirwiki.com/wiki/olmo
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/olmo](https://mimirwiki.com/wiki/olmo)

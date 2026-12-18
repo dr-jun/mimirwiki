@@ -4,7 +4,7 @@ subtitle: "Modelo de decisión multimodal de segunda generación con pesos abier
 canonical_url: https://mimirwiki.com/es/wiki/cloudflare-clef-2
 language: es
 page_class: entity
-revision_sha256: 9f90687f0eed858e2ec71c8a71c6bc8bcf394f0a0bc9731484e11e55bead7ad9
+revision_sha256: c1e63bc444f11d56d57a8ce58490fa2c911e646cf0882fdc612065212a6af837
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Clef 2 acepta hasta 32 imágenes por solicitud (frente a 4 en el Clef de primera
 
 ## Citar esta página
 
-Mimirwiki. "Clef 2 (Cloudflare)." Versión 9f90687f, 2026-12-13. https://mimirwiki.com/es/wiki/cloudflare-clef-2
+Mimirwiki. "Clef 2 (Cloudflare)." Versión c1e63bc4, 2026-12-13. https://mimirwiki.com/es/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/cloudflare-clef-2](https://mimirwiki.com/es/wiki/cloudflare-clef-2)

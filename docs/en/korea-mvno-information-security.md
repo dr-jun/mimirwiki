@@ -4,7 +4,7 @@ subtitle: "Cybersecurity governance, self-inspection checklists, and KISA joint 
 canonical_url: https://mimirwiki.com/wiki/korea-mvno-information-security
 language: en
 page_class: entity
-revision_sha256: d5acce7bcad862d2a1a8b19162081eb8a56dc29e416e481ec2a4ac30fdfa84ec
+revision_sha256: f3afe93df61b795e98023827bd9718d93df2abc5cf6811bc7629bd00d0591443
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/korea-mvno-information-security.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/korea-mvno-information-security
+  ja: https://mimirwiki.com/ja/wiki/korea-mvno-information-security
+  zh: https://mimirwiki.com/zh/wiki/korea-mvno-information-security
+  es: https://mimirwiki.com/es/wiki/korea-mvno-information-security
+  de: https://mimirwiki.com/de/wiki/korea-mvno-information-security
+  fr: https://mimirwiki.com/fr/wiki/korea-mvno-information-security
+  pt: https://mimirwiki.com/pt/wiki/korea-mvno-information-security
+  ru: https://mimirwiki.com/ru/wiki/korea-mvno-information-security
+  it: https://mimirwiki.com/it/wiki/korea-mvno-information-security
+  hi: https://mimirwiki.com/hi/wiki/korea-mvno-information-security
+  ar: https://mimirwiki.com/ar/wiki/korea-mvno-information-security
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/korea-mvno-information-security](https://mimirwiki.com/wiki/korea-mvno-information-security)
@@ -110,7 +120,7 @@ No. As of December 12, 2026, individual operator inspection outcomes, remediatio
 
 ## Cite this page
 
-Mimirwiki. "Information security for South Korean mobile virtual network operators." Version d5acce7b, 2026-12-12. https://mimirwiki.com/wiki/korea-mvno-information-security
+Mimirwiki. "Information security for South Korean mobile virtual network operators." Version f3afe93d, 2026-12-12. https://mimirwiki.com/wiki/korea-mvno-information-security
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-mvno-information-security](https://mimirwiki.com/wiki/korea-mvno-information-security)

@@ -4,7 +4,7 @@ subtitle: "유럽연합(EU)의 신속한 대외 경제개입 대응과 억제력
 canonical_url: https://mimirwiki.com/ko/wiki/readyeu
 language: ko
 page_class: entity
-revision_sha256: 839f4f1614308d6f3d496ec16de748f934e4f8b637afb1127c73f72844de0937
+revision_sha256: c3857ed083921666209a4316a352b2f767e732d261e776bd9f566f10a6b8f406
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/readyeu.jsonld
 translations:
   en: https://mimirwiki.com/wiki/readyeu
+  ja: https://mimirwiki.com/ja/wiki/readyeu
+  zh: https://mimirwiki.com/zh/wiki/readyeu
+  es: https://mimirwiki.com/es/wiki/readyeu
+  de: https://mimirwiki.com/de/wiki/readyeu
+  fr: https://mimirwiki.com/fr/wiki/readyeu
+  pt: https://mimirwiki.com/pt/wiki/readyeu
+  ru: https://mimirwiki.com/ru/wiki/readyeu
+  it: https://mimirwiki.com/it/wiki/readyeu
+  hi: https://mimirwiki.com/hi/wiki/readyeu
+  ar: https://mimirwiki.com/ar/wiki/readyeu
 ---
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/readyeu](https://mimirwiki.com/ko/wiki/readyeu)
@@ -112,7 +122,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "레디EU 경제안보 대응 도구 (ReadyEU)." 버전 839f4f16, 2026-12-12. https://mimirwiki.com/ko/wiki/readyeu
+Mimirwiki. "레디EU 경제안보 대응 도구 (ReadyEU)." 버전 c3857ed0, 2026-12-12. https://mimirwiki.com/ko/wiki/readyeu
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/readyeu](https://mimirwiki.com/ko/wiki/readyeu)

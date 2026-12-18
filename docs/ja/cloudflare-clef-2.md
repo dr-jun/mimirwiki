@@ -4,7 +4,7 @@ subtitle: "Workers AI上で提供されるCloudflareの第2世代オープンウ
 canonical_url: https://mimirwiki.com/ja/wiki/cloudflare-clef-2
 language: ja
 page_class: entity
-revision_sha256: 60aadab386781d16b66d72c88b4a11ff0fa11f1ff1bf53d31f2316bfc5c093fa
+revision_sha256: 3146d0bf8984cc5f99a147165172b21f983bcaabc2603112c3cbd9b88fb3c313
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Clef 2は1リクエストあたり最大32枚の画像を受け付けます（�
 
 ## このページを引用する
 
-Mimirwiki. "Clef 2（Cloudflare）." 版 60aadab3, 2026-12-13. https://mimirwiki.com/ja/wiki/cloudflare-clef-2
+Mimirwiki. "Clef 2（Cloudflare）." 版 3146d0bf, 2026-12-13. https://mimirwiki.com/ja/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cloudflare-clef-2](https://mimirwiki.com/ja/wiki/cloudflare-clef-2)

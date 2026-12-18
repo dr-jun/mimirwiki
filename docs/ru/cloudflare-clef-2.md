@@ -4,7 +4,7 @@ subtitle: "Мультимодальная модель принятия реше
 canonical_url: https://mimirwiki.com/ru/wiki/cloudflare-clef-2
 language: ru
 page_class: entity
-revision_sha256: 541b6a04f9cbd412e9fa75a7ceed2b8e814a7d6c1635520b65702e174483ea39
+revision_sha256: 4814f0bf081e257e493edca2d7b6e73586d5e038e2afe1b19069dfbb3356c495
 date_modified: 2026-12-13
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ Clef 2 принимает до 32 изображений на запрос (пр
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Clef 2 (Cloudflare)." Версия 541b6a04, 2026-12-13. https://mimirwiki.com/ru/wiki/cloudflare-clef-2
+Mimirwiki. "Clef 2 (Cloudflare)." Версия 4814f0bf, 2026-12-13. https://mimirwiki.com/ru/wiki/cloudflare-clef-2
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/cloudflare-clef-2](https://mimirwiki.com/ru/wiki/cloudflare-clef-2)

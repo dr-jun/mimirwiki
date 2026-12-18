@@ -16,12 +16,14 @@ alternates:
 translations:
   en: https://mimirwiki.com/wiki/us-federal-hemp-definition
   ko: https://mimirwiki.com/ko/wiki/us-federal-hemp-definition
+  ja: https://mimirwiki.com/ja/wiki/us-federal-hemp-definition
   zh: https://mimirwiki.com/zh/wiki/us-federal-hemp-definition
   es: https://mimirwiki.com/es/wiki/us-federal-hemp-definition
   de: https://mimirwiki.com/de/wiki/us-federal-hemp-definition
   fr: https://mimirwiki.com/fr/wiki/us-federal-hemp-definition
   pt: https://mimirwiki.com/pt/wiki/us-federal-hemp-definition
   ru: https://mimirwiki.com/ru/wiki/us-federal-hemp-definition
+  it: https://mimirwiki.com/it/wiki/us-federal-hemp-definition
   hi: https://mimirwiki.com/hi/wiki/us-federal-hemp-definition
 ---
 
