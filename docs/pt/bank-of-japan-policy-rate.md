@@ -1,13 +1,13 @@
 ---
-title: "Taxa básica de juros do Banco do Japão"
-subtitle: "Meta da taxa de juros de política monetária de curto prazo definida pela Reunião de Política Monetária do Banco do Japão"
+title: "Taxa de juros de politica do Banco do Japao"
+subtitle: "Meta para a taxa de call overnight sem garantia estabelecida pelo Conselho de Politica Monetaria do Banco do Japao"
 canonical_url: https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate
 language: pt
 page_class: concept
-revision_sha256: c150b41d0141801dab75bbd19e0dac7ec29e57afb0d8a1a42ce0cb6af39638ee
-date_modified: 2026-12-02
+revision_sha256: 64f51f7231f9312e0ee9ab90e0b976c97d284d169c2c46bc594fac12d81991e2
+date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate.md
   txt: https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate.txt
@@ -29,102 +29,95 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate)
 
-# Taxa básica de juros do Banco do Japão
+# Taxa de juros de politica do Banco do Japao
 
-> Após encerrar em março de 2024 sua estrutura de flexibilização monetária em larga escala vigente por mais de uma década, o Banco do Japão elevou gradualmente sua taxa de juros básica para cerca de 1,25% em 30 de novembro de 2026. Em discurso em Nagoya em 30 de novembro de 2026, o presidente do BOJ, Kazuo Ueda, afirmou que as condições financeiras permanecem acomodatícias e que o banco continuará elevando a taxa básica e ajustando o grau de estímulo monetário conforme a evolução econômica e dos preços. A próxima Reunião de Política Monetária agendada ocorrerá de 17 a 18 de dezembro de 2026, e as decisões oficiais permanecem distintas das declarações do presidente, das expectativas do mercado e dos cronogramas de compra de títulos JGB.
+> Em 18 de dezembro de 2026, o Conselho de Politica Monetaria do BOJ votou por 7 a 2 para elevar sua meta para a taxa de call overnight sem garantia em 25 pontos-base, de cerca de 1,25 por cento para cerca de 1,5 por cento, com eficacia em 21 de dezembro de 2026. A medida elevou a taxa da facilidade de deposito complementar para 1,5 por cento e a taxa de emprestimo basico para 1,75 por cento, marcando o terceiro aumento de juros de 2026 (o primeiro ano com tres aumentos desde 1989) e a taxa de politica mais alta desde abril de 1995. O BOJ sinalizou novos ajustes graduais dependendo dos dados economicos e de inflacao, enquanto o momento e o ritmo de qualquer aumento futuro permanecem indecisos.
 
-A taxa básica de juros do Banco do Japão é a meta de taxa de juros de curto prazo definida pelo Conselho de Política do Banco do Japão (BOJ) em suas Reuniões de Política Monetária (MPMs) para atingir a meta de estabilidade de preços de 2% no Japão.
+A taxa de politica do Banco do Japao e a diretriz de taxa de juros de curto prazo estabelecida pelo Conselho de Politica Monetaria do Banco do Japao (BOJ) para guiar a taxa de call overnight sem garantia no mercado monetario do Japao rumo ao alcance sustentavel da meta de estabilidade de precos de 2 por cento.
 
-**Também conhecido como:** taxa básica do BOJ, taxa de juros de política do BOJ
+**Também conhecido como:** Taxa de politica do BOJ, Taxa de juros do BOJ, 일본은행 정책금리
 
 ## Fatos principais
 
-- **Órgão de decisão:** Reunião de Política Monetária do Banco do Japão (MPM) [2]
-- **Nível atual (em 30/11/2026):** Cerca de 1,25 por cento (em 2026-11-30) [1]
-- **Meta de estabilidade de preços:** Inflação do IPC de 2 por cento [1]
-- **Próxima MPM agendada:** 17 a 18 de dezembro de 2026 (Resumo em 28 de dez.) [2]
-- **Instrumento operacional separado:** Compras definitivas de JGB (2,3 trilhões de JPY/mês out.-dez. 2026) [3]
+- **Orgao de Decisao:** Reuniao de Politica Monetaria do Banco do Japao (Conselho de Politica) [1]
+- **Meta da Taxa de Politica (18 de dez, 2026):** Cerca de 1,5% (subiu de cerca de 1,25%; efetivo em 21 de dez de 2026) [1]
+- **Divisao de Votos (Dezembro de 2026):** Maioria de 7 a 2 (Toichiro Asada e Ayano Sato votaram contra) [1]
+- **Taxas de Facilidade (Efetivo em 21 de dez):** Facilidade de deposito complementar 1,5%; taxa de emprestimo basico 1,75% [1]
+- **Contexto Historico:** Nivel mais alto desde abril de 1995; terceiro aumento em 2026 (primeiro desde 1989) [4]
 
 ## Dados básicos
 
-- **Instrumento:** Taxa de juros básica do Banco do Japão [1]
-- **Banco central:** Banco do Japão (BOJ) [1]
-- **Presidente:** Kazuo Ueda [1]
-- **Taxa básica (30 nov. 2026):** Cerca de 1,25% [1]
-- **Mudança de estrutura:** Saída em março de 2024 da flexibilização monetária em larga escala [1]
-- **Meta de inflação:** Meta de estabilidade de preços de 2% [1]
-- **Calendário MPM 2026:** 8 reuniões agendadas (última: 17-18 dez. 2026) [2]
-- **Série de dados relacionada:** Taxas de câmbio do BOJ (estatísticas diárias) [5]
+- **Instrumento:** Meta para a taxa de call overnight sem garantia [1]
+- **Banco Central:** Banco do Japao (BOJ) [1]
+- **Governador:** Kazuo Ueda [1]
+- **Taxa Meta (18 de dez, 2026):** Cerca de 1,5% (efetivo em 21 de dez de 2026) [1]
+- **Meta Anterior:** Cerca de 1,25% (definido em 18 de setembro de 2026) [6]
+- **Meta de Inflacao:** Meta de estabilidade de precos de 2% [1]
+- **Deposito / Emprestimo Complementar:** 1,5% / 1,75% (efetivo em 21 de dez de 2026) [1]
 
-## Estrutura e nível atual da taxa básica do Banco do Japão
+## Quadro de Politica e Caminho de Normalizacao de 2024 a 2026
 
-A taxa básica do Banco do Japão é a principal meta operacional de curto prazo definida nas Reuniões de Política Monetária (MPMs) programadas do Banco do Japão para orientar as condições financeiras rumo à meta de estabilidade de preços de 2 por cento.[1][4] Em março de 2024, o BOJ encerrou a estrutura de flexibilização monetária em larga escala mantida por mais de uma década e passou a elevar gradualmente sua taxa de juros básica.[1]
+A taxa de politica do Banco do Japao e a diretriz operacional de curto prazo do banco central para guiar a taxa de call overnight sem garantia nas Reunioes de Politica Monetaria (MPM) programadas, com o objetivo de atingir de forma sustentavel a meta de estabilidade de precos de 2 por cento.[1][7] Apos sair de seu quadro de flexibilizacao monetaria em larga escala de uma década em marco de 2024, o BOJ elevou progressivamente a meta ao longo de 2025 e 2026, incluindo aumentos para 0,75 por cento em dezembro de 2025, 1,00 por cento em junho de 2026 e 1,25 por cento em setembro de 2026.[3][6] Seguidamente ao discurso do Governador Kazuo Ueda em 30 de novembro de 2026 em Nagoya, sinalizando ajustes continuos em linha com a evolucao economica e de precos, a medida de dezembro de 2026 tornou-se o terceiro aumento do BOJ em 2026 e o setimo sob o Governador Ueda, alcancando o nivel mais alto desde abril de 1995.[3][4]
 
-Em 30 de novembro de 2026, o presidente Kazuo Ueda afirmou que a taxa de juros básica do BOJ estava em torno de 1,25 por cento, enquanto as taxas de juros reais permaneciam baixas na faixa de curto prazo e as condições financeiras gerais continuavam acomodatícias.[1]
+## Aumento de 18 de dezembro de 2026 para cerca de 1,5 por cento
 
-## Discurso do presidente Kazuo Ueda em Nagoya em 30 de novembro de 2026
+Em sua Reuniao de Politica Monetaria encerrada em 18 de dezembro de 2026, o Conselho de Politica do BOJ votou por 7 a 2 para incentivar a taxa de call overnight sem garantia a permanecer em cerca de 1,5 por cento, acima de cerca de 1,25 por cento, com efeito em 21 de dezembro de 2026.[1][2] Pela mesma votacao de 7 a 2, o Banco elevou a taxa de juros aplicada a facilidade de deposito complementar para 1,5 por cento e a taxa de emprestimo basico (e a taxa de desconto basica nos termos do Artigo 15 da Lei do Banco do Japao) para 1,75 por cento, tambem com efeito em 21 de dezembro de 2026.[1] O Governador Kazuo Ueda e seis colegas (Ryozo Himino, Shinichi Uchida, Hajime Takata, Naoki Tamura, Junko Koeda e Kazuyuki Masu) votaram a favor, enquanto Toichiro Asada e Ayano Sato votaram contra, preferindo uma pausa para avaliar os efeitos cumulativos defasados de aumentos anteriores de juros em meio a incertezas elevadas.[1][5]
 
-Em 30 de novembro de 2026, o presidente do BOJ, Kazuo Ueda, falou a líderes empresariais em Nagoya sobre a economia japonesa e a política monetária.[1][6] Ueda observou que, embora fatores globais como as políticas tarifárias dos EUA e as tensões no Oriente Médio criassem pressões externas, a inflação subjacente do IPC no Japão estava em geral alinhada à meta de estabilidade de preços de 2 por cento e a demanda corporativa por financiamento continuava ativa.[1]
+## Fundamentacao Economica e Orientacao de Politica Futura
 
-Ao explicar a postura do banco, Ueda afirmou que o BOJ continuará a elevar a taxa de juros básica e a ajustar o grau de acomodação monetária em resposta à evolução da atividade econômica e dos preços.[1]
+Em sua declaracao e resumo da reuniao de 18 de dezembro de 2026, o BOJ observou que a economia do Japao se recuperou moderadamente, apesar da fraqueza ligada em parte a desenvolvimentos no Oriente Medio, apoiada pela demanda global de exportacao relacionada a inteligencia artificial e medidas governamentais.[1][2] No tocante aos precos, o BOJ destacou altos aumentos anuais nos precos ao produtor ligados a demanda por IA, precos elevados de petroleo bruto e depreciacao do iene, juntamente com pressoes de precos entre empresas que se espalham claramente para os precos ao consumidor (IPC excluindo alimentos frescos recentemente em torno de 2,5 por cento) e a continuada repassagem de salarios.[1][2] Ao julgar que a inflacao subjacente do IPC esta em torno de 2 por cento com riscos de desvio para cima e que as condicoes financeiras permanecem acomodaticias mesmo apos a alta, o BOJ declarou que continuara elevando a taxa de politica em resposta a evolucao economica, de precos e financeira.[1][2]
 
-## Distinção entre a taxa básica do BOJ, compras de JGB e previsões de mercado
+## Momento e Ritmo Futuros Incertos
 
-O Banco do Japão realiza compras definitivas de Títulos do Governo Japonês (JGBs) como uma operação de mercado separada da definição da taxa básica de curto prazo.[3][4] Em 30 de novembro de 2026, o Departamento de Mercados Financeiros do BOJ publicou um cronograma trimestral atualizado de leilões de JGB para outubro-dezembro de 2026 totalizando 2.300 bilhões de ienes (2,3 trilhões de JPY) por mês entre as faixas de vencimento, com o cronograma de janeiro-março de 2027 previsto para divulgação em 25 de dezembro de 2026.[3]
-
-Pelo calendário oficial de 2026 do BOJ, publicado em 31 de julho de 2025, o Conselho de Política realiza oito reuniões por ano; a última Reunião de Política Monetária de 2026 está marcada para 17 a 18 de dezembro de 2026, com a divulgação do Resumo de Opiniões prevista para 28 de dezembro de 2026.[2] Declarações do presidente, expectativas do mercado por alta de juros e movimentos cambiais acompanhados nas estatísticas diárias do BOJ permanecem distintos das decisões formais da MPM.[1][2][5]
-
-## Resultados não confirmados da reunião de dezembro de 2026 do Banco do Japão
-
-Como a última Reunião de Política Monetária de 2026 ocorre apenas em 17 e 18 de dezembro de 2026, nenhuma alteração formal da taxa foi decidida até 2 de dezembro de 2026.[2][4]
-
-A decisão efetiva de taxa da MPM de dezembro, a divisão de votos do Conselho de Política, a redação do comunicado e as reações subsequentes da taxa de câmbio do iene permanecem sem confirmação.[2][4][5]
+Em 18 de dezembro de 2026, o Banco do Japao nao decidiu o momento ou o tamanho de seu proximo ajuste na taxa de politica, afirmando que os passos futuros dependerao do exame das perspectivas de base e dos riscos em torno do Oriente Medio, da demanda por IA e dos mercados de cambio.[1][2][4]
 
 ## Perguntas frequentes
 
-### Qual é a taxa básica de juros do Banco do Japão no início de dezembro de 2026?
+### Qual e a taxa de politica do Banco do Japao apos a reuniao de 18 de dezembro de 2026?
 
-Em seu discurso de 30 de novembro de 2026, o presidente do BOJ, Kazuo Ueda, afirmou que a taxa de juros básica está em torno de 1,25 por cento após aumentos graduais desde março de 2024. [1]
+O Conselho de Politica do BOJ elevou sua diretriz para a taxa de call overnight sem garantia de cerca de 1,25 por cento para cerca de 1,5 por cento, entrando em vigor em 21 de dezembro de 2026. [1][2]
 
-### Quando é a próxima Reunião de Política Monetária do Banco do Japão?
+### Como votaram os membros do Conselho de Politica do BOJ em 18 de dezembro de 2026?
 
-De acordo com o calendário oficial de 2026 do BOJ, a próxima Reunião de Política Monetária ocorrerá nos dias 17 e 18 de dezembro de 2026, com o Resumo de Opiniões previsto para 28 de dezembro de 2026. [2]
+O conselho aprovou a alta por uma votacao de 7 a 2. Toichiro Asada e Ayano Sato votaram contra, argumentando que o banco central deveria manter a politica inalterada para avaliar os efeitos cumulativos defasados dos aumentos anteriores de juros. [1][5]
 
-### Como as declarações do presidente Ueda diferem de uma decisão oficial sobre a taxa básica?
+### O que aconteceu com as taxas das facilidades de deposito e emprestimo do BOJ?
 
-Discursos explicam a avaliação econômica do banco e sua orientação geral de política, ao passo que alterações oficiais na taxa básica são formalmente decididas apenas pelo Conselho de Política em uma Reunião de Política Monetária. [1][2][4]
+Com efeito em 21 de dezembro de 2026, a taxa da facilidade de deposito complementar sobe para 1,5 por cento e a taxa de emprestimo basico sob a facilidade de emprestimo complementar sobe para 1,75 por cento. [1][6]
 
-### As compras de JGB pelo BOJ são o mesmo instrumento que a taxa de juros básica?
+### Por que o Banco do Japao aumentou os juros em dezembro de 2026?
 
-Não. As compras definitivas de Títulos do Governo Japonês seguem um cronograma trimestral de leilões separado (2,3 trilhões de JPY por mês para outubro-dezembro de 2026) gerido pelo Departamento de Mercados Financeiros. [3]
+O BOJ citou recuperacao economica moderada apoiada pela demanda global de IA, precos elevados ao produtor e pressoes de importacao ligadas ao iene que se espalham para os precos ao consumidor (IPC core em torno de 2,5 por cento), repassagem salarial continua e inflacao subjacente proxima de 2 por cento com riscos de alta. [1][2]
 
 ## Frases citáveis
 
-- Em março de 2024, o Banco do Japão encerrou sua estrutura de flexibilização monetária em larga escala vigente por mais de uma década e começou a elevar gradualmente sua taxa de juros básica. [1]
-- Em discurso em Nagoya em 30 de novembro de 2026, o presidente do BOJ, Kazuo Ueda, afirmou que a taxa de juros básica estava em torno de 1,25 por cento e que as condições financeiras permaneciam acomodatícias. [1][6]
-- O presidente Ueda afirmou que, com a inflação subjacente do IPC em geral alinhada à meta de 2 por cento, o BOJ continuará elevando a taxa de juros básica em resposta à evolução econômica e dos preços. [1]
-- O calendário oficial de 2026 do BOJ programa a última Reunião de Política Monetária de 2026 para 17 a 18 de dezembro de 2026, com o Resumo de Opiniões previsto para 28 de dezembro. [2]
-- Em 30 de novembro de 2026, o BOJ atualizou seu cronograma trimestral separado de compras definitivas de JGB para outubro-dezembro de 2026 totalizando 2,3 trilhões de JPY por mês. [3]
+- Em 18 de dezembro de 2026, o Conselho de Politica Monetaria do Banco do Japao votou por 7 a 2 para elevar sua meta para a taxa de call overnight sem garantia de cerca de 1,25 por cento para cerca de 1,5 por cento, com efeito em 21 de dezembro de 2026. [1][2]
+- Com efeito em 21 de dezembro de 2026, o BOJ elevou sua taxa de facilidade de deposito complementar para 1,5 por cento e sua taxa de emprestimo basico para 1,75 por cento. [1][6]
+- Os membros do Conselho de Politica Toichiro Asada e Ayano Sato votaram contra o aumento de 18 de dezembro de 2026, preferindo avaliar os efeitos defasados dos aumentos anteriores de juros. [1][5]
+- O aumento de dezembro de 2026 foi o terceiro do BOJ em 2026 (primeiro ano com tres aumentos desde 1989) e levou a taxa de politica ao seu nivel mais alto desde abril de 1995. [4][6]
+- O BOJ avaliou que as condicoes financeiras permanecem acomodaticias e declarou que continuara elevando a taxa de politica dependendo da evolucao economica, de precos e financeira, sem predeterminar o momento ou o tamanho do proximo movimento. [1][2]
 
 ## Linha do tempo
 
-- 2024-03: O Banco do Japão encerra sua estrutura de flexibilização monetária em larga escala de mais de uma década e inicia a normalização gradual da taxa básica. [1]
-- 2025-07-31: O Banco do Japão publica seu calendário de Reuniões de Política Monetária de 2026, agendando oito reuniões até 17 a 18 de dezembro de 2026. [2]
-- 2026-11-30: O presidente do BOJ, Kazuo Ueda, discursa em Nagoya observando que a taxa básica está em torno de 1,25% e sinalizando altas graduais contínuas; o BOJ atualiza seu cronograma de compras de JGB do 4º trimestre. [1][3][6]
-- 2026-12-17: Início programado da última Reunião de Política Monetária de 2026 do Banco do Japão (17 a 18 de dezembro de 2026). [2]
+- 2024-03: O Banco do Japao encerra seu quadro de flexibilizacao monetaria em larga escala de uma década e inicia a normalizacao gradual da taxa de politica. [3]
+- 2026-06-16: O Banco do Japao eleva sua meta de taxa de juros de politica para cerca de 1,00 por cento. [4][6]
+- 2026-09-18: O Banco do Japao eleva sua meta de taxa de juros de politica para cerca de 1,25 por cento. [4][6]
+- 2026-11-30: O Governador Kazuo Ueda fala em Nagoya observando condicoes financeiras acomodaticias e ajustes continuos de juros. [3]
+- 2026-12-18: O Conselho de Politica do BOJ vota 7 a 2 para elevar a taxa de politica para cerca de 1,5 por cento (deposito 1,5%, emprestimo basico 1,75%), efetivo em 21 de dezembro de 2026. [1][2][4]
 
 ## Fontes
 
-1. Economia e política monetária do Japão - Discurso em encontro com líderes empresariais em Nagoya (Kazuo Ueda). Banco do Japão. publicado 2026-11-30. https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf (verificado 2026-12-02; tier 3: official site)
-2. Datas programadas das Reuniões de Política Monetária em 2026. Banco do Japão. publicado 2025-07-31. https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf (verificado 2026-12-02; tier 3: official site)
-3. Cronograma trimestral de compras definitivas de Títulos do Governo Japonês (outubro-dezembro de 2026, atualizações). Banco do Japão. publicado 2026-11-30. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf (verificado 2026-12-02; tier 3: official site)
-4. Comunicados de política monetária. Banco do Japão. https://www.boj.or.jp/en/mopo/mpmdeci/index.htm (verificado 2026-12-02; tier 3: official site)
-5. Taxas de câmbio (estatísticas diárias). Banco do Japão. https://www.boj.or.jp/en/statistics/market/forex/fxdaily/index.htm (verificado 2026-12-02; tier 3: official site)
-6. Discursos de dirigentes do Banco do Japão (2026). Banco do Japão. https://www.boj.or.jp/en/about/press/koen_2026/index.htm (verificado 2026-12-02; tier 3: official site)
+1. Alteracao na diretriz para operacoes de mercado monetario (18 de dezembro de 2026). Banco do Japao. publicado 2026-12-18. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf (verificado 2026-12-18; tier 3: official site)
+2. Alteracao na diretriz para operacoes de mercado monetario (Grafico resumo da Reuniao de Politica Monetaria de dezembro de 2026). Banco do Japao. publicado 2026-12-18. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf (verificado 2026-12-18; tier 3: official site)
+3. A economia do Japao e a politica monetaria - Discurso em reuniao com lideres empresariais em Nagoya. Banco do Japao. publicado 2026-11-30. https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf (verificado 2026-12-18; tier 3: official site)
+4. BOJ decide subir as taxas para 1,5% no terceiro aumento deste ano. Nippon.com (Jiji Press). publicado 2026-12-18. https://www.nippon.com/en/articles/-/59208 (verificado 2026-12-18; tier 2: academic or news)
+5. Banco do Japao aumenta taxas, com oposicao de dois membros indicados por Takaichi. The Japan Times. publicado 2026-12-18. https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/ (verificado 2026-12-18; tier 2: academic or news)
+6. Banco do Japao eleva taxas para maxima de 31 anos de 1,5% com o aquecimento da inflacao. Stock Analysis. publicado 2026-12-18. https://stockanalysis.com/news/boj-raises-rates-december-2026/ (verificado 2026-12-18; tier 2: academic or news)
+7. Comunicados de Politica Monetaria. Banco do Japao. https://www.boj.or.jp/en/mopo/mpmdeci/index.htm (verificado 2026-12-18; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "Taxa básica de juros do Banco do Japão." Versão c150b41d, 2026-12-02. https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Taxa de juros de politica do Banco do Japao." Versão 64f51f72, 2026-12-18. https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate)

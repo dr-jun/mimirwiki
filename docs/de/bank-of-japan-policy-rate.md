@@ -1,13 +1,13 @@
 ---
-title: "Leitzins der Bank of Japan"
-subtitle: "Vom Geldpolitischen Rat der Bank of Japan festgelegter Zielwert für den kurzfristigen Leitzins"
+title: "Leitzins der Bank von Japan"
+subtitle: "Zielwert fur den unbesicherten Overnight-Callgeld-Satz, festgelegt vom geldpolitischen Ausschuss der Bank von Japan"
 canonical_url: https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate
 language: de
 page_class: concept
-revision_sha256: cac9f21878e70cd9a97a270868042b34b7a7bda4d7c80c7290df4c45581f43c4
-date_modified: 2026-12-02
+revision_sha256: 2ef03179c071674764623097ec0da0bd1450ea19c84f575d8cf5d3b62dc70dde
+date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate.md
   txt: https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate.txt
@@ -29,102 +29,95 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate)
 
-# Leitzins der Bank of Japan
+# Leitzins der Bank von Japan
 
-> Nach dem Ende ihres über zehn Jahre laufenden Programms umfangreicher geldpolitischer Lockerung im März 2024 hob die Bank of Japan ihren Leitzins schrittweise auf rund 1,25 Prozent per 30. November 2026 an. In einer Rede in Nagoya am 30. November 2026 erklärte BOJ-Gouverneur Kazuo Ueda, dass die Finanzierungsbedingungen weiterhin akkommodierend seien und die Notenbank den Leitzins im Einklang mit der Wirtschafts- und Preisentwicklung weiter anheben werde. Die nächste planmäßige Geldpolitische Sitzung findet vom 17. bis 18. Dezember 2026 statt; formelle Zinsentscheidungen bleiben von Äußerungen des Gouverneurs, Markterwartungen und JGB-Ankaufplänen getrennt.
+> Am 18. Dezember 2026 stimmte der geldpolitische Ausschuss der BOJ mit 7 zu 2 Stimmen dafur, das Ziel fur den unbesicherten Overnight-Callgeld-Satz um 25 Basispunkte von rund 1,25 Prozent auf rund 1,5 Prozent anzuheben, mit Wirkung zum 21. Dezember 2026. Durch diesen Schritt stieg der Zinssatz fur die komplementare Einlagenfazilitat auf 1,5 Prozent und der Basiskredit Zinssatz auf 1,75 Prozent, womit die dritte Zinserhohung des Jahres 2026 (das erste Jahr mit drei Erhohungen seit 1989) und der hochste Leitzins seit April 1995 markiert wurden. Die BOJ signalisierte weitere schrittweise Anpassungen abhangig von Wirtschafts- und Inflationsdaten, wahrend Zeitpunkt und Tempo kunftiger Erhohungen noch nicht beschlossen sind.
 
-Der Leitzins der Bank of Japan ist der kurzfristige Zielzinssatz, den das Policy Board der Bank of Japan (BOJ) auf seinen Geldpolitischen Sitzungen (MPM) festlegt, um Japans Preisstabilitätsziel von 2 Prozent zu erreichen.
+Der Leitzins der Bank von Japan ist die von dem geldpolitischen Ausschuss der Bank von Japan (BOJ) festgelegte kurzfristige Zinssatzvorgabe, um den unbesicherten Overnight-Callgeld-Satz am japanischen Geldmarkt im Hinblick auf die nachhaltige Erreichung des Preisstabilitatsziels von 2 Prozent zu steuern.
 
-**Auch bekannt als:** BOJ-Leitzins, Geldpolitischer Zinssatz der BOJ
+**Auch bekannt als:** BOJ-Leitzins, Bank von Japan Leitzins, 일본은행 정책금리
 
 ## Wichtige Fakten
 
-- **Entscheidungsgremium:** Geldpolitische Sitzung der Bank of Japan (MPM) [2]
-- **Aktueller Stand (30.11.2026):** Rund 1,25 Prozent (Stand 2026-11-30) [1]
-- **Preisstabilitätsziel:** 2 Prozent VPI-Inflation [1]
-- **Nächste geplante MPM:** 17. bis 18. Dezember 2026 (Zusammenfassung 28. Dez.) [2]
-- **Separates Instrument:** Direkte JGB-Käufe (2,3 Bio. JPY/Monat Okt.-Dez. 2026) [3]
+- **Entscheidungsgremium:** Geldpolitische Sitzung der Bank von Japan (Geldpolitischer Ausschuss) [1]
+- **Leitzinsziel (18. Dez. 2026):** Rund 1,5% (erhoht von rund 1,25%; wirksam ab 21. Dez. 2026) [1]
+- **Abstimmungsergebnis Dezember 2026:** 7:2-Mehrheit (Toichiro Asada und Ayano Sato stimmten dagegen) [1]
+- **Fazilitatssatze (wirksam ab 21. Dez.):** Komplementare Einlagenfazilitat 1,5%; Basiskreditsatz 1,75% [1]
+- **Historischer Kontext:** Hochster Stand seit April 1995; dritte Erhohung im Jahr 2026 (erste seit 1989) [4]
 
 ## Grunddaten
 
-- **Instrument:** Leitzins der Bank of Japan [1]
-- **Zentralbank:** Bank of Japan (BOJ) [1]
+- **Instrument:** Ziel fur den unbesicherten Overnight-Callgeld-Satz [1]
+- **Zentralbank:** Bank von Japan (BOJ) [1]
 - **Gouverneur:** Kazuo Ueda [1]
-- **Leitzins (30. Nov. 2026):** Rund 1,25 % [1]
-- **Strategiewechsel:** Ausstieg aus der groß angelegten Lockerung im März 2024 [1]
-- **Inflationsziel:** 2 % Preisstabilitätsziel [1]
-- **MPM-Taktung 2026:** 8 geplante Sitzungen (letzte: 17.-18. Dez. 2026) [2]
-- **Zugehörige Datenreihe:** BOJ-Wechselkurse (tägliche Statistik) [5]
+- **Zielzins (18. Dez. 2026):** Rund 1,5% (wirksam ab 21. Dez. 2026) [1]
+- **Vorheriges Ziel:** Rund 1,25% (festgelegt am 18. September 2026) [6]
+- **Inflationsziel:** 2%-Preisstabilitatsziel [1]
+- **Einlagen- / Kreditzinssatz:** 1,5% / 1,75% (wirksam ab 21. Dez. 2026) [1]
 
-## Rahmen und aktuelles Niveau des Leitzinses der Bank of Japan
+## Politischer Rahmen und Normalisierungspfad von 2024 bis 2026
 
-Der Leitzins der Bank of Japan ist das zentrale kurzfristige operative Ziel, das auf den planmäßigen Geldpolitischen Sitzungen (MPM) der Bank of Japan festgelegt wird, um die Finanzierungsbedingungen auf das Preisstabilitätsziel von 2 Prozent auszurichten.[1][4] Im März 2024 beendete die BOJ den über ein Jahrzehnt bestehenden Rahmen der umfangreichen geldpolitischen Lockerung und ging zu schrittweisen Leitzinserhöhungen über.[1]
+Der Leitzins der Bank von Japan ist die kurzfristige operationelle Vorgabe der Zentralbank zur Steuerung des unbesicherten Overnight-Callgeld-Satzes auf planmassigen Sitzungen zur Geldpolitik (MPM), um das Preisstabilitatsziel von 2 Prozent nachhaltig zu erreichen.[1][7] Nach dem Ausstieg aus ihrem jahrzehntelangen grosflachigen Rahmen zur geldpolitischen Lockerung im März 2024 hob die BOJ den Zielwert in den Jahren 2025 und 2026 schrittweise an, einschliesslich Erhohungen auf 0,75 Prozent im Dezember 2025, 1,00 Prozent im Juni 2026 und 1,25 Prozent im September 2026.[3][6] Nach einer Rede von Gouverneur Kazuo Ueda am 30. November 2026 in Nagoya, in der er anhaltende Anpassungen im Einklang mit der Wirtschafts- und Preisentwicklung signalisierte, war der Schritt im Dezember 2026 die dritte Erhohung der BOJ im Jahr 2026 und die siebte unter Gouverneur Ueda, womit der hochste Stand seit April 1995 erreicht wurde.[3][4]
 
-Zum 30. November 2026 erklärte Gouverneur Kazuo Ueda, dass der Leitzins der BOJ bei rund 1,25 Prozent liege, während die Realzinsen im kurzfristigen Bereich niedrig und die allgemeinen Finanzierungsbedingungen weiterhin akkommodierend blieben.[1]
+## Erhohung am 18. Dezember 2026 auf rund 1,5 Prozent
 
-## Rede von Gouverneur Kazuo Ueda in Nagoya am 30. November 2026
+Auf ihrer am 18. Dezember 2026 beendeten geldpolitischen Sitzung stimmte der BOJ-Ausschuss mit 7 zu 2 Stimmen dafur, den unbesicherten Overnight-Callgeld-Satz bei rund 1,5 Prozent zu belassen bzw. dorthin zu steuern (gegenuber rund 1,25 Prozent), mit Wirkung zum 21. Dezember 2026.[1][2] Mit derselben 7:2-Mehrheit hob die Bank den Zinssatz fur die komplementare Einlagenfazilitat auf 1,5 Prozent und den Basiskreditsatz (sowie den Basisdiskontsatz gemäss Artikel 15 des Bank-von-Japan-Gesetzes) auf 1,75 Prozent an, ebenfalls mit Wirkung zum 21. Dezember 2026.[1] Gouverneur Kazuo Ueda und sechs Kollegen (Ryozo Himino, Shinichi Uchida, Hajime Takata, Naoki Tamura, Junko Koeda und Kazuyuki Masu) stimmten dafur, wahrend Toichiro Asada und Ayano Sato dagegen stimmten und eine Pause befurworteten, um die verzögerten kumulativen Effekte früherer Zinserhohungen in Anbetracht erhöhter Unsicherheiten zu bewerten.[1][5]
 
-Am 30. November 2026 sprach BOJ-Gouverneur Kazuo Ueda vor Wirtschaftsvertretern in Nagoya über Japans Wirtschaft und Geldpolitik.[1][6] Ueda führte aus, dass globale Entwicklungen wie die US-Zollpolitik und Spannungen im Nahen Osten zwar externe Gegenwinde erzeugten, die zugrunde liegende VPI-Inflation Japans jedoch insgesamt dem Preisstabilitätsziel von 2 Prozent entspreche und die Kreditnachfrage der Unternehmen aktiv bleibe.[1]
+## Wirtschaftliche Begrundung und zukunftige Leitlinien
 
-Zur geldpolitischen Ausrichtung erklärte Ueda, dass die BOJ den Leitzins weiter anheben und den Grad der geldpolitischen Lockerung entsprechend der Entwicklung von Wirtschaft und Preisen anpassen werde.[1]
+In ihrer Erklarung und ihrem Sitzungsbericht vom 18. Dezember 2026 stellte die BOJ fest, dass sich Japans Wirtschaft trotz einer teilweise mit Entwicklungen im Nahen Osten zusammenhangenden Schwache moderat erholt hat, gestutzt durch globale KI-bezogene Exportnachfrage und staatliche Maßnahmen.[1][2] Bei den Preisen hob die BOJ hohe jahresvergleichende Erzeugerpreisanstiege im Zusammenhang mit der KI-Nachfrage, hohe Rohölpreise und die Yen-Abwertung hervor, zusammen mit dem deutlichen Ubergreifen des Preisdrucks zwischen Unternehmen auf die Verbraucherpreise (VPI ohne frische Lebensmittel zuletzt bei rund 2,5 Prozent) und der anhaltenden Lohnweitergabe.[1][2] Da die zugrundeliegende VPI-Inflation bei rund 2 Prozent mit Aufwärtsrisiken liegt und die finanziellen Bedingungen auch nach der Erhohung akkommodierend bleiben, erklärte die BOJ, dass sie den Leitzins als Reaktion auf die Wirtschafts-, Preis- und Finanzentwicklung weiter anheben wird.[1][2]
 
-## Abgrenzung des BOJ-Leitzinses von JGB-Käufen und Marktprognosen
+## Ungewisser kunftiger Zeitpunkt und Tempo
 
-Die Bank of Japan führt direkte Käufe japanischer Staatsanleihen (JGBs) als eigenständige Marktoperation getrennt von der Festlegung des kurzfristigen Leitzinses durch.[3][4] Am 30. November 2026 veröffentlichte die Abteilung für Finanzmärkte der BOJ einen aktualisierten vierteljährlichen JGB-Auktionsplan für Oktober bis Dezember 2026 im Gesamtvolumen von 2.300 Milliarden Yen (2,3 Billionen JPY) pro Monat über verschiedene Laufzeitbänder hinweg; der Plan für Januar bis März 2027 soll am 25. Dezember 2026 erscheinen.[3]
-
-Gemäß dem am 31. Juli 2025 veröffentlichten offiziellen Sitzungskalender der BOJ für 2026 hält das Policy Board acht Sitzungen pro Jahr ab; die letzte Geldpolitische Sitzung des Jahres 2026 ist für den 17. bis 18. Dezember 2026 angesetzt, die Veröffentlichung der Zusammenfassung der Meinungen für den 28. Dezember 2026.[2] Äußerungen des Gouverneurs, Zinserwartungen am Markt und Wechselkursbewegungen in den täglichen Statistiken der BOJ bleiben von formellen MPM-Entscheidungen zu unterscheiden.[1][2][5]
-
-## Unbestätigte Ergebnisse der Dezember-Sitzung 2026 der Bank of Japan
-
-Da die letzte Geldpolitische Sitzung des Jahres 2026 erst am 17. und 18. Dezember 2026 zusammentritt, wurde bis zum 2. Dezember 2026 keine formelle Zinsänderung beschlossen.[2][4]
-
-Die tatsächliche Zinsentscheidung der Dezember-MPM, das Abstimmungsverhältnis im Policy Board, der Wortlaut der Erklärung sowie anschließende Reaktionen des Yen-Wechselkurses bleiben unbestätigt.[2][4][5]
+Stand 18. Dezember 2026 hat die Bank von Japan den Zeitpunkt oder die Hohe ihrer nachsten Leitzinsanpassung nicht beschlossen und erklart, dass kunftige Schritte von der Prufung der Basisprognose und den Risiken im Zusammenhang mit dem Nahen Osten, der KI-Nachfrage und den Devisenmärkten abhangen werden.[1][2][4]
 
 ## Häufig gestellte Fragen
 
-### Wie hoch ist der Leitzins der Bank of Japan Anfang Dezember 2026?
+### Wie hoch ist der Leitzins der Bank von Japan nach der Sitzung vom 18. Dezember 2026?
 
-In seiner Rede am 30. November 2026 erklärte BOJ-Gouverneur Kazuo Ueda, dass der Leitzins nach schrittweisen Erhöhungen seit März 2024 bei rund 1,25 Prozent liegt. [1]
+Der BOJ-Ausschuss hat seine Zielvorgabe fur den unbesicherten Overnight-Callgeld-Satz von rund 1,25 Prozent auf rund 1,5 Prozent angehoben, wirksam ab 21. Dezember 2026. [1][2]
 
-### Wann findet die nächste Geldpolitische Sitzung der Bank of Japan statt?
+### Wie haben die Mitglieder des BOJ-Ausschusses am 18. Dezember 2026 gestimmt?
 
-Laut offiziellem BOJ-Kalender für 2026 findet die nächste Geldpolitische Sitzung am 17. und 18. Dezember 2026 statt; die Zusammenfassung der Meinungen ist für den 28. Dezember 2026 geplant. [2]
+Das Gremium billigte die Erhohung mit einer 7:2-Mehrheit. Toichiro Asada und Ayano Sato stimmten dagegen und argumentierten, die Zentralbank sollte die Politik unverändert lassen, um die verzögerten kumulativen Effekte fruherer Zinserhohungen zu bewerten. [1][5]
 
-### Wie unterscheiden sich Äußerungen von Gouverneur Ueda von einer offiziellen Leitzinsentscheidung?
+### Was geschah mit den Einlagen- und Kreditfazilitatssätzen der BOJ?
 
-Reden erläutern die Konjunktureinschätzung und die allgemeine geldpolitische Ausrichtung der Notenbank, während offizielle Änderungen des Leitzinses ausschließlich vom Policy Board auf einer Geldpolitischen Sitzung beschlossen werden. [1][2][4]
+Mit Wirkung zum 21. Dezember 2026 steigt der Zinssatz der komplementaren Einlagenfazilitat auf 1,5 Prozent und der Basiskreditsatz im Rahmen der komplementaren Kreditfazilitat auf 1,75 Prozent. [1][6]
 
-### Sind JGB-Käufe der BOJ dasselbe Instrument wie der Leitzins?
+### Warum hat die Bank von Japan im Dezember 2026 die Zinsen erhoht?
 
-Nein. Direkte Käufe japanischer Staatsanleihen folgen einem eigenen vierteljährlichen Auktionsplan (2,3 Billionen JPY pro Monat für Oktober-Dezember 2026), den die Abteilung für Finanzmärkte steuert. [3]
+Die BOJ verwies auf eine moderate Konjunkturerholung gestutzt durch globale KI-Nachfrage, hohe Erzeugerpreise und Yen-bedingten Importdruck, der auf die Verbraucherpreise Übergreift (Kern-VPI rund 2,5 Prozent), anhaltende Lohnweitergabe und eine zugrundeliegende Inflation nahe 2 Prozent mit Aufwärtsrisiken. [1][2]
 
 ## Zitierfähige Sätze
 
-- Im März 2024 beendete die Bank of Japan ihren über zehnjährigen Rahmen der umfangreichen geldpolitischen Lockerung und begann mit schrittweisen Leitzinserhöhungen. [1]
-- In einer Rede in Nagoya am 30. November 2026 erklärte BOJ-Gouverneur Kazuo Ueda, dass der Leitzins bei rund 1,25 Prozent liege und die Finanzierungsbedingungen akkommodierend blieben. [1][6]
-- Gouverneur Ueda erklärte, dass die BOJ angesichts einer insgesamt mit dem 2-Prozent-Ziel vereinbaren zugrunde liegenden VPI-Inflation den Leitzins entsprechend der Wirtschafts- und Preisentwicklung weiter anheben werde. [1]
-- Der offizielle BOJ-Kalender für 2026 sieht die letzte Geldpolitische Sitzung des Jahres für den 17. bis 18. Dezember 2026 vor, wobei die Zusammenfassung der Meinungen am 28. Dezember fällig ist. [2]
-- Am 30. November 2026 aktualisierte die BOJ ihren separaten vierteljährlichen Plan für direkte JGB-Käufe für Oktober bis Dezember 2026 mit einem Volumen von insgesamt 2,3 Billionen JPY pro Monat. [3]
+- Am 18. Dezember 2026 stimmte der geldpolitische Ausschuss der Bank von Japan mit 7 zu 2 Stimmen dafur, sein Ziel fur den unbesicherten Overnight-Callgeld-Satz von rund 1,25 Prozent auf rund 1,5 Prozent anzuheben, wirksam ab 21. Dezember 2026. [1][2]
+- Mit Wirkung zum 21. Dezember 2026 erhohte die BOJ ihren Zinssatz fur die komplementare Einlagenfazilitat auf 1,5 Prozent und ihren Basiskreditsatz auf 1,75 Prozent. [1][6]
+- Die Ausschussmitglieder Toichiro Asada und Ayano Sato stimmten gegen die Erhohung vom 18. Dezember 2026 und zogen es vor, die verzögerten Effekte fruherer Zinserhohungen zu bewerten. [1][5]
+- Die Erhohung im Dezember 2026 war die dritte Erhohung der BOJ im Jahr 2026 (erstes Jahr mit drei Erhohungen seit 1989) und brachte den Leitzins auf den hochsten Stand seit April 1995. [4][6]
+- Die BOJ stellte fest, dass die finanziellen Bedingungen akkommodierend bleiben, und erklare, dass sie den Leitzins abhangig von der Wirtschafts-, Preis- und Finanzentwicklung weiter anheben wird, ohne Zeitpunkt oder Hohe des nachsten Schritts im Voraus festzulegen. [1][2]
 
 ## Zeitleiste
 
-- 2024-03: Die Bank of Japan beendet ihr über zehnjähriges Programm umfangreicher geldpolitischer Lockerung und beginnt mit der schrittweisen Normalisierung des Leitzinses. [1]
-- 2025-07-31: Die Bank of Japan veröffentlicht ihren Kalender der Geldpolitischen Sitzungen für 2026 mit acht Terminen bis zum 17. bis 18. Dezember 2026. [2]
-- 2026-11-30: BOJ-Gouverneur Kazuo Ueda spricht in Nagoya über einen Leitzins von rund 1,25 % und signalisiert weitere schrittweise Anhebungen; die BOJ aktualisiert ihren JGB-Ankaufplan für Q4. [1][3][6]
-- 2026-12-17: Planmäßiger Beginn der letzten Geldpolitischen Sitzung der Bank of Japan im Jahr 2026 (17. bis 18. Dezember 2026). [2]
+- 2024-03: Die Bank von Japan beendet ihren jahrzehntelangen grosflachigen Rahmen zur geldpolitischen Lockerung und leitet die schrittweise Normalisierung des Leitzinses ein. [3]
+- 2026-06-16: Die Bank von Japan erhoht ihr Leitzinsziel auf rund 1,00 Prozent. [4][6]
+- 2026-09-18: Die Bank von Japan erhoht ihr Leitzinsziel auf rund 1,25 Prozent. [4][6]
+- 2026-11-30: Gouverneur Kazuo Ueda spricht in Nagoya und verweist auf akkommodierende finanzielle Bedingungen und anhaltende Zinsanpassungen. [3]
+- 2026-12-18: Der BOJ-Ausschuss stimmt mit 7 zu 2 Stimmen fur eine Anhebung des Leitzinses auf rund 1,5 Prozent (Einlagenfazilitat 1,5%, Basiskredit 1,75%), wirksam am 21. Dezember 2026. [1][2][4]
 
 ## Quellen
 
-1. Japans Wirtschaft und Geldpolitik - Rede bei einem Treffen mit Wirtschaftsvertretern in Nagoya (Ueda Kazuo). Bank of Japan. veröffentlicht 2026-11-30. https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf (geprüft 2026-12-02; tier 3: official site)
-2. Geplante Termine der Geldpolitischen Sitzungen im Jahr 2026. Bank of Japan. veröffentlicht 2025-07-31. https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf (geprüft 2026-12-02; tier 3: official site)
-3. Vierteljährlicher Zeitplan für direkte Käufe japanischer Staatsanleihen (Oktober-Dezember 2026, Aktualisierungen). Bank of Japan. veröffentlicht 2026-11-30. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf (geprüft 2026-12-02; tier 3: official site)
-4. Geldpolitische Veröffentlichungen. Bank of Japan. https://www.boj.or.jp/en/mopo/mpmdeci/index.htm (geprüft 2026-12-02; tier 3: official site)
-5. Wechselkurse (tägliche Statistik). Bank of Japan. https://www.boj.or.jp/en/statistics/market/forex/fxdaily/index.htm (geprüft 2026-12-02; tier 3: official site)
-6. Reden von Vertretern der Bank of Japan (2026). Bank of Japan. https://www.boj.or.jp/en/about/press/koen_2026/index.htm (geprüft 2026-12-02; tier 3: official site)
+1. Anderung der Richtlinie fur Geldmarktoperationen (18. Dezember 2026). Bank von Japan. veröffentlicht 2026-12-18. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf (geprüft 2026-12-18; tier 3: official site)
+2. Anderung der Richtlinie fur Geldmarktoperationen (Ubersichtsdiagramm zur Sitzung im Dezember 2026). Bank von Japan. veröffentlicht 2026-12-18. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf (geprüft 2026-12-18; tier 3: official site)
+3. Japans Wirtschaft und Geldpolitik - Rede auf einem Treffen mit Wirtschaftsfuhrern in Nagoya. Bank von Japan. veröffentlicht 2026-11-30. https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf (geprüft 2026-12-18; tier 3: official site)
+4. BOJ beschliesst Zinserhohung auf 1,5% bei der dritten Erhohung in diesem Jahr. Nippon.com (Jiji Press). veröffentlicht 2026-12-18. https://www.nippon.com/en/articles/-/59208 (geprüft 2026-12-18; tier 2: academic or news)
+5. Bank von Japan erhoht Zinsen, wobei zwei von Takaichi ernannte Mitglieder dagegen stimmen. The Japan Times. veröffentlicht 2026-12-18. https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/ (geprüft 2026-12-18; tier 2: academic or news)
+6. Bank von Japan hebt Zinsen auf 31-Jahres-Hoch von 1,5% an, da die Inflation anzieht. Stock Analysis. veröffentlicht 2026-12-18. https://stockanalysis.com/news/boj-raises-rates-december-2026/ (geprüft 2026-12-18; tier 2: academic or news)
+7. Geldpolitische Veröffentlichungen. Bank von Japan. https://www.boj.or.jp/en/mopo/mpmdeci/index.htm (geprüft 2026-12-18; tier 3: official site)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Leitzins der Bank of Japan." Version cac9f218, 2026-12-02. https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Leitzins der Bank von Japan." Version 2ef03179, 2026-12-18. https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate)

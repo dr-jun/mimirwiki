@@ -1,11 +1,11 @@
 ---
 title: "BepiColombo"
-subtitle: "Misión espacial conjunta de la ESA y la JAXA con dos orbitadores para explorar Mercurio"
+subtitle: "Misión conjunta de la ESA y JAXA para explorar Mercurio con los orbitadores MPO y Mio"
 canonical_url: https://mimirwiki.com/es/wiki/bepicolombo
 language: es
 page_class: entity
-revision_sha256: 2f1514b1208fbef29188672a0c98a335d1e7ad6ec33584dde594ceb8553ef298
-date_modified: 2026-12-10
+revision_sha256: a04ece5adbd035a82f5ef24b770a844ce0c87d77bb986a6cb129ce428e870fba
+date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
 alternates:
@@ -31,100 +31,90 @@ translations:
 
 # BepiColombo
 
-> BepiColombo es una misión conjunta de la ESA y la JAXA para explorar Mercurio, compuesta por el Mercury Planetary Orbiter (MPO) de la ESA, dedicado al estudio de la superficie y el interior del planeta, y el Mercury Magnetospheric Orbiter (Mio) de la JAXA, dedicado al estudio de su magnetosfera. Tras un crucero de ocho años y la llegada a la órbita de Mercurio en noviembre de 2026, la JAXA confirmó el 2026-12-10 que Mio se separó del MPO a las 07:47 JST y transmitió señales de radio mediante su antena de ganancia media.
+> Tras un crucero interplanetario de ocho años y su llegada a la órbita de Mercurio a finales de 2026, la ESA y JAXA confirmaron el 10 de diciembre de 2026 que Mio se separó exitosamente de MPO, convirtiendo a BepiColombo en la primera misión de dos naves espaciales en Mercurio. El 10 de diciembre de 2026 (y destacado de nuevo en la cobertura astronómica del 17 de diciembre), la ESA también publicó la primera imagen de todo el planeta Mercurio capturada por la cámara científica principal SIMBIO-SYS de MPO el 18 de octubre de 2026 desde una distancia de 200,000 km (21 km por píxel). Se espera que MPO alcance su órbita científica en marzo de 2027, y las operaciones científicas plenas comenzarán el 6 de abril de 2027.
 
-BepiColombo es una misión conjunta de exploración de Mercurio de la ESA y la JAXA que transporta el Mercury Planetary Orbiter (MPO) de la ESA y el Mercury Magnetospheric Orbiter (Mio) de la JAXA. Tras un crucero de ocho años, BepiColombo entró en órbita alrededor de Mercurio en noviembre de 2026. El 2026-12-10 a las 07:47 JST, la JAXA confirmó que Mio se separó con éxito del MPO en órbita alrededor de Mercurio.
+BepiColombo es una misión conjunta de exploración de Mercurio de la Agencia Espacial Europea (ESA) y la Agencia de Exploración Aeroespacial de Japón (JAXA) que transporta dos orbitadores científicos: el Orbitador Planetario a Mercurio (MPO) de la ESA y el Orbitador Magnetosférico de Mercurio (Mio) de JAXA, los cuales se separaron en la órbita de Mercurio entre el 9 y el 10 de diciembre de 2026.
 
-**También conocido como:** ESA-JAXA BepiColombo
+**También conocido como:** ESA-JAXA BepiColombo, Bepicolombo
 
 ## Datos clave
 
-- **Agencias:** ESA y JAXA [3]
-- **Orbitadores científicos:** MPO de la ESA y Mio de la JAXA [3]
-- **Separación del MTM:** 2026-09-03 [6]
-- **Separación de Mio y MPO:** 2026-12-10 07:47 JST (2026-12-09 17:47 EST) (al 2026-12-10) [3]
+- **Agencias:** Agencia Espacial Europea (ESA) y JAXA [4]
+- **Orbitadores científicos:** MPO de la ESA y Mio de JAXA [3]
+- **Separación Mio-MPO:** 9-10 de diciembre de 2026 (07:47 JST; confirmado el 10 de diciembre en ESOC) [2]
+- **Primera foto de Mercurio de SIMBIO-SYS:** Capturada el 18 de octubre de 2026 (200,000 km, 21 km/px); publicada el 10 de diciembre de 2026 [1]
+- **Inicio previsto de la fase científica:** 6 de abril de 2027 (órbita MPO de 480 x 1,500 km prevista para marzo de 2027) [1]
 
 ## Datos básicos
 
-- **Nombre de la misión:** BepiColombo [3]
-- **Operadores:** ESA y JAXA [3]
-- **Cuerpo objetivo:** Mercurio [3]
-- **Duración del crucero:** Ocho años [3]
-- **Separación del MTM:** 2026-09-03 [6]
-- **Llegada a la órbita de Mercurio:** Noviembre de 2026 [5]
-- **Separación de Mio y MPO:** 2026-12-10 07:47 JST (al 2026-12-10) [3]
-- **Señal tras la separación:** Recibida a través de la antena de ganancia media (MGA) de Mio (al 2026-12-10) [3]
+- **Nombre de la misión:** BepiColombo [7]
+- **Operadores:** ESA y JAXA [4]
+- **Planeta objetivo:** Mercurio [7]
+- **Orbitadores:** MPO de la ESA (superficie/interior) y Mio de JAXA (magnetosfera) [4]
+- **Separación de orbitadores:** 9-10 de diciembre de 2026 (07:47 JST) [4]
+- **Primera imagen de la cámara científica:** Toma completa de Mercurio por SIMBIO-SYS (18 de oct, 2026; 200,000 km) [1]
+- **Operaciones científicas objetivo:** Previstas para el 6 de abril de 2027 [1]
 
-## Diseño de doble orbitador y funciones científicas de BepiColombo
+## Arquitectura de doble orbitador y objetivos científicos
 
-BepiColombo es una misión internacional conjunta de la Agencia Espacial Europea (ESA) y la Agencia Japonesa de Exploración Aeroespacial (JAXA) destinada a estudiar Mercurio, el planeta más interior del sistema solar.[3] La misión combina dos orbitadores científicos especializados que viajaron acoplados durante un crucero interplanetario de ocho años.[3]
+BepiColombo es una misión internacional conjunta dirigida por la Agencia Espacial Europea (ESA) y la Agencia de Exploración Aeroespacial de Japón (JAXA) para investigar Mercurio, el planeta más interno del sistema solar[4][7]. La nave espacial viajó durante ocho años en una configuración de crucero apilada transportando dos orbitadores científicos especializados: el Orbitador Planetario a Mercurio (MPO) de la ESA para mapear la superficie, geología e interior de Mercurio, y el Orbitador Magnetosférico de Mercurio (Mio) de JAXA para estudiar su campo magnético y magnetosfera[4][5].
 
-Los dos orbitadores de BepiColombo tienen objetivos científicos complementarios: el Mercury Planetary Orbiter (MPO) de la ESA se centra en la superficie y el interior de Mercurio, mientras que el Mercury Magnetospheric Orbiter (Mio) de la JAXA investiga su magnetosfera.[2][3] Durante la fase de crucero, los orbitadores fueron propulsados por el Mercury Transfer Module (MTM).[6]
+## Separación en la órbita de Mercurio en diciembre de 2026
 
-## Secuencia de llegada de BepiColombo a Mercurio en 2026
+Entre el 9 y el 10 de diciembre de 2026, BepiColombo se convirtió en la primera misión de dos naves espaciales operando en órbita alrededor de Mercurio cuando el Mio de JAXA se desprendió del MPO de la ESA[2][3][5]. JAXA confirmó la separación a las 07:47 JST del 10 de diciembre (recepción de señal a las 23:37 GMT en el Centro de Espacio Profundo de Usuda a través de la antena de ganancia media de Mio), seguida de la adquisición de telemetría de MPO a las 00:36 GMT a través de la antena de espacio profundo New Norcia 1 de la ESA[2][4]. A las 09:00 GMT del 10 de diciembre, el Director General de la ESA, Josef Aschbacher, y el Presidente de JAXA, Hiroshi Yamakawa, confirmaron conjuntamente el éxito de la separación tras las verificaciones de salud nocturnas en el ESOC[2].
 
-BepiColombo inició su fase final de llegada a Mercurio en septiembre de 2026, cuando el Mercury Transfer Module (MTM) se separó con éxito de la nave compuesta el 2026-09-03, según informó la ESA el 2026-09-07.[6]
+## Primera imagen de cuerpo entero de Mercurio por SIMBIO-SYS
 
-Tras el desprendimiento del MTM, BepiColombo entró en órbita alrededor de Mercurio en noviembre de 2026, y la ESA y la JAXA publicaron actualizaciones de llegada antes de la ventana de separación de orbitadores de diciembre.[1][5] El 2026-12-04, la ESA anunció que la separación de los dos orbitadores científicos estaba prevista para los días 9 y 10 de diciembre de 2026.[2]
+El 10 de diciembre de 2026, la ESA publicó la primera imagen de Mercurio capturada por el conjunto principal de cámaras científicas de MPO, SIMBIO-SYS (Espectrómetros e Imágenes para el Observatorio Integrado MPO BepiColombo), un instrumento liderado por el INAF de Italia, construido por Leonardo S.p.A. y financiado por ASI y CNES[1]. Destacada nuevamente en los medios de astronomía el 17 de diciembre de 2026, la fotografía fue adquirida el 18 de octubre de 2026 a las 15:32 UTC (17:32 CEST) desde una distancia de 200,000 km, la única ventana previa a la llegada que permitió a SIMBIO-SYS encuadrar todo el planeta en una sola toma a 21 km por píxel[1][6]. La ESA señala que esta imagen previa a la llegada es distinta de la fase científica completa de la misión: se espera que MPO alcance su órbita científica de 480 x 1,500 km en marzo de 2027, y las operaciones científicas plenas comenzarán el 6 de abril de 2027[1][2].
 
-## Separación de Mio y MPO de BepiColombo en diciembre de 2026
+## Hitos posteriores a la separación no confirmados
 
-BepiColombo completó la separación de sus dos orbitadores científicos el 2026-12-10 a las 07:47 JST (2026-12-09 a las 17:47 EST), momento en que Mio de la JAXA se desacopló del MPO de la ESA en órbita alrededor de Mercurio.[3][4] La ESA también publicó material sobre la separación para documentar este hito el 2026-12-10.[7]
-
-Tras la separación, la JAXA confirmó la recepción de señales de radio procedentes de Mio mediante comunicación por semáforo a través de la antena de ganancia media (MGA) de Mio.[3] El director del proyecto Mio, Ogawa Hiroyuki, señaló que este hito llegó casi 26 años después de que Europa y Japón comenzaran a planificar la misión y ocho años después del lanzamiento.[3]
-
-## Próximos hitos y estado aún no verificado de BepiColombo
-
-Los dos orbitadores recién separados de BepiColombo, Mio y MPO, operan de forma independiente en la órbita de Mercurio a fecha de 2026-12-10.[3][4]
-
-A fecha de 2026-12-10, la entrada en las órbitas científicas finales, el inicio de las observaciones científicas completas y los primeros resultados científicos de ambos orbitadores aún no se han producido ni publicado.[1][3]
+A fecha del 18 de diciembre de 2026, la finalización de la secuencia de eyección del escudo térmico (MOSIF), la llegada final de ambos orbitadores a sus órbitas científicas operativas, el inicio de las observaciones científicas regulares (previsto para el 6 de abril de 2027) y los hallazgos científicos iniciales de los dos orbitadores permanecen sin confirmar[1][2][4].
 
 ## Preguntas frecuentes
 
-### ¿Cuáles son los dos orbitadores de BepiColombo y qué estudian?
+### ¿Cuándo se tomó y se publicó la primera foto de Mercurio de SIMBIO-SYS de BepiColombo?
 
-BepiColombo transporta el Mercury Planetary Orbiter (MPO) de la ESA para estudiar la superficie y el interior de Mercurio y el Mercury Magnetospheric Orbiter (Mio) de la JAXA para investigar su magnetosfera. [2][3]
+La fotografía de todo el planeta Mercurio fue capturada por la cámara científica SIMBIO-SYS de MPO el 18 de octubre de 2026 a las 15:32 UTC desde 200,000 km de distancia (21 km por píxel), publicada por la ESA el 10 de diciembre de 2026 y reasumida en la cobertura astronómica el 17 de diciembre de 2026. [1][6]
 
-### ¿Cuándo se separó Mio del MPO alrededor de Mercurio?
+### ¿Cuándo se separaron Mio y MPO en la órbita de Mercurio?
 
-La JAXA confirmó el 2026-12-10 que Mio se separó del MPO de la ESA el 2026-12-10 a las 07:47 JST (2026-12-09 a las 17:47 EST) en órbita alrededor de Mercurio. [3][4]
+Mio se separó de MPO entre el 9 y el 10 de diciembre de 2026 (07:47 JST), y tanto JAXA como la ESA confirmaron las señales de la nave espacial y el éxito de las revisiones de salud nocturnas el 10 de diciembre de 2026. [2][3][4]
 
-### ¿Cómo confirmó la JAXA el estado de Mio tras la separación?
+### ¿Significa la imagen de SIMBIO-SYS que ha comenzado la fase científica regular de BepiColombo?
 
-Tras la separación, la JAXA recibió ondas de radio de Mio mediante comunicación por semáforo a través de la antena de ganancia media (MGA) de Mio. [3]
+No. La foto del 18 de octubre de 2026 fue una captura única de todo el planeta antes de la llegada; se espera que MPO ingrese a su órbita científica de 480 x 1,500 km en marzo de 2027, y las operaciones científicas plenas comiencen el 6 de abril de 2027. [1][2]
 
-### ¿Cuándo se separó el Mercury Transfer Module (MTM) de BepiColombo?
+### ¿Cuáles son las funciones del MPO de la ESA y el Mio de JAXA?
 
-La ESA informó el 2026-09-07 de que el Mercury Transfer Module se separó con éxito el 2026-09-03, dando inicio a la secuencia de llegada a Mercurio de la misión. [6]
+El Orbitador Planetario a Mercurio (MPO) de la ESA transporta instrumentos como SIMBIO-SYS para estudiar la geología de la superficie, el vulcanismo, la tectónica y el interior de Mercurio, mientras que el Mio de JAXA investiga la magnetosfera de Mercurio. [1][4]
 
 ## Frases citables
 
-- BepiColombo es una misión conjunta de la ESA y la JAXA para explorar Mercurio que combina el Mercury Planetary Orbiter (MPO) de la ESA y el Mercury Magnetospheric Orbiter (Mio) de la JAXA. [3]
-- El Mercury Transfer Module (MTM) de BepiColombo se separó el 2026-09-03, iniciando la secuencia de llegada de la nave a Mercurio. [6]
-- El 2026-12-10 a las 07:47 JST (2026-12-09 17:47 EST), el orbitador Mio de la JAXA se separó del MPO de la ESA en órbita alrededor de Mercurio. [3][4]
-- Tras la separación del 2026-12-10, se recibieron señales de radio de Mio mediante comunicación por semáforo a través de su antena de ganancia media (MGA). [3]
-- A fecha de 2026-12-10, aún no se han informado las órbitas científicas finales, el inicio de las observaciones científicas completas ni los primeros resultados científicos. [1][3]
+- BepiColombo es una misión conjunta ESA-JAXA que transporta el Orbitador Planetario a Mercurio (MPO) de la ESA y el Orbitador Magnetosférico de Mercurio (Mio) de JAXA. [3][4][7]
+- Del 9 al 10 de diciembre de 2026 (07:47 JST), Mio se separó de MPO en la órbita de Mercurio, y la ESA y JAXA confirmaron conjuntamente el éxito el 10 de diciembre de 2026. [2][3][4][5]
+- El 10 de diciembre de 2026, la ESA publicó la primera fotografía de todo el planeta Mercurio tomada por la cámara científica SIMBIO-SYS de MPO el 18 de octubre de 2026 a las 15:32 UTC desde 200,000 km de distancia (21 km por píxel). [1][6]
+- La ESA espera que MPO alcance su órbita científica de 480 x 1,500 km en marzo de 2027 y que BepiColombo comience sus operaciones científicas plenas el 6 de abril de 2027; las observaciones científicas regulares y la separación de MOSIF siguen sin confirmarse al 18 de diciembre de 2026. [1][2]
 
 ## Cronología
 
-- 2026-09-03: El Mercury Transfer Module (MTM) se separa con éxito de BepiColombo antes de la llegada a Mercurio. [6]
-- 2026-11-27: El sitio web de la misión Mio de la JAXA informa de la llegada de BepiColombo a Mercurio. [5]
-- 2026-12-04: La ESA anuncia los planes para separar los orbitadores científicos de BepiColombo los días 9 y 10 de diciembre. [2]
-- 2026-12-10: Mio de la JAXA se separa del MPO de la ESA a las 07:47 JST en la órbita de Mercurio y transmite señales de radio mediante su antena de ganancia media. [3][4][7]
+- 2026-10-18: La cámara científica SIMBIO-SYS de MPO captura su primera imagen de todo el planeta Mercurio a las 15:32 UTC desde 200,000 km de distancia (21 km/píxel). [1][6]
+- 2026-12-10: JAXA y la ESA confirman la exitosa separación de los orbitadores Mio y MPO en la órbita de Mercurio (07:47 JST) y la ESA publica la primera imagen de SIMBIO-SYS de Mercurio. [1][2][3][4]
+- 2026-12-17: Los medios de astronomía destacan nuevamente la primera imagen de todo el planeta Mercurio de SIMBIO-SYS antes de la entrada en la órbita científica de BepiColombo en 2027. [6]
 
 ## Fuentes
 
-1. Latest updates: BepiColombo's arrival at Mercury. European Space Agency (ESA). publicado 2026-12-09. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury (consultado 2026-12-10; tier 1: government or public registry)
-2. BepiColombo orbiters to separate on 9-10 December. European Space Agency (ESA). publicado 2026-12-04. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december (consultado 2026-12-10; tier 1: government or public registry)
-3. The BepiColombo Mercury Magnetospheric Orbiter "Mio" successfully separates in orbit around Mercury. ISAS / JAXA. publicado 2026-12-10. https://www.isas.jaxa.jp/en/topics/004721.html (consultado 2026-12-10; tier 2: academic or news)
-4. BepiColombo Mercury Magnetospheric Orbiter Mio separation announcement (Japanese). ISAS / JAXA. publicado 2026-12-10. https://www.isas.jaxa.jp/topics/004720.html (consultado 2026-12-10; tier 2: academic or news)
-5. BepiColombo arrival at Mercury. Mio / ISAS / JAXA. publicado 2026-11-27. https://mio.isas.jaxa.jp/en/topics/news/000079.html (consultado 2026-12-10; tier 2: academic or news)
-6. BepiColombo begins Mercury arrival with MTM separation success. European Space Agency (ESA). publicado 2026-09-07. https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success (consultado 2026-12-10; tier 1: government or public registry)
-7. ESA BepiColombo orbiter separation video. European Space Agency (ESA) / YouTube. publicado 2026-12-10. https://www.youtube.com/watch?v=IHPz5mKYnHQ (consultado 2026-12-10; tier 3: official site)
+1. First image of Mercury by BepiColombo's science camera. European Space Agency (ESA). publicado 2026-12-10. https://www.esa.int/media/first-image-of-mercury-by-bepicolombo-s-science-camera (consultado 2026-12-18; tier 1: government or public registry)
+2. Latest updates: BepiColombo's arrival at Mercury. European Space Agency (ESA). publicado 2026-12-10. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury (consultado 2026-12-18; tier 1: government or public registry)
+3. Arrival: BepiColombo becomes first two-spacecraft mission at Mercury. European Space Agency (ESA). publicado 2026-12-10. https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury (consultado 2026-12-18; tier 1: government or public registry)
+4. The BepiColombo Mercury Magnetospheric Orbiter Mio successfully separates in orbit around Mercury. ISAS / JAXA. publicado 2026-12-10. https://www.isas.jaxa.jp/en/topics/004721.html (consultado 2026-12-18; tier 2: academic or news)
+5. BepiColombo - two spacecraft successfully separate at Mercury. German Aerospace Center (DLR). publicado 2026-12-09. https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury (consultado 2026-12-18; tier 2: academic or news)
+6. Bild des Tages - 17. Dezember 2026: Erster Blick auf Merkur. astronews.com. publicado 2026-12-17. https://www.astronews.com/bilddestages/2026/20261217.shtml (consultado 2026-12-18; tier 2: academic or news)
+7. BepiColombo Mission Overview. European Space Agency (ESA). publicado 2026-12-14. https://www.esa.int/missions/about-us/directorates/science/bepicolombo (consultado 2026-12-18; tier 1: government or public registry)
 
 ## Citar esta página
 
-Mimirwiki. "BepiColombo." Versión 2f1514b1, 2026-12-10. https://mimirwiki.com/es/wiki/bepicolombo
+Mimirwiki. "BepiColombo." Versión a04ece5a, 2026-12-18. https://mimirwiki.com/es/wiki/bepicolombo
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/bepicolombo](https://mimirwiki.com/es/wiki/bepicolombo)

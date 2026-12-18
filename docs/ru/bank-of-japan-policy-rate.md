@@ -1,13 +1,13 @@
 ---
-title: "Ключевая ставка Банка Японии"
-subtitle: "Целевой уровень краткосрочной процентной ставки денежно-кредитной политики, устанавливаемый на заседании по денежно-кредитной политике Банка Японии"
+title: "Protsentnaya stavka Banka Yaponii"
+subtitle: "Tselevoe znachenie stavki po bes zalogovym overnight koll-kreditam, ustanovlennoe Sovetom po monetarnoy politike Banka Yaponii"
 canonical_url: https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate
 language: ru
 page_class: concept
-revision_sha256: 301d36cf44ff70ee63435436498678281e706385615e48f2c6734937bd437746
-date_modified: 2026-12-02
+revision_sha256: 14ae9400edbc8e2269237980de1a7993af259aa67ad8e7af7c0aa7d04e2f10ba
+date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate.md
   txt: https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate.txt
@@ -29,102 +29,95 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate)
 
-# Ключевая ставка Банка Японии
+# Protsentnaya stavka Banka Yaponii
 
-> После завершения в марте 2024 года действовавшей более десяти лет программы масштабного смягчения денежно-кредитной политики Банк Японии постепенно повысил ключевую процентную ставку примерно до 1,25 процента по состоянию на 30 ноября 2026 года. В выступлении в Нагое 30 ноября 2026 года глава Банка Японии Кадзуо Уэда заявил, что финансовые условия остаются мягкими и регулятор продолжит повышать ключевую ставку и корректировать степень смягчения в соответствии с динамикой экономики и цен. Следующее плановое заседание MPM назначено на 17-18 декабря 2026 года, при этом официальные решения по политике отличаются от заявлений главы банка, рыночных ожиданий и графиков покупки JGB.
+> 18 dekabrya 2026 goda Sovet po monetarnoy politike BOJ progolosoval 7 protiv 2 za povyshenie tselevogo urovnya stavki po bes zalogovym overnight koll-kreditam na 25 bazisnyh punktov s primerno 1,25 protsenta do primerno 1,5 protsenta, chto vstuphaet v silu 21 dekabrya 2026 goda. Etot shag povysil stavku po komplementarnoy depozitnoy facility do 1,5 protsenta i bazovuyu kredytnuyu stavku do 1,75 protsenta, chto stalo tretchim povysheniyem stavki v 2026 godu (pervyy god s tremi povysheniyami s 1989 goda) i samym vysokim urovnem protsentnoy stavki s aprelya 1995 goda. BOJ signaliziroval o dalneyshih postepennyh korrirovkah v zavisimosti ot ekonomicheskih dannyh i dannyh po inflyatsii, v to vremya kak sroki i temp buduschih povysheniy ostayutsya nereshennymi.
 
-Ключевая ставка Банка Японии представляет собой целевой уровень краткосрочной процентной ставки, устанавливаемый Правлением по политике Банка Японии (BOJ) на заседаниях по денежно-кредитной политике (MPM) для достижения целевого показателя ценовой стабильности в Японии на уровне 2 процентов.
+Protsentnaya stavka Banka Yaponii eto orientir kratkosrochnoy protsentnoy stavki, ustanovlennyy Sovetom po monetarnoy politike Banka Yaponii (BOJ) dlya upravleniya bes zalogovymi overnight koll-kreditami na denezhnom rynke Yaponii v tselyakh ustoychivogo dostizheniya tselevogo urovnya stabilnosti tsen v 2 protsenta.
 
-**Также известно как:** ставка Банка Японии, ключевая ставка BOJ
+**Также известно как:** Stavka BOJ, Denezhno-kreditnaya stavka Banka Yaponii, 일본은행 정책금리
 
 ## Ключевые факты
 
-- **Орган принятия решений:** Заседание по денежно-кредитной политике Банка Японии (MPM) [2]
-- **Текущий уровень (на 30.11.2026):** Около 1,25 процента (на 2026-11-30) [1]
-- **Цель ценовой стабильности:** Инфляция ИПЦ 2 процента [1]
-- **Следующее плановое MPM:** 17-18 декабря 2026 года (Резюме мнений 28 дек.) [2]
-- **Отдельный инструмент:** Прямые покупки JGB (2,3 трлн иен/мес. окт.-дек. 2026) [3]
+- **Organ prinyatiya resheniy:** Zasedanie Banka Yaponii po monetarnoy politike (Sovet po politike) [1]
+- **Tselevaya stavka (18 dek. 2026):** Okolo 1,5% (povyshena s primerno 1,25%; deystvuyet s 21 dek. 2026) [1]
+- **Golosovanie v dekabre 2026:** Bolshinstvo 7 protiv 2 (Toychiro Asada i Ayano Sato progolosovali protiv) [1]
+- **Stavki facility (s 21 dekabrya):** Komplementarnyy depozit 1,5%; bazovyy kredit 1,75% [1]
+- **Istoricheskiy kontekst:** Samyy vysokiy uroven s aprelya 1995 goda; tret e povyshenie v 2026 godu (pervoe s 1989 goda) [4]
 
 ## Основные сведения
 
-- **Инструмент:** Ключевая процентная ставка Банка Японии [1]
-- **Центральный банк:** Банк Японии (BOJ) [1]
-- **Глава банка:** Кадзуо Уэда [1]
-- **Ключевая ставка (30 нояб. 2026):** Около 1,25% [1]
-- **Смена курса:** Выход из масштабного смягчения в марте 2024 года [1]
-- **Цель по инфляции:** Целевой ориентир ценовой стабильности 2% [1]
-- **График MPM на 2026 год:** 8 плановых заседаний (последнее: 17-18 дек. 2026) [2]
-- **Связанная статистика:** Валютные курсы BOJ (ежедневная статистика) [5]
+- **Instrument:** Tselevoe znachenie stavki po bes zalogovym overnight koll-kreditam [1]
+- **Tsentralnyy bank:** Bank Yaponii (BOJ) [1]
+- **Gubernator:** Kazuo Ueda [1]
+- **Tselevaya stavka (18 dek. 2026):** Okolo 1.5% (deystvuyet s 21 dek. 2026) [1]
+- **Predyduschaya tsel:** Okolo 1.25% (ustanovlena 18 sentyabrya 2026) [6]
+- **Tsel po inflyatsii:** Tselevoy uroven stabilnosti tsen 2% [1]
+- **Depozit / Kredit facility:** 1.5% / 1.75% (deystvuyet s 21 dek. 2026) [1]
 
-## Механизм и текущий уровень ключевой ставки Банка Японии
+## Politicheskaya baza i put normalizatsii s 2024 po 2026 god
 
-Ключевая ставка Банка Японии является основным краткосрочным операционным ориентиром, устанавливаемым на плановых заседаниях по денежно-кредитной политике (MPM) Банка Японии для направления финансовых условий к целевому уровню ценовой стабильности в 2 процента.[1][4] В марте 2024 года BOJ завершил действовавшую более десятилетия политику масштабного денежно-кредитного смягчения и перешел к постепенному повышению ключевой ставки.[1]
+Protsentnaya stavka Banka Yaponii yavlyaetsya kratkosrochnym operatsionnym orientirom tsentralnogo banka dlya upravleniya bes zalogovymi overnight koll-kreditami na zaplanirovannyh zasedaniyah po monetarnoy politike (MPM) s tselyu ustoychivogo dostizheniya tselevogo urovnya stabilnosti tsen v 2 protsenta.[1][7] Posle vyhoda iz desyatiletney masshtabnoy programmy denezhno-kreditnogo smyagcheniya v marte 2024 goda BOJ postepenno povyshal tsel v techenie 2025 i 2026 godov, vklyuchaya povysheniya do 0,75 protsenta v dekabre 2025 goda, 1,00 protsenta v iyune 2026 goda i 1,25 protsenta v sentyabre 2026 goda.[3][6] Posle vystupleniya gubernatora Kazuo Uedy 30 noyabrya 2026 goda v Nagoye, v kotorom on signaliziroval o prodolzhenii korrirovok v sootvetstvii s ekonomicheskim razvitiem i dinamikoy tsen, shag v dekabre 2026 goda stal tretchim povysheniyem BOJ v 2026 godu i sedmym pri gubernatore Uede, dostignuv samogo vysokogo urovnya s aprelya 1995 goda.[3][4]
 
-По состоянию на 30 ноября 2026 года глава банка Кадзуо Уэда заявил, что ключевая ставка BOJ составляет около 1,25 процента, тогда как реальные процентные ставки в краткосрочном сегменте остаются низкими, а общие финансовые условия сохраняют мягкий характер.[1]
+## Povyshenie 18 dekabrya 2026 goda do primerno 1,5 protsenta
 
-## Выступление главы Кадзуо Уэды в Нагое 30 ноября 2026 года
+Na zasedanii po monetarnoy politike, zavershivshemsya 18 dekabrya 2026 goda, Sovet po politike BOJ progolosoval 7 protiv 2 za to, chtoby podderzhivat stavku po bes zalogovym overnight koll-kreditam na urovne primerno 1,5 protsenta (s primerno 1,25 protsenta), chto vstuphaet v silu 21 dekabrya 2026 goda.[1][2] Tem zhe golosovaniyem 7 protiv 2 Bank povysil protsentnuyu stavku po komplementarnoy depozitnoy facility do 1,5 protsenta, a bazovuyu kredytnuyu stavku (i bazovuyu uchetnuyu stavku v sootvetstvii so statiey 15 Zakona o Banke Yaponii) do 1,75 protsenta, takzhe s 21 dekabrya 2026 goda.[1] Gubernator Kazuo Ueda i shest koleg (Ryozo Himino, Shinichi Uchida, Hajime Takata, Naoki Tamura, Junko Koeda i Kazuyuki Masu) progolosovali za, v to vremya kak Toychiro Asada i Ayano Sato progolosovali protiv, predpochest pauzu dlya otsenki zapozdalyh kumulyativnyh effektov predyduschih povysheniy stavok v usloviyah povyshennoy neopredelennosti.[1][5]
 
-30 ноября 2026 года глава Банка Японии Кадзуо Уэда выступил перед представителями деловых кругов в Нагое с речью об экономике и денежно-кредитной политике Японии.[1][6] Уэда отметил, что, несмотря на внешние риски, включая тарифную политику США и напряженность на Ближнем Востоке, базовая инфляция ИПЦ в Японии в целом соответствует целевому показателю ценовой стабильности в 2 процента, а спрос компаний на финансирование остается активным.[1]
+## Ekonomicheskoe obosnovanie i buduschie orientiry politiki
 
-Поясняя позицию регулятора, Уэда заявил, что BOJ продолжит повышать ключевую процентную ставку и корректировать степень денежно-кредитного смягчения в ответ на изменения экономической активности и цен.[1]
+V svoyom zayavlenii i obzore zasedaniya ot 18 dekabrya 2026 goda BOJ otmetil, chto ekonomika Yaponii umerenno vosstanovilas, nesmotrya na slabost, chasto svyazannuyu s sobytiyami na Blizhnem Vostoke, pri podderzhke mirovogo sprosa na eksport, svyazannyy s iskusstvennym intellektom, i gosudarstvennyh mer.[1][2] V otnoshenii tsen BOJ podcherknul vysokie godovye tempy rosta tsen proizvoditeley, svyazannye s sprosom na II, povyshennye tseny na syruyu neft i obestsenivanie ieny, a takzhe davlenie tsen mezhdu kompaniyami, bystro pererastayuschee v potrebitelskie tseny (bazovyy CPI bez svezhih produktov v poslednee vremya okolo 2,5 protsenta), i prodolzhayuschiysya perenos zarabotnoy platy.[1][2] Polagaya, chto bazovaya inflyatsiya CPI nahoditsya na urovne okolo 2 protsentov s riskami povysheniya i chto finansovye usloviya ostayutsya myagkimi dazhe posle povysheniya, BOJ zayavil, v chto prodolzhit povyshenie protsentnoy stavki v otvet na ekonomicheskoe razvitie, dinamiku tsen i finansovye usloviya.[1][2]
 
-## Разграничение ключевой ставки BOJ, покупок JGB и рыночных прогнозов
+## Neopredelennye sroki i temp v buduschem
 
-Банк Японии осуществляет прямые покупки государственных облигаций Японии (JGB) в качестве отдельной рыночной операции, не совпадающей с установлением краткосрочной ключевой ставки.[3][4] 30 ноября 2026 года Департамент финансовых рынков BOJ опубликовал обновленный квартальный график аукционов JGB на октябрь-декабрь 2026 года общим объемом 2 300 млрд иен (2,3 трлн иен) в месяц по срокам погашения; публикация графика на январь-март 2027 года запланирована на 25 декабря 2026 года.[3]
-
-Согласно официальному календарю BOJ на 2026 год, опубликованному 31 июля 2025 года, Правление по политике проводит восемь заседаний в год; последнее заседание MPM в 2026 году назначено на 17-18 декабря 2026 года, а публикация Резюме мнений намечена на 28 декабря 2026 года.[2] Высказывания главы банка, ожидания рынка относительно повышения ставки и колебания валютных курсов, отслеживаемые в ежедневной статистике BOJ, остаются отдельными от официальных решений MPM.[1][2][5]
-
-## Неподтвержденные итоги декабрьского заседания Банка Японии 2026 года
-
-Поскольку последнее заседание по денежно-кредитной политике в 2026 году состоится только 17-18 декабря 2026 года, по состоянию на 2 декабря 2026 года официального решения об изменении ставки принято не было.[2][4]
-
-Фактическое решение по ставке на декабрьском MPM, расклад голосов членов Правления, формулировки заявления и последующая реакция курса иены остаются неподтвержденными.[2][4][5]
+Po sostoyaniyu na 18 dekabrya 2026 goda Bank Yaponii ne prinimal resheniy o srokah ili razmere sleduyuschego korrirovaniya protsentnoy stavki, zayaviv, chto buduschie shagi budut zaviset ot analiza bazovogo prognoza i riskov, svyazannyh s Blizhnim Vostokom, sprosom na II i valyutnymi rynkami.[1][2][4]
 
 ## Частые вопросы
 
-### Какова ключевая ставка Банка Японии на начало декабря 2026 года?
+### Kakova protsentnaya stavka Banka Yaponii posle zasedaniya 18 dekabrya 2026 goda?
 
-В своем выступлении 30 ноября 2026 года глава BOJ Кадзуо Уэда сообщил, что ключевая процентная ставка составляет около 1,25 процента после постепенных повышений с марта 2024 года. [1]
+Sovet po politike BOJ povysil tselevoy orientir stavki po bes zalogovym overnight koll-kreditam s primerno 1,25 protsenta do primerno 1,5 protsenta, chto vstuphaet v silu 21 dekabrya 2026 goda. [1][2]
 
-### Когда состоится следующее заседание Банка Японии по денежно-кредитной политике?
+### Kak progolosovali chleny Soveta po politike BOJ 18 dekabrya 2026 goda?
 
-Согласно официальному графику BOJ на 2026 год, следующее заседание MPM пройдет 17 и 18 декабря 2026 года, а публикация Резюме мнений запланирована на 28 декабря 2026 года. [2]
+Sovet odobril povyshenie golosami 7 protiv 2. Toychiro Asada i Ayano Sato progolosovali protiv, utverzhdaya, chto tsentralnyy bank dolzhen ostavit politiku bez izmeneniy dlya otsenki zapozdalyh kumulyativnyh effektov predyduschih povysheniy. [1][5]
 
-### Чем выступления главы банка Уэды отличаются от официального решения по ключевой ставке?
+### Chto stalo so stavkami depozitnyh i kreditnyh facility BOJ?
 
-Выступления разъясняют экономическую оценку регулятора и общие подходы к политике, тогда как официальные изменения ключевой ставки принимаются исключительно Правлением на заседании по денежно-кредитной политике. [1][2][4]
+S 21 dekabrya 2026 goda stavka po komplementarnoy depozitnoy facility povyshaetsya do 1,5 protsenta, a bazovaya kredytnaya stavka do 1,75 protsenta. [1][6]
 
-### Являются ли покупки JGB Банком Японии тем же инструментом, что и ключевая ставка?
+### Pochemu Bank Yaponii povysil stavki v dekabre 2026 goda?
 
-Нет. Прямые покупки государственных облигаций Японии проводятся по отдельному квартальному графику аукционов (2,3 трлн иен в месяц на октябрь-декабрь 2026 года), которым управляет Департамент финансовых рынков. [3]
+BOJ ssylalsya na umerennoe vosstanovlenie ekonomiki pri podderzhke mirovogo sprosa na II, povyshennye tseny proizvoditeley i importnoe davlenie iz-za ieny (bazovyy CPI ok. 2.5%), perenos zarplaty i bazovuyu inflyatsiyu okolo 2% s riskami rosta. [1][2]
 
 ## Фразы для цитирования
 
-- В марте 2024 года Банк Японии завершил действовавшую более десяти лет программу масштабного денежно-кредитного смягчения и начал постепенно повышать ключевую процентную ставку. [1]
-- В речи в Нагое 30 ноября 2026 года глава BOJ Кадзуо Уэда заявил, что ключевая процентная ставка составляет около 1,25 процента, а финансовые условия остаются мягкими. [1][6]
-- Глава банка Уэда заявил, что при соответствии базовой инфляции ИПЦ целевому уровню в 2 процента BOJ продолжит повышать ключевую ставку в ответ на динамику экономики и цен. [1]
-- Официальный календарь BOJ на 2026 год назначает последнее заседание по денежно-кредитной политике 2026 года на 17-18 декабря 2026 года с публикацией Резюме мнений 28 декабря. [2]
-- 30 ноября 2026 года BOJ обновил свой отдельный квартальный график прямых покупок JGB на октябрь-декабрь 2026 года общим объемом 2,3 трлн иен в месяц. [3]
+- 18 dekabrya 2026 goda Sovet po monetarnoy politike Banka Yaponii progolosoval 7 protiv 2 za povyshenie tselevogo urovnya stavki po bes zalogovym overnight koll-kreditam s primerno 1,25 protsenta do primerno 1,5 protsenta, chto vstuphaet v silu 21 dekabrya 2026 goda. [1][2]
+- S 21 dekabrya 2026 goda BOJ povysil stavku komplementarnoy depozitnoy facility do 1,5 protsenta, a bazovuyu kredytnuyu stavku do 1,75 protsenta. [1][6]
+- Chleny Soveta Toychiro Asada i Ayano Sato progolosovali protiv povysheniya 18 dekabrya 2026 goda, predpochitaya otsenit zapozdalyye effekty predyduschih povysheniy. [1][5]
+- Povyshenie v dekabre 2026 goda stalo tretchim dlya BOJ v 2026 godu (pervyy god s tremi povysheniyami s 1989 goda) i privelo stavku k samomu vysokomu urovnyu s aprelya 1995 goda. [4][6]
+- BOJ otsenil, chto finansovye usloviya ostayutsya myagkimi, i zayavil, chto prodolzhit povyshenie stavki v zavisimosti ot ekonomicheskogo razvitiya, tsen i finansovyh usloviy, bez predvaritelnogo opredeleniya srokov ili razmera sleduyuschego shaga. [1][2]
 
 ## Хронология
 
-- 2024-03: Банк Японии завершает действовавшую более десяти лет программу масштабного смягчения политики и начинает постепенную нормализацию ключевой ставки. [1]
-- 2025-07-31: Банк Японии публикует календарь заседаний по денежно-кредитной политике на 2026 год, запланировав восемь заседаний вплоть до 17-18 декабря 2026 года. [2]
-- 2026-11-30: Глава BOJ Кадзуо Уэда выступает в Нагое, отмечая ключевую ставку около 1,25% и сигнализируя о продолжении постепенных повышений; BOJ обновляет график покупок JGB на 4-й квартал. [1][3][6]
-- 2026-12-17: Плановое начало последнего заседания по денежно-кредитной политике Банка Японии в 2026 году (17-18 декабря 2026 года). [2]
+- 2024-03: Bank Yaponii zavershaet desyatiletnuyu programmu denezhno-kreditnogo smyagcheniya i nachinaet postepennuyu normalizatsiyu protsentnoy stavki. [3]
+- 2026-06-16: Bank Yaponii povyshaet tselevoy orientir protsentnoy stavki do primerno 1,00 protsenta. [4][6]
+- 2026-09-18: Bank Yaponii povyshaet tselevoy orientir protsentnoy stavki do primerno 1,25 protsenta. [4][6]
+- 2026-11-30: Gubernator Kazuo Ueda vystupayet v Nagoye, otmechaya myagkie finansovye usloviya i prodolzhenie korrirovki stavok. [3]
+- 2026-12-18: Sovet po politike BOJ golosuet 7 protiv 2 za povyshenie stavki do primerno 1,5% (depozit 1,5%, bazovyy kredit 1,75%), deystvuyet s 21 dekabrya 2026 goda. [1][2][4]
 
 ## Источники
 
-1. Экономика и денежно-кредитная политика Японии - Выступление на встрече с деловыми лидерами в Нагое (Кадзуо Уэда). Банк Японии. опубликовано 2026-11-30. https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf (проверено 2026-12-02; tier 3: official site)
-2. Запланированные даты заседаний по денежно-кредитной политике в 2026 году. Банк Японии. опубликовано 2025-07-31. https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf (проверено 2026-12-02; tier 3: official site)
-3. Квартальный график прямых покупок государственных облигаций Японии (октябрь-декабрь 2026 г., обновления). Банк Японии. опубликовано 2026-11-30. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf (проверено 2026-12-02; tier 3: official site)
-4. Пресс-релизы по денежно-кредитной политике. Банк Японии. https://www.boj.or.jp/en/mopo/mpmdeci/index.htm (проверено 2026-12-02; tier 3: official site)
-5. Валютные курсы (ежедневная статистика). Банк Японии. https://www.boj.or.jp/en/statistics/market/forex/fxdaily/index.htm (проверено 2026-12-02; tier 3: official site)
-6. Выступления руководителей Банка Японии (2026). Банк Японии. https://www.boj.or.jp/en/about/press/koen_2026/index.htm (проверено 2026-12-02; tier 3: official site)
+1. Izmenenie rekomendatsiy po operatsiyam na denezhnom rynke (18 dekabrya 2026 goda). Bank Yaponii. опубликовано 2026-12-18. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf (проверено 2026-12-18; tier 3: official site)
+2. Izmenenie rekomendatsiy po operatsiyam na denezhnom rynke (Svodyashchaya diagramma zasedaniya po monetarnoy politike v dekabre 2026 goda). Bank Yaponii. опубликовано 2026-12-18. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf (проверено 2026-12-18; tier 3: official site)
+3. Ekonomika Yaponii i monetarnaya politika - Vystuplenie na vstreche s delovymi liderami v Nagoye. Bank Yaponii. опубликовано 2026-11-30. https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf (проверено 2026-12-18; tier 3: official site)
+4. BOJ reshil povysit stavki do 1,5% v hode tretyego povysheniya v etom godu. Nippon.com (Dzhiji Press). опубликовано 2026-12-18. https://www.nippon.com/en/articles/-/59208 (проверено 2026-12-18; tier 2: academic or news)
+5. Bank Yaponii povyshaet stavki pri mnenii protiv dvuh chlenov, naznachennyh Takaiti. The Japan Times. опубликовано 2026-12-18. https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/ (проверено 2026-12-18; tier 2: academic or news)
+6. Bank Yaponii podnyal stavki do 31-letnego maksimuma v 1,5% na fone usileniya inflyatsii. Stock Analysis. опубликовано 2026-12-18. https://stockanalysis.com/news/boj-raises-rates-december-2026/ (проверено 2026-12-18; tier 2: academic or news)
+7. Relizy po monetarnoy politike. Bank von Japan. https://www.boj.or.jp/en/mopo/mpmdeci/index.htm (проверено 2026-12-18; tier 3: official site)
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Ключевая ставка Банка Японии." Версия 301d36cf, 2026-12-02. https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Protsentnaya stavka Banka Yaponii." Версия 14ae9400, 2026-12-18. https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate)
