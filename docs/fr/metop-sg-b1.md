@@ -1,11 +1,11 @@
 ---
 title: "Metop-SG B1"
-subtitle: "Deuxième satellite météorologique européen en orbite polaire du programme de deuxième génération du système polaire d’EUMETSAT"
+subtitle: "Satellite européen d'observation météorologique à orbite polaire, dont le lancement par Ariane 6 (vol VA272) prévu en décembre 2026 a été reporté"
 canonical_url: https://mimirwiki.com/fr/wiki/metop-sg-b1
 language: fr
 page_class: entity
-revision_sha256: e89cccecb297d16740a70002650b7f3eb5e5e171387c1f3bd0b5be0d49cbe4c4
-date_modified: 2026-12-03
+revision_sha256: 66a70dda50700496ba0c0bb4399c4dfe54c0b5b2545517216dfc7bd799ef026b
+date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
 alternates:
@@ -31,99 +31,90 @@ translations:
 
 # Metop-SG B1
 
-> Metop-SG B1 est un satellite météorologique européen en orbite polaire, construit par Airbus Defence and Space pour l’ESA et destiné à être exploité par EUMETSAT dans le cadre du programme EPS-SG. Ses cinq instruments complètent ceux de Metop-SG A1 pour observer les vents, les précipitations, l’humidité des sols, les nuages de glace et la banquise. Arianespace a prévu son lancement depuis Kourou le 17 décembre 2026 par Ariane 62 (mission VA272).
+> Embarquant cinq instruments météorologiques complémentaires de ceux de Metop-SG A1 (lancé le 13 août 2025) pour mesurer les vents, les précipitations, les nuages, l'humidité des sols et la glace de mer depuis une orbite héliosynchrone d'environ 800 km, Metop-SG B1 a été encapsulé dans la coiffe de son Ariane 6 le 15 décembre 2026. Dans la nuit du 17 au 18 décembre 2026, Arianespace a interrompu le compte à rebours du vol VA272 d'Ariane 62 à la dernière minute, en raison d'une anomalie du complexe de lancement au sol. L'ESA et le CNES ont indiqué qu'aucune nouvelle date de lancement n'a encore été annoncée.
 
-Metop-SG B1 (également écrit Metop-SGB1 ou MetOp-SG-B1) est un satellite européen de météorologie et d’observation de la Terre en orbite polaire. Il a été construit par Airbus Defence and Space sous contrat avec l’Agence spatiale européenne (ESA) pour être exploité par EUMETSAT. Il s’agit du deuxième satellite du programme de deuxième génération du système polaire d’EUMETSAT (EPS-SG) et du premier de la série B. Il emporte cinq instruments qui complètent ceux de Metop-SG A1, lancé le 13 août 2025, pour mesurer les vents, les précipitations, l’humidité des sols et l’étendue de la banquise, ainsi que pour observer les nuages de glace. Le 25 novembre 2026, Arianespace et ArianeGroup ont annoncé que le lancement de Metop-SG B1 par une fusée Ariane 62 (mission VA272) était prévu le 17 décembre 2026 depuis le Centre spatial guyanais, en Guyane française.
+Metop-SG B1 (aussi écrit MetOp-SG-B1 ou Metop-SGB1) est le premier satellite météorologique à orbite polaire de la série B du système polaire de deuxième génération d'EUMETSAT (EPS-SG), construit par Airbus Defence and Space dans le cadre d'un contrat de l'ESA, pour être exploité par EUMETSAT.
 
-**Aussi connu sous le nom de:** Metop-SGB1, MetOp-SG-B1, EPS-SG B1
+**Aussi connu sous le nom de:** Metop-SGB1, MetOp-SG-B1, EPS-SG B1, 메톱 2세대 B1
 
 ## Faits clés
 
-- **Programme:** EPS-SG (ESA / EUMETSAT) [1]
-- **Constructeur:** Airbus Defence and Space [1]
-- **Lancement prévu:** 17 décembre 2026 à 21 h 36 à Kourou (18 décembre à 00 h 36 UTC) (au 2026-12-03) [1]
-- **Lanceur et orbite:** Ariane 62 (VA272), orbite héliosynchrone à environ 800 km (au 2026-12-03) [1]
+- **Programme et exploitant:** EPS-SG (développé par l'ESA, exploité par EUMETSAT) [1]
+- **Maître d'œuvre:** Airbus Defence and Space (5 instruments complémentaires) [4]
+- **Lanceur et orbite:** Ariane 62 (vol VA272) vers une orbite polaire héliosynchrone d'environ 800 km [2]
+- **Statut du 17 au 18 décembre 2026:** Lancement reporté à la dernière minute du compte à rebours, en raison d'une anomalie au sol du complexe de lancement [2]
+- **Nouvelle date de lancement:** Non confirmée (à annoncer par l'ESA, le CNES et Arianespace) [1]
 
 ## Informations de base
 
-- **Nom complet:** Metop de deuxième génération B1 [4]
-- **Programme:** Système polaire d’EUMETSAT de deuxième génération [1]
-- **Responsable du développement:** Agence spatiale européenne (ESA) [1]
-- **Exploitant:** EUMETSAT [1]
-- **Maître d’œuvre:** Airbus Defence and Space [1]
-- **Charge utile:** 5 instruments météorologiques [1]
-- **Orbite cible:** Orbite polaire héliosynchrone (environ 800 km) [1]
-- **Lancement prévu:** 17 décembre 2026 (Ariane 62, vol VA272) (au 2026-12-03) [1]
+- **Nom complet:** MetOp Second Generation B1 (MetOp de deuxième génération B1) [1]
+- **Programme:** Système polaire EUMETSAT de deuxième génération (EPS-SG) [4]
+- **Développeur et exploitant:** Agence spatiale européenne (ESA) / EUMETSAT [1]
+- **Constructeur:** Airbus Defence and Space [4]
+- **Mission de lancement:** Ariane 62, vol VA272 (Centre spatial guyanais, Kourou) [2]
+- **Orbite cible:** Polaire héliosynchrone (environ 800 km) [2]
+- **Statut (18 décembre 2026):** Lancement reporté après une anomalie du complexe de lancement au sol [1]
 
-## Rôle de Metop-SG B1 dans le système polaire d’EUMETSAT
+## Rôle dans le système polaire EUMETSAT de deuxième génération
 
-Metop-SG B1 fait partie de la deuxième génération du système polaire d’EUMETSAT (EPS-SG), qui poursuit les observations météorologiques européennes en orbite polaire inaugurées par les satellites Metop de première génération. Metop-A a été lancé en 2006 et retiré du service en 2021, Metop-B a été lancé en 2012 et Metop-C en 2018.[1][3] Selon EUMETSAT, l’altitude des satellites Metop en orbite polaire est environ 42 fois plus faible que celle des satellites géostationnaires Meteosat. Les satellites Metop fournissent des observations mondiales à haute résolution de l’atmosphère, des océans et des surfaces continentales, y compris dans les régions polaires et aux hautes latitudes. Ces observations sont nécessaires aux prévisions météorologiques à court et à moyen terme, jusqu’à dix jours d’échéance.[3]
+Metop-SG B1 est le deuxième satellite du système polaire EUMETSAT de deuxième génération (EPS-SG) et le premier engin de la paire de la série B, conçue pour fonctionner en tandem (décalée de 90 degrés) avec son jumeau de la série A, Metop-SG A1, lancé en août 2025.[1][4][6] Développé par l'Agence spatiale européenne (ESA), avec Airbus Defence and Space comme maître d'œuvre principal et une exploitation assurée par EUMETSAT, le système EPS-SG se compose de trois paires successives de satellites de types A et B, qui assurent plus de deux décennies de continuité des observations météorologiques et climatiques depuis l'orbite polaire.[1][4] Embarquant cinq instruments complémentaires, Metop-SG B1 est conçu pour mesurer les vents, les précipitations, les nuages de glace, l'humidité des sols, la glace de mer, les aérosols ainsi que des paramètres atmosphériques et océaniques, pour les prévisions météorologiques jusqu'à dix jours et le suivi du climat.[1][4][6]
 
-Construit par Airbus Defence and Space sous contrat avec l’ESA et exploité par EUMETSAT, Metop-SG B1 emporte cinq instruments conçus pour compléter ceux de Metop-SG A1, lancé par Ariane 6 le 13 août 2025.[1][3] Associés par paires, les satellites des séries A et B fournissent des observations des vents, des précipitations, de l’humidité des sols, des nuages de glace et de l’étendue de la banquise. Ces observations servent aux prévisions météorologiques, notamment à la prévision des phénomènes extrêmes, ainsi qu’au suivi du climat et à des applications en hydrologie, en océanographie et dans le domaine de la qualité de l’air.[1]
+## Préparatifs du vol VA272 d'Ariane 62
 
-## Campagne de lancement à Kourou et intégration pour le vol VA272
+Le 25 novembre 2026, Arianespace a programmé le décollage de Metop-SG B1 à bord d'une fusée Ariane 62 à deux propulseurs d'appoint (vol VA272), depuis le Centre spatial guyanais de Kourou, en Guyane française. La mission doit placer le satellite sur une orbite polaire héliosynchrone d'environ 800 km, après un vol d'une heure et cinq minutes.[2][4] Le 15 décembre 2026, l'ESA a confirmé que Metop-SG B1 avait été encapsulé dans la coiffe de sa fusée Ariane 6, avant la tentative de lancement prévue dans la nuit du 17 décembre en Guyane française (18 décembre en temps universel et en heure d'Europe centrale).[1][3] Le vol VA272 est le 11e vol du lanceur européen Ariane 6.[2][4]
 
-Le 4 novembre 2026, l’ESA a indiqué que Metop-SG B1 avait entamé sa campagne de lancement au Centre spatial guyanais, en Guyane française. Après une période d’entreposage à la suite de son arrivée, le satellite a été transféré en salle blanche pour être sorti de son conteneur de transport, remis sous tension et soumis aux dernières vérifications avant le lancement.[4] Le Centre national d’études spatiales (CNES) et le Centre spatial guyanais ont également publié la documentation de la campagne ainsi que les horaires de retransmission publique du vol VA272 au départ de Kourou.[5][6]
+## Report du lancement du 17 au 18 décembre 2026
 
-Le vol VA272 mobilise un lanceur Ariane 6 dédié dans sa configuration Ariane 62, équipée de deux propulseurs d’appoint. Le lanceur a été développé sous la maîtrise d’œuvre d’ArianeGroup dans le cadre d’un programme de l’ESA auquel participent plus de 600 entreprises réparties dans 13 pays européens.[1][2]
+Le 18 décembre 2026, l'ESA et l'agence spatiale française, le CNES, ont annoncé le report du lancement de Metop-SG B1 par Ariane 6.[1][2] Selon le CNES, l'heure de décollage avait été ajustée de 21 h 36 à 21 h 37, heure locale de Kourou, le 17 décembre (1 h 37 HEC le 18 décembre). Une anomalie détectée sur le complexe de lancement (« ensemble de lancement ») pendant la séquence synchronisée de la dernière minute du compte à rebours a contraint les équipes d'Arianespace à annuler le lancement.[2][5] L'ESA et le CNES ont confirmé qu'une nouvelle date de lancement serait annoncée ultérieurement, après l'enquête sur le dysfonctionnement du système au sol.[1][2]
 
-## Déroulement prévu du lancement par Ariane 62 le 17 décembre 2026
+## Date de reprogrammation et mise en service en orbite non confirmées
 
-Le 25 novembre 2026, Arianespace et ArianeGroup ont annoncé que le décollage du vol VA272, qui emportera Metop-SG B1, était prévu le 17 décembre 2026 à 21 h 36, heure locale à Kourou (le 18 décembre 2026 à 00 h 36 UTC et à 01 h 36 à Paris et à Berlin).[1][2][6] La mission doit durer environ une heure et cinq minutes entre le décollage et la séparation du satellite, avec une mise en orbite polaire héliosynchrone (SSO) de Metop-SG B1 à environ 800 km d’altitude.[1][2]
-
-Selon Arianespace, VA272 doit être le 11e vol d’Ariane 6, le 7e dans la configuration Ariane 62 et la 4e mission d’Ariane 6 vers une orbite héliosynchrone. Il doit aussi s’agir du 364e lancement effectué par Arianespace et de son 6e en 2026.[1]
-
-## Calendrier de lancement et mise en service opérationnelle
-
-La date de lancement prévue correspond au calendrier annoncé. Le décollage effectif, l’insertion orbitale, l’étalonnage des instruments et la fourniture régulière de données météorologiques opérationnelles constituent des étapes distinctes.[1][3] À titre de comparaison, EUMETSAT indique dans sa présentation de la série Metop que Metop-SG A1 a été lancé le 13 août 2025 et a connu une phase de mise en service avant de devenir pleinement opérationnel.[3]
-
-Au 3 décembre 2026, Metop-SG B1 n’a pas encore été lancé. L’heure effective du décollage, le résultat de l’insertion orbitale, les performances de l’étalonnage des instruments et la première diffusion de données opérationnelles restent à confirmer après le vol VA272.[1][4]
+Au 18 décembre 2026, aucune nouvelle date ni aucune nouvelle heure de lancement du vol VA272 n'ont encore été officiellement annoncées.[1][2] Les conclusions techniques sur la cause de l'anomalie du complexe de lancement, le résultat effectif de l'insertion en orbite, l'étalonnage des instruments après le lancement et le début de la diffusion opérationnelle des données météorologiques restent non confirmés.[1][2][6]
 
 ## Questions fréquentes
 
-### Quand le lancement de Metop-SG B1 est-il prévu et quel lanceur sera utilisé ?
+### Pourquoi le lancement de Metop-SG B1 prévu du 17 au 18 décembre 2026 a-t-il été reporté ?
 
-Le 25 novembre 2026, Arianespace et ArianeGroup ont annoncé que Metop-SG B1 devait être lancé par une fusée Ariane 62 (mission VA272) depuis Kourou, en Guyane française, le 17 décembre 2026 à 21 h 36, heure locale (le 18 décembre à 00 h 36 UTC). [1][2]
+Le CNES a indiqué qu'Arianespace a interrompu le vol VA272 d'Ariane 6 à la dernière minute du compte à rebours synchronisé, après la détection d'une anomalie sur le complexe de lancement au sol. [1][2][5]
 
-### Quelles données météorologiques et climatiques Metop-SG B1 fournira-t-il ?
+### Une nouvelle date de lancement de Metop-SG B1 a-t-elle été fixée ?
 
-Metop-SG B1 emporte cinq instruments qui complètent ceux de Metop-SG A1 pour fournir des observations de haute précision des vents, des précipitations, de l’humidité des sols, des nuages de glace et de l’étendue de la banquise. Ces observations serviront aux prévisions météorologiques et au suivi du climat. [1]
+Non. Au 18 décembre 2026, l'ESA et le CNES ont seulement indiqué qu'une nouvelle date de lancement serait annoncée prochainement. [1][2]
 
-### Pourquoi l’Europe exploite-t-elle des satellites Metop en orbite polaire en complément des satellites géostationnaires Meteosat ?
+### Que mesure Metop-SG B1 en orbite ?
 
-EUMETSAT explique que les satellites Metop en orbite polaire évoluent beaucoup plus près de la Terre, à environ 800 à 817 km d’altitude, et couvrent les régions polaires et les hautes latitudes hors du champ d’observation des satellites géostationnaires. Ils fournissent à l’échelle mondiale des mesures détaillées de l’atmosphère, des surfaces continentales et des océans pour des prévisions allant jusqu’à dix jours. [1][3]
+En fonctionnant en tandem avec Metop-SG A1, depuis une orbite polaire d'environ 800 km, Metop-SG B1 embarque cinq instruments qui observent les vents, les précipitations, les nuages, l'humidité des sols, la glace de mer et d'autres variables atmosphériques et océaniques, pour la prévision météorologique et la recherche climatique. [1][4][6]
 
-### Metop-SG B1 est-il déjà en orbite et fournit-il des données météorologiques opérationnelles ?
+### Quelle fusée et quel site de lancement sont utilisés pour Metop-SG B1 ?
 
-Non. Au 3 décembre 2026, les préparatifs de lancement se poursuivent en Guyane française en vue du décollage prévu le 17 décembre 2026. La fourniture de données opérationnelles commencera à l’issue de la phase de mise en service qui suivra le lancement. [1][4]
+Metop-SG B1 doit être lancé à bord d'une fusée Ariane 62 à deux propulseurs d'appoint (vol VA272, 11e vol d'Ariane 6), depuis le Centre spatial guyanais de Kourou, en Guyane française. [2][4]
 
 ## Phrases citables
 
-- Metop-SG B1 a été construit par Airbus Defence and Space sous contrat avec l’ESA et sera exploité par EUMETSAT. Il est le deuxième satellite du programme EPS-SG de météorologie en orbite polaire. [1]
-- Metop-SG B1 emporte cinq instruments qui complètent ceux de Metop-SG A1 pour observer les vents, les précipitations, l’humidité des sols, les nuages de glace et l’étendue de la banquise. [1]
-- Le 4 novembre 2026, l’ESA a indiqué que Metop-SG B1 avait été transféré en salle blanche au Centre spatial guyanais, en Guyane française, dans le cadre de sa campagne de lancement. [4]
-- Le 25 novembre 2026, Arianespace a annoncé que le lancement de Metop-SG B1 par Ariane 62 (vol VA272) était prévu le 17 décembre 2026 à 21 h 36, heure de Kourou (le 18 décembre à 00 h 36 UTC). [1][2]
-- Le vol VA272 doit durer environ une heure et cinq minutes entre le décollage et la séparation du satellite sur une orbite polaire héliosynchrone à environ 800 km d’altitude. [1][2]
-- Le vol VA272 doit être le 11e vol d’Ariane 6 et sa 4e mission vers une orbite héliosynchrone. [1]
+- Metop-SG B1 est le premier satellite météorologique à orbite polaire de la série B du programme EPS-SG de l'ESA et d'EUMETSAT, construit par Airbus Defence and Space pour compléter Metop-SG A1 (lancé en août 2025). [1][4][6]
+- Metop-SG B1 a été encapsulé dans la coiffe de son Ariane 6 le 15 décembre 2026, avant le vol VA272 d'Ariane 62 depuis Kourou vers une orbite héliosynchrone d'environ 800 km. [2][3][4]
+- Du 17 au 18 décembre 2026, Arianespace a reporté le vol VA272 à la dernière minute du compte à rebours synchronisé, après la détection d'une anomalie sur le complexe de lancement au sol. [1][2][5]
+- Au 18 décembre 2026, la date de lancement reprogrammée, la cause de l'anomalie au sol, l'insertion en orbite et le calendrier de mise en service opérationnelle restent non confirmés. [1][2]
 
 ## Chronologie
 
-- 2025-08-13: Metop-SG A1, premier satellite météorologique en orbite polaire du programme EPS-SG, est lancé par une fusée Ariane 6. [1][3]
-- 2026-11-04: L’ESA annonce que Metop-SG B1 a été transféré en salle blanche au Centre spatial guyanais, en Guyane française, pour entamer sa campagne de lancement. [4]
-- 2026-11-25: Arianespace et ArianeGroup annoncent que le lancement de Metop-SG B1 par Ariane 62 (vol VA272) est prévu le 17 décembre 2026. [1][2]
+- 2025-08-13: Le satellite frère Metop-SG A1 est lancé par Ariane 6, premier engin du programme EPS-SG. [1][4]
+- 2026-11-25: Arianespace annonce le calendrier de lancement de Metop-SG B1 par Ariane 62 (vol VA272) pour le 17 décembre 2026. [4]
+- 2026-12-15: L'ESA annonce que Metop-SG B1 a été encapsulé dans la coiffe de la fusée Ariane 6. [3]
+- 2026-12-18: L'ESA et le CNES confirment que le vol VA272 d'Ariane 6 a été reporté à la dernière minute du compte à rebours, en raison d'une anomalie du complexe de lancement au sol ; une nouvelle date est en attente. [1][2][5]
 
 ## Sources
 
-1. Arianespace to launch Europe's Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026. Arianespace. publié 2026-11-25. https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/ (consulté 2026-12-03; tier 3: official site)
-2. Ariane 6: Launch on 17 December 2026 carrying the Metop-SGB1 weather satellite. ArianeGroup. publié 2026-11-25. https://www.ariane.group/en/news/ariane-6-nachster-start-am-17-dezember-2026-mit-dem-wettersatelliten-metop-sgb1/ (consulté 2026-12-03; tier 3: official site)
-3. Metop series. EUMETSAT. publié 2020-04-15. https://www.eumetsat.int/our-satellites/metop-series (consulté 2026-12-03; tier 1: government or public registry)
-4. MetOp-SG-B1 starts its launch campaign. European Space Agency (ESA). publié 2026-11-04. https://www.esa.int/media/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-sg-b1-starts-its-launch-campaign (consulté 2026-12-03; tier 1: government or public registry)
-5. Campagne VA272 - Centre Spatial Guyanais. CNES / Centre Spatial Guyanais. https://visite.centrespatialguyanais.cnes.fr/fr/campagne-va272 (consulté 2026-12-03; tier 3: official site)
-6. VA272 : suivez le lancement d'Ariane 6 avec le satellite europeen Metop-SGB1. CNES. https://cnes.fr/en/node/2993 (consulté 2026-12-03; tier 3: official site)
+1. Watch live: MetOp-SG-B1 launch on Ariane 6 (postponement notice). European Space Agency (ESA). publié 2026-12-18. https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6 (consulté 2026-12-18; tier 1: government or public registry)
+2. VA272: Postponement of Ariane 6 launch with European satellite Metop-SGB1. CNES. publié 2026-12-18. https://cnes.fr/en/node/2993 (consulté 2026-12-18; tier 2: academic or news)
+3. MetOp Second Generation-B1 sealed in rocket fairing. European Space Agency (ESA). publié 2026-12-15. https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing (consulté 2026-12-18; tier 1: government or public registry)
+4. Arianespace to launch Europe's Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026. Arianespace. publié 2026-11-25. https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/ (consulté 2026-12-18; tier 3: official site)
+5. Ariane 6 postpones launch of MetOp-SG-B1 meteorological satellite after ground incident. TecnologiaToday. publié 2026-12-18. https://tecnologiatoday.com/ciencia-y-espacio/ariane-6-aplaza-lanzamiento-satelite-meteorologico-metop-sg-b1-7067/ (consulté 2026-12-18; tier 2: academic or news)
+6. Metop Series Overview. EUMETSAT. https://www.eumetsat.int/our-satellites/metop-series (consulté 2026-12-18; tier 1: government or public registry)
 
 ## Citer cette page
 
-Mimirwiki. "Metop-SG B1." Version e89cccec, 2026-12-03. https://mimirwiki.com/fr/wiki/metop-sg-b1
+Mimirwiki. "Metop-SG B1." Version 66a70dda, 2026-12-18. https://mimirwiki.com/fr/wiki/metop-sg-b1
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/metop-sg-b1](https://mimirwiki.com/fr/wiki/metop-sg-b1)

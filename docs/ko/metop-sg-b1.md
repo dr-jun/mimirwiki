@@ -1,11 +1,11 @@
 ---
-title: "메톱 2세대 B1"
-subtitle: "유럽 극궤도 기상위성 2세대(EPS-SG) 프로그램의 B계열 첫 기상·지구관측 위성"
+title: "메톱 2세대 B1 (MetOp-SG-B1)"
+subtitle: "2026년 12월 아리안 6(VA272) 발사가 지상 계통 이상으로 연기된 유럽의 극궤도 기상 위성"
 canonical_url: https://mimirwiki.com/ko/wiki/metop-sg-b1
 language: ko
 page_class: entity
-revision_sha256: 7c2b68574ed2bbc5b1c89c87b2436cd023ebac60412551145384c157b22a6e74
-date_modified: 2026-12-03
+revision_sha256: 2450fd38e27e042916916d22a35a2e1ca5b17e3b4fb79fddea9f708f07c63867
+date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
 alternates:
@@ -29,101 +29,92 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/metop-sg-b1](https://mimirwiki.com/ko/wiki/metop-sg-b1)
 
-# 메톱 2세대 B1
+# 메톱 2세대 B1 (MetOp-SG-B1)
 
-> 메톱 2세대 B1(Metop-SG B1)은 ESA와 EUMETSAT의 극궤도 기상위성 2세대(EPS-SG) 프로그램에 속한 유럽 기상위성으로 에어버스 디펜스 앤 스페이스가 제작했다. 바람·강수·토양 수분·빙운·해빙을 관측하는 5종 장비를 탑재해 메톱 2세대 A1을 보완하며, 2026년 12월 17일 쿠루에서 아리안 62(VA272)로 발사될 예정이다.
+> 2025년 8월 13일 발사된 A 계열 메톱-SG A1과 짝을 이뤄 고도 약 800 km 태양동기 극궤도에서 바람·강수·구름·토양수분·해빙 등을 관측할 5개 장비를 탑재했으며, 2026년 12월 15일 아리안 6 페어링 봉입을 마쳤다. 그러나 12월 17~18일 밤 예정된 아리안 62 VA272 발사는 최종 카운트다운 마지막 1분 구간에서 발사장 지상 복합시설 이상이 감지되어 연기되었으며, 새 발사 날짜는 아직 공식 확정되지 않았다.
 
-메톱 2세대 B1(Metop-SG B1, Metop-SGB1)은 유럽우주국(ESA)과의 계약 아래 에어버스 디펜스 앤 스페이스(Airbus Defence and Space)가 제작하고 유럽기상위성기구(EUMETSAT)가 운영하는 유럽의 극궤도 기상·지구관측 위성이다. 유럽 극궤도 기상위성 2세대(EPS-SG) 프로그램의 두 번째 위성이자 B계열 첫 위성으로, 2025년 8월 13일 발사된 메톱 2세대 A1(Metop-SG A1)을 보완하는 5종 관측 장비를 탑재해 바람·강수·토양 수분·빙운·해빙 면적을 관측한다. 2026년 11월 25일 아리안스페이스(Arianespace)와 아리안그룹(ArianeGroup)은 2026년 12월 17일 프랑스령 기아나 쿠루에서 아리안 62 로켓(VA272 임무)으로 발사할 예정이라고 공지했다.
+메톱 2세대 B1(Metop-SG B1, MetOp-SG-B1)은 유럽우주국(ESA) 계약으로 에어버스 디펜스 앤 스페이스가 제작하고 유럽기상위성개발기구(EUMETSAT)가 운용하는 차세대 극궤도 기상 위성 체계(EPS-SG)의 첫 B 계열 위성이다.
 
-**다른 이름:** Metop-SG B1, Metop-SGB1, MetOp-SG-B1
+**다른 이름:** Metop-SG B1, Metop-SGB1, MetOp-SG-B1, EPS-SG B1
 
 ## 핵심 정보
 
-- **소속 프로그램:** EPS-SG (ESA / EUMETSAT) [1]
-- **제작사:** 에어버스 디펜스 앤 스페이스 [1]
-- **발사 예정 시각:** 2026-12-17 21:36 쿠루 (12-18 00:36 UTC) (기준 2026-12-03) [1]
-- **발사체 및 궤도:** 아리안 62 (VA272), 고도 약 800km SSO (기준 2026-12-03) [1]
+- **프로그램·운용:** EPS-SG (ESA 개발 · EUMETSAT 운용) [1]
+- **제작사:** 에어버스 디펜스 앤 스페이스 (보완 관측 장비 5종 탑재) [4]
+- **발사체·목표 궤도:** 아리안 62 (VA272 임무), 고도 약 800 km 태양동기 극궤도 [2]
+- **2026년 12월 17~18일 현황:** 최종 카운트다운 마지막 1분 발사장 지상 시설 이상으로 발사 연기 [2]
+- **새 발사 일정:** 미확정 (ESA·CNES·아리안스페이스 추후 재공지 예정) [1]
 
 ## 기본 정보
 
-- **정식 명칭:** Metop Second Generation B1 [4]
-- **프로그램:** 유럽 극궤도 기상위성 2세대(EPS-SG) [1]
-- **개발 주관:** 유럽우주국(ESA) [1]
-- **운영 기관:** 유럽기상위성기구(EUMETSAT) [1]
-- **주계약 제작사:** 에어버스 디펜스 앤 스페이스 [1]
-- **탑재 장비:** 기상·지구관측 장비 5종 [1]
-- **목표 궤도:** 태양동기 극궤도(SSO, 고도 약 800km) [1]
-- **발사 예정:** 2026-12-17 (아리안 62, VA272) (기준 2026-12-03) [1]
+- **정식 명칭:** MetOp Second Generation B1 [1]
+- **임무 체계:** EUMETSAT 차세대 극궤도 기상위성 (EPS-SG) [4]
+- **개발 / 운용:** 유럽우주국(ESA) / EUMETSAT [1]
+- **주 제작사:** Airbus Defence and Space [4]
+- **발사 임무:** 아리안 62 VA272 (프랑스령 기아나 쿠루 우주센터) [2]
+- **목표 궤도:** 태양동기 극궤도 (고도 약 800 km) [2]
+- **상태 (2026-12-18):** 발사장 지상 계통 이상으로 발사 연기 [1]
 
-## 유럽 극궤도 기상위성 체계에서 메톱 2세대 B1의 역할
+## 유럽 차세대 극궤도 기상위성(EPS-SG) 내 역할
 
-메톱 2세대 B1(Metop-SG B1)은 1세대 메톱 위성(2006년 발사·2021년 퇴역한 Metop-A, 2012년 Metop-B, 2018년 Metop-C)의 뒤를 잇는 유럽 극궤도 기상위성 2세대(EPS-SG) 프로그램에 속한다.[1][3] EUMETSAT에 따르면 극궤도 메톱 위성은 정지궤도 메테오샛(Meteosat)보다 지구에 약 42배 가까운 궤도에서 비행하며, 정지궤도 위성의 시야가 닿지 않는 극지방과 고위도 지역을 포함해 최대 10일 앞 단·중기 기상 예보에 필요한 전 지구 대기·해양·지표 관측 자료를 제공한다.[3]
+메톱 2세대 B1은 유럽의 차세대 극궤도 기상위성 프로그램(EPS-SG)의 두 번째 위성이자 B 계열 첫 기체로, 2025년 8월 발사된 A 계열 메톱-SG A1과 궤도상 90도 간격으로 협력 운용되도록 설계되었다.[1][4][6] ESA가 개발을 총괄하고 에어버스 디펜스 앤 스페이스가 제작하며 EUMETSAT이 운용하는 EPS-SG 체계는 A·B형 위성 3쌍을 순차 배치해 향후 20년 이상 전 지구 기상예보와 기후 관측 연속성을 뒷받침한다.[1][4] B1 위성은 5종 관측 장비를 실어 최대 10일 기상예보와 기후 연구에 필요한 바람, 강수, 빙정 구름, 토양수분, 해빙, 에어로졸, 해양·대기 변수를 고해상도로 측정한다.[1][4][6]
 
-에어버스 디펜스 앤 스페이스가 ESA 계약으로 제작하고 EUMETSAT가 운영하는 메톱 2세대 B1은 2025년 8월 13일 아리안 6로 발사된 메톱 2세대 A1(Metop-SG A1)과 상호 보완하는 5종 관측 장비를 탑재한다.[1][3] 두 위성은 바람, 강수, 토양 수분, 빙운, 해빙 면적의 고정밀 관측을 통해 기상 예보, 극한 기상 예측, 기후 변화 감시, 수문학, 해양학 및 대기질 분야를 지원한다.[1]
+## 아리안 62 VA272 발사 준비 및 페어링 봉입
 
-## 쿠루 발사 캠페인과 VA272 발사 준비
+2026년 11월 25일 아리안스페이스는 2기 부스터 구성의 아리안 62 로켓(VA272 임무, 아리안 6 통산 11번째 비행)으로 프랑스령 기아나 쿠루 유럽우주공항에서 메톱-SG B1을 발사해 약 1시간 5분 뒤 고도 약 800 km 태양동기 극궤도에 투입하는 일정을 공지했다.[2][4] ESA는 12월 15일 위성이 아리안 6 페어링 내부에 봉입 완료되었음을 발표하며 12월 17일 현지 야간(12월 18일 UTC·CET) 발사 시도를 준비했다.[1][3]
 
-2026년 11월 4일 ESA는 프랑스령 기아나 유럽 우주항에 도착해 보관 중이던 메톱 2세대 B1이 청정실(cleanroom)로 이송되어 운송 컨테이너에서 반출되고 재가동 및 최종 발사 전 점검을 시작했다고 밝혔다.[4] 프랑스 국립우주연구센터(CNES)와 기아나 우주센터도 VA272 발사 캠페인 현황과 중계 일정을 공개했다.[5][6]
+## 2026년 12월 17~18일 지상 계통 이상에 따른 발사 연기
 
-VA272 임무에는 유럽 13개국 600여 개 기업이 참여해 아리안그룹이 주계약자로 개발한 유럽 대형 발사체 아리안 6의 2부스터 형상인 아리안 62(Ariane 62)가 투입된다.[1][2]
+2026년 12월 18일 ESA와 프랑스 국립우주연구센터(CNES)는 아리안 6에 실린 메톱-SG B1의 발사가 연기되었다고 공식 발표했다.[1][2] CNES 발표에 따르면 발사 시각은 12월 17일 쿠루 현지 21시 36분에서 21시 37분(12월 18일 파리 시각 01시 37분)으로 조정되어 진행되던 중, 최종 카운트다운 마지막 1분 동기화 시퀀스에서 발사장 복합시설(ensemble de lancement) 이상이 감지되어 아리안스페이스 팀이 발사를 취소했다.[2][5] ESA와 CNES는 원인 점검 후 새 발사 일정을 추후 공지하겠다고 밝혔다.[1][2]
 
-## 2026년 12월 17일 아리안 62 발사 일정과 궤도 투입 계획
+## 미확인 사항 및 범위
 
-2026년 11월 25일 아리안스페이스와 아리안그룹은 메톱 2세대 B1을 실은 VA272 임무가 2026년 12월 17일 쿠루 현지 시각 21시 36분(협정세계시 12월 18일 00시 36분, 파리·베를린 시각 01시 36분)에 발사될 예정이라고 공지했다.[1][2][6] 이륙부터 위성 분리까지 비행 시간은 약 1시간 5분으로 예정되어 있으며, 위성은 고도 약 800km의 태양동기 극궤도(SSO)에 투입될 계획이다.[1][2]
-
-아리안스페이스에 따르면 VA272는 아리안 6의 통산 11번째 비행(아리안 62 형상 7번째), 태양동기궤도 4번째 임무이자 아리안스페이스의 통산 364번째(2026년 6번째) 발사에 해당한다.[1]
-
-## 발사 예정일과 실제 운용 개시의 구분 및 미확인 사항
-
-발사 예정일 공지는 실제 이륙, 궤도 투입 성공, 탑재 장비 교정(commissioning) 및 정규 기상 관측 서비스 개시와는 별개의 단계이다.[1][3] EUMETSAT의 메톱 계열 안내에 따르면 2025년 8월 13일 발사된 메톱 2세대 A1 역시 정규 운용 전 시운전(commissioning) 단계를 거쳤다.[3]
-
-2026년 12월 3일 기준 메톱 2세대 B1은 발사 전 준비 단계에 있으며, 실제 발사 시각, 궤도 투입 성패, 장비 교정 및 초기 관측 결과는 미확인 상태이다.[1][4]
+2026년 12월 18일 기준 VA272 임무의 재조정된 발사 일시는 공식 확정되지 않았다.[1][2] 발사장 지상 시설 이상의 상세 원인 조사 결과, 향후 실제 궤도 투입 성패, 발사 후 장비 교정 및 정규 기상 자료 제공 개시 시점도 아직 미확인이다.[1][2][6]
 
 ## 자주 묻는 질문
 
-### 메톱 2세대 B1은 언제 어떤 로켓으로 발사될 예정인가요?
+### 2026년 12월 17~18일 메톱-SG B1 발사가 연기된 이유는 무엇인가요?
 
-2026년 11월 25일 아리안스페이스·아리안그룹 공지에 따르면 2026년 12월 17일 쿠루 현지 시각 21시 36분(12월 18일 00시 36분 UTC)에 아리안 62 로켓(VA272 임무)으로 발사될 예정입니다. [1][2]
+CNES 발표에 따르면 아리안 6 VA272 발사 최종 카운트다운 마지막 1분 동기화 구간에서 발사장 지상 복합시설 이상이 감지되어 아리안스페이스가 발사를 연기했습니다. [1][2][5]
 
-### 메톱 2세대 B1은 기상 예보에 어떤 관측 자료를 제공하나요?
+### 새 발사 날짜가 발표되었나요?
 
-메톱 2세대 A1을 보완하는 5종 관측 장비를 탑재해 바람, 강수, 토양 수분, 빙운, 해빙 면적의 고정밀 자료를 제공하며 기상 예보, 극한 기상 예측 및 기후 변화 감시에 활용됩니다. [1]
+아니요. 2026년 12월 18일 기준 ESA와 CNES는 새 발사 일정을 조만간 별도 공지하겠다고만 밝혔으며 아직 확정되지 않았습니다. [1][2]
 
-### 정지궤도 위성 외에 극궤도 메톱 위성이 별도로 필요한 이유는 무엇인가요?
+### 메톱-SG B1 위성은 궤도에서 무엇을 관측하나요?
 
-EUMETSAT에 따르면 극궤도 메톱 위성은 정지궤도 위성보다 약 42배 가까운 고도(약 800~817km)에서 극지방과 고위도 지역까지 전 지구를 관측해 최대 10일 앞 단·중기 예보에 필요한 상세 대기·해양·지표 자료를 제공합니다. [1][3]
+고도 약 800 km 극궤도에서 메톱-SG A1과 짝을 이뤄 5종 장비로 바람, 강수, 구름, 토양수분, 해빙 등 기상예보와 기후 연구용 핵심 자료를 관측합니다. [1][4][6]
 
-### 메톱 2세대 B1은 현재 궤도 운용 중인가요?
+### 어떤 발사체와 발사장을 사용하나요?
 
-아닙니다. 2026년 12월 3일 기준 프랑스령 기아나 발사장에서 12월 17일 발사를 위한 최종 점검 단계에 있으며, 실제 발사·궤도 투입과 시운전을 거쳐 관측 운용이 시작됩니다. [1][4]
+프랑스령 기아나 쿠루 우주센터에서 아리안 62 로켓(VA272 임무, 아리안 6 통산 11호기)으로 발사될 예정입니다. [2][4]
 
 ## 인용 문장
 
-- 메톱 2세대 B1(Metop-SG B1)은 ESA 계약으로 에어버스 디펜스 앤 스페이스가 제작하고 EUMETSAT가 운영하는 EPS-SG 프로그램의 두 번째 극궤도 기상위성이다. [1]
-- 메톱 2세대 B1은 메톱 2세대 A1을 보완하는 5종 장비를 탑재해 바람, 강수, 토양 수분, 빙운 및 해빙 면적을 관측한다. [1]
-- ESA는 2026년 11월 4일 메톱 2세대 B1이 프랑스령 기아나 유럽 우주항 청정실에서 발사 캠페인을 시작했다고 밝혔다. [4]
-- 아리안스페이스와 아리안그룹은 2026년 11월 25일 메톱 2세대 B1을 2026년 12월 17일 21시 36분(쿠루 시각) 아리안 62(VA272)로 발사할 예정이라고 공지했다. [1][2]
-- VA272 임무는 이륙 후 약 1시간 5분 뒤 고도 약 800km의 태양동기 극궤도(SSO)에 위성을 분리하도록 계획되었다. [1][2]
-- VA272는 아리안 6의 통산 11번째 비행이자 4번째 태양동기궤도 발사 임무이다. [1]
+- 메톱-SG B1은 ESA가 개발하고 에어버스가 제작해 EUMETSAT이 운용하는 EPS-SG B 계열 첫 극궤도 기상 위성으로, 2025년 8월 발사된 메톱-SG A1과 보완 운용된다. [1][4][6]
+- 메톱-SG B1은 2026년 12월 15일 아리안 6 페어링 봉입을 마쳤으며 아리안 62 VA272 임무로 고도 약 800 km 태양동기 극궤도 투입이 예정되었다. [2][3][4]
+- 2026년 12월 17~18일 아리안스페이스는 최종 카운트다운 마지막 1분 구간에서 발사장 지상 복합시설 이상이 감지되자 VA272 발사를 연기했다. [1][2][5]
+- 2026년 12월 18일 기준 재발사 일시, 지상 이상 상세 원인, 궤도 투입 및 정규 관측 개시 시점은 미확인이다. [1][2]
 
 ## 연표
 
-- 2025-08-13: EPS-SG 프로그램의 첫 극궤도 기상위성인 메톱 2세대 A1(Metop-SG A1)이 아리안 6로 발사됨. [1][3]
-- 2026-11-04: ESA가 프랑스령 기아나 유럽 우주항 청정실에서 메톱 2세대 B1 발사 캠페인 개시를 발표함. [4]
-- 2026-11-25: 아리안스페이스와 아리안그룹이 2026년 12월 17일 아리안 62(VA272) 발사 일정을 공지함. [1][2]
+- 2025-08-13: 자매 위성 메톱-SG A1이 EPS-SG 첫 기체로 아리안 6 로켓에 실려 발사. [1][4]
+- 2026-11-25: 아리안스페이스가 12월 17일 아리안 62 VA272 발사 일정을 공지. [4]
+- 2026-12-15: ESA가 메톱-SG B1 위성의 아리안 6 페어링 봉입 완료를 발표. [3]
+- 2026-12-18: ESA와 CNES가 발사장 지상 시설 이상으로 최종 카운트다운 마지막 1분 구간에서 VA272 발사가 연기되었음을 공지. [1][2][5]
 
 ## 출처
 
-1. Arianespace to launch Europe's Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026. Arianespace. 게시일 2026-11-25. https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/ (확인일 2026-12-03; tier 3: official site)
-2. Ariane 6: Launch on 17 December 2026 carrying the Metop-SGB1 weather satellite. ArianeGroup. 게시일 2026-11-25. https://www.ariane.group/en/news/ariane-6-nachster-start-am-17-dezember-2026-mit-dem-wettersatelliten-metop-sgb1/ (확인일 2026-12-03; tier 3: official site)
-3. Metop series. EUMETSAT. 게시일 2020-04-15. https://www.eumetsat.int/our-satellites/metop-series (확인일 2026-12-03; tier 1: government or public registry)
-4. MetOp-SG-B1 starts its launch campaign. European Space Agency (ESA). 게시일 2026-11-04. https://www.esa.int/media/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-sg-b1-starts-its-launch-campaign (확인일 2026-12-03; tier 1: government or public registry)
-5. Campagne VA272 - Centre Spatial Guyanais. CNES / Centre Spatial Guyanais. https://visite.centrespatialguyanais.cnes.fr/fr/campagne-va272 (확인일 2026-12-03; tier 3: official site)
-6. VA272 : suivez le lancement d'Ariane 6 avec le satellite europeen Metop-SGB1. CNES. https://cnes.fr/en/node/2993 (확인일 2026-12-03; tier 3: official site)
+1. Watch live: MetOp-SG-B1 launch on Ariane 6 (발사 연기 공지). 유럽우주국(ESA). 게시일 2026-12-18. https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6 (확인일 2026-12-18; tier 1: government or public registry)
+2. VA272: 아리안 6 메톱-SGB1 위성 발사 연기 공지. 프랑스 국립우주연구센터(CNES). 게시일 2026-12-18. https://cnes.fr/en/node/2993 (확인일 2026-12-18; tier 2: academic or news)
+3. MetOp Second Generation-B1 로켓 페어링 봉입 완료. 유럽우주국(ESA). 게시일 2026-12-15. https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing (확인일 2026-12-18; tier 1: government or public registry)
+4. Arianespace to launch Europe's Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026. Arianespace. 게시일 2026-11-25. https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/ (확인일 2026-12-18; tier 3: official site)
+5. Ariane 6 aplaza el lanzamiento del satelite MetOp-SG-B1. TecnologiaToday. 게시일 2026-12-18. https://tecnologiatoday.com/ciencia-y-espacio/ariane-6-aplaza-lanzamiento-satelite-meteorologico-metop-sg-b1-7067/ (확인일 2026-12-18; tier 2: academic or news)
+6. EUMETSAT Metop 위성 계열 개요. EUMETSAT. https://www.eumetsat.int/our-satellites/metop-series (확인일 2026-12-18; tier 1: government or public registry)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "메톱 2세대 B1." 버전 7c2b6857, 2026-12-03. https://mimirwiki.com/ko/wiki/metop-sg-b1
+Mimirwiki. "메톱 2세대 B1 (MetOp-SG-B1)." 버전 2450fd38, 2026-12-18. https://mimirwiki.com/ko/wiki/metop-sg-b1
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/metop-sg-b1](https://mimirwiki.com/ko/wiki/metop-sg-b1)

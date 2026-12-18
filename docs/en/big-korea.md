@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/big-korea.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/big-korea
+  ja: https://mimirwiki.com/ja/wiki/big-korea
+  zh: https://mimirwiki.com/zh/wiki/big-korea
+  es: https://mimirwiki.com/es/wiki/big-korea
+  de: https://mimirwiki.com/de/wiki/big-korea
+  fr: https://mimirwiki.com/fr/wiki/big-korea
+  pt: https://mimirwiki.com/pt/wiki/big-korea
+  ru: https://mimirwiki.com/ru/wiki/big-korea
+  it: https://mimirwiki.com/it/wiki/big-korea
+  hi: https://mimirwiki.com/hi/wiki/big-korea
+  ar: https://mimirwiki.com/ar/wiki/big-korea
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/big-korea](https://mimirwiki.com/wiki/big-korea)
