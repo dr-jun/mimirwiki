@@ -1,13 +1,13 @@
 ---
 title: "GLM-5.4"
-subtitle: "Multimodales Sprachmodell von Z.ai mit Loop-Transformer-Architektur für Programmierung und schlussfolgerndes Denken"
+subtitle: "Multimodales Coding-Modell von Z.ai mit Loop Transformer im Maßstab von 750 Mrd. Parametern, nun auf Amazon Bedrock verfügbar"
 canonical_url: https://mimirwiki.com/de/wiki/glm-5-4
 language: de
 page_class: entity
-revision_sha256: ac49280b30307a372a30b6ba0467e24972d362c4ef3ad9651fd89a76f6de05d8
-date_modified: 2026-12-03
+revision_sha256: 5d4aaa03b174749416392896b6447f9fb49a63aca77e67463889bc00b9f52a14
+date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 8
 alternates:
   md: https://mimirwiki.com/de/wiki/glm-5-4.md
   txt: https://mimirwiki.com/de/wiki/glm-5-4.txt
@@ -31,99 +31,107 @@ translations:
 
 # GLM-5.4
 
-> GLM-5.4 ist das multimodale Spitzenmodell von Z.ai für Softwareentwicklung, schlussfolgerndes Denken und agentenbasierte Aufgaben. Seine Loop-Transformer-Architektur nutzt 28 Schichten von GLM-5 in zwei Iterationen pro Vorwärtsdurchlauf. Das Modell unterstützt eine Million Kontexttokens, bis zu 128.000 Ausgabetokens und native Bildverarbeitung. Stand 3. Dezember 2026 ist es über die API von Z.ai, ZCode, AutoClaw, Vercel AI Gateway und Mistral Cloud verfügbar.
+> Nach den Rollouts Anfang Dezember bei ZCode, AutoClaw und Vercel AI Gateway machte AWS GLM 5.4 am 4. Dezember 2026 für berechtigte Unternehmenskunden auf Amazon Bedrock allgemein verfügbar (General Availability) und veröffentlichte am 18. Dezember 2026 einen ausführlichen Implementierungsbeitrag. Auf Bedrock läuft GLM 5.4 ausschließlich über regionsübergreifende Inferenzprofile: Global (`global.zai.glm-5.4`, 1,40 $ / 4,40 $ pro 1 Mio. Input-/Output-Token) und US-geografisch (`us.zai.glm-5.4`, 1,54 $ / 4,84 $). Die tatsächliche Latenz je Region und Vergleiche der Kosten für Self-Hosting sind weiterhin nicht bestätigt.
 
-GLM-5.4 ist ein multimodales Spitzenmodell von Z.ai für Programmierung, schlussfolgerndes Denken und agentenbasierte Arbeitsabläufe. Es ist das erste GLM-Modell mit einer Loop-Transformer-Architektur. Laut der Entwicklerdokumentation von Z.ai verwendet GLM-5.4 bei jedem Vorwärtsdurchlauf 28 Schichten des Basismodells GLM-5 in zwei Iterationen. Es unterstützt ein Kontextfenster von einer Million Tokens und bis zu 128.000 Ausgabetokens und verarbeitet Text-, Bild-, Video- und Dateieingaben. Anfang Dezember 2026 wurde GLM-5.4 über die API von Z.ai, ZCode und AutoClaw sowie über Drittanbieterplattformen wie Vercel AI Gateway und Mistral Cloud bereitgestellt.
+GLM-5.4 ist ein Flaggschiff-Modell von Z.ai für multimodales Coding und mehrstufiges Schlussfolgern. Es basiert auf einer Loop-Transformer-Architektur, die 28 Schichten des GLM-5-Basismodells in zwei Iterationen durchläuft, im Maßstab von 750 Mrd. Parametern. Das Modell unterstützt ein Kontextfenster von 1 Mio. Token und bis zu 128K Ausgabe-Token.
 
-**Auch bekannt als:** GLM 5.4, zai/glm-5.4, Z.ai GLM-5.4
+**Auch bekannt als:** GLM 5.4, zai.glm-5.4, Z.ai GLM-5.4
 
 ## Wichtige Fakten
 
-- **Entwickler:** Z.ai [1]
-- **Architektur:** Loop Transformer (28 Schichten, jeweils zweimal durchlaufen) [1]
-- **Kontextfenster:** 1 Mio. Tokens (max. 128.000 Ausgabetokens) (Stand 2026-12-03) [1]
-- **Preise bei Vercel AI Gateway:** Ab 1,40 US-Dollar pro Mio. Eingabetokens bzw. 4,40 US-Dollar pro Mio. Ausgabetokens (Stand 2026-12-03) [4]
+- **Entwickler und Architektur:** Z.ai; Loop Transformer (28 GLM-5-Schichten x 2, Maßstab 750 Mrd.) [3]
+- **Kontext und Ausgabe:** 1 Mio. Token Eingabe, maximal 128K Ausgabe; Eingabe als Text, Bild und Video [3]
+- **Bedrock-GA-Datum:** 4. Dezember 2026 (AWS-Leitfaden veröffentlicht am 18. Dezember 2026) [1]
+- **Bedrock-Inferenzprofile:** Nur Global (global.zai.glm-5.4) und US (us.zai.glm-5.4) [3]
+- **Standardpreise auf Bedrock:** Global 1,40 $ / 4,40 $; US 1,54 $ / 4,84 $ pro 1 Mio. Token [3]
 
 ## Grunddaten
 
 - **Entwickler:** Z.ai [1]
-- **Modellkennung:** glm-5.4 [1]
-- **Architektur:** Loop Transformer [1]
-- **Eingabemodalitäten:** Text, Bild, Video, Datei [1]
-- **Ausgabemodalität:** Text [1]
-- **Kontextlänge:** 1 Mio. Tokens (Stand 2026-12-03) [1]
-- **Maximale Ausgabelänge:** 128.000 Tokens (Stand 2026-12-03) [1]
-- **Verfügbarkeit über Partner:** Vercel AI Gateway, Mistral Cloud (Stand 2026-12-03) [2]
+- **Architektur:** Loop Transformer (Maßstab 750 Mrd. Parameter) [1]
+- **Kontext / maximale Ausgabe:** 1 Mio. Token / 128K Token [3]
+- **Eingabemodalitäten:** Text, Bild, Video (Ausgabe: Text) [3]
+- **Aufwand für Schlussfolgerungen:** low, high, max (Standard: max) [3]
+- **Bedrock-Start:** 4. Dezember 2026 (berechtigte Kunden) [3]
+- **Bedrock-Endpunkt:** bedrock-runtime (nur regionsübergreifende Inferenz) [3]
+- **Aktualisierung des Bedrock-Leitfadens:** 18. Dezember 2026 [2]
 
-## Loop-Transformer-Architektur und technische Daten von GLM-5.4
+## Loop-Transformer-Architektur und Modalitäten
 
-GLM-5.4 ist das erste Modell von Z.ai mit einer Loop-Transformer-Architektur. Diese nutzt bei einem Vorwärtsdurchlauf 28 Schichten des Basismodells GLM-5 in zwei Iterationen, um die Tiefe der Schlussfolgerungen bei gleicher Parameterzahl zu erhöhen.[1][3] Laut der Dokumentation von Z.ai hält die Kombination aus wiederholter Schichtnutzung, optimiertem Key-Value-Caching (KV-Caching) und einem sparsamen Aufmerksamkeitsmechanismus (Sparse Attention) die Bereitstellungskosten bei einer Kontextlänge von einer Million Tokens und einer maximalen Ausgabelänge von 128.000 Tokens in Grenzen.[1]
+GLM-5.4 ist das erste Modell von Z.ai, das auf einer Loop-Transformer-Architektur aufbaut. Es durchläuft pro Vorwärtsdurchlauf 28 Schichten des GLM-5-Basismodells in zwei Iterationen, im Maßstab von 750 Mrd. Parametern, ohne zusätzliche Parameter.[1][3] Z.ai gibt an, dass die Intelligenz mit Modellen von 2 bis 3 Bio. Parametern vergleichbar ist. Hinzu kommen ein Kontextfenster von 1 Mio. Token, bis zu 128K Ausgabe-Token und ein konfigurierbarer Aufwand für Schlussfolgerungen (`low`, `high` oder `max`, Standard ist `max`).[1][3]
 
-In der API von Z.ai unterstützt GLM-5.4 unter der Modellkennung `glm-5.4` den Denkmodus (Thinking Mode), die fortlaufende Ausgabe von Nachrichten (Streaming), Funktionsaufrufe, Kontext-Caching und strukturierte Ausgaben etwa im JSON-Format.[1] Nach Angaben von Z.ai verlagert sich ein Teil der Schlussfolgerungen von expliziten Ausgabetokens in die implizite Verarbeitungstiefe der Schleife. Z.ai gibt einen Streaming-Durchsatz von bis zu 200 Tokens pro Sekunde außerhalb der Spitzenzeiten und 70 bis 80 Tokens pro Sekunde bei Spitzenlast an.[1][3]
+Auf Amazon Bedrock akzeptiert GLM 5.4 Text-, Bild- und Videoeingaben und erzeugt Textausgaben. Unterstützt werden die Responses-, Chat-Completions-, Converse- und Invoke-APIs auf `bedrock-runtime`.[3] Laut AWS-Dokumentation gilt bis zur Veröffentlichung einer eigenen GLM-5.4-Lizenz auf Hugging Face die Lizenz von GLM 5.3.[3]
 
-## Multimodale Eingaben und erweiterte Codegenerierung in GLM-5.4
+## Verfügbarkeit auf Amazon Bedrock: GA am 4. Dezember gegenüber Leitfaden am 18. Dezember
 
-Der Vorgänger GLM-5.3 verarbeitete in AutoClaw ausschließlich Text. GLM-5.4 unterstützt neben Text-, Video- und Dateieingaben auch die native Bildverarbeitung. Dadurch kann ein einziges Modell Bildschirmfotos, Diagramme oder Entwürfe auswerten und darauf aufbauend Analysen durchführen oder Code erzeugen.[1][6] Über die Chat Completion API übergeben Entwickler Bilder in Inhaltsblöcken vom Typ `image_url` als URLs oder Base64-kodierte Daten-URLs.[1]
+Zwei verschiedene Veröffentlichungstermine im Dezember 2026 markieren den Rollout von GLM 5.4 auf Amazon Bedrock. AWS kündigte die allgemeine Verfügbarkeit für berechtigte Unternehmenskunden am **4. Dezember 2026** an und veröffentlichte am **18. Dezember 2026** den praxisnahen Implementierungsleitfaden für Konsole, Python-API und OpenCode.[1][2][3]
 
-Z.ai bezeichnet GLM-5.4 als Einstieg in die erweiterte Codegenerierung (Generalized Coding). Diese erstreckt sich über die herkömmliche Softwareentwicklung hinaus auf die Erstellung und Bearbeitung von Videos, die Entwicklung von Spielen, die Erstellung von 3D-Szenen und mechanische Konstruktionsaufgaben nach Art von CAD.[1][3] Z.ai empfiehlt für die API die Einstellungen `temperature: 1`, `top_p: 0.95`, `reasoning_effort: max`, `thinking.type: enabled` und `thinking.clear_thinking: false`.[1]
+Entscheidend ist, dass Bedrock für GLM 5.4 **keine** regionsinterne On-Demand-Inferenz unterstützt. Aufrufer müssen eines von zwei regionsübergreifenden Inferenzprofilen (Cross-Region Inference, CRIS) verwenden:[2][3]
 
-## Einführung im GLM Coding Plan von Z.ai, in ZCode und in AutoClaw
+| Inferenzprofil | Modell-ID | Routing-Umfang | Eingabe / Ausgabe (pro 1 Mio. Token) | Cache-Lesen / -Schreiben (30 Min.) |
+| --- | --- | --- | --- | --- |
+| Global CRIS | `global.zai.glm-5.4` | Unterstützte kommerzielle AWS-Regionen weltweit | 1,40 $ / 4,40 $ | 0,26 $ / 1,75 $ [2][3] |
+| US-geografisches CRIS | `us.zai.glm-5.4` | Beschränkt auf unterstützte US-AWS-Regionen | 1,54 $ / 4,84 $ | 0,286 $ / 1,925 $ [2][3] |
 
-Z.ai stellte GLM-5.4 über seine Modell-API und die Abonnements Personal und Team des GLM Coding Plan bereit. Für Nutzer mit Wochensoll erhöhte Z.ai das verfügbare Wochenkontingent für GLM-5.4 auf das 1,5-Fache des Kontingents für GLM-5.3.[1] Am 1. Dezember 2026 veröffentlichte Z.ai ZCode v4.1.2. Damit lässt sich GLM-5.4 als Hauptagent verwenden, während für integrierte Unteragenten mit der Einstellung „Default“ automatisch GLM-5.3-Flash ausgewählt wird.[5]
+Unterstützte Bedrock-Funktionen auf `bedrock-runtime` umfassen Response-Streaming, implizites und explizites Prompt-Caching (Responses- und Chat-Completions-API), Guardrails, Modellevaluierung, Prompt-Management, Flows und Agents.[3] Der Zugang ist auf berechtigte Kunden beschränkt. AWS fordert interessierte Teams auf, sich an ihren Account Team zu wenden.[3]
 
-Am 3. Dezember 2026 gab das AutoClaw-Team bekannt, dass GLM-5.4 in AutoClaw verfügbar sei. Das Team hob hervor, dass das Modell Bildschirmfotos von Webseiten oder Berichten direkt verarbeiten, die Dokumente eines gesamten Projekts ohne stapelweise Zusammenfassung in sein Kontextfenster von einer Million Tokens laden und seine eigenen Ausgaben wiederholt überprüfen kann.[6]
+## Verfügbarkeit bei Z.ai, Vercel und Coding-Tools
 
-## Verfügbarkeit bei Drittanbietern und offene Fragen
+Vor dem Bedrock-Start wurde GLM-5.4 am 1. Dezember 2026 im Vercel AI Gateway eingeführt und am 3. Dezember 2026 in AutoClaw gestartet. Z.ai hob dabei die native Bildeingabe hervor, etwa zum Lesen von Screenshots oder Berichten, sowie das Laden vollständiger Projektdokumentation in das Kontextfenster von 1 Mio. Token.[6][8] Z.ai stellt außerdem eine eigene Dokumentation für agentisches Coding mit GLM-5.4 über ZCode bereit.[7] AWS hebt erweiterte Coding-Szenarien hervor, darunter das Entwickeln von Spielen, das Erstellen von Videos sowie das Entwerfen von 3D- und Maschinenmodellen.[1]
 
-Cloud- und Gateway-Drittanbieter kündigten Anfang Dezember 2026 den Zugang zu GLM-5.4 an.[2][3] Am 1. Dezember 2026 nahm Vercel GLM-5.4 in Vercel AI Gateway auf und unterstützte dabei die Weiterleitung von Anfragen ohne Datenaufbewahrung (Zero Data Retention, ZDR). Stand 3. Dezember 2026 nennt die Modellseite von Vercel AI Gateway Preise ab 1,40 US-Dollar pro Million Eingabetokens und 4,40 US-Dollar pro Million Ausgabetokens.[3][4]
+## Nicht bestätigte Punkte
 
-Am 2. Dezember 2026 kündigte Mistral an, GLM-5.4 ab dem ersten Tag auf europäischer Infrastruktur über Mistral Cloud für Kunden bereitzustellen, die Programmieragenten entwickeln oder souveräne KI-Anwendungen betreiben. Mistral wies darauf hin, dass Mistral Cloud über eine gemeinsame API Modelle von Mistral und ausgewählte Drittanbietermodelle mit offenen Gewichten bereitstellt.[2] In den ausgewerteten Primärquellen waren bis zum 3. Dezember 2026 weder offizielle Veröffentlichungstermine und Lizenzbedingungen für herunterladbare Modellgewichte von GLM-5.4 noch unabhängige Wiederholungen der Benchmark-Tests durch Dritte bestätigt.[1][2]
+Die geprüften AWS-Ankündigungen und die Modellkarte veröffentlichen keine praxisnahen Latenzmessungen je Region, keine vollständigen Kriterien für die Berechtigung von Kunden und keinen Vergleich der Gesamtkosten mit einem Self-Hosting-Betrieb.[2][3] Zudem vermerkt die Modellkarte von AWS, dass bis Dezember 2026 keine eigenständige Lizenzdatei für GLM 5.4 auf Hugging Face veröffentlicht war.[3]
 
 ## Häufig gestellte Fragen
 
-### Was ist die in GLM-5.4 eingesetzte Loop-Transformer-Architektur?
+### Wann startete GLM 5.4 auf Amazon Bedrock, und wann erschien der Leitfaden im AWS-Blog?
 
-Laut der Dokumentation von Z.ai verwendet der Loop Transformer von GLM-5.4 bei jedem Vorwärtsdurchlauf 28 Schichten des Basismodells GLM-5 in zwei Iterationen. Das ermöglicht tiefere Schlussfolgerungen bei gleicher Parameterzahl. [1][3]
+Die allgemeine Verfügbarkeit auf Amazon Bedrock begann am 4. Dezember 2026 (vermerkt in den AWS-Neuigkeiten What's New und auf der Modellkarte von Bedrock). Der Implementierungsleitfaden im AWS Machine Learning Blog wurde am 18. Dezember 2026 veröffentlicht. [1][2][3]
 
-### Wie groß ist das Kontextfenster von GLM-5.4 und welche Eingaben und Ausgaben unterstützt das Modell?
+### Worin unterscheiden sich die Global- und US-Inferenzprofile auf Bedrock?
 
-GLM-5.4 unterstützt ein Kontextfenster von einer Million Tokens und bis zu 128.000 Ausgabetokens. Das Modell verarbeitet Text-, Bild-, Video- und Dateieingaben und gibt Text aus. [1]
+Global (`global.zai.glm-5.4`) leitet Anfragen an unterstützte kommerzielle AWS-Regionen weltweit weiter und kostet 1,40 $ / 4,40 $ pro 1 Mio. Eingabe-/Ausgabe-Token. US (`us.zai.glm-5.4`) hält die Inferenz innerhalb unterstützter US-AWS-Regionen und kostet 1,54 $ / 4,84 $ pro 1 Mio. Token. Regionsinterne On-Demand-Inferenz wird nicht unterstützt. [2][3]
 
-### Wo können Entwickler GLM-5.4 mit Stand vom 3. Dezember 2026 nutzen?
+### Welche Modellgröße und welches Kontextfenster hat GLM 5.4?
 
-Entwickler können GLM-5.4 über die Modell-API von Z.ai, den GLM Coding Plan, ZCode und AutoClaw sowie über Drittanbieterplattformen wie Vercel AI Gateway (ab 1,40 US-Dollar pro Million Eingabetokens bzw. 4,40 US-Dollar pro Million Ausgabetokens) und Mistral Cloud nutzen. [1][2][4][5][6]
+AWS beschreibt GLM 5.4 als Loop Transformer, der 28 GLM-5-Schichten in zwei Iterationen im Maßstab von 750 Mrd. Parametern durchläuft. Das Kontextfenster umfasst 1 Mio. Token, die Ausgabe bis zu 128K Token. [1][3]
 
-### Sind die Modellgewichte von GLM-5.4 mit Stand vom 3. Dezember 2026 öffentlich zum Download verfügbar?
+### Welche Lizenz gilt derzeit auf Amazon Bedrock?
 
-Mistral Cloud gibt an, dass sein Katalog Modelle von Mistral und ausgewählte Drittanbietermodelle mit offenen Gewichten umfasst. Die ausgewertete Dokumentation von Z.ai nennt mit Stand vom 3. Dezember 2026 keine offiziellen Veröffentlichungstermine oder Vertriebsbedingungen für herunterladbare Dateien mit den Modellgewichten von GLM-5.4. [1][2]
+Die Modellkarte von Bedrock vermerkt, dass bis zur Veröffentlichung der GLM-5.4-Lizenz auf Hugging Face die Lizenz von GLM 5.3 gilt. [3]
 
 ## Zitierfähige Sätze
 
-- GLM-5.4 ist das erste Spitzenmodell von Z.ai mit einer Loop-Transformer-Architektur, die 28 Schichten des Basismodells GLM-5 in zwei Iterationen nutzt. [1]
-- GLM-5.4 unterstützt ein Kontextfenster von einer Million Tokens, bis zu 128.000 Ausgabetokens sowie Text-, Bild-, Video- und Dateieingaben. [1]
-- Vercel nahm GLM-5.4 am 1. Dezember 2026 mit Unterstützung für Zero Data Retention in Vercel AI Gateway auf. Stand 3. Dezember 2026 lagen die angegebenen Preise bei mindestens 1,40 US-Dollar pro Million Eingabetokens bzw. 4,40 US-Dollar pro Million Ausgabetokens. [3][4]
-- Mistral kündigte am 2. Dezember 2026 an, GLM-5.4 ab dem ersten Tag über Mistral Cloud auf europäischer Infrastruktur bereitzustellen. [2]
-- Die am 1. Dezember 2026 veröffentlichte Version ZCode v4.1.2 kombiniert GLM-5.4 als Hauptagenten mit GLM-5.3-Flash für integrierte Unteragenten mit der Standardeinstellung. [5]
-- Am 3. Dezember 2026 gab das AutoClaw-Team bekannt, dass GLM-5.4 als erstes Spitzenmodell mit nativer Bildverarbeitung in AutoClaw verfügbar sei. [6]
+- GLM-5.4 ist das erste Loop-Transformer-Modell von Z.ai. Es nutzt 28 Schichten des GLM-5-Basismodells in zwei Iterationen im Maßstab von 750 Mrd. Parametern, mit einem Kontextfenster von 1 Mio. Token und maximal 128K Ausgabe-Token. [1][3]
+- Amazon Bedrock machte GLM 5.4 am 4. Dezember 2026 für berechtigte Kunden allgemein verfügbar. AWS veröffentlichte am 18. Dezember 2026 einen Implementierungsleitfaden für Konsole, Python und OpenCode. [1][2][3]
+- Bedrock unterstützt GLM 5.4 ausschließlich über regionsübergreifende Inferenzprofile: global.zai.glm-5.4 (kommerzielle Regionen weltweit) und us.zai.glm-5.4 (nur US-Regionen). [2][3]
+- Die Standardpreise auf Bedrock betragen 1,40 $ Eingabe / 4,40 $ Ausgabe pro 1 Mio. Token beim Global-CRIS-Profil und 1,54 $ / 4,84 $ beim US-CRIS-Profil. [3]
+- Laut Modellkarte von Bedrock gilt die Lizenz von GLM 5.3, bis eine Lizenz für GLM 5.4 auf Hugging Face veröffentlicht wird. [3]
+- Anfang Dezember 2026 wurde GLM-5.4 im Vercel AI Gateway (1. Dezember) und in AutoClaw (3. Dezember) eingeführt. [6][8]
 
 ## Zeitleiste
 
-- 2026-12-01: Vercel kündigt die Verfügbarkeit von GLM-5.4 in Vercel AI Gateway mit Zero Data Retention an. Z.ai veröffentlicht ZCode v4.1.2 mit Unterstützung für GLM-5.4. [3][5]
-- 2026-12-02: Mistral kündigt an, GLM-5.4 ab dem ersten Tag über Mistral Cloud auf europäischer Infrastruktur bereitzustellen. [2]
-- 2026-12-03: Das AutoClaw-Team kündigt die Einführung von GLM-5.4 in AutoClaw mit nativer Bildverarbeitung und einem Kontextfenster von einer Million Tokens an. [6]
+- 2026-12-01: Vercel kündigte die Verfügbarkeit von GLM 5.4 im Vercel AI Gateway an. [8]
+- 2026-12-03: Das AutoClaw-Team von Z.ai kündigte GLM-5.4 in AutoClaw mit nativer Bildeingabe und 1 Mio. Token Kontext an. [6]
+- 2026-12-04: GLM 5.4 wurde auf Amazon Bedrock für berechtigte Unternehmenskunden allgemein verfügbar. [1][3]
+- 2026-12-06: 9to5Amazon fasste die Bedrock-Preise (1,40 $ / 4,40 $ Global), die Regionsunterstützung und die Modell-IDs zusammen. [5]
+- 2026-12-18: Der AWS Machine Learning Blog veröffentlichte einen Implementierungsleitfaden, der zwischen den regionsübergreifenden Inferenzprofilen Global und US unterscheidet. [2]
 
 ## Quellen
 
-1. GLM-5.4 - Overview - Z.AI DEVELOPER DOCUMENT. Z.ai. https://docs.z.ai/guides/llm/glm-5.4 (geprüft 2026-12-03; tier 3: official site)
-2. GLM-5.4 is now available on Mistral Cloud, on day zero.. Mistral AI. veröffentlicht 2026-12-02. https://mistral.ai/news/glm-5-4/ (geprüft 2026-12-03; tier 3: official site)
-3. GLM 5.4 now available on AI Gateway. Vercel. veröffentlicht 2026-12-01. https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway (geprüft 2026-12-03; tier 3: official site)
-4. GLM 5.4 API, Pricing & Playground | Vercel AI Gateway. Vercel. https://vercel.com/ai-gateway/models/zai/glm-5.4 (geprüft 2026-12-03; tier 3: official site)
-5. ZCode Releases & Updates | GLM-5.4 Coding Agent. Z.ai. veröffentlicht 2026-12-01. https://zcode.z.ai/en/changelog (geprüft 2026-12-03; tier 3: official site)
-6. GLM-5.4 Is Live in AutoClaw: Z.ai's Flagship That Sees, Reads More and Thinks Deeper. AutoClaw Team (Z.ai). veröffentlicht 2026-12-03. https://autoclaw.z.ai/en/blog/model/GLM-5.4/ (geprüft 2026-12-03; tier 3: official site)
+1. GLM 5.4 by Z.ai is now generally available on Amazon Bedrock. Amazon Web Services (AWS). veröffentlicht 2026-12-04. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/ (geprüft 2026-12-19; tier 3: official site)
+2. Introducing GLM 5.4 on Amazon Bedrock. AWS Machine Learning Blog. veröffentlicht 2026-12-18. https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/ (geprüft 2026-12-19; tier 3: official site)
+3. GLM 5.4 - Amazon Bedrock Model Card. AWS Documentation. veröffentlicht 2026-12-04. https://docs.aws.amazon.com/en_en/bedrock/latest/userguide/model-card-zai-glm-5-4.html (geprüft 2026-12-19; tier 3: official site)
+4. Z.AI - Amazon Bedrock User Guide. AWS Documentation. https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-zai.html (geprüft 2026-12-19; tier 3: official site)
+5. GLM 5.4 on Amazon Bedrock: price, regions, how to use. 9to5Amazon. veröffentlicht 2026-12-06. https://9to5amazon.com/glm-5-4-amazon-bedrock-price-regions-how-to-use/ (geprüft 2026-12-19; tier 2: academic or news)
+6. GLM-5.4 Is Live in AutoClaw: Z.ai's Flagship That Sees, Reads More and Thinks Deeper. AutoClaw Team (Z.ai). veröffentlicht 2026-12-03. https://autoclaw.z.ai/en/blog/model/GLM-5.4/ (geprüft 2026-12-19; tier 3: official site)
+7. ZCode Docs | GLM-5.4 Agentic Coding Guide. Z.ai. https://zcode.z.ai/en/docs/welcome (geprüft 2026-12-19; tier 3: official site)
+8. GLM 5.4 now available on AI Gateway. Vercel. veröffentlicht 2026-12-01. https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway (geprüft 2026-12-19; tier 3: official site)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "GLM-5.4." Version ac49280b, 2026-12-03. https://mimirwiki.com/de/wiki/glm-5-4
+Mimirwiki. "GLM-5.4." Version 5d4aaa03, 2026-12-19. https://mimirwiki.com/de/wiki/glm-5-4
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/glm-5-4](https://mimirwiki.com/de/wiki/glm-5-4)
