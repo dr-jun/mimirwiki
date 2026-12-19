@@ -1,11 +1,11 @@
 ---
-title: "Índice de confianza del consumidor de la Universidad de Míchigan"
-subtitle: "Índice mensual sobre las percepciones económicas de los hogares estadounidenses, elaborado por el Centro de Investigación de Encuestas de la Universidad de Míchigan"
+title: "Índice de Sentimiento del Consumidor de la Universidad de Míchigan"
+subtitle: "Índice mensual de actitudes económicas de los hogares estadounidenses elaborado por el Centro de Investigación de Encuestas de la Universidad de Míchigan"
 canonical_url: https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index
 language: es
 page_class: concept
-revision_sha256: 772685abce500d7fd0baefc23d3248e8839daf69143548105df84bde593f88ad
-date_modified: 2026-12-05
+revision_sha256: 9f38f7988ac7fd4986d354d3d1dffbd5482ce0df530469d359fc69c609f05a06
+date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
 alternates:
@@ -29,105 +29,122 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index)
 
-# Índice de confianza del consumidor de la Universidad de Míchigan
+# Índice de Sentimiento del Consumidor de la Universidad de Míchigan
 
-> El índice de confianza del consumidor (ICS) mide mensualmente la percepción de los consumidores estadounidenses a partir de encuestas del Centro de Investigación de Encuestas de la Universidad de Míchigan, que sigue estas tendencias desde 1946. Cada mes se publican datos preliminares y definitivos sobre la confianza general, las condiciones económicas actuales y las expectativas de los consumidores, además de sus expectativas de inflación. Un gráfico especial publicado el 4 de diciembre de 2026 mostró que la confianza repuntó en diciembre, aunque seguía por debajo de los niveles de enero y febrero de 2026.
+> El 18 de diciembre de 2026, el Centro de Investigación de Encuestas publicó la lectura final de diciembre de 2026: el Índice de Sentimiento del Consumidor subió a 56.4, revisado al alza desde la estimación preliminar de 55.7 y desde la lectura final de noviembre de 51.5. Ambos subíndices mejoraron mensualmente (Condiciones Económicas Actuales 52.9; Expectativas del Consumidor 58.7), mientras que las expectativas de inflación a un año se mantuvieron en 3.5% (frente al 3.7% final de noviembre). La encuesta mide percepciones de los hogares, no el gasto real de los consumidores.
 
-El índice de confianza del consumidor de la Universidad de Míchigan (Index of Consumer Sentiment, ICS) es un indicador macroeconómico mensual de Estados Unidos. Lo publica el Centro de Investigación de Encuestas de la Universidad de Míchigan a partir de las valoraciones de los hogares sobre sus finanzas personales, la coyuntura empresarial y las condiciones para la compra de bienes duraderos.
+El Índice de Sentimiento del Consumidor de la Universidad de Míchigan (Index of Consumer Sentiment, ICS) es un indicador macroeconómico mensual de Estados Unidos publicado por el Centro de Investigación de Encuestas (Survey Research Center) de la Universidad de Míchigan. Se basa en valoraciones de los hogares sobre sus finanzas personales, las condiciones empresariales y las condiciones de compra de bienes duraderos.
 
-**También conocido como:** Index of Consumer Sentiment, ICS, Michigan Consumer Sentiment, UMCSI
+**También conocido como:** Índice de Sentimiento del Consumidor (Index of Consumer Sentiment), ICS, Sentimiento del Consumidor de Míchigan, UMCSI
 
 ## Datos clave
 
-- **Entidad responsable:** Centro de Investigación de Encuestas de la Universidad de Míchigan [1]
-- **Trayectoria de la encuesta:** En funcionamiento desde 1946 (más de 75 años) [1]
-- **Subíndices principales:** Condiciones económicas actuales y expectativas de los consumidores [1]
-- **Periodicidad de publicación:** Informes mensuales preliminares y definitivos [3]
-- **Gráfico del 4 de diciembre de 2026:** La confianza repunta y sigue por debajo de los niveles de enero y febrero de 2026 (al 2026-12-04) [4]
+- **ICS final de diciembre de 2026:** 56.4 (frente a 55.7 preliminar y 51.5 final de noviembre) [6]
+- **Subíndices de diciembre de 2026:** Condiciones actuales 52.9; Expectativas 58.7 [8]
+- **Expectativas de inflación (dic.):** 1 año 3.5% (nov. 3.7%); 5 años 3.2% (nov. 3.3%) [6]
+- **ICS final de noviembre de 2026:** 51.5 (Actuales 49.4, Expectativas 52.9) [1]
+- **Historia de la serie y base:** Desde 1946; mensual desde enero de 1978 (primer trimestre de 1966 = 100) [8]
 
 ## Datos básicos
 
 - **País:** Estados Unidos [1]
 - **Institución:** Centro de Investigación de Encuestas, Universidad de Míchigan [1]
-- **Directora de la encuesta:** Joanne Hsu, doctora [5]
-- **Inicio de la serie:** 1946 [1]
-- **Frecuencia:** Mensual (datos preliminares y definitivos) [3]
-- **ICS de octubre de 2026:** 48,0 (condiciones actuales: 46,7; expectativas: 48,8) (al 2026-10-23) [1]
-- **Desglose demográfico y patrimonial:** Edad, ingresos, nivel educativo, región, género y patrimonio en acciones [1]
+- **Director de la encuesta:** Joanne Hsu, PhD [4]
+- **Inicio de la serie:** 1946 (mensual desde enero de 1978) [8]
+- **Frecuencia:** Mensual (preliminar y final) [3]
+- **ICS final de diciembre de 2026:** 56.4 (preliminar 55.7) (al 2026-12-18) [6]
+- **ICS final de noviembre de 2026:** 51.5 (Actuales 49.4, Expectativas 52.9) (al 2026-11-20) [1]
 - **Portal oficial:** data.sca.isr.umich.edu [1]
 
-## Estructura del índice de confianza del consumidor de la Universidad de Míchigan
+## Estructura y ciclo de publicación
 
-El índice de confianza del consumidor de la Universidad de Míchigan (ICS) lo elabora el programa de encuestas a consumidores (Surveys of Consumers) del Centro de Investigación de Encuestas de la Universidad de Míchigan, que realiza un seguimiento de las percepciones económicas de los hogares desde 1946.[1][5] Junto con el índice general de confianza del consumidor, la encuesta publica dos subíndices principales: el de condiciones económicas actuales y el índice de expectativas de los consumidores.[1]
+Elaborado por el programa Surveys of Consumers del Centro de Investigación de Encuestas de la Universidad de Míchigan desde 1946 (y mensualmente desde enero de 1978, con base en el primer trimestre de 1966 = 100), el Índice de Sentimiento del Consumidor resume las actitudes de los hogares sobre sus finanzas personales, las condiciones empresariales y las condiciones de compra de bienes duraderos.[1][8] Además del ICS principal, la encuesta publica las Condiciones Económicas Actuales y el Índice de Expectativas del Consumidor, así como las expectativas de inflación a un año y a cinco años.[1][6]
 
-Los informes de la encuesta recogen la opinión de los hogares sobre sus finanzas personales en el momento de la entrevista y de cara al próximo año, la coyuntura empresarial a corto y largo plazo y las condiciones para la compra de bienes duraderos. También hacen un seguimiento de las expectativas de inflación a un año y a largo plazo.[5][6][7] Las tablas de datos desglosan además los resultados por edad, ingresos, nivel educativo, región geográfica, género, partido político y terciles de tenencia de acciones.[1][8]
+Cada mes sigue un ciclo de publicación en dos pasos: una lectura preliminar basada en las primeras entrevistas, seguida aproximadamente dos semanas después por una lectura final que refleja la muestra mensual completa.[3][8] Las tablas publicadas también desglosan los resultados por edad, ingresos, educación, región, género, afiliación partidista y terciles de propiedad de acciones.[1][2][5]
 
-## Publicación de resultados preliminares y definitivos
+## Resultados finales de diciembre de 2026 (publicados el 18 de diciembre)
 
-El índice de confianza del consumidor de la Universidad de Míchigan se publica dos veces al mes: primero se difunde un dato preliminar y después se publica el informe mensual definitivo junto con un cuadernillo de datos.[3] Los informes preliminares resumen las entrevistas realizadas al comienzo del periodo de la encuesta. Por ejemplo, la publicación preliminar del 6 de noviembre de 2026 se basó en las entrevistas realizadas entre el 20 de octubre y el 2 de noviembre de 2026.[5]
+El 18 de diciembre de 2026, la lectura final de diciembre de Míchigan subió a **56.4**, por encima tanto de la lectura preliminar de diciembre de **55.7** (que los economistas encuestados por Reuters esperaban que no se revisara) como de la lectura final de noviembre de 2026 de **51.5**.[6][7][8] La cifra de 56.4 igualó la de enero de 2026 y fue el nivel más alto del índice desde febrero de 2026 (56.6).[8]
 
-Los resultados definitivos incorporan la muestra completa de entrevistas del mes. Así ocurrió con los informes definitivos del 25 de septiembre y del 23 de octubre de 2026. En este último, el índice de confianza del consumidor se situó en 48,0, el subíndice de condiciones económicas actuales en 46,7 y el índice de expectativas de los consumidores en 48,8.[1][3][7]
+| Indicador | Final nov. 2026 | Final dic. 2026 | Cambio mensual |
+| --- | --- | --- | --- |
+| Índice de Sentimiento del Consumidor | 51.5 | 56.4 | +4.9 puntos |
+| Condiciones Económicas Actuales | 49.4 | 52.9 | +3.5 puntos |
+| Índice de Expectativas del Consumidor | 52.9 | 58.7 | +5.8 puntos |
+| Expectativas de inflación a un año | 3.7% | 3.5% | -0.2 pp |
+| Expectativas de inflación a cinco años | 3.3% | 3.2% | -0.1 pp |
 
-## Confianza del consumidor y expectativas de inflación en 2026
+En comparación con diciembre de 2025 (52.9), el sentimiento general subió 3.5 puntos interanuales.[8] La directora de la encuesta, Joanne Hsu, advirtió que la mejora seguía siendo «tentativa». Señaló que, por primera vez en 2026, los consumidores que expresaban incertidumbre sobre las condiciones empresariales en los próximos 12 meses superaban a quienes esperaban malas condiciones, mientras que los descuentos de las fiestas ofrecieron un alivio temporal en las condiciones de compra de bienes duraderos.[6]
 
-A lo largo del otoño de 2026, los informes del índice de confianza del consumidor de la Universidad de Míchigan reflejaron el persistente malestar de los hogares por los precios elevados y el coste de vida.[5][6][7] En los resultados definitivos de septiembre de 2026, la confianza cayó a su nivel más bajo en cuatro meses, un 15 % por debajo del registrado en enero de 2026. Las expectativas de inflación a un año subieron al 4,6 % y las de largo plazo se situaron en el 3,4 %.[7]
+## Trayectoria mensual completa de 2026
 
-Según los resultados preliminares del 9 de octubre de 2026, la confianza bajó 1,8 puntos respecto a septiembre, mientras que las expectativas de inflación a un año subieron al 4,7 % y las de largo plazo alcanzaron el 3,5 %.[6] En los resultados preliminares del 6 de noviembre de 2026, la confianza subió alrededor de un 6 % y las expectativas de inflación bajaron al 4,3 % a un año y al 3,4 % a largo plazo. Alrededor del 57 % de los encuestados señaló espontáneamente que los precios elevados estaban reduciendo su nivel de vida.[5] El 4 de diciembre de 2026, la Universidad de Míchigan publicó un gráfico especial titulado «La confianza sube, pero sigue por debajo de los niveles de enero y febrero de 2026», junto con suplementos actualizados de las tablas sobre tenencia de acciones y partido político.[1][4][8]
+| Mes | ICS | Mes | ICS |
+| --- | --- | --- | --- |
+| ene. 2026 | 56.4 | jul. 2026 | 55.2 |
+| feb. 2026 | 56.6 | ago. 2026 | 51.7 |
+| mar. 2026 | 53.3 | sep. 2026 | 48.1 |
+| abr. 2026 | 49.8 | oct. 2026 | 48.0 |
+| may. 2026 | 44.8 | nov. 2026 | 51.5 |
+| jun. 2026 | 49.5 | dic. 2026 | 56.4 |
 
-## Alcance y límites de interpretación del índice
+Datos compilados a partir de los Surveys of Consumers de la Universidad de Míchigan a través de Stock Analysis.[8] Tras alcanzar su máximo de febrero de 2026 (56.6), antes del inicio del conflicto con Irán, el sentimiento cayó hasta 44.8 en mayo y regresó a 48.0 en octubre, antes de recuperarse a 51.5 en la lectura final de noviembre y a 56.4 en la final de diciembre.[4][6][8] En el informe final del 20 de noviembre de 2026, la mediana de las expectativas de inflación a un año ya había bajado del 4.7% de octubre al 3.7%, y las expectativas a largo plazo se habían moderado del 3.5% al 3.3%, aunque ambas seguían por encima de las lecturas de febrero de 2026 y de 2024.[4][6]
 
-El índice de confianza del consumidor de la Universidad de Míchigan mide las percepciones y expectativas declaradas por los propios hogares, en lugar de las ventas minoristas registradas o el gasto efectivo en consumo personal.[1][5] Las cifras preliminares pueden variar cuando se completa la muestra mensual, y los resultados de los distintos grupos demográficos o patrimoniales suelen divergir. En noviembre de 2026, por ejemplo, la confianza mejoró entre los hogares con patrimonio bajo o medio y cayó un 5 % entre los hogares con las carteras de acciones más grandes.[5][8]
+## Límites de interpretación y desfase de publicación
 
-Al 5 de diciembre de 2026, los informes publicados de la encuesta aún no confirmaban las cifras definitivas de diciembre de 2026 ni en qué medida la confianza de diciembre se traducía en gasto efectivo de los consumidores.[1][4]
+El Índice de Sentimiento del Consumidor recoge actitudes y expectativas autoinformadas de los hogares, no las ventas minoristas reales, el gasto de consumo personal efectivo ni los resultados futuros de la inflación.[1][6] Reuters señaló que, a pesar del repunte de diciembre, los consumidores seguían afirmando de forma abrumadora que la inflación, y no el desempleo, sería la mayor dificultad en el próximo uno a dos años.[6]
+
+Tenga en cuenta también un desfase en la actualización del portal al 19 de diciembre de 2026: mientras que `data.sca.isr.umich.edu` publicó el 18 de diciembre de 2026 anexos de tablas sobre las variables de propiedad de acciones y afiliación partidista, su cuadro de resumen principal seguía mostrando las cifras finales de noviembre de 2026 (51.5 / 49.4 / 52.9). La cifra principal final de diciembre (56.4) se confirmó mediante informes de Reuters y Stock Analysis.[1][5][6][8] Las trayectorias futuras del gasto real y la inflación no pueden predecirse solo con esta encuesta.
 
 ## Preguntas frecuentes
 
-### ¿Qué mide el índice de confianza del consumidor de la Universidad de Míchigan?
+### ¿Cuál es la diferencia entre 51.5, 55.7 y 56.4 en los informes de diciembre de 2026?
 
-Mide cómo perciben los hogares estadounidenses sus finanzas personales, la coyuntura empresarial general y las condiciones para la compra de bienes duraderos. Resume estas percepciones en el índice general de confianza del consumidor y en dos subíndices: el de condiciones económicas actuales y el índice de expectativas de los consumidores. [1][6]
+51.5 es la lectura final de noviembre de 2026, 55.7 es la lectura preliminar de diciembre de 2026 publicada dos semanas antes, y 56.4 es la lectura final de diciembre de 2026 publicada el 18 de diciembre de 2026. [1][6][8]
 
-### ¿En qué se diferencian los resultados preliminares y definitivos de la encuesta de la Universidad de Míchigan?
+### ¿Cómo se movieron los dos subíndices de Míchigan en diciembre de 2026?
 
-Cada mes, el Centro de Investigación de Encuestas publica primero un informe preliminar basado en las entrevistas de la primera parte del mes. Más adelante ese mismo mes, publica los resultados definitivos y un cuadernillo de datos que incorporan la muestra mensual completa de entrevistas. [3][5]
+Las Condiciones Económicas Actuales subieron de 49.4 en noviembre a 52.9 en diciembre (+3.5 puntos), y el Índice de Expectativas del Consumidor subió de 52.9 a 58.7 (+5.8 puntos). [8]
 
-### ¿Qué mostró el gráfico de la Universidad de Míchigan del 4 de diciembre de 2026?
+### ¿Cómo estaban las expectativas de inflación en diciembre de 2026?
 
-El gráfico especial del 4 de diciembre de 2026 mostró que la confianza del consumidor aumentó respecto al mes anterior, aunque seguía por debajo de los niveles de enero y febrero de 2026. [4]
+Las expectativas de inflación a un año se situaron en 3.5% (sin cambios respecto a la preliminar de diciembre y por debajo del 3.7% final de noviembre), y las de cinco años en 3.2% (por debajo del 3.3% final de noviembre). [4][6]
 
-### ¿La encuesta de la Universidad de Míchigan también hace un seguimiento de las expectativas de inflación?
+### ¿Puede el índice pronosticar el gasto futuro de los consumidores o la inflación?
 
-Sí. Las publicaciones mensuales incluyen las expectativas de inflación de los consumidores a un año y a largo plazo. En los resultados preliminares del 6 de noviembre de 2026, se situaron en el 4,3 % y el 3,4 %, respectivamente. [5][6]
+No. Mide el sentimiento y las expectativas de los hogares a partir de entrevistas, no las ventas minoristas reales, el gasto de consumo personal efectivo ni las cifras oficiales de inflación. [1][6]
 
 ## Frases citables
 
-- El programa de encuestas a consumidores (Surveys of Consumers) de la Universidad de Míchigan realiza un seguimiento de las percepciones económicas de los hogares estadounidenses desde 1946. [1]
-- La encuesta publica el índice general de confianza del consumidor junto con el subíndice de condiciones económicas actuales y el índice de expectativas de los consumidores. [1]
-- En octubre de 2026, el índice de confianza del consumidor se situó en 48,0, el subíndice de condiciones económicas actuales en 46,7 y el índice de expectativas de los consumidores en 48,8. [1]
-- En el informe preliminar del 6 de noviembre de 2026, alrededor del 57 % de los encuestados señaló espontáneamente que los precios elevados estaban reduciendo su nivel de vida. [5]
-- El 4 de diciembre de 2026, la Universidad de Míchigan publicó un gráfico que mostraba un repunte de la confianza del consumidor, que seguía por debajo de los niveles de enero y febrero de 2026. [4]
+- La lectura final de diciembre de 2026 del Índice de Sentimiento del Consumidor de la Universidad de Míchigan subió a 56.4, frente a la estimación preliminar de diciembre de 55.7 y la lectura final de noviembre de 2026 de 51.5. [6][7][8]
+- En los resultados finales de diciembre de 2026, las Condiciones Económicas Actuales subieron de 49.4 a 52.9 y las Expectativas del Consumidor subieron de 52.9 a 58.7. [8]
+- Las expectativas de inflación a un año para diciembre de 2026 fueron de 3.5% (frente al 3.7% final de noviembre) y las de cinco años fueron de 3.2% (frente al 3.3% final de noviembre). [4][6]
+- La lectura de 56.4 de diciembre de 2026 estuvo 3.5 puntos por encima de diciembre de 2025 (52.9) y fue la más alta desde febrero de 2026 (56.6). [8]
+- El portal de datos del Centro de Investigación de Encuestas publicó el 18 de diciembre de 2026 anexos de tablas sobre propiedad de acciones y afiliación partidista, pero el 19 de diciembre seguía mostrando en su cuadro de resumen los valores principales finales de noviembre de 2026 (51.5 / 49.4 / 52.9). [1][5]
+- La directora de la encuesta, Joanne Hsu, describió el aumento de diciembre como tentativo en medio de una incertidumbre considerable sobre las perspectivas económicas. [6]
 
 ## Cronología
 
-- 1946: El Centro de Investigación de Encuestas de la Universidad de Míchigan inicia la serie de encuestas a consumidores (Surveys of Consumers). [1]
-- 2026-09-25: Los resultados definitivos de septiembre de 2026 muestran que la confianza cayó un 15 % respecto a enero de 2026 y que las expectativas de inflación a un año se situaron en el 4,6 %. [7]
-- 2026-10-23: Los resultados definitivos de octubre de 2026 sitúan el índice de confianza del consumidor en 48,0. [1][3]
-- 2026-11-06: Los resultados preliminares de noviembre de 2026 muestran que la confianza aumentó alrededor de un 6 % y que las expectativas de inflación a un año bajaron al 4,3 %. [5]
-- 2026-12-04: La Universidad de Míchigan publica un gráfico especial que muestra que la confianza subió en diciembre, aunque seguía por debajo de los niveles de enero y febrero de 2026. [4][8]
+- 1946: El Centro de Investigación de Encuestas de la Universidad de Míchigan inicia la serie Surveys of Consumers (mensual desde enero de 1978). [1][8]
+- 2026-02: Se registra la lectura máxima de 2026, de 56.6, antes del inicio del conflicto con Irán. [4][8]
+- 2026-05: El índice alcanza su mínimo de 2026, de 44.8. [8]
+- 2026-10-23: Se registra la lectura final de octubre de 2026, de 48.0. [1][8]
+- 2026-11-20: Se publican los resultados finales de noviembre de 2026, de 51.5, con las expectativas de inflación a un año bajando del 4.7% al 3.7%. [1][4]
+- 2026-12-18: La lectura final de diciembre de 2026 sube a 56.4 (desde 55.7 preliminar), junto con los anexos actualizados de tablas sobre propiedad de acciones y afiliación partidista. [1][5][6][8]
 
 ## Fuentes
 
-1. Surveys of Consumers. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/ (consultado 2026-12-05; tier 3: official site)
-2. Surveys of Consumers Release. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/release.php (consultado 2026-12-05; tier 3: official site)
-3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (consultado 2026-12-05; tier 3: official site)
-4. Sentiment Climbs But Remains Below January and February 2026. University of Michigan. publicado 2026-12-04. https://data.sca.isr.umich.edu/get-special-chart.php?f=pdf&k=c73f3766e9dc6ab96ef1047cefe4d585a6a3de1d8f0f9a06703df792b06f16af&n=82708 (consultado 2026-12-05; tier 3: official site)
-5. Preliminary results from the November 2026 survey. Survey Research Center, University of Michigan. publicado 2026-11-06. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82531 (consultado 2026-12-05; tier 3: official site)
-6. Preliminary results from the October 2026 survey. Survey Research Center, University of Michigan. publicado 2026-10-09. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82235 (consultado 2026-12-05; tier 3: official site)
-7. September 2026 survey results. Survey Research Center, University of Michigan. publicado 2026-09-25. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82114 (consultado 2026-12-05; tier 3: official site)
-8. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. publicado 2026-12-04. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82648 (consultado 2026-12-05; tier 3: official site)
+1. Surveys of Consumers. Survey Research Center, University of Michigan. publicado 2026-12-18. https://data.sca.isr.umich.edu/ (consultado 2026-12-19; tier 3: official site)
+2. Surveys of Consumers - Time Series Data. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/data-archive/mine.php (consultado 2026-12-19; tier 3: official site)
+3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (consultado 2026-12-19; tier 3: official site)
+4. November 2026 survey results. Survey Research Center, University of Michigan. publicado 2026-11-20. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82645 (consultado 2026-12-19; tier 3: official site)
+5. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. publicado 2026-12-18. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82715 (consultado 2026-12-19; tier 3: official site)
+6. US consumer sentiment improves in December despite inflation concerns. ColoradoBiz (Reuters). publicado 2026-12-18. https://coloradobiz.com/us-consumer-sentiment-improves-in-december-inflation-concerns/ (consultado 2026-12-19; tier 2: academic or news)
+7. US consumer sentiment rises to 56.4 in December despite uncertainty. The Economic Times (Reuters). publicado 2026-12-18. https://economictimes.indiatimes.com/news/international/world-news/us-consumer-sentiment-rises-to-56-4-in-december-despite-uncertainty/articleshow/136857469.cms (consultado 2026-12-19; tier 2: academic or news)
+8. Michigan consumer sentiment index rises from 51.5 to 56.4 in December's final reading. Stock Analysis. publicado 2026-12-18. https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/ (consultado 2026-12-19; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "Índice de confianza del consumidor de la Universidad de Míchigan." Versión 772685ab, 2026-12-05. https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index
+Mimirwiki. "Índice de Sentimiento del Consumidor de la Universidad de Míchigan." Versión 9f38f798, 2026-12-19. https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/es/wiki/university-of-michigan-consumer-sentiment-index)

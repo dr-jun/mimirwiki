@@ -4,8 +4,8 @@ subtitle: "Monthly U.S. household economic attitude index produced by the Univer
 canonical_url: https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index
 language: en
 page_class: concept
-revision_sha256: c8e0f22f25e3b0dd4b5337df64e33256734bcb26b03d2f81fa8c0bd90f2f6333
-date_modified: 2026-12-05
+revision_sha256: 89ca5eab736215ea5974ea715167083bd49734f86f2bdc12d31aabaa150233ad
+date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # University of Michigan Consumer Sentiment Index
 
-> The University of Michigan Consumer Sentiment Index (ICS) is a monthly survey-based measure of U.S. consumer attitudes published by the University of Michigan Survey Research Center, which has tracked consumer trends since 1946. Each month, the survey releases preliminary and final readings covering overall sentiment, Current Economic Conditions, and the Index of Consumer Expectations, alongside inflation expectations. On December 4, 2026, Michigan released a special chart showing December sentiment climbing while remaining below January and February 2026 levels.
+> On December 18, 2026, the Survey Research Center released its December 2026 final reading, with the headline Index of Consumer Sentiment rising to 56.4, revised up from the December preliminary estimate of 55.7 and up from November's final reading of 51.5. Both sub-indexes improved month over month (Current Economic Conditions 52.9, Consumer Expectations 58.7), while year-ahead inflation expectations held at 3.5% (down from 3.7% in November final). The survey tracks household perceptions, not realized consumer spending.
 
 The University of Michigan Consumer Sentiment Index (Index of Consumer Sentiment, ICS) is a monthly U.S. macroeconomic indicator published by the Survey Research Center at the University of Michigan based on household assessments of personal finances, business conditions, and buying conditions for durable goods.
 
@@ -39,95 +39,112 @@ The University of Michigan Consumer Sentiment Index (Index of Consumer Sentiment
 
 ## Key facts
 
-- **Publisher:** University of Michigan Survey Research Center [1]
-- **Survey History:** Operating since 1946 (over 75 years) [1]
-- **Core Sub-Indexes:** Current Economic Conditions, Consumer Expectations [1]
-- **Release Cadence:** Monthly preliminary and final reports [3]
-- **Dec 4, 2026 Chart:** Sentiment climbs, still below Jan-Feb 2026 (as of 2026-12-04) [4]
+- **December 2026 final ICS:** 56.4 (up from 55.7 prelim and 51.5 Nov final) [6]
+- **December 2026 sub-indexes:** Current Conditions 52.9; Expectations 58.7 [8]
+- **Inflation expectations (Dec):** 1-year 3.5% (Nov 3.7%); 5-year 3.2% (Nov 3.3%) [6]
+- **November 2026 final ICS:** 51.5 (Current 49.4, Expectations 52.9) [1]
+- **Survey history & base:** Since 1946; monthly since Jan 1978 (Q1 1966 = 100) [8]
 
 ## Basic facts
 
 - **Country:** United States [1]
 - **Institution:** Survey Research Center, University of Michigan [1]
-- **Survey Director:** Joanne Hsu, PhD [5]
-- **Series Start:** 1946 [1]
+- **Survey Director:** Joanne Hsu, PhD [4]
+- **Series Start:** 1946 (monthly since January 1978) [8]
 - **Frequency:** Monthly (preliminary and final) [3]
-- **October 2026 ICS:** 48.0 (Current 46.7, Expectations 48.8) (as of 2026-10-23) [1]
-- **Demographic Splits:** Age, income, education, region, gender, stock wealth [1]
+- **December 2026 Final ICS:** 56.4 (preliminary 55.7) (as of 2026-12-18) [6]
+- **November 2026 Final ICS:** 51.5 (Current 49.4, Expectations 52.9) (as of 2026-11-20) [1]
 - **Official Portal:** data.sca.isr.umich.edu [1]
 
-## University of Michigan Consumer Sentiment Index Structure
+## Structure and release cycle
 
-The University of Michigan Consumer Sentiment Index (ICS) is produced by the Surveys of Consumers program at the Survey Research Center, University of Michigan, which has monitored household economic attitudes since 1946.[1][5] Alongside the headline Index of Consumer Sentiment, the survey publishes two primary sub-indexes: Current Economic Conditions and the Index of Consumer Expectations.[1]
+Produced by the Surveys of Consumers program at the University of Michigan Survey Research Center since 1946 (and monthly since January 1978, indexed to Q1 1966 = 100), the Index of Consumer Sentiment summarizes household attitudes on personal finances, business conditions, and buying conditions for durable goods.[1][8] Alongside the headline ICS, the survey publishes Current Economic Conditions and the Index of Consumer Expectations, as well as year-ahead and five-year inflation expectations.[1][6]
 
-Survey reports evaluate household views on current and year-ahead personal finances, short-run and long-run business conditions, and buying conditions for durable goods, while also tracking year-ahead and long-run inflation expectations.[5][6][7] Data tables further disaggregate results by age, income, education, geographic region, gender, political party, and stock ownership terciles.[1][8]
+Each month follows a two-step release cycle: a preliminary reading based on early interviews, followed roughly two weeks later by a final reading reflecting the full monthly sample.[3][8] Published tables also break results down by age, income, education, region, gender, political party, and stock ownership terciles.[1][2][5]
 
-## Preliminary and Final Survey Releases
+## December 2026 final results (released December 18)
 
-The University of Michigan Consumer Sentiment Index is published twice each month as a preliminary reading followed by a final monthly report and data booklet.[3] Preliminary reports summarize interviews conducted early in the survey window; for example, the November 6, 2026 preliminary release reflected interviews conducted between October 20 and November 2, 2026.[5]
+On December 18, 2026, Michigan's final December reading rose to **56.4**, exceeding both the December preliminary reading of **55.7** (which Reuters-polled economists had expected to remain unrevised) and the November 2026 final reading of **51.5**.[6][7][8] The 56.4 reading matched January 2026 and marked the index's highest level since February 2026 (56.6).[8]
 
-Final results incorporate the complete monthly interview sample, such as the September 25, 2026 final report and the October 23, 2026 final report, which recorded an Index of Consumer Sentiment of 48.0, Current Economic Conditions of 46.7, and an Index of Consumer Expectations of 48.8.[1][3][7]
+| Measure | Nov 2026 final | Dec 2026 final | MoM change |
+| --- | --- | --- | --- |
+| Index of Consumer Sentiment | 51.5 | 56.4 | +4.9 pts |
+| Current Economic Conditions | 49.4 | 52.9 | +3.5 pts |
+| Index of Consumer Expectations | 52.9 | 58.7 | +5.8 pts |
+| Year-ahead inflation expectations | 3.7% | 3.5% | -0.2 pp |
+| Five-year inflation expectations | 3.3% | 3.2% | -0.1 pp |
 
-## 2026 Consumer Sentiment and Inflation Expectations
+Compared with December 2025 (52.9), headline sentiment rose 3.5 points year over year.[8] Survey director Joanne Hsu cautioned that the gain remained "tentative," noting that consumers expressing uncertainty over business conditions in the next 12 months outnumbered those expecting poor conditions for the first time in 2026, while holiday discounts offered temporary relief for durable-goods buying conditions.[6]
 
-Throughout autumn 2026, University of Michigan Consumer Sentiment Index reports documented persistent household frustration over high prices and living costs.[5][6][7] In the September 2026 final results, sentiment fell to a four-month low, down 15% from January 2026, with year-ahead inflation expectations rising to 4.6% and long-run expectations at 3.4%.[7]
+## Full 2026 monthly trajectory
 
-In the October 9, 2026 preliminary release, sentiment edged down 1.8 index points from September while year-ahead inflation expectations rose to 4.7% and long-run expectations reached 3.5%.[6] In the November 6, 2026 preliminary release, sentiment ticked up about 6% as year-ahead inflation expectations eased to 4.3% and long-run expectations to 3.4%, though about 57% of respondents spontaneously cited high prices eroding living standards.[5] On December 4, 2026, the University of Michigan published a special chart titled 'Sentiment Climbs But Remains Below January and February 2026' alongside updated stock ownership and political party table addenda.[1][4][8]
+| Month | ICS | Month | ICS |
+| --- | --- | --- | --- |
+| Jan 2026 | 56.4 | Jul 2026 | 55.2 |
+| Feb 2026 | 56.6 | Aug 2026 | 51.7 |
+| Mar 2026 | 53.3 | Sep 2026 | 48.1 |
+| Apr 2026 | 49.8 | Oct 2026 | 48.0 |
+| May 2026 | 44.8 | Nov 2026 | 51.5 |
+| Jun 2026 | 49.5 | Dec 2026 | 56.4 |
 
-## Scope and Interpretation Limits of the Index
+Data compiled from the University of Michigan Surveys of Consumers via Stock Analysis.[8] After peaking in February 2026 (56.6) prior to the start of the Iran conflict, sentiment fell as low as 44.8 in May and returned to 48.0 in October before rebounding to 51.5 in November final and 56.4 in December final.[4][6][8] In the November 20, 2026 final report, median year-ahead inflation expectations had already dropped from 4.7% in October to 3.7%, and long-run expectations eased from 3.5% to 3.3%, though both remained above February 2026 and 2024 readings.[4][6]
 
-The University of Michigan Consumer Sentiment Index measures self-reported household perceptions and expectations rather than realized retail sales or actual personal consumption expenditures.[1][5] Preliminary figures can change when the final monthly sample is completed, and demographic or wealth subgroups frequently diverge, as seen in November 2026 when sentiment improved for lower- and middle-wealth households but fell 5% among households with the largest stock portfolios.[5][8]
+## Interpretation limits and release lag
 
-As of December 5, 2026, final December 2026 figures and the degree to which December sentiment translates into realized consumer spending remain unconfirmed in the published survey releases.[1][4]
+The Index of Consumer Sentiment captures self-reported household attitudes and expectations rather than realized retail sales, personal consumption expenditures, or future inflation outcomes.[1][6] Reuters noted that despite December's uptick, consumers continued to report overwhelmingly that inflation, rather than unemployment, would pose the greater hardship over the next one to two years.[6]
+
+Note also a portal update lag as of December 19, 2026: while `data.sca.isr.umich.edu` posted December 18, 2026 table addenda for stock ownership and political party variables, its headline summary box still displayed the November 2026 final figures (51.5 / 49.4 / 52.9), while December's final headline (56.4) was confirmed via Reuters and Stock Analysis reporting.[1][5][6][8] Future actual spending and inflation paths cannot be predicted from this survey alone.
 
 ## Frequently asked questions
 
-### What does the University of Michigan Consumer Sentiment Index measure?
+### What is the difference between 51.5, 55.7, and 56.4 in December 2026 reports?
 
-It measures U.S. household attitudes toward personal finances, overall business conditions, and buying conditions for durable goods, summarizing them in the headline Index of Consumer Sentiment and two sub-indexes: Current Economic Conditions and the Index of Consumer Expectations. [1][6]
+51.5 is the November 2026 final reading, 55.7 is the December 2026 preliminary reading released two weeks earlier, and 56.4 is the December 2026 final reading released on December 18, 2026. [1][6][8]
 
-### How do preliminary and final Michigan sentiment releases differ?
+### How did the two Michigan sub-indexes move in December 2026?
 
-Each month, the Survey Research Center first publishes a preliminary report based on early-month interviews, followed later in the month by final results and a data booklet incorporating the full monthly interview sample. [3][5]
+Current Economic Conditions rose from 49.4 in November to 52.9 in December (+3.5 points), and the Index of Consumer Expectations rose from 52.9 to 58.7 (+5.8 points). [8]
 
-### What did the December 4, 2026 University of Michigan chart show?
+### Where did December 2026 inflation expectations stand?
 
-The December 4, 2026 special chart indicated that consumer sentiment climbed relative to the prior month while remaining below its January and February 2026 levels. [4]
+One-year inflation expectations stood at 3.5% (unchanged from December preliminary and down from 3.7% in November final), and five-year expectations stood at 3.2% (down from 3.3% in November final). [4][6]
 
-### Does the Michigan survey also track inflation expectations?
+### Can the index forecast future consumer spending or inflation?
 
-Yes. Monthly releases report both year-ahead and long-run consumer inflation expectations, which stood at 4.3% and 3.4% respectively in the November 6, 2026 preliminary release. [5][6]
+No. It measures household sentiment and expectations from survey interviews, not realized retail sales, personal consumption expenditures, or official inflation prints. [1][6]
 
 ## Quotable sentences
 
-- The University of Michigan Surveys of Consumers has monitored U.S. household economic attitudes since 1946. [1]
-- The survey publishes the headline Index of Consumer Sentiment alongside Current Economic Conditions and the Index of Consumer Expectations. [1]
-- In October 2026, the Index of Consumer Sentiment stood at 48.0, with Current Economic Conditions at 46.7 and the Index of Consumer Expectations at 48.8. [1]
-- In the November 6, 2026 preliminary report, about 57% of respondents spontaneously reported that high prices were eroding their living standards. [5]
-- On December 4, 2026, the University of Michigan published a chart showing consumer sentiment climbing while remaining below January and February 2026 levels. [4]
+- The University of Michigan Consumer Sentiment Index final reading for December 2026 rose to 56.4, up from the December preliminary estimate of 55.7 and the November 2026 final reading of 51.5. [6][7][8]
+- In December 2026 final results, Current Economic Conditions climbed from 49.4 to 52.9 and Consumer Expectations rose from 52.9 to 58.7. [8]
+- December 2026 year-ahead inflation expectations were 3.5% (down from 3.7% in November final) and five-year expectations were 3.2% (down from 3.3% in November final). [4][6]
+- The December 2026 reading of 56.4 was 3.5 points above December 2025 (52.9) and the highest reading since February 2026 (56.6). [8]
+- The Survey Research Center's data portal posted December 18, 2026 addenda tables on stock ownership and political party while still displaying November 2026 final headline values (51.5 / 49.4 / 52.9) in its summary box on December 19. [1][5]
+- Survey director Joanne Hsu described the December increase as tentative amid substantial uncertainty over the economic outlook. [6]
 
 ## Timeline
 
-- 1946: The University of Michigan Survey Research Center begins the Surveys of Consumers series. [1]
-- 2026-09-25: September 2026 final results show sentiment down 15% from January 2026, with year-ahead inflation expectations at 4.6%. [7]
-- 2026-10-23: October 2026 final results record an Index of Consumer Sentiment of 48.0. [1][3]
-- 2026-11-06: November 2026 preliminary results show sentiment rising about 6% as year-ahead inflation expectations ease to 4.3%. [5]
-- 2026-12-04: University of Michigan releases a special chart showing December sentiment climbing but remaining below January and February 2026 levels. [4][8]
+- 1946: University of Michigan Survey Research Center begins the Surveys of Consumers series (monthly since January 1978). [1][8]
+- 2026-02: 2026 peak reading of 56.6 recorded prior to the start of the Iran conflict. [4][8]
+- 2026-05: Index reaches its 2026 low of 44.8. [8]
+- 2026-10-23: October 2026 final reading recorded at 48.0. [1][8]
+- 2026-11-20: November 2026 final results published at 51.5, with year-ahead inflation expectations dropping from 4.7% to 3.7%. [1][4]
+- 2026-12-18: December 2026 final reading rises to 56.4 (up from 55.7 preliminary), alongside updated stock-ownership and political-party table addenda. [1][5][6][8]
 
 ## Sources
 
-1. Surveys of Consumers. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/ (checked 2026-12-05; tier 3: official site)
-2. Surveys of Consumers Release. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/release.php (checked 2026-12-05; tier 3: official site)
-3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (checked 2026-12-05; tier 3: official site)
-4. Sentiment Climbs But Remains Below January and February 2026. University of Michigan. published 2026-12-04. https://data.sca.isr.umich.edu/get-special-chart.php?f=pdf&k=c73f3766e9dc6ab96ef1047cefe4d585a6a3de1d8f0f9a06703df792b06f16af&n=82708 (checked 2026-12-05; tier 3: official site)
-5. Preliminary results from the November 2026 survey. Survey Research Center, University of Michigan. published 2026-11-06. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82531 (checked 2026-12-05; tier 3: official site)
-6. Preliminary results from the October 2026 survey. Survey Research Center, University of Michigan. published 2026-10-09. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82235 (checked 2026-12-05; tier 3: official site)
-7. September 2026 survey results. Survey Research Center, University of Michigan. published 2026-09-25. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82114 (checked 2026-12-05; tier 3: official site)
-8. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. published 2026-12-04. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82648 (checked 2026-12-05; tier 3: official site)
+1. Surveys of Consumers. Survey Research Center, University of Michigan. published 2026-12-18. https://data.sca.isr.umich.edu/ (checked 2026-12-19; tier 3: official site)
+2. Surveys of Consumers - Time Series Data. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/data-archive/mine.php (checked 2026-12-19; tier 3: official site)
+3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (checked 2026-12-19; tier 3: official site)
+4. November 2026 survey results. Survey Research Center, University of Michigan. published 2026-11-20. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82645 (checked 2026-12-19; tier 3: official site)
+5. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. published 2026-12-18. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82715 (checked 2026-12-19; tier 3: official site)
+6. US consumer sentiment improves in December despite inflation concerns. ColoradoBiz (Reuters). published 2026-12-18. https://coloradobiz.com/us-consumer-sentiment-improves-in-december-inflation-concerns/ (checked 2026-12-19; tier 2: academic or news)
+7. US consumer sentiment rises to 56.4 in December despite uncertainty. The Economic Times (Reuters). published 2026-12-18. https://economictimes.indiatimes.com/news/international/world-news/us-consumer-sentiment-rises-to-56-4-in-december-despite-uncertainty/articleshow/136857469.cms (checked 2026-12-19; tier 2: academic or news)
+8. Michigan consumer sentiment index rises from 51.5 to 56.4 in December's final reading. Stock Analysis. published 2026-12-18. https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/ (checked 2026-12-19; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "University of Michigan Consumer Sentiment Index." Version c8e0f22f, 2026-12-05. https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index
+Mimirwiki. "University of Michigan Consumer Sentiment Index." Version 89ca5eab, 2026-12-19. https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/wiki/university-of-michigan-consumer-sentiment-index)

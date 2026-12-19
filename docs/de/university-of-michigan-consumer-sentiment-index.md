@@ -1,11 +1,11 @@
 ---
-title: "Verbraucherstimmungsindex der University of Michigan"
-subtitle: "Monatlicher Index des Survey Research Center der University of Michigan zur wirtschaftlichen Einschätzung der US-Haushalte"
+title: "University of Michigan Consumer Sentiment Index (Verbraucherstimmungsindex der University of Michigan)"
+subtitle: "Monatlicher Index zur Einschätzung der wirtschaftlichen Lage durch US-amerikanische Haushalte, erstellt vom Survey Research Center der University of Michigan"
 canonical_url: https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index
 language: de
 page_class: concept
-revision_sha256: a97a9dd73b5f2657f5879928255327a2f13c6178c00e9389dd838db07ec99733
-date_modified: 2026-12-05
+revision_sha256: 8448aae94eb83fb5de3ab0c75448216b507087f38642ac4c9a8d85a6c790066c
+date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
 alternates:
@@ -29,105 +29,122 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index)
 
-# Verbraucherstimmungsindex der University of Michigan
+# University of Michigan Consumer Sentiment Index (Verbraucherstimmungsindex der University of Michigan)
 
-> Der Verbraucherstimmungsindex der University of Michigan (ICS) misst monatlich die Stimmung der US-Verbraucher. Das Survey Research Center der Universität verfolgt diese Entwicklung seit 1946. Die vorläufigen und endgültigen Monatsberichte enthalten den Gesamtindex, die Teilindizes zur aktuellen Wirtschaftslage und zu den Verbrauchererwartungen sowie die Inflationserwartungen. Eine Sondergrafik vom 4. Dezember 2026 zeigte einen Anstieg der Verbraucherstimmung im Dezember, die weiterhin unter dem Stand von Januar und Februar 2026 lag.
+> Am 18. Dezember 2026 veröffentlichte das Survey Research Center den endgültigen Wert für Dezember 2026: Der Index of Consumer Sentiment stieg auf 56,4 und wurde gegenüber dem vorläufigen Dezemberwert von 55,7 nach oben revidiert. Der endgültige Wert für November lag bei 51,5. Beide Teilindizes verbesserten sich gegenüber dem Vormonat (aktuelle wirtschaftliche Lage 52,9, Verbrauchererwartungen 58,7). Die Inflationserwartungen für das kommende Jahr blieben bei 3,5 % (endgültiger Wert November: 3,7 %). Die Umfrage erfasst die Wahrnehmung der Haushalte, nicht die tatsächlichen Konsumausgaben.
 
-Der Verbraucherstimmungsindex der University of Michigan (Index of Consumer Sentiment, ICS) ist ein monatlicher makroökonomischer Indikator für die USA. Das Survey Research Center der University of Michigan veröffentlicht ihn auf Grundlage der Einschätzungen privater Haushalte zu ihrer finanziellen Lage, zur Geschäftslage und zu den Kaufbedingungen für langlebige Konsumgüter.
+Der University of Michigan Consumer Sentiment Index (Index of Consumer Sentiment, ICS) ist ein monatlicher makroökonomischer Indikator der Vereinigten Staaten. Er wird vom Survey Research Center der University of Michigan veröffentlicht und beruht auf Einschätzungen der Haushalte zu ihrer persönlichen finanziellen Lage, zu den Geschäftsbedingungen und zu den Kaufbedingungen für langlebige Konsumgüter.
 
-**Auch bekannt als:** Index of Consumer Sentiment, ICS, Michigan-Verbraucherstimmung, UMCSI
+**Auch bekannt als:** Index of Consumer Sentiment (Verbraucherstimmungsindex), ICS, Michigan Consumer Sentiment, UMCSI
 
 ## Wichtige Fakten
 
-- **Herausgeber:** Survey Research Center der University of Michigan [1]
-- **Erhebung seit:** 1946 (seit mehr als 75 Jahren) [1]
-- **Wichtigste Teilindizes:** Aktuelle Wirtschaftslage und Verbrauchererwartungen [1]
-- **Veröffentlichungsrhythmus:** Monatliche vorläufige und endgültige Berichte [3]
-- **Grafik vom 4. Dezember 2026:** Verbraucherstimmung steigt, bleibt unter dem Stand von Januar und Februar 2026 (Stand 2026-12-04) [4]
+- **Endgültiger ICS Dezember 2026:** 56,4 (vorläufig 55,7; endgültig November 51,5) [6]
+- **Teilindizes Dezember 2026:** Aktuelle Lage 52,9; Erwartungen 58,7 [8]
+- **Inflationserwartungen (Dezember):** 1 Jahr 3,5 % (November 3,7 %); 5 Jahre 3,2 % (November 3,3 %) [6]
+- **Endgültiger ICS November 2026:** 51,5 (aktuelle Lage 49,4, Erwartungen 52,9) [1]
+- **Datenreihe und Basis:** seit 1946; monatlich seit Januar 1978 (Q1 1966 = 100) [8]
 
 ## Grunddaten
 
 - **Land:** Vereinigte Staaten [1]
-- **Institution:** Survey Research Center der University of Michigan [1]
-- **Leitung der Erhebung:** Joanne Hsu, PhD [5]
-- **Beginn der Zeitreihe:** 1946 [1]
-- **Häufigkeit:** Monatlich (vorläufige und endgültige Ergebnisse) [3]
-- **ICS im Oktober 2026:** 48,0 (aktuelle Wirtschaftslage 46,7, Verbrauchererwartungen 48,8) (Stand 2026-10-23) [1]
-- **Aufschlüsselung nach Merkmalen:** Alter, Einkommen, Bildung, Region, Geschlecht und Aktienvermögen [1]
-- **Offizielles Datenportal:** data.sca.isr.umich.edu [1]
+- **Institution:** Survey Research Center, University of Michigan [1]
+- **Umfrageleitung:** Joanne Hsu, PhD [4]
+- **Beginn der Reihe:** 1946 (monatlich seit Januar 1978) [8]
+- **Häufigkeit:** Monatlich (vorläufig und endgültig) [3]
+- **Endgültiger ICS Dezember 2026:** 56,4 (vorläufig 55,7) (Stand 2026-12-18) [6]
+- **Endgültiger ICS November 2026:** 51,5 (aktuelle Lage 49,4, Erwartungen 52,9) (Stand 2026-11-20) [1]
+- **Offizielles Portal:** data.sca.isr.umich.edu [1]
 
-## Aufbau des Verbraucherstimmungsindex der University of Michigan
+## Aufbau und Veröffentlichungsrhythmus
 
-Der Verbraucherstimmungsindex der University of Michigan (ICS) wird im Rahmen des Programms Surveys of Consumers am Survey Research Center der Universität erstellt. Das Programm erfasst seit 1946 die wirtschaftlichen Einschätzungen privater Haushalte.[1][5] Neben dem Gesamtindex zur Verbraucherstimmung veröffentlicht es zwei zentrale Teilindizes: den Index zur aktuellen Wirtschaftslage (Current Economic Conditions) und den Index der Verbrauchererwartungen (Index of Consumer Expectations).[1]
+Der Index of Consumer Sentiment wird seit 1946 im Rahmen des Programms Surveys of Consumers am Survey Research Center der University of Michigan erstellt (monatlich seit Januar 1978, indexiert auf Q1 1966 = 100). Er fasst die Einstellungen der Haushalte zu ihrer persönlichen finanziellen Lage, zu den Geschäftsbedingungen und zu den Kaufbedingungen für langlebige Konsumgüter zusammen.[1][8] Neben dem Gesamtindex veröffentlicht die Umfrage die aktuelle wirtschaftliche Lage und den Index der Verbrauchererwartungen sowie die Inflationserwartungen für das kommende Jahr und für die nächsten fünf Jahre.[1][6]
 
-Die Erhebungsberichte werten aus, wie die Haushalte ihre gegenwärtige finanzielle Lage und ihre finanzielle Lage in einem Jahr, die kurz- und langfristige Geschäftslage sowie die Kaufbedingungen für langlebige Konsumgüter einschätzen. Außerdem erfassen sie die Inflationserwartungen für die kommenden zwölf Monate und für die längere Frist.[5][6][7] Die Datentabellen schlüsseln die Ergebnisse weiter nach Alter, Einkommen, Bildung, geografischer Region, Geschlecht, Parteizugehörigkeit und Dritteln nach Aktienbesitz auf.[1][8]
+Jeder Monat folgt einem zweistufigen Veröffentlichungsrhythmus: Zunächst erscheint ein vorläufiger Wert auf Basis früher Interviews, etwa zwei Wochen später folgt der endgültige Wert, der die vollständige Monatsstichprobe berücksichtigt.[3][8] Die veröffentlichten Tabellen schlüsseln die Ergebnisse zudem nach Alter, Einkommen, Bildung, Region, Geschlecht, politischer Partei und Terzilen des Aktienbesitzes auf.[1][2][5]
 
-## Vorläufige und endgültige Erhebungsergebnisse
+## Endgültige Ergebnisse für Dezember 2026 (veröffentlicht am 18. Dezember)
 
-Der Verbraucherstimmungsindex der University of Michigan wird zweimal im Monat veröffentlicht. Auf einen vorläufigen Indexwert folgen der endgültige Monatsbericht und ein Tabellenband.[3] Die vorläufigen Berichte fassen die Interviews aus der frühen Phase des Erhebungszeitraums zusammen. So beruhte die vorläufige Veröffentlichung vom 6. November 2026 auf Interviews, die vom 20. Oktober bis zum 2. November 2026 geführt wurden.[5]
+Am 18. Dezember 2026 stieg der endgültige Wert für Dezember auf **56,4**. Er übertraf damit sowohl den vorläufigen Dezemberwert von **55,7**, von dem Reuters-befragte Volkswirte erwartet hatten, dass er unverändert bleibt, als auch den endgültigen Wert für November 2026 von **51,5**.[6][7][8] Der Wert von 56,4 entsprach dem Januar-2026-Wert und war der höchste Stand des Index seit Februar 2026 (56,6).[8]
 
-Die endgültigen Ergebnisse berücksichtigen alle Interviews der jeweiligen Monatserhebung. Dazu zählen die Abschlussberichte vom 25. September und 23. Oktober 2026. Der Oktoberbericht wies für den Gesamtindex 48,0 Punkte, für den Teilindex zur aktuellen Wirtschaftslage 46,7 Punkte und für den Index der Verbrauchererwartungen 48,8 Punkte aus.[1][3][7]
+| Kennzahl | Nov. 2026 (endgültig) | Dez. 2026 (endgültig) | Veränderung zum Vormonat |
+| --- | --- | --- | --- |
+| Index of Consumer Sentiment | 51,5 | 56,4 | +4,9 Punkte |
+| Aktuelle wirtschaftliche Lage | 49,4 | 52,9 | +3,5 Punkte |
+| Index der Verbrauchererwartungen | 52,9 | 58,7 | +5,8 Punkte |
+| Inflationserwartungen für das kommende Jahr | 3,7 % | 3,5 % | -0,2 Prozentpunkte |
+| Inflationserwartungen für die nächsten fünf Jahre | 3,3 % | 3,2 % | -0,1 Prozentpunkte |
 
-## Verbraucherstimmung und Inflationserwartungen im Jahr 2026
+Im Vergleich zu Dezember 2025 (52,9) lag die Stimmung um 3,5 Punkte höher.[8] Die Umfrageleiterin bzw. der Umfrageleiter Joanne Hsu warnte, dass der Anstieg vorläufig sei. Erstmals im Jahr 2026 überwogen Verbraucher, die Unsicherheit über die Geschäftslage in den nächsten zwölf Monaten äußerten, die Zahl derjenigen, die eine schlechte Lage erwarteten. Zugleich boten Feiertagsrabatte vorübergehende Entlastung bei den Kaufbedingungen für langlebige Konsumgüter.[6]
 
-Die Berichte zum Verbraucherstimmungsindex der University of Michigan dokumentierten im Herbst 2026 anhaltende Unzufriedenheit der Haushalte mit hohen Preisen und Lebenshaltungskosten.[5][6][7] Den endgültigen Septemberergebnissen zufolge fiel die Verbraucherstimmung auf den niedrigsten Stand seit vier Monaten und lag 15 % unter dem Wert von Januar 2026. Die Inflationserwartungen für die kommenden zwölf Monate stiegen auf 4,6 %, die langfristigen Erwartungen lagen bei 3,4 %.[7]
+## Monatlicher Verlauf 2026
 
-Laut der vorläufigen Veröffentlichung vom 9. Oktober 2026 sank die Verbraucherstimmung gegenüber September leicht um 1,8 Indexpunkte. Die Inflationserwartungen für die kommenden zwölf Monate stiegen auf 4,7 %, die langfristigen Erwartungen erreichten 3,5 %.[6] Die vorläufige Veröffentlichung vom 6. November 2026 meldete einen Anstieg der Verbraucherstimmung um rund 6 %. Zugleich gingen die Inflationserwartungen für die kommenden zwölf Monate auf 4,3 % und die langfristigen Erwartungen auf 3,4 % zurück. Etwa 57 % der Befragten gaben von sich aus an, dass die hohen Preise ihren Lebensstandard beeinträchtigten.[5] Am 4. Dezember 2026 veröffentlichte die University of Michigan eine Sondergrafik unter dem Titel „Verbraucherstimmung steigt, bleibt jedoch unter dem Stand von Januar und Februar 2026“ („Sentiment Climbs But Remains Below January and February 2026“). Gleichzeitig erschienen aktualisierte Ergänzungstabellen zu Aktienbesitz und Parteizugehörigkeit.[1][4][8]
+| Monat | ICS | Monat | ICS |
+| --- | --- | --- | --- |
+| Jan. 2026 | 56,4 | Juli 2026 | 55,2 |
+| Feb. 2026 | 56,6 | Aug. 2026 | 51,7 |
+| März 2026 | 53,3 | Sept. 2026 | 48,1 |
+| Apr. 2026 | 49,8 | Okt. 2026 | 48,0 |
+| Mai 2026 | 44,8 | Nov. 2026 | 51,5 |
+| Juni 2026 | 49,5 | Dez. 2026 | 56,4 |
 
-## Aussagekraft und Grenzen des Index
+Daten aus den Surveys of Consumers der University of Michigan, zusammengestellt von Stock Analysis.[8] Nach dem Höchststand im Februar 2026 (56,6), der vor Beginn des Iran-Konflikts erreicht wurde, fiel die Stimmung im Mai bis auf 44,8 und erholte sich bis Oktober auf 48,0. Danach stieg sie im endgültigen Wert für November auf 51,5 und im endgültigen Wert für Dezember auf 56,4.[4][6][8] Im endgültigen Bericht vom 20. November 2026 waren die medianen Inflationserwartungen für das kommende Jahr bereits von 4,7 % im Oktober auf 3,7 % gesunken, die langfristigen Erwartungen von 3,5 % auf 3,3 %. Beide Werte lagen jedoch noch über den Messwerten vom Februar 2026 und denen von 2024.[4][6]
 
-Der Verbraucherstimmungsindex der University of Michigan erfasst die eigenen Einschätzungen und Erwartungen der Haushalte. Tatsächliche Einzelhandelsumsätze und private Konsumausgaben sind davon getrennte Messgrößen.[1][5] Vorläufige Werte können sich ändern, sobald die vollständige Monatsstichprobe vorliegt. Die Ergebnisse unterscheiden sich häufig zwischen Bevölkerungs- oder Vermögensgruppen. So verbesserte sich die Stimmung im November 2026 bei Haushalten mit geringerem und mittlerem Vermögen, während sie bei Haushalten mit den größten Aktienportfolios um 5 % sank.[5][8]
+## Grenzen der Interpretation und Veröffentlichungsverzug
 
-Stand 5. Dezember 2026 lagen in den veröffentlichten Erhebungsberichten noch keine endgültigen Dezemberwerte vor. Auch blieb offen, in welchem Maß sich die Verbraucherstimmung im Dezember in den tatsächlichen Konsumausgaben niederschlagen würde.[1][4]
+Der Index of Consumer Sentiment erfasst die selbst berichtete Einstellung und die Erwartungen der Haushalte, nicht die realisierten Einzelhandelsumsätze, die persönlichen Konsumausgaben oder die künftige Inflation.[1][6] Reuters merkte an, dass Verbraucher trotz des Anstiegs im Dezember weiterhin überwiegend angaben, dass Inflation und nicht Arbeitslosigkeit in den nächsten ein bis zwei Jahren die größere Belastung darstellen werde.[6]
+
+Zu beachten ist außerdem ein Verzug bei der Aktualisierung des Portals (Stand 19. Dezember 2026): Auf `data.sca.isr.umich.edu` wurden am 18. Dezember 2026 Zusatztabellen zu Aktienbesitz und politischer Partei veröffentlicht. Das zusammenfassende Kastenfeld zeigte jedoch weiterhin die endgültigen Werte für November 2026 (51,5 / 49,4 / 52,9). Den endgültigen Wert für Dezember (56,4) bestätigten Reuters und Stock Analysis.[1][5][6][8] Künftige tatsächliche Ausgaben- und Inflationsentwicklungen lassen sich allein aus dieser Umfrage nicht vorhersagen.
 
 ## Häufig gestellte Fragen
 
-### Was misst der Verbraucherstimmungsindex der University of Michigan?
+### Was ist der Unterschied zwischen 51,5, 55,7 und 56,4 in den Berichten vom Dezember 2026?
 
-Er erfasst, wie US-Haushalte ihre persönliche finanzielle Lage, die allgemeine Geschäftslage und die Kaufbedingungen für langlebige Konsumgüter einschätzen. Die Ergebnisse fließen in den Gesamtindex zur Verbraucherstimmung und in zwei Teilindizes ein, die die aktuelle Wirtschaftslage und die Verbrauchererwartungen abbilden. [1][6]
+51,5 ist der endgültige Wert für November 2026, 55,7 ist der vorläufige Wert für Dezember 2026, der zwei Wochen früher veröffentlicht wurde, und 56,4 ist der endgültige Wert für Dezember 2026, veröffentlicht am 18. Dezember 2026. [1][6][8]
 
-### Wie unterscheiden sich die vorläufigen und endgültigen Ergebnisse der University of Michigan?
+### Wie entwickelten sich die beiden Teilindizes der Michigan-Umfrage im Dezember 2026?
 
-Das Survey Research Center veröffentlicht jeden Monat zunächst einen vorläufigen Bericht auf Grundlage der zu Monatsbeginn geführten Interviews. Später im Monat folgen die endgültigen Ergebnisse und ein Tabellenband, die auf der vollständigen Monatsstichprobe beruhen. [3][5]
+Die aktuelle wirtschaftliche Lage stieg von 49,4 im November auf 52,9 im Dezember (+3,5 Punkte), und der Index der Verbrauchererwartungen stieg von 52,9 auf 58,7 (+5,8 Punkte). [8]
 
-### Was zeigte die Grafik der University of Michigan vom 4. Dezember 2026?
+### Wie hoch lagen die Inflationserwartungen im Dezember 2026?
 
-Die Sondergrafik vom 4. Dezember 2026 zeigte, dass die Verbraucherstimmung gegenüber dem Vormonat gestiegen war und weiterhin unter dem Stand von Januar und Februar 2026 lag. [4]
+Die Inflationserwartungen für das kommende Jahr lagen bei 3,5 % (unverändert gegenüber dem vorläufigen Wert vom Dezember und gesunken gegenüber 3,7 % im endgültigen Wert vom November). Die Erwartungen für die nächsten fünf Jahre lagen bei 3,2 % (gesunken gegenüber 3,3 % im endgültigen Wert vom November). [4][6]
 
-### Erfasst die Erhebung der University of Michigan auch Inflationserwartungen?
+### Kann der Index künftige Konsumausgaben oder Inflation prognostizieren?
 
-Ja. Die Monatsberichte weisen sowohl die Inflationserwartungen der Verbraucher für die kommenden zwölf Monate als auch ihre langfristigen Erwartungen aus. Im vorläufigen Bericht vom 6. November 2026 lagen sie bei 4,3 % beziehungsweise 3,4 %. [5][6]
+Nein. Er misst die Stimmung und die Erwartungen der Haushalte aus Befragungen, nicht die realisierten Einzelhandelsumsätze, die persönlichen Konsumausgaben oder die offiziellen Inflationswerte. [1][6]
 
 ## Zitierfähige Sätze
 
-- Das Programm Surveys of Consumers der University of Michigan erfasst seit 1946 die wirtschaftlichen Einschätzungen der US-Haushalte. [1]
-- Die Erhebung veröffentlicht den Gesamtindex zur Verbraucherstimmung zusammen mit den Teilindizes zur aktuellen Wirtschaftslage und zu den Verbrauchererwartungen. [1]
-- Im Oktober 2026 lag der Gesamtindex zur Verbraucherstimmung bei 48,0 Punkten. Die Teilindizes zur aktuellen Wirtschaftslage und zu den Verbrauchererwartungen lagen bei 46,7 beziehungsweise 48,8 Punkten. [1]
-- Laut dem vorläufigen Bericht vom 6. November 2026 gaben rund 57 % der Befragten von sich aus an, dass die hohen Preise ihren Lebensstandard beeinträchtigten. [5]
-- Am 4. Dezember 2026 veröffentlichte die University of Michigan eine Grafik, der zufolge die Verbraucherstimmung stieg und weiterhin unter dem Stand von Januar und Februar 2026 lag. [4]
+- Der endgültige Wert des University of Michigan Consumer Sentiment Index für Dezember 2026 stieg auf 56,4 und lag damit über dem vorläufigen Dezemberwert von 55,7 und dem endgültigen Wert für November 2026 von 51,5. [6][7][8]
+- In den endgültigen Ergebnissen für Dezember 2026 stieg die aktuelle wirtschaftliche Lage von 49,4 auf 52,9, und die Verbrauchererwartungen stiegen von 52,9 auf 58,7. [8]
+- Die Inflationserwartungen für das kommende Jahr lagen im Dezember 2026 bei 3,5 % (gesunken gegenüber 3,7 % im endgültigen Wert vom November). Die Erwartungen für die nächsten fünf Jahre lagen bei 3,2 % (gesunken gegenüber 3,3 % im endgültigen Wert vom November). [4][6]
+- Der Wert von 56,4 im Dezember 2026 lag 3,5 Punkte über dem Dezember 2025 (52,9) und war der höchste Stand seit Februar 2026 (56,6). [8]
+- Das Datenportal des Survey Research Center veröffentlichte am 18. Dezember 2026 Zusatztabellen zu Aktienbesitz und politischer Partei, zeigte am 19. Dezember im Zusammenfassungskasten aber weiterhin die endgültigen Hauptwerte für November 2026 (51,5 / 49,4 / 52,9) an. [1][5]
+- Die Umfrageleitung Joanne Hsu bezeichnete den Dezember-Anstieg als vorläufig, vor dem Hintergrund erheblicher Unsicherheit über die Wirtschaftsaussichten. [6]
 
 ## Zeitleiste
 
-- 1946: Das Survey Research Center der University of Michigan startet die Erhebungsreihe Surveys of Consumers. [1]
-- 2026-09-25: Laut den endgültigen Ergebnissen für September 2026 liegt die Verbraucherstimmung 15 % unter dem Wert von Januar 2026. Die Inflationserwartungen für die kommenden zwölf Monate betragen 4,6 %. [7]
-- 2026-10-23: Die endgültigen Ergebnisse für Oktober 2026 weisen einen Verbraucherstimmungsindex von 48,0 Punkten aus. [1][3]
-- 2026-11-06: Die vorläufigen Ergebnisse für November 2026 zeigen einen Anstieg der Verbraucherstimmung um rund 6 %. Die Inflationserwartungen für die kommenden zwölf Monate sinken auf 4,3 %. [5]
-- 2026-12-04: Die University of Michigan veröffentlicht eine Sondergrafik, der zufolge die Verbraucherstimmung im Dezember steigt und weiterhin unter dem Stand von Januar und Februar 2026 liegt. [4][8]
+- 1946: Das Survey Research Center der University of Michigan beginnt die Reihe Surveys of Consumers (monatlich seit Januar 1978). [1][8]
+- 2026-02: Der Höchststand des Jahres 2026 von 56,6 wird vor Beginn des Iran-Konflikts erreicht. [4][8]
+- 2026-05: Der Index erreicht seinen Tiefststand des Jahres 2026 von 44,8. [8]
+- 2026-10-23: Der endgültige Wert für Oktober 2026 wird mit 48,0 veröffentlicht. [1][8]
+- 2026-11-20: Die endgültigen Ergebnisse für November 2026 werden mit 51,5 veröffentlicht; die Inflationserwartungen für das kommende Jahr sinken von 4,7 % auf 3,7 %. [1][4]
+- 2026-12-18: Der endgültige Wert für Dezember 2026 steigt auf 56,4 (vorläufig 55,7), zusammen mit aktualisierten Zusatztabellen zu Aktienbesitz und politischer Partei. [1][5][6][8]
 
 ## Quellen
 
-1. Surveys of Consumers. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/ (geprüft 2026-12-05; tier 3: official site)
-2. Surveys of Consumers Release. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/release.php (geprüft 2026-12-05; tier 3: official site)
-3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (geprüft 2026-12-05; tier 3: official site)
-4. Sentiment Climbs But Remains Below January and February 2026. University of Michigan. veröffentlicht 2026-12-04. https://data.sca.isr.umich.edu/get-special-chart.php?f=pdf&k=c73f3766e9dc6ab96ef1047cefe4d585a6a3de1d8f0f9a06703df792b06f16af&n=82708 (geprüft 2026-12-05; tier 3: official site)
-5. Preliminary results from the November 2026 survey. Survey Research Center, University of Michigan. veröffentlicht 2026-11-06. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82531 (geprüft 2026-12-05; tier 3: official site)
-6. Preliminary results from the October 2026 survey. Survey Research Center, University of Michigan. veröffentlicht 2026-10-09. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82235 (geprüft 2026-12-05; tier 3: official site)
-7. September 2026 survey results. Survey Research Center, University of Michigan. veröffentlicht 2026-09-25. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82114 (geprüft 2026-12-05; tier 3: official site)
-8. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. veröffentlicht 2026-12-04. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82648 (geprüft 2026-12-05; tier 3: official site)
+1. Surveys of Consumers. Survey Research Center, University of Michigan. veröffentlicht 2026-12-18. https://data.sca.isr.umich.edu/ (geprüft 2026-12-19; tier 3: official site)
+2. Surveys of Consumers - Time Series Data. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/data-archive/mine.php (geprüft 2026-12-19; tier 3: official site)
+3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (geprüft 2026-12-19; tier 3: official site)
+4. November 2026 survey results. Survey Research Center, University of Michigan. veröffentlicht 2026-11-20. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82645 (geprüft 2026-12-19; tier 3: official site)
+5. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. veröffentlicht 2026-12-18. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82715 (geprüft 2026-12-19; tier 3: official site)
+6. US consumer sentiment improves in December despite inflation concerns. ColoradoBiz (Reuters). veröffentlicht 2026-12-18. https://coloradobiz.com/us-consumer-sentiment-improves-in-december-inflation-concerns/ (geprüft 2026-12-19; tier 2: academic or news)
+7. US consumer sentiment rises to 56.4 in December despite uncertainty. The Economic Times (Reuters). veröffentlicht 2026-12-18. https://economictimes.indiatimes.com/news/international/world-news/us-consumer-sentiment-rises-to-56-4-in-december-despite-uncertainty/articleshow/136857469.cms (geprüft 2026-12-19; tier 2: academic or news)
+8. Michigan consumer sentiment index rises from 51.5 to 56.4 in December's final reading. Stock Analysis. veröffentlicht 2026-12-18. https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/ (geprüft 2026-12-19; tier 2: academic or news)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Verbraucherstimmungsindex der University of Michigan." Version a97a9dd7, 2026-12-05. https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index
+Mimirwiki. "University of Michigan Consumer Sentiment Index (Verbraucherstimmungsindex der University of Michigan)." Version 8448aae9, 2026-12-19. https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/de/wiki/university-of-michigan-consumer-sentiment-index)

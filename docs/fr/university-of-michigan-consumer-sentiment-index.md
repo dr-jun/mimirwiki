@@ -1,11 +1,11 @@
 ---
-title: "Indice de confiance des consommateurs de l’université du Michigan"
-subtitle: "Indice mensuel des perceptions économiques des ménages américains, établi par le Centre de recherche sur les enquêtes de l’université du Michigan"
+title: "Indice de confiance des consommateurs de l'université du Michigan"
+subtitle: "Indice mensuel des attitudes économiques des ménages américains, produit par le Survey Research Center de l'université du Michigan"
 canonical_url: https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index
 language: fr
 page_class: concept
-revision_sha256: ebc5a33938c5920f70d8d85101b698b9005b5bcdccbf0d934e89bec1c92ba455
-date_modified: 2026-12-05
+revision_sha256: e7857a8e30b8f1ba58e0896417469fed7f02f5c26fa7ce7e08f606071e1fe513
+date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
 alternates:
@@ -29,105 +29,122 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index)
 
-# Indice de confiance des consommateurs de l’université du Michigan
+# Indice de confiance des consommateurs de l'université du Michigan
 
-> L’indice de confiance des consommateurs de l’université du Michigan (ICS) mesure chaque mois la confiance des ménages américains à partir d’une enquête menée depuis 1946 par le Centre de recherche sur les enquêtes de l’université. Les résultats préliminaires et définitifs présentent l’indice global, les sous-indices de la situation économique actuelle et des anticipations des consommateurs, ainsi que les anticipations d’inflation. Un graphique publié le 4 décembre 2026 montre une hausse de la confiance en décembre, à un niveau toujours inférieur à ceux de janvier et février 2026.
+> Le 18 décembre 2026, le Survey Research Center a publié la lecture finale de décembre 2026 : l'ICS est monté à 56,4, révisé à la hausse par rapport à l'estimation préliminaire de 55,7 et à la lecture finale de novembre (51,5). Les deux sous-indices ont progressé d'un mois sur l'autre (situation économique actuelle 52,9, anticipations des consommateurs 58,7), tandis que les anticipations d'inflation à un an se sont maintenues à 3,5 % (contre 3,7 % en novembre, lecture finale). L'enquête mesure les perceptions des ménages, et non les dépenses de consommation effectivement réalisées.
 
-L’indice de confiance des consommateurs de l’université du Michigan (Index of Consumer Sentiment, ICS) est un indicateur macroéconomique mensuel des États-Unis. Publié par le Centre de recherche sur les enquêtes (Survey Research Center) de l’université du Michigan, il repose sur l’appréciation des ménages concernant leurs finances personnelles, la conjoncture économique et les conditions d’achat de biens durables.
+L'indice de confiance des consommateurs de l'université du Michigan (Index of Consumer Sentiment, ICS) est un indicateur macroéconomique américain mensuel publié par le Survey Research Center de l'université du Michigan. Il repose sur les évaluations des ménages concernant leurs finances personnelles, la conjoncture des entreprises et les conditions d'achat de biens durables.
 
-**Aussi connu sous le nom de:** Indice de confiance des consommateurs (Index of Consumer Sentiment), ICS, Indice de confiance du Michigan, UMCSI
+**Aussi connu sous le nom de:** Index of Consumer Sentiment, ICS, Sentiment des consommateurs du Michigan, UMCSI
 
 ## Faits clés
 
-- **Organisme de publication:** Centre de recherche sur les enquêtes de l’université du Michigan [1]
-- **Historique de l’enquête:** Menée depuis 1946 (plus de 75 ans) [1]
-- **Principaux sous-indices:** Situation économique actuelle et anticipations des consommateurs [1]
-- **Calendrier de publication:** Rapports préliminaire et définitif chaque mois [3]
-- **Graphique du 4 décembre 2026:** Confiance en hausse, toujours inférieure aux niveaux de janvier et février 2026 (au 2026-12-04) [4]
+- **ICS final de décembre 2026:** 56,4 (contre 55,7 en préliminaire et 51,5 en lecture finale de novembre) [6]
+- **Sous-indices de décembre 2026:** Conditions actuelles 52,9 ; anticipations 58,7 [8]
+- **Anticipations d'inflation (déc.):** À un an 3,5 % (nov. 3,7 %) ; à cinq ans 3,2 % (nov. 3,3 %) [6]
+- **ICS final de novembre 2026:** 51,5 (conditions actuelles 49,4, anticipations 52,9) [1]
+- **Historique et base:** Depuis 1946 ; mensuel depuis janvier 1978 (T1 1966 = 100) [8]
 
 ## Informations de base
 
 - **Pays:** États-Unis [1]
-- **Établissement:** Centre de recherche sur les enquêtes, université du Michigan [1]
-- **Direction de l’enquête:** Joanne Hsu, PhD [5]
-- **Début de la série:** 1946 [1]
-- **Fréquence:** Mensuelle (résultats préliminaires et définitifs) [3]
-- **ICS en octobre 2026:** 48,0 (situation actuelle : 46,7 ; anticipations : 48,8) (au 2026-10-23) [1]
-- **Critères de ventilation:** Âge, revenu, niveau d’études, région, genre et patrimoine en actions [1]
+- **Institution:** Survey Research Center, université du Michigan [1]
+- **Responsable de l'enquête:** Joanne Hsu, PhD [4]
+- **Début de la série:** 1946 (mensuelle depuis janvier 1978) [8]
+- **Périodicité:** Mensuelle (lectures préliminaire et finale) [3]
+- **ICS final de décembre 2026:** 56,4 (préliminaire 55,7) (au 2026-12-18) [6]
+- **ICS final de novembre 2026:** 51,5 (conditions actuelles 49,4, anticipations 52,9) (au 2026-11-20) [1]
 - **Portail officiel:** data.sca.isr.umich.edu [1]
 
-## Structure de l’indice de confiance des consommateurs de l’université du Michigan
+## Structure et calendrier de publication
 
-L’indice de confiance des consommateurs de l’université du Michigan (ICS) est établi par le programme d’enquêtes auprès des consommateurs (Surveys of Consumers) du Centre de recherche sur les enquêtes de l’université du Michigan. Ce programme suit les perceptions économiques des ménages depuis 1946.[1][5] Outre l’indice global de confiance des consommateurs, l’enquête publie deux principaux sous-indices : celui de la situation économique actuelle et celui des anticipations des consommateurs.[1]
+Produit par le programme Surveys of Consumers du Survey Research Center de l'université du Michigan depuis 1946 (et mensuellement depuis janvier 1978, base T1 1966 = 100), l'indice de confiance des consommateurs résume les attitudes des ménages concernant leurs finances personnelles, la conjoncture des entreprises et les conditions d'achat de biens durables.[1][8] Outre l'ICS, l'enquête publie la situation économique actuelle et l'indice des anticipations des consommateurs, ainsi que les anticipations d'inflation à un an et à cinq ans.[1][6]
 
-Les rapports d’enquête examinent l’opinion des ménages sur leurs finances personnelles au moment de l’enquête et à un an, sur la conjoncture économique à court et à long terme et sur les conditions d’achat de biens durables. Ils suivent également les anticipations d’inflation à un an et à long terme.[5][6][7] Les tableaux de données ventilent aussi les résultats par âge, revenu, niveau d’études, région géographique, genre, parti politique et tercile de détention d’actions.[1][8]
+Chaque mois suit un cycle de publication en deux temps : une lecture préliminaire fondée sur les premiers entretiens, suivie environ deux semaines plus tard d'une lecture finale portant sur l'ensemble de l'échantillon mensuel.[3][8] Les tableaux publiés détaillent également les résultats par âge, revenu, niveau d'études, région, sexe, appartenance politique et tercile de détention d'actions.[1][2][5]
 
-## Publication des résultats préliminaires et définitifs de l’enquête
+## Résultats finaux de décembre 2026 (publiés le 18 décembre)
 
-L’indice de confiance des consommateurs de l’université du Michigan est publié deux fois par mois : une estimation préliminaire est suivie d’un rapport mensuel définitif accompagné d’un recueil de données.[3] Les rapports préliminaires reposent sur les entretiens réalisés au début de la période d’enquête. Par exemple, les résultats préliminaires publiés le 6 novembre 2026 s’appuyaient sur les entretiens menés entre le 20 octobre et le 2 novembre 2026.[5]
+Le 18 décembre 2026, la lecture finale de décembre du Michigan s'est établie à **56,4**, dépassant à la fois la lecture préliminaire de décembre, à **55,7** (que les économistes sondés par Reuters s'attendaient à voir inchangée), et la lecture finale de novembre 2026, à **51,5**.[6][7][8] Le niveau de 56,4 égale celui de janvier 2026 et constitue le plus haut niveau de l'indice depuis février 2026 (56,6).[8]
 
-Les résultats définitifs intègrent l’ensemble des entretiens du mois, comme dans les rapports définitifs du 25 septembre et du 23 octobre 2026. Le rapport du 23 octobre indiquait un indice de confiance des consommateurs de 48,0, un sous-indice de la situation économique actuelle de 46,7 et un sous-indice des anticipations des consommateurs de 48,8.[1][3][7]
+| Indicateur | Nov. 2026 (final) | Déc. 2026 (final) | Variation mensuelle |
+| --- | --- | --- | --- |
+| Indice de confiance des consommateurs | 51,5 | 56,4 | +4,9 pts |
+| Situation économique actuelle | 49,4 | 52,9 | +3,5 pts |
+| Indice des anticipations des consommateurs | 52,9 | 58,7 | +5,8 pts |
+| Anticipations d'inflation à un an | 3,7 % | 3,5 % | -0,2 pt |
+| Anticipations d'inflation à cinq ans | 3,3 % | 3,2 % | -0,1 pt |
 
-## Confiance des consommateurs et anticipations d’inflation en 2026
+Par rapport à décembre 2025 (52,9), le sentiment global a progressé de 3,5 points en glissement annuel.[8] Joanne Hsu, responsable de l'enquête, a mis en garde contre le caractère « provisoire » de cette hausse : pour la première fois en 2026, les consommateurs exprimant de l'incertitude quant à la conjoncture des entreprises sur les 12 prochains mois ont dépassé ceux qui anticipent de mauvaises conditions, tandis que les remises des fêtes ont apporté un soulagement temporaire aux conditions d'achat de biens durables.[6]
 
-Tout au long de l’automne 2026, les rapports sur l’indice de confiance des consommateurs de l’université du Michigan ont fait état du mécontentement persistant des ménages face au niveau élevé des prix et du coût de la vie.[5][6][7] D’après les résultats définitifs de septembre 2026, la confiance a atteint son plus bas niveau en quatre mois, en baisse de 15 % par rapport à janvier 2026. Les anticipations d’inflation à un an sont montées à 4,6 %, tandis que celles à long terme s’établissaient à 3,4 %.[7]
+## Trajectoire mensuelle complète de 2026
 
-Selon les résultats préliminaires du 9 octobre 2026, l’indice a reculé de 1,8 point par rapport à septembre, tandis que les anticipations d’inflation à un an ont augmenté à 4,7 % et que celles à long terme ont atteint 3,5 %.[6] Selon les résultats préliminaires du 6 novembre 2026, la confiance a progressé d’environ 6 %, tandis que les anticipations d’inflation ont reculé à 4,3 % à un an et à 3,4 % à long terme. Environ 57 % des personnes interrogées ont toutefois signalé spontanément que le niveau élevé des prix réduisait leur niveau de vie.[5] Le 4 décembre 2026, l’université du Michigan a publié un graphique spécial intitulé « La confiance progresse mais reste inférieure aux niveaux de janvier et février 2026 », ainsi que des compléments actualisés aux tableaux sur la détention d’actions et le parti politique.[1][4][8]
+| Mois | ICS | Mois | ICS |
+| --- | --- | --- | --- |
+| janv. 2026 | 56,4 | juill. 2026 | 55,2 |
+| févr. 2026 | 56,6 | août 2026 | 51,7 |
+| mars 2026 | 53,3 | sept. 2026 | 48,1 |
+| avr. 2026 | 49,8 | oct. 2026 | 48,0 |
+| mai 2026 | 44,8 | nov. 2026 | 51,5 |
+| juin 2026 | 49,5 | déc. 2026 | 56,4 |
 
-## Périmètre et limites d’interprétation de l’indice
+Données compilées à partir des Surveys of Consumers de l'université du Michigan via Stock Analysis.[8] Après un sommet en février 2026 (56,6), juste avant le début du conflit en Iran, le sentiment a chuté jusqu'à 44,8 en mai, puis est remonté à 48,0 en octobre avant de rebondir à 51,5 dans la lecture finale de novembre et à 56,4 dans la lecture finale de décembre.[4][6][8] Dans le rapport final du 20 novembre 2026, les anticipations médianes d'inflation à un an étaient déjà tombées de 4,7 % en octobre à 3,7 %, et les anticipations à long terme étaient passées de 3,5 % à 3,3 %, tout en restant supérieures aux niveaux de février 2026 et de 2024.[4][6]
 
-L’indice de confiance des consommateurs de l’université du Michigan mesure les perceptions et les anticipations déclarées par les ménages. Les ventes au détail et les dépenses de consommation effectivement réalisées se mesurent à partir d’autres données.[1][5] Les chiffres préliminaires peuvent évoluer une fois l’échantillon mensuel complet, et les résultats diffèrent souvent selon le profil démographique ou le patrimoine. En novembre 2026, la confiance a ainsi progressé chez les ménages aux patrimoines faibles ou intermédiaires, tandis qu’elle a reculé de 5 % chez ceux qui détenaient les portefeuilles d’actions les plus importants.[5][8]
+## Limites d'interprétation et délai de publication
 
-Au 5 décembre 2026, les publications de l’enquête ne confirmaient encore ni les chiffres définitifs de décembre 2026, ni dans quelle mesure la confiance observée en décembre se traduisait dans les dépenses de consommation effectives.[1][4]
+L'indice de confiance des consommateurs saisit les attitudes et anticipations déclarées par les ménages, et non les ventes au détail réalisées, les dépenses de consommation des ménages ni les évolutions futures de l'inflation.[1][6] Reuters souligne que, malgré la hausse de décembre, les consommateurs continuent de déclarer très majoritairement que l'inflation, plutôt que le chômage, sera la principale source de difficultés dans la période d'un à deux ans à venir.[6]
+
+Notez également un décalage de mise à jour du portail au 19 décembre 2026 : alors que `data.sca.isr.umich.edu` a publié le 18 décembre 2026 des tableaux complémentaires sur la détention d'actions et l'appartenance politique, son encadré récapitulatif affichait encore les chiffres finaux de novembre 2026 (51,5 / 49,4 / 52,9), tandis que le chiffre final de décembre (56,4) a été confirmé par les articles de Reuters et de Stock Analysis.[1][5][6][8] Les trajectoires futures des dépenses et de l'inflation ne peuvent pas être prédites à partir de cette seule enquête.
 
 ## Questions fréquentes
 
-### Que mesure l’indice de confiance des consommateurs de l’université du Michigan ?
+### Quelle est la différence entre 51,5, 55,7 et 56,4 dans les publications de décembre 2026 ?
 
-Il mesure l’opinion des ménages américains sur leurs finances personnelles, la conjoncture économique générale et les conditions d’achat de biens durables. Ces opinions sont synthétisées dans l’indice global de confiance des consommateurs et dans deux sous-indices : celui de la situation économique actuelle et celui des anticipations des consommateurs. [1][6]
+51,5 est la lecture finale de novembre 2026, 55,7 est la lecture préliminaire de décembre 2026 publiée deux semaines plus tôt, et 56,4 est la lecture finale de décembre 2026, publiée le 18 décembre 2026. [1][6][8]
 
-### Quelle est la différence entre les résultats préliminaires et définitifs de l’enquête de l’université du Michigan ?
+### Comment les deux sous-indices du Michigan ont-ils évolué en décembre 2026 ?
 
-Chaque mois, le Centre de recherche sur les enquêtes publie d’abord un rapport préliminaire fondé sur les premiers entretiens du mois. Il publie ensuite, au cours du même mois, les résultats définitifs et un recueil de données qui intègrent l’ensemble des entretiens mensuels. [3][5]
+La situation économique actuelle est passée de 49,4 en novembre à 52,9 en décembre (+3,5 points), et l'indice des anticipations des consommateurs est passé de 52,9 à 58,7 (+5,8 points). [8]
 
-### Que montrait le graphique publié le 4 décembre 2026 par l’université du Michigan ?
+### Où se situaient les anticipations d'inflation en décembre 2026 ?
 
-Le graphique spécial du 4 décembre 2026 indiquait que la confiance des consommateurs avait progressé par rapport au mois précédent, tout en restant inférieure aux niveaux de janvier et février 2026. [4]
+Les anticipations d'inflation à un an s'établissaient à 3,5 % (inchangées par rapport à la lecture préliminaire de décembre et en baisse par rapport aux 3,7 % de la lecture finale de novembre), et celles à cinq ans à 3,2 % (contre 3,3 % dans la lecture finale de novembre). [4][6]
 
-### L’enquête de l’université du Michigan suit-elle aussi les anticipations d’inflation ?
+### L'indice permet-il de prévoir les dépenses ou l'inflation futures ?
 
-Oui. Les publications mensuelles présentent les anticipations d’inflation des consommateurs à un an et à long terme. Dans les résultats préliminaires du 6 novembre 2026, elles s’établissaient respectivement à 4,3 % et à 3,4 %. [5][6]
+Non. Il mesure le sentiment et les anticipations des ménages à partir d'entretiens, et non les ventes au détail réalisées, les dépenses de consommation effectives ni les statistiques officielles d'inflation. [1][6]
 
 ## Phrases citables
 
-- Le programme d’enquêtes auprès des consommateurs de l’université du Michigan suit les perceptions économiques des ménages américains depuis 1946. [1]
-- L’enquête publie l’indice global de confiance des consommateurs ainsi que les sous-indices de la situation économique actuelle et des anticipations des consommateurs. [1]
-- En octobre 2026, l’indice de confiance des consommateurs s’établissait à 48,0, le sous-indice de la situation économique actuelle à 46,7 et celui des anticipations des consommateurs à 48,8. [1]
-- Dans le rapport préliminaire du 6 novembre 2026, environ 57 % des personnes interrogées ont déclaré spontanément que le niveau élevé des prix réduisait leur niveau de vie. [5]
-- Le 4 décembre 2026, l’université du Michigan a publié un graphique montrant que la confiance des consommateurs progressait tout en restant inférieure aux niveaux de janvier et février 2026. [4]
+- La lecture finale de décembre 2026 de l'indice de confiance des consommateurs de l'université du Michigan s'est établie à 56,4, contre 55,7 en lecture préliminaire de décembre et 51,5 en lecture finale de novembre 2026. [6][7][8]
+- Dans les résultats finaux de décembre 2026, la situation économique actuelle est passée de 49,4 à 52,9 et les anticipations des consommateurs sont passées de 52,9 à 58,7. [8]
+- Les anticipations d'inflation à un an de décembre 2026 s'établissaient à 3,5 % (contre 3,7 % dans la lecture finale de novembre), et celles à cinq ans à 3,2 % (contre 3,3 % dans la lecture finale de novembre). [4][6]
+- La lecture de 56,4 de décembre 2026 dépassait de 3,5 points celle de décembre 2025 (52,9) et constituait le plus haut niveau depuis février 2026 (56,6). [8]
+- Le portail de données du Survey Research Center a publié le 18 décembre 2026 des tableaux complémentaires sur la détention d'actions et l'appartenance politique, tout en affichant encore dans son encadré récapitulatif les valeurs finales de novembre 2026 (51,5 / 49,4 / 52,9) le 19 décembre. [1][5]
+- Joanne Hsu, responsable de l'enquête, a qualifié la hausse de décembre de provisoire, dans un contexte d'incertitude importante sur les perspectives économiques. [6]
 
 ## Chronologie
 
-- 1946: Le Centre de recherche sur les enquêtes de l’université du Michigan lance la série d’enquêtes auprès des consommateurs (Surveys of Consumers). [1]
-- 2026-09-25: Les résultats définitifs de septembre 2026 font état d’une baisse de 15 % de la confiance par rapport à janvier 2026 et d’anticipations d’inflation à un an de 4,6 %. [7]
-- 2026-10-23: Les résultats définitifs d’octobre 2026 situent l’indice de confiance des consommateurs à 48,0. [1][3]
-- 2026-11-06: Les résultats préliminaires de novembre 2026 montrent une hausse de la confiance d’environ 6 % et un recul des anticipations d’inflation à un an à 4,3 %. [5]
-- 2026-12-04: L’université du Michigan publie un graphique spécial montrant que la confiance progresse en décembre, tout en restant inférieure aux niveaux de janvier et février 2026. [4][8]
+- 1946: Le Survey Research Center de l'université du Michigan lance la série des Surveys of Consumers (mensuelle depuis janvier 1978). [1][8]
+- 2026-02: Sommet de 2026 à 56,6, enregistré avant le début du conflit en Iran. [4][8]
+- 2026-05: L'indice atteint son point bas de 2026, à 44,8. [8]
+- 2026-10-23: La lecture finale d'octobre 2026 s'établit à 48,0. [1][8]
+- 2026-11-20: Les résultats finaux de novembre 2026 sont publiés à 51,5, les anticipations d'inflation à un an passant de 4,7 % à 3,7 %. [1][4]
+- 2026-12-18: La lecture finale de décembre 2026 atteint 56,4 (contre 55,7 en préliminaire), avec la mise à jour des tableaux complémentaires sur la détention d'actions et l'appartenance politique. [1][5][6][8]
 
 ## Sources
 
-1. Surveys of Consumers. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/ (consulté 2026-12-05; tier 3: official site)
-2. Surveys of Consumers Release. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/release.php (consulté 2026-12-05; tier 3: official site)
-3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (consulté 2026-12-05; tier 3: official site)
-4. Sentiment Climbs But Remains Below January and February 2026. University of Michigan. publié 2026-12-04. https://data.sca.isr.umich.edu/get-special-chart.php?f=pdf&k=c73f3766e9dc6ab96ef1047cefe4d585a6a3de1d8f0f9a06703df792b06f16af&n=82708 (consulté 2026-12-05; tier 3: official site)
-5. Preliminary results from the November 2026 survey. Survey Research Center, University of Michigan. publié 2026-11-06. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82531 (consulté 2026-12-05; tier 3: official site)
-6. Preliminary results from the October 2026 survey. Survey Research Center, University of Michigan. publié 2026-10-09. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82235 (consulté 2026-12-05; tier 3: official site)
-7. September 2026 survey results. Survey Research Center, University of Michigan. publié 2026-09-25. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82114 (consulté 2026-12-05; tier 3: official site)
-8. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. publié 2026-12-04. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82648 (consulté 2026-12-05; tier 3: official site)
+1. Surveys of Consumers. Survey Research Center, University of Michigan. publié 2026-12-18. https://data.sca.isr.umich.edu/ (consulté 2026-12-19; tier 3: official site)
+2. Surveys of Consumers - Time Series Data. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/data-archive/mine.php (consulté 2026-12-19; tier 3: official site)
+3. Surveys of Consumers - Reports. Survey Research Center, University of Michigan. https://data.sca.isr.umich.edu/reports.php (consulté 2026-12-19; tier 3: official site)
+4. November 2026 survey results. Survey Research Center, University of Michigan. publié 2026-11-20. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82645 (consulté 2026-12-19; tier 3: official site)
+5. Index of Consumer Sentiment and Components by Stock Ownership and Terciles of Stock Wealth (Three Month Moving Averages). Survey Research Center, University of Michigan. publié 2026-12-18. https://data.sca.isr.umich.edu/fetchdoc.php?docid=82715 (consulté 2026-12-19; tier 3: official site)
+6. US consumer sentiment improves in December despite inflation concerns. ColoradoBiz (Reuters). publié 2026-12-18. https://coloradobiz.com/us-consumer-sentiment-improves-in-december-inflation-concerns/ (consulté 2026-12-19; tier 2: academic or news)
+7. US consumer sentiment rises to 56.4 in December despite uncertainty. The Economic Times (Reuters). publié 2026-12-18. https://economictimes.indiatimes.com/news/international/world-news/us-consumer-sentiment-rises-to-56-4-in-december-despite-uncertainty/articleshow/136857469.cms (consulté 2026-12-19; tier 2: academic or news)
+8. Michigan consumer sentiment index rises from 51.5 to 56.4 in December's final reading. Stock Analysis. publié 2026-12-18. https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/ (consulté 2026-12-19; tier 2: academic or news)
 
 ## Citer cette page
 
-Mimirwiki. "Indice de confiance des consommateurs de l’université du Michigan." Version ebc5a339, 2026-12-05. https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index
+Mimirwiki. "Indice de confiance des consommateurs de l'université du Michigan." Version e7857a8e, 2026-12-19. https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index](https://mimirwiki.com/fr/wiki/university-of-michigan-consumer-sentiment-index)
