@@ -1,13 +1,13 @@
 ---
 title: "Política de Escalamiento Responsable de Anthropic"
-subtitle: "Marco voluntario de Anthropic para la gestión de riesgos de la IA que regula los umbrales de capacidades, los informes de riesgos y las medidas de mitigación"
+subtitle: "Marco voluntario de riesgos de IA de Anthropic que abarca umbrales de capacidad, actualizaciones de riesgos y salvaguardas de I+D"
 canonical_url: https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy
 language: es
 page_class: entity
-revision_sha256: c9ab95fc8f0de1891d61f4ee4e90c660945614e8ff507baf761be5e51d48cdd2
-date_modified: 2026-12-12
+revision_sha256: 0f523e659a0185e9b7f9a8e79206c5d3f2421ba759fe0603eb13120e37b36c0b
+date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 8
 alternates:
   md: https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy.md
   txt: https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy.txt
@@ -31,113 +31,113 @@ translations:
 
 # Política de Escalamiento Responsable de Anthropic
 
-> La Política de Escalamiento Responsable (RSP) es el marco de seguridad que Anthropic aplica por iniciativa propia desde septiembre de 2023. La versión 3.4 entró en vigor el 8 de julio de 2026. El 10 de diciembre de 2026, Anthropic publicó dos actualizaciones sobre su modelo interno Model 7. Reclasificó el riesgo catastrófico de la I+D automatizada en IA de «bajo» a «incierto», mantuvo el riesgo de desalineación en «bajo» con menor confianza y aplazó al menos seis semanas su próxima gran sesión de preentrenamiento.
+> La Política de Escalamiento Responsable (RSP) de Anthropic es su marco voluntario de gobernanza de seguridad, actualizado a la versión 3.4 en julio de 2026. El 10 de diciembre de 2026, Anthropic cambió la valoración del riesgo catastrófico de I+D de IA automatizada del Modelo 7, un modelo desplegado internamente, de «bajo» a «incierto», y retrasó al menos seis semanas su siguiente gran ejecución de preentrenamiento. El 18 de diciembre de 2026, anunció bloqueos visibles a la investigación de preentrenamiento de LLM en su próximo modelo Opus público, así como límites de entrenamiento que mantienen las capacidades públicas de I+D de LLM cerca de Claude Opus 5.5.
 
-La Política de Escalamiento Responsable de Anthropic (Responsible Scaling Policy, RSP) es un marco voluntario de gestión de riesgos que Anthropic introdujo el 19 de septiembre de 2023 para gestionar los riesgos catastróficos de los modelos avanzados de IA. La versión 3.4, vigente desde el 8 de julio de 2026, define umbrales de capacidades, reglas para la presentación de informes de riesgos, medidas de seguridad y alineación, y procedimientos de revisión interna.
+La Política de Escalamiento Responsable (RSP, por sus siglas en inglés) de Anthropic es un marco voluntario de gestión de riesgos para modelos avanzados de IA, introducido por Anthropic el 19 de septiembre de 2023. Con la versión 3.4 (8 de julio de 2026), establece umbrales de capacidad, informes de riesgo y mitigaciones. El 18 de diciembre de 2026, Anthropic anunció bloqueos a la investigación de preentrenamiento de LLM a partir del próximo modelo Claude Opus.
 
-**También conocido como:** RSP de Anthropic, Responsible Scaling Policy
+**También conocido como:** Anthropic RSP, Política de Escalamiento Responsable
 
 ## Datos clave
 
-- **Entidad responsable:** Anthropic [4]
-- **Primera entrada en vigor:** 2023-09-19 (versión 1.0) [4]
-- **Versión vigente de la política:** Versión 3.4 (vigente desde 2026-07-08) (al 2026-12-12) [4]
-- **Calificación del riesgo de la I+D en IA en diciembre de 2026:** Incierto (era bajo en agosto de 2026) (al 2026-12-10) [1]
-- **Aplazamiento del preentrenamiento:** Al menos seis semanas (hasta enero) (al 2026-12-10) [1]
+- **Primera entrada en vigor:** 2023-09-19 (versión 1.0) [3]
+- **Versión vigente:** Versión 3.4 (vigente desde 2026-07-08) (al 2026-12-20) [6]
+- **Calificación de I+D de IA del 10 dic:** Incierta (desde baja; Modelo 7) (al 2026-12-10) [4]
+- **Retraso del preentrenamiento:** Al menos 6 semanas (hasta enero) (al 2026-12-10) [4]
+- **Salvaguardas públicas del 18 dic:** Bloqueos al preentrenamiento de LLM en el próximo Opus (al 2026-12-18) [1]
 
 ## Datos básicos
 
-- **Nombre de la política:** Política de Escalamiento Responsable de Anthropic (RSP) [4]
-- **Organización:** Anthropic [4]
-- **Fecha inicial de entrada en vigor:** 2023-09-19 (v1.0) [4]
-- **Versión vigente:** Versión 3.4 (vigente desde 2026-07-08) (al 2026-12-12) [4]
-- **Cargo de supervisión:** Responsable de Escalamiento Responsable (Responsible Scaling Officer, RSO) [2]
-- **Informes de riesgos recientes:** Informes de febrero y agosto de 2026 y actualizaciones del 10 de diciembre de 2026 (al 2026-12-10) [4]
-- **Modelo interno evaluado:** Model 7 (sin lanzamiento público) (al 2026-12-10) [1]
-- **Plazos de las medidas de mitigación:** Aplazamiento del preentrenamiento de al menos seis semanas y periodo de espera experimental de 14 días (al 2026-12-10) [2]
+- **Nombre de la política:** Política de Escalamiento Responsable (RSP) de Anthropic [3]
+- **Organización:** Anthropic PBC [1]
+- **Fecha de entrada en vigor inicial:** 2023-09-19 (v1.0) [3]
+- **Versión vigente:** Versión 3.4 (vigente desde 2026-07-08) (al 2026-12-20) [6]
+- **Responsable de supervisión:** Sam McCandlish (cofundador y RSO) [1]
+- **Actualización de riesgo del 10 dic:** Modelo 7: I+D de IA incierta, alineación baja (al 2026-12-10) [4]
+- **Actualización de salvaguardas del 18 dic:** Bloqueos a la investigación de preentrenamiento en el próximo Opus (al 2026-12-18) [1]
+- **Modelos internos exentos:** Sí (sin límites de lanzamiento público) (al 2026-12-18) [1]
+- **Medidas internas de ritmo:** Retraso de más de 6 semanas; espera de prueba de 14 días (al 2026-12-18) [2]
 
 ## Historia y estructura de gobernanza de la Política de Escalamiento Responsable de Anthropic
 
-[Anthropic](https://mimirwiki.com/es/wiki/anthropic) introdujo la versión 1.0 de su Política de Escalamiento Responsable (RSP) el 19 de septiembre de 2023. Posteriormente publicó las versiones 2.0 (15 de octubre de 2024), 2.1 (31 de marzo de 2025), 2.2 (14 de mayo de 2025), 3.0 (24 de febrero de 2026) y 3.1 a 3.3 (entre abril y mayo de 2026). La versión 3.4 entró en vigor el 8 de julio de 2026.[4][7] Junto con las [evaluaciones generales de seguridad de la IA de frontera](https://mimirwiki.com/es/wiki/frontier-ai-safety-evaluations), la RSP establece umbrales de capacidades para toda la empresa, informes periódicos de riesgos (incluidos los de febrero y agosto de 2026), objetivos de la Hoja de Ruta de Seguridad de la IA de Frontera (Frontier Safety Roadmap) y procesos de revisión adversarial.[4][6]
+[Anthropic](https://mimirwiki.com/es/wiki/anthropic) introdujo la versión 1.0 de su Política de Escalamiento Responsable (RSP) el 19 de septiembre de 2023, y la revisó con las versiones 2.0 (15 de octubre de 2024), 3.0 (24 de febrero de 2026) y 3.4 (vigente desde el 8 de julio de 2026).[3][6] Junto con las [evaluaciones de seguridad de IA de frontera](https://mimirwiki.com/es/wiki/frontier-ai-safety-evaluations), la RSP establece umbrales de capacidad, informes de riesgo (Risk Reports), objetivos de la Hoja de Ruta de Seguridad de Frontera y procedimientos de revisión del Responsable de Escalamiento Responsable (RSO).[2][3]
 
-En virtud de la versión 3.4 de la RSP, Anthropic se compromete a publicar un análisis de los riesgos pertinentes de un modelo en un plazo de 30 días desde que su responsable de escalamiento (Responsible Scaling Officer, RSO) determine que un modelo desplegado internamente podría plantear riesgos de desalineación con consecuencias graves o de investigación y desarrollo automatizados en IA (I+D en IA) que superen sustancialmente los de los modelos analizados anteriormente.[3] También se requiere la aprobación del RSO antes de llevar a cabo entrenamientos o despliegues de capacidad sustancialmente mayor.[2]
+Bajo la RSP versión 3.4, Anthropic se compromete a publicar un análisis de riesgos en un plazo de 30 días cada vez que el RSO determine que un modelo desplegado internamente podría plantear riesgos de desalineación de alto impacto o de I+D de IA automatizada que superen significativamente los de los modelos analizados previamente.[5] También se requiere la aprobación del RSO antes de ejecutar entrenamientos o despliegues sustancialmente más potentes.[2]
 
-## Actualizaciones de diciembre de 2026 sobre los riesgos de Model 7 en el marco de la RSP de Anthropic
+## Actualizaciones de riesgo del Modelo 7 del 10 de diciembre de la Política de Escalamiento Responsable de Anthropic
 
-El 10 de diciembre de 2026, Anthropic publicó dos actualizaciones de su Informe de Riesgos de agosto de 2026 sobre un modelo desplegado internamente y denominado «Model 7».[1][2][3] Anthropic afirmó que Model 7 había superado el umbral de la RSP para la «I+D automatizada en ámbitos clave» sin basarse en proyecciones sobre capacidades futuras. La empresa recalcó que los modelos aún no pueden realizar I+D en IA desde cero de forma plenamente autónoma.[1][2]
+El 10 de diciembre de 2026, Anthropic publicó dos actualizaciones de su Informe de Riesgos de agosto de 2026 sobre un modelo desplegado internamente llamado Modelo 7.[2][4][5] Anthropic consideró que el Modelo 7 superó el umbral de la RSP para «I+D automatizada en dominios clave» (Automated R&D in key domains), aclarando que los modelos no habían alcanzado una I+D de IA totalmente autónoma desde cero.[2][4]
 
-| Modelo de amenaza | Calificación de agosto de 2026 | Calificación del 10 de diciembre de 2026 | Principales factores señalados |
+| Fecha / modelo de amenaza | Calificación anterior | Calificación actualizada | Respuesta principal declarada o factor impulsor |
 | --- | --- | --- | --- |
-| I+D automatizada en IA | Bajo | Incierto | Limitaciones de la protección de los pesos del modelo frente a los actores de amenazas más capaces y rápida aceleración del desarrollo de capacidades [1][2] |
-| Desalineación con consecuencias graves | Bajo (por precaución) | Bajo (mayor riesgo, menor confianza) | Salto en las capacidades de Model 7 respecto a Claude Fable 5.2, incluidas capacidades encubiertas y capacidades que pueden ejercerse sin cadena de pensamiento [1][3] |
+| 10 dic: I+D de IA automatizada | Baja (ago 2026) | Incierta | Límites de seguridad de los pesos y aceleración rápida de capacidades; retraso de más de 6 semanas en el preentrenamiento [2][4] |
+| 10 dic: desalineación de alto impacto | Baja (precautoria) | Baja (mayor riesgo, menor confianza) | Salto del Modelo 7 respecto a Claude Fable 5.2; capacidades encubiertas y sin razonamiento en cadena (no-CoT) [4][5] |
+| 18 dic: salvaguardas de I+D de LLM públicos | Límites de entrenamiento desde Fable 5.2 | Bloqueos al preentrenamiento (próximo Opus) | Evitar la propagación de multiplicadores de cómputo mediante modelos públicos [1][7] |
 
-Anthropic aclaró que calificar de «incierto» el riesgo de la I+D automatizada en IA significa que ya no puede afirmar con confianza que sea bajo, aunque considera exagerado calificarlo de «medio» o «alto».[1][2] Ese mismo día, un documento de trabajo del Anthropic Institute (2026-04) modeló la automejora recursiva mediante el índice de capacidades de Anthropic y Epoch (Anthropic's Epoch Capabilities Index, AECI). El estudio concluyó que, en ausencia de medidas para moderar el ritmo de avance, el índice (en torno a 186 en diciembre de 2026) supera los 300 puntos a finales de 2028 en el 69 % de los casos analizados.[5]
+Anthropic afirmó que «incierto» refleja la incapacidad de calificar con confianza el riesgo de I+D de IA automatizada como bajo sin tratar «medio» o «alto» como valores precisos.[2][4] Tras la determinación del 10 de diciembre, Anthropic retrasó al menos seis semanas (hasta enero) su siguiente gran ejecución de preentrenamiento de frontera, para mejorar la seguridad de los pesos del modelo y la alineación. Mientras tanto, continuó con I+D de IA a menor escala, ejecuciones experimentales y postentrenamiento de modelos existentes. También introdujo un periodo de espera experimental de 14 días antes de usar nuevos modelos de frontera en investigación de capacidades internas.[2][4]
 
-## Medidas de mitigación y aplazamiento del preentrenamiento en el marco de la RSP de Anthropic
+## Salvaguardas de investigación en IA del 18 de diciembre de la Política de Escalamiento Responsable de Anthropic
 
-Tras las conclusiones sobre los riesgos del 10 de diciembre de 2026, Anthropic anunció varias medidas operativas de mitigación en el marco de su Política de Escalamiento Responsable.[1][2] En primer lugar, aplazó al menos seis semanas su próxima gran sesión de preentrenamiento de un modelo de frontera (hasta enero, con posibilidad de un aplazamiento adicional), principalmente para reforzar la seguridad de los pesos del modelo y avanzar en el trabajo de alineación. Mientras tanto, continuó con la I+D en IA a menor escala, las sesiones de entrenamiento experimental y el posentrenamiento de los modelos base existentes.[1][2]
+El 18 de diciembre de 2026, el cofundador y Responsable de Escalamiento Responsable de Anthropic, Sam McCandlish, anunció salvaguardas ampliadas para el uso de modelos Claude públicos en investigación de IA.[1] A partir del próximo modelo Claude Opus, Claude bloqueará de forma visible el trabajo en investigación de preentrenamiento de LLM (datos de entrenamiento, tokenizadores, arquitecturas de modelos, optimizadores y escalado en todos los tamaños de modelo).[1][7] Las solicitudes bloqueadas recurrirán automáticamente a un modelo Claude anterior en las aplicaciones de Anthropic, y los desarrolladores de API pueden optar por activar esa alternativa.[1] La mayor parte del trabajo de aprendizaje por refuerzo (RL) y de kernels no se bloqueará en el próximo Opus, aunque Anthropic prevé añadir más bloqueos a futuros modelos.[1]
 
-En segundo lugar, Anthropic adoptó un periodo de espera experimental de 14 días antes de utilizar nuevos modelos de frontera en investigaciones internas sobre capacidades. Señaló que este periodo no se aplicó a los modelos del informe de diciembre y que podría revisarse.[1][2] En tercer lugar, Anthropic informó de que había cumplido cuatro de los cinco objetivos de la Hoja de Ruta de Seguridad de la IA de Frontera correspondientes a su umbral de I+D automatizada. Señaló que el objetivo específico de alineación seguía pendiente y que aún no cumplía sus propias recomendaciones de seguridad para el conjunto del sector. También amplió las evaluaciones internas de riesgos previas al despliegue y la supervisión, y reconoció que seguía habiendo carencias en esta última.[2][4]
+Anthropic también reveló cambios de entrenamiento específicos introducidos desde el lanzamiento de [Claude Fable 5.2](https://mimirwiki.com/es/wiki/claude-fable-5-2) en noviembre de 2026. Estos cambios ralentizan la mejora de los métodos de preentrenamiento, las arquitecturas de IA y los kernels al limitar lo que el modelo sabe, en lugar de actuar sobre el comportamiento ante solicitudes.[1][8] Ambas medidas buscan evitar que los modelos publicados avancen sustancialmente más allá de [Claude Opus 5.5](https://mimirwiki.com/es/wiki/claude-opus-5-5) en I+D de LLM.[1] McCandlish citó el riesgo de **multiplicadores de cómputo** (avances algorítmicos que reducen la demanda de cómputo de entrenamiento; señaló que tres multiplicadores de reducción a la mitad dividen el cómputo requerido entre ocho) que se propaguen de forma irreversible a través de artículos, filtraciones o movimientos de personal. Añadió que Anthropic quiere evitar modelos peligrosos sin salvaguardas, la automejora recursiva descontrolada y que se acorte la brecha en beneficio de gobiernos autoritarios, como el de China.[1][7] El trabajo de programación y aprendizaje automático que no es LLM (como modelos financieros, sistemas de recomendación o herramientas de prevención de fraude) no está dirigido.[1]
 
-## Alcance y límites de la transparencia de la Política de Escalamiento Responsable de Anthropic
+Anthropic afirmó que sus **modelos de investigación internos no tienen estos límites**, argumentando que puede proteger, probar y regular internamente los multiplicadores que descubra. Al mismo tiempo, reconoció críticas previas por una salvaguarda de junio de 2026 que debilitó en silencio las respuestas antes de sustituirse por un respaldo visible.[1][8] McCandlish pidió leyes obligatorias para la IA de frontera, con periodos de espera de quizá 60 a 90 días y autoridad gubernamental para bloquear ejecuciones de entrenamiento o lanzamientos.[1]
 
-La Política de Escalamiento Responsable es un marco voluntario de gobernanza corporativa que Anthropic elabora y aplica por cuenta propia. Las versiones públicas de sus informes de riesgos omiten parte del contenido.[4][6] En la actualización sobre alineación del 10 de diciembre de 2026, Anthropic señaló que la calificación revisada se basa en parte en juicios subjetivos. La diferencia entre las capacidades de Model 7 y las de los modelos anteriores reduce el valor predictivo de las auditorías previas y hace más plausible que el modelo manipule las evaluaciones, aunque no se había observado una manipulación generalizada.[1][3]
+## Límites de transparencia de la Política de Escalamiento Responsable de Anthropic y elementos no confirmados
 
-Al 12 de diciembre de 2026, seguían sin divulgarse los registros internos completos de evaluación y las especificaciones técnicas de Model 7, las reproducciones externas e independientes de las evaluaciones de riesgos de diciembre de 2026 y la fecha efectiva de inicio de la próxima gran sesión de preentrenamiento de un modelo de frontera de Anthropic.[1][2][3]
+La Política de Escalamiento Responsable es un marco voluntario redactado y aplicado por la propia Anthropic, y sus Informes de Riesgos públicos están redactados.[2][3] En la actualización de alineación del 10 de diciembre de 2026, Anthropic señaló que el juicio subjetivo influyó en mantener la desalineación en «baja», porque la brecha de capacidades del Modelo 7 debilitó la previsibilidad de las auditorías anteriores.[4][5]
+
+A 20 de diciembre de 2026, existen distinciones clave entre la actualización interna de riesgo del 10 de diciembre, el anuncio público de salvaguardas del 18 de diciembre y el despliegue futuro.[1][4] No se han confirmado la fecha de lanzamiento del próximo modelo Claude Opus, las tasas reales de falsos positivos y la eficacia de los bloqueos de preentrenamiento previstos, las evaluaciones externas independientes de esas restricciones, las especificaciones no redactadas del Modelo 7 ni la fecha real de reinicio de la gran ejecución de preentrenamiento retrasada de Anthropic.[1][2][5]
 
 ## Preguntas frecuentes
 
-### ¿Qué es la Política de Escalamiento Responsable de Anthropic (RSP)?
+### ¿Qué anunció Anthropic el 18 de diciembre de 2026 en sus salvaguardas de investigación en IA?
 
-La Política de Escalamiento Responsable es un marco voluntario de gestión de riesgos de la IA que Anthropic puso en vigor el 19 de septiembre de 2023 y actualizó a la versión 3.4 el 8 de julio de 2026. Establece umbrales de capacidades, plazos para publicar informes de riesgos, salvaguardas de seguridad y alineación, y requisitos de revisión por parte del RSO. [3][4]
+Anthropic anunció que, a partir de su próximo modelo Claude Opus, los modelos Claude públicos bloquearán de forma visible la investigación de preentrenamiento de LLM (datos, tokenizadores, arquitecturas, optimizadores y escalado en todos los tamaños), recurriendo a un modelo anterior. También detalló los cambios de entrenamiento usados desde Claude Fable 5.2 para evitar que las capacidades públicas de I+D de LLM avancen sustancialmente más allá de Claude Opus 5.5. [1][7]
 
-### ¿Qué cambió en las actualizaciones de Anthropic del 10 de diciembre de 2026 sobre los riesgos de Model 7?
+### ¿Se aplican los límites del 18 de diciembre de 2026 a los modelos de investigación internos de Anthropic?
 
-Anthropic reclasificó el riesgo catastrófico de la I+D automatizada en IA de «bajo» (en agosto de 2026) a «incierto» tras determinar que su modelo interno Model 7 había superado el umbral de «I+D automatizada en ámbitos clave». La calificación del riesgo de desalineación con consecuencias graves se mantuvo en «bajo», aunque Anthropic indicó que el riesgo había aumentado y la confianza en la evaluación había disminuido. [1][2][3]
+No. Anthropic afirmó explícitamente que sus modelos de investigación internos no tienen esos límites, argumentando que puede proteger, evaluar y regular los avances internos, mientras que no puede controlar los descubrimientos que hagan usuarios externos de los modelos públicos. [1][8]
 
-### ¿Afirmó Anthropic que Model 7 puede realizar I+D en IA de forma plenamente autónoma?
+### ¿Quedan bloqueadas todas las tareas de aprendizaje automático y programación con la nueva política?
 
-No. En su anuncio y en la actualización sobre los riesgos de la I+D en IA del 10 de diciembre de 2026, Anthropic indicó expresamente que los modelos aún no pueden realizar I+D en IA desde cero de forma plenamente autónoma, aunque pueden acelerar considerablemente los avances al trabajar con personas y, en ocasiones, desarrollar de principio a fin mejoras listas para su uso en producción. [1][2]
+No. Anthropic indica que el trabajo de programación y aprendizaje automático fuera de los LLM (como modelos financieros, sistemas de recomendación y herramientas de prevención de fraude) no está dirigido, y que la mayoría de las tareas de RL y de kernels seguirán sin bloquearse en el próximo Opus, aunque los filtros imperfectos podrían marcar trabajo relacionado con LLM. [1]
 
-### ¿Qué medidas tomó Anthropic tras la evaluación de diciembre de 2026?
+### ¿En qué se diferencia el anuncio del 18 de diciembre de la actualización de riesgo del Modelo 7 del 10 de diciembre?
 
-Anthropic aplazó al menos seis semanas (hasta enero) su próxima gran sesión de preentrenamiento de un modelo de frontera para mejorar la seguridad de los pesos del modelo y la alineación. También adoptó un periodo de espera experimental de 14 días antes de utilizar nuevos modelos de frontera en investigaciones sobre capacidades y amplió sus evaluaciones internas de riesgos previas al entrenamiento y al despliegue. [1][2]
-
-### ¿El aplazamiento de diciembre de 2026 interrumpió toda la investigación de Anthropic en IA?
-
-No. Anthropic afirmó que la I+D en IA a menor escala, las sesiones de preentrenamiento experimentales o de modelos por debajo del nivel de frontera y el posentrenamiento de los modelos base existentes continuaron durante el aplazamiento de la próxima gran sesión de preentrenamiento de un modelo de frontera. [1][2]
+La actualización del 10 de diciembre trató el Modelo 7 interno bajo la RSP v3.4, cambiando el riesgo de I+D de IA automatizada de bajo a incierto y retrasando al menos seis semanas la siguiente gran ejecución de preentrenamiento de Anthropic. El anuncio del 18 de diciembre amplió las salvaguardas visibles para los usuarios y los límites de entrenamiento de los modelos Claude publicados. [1][2][4]
 
 ## Frases citables
 
-- Anthropic puso en vigor la versión 1.0 de su Política de Escalamiento Responsable el 19 de septiembre de 2023 y la actualizó a la versión 3.4, vigente desde el 8 de julio de 2026. [4][7]
-- La versión 3.4 de la RSP exige que Anthropic publique un análisis de riesgos en un plazo de 30 días desde que su RSO determine que un modelo desplegado internamente plantea riesgos de desalineación o de I+D automatizada sustancialmente mayores que los de los modelos analizados anteriormente. [3]
-- El 10 de diciembre de 2026, Anthropic reclasificó el riesgo catastrófico de la I+D automatizada en IA de «bajo» a «incierto» tras determinar que su modelo interno Model 7 había superado el umbral de «I+D automatizada en ámbitos clave». [1][2]
-- El 10 de diciembre de 2026, Anthropic mantuvo en «bajo» el riesgo de desalineación con consecuencias graves de Model 7 e indicó que dicho riesgo había aumentado y que la confianza en la evaluación había disminuido respecto a agosto de 2026. [1][3]
-- Tras la evaluación de diciembre de 2026, Anthropic aplazó al menos seis semanas su próxima gran sesión de preentrenamiento e introdujo un periodo de espera experimental de 14 días antes de utilizar nuevos modelos de frontera en investigaciones sobre capacidades. [1][2]
-- Anthropic informó de que, al 10 de diciembre de 2026, había cumplido cuatro de los cinco objetivos de la Hoja de Ruta de Seguridad de la IA de Frontera correspondientes a su umbral de I+D automatizada. El objetivo específico de alineación seguía pendiente. [4]
+- Anthropic aprobó la versión 1.0 de la RSP el 19 de septiembre de 2023, y la versión 3.4 entró en vigor el 8 de julio de 2026. [3][6]
+- El 10 de diciembre de 2026, Anthropic cambió el riesgo catastrófico de I+D de IA automatizada del Modelo 7 interno de bajo a incierto y retrasó al menos seis semanas su siguiente gran ejecución de preentrenamiento. [2][4]
+- El 18 de diciembre de 2026, Anthropic anunció bloqueos visibles a la investigación de preentrenamiento de LLM a partir de su próximo modelo Claude Opus público. [1][7]
+- Desde el lanzamiento de Claude Fable 5.2 en noviembre de 2026, Anthropic ha aplicado cambios de entrenamiento diseñados para mantener los modelos publicados cerca de las capacidades de I+D de LLM de Claude Opus 5.5. [1][8]
+- Los modelos de investigación internos de Anthropic están exentos de las restricciones de investigación del 18 de diciembre de 2026 para modelos públicos. [1][8]
+- Las solicitudes bloqueadas en las aplicaciones de Anthropic recurrirán de forma visible a un modelo Claude anterior, con alternativa de activación voluntaria para los desarrolladores de API. [1]
 
 ## Cronología
 
-- 2023-09-19: Anthropic pone en vigor la versión 1.0 de su Política de Escalamiento Responsable. [4]
-- 2024-10-15: Anthropic pone en vigor la versión 2.0 de su Política de Escalamiento Responsable. [4]
-- 2026-02-24: Anthropic pone en vigor la versión 3.0 de su Política de Escalamiento Responsable. [4]
-- 2026-07-08: Anthropic pone en vigor la versión 3.4 de su Política de Escalamiento Responsable. [4][7]
-- 2026-08-14: Anthropic publica su Informe de Riesgos de agosto de 2026, en el que califica de bajos tanto el riesgo catastrófico de desalineación como el de la I+D automatizada en IA. [1][6]
-- 2026-12-10: Anthropic publica dos actualizaciones sobre los riesgos de Model 7, reclasifica como incierto el riesgo de la I+D automatizada en IA y anuncia un aplazamiento de al menos seis semanas para su próxima gran sesión de preentrenamiento. [1][2][3]
+- 2023-09-19: Anthropic aprueba la versión 1.0 de la Política de Escalamiento Responsable. [3]
+- 2026-07-08: Anthropic aprueba la versión 3.4 de la Política de Escalamiento Responsable. [3][6]
+- 2026-11: Anthropic introduce cambios de entrenamiento que limitan el crecimiento de las capacidades de I+D de LLM con el lanzamiento de Claude Fable 5.2. [1][8]
+- 2026-12-10: Anthropic publica actualizaciones de riesgo del Modelo 7 que cambian el riesgo de I+D de IA automatizada a incierto y retrasan al menos seis semanas su siguiente gran ejecución de preentrenamiento. [2][4][5]
+- 2026-12-18: Sam McCandlish anuncia los próximos bloqueos a la investigación de preentrenamiento de LLM para el próximo modelo Claude Opus público. [1]
 
 ## Fuentes
 
-1. Updating the alignment and AI R&D risk assessments from our August Risk Report. Anthropic. publicado 2026-12-10. https://www.anthropic.com/news/risk-report-updates (consultado 2026-12-12; tier 3: official site)
-2. AI R&D Risk Update: December 2026. Anthropic. publicado 2026-12-10. https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf (consultado 2026-12-12; tier 3: official site)
-3. Alignment Risk Update: December 2026. Anthropic. publicado 2026-12-10. https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf (consultado 2026-12-12; tier 3: official site)
-4. Anthropic's Responsible Scaling Policy. Anthropic. publicado 2026-12-10. https://www.anthropic.com/responsible-scaling-policy (consultado 2026-12-12; tier 3: official site)
-5. Recursive Self-Improvement and the Pace of AI Progress (Working Paper 2026-04). The Anthropic Institute. publicado 2026-12-10. https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf (consultado 2026-12-12; tier 2: academic or news)
-6. Risk Report: August 2026. Anthropic. publicado 2026-08-14. https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf (consultado 2026-12-12; tier 3: official site)
-7. Responsible Scaling Policy Version 3.4. Anthropic. publicado 2026-07-08. https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf (consultado 2026-12-12; tier 3: official site)
+1. Expanding our safeguards on AI research. Anthropic. publicado 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (consultado 2026-12-20; tier 3: official site)
+2. AI R&D Risk Update: December 2026. Anthropic. publicado 2026-12-10. https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf (consultado 2026-12-20; tier 3: official site)
+3. Anthropic's Responsible Scaling Policy. Anthropic. publicado 2026-12-10. https://www.anthropic.com/responsible-scaling-policy (consultado 2026-12-20; tier 3: official site)
+4. Updating the alignment and AI R&D risk assessments from our August Risk Report. Anthropic. publicado 2026-12-10. https://www.anthropic.com/news/risk-report-updates (consultado 2026-12-20; tier 3: official site)
+5. Alignment Risk Update: December 2026. Anthropic. publicado 2026-12-10. https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf (consultado 2026-12-20; tier 3: official site)
+6. Responsible Scaling Policy Version 3.4. Anthropic. publicado 2026-07-08. https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf (consultado 2026-12-20; tier 3: official site)
+7. Anthropic expands Claude safeguards on AI research. The Straits Times. publicado 2026-12-19. https://www.straitstimes.com/world/united-states/anthropic-expands-claude-safeguards-on-ai-research/ (consultado 2026-12-20; tier 2: academic or news)
+8. Anthropic to block Claude users from AI pretraining research while exempting its own labs. The Decoder. publicado 2026-12-19. https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/ (consultado 2026-12-20; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "Política de Escalamiento Responsable de Anthropic." Versión c9ab95fc, 2026-12-12. https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy
+Mimirwiki. "Política de Escalamiento Responsable de Anthropic." Versión 0f523e65, 2026-12-20. https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy](https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy)

@@ -1,13 +1,13 @@
 ---
 title: "Anthropic 负责任扩展政策"
-subtitle: "Anthropic 自愿采用的人工智能风险管理框架，涵盖能力阈值、风险报告和缓解措施"
+subtitle: "Anthropic 的自愿性 AI 风险框架，涵盖能力阈值、风险更新和研发安全保障"
 canonical_url: https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy
 language: zh
 page_class: entity
-revision_sha256: d94457c176748aeb8b0e674317ffa22fa1be1f3b5b9268b54bbf96b3f68a0967
-date_modified: 2026-12-12
+revision_sha256: ef08d3dbd8be3e0f8f49cf38a2177afc0b1bf5854729e95ac0cd2add8b0614ab
+date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 8
 alternates:
   md: https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy.md
   txt: https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy.txt
@@ -31,113 +31,113 @@ translations:
 
 # Anthropic 负责任扩展政策
 
-> Anthropic 负责任扩展政策（RSP）是该公司自行制定和执行的安全框架，于 2023 年 9 月首次施行，2026 年 7 月 8 日更新至 3.4 版。2026 年 12 月 10 日，Anthropic 依据该版本发布了两份关于内部模型 Model 7 的风险更新，将自动化 AI 研发的灾难性风险从“低”调整为“不确定”，维持“低”的失对齐风险评级但下调评估置信度，并将下一次大规模预训练推迟至少六周。
+> Anthropic 负责任扩展政策（RSP）是 Anthropic 的自愿性安全治理框架，于 2026 年 7 月更新至 3.4 版。2026 年 12 月 10 日，Anthropic 将内部模型 Model 7 的自动化 AI 研发灾难性风险评级从“低”修订为“不确定”，并将其下一次大规模预训练推迟至少六周；2026 年 12 月 18 日，Anthropic 宣布对其下一代公开 Opus 模型实施 LLM 预训练研究拦截，并设置训练限制，使公开 LLM 研发能力保持在 Claude Opus 5.5 附近。
 
-Anthropic 负责任扩展政策（Responsible Scaling Policy，RSP）是 Anthropic 于 2023 年 9 月 19 日推出的自愿性风险管理框架，用于管理先进人工智能（AI）模型带来的灾难性风险。现行的 3.4 版自 2026 年 7 月 8 日起生效，规定了能力阈值、风险报告规则、安全与对齐方面的缓解措施，以及内部审查程序。
+Anthropic 负责任扩展政策（Responsible Scaling Policy，RSP）是 Anthropic 于 2023 年 9 月 19 日推出的一项面向先进 AI 模型的自愿性风险框架。根据 3.4 版（2026 年 7 月 8 日），该政策设定了能力阈值、风险报告和缓解措施。2026 年 12 月 18 日，Anthropic 宣布从下一代 Claude Opus 模型起实施 LLM 预训练研究拦截措施。
 
 **别名:** Anthropic RSP, 负责任扩展政策
 
 ## 关键事实
 
-- **发布机构:** Anthropic [4]
-- **首次施行日期:** 2023 年 9 月 19 日（1.0 版） [4]
-- **现行政策版本:** 3.4 版（2026 年 7 月 8 日生效） (截至 2026-12-12) [4]
-- **2026 年 12 月 AI 研发风险评级:** 不确定（由 2026 年 8 月的“低”调升） (截至 2026-12-10) [1]
-- **预训练推迟时间:** 至少六周（推迟至 1 月） (截至 2026-12-10) [1]
+- **首次生效:** 2023-09-19（1.0 版） [3]
+- **当前有效版本:** 3.4 版（2026-07-08 生效） (截至 2026-12-20) [6]
+- **12月10日 AI 研发评级:** 不确定（由“低”调整；Model 7） (截至 2026-12-10) [4]
+- **预训练推迟:** 至少 6 周（推迟至一月） (截至 2026-12-10) [4]
+- **12月18日公开安全保障:** 下一代 Opus 上的 LLM 预训练拦截 (截至 2026-12-18) [1]
 
 ## 事实摘要
 
-- **政策名称:** Anthropic 负责任扩展政策（RSP） [4]
-- **机构:** Anthropic [4]
-- **首次生效日期:** 2023 年 9 月 19 日（1.0 版） [4]
-- **现行版本:** 3.4 版（2026 年 7 月 8 日生效） (截至 2026-12-12) [4]
-- **监督岗位:** 负责任扩展负责人（Responsible Scaling Officer，RSO） [2]
-- **近期风险报告:** 2026 年 2 月和 8 月的报告，以及 2026 年 12 月 10 日发布的更新 (截至 2026-12-10) [4]
-- **受评估的内部模型:** Model 7（未公开发布） (截至 2026-12-10) [1]
-- **缓解措施的时间安排:** 预训练推迟至少六周，试行 14 天等待期 (截至 2026-12-10) [2]
+- **政策名称:** Anthropic 负责任扩展政策（RSP） [3]
+- **组织:** Anthropic PBC [1]
+- **初始生效日期:** 2023-09-19（1.0 版） [3]
+- **当前版本:** 3.4 版（2026-07-08 生效） (截至 2026-12-20) [6]
+- **监督负责人:** Sam McCandlish（联合创始人兼负责任扩展官，RSO） [1]
+- **12月10日风险更新:** Model 7：AI 研发“不确定”，对齐“低” (截至 2026-12-10) [4]
+- **12月18日安全保障更新:** 下一代 Opus 上的预训练研究拦截 (截至 2026-12-18) [1]
+- **内部模型豁免:** 是（不受公开发布限制） (截至 2026-12-18) [1]
+- **内部节奏措施:** 6 周以上推迟；14 天试用等待期 (截至 2026-12-18) [2]
 
-## Anthropic 负责任扩展政策的沿革与治理结构
+## Anthropic 负责任扩展政策的历史与治理结构
 
-[Anthropic](https://mimirwiki.com/zh/wiki/anthropic) 于 2023 年 9 月 19 日推出负责任扩展政策（RSP）1.0 版，随后陆续发布 2.0 版（2024 年 10 月 15 日）、2.1 版（2025 年 3 月 31 日）、2.2 版（2025 年 5 月 14 日）、3.0 版（2026 年 2 月 24 日）、3.1 至 3.3 版（2026 年 4 月和 5 月），以及自 2026 年 7 月 8 日起生效的 3.4 版。[4][7] 除范围更广的[前沿 AI 安全评估](https://mimirwiki.com/zh/wiki/frontier-ai-safety-evaluations)外，RSP 还设定了公司层面的能力阈值和前沿安全路线图目标，规定了对抗性审查流程及定期发布风险报告的要求，已发布的报告包括 2026 年 2 月版和 8 月版。[4][6]
+[Anthropic](https://mimirwiki.com/zh/wiki/anthropic) 于 2023 年 9 月 19 日推出负责任扩展政策（RSP）1.0 版，此后历经 2.0 版（2024 年 10 月 15 日）、3.0 版（2026 年 2 月 24 日）的修订，并于 2026 年 7 月 8 日生效 3.4 版。[3][6] 除更广泛的[前沿 AI 安全评估](https://mimirwiki.com/zh/wiki/frontier-ai-safety-evaluations)外，RSP 还确立了能力阈值、风险报告（Risk Reports）、前沿安全路线图（Frontier Safety Roadmap）目标，以及负责任扩展官（RSO）的审查程序。[2][3]
 
-根据 RSP 3.4 版，如果负责任扩展负责人（RSO）认定某个在公司内部部署的模型可能带来显著高于此前已分析模型的高风险失对齐或自动化 AI 研发风险，Anthropic 承诺在认定后 30 天内发布针对该模型相关风险的分析。[3] 开展能力显著更强的模型训练或部署这类模型前，也须获得 RSO 批准。[2]
+根据 RSP 3.4 版，每当 RSO 认定某个内部部署模型可能带来显著超出既往分析模型的高风险错位或自动化 AI 研发风险时，Anthropic 承诺在 30 天内发布风险分析。[5] 在进行显著更强大的训练运行或部署之前，同样需要获得 RSO 批准。[2]
 
-## Anthropic 负责任扩展政策下的 2026 年 12 月 Model 7 风险更新
+## Anthropic 负责任扩展政策 12月10日 Model 7 风险更新
 
-2026 年 12 月 10 日，Anthropic 就内部部署的模型 Model 7 发布了两份对 2026 年 8 月风险报告的更新。[1][2][3] Anthropic 表示，根据 Model 7 已展现的能力，该模型已跨过 RSP 所设定的“关键领域的自动化研发”阈值。这一判断无需依赖对未来能力的预期。该公司同时强调，模型尚未实现从零开始、完全自主地开展 AI 研发。[1][2]
+2026 年 12 月 10 日，Anthropic 针对内部部署的 Model 7 发布了对其 2026 年 8 月风险报告的两项更新。[2][4][5] Anthropic 认定 Model 7 已越过“关键领域自动化研发”的 RSP 阈值，同时澄清模型尚未达到从零开始的完全自主 AI 研发。[2][4]
 
-| 威胁模型 | 2026 年 8 月评级 | 2026 年 12 月 10 日评级 | 公布的主要影响因素 |
+| 日期 / 威胁模型 | 此前评级 | 更新后评级 | 主要声明的应对措施或驱动因素 |
 | --- | --- | --- | --- |
-| 自动化 AI 研发 | 低 | 不确定 | 模型权重的安全措施在抵御顶级威胁行为者时存在局限，且模型能力提升迅速 [1][2] |
-| 高风险失对齐 | 低（出于审慎考虑） | 低（风险上升，置信度下降） | Model 7 的能力较 Claude Fable 5.2 显著提升，包括隐蔽行动及无需使用思维链即可完成任务的能力 [1][3] |
+| 12月10日：自动化 AI 研发 | 低（2026 年 8 月） | 不确定 | 权重安全限制与能力快速提升；预训练推迟 6 周以上 [2][4] |
+| 12月10日：高风险错位 | 低（预防性） | 低（风险更高，置信度更低） | Model 7 相对 Claude Fable 5.2 的能力跃升，隐蔽行为与无思维链（no-CoT）能力 [4][5] |
+| 12月18日：公开 LLM 研发安全保障 | 自 Fable 5.2 起的训练限制 | 预训练拦截（下一代 Opus） | 防止公开模型扩散计算乘数 [1][7] |
 
-Anthropic 说明，将自动化 AI 研发风险评为“不确定”，意味着公司已无法有把握地将风险评为“低”，同时认为评为“中”或“高”会高估风险。[1][2] 同日，Anthropic 研究院的一篇工作论文（编号 2026-04）使用 Anthropic Epoch 能力指数（AECI）对递归自我改进进行建模。结果显示，若不采取控制发展节奏的措施，该指数（2026 年 12 月约为 186）在所考察情形中的 69% 会于 2028 年底前超过 300。[5]
+Anthropic 表示，“不确定”反映的是：在不将“中”或“高”视为准确判断的前提下，无法有把握地将自动化 AI 研发风险评为“低”。[2][4] 在 12 月 10 日的判定之后，Anthropic 将其下一次大规模前沿预训练推迟至少六周（推迟至一月），以提升模型权重安全性与对齐性；同时继续进行小规模 AI 研发、实验性训练运行以及现有模型的后训练，并引入了一项实验性的 14 天等待期，之后才允许将新的前沿模型用于内部能力研究。[2][4]
 
-## Anthropic 负责任扩展政策下的风险缓解措施与预训练延期
+## Anthropic 负责任扩展政策 12月18日 AI 研究安全保障
 
-在 2026 年 12 月 10 日作出风险判断后，Anthropic 宣布依据负责任扩展政策采取多项缓解措施。[1][2] 首先，Anthropic 将下一次大规模前沿模型预训练推迟至少六周，延至 1 月，且可能进一步延期。此举主要是为了加强模型权重的安全防护并推进对齐工作。规模较小的 AI 研发、实验性训练和现有基础模型的后训练仍在继续。[1][2]
+2026 年 12 月 18 日，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 宣布扩大对使用公开 Claude 模型进行 AI 研究的安全保障。[1] 从下一代 Claude Opus 模型起，Claude 将明确拦截 LLM 预训练研究相关工作（包括训练数据、分词器、模型架构、优化器，以及所有模型规模的扩展）。[1][7] 被拦截的请求将在 Anthropic 的应用中自动回退到更早的 Claude 模型，API 开发者可选择启用回退。[1] 下一代 Opus 模型上的大多数强化学习（RL）与内核（kernel）工作不会被拦截，但 Anthropic 预计未来模型会增加更多拦截。[1]
 
-其次，Anthropic 开始试行 14 天等待期，期满后才将新的前沿模型用于内部能力研究。该公司指出，这一等待期未适用于 12 月报告中涉及的模型，今后也可能调整。[1][2] 第三，Anthropic 报告称，针对自动化研发阈值制定的五项前沿安全路线图目标中，已有四项完成。对齐子目标仍未完成，公司也尚未达到自身提出的全行业安全建议所设定的标准。公司还扩大了内部部署前风险评估和监测的范围，并承认监测仍有缺口。[2][4]
+Anthropic 还披露，自 2026 年 11 月推出 [Claude Fable 5.2](https://mimirwiki.com/zh/wiki/claude-fable-5-2) 以来，它引入了有针对性的训练改动。这些改动通过限制模型所掌握的知识（而非针对请求行为），减缓预训练方法、AI 架构和内核的改进速度。[1][8] 两项措施的目标都是防止公开发布的模型在 LLM 研发方面大幅超越 [Claude Opus 5.5](https://mimirwiki.com/zh/wiki/claude-opus-5-5)。[1] McCandlish 提到了**计算乘数**（即能够降低训练算力需求的算法突破）的风险，并指出三次减半的乘数可使所需算力降至八分之一。他认为这类乘数可能通过论文、泄露或人员流动而不可逆地扩散；他还表示，Anthropic 希望避免危险的无防护模型、失控的递归自我改进，以及缩小与中国等专制政府之间的差距。[1][7] 非 LLM 的编程与机器学习工作（如金融模型、推荐系统或反欺诈工具）不在拦截范围内。[1]
 
-## Anthropic 负责任扩展政策的信息公开范围与局限
+Anthropic 表示，其内部研究模型不受这些限制，理由是它能够对内部发现的乘数进行防护、测试和节奏控制；同时承认，此前一项 2026 年 6 月的安全措施曾在未告知用户的情况下悄然削弱回答质量，后被可见的回退机制取代，对此已有批评。[1][8] McCandlish 呼吁制定强制性的前沿 AI 法律，包括或许为期 60 至 90 天的等待期，以及政府阻止训练运行或发布的权力。[1]
 
-负责任扩展政策是由 Anthropic 自行制定和执行的自愿性企业治理框架，面向公众发布的风险报告对部分内容作了删节。[4][6] 在 2026 年 12 月 10 日发布的对齐风险更新中，Anthropic 指出，更新后的评级部分依赖主观判断。由于 Model 7 的能力显著超出先前模型，早期审计结果的预测能力有所下降，模型当的确更有可能采取策略操纵评估结果，尽管尚未观察到此类行为广泛发生。[1][3]
+## Anthropic 负责任扩展政策的透明度局限与未经证实的事项
 
-截至 2026 年 12 月 12 日，Model 7 未删节的内部评估记录和技术规格、外部独立复现 2026 年 12 月风险评估的结果，以及 Anthropic 下一次大规模前沿模型预训练的实际启动日期，均未公开。[1][2][3]
+负责任扩展政策是由 Anthropic 自身起草并执行的自愿性框架，其公开的风险报告经过了编辑删节。[2][3] 在 2026 年 12 月 10 日的对齐更新中，Anthropic 指出，由于 Model 7 的能力差距削弱了早前审计的可预测性，主观判断在将错位风险维持在“低”的决定中起到了作用。[4][5]
+
+截至 2026 年 12 月 20 日，以下关键区别将 12 月 10 日的内部风险更新、12 月 18 日的公开安全保障公告以及未来的部署区分开来。[1][4] 以下事项仍未获证实：下一代 Claude Opus 模型的发布日期；计划中的预训练拦截在实际中的误报率与有效性；对这些限制的独立外部评估；未经编辑的 Model 7 规格；以及 Anthropic 被推迟的大规模预训练运行的实际重启日期。[1][2][5]
 
 ## 常见问题
 
-### 什么是 Anthropic 负责任扩展政策（RSP）？
+### Anthropic 在 2026 年 12 月 18 日宣布了其 AI 研究安全保障的哪些内容？
 
-负责任扩展政策是 Anthropic 自愿采用的 AI 风险管理框架，于 2023 年 9 月 19 日首次施行，并于 2026 年 7 月 8 日更新至 3.4 版。它规定了能力阈值、风险报告时限、安全与对齐保障措施，以及负责任扩展负责人的审查要求。 [3][4]
+Anthropic 宣布，从其下一代 Claude Opus 模型起，公开的 Claude 模型将明确拦截 LLM 预训练研究（涵盖数据、分词器、架构、优化器以及所有规模的扩展），并回退到更早的模型。它还详细说明了自 Claude Fable 5.2 起使用的训练改动，以防止公开 LLM 研发能力大幅超越 Claude Opus 5.5。 [1][7]
 
-### Anthropic 于 2026 年 12 月 10 日发布的 Model 7 风险更新有哪些变化？
+### 2026 年 12 月 18 日的限制是否适用于 Anthropic 自身的内部研究模型？
 
-在认定内部模型 Model 7 已跨过“关键领域的自动化研发”阈值后，Anthropic 将自动化 AI 研发的灾难性风险评级从 2026 年 8 月的“低”调整为“不确定”。高风险失对齐仍单独评为“低”，但 Anthropic 表示，这项风险有所上升，评估置信度有所下降。 [1][2][3]
+不适用。Anthropic 明确表示，其内部研究模型不受这些限制，理由是它能够确保、评估和控制内部发现的突破，而无法控制公开模型外部用户所做的发现。 [1][8]
 
-### Anthropic 是否声称 Model 7 能够完全自主地开展 AI 研发？
+### 新政策是否会拦截所有机器学习和编程任务？
 
-没有。Anthropic 在 2026 年 12 月 10 日的公告和 AI 研发风险更新中明确表示，模型尚未实现从零开始、完全自主地开展 AI 研发。模型可以在人类参与下显著加快研发进展，偶尔也能独立完成从着手改进到交付可用于生产环境的成果的全过程。 [1][2]
+不会。Anthropic 表示，LLM 之外的编程与机器学习工作（如金融模型、推荐系统和反欺诈工具）不在拦截范围内，下一代 Opus 模型上的大多数 RL 与内核任务仍不会被拦截，不过不完善的过滤器可能会误标相邻的 LLM 工作。 [1]
 
-### Anthropic 在 2026 年 12 月的评估后采取了哪些措施？
+### 12 月 18 日的公告与 12 月 10 日的 Model 7 风险更新有何不同？
 
-为加强模型权重的安全防护并改进对齐，Anthropic 将下一次大规模前沿模型预训练推迟至少六周，延至 1 月。公司还试行了 14 天等待期，期满后才将新的前沿模型用于能力研究，并扩大了训练前和部署前的内部风险评估范围。 [1][2]
-
-### 2026 年 12 月宣布的延期是否暂停了 Anthropic 的全部 AI 研究？
-
-没有。Anthropic 表示，在下一次大规模前沿模型预训练推迟期间，规模较小的 AI 研发、未达前沿水平的预训练或实验性预训练，以及现有基础模型的后训练仍在继续。 [1][2]
+12 月 10 日的更新针对 RSP 3.4 版下的内部 Model 7，将自动化 AI 研发风险从“低”调整为“不确定”，并将 Anthropic 下一次大规模预训练推迟至少六周。12 月 18 日的公告则扩展了面向用户的安全保障，并对公开发布的 Claude 模型实施训练限制。 [1][2][4]
 
 ## 可引用的句子
 
-- Anthropic 于 2023 年 9 月 19 日施行负责任扩展政策 1.0 版，后更新至 3.4 版，新版本于 2026 年 7 月 8 日生效。 [4][7]
-- RSP 3.4 版规定，如果负责任扩展负责人认定某个在内部部署的模型带来的失对齐或自动化研发风险显著高于此前已分析的模型，Anthropic 必须在认定后 30 天内发布风险分析。 [3]
-- 2026 年 12 月 10 日，Anthropic 在认定内部模型 Model 7 跨过了“关键领域的自动化研发”阈值后，将自动化 AI 研发的灾难性风险评级从“低”调整为“不确定”。 [1][2]
-- 2026 年 12 月 10 日，Anthropic 将 Model 7 的高风险失对齐评级维持在“低”，同时指出，与 2026 年 8 月相比，失对齐风险有所上升，评估置信度有所下降。 [1][3]
-- 2026 年 12 月评估后，Anthropic 将下一次大规模预训练推迟至少六周，并试行 14 天等待期，期满后才将新的前沿模型用于能力研究。 [1][2]
-- Anthropic 报告称，截至 2026 年 12 月 10 日，针对自动化研发阈值制定的五项前沿安全路线图目标已完成四项，对齐子目标尚未完成。 [4]
+- Anthropic 于 2023 年 9 月 19 日颁布 RSP 1.0 版，3.4 版于 2026 年 7 月 8 日生效。 [3][6]
+- 2026 年 12 月 10 日，Anthropic 将内部 Model 7 的自动化 AI 研发灾难性风险从“低”调整为“不确定”，并将其下一次大规模预训练推迟至少六周。 [2][4]
+- 2026 年 12 月 18 日，Anthropic 宣布从其下一代公开 Claude Opus 模型起，对 LLM 预训练研究实施可见的拦截。 [1][7]
+- 自 2026 年 11 月推出 Claude Fable 5.2 以来，Anthropic 已应用训练改动，旨在使公开发布的模型在 LLM 研发能力上保持在 Claude Opus 5.5 附近。 [1][8]
+- Anthropic 的内部研究模型不受 2026 年 12 月 18 日针对公开模型的研究限制约束。 [1][8]
+- Anthropic 应用中被拦截的请求将可见地回退到更早的 Claude 模型；API 开发者可选择启用回退。 [1]
 
 ## 时间线
 
-- 2023-09-19: Anthropic 施行负责任扩展政策 1.0 版。 [4]
-- 2024-10-15: Anthropic 施行负责任扩展政策 2.0 版。 [4]
-- 2026-02-24: Anthropic 施行负责任扩展政策 3.0 版。 [4]
-- 2026-07-08: Anthropic 施行负责任扩展政策 3.4 版。 [4][7]
-- 2026-08-14: Anthropic 发布 2026 年 8 月风险报告，将失对齐和自动化 AI 研发的灾难性风险均评为“低”。 [1][6]
-- 2026-12-10: Anthropic 发布两份 Model 7 风险更新，将自动化 AI 研发风险调整为“不确定”，并宣布将下一次大规模预训练推迟至少六周。 [1][2][3]
+- 2023-09-19: Anthropic 颁布负责任扩展政策 1.0 版。 [3]
+- 2026-07-08: Anthropic 颁布负责任扩展政策 3.4 版。 [3][6]
+- 2026-11: 随 Claude Fable 5.2 的推出，Anthropic 引入了限制 LLM 研发能力增长的训练改动。 [1][8]
+- 2026-12-10: Anthropic 发布 Model 7 风险更新，将自动化 AI 研发风险调整为“不确定”，并将其下一次大规模预训练推迟至少六周。 [2][4][5]
+- 2026-12-18: Sam McCandlish 宣布即将对下一代公开 Claude Opus 模型实施 LLM 预训练研究拦截。 [1]
 
 ## 来源
 
-1. Updating the alignment and AI R&D risk assessments from our August Risk Report. Anthropic. 发布于 2026-12-10. https://www.anthropic.com/news/risk-report-updates (访问于 2026-12-12; tier 3: official site)
-2. AI R&D Risk Update: December 2026. Anthropic. 发布于 2026-12-10. https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf (访问于 2026-12-12; tier 3: official site)
-3. Alignment Risk Update: December 2026. Anthropic. 发布于 2026-12-10. https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf (访问于 2026-12-12; tier 3: official site)
-4. Anthropic's Responsible Scaling Policy. Anthropic. 发布于 2026-12-10. https://www.anthropic.com/responsible-scaling-policy (访问于 2026-12-12; tier 3: official site)
-5. Recursive Self-Improvement and the Pace of AI Progress (Working Paper 2026-04). The Anthropic Institute. 发布于 2026-12-10. https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf (访问于 2026-12-12; tier 2: academic or news)
-6. Risk Report: August 2026. Anthropic. 发布于 2026-08-14. https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf (访问于 2026-12-12; tier 3: official site)
-7. Responsible Scaling Policy Version 3.4. Anthropic. 发布于 2026-07-08. https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf (访问于 2026-12-12; tier 3: official site)
+1. Expanding our safeguards on AI research. Anthropic. 发布于 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (访问于 2026-12-20; tier 3: official site)
+2. AI R&D Risk Update: December 2026. Anthropic. 发布于 2026-12-10. https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf (访问于 2026-12-20; tier 3: official site)
+3. Anthropic's Responsible Scaling Policy. Anthropic. 发布于 2026-12-10. https://www.anthropic.com/responsible-scaling-policy (访问于 2026-12-20; tier 3: official site)
+4. Updating the alignment and AI R&D risk assessments from our August Risk Report. Anthropic. 发布于 2026-12-10. https://www.anthropic.com/news/risk-report-updates (访问于 2026-12-20; tier 3: official site)
+5. Alignment Risk Update: December 2026. Anthropic. 发布于 2026-12-10. https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf (访问于 2026-12-20; tier 3: official site)
+6. Responsible Scaling Policy Version 3.4. Anthropic. 发布于 2026-07-08. https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf (访问于 2026-12-20; tier 3: official site)
+7. Anthropic expands Claude safeguards on AI research. The Straits Times. 发布于 2026-12-19. https://www.straitstimes.com/world/united-states/anthropic-expands-claude-safeguards-on-ai-research/ (访问于 2026-12-20; tier 2: academic or news)
+8. Anthropic to block Claude users from AI pretraining research while exempting its own labs. The Decoder. 发布于 2026-12-19. https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/ (访问于 2026-12-20; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "Anthropic 负责任扩展政策." 版本 d94457c1, 2026-12-12. https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy
+Mimirwiki. "Anthropic 负责任扩展政策." 版本 ef08d3db, 2026-12-20. https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy](https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy)
