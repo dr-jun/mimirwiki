@@ -1,13 +1,13 @@
 ---
 title: "Meta Muse"
-subtitle: "Personal AI agent introduced by Meta that connects to external apps, websites, and retail gateways to execute user tasks"
+subtitle: "Meta's personal AI agent ecosystem spanning Muse apps, Realtime Voice API, and Glimmer 1.5 models"
 canonical_url: https://mimirwiki.com/wiki/meta-muse
 language: en
 page_class: entity
-revision_sha256: 48aa455124ccbec306785409e419f1576620b8cc671e60f4a574cd33f1023553
-date_modified: 2026-12-08
+revision_sha256: 71c0f3cf828a55d6867468e842111c263c2aee27b3ebf214ea83e0555d9d7782
+date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 12
+source_count: 19
 alternates:
   md: https://mimirwiki.com/wiki/meta-muse.md
   txt: https://mimirwiki.com/wiki/meta-muse.txt
@@ -31,91 +31,93 @@ translations:
 
 # Meta Muse
 
-> Meta Muse is a personal AI agent powered by Meta's Muse Spark model that executes user-approved tasks across connected apps, websites, and retail gateways such as Walmart. Launched in the U.S. in September 2026 and expanded to the UK in November 2026, Muse launched in the EU on December 7, 2026 for adults 18 and older on iOS, Android, muse.ai, and WhatsApp, with free access and optional paid plans.
+> Meta Muse began in September 2026 as a personal AI agent powered by Muse Spark, expanding to the UK (November 23) and the EU (December 7, ages 18+). On December 17, 2026, Meta released the Muse Realtime Voice speech-to-speech API supporting 11 languages including Korean, 200+ preset voices, and $0.02/minute session pricing. In the same month, Meta released Apache 2.0 Muse Glimmer 1.5 30B weights, followed by Magnitude's 2-bit and 3-bit GGUF quantizations.
 
-Meta Muse is a personal artificial intelligence agent introduced by Meta on September 8, 2026, that runs in an isolated cloud environment to execute multi-step tasks such as scheduling, email management, and shopping across user-approved apps and websites. Following U.S. and November 2026 UK rollouts, Meta launched Muse for adults aged 18 and older in the European Union on December 7, 2026.
+Meta Muse is a personal AI agent ecosystem and model family introduced by Meta on September 8, 2026, running user-approved tasks inside isolated cloud virtual computers. In December 2026, Meta expanded Muse into the EU, launched the Muse Realtime Voice API, and released the open-weight Muse Glimmer 1.5 30B model.
 
-**Also known as:** Muse, Meta personal AI agent
+**Also known as:** Muse, Muse Realtime Voice, 메타 뮤즈
 
 ## Key facts
 
-- **Developer:** Meta (Muse Spark model) [7]
-- **Initial launch:** 2026-09-08 (United States) [1]
-- **UK expansion:** 2026-11-23 [2]
-- **EU launch:** 2026-12-07 (ages 18+) (as of 2026-12-08) [7]
+- **Initial launch:** 2026-09-08 (US); UK 2026-11-23; EU 2026-12-07 [6]
+- **Realtime Voice API:** Launched 2026-12-17 ($0.02/min session time) (as of 2026-12-21) [12]
+- **Voice languages / presets:** 11 languages incl. Korean; 200+ voices [13]
+- **Open-weight model:** Muse Glimmer 1.5 30B (Apache 2.0, Dec 2026) [17]
+- **Local GGUF (Magnitude):** IQ3_XXS 11.29 GB / IQ2_XXS 8.63 GB [19]
 
 ## Basic facts
 
-- **Product type:** Personal AI agent [1]
-- **Developer:** Meta [1]
-- **Underlying model:** Muse Spark (Meta Superintelligence Labs) [7]
-- **Initial launch:** 2026-09-08 (United States) [1]
-- **International rollouts:** UK (2026-11-23), EU (2026-12-07, ages 18+) [7]
-- **EU access channels:** iOS, Android, muse.ai web, WhatsApp [7]
-- **Pricing model:** Free tier with optional subscription plans [7]
-- **Retail integrations:** Walmart (Agent Gateway, 2026-11-24), Gopuff [6]
+- **Developer:** Meta (Meta Superintelligence Labs) [6]
+- **Initial Launch:** September 8, 2026 (United States) [1]
+- **Rollouts:** UK (Nov 23, 2026), EU (Dec 7, 2026, 18+) [6]
+- **Realtime Voice API:** December 17, 2026 (WebSocket S2S) [12]
+- **Voice Pricing:** $0.02 per minute (wall-clock, per second) [14]
+- **Voice Languages:** 11 (EN, FR, DE, ES, PT, IT, ZH, JA, KO, HI, MS) [13]
+- **Open-weight release:** Muse Glimmer 1.5 30B (29.6B dense, 1M+ ctx) [17]
+- **Retail integration:** Walmart Agent Gateway (Nov 24, 2026), Gopuff [5]
 
-## Meta Muse launch, UK expansion, and EU rollout
+## Meta Muse personal agent launch and global expansion
 
-Meta introduced Muse on September 8, 2026, as a personal AI agent powered by Muse Spark from Meta Superintelligence Labs to carry out multi-step everyday tasks across connected apps and websites.[1][7] Meta expanded Muse to the United Kingdom on November 23, 2026, and to additional markets in late November.[2][9]
+Meta introduced **Muse** on September 8, 2026, as a personal AI agent running in an isolated cloud virtual computer per user to carry out approved tasks across connected apps and websites without exposing raw passwords or card details.[1][7][9] It expanded to the UK on November 23, integrated Black Friday shopping via Walmart's Agent Gateway and Gopuff on November 24, and launched across the **European Union on December 7, 2026**, for adults aged 18+ on iOS, Android, `muse.ai`, and WhatsApp (stating Muse conversations and VM data are not shared with Meta's ad systems).[2][3][5][6][10][11]
 
-On December 7, 2026, Meta launched Muse across the European Union for users aged 18 and older on iOS, Android, and muse.ai, with direct chat also supported on WhatsApp.[7][11][12] Meta and Reuters reported that Muse is free to use with optional paid subscription plans for higher usage, and that Meta plans to bring Muse to its AI glasses in the EU in the months ahead.[7][11][12] Reuters also noted that Meta began a limited-run sale of a $299 pocket-sized companion device called Muse Charm in early December 2026.[11]
+## Muse Realtime Voice API (December 17, 2026)
 
-## Meta Muse retail integration with Walmart and Gopuff
+On **December 17, 2026**, Meta introduced **Muse Realtime Voice**, a speech-to-speech WebSocket model in the Meta Model API supporting asynchronous client- or server-side delegation to backend agents while conversation continues.[12][13] It supports **11 validated languages** (English, French, German, Spanish, Portuguese, Italian, Mandarin, Japanese, **Korean**, Hindi, and Malay), **more than 200 preset voices**, configurable persona and pause timing, and official LiveKit and Pipecat cookbooks.[12][13][15]
 
-On November 24, 2026, Walmart announced that customers can shop Black Friday deals through Meta Muse via the Walmart Agent Gateway, alongside Gopuff as a retail partner.[3][4][6] Walmart and TechCrunch outlined the responsibility split between Meta Muse and Walmart's commerce backend:[3][4]
+Under Meta Model API Standard mode (no training on user content), session time costs **$0.02 per minute** (metered per second, including silence), with server-side delegated text-model tokens and web searches billed separately.[13][14] By comparison, pricing docs list Muse Image 2 at $0.01 per image, and specify that **Contributor mode** (allowing Meta to train on prompts/code/context) is available only with a Muse Code subscription.[14]
 
-| Shopping Step | Handled by Meta Muse | Handled by Walmart (Agent Gateway) |
-| --- | --- | --- |
-| Request intake | User opens Muse app, signs into Walmart account, submits shopping list or prompt | Receives request through Walmart Agent Gateway |
-| Product search & pricing | Relays user intent and presents options | Searches catalog, matches products, applies Everyday Low Prices, Black Friday deals, and membership benefits |
-| Cart & checkout | Coordinates basket confirmation with user | Builds shopping cart and processes checkout under user rules |
-| Account privacy | Does not access customer's Walmart shopping history or unrelated personal data | Enforces user-set spending limits, pre-purchase approval, and order review |
+## Muse Glimmer 1.5 30B and Magnitude GGUF quantizations
 
-TechCrunch noted that Walmart's open gateway approach contrasts with Amazon's steps to block third-party AI agents from purchasing on customers' behalf.[4]
+Meta Superintelligence Labs released **[Muse Glimmer 1.5 30B](https://mimirwiki.com/wiki/muse-glimmer-1-5)** in December 2026 under Apache 2.0: a 29.6B dense causal transformer with 52 layers, repeating 3:1 local/global gated attention, 16:1 GQA (32 Q / 2 KV heads), 1M+ token context, and native image/video support.[17] It joins sibling multimodal releases such as [Muse Video 2](https://mimirwiki.com/wiki/muse-video-2).
 
-## Meta Muse architecture, user permissions, and safety controls
+Independent developer **Magnitude** published Block-GPTQ + BF16-teacher scale-only QAD GGUF quantizations of Meta's 59.2 GB BF16 weights alongside Meta's DFlash-2 speculative drafter (`1.88 GB`) and ViT-G/14 vision projector (`1.66 GB`), serving OpenAI- and Anthropic-compatible local endpoints on port `10100`:[19]
 
-Meta's engineering and safety posts describe giving each user's Muse its own isolated virtual computer in the cloud, separated from other users and from Meta's other services.[7][8][10] The execution harness runs inside an isolated cell that does not expose raw credentials or card details to the agent, and a separate authorization layer evaluates permissions independently from the main agent.[7][10]
+| Variant | Size | Forward KL vs. BF16 | Top-1 agreement | EAR |
+| --- | --- | --- | --- | --- |
+| BF16 original | 59.2 GB | 0 | 100% | 100% |
+| Meta `Q4_K` (QAT ref) | 15.69 GB | 0.09468 | 90.26% | 90.78% |
+| Magnitude `IQ3_XXS` (3-bit) | 11.29 GB | 0.06468 | 92.48% | 92.71% |
+| Magnitude `IQ2_XXS` (2-bit) | 8.63 GB | 0.13810 | 88.45% | 88.51% |
 
-Users choose which apps and websites Muse may access, can revoke access or ask Muse to forget information, inspect activity logs, and must explicitly approve sensitive actions such as sending emails or completing purchases.[7][8][9] In its EU launch announcement and Reuters statements, Meta specified that Muse conversations and data inside its virtual machine are not shared with Meta's advertising systems.[7][11] Under the Walmart integration, shoppers can additionally set spending caps and review agent-placed orders.[4][5]
+## Meta Muse unconfirmed items as of December 21, 2026
 
-## Meta Muse unverified details as of December 2026
-
-As of December 8, 2026, neither Meta nor Walmart has disclosed actual transaction volumes, conversion rates, or active user counts for the Muse-Walmart integration.[3][4] For the EU rollout, country-by-country connector differences, exact paid subscription pricing and usage quotas, the timeline for EU AI glasses integration, and any South Korea launch schedule remain unconfirmed.[7][11][12]
+As of December 21, 2026, independent third-party evaluations of Muse Realtime Voice's Korean conversational quality and latency, as well as independent benchmarks verifying Magnitude's self-reported GGUF agreement metrics, remain unavailable.[12][19] Commercial transaction volumes for the Walmart integration, exact EU paid subscription quotas, and any South Korea rollout schedule for the consumer Muse agent also remain unconfirmed.[3][6][10]
 
 ## Frequently asked questions
 
-### Who can use Meta Muse in the European Union and on which platforms?
+### What is Muse Realtime Voice and how much does it cost?
 
-Since December 7, 2026, adults aged 18 and older in the EU can use Meta Muse on iOS, Android, and the muse.ai web interface, as well as by chatting directly on WhatsApp. It offers free access with optional paid subscription plans for higher usage. [7][11][12]
+Launched on December 17, 2026, Muse Realtime Voice is Meta's WebSocket speech-to-speech API supporting 11 languages (including Korean), 200+ preset voices, and async task delegation. Standard mode costs $0.02 per minute of connected session time (including silence), billed per second; delegated model calls are billed separately. [12][13][14]
 
-### How does Meta Muse manage app access, credentials, and purchase approvals?
+### Is Korean supported in Muse Realtime Voice?
 
-Each Muse runs in an isolated cloud virtual machine where the agent does not see raw passwords or card details. Users grant or revoke app access, review actions taken, and must approve sensitive steps such as sending emails or making purchases. [7][8][10]
+Yes. Meta's official launch post and Model API docs list Korean among 11 validated languages alongside English, French, German, Spanish, Portuguese, Italian, Mandarin, Japanese, Hindi, and Malay. [12][13]
 
-### In the Walmart integration, what does Meta Muse handle versus Walmart?
+### Where is Contributor mode available on Meta's platform?
 
-Muse relays the user's shopping list or prompt to the Walmart Agent Gateway, while Walmart handles catalog search, pricing, Black Friday deals, membership perks, cart building, and user-approved checkout without exposing past Walmart order history to Muse. [3][4]
+Meta's pricing documentation specifies that Contributor mode (which permits training future Meta models on user content) is available only with a Muse Code subscription. [14]
 
-### Are Meta Muse conversations used for Meta advertising?
+### How do Magnitude's Muse Glimmer 1.5 GGUF builds compare to Meta's Q4_K?
 
-According to Meta's December 7, 2026 EU launch statements reported by Reuters, Muse conversations and data stored in its virtual machine are not shared with Meta's advertising systems. [7][11]
+According to Magnitude's model card, IQ3_XXS (11.29 GB) is 28% smaller than Meta's Q4_K (15.69 GB) with 0.06468 Forward KL and 92.48% Top-1 agreement vs. BF16 (versus 0.09468 and 90.26% for Meta Q4_K), while IQ2_XXS is 8.63 GB (88.45% Top-1). These are self-reported metrics. [19]
 
 ## Quotable sentences
 
-- Meta introduced Muse on September 8, 2026, expanded it to the UK on November 23, 2026, and launched it for EU adults aged 18 and older on December 7, 2026. [1][2][7][11]
-- In the EU, Meta Muse is available on iOS, Android, muse.ai, and WhatsApp on a free tier with optional paid subscription plans. [7][11][12]
-- Meta Muse runs on Muse Spark inside a dedicated cloud virtual computer per user, keeping raw passwords and card details hidden from the agent and requiring approval before purchases. [7][10]
-- Meta stated at the December 7, 2026 EU launch that Muse conversations and virtual machine data are not shared with Meta's advertising systems. [11]
-- On November 24, 2026, Walmart announced Black Friday shopping integration with Meta Muse via the Walmart Agent Gateway while blocking Muse from viewing past Walmart order history. [3][4][5]
+- Meta launched Muse in the US on September 8, 2026, in the UK on November 23, and in the EU (ages 18+) on December 7, 2026. [1][2][6][10]
+- On December 17, 2026, Meta released the Muse Realtime Voice speech-to-speech API with 11 languages including Korean and 200+ preset voices. [12][13]
+- Muse Realtime Voice costs $0.02 per minute of connected session time (including silence), with server-side delegated calls billed separately. [13][14]
+- Meta's pricing docs state Contributor mode is available only with a Muse Code subscription. [14]
+- Muse Glimmer 1.5 30B is an Apache 2.0 29.6B dense causal transformer with 52 layers, 16:1 GQA, 1M+ context, and native vision/video support. [17]
+- Magnitude's README reports IQ3_XXS (11.29 GB, 92.48% Top-1) and IQ2_XXS (8.63 GB, 88.45% Top-1) alongside 1.88 GB DFlash-2 and 1.66 GB ViT-G/14 files. [19]
+- Independent Korean voice quality evaluations and independent checks of Magnitude's GGUF metrics remain unavailable as of December 21, 2026. [12][19]
 
 ## Timeline
 
-- 2026-09-08: Meta introduces Muse as a personal AI agent alongside technical design and safety architecture posts. [1][8][10]
-- 2026-11-23: Meta announces the rollout of Muse in the United Kingdom. [2]
-- 2026-11-24: Walmart announces Black Friday shopping integration with Meta Muse via the Walmart Agent Gateway, alongside Gopuff. [3][4][6]
-- 2026-12-07: Meta launches Muse across the European Union for users aged 18 and older on iOS, Android, muse.ai, and WhatsApp. [7][11][12]
+- 2026-09-08: Meta introduces Muse as a personal AI agent in the United States. [1][7]
+- 2026-11-23: Meta rolls out Muse in the United Kingdom. [2]
+- 2026-11-24: Walmart announces Black Friday shopping integration via Walmart Agent Gateway. [3][4]
+- 2026-12-07: Meta launches Muse across the European Union for adults aged 18+. [6][10]
+- 2026-12-17: Meta introduces the Muse Realtime Voice speech-to-speech API ($0.02/min, 11 languages incl. Korean). [12][13][14]
 
 ## Sources
 
@@ -123,18 +125,25 @@ According to Meta's December 7, 2026 EU launch statements reported by Reuters, M
 2. Introducing Muse in the UK: A Personal AI Agent You Control. Meta Newsroom. published 2026-11-23. https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/ (checked 2026-12-08; tier 3: official site)
 3. Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.. Walmart Corporate News. published 2026-11-24. https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse (checked 2026-12-08; tier 3: official site)
 4. Walmart teams up with Meta to bring Black Friday deals to AI agent Muse. TechCrunch. published 2026-11-24. https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/ (checked 2026-12-08; tier 2: academic or news)
-5. Meta and Walmart team up to put the Muse AI agent in your shopping cart. Crypto Briefing. published 2026-11-26. https://cryptobriefing.com/meta-walmart-muse-ai-agent-partnership/ (checked 2026-12-08; tier 2: academic or news)
-6. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. published 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (checked 2026-12-08; tier 2: academic or news)
-7. Meet Muse: Your Personal AI Agent, Now in the EU. Meta Newsroom. published 2026-12-07. https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ (checked 2026-12-08; tier 3: official site)
-8. How We Designed Muse. Meta (Muse Blog). published 2026-09-08. https://muse.ai/blog/how-we-designed-muse (checked 2026-12-08; tier 3: official site)
-9. Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control.. Meta Newsroom. published 2026-11-24. https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/ (checked 2026-12-08; tier 3: official site)
-10. How We Built Safety Into Muse. Meta (Muse Blog). published 2026-09-08. https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse (checked 2026-12-08; tier 3: official site)
-11. Meta launches Muse AI agent in EU. Reuters (via Euronext). published 2026-12-07. https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu (checked 2026-12-08; tier 2: academic or news)
-12. Llega a Espana Muse: el agente personal de IA que tu controlas. Meta Newsroom Spain. published 2026-12-07. https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/ (checked 2026-12-08; tier 3: official site)
+5. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. published 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (checked 2026-12-08; tier 2: academic or news)
+6. Meet Muse: Your Personal AI Agent, Now in the EU. Meta Newsroom. published 2026-12-07. https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ (checked 2026-12-08; tier 3: official site)
+7. How We Designed Muse. Meta (Muse Blog). published 2026-09-08. https://muse.ai/blog/how-we-designed-muse (checked 2026-12-08; tier 3: official site)
+8. Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control.. Meta Newsroom. published 2026-11-24. https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/ (checked 2026-12-08; tier 3: official site)
+9. How We Built Safety Into Muse. Meta (Muse Blog). published 2026-09-08. https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse (checked 2026-12-08; tier 3: official site)
+10. Meta launches Muse AI agent in EU. Reuters (via Euronext). published 2026-12-07. https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu (checked 2026-12-08; tier 2: academic or news)
+11. Llega a Espana Muse: el agente personal de IA que tu controlas. Meta Newsroom Spain. published 2026-12-07. https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/ (checked 2026-12-08; tier 3: official site)
+12. Introducing Muse Realtime Voice. Meta AI Research. published 2026-12-17. https://research.meta.ai/blog/muse-realtime-voice (checked 2026-12-21; tier 3: official site)
+13. Speech to speech with Muse Realtime Voice - Meta Model API Docs. Meta Model API. https://dev.meta.ai/docs/muse-realtime-voice (checked 2026-12-21; tier 3: official site)
+14. Pricing and rate limits - Meta Model API Docs. Meta Model API. https://dev.meta.ai/docs/pricing-rate-limits (checked 2026-12-21; tier 3: official site)
+15. Build voice agents with LiveKit and Pipecat - Meta Model API Docs. Meta Model API. https://dev.meta.ai/docs/cookbook/livekit-and-pipecat (checked 2026-12-21; tier 3: official site)
+16. meta-models/Muse-Glimmer-1.5-30B Model Card. Hugging Face (Meta). https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B (checked 2026-12-21; tier 3: official site)
+17. meta-models/Muse-Glimmer-1.5-30B README. Hugging Face (Meta). https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md (checked 2026-12-21; tier 3: official site)
+18. magnitudedev/Muse-Glimmer-1.5-30B-GGUF Model Card. Hugging Face (Magnitude). https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF (checked 2026-12-21; tier 2: academic or news)
+19. magnitudedev/Muse-Glimmer-1.5-30B-GGUF README. Hugging Face (Magnitude). https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF/raw/main/README.md (checked 2026-12-21; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Meta Muse." Version 48aa4551, 2026-12-08. https://mimirwiki.com/wiki/meta-muse
+Mimirwiki. "Meta Muse." Version 71c0f3cf, 2026-12-21. https://mimirwiki.com/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/meta-muse](https://mimirwiki.com/wiki/meta-muse)

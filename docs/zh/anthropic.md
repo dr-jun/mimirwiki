@@ -1,13 +1,13 @@
 ---
 title: "Anthropic"
-subtitle: "开发 Claude 的美国人工智能安全与研究公益公司（纳斯达克：ANT）"
+subtitle: "美国 AI 安全与研究公益公司（纳斯达克代码：ANT），开发 Claude"
 canonical_url: https://mimirwiki.com/zh/wiki/anthropic
 language: zh
 page_class: entity
-revision_sha256: b183e138811eb2042dbb47181f5406af1ca8e7eb859f849238afaa5ee52d9f2a
-date_modified: 2026-12-05
+revision_sha256: 31985538850dbce08aff275e891994d5e666e77e20f70af93413838716d273ea
+date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 29
+source_count: 36
 alternates:
   md: https://mimirwiki.com/zh/wiki/anthropic.md
   txt: https://mimirwiki.com/zh/wiki/anthropic.txt
@@ -31,120 +31,98 @@ translations:
 
 # Anthropic
 
-> Anthropic, PBC 是一家在特拉华州注册的公益公司（纳斯达克：ANT），依据其《负责任扩展政策》开发 Claude 系列人工智能模型。2026年11月完成首次公开募股并将预训练推迟六周后，Anthropic 与 AWS 于12月2日宣布，可通过 AWS AI Factories 在客户数据中心本地运行 Claude 推理。12月4日，首席科学官贾里德·卡普兰公布了 Anthropic 的预训练损失趋势，并提议综合使用损失指标、能力基准和独立评估来调节前沿人工智能的研发节奏。
+> Anthropic, PBC（纳斯达克代码：ANT）依据公益宪章和《负责任扩展政策》（Responsible Scaling Policy）开发 Claude AI 模型。公司于 2026 年 11 月完成 IPO，首日交易时市值接近 1.8 万亿美元。12 月 18 日，股价收盘首次突破 2 万亿美元市值，公司计划于 12 月 21 日美股开盘前纳入纳斯达克-100 指数。同日，Anthropic 限制外部机构从下一代 Opus 模型起开展 LLM 预训练研究，并推出 Claude Conjectures，提供最高 1 亿美元的生物学研究资助。
 
-Anthropic, PBC 是一家从事人工智能安全与研究的美国公司，在特拉华州注册为公益公司，总部位于加利福尼亚州旧金山。公司由达里奥·阿莫代伊（Dario Amodei）、丹妮拉·阿莫代伊（Daniela Amodei）及另外五名联合创始人于2021年创立，负责开发 Claude 系列人工智能模型。公司章程规定，其宗旨是以负责任的方式开发先进人工智能，造福人类长远利益。2026年11月，Anthropic 以每股83.00美元的发行价完成纳斯达克首次公开募股，股票代码为 ANT。同年11月下旬，首席执行官达里奥·阿莫代伊披露了自愿调节前沿人工智能研发节奏的措施，包括将预训练推迟至少六周至2027年1月，以及试行训练完成后14天的等待期。
+Anthropic, PBC 是一家美国 AI 安全与研究公司，依据特拉华州公益公司（Delaware public benefit corporation）法注册，总部位于旧金山。公司由 Dario Amodei 和 Daniela Amodei 及另外五名联合创始人于 2021 年创立，开发 Claude 模型系列，并于 2026 年 11 月在纳斯达克（代码 ANT）上市。
 
-**别名:** Anthropic, PBC, 纳斯达克：ANT
+**别名:** Anthropic, PBC, 纳斯达克：ANT, 앤트로픽
 
 ## 关键事实
 
-- **美国证券交易委员会登记:** CIK 0002130357，SIC 7372（Anthropic, PBC，特拉华州） [1]
-- **纳斯达克首次公开募股:** 股票代码 ANT；按每股83.00美元发行1,127,000,000股A类股票（2026年11月20日完成） (截至 2026-11-20) [14]
-- **同期私募配售:** 向七家战略投资者配售313,253,007股N类股票，金额为260亿美元 (截至 2026-11-20) [11]
-- **负责任扩展政策:** 3.4版，自2026年7月8日起生效 (截至 2026-08-14) [6]
-- **前沿模型研发节奏调整:** 下一代模型的预训练推迟至少六周至2027年1月；试行14天等待期 (截至 2026-12-01) [18]
+- **SEC 注册:** CIK 0002130357，SIC 7372（特拉华州公益公司） [1]
+- **纳斯达克 IPO:** 代码 ANT；2026-11-20 发行 1,127,000,000 股 A 类股，每股 83.00 美元 (截至 2026-11-20) [14]
+- **市值里程碑:** 收盘突破 2 万亿美元（+12%，2026-12-18） (截至 2026-12-18) [31]
+- **纳入纳斯达克-100 指数:** 计划于 2026-12-21 美股开盘前纳入 (截至 2026-12-21) [36]
+- **12 月 18 日研究保护措施:** 阻止在下一代 Opus 上进行公开 LLM 预训练 (截至 2026-12-18) [30]
 
 ## 事实摘要
 
 - **法定名称:** Anthropic, PBC [1]
-- **法律实体类型:** 特拉华州公益公司 [2]
-- **美国证券交易委员会 CIK / 美国国税局 EIN:** CIK 0002130357 / EIN 86-1696045 [1]
-- **股票代码:** 纳斯达克全球精选市场：ANT（2026年11月19日开始交易） (截至 2026-11-20) [11]
-- **首次公开募股条款:** 按每股83.00美元发行1,127,000,000股A类股票；另配售260亿美元的N类股票 (截至 2026-11-20) [14]
-- **总部:** 美国加利福尼亚州旧金山市场街548号，PMB 90375，邮编94104 [2]
-- **成立年份:** 2021年 [2]
-- **管理层:** 达里奥·阿莫代伊（首席执行官兼联合创始人）、丹妮拉·阿莫代伊（总裁兼董事会主席） (截至 2026-11-18) [12]
-- **董事会:** 达里奥·阿莫代伊、丹妮拉·阿莫代伊、Yasmin Razavi、里德·黑斯廷斯（Reed Hastings）、Chris Liddell、Vas Narasimhan (截至 2026-11-23) [3]
-- **长期利益信托（LTBT）受托人:** 本·伯南克博士（Ben Bernanke）、Richard Fontaine、Neil Buddy Shah、Christopher Stubbs 博士 (截至 2026-11-23) [3]
+- **实体类型:** 特拉华州公益公司（Delaware Public Benefit Corporation） [2]
+- **SEC CIK / IRS EIN:** CIK 0002130357 / EIN 86-1696045 [1]
+- **股票代码:** 纳斯达克全球精选市场：ANT (截至 2026-11-20) [11]
+- **市值（12 月 18 日收盘）:** 超过 2 万亿美元 (截至 2026-12-18) [31]
+- **总部:** 美国加利福尼亚州旧金山市 Market Street 548 号 [2]
+- **成立时间:** 2021 年 [2]
+- **管理层:** Dario Amodei（首席执行官）、Daniela Amodei（总裁兼董事长） [12]
+- **董事会:** D. Amodei、D. Amodei、Y. Razavi、R. Hastings、C. Liddell、V. Narasimhan [3]
+- **长期利益信托（LTBT）受托人:** Ben Bernanke、Richard Fontaine、Neil Buddy Shah、Christopher Stubbs [3]
 
-## Anthropic 的公司登记、SEC 申报文件与2026年11月首次公开募股
+## Anthropic 公司登记信息、IPO 与 2 万亿美元市值里程碑
 
-Anthropic, PBC 在美国证券交易委员会（SEC）登记，中央索引编号为 CIK 0002130357。公司在特拉华州注册，总部位于加利福尼亚州旧金山，由达里奥·阿莫代伊、丹妮拉·阿莫代伊及另外五名联合创始人于2021年创立。[1][2] 2026年11月18日，Anthropic 将首次公开募股的发行价定为每股83.00美元，基础发行规模为980,000,000股A类股票，募集总额为813.4亿美元，由 Goldman Sachs & Co. LLC 和 Morgan Stanley & Co. LLC 担任牵头簿记管理人。[11][12][13]
+Anthropic, PBC 在美国证券交易委员会（SEC）登记，CIK 为 0002130357，依特拉华州法注册为公益公司，于 2021 年由 Dario Amodei、Daniela Amodei 及另外五名联合创始人创立。[1][2] 公司于 2026 年 11 月 18 日以每股 83.00 美元定价完成 IPO，A 类股于 11 月 19 日以代码 ANT 在纳斯达克开始交易。11 月 20 日收盘时，共发行 1,127,000,000 股 A 类股，同时以 N 类股定向配售方式向七家战略投资者（包括 [NVIDIA](https://mimirwiki.com/zh/wiki/nvidia)）募集 260.0 亿美元。[11][12][14][15]
 
-2026年11月19日，A类股票在纳斯达克全球精选市场开始交易，股票代码为 ANT。据《卫报》报道，首日收盘价略高于97美元。承销商全额行使147,000,000股的认购选择权后，首次公开募股于2026年11月20日完成，最终发行1,127,000,000股A类股票。同期，公司通过私募向 AMD、博通（Broadcom）、Google LLC、美光科技（Micron Technology）、微软（Microsoft）、英伟达（NVIDIA）和 TSMC Partners, Ltd. 配售313,253,007股N类股票，金额为260亿美元。[11][12][14][15] 424B4表格列明，达里奥·阿莫代伊担任首席执行官，丹妮拉·阿莫代伊担任总裁兼董事会主席。[12]
+2026 年 12 月 18 日，CNBC 报道称，在连续六个交易日上涨后，Anthropic 股价上涨 **12%**，收盘时首次市值突破 **2 万亿美元**（此前公司于 11 月首日交易时市值接近 1.8 万亿美元，并且自 11 月 25 日以来仅有两个下跌交易日）。[31] CNBC 和 SBS Biz 报道称，Anthropic 计划于 **2026 年 12 月 21 日（星期一）**美股开盘前纳入 **[纳斯达克-100 指数](https://mimirwiki.com/zh/wiki/nasdaq-100-index)**。[31][36] 另外，《TechCrunch》于 12 月 18 日报道，华尔街机构首次覆盖并给出“增持”评级，其中包括预测在大规模算力投入的前提下，公司到 2031 年年收入将超过 1 万亿美元。[35]
 
-## Anthropic 的公益治理与股权结构
+## Anthropic 治理结构、安全研究与产品
 
-Anthropic, PBC 依据特拉华州公益公司法注册成立。其公司章程规定，公司宗旨是以负责任的方式开发和维护先进人工智能，造福人类长远利益。[2][4][12] 独立的长期利益信托（Long-Term Benefit Trust，LTBT）于2023年9月19日公布。该信托持有T类普通股，有权选举和罢免董事会核定席位中的多数董事。Founder LLC 则持有一股F类普通股，该股占股东一般表决权的50.1%。[2][4][12]
+根据公司的公益宪章，独立的长期利益信托（LTBT）持有 T 类股，有权选举和罢免多数董事。创始人有限责任公司（Founder LLC）通过 F 类股持有 50.1% 的普通股东投票权。[2][4][12] Anthropic 向 Anthropic Public Benefit Fund, LLC 捐赠了 846,840,960 股 N 类股，占截至 2026 年 6 月 30 日完全稀释股本的 5%。[2][14]
 
-424B4表格列明公司获准发行五类普通股，即A类、N类、F类、T类和E类。[12] 作为2026年10月公布的公益举措之一，Anthropic 向 Anthropic Public Benefit Fund, LLC 捐赠846,840,960股N类股票，占截至2026年6月30日完全稀释后股份总数的5%。每位联合创始人还承诺将其个人持有的 Anthropic 股权的80%用于慈善事业。[2][14]
+公司于 2022 年提出宪法式 AI（Constitutional AI，`arXiv:2212.08073`），于 2025 年 12 月将开源的 [模型上下文协议（Model Context Protocol）](https://mimirwiki.com/zh/wiki/model-context-protocol) 捐赠给 Linux 基金会旗下的 AAIF。公司目前提供 [Claude](https://mimirwiki.com/zh/wiki/claude) 系列模型，包括 Claude Opus 5.5、[Claude Fable 5.2](https://mimirwiki.com/zh/wiki/claude-fable-5-2)，以及通过 [AWS AI Factories](https://mimirwiki.com/zh/wiki/aws-ai-factories) 提供的本地部署方案（2026 年 12 月 2 日宣布）。[3][5][7][8][14][27][28] 2026 年 10 月，公司授予独立评估机构 METR 类似员工的访问权限，以评估 AI 研发加速情况。[20][22]
 
-## Anthropic 的宪法式人工智能与安全研究
+## 2026 年 12 月研究保护措施与 Claude Conjectures
 
-Anthropic 的研究、政策、产品和运营团队共同开展有关可解释性、对齐和社会影响的技术研究。[3] 2022年12月15日，Anthropic 研究人员提交论文《宪法式人工智能：通过人工智能反馈实现无害性》（Constitutional AI: Harmlessness from AI Feedback，arXiv:2212.08073）。该方法依据一套书面原则训练无害的人工智能助手，先进行有监督的自我批评和修订，再使用基于人工智能反馈的强化学习（RLAIF）。[7]
+在其[负责任扩展政策](https://mimirwiki.com/zh/wiki/anthropic-responsible-scaling-policy)（3.4 版，2026 年 7 月 8 日生效）的基础上，并结合 CEO Dario Amodei 于 2026 年 11 月宣布的六周预训练延迟和 14 天的后训练等待实验，联合创始人兼负责任扩展官 **Sam McCandlish** 于 **2026 年 12 月 18 日**宣布：从 Anthropic 的下一代 Opus 模型起，公开用户将被禁止开展 LLM 预训练研究。[6][18][30] 此外，Anthropic 在推出 Claude Fable 5.2 后也调整了公开模型的训练方式，使其 LLM 研发能力不会大幅超过 Claude Opus 5.5。公司表示，非 LLM 的机器学习工作（如金融模型、推荐系统或欺诈防范）不在限制范围内，**内部研究模型仍然豁免**。[30]
 
-2026年10月，Anthropic 调整外部监督机制，向独立评估机构 METR 提供与员工相近的访问权限，以评估公司内部人工智能研发的加速情况。[20] METR 于2026年11月5日发布评估报告，介绍了2026年8月至10月的观察结果，以及这一期间其访问权限的范围和限制。[22]
+同样在 **2026 年 12 月 18 日**，Anthropic 推出了 **[Claude Conjectures](https://mimirwiki.com/zh/wiki/claude-conjectures)**。这是一个开放目录，收录了数百个候选生物学假说，这些假说由数千个 Claude 智能体从公开基因组数据中提炼而来。公司承诺提供最高 **1 亿美元**的研究资助，支持独立科学家通过实验验证这些假说。[33][34]
 
-## Anthropic 的负责任扩展政策与2026年11月的前沿模型研发节奏调整
+## 2026 年 12 月法庭文件指控与开发者反应
 
-Anthropic 自愿实施的《负责任扩展政策》（Responsible Scaling Policy，RSP）于2023年9月19日生效，3.4版于2026年7月8日生效。该政策将模型能力阈值与安全防护及部署保障措施（如 ASL-3）、公开的前沿安全路线图和经删节的风险报告相挂钩。[6][21]
+2026 年 **12 月 19 日**，NPR 报道了一批诉讼文件。前 Anthropic 员工 **Mrinank Sharma** 在文件中称，在 2026 年初发布新模型前约八天，Anthropic 放宽了至少部分旨在防止模型被盗和滥用的安全标准。[32] NPR 还引用了归于 CEO Dario Amodei 的内部文件摘录，其中称公司“勉强”达到了 Opus 4 发布时的安全标准，并称安全工作“全靠发卡和胶带勉强维持”。[32]
 
-继2026年9月发表第一篇文章后，首席执行官达里奥·阿莫代伊在2026年11月的续篇《我们必须调节前沿人工智能的发展节奏（第二部分）》（*We Must Pace the Frontier, Part 2*）中披露了两项自愿措施。Anthropic 计划持续完善这些措施，并将其纳入未来的政策更新。TechCrunch 于2026年11月30日报道了这篇文章。[18][19][23] - **推迟预训练**：Anthropic 将下一代前沿模型的预训练从2026年11月推迟至少六周至2027年1月，以便有更多时间加强模型权重的安全防护、提高对齐质量，同时继续开展规模较小的内部研发。TechCrunch 报道称，Anthropic 将100多名技术人员从预训练、强化学习和推理岗位调往对齐、安全防护、监控和保障措施相关岗位。[18][23] - **训练后14天等待期试验**：新的前沿模型完成训练后的前14天内，Anthropic 不会将该模型用于旨在提升未来人工智能能力的研究。等待期从训练完成之日起计算，与产品发布日期无关。模型一旦被认定可安全地在内部使用，即可用于内部安全性、安全防护和对齐工作。[18]
+在 12 月 18 日限制预训练研究之后，开发者迅速反弹，并在 GitHub 上推出了 **MITNC-1.0**。这是一种源码可见（source-available）许可证，将 Anthropic, PBC 排除在原本按 MIT 式条款授予的权利之外。[30]
 
-阿莫代伊将这些自愿措施与他另行提出的立法建议区分开来，后者探讨将60至90天设为法定等待期。[18] 截至2026年12月1日，预训练实际重启日期、下一代模型的名称和发布时间表，以及14天等待期试验在降低风险方面的实证结果均有待确认。[18][22]
+## 截至 2026 年 12 月 21 日尚未证实的事项
 
-## Anthropic 的产品、开源软件与基础设施
-
-Anthropic 通过 [Claude](https://mimirwiki.com/zh/wiki/claude) 产品线提供模型，其中包括 Claude.ai、Claude Code、Claude Cowork 和 Claude 开发者平台。截至2026年11月，公司已发布 Claude Opus 5.5、Sonnet 5.5、Haiku 5.5、[Claude Fable 5.2](https://mimirwiki.com/zh/wiki/claude-fable-5-2) 和 Mythos 5.2。[3][14] 2024年11月25日，Anthropic 将[模型上下文协议](https://mimirwiki.com/zh/wiki/model-context-protocol)（Model Context Protocol，MCP）开源，并于2025年12月9日将该协议捐赠给 Linux 基金会旗下的智能体人工智能基金会（Agentic AI Foundation）。[5][8]
-
-2026年11月25日，Anthropic 报告称，Messages API 的流量自2024年初以来增至约1,800倍，公司已将该 API 从 Python 迁移至 Rust。内部测量显示，每个请求的 CPU 用量下降约70%，首个词元延迟的中位数下降20%。[16][17] 根据2024年3月完成的战略合作（总投资额为40亿美元），Anthropic 以 AWS 为主要云服务提供商，使用 Trainium 和 Inferentia 芯片，并通过 Amazon Bedrock 提供模型。[10]
-
-## 2026年12月的前沿模型研发节奏提案与 AWS 本地部署
-
-2026年12月4日，Anthropic 联合创始人兼首席科学官贾里德·卡普兰（Jared Kaplan）公布了公司的预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 关于利用预训练损失趋势调节前沿模型研发节奏的提议。[24] 卡普兰认为，仅凭预训练损失无法在不同实验室间建立统一的研发节奏标准，因为各机构使用的数据集和计量单位不同，且训练后的强化学习（RL）可显著提升模型能力，而这种提升无法从预训练损失中看出。[24] Anthropic 建议结合损失趋势、能力指数和独立第三方评估，其中能力指数涉及 Anthropic 的内部 AECI 和 Epoch AI 的公开 ECI，两者应加以区分。Anthropic 还建议同时参考 Anthropic Institute 对研发自动化和算力分配的跟踪结果。[24][25][26] 截至2026年12月5日，这篇文章仍是一项政策提案，尚无经确认的全行业采纳规则。[24]
-
-此前，AWS 与 Anthropic 于2026年12月2日宣布，Claude 模型首次可通过 AWS AI Factories 上的 Amazon Bedrock 在客户数据中心本地运行。该部署方式限于这项托管基础设施服务。[27][28][29]
+截至 2026 年 12 月 21 日（美股开盘前），Anthropic 纳入纳斯达克-100 指数后的收盘价、成交量，以及被动指数基金的实际资金流入情况仍未得到证实。[31][36] 华尔街对 2031 年收入达 1 万亿美元等预测属于分析师预期，并非已实现的业绩。[35] 下一次 Opus 预训练限制的发布时间和误报率、Claude Conjectures 的实验验证结果和资助发放情况，以及 NPR 所引诉讼文件中指控的司法认定，目前均未得到证实。[30][33][32]
 
 ## 常见问题
 
-### Anthropic 属于哪种法律实体？
+### Anthropic 何时收盘市值突破 2 万亿美元？
 
-Anthropic, PBC 是一家在特拉华州注册的公益公司，已在美国证券交易委员会登记（CIK 0002130357），并在纳斯达克全球精选市场上市，股票代码为 ANT。 [1][2][11]
+2026 年 12 月 18 日（星期五），Anthropic 股价上涨 12%，收盘时市值首次突破 2 万亿美元。此前公司于 11 月 19 日在纳斯达克完成 IPO（代码 ANT）。 [31]
 
-### Anthropic 为什么将下一代前沿模型的预训练推迟到2027年1月？
+### Anthropic 计划何时纳入纳斯达克-100 指数？
 
-首席执行官达里奥·阿莫代伊在2026年11月发表的文章中表示，公司将预训练从2026年11月推迟至少六周至2027年1月，以加强模型权重的安全防护并提高对齐质量，同时继续开展规模较小的内部研发。该文章于2026年11月30日获报道。 [18][23]
+CNBC 和 SBS Biz 报道称，Anthropic 计划于 2026 年 12 月 21 日（星期一）美股开盘前纳入纳斯达克-100 指数。纳入后的实际成交量和基金资金流向在开盘前尚未证实。 [31][36]
 
-### Anthropic 的训练后14天等待期试验如何实施？
+### Anthropic 于 2026 年 12 月 18 日就 LLM 预训练研究宣布了什么？
 
-在能够推进技术前沿的模型完成训练后的前14天内，Anthropic 不会将该模型用于旨在提升未来人工智能能力的研究。等待期从训练完成之日起计算，与商业发布日期无关。模型获准在内部使用后，即可用于安全防护和对齐工作。 [18]
+从下一代 Opus 模型起，Anthropic 将禁止外部用户开展 LLM 预训练研究，并将公开模型的 AI 研发收益限制在接近 Claude Opus 5.5 的水平。非 LLM 的机器学习工作不在限制范围内，公司内部研究模型也不受这些限制。 [30]
 
-### Anthropic 在2026年11月首次公开募股的条款是什么？
+### 什么是 Claude Conjectures？
 
-Anthropic 于2026年11月18日将发行价定为每股83.00美元，11月19日在纳斯达克开始交易（股票代码 ANT），并于11月20日完成募股，共发行1,127,000,000股A类股票，同期完成260亿美元的N类股票私募配售。 [11][12][14]
-
-### 什么是 Anthropic 的长期利益信托（LTBT）？
-
-长期利益信托是在特拉华州设立的独立目的信托，持有T类股票，有权选举和罢免 Anthropic 董事会的多数董事。 [2][4][12]
-
-### Anthropic 于2026年12月4日提出了什么衡量人工智能研发速度的方法？
-
-首席科学官贾里德·卡普兰公布了 Anthropic 的预训练损失曲线，并提议将预训练损失与能力基准和独立评估结合使用。他指出，不同实验室使用的数据集各异，单凭预训练损失无法反映训练后强化学习带来的能力提升。 [24][25][26]
+Claude Conjectures 是 2026 年 12 月 18 日宣布的一个开放目录，收录了 Claude 智能体从公开基因组数据中生成的数百个候选生物学假说，并提供最高 1 亿美元的资助，支持科学家对这些假说进行验证。 [33][34]
 
 ## 可引用的句子
 
-- Anthropic, PBC 是一家在特拉华州注册的公益公司（美国证券交易委员会 CIK 0002130357），由达里奥·阿莫代伊、丹妮拉·阿莫代伊及另外五名联合创始人于2021年创立。 [1][2]
-- Anthropic 于2026年11月20日完成纳斯达克首次公开募股（股票代码 ANT），以每股83.00美元发行1,127,000,000股A类股票，并同期完成260亿美元的N类股票私募配售。 [11][12][14]
-- Anthropic 的《负责任扩展政策》于2023年9月19日生效，3.4版于2026年7月8日生效。 [6]
-- 首席执行官达里奥·阿莫代伊在一篇于2026年11月30日获报道的文章中披露，Anthropic 将下一代模型的预训练从2026年11月推迟至少六周至2027年1月，以加强模型权重的安全防护并提高对齐质量。 [18][23]
-- Anthropic 为每个能够推进技术前沿的模型试行训练后14天等待期。在此期间，公司不将该模型用于提升能力的研究，但允许开展安全性和对齐工作。 [18]
-- Anthropic 于2026年10月开始向独立评估机构 METR 提供与员工相近的访问权限。METR 于2026年11月5日发布了涵盖2026年8月至10月的人工智能研发加速评估。 [20][22]
-- 2026年12月4日，Anthropic 首席科学官贾里德·卡普兰公布了公司的预训练损失趋势，并提议综合使用损失指标、能力基准和独立评估来调节前沿模型的研发节奏。 [24][26]
-- 2026年12月2日，AWS 与 Anthropic 宣布，可通过 AWS AI Factories 上的 Amazon Bedrock 在客户数据中心本地运行 Claude 推理。 [27][28][29]
+- Anthropic, PBC（SEC CIK 0002130357）于 2026 年 11 月 20 日完成纳斯达克 IPO（ANT），每股 83.00 美元，并同时完成 260.0 亿美元的 N 类股定向配售。 [1][11][14]
+- 2026 年 12 月 18 日，Anthropic 股价上涨 12%，收盘时首次市值突破 2 万亿美元。 [31]
+- CNBC 和 SBS Biz 报道，Anthropic 计划于 2026 年 12 月 21 日美股开盘前纳入纳斯达克-100 指数。 [31][36]
+- 2026 年 12 月 18 日，Anthropic 宣布从下一代 Opus 模型起限制公开的 LLM 预训练研究，内部研究模型除外。 [30]
+- 2026 年 12 月 18 日，Anthropic 推出 Claude Conjectures，提供最高 1 亿美元的研究资助，用于验证 AI 生成的生物学假说。 [33][34]
+- 2026 年 12 月 19 日，NPR 引用诉讼文件称，Anthropic 在 2026 年初一次模型发布前约八天放宽了部分模型安全标准。 [32]
+- 截至 2026 年 12 月 21 日，纳入纳斯达克-100 指数后的资金流向、2031 年收入预测、下一代 Opus 发布时间、资助结果以及诉讼指控的认定情况仍未得到证实。 [31][35][30][32]
 
 ## 时间线
 
-- 2021: 达里奥·阿莫代伊、丹妮拉·阿莫代伊及另外五名联合创始人创立 Anthropic。 [2]
-- 2023-09-19: Anthropic 宣布设立长期利益信托，并实施《负责任扩展政策》1.0版。 [4][6]
-- 2024-11-25: Anthropic 将模型上下文协议（MCP）开源，随后于2025年12月9日将该协议捐赠给 Linux 基金会旗下的智能体人工智能基金会（AAIF）。 [5][8]
-- 2026-07-08: Anthropic 的《负责任扩展政策》3.4版生效。 [6]
-- 2026-10-15: Anthropic 宣布向独立评估机构 METR 提供与员工相近的访问权限。METR 于11月5日发布涵盖8月至10月的评估报告。 [20][22]
-- 2026-11-20: Anthropic 完成纳斯达克首次公开募股（股票代码 ANT），以每股83.00美元发行1,127,000,000股A类股票，并完成260亿美元的N类股票私募配售。 [11][14]
-- 2026-11-25: Anthropic 报告称，已将 Messages API 从 Python 迁移至 Rust。内部测量显示，每个请求的 CPU 用量下降约70%。 [16][17]
-- 2026-11-30: 媒体报道了首席执行官达里奥·阿莫代伊的文章。文章宣布，预训练将推迟至少六周至2027年1月，并将试行训练后14天等待期。 [18][23]
-- 2026-12-02: AWS 与 Anthropic 宣布，可通过 AWS AI Factories 在客户数据中心本地运行 Claude 推理。 [27][28][29]
-- 2026-12-04: 首席科学官贾里德·卡普兰公布 Anthropic 的预训练损失趋势，并提议结合多项指标和独立评估来调节前沿模型的研发节奏。 [24][25]
+- 2021: Dario Amodei、Daniela Amodei 及五名联合创始人共同创立 Anthropic。 [2]
+- 2023-09-19: Anthropic 宣布设立长期利益信托（LTBT），并发布《负责任扩展政策》1.0 版。 [4][6]
+- 2026-11-20: Anthropic 以每股 83.00 美元完成纳斯达克 IPO（ANT），同时完成 260.0 亿美元的 N 类股配售。 [11][14]
+- 2026-12-02: AWS 与 Anthropic 宣布通过 AWS AI Factories 提供本地部署的 Claude。 [27][28]
+- 2026-12-18: 股价收盘突破 2 万亿美元（+12%）；Anthropic 限制此后公开 Opus 模型的 LLM 预训练研究，并推出 Claude Conjectures（1 亿美元资助）。 [31][30][33][34]
+- 2026-12-19: NPR 报道前员工依据诉讼文件提出的指控，内容涉及 2026 年初的模型安全标准。 [32]
+- 2026-12-21: 计划于美股开盘前纳入纳斯达克-100 指数。 [31][36]
 
 ## 来源
 
@@ -177,10 +155,17 @@ Anthropic 于2026年11月18日将发行价定为每股83.00美元，11月19日�
 27. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). 发布于 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (访问于 2026-12-05; tier 3: official site)
 28. New Ways to Build with Claude on AWS. Anthropic (Claude). 发布于 2026-12-02. https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws (访问于 2026-12-05; tier 3: official site)
 29. AWS Is Making Anthropic Claude Available On-Premises for the First Time. TechCrunch. 发布于 2026-12-02. https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/ (访问于 2026-12-05; tier 2: academic or news)
+30. Expanding our safeguards on AI research. Anthropic. 发布于 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (访问于 2026-12-21; tier 3: official site)
+31. Anthropic soars 12% to close above $2 trillion market cap for the first time. CNBC. 发布于 2026-12-18. https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html (访问于 2026-12-21; tier 2: academic or news)
+32. Former employees allege AI labs set safety aside to win. NPR. 发布于 2026-12-19. https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety (访问于 2026-12-21; tier 2: academic or news)
+33. Anthropic offers $100m in grants to test AI-generated biology. BBC News. 发布于 2026-12-18. https://www.bbc.co.uk/news/articles/cq8e00j065nro (访问于 2026-12-21; tier 2: academic or news)
+34. Anthropic's AI Claude has made thousands of biological 'discoveries' it needs human scientists to check. The Verge. 发布于 2026-12-18. https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses (访问于 2026-12-21; tier 2: academic or news)
+35. Anthropic wants to pace AI development. Wall Street is betting on acceleration.. TechCrunch. 发布于 2026-12-18. https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/ (访问于 2026-12-21; tier 2: academic or news)
+36. 오늘 나스닥100 입성하는 앤트로픽…주가 날개 달까. SBS Biz. 发布于 2026-12-21. https://biz.sbs.co.kr/article/20000353952 (访问于 2026-12-21; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "Anthropic." 版本 b183e138, 2026-12-05. https://mimirwiki.com/zh/wiki/anthropic
+Mimirwiki. "Anthropic." 版本 31985538, 2026-12-21. https://mimirwiki.com/zh/wiki/anthropic
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/anthropic](https://mimirwiki.com/zh/wiki/anthropic)

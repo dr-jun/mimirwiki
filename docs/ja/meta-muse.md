@@ -1,13 +1,13 @@
 ---
 title: "Meta Muse"
-subtitle: "外部のアプリ、ウェブサイト、小売事業者のゲートウェイに接続し、ユーザーの依頼を実行するMetaの個人向けAIエージェント"
+subtitle: "Metaの個人向けAIエージェント・エコシステム。Museアプリ、Realtime Voice API、Glimmer 1.5モデルにまたがる"
 canonical_url: https://mimirwiki.com/ja/wiki/meta-muse
 language: ja
 page_class: entity
-revision_sha256: 9138af9048bdbbc694b2711f2f19f65483ca9ccb5d87e0749015a566aacf8c4d
-date_modified: 2026-12-08
+revision_sha256: b7dfc985d70e552389727c917b48bcb58a8910c8878c5a9e7d9591dbd1fb621e
+date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 12
+source_count: 19
 alternates:
   md: https://mimirwiki.com/ja/wiki/meta-muse.md
   txt: https://mimirwiki.com/ja/wiki/meta-muse.txt
@@ -31,91 +31,95 @@ translations:
 
 # Meta Muse
 
-> Meta Museは、MetaのMuse Sparkモデルを搭載し、接続先のアプリ、ウェブサイト、Walmartなどの小売事業者のゲートウェイを通じて、ユーザーが承認した作業を実行する個人向けAIエージェントである。2026年9月に米国、同年11月に英国で提供が始まり、12月7日にはEUで18歳以上を対象に提供が始まった。iOS、Android、muse.ai、WhatsAppで利用でき、無料で使えるほか、任意で有料プランに加入できる。
+> Meta Museは2026年9月、Muse Sparkを基盤とする個人向けAIエージェントとして始まり、11月23日に英国、12月7日に18歳以上を対象としてEUへ拡大した。2026年12月17日、MetaはMuse Realtime Voiceの音声間（speech-to-speech）APIを公開した。韓国語を含む11言語と200以上のプリセット音声に対応し、セッション料金は1分あたり0.02ドルである。同月、MetaはApache 2.0ライセンスのMuse Glimmer 1.5 30Bの重みを公開し、その後MagnitudeがGGUF形式の2ビットおよび3ビット量子化版を公開した。
 
-Meta Museは、Metaが2026年9月8日に発表した個人向け人工知能（AI）エージェントである。隔離されたクラウド環境で動作し、ユーザーが利用を許可したアプリやウェブサイトを通じて、予定の調整、メール管理、買い物など、複数の手順を伴う作業を実行する。米国と2026年11月の英国での提供開始に続き、Metaは2026年12月7日に欧州連合（EU）で18歳以上を対象に提供を開始した。
+Meta Muse（メタ・ミューズ）は、Metaが2026年9月8日に発表した個人向けAIエージェントのエコシステムおよびモデルファミリーである。ユーザーが承認したタスクを、隔離されたクラウド上の仮想コンピューター内で実行する。2026年12月、MetaはMuseをEUに拡大し、Muse Realtime Voice APIを公開し、オープンウェイトのMuse Glimmer 1.5 30Bモデルをリリースした。
 
-**別名:** Muse, Metaの個人向けAIエージェント
+**別名:** Muse, Muse Realtime Voice, メタ・ミューズ
 
 ## 主要な事実
 
-- **開発元:** Meta（Muse Sparkモデル） [7]
-- **初回提供開始:** 2026年9月8日（米国） [1]
-- **英国での提供開始:** 2026年11月23日 [2]
-- **EUでの提供開始:** 2026年12月7日（18歳以上） (時点 2026-12-08) [7]
+- **初回公開:** 2026-09-08（米国）; 英国 2026-11-23; EU 2026-12-07 [6]
+- **Realtime Voice API:** 2026-12-17公開（セッション時間1分あたり0.02ドル） (時点 2026-12-21) [12]
+- **音声の対応言語／プリセット:** 韓国語を含む11言語; 200以上の音声 [13]
+- **オープンウェイトモデル:** Muse Glimmer 1.5 30B（Apache 2.0、2026年12月） [17]
+- **ローカルGGUF（Magnitude）:** IQ3_XXS 11.29 GB / IQ2_XXS 8.63 GB [19]
 
 ## ファクトシート
 
-- **製品の種類:** 個人向けAIエージェント [1]
-- **開発元:** Meta [1]
-- **基盤モデル:** Muse Spark（Meta Superintelligence Labs） [7]
-- **初回提供開始:** 2026年9月8日（米国） [1]
-- **国際展開:** 英国（2026年11月23日）、EU（2026年12月7日、18歳以上） [7]
-- **EUでの利用方法:** iOS、Android、muse.ai（ウェブ版）、WhatsApp [7]
-- **料金体系:** 無料枠と任意加入の有料サブスクリプションプラン [7]
-- **小売サービスとの連携:** Walmart（Agent Gateway、2026年11月24日）、Gopuff [6]
+- **開発元:** Meta（Meta Superintelligence Labs） [6]
+- **初回公開:** 2026年9月8日（米国） [1]
+- **展開:** 英国（2026年11月23日）、EU（2026年12月7日、18歳以上） [6]
+- **Realtime Voice API:** 2026年12月17日（WebSocketによる音声間処理） [12]
+- **音声料金:** 1分あたり0.02ドル（実時間、秒単位で課金） [14]
+- **音声の対応言語:** 11言語（EN, FR, DE, ES, PT, IT, ZH, JA, KO, HI, MS） [13]
+- **オープンウェイト公開:** Muse Glimmer 1.5 30B（29.6B dense、コンテキスト1M以上） [17]
+- **小売統合:** Walmart Agent Gateway（2026年11月24日）、Gopuff [5]
 
-## Meta Museの提供開始と英国・EUへの展開
+## Meta Museの個人エージェント公開と世界展開
 
-Metaは2026年9月8日、Meta Superintelligence LabsのMuse Sparkを搭載した個人向けAIエージェントとしてMuseを発表した。Museは、接続先のアプリやウェブサイトを通じて、複数の手順を伴う日常の作業を実行する。[1][7] Metaは2026年11月23日に英国で提供を開始し、11月下旬にはさらに他の市場にも提供を拡大した。[2][9]
+Metaは2026年9月8日、個人向けAIエージェントとして**Muse**を発表した。ユーザーごとに隔離されたクラウド仮想コンピューター上で動作し、接続されたアプリやWebサイト上で承認されたタスクを、生のパスワードやカード情報を露出させずに実行する。[1][7][9] 11月23日に英国へ拡大し、11月24日にはWalmartのAgent GatewayとGopuffを通じてブラックフライデーのショッピングに統合された。2026年12月7日には、18歳以上の成人を対象に、iOS、Android、`muse.ai`、WhatsAppで**欧州連合（EU）全域で開始**された。（Museの会話と仮想マシンのデータはMetaの広告システムと共有されないと明記されている。）[2][3][5][6][10][11]
 
-2026年12月7日、MetaはEU全域で18歳以上を対象にMuseの提供を開始した。iOS、Android、muse.aiで利用でき、WhatsAppでも直接チャットできる。[7][11][12] Metaの発表とロイターの報道によると、Museは無料で利用でき、より多く利用したい場合は有料サブスクリプションに加入できる。Metaは今後数か月のうちに、EUで同社のAIグラスにもMuseを導入する計画である。[7][11][12] ロイターはまた、Metaが2026年12月上旬に、Muse Charmというポケットサイズの補助端末を299米ドルで限定販売し始めたと報じた。[11]
+## Muse Realtime Voice API（2026年12月17日）
 
-## Meta MuseとWalmart、Gopuffの小売連携
+2026年12月17日、Metaは**Muse Realtime Voice**を発表した。これはMeta Model APIにおけるWebSocket方式の音声間（speech-to-speech）モデルで、会話を続けながら、クライアント側またはサーバー側から非同期にバックエンドのエージェントへタスクを委任できる。[12][13]
 
-2026年11月24日、Walmartは、小売パートナーとして参画するGopuffと並び、Walmart Agent Gatewayを介して、顧客がMeta Museからブラックフライデーのセール商品を購入できるようになったと発表した。[3][4][6] WalmartとTechCrunchは、Meta MuseとWalmartの販売システムの役割分担を次のように説明した。[3][4]
+このAPIは**11の検証済み言語**（英語、フランス語、ドイツ語、スペイン語、ポルトガル語、イタリア語、中国語（標準中国語）、日本語、**韓国語**、ヒンディー語、マレー語）に対応し、**200を超えるプリセット音声**、設定可能なペルソナと間の取り方、そして公式のLiveKitおよびPipecatクックブックを提供する。[12][13][15]
 
-| 購入手順 | Meta Museの担当 | Walmart（Agent Gateway）の担当 |
-| --- | --- | --- |
-| 依頼の受け付け | ユーザーがMuseアプリを開き、Walmartのアカウントにログインし、買い物リストや指示を送信する | Walmart Agent Gatewayを通じて依頼を受け取る |
-| 商品検索と価格設定 | ユーザーの希望を伝え、候補を提示する | カタログを検索して条件に合う商品を探し、通常の低価格（Everyday Low Prices）、ブラックフライデーのセール価格、会員特典を適用する |
-| カートと購入手続き | カートの内容をユーザーが確認できるようにする | カートに商品を入れ、ユーザーが設定したルールに従って購入手続きを処理する |
-| アカウントのプライバシー | 顧客のWalmartでの購入履歴や、依頼に関係のない個人データにはアクセスしない | ユーザーが設定した利用上限額、購入前の承認、注文内容の確認を適用する |
+Meta Model APIのStandardモード（ユーザーのコンテンツで学習しない）では、セッション時間は**1分あたり0.02ドル**（秒単位で計測、無音時間も含む）となる。サーバー側で委任されたテキストモデルのトークンとWeb検索は別途課金される。[13][14] 比較として、料金ドキュメントではMuse Image 2が1画像あたり0.01ドルと記載されている。また、**Contributorモード**（Metaがプロンプト、コード、コンテキストで学習することを許可するモード）はMuse Codeのサブスクリプションでのみ利用可能と明記されている。[14]
 
-TechCrunchは、Walmartが外部に開かれたゲートウェイを採用した一方、Amazonは第三者のAIエージェントが顧客に代わって購入することを防ぐ措置を取ったと指摘した。[4]
+## Muse Glimmer 1.5 30Bと Magnitude GGUF量子化版
 
-## Meta Museのアーキテクチャ、利用権限、安全対策
+Meta Superintelligence Labsは2026年12月、**[Muse Glimmer 1.5 30B](https://mimirwiki.com/ja/wiki/muse-glimmer-1-5)**をApache 2.0ライセンスで公開した。29.6Bのdense因果的Transformerで、52層、3:1のローカル／グローバルのゲート付きアテンションの繰り返し、16:1のGQA（Qヘッド32、KVヘッド2）、1Mトークン以上のコンテキスト、ネイティブな画像・動画対応を備える。[17] 同系統のマルチモーダル公開モデルとして、[Muse Video 2](https://mimirwiki.com/ja/wiki/muse-video-2)などがある。
 
-Metaの技術解説と安全対策に関する記事によると、ユーザーごとのMuseには、他のユーザーやMetaの他のサービスから隔離された専用のクラウド上の仮想コンピューターが割り当てられる。[7][8][10] タスクの実行を管理する仕組みは隔離された実行区画（セル）内で動作し、認証情報やカード情報をそのままエージェントに渡さない。アクセス権限は、主エージェントから独立した認可レイヤーが判定する。[7][10]
+独立開発者のMagnitudeは、MetaのBF16重み（59.2 GB）をBlock-GPTQおよびBF16教師によるスケールのみのQAD方式でGGUF量子化した版を、MetaのDFlash-2ドラフター（`1.88 GB`）およびViT-G/14ビジョン・プロジェクター（`1.66 GB`）とともに公開した。ポート`10100`でOpenAI互換およびAnthropic互換のローカルエンドポイントを提供する。[19]
 
-ユーザーは、Museがアクセスできるアプリやウェブサイトを選択し、アクセス権を取り消したり、情報を忘れるようMuseに指示したり、操作ログを確認したりできる。メールの送信や購入の確定など、慎重な取り扱いを要する操作には、ユーザーによる明示的な承認が必要となる。[7][8][9] Metaは、EUでの提供開始の発表とロイターへの説明で、Museとの会話や仮想マシン内のデータは同社の広告システムと共有されないと明記した。[7][11] Walmartとの連携では、利用者は利用上限額を設定し、エージェントが行った注文を確認することもできる。[4][5]
+| バリアント | サイズ | BF16原本との前方KL | Top-1一致率 | EAR |
+| --- | --- | --- | --- | --- |
+| BF16原本 | 59.2 GB | 0 | 100% | 100% |
+| Meta `Q4_K`（QAT参照） | 15.69 GB | 0.09468 | 90.26% | 90.78% |
+| Magnitude `IQ3_XXS`（3ビット） | 11.29 GB | 0.06468 | 92.48% | 92.71% |
+| Magnitude `IQ2_XXS`（2ビット） | 8.63 GB | 0.13810 | 88.45% | 88.51% |
 
-## 2026年12月時点で未確認のMeta Museの詳細
+## Meta Museの未確認事項（2026年12月21日時点）
 
-2026年12月8日現在、MuseとWalmartの連携における実際の取引件数、コンバージョン率、アクティブユーザー数は、MetaもWalmartも公表していない。[3][4] EUでの提供に関しては、接続できるサービスの国別の違い、有料サブスクリプションの具体的な料金と利用上限、EUでのAIグラスへの導入時期が確認されていない。韓国での提供開始日程も未確認である。[7][11][12]
+2026年12月21日時点では、Muse Realtime Voiceの韓国語での会話品質と遅延に関する第三者による独立評価、およびMagnitudeが自己申告したGGUFの一致率指標を検証する独立ベンチマークは、いずれも入手できていない。[12][19] また、Walmart統合の商取引規模、EUの有料サブスクリプションの正確な枠、消費者向けMuseエージェントの韓国での展開時期も未確認のままである。[3][6][10]
 
 ## よくある質問
 
-### EUでは誰が、どのプラットフォームでMeta Museを利用できるか？
+### Muse Realtime Voiceとは何か、料金はいくらか？
 
-2026年12月7日以降、EUでは18歳以上がiOS、Android、muse.aiのウェブ版でMeta Museを利用でき、WhatsAppでも直接チャットできる。無料で利用でき、より多く利用したい場合は有料サブスクリプションに加入できる。 [7][11][12]
+2026年12月17日に公開されたMuse Realtime Voiceは、MetaのWebSocket方式の音声間APIで、11言語（韓国語を含む）、200以上のプリセット音声、非同期のタスク委任に対応する。Standardモードは接続セッション時間1分あたり0.02ドル（無音時間を含む）で、秒単位で課金される。委任されたモデル呼び出しは別途課金される。 [12][13][14]
 
-### Meta Museは、アプリへのアクセス、認証情報、購入の承認をどのように管理するか？
+### Muse Realtime Voiceは韓国語に対応しているか？
 
-ユーザーごとのMuseは、隔離されたクラウド上の仮想マシンで動作し、エージェントからはパスワードやカード情報を直接参照できない。ユーザーはアプリへのアクセスを許可または取り消し、実行された操作を確認できる。メールの送信や購入など、慎重な取り扱いを要する操作には、ユーザーの承認が必要となる。 [7][8][10]
+はい。Metaの公式発表記事およびModel APIのドキュメントでは、英語、フランス語、ドイツ語、スペイン語、ポルトガル語、イタリア語、中国語、日本語、ヒンディー語、マレー語とともに、韓国語が検証済みの11言語の一つとして挙げられている。 [12][13]
 
-### Walmartとの連携で、Meta MuseとWalmartはそれぞれ何を担当するか？
+### Metaのプラットフォームで Contributorモードはどこで利用できるか？
 
-Museはユーザーの買い物リストや指示をWalmart Agent Gatewayに伝える。Walmartはカタログ検索、価格設定、ブラックフライデーのセール、会員特典の適用、カートへの商品追加、ユーザーが承認した購入の手続きを担当する。Walmartでの過去の注文履歴はMuseに開示されない。 [3][4]
+Metaの料金ドキュメントによると、Contributorモード（ユーザーのコンテンツで将来のMetaモデルを学習することを許可する）はMuse Codeのサブスクリプションでのみ利用可能である。 [14]
 
-### Meta Museとの会話はMetaの広告に使われるか？
+### MagnitudeのMuse Glimmer 1.5 GGUFビルドは、MetaのQ4_Kと比べてどうか？
 
-ロイターが報じた2026年12月7日のEUでの提供開始に際してのMetaの説明によると、Museとの会話や仮想マシンに保存されたデータは、Metaの広告システムと共有されない。 [7][11]
+Magnitudeのモデルカードによると、IQ3_XXS（11.29 GB）はMetaのQ4_K（15.69 GB）より28%小さく、BF16比の前方KLは0.06468、Top-1一致率は92.48%である（Meta Q4_Kは0.09468、90.26%）。IQ2_XXSは8.63 GBで、Top-1一致率は88.45%である。いずれも自己申告の指標である。 [19]
 
 ## 引用できる文
 
-- Metaは2026年9月8日にMuseを発表し、11月23日に英国で、12月7日にはEUで18歳以上を対象に提供を開始した。 [1][2][7][11]
-- EUでは、Meta MuseをiOS、Android、muse.ai、WhatsAppで無料で利用でき、任意で有料サブスクリプションに加入できる。 [7][11][12]
-- Meta Museは、ユーザーごとに割り当てられたクラウド上の専用仮想コンピューター内でMuse Sparkを使って動作する。エージェントからはパスワードやカード情報を直接参照できず、購入前には承認が必要となる。 [7][10]
-- Metaは2026年12月7日のEUでの提供開始に際し、Museとの会話と仮想マシン内のデータは同社の広告システムと共有されないと述べた。 [11]
-- 2026年11月24日、Walmartは、Walmart Agent Gatewayを介したMeta Museとのブラックフライデーの買い物連携を発表した。MuseはWalmartでの過去の注文履歴を閲覧できない。 [3][4][5]
+- Metaは、Museを米国で2026年9月8日、英国で11月23日、EU（18歳以上）で2026年12月7日に公開した。 [1][2][6][10]
+- 2026年12月17日、Metaは韓国語を含む11言語と200以上のプリセット音声に対応したMuse Realtime Voice音声間APIを公開した。 [12][13]
+- Muse Realtime Voiceは接続セッション時間1分あたり0.02ドル（無音時間を含む）で、サーバー側の委任呼び出しは別途課金される。 [13][14]
+- Metaの料金ドキュメントによると、Contributorモードは Muse Codeのサブスクリプションでのみ利用可能である。 [14]
+- Muse Glimmer 1.5 30Bは、Apache 2.0ライセンスの29.6B dense因果的Transformerで、52層、16:1のGQA、1M以上のコンテキスト、ネイティブな視覚・動画対応を備える。 [17]
+- MagnitudeのREADMEは、IQ3_XXS（11.29 GB、Top-1 92.48%）とIQ2_XXS（8.63 GB、Top-1 88.45%）を報告しており、あわせて1.88 GBのDFlash-2と1.66 GBのViT-G/14ファイルがある。 [19]
+- 2026年12月21日時点で、Muse Realtime Voiceの韓国語音声品質に関する独立評価、およびMagnitudeのGGUF指標の独立検証は、いずれも入手できていない。 [12][19]
 
 ## 年表
 
-- 2026-09-08: Metaが個人向けAIエージェントとしてMuseを発表し、技術設計と安全対策の構成を解説する記事を公開。 [1][8][10]
-- 2026-11-23: Metaが英国でのMuseの提供開始を発表。 [2]
-- 2026-11-24: Walmartが、Gopuffと並ぶ小売パートナーとして、Walmart Agent Gatewayを介したMeta Museとのブラックフライデーの買い物連携を発表。 [3][4][6]
-- 2026-12-07: MetaがEU全域で18歳以上を対象に、iOS、Android、muse.ai、WhatsAppでMuseの提供を開始。 [7][11][12]
+- 2026-09-08: Metaが米国でMuseを個人向けAIエージェントとして発表する。 [1][7]
+- 2026-11-23: Metaが英国でMuseを展開する。 [2]
+- 2026-11-24: WalmartがWalmart Agent Gatewayを通じたブラックフライデーのショッピング統合を発表する。 [3][4]
+- 2026-12-07: Metaが18歳以上の成人を対象に、Museを欧州連合全域で開始する。 [6][10]
+- 2026-12-17: Metaが音声間APIのMuse Realtime Voiceを発表する（1分あたり0.02ドル、韓国語を含む11言語）。 [12][13][14]
 
 ## 出典
 
@@ -123,18 +127,25 @@ Museはユーザーの買い物リストや指示をWalmart Agent Gatewayに伝�
 2. Introducing Muse in the UK: A Personal AI Agent You Control. Meta Newsroom. 公開 2026-11-23. https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/ (閲覧 2026-12-08; tier 3: official site)
 3. Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.. Walmart Corporate News. 公開 2026-11-24. https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse (閲覧 2026-12-08; tier 3: official site)
 4. Walmart teams up with Meta to bring Black Friday deals to AI agent Muse. TechCrunch. 公開 2026-11-24. https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/ (閲覧 2026-12-08; tier 2: academic or news)
-5. Meta and Walmart team up to put the Muse AI agent in your shopping cart. Crypto Briefing. 公開 2026-11-26. https://cryptobriefing.com/meta-walmart-muse-ai-agent-partnership/ (閲覧 2026-12-08; tier 2: academic or news)
-6. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. 公開 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (閲覧 2026-12-08; tier 2: academic or news)
-7. Meet Muse: Your Personal AI Agent, Now in the EU. Meta Newsroom. 公開 2026-12-07. https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ (閲覧 2026-12-08; tier 3: official site)
-8. How We Designed Muse. Meta (Muse Blog). 公開 2026-09-08. https://muse.ai/blog/how-we-designed-muse (閲覧 2026-12-08; tier 3: official site)
-9. Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control.. Meta Newsroom. 公開 2026-11-24. https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/ (閲覧 2026-12-08; tier 3: official site)
-10. How We Built Safety Into Muse. Meta (Muse Blog). 公開 2026-09-08. https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse (閲覧 2026-12-08; tier 3: official site)
-11. Meta launches Muse AI agent in EU. Reuters (via Euronext). 公開 2026-12-07. https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu (閲覧 2026-12-08; tier 2: academic or news)
-12. Llega a Espana Muse: el agente personal de IA que tu controlas. Meta Newsroom Spain. 公開 2026-12-07. https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/ (閲覧 2026-12-08; tier 3: official site)
+5. Gopuff Joins Walmart In Letting Meta's Muse AI Agent Shop For Customers. The Shelby Report. 公開 2026-11-24. https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/ (閲覧 2026-12-08; tier 2: academic or news)
+6. Meet Muse: Your Personal AI Agent, Now in the EU. Meta Newsroom. 公開 2026-12-07. https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ (閲覧 2026-12-08; tier 3: official site)
+7. How We Designed Muse. Meta (Muse Blog). 公開 2026-09-08. https://muse.ai/blog/how-we-designed-muse (閲覧 2026-12-08; tier 3: official site)
+8. Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control.. Meta Newsroom. 公開 2026-11-24. https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/ (閲覧 2026-12-08; tier 3: official site)
+9. How We Built Safety Into Muse. Meta (Muse Blog). 公開 2026-09-08. https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse (閲覧 2026-12-08; tier 3: official site)
+10. Meta launches Muse AI agent in EU. Reuters (via Euronext). 公開 2026-12-07. https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu (閲覧 2026-12-08; tier 2: academic or news)
+11. Llega a Espana Muse: el agente personal de IA que tu controlas. Meta Newsroom Spain. 公開 2026-12-07. https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/ (閲覧 2026-12-08; tier 3: official site)
+12. Introducing Muse Realtime Voice. Meta AI Research. 公開 2026-12-17. https://research.meta.ai/blog/muse-realtime-voice (閲覧 2026-12-21; tier 3: official site)
+13. Speech to speech with Muse Realtime Voice - Meta Model API Docs. Meta Model API. https://dev.meta.ai/docs/muse-realtime-voice (閲覧 2026-12-21; tier 3: official site)
+14. Pricing and rate limits - Meta Model API Docs. Meta Model API. https://dev.meta.ai/docs/pricing-rate-limits (閲覧 2026-12-21; tier 3: official site)
+15. Build voice agents with LiveKit and Pipecat - Meta Model API Docs. Meta Model API. https://dev.meta.ai/docs/cookbook/livekit-and-pipecat (閲覧 2026-12-21; tier 3: official site)
+16. meta-models/Muse-Glimmer-1.5-30B Model Card. Hugging Face (Meta). https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B (閲覧 2026-12-21; tier 3: official site)
+17. meta-models/Muse-Glimmer-1.5-30B README. Hugging Face (Meta). https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md (閲覧 2026-12-21; tier 3: official site)
+18. magnitudedev/Muse-Glimmer-1.5-30B-GGUF Model Card. Hugging Face (Magnitude). https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF (閲覧 2026-12-21; tier 2: academic or news)
+19. magnitudedev/Muse-Glimmer-1.5-30B-GGUF README. Hugging Face (Magnitude). https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF/raw/main/README.md (閲覧 2026-12-21; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "Meta Muse." 版 9138af90, 2026-12-08. https://mimirwiki.com/ja/wiki/meta-muse
+Mimirwiki. "Meta Muse." 版 b7dfc985, 2026-12-21. https://mimirwiki.com/ja/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/meta-muse](https://mimirwiki.com/ja/wiki/meta-muse)

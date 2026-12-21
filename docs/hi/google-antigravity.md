@@ -1,13 +1,13 @@
 ---
 title: "Google Antigravity"
-subtitle: "Google का एजेंटिक सॉफ़्टवेयर डेवलपमेंट प्लेटफ़ॉर्म जो स्टैंडअलोन डेस्कटॉप ऐप, एडिटर एकीकरण और ब्राउज़र-सक्षम कोडिंग एजेंटों को जोड़ता है"
+subtitle: "Google का एजेंटिक सॉफ़्टवेयर विकास प्लेटफ़ॉर्म, जिसमें डेस्कटॉप ऐप, वेब, CLI और क्लाउड Remote Agents शामिल हैं"
 canonical_url: https://mimirwiki.com/hi/wiki/google-antigravity
 language: hi
 page_class: entity
-revision_sha256: e5955d3978dd8525bf5c91c14837d2ea016feea16d18267214b7ec9b9addb564
-date_modified: 2026-12-14
+revision_sha256: 4e84bb5681da71e7cfbab7ca697a191aea14f925b9e3b2768f31b97104c3d438
+date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 12
 alternates:
   md: https://mimirwiki.com/hi/wiki/google-antigravity.md
   txt: https://mimirwiki.com/hi/wiki/google-antigravity.txt
@@ -31,95 +31,113 @@ translations:
 
 # Google Antigravity
 
-> 20 नवंबर 2025 को Google Developers Blog पर पहली बार प्रस्तुत किए गए Google Antigravity में AI कोडिंग वातावरण को एक साझा एजेंट इंजन द्वारा संचालित एजेंट-केंद्रित इंटरफ़ेस के साथ जोड़ा गया है, जो इसके कमांड-लाइन सहयोगी टूल (`agy`, जिसे Google Antigravity CLI में कवर किया गया है) से अलग है। Google का आधिकारिक चेंजलॉग 11 दिसंबर 2026 को v2.40.0 तक पहुंच गया, और 14 दिसंबर 2026 को देखे गए विवरण के अनुसार, Ruby on Rails के आधिकारिक AI बेंचमार्क ने Gemini 4 Neon और Antigravity जोड़ी के लिए 69.6% औसत कार्य स्कोर दर्ज किया।
+> 20 नवंबर 2025 को पहली बार पेश किया गया Google Antigravity, एजेंट-केंद्रित डेस्कटॉप ऐप, एडिटर, CLI और एकीकृत ब्राउज़र को जोड़ता है। दिसंबर 2026 में Google ने v2.42.0 जारी किया (17 दिसंबर), 18 दिसंबर को Gemini Helium एकीकरण प्रकाशित किया, और पात्र Gemini Team तथा Google Workspace pay-as-you-go संगठनों के साथ-साथ सभी व्यक्तिगत प्लान (Free, Google AI Plus, Pro और Ultra) पर Remote Agents की उपलब्धता की पुष्टि की।
 
-Google Antigravity, Google द्वारा बनाया गया एक एजेंटिक सॉफ़्टवेयर डेवलपमेंट प्लेटफ़ॉर्म है जो डेवलपर्स को स्वायत्त AI एजेंटों को कोडिंग कार्य सौंपने और एक स्टैंडअलोन डेस्कटॉप ऐप, एडिटर वर्कफ़्लो, टर्मिनल और अंतर्निर्मित ब्राउज़र के माध्यम से निष्पादन की निगरानी करने देता है।
+Google Antigravity, Google का एक एजेंटिक सॉफ़्टवेयर विकास प्लेटफ़ॉर्म है, जो डेवलपर्स को डेस्कटॉप ऐप, वेब इंटरफ़ेस, CLI (agy) और अंतर्निर्मित ब्राउज़र के माध्यम से स्वायत्त AI एजेंटों को कोडिंग कार्य सौंपने की सुविधा देता है। दिसंबर 2026 तक यह v2.42.0 पर चल रहा है, Gemini Helium को एकीकृत करता है, और सभी व्यक्तिगत Google प्लान के लिए क्लाउड-होस्टेड Remote Agents खोलता है।
 
-**अन्य नाम:** Antigravity App, Google Antigravity प्लेटफ़ॉर्म
+**अन्य नाम:** Antigravity ऐप, Antigravity Remote Agents, 구글 앤티그래비티
 
 ## मुख्य तथ्य
 
 - **डेवलपर:** Google [7]
-- **प्रारंभिक घोषणा:** 20 नवंबर 2025 [7]
-- **नवीनतम सूचीबद्ध रिलीज़:** v2.40.0 (11 दिसंबर 2026) [3]
-- **मुख्य इंटरफ़ेस:** डेस्कटॉप ऐप, एडिटर, टर्मिनल, ब्राउज़र [1]
-- **Rails AI मूल्यांकन (14 दिसं.):** 69.6% औसत (Gemini 4 Neon + Antigravity) [6]
+- **प्रारंभिक घोषणा:** 20 नवंबर 2025 (2025-11-20) [7]
+- **नवीनतम चेंजलॉग:** v2.42.0 (17 दिसंबर 2026) (स्थिति 2026-12-21) [3]
+- **Remote Agents की पहुँच:** सभी व्यक्तिगत प्लान (Free, Plus, Pro, Ultra) [8]
+- **हालिया मॉडल एकीकरण:** Gemini Helium (18 दिसंबर 2026 ब्लॉग) [10]
 
 ## बुनियादी जानकारी
 
-- **प्लेटफ़ॉर्म नाम:** Google Antigravity [1]
+- **प्लेटफ़ॉर्म का नाम:** Google Antigravity [1]
 - **डेवलपर:** Google [7]
-- **श्रेणी:** एजेंटिक डेवलपमेंट प्लेटफ़ॉर्म [7]
-- **लॉन्च तिथि:** 20 नवंबर 2025 [7]
-- **चेंजलॉग संस्करण:** v2.40.0 (11 दिसंबर 2026) [3]
+- **प्रारंभिक लॉन्च:** 20 नवंबर 2025 [7]
+- **चेंजलॉग संस्करण:** v2.42.0 (17 दिसंबर 2026) [3]
+- **Remote Agents (व्यक्तिगत):** Free, Google AI Plus, Pro, Ultra [8]
+- **स्थानीय क्लाइंट न्यूनतम संस्करण:** ऐप 2.40.0+ / CLI 1.5.28+ (वेब: कोई नहीं) [8]
+- **निर्धारित स्वचालन:** Pro, Ultra, Gemini Team, Workspace PAYG [8]
 - **संबंधित टूल:** Google Antigravity CLI (agy) [2]
 
-## प्लेटफ़ॉर्म का दायरा और Antigravity CLI से संबंध
+## Google Antigravity का दायरा और Remote Agents बनाम Remote Control
 
-20 नवंबर 2025 को Google द्वारा प्रस्तुत Google Antigravity एक एजेंटिक डेवलपमेंट प्लेटफ़ॉर्म है जिसे केवल इनलाइन कोड पूर्णता के बजाय बहु-चरणीय सॉफ़्टवेयर इंजीनियरिंग कार्यों को व्यवस्थित करने के लिए बनाया गया है।[7] इसके स्टैंडअलोन डेस्कटॉप एप्लिकेशन, एडिटर एकीकरण और साझा एजेंट इंजन के माध्यम से डेवलपर उन एजेंटों को कार्य सौंप सकते हैं जो एडिटर, टर्मिनल और एकीकृत ब्राउज़र में स्वायत्त रूप से कार्य की योजना बनाते हैं, उसे निष्पादित करते हैं और सत्यापित करते हैं।[1][2][5][7]
+20 नवंबर 2025 को पेश किया गया **Google Antigravity**, Google का एजेंटिक सॉफ़्टवेयर विकास प्लेटफ़ॉर्म है, जो डेस्कटॉप ऐप, वेब UI, एडिटर वर्कफ़्लो, एकीकृत ब्राउज़र और साथी [Google Antigravity CLI](https://mimirwiki.com/hi/wiki/google-antigravity-cli) (`agy`) तक फैला है।[1][2][5][7]
 
-जहां अलग Google Antigravity CLI (`agy`) विशेष रूप से टर्मिनल-आधारित कमांड-लाइन वर्कफ़्लो पर केंद्रित है, वहीं Google Antigravity प्लेटफ़ॉर्म व्यापक डेस्कटॉप ऐप, ऑनबोर्डिंग वर्कफ़्लो, Codelabs ट्यूटोरियल और ब्राउज़र-सहायता प्राप्त सत्यापन सुविधाओं को शामिल करता है।[1][2][4][5]
+Google दो रिमोट वर्कफ़्लो में अंतर करता है: **Remote Control** (21 अगस्त 2026 को ब्लॉग में घोषित) किसी भी ब्राउज़र से स्थानीय डेस्कटॉप या CLI सत्रों को नियंत्रित करता है, जबकि **Remote Agents** एजेंट सत्र और टूल Google-प्रबंधित पृथक क्लाउड वातावरण में चलाता है, ताकि लैपटॉप स्लीप मोड में जाने या ब्राउज़र बंद होने पर भी कार्य चलते रहें।[8][11]
 
-## ब्राउज़र एकीकरण और दिसंबर 2026 चेंजलॉग
+## Remote Agents की उपलब्धता और प्लान स्तर (दिसंबर 2026)
 
-Antigravity के आधिकारिक दस्तावेज़ में अंतर्निर्मित ब्राउज़र टूल का विवरण दिया गया है जो कोडिंग एजेंटों को कार्य निष्पादन के हिस्से के रूप में वेब एप्लिकेशन के साथ इंटरैक्ट करने, पृष्ठ की स्थिति की जांच करने और फ्रंट-एंड परिवर्तनों को सत्यापित करने की अनुमति देता है।[5] Google एक समर्पित Codelabs वॉकथ्रू भी प्रदान करता है जो बताता है कि Antigravity ऐप में कार्यक्षेत्र कैसे सेट करें और एजेंट द्वारा तैयार आर्टिफैक्ट की समीक्षा कैसे करें।[4]
+आधिकारिक Antigravity दस्तावेज़ व्यक्तिगत और कार्य खातों में **Remote Agents** की उपलब्धता इस प्रकार सूचीबद्ध करता है:[8][9]
 
-प्लेटफ़ॉर्म के सार्वजनिक चेंजलॉग में 11 दिसंबर 2026 को संस्करण v2.40.0 तक की निरंतर रिलीज़ दर्ज हैं।[3]
+| प्लान / खाता प्रकार | Remote Agents | क्लाउड निर्धारित स्वचालन | उल्लेखनीय सीमाएँ / मॉडल |
+| --- | --- | --- | --- |
+| व्यक्तिगत Free और Google AI Plus | उपलब्ध | शामिल नहीं | साप्ताहिक रूप से ताज़ा होने वाला कोटा; [Gemini Helium](https://mimirwiki.com/hi/wiki/gemini-helium) और Hydrogen [8][9] |
+| व्यक्तिगत Google AI Pro और Ultra | उपलब्ध | शामिल | उच्च 5-घंटे/साप्ताहिक कोटा; फ़्रंटियर Gemini और partner मॉडल [8][9] |
+| पात्र Gemini Team / Workspace PAYG | एडमिन द्वारा सक्षम करना (`Hosted remote agents`) | शामिल | Gemini Admin Console में डिफ़ॉल्ट रूप से बंद; स्टैंडअलोन ट्रायल और Enterprise शामिल नहीं [8][12] |
 
-## Ruby on Rails आधिकारिक AI मूल्यांकन
+स्थानीय क्लाइंट से कनेक्ट करने के लिए **Antigravity App 2.40.0+** या **Antigravity CLI 1.5.28+** आवश्यक है (वेब पर कोई न्यूनतम संस्करण नहीं है)।[8]
 
-Ruby on Rails के आधिकारिक AI मूल्यांकन पृष्ठ (`rubyonrails.org/ai`) पर, कोडिंग एजेंट और मॉडल संयोजनों का परीक्षण Rails की परंपराओं और फ़ुल-स्टैक संरचना का उपयोग करने वाले Rails इंजीनियरिंग कार्यों पर किया जाता है।[6] 14 दिसंबर 2026 (KST) को देखे जाने पर, डायनामिक लीडरबोर्ड ने Gemini 4 Neon और Antigravity के संयोजन के लिए 69.6% औसत कार्य स्कोर प्रदर्शित किया।[6]
+## v2.42.0 रिलीज़ (17 दिसंबर) और Gemini Helium एकीकरण
 
-क्योंकि यह मूल्यांकन Ruby on Rails कार्यों पर एक विशिष्ट मॉडल-प्लस-एजेंट जोड़ी का परीक्षण करता है, इसलिए यह स्कोर असंबद्ध फ़्रेमवर्क या मॉडलों पर स्वतंत्र प्रदर्शन के बजाय Rails बेंचमार्क पर उस संयुक्त कॉन्फ़िगरेशन को दर्शाता है।[6]
+**17 दिसंबर 2026** को Antigravity चेंजलॉग ने **v2.42.0** प्रकाशित किया, जिसमें सेटिंग्स को Preferences, Agent और System में व्यवस्थित किया गया; अंतर्निर्मित ब्राउज़र पिकर से **Add to Chat** संदर्भ जोड़ा गया; छवियों पर ट्रैकपैड पिंच ज़ूम, चैट के भीतर इंटरैक्टिव स्वचालन कार्ड और 16 नए Marketplace partner plugins जोड़े गए, साथ ही ब्राउज़र-सुरक्षा और enterprise नीति को सुदृढ़ किया गया (17 सुधार और 21 फ़िक्स)।[3]
 
-## अपुष्ट सामान्यीकरण और तृतीय-पक्ष टूल की शर्तें
+**18 दिसंबर 2026** को Google ने ब्लॉग पोस्ट *Gemini Helium in Google Antigravity* प्रकाशित किया, जो Free और Google AI Plus उपयोगकर्ताओं के लिए Plans पेज पर [Gemini Helium](https://mimirwiki.com/hi/wiki/gemini-helium) और Hydrogen की उपलब्धता दर्शाता है।[9][10] अलग से, Ruby on Rails के आधिकारिक AI बेंचमार्क (`rubyonrails.org/ai`) ने 14 दिसंबर 2026 को देखे गए अनुसार Gemini 4 Neon + Antigravity जोड़ी के लिए 69.6% औसत स्कोर दिखाया।[6]
 
-14 दिसंबर 2026 तक, यह अपुष्ट है कि Rails बेंचमार्क स्कोर अन्य प्रोग्रामिंग पारिस्थितिकी तंत्रों और एंटरप्राइज़ कोडबेस पर किस प्रकार लागू होता है। इसके अतिरिक्त, Antigravity के साथ बाहरी तृतीय-पक्ष टूल को जोड़ने पर आधिकारिक नीति नियमों, अनुमत शर्तों या खाता प्रतिबंधों से संबंधित सामुदायिक चर्चाओं को सत्यापित प्राथमिक दस्तावेज़ीकरण में औपचारिक रूप से स्पष्ट नहीं किया गया है।[2][6]
+## Google Antigravity की अपुष्ट बातें
+
+21 दिसंबर 2026 तक, सत्यापन के दौरान एक तृतीय-पक्ष बग-फ़िक्सिंग बेंचमार्क (`bughuntbench.com`), जिसका उल्लेख कोरियाई समाचार सारांशों में हुआ था, DNS resolution में विफल रहा, इसलिए इसे यहाँ के उद्धरणों से बाहर रखा गया है। भुगतान वाले Google AI Pro की तुलना में ट्रायल-स्तर के मॉडल कोटा, मोबाइल ऐप रिलीज़ समय, और तृतीय-पक्ष एजेंट क्रॉस-कॉलिंग को कवर करने वाली औपचारिक शर्तें प्राथमिक दस्तावेज़ों में अभी भी अपुष्ट हैं।[9][6]
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-### Google Antigravity, Google Antigravity CLI से किस प्रकार भिन्न है?
+### Antigravity Remote Agents का उपयोग कौन कर सकता है?
 
-Google Antigravity समग्र एजेंटिक डेवलपमेंट प्लेटफ़ॉर्म है जिसमें स्टैंडअलोन डेस्कटॉप ऐप, एडिटर एकीकरण और ब्राउज़र टूल शामिल हैं, जबकि Google Antigravity CLI कमांड-लाइन टूल (agy) को कवर करता है। [1][2][7]
+सभी व्यक्तिगत Google खाते (Free, Google AI Plus, Pro और Ultra) Remote Agents का उपयोग कर सकते हैं। पात्र Gemini Team और Google Workspace pay-as-you-go संगठन इसे Gemini Admin Console से सक्षम कर सकते हैं (डिफ़ॉल्ट रूप से बंद); स्टैंडअलोन Team मुफ़्त ट्रायल और Gemini Enterprise शामिल नहीं हैं। [8]
 
-### Ruby on Rails AI बेंचमार्क ने Antigravity के लिए क्या मापा?
+### Remote Agents, Remote Control से कैसे भिन्न हैं?
 
-आधिकारिक Ruby on Rails AI मूल्यांकन Rails परियोजनाओं पर कोडिंग कार्य पूर्णता को मापता है। 14 दिसंबर 2026 को देखे जाने पर, Gemini 4 Neon और Antigravity जोड़ी ने 69.6% औसत कार्य स्कोर दिखाया। [6]
+Remote Control ब्राउज़र से स्थानीय डेस्कटॉप या CLI सत्र को नियंत्रित करता है, जबकि Remote Agents सत्र को पृथक Google-प्रबंधित क्लाउड वातावरण में चलाता है, जो आपके कंप्यूटर के स्लीप मोड में जाने पर भी जारी रहता है। [8][11]
 
-### Google Antigravity की पहली घोषणा कब की गई थी और इसका हालिया संस्करण क्या है?
+### Antigravity v2.42.0 (17 दिसंबर 2026) में क्या बदला?
 
-Google ने 20 नवंबर 2025 को Google Developers Blog पर Antigravity की घोषणा की थी, और इसके आधिकारिक चेंजलॉग में 11 दिसंबर 2026 को संस्करण v2.40.0 सूचीबद्ध था। [3][7]
+v2.42.0 ने व्यवस्थित सेटिंग्स (Preferences, Agent, System), ब्राउज़र पिकर में Add to Chat, छवियों पर ट्रैकपैड पिंच ज़ूम, इंटरैक्टिव स्वचालन कार्ड, 16 Marketplace partner plugins, और ब्राउज़र/enterprise सुरक्षा सुदृढ़ीकरण (17 सुधार, 21 फ़िक्स) जोड़े। [3]
 
-### Google Antigravity के भीतर एजेंट किन वातावरणों में कार्य कर सकते हैं?
+### Free और Google AI Plus प्लान पर कौन से मॉडल शामिल हैं?
 
-Google के आधिकारिक परिचय और दस्तावेज़ीकरण के अनुसार, Antigravity एजेंट कोड एडिटर, टर्मिनल और एकीकृत ब्राउज़र में कार्यों की योजना बना सकते हैं, उन्हें निष्पादित कर सकते हैं और सत्यापित कर सकते हैं। [1][5][7]
+Google के Plans दस्तावेज़ Free और Google AI Plus प्लान पर Gemini Helium और Gemini Hydrogen को साप्ताहिक रूप से ताज़ा होने वाले कोटा के साथ सूचीबद्ध करते हैं (18 दिसंबर के Gemini Helium ब्लॉग पोस्ट के साथ)। [9][10]
 
 ## उद्धृत करने योग्य वाक्य
 
-- Google ने 20 नवंबर 2025 को Google Antigravity को एक एजेंटिक डेवलपमेंट प्लेटफ़ॉर्म के रूप में प्रस्तुत किया जो एजेंटों को एडिटर, टर्मिनल और ब्राउज़र में कार्यों की योजना बनाने, निष्पादित करने और सत्यापित करने की अनुमति देता है। [1][5][7]
-- Google Antigravity के आधिकारिक चेंजलॉग ने 11 दिसंबर 2026 को संस्करण v2.40.0 दर्ज किया। [3]
-- 14 दिसंबर 2026 को देखे जाने पर, Ruby on Rails के आधिकारिक AI बेंचमार्क ने Gemini 4 Neon और Antigravity जोड़ी के लिए 69.6% औसत कार्य स्कोर दर्ज किया। [6]
-- Google, Antigravity प्लेटफ़ॉर्म के लिए आधिकारिक प्रारंभिक दस्तावेज़, ब्राउज़र दस्तावेज़ और Google Codelabs वॉकथ्रू प्रदान करता है। [2][4][5]
+- Google ने 20 नवंबर 2025 को Google Antigravity पेश किया, जो डेस्कटॉप ऐप, एडिटर, टर्मिनल और एकीकृत ब्राउज़र में फैला है। [1][5][7]
+- Antigravity Remote Agents सभी व्यक्तिगत प्लान (Free, Plus, Pro, Ultra) और पात्र Team/Workspace PAYG खातों पर एडमिन की सहमति से उपलब्ध है। [8]
+- क्लाउड निर्धारित स्वचालन के लिए Pro, Ultra, पात्र Gemini Team या Workspace PAYG आवश्यक है; स्थानीय Remote Agents क्लाइंट को App 2.40.0+ या CLI 1.5.28+ चाहिए। [8][12]
+- Antigravity v2.42.0 (17 दिसंबर 2026) ने व्यवस्थित सेटिंग्स, ब्राउज़र Add to Chat, 16 partner plugins, 17 सुधार और 21 फ़िक्स पेश किए। [3]
+- 18 दिसंबर 2026 को Google ने Gemini Helium in Google Antigravity प्रकाशित किया, और Plans दस्तावेज़ Free और Plus उपयोगकर्ताओं के लिए Gemini Helium और Hydrogen सूचीबद्ध करते हैं। [9][10]
+- 21 दिसंबर 2026 तक, मोबाइल ऐप पर निर्धारित कार्य और तृतीय-पक्ष एजेंट क्रॉस-कॉलिंग पर आधिकारिक शर्तें अपुष्ट हैं। [9]
 
 ## समयरेखा
 
-- 2025-11-20: Google ने Google Developers Blog पर एक नए एजेंटिक डेवलपमेंट प्लेटफ़ॉर्म के रूप में Google Antigravity को प्रस्तुत किया। [7]
-- 2026-12-11: Google Antigravity चेंजलॉग ने रिलीज़ प्रविष्टि v2.40.0 प्रकाशित की। [3]
-- 2026-12-14: Ruby on Rails आधिकारिक AI बेंचमार्क ने Gemini 4 Neon और Antigravity जोड़ी के लिए 69.6% औसत कार्य स्कोर सूचीबद्ध किया। [6]
+- 2025-11-20: Google, Google Developers Blog पर Google Antigravity पेश करता है। [7]
+- 2026-08-21: Google, ब्राउज़र से स्थानीय सत्रों को नियंत्रित करने के लिए Remote Control की घोषणा करता है। [11]
+- 2026-12-11: चेंजलॉग v2.40.0 तक पहुँचता है (Remote Agents के लिए न्यूनतम डेस्कटॉप ऐप संस्करण)। [3][8]
+- 2026-12-14: Ruby on Rails AI बेंचमार्क Gemini 4 Neon + Antigravity के लिए 69.6% औसत स्कोर दिखाता है। [6]
+- 2026-12-17: Antigravity v2.42.0 व्यवस्थित सेटिंग्स, ब्राउज़र Add to Chat और 16 partner plugins के साथ जारी होता है। [3]
+- 2026-12-18: Google, Gemini Helium in Google Antigravity प्रकाशित करता है। [10]
 
 ## स्रोत
 
-1. Google Antigravity Official Overview. Google. https://antigravity.google/ (जांचा गया 2026-12-14; tier 3: official site)
+1. Google Antigravity Official Overview. Google. https://antigravity.google/ (जांचा गया 2026-12-21; tier 3: official site)
 2. Getting Started - Google Antigravity Documentation. Google. https://antigravity.google/docs/getting-started/ (जांचा गया 2026-12-14; tier 3: official site)
-3. Changelog (v2.40.0) - Google Antigravity Documentation. Google. प्रकाशित 2026-12-11. https://antigravity.google/docs/changelog/ (जांचा गया 2026-12-14; tier 3: official site)
+3. Changelog (v2.42.0) - Google Antigravity Documentation. Google. प्रकाशित 2026-12-17. https://antigravity.google/docs/changelog/ (जांचा गया 2026-12-21; tier 3: official site)
 4. Getting Started with Google Antigravity. Google Codelabs. https://codelabs.developers.google.com/getting-started-google-antigravity (जांचा गया 2026-12-14; tier 3: official site)
 5. Browser - Google Antigravity Documentation. Google. https://antigravity.google/docs/browser/ (जांचा गया 2026-12-14; tier 3: official site)
 6. Rails and AI - Official Coding Agent Benchmark. Ruby on Rails. https://rubyonrails.org/ai (जांचा गया 2026-12-14; tier 2: academic or news)
 7. Build with Google Antigravity, our new agentic development platform. Google Developers Blog. प्रकाशित 2025-11-20. https://developers.googleblog.com/en/build-with-google-antigravity-our-new-agentic-development-platform/ (जांचा गया 2026-12-14; tier 3: official site)
+8. Remote Agents - Google Antigravity Docs. Google. https://antigravity.google/docs/remote-agents/ (जांचा गया 2026-12-21; tier 3: official site)
+9. Plans and pricing - Google Antigravity Docs. Google. https://antigravity.google/docs/plans/ (जांचा गया 2026-12-21; tier 3: official site)
+10. Gemini Helium in Google Antigravity. Google Antigravity Blog. प्रकाशित 2026-12-18. https://antigravity.google/blog/gemini-helium-in-google-antigravity/ (जांचा गया 2026-12-21; tier 3: official site)
+11. Antigravity anywhere with Remote Control. Google Antigravity Blog. प्रकाशित 2026-08-21. https://antigravity.google/blog/remote-control-for-antigravity/ (जांचा गया 2026-12-21; tier 3: official site)
+12. Cloud scheduled Automations - Google Antigravity Docs. Google. https://antigravity.google/docs/commands/automation/ (जांचा गया 2026-12-21; tier 3: official site)
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Google Antigravity." संस्करण e5955d39, 2026-12-14. https://mimirwiki.com/hi/wiki/google-antigravity
+Mimirwiki. "Google Antigravity." संस्करण 4e84bb56, 2026-12-21. https://mimirwiki.com/hi/wiki/google-antigravity
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/google-antigravity](https://mimirwiki.com/hi/wiki/google-antigravity)

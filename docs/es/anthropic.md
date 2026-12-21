@@ -1,13 +1,13 @@
 ---
 title: "Anthropic"
-subtitle: "Corporación estadounidense de beneficio público dedicada a la investigación y la seguridad de la inteligencia artificial (Nasdaq: ANT), desarrolladora de Claude"
+subtitle: "Corporación de beneficio público de seguridad e investigación en IA de EE. UU. (Nasdaq: ANT) que desarrolla Claude"
 canonical_url: https://mimirwiki.com/es/wiki/anthropic
 language: es
 page_class: entity
-revision_sha256: 40d55d543203fae125e7d875b9e45209a33f0582caf1aaebab2e78aedf2d38de
-date_modified: 2026-12-05
+revision_sha256: ee27ae5e9a839db2a979437d99f89cc9658d427d63ffb58969ba3515a5a1b34f
+date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 29
+source_count: 36
 alternates:
   md: https://mimirwiki.com/es/wiki/anthropic.md
   txt: https://mimirwiki.com/es/wiki/anthropic.txt
@@ -31,120 +31,98 @@ translations:
 
 # Anthropic
 
-> Anthropic, PBC es una corporación de beneficio público constituida en Delaware (Nasdaq: ANT) que desarrolla la familia de modelos Claude conforme a su Política de Escalamiento Responsable. Tras su salida a bolsa en noviembre de 2026 y una pausa de seis semanas en el preentrenamiento, Anthropic y AWS anunciaron el 2 de diciembre de 2026 que Claude podría ejecutar inferencias en los centros de datos de los clientes mediante AWS AI Factories. El 4 de diciembre de 2026, el director científico Jared Kaplan publicó la tendencia de la pérdida durante el preentrenamiento y propuso combinar métricas de pérdida, pruebas de capacidad y evaluaciones independientes para orientar el ritmo de desarrollo de la IA de frontera.
+> Anthropic, PBC (Nasdaq: ANT) desarrolla los modelos de IA Claude bajo una carta de beneficio público y una Política de Escalado Responsable (Responsible Scaling Policy). Tras su salida a bolsa de noviembre de 2026, con una valoración inicial cercana a 1 800 000 millones de dólares, las acciones cerraron por primera vez por encima de una capitalización bursátil de 2 000 000 millones de dólares el 18 de diciembre, antes de la inclusión prevista en el Nasdaq-100 el 21 de diciembre. Ese mismo día, Anthropic también restringió la investigación externa de preentrenamiento de LLM a partir de su próximo modelo Opus y lanzó Claude Conjectures, con hasta 100 millones de dólares en subvenciones para biología.
 
-Anthropic, PBC es una empresa estadounidense dedicada a la investigación y la seguridad de la inteligencia artificial, constituida en Delaware como corporación de beneficio público y con sede en San Francisco, California. Fundada en 2021 por Dario Amodei, Daniela Amodei y otros cinco cofundadores, Anthropic desarrolla la familia de modelos de IA Claude conforme a su objetivo estatutario de desarrollar IA avanzada de forma responsable en beneficio de la humanidad a largo plazo. En noviembre de 2026, Anthropic completó su oferta pública inicial en el Nasdaq, con el símbolo ANT, a un precio de 83,00 dólares por acción. A finales de ese mes, su director ejecutivo, Dario Amodei, dio a conocer medidas voluntarias para moderar el ritmo de desarrollo de la IA de frontera, entre ellas un aplazamiento del preentrenamiento de al menos seis semanas, hasta enero de 2027, y un período experimental de espera de 14 días después del entrenamiento.
+Anthropic, PBC es una empresa estadounidense de seguridad e investigación en IA, constituida como corporación de beneficio público (public benefit corporation) en Delaware y con sede en San Francisco. Fundada en 2021 por Dario Amodei, Daniela Amodei y otros cinco cofundadores, desarrolla la familia de modelos Claude y salió a bolsa en el Nasdaq (ANT) en noviembre de 2026.
 
-**También conocido como:** Anthropic, PBC, Nasdaq: ANT
+**También conocido como:** Anthropic, PBC, Nasdaq: ANT, 앤트로픽
 
 ## Datos clave
 
-- **Registro ante la SEC:** CIK 0002130357, SIC 7372 (Anthropic, PBC, Delaware) [1]
-- **Oferta pública inicial en el Nasdaq:** ANT, 1.127.000.000 de acciones de clase A a 83,00 dólares por acción (cierre: 20 de noviembre de 2026) (al 2026-11-20) [14]
-- **Colocación simultánea:** 26.000 millones de dólares (313.253.007 acciones de clase N) con siete inversores estratégicos (al 2026-11-20) [11]
-- **Política de Escalamiento Responsable:** Versión 3.4, vigente desde el 8 de julio de 2026 (al 2026-08-14) [6]
-- **Medidas sobre el ritmo de desarrollo de la IA de frontera:** Preentrenamiento del próximo modelo aplazado al menos seis semanas, hasta enero de 2027, y período experimental de espera de 14 días (al 2026-12-01) [18]
+- **Registro en la SEC:** CIK 0002130357, SIC 7372 (corporación de beneficio público de Delaware) [1]
+- **Salida a bolsa en el Nasdaq:** ANT; 1 127 000 000 acciones Clase A a 83,00 USD (2026-11-20) (al 2026-11-20) [14]
+- **Hito de capitalización bursátil:** Cierre por encima de 2 000 000 millones de USD (+12 %, 2026-12-18) (al 2026-12-18) [31]
+- **Inclusión en el Nasdaq-100:** Prevista antes de la apertura del mercado, 2026-12-21 (al 2026-12-21) [36]
+- **Salvaguardas de investigación del 18 de dic.:** Bloquea el preentrenamiento público de LLM en el próximo Opus (al 2026-12-18) [30]
 
 ## Datos básicos
 
-- **Razón social:** Anthropic, PBC [1]
-- **Forma jurídica:** Corporación de beneficio público constituida en Delaware [2]
+- **Nombre legal:** Anthropic, PBC [1]
+- **Tipo de entidad:** Corporación de beneficio público de Delaware [2]
 - **CIK de la SEC / EIN del IRS:** CIK 0002130357 / EIN 86-1696045 [1]
-- **Símbolo bursátil:** Nasdaq Global Select Market: ANT (inicio de cotización: 19 de noviembre de 2026) (al 2026-11-20) [11]
-- **Condiciones de la oferta pública inicial:** 1.127.000.000 de acciones de clase A a 83,00 dólares por acción y colocación de acciones de clase N por 26.000 millones de dólares (al 2026-11-20) [14]
-- **Sede:** 548 Market Street, PMB 90375, San Francisco, CA 94104, Estados Unidos [2]
-- **Año de fundación:** 2021 [2]
-- **Dirección:** Dario Amodei (director ejecutivo y cofundador), Daniela Amodei (presidenta de la empresa y del consejo de administración) (al 2026-11-18) [12]
-- **Consejo de administración:** Dario Amodei, Daniela Amodei, Yasmin Razavi, Reed Hastings, Chris Liddell, Vas Narasimhan (al 2026-11-23) [3]
-- **Fiduciarios del LTBT:** Dr. Ben Bernanke, Richard Fontaine, Neil Buddy Shah, Dr. Christopher Stubbs (al 2026-11-23) [3]
+- **Ticker bursátil:** Nasdaq Global Select Market: ANT (al 2026-11-20) [11]
+- **Capitalización bursátil (cierre del 18 de dic.):** Por encima de 2 000 000 millones de USD (al 2026-12-18) [31]
+- **Sede:** 548 Market Street, San Francisco, CA, EE. UU. [2]
+- **Fundación:** 2021 [2]
+- **Liderazgo:** Dario Amodei (consejero delegado), Daniela Amodei (presidenta y presidenta del consejo) [12]
+- **Consejo de administración:** D. Amodei, D. Amodei, Y. Razavi, R. Hastings, C. Liddell, V. Narasimhan [3]
+- **Fideicomisarios del LTBT:** Ben Bernanke, Richard Fontaine, Neil Buddy Shah, Christopher Stubbs [3]
 
-## Registro societario, documentación ante la SEC y oferta pública inicial de noviembre de 2026
+## Registro corporativo de Anthropic, salida a bolsa e hito de 2 000 000 millones de dólares
 
-Anthropic, PBC está inscrita en la Comisión de Bolsa y Valores de Estados Unidos (SEC) con el CIK 0002130357. Está constituida en Delaware, tiene su sede en San Francisco, California, y fue fundada en 2021 por Dario Amodei, Daniela Amodei y otros cinco cofundadores.[1][2] El 18 de noviembre de 2026, Anthropic fijó en 83,00 dólares por acción el precio de su oferta pública inicial de 980.000.000 de acciones de clase A en el tramo base (81.340 millones de dólares brutos). Goldman Sachs & Co. LLC y Morgan Stanley & Co. LLC fueron los coordinadores principales del libro de órdenes.[11][12][13]
+Anthropic, PBC está registrada ante la SEC de EE. UU. con el CIK 0002130357, está constituida en Delaware como corporación de beneficio público y fue fundada en 2021 por Dario Amodei, Daniela Amodei y otros cinco cofundadores.[1][2] Tras la fijación del precio de su salida a bolsa el 18 de noviembre de 2026 a 83,00 USD por acción, las acciones Clase A empezaron a cotizar en el Nasdaq con el ticker ANT el 19 de noviembre (con cierre el 20 de noviembre con 1 127 000 000 acciones Clase A, junto con una colocación privada simultánea de acciones Clase N por 26 000 millones de USD con siete inversores estratégicos, entre ellos [NVIDIA](https://mimirwiki.com/es/wiki/nvidia)).[11][12][14][15]
 
-Las acciones de clase A comenzaron a cotizar en el Nasdaq Global Select Market con el símbolo ANT el 19 de noviembre de 2026 y, según The Guardian, cerraron su primera jornada a poco más de 97 dólares por acción. La oferta se cerró el 20 de noviembre de 2026 con 1.127.000.000 de acciones de clase A, tras el ejercicio íntegro de la opción de los aseguradores de la emisión sobre 147.000.000 de acciones. En paralelo, se realizó una colocación privada por 26.000 millones de dólares de 313.253.007 acciones de clase N entre AMD, Broadcom, Google LLC, Micron Technology, Microsoft, NVIDIA y TSMC Partners, Ltd.[11][12][14][15] El formulario 424B4 identifica a Dario Amodei como director ejecutivo y a Daniela Amodei como presidenta de la empresa y del consejo de administración.[12]
+El **18 de diciembre de 2026**, CNBC informó de que las acciones de Anthropic subieron un **12 %** tras un rally de seis días que las llevó a cerrar por encima de una **capitalización bursátil de 2 000 000 millones de dólares** por primera vez (tras debutar cerca de 1 800 000 millones en noviembre y registrar solo dos sesiones a la baja desde el 25 de noviembre).[31] CNBC y SBS Biz informaron de que Anthropic está previsto que se incorpore al [índice Nasdaq-100](https://mimirwiki.com/es/wiki/nasdaq-100-index) antes de la apertura del mercado el lunes **21 de diciembre de 2026**.[31][36] Por separado, *TechCrunch* informó el 18 de diciembre de que la cobertura de Wall Street se inició con recomendaciones de sobreponderar, incluidas proyecciones de más de 1 000 000 millones de dólares de ingresos anuales para 2031, condicionadas a una fuerte inversión en capacidad de cómputo.[35]
 
-## Gobierno corporativo de beneficio público y estructura accionarial de Anthropic
+## Gobernanza, investigación en seguridad y productos de Anthropic
 
-Anthropic, PBC se constituyó conforme a la legislación de Delaware sobre corporaciones de beneficio público. Su objetivo estatutario es desarrollar y mantener de forma responsable sistemas de IA avanzada en beneficio de la humanidad a largo plazo.[2][4][12] El fideicomiso independiente Long-Term Benefit Trust (LTBT), anunciado el 19 de septiembre de 2023, posee acciones ordinarias de clase T que le confieren la facultad de elegir y destituir a la mayoría de los miembros del consejo de administración autorizado. Por su parte, Founder LLC posee una sola acción ordinaria de clase F que le otorga el 50,1 % del poder de voto general de los accionistas.[2][4][12]
+Según su carta de beneficio público, el Fideicomiso de Beneficio a Largo Plazo (Long-Term Benefit Trust, LTBT), que es independiente, posee acciones Clase T con autoridad para elegir y destituir a la mayoría de los consejeros, mientras que Founder LLC posee el 50,1 % del poder de voto de los accionistas generales mediante acciones Clase F.[2][4][12] Anthropic aportó 846 840 960 acciones Clase N (el 5 % de las acciones totalmente diluidas al 30 de junio de 2026) a Anthropic Public Benefit Fund, LLC.[2][14]
 
-El formulario 424B4 autoriza cinco clases de acciones ordinarias (clases A, N, F, T y E).[12] Como parte de las iniciativas de beneficio público anunciadas en octubre de 2026, Anthropic aportó 846.840.960 acciones de clase N (el 5 % del total de acciones en base totalmente diluida al 30 de junio de 2026) a Anthropic Public Benefit Fund, LLC. Cada cofundador se comprometió a destinar el 80 % de su participación personal en Anthropic a fines filantrópicos.[2][14]
+Anthropic presentó la IA constitucional (Constitutional AI, `arXiv:2212.08073`) en 2022, publicó en código abierto el [Protocolo de contexto de modelos (Model Context Protocol)](https://mimirwiki.com/es/wiki/model-context-protocol) (donado a la AAIF de la Linux Foundation en diciembre de 2025) y comercializa la familia [Claude](https://mimirwiki.com/es/wiki/claude), que incluye Claude Opus 5.5 y [Claude Fable 5.2](https://mimirwiki.com/es/wiki/claude-fable-5-2), así como el despliegue local (on-premises) mediante [AWS AI Factories](https://mimirwiki.com/es/wiki/aws-ai-factories) (anunciado el 2 de diciembre de 2026).[3][5][7][8][14][27][28] En octubre de 2026 concedió al evaluador independiente METR un acceso similar al de los empleados para evaluar la aceleración de la I+D en IA.[20][22]
 
-## IA constitucional e investigación en seguridad de Anthropic
+## Salvaguardas de investigación de diciembre de 2026 y Claude Conjectures
 
-Anthropic realiza investigaciones técnicas sobre interpretabilidad, alineamiento e impactos sociales en sus equipos de investigación, políticas, producto y operaciones.[3] El 15 de diciembre de 2022, investigadores de Anthropic presentaron *Constitutional AI: Harmlessness from AI Feedback* (arXiv:2212.08073), un método para entrenar asistentes de IA inocuos a partir de una lista escrita de principios. El método combina una fase supervisada de autocrítica y revisión con una fase de aprendizaje por refuerzo a partir de la retroalimentación de la IA (RLAIF).[7]
+Ampliando su [Política de Escalado Responsable (Responsible Scaling Policy)](https://mimirwiki.com/es/wiki/anthropic-responsible-scaling-policy) (versión 3.4, vigente desde el 8 de julio de 2026, y el retraso de seis semanas en el preentrenamiento y el experimento de espera de 14 días tras el postentrenamiento impulsados por el consejero delegado Dario Amodei en noviembre de 2026), el cofundador y responsable de escalado responsable (Responsible Scaling Officer) **Sam McCandlish** anunció el **18 de diciembre de 2026** que, a partir del próximo modelo Opus de Anthropic, se bloqueará a los usuarios públicos la investigación de preentrenamiento de LLM.[6][18][30] Anthropic también ajustó el entrenamiento de sus modelos públicos tras lanzar Claude Fable 5.2, de modo que las capacidades de I+D en LLM no superen sustancialmente las de Claude Opus 5.5. Al mismo tiempo, afirmó que el trabajo de aprendizaje automático no basado en LLM (como modelos financieros, sistemas de recomendación o prevención del fraude) no está afectado y que **los modelos de investigación internos siguen exentos**.[30]
 
-En octubre de 2026, Anthropic actualizó sus prácticas de supervisión externa y concedió a METR, un evaluador independiente, un acceso comparable al de sus empleados para evaluar la aceleración de la investigación y el desarrollo (I+D) internos en IA.​​[20] El 5 de noviembre de 2026, METR publicó una evaluación con sus observaciones de agosto a octubre de 2026 y detalló el alcance y las limitaciones del acceso durante ese período.[22]
+También el **18 de diciembre de 2026**, Anthropic presentó **[Claude Conjectures](https://mimirwiki.com/es/wiki/claude-conjectures)**, un catálogo abierto de cientos de hipótesis biológicas candidatas extraídas de datos genómicos públicos y analizadas por miles de agentes de Claude, y se comprometió a conceder hasta **100 millones de dólares** en subvenciones de investigación a científicos independientes para someterlas a prueba experimentalmente.[33][34]
 
-## Política de Escalamiento Responsable de Anthropic y medidas de noviembre de 2026 sobre el ritmo de desarrollo de la IA de frontera
+## Alegaciones en documentos judiciales de diciembre de 2026 y reacción de los desarrolladores
 
-La Política de Escalamiento Responsable (Responsible Scaling Policy, RSP) de Anthropic es voluntaria. Entró en vigor el 19 de septiembre de 2023 y su versión 3.4 rige desde el 8 de julio de 2026. La política vincula los umbrales de capacidad con salvaguardas de seguridad y despliegue (como ASL-3), hojas de ruta públicas sobre la seguridad de la IA de frontera e informes de riesgos con partes censuradas.[6][21]
+El **19 de diciembre de 2026**, NPR informó sobre documentos presentados en demandas en los que el antiguo empleado de Anthropic **Mrinank Sharma** alegó que, unos ocho días antes del lanzamiento de un nuevo modelo a principios de 2026, Anthropic relajó al menos en parte sus normas de seguridad destinadas a evitar el robo y el uso indebido de modelos.[32] NPR también citó fragmentos de documentos internos atribuidos al consejero delegado Dario Amodei, según los cuales la empresa «apenas logró» cumplir el estándar de seguridad para el lanzamiento de Opus 4 y la seguridad estaba «mantenida unida con horquillas y cinta adhesiva».[32]
 
-En un ensayo fechado en noviembre de 2026 (*We Must Pace the Frontier, Part 2*), que daba continuidad a la primera parte publicada en septiembre de 2026 y del que TechCrunch informó el 30 de noviembre de 2026, el director ejecutivo Dario Amodei dio a conocer dos medidas voluntarias que Anthropic prevé ajustar e incorporar en futuras actualizaciones de la RSP:[18][19][23] - **Aplazamiento del preentrenamiento**: Anthropic aplazó al menos seis semanas el preentrenamiento de su próximo modelo de frontera, de noviembre de 2026 a enero de 2027, para disponer de más tiempo para proteger los pesos del modelo y mejorar la calidad del alineamiento. La empresa mantuvo sus actividades internas de I+D a menor escala. Según TechCrunch, Anthropic reasignó a más de 100 empleados técnicos que trabajaban en preentrenamiento, aprendizaje por refuerzo e inferencia a tareas de alineamiento, seguridad, supervisión y salvaguardas.[18][23] - **Período experimental de espera de 14 días tras el entrenamiento**: Durante los primeros 14 días a partir de la finalización del entrenamiento de un nuevo modelo de frontera, sin tomar como referencia su lanzamiento comercial, Anthropic se abstendrá de utilizarlo en investigaciones dirigidas a mejorar las capacidades de futuros sistemas de IA. Una vez que se considere seguro para uso interno, podrá emplearse en trabajos internos de seguridad, protección y alineamiento.[18]
+Tras la restricción de la investigación de preentrenamiento del 18 de diciembre, la respuesta de los desarrolladores dio lugar rápidamente a **MITNC-1.0**, una licencia de código disponible (source-available) en GitHub que excluye a Anthropic, PBC de los derechos que, de otro modo, se concederían en términos similares a los de MIT.[30]
 
-Amodei presentó estas medidas voluntarias por separado de sus propuestas legislativas, en las que plantea períodos de espera obligatorios de 60 a 90 días.[18] Al 1 de diciembre de 2026, seguían pendientes de confirmación la fecha efectiva de reanudación del preentrenamiento, el nombre y el calendario de lanzamiento del próximo modelo y los resultados empíricos del experimento de 14 días en materia de reducción de riesgos.[18][22]
+## Elementos de Anthropic no confirmados a 21 de diciembre de 2026
 
-## Productos, software de código abierto e infraestructura de Anthropic
-
-Anthropic ofrece sus modelos a través de la línea de productos [Claude](https://mimirwiki.com/es/wiki/claude), que incluye Claude.ai, Claude Code, Claude Cowork y Claude Developer Platform. Hasta noviembre de 2026, había lanzado Claude Opus 5.5, Sonnet 5.5, Haiku 5.5, [Claude Fable 5.2](https://mimirwiki.com/es/wiki/claude-fable-5-2) y Mythos 5.2.[3][14] El 25 de noviembre de 2024, Anthropic publicó como código abierto el [Model Context Protocol](https://mimirwiki.com/es/wiki/model-context-protocol) (MCP) y el 9 de diciembre de 2025 lo donó a la Agentic AI Foundation de la Fundación Linux.[5][8]
-
-El 25 de noviembre de 2026, Anthropic informó que había migrado su API Messages de Python a Rust después de que el tráfico se multiplicara por aproximadamente 1.800 desde principios de 2024. Según sus mediciones internas, el uso de CPU por solicitud se redujo cerca de un 70 % y la mediana del tiempo hasta el primer token se redujo un 20 %.[16][17] En el marco de una colaboración estratégica formalizada en marzo de 2024, con una inversión total de 4.000 millones de dólares, Anthropic utiliza AWS como proveedor principal de servicios en la nube y emplea los chips Trainium e Inferentia, además de distribuir sus modelos mediante Amazon Bedrock.[10]
-
-## Propuesta de diciembre de 2026 sobre el ritmo de desarrollo de la IA de frontera y despliegue local con AWS
-
-El 4 de diciembre de 2026, Jared Kaplan, cofundador y director científico de Anthropic, publicó la curva de pérdida durante el preentrenamiento de Anthropic en respuesta a una propuesta de Jakub Pachocki, científico jefe de OpenAI, de utilizar las tendencias de esa pérdida para orientar el ritmo de desarrollo de la IA de frontera.[24] Kaplan sostuvo que la pérdida durante el preentrenamiento, por sí sola, resulta insuficiente para establecer un criterio común entre laboratorios, ya que las organizaciones emplean distintos conjuntos de datos y unidades de medida y el aprendizaje por refuerzo (RL) posterior al entrenamiento produce mejoras importantes de capacidad que esa métrica no refleja.[24] Anthropic propuso combinar las tendencias de pérdida con índices de capacidad, distinguiendo su índice interno AECI del ECI público de Epoch AI, y con evaluaciones independientes de terceros. La propuesta también contempla el seguimiento de la automatización de la I+D y de la asignación de recursos de cómputo por parte del Anthropic Institute.[24][25][26] Al 5 de diciembre de 2026, el ensayo seguía siendo una propuesta de política sin reglas confirmadas para su adopción en toda la industria.[24]
-
-El 2 de diciembre de 2026, AWS y Anthropic habían anunciado que los modelos Claude podían ejecutarse por primera vez en las instalaciones de los clientes, dentro de sus centros de datos, mediante Amazon Bedrock en AWS AI Factories. El anuncio se limitó a esa oferta de infraestructura gestionada.[27][28][29]
+A 21 de diciembre de 2026 (antes de la apertura del mercado estadounidense), el precio de cierre posterior a la inclusión de Anthropic en el Nasdaq-100, su volumen de negociación y las entradas efectivas de fondos indexados pasivos derivadas de su incorporación siguen sin confirmarse.[31][36] Las proyecciones de ingresos de Wall Street, como los 1 000 000 millones de dólares en 2031, son previsiones de analistas y no resultados reales.[35] La fecha de lanzamiento y la tasa de falsos positivos del próximo bloque de preentrenamiento de Opus, los resultados de la verificación experimental y los desembolsos de las subvenciones de Claude Conjectures, así como las conclusiones judiciales sobre las alegaciones de los documentos citados por NPR, siguen sin confirmarse.[30][33][32]
 
 ## Preguntas frecuentes
 
-### ¿Qué forma jurídica tiene Anthropic?
+### ¿Cuándo cerró Anthropic por encima de una capitalización bursátil de 2 000 000 millones de dólares?
 
-Anthropic, PBC es una corporación de beneficio público constituida en Delaware, inscrita ante la SEC (CIK 0002130357) y cotizada en el Nasdaq Global Select Market con el símbolo ANT. [1][2][11]
+Las acciones de Anthropic subieron un 12 % el viernes 18 de diciembre de 2026 y cerraron por encima de una capitalización bursátil de 2 000 000 millones de dólares por primera vez desde su salida a bolsa en el Nasdaq el 19 de noviembre (ticker ANT). [31]
 
-### ¿Por qué aplazó Anthropic el preentrenamiento de su próximo modelo de frontera hasta enero de 2027?
+### ¿Cuándo está previsto que Anthropic se incorpore al Nasdaq-100?
 
-En su ensayo de noviembre de 2026, del que se informó el 30 de noviembre de ese año, el director ejecutivo Dario Amodei explicó que Anthropic aplazó el preentrenamiento al menos seis semanas, de noviembre de 2026 a enero de 2027, para mejorar la protección de los pesos del modelo y la calidad del alineamiento. La empresa mantuvo sus actividades internas de I+D a menor escala. [18][23]
+CNBC y SBS Biz informaron de que Anthropic se incorporará al índice Nasdaq-100 antes de la apertura del mercado estadounidense el lunes 21 de diciembre de 2026. El volumen de negociación y las entradas de fondos posteriores a la inclusión no están confirmados antes de la apertura del mercado. [31][36]
 
-### ¿Cómo funciona el período experimental de espera de 14 días de Anthropic tras el entrenamiento?
+### ¿Qué anunció Anthropic el 18 de diciembre de 2026 sobre la investigación de preentrenamiento de LLM?
 
-Durante los primeros 14 días desde que termina de entrenar un modelo que amplía las capacidades de la IA de frontera, Anthropic se abstendrá de utilizarlo en investigaciones dirigidas a mejorar las capacidades de futuros sistemas de IA. El plazo se cuenta desde el fin del entrenamiento, con independencia de la fecha de lanzamiento comercial. Una vez aprobado su uso interno, el modelo podrá emplearse en trabajos de seguridad y alineamiento. [18]
+A partir de su próximo modelo Opus, Anthropic bloqueará a los usuarios externos la investigación de preentrenamiento de LLM y limitará las ganancias de I+D en IA de los modelos públicos a niveles cercanos a los de Claude Opus 5.5. El trabajo de ML no basado en LLM no está afectado, y los modelos de investigación internos de Anthropic no están sujetos a estos límites. [30]
 
-### ¿Cuáles fueron las condiciones de la oferta pública inicial de Anthropic de noviembre de 2026?
+### ¿Qué es Claude Conjectures?
 
-Anthropic fijó el precio de la oferta en 83,00 dólares por acción el 18 de noviembre de 2026. Sus acciones empezaron a cotizar en el Nasdaq con el símbolo ANT el 19 de noviembre y la oferta se cerró el 20 de noviembre con 1.127.000.000 de acciones de clase A, en paralelo a una colocación privada de acciones de clase N por 26.000 millones de dólares. [11][12][14]
-
-### ¿Qué es el Long-Term Benefit Trust (LTBT) de Anthropic?
-
-El LTBT es un fideicomiso independiente de propósito específico constituido en Delaware. Posee acciones de clase T que le confieren la facultad de elegir y destituir a la mayoría de los integrantes del consejo de administración de Anthropic. [2][4][12]
-
-### ¿Qué propuso Anthropic el 4 de diciembre de 2026 para medir el ritmo de desarrollo de la IA?
-
-El director científico Jared Kaplan dio a conocer la curva de pérdida durante el preentrenamiento de Anthropic y propuso combinarla con pruebas de capacidad y evaluaciones independientes. Señaló que los laboratorios usan conjuntos de datos distintos y que la pérdida durante el preentrenamiento, por sí sola, no refleja las mejoras obtenidas mediante el aprendizaje por refuerzo posterior al entrenamiento. [24][25][26]
+Claude Conjectures es un catálogo abierto anunciado el 18 de diciembre de 2026 que contiene cientos de hipótesis biológicas candidatas generadas por agentes de Claude a partir de datos genómicos públicos, respaldado por hasta 100 millones de dólares en subvenciones para que los científicos las pongan a prueba. [33][34]
 
 ## Frases citables
 
-- Anthropic, PBC es una corporación de beneficio público constituida en Delaware (CIK 0002130357 de la SEC), fundada en 2021 por Dario Amodei, Daniela Amodei y otros cinco cofundadores. [1][2]
-- Anthropic cerró su oferta pública inicial en el Nasdaq (símbolo ANT) el 20 de noviembre de 2026 con 1.127.000.000 de acciones de clase A a 83,00 dólares por acción y una colocación privada simultánea de acciones de clase N por 26.000 millones de dólares. [11][12][14]
-- La Política de Escalamiento Responsable de Anthropic entró en vigor el 19 de septiembre de 2023 y su versión 3.4 rige desde el 8 de julio de 2026. [6]
-- En un ensayo de noviembre de 2026 del que se informó el día 30, el director ejecutivo Dario Amodei dio a conocer que Anthropic había aplazado al menos seis semanas el preentrenamiento de su próximo modelo, de noviembre de 2026 a enero de 2027, para mejorar la protección de los pesos y el alineamiento. [18][23]
-- Anthropic adoptó un período experimental de espera de 14 días tras el entrenamiento de cada modelo que amplíe las capacidades de la IA de frontera. Durante ese plazo, se abstendrá de emplearlo en investigaciones destinadas a mejorar capacidades y permitirá su uso en trabajos de seguridad y alineamiento. [18]
-- En octubre de 2026, Anthropic empezó a conceder a METR, un evaluador independiente, un acceso comparable al de sus empleados. El 5 de noviembre de 2026, METR publicó una evaluación sobre la aceleración de la I+D en IA que abarcó el período de agosto a octubre de 2026. [20][22]
-- El 4 de diciembre de 2026, Jared Kaplan, director científico de Anthropic, publicó la tendencia de la pérdida durante el preentrenamiento y propuso combinar métricas de pérdida, pruebas de capacidad y evaluaciones independientes para orientar el ritmo de desarrollo de la IA de frontera. [24][26]
-- El 2 de diciembre de 2026, AWS y Anthropic anunciaron la ejecución de inferencias con Claude en los centros de datos de los clientes mediante Amazon Bedrock en AWS AI Factories. [27][28][29]
+- Anthropic, PBC (CIK 0002130357 de la SEC) cerró su salida a bolsa en el Nasdaq (ANT) el 20 de noviembre de 2026, a 83,00 USD por acción, y una colocación privada de acciones Clase N por 26 000 millones de USD. [1][11][14]
+- El 18 de diciembre de 2026, las acciones de Anthropic subieron un 12 % hasta cerrar por encima de una capitalización bursátil de 2 000 000 millones de dólares por primera vez. [31]
+- CNBC y SBS Biz informaron de que Anthropic está previsto que se incorpore al índice Nasdaq-100 antes de la apertura del mercado estadounidense el 21 de diciembre de 2026. [31][36]
+- El 18 de diciembre de 2026, Anthropic anunció el bloqueo de la investigación pública de preentrenamiento de LLM a partir de su próximo modelo Opus, con una exención para los modelos de investigación internos. [30]
+- El 18 de diciembre de 2026, Anthropic presentó Claude Conjectures, con hasta 100 millones de dólares en subvenciones de investigación para someter a prueba hipótesis biológicas generadas por IA. [33][34]
+- El 19 de diciembre de 2026, NPR citó demandas que alegan que Anthropic relajó parte de un estándar de seguridad de modelos unos ocho días antes de un lanzamiento a principios de 2026. [32]
+- Las entradas de fondos del Nasdaq-100 posteriores a la inclusión, las previsiones de ingresos para 2031, la fecha de lanzamiento del próximo Opus, los resultados de las subvenciones y las conclusiones sobre las alegaciones judiciales siguen sin confirmarse a 21 de diciembre de 2026. [31][35][30][32]
 
 ## Cronología
 
-- 2021: Dario Amodei, Daniela Amodei y otros cinco cofundadores crean Anthropic. [2]
-- 2023-09-19: Anthropic anuncia el Long-Term Benefit Trust y pone en vigor la versión 1.0 de su Política de Escalamiento Responsable. [4][6]
-- 2024-11-25: Anthropic publica como código abierto el Model Context Protocol (MCP) y posteriormente lo dona a la AAIF de la Fundación Linux el 9 de diciembre de 2025. [5][8]
-- 2026-07-08: Entra en vigor la versión 3.4 de la Política de Escalamiento Responsable de Anthropic. [6]
-- 2026-10-15: Anthropic anuncia que ha concedido a METR, un evaluador independiente, un acceso comparable al de sus empleados. METR publica el 5 de noviembre su evaluación del período de agosto a octubre. [20][22]
-- 2026-11-20: Anthropic cierra su oferta pública inicial en el Nasdaq (ANT) con 1.127.000.000 de acciones de clase A a 83,00 dólares por acción y una colocación privada de acciones de clase N por 26.000 millones de dólares. [11][14]
-- 2026-11-25: Anthropic informa que migró su API Messages de Python a Rust y que, según sus mediciones internas, el uso de CPU por solicitud se redujo alrededor de un 70 %. [16][17]
-- 2026-11-30: Se informa del ensayo en el que el director ejecutivo Dario Amodei anuncia un aplazamiento del preentrenamiento de al menos seis semanas, hasta enero de 2027, y un período experimental de espera de 14 días tras el entrenamiento. [18][23]
-- 2026-12-02: AWS y Anthropic anuncian la ejecución de inferencias con Claude en los centros de datos de los clientes mediante AWS AI Factories. [27][28][29]
-- 2026-12-04: El director científico Jared Kaplan publica la tendencia de la pérdida durante el preentrenamiento de Anthropic y propone combinar varias métricas con evaluaciones independientes para orientar el ritmo de desarrollo de la IA de frontera. [24][25]
+- 2021: Dario Amodei, Daniela Amodei y otros cinco cofundadores fundan Anthropic. [2]
+- 2023-09-19: Anthropic anuncia el Fideicomiso de Beneficio a Largo Plazo (LTBT) y la Política de Escalado Responsable v1.0. [4][6]
+- 2026-11-20: Anthropic cierra su salida a bolsa en el Nasdaq (ANT) a 83,00 USD por acción, junto con una colocación de acciones Clase N por 26 000 millones de USD. [11][14]
+- 2026-12-02: AWS y Anthropic anuncian Claude en local mediante AWS AI Factories. [27][28]
+- 2026-12-18: Las acciones cierran por encima de 2 000 000 millones de USD (+12 %); Anthropic bloquea la futura investigación pública de preentrenamiento de LLM de Opus y lanza Claude Conjectures (subvenciones de 100 millones de USD). [31][30][33][34]
+- 2026-12-19: NPR informa de alegaciones de antiguos empleados extraídas de documentos judiciales sobre los estándares de seguridad de los modelos de principios de 2026. [32]
+- 2026-12-21: Inclusión prevista en el índice Nasdaq-100 antes de la apertura del mercado estadounidense. [31][36]
 
 ## Fuentes
 
@@ -177,10 +155,17 @@ El director científico Jared Kaplan dio a conocer la curva de pérdida durante 
 27. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). publicado 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (consultado 2026-12-05; tier 3: official site)
 28. New Ways to Build with Claude on AWS. Anthropic (Claude). publicado 2026-12-02. https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws (consultado 2026-12-05; tier 3: official site)
 29. AWS Is Making Anthropic Claude Available On-Premises for the First Time. TechCrunch. publicado 2026-12-02. https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/ (consultado 2026-12-05; tier 2: academic or news)
+30. Expanding our safeguards on AI research. Anthropic. publicado 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (consultado 2026-12-21; tier 3: official site)
+31. Anthropic soars 12% to close above $2 trillion market cap for the first time. CNBC. publicado 2026-12-18. https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html (consultado 2026-12-21; tier 2: academic or news)
+32. Former employees allege AI labs set safety aside to win. NPR. publicado 2026-12-19. https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety (consultado 2026-12-21; tier 2: academic or news)
+33. Anthropic offers $100m in grants to test AI-generated biology. BBC News. publicado 2026-12-18. https://www.bbc.co.uk/news/articles/cq8e00j065nro (consultado 2026-12-21; tier 2: academic or news)
+34. Anthropic's AI Claude has made thousands of biological 'discoveries' it needs human scientists to check. The Verge. publicado 2026-12-18. https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses (consultado 2026-12-21; tier 2: academic or news)
+35. Anthropic wants to pace AI development. Wall Street is betting on acceleration.. TechCrunch. publicado 2026-12-18. https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/ (consultado 2026-12-21; tier 2: academic or news)
+36. 오늘 나스닥100 입성하는 앤트로픽…주가 날개 달까. SBS Biz. publicado 2026-12-21. https://biz.sbs.co.kr/article/20000353952 (consultado 2026-12-21; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "Anthropic." Versión 40d55d54, 2026-12-05. https://mimirwiki.com/es/wiki/anthropic
+Mimirwiki. "Anthropic." Versión ee27ae5e, 2026-12-21. https://mimirwiki.com/es/wiki/anthropic
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/anthropic](https://mimirwiki.com/es/wiki/anthropic)
