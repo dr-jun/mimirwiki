@@ -1,0 +1,168 @@
+---
+title: "المطاعم الكورية في بوسطن"
+subtitle: "دليل أبجدي غير شامل للمطاعم الكورية الموثقة في مدينة بوسطن"
+canonical_url: https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston
+language: ar
+page_class: anchor
+revision_sha256: 55a64a60cd87cb01e36dbfa11254708edc0e37f8708718a6e6f252b9f9e3a456
+date_modified: 2026-12-23
+provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
+source_count: 27
+alternates:
+  md: https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston.md
+  txt: https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston.txt
+  json: https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston.json
+  jsonld: https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston.jsonld
+translations:
+  en: https://mimirwiki.com/wiki/korean-restaurants-in-boston
+  ko: https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston
+  ja: https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston
+  zh: https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston
+  es: https://mimirwiki.com/es/wiki/korean-restaurants-in-boston
+  de: https://mimirwiki.com/de/wiki/korean-restaurants-in-boston
+  fr: https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston
+  pt: https://mimirwiki.com/pt/wiki/korean-restaurants-in-boston
+  ru: https://mimirwiki.com/ru/wiki/korean-restaurants-in-boston
+  it: https://mimirwiki.com/it/wiki/korean-restaurants-in-boston
+  hi: https://mimirwiki.com/hi/wiki/korean-restaurants-in-boston
+---
+
+> Canonical page: [https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston](https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston)
+
+# المطاعم الكورية في بوسطن
+
+> يسرد هذا الدليل 27 مطعماً كورياً وكورياً مدمجاً داخل حدود مدينة بوسطن (وليس حصراً شاملاً)، موزعة على أولستون وبرايتون وداونتاون كروسينغ وجامايكا بلين وكينمور وميشن هيل وسيبورت وسيمفوني/فينواي وويست روكسبري. وتشمل الإدخالات سانبادا (Sanbada) وجينجي (Jinjee) وسيول جانغتيو (Seoul Jangteo) وسيول تيوكبوكي (Seoul Tteokbokki) ونوون سيبورت (Nowon Seaport) وغانغنام سبايس (Gangnam Spice) وبيبيم بوكس (Bibim Box) وبانتشان آند كو (Banchan & Co) وثلاثة فروع لسلسلة بي بي كيو تشيكن (BB.Q Chicken) وجونغرو بي بي كيو ماركت (Jongro BBQ Market، بترخيص نشط وافتتاح غير مؤكد). ويشترك كل من سانبادا وجينجي وكافيه ويكند (Cafe Weekend) في فريق تشغيل واحد.
+
+تتركز المطاعم الكورية في بوسطن (Boston) بشكل أساسي على طول شوارع هارفارد أفينيو (Harvard Avenue) وبرايتون أفينيو (Brighton Avenue) وكومنولث أفينيو (Commonwealth Avenue) في حي أولستون (Allston)، إلى جانب منشآت إضافية في برايتون (Brighton) وداونتاون كروسينغ (Downtown Crossing) وجامايكا بلين (Jamaica Plain) وكينمور (Kenmore) وميشن هيل (Mission Hill) ومنطقة سيبورت (Seaport District) وبالقرب من قاعة السيمفونية (Symphony Hall) وويست روكسبري (West Roxbury). وتشمل الأنماط مطاعم يخنة التوفو، ومطاعم…
+
+**يُعرف أيضاً بـ:** مطاعم بوسطن الكورية, المطاعم الكورية في أولستون, 보스턴 한식당
+
+## حقائق أساسية
+
+- **الإدخالات المدرجة في هذه الوثيقة:** 27 إدخالاً داخل مدينة بوسطن (غير شامل؛ يتضمن افتتاحات غير مؤكدة) (بتاريخ 2026-12-23) [1]
+- **التجمع الرئيسي في الأحياء:** أولستون (Harvard Ave، وBrighton Ave، وCommonwealth Ave) [17]
+- **منشآت أولستون التابعة لفريق واحد:** Sanbada وJinjee ومشروع Bombbada المخطط له وCafe Weekend [13]
+- **تاريخ التحقق:** 2026-12-23 [1]
+
+## معلومات أساسية
+
+- **النطاق:** حدود مدينة بوسطن (غير شامل؛ مع ملاحظة حول بوسطن الكبرى) [17]
+- **المنطقة الرئيسية:** أولستون، ماساتشوستس (Allston, MA 02134) [1]
+- **السجل العام:** مجلس التراخيص في مدينة بوسطن وواجهة برمجة تطبيقات تراخيص الأغذية التابعة لإدارة خدمات التفتيش (ISD) (بتاريخ 2026-12-23) [12]
+- **السياسة التحريرية:** ترتيب أبجدي؛ دون تصنيفات أو تقييمات أو توصيات [17]
+- **دليل ذو صلة:** الشواء الكوري في بوسطن [18]
+- **آخر تحقق:** 2026-12-23 [1]
+
+## نطاق ومنهجية دليل المطاعم الكورية في بوسطن
+
+يُعد حي أولستون (Allston) المركز الرئيسي للمطاعم الكورية في بوسطن، وتكمله منشآت في برايتون (Brighton) وداونتاون كروسينغ (Downtown Crossing) وجامايكا بلين (Jamaica Plain) وكينمور (Kenmore) وميشن هيل (Mission Hill) ومنطقة سيبورت (Seaport District) وفينواي/سيمفوني (Fenway/Symphony) وويست روكسبري (West Roxbury)، فضلاً عن المدن المجاورة كامبريدج (Cambridge) وسومرفيل (Somerville) وميدفورد (Medford) وبرلينغتون (Burlington).[16][17][18] ولا تدّعي هذه المقالة تقديم حصر شامل لكل منشأة كورية في بوسطن. يعتمد كل صف أدناه على استعلامات واجهة برمجة التطبيقات العامة للتراخيص في مدينة بوسطن حيث تظهر المنشآت المدرجة مباشرة (جرى التحقق منها في 2026-12-23)، والمواقع الرسمية للمطاعم، والتقارير الصحفية المحلية المعتمدة، مرتبة أبجدياً دون تصنيفات أو آراء.[1][2][3][4][5][6][7][8][9]
+
+## المطاعم الكورية في بوسطن المدرجة في هذا الدليل (ترتيب أبجدي)
+
+تحمل الإدخالات السبعة والعشرون المدرجة أدناه تراخيص نشطة من مدينة بوسطن أو تصاريح أغذية جرى التحقق منها حتى تاريخ 2026-12-23؛ وقد وُسمت الإدخالات التي تعذر تأكيد افتتاحها أو تشغيلها الحالي من مصدر رسمي نشط بما يوضح ذلك.[1][2][3][4][5][6][7][8][9][10][11][12]
+
+| الاسم | العنوان | النمط / أسلوب الطهي | نوع الترخيص والسعة (2026-12-23) | ساعات العمل / الحالة (المصدر، التاريخ) | معلومات الأسعار (المصدر، التاريخ) |
+| --- | --- | --- | --- | --- | --- |
+| Banchan & Co | 1217 Commonwealth Ave, Allston | مطبخ أطباق جانبية كورية (بانتشان) وطلبات خارجية | LB-618589؛ مطعم عام (Common Victualler)؛ السعة 18 | الترخيص نشط؛ الموقع غير متاح، التشغيل غير مؤكد | غير مؤكد |
+| BB.Q Chicken (Allston) | 182 Harvard Ave, Allston | سلسلة دجاج مقلي كوري | LB-99639؛ CV7 مشروبات شعير ونبيذ ومشروبات روحية؛ السعة 77 | الترخيص نشط؛ الساعات غير مؤكدة (صفحة الطلب الرسمية محجوبة) | غير مؤكد |
+| BB.Q Chicken (Jamaica Plain) | 654 Centre St, Jamaica Plain | سلسلة دجاج مقلي كوري | LB-583839؛ CV7 مشروبات شعير ونبيذ مقيدة؛ السعة 20 | الترخيص نشط؛ الساعات غير مؤكدة | غير مؤكد |
+| BB.Q Chicken (Kenmore) | 636 Beacon St, Boston | سلسلة دجاج مقلي كوري | LB-99577؛ CV7 مشروبات شعير ونبيذ؛ السعة 60 | الترخيص نشط؛ الساعات غير مؤكدة | غير مؤكد |
+| Bibim Box | 1420 Tremont St, Mission Hill | وجبات سريعة غير رسمية من البيبيمباب وأطباق الأرز | LB-634473؛ مطعم عام (Common Victualler)؛ السعة 20 | الترخيص نشط (مجلس التراخيص 9:00 ص - 9:00 م)؛ تشغيل الواجهة غير مؤكد | غير مؤكد |
+| Bonchon Allston | 123 Brighton Ave (LB: 101-123), Allston | سلسلة دجاج مقلي كوري | LB-99616؛ CV7 مشروبات شعير ونبيذ؛ السعة 88 | الترخيص نشط؛ الساعات غير مؤكدة | غير مؤكد |
+| Coreanos | 172 Brighton Ave, Allston | مأكولات كورية ومكسيكية مدمجة | LB-593595؛ مطعم عام (Common Victualler)؛ السعة 14 | الإثنين، الأربعاء - الخميس 11:30 ص - 9:30 م؛ الجمعة - السبت 11:30 ص - 10:30 م؛ الأحد 12 - 9 م؛ الثلاثاء مغلق (الموقع الرسمي، 2026-12-23) | الفئة 2 من 4 (Time Out، 2026-03-25) |
+| Gangnam Spice | 225 Centre St, Jamaica Plain | دجاج مقلي كوري وطعام شارع | LB-628257؛ CV7 جميع الكحوليات مقيدة؛ السعة 32 | الإثنين - السبت 11:00 ص - 9:00 م؛ الأحد مغلق (الموقع الرسمي، 2026-12-23) | غير مؤكد في الصفحة الرئيسية |
+| Gopchang Story | 973 Commonwealth Ave, Boston | شواء متخصص للأمعاء على الطاولة | LB-99021؛ CV7 جميع الكحوليات؛ السعة 86 | الترخيص نشط (إغلاق مجلس التراخيص 2:00 ص)؛ الساعات غير مؤكدة | غير مؤكد |
+| Hanmaru | 168 Harvard Ave (LB: 164-176), Allston | يخنة غامجاتانغ (Gamjatang) وأطباق كورية | LB-99567؛ CV7 مشروبات شعير ونبيذ؛ السعة 42 | الترخيص نشط (إغلاق مجلس التراخيص 11:00 م)؛ الساعات غير مؤكدة | غير مؤكد |
+| [Jinjee](https://mimirwiki.com/ar/wiki/jinjee) | 161 Brighton Ave (LB: 161-165), Allston | وجبات شواء كوري على الطاولة يشويها الموظفون | LB-98955؛ CV7 جميع الكحوليات؛ السعة 291 (مشتركة) | متضاربة: 11:30 ص - 9:30 م أو 11:00 م (2026-12-23) | الغداء 30 - 70 دولاراً؛ العشاء 45 - 90 دولاراً (2026-05-14) |
+| Jongro BBQ Market | 116-120 Brighton Ave, Allston | سوق شواء مقترح | LB-98957؛ CV7 جميع الكحوليات؛ السعة 400 | الترخيص نشط؛ الافتتاح/التشغيل الفعلي غير مؤكد (BRT 2023-01-04) | غير مؤكد |
+| Kaju Tofu House | 58 Harvard Ave (LB: 56-58), Allston | يخنات توفو سوندوبو (Soondubu) وبيبيمباب | LB-100465؛ مطعم عام (Common Victualler)؛ السعة 40 | يومياً 11:00 ص - 9:00 م (الموقع الرسمي، 2026-12-23) | غير مؤكد في الصفحة الرئيسية |
+| Kimchipapi Kitchen | 81 Harvard Ave (LB: 75-87), Allston | طعام شارع كوري وبوكي (poke)، طلبات خارجية | LB-308265؛ مطعم عام (Common Victualler)؛ السعة 0 | الإثنين - الخميس 11:30 ص - 9:30 م؛ الجمعة - السبت 11:30 ص - 12:30 ص؛ الأحد 11:30 ص - 8:30 م (Time Out، 2026-03-25) | غير مؤكد |
+| Korean Garden | 122 Harvard Ave, Allston | شواء ذاتي على الطاولة وأطباق كورية | LB-99805؛ CV7 مشروبات شعير ونبيذ ومشروبات روحية؛ السعة 80 | الإثنين - الأربعاء والأحد 11:30 ص - 9:30 م؛ الخميس - السبت 11:30 ص - 1:00 ص (Time Out، 2026-03-25) | الفئة 2 من 4 (Time Out، 2026-03-25) |
+| Naksan BBQ | 1414 Commonwealth Ave, Boston | شواء فحم على الطاولة يشويه الموظفون | LB-99531 (يعمل باسم Jongro BBQ)؛ CV7 مشروبات شعير ونبيذ؛ السعة 87 | الإثنين - الجمعة 5:00 م - 12:00 ص؛ السبت - الأحد 12:00 م - 12:00 ص (الموقع الرسمي، 2026-12-23) | غير مؤكد في الصفحة الرسمية |
+| Nowon Seaport | 117 Seaport Blvd (LB: 113-129), Boston | مطعم كوري أمريكي / بوتشا (pocha) | LB-99415؛ CV7 جميع الكحوليات؛ السعة 79 | الأحد - الخميس 12:00 م - 12:00 ص؛ الجمعة - السبت 12:00 م - 2:00 ص (الموقع الرسمي، 2026-12-23) | غير مؤكد في صفحة المعلومات |
+| OliToki | 76 Brighton Ave, Allston | مأكولات كورية مدمجة للطلبات الخارجية وتناول الطعام بالداخل | LB-137742؛ مطعم عام (Common Victualler)؛ السعة 18 | الأحد - الخميس 11:00 ص - 10:30 م؛ الجمعة - السبت 11:00 ص - 1:30 ص (الموقع الرسمي، 2026-12-23) | غير مؤكد |
+| Omi Korean Grill | 267 Huntington Ave, Boston | شواء ذاتي مفتوح (AYCE) على الطاولة (بحد أقصى ساعتين) | LB-445626؛ CV7 مشروبات شعير ونبيذ؛ السعة 104 | يومياً 12:00 م - 11:00 م (الموقع الرسمي، 2026-12-23) | 39.99 دولاراً للشخص يومياً؛ نصف السعر للأعمار 4 - 8 سنوات (2026-12-23) |
+| Perillas | 380 Western Ave, Brighton | أطباق أرز البيبيمباب والشواء | LB-129496؛ مطعم عام (Common Victualler)؛ السعة 49 | الترخيص نشط (مجلس التراخيص 11:00 ص - 9:00 م)؛ الساعات غير مؤكدة | غير مؤكد |
+| [Sanbada](https://mimirwiki.com/ar/wiki/sanbada) | 165 Brighton Ave (LB: 161-165), Allston | وجبات سمك ولحوم مطهوة في فرن الطوب؛ ركن بانتشان مفتوح | LB-98955؛ CV7 جميع الكحوليات؛ السعة 291 (مشتركة) | يومياً 11:00 ص - 10:00 م (Boston.com، 2026-03-18) | الغداء 22 - 26 دولاراً؛ العشاء 26 - 30 دولاراً؛ الأطفال 12 دولاراً (2026-06-18) |
+| Seoul Jangteo | 151 Brighton Ave (LB: 151-155), Allston | مأكولات كورية صينية، حساء، يخنات، بونسيك (bunsik) | LB-99745؛ CV7 مشروبات شعير ونبيذ ومشروبات روحية؛ السعة 62 | الأحد - الخميس 11:30 ص - 9:30 م؛ الجمعة - السبت 11:30 ص - 10:00 م (الموقع الرسمي، 2026-12-23) | غير مؤكد في الصفحة الرئيسية |
+| Seoul Soulongtang | 1245 Commonwealth Ave, Allston | حساء عظام الثور سولونغتانغ (Seolleongtang) وأطباق تقليدية | LB-99704؛ CV7 مشروبات شعير ونبيذ ومشروبات روحية؛ السعة 48 | يومياً 11:30 ص - 9:30 م (Time Out، 2026-03-25) | الفئة 2 من 4 (Time Out، 2026-03-25) |
+| Seoul Tteokbokki (Seoul Topokki) | 166 Harvard Ave, Allston | تيوكبوكي وكيمباب وطعام شارع | LB-137887؛ مطعم عام (Common Victualler)؛ السعة 48 | الترخيص نشط (مجلس التراخيص 11:00 ص - 11:00 م)؛ الساعات الدقيقة غير مؤكدة في الصفحة الرئيسية | غير مؤكد في الصفحة الرئيسية |
+| Sharon Korean Kitchen | 1727 Centre St, West Roxbury | خدمة عبر المنضدة للنودلز والكاتسو والبيبيمباب | LB-127492؛ مطعم عام (Common Victualler)؛ السعة 40 | يومياً 11:00 ص - 8:00 م (Time Out، 2026-03-25) | غير مؤكد |
+| Somaek | 11 Temple Pl, Downtown Boston | مطعم كوري تقليدي متكامل الخدمة ومشروبات روحية | تصريح أغذية نشط من ISD (2023-12-06) | الغداء الثلاثاء - السبت 12 - 3 م؛ العشاء الإثنين - الخميس 5 - 10 م، الجمعة - السبت 5 - 10:30 م؛ الأحد مغلق (الموقع الرسمي، 2026-12-23) | غير مؤكد في صفحة الموقع |
+| Tofu Story | 85 Harvard Ave, Allston | يخنات التوفو الطري، بيبيمباب، فطائر | LB-581522؛ CV7 جميع الكحوليات مقيدة؛ السعة 60 | الترخيص نشط (إغلاق مجلس التراخيص 2:00 ص)؛ الساعات غير مؤكدة | غير مؤكد (أرز القدر الحجري sotbap بإضافة 3 دولارات، Eater 2025-02-20) |
+
+بالإضافة إلى ذلك، تدرج سجلات الرمز البريدي 02134 في مدينة بوسطن كلاً من `Yum! by Kaju` (`LB-629627`، في 54 Harvard Ave، السعة 14) والسجل متعدد الأسماء التجارية `Korean Village, Park's Kitchen, Kimbap Heaven` (`LB-621914`، في 122 Brighton Ave، السعة 0).[1] وتستند عمليات التحقق من ساعات العمل والأسعار وحالة الافتتاح في الجدول إلى المواقع الرسمية المتاحة للمطاعم والتقارير الصحفية المحلية التي جرى التحقق منها في 2026-12-23.[13][14][15][17][18][19][20][21][22][23][24][25][26][27]
+
+## مجموعة التشغيل المشتركة في أولستون وسياق بوسطن الكبرى
+
+داخل حي أولستون، يُدار كل من [Sanbada](https://mimirwiki.com/ar/wiki/sanbada) و[Jinjee](https://mimirwiki.com/ar/wiki/jinjee) ومشروع السهر المخطط له Bombbada (افتتاحه غير مؤكد حتى 2026-12-23) ومقهى البرانش [Cafe Weekend](https://mimirwiki.com/ar/wiki/cafe-weekend) بواسطة الفريق نفسه.[13] ويشترك كل من Sanbada وJinjee وBombbada في سجل مجلس تراخيص بوسطن `LB-98955` (`Sanbada Allston, LLC`) في العنوان `161-165 Brighton Ave`، بينما يعمل مقهى Cafe Weekend تحت اسم `Beetle's Lunch, Inc.` (`LB-100075`) في العنوان `120 Harvard Ave`.[1]
+
+وخارج حدود مدينة بوسطن، يوثق موقعا Eater Boston وTime Out Boston أيضاً مطاعم كورية معروفة في البلديات المجاورة: Buk Kyung (في 9a Union Square, Somerville) وKong Dog / Kong Pocha (في 236 Elm St, Somerville)، وKoreana (في 158 Prospect St, Cambridge)، وNew Jang Su (في 260 Cambridge St, Burlington)، وSURA Korean BBQ (في 27 Riverside Ave, Medford).[17][18]
+
+## قيود البيانات وملاحظات الحداثة
+
+لا يُعد هذا الدليل حصراً شاملاً لجميع المطاعم الكورية في بوسطن؛ إذ قد توجد مطاعم صغيرة إضافية أو مطابخ سحابية أو منشآت مرخصة حديثاً مسجلة تحت أسماء شركات غير دالة على نشاطها.[1] وتمثل ساعات العمل المرخصة المطبوعة في سجلات مجلس تراخيص بوسطن الحدود التنظيمية القصوى لا جداول التشغيل اليومية.[1] وتمتلك عدة إدخالات (`Banchan & Co` و`Bibim Box` و`Jongro BBQ Market` وفروع `BB.Q Chicken`) تراخيص نشطة جرى التحقق منها في 2026-12-23 دون توفر ساعات عمل رسمية مباشرة على مستوى الفرع أو حالة افتتاح مؤكدة.[4][5][8][9][15] ولإجراء مقارنات بين مطاعم الشواء على الطاولة، انظر [الشواء الكوري في بوسطن](https://mimirwiki.com/ar/wiki/korean-barbecue-in-boston).
+
+## الأسئلة الشائعة
+
+### أي حي في بوسطن يضم أكبر عدد من المطاعم الكورية المدرجة هنا؟
+
+يضم حي أولستون (Allston، الرمز البريدي 02134) أكبر تجمع من بين الإدخالات السبعة والعشرين المدرجة في هذا الدليل، ويتركز على طول شوارع Harvard Avenue وBrighton Avenue وCommonwealth Avenue، وذلك وفقاً لموقع Eater Boston وسجلات التراخيص في مدينة بوسطن التي جرى التحقق منها في 2026-12-23. [1][17]
+
+### ما هي المطاعم والمقاهي الكورية في أولستون التي يديرها الفريق نفسه؟
+
+يُدار كل من Sanbada وJinjee ومشروع السهر المخطط له Bombbada (تحت شركة Sanbada Allston, LLC، ترخيص LB-98955) ومقهى البرانش Cafe Weekend (في 120 Harvard Ave، ترخيص LB-100075) بواسطة الفريق نفسه، وفقاً لموقع Boston.com (بتاريخ 2026-03-18). [1][13]
+
+### هل مطاعم Nowon Seaport وGangnam Spice وSeoul Jangteo مفتوحة؟
+
+حتى تاريخ 2026-12-23، ينشر كل من Nowon Seaport (في 117 Seaport Blvd؛ الأحد - الخميس 12 م - 12 ص، الجمعة - السبت 12 م - 2 ص) وGangnam Spice (في 225 Centre St, Jamaica Plain؛ الإثنين - السبت 11 ص - 9 م) وSeoul Jangteo (في 151 Brighton Ave, Allston؛ الأحد - الخميس 11:30 ص - 9:30 م، الجمعة - السبت 11:30 ص - 10 م) عناوين وساعات عمل نشطة على مواقعها الرسمية. أما Jongro BBQ Market (في 116-120 Brighton Ave) فيحمل ترخيصاً نشطاً لكن افتتاحه لا يزال غير مؤكد. [15][19][21][22]
+
+### هل تشمل هذه القائمة المطاعم الكورية في كامبريدج أو سومرفيل؟
+
+يغطي الجدول الرئيسي 27 إدخالاً داخل حدود مدينة بوسطن موثقة في هذا الدليل. أما المدن المجاورة مثل كامبريدج (Koreana) وسومرفيل (Buk Kyung وKong Pocha) وميدفورد (SURA) وبرلينغتون (New Jang Su) فقد أُشير إليها بشكل منفصل لكونها خارج مجموعة بيانات التراخيص الخاصة بمدينة بوسطن. [17][18]
+
+## جمل قابلة للاقتباس
+
+- يسرد هذا الدليل 27 مطعماً كورياً وكورياً مدمجاً في مدينة بوسطن جرى التحقق منها في سجلات التراخيص حتى تاريخ 2026-12-23، ولا يدّعي تقديم حصر شامل. [1][2][3][4][5][6][7][8][9]
+- تُدار منشآت أولستون Sanbada وJinjee ومشروع Bombbada المخطط له وCafe Weekend بواسطة الفريق نفسه. [1][13]
+- يدرج مطعم Nowon Seaport (في 117 Seaport Blvd، ترخيص LB-99415) ساعات عمله من الأحد إلى الخميس 12 م - 12 ص ويومي الجمعة والسبت 12 م - 2 ص على موقعه الرسمي الذي جرى التحقق منه في 2026-12-23. [6][21]
+- يدرج مطعم Gangnam Spice (في 225 Centre St, Jamaica Plain، ترخيص LB-628257) ساعات عمله من الإثنين إلى السبت 11 ص - 9 م (مغلق أيام الأحد) على موقعه الرسمي الذي جرى التحقق منه في 2026-12-23. [7][22]
+- يدرج مطعم Seoul Jangteo (في 151 Brighton Ave, Allston، ترخيص LB-99745) ساعات عمله من الأحد إلى الخميس 11:30 ص - 9:30 م ويومي الجمعة والسبت 11:30 ص - 10 م على موقعه الرسمي الذي جرى التحقق منه في 2026-12-23. [3][19]
+- يحمل Jongro BBQ Market (في 116-120 Brighton Ave، ترخيص LB-98957، السعة 400) ترخيصاً نشطاً في بوسطن حتى تاريخ 2026-12-23، غير أن افتتاحه وتشغيله الفعليين لا يزالان غير مؤكدين. [4][15]
+
+## المصادر
+
+1. Licensing Board Licenses API: all 180 active ZIP 02134 (Allston) records. City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&limit=1000&filters=%7B%22zip%22%3A%2202134%22%7D (تم التحقق 2026-12-23; tier 1: government or public registry)
+2. Licensing Board Licenses API: query Korean (Coreanos, Korean Garden, Omi, Sharon). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Korean (تم التحقق 2026-12-23; tier 1: government or public registry)
+3. Licensing Board Licenses API: query Seoul (Seoul Jangteo, Seoul Tteokbokki, Seoul Soulongtang). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Seoul (تم التحقق 2026-12-23; tier 1: government or public registry)
+4. Licensing Board Licenses API: query Jongro (Jongro BBQ Market, Naksan/Jongro BBQ). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Jongro (تم التحقق 2026-12-23; tier 1: government or public registry)
+5. Licensing Board Licenses API: query BB.Q (Allston, Kenmore, Jamaica Plain). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=BB.Q (تم التحقق 2026-12-23; tier 1: government or public registry)
+6. Licensing Board Licenses API: query Nowon (Nowon Seaport, LB-99415). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Nowon (تم التحقق 2026-12-23; tier 1: government or public registry)
+7. Licensing Board Licenses API: query Gangnam (Gangnam Spice, LB-628257). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Gangnam (تم التحقق 2026-12-23; tier 1: government or public registry)
+8. Licensing Board Licenses API: query Bibim (Bibim Box, LB-634473). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Bibim (تم التحقق 2026-12-23; tier 1: government or public registry)
+9. Licensing Board Licenses API: query Banchan (Banchan & Co, LB-618589). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Banchan (تم التحقق 2026-12-23; tier 1: government or public registry)
+10. Licensing Board Licenses API: query GOPCHANG (LB-99021). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=GOPCHANG (تم التحقق 2026-12-23; tier 1: government or public registry)
+11. Licensing Board Licenses API: query Perillas (LB-129496). City of Boston Licensing Board (Analyze Boston). https://data.boston.gov/api/3/action/datastore_search?resource_id=04dc653b-1789-4374-9669-b07df7233344&q=Perillas (تم التحقق 2026-12-23; tier 1: government or public registry)
+12. Active Food Establishment Licenses API: Somaek Temple Records. City of Boston Inspectional Services Department (Analyze Boston). نُشر 2023-12-06. https://data.boston.gov/api/3/action/datastore_search?resource_id=f1e13724-284d-478c-b8bc-ef042aa5b70b&q=Somaek (تم التحقق 2026-12-23; tier 1: government or public registry)
+13. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. نُشر 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (تم التحقق 2026-12-23; tier 2: academic or news)
+14. At this Allston restaurant, Korean set meals are a delicious bargain. The Boston Globe. نُشر 2026-06-18. https://www.bostonglobe.com/2026/06/18/lifestyle/sanbada-allston-korean-banchan-restaurant/ (تم التحقق 2026-12-23; tier 2: academic or news)
+15. Jongro BBQ Market May Be Opening in the Former White Horse Tavern Space In Allston. Boston Restaurant Talk. نُشر 2023-01-04. https://bostonrestaurants.blogspot.com/2023/01/jongro-bbq-market-may-be-opening-in.html (تم التحقق 2026-12-23; tier 2: academic or news)
+16. Gangnam Spice Brings Seoul Flavor and K-Culture Energy to Centre Street. Jamaica Plain Gazette. نُشر 2025-11-26. https://jamaicaplaingazette.com/2025/11/26/gangnam-spice-brings-seoul-flavor-and-k-culture-energy-to-centre-street/ (تم التحقق 2026-12-23; tier 2: academic or news)
+17. Where to Eat Korean Food in Boston. Eater Boston. نُشر 2025-02-20. https://boston.eater.com/maps/best-korean-food-boston (تم التحقق 2026-12-23; tier 2: academic or news)
+18. 8 Best Korean BBQ Restaurants in Boston. Time Out Boston. نُشر 2026-03-25. https://www.timeout.com/boston/restaurants/best-korean-restaurants-in-boston (تم التحقق 2026-12-23; tier 2: academic or news)
+19. Home | Seoul Jangteo. Seoul Jangteo. https://www.seouljangteo.com/ (تم التحقق 2026-12-23; tier 3: official site)
+20. Home - Seoul Topokki. Seoul Topokki. https://seoultopokkiallston.com/ (تم التحقق 2026-12-23; tier 3: official site)
+21. Nowon | Seaport, Boston. Nowon. https://www.nowonusa.com/seaportinfo (تم التحقق 2026-12-23; tier 3: official site)
+22. Gangnam Spice - Jamaica Plain, Boston, MA. Gangnam Spice. https://gangnamspice.com/ (تم التحقق 2026-12-23; tier 3: official site)
+23. Kaju Korean Cuisine. Kaju Korean Cuisine. https://kajuallston.com/ (تم التحقق 2026-12-23; tier 3: official site)
+24. Coreanos Allston. Coreanos Allston. https://www.coreanosma.com/ (تم التحقق 2026-12-23; tier 3: official site)
+25. OliToki - Korean Fusion | Allston, MA. OliToki. https://www.olitoki.com/ (تم التحقق 2026-12-23; tier 3: official site)
+26. Somaek Location & Hours. Somaek. https://www.somaek.com/location/somaek/ (تم التحقق 2026-12-23; tier 3: official site)
+27. All You Can Eat Menu | Omi Korean Grill. Omi Korean Grill. https://omiboston.com/boston-huntington-omi-korean-grill-food-menu (تم التحقق 2026-12-23; tier 3: official site)
+
+## اقتبس هذه الصفحة
+
+Mimirwiki. "المطاعم الكورية في بوسطن." الإصدار 55a64a60, 2026-12-23. https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston
+---
+
+Canonical page: [https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston](https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston)
