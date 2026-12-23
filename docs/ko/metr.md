@@ -4,7 +4,7 @@ subtitle: "최첨단 AI 에이전트의 역량·오정렬·통제 가능성을 �
 canonical_url: https://mimirwiki.com/ko/wiki/metr
 language: ko
 page_class: entity
-revision_sha256: 8901d4014479d2f274591fc9cba85e751bb6f86bea82d64a5b1273d5db3470da
+revision_sha256: 3424e289a4da47e0d35daa3b3c8265aa53c617fa03e4dc3a5bbde3a49fa9e95e
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -40,7 +40,7 @@ METR(Model Evaluation and Threat Research, 모델 평가·위협 연구소)은 �
 ## 핵심 정보
 
 - **기관 성격:** 기부금 기반 비영리 연구 기관 (AI 기업 자금 미수령) [1]
-- **주요 경영진:** 베스 반스(설립자·CEO), 크리스 페인터(총괄), 얄마르 비크(수석과학자) (기준 2026-12-23) [1]
+- **주요 경영진:** 베스 반스(설립자·CEO), 크리스 페인터(사장), 얄마르 비크(수석과학자) (기준 2026-12-23) [1]
 - **대표 측정 지표:** 작업 완료 시간 지평 (Task-Completion Time Horizons, TH 1.0·1.1) (기준 2026-12-23) [3]
 - **공공 협력:** NIST AISI 컨소시엄, CA 사이버보안 TF, AI Security Institute, EU AI 사무국 [1]
 - **2026-12-22 발표:** 앤트로픽 상주 독립 평가 보고서 2건 (통제·감시 및 오정렬) (기준 2026-12-22) [4]
@@ -139,7 +139,7 @@ METR 보고서에 따르면 앤트로픽 연구진은 점수 추구 성향이 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "METR (모델 평가·위협 연구소)." 버전 8901d401, 2026-12-23. https://mimirwiki.com/ko/wiki/metr
+Mimirwiki. "METR (모델 평가·위협 연구소)." 버전 3424e289, 2026-12-23. https://mimirwiki.com/ko/wiki/metr
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/metr](https://mimirwiki.com/ko/wiki/metr)
