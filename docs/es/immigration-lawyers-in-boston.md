@@ -4,10 +4,10 @@ subtitle: "Directorio alfabético de honorarios de consulta publicados, idiomas,
 canonical_url: https://mimirwiki.com/es/wiki/immigration-lawyers-in-boston
 language: es
 page_class: anchor
-revision_sha256: 1d9a81a1c6e3abf7d00d2451b2f986888c304aa2bec814ce4354c840f9caf059
-date_modified: 2026-12-23
+revision_sha256: 412508687698b365c817dc5cfb4a3840539655ca848a9ba38766a5beb2d7c174
+date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 36
+source_count: 37
 alternates:
   md: https://mimirwiki.com/es/wiki/immigration-lawyers-in-boston.md
   txt: https://mimirwiki.com/es/wiki/immigration-lawyers-in-boston.txt
@@ -31,25 +31,25 @@ translations:
 
 # Abogados de inmigración en Boston
 
-> Entre los 19 despachos del área metropolitana de Boston incluidos en este directorio (verificados el 2026-12-23), cinco anuncian una consulta inicial gratuita (Anthony Drago, Jr., David Spitzer, Lizz Cannon, Nomos Law Group y Toland Law), cuatro publican tarifas en dólares de $145 a $350 (Lodestone Legal $145/30 min EE. UU., Maged & Rost $200, Natalia Kolyada $200/40 min, FitzGerald Law $350 acreditados en un plazo de 30 días) y dos indican consultas en coreano (Law Office of MJ Lee y Lodestone Legal). Los honorarios de abogado son independientes de las tarifas de presentación de USCIS (Formulario G-1055, edición 11/30/26).
+> Entre los 18 despachos del área metropolitana de Boston incluidos en este directorio (actualizado el 2026-12-24), cuatro anuncian una consulta inicial gratuita (Anthony Drago, Jr., David Spitzer, Nomos Law Group y Toland Law), seis publican tarifas en dólares de $125 a $350 (Samper Law $125-$250, Lodestone Legal $145/30 min EE. UU., Immigration Solutions LLC $200/hasta 1 h, Maged & Rost $200, Natalia Kolyada $200/40 min, FitzGerald Law $350 acreditados en un plazo de 30 días) y dos indican consultas en coreano (Law Office of MJ Lee y Lodestone Legal). Los honorarios de abogado son independientes de las tarifas de presentación de USCIS (Formulario G-1055, edición 11/30/26).
 
-Los abogados de inmigración en Boston y los municipios del área metropolitana de Boston representan a personas, familias y empleadores ante USCIS, el Tribunal de Inmigración de Boston y los consulados de EE. UU. en trámites como tarjetas verdes, peticiones familiares, visas de trabajo, asilo y naturalización. Este directorio enumera por orden alfabético 19 despachos del área metropolitana de Boston cuyos sitios web oficiales publican condiciones de honorarios de consulta o idiomas disponibles según verificación del 2026-12-23, junto con las consultas telefónicas gratuitas de la ciudad de Boston, ayuda legal sin fines de lucro, verificación de licencias de abogados de Massachusetts y las tarifas gubernamentales vigentes de USCIS.
+Los abogados de inmigración en Boston y los municipios del área metropolitana de Boston representan a personas, familias y empleadores ante el Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS), el Tribunal de Inmigración de Boston y los consulados de EE. UU. en trámites como tarjetas verdes, peticiones familiares, visas de trabajo, asilo y naturalización. Este directorio enumera por orden alfabético 18 despachos del área metropolitana de Boston cuyos sitios web oficiales publican condiciones de honorarios de consulta o idiomas disponibles según verificación del 2026-12-23 al 2026-12-24, junto con las consultas telefónicas gratuitas de la ciudad de Boston, ayuda legal sin fines de lucro, verificación de licencias de abogados de Massachusetts y las tarifas gubernamentales vigentes de USCIS.
 
 **También conocido como:** Abogados de inmigración de Boston, Abogados migratorios en Boston, Immigration lawyers in Boston
 
 ## Datos clave
 
-- **Despachos incluidos en este documento:** 19 despachos de Greater Boston incluidos en este documento (al 2026-12-23) [15]
-- **Rango de consulta publicado:** $0 (gratuita) a $350 entre los despachos con tarifas publicadas (al 2026-12-23) [27]
+- **Despachos incluidos en este documento:** 18 despachos de Greater Boston incluidos en este documento (al 2026-12-24) [15]
+- **Rango de consulta publicado:** $125 a $350 (6 de pago; 4 gratuitos por separado) (al 2026-12-24) [36]
 - **Clínica gratuita de Boston:** 1.er y 3.er miércoles, 12:00-3:00 p.m. (teléfono, solo orientación) (al 2026-12-18) [1]
 - **USCIS I-130 / I-485 / N-400 (papel):** $675 / $1,440 / $760 ($50 menos en línea) (al 2026-11-30) [3]
 - **Verificación de licencia:** Massachusetts Board of Bar Overseers (massbbo.org) (al 2026-12-23) [5]
 
 ## Datos básicos
 
-- **Región:** Boston, Brookline, Cambridge, Quincy, Watertown, Malden (MA) [1]
+- **Región:** Boston, Brookline, Cambridge, Quincy, Watertown, Woburn (MA) [1]
 - **Criterios de inclusión:** Despacho en Greater Boston + tarifa o idioma de consulta publicados (al 2026-12-23) [15]
-- **Fecha de verificación:** 2026-12-23 [3]
+- **Fecha de verificación:** 2026-12-24 [3]
 - **Política editorial:** Orden alfabético; sin clasificaciones ni recomendaciones [4]
 - **Línea municipal de consulta gratuita:** 617-635-2980 (Boston MOIA) (al 2026-12-18) [1]
 - **Edición del tarifario de USCIS:** Formulario G-1055 (11/30/26) (al 2026-11-30) [3]
@@ -57,11 +57,11 @@ Los abogados de inmigración en Boston y los municipios del área metropolitana 
 
 ## Criterios de inclusión
 
-Este directorio abarca despachos de derecho migratorio de Greater Boston (Boston, Brookline, Cambridge, Malden, Quincy y Watertown) cuyos sitios web oficiales se abrieron directamente el 2026-12-23 y publican condiciones de honorarios de consulta (gratuita, importe fijo o aviso de consulta de bajo costo o de pago) o idiomas de consulta.[15][27][36] La lista incluida en este documento sigue orden alfabético, sin clasificaciones ni recomendaciones.
+Este directorio abarca despachos de derecho migratorio de Greater Boston (Boston, Brookline, Cambridge, Quincy, Watertown y Woburn) cuyos sitios web oficiales se abrieron directamente (actualizado el 2026-12-24) y verificaron publicar condiciones de honorarios de consulta (gratuita, importe fijo o aviso de consulta de bajo costo o de pago) o idiomas de consulta.[15][26][35][36][37] La lista incluida en este documento sigue orden alfabético, sin clasificaciones ni recomendaciones.
 
 ## Despachos de inmigración de Greater Boston incluidos en este documento (orden alfabético)
 
-Los 19 despachos incluidos en este documento se ordenan alfabéticamente; el texto sobre honorarios refleja el sitio web de cada oficina según verificación del 2026-12-23.[8][10][11][13][15][16][18][19][21][23][24][25][26][27][29][31][33][35][36]
+Los 18 despachos incluidos en este documento se ordenan alfabéticamente; el texto sobre honorarios refleja el sitio web de cada oficina según verificación hasta el 2026-12-24.[8][10][11][13][15][16][18][19][21][23][24][25][26][28][30][32][34][35][36][37]
 
 | Despacho | Ubicación | Tarifa de consulta inicial (texto del sitio, 2026-12-23) | Idiomas | Áreas de práctica indicadas | Teléfono principal | Fuente |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -71,21 +71,20 @@ Los 19 despachos incluidos en este documento se ordenan alfabéticamente; el tex
 | Del Olmo Law PC | 251 Harvard St, Ste 4, Brookline, MA 02446 | No publicada en línea | Inglés, español | Familia, ajuste de estatus, K-1, H-1B, NIW, asilo, deportación, I-601A | (617) 391-0110 | [13][14] |
 | FitzGerald Law Company | 185 Devonshire St, Ste 601, Boston, MA 02110 | "$350 consultation fee" (acreditable a honorarios si se contrata en 30 días) | Inglés, español | Familia, matrimonio, visas de negocios, ciudadanía, asilo, deportación, exenciones | (617) 523-6320 | [15] |
 | Harrington Law Offices | 171 Milk St, Ste 24, Boston, MA 02109 | "low-cost consultation" (consulta de bajo costo; importe en dólares no publicado) | Inglés, español, portugués | Ciudadanía, visas de trabajo, green cards, familia, defensa contra deportación | (617) 482-3800 | [16][17] |
-| Immigration Solutions LLC | 585 Boylston St, 4th Fl, Boston, MA 02116 | Se indica consulta de pago (importe exacto no publicado en las páginas revisadas) | Menú del sitio: inglés, español, portugués, italiano, ruso, ucraniano | Familia, visas de trabajo, ciudadanía, tribunal, exenciones | (617) 536-0584 | [18] |
+| Immigration Solutions LLC | 585 Boylston St, 4th Fl, Boston, MA 02116 | "We typically charge a fee of $200" (hasta 1 hora; EB-5 por hora) | Menú del sitio: inglés, español, portugués, italiano, ruso, ucraniano | Familia, visas de trabajo, ciudadanía, tribunal, exenciones | (617) 536-0584 | [18][37] |
 | Law Office of David Spitzer LLC | 92 State St, 6th Fl, Boston, MA | "free consultation" (consulta gratuita) | Inglés, español | Inmigración (general) | (617) 936-3242 | [19][20] |
 | Law Office of MJ Lee | 2001 Beacon St, Ste 101, Boston, MA 02135 | No publicada en línea | Inglés, coreano | EB-1A, EB-2 NIW, O-1, E-2, L-1, inmigración familiar y empresarial | (313) 312-0077 | [21][22] |
 | Law Office of Natalia Kolyada | One Boston Place, 201 Washington St, Ste 2600, Boston, MA 02108 (también Salt Lake City, UT) | "$200" (40 minutos) | Inglés, ruso | Familia (I-130, K-1), visas de trabajo/EB, inversionistas (E/L), asilo, deportación | (617) 755-5678 | [23] |
 | Law Offices of Frederic C. Hite | 33 Broad St, Ste 1002, Boston, MA 02109 | No publicada en línea | Inglés, ruso, francés | Inmigración | (617) 697-0500 | [24] |
 | Law Offices of Giselle M. Rodriguez, PLLC | 101 Federal St, Ste 1900, Boston, MA 02110 | Consulta de pago (importe no publicado en línea) | Inglés, español | Familia, matrimonio, green cards, visas, naturalización, exenciones, I-912 | (617) 410-3760 | [25] |
-| Lizz Cannon, Attorney at Law | Cambridge, MA | "initial consultation is free" (la consulta inicial es gratuita) | No indicado en las páginas revisadas | Exenciones I-601/I-601A/I-212, visas de trabajo/artísticas, PIP, deportación | (617) 806-6450 | [26] |
-| Lodestone Legal, LLC | 1 Mifflin Pl, Ste 400, Cambridge, MA 02138 | "$145 USD (30 minutes)" video/teléfono EE. UU.; "$175 USD (50 minutes)" Canadá | Inglés, español, coreano (of-counsel), francés | Inmigración de EE. UU. y Canadá para profesionales, startups y estudiantes | (617) 294-9463 | [27][28] |
-| Maged & Rost, P.C. (MH Immigration) | 10 Mt Auburn St, Ste 6, Watertown, MA 02472 | "$200.00" (acreditable a los honorarios en algunos casos) | No indicado en las páginas revisadas | Green card, EB-5, familia, negocios, ciudadanía, visas de no inmigrante | (617) 720-5577 | [29][30] |
-| Moreno Law Immigration | 88 Broad St #501, Boston, MA 02110 | No publicada en línea | Inglés, español | Familia, ajuste de estatus, asilo, visas U, VAWA, defensa contra deportación | (857) 277-1067 | [31][32] |
-| Nomos Law Group | 100 Hancock St, 3rd Fl, Quincy, MA | "free consultation" / "complimentary consultation" (consulta gratuita / de cortesía) | Inglés, portugués, español, griego, francés | Asuntos de inmigración | (833) 617-8654 | [33][34] |
-| Samper Law | Greater Boston (Malden), MA | No publicada en línea | Inglés, español, portugués, hindi, nepalí, urdu, punyabí | Visas corporativas/de trabajo, PERM, EB-1A/NIW, EB-5/E-2, familia, litigios | (781) 321-3700 | [35] |
-| Toland Law, LLC | 2 Oliver St, Ste 701, Boston, MA 02109 | "first consultation is free" (la primera consulta es gratuita) | Inglés, español, portugués | Asilo, familia, ciudadanía, green card, exenciones, deportación, visas de trabajo | (781) 819-3647 | [36] |
+| Lodestone Legal, LLC | 1 Mifflin Pl, Ste 400, Cambridge, MA 02138 | "$145 USD (30 minutes)" video/teléfono EE. UU.; "$175 USD (50 minutes)" Canadá | Inglés, español, coreano (of-counsel) | Inmigración de EE. UU. y Canadá para profesionales, startups y estudiantes | (617) 294-9463 | [26][27] |
+| Maged & Rost, P.C. (MH Immigration) | 10 Mt Auburn St, Ste 6, Watertown, MA 02472 | "$200.00" (acreditable a los honorarios en algunos casos) | No indicado en las páginas revisadas | Green card, EB-5, familia, negocios, ciudadanía, visas de no inmigrante | (617) 720-5577 | [28][29] |
+| Moreno Law Immigration | 88 Broad St #501, Boston, MA 02110 | No publicada en línea | Inglés, español | Familia, ajuste de estatus, asilo, visas U, VAWA, defensa contra deportación | (857) 277-1067 | [30][31] |
+| Nomos Law Group | 100 Hancock St, 3rd Fl, Quincy, MA | "free consultation" / "complimentary consultation" (consulta gratuita / de cortesía) | Inglés, portugués, español, griego, francés | Asuntos de inmigración | (833) 617-8654 | [32][33] |
+| Samper Law | 300 Unicorn Park Dr, Ste 402, Woburn, MA 01801 | "Consultations cost $125 to $250" (las consultas cuestan de $125 a $250) | Inglés, español, portugués, hindi, nepalí, urdu, punyabí | Visas corporativas/de trabajo, PERM, EB-1A/NIW, EB-5/E-2, familia, litigios | (781) 321-3700 | [34][36] |
+| Toland Law, LLC | 2 Oliver St, Ste 701, Boston, MA 02109 | "first consultation is free" (la primera consulta es gratuita) | Inglés, español, portugués | Asilo, familia, ciudadanía, green card, exenciones, deportación, visas de trabajo | (781) 819-3647 | [35] |
 
-Ninguno de los 19 despachos revisados el 2026-12-23 publicó honorarios fijos (flat-rate) por trámites de tarjeta de residencia (como el Formulario I-130 o el Formulario I-485) en las páginas verificadas; los presupuestos de honorarios suelen entregarse tras una consulta individual.
+Ninguno de los 18 despachos revisados hasta el 2026-12-24 publicó honorarios fijos (flat-rate) por trámites de tarjeta de residencia (como el Formulario I-130 o el Formulario I-485) en las páginas verificadas; los presupuestos de honorarios suelen entregarse tras una consulta individual.
 
 ## Consultas gratuitas de la Ciudad de Boston y asistencia jurídica sin fines de lucro
 
@@ -119,19 +118,19 @@ USCIS indica que los solicitantes no necesitan un representante para presentar f
 
 ### ¿Qué abogados de inmigración de Boston incluidos aquí ofrecen una consulta gratuita?
 
-Según verificación del 2026-12-23, cinco despachos incluidos en este documento anuncian una consulta inicial gratuita en sus sitios web oficiales: Anthony Drago, Jr., P.C., Law Office of David Spitzer LLC, Lizz Cannon (Attorney at Law), Nomos Law Group y Toland Law, LLC. Por separado, MOIA de la Ciudad de Boston ofrece consultas telefónicas gratuitas el 1.er y 3.er miércoles de cada mes con abogados voluntarios (617-635-2980). [1][10][19][26][33][36]
+Según actualización del 2026-12-24, cuatro despachos incluidos en este documento anuncian una consulta inicial gratuita en sus sitios web oficiales: Anthony Drago, Jr., P.C., Law Office of David Spitzer LLC, Nomos Law Group y Toland Law, LLC. Por separado, MOIA de la Ciudad de Boston ofrece consultas telefónicas gratuitas el 1.er y 3.er miércoles de cada mes con abogados voluntarios (617-635-2980). [1][10][19][32][35]
 
 ### ¿Cuánto cuesta una consulta inicial con un abogado de inmigración en Boston?
 
-Entre los 19 despachos de Greater Boston incluidos en este documento (verificados el 2026-12-23), las tarifas de consulta inicial publicadas oscilan entre $0 (gratuita) y $350: Lodestone Legal cobra $145 USD (30 minutos, asuntos de EE. UU.; $175 por 50 min para Canadá), Maged & Rost cobra $200.00 (acreditable en algunos casos), Law Office of Natalia Kolyada cobra $200 (40 minutos) y FitzGerald Law Company cobra $350 (acreditable si se contrata en 30 días). [15][23][27][29]
+Entre los 18 despachos de Greater Boston incluidos en este documento (actualizado el 2026-12-24), seis publican montos de consulta inicial de pago en dólares entre $125 y $350 (excluyendo cuatro despachos gratuitos): Samper Law ("Consultations cost $125 to $250"), Lodestone Legal ($145 USD por 30 minutos para EE. UU.; $175 por 50 minutos para Canadá), Immigration Solutions LLC ("We typically charge a fee of $200", hasta 1 hora; EB-5 por hora), Maged & Rost ($200.00, acreditable en algunos casos), Law Office of Natalia Kolyada ($200 por 40 minutos) y FitzGerald Law Company ($350, acreditable si se contrata en 30 días). [15][23][26][28][36][37]
 
 ### ¿Cuál es el costo de un abogado para la green card en Boston?
 
-Ninguno de los 19 despachos de Greater Boston verificados el 2026-12-23 publicó una tarifa fija por trámites de tarjeta de residencia (Formulario I-130 o Formulario I-485) en las páginas revisadas; los honorarios legales se cotizan tras la revisión individual del caso. Las tarifas gubernamentales separadas de USCIS bajo el Formulario G-1055 (edición 11/30/26) son $675 en papel / $625 en línea para el Formulario I-130 y $1,440 en papel / $1,390 en línea para el Formulario I-485 (mayores de 14 años). [3][15][29]
+Ninguno de los 18 despachos de Greater Boston verificados hasta el 2026-12-24 publicó una tarifa fija por trámites de tarjeta de residencia (Formulario I-130 o Formulario I-485) en las páginas revisadas; los honorarios legales se cotizan tras la revisión individual del caso. Las tarifas gubernamentales separadas de USCIS bajo el Formulario G-1055 (edición 11/30/26) son $675 en papel / $625 en línea para el Formulario I-130 y $1,440 en papel / $1,390 en línea para el Formulario I-485 (mayores de 14 años). [3][15][28]
 
 ### ¿Qué despachos de inmigración de Boston listados aquí ofrecen consultas en coreano, español o portugués?
 
-Entre los 19 despachos verificados el 2026-12-23, el coreano figura en Law Office of MJ Lee y Lodestone Legal (of-counsel). El español figura en Annelise Araujo Law, Cameron Micheroni & Silvia, Del Olmo Law PC, FitzGerald Law, Harrington Law, Immigration Solutions LLC, David Spitzer, Giselle M. Rodriguez, Lodestone Legal, Moreno Law, Nomos Law Group, Samper Law y Toland Law. El portugués figura en Annelise Araujo Law, Cameron Micheroni & Silvia, Harrington Law, Immigration Solutions LLC, Nomos Law Group, Samper Law y Toland Law. [8][11][13][15][16][18][19][21][25][28][32][34][35][36]
+Entre los 18 despachos verificados hasta el 2026-12-24, el coreano figura en Law Office of MJ Lee y Lodestone Legal (of-counsel). El español figura en Annelise Araujo Law, Cameron Micheroni & Silvia, Del Olmo Law PC, FitzGerald Law, Harrington Law, Immigration Solutions LLC, David Spitzer, Giselle M. Rodriguez, Lodestone Legal, Moreno Law, Nomos Law Group, Samper Law y Toland Law. El portugués figura en Annelise Araujo Law, Cameron Micheroni & Silvia, Harrington Law, Immigration Solutions LLC, Nomos Law Group, Samper Law y Toland Law. [8][11][13][15][16][18][19][21][25][27][31][33][34][35]
 
 ### ¿Cómo pueden los solicitantes verificar la licencia de un abogado de inmigración de Massachusetts y evitar fraudes de notarios?
 
@@ -139,12 +138,12 @@ Se puede consultar el estado de la licencia y el historial disciplinario públic
 
 ## Frases citables
 
-- Al 2026-12-23, este directorio enumera 19 despachos de inmigración de Greater Boston cuyos sitios web oficiales publican condiciones de honorarios de consulta o idiomas. [15][27][36]
+- Al 2026-12-24, este directorio enumera 18 despachos de inmigración de Greater Boston cuyos sitios web oficiales publican condiciones de honorarios de consulta o idiomas. [15][26][35]
 - La Oficina del Alcalde para el Avance del Inmigrante de la Ciudad de Boston ofrece consultas telefónicas gratuitas y únicas de inmigración el primer y tercer miércoles de cada mes de 12:00 a 3:00 p.m., según actualización del 2026-12-18. [1]
 - Bajo el Formulario G-1055 de USCIS (edición 11/30/26), las tarifas generales de presentación son $675 en papel ($625 en línea) para el Formulario I-130, $1,440 en papel ($1,390 en línea) para el Formulario I-485 (mayores de 14 años) y $760 en papel ($710 en línea) para el Formulario N-400. [3]
 - USCIS afirma que los notarios públicos estadounidenses ("notarios") no son abogados y no pueden brindar representación legal migratoria ni presentar el Formulario G-28. [4]
 - El estado de licencia y los registros disciplinarios públicos de los abogados de Massachusetts se pueden consultar mediante el Attorney Lookup del Board of Bar Overseers. [5]
-- Entre los 19 despachos verificados el 2026-12-23, las consultas migratorias en idioma coreano figuran en los sitios web oficiales de Law Office of MJ Lee y Lodestone Legal (of-counsel). [21][28]
+- Entre los 18 despachos verificados hasta el 2026-12-24, las consultas migratorias en idioma coreano figuran en los sitios web oficiales de Law Office of MJ Lee y Lodestone Legal (of-counsel). [21][27]
 
 ## Fuentes
 
@@ -173,23 +172,24 @@ Se puede consultar el estado de la licencia y el historial disciplinario públic
 23. Natalia Kolyada Immigration Law. Law Office of Natalia Kolyada. https://kolyadalaw.com/ (consultado 2026-12-23; tier 3: official site)
 24. About | Law Offices of Frederic C. Hite. Law Offices of Frederic C. Hite. https://www.hitelaw.com/about (consultado 2026-12-23; tier 3: official site)
 25. Contact | Giselle M. Rodriguez Law. Law Offices of Giselle M. Rodriguez, PLLC. https://gmrodriguezlaw.com/contact/ (consultado 2026-12-23; tier 3: official site)
-26. Lizz Cannon Law. Lizz Cannon, Attorney at Law. https://www.lizzcannonlaw.com/ (consultado 2026-12-23; tier 3: official site)
-27. Schedule a Consultation | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/schedule-a-consultation (consultado 2026-12-23; tier 3: official site)
-28. Affiliated Attorneys | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/affiliated-attorneys (consultado 2026-12-23; tier 3: official site)
-29. Flat Fee Pricing | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/about/flat-fee-advantage/ (consultado 2026-12-23; tier 3: official site)
-30. Contact Us | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/contact-us/ (consultado 2026-12-23; tier 3: official site)
-31. Contact Us | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/contact-us/ (consultado 2026-12-23; tier 3: official site)
-32. Staff Profiles | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/staff/ (consultado 2026-12-23; tier 3: official site)
-33. Contact Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/contact/ (consultado 2026-12-23; tier 3: official site)
-34. About Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/about-us/ (consultado 2026-12-23; tier 3: official site)
-35. Samper Law. Samper Law. https://www.samperlaw.com/ (consultado 2026-12-23; tier 3: official site)
-36. Contact Us | Toland Law, LLC. Toland Law, LLC. https://www.paultolandlaw.com/contact-us/ (consultado 2026-12-23; tier 3: official site)
+26. Schedule a Consultation | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/schedule-a-consultation (consultado 2026-12-23; tier 3: official site)
+27. Affiliated Attorneys | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/affiliated-attorneys (consultado 2026-12-23; tier 3: official site)
+28. Flat Fee Pricing | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/about/flat-fee-advantage/ (consultado 2026-12-23; tier 3: official site)
+29. Contact Us | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/contact-us/ (consultado 2026-12-23; tier 3: official site)
+30. Contact Us | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/contact-us/ (consultado 2026-12-23; tier 3: official site)
+31. Staff Profiles | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/staff/ (consultado 2026-12-23; tier 3: official site)
+32. Contact Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/contact/ (consultado 2026-12-23; tier 3: official site)
+33. About Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/about-us/ (consultado 2026-12-23; tier 3: official site)
+34. Samper Law. Samper Law. https://www.samperlaw.com/ (consultado 2026-12-23; tier 3: official site)
+35. Contact Us | Toland Law, LLC. Toland Law, LLC. https://www.paultolandlaw.com/contact-us/ (consultado 2026-12-23; tier 3: official site)
+36. Frequently Asked Questions | Samper Law LLC. Samper Law. https://www.samperlaw.com/faq (consultado 2026-12-24; tier 3: official site)
+37. Immigration Consultation Boston | Immigration Solutions LLC. Immigration Solutions LLC. https://immsolutionsllc.com/consultation (consultado 2026-12-24; tier 3: official site)
 
 *Esta página ofrece información general. Para un asunto legal específico, consulte a un abogado acreditado.*
 
 ## Citar esta página
 
-Mimirwiki. "Abogados de inmigración en Boston." Versión 1d9a81a1, 2026-12-23. https://mimirwiki.com/es/wiki/immigration-lawyers-in-boston
+Mimirwiki. "Abogados de inmigración en Boston." Versión 41250868, 2026-12-24. https://mimirwiki.com/es/wiki/immigration-lawyers-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/immigration-lawyers-in-boston](https://mimirwiki.com/es/wiki/immigration-lawyers-in-boston)

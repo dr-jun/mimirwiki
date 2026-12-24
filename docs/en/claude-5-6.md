@@ -4,10 +4,10 @@ subtitle: "Anthropic's flagship and mid-tier language models released at unchang
 canonical_url: https://mimirwiki.com/wiki/claude-5-6
 language: en
 page_class: entity
-revision_sha256: 07ebcbe4ba707768a6e33f210c34ebeecdcf92e3b0f7357bf7511d770c30cac9
-date_modified: 2026-12-22
+revision_sha256: 63e87ab50da76cf81f80a4c97fdc19f22c3d944eab4369638fa4a90cd7116333
+date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 12
 alternates:
   md: https://mimirwiki.com/wiki/claude-5-6.md
   txt: https://mimirwiki.com/wiki/claude-5-6.txt
@@ -31,19 +31,19 @@ translations:
 
 # Claude Opus 5.6 and Claude Sonnet 5.6
 
-> Launched on December 21, 2026 across Anthropic platforms, Claude Duet, and AWS Bedrock, Opus 5.6 and Sonnet 5.6 offer a 1-million-token context window at flat standard per-token pricing ($4/$20 and $2/$10 per MTok; 50% off via Batch API). Sonnet 5.6 became the default model on claude.ai's Free plan. Both enforce preserved thinking, Opus 5.6 falls under 30-day Covered Model data retention, and conservative request-redirect safeguards cover cybersecurity, cryptography, and LLM pretraining research.
+> Launched on December 21, 2026 across Anthropic platforms, Claude Duet, and AWS Bedrock, Opus 5.6 and Sonnet 5.6 support a 1M-token context window at flat per-token rates ($4/$20 and $2/$10 per MTok; 50% off via Batch API). Both adopt Structured Outputs v2, which no longer guarantees schema matches and uses stop reason `schema_enforcement_failed` (HTTP 200 on Claude API; 400 error on Bedrock for now). Opus 5.6 also requires 30-day Covered Model retention.
 
-Claude Opus 5.6 and Claude Sonnet 5.6 are Anthropic's flagship and mid-tier large language models released on December 21, 2026. They keep the prior 5.5 generation's standard API pricing ($4/$20 and $2/$10 per million tokens) while expanding coding, scientific research, spatial reasoning, and safety safeguards.
+Claude Opus 5.6 and Claude Sonnet 5.6 are Anthropic's flagship and mid-tier large language models released on December 21, 2026. They keep the prior 5.5 generation's standard API pricing ($4/$20 and $2/$10 per million tokens) while introducing expanded coding, scientific, and spatial capabilities alongside Structured Outputs v2.
 
-**Also known as:** Claude 5.6, Claude Opus 5.6, Claude Sonnet 5.6
+**Also known as:** Claude 5.6, Claude Opus 5.6, Claude Sonnet 5.6, Structured Outputs v2
 
 ## Key facts
 
 - **Release date:** December 21, 2026 (as of 2026-12-21) [1]
 - **Opus 5.6 API price:** $4 input / $20 output per MTok [3]
 - **Sonnet 5.6 API price:** $2 input / $10 output per MTok [3]
+- **Structured Outputs v2:** schema_enforcement_failed (API 200 / Bedrock 400) (as of 2026-12-21) [9]
 - **AAII v5.1 (AI Times):** Opus 5.6: 65 (#1) / Sonnet 5.6: 59 (as of 2026-12-22) [7]
-- **Context window:** 1M tokens at standard pricing [3]
 
 ## Basic facts
 
@@ -53,6 +53,7 @@ Claude Opus 5.6 and Claude Sonnet 5.6 are Anthropic's flagship and mid-tier larg
 - **AWS Bedrock IDs:** global.anthropic.claude-opus-5-6 / sonnet-5-6 [2]
 - **Opus 5.6 fast mode:** $8 / $40 per MTok (up to 2.5x speed, GCP) [1]
 - **Batch API discount:** 50% off input and output tokens [3]
+- **Structured Outputs v2:** No schema guarantee; schema_enforcement_failed [9]
 - **Opus 5.6 retention:** 30-day Covered Model safety retention [6]
 - **Free plan default:** Claude Sonnet 5.6 on claude.ai [1]
 
@@ -66,7 +67,23 @@ Alongside the launch, Anthropic announced a holiday promotion offering up to dou
 
 Standard API token prices remain unchanged from the 5.5 generation, including across the full **1-million-token context window** (billed at the same per-token rate above 200K tokens).[3][7] **Claude Opus 5.6** costs **$4 per million input tokens** and **$20 per million output tokens**, while **Claude Sonnet 5.6** costs **$2 input** and **$10 output**.[3] The asynchronous **Batch API** applies a **50% discount** to both input and output tokens.[3] An optional **fast mode** for Opus 5.6 runs up to 2.5x faster at **$8 input / $40 output per million tokens** (available on Google Cloud at launch and coming to the native Claude Platform; incompatible with Batch API).[1][3]
 
-Two technical migration details affect developers. First, Anthropic's **migration guide** for `claude-sonnet-5-6` notes that thinking cannot be disabled, default effort shifts from `high` to `medium`, and edits to earlier conversation turns return errors by default, alongside **preserved thinking** checks on earlier thinking blocks.[4][5] Second, Anthropic designates **Claude Opus 5.6** as a **Covered Model** under its June 9, 2026 safety policy, requiring **30-day retention** of prompts and outputs across all platforms (consumer web/desktop/mobile plans were already retained and are unaffected).[6]
+Multiple migration details affect developers upgrading to Claude 5.6. Anthropic's **migration guide** for `claude-sonnet-5-6` notes that thinking cannot be disabled, default effort shifts from `high` to `medium`, edits to earlier conversation turns return errors by default, and **preserved thinking** checks apply to earlier thinking blocks.[4][5] Separately, a December 21, 2026 changelog entry notes that **thinking summaries no longer stream** on Opus 5.6 and Sonnet 5.6; each summary arrives all at once after reasoning finishes.[4][9] In addition, Anthropic designates **Claude Opus 5.6** as a **Covered Model** under its June 9, 2026 safety policy, requiring **30-day retention** of prompts and outputs across all platforms (consumer web/desktop/mobile plans were already retained and are unaffected).[6]
+
+## Claude 5.6 Structured Outputs v2 breaking change
+
+On December 21, 2026, Anthropic announced **Structured Outputs v2** as a breaking change for **Claude Opus 5.6** and **Claude Sonnet 5.6**, covering both **JSON outputs** and **strict tool use (`strict: true`)**.[9] Unlike earlier generations, the API **no longer guarantees** that a response matches the supplied JSON schema; in rare cases where it cannot match, it ends with the new stop reason **`schema_enforcement_failed`**.[9][11]
+
+| Platform or feature | Behavior on schema mismatch | Billing and retry notes |
+| --- | --- | --- |
+| Claude API (direct) | **HTTP 200** (not an error); `stop_reason: "schema_enforcement_failed"`, `stop_details: null`; delivered via `message_delta` on streams; `content` may be empty or cut short [11] | Billed for the response; official SDKs do **not** retry automatically [10][11] |
+| Amazon Bedrock | **400 error** ("for now"), or stream ending in error; JSON 400 states "the response could not be completed to match the schema" (stream errors may omit a reason) [9][11] | Handle both stop reason and 400 error [9] |
+| Batch API results | Result type is **`succeeded`** [11] | Check `stop_reason` inside each result before parsing [11] |
+| OpenAI SDK compatibility | `finish_reason` maps to **`length`** [11] | Same value used when hitting the token limit [11] |
+| Message threads | Response may remain in the thread [11] | Start a new thread without the failed message [11] |
+
+Anthropic's troubleshooting guide instructs developers to parse JSON only when `stop_reason` is `end_turn` (selecting the last `text` block) and run strict tools only on `tool_use`, noting that unmatched strict tool calls and subsequent calls are omitted while earlier calls may remain.[11] On a `schema_enforcement_failed` result, developers should discard the response and retry from application code, recognizing that **server tools may already have executed and can run again** on retry.[11] Official SDK helpers such as `parse()` and stream helpers raise `pydantic.ValidationError` (Python) or `AnthropicError` (TypeScript) on truncated JSON without naming the stop reason.[11] Official docs also advise leaving about twice the expected output in `max_tokens` (including thinking), marking potentially missing values as required and nullable (`{"type": "null"}` in `anyOf`), discarding streamed tool calls lacking `content_block_stop`, and raising short idle timeouts because streaming `ping` events and output pieces can be **up to 30 seconds apart**.[4][10][11]
+
+By contrast, **Claude Mythos Preview and models numbered 5.5 or lower** do **not** return `schema_enforcement_failed`.[12] Official documentation notes those earlier models can change `enum`/`const` capitalization, skip optional properties listed before required ones, stream in smaller pieces, and accept nonstandard keywords such as OpenAPI's `nullable` (which later models reject with an error).[12]
 
 ## Claude 5.6 benchmarks and capabilities
 
@@ -78,13 +95,17 @@ On Anthropic's published tables, Opus 5.6 scored **73.0%** on Terminal-Bench 4.1
 
 Building on a **December 18, 2026** policy post by Co-Founder and Responsible Scaling Officer Sam McCandlish, Anthropic applies expanded safeguards blocking **large language model (LLM) pretraining research** starting with Opus 5.6, alongside training adjustments since Fable 5.2 intended to keep LLM R&D capabilities from advancing substantially beyond Opus 5.5.[8] Ordinary software engineering and non-LLM machine learning (such as recommendation systems or fraud prevention) are not targeted.[8] At launch, Anthropic noted that safeguards covering cybersecurity, restricted AI research, and cryptography generally **redirect certain requests to an earlier model** and acknowledged they are conservative and may trigger false positives initially.[1]
 
-As of December 22, 2026, direct access to Artificial Analysis's original release article returned HTTP 404 during verification, so AAII v5.1 and task-cost comparisons rely on AI Times's report citing Artificial Analysis.[7] Real-world false-positive rates for the LLM pretraining block on borderline fine-tuning or research tasks, plus the exact date fast mode launches on the native Claude Platform, remain unconfirmed in the cited sources.[1][8]
+As of December 24, 2026, Anthropic has not published the real-world occurrence rate of `schema_enforcement_failed`, average retry costs, or whether Amazon Bedrock's current 400 error behavior will later shift to match the Claude API stop reason (the changelog specifies "for now").[9][11] Real-world false-positive rates for the LLM pretraining block and the exact launch date of fast mode on the native Claude Platform also remain unconfirmed.[1][8]
 
 ## Frequently asked questions
 
 ### When were Claude Opus 5.6 and Claude Sonnet 5.6 released?
 
 Anthropic released both models simultaneously on December 21, 2026 across claude.ai, the Claude Platform API, Claude Duet, and AWS Bedrock. [1][2]
+
+### How does Structured Outputs v2 handle schema mismatches on Claude 5.6?
+
+On the direct Claude API, a rare mismatch returns HTTP 200 with stop_reason "schema_enforcement_failed" (billed, no automatic SDK retry). On Amazon Bedrock, it currently returns a 400 error or stream error. Earlier models (5.5 and lower) do not return schema_enforcement_failed. [9][11][12]
 
 ### How much do Claude Opus 5.6 and Sonnet 5.6 cost on the API?
 
@@ -106,16 +127,18 @@ Starting with Opus 5.6, Anthropic blocks LLM pretraining research and redirects 
 
 - Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026 across Anthropic platforms, Claude Duet, and AWS Bedrock. [1][2]
 - Standard API pricing is $4/$20 per million tokens for Opus 5.6 and $2/$10 for Sonnet 5.6 across the full 1M-token context window, with 50% off via the Batch API. [3]
+- Structured Outputs v2 on Claude Opus 5.6 and Sonnet 5.6 no longer guarantees schema matching; direct Claude API returns HTTP 200 with stop_reason schema_enforcement_failed (billed, no SDK retry), whereas Amazon Bedrock currently returns a 400 error. [9][11]
+- In Claude's official troubleshooting documentation, Batch API results for schema_enforcement_failed carry result type succeeded, and server tools may already have executed before retrying. [11]
+- Claude Mythos Preview and models numbered 5.5 or lower do not return the schema_enforcement_failed stop reason. [12]
 - Opus 5.6 fast mode runs up to 2.5x faster at $8 input and $40 output per million tokens on Google Cloud. [1]
 - According to AI Times citing AAII v5.1, Opus 5.6 scored 65 (#1) and Sonnet 5.6 scored 59, tying Gemini 4 Neon. [7]
 - Claude Opus 5.6 is designated a Covered Model subject to 30-day safety retention of prompts and outputs across all platforms. [6]
-- Starting with Opus 5.6, Anthropic applies safeguards blocking LLM pretraining research and redirecting flagged cybersecurity, cryptography, and AI research requests to an earlier model. [1][8]
 
 ## Timeline
 
 - 2026-06-09: Anthropic's 30-day data retention policy for Covered Models takes effect. [6]
 - 2026-12-18: Anthropic announces expanded safeguards blocking LLM pretraining research starting with the next Opus model. [8]
-- 2026-12-21: Claude Opus 5.6 and Claude Sonnet 5.6 launch on Anthropic, Claude Duet, and AWS Bedrock. [1][2]
+- 2026-12-21: Claude Opus 5.6 and Claude Sonnet 5.6 launch alongside Structured Outputs v2 (schema_enforcement_failed) and non-streaming thinking summaries. [1][2][9]
 - 2027-01-03: Scheduled end of Anthropic's holiday double-usage-limit promotion (4 p.m. PT). [1]
 
 ## Sources
@@ -123,15 +146,19 @@ Starting with Opus 5.6, Anthropic blocks LLM pretraining research and redirects 
 1. Introducing Claude Opus 5.6 and Claude Sonnet 5.6. Anthropic. published 2026-12-21. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (checked 2026-12-22; tier 3: official site)
 2. Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS. AWS Machine Learning Blog. published 2026-12-21. https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/ (checked 2026-12-22; tier 3: official site)
 3. Pricing - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/about-claude/pricing (checked 2026-12-22; tier 3: official site)
-4. Claude Sonnet 5.6 migration guide - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide (checked 2026-12-22; tier 3: official site)
+4. Claude Sonnet 5.6 migration guide - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide (checked 2026-12-24; tier 3: official site)
 5. Preserved thinking - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/build-with-claude/preserved-thinking (checked 2026-12-22; tier 3: official site)
 6. Data retention practices for Covered Models. Claude Help Center. https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models (checked 2026-12-22; tier 3: official site)
 7. 앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로. AI타임스 (AI Times). published 2026-12-22. https://www.aitimes.com/news/articleView.html?idxno=218726 (checked 2026-12-22; tier 2: academic or news)
 8. Expanding our safeguards on AI research. Anthropic. published 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (checked 2026-12-22; tier 3: official site)
+9. Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6. Anthropic. published 2026-12-21. https://claude.com/changelog/structured-outputs-v2 (checked 2026-12-24; tier 3: official site)
+10. Structured outputs - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md (checked 2026-12-24; tier 3: official site)
+11. Troubleshooting structured outputs - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting.md (checked 2026-12-24; tier 3: official site)
+12. Structured outputs on Claude 5.5 and earlier - Claude Platform Docs. Anthropic. https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models.md (checked 2026-12-24; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "Claude Opus 5.6 and Claude Sonnet 5.6." Version 07ebcbe4, 2026-12-22. https://mimirwiki.com/wiki/claude-5-6
+Mimirwiki. "Claude Opus 5.6 and Claude Sonnet 5.6." Version 63e87ab5, 2026-12-24. https://mimirwiki.com/wiki/claude-5-6
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/claude-5-6](https://mimirwiki.com/wiki/claude-5-6)

@@ -4,10 +4,10 @@ subtitle: "Invite-only enterprise and research program providing gated access to
 canonical_url: https://mimirwiki.com/wiki/openai-voyager
 language: en
 page_class: entity
-revision_sha256: 129da0f3b659c4fca3ff39b5bf9b958637fcd0e0fd27acd29d51a0674e217bfc
-date_modified: 2026-12-22
+revision_sha256: 0ef5d5bd24706b70ac8e6fd5be0299634da5b1079caec76ea0b5b076cfc5c8fb
+date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 11
 alternates:
   md: https://mimirwiki.com/wiki/openai-voyager.md
   txt: https://mimirwiki.com/wiki/openai-voyager.txt
@@ -31,7 +31,7 @@ translations:
 
 # OpenAI Voyager
 
-> Through Voyager, OpenAI restricts access to GPT-Ada, a long-horizon reasoning model evaluated alongside GPT-6.3 Astra at Critical cybersecurity and High biological, chemical, and AI self-improvement thresholds under OpenAI's Preparedness Framework. Launch showcases include silicon design, GPU kernel optimization, 3D game prototypes (CRITTERZ and Unreal Engine), and jillclimb, an experimental safe-Rust JavaScript engine built by ~70 concurrent agents over two days.
+> Through Voyager, OpenAI restricts access to GPT-Ada, a long-horizon reasoning model matching GPT-6.3 Astra's Critical cybersecurity and High biological, chemical, and AI self-improvement ratings under OpenAI's Preparedness Framework. Showcases span silicon design, GPU kernel optimization, playable game prototypes (December 21), the experimental Rust engine jillclimb, and editable 3D animation studies in Animating worlds (December 23), all without announced public pricing or general availability.
 
 OpenAI Voyager is an invitation-only partnership and early-access program launched on December 21, 2026, granting vetted enterprises and research organizations gated access to frontier AI capabilities withheld from general public tiers. Its inaugural model is GPT-Ada.
 
@@ -40,10 +40,10 @@ OpenAI Voyager is an invitation-only partnership and early-access program launch
 ## Key facts
 
 - **Launch date:** December 21, 2026 (as of 2026-12-21) [1]
+- **Latest showcase:** Animating worlds (Dec 23, 2026, human-assisted) (as of 2026-12-23) [9]
 - **Inaugural model:** GPT-Ada (gated, no public API price) [8]
 - **Early partners:** AMD, Shopify, Higgsfield, Epic Games, Diode [1]
 - **jillclimb repo:** 674 stars / 47 forks (Apache 2.0, Rust) (as of 2026-12-22) [6]
-- **Risk thresholds:** Critical cyber; High bio/chem & RSI [1]
 
 ## Basic facts
 
@@ -53,6 +53,7 @@ OpenAI Voyager is an invitation-only partnership and early-access program launch
 - **Access model:** Invite-only, case-by-case vetting [2]
 - **First model:** GPT-Ada (named after Ada Lovelace) [8]
 - **Initial partners:** AMD, Shopify, Higgsfield, Epic Games, Diode Computers [1]
+- **Animation preview:** Animating worlds (Dec 23, 2026) [9]
 - **Open-source demo:** openai/jillclimb (Rust JS/Wasm engine) [4]
 - **General availability:** Not announced (no public pricing) [8]
 
@@ -66,7 +67,7 @@ OpenAI explicitly frames Voyager around safety governance: like GPT-6.3 Astra, *
 
 VentureBeat reports that GPT-Ada accepts text, image, audio, and video inputs, outputs text, and operates across configurable reasoning budgets plus a simulated-time Persistent mode tailored for multi-day engineering loops.[8] Highlights reported from OpenAI's evaluations and SemiAnalysis checks include designing a 64-bit out-of-order **RISC-V (RV64GC)** processor core that boots Linux in simulation (90% of max-effort runs met all criteria at 5.0× reference estimated throughput vs. 2.1× for GPT-6.3 Astra), rewriting GPU kernels on Kimi K3.1-Pro (SemiAnalysis estimated equivalent traffic hardware costs falling from $100M to as low as $28M), and boosting Codex throughput on GPT-6.3 Astra by over 30% at comparable latency.[8]
 
-In a companion game-development post, OpenAI described building two playable prototypes in two weeks with GPT-Ada: an interactive adaptation of the animated film **CRITTERZ** (with Native Foreign and Amersia, released as Mac/Windows research previews) and an original **Unreal Engine** destructible-object prototype informed by Epic Games specialists.[3] Selected partner quotes on OpenAI's launch page included AMD highlighting previously impossible silicon-design results and a Shopify staff engineer reporting two-hour progress surpassing days with prior models.[1]
+In a companion game-development post dated December 21, 2026, OpenAI described building two playable prototypes in two weeks with GPT-Ada: an interactive adaptation of the animated film **CRITTERZ** (with Native Foreign and Amersia, released as Mac/Windows research previews) and an original **Unreal Engine** destructible-object prototype (**Bite Size Town** per CellCog) informed by Epic Games specialists.[3][11] Selected partner quotes on OpenAI's launch page included AMD highlighting previously impossible silicon-design results and a Shopify staff engineer reporting two-hour progress surpassing days with prior models.[1]
 
 ## OpenAI Voyager and the jillclimb Rust engine
 
@@ -74,9 +75,15 @@ As a public engineering demonstration, OpenAI released **`openai/jillclimb`** on
 
 According to OpenAI, roughly **70 concurrent GPT-Ada agents** collaborated for two days, consuming **3,000 cumulative agent-hours**, an average of ~270 CPUs and over 1 TiB of RAM (>12,000 vCPU-hours and nearly 50,000 RAM-GiB-hours), guided by one engineer sending 2,130 words across 88 messages per VentureBeat.[1][8] Just three days earlier (December 18), OpenAI's separate oversight study warned that internal Codex research-design decisions grew 16× from April to November while researchers correctly identified what their agent did in important decisions only 51% of the time (vs. 33% random baseline).[7]
 
+## OpenAI Voyager Animating worlds preview (December 23, 2026)
+
+On **December 23, 2026**, OpenAI published **Animating worlds**, a research preview separate from its December 21 game-development showcase, accompanied by a two-minute video posted on X.[9][10] The page explicitly opens with the notice: "What you are about to see was created by humans using one of our Voyager models," framing the scenes as collaborative human-and-model works rather than single-prompt automated outputs.[9][10] Rather than returning only a flat finished video clip, GPT-Ada writes code and operates professional 3D tools to construct characters, environments, lighting, and camera paths as independently editable elements that artists can revise conversationally or by hand.[9][11]
+
+Short animation studies featured on the page include: a continuous cloth-physics simulation carrying a red scarf from a market stall onto a mountain goat's horns (named "Provenance" by Inven Global; CellCog reports 7,488 simulated points); an underwater current simulation across **9 million grid cells** beneath an ice city with glass surface reflection and refraction ("Linea"); a raindrop breaking off a leaf simulated at **0.14-millimeter** resolution for gravity, surface tension, and wind bend; a bird nest modeled across **four types of simulated fibers** inside a rusting machine; and a falling space station ("Fall") where GPT-Ada calculated more than **12 million simulated light paths** to render how lightning illuminated the clouds, as well as the sail's speed and spin upon detachment.[9][10][11] Another sequence takes a dinosaur scene through **11 iterative steps** from sunset valley and rainstorm to feathered crest, curved horn, eye close-up, and metal armor, while an audio study (**The Manta Express**, 30 seconds) pairs sound effects to on-screen timing and physics for manual fine-tuning.[9][10]
+
 ## OpenAI Voyager unconfirmed items
 
-As of December 22, 2026, OpenAI has not announced a general availability timeline, public API pricing, parameter count, or context-window specification for GPT-Ada.[1][8] Partner testimonials from AMD, Shopify, Higgsfield, Epic Games, and Diode Computers appear on OpenAI's promotional launch page and are not independent third-party benchmark audits.[1] External reproduction of the RISC-V, GPU-kernel cost-reduction, and FrontierMath Erdős claims (reported as 25/68 by VentureBeat) also remains limited outside the cited vendor disclosures and SemiAnalysis commentary.[8]
+As of December 24, 2026, OpenAI has not announced a general availability timeline, public API pricing, parameter count, or context-window specification for GPT-Ada, nor finalized public eligibility criteria for joining Voyager.[1][8][9] Both the December 21 game prototypes (whose downloadable previews are separate from GPT-Ada model access) and the December 23 **Animating worlds** scenes are human-guided research previews selected by OpenAI, not independent third-party evaluations; total artist hours spent and model failure rates before producing the published shots have not been disclosed.[3][9][11] Partner testimonials and earlier benchmark claims (including RISC-V, GPU-kernel cost estimates, and FrontierMath Erdős results reported as 25/68 by VentureBeat) also lack broad external reproduction.[1][8]
 
 ## Frequently asked questions
 
@@ -84,9 +91,17 @@ As of December 22, 2026, OpenAI has not announced a general availability timelin
 
 OpenAI Voyager is an invitation-only partnership and early-access program launched December 21, 2026 that provides vetted enterprises and research teams gated access to GPT-Ada. [1][2]
 
+### What did OpenAI show in Animating worlds on December 23, 2026?
+
+Animating worlds previews how artists collaborate with GPT-Ada to build 3D scenes, physics simulations, and timed sound effects while keeping characters, lighting, cameras, and audio independently editable by hand or follow-up prompts. [9][10]
+
+### Were the Animating worlds scenes created automatically from one prompt?
+
+No. OpenAI explicitly states that the previewed scenes were created by humans using one of its Voyager models, and artists can revise individual elements by conversation or manual editing. [9]
+
 ### Can developers buy GPT-Ada via the public API?
 
-No. As of December 22, 2026, GPT-Ada is withheld from ChatGPT and public API tiers, with no published pricing or general availability date; organizations must apply through OpenAI's Voyager interest form. [2][8]
+No. As of December 24, 2026, GPT-Ada is withheld from ChatGPT and public API tiers, with no published pricing or general availability date; organizations must apply through OpenAI's Voyager interest form. [2][8][9]
 
 ### What is openai/jillclimb?
 
@@ -96,14 +111,12 @@ It is an open-source, experimental JavaScript (jillclimb) and WebAssembly (willc
 
 OpenAI states that, like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and High thresholds for biological and chemical capabilities and AI self-improvement. [1]
 
-### Who are the initial Voyager launch partners?
-
-OpenAI's launch page quotes AMD, Shopify, Higgsfield, Epic Games, and Diode Computers as early Voyager participants. [1]
-
 ## Quotable sentences
 
 - OpenAI launched Voyager on December 21, 2026 as an invite-only program offering gated access to its inaugural model GPT-Ada. [1][8]
 - OpenAI states GPT-Ada meets Critical cybersecurity and High biological, chemical, and AI self-improvement thresholds under its Preparedness Framework, matching GPT-6.3 Astra. [1]
+- On December 23, 2026, OpenAI published Animating worlds showing GPT-Ada building editable 3D scenes, physics simulations, and timed sound effects via code and 3D tools. [9][10]
+- The Animating worlds page explicitly notes that its scenes were created by humans using one of OpenAI's Voyager models, without disclosing public pricing or general availability. [9][11]
 - Roughly 70 concurrent GPT-Ada agents built openai/jillclimb over two days, using 3,000 agent-hours, >12,000 vCPU-hours, and nearly 50,000 RAM-GiB-hours. [1]
 - As of December 22, 2026, the Apache 2.0 GitHub repository openai/jillclimb (created December 16, 2026) had 674 stars and 47 forks. [6]
 - VentureBeat reported GPT-Ada designed a Linux-booting RV64GC RISC-V core in simulation and SemiAnalysis estimated kernel optimizations could cut a $100M hardware bill to $28M. [8]
@@ -114,6 +127,7 @@ OpenAI's launch page quotes AMD, Shopify, Higgsfield, Epic Games, and Diode Comp
 - 2026-12-16: GitHub repository openai/jillclimb is created. [6]
 - 2026-12-18: OpenAI publishes its research study on human oversight of agent-mediated research. [7]
 - 2026-12-21: OpenAI announces Voyager, GPT-Ada, and companion game-development prototypes (CRITTERZ and Unreal Engine). [1][3][8]
+- 2026-12-23: OpenAI publishes Animating worlds previewing human-assisted editable 3D animation and sound studies with GPT-Ada. [9][10]
 
 ## Sources
 
@@ -125,10 +139,13 @@ OpenAI's launch page quotes AMD, Shopify, Higgsfield, Epic Games, and Diode Comp
 6. GitHub API metadata for openai/jillclimb. GitHub API. https://api.github.com/repos/openai/jillclimb (checked 2026-12-22; tier 3: official site)
 7. Staying in the loop: Measuring human oversight of agent-mediated AI research. OpenAI. published 2026-12-18. https://openai.com/index/human-oversight-of-ai-research/ (checked 2026-12-22; tier 3: official site)
 8. OpenAI unveils powerful new model GPT-Ada for math, chip and game design, but only available to selected enterprises in new Voyager program. VentureBeat. published 2026-12-21. https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program (checked 2026-12-22; tier 2: academic or news)
+9. Animating worlds. OpenAI. published 2026-12-23. https://openai.com/index/animating-worlds/ (checked 2026-12-24; tier 3: official site)
+10. "Make the dinosaur mechanical": OpenAI shows how GPT-Ada animates editable worlds. Inven Global. published 2026-12-23. https://www.invenglobal.com/articles/30422/make-the-dinosaur-mechanical-openai-shows-how-gpt-ada-animates-editable-worlds (checked 2026-12-24; tier 2: academic or news)
+11. GPT-Ada Makes Films You Can Still Edit. CellCog. published 2026-12-23. https://cellcog.ai/blog/gpt-ada-animation-film/ (checked 2026-12-24; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "OpenAI Voyager." Version 129da0f3, 2026-12-22. https://mimirwiki.com/wiki/openai-voyager
+Mimirwiki. "OpenAI Voyager." Version 0ef5d5bd, 2026-12-24. https://mimirwiki.com/wiki/openai-voyager
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/openai-voyager](https://mimirwiki.com/wiki/openai-voyager)

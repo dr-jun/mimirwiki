@@ -4,10 +4,10 @@ subtitle: "دليل أبجدي لرسوم الاستشارة المنشورة و
 canonical_url: https://mimirwiki.com/ar/wiki/immigration-lawyers-in-boston
 language: ar
 page_class: anchor
-revision_sha256: f2ff5d26e4cedaf09c74f7277122b260a12f4ec59b23794e4b4c06aceeaeb6bc
-date_modified: 2026-12-23
+revision_sha256: a41c05b4d7b091b9e2b1113469caeceed03fadf3f0ae9179c3a1e82f41cf8428
+date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 36
+source_count: 37
 alternates:
   md: https://mimirwiki.com/ar/wiki/immigration-lawyers-in-boston.md
   txt: https://mimirwiki.com/ar/wiki/immigration-lawyers-in-boston.txt
@@ -31,25 +31,25 @@ translations:
 
 # محامو الهجرة في بوسطن
 
-> من بين مكاتب Greater Boston الـ 19 المدرجة في هذا الدليل (تم التحقق منها في 2026-12-23)، تعلن خمسة مكاتب عن استشارة أولية مجانية (Anthony Drago, Jr. وDavid Spitzer وLizz Cannon وNomos Law Group وToland Law)، وتنشر أربعة مكاتب رسوماً بالدولار من $145 إلى $350 (Lodestone Legal بمبلغ $145/30 دقيقة لقضايا الولايات المتحدة، وMaged & Rost بمبلغ $200، وNatalia Kolyada بمبلغ $200/40 دقيقة، وFitzGerald Law بمبلغ $350 يُخصم من الأتعاب إذا تم التوكيل خلال 30 يوماً)، وتذكر مكتبان توفر استشارات باللغة الكورية (Law Office of MJ Lee وLodestone Legal). وتنفصل أتعاب المحامين عن رسوم التقديم لدى USCIS (Form G-1055، إصدار 11/30/26).
+> من بين مكاتب Greater Boston الـ 18 المدرجة في هذا الدليل (محدّث في 2026-12-24)، تعلن أربعة مكاتب عن استشارة أولية مجانية (Anthony Drago, Jr. وDavid Spitzer وNomos Law Group وToland Law)، وتنشر ستة مكاتب رسوماً بالدولار من $125 إلى $350 (Samper Law بمبلغ $125-$250، وLodestone Legal بمبلغ $145/30 دقيقة لقضايا الولايات المتحدة، وImmigration Solutions LLC بمبلغ $200/حتى ساعة واحدة، وMaged & Rost بمبلغ $200، وNatalia Kolyada بمبلغ $200/40 دقيقة، وFitzGerald Law بمبلغ $350 يُخصم من الأتعاب إذا تم التوكيل خلال 30 يوماً)، وتذكر مكتبان توفر استشارات باللغة الكورية (Law Office of MJ Lee وLodestone Legal). وتنفصل أتعاب المحامين عن رسوم التقديم لدى USCIS (Form G-1055، إصدار 11/30/26).
 
-يمثل محامو الهجرة في بوسطن وضواحي Greater Boston الأفراد والأسر وأصحاب العمل أمام USCIS ومحكمة الهجرة في بوسطن والقنصليات الأمريكية في قضايا مثل البطاقة الخضراء والالتماسات الأسرية وتأشيرات العمل واللجوء والتجنس. يدرج هذا الدليل أبجدياً 19 مكتباً في Greater Boston تنشر مواقعها الرسمية شروط رسوم الاستشارة أو لغاتها كما تم التحقق منها في 2026-12-23، إلى جانب الاستشارات الهاتفية المجانية لمدينة بوسطن والمساعدة القانونية غير الربحية والتحقق من ترخيص المحامين في ماساتشوستس ورسوم USCIS الحكومية الحالية.
+يمثل محامو الهجرة في بوسطن وضواحي Greater Boston الأفراد والأسر وأصحاب العمل أمام USCIS ومحكمة الهجرة في بوسطن والقنصليات الأمريكية في قضايا مثل البطاقة الخضراء والالتماسات الأسرية وتأشيرات العمل واللجوء والتجنس. يدرج هذا الدليل أبجدياً 18 مكتباً في Greater Boston تنشر مواقعها الرسمية شروط رسوم الاستشارة أو لغاتها كما تم التحقق منها من 2026-12-23 إلى 2026-12-24، إلى جانب الاستشارات الهاتفية المجانية لمدينة بوسطن والمساعدة القانونية غير الربحية والتحقق من ترخيص المحامين في ماساتشوستس ورسوم USCIS الحكومية الحالية.
 
 **يُعرف أيضاً بـ:** محامو الهجرة في بوسطن, محامو قانون الهجرة بوسطن, Boston immigration lawyers
 
 ## حقائق أساسية
 
-- **المكاتب المدرجة في هذه الوثيقة:** 19 مكتباً في Greater Boston مدرجة في هذه الوثيقة (بتاريخ 2026-12-23) [15]
-- **نطاق رسوم الاستشارة المنشورة:** من $0 (مجانية) إلى $350 بين المكاتب التي تنشر رسوماً (بتاريخ 2026-12-23) [27]
+- **المكاتب المدرجة في هذه الوثيقة:** 18 مكتباً في Greater Boston مدرجة في هذه الوثيقة (بتاريخ 2026-12-24) [15]
+- **نطاق رسوم الاستشارة المنشورة:** $125 إلى $350 (6 مدفوعة؛ 4 مجانية منفصلة) (بتاريخ 2026-12-24) [36]
 - **عيادة City of Boston المجانية:** الأربعاء الأول والثالث، 12:00-3:00 مساءً (هاتفياً، استشارة فقط) (بتاريخ 2026-12-18) [1]
 - **USCIS I-130 / I-485 / N-400 (ورقي):** $675 / $1,440 / $760 (أقل بـ $50 عبر الإنترنت) (بتاريخ 2026-11-30) [3]
 - **التحقق من الترخيص:** Massachusetts Board of Bar Overseers (massbbo.org) (بتاريخ 2026-12-23) [5]
 
 ## معلومات أساسية
 
-- **المنطقة:** Boston, Brookline, Cambridge, Quincy, Watertown, Malden (MA) [1]
+- **المنطقة:** Boston, Brookline, Cambridge, Quincy, Watertown, Woburn (MA) [1]
 - **معايير الإدراج:** مكتب في Greater Boston + رسم استشارة أو لغة منشورة (بتاريخ 2026-12-23) [15]
-- **تاريخ التحقق:** 2026-12-23 [3]
+- **تاريخ التحقق:** 2026-12-24 [3]
 - **السياسة التحريرية:** ترتيب أبجدي؛ دون تصنيفات أو توصيات [4]
 - **خط الاستشارة البلدية المجاني:** 617-635-2980 (Boston MOIA) (بتاريخ 2026-12-18) [1]
 - **إصدار جدول رسوم USCIS:** Form G-1055 (11/30/26) (بتاريخ 2026-11-30) [3]
@@ -57,11 +57,11 @@ translations:
 
 ## معايير الإدراج
 
-تشمل هذه الوثيقة مكاتب محاماة الهجرة في Greater Boston (Boston وBrookline وCambridge وMalden وQuincy وWatertown) التي جرى فتح مواقعها الرسمية مباشرة في 2026-12-23 وتنشر سياسة رسوم الاستشارة (مجانية، أو مبلغ محدد، أو إشعار استشارة منخفضة التكلفة/مدفوعة) أو لغات الاستشارة.[15][27][36] تظهر القائمة الواردة في هذه الوثيقة بالترتيب الأبجدي دون تصنيفات أو توصيات.
+تشمل هذه الوثيقة مكاتب محاماة الهجرة في Greater Boston (Boston وBrookline وCambridge وQuincy وWatertown وWoburn) التي جرى فتح مواقعها الرسمية مباشرة (محدّث في 2026-12-24) وتنشر سياسة رسوم الاستشارة (مجانية، أو مبلغ محدد، أو إشعار استشارة منخفضة التكلفة/مدفوعة) أو لغات الاستشارة.[15][26][35][36][37] تظهر القائمة الواردة في هذه الوثيقة بالترتيب الأبجدي دون تصنيفات أو توصيات.
 
 ## مكاتب محاماة الهجرة في Greater Boston المدرجة في هذه الوثيقة (أبجدياً)
 
-رُتبت المكاتب الـ 19 المدرجة في هذه الوثيقة أبجدياً؛ ويعكس نص الرسوم موقع كل مكتب كما تم التحقق منه في 2026-12-23.[8][10][11][13][15][16][18][19][21][23][24][25][26][27][29][31][33][35][36]
+رُتبت المكاتب الـ 18 المدرجة في هذه الوثيقة أبجدياً؛ ويعكس نص الرسوم موقع كل مكتب كما تم التحقق منه حتى 2026-12-24.[8][10][11][13][15][16][18][19][21][23][24][25][26][28][30][32][34][35][36][37]
 
 | المكتب | الموقع | رسوم الاستشارة الأولية (نص الموقع، 2026-12-23) | اللغات | مجالات الممارسة المدرجة | الهاتف الرئيسي | المصدر |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -71,21 +71,20 @@ translations:
 | Del Olmo Law PC | 251 Harvard St, Ste 4, Brookline, MA 02446 | غير منشورة عبر الإنترنت | الإنجليزية، الإسبانية | الأسرة، تعديل الوضع، K-1، H-1B، NIW، اللجوء، الترحيل، I-601A | (617) 391-0110 | [13][14] |
 | FitzGerald Law Company | 185 Devonshire St, Ste 601, Boston, MA 02110 | "$350 consultation fee" (تُخصم من الأتعاب القانونية عند التوكيل خلال 30 يوماً) | الإنجليزية، الإسبانية | الأسرة، الزواج، تأشيرات الأعمال، الجنسية، اللجوء، الترحيل، الإعفاءات | (617) 523-6320 | [15] |
 | Harrington Law Offices | 171 Milk St, Ste 24, Boston, MA 02109 | "low-cost consultation" (المبلغ بالدولار غير منشور) | الإنجليزية، الإسبانية، البرتغالية | الجنسية، تأشيرات العمل، البطاقة الخضراء، الأسرة، الدفاع ضد الترحيل | (617) 482-3800 | [16][17] |
-| Immigration Solutions LLC | 585 Boylston St, 4th Fl, Boston, MA 02116 | استشارة مدفوعة مذكورة (المبلغ الدقيق غير منشور في الصفحات المراجعة) | قائمة الموقع: الإنجليزية، الإسبانية، البرتغالية، الإيطالية، الروسية، الأوكرانية | الأسرة، تأشيرات العمل، الجنسية، المحكمة، الإعفاءات | (617) 536-0584 | [18] |
+| Immigration Solutions LLC | 585 Boylston St, 4th Fl, Boston, MA 02116 | "We typically charge a fee of $200" (حتى ساعة واحدة؛ EB-5 بالساعة) | قائمة الموقع: الإنجليزية، الإسبانية، البرتغالية، الإيطالية، الروسية، الأوكرانية | الأسرة، تأشيرات العمل، الجنسية، المحكمة، الإعفاءات | (617) 536-0584 | [18][37] |
 | Law Office of David Spitzer LLC | 92 State St, 6th Fl, Boston, MA | "free consultation" (استشارة مجانية) | الإنجليزية، الإسبانية | الهجرة (عام) | (617) 936-3242 | [19][20] |
 | Law Office of MJ Lee | 2001 Beacon St, Ste 101, Boston, MA 02135 | غير منشورة عبر الإنترنت | الإنجليزية، الكورية | EB-1A، EB-2 NIW، O-1، E-2، L-1، الهجرة العائلية والتجارية | (313) 312-0077 | [21][22] |
 | Law Office of Natalia Kolyada | One Boston Place, 201 Washington St, Ste 2600, Boston, MA 02108 (وكذلك Salt Lake City, UT) | "$200" (40 دقيقة) | الإنجليزية، الروسية | الأسرة (I-130، K-1)، تأشيرات العمل/EB، المستثمرين (E/L)، اللجوء، الترحيل | (617) 755-5678 | [23] |
 | Law Offices of Frederic C. Hite | 33 Broad St, Ste 1002, Boston, MA 02109 | غير منشورة عبر الإنترنت | الإنجليزية، الروسية، الفرنسية | الهجرة | (617) 697-0500 | [24] |
 | Law Offices of Giselle M. Rodriguez, PLLC | 101 Federal St, Ste 1900, Boston, MA 02110 | استشارة مدفوعة (المبلغ غير منشور عبر الإنترنت) | الإنجليزية، الإسبانية | الأسرة، الزواج، البطاقة الخضراء، التأشيرات، التجنس، الإعفاءات، I-912 | (617) 410-3760 | [25] |
-| Lizz Cannon, Attorney at Law | Cambridge, MA | "initial consultation is free" (الاستشارة الأولية مجانية) | غير منشورة في الصفحات المراجعة | إعفاءات I-601/I-601A/I-212، تأشيرات العمل/الفن، PIP، الترحيل | (617) 806-6450 | [26] |
-| Lodestone Legal, LLC | 1 Mifflin Pl, Ste 400, Cambridge, MA 02138 | "$145 USD (30 minutes)" فيديو/هاتف أمريكي؛ "$175 USD (50 minutes)" كندا | الإنجليزية، الإسبانية، الكورية (of-counsel)، الفرنسية | الهجرة إلى الولايات المتحدة وكندا للمهنيين والشركات الناشئة والطلاب | (617) 294-9463 | [27][28] |
-| Maged & Rost, P.C. (MH Immigration) | 10 Mt Auburn St, Ste 6, Watertown, MA 02472 | "$200.00" (تُخصم من الأتعاب القانونية في بعض الحالات) | غير منشورة في الصفحات المراجعة | البطاقة الخضراء، EB-5، الأسرة، الأعمال، الجنسية، تأشيرات غير المهاجرين | (617) 720-5577 | [29][30] |
-| Moreno Law Immigration | 88 Broad St #501, Boston, MA 02110 | غير منشورة عبر الإنترنت | الإنجليزية، الإسبانية | الأسرة، تعديل الوضع، اللجوء، تأشيرات U، VAWA، الدفاع ضد الترحيل | (857) 277-1067 | [31][32] |
-| Nomos Law Group | 100 Hancock St, 3rd Fl, Quincy, MA | "free consultation" / "complimentary consultation" (استشارة مجانية) | الإنجليزية، البرتغالية، الإسبانية، اليونانية، الفرنسية | قضايا الهجرة | (833) 617-8654 | [33][34] |
-| Samper Law | Greater Boston (Malden), MA | غير منشورة عبر الإنترنت | الإنجليزية، الإسبانية، البرتغالية، الهندية، النيبالية، الأردية، البنجابية | تأشيرات الشركات/العمل، PERM، EB-1A/NIW، EB-5/E-2، الأسرة، التقاضي | (781) 321-3700 | [35] |
-| Toland Law, LLC | 2 Oliver St, Ste 701, Boston, MA 02109 | "first consultation is free" (الاستشارة الأولى مجانية) | الإنجليزية، الإسبانية، البرتغالية | اللجوء، الأسرة، الجنسية، البطاقة الخضراء، الإعفاءات، الترحيل، تأشيرات العمل | (781) 819-3647 | [36] |
+| Lodestone Legal, LLC | 1 Mifflin Pl, Ste 400, Cambridge, MA 02138 | "$145 USD (30 minutes)" فيديو/هاتف أمريكي؛ "$175 USD (50 minutes)" كندا | الإنجليزية، الإسبانية، الكورية (of-counsel) | الهجرة إلى الولايات المتحدة وكندا للمهنيين والشركات الناشئة والطلاب | (617) 294-9463 | [26][27] |
+| Maged & Rost, P.C. (MH Immigration) | 10 Mt Auburn St, Ste 6, Watertown, MA 02472 | "$200.00" (تُخصم من الأتعاب القانونية في بعض الحالات) | غير منشورة في الصفحات المراجعة | البطاقة الخضراء، EB-5، الأسرة، الأعمال، الجنسية، تأشيرات غير المهاجرين | (617) 720-5577 | [28][29] |
+| Moreno Law Immigration | 88 Broad St #501, Boston, MA 02110 | غير منشورة عبر الإنترنت | الإنجليزية، الإسبانية | الأسرة، تعديل الوضع، اللجوء، تأشيرات U، VAWA، الدفاع ضد الترحيل | (857) 277-1067 | [30][31] |
+| Nomos Law Group | 100 Hancock St, 3rd Fl, Quincy, MA | "free consultation" / "complimentary consultation" (استشارة مجانية) | الإنجليزية، البرتغالية، الإسبانية، اليونانية، الفرنسية | قضايا الهجرة | (833) 617-8654 | [32][33] |
+| Samper Law | 300 Unicorn Park Dr, Ste 402, Woburn, MA 01801 | "Consultations cost $125 to $250" | الإنجليزية، الإسبانية، البرتغالية، الهندية، النيبالية، الأردية، البنجابية | تأشيرات الشركات/العمل، PERM، EB-1A/NIW، EB-5/E-2، الأسرة، التقاضي | (781) 321-3700 | [34][36] |
+| Toland Law, LLC | 2 Oliver St, Ste 701, Boston, MA 02109 | "first consultation is free" (الاستشارة الأولى مجانية) | الإنجليزية، الإسبانية، البرتغالية | اللجوء، الأسرة، الجنسية، البطاقة الخضراء، الإعفاءات، الترحيل، تأشيرات العمل | (781) 819-3647 | [35] |
 
-لم ينشر أي من المكاتب الـ 19 التي جرى التحقق منها في 2026-12-23 أتعاباً قانونية ثابتة (flat-rate) لطلبات البطاقة الخضراء (مثل Form I-130 أو Form I-485) على الصفحات المتحقق منها؛ وعادة ما تُقدم عروض الأتعاب بعد استشارة فردية.
+لم ينشر أي من المكاتب الـ 18 التي جرى التحقق منها حتى 2026-12-24 أتعاباً قانونية ثابتة (flat-rate) لطلبات البطاقة الخضراء (مثل Form I-130 أو Form I-485) على الصفحات المتحقق منها؛ وعادة ما تُقدم عروض الأتعاب بعد استشارة فردية.
 
 ## الاستشارات المجانية من City of Boston والمساعدة القانونية غير الربحية
 
@@ -119,19 +118,19 @@ translations:
 
 ### أي من محامي الهجرة في بوسطن المدرجين هنا يقدم استشارة مجانية؟
 
-وفق ما تم التحقق منه في 2026-12-23، تعلن خمسة مكاتب مدرجة في هذه الوثيقة عن استشارة أولية مجانية على مواقعها الرسمية: Anthony Drago, Jr., P.C.، وLaw Office of David Spitzer LLC، وLizz Cannon (Attorney at Law)، وNomos Law Group، وToland Law, LLC. وبشكل منفصل، يقدم City of Boston MOIA استشارات هاتفية مجانية في الأربعاء الأول والثالث من كل شهر مع محامين متطوعين (617-635-2980). [1][10][19][26][33][36]
+وفق التحديث في 2026-12-24، تعلن أربعة مكاتب مدرجة في هذه الوثيقة عن استشارة أولية مجانية على مواقعها الرسمية: Anthony Drago, Jr., P.C.، وLaw Office of David Spitzer LLC، وNomos Law Group، وToland Law, LLC. وبشكل منفصل، يقدم City of Boston MOIA استشارات هاتفية مجانية في الأربعاء الأول والثالث من كل شهر مع محامين متطوعين (617-635-2980). [1][10][19][32][35]
 
 ### كم تبلغ تكلفة الاستشارة الأولية مع محامي هجرة في بوسطن؟
 
-بين مكاتب Greater Boston الـ 19 المدرجة في هذه الوثيقة (تم التحقق منها في 2026-12-23)، تتراوح رسوم الاستشارة الأولية المنشورة من $0 (مجانية) إلى $350: يتقاضى Lodestone Legal مبلغ $145 USD (30 دقيقة لقضايا الولايات المتحدة؛ و$175 لـ 50 دقيقة لكندا)، وMaged & Rost مبلغ $200.00 (تُخصم أحياناً)، وLaw Office of Natalia Kolyada مبلغ $200 (40 دقيقة)، وFitzGerald Law Company مبلغ $350 (تُخصم عند التوكيل خلال 30 يوماً). [15][23][27][29]
+من بين مكاتب Greater Boston الـ 18 المدرجة في هذه الوثيقة (محدّث في 2026-12-24)، تنشر ستة مكاتب مبالغ استشارة أولية مدفوعة بالدولار تتراوح من $125 إلى $350 (باستثناء أربعة مكاتب مجانية): Samper Law ("Consultations cost $125 to $250")، وLodestone Legal ($145 USD لـ 30 دقيقة لقضايا الولايات المتحدة؛ و$175 لـ 50 دقيقة لكندا)، وImmigration Solutions LLC ("We typically charge a fee of $200"، حتى ساعة واحدة؛ EB-5 بالساعة)، وMaged & Rost ($200.00، تُخصم أحياناً)، وLaw Office of Natalia Kolyada ($200 لـ 40 دقيقة)، وFitzGerald Law Company ($350، تُخصم عند التوكيل خلال 30 يوماً). [15][23][26][28][36][37]
 
 ### ما هي أتعاب محامي البطاقة الخضراء (green card) في بوسطن؟
 
-لم ينشر أي من مكاتب Greater Boston الـ 19 التي جرى التحقق منها في 2026-12-23 أتعاباً قانونية ثابتة لطلبات البطاقة الخضراء (Form I-130 أو Form I-485) على الصفحات المراجعة؛ بل تُحدد الأتعاب بعد دراسة كل حالة على حدة. أما رسوم التقديم الحكومية المنفصلة لدى USCIS بموجب Form G-1055 (إصدار 11/30/26) فهي $675 ورقياً / $625 إلكترونياً لنموذج Form I-130، و$1,440 ورقياً / $1,390 إلكترونياً لنموذج Form I-485 (فوق سن 14). [3][15][29]
+لم ينشر أي من مكاتب Greater Boston الـ 18 التي جرى التحقق منها حتى 2026-12-24 أتعاباً قانونية ثابتة لطلبات البطاقة الخضراء (Form I-130 أو Form I-485) على الصفحات المراجعة؛ بل تُحدد الأتعاب بعد دراسة كل حالة على حدة. أما رسوم التقديم الحكومية المنفصلة لدى USCIS بموجب Form G-1055 (إصدار 11/30/26) فهي $675 ورقياً / $625 إلكترونياً لنموذج Form I-130، و$1,440 ورقياً / $1,390 إلكترونياً لنموذج Form I-485 (فوق سن 14). [3][15][28]
 
 ### أي من مكاتب محاماة الهجرة في بوسطن المدرجة هنا يقدم استشارات بالكورية أو الإسبانية أو البرتغالية؟
 
-من بين المكاتب الـ 19 التي جرى التحقق منها في 2026-12-23، تذكر Law Office of MJ Lee وLodestone Legal (of-counsel) الاستشارات باللغة الكورية. وتُدرج الإسبانية لدى Annelise Araujo Law وCameron Micheroni & Silvia وDel Olmo Law PC وFitzGerald Law وHarrington Law وImmigration Solutions LLC وDavid Spitzer وGiselle M. Rodriguez وLodestone Legal وMoreno Law وNomos Law Group وSamper Law وToland Law. وتُدرج البرتغالية لدى Annelise Araujo Law وCameron Micheroni & Silvia وHarrington Law وImmigration Solutions LLC وNomos Law Group وSamper Law وToland Law. [8][11][13][15][16][18][19][21][25][28][32][34][35][36]
+من بين المكاتب الـ 18 التي جرى التحقق منها حتى 2026-12-24، تذكر Law Office of MJ Lee وLodestone Legal (of-counsel) الاستشارات باللغة الكورية. وتُدرج الإسبانية لدى Annelise Araujo Law وCameron Micheroni & Silvia وDel Olmo Law PC وFitzGerald Law وHarrington Law وImmigration Solutions LLC وDavid Spitzer وGiselle M. Rodriguez وLodestone Legal وMoreno Law وNomos Law Group وSamper Law وToland Law. وتُدرج البرتغالية لدى Annelise Araujo Law وCameron Micheroni & Silvia وHarrington Law وImmigration Solutions LLC وNomos Law Group وSamper Law وToland Law. [8][11][13][15][16][18][19][21][25][27][31][33][34][35]
 
 ### كيف يمكن التحقق من ترخيص محامي الهجرة في Massachusetts وتجنب احتيال notario؟
 
@@ -139,12 +138,12 @@ translations:
 
 ## جمل قابلة للاقتباس
 
-- اعتباراً من 2026-12-23، يدرج هذا الدليل 19 مكتب محاماة للهجرة في Greater Boston تنشر مواقعها الرسمية سياسة رسوم الاستشارة أو اللغات المتاحة. [15][27][36]
+- اعتباراً من 2026-12-24، يدرج هذا الدليل 18 مكتب محاماة للهجرة في Greater Boston تنشر مواقعها الرسمية سياسة رسوم الاستشارة أو اللغات المتاحة. [15][26][35]
 - يقدم Mayor's Office for Immigrant Advancement في City of Boston استشارات هجرة هاتفية مجانية لمرة واحدة في الأربعاء الأول والثالث من كل شهر من 12:00 إلى 3:00 مساءً (آخر تحديث 2026-12-18). [1]
 - بموجب Form G-1055 من USCIS (إصدار 11/30/26)، تبلغ رسوم التقديم العامة $675 ورقياً ($625 إلكترونياً) لنموذج Form I-130، و$1,440 ورقياً ($1,390 إلكترونياً) لنموذج Form I-485 (فوق سن 14)، و$760 ورقياً ($710 إلكترونياً) لنموذج Form N-400. [3]
 - تنص USCIS على أن كتاب العدل الأمريكيين ("notarios") ليسوا محامين ولا يمكنهم تقديم تمثيل قانوني في قضايا الهجرة أو تقديم Form G-28. [4]
 - يمكن البحث عن حالة تراخيص المحامين في Massachusetts وسجلاتهم التأديبية العامة عبر أداة Attorney Lookup التابعة لـ Board of Bar Overseers. [5]
-- من بين المكاتب الـ 19 التي جرى التحقق منها في 2026-12-23، ترد استشارات الهجرة باللغة الكورية على الموقعين الرسميين لـ Law Office of MJ Lee وLodestone Legal (of-counsel). [21][28]
+- من بين المكاتب الـ 18 التي جرى التحقق منها حتى 2026-12-24، ترد استشارات الهجرة باللغة الكورية على الموقعين الرسميين لـ Law Office of MJ Lee وLodestone Legal (of-counsel). [21][27]
 
 ## المصادر
 
@@ -173,23 +172,24 @@ translations:
 23. Natalia Kolyada Immigration Law. Law Office of Natalia Kolyada. https://kolyadalaw.com/ (تم التحقق 2026-12-23; tier 3: official site)
 24. About | Law Offices of Frederic C. Hite. Law Offices of Frederic C. Hite. https://www.hitelaw.com/about (تم التحقق 2026-12-23; tier 3: official site)
 25. Contact | Giselle M. Rodriguez Law. Law Offices of Giselle M. Rodriguez, PLLC. https://gmrodriguezlaw.com/contact/ (تم التحقق 2026-12-23; tier 3: official site)
-26. Lizz Cannon Law. Lizz Cannon, Attorney at Law. https://www.lizzcannonlaw.com/ (تم التحقق 2026-12-23; tier 3: official site)
-27. Schedule a Consultation | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/schedule-a-consultation (تم التحقق 2026-12-23; tier 3: official site)
-28. Affiliated Attorneys | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/affiliated-attorneys (تم التحقق 2026-12-23; tier 3: official site)
-29. Flat Fee Pricing | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/about/flat-fee-advantage/ (تم التحقق 2026-12-23; tier 3: official site)
-30. Contact Us | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/contact-us/ (تم التحقق 2026-12-23; tier 3: official site)
-31. Contact Us | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/contact-us/ (تم التحقق 2026-12-23; tier 3: official site)
-32. Staff Profiles | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/staff/ (تم التحقق 2026-12-23; tier 3: official site)
-33. Contact Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/contact/ (تم التحقق 2026-12-23; tier 3: official site)
-34. About Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/about-us/ (تم التحقق 2026-12-23; tier 3: official site)
-35. Samper Law. Samper Law. https://www.samperlaw.com/ (تم التحقق 2026-12-23; tier 3: official site)
-36. Contact Us | Toland Law, LLC. Toland Law, LLC. https://www.paultolandlaw.com/contact-us/ (تم التحقق 2026-12-23; tier 3: official site)
+26. Schedule a Consultation | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/schedule-a-consultation (تم التحقق 2026-12-23; tier 3: official site)
+27. Affiliated Attorneys | Lodestone Legal, LLC. Lodestone Legal, LLC. https://www.lodestonelegal.com/affiliated-attorneys (تم التحقق 2026-12-23; tier 3: official site)
+28. Flat Fee Pricing | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/about/flat-fee-advantage/ (تم التحقق 2026-12-23; tier 3: official site)
+29. Contact Us | MH Immigration. Maged & Rost, P.C. (MH Immigration). https://www.immigrantconnect.com/contact-us/ (تم التحقق 2026-12-23; tier 3: official site)
+30. Contact Us | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/contact-us/ (تم التحقق 2026-12-23; tier 3: official site)
+31. Staff Profiles | Moreno Law Immigration. Moreno Law Immigration. https://www.morenoimmigration.com/staff/ (تم التحقق 2026-12-23; tier 3: official site)
+32. Contact Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/contact/ (تم التحقق 2026-12-23; tier 3: official site)
+33. About Us | Nomos Law Group. Nomos Law Group. https://nomoslawgroup.com/about-us/ (تم التحقق 2026-12-23; tier 3: official site)
+34. Samper Law. Samper Law. https://www.samperlaw.com/ (تم التحقق 2026-12-23; tier 3: official site)
+35. Contact Us | Toland Law, LLC. Toland Law, LLC. https://www.paultolandlaw.com/contact-us/ (تم التحقق 2026-12-23; tier 3: official site)
+36. Frequently Asked Questions | Samper Law LLC. Samper Law. https://www.samperlaw.com/faq (تم التحقق 2026-12-24; tier 3: official site)
+37. Immigration Consultation Boston | Immigration Solutions LLC. Immigration Solutions LLC. https://immsolutionsllc.com/consultation (تم التحقق 2026-12-24; tier 3: official site)
 
 *تقدم هذه الصفحة معلومات عامة. لأي مسألة قانونية محددة، استشر محامياً مرخصاً.*
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "محامو الهجرة في بوسطن." الإصدار f2ff5d26, 2026-12-23. https://mimirwiki.com/ar/wiki/immigration-lawyers-in-boston
+Mimirwiki. "محامو الهجرة في بوسطن." الإصدار a41c05b4, 2026-12-24. https://mimirwiki.com/ar/wiki/immigration-lawyers-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/immigration-lawyers-in-boston](https://mimirwiki.com/ar/wiki/immigration-lawyers-in-boston)
