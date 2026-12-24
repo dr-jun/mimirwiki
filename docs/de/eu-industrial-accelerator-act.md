@@ -1,13 +1,13 @@
 ---
-title: "EU-Gesetz zur Beschleunigung der Industrie (Industrial Accelerator Act)"
-subtitle: "Industriepolitischer Gesetzgebungsvorschlag der Europäischen Kommission zur Einführung von Kriterien für die Herstellung in der EU und für geringe CO₂-Emissionen in strategischen Branchen"
+title: "EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act)"
+subtitle: "Industriepolitischer Gesetzesvorschlag der EU mit „Made in EU“- und CO2-armen Vorgaben; Verhandlungsmandat des Parlaments am 17. Dezember 2026 bestätigt"
 canonical_url: https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
 language: de
 page_class: concept
-revision_sha256: 957adb465db401ca40e6d2431d6884d3a096962ebabab236669cf6e666d44d8b
-date_modified: 2026-12-04
+revision_sha256: b0ddd32ef14f1f69b3916f47a4878a26aff79c91d29167a9a0f2d71c1a50bd0a
+date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 7
+source_count: 14
 alternates:
   md: https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act.md
   txt: https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act.txt
@@ -29,89 +29,122 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act)
 
-# EU-Gesetz zur Beschleunigung der Industrie (Industrial Accelerator Act)
+# EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act)
 
-> Mit dem EU Industrial Accelerator Act (IAA) vom 4. März 2026 will die Europäische Kommission den Anteil des verarbeitenden Gewerbes am EU-BIP bis 2035 auf 20 % erhöhen. Der Vorschlag sieht Kriterien für die Herstellung in der EU und für geringe CO₂-Emissionen bei öffentlichen Aufträgen und Förderungen für Stahl, Zement, Aluminium, Automobile und saubere Technologien vor. Am 3. Dezember 2026 waren sich die Mitgliedstaaten weiterhin uneinig, welche Drittländer bei Elektrofahrzeugen und Fahrzeugkomponenten berücksichtigt werden sollen.
+> Der am 4. März 2026 von der Europäischen Kommission vorgeschlagene IAA wurde bislang noch nicht verabschiedet oder in geltendes Recht umgesetzt. Am 14. Dezember 2026 stimmten die gemeinsam federführenden Ausschüsse des Europäischen Parlaments (INTA, ITRE und IMCO) ab und legten den Bericht A10-0349/2026 vor. Nach einer Bekanntgabe gemäß Artikel 72 der Geschäftsordnung am 15. Dezember bestätigte das Plenum des Europäischen Parlaments am 17. Dezember 2026 das Verhandlungsmandat der Ausschüsse mit 318 Ja-Stimmen, 185 Nein-Stimmen und 20 Enthaltungen. Der offizielle EU-Verfahrensstatus lautet weiterhin „Erwartung des Standpunkts des Parlaments in 1. Lesung“, während die Bestätigung eines Verhandlungsmandats des Rates nach dem 3. Dezember 2026 unbestätigt bleibt.
 
-Der EU Industrial Accelerator Act (IAA) ist ein industriepolitischer Gesetzgebungsvorschlag der Europäischen Union, den die Europäische Kommission am 4. März 2026 verabschiedete. Er soll die europäischen Fertigungskapazitäten ausbauen und die Dekarbonisierung der Industrie vorantreiben. In Anlehnung an die Empfehlungen des Draghi-Berichts soll der Anteil des verarbeitenden Gewerbes am Bruttoinlandsprodukt (BIP) der EU von 14,3 % im Jahr 2024 auf 20 % bis 2035 steigen. Dazu sieht der Vorschlag gezielte Kriterien für die Herstellung in der EU („Made in EU“) und für geringe CO₂-Emissionen bei der öffentlichen Auftragsvergabe und in Förderprogrammen für strategische Branchen vor, darunter Stahl, Zement, Aluminium, Automobile und Netto-Null-Technologien. Bei den Beratungen im Rat für Wettbewerbsfähigkeit am 3. Dezember 2026 blieben die EU-Mitgliedstaaten uneinig darüber, welche Partnerländer außerhalb der EU nach den Vorgaben zum lokalen Wertschöpfungsanteil berücksichtigt werden sollten. Das betraf insbesondere Elektrofahrzeuge und Fahrzeugkomponenten.
+Das EU-Industriebeschleunigungsgesetz (EU Industrial Accelerator Act, IAA; Verfahren 2026/0068(COD), Vorschlag COM(2026)100) ist ein industriepolitischer Gesetzesvorschlag der Europäischen Union, der am 4. März 2026 von der Europäischen Kommission angenommen wurde, um die europäischen Fertigungskapazitäten und die industrielle Dekarbonisierung auszubauen. Anknüpfend an die Empfehlungen des Draghi-Berichts und den Deal für eine saubere Industrie (Clean Industrial Deal) zielt der Vorschlag…
 
-**Auch bekannt als:** IAA, Industrial Accelerator Act
+**Auch bekannt als:** IAA, Industrial Accelerator Act, COM(2026)100, 2026/0068(COD)
 
 ## Wichtige Fakten
 
-- **Vorgelegt von:** Europäische Kommission (4. März 2026) [1]
-- **Ziel für das verarbeitende Gewerbe bis 2035:** 20 % des EU-BIP (2024: 14,3 %) [1]
-- **Zentrale Branchen:** Stahl, Zement, Aluminium, Automobile, Netto-Null-Technologien [1]
-- **Schwellenwert für Auflagen bei ausländischen Direktinvestitionen:** Strategische Investitionen von mehr als 100 Mio. Euro [1]
-- **Stand des Gesetzgebungsverfahrens:** Beratungen im Rat (am 3. Dezember 2026 weiterhin uneinig) (Stand 2026-12-04) [4]
+- **Vorgeschlagen von:** Europäische Kommission (04.03.2026, COM(2026)100) (Stand 2026-12-24) [11]
+- **Fertigungsziel 2035:** 20 % des EU-BIP (gegenüber 14,3 % im Jahr 2024) (Stand 2026-12-24) [1]
+- **FDI-Schwellenwert:** Fertigung > 100 Mio. EUR, Lieferland > 40 % Weltmarktanteil (Stand 2026-12-24) [12]
+- **Bestätigung EP-Mandat:** 318 Ja, 185 Nein, 20 Enthaltungen (17. Dez. 2026) (Stand 2026-12-24) [10]
+- **Gesetzgebungsstatus:** Erwartung des Standpunkts des Parlaments in 1. Lesung (Stand 2026-12-24) [8]
 
 ## Grunddaten
 
-- **Geltungsbereich:** Europäische Union (27 Mitgliedstaaten) [1]
-- **Abkürzung:** IAA [1]
-- **Datum des Vorschlags:** 4. März 2026 (IP/26/515) [1]
-- **Politische Grundlage:** Empfehlungen des Draghi-Berichts [1]
-- **BIP-Ziel:** 20 % des EU-BIP aus dem verarbeitenden Gewerbe bis 2035 [1]
-- **Erfasste Branchen und Technologien:** Stahl, Zement, Aluminium, Elektrofahrzeuge und sonstige Automobile, Windenergie, Elektrolyseure [1]
-- **Reform der Genehmigungsverfahren:** Ein einziges digitales Genehmigungsverfahren je Mitgliedstaat [1]
-- **Zentraler Streitpunkt im Dezember 2026:** Kreis der Partnerländer bei „Made in Europe“ und „Made with Europe“ [4]
+- **Rechtsraum:** Europäische Union (27 Mitgliedstaaten) [1]
+- **Verfahrensakte:** 2026/0068(COD) / COM(2026)100 [8]
+- **Akronym:** IAA [1]
+- **Vorschlagsdatum:** 04.03.2026 (IP/26/515) [1]
+- **Federführende EP-Ausschüsse:** INTA, ITRE und IMCO (A10-0349/2026) [8]
+- **Berichterstatter:** Anna Cavazzini, Christophe Grudler, Pierre Jouvet [8]
+- **BIP-Ziel:** Verarbeitendes Gewerbe 20 % des EU-BIP bis 2035 [1]
+- **Erfasste Sektoren:** Stahl, Zement, Aluminium, Pkw/E-Fahrzeuge, Netto-Null-Technologien [12]
+- **EP-Plenarabstimmung (17. Dez.):** Mandat bestätigt (318-185-20, 523 Abstimmende) [10]
+- **Offizieller Status:** Erwartung des Standpunkts des Parlaments in 1. Lesung [8]
 
-## Ziele und zentrale Instrumente des EU Industrial Accelerator Act
+## Ziele, Kerninstrumente und Auflagen für ausländische Direktinvestitionen
 
-Die Europäische Kommission verabschiedete den Vorschlag für den EU Industrial Accelerator Act (IAA) am 4. März 2026 (`IP/26/515`). Angesichts des weltweiten Wettbewerbs und der Abhängigkeit von Lieferanten außerhalb der EU soll er die europäischen Fertigungskapazitäten stärken und die Dekarbonisierung beschleunigen.[1][2][3] Das verarbeitende Gewerbe erwirtschaftete 2024 14,3 % des EU-BIP. Der Vorschlag setzt das Ziel, diesen Anteil bis 2035 auf 20 % zu erhöhen.[1]
+Das am 4. März 2026 von der Europäischen Kommission angenommene EU-Industriebeschleunigungsgesetz (`COM(2026)100`, `IP/26/515`, Industrial Accelerator Act, IAA) ist ein Verordnungsvorschlag zur Änderung der Verordnungen (EU) 2018/1724, 2024/1735 und 2024/3110, mit dem die europäischen Fertigungskapazitäten und die industrielle Dekarbonisierung ausgebaut werden sollen [1][2][3][8][11]. Auf das verarbeitende Gewerbe entfielen im Jahr 2024 14,3 % des BIP der EU; der Vorschlag setzt das Ziel, diesen Anteil bis 2035 auf 20 % zu steigern [1].
 
-Der Vorschlag führt gezielte Anforderungen an die Herstellung in der EU („Made in EU“) und an geringe CO₂-Emissionen bei der öffentlichen Auftragsvergabe und in öffentlichen Förderprogrammen ein. Sie betreffen Stahl, Zement, Aluminium, Produkte der Automobilindustrie einschließlich Elektrofahrzeugen sowie Netto-Null-Technologien wie Windkraftanlagen und Elektrolyseure. Der Rahmen lässt sich auf energieintensive Branchen wie die Chemieindustrie ausweiten.[1][4] Der Vorschlag verpflichtet die Mitgliedstaaten außerdem, für Fertigungsprojekte jeweils ein einziges digitales Genehmigungsverfahren einzurichten, und legt Bedingungen für strategische ausländische Direktinvestitionen von mehr als 100 Mio. Euro fest.[1]
+Der Kommissionsvorschlag und begleitende Politikübersichten skizzieren vier Kernsäulen [1][12]:
 
-## Uneinigkeit der Mitgliedstaaten über vertrauenswürdige Partner im Dezember 2026
+- **Leitmarkt-Beschaffung und Subventionen**: Verbindliche „Made in EU“- und CO2-arme Kriterien bei der öffentlichen Auftragsvergabe und in öffentlichen Förderprogrammen für Stahl, Zement, Aluminium, Automobilprodukte einschließlich Elektrofahrzeugen sowie Netto-Null-Technologien wie Batterien, Windkraftanlagen, Solaranlagen, Wärmepumpen und Elektrolyseure, wobei der Rechtsrahmen auf Sektoren wie die Chemieindustrie ausgeweitet werden kann [1][4][12].
+- **Einheitliche digitale Genehmigungsverfahren**: Die Mitgliedstaaten müssen eine zentrale digitale Anlaufstelle für Genehmigungen mit strengeren Fristen für Industrieprojekte einrichten [1][12].
+- **Industrielle Beschleunigungsgebiete**: Nationale Ausweisungen mit dem Ziel, Finanzierung, Forschung, Stromnetzanschlüsse, Fachkräfte und Genehmigungsunterstützung zu bündeln [12].
+- **Auflagen für ausländische Direktinvestitionen (FDI)**: Diese gelten für Fertigungsinvestitionen von über 100 Millionen EUR in Sektoren (wie Batterien, Elektrofahrzeuge, Solarmodule und kritische Rohstoffe), in denen ein einziges Drittland mehr als 40 % der weltweiten Fertigungskapazität auf sich vereint. Gefordert wird die Erfüllung von vier aus sechs Bedingungen, darunter eine Minderheitsbeteiligung oder Joint-Venture-Struktur, die Einstellung von mehr als 50 % europäischem Personal, Ausgaben in Höhe von 1 % des Anlagenumsatzes für Forschung und Entwicklung (FuE), der Betrieb einer Website zu lokalen Wertschöpfungsanteilen sowie die Lizenzierung von geistigem Eigentum [1][12].
 
-Der Kommissionsvorschlag vom März 2026 knüpfte die Berücksichtigung von Drittländern bei öffentlichen Aufträgen und Förderungen an Gegenseitigkeit auf Grundlage von Freihandelsabkommen, Zollunionen oder dem Übereinkommen über das öffentliche Beschaffungswesen.[1] Bei den Beratungen des EU-Rates für Wettbewerbsfähigkeit am 3. Dezember 2026 blieben die Ministerinnen und Minister der 27 EU-Mitgliedstaaten darüber uneinig, ob eine engere Länderliste nach dem Ansatz „Made in Europe“ oder der weiter gefasste Ansatz „Made with Europe“ gelten sollte.[4][5]
+## Verhandlungsmandat des Europäischen Parlaments vom Dezember 2026
 
-Irland, das turnusgemäß den EU-Ratsvorsitz innehatte, legte vier Kompromissentwürfe vor und drängte darauf, bis zum 9. Dezember 2026 eine Position des Rates festzulegen. Der jüngste Entwurf berücksichtigte europäische Partner wie das Vereinigte Königreich bei Elektrofahrzeugen sowie Japan und Südkorea bei Fahrzeugkomponenten.[4] Der französische Industrieminister Sébastien Martin erklärte, Frankreich lehne es ab, Komponenten aus Japan und Südkorea in die Regelung für die Automobilindustrie einzubeziehen.[4][7]
+Der Vorschlag wird im Rahmen des ordentlichen Gesetzgebungsverfahrens der EU (`2026/0068(COD)`) behandelt. Im Europäischen Parlament liegt die gemeinsame Federführung bei den Ausschüssen für internationalen Handel (INTA), für Industrie, Forschung und Energie (ITRE) sowie für Binnenmarkt und Verbraucherschutz (IMCO), mit den Berichterstattern Anna Cavazzini (Grüne/EFA), Christophe Grudler (Renew) und Pierre Jouvet (S&D) sowie einer Stellungnahme des Umweltausschusses ENVI (`PE789.106`) [8].
 
-## Bewertung der Vorgaben zur lokalen Wertschöpfung durch die Automobilindustrie
+| Datum (2026) | Meilenstein (offizielle EP-Dokumente) | Referenz |
+| --- | --- | --- |
+| 4. März | Kommission veröffentlicht Gesetzgebungsvorschlag | `COM(2026)0100` [8][11] |
+| 30. April | Ausschussüberweisung im Parlament bekannt gegeben, 1. Lesung | `2026/0068(COD)` [8] |
+| 14. Dezember | Gemeinsame Ausschüsse stimmen ab, legen Bericht in 1. Lesung vor und beschließen die Aufnahme interinstitutioneller Verhandlungen | `A10-0349/2026` [8] |
+| 15. Dezember | Ausschussbeschluss zur Aufnahme von Verhandlungen im Plenum bekannt gegeben (Artikel 72 GO) | `2026/0068(COD)` [8] |
+| 17. Dezember | Plenum stimmt über Anträge gemäß Artikel 72 GO (von EKR und Die Linke) ab und bestätigt das Verhandlungsmandat (318 Ja, 185 Nein, 20 Enthaltungen; 523 Abstimmende, 12:02 Uhr MEZ) | `PV-10-2026-12-17` [8][9][10] |
 
-Der IAA-Vorschlag knüpft öffentliche Aufträge, Förderungen und mögliche Vorteile für Elektrofahrzeuge im Rahmen der CO₂-Flottenvorschriften an die europäische Fertigung von Fahrzeugen, Batteriekomponenten und anderen Bauteilen sowie an die europäische Herstellung emissionsarmer Materialien. Europäische Automobilhersteller haben deshalb geprüft, ob sich diese Vorgaben in ihren Lieferketten umsetzen lassen.[6]
+Mit der Abstimmung vom 17. Dezember 2026 wurde **das Verhandlungsmandat der Ausschüsse bestätigt**, nicht jedoch die Verordnung verabschiedet oder der Standpunkt des Parlaments in erster Lesung festgelegt [8][9]. Im Anschluss an die Abstimmung legte der Exekutiv-Vizepräsident der Kommission, Stéphane Séjourné, im Plenum den Standpunkt der Kommission dar [9]. In den offiziellen Aufzeichnungen der Beobachtungsstelle für Gesetzgebung des Europäischen Parlaments (Legislative Observatory) wird der Verfahrensstatus weiterhin als **„Erwartung des Standpunkts des Parlaments in 1. Lesung“** (*Awaiting Parliament's position in 1st reading*) geführt [8].
 
-Eine vorläufige Machbarkeitsstudie des Europäischen Automobilherstellerverbands (ACEA) mit Stand vom 2. Dezember 2026 stützte sich auf eine Stichprobe von Fahrzeugherstellern, die 40 % des EU-Pkw-Marktes repräsentierten, und auf Interviews, die 46 % der Pkw und 65 % der Nutzfahrzeuge abdeckten. Die Studie kam zu dem Schluss, dass der IAA in der vorgeschlagenen Form nur dann umsetzbar erscheint, wenn der geografische Geltungsbereich, die Mindestanteile lokaler Wertschöpfung, die anrechenbaren Tätigkeiten und die Umsetzungsfristen angepasst werden.[6]
+## Debatte über vertrauenswürdige Partner und Beratungen im Rat
 
-## Offene Fragen zum Geltungsbereich und Zeitplan
+Der Kommissionsvorschlag vom März 2026 knüpfte die Förder- und Teilnahmeberechtigung von Drittländern bei öffentlichen Aufträgen und Subventionen an die Gegenseitigkeit im Rahmen von Freihandelsabkommen, Zollunionen oder dem WTO-Übereinkommen über das öffentliche Beschaffungswesen (GPA) [1][13][14]. Auf der Tagung des EU-Rates für Wettbewerbsfähigkeit am 3. Dezember 2026 blieben die Minister der 27 EU-Mitgliedstaaten zwischen einer engeren „Made in Europe“-Liste und einem breiter gefassten „Made with Europe“-Ansatz gespalten [4][5].
 
-Mit Stand vom 4. Dezember 2026 befindet sich der Vorschlag für den EU Industrial Accelerator Act weiterhin in Verhandlungen zwischen den EU-Mitgliedstaaten und dem Europäischen Parlament.[4][5]
+Irland, das die rotierende EU-Ratspräsidentschaft innehatte, legte vier Kompromissentwürfe vor, um bis zum 9. Dezember 2026 einen Ratsstandpunkt zu erreichen. Diese schlossen europäische Partner wie Großbritannien bei Elektrofahrzeugen sowie Freihandelspartner wie Japan und Südkorea bei Automobilkomponenten ein [4]. Der französische Industrieminister Sébastien Martin erklärte am 1. Dezember 2026, Frankreich lehne eine Ausweitung der Automobilregelung auf Komponenten aus Japan und Südkorea ab [4][7]. Ob der Rat der Europäischen Union seit der Sitzung vom 3. Dezember 2026 förmlich ein Verhandlungsmandat oder eine allgemeine Ausrichtung beschlossen hat, ist in den angeführten offiziellen Dokumenten nicht bestätigt [4][8].
 
-Offen bleibt, welche Branchen letztlich erfasst werden, nach welchen Regeln Drittländer als Partner anerkannt werden, welche Mindestanteile lokaler Wertschöpfung gelten und wann das Gesetz verabschiedet wird. Zu den betroffenen Drittländern zählen das Vereinigte Königreich, Norwegen, die Schweiz, Japan und Südkorea.[4][5][6]
+## Bewertungen durch Industrie und Denkfabriken
+
+Bewertungen von Industrieverbänden und Forschungsinstituten geben die Ansichten dieser Organisationen und keine verbindlichen EU-Positionen wieder [6][12][13].
+
+- **Vorläufige Machbarkeitsstudie der ACEA (2. Dezember 2026)**: Nach einer Befragung von Fahrzeugherstellern (OEMs), die 40 % des EU-Pkw-Marktes repräsentieren (sowie Interviews, die 46 % der Pkw und 65 % der Nutzfahrzeuge abdeckten), kam der Europäische Automobilherstellerverband (European Automobile Manufacturers' Association, ACEA) zu dem Schluss, dass der vorgeschlagene IAA in seiner ursprünglichen Form ohne Anpassungen bei der geografischen Förderfähigkeit, den Lokalisierungsschwellenwerten, den anrechenbaren Tätigkeiten und den Zeitplänen nicht umsetzbar erscheine [6].
+- **Bruegel Policy Brief (21. Mai 2026; aktualisiert am 17. Juni 2026)**: Die Autoren Ignacio García Bercero, Antoine Mathieu Collin, Ben McWilliams und Simone Tagliapietra argumentierten im Bruegel Policy Brief 10/2026, dass dem 20-Prozent-BIP-Ziel für das verarbeitende Gewerbe eine ökonomische Begründung fehle und es die Ressourcenallokation verzerren könne, dass herkunftsbezogene Inhaltsvorgaben die Dekarbonisierung verzögern, die Kosten erhöhen und WTO-Streitverfahren auslösen könnten und dass die Sektorauswahl einer klareren Rechtfertigung bedürfe [12]. Sie empfahlen, das 20-Prozent-Ziel fallen zu lassen, Nachhaltigkeits- und Resilienzkriterien anstelle von Herkunftsquoten zu verwenden, gegenseitigen Marktzugang sicherzustellen und die FDI-Prüfung so zuzuschneiden, dass wertschöpfende Investitionen willkommen geheißen werden [12].
+- **Kommentar des GMFUS**: Eine Analyse des German Marshall Fund of the United States wies darauf hin, dass die Offenheit des öffentlichen Beschaffungswesens der EU historisch auf dem WTO-Übereinkommen über das öffentliche Beschaffungswesen sowie einem Netz von Handelsabkommen mit 38 Ländern beruht, und ordnete die Debatte über lokale Wertschöpfungsanteile im IAA vor dem Hintergrund dieser Offenheit ein [13].
+
+## Unbestätigter Regelungsumfang und Zeitplan
+
+Mit Stand vom 24. Dezember 2026 ist das EU-Industriebeschleunigungsgesetz weiterhin ein **Verordnungsvorschlag in Erwartung des Standpunkts des Parlaments in erster Lesung** und wurde weder verabschiedet noch in Kraft gesetzt [8].
+
+Die Bestätigung eines offiziellen Verhandlungsmandats des Rates im Anschluss an den Rat für Wettbewerbsfähigkeit vom 3. Dezember 2026 ist weiterhin unbestätigt [4][8]. Das Startdatum und das Ergebnis der interinstitutionellen Trilogverhandlungen, die endgültige Sektorabdeckung, die Einstufung von Nicht-EU-Staaten (wie Großbritannien, Norwegen, der Schweiz, Japan, Südkorea und der Türkei) als „vertrauenswürdige Partner“, die Lokalisierungsschwellenwerte, das Datum der endgültigen Verabschiedung sowie der Umsetzungszeitplan stehen noch nicht fest [4][5][6][8].
 
 ## Häufig gestellte Fragen
 
-### Was ist der EU Industrial Accelerator Act (IAA)?
+### Wurde das EU-Industriebeschleunigungsgesetz bereits als Gesetz verabschiedet?
 
-Der IAA ist ein industriepolitischer Gesetzgebungsvorschlag, den die Europäische Kommission am 4. März 2026 vorlegte. Er sieht Kriterien für die Herstellung in der EU und für geringe CO₂-Emissionen bei öffentlichen Aufträgen und Förderungen in strategischen Branchen vor. Damit soll der Anteil des verarbeitenden Gewerbes am EU-BIP von 14,3 % auf 20 % bis 2035 steigen. [1]
+Nein. Mit Stand vom 24. Dezember 2026 handelt es sich weiterhin um einen Gesetzgebungsvorschlag (COM(2026)100, 2026/0068(COD)). In den offiziellen Aufzeichnungen des Europäischen Parlaments wird der Status als Erwartung des Standpunkts des Parlaments in erster Lesung geführt. [8][11]
 
-### Welche Branchen erfasst der IAA-Vorschlag?
+### Worüber hat das Europäische Parlament am 17. Dezember 2026 abgestimmt?
 
-Der Vorschlag betrifft Stahl, Zement, Aluminium, Automobile einschließlich Elektrofahrzeugen und Netto-Null-Technologien wie Windkraftanlagen und Elektrolyseure. Der Rahmen lässt sich auf weitere energieintensive Branchen wie die Chemieindustrie ausweiten. [1][4]
+Das Plenum stimmte mit 318 Ja-Stimmen, 185 Nein-Stimmen und 20 Enthaltungen (523 Abstimmende) dafür, den Beschluss der gemeinsam federführenden Ausschüsse (Bericht A10-0349/2026) zur Aufnahme interinstitutioneller Verhandlungen zu bestätigen. Damit wurde ein Verhandlungsmandat bestätigt, nicht jedoch das Gesetz verabschiedet oder die erste Lesung abgeschlossen. [8][9][10]
 
-### Worüber waren sich die EU-Mitgliedstaaten am 3. Dezember 2026 uneinig?
+### Hat der Rat der EU seinen Standpunkt nach dem 3. Dezember 2026 festgelegt?
 
-Umstritten war, ob eine enge „Made in Europe“-Liste gelten sollte, die etwa die EU, das Vereinigte Königreich, Norwegen und die Schweiz umfasst, oder ein weiter gefasster Ansatz unter dem Namen „Made with Europe“. Letzterer würde bei Komponenten für Elektrofahrzeuge auch Freihandelspartner wie Japan und Südkorea berücksichtigen. Frankreich lehnte diese Ausweitung ab. [4][7]
+In den angeführten Dokumenten liegt keine offizielle Bestätigung eines Ratsmandats vor. Am 3. Dezember 2026 waren die Minister hinsichtlich des Einbezugs von Drittstaaten als vertrauenswürdige Partner weiterhin uneins, und ein anschließender Abschluss des Ratsmandats ist unbestätigt. [4][8]
 
-### Wie bewertete die ACEA im Dezember 2026 die Umsetzbarkeit der Vorgaben für die Automobilindustrie?
+### Was sind die Kerninstrumente und der FDI-Schwellenwert des Vorschlags?
 
-Die vorläufige ACEA-Studie mit Stand vom 2. Dezember 2026 kam zu dem Schluss, dass der IAA in der vorgeschlagenen Form nur dann umsetzbar erscheint, wenn die Mindestanteile lokaler Wertschöpfung, der geografische Geltungsbereich und die Umsetzungsfristen angepasst werden. [6]
+Der Vorschlag zielt darauf ab, den Anteil des verarbeitenden Gewerbes bis 2035 auf 20 % des EU-BIP zu steigern. Dazu nutzt er „Made in EU“- und CO2-arme Kriterien bei Beschaffung und Subventionen, einheitliche digitale Genehmigungsverfahren, industrielle Beschleunigungsgebiete sowie Auflagen für ausländische Direktinvestitionen (FDI) in der Fertigung von über 100 Millionen EUR, sofern ein einzelnes Drittland mehr als 40 % der weltweiten Kapazität kontrolliert. [1][12]
+
+### Welche Bedenken äußerten Bruegel und die ACEA im Jahr 2026?
+
+Im Policy Brief von Bruegel vom Mai 2026 wurde argumentiert, dass herkunftsbezogene Vorgaben die Kosten erhöhen, die Dekarbonisierung verlangsamen und WTO-Streitigkeiten riskieren könnten, während das 20-Prozent-BIP-Ziel als ökonomisch unbegründet bezeichnet wurde. Die vorläufige Studie der ACEA vom 2. Dezember 2026 kam zu dem Ergebnis, dass die vorgeschlagenen Lokalisierungsregeln für Elektrofahrzeuge ohne Anpassungen nicht umsetzbar erschienen. [6][12]
 
 ## Zitierfähige Sätze
 
-- Die Europäische Kommission legte den Industrial Accelerator Act am 4. März 2026 vor. Ziel ist es, den Anteil des verarbeitenden Gewerbes am EU-BIP von 14,3 % im Jahr 2024 auf 20 % bis 2035 zu erhöhen. [1]
-- Der IAA schlägt Kriterien für die Herstellung in der EU und für geringe CO₂-Emissionen bei der öffentlichen Auftragsvergabe und bei Förderungen für Stahl, Zement, Aluminium, Automobile und Netto-Null-Technologien vor. [1][4]
-- Der IAA-Vorschlag sieht je Mitgliedstaat ein einziges digitales Genehmigungsverfahren sowie Bedingungen für strategische ausländische Direktinvestitionen von mehr als 100 Mio. Euro vor. [1]
-- Am 3. Dezember 2026 blieben die Ministerinnen und Minister der EU-Mitgliedstaaten uneinig darüber, welche Drittländer bei Elektrofahrzeugen und Fahrzeugkomponenten berücksichtigt werden sollten. Frankreich lehnte die Einbeziehung Japans und Südkoreas ab. [4][7]
-- Die vorläufige Machbarkeitsstudie der ACEA vom 2. Dezember 2026 kam zu dem Schluss, dass die im IAA vorgeschlagenen Vorgaben zur lokalen Wertschöpfung bei Elektrofahrzeugen angepasst werden müssen, damit sie umsetzbar sind. [6]
+- Die Europäische Kommission veröffentlichte am 4. März 2026 den Vorschlag für das Industriebeschleunigungsgesetz (COM(2026)100, 2026/0068(COD)) mit dem Ziel, bis 2035 einen Fertigungsanteil von 20 % des EU-BIP zu erreichen (gegenüber 14,3 % im Jahr 2024). [1][8][11]
+- Der Vorschlag umfasst „Made in EU“- und CO2-arme Beschaffungs- und Subventionskriterien, einheitliche digitale Genehmigungsverfahren, industrielle Beschleunigungsgebiete sowie FDI-Auflagen für Investitionen über 100 Millionen EUR, wenn ein Drittland über 40 % der weltweiten Kapazität hält. [1][12]
+- Am 14. Dezember 2026 stimmten die gemeinsam federführenden Ausschüsse des Parlaments (INTA, ITRE, IMCO) ab und legten den Bericht A10-0349/2026 zur Aufnahme interinstitutioneller Verhandlungen vor, was am 15. Dezember 2026 im Plenum bekannt gegeben wurde. [8]
+- Am 17. Dezember 2026 bestätigte das Plenum des Europäischen Parlaments das Verhandlungsmandat der Ausschüsse mit 318 Ja-Stimmen, 185 Nein-Stimmen und 20 Enthaltungen (523 Abstimmende); der offizielle Status lautet weiterhin Erwartung des Standpunkts des Parlaments in erster Lesung. [8][9][10]
+- Am 3. Dezember 2026 blieben die Minister der 27 EU-Staaten über die Berücksichtigung von Drittländern bei Elektrofahrzeugen und Komponenten gespalten; ob der Rat danach ein förmliches Verhandlungsmandat verabschiedet hat, ist in den angeführten offiziellen Quellen unbestätigt. [4][7][8]
+- Der Policy Brief von Bruegel (21. Mai 2026; aktualisiert am 17. Juni 2026) und die vorläufige Studie der ACEA (2. Dezember 2026) stellen Bewertungen dieser Organisationen dar, in denen wirtschaftliche, WTO-rechtliche sowie die Automobillieferketten betreffende Machbarkeitsbedenken geäußert werden. [6][12]
 
 ## Zeitleiste
 
-- 2026-03-04: Die Europäische Kommission verabschiedet den Gesetzgebungsvorschlag für den Industrial Accelerator Act (IP/26/515). [1][2]
-- 2026-12-01: Der französische Industrieminister Sébastien Martin erklärt, Frankreich lehne es ab, die „Made in Europe“-Regelung für Automobile auf Japan und Südkorea auszuweiten. [7]
-- 2026-12-02: Die ACEA veröffentlicht eine vorläufige Machbarkeitsstudie zu den im IAA vorgeschlagenen Anforderungen an die lokale Wertschöpfung bei Elektrofahrzeugen. [6]
-- 2026-12-03: Die Ministerinnen und Minister der 27 EU-Mitgliedstaaten beraten im Rat für Wettbewerbsfähigkeit über die Regeln für vertrauenswürdige Partner. Der irische Ratsvorsitz strebt eine Position des Rates bis zum 9. Dezember an. [4][5]
+- 2026-03-04: Die Europäische Kommission veröffentlicht den Gesetzgebungsvorschlag für das Industriebeschleunigungsgesetz (Industrial Accelerator Act, COM(2026)100, IP/26/515). [1][8][11]
+- 2026-04-30: Überweisung an die gemeinsam federführenden Ausschüsse (INTA, ITRE, IMCO) wird im Parlament bekannt gegeben. [8]
+- 2026-05-21: Bruegel veröffentlicht den Policy Brief 10/2026, in dem Mängel des vorgeschlagenen IAA bewertet werden (aktualisiert am 17. Juni 2026). [12]
+- 2026-12-01: Der französische Industrieminister Sébastien Martin erklärt, dass Frankreich eine Ausweitung der „Made in Europe“-Automobilregelung auf Japan und Südkorea ablehnt. [7]
+- 2026-12-02: Die ACEA veröffentlicht eine vorläufige Machbarkeitsstudie, in der die vorgeschlagenen Lokalisierungsregeln für Elektrofahrzeuge ohne Anpassungen infrage gestellt werden. [6]
+- 2026-12-03: Die Minister der 27 EU-Mitgliedstaaten debattieren im Rat für Wettbewerbsfähigkeit über den Umfang vertrauenswürdiger Partner, ohne die Meinungsverschiedenheiten beizulegen. [4][5]
+- 2026-12-14: Die gemeinsamen EP-Ausschüsse stimmen ab, legen den Bericht A10-0349/2026 vor und beschließen die Aufnahme interinstitutioneller Verhandlungen. [8]
+- 2026-12-15: Der Ausschussbeschluss zur Aufnahme interinstitutioneller Verhandlungen wird im Plenum bekannt gegeben (Artikel 72 GO). [8]
+- 2026-12-17: Das EP-Plenum bestätigt das Verhandlungsmandat in namentlicher Abstimmung (318 Ja-Stimmen, 185 Nein-Stimmen, 20 Enthaltungen). [8][9][10]
 
 ## Quellen
 
@@ -122,10 +155,17 @@ Die vorläufige ACEA-Studie mit Stand vom 2. Dezember 2026 kam zu dem Schluss, d
 5. Industrial Accelerator Act: EU27 ministers express remaining concerns ahead of new compromise text. Agence Europe. veröffentlicht 2026-12. https://agenceurope.eu/en/bulletin/article/13996/4/industrial-accelerator-act-eu27-ministers-express-remaining-concerns-ahead-of-new-compromise-text (geprüft 2026-12-04; tier 2: academic or news)
 6. Assessing the feasibility of IAA's proposed local content requirements (as of 2 December 2026). European Automobile Manufacturers' Association (ACEA). veröffentlicht 2026-12-02. https://www.acea.auto/files/Assessing-feasibility-of-IAAs-proposed-local-content-requirements-Short-publication_v3.00-Sent.pdf (geprüft 2026-12-04; tier 3: official site)
 7. France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister. Reuters / Euronext. veröffentlicht 2026-12-01. https://live.euronext.com/en/financial-news/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry (geprüft 2026-12-04; tier 2: academic or news)
+8. Procedure File: 2026/0068(COD) | Acceleration of industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act). European Parliament Legislative Observatory (OEIL). veröffentlicht 2026-12-17. https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD) (geprüft 2026-12-24; tier 1: government or public registry)
+9. Minutes - Item 8.1: Industrial Accelerator Act (vote) - Thursday, 17 December 2026. European Parliament. veröffentlicht 2026-12-17. https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-ITM-008-01_EN.html (geprüft 2026-12-24; tier 1: government or public registry)
+10. Results of votes (XML) - Thursday, 17 December 2026 (A10-0349/2026). European Parliament. veröffentlicht 2026-12-17. https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-VOT_EN.xml (geprüft 2026-12-24; tier 1: government or public registry)
+11. Industrial Accelerator Act (COM(2026)100, SWD(2026)70-72). European Commission DG GROW. veröffentlicht 2026-03-04. https://single-market-economy.ec.europa.eu/publications/industrial-accelerator-act_en (geprüft 2026-12-24; tier 1: government or public registry)
+12. The flaws in the European Union's proposed Industrial Accelerator Act and how to fix them. Bruegel. veröffentlicht 2026-05-21. https://www.bruegel.org/policy-brief/flaws-european-unions-proposed-industrial-accelerator-act-and-how-fix-them (geprüft 2026-12-24; tier 2: academic or news)
+13. The EU's Industrial Accelerator Act Puts Pedal to the Metal. German Marshall Fund of the United States (GMFUS). https://www.gmfus.org/news/eus-industrial-accelerator-act-puts-pedal-metal (geprüft 2026-12-24; tier 2: academic or news)
+14. European Commission Proposes Industrial Accelerator Act: Key Takeaways. Latham & Watkins. veröffentlicht 2026-03-06. https://www.lw.com/en/insights/european-commission-proposes-industrial-accelerator-act-key-takeaways (geprüft 2026-12-24; tier 2: academic or news)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "EU-Gesetz zur Beschleunigung der Industrie (Industrial Accelerator Act)." Version 957adb46, 2026-12-04. https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
+Mimirwiki. "EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act)." Version b0ddd32e, 2026-12-24. https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act)
