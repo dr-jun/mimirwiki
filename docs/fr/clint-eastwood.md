@@ -20,6 +20,7 @@ translations:
   zh: https://mimirwiki.com/zh/wiki/clint-eastwood
   es: https://mimirwiki.com/es/wiki/clint-eastwood
   de: https://mimirwiki.com/de/wiki/clint-eastwood
+  pt: https://mimirwiki.com/pt/wiki/clint-eastwood
   ru: https://mimirwiki.com/ru/wiki/clint-eastwood
   it: https://mimirwiki.com/it/wiki/clint-eastwood
   hi: https://mimirwiki.com/hi/wiki/clint-eastwood

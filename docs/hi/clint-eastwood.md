@@ -21,6 +21,7 @@ translations:
   es: https://mimirwiki.com/es/wiki/clint-eastwood
   de: https://mimirwiki.com/de/wiki/clint-eastwood
   fr: https://mimirwiki.com/fr/wiki/clint-eastwood
+  pt: https://mimirwiki.com/pt/wiki/clint-eastwood
   ru: https://mimirwiki.com/ru/wiki/clint-eastwood
   it: https://mimirwiki.com/it/wiki/clint-eastwood
   ar: https://mimirwiki.com/ar/wiki/clint-eastwood
