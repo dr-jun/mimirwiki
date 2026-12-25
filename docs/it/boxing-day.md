@@ -4,7 +4,7 @@ subtitle: "Festività annuale del 26 dicembre osservata nel Regno Unito e in div
 canonical_url: https://mimirwiki.com/it/wiki/boxing-day
 language: it
 page_class: entity
-revision_sha256: 74abe7e52106c071c82b1ccc8f82c6d4d3ab45f2082449f88cf0329aa506d05b
+revision_sha256: d1e8d1c87bc3b3297d93967db1a5d78f1fcf952de79be5b147621ca57d19b910
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Il Boxing Day è la festività del 26 dicembre osservata nel Regno Unito e in diverse giurisdizioni del Commonwealth, con molteplici origini ipotizzate legate alle cassette delle elemosine nelle chiese e ai doni destinati a domestici, artigiani o commercianti. Poiché il 26 dicembre 2026 cade di sabato, il Regno Unito osserva lunedì 28 dicembre 2026 come festività bancaria sostitutiva in Inghilterra e Galles, Scozia e Irlanda del Nord.
 
-Il Boxing Day è una festività annuale osservata il 26 dicembre, il giorno successivo al Natale, nel Regno Unito e in diverse giurisdizioni del Commonwealth. Gli storici segnalano molteplici teorie concorrenti sull'origine del nome, collegandolo più comunemente alle cassette delle elemosine delle chiese aperte dopo il Natale o alle "scatole di Natale" ("Christmas boxes") contenenti cibo, beni o denaro donate a domestici e artigiani o commercianti. Nel Regno Unito è osservato come festività…
+Il Boxing Day è una festività annuale osservata il 26 dicembre, il giorno dopo Natale, in tutto il Regno Unito e in diverse giurisdizioni del Commonwealth. Gli storici segnalano molteplici teorie concorrenti riguardo al nome, collegandolo più comunemente alle cassette delle elemosine delle chiese aperte dopo Natale o alle "scatole di Natale" contenenti cibo, beni o denaro donate a domestici e artigiani. Nel Regno Unito è osservato come festività bancaria (bank holiday), sebbene il trattamento normativo ai sensi dell'Allegato 1 (Schedule 1) del Banking and Financial Dealings Act 1971 differisca tra la Scozia e l'Inghilterra, il Galles e l'Irlanda del Nord. Poiché il 26 dicembre 2026 cade di sabato, GOV.UK designa lunedì 28 dicembre 2026 come festività bancaria sostitutiva in Inghilterra e Galles, Scozia e Irlanda del Nord.
 
 **Noto anche come:** Giorno di Santo Stefano (St. Stephen's Day), Festività bancaria del 26 dicembre (26 December Bank Holiday), 박싱데이
 
@@ -142,7 +142,7 @@ No. Le indicazioni ufficiali di GOV.UK, del Governo scozzese e di nidirect confe
 
 ## Cita questa pagina
 
-Mimirwiki. "Boxing Day." Versione 74abe7e5, 2026-12-23. https://mimirwiki.com/it/wiki/boxing-day
+Mimirwiki. "Boxing Day." Versione d1e8d1c8, 2026-12-23. https://mimirwiki.com/it/wiki/boxing-day
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/boxing-day](https://mimirwiki.com/it/wiki/boxing-day)

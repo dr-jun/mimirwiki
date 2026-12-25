@@ -4,7 +4,7 @@ subtitle: "Concept de portabilité du contexte entre agents et initiative sector
 canonical_url: https://mimirwiki.com/fr/wiki/interoperable-context
 language: fr
 page_class: concept
-revision_sha256: b40bcce678b599294131eddf2db4edfbf9366ae102d4ab5a19b747b8f8dd6fbe
+revision_sha256: d8a3da6c73ba89d09b52694f582bf303f9ccabee78b65febd1ee0b45ae910b7f
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Le contexte interopérable désigne une approche et une initiative lancée le 7 décembre 2026 par OpenAI, Notion, Microsoft et NVIDIA pour permettre aux utilisateurs de partager des bases de connaissances, des instructions, des compétences et des documents entre agents d’IA. L’initiative s’appuie sur MCP, AGENTS.md, Agent Skills et Agent Plugins et précise que les historiques de conversation, les mémoires personnelles et les informations propriétaires sur les systèmes peuvent rester privés.
 
-Le contexte interopérable (Interoperable Context) consiste à permettre à différents agents et outils d’intelligence artificielle de réutiliser des bases de connaissances, des instructions, des compétences, des extensions et des artefacts partagés grâce à des formats et à des protocoles communs. Le 7 décembre 2026, OpenAI, Notion, Microsoft et NVIDIA ont publié une lettre ouverte commune dans laquelle ils s’engagent à étendre les standards existants et à élaborer de nouveaux standards communs…
+Le Contexte interopérable consiste à permettre à différents agents et outils d'intelligence artificielle de réutiliser des bases de connaissances, des instructions, des compétences, des plugins et des artefacts partagés grâce à des formats et protocoles communs. Le 7 décembre 2026, OpenAI, Notion, Microsoft et NVIDIA ont publié une lettre ouverte conjointe s'engageant à élargir les normes existantes et à développer de nouvelles normes de contexte partagé.
 
 **Aussi connu sous le nom de:** Initiative pour un contexte interopérable (Interoperable Context Initiative), Portabilité du contexte entre agents d’IA
 
@@ -119,7 +119,7 @@ Non. Au 8 décembre 2026, seule la lettre d’engagement commune a été publié
 
 ## Citer cette page
 
-Mimirwiki. "Contexte interopérable." Version b40bcce6, 2026-12-08. https://mimirwiki.com/fr/wiki/interoperable-context
+Mimirwiki. "Contexte interopérable." Version d8a3da6c, 2026-12-08. https://mimirwiki.com/fr/wiki/interoperable-context
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/interoperable-context](https://mimirwiki.com/fr/wiki/interoperable-context)

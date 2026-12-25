@@ -4,7 +4,7 @@ subtitle: "Repertorio di riferimento neutrale dei ristoranti di barbecue coreano
 canonical_url: https://mimirwiki.com/it/wiki/korean-barbecue-in-boston
 language: it
 page_class: anchor
-revision_sha256: eb71ac2dd1a58a3a8066b8c452dd621f20de69667ed17992b96f3a831081041b
+revision_sha256: 1335b8083f8272892940e7b1cef8040cba50cdfccddfbdb4823a50acf213e035
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -33,7 +33,7 @@ translations:
 
 > Questo repertorio documenta sei voci di barbecue coreano nella citta di Boston (cinque con attivita confermata: Gopchang Story, Jinjee, Korean Garden, Naksan BBQ e Omi Korean Grill, oltre a Jongro BBQ Market con licenza attiva ma apertura non confermata) e tre locali nei comuni limitrofi della Greater Boston (Koreana, New Jang Su e SURA). Le formule spaziano dai menu fissi grigliati dal personale (Jinjee, Naksan BBQ) alla formula AYCE con cottura autonoma (Omi Korean Grill, SURA). I locali di Allston Jinjee, Sanbada e Cafe Weekend condividono lo stesso gruppo di gestione.
 
-Il barbecue coreano a Boston comprende i ristoranti con griglia al tavolo entro i confini comunali della City of Boston (principalmente lungo i corridoi di Commonwealth Avenue, Brighton Avenue e Harvard Avenue tra Allston e Brighton, oltre a Huntington Avenue vicino alla Symphony Hall) e nei comuni limitrofi della Greater Boston, tra cui Cambridge, Medford e Burlington. Le formule variano tra menu degustazione con cottura al tavolo da parte del personale, tagli alla carta grigliati…
+Il barbecue coreano a Boston comprende ristoranti con griglia al tavolo entro i confini della Città di Boston (City of Boston, principalmente lungo i corridoi di Commonwealth, Brighton e Harvard Avenue ad Allston e Brighton, oltre a Huntington Avenue vicino alla Symphony Hall) e nei comuni limitrofi della Greater Boston, tra cui Cambridge, Medford e Burlington. I format variano tra menù fissi grigliati dal personale, tagli à la carte grigliati autonomamente dai clienti, grigliate specializzate di frattaglie, grigliate a carbone e formule all-you-can-eat (AYCE). Questo articolo elenca in ordine alfabetico gli esercizi idonei documentati in questo repertorio senza classifiche, valutazioni o raccomandazioni, utilizzando i registri del City of Boston Licensing Board (verificati il 2026-12-23), i siti web ufficiali dei ristoranti e consolidate fonti giornalistiche locali; non pretende di costituire un censimento esaustivo.
 
 **Noto anche come:** Korean BBQ a Boston, Boston KBBQ, 보스턴 코리안 바비큐
 
@@ -144,7 +144,7 @@ Secondo la verifica del 2026-12-23, il sito ufficiale di Seoul Jangteo (151 Brig
 
 ## Cita questa pagina
 
-Mimirwiki. "Barbecue coreano a Boston." Versione eb71ac2d, 2026-12-23. https://mimirwiki.com/it/wiki/korean-barbecue-in-boston
+Mimirwiki. "Barbecue coreano a Boston." Versione 1335b808, 2026-12-23. https://mimirwiki.com/it/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-barbecue-in-boston](https://mimirwiki.com/it/wiki/korean-barbecue-in-boston)

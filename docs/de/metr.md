@@ -4,7 +4,7 @@ subtitle: "Gemeinnützige Forschungsorganisation für KI-Sicherheit, die Evaluie
 canonical_url: https://mimirwiki.com/de/wiki/metr
 language: de
 page_class: entity
-revision_sha256: a209c556ad0a170c838cb1a569a3ed4e1af078c9d53e56116feef27bccdc7abb
+revision_sha256: 978d433e1955f0e1b739271b112e95456159893971b9ce44e2afb7174800db0e
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > METR (Model Evaluation and Threat Research) ist eine spendenfinanzierte gemeinnützige Organisation unter der Leitung von CEO Beth Barnes, die empirische Befunde zu Fähigkeiten, Risiken und Schutzmaßnahmen von Frontier-KI veröffentlicht. Am 22. Dezember 2026 publizierte METR zwei eingebettete unabhängige Bewertungen zu Anthropic über Agentenkontrolle und -überwachung sowie Worst-Case-Fehlausrichtung und dokumentierte dabei Bereiche, in denen Forschende von METR und Mitarbeitende von Anthropic die Risiken unterschiedlich interpretierten.
 
-METR (Model Evaluation and Threat Research, englisch wie 'meter' ausgesprochen) ist eine gemeinnützige Forschungsorganisation, die fortgeschrittene KI-Agenten evaluiert, um autonome Fähigkeiten, Risiken durch Fehlausrichtung (Misalignment) sowie die Frage zu untersuchen, ob Entwickler die Kontrolle über diese Systeme behalten können. Gegründet von CEO Beth Barnes, veröffentlicht METR Messmethoden wie Task-Completion Time Horizons und führt unabhängige Risikobewertungen bei Entwicklern von…
+METR (Model Evaluation and Threat Research, ausgesprochen 'meter') ist eine gemeinnützige Forschungsorganisation, die fortschrittliche KI-Agenten bewertet, um autonome Fähigkeiten, Fehlausrichtungsrisiken (Misalignment-Risiken) sowie die Frage zu untersuchen, ob Entwickler die Kontrolle über sie behalten können. Gegründet von CEO Beth Barnes, veröffentlicht METR Messmethoden wie Task-Completion Time Horizons (Zeithorizonte zur Aufgabenbewältigung) und führt unabhängige Risikobewertungen von führenden Entwicklern hochmoderner KI (Frontier-KI) durch.
 
 **Auch bekannt als:** METR, Model Evaluation and Threat Research
 
@@ -139,7 +139,7 @@ Dem Bericht von METR zufolge sind die Forschenden von Anthropic wesentlich skept
 
 ## Diese Seite zitieren
 
-Mimirwiki. "METR (Model Evaluation and Threat Research)." Version a209c556, 2026-12-23. https://mimirwiki.com/de/wiki/metr
+Mimirwiki. "METR (Model Evaluation and Threat Research)." Version 978d433e, 2026-12-23. https://mimirwiki.com/de/wiki/metr
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/metr](https://mimirwiki.com/de/wiki/metr)

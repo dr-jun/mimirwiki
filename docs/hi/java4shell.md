@@ -4,7 +4,7 @@ subtitle: "OpenJDK HotSpot के C2 JIT कंपाइलर में x86-64 
 canonical_url: https://mimirwiki.com/hi/wiki/java4shell
 language: hi
 page_class: concept
-revision_sha256: 562886252398befa73cfe2939319114c6971052e9ab2a37e752daa2ad0c6a331
+revision_sha256: 46894606e035e84ee1a0e918df10edefe05e24527791018390945242f54990e9
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > CVE-2026-114938 में Base64 डिकोडिंग के दौरान लंबाई की गणना में अंडरफ़्लो होता है, जिससे डिकोडर हीप पर आवंटित बफ़र की सीमा से बाहर लिख सकता है। Oracle को इसकी सूचना Calif.io के Quang Luong और Albert Yang ने दी। इसके CVSS स्कोर v4.0 में 9.2 (अत्यंत गंभीर) और v3.1 में 8.1 (उच्च) हैं। यह AVX-512 VBMI वाले x86-64 प्रोसेसर पर OpenJDK और Oracle Java SE के 17.0.6 से शुरू होने वाले 17 संस्करणों तथा 21, 25 और 27 शृंखलाओं को प्रभावित करती है। Oracle GraalVM 8u511b33-perf भी प्रभावित है। OpenJDK ने 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 और 27.0.1.0.3 में इसे ठीक किया।
 
-Java4Shell (CVE-2026-114938) हीप-आधारित बफ़र ओवरफ़्लो की एक अत्यंत गंभीर भेद्यता है। यह AVX-512 VBMI निर्देशों का समर्थन करने वाले x86-64 प्रोसेसर पर OpenJDK HotSpot वर्चुअल मशीन के C2 जस्ट-इन-टाइम (JIT) कंपाइलर में `java.util.Base64.Decoder` के इंट्रिन्सिक को प्रभावित करती है। इसका खुलासा 17 नवंबर 2026 को नियमित चक्र से अलग जारी OpenJDK भेद्यता परामर्श और Oracle के Critical Security Patch Update के ज़रिए हुआ। विकृत Base64 इनपुट से कोई दूरस्थ हमलावर बिना प्रमाणीकरण के Java हीप में पास के…
+Java4Shell (जिसे CVE-2026-114938 के रूप में ट्रैक किया गया है) AVX-512 VBMI इंस्ट्रक्शन सेट का समर्थन करने वाले x86-64 प्रोसेसर पर java.util.Base64.Decoder के लिए OpenJDK HotSpot Virtual Machine के C2 Just-In-Time (JIT) कंपाइलर इंट्रिंसिक में एक गंभीर हीप-आधारित बफर ओवरफ्लो सुभेद्यता है। 17 नवंबर, 2026 को एक आउट-ऑफ-बैंड OpenJDK Vulnerability Advisory और एक Oracle Critical Security Patch Update के माध्यम से प्रकट की गई यह खामी अप्रमाणित रिमोट हमलावरों को गलत स्थान पर रखे गए पैडिंग कैरेक्टर ('=') युक्त विशेष रूप से तैयार किए गए Base64 पेलोड को भेजकर आसन्न Java हीप ऑब्जेक्ट्स को दूषित करने की अनुमति देती है - जिससे डिनायल ऑफ सर्विस (DoS), प्रमाणीकरण बाईपास, या प्री-ऑथेंटिकेशन रिमोट कोड एक्जीक्यूशन (RCE) हो सकता है।
 
 **अन्य नाम:** CVE-2026-114938, Java4Shell, OpenJDK AVX-512 Base64 हीप ओवरफ़्लो, RHSB-2026-018
 
@@ -135,7 +135,7 @@ AVX-512 VBMI वाले Base64 डिकोडर में विकृत �
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Java4Shell (CVE-2026-114938)." संस्करण 56288625, 2026-11-24. https://mimirwiki.com/hi/wiki/java4shell
+Mimirwiki. "Java4Shell (CVE-2026-114938)." संस्करण 46894606, 2026-11-24. https://mimirwiki.com/hi/wiki/java4shell
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/java4shell](https://mimirwiki.com/hi/wiki/java4shell)

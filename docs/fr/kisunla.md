@@ -4,7 +4,7 @@ subtitle: "Anticorps monoclonal anti-amyloïde indiqué dans la maladie d'Alzhei
 canonical_url: https://mimirwiki.com/fr/wiki/kisunla
 language: fr
 page_class: entity
-revision_sha256: e366f9b986f7e70d5fc8a2fb7b6e638e9c1328d9b68e320b95a7a654a3746136
+revision_sha256: 34f9860039908052fc448cd8e5bac1bb46d2ec25155806d9ae56e65939a3c898
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Approuvé pour la première fois par la FDA américaine le 2 juillet 2024 (BLA 761248), Kisunla a obtenu l'autorisation du ministère sud-coréen de la Sécurité alimentaire et pharmaceutique (MFDS) le 23 décembre 2026, devenant le deuxième anticorps anti-amyloïde homologué en Corée du Sud après Leqembi. Les principaux risques incluent les anomalies d'imagerie liées à l'amyloïde (ARIA-E et ARIA-H), qui font l'objet d'un avertissement encadré sur la notice américaine ; Lilly Korea vise un lancement au premier trimestre 2027, tandis que le prix national et la prise en charge par l'assurance maladie n'ont pas été divulgués.
 
-Kisunla (dénomination commune : donanémab ; dénomination officielle aux États-Unis : donanemab-azbt) est un anticorps monoclonal dirigé contre la protéine bêta-amyloïde, développé par Eli Lilly afin de ralentir la progression clinique chez les adultes atteints de la maladie d'Alzheimer à un stade précoce, plus précisément au stade de trouble cognitif léger ou de démence légère avec une pathologie bêta-amyloïde confirmée. Il cible les plaques amyloïdes agrégées dans le cerveau et est administré…
+Kisunla (dénomination commune : donanémab ; dénomination officielle aux États-Unis : donanemab-azbt) est un anticorps monoclonal dirigé contre la bêta-amyloïde, développé par Eli Lilly pour ralentir la progression clinique chez les adultes atteints de la maladie d'Alzheimer à un stade précoce, plus précisément d'un trouble cognitif léger ou d'une démence légère avec une pathologie bêta-amyloïde confirmée. Il cible les plaques amyloïdes agrégées dans le cerveau et est administré par perfusion intraveineuse toutes les quatre semaines.
 
 **Aussi connu sous le nom de:** Kisunla, donanémab, donanemab-azbt, LY3002813, 키썬라, 키썬라주
 
@@ -164,7 +164,7 @@ Chosun Biz rapporte que Lilly Korea vise un lancement de Kisunla au premier trim
 
 ## Citer cette page
 
-Mimirwiki. "Kisunla (donanémab)." Version e366f9b9, 2026-12-24. https://mimirwiki.com/fr/wiki/kisunla
+Mimirwiki. "Kisunla (donanémab)." Version 34f98600, 2026-12-24. https://mimirwiki.com/fr/wiki/kisunla
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/kisunla](https://mimirwiki.com/fr/wiki/kisunla)

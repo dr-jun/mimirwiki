@@ -4,7 +4,7 @@ subtitle: "Lei federal dos Estados Unidos que altera os procedimentos de avalia�
 canonical_url: https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act
 language: pt
 page_class: entity
-revision_sha256: 6da32a47db4edf02868f2bb1910ad30259dcc14cab98e595924f60d7e15324e9
+revision_sha256: 5de16a53d27fde1dcf29a8e7373b9bffe689dc80140b3498a25ae931b282f363
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > A Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026 (H.R. 2347, BAAJA) é uma lei federal sobre licenciamento e energia, sancionada em 3 de dezembro de 2026. Altera a Lei Nacional de Política Ambiental, a Lei da Água Limpa, a Lei de Espécies Ameaçadas, a Lei Federal de Energia Elétrica e a Lei Nacional de Preservação Histórica. Fixa prazos de 150 dias para determinadas impugnações judiciais, amplia para 10 anos a vigência máxima das licenças do NPDES e estabelece regras de alocação dos custos do fornecimento de energia elétrica a centros de dados.
 
-A Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026 (Bipartisan American Affordability and Jobs Act of 2026, BAAJA, H.R. 2347) é uma lei federal dos Estados Unidos sancionada em 3 de dezembro de 2026 que altera os procedimentos federais de licenciamento, avaliação ambiental, transmissão de energia elétrica e revisão judicial. Aprovada pelo 119º Congresso, a lei contém três divisões que tratam da legislação ambiental, da infraestrutura energética e da exclusão tributária de…
+A Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026 (BAAJA, H.R. 2347) é uma lei federal dos Estados Unidos sancionada em 3 de dezembro de 2026, que revisa os procedimentos federais de licenciamento, avaliação ambiental, transmissão de eletricidade e revisão judicial. Aprovada pelo 119.º Congresso, contém três divisões que abrangem leis ambientais, infraestrutura energética e uma isenção fiscal para indenizações por danos decorrentes de contato sexual.
 
 **Também conhecido como:** BAAJA, H.R. 2347, Bipartisan American Affordability and Jobs Act
 
@@ -125,7 +125,7 @@ O H.R. 2347 foi aprovado originalmente com o título Survivor Justice Tax Preven
 
 ## Citar esta página
 
-Mimirwiki. "Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026." Versão 6da32a47, 2026-12-07. https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act
+Mimirwiki. "Lei Bipartidária dos EUA sobre Custo de Vida e Empregos de 2026." Versão 5de16a53, 2026-12-07. https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/pt/wiki/bipartisan-american-affordability-and-jobs-act)

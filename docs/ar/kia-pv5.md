@@ -4,7 +4,7 @@ subtitle: "أول مركبة كهربائية مخصصة ضمن مفهوم ما 
 canonical_url: https://mimirwiki.com/ar/wiki/kia-pv5
 language: ar
 page_class: entity
-revision_sha256: f42a161a070c0ccbee1ab7e1a038453d1dd8cf6ce6857b4cd2a450c413717d75
+revision_sha256: 3578f46ecf7ec8ff39e42e44faebeb9b68383390240959767c51dd21097957e9
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > كيا PV5 هي أول مركبة كهربائية مخصصة ضمن فئة «منصة ما وراء المركبات» (PBV) من كيا، وتعتمد على منصة E-GMP.S وتُصنّع في مصنع هواسونغ EVO Plant East. بدأت العقود المحلية في 2025-06-10 بطرازي الركاب والشحن الطويل، وفي 2026-12-22 أضافت كيا طراز الشحن ذا السقف المرتفع بسعة 5,165 لتراً، ليرتفع إجمالي التشكيلة المعلنة إلى 11 فئة.
 
-تُعد كيا PV5 (Kia PV5) أول مركبة كهربائية مخصصة متوسطة الحجم ضمن مفهوم «منصة ما وراء المركبات» (Platform Beyond Vehicle - PBV) من شركة كيا (Kia Corporation)، وهي مبنية على بنية E-GMP.S المخصصة (المنصة المعيارية العالمية الكهربائية للخدمات) وتُصنّع في مصنع EVO Plant East التابع لمجمع أوتولاند هواسونغ (AutoLand Hwaseong) في كوريا الجنوبية. افتتحت كيا باب العقود المحلية الأولية لطرازي الركاب بـ 5 مقاعد (Passenger 5-seater 2-3-0) والشحن الطويل (Cargo Long) في 2025-06-10، وبدأ وصول المركبات إلى…
+تُعد كيا PV5 (Kia PV5) أول مركبة كهربائية مخصصة متوسطة الحجم من فئة Platform Beyond Vehicle (PBV) من شركة كيا (Kia Corporation)، وهي مبنية على بنية E-GMP.S (Electric-Global Modular Platform for Service) المخصصة ويتم تصنيعها في مصنع EVO Plant East التابع لمجمع AutoLand Hwaseong في كوريا الجنوبية. فتحت كيا العقود المحلية الأولية لطرازي Passenger ذي 5 مقاعد (2-3-0) وCargo Long في 2025-06-10، وبدأ وصول المركبات إلى أوروبا في أواخر عام 2025. وفي 2026-12-22، فتحت كيا العقود المحلية لطراز PV5 Cargo High-Roof، مما وسع تشكيلة PV5 المعلنة إلى 11 فئة، بما في ذلك الطرازات المانحة وطراز Open Bed.
 
 **يُعرف أيضاً بـ:** ذا كيا PV5 (The Kia PV5), PV5 كارغو ذات السقف المرتفع (PV5 Cargo High-Roof), كيا PBV (Kia PBV)
 
@@ -176,7 +176,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "كيا PV5 (Kia PV5)." الإصدار f42a161a, 2026-12-24. https://mimirwiki.com/ar/wiki/kia-pv5
+Mimirwiki. "كيا PV5 (Kia PV5)." الإصدار 3578f46e, 2026-12-24. https://mimirwiki.com/ar/wiki/kia-pv5
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/kia-pv5](https://mimirwiki.com/ar/wiki/kia-pv5)

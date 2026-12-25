@@ -4,7 +4,7 @@ subtitle: "NMDA-Rezeptor-Antagonist-Nasenspray (Schedule III) zur Behandlung von
 canonical_url: https://mimirwiki.com/de/wiki/esketamine
 language: de
 page_class: entity
-revision_sha256: 09a58ba43f901f503539bdf06d616d4dc17e636764dfc8c455ceb9a2c64b0873
+revision_sha256: 70e7ee234d8941f05be289c8fe072c2996250c7a34ac5d8c1f71d3aab8f20094
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Nach der Erstzulassung durch die US-Arzneimittelbehörde FDA als Markenpräparat Spravato (NDA 211243, Janssen Pharmaceuticals) am 5. März 2019 ist Esketamin für Erwachsene mit therapieresistenter Depression (TRD) als Monotherapie oder in Kombination mit einem oralen Antidepressivum sowie zur Behandlung depressiver Symptome bei Erwachsenen mit Major Depression (MDD) mit akuten Suizidgedanken oder suizidalem Verhalten zusammen mit einem oralen Antidepressivum zugelassen. Am 21. Dezember 2026 ließ die FDA das erste generische Esketamin-Nasenspray (Hikma Pharmaceuticals USA, Inc.) ausschließlich in Kombination mit einem oralen Antidepressivum für beide Anwendungsgebiete bei Erwachsenen zu, wobei dieselben REMS-Auflagen und derselbe umrahmte Warnhinweis (Boxed Warning) gelten.
 
-Esketamin (Handelsname Spravato, formuliert als Esketaminhydrochlorid-Nasenspray) ist das S-Enantiomer von racemischem Ketamin und ein nicht-selektiver, nicht-kompetitiver N-Methyl-D-Aspartat-(NMDA-)Rezeptor-Antagonist. Es ist in den Vereinigten Staaten als kontrolliertes, verschreibungspflichtiges Arzneimittel der Kategorie Schedule III zugelassen und wird ausschließlich in zertifizierten medizinischen Einrichtungen im Rahmen eines Programms zur Risikobewertung und Risikominderung (Risk…
+Esketamin (Markenname Spravato, formuliert als Esketaminhydrochlorid-Nasenspray) ist das S-Enantiomer von racemischem Ketamin und ein nicht-selektiver, nicht-kompetitiver N-Methyl-D-Aspartat-(NMDA)-Rezeptorantagonist. In den Vereinigten Staaten als kontrolliertes verschreibungspflichtiges Arzneimittel der Kategorie Schedule III zugelassen, wird es intranasal ausschließlich innerhalb zertifizierter medizinischer Einrichtungen im Rahmen eines Programms zur Risikobewertung und Risikominderung (Risk Evaluation and Mitigation Strategy, REMS) verabreicht.
 
 **Auch bekannt als:** Esketamin, Esketaminhydrochlorid, Spravato, NDA 211243, 에스케타민, 스프라바토
 
@@ -152,7 +152,7 @@ Mit Stand der auf dieser Seite angezeigten Aktualisierung vom 21. Dezember 2026 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Esketamin (Spravato)." Version 09a58ba4, 2026-12-24. https://mimirwiki.com/de/wiki/esketamine
+Mimirwiki. "Esketamin (Spravato)." Version 70e7ee23, 2026-12-24. https://mimirwiki.com/de/wiki/esketamine
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/esketamine](https://mimirwiki.com/de/wiki/esketamine)

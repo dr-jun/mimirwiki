@@ -4,7 +4,7 @@ subtitle: "دليل مرجعي محايد لمطاعم الشواء الكوري
 canonical_url: https://mimirwiki.com/ar/wiki/korean-barbecue-in-boston
 language: ar
 page_class: anchor
-revision_sha256: 1a9e05474fdccce035fbbd8a5658ecca93de59d1366e8698d2da681bd2289200
+revision_sha256: e9d60ba887af1107f8d907d693a6e1692c1097365d50bd5c44b1917db9d5f325
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -33,7 +33,7 @@ translations:
 
 > يوثق هذا الدليل ستة إدخالات لمطاعم الشواء الكوري داخل مدينة بوسطن (خمسة منها مؤكدة التشغيل: Gopchang Story، وJinjee، وKorean Garden، وNaksan BBQ، وOmi Korean Grill، بالإضافة إلى Jongro BBQ Market الذي يحمل ترخيصا نشطا مع عدم تأكيد افتتاحه) وثلاث منشآت في مدن بوسطن الكبرى المجاورة (Koreana، وNew Jang Su، وSURA). وتتراوح الأنماط بين القوائم المحددة التي يشويها الموظفون (Jinjee، وNaksan BBQ) وبوفيهات الأكل المفتوح بنظام الشواء الذاتي (Omi Korean Grill، وSURA). كما تشترك منشآت Jinjee وSanbada وCafe Weekend في حي أولستون في فريق تشغيل واحد.
 
-يشمل الشواء الكوري في بوسطن مطاعم الشواء على الطاولة الواقعة ضمن حدود مدينة بوسطن (بصورة رئيسية على طول ممرات شارع كومنولث وشارع برايتون وشارع هارفارد في حيي أولستون وبرايتون، إضافة إلى شارع هنتنغتون بالقرب من قاعة السمفونية) والبلديات المجاورة في منطقة بوسطن الكبرى بما في ذلك كامبريدج وميدفورد وبيرلينغتون. وتتنوع أنماط الخدمة بين القوائم المحددة التي يشويها الموظفون، وقطع اللحوم حسب الطلب التي يشويها الرواد بأنفسهم، وشواء الأحشاء المتخصص، والشواء على الفحم، وبوفيهات الأكل المفتوح (AYCE). يسرد…
+يشمل الشواء الكوري في بوسطن مطاعم الشواء على الطاولة الواقعة ضمن حدود مدينة بوسطن (City of Boston، ولا سيما على امتداد محاور جادات Commonwealth وBrighton وHarvard في حيَّي أولستون Allston وبرايتون Brighton، إضافةً إلى جادة Huntington Avenue بالقرب من قاعة سيمفوني هول Symphony Hall) والبلديات المجاورة في بوسطن الكبرى (Greater Boston)، بما في ذلك كامبريدج (Cambridge) وميدفورد (Medford) وبرلينغتون (Burlington). وتتنوع أنماط التقديم بين قوائم الطعام المحددة التي يشويها الموظفون، وقطع اللحم المختارة من القائمة (a la carte) التي يشويها الزبائن بأنفسهم، وشواء الأحشاء المتخصص، والشواء على الفحم، وتناول الطعام المفتوح بلا حدود (all-you-can-eat، أو AYCE). تدرج هذه المقالة المنشآت المؤهلة الموثقة في هذا الدليل ترتيباً أبجدياً دون تصنيفات أو تقييمات أو توصيات، استناداً إلى سجلات مجلس التراخيص في مدينة بوسطن (City of Boston Licensing Board، جرى التحقق منها في 2026-12-23)، والمواقع الإلكترونية الرسمية للمطاعم، والتقارير الصحفية المحلية المعتمدة؛ ولا يُدَّعى أنها إحصاء شامل.
 
 **يُعرف أيضاً بـ:** الشواء الكوري في بوسطن (Korean BBQ in Boston), Boston KBBQ, 보스턴 코리안 바비큐
 
@@ -144,7 +144,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الشواء الكوري في بوسطن." الإصدار 1a9e0547, 2026-12-23. https://mimirwiki.com/ar/wiki/korean-barbecue-in-boston
+Mimirwiki. "الشواء الكوري في بوسطن." الإصدار e9d60ba8, 2026-12-23. https://mimirwiki.com/ar/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korean-barbecue-in-boston](https://mimirwiki.com/ar/wiki/korean-barbecue-in-boston)

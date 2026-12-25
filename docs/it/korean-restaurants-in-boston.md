@@ -4,7 +4,7 @@ subtitle: "Elenco alfabetico non esaustivo dei ristoranti coreani documentati ne
 canonical_url: https://mimirwiki.com/it/wiki/korean-restaurants-in-boston
 language: it
 page_class: anchor
-revision_sha256: df5300ee9ed252f9487779732e406b4da7d3233ed01f1bfe8c59b3603307ae18
+revision_sha256: ab1a20dfdce2996d31e98e56f738766b97b1f93905a6a9d4724f743b4fb4e6d6
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -33,7 +33,7 @@ translations:
 
 > Questo elenco comprende 27 locali coreani e fusion coreani entro i confini comunali della Città di Boston (non si tratta di un censimento esaustivo), distribuiti tra Allston, Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, Seaport, Symphony/Fenway e West Roxbury. Le voci includono Sanbada, Jinjee, Seoul Jangteo, Seoul Tteokbokki, Nowon Seaport, Gangnam Spice, Bibim Box, Banchan & Co, tre sedi di BB.Q Chicken e Jongro BBQ Market (licenza attiva, apertura non confermata). Sanbada, Jinjee e Cafe Weekend condividono lo stesso gruppo di gestione.
 
-I ristoranti coreani a Boston si concentrano principalmente lungo Harvard Avenue, Brighton Avenue e Commonwealth Avenue nel quartiere di Allston, con ulteriori locali situati a Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, nel Seaport District, vicino alla Symphony Hall e a West Roxbury. Le tipologie comprendono locali specializzati in stufati di tofu, trattorie sino-coreane e di zuppe, catene di pollo fritto, negozi di tteokbokki e street food, cucina fusion…
+I ristoranti coreani a Boston si concentrano principalmente lungo Harvard Avenue, Brighton Avenue e Commonwealth Avenue ad Allston, con ulteriori locali a Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, nel Seaport District, vicino alla Symphony Hall e a West Roxbury. I formati includono locali specializzati in stufato di tofu, trattorie di zuppe e cucina coreano-cinese, catene di pollo fritto, negozi di tteokbokki e cibo di strada, cucina fusion coreano-messicana, menù completi cotti in forno di mattoni, barbecue coreano e ristoranti per la cena con servizio completo. Questo elenco neutrale e non esaustivo riporta in ordine alfabetico 27 voci della Città di Boston (inclusi i registri di licenze attive la cui apertura o operatività non è confermata) senza classifiche, valutazioni o recensioni, verificato il 2026-12-23.
 
 **Noto anche come:** Ristoranti coreani di Boston, Ristoranti coreani ad Allston, 보스턴 한식당
 
@@ -162,7 +162,7 @@ La tabella principale copre 27 voci situate entro i confini della Città di Bost
 
 ## Cita questa pagina
 
-Mimirwiki. "Ristoranti coreani a Boston." Versione df5300ee, 2026-12-23. https://mimirwiki.com/it/wiki/korean-restaurants-in-boston
+Mimirwiki. "Ristoranti coreani a Boston." Versione ab1a20df, 2026-12-23. https://mimirwiki.com/it/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-restaurants-in-boston](https://mimirwiki.com/it/wiki/korean-restaurants-in-boston)

@@ -4,7 +4,7 @@ subtitle: "Régime saisonnier des pluies et des chutes de neige, normales climat
 canonical_url: https://mimirwiki.com/fr/wiki/seoul-winter-precipitation
 language: fr
 page_class: concept
-revision_sha256: e9d2df8d48167439d51d1628c7db03b7354621d76a483d897d485437ffaf618a
+revision_sha256: 2dc92fef6da8ee2be8fd949e08a47e99b9b1a2b5058df8a9625327c902909448
 date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > À Séoul, l’hiver (de décembre à février) reçoit en moyenne 67,6 mm de précipitations, soit environ 5 % de la moyenne annuelle de 1 417,9 mm. De faibles écarts de température autour de 0 °C et des différences d’altitude déterminent s’il pleut ou s’il neige. Du 5 au 10 décembre 2026, des thalwegs exceptionnellement persistants ont donné 89,1 mm de précipitations en six jours consécutifs, dépassant le précédent record de quatre jours consécutifs de précipitations en décembre.
 
-Les précipitations hivernales à Séoul comprennent la pluie, la pluie mêlée de neige et la neige qui tombent dans la capitale sud-coréenne de décembre à février. Elles sont régies par la faible humidité habituelle de la saison et par des températures proches du point de congélation dans la colonne d’air. Selon les normales 1991 à 2020 de l’Administration météorologique coréenne (KMA), le cumul hivernal atteint 67,6 mm, soit environ 5 % des précipitations annuelles. Janvier est le mois le plus…
+Les précipitations hivernales à Séoul désignent la pluie, la neige fondue et la neige qui tombent sur la capitale de la Corée du Sud de décembre à février, régies par de faibles normales saisonnières d'humidité et des températures de la colonne d'air proches du point de congélation. Selon les normales de la KMA pour la période de 1991 à 2020, l'hiver totalise 67,6 mm (environ 5 % des précipitations annuelles), janvier étant le mois le plus sec.
 
 **Aussi connu sous le nom de:** 서울의 겨울 강수, Pluie et neige en hiver à Séoul
 
@@ -127,7 +127,7 @@ D’après les normales d’observation saisonnière de la KMA pour 1991 à 2020
 
 ## Citer cette page
 
-Mimirwiki. "Précipitations hivernales à Séoul." Version e9d2df8d, 2026-12-20. https://mimirwiki.com/fr/wiki/seoul-winter-precipitation
+Mimirwiki. "Précipitations hivernales à Séoul." Version 2dc92fef, 2026-12-20. https://mimirwiki.com/fr/wiki/seoul-winter-precipitation
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/seoul-winter-precipitation](https://mimirwiki.com/fr/wiki/seoul-winter-precipitation)

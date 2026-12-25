@@ -4,7 +4,7 @@ subtitle: "منصة بيئات معزولة (Sandbox) قائمة على آلات
 canonical_url: https://mimirwiki.com/ar/wiki/superserve
 language: ar
 page_class: entity
-revision_sha256: 0846e69607a41b89031e8213566ff06682ac31f8f8ea7a9b4b2f6e7092172c1a
+revision_sha256: 1270dee3749baedc53266ddb0e01bbb284d3883474d714fcb2b7854d3e63ac01
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > وفقاً لموقع Superserve ومستودعها على GitHub، تستهدف المنصة أطر تشغيل الوكلاء مثل Claude Code وCodex وCursor وOpenCode وHermes وOpenClaw عبر آلات افتراضية معزولة تُفوتر كخدمة مُدارة تبدأ من 20 دولاراً شهرياً (بالإضافة إلى فترة تجريبية مجانية محدودة). يغطي المستودع المرخص بموجب Apache-2.0 حزم SDKs للعميل، وواجهة سطر الأوامر (CLI)، وخادم MCP، وشفرة وحدة التحكم، ولا يشمل بيئة تشغيل خادم Firecracker المستضافة. وتستند معايير الأداء وادعاءات الامتثال إلى مواد المشروع ولم تخضع لتدقيق مستقل في المصادر المراجعة.
 
-تُعد Superserve منصة سحابية للبيئات المعزولة (Sandbox) مبنية على آلات Firecracker الافتراضية المصغرة (microVMs) لوكلاء الذكاء الاصطناعي (AI) طويلي التشغيل، وتوفر أقراص تخزين دائمة، وإمكانية الإيقاف المؤقت والاستئناف مع الحفاظ على حالة الآلة الافتراضية، وتفريع اللقطات (snapshot forking)، وقواعد حركة البيانات الصادرة (egress rules)، ووسيط أسرار يعمل بتبديل بيانات الاعتماد. يخضع مستودعها العام على GitHub (superserve-ai/superserve) لرخصة Apache-2.0، ويوزع حزم تطوير البرمجيات (SDKs) للغتي…
+تُعد Superserve منصة بيئة معزولة سحابية مبنية على الأجهزة الافتراضية المصغرة من Firecracker لوكلاء الذكاء الاصطناعي (AI) طويلي التشغيل، حيث توفر أقراصاً دائمة، وميزة الإيقاف المؤقت والاستئناف مع الحفاظ على حالة الجهاز الافتراضي، وتفريع اللقطات، وقواعد حركة المرور الصادرة، ووسيط أسرار يعمل بتبديل بيانات الاعتماد. مستودعها العام على GitHub (superserve-ai/superserve) مرخص بموجب Apache-2.0، ويوزع حزم تطوير البرمجيات (SDKs) للغتي TypeScript وPython، وواجهة سطر الأوامر (CLI)، وخادم بروتوكول سياق النموذج (MCP)، ووحدة التحكم عبر الويب، والوثائق.
 
 **يُعرف أيضاً بـ:** superserve-ai/superserve, @superserve/sdk, @superserve/cli, @superserve/mcp
 
@@ -129,7 +129,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Superserve." الإصدار 0846e696, 2026-12-23. https://mimirwiki.com/ar/wiki/superserve
+Mimirwiki. "Superserve." الإصدار 1270dee3, 2026-12-23. https://mimirwiki.com/ar/wiki/superserve
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/superserve](https://mimirwiki.com/ar/wiki/superserve)

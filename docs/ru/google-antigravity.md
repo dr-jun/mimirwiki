@@ -4,7 +4,7 @@ subtitle: "Агентная платформа разработки програ
 canonical_url: https://mimirwiki.com/ru/wiki/google-antigravity
 language: ru
 page_class: entity
-revision_sha256: 64272c6e785cf58adc3dc74ccd354bf613e8b16dd30d967690b04eb814a525af
+revision_sha256: b7259d8f40e4bb25f30bdcf0bae8b7d4b52fbbd7fccbbe3bafcd18eb86b95072
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 18
@@ -33,7 +33,7 @@ translations:
 
 > Представленная 20 ноября 2025 года платформа Google Antigravity объединяет ориентированное на агентов настольное приложение, редактор кода, мобильные приложения, CLI и браузер. В декабре 2026 года Google выпустила версию v2.42.0 (17 декабря), опубликовала информацию об интеграции Gemini Helium (18 декабря) и начала поэтапное развертывание нейросимволического агента с сохранением состояния Security Oversight Agent от Google DeepMind (запись в блоге от 21 декабря; отчет датирован 16 декабря) в персональном режиме Auto mode наряду с требованиями к изолированной среде (sandbox) для CLI.
 
-Google Antigravity - это агентная платформа разработки программного обеспечения от Google, позволяющая разработчикам делегировать задачи по написанию кода автономным ИИ-агентам через настольное приложение, веб-интерфейс, мобильные приложения, интерфейс командной строки CLI (agy) и встроенный браузер. По состоянию на декабрь 2026 года платформа предоставляет размещенные в облаке удаленные агенты (Remote Agents) во всех персональных тарифах, интегрирует модель Gemini Helium и разворачивает агент…
+Google Antigravity - это агентная платформа для разработки программного обеспечения от компании Google, которая позволяет разработчикам делегировать задачи по написанию кода автономным ИИ-агентам через настольное приложение, веб-интерфейс, мобильные приложения, интерфейс командной строки (agy) и встроенный браузер. По состоянию на декабрь 2026 года она предлагает облачные удаленные агенты (Remote Agents) в персональных тарифных планах, интегрирует Gemini Helium и внедряет агент надзора за безопасностью во время выполнения (Security Oversight Agent) от Google DeepMind в персональном автоматическом режиме (Auto).
 
 **Также известно как:** Antigravity App, Antigravity Remote Agents, Antigravity CLI Auto mode, Google DeepMind Security Oversight Agent, 구글 앤티그래비티
 
@@ -182,7 +182,7 @@ Remote Control управляет локальной сессией настол
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Google Antigravity." Версия 64272c6e, 2026-12-23. https://mimirwiki.com/ru/wiki/google-antigravity
+Mimirwiki. "Google Antigravity." Версия b7259d8f, 2026-12-23. https://mimirwiki.com/ru/wiki/google-antigravity
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/google-antigravity](https://mimirwiki.com/ru/wiki/google-antigravity)

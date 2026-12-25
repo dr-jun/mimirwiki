@@ -4,7 +4,7 @@ subtitle: "Règles saisonnières relatives à l’adhérence des pneus et au cha
 canonical_url: https://mimirwiki.com/fr/wiki/colorado-i-70-winter-travel
 language: fr
 page_class: entity
-revision_sha256: b2c6eb0670ffcef06adde1cee889d55684308eba7c11e020389a777d35759ac4
+revision_sha256: dfbf0d423f1eeef399c3ab040e07c13230f4452efe3eae97f9cdab9002774f3b
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Sur le tronçon montagneux de l’I-70 au Colorado, le CDOT applique les règles d’adhérence et de chaînage des véhicules de tourisme entre Morrison et Dotsero du 1er septembre au 31 mai, ainsi que lorsque les conditions météorologiques l’exigent. Les conducteurs peuvent consulter les fermetures, les caméras de circulation et les restrictions de chaînage sur COtrip.org ou se renseigner en appelant le 511. En 2026, la loi HB26-1237 a précisé les exigences légales relatives aux pneus, et la Commission des transports a actualisé les règles encadrant les permis des prestataires en bord de route.
 
-La circulation hivernale sur l’Interstate 70 au Colorado recouvre les règles saisonnières de conduite, les services d’information routière et les opérations de sécurité gérés par le département des Transports du Colorado (Colorado Department of Transportation, CDOT) sur le tronçon montagneux de l’I-70. Du 1er septembre au 31 mai, la réglementation sur l’adhérence des pneus et le chaînage des véhicules de tourisme s’applique entre Morrison et Dotsero. COtrip.org et le 511 fournissent des…
+La circulation hivernale sur l’Interstate 70 au Colorado désigne les règles de conduite saisonnières, les systèmes d’état des routes et les opérations de sécurité gérés par le département des Transports du Colorado (Colorado Department of Transportation, CDOT) sur le corridor montagneux de l’I-70 (I-70 Mountain Corridor). Du 1er septembre au 31 mai, les lois sur l’adhérence et les chaînes pour les véhicules de tourisme (Passenger Vehicle Traction and Chain Laws) s’appliquent entre Morrison et Dotsero, appuyées par des mises à jour en direct sur COtrip.org et via le 511.
 
 **Aussi connu sous le nom de:** Circulation hivernale sur l’I-70 au Colorado, Conduite hivernale sur le tronçon montagneux de l’I-70
 
@@ -136,7 +136,7 @@ La loi HB26-1237, signée le 5 mai 2026, a précisé les exigences légales rela
 
 ## Citer cette page
 
-Mimirwiki. "Circulation hivernale sur l’Interstate 70 au Colorado." Version b2c6eb06, 2026-12-11. https://mimirwiki.com/fr/wiki/colorado-i-70-winter-travel
+Mimirwiki. "Circulation hivernale sur l’Interstate 70 au Colorado." Version dfbf0d42, 2026-12-11. https://mimirwiki.com/fr/wiki/colorado-i-70-winter-travel
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/colorado-i-70-winter-travel](https://mimirwiki.com/fr/wiki/colorado-i-70-winter-travel)

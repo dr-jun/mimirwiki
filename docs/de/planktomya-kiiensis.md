@@ -1,10 +1,10 @@
 ---
 title: "Planktomya kiiensis"
-subtitle: "Kommensale Muschelart der Gezeitenwatten, die 2026 nach DNA- und morphologischen Analysen von der Kii-Halbinsel in Japan als eigenständige Art beschrieben wurde, nachdem kryptische Arten innerhalb des Planktomya-amamiensis-Komplexes…"
+subtitle: "Kommensale Wattmuschelart, 2026 von Japans Kii-Halbinsel neu beschrieben, nachdem DNA- und morphologische Analysen kryptische Arten im Planktomya amamiensis-Komplex trennten"
 canonical_url: https://mimirwiki.com/de/wiki/planktomya-kiiensis
 language: de
 page_class: entity
-revision_sha256: 214b8970923779afc41d6635777fd22dec79b358d2ddfa582434c0bb6477471a
+revision_sha256: 8b90c53e85762926f63fa2d3672b59633e0d3752cf91bf86fddc906260553045
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -117,7 +117,7 @@ Nach der Pressemitteilung der Universität Kyoto vom 9. Oktober 2026 stellte Sci
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Planktomya kiiensis." Version 214b8970, 2026-11-28. https://mimirwiki.com/de/wiki/planktomya-kiiensis
+Mimirwiki. "Planktomya kiiensis." Version 8b90c53e, 2026-11-28. https://mimirwiki.com/de/wiki/planktomya-kiiensis
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/planktomya-kiiensis](https://mimirwiki.com/de/wiki/planktomya-kiiensis)

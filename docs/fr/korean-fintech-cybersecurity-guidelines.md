@@ -4,7 +4,7 @@ subtitle: "Règles de sécurité de la Commission des services financiers et sou
 canonical_url: https://mimirwiki.com/fr/wiki/korean-fintech-cybersecurity-guidelines
 language: fr
 page_class: entity
-revision_sha256: 86f63f43c7b45a1e42b67cc08da549bab91ff24ff77b4b47fde34da09bb7eba4
+revision_sha256: c23a64ff358c34b9b8091233d571eae86f00ea68b52802b3a107d107eb083f60
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Annoncées le 10 décembre 2026 par la Commission sud-coréenne des services financiers (FSC), ces lignes directrices renforcent les contrôles de sécurité des prestataires de services financiers électroniques et des sociétés de financement par investissement en ligne. Depuis fin septembre 2026, 47 cyberincidents ont été signalés dans 40 entreprises, dont 8 cas de transferts non autorisés de fonds d’entreprise totalisant 6 milliards de wons. Les principales mesures comprennent des listes d’adresses IP autorisées, l’authentification obligatoire à deux facteurs, l’arrêt d’urgence des virements dans les services bancaires ouverts, un soutien modulé de l’Institut de sécurité financière et l’élargissement du partage de renseignements sur les menaces via FIRST.
 
-Les lignes directrices sud-coréennes sur la cybersécurité des fintechs regroupent des normes de gestion de la sécurité et des mesures de soutien public annoncées le 10 décembre 2026 par la Commission des services financiers (FSC) à l’intention des prestataires de services financiers électroniques et des sociétés de prêt entre pairs (P2P). Elles renforcent les contrôles d’accès, les dispositifs de protection des services bancaires ouverts et le partage d’informations sur les menaces dans…
+Les lignes directrices sud-coréennes sur la cybersécurité des fintechs sont des normes de gestion de la sécurité et des mesures de soutien public annoncées par la Commission des services financiers (Financial Services Commission, FSC) le 10 décembre 2026 pour les entreprises de finance électronique et de prêt entre particuliers (P2P). Le cadre renforce les contrôles d'accès, les garanties en matière d'open banking et le partage des menaces à l'échelle du secteur.
 
 **Aussi connu sous le nom de:** Lignes directrices coréennes sur la sécurité des fintechs, Lignes directrices de la FSC sur la sécurité des services financiers électroniques
 
@@ -131,7 +131,7 @@ Non. La FSC a indiqué qu’elle visait à finaliser les lignes directrices d’
 
 ## Citer cette page
 
-Mimirwiki. "Lignes directrices sud-coréennes sur la cybersécurité des fintechs." Version 86f63f43, 2026-12-11. https://mimirwiki.com/fr/wiki/korean-fintech-cybersecurity-guidelines
+Mimirwiki. "Lignes directrices sud-coréennes sur la cybersécurité des fintechs." Version c23a64ff, 2026-12-11. https://mimirwiki.com/fr/wiki/korean-fintech-cybersecurity-guidelines
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-fintech-cybersecurity-guidelines](https://mimirwiki.com/fr/wiki/korean-fintech-cybersecurity-guidelines)

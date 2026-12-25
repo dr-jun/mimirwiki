@@ -4,7 +4,7 @@ subtitle: "डेस्कटॉप ऐप, वेब, मोबाइल, CLI �
 canonical_url: https://mimirwiki.com/hi/wiki/google-antigravity
 language: hi
 page_class: entity
-revision_sha256: e681d276eaebc5b88c9067a99004cb94dc7aa7deceb82dcb5fc0cc9223561a92
+revision_sha256: 57da0c89f06673207c19d40e4de4457c391f8edb6724d20163769aeb23de8ed5
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 18
@@ -33,7 +33,7 @@ translations:
 
 > 20 नवंबर, 2025 को पेश किया गया गूगल एंटीग्रैविटी (Google Antigravity) एक एजेंट-प्रथम डेस्कटॉप ऐप, एडिटर, मोबाइल ऐप्स, CLI और ब्राउज़र को जोड़ता है। दिसंबर 2026 में, गूगल ने v2.42.0 (17 दिसंबर) जारी किया, जेमिनी हीलियम (Gemini Helium) एकीकरण प्रकाशित किया (18 दिसंबर), और CLI सैंडबॉक्स आवश्यकताओं के साथ व्यक्तिगत ऑटो मोड में डीपमाइंड के स्टेटफुल न्यूरो-सिम्बोलिक सिक्योरिटी ओवरसाइट एजेंट (ब्लॉग 21 दिसंबर; रिपोर्ट दिनांक 16 दिसंबर) को रोल आउट करना शुरू किया।
 
-गूगल एंटीग्रैविटी (Google Antigravity) गूगल द्वारा विकसित एक एजेंटिक सॉफ्टवेयर डेवलपमेंट प्लेटफॉर्म है, जो डेवलपर्स को डेस्कटॉप ऐप, वेब इंटरफेस, मोबाइल ऐप्स, CLI (agy) और अंतर्निहित ब्राउज़र के माध्यम से स्वायत्त AI एजेंटों को कोडिंग कार्य सौंपने की सुविधा देता है। दिसंबर 2026 की स्थिति के अनुसार, यह व्यक्तिगत प्लान में क्लाउड-होस्टेड रिमोट एजेंट्स (Remote Agents) प्रदान करता है, जेमिनी हीलियम (Gemini Helium) को एकीकृत करता है, और व्यक्तिगत ऑटो मोड (Auto mode) में गूगल डीपमाइंड (Google…
+गूगल एंटीग्रैविटी (Google Antigravity) Google द्वारा विकसित एक एजेंटिक सॉफ्टवेयर डेवलपमेंट प्लेटफॉर्म है जो डेवलपर्स को डेस्कटॉप ऐप, वेब इंटरफेस, मोबाइल ऐप्स, CLI (agy) और बिल्ट-इन ब्राउज़र के माध्यम से स्वायत्त AI एजेंटों को कोडिंग कार्य सौंपने की सुविधा देता है। दिसंबर 2026 तक, यह व्यक्तिगत प्लान में क्लाउड-होस्टेड Remote Agents प्रदान करता है, Gemini Helium को एकीकृत करता है, और व्यक्तिगत Auto मोड में Google DeepMind के रनटाइम Security Oversight Agent को रोल आउट कर रहा है।
 
 **अन्य नाम:** एंटीग्रैविटी ऐप (Antigravity App), एंटीग्रैविटी रिमोट एजेंट्स (Antigravity Remote Agents), एंटीग्रैविटी CLI ऑटो मोड (Antigravity CLI Auto mode), गूगल डीपमाइंड सिक्योरिटी ओवरसाइट एजेंट (Google DeepMind Security Oversight Agent), Google Antigravity
 
@@ -182,7 +182,7 @@ v2.42.0 में विभाजित सेटिंग्स (Preferences, A
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "गूगल एंटीग्रैविटी (Google Antigravity)." संस्करण e681d276, 2026-12-23. https://mimirwiki.com/hi/wiki/google-antigravity
+Mimirwiki. "गूगल एंटीग्रैविटी (Google Antigravity)." संस्करण 57da0c89, 2026-12-23. https://mimirwiki.com/hi/wiki/google-antigravity
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/google-antigravity](https://mimirwiki.com/hi/wiki/google-antigravity)

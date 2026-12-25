@@ -4,7 +4,7 @@ subtitle: "बोस्टन और ग्रेटर बोस्टन क�
 canonical_url: https://mimirwiki.com/hi/wiki/korean-barbecue-in-boston
 language: hi
 page_class: anchor
-revision_sha256: 9af68d1fd33b17d0d09f9e0ccfecf5fb033f72b5631aa542dadb6358036e61e2
+revision_sha256: 0baf3716e79413c30a0dca0d4e8ff7567e7bf3253f59e290a51760b686ab0d9d
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -33,7 +33,7 @@ translations:
 
 > यह निर्देशिका बोस्टन शहर की छह कोरियन बारबेक्यू प्रविष्टियों (पाँच प्रमाणित रूप से संचालित: गोपचांग स्टोरी [Gopchang Story], जिनजी [Jinjee], कोरियन गार्डन [Korean Garden], नाकसान बीबीक्यू [Naksan BBQ], और ओमी कोरियन ग्रिल [Omi Korean Grill], तथा सक्रिय लाइसेंस वाला लेकिन खुलने की अपुष्ट स्थिति वाला जोंगरो बीबीक्यू मार्केट [Jongro BBQ Market]) और ग्रेटर बोस्टन के तीन पड़ोसी प्रतिष्ठानों (कोरियाना [Koreana], न्यू जांग सू [New Jang Su], और सुरा [SURA]) का दस्तावेजीकरण करती है। प्रारूपों में कर्मचारियों द्वारा ग्रिल किए जाने वाले सेट मेन्यू (Jinjee, Naksan BBQ) से लेकर AYCE सेल्फ़-ग्रिलिंग (Omi Korean Grill, SURA) तक शामिल हैं। ऑलस्टन के प्रतिष्ठान Jinjee, सानबादा (Sanbada) और कैफ़े वीकेंड (Cafe Weekend) एक ही संचालन टीम द्वारा चलाए जाते हैं।
 
-बोस्टन में कोरियन बारबेक्यू (Korean barbecue) के अंतर्गत सिटी ऑफ़ बोस्टन (City of Boston) की सीमा के भीतर स्थित टेबलटॉप-ग्रिलिंग रेस्तरां (मुख्य रूप से ऑलस्टन और ब्राइटन के कॉमनवेल्थ, ब्राइटन और हार्वर्ड एवेन्यू कॉरिडोर के साथ-साथ सिम्फनी हॉल के पास हंटिंगटन एवेन्यू) और कैम्ब्रिज, मेडफ़ोर्ड तथा बर्लिंगटन सहित पड़ोसी ग्रेटर बोस्टन (Greater Boston) नगर पालिकाओं के प्रतिष्ठान शामिल हैं। इनके प्रारूपों में कर्मचारियों द्वारा ग्रिल किए जाने वाले सेट मेन्यू, स्वयं ग्रिल किए जाने वाले अला कार्ट (a la…
+बोस्टन में कोरियन बारबेक्यू (Korean barbecue in Boston) के अंतर्गत सिटी ऑफ़ बोस्टन (City of Boston) की सीमाओं के भीतर (मुख्य रूप से ऑलस्टन (Allston) और ब्राइटन (Brighton) के कॉमनवेल्थ (Commonwealth), ब्राइटन (Brighton) और हार्वर्ड एवेन्यू (Harvard Avenue) कॉरिडोर के साथ-साथ सिम्फनी हॉल (Symphony Hall) के पास हंटिंगटन एवेन्यू (Huntington Avenue) पर) और कैम्ब्रिज (Cambridge), मेडफ़ोर्ड (Medford) तथा बर्लिंगटन (Burlington) सहित पड़ोसी ग्रेटर बोस्टन (Greater Boston) नगर पालिकाओं में स्थित टेबलटॉप-ग्रिलिंग रेस्तरां शामिल हैं। इसके प्रारूपों में कर्मचारियों द्वारा ग्रिल किए जाने वाले सेट मेन्यू, स्वयं ग्रिल किए जाने वाले अ ला कार्टे (a la carte) कट्स, विशेष ऑफल (अंग-मांस) ग्रिलिंग, चारकोल ग्रिलिंग और ऑल-यू-कैन-ईट (AYCE) भोजन की विविधता मिलती है। यह लेख इस निर्देशिका में प्रलेखित पात्र प्रतिष्ठानों को सिटी ऑफ़ बोस्टन लाइसेंसिंग बोर्ड (City of Boston Licensing Board) के रिकॉर्ड (2026-12-23 को जांचे गए), आधिकारिक रेस्तरां वेबसाइटों और स्थापित स्थानीय रिपोर्टिंग का उपयोग करते हुए बिना किसी रैंकिंग, रेटिंग या अनुशंसा के वर्णानुक्रम में सूचीबद्ध करता है; इसके पूर्ण गणना होने का दावा नहीं किया जाता है।
 
 **अन्य नाम:** बोस्टन में कोरियन बीबीक्यू (Korean BBQ in Boston), बोस्टन केबीबीक्यू (Boston KBBQ), Korean barbecue in Boston
 
@@ -144,7 +144,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बोस्टन में कोरियन बारबेक्यू (Korean barbecue in Boston)." संस्करण 9af68d1f, 2026-12-23. https://mimirwiki.com/hi/wiki/korean-barbecue-in-boston
+Mimirwiki. "बोस्टन में कोरियन बारबेक्यू (Korean barbecue in Boston)." संस्करण 0baf3716, 2026-12-23. https://mimirwiki.com/hi/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korean-barbecue-in-boston](https://mimirwiki.com/hi/wiki/korean-barbecue-in-boston)

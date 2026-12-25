@@ -4,7 +4,7 @@ subtitle: "Loi fédérale des États-Unis modifiant les procédures d’évaluat
 canonical_url: https://mimirwiki.com/fr/wiki/bipartisan-american-affordability-and-jobs-act
 language: fr
 page_class: entity
-revision_sha256: b195a3d4127359bda7d8bb541d3cb5b30c53bb416418df75b365e27ee2916702
+revision_sha256: dacfa6fe0e34a7985caf0f5bf8599eebcc2732c0fccfce47ddc5bf6c5713ea0c
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Le Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347, BAAJA) est une loi fédérale américaine sur les autorisations et l’énergie, promulguée le 3 décembre 2026. Elle modifie le National Environmental Policy Act, le Clean Water Act, l’Endangered Species Act, le Federal Power Act et le National Historic Preservation Act. Elle fixe à 150 jours le délai de dépôt de certains recours, porte à 10 ans la durée maximale des permis NPDES et instaure des règles de répartition des coûts de l’électricité pour les centres de données.
 
-Le Bipartisan American Affordability and Jobs Act of 2026 (BAAJA, H.R. 2347) est une loi fédérale américaine promulguée le 3 décembre 2026 qui réforme les procédures fédérales d’autorisation, d’évaluation environnementale, de transport de l’électricité et de contrôle juridictionnel. Adoptée par le 119e Congrès, elle comprend trois parties consacrées à la législation environnementale, aux infrastructures énergétiques et à une exclusion fiscale applicable aux indemnités liées à des contacts…
+Le Bipartisan American Affordability and Jobs Act of 2026 (BAAJA, H.R. 2347) est une loi fédérale des États-Unis promulguée le 3 décembre 2026, qui révise les procédures fédérales d'octroi de permis, d'évaluation environnementale, de transport d'électricité et de contrôle juridictionnel. Adoptée par le 119e Congrès, elle comporte trois divisions portant sur les lois environnementales, les infrastructures énergétiques et une exonération fiscale pour les dommages-intérêts liés à des contacts sexuels.
 
 **Aussi connu sous le nom de:** BAAJA, H.R. 2347, Bipartisan American Affordability and Jobs Act
 
@@ -125,7 +125,7 @@ H.R. 2347 a été adopté initialement sous le titre Survivor Justice Tax Preven
 
 ## Citer cette page
 
-Mimirwiki. "Bipartisan American Affordability and Jobs Act of 2026." Version b195a3d4, 2026-12-07. https://mimirwiki.com/fr/wiki/bipartisan-american-affordability-and-jobs-act
+Mimirwiki. "Bipartisan American Affordability and Jobs Act of 2026." Version dacfa6fe, 2026-12-07. https://mimirwiki.com/fr/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/fr/wiki/bipartisan-american-affordability-and-jobs-act)

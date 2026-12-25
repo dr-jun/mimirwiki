@@ -4,7 +4,7 @@ subtitle: "Piattaforma multigiocatore open source sperimentale per agenti IA svi
 canonical_url: https://mimirwiki.com/it/wiki/pi-roam
 language: it
 page_class: entity
-revision_sha256: b6b034754f118076e0ddc1eda9cc9f8cbf0ec0ef967f1302aac647a8d2ae9ca4
+revision_sha256: a93b75c1e0f15e92fbbb4d0a4e55e07b87076580346692729ed02ae38885cc86
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Pi Roam è una piattaforma multigiocatore open source sperimentale per agenti IA rilasciata in public alpha il 21 dicembre 2026 da Earendil Inc., distinta sia dal toolkit sottostante Pi sia dalla stessa Earendil. Ospitata autonomamente (self-hosted) su hardware controllato dall'utente e accessibile via browser, consente ai team di condividere sessioni e plugin creati dagli agenti, sebbene la documentazione ufficiale precisi che non si tratta di un sistema operativo convenzionale e che nella versione alpha non dispone di sandboxing.
 
-Pi Roam è uno spazio di lavoro e una piattaforma open source in versione public alpha rilasciata il 21 dicembre 2026 da Earendil Inc., una società di pubblico beneficio (Public Benefit Corporation) con sede a Vienna, progettata per eseguire, estendere e condividere agenti di intelligenza artificiale tra più partecipanti e dispositivi. La documentazione ufficiale descrive Pi Roam come un "sistema operativo e piattaforma agentica sperimentale" ("experimental agentic operating system and…
+Pi Roam è uno spazio di lavoro e una piattaforma open source in versione alfa pubblica, rilasciati il 2026-12-21 dalla società di pubblico beneficio con sede a Vienna Earendil Inc. per eseguire, estendere e condividere agenti di IA tra più partecipanti e dispositivi. La documentazione ufficiale descrive Pi Roam come un "sistema operativo e piattaforma agentica sperimentale", il che significa che si tratta di un ambiente server e di plugin auto-ospitato e accessibile tramite browser, piuttosto che di un sistema operativo con kernel per uso generico. Pi Roam si basa su Pi, l'infrastruttura minimale open source per agenti di IA creata da Mario Zechner, nonché sul runtime Pi Durable e sul sistema Chord.
 
 **Noto anche come:** Earendil Pi Roam, Pi agentic OS, @earendil-works/pi-roam
 
@@ -137,7 +137,7 @@ No. Earendil dichiara che nella versione alpha del 21 dicembre 2026 gli agenti o
 ## Cronologia
 
 - 2025-08-09: Viene creato il repository GitHub `earendil-works/pi`. [7]
-- 2026-04-01: Mese indicato da TechCrunch e BeantownMV per l'ingresso in Earendil del creatore di Pi, Mario Zechner, insieme a Pi. [1][2]
+- 2026-04: Mario Zechner, creatore di Pi, entra in Earendil portando con sé Pi. [1][2]
 - 2026-07-08: Databricks pubblica il proprio benchmark interno sugli agenti di programmazione confrontando diversi harness, tra cui Pi, Claude Code e Codex. [9]
 - 2026-12-03: I ricercatori presentano il preprint HarnessTax (`arXiv:2612.05657`) che confronta Claude Code, Codex e Pi su quattro benchmark. [8]
 - 2026-12-21: Earendil rilascia Pi Roam in public alpha e annuncia un round di finanziamento seed da 25 milioni di dollari. [1][3]
@@ -156,7 +156,7 @@ No. Earendil dichiara che nella versione alpha del 21 dicembre 2026 gli agenti o
 
 ## Cita questa pagina
 
-Mimirwiki. "Pi Roam." Versione b6b03475, 2026-12-24. https://mimirwiki.com/it/wiki/pi-roam
+Mimirwiki. "Pi Roam." Versione a93b75c1, 2026-12-24. https://mimirwiki.com/it/wiki/pi-roam
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/pi-roam](https://mimirwiki.com/it/wiki/pi-roam)

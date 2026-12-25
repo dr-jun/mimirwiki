@@ -4,7 +4,7 @@ subtitle: "نموذج وواجهة برمجة تطبيقات لتفكيك الص
 canonical_url: https://mimirwiki.com/ar/wiki/ideogram-4-6-layerize
 language: ar
 page_class: entity
-revision_sha256: c40514bf72dd0ee967d8fab3ac8e7fea3fa76065e81db66fe8b141b945067331
+revision_sha256: 9eac281af6b72323636fa2cbd61b3f2833c3d598152b7ac8ce87bb7e95c2168b
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Ideogram 4.6 Layerize هو نموذج وواجهة برمجة تطبيقات لتفكيك الصور من شركة إيديوغرام (Ideogram)، صدر في 2026-12-22، يعمل على تقسيم صورة مسطحة بصيغة JPEG أو PNG أو WebP (حتى 50 ميغابايت) إلى خلفية مُرممة وطبقات عناصر شفافة مزودة بالإحداثيات وترتيب التراكب. يتيح الخيار `editable_text=true` استخراج النصوص المدعومة كطبقات نصية قابلة للتحرير، مع أن تصدير التصميم الكامل بصيغة SVG غير مضمون.
 
-Ideogram 4.6 Layerize هو نموذج وواجهة برمجة تطبيقات (API) لتفكيك الصور أطلقتهما شركة الذكاء الاصطناعي التوليدي إيديوغرام (Ideogram) ومقرها تورونتو في 2026-12-22. يعمل النموذج على تقسيم صورة نقطية مسطحة واحدة (بصيغة JPEG أو PNG أو WebP، بحجم يصل إلى 50 ميغابايت) إلى خلفية مُعاد بناؤها وطبقات عناصر أمامية شفافة ومنفصلة مع بيانات وصفية للمواضع. يظل النص مدمجاً في طبقات الصور افتراضياً، بينما يؤدي ضبط المعامل `editable_text=true` إلى استخراج الحروف القابلة لإعادة البناء كطبقات نصية قابلة للتحرير.…
+يُعد Ideogram 4.6 Layerize نموذجًا لتفكيك الصور وواجهة برمجة تطبيقات (API) أطلقتهما شركة الذكاء الاصطناعي التوليدي Ideogram، ومقرها تورونتو، في 2026-12-22. يعمل النموذج على تقسيم صورة نقطية مسطحة واحدة (بصيغة JPEG أو PNG أو WebP، بحجم يصل إلى 50 ميغابايت) إلى خلفية مُعاد بناؤها وطبقات شفافة منفصلة لعناصر المقدمة مزودة ببيانات وصفية للمواضع. تظل النصوص مدمجة في طبقات الصورة بشكل افتراضي، بينما يؤدي ضبط الإعداد `editable_text=true` إلى استخراج الحروف القابلة لإعادة البناء كطبقات نصية قابلة للتحرير. كما توزع Ideogram النموذج عبر تطبيق الويب الخاص بها ومنصات واجهات برمجة التطبيقات الخارجية مثل Runware.
 
 **يُعرف أيضاً بـ:** Ideogram Layerize, Ideogram 4.6
 
@@ -158,7 +158,7 @@ Ideogram 4.6 Layerize هو نموذج لتفكيك الصور أطلقته شر�
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Ideogram 4.6 Layerize." الإصدار c40514bf, 2026-12-24. https://mimirwiki.com/ar/wiki/ideogram-4-6-layerize
+Mimirwiki. "Ideogram 4.6 Layerize." الإصدار 9eac281a, 2026-12-24. https://mimirwiki.com/ar/wiki/ideogram-4-6-layerize
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/ideogram-4-6-layerize](https://mimirwiki.com/ar/wiki/ideogram-4-6-layerize)

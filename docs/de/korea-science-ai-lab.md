@@ -4,7 +4,7 @@ subtitle: "Staatliche KI-Agenten-Forschungsunterstützungsumgebung, angekündigt
 canonical_url: https://mimirwiki.com/de/wiki/korea-science-ai-lab
 language: de
 page_class: entity
-revision_sha256: 03ae67c57b980932941355823fa44d325ed48614664a53858f9e99722e461b42
+revision_sha256: 8e55cac662dd3d7d1daf8a5dc0f28792e53120480c0efafadcf13f0ed38af480
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Am 23. Dezember 2026 gab das MSIT bekannt, dass zentrale Forschungsunterstützungsfunktionen für das Science AI-Lab implementiert wurden und gemeinsam mit Forschenden weiterentwickelt werden. Zum Zeitpunkt dieser Ankündigung befindet sich die Umgebung in einer partizipativen Optimierungsphase mit Forschenden und noch nicht im vollständigen öffentlichen Regelbetrieb; das MSIT plant die Aufnahme des offiziellen Dienstes in der ersten Jahreshälfte 2027, nachdem Systemstabilität und Sicherheit gewährleistet sind.
 
-Science AI-Lab (in koreanischen Pressematerialien des Ministeriums für Wissenschaft und IKT offiziell als 과학 AI-Lab geschrieben und in koreanischen Nachrichtenberichten auch als 과학 AI-랩 wiedergegeben) ist eine integrierte Forschungsunterstützungsumgebung auf Basis künstlicher Intelligenz (KI), die vom südkoreanischen Ministerium für Wissenschaft und IKT (Ministry of Science and ICT, MSIT) rund um das Nationale Zentrum für wissenschaftliche KI-Forschung (National Center for Science AI Research…
+Science AI-Lab (in koreanischen Presseunterlagen des Ministeriums für Wissenschaft und IKT offiziell als 과학 AI-Lab geschrieben und in koreanischen Nachrichtenberichten auch als 과학 AI-랩 wiedergegeben) ist eine integrierte Unterstützungsumgebung für die Forschung im Bereich der künstlichen Intelligenz (KI), die vom Ministerium für Wissenschaft und IKT (MSIT) in Südkorea rund um das Nationale Forschungszentrum für Wissenschafts-KI (NAIS) entwickelt wurde. Sie verknüpft Forschungsdaten, Rechenressourcen, inländische KI-Modelle und spezialisierte Forschungswerkzeuge, sodass KI-Agenten über den gesamten Forschungslebenszyklus hinweg unterstützen können.
 
 **Auch bekannt als:** Science AI-Lab, 과학 AI-Lab, 과학 AI-랩, MSIT Science AI-Lab
 
@@ -139,7 +139,7 @@ Spezialisierte Module beginnen mit den Biowissenschaften und der Entwicklung neu
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Science AI-Lab (Südkorea)." Version 03ae67c5, 2026-12-24. https://mimirwiki.com/de/wiki/korea-science-ai-lab
+Mimirwiki. "Science AI-Lab (Südkorea)." Version 8e55cac6, 2026-12-24. https://mimirwiki.com/de/wiki/korea-science-ai-lab
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-science-ai-lab](https://mimirwiki.com/de/wiki/korea-science-ai-lab)

@@ -4,7 +4,7 @@ subtitle: "Cybersicherheitsstrategie der britischen Regierung mit KI-gestützten
 canonical_url: https://mimirwiki.com/de/wiki/uk-national-cyber-action-plan
 language: de
 page_class: entity
-revision_sha256: cd8f7e5be387f5311a533a3234d5907676d6a86ff4129040cdc071fc10796b82
+revision_sha256: ee6a6e810b8a831ad53cebec7625b8652e8ff5d7cad926ac8060139fd83fd3b2
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Am 9. Dezember 2026 als CP 1733 veröffentlicht, beschreibt der NCAP mehr als 40 Maßnahmen, die gemeinsam mit über 500 Organisationen entwickelt wurden, um die Cyberresilienz des Vereinigten Königreichs im KI-Zeitalter zu stärken. Er umfasst den UK Cyber Shield mit 60 Millionen £, das National Exposure and Real-Time Vulnerability Centre mit 70 Millionen £, die National Agentic Security Unit mit 40 Millionen £, Reformen des Computer Misuse Act sowie ein Verbot von Lösegeldzahlungen bei Ransomware über das National Security Bill.
 
-Der Nationale Cyber-Aktionsplan des Vereinigten Königreichs (UK National Cyber Action Plan, NCAP, Command Paper CP 1733) ist eine Cybersicherheitsstrategie der britischen Regierung, die am 9. Dezember 2026 veröffentlicht wurde. Er enthält mehr als 40 Verpflichtungen zur Abwehr staatlich gesteuerter und KI-gestützter Cyberbedrohungen. Ergänzt wird er durch Cyber-Mittel aus dem Haushalt 2026 (Budget 2026) und ein geplantes Verbot von Lösegeldzahlungen für öffentliche Stellen und kritische…
+Der Nationale Cyber-Aktionsplan des Vereinigten Königreichs (UK National Cyber Action Plan, NCAP, Command Paper CP 1733) ist eine am 9. Dezember 2026 veröffentlichte Cybersicherheitsstrategie der britischen Regierung, die über 40 Verpflichtungen zur Abwehr staatlich unterstützter und KI-gestützter Cyberbedrohungen festlegt. Er verbindet die Cyberfinanzierung aus dem Haushalt 2026 (Budget 2026) mit einem vorgeschlagenen Verbot von Lösegeldzahlungen bei Ransomware-Angriffen für öffentliche Einrichtungen und kritische nationale Infrastrukturen.
 
 **Auch bekannt als:** NCAP, NCAP 2026, CP 1733, UK Cyber Shield
 
@@ -141,7 +141,7 @@ Aufbauend auf dem NCAP sanktionierte das Vereinigte Königreich das russische FS
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Nationaler Cyber-Aktionsplan des Vereinigten Königreichs (UK National Cyber Action Plan)." Version cd8f7e5b, 2026-12-21. https://mimirwiki.com/de/wiki/uk-national-cyber-action-plan
+Mimirwiki. "Nationaler Cyber-Aktionsplan des Vereinigten Königreichs (UK National Cyber Action Plan)." Version ee6a6e81, 2026-12-21. https://mimirwiki.com/de/wiki/uk-national-cyber-action-plan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/uk-national-cyber-action-plan](https://mimirwiki.com/de/wiki/uk-national-cyber-action-plan)

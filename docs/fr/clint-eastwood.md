@@ -4,7 +4,7 @@ subtitle: "Acteur, réalisateur et producteur américain mort en décembre 2026 
 canonical_url: https://mimirwiki.com/fr/wiki/clint-eastwood
 language: fr
 page_class: entity
-revision_sha256: 9a7f6aa3e86d339eb8ebb27317af60f5dbecdb3e22982112f6a78fea99d34116
+revision_sha256: bd506dd7afd568140d77735b8d437572490d460f3e2871c6e71847f9838fccbb
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Né à San Francisco en 1930, Clint Eastwood est passé de la télévision (Rawhide, 1959-1965) à la célébrité cinématographique internationale avec la Trilogie du dollar et les films L'Inspecteur Harry, avant de réaliser plus de 30 à 40 longs métrages via sa société Malpaso Productions. Lauréat des Oscars du meilleur film et de la meilleure réalisation pour Impitoyable et Million Dollar Baby, il est mort de causes naturelles le 22 décembre 2026, à l'âge de 96 ans, à Carmel, en Californie.
 
-Clint Eastwood (né Clinton Eastwood Jr. ; 31 mai 1930 - 22 décembre 2026) était un acteur, réalisateur et producteur américain dont la carrière s'est étendue sur plus de sept décennies. Il s'est d'abord fait largement connaître grâce à la série télévisée Rawhide et à la trilogie de westerns spaghetti de Sergio Leone, a tenu le rôle principal dans la saga L'Inspecteur Harry (Dirty Harry), et a remporté quatre Oscars compétitifs pour la réalisation et la production d'Impitoyable (Unforgiven…
+Clint Eastwood (né Clinton Eastwood Jr. ; du 31 mai 1930 au 22 décembre 2026) était un acteur, réalisateur et producteur américain dont la carrière s'est étendue sur plus de sept décennies. Il a d'abord acquis une large reconnaissance grâce à la série télévisée Rawhide et à la trilogie de westerns spaghetti de Sergio Leone, a tenu le rôle principal dans la série L'Inspecteur Harry et a remporté quatre Oscars compétitifs pour la réalisation et la production d'Impitoyable (1992) et de Million Dollar Baby (2004).
 
 **Aussi connu sous le nom de:** Clinton Eastwood Jr.
 
@@ -139,7 +139,7 @@ Eastwood a d'abord acquis une large notoriété en incarnant Rowdy Yates dans la
 
 ## Citer cette page
 
-Mimirwiki. "Clint Eastwood." Version 9a7f6aa3, 2026-12-24. https://mimirwiki.com/fr/wiki/clint-eastwood
+Mimirwiki. "Clint Eastwood." Version bd506dd7, 2026-12-24. https://mimirwiki.com/fr/wiki/clint-eastwood
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/clint-eastwood](https://mimirwiki.com/fr/wiki/clint-eastwood)

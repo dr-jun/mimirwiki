@@ -4,7 +4,7 @@ subtitle: "Südkoreanischer SUV- und Nutzfahrzeughersteller mit Sitz in Pyeongta
 canonical_url: https://mimirwiki.com/de/wiki/kg-mobility
 language: de
 page_class: entity
-revision_sha256: 19b6d1cdc23e75bda6a1ef9618a43b90d2b90060b52b654faced7c3c1276e6c6
+revision_sha256: fa20c827a65b861c1bf62eb88115678fcae9513359024142c4d62866c5e09c93
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > KG Mobility zählt zu den ältesten Automobilherstellern Südkoreas und ist für SUV-Baureihen wie Korando, Musso, Rexton, Tivoli und Torres bekannt. Nach jahrzehntelangen Eigentümerwechseln und zwei gerichtlichen Insolvenzverwaltungen wurde das Unternehmen 2022 Teil der KG Group und richtete sich neu auf Elektrifizierung, softwaredefinierte Fahrzeuge (SDVs) sowie Montageexporte in Schwellenländer aus. Am 23. Dezember 2026 stellte KGM den gemeinsam mit dem chinesischen Hersteller Chery Automobile entwickelten Rexton PHEV vor, kündigte den Vorbestellungsstart für den 24. Dezember an und nannte ein weltweites Absatzziel von 80.000 Einheiten pro Jahr.
 
-Die KG Mobility Corp. (KGM; KRX: 003620) ist ein südkoreanischer Automobilhersteller mit Hauptsitz in Pyeongtaek in der Provinz Gyeonggi, der auf Sport Utility Vehicles (SUVs), Freizeitfahrzeuge (Recreational Vehicles, RVs) und zugehörige Automobilkomponenten spezialisiert ist. Das Unternehmen geht auf die im Januar 1954 gegründete Werkstatt Ha Dong-hwan Motor Workshop zurück und firmierte als Dong-A Motor sowie SsangYong Motor, bevor es im August 2022 von der KG Group übernommen wurde und im…
+Die KG Mobility Corp. (KGM; KRX: 003620) ist ein südkoreanischer Automobilhersteller mit Hauptsitz in Pyeongtaek in der Provinz Gyeonggi, der sich auf Sport Utility Vehicles (SUVs), Freizeitfahrzeuge (RVs) und zugehörige Automobilkomponenten spezialisiert hat. Das Unternehmen geht auf die im Januar 1954 gegründete Ha Dong-hwan Motor Workshop zurück und firmierte als Dong-A Motor sowie SsangYong Motor, bevor es im August 2022 von der KG Group übernommen wurde und im März 2023 seinen heutigen Namen KG Mobility annahm.
 
 **Auch bekannt als:** KGM, KG모빌리티, SsangYong Motor, Dong-A Motor, Ha Dong-hwan Motor Workshop, KRX: 003620
 
@@ -144,7 +144,7 @@ Die Encyclopedia of Korean Culture (aktualisiert im Februar 2026) weist für 202
 
 ## Diese Seite zitieren
 
-Mimirwiki. "KG Mobility." Version 19b6d1cd, 2026-12-23. https://mimirwiki.com/de/wiki/kg-mobility
+Mimirwiki. "KG Mobility." Version fa20c827, 2026-12-23. https://mimirwiki.com/de/wiki/kg-mobility
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/kg-mobility](https://mimirwiki.com/de/wiki/kg-mobility)

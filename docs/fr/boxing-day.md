@@ -4,7 +4,7 @@ subtitle: "Jour férié annuel célébré le 26 décembre au Royaume-Uni et dans
 canonical_url: https://mimirwiki.com/fr/wiki/boxing-day
 language: fr
 page_class: entity
-revision_sha256: ebb26b2399f284b7387bbfd22345c4a537ee0d215d0838247a42518dfad5b308
+revision_sha256: 14c765444c32c49d433b63f142be7cf7d99830a2e797fefa4dd35b53ad15775b
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Le Boxing Day est le jour férié du 26 décembre observé au Royaume-Uni et dans plusieurs juridictions du Commonwealth, dont l'origine fait l'objet de plusieurs hypothèses liées aux troncs d'église et aux étrennes remises aux domestiques ou aux artisans. Le 26 décembre 2026 tombant un samedi, le Royaume-Uni observe un jour férié de remplacement le lundi 28 décembre 2026 en Angleterre et au pays de Galles, en Écosse et en Irlande du Nord.
 
-Le Boxing Day (aussi appelé Après-Noël au Canada francophone) est un jour férié annuel observé le 26 décembre, le lendemain du jour de Noël, à travers le Royaume-Uni et plusieurs juridictions du Commonwealth. Les historiens relèvent plusieurs théories concurrentes sur l'origine de ce nom, le rattachant le plus souvent aux troncs d'aumône des églises ouverts après Noël ou aux « boîtes de Noël » (Christmas boxes) contenant de la nourriture, des biens ou de l'argent offerts aux domestiques et aux…
+Le Boxing Day (Après-Noël) est un jour férié annuel observé le 26 décembre, le lendemain du jour de Noël, dans tout le Royaume-Uni et dans plusieurs juridictions du Commonwealth. Les historiens relèvent plusieurs théories concurrentes concernant ce nom, le reliant le plus souvent aux troncs d'aumône des églises ouverts après Noël ou aux « boîtes de Noël » contenant de la nourriture, des biens ou de l'argent offerts aux domestiques et aux artisans. Au Royaume-Uni, il est observé comme un jour férié bancaire, bien que le régime légal prévu à l'annexe 1 (Schedule 1) du Banking and Financial Dealings Act 1971 diffère entre l'Écosse et l'Angleterre, le pays de Galles et l'Irlande du Nord. Comme le 26 décembre 2026 tombe un samedi, GOV.UK désigne le lundi 28 décembre 2026 comme jour férié bancaire de remplacement en Angleterre et au pays de Galles, en Écosse et en Irlande du Nord.
 
 **Aussi connu sous le nom de:** Saint-Étienne (St. Stephen's Day), Jour férié du 26 décembre (26 December Bank Holiday), 박싱데이
 
@@ -142,7 +142,7 @@ Non. Les directives officielles de GOV.UK, du gouvernement écossais et de nidir
 
 ## Citer cette page
 
-Mimirwiki. "Boxing Day (Après-Noël)." Version ebb26b23, 2026-12-23. https://mimirwiki.com/fr/wiki/boxing-day
+Mimirwiki. "Boxing Day (Après-Noël)." Version 14c76544, 2026-12-23. https://mimirwiki.com/fr/wiki/boxing-day
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/boxing-day](https://mimirwiki.com/fr/wiki/boxing-day)

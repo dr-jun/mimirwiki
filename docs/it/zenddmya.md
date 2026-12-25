@@ -4,7 +4,7 @@ subtitle: "Terapia con cellule CAR T autologhe dirette contro BCMA, con approvaz
 canonical_url: https://mimirwiki.com/it/wiki/zenddmya
 language: it
 page_class: entity
-revision_sha256: 28b3163735235b107c2557bd95c6469a16c969854b62212c0d8517bb7a73c89b
+revision_sha256: 3a323bc9b78b69dd17898a440a5b2a4e9d509e0e546a9d89e33b53e9bd6fe7ea
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Nel dicembre 2026 la FDA statunitense ha concesso a Zenddmya l'approvazione accelerata (non una piena approvazione ordinaria), sulla base del tasso di risposta e della durata della risposta nello studio di fase 2 a braccio singolo iMMagine-1 (NCT05396885). I documenti FDA indicano il 21 dicembre 2026 come data di approvazione, mentre i comunicati di Gilead/Kite e le notizie di settore riportano il 22 dicembre 2026. La prosecuzione dell'approvazione può dipendere dalla verifica del beneficio clinico in uno studio confermativo. Il riquadro di avvertimento riporta cinque rischi gravi.
 
-Zenddmya (nome proprio: anitocabtagene autoleucel, noto anche come anito-cel) è un'immunoterapia con cellule T autologhe geneticamente modificate, diretta contro l'antigene di maturazione delle cellule B (BCMA), prodotta da Kite Pharma, Inc. (società del gruppo Gilead Sciences). Negli Stati Uniti è indicata, con approvazione accelerata della FDA, per adulti con mieloma multiplo recidivato o refrattario (RRMM) dopo tre o più linee di terapia precedenti, incluso un inibitore del proteasoma (PI)…
+Zenddmya (nome proprio: anitocabtagene autoleucel, noto anche come anito-cel) è un'immunoterapia a base di cellule T autologhe geneticamente modificate diretta contro l'antigene di maturazione delle cellule B (BCMA), prodotta da Kite Pharma, Inc. (un'azienda di Gilead Sciences). È indicata negli Stati Uniti con approvazione accelerata della FDA per gli adulti affetti da mieloma multiplo recidivato o refrattario (RRMM) dopo tre o più linee di terapia precedenti, tra cui un inibitore del proteasoma (PI), un agente immunomodulatore (IMiD) e un anticorpo monoclonale anti-CD38.
 
 **Noto anche come:** anitocabtagene autoleucel, anito-cel, ZENDDMYA, STN 125864
 
@@ -154,7 +154,7 @@ L'approvazione accelerata della FDA si applica solo ad adulti con mieloma multip
 
 ## Cita questa pagina
 
-Mimirwiki. "Zenddmya (anitocabtagene autoleucel)." Versione 28b31637, 2026-12-23. https://mimirwiki.com/it/wiki/zenddmya
+Mimirwiki. "Zenddmya (anitocabtagene autoleucel)." Versione 3a323bc9, 2026-12-23. https://mimirwiki.com/it/wiki/zenddmya
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/zenddmya](https://mimirwiki.com/it/wiki/zenddmya)

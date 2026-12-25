@@ -1,10 +1,10 @@
 ---
 title: "Claude Fable 5.2"
-subtitle: "Modèle de langage de grande taille de pointe d'Anthropic, destiné au raisonnement exigeant, au codage sur le long terme et à la découverte scientifique, publié en parallèle de la configuration Claude Mythos 5.2, à usage permissif dans les…"
+subtitle: "Grand modèle de langage de pointe d'Anthropic pour le raisonnement exigeant, le codage à long horizon et la découverte scientifique, publié avec la configuration permissive de domaine Claude Mythos 5.2"
 canonical_url: https://mimirwiki.com/fr/wiki/claude-fable-5-2
 language: fr
 page_class: entity
-revision_sha256: 313d3862a280c86902dce23840be3bce0910a684372e5a9f3784e66a37591417
+revision_sha256: 0c55175b75c82b56364c1a6060b7a2f9dc55cf2e273aba79dac18ca98713a548
 date_modified: 2026-11-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -181,7 +181,7 @@ Claude Fable 5.2 prend en charge une fenêtre de contexte de 1 000 000 de jetons
 
 ## Citer cette page
 
-Mimirwiki. "Claude Fable 5.2." Version 313d3862, 2026-11-23. https://mimirwiki.com/fr/wiki/claude-fable-5-2
+Mimirwiki. "Claude Fable 5.2." Version 0c55175b, 2026-11-23. https://mimirwiki.com/fr/wiki/claude-fable-5-2
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/claude-fable-5-2](https://mimirwiki.com/fr/wiki/claude-fable-5-2)

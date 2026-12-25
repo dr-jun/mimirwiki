@@ -4,7 +4,7 @@ subtitle: "計算機ドラッグリパーパシング研究のための人間監
 canonical_url: https://mimirwiki.com/ja/wiki/repuragent
 language: ja
 page_class: entity
-revision_sha256: d5f96361aba93e3c0deecb97ed9dd7d9ed673d927259dc07b102412ae51eacb3
+revision_sha256: 43560b9b84958e613b0a488eec31c22fbb5cf163206733a116753d0c1ea0380f
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > RepurAgentは、ウプサラ大学およびREMEDi4ALLの共同研究者らがドラッグリパーパシング研究のために開発した、オープンソースのヒューマン・イン・ザ・ループ（人間参加型）マルチエージェントAIフレームワークである。bioRxivプレプリント（最新のバージョン2は2026年8月13日公開）に記載されており、Nature誌への掲載は確認されていない。報告されている白血病、COVID-19、希少疾患に関する結果は、研究者によって報告された計算機的および後ろ向き評価であり、臨床治療として確立されたものではない。
 
-RepurAgent（ソースリポジトリ内ではRepuragentとも表記）は、仮説生成から実験解析に至る計算機ドラッグリパーパシング（既存薬再開発）研究を支援するために設計された、階層型の人間監督型マルチエージェントAIシステムである。ウプサラ大学（Uppsala University）の薬学バイオインフォマティクス研究グループ（Pharmaceutical Bioinformatics Research Group）および欧州連合（EU）資金提供のREMEDi4ALLコンソーシアムに参加する欧州の共同研究機関によって開発されたこのシステムは、プランニングエージェントとスーパーバイザーエージェントに加え、調査（リサーチ）、予測、データ解析、レポート作成を担う4つの専門サブエージェントを組み合わせている。2026年12月23日時点で、本プロジェクトはbioRxivプレプリント（バージョン1は2026年4月22日公開、バージョン2は2026年8月13日公開）に記載されており、査読付き学術誌への掲載は確認されていない。ローカルのシングルユーザー向けコードベースはMITライセンスの下でGit…
+RepurAgent（ソースリポジトリではRepuragentとも表記）は、仮説生成から実験解析に至る計算論的なドラッグリパーパシング（既存薬再開発）研究を支援するために設計された、人間が監督する階層型マルチエージェントAIシステムである。EUが資金提供するREMEDi4ALLコンソーシアム内のウプサラ大学製薬バイオインフォマティクス研究グループおよび協力する欧州の研究機関の研究者によって開発されたこのシステムは、計画エージェントおよび監督エージェントと、調査、予測、データ解析、報告を担う4つの専門サブエージェントを組み合わせている。2026年12月23日時点で、本プロジェクトはbioRxivのプレプリント（第1版は2026年4月22日投稿、第2版は2026年8月13日投稿）に文書化されており、査読付き学術誌での出版は確認されていない。ローカルのシングルユーザー向けコードベースはMITライセンスの下でGitHubにて配布されている一方、付随するWebリポジトリにはライセンスファイルが含まれていない。
 
 **別名:** Repuragent, ドラッグリパーパシング・エージェンティックシステム, 레퍼에이전트
 
@@ -137,7 +137,7 @@ GitHubリポジトリを直接調査したところ、2026年12月23日時点で
 
 ## このページを引用する
 
-Mimirwiki. "RepurAgent." 版 d5f96361, 2026-12-23. https://mimirwiki.com/ja/wiki/repuragent
+Mimirwiki. "RepurAgent." 版 43560b9b, 2026-12-23. https://mimirwiki.com/ja/wiki/repuragent
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/repuragent](https://mimirwiki.com/ja/wiki/repuragent)

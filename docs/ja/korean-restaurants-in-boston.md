@@ -4,7 +4,7 @@ subtitle: "ボストン市内で記録されている韓国料理店のアルフ
 canonical_url: https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 742cedcc619f1e2dbfd88c6e811f12f9af71b88738bda6974f4cbe24bf7d4675
+revision_sha256: f561037cedbfbe548d050086d60b76d318fabf8688390a3710c48bec7a78b633
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -33,7 +33,7 @@ translations:
 
 > 本ディレクトリは、ボストン市域内の韓国料理および韓国フュージョン料理店27件を掲載している（全数調査ではない）。対象地区はオールストン、ブライトン、ダウンタウン・クロッシング、ジャマイカ・プレイン、ケンモア、ミッション・ヒル、シーポート、シンフォニー／フェンウェイ、ウェスト・ロクスベリーに及ぶ。掲載店にはSanbada、Jinjee、Seoul Jangteo、Seoul Tteokbokki、Nowon Seaport、Gangnam Spice、Bibim Box、Banchan & Co、BB.Q Chickenの3店舗、Jongro BBQ Market（許可有効・開店未確認）が含まれる。Sanbada、Jinjee、Cafe Weekendは同一の運営チームによる店舗である。
 
-ボストンの韓国料理店（Korean restaurants in Boston）は、主にオールストン（Allston）のハーバード・アベニュー（Harvard Avenue）、ブライトン・アベニュー（Brighton Avenue）、コモンウェルス・アベニュー（Commonwealth Avenue）沿いに集中しているほか、ブライトン（Brighton）、ダウンタウン・クロッシング（Downtown Crossing）、ジャマイカ・プレイン（Jamaica Plain）、ケンモア（Kenmore）、ミッション・ヒル（Mission Hill）、シーポート地区（Seaport District）、シンフォニー・ホール（Symphony Hall）周辺、ウェスト・ロクスベリー（West Roxbury）にも点在している。業態には、スンドゥブ専門店、韓国式中華・スープ料理店、フライドチキンチェーン、トッポッキ・軽食店、韓国・メキシカンフュージョン、石窯焼き定食店、韓国焼肉（Korean…
+ボストンの韓国料理店は主にオールストンのハーバード・アベニュー（Harvard Avenue）、ブライトン・アベニュー（Brighton Avenue）、コモンウェルス・アベニュー（Commonwealth Avenue）沿いに集中しており、さらにブライトン、ダウンタウン・クロッシング、ジャマイカ・プレイン、ケンモア、ミッション・ヒル、シーポート・ディストリクト、シンフォニー・ホール周辺、ウェスト・ロクスベリーにも店舗がある。業態には、豆腐チゲ専門店、韓国式中華およびスープ食堂、フライドチキン・チェーン、トッポッキや屋台料理の店、韓国・メキシカン・フュージョン、石窯定食、韓国焼肉、フルサービスのディナーレストランが含まれる。この中立的かつ非網羅的なディレクトリは、ボストン市の27件の項目（開店または営業が未確認の有効ライセンス記録を含む）を、ランキング、評価、レビューなしでアルファベット順に掲載しており、2026-12-23に確認されたものである。
 
 **別名:** ボストン韓国料理店, オールストンの韓国料理店, Boston Korean restaurants, 보스턴 한식당
 
@@ -162,7 +162,7 @@ Boston.com（2026年3月18日付）によると、Sanbada、Jinjee、計画中�
 
 ## このページを引用する
 
-Mimirwiki. "ボストンの韓国料理店." 版 742cedcc, 2026-12-23. https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston
+Mimirwiki. "ボストンの韓国料理店." 版 f561037c, 2026-12-23. https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston](https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston)

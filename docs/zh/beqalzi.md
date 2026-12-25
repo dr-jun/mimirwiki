@@ -4,7 +4,7 @@ subtitle: "用于治疗复发或难治性套细胞淋巴瘤的口服 BCL-2 抑�
 canonical_url: https://mimirwiki.com/zh/wiki/beqalzi
 language: zh
 page_class: entity
-revision_sha256: 2261e6afdea296fb3d17b33830724666cb8023611d64b0e17c468b20b8af6243
+revision_sha256: cd9ea0312d893543c13296033102d8b552abb4e62bb19c1a9cad619b0c2dbcd8
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -39,7 +39,7 @@ Beqalzi（通用名索托克拉，sonrotoclax；研发代号 BGB-11417）是由�
 
 ## 关键事实
 
-- **美国 FDA 加速批准:** 2026-05-13（NDA 220711） [3]
+- **美国 FDA 加速批准:** 2026-05-13 [3]
 - **欧盟 CHMP 采纳意见:** 2026-12-10（2026-12-11 公布；待欧盟委员会决定） [1]
 - **关键试验客观缓解率（FDA）:** 52%（n=103；95% CI：42% 至 62%） [3]
 - **中位缓解持续时间（FDA）:** 15.8 个月（预估中位随访时间 11.9 个月） [3]
@@ -52,7 +52,7 @@ Beqalzi（通用名索托克拉，sonrotoclax；研发代号 BGB-11417）是由�
 - **药物类别:** BCL-2 抑制剂（抗肿瘤药） [4]
 - **申请人 / 申办方:** BeOne Medicines USA, Inc.（美国）；BeOne Medicines Netherlands B.V.（欧盟） [1]
 - **剂型:** 口服薄膜衣片（1 mg、5 mg、20 mg、80 mg） [4]
-- **美国监管状态:** 加速批准（2026-05-13），NDA 220711 (截至 2026-12-24) [3]
+- **美国监管状态:** 加速批准（2026-05-13） (截至 2026-12-24) [3]
 - **欧盟监管状态:** CHMP 对附条件上市许可出具积极意见（2026-12-10）；待欧盟委员会决定 (截至 2026-12-24) [2]
 - **EMA 产品编号:** EMEA/H/C/006770（产品详情中列出的 ATC 代码为 L01XX） [1]
 - **关键临床试验:** BGB-11417-201（NCT05471843），1/2 期单臂试验 [5]
@@ -139,7 +139,7 @@ FDA 说明书列出了针对肿瘤溶解综合征（115 名安全性评估患者
 
 - 2022-09-05: 临床试验 BGB-11417-201（NCT05471843）开始入组包括 MCL 在内的 B 细胞恶性肿瘤患者。 [5]
 - 2025-03-05: 3 期研究 CELESTIAL-RRMCL（NCT06742996）开始评估索托克拉联合泽布替尼治疗复发或难治性 MCL。 [6]
-- 2026-05-13: 美国 FDA 加速批准 Beqalzi（索托克拉，NDA 220711）用于治疗复发或难治性 MCL。 [3]
+- 2026-05-13: 美国 FDA 加速批准 Beqalzi（索托克拉，NDA 220711）用于治疗复发或难治性 MCL。 [3][4]
 - 2026-12-10: EMA CHMP 采纳积极意见，建议在欧盟授予 Beqalzi 附条件上市许可。 [1][2]
 - 2026-12-11: EMA 公布针对 Beqalzi 的 CHMP 积极意见摘要（EMADOC-1829012207-82754），百济神州宣布获得该推荐意见。 [1][9]
 
@@ -159,7 +159,7 @@ FDA 说明书列出了针对肿瘤溶解综合征（115 名安全性评估患者
 
 ## 引用本页
 
-Mimirwiki. "Beqalzi（索托克拉，sonrotoclax）." 版本 2261e6af, 2026-12-24. https://mimirwiki.com/zh/wiki/beqalzi
+Mimirwiki. "Beqalzi（索托克拉，sonrotoclax）." 版本 cd9ea031, 2026-12-24. https://mimirwiki.com/zh/wiki/beqalzi
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/beqalzi](https://mimirwiki.com/zh/wiki/beqalzi)

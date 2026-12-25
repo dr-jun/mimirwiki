@@ -4,7 +4,7 @@ subtitle: "जीपीयू (GPU), एआई डेटा सेंटर स�
 canonical_url: https://mimirwiki.com/hi/wiki/nvidia
 language: hi
 page_class: entity
-revision_sha256: 297ccf34c8bd140199db5233e6d74ba32cc04ee532528629e1f35b76f560248b
+revision_sha256: 36fb48dd124e413da79dfe6c2b1aaf24c6b9d06450697071c6074bdb277f6ff9
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 37
@@ -33,7 +33,7 @@ translations:
 
 > एनवीडिया कॉर्पोरेशन (NASDAQ: NVDA) ने वेरा रुबिन एनवीएल72 (Vera Rubin NVL72) की आपूर्ति और हगिंग फेस (Hugging Face) के लंबित अधिग्रहण के साथ-साथ वित्त वर्ष 2027 की तीसरी तिमाही (Q3 FY2027) में 115.8 अरब डॉलर के राजस्व की घोषणा की। नवंबर 2026 में सीईओ जेन्सेन हुआंग के इस्तीफ़े और फिर बहाली, विस्तारित निर्यात-नियंत्रण अनुपालन और फॉर्म 10-क्यू (Form 10-Q) के विलंबित खुलासों के बाद, 22 दिसंबर 2026 की समाचार रिपोर्टों के अनुसार एसएंडपी ग्लोबल रेटिंग्स (S&P Global Ratings) ने एनवीडिया की दीर्घकालिक रेटिंग को AA से घटाकर AA- (नकारात्मक दृष्टिकोण) कर दिया, और हुआंग ने संभावित रूप से एआई चिप्स को पट्टे (लीज़) पर देने पर चर्चा की।
 
-एनवीडिया कॉर्पोरेशन (NVIDIA Corporation, NASDAQ: NVDA) एक अमेरिकी फैबलेस सेमीकंडक्टर और त्वरित कंप्यूटिंग (accelerated computing) कंपनी है, जिसका मुख्यालय सांता क्लारा, कैलिफ़ोर्निया में स्थित है। इसकी स्थापना अप्रैल 1993 में जेन्सेन हुआंग (Jensen Huang), क्रिस मलाचोव्स्की (Chris Malachowsky) और कर्टिस प्रियम (Curtis Priem) द्वारा की गई थी। एनवीडिया जीपीयू (GPU), आर्म-आधारित (ARM-based) डेटा सेंटर सीपीयू (CPU), हाई-स्पीड इंटरकनेक्ट्स (NVLink, InfiniBand, Spectrum-X) और कूडा (CUDA) सॉफ़्टवेयर…
+एनवीडिया (NVIDIA) कॉर्पोरेशन (NASDAQ: NVDA) सांता क्लारा, कैलिफ़ोर्निया में मुख्यालय वाली एक अमेरिकी फ़ैबलेस सेमीकंडक्टर और त्वरित कंप्यूटिंग कंपनी है, जिसकी स्थापना अप्रैल 1993 में जेनसन हुआंग, क्रिस मालाचोव्स्की और कर्टिस प्रीम द्वारा की गई थी। एनवीडिया (NVIDIA) जीपीयू (GPU), एआरएम (ARM)-आधारित डेटा सेंटर सीपीयू (CPU), हाई-स्पीड इंटरकनेक्ट्स (NVLink, InfiniBand, Spectrum-X) और CUDA सॉफ़्टवेयर स्टैक डिज़ाइन करती है।
 
 **अन्य नाम:** NVIDIA Corporation, NVDA, एनवीडिया
 
@@ -202,7 +202,7 @@ CNBC, Anadolu Agency, Inven Global और The Optimist के अनुसार
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "एनवीडिया (NVIDIA)." संस्करण 297ccf34, 2026-12-23. https://mimirwiki.com/hi/wiki/nvidia
+Mimirwiki. "एनवीडिया (NVIDIA)." संस्करण 36fb48dd, 2026-12-23. https://mimirwiki.com/hi/wiki/nvidia
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/nvidia](https://mimirwiki.com/hi/wiki/nvidia)

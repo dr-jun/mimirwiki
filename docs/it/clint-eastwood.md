@@ -4,7 +4,7 @@ subtitle: "Attore, regista e produttore cinematografico statunitense scomparso n
 canonical_url: https://mimirwiki.com/it/wiki/clint-eastwood
 language: it
 page_class: entity
-revision_sha256: 38ca4637f5c363511a1059f6a0e8d4d535edaf1b58c2e23da6b4a2254d0e5fa2
+revision_sha256: 6687d456a9a2994c3073bdcb0b813b3958327d77c459afb533dbe2f9539167d7
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Nato a San Francisco nel 1930, Clint Eastwood è passato dalla recitazione televisiva (Gli uomini della prateria, 1959-1965) alla fama cinematografica internazionale con la trilogia del dollaro e i film dell'ispettore Callaghan (Dirty Harry), per poi dirigere oltre 30 o 40 lungometraggi tramite la sua società Malpaso Productions. Ha vinto gli Oscar per il miglior film e la miglior regia con Gli spietati e Million Dollar Baby ed è morto per cause naturali il 22 dicembre 2026, all'età di 96 anni, a Carmel, in California.
 
-Clint Eastwood (nato Clinton Eastwood Jr.; 31 maggio 1930 - 22 dicembre 2026) è stato un attore, regista e produttore cinematografico statunitense la cui carriera ha abbracciato più di sette decenni. Ha ottenuto ampia notorietà inizialmente con la serie televisiva Gli uomini della prateria (Rawhide) e la trilogia del dollaro di Sergio Leone, è stato protagonista della serie di film sull'ispettore Callaghan (Dirty Harry) e ha vinto quattro premi Oscar competitivi per la regia e la produzione di…
+Clint Eastwood (nato Clinton Eastwood Jr.; 31 maggio 1930 - 22 dicembre 2026) è stato un attore, regista e produttore cinematografico statunitense la cui carriera ha abbracciato più di sette decenni. Ottenne inizialmente un ampio riconoscimento grazie alla serie televisiva Rawhide e alla trilogia western all'italiana di Sergio Leone, fu protagonista della serie dell'ispettore Callaghan (Dirty Harry) e vinse quattro premi Oscar competitivi per la regia e la produzione di Gli spietati (1992) e Million Dollar Baby (2004).
 
 **Noto anche come:** Clinton Eastwood Jr.
 
@@ -139,7 +139,7 @@ Eastwood ottenne per la prima volta ampia visibilità interpretando Rowdy Yates 
 
 ## Cita questa pagina
 
-Mimirwiki. "Clint Eastwood." Versione 38ca4637, 2026-12-24. https://mimirwiki.com/it/wiki/clint-eastwood
+Mimirwiki. "Clint Eastwood." Versione 6687d456, 2026-12-24. https://mimirwiki.com/it/wiki/clint-eastwood
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/clint-eastwood](https://mimirwiki.com/it/wiki/clint-eastwood)

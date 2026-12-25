@@ -4,7 +4,7 @@ subtitle: "Vorgeschlagene Reform des südkoreanischen Arzneimittelgesetzes zur T
 canonical_url: https://mimirwiki.com/de/wiki/korea-mah-system
 language: de
 page_class: concept
-revision_sha256: 9f3592fcc44087f261ff405f598d397ced7c2247f95a46f3fe27fb723f21d6cc
+revision_sha256: 85bd17c8f21cbbcca9e532b32feb0fc2a864c0591e2b908d3d10c6600439f9c6
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Mit Stand vom 24. Dezember 2026 wurde in Südkorea keine umfassende MAH-Reform verabschiedet oder in Kraft gesetzt; das Vorhaben befindet sich im Stadium des Abschlussberichts eines Forschungsauftrags. Eine vom Ministerium für Lebensmittel- und Arzneimittelsicherheit (Ministry of Food and Drug Safety, MFDS) in Auftrag gegebene und im November 2026 von der Stiftung für Industrie-Hochschul-Kooperation der Dongguk-Universität abgeschlossene Studie schlug als Übergangsmaßnahme vor, qualifizierten Entwicklern die direkte Qualitätsprüfung und Eignungsbeurteilung von Chargen zu gestatten, während die endgültige Genehmigung zur Chargenfreigabe beim CMO verbleibt. Die zitierten Berichte bestätigen keinen in die Nationalversammlung eingebrachten Gesetzentwurf.
 
-Die Diskussion um ein Zulassungsinhabersystem (Marketing Authorization Holder, MAH) in Südkorea bezieht sich auf vorgeschlagene Reformen des Arzneimittelgesetzes (Pharmaceutical Affairs Act, 약사법), die darauf abzielen, forschungs- und entwicklungsorientierten biopharmazeutischen Unternehmen ohne eigene Produktionsstätten umfassendere rechtliche Befugnisse und eine direkte Verantwortung für die Qualitätskontrolle bei Arzneimitteln einzuräumen, deren Herstellung sie an Auftragshersteller…
+Die Diskussion um das Zulassungsinhabersystem (Marketing Authorization Holder, MAH) in Südkorea bezieht sich auf vorgeschlagene Reformen des Arzneimittelgesetzes (약사법), die darauf abzielen, forschungs- und entwicklungsorientierten biopharmazeutischen Unternehmen ohne eigene Produktionsstätten umfassendere rechtliche Befugnisse und die direkte Verantwortung für die Qualitätskontrolle von Arzneimitteln einzuräumen, deren Herstellung sie an Lohnhersteller (Contract Manufacturing Organizations, CMOs) auslagern. Nach geltendem Recht, wie es am 23. Dezember 2026 durchgesetzt wird, sieht Südkorea zwar eine Geschäftskategorie für beauftragte Herstellung und Vertrieb (위탁제조판매업) vor, Branchenverbände und Forscher weisen jedoch auf eine Lücke zwischen der Zulassungsverantwortung und der Befugnis zur Chargenfreigabe hin.
 
 **Auch bekannt als:** MAH-System, 품목허가권자 제도, 위탁제조판매업 개선안, Korea MAH
 
@@ -149,7 +149,7 @@ Entwicklern, die sich für eine direkte Qualitätsprüfung entscheiden, wäre es
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Zulassungsinhabersystem (Südkorea)." Version 9f3592fc, 2026-12-24. https://mimirwiki.com/de/wiki/korea-mah-system
+Mimirwiki. "Zulassungsinhabersystem (Südkorea)." Version 85bd17c8, 2026-12-24. https://mimirwiki.com/de/wiki/korea-mah-system
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-mah-system](https://mimirwiki.com/de/wiki/korea-mah-system)

@@ -4,7 +4,7 @@ subtitle: "Projet de réforme de la Loi sur les affaires pharmaceutiques de la C
 canonical_url: https://mimirwiki.com/fr/wiki/korea-mah-system
 language: fr
 page_class: concept
-revision_sha256: 77be2e3dccba2b118b4b8e11eb6f14e87d1f6ae56a5080a89794cc83b177021c
+revision_sha256: ec0ad59ed4b9c6e7d86551940952ea3426932e64305a855f06cd0025007378d0
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Au 24 décembre 2026, aucune refonte du régime MAH n'a été adoptée ni promulguée en Corée du Sud ; le dossier en reste au stade du rapport final d'une étude commanditée. Achevée en novembre 2026 par la Fondation de coopération industrie-université de l'Université Dongguk à la demande du ministère de la Sécurité alimentaire et pharmaceutique (MFDS), cette étude propose d'autoriser les développeurs qualifiés à effectuer directement les essais de contrôle qualité des lots et à statuer sur leur conformité, tout en maintenant l'approbation finale de libération des lots auprès des CMO à titre transitoire. Les articles cités ne confirment le dépôt d'aucun projet d'amendement à l'Assemblée nationale.
 
-Le débat relatif au régime du titulaire de l'autorisation de mise sur le marché (Marketing Authorization Holder, MAH) en Corée du Sud porte sur des propositions de réforme de la Loi sur les affaires pharmaceutiques (약사법). Celles-ci visent à permettre aux entreprises biopharmaceutiques axées sur la recherche et le développement ne possédant pas d'usines de fabrication de détenir une autorité juridique élargie et d'exercer une responsabilité directe en matière de contrôle qualité pour les…
+Le débat sur le régime du titulaire de l'autorisation de mise sur le marché (MAH) en Corée du Sud fait référence aux réformes proposées de la Loi sur les affaires pharmaceutiques (약사법) visant à permettre aux entreprises biopharmaceutiques axées sur la recherche et le développement et dépourvues d'usines de fabrication de détenir une autorité juridique plus complète et une responsabilité directe en matière de contrôle de la qualité pour les médicaments qu'elles sous-traitent à des organisations de fabrication sous contrat (CMO). En vertu de la législation actuelle telle qu'appliquée le 23 décembre 2026, la Corée du Sud prévoit une catégorie d'activité de fabrication et de vente en consignation (위탁제조판매업), mais les groupes industriels et les chercheurs soulignent un écart entre la responsabilité liée à l'octroi de licences et l'autorité de libération des lots.
 
 **Aussi connu sous le nom de:** Système MAH, 품목허가권자 제도, 위탁제조판매업 개선안, MAH Corée
 
@@ -149,7 +149,7 @@ Les développeurs choisissant d'effectuer directement le contrôle qualité aura
 
 ## Citer cette page
 
-Mimirwiki. "Régime du titulaire de l'autorisation de mise sur le marché (Corée du Sud)." Version 77be2e3d, 2026-12-24. https://mimirwiki.com/fr/wiki/korea-mah-system
+Mimirwiki. "Régime du titulaire de l'autorisation de mise sur le marché (Corée du Sud)." Version ec0ad59e, 2026-12-24. https://mimirwiki.com/fr/wiki/korea-mah-system
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-mah-system](https://mimirwiki.com/fr/wiki/korea-mah-system)

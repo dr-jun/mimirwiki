@@ -4,7 +4,7 @@ subtitle: "Actor, director y productor de cine estadounidense fallecido en dicie
 canonical_url: https://mimirwiki.com/es/wiki/clint-eastwood
 language: es
 page_class: entity
-revision_sha256: de935500005b3c405bbf401f57d24ae9827f4b870d91b273fee8acc183c16ff0
+revision_sha256: cf6ea3cb65b1a6605a69918af94a48117e1913b3735cf05a1c871cd0653cfb1e
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Nacido en San Francisco en 1930, Clint Eastwood pasó de la actuación televisiva (Rawhide, 1959 a 1965) al estrellato cinematográfico internacional con la trilogía del dólar y las películas de Harry el Sucio, para luego dirigir más de 30 a 40 largometrajes a través de su compañía Malpaso Productions. Ganó los premios Óscar a mejor película y mejor dirección por Sin perdón y Million Dollar Baby, y falleció por causas naturales el 22 de diciembre de 2026, a los 96 años, en Carmel, California.
 
-Clint Eastwood (nacido Clinton Eastwood Jr.; 31 de mayo de 1930 - 22 de diciembre de 2026) fue un actor, director y productor de cine estadounidense cuya trayectoria abarcó más de siete décadas. Alcanzó un amplio reconocimiento inicialmente en la serie de televisión Rawhide y en la trilogía de spaghetti western de Sergio Leone, protagonizó la saga de Harry el Sucio (Dirty Harry) y ganó cuatro Premios de la Academia competitivos por dirigir y producir Sin perdón (Unforgiven, 1992) y Million…
+Clint Eastwood (nacido Clinton Eastwood Jr.; 31 de mayo de 1930 - 22 de diciembre de 2026) fue un actor, director de cine y productor estadounidense cuya carrera abarcó más de siete décadas. Obtuvo un amplio reconocimiento por primera vez en la serie de televisión Rawhide y en la trilogía del spaghetti western de Sergio Leone, protagonizó la serie Dirty Harry y ganó cuatro Premios de la Academia competitivos por dirigir y producir Unforgiven (1992) y Million Dollar Baby (2004).
 
 **También conocido como:** Clinton Eastwood Jr.
 
@@ -139,7 +139,7 @@ Eastwood alcanzó una amplia visibilidad por primera vez interpretando a Rowdy Y
 
 ## Citar esta página
 
-Mimirwiki. "Clint Eastwood." Versión de935500, 2026-12-24. https://mimirwiki.com/es/wiki/clint-eastwood
+Mimirwiki. "Clint Eastwood." Versión cf6ea3cb, 2026-12-24. https://mimirwiki.com/es/wiki/clint-eastwood
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/clint-eastwood](https://mimirwiki.com/es/wiki/clint-eastwood)

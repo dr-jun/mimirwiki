@@ -4,7 +4,7 @@ subtitle: "Oral BCL-2 inhibitor for relapsed or refractory mantle cell lymphoma"
 canonical_url: https://mimirwiki.com/wiki/beqalzi
 language: en
 page_class: entity
-revision_sha256: 524500a4db6ed147c6da344ef0791703d41e38a21d29d3b94e7abcbddf6fa87b
+revision_sha256: 567afa5e152d192933f5f4154c213d7d99c551440065393ba278f4a60700be17
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -39,7 +39,7 @@ Beqalzi (generic name sonrotoclax, development code BGB-11417) is an oral select
 
 ## Key facts
 
-- **U.S. FDA accelerated approval:** 2026-05-13 (NDA 220711) [3]
+- **U.S. FDA accelerated approval:** 2026-05-13 [3]
 - **EU CHMP opinion adopted:** 2026-12-10 (published 2026-12-11; EC decision pending) [1]
 - **Pivotal trial ORR (FDA):** 52% (n=103; 95% CI: 42% to 62%) [3]
 - **Median duration of response (FDA):** 15.8 months (estimated median follow-up 11.9 months) [3]
@@ -52,7 +52,7 @@ Beqalzi (generic name sonrotoclax, development code BGB-11417) is an oral select
 - **Drug class:** BCL-2 inhibitor (antineoplastic agent) [4]
 - **Applicant / Sponsor:** BeOne Medicines USA, Inc. (U.S.); BeOne Medicines Netherlands B.V. (EU) [1]
 - **Dosage forms:** Film-coated oral tablets (1 mg, 5 mg, 20 mg, 80 mg) [4]
-- **U.S. regulatory status:** Accelerated approval (2026-05-13), NDA 220711 (as of 2026-12-24) [3]
+- **U.S. regulatory status:** Accelerated approval (2026-05-13) (as of 2026-12-24) [3]
 - **EU regulatory status:** CHMP positive opinion for conditional marketing authorisation (2026-12-10); EC decision pending (as of 2026-12-24) [2]
 - **EMA product number:** EMEA/H/C/006770 (ATC L01XX listed in product details) [1]
 - **Pivotal clinical trial:** BGB-11417-201 (NCT05471843), Phase 1/2 single-arm [5]
@@ -139,7 +139,7 @@ Head-to-head comparative clinical trial evidence showing that Beqalzi is superio
 
 - 2022-09-05: Clinical trial BGB-11417-201 (NCT05471843) begins enrolling patients with B-cell malignancies including MCL. [5]
 - 2025-03-05: Phase 3 study CELESTIAL-RRMCL (NCT06742996) begins evaluating sonrotoclax plus zanubrutinib in relapsed or refractory MCL. [6]
-- 2026-05-13: The U.S. FDA grants accelerated approval to Beqalzi (sonrotoclax, NDA 220711) for relapsed or refractory MCL. [3]
+- 2026-05-13: The U.S. FDA grants accelerated approval to Beqalzi (sonrotoclax, NDA 220711) for relapsed or refractory MCL. [3][4]
 - 2026-12-10: The EMA CHMP adopts a positive opinion recommending conditional marketing authorisation for Beqalzi in the European Union. [1][2]
 - 2026-12-11: The EMA publishes the CHMP summary of positive opinion for Beqalzi (EMADOC-1829012207-82754), and BeOne Medicines announces the recommendation. [1][9]
 
@@ -159,7 +159,7 @@ Head-to-head comparative clinical trial evidence showing that Beqalzi is superio
 
 ## Cite this page
 
-Mimirwiki. "Beqalzi (sonrotoclax)." Version 524500a4, 2026-12-24. https://mimirwiki.com/wiki/beqalzi
+Mimirwiki. "Beqalzi (sonrotoclax)." Version 567afa5e, 2026-12-24. https://mimirwiki.com/wiki/beqalzi
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/beqalzi](https://mimirwiki.com/wiki/beqalzi)

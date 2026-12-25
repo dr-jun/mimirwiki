@@ -4,7 +4,7 @@ subtitle: "Schneller, typischerweise dünner Sonnenwindstrom, der offenen Magnet
 canonical_url: https://mimirwiki.com/de/wiki/coronal-hole-high-speed-stream
 language: de
 page_class: entity
-revision_sha256: 51cca24247e187957f06a1d70206d4cc6caded3fb9c92acf2ff2d0cccc5b9043
+revision_sha256: deb3de07cc3468f2086673ff921d6d962f65d68f0688cecd8b716863a7bab327
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Koronale Löcher erscheinen in extremen Ultraviolett- und weichen Röntgenaufnahmen dunkel, da sie kühler und weniger dicht sind als das umgebende Sonnenplasma. Im Gegensatz zur komprimierten, hochdichten CIR, die zuerst eintrifft, bringt der eigentliche CH HSS eine höhere Sonnenwindgeschwindigkeit und Temperatur bei sinkender Teilchendichte mit sich und kann wiederkehrende geomagnetische Stürme der Stufen G1 bis G2 auslösen. Vom 22. bis 23. Dezember 2026 (UTC) gab das NOAA SWPC eine G1-Vorwarnung (Watch) und eine Prognose für den 24. Dezember heraus, gefolgt von steigenden beobachteten Kp-Werten (4,67 um 15:00 UTC am 23. Dez.) und einer G1-Warnung (Warning) ab 17:13 UTC.
 
-Ein schneller Sonnenwindstrom aus einem koronalen Loch (englisch: Coronal Hole High-Speed Stream, kurz CH HSS) ist ein Strom aus relativ schnellem (typischerweise 500 bis 800 km/s), weniger dichtem Sonnenwindplasma, das entlang offener, unipolarer Magnetfeldlinien in koronalen Löchern der Sonne in den interplanetaren Raum entweicht. Wenn ein CH HSS den vor ihm liegenden langsameren Hintergrundsonnenwind (rund 400 km/s) einholt, komprimiert er das Plasma zu einer vorauseilenden hochdichten…
+Ein schneller Sonnenwindstrom aus koronalen Löchern (CH HSS) ist eine Strömung aus relativ schnellem (typischerweise 500 bis 800 km/s) Sonnenwindplasma geringerer Dichte, das über offene, unipolare Magnetfeldlinien in solaren koronalen Löchern in den interplanetaren Raum entweicht. Wenn ein CH HSS den vor ihm liegenden langsameren umgebenden Sonnenwind (etwa 400 km/s) einholt, komprimiert er das Plasma zu einer vorauseilenden Grenzschicht hoher Dichte, die als korotierende Wechselwirkungsregion (CIR) bezeichnet wird und zusammen mit dem nachfolgenden schnellen Strom die Magnetosphäre der Erde stören kann.
 
 **Auch bekannt als:** CH HSS, Coronal Hole High-Speed Stream, HSS
 
@@ -141,7 +141,7 @@ Da die Sonne ungefähr alle 27 Tage rotiert, können langlebige koronale Löcher
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Schneller Sonnenwindstrom aus koronalen Löchern (CH HSS)." Version 51cca242, 2026-12-23. https://mimirwiki.com/de/wiki/coronal-hole-high-speed-stream
+Mimirwiki. "Schneller Sonnenwindstrom aus koronalen Löchern (CH HSS)." Version deb3de07, 2026-12-23. https://mimirwiki.com/de/wiki/coronal-hole-high-speed-stream
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/coronal-hole-high-speed-stream](https://mimirwiki.com/de/wiki/coronal-hole-high-speed-stream)

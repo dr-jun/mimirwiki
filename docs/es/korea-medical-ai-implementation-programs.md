@@ -4,7 +4,7 @@ subtitle: "Programas públicos de apoyo del MSIT y la NIPA de Corea del Sur que 
 canonical_url: https://mimirwiki.com/es/wiki/korea-medical-ai-implementation-programs
 language: es
 page_class: entity
-revision_sha256: 6d00e117fed72dcce77354a424882c8a282c141715edd11c917f9610910ff812
+revision_sha256: 92f8f7bc7977ff60774216c070b163f1f23f1a8637569584b6853da41bdf0268
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > En la Exhibición de Innovación en IA Médica de 2026, celebrada el 16 de diciembre de 2026, el MSIT y la NIPA presentaron los resultados de ocho programas, que incluyeron 10 servicios de asesoría de salud pediátrica probados con 258 ciudadanos y 100 médicos, herramientas de atención de salud mental con inteligencia artificial generativa evaluadas con 105 consejeros, la gestión de pronóstico postratamiento Dr. Answer 3.0 en 15 enfermedades, 12 soluciones de ayuda diagnóstica implementadas en 29 hospitales públicos, seis hospitales piloto especializados en IA y educación en inteligencia artificial médica para 891 estudiantes en cinco facultades de medicina. La aprobación regulatoria y la adopción clínica permanente siguen siendo etapas posteriores distintas.
 
-Los Programas de Implementación de Inteligencia Artificial Médica de Corea son un conjunto de iniciativas públicas de I+D y pruebas piloto clínicas en Corea del Sur, lideradas por el Ministerio de Ciencia y TIC (MSIT, por sus siglas en inglés) y la Agencia de Promoción de la Industria de Tecnologías de la Información (NIPA, por sus siglas en inglés), para evaluar la viabilidad operativa y el despliegue en el mundo real de servicios de inteligencia artificial médica en hospitales, clínicas…
+Los Programas de Implementación de Inteligencia Artificial Médica de Corea son un conjunto de iniciativas públicas surcoreanas de I+D y pilotos clínicos lideradas por el Ministerio de Ciencia y TIC (MSIT) y la Agencia Nacional de Promoción de la Industria de TI (NIPA) para evaluar la viabilidad operativa y el despliegue en el mundo real de servicios de IA médica en hospitales, clínicas públicas y la atención médica cotidiana.
 
 **También conocido como:** Programas de Apoyo para IA Médica de Corea, Dr. Answer 3.0 y pilotos de IA médica
 
@@ -126,7 +126,7 @@ Según los informes del 16 de diciembre de 2026, 29 hospitales regionales y púb
 
 ## Citar esta página
 
-Mimirwiki. "Programas de Implementación de Inteligencia Artificial Médica de Corea." Versión 6d00e117, 2026-12-17. https://mimirwiki.com/es/wiki/korea-medical-ai-implementation-programs
+Mimirwiki. "Programas de Implementación de Inteligencia Artificial Médica de Corea." Versión 92f8f7bc, 2026-12-17. https://mimirwiki.com/es/wiki/korea-medical-ai-implementation-programs
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-medical-ai-implementation-programs](https://mimirwiki.com/es/wiki/korea-medical-ai-implementation-programs)

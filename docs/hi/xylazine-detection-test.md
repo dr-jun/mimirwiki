@@ -4,7 +4,7 @@ subtitle: "मानव उपयोग के लिए मूत्र स्�
 canonical_url: https://mimirwiki.com/hi/wiki/xylazine-detection-test
 language: hi
 page_class: entity
-revision_sha256: bc0f140bf51715b9538a8ddcdb31f805f87bc406db28bfc51b3df4c02bf92604
+revision_sha256: 2277017e4555faf457c5f709ce8e70b120bf3b891d9f0da6653c9af853645165
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > एफडीए (FDA) ने दो मानव मूत्र स्क्रीनिंग परीक्षणों को डी नोवो विपणन प्राधिकरण (न कि 510(k) मंज़ूरी) प्रदान किए: प्रयोगशाला-आधारित एआरके ज़ायलाज़ीन एसे (ARK Xylazine Assay; DEN250036, उत्पाद कोड SKU) और पॉइंट-ऑफ-केयर तथा ओवर-द-काउंटर इंस्टानोसिस ज़ायलाज़ीन रैपिड टेस्ट (यूरिन) (Instanosis Xylazine Rapid Test (Urine); DEN260008, उत्पाद कोड SKV)। दोनों 10 ng/mL के कटऑफ पर स्क्रीनिंग करते हैं और केवल प्रारंभिक परिणाम देते हैं; किसी भी सकारात्मक (पॉजिटिव) परिणाम के लिए LC-MS/MS जैसे पुष्टिकारक रासायनिक परीक्षण की आवश्यकता होती है। ये प्राधिकरण एक नया वर्गीकरण विनियमन भी स्थापित करते हैं, जिससे भविष्य में इसी तरह के परीक्षण 510(k) मार्ग का उपयोग कर सकेंगे।
 
-ज़ायलाज़ीन पहचान परीक्षण एक इन विट्रो डायग्नोस्टिक (in vitro diagnostic) मूत्र स्क्रीनिंग परीक्षण है, जिसका उद्देश्य ज़ायलाज़ीन की प्रारंभिक पहचान करना है। ज़ायलाज़ीन एक गैर-ओपिओइड पशु चिकित्सा शामक (जिसे अक्सर "ट्रैंक" ["tranq"] कहा जाता है) है, जो मानव उपयोग के लिए स्वीकृत नहीं है और अक्सर अवैध फेंटेनाइल या हेरोइन में मिला हुआ पाया जाता है। 18 दिसंबर, 2026 को, अमेरिकी खाद्य एवं औषधि प्रशासन (U.S. Food and Drug Administration, FDA) ने डी नोवो (De Novo) मार्ग के माध्यम से मानव उपयोग वाले…
+ज़ायलाज़ीन पहचान परीक्षण (Xylazine Detection Test) एक इन विट्रो डायग्नोस्टिक मूत्र स्क्रीनिंग परीक्षण है, जिसका उद्देश्य ज़ायलाज़ीन की प्रारंभिक पहचान करना है, जो एक गैर-ओपिओइड पशु चिकित्सा शामक (जिसे अक्सर "tranq" कहा जाता है) है, जो मानव उपयोग के लिए स्वीकृत नहीं है और अक्सर अवैध फेंटेनाइल या हेरोइन में मिला हुआ पाया जाता है। 18 दिसंबर 2026 को, अमेरिकी खाद्य एवं औषधि प्रशासन (U.S. Food and Drug Administration, FDA) ने डी नोवो (De Novo) मार्ग के माध्यम से मानव-उपयोग वाले ज़ायलाज़ीन पहचान परीक्षणों के लिए पहले विपणन प्राधिकरण प्रदान किए।
 
 **अन्य नाम:** एआरके ज़ायलाज़ीन एसे (ARK Xylazine Assay), इंस्टानोसिस ज़ायलाज़ीन रैपिड टेस्ट (यूरिन) (Instanosis Xylazine Rapid Test (Urine)), DEN250036, DEN260008
 
@@ -138,7 +138,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ज़ायलाज़ीन पहचान परीक्षण (Xylazine Detection Test)." संस्करण bc0f140b, 2026-12-23. https://mimirwiki.com/hi/wiki/xylazine-detection-test
+Mimirwiki. "ज़ायलाज़ीन पहचान परीक्षण (Xylazine Detection Test)." संस्करण 2277017e, 2026-12-23. https://mimirwiki.com/hi/wiki/xylazine-detection-test
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/xylazine-detection-test](https://mimirwiki.com/hi/wiki/xylazine-detection-test)

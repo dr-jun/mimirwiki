@@ -4,7 +4,7 @@ subtitle: "منصة تطوير البرمجيات الوكيلة من Google ع�
 canonical_url: https://mimirwiki.com/ar/wiki/google-antigravity
 language: ar
 page_class: entity
-revision_sha256: 7cbce94e87eae39bc13c4eeb8690a48cbfcb8d71bd6662988395942b83a82306
+revision_sha256: 3e135e6b7da912d8c2cf4a7b76e1750aad5cc752847cc781fefb58241b7e00a9
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 18
@@ -33,7 +33,7 @@ translations:
 
 > أُطلقت منصة Google Antigravity في 20 نوفمبر 2025، وهي تجمع بين تطبيق سطح مكتب قائم على الوكلاء، ومحرر أكواد، وتطبيقات للهواتف المحمولة، وواجهة سطر أوامر (CLI)، ومتصفح مدمج. وفي ديسمبر 2026، أصدرت Google النسخة v2.42.0 (في 17 ديسمبر)، ونشرت تكامل Gemini Helium (في 18 ديسمبر)، وبدأت الطرح التدريجي لوكيل الرقابة الأمنية العصبي الرمزي ذي الحالة (stateful neuro-symbolic Security Oversight Agent) من DeepMind (مدونة بتاريخ 21 ديسمبر؛ وتقرير مؤرخ في 16 ديسمبر) ضمن الوضع التلقائي الشخصي جنباً إلى جنب مع متطلبات بيئة العزل (sandbox) لواجهة سطر الأوامر.
 
-تُعدّ Google Antigravity منصة لتطوير البرمجيات الوكيلة (agentic software development) من تطوير شركة Google، تتيح للمطورين تفويض مهام البرمجة إلى وكلاء ذكاء اصطناعي مستقلين عبر تطبيق لسطح المكتب، وواجهة ويب، وتطبيقات للهواتف المحمولة، وواجهة سطر أوامر (`agy`)، ومتصفح مدمج. واعتباراً من ديسمبر 2026، توفر المنصة ميزة الوكلاء عن بُعد (Remote Agents) المستضافة سحابياً ضمن الخطط الشخصية، وتدمج نموذج Gemini Helium، كما تطرح تدريجياً وكيل الرقابة الأمنية وقت التشغيل (Security Oversight Agent) من…
+Google Antigravity هي منصة تطوير برمجيات وكيلية من شركة Google تتيح للمطورين تفويض مهام البرمجة إلى وكلاء ذكاء اصطناعي مستقلين عبر تطبيق لسطح المكتب، وواجهة ويب، وتطبيقات للأجهزة المحمولة، وواجهة سطر الأوامر CLI (agy)، ومتصفح مدمج. واعتبارًا من ديسمبر 2026، توفر المنصة وكلاء عن بُعد (Remote Agents) مستضافين على السحابة عبر الخطط الشخصية، وتدمج نموذج Gemini Helium، وتعمل على طرح وكيل الإشراف الأمني في وقت التشغيل (Security Oversight Agent) التابع لشركة Google DeepMind في الوضع التلقائي (Auto) الشخصي.
 
 **يُعرف أيضاً بـ:** تطبيق Antigravity (Antigravity App), وكلاء Antigravity عن بُعد (Antigravity Remote Agents), الوضع التلقائي في واجهة سطر أوامر Antigravity (Antigravity CLI Auto mode), وكيل الرقابة الأمنية من Google DeepMind (Google DeepMind Security Oversight Agent), 구글 앤티그래비티
 
@@ -182,7 +182,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Google Antigravity." الإصدار 7cbce94e, 2026-12-23. https://mimirwiki.com/ar/wiki/google-antigravity
+Mimirwiki. "Google Antigravity." الإصدار 3e135e6b, 2026-12-23. https://mimirwiki.com/ar/wiki/google-antigravity
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/google-antigravity](https://mimirwiki.com/ar/wiki/google-antigravity)

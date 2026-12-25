@@ -4,7 +4,7 @@ subtitle: "बोस्टन शहर (City of Boston) में प्रल�
 canonical_url: https://mimirwiki.com/hi/wiki/korean-restaurants-in-boston
 language: hi
 page_class: anchor
-revision_sha256: 09302bc82f760fab82302212b5da8de85850f162ae0e322eebed2da99d6482c4
+revision_sha256: 2080f3ec6526b2d2d6ed394f5916fbc9e5e8036e06a8c210c42b93a10f897c67
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -33,7 +33,7 @@ translations:
 
 > यह निर्देशिका बोस्टन शहर की सीमा के भीतर 27 कोरियाई और कोरियाई-फ्यूजन प्रविष्टियों को सूचीबद्ध करती है (यह एक संपूर्ण गणना नहीं है), जो ऑल्स्टन, ब्राइटन, डाउनटाउन क्रॉसिंग, जमैका प्लेन, केनमोर, मिशन हिल, सीपोर्ट, सिम्फनी/फेनवे और वेस्ट रॉक्सबरी में फैली हुई हैं। प्रविष्टियों में Sanbada, Jinjee, Seoul Jangteo, Seoul Tteokbokki, Nowon Seaport, Gangnam Spice, Bibim Box, Banchan & Co, BB.Q Chicken के तीन स्थान और Jongro BBQ Market (सक्रिय लाइसेंस, खुलने की पुष्टि नहीं) शामिल हैं। Sanbada, Jinjee और Cafe Weekend का संचालन एक ही टीम करती है।
 
-बोस्टन में कोरियाई रेस्तरां मुख्य रूप से ऑल्स्टन (Allston) के हार्वर्ड एवेन्यू (Harvard Avenue), ब्राइटन एवेन्यू (Brighton Avenue) और कॉमनवेल्थ एवेन्यू (Commonwealth Avenue) के किनारे केंद्रित हैं, साथ ही ब्राइटन (Brighton), डाउनटाउन क्रॉसिंग (Downtown Crossing), जमैका प्लेन (Jamaica Plain), केनमोर (Kenmore), मिशन हिल (Mission Hill), सीपोर्ट डिस्ट्रिक्ट (Seaport District), सिम्फनी हॉल (Symphony Hall) के पास और वेस्ट रॉक्सबरी (West Roxbury) में भी अतिरिक्त प्रतिष्ठान हैं। इनके प्रारूपों में…
+बोस्टन में कोरियाई रेस्तरां मुख्य रूप से ऑलस्टन में हार्वर्ड एवेन्यू (Harvard Avenue), ब्राइटन एवेन्यू (Brighton Avenue) और कॉमनवेल्थ एवेन्यू (Commonwealth Avenue) के किनारे केंद्रित हैं, साथ ही ब्राइटन, डाउनटाउन क्रॉसिंग, जमैका प्लेन, केनमोर, मिशन हिल, सीपोर्ट डिस्ट्रिक्ट, सिम्फनी हॉल के पास और वेस्ट रॉक्सबरी में अतिरिक्त प्रतिष्ठान हैं। प्रारूपों में टोफू स्ट्यू हाउस, कोरियाई-चीनी और सूप भोजनालय, फ्राइड चिकन चेन, त्तेओकबोक्की (tteokbokki) और स्ट्रीट फूड की दुकानें, कोरियाई-मैक्सिकन फ्यूजन, ईंट-ओवन सेट भोजन, कोरियाई बारबेक्यू और पूर्ण-सेवा डिनर हाउस शामिल हैं। यह तटस्थ, गैर-संपूर्ण निर्देशिका बिना किसी रैंकिंग, रेटिंग या समीक्षा के बोस्टन शहर की 27 प्रविष्टियों को वर्णानुक्रम में सूचीबद्ध करती है (जिसमें सक्रिय-लाइसेंस रिकॉर्ड शामिल हैं जिनका खुलना या संचालन अपुष्ट है), जिसकी जांच 2026-12-23 को की गई।
 
 **अन्य नाम:** बोस्टन के कोरियाई रेस्तरां, ऑल्स्टन के कोरियाई रेस्तरां, 보스턴 한식당
 
@@ -162,7 +162,7 @@ Boston.com (2026-03-18) के अनुसार, Sanbada, Jinjee, प्रस
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बोस्टन में कोरियाई रेस्तरां." संस्करण 09302bc8, 2026-12-23. https://mimirwiki.com/hi/wiki/korean-restaurants-in-boston
+Mimirwiki. "बोस्टन में कोरियाई रेस्तरां." संस्करण 2080f3ec, 2026-12-23. https://mimirwiki.com/hi/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korean-restaurants-in-boston](https://mimirwiki.com/hi/wiki/korean-restaurants-in-boston)

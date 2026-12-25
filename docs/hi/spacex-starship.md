@@ -4,7 +4,7 @@ subtitle: "स्पेसएक्स (SpaceX) द्वारा विकस�
 canonical_url: https://mimirwiki.com/hi/wiki/spacex-starship
 language: hi
 page_class: entity
-revision_sha256: 8444c96d001e3d04dc8f05fddefb872bc8a8d1f594305523153a5819f78f42e2
+revision_sha256: 589bae992daa321516de663de1e6a4a6b7ca619c71303db4e52683537c1b3bb3
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > 21-22 दिसंबर 2026 को, स्पेसएक्स ने टेक्सास के स्टारबेस (Starbase) स्थित पैड 2 (Pad 2) से स्टारशिप फ़्लाइट 16 (इसकी 16वीं परीक्षण उड़ान और तीसरी कक्षीय उड़ान) पूरी की और किसी कक्षीय रॉकेट के दोनों चरणों की पहली पूर्ण पुनर्प्राप्ति ('डबल कैच') हासिल की। सुपर हेवी वी3 (Super Heavy V3) बूस्टर प्रक्षेपण के कुछ ही मिनटों बाद प्रक्षेपण टॉवर पर लौट आया, और शिप 43 (Ship 43) ने कक्षा में लगभग 22 घंटे रहने के बाद 24 स्टारलिंक वी3 (Starlink V3) उपग्रहों को तैनात किया तथा 22 दिसंबर को टॉवर कैच के लिए वापस लौटा।
 
-स्पेसएक्स स्टारशिप (औपचारिक रूप से स्टारशिप/सुपर हेवी प्रक्षेपण प्रणाली) एक दो-चरणीय कक्षीय (two-stage-to-orbit), सुपर हेवी-लिफ्ट प्रक्षेपण यान और अंतरिक्ष यान है, जिसे स्पेस एक्सप्लोरेशन टेक्नोलॉजीज कॉर्प. (Space Exploration Technologies Corp. / SpaceX) द्वारा डिज़ाइन और निर्मित किया गया है। तरल मीथेन और तरल ऑक्सीजन (मेथालॉक्स / methalox) से चलने वाले रैप्टर (Raptor) इंजनों द्वारा संचालित और स्टेनलेस स्टील से निर्मित इस यान में सुपर हेवी प्रथम-चरण बूस्टर (33 रैप्टर इंजन) और स्टारशिप…
+स्पेसएक्स स्टारशिप (SpaceX Starship) (औपचारिक रूप से Starship/Super Heavy प्रक्षेपण प्रणाली) कक्षा तक जाने वाला दो-चरणों वाला एक सुपर हेवी-लिफ्ट प्रक्षेपण यान और अंतरिक्ष यान है, जिसे Space Exploration Technologies Corp. (SpaceX) द्वारा डिज़ाइन और निर्मित किया गया है। तरल मीथेन और तरल ऑक्सीजन (मेथालॉक्स) वाले Raptor इंजनों द्वारा संचालित और स्टेनलेस स्टील से निर्मित, इस यान में Super Heavy प्रथम-चरण बूस्टर (33 Raptor इंजन) और Starship द्वितीय-चरण कक्षीय अंतरिक्ष यान (जिसे 'Ship' भी कहा जाता है) शामिल हैं, और इन दोनों को लॉन्च टावर की यांत्रिक 'Mechazilla' कैच भुजाओं द्वारा तेज़ी से पुनः प्राप्त करने के लिए अभियांत्रिक किया गया है।
 
 **अन्य नाम:** स्टारशिप (Starship), स्टारशिप / सुपर हेवी (Starship / Super Heavy), स्टारशिप वी3 (Starship V3), स्टारशिप एचएलएस (Starship HLS), आईएफटी-15 (IFT-15), फ़्लाइट 16 (Flight 16), शिप 43 (Ship 43), डबल कैच (Double Catch)
 
@@ -161,7 +161,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "स्पेसएक्स स्टारशिप (SpaceX Starship)." संस्करण 8444c96d, 2026-12-23. https://mimirwiki.com/hi/wiki/spacex-starship
+Mimirwiki. "स्पेसएक्स स्टारशिप (SpaceX Starship)." संस्करण 589bae99, 2026-12-23. https://mimirwiki.com/hi/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/spacex-starship](https://mimirwiki.com/hi/wiki/spacex-starship)

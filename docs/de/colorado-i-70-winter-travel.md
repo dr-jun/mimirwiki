@@ -4,7 +4,7 @@ subtitle: "Saisonale Vorschriften zu Bereifung und Schneeketten, ihre Durchsetzu
 canonical_url: https://mimirwiki.com/de/wiki/colorado-i-70-winter-travel
 language: de
 page_class: entity
-revision_sha256: f6eaa3af237f1f53fcb1cbc84dee170703d7aff48f551a7ac10a115d223d6843
+revision_sha256: 521bac6c4cd6450ec2438fda435801e53347a8a9fc7dd952080c20f6432f8d1c
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Auf dem Gebirgsabschnitt der Interstate 70 in Colorado gelten zwischen Morrison und Dotsero vom 1. September bis zum 31. Mai sowie bei entsprechender Witterung die CDOT-Vorschriften zur Winterausrüstung und zur Schneekettenpflicht für Pkw. COtrip.org und die Rufnummer 511 informieren über aktuelle Sperrungen, Verkehrskameras und Schneekettenauflagen. Das Gesetz HB26-1237 und eine überarbeitete Vorschrift der Verkehrskommission aktualisierten 2026 die gesetzlichen Bestimmungen zur Bereifung und die Genehmigungsregeln für Anbieter am Straßenrand.
 
-Der Winterverkehr auf der Interstate 70 in Colorado umfasst saisonale Fahrvorschriften, Informationssysteme zur Straßenlage und Sicherheitsmaßnahmen, für die das Verkehrsministerium von Colorado (Colorado Department of Transportation, CDOT) auf dem Gebirgsabschnitt der I-70 zuständig ist. Vom 1. September bis zum 31. Mai gelten zwischen Morrison und Dotsero die Vorschriften zur Winterausrüstung und zur Schneekettenpflicht für Pkw. Aktuelle Meldungen sind auf COtrip.org und unter der Rufnummer…
+Der Winterverkehr auf der Interstate 70 in Colorado bezeichnet die saisonalen Fahrvorschriften, Straßenzustandssysteme und Sicherheitsmaßnahmen, die vom Colorado Department of Transportation (CDOT) auf dem I-70 Mountain Corridor verwaltet werden. Vom 1. September bis zum 31. Mai gelten zwischen Morrison und Dotsero Traktions- und Schneekettengesetze für Personenkraftwagen (Passenger Vehicle Traction and Chain Laws), unterstützt durch Echtzeitinformationen über COtrip.org und die Rufnummer 511.
 
 **Auch bekannt als:** Winterverkehr auf der I-70 in Colorado, Fahren im Winter auf dem Gebirgsabschnitt der I-70
 
@@ -136,7 +136,7 @@ Das am 5. Mai 2026 unterzeichnete Gesetz HB26-1237 präzisierte die gesetzlichen
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Winterverkehr auf der Interstate 70 in Colorado." Version f6eaa3af, 2026-12-11. https://mimirwiki.com/de/wiki/colorado-i-70-winter-travel
+Mimirwiki. "Winterverkehr auf der Interstate 70 in Colorado." Version 521bac6c, 2026-12-11. https://mimirwiki.com/de/wiki/colorado-i-70-winter-travel
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/colorado-i-70-winter-travel](https://mimirwiki.com/de/wiki/colorado-i-70-winter-travel)

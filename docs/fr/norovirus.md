@@ -1,10 +1,10 @@
 ---
 title: "Norovirus"
-subtitle: "Virus très contagieux responsable de gastro-entérites aiguës, surveillé à bord des navires de croisière par le Programme de salubrité des navires (Vessel Sanitation Program, VSP) des CDC, notamment lors de l'épidémie du Caribbean Princess…"
+subtitle: "Virus très contagieux causant une gastro-entérite aiguë, surveillé sur les navires de croisière par le Vessel Sanitation Program des CDC, y compris l'épidémie du Caribbean Princess de novembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/norovirus
 language: fr
 page_class: concept
-revision_sha256: 8caaee6ecd280b9c4dcf3a3af0bcddf38a4bdc919cf065c22a093504b0b2f91e
+revision_sha256: 7134c236a1665de85d4b7db78595da2ed4177205ac213cc0fc7fadec8085cfb7
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -119,7 +119,7 @@ Les CDC recommandent de se laver soigneusement les mains à l'eau et au savon, d
 
 ## Citer cette page
 
-Mimirwiki. "Norovirus." Version 8caaee6e, 2026-11-28. https://mimirwiki.com/fr/wiki/norovirus
+Mimirwiki. "Norovirus." Version 7134c236, 2026-11-28. https://mimirwiki.com/fr/wiki/norovirus
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/norovirus](https://mimirwiki.com/fr/wiki/norovirus)

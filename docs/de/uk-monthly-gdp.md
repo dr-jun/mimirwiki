@@ -4,7 +4,7 @@ subtitle: "Indikator des Office for National Statistics zur Entwicklung der Wirt
 canonical_url: https://mimirwiki.com/de/wiki/uk-monthly-gdp
 language: de
 page_class: concept
-revision_sha256: 6b6f96abe0926f0f5d276d95714b967bbf04f199f2370329744d996c9f379946
+revision_sha256: 1aff8d9bfae96d27eec06389c0a45008fcef0c7368a879e2027859675e0f5a38
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Das Office for National Statistics (ONS) veröffentlicht das monatliche BIP des Vereinigten Königreichs auf Grundlage realer Produktionsdaten aus dem Dienstleistungssektor, der Industrie und dem Baugewerbe. Laut Mitteilung vom 11. Dezember 2026 blieb das reale BIP im Oktober 2026 gegenüber September unverändert (0,0 %). Im Dreimonatszeitraum bis einschließlich Oktober lag es 0,6 % über dem Wert der drei Monate davor. Da beide Angaben unterschiedliche Zeiträume vergleichen, kann das BIP im letzten Monat stagnieren und im Dreimonatsvergleich dennoch wachsen. Spätere Revisionen und die Ergebnisse für November und das vierte Quartal 2026 stehen noch aus.
 
-Das monatliche Bruttoinlandsprodukt (BIP) des Vereinigten Königreichs ist ein amtlicher makroökonomischer Indikator des Office for National Statistics (ONS). Er erfasst die Veränderung der realen Wirtschaftsleistung gegenüber dem Vormonat und ihre Entwicklung in gleitenden Dreimonatszeiträumen. Grundlage sind Daten aus dem Dienstleistungssektor, der Industrieproduktion und dem Baugewerbe. Am 11. Dezember 2026 schätzte das ONS die Veränderung des realen BIP im Oktober 2026 auf 0,0 % gegenüber…
+Das Monatliche Bruttoinlandsprodukt des Vereinigten Königreichs (Monatliches Bruttoinlandsprodukt des Vereinigten Königreichs) ist ein offizieller makroökonomischer Indikator, der vom Office for National Statistics (ONS) veröffentlicht wird und die Veränderungen gegenüber dem Vormonat sowie gleitende Dreimonatstrends der realen Wirtschaftsleistung des Vereinigten Königreichs in den Bereichen Dienstleistungen, Produktion und Baugewerbe schätzt. Am 2026-12-11 schätzte das ONS das reale BIP für Oktober 2026 auf 0,0 % im Monatsvergleich und auf +0,6 % in den drei Monaten bis Oktober 2026.
 
 **Auch bekannt als:** Monatliches BIP des Vereinigten Königreichs, Monatliche BIP-Schätzung des ONS
 
@@ -115,7 +115,7 @@ Nein. Das ONS kann seine monatlichen BIP-Schätzungen später revidieren. Die Za
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Monatliches Bruttoinlandsprodukt des Vereinigten Königreichs." Version 6b6f96ab, 2026-12-11. https://mimirwiki.com/de/wiki/uk-monthly-gdp
+Mimirwiki. "Monatliches Bruttoinlandsprodukt des Vereinigten Königreichs." Version 1aff8d9b, 2026-12-11. https://mimirwiki.com/de/wiki/uk-monthly-gdp
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/uk-monthly-gdp](https://mimirwiki.com/de/wiki/uk-monthly-gdp)

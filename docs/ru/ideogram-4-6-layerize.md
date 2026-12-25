@@ -4,7 +4,7 @@ subtitle: "Модель и API для декомпозиции изображе�
 canonical_url: https://mimirwiki.com/ru/wiki/ideogram-4-6-layerize
 language: ru
 page_class: entity
-revision_sha256: e0a634846f3c552660ef86fabdbf0d79555a384f260ee95fc704b7686ebc42e8
+revision_sha256: 231e93ccc60aa3b26c271fbb0403fb5fe2bcd0f4df94be5e4e80a9cc0e182f3e
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Ideogram 4.6 Layerize - это модель и API для декомпозиции изображений от компании Ideogram, выпущенные 22 декабря 2026 года, которые разделяют плоское изображение в формате JPEG, PNG или WebP (до 50 МБ) на достроенный фон и прозрачные слои объектов с координатами и порядком наложения. Опциональный параметр `editable_text=true` извлекает поддерживаемые надписи в виде редактируемых текстовых слоев, хотя экспорт всего макета в формат SVG не гарантируется.
 
-Ideogram 4.6 Layerize - это модель и API для декомпозиции изображений, выпущенные канадской компанией из Торонто в сфере генеративного ИИ Ideogram 22 декабря 2026 года (2026-12-22). Модель разделяет единое плоское растровое изображение (JPEG, PNG или WebP размером до 50 МБ) на реконструированный фон и отдельные прозрачные слои объектов переднего плана с метаданными позиционирования. По умолчанию текст остается встроенным в слои изображений, однако при установке параметра `editable_text=true`…
+Ideogram 4.6 Layerize - это модель декомпозиции изображений и API, выпущенные базирующейся в Торонто компанией в сфере генеративного ИИ Ideogram 22 декабря 2026 года (2026-12-22). Она разделяет единое сведенное растровое изображение (JPEG, PNG или WebP размером до 50 МБ) на реконструированный фон и отдельные прозрачные слои объектов переднего плана с метаданными позиционирования. По умолчанию текст остается встроенным в слои изображения, тогда как установка параметра `editable_text=true` извлекает реконструируемые надписи в виде редактируемых текстовых слоев. Ideogram также распространяет эту модель через свое веб-приложение и сторонние API-платформы, такие как Runware.
 
 **Также известно как:** Ideogram Layerize, Ideogram 4.6
 
@@ -158,7 +158,7 @@ Ideogram 4.6 Layerize принимает одно плоское изображ�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Ideogram 4.6 Layerize." Версия e0a63484, 2026-12-24. https://mimirwiki.com/ru/wiki/ideogram-4-6-layerize
+Mimirwiki. "Ideogram 4.6 Layerize." Версия 231e93cc, 2026-12-24. https://mimirwiki.com/ru/wiki/ideogram-4-6-layerize
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/ideogram-4-6-layerize](https://mimirwiki.com/ru/wiki/ideogram-4-6-layerize)

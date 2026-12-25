@@ -4,7 +4,7 @@ subtitle: "Pendentif compagnon et agent d'IA portable exploité par Friend Globa
 canonical_url: https://mimirwiki.com/fr/wiki/friend-ai-pendant
 language: fr
 page_class: entity
-revision_sha256: c63c4fc1d04b6c4b18d475b32f9d31b32767554646b3450a13def0ce7f5e6124
+revision_sha256: 46b166471eda986959020fce947af58cf04ddbd695c916b7b4de6d494690754d
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Le 22 décembre 2026, Schiffmann a annoncé une refonte faisant passer Friend d'un achat matériel unique (129 $ en 2025 ; 249 $ en juillet 2026 avec une option de mémoire étendue à 9,99 $ par mois) à un abonnement mensuel de 999 $ regroupant le pendentif et le logiciel (ou 199 $ par mois sur le Web au-delà de 50 messages gratuits). Les affirmations du fondateur concernant des coûts d'inférence mensuels de 500 à 900 $, une autonomie de batterie de 40 heures, le nombre d'utilisateurs et l'attitude des investisseurs n'ont pas fait l'objet d'une vérification indépendante, et le 24 décembre 2026, la page dédiée au pendentif de Friend indiquait les commandes comme « Bientôt disponible » (« Coming soon ») sans afficher de prix.
 
-Friend est un pendentif connecté à intelligence artificielle (IA) porté autour du cou, accompagné d'un service logiciel de compagnon virtuel, exploité par la société Friend Global, Inc., basée à San Francisco et fondée par son directeur général Avi Schiffmann. Dévoilé pour la première fois en 2024 et commercialisé en 2025 sous la forme d'un appareil en écoute permanente envoyant des messages texte conversationnels, il a évolué en 2026 vers l'interaction vocale ainsi que des fonctionnalités…
+Friend est un pendentif portable d'intelligence artificielle (IA) porté autour du cou et un service logiciel compagnon exploité par la société Friend Global, Inc., basée à San Francisco et fondée par son directeur général Avi Schiffmann. Dévoilé pour la première fois en 2024 et commercialisé en 2025 en tant qu'appareil à l'écoute permanente envoyant des messages texte conversationnels, il a évolué en 2026 vers l'interaction vocale ainsi que vers des fonctionnalités d'agent de navigation Web et d'achat.
 
 **Aussi connu sous le nom de:** Friend, Pendentif d'IA Friend, Friend Global, Abonnement Friend à 999 $
 
@@ -148,7 +148,7 @@ Les conditions du 22 décembre 2026 indiquent qu'il incombe aux porteurs d'infor
 
 ## Citer cette page
 
-Mimirwiki. "Friend (appareil portable d'IA)." Version c63c4fc1, 2026-12-24. https://mimirwiki.com/fr/wiki/friend-ai-pendant
+Mimirwiki. "Friend (appareil portable d'IA)." Version 46b16647, 2026-12-24. https://mimirwiki.com/fr/wiki/friend-ai-pendant
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/friend-ai-pendant](https://mimirwiki.com/fr/wiki/friend-ai-pendant)

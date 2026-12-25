@@ -4,7 +4,7 @@ subtitle: "Flux de vent solaire rapide, généralement de faible densité, s'éc
 canonical_url: https://mimirwiki.com/fr/wiki/coronal-hole-high-speed-stream
 language: fr
 page_class: entity
-revision_sha256: 329b8b51aeea3151a2fe4cfe0bad188f7d99c73f742cfa6921938b8381ced252
+revision_sha256: d2b730ad5edd5445aca8b5aba1d0012e6ab75afc16aea9c77984d4fe154926ab
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Les trous coronaux apparaissent sombres sur les images en extrême ultraviolet et en rayons X mous car ils sont plus froids et moins denses que le plasma solaire environnant. Contrairement à la CIR comprimée et de haute densité qui arrive en premier, le CH HSS principal entraîne une hausse de la vitesse et de la température du vent solaire accompagnée d'une baisse de la densité particulaire, et peut déclencher des tempêtes géomagnétiques récurrentes de niveau G1 à G2. Les 22 et 23 décembre 2026 (UTC), le SWPC de la NOAA a émis une veille G1 (Watch) et une prévision pour le 24 décembre, suivies d'une hausse des valeurs observées de l'indice Kp (4,67 à 15 h 00 UTC le 23 déc.) et d'un avertissement G1 (Warning) valable à partir de 17 h 13 UTC.
 
-Un courant rapide issu d'un trou coronal (en anglais *Coronal Hole High-Speed Stream*, CH HSS) est un écoulement de plasma du vent solaire relativement rapide (typiquement de 500 à 800 km/s) et de plus faible densité qui s'échappe dans l'espace interplanétaire le long des lignes de champ magnétique ouvertes et unipolaires des trous coronaux solaires. Lorsqu'un CH HSS rattrape le vent solaire ambiant plus lent situé devant lui (environ 400 km/s), il comprime le plasma pour former à son front…
+Un courant rapide issu d'un trou coronal (CH HSS) est un flux de plasma de vent solaire relativement rapide (généralement de 500 à 800 km/s) et de plus faible densité qui s'échappe dans l'espace interplanétaire le long de lignes de champ magnétique ouvertes et unipolaires situées dans les trous coronaux solaires. Lorsqu'un CH HSS rattrape le vent solaire ambiant plus lent qui le précède (environ 400 km/s), il comprime le plasma en une frontière avant à haute densité appelée région d'interaction corotative (CIR), qui, associée au courant rapide qui la suit, peut perturber la magnétosphère terrestre.
 
 **Aussi connu sous le nom de:** CH HSS, Flux de vent solaire rapide issu d'un trou coronal, HSS
 
@@ -141,7 +141,7 @@ Comme le Soleil tourne sur lui-même tous les 27 jours environ, les trous corona
 
 ## Citer cette page
 
-Mimirwiki. "Courant rapide issu d'un trou coronal (CH HSS)." Version 329b8b51, 2026-12-23. https://mimirwiki.com/fr/wiki/coronal-hole-high-speed-stream
+Mimirwiki. "Courant rapide issu d'un trou coronal (CH HSS)." Version d2b730ad, 2026-12-23. https://mimirwiki.com/fr/wiki/coronal-hole-high-speed-stream
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/coronal-hole-high-speed-stream](https://mimirwiki.com/fr/wiki/coronal-hole-high-speed-stream)

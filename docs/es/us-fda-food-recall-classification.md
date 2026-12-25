@@ -4,7 +4,7 @@ subtitle: "Sistema de tres niveles que utiliza la Administración de Alimentos y
 canonical_url: https://mimirwiki.com/es/wiki/us-fda-food-recall-classification
 language: es
 page_class: concept
-revision_sha256: 5eb980183de5b43c8592020113a47b11c1c9ef0b123030b9c93560e2b2763fd5
+revision_sha256: 3ea686f2256548bfb8ed190794188965c7649a2f3fc684b9f70261715dece318
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Según la subparte C de la parte 7 del 21 CFR, la FDA clasifica las retiradas de alimentos y otros productos que regula en tres clases: I, si existe una probabilidad razonable de consecuencias graves para la salud o de muerte; II, si el daño puede ser temporal o médicamente reversible, o el riesgo de daño grave es remoto; y III, si es improbable que el producto cause efectos adversos para la salud.
 
-La clasificación de las retiradas de alimentos de la FDA es el sistema de tres niveles (clases I, II y III) que la Administración de Alimentos y Medicamentos de Estados Unidos estableció en la subparte C de la parte 7 del título 21 del Código de Reglamentos Federales (21 CFR) para clasificar los productos retirados según el grado relativo de riesgo para la salud. El sistema distingue las retiradas por infracción de los retiros del mercado por motivos menores y diferencia los anuncios de las…
+La Clasificación de las retiradas de alimentos de la FDA es el sistema de tres niveles (Clase I, Clase II y Clase III) establecido bajo el Título 21 del CFR, Parte 7, Subparte C, por la Administración de Alimentos y Medicamentos de los Estados Unidos para categorizar los productos retirados según su grado relativo de riesgo para la salud. Distingue las retiradas del mercado de las retiradas comerciales y separa los anuncios de las empresas de la clasificación formal de la FDA.
 
 **También conocido como:** Clasificación de las retiradas de alimentos de la FDA de Estados Unidos, Retiradas de clase I, II y III
 
@@ -133,7 +133,7 @@ La sección 423 de la Ley Federal de Alimentos, Medicamentos y Cosméticos (21 U
 
 ## Citar esta página
 
-Mimirwiki. "Clasificación de las retiradas de alimentos de la FDA." Versión 5eb98018, 2026-12-07. https://mimirwiki.com/es/wiki/us-fda-food-recall-classification
+Mimirwiki. "Clasificación de las retiradas de alimentos de la FDA." Versión 3ea686f2, 2026-12-07. https://mimirwiki.com/es/wiki/us-fda-food-recall-classification
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/us-fda-food-recall-classification](https://mimirwiki.com/es/wiki/us-fda-food-recall-classification)

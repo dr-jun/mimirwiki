@@ -4,7 +4,7 @@ subtitle: "Неисчерпывающий алфавитный справочн�
 canonical_url: https://mimirwiki.com/ru/wiki/korean-restaurants-in-boston
 language: ru
 page_class: anchor
-revision_sha256: a8fdc30f60c4b108ee4128a832baeec976ad3e0b4bfb1209be966851927236b1
+revision_sha256: 21451bff6ba28e5ae6b0ca3e3c3962f02f6c21b374a14adb50c029ecba4897d6
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -33,7 +33,7 @@ translations:
 
 > Справочник включает 27 заведений корейской кухни и корейского фьюжна в городских границах Бостона (не является полной переписью) в районах Олстон, Брайтон, Даунтаун-Кроссинг, Джамейка-Плейн, Кенмор, Мишн-Хилл, Сипорт, Симфони/Фенуэй и Вест-Роксбери. В список входят Sanbada, Jinjee, Seoul Jangteo, Seoul Tteokbokki, Nowon Seaport, Gangnam Spice, Bibim Box, Banchan & Co, три точки сети BB.Q Chicken и Jongro BBQ Market (лицензия активна, открытие не подтверждено). Заведениями Sanbada, Jinjee и Cafe Weekend управляет одна операционная команда.
 
-Корейские рестораны в Бостоне сосредоточены преимущественно вдоль Гарвард-авеню (Harvard Avenue), Брайтон-авеню (Brighton Avenue) и Коммонвелт-авеню (Commonwealth Avenue) в районе Олстон (Allston), а также представлены в Брайтоне (Brighton), Даунтаун-Кроссинг (Downtown Crossing), Джамейка-Плейн (Jamaica Plain), Кенморе (Kenmore), Мишн-Хилл (Mission Hill), районе Сипорт (Seaport District), возле Симфони-холла (Symphony Hall) и в Вест-Роксбери (West Roxbury). Форматы включают заведения с рагу из…
+Корейские рестораны в Бостоне сосредоточены преимущественно вдоль Гарвард-авеню (Harvard Avenue), Брайтон-авеню (Brighton Avenue) и Коммонвелт-авеню (Commonwealth Avenue) в районе Олстон, а дополнительные заведения расположены в Брайтоне, Даунтаун-Кроссинг, Джамейка-Плейн, Кенморе, Мишн-Хилл, Сипорт-Дистрикт, возле Симфони-холла и в Уэст-Роксбери. Форматы включают заведения с рагу из тофу, корейско-китайские закусочные и суповые, сети жареной курицы, кафе с ттокпокки и уличной едой, корейско-мексиканский фьюжн, комплексные обеды из кирпичной печи, корейское барбекю и вечерние рестораны с полным обслуживанием. В этом нейтральном, неисчерпывающем справочнике в алфавитном порядке перечислены 27 записей города Бостона (включая записи с действующими лицензиями, открытие или работа которых не подтверждены) без рейтингов, оценок или отзывов; проверено 2026-12-23.
 
 **Также известно как:** Корейские рестораны Бостона, Корейские рестораны в Олстоне, 보스턴 한식당
 
@@ -162,7 +162,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Корейские рестораны в Бостоне." Версия a8fdc30f, 2026-12-23. https://mimirwiki.com/ru/wiki/korean-restaurants-in-boston
+Mimirwiki. "Корейские рестораны в Бостоне." Версия 21451bff, 2026-12-23. https://mimirwiki.com/ru/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korean-restaurants-in-boston](https://mimirwiki.com/ru/wiki/korean-restaurants-in-boston)

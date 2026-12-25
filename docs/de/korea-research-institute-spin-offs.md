@@ -4,7 +4,7 @@ subtitle: "Gesetzlich geregeltes südkoreanisches Programm für Ausgründungen z
 canonical_url: https://mimirwiki.com/de/wiki/korea-research-institute-spin-offs
 language: de
 page_class: concept
-revision_sha256: 89d1ba6746f32f2844e8771bf746a94f6124ad08709dfcb5e6ac29b5a5beb294
+revision_sha256: 53e61085d28243dc2e26b2567f9f475586967f08919d2de602baefb9175783c2
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Südkoreanische Forschungsinstituts-Ausgründungen sind Unternehmen, die nach Artikel 9-3 des Sondergesetzes zur Förderung von Sonderzonen für Forschung und Entwicklung in einer solchen Zone registriert sind. Ein öffentliches Forschungsinstitut oder eine Universität hält mindestens 10 % des Kapitals, um Technologien aus der öffentlichen Forschung zu vermarkten. Ende November 2026 waren landesweit 1.389 Ausgründungen in 19 Zonen tätig.
 
-Südkoreanische Forschungsinstituts-Ausgründungen (연구소기업) sind Unternehmen, die in den südkoreanischen Sonderzonen für Forschung und Entwicklung gegründet werden, um öffentliche Forschungsergebnisse unmittelbar zu vermarkten. Ein öffentliches Forschungsinstitut, eine Universität oder eine Technologieholding hält mindestens 10 % des Kapitals. Das Programm wird von der INNOPOLIS Foundation verwaltet und untersteht der Aufsicht des Ministeriums für Wissenschaft und Informations- und…
+Südkoreanische Forschungsinstituts-Ausgründungen (연구소기업) sind Unternehmen, die innerhalb der besonderen Forschungs- und Entwicklungszonen Südkoreas mit einer Kapitalbeteiligung von mindestens 10 % durch ein öffentliches Forschungsinstitut, eine Universität oder eine Technologie-Holdinggesellschaft gegründet werden, um öffentliche Forschungsergebnisse direkt zu kommerzialisieren. Das Programm untersteht der Aufsicht des Ministeriums für Wissenschaft und IKT (Ministry of Science and ICT, MSIT) und wird von der INNOPOLIS Foundation verwaltet.
 
 **Auch bekannt als:** Forschungsinstitutsunternehmen (Research Institute Company), 연구소기업, 한국 연구소기업 제도
 
@@ -127,7 +127,7 @@ Am 7. Dezember 2026 wählte das MSIT im Rahmen eines neuen dreistufigen Markenmo
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Südkoreanische Forschungsinstituts-Ausgründungen." Version 89d1ba67, 2026-12-07. https://mimirwiki.com/de/wiki/korea-research-institute-spin-offs
+Mimirwiki. "Südkoreanische Forschungsinstituts-Ausgründungen." Version 53e61085, 2026-12-07. https://mimirwiki.com/de/wiki/korea-research-institute-spin-offs
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/de/wiki/korea-research-institute-spin-offs)

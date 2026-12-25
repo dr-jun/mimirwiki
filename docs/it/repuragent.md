@@ -4,7 +4,7 @@ subtitle: "Sistema di IA multi-agente con supervisione umana per la ricerca comp
 canonical_url: https://mimirwiki.com/it/wiki/repuragent
 language: it
 page_class: entity
-revision_sha256: 23d28f662dcf73e8215a57f147b5e7232259517f7c69b2fc8f7785f0087c5b7f
+revision_sha256: 98d3f7fbe3125cd527fd9782d64b3e6cf6007d1a7d75b3ef2a32e01497ef245a
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > RepurAgent è un framework di IA multi-agente open-source con supervisione umana (human-in-the-loop), sviluppato dall'Università di Uppsala e dai collaboratori di REMEDi4ALL per la ricerca sul riposizionamento dei farmaci. Documentato in un preprint su bioRxiv (ultima versione 2, 13 agosto 2026) senza alcuna pubblicazione confermata su Nature, i risultati riportati per leucemia, COVID-19 e malattie rare rappresentano valutazioni computazionali e retrospettive riferite dai ricercatori, e non trattamenti clinici confermati.
 
-RepurAgent (scritto anche Repuragent nel suo repository sorgente) è un sistema gerarchico di intelligenza artificiale multi-agente con supervisione umana progettato per supportare la ricerca computazionale sul riposizionamento dei farmaci (drug repurposing), dalla generazione di ipotesi all'analisi sperimentale. Sviluppato dai ricercatori del Pharmaceutical Bioinformatics Research Group dell'Università di Uppsala e da istituzioni europee collaboratrici nell'ambito del consorzio REMEDi4ALL…
+RepurAgent (stilizzato anche come Repuragent nel suo repository sorgente) è un sistema gerarchico di intelligenza artificiale multi-agente supervisionato dall'uomo, progettato per supportare la ricerca computazionale sul riposizionamento dei farmaci, dalla generazione di ipotesi all'analisi sperimentale. Sviluppato dai ricercatori del Gruppo di Ricerca in Bioinformatica Farmaceutica dell'Università di Uppsala e da istituzioni europee partner all'interno del consorzio REMEDi4ALL finanziato dall'Unione europea, il sistema combina un agente di pianificazione e un agente supervisore con quattro sotto-agenti specializzati per la ricerca, la previsione, l'analisi dei dati e la reportistica. Al 23 dicembre 2026, il progetto è documentato in un preprint su bioRxiv (versione 1 pubblicata il 22 aprile 2026; versione 2 pubblicata il 13 agosto 2026), senza alcuna pubblicazione confermata su riviste sottoposte a revisione paritaria. La sua base di codice locale per singolo utente è distribuita su GitHub sotto licenza MIT, mentre il relativo repository web complementare è privo di un file di licenza.
 
 **Noto anche come:** Repuragent, Drug Repurposing Agentic System, 레퍼에이전트
 
@@ -137,7 +137,7 @@ La versione 2 (13 agosto 2026) ha circoscritto le affermazioni relative alla sco
 
 ## Cita questa pagina
 
-Mimirwiki. "RepurAgent." Versione 23d28f66, 2026-12-23. https://mimirwiki.com/it/wiki/repuragent
+Mimirwiki. "RepurAgent." Versione 98d3f7fb, 2026-12-23. https://mimirwiki.com/it/wiki/repuragent
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/repuragent](https://mimirwiki.com/it/wiki/repuragent)

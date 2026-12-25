@@ -4,7 +4,7 @@ subtitle: "Agent d'IA personnel destiné au grand public, réalisant des appels 
 canonical_url: https://mimirwiki.com/fr/wiki/pickle-ai
 language: fr
 page_class: entity
-revision_sha256: 513bde65eab41e47f76f514a22b5b9c6fc842d763bfa1739c0fac15f6b92da22
+revision_sha256: ce4e2525d53ea1fd67f66777f0a840779494f397b395b3257c81f355249e2b59
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > En décembre 2026, Pickle a annoncé le soutien d'Altos Ventures, HongShan, DSC Investment, Base Ventures, Krew Capital, Three Body Partners, Y Combinator et NFX. Les descriptions du financement diffèrent : selon Bloter et ZDNet Korea, les 73 millions de dollars correspondent au total cumulé levé après le tour d'amorçage (le montant du nouveau tour n'étant pas communiqué), tandis que Dealroom qualifie ces 73 millions de dollars de tour de série A. Les chiffres d'utilisateurs rapportés varient également d'un média à l'autre selon la métrique et la date de référence (1 million de MAU, 1,2 million de MAU et 2,68 millions d'utilisateurs hebdomadaires).
 
-Pickle est un agent d'intelligence artificielle personnel destiné au grand public, lancé en version bêta en Corée du Sud le 14 octobre 2026. Il agit pour le compte de l'utilisateur à travers des applications et des sites web afin de passer des appels téléphoniques, de réserver une table au restaurant ou un rendez-vous à l'hôpital, de traiter des demandes auprès du service client et de finaliser des achats en ligne. Fondée aux États-Unis en septembre 2024 par Park Chae-geun, directeur général…
+Pickle est un agent d'IA personnel grand public lancé en version bêta en Corée du Sud le 14 octobre 2026 qui opère à travers des applications et des sites web pour le compte d'un utilisateur afin de passer des appels téléphoniques, d'effectuer des réservations au restaurant ou à l'hôpital, de traiter les demandes auprès du service client et de finaliser des achats en ligne. Fondée aux États-Unis en septembre 2024 par le PDG Park Chae-geun, cette entreprise de six personnes a son siège social à San Francisco.
 
 **Aussi connu sous le nom de:** Pickle, 피클, Pickle AI
 
@@ -143,7 +143,7 @@ Il s'agit d'une spécification technique ouverte dirigée par Sierra et Meta (av
 
 ## Citer cette page
 
-Mimirwiki. "Pickle (agent d'IA)." Version 513bde65, 2026-12-23. https://mimirwiki.com/fr/wiki/pickle-ai
+Mimirwiki. "Pickle (agent d'IA)." Version ce4e2525, 2026-12-23. https://mimirwiki.com/fr/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/pickle-ai](https://mimirwiki.com/fr/wiki/pickle-ai)

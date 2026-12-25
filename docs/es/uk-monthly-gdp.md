@@ -4,7 +4,7 @@ subtitle: "Indicador de la Oficina Nacional de Estadística que mide la evoluci�
 canonical_url: https://mimirwiki.com/es/wiki/uk-monthly-gdp
 language: es
 page_class: concept
-revision_sha256: a1b82ffd6ffbfdeddb827f301206c0a466a08af6085766283c79c2beb0a0abc7
+revision_sha256: b34b025b6fbcea74e96b138e116f031bfe930c202616a195e0c89466c02d95f3
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > La Oficina Nacional de Estadística (ONS) publica el PIB mensual del Reino Unido a partir de datos de producción real de los sectores de servicios, producción industrial y construcción. En su boletín del 11 de diciembre de 2026, informó de que el PIB real de octubre se mantuvo estable respecto a septiembre (0,0 %) y creció un 0,6 % en los tres meses hasta octubre respecto a los tres meses anteriores. Un mes sin variación puede coincidir con un crecimiento positivo en el periodo móvil de tres meses porque las dos tasas comparan periodos distintos. Las revisiones posteriores y los resultados de noviembre y del cuarto trimestre de 2026 siguen sin confirmarse.
 
-El PIB mensual del Reino Unido es un indicador macroeconómico oficial que publica la Oficina Nacional de Estadística (Office for National Statistics, ONS). Estima las variaciones intermensuales y las tendencias en periodos móviles de tres meses de la producción real del Reino Unido en los sectores de servicios, producción industrial y construcción. El 11 de diciembre de 2026, la ONS estimó que el PIB real de octubre de 2026 registró una variación intermensual del 0,0 % y un crecimiento del 0,6…
+El PIB mensual del Reino Unido es un indicador macroeconómico oficial publicado por la Oficina de Estadísticas Nacionales (Office for National Statistics, ONS) que estima las variaciones intermensuales y las tendencias móviles de tres meses en la producción económica real del Reino Unido en los sectores de servicios, producción y construcción. El 11 de diciembre de 2026 (2026-12-11), la ONS estimó el PIB real de octubre de 2026 en un 0,0 % intermensual y en un +0,6 % durante los tres meses hasta octubre de 2026.
 
 **También conocido como:** PIB mensual británico, Estimación mensual del PIB de la ONS
 
@@ -115,7 +115,7 @@ No. Las estimaciones mensuales del PIB de la ONS están sujetas a revisiones. Al
 
 ## Citar esta página
 
-Mimirwiki. "PIB mensual del Reino Unido." Versión a1b82ffd, 2026-12-11. https://mimirwiki.com/es/wiki/uk-monthly-gdp
+Mimirwiki. "PIB mensual del Reino Unido." Versión b34b025b, 2026-12-11. https://mimirwiki.com/es/wiki/uk-monthly-gdp
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/uk-monthly-gdp](https://mimirwiki.com/es/wiki/uk-monthly-gdp)

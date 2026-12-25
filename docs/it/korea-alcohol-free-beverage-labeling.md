@@ -4,7 +4,7 @@ subtitle: "Norme del Ministero per la sicurezza alimentare e farmaceutica che di
 canonical_url: https://mimirwiki.com/it/wiki/korea-alcohol-free-beverage-labeling
 language: it
 page_class: entity
-revision_sha256: e9928c9f0f108d9ee5f0588d55f926c52b9f9a18d9d86a217be8f395f8ffc060
+revision_sha256: ebe4d09571edf875285202d85746c6cd664aea9b035f3df26ede83b7c5797620
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > In Corea del Sud, le norme MFDS riservano la dicitura «senza alcol» alle bevande con lo 0% di alcol e richiedono l’indicazione «per adulti». Le bevande «analcoliche» devono riportare sia l’indicazione «per adulti» sia la dicitura «contiene meno dell’1% di etanolo o alcol». Nei controlli dell’11 dicembre 2026, su 75 prodotti nazionali e importati e 216 inserzioni online, il MFDS ha rilevato alcol (<1%) in 4 prodotti etichettati come «senza alcol» e ha segnalato 114 annunci ingannevoli.
 
-In Corea del Sud, l’etichettatura delle bevande senza alcol e analcoliche è disciplinata dalle norme sull’etichettatura degli alimenti, applicate dal Ministero per la sicurezza alimentare e farmaceutica (Ministry of Food and Drug Safety, MFDS). Le norme distinguono le bevande a gradazione alcolica zero dai prodotti con un tenore alcolico inferiore all’1%. L’11 dicembre 2026 il MFDS ha comunicato di aver rilevato alcol in 4 prodotti etichettati come «senza alcol» e di aver segnalato 114 annunci…
+L'etichettatura delle bevande senza alcol e analcoliche in Corea del Sud è il quadro normativo per l'etichettatura alimentare gestito dal Ministero per la sicurezza alimentare e farmaceutica (Ministry of Food and Drug Safety, MFDS) ai sensi degli Standard di etichettatura degli alimenti (Food Labeling Standards) per distinguere le bevande a zero alcol dai prodotti contenenti meno dell'1% di alcol. L'11 dicembre 2026, l'MFDS ha riferito di aver rilevato la presenza di alcol in 4 prodotti etichettati come senza alcol e di aver segnalato 114 annunci online ingannevoli.
 
 **Noto anche come:** Etichettatura delle bevande analcoliche in Corea del Sud, Norme MFDS sull’etichettatura delle bevande senza alcol
 
@@ -132,7 +132,7 @@ In Corea del Sud, le bevande analcoliche (비알코올) possono contenere alcol 
 
 ## Cita questa pagina
 
-Mimirwiki. "Etichettatura delle bevande senza alcol e analcoliche in Corea del Sud." Versione e9928c9f, 2026-12-12. https://mimirwiki.com/it/wiki/korea-alcohol-free-beverage-labeling
+Mimirwiki. "Etichettatura delle bevande senza alcol e analcoliche in Corea del Sud." Versione ebe4d095, 2026-12-12. https://mimirwiki.com/it/wiki/korea-alcohol-free-beverage-labeling
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-alcohol-free-beverage-labeling](https://mimirwiki.com/it/wiki/korea-alcohol-free-beverage-labeling)

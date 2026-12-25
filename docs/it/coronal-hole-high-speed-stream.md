@@ -4,7 +4,7 @@ subtitle: "Flusso di vento solare rapido e tipicamente a bassa densità che sfug
 canonical_url: https://mimirwiki.com/it/wiki/coronal-hole-high-speed-stream
 language: it
 page_class: entity
-revision_sha256: 692fa86e249f858e118839cecf625c4a0f29a397442fce7142ae1dc1ad7954e4
+revision_sha256: f5c44f14ae552e0b295a4ed03d61de7db260cea6e18d85f4a46c4464465bf108
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > I buchi coronali appaiono scuri nelle immagini nell'ultravioletto estremo e nei raggi X molli poiché sono più freddi e meno densi del plasma solare circostante. A differenza della CIR compressa e ad alta densità che arriva per prima, il flusso principale del CH HSS comporta un aumento della velocità e della temperatura del vento solare accompagnato da un calo della densità delle particelle, e può innescare tempeste geomagnetiche ricorrenti di classe da G1 a G2. Tra il 22 e il 23 dicembre 2026 (UTC), lo SWPC della NOAA ha emesso una sorveglianza (Watch) G1 e una previsione per il 24 dicembre, seguite da un aumento dei valori osservati dell'indice Kp (4,67 alle 15:00 UTC del 23 dicembre) e da un avviso (Warning) G1 valido dalle 17:13 UTC.
 
-Un flusso ad alta velocità da buco coronale (Coronal Hole High-Speed Stream, CH HSS) è una corrente di plasma del vento solare relativamente rapida (tipicamente tra 500 e 800 km/s) e a bassa densità che sfugge nello spazio interplanetario attraverso linee di campo magnetico aperte e unipolari presenti nei buchi coronali solari. Quando un CH HSS raggiunge e supera il vento solare ambientale più lento che lo precede (circa 400 km/s), comprime il plasma formando un fronte avanzato ad alta densità…
+Un flusso ad alta velocità da buco coronale (CH HSS) è una corrente di plasma del vento solare relativamente veloce (tipicamente da 500 a 800 km/s) e a densità inferiore che sfugge nello spazio interplanetario attraverso linee di campo magnetico aperte e unipolari nei buchi coronali solari. Quando un CH HSS raggiunge il vento solare ambientale più lento che lo precede (circa 400 km/s), comprime il plasma in un confine frontale ad alta densità chiamato regione di interazione corotante (CIR), che insieme al successivo flusso veloce può perturbare la magnetosfera terrestre.
 
 **Noto anche come:** CH HSS, Flusso di vento solare ad alta velocità da buco coronale, HSS
 
@@ -141,7 +141,7 @@ Poiché il Sole ruota all'incirca ogni 27 giorni, i buchi coronali persistenti (
 
 ## Cita questa pagina
 
-Mimirwiki. "Flusso ad alta velocità da buco coronale (CH HSS)." Versione 692fa86e, 2026-12-23. https://mimirwiki.com/it/wiki/coronal-hole-high-speed-stream
+Mimirwiki. "Flusso ad alta velocità da buco coronale (CH HSS)." Versione f5c44f14, 2026-12-23. https://mimirwiki.com/it/wiki/coronal-hole-high-speed-stream
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/coronal-hole-high-speed-stream](https://mimirwiki.com/it/wiki/coronal-hole-high-speed-stream)

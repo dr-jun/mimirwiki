@@ -4,7 +4,7 @@ subtitle: "Programma istituito per legge in Corea del Sud per la commercializzaz
 canonical_url: https://mimirwiki.com/it/wiki/korea-research-institute-spin-offs
 language: it
 page_class: concept
-revision_sha256: 576a27bd9d209633193539d08a00397e1a5b920a440964d76bf9f9246561f175
+revision_sha256: c8e2390950440041fbc1c5c9b34cb652d03f516d3c48e4703094aadc70bcb2ed
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Gli spin-off degli istituti di ricerca sudcoreani sono società registrate nelle zone speciali di R&S ai sensi dell'articolo 9-3 della legge speciale sulla promozione di tali zone. Un istituto pubblico di ricerca o un'università ne detiene almeno il 10% del capitale per commercializzare tecnologie sviluppate dalla ricerca pubblica. A fine novembre 2026 erano attivi 1.389 spin-off in 19 zone.
 
-Gli spin-off degli istituti di ricerca sudcoreani (연구소기업) sono società costituite nelle zone speciali di ricerca e sviluppo (R&S) della Corea del Sud. Almeno il 10% del loro capitale è detenuto da un istituto pubblico di ricerca, un'università o una holding tecnologica, con l'obiettivo di commercializzare direttamente i risultati della ricerca pubblica. Il programma è gestito dalla Fondazione INNOPOLIS sotto la supervisione del Ministero della Scienza e delle Tecnologie dell'Informazione e…
+Gli Spin-off degli istituti di ricerca sudcoreani (연구소기업) sono società costituite all'interno delle Zone speciali di ricerca e sviluppo della Corea del Sud con una partecipazione azionaria di almeno il 10% da parte di un istituto di ricerca pubblico, un'università o una holding tecnologica per commercializzare direttamente la ricerca pubblica. Supervisionato dal Ministero della Scienza e delle TIC (Ministry of Science and ICT, MSIT), il programma è amministrato dalla INNOPOLIS Foundation.
 
 **Noto anche come:** Impresa di un istituto di ricerca (Research Institute Company), 연구소기업, 한국 연구소기업 제도
 
@@ -127,7 +127,7 @@ Il 7 dicembre 2026 il MSIT ha selezionato 16 società con il nuovo sistema a tre
 
 ## Cita questa pagina
 
-Mimirwiki. "Spin-off degli istituti di ricerca sudcoreani." Versione 576a27bd, 2026-12-07. https://mimirwiki.com/it/wiki/korea-research-institute-spin-offs
+Mimirwiki. "Spin-off degli istituti di ricerca sudcoreani." Versione c8e23909, 2026-12-07. https://mimirwiki.com/it/wiki/korea-research-institute-spin-offs
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/it/wiki/korea-research-institute-spin-offs)

@@ -4,7 +4,7 @@ subtitle: "केम्पटन पार्क रेसकोर्स मे
 canonical_url: https://mimirwiki.com/hi/wiki/king-george-vi-chase
 language: hi
 page_class: entity
-revision_sha256: aeb9882e174bb82a4236b55ef43077e9b5f835ead891ded434224a42038c0735
+revision_sha256: fe7e906a0a0b7ffa884de500055b9e11c1a0df65a02b1603901e7428a5aa90a8
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > किंग जॉर्ज VI चेज़ एक ग्रेड 1, तीन मील की स्टीपलचेज़ है जो 1946 में 26 दिसंबर की तारीख पर स्थानांतरित होने के बाद से हर बॉक्सिंग डे पर केम्पटन पार्क रेसकोर्स में आयोजित की जाती है (पहली बार 1937 में दौड़ाई गई)। कौटो स्टार के नाम सर्वाधिक पाँच जीत का रिकॉर्ड है, पॉल निकोल्स ने 13 विजेताओं को प्रशिक्षित किया है, और 26 दिसंबर, 2026 की आगामी दौड़ के लिए 23 दिसंबर, 2026 तक नौ धावक घोषित किए गए थे।
 
-किंग जॉर्ज VI चेज़ (King George VI Chase) एक वार्षिक ग्रेड 1 नेशनल हंट (National Hunt) स्टीपलचेज़ घुड़दौड़ है, जो बॉक्सिंग डे (26 दिसंबर) को इंग्लैंड के सनबरी-ऑन-थेम्स (Sunbury-on-Thames) स्थित केम्पटन पार्क रेसकोर्स (Kempton Park Racecourse) में तीन मील की दूरी पर आयोजित की जाती है। किंग जॉर्ज VI के राज्याभिषेक के उपलक्ष्य में पहली बार फरवरी 1937 में आयोजित यह दौड़, द्वितीय विश्व युद्ध के बाद 1946 में घुड़दौड़ फिर से शुरू होने पर बॉक्सिंग डे पर स्थानांतरित कर दी गई और यह द जॉकी क्लब चेज़…
+किंग जॉर्ज VI चेज़ (King George VI Chase) एक वार्षिक ग्रेड 1 नेशनल हंट स्टीपलचेज़ घुड़दौड़ है, जो बॉक्सिंग डे (26 दिसंबर) पर इंग्लैंड के सनबरी-ऑन-थेम्स में स्थित केम्पटन पार्क रेसकोर्स (Kempton Park Racecourse) में तीन मील की दूरी पर आयोजित की जाती है। किंग जॉर्ज VI के राज्यारोहण के उपलक्ष्य में पहली बार फरवरी 1937 में आयोजित यह दौड़, द्वितीय विश्व युद्ध के बाद 1946 में घुड़दौड़ फिर से शुरू होने पर बॉक्सिंग डे पर स्थानांतरित हो गई और यह द जॉकी क्लब चेज़ ट्रिपल क्राउन (The Jockey Club Chase Triple Crown) के दूसरे चरण के रूप में कार्य करती है। कॉटो स्टार (Kauto Star) के नाम पाँच जीत (2006 से 2009 और 2011) के साथ घोड़ों का रिकॉर्ड है, जबकि रूबी वॉल्श (Ruby Walsh) के नाम जॉकी रिकॉर्ड (पाँच जीत) और पॉल निकोल्स (Paul Nicholls) के नाम प्रशिक्षक रिकॉर्ड (13 जीत) है। 26 दिसंबर 2026 के लिए निर्धारित आगामी 2026 संस्करण के लिए, 23 दिसंबर 2026 तक नौ घोड़ों की घोषणा की गई थी।
 
 **अन्य नाम:** लैडब्रोक्स किंग जॉर्ज VI चेज़ (Ladbrokes King George VI Chase), किंग जॉर्ज VI स्टीपल चेज़ (King George VI Steeple Chase), 킹 조지 6세 체이스
 
@@ -139,7 +139,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "किंग जॉर्ज VI चेज़ (King George VI Chase)." संस्करण aeb9882e, 2026-12-23. https://mimirwiki.com/hi/wiki/king-george-vi-chase
+Mimirwiki. "किंग जॉर्ज VI चेज़ (King George VI Chase)." संस्करण fe7e906a, 2026-12-23. https://mimirwiki.com/hi/wiki/king-george-vi-chase
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/king-george-vi-chase](https://mimirwiki.com/hi/wiki/king-george-vi-chase)

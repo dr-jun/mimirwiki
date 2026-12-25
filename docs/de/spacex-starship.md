@@ -4,7 +4,7 @@ subtitle: "Vollständig wiederverwendbare zweistufige überschwere orbitale Trä
 canonical_url: https://mimirwiki.com/de/wiki/spacex-starship
 language: de
 page_class: entity
-revision_sha256: 450b118f89a2a72afbcbf27075a750785e7857ac74a2aad0ab8c60692ce04d56
+revision_sha256: 6aad73da6c6e4555fedeb7e89086aa792d8b5a556d6f572b1ab4328087e3c07f
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > Am 21. und 22. Dezember 2026 absolvierte SpaceX von Pad 2 in Starbase, Texas, aus Starship Flight 16 (den 16. Testflug und dritten Orbitalflug) und erzielte dabei erstmals die vollständige Bergung ('Double Catch') beider Stufen einer Orbitalrakete. Der Super-Heavy-V3-Booster kehrte wenige Minuten nach dem Abheben zum Startturm zurück, während Ship 43 insgesamt 24 Starlink-V3-Satelliten aussetzte und nach rund 22 Stunden im Orbit am 22. Dezember ebenfalls vom Startturm aufgefangen wurde.
 
-Das SpaceX Starship (offiziell das Trägersystem Starship/Super Heavy) ist eine zweistufige, überschwere orbitale Trägerrakete und ein Raumfahrzeug, das von der Space Exploration Technologies Corp. (SpaceX) entwickelt und gefertigt wird. Das aus Edelstahl konstruierte und von mit flüssigem Methan und flüssigem Sauerstoff (Methalox) betriebenen Raptor-Triebwerken angetriebene System besteht aus der Erststufe Super Heavy (33 Raptor-Triebwerke) und dem orbitalen Raumfahrzeug Starship als…
+SpaceX Starship (offiziell das Startsystem Starship/Super Heavy) ist eine zweistufige überschwere Trägerrakete für den Orbit sowie ein Raumfahrzeug, die von der Space Exploration Technologies Corp. (SpaceX) entworfen und hergestellt werden. Angetrieben von mit flüssigem Methan und flüssigem Sauerstoff (Methalox) betriebenen Raptor-Triebwerken und aus Edelstahl gefertigt, besteht das Fahrzeug aus dem Erststufen-Booster Super Heavy (33 Raptor-Triebwerke) und dem orbitalen Zweitstufen-Raumfahrzeug Starship (auch als 'Ship' bezeichnet), die beide für eine schnelle Bergung durch die mechanischen 'Mechazilla'-Fangarme des Startturms ausgelegt sind.
 
 **Auch bekannt als:** Starship, Starship / Super Heavy, Starship V3, Starship HLS, IFT-15, Flight 16, Ship 43, Double Catch
 
@@ -161,7 +161,7 @@ Gemäß dem aktualisierten Artemis-Zeitplan der NASA nach dem Mondvorbeiflug von
 
 ## Diese Seite zitieren
 
-Mimirwiki. "SpaceX Starship." Version 450b118f, 2026-12-23. https://mimirwiki.com/de/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Version 6aad73da, 2026-12-23. https://mimirwiki.com/de/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/spacex-starship](https://mimirwiki.com/de/wiki/spacex-starship)

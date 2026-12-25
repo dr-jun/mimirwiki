@@ -4,7 +4,7 @@ subtitle: "Banco de pruebas que evalúa la capacidad de los agentes de IA para i
 canonical_url: https://mimirwiki.com/es/wiki/mini-frontier-lab
 language: es
 page_class: entity
-revision_sha256: 16a17e53e2c5a57361c3cc8d982a84abfad288f1f0b5852162309ecbdd267c03
+revision_sha256: 65718c84c51ae25d80f7e1702cb1523dd60da8eced6f29ec8e596ef581692461
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Mini-Frontier-Lab (MFL) es un banco de pruebas publicado en diciembre de 2026 por Meta y colaboradores universitarios. Evalúa agentes de IA en 29 tareas abiertas de investigación sobre grandes modelos de lenguaje (LLM) con un nodo de 8 GPU y en evaluaciones encadenadas, como un ciclo completo de 5 tareas que parte de pesos aleatorios y produce un modelo conversacional. Entre los ocho modelos de frontera evaluados, la mayor tasa de éxito al primer intento (pass@1) para alcanzar el umbral de rendimiento experto denominado Frontier fue del 3,4 %.
 
-Mini-Frontier-Lab (MFL) es un banco de pruebas de código abierto publicado en diciembre de 2026 por investigadores de Meta FAIR, Meta TBD, la Universidad de Stanford, la Universidad de California en Berkeley, la Universidad de Princeton y la Universidad de Washington. Su objetivo es evaluar si los agentes de IA pueden automatizar la investigación y el entrenamiento de grandes modelos de lenguaje (LLM). Incluye 29 tareas de larga duración en un nodo con 8 GPU y evaluaciones que encadenan varias…
+Mini-Frontier-Lab (MFL) es un banco de pruebas de investigación de código abierto publicado en diciembre de 2026 por investigadores de Meta FAIR, Meta TBD, Stanford, UC Berkeley, Princeton y la Universidad de Washington para evaluar si los agentes de IA pueden automatizar la investigación y el entrenamiento de modelos extensos de lenguaje (LLM). Comprende 29 tareas de horizonte largo en un nodo de 8 GPU y evaluaciones multitarea encadenadas.
 
 **También conocido como:** MFL
 
@@ -119,7 +119,7 @@ Los puntos de control finales se evalúan con el índice mini-AA, que combina se
 
 ## Citar esta página
 
-Mimirwiki. "Mini-Frontier-Lab." Versión 16a17e53, 2026-12-07. https://mimirwiki.com/es/wiki/mini-frontier-lab
+Mimirwiki. "Mini-Frontier-Lab." Versión 65718c84, 2026-12-07. https://mimirwiki.com/es/wiki/mini-frontier-lab
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/mini-frontier-lab](https://mimirwiki.com/es/wiki/mini-frontier-lab)

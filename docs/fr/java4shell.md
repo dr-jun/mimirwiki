@@ -4,7 +4,7 @@ subtitle: "Débordement critique de tampon dans le tas lors du décodage Base64 
 canonical_url: https://mimirwiki.com/fr/wiki/java4shell
 language: fr
 page_class: concept
-revision_sha256: 6204872bac50f58e7ff9c7132a8e860970a6c226d26ef211f1d413ed1af89e14
+revision_sha256: 3b7abad691a006dcabde6e18e50c5c16b6353fd336a5d557f922a171c95fd9f4
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Signalée à Oracle par Quang Luong (Calif.io), qui a recouru à une analyse assistée par IA, et Albert Yang, cette faille résulte d’une erreur de calcul du masque d’écriture lors du décodage Base64 avec AVX-512 VBMI. Elle est classée critique selon CVSS v4.0 (9,2) et élevée selon CVSS v3.1 (8,1). Elle touche OpenJDK et Oracle Java SE 17 à partir de 17.0.6, ainsi que les branches 21, 25 et 27 et Oracle GraalVM 8u511b33-perf, sur Intel Ice Lake et AMD Zen 4 ou générations ultérieures. OpenJDK l’a corrigée dans les versions 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 et 27.0.1.0.3.
 
-Java4Shell, recensée sous l’identifiant CVE-2026-114938, est une vulnérabilité critique de débordement de tampon dans le tas. Elle touche l’intrinsèque de compilation à la volée (JIT) C2 de la machine virtuelle OpenJDK HotSpot pour java.util.Base64.Decoder sur les processeurs x86-64 prenant en charge AVX-512 VBMI. Rendue publique le 17 novembre 2026 dans un avis de sécurité hors cycle d’OpenJDK et une mise à jour de sécurité critique d’Oracle, cette faille permet à un attaquant distant non…
+Java4Shell (répertoriée sous l'identifiant CVE-2026-114938) est une vulnérabilité critique de dépassement de tampon basé sur le tas dans la fonction intrinsèque du compilateur C2 Just-In-Time (JIT) de la machine virtuelle OpenJDK HotSpot pour java.util.Base64.Decoder sur les processeurs x86-64 prenant en charge le jeu d'instructions AVX-512 VBMI. Divulguée le 17 novembre 2026 via un avis de vulnérabilité hors cycle d'OpenJDK (OpenJDK Vulnerability Advisory) et une mise à jour corrective de sécurité critique d'Oracle (Oracle Critical Security Patch Update), cette faille permet à des attaquants distants non authentifiés de corrompre des objets adjacents du tas Java - entraînant un déni de service (DoS), un contournement d'authentification ou une exécution de code à distance (RCE) avant authentification - en envoyant une charge utile Base64 spécialement conçue contenant un caractère de remplissage ('=') mal placé.
 
 **Aussi connu sous le nom de:** CVE-2026-114938, Java4Shell, Débordement du tas dans le décodeur Base64 AVX-512 d’OpenJDK, RHSB-2026-018
 
@@ -135,7 +135,7 @@ Les administrateurs peuvent désactiver l’intrinsèque vulnérable en ajoutant
 
 ## Citer cette page
 
-Mimirwiki. "Java4Shell (CVE-2026-114938)." Version 6204872b, 2026-11-24. https://mimirwiki.com/fr/wiki/java4shell
+Mimirwiki. "Java4Shell (CVE-2026-114938)." Version 3b7abad6, 2026-11-24. https://mimirwiki.com/fr/wiki/java4shell
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/java4shell](https://mimirwiki.com/fr/wiki/java4shell)

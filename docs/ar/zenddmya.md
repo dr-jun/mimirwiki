@@ -4,7 +4,7 @@ subtitle: "علاج خلايا CAR T الذاتي المنشأ ومرتبط با
 canonical_url: https://mimirwiki.com/ar/wiki/zenddmya
 language: ar
 page_class: entity
-revision_sha256: f763d018857ff84a1ad896877401363d50c73f082ef7f57887dba1f8932dc26a
+revision_sha256: 1c1d933280734d270c3f0ea4e503aca7a22842e59dd4e48dfdec372dd4617129
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > في ديسمبر 2026 منحت إدارة الغذاء والدواء الأمريكية (FDA) زيندمايا موافقة معجلة، وليست موافقة كاملة اعتيادية، استنادًا إلى معدل الاستجابة ومدة الاستجابة في التجربة الوحيدة الذراع من المرحلة الثانية iMMagine-1 (NCT05396885). تسرد سجلات إدارة الغذاء والدواء تاريخ الموافقة بوصفه 21 ديسمبر 2026، بينما تحمل بيانات الشركة وبيانات الجهات الإعلامية تاريخ 22 ديسمبر 2026. وقد يتوقف استمرار الموافقة على التحقق من الفائدة السريرية في تجربة تأكيدية. يتضمن الملصق تحذيرًا صندوقيًا يغطي خمسة مخاطر جسيمة.
 
-زيندمايا (الاسم العلمي: anitocabtagene autoleucel، ويُعرف أيضًا باسم anito-cel) هو علاج مناعي بالخلايا التائية الذاتية المنشأ والمعدّلة وراثيًا، يستهدف مستضد نضج الخلايا البائية (BCMA)، وتصنّعه شركة كايت فارما (Kite Pharma, Inc.)، وهي شركة تابعة لشركة جيلياد ساينسز (Gilead Sciences). يُستخدم في الولايات المتحدة بموجب الموافقة المعجلة من إدارة الغذاء والدواء الأمريكية (FDA) للبالغين المصابين بالورم النقوي المتعدد المنتكس أو المقاوم للعلاج (RRMM) بعد تلقي ثلاثة خطوط علاجية سابقة أو أكثر، تشمل…
+Zenddmya (الاسم الرسمي: anitocabtagene autoleucel، والمعروف أيضاً باسم anito-cel) هو علاج مناعي بالخلايا التائية الذاتية المعدلة وراثياً والموجه نحو مستضد نضج الخلايا البائية (BCMA)، وتقوم بتصنيعه شركة Kite Pharma, Inc. (إحدى شركات Gilead Sciences). يُستطب استخدامه في الولايات المتحدة بموجب الموافقة المعجلة من إدارة الغذاء والدواء الأمريكية (FDA) للبالغين المصابين بالورم النقوي المتعدد المنتكس أو المقاوم للعلاج (RRMM) بعد ثلاثة خطوط علاجية سابقة أو أكثر، بما في ذلك مثبط البروتيازوم (PI)، وعامل معدل للمناعة (IMiD)، وجسم مضاد وحيد النسيلة مضاد لـ CD38.
 
 **يُعرف أيضاً بـ:** أنيتوكابتاجين أوتولوسيل (anitocabtagene autoleucel), أنيتو-سِل (anito-cel), ZENDDMYA, STN 125864
 
@@ -154,7 +154,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Zenddmya (anitocabtagene autoleucel)." الإصدار f763d018, 2026-12-23. https://mimirwiki.com/ar/wiki/zenddmya
+Mimirwiki. "Zenddmya (anitocabtagene autoleucel)." الإصدار 1c1d9332, 2026-12-23. https://mimirwiki.com/ar/wiki/zenddmya
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/zenddmya](https://mimirwiki.com/ar/wiki/zenddmya)

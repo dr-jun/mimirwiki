@@ -1,10 +1,10 @@
 ---
-title: "टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता (UK Statutory Code of Practice on Fair and…"
+title: "टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता"
 subtitle: "टिप के निष्पक्ष आवंटन, लिखित नीतियों और परामर्श को नियंत्रित करने वाला ग्रेट ब्रिटेन का वैधानिक मार्गदर्शन"
 canonical_url: https://mimirwiki.com/hi/wiki/uk-tipping-code-of-practice
 language: hi
 page_class: entity
-revision_sha256: 7891d5dcca225313917099bb7b9b1541527183ade5cebd178592ee08d4238e1f
+revision_sha256: 9b9ac83abee6590b7a589ef4a03fcd583091eba449a1330c7d0e360a3860de46
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -29,11 +29,11 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/hi/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/hi/wiki/uk-tipping-code-of-practice)
 
-# टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता (UK Statutory Code of Practice on Fair and…
+# टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता
 
 > टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता इंग्लैंड, स्कॉटलैंड और वेल्स (उत्तरी आयरलैंड को छोड़कर) में नियोक्ताओं के लिए बिना किसी कटौती के टिप आवंटित करने हेतु वैधानिक मानक निर्धारित करती है। 22 दिसंबर 2026 को प्रकाशित संशोधित संहिता 1 जनवरी 2027 से प्रभावी होती है, जिसमें अनिवार्य श्रमिक परामर्श, अनाम फीडबैक सारांश और त्रिवर्षीय नीति समीक्षाएं जोड़ी गई हैं।
 
-टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips), रोजगार अधिकार अधिनियम 1996 (Employment Rights Act 1996) की धारा 27P और 27Q के तहत जारी किया गया वैधानिक मार्गदर्शन है (जिसे रोजगार (टिप का आवंटन) अधिनियम 2023 [Employment (Allocation of Tips) Act 2023] की धारा 9 द्वारा जोड़ा गया था), जिसका उद्देश्य अर्हक टिप, बख्शीश (ग्रेच्युटी) और सेवा शुल्क के प्रबंधन में नियोक्ताओं द्वारा निष्पक्षता और पारदर्शिता को…
+टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) नियोक्ताओं द्वारा अर्हक टिप, बख्शीश और सेवा शुल्क को संभालने के तरीके में निष्पक्षता और पारदर्शिता को बढ़ावा देने के लिए रोजगार अधिकार अधिनियम 1996 (Employment Rights Act 1996) की धारा 27P और 27Q (रोजगार (टिप का आवंटन) अधिनियम 2023, Employment (Allocation of Tips) Act 2023 की धारा 9 द्वारा सम्मिलित) के तहत जारी एक वैधानिक मार्गदर्शन है। यह इंग्लैंड, स्कॉटलैंड और वेल्स पर लागू होती है, और उत्तरी आयरलैंड में लागू नहीं होती है, जहां टिप संबंधी कानून हस्तांतरित है। मूल संहिता 29 जुलाई 2024 को प्रकाशित हुई थी और रोजगार अधिकार अधिनियम 2025 (Employment Rights Act 2025) के बाद 22 दिसंबर 2026 को प्रकाशित संशोधित संहिता से पहले 23 दिसंबर 2026 को वापस ले ली गई थी। शुक्रवार, 1 जनवरी 2027 से प्रभावी होने वाली संशोधित संहिता में अनिवार्य श्रमिक परामर्श, अनाम प्रतिक्रिया सारांश और लिखित टिप नीतियों की कम से कम हर तीन साल में एक बार समीक्षा करने की आवश्यकता शामिल की गई है।
 
 **अन्य नाम:** टिपिंग आचार संहिता (Tipping Code of Practice), Revised Code of Practice on Fair and Transparent Distribution of Tips, टिप आवंटन अधिनियम 2023 संहिता (Allocation of Tips Act 2023 Code)
 
@@ -136,7 +136,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता (UK Statutory Code of Practice on Fair and…." संस्करण 7891d5dc, 2026-12-23. https://mimirwiki.com/hi/wiki/uk-tipping-code-of-practice
+Mimirwiki. "टिप के निष्पक्ष और पारदर्शी वितरण पर यूके की वैधानिक आचार संहिता." संस्करण 9b9ac83a, 2026-12-23. https://mimirwiki.com/hi/wiki/uk-tipping-code-of-practice
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/hi/wiki/uk-tipping-code-of-practice)

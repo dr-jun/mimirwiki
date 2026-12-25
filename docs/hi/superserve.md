@@ -4,7 +4,7 @@ subtitle: "दीर्घकालिक AI एजेंटों के लि
 canonical_url: https://mimirwiki.com/hi/wiki/superserve
 language: hi
 page_class: entity
-revision_sha256: e2ce2d1ac4c6f2de64486b3383d6c91c054f29ee23befce735d3993be893323e
+revision_sha256: c931c63859e333f5e7e1701c0a32a2d3fdee1682694d7300db86cd732db62529
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Superserve की वेबसाइट और GitHub रिपॉजिटरी के अनुसार, यह प्लेटफ़ॉर्म Claude Code, Codex, Cursor, OpenCode, Hermes और OpenClaw जैसे एजेंट हार्नेस को पृथक वर्चुअल मशीनों के साथ लक्षित करता है, जिनकी प्रबंधित सेवा की बिलिंग $20/माह से शुरू होती है (सीमित निःशुल्क ट्रायल के साथ)। Apache-2.0 रिपॉजिटरी में होस्टेड Firecracker सर्वर रनटाइम के बजाय क्लाइंट SDKs, CLI, MCP सर्वर और कंसोल कोड शामिल हैं। प्रदर्शन बेंचमार्क और अनुपालन (compliance) संबंधी दावे परियोजना की सामग्री से लिए गए हैं और समीक्षित स्रोतों में स्वतंत्र रूप से ऑडिट नहीं किए गए हैं।
 
-Superserve दीर्घकालिक कृत्रिम बुद्धिमत्ता (AI) एजेंटों के लिए Firecracker microVMs पर निर्मित एक क्लाउड सैंडबॉक्स प्लेटफ़ॉर्म है, जो स्थायी डिस्क (persistent disks), संरक्षित VM स्थिति के साथ पॉज़ और रिज़्यूम (pause and resume), स्नैपशॉट फ़ोर्किंग (snapshot forking), ईग्रेस नियम (egress rules) और क्रेडेंशियल-स्वैपिंग सीक्रेट्स ब्रोकर (secrets broker) प्रदान करता है। इसकी सार्वजनिक GitHub रिपॉजिटरी (superserve-ai/superserve) Apache-2.0 के अंतर्गत लाइसेंस प्राप्त है और TypeScript एवं Python…
+Superserve लंबी अवधि तक चलने वाले कृत्रिम बुद्धिमत्ता (AI) एजेंटों के लिए Firecracker माइक्रोवीएम पर निर्मित एक क्लाउड सैंडबॉक्स प्लेटफ़ॉर्म है, जो स्थायी डिस्क, संरक्षित VM स्थिति के साथ रोकने और फिर से शुरू करने की सुविधा, स्नैपशॉट फ़ोर्किंग, आउटबाउंड (ईग्रेस) नियम और क्रेडेंशियल-स्वैपिंग सीक्रेट्स ब्रोकर प्रदान करता है। इसका सार्वजनिक GitHub रिपॉजिटरी (superserve-ai/superserve) Apache-2.0 के अंतर्गत लाइसेंस प्राप्त है और TypeScript तथा Python SDK, कमांड-लाइन इंटरफ़ेस (CLI), मॉडल कॉन्टेक्स्ट प्रोटोकॉल (MCP) सर्वर, वेब कंसोल और दस्तावेज़ीकरण वितरित करता है।
 
 **अन्य नाम:** superserve-ai/superserve, @superserve/sdk, @superserve/cli, @superserve/mcp
 
@@ -129,7 +129,7 @@ Superserve का होमपेज 23 अक्टूबर 2026 के Comput
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Superserve." संस्करण e2ce2d1a, 2026-12-23. https://mimirwiki.com/hi/wiki/superserve
+Mimirwiki. "Superserve." संस्करण c931c638, 2026-12-23. https://mimirwiki.com/hi/wiki/superserve
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/superserve](https://mimirwiki.com/hi/wiki/superserve)

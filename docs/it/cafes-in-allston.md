@@ -4,7 +4,7 @@ subtitle: "Elenco alfabetico di caffetterie, panetterie-caffetterie e locali per
 canonical_url: https://mimirwiki.com/it/wiki/cafes-in-allston
 language: it
 page_class: anchor
-revision_sha256: f232ff8d77c3e6ed2bf10e5b1ec1a67556ea95e8d36f2c9d0e38164c2fba40ee
+revision_sha256: 5d0afdfb18e30a18d2e15acf9fb8a297abe06214defbbfbc62e8adc3c2597f98
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 17
@@ -33,7 +33,7 @@ translations:
 
 > Le caffetterie di Allston (ZIP 02134) documentate in questo elenco includono 14 locali indipendenti e regionali (@UNION, Blank Street Coffee, Cafe Brazil Bakery, Cafe Weekend, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement Coffeehouse, Phin Coffee House, Revival Cafe + Kitchen, Sofra Bakery, Swissbäkers, Turkish Lazuri Cafe & Bakery e Yoma Myanmar Tea Cafe), oltre a catene e sale da tè. Cafe Weekend condivide il proprio gruppo di gestione con Sanbada e Jinjee.
 
-Le caffetterie ad Allston (codice postale ZIP 02134 di Boston) comprendono caffetterie indipendenti, panetterie-caffetterie, locali per il brunch, caffetterie specializzate turche e vietnamite, sale da tè e catene nazionali di caffè concentrate lungo Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street e Western Avenue. Questo elenco neutrale riporta in ordine alfabetico 14 caffetterie indipendenti e regionali documentate dai registri del City of Boston…
+Le Caffetterie ad Allston (codice postale di Boston 02134) comprendono caffetterie indipendenti, caffetterie-panetterie, locali per il brunch, caffetterie specializzate turche e vietnamite, sale da tè e catene nazionali di caffè raggruppate lungo Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street e Western Avenue. Questo elenco neutrale riporta in ordine alfabetico 14 caffetterie indipendenti e regionali documentate dai registri del City of Boston Licensing Board (codice postale 02134, verificato il 2026-12-23) accanto a elenchi di catene, sale da tè e panetterie, senza classifiche, valutazioni o raccomandazioni.
 
 **Noto anche come:** Allston cafes, Coffee shops in Allston, 올스턴의 카페
 
@@ -154,7 +154,7 @@ Cafe Weekend (120 Harvard Ave) condivide il proprio gruppo proprietario con i ri
 
 ## Cita questa pagina
 
-Mimirwiki. "Caffetterie ad Allston." Versione f232ff8d, 2026-12-23. https://mimirwiki.com/it/wiki/cafes-in-allston
+Mimirwiki. "Caffetterie ad Allston." Versione 5d0afdfb, 2026-12-23. https://mimirwiki.com/it/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/cafes-in-allston](https://mimirwiki.com/it/wiki/cafes-in-allston)

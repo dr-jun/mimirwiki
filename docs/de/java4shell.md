@@ -4,7 +4,7 @@ subtitle: "Kritischer Heap-Pufferüberlauf in der Base64-Decoder-Intrinsik des O
 canonical_url: https://mimirwiki.com/de/wiki/java4shell
 language: de
 page_class: concept
-revision_sha256: 6a57be1d2a64aa4fa06cf2008711465a0eaec7dd0b1ba37d89584dc462cac6d7
+revision_sha256: c2366f90967ff0958446c315f89808cd0ca1228164309248a6d2d7d5b557032d
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Quang Luong von Calif.io und Albert Yang meldeten die Schwachstelle an Oracle. Luong analysierte sie mit einem KI-gestützten Verfahren, das er „Centaur Hacking“ nennt. Ein Fehler bei der Berechnung der Schreibmaske kann dazu führen, dass der AVX-512-Base64-Decoder über das Ende des Zielpuffers hinausschreibt. Die Schwachstelle ist nach CVSS v4.0 mit 9,2 (kritisch) und nach CVSS v3.1 mit 8,1 (hoch) bewertet. Betroffen sind OpenJDK und Oracle Java SE 17 ab 17.0.6 sowie die Versionsreihen 21, 25 und 27 und Oracle GraalVM 8u511b33-perf auf Prozessoren ab Intel Ice Lake oder AMD Zen 4. OpenJDK 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 und 27.0.1.0.3 beheben den Fehler.
 
-Java4Shell (CVE-2026-114938) bezeichnet einen kritischen Heap-Pufferüberlauf in der Intrinsik des C2-Just-in-Time-Compilers (JIT) der OpenJDK HotSpot Virtual Machine für java.util.Base64.Decoder. Betroffen sind x86-64-Prozessoren, die AVX-512 VBMI unterstützen. Die Schwachstelle wurde am 17. November 2026 in einer außerplanmäßigen OpenJDK-Sicherheitsmeldung und einem Critical Security Patch Update von Oracle offengelegt. Nicht authentifizierte Angreifer können aus der Ferne benachbarte Objekte…
+Java4Shell (erfasst als CVE-2026-114938) ist eine kritische Heap-basierte Pufferüberlauf-Schwachstelle im C2-Just-In-Time-(JIT-)Compiler-Intrinsic der OpenJDK HotSpot Virtual Machine für java.util.Base64.Decoder auf x86-64-Prozessoren, die den Befehlssatz AVX-512 VBMI unterstützen. Die am 17. November 2026 über ein außerplanmäßiges OpenJDK Vulnerability Advisory und ein Oracle Critical Security Patch Update offengelegte Schwachstelle ermöglicht es nicht authentifizierten Remote-Angreifern, benachbarte Java-Heap-Objekte zu beschädigen - was zu Denial of Service (DoS), Umgehung der Authentifizierung oder Remote Code Execution (RCE) vor der Authentifizierung führt -, indem eine speziell präparierte Base64-Payload mit einem falsch platzierten Füllzeichen ('=') gesendet wird.
 
 **Auch bekannt als:** CVE-2026-114938, Java4Shell, Heap-Pufferüberlauf im AVX-512-Base64-Decoder von OpenJDK, RHSB-2026-018
 
@@ -135,7 +135,7 @@ Administratoren können den anfälligen Ausführungspfad deaktivieren, indem sie
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Java4Shell (CVE-2026-114938)." Version 6a57be1d, 2026-11-24. https://mimirwiki.com/de/wiki/java4shell
+Mimirwiki. "Java4Shell (CVE-2026-114938)." Version c2366f90, 2026-11-24. https://mimirwiki.com/de/wiki/java4shell
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/java4shell](https://mimirwiki.com/de/wiki/java4shell)

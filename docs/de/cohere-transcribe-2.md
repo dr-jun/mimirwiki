@@ -4,7 +4,7 @@ subtitle: "Modellfamilie von Cohere zur automatischen Spracherkennung mit offene
 canonical_url: https://mimirwiki.com/de/wiki/cohere-transcribe-2
 language: de
 page_class: entity
-revision_sha256: 47a586410d5ba84fc38682bd82c43c1dcb3c31a7a42d39adfc0f2b46f7f15b84
+revision_sha256: ab2b2977462ed8bf216dcaa54e6a70dd9bcac42f3a85b12fb3f08c769f0f45cc
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Cohere veröffentlichte Transcribe 2 am 7. Dezember 2026 unter Apache 2.0 in zwei Größen: mit 2 Milliarden Parametern (cohere-transcribe-2.0) und als Nano-Modell mit 450 Millionen Parametern (cohere-transcribe-2.0-nano). Beide Modelle transkribieren 14 Sprachen einschließlich Koreanisch, erzeugen im selben Encoder-Durchlauf Zeitstempel auf Wortebene mit 10 ms Auflösung und bieten einen wortgetreuen sowie einen bereinigten Transkriptionsmodus. Cohere gibt für Englisch eine Wortfehlerrate (WER) von 4,39 % für das Basismodell und 5,22 % für Nano an.
 
-Cohere Transcribe 2 ist eine Modellfamilie zur automatischen Spracherkennung (ASR) mit offenen Modellgewichten, die Cohere am 7. Dezember 2026 unter der Apache-2.0-Lizenz veröffentlichte. Sie umfasst ein Basismodell mit 2 Milliarden Parametern (cohere-transcribe-2.0) und ein kompaktes Modell mit 450 Millionen Parametern (cohere-transcribe-2.0-nano). Beide unterstützen 14 Sprachen, darunter Koreanisch, sowie automatische Spracherkennung zur Bestimmung der gesprochenen Sprache und Zeitstempel…
+Cohere Transcribe 2 ist eine von Cohere am 7. Dezember 2026 unter Apache 2.0 veröffentlichte Modellfamilie mit offenen Gewichten (Open-Weight) zur automatischen Spracherkennung (ASR). Sie umfasst ein Basismodell mit 2B Parametern (cohere-transcribe-2.0) und ein kompaktes Modell mit 450M Parametern (cohere-transcribe-2.0-nano) und unterstützt 14 Sprachen einschließlich Koreanisch, automatische Spracherkennung sowie Zeitstempel auf Wortebene.
 
 **Auch bekannt als:** cohere-transcribe-2.0, Cohere Transcribe 2 Nano, cohere-transcribe-2.0-nano
 
@@ -120,7 +120,7 @@ Ja. Die Modellgewichte von cohere-transcribe-2.0 und cohere-transcribe-2.0-nano 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Cohere Transcribe 2." Version 47a58641, 2026-12-08. https://mimirwiki.com/de/wiki/cohere-transcribe-2
+Mimirwiki. "Cohere Transcribe 2." Version ab2b2977, 2026-12-08. https://mimirwiki.com/de/wiki/cohere-transcribe-2
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/cohere-transcribe-2](https://mimirwiki.com/de/wiki/cohere-transcribe-2)

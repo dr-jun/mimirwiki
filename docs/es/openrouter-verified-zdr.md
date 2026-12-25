@@ -4,7 +4,7 @@ subtitle: "Nivel de mayor garantía de retención cero de datos, sondeo con cana
 canonical_url: https://mimirwiki.com/es/wiki/openrouter-verified-zdr
 language: es
 page_class: entity
-revision_sha256: fd5984dcc1765c9a31fdc7ad4ed3d7779ba54f90a198a69bc60a853f181562d4
+revision_sha256: 07d41fed373e3d8ef7f6719e0b4ebf122f6749d22246f5a99dd3e68a1bb11f50
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Tras los incidentes de tratamiento de datos de proveedores de noviembre de 2026, OpenRouter introdujo un modelo de política de datos de proveedores con cuatro niveles (vigente desde el 24 de diciembre de 2026, según sus publicaciones corporativas). Lanzó Verified ZDR en 127 modelos desde el primer día (gratuito en todos los planes y de adhesión voluntaria), activó sondas canario en 1.436 endpoints, publicó metadatos de seguridad de los proveedores y lanzó endpoints de enclave :tee en 16 modelos. Todos los estándares de verificación y las cifras son informados por la propia OpenRouter.
 
-OpenRouter Verified ZDR es un nivel de enrutamiento de adhesión voluntaria anunciado por el enrutador de modelos de IA OpenRouter el 21 de diciembre de 2026. Restringe las solicitudes de API a proveedores de inferencia con retención cero de datos (ZDR, zero data retention) que cumplen requisitos más allá de las meras promesas contractuales: una auditoría independiente trimestral frente a la definición de ZDR de OpenRouter, o la evaluación de seguridad de proveedores de Stripe, junto con sondas…
+OpenRouter Verified ZDR es un nivel de enrutamiento opcional anunciado por el enrutador de modelos de IA OpenRouter el 21 de diciembre de 2026 que restringe las solicitudes de API a proveedores de inferencia con retención cero de datos (ZDR) que cumplen requisitos que van más allá de las meras promesas contractuales: ya sea una auditoría independiente trimestral según la definición de ZDR de OpenRouter o la evaluación de seguridad de proveedores de Stripe, combinada con sondas canario automatizadas y generación de huellas digitales.
 
 **También conocido como:** Verified ZDR, OpenRouter ZDR, OpenRouter :tee
 
@@ -144,7 +144,7 @@ Las fuentes revisadas a 23 de diciembre de 2026 se basan en los anuncios y la do
 
 ## Citar esta página
 
-Mimirwiki. "OpenRouter Verified ZDR." Versión fd5984dc, 2026-12-23. https://mimirwiki.com/es/wiki/openrouter-verified-zdr
+Mimirwiki. "OpenRouter Verified ZDR." Versión 07d41fed, 2026-12-23. https://mimirwiki.com/es/wiki/openrouter-verified-zdr
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/openrouter-verified-zdr](https://mimirwiki.com/es/wiki/openrouter-verified-zdr)

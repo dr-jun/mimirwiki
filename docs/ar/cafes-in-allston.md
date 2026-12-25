@@ -4,7 +4,7 @@ subtitle: "دليل أبجدي للمقاهي ومقاهي المخابز ومق
 canonical_url: https://mimirwiki.com/ar/wiki/cafes-in-allston
 language: ar
 page_class: anchor
-revision_sha256: 26072db1020579a5f56a9218c9d462b6ebcdd58821c9f28b436264e5c5f7d987
+revision_sha256: 2a18673322a37a4e6e6380f9d80a9f67058ea71e43d5b9412a3ff9517131dc00
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 17
@@ -33,7 +33,7 @@ translations:
 
 > تشمل مقاهي أولستون (الرمز البريدي 02134) الموثقة في هذا الدليل 14 موقعاً مستقلاً وإقليمياً (@UNION، وBlank Street Coffee، وCafe Brazil Bakery، وCafe Weekend، وClay Pot Cafe، وCoffee Turco، وPark Bagelry، وPavement Coffeehouse، وPhin Coffee House، وRevival Cafe + Kitchen، وSofra Bakery، وSwissbäkers، وTurkish Lazuri Cafe & Bakery، وYoma Myanmar Tea Cafe)، بالإضافة إلى السلاسل ومحلات الشاي. ويشترك مقهى Cafe Weekend في فريق التشغيل الخاص به مع مطعمي Sanbada وJinjee.
 
-تشمل المقاهي في أولستون (Allston، الرمز البريدي لبوسطن 02134) مقاهي مستقلة، ومقاهي مخابز، ومقاهي وجبات البرانش (الفطور المتأخر)، ومقاهي متخصصة في القهوة التركية والفيتنامية، ومقاهي الشاي، وسلاسل القهوة الوطنية المتجمعة على طول شارع هارفارد (Harvard Avenue)، وشارع برايتون (Brighton Avenue)، وشارع كومنولث (Commonwealth Avenue)، وشارع كامبريدج (Cambridge Street)، وشارع نورث بيكون (North Beacon Street)، وشارع ويسترن (Western Avenue). يعرض هذا الدليل المحايد 14 مقهى مستقلاً وإقليمياً موثقاً من…
+تشمل المقاهي في أولستون (Cafes in Allston) (الرمز البريدي لبوسطن 02134) مقاهي مستقلة، ومقاهي ومخابز، ومقاهي لوجبات البرانش، ومقاهي قهوة تركية وفيتنامية متخصصة، ومقاهي شاي، وسلاسل قهوة وطنية تتجمع على طول Harvard Avenue وBrighton Avenue وCommonwealth Avenue وCambridge Street وNorth Beacon Street وWestern Avenue. يدرج هذا الدليل المحايد ترتيباً أبجدياً 14 مقهى مستقلاً وإقليمياً موثقاً من سجلات مجلس التراخيص في مدينة بوسطن (City of Boston Licensing Board، الرمز البريدي 02134، تم التحقق في 2026-12-23) جنباً إلى جنب مع قوائم السلاسل ومقاهي الشاي والمخابز، دون أي تصنيفات أو تقييمات أو توصيات.
 
 **يُعرف أيضاً بـ:** مقاهي أولستون, محلات القهوة في أولستون, Allston cafes
 
@@ -154,7 +154,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "المقاهي في أولستون (Cafes in Allston)." الإصدار 26072db1, 2026-12-23. https://mimirwiki.com/ar/wiki/cafes-in-allston
+Mimirwiki. "المقاهي في أولستون (Cafes in Allston)." الإصدار 2a186733, 2026-12-23. https://mimirwiki.com/ar/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/cafes-in-allston](https://mimirwiki.com/ar/wiki/cafes-in-allston)

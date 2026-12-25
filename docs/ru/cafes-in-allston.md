@@ -4,7 +4,7 @@ subtitle: "Алфавитный справочник кофеен, кафе-пе
 canonical_url: https://mimirwiki.com/ru/wiki/cafes-in-allston
 language: ru
 page_class: anchor
-revision_sha256: 8d0979f926a65b515b349f5c7461efb46b781bf648cfe91edd2568637e12fa61
+revision_sha256: 53cd5826f4e234e0b86345b33e37a04b928a1b6f21f26fab8e8a00fdb451bd61
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 17
@@ -33,7 +33,7 @@ translations:
 
 > Задокументированные в этом справочнике кафе Олстона (индекс 02134) включают 14 независимых и региональных заведений (@UNION, Blank Street Coffee, Cafe Brazil Bakery, Cafe Weekend, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement Coffeehouse, Phin Coffee House, Revival Cafe + Kitchen, Sofra Bakery, Swissbäkers, Turkish Lazuri Cafe & Bakery и Yoma Myanmar Tea Cafe), а также сетевые кофейни и чайные. У Cafe Weekend общая управляющая команда с ресторанами Sanbada и Jinjee.
 
-Кафе в Олстоне (Allston, почтовый индекс Бостона 02134) включают независимые кофейни, кафе-пекарни, бранч-кафе, специализированные кофейни турецкого и вьетнамского кофе, чайные кафе и национальные сети кофеен, сосредоточенные вдоль Гарвард-авеню (Harvard Avenue), Брайтон-авеню (Brighton Avenue), Коммонуэлт-авеню (Commonwealth Avenue), Кембридж-стрит (Cambridge Street), Норт-Бикон-стрит (North Beacon Street) и Уэстерн-авеню (Western Avenue). В этом нейтральном справочнике в алфавитном порядке…
+Кафе в Олстоне (Cafes in Allston, почтовый индекс Бостона 02134) включают независимые кофейни, кафе-пекарни, бранч-кафе, турецкие и вьетнамские специализированные кофейни, чайные кафе и национальные сети кофеен, сосредоточенные вдоль Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street и Western Avenue. Этот нейтральный справочник в алфавитном порядке перечисляет 14 независимых и региональных кафе, задокументированных по записям Лицензионного совета города Бостона (City of Boston Licensing Board, индекс 02134, проверено 2026-12-23), наряду со списками сетевых заведений, чайных и пекарен, без рейтингов, оценок или рекомендаций.
 
 **Также известно как:** Кафе Олстона, Кофейни в Олстоне, Cafes in Allston
 
@@ -154,7 +154,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Кафе в Олстоне (Cafes in Allston)." Версия 8d0979f9, 2026-12-23. https://mimirwiki.com/ru/wiki/cafes-in-allston
+Mimirwiki. "Кафе в Олстоне (Cafes in Allston)." Версия 53cd5826, 2026-12-23. https://mimirwiki.com/ru/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/cafes-in-allston](https://mimirwiki.com/ru/wiki/cafes-in-allston)

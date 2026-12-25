@@ -4,7 +4,7 @@ subtitle: "Veículo de lançamento orbital superpesado e espaçonave de dois est
 canonical_url: https://mimirwiki.com/pt/wiki/spacex-starship
 language: pt
 page_class: entity
-revision_sha256: 255dbb9580d98b5a4629e6498938c2d7fc7ec9d61927715f132f1cfbeaaf9338
+revision_sha256: 9e3c93592a806a4320a6675af56d43cfe7ebd73c693b4c9145d98cb4a6cf347f
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > Nos dias 21 e 22 de dezembro de 2026, a SpaceX concluiu o Voo 16 do Starship (Flight 16, seu 16º voo de teste e terceiro voo orbital) a partir da Plataforma 2 (Pad 2) na Starbase, Texas, alcançando a primeira recuperação completa ('captura dupla' / 'double catch') de ambos os estágios de um foguete orbital. O propulsor Super Heavy V3 retornou à torre de lançamento minutos após a decolagem, e a Ship 43 implantou 24 satélites Starlink V3 antes de retornar após cerca de 22 horas em órbita para uma captura na torre em 22 de dezembro.
 
-O SpaceX Starship (formalmente o sistema de lançamento Starship/Super Heavy) é um veículo de lançamento superpesado de dois estágios para órbita e espaçonave projetado e fabricado pela Space Exploration Technologies Corp. (SpaceX). Movido por motores Raptor a metano líquido e oxigênio líquido (methalox) e construído em aço inoxidável, o veículo consiste no propulsor de primeiro estágio Super Heavy (33 motores Raptor) e na espaçonave orbital de segundo estágio Starship (também chamada de…
+SpaceX Starship (formalmente o sistema de lançamento Starship/Super Heavy) é um veículo de lançamento superpesado de dois estágios para a órbita e uma espaçonave projetados e fabricados pela Space Exploration Technologies Corp. (SpaceX). Impulsionado por motores Raptor a metano líquido e oxigênio líquido (metalox) e construído em aço inoxidável, o veículo consiste no propulsor de primeiro estágio Super Heavy (33 motores Raptor) e na espaçonave orbital de segundo estágio Starship (também chamada de 'Ship'), ambos projetados para recuperação rápida pelos braços mecânicos de captura 'Mechazilla' da torre de lançamento.
 
 **Também conhecido como:** Starship, Starship / Super Heavy, Starship V3, Starship HLS, IFT-15, Voo 16 (Flight 16), Ship 43, Captura Dupla (Double Catch)
 
@@ -161,7 +161,7 @@ Segundo o cronograma atualizado do programa Artemis da NASA após o sobrevoo lun
 
 ## Citar esta página
 
-Mimirwiki. "SpaceX Starship." Versão 255dbb95, 2026-12-23. https://mimirwiki.com/pt/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Versão 9e3c9359, 2026-12-23. https://mimirwiki.com/pt/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/spacex-starship](https://mimirwiki.com/pt/wiki/spacex-starship)

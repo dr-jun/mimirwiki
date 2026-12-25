@@ -4,7 +4,7 @@ subtitle: "BCMA-निर्देशित स्वोपचारी (autolog
 canonical_url: https://mimirwiki.com/hi/wiki/zenddmya
 language: hi
 page_class: entity
-revision_sha256: a3f90007a9e06ef06ac2e884b7e6012448e4ff07e13918c3f2fdddfca955c356
+revision_sha256: 746c3b8a35ed961a2042088777ae41515fc601e2d78ea121960ecc4d755ca072
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > दिसंबर 2026 में अमेरिकी FDA ने एकल-समूह वाले चरण 2 परीक्षण iMMagine-1 (NCT05396885) में प्राप्त प्रतिक्रिया दर और प्रतिक्रिया की अवधि के आधार पर ज़ेंडम्या को त्वरित अनुमोदन (नियमित पूर्ण अनुमोदन नहीं) प्रदान किया। FDA के रिकॉर्ड में अनुमोदन तिथि 21 दिसंबर 2026 है, जबकि कंपनी और व्यापार घोषणाओं में तिथि 22 दिसंबर 2026 है। निरंतर अनुमोदन पुष्टिकारी परीक्षण में नैदानिक लाभ की पुष्टि पर निर्भर हो सकता है। लेबल पर पाँच गंभीर जोखिमों के लिए बॉक्स्ड चेतावनी है।
 
-ज़ेंडम्या (आधिकारिक नाम: anitocabtagene autoleucel, जिसे anito-cel भी कहा जाता है) एक B-कोशिका परिपक्वता प्रतिजन (B-cell maturation antigen, BCMA) को लक्षित करने वाली, आनुवंशिक रूप से संशोधित स्वोपचारी T-कोशिका इम्यूनोथेरेपी है, जिसका निर्माण Kite Pharma, Inc. (Gilead Sciences की कंपनी) द्वारा किया जाता है। संयुक्त राज्य अमेरिका में इसे FDA त्वरित अनुमोदन के अंतर्गत उन वयस्कों के लिए संकेतित किया गया है जिनका मल्टिपल मायलोमा (RRMM) पुनरावर्ती या उपचार-प्रतिरोधी हो चुका है और जिन्हें तीन या…
+ज़ेंडम्या (उचित नाम: anitocabtagene autoleucel, जिसे anito-cel के रूप में भी जाना जाता है) एक बी-सेल मैचुरेशन एंटीजन (BCMA)-निर्देशित, आनुवंशिक रूप से संशोधित ऑटोलोगस टी-सेल इम्यूनोथेरेपी है, जिसका निर्माण Kite Pharma, Inc. (Gilead Sciences की एक कंपनी) द्वारा किया गया है। यह संयुक्त राज्य अमेरिका में FDA की त्वरित स्वीकृति के तहत उन वयस्कों के लिए निर्दिष्ट है जिन्हें रिलैप्स्ड या रिफ्रैक्टरी मल्टीपल मायलोमा (RRMM) है और जो पहले तीन या अधिक प्रकार के उपचार प्राप्त कर चुके हैं, जिनमें एक प्रोटियासोम इनहिबिटर (PI), एक इम्यूनोमॉड्यूलेटरी एजेंट (IMiD) और एक एंटी-CD38 मोनोक्लोनल एंटीबॉडी शामिल हैं।
 
 **अन्य नाम:** anitocabtagene autoleucel, anito-cel, ZENDDMYA, STN 125864
 
@@ -154,7 +154,7 @@ FDA त्वरित अनुमोदन केवल उन वयस्क
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ज़ेंडम्या (anitocabtagene autoleucel)." संस्करण a3f90007, 2026-12-23. https://mimirwiki.com/hi/wiki/zenddmya
+Mimirwiki. "ज़ेंडम्या (anitocabtagene autoleucel)." संस्करण 746c3b8a, 2026-12-23. https://mimirwiki.com/hi/wiki/zenddmya
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/zenddmya](https://mimirwiki.com/hi/wiki/zenddmya)

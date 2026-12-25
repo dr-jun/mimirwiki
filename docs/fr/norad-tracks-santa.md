@@ -4,7 +4,7 @@ subtitle: "Programme annuel de relations publiques de la veille de Noël géré 
 canonical_url: https://mimirwiki.com/fr/wiki/norad-tracks-santa
 language: fr
 page_class: entity
-revision_sha256: 6e84a8a4e6ca70366b154d239f9283558e83d106b5a6e9d2c7cec23177dce4e1
+revision_sha256: 032068c979b5bf2a9b479950d0935e2bea8dc9d14ae698296eae5b86c18429d0
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Accessible chaque année dès le 1er décembre sur noradsanta.org (en neuf langues), Sur la piste du père Noël assure un suivi en direct le 24 décembre via des applications mobiles, les réseaux sociaux et une ligne téléphonique animée par des bénévoles au 1-877-HI-NORAD (1-877-446-6723). En 2026, des opérateurs répondent en direct de 4 h 00 à minuit HNR (MST), avec une traduction virtuelle dans plus de 200 langues, suivis par des mises à jour vocales automatisées jusqu'à 3 h 00 HNR le 25 décembre.
 
-Sur la piste du père Noël (en anglais : NORAD Tracks Santa) est un programme annuel de relations publiques de la veille de Noël géré par le Commandement de la défense aérospatiale de l'Amérique du Nord (NORAD, North American Aerospace Defense Command), une organisation militaire binationale des États-Unis et du Canada, qui présente un suivi fictif en temps réel du voyage du père Noël autour du monde en utilisant une véritable terminologie de défense aérienne. Né en 1955 sous l'égide du CONAD…
+Sur la piste du père Noël (NORAD Tracks Santa) est un programme annuel de sensibilisation du public organisé la veille de Noël par le Commandement de la défense aérospatiale de l'Amérique du Nord (NORAD), une organisation militaire binationale des États-Unis et du Canada, qui présente un suivi fictif en temps réel du vol du père Noël autour du monde en utilisant une véritable terminologie de défense aérienne. Créé en 1955 sous le prédécesseur du NORAD, le CONAD, 2026 marque sa 71e année selon les déclarations du NORAD.
 
 **Aussi connu sous le nom de:** NORAD Tracks Santa, NORAD Santa Tracker, Suivi du père Noël 2026, Mission Behind the Magic
 
@@ -142,7 +142,7 @@ Le DVIDS indique qu'en plus des appels au 1-877-HI-NORAD, une option d'appel via
 
 ## Citer cette page
 
-Mimirwiki. "Sur la piste du père Noël (NORAD Tracks Santa)." Version 6e84a8a4, 2026-12-24. https://mimirwiki.com/fr/wiki/norad-tracks-santa
+Mimirwiki. "Sur la piste du père Noël (NORAD Tracks Santa)." Version 032068c9, 2026-12-24. https://mimirwiki.com/fr/wiki/norad-tracks-santa
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/norad-tracks-santa](https://mimirwiki.com/fr/wiki/norad-tracks-santa)

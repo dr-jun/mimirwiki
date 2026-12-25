@@ -1,10 +1,10 @@
 ---
 title: "Claude Fable 5.2"
-subtitle: "Фронтирная большая языковая модель Anthropic для сложных задач рассуждения, долгосрочного программирования и научных открытий, выпущенная вместе с конфигурацией Claude Mythos 5.2 с более мягкими ограничениями для отдельных предметных…"
+subtitle: "Передовая большая языковая модель Anthropic для сложных рассуждений, долгосрочного программирования и научных открытий, выпущенная вместе с конфигурацией Claude Mythos 5.2 без доменных ограничений"
 canonical_url: https://mimirwiki.com/ru/wiki/claude-fable-5-2
 language: ru
 page_class: entity
-revision_sha256: 025f526e099fe2f21930185ea93d224d24a26a8587f16510fc33988cb64098df
+revision_sha256: 211e122d88c8cac65114b3f85bad90b3e02e9416e13dd7341c8a4960b5849806
 date_modified: 2026-11-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -181,7 +181,7 @@ Claude Fable 5.2 поддерживает контекстное окно на 1
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Claude Fable 5.2." Версия 025f526e, 2026-11-23. https://mimirwiki.com/ru/wiki/claude-fable-5-2
+Mimirwiki. "Claude Fable 5.2." Версия 211e122d, 2026-11-23. https://mimirwiki.com/ru/wiki/claude-fable-5-2
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/claude-fable-5-2](https://mimirwiki.com/ru/wiki/claude-fable-5-2)

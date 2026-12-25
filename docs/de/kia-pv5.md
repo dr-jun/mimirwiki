@@ -4,7 +4,7 @@ subtitle: "Kias erstes rein elektrisches Platform Beyond Vehicle auf Basis der E
 canonical_url: https://mimirwiki.com/de/wiki/kia-pv5
 language: de
 page_class: entity
-revision_sha256: d9739a86a0a673eeda89b93825091d615f547617dc7ce1607271eb1428ef1e42
+revision_sha256: 912daf5013dc57ade0ac1fe6112a628b76d6e993fdf06cfaae5ecba213805dc5
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > Der Kia PV5 ist Kias erstes speziell entwickeltes elektrisches Platform Beyond Vehicle (PBV) auf Basis der E-GMP.S-Plattform und wird im Hwaseong EVO Plant East produziert. Der Bestellstart in Südkorea erfolgte am 10. Juni 2025 mit den Modellen Passenger und Cargo Long; am 22. Dezember 2026 ergänzte Kia den Cargo High-Roof mit 5.165 Litern Ladevolumen, womit das angekündigte Aufgebot 11 Varianten umfasst.
 
-Der Kia PV5 ist das erste speziell entwickelte, rein elektrische mittelgroße Platform Beyond Vehicle (PBV) der Kia Corporation. Es basiert auf der dedizierten Architektur E-GMP.S (Electric-Global Modular Platform for Service) und wird im EVO Plant East des AutoLand Hwaseong in Südkorea gefertigt. Kia eröffnete am 10. Juni 2025 den Inlandsbestellstart für die Varianten Passenger 5-Sitzer (2-3-0) und Cargo Long; Ende 2025 trafen die ersten Fahrzeuge in Europa ein. Am 22. Dezember 2026 startete…
+Der Kia PV5 ist das erste speziell entwickelte elektrische mittelgroße Platform Beyond Vehicle (PBV) der Kia Corporation, das auf der dedizierten Architektur E-GMP.S (Electric-Global Modular Platform for Service) aufgebaut ist und im EVO Plant East von AutoLand Hwaseong in Südkorea gefertigt wird. Kia eröffnete am 2025-06-10 die ersten Inlandsverträge für die Varianten Passenger 5-Sitzer (2-3-0) und Cargo Long und begann Ende 2025 mit den Auslieferungen in Europa. Am 2026-12-22 eröffnete Kia die Inlandsverträge für den PV5 Cargo High-Roof und erweiterte damit das angekündigte PV5-Angebot auf 11 Varianten, einschließlich Spendermodellen und dem Open Bed.
 
 **Auch bekannt als:** The Kia PV5, PV5 Cargo High-Roof, Kia PBV
 
@@ -176,7 +176,7 @@ Der Kia PV5 gewann am 19. November 2025 einstimmig die Auszeichnung „Internati
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kia PV5." Version d9739a86, 2026-12-24. https://mimirwiki.com/de/wiki/kia-pv5
+Mimirwiki. "Kia PV5." Version 912daf50, 2026-12-24. https://mimirwiki.com/de/wiki/kia-pv5
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/kia-pv5](https://mimirwiki.com/de/wiki/kia-pv5)

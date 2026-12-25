@@ -4,7 +4,7 @@ subtitle: "Fonds public sud-coréen dédié au rachat et à la restructuration d
 canonical_url: https://mimirwiki.com/fr/wiki/saedoyak-fund
 language: fr
 page_class: entity
-revision_sha256: 49a345feb4d1338b9848594e6f43a8565ae0edc53fe540850792e73c3b4d2bf8
+revision_sha256: 0814a3529bdddae1bd6567ecb80831ce6f386af3a6fb165d76a9e66a4f9293fb
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Placé sous la supervision de la FSC avec la KAMCO comme gestionnaire d'actifs, le Fonds Nouvel Élan prévoyait initialement de racheter 16,4 billions de KRW de dettes éligibles concernant 1,134 million d'emprunteurs. Il a réalisé un premier rachat de 5,4 billions de KRW le 30 octobre 2025 et annulé 2,3 billions de KRW (153 000 emprunteurs) à l'issue de son premier examen de capacité de remboursement annoncé le 30 novembre 2026. Le 24 décembre 2026, la FSC a annoncé un plan d'élargissement relevant les prix de rachat pour les sociétés de rachat de créances, instaurant un quota d'achat de nouvelles créances et prolongeant le Fonds de rachat des dettes personnelles en souffrance de la KAMCO jusqu'à fin 2029, tandis que trois grands acheteurs de créances ont exprimé leur intention de céder environ 1 billion de KRW (près de 160 000 comptes de dette).
 
-Le Fonds Nouvel Élan (새도약기금, Saedoyak Fund ou New Leap Fund) est un fonds public sud-coréen d'ajustement de dettes lancé le 1er octobre 2025 par la Commission des services financiers (Financial Services Commission, FSC) et la Société coréenne de gestion d'actifs (Korea Asset Management Corporation, KAMCO) pour racheter et apurer les créances chirographaires en souffrance à long terme détenues par des particuliers et des entrepreneurs individuels. Il rachète les dettes non garanties éligibles…
+Le Fonds Nouvel Élan (Saedoyak Fund / New Leap Fund, 새도약기금) est un fonds sud-coréen d'ajustement de dette soutenu par l'État, lancé le 1er octobre 2025 par la Commission des services financiers (Financial Services Commission, FSC) et la Korea Asset Management Corporation (KAMCO) pour racheter et régler les dettes non garanties en souffrance de longue durée détenues par des particuliers et des entrepreneurs individuels. Il rachète les dettes non garanties éligibles échues depuis sept ans ou plus dont le principal est de 50 millions de KRW ou moins, suspend le recouvrement dès le rachat et applique des annulations ou des restructurations de dette après évaluation de la capacité de remboursement.
 
 **Aussi connu sous le nom de:** Saedoyak Fund, New Leap Fund, 새도약기금, Fonds d'ajustement des dettes en souffrance à long terme
 
@@ -149,7 +149,7 @@ Non. Le 24 décembre 2026, Hanbit, Zenith et Jinyoung Asset Management Loan ont 
 
 ## Citer cette page
 
-Mimirwiki. "Fonds Nouvel Élan (Saedoyak Fund / New Leap Fund)." Version 49a345fe, 2026-12-24. https://mimirwiki.com/fr/wiki/saedoyak-fund
+Mimirwiki. "Fonds Nouvel Élan (Saedoyak Fund / New Leap Fund)." Version 0814a352, 2026-12-24. https://mimirwiki.com/fr/wiki/saedoyak-fund
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/saedoyak-fund](https://mimirwiki.com/fr/wiki/saedoyak-fund)

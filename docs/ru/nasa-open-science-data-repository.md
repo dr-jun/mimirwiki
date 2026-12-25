@@ -4,7 +4,7 @@ subtitle: "Общедоступный архив НАСА, объединяющ�
 canonical_url: https://mimirwiki.com/ru/wiki/nasa-open-science-data-repository
 language: ru
 page_class: entity
-revision_sha256: 28ceb61b264b1fff3f62b19f28bae0d6a2c614675ea8bbf35227a514985f4f2d
+revision_sha256: 25e7c72ee173c14a8a87c0a9228f8e949dd6a30672f27e635b41cd2901e57a56
 date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Репозиторий открытых научных данных НАСА (OSDR), созданный в 2021 году путём объединения GeneLab и архива ALSDA, публикует открытые биологические данные и данные о среде из космических полётов и экспериментов, имитирующих условия космоса. 14 декабря 2026 года НАСА объявило отдельный конкурс Data to Discovery с призовым фондом 380 000 долларов США на повторный анализ данных OSDR для персонализированной охраны здоровья астронавтов и выращивания сельскохозяйственных культур в космосе. Заявки принимаются до 23 февраля 2027 года.
 
-Репозиторий открытых научных данных НАСА (Open Science Data Repository, OSDR) представляет собой общедоступный архив подразделения биологических и физических наук НАСА, объединяющий GeneLab и Архив данных по наукам о жизни Исследовательского центра Эймса (Ames Life Sciences Data Archive, ALSDA). Репозиторий, расширенный в 2021 году, предоставляет омиксные и физиологические данные, изображения и телеметрические данные о параметрах среды, полученные в ходе космических полётов и наземных…
+Репозиторий открытых научных данных НАСА (OSDR) - это общедоступный архив под управлением Отдела биологических и физических наук НАСА, объединяющий GeneLab и Архив данных по наукам о жизни Исследовательского центра Эймса (ALSDA). Расширенный в 2021 году, он предоставляет данные омиксных, физиологических и визуализационных исследований, а также телеметрии окружающей среды из космических полетов и наземных исследований.
 
 **Также известно как:** OSDR, NASA OSDR, GeneLab, ALSDA
 
@@ -130,7 +130,7 @@ OSDR представляет собой единый репозиторий Н�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Репозиторий открытых научных данных НАСА." Версия 28ceb61b, 2026-12-20. https://mimirwiki.com/ru/wiki/nasa-open-science-data-repository
+Mimirwiki. "Репозиторий открытых научных данных НАСА." Версия 25e7c72e, 2026-12-20. https://mimirwiki.com/ru/wiki/nasa-open-science-data-repository
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/nasa-open-science-data-repository](https://mimirwiki.com/ru/wiki/nasa-open-science-data-repository)

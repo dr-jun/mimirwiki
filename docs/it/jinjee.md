@@ -4,7 +4,7 @@ subtitle: "Ristorante di barbecue coreano con cottura al tavolo assistita ad All
 canonical_url: https://mimirwiki.com/it/wiki/jinjee
 language: it
 page_class: entity
-revision_sha256: bc4d69570a44fc12339955278a259ad135324d9d04af656f162a9dd583cc3340
+revision_sha256: d3d8fcb8a424c49dbc45552e041bca2c215419c4ff3ebbf116ee99dd17bd3d69
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 12
@@ -33,7 +33,7 @@ translations:
 
 > Jinjee è un ristorante di barbecue coreano con cottura al tavolo da parte del personale situato al 161 di Brighton Avenue ad Allston, Boston, con orari su siti di terze parti che variano tra 11:30-21:30 (Secret Boston) e 11:30-23:00 (Restaurantji, verificato il 2026-12-23) e menu fissi da $30 a $70 a pranzo e da $45 a $90 a cena (BostonKorea, 2026-05-14). I camerieri grigliano carne Wagyu e maiale di razza tradizionale direttamente al tavolo.
 
-Jinjee (in coreano: 진지, termine onorifico che indica un pasto) è un ristorante di barbecue coreano con cottura al tavolo da parte del personale situato al 161 di Brighton Avenue ad Allston, Boston; gli elenchi di terze parti riportano orari giornalieri discordanti (dalle 11:30 alle 21:30 su Secret Boston contro dalle 11:30 alle 23:00 su Restaurantji, verificati il 2026-12-23) e prezzi per i menu fissi compresi tra $30 e $70 a pranzo e tra $45 e $90 a cena (BostonKorea, 2026-05-14; fascia di…
+Jinjee (coreano: 진지, un termine onorifico per indicare un pasto) è un ristorante di barbecue coreano grigliato dal personale situato al 161 Brighton Avenue ad Allston, Boston, con schede di terze parti discordanti sugli orari giornalieri (dalle 11:30 alle 21:30 su Secret Boston contro dalle 11:30 alle 23:00 su Restaurantji, verificato il 2026-12-23) e prezzi dei menù fissi da 30 $ a 70 $ a pranzo e da 45 $ a 90 $ a cena (BostonKorea, 2026-05-14; fascia per la cena di Boston.com, 2026-08-06). Aperto in pre-apertura alla fine di aprile 2026 all'interno dell'ex edificio di Tavern in the Square, Jinjee condivide l'edificio e il team operativo con il ristorante gemello Sanbada e il previsto format notturno Bombbada. I camerieri del ristorante grigliano tutte le carni al tavolo anziché lasciare che i clienti cucinino da soli o ordinino con formula all-you-can-eat.
 
 **Noto anche come:** JINJEE, 진지, Jinji, Jinjee Allston
 
@@ -171,7 +171,7 @@ No. Alla data del 2026-12-23, jinjeeboston.com non possiede alcun record DNS e n
 
 ## Cita questa pagina
 
-Mimirwiki. "Jinjee." Versione bc4d6957, 2026-12-23. https://mimirwiki.com/it/wiki/jinjee
+Mimirwiki. "Jinjee." Versione d3d8fcb8, 2026-12-23. https://mimirwiki.com/it/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/jinjee](https://mimirwiki.com/it/wiki/jinjee)

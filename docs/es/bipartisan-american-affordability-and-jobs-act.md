@@ -4,7 +4,7 @@ subtitle: "Ley federal de Estados Unidos que modifica los procedimientos de eval
 canonical_url: https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act
 language: es
 page_class: entity
-revision_sha256: f9dda11d921b099c11b57fa4ffc79c2efb5b6776a54d139264f25fb945c3980e
+revision_sha256: 901a8223344285ffb7faf54b586aba052826236db50567a4429794a4effe10f1
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > La Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026 (H.R. 2347, BAAJA) es una ley federal sobre permisos y energía promulgada el 3 de diciembre de 2026. Modifica las leyes de Política Ambiental Nacional, de Agua Limpia, de Especies en Peligro de Extinción, Federal de Electricidad y Nacional de Preservación Histórica. Fija plazos de 150 días para presentar determinadas impugnaciones judiciales, amplía a 10 años la vigencia máxima de los permisos NPDES y establece reglas para repartir entre los usuarios del servicio eléctrico los costos asociados a los centros de datos.
 
-La Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026 (Bipartisan American Affordability and Jobs Act of 2026, BAAJA, H.R. 2347) es una ley federal estadounidense promulgada el 3 de diciembre de 2026 que modifica los procedimientos federales de concesión de permisos, evaluación ambiental, transmisión eléctrica y revisión judicial. Aprobada por el 119.º Congreso, consta de tres divisiones que abarcan la legislación ambiental, la infraestructura energética y una exclusión…
+La Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026 (BAAJA, H.R. 2347) es una ley federal de Estados Unidos promulgada el 3 de diciembre de 2026 que revisa los procedimientos federales de concesión de permisos, evaluación ambiental, transmisión de electricidad y revisión judicial. Aprobada por el 119.º Congreso, contiene tres divisiones que abarcan las leyes ambientales, la infraestructura energética y una exclusión fiscal para indemnizaciones por daños derivados de contacto sexual.
 
 **También conocido como:** BAAJA, H.R. 2347, Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos
 
@@ -125,7 +125,7 @@ El proyecto H.R. 2347 se aprobó originalmente con el título Survivor Justice T
 
 ## Citar esta página
 
-Mimirwiki. "Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026." Versión f9dda11d, 2026-12-07. https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act
+Mimirwiki. "Ley Bipartidista de Asequibilidad y Empleo de Estados Unidos de 2026." Versión 901a8223, 2026-12-07. https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act](https://mimirwiki.com/es/wiki/bipartisan-american-affordability-and-jobs-act)

@@ -4,7 +4,7 @@ subtitle: "O cluster nacional da indústria estratégica avançada da Coreia do 
 canonical_url: https://mimirwiki.com/pt/wiki/daegu-robot-cluster
 language: pt
 page_class: entity
-revision_sha256: e5645628913331d2440a3fbd5194dd78da172612eec7bcff2b5f0d8f9084bbca
+revision_sha256: 86273562f60e8d56c5495279ad5896a51848e5a8dcdf1753afca87f64ae8f4e5
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > O Cluster da Indústria Estratégica Avançada de Robôs de Daegu-Gyeongbuk é o primeiro cluster nacional da indústria estratégica avançada da Coreia do Sul para robôs humanoides, designado conjuntamente em 30 de setembro de 2026 em Daegu, Gumi e Pohang. Ele conecta pesquisa, fabricação de componentes essenciais, montagem, testes e certificação de segurança, e recebeu memorandos de entendimento (MOUs) complementares de cooperação em investimentos e formação de mão de obra totalizando 1,2 trilhão de wons em 23 de dezembro de 2026.
 
-O Cluster da Indústria Estratégica Avançada de Robôs de Daegu-Gyeongbuk (Daegu-Gyeongbuk Robot Advanced Strategic Industry Cluster) é o primeiro complexo especializado nacional da indústria estratégica avançada da Coreia do Sul designado para robôs humanoides, abrangendo a Cidade Metropolitana de Daegu e as cidades de Gumi e Pohang, na Província de Gyeongsang do Norte. Designado pelo governo central em 30 de setembro de 2026, o cluster conecta controle de software, projeto e produção em massa…
+O Cluster da Indústria Estratégica Avançada de Robôs de Daegu-Gyeongbuk é o primeiro complexo nacional especializado em indústria estratégica avançada da Coreia do Sul designado para robôs humanoides, abrangendo a Cidade Metropolitana de Daegu e as cidades de Gumi e Pohang na província de Gyeongsang do Norte. Designado pelo governo central em 30 de setembro de 2026, o cluster interliga o controle de software, o projeto e a produção em massa de componentes essenciais, a prototipagem, a montagem final, os testes e a certificação em polos industriais regionais. O Ministério do Comércio, Indústria e Recursos também vincula o cluster à política mais ampla de motor de crescimento de 5 polos e 3 zonas especiais da região de Daegu-Gyeongbuk. Anúncios complementares em 23 de dezembro de 2026 acrescentaram memorandos de entendimento para cooperação em investimentos e capacitação da força de trabalho, juntamente com uma estratégia nacional de aceleração de robôs com inteligência artificial.
 
 **Também conhecido como:** Cluster de Robôs Humanoides de Daegu-Gyeongbuk, Complexo Especial de Robôs de Daegu-Gyeongbuk, 대구·경북 로봇 국가첨단전략산업 특화단지
 
@@ -149,7 +149,7 @@ Em Daegu, o cluster abrange Suseong Alpha City, Daegu Technopolis, o Complexo In
 
 ## Citar esta página
 
-Mimirwiki. "Cluster da Indústria Estratégica Avançada de Robôs de Daegu-Gyeongbuk." Versão e5645628, 2026-12-23. https://mimirwiki.com/pt/wiki/daegu-robot-cluster
+Mimirwiki. "Cluster da Indústria Estratégica Avançada de Robôs de Daegu-Gyeongbuk." Versão 86273562, 2026-12-23. https://mimirwiki.com/pt/wiki/daegu-robot-cluster
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/daegu-robot-cluster](https://mimirwiki.com/pt/wiki/daegu-robot-cluster)

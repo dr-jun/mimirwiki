@@ -4,7 +4,7 @@ subtitle: "Jährliches Öffentlichkeitsprogramm von NORAD an Heiligabend seit 19
 canonical_url: https://mimirwiki.com/de/wiki/norad-tracks-santa
 language: de
 page_class: entity
-revision_sha256: b46a692c923d61faf723f5531c6ac8b087bfae38e6c8379cc9ec43154d1f8d29
+revision_sha256: be480cf2017c2df799638ba1b5cd9a198f062dbd895924c7e8577e40968be02b
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Ab jedem 1. Dezember auf noradsanta.org (in neun Sprachen) verfügbar, führt NORAD Tracks Santa am 24. Dezember eine Live-Verfolgung über mobile Apps, soziale Netzwerke und eine von Freiwilligen betreute Hotline unter 1-877-HI-NORAD (1-877-446-6723) durch. Im Jahr 2026 nehmen Telefonisten Anrufe von 4:00 Uhr bis Mitternacht MST entgegen (mit virtueller Übersetzung in über 200 Sprachen), gefolgt von automatischen Sprachansagen bis 3:00 Uhr MST am 25. Dezember.
 
-NORAD Tracks Santa ist ein jährliches Öffentlichkeitsprogramm an Heiligabend, das vom Nordamerikanischen Luft- und Weltraumverteidigungskommando (North American Aerospace Defense Command, NORAD), einer binationalen Militärorganisation der Vereinigten Staaten und Kanadas, betrieben wird und unter Verwendung echter Luftverteidigungsterminologie eine fiktive Echtzeitverfolgung der Reise des Weihnachtsmanns (Santa Claus) um die Welt präsentiert. Das 1955 unter dem NORAD-Vorgänger CONAD entstandene…
+NORAD Tracks Santa ist ein jährliches Öffentlichkeitsprogramm an Heiligabend, das vom North American Aerospace Defense Command (NORAD), einer binationalen Militärorganisation der Vereinigten Staaten und Kanadas, betrieben wird und unter Verwendung echter Luftverteidigungsterminologie eine fiktionalisierte Echtzeitverfolgung des Fluges des Weihnachtsmanns um die Welt präsentiert. Das Programm entstand 1955 unter dem NORAD-Vorgänger CONAD; laut Angaben von NORAD markiert das Jahr 2026 sein 71. Jahr.
 
 **Auch bekannt als:** NORAD Santa Tracker, Santa Tracker 2026, Mission Behind the Magic
 
@@ -142,7 +142,7 @@ DVIDS weist darauf hin, dass neben der Rufnummer 1-877-HI-NORAD eine webbasierte
 
 ## Diese Seite zitieren
 
-Mimirwiki. "NORAD Tracks Santa." Version b46a692c, 2026-12-24. https://mimirwiki.com/de/wiki/norad-tracks-santa
+Mimirwiki. "NORAD Tracks Santa." Version be480cf2, 2026-12-24. https://mimirwiki.com/de/wiki/norad-tracks-santa
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/norad-tracks-santa](https://mimirwiki.com/de/wiki/norad-tracks-santa)

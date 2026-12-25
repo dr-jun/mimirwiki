@@ -4,7 +4,7 @@ subtitle: "Test di screening urinario per uso umano che hanno ottenuto nel dicem
 canonical_url: https://mimirwiki.com/it/wiki/xylazine-detection-test
 language: it
 page_class: entity
-revision_sha256: 5075d94bc6e9be9d0ddbd226115446320d49efbb69864c4df10771376d4849eb
+revision_sha256: 9a1431ad9802418f498bc879d8f83a984a666aa21edc3bdc0335fcd312868aa4
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > La FDA ha concesso autorizzazioni all'immissione in commercio De Novo (e non approvazioni 510(k)) a due test di screening su urina umana: il test di laboratorio ARK Xylazine Assay (DEN250036, codice prodotto SKU) e il test point-of-care e da banco Instanosis Xylazine Rapid Test (Urine) (DEN260008, codice prodotto SKV). Entrambi effettuano lo screening a un valore soglia (cutoff) di 10 ng/mL e forniscono esclusivamente risultati preliminari; ogni esito positivo richiede un test chimico di conferma come la LC-MS/MS. Queste autorizzazioni istituiscono inoltre una nuova normativa di classificazione che consente a futuri test analoghi di avvalersi della procedura 510(k).
 
-Un test di rilevamento della xilazina è un test diagnostico in vitro di screening urinario destinato all'individuazione preliminare della xilazina, un sedativo veterinario non oppioide (spesso chiamato "tranq") non approvato per l'uso umano e frequentemente rilevato in miscela con fentanil o eroina illeciti. Il 18 dicembre 2026 la Food and Drug Administration (FDA) degli Stati Uniti ha concesso le prime autorizzazioni all'immissione in commercio per test di rilevamento della xilazina per uso…
+Un test di rilevamento della xilazina è un test diagnostico in vitro di screening urinario destinato al rilevamento preliminare della xilazina, un sedativo veterinario non oppioide (spesso chiamato "tranq") non approvato per uso umano e frequentemente trovato mescolato a fentanil o eroina illeciti. Il 18 dicembre 2026, la Food and Drug Administration (FDA) degli Stati Uniti ha concesso le prime autorizzazioni all'immissione in commercio per test di rilevamento della xilazina per uso umano attraverso il percorso De Novo.
 
 **Noto anche come:** ARK Xylazine Assay, Instanosis Xylazine Rapid Test (Urine), DEN250036, DEN260008
 
@@ -138,7 +138,7 @@ No. Le autorizzazioni all'immissione in commercio della FDA riguardano lo screen
 
 ## Cita questa pagina
 
-Mimirwiki. "Test di rilevamento della xilazina." Versione 5075d94b, 2026-12-23. https://mimirwiki.com/it/wiki/xylazine-detection-test
+Mimirwiki. "Test di rilevamento della xilazina." Versione 9a1431ad, 2026-12-23. https://mimirwiki.com/it/wiki/xylazine-detection-test
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/xylazine-detection-test](https://mimirwiki.com/it/wiki/xylazine-detection-test)

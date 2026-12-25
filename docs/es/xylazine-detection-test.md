@@ -4,7 +4,7 @@ subtitle: "Pruebas de cribado en orina para uso humano que recibieron las primer
 canonical_url: https://mimirwiki.com/es/wiki/xylazine-detection-test
 language: es
 page_class: entity
-revision_sha256: a9be20b83c7039a7b53921ad74e675f3b4368a543e2e453018584198a168eb30
+revision_sha256: db76530ed4d8308a575659680bc6cc1109216ab56795aa4331dcc6385d53654b
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > La FDA otorgó autorizaciones de comercialización De Novo (no autorizaciones 510(k)) a dos pruebas de cribado en orina humana: la prueba de laboratorio ARK Xylazine Assay (DEN250036, código de producto SKU) y la prueba para el punto de atención y de venta libre Instanosis Xylazine Rapid Test (Urine) (DEN260008, código de producto SKV). Ambas realizan el cribado con un valor de corte de 10 ng/mL y ofrecen únicamente resultados preliminares; cualquier resultado positivo requiere una prueba química confirmatoria como LC-MS/MS. Estas autorizaciones también establecen una nueva regulación de clasificación que permite que futuras pruebas similares utilicen la vía 510(k).
 
-Una prueba de detección de xilacina es un análisis de diagnóstico in vitro de cribado en orina destinado a la detección preliminar de xilacina, un sedante veterinario no opioide (a menudo denominado "tranq") no aprobado para uso humano y hallado con frecuencia mezclado con fentanilo o heroína ilícitos. El 18 de diciembre de 2026, la Administración de Alimentos y Medicamentos de los Estados Unidos (FDA, por sus siglas en inglés) otorgó las primeras autorizaciones de comercialización para…
+Una prueba de detección de xilacina es una prueba diagnóstica in vitro de cribado en orina destinada a la detección preliminar de xilacina, un sedante veterinario no opioide (a menudo llamado "tranq") no aprobado para uso humano y que se encuentra con frecuencia mezclado con fentanilo o heroína ilícitos. El 18 de diciembre de 2026, la Administración de Alimentos y Medicamentos de los Estados Unidos (FDA) otorgó las primeras autorizaciones de comercialización para pruebas de detección de xilacina de uso humano a través de la vía De Novo.
 
 **También conocido como:** ARK Xylazine Assay, Instanosis Xylazine Rapid Test (Urine), DEN250036, DEN260008
 
@@ -138,7 +138,7 @@ No. Las autorizaciones de comercialización de la FDA cubren el cribado en orina
 
 ## Citar esta página
 
-Mimirwiki. "Prueba de detección de xilacina." Versión a9be20b8, 2026-12-23. https://mimirwiki.com/es/wiki/xylazine-detection-test
+Mimirwiki. "Prueba de detección de xilacina." Versión db76530e, 2026-12-23. https://mimirwiki.com/es/wiki/xylazine-detection-test
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/xylazine-detection-test](https://mimirwiki.com/es/wiki/xylazine-detection-test)

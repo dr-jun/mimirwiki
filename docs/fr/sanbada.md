@@ -4,7 +4,7 @@ subtitle: "Restaurant coréen de menus complets et de poisson cuit au four à bo
 canonical_url: https://mimirwiki.com/fr/wiki/sanbada
 language: fr
 page_class: entity
-revision_sha256: e41a8a4261562b2c233cadcca6345994d70b26c6b07041797470877d7c63d692
+revision_sha256: d3762f505796dda0f3d8008b1ba1eca02605ea2d1f2cad29949b9fbc2fe6d0d6
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > Sanbada est un restaurant coréen de menus complets situé au 165 Brighton Avenue à Allston, Boston, ouvert tous les jours de 11 h 00 à 22 h 00 (Boston.com, 2026-03-18), proposant des menus de poisson et de viande cuits au four à briques italien avec un bar à banchan à volonté facturés de 22 $ à 26 $ au déjeuner, de 26 $ à 30 $ au dîner et 12 $ pour les enfants (The Boston Globe, 2026-06-18). Il partage son bâtiment et son équipe d'exploitation avec Jinjee et Cafe Weekend.
 
-Sanbada (coréen : 산바다, signifiant « montagne et mer ») est un restaurant coréen de menus complets situé au 165 Brighton Avenue à Allston, Boston, annoncé ouvert tous les jours de 11 h 00 à 22 h 00 (Boston.com, 2026-03-18) et servant des menus de poisson et de viande cuits au four à briques italien avec un bar à banchan à volonté, facturés entre 22 $ et 26 $ au déjeuner, entre 26 $ et 30 $ au dîner et 12 $ pour les menus enfants (The Boston Globe, 2026-06-18). Il a ouvert le 14 février 2026…
+Sanbada (coréen : 산바다, signifiant « montagne et mer ») est un restaurant coréen de menus complets situé au 165 Brighton Avenue à Allston, Boston, annoncé ouvert tous les jours de 11 h 00 à 22 h 00 (Boston.com, 2026-03-18) et servant des menus de poisson et de viande cuits au four en brique italien avec un bar à banchan à volonté au prix de 22 $ à 26 $ pour le déjeuner, de 26 $ à 30 $ pour le dîner et de 12 $ pour les menus enfants (The Boston Globe, 2026-06-18). Il a ouvert ses portes le 14 février 2026 dans une partie de l'ancien bâtiment de Tavern in the Square, partageant ses locaux et son équipe d'exploitation avec le restaurant jumeau de barbecue coréen Jinjee et le concept nocturne prévu Bombbada. Au 2026-12-23, aucun site Web officiel indépendant n'est vérifié et les sources publiques divergent quant aux coordonnées téléphoniques et aux détails de réservation.
 
 **Aussi connu sous le nom de:** SANBADA, 산바다, Sanbada Allston
 
@@ -176,7 +176,7 @@ Au 2026-12-23, l'ouverture officielle de Bombbada n'est pas confirmée. Boston.c
 
 ## Citer cette page
 
-Mimirwiki. "Sanbada." Version e41a8a42, 2026-12-23. https://mimirwiki.com/fr/wiki/sanbada
+Mimirwiki. "Sanbada." Version d3762f50, 2026-12-23. https://mimirwiki.com/fr/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/sanbada](https://mimirwiki.com/fr/wiki/sanbada)

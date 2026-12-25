@@ -4,7 +4,7 @@ subtitle: "Некоммерческая исследовательская ор�
 canonical_url: https://mimirwiki.com/ru/wiki/metr
 language: ru
 page_class: entity
-revision_sha256: 2914ec531885ba071cd0cf221f442628fce194b52406bce171c12533231e4ce6
+revision_sha256: 42b57249683ebfa1438f83cda67074566f80221ed900dceba5cbf6b337f944a4
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > METR (Model Evaluation and Threat Research) - финансируемая за счет пожертвований некоммерческая организация под руководством генерального директора Бет Барнс, публикующая эмпирические данные о возможностях, рисках и мерах защиты передового ИИ. 22 декабря 2026 года METR выпустила два отчета о встроенной независимой оценке компании Anthropic, посвященных контролю и мониторингу агентов, а также наихудшим сценариям рассогласования, отметив расхождения между исследователями METR и сотрудниками Anthropic в интерпретации рисков.
 
-METR (Model Evaluation and Threat Research, произносится как «meter» / «митер») - некоммерческая исследовательская организация, оценивающая продвинутых ИИ-агентов с целью анализа их автономных возможностей, рисков рассогласования (misalignment) и способности разработчиков сохранять контроль над ними. Основанная генеральным директором Бет Барнс (Beth Barnes), METR публикует методологии измерений, такие как горизонт времени выполнения задач (Task-Completion Time Horizons), и проводит независимые…
+METR (Model Evaluation and Threat Research, произносится как 'meter') - некоммерческая исследовательская организация, которая оценивает передовых ИИ-агентов для анализа их автономных возможностей, рисков рассогласования (misalignment) и способности разработчиков сохранять контроль над ними. Основанная генеральным директором (CEO) Бет Барнс (Beth Barnes), METR публикует методологии измерения, такие как временные горизонты выполнения задач (Task-Completion Time Horizons), и проводит независимую оценку рисков разработчиков передовых систем ИИ.
 
 **Также известно как:** METR, Model Evaluation and Threat Research
 
@@ -139,7 +139,7 @@ METR (Model Evaluation and Threat Research) - финансируемая за с
 
 ## Цитировать эту страницу
 
-Mimirwiki. "METR (Model Evaluation and Threat Research)." Версия 2914ec53, 2026-12-23. https://mimirwiki.com/ru/wiki/metr
+Mimirwiki. "METR (Model Evaluation and Threat Research)." Версия 42b57249, 2026-12-23. https://mimirwiki.com/ru/wiki/metr
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/metr](https://mimirwiki.com/ru/wiki/metr)

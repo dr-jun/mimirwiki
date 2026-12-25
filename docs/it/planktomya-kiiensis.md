@@ -1,10 +1,10 @@
 ---
 title: "Planktomya kiiensis"
-subtitle: "Specie di bivalve commensale delle piane tidali, descritta per la prima volta nel 2026 nella penisola di Kii, in Giappone, dopo che analisi del DNA e morfologiche hanno separato specie crittiche all'interno del complesso Planktomya…"
+subtitle: "Specie di bivalve commensale delle piane di marea descritta nel 2026 dalla penisola di Kii in Giappone, dopo che analisi del DNA e morfologiche hanno separato specie criptiche nel complesso Planktomya amamiensis"
 canonical_url: https://mimirwiki.com/it/wiki/planktomya-kiiensis
 language: it
 page_class: entity
-revision_sha256: 6182802bfdb34d22c0090df044527474a5861ed3aa9e7232b59f73d3d22a526e
+revision_sha256: 160ab4c538a3569950a238fdf625536215f25825e4996d37709bcccb44ba818e
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -117,7 +117,7 @@ Dopo il comunicato stampa dell'Università di Kyoto del 9 ottobre 2026, Science 
 
 ## Cita questa pagina
 
-Mimirwiki. "Planktomya kiiensis." Versione 6182802b, 2026-11-28. https://mimirwiki.com/it/wiki/planktomya-kiiensis
+Mimirwiki. "Planktomya kiiensis." Versione 160ab4c5, 2026-11-28. https://mimirwiki.com/it/wiki/planktomya-kiiensis
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/planktomya-kiiensis](https://mimirwiki.com/it/wiki/planktomya-kiiensis)

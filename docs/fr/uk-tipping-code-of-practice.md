@@ -4,7 +4,7 @@ subtitle: "Directives réglementaires de Grande-Bretagne régissant la répartit
 canonical_url: https://mimirwiki.com/fr/wiki/uk-tipping-code-of-practice
 language: fr
 page_class: entity
-revision_sha256: 08d6429a37c2b69ec85d5faf2e3286fcb9a8a2ac60339f30ee57d1d6753a96b5
+revision_sha256: 69d8970b92744be3a6cbb4c992921fb4f44a413b8abe4043c6748ac373614e12
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Le Code de bonnes pratiques réglementaire britannique sur la répartition équitable et transparente des pourboires fixe des normes légales pour les employeurs en Angleterre, en Écosse et au pays de Galles (à l'exclusion de l'Irlande du Nord) concernant la répartition des pourboires sans retenues. Un code révisé publié le 22 décembre 2026 prend effet le 1er janvier 2027, instaurant une consultation obligatoire des travailleurs, des synthèses anonymisées des retours et une révision triennale des politiques.
 
-Le Code de bonnes pratiques réglementaire britannique sur la répartition équitable et transparente des pourboires (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) est un ensemble de directives réglementaires publiées en vertu des articles 27P et 27Q de la loi de 1996 sur les droits en matière d'emploi (Employment Rights Act 1996), insérés par l'article 9 de la loi de 2023 sur l'emploi et la répartition des pourboires (Employment (Allocation of Tips) Act 2023), afin…
+Le Code de bonnes pratiques réglementaire britannique sur la répartition équitable et transparente des pourboires (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) est une directive réglementaire publiée en vertu des articles 27P et 27Q de la loi de 1996 sur les droits en matière d'emploi (Employment Rights Act 1996, insérés par l'article 9 de la loi de 2023 sur l'emploi (répartition des pourboires), Employment (Allocation of Tips) Act 2023) afin de promouvoir l'équité et la transparence dans la manière dont les employeurs gèrent les pourboires, gratifications et frais de service éligibles. Il s'applique à l'Angleterre, à l'Écosse et au Pays de Galles, et ne s'applique pas en Irlande du Nord, où la législation sur les pourboires est décentralisée. Le code original a été publié le 29 juillet 2024 et retiré le 23 décembre 2026 avant un code révisé publié le 22 décembre 2026 à la suite de la loi de 2025 sur les droits en matière d'emploi (Employment Rights Act 2025). Entrant en vigueur le vendredi 1er janvier 2027, le code révisé ajoute une consultation obligatoire des travailleurs, des résumés anonymisés des retours d'information et l'obligation de réviser les politiques écrites en matière de pourboires au moins une fois tous les trois ans.
 
 **Aussi connu sous le nom de:** Code de bonnes pratiques sur les pourboires (Tipping Code of Practice), Code de bonnes pratiques révisé sur la répartition équitable et transparente des pourboires, Code de la loi de 2023 sur la répartition des pourboires (Allocation of Tips Act 2023 Code)
 
@@ -136,7 +136,7 @@ Non. En vertu de l'Employment (Allocation of Tips) Act 2023 tel qu'expliqué par
 
 ## Citer cette page
 
-Mimirwiki. "Code de bonnes pratiques réglementaire britannique sur la répartition équitable et transparente des pourboires." Version 08d6429a, 2026-12-23. https://mimirwiki.com/fr/wiki/uk-tipping-code-of-practice
+Mimirwiki. "Code de bonnes pratiques réglementaire britannique sur la répartition équitable et transparente des pourboires." Version 69d8970b, 2026-12-23. https://mimirwiki.com/fr/wiki/uk-tipping-code-of-practice
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/fr/wiki/uk-tipping-code-of-practice)

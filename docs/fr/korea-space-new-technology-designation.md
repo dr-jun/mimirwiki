@@ -1,10 +1,10 @@
 ---
 title: "Désignation de nouvelle technologie spatiale de la Corée du Sud"
-subtitle: "Programme de certification de l'Administration aérospatiale coréenne (KASA) pour les technologies spatiales développées localement, avec l'attribution de quatre désignations de troisième série, dont celle de l'espace-bio, le 25 novembre…"
+subtitle: "Programme de certification de la Korea AeroSpace Administration (KASA) pour les technologies spatiales nationales, attribuant quatre désignations de troisième série, dont la biologie spatiale, le 25 novembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/korea-space-new-technology-designation
 language: fr
 page_class: concept
-revision_sha256: bb750dba52f50a4887f246bf08e900ee32e073d391ca040aef4c294340047472
+revision_sha256: e4b608ba2b83f533ed52e743560ac0cb83aab025229dd7146190a80adc4b5134
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -116,7 +116,7 @@ Le programme est administré par l'Administration aérospatiale coréenne (KASA)
 
 ## Citer cette page
 
-Mimirwiki. "Désignation de nouvelle technologie spatiale de la Corée du Sud." Version bb750dba, 2026-11-28. https://mimirwiki.com/fr/wiki/korea-space-new-technology-designation
+Mimirwiki. "Désignation de nouvelle technologie spatiale de la Corée du Sud." Version e4b608ba, 2026-11-28. https://mimirwiki.com/fr/wiki/korea-space-new-technology-designation
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-space-new-technology-designation](https://mimirwiki.com/fr/wiki/korea-space-new-technology-designation)

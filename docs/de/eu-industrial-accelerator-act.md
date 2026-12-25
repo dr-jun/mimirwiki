@@ -4,7 +4,7 @@ subtitle: "Industriepolitischer Gesetzesvorschlag der EU mit „Made in EU“- u
 canonical_url: https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
 language: de
 page_class: concept
-revision_sha256: b0ddd32ef14f1f69b3916f47a4878a26aff79c91d29167a9a0f2d71c1a50bd0a
+revision_sha256: b6c5ff641804a3de9e194521aec93d96c7ede468881d31fbf7fea09e58a4ba83
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -33,7 +33,7 @@ translations:
 
 > Der am 4. März 2026 von der Europäischen Kommission vorgeschlagene IAA wurde bislang noch nicht verabschiedet oder in geltendes Recht umgesetzt. Am 14. Dezember 2026 stimmten die gemeinsam federführenden Ausschüsse des Europäischen Parlaments (INTA, ITRE und IMCO) ab und legten den Bericht A10-0349/2026 vor. Nach einer Bekanntgabe gemäß Artikel 72 der Geschäftsordnung am 15. Dezember bestätigte das Plenum des Europäischen Parlaments am 17. Dezember 2026 das Verhandlungsmandat der Ausschüsse mit 318 Ja-Stimmen, 185 Nein-Stimmen und 20 Enthaltungen. Der offizielle EU-Verfahrensstatus lautet weiterhin „Erwartung des Standpunkts des Parlaments in 1. Lesung“, während die Bestätigung eines Verhandlungsmandats des Rates nach dem 3. Dezember 2026 unbestätigt bleibt.
 
-Das EU-Industriebeschleunigungsgesetz (EU Industrial Accelerator Act, IAA; Verfahren 2026/0068(COD), Vorschlag COM(2026)100) ist ein industriepolitischer Gesetzesvorschlag der Europäischen Union, der am 4. März 2026 von der Europäischen Kommission angenommen wurde, um die europäischen Fertigungskapazitäten und die industrielle Dekarbonisierung auszubauen. Anknüpfend an die Empfehlungen des Draghi-Berichts und den Deal für eine saubere Industrie (Clean Industrial Deal) zielt der Vorschlag…
+Das EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act, IAA, Verfahren 2026/0068(COD), Vorschlag COM(2026)100) ist ein industriepolitischer Gesetzesvorschlag der Europäischen Union, der von der Europäischen Kommission am 4. März 2026 angenommen wurde, um die europäischen Fertigungskapazitäten und die industrielle Dekarbonisierung auszubauen. Im Anschluss an die Empfehlungen des Draghi-Berichts und den Deal für eine saubere Industrie (Clean Industrial Deal) zielt es darauf ab, den Anteil des verarbeitenden Gewerbes am BIP der EU von 14,3 % im Jahr 2024 auf 20 % bis 2035 zu erhöhen, und zwar durch Beschaffungs- und Subventionskriterien für Made in EU und CO2-arme Produkte, schnellere Genehmigungsverfahren sowie Auflagen für große strategische ausländische Direktinvestitionen.
 
 **Auch bekannt als:** IAA, Industrial Accelerator Act, COM(2026)100, 2026/0068(COD)
 
@@ -165,7 +165,7 @@ Im Policy Brief von Bruegel vom Mai 2026 wurde argumentiert, dass herkunftsbezog
 
 ## Diese Seite zitieren
 
-Mimirwiki. "EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act)." Version b0ddd32e, 2026-12-24. https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
+Mimirwiki. "EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act)." Version b6c5ff64, 2026-12-24. https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act)

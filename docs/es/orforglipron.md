@@ -4,7 +4,7 @@ subtitle: "Agonista oral del receptor de GLP-1 de Eli Lilly, de administración 
 canonical_url: https://mimirwiki.com/es/wiki/orforglipron
 language: es
 page_class: entity
-revision_sha256: 5a71714169993985681cdfece860e74fca8fb1d4c8cdcaca03b5f01aae6e3899
+revision_sha256: 77c3db156f7c2b74d87fc4fd8a3d2e2105da17f877286afef2f3f89421c8749c
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > El orforglipron (Foundayo) es un agonista del receptor de GLP-1 fabricado por Eli Lilly en comprimidos orales que se toman una vez al día, con o sin alimentos. La FDA de Estados Unidos lo aprobó el 1 de abril de 2026 para el control crónico del peso en adultos que cumplen los criterios de indicación. El 11 de diciembre de 2026, tras el dictamen favorable del CHMP de la EMA del 15 de octubre de 2026, la FDA lo aprobó como complemento de la dieta y el ejercicio para el control glucémico en adultos con diabetes mellitus tipo 2.
 
-El orforglipron, comercializado en Estados Unidos con el nombre de Foundayo, es un agonista oral del receptor del péptido similar al glucagón tipo 1 (GLP-1), desarrollado por Eli Lilly para su administración una vez al día. Tras la aprobación inicial de Foundayo por la Administración de Alimentos y Medicamentos de Estados Unidos (FDA) en abril de 2026 para el control crónico del peso, la FDA lo aprobó el 11 de diciembre de 2026 para mejorar el control glucémico en adultos con diabetes mellitus…
+El Orforglipron, comercializado en los Estados Unidos bajo la marca comercial Foundayo, es un agonista oral de administración una vez al día del receptor del péptido similar al glucagón tipo 1 (GLP-1) desarrollado por Eli Lilly. Tras su aprobación inicial por parte de la Administración de Alimentos y Medicamentos de los Estados Unidos (FDA) para el control crónico del peso en abril de 2026, la FDA aprobó Foundayo el 11 de diciembre de 2026 para mejorar el control glucémico en adultos con diabetes mellitus tipo 2.
 
 **También conocido como:** Orforglipron, Foundayo
 
@@ -130,7 +130,7 @@ El 15 de octubre de 2026, el CHMP de la Agencia Europea de Medicamentos adoptó 
 
 ## Citar esta página
 
-Mimirwiki. "Orforglipron (Foundayo)." Versión 5a717141, 2026-12-12. https://mimirwiki.com/es/wiki/orforglipron
+Mimirwiki. "Orforglipron (Foundayo)." Versión 77c3db15, 2026-12-12. https://mimirwiki.com/es/wiki/orforglipron
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/orforglipron](https://mimirwiki.com/es/wiki/orforglipron)

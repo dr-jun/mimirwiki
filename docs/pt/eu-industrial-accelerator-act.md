@@ -4,7 +4,7 @@ subtitle: "Proposta legislativa de política industrial da UE que introduz regra
 canonical_url: https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act
 language: pt
 page_class: concept
-revision_sha256: 9ed89d208b44e3b1299dbc8c869a9f4eeca0e2c5cd756ef95874fd013912d1bc
+revision_sha256: ef0572ecd8519a38cb2771447de809d3927952cc4e92a2bcccaea6bfa4501eed
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -33,7 +33,7 @@ translations:
 
 > Proposto pela Comissão Europeia em 4 de março de 2026, o IAA ainda não foi adotado nem promulgado como lei. Em 14 de dezembro de 2026, as comissões conjuntas competentes quanto à matéria de fundo do Parlamento (INTA, ITRE e IMCO) votaram e apresentaram o relatório A10-0349/2026; após comunicação ao abrigo do artigo 72.º em 15 de dezembro, o plenário do Parlamento Europeu confirmou o mandato de negociação das comissões em 17 de dezembro de 2026, por 318 votos a favor, 185 contra e 20 abstenções. O estado oficial do processo da UE permanece a aguardar a posição do Parlamento em primeira leitura, enquanto a confirmação de um mandato de negociação do Conselho após 3 de dezembro de 2026 permanece por verificar.
 
-O Regulamento Acelerador Industrial da UE (EU Industrial Accelerator Act, IAA; processo 2026/0068(COD), proposta COM(2026)100) é uma proposta legislativa de política industrial da União Europeia adotada pela Comissão Europeia em 4 de março de 2026 para expandir a capacidade industrial transformadora europeia e a descarbonização industrial. Na sequência das recomendações do relatório Draghi e do Pacto da Indústria Limpa (Clean Industrial Deal), visa aumentar a quota da indústria transformadora…
+O Regulamento Acelerador Industrial da UE (EU Industrial Accelerator Act, IAA, procedimento 2026/0068(COD), proposta COM(2026)100) é uma proposta legislativa de política industrial da União Europeia adotada pela Comissão Europeia em 4 de março de 2026 para expandir a capacidade de produção transformadora europeia e a descarbonização industrial. Seguindo as recomendações do relatório Draghi e o Pacto da Indústria Limpa (Clean Industrial Deal), tem como meta aumentar a participação da indústria transformadora no PIB da UE de 14,3% em 2024 para 20% até 2035 por meio de critérios de contratação pública e subsídios para produtos fabricados na UE (Made in EU) e de baixo carbono, licenciamento mais rápido e condições para grandes investimentos diretos estrangeiros estratégicos.
 
 **Também conhecido como:** IAA, Industrial Accelerator Act, COM(2026)100, 2026/0068(COD)
 
@@ -165,7 +165,7 @@ A nota de política da Bruegel de maio de 2026 argumentou que regras baseadas na
 
 ## Citar esta página
 
-Mimirwiki. "Regulamento Acelerador Industrial da UE (EU Industrial Accelerator Act)." Versão 9ed89d20, 2026-12-24. https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act
+Mimirwiki. "Regulamento Acelerador Industrial da UE (EU Industrial Accelerator Act)." Versão ef0572ec, 2026-12-24. https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act)

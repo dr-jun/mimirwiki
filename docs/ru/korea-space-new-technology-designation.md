@@ -1,10 +1,10 @@
 ---
 title: "Система присвоения статуса космических новых технологий Южной Кореи"
-subtitle: "Программа сертификации отечественных космических технологий Корейского аэрокосмического управления (KASA), по итогам которой 25 ноября 2026 года присвоены четыре статуса третьего раунда, в том числе статус в области космической…"
+subtitle: "Сертификационная программа Корейского аэрокосмического управления (KASA) для отечественных космических технологий, присудившая четыре статуса третьего раунда, включая космобиологию, 25 ноября 2026 года"
 canonical_url: https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation
 language: ru
 page_class: concept
-revision_sha256: 59e52f8b90a215e60c1526f269b0016a8ba2541c6b8a914a9a0074e313458cea
+revision_sha256: c220532e1e15b19f8b45549c7572cdf35d3ac382ec7625a9e3b564007ac6840f
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -116,7 +116,7 @@ KASA присвоило статус компактному блоку SAR-си�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Система присвоения статуса космических новых технологий Южной Кореи." Версия 59e52f8b, 2026-11-28. https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation
+Mimirwiki. "Система присвоения статуса космических новых технологий Южной Кореи." Версия c220532e, 2026-11-28. https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation](https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation)

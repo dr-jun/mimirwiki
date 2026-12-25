@@ -4,7 +4,7 @@ subtitle: "ऑल्स्टन (ZIP 02134) में प्रलेखित 
 canonical_url: https://mimirwiki.com/hi/wiki/cafes-in-allston
 language: hi
 page_class: anchor
-revision_sha256: ca722d21157b840267caed87257426de29729c3c060e590b39806e23868650f9
+revision_sha256: a956f8559c0c51d82a728430a19f60c1b2b6a6d825ca4268027b7120b61f9f90
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 17
@@ -33,7 +33,7 @@ translations:
 
 > इस निर्देशिका में प्रलेखित ऑल्स्टन (ZIP 02134) के कैफ़े में 14 स्वतंत्र और क्षेत्रीय प्रतिष्ठान (@UNION, Blank Street Coffee, Cafe Brazil Bakery, Cafe Weekend, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement Coffeehouse, Phin Coffee House, Revival Cafe + Kitchen, Sofra Bakery, Swissbäkers, Turkish Lazuri Cafe & Bakery, और Yoma Myanmar Tea Cafe) तथा चेन और टी शॉप शामिल हैं। Cafe Weekend अपनी संचालन टीम Sanbada और Jinjee के साथ साझा करता है।
 
-ऑल्स्टन (बोस्टन ZIP कोड 02134) के कैफ़े में हार्वर्ड एवेन्यू (Harvard Avenue), ब्राइटन एवेन्यू (Brighton Avenue), कॉमनवेल्थ एवेन्यू (Commonwealth Avenue), कैम्ब्रिज स्ट्रीट (Cambridge Street), नॉर्थ बीकन स्ट्रीट (North Beacon Street) और वेस्टर्न एवेन्यू (Western Avenue) के आसपास स्थित स्वतंत्र कॉफ़ीहाउस, बेकरी-कैफ़े, ब्रंच कैफ़े, तुर्की और वियतनामी स्पेशलिटी कॉफ़ी शॉप, टी कैफ़े और राष्ट्रीय कॉफ़ी चेन शामिल हैं। यह तटस्थ निर्देशिका बिना किसी रैंकिंग, रेटिंग या सिफ़ारिश के चेन, टी शॉप और बेकरी…
+ऑल्स्टन में कैफ़े (बोस्टन पिन कोड 02134) में हार्वर्ड एवेन्यू (Harvard Avenue), ब्राइटन एवेन्यू (Brighton Avenue), कॉमनवेल्थ एवेन्यू (Commonwealth Avenue), कैम्ब्रिज स्ट्रीट (Cambridge Street), नॉर्थ बीकन स्ट्रीट (North Beacon Street) और वेस्टर्न एवेन्यू (Western Avenue) के किनारे एकत्रित स्वतंत्र कॉफ़ीहाउस, बेकरी-कैफ़े, ब्रंच कैफ़े, तुर्की और वियतनामी स्पेशलिटी कॉफ़ी की दुकानें, चाय कैफ़े और राष्ट्रीय कॉफ़ी श्रृंखलाएँ शामिल हैं। यह तटस्थ निर्देशिका सिटी ऑफ़ बोस्टन लाइसेंसिंग बोर्ड (City of Boston Licensing Board) के रिकॉर्ड (पिन कोड 02134, 2026-12-23 को जाँचा गया) से प्रलेखित 14 स्वतंत्र और क्षेत्रीय कैफ़े को श्रृंखला, चाय और बेकरी सूचियों के साथ वर्णानुक्रम में सूचीबद्ध करती है, जिसमें कोई रैंकिंग, रेटिंग या अनुशंसा शामिल नहीं है।
 
 **अन्य नाम:** ऑल्स्टन के कैफ़े, ऑल्स्टन में कॉफ़ी शॉप, Cafes in Allston
 
@@ -154,7 +154,7 @@ Boston.com (2026-03-18) के अनुसार, Cafe Weekend (120 Harvard Ave
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ऑल्स्टन में कैफ़े." संस्करण ca722d21, 2026-12-23. https://mimirwiki.com/hi/wiki/cafes-in-allston
+Mimirwiki. "ऑल्स्टन में कैफ़े." संस्करण a956f855, 2026-12-23. https://mimirwiki.com/hi/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/cafes-in-allston](https://mimirwiki.com/hi/wiki/cafes-in-allston)

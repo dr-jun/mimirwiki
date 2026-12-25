@@ -4,7 +4,7 @@ subtitle: "Programa anual de divulgación pública en Nochebuena operado por el 
 canonical_url: https://mimirwiki.com/es/wiki/norad-tracks-santa
 language: es
 page_class: entity
-revision_sha256: c7495f07ddbd166ea09260e34e3647cf2b50a7b39e9cb4cfd7936f42d4217ac7
+revision_sha256: 5fdb70d886867f376d38b1ef7ceb969050076b566e7df2f420f503c19538e9d4
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > A partir del 1 de diciembre de cada año en noradsanta.org (en nueve idiomas), NORAD sigue a Santa realiza un seguimiento en vivo el 24 de diciembre mediante aplicaciones móviles, redes sociales y una línea telefónica atendida por voluntarios en el 1-877-HI-NORAD (1-877-446-6723). En 2026, operadores en vivo atienden llamadas desde las 4:00 a. m. hasta la medianoche MST (con traducción virtual en más de 200 idiomas), seguidos por actualizaciones de voz automatizadas hasta las 3:00 a. m. MST del 25 de diciembre.
 
-NORAD sigue a Santa (en inglés, NORAD Tracks Santa) es un programa anual de divulgación pública en Nochebuena operado por el Mando Norteamericano de Defensa Aeroespacial (NORAD, por sus siglas en inglés), una organización militar binacional de Estados Unidos y Canadá, que presenta un seguimiento ficticio en tiempo real del vuelo de Santa Claus alrededor del mundo utilizando terminología real de defensa aérea. Originado en 1955 bajo el CONAD, predecesor del NORAD, el año 2026 marca su 71.º…
+NORAD sigue a Santa es un programa anual de difusión pública de Nochebuena operado por el Comando de Defensa Aeroespacial de América del Norte (NORAD), una organización militar binacional de Estados Unidos y Canadá, que presenta un seguimiento ficticio en tiempo real del vuelo de Papá Noel alrededor del mundo utilizando terminología real de defensa aérea. Originado en 1955 bajo el predecesor de NORAD, CONAD, el año 2026 marca su 71.º aniversario según lo declarado por NORAD.
 
 **También conocido como:** NORAD Tracks Santa, Rastreador de Santa del NORAD, Rastreador de Santa 2026, Mission Behind the Magic
 
@@ -142,7 +142,7 @@ DVIDS señala que, además de llamar al 1-877-HI-NORAD, una opción de llamadas 
 
 ## Citar esta página
 
-Mimirwiki. "NORAD sigue a Santa." Versión c7495f07, 2026-12-24. https://mimirwiki.com/es/wiki/norad-tracks-santa
+Mimirwiki. "NORAD sigue a Santa." Versión 5fdb70d8, 2026-12-24. https://mimirwiki.com/es/wiki/norad-tracks-santa
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/norad-tracks-santa](https://mimirwiki.com/es/wiki/norad-tracks-santa)

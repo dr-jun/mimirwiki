@@ -4,7 +4,7 @@ subtitle: "Fornecedora norte-americana de pós-venda para aviação em supriment
 canonical_url: https://mimirwiki.com/pt/wiki/aar-corp
 language: pt
 page_class: entity
-revision_sha256: f7fbddd437da9d493e5da626e47e6d3e507c23d077d424c91b179f34e54d9ab0
+revision_sha256: 8e68c18fc45e59553883cf8ec3dbc179328eb01a6c5d70a709d8c55c0149c52e
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > No ano fiscal de 2026 (encerrado em 31 de maio de 2026), a AAR registrou vendas de US$ 3,3 bilhões (+19% na comparação anual) e EBITDA ajustado de US$ 401 milhões. Em 22 de dezembro de 2026, a AAR concluiu a aquisição de uma participação acionária majoritária de 65% na MRO Holdings por aproximadamente US$ 1,7 bilhão (valor da empresa implícito de US$ 4,0 bilhões), integrando mais de 10.000 funcionários e estabelecendo uma meta corporativa de aproximadamente US$ 75 milhões em sinergias de custos recorrentes (run-rate) até o final do ano fiscal de 2030.
 
-A AAR Corp. (estilizada como AAR CORP.; NYSE: AIR) é uma empresa norte-americana de pós-venda aeroespacial e de defesa sediada em Wood Dale, Illinois (próximo ao Aeroporto Internacional O'Hare de Chicago), que fornece suprimento de peças aeronáuticas, manutenção, reparo e revisão geral (MRO), engenharia, software de aviação e soluções governamentais em mais de 20 países. Fundada por Ira A. Eichner em agosto de 1955 como fornecedora de rádios e equipamentos aeronáuticos, atende companhias…
+A AAR Corp. (estilizada como AAR CORP.; NYSE: AIR) é uma empresa norte-americana do mercado de reposição aeroespacial e de defesa sediada em Wood Dale, Illinois (perto do Aeroporto Internacional O'Hare de Chicago), que oferece fornecimento de peças de aeronaves, manutenção, reparo e revisão geral (MRO), engenharia, software de aviação e soluções governamentais em mais de 20 países. Fundada por Ira A. Eichner em agosto de 1955 como fornecedora de rádios e equipamentos para aeronaves, atende companhias aéreas comerciais, fabricantes de equipamentos originais (OEMs) e governos.
 
 **Também conhecido como:** AAR, AAR CORP., NYSE: AIR, Allen Aircraft Radio
 
@@ -142,7 +142,7 @@ Ira A. Eichner constituiu a empresa na região de Chicago em 25 de agosto de 195
 
 ## Citar esta página
 
-Mimirwiki. "AAR Corp.." Versão f7fbddd4, 2026-12-23. https://mimirwiki.com/pt/wiki/aar-corp
+Mimirwiki. "AAR Corp.." Versão 8e68c18f, 2026-12-23. https://mimirwiki.com/pt/wiki/aar-corp
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/aar-corp](https://mimirwiki.com/pt/wiki/aar-corp)

@@ -4,7 +4,7 @@ subtitle: "Linee guida statutarie della Gran Bretagna che disciplinano la ripart
 canonical_url: https://mimirwiki.com/it/wiki/uk-tipping-code-of-practice
 language: it
 page_class: entity
-revision_sha256: 9935dd2f05a81106d4b130cd29c200b03f8547c17756008e8aad6b97f17a360e
+revision_sha256: a835aa949a109bc2053ffa089fcdce01b0000229c9119abb5e047513c13acff2
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Il Codice di condotta statutario del Regno Unito sulla distribuzione equa e trasparente delle mance stabilisce standard statutari per i datori di lavoro in Inghilterra, Scozia e Galles (esclusa l'Irlanda del Nord) sulla ripartizione delle mance senza trattenute. Una versione riveduta, pubblicata il 22 dicembre 2026 ed efficace dal 1° gennaio 2027, introduce la consultazione obbligatoria dei lavoratori, sintesi anonime dei riscontri e revisioni triennali delle politiche aziendali.
 
-Il Codice di condotta statutario del Regno Unito sulla distribuzione equa e trasparente delle mance (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) è una linea guida statutaria emanata ai sensi delle sezioni 27P e 27Q dell'Employment Rights Act 1996 (inserite dalla sezione 9 dell'Employment (Allocation of Tips) Act 2023) per promuovere l'equità e la trasparenza nel modo in cui i datori di lavoro gestiscono mance, gratifiche e costi di servizio ammissibili. Si…
+Il Codice di condotta statutario del Regno Unito sulla distribuzione equa e trasparente delle mance (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) è una guida statutaria emanata ai sensi delle sezioni 27P e 27Q dell'Employment Rights Act 1996 (inserite dalla sezione 9 dell'Employment (Allocation of Tips) Act 2023) per promuovere l'equità e la trasparenza nel modo in cui i datori di lavoro gestiscono mance, gratifiche e costi di servizio idonei. Si applica a Inghilterra, Scozia e Galles, e non si applica nell'Irlanda del Nord, dove la legislazione sulle mance è devoluta. Il codice originale è stato pubblicato il 29 luglio 2024 e ritirato il 23 dicembre 2026 prima di un codice rivisto pubblicato il 22 dicembre 2026 in seguito all'Employment Rights Act 2025. Entrando in vigore venerdì 1° gennaio 2027, il codice rivisto aggiunge la consultazione obbligatoria dei lavoratori, sintesi anonimizzate dei feedback e l'obbligo di riesaminare le politiche scritte sulle mance almeno una volta ogni tre anni.
 
 **Noto anche come:** Codice di condotta sulle mance (Tipping Code of Practice), Codice di condotta riveduto sulla distribuzione equa e trasparente delle mance, Codice dell'Allocation of Tips Act 2023
 
@@ -136,7 +136,7 @@ No. Ai sensi dell'Employment (Allocation of Tips) Act 2023, come chiarito dall'A
 
 ## Cita questa pagina
 
-Mimirwiki. "Codice di condotta statutario del Regno Unito sulla distribuzione equa e trasparente delle mance." Versione 9935dd2f, 2026-12-23. https://mimirwiki.com/it/wiki/uk-tipping-code-of-practice
+Mimirwiki. "Codice di condotta statutario del Regno Unito sulla distribuzione equa e trasparente delle mance." Versione a835aa94, 2026-12-23. https://mimirwiki.com/it/wiki/uk-tipping-code-of-practice
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/it/wiki/uk-tipping-code-of-practice)

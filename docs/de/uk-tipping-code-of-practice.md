@@ -1,10 +1,10 @@
 ---
-title: "Gesetzlicher Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern (UK…"
+title: "Gesetzlicher Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern"
 subtitle: "Gesetzlicher Leitfaden für Großbritannien zur fairen Aufteilung, zu schriftlichen Richtlinien und zur Konsultation bei Trinkgeldern"
 canonical_url: https://mimirwiki.com/de/wiki/uk-tipping-code-of-practice
 language: de
 page_class: entity
-revision_sha256: c1f698ce12a1b12f8abc86513169615f0fca63c4886e31a2f375920e36b36e9b
+revision_sha256: 05f82119be07c412f8a9da46a2e1b13e9cadec8d8737de83805af59d0cf83de4
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -29,11 +29,11 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/de/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/de/wiki/uk-tipping-code-of-practice)
 
-# Gesetzlicher Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern (UK…
+# Gesetzlicher Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern
 
 > Der Gesetzliche Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern legt für Arbeitgeber in England, Schottland und Wales (ohne Nordirland) gesetzliche Standards für die abzugsfreie Aufteilung von Trinkgeldern fest. Ein am 22. Dezember 2026 veröffentlichter überarbeiteter Kodex tritt am 1. Januar 2027 in Kraft und ergänzt verbindliche Beschäftigtenkonsultationen, anonymisierte Rückmeldungszusammenfassungen sowie dreijährliche Richtlinienüberprüfungen.
 
-Der Gesetzliche Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) ist ein gesetzlicher Leitfaden, der gemäß den Abschnitten 27P und 27Q des Employment Rights Act 1996 (eingefügt durch Abschnitt 9 des Employment (Allocation of Tips) Act 2023) erlassen wurde, um Fairness und Transparenz beim Umgang der Arbeitgeber mit anspruchsberechtigten Trinkgeldern, Zuwendungen und…
+Der Gesetzliche Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) ist ein gesetzlicher Leitfaden, der gemäß den Abschnitten 27P und 27Q des Arbeitsrechtsgesetzes von 1996 (Employment Rights Act 1996, eingefügt durch Abschnitt 9 des Beschäftigungsgesetzes (Zuweisung von Trinkgeldern) von 2023, Employment (Allocation of Tips) Act 2023) erlassen wurde, um Fairness und Transparenz beim Umgang von Arbeitgebern mit anrechnungsfähigen Trinkgeldern, Zuwendungen und Servicegebühren zu fördern. Er gilt für England, Schottland und Wales, jedoch nicht in Nordirland, wo die Gesetzgebung zu Trinkgeldern dezentralisiert ist. Der ursprüngliche Kodex wurde am 29. Juli 2024 veröffentlicht und am 23. Dezember 2026 im Vorfeld eines überarbeiteten Kodex zurückgezogen, der nach dem Arbeitsrechtsgesetz von 2025 (Employment Rights Act 2025) am 22. Dezember 2026 veröffentlicht wurde. Der überarbeitete Kodex tritt am Freitag, dem 1. Januar 2027, in Kraft und ergänzt eine verpflichtende Konsultation der Arbeitnehmer, anonymisierte Feedback-Zusammenfassungen sowie die Anforderung, schriftliche Trinkgeldrichtlinien mindestens alle drei Jahre zu überprüfen.
 
 **Auch bekannt als:** Verhaltenskodex für Trinkgelder (Tipping Code of Practice), Revised Code of Practice on Fair and Transparent Distribution of Tips, Kodex zum Trinkgeldverteilungsgesetz 2023 (Allocation of Tips Act 2023 Code)
 
@@ -136,7 +136,7 @@ Nein. Nach dem Employment (Allocation of Tips) Act 2023, wie von Acas erläutert
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Gesetzlicher Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern (UK…." Version c1f698ce, 2026-12-23. https://mimirwiki.com/de/wiki/uk-tipping-code-of-practice
+Mimirwiki. "Gesetzlicher Verhaltenskodex des Vereinigten Königreichs zur fairen und transparenten Verteilung von Trinkgeldern." Version 05f82119, 2026-12-23. https://mimirwiki.com/de/wiki/uk-tipping-code-of-practice
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/de/wiki/uk-tipping-code-of-practice)

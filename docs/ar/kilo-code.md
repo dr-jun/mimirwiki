@@ -4,7 +4,7 @@ subtitle: "منصة هندسة وكلاء الذكاء الاصطناعي مفت
 canonical_url: https://mimirwiki.com/ar/wiki/kilo-code
 language: ar
 page_class: entity
-revision_sha256: 24e495ed2fa010764924c94d14f9032e530b95471c83812615edfbf5930cb65e
+revision_sha256: 3e8d42e97285988cbb4a52864d78462427c02c790b3b9aaa3b9f44237478822e
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 12
@@ -33,7 +33,7 @@ translations:
 
 > تُعد Kilo Code (حالياً Kilo by Anaconda) منصة وكيل برمجة بالذكاء الاصطناعي غير مقيدة بنموذج محدد، أُطلقت في مارس 2025 واستحوذت عليها شركة Anaconda في 2026-07-15. وتعمل عبر VS Code، وJetBrains، وواجهة سطر الأوامر (CLI)، والسحابة، وSlack، وتطبيق Kilo Desktop المتاح للجمهور العام. وحتى تاريخ 2026-12-24، يخضع مستودع `Kilo-Org/kilocode` لرخصة MIT، في حين يُتاح مصدر `Kilo-Org/kilo-desktop` بموجب رخصة OCVSAL 1.0.
 
-تُعد Kilo Code (التي تحمل العلامة التجارية Kilo by Anaconda) وكيل برمجة يعمل بالذكاء الاصطناعي ومنصة للهندسة الوكيلية أُطلقت في مارس 2025، وتعمل عبر VS Code، وبيئات التطوير المتكاملة JetBrains، وواجهة سطر الأوامر في الطرفية (CLI)، والوكلاء السحابيين، وSlack، وGitHub، وتطبيقات الهواتف المحمولة، وتطبيق سطح المكتب الأصيل Kilo Desktop. وتوفر المنصة وصولاً غير مقيد بنموذج محدد إلى أكثر من 500 نموذج مستضاف (وفقاً لإحصاءات أعلنتها الشركة حتى تاريخ 2026-12-24)، مع دعم مفاتيح واجهة برمجة التطبيقات…
+Kilo Code (الذي يحمل العلامة التجارية Kilo by Anaconda) هو وكيل برمجة بالذكاء الاصطناعي ومنصة هندسة وكيلية أُطلقت في مارس 2025 وتعمل عبر VS Code، وبيئات التطوير المتكاملة JetBrains IDEs، وواجهة سطر الأوامر في الطرفية (CLI)، والوكلاء السحابيين، وSlack، وGitHub، وتطبيقات الهواتف المحمولة، وتطبيق سطح المكتب الأصلي Kilo Desktop. يوفر وصولاً غير مقيد بنموذج محدد إلى أكثر من 500 نموذج مستضاف (وهو عدد أعلنته الشركة حتى تاريخ 2026-12-24)، ومفاتيح واجهة برمجة التطبيقات (API) التي يوفرها المستخدم، وتشغيل النماذج محلياً. يحمل مستودعه الأساسي `Kilo-Org/kilocode` رخصة MIT، بينما يستخدم `Kilo-Org/kilo-desktop` رخصة OCVSAL 1.0 متاحة المصدر. وفي 2026-07-15، أعلنت شركة Anaconda استحواذها على Kilo Code بشروط مالية غير معلنة.
 
 **يُعرف أيضاً بـ:** Kilo, Kilo by Anaconda, Kilo Desktop, Kilo-Org/kilocode
 
@@ -156,7 +156,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Kilo Code." الإصدار 24e495ed, 2026-12-24. https://mimirwiki.com/ar/wiki/kilo-code
+Mimirwiki. "Kilo Code." الإصدار 3e8d42e9, 2026-12-24. https://mimirwiki.com/ar/wiki/kilo-code
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/kilo-code](https://mimirwiki.com/ar/wiki/kilo-code)

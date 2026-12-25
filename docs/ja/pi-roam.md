@@ -4,7 +4,7 @@ subtitle: "EarendilによるAIエージェント向けの実験的なオープ�
 canonical_url: https://mimirwiki.com/ja/wiki/pi-roam
 language: ja
 page_class: entity
-revision_sha256: bbe3af0f72ff44e5aa2ef64dbfe571c6d062ca25c3c949968a3ba444b08f7e88
+revision_sha256: a0f34df2ca819e675234f50929035c453e790695e1c59e54163eff6f8b87e40b
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -137,7 +137,7 @@ Earendil Inc.はこのエコシステムを手がけるウィーン拠点のパ�
 ## 年表
 
 - 2025-08-09: `earendil-works/pi`のGitHubリポジトリが作成される。 [7]
-- 2026-04-01: TechCrunchおよびBeantownMVが報じた、Pi開発者のMario ZechnerがPiとともにEarendilへ参画した月。 [1][2]
+- 2026-04: Piの開発者Mario Zechnerが、PiとともにEarendilに加わった。 [1][2]
 - 2026-07-08: Databricksが、Pi、Claude Code、Codexなどのハーネスを比較する社内のコーディングエージェント・ベンチマークを公開。 [9]
 - 2026-12-03: 研究者らが、4つのベンチマークでClaude Code、Codex、Piを比較したHarnessTaxプレプリント（`arXiv:2612.05657`）を投稿。 [8]
 - 2026-12-21: EarendilがPi Roamをパブリックアルファ版として公開し、2,500万ドルのシードラウンドを発表。 [1][3]
@@ -156,7 +156,7 @@ Earendil Inc.はこのエコシステムを手がけるウィーン拠点のパ�
 
 ## このページを引用する
 
-Mimirwiki. "Pi Roam." 版 bbe3af0f, 2026-12-24. https://mimirwiki.com/ja/wiki/pi-roam
+Mimirwiki. "Pi Roam." 版 a0f34df2, 2026-12-24. https://mimirwiki.com/ja/wiki/pi-roam
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/pi-roam](https://mimirwiki.com/ja/wiki/pi-roam)

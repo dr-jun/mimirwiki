@@ -4,7 +4,7 @@ subtitle: "Proyecto de ley bipartidista de EE. UU. que endurece las exportacione
 canonical_url: https://mimirwiki.com/es/wiki/export-controls-modernization-act
 language: es
 page_class: entity
-revision_sha256: c9e4cf35551ff248171df5a4589ec3154e56401cced8e0e3ec44adfc9072a2b2
+revision_sha256: ee92f1f317f0bf30148b1b35f48d49a93c52bde5959aadfb45c865e78d0a09e2
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > Después de que el Senado aprobara el proyecto S. 6088 por consentimiento unánime el 20 de diciembre de 2026 y la Cámara de Representantes lo aprobara por 331 votos a favor y 0 en contra el 21 de diciembre (votación nominal 382), el proyecto de ley de siete secciones pasó al presidente Donald Trump. Al 24 de diciembre de 2026, Trump no ha firmado ni vetado la medida; dijo a los periodistas "Ya veremos" ("We'll see") y planteó preocupaciones sobre su impacto en la industria durante una entrevista con The Wall Street Journal. Por separado, según informes, ASML planea realizar gestiones de cabildeo sobre las normas de mantenimiento, NPR informó sobre normas estancadas en la BIS, y EE. UU. y China extendieron una tregua comercial hasta el 10 de julio de 2027.
 
-La Ley de Modernización de los Controles de Exportación de 2026 (Export Controls Modernization Act of 2026, S. 6088, 119.º Congreso) es un proyecto de ley federal de los Estados Unidos que enmienda la Ley de Reforma del Control de Exportaciones de 2018 (Export Control Reform Act of 2018) para endurecer la concesión de licencias de exportación, la supervisión del Congreso, la verificación de la ubicación de chips y la alineación con países aliados en equipos de semiconductores dirigida a países…
+La Ley de Modernización de los Controles de Exportación de 2026 (S. 6088, 119.º Congreso) es un proyecto de ley federal de los Estados Unidos que enmienda la Ley de Reforma del Control de las Exportaciones de 2018 para endurecer las licencias de exportación, la supervisión del Congreso, la verificación de la ubicación de chips y la alineación con países aliados sobre equipos de semiconductores dirigidos a países motivo de preocupación. Todavía no ha sido promulgada como ley.
 
 **También conocido como:** S. 6088, Ley de Modernización de los Controles de Exportación (Export Controls Modernization Act), Paquete de control de exportaciones de chips de IA
 
@@ -155,7 +155,7 @@ El 23 de diciembre de 2026, funcionarios estadounidenses anunciaron una prórrog
 
 ## Citar esta página
 
-Mimirwiki. "Ley de Modernización de los Controles de Exportación de 2026 (S. 6088)." Versión c9e4cf35, 2026-12-24. https://mimirwiki.com/es/wiki/export-controls-modernization-act
+Mimirwiki. "Ley de Modernización de los Controles de Exportación de 2026 (S. 6088)." Versión ee92f1f3, 2026-12-24. https://mimirwiki.com/es/wiki/export-controls-modernization-act
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/export-controls-modernization-act](https://mimirwiki.com/es/wiki/export-controls-modernization-act)

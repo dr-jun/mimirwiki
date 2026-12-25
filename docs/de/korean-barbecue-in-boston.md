@@ -4,7 +4,7 @@ subtitle: "Neutrales Nachschlageverzeichnis für Restaurants mit koreanischem Ba
 canonical_url: https://mimirwiki.com/de/wiki/korean-barbecue-in-boston
 language: de
 page_class: anchor
-revision_sha256: b09118eb22bcaf911554d711c360eb8658f1ed05f3df73357c951377944b9d38
+revision_sha256: 0836d99f3bc72623b98cce2c3cb8f8176e968bbd4c463333ebb4503f4ecd486d
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -33,7 +33,7 @@ translations:
 
 > Dieses Verzeichnis dokumentiert sechs Einträge für koreanisches Barbecue im Stadtgebiet von Boston (fünf bestätigt in Betrieb: Gopchang Story, Jinjee, Korean Garden, Naksan BBQ und Omi Korean Grill, zuzüglich Jongro BBQ Market mit aktiver Lizenz, aber unbestätigter Eröffnung) sowie drei Standorte in Nachbargemeinden des Großraums Boston (Koreana, New Jang Su und SURA). Die Formate umfassen vom Personal gegrillte Menüs (Jinjee, Naksan BBQ) sowie AYCE-Selbstgrillen (Omi Korean Grill, SURA). Die Standorte Jinjee, Sanbada und Cafe Weekend in Allston teilen sich ein Betreiberteam.
 
-Koreanisches Barbecue in Boston umfasst Tischgrill-Restaurants innerhalb der Stadtgrenzen von Boston (vorwiegend entlang der Korridore Commonwealth Avenue, Brighton Avenue und Harvard Avenue in Allston und Brighton sowie an der Huntington Avenue nahe der Symphony Hall) und in angrenzenden Gemeinden des Großraums Boston (Greater Boston), darunter Cambridge, Medford und Burlington. Die Konzepte reichen von durch das Servicepersonal am Tisch gegrillten Menüs über selbst gegrillte…
+Koreanisches Barbecue in Boston umfasst Tischgrill-Restaurants innerhalb der Stadtgrenzen der City of Boston (vor allem entlang der Korridore der Commonwealth, Brighton und Harvard Avenue in Allston und Brighton sowie der Huntington Avenue nahe der Symphony Hall) und in benachbarten Gemeinden im Großraum Greater Boston, darunter Cambridge, Medford und Burlington. Die Konzepte reichen von vom Personal gegrillten Menüs über selbst gegrillte À-la-carte-Teilstücke, spezialisiertes Grillen von Innereien und Holzkohlegrillen bis hin zu All-you-can-eat-Angeboten (AYCE). Dieser Artikel führt die in diesem Verzeichnis dokumentierten qualifizierten Betriebe alphabetisch ohne Ranglisten, Bewertungen oder Empfehlungen auf und stützt sich dabei auf Unterlagen des City of Boston Licensing Board (geprüft am 2026-12-23), offizielle Restaurant-Websites und etablierte lokale Berichterstattung; er erhebt keinen Anspruch auf eine vollständige Bestandsaufnahme.
 
 **Auch bekannt als:** Korean BBQ in Boston, Boston KBBQ, 보스턴 코리안 바비큐
 
@@ -144,7 +144,7 @@ Wie am 2026-12-23 geprüft, stellt die offizielle Website von Seoul Jangteo (151
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Koreanisches Barbecue in Boston." Version b09118eb, 2026-12-23. https://mimirwiki.com/de/wiki/korean-barbecue-in-boston
+Mimirwiki. "Koreanisches Barbecue in Boston." Version 0836d99f, 2026-12-23. https://mimirwiki.com/de/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-barbecue-in-boston](https://mimirwiki.com/de/wiki/korean-barbecue-in-boston)

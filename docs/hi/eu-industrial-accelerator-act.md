@@ -4,7 +4,7 @@ subtitle: "'मेड इन ईयू' (Made in EU) और कम-कार्�
 canonical_url: https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
 language: hi
 page_class: concept
-revision_sha256: b4d4f5a88c40128e3c765c2497cb6080a326fe4e3a554443d58b8c14775bf2b9
+revision_sha256: e9a38ccd64ad74c41edf17fe28c9bd06cbe0e81d8758f7f235037b35a7049311
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -33,7 +33,7 @@ translations:
 
 > 4 मार्च 2026 को यूरोपीय आयोग द्वारा प्रस्तावित इस अधिनियम (IAA) को अभी तक कानून के रूप में पारित या अधिनियमित नहीं किया गया है। 14 दिसंबर 2026 को संसद की संयुक्त प्रमुख समितियों (INTA, ITRE और IMCO) ने मतदान कर रिपोर्ट A10-0349/2026 प्रस्तुत की; 15 दिसंबर को नियम 72 (Rule 72) की घोषणा के बाद, यूरोपीय संसद के पूर्ण सत्र ने 17 दिसंबर 2026 को पक्ष में 318, विपक्ष में 185 मतों और 20 अनुपस्थितियों (तटस्थ मतों) के साथ समितियों के वार्ता अधिदेश की पुष्टि की। आधिकारिक ईयू प्रक्रिया की स्थिति प्रथम वाचन में संसद के रुख की प्रतीक्षा में है, जबकि 3 दिसंबर 2026 के बाद परिषद (Council) के वार्ता अधिदेश की पुष्टि असत्यापित बनी हुई है।
 
-ईयू औद्योगिक त्वरक अधिनियम (EU Industrial Accelerator Act, IAA, प्रक्रिया 2026/0068(COD), प्रस्ताव COM(2026)100) यूरोपीय संघ (EU) का एक औद्योगिक-नीति विधायी प्रस्ताव है, जिसे यूरोपीय आयोग (European Commission) ने यूरोपीय विनिर्माण क्षमता और औद्योगिक विकार्बनीकरण (decarbonization) का विस्तार करने के लिए 4 मार्च 2026 को अपनाया था। द्रागी रिपोर्ट (Draghi report) की सिफारिशों और स्वच्छ औद्योगिक समझौते (Clean Industrial Deal) के अनुरूप, यह 'मेड इन ईयू' (Made in EU) तथा कम-कार्बन खरीद एवं सब्सिडी…
+ईयू औद्योगिक त्वरक अधिनियम (EU Industrial Accelerator Act, IAA, प्रक्रिया 2026/0068(COD), प्रस्ताव COM(2026)100) यूरोपीय संघ का एक औद्योगिक-नीति विधायी प्रस्ताव है जिसे यूरोपीय विनिर्माण क्षमता और औद्योगिक डीकार्बोनाइजेशन का विस्तार करने के लिए 4 मार्च 2026 को यूरोपीय आयोग द्वारा अपनाया गया था। द्राघी रिपोर्ट (Draghi report) की सिफारिशों और क्लीन इंडस्ट्रियल डील (Clean Industrial Deal) का अनुसरण करते हुए, इसका लक्ष्य मेड इन ईयू (Made in EU) और कम-कार्बन खरीद एवं सब्सिडी मानदंडों, तेज़ अनुमति प्रक्रिया, और बड़े रणनीतिक प्रत्यक्ष विदेशी निवेशों पर शर्तों के माध्यम से ईयू के सकल घरेलू उत्पाद (GDP) में विनिर्माण की हिस्सेदारी को 2024 के 14.3% से बढ़ाकर 2035 तक 20% करना है।
 
 **अन्य नाम:** IAA, औद्योगिक त्वरक अधिनियम (Industrial Accelerator Act), COM(2026)100, 2026/0068(COD)
 
@@ -165,7 +165,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ईयू औद्योगिक त्वरक अधिनियम (EU Industrial Accelerator Act)." संस्करण b4d4f5a8, 2026-12-24. https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
+Mimirwiki. "ईयू औद्योगिक त्वरक अधिनियम (EU Industrial Accelerator Act)." संस्करण e9a38ccd, 2026-12-24. https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act)

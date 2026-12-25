@@ -4,7 +4,7 @@ subtitle: "Первый специализированный электромо�
 canonical_url: https://mimirwiki.com/ru/wiki/kia-pv5
 language: ru
 page_class: entity
-revision_sha256: 608b42687b19cdbe577c242f88cf64c147f0c2fd5278fea5d0846f9cc98b3ddc
+revision_sha256: 7f1e5adb04e2e2f4622a1bc87355d72e6fd4a957e31a576cff268643f3c6fd30
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > Kia PV5 - первый специализированный электромобиль Kia концепции Platform Beyond Vehicle (PBV) на платформе E-GMP.S, выпускаемый на заводе Hwaseong EVO Plant East. Прием заказов на внутреннем рынке начался 2025-06-10 с моделей Passenger и Cargo Long, а 2026-12-22 линейку пополнил фургон Cargo High-Roof объемом 5 165 литров, доведя число заявленных модификаций до 11.
 
-Kia PV5 - первый специализированный среднеразмерный электромобиль корпорации Kia (Kia Corporation) концепции Platform Beyond Vehicle (PBV), построенный на специализированной архитектуре E-GMP.S (Electric-Global Modular Platform for Service) и выпускаемый на заводе EVO Plant East в комплексе AutoLand Hwaseong в Южной Корее. 10 июня 2025 года (2025-06-10) Kia открыла прием внутренних заказов на 5-местную пассажирскую версию Passenger (2-3-0) и удлиненный фургон Cargo Long, а в конце 2025 года…
+Kia PV5 - первый специализированный среднеразмерный электромобиль концепции Platform Beyond Vehicle (PBV) от Kia Corporation, построенный на специализированной архитектуре E-GMP.S (Electric-Global Modular Platform for Service) и производимый на заводе EVO Plant East комплекса AutoLand Hwaseong в Южной Корее. Kia открыла прием первоначальных внутренних контрактов на 5-местный вариант Passenger (2-3-0) и вариант Cargo Long 2025-06-10, а поставки в Европу начались в конце 2025 года. 2026-12-22 Kia открыла прием внутренних контрактов на PV5 Cargo High-Roof, расширив заявленную линейку PV5 до 11 вариантов, включая модели-доноры и Open Bed.
 
 **Также известно как:** The Kia PV5, PV5 Cargo High-Roof, Kia PBV
 
@@ -176,7 +176,7 @@ Kia PV5 строится на специализированной платфо�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Kia PV5." Версия 608b4268, 2026-12-24. https://mimirwiki.com/ru/wiki/kia-pv5
+Mimirwiki. "Kia PV5." Версия 7f1e5adb, 2026-12-24. https://mimirwiki.com/ru/wiki/kia-pv5
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/kia-pv5](https://mimirwiki.com/ru/wiki/kia-pv5)

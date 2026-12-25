@@ -4,7 +4,7 @@ subtitle: "Fondo público surcoreano dedicado a la compra y reestructuración de
 canonical_url: https://mimirwiki.com/es/wiki/saedoyak-fund
 language: es
 page_class: entity
-revision_sha256: 4125a7fa601f65faa1eb7fb5eeb4ea8d2b1fa51b10c2d0bdab00f64fdfd3c8a4
+revision_sha256: 04929d140cdcfbe9b24854d3b9cf721b8801b7363bb5abc8954e93114ddebf95
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Operado bajo la supervisión de la FSC con KAMCO como gestora de activos, el Fondo Nuevo Salto estimó inicialmente la compra de 16,4 billones de KRW en deuda elegible correspondiente a 1,134 millones de prestatarios, completando una adquisición inicial de 5,4 billones de KRW el 30 de octubre de 2025 y condonando 2,3 billones de KRW (153.000 prestatarios) tras su primera revisión de capacidad de reembolso anunciada el 30 de noviembre de 2026. El 24 de diciembre de 2026, la FSC anunció un paquete de ampliación que eleva los precios de compra para las entidades prestamistas compradoras de deuda, introduce una cuota para la compra de nueva deuda y prorroga hasta finales de 2029 el Fondo de Compra de Deuda Personal Morosa de KAMCO, mientras que tres importantes compradores de deuda expresaron su intención de vender alrededor de 1 billón de KRW (unas 160.000 cuentas de deuda).
 
-El Fondo Nuevo Salto (새도약기금, Saedoyak Fund; en inglés: New Leap Fund) es un fondo de reestructuración de deuda respaldado por el Gobierno de Corea del Sur, puesto en marcha el 1 de octubre de 2025 por la Comisión de Servicios Financieros (Financial Services Commission, FSC) y la Corporación de Gestión de Activos de Corea (Korea Asset Management Corporation, KAMCO) para comprar y resolver deudas morosas no garantizadas a largo plazo de personas físicas y empresarios individuales. Adquiere…
+El Fondo Nuevo Salto (New Leap Fund / Saedoyak Fund, 새도약기금) es un fondo surcoreano de ajuste de deuda respaldado por el gobierno, lanzado el 1 de octubre de 2025 por la Comisión de Servicios Financieros (Financial Services Commission, FSC) y la Corporación de Gestión de Activos de Corea (Korea Asset Management Corporation, KAMCO) para comprar y resolver deudas sin garantía con morosidad a largo plazo mantenidas por particulares y empresarios individuales. Compra deudas sin garantía admisibles vencidas durante siete años o más con un capital de 50 millones de KRW o menos, detiene el cobro en el momento de la compra y aplica condonaciones o reestructuraciones de deuda tras evaluar la capacidad de pago.
 
 **También conocido como:** Saedoyak Fund, New Leap Fund, 새도약기금, Fondo de Ajuste de Deudas Morosas a Largo Plazo
 
@@ -149,7 +149,7 @@ No. El 24 de diciembre de 2026, Hanbit, Zenith y Jinyoung Asset Management Loan 
 
 ## Citar esta página
 
-Mimirwiki. "Fondo Nuevo Salto (New Leap Fund / Saedoyak Fund)." Versión 4125a7fa, 2026-12-24. https://mimirwiki.com/es/wiki/saedoyak-fund
+Mimirwiki. "Fondo Nuevo Salto (New Leap Fund / Saedoyak Fund)." Versión 04929d14, 2026-12-24. https://mimirwiki.com/es/wiki/saedoyak-fund
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/saedoyak-fund](https://mimirwiki.com/es/wiki/saedoyak-fund)

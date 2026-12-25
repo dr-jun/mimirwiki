@@ -4,7 +4,7 @@ subtitle: "Open-Science-Forschungsteam von Mistral AI für Grundlagenforschung u
 canonical_url: https://mimirwiki.com/de/wiki/mistral-discovery
 language: de
 page_class: entity
-revision_sha256: dec76520df403dc99bd53dd23f4c7a42b8b33d64e7a2aa9957b649abbfdaa297
+revision_sha256: 63cf8919c4198f3dd35ea8ecad16043cffd0f9cf563f5cf3bbf71a0f53782ebf
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Mistral Discovery ist eine am 22. Dezember 2026 von Mistral AI vorgestellte Open-Science-Forschungseinheit mit rund einem Dutzend Wissenschaftlern. Sie verbindet Grundlagenforschung mit der Entwicklung von Open-Weight-KI-Modellen, verweist auf noch nicht begutachtete Physik-Preprints mit der École Polytechnique und baut auf Partnerschaften auf, darunter eine Absichtserklärung mit dem CERN statt eines formellen Entwicklungsvertrags.
 
-Mistral Discovery ist ein auf Open Science ausgerichtetes Forschungsteam sowie eine Partnerschaftseinheit innerhalb des französischen KI-Unternehmens Mistral AI, die am 22. Dezember 2026 öffentlich vorgestellt wurde. Das Team bringt Fachwissenschaftler, KI-Forscher und Ingenieure zusammen, um naturwissenschaftliche Grundlagenforschung zu betreiben und komplexe wissenschaftliche Fragestellungen in die Entwicklung von Modellen mit offenen Gewichten (Open-Weight-Modellen), Datensätzen und…
+Mistral Discovery ist ein Open-Science-Forschungsteam und eine Partnerschaftseinheit innerhalb des französischen Unternehmens für künstliche Intelligenz Mistral AI, die am 22. Dezember 2026 öffentlich bekannt gegeben wurde. Das Team bringt Fachwissenschaftler, KI-Forscher und Ingenieure zusammen und konzentriert sich auf die Durchführung wissenschaftlicher Grundlagenforschung sowie auf die Nutzung schwieriger wissenschaftlicher Probleme zur Gestaltung von Modellen mit offenen Gewichten, Datensätzen und Rechenwerkzeugen. Beim Start gab Mistral an, dass das Team aus etwa einem Dutzend Wissenschaftlern bestand, die bereits seit mehreren Monaten tätig waren, wobei geplant sei, im darauffolgenden Jahr erheblich zu expandieren. Zu den frühen Arbeiten gehören Physik-Preprints, die in Zusammenarbeit mit der École Polytechnique erstellt wurden und sich noch vor dem Peer-Review befinden, sowie eine mit dem CERN unterzeichnete Absichtserklärung.
 
 **Auch bekannt als:** Mistral Discovery Team, 미스트랄 디스커버리
 
@@ -127,7 +127,7 @@ In den mit Stand vom 23. Dezember 2026 gesichteten Quellen wurde keine unabhäng
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Mistral Discovery." Version dec76520, 2026-12-23. https://mimirwiki.com/de/wiki/mistral-discovery
+Mimirwiki. "Mistral Discovery." Version 63cf8919, 2026-12-23. https://mimirwiki.com/de/wiki/mistral-discovery
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/mistral-discovery](https://mimirwiki.com/de/wiki/mistral-discovery)

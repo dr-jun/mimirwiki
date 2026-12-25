@@ -1,10 +1,10 @@
 ---
-title: "Südkoreanisches System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln (National Essential Medicines Stable…"
+title: "Südkoreanisches System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln"
 subtitle: "Öffentlich-private Versorgungsstruktur, erweitert durch das novellierte Arzneimittelgesetz (Pharmaceutical Affairs Act) im November 2026"
 canonical_url: https://mimirwiki.com/de/wiki/korea-essential-medicines-supply
 language: de
 page_class: entity
-revision_sha256: 7a01d21529e925d06ac4471c35defbbe5bd5f1f86b18fbdde0780919a5098e3e
+revision_sha256: 367c330ec54ba35ea4570d55b737a500f2203fc710e7c1819474d13cef065210
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -29,11 +29,11 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/de/wiki/korea-essential-medicines-supply](https://mimirwiki.com/de/wiki/korea-essential-medicines-supply)
 
-# Südkoreanisches System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln (National Essential Medicines Stable…
+# Südkoreanisches System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln
 
 > Nach der novellierten Fassung des Arzneimittelgesetzes (Gesetz Nr. 21109, verkündet am 11. November 2025, in Kraft ab dem 12. November 2026) wurde der bislang staatlich geprägte Rat zu einem öffentlich-privaten Gremium erweitert. Dieses umfasst Hersteller, Importeure, Großhändler, verschreibende und abgebende Stellen sowie Patientengruppen. Die erste Vollsitzung fand am 27. November 2026 statt. Die Beratungen erstrecken sich nun über die benannten unentbehrlichen Arzneimittel hinaus auch auf Arzneimittel, deren stabile Versorgung wegen vorübergehender Nachfragesprünge gefährdet ist.
 
-Das südkoreanische System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln ist ein öffentlich-privater Governance-Rahmen unter Federführung des Ministeriums für Lebensmittel- und Arzneimittelsicherheit (Ministry of Food and Drug Safety, MFDS) und des Gesundheitsministeriums (Ministry of Health and Welfare, MOHW). Er benennt Arzneimittel, die für die öffentliche Gesundheit unverzichtbar sind, überwacht deren Versorgung und stabilisiert sie, da der Markt allein deren verlässliche…
+Das Südkoreanische System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln ist ein öffentlich-privater Steuerungsrahmen unter der Leitung des Ministeriums für Lebensmittel- und Arzneimittelsicherheit (MFDS) sowie des Ministeriums für Gesundheit und Soziales (MOHW), um für die öffentliche Gesundheit unentbehrliche Arzneimittel, die der Markt allein möglicherweise nicht zuverlässig bereitstellt, auszuweisen, zu überwachen und ihre Versorgung zu stabilisieren.
 
 **Auch bekannt als:** 국가필수의약품 안정공급 체계, 국가필수의약품 안정공급 협의회, MFDS-26-245
 
@@ -133,7 +133,7 @@ Nein. Es handelt sich ausschließlich um allgemeine Informationen zur Gesundheit
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Südkoreanisches System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln (National Essential Medicines Stable…." Version 7a01d215, 2026-12-22. https://mimirwiki.com/de/wiki/korea-essential-medicines-supply
+Mimirwiki. "Südkoreanisches System zur stabilen Versorgung mit unentbehrlichen Arzneimitteln." Version 367c330e, 2026-12-22. https://mimirwiki.com/de/wiki/korea-essential-medicines-supply
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-essential-medicines-supply](https://mimirwiki.com/de/wiki/korea-essential-medicines-supply)

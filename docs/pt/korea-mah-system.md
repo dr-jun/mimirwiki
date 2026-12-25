@@ -4,7 +4,7 @@ subtitle: "Proposta de reforma da Lei de Assuntos Farmacêuticos da Coreia do Su
 canonical_url: https://mimirwiki.com/pt/wiki/korea-mah-system
 language: pt
 page_class: concept
-revision_sha256: 4307297bc47928c5c17395dc105ca4d78a0a08d34050128bc6d3ffcc1043d1da
+revision_sha256: 40d1db2e5f8e1dc5a199304e3c99424ffc3dab55c428b8aff81c4077adf5cfcc
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Em 24 de dezembro de 2026, nenhuma reformulação do sistema MAH havia sido adotada ou promulgada na Coreia do Sul; o tema encontra-se na fase de relatório final de pesquisa encomendada. Um estudo solicitado pelo Ministério de Segurança Alimentar e Farmacêutica (MFDS), concluído em novembro de 2026 pela Fundação de Cooperação Indústria-Academia da Universidade Dongguk, propôs permitir que desenvolvedores qualificados realizem testes diretos de qualidade de lotes e decisões de conformidade, mantendo a aprovação final de liberação do lote com a CMO como medida transitória. Os relatórios citados não confirmam a apresentação de nenhum projeto de emenda na Assembleia Nacional.
 
-A discussão sobre o sistema de Detentor da Autorização de Introdução no Mercado (Marketing Authorization Holder - MAH) na Coreia do Sul refere-se a propostas de reforma da Lei de Assuntos Farmacêuticos (약사법) destinadas a permitir que empresas biofarmacêuticas focadas em pesquisa e desenvolvimento, sem instalações fabris próprias, detenham autoridade legal mais ampla e responsabilidade direta pelo controle de qualidade de medicamentos terceirizados para organizações de fabricação por contrato…
+A discussão sobre o Sistema de Detentor da Autorização de Introdução no Mercado (MAH) na Coreia do Sul refere-se às reformas propostas para a Lei de Assuntos Farmacêuticos (약사법), destinadas a permitir que empresas biofarmacêuticas focadas em pesquisa e desenvolvimento e sem fábricas próprias detenham uma autoridade legal mais ampla e responsabilidade direta pelo controle de qualidade dos medicamentos cuja produção terceirizam para organizações de fabricação por contrato (CMOs). Nos termos da legislação atual em vigor em 23 de dezembro de 2026, a Coreia do Sul prevê uma categoria empresarial de fabricação e venda consignadas (위탁제조판매업), mas grupos do setor e pesquisadores destacam uma lacuna entre a responsabilidade pelo licenciamento e a autoridade para liberação de lotes.
 
 **Também conhecido como:** Sistema MAH, 품목허가권자 제도, 위탁제조판매업 개선안, MAH da Coreia do Sul
 
@@ -149,7 +149,7 @@ Desenvolvedores que optarem por realizar testes diretos de qualidade seriam proi
 
 ## Citar esta página
 
-Mimirwiki. "Sistema de Detentor da Autorização de Introdução no Mercado (Coreia do Sul)." Versão 4307297b, 2026-12-24. https://mimirwiki.com/pt/wiki/korea-mah-system
+Mimirwiki. "Sistema de Detentor da Autorização de Introdução no Mercado (Coreia do Sul)." Versão 40d1db2e, 2026-12-24. https://mimirwiki.com/pt/wiki/korea-mah-system
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-mah-system](https://mimirwiki.com/pt/wiki/korea-mah-system)

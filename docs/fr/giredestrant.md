@@ -4,7 +4,7 @@ subtitle: "Dégradeur sélectif oral des récepteurs des œstrogènes (SERD) de 
 canonical_url: https://mimirwiki.com/fr/wiki/giredestrant
 language: fr
 page_class: entity
-revision_sha256: 4d09e7ea86169a497bed952b0f6a7d5accd0c7b00ce5ece9fe7d62b3369777a0
+revision_sha256: e16dbbf1f43bd88fa02e7e6d0595195efd92bb44dd718f3d45e39e692318497a
 date_modified: 2026-11-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -31,9 +31,9 @@ translations:
 
 # Girédestrant (Wilserdly)
 
-> Le 16 novembre 2026, la Food and Drug Administration (FDA) des États-Unis a autorisé Wilserdly (girédestrant, NDA 220791) en association avec l’évérolimus chez les adultes atteints d’un cancer du sein localement avancé ou métastatique, ER positif, HER2 négatif et porteur d’une mutation d’ESR1 détectée par le test compagnon FoundationOne Liquid CDx, après une récidive pendant ou après une hormonothérapie adjuvante ou une progression sous au moins un schéma d’hormonothérapie au stade métastatique. Dans l’essai de phase 3 evERA Breast Cancer (NCT05306340), l’association a réduit de 62 % le risque de progression ou de décès chez les patients porteurs d’une mutation d’ESR1 (HR de 0,38, p < 0,0001, survie sans progression médiane de 10,0 contre 5,5 mois). Une demande distincte, fondée sur l’essai lidERA et soumise à un examen prioritaire pour le traitement adjuvant du cancer du sein de stade…
+> Le 16 novembre 2026, la Food and Drug Administration (FDA) des États-Unis a approuvé Wilserdly (girédestrant, NDA 220791) en association avec l'évérolimus chez l'adulte atteint d'un cancer du sein localement avancé ou métastatique ER-positif, HER2-négatif et muté ESR1 (détecté par le diagnostic compagnon FoundationOne Liquid CDx) dont la maladie a récidivé pendant ou après une hormonothérapie adjuvante ou a progressé sous au moins un traitement hormonal métastatique. Dans l'essai de phase 3 evERA Breast Cancer (NCT05306340), le girédestrant plus évérolimus a réduit le risque de progression ou de décès de 62 % dans la population mutée ESR1 (HR 0,38 ; p < 0,0001 ; SSP médiane 10,0 contre 5,5 mois). Une autre NDA en examen prioritaire pour le cancer du sein adjuvant de stade I-III (essai lidERA) a une date cible PDUFA au 30 novembre 2026.
 
-Le girédestrant, commercialisé sous le nom de Wilserdly, est un dégradeur sélectif oral des récepteurs des œstrogènes (SERD) de nouvelle génération et un antagoniste complet du récepteur des œstrogènes (ER), développé par Genentech, Inc., qui fait partie du groupe Roche. Selon les informations de prescription, le girédestrant est administré par voie orale à raison d’une gélule de 30 mg une fois par jour, en association avec l’évérolimus, un inhibiteur de mTOR. Il se lie au domaine de liaison…
+Le girédestrant (commercialisé sous le nom de marque Wilserdly) est un dégradeur sélectif des récepteurs aux œstrogènes (SERD) oral de nouvelle génération et un antagoniste complet des récepteurs aux œstrogènes (ER) développé par Genentech, Inc., membre du groupe Roche. Pris sous forme de gélule orale de 30 mg une fois par jour en association avec l'évérolimus, un inhibiteur de mTOR, le girédestrant se lie au domaine de liaison au ligand du récepteur alpha aux œstrogènes, antagonise l'activité du récepteur codé par le récepteur aux œstrogènes 1 (ESR1) de type sauvage et muté, et induit la dégradation de la protéine réceptrice, selon ses informations de prescription.
 
 **Aussi connu sous le nom de:** Wilserdly, GDC-9545, RG6171, RO7197597, NDA 220791
 
@@ -144,7 +144,7 @@ Les mises en garde et précautions de Wilserdly portent sur la bradycardie (rale
 
 ## Citer cette page
 
-Mimirwiki. "Girédestrant (Wilserdly)." Version 4d09e7ea, 2026-11-25. https://mimirwiki.com/fr/wiki/giredestrant
+Mimirwiki. "Girédestrant (Wilserdly)." Version e16dbbf1, 2026-11-25. https://mimirwiki.com/fr/wiki/giredestrant
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/giredestrant](https://mimirwiki.com/fr/wiki/giredestrant)

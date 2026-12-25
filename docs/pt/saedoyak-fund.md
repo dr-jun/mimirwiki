@@ -4,7 +4,7 @@ subtitle: "Fundo público sul-coreano que compra e reestrutura dívidas inadimpl
 canonical_url: https://mimirwiki.com/pt/wiki/saedoyak-fund
 language: pt
 page_class: entity
-revision_sha256: 9e806174545e0458e730b6ec8ba0f93f6745a6025f0df49f849ec4cc57793aa5
+revision_sha256: 9d4511104a93fe1a146675471d80befbd0d4531f27baab869e4bd2f3ea1f8eee
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Operado sob supervisão da FSC com a KAMCO atuando como gestora de ativos, o New Leap Fund estimou inicialmente a compra de KRW 16,4 trilhões em dívidas elegíveis abrangendo 1,134 milhão de devedores, concluindo uma aquisição inicial de KRW 5,4 trilhões em 30 de outubro de 2025 e dando baixa em KRW 2,3 trilhões (153.000 devedores) após sua primeira análise de capacidade de pagamento, anunciada em 30 de novembro de 2026. Em 24 de dezembro de 2026, a FSC anunciou um pacote de expansão elevando os preços de compra para empresas compradoras de créditos, introduzindo uma cota para aquisição de novas dívidas e prorrogando o Fundo de Compra de Dívidas Pessoais Inadimplentes da KAMCO até o final de 2029, enquanto três grandes compradoras de dívidas manifestaram intenção de vender cerca de KRW 1 trilhão (aproximadamente 160.000 contas de dívida).
 
-O New Leap Fund (새도약기금, Saedoyak Fund) é um fundo de ajuste de dívidas apoiado pelo governo sul-coreano, lançado em 1º de outubro de 2025 pela Comissão de Serviços Financeiros (Financial Services Commission, FSC) e pela Corporação de Gestão de Ativos da Coreia (Korea Asset Management Corporation, KAMCO) para adquirir e resolver dívidas inadimplentes de longo prazo sem garantia detidas por pessoas físicas e empresários individuais. O fundo adquire dívidas sem garantia elegíveis em atraso há…
+O New Leap Fund (Saedoyak Fund, 새도약기금) é um fundo sul-coreano de ajuste de dívidas apoiado pelo governo, lançado em 1 de outubro de 2025 pela Comissão de Serviços Financeiros (Financial Services Commission, FSC) e pela Korea Asset Management Corporation (KAMCO) para comprar e resolver dívidas sem garantia inadimplentes de longo prazo detidas por pessoas físicas e empresários individuais. Ele compra dívidas sem garantia elegíveis vencidas há sete anos ou mais com principal de 50 milhões de KRW ou menos, interrompe a cobrança após a compra e aplica baixas ou reestruturação de dívidas após avaliar a capacidade de pagamento.
 
 **Também conhecido como:** Saedoyak Fund, New Leap Fund, 새도약기금, Fundo de Ajuste de Dívidas Inadimplentes de Longo Prazo
 
@@ -149,7 +149,7 @@ Não. Em 24 de dezembro de 2026, Hanbit, Zenith e Jinyoung Asset Management Loan
 
 ## Citar esta página
 
-Mimirwiki. "New Leap Fund (Saedoyak Fund)." Versão 9e806174, 2026-12-24. https://mimirwiki.com/pt/wiki/saedoyak-fund
+Mimirwiki. "New Leap Fund (Saedoyak Fund)." Versão 9d451110, 2026-12-24. https://mimirwiki.com/pt/wiki/saedoyak-fund
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/saedoyak-fund](https://mimirwiki.com/pt/wiki/saedoyak-fund)

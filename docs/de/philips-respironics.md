@@ -4,7 +4,7 @@ subtitle: "US-amerikanische Tochtergesellschaft für Schlaf- und Beatmungsmedizi
 canonical_url: https://mimirwiki.com/de/wiki/philips-respironics
 language: de
 page_class: entity
-revision_sha256: 22ef520d918b41f259b620071128b8a96320f10b4b67212621950780c559f947
+revision_sha256: 53dd66e65df7c797de7b30de019e636bf1b6c53eb22e728175e91d86ec6c5ee1
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -31,9 +31,9 @@ translations:
 
 # Philips Respironics
 
-> Am 21. Dezember 2026 gab das US-Justizministerium (Department of Justice, DOJ) eine Einigung über insgesamt mehr als 335 Millionen US-Dollar (ohne Zinsen) mit Philips Respironics bezüglich der im Juni 2021 zurückgerufenen Geräte bekannt: eine strafrechtliche Geldbuße in Höhe von 75.053.945 US-Dollar im Rahmen einer zweijährigen Vereinbarung über den Aufschub der Strafverfolgung (Deferred Prosecution Agreement, DPA; Aufschub eines Vergehens nach dem FDCA, keine Verurteilung) sowie einen zivilrechtlichen Vergleich nach dem False Claims Act über 260 Millionen US-Dollar (227.026.540 US-Dollar Bundesanteil plus 32.973.460 US-Dollar bundesstaatliches Medicaid). Philips erklärt, die Abhilfemaßnahmen in den USA seien abgeschlossen, und hält daran fest, dass eigene Tests ergaben, dass von Schlaftherapiegeräten keine nennenswerte Gesundheitsschädigung zu erwarten sei. Der Vergleich ist…
+> Am 21. Dezember 2026 gab das US-Justizministerium (DOJ) eine Einigung über insgesamt mehr als 335 Millionen US-Dollar (ohne Zinsen) mit Philips Respironics wegen im Juni 2021 zurückgerufener Geräte bekannt: eine Geldstrafe von 75.053.945 US-Dollar im Rahmen eines zweijährigen Aufschubabkommens der Strafverfolgung (Deferred Prosecution Agreement, das eine Anklage wegen eines Vergehens nach dem FDCA aufschiebt, keine Verurteilung) sowie einen zivilrechtlichen Vergleich nach dem False Claims Act über 260 Millionen US-Dollar (227.026.540 US-Dollar Bundesanteil plus 32.973.460 US-Dollar Medicaid der Bundesstaaten). Philips erklärt, die Abhilfemaßnahmen in den USA seien abgeschlossen, und betont, eigene Tests hätten ergeben, dass von Schlaftherapiegeräten kein nennenswerter Schaden zu erwarten sei. Der Vergleich ist unabhängig von einer FDA-Einverständniserklärung aus dem Jahr 2024.
 
-Philips Respironics (Rechtsträger: Philips RS North America LLC, vormals Respironics Inc.) ist die US-amerikanische Tochtergesellschaft für Schlaf- und Beatmungstherapie des niederländischen Gesundheitstechnologieunternehmens Royal Philips (NYSE: PHG, AEX: PHIA). Das Unternehmen stellt Geräte für kontinuierlichen positiven Atemwegsdruck (CPAP), Bi-Level-Atemwegsdruck (BiPAP) sowie mechanische Beatmungsgeräte her, die im Juni 2021 Gegenstand eines freiwilligen Rückrufs wegen schalldämmenden…
+Philips Respironics (Rechtsträger: Philips RS North America LLC, ehemals Respironics Inc.) ist die US-amerikanische Tochtergesellschaft für Schlaf- und Beatmungstherapie des niederländischen Gesundheitstechnologieunternehmens Royal Philips (NYSE: PHG, AEX: PHIA). Sie stellt Geräte für kontinuierlichen positiven Atemwegsdruck (CPAP), Bilevel-Überdruckbeatmung (BiPAP) sowie mechanische Beatmungsgeräte her, die im Juni 2021 Gegenstand eines freiwilligen Rückrufs wegen Schalldämmschaums wurden.
 
 **Auch bekannt als:** Philips RS North America LLC, Respironics Inc., 필립스 레스피로닉스
 
@@ -141,7 +141,7 @@ Nein. Laut MedTech Dive sind die DOJ-Vereinbarungen unabhängig vom FDA-Consent-
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Philips Respironics." Version 22ef520d, 2026-12-23. https://mimirwiki.com/de/wiki/philips-respironics
+Mimirwiki. "Philips Respironics." Version 53dd66e6, 2026-12-23. https://mimirwiki.com/de/wiki/philips-respironics
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/philips-respironics](https://mimirwiki.com/de/wiki/philips-respironics)

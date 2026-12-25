@@ -4,7 +4,7 @@ subtitle: "Oraler BCL-2-Inhibitor bei rezidiviertem oder refraktärem Mantelzell
 canonical_url: https://mimirwiki.com/de/wiki/beqalzi
 language: de
 page_class: entity
-revision_sha256: d6fac827de103dbb5531076a73cdc579c13fecd90fca83c8b42e942603dc31c0
+revision_sha256: 78563f91502b5159f82248bfd4d18b014c9753787de669280b9803efbfd492ca
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,13 +33,13 @@ translations:
 
 > Beqalzi (Sonrotoclax) ist ein von BeOne Medicines entwickelter oraler BCL-2-Inhibitor zur Behandlung von Erwachsenen mit rezidiviertem oder refraktärem Mantelzelllymphom. Es erhielt am 2026-05-13 eine beschleunigte US-FDA-Zulassung nach mindestens zwei systemischen Therapielinien einschließlich eines BTK-Inhibitors sowie am 2026-12-10 eine positive Stellungnahme des EU-CHMP mit Empfehlung einer bedingten Marktzulassung, vorbehaltlich einer Entscheidung der Europäischen Kommission.
 
-Beqalzi (Freiname Sonrotoclax, Entwicklungscode BGB-11417) ist ein oraler, selektiver Inhibitor des B-Zell-Lymphoms 2 (BCL-2), der von BeOne Medicines für Erwachsene mit rezidiviertem oder refraktärem Mantelzelllymphom (MCL) entwickelt wurde. Am 2026-05-13 erhielt das Arzneimittel unter dem Zulassungsantrag NDA 220711 eine beschleunigte Zulassung (Accelerated Approval) durch die US-amerikanische Arzneimittelbehörde (Food and Drug Administration, FDA), basierend auf Daten zu Ansprechrate und…
+Beqalzi (Freiname Sonrotoclax, Entwicklungscode BGB-11417) ist ein oraler, selektiver B-Zell-Lymphom-2-(BCL-2)-Inhibitor, der von BeOne Medicines für Erwachsene mit rezidiviertem oder refraktärem Mantelzelllymphom (MCL) entwickelt wurde. Es erhielt am 2026-05-13 unter NDA 220711 die beschleunigte Zulassung durch die US-amerikanische Food and Drug Administration (FDA) auf der Grundlage einarmiger Daten zu Ansprechrate und Ansprechdauer. Am 2026-12-10 gab der Ausschuss für Humanarzneimittel (CHMP) der Europäischen Arzneimittel-Agentur eine positive Stellungnahme ab, in der eine bedingte Marktzulassung in der Europäischen Union empfohlen wird; diese wurde am 2026-12-11 veröffentlicht, vorbehaltlich einer endgültigen Entscheidung der Europäischen Kommission.
 
 **Auch bekannt als:** BGB-11417, Sonrotoclax, BEQALZI
 
 ## Wichtige Fakten
 
-- **Beschleunigte Zulassung (US-FDA):** 2026-05-13 (NDA 220711) [3]
+- **Beschleunigte Zulassung (US-FDA):** 2026-05-13 [3]
 - **Verabschiedung der EU-CHMP-Stellungnahme:** 2026-12-10 (veröffentlicht am 2026-12-11; Entscheidung der Europäischen Kommission ausstehend) [1]
 - **Gesamtansprechrate (ORR) der Zulassungsstudie (FDA):** 52 % (n=103; 95-%-KI: 42 % bis 62 %) [3]
 - **Mediane Ansprechdauer (FDA):** 15,8 Monate (geschätzte mediane Nachbeobachtungszeit 11,9 Monate) [3]
@@ -52,7 +52,7 @@ Beqalzi (Freiname Sonrotoclax, Entwicklungscode BGB-11417) ist ein oraler, selek
 - **Wirkstoffklasse:** BCL-2-Inhibitor (antineoplastisches Mittel) [4]
 - **Antragsteller / Sponsor:** BeOne Medicines USA, Inc. (USA); BeOne Medicines Netherlands B.V. (EU) [1]
 - **Darreichungsformen:** Filmtabletten zum Einnehmen (1 mg, 5 mg, 20 mg, 80 mg) [4]
-- **Zulassungsstatus USA:** Beschleunigte Zulassung (2026-05-13), NDA 220711 (Stand 2026-12-24) [3]
+- **Zulassungsstatus USA:** Beschleunigte Zulassung (2026-05-13) (Stand 2026-12-24) [3]
 - **Zulassungsstatus EU:** Positive CHMP-Stellungnahme für eine bedingte Marktzulassung (2026-12-10); Entscheidung der Europäischen Kommission ausstehend (Stand 2026-12-24) [2]
 - **EMA-Produktnummer:** EMEA/H/C/006770 (ATC-Code L01XX in den Produktdetails aufgeführt) [1]
 - **Zulassungsrelevante klinische Studie:** BGB-11417-201 (NCT05471843), einarmige Phase-1/2-Studie [5]
@@ -139,7 +139,7 @@ Evidenz aus direkt vergleichenden klinischen Studien (Head-to-Head-Studien), die
 
 - 2022-09-05: Die klinische Studie BGB-11417-201 (NCT05471843) beginnt mit dem Einschluss von Patienten mit B-Zell-Malignomen einschließlich MCL. [5]
 - 2025-03-05: Die Phase-3-Studie CELESTIAL-RRMCL (NCT06742996) beginnt mit der Untersuchung von Sonrotoclax plus Zanubrutinib bei rezidiviertem oder refraktärem MCL. [6]
-- 2026-05-13: Die US-FDA erteilt Beqalzi (Sonrotoclax, NDA 220711) eine beschleunigte Zulassung bei rezidiviertem oder refraktärem MCL. [3]
+- 2026-05-13: Die US-FDA erteilt Beqalzi (Sonrotoclax, NDA 220711) eine beschleunigte Zulassung bei rezidiviertem oder refraktärem MCL. [3][4]
 - 2026-12-10: Der CHMP der EMA verabschiedet eine positive Stellungnahme mit der Empfehlung einer bedingten Marktzulassung für Beqalzi in der Europäischen Union. [1][2]
 - 2026-12-11: Die EMA veröffentlicht die Zusammenfassung der positiven CHMP-Stellungnahme für Beqalzi (EMADOC-1829012207-82754), und BeOne Medicines gibt die Empfehlung bekannt. [1][9]
 
@@ -159,7 +159,7 @@ Evidenz aus direkt vergleichenden klinischen Studien (Head-to-Head-Studien), die
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Beqalzi (Sonrotoclax)." Version d6fac827, 2026-12-24. https://mimirwiki.com/de/wiki/beqalzi
+Mimirwiki. "Beqalzi (Sonrotoclax)." Version 78563f91, 2026-12-24. https://mimirwiki.com/de/wiki/beqalzi
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/beqalzi](https://mimirwiki.com/de/wiki/beqalzi)

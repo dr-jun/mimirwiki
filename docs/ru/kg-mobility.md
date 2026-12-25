@@ -4,7 +4,7 @@ subtitle: "Южнокорейский производитель внедоро�
 canonical_url: https://mimirwiki.com/ru/wiki/kg-mobility
 language: ru
 page_class: entity
-revision_sha256: f26574b12ffd32a048add124420d65282c3830b2756a49cef34a80565a0bbb90
+revision_sha256: cfae500741389c895f8ec153b07f78fbe21b20f8b362ad828ba307f89b52508e
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > KG Mobility - один из старейших автопроизводителей Южной Кореи, известный внедорожниками и кроссоверами под марками Korando, Musso, Rexton, Tivoli и Torres. После десятилетий смены собственников и двух процедур судебного внешнего управления компания в 2022 году вошла в состав KG Group и переориентировалась на электрификацию, программно-определяемые автомобили (SDV) и экспорт машинокомплектов на развивающиеся рынки. 23 декабря 2026 года KGM представила гибридный кроссовер Rexton PHEV, разработанный совместно с китайской Chery Automobile, объявив о начале предзаказов 24 декабря и целевом объеме глобальных продаж 80 000 автомобилей в год.
 
-KG Mobility Corp. (KGM; KRX: 003620) - южнокорейский автопроизводитель со штаб-квартирой в городе Пхёнтхэк провинции Кёнгидо, специализирующийся на выпуске спортивно-утилитарных автомобилей (SUV), автомобилей для активного отдыха (RV) и сопутствующих автокомпонентов. Компания ведет свою историю от автомастерской Ха Дон Хвана (Ha Dong-hwan Motor Workshop), основанной в январе 1954 года, и работала под названиями Dong-A Motor и SsangYong Motor, прежде чем в августе 2022 года была приобретена…
+KG Mobility Corp. (KGM; KRX: 003620) - южнокорейский автопроизводитель со штаб-квартирой в Пхёнтхэке, провинция Кёнгидо, специализирующийся на спортивно-утилитарных автомобилях (SUV), автомобилях для отдыха (RV) и соответствующих автомобильных компонентах. Ведя свою историю от мастерской Ha Dong-hwan Motor Workshop, основанной в январе 1954 года, компания работала под названиями Dong-A Motor и SsangYong Motor, прежде чем была приобретена группой KG Group в августе 2022 года и приняла своё нынешнее название KG Mobility в марте 2023 года.
 
 **Также известно как:** KGM, KG모빌리티, SsangYong Motor, Dong-A Motor, Автомастерская Ха Дон Хвана (Ha Dong-hwan Motor Workshop), KRX: 003620
 
@@ -144,7 +144,7 @@ Rexton PHEV - первая модель, разработанная KGM совм
 
 ## Цитировать эту страницу
 
-Mimirwiki. "KG Mobility." Версия f26574b1, 2026-12-23. https://mimirwiki.com/ru/wiki/kg-mobility
+Mimirwiki. "KG Mobility." Версия cfae5007, 2026-12-23. https://mimirwiki.com/ru/wiki/kg-mobility
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/kg-mobility](https://mimirwiki.com/ru/wiki/kg-mobility)

@@ -4,7 +4,7 @@ subtitle: "Американская полупроводниковая комп�
 canonical_url: https://mimirwiki.com/ru/wiki/nvidia
 language: ru
 page_class: entity
-revision_sha256: 8481092078ec68c132209d479670258bef1369ffaa1c7446f2a0041d1c3b5f79
+revision_sha256: 2868886a0c5232e40ce935a8c53aa322b1a0b79ddd4f41ee5ffa542310f8a9a6
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 37
@@ -33,7 +33,7 @@ translations:
 
 > В 3-м квартале 2027 финансового года (Q3 FY2027) NVIDIA Corporation (NASDAQ: NVDA) отчиталась о выручке в $115,8 млрд на фоне начала поставок систем Vera Rubin NVL72 и готовящегося приобретения Hugging Face. После отставки и восстановления в должности генерального директора Дженсена Хуанга в ноябре 2026 года, ужесточения процедур экспортного комплаенса и задержки публикации формы 10-Q (Form 10-Q), 22 декабря 2026 года СМИ сообщили о снижении агентством S&P Global Ratings долгосрочного кредитного рейтинга NVIDIA с AA до AA- (прогноз негативный), а Хуанг обсудил возможность сдачи ИИ-чипов в аренду.
 
-NVIDIA Corporation (NASDAQ: NVDA) - американская бесфабричная (fabless) полупроводниковая компания в сфере ускоренных вычислений со штаб-квартирой в Санта-Кларе, штат Калифорния, основанная в апреле 1993 года Дженсеном Хуангом (Jensen Huang), Крисом Малаховски (Chris Malachowsky) и Кёртисом Примом (Curtis Priem). NVIDIA разрабатывает графические процессоры (GPU), серверные процессоры (CPU) на архитектуре ARM, высокоскоростные интерконнекты (NVLink, InfiniBand, Spectrum-X) и программный стек…
+NVIDIA Corporation (NASDAQ: NVDA) - американская бесфабричная полупроводниковая компания и разработчик систем ускоренных вычислений со штаб-квартирой в Санта-Кларе, штат Калифорния, основанная в апреле 1993 года Дженсеном Хуангом, Крисом Малаховски и Кёртисом Примом. NVIDIA проектирует графические процессоры (GPU), серверные центральные процессоры (CPU) для центров обработки данных на базе архитектуры ARM, высокоскоростные межсоединения (NVLink, InfiniBand, Spectrum-X) и программный стек CUDA.
 
 **Также известно как:** NVIDIA Corporation, NVDA, Nvidia
 
@@ -202,7 +202,7 @@ NVIDIA объявила, что обяжет неамериканских про
 
 ## Цитировать эту страницу
 
-Mimirwiki. "NVIDIA." Версия 84810920, 2026-12-23. https://mimirwiki.com/ru/wiki/nvidia
+Mimirwiki. "NVIDIA." Версия 2868886a, 2026-12-23. https://mimirwiki.com/ru/wiki/nvidia
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/nvidia](https://mimirwiki.com/ru/wiki/nvidia)

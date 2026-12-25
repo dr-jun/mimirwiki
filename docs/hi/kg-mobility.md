@@ -4,7 +4,7 @@ subtitle: "दक्षिण कोरियाई एसयूवी और �
 canonical_url: https://mimirwiki.com/hi/wiki/kg-mobility
 language: hi
 page_class: entity
-revision_sha256: 3c01fd1bbd0aca73eea38858e62343a04009908fd155422a071d009f68e0de53
+revision_sha256: 275abfa7308897f63826b608d798a9e003e5fcc21f183b8f8f42f8e943b1fd08
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > KG मोबिलिटी दक्षिण कोरिया के सबसे पुराने ऑटोमेकर्स में से एक है, जो Korando, Musso, Rexton, Tivoli और Torres जैसे SUV मॉडलों के लिए जाना जाता है। दशकों के स्वामित्व परिवर्तनों और दो बार की अदालती रिसीवरशिप के बाद, यह 2022 में KG ग्रुप का हिस्सा बनी और विद्युतीकरण, सॉफ्टवेयर-परिभाषित वाहनों (SDV) तथा उभरते बाज़ारों में असेंबली-आधारित निर्यात की ओर बढ़ी। 23 दिसंबर 2026 को KGM ने चीन की Chery Automobile के सहयोग से विकसित Rexton PHEV का अनावरण किया, 24 दिसंबर के लिए प्री-ऑर्डर की घोषणा की और वैश्विक स्तर पर सालाना 80,000 इकाइयों का लक्ष्य रखा।
 
-KG मोबिलिटी कॉर्प. (KGM; KRX: 003620) दक्षिण कोरिया का एक ऑटोमोबाइल निर्माता है, जिसका मुख्यालय ग्योंगगी प्रांत (Gyeonggi Province) के प्योंगटेक में है। यह स्पोर्ट यूटिलिटी वाहनों (SUV), मनोरंजन वाहनों (RV) और संबंधित ऑटोमोटिव घटकों में विशेषज्ञता रखता है। इसकी शुरुआत जनवरी 1954 में स्थापित हा डोंग-ह्वान मोटर वर्कशॉप (Ha Dong-hwan Motor Workshop) से हुई। कंपनी डोंग-A मोटर (Dong-A Motor) और सांगयोंग मोटर (SsangYong Motor) के रूप में संचालित रही। अगस्त 2022 में KG ग्रुप ने इसका अधिग्रहण किया और…
+KG मोबिलिटी (KG Mobility) कॉर्प (KGM; KRX: 003620) एक दक्षिण कोरियाई ऑटोमोबाइल निर्माता है जिसका मुख्यालय ग्योंगी प्रांत के प्योंगटेक में है, और यह स्पोर्ट यूटिलिटी वाहनों (SUVs), मनोरंजक वाहनों (RVs) तथा संबंधित ऑटोमोटिव घटकों में विशेषज्ञता रखता है। जनवरी 1954 में स्थापित हा डोंग-ह्वान मोटर वर्कशॉप (Ha Dong-hwan Motor Workshop) से अपनी शुरुआत करते हुए, अगस्त 2022 में KG ग्रुप (KG Group) द्वारा अधिग्रहित किए जाने और मार्च 2023 में अपना वर्तमान नाम अपनाने से पहले कंपनी ने डोंग-ए मोटर (Dong-A Motor) और सैंगयॉन्ग मोटर (SsangYong Motor) के रूप में कार्य किया।
 
 **अन्य नाम:** KGM, KG모빌리티, सांगयोंग मोटर (SsangYong Motor), डोंग-A मोटर (Dong-A Motor), हा डोंग-ह्वान मोटर वर्कशॉप (Ha Dong-hwan Motor Workshop), KRX: 003620
 
@@ -144,7 +144,7 @@ KG मोबिलिटी कोरिया एक्सचेंज (KOSPI) 
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "KG मोबिलिटी (KG Mobility)." संस्करण 3c01fd1b, 2026-12-23. https://mimirwiki.com/hi/wiki/kg-mobility
+Mimirwiki. "KG मोबिलिटी (KG Mobility)." संस्करण 275abfa7, 2026-12-23. https://mimirwiki.com/hi/wiki/kg-mobility
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/kg-mobility](https://mimirwiki.com/hi/wiki/kg-mobility)

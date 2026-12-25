@@ -4,7 +4,7 @@ subtitle: "Empresa japonesa cotada em bolsa de soluções de drones, UTM e defes
 canonical_url: https://mimirwiki.com/pt/wiki/terra-drone
 language: pt
 page_class: entity
-revision_sha256: 5b621bca8a669b019043067fc5822cbf028e81df23271e863a597111207096be
+revision_sha256: ca9116b053b4f06780e458d1ed37aad37e0823fc237e4969425e52833801bbeb
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > A Terra Drone é uma empresa japonesa de drones (TSE Growth: 278A) fundada em 2016 que oferece serviços de topografia, inspeção, agricultura e UTM por meio de subsidiárias globais. Entrou no setor de defesa em março de 2026, entregou drones interceptadores Terra B1 e uma estação de controle terrestre à ATLA do Japão, registrou 135 milhões de JPY em receita inicial de defesa até outubro de 2026 e anunciou iniciativas de desenvolvimento de transmissores nacionais e drones em enxame em dezembro de 2026.
 
-A Terra Drone (Terra Drone Corporation) é uma empresa japonesa de soluções de drones fundada em fevereiro de 2016 e sediada em Shibuya, Tóquio. A empresa fornece serviços de levantamento topográfico industrial, inspeção de infraestrutura, pulverização agrícola e gerenciamento de tráfego de sistemas de aeronaves não tripuladas (UTM) por meio de subsidiárias que incluem a belga Unifly, estando listada no Mercado Growth da Bolsa de Valores de Tóquio (Tokyo Stock Exchange Growth Market) sob o…
+A Terra Drone (Terra Drone Corporation) é uma empresa japonesa de soluções com drones fundada em fevereiro de 2016 e sediada em Shibuya, Tóquio. A empresa fornece levantamento topográfico industrial, inspeção de infraestruturas, pulverização agrícola e gestão de tráfego de sistemas de aeronaves não tripuladas (UTM) por meio de subsidiárias, incluindo a Unifly, sediada na Bélgica, e está listada no Mercado Growth da Bolsa de Valores de Tóquio sob o código de negociação 278A. Após entrar no setor de defesa em março de 2026, a Terra Drone registrou sua primeira receita de defesa de 135 milhões de JPY nos nove meses encerrados em outubro de 2026 (principalmente pela consolidação de uma empresa ucraniana de drones de defesa) e concluiu as entregas de seu drone interceptador Terra B1 e de uma estação de controle terrestre nacional para a Agência de Aquisição, Tecnologia e Logística (ATLA) do Japão. Em 15 de dezembro de 2026, a empresa anunciou o desenvolvimento de seu transmissor nacional TERRA LINK ONE e um acordo de colaboração exclusiva com a indiana NewSpace Research and Technologies para codesenvolver e propor drones em enxame com IA para o Ministério da Defesa do Japão.
 
 **Também conhecido como:** Terra Drone Corporation, テラドローン, Terra B1, TERRA LINK ONE
 
@@ -137,7 +137,7 @@ Anunciado em 15 de dezembro de 2026, trata-se de um acordo de colaboração excl
 
 ## Citar esta página
 
-Mimirwiki. "Terra Drone." Versão 5b621bca, 2026-12-23. https://mimirwiki.com/pt/wiki/terra-drone
+Mimirwiki. "Terra Drone." Versão ca9116b0, 2026-12-23. https://mimirwiki.com/pt/wiki/terra-drone
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/terra-drone](https://mimirwiki.com/pt/wiki/terra-drone)

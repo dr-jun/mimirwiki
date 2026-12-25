@@ -4,7 +4,7 @@ subtitle: "재발·불응성 외투세포림프종 치료용 경구용 BCL-2 억
 canonical_url: https://mimirwiki.com/ko/wiki/beqalzi
 language: ko
 page_class: entity
-revision_sha256: bbb4a1ad68011cd305e7233c89f672132dff1dd4fa545facaeda939da37ac1b1
+revision_sha256: a4db8060f7d79f20129baad84aa611280b4c9ca0e8867a7ce4cd6879837b665a
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -39,7 +39,7 @@ translations:
 
 ## 핵심 정보
 
-- **미국 FDA 가속승인:** 2026-05-13 (NDA 220711) [3]
+- **미국 FDA 가속승인:** 2026-05-13 [3]
 - **유럽 CHMP 긍정 의견 채택:** 2026-12-10 (2026-12-11 공개, EC 결정 대기) [1]
 - **핵심 임상 ORR (FDA 기준):** 52% (103명, 95% 신뢰구간 42~62%) [3]
 - **반응지속기간 중앙값 (FDA 기준):** 15.8개월 (추적관찰 중앙값 추정치 11.9개월) [3]
@@ -52,7 +52,7 @@ translations:
 - **약물 계열:** BCL-2 억제제 (항종양제) [4]
 - **신청사 / 허가권자:** BeOne Medicines USA, Inc. (미국), BeOne Medicines Netherlands B.V. (유럽) [1]
 - **제형:** 경구용 필름코팅정 (1mg, 5mg, 20mg, 80mg) [4]
-- **미국 규제 현황:** 가속승인 (2026-05-13, NDA 220711) (기준 2026-12-24) [3]
+- **미국 규제 현황:** 가속승인 (2026-05-13) (기준 2026-12-24) [3]
 - **유럽 규제 현황:** CHMP 조건부 판매허가 긍정 의견 (2026-12-10), EC 최종 결정 대기 (기준 2026-12-24) [2]
 - **EMA 제품번호:** EMEA/H/C/006770 (제품 정보표에 ATC L01XX 기재) [1]
 - **근거 임상시험:** BGB-11417-201 (NCT05471843), 1/2상 단일군 [5]
@@ -139,7 +139,7 @@ translations:
 
 - 2022-09-05: 외투세포림프종 등을 대상으로 한 BGB-11417-201(NCT05471843) 임상시험이 시작되었다. [5]
 - 2025-03-05: 재발·불응성 외투세포림프종 대상 3상 확증 시험 CELESTIAL-RRMCL(NCT06742996)이 시작되었다. [6]
-- 2026-05-13: 미국 FDA가 재발·불응성 외투세포림프종 치료제로 베칼지(손로토클락스, NDA 220711)에 가속승인을 부여했다. [3]
+- 2026-05-13: 미국 FDA가 재발·불응성 외투세포림프종 치료제로 베칼지(손로토클락스, NDA 220711)에 가속승인을 부여했다. [3][4]
 - 2026-12-10: 유럽 EMA CHMP가 베칼지의 유럽연합 조건부 판매허가를 권고하는 긍정 의견을 채택했다. [1][2]
 - 2026-12-11: EMA가 베칼지 CHMP 긍정 의견 요약문(EMADOC-1829012207-82754)을 공개했고 비원 메디신스가 이를 발표했다. [1][9]
 
@@ -159,7 +159,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "베칼지 (손로토클락스)." 버전 bbb4a1ad, 2026-12-24. https://mimirwiki.com/ko/wiki/beqalzi
+Mimirwiki. "베칼지 (손로토클락스)." 버전 a4db8060, 2026-12-24. https://mimirwiki.com/ko/wiki/beqalzi
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/beqalzi](https://mimirwiki.com/ko/wiki/beqalzi)

@@ -1,10 +1,10 @@
 ---
 title: "Planktomya kiiensis"
-subtitle: "जापान के किई प्रायद्वीप के ज्वारीय मैदानों से 2026 में नई प्रजाति के रूप में वर्णित सहभोजी (commensal) ज्वारीय-मैदान द्विकपाटी (bivalve) जीव। DNA और आकारिकी विश्लेषण के बाद इसे Planktomya amamiensis समूह के भीतर छिपी (cryptic) प्रजाति के…"
+subtitle: "Planktomya amamiensis समूह के भीतर डीएनए और रूपात्मक विश्लेषण द्वारा गुप्त प्रजातियों को अलग करने के बाद 2026 में जापान के की प्रायद्वीप से नव वर्णित सहभोजी ज्वारीय-मैदान द्विकपाटी प्रजाति"
 canonical_url: https://mimirwiki.com/hi/wiki/planktomya-kiiensis
 language: hi
 page_class: entity
-revision_sha256: 19afbfee8400fcdc4ff5e1756d271f1fc10373c53f54d5bdac081560077d7806
+revision_sha256: ea7550969b403c41c758c96531135edcf8ab34ed33d775a4e99bf2e11d53259c
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -117,7 +117,7 @@ Planktomya kiiensis वाकायामा प्रीफेक्चर म�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Planktomya kiiensis." संस्करण 19afbfee, 2026-11-28. https://mimirwiki.com/hi/wiki/planktomya-kiiensis
+Mimirwiki. "Planktomya kiiensis." संस्करण ea755096, 2026-11-28. https://mimirwiki.com/hi/wiki/planktomya-kiiensis
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/planktomya-kiiensis](https://mimirwiki.com/hi/wiki/planktomya-kiiensis)

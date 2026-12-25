@@ -4,7 +4,7 @@ subtitle: "Filial estadounidense de dispositivos médicos respiratorios y del su
 canonical_url: https://mimirwiki.com/es/wiki/philips-respironics
 language: es
 page_class: entity
-revision_sha256: 95343c46d65ad2ecda654014f4599ecb28125dff1fbfc12edb58607cbe368d12
+revision_sha256: bfd66bcbeeea328154798e421966fe3085705b67777e839bec78e2b27de26983
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > El 21 de diciembre de 2026, el Departamento de Justicia de los Estados Unidos (DOJ) anunció una resolución por un total superior a 335 millones de dólares (excluyendo intereses) con Philips Respironics por dispositivos retirados en junio de 2021: una sanción penal de 75.053.945 dólares bajo un Acuerdo de Procesamiento Diferido (Deferred Prosecution Agreement, DPA) de dos años (que difiere un cargo por delito menor bajo la FDCA, sin constituir condena) y un acuerdo civil bajo la Ley de Reclamaciones Falsas (False Claims Act, FCA) de 260 millones de dólares (227.026.540 dólares federales más 32.973.460 dólares de Medicaid estatal). Philips afirma que su remediación en EE. UU. ha concluido y sostiene que sus pruebas determinaron que no se espera que los dispositivos de terapia del sueño causen un daño apreciable. El acuerdo es independiente de un decreto de consentimiento de la FDA de 2024.
 
-Philips Respironics (entidad legal: Philips RS North America LLC, anteriormente Respironics Inc.) es la filial estadounidense de cuidados respiratorios y del sueño de la empresa neerlandesa de tecnología sanitaria Royal Philips (NYSE: PHG, AEX: PHIA). Fabrica dispositivos de presión positiva continua en las vías respiratorias (CPAP), presión positiva binivel en las vías respiratorias (BiPAP) y ventiladores mecánicos que fueron objeto de un retiro voluntario del mercado en junio de 2021…
+Philips Respironics (entidad legal: Philips RS North America LLC, anteriormente Respironics Inc.) es la filial estadounidense de cuidados del sueño y respiratorios de la empresa neerlandesa de tecnología sanitaria Royal Philips (NYSE: PHG, AEX: PHIA). Fabrica dispositivos de presión positiva continua en las vías respiratorias (CPAP), presión positiva de dos niveles en las vías respiratorias (BiPAP) y ventiladores mecánicos que fueron objeto de un retiro voluntario del mercado en junio de 2021 relacionado con la espuma de insonorización.
 
 **También conocido como:** Philips RS North America LLC, Respironics Inc., 필립스 레스피로닉스
 
@@ -141,7 +141,7 @@ No. MedTech Dive informa que los acuerdos con el DOJ son independientes del decr
 
 ## Citar esta página
 
-Mimirwiki. "Philips Respironics." Versión 95343c46, 2026-12-23. https://mimirwiki.com/es/wiki/philips-respironics
+Mimirwiki. "Philips Respironics." Versión bfd66bcb, 2026-12-23. https://mimirwiki.com/es/wiki/philips-respironics
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/philips-respironics](https://mimirwiki.com/es/wiki/philips-respironics)

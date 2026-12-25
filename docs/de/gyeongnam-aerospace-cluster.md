@@ -1,10 +1,10 @@
 ---
 title: "Luft- und Raumfahrtcluster Gyeongnam"
-subtitle: "Industrie- und Verteidigungszentrum für Luft- und Raumfahrt in der Provinz Süd-Gyeongsang mit Schwerpunkt auf Sacheon und Jinju, gestützt auf eine am 23. November 2026 unterzeichnete Investitionsabsichtserklärung (MOU) über 1,5 Billionen…"
+subtitle: "Luft-/Raumfahrt- und Verteidigungsindustriezentrum in Süd-Gyeongsang um Sacheon und Jinju, gestützt auf ein am 23. November 2026 unterzeichnetes Investitions-MOU über 1,5 Billionen Won für 2027-2031"
 canonical_url: https://mimirwiki.com/de/wiki/gyeongnam-aerospace-cluster
 language: de
 page_class: entity
-revision_sha256: 01d5375b13810674158a41dfd4e4b1a375ee5f69340cdd82d3fdf322c1d81dba
+revision_sha256: ea9b28c98cce3b350e163c76d13c7e025c0c9333b6a2833850f037b50f0f34e6
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ KAI, K-SURE und Geschäftsbanken unterzeichneten eine ergänzende Vereinbarung �
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Luft- und Raumfahrtcluster Gyeongnam." Version 01d5375b, 2026-11-28. https://mimirwiki.com/de/wiki/gyeongnam-aerospace-cluster
+Mimirwiki. "Luft- und Raumfahrtcluster Gyeongnam." Version ea9b28c9, 2026-11-28. https://mimirwiki.com/de/wiki/gyeongnam-aerospace-cluster
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/gyeongnam-aerospace-cluster](https://mimirwiki.com/de/wiki/gyeongnam-aerospace-cluster)

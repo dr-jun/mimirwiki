@@ -4,7 +4,7 @@ subtitle: "Estratégia de cibersegurança do governo britânico que lança defes
 canonical_url: https://mimirwiki.com/pt/wiki/uk-national-cyber-action-plan
 language: pt
 page_class: entity
-revision_sha256: 95bd7ca466531245692790b34cdd47a3a18a0c1797deb3fabb1ed170c7e3dc32
+revision_sha256: 67fe47bc089c0bb3a394fd455878e4aee57bc04f44305470cedfde23916c2f5f
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Publicado em 9 de dezembro de 2026 (CP 1733), o Plano Nacional de Ação Cibernética do Reino Unido descreve mais de 40 medidas, elaboradas com mais de 500 organizações, para fortalecer a resiliência cibernética do país na era da IA. Ele prevê o UK Cyber Shield com £60 milhões, um Centro Nacional de Exposição e Vulnerabilidade em Tempo Real com £70 milhões, uma Unidade Nacional de Segurança Agêntica com £40 milhões, reformas no Computer Misuse Act e uma proibição do pagamento de resgates de ransomware por meio do National Security Bill.
 
-O Plano Nacional de Ação Cibernética do Reino Unido (NCAP, Command Paper CP 1733) é uma estratégia de cibersegurança do governo britânico publicada em 9 de dezembro de 2026, que estabelece mais de 40 compromissos para defender o país contra ameaças cibernéticas patrocinadas por Estados e potencializadas por IA. Ele combina o financiamento de cibersegurança do Orçamento de 2026 com uma proposta de proibição do pagamento de resgates de ransomware para órgãos públicos e infraestruturas críticas…
+O Plano Nacional de Ação Cibernética do Reino Unido (UK National Cyber Action Plan, NCAP, Command Paper CP 1733) é uma estratégia de cibersegurança do governo do Reino Unido publicada em 9 de dezembro de 2026, que estabelece mais de 40 compromissos para a defesa contra ameaças cibernéticas apoiadas por Estados e viabilizadas por IA. Ele combina o financiamento cibernético do Orçamento de 2026 (Budget 2026) com uma proposta de proibição do pagamento de resgates de ransomware para órgãos públicos e infraestruturas nacionais críticas.
 
 **Também conhecido como:** NCAP, NCAP 2026, CP 1733, UK Cyber Shield
 
@@ -141,7 +141,7 @@ Com base no NCAP, o Reino Unido sancionou a Centro 16 do FSB russo com base no C
 
 ## Citar esta página
 
-Mimirwiki. "Plano Nacional de Ação Cibernética do Reino Unido." Versão 95bd7ca4, 2026-12-21. https://mimirwiki.com/pt/wiki/uk-national-cyber-action-plan
+Mimirwiki. "Plano Nacional de Ação Cibernética do Reino Unido." Versão 67fe47bc, 2026-12-21. https://mimirwiki.com/pt/wiki/uk-national-cyber-action-plan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/uk-national-cyber-action-plan](https://mimirwiki.com/pt/wiki/uk-national-cyber-action-plan)

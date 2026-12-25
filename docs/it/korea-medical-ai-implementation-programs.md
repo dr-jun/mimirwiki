@@ -1,10 +1,10 @@
 ---
 title: "Programmi di implementazione dell'intelligenza artificiale medica in Corea"
-subtitle: "Programmi di supporto pubblico del Ministero della Scienza e delle TIC (MSIT) e dell'Agenzia nazionale per la promozione dell'industria IT (NIPA) della Corea del Sud per la sperimentazione di servizi di IA medica, dalla consulenza…"
+subtitle: "Programmi pubblici di supporto sudcoreani di MSIT e NIPA che sperimentano servizi di IA medica dalla consulenza pediatrica alla cura prognostica post-trattamento"
 canonical_url: https://mimirwiki.com/it/wiki/korea-medical-ai-implementation-programs
 language: it
 page_class: entity
-revision_sha256: 8c3319defbef0bb31ee62a25558ab98212e17960112432b2ecad22d95da2d39c
+revision_sha256: bfd34d3a6c99d455e5672d8a2e6e80f30514889b1fa92d7f5b8c8e07ee80c7d8
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ Secondo i rapporti del 16 dicembre 2026, 29 ospedali regionali e pubblici hanno 
 
 ## Cita questa pagina
 
-Mimirwiki. "Programmi di implementazione dell'intelligenza artificiale medica in Corea." Versione 8c3319de, 2026-12-17. https://mimirwiki.com/it/wiki/korea-medical-ai-implementation-programs
+Mimirwiki. "Programmi di implementazione dell'intelligenza artificiale medica in Corea." Versione bfd34d3a, 2026-12-17. https://mimirwiki.com/it/wiki/korea-medical-ai-implementation-programs
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-medical-ai-implementation-programs](https://mimirwiki.com/it/wiki/korea-medical-ai-implementation-programs)

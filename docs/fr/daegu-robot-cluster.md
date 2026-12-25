@@ -4,7 +4,7 @@ subtitle: "Pôle industriel stratégique avancé national de la Corée du Sud d�
 canonical_url: https://mimirwiki.com/fr/wiki/daegu-robot-cluster
 language: fr
 page_class: entity
-revision_sha256: f31237522b3b0670b0692716bd5d151148fcc47f4aee9fffa9f5b4f6aa926e20
+revision_sha256: 522d275d5067151afa2e997a154592453fe97838b0e9e1bc12c2033d71241b18
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Le Pôle industriel stratégique avancé de robotique de Daegu-Gyeongbuk est le premier pôle national sud-coréen d'industrie stratégique avancée consacré aux robots humanoïdes, désigné conjointement le 30 septembre 2026 à Daegu, Gumi et Pohang. Il relie la recherche, la fabrication de pièces clés, l'assemblage, les essais et la certification de sécurité, et a fait l'objet le 23 décembre 2026 de protocoles d'accord sur la formation et la coopération en matière d'investissement totalisant 1 200 milliards de wons.
 
-Le Pôle industriel stratégique avancé de robotique de Daegu-Gyeongbuk (Daegu-Gyeongbuk Robot Advanced Strategic Industry Cluster) est le premier complexe national spécialisé dans une industrie stratégique avancée désigné par la Corée du Sud pour les robots humanoïdes, couvrant la ville métropolitaine de Daegu ainsi que les villes de Gumi et de Pohang dans la province du Gyeongsang du Nord. Désigné par le gouvernement central le 30 septembre 2026, ce pôle relie le contrôle logiciel, la…
+Le Pôle industriel stratégique avancé de robotique de Daegu-Gyeongbuk est le premier complexe national spécialisé dans les industries stratégiques avancées de Corée du Sud désigné pour les robots humanoïdes, couvrant la ville métropolitaine de Daegu ainsi que les villes de Gumi et de Pohang dans la province du Gyeongsang du Nord. Désigné par le gouvernement central le 30 septembre 2026, le pôle relie le contrôle logiciel, la conception et la production de masse de composants clés, le prototypage, l'assemblage final, les essais et la certification à travers des centres industriels régionaux. Le ministère du Commerce, de l'Industrie et des Ressources associe également ce pôle à la politique plus large de moteur de croissance à 5 pôles et 3 zones spéciales de la région de Daegu-Gyeongbuk. Des annonces complémentaires le 23 décembre 2026 ont ajouté des protocoles d'accord sur la coopération en matière d'investissement et la formation de la main-d'œuvre, parallèlement à une stratégie nationale d'accélération des robots dotés d'intelligence artificielle.
 
 **Aussi connu sous le nom de:** Pôle de robots humanoïdes de Daegu-Gyeongbuk, Complexe spécialisé en robotique de Daegu-Gyeongbuk, 대구·경북 로봇 국가첨단전략산업 특화단지
 
@@ -149,7 +149,7 @@ Non. Selon le communiqué de presse du MOTIR du 23 décembre 2026, le programme 
 
 ## Citer cette page
 
-Mimirwiki. "Pôle industriel stratégique avancé de robotique de Daegu-Gyeongbuk." Version f3123752, 2026-12-23. https://mimirwiki.com/fr/wiki/daegu-robot-cluster
+Mimirwiki. "Pôle industriel stratégique avancé de robotique de Daegu-Gyeongbuk." Version 522d275d, 2026-12-23. https://mimirwiki.com/fr/wiki/daegu-robot-cluster
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/daegu-robot-cluster](https://mimirwiki.com/fr/wiki/daegu-robot-cluster)

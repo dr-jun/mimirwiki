@@ -4,7 +4,7 @@ subtitle: "Corriente rápida de viento solar, típicamente de baja densidad, que
 canonical_url: https://mimirwiki.com/es/wiki/coronal-hole-high-speed-stream
 language: es
 page_class: entity
-revision_sha256: 2db38a64dba2bbe7fab9d3e628d37a5eb96b9cc6b5947d8206ec603aedbb5d62
+revision_sha256: f486525ebe83244a1a5371f9f504311ddc9c5decb5185cfac24c5ab6305e5653
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Los agujeros coronales se ven oscuros en las imágenes de ultravioleta extremo y rayos X blandos porque son más fríos y menos densos que el plasma solar circundante. A diferencia de la CIR comprimida y de alta densidad que llega primero, la CH HSS principal trae consigo mayor velocidad y temperatura del viento solar junto con una disminución en la densidad de partículas, y puede desencadenar tormentas geomagnéticas recurrentes de nivel G1 a G2. Entre el 22 y el 23 de diciembre de 2026 (UTC), el SWPC de la NOAA emitió una vigilancia (Watch) de nivel G1 y un pronóstico para el 24 de diciembre, seguidos por un aumento en las lecturas observadas del índice Kp (4,67 a las 15:00 UTC del 23 de dic.) y un aviso (Warning) de nivel G1 válido desde las 17:13 UTC.
 
-Una corriente de alta velocidad de agujero coronal (CH HSS, por sus siglas en inglés: Coronal Hole High-Speed Stream) es un flujo de plasma de viento solar relativamente rápido (típicamente de 500 a 800 km/s) y de menor densidad que escapa hacia el espacio interplanetario a través de líneas de campo magnético abiertas y unipolares en los agujeros coronales solares. A medida que una CH HSS alcanza al viento solar ambiental más lento que la precede (alrededor de 400 km/s), comprime el plasma…
+Una corriente de alta velocidad de agujero coronal (CH HSS) es un flujo de plasma de viento solar relativamente rápido (típicamente de 500 a 800 km/s) y de menor densidad que escapa hacia el espacio interplanetario a través de líneas de campo magnético abiertas y unipolares en los agujeros coronales solares. Cuando una CH HSS alcanza al viento solar ambiental más lento que va delante de ella (alrededor de 400 km/s), comprime el plasma formando una frontera frontal de alta densidad llamada región de interacción corrotante (CIR), la cual, junto con la corriente rápida que la sigue, puede perturbar la magnetosfera de la Tierra.
 
 **También conocido como:** CH HSS, Corriente de viento solar de alta velocidad de agujero coronal, HSS
 
@@ -141,7 +141,7 @@ Dado que el Sol rota aproximadamente cada 27 días, los agujeros coronales persi
 
 ## Citar esta página
 
-Mimirwiki. "Corriente de alta velocidad de agujero coronal (CH HSS)." Versión 2db38a64, 2026-12-23. https://mimirwiki.com/es/wiki/coronal-hole-high-speed-stream
+Mimirwiki. "Corriente de alta velocidad de agujero coronal (CH HSS)." Versión f486525e, 2026-12-23. https://mimirwiki.com/es/wiki/coronal-hole-high-speed-stream
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/coronal-hole-high-speed-stream](https://mimirwiki.com/es/wiki/coronal-hole-high-speed-stream)

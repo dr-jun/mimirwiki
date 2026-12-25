@@ -4,7 +4,7 @@ subtitle: "Plateforme d'ingénierie agentique par IA open source et à code sour
 canonical_url: https://mimirwiki.com/fr/wiki/kilo-code
 language: fr
 page_class: entity
-revision_sha256: f1fa269aadcb34bd97c7ecfd7a4c26f13da8e12310d21620b0f64a497acf1a83
+revision_sha256: b028354cb64e141fcc1f048a3e30ed5d56d0a7f94d17292af71fd737795335a4
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 12
@@ -33,7 +33,7 @@ translations:
 
 > Kilo Code (désormais Kilo by Anaconda) est une plateforme d'agents de codage par IA indépendante du modèle, lancée en mars 2025 et acquise par Anaconda le 15 juillet 2026. Elle s'exécute sur VS Code, JetBrains, en ligne de commande (CLI), dans le cloud, sur Slack et via l'application Kilo Desktop en disponibilité générale. Au 24 décembre 2026, `Kilo-Org/kilocode` est sous licence MIT tandis que `Kilo-Org/kilo-desktop` est à code source disponible sous licence OCVSAL 1.0.
 
-Kilo Code (commercialisé sous le nom de Kilo by Anaconda) est un agent de codage par IA et une plateforme d'ingénierie agentique lancée en mars 2025, fonctionnant sur VS Code, les EDI JetBrains, une interface en ligne de commande (CLI) pour terminal, des agents dans le cloud, Slack, GitHub, des applications mobiles ainsi que l'application native Kilo Desktop. Elle offre un accès indépendant du modèle à plus de 500 modèles hébergés (chiffre communiqué par l'entreprise au 24 décembre 2026)…
+Kilo Code (commercialisé sous la marque Kilo by Anaconda) est un agent de programmation par IA et une plateforme d'ingénierie agentique lancée en mars 2025, qui fonctionne sur VS Code, les IDE JetBrains, l'interface en ligne de commande (CLI) de terminal, des agents cloud, Slack, GitHub, des applications mobiles et l'application native Kilo Desktop. Elle offre un accès indépendant du modèle à plus de 500 modèles hébergés (un chiffre communiqué par l'entreprise au 24 décembre 2026), la prise en charge de clés API fournies par l'utilisateur et l'exécution locale de modèles. Son dépôt principal `Kilo-Org/kilocode` est placé sous licence MIT, tandis que `Kilo-Org/kilo-desktop` utilise la licence à code source disponible OCVSAL 1.0. Le 15 juillet 2026, Anaconda a annoncé l'acquisition de Kilo Code pour des conditions financières non divulguées.
 
 **Aussi connu sous le nom de:** Kilo, Kilo by Anaconda, Kilo Desktop, Kilo-Org/kilocode
 
@@ -156,7 +156,7 @@ Aucune vérification indépendante n'est citée. Les chiffres de plus de 5 milli
 
 ## Citer cette page
 
-Mimirwiki. "Kilo Code." Version f1fa269a, 2026-12-24. https://mimirwiki.com/fr/wiki/kilo-code
+Mimirwiki. "Kilo Code." Version b028354c, 2026-12-24. https://mimirwiki.com/fr/wiki/kilo-code
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/kilo-code](https://mimirwiki.com/fr/wiki/kilo-code)

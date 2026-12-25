@@ -4,7 +4,7 @@ subtitle: "Limite ai prezzi di fornitura all’ingrosso di benzina, gasolio e ch
 canonical_url: https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling
 language: it
 page_class: entity
-revision_sha256: f153274b71b2445858adb4ec2586fd8d46ca3a655894f48c801e2de3387860c4
+revision_sha256: db53f49695f4edddc129e9d4e7bd6e5b5eefee1b77a41b1607998e72b8feee35
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > La Corea del Sud limita i prezzi di fornitura delle raffinerie per stabilizzare il costo interno dei carburanti, in base alla legge sulle attività commerciali relative al petrolio e ai combustibili alternativi. Dalle 00:00 del 12 dicembre 2026, per due settimane, il MOTIR ha ridotto di 60 KRW al litro tutti e tre i tetti, riportandoli ai livelli iniziali: 1.724 KRW per la benzina, 1.713 per il gasolio e 1.320 per il cherosene. Ha inoltre allentato i limiti alle esportazioni di benzina e gasolio.
 
-Il tetto ai prezzi dei prodotti petroliferi in Corea del Sud è una misura gestita dal Ministero del Commercio, dell’Industria e delle Risorse (MOTIR) che limita i prezzi di fornitura all’ingrosso che le raffinerie possono praticare per benzina, gasolio e cherosene. Introdotta nel marzo 2026 in base alla legge sulle attività commerciali relative al petrolio e ai combustibili alternativi, la misura è giunta alla tredicesima applicazione il 12 dicembre 2026, con una riduzione di 60 won sudcoreani…
+Il tetto ai prezzi dei prodotti petroliferi in Corea del Sud è una politica amministrata dal Ministero del Commercio, dell'Industria e delle Risorse (Ministry of Trade, Industry and Resources, MOTIR) che fissa un limite massimo ai prezzi di fornitura all'ingrosso che i raffinatori possono applicare per benzina, gasolio e cherosene. Introdotto nel marzo 2026 ai sensi della legge sulle attività relative al petrolio e ai combustibili alternativi (Petroleum and Alternative Fuel Business Act), il suo 13° ciclo è entrato in vigore il 12 dicembre 2026 con una riduzione di 60 KRW al litro.
 
 **Noto anche come:** Tetto coreano ai prezzi dei prodotti petroliferi, Tetto ai prezzi dei carburanti in Corea del Sud
 
@@ -137,7 +137,7 @@ Il Korea Development Institute (KDI) ha stimato che, tra marzo e ottobre 2026, i
 
 ## Cita questa pagina
 
-Mimirwiki. "Tetto ai prezzi dei prodotti petroliferi in Corea del Sud." Versione f153274b, 2026-12-12. https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Tetto ai prezzi dei prodotti petroliferi in Corea del Sud." Versione db53f496, 2026-12-12. https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling)

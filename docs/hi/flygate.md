@@ -4,7 +4,7 @@ subtitle: "प्री-मार्केट दवा बाइंडिंग
 canonical_url: https://mimirwiki.com/hi/wiki/flygate
 language: hi
 page_class: entity
-revision_sha256: 8c9d4b5d83dea91911be97d9afa8c7008900382279bedabe63dcc347856f081f
+revision_sha256: eef34715950150d7aed9f174e938f30e8eb6ef0ecef9c29d1308cd0e4cd7465c
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > FlyGate एक Apache-2.0 ओपन-सोर्स AI एजेंट वर्कफ़्लो है जो प्री-मार्केट बाइंडिंग पूर्वानुमान (FlyDiscovery) को पोस्ट-मार्केट FDA FAERS प्रतिकूल घटना ट्रायज (FlyVigilance) और तीन-चरणीय दावा आलोचक (claim critic) से जोड़ता है। टीम FlyGate ने नवंबर 2026 में AI Day Seoul के साथ आयोजित हैकाथॉन जीता और एक NVIDIA DGX Spark सिस्टम प्राप्त किया। परियोजना सामग्री के अनुसार, मूल्यांकन मेट्रिक्स स्व-रिपोर्ट किए गए रीप्ले (replays) हैं, न कि लाइव निगरानी या नैदानिक सलाह।
 
-FlyGate (Project-FlyGate) दक्षिण कोरिया में विकसित एक ओपन-सोर्स (Apache-2.0) एजेंटिक AI सॉफ़्टवेयर परियोजना है, जो प्री-मार्केट ड्रग-टारगेट बाइंडिंग पूर्वानुमान (FlyDiscovery) और पोस्ट-मार्केट प्रतिकूल घटना समीक्षा (FlyVigilance) को एक एकल वर्कफ़्लो में जोड़ती है, जिसे सहायक साक्ष्य से परे जाने वाले दावों को अस्वीकार करने के लिए डिज़ाइन किया गया है। इसका सोर्स कोड और दस्तावेज़ीकरण GitHub पर प्रकाशित हैं, साथ ही flygate.kr पर एक वेब डैशबोर्ड और एक स्थानीय कमांड-लाइन इंटरफ़ेस (CLI) उपलब्ध है…
+FlyGate (Project-FlyGate) दक्षिण कोरिया में विकसित एक ओपन-सोर्स (Apache-2.0) एजेंटिक एआई सॉफ्टवेयर प्रोजेक्ट है जो बाजार-पूर्व दवा-लक्ष्य बाइंडिंग पूर्वानुमान (FlyDiscovery) और बाजार-पश्चात प्रतिकूल घटना समीक्षा (FlyVigilance) को एक एकल वर्कफ़्लो में जोड़ता है जिसे सहायक साक्ष्यों से परे जाने वाले दावों को अस्वीकार करने के लिए डिज़ाइन किया गया है। इसका सोर्स कोड और दस्तावेज़ GitHub पर flygate.kr पर एक वेब डैशबोर्ड और NVIDIA API कुंजी की आवश्यकता वाले एक स्थानीय कमांड-लाइन इंटरफ़ेस (CLI) के साथ प्रकाशित किए गए हैं।
 
 **अन्य नाम:** Project-FlyGate, FlyDiscovery, FlyVigilance
 
@@ -151,7 +151,7 @@ MaleCNS v1.0 ड्रोसोफिला (Drosophila) कनेक्टो�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "FlyGate." संस्करण 8c9d4b5d, 2026-12-23. https://mimirwiki.com/hi/wiki/flygate
+Mimirwiki. "FlyGate." संस्करण eef34715, 2026-12-23. https://mimirwiki.com/hi/wiki/flygate
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/flygate](https://mimirwiki.com/hi/wiki/flygate)

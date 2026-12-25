@@ -4,7 +4,7 @@ subtitle: "Experimental open-source multiplayer platform for AI agents by Earend
 canonical_url: https://mimirwiki.com/wiki/pi-roam
 language: en
 page_class: entity
-revision_sha256: 856091cd16571855be96a12b0f53bba3ae81032eb1779f2d1454b0bd6816d0aa
+revision_sha256: f61975a0ae8bd18dd9b2e6b7d34355b388d998741ed4b8c2fb7707d541f4b9d4
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -137,7 +137,7 @@ No. Earendil states that agents in the 2026-12-21 alpha run with full access to 
 ## Timeline
 
 - 2025-08-09: The `earendil-works/pi` GitHub repository is created. [7]
-- 2026-04-01: Month reported by TechCrunch and BeantownMV for Pi creator Mario Zechner joining Earendil with Pi. [1][2]
+- 2026-04: Mario Zechner, the creator of Pi, joins Earendil and brings Pi with him. [1][2]
 - 2026-07-08: Databricks publishes its internal coding-agent benchmark comparing harnesses including Pi, Claude Code, and Codex. [9]
 - 2026-12-03: Researchers submit the HarnessTax preprint (`arXiv:2612.05657`) comparing Claude Code, Codex, and Pi across four benchmarks. [8]
 - 2026-12-21: Earendil releases Pi Roam in public alpha and announces a $25 million seed round. [1][3]
@@ -156,7 +156,7 @@ No. Earendil states that agents in the 2026-12-21 alpha run with full access to 
 
 ## Cite this page
 
-Mimirwiki. "Pi Roam." Version 856091cd, 2026-12-24. https://mimirwiki.com/wiki/pi-roam
+Mimirwiki. "Pi Roam." Version f61975a0, 2026-12-24. https://mimirwiki.com/wiki/pi-roam
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/pi-roam](https://mimirwiki.com/wiki/pi-roam)

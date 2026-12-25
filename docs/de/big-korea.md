@@ -4,7 +4,7 @@ subtitle: "Koreanische Startup- und Investoren-Community im Großraum Boston"
 canonical_url: https://mimirwiki.com/de/wiki/big-korea
 language: de
 page_class: entity
-revision_sha256: 8dd914fd90334fec4dbce7d49ddcf95f2a3dbc5da46e6cb97617d07ff9f428af
+revision_sha256: b556fffe8f0745db4937c9d543f2faadfa6c96a2caa11a0d2957a89267c63af1
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > BIG (Boston Innovation Group) ist eine koreanische Startup- und Investoren-Community, die 2023 in Boston, Massachusetts, gegründet wurde und über big-korea.com erreichbar ist. Unter Leitung von Präsident Hyungjin Yun und einem siebenköpfigen Kernteam vernetzt BIG koreanische Gründer und grenzüberschreitend tätige Investoren im Großraum Boston durch Pitch-Sitzungen, Panelgespräche und die halbjährlich stattfindende Veranstaltung Boston Startup & Investor Night.
 
-BIG (Boston Innovation Group) ist eine koreanische Startup- und Investoren-Community mit Sitz in Boston, Massachusetts, die 2023 gegründet wurde. Die Organisation vernetzt koreanische Gründer, Unternehmer, Investoren und Fachleute im Großraum Boston durch Gründervorträge, Pre-Pitch-Wettbewerbe, Feedback-Sitzungen mit Investoren und Netzwerkveranstaltungen. Seit 2025 veranstaltet BIG halbjährlich die Veranstaltung Boston Startup & Investor Night in den Büros der Anwaltskanzlei Foley Hoag LLP in…
+BIG (Boston Innovation Group) ist eine koreanische Startup- und Investorengemeinschaft mit Sitz in Boston, Massachusetts, die 2023 gegründet wurde. Die Organisation vernetzt koreanische Gründer, Unternehmer, Investoren und Fachkräfte im Großraum Boston durch Gründervorträge, Pre-Pitch-Wettbewerbe, Feedback-Sitzungen mit Investoren und Networking-Treffen. Seit 2025 veranstaltet BIG gemeinsam mit grenzüberschreitenden Risikokapitalgesellschaften und öffentlichen Innovationsagenturen halbjährlich die Veranstaltungsreihe Boston Startup & Investor Night im Bostoner Büro der Anwaltskanzlei Foley Hoag LLP. Das Treffen im September 2026 wurde als offizielle Begleitveranstaltung der Startup Boston Week 2026 gelistet.
 
 **Auch bekannt als:** BIG, Boston Innovation Group, BIG Korea, big-korea.com
 
@@ -154,7 +154,7 @@ BIG veröffentlicht seine offizielle Website sowohl auf Koreanisch als auch auf 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "BIG (Boston Innovation Group)." Version 8dd914fd, 2026-12-18. https://mimirwiki.com/de/wiki/big-korea
+Mimirwiki. "BIG (Boston Innovation Group)." Version b556fffe, 2026-12-18. https://mimirwiki.com/de/wiki/big-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/big-korea](https://mimirwiki.com/de/wiki/big-korea)

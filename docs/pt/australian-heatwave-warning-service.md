@@ -4,7 +4,7 @@ subtitle: "Sistema nacional de previsão e alerta de ondas de calor do Departame
 canonical_url: https://mimirwiki.com/pt/wiki/australian-heatwave-warning-service
 language: pt
 page_class: entity
-revision_sha256: d0ef9d60e200123fc868ac1012ee6c2d7aa02451ab54c14c42cc7cc182f168b8
+revision_sha256: a6b2ea7581251febd8fcc9328037a8f59f5c3bdfc7beafdee4adbbab385632e0
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > O Departamento de Meteorologia da Austrália (BOM) opera o serviço geralmente de outubro a março para prever períodos de calor atípico de vários dias. O serviço compara as temperaturas diurnas e noturnas de 3 dias com o clima local e as temperaturas dos 30 dias anteriores. Publica previsões para 7 dias e emite alertas por distrito quando prevê ondas de calor severas ou extremas nos 4 dias seguintes, como o alerta de onda de calor severa para Nova Gales do Sul de 12 a 15 de dezembro de 2026.
 
-O Serviço Australiano de Alerta de Ondas de Calor é o programa nacional de previsão e alerta de ondas de calor operado pelo Departamento de Meteorologia da Austrália (Bureau of Meteorology, BOM) no âmbito do Marco Nacional de Alerta de Ondas de Calor. O serviço compara as temperaturas máximas e mínimas de 3 dias com as normais climatológicas locais e com as temperaturas dos 30 dias anteriores. Com base nessa análise, emite previsões para 7 dias e alertas com horizonte de 4 dias para ondas de…
+O Serviço Australiano de Alerta de Ondas de Calor (Australian Heatwave Warning Service) é o programa nacional de previsão e alerta de ondas de calor operado pelo Escritório de Meteorologia (Bureau of Meteorology, BOM) da Austrália sob a Estrutura Nacional de Alerta de Ondas de Calor (National Heatwave Warning Framework). Utilizando temperaturas máximas e mínimas de 3 dias comparadas com as normas climáticas locais e os 30 dias anteriores, emite previsões de 7 dias e alertas de 4 dias para ondas de calor severas ou extremas.
 
 **Também conhecido como:** Serviço de Alerta de Ondas de Calor do BOM, Serviço de Ondas de Calor da Austrália
 
@@ -123,7 +123,7 @@ Em 12 de dezembro de 2026, o BOM emitiu um alerta de onda de calor severa para 1
 
 ## Citar esta página
 
-Mimirwiki. "Serviço Australiano de Alerta de Ondas de Calor." Versão d0ef9d60, 2026-12-12. https://mimirwiki.com/pt/wiki/australian-heatwave-warning-service
+Mimirwiki. "Serviço Australiano de Alerta de Ondas de Calor." Versão a6b2ea75, 2026-12-12. https://mimirwiki.com/pt/wiki/australian-heatwave-warning-service
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/australian-heatwave-warning-service](https://mimirwiki.com/pt/wiki/australian-heatwave-warning-service)

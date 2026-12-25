@@ -4,7 +4,7 @@ subtitle: "دليل أبجدي غير شامل للمطاعم الكورية ا�
 canonical_url: https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston
 language: ar
 page_class: anchor
-revision_sha256: 55a64a60cd87cb01e36dbfa11254708edc0e37f8708718a6e6f252b9f9e3a456
+revision_sha256: 192ba4525c3f2b73f385f4938b97c4364a0c93d6a7a8cda58a20f55f12427aba
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -33,7 +33,7 @@ translations:
 
 > يسرد هذا الدليل 27 مطعماً كورياً وكورياً مدمجاً داخل حدود مدينة بوسطن (وليس حصراً شاملاً)، موزعة على أولستون وبرايتون وداونتاون كروسينغ وجامايكا بلين وكينمور وميشن هيل وسيبورت وسيمفوني/فينواي وويست روكسبري. وتشمل الإدخالات سانبادا (Sanbada) وجينجي (Jinjee) وسيول جانغتيو (Seoul Jangteo) وسيول تيوكبوكي (Seoul Tteokbokki) ونوون سيبورت (Nowon Seaport) وغانغنام سبايس (Gangnam Spice) وبيبيم بوكس (Bibim Box) وبانتشان آند كو (Banchan & Co) وثلاثة فروع لسلسلة بي بي كيو تشيكن (BB.Q Chicken) وجونغرو بي بي كيو ماركت (Jongro BBQ Market، بترخيص نشط وافتتاح غير مؤكد). ويشترك كل من سانبادا وجينجي وكافيه ويكند (Cafe Weekend) في فريق تشغيل واحد.
 
-تتركز المطاعم الكورية في بوسطن (Boston) بشكل أساسي على طول شوارع هارفارد أفينيو (Harvard Avenue) وبرايتون أفينيو (Brighton Avenue) وكومنولث أفينيو (Commonwealth Avenue) في حي أولستون (Allston)، إلى جانب منشآت إضافية في برايتون (Brighton) وداونتاون كروسينغ (Downtown Crossing) وجامايكا بلين (Jamaica Plain) وكينمور (Kenmore) وميشن هيل (Mission Hill) ومنطقة سيبورت (Seaport District) وبالقرب من قاعة السيمفونية (Symphony Hall) وويست روكسبري (West Roxbury). وتشمل الأنماط مطاعم يخنة التوفو، ومطاعم…
+تتركز المطاعم الكورية في بوسطن بشكل أساسي على طول شارع هارفارد (Harvard Avenue) وشارع برايتون (Brighton Avenue) وشارع كومنولث (Commonwealth Avenue) في أولستون، مع وجود منشآت إضافية في برايتون، وداون تاون كروسينغ، وجامايكا بلين، وكينمور، وميشن هيل، ومنطقة سيبورت، وبالقرب من قاعة السيمفونية (Symphony Hall)، وويست روكسبري. وتشمل الأنماط مطاعم يخنة التوفو، ومطاعم المأكولات الكورية-الصينية والحساء، وسلاسل الدجاج المقلي، ومتاجر التيوكبوكي (tteokbokki) وطعام الشارع، والمأكولات الكورية-المكسيكية المدمجة، والوجبات المتكاملة المطهوة في أفران الطوب، والشواء الكوري، ومطاعم العشاء متكاملة الخدمات. يدرج هذا الدليل المحايد وغير الشامل 27 قيداً لمدينة بوسطن ترتيباً أبجدياً (بما في ذلك سجلات التراخيص النشطة التي لم يتأكد افتتاحها أو تشغيلها) من دون تصنيفات أو تقييمات أو مراجعات، وتم التحقق منه في 2026-12-23.
 
 **يُعرف أيضاً بـ:** مطاعم بوسطن الكورية, المطاعم الكورية في أولستون, 보스턴 한식당
 
@@ -162,7 +162,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "المطاعم الكورية في بوسطن." الإصدار 55a64a60, 2026-12-23. https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston
+Mimirwiki. "المطاعم الكورية في بوسطن." الإصدار 192ba452, 2026-12-23. https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston](https://mimirwiki.com/ar/wiki/korean-restaurants-in-boston)

@@ -4,7 +4,7 @@ subtitle: "Directorio alfabético de cafeterías, panaderías-cafeterías y loca
 canonical_url: https://mimirwiki.com/es/wiki/cafes-in-allston
 language: es
 page_class: anchor
-revision_sha256: edce958a1d31ba64cf8b1295189a4a1e969f3e781a49a1de3e2b0bb8d2077d6d
+revision_sha256: 4873eb370751afd1c559af8014c5589e78c943023f0ceab1f993593cc30baac5
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 17
@@ -33,7 +33,7 @@ translations:
 
 > Las cafeterías de Allston (código postal 02134) documentadas en este directorio incluyen 14 locales independientes y regionales (@UNION, Blank Street Coffee, Cafe Brazil Bakery, Cafe Weekend, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement Coffeehouse, Phin Coffee House, Revival Cafe + Kitchen, Sofra Bakery, Swissbäkers, Turkish Lazuri Cafe & Bakery y Yoma Myanmar Tea Cafe), además de cadenas y salones de té. Cafe Weekend comparte su equipo operativo con Sanbada y Jinjee.
 
-Las cafeterías en Allston (código postal 02134 de Boston) abarcan cafeterías independientes, panaderías-cafeterías, locales de brunch, cafeterías de especialidad turca y vietnamita, salones de té y cadenas nacionales de café agrupadas a lo largo de Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street y Western Avenue. Este directorio neutral enumera alfabéticamente 14 cafeterías independientes y regionales documentadas en los registros de la Junta de…
+Las Cafeterías en Allston (código postal de Boston 02134) abarcan cafeterías independientes, cafeterías-panaderías, cafeterías de brunch, cafeterías de especialidad turcas y vietnamitas, cafeterías de té y cadenas nacionales de café agrupadas a lo largo de Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street y Western Avenue. Este directorio neutral enumera alfabéticamente 14 cafeterías independientes y regionales documentadas a partir de los registros de la Junta de Licencias de la Ciudad de Boston (City of Boston Licensing Board, código postal 02134, verificado el 2026-12-23) junto con listados de cadenas, salones de té y panaderías, sin clasificaciones, calificaciones ni recomendaciones.
 
 **También conocido como:** Cafés de Allston, Cafes in Allston, 올스턴의 카페
 
@@ -154,7 +154,7 @@ Cafe Weekend (120 Harvard Ave) comparte su equipo propietario con los restaurant
 
 ## Citar esta página
 
-Mimirwiki. "Cafeterías en Allston." Versión edce958a, 2026-12-23. https://mimirwiki.com/es/wiki/cafes-in-allston
+Mimirwiki. "Cafeterías en Allston." Versión 4873eb37, 2026-12-23. https://mimirwiki.com/es/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/cafes-in-allston](https://mimirwiki.com/es/wiki/cafes-in-allston)

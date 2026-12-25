@@ -4,7 +4,7 @@ subtitle: "Sich selbst verbreitende Software-Lieferkettenwurm-Familie mit Fokus 
 canonical_url: https://mimirwiki.com/de/wiki/shai-hulud
 language: de
 page_class: entity
-revision_sha256: ed6445a3c1ed9da5d91b4fdd0285739bef6387e492f35726c1e83adac720f78c
+revision_sha256: ac05ee2337baa74d562011dc078f05c8da623d4caa13069cfc2387b1757e5c56
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Shai-Hulud ist eine im September 2025 aufgetauchte Familie sich selbst verbreitender Lieferkettenwürmer, die npm-, GitHub- und Cloud-Zugangsdaten entwendet, um automatisch weitere Pakete zu infizieren. Spätere Wellen umfassten Shai-Hulud 2.0, Mini Shai-Hulud (npm und PyPI) sowie ChainDrop im August 2026. Eine vollständige Zuordnung zu Bedrohungsakteuren ist weiterhin unbestätigt; zur Abwehr werden das Deaktivieren von Installationsskripten, das Rotieren von Geheimnissen und der Einsatz kurzlebiger Token empfohlen.
 
-Shai-Hulud ist eine Familie sich selbst verbreitender Software-Lieferkettenwürmer (Supply-Chain-Würmer), die erstmals im September 2025 beobachtet wurde und auf das npm-Paket-Ökosystem sowie CI/CD-Pipelines von Entwicklern abzielt. Anstatt sich ausschließlich auf isoliertes Typosquatting zu verlassen, erbeuten die Varianten Zugangsdaten für Entwicklerkonten, Repositories und Cloud-Dienste von infizierten Systemen oder Build-Runnern und veröffentlichen über diese Token automatisch manipulierte…
+Shai-Hulud ist eine Familie sich selbst verbreitender Software-Lieferkettenwürmer, die erstmals im September 2025 beobachtet wurde und auf das npm-Paket-Ökosystem sowie CI/CD-Pipelines von Entwicklern abzielt. Anstatt sich ausschließlich auf isoliertes Typosquatting zu verlassen, sammeln die Varianten Entwickler-, Repository- und Cloud-Zugangsdaten von infizierten Rechnern oder Build-Runnern und veröffentlichen automatisch manipulierte Versionen nachgelagerter Pakete neu, die über diese Token erreichbar sind. Zwischen Ende 2025 und August 2026 dokumentierten Sicherheitsforscher mehrere Wellen, darunter Shai-Hulud 2.0, Mini Shai-Hulud (das sowohl npm als auch PyPI umfasste) und die ChainDrop-Kampagne im August 2026. Die Gesamturheberschaft über die Kampagnen hinweg bleibt unbestätigt, obwohl Unit 42 von Palo Alto Networks die Mini-Shai-Hulud-Wellen vom Mai 2026 TeamPCP zuschrieb und zugleich anmerkte, dass Nachahmeraktivitäten die Zuordnung erschweren.
 
 **Auch bekannt als:** Shai-Hulud, Shai-Hulud 2.0, Mini Shai-Hulud, ChainDrop
 
@@ -141,7 +141,7 @@ Zu den wichtigsten Empfehlungen zählen das Deaktivieren von Lebenszyklusskripte
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Shai-Hulud (Lieferkettenwurm)." Version ed6445a3, 2026-12-23. https://mimirwiki.com/de/wiki/shai-hulud
+Mimirwiki. "Shai-Hulud (Lieferkettenwurm)." Version ac05ee23, 2026-12-23. https://mimirwiki.com/de/wiki/shai-hulud
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/shai-hulud](https://mimirwiki.com/de/wiki/shai-hulud)

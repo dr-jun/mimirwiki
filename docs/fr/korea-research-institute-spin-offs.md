@@ -4,7 +4,7 @@ subtitle: "Dispositif prévu par la loi sud-coréenne pour commercialiser les r�
 canonical_url: https://mimirwiki.com/fr/wiki/korea-research-institute-spin-offs
 language: fr
 page_class: concept
-revision_sha256: f823395e2d782b791d32f5de67be4cdd50010b430a0188510bc78fd3676de8b6
+revision_sha256: fbe500c68dfbdd2af452b22fed78b87baa5336cb8afee949f5a72ce0d5d8e0e2
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Les entreprises issues d’instituts de recherche sont immatriculées dans les zones spéciales de R&D de Corée du Sud au titre de l’article 9-3 de la loi spéciale relative à la promotion de ces zones. Un institut public de recherche ou une université détient au moins 10 % de leur capital afin de commercialiser des technologies issues de la recherche publique. Fin novembre 2026, 1 389 entreprises étaient en activité dans 19 zones du pays.
 
-Les entreprises issues d’instituts de recherche (연구소기업) sont des sociétés créées dans les zones spéciales de recherche et développement (R&D) de Corée du Sud pour commercialiser directement les résultats de la recherche publique. Un institut public de recherche, une université ou une société de portefeuille technologique détient au moins 10 % de leur capital. La Fondation INNOPOLIS administre le dispositif sous la tutelle du ministère des Sciences et des Technologies de l’information et de la…
+Les Entreprises issues d’instituts de recherche en Corée du Sud (연구소기업) sont des sociétés établies au sein des zones spéciales de R&D de Corée du Sud avec au moins 10 % du capital détenu par un institut de recherche public, une université ou une société holding technologique afin de commercialiser directement la recherche publique. Supervisé par le ministère des Sciences et des TIC (Ministry of Science and ICT, MSIT), le programme est administré par l’INNOPOLIS Foundation.
 
 **Aussi connu sous le nom de:** Entreprise issue d’un institut de recherche, 연구소기업, 한국 연구소기업 제도
 
@@ -127,7 +127,7 @@ Le 7 décembre 2026, le MSIT a sélectionné 16 entreprises dans le cadre d’un
 
 ## Citer cette page
 
-Mimirwiki. "Entreprises issues d’instituts de recherche en Corée du Sud." Version f823395e, 2026-12-07. https://mimirwiki.com/fr/wiki/korea-research-institute-spin-offs
+Mimirwiki. "Entreprises issues d’instituts de recherche en Corée du Sud." Version fbe500c6, 2026-12-07. https://mimirwiki.com/fr/wiki/korea-research-institute-spin-offs
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-research-institute-spin-offs](https://mimirwiki.com/fr/wiki/korea-research-institute-spin-offs)

@@ -4,7 +4,7 @@ subtitle: "Sandbox-Plattform auf Basis von Firecracker-MicroVMs mit Open-Source-
 canonical_url: https://mimirwiki.com/de/wiki/superserve
 language: de
 page_class: entity
-revision_sha256: f0f307c41152342f335805dda70fbfaf984f49168a81705c78f088d4777852b3
+revision_sha256: 3f211e490c3f96d31649e8a64353bd5c25f3627c7b4c28cd1d01f02c7820cbe9
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Laut Website und GitHub-Repository von Superserve richtet sich die Plattform an Agenten-Umgebungen (Agent Harnesses) wie Claude Code, Codex, Cursor, OpenCode, Hermes und OpenClaw und bietet isolierte virtuelle Maschinen im Rahmen eines verwalteten Dienstes ab 20 US-Dollar pro Monat (zuzüglich einer begrenzten kostenlosen Testphase). Das Apache-2.0-Repository umfasst Client-SDKs, CLI, MCP-Server und Konsolen-Code, jedoch nicht die gehostete Firecracker-Server-Laufzeitumgebung. Leistungsbenchmarks und Compliance-Angaben stammen aus Projektunterlagen und wurden in den untersuchten Quellen nicht unabhängig geprüft.
 
-Superserve ist eine Cloud-Sandbox-Plattform auf Basis von Firecracker-MicroVMs für langlebige Agenten der künstlichen Intelligenz (KI). Sie bietet persistente Festplatten, Pausieren und Fortsetzen unter Beibehaltung des VM-Zustands, Snapshot-Forking, Egress-Regeln sowie einen Secrets-Broker mit Austausch von Anmeldedaten. Das öffentliche GitHub-Repository (superserve-ai/superserve) ist unter Apache-2.0 lizenziert und stellt die TypeScript- und Python-SDKs, die Befehlszeilenschnittstelle (CLI)…
+Superserve ist eine auf Firecracker-Mikro-VMs basierende Cloud-Sandbox-Plattform für langlaufende Agenten der künstlichen Intelligenz (KI), die persistente Festplatten, Pausieren und Fortsetzen mit erhaltenem VM-Zustand, das Verzweigen von Snapshots, Egress-Regeln und einen Secrets-Broker mit Anmeldedatentausch bietet. Das öffentliche GitHub-Repository (superserve-ai/superserve) steht unter der Lizenz Apache-2.0 und stellt die SDKs für TypeScript und Python, die Befehlszeilenschnittstelle (CLI), den Server für das Model Context Protocol (MCP), die Webkonsole sowie die Dokumentation bereit.
 
 **Auch bekannt als:** superserve-ai/superserve, @superserve/sdk, @superserve/cli, @superserve/mcp
 
@@ -129,7 +129,7 @@ Auf der Website werden eine begrenzte kostenlose Testphase ohne erforderliche Kr
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Superserve." Version f0f307c4, 2026-12-23. https://mimirwiki.com/de/wiki/superserve
+Mimirwiki. "Superserve." Version 3f211e49, 2026-12-23. https://mimirwiki.com/de/wiki/superserve
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/superserve](https://mimirwiki.com/de/wiki/superserve)

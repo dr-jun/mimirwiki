@@ -4,7 +4,7 @@ subtitle: "Plafonnement des prix de gros de l’essence, du gazole et du kéros�
 canonical_url: https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
 language: fr
 page_class: entity
-revision_sha256: 8fbb1b352071f59083ab0d95f865b122db18604e2c6eafc62703c12c7649b27f
+revision_sha256: b31bb1dc6fc773c413bb848df8bdcea9cd88549474c0189c3d34de135aaff4d5
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > La Corée du Sud plafonne les prix de gros pratiqués par les raffineurs afin de stabiliser les prix intérieurs des carburants, en vertu de la loi sur les activités liées au pétrole et aux carburants de substitution. Pour la 13e période, applicable pendant deux semaines à compter du 12 décembre 2026 à 0 h, le MOTIR a ramené les trois plafonds à leurs niveaux initiaux en les abaissant de 60 KRW par litre, à 1 724 KRW pour l’essence, 1 713 KRW pour le gazole et 1 320 KRW pour le kérosène. Il a également assoupli les limites d’exportation de l’essence et du gazole.
 
-Le plafonnement des prix des produits pétroliers en Corée du Sud est un dispositif administré par le ministère du Commerce, de l’Industrie et des Ressources (MOTIR) qui fixe les prix de gros maximaux que les raffineurs peuvent facturer pour l’essence, le gazole et le kérosène. Instauré en mars 2026 en vertu de la loi sur les activités liées au pétrole et aux carburants de substitution, le dispositif est entré dans sa 13e période d’application le 12 décembre 2026, avec une baisse de 60 wons…
+Le plafonnement des prix des produits pétroliers en Corée du Sud est une politique administrée par le ministère du Commerce, de l'Industrie et des Ressources (Ministry of Trade, Industry and Resources, MOTIR) qui plafonne les prix d'approvisionnement de gros que les raffineurs peuvent facturer pour l'essence, le diesel et le kérosène. Introduit en mars 2026 en vertu de la loi sur les activités liées au pétrole et aux carburants de substitution (Petroleum and Alternative Fuel Business Act), son 13e cycle est entré en vigueur le 12 décembre 2026 avec une baisse de 60 KRW par litre.
 
 **Aussi connu sous le nom de:** Plafonnement des prix pétroliers en Corée du Sud, Plafonnement des prix des carburants en Corée du Sud
 
@@ -137,7 +137,7 @@ L’Institut coréen du développement (KDI) a estimé qu’entre mars et octobr
 
 ## Citer cette page
 
-Mimirwiki. "Plafonnement des prix des produits pétroliers en Corée du Sud." Version 8fbb1b35, 2026-12-12. https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Plafonnement des prix des produits pétroliers en Corée du Sud." Version b31bb1dc, 2026-12-12. https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling)

@@ -4,7 +4,7 @@ subtitle: "Projet de règlement britannique portant à 16 ans l’âge minimum p
 canonical_url: https://mimirwiki.com/fr/wiki/uk-social-media-minimum-age
 language: fr
 page_class: concept
-revision_sha256: e772fa0c043cb2ad409804335b551f9e7d55f451290247b341c2d44c6944aefc
+revision_sha256: 3f014d620b4aec2cee85c261b82d6f006b292611b2060843d7b6e60f3f15117e
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -31,7 +31,7 @@ translations:
 
 # Réglementation britannique sur l’âge minimum d’accès aux réseaux sociaux
 
-> Le 8 décembre 2026, le ministère britannique du Numérique, de la Culture, des Médias et du Sport (DCMS) a déposé devant le Parlement un projet de règlement portant à 16 ans l’âge minimum pour détenir un compte sur les réseaux sociaux en Angleterre, au pays de Galles, en Écosse et en Irlande du Nord. Sous réserve de l’approbation parlementaire selon la procédure affirmative applicable aux projets de règlement, les principales obligations doivent entrer en vigueur le 26 mai 2027. L’Ofcom en assurera le respect en vertu de l’Online Safety Act 2023. Les fournisseurs concernés devront mettre en place des dispositifs hautement efficaces de vérification de l’âge (HEAA) et des mesures contre le contournement. Les applications de messagerie, les applications éducatives et les applications d’écoute de musique en ligne sont exemptées. La responsabilité juridique incombe aux plateformes, sans…
+> Le 8 décembre 2026, le ministère britannique du Numérique, de la Culture, des Médias et du Sport (DCMS) a soumis au Parlement un projet de réglementation visant à relever à 16 ans l'âge minimum pour posséder un compte sur les réseaux sociaux en Angleterre, au pays de Galles, en Écosse et en Irlande du Nord. Sous réserve de la procédure parlementaire d'approbation préalable, les obligations principales doivent entrer en vigueur le 26 mai 2027 et seront appliquées par l'Ofcom dans le cadre de la loi sur la sécurité en ligne de 2023 (Online Safety Act 2023). Les fournisseurs de services concernés doivent mettre en place une vérification de l'âge hautement efficace (HEAA) et des mesures anticontournement, tandis que les applications de messagerie, éducatives et de streaming musical restent exemptées. La responsabilité juridique incombe aux plateformes plutôt qu'aux enfants ou aux parents.
 
 La réglementation britannique sur l’âge minimum d’accès aux réseaux sociaux est un projet de texte d’application déposé devant le Parlement britannique le 8 décembre 2026. Sous réserve de l’approbation du Parlement, elle impose aux fournisseurs de réseaux sociaux concernés d’empêcher les enfants de moins de 16 ans de détenir un compte à compter du 26 mai 2027.
 
@@ -122,7 +122,7 @@ Non. Les services dont la fonction principale est la messagerie privée (comme W
 
 ## Citer cette page
 
-Mimirwiki. "Réglementation britannique sur l’âge minimum d’accès aux réseaux sociaux." Version e772fa0c, 2026-12-09. https://mimirwiki.com/fr/wiki/uk-social-media-minimum-age
+Mimirwiki. "Réglementation britannique sur l’âge minimum d’accès aux réseaux sociaux." Version 3f014d62, 2026-12-09. https://mimirwiki.com/fr/wiki/uk-social-media-minimum-age
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/uk-social-media-minimum-age](https://mimirwiki.com/fr/wiki/uk-social-media-minimum-age)

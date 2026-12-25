@@ -4,7 +4,7 @@ subtitle: "Diretrizes estatutárias da Grã-Bretanha que regem a alocação just
 canonical_url: https://mimirwiki.com/pt/wiki/uk-tipping-code-of-practice
 language: pt
 page_class: entity
-revision_sha256: 48c6f0d67bb0660c17220405f1dbc368475c03fec717e23be3ae176060f755ae
+revision_sha256: 35ae28d06b84498fc0be7875a70a6e7d5a7da18040d23f8c3cd1997d38375a38
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > O Código de Prática Estatutário do Reino Unido sobre a Distribuição Justa e Transparente de Gorjetas define padrões estatutários para empregadores na Inglaterra, Escócia e País de Gales (excluindo a Irlanda do Norte) quanto ao repasse de gorjetas sem deduções. Um código revisado publicado em 22 de dezembro de 2026 entra em vigor em 1º de janeiro de 2027, acrescentando consulta obrigatória aos trabalhadores, resumos anonimizados de feedback e revisões trienais da política.
 
-O Código de Prática Estatutário do Reino Unido sobre a Distribuição Justa e Transparente de Gorjetas (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) é uma orientação estatutária emitida sob as seções 27P e 27Q da Lei de Direitos Trabalhistas de 1996 (Employment Rights Act 1996, inseridas pela seção 9 da Lei de Emprego sobre Alocação de Gorjetas de 2023, ou Employment (Allocation of Tips) Act 2023) para promover a justiça e a transparência na forma como os…
+O Código de Prática Estatutário do Reino Unido sobre a Distribuição Justa e Transparente de Gorjetas (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) é uma orientação estatutária emitida nos termos das seções 27P e 27Q da Lei dos Direitos Trabalhistas de 1996 (Employment Rights Act 1996, inseridas pela seção 9 da Lei do Emprego (Alocação de Gorjetas) de 2023, Employment (Allocation of Tips) Act 2023) para promover a equidade e a transparência na forma como os empregadores lidam com gorjetas, gratificações e taxas de serviço qualificadas. Aplica-se à Inglaterra, Escócia e País de Gales, e não se aplica à Irlanda do Norte, onde a legislação sobre gorjetas é descentralizada. O código original foi publicado em 29 de julho de 2024 e retirado em 23 de dezembro de 2026, antes de um código revisado publicado em 22 de dezembro de 2026 após a Lei dos Direitos Trabalhistas de 2025 (Employment Rights Act 2025). Entrando em vigor na sexta-feira, 1º de janeiro de 2027, o código revisado acrescenta consulta obrigatória aos trabalhadores, resumos de feedback anonimizados e a exigência de revisar as políticas escritas sobre gorjetas pelo menos uma vez a cada três anos.
 
 **Também conhecido como:** Código de Prática sobre Gorjetas, Código de Prática Revisado sobre a Distribuição Justa e Transparente de Gorjetas, Código da Lei de Alocação de Gorjetas de 2023
 
@@ -136,7 +136,7 @@ Não. Sob o Employment (Allocation of Tips) Act 2023, conforme explicado pelo Ac
 
 ## Citar esta página
 
-Mimirwiki. "Código de Prática Estatutário do Reino Unido sobre a Distribuição Justa e Transparente de Gorjetas." Versão 48c6f0d6, 2026-12-23. https://mimirwiki.com/pt/wiki/uk-tipping-code-of-practice
+Mimirwiki. "Código de Prática Estatutário do Reino Unido sobre a Distribuição Justa e Transparente de Gorjetas." Versão 35ae28d0, 2026-12-23. https://mimirwiki.com/pt/wiki/uk-tipping-code-of-practice
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/pt/wiki/uk-tipping-code-of-practice)

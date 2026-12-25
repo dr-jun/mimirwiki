@@ -4,7 +4,7 @@ subtitle: "شركة أمريكية للحوسبة المتسارعة وأشبا�
 canonical_url: https://mimirwiki.com/ar/wiki/nvidia
 language: ar
 page_class: entity
-revision_sha256: cbeece7546bd3b9700f91b7540c04d83779ebddaac35722d5b622c3555bbe707
+revision_sha256: 75028ed7a646df7b8258f2fba466d4f04ce57dca5c297db6bab7134113778c89
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 37
@@ -33,7 +33,7 @@ translations:
 
 > أعلنت شركة إنفيديا (NASDAQ: NVDA) عن إيرادات للربع الثالث من السنة المالية 2027 بلغت 115.8 مليار دولار، بالتزامن مع بدء شحن أنظمة Vera Rubin NVL72 واتفاقية معلقة للاستحواذ على شركة Hugging Face. وعقب استقالة الرئيس التنفيذي جينسن هوانغ وإعادته إلى منصبه في نوفمبر 2026، وتوسيع برامج الامتثال لضوابط التصدير، وتأخر الإفصاح عن النموذج 10-Q، أفادت تقارير إخبارية في 22 ديسمبر 2026 بأن وكالة إس آند بي غلوبال للتصنيفات الائتمانية (S&P Global Ratings) خفضت التصنيف طويل الأجل لشركة إنفيديا من AA إلى AA- (مع نظرة مستقبلية سلبية)، كما ناقش هوانغ احتمال تأجير رقائق الذكاء الاصطناعي.
 
-شركة إنفيديا (NVIDIA Corporation؛ المدرجة في بورصة ناسداك بالرمز: NVDA) هي شركة أمريكية لتصميم أشباه الموصلات بلا مصانع خاصة (Fabless) والحوسبة المتسارعة، يقع مقرها الرئيسي في سانتا كلارا بولاية كاليفورنيا، وأسسها في أبريل 1993 كل من جينسن هوانغ (Jensen Huang) وكريس مالاتشوفسكي (Chris Malachowsky) وكيرتيس بريم (Curtis Priem). تصمم إنفيديا وحدات معالجة الرسومات (GPUs)، ووحدات المعالجة المركزية لمراكز البيانات القائمة على معمارية ARM، وتقنيات الربط البيني عالية السرعة (NVLink، وInfiniBand،…
+شركة إنفيديا (NVIDIA) (مدرجة في بورصة ناسداك تحت الرمز NASDAQ: NVDA) هي شركة أمريكية لأشباه الموصلات غير المصنعة والحوسبة المتسارعة يقع مقرها الرئيسي في سانتا كلارا، كاليفورنيا، تأسست في أبريل 1993 على يد جنسن هوانغ وكريس مالاتشوسكي وكيرتس بريم. تصمم إنفيديا (NVIDIA) وحدات معالجة الرسومات (GPUs)، ووحدات المعالجة المركزية لمراكز البيانات القائمة على معمارية ARM، والوصلات البينية عالية السرعة (NVLink، وInfiniBand، وSpectrum-X)، وحزمة البرمجيات CUDA.
 
 **يُعرف أيضاً بـ:** شركة إنفيديا (NVIDIA Corporation), NVDA, إنفيديا
 
@@ -202,7 +202,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "إنفيديا (NVIDIA)." الإصدار cbeece75, 2026-12-23. https://mimirwiki.com/ar/wiki/nvidia
+Mimirwiki. "إنفيديا (NVIDIA)." الإصدار 75028ed7, 2026-12-23. https://mimirwiki.com/ar/wiki/nvidia
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/nvidia](https://mimirwiki.com/ar/wiki/nvidia)

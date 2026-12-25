@@ -4,7 +4,7 @@ subtitle: "مركبة إطلاق مدارية فائقة الثقل ومركبة
 canonical_url: https://mimirwiki.com/ar/wiki/spacex-starship
 language: ar
 page_class: entity
-revision_sha256: 9d88011b3c9f77771db737f015780cc267c915bcd691c63e5d71aa0066917573
+revision_sha256: 68de003068f6088199ec8d555aea99deab980f604cc0f8fe3abcb53c54ce4b5b
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > في 21-22 ديسمبر 2026، أكملت شركة سبيس إكس الرحلة 16 لمركبة ستارشيب (رحلتها التجريبية السادسة عشرة ورحلتها المدارية الثالثة) من المنصة 2 في ستاربيس (Starbase) بولاية تكساس، محققة أول استعادة كاملة ('التقاط مزدوج') لكلتا مرحلتي صاروخ مداري. عاد معزز سوبر هيفي الجيل الثالث (Super Heavy V3) إلى برج الإطلاق بعد دقائق من الإقلاع، ونشرت المركبة 43 (Ship 43) ما مجموعه 24 قمراً صناعياً من طراز ستارلينك الجيل الثالث (Starlink V3) قبل أن تعود بعد نحو 22 ساعة في المدار ليتم التقاطها بواسطة البرج في 22 ديسمبر.
 
-سبيس إكس ستارشيب (SpaceX Starship)، المعروفة رسمياً باسم نظام الإطلاق ستارشيب/سوبر هيفي (Starship/Super Heavy)، هي مركبة إطلاق مدارية فائقة الثقل ثنائية المراحل إلى المدار ومركبة فضائية من تصميم وتصنيع شركة تكنولوجيا استكشاف الفضاء (Space Exploration Technologies Corp. - SpaceX). تعمل المركبة بمحركات رابتور (Raptor) المعتمدة على الميثان السائل والأكسجين السائل (ميثالوكس - methalox) ومصنوعة من الفولاذ المقاوم للصدأ، وتتألف من معزز المرحلة الأولى سوبر هيفي (Super Heavy) المزود بـ 33 محرك رابتور،…
+سبيس إكس ستارشيب (ورسمياً نظام الإطلاق Starship/Super Heavy) هي مركبة إطلاق فائقة الثقل ثنائية المراحل إلى المدار ومركبة فضائية من تصميم وتصنيع شركة Space Exploration Technologies Corp. (SpaceX). تعمل المركبة بمحركات Raptor التي تستخدم الميثان السائل والأكسجين السائل (ميثالوكس) ومصنوعة من الفولاذ المقاوم للصدأ، وتتكون من معزز المرحلة الأولى Super Heavy (33 محرك Raptor) والمركبة الفضائية المدارية للمرحلة الثانية Starship (ويشار إليها أيضاً باسم 'Ship')، وكلاهما مصمم هندسياً للاستعادة السريعة بواسطة أذرع الالتقاط الميكانيكية 'Mechazilla' الخاصة ببرج الإطلاق.
 
 **يُعرف أيضاً بـ:** ستارشيب (Starship), ستارشيب / سوبر هيفي (Starship / Super Heavy), ستارشيب الجيل الثالث (Starship V3), نظام الهبوط البشري ستارشيب (Starship HLS), اختبار الطيران المتكامل 15 (IFT-15), الرحلة 16 (Flight 16), المركبة 43 (Ship 43), الالتقاط المزدوج (Double Catch)
 
@@ -161,7 +161,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "سبيس إكس ستارشيب." الإصدار 9d88011b, 2026-12-23. https://mimirwiki.com/ar/wiki/spacex-starship
+Mimirwiki. "سبيس إكس ستارشيب." الإصدار 68de0030, 2026-12-23. https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/spacex-starship](https://mimirwiki.com/ar/wiki/spacex-starship)

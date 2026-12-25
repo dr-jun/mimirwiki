@@ -4,7 +4,7 @@ subtitle: "एनाकोंडा (Anaconda) द्वारा अधिग�
 canonical_url: https://mimirwiki.com/hi/wiki/kilo-code
 language: hi
 page_class: entity
-revision_sha256: c10df785cafdb638fd0038e1046748b0205f500c3741f8fb7a40e9e5ad341826
+revision_sha256: dd73cbd28d865df01b6eee371f589cd676885ee48ec97e598198ce56d73200d9
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 12
@@ -33,7 +33,7 @@ translations:
 
 > किलो कोड (अब किलो बाय एनाकोंडा) मार्च 2025 में लॉन्च किया गया एक मॉडल-अज्ञेयवादी एआई कोडिंग एजेंट प्लेटफ़ॉर्म है, जिसे 2026-07-15 को एनाकोंडा द्वारा अधिग्रहित किया गया था। यह वीएस कोड, जेटब्रेन्स, सीएलआई, क्लाउड, स्लैक और सामान्य रूप से उपलब्ध किलो डेस्कटॉप ऐप पर चलता है। 2026-12-24 तक, `Kilo-Org/kilocode` एमआईटी-लाइसेंस प्राप्त है जबकि `Kilo-Org/kilo-desktop` OCVSAL 1.0 के तहत सोर्स-उपलब्ध है।
 
-किलो कोड (Kilo Code, जिसे 'किलो बाय एनाकोंडा' यानी Kilo by Anaconda के रूप में ब्रांड किया गया है) मार्च 2025 में लॉन्च किया गया एक एआई (AI) कोडिंग एजेंट और एजेंटिक इंजीनियरिंग प्लेटफ़ॉर्म है। यह वीएस कोड (VS Code), जेटब्रेन्स आईडीई (JetBrains IDEs), टर्मिनल सीएलआई (CLI), क्लाउड एजेंट्स, स्लैक (Slack), गिटहब (GitHub), मोबाइल ऐप्स और नेटिव किलो डेस्कटॉप (Kilo Desktop) एप्लिकेशन पर काम करता है। यह 500 से अधिक होस्ट किए गए मॉडलों (2026-12-24 तक कंपनी द्वारा रिपोर्ट की गई संख्या) तक…
+किलो कोड (Kilo Code) (जिसे Kilo by Anaconda के रूप में ब्रांड किया गया है) मार्च 2025 में लॉन्च किया गया एक एआई कोडिंग एजेंट और एजेंटिक इंजीनियरिंग प्लेटफ़ॉर्म है, जो VS Code, JetBrains IDEs, टर्मिनल CLI, क्लाउड एजेंटों, Slack, GitHub, मोबाइल ऐप्स और नेटिव Kilo Desktop एप्लिकेशन पर काम करता है। यह 500 से अधिक होस्ट किए गए मॉडलों (2026-12-24 तक कंपनी द्वारा रिपोर्ट की गई संख्या) तक मॉडल-निरपेक्ष पहुँच, उपयोगकर्ता द्वारा प्रदान की गई API कुंजियाँ और स्थानीय मॉडल निष्पादन प्रदान करता है। इसकी मुख्य `Kilo-Org/kilocode` रिपॉजिटरी MIT लाइसेंस के अंतर्गत है, जबकि `Kilo-Org/kilo-desktop` स्रोत-उपलब्ध (source-available) OCVSAL 1.0 लाइसेंस का उपयोग करती है। 2026-07-15 को, Anaconda ने अघोषित वित्तीय शर्तों पर किलो कोड के अधिग्रहण की घोषणा की।
 
 **अन्य नाम:** किलो (Kilo), किलो बाय एनाकोंडा (Kilo by Anaconda), किलो डेस्कटॉप (Kilo Desktop), Kilo-Org/kilocode
 
@@ -156,7 +156,7 @@ OCVSAL v1.0 के तहत, `Kilo-Org/kilo-desktop` कोड को देख
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "किलो कोड (Kilo Code)." संस्करण c10df785, 2026-12-24. https://mimirwiki.com/hi/wiki/kilo-code
+Mimirwiki. "किलो कोड (Kilo Code)." संस्करण dd73cbd2, 2026-12-24. https://mimirwiki.com/hi/wiki/kilo-code
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/kilo-code](https://mimirwiki.com/hi/wiki/kilo-code)

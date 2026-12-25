@@ -4,7 +4,7 @@ subtitle: "BCMA-gerichtete autologe CAR-T-Zelltherapie mit D-Domänen-Bindungsst
 canonical_url: https://mimirwiki.com/de/wiki/zenddmya
 language: de
 page_class: entity
-revision_sha256: 11373a32aad7f8301b35081cb89ce4d861391ce78a10ac6a1fbdccbf95530759
+revision_sha256: 24fccbc89b70cb7ce42e705da82b7ec7918afe220e8bfd5848cc1421dce3fb41
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Im Dezember 2026 hat die US-FDA Zenddmya eine beschleunigte Zulassung (keine reguläre vollständige Zulassung) erteilt. Sie stützt sich auf Ansprechrate und Dauerhaftigkeit in der einarmigen Phase-2-Studie iMMagine-1 (NCT05396885). Laut FDA-Angaben ist das Zulassungsdatum der 21. Dezember 2026, Unternehmens- und Fachmitteilungen sind auf den 22. Dezember 2026 datiert. Die fortgesetzte Zulassung kann davon abhängen, dass der klinische Nutzen in einer bestätigenden Studie verifiziert wird. Der Warnhinweis nennt fünf schwerwiegende Risiken.
 
-Zenddmya (eigentlicher Name: Anitocabtagene autoleucel, auch bekannt als Anito-cel) ist eine gegen das B-Zell-Reifungsantigen (BCMA) gerichtete, genetisch veränderte autologe T-Zell-Immuntherapie des Unternehmens Kite Pharma, Inc. (ein Unternehmen von Gilead Sciences). In den USA ist sie im Rahmen der beschleunigten Zulassung der FDA für Erwachsene mit rezidiviertem oder refraktärem multiplem Myelom (RRMM) nach mindestens drei vorangegangenen Therapielinien indiziert, einschließlich eines…
+Zenddmya (Eigenname: anitocabtagene autoleucel, auch bekannt als anito-cel) ist eine gegen das B-Zell-Reifungsantigen (BCMA) gerichtete, genetisch modifizierte autologe T-Zell-Immuntherapie, die von Kite Pharma, Inc. (einem Unternehmen von Gilead Sciences) hergestellt wird. Sie ist in den Vereinigten Staaten im Rahmen einer beschleunigten Zulassung der FDA für Erwachsene mit rezidiviertem oder refraktärem multiplem Myelom (RRMM) nach drei oder mehr vorangegangenen Therapielinien indiziert, einschließlich eines Proteasom-Inhibitors (PI), eines Immunmodulators (IMiD) und eines monoklonalen Anti-CD38-Antikörpers.
 
 **Auch bekannt als:** anitocabtagene autoleucel, anito-cel, ZENDDMYA, STN 125864
 
@@ -154,7 +154,7 @@ Die beschleunigte Zulassung der FDA gilt nur für Erwachsene mit rezidiviertem o
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Zenddmya (anitocabtagene autoleucel)." Version 11373a32, 2026-12-23. https://mimirwiki.com/de/wiki/zenddmya
+Mimirwiki. "Zenddmya (anitocabtagene autoleucel)." Version 24fccbc8, 2026-12-23. https://mimirwiki.com/de/wiki/zenddmya
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/zenddmya](https://mimirwiki.com/de/wiki/zenddmya)

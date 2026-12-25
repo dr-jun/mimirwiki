@@ -4,7 +4,7 @@ subtitle: "जनरेटिव एआई के आधारभूत मॉ�
 canonical_url: https://mimirwiki.com/hi/wiki/gptbot
 language: hi
 page_class: entity
-revision_sha256: e9593e712767ea63e3c1fa1ef89a16c8996e11cfb6d2e5d5b3b0bbf7f25a6dcd
+revision_sha256: ddcec0fdad447db29a6724ca260f6115d011b63d792cfe6cf25b1552ed920bc0
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > 2026 के अंत तक GPTBot की पहचान `GPTBot/1.4 (+https://openai.com/gptbot)` यूज़र-एजेंट टोकन से होती है। इसके अनुरोध जिन सत्यापन योग्य IPv4 पतों से आते हैं, उनकी सूची openai.com/gptbot.json पर है (22 सितंबर 2026 को 18 CIDR ब्लॉक)। वेबसाइट संचालक robots.txt (RFC 9309) में GPTBot को रोककर मॉडल प्रशिक्षण के लिए सामग्री का संग्रह रोक सकते हैं और OAI-SearchBot (39 IPv4 ब्लॉक) को अनुमति देकर ChatGPT के खोज परिणामों में बने रह सकते हैं। इससे जुड़े उभरते IETF मानकों में AI Preferences (aipref) और क्रिप्टोग्राफ़िक हस्ताक्षरों के लिए Web Bot Auth शामिल हैं।
 
-GPTBot, OpenAI का मुख्य स्वचालित वेब क्रॉलर है। यह वेब पर सार्वजनिक रूप से उपलब्ध ऐसी सामग्री खोजता और प्राप्त करता है जिसका उपयोग जनरेटिव कृत्रिम बुद्धिमत्ता के आधारभूत मॉडलों के प्रशिक्षण में किया जा सकता है। इसके साथ OpenAI के तीन अन्य यूज़र एजेंट अलग-अलग काम करते हैं। OAI-SearchBot, ChatGPT की खोज के लिए पृष्ठों को सूचीबद्ध करता है, OAI-AdsBot विज्ञापनों के लैंडिंग पृष्ठों का सत्यापन करता है, और ChatGPT-User उपयोगकर्ता के अनुरोध पर तुरंत वेब पृष्ठ खोलने और कस्टम GPT की कार्रवाइयाँ पूरी…
+GPTBot OpenAI द्वारा संचालित प्राथमिक स्वचालित वेब क्रॉलर है, जिसका उपयोग सार्वजनिक वेब सामग्री को खोजने और प्राप्त करने के लिए किया जाता है, जिसे जनरेटिव आर्टिफिशियल इंटेलिजेंस फाउंडेशन मॉडलों को प्रशिक्षित करने के लिए उपयोग किया जा सकता है। यह अलग-अलग कार्यात्मक भूमिकाओं वाले तीन विशिष्ट OpenAI यूजर एजेंटों के साथ काम करता है: OAI-SearchBot (ChatGPT खोज अनुक्रमण के लिए), OAI-AdsBot (विज्ञापन लैंडिंग-पेज सत्यापन के लिए), और ChatGPT-User (वास्तविक समय में उपयोगकर्ता द्वारा शुरू की गई ब्राउज़िंग और कस्टम GPT क्रियाओं के लिए)।
 
 **अन्य नाम:** GPTBot/1.4, OAI-SearchBot, OAI-AdsBot, ChatGPT-User
 
@@ -143,7 +143,7 @@ GPTBot के `robots.txt` का पालन करने के नियम 
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "GPTBot." संस्करण e9593e71, 2026-11-24. https://mimirwiki.com/hi/wiki/gptbot
+Mimirwiki. "GPTBot." संस्करण ddcec0fd, 2026-11-24. https://mimirwiki.com/hi/wiki/gptbot
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/gptbot](https://mimirwiki.com/hi/wiki/gptbot)

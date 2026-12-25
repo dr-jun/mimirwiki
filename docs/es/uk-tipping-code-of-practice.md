@@ -4,7 +4,7 @@ subtitle: "Guía estatutaria de Gran Bretaña que rige la asignación justa, las
 canonical_url: https://mimirwiki.com/es/wiki/uk-tipping-code-of-practice
 language: es
 page_class: entity
-revision_sha256: ed243d3f9f2b0f9ef84745116049e4ecaa40ee72bce6cb3c0562dd7f0dd3d6ef
+revision_sha256: d7dc4b3a911b4e635f7346478b3dd18134c764ec621f22de4febd175a90477ca
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > El Código de Prácticas Estatutario del Reino Unido sobre la Distribución Justa y Transparente de las Propinas establece normas legales para los empleadores en Inglaterra, Escocia y Gales (excluida Irlanda del Norte) sobre la asignación de propinas sin deducciones. Un código revisado publicado el 22 de diciembre de 2026 entra en vigor el 1 de enero de 2027, añadiendo la consulta obligatoria a los trabajadores, resúmenes anonimizados de comentarios y revisiones de políticas cada tres años.
 
-El Código de Prácticas Estatutario del Reino Unido sobre la Distribución Justa y Transparente de las Propinas (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) es una guía estatutaria emitida en virtud de los artículos 27P y 27Q de la Ley de Derechos Laborales de 1996 (Employment Rights Act 1996), insertados por el artículo 9 de la Ley de Empleo (Asignación de Propinas) de 2023 (Employment (Allocation of Tips) Act 2023), para promover la equidad y la transparencia en…
+El Código de Prácticas Estatutario del Reino Unido sobre la Distribución Justa y Transparente de las Propinas (UK Statutory Code of Practice on Fair and Transparent Distribution of Tips) es una guía estatutaria emitida en virtud de las secciones 27P y 27Q de la Ley de Derechos Laborales de 1996 (Employment Rights Act 1996, insertadas por la sección 9 de la Ley de Empleo (Asignación de Propinas) de 2023, Employment (Allocation of Tips) Act 2023) para promover la equidad y la transparencia en la forma en que los empleadores gestionan las propinas, gratificaciones y cargos por servicio que reúnen los requisitos. Se aplica en Inglaterra, Escocia y Gales, y no se aplica en Irlanda del Norte, donde la legislación sobre propinas está transferida. El código original se publicó el 29 de julio de 2024 y se retiró el 23 de diciembre de 2026 antes de un código revisado publicado el 22 de diciembre de 2026 tras la Ley de Derechos Laborales de 2025 (Employment Rights Act 2025). Con entrada en vigor el viernes 1 de enero de 2027, el código revisado añade la consulta obligatoria a los trabajadores, resúmenes de comentarios anonimizados y el requisito de revisar las políticas escritas sobre propinas al menos una vez cada tres años.
 
 **También conocido como:** Código de Prácticas sobre Propinas, Código de Prácticas Revisado sobre la Distribución Justa y Transparente de las Propinas, Código de la Ley de Asignación de Propinas de 2023
 
@@ -136,7 +136,7 @@ No. En virtud de la Ley de Empleo (Asignación de Propinas) de 2023, según expl
 
 ## Citar esta página
 
-Mimirwiki. "Código de Prácticas Estatutario del Reino Unido sobre la Distribución Justa y Transparente de las Propinas." Versión ed243d3f, 2026-12-23. https://mimirwiki.com/es/wiki/uk-tipping-code-of-practice
+Mimirwiki. "Código de Prácticas Estatutario del Reino Unido sobre la Distribución Justa y Transparente de las Propinas." Versión d7dc4b3a, 2026-12-23. https://mimirwiki.com/es/wiki/uk-tipping-code-of-practice
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/es/wiki/uk-tipping-code-of-practice)

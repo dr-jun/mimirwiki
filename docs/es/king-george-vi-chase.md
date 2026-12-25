@@ -4,7 +4,7 @@ subtitle: "Carrera anual de obstáculos de Grado 1 de tres millas disputada en e
 canonical_url: https://mimirwiki.com/es/wiki/king-george-vi-chase
 language: es
 page_class: entity
-revision_sha256: ad886313c75e9a01cf666486eb8cf2db0794bb5d3213360e46577f10c9b3d1cc
+revision_sha256: 33b757255dad4e838ef23ec6f9c3845c6c064fa159734cf8924fc5b215a6d5ad
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > El King George VI Chase es una carrera de obstáculos de Grado 1 sobre tres millas que se celebra cada Boxing Day en el hipódromo de Kempton Park desde su traslado al 26 de diciembre en 1946 (disputada por primera vez en 1937). Kauto Star ostenta el récord con cinco victorias, Paul Nicholls ha entrenado a 13 ganadores y nueve participantes fueron declarados a fecha del 23 de diciembre de 2026 para la edición aún no disputada del 26 de diciembre de 2026.
 
-El King George VI Chase es una carrera anual de obstáculos (steeplechase) de Grado 1 bajo las reglas de National Hunt que se disputa sobre una distancia de tres millas en el hipódromo de Kempton Park (Kempton Park Racecourse), en Sunbury-on-Thames, Inglaterra, durante el Boxing Day (26 de diciembre). Celebrada por primera vez en febrero de 1937 para conmemorar el ascenso al trono del rey Jorge VI, se trasladó al Boxing Day cuando se reanudaron las carreras en 1946 tras la Segunda Guerra…
+El King George VI Chase es una carrera anual de obstáculos National Hunt de Grado 1 disputada sobre tres millas en el hipódromo Kempton Park Racecourse en Sunbury-on-Thames, Inglaterra, en el Boxing Day (26 de diciembre). Disputado por primera vez en febrero de 1937 para conmemorar el ascenso al trono del rey Jorge VI, se trasladó al Boxing Day cuando las carreras se reanudaron en 1946 tras la Segunda Guerra Mundial y sirve como la segunda etapa de la Triple Corona de Obstáculos del Jockey Club (The Jockey Club Chase Triple Crown). Kauto Star ostenta el récord equino con cinco victorias (de 2006 a 2009 y 2011), mientras que Ruby Walsh posee el récord de jinetes (cinco victorias) y Paul Nicholls tiene el récord de entrenadores (13 victorias). Para la próxima edición de 2026 programada para el 26 de diciembre de 2026, nueve caballos fueron declarados hasta el 23 de diciembre de 2026.
 
 **También conocido como:** Ladbrokes King George VI Chase, King George VI Steeple Chase, 킹 조지 6세 체이스
 
@@ -139,7 +139,7 @@ The Jukebox Man ganó el King George VI Chase de 2025, montado por Ben Jones, en
 
 ## Citar esta página
 
-Mimirwiki. "King George VI Chase." Versión ad886313, 2026-12-23. https://mimirwiki.com/es/wiki/king-george-vi-chase
+Mimirwiki. "King George VI Chase." Versión 33b75725, 2026-12-23. https://mimirwiki.com/es/wiki/king-george-vi-chase
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/king-george-vi-chase](https://mimirwiki.com/es/wiki/king-george-vi-chase)

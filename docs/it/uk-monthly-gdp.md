@@ -4,7 +4,7 @@ subtitle: "Indicatore dell’Office for National Statistics che misura la produz
 canonical_url: https://mimirwiki.com/it/wiki/uk-monthly-gdp
 language: it
 page_class: concept
-revision_sha256: 927310bc982a0bb065b7c5febb2715517def7b57d6adbaffd3c13ea19c1a8d81
+revision_sha256: 82ca13085c6bd70a239a8821b1549002c545c73eb6961d371d9a630a5af43fa5
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > L’Office for National Statistics (ONS) pubblica il PIL mensile del Regno Unito sulla base dei dati sulla produzione reale nei servizi, nella produzione industriale e nelle costruzioni. Nel bollettino del 2026-12-11 ha indicato che il PIL reale di ottobre 2026 è rimasto invariato rispetto a settembre (0,0%), mentre nei tre mesi fino a ottobre è cresciuto dello 0,6% rispetto ai tre mesi precedenti. I due tassi si riferiscono a periodi diversi, quindi la crescita sui tre mesi può essere positiva anche se il dato mensile è invariato. Le revisioni successive e i dati di novembre e del quarto trimestre 2026 restano da confermare.
 
-Il PIL mensile del Regno Unito è un indicatore macroeconomico ufficiale pubblicato dall’Office for National Statistics (ONS). Stima le variazioni rispetto al mese precedente e l’andamento su periodi mobili di tre mesi della produzione economica reale del Regno Unito nei servizi, nella produzione industriale e nelle costruzioni. Il 2026-12-11 l’ONS ha stimato una variazione del PIL reale di ottobre 2026 pari allo 0,0% rispetto al mese precedente e una crescita del +0,6% nei tre mesi fino a…
+Il PIL mensile del Regno Unito è un indicatore macroeconomico ufficiale pubblicato dall'Office for National Statistics (ONS) che stima le variazioni mensili e le tendenze mobili trimestrali della produzione economica reale del Regno Unito nei settori dei servizi, della produzione e delle costruzioni. Il 2026-12-11, l'ONS ha stimato il PIL reale di ottobre 2026 allo 0,0% su base mensile e a +0,6% nei tre mesi fino a ottobre 2026.
 
 **Noto anche come:** PIL mensile britannico, Stima mensile del PIL dell’ONS
 
@@ -115,7 +115,7 @@ No. Le stime mensili del PIL dell’ONS sono soggette a revisioni. Al 2026-12-11
 
 ## Cita questa pagina
 
-Mimirwiki. "PIL mensile del Regno Unito." Versione 927310bc, 2026-12-11. https://mimirwiki.com/it/wiki/uk-monthly-gdp
+Mimirwiki. "PIL mensile del Regno Unito." Versione 82ca1308, 2026-12-11. https://mimirwiki.com/it/wiki/uk-monthly-gdp
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/uk-monthly-gdp](https://mimirwiki.com/it/wiki/uk-monthly-gdp)

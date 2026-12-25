@@ -4,7 +4,7 @@ subtitle: "Inibitore orale di BCL-2 per il linfoma mantellare recidivante o refr
 canonical_url: https://mimirwiki.com/it/wiki/beqalzi
 language: it
 page_class: entity
-revision_sha256: 58b4bfba22e8e160330828d5e331aec4291a396a9ec8ba1fc0b3e5cc515b7a7b
+revision_sha256: 314bc6ee215189f8cac0052e087026b1c1026fec6f1088db4660bf71ae2294f4
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,13 +33,13 @@ translations:
 
 > Beqalzi (sonrotoclax) è un inibitore orale di BCL-2 sviluppato da BeOne Medicines per trattare gli adulti con linfoma mantellare recidivante o refrattario. Ha ricevuto l'approvazione accelerata dalla FDA statunitense il 2026-05-13 dopo almeno due linee sistemiche comprensive di un inibitore di BTK, e un parere positivo dal CHMP nell'UE il 2026-12-10 per un'autorizzazione all'immissione in commercio subordinata a condizioni, in attesa della decisione della Commissione europea.
 
-Beqalzi (principio attivo sonrotoclax, codice di sviluppo BGB-11417) è un inibitore selettivo orale del linfoma a cellule B 2 (BCL-2, B-cell lymphoma 2) sviluppato da BeOne Medicines per il trattamento di pazienti adulti affetti da linfoma mantellare (MCL, mantle cell lymphoma) recidivante o refrattario. Il 2026-05-13 ha ottenuto l'approvazione accelerata dalla Food and Drug Administration (FDA) statunitense con NDA 220711, sulla base dei dati relativi al tasso e alla durata della risposta…
+Beqalzi (nome generico sonrotoclax, codice di sviluppo BGB-11417) è un inibitore orale selettivo del linfoma a cellule B 2 (BCL-2) sviluppato da BeOne Medicines per adulti con linfoma mantellare (MCL) recidivante o refrattario. Ha ricevuto l'approvazione accelerata dalla Food and Drug Administration (FDA) statunitense il 2026-05-13 con NDA 220711 sulla base di dati a braccio singolo relativi al tasso e alla durata della risposta. Il 2026-12-10, il Comitato per i medicinali per uso umano (CHMP) dell'Agenzia europea per i medicinali ha adottato un parere positivo raccomandando l'autorizzazione all'immissione in commercio subordinata a condizioni nell'Unione europea, pubblicato il 2026-12-11, in attesa di una decisione finale della Commissione europea.
 
 **Noto anche come:** BGB-11417, Sonrotoclax, BEQALZI
 
 ## Fatti chiave
 
-- **Approvazione accelerata FDA (USA):** 2026-05-13 (NDA 220711) [3]
+- **Approvazione accelerata FDA (USA):** 2026-05-13 [3]
 - **Parere CHMP adottato (UE):** 2026-12-10 (pubblicato il 2026-12-11; decisione CE in attesa) [1]
 - **ORR nello studio registrativo (FDA):** 52% (n=103; IC 95%: dal 42% al 62%) [3]
 - **Durata mediana della risposta (FDA):** 15,8 mesi (follow-up mediano stimato di 11,9 mesi) [3]
@@ -52,7 +52,7 @@ Beqalzi (principio attivo sonrotoclax, codice di sviluppo BGB-11417) è un inibi
 - **Classe farmacologica:** Inibitore di BCL-2 (agente antineoplastico) [4]
 - **Richiedente / Sponsor:** BeOne Medicines USA, Inc. (USA); BeOne Medicines Netherlands B.V. (UE) [1]
 - **Forme farmaceutiche:** Compresse orali rivestite con film (1 mg, 5 mg, 20 mg, 80 mg) [4]
-- **Stato regolatorio negli USA:** Approvazione accelerata (2026-05-13), NDA 220711 (al 2026-12-24) [3]
+- **Stato regolatorio negli USA:** Approvazione accelerata (2026-05-13) (al 2026-12-24) [3]
 - **Stato regolatorio nell'UE:** Parere positivo del CHMP per l'autorizzazione all'immissione in commercio subordinata a condizioni (2026-12-10); decisione CE in attesa (al 2026-12-24) [2]
 - **Numero di prodotto EMA:** EMEA/H/C/006770 (codice ATC L01XX indicato nei dettagli del prodotto) [1]
 - **Studio clinico registrativo:** BGB-11417-201 (NCT05471843), Fase 1/2 a braccio singolo [5]
@@ -139,7 +139,7 @@ Né nell'avviso di approvazione della FDA statunitense né nella sintesi del par
 
 - 2022-09-05: Lo studio clinico BGB-11417-201 (NCT05471843) avvia l'arruolamento di pazienti con neoplasie a cellule B, incluso l'MCL. [5]
 - 2025-03-05: Lo studio di Fase 3 CELESTIAL-RRMCL (NCT06742996) inizia a valutare sonrotoclax più zanubrutinib nell'MCL recidivante o refrattario. [6]
-- 2026-05-13: La FDA statunitense concede l'approvazione accelerata a Beqalzi (sonrotoclax, NDA 220711) per l'MCL recidivante o refrattario. [3]
+- 2026-05-13: La FDA statunitense concede l'approvazione accelerata a Beqalzi (sonrotoclax, NDA 220711) per l'MCL recidivante o refrattario. [3][4]
 - 2026-12-10: Il CHMP dell'EMA adotta un parere positivo raccomandando l'autorizzazione all'immissione in commercio subordinata a condizioni per Beqalzi nell'Unione europea. [1][2]
 - 2026-12-11: L'EMA pubblica la sintesi del parere positivo del CHMP per Beqalzi (EMADOC-1829012207-82754) e BeOne Medicines annuncia la raccomandazione. [1][9]
 
@@ -159,7 +159,7 @@ Né nell'avviso di approvazione della FDA statunitense né nella sintesi del par
 
 ## Cita questa pagina
 
-Mimirwiki. "Beqalzi (sonrotoclax)." Versione 58b4bfba, 2026-12-24. https://mimirwiki.com/it/wiki/beqalzi
+Mimirwiki. "Beqalzi (sonrotoclax)." Versione 314bc6ee, 2026-12-24. https://mimirwiki.com/it/wiki/beqalzi
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/beqalzi](https://mimirwiki.com/it/wiki/beqalzi)

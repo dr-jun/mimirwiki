@@ -4,7 +4,7 @@ subtitle: "Famille de vers auto-propagateurs de chaîne d'approvisionnement logi
 canonical_url: https://mimirwiki.com/fr/wiki/shai-hulud
 language: fr
 page_class: entity
-revision_sha256: 5ac563a13697f2bd2dc2fe0033369280b692cc2042d87a8d65ee8fc1437d1f40
+revision_sha256: c377d118b6b2cc2682ed52597bf34fa3cc8ff7fecfb464780729d237e8d26a7b
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Shai-Hulud est une famille de vers auto-propagateurs de chaîne d'approvisionnement apparue en septembre 2025, qui dérobe des identifiants npm, GitHub et cloud afin d'infecter automatiquement d'autres paquets. Les vagues ultérieures ont inclus Shai-Hulud 2.0, Mini Shai-Hulud (npm et PyPI) ainsi que ChainDrop en août 2026. L'attribution complète des auteurs reste non confirmée, et les défenseurs recommandent de désactiver les scripts d'installation, de renouveler les secrets et d'utiliser des jetons à courte durée de vie.
 
-Shai-Hulud est une famille de vers auto-propagateurs ciblant la chaîne d'approvisionnement logicielle, observée pour la première fois en septembre 2025 au sein de l'écosystème de paquets npm et des pipelines CI/CD de développement. Plutôt que de reposer uniquement sur du typosquatting isolé, ses variantes collectent les identifiants de développeurs, de dépôts et d'environnements cloud sur les machines ou agents de compilation infectés, puis republient automatiquement des versions compromises…
+Shai-Hulud est une famille de vers auto-propagés de chaîne d'approvisionnement logicielle observée pour la première fois en septembre 2025, ciblant l'écosystème de paquets npm et les pipelines CI/CD des développeurs. Plutôt que de s'appuyer uniquement sur du typosquattage isolé, les variantes récoltent des identifiants de développeurs, de dépôts et de services cloud sur les machines infectées ou les exécuteurs de compilation, puis republient automatiquement des versions compromises des paquets en aval accessibles grâce à ces jetons. Entre la fin de 2025 et août 2026, les chercheurs en sécurité ont documenté plusieurs vagues, notamment Shai-Hulud 2.0, Mini Shai-Hulud (couvrant à la fois npm et PyPI) et la campagne ChainDrop d'août 2026. La paternité globale de ces campagnes reste non confirmée, bien que l'Unit 42 de Palo Alto Networks ait attribué les vagues de Mini Shai-Hulud de mai 2026 à TeamPCP tout en soulignant que l'activité d'imitateurs complique l'attribution.
 
 **Aussi connu sous le nom de:** Shai-Hulud, Shai-Hulud 2.0, Mini Shai-Hulud, ChainDrop
 
@@ -141,7 +141,7 @@ Les principales recommandations consistent à désactiver les scripts de cycle d
 
 ## Citer cette page
 
-Mimirwiki. "Shai-Hulud (ver de chaîne d'approvisionnement)." Version 5ac563a1, 2026-12-23. https://mimirwiki.com/fr/wiki/shai-hulud
+Mimirwiki. "Shai-Hulud (ver de chaîne d'approvisionnement)." Version c377d118, 2026-12-23. https://mimirwiki.com/fr/wiki/shai-hulud
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/shai-hulud](https://mimirwiki.com/fr/wiki/shai-hulud)

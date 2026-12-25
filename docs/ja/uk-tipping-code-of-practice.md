@@ -4,7 +4,7 @@ subtitle: "チップの公正な配分、書面による方針、および労働
 canonical_url: https://mimirwiki.com/ja/wiki/uk-tipping-code-of-practice
 language: ja
 page_class: entity
-revision_sha256: e0a12bc578cd1b7d9ff94de1e4e2bba9ad80ff6ee2ddf3e13b0579cf635ed2c5
+revision_sha256: 097c9549467e3ffe8b94122faaeba65ede37f81c692095b5829fe8f0e8835343
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > チップの公正かつ透明な分配に関する英国法定行動規範は、イングランド、スコットランド、ウェールズ（北アイルランドを除く）の雇用主に対し、控除なしでチップを配分するための法定基準を定めている。2026年12月22日に公表された改定規範は2027年1月1日に発効し、労働者との協議の義務化、匿名化されたフィードバック要約の共有、および3年ごとの方針見直しが追加される。
 
-チップの公正かつ透明な分配に関する英国法定行動規範（UK Statutory Code of Practice on Fair and Transparent Distribution of Tips）は、雇用主による対象チップ、心付け（gratuities）、およびサービス料の取り扱いにおける公正性と透明性を促進するため、1996年雇用権利法（Employment Rights Act 1996）第27P条および第27Q条（2023年雇用（チップ配分）法（Employment (Allocation of Tips) Act 2023）第9条により挿入）に基づき発行された法定ガイダンスである。適用範囲はイングランド、スコットランド、およびウェールズであり、チップ関連法制が権限移譲されている北アイルランドには適用されない。当初の規範は2024年7月29日に公表されたが、2025年雇用権利法（Employment Rights Act…
+チップの公正かつ透明な分配に関する英国法定行動規範（UK Statutory Code of Practice on Fair and Transparent Distribution of Tips）は、雇用主が対象となるチップ、心付け、およびサービス料を取り扱う方法における公正さと透明性を促進するために、1996年雇用権利法（Employment Rights Act 1996）第27P条および第27Q条（2023年雇用（チップ配分）法（Employment (Allocation of Tips) Act 2023）第9条により挿入）に基づいて発行された法定ガイダンスである。これはイングランド、スコットランド、およびウェールズに適用され、チップに関する法制が権限移譲されている北アイルランドには適用されない。最初の規範は2024年7月29日に公表され、2025年雇用権利法（Employment Rights Act 2025）を受けて2026年12月22日に公表された改訂版規範に先立ち、2026年12月23日に撤回された。2027年1月1日金曜日に発効する改訂版規範では、労働者との協議の義務化、匿名化されたフィードバック要約、および書面によるチップ方針を少なくとも3年に1回見直す要件が追加されている。
 
 **別名:** チップ行動規範（Tipping Code of Practice）, チップの公正かつ透明な分配に関する改定行動規範（Revised Code of Practice on Fair and Transparent Distribution of Tips）, 2023年チップ配分法行動規範（Allocation of Tips Act 2023 Code）
 
@@ -136,7 +136,7 @@ Acasが要約する2023年雇用（チップ配分）法の下では、雇用主
 
 ## このページを引用する
 
-Mimirwiki. "チップの公正かつ透明な分配に関する英国法定行動規範." 版 e0a12bc5, 2026-12-23. https://mimirwiki.com/ja/wiki/uk-tipping-code-of-practice
+Mimirwiki. "チップの公正かつ透明な分配に関する英国法定行動規範." 版 097c9549, 2026-12-23. https://mimirwiki.com/ja/wiki/uk-tipping-code-of-practice
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/uk-tipping-code-of-practice](https://mimirwiki.com/ja/wiki/uk-tipping-code-of-practice)

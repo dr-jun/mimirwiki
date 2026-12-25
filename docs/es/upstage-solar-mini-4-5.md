@@ -4,7 +4,7 @@ subtitle: "Modelo de lenguaje MoE de Upstage con 34 mil millones de parámetros 
 canonical_url: https://mimirwiki.com/es/wiki/upstage-solar-mini-4-5
 language: es
 page_class: entity
-revision_sha256: 66bfe49598273a1a72e83f2a2e2824c8405c5dd87ba1056fb39ee7462bac6cc9
+revision_sha256: 7415885b9aaa35657f960a718e9706e735529f34d0087a84dad6f0d3425959d5
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -31,7 +31,7 @@ translations:
 
 # Upstage Solar Mini 4.5
 
-> Tras presentar la versión preliminar el 23 de noviembre de 2026 con 35 mil millones de parámetros totales y 3 mil millones activos, Upstage lanzó Solar Mini 4.5 con disponibilidad general el 3 de diciembre de 2026. Las especificaciones indican 34 mil millones de parámetros totales y 3 mil millones activos, una ventana de contexto de 512 mil tokens (524 mil en OpenRouter), una salida máxima de 128 mil tokens, una fecha de corte del conocimiento en agosto de 2026 y compatibilidad con inglés, coreano y japonés. Las solicitudes a solar-mini-4-5-preview y solar-mini-4 se dirigen automáticamente a solar-mini-4-5-261203. La versión fija solar-mini-4-260922 puede seguir utilizándose hasta el 30 de diciembre de 2026 (KST). El descuento de lanzamiento del 90 % se aplica hasta el 15 de diciembre de 2026 (UTC) y deja las tarifas en 0,01 USD por millón de tokens de entrada y 0,04 USD por millón de…
+> Tras su versión preliminar del 23 de noviembre de 2026 (entonces listada como 35B/3B), Upstage lanzó la disponibilidad general (GA) de Solar Mini 4.5 el 3 de diciembre de 2026, con especificaciones documentadas de 34B parámetros totales y 3B activos, una ventana de contexto de 512K (524K en OpenRouter), salida máxima de 128K, fecha de corte de agosto de 2026 y soporte para EN/KO/JA. Las solicitudes a solar-mini-4-5-preview y solar-mini-4 se enrutan automáticamente a solar-mini-4-5-261203, mientras que la versión fijada solar-mini-4-260922 sigue pudiendo invocarse hasta el 30 de diciembre de 2026 (KST). Un descuento de lanzamiento del 90% ($0,01 de entrada / $0,04 de salida por 1M de tokens) está vigente hasta el 15 de diciembre de 2026 (UTC).
 
 Upstage Solar Mini 4.5 (solar-mini-4-5-261203) es un modelo de lenguaje de mezcla de expertos (MoE) con 34 mil millones de parámetros en total y 3 mil millones activos, que Upstage lanzó con disponibilidad general el 3 de diciembre de 2026.
 
@@ -117,7 +117,7 @@ En el lanzamiento, Upstage comunicó una puntuación de 82,4 en Terminal-Bench 2
 
 ## Citar esta página
 
-Mimirwiki. "Upstage Solar Mini 4.5." Versión 66bfe495, 2026-12-07. https://mimirwiki.com/es/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." Versión 7415885b, 2026-12-07. https://mimirwiki.com/es/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/es/wiki/upstage-solar-mini-4-5)

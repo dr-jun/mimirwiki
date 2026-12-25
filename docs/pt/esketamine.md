@@ -4,7 +4,7 @@ subtitle: "Spray nasal antagonista do receptor NMDA de Lista III (Schedule III) 
 canonical_url: https://mimirwiki.com/pt/wiki/esketamine
 language: pt
 page_class: entity
-revision_sha256: 6013ab8a8509f556541e1c8173636274800c381c54bc8d863a41fe97cd866c90
+revision_sha256: 06d8f5aa7a604a9458c839433adb065c61df0c7ae897ff6742126a9e285ccca3
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Aprovada pela primeira vez pela FDA dos EUA sob a marca Spravato (NDA 211243, Janssen Pharmaceuticals) em 5 de março de 2019, a escetamina é indicada para adultos com depressão resistente ao tratamento (DRT) como monoterapia ou associada a um antidepressivo oral, bem como para sintomas depressivos em adultos com transtorno depressivo maior (TDM) com ideação ou comportamento suicida agudo em conjunto com um antidepressivo oral. Em 21 de dezembro de 2026, a FDA aprovou o primeiro spray nasal genérico de escetamina (Hikma Pharmaceuticals USA, Inc.) estritamente em combinação com um antidepressivo oral para ambas as indicações em adultos, mantendo as mesmas restrições do REMS e a advertência em destaque (boxed warning).
 
-A escetamina (nome comercial Spravato, formulada como spray nasal de cloridrato de escetamina) é o enantiômero S da cetamina racêmica e um antagonista não seletivo e não competitivo do receptor N-metil-D-aspartato (NMDA). Aprovada nos Estados Unidos como um medicamento controlado de prescrição da Lista III (Schedule III), é administrada por via intranasal estritamente em estabelecimentos de saúde certificados sob um programa de Estratégia de Avaliação e Mitigação de Riscos (Risk Evaluation and…
+A escetamina (nome comercial Spravato, formulada como spray nasal de cloridrato de escetamina) é o enantiômero S da cetamina racêmica e um antagonista não seletivo e não competitivo do receptor N-metil-D-aspartato (NMDA). Aprovada nos Estados Unidos como um medicamento controlado sob prescrição da Lista III (Schedule III), é administrada por via intranasal estritamente dentro de ambientes de saúde certificados sob um programa de Estratégia de Avaliação e Mitigação de Riscos (REMS).
 
 **Também conhecido como:** Escetamina, Cloridrato de escetamina, Spravato, NDA 211243, 에스케타민, 스프라바토
 
@@ -152,7 +152,7 @@ Ainda não, até a atualização de 21 de dezembro de 2026 exibida nessa página
 
 ## Citar esta página
 
-Mimirwiki. "Escetamina (Spravato)." Versão 6013ab8a, 2026-12-24. https://mimirwiki.com/pt/wiki/esketamine
+Mimirwiki. "Escetamina (Spravato)." Versão 06d8f5aa, 2026-12-24. https://mimirwiki.com/pt/wiki/esketamine
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/esketamine](https://mimirwiki.com/pt/wiki/esketamine)

@@ -4,7 +4,7 @@ subtitle: "Nationales System des australischen Bureau of Meteorology zur Vorhers
 canonical_url: https://mimirwiki.com/de/wiki/australian-heatwave-warning-service
 language: de
 page_class: entity
-revision_sha256: 2de6df371d8502de5c728eaec664f35d7388531f3a99c3a4760a6a5692b63513
+revision_sha256: e0f5841260754ce71bf553cf714572b5624dc6dd3d74e5712a82075503359cda
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Das Bureau of Meteorology betreibt den australischen Hitzewellenwarndienst in der Regel von Oktober bis einschließlich März. Um ungewöhnliche, mehrtägige Hitze vorherzusagen, vergleicht es Tageshöchst- und Nachttiefsttemperaturen über drei Tage mit dem örtlichen Klima und den Messwerten der vorangegangenen 30 Tage. Es veröffentlicht Siebentagesvorhersagen und warnt auf Bezirksebene bis zu vier Tage im Voraus vor schweren oder extremen Hitzewellen. Für New South Wales galt vom 12. bis 15. Dezember 2026 eine Warnung vor einer schweren Hitzewelle.
 
-Der australische Hitzewellenwarndienst ist das nationale Programm zur Vorhersage von Hitzewellen und zur Warnung davor. Er wird vom australischen Bureau of Meteorology (BOM) im Rahmen des National Heatwave Warning Framework betrieben. Der Dienst vergleicht die Höchst- und Tiefsttemperaturen über drei Tage mit den örtlichen Klimanormalwerten und den Temperaturen der vorangegangenen 30 Tage. Er veröffentlicht Hitzewellenvorhersagen für sieben Tage und warnt bis zu vier Tage im Voraus vor…
+Der Australische Hitzewellenwarndienst (Australian Heatwave Warning Service) ist das nationale Vorhersage- und Warnprogramm für Hitzewellen, das vom australischen Wetteramt (Bureau of Meteorology, BOM) im Rahmen des Nationalen Hitzewellen-Warnrahmens (National Heatwave Warning Framework) betrieben wird. Anhand von 3-Tage-Höchst- und -Tiefsttemperaturen im Vergleich zu lokalen Klimanormen und den vorangegangenen 30 Tagen gibt er 7-Tage-Vorhersagen und 4-Tage-Warnungen für schwere oder extreme Hitzewellen heraus.
 
 **Auch bekannt als:** Hitzewellenwarndienst des BOM, Australischer Hitzewellendienst
 
@@ -123,7 +123,7 @@ Am 12. Dezember 2026 gab das BOM für 13 Wetterbezirke in New South Wales eine W
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Australischer Hitzewellenwarndienst." Version 2de6df37, 2026-12-12. https://mimirwiki.com/de/wiki/australian-heatwave-warning-service
+Mimirwiki. "Australischer Hitzewellenwarndienst." Version e0f58412, 2026-12-12. https://mimirwiki.com/de/wiki/australian-heatwave-warning-service
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/australian-heatwave-warning-service](https://mimirwiki.com/de/wiki/australian-heatwave-warning-service)

@@ -4,7 +4,7 @@ subtitle: "عيادة طب أسنان للأسرة والتجميل والزرا
 canonical_url: https://mimirwiki.com/ar/wiki/coron-dental
 language: ar
 page_class: entity
-revision_sha256: e16821270c0fbaa0716097eae741fd457aa13d9b48e5422c685b8eda11979728
+revision_sha256: 76922461562afe3b8feb64bc2c9b3ca97bc7c5fbe98a48c0402d7038eb8a82fe
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > بإدارة طبيبي الأسنان المؤسسين الدكتور هيونغ كيم (Dr. Hyung Kim, DDS، رقم NPI 1649654286) والدكتور جونغيل دانيال بارك (Dr. Jongil Daniel Park, DMD, MS، رقم NPI 1326549239)، تقدم عيادة كورون دنتال خدمات طب الأسنان العام والتجميلي وتقويم إنفيزلاين (Invisalign) وزراعة الأسنان وتيجان اليوم الواحد بتقنية سيريك (CEREC) ورعاية الأسنان الطارئة في بروكلاين بولاية ماساتشوستس. واعتباراً من 2026-12-23، يدرج موقعها الإلكتروني 13 شركة تأمين مقبولة، ويفيد بمشاركتها مع معظم شبكات منظمة مقدمي الخدمات المفضلين (PPO)، وينشر أربعة عروض ترويجية، من بينها ثلاثة عروض للمرضى الجدد.
 
-كورون دنتال (Coron Dental) هي عيادة لطب أسنان الأسرة والتجميل والترميم وزراعة الأسنان والطوارئ تقع في 1626 شارع بيكون (1626 Beacon Street) في بروكلاين بولاية ماساتشوستس (منطقة بوسطن الكبرى)، وهي مسجلة في السجل الوطني الأمريكي لمعرّفات مقدمي الرعاية الصحية (CMS NPPES NPI Registry) بصفتها الاسم التجاري (DBA) لشركة كراون سنترز ذات المسؤولية المحدودة (Crown Centers LLC، رقم NPI 1457868044). تفتح عيادة كورون دنتال أبوابها في أيام الأسبوع مع إغلاق يومي لوقت الغداء من الساعة 1:00 ظهراً حتى 2:00…
+كورون دنتال (Coron Dental) هي عيادة لطب الأسنان العائلي والتجميلي والترميمي وزراعة الأسنان وحالات الطوارئ تقع في 1626 Beacon Street في بروكلين، ماساتشوستس (بوسطن الكبرى)، ومسجلة في سجل معرف مقدم الخدمة الوطني التابع لنظام تعداد الخطة ومقدمي الخدمات بمراكز الرعاية الصحية والخدمات الطبية الأمريكية (U.S. CMS NPPES NPI Registry) كاسم تجاري عامل (DBA) لشركة Crown Centers LLC (رقم NPI 1457868044). تفتح كورون دنتال أبوابها في أيام الأسبوع مع إغلاق يومي لوقت الغداء من الساعة 1:00 ظهراً حتى 2:00 ظهراً، وتكون مغلقة يومي السبت والأحد.
 
 **يُعرف أيضاً بـ:** Crown Centers LLC, Coron Dental Brookline, 코론 덴탈
 
@@ -150,7 +150,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "كورون دنتال (Coron Dental)." الإصدار e1682127, 2026-12-23. https://mimirwiki.com/ar/wiki/coron-dental
+Mimirwiki. "كورون دنتال (Coron Dental)." الإصدار 76922461, 2026-12-23. https://mimirwiki.com/ar/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/coron-dental](https://mimirwiki.com/ar/wiki/coron-dental)

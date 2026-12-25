@@ -4,7 +4,7 @@ subtitle: "सौर कोरोनल छिद्रों के खुल�
 canonical_url: https://mimirwiki.com/hi/wiki/coronal-hole-high-speed-stream
 language: hi
 page_class: entity
-revision_sha256: f567852d7b9bb0ba544459bc83462b8e9b0b0563c4bf8bb1036f1bb01cbcb058
+revision_sha256: 30a4071828e6a32b8f0685df8b20d38abc8cfd25569e5176ca6b9e98b87c943b
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > कोरोनल छिद्र (coronal holes) चरम पराबैंगनी (extreme ultraviolet) और मृदु एक्स-रे छवियों में काले दिखाई देते हैं क्योंकि वे आसपास के सौर प्लाज्मा की तुलना में ठंडे और कम घने होते हैं। पहले पहुंचने वाले संपीड़ित, उच्च-घनत्व वाले CIR के विपरीत, मुख्य CH HSS स्वयं घटते कण घनत्व के साथ-साथ सौर पवन की उच्च गति और तापमान लाती है, और आवर्ती G1 से G2 भू-चुंबकीय तूफानों को जन्म दे सकती है। 22 से 23 दिसंबर, 2026 (UTC) को, NOAA SWPC ने 24 दिसंबर के लिए G1 वॉच (Watch) और पूर्वानुमान जारी किया, जिसके बाद प्रेक्षित Kp रीडिंग में वृद्धि (23 दिसंबर को 15:00 UTC पर 4.67) और 17:13 UTC से प्रभावी G1 चेतावनी (Warning) दर्ज की गई।
 
-कोरोनल होल उच्च-वेग धारा (Coronal Hole High-Speed Stream - CH HSS) अपेक्षाकृत तीव्र (सामान्यतः 500 से 800 किमी/सेकंड), कम घनत्व वाले सौर पवन प्लाज्मा का प्रवाह है जो सौर कोरोनल छिद्रों (coronal holes) में खुली, एकध्रुवीय चुंबकीय क्षेत्र रेखाओं के माध्यम से अंतरग्रहीय अंतरिक्ष में निकलता है। जब एक CH HSS अपने से आगे चल रही धीमी परिवेशी सौर पवन (लगभग 400 किमी/सेकंड) से आगे निकलती है, तो यह प्लाज्मा को संपीड़ित करके एक अग्रणी उच्च-घनत्व सीमा बनाती है जिसे सह-घूर्णी अंतःक्रिया क्षेत्र (corotating…
+कोरोनल होल उच्च-वेग धारा (Coronal Hole High-Speed Stream - CH HSS) अपेक्षाकृत तेज़ (आमतौर पर 500 से 800 km/s), कम घनत्व वाले सौर पवन प्लाज्मा का एक प्रवाह है जो सौर कोरोनल होल में खुली, एकध्रुवीय चुंबकीय क्षेत्र रेखाओं के माध्यम से अंतरग्रहीय अंतरिक्ष में निकलता है। जब एक CH HSS अपने आगे चल रही धीमी परिवेशी सौर पवन (लगभग 400 km/s) से आगे निकलती है, तो यह प्लाज्मा को संपीड़ित करके एक अग्रणी उच्च-घनत्व सीमा बनाती है जिसे सह-घूर्णी अंतःक्रिया क्षेत्र (CIR) कहा जाता है, जो पीछे आने वाली तेज़ धारा के साथ मिलकर पृथ्वी के चुंबकीय मंडल (मैग्नेटोस्फीयर) में विक्षोभ उत्पन्न कर सकता है।
 
 **अन्य नाम:** CH HSS, कोरोनल होल उच्च-वेग सौर पवन धारा (Coronal Hole High-Speed Solar Wind Stream), HSS
 
@@ -141,7 +141,7 @@ NOAA SWPC के अनुसार, G1 तूफान मुख्य रू�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "कोरोनल होल उच्च-वेग धारा (Coronal Hole High-Speed Stream - CH HSS)." संस्करण f567852d, 2026-12-23. https://mimirwiki.com/hi/wiki/coronal-hole-high-speed-stream
+Mimirwiki. "कोरोनल होल उच्च-वेग धारा (Coronal Hole High-Speed Stream - CH HSS)." संस्करण 30a40718, 2026-12-23. https://mimirwiki.com/hi/wiki/coronal-hole-high-speed-stream
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/coronal-hole-high-speed-stream](https://mimirwiki.com/hi/wiki/coronal-hole-high-speed-stream)

@@ -4,7 +4,7 @@ subtitle: "US-amerikanischer Schauspieler, Filmregisseur und Produzent, verstorb
 canonical_url: https://mimirwiki.com/de/wiki/clint-eastwood
 language: de
 page_class: entity
-revision_sha256: caf42ff3637aeef076e19893ab4d185ff0702ccdca2b50027611afec7668a798
+revision_sha256: 6ffe3e5db0a53f70ea387ffbece62a315ff3bb700b2333829b51fdb53540efb5
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Der 1930 in San Francisco geborene Clint Eastwood entwickelte sich vom Fernsehschauspieler (Tausend Meilen Staub / Rawhide, 1959 bis 1965) zum internationalen Filmstar in der Dollar-Trilogie und den Dirty-Harry-Filmen und führte anschließend über seine Firma Malpaso Productions bei mehr als 30 bis 40 Spielfilmen Regie. Er gewann die Oscars für den besten Film und die beste Regie für Erbarmungslos und Million Dollar Baby und starb am 22. Dezember 2026 im Alter von 96 Jahren eines natürlichen Todes in Carmel, Kalifornien.
 
-Clint Eastwood (geboren als Clinton Eastwood Jr.; 31. Mai 1930 bis 22. Dezember 2026) war ein US-amerikanischer Schauspieler, Filmregisseur und Produzent, dessen Karriere sich über mehr als sieben Jahrzehnte erstreckte. Bekanntheit erlangte er zunächst durch die Fernsehserie Tausend Meilen Staub (Rawhide) sowie Sergio Leones Italowestern-Trilogie. Er spielte die Hauptrolle in der Filmreihe Dirty Harry und gewann vier reguläre Oscars für die Regie und Produktion von Erbarmungslos (Unforgiven…
+Clint Eastwood (geboren als Clinton Eastwood Jr.; 31. Mai 1930 bis 22. Dezember 2026) war ein US-amerikanischer Schauspieler, Filmregisseur und Produzent, dessen Karriere mehr als sieben Jahrzehnte umfasste. Erste breite Bekanntheit erlangte er durch die Fernsehserie Rawhide und Sergio Leones Italowestern-Trilogie, er spielte die Hauptrolle in der Dirty-Harry-Reihe und gewann vier reguläre Oscars für die Regie und Produktion von Erbarmungslos (1992) und Million Dollar Baby (2004).
 
 **Auch bekannt als:** Clinton Eastwood Jr.
 
@@ -139,7 +139,7 @@ Größere Bekanntheit erlangte Eastwood zunächst als Rowdy Yates in der CBS-Ser
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Clint Eastwood." Version caf42ff3, 2026-12-24. https://mimirwiki.com/de/wiki/clint-eastwood
+Mimirwiki. "Clint Eastwood." Version 6ffe3e5d, 2026-12-24. https://mimirwiki.com/de/wiki/clint-eastwood
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/clint-eastwood](https://mimirwiki.com/de/wiki/clint-eastwood)

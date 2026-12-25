@@ -4,7 +4,7 @@ subtitle: "Полностью многоразовая двухступенча�
 canonical_url: https://mimirwiki.com/ru/wiki/spacex-starship
 language: ru
 page_class: entity
-revision_sha256: 9f3f20a0a83079001bf23e14f3e14920dfa000ae9fe9f8350042f49d822d7647
+revision_sha256: 2b844ef62da4cab426dafff25a439b95dff47016dba219ab4345fa64c92b4262
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > 21-22 декабря 2026 года SpaceX выполнила испытательный полет Starship Flight 16 (16-й испытательный и третий орбитальный запуск) со стартовой площадки Pad 2 на космодроме Starbase в Техасе, впервые осуществив полное возвращение («двойной захват», double catch) обеих ступеней орбитальной ракеты в рамках одной миссии. Ускоритель Super Heavy V3 вернулся к стартовой башне через несколько минут после старта, а корабль Ship 43 вывел на орбиту 24 спутника Starlink V3 и после примерно 22 часов орбитального полета был захвачен башней 22 декабря.
 
-SpaceX Starship (официально пусковая система Starship/Super Heavy) - двухступенчатая орбитальная ракета-носитель сверхтяжелого класса и космический корабль, разработанные и производимые компанией Space Exploration Technologies Corp. (SpaceX). Конструкция выполнена из нержавеющей стали и оснащена двигателями Raptor, работающими на жидком метане и жидком кислороде (металоксе). Система состоит из ускорителя первой ступени Super Heavy (33 двигателя Raptor) и орбитального космического корабля…
+SpaceX Starship (официально пусковая система Starship/Super Heavy) - это двухступенчатая ракета-носитель сверхтяжёлого класса для вывода на орбиту и космический корабль, разработанные и производимые компанией Space Exploration Technologies Corp. (SpaceX). Оснащённый двигателями Raptor на жидком метане и жидком кислороде (металоксе) и изготовленный из нержавеющей стали, аппарат состоит из ускорителя первой ступени Super Heavy (33 двигателя Raptor) и орбитального космического корабля второй ступени Starship (также именуемого 'Ship'), причём оба спроектированы для быстрого возврата с помощью механических захватов 'Mechazilla' пусковой башни.
 
 **Также известно как:** Starship, Starship / Super Heavy, Starship V3, Starship HLS, IFT-15, Flight 16, Ship 43, Двойной захват (Double Catch)
 
@@ -161,7 +161,7 @@ SpaceX выполняет контракты с **NASA**, впервые зак�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "SpaceX Starship." Версия 9f3f20a0, 2026-12-23. https://mimirwiki.com/ru/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Версия 2b844ef6, 2026-12-23. https://mimirwiki.com/ru/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/spacex-starship](https://mimirwiki.com/ru/wiki/spacex-starship)

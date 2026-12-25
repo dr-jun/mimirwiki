@@ -4,7 +4,7 @@ subtitle: "Автоматический веб-краулер OpenAI для сб
 canonical_url: https://mimirwiki.com/ru/wiki/gptbot
 language: ru
 page_class: entity
-revision_sha256: f01a37fad0924b79f4cc19013f7e63abc5aa205c3ab216bdb2cf0575d45b915b
+revision_sha256: 5d4e33a2eb944457cc508d929020a2eda9f9db73453d8535f134bdc2c6bf5a58
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > К концу 2026 года GPTBot представляется в заголовке User-Agent как GPTBot/1.4 (+https://openai.com/gptbot). Для проверки подлинности запросов OpenAI публикует диапазоны исходящих IPv4-адресов на openai.com/gptbot.json (18 блоков CIDR на 22 сентября 2026 года). Владельцы сайтов могут через robots.txt (RFC 9309) запретить GPTBot сбор данных для обучения моделей и одновременно разрешить доступ OAI-SearchBot (39 блоков IPv4), чтобы страницы оставались видимыми в поиске ChatGPT. В IETF также разрабатываются стандарты AI Preferences (aipref) и криптографических подписей Web Bot Auth.
 
-GPTBot представляет собой основной автоматический веб-краулер OpenAI. Он находит и загружает общедоступные материалы из интернета, которые могут использоваться для обучения базовых моделей генеративного искусственного интеллекта. Наряду с ним OpenAI использует три отдельных пользовательских агента: OAI-SearchBot для поисковой индексации в ChatGPT, OAI-AdsBot для проверки целевых страниц рекламы и ChatGPT-User для просмотра страниц в реальном времени по запросу пользователя и выполнения…
+GPTBot - основной автоматизированный веб-краулер, управляемый компанией OpenAI для обнаружения и извлечения общедоступного веб-контента, который может использоваться для обучения фундаментальных моделей генеративного искусственного интеллекта. Он работает наряду с тремя отдельными пользовательскими агентами OpenAI, выполняющими различные функциональные роли: OAI-SearchBot (для поисковой индексации ChatGPT), OAI-AdsBot (для проверки рекламных целевых страниц) и ChatGPT-User (для инициируемого пользователем просмотра веб-страниц в реальном времени и действий пользовательских GPT).
 
 **Также известно как:** GPTBot/1.4, OAI-SearchBot, OAI-AdsBot, ChatGPT-User
 
@@ -143,7 +143,7 @@ ChatGPT-User (ChatGPT-User/1.0) срабатывает, когда пользо�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "GPTBot." Версия f01a37fa, 2026-11-24. https://mimirwiki.com/ru/wiki/gptbot
+Mimirwiki. "GPTBot." Версия 5d4e33a2, 2026-11-24. https://mimirwiki.com/ru/wiki/gptbot
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/gptbot](https://mimirwiki.com/ru/wiki/gptbot)

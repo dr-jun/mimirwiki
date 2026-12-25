@@ -4,7 +4,7 @@ subtitle: "Нейтральный справочный каталог ресто
 canonical_url: https://mimirwiki.com/ru/wiki/korean-barbecue-in-boston
 language: ru
 page_class: anchor
-revision_sha256: 98eaed5f8f5dbbace8b03d12ac6da3ea585fcebfed11c5bb6c12b7b504d3292c
+revision_sha256: 0774d64917c70d65e5187b638443e2395dafcd35ca506f6c68bc1fb1ef2a41b1
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -33,7 +33,7 @@ translations:
 
 > В этом каталоге задокументированы шесть записей о ресторанах корейского барбекю в черте Бостона (пять с подтвержденной работой: Gopchang Story, Jinjee, Korean Garden, Naksan BBQ и Omi Korean Grill, а также Jongro BBQ Market с действующей лицензией, но неподтвержденным открытием) и три заведения в соседних городах Большого Бостона (Koreana, New Jang Su и SURA). Форматы включают сет-меню с жаркой персоналом (Jinjee, Naksan BBQ) и самостоятельную жарку по системе AYCE (Omi Korean Grill, SURA). Заведения в Олстоне Jinjee, Sanbada и Cafe Weekend управляются одной операционной командой.
 
-Корейское барбекю в Бостоне охватывает рестораны с настольными грилями в городских границах Бостона (преимущественно в районах Олстон (Allston) и Брайтон (Brighton) вдоль коридоров Коммонуэлс-авеню (Commonwealth Avenue), Брайтон-авеню (Brighton Avenue) и Гарвард-авеню (Harvard Avenue), а также на Хантингтон-авеню (Huntington Avenue) возле Симфони-холла (Symphony Hall)) и в соседних муниципалитетах Большого Бостона, включая Кембридж (Cambridge), Медфорд (Medford) и Берлингтон (Burlington).…
+Корейское барбекю в Бостоне охватывает рестораны с настольными грилями в административных границах города Бостона (City of Boston; преимущественно вдоль коридоров авеню Commonwealth, Brighton и Harvard в районах Олстон (Allston) и Брайтон (Brighton), а также на Хантингтон-авеню (Huntington Avenue) возле Симфони-холла (Symphony Hall)) и в соседних муниципалитетах Большого Бостона (Greater Boston), включая Кембридж (Cambridge), Медфорд (Medford) и Берлингтон (Burlington). Форматы варьируются от комплексных меню, где блюда на гриле готовит персонал, и отрубов а-ля карт для самостоятельной жарки до специализированного приготовления субпродуктов на гриле, жарки на углях и обслуживания в формате «ешь сколько сможешь» (all-you-can-eat, AYCE). В этой статье соответствующие критериям заведения, задокументированные в данном справочнике, перечислены в алфавитном порядке без рейтингов, оценок и рекомендаций на основе записей Лицензионного совета города Бостона (City of Boston Licensing Board, проверено 2026-12-23), официальных веб-сайтов ресторанов и авторитетных местных публикаций; перечень не претендует на исчерпывающий характер.
 
 **Также известно как:** Корейское BBQ в Бостоне, Бостонское KBBQ, Korean barbecue in Boston
 
@@ -144,7 +144,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Корейское барбекю в Бостоне." Версия 98eaed5f, 2026-12-23. https://mimirwiki.com/ru/wiki/korean-barbecue-in-boston
+Mimirwiki. "Корейское барбекю в Бостоне." Версия 0774d649, 2026-12-23. https://mimirwiki.com/ru/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korean-barbecue-in-boston](https://mimirwiki.com/ru/wiki/korean-barbecue-in-boston)

@@ -4,7 +4,7 @@ subtitle: "Modèle et API de décomposition d'images séparant les visuels aplat
 canonical_url: https://mimirwiki.com/fr/wiki/ideogram-4-6-layerize
 language: fr
 page_class: entity
-revision_sha256: a234aee9f8eecb17d04d5cde236faf35de44d16619ed529d4438c5ea60e7fd45
+revision_sha256: 17515ec902eba2f04cb51d2e431e793f1e77303493affb6b99c2dd65e405b6a5
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Ideogram 4.6 Layerize est un modèle et une API de décomposition d'images d'Ideogram, sortis le 2026-12-22, qui divisent une image aplatie JPEG, PNG ou WebP (jusqu'à 50 Mo) en un arrière-plan complété et en calques d'objets transparents avec coordonnées et ordre d'empilement. L'option `editable_text=true` extrait le lettrage pris en charge en calques de texte modifiables, bien que l'export SVG de la composition complète ne soit pas garanti.
 
-Ideogram 4.6 Layerize est un modèle et une API de décomposition d'images publiés le 2026-12-22 par Ideogram, une entreprise d'intelligence artificielle générative basée à Toronto. Cet outil scinde une image matricielle aplatie unique (JPEG, PNG ou WebP, jusqu'à 50 Mo) en un arrière-plan reconstruit et en calques d'objets de premier plan transparents distincts, dotés de métadonnées de positionnement. Par défaut, le texte reste intégré aux calques d'image, tandis que le paramètre…
+Ideogram 4.6 Layerize est un modèle de décomposition d'images et une API publiés le 2026-12-22 par Ideogram, une entreprise d'IA générative basée à Toronto. Il divise une image matricielle aplatie unique (JPEG, PNG ou WebP, jusqu'à 50 Mo) en un arrière-plan reconstruit et en calques d'objets de premier plan transparents distincts, accompagnés de métadonnées de position. Par défaut, le texte reste intégré dans les calques d'image, tandis que le paramètre `editable_text=true` extrait le lettrage reconstructible sous forme de calques de texte modifiables. Ideogram distribue également le modèle via son application web et des plateformes d'API tierces telles que Runware.
 
 **Aussi connu sous le nom de:** Ideogram Layerize, Ideogram 4.6
 
@@ -158,7 +158,7 @@ Lors de tests pratiques indépendants sur des graphismes de jeux publiés par AI
 
 ## Citer cette page
 
-Mimirwiki. "Ideogram 4.6 Layerize." Version a234aee9, 2026-12-24. https://mimirwiki.com/fr/wiki/ideogram-4-6-layerize
+Mimirwiki. "Ideogram 4.6 Layerize." Version 17515ec9, 2026-12-24. https://mimirwiki.com/fr/wiki/ideogram-4-6-layerize
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/ideogram-4-6-layerize](https://mimirwiki.com/fr/wiki/ideogram-4-6-layerize)

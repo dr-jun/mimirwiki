@@ -4,7 +4,7 @@ subtitle: "Modelo compacto de visión y lenguaje de PaddlePaddle para el anális
 canonical_url: https://mimirwiki.com/es/wiki/paddleocr-vl-1-8
 language: es
 page_class: entity
-revision_sha256: 7cdff80bd4b031fc74df906ed59dc3a648907335cc5ae09e49d158e41fb31f01
+revision_sha256: ca18eb7954344c2e217b57473ea727c01c3adc8009c0bd7380fae4969fd98fef
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > PaddleOCR-VL-1.8 es un modelo de código abierto para el análisis de documentos que el equipo de PaddlePaddle publicó en diciembre de 2026 con licencia Apache-2.0 como flujo predeterminado de PaddleOCR 3.8.0. Combina el análisis de la disposición de la página con PP-DocLayoutV4 y un reconocedor de visión y lenguaje de 900 millones de parámetros. Está diseñado para procesar páginas fotografiadas o deformadas y reconocer caracteres poco frecuentes y sistemas de escritura de minorías étnicas de China.
 
-PaddleOCR-VL-1.8 es un sistema compacto de visión y lenguaje para el análisis de documentos, publicado por el equipo de PaddlePaddle en diciembre de 2026. Extrae texto estructurado, tablas y fórmulas de imágenes y archivos PDF y determina el orden de lectura. Combina PP-DocLayoutV4, un nuevo modelo de análisis de la disposición de la página, con un modelo de visión y lenguaje de 900 millones de parámetros para el reconocimiento de regiones. Es el flujo de análisis de documentos predeterminado…
+PaddleOCR-VL-1.8 es un sistema compacto de análisis de documentos de visión y lenguaje lanzado por el equipo de PaddlePaddle en diciembre de 2026 que extrae texto estructurado, tablas, fórmulas y orden de lectura a partir de imágenes y archivos PDF. Combina un nuevo modelo de análisis de diseño, PP-DocLayoutV4, con un modelo de reconocimiento de regiones de visión y lenguaje de 0,9 mil millones de parámetros y sirve como la canalización predeterminada de análisis de documentos en PaddleOCR 3.8.0.
 
 **También conocido como:** PaddleOCR-VL 1.8, 패들OCR-VL 1.8
 
@@ -130,7 +130,7 @@ Los desarrolladores indican que la precisión en el reconocimiento de caracteres
 
 ## Citar esta página
 
-Mimirwiki. "PaddleOCR-VL-1.8." Versión 7cdff80b, 2026-12-07. https://mimirwiki.com/es/wiki/paddleocr-vl-1-8
+Mimirwiki. "PaddleOCR-VL-1.8." Versión ca18eb79, 2026-12-07. https://mimirwiki.com/es/wiki/paddleocr-vl-1-8
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/paddleocr-vl-1-8](https://mimirwiki.com/es/wiki/paddleocr-vl-1-8)

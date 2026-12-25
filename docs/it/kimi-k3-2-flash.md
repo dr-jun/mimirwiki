@@ -4,7 +4,7 @@ subtitle: "Modello IA multimodale leggero di Moonshot AI progettato per velocit�
 canonical_url: https://mimirwiki.com/it/wiki/kimi-k3-2-flash
 language: it
 page_class: entity
-revision_sha256: ce1d53789cd4dfa987e83552300b8fd9cfa22bba188763a28d68f67fafe6cc5a
+revision_sha256: 16226560c08672c22d6c8b2abea285d7ee408c0acc7ad8836d046abc460fe03e
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Rilasciato da Moonshot AI il 22 dicembre 2026, Kimi K3.2 Flash è il primo modello di fascia Flash dell'azienda, immediatamente disponibile su Kimi.com, app mobili, Kimi Work e Kimi Code, con accesso API (0,30 $/MTok in input, 1,20 $/MTok in output) e pesi del modello annunciati in arrivo. Moonshot dichiara l'ottimizzazione su chip Huawei e Alibaba senza perdita di qualità, mentre Artificial Analysis gli assegna un punteggio di 43 rilevando un'elevata verbosità dei token (277k token di output per attività).
 
-Kimi K3.2 Flash è un modello linguistico di grandi dimensioni (large language model) multimodale nativo e leggero, presentato dall'azienda cinese di intelligenza artificiale Moonshot AI il 22 dicembre 2026, progettato per offrire velocità ed efficienza dei costi nei carichi di lavoro quotidiani, di programmazione (coding) e agentici. Dispone di una finestra di contesto da 1 milione di token (1.048.576 token nella documentazione API della serie K3) ed è stato lanciato nelle app e negli…
+Kimi K3.2 Flash è un modello linguistico di grandi dimensioni multimodale nativo e leggero presentato dall'azienda cinese di intelligenza artificiale Moonshot AI il 22 dicembre 2026, incentrato sulla velocità e sull'efficienza dei costi per carichi di lavoro quotidiani, di programmazione e agentici. Dispone di una finestra di contesto da 1 milione di token (1.048.576 token nella documentazione dell'API della serie K3) ed è stato lanciato nelle app e negli strumenti Kimi, mentre l'accesso all'API e i pesi del modello sono stati annunciati per le settimane successive.
 
 **Noto anche come:** Moonshot AI K3.2 Flash, Kimi Flash, kimi-k3.2-flash
 
@@ -139,7 +139,7 @@ Moonshot AI ha segnalato tre limitazioni: eccesso di spiegazioni (over-explainin
 
 ## Cita questa pagina
 
-Mimirwiki. "Kimi K3.2 Flash." Versione ce1d5378, 2026-12-23. https://mimirwiki.com/it/wiki/kimi-k3-2-flash
+Mimirwiki. "Kimi K3.2 Flash." Versione 16226560, 2026-12-23. https://mimirwiki.com/it/wiki/kimi-k3-2-flash
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/kimi-k3-2-flash](https://mimirwiki.com/it/wiki/kimi-k3-2-flash)

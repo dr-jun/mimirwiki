@@ -4,7 +4,7 @@ subtitle: "Estouro crítico de buffer no heap na rotina intrínseca de decodific
 canonical_url: https://mimirwiki.com/pt/wiki/java4shell
 language: pt
 page_class: concept
-revision_sha256: 50e6f08089226eb49d608cc613814ecd0dd6e7989240879ba31bb804264b836a
+revision_sha256: 43d39f61bb27af98ec93efbf6ba086b5e09d1455e5dc3f01eac151c2f8fb3e02
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Reportada à Oracle por Quang Luong, da Calif.io, e Albert Yang, a CVE-2026-114938 recebeu pontuações CVSS v4.0 de 9,2 (crítica) e CVSS v3.1 de 8,1 (alta). Um erro de cálculo no decodificador Base64 acelerado por AVX-512 VBMI permite gravações fora dos limites do buffer. A falha afeta o OpenJDK e o Oracle Java SE 17 a partir da versão 17.0.6, além das séries 21, 25 e 27 e do Oracle GraalVM 8u511b33-perf, em CPUs Intel Ice Lake ou AMD Zen 4 e posteriores. O OpenJDK publicou correções nas versões 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 e 27.0.1.0.3.
 
-Java4Shell (CVE-2026-114938) é uma vulnerabilidade crítica de estouro de buffer no heap na rotina intrínseca de `java.util.Base64.Decoder` do compilador em tempo de execução (JIT) C2 da máquina virtual OpenJDK HotSpot. A falha afeta processadores x86-64 com suporte ao conjunto de instruções AVX-512 VBMI. Divulgada em 17 de novembro de 2026 por meio de um aviso extraordinário de vulnerabilidade do OpenJDK e de uma atualização crítica de segurança da Oracle, a falha permite que um atacante…
+Java4Shell (rastreada como CVE-2026-114938) é uma vulnerabilidade crítica de estouro de buffer baseado em heap na função intrínseca do compilador C2 Just-In-Time (JIT) da OpenJDK HotSpot Virtual Machine para java.util.Base64.Decoder em processadores x86-64 compatíveis com o conjunto de instruções AVX-512 VBMI. Divulgada em 17 de novembro de 2026 por meio de um OpenJDK Vulnerability Advisory extraordinário e de um Oracle Critical Security Patch Update, a falha permite que invasores remotos não autenticados corrompam objetos adjacentes no heap do Java - levando a negação de serviço (DoS), contorno de autenticação ou execução remota de código (RCE) pré-autenticação - ao enviar uma carga útil Base64 especialmente criada contendo um caractere de preenchimento ('=') posicionado incorretamente.
 
 **Também conhecido como:** CVE-2026-114938, Java4Shell, Estouro de buffer no heap no decodificador Base64 AVX-512 do OpenJDK, RHSB-2026-018
 
@@ -135,7 +135,7 @@ Administradores podem desativar a rotina intrínseca vulnerável adicionando `-X
 
 ## Citar esta página
 
-Mimirwiki. "Java4Shell (CVE-2026-114938)." Versão 50e6f080, 2026-11-24. https://mimirwiki.com/pt/wiki/java4shell
+Mimirwiki. "Java4Shell (CVE-2026-114938)." Versão 43d39f61, 2026-11-24. https://mimirwiki.com/pt/wiki/java4shell
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/java4shell](https://mimirwiki.com/pt/wiki/java4shell)

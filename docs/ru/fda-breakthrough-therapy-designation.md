@@ -1,10 +1,10 @@
 ---
 title: "Статус прорывной терапии FDA"
-subtitle: "Программа Управления по санитарному надзору за качеством пищевых продуктов и медикаментов США для ускоренной разработки и рассмотрения препаратов для лечения серьёзных заболеваний при наличии обнадёживающих предварительных клинических…"
+subtitle: "Ускоренная программа Управления по санитарному надзору за качеством пищевых продуктов и медикаментов США для препаратов против серьёзных заболеваний с многообещающими предварительными клиническими данными"
 canonical_url: https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation
 language: ru
 page_class: concept
-revision_sha256: 90efddd70e3f6a266882ceddc60fd41d405050f10a63e2a6e574b0d3ab883889
+revision_sha256: 9d3c2cee77743affbe30ca941de873d2a8fe449710a20287b9a46ee183619b5a
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ FDA рекомендует подавать запрос не позднее в�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Статус прорывной терапии FDA." Версия 90efddd7, 2026-12-03. https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation
+Mimirwiki. "Статус прорывной терапии FDA." Версия 9d3c2cee, 2026-12-03. https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation](https://mimirwiki.com/ru/wiki/fda-breakthrough-therapy-designation)

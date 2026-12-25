@@ -4,7 +4,7 @@ subtitle: "बेहर (Behr), डेल्टा फॉसेट (Delta Faucet
 canonical_url: https://mimirwiki.com/hi/wiki/masco
 language: hi
 page_class: entity
-revision_sha256: 3dea1b8d37e1c228527d9f83aeb570f992229d8506c771d7b5e9ee2cfbd8007d
+revision_sha256: 011241dd3b94c60e87cf16854a8782c67a5fa02e96def48974b2cc1e6f33975e
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > पूरे वर्ष 2025 में, मास्को ने 7,562 मिलियन डॉलर की शुद्ध बिक्री (रिपोर्ट के अनुसार सालाना आधार पर -3%) और 1,248 मिलियन डॉलर का परिचालन लाभ (16.5% मार्जिन) दर्ज किया। 22 दिसंबर 2026 को, मास्को ने घोषणा की कि उसने द पिट्सबर्ग पेंट्स कंपनी (The Pittsburgh Paints Co.) से लगभग 725 मिलियन डॉलर में लिक्विड नेल्स (Liquid Nails), होमक्स (Homax) और मुल्को (Mulco) ब्रांडों का अधिग्रहण पूरा कर लिया है (जिन्हें बेहर पेंट कंपनी में शामिल किया गया है) और ब्रासक्राफ्ट मैन्युफैक्चरिंग कंपनी (BrassCraft Manufacturing Company) को ओटी (Oatey) को बेच दिया है (वित्तीय शर्तें अघोषित; ओटी ने 18 दिसंबर 2026 को सौदा पूरा होने की घोषणा की)।
 
-मास्को कॉर्पोरेशन (Masco Corporation; NYSE: MAS) ब्रांडेड गृह सुधार (होम इम्प्रूवमेंट) और भवन निर्माण उत्पादों की एक अमेरिकी निर्माता एवं वितरक कंपनी है, जिसका मुख्यालय लिवोनिया, मिशिगन में स्थित है। 1929 में स्थापित यह कंपनी प्लंबिंग उत्पाद (Plumbing Products) और सजावटी वास्तुशिल्प उत्पाद (Decorative Architectural Products) खंडों में काम करती है, और इसके प्रमुख ब्रांडों में डेल्टा (Delta), हैंसग्रोहे (hansgrohe), बेहर (Behr), किल्ज़ (KILZ), हॉटस्प्रिंग (HotSpring), काल्डेरा (Caldera), टायलो…
+मास्को कॉर्पोरेशन (Masco Corporation) (NYSE: MAS) एक अमेरिकी निर्माता और वितरक है जो ब्रांडेड गृह सुधार और भवन निर्माण उत्पादों का कारोबार करता है, जिसका मुख्यालय लिवोनिया, मिशिगन में स्थित है। 1929 में स्थापित, यह कंपनी प्लंबिंग उत्पादों और सजावटी वास्तुशिल्प उत्पादों के क्षेत्रों में काम करती है, जिसके प्रमुख ब्रांडों में Delta, hansgrohe, Behr, KILZ, HotSpring, Caldera, Tylo और Helo शामिल हैं।
 
 **अन्य नाम:** मास्को (Masco), NYSE: MAS, बेहर पेंट कंपनी (Behr Paint Company), डेल्टा फॉसेट (Delta Faucet)
 
@@ -133,7 +133,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "मास्को कॉर्पोरेशन (Masco Corporation)." संस्करण 3dea1b8d, 2026-12-23. https://mimirwiki.com/hi/wiki/masco
+Mimirwiki. "मास्को कॉर्पोरेशन (Masco Corporation)." संस्करण 011241dd, 2026-12-23. https://mimirwiki.com/hi/wiki/masco
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/masco](https://mimirwiki.com/hi/wiki/masco)

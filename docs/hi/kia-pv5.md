@@ -4,7 +4,7 @@ subtitle: "ई-जीएमपी.एस (E-GMP.S) पर निर्मित 
 canonical_url: https://mimirwiki.com/hi/wiki/kia-pv5
 language: hi
 page_class: entity
-revision_sha256: f3cbec1f60f1df1a339eb921ceb750845500794b1697b3fe7c80dca7117f9512
+revision_sha256: 5e050c2386760ef71d3d7e6d309d8f9d95b9f5d24770dc60a6655c71150452e2
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > किआ पीवी5 (Kia PV5) किआ का पहला समर्पित इलेक्ट्रिक प्लेटफॉर्म बियॉन्ड व्हीकल (PBV) है, जो ई-जीएमपी.एस प्लेटफॉर्म पर आधारित है और ह्वासोंग ईवीओ प्लांट ईस्ट में निर्मित है। घरेलू अनुबंध 2025-06-10 को पैसेंजर और कार्गो लॉन्ग मॉडल के साथ शुरू हुए, और 2026-12-22 को किआ ने 5,165-लीटर वाले कार्गो हाई-रूफ को जोड़ा, जिससे घोषित लाइनअप 11 वेरिएंट तक पहुंच गया।
 
-किआ पीवी5 (Kia PV5) किआ कॉर्पोरेशन (Kia Corporation) का पहला समर्पित इलेक्ट्रिक मध्यम आकार का प्लेटफॉर्म बियॉन्ड व्हीकल (Platform Beyond Vehicle / PBV) है, जिसे समर्पित ई-जीएमपी.एस (E-GMP.S - Electric-Global Modular Platform for Service) आर्किटेक्चर पर बनाया गया है और इसका निर्माण दक्षिण कोरिया में ऑटोलैंड ह्वासोंग (AutoLand Hwaseong) के ईवीओ प्लांट ईस्ट (EVO Plant East) में किया जाता है। किआ ने 2025-06-10 को पैसेंजर 5-सीटर (2-3-0) और कार्गो लॉन्ग वेरिएंट के लिए शुरुआती घरेलू अनुबंध…
+किआ पीवी5 (Kia PV5) किआ कॉर्पोरेशन (Kia Corporation) का पहला समर्पित इलेक्ट्रिक मध्यम आकार का प्लेटफॉर्म बियॉन्ड व्हीकल (Platform Beyond Vehicle, PBV) है, जिसे समर्पित E-GMP.S (Electric-Global Modular Platform for Service) आर्किटेक्चर पर बनाया गया है और दक्षिण कोरिया में ऑटोलैंड ह्वासोंग (AutoLand Hwaseong) के ईवीओ प्लांट ईस्ट (EVO Plant East) में निर्मित किया गया है। किआ (Kia) ने 2025-06-10 को पैसेंजर (Passenger) 5-सीटर (2-3-0) और कार्गो लॉन्ग (Cargo Long) वेरिएंट के लिए शुरुआती घरेलू अनुबंध खोले, और 2025 के अंत में यूरोप में आगमन शुरू किया। 2026-12-22 को, किआ ने पीवी5 कार्गो हाई-रूफ (PV5 Cargo High-Roof) के लिए घरेलू अनुबंध खोले, जिससे डोनर मॉडल और ओपन बेड (Open Bed) सहित घोषित पीवी5 (PV5) लाइनअप का विस्तार 11 वेरिएंट तक हो गया।
 
 **अन्य नाम:** द किआ पीवी5 (The Kia PV5), पीवी5 कार्गो हाई-रूफ (PV5 Cargo High-Roof), किआ पीबीवी (Kia PBV)
 
@@ -176,7 +176,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "किआ पीवी5 (Kia PV5)." संस्करण f3cbec1f, 2026-12-24. https://mimirwiki.com/hi/wiki/kia-pv5
+Mimirwiki. "किआ पीवी5 (Kia PV5)." संस्करण 5e050c23, 2026-12-24. https://mimirwiki.com/hi/wiki/kia-pv5
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/kia-pv5](https://mimirwiki.com/hi/wiki/kia-pv5)

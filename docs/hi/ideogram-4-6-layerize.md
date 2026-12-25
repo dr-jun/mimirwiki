@@ -4,7 +4,7 @@ subtitle: "फ्लैट डिज़ाइनों को संपादन
 canonical_url: https://mimirwiki.com/hi/wiki/ideogram-4-6-layerize
 language: hi
 page_class: entity
-revision_sha256: 5322fd727ca267d549dc4c3112dd7361c64c48eafadf9fbf6dc931e4686b570d
+revision_sha256: 8a290861af8e279492a21ffd30b1520a33d6563df3552a3c310e12a9932a89a2
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > इडियोग्राम 4.6 लेयराइज़ (Ideogram 4.6 Layerize) इडियोग्राम का एक इमेज-डीकंपोज़िशन मॉडल और एपीआई है, जिसे 2026-12-22 को जारी किया गया था। यह एक फ्लैट JPEG, PNG, या WebP छवि (50 MB तक) को भरी हुई पृष्ठभूमि तथा निर्देशांकों (coordinates) और स्टैकिंग क्रम (stacking order) वाली पारदर्शी ऑब्जेक्ट लेयरों में विभाजित करता है। वैकल्पिक `editable_text=true` समर्थित अक्षरों को संपादन योग्य टेक्स्ट लेयरों के रूप में निकालता है, हालांकि संपूर्ण डिज़ाइन के SVG आउटपुट की गारंटी नहीं दी जाती है।
 
-इडियोग्राम 4.6 लेयराइज़ (Ideogram 4.6 Layerize) एक इमेज-डीकंपोज़िशन (छवि-विभाजन) मॉडल और एपीआई (API) है, जिसे टोरंटो स्थित जनरेटिव एआई (AI) कंपनी इडियोग्राम (Ideogram) ने 2026-12-22 को जारी किया था। यह एक एकल फ्लैट रास्टर छवि (JPEG, PNG, या WebP, अधिकतम 50 MB तक) को पुनर्निर्मित पृष्ठभूमि (reconstructed background) और स्थिति संबंधी मेटाडेटा (positional metadata) के साथ अलग-अलग पारदर्शी अग्रभूमि (foreground) ऑब्जेक्ट लेयरों में विभाजित करता है। डिफ़ॉल्ट रूप से टेक्स्ट इमेज लेयरों में ही समाहित…
+इडियोग्राम 4.6 लेयराइज़ (Ideogram 4.6 Layerize) एक छवि-विघटन (इमेज-डीकंपोज़िशन) मॉडल और API है, जिसे टोरंटो स्थित जनरेटिव AI कंपनी Ideogram द्वारा 2026-12-22 को जारी किया गया था। यह एक एकल फ़्लैट की गई रास्टर छवि (JPEG, PNG, या WebP, 50 MB तक) को एक पुनर्निर्मित पृष्ठभूमि (बैकग्राउंड) और स्थिति संबंधी मेटाडेटा के साथ अलग-अलग पारदर्शी अग्रभूमि (फ़ोरग्राउंड) ऑब्जेक्ट लेयर्स में विभाजित करता है। डिफ़ॉल्ट रूप से टेक्स्ट छवि लेयर्स में ही एम्बेड रहता है, जबकि `editable_text=true` सेट करने पर पुनर्निर्माण योग्य अक्षरों को संपादन योग्य टेक्स्ट लेयर्स के रूप में निकाला जाता है। Ideogram इस मॉडल को अपने वेब एप्लिकेशन और Runware जैसे तृतीय-पक्ष API प्लेटफ़ॉर्म के माध्यम से भी वितरित करता है।
 
 **अन्य नाम:** इडियोग्राम लेयराइज़ (Ideogram Layerize), इडियोग्राम 4.6 (Ideogram 4.6)
 
@@ -158,7 +158,7 @@ HTML के लिए हां: आप `GET /v2/design/html/{layerize_id}` क�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "इडियोग्राम 4.6 लेयराइज़ (Ideogram 4.6 Layerize)." संस्करण 5322fd72, 2026-12-24. https://mimirwiki.com/hi/wiki/ideogram-4-6-layerize
+Mimirwiki. "इडियोग्राम 4.6 लेयराइज़ (Ideogram 4.6 Layerize)." संस्करण 8a290861, 2026-12-24. https://mimirwiki.com/hi/wiki/ideogram-4-6-layerize
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/ideogram-4-6-layerize](https://mimirwiki.com/hi/wiki/ideogram-4-6-layerize)

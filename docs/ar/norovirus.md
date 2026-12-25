@@ -1,10 +1,10 @@
 ---
 title: "نوروفيروس (Norovirus)"
-subtitle: "فيروس شديد العدوى يسبب التهاب المعدة والأمعاء الحاد، ويتابعه برنامج صحة السفن (Vessel Sanitation Program) التابع لمراكز مكافحة الأمراض والوقاية منها الأمريكية (CDC) على متن السفن السياحية، بما في ذلك تفشي نوفمبر 2026 على متن سفينة…"
+subtitle: "فيروس شديد العدوى يسبب التهاب المعدة والأمعاء الحاد، يراقبه برنامج Vessel Sanitation Program التابع لمراكز CDC على سفن الرحلات البحرية بما في ذلك تفشي نوفمبر 2026 على متن سفينة Caribbean Princess"
 canonical_url: https://mimirwiki.com/ar/wiki/norovirus
 language: ar
 page_class: concept
-revision_sha256: c9b7ce342c742f05010fc0700e0b1c19fa00f54db5776feb5680e8a74fdf783b
+revision_sha256: c56db0097a4e8a6a3abb3d85fe74da349417b0b0cb99e576f8dd0bd90c80370d
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -119,7 +119,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "نوروفيروس (Norovirus)." الإصدار c9b7ce34, 2026-11-28. https://mimirwiki.com/ar/wiki/norovirus
+Mimirwiki. "نوروفيروس (Norovirus)." الإصدار c56db009, 2026-11-28. https://mimirwiki.com/ar/wiki/norovirus
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/norovirus](https://mimirwiki.com/ar/wiki/norovirus)

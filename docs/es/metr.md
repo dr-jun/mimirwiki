@@ -4,7 +4,7 @@ subtitle: "Organización sin fines de lucro de investigación en seguridad de IA
 canonical_url: https://mimirwiki.com/es/wiki/metr
 language: es
 page_class: entity
-revision_sha256: 4f94d3b677cef2527aeafe0fde8f5d222493d9e4b9d95d81d254d6d85e746562
+revision_sha256: 2fa673cb6aca9e0b586b1df0d9dd76aafd91188ab00573438b2813162c1e2696
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > METR (Model Evaluation and Threat Research) es una organización sin fines de lucro financiada mediante donaciones y dirigida por la CEO Beth Barnes que publica evidencia sobre las capacidades, riesgos y salvaguardas de la IA de frontera. El 22 de diciembre de 2026, METR publicó dos evaluaciones independientes integradas sobre Anthropic relativas al control y monitoreo de agentes y a la desalineación en el peor caso plausible, señalando áreas en las que los investigadores de METR y el personal de Anthropic discreparon sobre la interpretación del riesgo.
 
-METR (Model Evaluation and Threat Research, pronunciado "meter" en inglés) es una organización de investigación sin fines de lucro que evalúa agentes avanzados de inteligencia artificial (IA) para analizar sus capacidades autónomas, los riesgos de desalineación y si los desarrolladores pueden mantener el control sobre ellos. Fundada por su directora ejecutiva (CEO) Beth Barnes, METR publica metodologías de medición como los Horizontes Temporales de Finalización de Tareas (Task-Completion Time…
+METR (Model Evaluation and Threat Research, pronunciado 'meter') es una organización de investigación sin fines de lucro que evalúa agentes avanzados de IA para valorar sus capacidades autónomas, los riesgos de desalineación y si los desarrolladores pueden mantener el control sobre ellos. Fundada por su directora ejecutiva (CEO) Beth Barnes, METR publica metodologías de medición como los horizontes temporales de finalización de tareas (Task-Completion Time Horizons) y realiza evaluaciones de riesgos independientes de los desarrolladores de IA de frontera.
 
 **También conocido como:** METR, Model Evaluation and Threat Research
 
@@ -139,7 +139,7 @@ El informe de METR señala que los investigadores de Anthropic son sustancialmen
 
 ## Citar esta página
 
-Mimirwiki. "METR (Model Evaluation and Threat Research)." Versión 4f94d3b6, 2026-12-23. https://mimirwiki.com/es/wiki/metr
+Mimirwiki. "METR (Model Evaluation and Threat Research)." Versión 2fa673cb, 2026-12-23. https://mimirwiki.com/es/wiki/metr
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/metr](https://mimirwiki.com/es/wiki/metr)

@@ -4,7 +4,7 @@ subtitle: "Earendil 推出的实验性开源多人 AI 智能体平台"
 canonical_url: https://mimirwiki.com/zh/wiki/pi-roam
 language: zh
 page_class: entity
-revision_sha256: 14338d14a70c94fbbcc96211e6d856ece66ed3dd2cd0f0552830fd0dd23ec0c4
+revision_sha256: 0bc1f7d77de5081dd947b9163174c08aac2648f61fd977aee738b602b46b98de
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -137,7 +137,7 @@ Earendil Inc. 是该生态系统背后总部位于维也纳的公益企业。Pi 
 ## 时间线
 
 - 2025-08-09: `earendil-works/pi` GitHub 仓库创建。 [7]
-- 2026-04-01: TechCrunch 与 BeantownMV 报道称 Pi 创建者 Mario Zechner 携 Pi 加入 Earendil 的月份。 [1][2]
+- 2026-04: Pi 创建者 Mario Zechner 携 Pi 加入 Earendil。 [1][2]
 - 2026-07-08: Databricks 发布内部编程智能体基准测试，对比了包括 Pi、Claude Code 和 Codex 在内的多种框架。 [9]
 - 2026-12-03: 研究人员提交 HarnessTax 预印本论文（`arXiv:2612.05657`），在四个基准测试上对比了 Claude Code、Codex 和 Pi。 [8]
 - 2026-12-21: Earendil 发布 Pi Roam 公开 Alpha 版，并宣布完成 2500 万美元种子轮融资。 [1][3]
@@ -156,7 +156,7 @@ Earendil Inc. 是该生态系统背后总部位于维也纳的公益企业。Pi 
 
 ## 引用本页
 
-Mimirwiki. "Pi Roam." 版本 14338d14, 2026-12-24. https://mimirwiki.com/zh/wiki/pi-roam
+Mimirwiki. "Pi Roam." 版本 0bc1f7d7, 2026-12-24. https://mimirwiki.com/zh/wiki/pi-roam
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/pi-roam](https://mimirwiki.com/zh/wiki/pi-roam)

@@ -4,7 +4,7 @@ subtitle: "Критическое переполнение буфера в ку�
 canonical_url: https://mimirwiki.com/ru/wiki/java4shell
 language: ru
 page_class: concept
-revision_sha256: e9854fff555f6a2b700b7ae6887d6a1a4e216b8b2aba0aae8991c04de68bf20a
+revision_sha256: f83f4bd1ad44fce6e2e3afa3b44572a2396b2beeed11d6cb43a39a28783ec61b
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Об уязвимости сообщили Oracle Куанг Луонг (Quang Luong) из Calif.io и Альберт Ян (Albert Yang). Луонг исследовал её с помощью ИИ. Уязвимость получила 9,2 балла по CVSS v4.0 (критическая) и 8,1 по CVSS v3.1 (высокая). Ошибка расчёта длины при декодировании Base64 приводит к записи за пределами буфера. Затронуты OpenJDK и Oracle Java SE 17 начиная с 17.0.6, а также ветки 21, 25 и 27 и Oracle GraalVM 8u511b33-perf на процессорах Intel Ice Lake, AMD Zen 4 и более новых. Исправление вошло в OpenJDK 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 и 27.0.1.0.3.
 
-Java4Shell (CVE-2026-114938) представляет собой критическую уязвимость типа переполнения буфера в куче. Она затрагивает интринсик `java.util.Base64.Decoder` в JIT-компиляторе C2 виртуальной машины OpenJDK HotSpot на процессорах x86-64 с поддержкой AVX-512 VBMI. Уязвимость была раскрыта 17 ноября 2026 года во внеплановых бюллетенях безопасности OpenJDK и Oracle. Специально сформированные данные Base64 позволяют удалённому атакующему без аутентификации повредить соседние объекты в куче Java, что…
+Java4Shell (отслеживаемая как CVE-2026-114938) - это критическая уязвимость переполнения буфера в куче во встроенной функции (intrinsic) Just-In-Time (JIT) компилятора C2 виртуальной машины OpenJDK HotSpot для java.util.Base64.Decoder на процессорах архитектуры x86-64 с поддержкой набора инструкций AVX-512 VBMI. Раскрытая 17 ноября 2026 года через внеплановое уведомление об уязвимости OpenJDK Vulnerability Advisory и критическое обновление безопасности Oracle Critical Security Patch Update, эта уязвимость позволяет неаутентифицированным удаленным злоумышленникам повреждать соседние объекты в куче Java - что приводит к отказу в обслуживании (DoS), обходу аутентификации или удаленному выполнению кода (RCE) до аутентификации - путем отправки специально сформированной полезной нагрузки Base64, содержащей неверно расположенный символ заполнения ('=').
 
 **Также известно как:** CVE-2026-114938, Java4Shell, Переполнение буфера в куче при декодировании Base64 с AVX-512 в OpenJDK, RHSB-2026-018
 
@@ -135,7 +135,7 @@ Java4Shell (CVE-2026-114938) представляет собой критиче�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Java4Shell (CVE-2026-114938)." Версия e9854fff, 2026-11-24. https://mimirwiki.com/ru/wiki/java4shell
+Mimirwiki. "Java4Shell (CVE-2026-114938)." Версия f83f4bd1, 2026-11-24. https://mimirwiki.com/ru/wiki/java4shell
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/java4shell](https://mimirwiki.com/ru/wiki/java4shell)

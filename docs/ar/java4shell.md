@@ -4,7 +4,7 @@ subtitle: "تجاوز حرج لسعة مخزن مؤقت في الكومة ضمن
 canonical_url: https://mimirwiki.com/ar/wiki/java4shell
 language: ar
 page_class: concept
-revision_sha256: 2e70f14cf8b82204dc0a5227d643298eda548b3b14f2c92301f885ca09485e2f
+revision_sha256: e5980eaef3235a39927b7f2ce986edd70af6190d407a357f2993ae7327163d3a
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > أبلغ كوانغ لونغ (Quang Luong) من Calif.io وألبرت يانغ (Albert Yang) شركة أوراكل بالثغرة. حلّلها لونغ بأسلوب «الاختراق الهجين» بمساعدة الذكاء الاصطناعي. حصلت على 9.2 وفق CVSS v4.0 (حرجة) و8.1 وفق CVSS v3.1 (عالية). يؤدي خطأ في حساب الطول أثناء فك ترميز Base64 إلى كتابة بيانات خارج حدود المخزن المؤقت. تتأثر إصدارات OpenJDK وOracle Java SE ‏17 بدءًا من 17.0.6، و21 و25 و27، إضافة إلى Oracle GraalVM ‏8u511b33-perf، على معالجات Intel Ice Lake وAMD Zen 4 وما تلاهما. أُصلحت الثغرة في OpenJDK ‏17.0.21.0.3 و21.0.13.0.3 و25.0.5.0.3 و27.0.1.0.3.
 
-Java4Shell، المسجّلة بالمعرّف CVE-2026-114938، ثغرة حرجة من نوع تجاوز سعة مخزن مؤقت في الكومة. تقع في التنفيذ المضمّن للدالة java.util.Base64.Decoder في المترجم الآني (JIT) من نوع C2 ضمن آلة OpenJDK HotSpot الافتراضية، على معالجات x86-64 التي تدعم مجموعة تعليمات AVX-512 VBMI. أُعلن عنها في 17 نوفمبر 2026 في نشرة أمنية لـ OpenJDK وتحديث تصحيحي أمني حرج من أوراكل، صدرا خارج الجدول المعتاد. تتيح الثغرة لمهاجمين عن بُعد إتلاف كائنات متجاورة في كومة جافا قبل المصادقة باستخدام مدخلات Base64 مشوّهة،…
+ثغرة Java4Shell (المتتبعة تحت المعرف CVE-2026-114938) هي ثغرة حرجة لتجاوز سعة المخزن المؤقت المستند إلى الكومة في الدالة الجوهرية لمُصرِّف C2 في الوقت المناسب (JIT) الخاص بآلة OpenJDK HotSpot Virtual Machine الافتراضية لـ java.util.Base64.Decoder على معالجات x86-64 الداعمة لمجموعة تعليمات AVX-512 VBMI. كُشف عن هذه الثغرة في 17 نوفمبر 2026 عبر إشعار استثنائي خارج النطاق من OpenJDK Vulnerability Advisory وتحديث أمني حرج من Oracle Critical Security Patch Update، وهي تتيح للمهاجمين عن بُعد غير المصادق عليهم إتلاف كائنات كومة Java المجاورة - مما يؤدي إلى حجب الخدمة (DoS)، أو تجاوز المصادقة، أو تنفيذ التعليمات البرمجية عن بُعد (RCE) قبل المصادقة - وذلك عن طريق إرسال حمولة Base64 مُعدَّة خصيصاً تحتوي على محرف حشو ('=') في موضع خاطئ.
 
 **يُعرف أيضاً بـ:** CVE-2026-114938, Java4Shell, تجاوز سعة مخزن Base64 في الكومة في OpenJDK مع AVX-512, RHSB-2026-018
 
@@ -137,7 +137,7 @@ Java4Shell ‏(CVE-2026-114938) ثغرة حرجة من نوع تجاوز سعة 
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Java4Shell (CVE-2026-114938)." الإصدار 2e70f14c, 2026-11-24. https://mimirwiki.com/ar/wiki/java4shell
+Mimirwiki. "Java4Shell (CVE-2026-114938)." الإصدار e5980eae, 2026-11-24. https://mimirwiki.com/ar/wiki/java4shell
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/java4shell](https://mimirwiki.com/ar/wiki/java4shell)

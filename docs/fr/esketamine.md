@@ -4,7 +4,7 @@ subtitle: "Spray nasal antagoniste des récepteurs NMDA de l'annexe III pour la 
 canonical_url: https://mimirwiki.com/fr/wiki/esketamine
 language: fr
 page_class: entity
-revision_sha256: 9dea39e2a2d558bbc82d3a8591e8b8cff992eee7c487e6021197986a6281e8b1
+revision_sha256: 89caf3b3a2b2ea9e82b76e87fbd7f420757239413cccf374ebe5bc020ebedf7e
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Approuvée pour la première fois par la FDA américaine sous la marque Spravato (NDA 211243, Janssen Pharmaceuticals) le 5 mars 2019, l'eskétamine est indiquée chez l'adulte atteint de dépression résistante au traitement (DRT) en monothérapie ou en association avec un antidépresseur oral, ainsi que pour les symptômes dépressifs chez l'adulte présentant un trouble dépressif caractérisé (TDC) accompagné d'idéations ou de comportements suicidaires aigus, conjointement avec un antidépresseur oral. Le 21 décembre 2026, la FDA a approuvé le premier spray nasal d'eskétamine générique (Hikma Pharmaceuticals USA, Inc.), strictement en association avec un antidépresseur oral pour ces deux indications chez l'adulte, assorti des mêmes restrictions REMS et du même avertissement encadré.
 
-L'eskétamine (nom commercial Spravato, formulée en spray nasal de chlorhydrate d'eskétamine) est l'énantiomère S de la kétamine racémique et un antagoniste non sélectif et non compétitif des récepteurs N-méthyl-D-aspartate (NMDA). Approuvée aux États-Unis comme médicament sur ordonnance réglementé relevant de l'annexe III (Schedule III), elle est administrée par voie intranasale exclusivement au sein d'établissements de santé agréés dans le cadre d'un programme d'évaluation et d'atténuation…
+L'eskétamine (nom commercial Spravato, formulée sous forme de pulvérisateur nasal de chlorhydrate d'eskétamine) est l'énantiomère S de la kétamine racémique et un antagoniste non sélectif et non compétitif des récepteurs du N-méthyl-D-aspartate (NMDA). Approuvée aux États-Unis en tant que médicament sur ordonnance réglementé de l'annexe III (Schedule III), elle est administrée par voie intranasale strictement au sein d'établissements de santé certifiés dans le cadre d'un programme de stratégie d'évaluation et d'atténuation des risques (REMS).
 
 **Aussi connu sous le nom de:** Eskétamine, Chlorhydrate d'eskétamine, Spravato, NDA 211243, 에스케타민, 스프라바토
 
@@ -152,7 +152,7 @@ Pas encore lors de la mise à jour du 21 décembre 2026 affichée sur cette page
 
 ## Citer cette page
 
-Mimirwiki. "Eskétamine (Spravato)." Version 9dea39e2, 2026-12-24. https://mimirwiki.com/fr/wiki/esketamine
+Mimirwiki. "Eskétamine (Spravato)." Version 89caf3b3, 2026-12-24. https://mimirwiki.com/fr/wiki/esketamine
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/esketamine](https://mimirwiki.com/fr/wiki/esketamine)

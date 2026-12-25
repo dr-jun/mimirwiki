@@ -4,7 +4,7 @@ subtitle: "Fondo pubblico sudcoreano per l'acquisto e la ristrutturazione di deb
 canonical_url: https://mimirwiki.com/it/wiki/saedoyak-fund
 language: it
 page_class: entity
-revision_sha256: 52ba51693e9f466e42580ca32289a66b5170af2e9887e90ba2cde4d07a5ffa91
+revision_sha256: c65730100b06fa4fbbb8600daa9217be07f718303436c7ac3992c7f4209c8920
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -31,9 +31,9 @@ translations:
 
 # New Leap Fund (Saedoyak Fund)
 
-> Operativo sotto la supervisione della FSC con la KAMCO in qualità di gestore patrimoniale, il New Leap Fund aveva inizialmente previsto l'acquisto di 16,4 bilioni di KRW di debiti idonei relativi a 1,134 milioni di debitori, completando un primo acquisto di 5,4 bilioni di KRW il 30 ottobre 2025 e cancellando 2,3 bilioni di KRW (153.000 debitori) dopo la sua prima verifica della capacità di rimborso annunciata il 30 novembre 2026. Il 24 dicembre 2026 la FSC ha annunciato un pacchetto di espansione che aumenta i prezzi di acquisto per gli operatori specializzati nell'acquisto di crediti deteriorati, introduce una quota per l'acquisto di nuovi crediti ed estende fino alla fine del 2029 il Fondo per l'acquisto di crediti personali insoluti della KAMCO, mentre tre dei principali acquirenti di crediti hanno manifestato l'intenzione di cedere circa 1 bilione di KRW (circa 160.000 posizioni…
+> Gestito sotto la supervisione della FSC con KAMCO in qualità di gestore patrimoniale, il New Leap Fund aveva inizialmente stimato l'acquisto di 16,4 trilioni di KRW di debiti idonei relativi a 1,134 milioni di debitori, completando un acquisto iniziale di 5,4 trilioni di KRW il 30 ottobre 2025 e stralciando 2,3 trilioni di KRW (153.000 debitori) dopo la sua prima revisione della capacità di rimborso annunciata il 30 novembre 2026. Il 24 dicembre 2026 la FSC ha annunciato un pacchetto di espansione che aumenta i prezzi di acquisto per i creditori acquirenti di debiti, introduce una quota di acquisto di nuovi debiti ed estende il Personal Delinquent Debt Purchase Fund di KAMCO fino alla fine del 2029, mentre tre importanti acquirenti di debiti hanno espresso l'intenzione di vendere circa 1 trilione di KRW (circa 160.000 posizioni debitorie).
 
-Il New Leap Fund (새도약기금, Saedoyak Fund) è un fondo di ristrutturazione del debito sostenuto dal governo sudcoreano, istituito il 1º ottobre 2025 dalla Commissione per i servizi finanziari (Financial Services Commission, FSC) e dalla Korea Asset Management Corporation (KAMCO) per acquistare e risolvere i debiti chirografari insoluti a lungo termine detenuti da persone fisiche e ditte individuali. Il fondo acquista crediti non garantiti idonei scaduti da almeno sette anni con un capitale residuo…
+Il New Leap Fund (Saedoyak Fund, 새도약기금) è un fondo sudcoreano di ristrutturazione del debito sostenuto dal governo, lanciato il 1° ottobre 2025 dalla Financial Services Commission (FSC) e dalla Korea Asset Management Corporation (KAMCO) per acquistare e risolvere i debiti chirografari in sofferenza a lungo termine detenuti da privati e ditte individuali. Acquista debiti non garantiti idonei scaduti da almeno sette anni con un capitale pari o inferiore a 50 milioni di KRW, sospende la riscossione al momento dell'acquisto e applica stralci o ristrutturazioni del debito dopo aver valutato la capacità di rimborso.
 
 **Noto anche come:** Saedoyak Fund, New Leap Fund, 새도약기금, Fondo per la ristrutturazione dei debiti insoluti a lungo termine
 
@@ -149,7 +149,7 @@ No. Il 24 dicembre 2026 Hanbit, Zenith e Jinyoung Asset Management Loan hanno ma
 
 ## Cita questa pagina
 
-Mimirwiki. "New Leap Fund (Saedoyak Fund)." Versione 52ba5169, 2026-12-24. https://mimirwiki.com/it/wiki/saedoyak-fund
+Mimirwiki. "New Leap Fund (Saedoyak Fund)." Versione c6573010, 2026-12-24. https://mimirwiki.com/it/wiki/saedoyak-fund
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/saedoyak-fund](https://mimirwiki.com/it/wiki/saedoyak-fund)

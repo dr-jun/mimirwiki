@@ -4,7 +4,7 @@ subtitle: "에렌딜이 공개한 실험 단계 오픈소스 다중 사용자 AI
 canonical_url: https://mimirwiki.com/ko/wiki/pi-roam
 language: ko
 page_class: entity
-revision_sha256: ec12843dc9f54ba74f8069870a5b6d9d5464f0504704ffe869466e340724c6b5
+revision_sha256: bde11d397212f2b121ba31e0b1964b3e5e256b53987604b67489a50a954e9b43
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -137,7 +137,7 @@ TechCrunch는 DeepSeek, Cloudflare, Vercel, Hugging Face가 Pi 위에서 개발�
 ## 연표
 
 - 2025-08-09: `earendil-works/pi` GitHub 저장소가 개설되었다. [7]
-- 2026-04-01: TechCrunch와 BeantownMV 보도 기준 마리오 제흐너가 Pi와 함께 에렌딜에 합류한 달이다. [1][2]
+- 2026-04: Pi를 만든 마리오 제흐너가 Pi와 함께 에렌딜에 합류했다. [1][2]
 - 2026-07-08: Databricks가 Pi, Claude Code, Codex 등 코딩 에이전트 하네스 내부 벤치마크를 공개했다. [9]
 - 2026-12-03: 연구진이 Claude Code, Codex, Pi를 비교한 HarnessTax 사전공개 논문(`arXiv:2612.05657`)을 제출했다. [8]
 - 2026-12-21: 에렌딜이 파이 롬 공개 알파를 출시하고 2,500만 달러 시드 투자를 발표했다. [1][3]
@@ -156,7 +156,7 @@ TechCrunch는 DeepSeek, Cloudflare, Vercel, Hugging Face가 Pi 위에서 개발�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "파이 롬 (Pi Roam)." 버전 ec12843d, 2026-12-24. https://mimirwiki.com/ko/wiki/pi-roam
+Mimirwiki. "파이 롬 (Pi Roam)." 버전 bde11d39, 2026-12-24. https://mimirwiki.com/ko/wiki/pi-roam
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/pi-roam](https://mimirwiki.com/ko/wiki/pi-roam)

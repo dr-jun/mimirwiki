@@ -4,7 +4,7 @@ subtitle: "Рабочий процесс ИИ-агентов с открытым
 canonical_url: https://mimirwiki.com/ru/wiki/flygate
 language: ru
 page_class: entity
-revision_sha256: 7612edc64d834d8365161b184ab6883d91a7131296e307c76eb04751f46b911f
+revision_sha256: c56764ea0cbfdc06ba31c1081526c3ff8728a6c035af143d5660a1c3ef6b0a44
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > FlyGate - открытый рабочий процесс ИИ-агентов под лицензией Apache-2.0, связывающий дорегистрационное прогнозирование связывания (FlyDiscovery) с пострегистрационной сортировкой нежелательных явлений FDA FAERS (FlyVigilance) и трехэтапным модулем проверки утверждений (критиком). В ноябре 2026 года команда FlyGate победила на хакатоне в рамках AI Day Seoul и получила систему NVIDIA DGX Spark. Согласно материалам проекта, метрики оценки основаны на воспроизведении внутренних тестов разработчиков, а не на мониторинге в реальном времени или клинических рекомендациях.
 
-FlyGate (Project-FlyGate) - программный проект агентного ИИ с открытым исходным кодом (лицензия Apache-2.0), разработанный в Южной Корее. Он объединяет в единый рабочий процесс дорегистрационное прогнозирование связывания лекарственного препарата с мишенью (FlyDiscovery) и пострегистрационный анализ нежелательных явлений (FlyVigilance) с целью отклонения утверждений, выходящих за рамки подтверждающих данных. Исходный код и документация опубликованы на GitHub; предусмотрены веб-панель на сайте…
+FlyGate (Project-FlyGate) - это разработанный в Южной Корее программный проект агентного ИИ с открытым исходным кодом (Apache-2.0), который объединяет дорыночное прогнозирование связывания лекарственного препарата с мишенью (FlyDiscovery) и послерыночный анализ нежелательных явлений (FlyVigilance) в единый рабочий процесс, предназначенный для отклонения утверждений, выходящих за рамки подтверждающих доказательств. Его исходный код и документация опубликованы на GitHub вместе с веб-панелью на flygate.kr и локальным интерфейсом командной строки (CLI), требующим API-ключ NVIDIA.
 
 **Также известно как:** Project-FlyGate, FlyDiscovery, FlyVigilance
 
@@ -151,7 +151,7 @@ FlyGate - рабочий процесс ИИ-агентов с открытым 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "FlyGate." Версия 7612edc6, 2026-12-23. https://mimirwiki.com/ru/wiki/flygate
+Mimirwiki. "FlyGate." Версия c56764ea, 2026-12-23. https://mimirwiki.com/ru/wiki/flygate
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/flygate](https://mimirwiki.com/ru/wiki/flygate)

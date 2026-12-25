@@ -4,7 +4,7 @@ subtitle: "Fluxo rápido de vento solar, tipicamente de baixa densidade, que esc
 canonical_url: https://mimirwiki.com/pt/wiki/coronal-hole-high-speed-stream
 language: pt
 page_class: entity
-revision_sha256: 6c687bbb32460b3cdbbe009950a6ecb3049bb7fa1dbbbe186e108714d1679ffc
+revision_sha256: 8767e8bfc307073e28f2087a58b9b10aee0b63ae1253539b12d8d7930d5f01c7
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -33,7 +33,7 @@ translations:
 
 > Os buracos coronais aparecem escuros em imagens de ultravioleta extremo e raios X moles porque são mais frios e menos densos do que o plasma solar circundante. Diferentemente da CIR comprimida e de alta densidade que chega primeiro, o próprio CH HSS principal traz maior velocidade e temperatura do vento solar acompanhadas pela queda na densidade de partículas, podendo desencadear tempestades geomagnéticas recorrentes de nível G1 a G2. De 22 a 23 de dezembro de 2026 (UTC), o SWPC da NOAA emitiu uma Vigilância (Watch) G1 e previsão para 24 de dezembro, seguidas pelo aumento nas leituras observadas de Kp (4,67 às 15:00 UTC em 23 de dez.) e um Aviso (Warning) G1 válido a partir das 17:13 UTC.
 
-Um feixe de alta velocidade de buraco coronal (CH HSS, do inglês Coronal Hole High-Speed Stream) é um fluxo de plasma de vento solar relativamente rápido (tipicamente de 500 a 800 km/s) e de menor densidade que escapa para o espaço interplanetário através de linhas de campo magnético abertas e unipolares em buracos coronais solares. À medida que um CH HSS alcança o vento solar ambiente mais lento à sua frente (cerca de 400 km/s), ele comprime o plasma em uma fronteira frontal de alta densidade…
+Um Feixe de Alta Velocidade de Buraco Coronal (CH HSS) é um fluxo de plasma de vento solar relativamente rápido (tipicamente de 500 a 800 km/s) e de menor densidade que escapa para o espaço interplanetário através de linhas de campo magnético abertas e unipolares nos buracos coronais solares. À medida que um CH HSS alcança o vento solar ambiente mais lento à sua frente (cerca de 400 km/s), ele comprime o plasma em uma fronteira frontal de alta densidade chamada região de interação corrotante (CIR), que, juntamente com o feixe rápido seguinte, pode perturbar a magnetosfera da Terra.
 
 **Também conhecido como:** CH HSS, Feixe de Vento Solar de Alta Velocidade de Buraco Coronal, HSS
 
@@ -141,7 +141,7 @@ Como o Sol gira aproximadamente a cada 27 dias, buracos coronais persistentes (e
 
 ## Citar esta página
 
-Mimirwiki. "Feixe de Alta Velocidade de Buraco Coronal (CH HSS)." Versão 6c687bbb, 2026-12-23. https://mimirwiki.com/pt/wiki/coronal-hole-high-speed-stream
+Mimirwiki. "Feixe de Alta Velocidade de Buraco Coronal (CH HSS)." Versão 8767e8bf, 2026-12-23. https://mimirwiki.com/pt/wiki/coronal-hole-high-speed-stream
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/coronal-hole-high-speed-stream](https://mimirwiki.com/pt/wiki/coronal-hole-high-speed-stream)

@@ -4,7 +4,7 @@ subtitle: "Ежегодная рождественская общественн�
 canonical_url: https://mimirwiki.com/ru/wiki/norad-tracks-santa
 language: ru
 page_class: entity
-revision_sha256: 625b831f14799a102608a2d2827141f0e739032c00064296e519ec09ce793544
+revision_sha256: 428e2139cf1d212bb23d2e7c953155eafa870290025927f86ddeccf88bc80505
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Ежегодно с 1 декабря программа NORAD Tracks Santa начинает работу на сайте noradsanta.org (на девяти языках), а 24 декабря ведет отслеживание в реальном времени через мобильные приложения, социальные сети и горячую линию с участием волонтеров по номеру 1-877-HI-NORAD (1-877-446-6723). В 2026 году операторы отвечают на звонки с 04:00 до полуночи по горному стандартному времени (MST) с поддержкой виртуального перевода более чем на 200 языков, после чего до 03:00 MST 25 декабря работает автоматическое голосовое информирование.
 
-NORAD Tracks Santa («НОРАД следит за Сантой») - ежегодная рождественская общественная программа Командования воздушно-космической обороны Северной Америки (North American Aerospace Defense Command, NORAD), двусторонней военной организации США и Канады, в рамках которой в канун Рождества с использованием реальной терминологии противовоздушной обороны имитируется отслеживание кругосветного полета Санта-Клауса в реальном времени. Программа зародилась в 1955 году при предшественнике NORAD…
+NORAD Tracks Santa - это ежегодная рождественская общественно-просветительская программа, проводимая в канун Рождества Командованием воздушно-космической обороны Северной Америки (NORAD), двусторонней военной организацией США и Канады, которая представляет собой художественное отслеживание в реальном времени полета Санта-Клауса вокруг света с использованием реальной терминологии противовоздушной обороны. Программа зародилась в 1955 году при предшественнике NORAD, CONAD, и, по заявлению NORAD, в 2026 году отмечается ее 71-й год.
 
 **Также известно как:** NORAD Santa Tracker, Santa Tracker 2026, Mission Behind the Magic
 
@@ -142,7 +142,7 @@ NORAD Tracks Santa («НОРАД следит за Сантой») - ежего�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "NORAD Tracks Santa." Версия 625b831f, 2026-12-24. https://mimirwiki.com/ru/wiki/norad-tracks-santa
+Mimirwiki. "NORAD Tracks Santa." Версия 428e2139, 2026-12-24. https://mimirwiki.com/ru/wiki/norad-tracks-santa
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/norad-tracks-santa](https://mimirwiki.com/ru/wiki/norad-tracks-santa)

@@ -1,10 +1,10 @@
 ---
 title: "Prestazioni sanitarie di politica pubblica in Corea del Sud"
-subtitle: "Proposta di rimborso dell’assicurazione sanitaria nazionale annunciata il 27 novembre 2026 per remunerare l’assistenza essenziale a livello regionale ed esentare i pazienti dalla compartecipazione al costo delle maggiorazioni tariffarie…"
+subtitle: "Quadro di rimborso dell'Assicurazione sanitaria nazionale proposto e annunciato il 27 novembre 2026 per compensare le cure regionali essenziali ed esentare i ticket dei pazienti su specifiche maggiorazioni tariffarie regionali"
 canonical_url: https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits
 language: it
 page_class: concept
-revision_sha256: dff431ba4aecfd68e76f9e1cadc452a0ee376c28596f6d860580c4715e042d68
+revision_sha256: 9bf82f4febfc7a26a99a44a15405f111b9ffa543800564365e8b6ace95c62e08
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Dal 1° maggio 2027 l’assicurazione sanitaria nazionale coprirà, tra le spese
 
 ## Cita questa pagina
 
-Mimirwiki. "Prestazioni sanitarie di politica pubblica in Corea del Sud." Versione dff431ba, 2026-11-28. https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits
+Mimirwiki. "Prestazioni sanitarie di politica pubblica in Corea del Sud." Versione 9bf82f4f, 2026-11-28. https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits)

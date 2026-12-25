@@ -4,7 +4,7 @@ subtitle: "Testes de triagem de urina para uso humano que receberam as primeiras
 canonical_url: https://mimirwiki.com/pt/wiki/xylazine-detection-test
 language: pt
 page_class: entity
-revision_sha256: 0e4d594505f92d58dc4a085a333cf637dff9e3676a6f3d4027d98d300f8778ce
+revision_sha256: e24eddc3e896f8e9c229e2bcf19219871be30aef984dc0fcb18d7cc2c90809d3
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > A FDA concedeu autorizações de comercialização De Novo (e não liberações 510(k)) a dois testes de triagem em urina humana: o teste laboratorial ARK Xylazine Assay (DEN250036, código de produto SKU) e o teste rápido para ponto de atendimento e venda livre Instanosis Xylazine Rapid Test (Urine) (DEN260008, código de produto SKV). Ambos realizam a triagem com um limite de corte de 10 ng/mL e fornecem apenas resultados preliminares; qualquer resultado positivo requer confirmação por método químico, como LC-MS/MS. Essas autorizações também estabelecem uma nova regulamentação de classificação que permite que testes futuros semelhantes utilizem a via 510(k).
 
-Um teste de detecção de xilazina é um teste diagnóstico in vitro de triagem em urina destinado à detecção preliminar de xilazina, um sedativo veterinário não opioide (frequentemente chamado de "tranq") não aprovado para uso humano e comumente encontrado misturado ao fentanil ou à heroína ilícitos. Em 18 de dezembro de 2026, a Administração de Alimentos e Medicamentos dos Estados Unidos (U.S. Food and Drug Administration, FDA) concedeu as primeiras autorizações de comercialização para testes de…
+Um Teste de Detecção de Xilazina é um teste diagnóstico in vitro de triagem urinária destinado à detecção preliminar da xilazina, um sedativo veterinário não opioide (frequentemente chamado de "tranq") não aprovado para uso humano e frequentemente encontrado misturado com fentanil ou heroína ilícitos. Em 18 de dezembro de 2026, a Administração de Alimentos e Medicamentos dos Estados Unidos (U.S. Food and Drug Administration, FDA) concedeu as primeiras autorizações de comercialização para testes de detecção de xilazina para uso humano por meio da via De Novo.
 
 **Também conhecido como:** ARK Xylazine Assay, Instanosis Xylazine Rapid Test (Urine), DEN250036, DEN260008
 
@@ -138,7 +138,7 @@ Não. As autorizações de comercialização da FDA cobrem a triagem em urina hu
 
 ## Citar esta página
 
-Mimirwiki. "Teste de Detecção de Xilazina." Versão 0e4d5945, 2026-12-23. https://mimirwiki.com/pt/wiki/xylazine-detection-test
+Mimirwiki. "Teste de Detecção de Xilazina." Versão e24eddc3, 2026-12-23. https://mimirwiki.com/pt/wiki/xylazine-detection-test
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/xylazine-detection-test](https://mimirwiki.com/pt/wiki/xylazine-detection-test)

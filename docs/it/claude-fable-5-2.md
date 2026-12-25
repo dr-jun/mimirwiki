@@ -1,10 +1,10 @@
 ---
 title: "Claude Fable 5.2"
-subtitle: "Modello linguistico di grandi dimensioni di frontiera di Anthropic per ragionamento complesso, programmazione agentica a lungo orizzonte e scoperta scientifica, rilasciato insieme alla configurazione Claude Mythos 5.2 con limiti di…"
+subtitle: "Modello linguistico di grandi dimensioni d'avanguardia di Anthropic per ragionamento complesso, programmazione a lungo orizzonte e scoperta scientifica, rilasciato insieme alla configurazione permissiva Claude Mythos 5.2"
 canonical_url: https://mimirwiki.com/it/wiki/claude-fable-5-2
 language: it
 page_class: entity
-revision_sha256: 75f7b90e673d2f604989cc29ee6c2f888a2778567c43f9e77e09219e44c82ec8
+revision_sha256: 56cf7007213cb941d616130c774c05a0301a2497747ae1990171fe8d5e578785
 date_modified: 2026-11-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -181,7 +181,7 @@ Claude Fable 5.2 supporta una finestra di contesto da 1.000.000 di token (circa 
 
 ## Cita questa pagina
 
-Mimirwiki. "Claude Fable 5.2." Versione 75f7b90e, 2026-11-23. https://mimirwiki.com/it/wiki/claude-fable-5-2
+Mimirwiki. "Claude Fable 5.2." Versione 56cf7007, 2026-11-23. https://mimirwiki.com/it/wiki/claude-fable-5-2
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/claude-fable-5-2](https://mimirwiki.com/it/wiki/claude-fable-5-2)

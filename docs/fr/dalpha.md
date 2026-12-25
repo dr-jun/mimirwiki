@@ -4,7 +4,7 @@ subtitle: "Start-up sud-coréenne d'IA développant des solutions d'IA pour les 
 canonical_url: https://mimirwiki.com/fr/wiki/dalpha
 language: fr
 page_class: entity
-revision_sha256: 4c21cb412d522c9a7595da6b6a10c725525c0092343b59dfea439a8806899c6f
+revision_sha256: 250b550525e63e96d4b5f0fe34defb3dc6b3ea98e6a74dd043e11b3cf3f2bc97
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Dalpha est une start-up d'IA basée à Séoul et fondée en janvier 2023, qui conçoit des solutions d'IA sur mesure pour les entreprises et développe SIMO, un projet de modèle du monde social visant à prédire le comportement humain. À la suite d'une levée de fonds de série A de 47 milliards de KRW annoncée le 21 décembre 2026, son financement cumulé rapporté a atteint 60,3 milliards de KRW, bien qu'aucune vérification indépendante des performances annoncées pour SIMO ne soit publiquement confirmée.
 
-Dalpha (Dalpha Inc.) est une start-up sud-coréenne spécialisée dans l'intelligence artificielle, fondée en janvier 2023 et dont le siège social se trouve dans l'arrondissement de Gwanak-gu, à Séoul. L'entreprise s'est initialement développée en concevant des solutions d'IA B2B sur mesure ainsi qu'une plateforme d'agents d'IA destinée aux flux de travail des entreprises dans les secteurs du commerce de détail, des biens de consommation, du marketing et des contenus. En 2026, Dalpha a élargi ses…
+Dalpha (Dalpha Inc.) est une start-up sud-coréenne d'intelligence artificielle fondée en janvier 2023 et dont le siège social est situé à Gwanak-gu, à Séoul. L'entreprise s'est d'abord développée en concevant des solutions d'IA B2B personnalisées et une plateforme d'agents d'IA destinée aux flux de travail des entreprises dans les secteurs de la vente au détail, des biens de consommation, du marketing et des contenus. En 2026, Dalpha a élargi ses axes de recherche vers un « modèle du monde social » polyvalent baptisé SIMO, que l'entreprise décrit comme étant conçu pour apprendre le comportement humain et simuler les réactions à des décisions commerciales ou politiques. Le 21 décembre 2026, des articles de presse et l'entreprise ont indiqué que Dalpha avait levé 47 milliards de KRW (présentés sur son blog en anglais comme 35 millions de dollars) lors d'un financement de série A, portant le financement cumulé déclaré à 60,3 milliards de KRW.
 
 **Aussi connu sous le nom de:** Dalpha Inc., 달파, SIMO
 
@@ -136,7 +136,7 @@ Aucune vérification par un tiers indépendant, publication évaluée par des pa
 
 ## Citer cette page
 
-Mimirwiki. "Dalpha." Version 4c21cb41, 2026-12-23. https://mimirwiki.com/fr/wiki/dalpha
+Mimirwiki. "Dalpha." Version 250b5505, 2026-12-23. https://mimirwiki.com/fr/wiki/dalpha
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/dalpha](https://mimirwiki.com/fr/wiki/dalpha)

@@ -4,7 +4,7 @@ subtitle: "Öffentliche Forschungsinfrastruktur im südkoreanischen Changwon, di
 canonical_url: https://mimirwiki.com/de/wiki/extreme-materials-demonstration-research-facility
 language: de
 page_class: entity
-revision_sha256: 4cd085819bdd4d3432cda89a57ddce82d8a72d725c147d44f131f7120ee15500
+revision_sha256: b1a8c731494d5f01f15fbf759a1b81dbfbc4975074c153fa57cc02bc67a3fb9a
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Das öffentliche Forschungszentrum entsteht in Jinhae-gu, Changwon, in der Provinz Süd-Gyeongsang. Es soll strategisch wichtige Werkstoffe unter Bedingungen wie 1.000 bis 2.000 °C und kryogenen Temperaturen bis −250 °C prüfen und validieren. Der erste Spatenstich unter Federführung von MSIT und KIMS erfolgte am 11. Dezember 2026. Bis 2029 sollen sechs Gebäude mit 44 Gerätetypen und rund 180 bis 184 Geräten für Industrie und Wissenschaft bereitstehen.
 
-Das Forschungs- und Demonstrationszentrum für Werkstoffe unter Extrembedingungen (Extreme Materials Demonstration Research Facility) ist die erste öffentliche Prüfinfrastruktur Südkoreas, die Prüfungen bei extrem hohen Temperaturen, unter kryogenen Bedingungen, bei Temperaturschocks und bei Stößen mit hoher Geschwindigkeit an einem Standort bündelt. Der erste Spatenstich erfolgte am 11. Dezember 2026 im Stadtbezirk Jinhae-gu in Changwon unter Federführung des Ministeriums für Wissenschaft und…
+Das Forschungs- und Demonstrationszentrum für Werkstoffe unter Extrembedingungen ist Südkoreas erste konsolidierte öffentliche Prüfinfrastruktur für Werkstoffe, die ultrahoher Hitze, kryogenen Bedingungen, Thermoschocks und Hochgeschwindigkeitsaufprall ausgesetzt sind. Der erste Spatenstich erfolgte am 11. Dezember 2026 in Jinhae-gu, Changwon, unter der Leitung des Ministeriums für Wissenschaft und IKT (MSIT) sowie des Koreanischen Instituts für Materialwissenschaften (KIMS).
 
 **Auch bekannt als:** Prüfzentrum für Werkstoffe unter Extrembedingungen in Changwon
 
@@ -127,7 +127,7 @@ Die Fertigstellung der Anlage ist für 2029 vorgesehen. Sie soll als öffentlich
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Forschungs- und Demonstrationszentrum für Werkstoffe unter Extrembedingungen." Version 4cd08581, 2026-12-11. https://mimirwiki.com/de/wiki/extreme-materials-demonstration-research-facility
+Mimirwiki. "Forschungs- und Demonstrationszentrum für Werkstoffe unter Extrembedingungen." Version b1a8c731, 2026-12-11. https://mimirwiki.com/de/wiki/extreme-materials-demonstration-research-facility
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/extreme-materials-demonstration-research-facility](https://mimirwiki.com/de/wiki/extreme-materials-demonstration-research-facility)

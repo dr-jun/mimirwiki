@@ -4,7 +4,7 @@ subtitle: "Исследовательский бенчмарк для оценк
 canonical_url: https://mimirwiki.com/ru/wiki/mini-frontier-lab
 language: ru
 page_class: entity
-revision_sha256: 0094b47a43c0176bf0c5b88d92f83ea10ebe5c2ad3fd654abe79a852d9e2fdf6
+revision_sha256: fb32000d0c773e527df5657d9f8becf6c6aeb8968ab66ca1856523536275b409
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Mini-Frontier-Lab (MFL) позволяет оценивать ИИ-агентов на 29 исследовательских задачах по большим языковым моделям (LLM) с открытым решением на узле с восемью GPU, а также в цепочках задач, включая полный цикл из пяти этапов от случайных весов до диалоговой модели. Бенчмарк выпустили Meta и исследователи из университетов в декабре 2026 года. Среди восьми испытанных передовых моделей лучший показатель достижения экспертного порога Frontier с первой попытки (pass@1) составил 3,4%.
 
-Mini-Frontier-Lab (MFL)  -  исследовательский бенчмарк с открытым исходным кодом, выпущенный в декабре 2026 года исследователями из Meta FAIR, Meta TBD, Стэнфордского университета, Калифорнийского университета в Беркли, Принстонского университета и Вашингтонского университета. Он оценивает, могут ли ИИ-агенты автоматизировать исследования и обучение больших языковых моделей (LLM). Бенчмарк включает 29 длительных задач, выполняемых на одном узле с восемью графическими процессорами (GPU), и…
+Mini-Frontier-Lab (MFL) - это исследовательский бенчмарк с открытым исходным кодом, выпущенный в декабре 2026 года исследователями из Meta FAIR, Meta TBD, Стэнфорда, Калифорнийского университета в Беркли, Принстона и Вашингтонского университета для оценки того, могут ли ИИ-агенты автоматизировать исследование и обучение больших языковых моделей (LLM). Он включает 29 долгосрочных задач на узле с 8 GPU и связанные многозадачные оценки.
 
 **Также известно как:** MFL
 
@@ -119,7 +119,7 @@ Mini-Frontier-Lab (MFL) был представлен в техническом 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Mini-Frontier-Lab." Версия 0094b47a, 2026-12-07. https://mimirwiki.com/ru/wiki/mini-frontier-lab
+Mimirwiki. "Mini-Frontier-Lab." Версия fb32000d, 2026-12-07. https://mimirwiki.com/ru/wiki/mini-frontier-lab
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/mini-frontier-lab](https://mimirwiki.com/ru/wiki/mini-frontier-lab)

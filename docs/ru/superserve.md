@@ -4,7 +4,7 @@ subtitle: "Платформа изолированных сред (песочн�
 canonical_url: https://mimirwiki.com/ru/wiki/superserve
 language: ru
 page_class: entity
-revision_sha256: 13413b59b9db3f31a3726381f78b48c5efe30207ea04266f1308025bd310705f
+revision_sha256: e9fa0db8383b9e03e4ced11601836f3aff6c4a438b6985faf52d43209fa88c6b
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Согласно сайту и репозиторию GitHub проекта Superserve, платформа ориентирована на среды исполнения агентов, такие как Claude Code, Codex, Cursor, OpenCode, Hermes и OpenClaw, предоставляя изолированные виртуальные машины в рамках управляемого сервиса по цене от 20 долларов США в месяц (доступен ограниченный бесплатный пробный период). Репозиторий под лицензией Apache-2.0 содержит клиентские SDK, CLI, сервер MCP и код веб-консоли, но не включает серверную среду исполнения Firecracker. Показатели производительности и заявления о соответствии стандартам основаны на материалах проекта и в изученных источниках не проходили независимого аудита.
 
-Superserve - облачная платформа изолированных сред (песочниц) на базе микровиртуальных машин (microVM) Firecracker для долгоживущих агентов искусственного интеллекта (ИИ). Платформа предоставляет постоянные диски, приостановку и возобновление работы с сохранением состояния ВМ, ответвление снимков состояния (snapshot forking), правила исходящего трафика и брокер секретов с подменой учетных данных. Публичный репозиторий проекта на GitHub (superserve-ai/superserve) распространяется под лицензией…
+Superserve - это облачная платформа изолированных сред (песочниц) на базе микровиртуальных машин Firecracker для длительно работающих агентов искусственного интеллекта (ИИ), обеспечивающая постоянные диски, приостановку и возобновление работы с сохранением состояния виртуальной машины, ветвление снимков состояния, правила исходящего трафика и брокер секретов с подменой учетных данных. Ее открытый репозиторий на GitHub (superserve-ai/superserve) распространяется под лицензией Apache-2.0 и включает SDK для TypeScript и Python, интерфейс командной строки (CLI), сервер Model Context Protocol (MCP), веб-консоль и документацию.
 
 **Также известно как:** superserve-ai/superserve, @superserve/sdk, @superserve/cli, @superserve/mcp
 
@@ -129,7 +129,7 @@ Superserve - облачная платформа изолированных ср
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Superserve." Версия 13413b59, 2026-12-23. https://mimirwiki.com/ru/wiki/superserve
+Mimirwiki. "Superserve." Версия e9fa0db8, 2026-12-23. https://mimirwiki.com/ru/wiki/superserve
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/superserve](https://mimirwiki.com/ru/wiki/superserve)

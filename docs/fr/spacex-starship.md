@@ -4,7 +4,7 @@ subtitle: "Lanceur orbital super lourd à deux étages et vaisseau spatial enti�
 canonical_url: https://mimirwiki.com/fr/wiki/spacex-starship
 language: fr
 page_class: entity
-revision_sha256: ea461f7bea6fdd6707e8c0501566423d8e4b4cbd7e10b7bd22cbd52736115506
+revision_sha256: d05a83a0523425c1f12d24f5d83ab5b91b816ee37f0d7d79bdbd0aaf39c7612c
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > Les 21 et 22 décembre 2026, SpaceX a réalisé le vol 16 du Starship (Flight 16, son 16e vol d'essai et troisième vol orbital) depuis le pas de tir Pad 2 à Starbase, au Texas, réussissant la première récupération complète (« double capture » ou « double catch ») des deux étages d'une fusée orbitale. Le propulseur Super Heavy V3 est revenu vers la tour de lancement quelques minutes après le décollage, et le Ship 43 a déployé 24 satellites Starlink V3 avant de revenir après environ 22 heures en orbite pour une capture par la tour le 22 décembre.
 
-Le SpaceX Starship (officiellement le système de lancement Starship/Super Heavy) est un lanceur orbital super lourd à deux étages et un vaisseau spatial conçus et fabriqués par Space Exploration Technologies Corp. (SpaceX). Propulsé par des moteurs Raptor fonctionnant au méthane liquide et à l'oxygène liquide (méthalox) et construit en acier inoxydable, le véhicule se compose du propulseur de premier étage Super Heavy (33 moteurs Raptor) et du vaisseau spatial orbital de deuxième étage…
+SpaceX Starship (officiellement le système de lancement Starship/Super Heavy) est un lanceur super lourd à deux étages vers l'orbite et un vaisseau spatial conçus et fabriqués par Space Exploration Technologies Corp. (SpaceX). Propulsé par des moteurs Raptor au méthane liquide et à l'oxygène liquide (méthalox) et construit en acier inoxydable, le véhicule se compose du propulseur de premier étage Super Heavy (33 moteurs Raptor) et du vaisseau spatial orbital de deuxième étage Starship (également appelé 'Ship'), tous deux conçus pour une récupération rapide par les bras mécaniques de capture 'Mechazilla' de la tour de lancement.
 
 **Aussi connu sous le nom de:** Starship, Starship / Super Heavy, Starship V3, Starship HLS, IFT-15, Vol 16 (Flight 16), Ship 43, Double capture (Double Catch)
 
@@ -161,7 +161,7 @@ Selon le calendrier Artemis actualisé de la NASA après le survol lunaire d'Art
 
 ## Citer cette page
 
-Mimirwiki. "SpaceX Starship." Version ea461f7b, 2026-12-23. https://mimirwiki.com/fr/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Version d05a83a0, 2026-12-23. https://mimirwiki.com/fr/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/spacex-starship](https://mimirwiki.com/fr/wiki/spacex-starship)

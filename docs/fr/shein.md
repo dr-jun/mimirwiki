@@ -1,10 +1,10 @@
 ---
 title: "SHEIN"
-subtitle: "Plateforme de vente en ligne de mode éphémère (fast fashion) faisant l'objet d'une proposition de règlement de 100 millions de dollars américains, soumise en novembre 2026 par la Federal Trade Commission (FTC) au titre de la protection…"
+subtitle: "Plateforme de vente au détail en ligne de fast-fashion faisant l'objet d'une proposition de règlement de 100 millions de dollars de la Federal Trade Commission des États-Unis pour la protection des consommateurs en novembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/shein
 language: fr
 page_class: entity
-revision_sha256: bebe7f9d4e0e8b1441ea69e3e1c2e4d2308952fbae5f5d42114073a1c4e8277b
+revision_sha256: 6513d33d7d1e479b7801ce1bf933a322122f284358298fdd95ef86b7e8a79137
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -122,7 +122,7 @@ Non. Un porte-parole de SHEIN a déclaré que l'accord ne constitue pas une reco
 
 ## Citer cette page
 
-Mimirwiki. "SHEIN." Version bebe7f9d, 2026-11-26. https://mimirwiki.com/fr/wiki/shein
+Mimirwiki. "SHEIN." Version 6513d33d, 2026-11-26. https://mimirwiki.com/fr/wiki/shein
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/shein](https://mimirwiki.com/fr/wiki/shein)

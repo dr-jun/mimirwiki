@@ -4,7 +4,7 @@ subtitle: "Proposta di transazione da 1 miliardo di dollari con la FTC statunite
 canonical_url: https://mimirwiki.com/it/wiki/google-gemini-coppa-settlement
 language: it
 page_class: entity
-revision_sha256: b7d5250aa4fddf2cc81984438b90839a2cd215ffefbf394a73a85ddaad3a91c1
+revision_sha256: 1226ef95d2266721419ea11f2f2ea0783f42d2410dbd5c0a1c0929debab94262
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Nella denuncia depositata insieme alla proposta di provvedimento, la FTC ha sostenuto che Google ha abilitato le funzioni di intelligenza artificiale per impostazione predefinita per i minori di 13 anni senza la chiara informativa ai genitori o il consenso verificabile richiesti dal Children's Online Privacy Protection Act (COPPA, 15 U.S.C. Capitolo 91) e dalla norma COPPA (16 CFR Parte 312). Oltre alla sanzione civile di 1 miliardo di dollari, Google ha annunciato che entro pochi mesi gli amministratori scolastici K-12 di tutto il mondo potranno selezionare una versione di Google Ricerca priva di Panoramiche IA, Modalità IA o Google Lens, e i genitori riceveranno controlli simili tramite Family Link.
 
-Il patto di transazione COPPA per Google Gemini è una proposta di accordo da 1 miliardo di dollari presentata alla Corte Distrettuale degli Stati Uniti per il Distretto Settentrionale della California il 16 dicembre 2026, che risolve le accuse della Federal Trade Commission (FTC) secondo cui Google avrebbe applicato Gemini e le funzioni di ricerca basate sull'intelligenza artificiale agli account dei minori senza un'adeguata informativa e il consenso dei genitori, in violazione della legge…
+Il Patto di transazione COPPA per Google Gemini è una proposta di accordo transattivo da 1 miliardo di dollari presentata alla Corte distrettuale degli Stati Uniti per il Distretto settentrionale della California il 16 dicembre 2026, che risolve le accuse della Federal Trade Commission (FTC) secondo cui Google avrebbe applicato Gemini e funzionalità di ricerca basate sull'IA agli account di minori senza adeguato preavviso e consenso dei genitori ai sensi della legge statunitense sulla privacy dei minori.
 
 **Noto anche come:** Transazione FTC sulla privacy dei minori di Google Gemini, Transazione COPPA da 1 miliardo di dollari di Google
 
@@ -111,7 +111,7 @@ Google ha dichiarato che i controlli verranno distribuiti nei mesi successivi, m
 
 ## Cita questa pagina
 
-Mimirwiki. "Patto di transazione COPPA per Google Gemini." Versione b7d5250a, 2026-12-17. https://mimirwiki.com/it/wiki/google-gemini-coppa-settlement
+Mimirwiki. "Patto di transazione COPPA per Google Gemini." Versione 1226ef95, 2026-12-17. https://mimirwiki.com/it/wiki/google-gemini-coppa-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/google-gemini-coppa-settlement](https://mimirwiki.com/it/wiki/google-gemini-coppa-settlement)

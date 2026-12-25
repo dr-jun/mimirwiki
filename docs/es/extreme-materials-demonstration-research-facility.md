@@ -4,7 +4,7 @@ subtitle: "Infraestructura pública de investigación en construcción en Changw
 canonical_url: https://mimirwiki.com/es/wiki/extreme-materials-demonstration-research-facility
 language: es
 page_class: entity
-revision_sha256: 307eef42510862d5e66f846bf23cd953a4a8cbdfe8fdeb8b26e3cc6af30f7c43
+revision_sha256: 01c4a578f29a0d2590277991ac8d06ce600670614cb383b3a8b182e4675a7dab
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > El Centro de Investigación y Demostración de Materiales para Condiciones Extremas es un complejo público en construcción en Jinhae-gu, Changwon, en la provincia de Gyeongsang del Sur. Permitirá ensayar y validar materiales estratégicos a temperaturas de entre 1000 y 2000 °C y en condiciones criogénicas de hasta −250 °C. Las obras, dirigidas por el MSIT y el KIMS, se inauguraron el 11 de diciembre de 2026. Está previsto que el complejo se termine en 2029 y que sus seis edificios alberguen 44 tipos de equipos (entre 180 y 184 unidades, aproximadamente) accesibles a la industria y al ámbito académico.
 
-El Centro de Investigación y Demostración de Materiales para Condiciones Extremas es la primera infraestructura pública de Corea del Sur que reúne en un solo lugar los ensayos de materiales sometidos a temperaturas ultraaltas, condiciones criogénicas, choques térmicos e impactos a alta velocidad. Las obras se inauguraron el 11 de diciembre de 2026 en el distrito de Jinhae-gu, en Changwon, bajo la dirección del Ministerio de Ciencia y TIC (MSIT) y del Instituto Coreano de Ciencia de Materiales…
+El Centro de Investigación y Demostración de Materiales para Condiciones Extremas es la primera infraestructura pública consolidada de pruebas de Corea del Sur para materiales expuestos a calor ultraalto, condiciones criogénicas, choque térmico e impacto a alta velocidad. La colocación de la primera piedra tuvo lugar el 11 de diciembre de 2026 en Jinhae-gu, Changwon, encabezada por el Ministerio de Ciencia y TIC (MSIT) y el Instituto de Ciencia de Materiales de Corea (KIMS).
 
 **También conocido como:** Centro de Materiales para Condiciones Extremas de Changwon
 
@@ -127,7 +127,7 @@ Está previsto que las obras terminen en 2029 y que el centro funcione como una 
 
 ## Citar esta página
 
-Mimirwiki. "Centro de Investigación y Demostración de Materiales para Condiciones Extremas." Versión 307eef42, 2026-12-11. https://mimirwiki.com/es/wiki/extreme-materials-demonstration-research-facility
+Mimirwiki. "Centro de Investigación y Demostración de Materiales para Condiciones Extremas." Versión 01c4a578, 2026-12-11. https://mimirwiki.com/es/wiki/extreme-materials-demonstration-research-facility
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/extreme-materials-demonstration-research-facility](https://mimirwiki.com/es/wiki/extreme-materials-demonstration-research-facility)

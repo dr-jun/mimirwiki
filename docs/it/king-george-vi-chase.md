@@ -4,7 +4,7 @@ subtitle: "Corsa ippica annuale a ostacoli (steeplechase) di Grado 1 su tre migl
 canonical_url: https://mimirwiki.com/it/wiki/king-george-vi-chase
 language: it
 page_class: entity
-revision_sha256: 0f4225802589e3894dd5dfd161f13e2965e92fb61228ee64c275712493284d66
+revision_sha256: fddd04c90b7f24fa54832ae3eb04c9776aa3e00d4a5109fb17e010e062148adc
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Il King George VI Chase è uno steeplechase di Grado 1 su tre miglia disputato ogni Boxing Day (26 dicembre) all'ippodromo di Kempton Park dal 1946 (prima edizione nel 1937). Kauto Star detiene il record con cinque vittorie, Paul Nicholls ha allenato 13 vincitori e al 23 dicembre 2026 risultavano nove partenti dichiarati per la corsa del 26 dicembre 2026, non ancora disputata.
 
-Il King George VI Chase è una corsa annuale a ostacoli (steeplechase) di Grado 1 del circuito National Hunt, disputata sulla distanza di tre miglia presso l'ippodromo di Kempton Park (Kempton Park Racecourse) a Sunbury-on-Thames, in Inghilterra, nel giorno del Boxing Day (26 dicembre). Corsasi per la prima volta nel febbraio 1937 per celebrare l'ascesa al trono di re Giorgio VI, fu spostata al Boxing Day con la ripresa delle corse nel 1946 dopo la seconda guerra mondiale e costituisce la…
+Il King George VI Chase è una corsa annuale a ostacoli (steeplechase) National Hunt di Grado 1 disputata su tre miglia presso l'ippodromo Kempton Park Racecourse a Sunbury-on-Thames, in Inghilterra, nel giorno del Boxing Day (26 dicembre). Disputata per la prima volta nel febbraio 1937 per celebrare l'ascesa al trono di re Giorgio VI, è stata spostata al Boxing Day alla ripresa delle corse nel 1946 dopo la seconda guerra mondiale e funge da seconda tappa della The Jockey Club Chase Triple Crown. Kauto Star detiene il record equino con cinque vittorie (dal 2006 al 2009 e nel 2011), mentre Ruby Walsh detiene il record tra i fantini (cinque vittorie) e Paul Nicholls detiene il record tra gli allenatori (13 vittorie). Per la prossima edizione del 2026 in programma per il 26 dicembre 2026, nove cavalli risultavano dichiarati partenti alla data del 23 dicembre 2026.
 
 **Noto anche come:** Ladbrokes King George VI Chase, King George VI Steeple Chase, 킹 조지 6세 체이스
 
@@ -139,7 +139,7 @@ Il King George VI Chase 2025 è stato vinto da The Jukebox Man, montato da Ben J
 
 ## Cita questa pagina
 
-Mimirwiki. "King George VI Chase." Versione 0f422580, 2026-12-23. https://mimirwiki.com/it/wiki/king-george-vi-chase
+Mimirwiki. "King George VI Chase." Versione fddd04c9, 2026-12-23. https://mimirwiki.com/it/wiki/king-george-vi-chase
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/king-george-vi-chase](https://mimirwiki.com/it/wiki/king-george-vi-chase)

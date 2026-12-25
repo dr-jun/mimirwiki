@@ -4,7 +4,7 @@ subtitle: "Robot d’exploration du Web utilisé par OpenAI pour collecter des d
 canonical_url: https://mimirwiki.com/fr/wiki/gptbot
 language: fr
 page_class: entity
-revision_sha256: d4f8c98e5788b8ca22ee35b866b190dfdd41c39291cd1f7b58a7d1c1b01aca0c
+revision_sha256: 1cdc1e78093ba84d68f70c9e1a0ca4adb0cd32e5b9d4b0ceab4bed9c598d696c
 date_modified: 2026-11-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Fin 2026, GPTBot s’identifie par GPTBot/1.4 (+https://openai.com/gptbot) dans l’en-tête User-Agent. OpenAI publie ses plages IPv4 de sortie vérifiables à l’adresse openai.com/gptbot.json (18 blocs CIDR au 22 septembre 2026). Un site peut bloquer GPTBot dans son fichier robots.txt (RFC 9309) pour exclure la collecte à des fins d’entraînement tout en autorisant OAI-SearchBot (39 blocs IPv4) pour rester visible dans la recherche ChatGPT. L’IETF élabore également les spécifications AI Preferences (aipref) et Web Bot Auth, cette dernière portant sur les signatures cryptographiques.
 
-GPTBot est le principal robot d’exploration du Web exploité par OpenAI pour repérer et récupérer des contenus publics susceptibles de servir à l’entraînement de modèles de fondation d’intelligence artificielle générative. OpenAI utilise trois autres agents utilisateurs aux fonctions distinctes : OAI-SearchBot pour l’indexation dans la recherche ChatGPT, OAI-AdsBot pour la vérification des pages de destination publicitaires et ChatGPT-User pour la navigation en temps réel à la demande de…
+GPTBot est le robot d'indexation Web automatisé principal exploité par OpenAI pour découvrir et récupérer des contenus Web publics susceptibles d'être utilisés pour entraîner des modèles de fondation d'intelligence artificielle générative. Il fonctionne aux côtés de trois agents utilisateurs distincts d'OpenAI ayant des rôles fonctionnels séparés : OAI-SearchBot (pour l'indexation de recherche de ChatGPT), OAI-AdsBot (pour la vérification des pages de destination publicitaires) et ChatGPT-User (pour la navigation en temps réel initiée par l'utilisateur et les actions des GPT personnalisés).
 
 **Aussi connu sous le nom de:** GPTBot/1.4, OAI-SearchBot, OAI-AdsBot, ChatGPT-User
 
@@ -143,7 +143,7 @@ La RFC 9309 de l’IETF, qui définit le protocole d’exclusion des robots, ré
 
 ## Citer cette page
 
-Mimirwiki. "GPTBot." Version d4f8c98e, 2026-11-24. https://mimirwiki.com/fr/wiki/gptbot
+Mimirwiki. "GPTBot." Version 1cdc1e78, 2026-11-24. https://mimirwiki.com/fr/wiki/gptbot
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/gptbot](https://mimirwiki.com/fr/wiki/gptbot)

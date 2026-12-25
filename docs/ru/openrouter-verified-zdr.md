@@ -4,7 +4,7 @@ subtitle: "Повышенный уровень гарантий для нуле�
 canonical_url: https://mimirwiki.com/ru/wiki/openrouter-verified-zdr
 language: ru
 page_class: entity
-revision_sha256: 6351c9eaf7ed2fa58eee6cf8718214999292dbeeabf75f87595d6693d687d458
+revision_sha256: 635eeba67596cfe8b3553e9ec5786e6c9bde75961828dcc929f2b54faba45c1c
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > После инцидентов с обработкой данных у сторонних провайдеров в ноябре 2026 года OpenRouter ввёл четырёхуровневую модель политики обработки данных провайдеров (согласно сообщениям компании, вступает в силу 24 декабря 2026 года), в первый же день запустил Verified ZDR для 127 моделей (бесплатно на всех тарифах, по выбору пользователя), включил канареечные пробы для 1 436 эндпоинтов, опубликовал метаданные о безопасности провайдеров и выпустил эндпоинты :tee с шифрованием в анклавах для 16 моделей. Все стандарты проверки и количественные показатели приведены самим OpenRouter.
 
-OpenRouter Verified ZDR  -  это добровольный уровень маршрутизации, объявленный 21 декабря 2026 года маршрутизатором моделей ИИ OpenRouter. Он ограничивает API-запросы провайдерами вывода с нулевым хранением данных (zero data retention, ZDR), которые соответствуют требованиям, выходящим за рамки одних лишь договорных обязательств: либо проходят ежеквартальный независимый аудит на соответствие определению ZDR от OpenRouter, либо оценку безопасности поставщика от Stripe (vendor security…
+OpenRouter Verified ZDR - это подключаемый по выбору (opt-in) уровень маршрутизации, анонсированный маршрутизатором ИИ-моделей OpenRouter 21 декабря 2026 года, который ограничивает API-запросы провайдерами инференса с нулевым хранением данных (ZDR), отвечающими требованиям, выходящим за рамки одних лишь договорных обязательств: прохождением либо ежеквартального независимого аудита на соответствие определению ZDR от OpenRouter, либо оценки безопасности поставщиков от Stripe в сочетании с автоматизированными канареечными проверками и снятием цифровых отпечатков.
 
 **Также известно как:** Verified ZDR, OpenRouter ZDR, OpenRouter :tee
 
@@ -144,7 +144,7 @@ OpenRouter заявляет, что Verified ZDR бесплатен на все�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "OpenRouter Verified ZDR." Версия 6351c9ea, 2026-12-23. https://mimirwiki.com/ru/wiki/openrouter-verified-zdr
+Mimirwiki. "OpenRouter Verified ZDR." Версия 635eeba6, 2026-12-23. https://mimirwiki.com/ru/wiki/openrouter-verified-zdr
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/openrouter-verified-zdr](https://mimirwiki.com/ru/wiki/openrouter-verified-zdr)

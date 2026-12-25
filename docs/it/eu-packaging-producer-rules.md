@@ -4,7 +4,7 @@ subtitle: "Obblighi UE di responsabilità estesa del produttore (EPR) per gli im
 canonical_url: https://mimirwiki.com/it/wiki/eu-packaging-producer-rules
 language: it
 page_class: concept
-revision_sha256: 89c37f1750fdad4ce958bfd26c1b3046798c5689a10ca3c71fb8ed6241ac6832
+revision_sha256: 532bc0fe1e2298af4be4a95e4aa62b49c6faf990fc41eec110d54d6eeee6416e
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Il 17 dicembre 2026, dopo l'approvazione del Parlamento europeo del 15 dicembre (PE-CONS 74/26) nell'ambito del pacchetto di semplificazione Omnibus VIII, il Consiglio dell'Unione europea ha adottato formalmente un regolamento che sospende l'articolo 45, paragrafo 3, del Regolamento (UE) 2025/40 fino al 1° gennaio 2032 per i produttori stabiliti nell'UE che forniscono meno di una tonnellata di imballaggi per anno civile a un altro Stato membro. Gli Stati membri possono inoltre esentare le microimprese che superano tale soglia, mentre restano in vigore la registrazione EPR di base, gli obblighi di rendicontazione e i contributi per la gestione dei rifiuti. La data di pubblicazione nella Gazzetta ufficiale dell'Unione europea e le procedure di attuazione nazionali non sono ancora confermate.
 
-Le norme UE sulla responsabilità estesa del produttore (Extended Producer Responsibility, EPR) per gli imballaggi, previste dal Regolamento sugli imballaggi e sui rifiuti di imballaggio (Packaging and Packaging Waste Regulation, PPWR, Regolamento (UE) 2025/40), impongono alle imprese che immettono imballaggi sui mercati dell'UE di finanziare e gestire la conformità per la gestione dei rifiuti a fine vita, incluse le norme sul rappresentante autorizzato transfrontaliero parzialmente sospese dal…
+Le regole sulla responsabilità estesa del produttore (EPR) per gli imballaggi nell'UE ai sensi del regolamento sugli imballaggi e i rifiuti di imballaggio (PPWR, regolamento (UE) 2025/40) impongono alle imprese che immettono imballaggi sui mercati dell'UE di finanziare e gestire la conformità relativa ai rifiuti a fine vita, comprese le norme sui rappresentanti transfrontalieri parzialmente sospese dal Consiglio dell'UE il 17 dicembre 2026.
 
 **Noto anche come:** EPR imballaggi UE, Sospensione del rappresentante autorizzato PPWR, Sistema UE di responsabilità estesa del produttore per gli imballaggi (EU 포장 생산자책임 제도)
 
@@ -114,7 +114,7 @@ Ai sensi dell'articolo 2 del PE-CONS 74/26, il regolamento entra in vigore il te
 
 ## Cita questa pagina
 
-Mimirwiki. "Regole sulla responsabilità estesa del produttore per gli imballaggi nell'UE." Versione 89c37f17, 2026-12-18. https://mimirwiki.com/it/wiki/eu-packaging-producer-rules
+Mimirwiki. "Regole sulla responsabilità estesa del produttore per gli imballaggi nell'UE." Versione 532bc0fe, 2026-12-18. https://mimirwiki.com/it/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/eu-packaging-producer-rules](https://mimirwiki.com/it/wiki/eu-packaging-producer-rules)

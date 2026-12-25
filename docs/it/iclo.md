@@ -4,7 +4,7 @@ subtitle: "Azienda sudcoreana di intelligenza artificiale per l'odontoiatria che
 canonical_url: https://mimirwiki.com/it/wiki/iclo
 language: it
 page_class: entity
-revision_sha256: b6500305d35151c352101f3dd8fadbea28a6e8a05c5d40e98f3555b2a57e1e66
+revision_sha256: b2d12f61a2a15dbed6d0e55c166cfcc1a8ed478c283ff00bcf87e686261b5aa1
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > ICLO è un'azienda sudcoreana di IA odontoiatrica fondata nel 2020 che sviluppa HomeDen, un'app per la cura orale destinata ai consumatori, e HomeDen Connect, una piattaforma SaaS in abbonamento per studi dentistici. La sua analisi tramite IA delle immagini orali funge da supporto di screening preliminare e non da diagnosi medica; nel dicembre 2026 la società ha raccolto un investimento successivo di importo non divulgato da Friend Investment Partners.
 
-ICLO (ICLO Inc.) è un'azienda sudcoreana di intelligenza artificiale per il settore odontoiatrico fondata nel 2020, con sede principale a Jeju e un laboratorio di ricerca aziendale a Seul. Gestisce l'applicazione per l'igiene orale destinata ai consumatori HomeDen e la piattaforma software-as-a-service (SaaS) per studi dentistici HomeDen Connect, che combinano lo screening preliminare tramite IA delle immagini del cavo orale, la gestione delle cartelle cliniche dei pazienti e strumenti per i…
+ICLO (ICLO Inc.) è un'azienda sudcoreana di intelligenza artificiale odontoiatrica fondata nel 2020, con sede centrale nella città di Jeju e un laboratorio di ricerca aziendale a Seul. Gestisce l'applicazione per l'igiene orale destinata ai consumatori HomeDen e la piattaforma software-as-a-service (SaaS) rivolta alle cliniche HomeDen Connect, che combinano lo screening preliminare tramite intelligenza artificiale delle immagini del cavo orale, la gestione delle cartelle dei pazienti e strumenti per i flussi di lavoro amministrativi. La valutazione clinica finale e la diagnosi rimangono sotto la responsabilità di dentisti abilitati e nelle fonti pubbliche esaminate non è stata confermata alcuna approvazione ufficiale come dispositivo medico da parte del Ministero della sicurezza alimentare e farmaceutica (MFDS). Nel dicembre 2026, ICLO ha reso noto un investimento di importo non divulgato da parte di Friend Investment Partners per espandere HomeDen Connect e prepararsi al quadro normativo legalizzato della telemedicina in Corea del Sud.
 
 **Noto anche come:** ICLO, ICLO Inc., HomeDen, HomeDen Connect, 아이클로, 홈덴, 홈덴 커넥트
 
@@ -134,7 +134,7 @@ Secondo quanto riportato da The Medical nel marzo 2025, il MOHW ha risposto che 
 
 ## Cita questa pagina
 
-Mimirwiki. "ICLO (HomeDen Connect)." Versione b6500305, 2026-12-23. https://mimirwiki.com/it/wiki/iclo
+Mimirwiki. "ICLO (HomeDen Connect)." Versione b2d12f61, 2026-12-23. https://mimirwiki.com/it/wiki/iclo
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/iclo](https://mimirwiki.com/it/wiki/iclo)

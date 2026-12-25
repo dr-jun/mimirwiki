@@ -4,7 +4,7 @@ subtitle: "Zahnarztpraxis für Familien-, ästhetische, Implantat- und Notfallza
 canonical_url: https://mimirwiki.com/de/wiki/coron-dental
 language: de
 page_class: entity
-revision_sha256: 1dd62e6aba4b4ae4ac6e7484f4393e8d3f118e75f082b31da538f67368e2768d
+revision_sha256: 1af7ebd18b45f7184edfae21e6ceb4905868506c48f0069557da6369a0518237
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > Unter der Leitung der Gründungszahnärzte Dr. Hyung Kim, DDS (NPI 1649654286) und Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239) bietet Coron Dental allgemeine und ästhetische Zahnheilkunde, Invisalign, Implantate, CEREC-Kronen am selben Tag sowie zahnärztliche Notfallversorgung in Brookline, Massachusetts an. Stand 23.12.2026 führt die Website 13 akzeptierte Versicherungsanbieter auf, gibt die Teilnahme an den meisten PPO-Netzwerken an und veröffentlicht vier Sonderangebote, davon drei für Neupatienten.
 
-Coron Dental ist eine Zahnarztpraxis für Familien-, ästhetische, restaurative, Implantat- und Notfallzahnmedizin in der 1626 Beacon Street in Brookline, Massachusetts (Großraum Boston). Im NPPES-NPI-Register der US-amerikanischen Centers for Medicare & Medicaid Services (CMS) ist sie als Geschäftsname (Doing Business As, DBA) von Crown Centers LLC (NPI 1457868044) eingetragen. Coron Dental ist werktags mit einer täglichen Mittagspause von 13:00 bis 14:00 Uhr geöffnet und samstags sowie…
+Coron Dental ist eine Zahnarztpraxis für Familienzahnheilkunde, kosmetische und restaurative Zahnmedizin, Implantologie sowie zahnärztliche Notfälle mit Sitz in der 1626 Beacon Street in Brookline, Massachusetts (Großraum Boston), die im US-amerikanischen CMS NPPES NPI Registry als Geschäftsname (Doing-Business-As, DBA) von Crown Centers LLC (NPI 1457868044) registriert ist. Coron Dental ist an Werktagen geöffnet, hat täglich eine Mittagspause von 13:00 bis 14:00 Uhr und ist am Samstag und Sonntag geschlossen.
 
 **Auch bekannt als:** Crown Centers LLC, Coron Dental Brookline, 코론 덴탈
 
@@ -150,7 +150,7 @@ Im CMS-NPPES-NPI-Register ist Coron Dental als Geschäftsname (Doing Business As
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Coron Dental." Version 1dd62e6a, 2026-12-23. https://mimirwiki.com/de/wiki/coron-dental
+Mimirwiki. "Coron Dental." Version 1af7ebd1, 2026-12-23. https://mimirwiki.com/de/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/coron-dental](https://mimirwiki.com/de/wiki/coron-dental)

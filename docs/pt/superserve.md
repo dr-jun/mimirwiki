@@ -4,7 +4,7 @@ subtitle: "Plataforma de sandbox em microVMs Firecracker com SDKs, CLI e servido
 canonical_url: https://mimirwiki.com/pt/wiki/superserve
 language: pt
 page_class: entity
-revision_sha256: 3c9f834eacd5941ca37b50a5dff97ad0751fc6cafd2bf88810f849db2c1282b0
+revision_sha256: b6e3bfb968e6fb6f3ca3e323f47afe12168b53a2d3d89707fbb836aea3211704
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > De acordo com o site e o repositório no GitHub da Superserve, a plataforma é voltada a ambientes de execução de agentes como Claude Code, Codex, Cursor, OpenCode, Hermes e OpenClaw, utilizando máquinas virtuais isoladas faturadas em um serviço gerenciado a partir de US$ 20/mês (além de um período de avaliação gratuita limitado). O repositório sob licença Apache-2.0 abrange os SDKs clientes, a CLI, o servidor MCP e o código do console, mas não o ambiente de execução (runtime) hospedado do servidor Firecracker. As métricas de desempenho e as declarações de conformidade provêm de materiais do próprio projeto e não passaram por auditoria independente nas fontes analisadas.
 
-Superserve é uma plataforma de sandbox na nuvem construída sobre microVMs Firecracker para agentes de inteligência artificial (IA) de longa execução, oferecendo discos persistentes, pausa e retomada com estado de VM preservado, bifurcação de instantâneos (snapshot forking), regras de tráfego de saída (egress) e um intermediário de segredos com substituição de credenciais. Seu repositório público no GitHub (superserve-ai/superserve) é licenciado sob a Apache-2.0 e distribui os SDKs em…
+Superserve é uma plataforma de sandbox na nuvem construída sobre microVMs Firecracker para agentes de inteligência artificial (IA) de longa execução, fornecendo discos persistentes, pausa e retomada com estado da VM preservado, bifurcação de instantâneos, regras de saída e um intermediário de segredos com troca de credenciais. Seu repositório público no GitHub (superserve-ai/superserve) é licenciado sob a Apache-2.0 e distribui os SDKs de TypeScript e Python, a interface de linha de comando (CLI), o servidor do Model Context Protocol (MCP), o console web e a documentação.
 
 **Também conhecido como:** superserve-ai/superserve, @superserve/sdk, @superserve/cli, @superserve/mcp
 
@@ -129,7 +129,7 @@ Seu site informa uma avaliação gratuita limitada sem necessidade de cartão e 
 
 ## Citar esta página
 
-Mimirwiki. "Superserve." Versão 3c9f834e, 2026-12-23. https://mimirwiki.com/pt/wiki/superserve
+Mimirwiki. "Superserve." Versão b6e3bfb9, 2026-12-23. https://mimirwiki.com/pt/wiki/superserve
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/superserve](https://mimirwiki.com/pt/wiki/superserve)

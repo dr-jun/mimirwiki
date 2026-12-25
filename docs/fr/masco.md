@@ -4,7 +4,7 @@ subtitle: "Fabricant américain de produits de rénovation résidentielle et de 
 canonical_url: https://mimirwiki.com/fr/wiki/masco
 language: fr
 page_class: entity
-revision_sha256: fa62568599939494fab816aea824ab1254fefb6186a38476607e08bf904fde56
+revision_sha256: 580336d4f214998a4f5dbc2a0ad68e808deea163abd0436ddaa7ed179d6d21b7
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Pour l'ensemble de l'exercice 2025, Masco a enregistré un chiffre d'affaires net de 7 562 millions de dollars (-3 % en données publiées sur un an) et un bénéfice d'exploitation de 1 248 millions de dollars (marge de 16,5 %). Le 22 décembre 2026, Masco a annoncé avoir finalisé l'acquisition des marques Liquid Nails, Homax et Mulco auprès de The Pittsburgh Paints Co. pour environ 725 millions de dollars (intégrées à Behr Paint Company) et avoir cédé BrassCraft Manufacturing Company à Oatey (conditions financières non divulguées ; Oatey a annoncé la clôture de l'opération le 18 décembre 2026).
 
-Masco Corporation (NYSE : MAS) est un fabricant et distributeur américain de produits de marque pour l'amélioration de l'habitat et la construction, dont le siège social est situé à Livonia, dans le Michigan. Fondée en 1929, l'entreprise exerce ses activités dans deux secteurs, les produits de plomberie (Plumbing Products) et les produits architecturaux décoratifs (Decorative Architectural Products), avec des marques phares telles que Delta, hansgrohe, Behr, KILZ, HotSpring, Caldera, Tylo et…
+Masco Corporation (NYSE : MAS) est un fabricant et distributeur américain de produits de marque pour l'amélioration de l'habitat et la construction, dont le siège social est situé à Livonia, dans le Michigan. Fondée en 1929, l'entreprise exerce ses activités dans les segments des produits de plomberie et des produits architecturaux décoratifs, avec des marques phares telles que Delta, hansgrohe, Behr, KILZ, HotSpring, Caldera, Tylo et Helo.
 
 **Aussi connu sous le nom de:** Masco, NYSE : MAS, Behr Paint Company, Delta Faucet
 
@@ -133,7 +133,7 @@ Masco a déclaré qu'elle présenterait l'impact des deux transactions lors de l
 
 ## Citer cette page
 
-Mimirwiki. "Masco Corporation." Version fa625685, 2026-12-23. https://mimirwiki.com/fr/wiki/masco
+Mimirwiki. "Masco Corporation." Version 580336d4, 2026-12-23. https://mimirwiki.com/fr/wiki/masco
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/masco](https://mimirwiki.com/fr/wiki/masco)

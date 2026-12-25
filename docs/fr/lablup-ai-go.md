@@ -1,10 +1,10 @@
 ---
 title: "Lablup AI:GO"
-subtitle: "Application de bureau locale développée par Lablup, qui exécute directement sur les ordinateurs personnels des modèles à poids ouverts (open-weight) et des agents de fichiers Cowork en environnement isolé (bac à sable), mise à jour en…"
+subtitle: "Application d'IA locale pour ordinateur de Lablup exécutant des modèles à poids ouverts et des agents de fichiers Cowork isolés directement sur PC personnels, passée en version 2.0 le 27 novembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/lablup-ai-go
 language: fr
 page_class: entity
-revision_sha256: dac9a06002e192fe7a271b1331fbce986f0a8cfc7017412b3b0d4b1b8bfc265c
+revision_sha256: f3dc3bda5506c30ae2d7f0e5a0c74f5c1d29e8d3d276fa8f54b35512416e0a84
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ AI:GO 2.0 (publié le 27 novembre 2026) est le successeur officiel de Backend.AI
 
 ## Citer cette page
 
-Mimirwiki. "Lablup AI:GO." Version dac9a060, 2026-11-28. https://mimirwiki.com/fr/wiki/lablup-ai-go
+Mimirwiki. "Lablup AI:GO." Version f3dc3bda, 2026-11-28. https://mimirwiki.com/fr/wiki/lablup-ai-go
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/lablup-ai-go](https://mimirwiki.com/fr/wiki/lablup-ai-go)

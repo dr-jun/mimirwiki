@@ -4,7 +4,7 @@ subtitle: "Urin-Screeningtests für die Anwendung am Menschen, die im Dezember 2
 canonical_url: https://mimirwiki.com/de/wiki/xylazine-detection-test
 language: de
 page_class: entity
-revision_sha256: 8d92e206f3c6254695e712f001c6d20ea795adaf10b6e32bac8a1d880d9435eb
+revision_sha256: 623c02cca8f94f7df5f891096858c1f8ced1ad26db2e8208d1b656f3be8d3faa
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > Die FDA erteilte De-Novo-Marktzulassungen (keine 510(k)-Freigaben) für zwei Urin-Screeningtests für den Menschen: den laborbasierten ARK Xylazine Assay (DEN250036, Produktcode SKU) sowie den als Point-of-Care-Test und rezeptfrei erhältlichen Instanosis Xylazine Rapid Test (Urine) (DEN260008, Produktcode SKV). Beide testen ab einem Cut-off-Wert von 10 ng/mL und liefern ausschließlich vorläufige Ergebnisse; jedes positive Ergebnis erfordert eine bestätigende chemische Analyse wie LC-MS/MS. Diese Zulassungen schaffen zudem eine neue Klassifizierungsvorschrift, die es künftigen vergleichbaren Tests ermöglicht, das 510(k)-Verfahren zu nutzen.
 
-Ein Xylazin-Nachweistest ist ein in-vitro-diagnostischer Urin-Screeningtest zum vorläufigen Nachweis von Xylazin, einem nicht-opioiden Veterinärsedativum (oft als „Tranq“ bezeichnet), das nicht für die Anwendung am Menschen zugelassen ist und häufig illegalem Fentanyl oder Heroin beigemischt wird. Am 18. Dezember 2026 erteilte die US-amerikanische Lebensmittel- und Arzneimittelbehörde (U.S. Food and Drug Administration, FDA) über das De-Novo-Verfahren die ersten Marktzulassungen für…
+Ein Xylazin-Nachweistest ist ein In-vitro-Diagnostik-Urin-Screening-Test zum vorläufigen Nachweis von Xylazin, einem nicht-opioiden Veterinärsedativum (oft "tranq" genannt), das nicht für die Anwendung beim Menschen zugelassen ist und häufig illegalem Fentanyl oder Heroin beigemischt wird. Am 18. Dezember 2026 erteilte die US-amerikanische Lebensmittel- und Arzneimittelbehörde (U.S. Food and Drug Administration, FDA) über das De-Novo-Verfahren die ersten Marktzulassungen für Xylazin-Nachweistests zur Anwendung beim Menschen.
 
 **Auch bekannt als:** ARK Xylazine Assay, Instanosis Xylazine Rapid Test (Urine), DEN250036, DEN260008
 
@@ -138,7 +138,7 @@ Nein. Die Marktzulassungen der FDA gelten für das Urin-Screening beim Menschen 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Xylazin-Nachweistest." Version 8d92e206, 2026-12-23. https://mimirwiki.com/de/wiki/xylazine-detection-test
+Mimirwiki. "Xylazin-Nachweistest." Version 623c02cc, 2026-12-23. https://mimirwiki.com/de/wiki/xylazine-detection-test
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/xylazine-detection-test](https://mimirwiki.com/de/wiki/xylazine-detection-test)

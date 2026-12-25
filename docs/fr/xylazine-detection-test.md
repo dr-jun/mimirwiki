@@ -4,7 +4,7 @@ subtitle: "Tests de dépistage urinaire à usage humain ayant reçu les premièr
 canonical_url: https://mimirwiki.com/fr/wiki/xylazine-detection-test
 language: fr
 page_class: entity
-revision_sha256: 67239163d5e012d918368e9a8df5913e5aa904e670f4a2c4610b75fad900986e
+revision_sha256: c35ba62682166b3091a3e7a28a4dd8b577af03d900c16ea6d1e64fa3ce47871d
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > La FDA a accordé des autorisations de mise sur le marché De Novo (et non des homologations 510(k)) à deux tests de dépistage urinaire humain : le test en laboratoire ARK Xylazine Assay (DEN250036, code produit SKU) et le test sur le lieu de soins et en vente libre Instanosis Xylazine Rapid Test (Urine) (DEN260008, code produit SKV). Tous deux dépistent à un seuil de 10 ng/mL et ne fournissent que des résultats préliminaires ; tout résultat positif nécessite un test chimique de confirmation tel que la LC-MS/MS. Ces autorisations établissent également une nouvelle réglementation de classification permettant à de futurs tests similaires d'emprunter la voie 510(k).
 
-Un test de détection de la xylazine est un test de dépistage urinaire de diagnostic in vitro destiné à la détection préliminaire de la xylazine, un sédatif vétérinaire non opioïde (souvent appelé « tranq ») non approuvé pour un usage humain et fréquemment mélangé à du fentanyl ou de l'héroïne illicites. Le 18 décembre 2026, la Food and Drug Administration (FDA) des États-Unis a accordé les premières autorisations de mise sur le marché pour des tests de détection de la xylazine à usage humain…
+Un test de détection de la xylazine est un test diagnostique in vitro de dépistage urinaire destiné à la détection préliminaire de la xylazine, un sédatif vétérinaire non opioïde (souvent appelé "tranq") non approuvé pour un usage humain et fréquemment mélangé à du fentanyl ou de l'héroïne illicites. Le 18 décembre 2026, la Food and Drug Administration (FDA) des États-Unis a accordé les premières autorisations de mise sur le marché pour des tests de détection de la xylazine à usage humain par la voie De Novo.
 
 **Aussi connu sous le nom de:** ARK Xylazine Assay, Instanosis Xylazine Rapid Test (Urine), DEN250036, DEN260008
 
@@ -138,7 +138,7 @@ Non. Les autorisations de mise sur le marché de la FDA couvrent le dépistage d
 
 ## Citer cette page
 
-Mimirwiki. "Test de détection de la xylazine." Version 67239163, 2026-12-23. https://mimirwiki.com/fr/wiki/xylazine-detection-test
+Mimirwiki. "Test de détection de la xylazine." Version c35ba626, 2026-12-23. https://mimirwiki.com/fr/wiki/xylazine-detection-test
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/xylazine-detection-test](https://mimirwiki.com/fr/wiki/xylazine-detection-test)

@@ -4,7 +4,7 @@ subtitle: "Koreanisches Barbecue-Restaurant mit Grillservice am Tisch in Allston
 canonical_url: https://mimirwiki.com/de/wiki/jinjee
 language: de
 page_class: entity
-revision_sha256: 4d29288e9a78b0c8ef1cc0411543b29a417d205f48d8e62fcb5131101509602c
+revision_sha256: bfc0079c64451229c6dc416b03b2eddcb35c34d98e883bd04cbda933f824ee96
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 12
@@ -33,7 +33,7 @@ translations:
 
 > Jinjee ist ein koreanisches Barbecue-Restaurant mit Tischgrill-Service durch das Personal an der 161 Brighton Avenue in Allston, Boston, mit je nach Drittanbieter abweichenden Öffnungszeiten von 11:30 bis 21:30 Uhr (Secret Boston) bzw. 11:30 bis 23:00 Uhr (Restaurantji, geprüft am 2026-12-23) und Menüpreisen von 30 bis 70 USD mittags sowie 45 bis 90 USD abends (BostonKorea, 2026-05-14). Das Servicepersonal grillt Wagyu und Heritage-Schweinefleisch direkt am Tisch.
 
-Jinjee (koreanisch: 진지, ein honoratives Wort für eine Mahlzeit) ist ein koreanisches Barbecue-Restaurant mit Grillservice durch das Personal an der 161 Brighton Avenue in Allston, Boston, wobei Drittanbieter-Verzeichnisse widersprüchliche tägliche Öffnungszeiten angeben (11:30 bis 21:30 Uhr bei Secret Boston gegenüber 11:30 bis 23:00 Uhr bei Restaurantji, geprüft am 2026-12-23) und die Menüpreise mittags bei 30 bis 70 USD sowie abends bei 45 bis 90 USD liegen (BostonKorea, 2026-05-14…
+Jinjee (Koreanisch: 진지, ein ehrendes Wort für eine Mahlzeit) ist ein koreanisches Barbecue-Restaurant mit Grillservice durch das Personal in der 161 Brighton Avenue in Allston, Boston, bei dem Drittanbieter-Verzeichnisse widersprüchliche Angaben zu den täglichen Öffnungszeiten machen (11:30 Uhr bis 21:30 Uhr auf Secret Boston gegenüber 11:30 Uhr bis 23:00 Uhr auf Restaurantji, geprüft am 2026-12-23) und das Menüpreise von 30 $ bis 70 $ zum Mittagessen und 45 $ bis 90 $ zum Abendessen anbietet (BostonKorea, 2026-05-14; Abendessen-Preisspanne von Boston.com, 2026-08-06). Nach einem Soft-Opening Ende April 2026 im ehemaligen Gebäude von Tavern in the Square teilt sich Jinjee das Gebäude und das Betriebsteam mit dem Schwesterrestaurant Sanbada und dem geplanten Spätabendkonzept Bombbada. Die Kellner des Restaurants grillen sämtliches Fleisch am Tisch, anstatt dass die Gäste selbst grillen oder All-you-can-eat bestellen.
 
 **Auch bekannt als:** JINJEE, 진지, Jinji, Jinjee Allston
 
@@ -171,7 +171,7 @@ Nein. Mit Stand vom 2026-12-23 besitzt jinjeeboston.com keinen DNS-Eintrag und l
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Jinjee." Version 4d29288e, 2026-12-23. https://mimirwiki.com/de/wiki/jinjee
+Mimirwiki. "Jinjee." Version bfc0079c, 2026-12-23. https://mimirwiki.com/de/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/jinjee](https://mimirwiki.com/de/wiki/jinjee)

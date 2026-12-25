@@ -4,7 +4,7 @@ subtitle: "Café servant brunch, boissons au café et desserts au 120 Harvard Av
 canonical_url: https://mimirwiki.com/fr/wiki/cafe-weekend
 language: fr
 page_class: entity
-revision_sha256: 8a92e3cf8cb0504a2fc05b10431eb3bfb543130eb704bf5fe38b856eebe4d9be
+revision_sha256: a5f25feb59d54d33d3fff84f2ed15a1dcb6325ccd3cf128620135f8d57220187
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -33,7 +33,7 @@ translations:
 
 > Cafe Weekend est un café de brunch, boissons au café et desserts situé au 120 Harvard Avenue à Allston, Boston, ouvert sept jours sur sept (BU Today, 2025-11-19), affichant dans les annuaires tiers des horaires du lundi au jeudi de 7 h 30 à 21 h 00 et du vendredi au dimanche de 7 h 30 à 22 h 30 (joe coffee, vérifié le 2026-12-23) ainsi que des tarifs modérés ($$, prix détaillés non confirmés au 2026-12-23). Ses propriétaires exploitent également Sanbada et Jinjee.
 
-Cafe Weekend (en coréen : 카페 위캔드 ou 카페 위켄드) est un café indépendant servant brunch, boissons au café et desserts au 120 Harvard Avenue à Allston, Boston, ouvert sept jours sur sept (BU Today, 2025-11-19) avec des horaires contradictoires selon les annuaires tiers (joe coffee indique du lundi au jeudi de 7 h 30 à 21 h 00 et du vendredi au dimanche de 7 h 30 à 22 h 30 au 2026-12-23) et une gamme de prix modérée ($$ sur joe coffee au 2026-12-23 ; prix détaillés de la carte non confirmés sur un…
+Cafe Weekend (coréen : 카페 위캔드 ou 카페 위켄드) est un café indépendant proposant brunchs, cafés et desserts, situé au 120 Harvard Avenue à Allston, Boston, ouvert sept jours sur sept (BU Today, 2025-11-19), avec des horaires contradictoires selon des sources tierces (joe coffee indique lun.-jeu. de 7 h 30 à 21 h 00 et ven.-dim. de 7 h 30 à 22 h 30 au 2026-12-23) et une gamme de prix modérée ($$ sur joe coffee au 2026-12-23 ; prix détaillés du menu non confirmés sur un site officiel actif). Ouvert en mars 2022 dans l'ancien espace de Steve's Kitchen, il dispose de 37 places assises et partage ses propriétaires avec les restaurants coréens voisins Sanbada et Jinjee. Son menu propose des croffles, de la shakshuka, des paninis, du gâteau au fromage basque et des boissons au café d'inspiration coréenne.
 
 **Aussi connu sous le nom de:** Café Weekend, 카페 위캔드, 카페 위켄드, 위캔드, 위켄드, Beetle's Lunch, Inc.
 
@@ -160,7 +160,7 @@ Non. Au 2026-12-23, l'adresse Wix précédemment répertoriée (cafeweekend120.w
 
 ## Citer cette page
 
-Mimirwiki. "Cafe Weekend." Version 8a92e3cf, 2026-12-23. https://mimirwiki.com/fr/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Version a5f25feb, 2026-12-23. https://mimirwiki.com/fr/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/cafe-weekend](https://mimirwiki.com/fr/wiki/cafe-weekend)

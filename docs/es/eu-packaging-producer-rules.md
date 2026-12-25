@@ -4,7 +4,7 @@ subtitle: "Obligaciones de responsabilidad ampliada del productor (EPR) para env
 canonical_url: https://mimirwiki.com/es/wiki/eu-packaging-producer-rules
 language: es
 page_class: concept
-revision_sha256: 8cfce215fd451b8f19e19710622ee15af772640a0e8d478fd3760c8021ee5984
+revision_sha256: 19fcc4ad14d82c17210c2056ad09ec74b2ce3c8023730516af98ae21a648a0be
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > El 17 de diciembre de 2026, tras la aprobación del Parlamento Europeo el 15 de diciembre (PE-CONS 74/26) en el marco del paquete de simplificación Omnibus VIII, el Consejo de la Unión Europea adoptó formalmente un reglamento que suspende el artículo 45, apartado 3, del Reglamento (UE) 2025/40 hasta el 1 de enero de 2032 para los productores establecidos en la UE que suministren menos de una tonelada de envases al año natural a otro Estado miembro. Los Estados miembros también pueden eximir a las microempresas que superen ese umbral, mientras que el registro básico de EPR, las obligaciones de información y las tasas por residuos siguen vigentes. La fecha de publicación en el Diario Oficial y los procedimientos de transposición nacionales aún no están confirmados.
 
-Las normas de responsabilidad ampliada del productor (EPR) para envases en la Unión Europea, establecidas en el Reglamento sobre envases y residuos de envases (PPWR, Reglamento (UE) 2025/40), exigen a las empresas que comercializan envases en el mercado de la UE financiar y gestionar el cumplimiento de la gestión de residuos al final de su vida útil, incluidas las normas sobre representantes autorizados transfronterizos que el Consejo de la Unión Europea suspendió parcialmente el 17 de…
+Las normas de responsabilidad ampliada del productor (RAP) para envases en la UE en virtud del Reglamento sobre los envases y residuos de envases (PPWR, Reglamento (UE) 2025/40) exigen que las empresas que comercializan envases en los mercados de la UE financien y gestionen el cumplimiento en materia de residuos al final de su vida útil, incluidas las normas sobre representantes transfronterizos suspendidas parcialmente por el Consejo de la UE el 17 de diciembre de 2026.
 
 **También conocido como:** EPR de envases en la UE, suspensión del representante autorizado del PPWR, EU 포장 생산자책임 제도
 
@@ -114,7 +114,7 @@ Según el artículo 2 del PE-CONS 74/26, el reglamento entra en vigor el tercer 
 
 ## Citar esta página
 
-Mimirwiki. "Normas de responsabilidad ampliada del productor para envases en la UE." Versión 8cfce215, 2026-12-18. https://mimirwiki.com/es/wiki/eu-packaging-producer-rules
+Mimirwiki. "Normas de responsabilidad ampliada del productor para envases en la UE." Versión 19fcc4ad, 2026-12-18. https://mimirwiki.com/es/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/eu-packaging-producer-rules](https://mimirwiki.com/es/wiki/eu-packaging-producer-rules)

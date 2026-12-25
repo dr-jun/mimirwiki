@@ -4,7 +4,7 @@ subtitle: "EU-Pflichten zur erweiterten Herstellerverantwortung für Verpackunge
 canonical_url: https://mimirwiki.com/de/wiki/eu-packaging-producer-rules
 language: de
 page_class: concept
-revision_sha256: f952c6a86250e5cc7defd8a6d4277f836ca64ac7f6739ba4c0600edd22fa9c3c
+revision_sha256: 0f4412c43cdccbc4369d321a0ab7b14feaa330888ae208ff4b88d2f3242c3f47
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Am 17. Dezember 2026 hat der Rat der Europäischen Union im Anschluss an die Zustimmung des Europäischen Parlaments am 15. Dezember (PE-CONS 74/26) im Rahmen des Vereinfachungspakets Omnibus VIII eine Verordnung förmlich angenommen. Sie setzt Artikel 45 Absatz 3 der Verordnung (EU) 2025/40 bis zum 1. Januar 2032 für in der EU niedergelassene Hersteller aus, die pro Kalenderjahr weniger als eine Tonne Verpackungen in einen anderen Mitgliedstaat liefern. Die Mitgliedstaaten können außerdem Kleinstunternehmen befreien, die diese Schwelle überschreiten. Die Kernpflichten zur EPR-Registrierung, zur Berichterstattung und zu den Entsorgungsgebühren bleiben in Kraft. Das Datum der Veröffentlichung im Amtsblatt der Europäischen Union und die nationalen Umsetzungsverfahren sind noch nicht bestätigt.
 
-Die Vorschriften zur erweiterten Herstellerverantwortung (Extended Producer Responsibility, EPR) für Verpackungen nach der Verpackungs- und Verpackungsabfallverordnung (Packaging and Packaging Waste Regulation, PPWR, Verordnung (EU) 2025/40) verpflichten Unternehmen, die Verpackungen auf den EU-Markt bringen, die Entsorgung am Ende des Lebenszyklus zu finanzieren und zu organisieren. Dazu gehören Regeln für grenzüberschreitend tätige bevollmächtigte Vertreter, die der Rat der Europäischen…
+Die EU-Verpackungsregeln zur erweiterten Herstellerverantwortung (EPR) im Rahmen der Verordnung über Verpackungen und Verpackungsabfälle (PPWR, Verordnung (EU) 2025/40) verpflichten Unternehmen, die Verpackungen auf den EU-Märkten in Verkehr bringen, die Einhaltung der Abfallvorschriften am Ende der Lebensdauer zu finanzieren und zu verwalten, einschließlich der Regeln für grenzüberschreitende Bevollmächtigte, die vom Rat der EU am 17. Dezember 2026 teilweise ausgesetzt wurden.
 
 **Auch bekannt als:** EU-Verpackungs-EPR, Aussetzung des bevollmächtigten Vertreters nach PPWR, EU 포장 생산자책임 제도
 
@@ -114,7 +114,7 @@ Nach Artikel 2 von PE-CONS 74/26 tritt die Verordnung am dritten Tag nach ihrer 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "EU-Verpackungsregeln zur erweiterten Herstellerverantwortung." Version f952c6a8, 2026-12-18. https://mimirwiki.com/de/wiki/eu-packaging-producer-rules
+Mimirwiki. "EU-Verpackungsregeln zur erweiterten Herstellerverantwortung." Version 0f4412c4, 2026-12-18. https://mimirwiki.com/de/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/eu-packaging-producer-rules](https://mimirwiki.com/de/wiki/eu-packaging-producer-rules)

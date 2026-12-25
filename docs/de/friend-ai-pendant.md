@@ -4,7 +4,7 @@ subtitle: "Tragbarer KI-Begleiter und Agenten-Anhänger von Friend Global, Inc."
 canonical_url: https://mimirwiki.com/de/wiki/friend-ai-pendant
 language: de
 page_class: entity
-revision_sha256: 679623e29b841a298956abac106ca8334f85e98649fe9c451094025fe0744695
+revision_sha256: c351f788b6ea3a93e824ad2973512fa24405fccade945b3c1bfba4d31d80fb9a
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Am 22. Dezember 2026 kündigte Schiffmann eine Neugestaltung an, mit der Friend von einem einmaligen Hardwarekauf (129 US-Dollar im Jahr 2025; 249 US-Dollar im Juli 2026 zuzüglich einer optionalen Speichererweiterung für 9,99 US-Dollar monatlich) auf ein Abonnement für Anhänger und Software zu 999 US-Dollar pro Monat umgestellt wird (oder 199 US-Dollar pro Monat im Web nach 50 kostenlosen Nachrichten). Angaben des Gründers zu monatlichen Inferenzkosten von 500 bis 900 US-Dollar, einer Akkulaufzeit von 40 Stunden, Nutzerzahlen sowie zur Stimmung unter Investoren wurden nicht unabhängig überprüft; zudem führte die Produktseite des Friend-Anhängers Bestellungen am 24. Dezember 2026 ohne Preisangaben als „Coming soon“ auf.
 
-Friend ist ein um den Hals getragener Wearable-Anhänger mit künstlicher Intelligenz (KI) samt zugehörigem Begleit-Softwaredienst, der von der in San Francisco ansässigen Friend Global, Inc. betrieben wird, welche von Chief Executive Officer Avi Schiffmann gegründet wurde. Das Gerät wurde erstmals 2024 vorgestellt und kam 2025 als permanent zuhörendes Gerät auf den Markt, das dialogorientierte Textnachrichten versendet; im Jahr 2026 verlagerte sich der Schwerpunkt auf Sprachinteraktion sowie…
+Friend ist ein am Hals getragener tragbarer Anhänger mit künstlicher Intelligenz (KI) und ein begleitender Softwaredienst, der von dem in San Francisco ansässigen Unternehmen Friend Global, Inc. betrieben wird, das vom Chief Executive Officer Avi Schiffmann gegründet wurde. Nachdem es erstmals 2024 vorgestellt und 2025 als ständig zuhörendes Gerät, das dialogorientierte Textnachrichten sendet, auf dem Markt verkauft worden war, verlagerte es sich 2026 in Richtung Sprachinteraktion sowie Funktionen als Agent für das Surfen im Internet und für Einkäufe.
 
 **Auch bekannt als:** Friend, Friend KI-Anhänger, Friend Global, Friend 999-US-Dollar-Abonnement
 
@@ -148,7 +148,7 @@ Die Nutzungsbedingungen vom 22. Dezember 2026 legen fest, dass Träger verpflich
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Friend (KI-Wearable)." Version 679623e2, 2026-12-24. https://mimirwiki.com/de/wiki/friend-ai-pendant
+Mimirwiki. "Friend (KI-Wearable)." Version c351f788, 2026-12-24. https://mimirwiki.com/de/wiki/friend-ai-pendant
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/friend-ai-pendant](https://mimirwiki.com/de/wiki/friend-ai-pendant)

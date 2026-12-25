@@ -4,7 +4,7 @@ subtitle: "Ежегодный стипль-чез 1-й группы на три 
 canonical_url: https://mimirwiki.com/ru/wiki/king-george-vi-chase
 language: ru
 page_class: entity
-revision_sha256: e7e91d0f78764fbbce984bf5df6967e57d06c4d8cc88d07ea04c8e877ddb1965
+revision_sha256: 12b7c39125cd383de01e896d3d83f1d72698d7ca55e7881b4cc4e0fed0d058f1
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > King George VI Chase - стипль-чез 1-й группы на три мили, проводимый каждый День подарков на ипподроме Кемптон-Парк с момента переноса на 26 декабря в 1946 году (впервые проведен в 1937 году). Рекорд принадлежит Кауто Стару (пять побед), Пол Николлс подготовил 13 победителей, а на еще не состоявшуюся скачку 26 декабря 2026 года по состоянию на 23 декабря 2026 года заявлено девять участников.
 
-King George VI Chase (Стипль-чез короля Георга VI) - ежегодный барьерный стипль-чез 1-й группы (Grade 1) системы National Hunt на дистанцию три мили, проводимый на ипподроме Кемптон-Парк (Kempton Park Racecourse) в Санбери-он-Темс, Англия, в День подарков (Boxing Day, 26 декабря). Впервые разыгранный в феврале 1937 года в честь восшествия на престол короля Георга VI, он был перенесен на День подарков после возобновления скачек в 1946 году по окончании Второй мировой войны и служит вторым…
+King George VI Chase - ежегодный стипль-чез 1-й группы категории National Hunt на дистанции три мили, проводимый на ипподроме Кемптон-Парк (Kempton Park Racecourse) в Санбери-он-Темс, Англия, в День подарков (Boxing Day, 26 декабря). Впервые проведенный в феврале 1937 года в честь восшествия на престол короля Георга VI, он был перенесен на День подарков после возобновления скачек в 1946 году по окончании Второй мировой войны и служит вторым этапом Тройной короны стипль-чезов Жокей-клуба (The Jockey Club Chase Triple Crown). Кауто Стар (Kauto Star) удерживает рекорд среди лошадей с пятью победами (с 2006 по 2009 и 2011 год), в то время как Руби Уолш (Ruby Walsh) удерживает рекорд среди жокеев (пять побед), а Пол Николлс (Paul Nicholls) удерживает рекорд среди тренеров (13 побед). На предстоящие скачки 2026 года, запланированные на 26 декабря 2026 года, по состоянию на 23 декабря 2026 года было заявлено девять лошадей.
 
 **Также известно как:** Ladbrokes King George VI Chase, King George VI Steeple Chase, 킹 조지 6세 체이스
 
@@ -139,7 +139,7 @@ King George VI Chase берет начало от февральской тре�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "King George VI Chase." Версия e7e91d0f, 2026-12-23. https://mimirwiki.com/ru/wiki/king-george-vi-chase
+Mimirwiki. "King George VI Chase." Версия 12b7c391, 2026-12-23. https://mimirwiki.com/ru/wiki/king-george-vi-chase
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/king-george-vi-chase](https://mimirwiki.com/ru/wiki/king-george-vi-chase)

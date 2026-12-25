@@ -4,7 +4,7 @@ subtitle: "Obligations REP des emballages dans l'UE au titre du règlement (UE) 
 canonical_url: https://mimirwiki.com/fr/wiki/eu-packaging-producer-rules
 language: fr
 page_class: concept
-revision_sha256: 10fd0f0655a8a38093d3f5962a45fc2517ac58f8f5026f3ad129fba8864dffaa
+revision_sha256: b0f5f3ebe18762d93f7df22d77d27c16ca0f417bde30876b318454e0b9a6f070
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Le 17 décembre 2026, après l'approbation du Parlement européen le 15 décembre (PE-CONS 74/26) dans le cadre du paquet de simplification Omnibus VIII, le Conseil de l'Union européenne a formellement adopté un règlement suspendant l'article 45, paragraphe 3, du règlement (UE) 2025/40 jusqu'au 1er janvier 2032, pour les producteurs établis dans l'UE qui fournissent moins d'une tonne d'emballages par année civile à un autre État membre. Les États membres peuvent également exempter les microentreprises dépassant ce seuil, tandis que l'enregistrement REP principal, les obligations de déclaration et les redevances sur les déchets restent en vigueur. La date de publication au Journal officiel et les procédures de mise en œuvre nationales n'ont pas encore été confirmées.
 
-Les règles de responsabilité élargie du producteur (REP) applicables aux emballages dans l'UE, établies par le règlement sur les emballages et les déchets d'emballages (PPWR, règlement (UE) 2025/40), imposent aux entreprises qui mettent des emballages sur le marché de l'Union de financer et de gérer la conformité relative à la gestion de fin de vie des déchets, y compris les règles relatives au représentant transfrontalier, partiellement suspendues par le Conseil de l'Union européenne le 17…
+Les règles de responsabilité élargie du producteur (REP) pour les emballages dans l'UE au titre du règlement relatif aux emballages et aux déchets d'emballages (PPWR, règlement (UE) 2025/40) obligent les entreprises qui mettent des emballages sur les marchés de l'UE à financer et à gérer la conformité liée aux déchets en fin de vie, y compris les règles relatives aux représentants transfrontaliers partiellement suspendues par le Conseil de l'UE le 17 décembre 2026.
 
 **Aussi connu sous le nom de:** REP emballages UE, suspension du représentant autorisé PPWR, EU 포장 생산자책임 제도
 
@@ -114,7 +114,7 @@ Aux termes de l'article 2 du PE-CONS 74/26, le règlement entre en vigueur le tr
 
 ## Citer cette page
 
-Mimirwiki. "Règles de responsabilité élargie du producteur pour les emballages dans l'UE." Version 10fd0f06, 2026-12-18. https://mimirwiki.com/fr/wiki/eu-packaging-producer-rules
+Mimirwiki. "Règles de responsabilité élargie du producteur pour les emballages dans l'UE." Version b0f5f3eb, 2026-12-18. https://mimirwiki.com/fr/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/eu-packaging-producer-rules](https://mimirwiki.com/fr/wiki/eu-packaging-producer-rules)

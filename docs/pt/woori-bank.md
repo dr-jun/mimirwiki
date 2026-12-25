@@ -4,7 +4,7 @@ subtitle: "Banco comercial sul-coreano que presta serviços bancários a particu
 canonical_url: https://mimirwiki.com/pt/wiki/woori-bank
 language: pt
 page_class: entity
-revision_sha256: aad64253b180f65d08244cf8af864ebf57e194716fb456973e47d38cc7043443
+revision_sha256: 70c489cc1e31dcaf52e5678f1ab3547be386c3f0b5b03e3dd27bc17b2373669d
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > O Woori Bank é um dos principais bancos comerciais da Coreia do Sul e oferece serviços de depósito, empréstimo e pagamento a particulares e empresas. Segundo veículos sul-coreanos que citaram um comunicado do banco de 11 de dezembro de 2026, a isenção da tarifa por quitação antecipada vigorará de 14 a 31 de dezembro de 2026 para empréstimos já contratados por famílias nas modalidades de crédito sem garantia, jeonse e crédito com garantia. A medida exclui empréstimos financiados por fundos de políticas públicas e empréstimos coletivos. A partir de 17 de dezembro de 2026, determinados empréstimos hipotecários e para jeonse terão reajustes em sentidos diferentes entre os produtos com taxa variável de cinco anos e os indexados ao COFIX.
 
-O Woori Bank é um banco comercial sul-coreano que oferece serviços de depósito, empréstimo e pagamento a particulares e empresas. Reportagens que citaram um comunicado do banco de 11 de dezembro de 2026 informaram que o Woori Bank dispensará a cobrança de tarifas por quitação antecipada entre 14 e 31 de dezembro de 2026 para empréstimos elegíveis já contratados por famílias e reajustará, a partir de 17 de dezembro de 2026, as taxas de juros de determinados empréstimos hipotecários e…
+O Woori Bank é um banco comercial sul-coreano que oferece serviços de depósito, empréstimo e pagamento a clientes individuais e corporativos. Relatórios citando um aviso bancário de 2026-12-11 afirmaram que o Woori Bank isentará as taxas de reembolso antecipado de 2026-12-14 a 2026-12-31 em empréstimos familiares existentes elegíveis, ao mesmo tempo em que ajustará taxas selecionadas de empréstimos hipotecários e jeonse a partir de 2026-12-17.
 
 **Também conhecido como:** 우리은행, Woori Bank Korea
 
@@ -116,7 +116,7 @@ A confirmação das taxas efetivamente aplicáveis a cada mutuário e das exceç
 
 ## Citar esta página
 
-Mimirwiki. "Woori Bank." Versão aad64253, 2026-12-11. https://mimirwiki.com/pt/wiki/woori-bank
+Mimirwiki. "Woori Bank." Versão 70c489cc, 2026-12-11. https://mimirwiki.com/pt/wiki/woori-bank
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/woori-bank](https://mimirwiki.com/pt/wiki/woori-bank)

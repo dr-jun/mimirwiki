@@ -4,7 +4,7 @@ subtitle: "Proposition d'un règlement d'un milliard de dollars avec la FTC amé
 canonical_url: https://mimirwiki.com/fr/wiki/google-gemini-coppa-settlement
 language: fr
 page_class: entity
-revision_sha256: 941e2dd92d434d0f6ba47d52ac3fc679a58ddf36f8fc69f4d0d6e0049d427032
+revision_sha256: 22cb3d601223b5bce48ec4cdaf0d3380a5ffec9440279abeaec257f101a5078c
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Dans la plainte déposée aux côtés de l'ordonnance proposée, la FTC a allégué que Google avait activé par défaut des fonctionnalités d'intelligence artificielle pour les enfants de moins de 13 ans sans notification parentale claire ni consentement vérifiable requis par la loi sur la protection de la vie privée des enfants en ligne (COPPA, 15 U.S.C. Chapitre 91) et par la règle COPPA (16 CFR Partie 312). Parallèlement à la pénalité civile d'un milliard de dollars, Google a annoncé que, dans les mois à venir, les administrateurs scolaires de la maternelle au lycée (K-12) du monde entier pourront sélectionner une version de Google Search sans aperçus d'IA, sans mode IA ou sans Google Lens, et que les parents obtiendront des contrôles similaires via Family Link.
 
-L'accord de règlement COPPA de Google Gemini est une proposition de transaction d'un milliard de dollars soumise au tribunal fédéral américain pour le district nord de la Californie le 16 décembre 2026, résolvant les allégations de la Commission fédérale du commerce (FTC) selon lesquelles Google aurait appliqué des fonctionnalités de recherche intelligente et de Gemini aux comptes d'enfants sans notification parentale adéquate ni consentement requis par la loi américaine sur la protection de…
+L'Accord de règlement COPPA de Google Gemini est une proposition de règlement de 1 milliard de dollars soumise au Tribunal de district des États-Unis pour le district nord de la Californie le 16 décembre 2026, résolvant les allégations de la Federal Trade Commission (FTC) selon lesquelles Google a appliqué Gemini et des fonctionnalités de recherche par IA aux comptes d'enfants sans préavis ni consentement parental adéquats en vertu de la loi américaine sur la confidentialité des données des enfants.
 
 **Aussi connu sous le nom de:** Règlement FTC Google Gemini sur la protection de la vie privée des enfants, Accord COPPA de Google d'un milliard de dollars
 
@@ -111,7 +111,7 @@ Google a déclaré que les contrôles seront déployés dans les mois à venir, 
 
 ## Citer cette page
 
-Mimirwiki. "Accord de règlement COPPA de Google Gemini." Version 941e2dd9, 2026-12-17. https://mimirwiki.com/fr/wiki/google-gemini-coppa-settlement
+Mimirwiki. "Accord de règlement COPPA de Google Gemini." Version 22cb3d60, 2026-12-17. https://mimirwiki.com/fr/wiki/google-gemini-coppa-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/google-gemini-coppa-settlement](https://mimirwiki.com/fr/wiki/google-gemini-coppa-settlement)

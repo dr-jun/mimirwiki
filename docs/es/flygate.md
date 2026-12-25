@@ -4,7 +4,7 @@ subtitle: "Flujo de trabajo de agentes de IA de código abierto que conecta la p
 canonical_url: https://mimirwiki.com/es/wiki/flygate
 language: es
 page_class: entity
-revision_sha256: 7624db8ea363331135d7edd186825bae17885e7738cd81ee7fa28094fed68880
+revision_sha256: f62375b401cebfe0a9acdf8f940865eee43b156e1981e149d54d1912ba0bbbc8
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -33,7 +33,7 @@ translations:
 
 > FlyGate es un flujo de trabajo de agentes de IA de código abierto bajo licencia Apache-2.0 que vincula la predicción de unión previa a la comercialización (FlyDiscovery) con el triaje de eventos adversos de FAERS de la FDA poscomercialización (FlyVigilance) y un crítico de afirmaciones de tres etapas. El equipo FlyGate ganó el hackatón celebrado junto con AI Day Seoul en noviembre de 2026 y recibió un sistema NVIDIA DGX Spark. Según los materiales del proyecto, las métricas de evaluación son reproducciones autoinformadas, no monitoreo en vivo ni asesoramiento clínico.
 
-FlyGate (Project-FlyGate) es un proyecto de software de IA agéntica de código abierto (Apache-2.0) desarrollado en Corea del Sur que conecta la predicción de unión fármaco-diana previa a la comercialización (FlyDiscovery) y la revisión de eventos adversos poscomercialización (FlyVigilance) en un único flujo de trabajo diseñado para rechazar afirmaciones que excedan la evidencia de respaldo. Su código fuente y documentación se publican en GitHub, con un panel web en flygate.kr y una interfaz de…
+FlyGate (Project-FlyGate) es un proyecto de software de IA agéntica de código abierto (Apache-2.0) desarrollado en Corea del Sur que conecta la predicción de unión fármaco-diana previa a la comercialización (FlyDiscovery) y la revisión de eventos adversos posterior a la comercialización (FlyVigilance) en un único flujo de trabajo diseñado para rechazar afirmaciones que vayan más allá de la evidencia de respaldo. Su código fuente y su documentación están publicados en GitHub con un panel web en flygate.kr y una interfaz de línea de comandos (CLI) local que requiere una clave de API de NVIDIA.
 
 **También conocido como:** Project-FlyGate, FlyDiscovery, FlyVigilance
 
@@ -151,7 +151,7 @@ La vista del conectoma de Drosophila MaleCNS v1.0 (49.244 neuronas, CC-BY 4.0) s
 
 ## Citar esta página
 
-Mimirwiki. "FlyGate." Versión 7624db8e, 2026-12-23. https://mimirwiki.com/es/wiki/flygate
+Mimirwiki. "FlyGate." Versión f62375b4, 2026-12-23. https://mimirwiki.com/es/wiki/flygate
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/flygate](https://mimirwiki.com/es/wiki/flygate)

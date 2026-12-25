@@ -4,7 +4,7 @@ subtitle: "Modèle vision-langage compact de PaddlePaddle pour l’analyse de do
 canonical_url: https://mimirwiki.com/fr/wiki/paddleocr-vl-1-8
 language: fr
 page_class: entity
-revision_sha256: 94454f0b28c312440642a5ca73db66ada8b8e24d1397761606091c325d9ee2f3
+revision_sha256: 87266197c4b19564f986610e3284d26a870346b9c0015f88c07efd2aac826442
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > PaddleOCR-VL-1.8 est un modèle d’analyse de documents publié en décembre 2026 par l’équipe de PaddlePaddle sous licence Apache-2.0. Chaîne de traitement par défaut de PaddleOCR 3.8.0, il associe l’analyse de la mise en page par PP-DocLayoutV4 à un modèle vision-langage de reconnaissance de 900 millions de paramètres. Il cible les pages photographiées ou déformées, les caractères rares et les écritures des minorités ethniques de Chine.
 
-PaddleOCR-VL-1.8 est un système vision-langage compact d’analyse de documents, publié par l’équipe de PaddlePaddle en décembre 2026. À partir d’images et de fichiers PDF, il extrait le texte structuré, les tableaux et les formules, et détermine l’ordre de lecture. Il associe un nouveau modèle d’analyse de la mise en page, PP-DocLayoutV4, à un modèle vision-langage de reconnaissance des régions de 900 millions de paramètres. Il constitue la chaîne de traitement par défaut pour l’analyse de…
+PaddleOCR-VL-1.8 est un système compact d'analyse de documents vision-langage publié par l'équipe PaddlePaddle en décembre 2026 qui extrait le texte structuré, les tableaux, les formules et l'ordre de lecture à partir d'images et de fichiers PDF. Il associe un nouveau modèle d'analyse de mise en page, PP-DocLayoutV4, à un modèle vision-langage de reconnaissance de régions à 0,9 milliard de paramètres et sert de pipeline d'analyse de documents par défaut dans PaddleOCR 3.8.0.
 
 **Aussi connu sous le nom de:** PaddleOCR-VL 1.8, 패들OCR-VL 1.8
 
@@ -130,7 +130,7 @@ Les développeurs indiquent que le taux de reconnaissance correcte des caractèr
 
 ## Citer cette page
 
-Mimirwiki. "PaddleOCR-VL-1.8." Version 94454f0b, 2026-12-07. https://mimirwiki.com/fr/wiki/paddleocr-vl-1-8
+Mimirwiki. "PaddleOCR-VL-1.8." Version 87266197, 2026-12-07. https://mimirwiki.com/fr/wiki/paddleocr-vl-1-8
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/paddleocr-vl-1-8](https://mimirwiki.com/fr/wiki/paddleocr-vl-1-8)

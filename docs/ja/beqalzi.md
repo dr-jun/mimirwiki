@@ -4,7 +4,7 @@ subtitle: "再発または難治性のマントル細胞リンパ腫に対する
 canonical_url: https://mimirwiki.com/ja/wiki/beqalzi
 language: ja
 page_class: entity
-revision_sha256: 32cd44cd58665042a3a5bbf54789aae169ee445a4699ebcce75fbcd6d6691ca2
+revision_sha256: 2fbae003f7f4cfc8aa8f72ae7e30e7feb1a1710358ade7df4b0d1f4ec62f6f3b
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -39,7 +39,7 @@ Beqalzi（一般名：ソンロトクラクス［sonrotoclax］、開発コー�
 
 ## 主要な事実
 
-- **米国FDA迅速承認:** 2026年5月13日（NDA 220711） [3]
+- **米国FDA迅速承認:** 2026年5月13日 [3]
 - **EU CHMP見解採択:** 2026年12月10日（2026年12月11日公表、欧州委員会の決定待ち） [1]
 - **ピボタル試験の全奏効率（FDA）:** 52%（n=103、95%信頼区間：42%～62%） [3]
 - **奏効期間中央値（FDA）:** 15.8カ月（推定追跡期間中央値11.9カ月） [3]
@@ -52,7 +52,7 @@ Beqalzi（一般名：ソンロトクラクス［sonrotoclax］、開発コー�
 - **薬効分類:** BCL-2阻害剤（抗悪性腫瘍剤） [4]
 - **申請者 / 治験依頼者:** BeOne Medicines USA, Inc.（米国）、BeOne Medicines Netherlands B.V.（EU） [1]
 - **剤形:** 経口フィルムコーティング錠（1 mg、5 mg、20 mg、80 mg） [4]
-- **米国の規制状況:** 迅速承認（2026年5月13日）、NDA 220711 (時点 2026-12-24) [3]
+- **米国の規制状況:** 迅速承認（2026年5月13日） (時点 2026-12-24) [3]
 - **EUの規制状況:** 条件付き販売承認に対するCHMP肯定的見解（2026年12月10日）、欧州委員会の決定待ち (時点 2026-12-24) [2]
 - **EMA製品番号:** EMEA/H/C/006770（製品詳細にATCコードL01XXと記載） [1]
 - **ピボタル臨床試験:** BGB-11417-201（NCT05471843）、第1/2相単群試験 [5]
@@ -139,7 +139,7 @@ FDAの添付文書には、腫瘍崩壊症候群（安全性評価対象115名�
 
 - 2022-09-05: 臨床試験BGB-11417-201（NCT05471843）において、MCLを含むB細胞性悪性腫瘍患者の登録を開始。 [5]
 - 2025-03-05: 第3相試験CELESTIAL-RRMCL（NCT06742996）において、再発または難治性のMCLに対するソンロトクラクスとザヌブルチニブの併用療法の評価を開始。 [6]
-- 2026-05-13: 米国FDAが、再発または難治性のMCLを対象としてBeqalzi（ソンロトクラクス、NDA 220711）に迅速承認を付与。 [3]
+- 2026-05-13: 米国FDAが、再発または難治性のMCLを対象としてBeqalzi（ソンロトクラクス、NDA 220711）に迅速承認を付与。 [3][4]
 - 2026-12-10: EMAのCHMPが、欧州連合におけるBeqalziの条件付き販売承認を勧告する肯定的見解を採択。 [1][2]
 - 2026-12-11: EMAがBeqalziに対するCHMPの肯定的見解の概要（EMADOC-1829012207-82754）を公表し、BeOne Medicines社が同勧告を発表。 [1][9]
 
@@ -159,7 +159,7 @@ FDAの添付文書には、腫瘍崩壊症候群（安全性評価対象115名�
 
 ## このページを引用する
 
-Mimirwiki. "Beqalzi（ソンロトクラクス）." 版 32cd44cd, 2026-12-24. https://mimirwiki.com/ja/wiki/beqalzi
+Mimirwiki. "Beqalzi（ソンロトクラクス）." 版 2fbae003, 2026-12-24. https://mimirwiki.com/ja/wiki/beqalzi
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/beqalzi](https://mimirwiki.com/ja/wiki/beqalzi)

@@ -4,7 +4,7 @@ subtitle: "Restaurante coreano de refeições completas e peixe assado em forno 
 canonical_url: https://mimirwiki.com/pt/wiki/sanbada
 language: pt
 page_class: entity
-revision_sha256: 7403024b9c2f832f1fee064c11e488c28cadc3b2f2c5d7823d7b3f55569cef7d
+revision_sha256: 588d0d30dcabc5e5f40e34853593f5244dc0d1772d736eb197e04cab6390895a
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -33,7 +33,7 @@ translations:
 
 > Sanbada é um restaurante coreano de refeições completas em 165 Brighton Avenue, em Allston, Boston, aberto diariamente das 11h00 às 22h00 (Boston.com, 2026-03-18), que serve menus de peixe e carne assados em forno de tijolos italiano com balcão ilimitado de banchan por US$ 22 a US$ 26 no almoço, US$ 26 a US$ 30 no jantar e US$ 12 para crianças (The Boston Globe, 2026-06-18). Compartilha o edifício e a equipe operacional com o Jinjee e o Cafe Weekend.
 
-Sanbada (em coreano: 산바다, significando "montanha e mar") é um restaurante coreano de refeições completas (menus combinados) localizado em 165 Brighton Avenue, em Allston, Boston, relatado como aberto diariamente das 11h00 às 22h00 (Boston.com, 2026-03-18) e que serve menus de peixe e carne assados em forno de tijolos italiano com um balcão ilimitado de banchan, com preços de US$ 22 a US$ 26 no almoço, US$ 26 a US$ 30 no jantar e US$ 12 para menus infantis (The Boston Globe, 2026-06-18).…
+Sanbada (coreano: 산바다, que significa "montanha e mar") é um restaurante coreano de refeições completas localizado em 165 Brighton Avenue em Allston, Boston, relatado como aberto diariamente das 11h00 às 22h00 (Boston.com, 2026-03-18) e que serve menus de peixe e carne assados em forno de tijolos italiano com um balcão ilimitado de banchan, com preços de US$ 22 a US$ 26 no almoço, US$ 26 a US$ 30 no jantar e US$ 12 para menus infantis (The Boston Globe, 2026-06-18). Foi inaugurado em 14 de fevereiro de 2026 em parte do antigo edifício do Tavern in the Square, compartilhando suas instalações e equipe operacional com o restaurante irmão de churrasco coreano Jinjee e o conceito noturno planejado Bombbada. Em 2026-12-23, nenhum site oficial independente foi verificado e as fontes públicas divergem quanto aos detalhes de telefone e reservas.
 
 **Também conhecido como:** SANBADA, 산바다, Sanbada Allston
 
@@ -176,7 +176,7 @@ Até 2026-12-23, a inauguração formal do Bombbada não está confirmada. O Bos
 
 ## Citar esta página
 
-Mimirwiki. "Sanbada." Versão 7403024b, 2026-12-23. https://mimirwiki.com/pt/wiki/sanbada
+Mimirwiki. "Sanbada." Versão 588d0d30, 2026-12-23. https://mimirwiki.com/pt/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/sanbada](https://mimirwiki.com/pt/wiki/sanbada)
