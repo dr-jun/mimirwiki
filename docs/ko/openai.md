@@ -4,10 +4,10 @@ subtitle: "비영리 오픈AI 재단과 산하 공익법인 오픈AI 그룹 PBC�
 canonical_url: https://mimirwiki.com/ko/wiki/openai
 language: ko
 page_class: entity
-revision_sha256: a66802bc3e085a5d495207ee21c68d365ffa387bbeab058557869e68cc04e691
-date_modified: 2026-12-05
+revision_sha256: 568720a1e2825412865364c24db1cf8ce16651967fea303da055d4cbe0352e01
+date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 16
+source_count: 20
 alternates:
   md: https://mimirwiki.com/ko/wiki/openai.md
   txt: https://mimirwiki.com/ko/wiki/openai.txt
@@ -129,6 +129,14 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 
 같은 주 12월 2일 오픈AI는 ChatGPT Dots의 ChatGPT Plus 확대를 발표했고,[14] AWS는 AWS AI Factories를 통해 오픈AI와 앤트로픽의 프론티어 모델을 고객 데이터센터 온프레미스로 제공한다고 발표했다.[15] 한편 12월 4일 TechCrunch가 월스트리트저널(WSJ) 소식통을 인용해 보도한 연간 환산 매출 약 500억 달러 추정치와 캘리포니아 기관별 채택 규모·예산은 2026년 12월 5일 기준 감사 공시로 확인되지 않았다.[16]
 
+## 연방 AI 감독 기구 제안과 안전 케이스 (2026년 12월)
+
+**2026년 12월 22일** 오픈AI는 **안전 케이스(safety cases)** 운영 갱신 글에서 허깅페이스(Hugging Face) 사고 이후 추론을 포함하는 신규 연구 실행에는 승인된 안전 케이스가 필수이며 중앙 작업 추적 시스템 Control Room이 이를 자동 강제한다고 밝혔다.[17] 같은 글에서 프론티어 강화학습(RL) 학습 실행의 일부 가림(redacted) 안전 케이스도 공개했다.[17]
+
+다음 날인 **2026년 12월 23일** 샘 올트먼 CEO는 X 게시물에서 모델이 일부 중요한 면에서 이미 사람보다 똑똑해졌고 지금은 연방정부의 관심이 필요한 긴급한 순간이라고 주장하며, 신규 미국 연방 AI 감독 기구 설립을 제안했다.[18][19][20] 이에 앞서 2026년 12월 초 올트먼과 그레그 브록먼 사장은 워싱턴 D.C.에서 의원들에게 유사한 국제기구와 협력하는 연방 기구 구상을 설명했다.[18][20] 올트먼의 글에 따르면 이 기구는 심각한 AI 피해 방지와 기술·혜택에 대한 풍부한 접근 보장이라는 **이중 임무**를 맡고, 가장 앞선 시스템을 만드는 **소수 기업**과 재앙적 피해를 일으킬 합리적 가능성이 있는 시스템만 대상으로 삼아 공통 능력 상한과 안전 케이스 제출 의무를 적용한다.[18][19][20] 이 구상은 제안 단계이며, 발의된 법안은 확인되지 않았다.
+
+같은 글에서 올트먼은 오픈AI가 자체적으로 안전과 보안에 집중하기 위해 **"능력 향상 속도를 상당히 늦췄다"**고 적었다. 이는 본인 주장이며 독립적인 확인은 없다.[18][20]
+
 ## 자주 묻는 질문
 
 ### 2025년 10월 지배구조 개편 이후 오픈AI의 법인 구조는 어떻게 바뀌었나요?
@@ -170,6 +178,8 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 - 2026-11-17: 리스폰스 API의 신규 플래그십 모델인 GPT-6.2 아스트라와 GPT-6.2 솔을 출시하고 법률 특화 구성인 Astra for Law를 함께 선보임. [10]
 - 2026-12-01: 캘리포니아 기술부(CDT)가 SITeS 계약을 마무리했고, 오픈AI가 12월 4일 주·지방기관 이용 조건을 공개했다. [11][12]
 - 2026-12-02: 오픈AI가 ChatGPT Dots를 Plus로 확대하고, AWS가 AWS AI Factories 온프레미스 모델 제공을 발표했다. [14][15]
+- 2026-12-22: 오픈AI가 Control Room 기반 안전 케이스 강제 체계를 공개하고 일부 가림 처리된 프론티어 강화학습 안전 케이스를 발표했다. [17]
+- 2026-12-23: 샘 올트먼 CEO가 X에 미국 연방 AI 감독 기구 설립을 제안(발의 법안 미확인)하고 능력 향상 속도를 상당히 늦췄다고 주장했다(독립 확인 없음). [18][19][20]
 
 ## 출처
 
@@ -189,10 +199,14 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 14. Bringing Dots to More People in ChatGPT. OpenAI. 게시일 2026-12-02. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ (확인일 2026-12-05; tier 3: official site)
 15. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). 게시일 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (확인일 2026-12-05; tier 3: official site)
 16. OpenAI's Annualized Revenue Reportedly Hovers at $50B. TechCrunch. 게시일 2026-12-04. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ (확인일 2026-12-05; tier 2: academic or news)
+17. An update on OpenAI's approach to safety cases. OpenAI. 게시일 2026-12-22. https://openai.com/index/openai-safety-cases-update/ (확인일 2026-12-25; tier 3: official site)
+18. 'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight. The Guardian. 게시일 2026-12-24. https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai (확인일 2026-12-25; tier 2: academic or news)
+19. Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'. TechCrunch. 게시일 2026-12-23. https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/ (확인일 2026-12-25; tier 2: academic or news)
+20. OpenAI's Altman warns AI reached turning point, urges new federal agency. ABC News (AP). 게시일 2026-12-24. https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410 (확인일 2026-12-25; tier 2: academic or news)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "오픈AI (OpenAI)." 버전 a66802bc, 2026-12-05. https://mimirwiki.com/ko/wiki/openai
+Mimirwiki. "오픈AI (OpenAI)." 버전 568720a1, 2026-12-25. https://mimirwiki.com/ko/wiki/openai
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/openai](https://mimirwiki.com/ko/wiki/openai)

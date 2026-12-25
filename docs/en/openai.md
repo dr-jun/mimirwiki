@@ -4,10 +4,10 @@ subtitle: "Artificial intelligence research and deployment organization consisti
 canonical_url: https://mimirwiki.com/wiki/openai
 language: en
 page_class: entity
-revision_sha256: ec8fa06db0cda76d3c3eec872e3215a9eb8a5db09fc2f368d7eea9336f073369
-date_modified: 2026-12-05
+revision_sha256: d32a3cf2dc19e56950504fce8fd4eafab6b756ceb636898ea2ff8ace339b426c
+date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 16
+source_count: 20
 alternates:
   md: https://mimirwiki.com/wiki/openai.md
   txt: https://mimirwiki.com/wiki/openai.txt
@@ -129,6 +129,14 @@ On December 1, 2026, the California Department of Technology (CDT) announced the
 
 Earlier that week, on December 2, 2026, OpenAI expanded ChatGPT Dots availability to ChatGPT Plus subscribers,[14] and AWS announced on-premises frontier model hosting for OpenAI and Anthropic models through AWS AI Factories.[15] Separately, a December 4 TechCrunch report citing Wall Street Journal sources stated that OpenAI's annualized revenue was hovering near $50 billion; as of December 5, 2026, those revenue figures and California agency adoption counts remain unconfirmed by audited disclosures.[16]
 
+## Federal AI Oversight Proposal and Safety Cases (December 2026)
+
+On **2026-12-22**, OpenAI published an update on its **safety cases** framework, stating that since an earlier Hugging Face incident, new research runs involving reasoning require an approved safety case enforced automatically by `Control Room`, its central workload-tracking system.[17] In the same post, OpenAI released a redacted safety case for a frontier reinforcement learning (RL) training run.[17]
+
+The following day, on **2026-12-23**, CEO Sam Altman posted on X calling for a new U.S. federal agency to oversee frontier AI, describing the moment as an "urgent moment for AI" and a "qualitative shift" requiring federal attention because models can outperform humans in some key areas.[18][19][20] Earlier in December 2026, Altman and OpenAI President Greg Brockman had visited Washington, D.C. to pitch lawmakers on creating such an agency that would work alongside a similar international body.[18][20] According to Altman's post, the agency would carry a **dual mandate** (protecting people from serious AI harms while ensuring abundant access to the technology and its benefits), focus "exclusively on the handful of companies" building the most advanced systems and "systems reasonably capable of causing catastrophic harm," and apply "common capability limits" paired with mandatory "safety case requirements" for advancing beyond them.[18][19][20] Altman's proposal is a public statement rather than legislation; no introduced bill has been confirmed.
+
+In the same post, Altman wrote that OpenAI had on its own initiative **"substantially slowed the rate of our capability improvement"** to focus on safety and security; this is his own claim, with no independent confirmation.[18][20]
+
 ## Frequently asked questions
 
 ### How is OpenAI structured after its October 2025 recapitalization?
@@ -170,6 +178,8 @@ Following the California Department of Technology's December 1 SITeS agreement, 
 - 2026-11-17: OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol as its new flagship models on the Responses API, alongside the Astra for Law legal configuration. [10]
 - 2026-12-01: California Department of Technology finalizes SITeS agreement; OpenAI publishes statewide public-sector terms on December 4. [11][12]
 - 2026-12-02: OpenAI expands ChatGPT Dots to Plus users; AWS announces on-premises OpenAI model access via AWS AI Factories. [14][15]
+- 2026-12-22: OpenAI updates its safety cases framework, noting Control Room enforces approved safety cases for new reasoning research runs, and releases a redacted frontier RL safety case. [17]
+- 2026-12-23: CEO Sam Altman proposes a new U.S. federal AI oversight agency on X (no introduced bill confirmed) and states OpenAI slowed its capability improvement rate (self-claim, unverified). [18][19][20]
 
 ## Sources
 
@@ -189,10 +199,14 @@ Following the California Department of Technology's December 1 SITeS agreement, 
 14. Bringing Dots to More People in ChatGPT. OpenAI. published 2026-12-02. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ (checked 2026-12-05; tier 3: official site)
 15. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). published 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (checked 2026-12-05; tier 3: official site)
 16. OpenAI's Annualized Revenue Reportedly Hovers at $50B. TechCrunch. published 2026-12-04. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ (checked 2026-12-05; tier 2: academic or news)
+17. An update on OpenAI's approach to safety cases. OpenAI. published 2026-12-22. https://openai.com/index/openai-safety-cases-update/ (checked 2026-12-25; tier 3: official site)
+18. 'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight. The Guardian. published 2026-12-24. https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai (checked 2026-12-25; tier 2: academic or news)
+19. Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'. TechCrunch. published 2026-12-23. https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/ (checked 2026-12-25; tier 2: academic or news)
+20. OpenAI's Altman warns AI reached turning point, urges new federal agency. ABC News (AP). published 2026-12-24. https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410 (checked 2026-12-25; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "OpenAI." Version ec8fa06d, 2026-12-05. https://mimirwiki.com/wiki/openai
+Mimirwiki. "OpenAI." Version d32a3cf2, 2026-12-25. https://mimirwiki.com/wiki/openai
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/openai](https://mimirwiki.com/wiki/openai)

@@ -1,13 +1,13 @@
 ---
 title: "Cloudflare"
-subtitle: "运营全球网络并提供 Web 安全、性能与开发者服务的美国科技公司（NYSE: NET）"
+subtitle: "运营全球Web安全、性能与开发者服务网络的美国科技公司（NYSE: NET）"
 canonical_url: https://mimirwiki.com/zh/wiki/cloudflare
 language: zh
 page_class: entity
-revision_sha256: 01223bba908336fb93818ed8b9071d0eebbd83c2088eb22d15f8e0f013b785a6
-date_modified: 2026-11-21
+revision_sha256: 494af5205383653cab0e5afbaf1b119fe9c0b88effe336af2129dee58256f82f
+date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 16
+source_count: 20
 alternates:
   md: https://mimirwiki.com/zh/wiki/cloudflare.md
   txt: https://mimirwiki.com/zh/wiki/cloudflare.txt
@@ -31,198 +31,205 @@ translations:
 
 # Cloudflare
 
-> Cloudflare, Inc. 是一家总部位于旧金山的科技公司，在纽约证券交易所上市，股票代码为 NET。该公司运营全球网络，提供 CDN、DNS、DDoS 防护、Web 应用防火墙、Zero Trust，以及 Workers 和 R2 等无服务器开发者服务。根据其 Form 10-K 报告，该公司 2025 财年营收为 21.679 亿美元，拥有 5,156 名全职员工。
+> Cloudflare, Inc. 是一家总部位于旧金山的科技公司，在纽约证券交易所上市（股票代码：NET）。公司运营着提供 CDN、DNS、DDoS 防护、Web 应用防火墙（WAF）、零信任（Zero Trust）以及 Workers 和 R2 等无服务器开发者服务的全球网络。其 10-K 表格显示，公司2025财年营收为21.679亿美元，拥有5,156名全职员工。
 
-Cloudflare, Inc. 是一家美国科技公司，于 2009 年 7 月在美国特拉华州注册成立，总部位于加利福尼亚州旧金山。该公司运营着覆盖全球的网络，提供应用安全与性能服务、SASE 平台，以及包含 Cloudflare Workers 和 R2 对象存储在内的开发者平台。其 A 类普通股自 2019 年 9 月 13 日起在纽约证券交易所上市，股票代码为 NET。在截至 2025 年 12 月 31 日的财年中，Cloudflare 报告的营收为 21.679 亿美元，全职员工为 5,156 名。Cloudflare 提供公开定价的 Free、Pro 和 Business 方案，以及定制报价的 Contract 级别。
+Cloudflare, Inc. 是一家美国科技公司，于2009年7月在特拉华州注册成立，总部位于加利福尼亚州旧金山。该公司运营着一张全球网络，提供应用安全与性能服务、安全访问服务边缘（SASE）平台，以及包含 Cloudflare Workers 和 R2 对象存储在内的开发者平台。其A类普通股自2019年9月13日起在纽约证券交易所上市，股票代码为 NET。在截至2025年12月31日的财年中，Cloudflare 报告的营收为21.679亿美元，全职员工人数为5,156人。Cloudflare 提供公开定价的免费版（Free）、专业版（Pro）和商业版（Business）套餐，以及定制定价的合同版（Contract）方案。
 
 **别名:** Cloudflare, Inc., NYSE: NET
 
 ## 关键事实
 
-- **股票上市:** NYSE: NET，自 2019-09-13 起上市 [2]
-- **2025 财年营收:** 21.679 亿美元 (截至 2025-12-31) [2]
-- **全职员工数:** 5,156 名 (截至 2025-12-31) [2]
-- **Pro 方案价格:** 按年计费每月 20 美元，或按月计费每月 25 美元 (截至 2026-11-21) [5]
-- **Workers Free 方案限额:** 每日 100,000 次请求，每次调用 10 ms CPU 时间 (截至 2026-11-21) [6]
+- **股票上市:** NYSE: NET，于2019-09-13上市 [2]
+- **2025财年营收:** 21.679亿美元 (截至 2025-12-31) [2]
+- **全职员工:** 5,156人 (截至 2025-12-31) [2]
+- **Pro 套餐价格:** 按年计费每月20美元，或按月计费每月25美元 (截至 2026-11-21) [5]
+- **Workers 免费版限额:** 每天100,000次请求，每次调用10毫秒 CPU 时间 (截至 2026-11-21) [6]
 
 ## 事实摘要
 
 - **法定名称:** Cloudflare, Inc. [1]
-- **股票上市:** 纽约证券交易所：NET（A 类普通股），自 2019-09-13 起 [2]
+- **股票上市:** 纽约证券交易所：NET（A类普通股），自2019-09-13起 [2]
 - **SEC CIK:** 0001477333 [1]
-- **注册成立:** 美国特拉华州，2009 年 7 月 [2]
-- **总部地址:** 101 Townsend Street, San Francisco, California 94107，美国 [2]
-- **创立年份:** 2009 年 [10]
-- **创始人:** Matthew Prince、Michelle Zatlyn、Lee Holloway [10]
-- **高级管理人员:** Matthew Prince（首席执行官）、Michelle Zatlyn（总裁）、Thomas Seifert（首席财务官）、Alissa Starzak（首席法务官兼公司秘书） (截至 2026-04-01) [3]
-- **2025 财年营收:** 21.679 亿美元 (截至 2025-12-31) [2]
-- **2025 财年净亏损:** 1.023 亿美元 (截至 2025-12-31) [2]
-- **全职员工数:** 5,156 名 (截至 2025-12-31) [2]
-- **网络覆盖:** 超过 125 个国家及地区的 330 多个城市（据 2026-02-26 提交的 Form 10-K） [2]
+- **注册成立:** 美国特拉华州，2009年7月 [2]
+- **总部:** 美国加利福尼亚州旧金山汤森街101号（101 Townsend Street, San Francisco, California 94107, United States） [2]
+- **成立时间:** 2009年 [10]
+- **创始人:** 马修·普林斯（Matthew Prince）、米歇尔·扎特林（Michelle Zatlyn）、李·霍洛威（Lee Holloway） [10]
+- **执行高管:** 马修·普林斯（Matthew Prince，首席执行官）、米歇尔·扎特林（Michelle Zatlyn，总裁）、托马斯·塞弗特（Thomas Seifert，首席财务官）、阿莉莎·斯塔扎克（Alissa Starzak，首席法务官兼秘书） (截至 2026-04-01) [3]
+- **2025财年营收:** 21.679亿美元 (截至 2025-12-31) [2]
+- **2025财年净亏损:** 1.023亿美元 (截至 2025-12-31) [2]
+- **全职员工:** 5,156人 (截至 2025-12-31) [2]
+- **网络规模:** 覆盖超过125个国家和地区的330多个城市（据2026-02-26提交的 10-K 表格） [2]
 
 ## Cloudflare 公司记录与 SEC 申报文件
 
-Cloudflare, Inc. 在美国证券交易委员会（SEC）的中央索引键（CIK）为 0001477333，注册州为特拉华州，财年截止日为 12 月 31 日，标准行业分类（SIC）代码为 7372（预包装软件）。[1] Cloudflare 于 2009 年 7 月在特拉华州注册成立，主要行政办公地点位于加利福尼亚州旧金山 101 Townsend Street（邮编 94107）。[2] Cloudflare 官方公司历史将创立年份记为 2009 年，列明创始人为 Matthew Prince、Michelle Zatlyn 和 Lee Holloway，并将服务公开发布日期记为 2010 年 9 月 27 日，发布地点为旧金山举办的 TechCrunch Disrupt 大会。[10]
+Cloudflare, Inc. 在美国证券交易委员会（SEC）注册，中央索引码（CIK）为 0001477333，注册州为特拉华州，财年截至12月31日，标准行业分类（SIC）代码为 7372（预封装软件）。[1] Cloudflare 于2009年7月在特拉华州注册成立，主要行政办公地点位于加利福尼亚州旧金山汤森街101号（邮编：94107）。[2] Cloudflare 官方公司历史将2009年列为创立年份，确认马修·普林斯（Matthew Prince）、米歇尔·扎特林（Michelle Zatlyn）和李·霍洛威（Lee Holloway）为创始人，并将服务的公开上线日期定为2010年9月27日（于旧金山 TechCrunch Disrupt 大会发布）。[10]
 
-Cloudflare 的 A 类普通股自 2019 年 9 月 13 日起在纽约证券交易所上市，股票代码为 NET。[2] Cloudflare 设有两类普通股：B 类股每股拥有 10 票表决权，A 类股每股拥有 1 票表决权。[2]
+Cloudflare 的A类普通股自2019年9月13日起在纽约证券交易所上市，股票代码为 NET。[2] Cloudflare 设有两类普通股：B类股票每股拥有10票投票权，A类股票每股拥有1票投票权。[2]
 
-Cloudflare 最新一份年度报告是截至 2025 年 12 月 31 日财年（2025 财年）的 Form 10-K，[SEC EDGAR](https://mimirwiki.com/zh/wiki/sec-edgar) 显示该文件于 2026 年 2 月 26 日提交。[1] 该报告披露了以下数据。[2]
+Cloudflare 最近的年度报告是截至2025年12月31日财年（2025财年）的 10-K 表格，[SEC EDGAR](https://mimirwiki.com/zh/wiki/sec-edgar) 显示该文件于2026年2月26日提交。[1] 该报告披露了以下数据。[2]
 
-| 项目 | 2025 财年数据 |
+| 项目 | 2025财年数据 |
 | --- | --- |
-| 营收 | 21.679 亿美元，较 2024 财年增长 30% |
-| 净亏损 | 1.023 亿美元 |
-| 截至 2025-12-31 的全职员工数 | 5,156 名，其中 2,452 名位于美国以外 |
-| 截至 2025-12-31 的付费客户数 | 约 332,000 家，分布于 190 多个国家和地区 |
+| 营收 | 21.679亿美元，较2024财年增长30% |
+| 净亏损 | 1.023亿美元 |
+| 截至2025-12-31的全职员工 | 5,156人，其中2,452人位于美国境外 |
+| 截至2025-12-31的付费客户 | 约332,000家，遍布190多个国家和地区 |
 
-Cloudflare 2025 年底的员工人数早于其 2026 年 5 月 7 日披露的重组计划。根据该计划，Cloudflare 预计将裁员约 20%，并产生 1.4 亿美元至 1.5 亿美元的费用。[4]
+Cloudflare 2025年底的员工人数早于2026年5月7日披露的一项重组计划；根据该计划，Cloudflare 预计裁减约20%的员工，并产生1.4亿美元至1.5亿美元的相关费用。[4]
 
-截至 2026 年 4 月 1 日，Cloudflare 的 Form 10-K/A 列出了四位高级管理人员：Matthew Prince（首席执行官兼董事会联席主席）、Michelle Zatlyn（总裁兼董事会联席主席）、Thomas Seifert（首席财务官）以及 Alissa Starzak（首席法务官兼公司秘书）。[3] 在 Douglas Kramer 于 2026 年 3 月 31 日卸任首席法务官后，Alissa Starzak 于 2026 年 4 月 1 日正式履职。[3]
+截至2026年4月1日，Cloudflare 的 10-K/A 表格列出了四名执行高管：马修·普林斯（Matthew Prince，首席执行官兼董事会联席主席）、米歇尔·扎特林（Michelle Zatlyn，总裁兼董事会联席主席）、托马斯·塞弗特（Thomas Seifert，首席财务官）以及阿莉莎·斯塔扎克（Alissa Starzak，首席法务官兼秘书）。[3] 在道格拉斯·克莱默（Douglas Kramer）于2026年3月31日卸任首席法务官后，阿莉莎·斯塔扎克于2026年4月1日接任该职。[3]
 
-## Cloudflare 应用服务方案价格
+## Cloudflare 应用服务套餐价格
 
-Cloudflare 在其定价页面的「Network & CDN」标签下公布了四档应用服务方案：Free、Pro、Business 和 Contract。[5] 截至 2026-11-21，该页面以美元标示的价格如下。[5]
+Cloudflare 在其定价页面的“Network & CDN”（网络与 CDN）选项卡下公布了四种应用服务套餐：免费版（Free）、专业版（Pro）、商业版（Business）和合同版（Contract）。[5] 截至2026-11-21，该页面列出的美元价格如下。[5]
 
-| 方案 | 标示价格 | 计费条件 | Cloudflare 说明的适用场景 |
+| 套餐 | 标价 | 计费方式 | Cloudflare 说明的适用场景 |
 | --- | --- | --- | --- |
-| Free | 每月 0 美元 | 免费 | 个人或兴趣项目 |
-| Pro | 每月 20 美元 | 按年计费；按月计费为每月 25 美元 | 专业网站 |
-| Business | 每月 200 美元 | 按年计费；按月计费为每月 250 美元 | 在线运营的小型企业 |
-| Contract | 定制报价 | 按年计费 | 关键任务型应用 |
+| Free（免费版） | 每月0美元 | 免费 | 个人或业余爱好项目 |
+| Pro（专业版） | 每月20美元 | 按年计费；若按月计费则为每月25美元 | 专业网站 |
+| Business（商业版） | 每月200美元 | 按年计费；若按月计费则为每月250美元 | 线上运营的小型企业 |
+| Contract（合同版） | 定制 | 按年计费 | 关键业务应用 |
 
-Cloudflare 的 Pro 和 Business 方案价格因计费周期而异：Pro 按月计费的标示价格比按年计费高出每月 5 美元，Business 则高出每月 50 美元。[5] Contract 级别未公开价格，定价页面上的对应链接指向 Cloudflare 的企业套餐页面。[5] 同一页面的方案对比表明确将 DNS、不限流量（unmetered）DDoS 防护、[内容分发网络](https://mimirwiki.com/zh/wiki/content-delivery-network)（CDN）、Universal SSL 证书和 Web 应用防火墙（WAF）列为全部四档方案的包含项，并将 100% 正常运行时间服务级别协议（SLA）仅列于 Business 和 Contract 级别。[5]
+Cloudflare 专业版和商业版的价格因计费周期而异：按月计费的标价在专业版中比按年计费高出每月5美元，在商业版中则高出每月50美元。[5] 合同版没有公开价格，定价页面上的链接指向 Cloudflare 的企业套餐页面。[5] 同一页面上的套餐对比显示，所有四种套餐均包含 DNS、不计量 DDoS 防护、[内容分发网络](https://mimirwiki.com/zh/wiki/content-delivery-network)（CDN）、通用 SSL 证书和 Web 应用防火墙（WAF），且仅商业版和合同版提供 100% 正常运行时间服务级别协议（SLA）。[5]
 
-截至 2026-11-21，Cloudflare 的定价页面还列出了三档 SASE 与 Zero Trust 方案：支持最多 50 名用户的免费 Free 方案（0 美元）、每用户每月 7 美元的 Pay-as-you-go 方案，以及按用户定制年费的 Contract 方案。[5]
+截至2026-11-21，Cloudflare 的定价页面还列出了三种 SASE 和零信任（Zero Trust）套餐：上限为50名用户的免费版（Free，0美元）、按需付费版（Pay-as-you-go，每用户每月7美元），以及按用户定制年费的合同版（Contract）。[5]
 
-## Cloudflare Workers 方案、限额与定价
+## Cloudflare Workers 套餐、限额与定价
 
-[Cloudflare Workers](https://mimirwiki.com/zh/wiki/cloudflare-workers) 是 Cloudflare 开发者平台的无服务器计算产品，提供 Workers Free 方案以及每账户每月最低收费 5 美元的 Workers Paid 方案。[6] Workers Paid 的用量采用 Standard 计费模式，按请求次数和 CPU 时间计费，不收取持续时间费用，也不额外收取数据传输（出站流量）或带宽费用。[6] 下表数据于 2026-11-21 读取自 Cloudflare 官方文档，其中定价行取自 Workers 定价页面，限额行取自 Workers 限额页面。[6][7]
+[Cloudflare Workers](https://mimirwiki.com/zh/wiki/cloudflare-workers) 是 Cloudflare 开发者平台的无服务器计算产品，提供 Workers 免费版（Workers Free）以及每账户每月最低收费5美元的 Workers 付费版（Workers Paid）。[6] Workers 付费版采用标准（Standard）使用量计费模型，按请求次数和 CPU 时间计费，不按运行持续时间收费，也不额外收取数据传输（出站流量）或带宽费用。[6] 以下数据于2026-11-21摘自 Cloudflare 文档；定价行来自 Workers 定价页面，限额行来自 Workers 限额页面。[6][7]
 
-| 项目 | Workers Free | Workers Paid |
+| 项目 | Workers Free（免费版） | Workers Paid（付费版） |
 | --- | --- | --- |
-| 请求数 | 每日 100,000 次 | 每月包含 1,000 万次，超出部分每百万次 0.30 美元 |
-| CPU 时间 | 每次调用 10 ms | 每月包含 3,000 万 CPU ms，超出部分每百万 CPU ms 0.02 美元 |
-| 单次 HTTP 请求最大 CPU 时间 | 10 ms | 5 分钟（默认 30 秒） |
+| 请求数 | 每天100,000次 | 每月包含1,000万次，超出部分每百万次0.30美元 |
+| CPU 时间 | 每次调用10毫秒 | 每月包含3,000万 CPU 毫秒，超出部分每百万 CPU 毫秒0.02美元 |
+| 每个 HTTP 请求的最大 CPU 时间 | 10毫秒 | 5分钟（默认30秒） |
 | 每个隔离实例（isolate）内存 | 128 MB | 128 MB |
-| 单次请求子请求数 | 50 次 | 10,000 次 |
-| Worker 大小 | 64 MiB | 64 MiB |
-| 每账户 Worker 数量 | 100 个 | 500 个 |
-| 每账户 Cron Triggers 数量 | 5 个 | 1,000 个 |
+| 每次请求的子请求数 | 50 | 10,000 |
+| Worker 体积上限 | 64 MiB | 64 MiB |
+| 每账户 Worker 数量 | 100 | 500 |
+| 每账户 Cron 触发器数量 | 5 | 1,000 |
 
-Cloudflare Workers Free 的每日请求限额在 UTC 午夜重置，当 Worker 超出限额时，Cloudflare 会返回 Error 1027。[7] Cloudflare 不对 Worker 发起的子请求收费。[6]
+Cloudflare Workers 免费版的每日请求限额在协调世界时（UTC）午夜重置，当 Worker 超出限额时，Cloudflare 会返回错误 1027（Error 1027）。[7] Cloudflare 不对 Worker 发起的子请求收费。[6]
 
-Cloudflare 的开发者文档也以面向自动化读取程序的格式发布：截至 2026-11-21，Workers 文档页面链接至 [llms.txt](https://mimirwiki.com/zh/wiki/llms-txt) 索引、`llms-full.txt` 文件以及各页面的 Markdown 版本，文档导航栏亦提供指向 GitHub 上 Cloudflare [Model Context Protocol](https://mimirwiki.com/zh/wiki/model-context-protocol) 服务器的链接。[6]
+Cloudflare 的开发者文档也以面向自动化读取程序的形式发布：截至2026-11-21，Workers 文档页面链接了 [llms.txt](https://mimirwiki.com/zh/wiki/llms-txt) 索引、`llms-full.txt` 文件以及每个页面的 Markdown 替代版本，文档导航栏还链接了 Cloudflare 在 GitHub 上的[模型上下文协议](https://mimirwiki.com/zh/wiki/model-context-protocol)（Model Context Protocol）服务器。[6]
 
 ## Cloudflare R2、D1、Workers KV、Queues 与 Durable Objects 定价
 
-[Cloudflare R2](https://mimirwiki.com/zh/wiki/cloudflare-r2) 是 Cloudflare 的对象存储服务，其定价页面声明所有存储类别均不收取任何出站带宽费用。[8] R2 按存储数据量及两类操作计费，数据取回费仅适用于 Infrequent Access 存储类别。[8] 以下价格于 2026-11-21 读取。[8]
+[Cloudflare R2](https://mimirwiki.com/zh/wiki/cloudflare-r2) 是 Cloudflare 的对象存储服务，其定价页面声明所有存储类别均不收取出站带宽费用。[8] R2 按存储的数据量以及两类操作计费，数据检索费仅适用于低频访问（Infrequent Access）存储类别。[8] 以下价格读取于2026-11-21。[8]
 
-| R2 项目 | Standard 存储 | Infrequent Access 存储 |
+| R2 项目 | 标准存储（Standard） | 低频访问存储（Infrequent Access） |
 | --- | --- | --- |
-| 存储容量 | 每 GB-月 0.015 美元 | 每 GB-月 0.01 美元 |
-| Class A 操作 | 每百万次请求 4.50 美元 | 每百万次请求 9.00 美元 |
-| Class B 操作 | 每百万次请求 0.36 美元 | 每百万次请求 0.90 美元 |
-| 数据取回 | 无 | 每 GB 0.01 美元 |
+| 存储空间 | 每 GB-月 0.015美元 | 每 GB-月 0.01美元 |
+| A类操作 | 每百万次请求 4.50美元 | 每百万次请求 9.00美元 |
+| B类操作 | 每百万次请求 0.36美元 | 每百万次请求 0.90美元 |
+| 数据检索 | 无 | 每 GB 0.01美元 |
 | 互联网出站流量 | 免费 | 免费 |
 
-Cloudflare R2 的免费额度包含每月 10 GB-月存储空间、100 万次 Class A 请求和 1,000 万次 Class B 请求，且仅适用于 Standard 存储。[8] Cloudflare 提示，连接到 R2 存储桶的其他计量服务可能会单独收费。[8]
+Cloudflare R2 免费额度每月包含 10 GB-月的存储空间、100万次A类请求和1,000万次B类请求，且仅适用于标准存储。[8] Cloudflare 指出，连接到 R2 存储桶的其他计量服务可能会单独收费。[8]
 
-Cloudflare 在 Workers 定价页面中公布了开发者平台其他数据产品的定价。[6] 2026-11-21 页面列出的额度与费率如下。[6]
+Cloudflare 在 Workers 定价页面上列出了其开发者平台其他数据产品的价格。[6] 以下免费额度和费率列于2026-11-21。[6]
 
-| 产品与指标 | Workers Free | Workers Paid |
+| 产品与指标 | Workers Free（免费版） | Workers Paid（付费版） |
 | --- | --- | --- |
-| D1 读取行数 | 每日 500 万行 | 每月包含 250 亿行，超出部分每百万行 0.001 美元 |
-| D1 写入行数 | 每日 100,000 行 | 每月包含 5,000 万行，超出部分每百万行 1.00 美元 |
-| D1 存储容量 | 总计 5 GB | 包含 5 GB，超出部分每 GB-月 0.75 美元 |
-| Workers KV 键读取 | 每日 100,000 次 | 每月包含 1,000 万次，超出部分每百万次 0.50 美元 |
-| Workers KV 键写入 | 每日 1,000 次 | 每月包含 100 万次，超出部分每百万次 5.00 美元 |
-| Workers KV 存储数据 | 1 GB | 包含 1 GB，超出部分每 GB-月 0.50 美元 |
-| Queues 标准操作 | 每日 10,000 次 | 每月包含 100 万次，超出部分每百万次 0.40 美元 |
-| Durable Objects 请求 | 每日 100,000 次 | 每月包含 100 万次，超出部分每百万次 0.15 美元 |
-| Durable Objects 持续时间 | 每日 13,000 GB-s | 每月包含 400,000 GB-s，超出部分每百万 GB-s 12.50 美元 |
+| D1 读取行数 | 每天500万行 | 每月包含250亿行，超出部分每百万行0.001美元 |
+| D1 写入行数 | 每天100,000行 | 每月包含5,000万行，超出部分每百万行1.00美元 |
+| D1 存储空间 | 总计 5 GB | 包含 5 GB，超出部分每 GB-月 0.75美元 |
+| Workers KV 键读取 | 每天100,000次 | 每月包含1,000万次，超出部分每百万次0.50美元 |
+| Workers KV 键写入 | 每天1,000次 | 每月包含100万次，超出部分每百万次5.00美元 |
+| Workers KV 存储数据 | 1 GB | 包含 1 GB，超出部分每 GB-月 0.50美元 |
+| Queues 标准操作 | 每天10,000次 | 每月包含100万次，超出部分每百万次0.40美元 |
+| Durable Objects 请求数 | 每天100,000次 | 每月包含100万次，超出部分每百万次0.15美元 |
+| Durable Objects 持续时间 | 每天 13,000 GB-秒 | 每月包含 400,000 GB-秒，超出部分每百万 GB-秒 12.50美元 |
 
-在 Cloudflare Workers Free 方案下，仅可使用采用 SQLite 存储后端的 Durable Objects。[6] Cloudflare 声明 D1 和 Queues 均不收取数据传输（出站流量）或带宽费用。[6]
+在 Cloudflare Workers 免费版套餐中，仅可使用采用 SQLite 存储后端的 Durable Objects。[6] Cloudflare 声明 D1 和 Queues 不收取数据传输（出站流量）或带宽费用。[6]
 
-## Cloudflare 网络规模与合规认证
+## Cloudflare 网络覆盖与合规认证
 
-根据 2026 年 2 月 26 日提交的 2025 财年 Form 10-K，Cloudflare 的网络覆盖超过 125 个国家及地区的 330 多个城市。[1][2] 2026-11-21 当日，Cloudflare 网络页面顶部显示的核心指标为 335+ 个城市、125+ 个国家和地区以及 13,000+ 个网络互联，而同一页面的数据中心位置列表则标注为 8 个区域的 348 个城市。[16] 该页面同时声称，全球 95% 的互联网接入人口距离 Cloudflare 数据中心在 50 毫秒以内。[16]
+在2026年2月26日提交的2025财年 10-K 表格中，Cloudflare 的网络被描述为覆盖超过125个国家和地区的330多个城市。[1][2] 2026-11-21，Cloudflare 网络页面展示的核心数据为 335+ 个城市、125+ 个国家和地区以及 13,000+ 个网络互联节点，而同一页面上的数据中心位置列表则标注为8个大区的348个城市。[16] 该页面还表示，全球95%的互联网连接人口距离 Cloudflare 数据中心都在50毫秒延迟范围内。[16]
 
-Cloudflare 在其合规资源页面列出了所持有的认证与鉴证，并说明相关合规证明文档可通过 Cloudflare 控制台获取。[9] 截至 2026-11-21，该页面列出的项目包括以下内容。[9]
+Cloudflare 在其合规资源页面列出了各项认证与鉴证报告，并声明相关支持性合规文档可通过 Cloudflare 控制台获取。[9] 截至2026-11-21，该页面列出的项目包括（但不限于）以下内容。[9]
 
-| 项目 | Cloudflare 提供的说明 |
+| 项目 | Cloudflare 给出的说明 |
 | --- | --- |
-| SOC 2 Type II | 依据 AICPA 信任服务准则进行的安全、保密与可用性控制鉴证 |
+| SOC 2 Type II | 依据美国注册会计师协会（AICPA）信任服务准则对安全性、机密性和可用性控制措施出具的鉴证报告 |
 | ISO 27001:2022 | 信息安全管理体系认证 |
 | ISO 27701:2019 | 隐私信息管理体系认证 |
-| ISO 27018:2019 | 云端处理的个人数据保护 |
-| PCI DSS 4.0 | 支付卡行业数据安全标准合规证明（AoC） |
-| FedRAMP High | 美国联邦风险与授权管理计划 |
-| Korea ISMS | 由韩国互联网振兴院（KISA）管理的 ISMS-P 体系下的信息安全管理体系认证 |
+| ISO 27018:2019 | 云端处理的个人数据保护认证 |
+| PCI DSS 4.0 | 支付卡行业数据安全标准合规证明（Attestation of Compliance） |
+| FedRAMP High | 联邦风险与授权管理计划（高影响级别） |
+| Korea ISMS | 韩国互联网振兴院（KISA）管理的 ISMS-P 体系下的信息安全管理体系认证 |
 
 Cloudflare 的合规资源页面还列出了 ISO 27017:2015、GovRAMP、C5:2020、ENS、IRAP、ISMAP、HIPAA、Cyber Essentials 和 CSA STAR。[9]
 
-## Cloudflare 的 AI 爬虫控制与 Web Bot Auth
+## Cloudflare AI 爬虫控制与 Web Bot Auth
 
-Cloudflare 陆续发布了一系列控制功能，使网站所有者能够决定 AI 爬虫如何访问通过其网络分发的内容。[11][14] 2025 年 7 月 1 日，Cloudflare 宣布所有新域名在注册时都将被询问是否允许 AI 爬虫，并将此项变更描述为默认拦截未经许可或未支付报酬即访问内容的 AI 爬虫。[11]
+Cloudflare 发布了一系列控制功能，允许网站所有者决定 AI 爬虫如何访问通过其网络提供的内容。[11][14] 2025年7月1日，Cloudflare 宣布每个新域名在注册时都会被询问是否允许 AI 爬虫访问，并将此项变更描述为默认拦截未经许可或未支付报酬而访问内容的 AI 爬虫。[11]
 
-同日，Cloudflare 宣布推出 pay per crawl 的封闭测试版。[12] 在 pay per crawl 机制下，网站所有者可为整个域名设定统一的按请求收费单价，爬虫需在请求头中表明付费意愿，否则将收到 HTTP 402 Payment Required 响应，并由 Cloudflare 担任记录商户（merchant of record）。[12]
+同一天，Cloudflare 宣布启动按爬取付费（pay per crawl）功能的非公开测试（private beta）。[12] 在按爬取付费机制下，网站所有者为整个域名设定统一的每次请求价格，爬虫要么在请求标头中表明付款意向，要么收到 HTTP 402 Payment Required（需要付款）响应；Cloudflare 在交易中担任记录商户（merchant of record）。[12]
 
-[Web Bot Auth](https://mimirwiki.com/zh/wiki/web-bot-auth) 是 Cloudflare 用于验证爬虫与智能体身份的机器人认证方案，基于 HTTP Message Signatures 构建。[13] Cloudflare 于 2025 年 5 月发布了使用 HTTP Message Signatures 识别机器人和智能体的提案以及 Web Bot Auth 的 IETF 草案，并于 2025 年 7 月 1 日宣布将 HTTP Message Signatures 整合至 Verified Bots Program 中。[13] 参与 pay per crawl 的爬虫需要生成 Ed25519 密钥对，将公钥发布到托管目录，并使用 HTTP Message Signatures 对每次请求进行签名。[12]
+[Web Bot Auth](https://mimirwiki.com/zh/wiki/web-bot-auth) 是 Cloudflare 用于验证爬虫和智能体（agent）身份的机器人认证方案，基于 HTTP 消息签名（HTTP Message Signatures）构建。[13] Cloudflare 于2025年5月发布了一份使用 HTTP 消息签名识别机器人和智能体的提案以及一份 Web Bot Auth 的 IETF 草案，并于2025年7月1日宣布将 HTTP 消息签名集成到其已验证机器人计划（Verified Bots Program）中。[13] 参与按爬取付费的爬虫需生成一对 Ed25519 密钥，将公钥发布在托管目录中，并使用 HTTP 消息签名对每个请求进行签名。[12]
 
-2026 年 7 月 1 日，Cloudflare 向包括 Free 级别在内的所有客户推出了按三种行为管理 AI 流量的控制功能：Search、Agent 和 Training。[14] 在同一公告中，Cloudflare 表示自 2026 年 9 月 15 日起，新域名在展示广告的页面上将默认拦截 Training 和 Agent 流量，同时保持允许 Search 流量。[14]
+2026年7月1日，Cloudflare 面向包括免费版在内的所有客户推出了按三种行为管理 AI 流量的控制功能：搜索（Search）、智能体（Agent）和训练（Training）。[14] 在同一份公告中，Cloudflare 表示自2026年9月15日起，新域名将在展示广告的页面上默认拦截“训练”和“智能体”流量，同时继续允许“搜索”流量。[14]
 
-2026 年 9 月 15 日，Cloudflare 宣布推出 Disallow AI Training 设置，该设置会在 robots.txt 中发布禁止训练偏好，对 Cloudflare 认定为 Accountable 的混合用途爬虫继续允许其用于搜索，并拦截其他训练爬虫。[15] 公告指出 Apple、Google 和 Microsoft 已遵守或承诺遵守该设置，并说明原有的 Block AI Bots 选项将被弃用，由 Search、Training 和 Agent 控制功能取代。[15]
+2026年9月15日，Cloudflare 推出了“禁止 AI 训练”（Disallow AI Training）设置；该设置会在 robots.txt 中发布禁止训练偏好，允许被 Cloudflare 指定为“负责任”（Accountable）的混合用途爬虫继续用于搜索，并拦截其他训练爬虫。[15] 公告点名苹果（Apple）、谷歌（Google）和微软（Microsoft）为遵守或承诺遵守该设置的运营方，并表示早前的“拦截 AI 机器人”（Block AI Bots）选项将被弃用，由“搜索”、“训练”和“智能体”控制项取代。[15]
+
+## AI 驱动的攻击与 REACT 事件响应
+
+2026-12-22，Cloudflare 发布博客文章称，随着攻击者采用自动化 AI 工具，其 Cloudforce One 旗下的 **REACT 事件响应团队（REACT Incident Response Unit）** **自2026-12-01以来接到的事件响应呼叫增加了 3,000%**。[17][18] 这一数字是 Cloudflare 内部的事件响应请求统计，而非全球网络攻击总量的衡量指标；Cloudforce One 副总裁兼负责人布莱克·达尔谢（Blake Darché）向《商业内幕》（*Business Insider*）表示，在2026-12-01之前，该团队平均每天处理**“1到2起真实攻击”**，且 Cloudflare 未披露收到的事件响应请求总数。[18][19]
+
+Cloudflare 表示，包括国家级组织在内的威胁行为者正在使用**智能体攻击框架（agentic offensive frameworks，简称 AOFs）**来加速攻击活动，重点针对**非生产环境**（预发布、开发、测试和质量保证站点），这些环境往往缺乏应用于生产系统的边缘防御、监控、补丁更新或访问控制。[17] Cloudflare 建议将非生产域名纳入生产级保护或基于身份验证的边缘鉴权之下。[17] 2026-12-24，CNBC 引用了 Cloudflare 的公告，并援引安全专家的警告称，AI 加速的攻击可能在2027年造成更大破坏。[20]
 
 ## 常见问题
 
-### Cloudflare Pro 方案的价格是多少？
+### Cloudflare Pro 套餐多少钱？
 
-截至 2026-11-21，Cloudflare 定价页面显示 Pro 方案按年计费为每月 20 美元，按月计费为每月 25 美元。Business 方案按年计费为每月 200 美元，按月计费为每月 250 美元。Free 方案为 0 美元，最高级别的 Contract 方案采用按年计费的定制报价。 [5]
+截至2026-11-21，Cloudflare 定价页面显示，专业版（Pro）套餐按年计费为每月20美元，按月计费为每月25美元。商业版（Business）套餐按年计费为每月200美元，按月计费为每月250美元。免费版（Free）为0美元，最高级别为合同版（Contract），采用按年计费的定制定价。 [5]
 
-### Cloudflare R2 是否收取出站流量费？
+### Cloudflare R2 收取出站流量费吗？
 
-不收取。截至 2026-11-21，Cloudflare R2 定价页面明确声明所有存储类别均不收取出站带宽费用。R2 按存储容量（Standard 存储每 GB-月 0.015 美元）以及 Class A 和 Class B 操作计费，连接到存储桶的其他计量服务可能会单独收费。 [8]
+不收取。截至2026-11-21，Cloudflare R2 定价页面声明所有存储类别均不收取出站带宽费用。R2 按存储空间（标准存储为每 GB-月 0.015美元）以及A类和B类操作收费，连接到存储桶的其他计量服务可能会单独收费。 [8]
 
-### Cloudflare Workers 免费方案有哪些限额？
+### Cloudflare Workers 免费版有哪些限制？
 
-截至 2026-11-21，Workers Free 方案允许每日 100,000 次请求、每次调用 10 毫秒 CPU 时间、128 MB 内存以及每次请求 50 次子请求。Workers Paid 方案每月最低收费 5 美元，包含每月 1,000 万次请求和 3,000 万 CPU 毫秒。 [6][7]
+截至2026-11-21，Workers 免费版每天允许100,000次请求、每次调用10毫秒 CPU 时间、128 MB 内存以及每次请求50个子请求。Workers 付费版每月最低收费5美元，每月包含1,000万次请求和3,000万 CPU 毫秒。 [6][7]
 
-### Cloudflare 是否默认拦截 AI 爬虫？
+### Cloudflare 默认拦截 AI 爬虫吗？
 
-2025 年 7 月 1 日，Cloudflare 宣布所有新域名在注册时都将被询问是否允许 AI 爬虫。2026 年 7 月 1 日，该公司为所有方案增加了独立的 Search、Agent 和 Training 控制选项，并宣布自 2026 年 9 月 15 日起，新域名在展示广告的页面上将默认拦截 Training 和 Agent 流量，同时允许 Search 流量。网站所有者可以修改这些设置。 [11][14]
+2025年7月1日，Cloudflare 宣布每个新域名在注册时都会被询问是否允许 AI 爬虫。2026年7月1日，公司为所有套餐新增了独立的“搜索”（Search）、“智能体”（Agent）和“训练”（Training）控制项，并宣布自2026年9月15日起，新域名将在展示广告的页面上默认拦截“训练”和“智能体”流量，同时允许“搜索”流量。网站所有者可以更改这些设置。 [11][14]
 
 ### Cloudflare 是否通过了 SOC 2 和 ISO 27001 认证？
 
-截至 2026-11-21，Cloudflare 的合规资源页面列出了 SOC 2 Type II、ISO 27001:2022、ISO 27701:2019、PCI DSS 4.0 和 FedRAMP High 等多项认证与鉴证。Cloudflare 说明相关合规证明文档可通过其控制台获取。 [9]
+截至2026-11-21，Cloudflare 的合规资源页面列出了 SOC 2 Type II、ISO 27001:2022、ISO 27701:2019、PCI DSS 4.0 和 FedRAMP High 等多项认证与鉴证报告。Cloudflare 表示相关支持性合规文档可通过其控制台获取。 [9]
 
-### Cloudflare 的股票代码是什么？在哪个交易所上市？
+### Cloudflare 的股票代码是什么，在哪里上市？
 
-Cloudflare, Inc. 的 A 类普通股自 2019 年 9 月 13 日起在纽约证券交易所上市，股票代码为 NET。该公司以 CIK 0001477333 向美国证券交易委员会（SEC）提交申报文件。 [1][2]
+Cloudflare, Inc. 的A类普通股自2019年9月13日起在纽约证券交易所上市，股票代码为 NET。该公司在美国证券交易委员会（SEC）的申报 CIK 编号为 0001477333。 [1][2]
 
 ## 可引用的句子
 
-- Cloudflare, Inc. 以 CIK 0001477333 向美国证券交易委员会（SEC）提交申报文件。 [1]
-- Cloudflare 的 A 类普通股自 2019 年 9 月 13 日起在纽约证券交易所上市，股票代码为 NET。 [2]
-- Cloudflare 报告在截至 2025 年 12 月 31 日的财年中实现营收 21.679 亿美元。 [2]
-- 截至 2025 年 12 月 31 日，Cloudflare 拥有 5,156 名全职员工。 [2]
-- 截至 2026-11-21，Cloudflare 定价页面显示 Pro 方案按年计费为每月 20 美元，按月计费为每月 25 美元。 [5]
-- 截至 2026-11-21，Cloudflare Workers Free 方案允许每日 100,000 次请求及每次调用 10 毫秒 CPU 时间。 [6]
-- 截至 2026-11-21，Cloudflare R2 对任何存储类别均不收取出站带宽费用。 [8]
-- 2025 年 7 月 1 日，Cloudflare 宣布所有新域名在注册时都将被询问是否允许 AI 爬虫。 [11]
+- Cloudflare, Inc. 在美国证券交易委员会（SEC）的申报 CIK 编号为 0001477333。 [1]
+- Cloudflare 的A类普通股自2019年9月13日起在纽约证券交易所上市，股票代码为 NET。 [2]
+- Cloudflare 报告截至2025年12月31日财年的营收为21.679亿美元。 [2]
+- 截至2025年12月31日，Cloudflare 拥有5,156名全职员工。 [2]
+- 截至2026-11-21，Cloudflare 定价页面列出的专业版（Pro）套餐价格为按年计费每月20美元，或按月计费每月25美元。 [5]
+- 截至2026-11-21，Cloudflare Workers 免费版套餐允许每天100,000次请求和每次调用10毫秒的 CPU 时间。 [6]
+- 截至2026-11-21，Cloudflare R2 对任何存储类别均不收取出站带宽费用。 [8]
+- 2025年7月1日，Cloudflare 宣布每个新域名在注册时都会被询问是否允许 AI 爬虫。 [11]
 
 ## 时间线
 
 - 2009-07: Cloudflare, Inc. 在美国特拉华州注册成立。 [2]
 - 2009-11: Cloudflare 完成由 Venrock 和 Pelion Venture Partners 参与的 A 轮融资。 [10]
-- 2010-09-27: Cloudflare 在旧金山举办的 TechCrunch Disrupt 大会上公开发布。 [10]
-- 2019-09-13: Cloudflare 的 A 类普通股在纽约证券交易所上市，股票代码为 NET。 [2]
-- 2025-05: Cloudflare 发布 HTTP Message Signatures 提案及 Web Bot Auth 的 IETF 草案。 [13]
-- 2025-07-01: Cloudflare 宣布新域名在注册时将被询问是否允许 AI 爬虫，并宣布推出 pay per crawl 封闭测试版。 [11][12]
-- 2026-02-26: Cloudflare 提交 2025 财年 Form 10-K，报告营收 21.679 亿美元。 [1][2]
-- 2026-04-01: Alissa Starzak 接替 Douglas Kramer 出任 Cloudflare 首席法务官兼公司秘书。 [3]
-- 2026-05-07: Cloudflare 披露一项预计裁员约 20% 的重组计划。 [4]
-- 2026-07-01: Cloudflare 面向所有客户推出针对 AI 流量的 Search、Agent 和 Training 控制功能。 [14]
-- 2026-09-15: Cloudflare 宣布推出面向混合用途爬虫的 Disallow AI Training 设置。 [15]
+- 2010-09-27: Cloudflare 在旧金山 TechCrunch Disrupt 大会上公开上线。 [10]
+- 2019-09-13: Cloudflare 的A类普通股在纽约证券交易所上市，股票代码为 NET。 [2]
+- 2025-05: Cloudflare 发布其 HTTP 消息签名提案以及 Web Bot Auth 的 IETF 草案。 [13]
+- 2025-07-01: Cloudflare 宣布新域名在注册时会被询问是否允许 AI 爬虫，并宣布启动按爬取付费（pay per crawl）的非公开测试。 [11][12]
+- 2026-02-26: Cloudflare 提交2025财年 10-K 表格，报告营收为21.679亿美元。 [1][2]
+- 2026-04-01: 阿莉莎·斯塔扎克（Alissa Starzak）接替道格拉斯·克莱默（Douglas Kramer），出任 Cloudflare 首席法务官兼秘书。 [3]
+- 2026-05-07: Cloudflare 披露一项重组计划，预计裁减约20%的员工。 [4]
+- 2026-07-01: Cloudflare 面向所有客户推出针对 AI 流量的“搜索”、“智能体”和“训练”控制功能。 [14]
+- 2026-09-15: Cloudflare 推出针对混合用途爬虫的“禁止 AI 训练”（Disallow AI Training）设置。 [15]
+- 2026-12-22: 在针对非生产系统的 AI 驱动攻击浪潮中，Cloudflare 报告其公司内部追踪的 REACT 事件响应呼叫自2026-12-01以来激增 3,000%（此前平均每天处理1至2起真实攻击，具体请求总数未披露）。 [17][18][19]
 
 ## 来源
 
@@ -242,10 +249,14 @@ Cloudflare, Inc. 的 A 类普通股自 2019 年 9 月 13 日起在纽约证券�
 14. Your site, your rules: new AI traffic options for all customers. The Cloudflare Blog. 发布于 2026-07-01. https://blog.cloudflare.com/content-independence-day-ai-options/ (访问于 2026-11-21; tier 3: official site)
 15. Have it both ways: stay discoverable in search while disallowing AI training. The Cloudflare Blog. 发布于 2026-09-15. https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/ (访问于 2026-11-21; tier 3: official site)
 16. Cloudflare Global Network | Data Center Locations | Cloudflare. Cloudflare. https://www.cloudflare.com/network/ (访问于 2026-11-21; tier 3: official site)
+17. Lessons from the front lines: Defending against AI-powered cyber attacks. The Cloudflare Blog. 发布于 2026-12-22. https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks (访问于 2026-12-25; tier 3: official site)
+18. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. TechCrunch. 发布于 2026-12-23. https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ (访问于 2026-12-25; tier 2: academic or news)
+19. Cloudflare Says Cyberattack Help Requests Jumped 3,000%. Business Insider. 发布于 2026-12-24. https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12 (访问于 2026-12-25; tier 2: academic or news)
+20. AI is accelerating cyberattacks - experts warn of more damage in 2027. CNBC. 发布于 2026-12-24. https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html (访问于 2026-12-25; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "Cloudflare." 版本 01223bba, 2026-11-21. https://mimirwiki.com/zh/wiki/cloudflare
+Mimirwiki. "Cloudflare." 版本 494af520, 2026-12-25. https://mimirwiki.com/zh/wiki/cloudflare
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/cloudflare](https://mimirwiki.com/zh/wiki/cloudflare)

@@ -1,13 +1,13 @@
 ---
 title: "Cloudflare"
-subtitle: "US-amerikanisches Technologieunternehmen (NYSE: NET), das ein globales Netzwerk für Websicherheit, Leistungsoptimierung und Entwicklerdienste betreibt"
+subtitle: "US-amerikanisches Technologieunternehmen (NYSE: NET), das ein globales Netzwerk für Websicherheit, Performance und Entwicklerdienste betreibt"
 canonical_url: https://mimirwiki.com/de/wiki/cloudflare
 language: de
 page_class: entity
-revision_sha256: 3f45796e4da4e5e2350c996b94c827c711beb3cbd4d14956bfea3bfa073a4097
-date_modified: 2026-11-21
+revision_sha256: 22f07325b3d9dc5255f56b98f8196620744c962e29e4ad47b9681f4022ae6a8d
+date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 16
+source_count: 20
 alternates:
   md: https://mimirwiki.com/de/wiki/cloudflare.md
   txt: https://mimirwiki.com/de/wiki/cloudflare.txt
@@ -31,198 +31,205 @@ translations:
 
 # Cloudflare
 
-> Cloudflare, Inc. ist ein Technologieunternehmen mit Sitz in San Francisco und dem Börsenkürzel NET an der New York Stock Exchange. Sein globales Netzwerk bietet CDN, DNS, DDoS-Schutz, eine Web Application Firewall, Zero Trust sowie serverlose Entwicklerdienste wie Workers und R2. Im Form 10-K für das Geschäftsjahr 2025 weist Cloudflare 2.167,9 Millionen US-Dollar Umsatz und 5.156 Vollzeitbeschäftigte aus.
+> Cloudflare, Inc. ist ein in San Francisco ansässiges Technologieunternehmen, das an der New York Stock Exchange unter dem Kürzel NET notiert ist. Es betreibt ein globales Netzwerk, das CDN, DNS, DDoS-Schutz, Web Application Firewall, Zero Trust sowie serverlose Entwicklerdienste wie Workers und R2 bereitstellt. Laut Form 10-K betrug der Umsatz im Geschäftsjahr 2025 2.167,9 Mio. US-Dollar bei 5.156 Vollzeitbeschäftigten.
 
-Cloudflare, Inc. ist ein US-amerikanisches Technologieunternehmen, das im Juli 2009 in Delaware gegründet wurde und seinen Hauptsitz in San Francisco, Kalifornien, hat. Das Unternehmen betreibt ein globales Netzwerk, über das es Dienste für Anwendungssicherheit und Leistungsoptimierung, eine SASE-Plattform und eine Entwicklerplattform mit Cloudflare Workers und dem Objektspeicher R2 anbietet. Seine Stammaktien der Klasse A sind seit dem 13. September 2019 unter dem Kürzel NET an der New York Stock Exchange notiert. Für das am 31. Dezember 2025 abgeschlossene Geschäftsjahr meldete Cloudflare einen Umsatz von 2.167,9 Millionen US-Dollar und 5.156 Vollzeitbeschäftigte. Cloudflare veröffentlicht die Preise der Tarife Free, Pro und Business und bietet daneben den Tarif Contract mit individuell vereinbarten Preisen an.
+Cloudflare, Inc. ist ein US-amerikanisches Technologieunternehmen, das im Juli 2009 in Delaware gegründet wurde und seinen Hauptsitz in San Francisco, Kalifornien, hat. Es betreibt ein globales Netzwerk zur Bereitstellung von Anwendungssicherheits- und Performance-Diensten, eine SASE-Plattform sowie eine Entwicklerplattform, die Cloudflare Workers und den Objektspeicher R2 umfasst. Die Stammaktien der Klasse A sind seit dem 13. September 2019 an der New York Stock Exchange unter dem Börsenkürzel NET notiert. Für das am 31. Dezember 2025 endende Geschäftsjahr meldete Cloudflare einen Umsatz von 2.167,9 Mio. US-Dollar und 5.156 Vollzeitbeschäftigte. Cloudflare bietet die Tarife Free, Pro und Business mit öffentlichen Preisen sowie eine individuell bepreiste Tarifstufe Contract an.
 
 **Auch bekannt als:** Cloudflare, Inc., NYSE: NET
 
 ## Wichtige Fakten
 
-- **Börsennotierung:** NYSE: NET, seit dem 13. September 2019 [2]
-- **Umsatz im Geschäftsjahr 2025:** 2.167,9 Millionen US-Dollar (Stand 2025-12-31) [2]
+- **Börsennotierung:** NYSE: NET, notiert seit 13.09.2019 [2]
+- **Umsatz, Geschäftsjahr 2025:** 2.167,9 Mio. US-Dollar (Stand 2025-12-31) [2]
 - **Vollzeitbeschäftigte:** 5.156 (Stand 2025-12-31) [2]
 - **Preis des Pro-Tarifs:** 20 US-Dollar pro Monat bei jährlicher Abrechnung oder 25 US-Dollar pro Monat bei monatlicher Abrechnung (Stand 2026-11-21) [5]
-- **Nutzungslimits von Workers Free:** 100.000 Anfragen pro Tag, 10 ms CPU-Zeit pro Aufruf (Stand 2026-11-21) [6]
+- **Limit im Tarif Workers Free:** 100.000 Anfragen pro Tag, 10 ms CPU-Zeit pro Aufruf (Stand 2026-11-21) [6]
 
 ## Grunddaten
 
-- **Offizieller Firmenname:** Cloudflare, Inc. [1]
-- **Börsennotierung:** New York Stock Exchange: NET (Stammaktien der Klasse A), seit dem 13. September 2019 [2]
-- **SEC CIK:** 0001477333 [1]
-- **Ort und Datum der Gründung:** Delaware, Vereinigte Staaten, Juli 2009 [2]
+- **Rechtlicher Name:** Cloudflare, Inc. [1]
+- **Börsennotierung:** New York Stock Exchange: NET (Stammaktien der Klasse A), seit 13.09.2019 [2]
+- **SEC-CIK:** 0001477333 [1]
+- **Eingetragen:** Delaware, Vereinigte Staaten, Juli 2009 [2]
 - **Hauptsitz:** 101 Townsend Street, San Francisco, Kalifornien 94107, Vereinigte Staaten [2]
-- **Gründungsjahr:** 2009 [10]
-- **Gründungsteam:** Matthew Prince, Michelle Zatlyn, Lee Holloway [10]
-- **Unternehmensleitung:** Matthew Prince (Chief Executive Officer), Michelle Zatlyn (President), Thomas Seifert (Chief Financial Officer), Alissa Starzak (Chief Legal Officer und Secretary) (Stand 2026-04-01) [3]
-- **Umsatz im Geschäftsjahr 2025:** 2.167,9 Millionen US-Dollar (Stand 2025-12-31) [2]
-- **Nettoverlust im Geschäftsjahr 2025:** 102,3 Millionen US-Dollar (Stand 2025-12-31) [2]
+- **Gegründet:** 2009 [10]
+- **Gründer:** Matthew Prince, Michelle Zatlyn, Lee Holloway [10]
+- **Geschäftsführung:** Matthew Prince (Chief Executive Officer), Michelle Zatlyn (President), Thomas Seifert (Chief Financial Officer), Alissa Starzak (Chief Legal Officer and Secretary) (Stand 2026-04-01) [3]
+- **Umsatz, Geschäftsjahr 2025:** 2.167,9 Mio. US-Dollar (Stand 2025-12-31) [2]
+- **Nettoverlust, Geschäftsjahr 2025:** 102,3 Mio. US-Dollar (Stand 2025-12-31) [2]
 - **Vollzeitbeschäftigte:** 5.156 (Stand 2025-12-31) [2]
-- **Netzwerk:** Mehr als 330 Städte in über 125 Ländern laut dem am 26. Februar 2026 eingereichten Form 10-K [2]
+- **Netzwerk:** Mehr als 330 Städte in über 125 Ländern, gemäß dem am 26.02.2026 eingereichten Form 10-K [2]
 
-## Unternehmensdaten und SEC-Berichte von Cloudflare
+## Unternehmensregister und SEC-Einreichungen von Cloudflare
 
-Cloudflare, Inc. ist bei der US-Börsenaufsicht (U.S. Securities and Exchange Commission, SEC) unter dem Central Index Key (CIK) 0001477333 registriert. Als Gründungsstaat ist Delaware eingetragen, das Geschäftsjahr endet am 31. Dezember, und die Branchenklassifikation nach Standard Industrial Classification lautet 7372 (Standardsoftware).[1] Cloudflare wurde im Juli 2009 in Delaware gegründet. Die Hauptverwaltung befindet sich in der 101 Townsend Street, San Francisco, Kalifornien 94107.[2] In seiner offiziellen Unternehmensgeschichte nennt Cloudflare 2009 als Gründungsjahr und Matthew Prince, Michelle Zatlyn und Lee Holloway als Gründungsteam. Demnach wurde der Dienst am 27. September 2010 auf der Konferenz TechCrunch Disrupt in San Francisco öffentlich vorgestellt.[10]
+Cloudflare, Inc. ist bei der US-Börsenaufsichtsbehörde (U.S. Securities and Exchange Commission, SEC) unter dem Central Index Key (CIK) 0001477333 registriert, mit Delaware als Gründungsbundesstaat, einem am 31. Dezember endenden Geschäftsjahr und dem Standard-Industrial-Classification-Code 7372 (Standardsoftware / Prepackaged Software).[1] Cloudflare wurde im Juli 2009 in Delaware eingetragen; der Hauptsitz der Geschäftsleitung befindet sich in der 101 Townsend Street, San Francisco, Kalifornien 94107.[2] In der offiziellen Unternehmensgeschichte von Cloudflare wird 2009 als Gründungsjahr angegeben, Matthew Prince, Michelle Zatlyn und Lee Holloway werden als Gründer genannt, und der öffentliche Start des Dienstes wird auf den 27. September 2010 auf der Konferenz TechCrunch Disrupt in San Francisco datiert.[10]
 
-Die Stammaktien der Klasse A von Cloudflare sind seit dem 13. September 2019 unter dem Kürzel NET an der New York Stock Exchange notiert.[2] Cloudflare hat zwei Klassen von Stammaktien. Aktien der Klasse B gewähren zehn Stimmen je Aktie, Aktien der Klasse A eine Stimme je Aktie.[2]
+Die Stammaktien der Klasse A von Cloudflare sind seit dem 13. September 2019 an der New York Stock Exchange unter dem Symbol NET notiert.[2] Cloudflare verfügt über zwei Klassen von Stammaktien: Aktien der Klasse B gewähren zehn Stimmen pro Aktie und Aktien der Klasse A eine Stimme pro Aktie.[2]
 
-Der jüngste Jahresbericht von Cloudflare ist das Form 10-K für das am 31. Dezember 2025 abgeschlossene Geschäftsjahr 2025. In [SEC EDGAR](https://mimirwiki.com/de/wiki/sec-edgar) ist der 26. Februar 2026 als Einreichungsdatum verzeichnet.[1] Der Bericht enthält die folgenden Kennzahlen.[2]
+Der jüngste Geschäftsbericht von Cloudflare ist das Formular 10-K (Form 10-K) für das am 31. Dezember 2025 beendete Geschäftsjahr (Geschäftsjahr 2025), das laut [SEC EDGAR](https://mimirwiki.com/de/wiki/sec-edgar) am 26. Februar 2026 eingereicht wurde.[1] Darin werden die folgenden Kennzahlen ausgewiesen.[2]
 
 | Kennzahl | Wert für das Geschäftsjahr 2025 |
 | --- | --- |
-| Umsatz | 2.167,9 Millionen US-Dollar, 30 % mehr als im Geschäftsjahr 2024 |
-| Nettoverlust | 102,3 Millionen US-Dollar |
-| Vollzeitbeschäftigte zum 31. Dezember 2025 | 5.156, davon 2.452 außerhalb der Vereinigten Staaten |
-| Zahlende Kunden zum 31. Dezember 2025 | Rund 332.000 in mehr als 190 Ländern |
+| Umsatz | 2.167,9 Mio. US-Dollar, ein Anstieg um 30 % gegenüber dem Geschäftsjahr 2024 |
+| Nettoverlust | 102,3 Mio. US-Dollar |
+| Vollzeitbeschäftigte zum 31.12.2025 | 5.156, davon 2.452 außerhalb der Vereinigten Staaten |
+| Zahlende Kunden zum 31.12.2025 | Rund 332.000 in mehr als 190 Ländern |
 
-Die Beschäftigtenzahl zum Jahresende 2025 stammt aus der Zeit vor dem am 7. Mai 2026 bekannt gegebenen Restrukturierungsplan. Cloudflare rechnete im Rahmen dieses Plans mit einem Personalabbau um etwa 20 % und mit Aufwendungen von 140 bis 150 Millionen US-Dollar.[4]
+Die Mitarbeiterzahl von Cloudflare zum Jahresende 2025 bezieht sich auf den Zeitraum vor einem am 7. Mai 2026 offengelegten Restrukturierungsplan, im Rahmen dessen Cloudflare erwartete, seine Belegschaft um rund 20 % zu reduzieren und Aufwendungen in Höhe von 140 Mio. bis 150 Mio. US-Dollar zu verbuchen.[4]
 
-Zum 1. April 2026 führte Cloudflare im Form 10-K/A vier Mitglieder der Unternehmensleitung auf. Matthew Prince war Chief Executive Officer und gemeinsamer Vorsitzender des Board of Directors, Michelle Zatlyn war President und gemeinsame Vorsitzende des Board of Directors, Thomas Seifert war Chief Financial Officer und Alissa Starzak war Chief Legal Officer und Secretary.[3] Alissa Starzak übernahm die Funktion am 1. April 2026, nachdem Douglas Kramer sein Amt als Chief Legal Officer mit Wirkung zum 31. März 2026 niedergelegt hatte.[3]
+Zum 1. April 2026 führte das Form 10-K/A von Cloudflare vier leitende Angestellte (Executive Officers) auf: Matthew Prince (Chief Executive Officer und Co-Chair of the Board of Directors), Michelle Zatlyn (President und Co-Chair of the Board of Directors), Thomas Seifert (Chief Financial Officer) und Alissa Starzak (Chief Legal Officer and Secretary).[3] Alissa Starzak trat die Position am 1. April 2026 an, nachdem Douglas Kramer mit Wirkung zum 31. März 2026 als Chief Legal Officer zurückgetreten war.[3]
 
-## Tarife und Preise für die Anwendungsdienste von Cloudflare
+## Tarifpreise für Anwendungsdienste von Cloudflare
 
-Cloudflare führt auf seiner Preisseite im Tab „Network & CDN“ vier Tarife für Anwendungsdienste auf: Free, Pro, Business und Contract.[5] Mit Stand vom 21. November 2026 nennt die Seite die folgenden Preise in US-Dollar.[5]
+Cloudflare veröffentlicht auf seiner Preisseite unter dem Reiter „Network & CDN“ vier Tarife für Anwendungsdienste: Free, Pro, Business und Contract.[5] Mit Stand vom 21.11.2026 führt die Seite die folgenden Preise in US-Dollar auf.[5]
 
-| Tarif | Angegebener Preis | Abrechnung | Von Cloudflare genannter Einsatzzweck |
+| Tarif | Angegebener Preis | Abrechnungsbedingungen | Von Cloudflare genannter Verwendungszweck |
 | --- | --- | --- | --- |
-| Free | 0 US-Dollar pro Monat | Kostenlos | Private Projekte oder Hobbyprojekte |
-| Pro | 20 US-Dollar pro Monat | Jährliche Abrechnung, bei monatlicher Abrechnung 25 US-Dollar pro Monat | Professionelle Websites |
-| Business | 200 US-Dollar pro Monat | Jährliche Abrechnung, bei monatlicher Abrechnung 250 US-Dollar pro Monat | Kleine Unternehmen, die online tätig sind |
-| Contract | Individuell vereinbart | Jährliche Abrechnung | Geschäftskritische Anwendungen |
+| Free | 0 US-Dollar pro Monat | Kostenlos | Persönliche oder Hobby-Projekte |
+| Pro | 20 US-Dollar pro Monat | Jährliche Abrechnung; 25 US-Dollar pro Monat bei monatlicher Abrechnung | Professionelle Websites |
+| Business | 200 US-Dollar pro Monat | Jährliche Abrechnung; 250 US-Dollar pro Monat bei monatlicher Abrechnung | Online tätige Kleinunternehmen |
+| Contract | Individuell | Jährliche Abrechnung | Geschäftskritische Anwendungen |
 
-Bei Cloudflare Pro und Business hängt der Preis vom Abrechnungszeitraum ab. Bei monatlicher Abrechnung liegt der angegebene Monatspreis für Pro um 5 US-Dollar und für Business um 50 US-Dollar über dem jeweiligen Monatspreis bei jährlicher Abrechnung.[5] Für den Tarif Contract veröffentlicht Cloudflare keinen Preis. Der Link auf der Preisseite führt zu den Angeboten für Großunternehmen.[5] Laut Tarifvergleich umfassen alle vier Tarife DNS, DDoS-Schutz ohne Mengenbegrenzung, ein [Content Delivery Network](https://mimirwiki.com/de/wiki/content-delivery-network) (CDN), ein Universal-SSL-Zertifikat und eine Web Application Firewall (WAF). Eine vertragliche Zusicherung von 100 % Verfügbarkeit (Service Level Agreement, SLA) ist nur für Business und Contract aufgeführt.[5]
+Die Preise für Cloudflare Pro und Business unterscheiden sich je nach Abrechnungszeitraum: Der angegebene Preis bei monatlicher Abrechnung liegt bei Pro um 5 US-Dollar pro Monat und bei Business um 50 US-Dollar pro Monat über dem Preis bei jährlicher Abrechnung.[5] Für die Tarifstufe Contract ist kein Preis veröffentlicht; der zugehörige Link auf der Preisseite führt zur Seite für Enterprise-Pakete von Cloudflare.[5] Der Tarifvergleich auf derselben Seite weist DNS, unbegrenzten DDoS-Schutz (unmetered DDoS protection), ein [Content Delivery Network](https://mimirwiki.com/de/wiki/content-delivery-network) (CDN), ein Universal-SSL-Zertifikat sowie eine Web Application Firewall (WAF) als Bestandteile aller vier Tarife aus und führt ein Service Level Agreement mit 100 % Verfügbarkeit ausschließlich für die Stufen Business und Contract auf.[5]
 
-Mit Stand vom 21. November 2026 führt die Preisseite auch drei Tarife für SASE und Zero Trust auf: Free für 0 US-Dollar mit einer Obergrenze von 50 Nutzern, Pay-as-you-go für 7 US-Dollar pro Nutzer und Monat und Contract mit einem individuell vereinbarten Jahrespreis pro Nutzer.[5]
+Auf der Preisseite von Cloudflare werden mit Stand vom 21.11.2026 außerdem drei Tarife für SASE und Zero Trust aufgeführt: Free für 0 US-Dollar mit einem Limit von 50 Nutzern, Pay-as-you-go für 7 US-Dollar pro Nutzer und Monat sowie Contract mit einem individuellen Jahrespreis pro Nutzer.[5]
 
-## Tarife, Nutzungslimits und Preise von Cloudflare Workers
+## Tarife, Limits und Preise von Cloudflare Workers
 
-[Cloudflare Workers](https://mimirwiki.com/de/wiki/cloudflare-workers) ist der Dienst zur serverlosen Codeausführung auf der Entwicklerplattform von Cloudflare. Er ist in den Tarifen Workers Free und Workers Paid verfügbar. Für Workers Paid fällt eine Mindestgebühr von 5 US-Dollar pro Konto und Monat an.[6] Bei Workers Paid gilt das Abrechnungsmodell „Standard“. Abgerechnet werden die Anzahl der Anfragen und die CPU-Zeit. Für die Ausführungsdauer fallen keine Gebühren an, und für ausgehende Datenübertragungen (Egress) oder Bandbreite entstehen keine zusätzlichen Gebühren.[6] Die folgenden Angaben stammen aus der Cloudflare-Dokumentation vom 21. November 2026. Die Angaben zur Abrechnung stammen von der Workers-Preisseite, die Nutzungsgrenzen von der Seite zu den Workers-Limits.[6][7]
+[Cloudflare Workers](https://mimirwiki.com/de/wiki/cloudflare-workers) ist das Serverless-Compute-Produkt der Entwicklerplattform von Cloudflare und wird in einem Tarif Workers Free sowie in einem Tarif Workers Paid mit einer Mindestgebühr von 5 US-Dollar pro Konto und Monat angeboten.[6] Die Nutzung von Workers Paid folgt dem Standard-Nutzungsmodell, bei dem nach Anzahl der Anfragen und nach CPU-Zeit abgerechnet wird, ohne Gebühren für die Laufzeitdauer und ohne zusätzliche Kosten für Datenübertragung (Egress) oder Bandbreite.[6] Die nachstehenden Zahlen wurden am 21.11.2026 der Dokumentation von Cloudflare entnommen; die Preiszeilen stammen von der Workers-Preisseite und die Limitzeilen von der Workers-Limitseite.[6][7]
 
-| Kennzahl | Workers Free | Workers Paid |
+| Merkmal | Workers Free | Workers Paid |
 | --- | --- | --- |
-| Anfragen | 100.000 pro Tag | 10 Millionen pro Monat inklusive, danach 0,30 US-Dollar je weitere Million |
-| CPU-Zeit | 10 ms pro Aufruf | 30 Millionen ms CPU-Zeit pro Monat inklusive, danach 0,02 US-Dollar je weitere Million ms CPU-Zeit |
+| Anfragen | 100.000 pro Tag | 10 Mio. pro Monat inklusive, danach 0,30 US-Dollar pro weitere Million |
+| CPU-Zeit | 10 ms pro Aufruf | 30 Mio. CPU-ms pro Monat inklusive, danach 0,02 US-Dollar pro weitere Million CPU-ms |
 | Maximale CPU-Zeit pro HTTP-Anfrage | 10 ms | 5 Minuten (Standardwert 30 Sekunden) |
-| Arbeitsspeicher pro Isolat | 128 MB | 128 MB |
-| Unteranfragen pro Anfrage | 50 | 10.000 |
-| Größe pro Worker | 64 MiB | 64 MiB |
+| Arbeitsspeicher pro Isolate | 128 MB | 128 MB |
+| Unteranfragen (Subrequests) pro Anfrage | 50 | 10.000 |
+| Worker-Größe | 64 MiB | 64 MiB |
 | Workers pro Konto | 100 | 500 |
 | Cron Triggers pro Konto | 5 | 1.000 |
 
-Das Tageslimit für Anfragen bei Cloudflare Workers Free wird um Mitternacht UTC zurückgesetzt. Überschreitet ein Worker dieses Limit, gibt Cloudflare den Fehler 1027 zurück.[7] Unteranfragen, die ein Worker auslöst, stellt Cloudflare nicht in Rechnung.[6]
+Das tägliche Anfragelimit von Cloudflare Workers Free wird um Mitternacht UTC zurückgesetzt; überschreitet ein Worker dieses Limit, gibt Cloudflare den Fehler Error 1027 zurück.[7] Unteranfragen (Subrequests), die ein Worker ausführt, stellt Cloudflare nicht in Rechnung.[6]
 
-Cloudflare veröffentlicht seine Entwicklerdokumentation auch in Formaten für den automatisierten Abruf. Mit Stand vom 21. November 2026 verweisen die Seiten der Workers-Dokumentation auf einen Index im Format [llms.txt](https://mimirwiki.com/de/wiki/llms-txt), eine Datei namens `llms-full.txt` und eine Markdown-Fassung der jeweiligen Seite. Über die Navigation der Dokumentation sind außerdem Cloudflares Server für das [Model Context Protocol](https://mimirwiki.com/de/wiki/model-context-protocol) auf GitHub verlinkt.[6]
+Die Entwicklerdokumentation von Cloudflare wird auch in Formaten veröffentlicht, die für automatisierte Lesesysteme vorgesehen sind: Mit Stand vom 21.11.2026 verlinken die Dokumentationsseiten von Workers auf einen [llms.txt](https://mimirwiki.com/de/wiki/llms-txt)-Index, eine Datei `llms-full.txt` sowie eine Markdown-Variante jeder Seite, und die Dokumentationsnavigation verweist auf die Server für das [Model Context Protocol](https://mimirwiki.com/de/wiki/model-context-protocol) von Cloudflare auf GitHub.[6]
 
 ## Preise für Cloudflare R2, D1, Workers KV, Queues und Durable Objects
 
-[Cloudflare R2](https://mimirwiki.com/de/wiki/cloudflare-r2) ist der Objektspeicherdienst von Cloudflare. Laut seiner Preisseite fallen in keiner Speicherklasse Gebühren für ausgehende Bandbreite an.[8] R2 rechnet nach dem gespeicherten Datenvolumen und nach Vorgängen in zwei Abrechnungsklassen ab. Eine Abrufgebühr fällt nur in der Speicherklasse Infrequent Access an.[8] Die folgenden Preise wurden am 21. November 2026 abgerufen.[8]
+[Cloudflare R2](https://mimirwiki.com/de/wiki/cloudflare-r2) ist der Objektspeicherdienst von Cloudflare; laut Preisseite fallen in keiner Speicherklasse Gebühren für ausgehende Bandbreite (Egress) an.[8] R2 rechnet nach dem gespeicherten Datenvolumen sowie nach zwei Klassen von Operationen ab, wobei eine Datenabrufgebühr nur für die Speicherklasse Infrequent Access erhoben wird.[8] Die unten aufgeführten Preise wurden am 21.11.2026 abgelesen.[8]
 
-| Abrechnungsposten für R2 | Standard | Infrequent Access |
+| R2-Position | Standard-Speicher (Standard storage) | Speicher für seltenen Zugriff (Infrequent Access storage) |
 | --- | --- | --- |
-| Speicher | 0,015 US-Dollar pro GB und Monat | 0,01 US-Dollar pro GB und Monat |
-| Vorgänge der Klasse A | 4,50 US-Dollar pro Million Anfragen | 9,00 US-Dollar pro Million Anfragen |
-| Vorgänge der Klasse B | 0,36 US-Dollar pro Million Anfragen | 0,90 US-Dollar pro Million Anfragen |
-| Datenabruf | Kostenlos | 0,01 US-Dollar pro GB |
-| Ausgehende Datenübertragung ins Internet | Kostenlos | Kostenlos |
+| Speicherplatz | 0,015 US-Dollar pro GB-Monat | 0,01 US-Dollar pro GB-Monat |
+| Operationen der Klasse A | 4,50 US-Dollar pro Million Anfragen | 9,00 US-Dollar pro Million Anfragen |
+| Operationen der Klasse B | 0,36 US-Dollar pro Million Anfragen | 0,90 US-Dollar pro Million Anfragen |
+| Datenabruf | Keiner | 0,01 US-Dollar pro GB |
+| Ausgehender Datenverkehr (Egress) ins Internet | Kostenlos | Kostenlos |
 
-Das kostenlose Kontingent von Cloudflare R2 umfasst monatlich 10 GB Speicher, 1 Million Anfragen der Klasse A und 10 Millionen Anfragen der Klasse B. Es gilt ausschließlich für die Speicherklasse Standard.[8] Cloudflare weist darauf hin, dass für andere verbrauchsabhängig abgerechnete Dienste, die mit einem R2-Bucket verbunden sind, separate Gebühren anfallen können.[8]
+Das kostenlose Kontingent (Free Tier) von Cloudflare R2 umfasst 10 GB-Monate Speicherplatz, 1 Million Anfragen der Klasse A sowie 10 Millionen Anfragen der Klasse B pro Monat und gilt ausschließlich für Standard-Speicher.[8] Cloudflare weist darauf hin, dass andere nutzungsabhängig abgerechnete Dienste, die mit einem R2-Bucket verbunden sind, gesonderte Gebühren erheben können.[8]
 
-Die Preise für die übrigen Datendienste seiner Entwicklerplattform veröffentlicht Cloudflare auf der Workers-Preisseite.[6] Am 21. November 2026 waren dort die folgenden Kontingente und Preise aufgeführt.[6]
+Die Preise für die weiteren Datenprodukte seiner Entwicklerplattform führt Cloudflare auf der Workers-Preisseite auf.[6] Am 21.11.2026 waren dort die folgenden Inklusivkontingente und Tarife angegeben.[6]
 
-| Produkt und Abrechnungseinheit | Workers Free | Workers Paid |
+| Produkt und Metrik | Workers Free | Workers Paid |
 | --- | --- | --- |
-| D1: gelesene Zeilen | 5 Millionen pro Tag | 25 Milliarden pro Monat inklusive, danach 0,001 US-Dollar pro Million Zeilen |
-| D1: geschriebene Zeilen | 100.000 pro Tag | 50 Millionen pro Monat inklusive, danach 1,00 US-Dollar pro Million Zeilen |
-| D1: Speicher | Insgesamt 5 GB | 5 GB inklusive, danach 0,75 US-Dollar pro GB und Monat |
-| Workers KV: gelesene Schlüssel | 100.000 pro Tag | 10 Millionen pro Monat inklusive, danach 0,50 US-Dollar pro Million |
-| Workers KV: geschriebene Schlüssel | 1.000 pro Tag | 1 Million pro Monat inklusive, danach 5,00 US-Dollar pro Million |
-| Workers KV: gespeicherte Daten | 1 GB | 1 GB inklusive, danach 0,50 US-Dollar pro GB und Monat |
-| Queues: Standardvorgänge | 10.000 pro Tag | 1 Million pro Monat inklusive, danach 0,40 US-Dollar pro Million |
-| Durable Objects: Anfragen | 100.000 pro Tag | 1 Million pro Monat inklusive, danach 0,15 US-Dollar pro Million |
-| Durable Objects: Ausführungsdauer | 13.000 GB-s pro Tag | 400.000 GB-s pro Monat inklusive, danach 12,50 US-Dollar pro Million GB-s |
+| D1 gelesene Zeilen | 5 Mio. pro Tag | 25 Mrd. pro Monat inklusive, danach 0,001 US-Dollar pro Million Zeilen |
+| D1 geschriebene Zeilen | 100.000 pro Tag | 50 Mio. pro Monat inklusive, danach 1,00 US-Dollar pro Million Zeilen |
+| D1 Speicherplatz | 5 GB insgesamt | 5 GB inklusive, danach 0,75 US-Dollar pro GB-Monat |
+| Workers KV gelesene Schlüssel | 100.000 pro Tag | 10 Mio. pro Monat inklusive, danach 0,50 US-Dollar pro Million |
+| Workers KV geschriebene Schlüssel | 1.000 pro Tag | 1 Mio. pro Monat inklusive, danach 5,00 US-Dollar pro Million |
+| Workers KV gespeicherte Daten | 1 GB | 1 GB inklusive, danach 0,50 US-Dollar pro GB-Monat |
+| Queues Standardoperationen | 10.000 pro Tag | 1 Mio. pro Monat inklusive, danach 0,40 US-Dollar pro Million |
+| Durable Objects Anfragen | 100.000 pro Tag | 1 Mio. pro Monat inklusive, danach 0,15 US-Dollar pro Million |
+| Durable Objects Laufzeitdauer | 13.000 GB-s pro Tag | 400.000 GB-s pro Monat inklusive, danach 12,50 US-Dollar pro Million GB-s |
 
-Im Tarif Cloudflare Workers Free sind nur Durable Objects mit SQLite als Speicher-Backend verfügbar.[6] Laut Cloudflare fallen für D1 und Queues keine Gebühren für ausgehende Datenübertragungen (Egress) oder Bandbreite an.[6]
+Im Tarif Cloudflare Workers Free sind ausschließlich Durable Objects verfügbar, die das SQLite-Speicher-Backend verwenden.[6] Cloudflare gibt an, dass bei D1 und Queues keine Gebühren für Datenübertragung (Egress) oder Bandbreite anfallen.[6]
 
-## Reichweite des Cloudflare-Netzwerks und Compliance-Nachweise
+## Netzwerkpräsenz und Compliance-Zertifizierungen von Cloudflare
 
-Laut dem am 26. Februar 2026 eingereichten Form 10-K für das Geschäftsjahr 2025 erstreckt sich das Netzwerk von Cloudflare über mehr als 330 Städte in über 125 Ländern.[1][2] Am 21. November 2026 nannte die Netzwerkseite von Cloudflare in ihrer Übersicht mehr als 335 Städte, mehr als 125 Länder und mehr als 13.000 Netzwerkverbindungen. Die Liste der Rechenzentrumsstandorte auf derselben Seite war mit 348 Städten in 8 Regionen überschrieben.[16] Laut der Seite können 95 % der Menschen mit Internetzugang weltweit ein Cloudflare-Rechenzentrum innerhalb von 50 Millisekunden erreichen.[16]
+Das Netzwerk von Cloudflare wird im am 26. Februar 2026 eingereichten Form 10-K für das Geschäftsjahr 2025 als ein Netz beschrieben, das sich über mehr als 330 Städte in über 125 Ländern erstreckt.[1][2] Am 21.11.2026 zeigte die Netzwerkseite von Cloudflare als Eckdaten über 335 Städte, über 125 Länder und mehr als 13.000 Netzwerkzusammenschaltungen, während die Liste der Rechenzentrumsstandorte auf derselben Seite mit 348 Städten in 8 Regionen ausgewiesen war.[16] Auf der Seite heißt es zudem, dass sich 95 % der mit dem Internet verbundenen Weltbevölkerung innerhalb einer Latenz von 50 Millisekunden zu einem Cloudflare-Rechenzentrum befinden.[16]
 
-Cloudflare führt Zertifizierungen und Prüfbescheinigungen auf seiner Compliance-Seite auf. Die zugehörigen Nachweise sind nach Angaben des Unternehmens über das Cloudflare-Dashboard abrufbar.[9] Mit Stand vom 21. November 2026 nennt die Seite unter anderem die folgenden Einträge.[9]
+Cloudflare führt seine Zertifizierungen und Testate auf seiner Seite für Compliance-Ressourcen auf und gibt an, dass die zugehörigen Compliance-Nachweise über das Cloudflare-Dashboard abrufbar sind.[9] Mit Stand vom 21.11.2026 werden dort unter anderem die folgenden Nachweise aufgeführt.[9]
 
 | Eintrag | Beschreibung laut Cloudflare |
 | --- | --- |
-| SOC 2 Type II | Prüfbescheinigung zu Kontrollen für Sicherheit, Vertraulichkeit und Verfügbarkeit nach den AICPA Trust Services Criteria |
-| ISO 27001:2022 | Zertifizierung des Informationssicherheits-Managementsystems |
-| ISO 27701:2019 | Zertifizierung des Datenschutz-Managementsystems |
+| SOC 2 Type II | Testat über Kontrollen für Sicherheit, Vertraulichkeit und Verfügbarkeit gemäß den AICPA Trust Services Criteria |
+| ISO 27001:2022 | Zertifizierung für Informationssicherheits-Managementsysteme |
+| ISO 27701:2019 | Zertifizierung für Datenschutz-Informationsmanagementsysteme |
 | ISO 27018:2019 | Schutz personenbezogener Daten, die in der Cloud verarbeitet werden |
-| PCI DSS 4.0 | Konformitätsbescheinigung nach dem Payment Card Industry Data Security Standard |
+| PCI DSS 4.0 | Konformitätsbescheinigung nach dem Payment Card Industry Data Security Standard (Attestation of Compliance) |
 | FedRAMP High | Federal Risk and Authorization Management Program |
-| Korea ISMS | Zertifizierung des Informationssicherheits-Managementsystems nach dem ISMS-P-Programm der Korea Internet & Security Agency |
+| Korea ISMS | Zertifizierung für Informationssicherheits-Managementsysteme im Rahmen des von der Korea Internet & Security Agency verwalteten ISMS-P-Programms |
 
-Die Compliance-Seite von Cloudflare führt außerdem ISO 27017:2015, GovRAMP, C5:2020, ENS, IRAP, ISMAP, HIPAA, Cyber Essentials und CSA STAR auf.[9]
+Auf der Seite für Compliance-Ressourcen von Cloudflare werden außerdem ISO 27017:2015, GovRAMP, C5:2020, ENS, IRAP, ISMAP, HIPAA, Cyber Essentials und CSA STAR aufgeführt.[9]
 
-## Cloudflares Einstellungen für KI-Crawler und Web Bot Auth
+## Steuerung von KI-Crawlern und Web Bot Auth bei Cloudflare
 
-Cloudflare hat mehrere Einstellungen angekündigt, mit denen Websitebetreiber festlegen können, wie KI-Crawler auf Inhalte zugreifen, die über das Netzwerk des Unternehmens ausgeliefert werden.[11][14] Am 1. Juli 2025 kündigte Cloudflare an, dass bei der Registrierung jeder neuen Domain abgefragt werde, ob KI-Crawler zugelassen werden sollen. Cloudflare beschrieb die Änderung als standardmäßige Sperre für KI-Crawler, die ohne Erlaubnis oder Vergütung auf Inhalte zugreifen.[11]
+Cloudflare hat eine Reihe von Steuerungsfunktionen angekündigt, mit denen Website-Betreiber festlegen können, wie KI-Crawler auf Inhalte zugreifen, die über das Netzwerk von Cloudflare ausgeliefert werden.[11][14] Am 1. Juli 2025 gab Cloudflare bekannt, dass bei jeder neuen Domain bereits während der Registrierung abgefragt wird, ob KI-Crawler zugelassen werden sollen, und beschrieb diese Änderung als standardmäßige Blockierung von KI-Crawlern, die ohne Genehmigung oder Vergütung auf Inhalte zugreifen.[11]
 
-Am selben Tag kündigte Cloudflare eine geschlossene Betaversion von „pay per crawl“ an.[12] Bei diesem Modell legt der Websitebetreiber für die gesamte Domain einen einheitlichen Preis pro Anfrage fest. Ein Crawler signalisiert seine Zahlungsbereitschaft in den Anfrage-Headern oder erhält die HTTP-Antwort 402 Payment Required. Cloudflare fungiert dabei als vertraglicher Verkäufer (Merchant of Record).[12]
+Am selben Tag kündigte Cloudflare das Modell „Pay per Crawl“ in einer geschlossenen Beta-Phase (Private Beta) an.[12] Bei Pay per Crawl legt ein Website-Betreiber einen pauschalen Preis pro Anfrage für die gesamte Domain fest, woraufhin ein Crawler entweder seine Zahlungsabsicht in den Anfrage-Headern signalisiert oder eine Antwort mit dem Statuscode HTTP 402 Payment Required erhält; Cloudflare fungiert dabei als Vertragshändler (Merchant of Record).[12]
 
-[Web Bot Auth](https://mimirwiki.com/de/wiki/web-bot-auth) ist ein auf HTTP Message Signatures basierendes Verfahren zur Bot-Authentifizierung, mit dem Cloudflare die Identität von Crawlern und Agenten überprüft.[13] Im Mai 2025 veröffentlichte Cloudflare einen Vorschlag zur Identifizierung von Bots und Agenten mit HTTP Message Signatures sowie einen IETF-Entwurf für Web Bot Auth. Am 1. Juli 2025 kündigte Cloudflare an, HTTP Message Signatures in sein Verified Bots Program zu integrieren.[13] Ein Crawler, der an „pay per crawl“ teilnimmt, erzeugt ein Ed25519-Schlüsselpaar, veröffentlicht den öffentlichen Schlüssel in einem gehosteten Verzeichnis und signiert jede Anfrage mit HTTP Message Signatures.[12]
+[Web Bot Auth](https://mimirwiki.com/de/wiki/web-bot-auth) ist das auf HTTP Message Signatures basierende Verfahren zur Bot-Authentifizierung, mit dem Cloudflare die Identität von Crawlern und Agenten überprüft.[13] Cloudflare veröffentlichte im Mai 2025 einen Vorschlag zur Identifizierung von Bots und Agenten mittels HTTP Message Signatures zusammen mit einem IETF-Entwurf für Web Bot Auth und gab am 1. Juli 2025 die Integration von HTTP Message Signatures in sein Verified Bots Program bekannt.[13] Ein Crawler, der an Pay per Crawl teilnimmt, erzeugt ein Ed25519-Schlüsselpaar, veröffentlicht den öffentlichen Schlüssel in einem gehosteten Verzeichnis und signiert jede Anfrage mit HTTP Message Signatures.[12]
 
-Am 1. Juli 2026 führte Cloudflare Einstellungen für alle Kunden ein, einschließlich der Nutzer des kostenlosen Tarifs. Damit lassen sich KI-Zugriffe nach drei Nutzungsarten steuern: Search, Agent und Training.[14] In derselben Mitteilung erklärte Cloudflare, dass neue Domains ab dem 15. September 2026 Zugriffe der Kategorien Training und Agent auf Seiten mit Werbung standardmäßig blockieren würden. Zugriffe der Kategorie Search sollten weiterhin zugelassen bleiben.[14]
+Am 1. Juli 2026 führte Cloudflare für alle Kunden einschließlich des Free-Tarifs verfügbare Steuerungsoptionen ein, die KI-Datenverkehr nach drei Verhaltensweisen verwalten: Suche (Search), Agent (Agent) und Training (Training).[14] In derselben Ankündigung teilte Cloudflare mit, dass neue Domains ab dem 15. September 2026 auf Seiten mit Werbeanzeigen standardmäßig Datenverkehr für Training und Agent blockieren würden, während Search weiterhin erlaubt bliebe.[14]
 
-Am 15. September 2026 kündigte Cloudflare die Einstellung „Disallow AI Training“ an. Sie hinterlegt in `robots.txt` die Vorgabe, dass die Inhalte nicht für Trainingszwecke verwendet werden sollen, erlaubt weiterhin den Zugriff zu Suchzwecken für Mehrzweck-Crawler, die Cloudflare als „Accountable“ einstuft, und blockiert andere Trainingscrawler.[15] Die Mitteilung nennt Apple, Google und Microsoft als Betreiber, die diese Einstellung beachten oder sich dazu verpflichtet haben. Cloudflare kündigte außerdem an, die bisherige Option „Block AI Bots“ zugunsten der Einstellungen für Search, Training und Agent auslaufen zu lassen.[15]
+Am 15. September 2026 kündigte Cloudflare die Einstellung „Disallow AI Training“ an, die eine Präferenz gegen KI-Training in der Datei `robots.txt` veröffentlicht, gemischt genutzte Crawler, die Cloudflare als rechenschaftspflichtig (Accountable) einstuft, weiterhin für die Suche zulässt und andere Trainings-Crawler blockiert.[15] In der Ankündigung werden Apple, Google und Microsoft als Betreiber genannt, die diese Einstellung respektieren oder sich dazu verpflichtet haben, und es wird erklärt, dass die frühere Option „Block AI Bots“ zugunsten der Steuerungen für Search, Training und Agent eingestellt werde.[15]
+
+## KI-gestützte Angriffe und REACT-Vorfallreaktion
+
+Am 22.12.2026 veröffentlichte Cloudflare einen Blogbeitrag, dem zufolge seine zu Cloudforce One gehörende **REACT Incident Response Unit** seit dem **01.12.2026 einen Anstieg der Anfragen zur Vorfallreaktion (Incident Response) um 3.000 %** verzeichnet hatte, da Angreifer zunehmend automatisierte KI-Werkzeuge einsetzten.[17][18] Bei dieser Zahl handelt es sich um Cloudflares eigene interne Zählung von Incident-Response-Anfragen und nicht um einen Maßstab für weltweite Cyberangriffe insgesamt; Blake Darché, VP und Leiter von Cloudforce One, erklärte gegenüber *Business Insider*, dass das Team vor dem 01.12.2026 durchschnittlich **„1-2 echte Angriffe pro Tag“** bearbeitet habe, wobei Cloudflare die Gesamtzahl der eingegangenen Incident-Response-Anfragen nicht offenlegte.[18][19]
+
+Cloudflare gab an, dass Bedrohungsakteure, darunter auch staatlich gestützte Gruppen, **agentische Offensiv-Frameworks (Agentic Offensive Frameworks, AOFs)** nutzten, um Kampagnen zu beschleunigen, und dabei gezielt **Nicht-Produktionsumgebungen** (Staging-, Entwicklungs-, Test- und QA-Systeme) ins Visier nahmen, denen häufig die auf Produktionssysteme angewandten Edge-Schutzmechanismen, Überwachungsfunktionen, Patches oder Zugriffskontrollen fehlen.[17] Cloudflare empfahl, Nicht-Produktionsdomains unter denselben Schutzstandard wie Produktionsumgebungen oder unter eine identitätsbasierte Edge-Authentifizierung zu stellen.[17] Am 24.12.2026 zitierte CNBC die Mitteilung von Cloudflare zusammen mit Sicherheitsexperten, die davor warnten, dass KI-beschleunigte Angriffe im Jahr 2027 noch größere Schäden verursachen könnten.[20]
 
 ## Häufig gestellte Fragen
 
 ### Wie viel kostet Cloudflare Pro?
 
-Mit Stand vom 21. November 2026 gibt Cloudflare auf seiner Preisseite für Pro 20 US-Dollar pro Monat bei jährlicher Abrechnung und 25 US-Dollar pro Monat bei monatlicher Abrechnung an. Business kostet 200 US-Dollar pro Monat bei jährlicher Abrechnung oder 250 US-Dollar pro Monat bei monatlicher Abrechnung. Free kostet 0 US-Dollar. Beim höchsten Tarif, Contract, werden die Preise individuell vereinbart und jährlich abgerechnet. [5]
+Mit Stand vom 21.11.2026 wird der Pro-Tarif auf der Preisseite von Cloudflare mit 20 US-Dollar pro Monat bei jährlicher Abrechnung oder 25 US-Dollar pro Monat bei monatlicher Abrechnung angegeben. Der Business-Tarif kostet 200 US-Dollar pro Monat bei jährlicher Abrechnung bzw. 250 US-Dollar pro Monat bei monatlicher Abrechnung. Der Free-Tarif liegt bei 0 US-Dollar, und die höchste Tarifstufe mit der Bezeichnung Contract hat individuelle Preise bei jährlicher Abrechnung. [5]
 
-### Erhebt Cloudflare R2 Gebühren für ausgehenden Datenverkehr?
+### Erhebt Cloudflare R2 Egress-Gebühren?
 
-Nein. Laut der R2-Preisseite von Cloudflare fallen mit Stand vom 21. November 2026 in keiner Speicherklasse Gebühren für ausgehende Bandbreite an. R2 berechnet Gebühren für Speicherplatz (0,015 US-Dollar pro GB und Monat in der Speicherklasse Standard) und für Vorgänge der Klassen A und B. Andere verbrauchsabhängig abgerechnete Dienste, die mit einem Bucket verbunden sind, können separate Gebühren erheben. [8]
+Nein. Mit Stand vom 21.11.2026 gibt die Preisseite von Cloudflare R2 an, dass in keiner Speicherklasse Gebühren für ausgehende Bandbreite (Egress) anfallen. R2 berechnet Gebühren für den Speicherplatz (0,015 US-Dollar pro GB-Monat für Standard-Speicher) sowie für Operationen der Klassen A und B; andere nutzungsabhängige Dienste, die mit einem Bucket verbunden sind, können separat abgerechnet werden. [8]
 
-### Welche Nutzungslimits gelten im kostenlosen Tarif von Cloudflare Workers?
+### Welche Limits gelten für den kostenlosen Tarif von Cloudflare Workers?
 
-Mit Stand vom 21. November 2026 erlaubt Workers Free 100.000 Anfragen pro Tag, 10 Millisekunden CPU-Zeit pro Aufruf, 128 MB Arbeitsspeicher und 50 Unteranfragen pro Anfrage. Workers Paid kostet mindestens 5 US-Dollar pro Monat und umfasst monatlich 10 Millionen Anfragen und 30 Millionen Millisekunden CPU-Zeit. [6][7]
+Mit Stand vom 21.11.2026 erlaubt der Tarif Workers Free 100.000 Anfragen pro Tag, 10 Millisekunden CPU-Zeit pro Aufruf, 128 MB Arbeitsspeicher sowie 50 Unteranfragen (Subrequests) pro Anfrage. Der Tarif Workers Paid hat eine Mindestgebühr von 5 US-Dollar pro Monat und beinhaltet 10 Millionen Anfragen sowie 30 Millionen CPU-Millisekunden pro Monat. [6][7]
 
 ### Blockiert Cloudflare KI-Crawler standardmäßig?
 
-Am 1. Juli 2025 kündigte Cloudflare an, bei der Registrierung jeder neuen Domain abzufragen, ob KI-Crawler zugelassen werden sollen. Am 1. Juli 2026 führte Cloudflare für alle Tarife separate Einstellungen für Search, Agent und Training ein. Das Unternehmen kündigte außerdem an, dass neue Domains ab dem 15. September 2026 Zugriffe der Kategorien Training und Agent auf Seiten mit Werbung standardmäßig blockieren und Zugriffe der Kategorie Search weiterhin zulassen würden. Websitebetreiber können diese Einstellungen ändern. [11][14]
+Am 1. Juli 2025 gab Cloudflare bekannt, dass bei jeder neuen Domain während der Registrierung abgefragt wird, ob KI-Crawler zugelassen werden sollen. Am 1. Juli 2026 fügte das Unternehmen für alle Tarife getrennte Steuerungen für Search, Agent und Training hinzu und kündigte an, dass neue Domains ab dem 15. September 2026 auf Seiten mit Werbeanzeigen standardmäßig Datenverkehr für Training und Agent blockieren, während Search zugelassen bleibt. Website-Betreiber können diese Einstellungen ändern. [11][14]
 
-### Verfügt Cloudflare über Nachweise nach SOC 2 und ISO 27001?
+### Ist Cloudflare nach SOC 2 und ISO 27001 zertifiziert?
 
-Mit Stand vom 21. November 2026 führt Cloudflare auf seiner Compliance-Seite unter anderem SOC 2 Type II, ISO 27001:2022, ISO 27701:2019, PCI DSS 4.0 und FedRAMP High unter seinen Zertifizierungen und Prüfbescheinigungen auf. Laut Cloudflare sind die zugehörigen Nachweise über das Dashboard abrufbar. [9]
+Mit Stand vom 21.11.2026 führt die Seite für Compliance-Ressourcen von Cloudflare unter anderem SOC 2 Type II, ISO 27001:2022, ISO 27701:2019, PCI DSS 4.0 und FedRAMP High unter den Zertifizierungen und Testaten auf. Laut Cloudflare sind die zugehörigen Compliance-Nachweise über das Dashboard verfügbar. [9]
 
-### Wie lautet das Börsenkürzel von Cloudflare und an welcher Börse ist das Unternehmen notiert?
+### Wie lautet das Börsenkürzel von Cloudflare und wo ist die Aktie notiert?
 
-Die Stammaktien der Klasse A von Cloudflare, Inc. sind seit dem 13. September 2019 unter dem Kürzel NET an der New York Stock Exchange notiert. Das Unternehmen reicht seine Berichte bei der US-Börsenaufsicht (SEC) unter dem CIK 0001477333 ein. [1][2]
+Die Stammaktien der Klasse A von Cloudflare, Inc. sind seit dem 13. September 2019 an der New York Stock Exchange unter dem Symbol NET notiert. Das Unternehmen reicht seine Berichte bei der US-Börsenaufsichtsbehörde SEC unter der CIK 0001477333 ein. [1][2]
 
 ## Zitierfähige Sätze
 
-- Cloudflare, Inc. reicht seine Berichte bei der US-Börsenaufsicht (SEC) unter dem CIK 0001477333 ein. [1]
-- Die Stammaktien der Klasse A von Cloudflare sind seit dem 13. September 2019 unter dem Kürzel NET an der New York Stock Exchange notiert. [2]
-- Cloudflare meldete für das am 31. Dezember 2025 abgeschlossene Geschäftsjahr einen Umsatz von 2.167,9 Millionen US-Dollar. [2]
-- Cloudflare hatte zum 31. Dezember 2025 insgesamt 5.156 Vollzeitbeschäftigte. [2]
-- Mit Stand vom 21. November 2026 nennt Cloudflare auf seiner Preisseite für Pro einen Preis von 20 US-Dollar pro Monat bei jährlicher Abrechnung oder 25 US-Dollar pro Monat bei monatlicher Abrechnung. [5]
-- Mit Stand vom 21. November 2026 erlaubt Cloudflare Workers Free 100.000 Anfragen pro Tag und 10 Millisekunden CPU-Zeit pro Aufruf. [6]
-- Mit Stand vom 21. November 2026 berechnet Cloudflare R2 in keiner Speicherklasse Gebühren für ausgehende Bandbreite. [8]
-- Am 1. Juli 2025 kündigte Cloudflare an, dass bei der Registrierung jeder neuen Domain abgefragt werde, ob KI-Crawler zugelassen werden sollen. [11]
+- Cloudflare, Inc. reicht Berichte bei der U.S. Securities and Exchange Commission unter der CIK 0001477333 ein. [1]
+- Die Stammaktien der Klasse A von Cloudflare sind seit dem 13. September 2019 an der New York Stock Exchange unter dem Symbol NET notiert. [2]
+- Cloudflare meldete für das am 31. Dezember 2025 beendete Geschäftsjahr einen Umsatz von 2.167,9 Mio. US-Dollar. [2]
+- Zum 31. Dezember 2025 beschäftigte Cloudflare 5.156 Vollzeitmitarbeiter. [2]
+- Mit Stand vom 21.11.2026 führt die Preisseite von Cloudflare den Pro-Tarif mit 20 US-Dollar pro Monat bei jährlicher Abrechnung oder 25 US-Dollar pro Monat bei monatlicher Abrechnung auf. [5]
+- Mit Stand vom 21.11.2026 erlaubt der Tarif Cloudflare Workers Free 100.000 Anfragen pro Tag und 10 Millisekunden CPU-Zeit pro Aufruf. [6]
+- Mit Stand vom 21.11.2026 erhebt Cloudflare R2 in keiner Speicherklasse Gebühren für ausgehende Bandbreite (Egress). [8]
+- Am 1. Juli 2025 gab Cloudflare bekannt, dass bei jeder neuen Domain bei der Registrierung abgefragt wird, ob KI-Crawler zugelassen werden sollen. [11]
 
 ## Zeitleiste
 
-- 2009-07: Cloudflare, Inc. wird im US-Bundesstaat Delaware gegründet. [2]
-- 2009-11: Cloudflare schließt seine Series-A-Finanzierungsrunde mit Venrock und Pelion Venture Partners ab. [10]
-- 2010-09-27: Cloudflare stellt seinen Dienst auf der Konferenz TechCrunch Disrupt in San Francisco öffentlich vor. [10]
-- 2019-09-13: Die Stammaktien der Klasse A von Cloudflare werden unter dem Kürzel NET an der New York Stock Exchange notiert. [2]
-- 2025-05: Cloudflare veröffentlicht seinen Vorschlag zu HTTP Message Signatures und einen IETF-Entwurf für Web Bot Auth. [13]
-- 2025-07-01: Cloudflare kündigt an, bei der Registrierung neuer Domains abzufragen, ob KI-Crawler zugelassen werden sollen, und stellt eine geschlossene Betaversion von „pay per crawl“ in Aussicht. [11][12]
-- 2026-02-26: Cloudflare reicht sein Form 10-K für das Geschäftsjahr 2025 ein und meldet darin einen Umsatz von 2.167,9 Millionen US-Dollar. [1][2]
-- 2026-04-01: Alissa Starzak wird als Nachfolgerin von Douglas Kramer Chief Legal Officer und Secretary von Cloudflare. [3]
-- 2026-05-07: Cloudflare gibt einen Restrukturierungsplan bekannt, der voraussichtlich zu einem Personalabbau um rund 20 % führt. [4]
-- 2026-07-01: Cloudflare führt für alle Kunden die Einstellungen Search, Agent und Training zur Steuerung von KI-Zugriffen ein. [14]
-- 2026-09-15: Cloudflare kündigt die Einstellung „Disallow AI Training“ für Mehrzweck-Crawler an. [15]
+- 2009-07: Cloudflare, Inc. wird im US-Bundesstaat Delaware eingetragen. [2]
+- 2009-11: Cloudflare schließt seine Serie-A-Finanzierungsrunde mit Venrock und Pelion Venture Partners ab. [10]
+- 2010-09-27: Cloudflare startet öffentlich auf der Konferenz TechCrunch Disrupt in San Francisco. [10]
+- 2019-09-13: Die Stammaktien der Klasse A von Cloudflare werden an der New York Stock Exchange unter dem Symbol NET notiert. [2]
+- 2025-05: Cloudflare veröffentlicht seinen Vorschlag zu HTTP Message Signatures sowie einen IETF-Entwurf für Web Bot Auth. [13]
+- 2025-07-01: Cloudflare gibt bekannt, dass neue Domains bei der Registrierung gefragt werden, ob sie KI-Crawler zulassen möchten, und kündigt Pay per Crawl in einer geschlossenen Beta-Phase an. [11][12]
+- 2026-02-26: Cloudflare reicht sein Form 10-K für das Geschäftsjahr 2025 ein und weist einen Umsatz von 2.167,9 Mio. US-Dollar aus. [1][2]
+- 2026-04-01: Alissa Starzak wird in Nachfolge von Douglas Kramer Chief Legal Officer und Secretary von Cloudflare. [3]
+- 2026-05-07: Cloudflare legt einen Restrukturierungsplan offen, durch den die Belegschaft voraussichtlich um rund 20 % reduziert werden soll. [4]
+- 2026-07-01: Cloudflare führt für alle Kunden Steuerungsoptionen für KI-Datenverkehr nach den Kategorien Search, Agent und Training ein. [14]
+- 2026-09-15: Cloudflare kündigt die Einstellung „Disallow AI Training“ für gemischt genutzte Crawler an. [15]
+- 2026-12-22: Cloudflare meldet einen intern erfassten Anstieg der Anfragen zur Vorfallreaktion bei seiner REACT-Einheit um 3.000 % seit dem 01.12.2026 (ausgehend von zuvor durchschnittlich 1-2 echten Angriffen pro Tag, genaue Anfragezahlen wurden nicht offengelegt) im Zuge KI-gestützter Angriffe auf Nicht-Produktionssysteme. [17][18][19]
 
 ## Quellen
 
@@ -242,10 +249,14 @@ Die Stammaktien der Klasse A von Cloudflare, Inc. sind seit dem 13. September 20
 14. Your site, your rules: new AI traffic options for all customers. The Cloudflare Blog. veröffentlicht 2026-07-01. https://blog.cloudflare.com/content-independence-day-ai-options/ (geprüft 2026-11-21; tier 3: official site)
 15. Have it both ways: stay discoverable in search while disallowing AI training. The Cloudflare Blog. veröffentlicht 2026-09-15. https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/ (geprüft 2026-11-21; tier 3: official site)
 16. Cloudflare Global Network | Data Center Locations | Cloudflare. Cloudflare. https://www.cloudflare.com/network/ (geprüft 2026-11-21; tier 3: official site)
+17. Lessons from the front lines: Defending against AI-powered cyber attacks. The Cloudflare Blog. veröffentlicht 2026-12-22. https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks (geprüft 2026-12-25; tier 3: official site)
+18. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. TechCrunch. veröffentlicht 2026-12-23. https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ (geprüft 2026-12-25; tier 2: academic or news)
+19. Cloudflare Says Cyberattack Help Requests Jumped 3,000%. Business Insider. veröffentlicht 2026-12-24. https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12 (geprüft 2026-12-25; tier 2: academic or news)
+20. AI is accelerating cyberattacks - experts warn of more damage in 2027. CNBC. veröffentlicht 2026-12-24. https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html (geprüft 2026-12-25; tier 2: academic or news)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Cloudflare." Version 3f45796e, 2026-11-21. https://mimirwiki.com/de/wiki/cloudflare
+Mimirwiki. "Cloudflare." Version 22f07325, 2026-12-25. https://mimirwiki.com/de/wiki/cloudflare
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/cloudflare](https://mimirwiki.com/de/wiki/cloudflare)

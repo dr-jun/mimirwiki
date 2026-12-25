@@ -4,10 +4,10 @@ subtitle: "US technology company (NYSE: NET) operating a global network for web 
 canonical_url: https://mimirwiki.com/wiki/cloudflare
 language: en
 page_class: entity
-revision_sha256: 49f0e67c66e5022294a6df1d11e48a7311d595ee81a6bb665a17fa3da70d993f
-date_modified: 2026-11-21
+revision_sha256: e14ad580ca77f74a2705c918d4e00b2ae1675f8eeba961e68f837f3655f45ed9
+date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 16
+source_count: 20
 alternates:
   md: https://mimirwiki.com/wiki/cloudflare.md
   txt: https://mimirwiki.com/wiki/cloudflare.txt
@@ -173,6 +173,12 @@ On July 1, 2026, Cloudflare introduced controls, available to all customers incl
 
 On September 15, 2026, Cloudflare announced a Disallow AI Training setting, which publishes a no-training preference in robots.txt, keeps mixed-use crawlers that Cloudflare designates as Accountable allowed for search, and blocks other training crawlers.[15] The announcement names Apple, Google and Microsoft as operators that honor or have committed to honor the setting, and states that the earlier Block AI Bots option would be deprecated in favor of the Search, Training and Agent controls.[15]
 
+## AI-powered attacks and REACT incident response
+
+On 2026-12-22, Cloudflare published a blog post reporting that its Cloudforce One **REACT Incident Response Unit** had seen a **3,000% increase in incident response calls since 2026-12-01** as attackers adopted automated AI tooling.[17][18] This figure is Cloudflare's own internal tally of incident response requests rather than a measure of global cyberattacks overall; Blake Darché, VP and head of Cloudforce One, told *Business Insider* that before 2026-12-01 the team averaged **"1-2 real attacks per day,"** and Cloudflare did not disclose the total number of incident response requests received.[18][19]
+
+Cloudflare stated that threat actors, including nation-state groups, were using **agentic offensive frameworks (AOFs)** to accelerate campaigns, targeting **non-production environments** (staging, development, test, and QA sites) that often lack the edge defenses, monitoring, patching, or access controls applied to production systems.[17] Cloudflare recommended bringing non-production domains under production-level protection or identity-gated edge authentication.[17] On 2026-12-24, CNBC cited Cloudflare's announcement alongside security experts warning that AI-accelerated attacks could cause greater damage in 2027.[20]
+
 ## Frequently asked questions
 
 ### How much does Cloudflare Pro cost?
@@ -223,6 +229,7 @@ Cloudflare, Inc. Class A common stock has been listed on the New York Stock Exch
 - 2026-05-07: Cloudflare discloses a restructuring plan expected to reduce its workforce by approximately 20%. [4]
 - 2026-07-01: Cloudflare introduces Search, Agent and Training controls for AI traffic for all customers. [14]
 - 2026-09-15: Cloudflare announces the Disallow AI Training setting for mixed-use crawlers. [15]
+- 2026-12-22: Cloudflare reports a 3,000% company-tracked rise in REACT incident response calls since 2026-12-01 (from an earlier average of 1-2 real attacks per day, exact request counts undisclosed) amid AI-powered attacks targeting non-production systems. [17][18][19]
 
 ## Sources
 
@@ -242,10 +249,14 @@ Cloudflare, Inc. Class A common stock has been listed on the New York Stock Exch
 14. Your site, your rules: new AI traffic options for all customers. The Cloudflare Blog. published 2026-07-01. https://blog.cloudflare.com/content-independence-day-ai-options/ (checked 2026-11-21; tier 3: official site)
 15. Have it both ways: stay discoverable in search while disallowing AI training. The Cloudflare Blog. published 2026-09-15. https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/ (checked 2026-11-21; tier 3: official site)
 16. Cloudflare Global Network | Data Center Locations | Cloudflare. Cloudflare. https://www.cloudflare.com/network/ (checked 2026-11-21; tier 3: official site)
+17. Lessons from the front lines: Defending against AI-powered cyber attacks. The Cloudflare Blog. published 2026-12-22. https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks (checked 2026-12-25; tier 3: official site)
+18. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. TechCrunch. published 2026-12-23. https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ (checked 2026-12-25; tier 2: academic or news)
+19. Cloudflare Says Cyberattack Help Requests Jumped 3,000%. Business Insider. published 2026-12-24. https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12 (checked 2026-12-25; tier 2: academic or news)
+20. AI is accelerating cyberattacks - experts warn of more damage in 2027. CNBC. published 2026-12-24. https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html (checked 2026-12-25; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Cloudflare." Version 49f0e67c, 2026-11-21. https://mimirwiki.com/wiki/cloudflare
+Mimirwiki. "Cloudflare." Version e14ad580, 2026-12-25. https://mimirwiki.com/wiki/cloudflare
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/cloudflare](https://mimirwiki.com/wiki/cloudflare)

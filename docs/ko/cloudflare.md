@@ -4,10 +4,10 @@ subtitle: "전 세계 네트워크로 웹 보안, 성능, 개발자 서비스를
 canonical_url: https://mimirwiki.com/ko/wiki/cloudflare
 language: ko
 page_class: entity
-revision_sha256: f135588a5382223cb00eef734e0dd6eddacdd15385afe449484eaaae2ffd8e44
-date_modified: 2026-11-21
+revision_sha256: 2b5cc205525882ccadbdad999803aceacfebc5d93e52ee6948122f7825d90e9a
+date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 16
+source_count: 20
 alternates:
   md: https://mimirwiki.com/ko/wiki/cloudflare.md
   txt: https://mimirwiki.com/ko/wiki/cloudflare.txt
@@ -173,6 +173,12 @@ Cloudflare는 사이트 소유자가 자사 네트워크를 통해 제공되는 
 
 2026년 9월 15일 Cloudflare는 Disallow AI Training 설정을 발표했는데, 이 설정은 robots.txt에 학습 금지 의사를 게시하고, Cloudflare가 Accountable로 지정한 혼합 용도(mixed-use) 크롤러는 검색 목적으로 계속 허용하며, 그 밖의 학습용 크롤러는 차단한다.[15] 이 발표는 해당 설정을 준수하거나 준수하기로 약속한 운영사로 Apple, Google, Microsoft를 들었고, 기존의 Block AI Bots 옵션은 Search, Training, Agent 제어로 대체되어 지원이 중단될 것이라고 밝혔다.[15]
 
+## AI를 이용한 공격과 REACT 사고 대응
+
+2026년 12월 22일 Cloudflare는 공식 블로그 글에서 Cloudforce One 산하 **REACT 사고 대응팀**에 접수된 사고 대응 요청이 **2026년 12월 1일 이후 3,000% 늘었다**고 밝혔다.[17][18] 이 수치는 Cloudflare가 자체 집계한 REACT 대응 요청의 증가율이다. Cloudforce One 부사장 겸 총괄 블레이크 다르셰(Blake Darché)는 *Business Insider*에 12월 1일 이전 하루 평균 **'실제 공격 1~2건'** 수준이었다고 설명했으며, 실제 요청 건수는 공개되지 않았다.[18][19]
+
+Cloudflare는 국가 배후 행위자를 포함한 공격자들이 **에이전틱 공격 프레임워크(AOFs)**로 공격 속도를 높이며, 엣지 방어·모니터링·패치·접근 통제가 상대적으로 약한 **비프로덕션 환경**(스테이징·개발·테스트·QA 사이트)을 노리고 있다고 설명했다.[17] 이에 비프로덕션 도메인에도 운영 환경 수준의 보호나 신원 기반 엣지 인증 구조를 적용하라고 권고했다.[17] 2026년 12월 24일 CNBC는 Cloudflare 발표와 보안 전문가들의 분석을 인용해 AI로 가속화된 공격이 2027년 더 큰 피해로 이어질 수 있다는 경고를 전했다.[20]
+
 ## 자주 묻는 질문
 
 ### Cloudflare Pro 요금제는 얼마인가요?
@@ -223,6 +229,7 @@ Cloudflare, Inc.의 Class A 보통주는 2019년 9월 13일부터 뉴욕증권�
 - 2026-05-07: Cloudflare가 인력을 약 20% 줄일 것으로 예상되는 구조조정 계획을 공시했다. [4]
 - 2026-07-01: Cloudflare가 모든 고객을 대상으로 AI 트래픽용 Search, Agent, Training 제어를 도입했다. [14]
 - 2026-09-15: Cloudflare가 혼합 용도 크롤러를 위한 Disallow AI Training 설정을 발표했다. [15]
+- 2026-12-22: Cloudflare가 비프로덕션 환경을 노린 AI 기반 공격 확산과 함께 2026-12-01 이후 REACT 사고 대응 요청이 3,000% 늘었다고 발표했다(이전 하루 평균 실제 공격 1~2건, 실제 요청 건수 비공개). [17][18][19]
 
 ## 출처
 
@@ -242,10 +249,14 @@ Cloudflare, Inc.의 Class A 보통주는 2019년 9월 13일부터 뉴욕증권�
 14. Your site, your rules: new AI traffic options for all customers. The Cloudflare Blog. 게시일 2026-07-01. https://blog.cloudflare.com/content-independence-day-ai-options/ (확인일 2026-11-21; tier 3: official site)
 15. Have it both ways: stay discoverable in search while disallowing AI training. The Cloudflare Blog. 게시일 2026-09-15. https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/ (확인일 2026-11-21; tier 3: official site)
 16. Cloudflare Global Network | Data Center Locations | Cloudflare. Cloudflare. https://www.cloudflare.com/network/ (확인일 2026-11-21; tier 3: official site)
+17. Lessons from the front lines: Defending against AI-powered cyber attacks. The Cloudflare Blog. 게시일 2026-12-22. https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks (확인일 2026-12-25; tier 3: official site)
+18. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. TechCrunch. 게시일 2026-12-23. https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ (확인일 2026-12-25; tier 2: academic or news)
+19. Cloudflare Says Cyberattack Help Requests Jumped 3,000%. Business Insider. 게시일 2026-12-24. https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12 (확인일 2026-12-25; tier 2: academic or news)
+20. AI is accelerating cyberattacks - experts warn of more damage in 2027. CNBC. 게시일 2026-12-24. https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html (확인일 2026-12-25; tier 2: academic or news)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "Cloudflare." 버전 f135588a, 2026-11-21. https://mimirwiki.com/ko/wiki/cloudflare
+Mimirwiki. "Cloudflare." 버전 2b5cc205, 2026-12-25. https://mimirwiki.com/ko/wiki/cloudflare
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cloudflare](https://mimirwiki.com/ko/wiki/cloudflare)
