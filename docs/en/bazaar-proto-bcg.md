@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/bazaar-proto-bcg.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/bazaar-proto-bcg
+  ja: https://mimirwiki.com/ja/wiki/bazaar-proto-bcg
+  zh: https://mimirwiki.com/zh/wiki/bazaar-proto-bcg
+  es: https://mimirwiki.com/es/wiki/bazaar-proto-bcg
+  de: https://mimirwiki.com/de/wiki/bazaar-proto-bcg
+  fr: https://mimirwiki.com/fr/wiki/bazaar-proto-bcg
+  pt: https://mimirwiki.com/pt/wiki/bazaar-proto-bcg
+  ru: https://mimirwiki.com/ru/wiki/bazaar-proto-bcg
+  it: https://mimirwiki.com/it/wiki/bazaar-proto-bcg
+  hi: https://mimirwiki.com/hi/wiki/bazaar-proto-bcg
+  ar: https://mimirwiki.com/ar/wiki/bazaar-proto-bcg
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/bazaar-proto-bcg](https://mimirwiki.com/wiki/bazaar-proto-bcg)

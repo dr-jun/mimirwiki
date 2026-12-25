@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/fcc-covered-list.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/fcc-covered-list
+  ja: https://mimirwiki.com/ja/wiki/fcc-covered-list
+  zh: https://mimirwiki.com/zh/wiki/fcc-covered-list
+  es: https://mimirwiki.com/es/wiki/fcc-covered-list
+  de: https://mimirwiki.com/de/wiki/fcc-covered-list
+  fr: https://mimirwiki.com/fr/wiki/fcc-covered-list
+  pt: https://mimirwiki.com/pt/wiki/fcc-covered-list
+  ru: https://mimirwiki.com/ru/wiki/fcc-covered-list
+  it: https://mimirwiki.com/it/wiki/fcc-covered-list
+  hi: https://mimirwiki.com/hi/wiki/fcc-covered-list
+  ar: https://mimirwiki.com/ar/wiki/fcc-covered-list
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/fcc-covered-list](https://mimirwiki.com/wiki/fcc-covered-list)

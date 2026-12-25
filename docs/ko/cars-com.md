@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/cars-com.jsonld
 translations:
   en: https://mimirwiki.com/wiki/cars-com
+  ja: https://mimirwiki.com/ja/wiki/cars-com
+  zh: https://mimirwiki.com/zh/wiki/cars-com
+  es: https://mimirwiki.com/es/wiki/cars-com
+  de: https://mimirwiki.com/de/wiki/cars-com
+  fr: https://mimirwiki.com/fr/wiki/cars-com
+  pt: https://mimirwiki.com/pt/wiki/cars-com
+  ru: https://mimirwiki.com/ru/wiki/cars-com
+  it: https://mimirwiki.com/it/wiki/cars-com
+  hi: https://mimirwiki.com/hi/wiki/cars-com
+  ar: https://mimirwiki.com/ar/wiki/cars-com
 ---
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/cars-com](https://mimirwiki.com/ko/wiki/cars-com)

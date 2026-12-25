@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/canaccord-genuity.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/canaccord-genuity
+  ja: https://mimirwiki.com/ja/wiki/canaccord-genuity
+  zh: https://mimirwiki.com/zh/wiki/canaccord-genuity
+  es: https://mimirwiki.com/es/wiki/canaccord-genuity
+  de: https://mimirwiki.com/de/wiki/canaccord-genuity
+  fr: https://mimirwiki.com/fr/wiki/canaccord-genuity
+  pt: https://mimirwiki.com/pt/wiki/canaccord-genuity
+  ru: https://mimirwiki.com/ru/wiki/canaccord-genuity
+  it: https://mimirwiki.com/it/wiki/canaccord-genuity
+  hi: https://mimirwiki.com/hi/wiki/canaccord-genuity
+  ar: https://mimirwiki.com/ar/wiki/canaccord-genuity
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/canaccord-genuity](https://mimirwiki.com/wiki/canaccord-genuity)
