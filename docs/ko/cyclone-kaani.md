@@ -4,7 +4,7 @@ subtitle: "2026년 12월 몰디브 인근 인도양을 통과하며 국가재난
 canonical_url: https://mimirwiki.com/ko/wiki/cyclone-kaani
 language: ko
 page_class: entity
-revision_sha256: 8695ec3a440d0ee7121134ac19001a5253c4f04791acd40379a87773c574e047
+revision_sha256: b8b24eca299a3c331d2ea2a15509b8705e4d1b1db647eda6de395e030b1eac8e
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -108,18 +108,18 @@ AP 통신은 2026년 12월 11일 보도에서 이례적 상륙에도 초기 단�
 
 ## 출처
 
-1. Tropical Cyclone Advisory No. 21 (00:00 UTC, 2026-12-11). India Meteorological Department. 게시일 2026-12-11. https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_21_based_on_0000_UTC_of_11_12_2026.pdf (확인일 2026-12-11; tier 2: academic or news)
+1. Tropical Cyclone Advisory No. 21 (00:00 UTC, 2026-12-11). India Meteorological Department. 게시일 2026-12-11. https://rsmcnewdelhi.imd.gov.in/uploads/archive/2/2_3cc8b58210719b799948.pdf (확인일 2026-12-24; tier 2: academic or news)
 2. State of National Disaster Declaration for Cyclone Kaani. The President's Office, Republic of Maldives. 게시일 2026-12-10. https://presidency.gov.mv/Press/Article/37854 (확인일 2026-12-11; tier 2: academic or news)
 3. Evacuation and Support Measures Announcement. The President's Office, Republic of Maldives. 게시일 2026-12-10. https://presidency.gov.mv/Press/Article/37859 (확인일 2026-12-11; tier 2: academic or news)
 4. Maldivian Red Crescent Responds to Cyclone Kaani. Maldivian Red Crescent. 게시일 2026-12-11. https://redcrescent.org.mv/emergencies/maldivian-red-crescent-responds-to-cyclone-kaani (확인일 2026-12-11; tier 2: academic or news)
 5. Maldives Meteorological Service Cyclone Alert. Maldives Meteorological Service. 게시일 2026-12-10. https://admin.app.meteorology.gov.mv/storage/attachments/attachment_1796903265_6b1a9161284d6.pdf (확인일 2026-12-11; tier 2: academic or news)
-6. Tropical Cyclone Advisory No. 22 (03:00 UTC, 2026-12-11). India Meteorological Department. 게시일 2026-12-11. https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_22_based_on_0300_UTC_of_11_12_2026.pdf (확인일 2026-12-11; tier 2: academic or news)
+6. Tropical Cyclone Advisory No. 22 (03:00 UTC, 2026-12-11). India Meteorological Department. 게시일 2026-12-11. https://rsmcnewdelhi.imd.gov.in/uploads/archive/2/2_820f226f855e2842cc4f.pdf (확인일 2026-12-24; tier 2: academic or news)
 7. Maldives Meteorological Outlook on Cyclone Kaani. The Edition. https://www.edition.mv/news/56508 (확인일 2026-12-11; tier 2: academic or news)
 8. Cyclone Kaani makes rare landfall in Maldives, but no significant damage reported. Associated Press (via WRAL). 게시일 2026-12-11. https://www.wral.com/news/ap/d65f6-cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported/ (확인일 2026-12-11; tier 2: academic or news)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "사이클론 카니." 버전 8695ec3a, 2026-12-11. https://mimirwiki.com/ko/wiki/cyclone-kaani
+Mimirwiki. "사이클론 카니." 버전 b8b24eca, 2026-12-11. https://mimirwiki.com/ko/wiki/cyclone-kaani
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cyclone-kaani](https://mimirwiki.com/ko/wiki/cyclone-kaani)

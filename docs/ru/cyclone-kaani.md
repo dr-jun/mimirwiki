@@ -4,7 +4,7 @@ subtitle: "Тропический циклон в Индийском океан�
 canonical_url: https://mimirwiki.com/ru/wiki/cyclone-kaani
 language: ru
 page_class: entity
-revision_sha256: 38b9092db21f3b8c3124f0a259df05785142470610594d6c6c62d3226d539945
+revision_sha256: c7df3e8c04842208400b202d0032ec3642b64fd51eeaae40a0ba1319c77056ee
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -108,18 +108,18 @@ translations:
 
 ## Источники
 
-1. Tropical Cyclone Advisory No. 21 (00:00 UTC, 2026-12-11). India Meteorological Department. опубликовано 2026-12-11. https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_21_based_on_0000_UTC_of_11_12_2026.pdf (проверено 2026-12-11; tier 2: academic or news)
+1. Tropical Cyclone Advisory No. 21 (00:00 UTC, 2026-12-11). India Meteorological Department. опубликовано 2026-12-11. https://rsmcnewdelhi.imd.gov.in/uploads/archive/2/2_3cc8b58210719b799948.pdf (проверено 2026-12-24; tier 2: academic or news)
 2. State of National Disaster Declaration for Cyclone Kaani. The President's Office, Republic of Maldives. опубликовано 2026-12-10. https://presidency.gov.mv/Press/Article/37854 (проверено 2026-12-11; tier 2: academic or news)
 3. Evacuation and Support Measures Announcement. The President's Office, Republic of Maldives. опубликовано 2026-12-10. https://presidency.gov.mv/Press/Article/37859 (проверено 2026-12-11; tier 2: academic or news)
 4. Maldivian Red Crescent Responds to Cyclone Kaani. Maldivian Red Crescent. опубликовано 2026-12-11. https://redcrescent.org.mv/emergencies/maldivian-red-crescent-responds-to-cyclone-kaani (проверено 2026-12-11; tier 2: academic or news)
 5. Maldives Meteorological Service Cyclone Alert. Maldives Meteorological Service. опубликовано 2026-12-10. https://admin.app.meteorology.gov.mv/storage/attachments/attachment_1796903265_6b1a9161284d6.pdf (проверено 2026-12-11; tier 2: academic or news)
-6. Tropical Cyclone Advisory No. 22 (03:00 UTC, 2026-12-11). India Meteorological Department. опубликовано 2026-12-11. https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_22_based_on_0300_UTC_of_11_12_2026.pdf (проверено 2026-12-11; tier 2: academic or news)
+6. Tropical Cyclone Advisory No. 22 (03:00 UTC, 2026-12-11). India Meteorological Department. опубликовано 2026-12-11. https://rsmcnewdelhi.imd.gov.in/uploads/archive/2/2_820f226f855e2842cc4f.pdf (проверено 2026-12-24; tier 2: academic or news)
 7. Maldives Meteorological Outlook on Cyclone Kaani. The Edition. https://www.edition.mv/news/56508 (проверено 2026-12-11; tier 2: academic or news)
 8. Cyclone Kaani makes rare landfall in Maldives, but no significant damage reported. Associated Press (via WRAL). опубликовано 2026-12-11. https://www.wral.com/news/ap/d65f6-cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported/ (проверено 2026-12-11; tier 2: academic or news)
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Циклон «Каани»." Версия 38b9092d, 2026-12-11. https://mimirwiki.com/ru/wiki/cyclone-kaani
+Mimirwiki. "Циклон «Каани»." Версия c7df3e8c, 2026-12-11. https://mimirwiki.com/ru/wiki/cyclone-kaani
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/cyclone-kaani](https://mimirwiki.com/ru/wiki/cyclone-kaani)

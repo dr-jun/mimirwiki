@@ -4,7 +4,7 @@ subtitle: "2026年12月影响马尔代夫的印度洋热带气旋"
 canonical_url: https://mimirwiki.com/zh/wiki/cyclone-kaani
 language: zh
 page_class: entity
-revision_sha256: 3b6c28b15b5e75f6a2102216e15db54b4de0d8fcf28dfed08025934ce7c890eb
+revision_sha256: 43c5ee600ca9097d3cb62b7bb0eecea680b1ecaaec988f50df7801f7dce7d44e
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -108,18 +108,18 @@ translations:
 
 ## 来源
 
-1. Tropical Cyclone Advisory No. 21 (00:00 UTC, 2026-12-11). India Meteorological Department. 发布于 2026-12-11. https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_21_based_on_0000_UTC_of_11_12_2026.pdf (访问于 2026-12-11; tier 2: academic or news)
+1. Tropical Cyclone Advisory No. 21 (00:00 UTC, 2026-12-11). India Meteorological Department. 发布于 2026-12-11. https://rsmcnewdelhi.imd.gov.in/uploads/archive/2/2_3cc8b58210719b799948.pdf (访问于 2026-12-24; tier 2: academic or news)
 2. State of National Disaster Declaration for Cyclone Kaani. The President's Office, Republic of Maldives. 发布于 2026-12-10. https://presidency.gov.mv/Press/Article/37854 (访问于 2026-12-11; tier 2: academic or news)
 3. Evacuation and Support Measures Announcement. The President's Office, Republic of Maldives. 发布于 2026-12-10. https://presidency.gov.mv/Press/Article/37859 (访问于 2026-12-11; tier 2: academic or news)
 4. Maldivian Red Crescent Responds to Cyclone Kaani. Maldivian Red Crescent. 发布于 2026-12-11. https://redcrescent.org.mv/emergencies/maldivian-red-crescent-responds-to-cyclone-kaani (访问于 2026-12-11; tier 2: academic or news)
 5. Maldives Meteorological Service Cyclone Alert. Maldives Meteorological Service. 发布于 2026-12-10. https://admin.app.meteorology.gov.mv/storage/attachments/attachment_1796903265_6b1a9161284d6.pdf (访问于 2026-12-11; tier 2: academic or news)
-6. Tropical Cyclone Advisory No. 22 (03:00 UTC, 2026-12-11). India Meteorological Department. 发布于 2026-12-11. https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_22_based_on_0300_UTC_of_11_12_2026.pdf (访问于 2026-12-11; tier 2: academic or news)
+6. Tropical Cyclone Advisory No. 22 (03:00 UTC, 2026-12-11). India Meteorological Department. 发布于 2026-12-11. https://rsmcnewdelhi.imd.gov.in/uploads/archive/2/2_820f226f855e2842cc4f.pdf (访问于 2026-12-24; tier 2: academic or news)
 7. Maldives Meteorological Outlook on Cyclone Kaani. The Edition. https://www.edition.mv/news/56508 (访问于 2026-12-11; tier 2: academic or news)
 8. Cyclone Kaani makes rare landfall in Maldives, but no significant damage reported. Associated Press (via WRAL). 发布于 2026-12-11. https://www.wral.com/news/ap/d65f6-cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported/ (访问于 2026-12-11; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "气旋卡尼（Kaani）." 版本 3b6c28b1, 2026-12-11. https://mimirwiki.com/zh/wiki/cyclone-kaani
+Mimirwiki. "气旋卡尼（Kaani）." 版本 43c5ee60, 2026-12-11. https://mimirwiki.com/zh/wiki/cyclone-kaani
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/cyclone-kaani](https://mimirwiki.com/zh/wiki/cyclone-kaani)
