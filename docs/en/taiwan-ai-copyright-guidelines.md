@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/taiwan-ai-copyright-guidelines.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/taiwan-ai-copyright-guidelines
+  ja: https://mimirwiki.com/ja/wiki/taiwan-ai-copyright-guidelines
+  zh: https://mimirwiki.com/zh/wiki/taiwan-ai-copyright-guidelines
+  es: https://mimirwiki.com/es/wiki/taiwan-ai-copyright-guidelines
+  de: https://mimirwiki.com/de/wiki/taiwan-ai-copyright-guidelines
+  fr: https://mimirwiki.com/fr/wiki/taiwan-ai-copyright-guidelines
+  pt: https://mimirwiki.com/pt/wiki/taiwan-ai-copyright-guidelines
+  ru: https://mimirwiki.com/ru/wiki/taiwan-ai-copyright-guidelines
+  it: https://mimirwiki.com/it/wiki/taiwan-ai-copyright-guidelines
+  hi: https://mimirwiki.com/hi/wiki/taiwan-ai-copyright-guidelines
+  ar: https://mimirwiki.com/ar/wiki/taiwan-ai-copyright-guidelines
 ---
 
 > Canonical page: [https://mimirwiki.com/wiki/taiwan-ai-copyright-guidelines](https://mimirwiki.com/wiki/taiwan-ai-copyright-guidelines)
