@@ -1,10 +1,10 @@
 ---
 title: "أوبيسيتراب (Obicetrapib)"
-subtitle: "مثبِّط فموي لبروتين نقل إستيرات الكوليسترول (CETP) وافقت عليه هيئة الأدوية والمنتجات الصحية في المملكة المتحدة (MHRA) في 26 نوفمبر 2026 تحت الاسمين التجاريين Ubeslo وEvlarco لخفض كوليسترول البروتين الدهني منخفض الكثافة (LDL) لدى البالغين…"
+subtitle: "مثبط CETP فموي وافقت عليه MHRA البريطانية في 26 نوفمبر 2026 (باسمي Ubeslo وEvlarco) لخفض كوليسترول LDL لدى البالغين المصابين بفرط كوليسترول الدم الأولي أو عسر شحميات الدم المختلط"
 canonical_url: https://mimirwiki.com/ar/wiki/obicetrapib
 language: ar
 page_class: concept
-revision_sha256: fb7edc40ecb84c1a5f50a5473d33d9cf4cd2644a8711d236e1ea7958eacba6b7
+revision_sha256: d4e19962b8efb57a7197cab8660b7befb64b362250b018e90c4b75805264361f
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Ubeslo قرص علاج منفرد يحتوي على أوبيسيتراب 10 مل
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "أوبيسيتراب (Obicetrapib)." الإصدار fb7edc40, 2026-11-28. https://mimirwiki.com/ar/wiki/obicetrapib
+Mimirwiki. "أوبيسيتراب (Obicetrapib)." الإصدار d4e19962, 2026-11-28. https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/obicetrapib](https://mimirwiki.com/ar/wiki/obicetrapib)

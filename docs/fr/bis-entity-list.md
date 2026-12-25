@@ -4,7 +4,7 @@ subtitle: "Liste noire de contrôle des exportations du département du Commerce
 canonical_url: https://mimirwiki.com/fr/wiki/bis-entity-list
 language: fr
 page_class: entity
-revision_sha256: 7e176e3b9a0702d1763c6f010ba29e4981b6898da6cb624abeb086e9d21a2b7c
+revision_sha256: fb0f0fe37707bc21b00bdddb927d27ae16052f99c85cef72bded9438c21fe004
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Tenue à jour en vertu de l'EAR, 15 CFR § 744.16 et du supplément n° 4, la Liste des entités du BIS impose une licence préalable (souvent assortie d'une présomption de refus) pour fournir à des entreprises étrangères figurant sur la liste des biens, logiciels ou technologies soumis au contrôle américain. À la suite d'une règle publiée au Federal Register le 25 novembre 2026 ajoutant sept entités en Malaisie, à Singapour et en Thaïlande, le Commerce a annoncé une vague plus importante le 18 décembre, incluant la filiale indonésienne de Megaspeed. CNBC l'a rapportée à 47 sociétés et Chosun Ilbo à 43, dans l'attente de la publication au Federal Register.
 
-La Liste des entités du BIS (15 CFR partie 744, supplément n° 4) est une liste de restrictions commerciales américaines tenue à jour par le Bureau de l'industrie et de la sécurité (Bureau of Industry and Security, BIS) du département du Commerce. Elle vise des entités étrangères jugées agir à l'encontre des intérêts américains en matière de sécurité nationale ou de politique étrangère. L'exportation ou le transfert de biens soumis à l'EAR vers des entités figurant sur cette liste exige une…
+La Liste des entités du BIS (15 CFR Part 744, Supplement No. 4) est une liste de restrictions commerciales des États-Unis tenue par le Bureau de l'industrie et de la sécurité (Bureau of Industry and Security, BIS) du département du Commerce, qui couvre les entités étrangères dont il a été déterminé qu'elles agissent à l'encontre de la sécurité nationale ou des intérêts de politique étrangère des États-Unis. L'exportation ou le transfert d'articles soumis aux EAR vers des entités figurant sur cette liste nécessite une licence préalable du BIS.
 
 **Aussi connu sous le nom de:** Entity List, Liste noire commerciale américaine, 미국 상무부 수출통제 명단
 
@@ -128,7 +128,7 @@ Non. L'ensemble adopté à l'unanimité par le Sénat, qui contient des disposit
 
 ## Citer cette page
 
-Mimirwiki. "Liste des entités du BIS." Version 7e176e3b, 2026-12-21. https://mimirwiki.com/fr/wiki/bis-entity-list
+Mimirwiki. "Liste des entités du BIS." Version fb0f0fe3, 2026-12-21. https://mimirwiki.com/fr/wiki/bis-entity-list
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/bis-entity-list](https://mimirwiki.com/fr/wiki/bis-entity-list)

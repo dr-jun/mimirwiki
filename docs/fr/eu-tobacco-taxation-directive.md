@@ -4,7 +4,7 @@ subtitle: "Directive de l’Union européenne fixant une structure commune et de
 canonical_url: https://mimirwiki.com/fr/wiki/eu-tobacco-taxation-directive
 language: fr
 page_class: entity
-revision_sha256: 443c9d4e65386f057ace0dc0a7199f7f9ac36176203326e8d86e7f3cc33fe514
+revision_sha256: d118aca2d278eada577684a485a2066e3a32fac9eef1fd4345183c28429a710c
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > La directive de l’UE sur la taxation du tabac fixe des règles communes et des taux minimaux pour les droits d’accise sur les produits du tabac. Après la proposition de modernisation de la Commission européenne du 16 juillet 2025, les documents de travail du Conseil de l’Union européenne de novembre 2026 (ST 15880 sur la structure et les taux, ST 16451 sur les dispositions générales et le document d’enregistrement CM 5181 de l’ECOFIN) ont fait avancer une révision couvrant le tabac traditionnel et les nouveaux produits contenant de la nicotine. L’accord politique au Conseil constitue une étape de la procédure législative. Au 11 décembre 2026, l’adoption définitive, la transposition nationale et les dates d’entrée en vigueur par produit restaient à confirmer.
 
-La directive de l’UE sur la taxation du tabac constitue le cadre juridique de l’Union européenne qui fixe une structure commune et des taux minimaux pour les droits d’accise sur les produits du tabac dans les États membres. À la suite de la proposition de modernisation présentée par la Commission européenne le 16 juillet 2025, les textes de compromis diffusés par le Conseil en novembre 2026 ont porté sur l’actualisation de la structure des droits d’accise, les dispositions générales et les…
+La Directive de l’UE sur la taxation du tabac est le cadre juridique de l’Union européenne qui établit des structures communes de droits d’accise et des taux minimaux d’imposition pour les produits du tabac dans l’ensemble des États membres de l’UE. À la suite de la proposition de modernisation de la Commission européenne du 2025-07-16, des textes de compromis du Conseil diffusés en novembre 2026 ont porté sur la mise à jour des structures fiscales, les dispositions générales et les nouveaux produits à base de nicotine.
 
 **Aussi connu sous le nom de:** Directive sur la taxation du tabac, TED
 
@@ -121,7 +121,7 @@ Le Conseil a réparti les éléments techniques de la révision entre deux texte
 
 ## Citer cette page
 
-Mimirwiki. "Directive de l’UE sur la taxation du tabac." Version 443c9d4e, 2026-12-11. https://mimirwiki.com/fr/wiki/eu-tobacco-taxation-directive
+Mimirwiki. "Directive de l’UE sur la taxation du tabac." Version d118aca2, 2026-12-11. https://mimirwiki.com/fr/wiki/eu-tobacco-taxation-directive
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/eu-tobacco-taxation-directive](https://mimirwiki.com/fr/wiki/eu-tobacco-taxation-directive)

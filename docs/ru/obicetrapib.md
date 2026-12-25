@@ -1,10 +1,10 @@
 ---
 title: "Обицетрапиб (Obicetrapib)"
-subtitle: "Пероральный ингибитор CETP, одобренный Управлением по регулированию лекарственных средств и медицинских изделий Великобритании (MHRA) 26 ноября 2026 года (под названиями Ubeslo и Evlarco) для снижения холестерина ЛПНП у взрослых с…"
+subtitle: "Пероральный ингибитор CETP, одобренный MHRA Великобритании 26 ноября 2026 г. (как Ubeslo и Evlarco) для снижения уровня холестерина ЛПНП у взрослых с первичной гиперхолестеринемией или смешанной дислипидемией"
 canonical_url: https://mimirwiki.com/ru/wiki/obicetrapib
 language: ru
 page_class: concept
-revision_sha256: 3602b14b1dc2e6718cacd890f02d41a0b1bb3ae28c9f32b3229e8dd06812255b
+revision_sha256: ad74f14db87d563d6d9dceec85cfe3d1c133d79d64f4127d9521f2697d548e7b
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Ubeslo - таблетка с монотерапией обицетрапибом
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Обицетрапиб (Obicetrapib)." Версия 3602b14b, 2026-11-28. https://mimirwiki.com/ru/wiki/obicetrapib
+Mimirwiki. "Обицетрапиб (Obicetrapib)." Версия ad74f14d, 2026-11-28. https://mimirwiki.com/ru/wiki/obicetrapib
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/obicetrapib](https://mimirwiki.com/ru/wiki/obicetrapib)

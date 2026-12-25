@@ -1,10 +1,10 @@
 ---
 title: "Dignity Act (H.R. 4393)"
-subtitle: "Proposta bipartisan di riforma dell'immigrazione alla Camera dei Rappresentanti degli Stati Uniti (119° Congresso) che abbina il controllo delle frontiere e l'E-Verify obbligatorio a un Dignity Program settennale, superando i 50 cosponsor…"
+subtitle: "Disegno di legge bipartisan di riforma migratoria della Camera USA (119° Congresso) che unisce sicurezza dei confini ed E-Verify obbligatorio a un Programma Dignity di sette anni, oltre 50 co-firmatari nel novembre 2026"
 canonical_url: https://mimirwiki.com/it/wiki/dignity-act
 language: it
 page_class: concept
-revision_sha256: 7fba670e10d3d6103f18457f178897e6a02cef8eb2fe53ded5d17d7088506537
+revision_sha256: 0440981ba942d8ebc9543280b2912a34e5381b4f038f9a2a7b1ccfffa686dfd8
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -117,7 +117,7 @@ Il progetto è promosso congiuntamente da María Elvira Salazar (Partito Repubbl
 
 ## Cita questa pagina
 
-Mimirwiki. "Dignity Act (H.R. 4393)." Versione 7fba670e, 2026-11-28. https://mimirwiki.com/it/wiki/dignity-act
+Mimirwiki. "Dignity Act (H.R. 4393)." Versione 0440981b, 2026-11-28. https://mimirwiki.com/it/wiki/dignity-act
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/dignity-act](https://mimirwiki.com/it/wiki/dignity-act)

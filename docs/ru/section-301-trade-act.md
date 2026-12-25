@@ -1,10 +1,10 @@
 ---
 title: "Раздел 301 Закона о торговле 1974 года"
-subtitle: "Законодательное полномочие США, позволяющее Управлению Торгового представителя США (Office of the United States Trade Representative, USTR) расследовать и реагировать на внешнеторговые практики, которые ущемляют или ограничивают торговлю…"
+subtitle: "Законодательное полномочие США, позволяющее Управлению торгового представителя США расследовать зарубежные торговые практики, обременяющие или ограничивающие торговлю США, и реагировать на них"
 canonical_url: https://mimirwiki.com/ru/wiki/section-301-trade-act
 language: ru
 page_class: entity
-revision_sha256: 9ec8f8fd22e2db99847be8e9f16db1569008d9bfc4ec45706172b57deabf1b2e
+revision_sha256: af20a526378e2839bb434b0ec52bccfc68b3333b50aa9461076302b4c4799a74
 date_modified: 2026-11-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -111,7 +111,7 @@ USTR вынесло положительные решения в отношен�
 ## Источники
 
 1. USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors. Office of the United States Trade Representative. опубликовано 2026-11-25. https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural (проверено 2026-11-27; tier 1: government or public registry)
-2. Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea. Office of the United States Trade Representative. опубликовано 2026-11-25. https://ustr.gov/sites/default/files/files/Press/Releases/2026/Korea%20FRN.pdf (проверено 2026-11-27; tier 1: government or public registry)
+2. Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea. Office of the United States Trade Representative. опубликовано 2026-12-03. https://ustr.gov/sites/default/files/files/Press/Releases/2026/KoreaFRN.pdf (проверено 2026-12-24; tier 1: government or public registry)
 3. Section 301: Structural Excess Capacity and Production in Manufacturing Sectors. Office of the United States Trade Representative. опубликовано 2026-11-25. https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors (проверено 2026-11-27; tier 1: government or public registry)
 4. Federal Register Public Inspection Document 2026-05214. Office of the Federal Register. опубликовано 2026-03-17. https://public-inspection.federalregister.gov/2026-05214.pdf (проверено 2026-11-27; tier 1: government or public registry)
 5. USTR Proposes Tariffs Following 14 Section 301 Manufacturing Excess Capacity Investigations. Holland & Knight. опубликовано 2026-11-25. https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 (проверено 2026-11-27; tier 2: academic or news)
@@ -120,7 +120,7 @@ USTR вынесло положительные решения в отношен�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Раздел 301 Закона о торговле 1974 года." Версия 9ec8f8fd, 2026-11-27. https://mimirwiki.com/ru/wiki/section-301-trade-act
+Mimirwiki. "Раздел 301 Закона о торговле 1974 года." Версия af20a526, 2026-11-27. https://mimirwiki.com/ru/wiki/section-301-trade-act
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/section-301-trade-act](https://mimirwiki.com/ru/wiki/section-301-trade-act)

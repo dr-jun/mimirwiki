@@ -4,7 +4,7 @@ subtitle: "Concentration risk in UK financial services cloud infrastructure and 
 canonical_url: https://mimirwiki.com/wiki/uk-financial-cloud-dependency
 language: en
 page_class: entity
-revision_sha256: 8dac7358e2a4e15e777c87fe8456529d4df532bc65369e1c6e018bcb11310d2a
+revision_sha256: a7a4d293edb6bcf38ba783883ce30af42a87e01bfe4eed3cb70541e856f33270
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -108,11 +108,11 @@ On November 4, 2026, the Bank of England Governor wrote to Dame Meg Hillier rega
 3. UK financial regulators to begin overseeing Critical Third Parties announced by Treasury. Financial Conduct Authority (FCA). published 2026-07-09. https://www.fca.org.uk/news/statements/uk-financial-regulators-overseeing-critical-third-parties-announced-treasury (checked 2026-12-17; tier 2: academic or news)
 4. Critical Third Parties: Strengthening UK Financial Services. Financial Conduct Authority (FCA). published 2026-07-10. https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services (checked 2026-12-17; tier 2: academic or news)
 5. Letter from the Governor to Dame Meg Hillier on the Critical Third Parties regime and Google Cloud service disruptions. Bank of England. published 2026-11-04. https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-the-governor-to-dame-meg-hillier-4-november-2026.pdf (checked 2026-12-17; tier 2: academic or news)
-6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4_4.pdf (checked 2026-12-17; tier 2: academic or news)
+6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf (checked 2026-12-24; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "UK Financial Cloud Dependency and Operational Resilience." Version 8dac7358, 2026-12-17. https://mimirwiki.com/wiki/uk-financial-cloud-dependency
+Mimirwiki. "UK Financial Cloud Dependency and Operational Resilience." Version a7a4d293, 2026-12-17. https://mimirwiki.com/wiki/uk-financial-cloud-dependency
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/uk-financial-cloud-dependency](https://mimirwiki.com/wiki/uk-financial-cloud-dependency)

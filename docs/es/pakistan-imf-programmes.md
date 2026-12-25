@@ -4,7 +4,7 @@ subtitle: "Acuerdos del Fondo Monetario Internacional en el marco del Servicio A
 canonical_url: https://mimirwiki.com/es/wiki/pakistan-imf-programmes
 language: es
 page_class: entity
-revision_sha256: 4fb7e4ab03195903259b209a1c8cce29bdea170582e5b1115cb240554350bef1
+revision_sha256: 97c2ed2ce0ec8327ac6420a48c8dd50a16ad9748ab21c04330aeba15e0d20471
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Pakistán cuenta con un acuerdo de 37 meses por 7.000 millones de dólares en el marco del EFF para reformas macroeconómicas y estructurales, y otro de 28 meses por 1.400 millones de dólares en el marco del RSF para políticas de resiliencia climática. El 11 de diciembre de 2026, el Directorio Ejecutivo del FMI concluyó la cuarta revisión del EFF, la tercera del RSF y la consulta de 2026 del Artículo IV. Autorizó el acceso a unos 1.200 millones de dólares (1.000 millones del EFF y 205 millones del RSF), con lo que los desembolsos acumulados ascendieron a cerca de 6.000 millones de dólares.
 
-Los programas del FMI en Pakistán comprenden dos acuerdos de préstamo simultáneos entre Pakistán y el Fondo Monetario Internacional (FMI) que respaldan la estabilización macroeconómica y la resiliencia climática: un acuerdo de 37 meses por 7.000 millones de dólares en el marco del Servicio Ampliado del FMI (EFF, por sus siglas en inglés) y otro de 28 meses por 1.400 millones de dólares en el marco del Servicio de Resiliencia y Sostenibilidad (RSF, por sus siglas en inglés). Ambos tienen…
+Los Programas del FMI en Pakistán se refieren a los acuerdos de préstamo concurrentes entre Pakistán y el Fondo Monetario Internacional (FMI) que apoyan la estabilización macroeconómica y la resiliencia climática: un Servicio Ampliado del Fondo (EFF, por sus siglas en inglés) de 37 meses por valor de 7000 millones de dólares y un Servicio de Resiliencia y Sostenibilidad (RSF, por sus siglas en inglés) de 28 meses por valor de 1400 millones de dólares, ambos programados para concluir en septiembre de 2027.
 
 **También conocido como:** Acuerdos EFF y RSF del FMI con Pakistán, Programas de préstamo del FMI a Pakistán
 
@@ -130,7 +130,7 @@ El FMI advirtió de los elevados riesgos derivados de las tensiones geopolítica
 
 ## Citar esta página
 
-Mimirwiki. "Programas del FMI en Pakistán." Versión 4fb7e4ab, 2026-12-12. https://mimirwiki.com/es/wiki/pakistan-imf-programmes
+Mimirwiki. "Programas del FMI en Pakistán." Versión 97c2ed2c, 2026-12-12. https://mimirwiki.com/es/wiki/pakistan-imf-programmes
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/pakistan-imf-programmes](https://mimirwiki.com/es/wiki/pakistan-imf-programmes)

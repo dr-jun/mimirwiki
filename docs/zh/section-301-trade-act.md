@@ -4,7 +4,7 @@ subtitle: "美国法定授权，允许美国贸易代表办公室（USTR）调�
 canonical_url: https://mimirwiki.com/zh/wiki/section-301-trade-act
 language: zh
 page_class: entity
-revision_sha256: 75d2f3812adfa2254c9d8b0fa420edd9c88059112bf55d9813ec26425491197a
+revision_sha256: 78c28dc897ea5d9b03a7357c6d1432cfbf524385ef3302f95134d57fac219613
 date_modified: 2026-11-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -111,7 +111,7 @@ USTR对孟加拉国、柬埔寨、中国、欧盟、印度、印度尼西亚、�
 ## 来源
 
 1. USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors. Office of the United States Trade Representative. 发布于 2026-11-25. https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural (访问于 2026-11-27; tier 1: government or public registry)
-2. Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea. Office of the United States Trade Representative. 发布于 2026-11-25. https://ustr.gov/sites/default/files/files/Press/Releases/2026/Korea%20FRN.pdf (访问于 2026-11-27; tier 1: government or public registry)
+2. Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea. Office of the United States Trade Representative. 发布于 2026-12-03. https://ustr.gov/sites/default/files/files/Press/Releases/2026/KoreaFRN.pdf (访问于 2026-12-24; tier 1: government or public registry)
 3. Section 301: Structural Excess Capacity and Production in Manufacturing Sectors. Office of the United States Trade Representative. 发布于 2026-11-25. https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors (访问于 2026-11-27; tier 1: government or public registry)
 4. Federal Register Public Inspection Document 2026-05214. Office of the Federal Register. 发布于 2026-03-17. https://public-inspection.federalregister.gov/2026-05214.pdf (访问于 2026-11-27; tier 1: government or public registry)
 5. USTR Proposes Tariffs Following 14 Section 301 Manufacturing Excess Capacity Investigations. Holland & Knight. 发布于 2026-11-25. https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 (访问于 2026-11-27; tier 2: academic or news)
@@ -120,7 +120,7 @@ USTR对孟加拉国、柬埔寨、中国、欧盟、印度、印度尼西亚、�
 
 ## 引用本页
 
-Mimirwiki. "1974年贸易法第301条." 版本 75d2f381, 2026-11-27. https://mimirwiki.com/zh/wiki/section-301-trade-act
+Mimirwiki. "1974年贸易法第301条." 版本 78c28dc8, 2026-11-27. https://mimirwiki.com/zh/wiki/section-301-trade-act
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/section-301-trade-act](https://mimirwiki.com/zh/wiki/section-301-trade-act)

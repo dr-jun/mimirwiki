@@ -4,7 +4,7 @@ subtitle: "英国の金融サービスにおけるクラウドインフラの集
 canonical_url: https://mimirwiki.com/ja/wiki/uk-financial-cloud-dependency
 language: ja
 page_class: entity
-revision_sha256: 623249241464c92c5f110ede84a0f469b79196f3e11b3e22d905856d25fa5198
+revision_sha256: dbb3190a033ec12931e43c28e78d9a4be4536d8fb00c511841b26261feb490f7
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -108,11 +108,11 @@ IT Proの報道によると、英財務省はAWS、Microsoft、Oracleに加え�
 3. UK financial regulators to begin overseeing Critical Third Parties announced by Treasury. Financial Conduct Authority (FCA). 公開 2026-07-09. https://www.fca.org.uk/news/statements/uk-financial-regulators-overseeing-critical-third-parties-announced-treasury (閲覧 2026-12-17; tier 2: academic or news)
 4. Critical Third Parties: Strengthening UK Financial Services. Financial Conduct Authority (FCA). 公開 2026-07-10. https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services (閲覧 2026-12-17; tier 2: academic or news)
 5. Letter from the Governor to Dame Meg Hillier on the Critical Third Parties regime and Google Cloud service disruptions. Bank of England. 公開 2026-11-04. https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-the-governor-to-dame-meg-hillier-4-november-2026.pdf (閲覧 2026-12-17; tier 2: academic or news)
-6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4_4.pdf (閲覧 2026-12-17; tier 2: academic or news)
+6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf (閲覧 2026-12-24; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "英国の金融機関におけるクラウド依存と運用レジリエンス." 版 62324924, 2026-12-17. https://mimirwiki.com/ja/wiki/uk-financial-cloud-dependency
+Mimirwiki. "英国の金融機関におけるクラウド依存と運用レジリエンス." 版 dbb3190a, 2026-12-17. https://mimirwiki.com/ja/wiki/uk-financial-cloud-dependency
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/uk-financial-cloud-dependency](https://mimirwiki.com/ja/wiki/uk-financial-cloud-dependency)

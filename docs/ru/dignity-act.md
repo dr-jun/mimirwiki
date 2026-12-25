@@ -1,10 +1,10 @@
 ---
 title: "Закон о достоинстве (Dignity Act, H.R. 4393)"
-subtitle: "Двухпартийный законопроект Палаты представителей США о миграционной реформе (119-й созыв Конгресса), сочетающий усиление пограничной безопасности и обязательную систему E-Verify с семилетней Программой достоинства; в ноябре 2026 года…"
+subtitle: "Двухпартийный законопроект об иммиграционной реформе Палаты представителей США (119-й Конгресс), сочетающий охрану границ и обязательный E-Verify с 7-летней Программой достоинства (свыше 50 соавторов в ноябре 2026 г.)"
 canonical_url: https://mimirwiki.com/ru/wiki/dignity-act
 language: ru
 page_class: concept
-revision_sha256: c56f65a6e1788ba6f293a6d5874ad10634be86ea7deb3a0d961b6e00a782ef02
+revision_sha256: f3c72ce3323007c33b334423b6575217558e4292bb2d36fa998817910944ceeb
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -117,7 +117,7 @@ H.R. 4393 предлагает сочетать усиленную погран�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Закон о достоинстве (Dignity Act, H.R. 4393)." Версия c56f65a6, 2026-11-28. https://mimirwiki.com/ru/wiki/dignity-act
+Mimirwiki. "Закон о достоинстве (Dignity Act, H.R. 4393)." Версия f3c72ce3, 2026-11-28. https://mimirwiki.com/ru/wiki/dignity-act
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/dignity-act](https://mimirwiki.com/ru/wiki/dignity-act)

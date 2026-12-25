@@ -4,7 +4,7 @@ subtitle: "英国金融服务云基础设施的集中风险与关键第三方监
 canonical_url: https://mimirwiki.com/zh/wiki/uk-financial-cloud-dependency
 language: zh
 page_class: entity
-revision_sha256: b6cb099cfdb347ff5f831923593e885fedd44f8822587588c5db44fab0bdafa0
+revision_sha256: 8316add145c16a610f1007e942c80d818fc3474895c546cc6457a719535eb483
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -108,11 +108,11 @@ IT Pro报道称，英国财政部将谷歌云与AWS、微软和甲骨文一同�
 3. UK financial regulators to begin overseeing Critical Third Parties announced by Treasury. Financial Conduct Authority (FCA). 发布于 2026-07-09. https://www.fca.org.uk/news/statements/uk-financial-regulators-overseeing-critical-third-parties-announced-treasury (访问于 2026-12-17; tier 2: academic or news)
 4. Critical Third Parties: Strengthening UK Financial Services. Financial Conduct Authority (FCA). 发布于 2026-07-10. https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services (访问于 2026-12-17; tier 2: academic or news)
 5. Letter from the Governor to Dame Meg Hillier on the Critical Third Parties regime and Google Cloud service disruptions. Bank of England. 发布于 2026-11-04. https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-the-governor-to-dame-meg-hillier-4-november-2026.pdf (访问于 2026-12-17; tier 2: academic or news)
-6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4_4.pdf (访问于 2026-12-17; tier 2: academic or news)
+6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf (访问于 2026-12-24; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "英国金融云依赖与运营韧性." 版本 b6cb099c, 2026-12-17. https://mimirwiki.com/zh/wiki/uk-financial-cloud-dependency
+Mimirwiki. "英国金融云依赖与运营韧性." 版本 8316add1, 2026-12-17. https://mimirwiki.com/zh/wiki/uk-financial-cloud-dependency
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/uk-financial-cloud-dependency](https://mimirwiki.com/zh/wiki/uk-financial-cloud-dependency)

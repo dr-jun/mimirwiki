@@ -4,7 +4,7 @@ subtitle: "Iniziativa del Ministero dell’Istruzione della Corea del Sud che fi
 canonical_url: https://mimirwiki.com/it/wiki/korea-university-ai-subscription-program
 language: it
 page_class: concept
-revision_sha256: 1721c89ea0e7dcaf32c4b00a06c255e8dc6753fe4fa8c1d7d3a2ecc29083fe46
+revision_sha256: f53c30cc00ca1c9ad414189b51aabfe49ab82a17b649635d82d76901b625eb67
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Il programma del Ministero dell’Istruzione sudcoreano prevede 19,96 miliardi di KRW di fondi statali per il 2027 (circa 20 miliardi), oltre al cofinanziamento delle università. Gli atenei aderenti, riuniti in consorzi coordinati dalla Korea Advancing Schools Foundation, stipulano contratti congiunti per offrire servizi di IA generativa a pagamento agli iscritti a corsi di laurea, master e dottorato a partire da marzo 2027.
 
-Il Programma sudcoreano di abbonamenti collettivi all’IA per studenti universitari è un’iniziativa del Ministero dell’Istruzione della Corea del Sud, con avvio previsto a marzo 2027, che sovvenziona l’acquisto su larga scala, tramite consorzi universitari, di servizi di IA generativa a pagamento per gli studenti iscritti. Finanziato con 19,96 miliardi di won sudcoreani (KRW) di fondi statali per il 2027 e con contributi delle università, il programma mira a ridurre i costi a carico degli…
+Il Programma sudcoreano di abbonamenti collettivi all’IA per studenti universitari è un'iniziativa del Ministero dell'Istruzione della Corea del Sud il cui lancio è previsto per marzo 2027, che sovvenziona acquisti collettivi tramite consorzi di servizi a pagamento di IA generativa per gli studenti universitari iscritti. Sostenuto da 19,96 miliardi di KRW in fondi nazionali per il 2027 più il cofinanziamento delle università, mira a ridurre i costi personali e a colmare i divari di accesso all'IA.
 
 **Noto anche come:** 대학생 AI 공동구독 지원사업, 대학생 인공지능 공동구독 지원사업
 
@@ -123,7 +123,7 @@ Il Ministero dell’Istruzione prevede di attivare il servizio per gli studenti 
 
 ## Cita questa pagina
 
-Mimirwiki. "Programma sudcoreano di abbonamenti collettivi all’IA per studenti universitari." Versione 1721c89e, 2026-12-07. https://mimirwiki.com/it/wiki/korea-university-ai-subscription-program
+Mimirwiki. "Programma sudcoreano di abbonamenti collettivi all’IA per studenti universitari." Versione f53c30cc, 2026-12-07. https://mimirwiki.com/it/wiki/korea-university-ai-subscription-program
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/it/wiki/korea-university-ai-subscription-program)

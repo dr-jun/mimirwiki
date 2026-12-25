@@ -4,7 +4,7 @@ subtitle: "Iniciativa do Ministério da Educação da Coreia do Sul que financia
 canonical_url: https://mimirwiki.com/pt/wiki/korea-university-ai-subscription-program
 language: pt
 page_class: concept
-revision_sha256: a22103fc25eed8d79cd1559ee2f1741a173580dc778f1af20fc21817de99f9d7
+revision_sha256: a5fcf21f5557d146ecad51ea1bc1d891f04e932d451dd27953d34723c978f93d
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > O programa do Ministério da Educação da Coreia do Sul conta, em 2027, com 19,96 bilhões de KRW em recursos nacionais (cerca de 20 bilhões de KRW), além da contrapartida das universidades. A partir de março de 2027, as instituições participantes contratarão conjuntamente serviços pagos de IA generativa para estudantes matriculados na graduação e na pós-graduação, por meio de consórcios coordenados pela Korea Advancing Schools Foundation.
 
-O Programa de Assinaturas Coletivas de IA para Universitários na Coreia do Sul é uma iniciativa do Ministério da Educação sul-coreano, com início previsto para março de 2027, que subsidia a contratação em grande escala de serviços pagos de IA generativa por consórcios universitários para estudantes matriculados. Com 19,96 bilhões de wons sul-coreanos (KRW) em recursos nacionais de 2027, além da contrapartida das universidades, o programa busca reduzir os gastos individuais e as desigualdades…
+O Programa de Assinaturas Coletivas de IA para Universitários na Coreia do Sul é uma iniciativa do Ministério da Educação da Coreia do Sul com lançamento previsto para março de 2027 que subsidia compras em lote baseadas em consórcios de serviços pagos de IA generativa para estudantes universitários matriculados. Apoiado por 19,96 bilhões de KRW em fundos nacionais de 2027 mais contrapartidas das universidades, tem como objetivo reduzir os custos pessoais e diminuir as lacunas de acesso à IA.
 
 **Também conhecido como:** 대학생 AI 공동구독 지원사업, 대학생 인공지능 공동구독 지원사업
 
@@ -123,7 +123,7 @@ O Ministério da Educação prevê liberar o acesso aos estudantes em março de 
 
 ## Citar esta página
 
-Mimirwiki. "Programa de Assinaturas Coletivas de IA para Universitários na Coreia do Sul." Versão a22103fc, 2026-12-07. https://mimirwiki.com/pt/wiki/korea-university-ai-subscription-program
+Mimirwiki. "Programa de Assinaturas Coletivas de IA para Universitários na Coreia do Sul." Versão a5fcf21f, 2026-12-07. https://mimirwiki.com/pt/wiki/korea-university-ai-subscription-program
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-university-ai-subscription-program](https://mimirwiki.com/pt/wiki/korea-university-ai-subscription-program)

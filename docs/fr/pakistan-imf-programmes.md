@@ -4,7 +4,7 @@ subtitle: "Accords au titre du mécanisme élargi de crédit et de la facilité 
 canonical_url: https://mimirwiki.com/fr/wiki/pakistan-imf-programmes
 language: fr
 page_class: entity
-revision_sha256: 5c4832c6e5b763e8f089b5baf0321076c291316c887bb7823fa60c6100225389
+revision_sha256: f95d630b37e30e30a0e91889e3cdb9c3ca705ed7dfd71f704c9362149e326451
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Le Pakistan bénéficie de deux accords avec le FMI : 7 milliards de dollars sur 37 mois au titre du MEDC pour les réformes macroéconomiques et structurelles, et 1,4 milliard sur 28 mois au titre de la FRD pour les politiques de résilience climatique. Le 11 décembre 2026, le conseil d’administration du FMI a achevé la quatrième revue du MEDC, la troisième revue de la FRD et les consultations de 2026 au titre de l’article IV. Il a autorisé un décaissement d’environ 1,2 milliard de dollars (1 milliard au titre du MEDC et 205 millions au titre de la FRD), portant les décaissements cumulés à environ 6 milliards de dollars.
 
-Les programmes du FMI au Pakistan désignent deux accords de prêt menés en parallèle entre le Pakistan et le Fonds monétaire international (FMI) pour soutenir la stabilisation macroéconomique et la résilience climatique : un accord de 7 milliards de dollars sur 37 mois au titre du mécanisme élargi de crédit (MEDC, EFF en anglais) et un accord de 1,4 milliard de dollars sur 28 mois au titre de la facilité pour la résilience et la durabilité (FRD, RSF en anglais). Les deux accords doivent prendre…
+Les Programmes du FMI au Pakistan désignent les accords de prêt concomitants conclus entre le Pakistan et le Fonds monétaire international (FMI) pour soutenir la stabilisation macroéconomique et la résilience climatique : un mécanisme élargi de crédit (EFF) de 37 mois d'un montant de 7 milliards de dollars et une facilité pour la résilience et la durabilité (RSF) de 28 mois d'un montant de 1,4 milliard de dollars, tous deux devant s'achever d'ici septembre 2027.
 
 **Aussi connu sous le nom de:** Pakistan : accords au titre du MEDC et de la FRD du FMI, Programmes de prêt du FMI au Pakistan
 
@@ -130,7 +130,7 @@ Le FMI a signalé des risques élevés liés aux tensions géopolitiques, à la 
 
 ## Citer cette page
 
-Mimirwiki. "Programmes du FMI au Pakistan." Version 5c4832c6, 2026-12-12. https://mimirwiki.com/fr/wiki/pakistan-imf-programmes
+Mimirwiki. "Programmes du FMI au Pakistan." Version f95d630b, 2026-12-12. https://mimirwiki.com/fr/wiki/pakistan-imf-programmes
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/pakistan-imf-programmes](https://mimirwiki.com/fr/wiki/pakistan-imf-programmes)

@@ -4,7 +4,7 @@ subtitle: "यूके वित्तीय सेवा क्लाउड �
 canonical_url: https://mimirwiki.com/hi/wiki/uk-financial-cloud-dependency
 language: hi
 page_class: entity
-revision_sha256: a4df7de15aa4cdee2c8291189d0302ae2ad40c7e8e2ff3a8af8abb8837736a46
+revision_sha256: 8e1381c4f0048ea4d945e3701cce274056f5575cddcf94b5d8805b7682c7fa1b
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -108,11 +108,11 @@ IT Pro ने बताया कि एचएम ट्रेजरी ने A
 3. UK financial regulators to begin overseeing Critical Third Parties announced by Treasury. Financial Conduct Authority (FCA). प्रकाशित 2026-07-09. https://www.fca.org.uk/news/statements/uk-financial-regulators-overseeing-critical-third-parties-announced-treasury (जांचा गया 2026-12-17; tier 2: academic or news)
 4. Critical Third Parties: Strengthening UK Financial Services. Financial Conduct Authority (FCA). प्रकाशित 2026-07-10. https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services (जांचा गया 2026-12-17; tier 2: academic or news)
 5. Letter from the Governor to Dame Meg Hillier on the Critical Third Parties regime and Google Cloud service disruptions. Bank of England. प्रकाशित 2026-11-04. https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-the-governor-to-dame-meg-hillier-4-november-2026.pdf (जांचा गया 2026-12-17; tier 2: academic or news)
-6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4_4.pdf (जांचा गया 2026-12-17; tier 2: academic or news)
+6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf (जांचा गया 2026-12-24; tier 2: academic or news)
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "यूके वित्तीय क्लाउड निर्भरता और परिचालन लचीलापन." संस्करण a4df7de1, 2026-12-17. https://mimirwiki.com/hi/wiki/uk-financial-cloud-dependency
+Mimirwiki. "यूके वित्तीय क्लाउड निर्भरता और परिचालन लचीलापन." संस्करण 8e1381c4, 2026-12-17. https://mimirwiki.com/hi/wiki/uk-financial-cloud-dependency
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/uk-financial-cloud-dependency](https://mimirwiki.com/hi/wiki/uk-financial-cloud-dependency)

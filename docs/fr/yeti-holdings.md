@@ -1,10 +1,10 @@
 ---
 title: "YETI Holdings"
-subtitle: "Entreprise américaine de produits de consommation pour le plein air, vendant des glacières isothermes, des sacs et des articles de boisson, présentant ses résultats du troisième trimestre 2026 et ses promotions du Black Friday en novembre…"
+subtitle: "Entreprise américaine de produits de plein air vendant des glacières isothermes, des sacs et des contenants pour boissons, annonçant ses résultats du T3 2026 et des promotions du Black Friday en novembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/yeti-holdings
 language: fr
 page_class: entity
-revision_sha256: d4b5d2713e65b494eb9562295d8be504e25dbd4f4c26a3ed69a2a0ea6370441b
+revision_sha256: f00bd25fd8cfa0755d9b32964eea38e2ef9f9601ca866ea369a8fd6b166c6c14
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -122,7 +122,7 @@ En novembre 2026, TechRadar et Popular Science ont signalé des réductions de 2
 
 ## Citer cette page
 
-Mimirwiki. "YETI Holdings." Version d4b5d271, 2026-11-28. https://mimirwiki.com/fr/wiki/yeti-holdings
+Mimirwiki. "YETI Holdings." Version f00bd25f, 2026-11-28. https://mimirwiki.com/fr/wiki/yeti-holdings
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/yeti-holdings](https://mimirwiki.com/fr/wiki/yeti-holdings)

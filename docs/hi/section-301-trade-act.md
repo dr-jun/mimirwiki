@@ -1,10 +1,10 @@
 ---
 title: "1974 के व्यापार अधिनियम की धारा 301 (Section 301 of the Trade Act of 1974)"
-subtitle: "अमेरिकी वैधानिक प्राधिकार जो संयुक्त राज्य व्यापार प्रतिनिधि कार्यालय (Office of the United States Trade Representative) को उन विदेशी व्यापार प्रथाओं की जांच करने और उन पर प्रतिक्रिया देने की अनुमति देता है जो अमेरिकी वाणिज्य पर बोझ डालती…"
+subtitle: "अमेरिकी वैधानिक अधिकार जो संयुक्त राज्य व्यापार प्रतिनिधि के कार्यालय को अमेरिकी वाणिज्य पर बोझ डालने या उसे प्रतिबंधित करने वाली विदेशी व्यापार प्रथाओं की जांच करने और उनका जवाब देने की अनुमति देता है"
 canonical_url: https://mimirwiki.com/hi/wiki/section-301-trade-act
 language: hi
 page_class: entity
-revision_sha256: 33c455523370e5a70cb7625dbd7a7c1ca8fd100fd7d191bb5666d956ea4c510a
+revision_sha256: 84cbcb83e7b78d9dae366bce81c59187aca1919e5e01b9b432b9f33cebfa5f6d
 date_modified: 2026-11-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -111,7 +111,7 @@ USTR ने बांग्लादेश, कंबोडिया, चीन,
 ## स्रोत
 
 1. USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors. Office of the United States Trade Representative. प्रकाशित 2026-11-25. https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural (जांचा गया 2026-11-27; tier 1: government or public registry)
-2. Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea. Office of the United States Trade Representative. प्रकाशित 2026-11-25. https://ustr.gov/sites/default/files/files/Press/Releases/2026/Korea%20FRN.pdf (जांचा गया 2026-11-27; tier 1: government or public registry)
+2. Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea. Office of the United States Trade Representative. प्रकाशित 2026-12-03. https://ustr.gov/sites/default/files/files/Press/Releases/2026/KoreaFRN.pdf (जांचा गया 2026-12-24; tier 1: government or public registry)
 3. Section 301: Structural Excess Capacity and Production in Manufacturing Sectors. Office of the United States Trade Representative. प्रकाशित 2026-11-25. https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors (जांचा गया 2026-11-27; tier 1: government or public registry)
 4. Federal Register Public Inspection Document 2026-05214. Office of the Federal Register. प्रकाशित 2026-03-17. https://public-inspection.federalregister.gov/2026-05214.pdf (जांचा गया 2026-11-27; tier 1: government or public registry)
 5. USTR Proposes Tariffs Following 14 Section 301 Manufacturing Excess Capacity Investigations. Holland & Knight. प्रकाशित 2026-11-25. https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301 (जांचा गया 2026-11-27; tier 2: academic or news)
@@ -120,7 +120,7 @@ USTR ने बांग्लादेश, कंबोडिया, चीन,
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "1974 के व्यापार अधिनियम की धारा 301 (Section 301 of the Trade Act of 1974)." संस्करण 33c45552, 2026-11-27. https://mimirwiki.com/hi/wiki/section-301-trade-act
+Mimirwiki. "1974 के व्यापार अधिनियम की धारा 301 (Section 301 of the Trade Act of 1974)." संस्करण 84cbcb83, 2026-11-27. https://mimirwiki.com/hi/wiki/section-301-trade-act
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/section-301-trade-act](https://mimirwiki.com/hi/wiki/section-301-trade-act)

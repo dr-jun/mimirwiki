@@ -4,7 +4,7 @@ subtitle: "Риск концентрации в инфраструктуре о�
 canonical_url: https://mimirwiki.com/ru/wiki/uk-financial-cloud-dependency
 language: ru
 page_class: entity
-revision_sha256: c5f62dc6310b2cfcb3dc95c0236de72601581fc664dc02779e4572681ca316ac
+revision_sha256: caf436b5534b65f0b845e072b1bd7cc48977dc1f9cde6b12f26c6247dddbcd1a
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -108,11 +108,11 @@ translations:
 3. UK financial regulators to begin overseeing Critical Third Parties announced by Treasury. Financial Conduct Authority (FCA). опубликовано 2026-07-09. https://www.fca.org.uk/news/statements/uk-financial-regulators-overseeing-critical-third-parties-announced-treasury (проверено 2026-12-17; tier 2: academic or news)
 4. Critical Third Parties: Strengthening UK Financial Services. Financial Conduct Authority (FCA). опубликовано 2026-07-10. https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services (проверено 2026-12-17; tier 2: academic or news)
 5. Letter from the Governor to Dame Meg Hillier on the Critical Third Parties regime and Google Cloud service disruptions. Bank of England. опубликовано 2026-11-04. https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-the-governor-to-dame-meg-hillier-4-november-2026.pdf (проверено 2026-12-17; tier 2: academic or news)
-6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4_4.pdf (проверено 2026-12-17; tier 2: academic or news)
+6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf (проверено 2026-12-24; tier 2: academic or news)
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Зависимость финансового сектора Великобритании от облачных технологий и операционная устойчивость." Версия c5f62dc6, 2026-12-17. https://mimirwiki.com/ru/wiki/uk-financial-cloud-dependency
+Mimirwiki. "Зависимость финансового сектора Великобритании от облачных технологий и операционная устойчивость." Версия caf436b5, 2026-12-17. https://mimirwiki.com/ru/wiki/uk-financial-cloud-dependency
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/uk-financial-cloud-dependency](https://mimirwiki.com/ru/wiki/uk-financial-cloud-dependency)

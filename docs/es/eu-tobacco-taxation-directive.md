@@ -4,7 +4,7 @@ subtitle: "Directiva de la Unión Europea que establece estructuras comunes y ti
 canonical_url: https://mimirwiki.com/es/wiki/eu-tobacco-taxation-directive
 language: es
 page_class: entity
-revision_sha256: 2064aba5c5bfb7f866a177cfdb7c9dee64b241c124a6b22b180c689b09bdeae8
+revision_sha256: bab1ea4f0b84c04b521d83ae8da113d60bf9200fd875de8f95e59f0556e99011
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > La Directiva de la UE sobre la fiscalidad del tabaco establece normas comunes y tipos mínimos de los impuestos especiales sobre los productos del tabaco. Tras la propuesta de modernización de la Comisión Europea, del 16 de julio de 2025, tres documentos de trabajo del Consejo de la Unión Europea de noviembre de 2026 permitieron avanzar en la revisión de las normas aplicables al tabaco tradicional y a los productos de nicotina más recientes: el ST 15880, sobre estructuras y tipos, el ST 16451, sobre disposiciones generales, y el CM 5181, documento de registro del ECOFIN. El acuerdo político en el Consejo, la adopción definitiva y la aplicación nacional son etapas distintas. Al 11 de diciembre de 2026 seguían sin confirmarse la adopción definitiva, la transposición en los Estados miembros y las fechas de entrada en vigor por producto.
 
-La Directiva de la UE sobre la fiscalidad del tabaco es el marco jurídico de la Unión Europea que establece estructuras comunes y tipos mínimos de los impuestos especiales sobre los productos del tabaco en los Estados miembros. Tras la propuesta de modernización presentada por la Comisión Europea el 16 de julio de 2025, los textos de compromiso del Consejo que circularon en noviembre de 2026 abordaron la actualización de las estructuras impositivas, las disposiciones generales y los productos…
+La Directiva de la UE sobre la fiscalidad del tabaco es el marco jurídico de la Unión Europea que establece estructuras comunes de impuestos especiales y tipos impositivos mínimos para los productos del tabaco en los Estados miembros de la UE. Tras la propuesta de modernización de la Comisión Europea del 2025-07-16, los textos transaccionales del Consejo difundidos en noviembre de 2026 abordaron estructuras impositivas actualizadas, disposiciones generales y nuevos productos de nicotina.
 
 **También conocido como:** Directiva sobre la fiscalidad del tabaco, TED
 
@@ -121,7 +121,7 @@ El Consejo dividió la revisión técnica en dos textos: el ST 15880 (20 de novi
 
 ## Citar esta página
 
-Mimirwiki. "Directiva de la UE sobre la fiscalidad del tabaco." Versión 2064aba5, 2026-12-11. https://mimirwiki.com/es/wiki/eu-tobacco-taxation-directive
+Mimirwiki. "Directiva de la UE sobre la fiscalidad del tabaco." Versión bab1ea4f, 2026-12-11. https://mimirwiki.com/es/wiki/eu-tobacco-taxation-directive
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/eu-tobacco-taxation-directive](https://mimirwiki.com/es/wiki/eu-tobacco-taxation-directive)

@@ -4,7 +4,7 @@ subtitle: "مخاطر التركيز في البنية التحتية السحا
 canonical_url: https://mimirwiki.com/ar/wiki/uk-financial-cloud-dependency
 language: ar
 page_class: entity
-revision_sha256: 7013ad42880bcacc65f986773dece9edfb89f408718c1c5abda4306cf63c7fbc
+revision_sha256: 6fc4e12248ecc0930107a2633407381abb2ed4b9f9667b03dd87e019d78a6851
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -108,11 +108,11 @@ translations:
 3. UK financial regulators to begin overseeing Critical Third Parties announced by Treasury. Financial Conduct Authority (FCA). نُشر 2026-07-09. https://www.fca.org.uk/news/statements/uk-financial-regulators-overseeing-critical-third-parties-announced-treasury (تم التحقق 2026-12-17; tier 2: academic or news)
 4. Critical Third Parties: Strengthening UK Financial Services. Financial Conduct Authority (FCA). نُشر 2026-07-10. https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services (تم التحقق 2026-12-17; tier 2: academic or news)
 5. Letter from the Governor to Dame Meg Hillier on the Critical Third Parties regime and Google Cloud service disruptions. Bank of England. نُشر 2026-11-04. https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-the-governor-to-dame-meg-hillier-4-november-2026.pdf (تم التحقق 2026-12-17; tier 2: academic or news)
-6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4_4.pdf (تم التحقق 2026-12-17; tier 2: academic or news)
+6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf (تم التحقق 2026-12-24; tier 2: academic or news)
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الاعتماد على الحوسبة السحابية المالية في المملكة المتحدة والمرونة التشغيلية." الإصدار 7013ad42, 2026-12-17. https://mimirwiki.com/ar/wiki/uk-financial-cloud-dependency
+Mimirwiki. "الاعتماد على الحوسبة السحابية المالية في المملكة المتحدة والمرونة التشغيلية." الإصدار 6fc4e122, 2026-12-17. https://mimirwiki.com/ar/wiki/uk-financial-cloud-dependency
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/uk-financial-cloud-dependency](https://mimirwiki.com/ar/wiki/uk-financial-cloud-dependency)

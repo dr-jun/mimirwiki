@@ -4,7 +4,7 @@ subtitle: "Accordi del Fondo monetario internazionale nell’ambito dell’Exten
 canonical_url: https://mimirwiki.com/it/wiki/pakistan-imf-programmes
 language: it
 page_class: entity
-revision_sha256: 393d70ff12b52022561ffcb95707a90f9db2ef782769232e08621c17d2c6bd2d
+revision_sha256: 611a7bf8dbd351433bcd9cb2ec228b62edf7d31cda55630697b0294fd8e17a24
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Il programma EFF del Pakistan finanzia riforme macroeconomiche e strutturali con 7 miliardi di dollari in 37 mesi, mentre il programma RSF sostiene le politiche di resilienza climatica con 1,4 miliardi in 28 mesi. L’11 dicembre 2026 il Consiglio esecutivo del FMI ha concluso il quarto riesame dell’EFF, il terzo della RSF e la consultazione 2026 ai sensi dell’articolo IV, autorizzando l’accesso a circa 1,2 miliardi di dollari (1 miliardo tramite l’EFF e 205 milioni tramite la RSF) e portando le erogazioni cumulative a circa 6 miliardi.
 
-I programmi del FMI per il Pakistan comprendono due accordi di finanziamento paralleli tra il Pakistan e il Fondo monetario internazionale (FMI) a sostegno della stabilizzazione macroeconomica e della resilienza climatica. Il primo, nell’ambito dell’Extended Fund Facility (EFF), ha una durata di 37 mesi e un valore di 7 miliardi di dollari. Il secondo, nell’ambito della Resilience and Sustainability Facility (RSF), ha una durata di 28 mesi e un valore di 1,4 miliardi di dollari. Entrambi…
+I Programmi del FMI per il Pakistan si riferiscono agli accordi di prestito concomitanti tra il Pakistan e il Fondo Monetario Internazionale (FMI) a sostegno della stabilizzazione macroeconomica e della resilienza climatica: una Extended Fund Facility (EFF) di 37 mesi da 7 miliardi di dollari e una Resilience and Sustainability Facility (RSF) di 28 mesi da 1,4 miliardi di dollari, entrambi previsti in conclusione entro settembre 2027.
 
 **Noto anche come:** Accordi EFF e RSF del FMI con il Pakistan, Programmi di finanziamento del FMI per il Pakistan
 
@@ -130,7 +130,7 @@ Il FMI ha segnalato rischi elevati legati alle tensioni geopolitiche, alla volat
 
 ## Cita questa pagina
 
-Mimirwiki. "Programmi del FMI per il Pakistan." Versione 393d70ff, 2026-12-12. https://mimirwiki.com/it/wiki/pakistan-imf-programmes
+Mimirwiki. "Programmi del FMI per il Pakistan." Versione 611a7bf8, 2026-12-12. https://mimirwiki.com/it/wiki/pakistan-imf-programmes
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/pakistan-imf-programmes](https://mimirwiki.com/it/wiki/pakistan-imf-programmes)

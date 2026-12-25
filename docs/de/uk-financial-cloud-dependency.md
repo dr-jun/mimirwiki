@@ -4,7 +4,7 @@ subtitle: "Konzentrationsrisiko in der Cloud-Infrastruktur britischer Finanzdien
 canonical_url: https://mimirwiki.com/de/wiki/uk-financial-cloud-dependency
 language: de
 page_class: entity
-revision_sha256: 358944c39209cc8c307e6f784e37be48f9cc839a97b972f96e691ed3b65a6cf7
+revision_sha256: 553071d00432bd1c944c485da6396dcad627b996b8afac052cdd108ccd010f03
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -31,7 +31,7 @@ translations:
 
 # Abhängigkeit britischer Finanzinstitute von Cloud-Diensten und operationelle Resilienz
 
-> Da Daten der Wettbewerbs- und Marktaufsichtsbehörde (Competition and Markets Authority, CMA) zeigen, dass AWS und Microsoft im Jahr 2024 zwischen 60 % und 80 % des Umsatzes mit Cloud-Infrastruktur und -Plattformen im Vereinigten Königreich (UK) erwirtschafteten, erließ das britische Schatzamt (HM Treasury) die Verordnung über kritische Drittanbieter (Designation Regulations 2026, SI 2026/777). Diese unterstellt benannte Anbieter, darunter AWS, Microsoft, Google Cloud und Oracle, ab Juli 2026 der direkten Aufsicht über die operationelle Resilienz durch die Finanzaufsicht (FCA), die Aufsichtsbehörde für Banken und Versicherungen (PRA) und die Bank of England. Nach einem Schreiben der Bank of England im November 2026 zu Dienstunterbrechungen bei Google Cloud und den Leitlinien der FCA zur Meldung wesentlicher Drittparteien (FG26/4) bleiben aufsichtsrechtliche Ergebnisse und…
+> Nachdem Daten der Competition and Markets Authority (CMA) zeigten, dass AWS und Microsoft im Jahr 2024 rund 60 % bis 80 % der britischen Umsätze mit Cloud-Infrastruktur und -Plattformen ausmachten, erließ HM Treasury die Critical Third Parties (Designation) Regulations 2026 (SI 2026/777), wodurch benannte Anbieter wie AWS, Microsoft, Google Cloud und Oracle ab Juli 2026 unter die direkte Aufsicht über die operationelle Resilienz durch FCA, PRA und Bank of England gestellt wurden. Nach einem Schreiben der Bank of England vom November 2026 zu Dienststörungen bei Google Cloud sowie den FCA-Leitlinien zur Meldung wesentlicher Drittparteien (FG26/4) bleiben die aufsichtsrechtlichen Ergebnisse und die realen Failover-Kapazitäten bei Ausfällen unbestätigt.
 
 Die Abhängigkeit britischer Finanzinstitute von Cloud-Diensten bezeichnet das systemische operationelle Risiko, das aus der konzentrierten Nutzung nur weniger Cloud-Dienstanbieter durch britische Finanzinstitute resultiert, sowie den gesetzlichen Regulierungsrahmen für kritische Drittanbieter (Critical Third Parties, CTP) zur Überwachung der Resilienz dieser Anbieter.
 
@@ -108,11 +108,11 @@ Am 4. November 2026 schrieb der Gouverneur der Bank of England an Dame Meg Hilli
 3. UK financial regulators to begin overseeing Critical Third Parties announced by Treasury. Financial Conduct Authority (FCA). veröffentlicht 2026-07-09. https://www.fca.org.uk/news/statements/uk-financial-regulators-overseeing-critical-third-parties-announced-treasury (geprüft 2026-12-17; tier 2: academic or news)
 4. Critical Third Parties: Strengthening UK Financial Services. Financial Conduct Authority (FCA). veröffentlicht 2026-07-10. https://www.fca.org.uk/firms/critical-third-parties-strengthening-uk-financial-services (geprüft 2026-12-17; tier 2: academic or news)
 5. Letter from the Governor to Dame Meg Hillier on the Critical Third Parties regime and Google Cloud service disruptions. Bank of England. veröffentlicht 2026-11-04. https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-the-governor-to-dame-meg-hillier-4-november-2026.pdf (geprüft 2026-12-17; tier 2: academic or news)
-6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4_4.pdf (geprüft 2026-12-17; tier 2: academic or news)
+6. FG26/4: Material Third Party Reporting. Financial Conduct Authority (FCA). https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf (geprüft 2026-12-24; tier 2: academic or news)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Abhängigkeit britischer Finanzinstitute von Cloud-Diensten und operationelle Resilienz." Version 358944c3, 2026-12-17. https://mimirwiki.com/de/wiki/uk-financial-cloud-dependency
+Mimirwiki. "Abhängigkeit britischer Finanzinstitute von Cloud-Diensten und operationelle Resilienz." Version 553071d0, 2026-12-17. https://mimirwiki.com/de/wiki/uk-financial-cloud-dependency
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/uk-financial-cloud-dependency](https://mimirwiki.com/de/wiki/uk-financial-cloud-dependency)

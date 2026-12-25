@@ -4,7 +4,7 @@ subtitle: "Staatlicher südkoreanischer Wagniskapital-Dachfonds unter der Verwal
 canonical_url: https://mimirwiki.com/de/wiki/korea-mother-fund
 language: de
 page_class: entity
-revision_sha256: 81ea9b8064b61493347f331fd0d8b92c9f328e6d587049abc9d559e048bf7e43
+revision_sha256: e55c33b5473d1a2719d5b4da6b36d76677e12935f70d97788075e7ce59720ea7
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > Der Korea Fund of Funds (Korea Mother Fund) ist Südkoreas staatlich gestützter Wagniskapital-Dachfonds. Er wurde am 15. Juli 2005 gegründet und wird von der Korea Venture Investment Corp. verwaltet. Ministerien stellen öffentliche Mittel bereit, mit denen sich der Dachfonds als Kommanditist an privaten Wagniskapitalfonds beteiligt, die kleine Unternehmen und Start-ups finanzieren.
 
-Der Korea Fund of Funds ist ein staatlicher südkoreanischer Dachfonds, der 2005 gegründet wurde, um über Investitionen in private Wagniskapitalfonds Wagniskapital bereitzustellen. Er beteiligt sich nicht direkt an Start-ups. Der Dachfonds wurde auf Grundlage des Gesetzes über Sondermaßnahmen zur Förderung von Wagnisunternehmen (Special Measures Act on the Promotion of Venture Businesses) eingerichtet. Er bündelt Kapital staatlicher Ministerien und wird von der Korea Venture Investment Corp.…
+Der Korea Fund of Funds ist ein südkoreanischer öffentlicher Dachfonds, der 2005 gegründet wurde, um Risikokapital bereitzustellen, indem er in private Risikokapitalfonds statt direkt in Start-ups investiert. Er wurde auf Grundlage des Gesetzes über Sondermaßnahmen zur Förderung von Risikounternehmen (Special Measures Act on the Promotion of Venture Businesses) eingerichtet, bündelt Kapital von Regierungsministerien und wird von der Korea Venture Investment Corp. (KVIC) verwaltet.
 
 **Auch bekannt als:** Korea Mother Fund, 한국모태펀드, 모태펀드
 
@@ -126,7 +126,7 @@ Nein. Die von der FSC genannten 441,9 Billionen KRW entsprechen dem gesamten Inv
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Korea Fund of Funds." Version 81ea9b80, 2026-12-07. https://mimirwiki.com/de/wiki/korea-mother-fund
+Mimirwiki. "Korea Fund of Funds." Version e55c33b5, 2026-12-07. https://mimirwiki.com/de/wiki/korea-mother-fund
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-mother-fund](https://mimirwiki.com/de/wiki/korea-mother-fund)

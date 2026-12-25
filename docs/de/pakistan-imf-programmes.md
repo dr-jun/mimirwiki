@@ -4,7 +4,7 @@ subtitle: "Vereinbarungen mit dem Internationalen Währungsfonds zur Unterstütz
 canonical_url: https://mimirwiki.com/de/wiki/pakistan-imf-programmes
 language: de
 page_class: entity
-revision_sha256: dea9f7aa7c626c68bd896982cc9806ec0d12007a1a16969fa5054bfb9b3e963e
+revision_sha256: 9475d7dd7ee5443c847586d8cf91155560740bbb9365c84516db58e85cedaf2b
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Die IWF-Programme für Pakistan umfassen eine 37-monatige EFF über 7 Milliarden US-Dollar für makroökonomische und strukturelle Reformen sowie eine 28-monatige RSF über 1,4 Milliarden US-Dollar für Maßnahmen zur Stärkung der Klimaresilienz. Am 11. Dezember 2026 schloss das IWF-Exekutivdirektorium die vierte EFF- und die dritte RSF-Überprüfung sowie die Artikel-IV-Konsultation 2026 ab. Es gab rund 1,2 Milliarden US-Dollar frei (1 Milliarde aus der EFF und 205 Millionen aus der RSF). Damit stiegen die Gesamtauszahlungen auf rund 6 Milliarden US-Dollar.
 
-Die IWF-Programme für Pakistan umfassen zwei parallel laufende Kreditvereinbarungen mit dem Internationalen Währungsfonds (IWF) zur makroökonomischen Stabilisierung und zur Stärkung der Klimaresilienz. Die Erweiterte Fondsfazilität (Extended Fund Facility, EFF) hat ein Volumen von 7 Milliarden US-Dollar und eine Laufzeit von 37 Monaten, die Resilienz- und Nachhaltigkeitsfazilität (Resilience and Sustainability Facility, RSF) ein Volumen von 1,4 Milliarden US-Dollar und eine Laufzeit von 28…
+Die IWF-Programme für Pakistan beziehen sich auf die parallelen Kreditvereinbarungen zwischen Pakistan und dem Internationalen Währungsfonds (IWF) zur Unterstützung der makroökonomischen Stabilisierung und der Klimaresilienz: eine 37-monatige Erweiterte Fondsfazilität (Extended Fund Facility, EFF) über 7 Milliarden US-Dollar und eine 28-monatige Fazilität für Resilienz und Nachhaltigkeit (Resilience and Sustainability Facility, RSF) über 1,4 Milliarden US-Dollar, die beide planmäßig bis September 2027 abgeschlossen werden sollen.
 
 **Auch bekannt als:** EFF und RSF des IWF für Pakistan, IWF-Kreditprogramme für Pakistan
 
@@ -130,7 +130,7 @@ Der IWF warnte vor erheblichen Risiken durch geopolitische Spannungen, schwanken
 
 ## Diese Seite zitieren
 
-Mimirwiki. "IWF-Programme für Pakistan." Version dea9f7aa, 2026-12-12. https://mimirwiki.com/de/wiki/pakistan-imf-programmes
+Mimirwiki. "IWF-Programme für Pakistan." Version 9475d7dd, 2026-12-12. https://mimirwiki.com/de/wiki/pakistan-imf-programmes
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/pakistan-imf-programmes](https://mimirwiki.com/de/wiki/pakistan-imf-programmes)
