@@ -4,7 +4,7 @@ subtitle: "Sistema candidato de cinco galáxias progenitor de galáxia mais bril
 canonical_url: https://mimirwiki.com/pt/wiki/bazaar-proto-bcg
 language: pt
 page_class: entity
-revision_sha256: 9f5c98c8b50f15942beb42b625f8d19eb0d5ae75e65679d5a5912f0abd32db87
+revision_sha256: c37900f69884786b438575d065f939f355b4b32750d8dc667ea945e525d121ff
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -31,7 +31,7 @@ translations:
 
 # A Proto-BCG "The Bazaar" (GLIMPSE-D)
 
-> A Proto-BCG "The Bazaar" (GLIMPSE-D), centrada em GLIMPSE-12658 atrás de Abell S1063 em z = 3,74 (~1,7 bilhão de anos após o Big Bang), é um sistema compacto de cinco galáxias candidato a progenitor de galáxia mais brilhante de aglomerado relatado em arXiv:2612.13863 em 8 de dezembro de 2026. O artigo é um preprint submetido ao ApJ e ainda não concluiu a revisão por pares. Em cerca de 4 segundos de arco (~30 kpc), os autores relatam uma massa estelar total corrigida por lente gravitacional de log M*/M☉ = 11,18 (+0,19/−0,15) e uma massa de halo inferida de log Mh/M☉ ≥ 12,4. Seus cinco membros (GLIMPSE-12658, 12657, 12656, 12654 e 12645) exibem características evolutivas distintas, várias sinalizadas pelos autores como preliminares ou possíveis, incluindo razões de linhas de gás típicas de choque, um AGN de linhas largas, extinção da formação estelar (quenching) de dentro para fora, um…
+> O Proto-BCG 'The Bazaar' (GLIMPSE-D), centrado em GLIMPSE-12658 atrás de Abell S1063 em z = 3,74 (~1,7 bilhão de anos após o Big Bang), é um sistema compacto de cinco galáxias candidato a progenitor de galáxia mais brilhante de aglomerado, relatado em arXiv:2612.13863 em 8 de dezembro de 2026. É um preprint submetido à ApJ ainda sem revisão por pares concluída. Em ~4 segundos de arco (~30 kpc), os autores estimam massa estelar corrigida por lente de log M*/M☉ = 11,18 (+0,19/−0,15) e massa de halo log Mh/M☉ ≥ 12,4. Seus cinco membros (GLIMPSE-12658, 12657, 12656, 12654 e 12645) exibem traços distintos, vários preliminares ou possíveis: gás de choque, AGN de linhas largas, quenching interno, satélite quiescente e possível cauda de maré.
 
 "The Bazaar" (galáxia central GLIMPSE-12658) é um sistema candidato a progenitor de galáxia mais brilhante de aglomerado (proto-BCG, do inglês brightest cluster galaxy) no desvio para o vermelho (redshift) z = 3,74, aproximadamente 1,7 bilhão de anos após o Big Bang, situado atrás do aglomerado de lente gravitacional em primeiro plano Abell S1063. Foi relatado em um preprint do arXiv de 8 de dezembro de 2026 (arXiv:2612.13863, submetido ao The Astrophysical Journal e ainda não revisado por pares), com base em imagens GLIMPSE e espectroscopia GLIMPSE-D do Telescópio Espacial James Webb (JWST).
 
@@ -158,7 +158,7 @@ Os autores analisaram imagens NIRCam do levantamento GLIMPSE e espectroscopia NI
 
 ## Citar esta página
 
-Mimirwiki. "A Proto-BCG "The Bazaar" (GLIMPSE-D)." Versão 9f5c98c8, 2026-12-25. https://mimirwiki.com/pt/wiki/bazaar-proto-bcg
+Mimirwiki. "A Proto-BCG "The Bazaar" (GLIMPSE-D)." Versão c37900f6, 2026-12-25. https://mimirwiki.com/pt/wiki/bazaar-proto-bcg
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/bazaar-proto-bcg](https://mimirwiki.com/pt/wiki/bazaar-proto-bcg)

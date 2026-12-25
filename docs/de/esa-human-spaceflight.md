@@ -4,7 +4,7 @@ subtitle: "Astronautenmissionen, Explorationsprogramme und das IMM26-Mandat zum 
 canonical_url: https://mimirwiki.com/de/wiki/esa-human-spaceflight
 language: de
 page_class: concept
-revision_sha256: 09dda278da68447ce0d397d884a4adde02f4d679d42091fae75398180595630a
+revision_sha256: 0809afaefdf0e7ef6a02b1489fc174876983429adb678a9385f7aee38d1fe423
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 10
@@ -31,7 +31,7 @@ translations:
 
 # Astronautische Raumfahrt der ESA
 
-> Die astronautische Raumfahrt der ESA (einschließlich der Initiative für autonomen Crew-Transport, ESA Autonomous Crew Transportation Initiative) verwaltet das europäische Astronautenkorps sowie Programme zur Erforschung von Erdorbit, Mond und Mars. Am 15. Dezember 2026 verabschiedeten die ESA-Mitgliedstaaten auf dem IMM26 in Rom die Resolution „Boosting European Space Exploration“, mit der Vorarbeiten für einen autonomen europäischen Crew-Transport in den niedrigen Erdorbit mit der Ariane 6 als Referenzträgerrakete genehmigt und 260 Millionen Euro innerhalb bereits gezeichneter E3P-Mittel umgeschichtet wurden (100 Mio. € Vorbereitung des Crew-Transports, 100 Mio. € lunare Robotik und Neuausrichtung eines Gateway-Wohnmoduls, 60 Mio. € Europäische Servicemodule 7 und 8). Dabei handelt es sich um ein vorbereitendes Mandat und nicht um die Genehmigung eines vollständigen…
+> Die bemannte Raumfahrt der ESA (einschließlich der Initiative für autonomen europäischen Crew-Transport) umfasst das Astronautenkorps sowie Orbit-, Mond- und Marsprogramme. Am 15. Dezember 2026 verabschiedeten die Mitgliedstaaten bei IMM26 in Rom die Resolution Boosting European Space Exploration: Sie erlaubt Vorarbeiten für eigenen LEO-Crew-Transport mit Ariane 6 als Referenzträger und schichtet 260 Mio. € aus bestehenden E3P-Mitteln um (100 Mio. € Crew-Transport, 100 Mio. € Mondrobotik und Gateway-Umwidmung, 60 Mio. € ESM 7 und 8). Dies ist ein Vorbereitungsmandat, keine Genehmigung einer Vollentwicklung; zentrale Finanzierungsbeschlüsse fallen erst auf dem Ministerrat 2028 (CM28).
 
 Die astronautische Raumfahrt der ESA umfasst die Auswahl und Ausbildung von Astronautinnen und Astronauten durch die Europäische Weltraumorganisation (ESA), orbitale und lunare Explorationsmissionen sowie die Planung eines künftigen europäischen Transportsystems für Besatzungen unter der Leitung des Direktorats für astronautische und robotische Exploration (Directorate of Human and Robotic Exploration). Historisch erreichten europäische Raumfahrende den niedrigen Erdorbit (Low Earth Orbit, LEO) an Bord von Raumfahrzeugen internationaler Partner, während Europa Orbitalmodule, Serviceelemente und wissenschaftliche Hardware beisteuerte. Am 15. Dezember 2026 verabschiedeten die ESA-Mitgliedstaaten auf dem Zwischenministertreffen 2026 (Intermediate Ministerial Meeting 2026, IMM26) in Rom die Resolution zur Stärkung der europäischen Weltraumexploration (Boosting European Space Exploration), erteilten der ESA ein vorbereitendes Mandat für eine autonome europäische Transportfähigkeit für Besatzungen und schichteten 260 Millionen Euro innerhalb bestehender Explorationsmittel um.
 
@@ -145,7 +145,7 @@ In der IMM26-Resolution wurde kein verbindliches Erstflugdatum beschlossen. Spac
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Astronautische Raumfahrt der ESA." Version 09dda278, 2026-12-25. https://mimirwiki.com/de/wiki/esa-human-spaceflight
+Mimirwiki. "Astronautische Raumfahrt der ESA." Version 0809afae, 2026-12-25. https://mimirwiki.com/de/wiki/esa-human-spaceflight
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/esa-human-spaceflight](https://mimirwiki.com/de/wiki/esa-human-spaceflight)

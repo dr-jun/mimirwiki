@@ -4,7 +4,7 @@ subtitle: "Missioni degli astronauti dell'Agenzia Spaziale Europea, programmi di
 canonical_url: https://mimirwiki.com/it/wiki/esa-human-spaceflight
 language: it
 page_class: concept
-revision_sha256: 1cb9d230832373ee1bc32b6a11caad077ff6fc69d95a44c1245f070f4242e406
+revision_sha256: 3f7d8379bfb999718c32182db7daf5a75043790ab09c107cbc2d20f3a7ce72cb
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 10
@@ -31,7 +31,7 @@ translations:
 
 # Volo spaziale umano dell'ESA
 
-> Il volo spaziale umano dell'ESA (che comprende anche l'ESA Autonomous Crew Transportation Initiative) gestisce il corpo degli astronauti europei e i programmi di esplorazione orbitale, lunare e marziana. Il 15 dicembre 2026, durante l'IMM26 a Roma, gli Stati membri dell'ESA hanno adottato la risoluzione Boosting European Space Exploration, autorizzando attività preparatorie per il trasporto autonomo europeo di equipaggi verso l'orbita terrestre bassa con Ariane 6 come lanciatore di riferimento e riassegnando 260 milioni di euro all'interno dei fondi E3P già sottoscritti (100 milioni di euro per la preparazione al trasporto di equipaggi, 100 milioni di euro per la robotica lunare e il riorientamento del modulo abitativo del Gateway, 60 milioni di euro per i Moduli di Servizio Europei 7 e 8). Si tratta di un mandato preparatorio e non dell'approvazione di un programma di sviluppo…
+> Il volo spaziale umano dell'ESA (inclusa l'Iniziativa per il trasporto autonomo di equipaggi) gestisce il corpo europeo degli astronauti e i programmi orbitali, lunari e marziani. Il 15 dicembre 2026, a IMM26 a Roma, gli Stati membri hanno adottato la risoluzione Boosting European Space Exploration, autorizzando i lavori preparatori per un trasporto europeo con equipaggio in orbita bassa con Ariane 6 come lanciatore di riferimento e riallocando 260 milioni di euro da fondi E3P esistenti (100 milioni per il trasporto umano, 100 milioni per robotica lunare e riorientamento Gateway, 60 milioni per ESM 7 e 8). È un mandato preparatorio, non l'approvazione dello sviluppo completo; le grandi scelte di bilancio spettano al Consiglio ministeriale del 2028 (CM28).
 
 Il volo spaziale umano dell'ESA comprende la selezione e l'addestramento degli astronauti dell'Agenzia Spaziale Europea (ESA), le missioni di esplorazione orbitale e lunare e la pianificazione del futuro trasporto spaziale europeo con equipaggio sotto la Direzione dell'Esplorazione Umana e Robotica (Directorate of Human and Robotic Exploration). Storicamente, gli astronauti europei hanno raggiunto l'orbita terrestre bassa (LEO) a bordo di veicoli spaziali di partner internazionali, mentre l'Europa ha contribuito con moduli orbitali, elementi di servizio e strumentazione scientifica. Il 15 dicembre 2026, in occasione della Riunione Ministeriale Intermedia 2026 (Intermediate Ministerial Meeting 2026, IMM26) a Roma, gli Stati membri dell'ESA hanno adottato la risoluzione sul rilancio dell'esplorazione spaziale europea (Resolution on Boosting European Space Exploration), conferendo all'ESA un mandato preparatorio verso una capacità europea autonoma di trasporto di equipaggi e riassegnando 260 milioni di euro nell'ambito dei fondi di esplorazione esistenti.
 
@@ -145,7 +145,7 @@ Nella risoluzione IMM26 non è stata approvata alcuna data vincolante per il pri
 
 ## Cita questa pagina
 
-Mimirwiki. "Volo spaziale umano dell'ESA." Versione 1cb9d230, 2026-12-25. https://mimirwiki.com/it/wiki/esa-human-spaceflight
+Mimirwiki. "Volo spaziale umano dell'ESA." Versione 3f7d8379, 2026-12-25. https://mimirwiki.com/it/wiki/esa-human-spaceflight
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/esa-human-spaceflight](https://mimirwiki.com/it/wiki/esa-human-spaceflight)

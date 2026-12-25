@@ -4,7 +4,7 @@ subtitle: "Misiones de astronautas, programas de exploración y mandato de trans
 canonical_url: https://mimirwiki.com/es/wiki/esa-human-spaceflight
 language: es
 page_class: concept
-revision_sha256: dd5d5f00c8bcf7a9770d89ada4f79cbda0a28e187ef92e802c4372b875a2d6fa
+revision_sha256: 9e00e9233ff8b041f32a337456abd3411fd57e6709acee17e880cc3a06cb0e30
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 10
@@ -31,7 +31,7 @@ translations:
 
 # Vuelo espacial tripulado de la ESA
 
-> El programa de vuelos espaciales tripulados de la ESA (que incluye la Iniciativa de Transporte Autónomo de Tripulación de la ESA) gestiona el cuerpo de astronautas europeo y los programas de exploración orbital, lunar y marciana. El 15 de diciembre de 2026, en la IMM26 de Roma, los Estados miembros de la ESA adoptaron la resolución Boosting European Space Exploration, autorizando trabajos preparatorios para el transporte autónomo europeo de tripulación hacia la órbita terrestre baja con Ariane 6 como lanzador de referencia y reasignando 260 millones de euros procedentes de fondos ya suscritos del programa E3P (100 millones para la preparación del transporte de tripulación, 100 millones para robótica lunar y reorientación del módulo habitable de Gateway, y 60 millones para los Módulos de Servicio Europeos 7 y 8). Se trata de un mandato preparatorio y no de la aprobación de un programa…
+> El vuelo espacial tripulado de la ESA (incluida la Iniciativa de Transporte Autónomo de Tripulación) gestiona el cuerpo europeo de astronautas y la exploración orbital, lunar y marciana. El 15 de diciembre de 2026, en IMM26 en Roma, los Estados miembros adoptaron la resolución Boosting European Space Exploration, autorizando trabajos preparatorios para un transporte tripulado europeo a órbita baja con Ariane 6 como lanzador de referencia y reasignando 260 millones de euros de fondos E3P existentes (100 millones para transporte tripulado, 100 millones para robótica lunar y reorientación de Gateway, y 60 millones para los ESM 7 y 8). Es un mandato preparatorio, no la aprobación de un desarrollo completo; las decisiones principales de financiación quedan para el Consejo Ministerial de 2028 (CM28).
 
 El vuelo espacial tripulado de la ESA abarca la selección y el entrenamiento de astronautas de la Agencia Espacial Europea, las misiones de exploración orbital y lunar, y la planificación del futuro transporte espacial tripulado europeo bajo su Dirección de Exploración Humana y Robótica (Directorate of Human and Robotic Exploration). Históricamente, los astronautas europeos han alcanzado la órbita terrestre baja (LEO) a bordo de naves espaciales de socios internacionales, mientras que Europa aportaba módulos orbitales, elementos de servicio e instrumental científico. El 15 de diciembre de 2026, durante la Reunión Ministerial Intermedia de 2026 (IMM26) celebrada en Roma, los Estados miembros de la ESA adoptaron la Resolución sobre el Impulso a la Exploración Espacial Europea (Boosting European Space Exploration), otorgando a la agencia un mandato preparatorio hacia una capacidad europea autónoma de transporte de tripulación y reasignando 260 millones de euros dentro de los fondos de exploración existentes.
 
@@ -145,7 +145,7 @@ En la resolución de la IMM26 no se aprobó ninguna fecha vinculante para el pri
 
 ## Citar esta página
 
-Mimirwiki. "Vuelo espacial tripulado de la ESA." Versión dd5d5f00, 2026-12-25. https://mimirwiki.com/es/wiki/esa-human-spaceflight
+Mimirwiki. "Vuelo espacial tripulado de la ESA." Versión 9e00e923, 2026-12-25. https://mimirwiki.com/es/wiki/esa-human-spaceflight
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/esa-human-spaceflight](https://mimirwiki.com/es/wiki/esa-human-spaceflight)

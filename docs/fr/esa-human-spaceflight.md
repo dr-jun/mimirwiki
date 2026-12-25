@@ -4,7 +4,7 @@ subtitle: "Missions d'astronautes de l'Agence spatiale européenne, programmes d
 canonical_url: https://mimirwiki.com/fr/wiki/esa-human-spaceflight
 language: fr
 page_class: concept
-revision_sha256: 47b1a33010958bb7b282665315fe5d79a9adb565bfdf10bbf3b7e5ae7c3d76be
+revision_sha256: f6f70a24aeaaac415077f5af13c8c03b9dd1ff87cf288808c5dff5363b533b4c
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 10
@@ -31,7 +31,7 @@ translations:
 
 # Vols spatiaux habités de l'ESA
 
-> Les vols spatiaux habités de l'ESA (couvrant également l'initiative européenne de transport autonome d'équipage) gèrent le corps des astronautes européens ainsi que les programmes d'exploration orbitale, lunaire et martienne. Le 15 décembre 2026, lors de l'IMM26 à Rome, les États membres de l'ESA ont adopté la résolution visant à dynamiser l'exploration spatiale européenne (Boosting European Space Exploration), autorisant des travaux préparatoires pour un transport autonome d'équipage européen vers l'orbite terrestre basse avec Ariane 6 comme lanceur de référence, et réallouant 260 millions d'euros au sein des fonds E3P déjà souscrits (100 millions d'euros pour la préparation du transport d'équipage, 100 millions d'euros pour la robotique lunaire et la réorientation du module d'habitation de la station Gateway, et 60 millions d'euros pour les modules de service européens 7 et 8). Il…
+> Le vol spatial habité de l'ESA (incluant l'Initiative de transport autonome d'équipage) gère le corps européen d'astronautes et l'exploration orbitale, lunaire et martienne. Le 15 décembre 2026, lors d'IMM26 à Rome, les États membres ont adopté la résolution Boosting European Space Exploration, autorisant les travaux préparatoires d'un transport habité européen en orbite basse avec Ariane 6 comme lanceur de référence et réaffectant 260 M€ de fonds E3P existants (100 M€ transport habité, 100 M€ robotique lunaire et réorientation Gateway, 60 M€ ESM 7 et 8). Il s'agit d'un mandat préparatoire et non d'un programme complet de développement ; les décisions majeures de financement relèvent du Conseil ministériel de 2028 (CM28).
 
 Les vols spatiaux habités de l'ESA englobent la sélection et l'entraînement des astronautes de l'Agence spatiale européenne, les missions d'exploration orbitale et lunaire, ainsi que la planification d'un futur système européen de transport spatial habité sous l'égide de sa Direction de l'exploration humaine et robotique. Historiquement, les astronautes européens ont rejoint l'orbite terrestre basse (LEO) à bord de vaisseaux spatiaux de partenaires internationaux, tandis que l'Europe fournissait des modules orbitaux, des éléments de service et du matériel scientifique. Le 15 décembre 2026, lors de la réunion ministérielle intermédiaire 2026 (IMM26) à Rome, les États membres de l'ESA ont adopté la résolution visant à dynamiser l'exploration spatiale européenne (Resolution on Boosting European Space Exploration), accordant à l'ESA un mandat préparatoire en vue d'une capacité européenne autonome de transport d'équipage et réallouant 260 millions d'euros au sein des fonds d'exploration existants.
 
@@ -145,7 +145,7 @@ Aucune date contraignante de premier vol n'a été approuvée dans la résolutio
 
 ## Citer cette page
 
-Mimirwiki. "Vols spatiaux habités de l'ESA." Version 47b1a330, 2026-12-25. https://mimirwiki.com/fr/wiki/esa-human-spaceflight
+Mimirwiki. "Vols spatiaux habités de l'ESA." Version f6f70a24, 2026-12-25. https://mimirwiki.com/fr/wiki/esa-human-spaceflight
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/esa-human-spaceflight](https://mimirwiki.com/fr/wiki/esa-human-spaceflight)

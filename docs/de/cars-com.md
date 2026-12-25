@@ -4,7 +4,7 @@ subtitle: "US-amerikanischer Automobil-Marktplatz und Händlersoftware-Anbieter 
 canonical_url: https://mimirwiki.com/de/wiki/cars-com
 language: de
 page_class: entity
-revision_sha256: 03cb076af95ef05ec7ef05c178c94f6b326a216b1dfc03645e96193b64cf7fe1
+revision_sha256: 73490f74d98f36f36bcb64282726433b4d858b65ccfdac339ea42428a9ad00fb
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -31,7 +31,7 @@ translations:
 
 # Cars.com
 
-> Cars.com (Cars.com Inc., NYSE: CARS) ist ein in Chicago ansässiger Online-Automobilmarktplatz und Technologieanbieter für den Fahrzeughandel mit monatlich mehr als 24 Millionen Nutzern und fast 20.000 angeschlossenen Händlern. Gemäß einer verbindlichen Fusionsvereinbarung vom 20. Dezember 2026 (bekanntgegeben per Form 8-K am 21. Dezember 2026) übernimmt die Capital One Financial Corporation Cars.com für 17,00 US-Dollar je Aktie in bar, was einem Eigenkapitalwert von rund 993 Millionen US-Dollar entspricht (ein Aufschlag von 32,5 % gegenüber dem Schlusskurs vom Freitag in Höhe von 12,83 US-Dollar, wie Reuters laut LiveNOW from FOX berichtete). Die zweistufige Transaktion erfolgt über ein Bar-Übernahmeangebot mit anschließender Verschmelzung, sieht eine Vertragsstrafe bei Abbruch (Termination Fee) in Höhe von 30 Millionen US-Dollar vor und hat als spätesten Endtermin (End Date) den 21.…
+> Cars.com (Cars.com Inc., NYSE: CARS) ist ein Online-Automarktplatz und Händler-Softwareanbieter aus Chicago mit über 24 Mio. monatlichen Nutzern und fast 20.000 Händlern. Laut verbindlichem Fusionsvertrag vom 20. Dezember 2026 (per Form 8-K am 21. Dezember 2026 gemeldet) übernimmt Capital One Financial Corporation Cars.com für 17,00 USD je Aktie in bar, rund 993 Mio. USD Eigenkapitalwert (32,5 % Aufschlag auf 12,83 USD Schlusskurs laut Reuters über LiveNOW from FOX). Der zweistufige Deal umfasst Bar-Übernahmeangebot und Fusion, 30 Mio. USD Abbruchgebühr sowie das Enddatum 21. Juni 2027 (verlängerbar bis 21. September und 21. Dezember 2027 für Kartellprüfungen). Stand 25. Dezember 2026 ist der Vertrag unterzeichnet, aber nicht abgeschlossen; Zielabschluss ist Q1 2027.
 
 Cars.com Inc. (NYSE: CARS) ist eine in Chicago ansässige, im US-Bundesstaat Delaware eingetragene Kapitalgesellschaft, die einen US-amerikanischen Online-Automobilmarktplatz sowie eine vernetzte Plattform für Händlersoftware, Daten und Medien betreibt. Das Unternehmen erreicht nach Angaben in einer gemeinsamen Mitteilung vom Dezember 2026 monatlich mehr als 24 Millionen Besucher und knapp 20.000 Händlerkunden. Am 20. Dezember 2026 unterzeichnete Cars.com eine verbindliche Fusionsvereinbarung (bekanntgegeben und eingereicht am 21. Dezember 2026) zur vollständigen Übernahme durch die Capital One Financial Corporation (NYSE: COF) im Rahmen einer reinen Bartransaktion im Wert von rund 993 Millionen US-Dollar.
 
@@ -144,7 +144,7 @@ Gemäß der gemeinsamen Pressemitteilung und der Berichterstattung von Banking D
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Cars.com." Version 03cb076a, 2026-12-25. https://mimirwiki.com/de/wiki/cars-com
+Mimirwiki. "Cars.com." Version 73490f74, 2026-12-25. https://mimirwiki.com/de/wiki/cars-com
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/cars-com](https://mimirwiki.com/de/wiki/cars-com)

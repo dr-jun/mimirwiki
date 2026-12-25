@@ -4,7 +4,7 @@ subtitle: "Liste réglementaire américaine des équipements et services de comm
 canonical_url: https://mimirwiki.com/fr/wiki/fcc-covered-list
 language: fr
 page_class: concept
-revision_sha256: aa6d01889ecb0476fbf15e0b02557412cb8ce4f06499ad10f93f7172eb7a1801
+revision_sha256: b4689331f7f2c561ab59c722da25b135307cc8f3f76c60cd3ba10e7d4b0cb641
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -31,7 +31,7 @@ translations:
 
 # Covered List de la FCC
 
-> La Covered List de la FCC, tenue par son Bureau de la sécurité publique et de la sécurité intérieure (PSHSB), recense les équipements et services jugés présenter un risque inacceptable pour la sécurité nationale et interdit généralement de nouvelles autorisations d'équipement de la FCC. Alors que les inscriptions de 2021 à 2024 ciblaient des entreprises nommément désignées (telles que Huawei, ZTE et Kaspersky), les ajouts de 2025 et 2026 se sont étendus à des catégories de produits fabriqués à l'étranger : les UAS et leurs composants critiques (2025-12-22), les routeurs (2026-03-23), les dispositifs robotiques avancés (2026-07-28) et les onduleurs électriques (2026-07-28), parallèlement à l'ajout de nouvelles entités comme RETN US LLC (2026-12-02). Des approbations conditionnelles (Conditional Approvals) délivrées par le département de la Guerre (Department of War, DoW) ou, le cas…
+> La FCC Covered List, gérée par le Bureau de la sécurité publique et de la sécurité intérieure de la FCC, identifie les équipements et services présentant un risque inacceptable pour la sécurité nationale et bloque généralement les nouvelles autorisations FCC. Si les ajouts de 2021-2024 visaient des entreprises nommées (Huawei, ZTE, Kaspersky), ceux de 2025-2026 ont ciblé des catégories fabriquées à l'étranger : UAS et composants critiques (2025-12-22), routeurs (2026-03-23), robots avancés (2026-07-28) et onduleurs de puissance (2026-07-28), outre de nouvelles entités comme RETN US LLC (2026-12-02). Les approbations conditionnelles du DoW ou du DHS ouvrent une voie d'exemption, et les modèles déjà autorisés peuvent rester utilisés sous dérogations OET limitées.
 
 La Covered List de la FCC (liste des équipements et services couverts) est un registre tenu par la Commission fédérale des communications des États-Unis (Federal Communications Commission, FCC) recensant les équipements et services de communications jugés présenter un risque inacceptable pour la sécurité nationale des États-Unis ou pour la sécurité et la sûreté des personnes américaines, en vertu de l'article 2(a) du Secure and Trusted Communications Networks Act de 2019 (Pub. L. 116-124, 47 U.S.C. §§ 1601-1609). Administrée par le Bureau de la sécurité publique et de la sécurité intérieure de la FCC (Public Safety and Homeland Security Bureau, PSHSB) conformément au 47 C.F.R. § 1.50000 et suivants, l'inscription sur cette liste interdit généralement la délivrance de nouvelles autorisations d'équipement par la FCC, restreignant ainsi l'importation, la commercialisation et la vente aux États-Unis. À compter de décembre 2025, la liste s'est élargie au-delà d'entreprises nommément désignées pour inclure de vastes catégories de matériels produits à l'étranger, notamment les systèmes d'aéronefs sans pilote (UAS), les routeurs, les dispositifs robotiques avancés et les onduleurs électriques.
 
@@ -156,7 +156,7 @@ La règle finale de la FCC publiée le 11 septembre 2026 (91 FR 57798, FCC 26-50
 
 ## Citer cette page
 
-Mimirwiki. "Covered List de la FCC." Version aa6d0188, 2026-12-25. https://mimirwiki.com/fr/wiki/fcc-covered-list
+Mimirwiki. "Covered List de la FCC." Version b4689331, 2026-12-25. https://mimirwiki.com/fr/wiki/fcc-covered-list
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/fcc-covered-list](https://mimirwiki.com/fr/wiki/fcc-covered-list)

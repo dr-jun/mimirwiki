@@ -4,7 +4,7 @@ subtitle: "Société de services financiers basée au Canada au cœur d'une cess
 canonical_url: https://mimirwiki.com/fr/wiki/canaccord-genuity
 language: fr
 page_class: entity
-revision_sha256: ec07147b503bff8944b6313d92eeb4a4766bf502bec6106560cab983f38862d1
+revision_sha256: 11ac5195bf43a125f06e4bcf8b9b40fbc4665cb8502d457eed0b0ef129fa9eef
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -31,7 +31,7 @@ translations:
 
 # Canaccord Genuity Group
 
-> Canaccord Genuity Group (TSX: CF) est une société de marchés des capitaux et de gestion de patrimoine basée au Canada. En novembre 2026, elle a annoncé deux opérations liées : (1) la cession de sa filiale britannique de gestion de patrimoine (CGWM UK / Canaccord Wealth) à Centerbridge Partners et Mubadala pour une valeur d'entreprise d'environ 1,17 milliard £ (~1,55 milliard $ US, soit un produit net attendu d'environ 564 millions £ selon Reuters), et (2) un plan d'arrangement distinct du PDG Dan Daviau visant à privatiser le reste du groupe à environ 15,27 $ CA par action (7,45 $ CA en numéraire plus le produit de la vente au Royaume-Uni). Le 22 décembre 2026, l'actionnaire Boardwalk Investment Group LP (674 900 actions) s'est publiquement opposé au rachat, alléguant une sous-évaluation et des lacunes procédurales. Au 25 décembre 2026, les deux opérations sont en attente…
+> Canaccord Genuity Group (TSX : CF) est une société canadienne de marchés financiers et de gestion de patrimoine. En novembre 2026, elle a annoncé deux opérations liées : (1) la vente de sa branche britannique (CGWM UK / Canaccord Wealth) à Centerbridge Partners et Mubadala pour une valeur d'entreprise d'environ 1,17 Md£ (~1,55 Md$, produit net attendu d'environ 564 M£ selon Reuters), et (2) le plan d'arrangement du PDG Dan Daviau pour retirer le reste du groupe de la cote à environ 15,27 $CA par action (7,45 $CA en espèces plus le produit britannique). Le 22 décembre 2026, l'actionnaire Boardwalk Investment Group LP (674 900 actions) s'y est publiquement opposé, invoquant une sous-évaluation et des failles de procédure. Au 25 décembre 2026, les deux opérations attendent les approbations, pour une clôture visée au S1 2027.
 
 Canaccord Genuity Group Inc. (TSX: CF) est une société indépendante de services financiers dont le siège social est situé au Canada, exerçant des activités de gestion de patrimoine et de marchés des capitaux en Amérique du Nord, au Royaume-Uni, en Europe, en Asie et en Australie. À la mi-novembre 2026, le groupe a conclu un accord définitif en vue de vendre son activité britannique de gestion de patrimoine (CGWM UK / Canaccord Wealth) à des sociétés affiliées à Centerbridge Partners et à Mubadala Investment Company pour une valeur d'entreprise d'environ 1,17 milliard £ (environ 1,55 milliard $ US), parallèlement à un plan d'arrangement distinct mené par le président du conseil et chef de la direction (PDG) Dan Daviau visant à retirer le reste de l'entreprise de la cote pour environ 15,27 $ CA par action ordinaire. Le 22 décembre 2026, l'actionnaire Boardwalk Investment Group LP a annoncé publiquement son intention de voter contre la proposition de privatisation.
 
@@ -148,7 +148,7 @@ Aucune réponse officielle du comité spécial ou du conseil d'administration de
 
 ## Citer cette page
 
-Mimirwiki. "Canaccord Genuity Group." Version ec07147b, 2026-12-25. https://mimirwiki.com/fr/wiki/canaccord-genuity
+Mimirwiki. "Canaccord Genuity Group." Version 11ac5195, 2026-12-25. https://mimirwiki.com/fr/wiki/canaccord-genuity
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/canaccord-genuity](https://mimirwiki.com/fr/wiki/canaccord-genuity)
