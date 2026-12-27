@@ -1,13 +1,13 @@
 ---
 title: "Plafonnement des prix des produits pétroliers en Corée du Sud"
-subtitle: "Plafonnement des prix de gros de l’essence, du gazole et du kérosène par le ministère du Commerce, de l’Industrie et des Ressources"
+subtitle: "Plafond des prix de gros à la fourniture sur l'essence, le gazole et le kérosène fixé par le ministère du Commerce, de l'Industrie et des Ressources"
 canonical_url: https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
 language: fr
 page_class: entity
-revision_sha256: b31bb1dc6fc773c413bb848df8bdcea9cd88549474c0189c3d34de135aaff4d5
-date_modified: 2026-12-12
+revision_sha256: 85952de3841da1799f76244c75d141333365c2a862e530e04020535e9983e731
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 17
 alternates:
   md: https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling.md
   txt: https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling.txt
@@ -31,98 +31,110 @@ translations:
 
 # Plafonnement des prix des produits pétroliers en Corée du Sud
 
-> La Corée du Sud plafonne les prix de gros pratiqués par les raffineurs afin de stabiliser les prix intérieurs des carburants, en vertu de la loi sur les activités liées au pétrole et aux carburants de substitution. Pour la 13e période, applicable pendant deux semaines à compter du 12 décembre 2026 à 0 h, le MOTIR a ramené les trois plafonds à leurs niveaux initiaux en les abaissant de 60 KRW par litre, à 1 724 KRW pour l’essence, 1 713 KRW pour le gazole et 1 320 KRW pour le kérosène. Il a également assoupli les limites d’exportation de l’essence et du gazole.
+> Annoncé le 24 décembre 2026 et en vigueur dès le 25 décembre à 00 h 00 KST, le 14e plafonnement des prix pétroliers en Corée du Sud gèle les plafonds de gros des raffineries à 1 724 KRW/L pour l'essence, 1 713 KRW pour le gazole et 1 320 KRW pour le kérosène. Le MOTIR prévoit une durée de deux semaines (jusqu'au 8 janvier 2027), modifiable selon le marché, et étudie une normalisation progressive. Il a aussi arrêté l'indemnisation des pertes sur coûts du T3 2026 (1er juillet au 30 septembre) à 1 007,8 milliards KRW pour cinq raffineurs, après 1 067,4 milliards KRW au T2 (13 mars au 30 juin). Par ailleurs, le ministère de l'Économie et des Finances vise une « levée ordonnée » en 2027 avec fiscalité et subventions flexibles. Ce plafond régit les prix de gros, non les prix à la pompe.
 
-Le plafonnement des prix des produits pétroliers en Corée du Sud est une politique administrée par le ministère du Commerce, de l'Industrie et des Ressources (Ministry of Trade, Industry and Resources, MOTIR) qui plafonne les prix d'approvisionnement de gros que les raffineurs peuvent facturer pour l'essence, le diesel et le kérosène. Introduit en mars 2026 en vertu de la loi sur les activités liées au pétrole et aux carburants de substitution (Petroleum and Alternative Fuel Business Act), son 13e cycle est entré en vigueur le 12 décembre 2026 avec une baisse de 60 KRW par litre.
+Le plafonnement des prix des produits pétroliers en Corée du Sud est une mesure d'urgence administrée par le ministère du Commerce, de l'Industrie et des Ressources (Ministry of Trade, Industry and Resources, MOTIR) en vertu de l'article 23 de la loi sur les activités liées au pétrole et aux carburants de substitution (Petroleum and Alternative Fuel Business Act), qui limite les prix de gros facturés par les raffineurs pour l'essence, le gazole et le kérosène. Instauré le 13 mars 2026 (le premier depuis environ 30 ans après la libéralisation des prix des carburants en 1997), son 14e cycle actif est entré en vigueur le 25 décembre 2026 à 00 h 00 KST, maintenant les plafonds gelés à 1 724 KRW (essence), 1 713 KRW (gazole) et 1 320 KRW (kérosène) par litre.
 
-**Aussi connu sous le nom de:** Plafonnement des prix pétroliers en Corée du Sud, Plafonnement des prix des carburants en Corée du Sud
+**Aussi connu sous le nom de:** Plafond des prix pétroliers en Corée, Plafonnement des prix des carburants en Corée du Sud
 
 ## Faits clés
 
-- **Ministère chargé du dispositif:** Ministère du Commerce, de l’Industrie et des Ressources [1]
-- **Mise en place:** Mars 2026 [8]
-- **Entrée en vigueur des plafonds de la 13e période:** 12 décembre 2026 à 0 h, heure normale de Corée (KST), pour deux semaines (au 2026-12-12) [2]
-- **Plafonds de l’essence et du gazole pour la 13e période:** 1 724 et 1 713 KRW par litre, respectivement (baisse de 60 KRW par litre) (au 2026-12-12) [2]
-- **Plafond du kérosène pour la 13e période:** 1 320 KRW par litre (baisse de 60 KRW par litre) (au 2026-12-12) [2]
+- **14e plafond actif (en vigueur le 2026-12-25):** 1 724 KRW (essence) / 1 713 (gazole) / 1 320 (kérosène) par litre (gelé) (au 2026-12-25) [10]
+- **Durée du 14e cycle:** Prévu pour 2 semaines (+14 jours calendaires : 2027-01-08) ; sous réserve des conditions du marché (au 2026-12-25) [10]
+- **Indemnisation des pertes du T3 2026:** 1 007,8 milliards KRW (du 1er juill. au 30 sept. 2026 ; 5 raffineurs, basée sur les coûts) (au 2026-12-24) [10]
+- **Indemnisation des pertes du T2 2026:** 1 067,4 milliards KRW (du 13 mars au 30 juin 2026 ; perte estimée par le secteur à env. 3 600 milliards KRW) (au 2026-12-01) [15]
+- **Base légale et premier avis:** Loi sur les activités liées au pétrole et aux carburants de substitution ; avis n° 2026-21 du MOTIR (2026-03-13) [17]
 
 ## Informations de base
 
-- **Nom du dispositif:** Plafonnement des prix des produits pétroliers en Corée du Sud [1]
-- **Pays:** Corée du Sud [1]
-- **Autorité compétente:** Ministère du Commerce, de l’Industrie et des Ressources (MOTIR) [1]
-- **Cadre législatif:** Loi sur les activités liées au pétrole et aux carburants de substitution (Petroleum and Alternative Fuel Business Act) [5]
-- **Prix soumis au plafond:** Prix de gros facturé par les raffineurs aux stations-service [2]
-- **Plafond de l’essence pour la 13e période:** 1 724 KRW par litre (au 2026-12-12) [2]
-- **Plafond du gazole pour la 13e période:** 1 713 KRW par litre (au 2026-12-12) [2]
-- **Plafond du kérosène pour la 13e période:** 1 320 KRW par litre (au 2026-12-12) [2]
-- **Quotas d’exportation pour la 13e période:** Essence à 110 % (contre 100 % auparavant) et gazole à 120 % (contre 110 % auparavant) (au 2026-12-12) [2]
+- **Nom de la mesure:** Plafonnement des prix des produits pétroliers en Corée du Sud [9]
+- **Pays / Autorité:** Corée du Sud / Ministère du Commerce, de l'Industrie et des Ressources (MOTIR) [9]
+- **14e plafond sur l'essence:** 1 724 KRW par litre (gelé par rapport au 13e cycle) (au 2026-12-25) [10]
+- **14e plafond sur le gazole:** 1 713 KRW par litre (gelé par rapport au 13e cycle) (au 2026-12-25) [10]
+- **14e plafond sur le kérosène:** 1 320 KRW par litre (gelé par rapport au 13e cycle) (au 2026-12-25) [10]
+- **Limites des quotas d'exportation (13e cycle):** Essence 110 % (contre 100 %) ; gazole 120 % (contre 110 %) (au 2026-12-12) [2]
+- **Stade de prix plafonné:** Prix de gros à la fourniture des raffineurs aux stations-service [2]
+- **Premier avis:** Avis n° 2026-21 du MOTIR (en vigueur le 2026-03-13) [11]
+- **Indemnisation T3 / T2:** 1 007,8 milliards KRW (T3) / 1 067,4 milliards KRW (T2), 5 raffineurs [10]
+- **Orientation pour 2027:** Normalisation progressive / « levée ordonnée » à l'étude [14]
 
-## Fondement juridique et évolution du plafonnement en 2026
+## Gel actif du 14e cycle en vigueur le 25 décembre 2026
 
-En Corée du Sud, le ministère du Commerce, de l’Industrie et des Ressources (MOTIR) fixe les plafonds en vertu de la loi sur les activités liées au pétrole et aux carburants de substitution, dont une modification partielle est entrée en vigueur le 2 octobre 2026.[3][5] Le dispositif porte sur les prix de gros maximaux que les raffineurs peuvent facturer aux stations-service pour l’essence, le gazole et le kérosène. Les prix de détail à la pompe restent fixés par les stations-service.[2][7]
+Le 24 décembre 2026, le MOTIR a annoncé le 14e plafonnement des prix des produits pétroliers, maintenant les plafonds inchangés par rapport au 13e cycle à compter du 25 décembre 2026 à 00 h 00 KST.[9][10][12] Le MOTIR a précisé que ce 14e cycle « doit s'appliquer pendant deux semaines et peut évoluer en fonction des conditions futures du marché pétrolier ».[10] L'ajout de 14 jours calendaires au 25 décembre 2026 à 00 h 00 donne le 8 janvier 2027, bien que le communiqué de presse du MOTIR ne mentionne pas de date de fin précise.[10]
 
-Instauré en mars 2026 pour atténuer les effets des cours mondiaux élevés du pétrole et des risques pesant sur le transport maritime au Moyen-Orient pour les ménages et les entreprises, le dispositif est passé à des périodes de quatre semaines à partir de la 6e période d’application, en mai 2026.[2][8] Après une baisse de 150 KRW par litre lors de la 7e période, à la fin de juin 2026, le MOTIR a maintenu les plafonds pendant plus de cinq mois, jusqu’à la 12e période incluse, dont les tarifs ont été annoncés le 13 novembre 2026 (1 784 KRW par litre pour l’essence, 1 773 pour le gazole et 1 380 pour le kérosène).[4][8]
+| Produit pétrolier | 12e cycle (KRW/L) | 13e cycle (12 déc.) | 14e cycle (25 déc., actif) | Prix int. au 23 déc. (USD/baril) |
+| --- | --- | --- | --- | --- |
+| Essence | 1 784 | 1 724 (-60) | 1 724 (gelé) | 97 |
+| Gazole | 1 773 | 1 713 (-60) | 1 713 (gelé) | 123 |
+| Kérosène | 1 380 | 1 320 (-60) | 1 320 (gelé) | 121 |
 
-## Baisse des plafonds pour la 13e période d’application
+Le MOTIR a relevé que malgré la persistance des tensions au Moyen-Orient (notamment des attaques de navires près du détroit d'Ormuz et des frappes houthies contre des installations portuaires saoudiennes), les cours de référence du brut sont restés proches des niveaux du début décembre : le Brent est passé de 72 USD (26 juin) à 102 USD (septembre), 95 USD (novembre), 90 USD (10 décembre) et 91 USD (23 décembre) ; le brut de Dubaï de 65 USD à 114, 91, 83 et 85 USD ; et le WTI de 69 USD à 96, 87, 82 et 81 USD.[10] Les cours internationaux des produits raffinés sont également demeurés stables sous les pics de septembre-novembre (essence de 99 USD à 136, 100, 96 et 97 USD ; gazole de 110 USD à 178, 148, 127 et 123 USD ; kérosène de 112 USD à 170, 146, 125 et 121 USD).[10][13]
 
-Le 11 décembre 2026, le MOTIR a annoncé les plafonds de la 13e période d’application, abaissant de 60 KRW par litre les prix de gros maximaux pratiqués par les raffineurs pour les trois produits à compter du samedi 12 décembre 2026 à 0 h, heure normale de Corée (KST).[1][2][6] Le ministère a indiqué que les nouveaux plafonds correspondaient à ceux fixés lors de la première période d’application du dispositif.[2]
+## Indemnisation des pertes des raffineurs et examen de la normalisation pour 2027
 
-| Produit | Plafond de la 12e période (KRW/L) | Plafond de la 13e période (KRW/L) | Variation (KRW/L) |
-| --- | --- | --- | --- |
-| Essence | 1 784 | 1 724 | -60 |
-| Gazole | 1 773 | 1 713 | -60 |
-| Kérosène | 1 380 | 1 320 | -60 |
+Parallèlement au gel du 14e cycle, le MOTIR a arrêté l'indemnisation des pertes du 3e trimestre 2026 (du 1er juillet au 30 septembre) à un total de 1 007,8 milliards KRW pour cinq raffineurs nationaux (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank et Hanwha TotalEnergies) au titre des ventes intérieures d'essence, de gazole et de kérosène, dont le versement est prévu avant la fin de l'année 2026.[10][12] Comme pour le 2e trimestre, ce montant reflète les coûts réels de production et de vente majorés d'une marge raisonnable, plutôt que le manque à gagner par rapport aux prix du marché.[10]
 
-Le MOTIR a justifié cette baisse par les prévisions d’excédent de l’offre mondiale établies notamment par l’Agence internationale de l’énergie (AIE), le recul des cours du brut (90 dollars américains le baril pour le Brent, 83 pour le Dubai et 82 pour le WTI le 10 décembre) et l’appréciation du won (1 321 KRW pour un dollar américain le 10 décembre, contre 1 532 KRW le 26 juin).[2] Bien que les cours internationaux du gazole (127 dollars américains le baril) et du kérosène (125 dollars américains le baril) soient restés supérieurs à leurs niveaux de fin juin, le MOTIR a appliqué la même baisse de 60 KRW par litre à ces deux produits afin de réduire les dépenses des chauffeurs routiers du fret, des livreurs, des agriculteurs, des pêcheurs et des ménages qui se chauffent en hiver.[2]
+Pour le 2e trimestre 2026 (du 13 mars au 30 juin), le MOTIR avait arrêté un montant de 1 067,4 milliards KRW le 1er décembre 2026 à l'issue de 23 réunions de son comité de règlement, en excluant des coûts éligibles les primes liées aux bénéfices, les dépenses publicitaires, la taxe foncière et l'impôt global sur les biens immobiliers.[15] Selon le quotidien Dong-A Ilbo, les raffineurs avaient soutenu que l'indemnisation devait s'appuyer sur les cours de référence de Singapour (MOPS), évaluant leurs pertes à environ 3 600 milliards KRW (le chiffre retenu par le gouvernement représentant ainsi environ 30 % de cette estimation, soit un écart supérieur à 2 500 milliards KRW).[15]
 
-## Limites d’exportation et période d’application de deux semaines
+Concernant la normalisation, le MOTIR a déclaré le 24 décembre qu'il étudiait une « normalisation progressive » du plafond tout en surveillant la situation au Moyen-Orient, les cours mondiaux du pétrole et l'incidence sur les ménages jusqu'à la fin de l'année, compte tenu notamment de la stabilité durable des prix internationaux de l'essence.[10] Par ailleurs, dans ses Orientations de politique économique pour 2027 (2027 Economic Policy Directions) annoncées le 22 décembre 2026, le ministère de l'Économie et des Finances (Ministry of Economy and Finance) a décrit une orientation de « levée ordonnée » associée à des ajustements flexibles de la fiscalité des carburants et à la prolongation des subventions indexées sur les prix du pétrole, intégrant l'évolution potentielle des prix des carburants dans sa prévision d'inflation des prix à la consommation pour 2027 fixée à 2,4 % (en baisse par rapport aux 2,7 % prévus pour 2026).[14] Le média Edaily a rapporté que, si les cours internationaux du pétrole restent stables, le gouvernement envisage de lever les plafonds étape par étape par type de carburant, comme l'essence et le gazole, dès le début de 2027.[14] Aucune date définitive de levée n'a été fixée.[10][14]
 
-En parallèle de la baisse des plafonds pour la 13e période, le MOTIR a assoupli les limites d’exportation des produits pétroliers après avoir constaté que l’assouplissement conditionnel des limites d’exportation du gazole en novembre 2026 n’avait entraîné aucune perturbation de l’approvisionnement intérieur.[2] L’ajustement du 12 décembre a relevé les limites d’exportation de 100 % à 110 % pour l’essence et de 110 % à 120 % pour le gazole.[2]
+## Base légale, instauration en mars 2026 et cycles antérieurs
 
-Le MOTIR a également ramené de quatre à deux semaines la durée d’application des plafonds de la 13e période. Il a expliqué que cet intervalle plus court permettait d’adapter plus rapidement les plafonds à l’évolution rapide de la situation au Moyen-Orient et des marchés pétroliers internationaux, tout en examinant les orientations futures du dispositif.[2]
+Le plafond fonctionne en vertu de l'article 23 de la loi sur les activités liées au pétrole et aux carburants de substitution (partiellement modifiée avec effet au 2 octobre 2026, dont l'alinéa 3 autorise un soutien financier pour compenser les pertes) et d'avis administratifs du MOTIR, promulgués pour la première fois le 13 mars 2026 par l'avis n° 2026-21 du MOTIR (« Règlement sur la désignation des prix de vente maximaux des produits pétroliers et la restriction des exportations excessives », en anglais Regulations on Designation of Maximum Petroleum Selling Prices and Restriction of Excessive Exports).[3][5][11][17] Le dictionnaire économique de Hankyung rappelle que le lancement de mars 2026 faisait suite à un conflit au Moyen-Orient ayant propulsé le brut mondial au-delà de 100 USD le baril, réactivant un plafonnement d'urgence des prix environ 30 ans après la libéralisation des prix des carburants par la Corée du Sud en 1997.[16] Plutôt que de fixer directement les prix de détail dans les stations-service, le dispositif plafonne le prix de gros à la fourniture facturé aux stations par les raffineurs.[2][7]
 
-## Effets estimés sur l’inflation et limites du dispositif
+À partir du 6e cycle en mai 2026, le MOTIR est passé de cycles plus courts à des intervalles de quatre semaines.[2] Après une baisse de 150 KRW par litre lors du 7e cycle fin juin 2026, les plafonds sont demeurés inchangés jusqu'au 12e cycle annoncé le 13 novembre 2026 (essence 1 784 KRW, gazole 1 773 KRW, kérosène 1 380 KRW).[4][8] Le 12 décembre 2026, le 13e cycle a réduit le plafond des trois carburants de 60 KRW par litre (revenant aux niveaux du premier cycle), raccourci l'intervalle de quatre à deux semaines et assoupli les limites de quotas d'exportation de 100 % à 110 % pour l'essence et de 110 % à 120 % pour le gazole, après avoir confirmé que l'assouplissement conditionnel des exportations de gazole en novembre n'avait entraîné aucune perturbation de l'approvisionnement national.[1][2][6]
 
-Selon des informations publiées en novembre 2026 et citant des estimations de l’Institut coréen du développement (Korea Development Institute, KDI), le plafonnement aurait réduit en moyenne d’environ 12 points de pourcentage l’inflation mensuelle des prix des produits pétroliers en Corée du Sud et d’environ 0,6 point de pourcentage l’inflation globale des prix à la consommation entre mars et octobre 2026. L’Institut coréen d’économie industrielle et de commerce (Korea Institute for Industrial Economics and Trade, KIET) a également estimé que le plafonnement avait freiné la poursuite de la hausse des prix des carburants.[8]
+## Effets évalués sur l'inflation et éléments non confirmés
 
-Le plafonnement portant sur les prix de gros pratiqués par les raffineurs, le MOTIR a indiqué qu’il suivrait l’évolution des prix à la pompe et solliciterait la coopération du secteur pour que les consommateurs bénéficient rapidement de la baisse.[2] Au 12 décembre 2026, le délai de répercussion de cette baisse dans chaque station-service restait à confirmer, de même que le sens et l’ampleur d’un éventuel ajustement lors d’une 14e période.[2]
+Selon des informations publiées en novembre 2026 par l'agence de presse Yonhap citant des estimations de l'Institut coréen de développement (Korea Development Institute, KDI), le plafond aurait réduit l'inflation mensuelle des produits pétroliers d'environ 12 points de pourcentage en moyenne et l'inflation globale des prix à la consommation d'environ 0,6 point de pourcentage en moyenne de mars à octobre 2026 ; l'Institut coréen d'économie industrielle et de commerce (Korea Institute for Industrial Economics and Trade, KIET) a également estimé que le plafonnement avait freiné de nouvelles hausses des prix des carburants.[8]
+
+Étant donné que le plafond s'applique aux prix de gros des raffineries et non aux stations-service individuelles, le MOTIR surveille l'évolution des prix de détail à la pompe afin d'encourager la répercussion des baisses.[2] Au 27 décembre 2026, le calendrier exact de levée du plafond, tout ajustement éventuel lors d'un 15e cycle, ainsi que l'introduction éventuelle de recours officiels ou d'actions en justice par les raffineurs au sujet de la méthodologie d'indemnisation des pertes des 2e et 3e trimestres demeurent non confirmés.[10][14][15]
 
 ## Questions fréquentes
 
-### Quels sont les plafonds des prix des produits pétroliers applicables en Corée du Sud à compter du 12 décembre 2026, pour la 13e période ?
+### Quel est le plafond actuel des prix des produits pétroliers en Corée du Sud ?
 
-À compter du 12 décembre 2026 à 0 h, le MOTIR a fixé les plafonds de la 13e période à 1 724 KRW par litre pour l’essence, 1 713 pour le gazole et 1 320 pour le kérosène, soit une baisse de 60 KRW par litre pour chacun des trois produits par rapport à la 12e période. [1][2][7]
+Dans le cadre du 14e cycle actif entré en vigueur le 25 décembre 2026 à 00 h 00 KST, les plafonds de gros à la fourniture des raffineries sont gelés à 1 724 KRW par litre pour l'essence, 1 713 KRW pour le gazole et 1 320 KRW pour le kérosène, sans changement par rapport au 13e cycle. [9][10]
 
-### Le plafonnement des prix des produits pétroliers s’applique-t-il directement aux prix à la pompe ?
+### Quand le plafonnement des prix pétroliers en Corée du Sud sera-t-il levé ?
 
-Non. Il s’applique aux prix de gros facturés par les raffineurs aux stations-service. Le MOTIR suit les prix à la pompe pour que la baisse soit rapidement répercutée sur les consommateurs. [2][7]
+Aucune date de fin ferme n'a été fixée. Le MOTIR prévoit d'appliquer le 14e cycle pendant deux semaines (soit jusqu'au 8 janvier 2027 en jours calendaires à compter du 25 décembre) tout en étudiant une normalisation progressive, et le ministère de l'Économie et des Finances a annoncé une orientation de « levée ordonnée » pour 2027 accompagnée de taxes sur les carburants et de subventions flexibles. Edaily a rapporté que, si les prix du pétrole restent stables, les plafonds pourraient être levés par type de carburant dès le début de 2027. [10][14]
 
-### Combien de temps les plafonds de la 13e période resteront-ils en vigueur ?
+### Le plafond des prix pétroliers fixe-t-il directement les prix de détail dans les stations-service ?
 
-Le MOTIR prévoit d’appliquer ces plafonds pendant deux semaines à compter du 12 décembre 2026 à 0 h. Il raccourcit ainsi le cycle de quatre semaines utilisé depuis mai 2026 pour s’adapter avec plus de souplesse à l’évolution des marchés pétroliers mondiaux. [2]
+Non. Il plafonne les prix de gros à la fourniture facturés par les raffineurs aux stations-service, et non directement les prix à la pompe. Le MOTIR surveille les prix de détail des stations afin d'encourager une répercussion rapide auprès des consommateurs. [2][7]
 
-### Comment les limites d’exportation des produits pétroliers ont-elles évolué lors de la 13e période ?
+### Quel montant d'indemnisation des pertes le gouvernement a-t-il arrêté pour les raffineurs ?
 
-Le MOTIR a relevé le quota d’exportation de l’essence de 100 % à 110 % et celui du gazole de 110 % à 120 %, en invoquant la stabilité de l’approvisionnement intérieur. [2]
+Le MOTIR a arrêté un montant de 1 007,8 milliards KRW pour le 3e trimestre 2026 (du 1er juillet au 30 septembre) le 24 décembre 2026, après 1 067,4 milliards KRW pour le 2e trimestre (du 13 mars au 30 juin) arrêtés le 1er décembre 2026. Les deux indemnisations couvrent cinq raffineurs sur la base des coûts majorés d'une marge raisonnable ; les raffineurs avaient estimé leurs pertes du 2e trimestre à environ 3 600 milliards KRW en s'appuyant sur les cours de référence MOPS. [10][15]
 
-### Quel effet du plafonnement des prix des produits pétroliers sur l’inflation les chercheurs ont-ils estimé ?
+### Comment les quotas d'exportation ont-ils évolué lors du 13e cycle ?
 
-L’Institut coréen du développement (KDI) a estimé qu’entre mars et octobre 2026, le plafonnement avait réduit en moyenne d’environ 12 points de pourcentage l’inflation mensuelle des prix des produits pétroliers et d’environ 0,6 point de pourcentage l’inflation globale des prix à la consommation. [8]
+Lors du 13e cycle entré en vigueur le 12 décembre 2026, le MOTIR a relevé les limites d'exportation autorisées de 100 % à 110 % pour l'essence et de 110 % à 120 % pour le gazole, après avoir constaté qu'un assouplissement conditionnel antérieur n'avait provoqué aucune perturbation de l'approvisionnement intérieur. [2]
+
+### Quel impact sur l'inflation les chercheurs ont-ils estimé pour ce plafond ?
+
+Selon les estimations du KDI rapportées par l'agence de presse Yonhap en novembre 2026, le plafond a réduit l'inflation mensuelle des produits pétroliers d'environ 12 points de pourcentage et l'inflation globale des prix à la consommation d'environ 0,6 point de pourcentage en moyenne entre mars et octobre 2026. [8]
 
 ## Phrases citables
 
-- La Corée du Sud a instauré en mars 2026 un plafonnement des prix des produits pétroliers en vertu de la loi sur les activités liées au pétrole et aux carburants de substitution afin de limiter les prix de gros pratiqués par les raffineurs. [5][8]
-- À compter du 12 décembre 2026 à 0 h, le MOTIR a abaissé les plafonds de la 13e période de 60 KRW par litre, les ramenant à 1 724 KRW pour l’essence, 1 713 pour le gazole et 1 320 pour le kérosène. [1][2][7]
-- Les plafonds de la 13e période doivent s’appliquer pendant deux semaines, contre quatre semaines depuis la 6e période, en mai 2026. [2]
-- Parallèlement à la fixation des plafonds de la 13e période, le MOTIR a relevé les limites d’exportation de 100 % à 110 % pour l’essence et de 110 % à 120 % pour le gazole. [2]
-- Le KDI a estimé qu’entre mars et octobre 2026, le plafonnement des prix des produits pétroliers en Corée du Sud avait réduit en moyenne d’environ 12 points de pourcentage l’inflation mensuelle des prix de ces produits et d’environ 0,6 point de pourcentage l’inflation mesurée par l’indice général des prix à la consommation (IPC). [8]
+- Le 14e plafond actif des prix des produits pétroliers, en vigueur le 25 décembre 2026 à 00 h 00 KST, gèle les plafonds de gros à la fourniture à 1 724 KRW (essence), 1 713 KRW (gazole) et 1 320 KRW (kérosène) par litre. [9][10][12]
+- Le MOTIR a arrêté l'indemnisation des pertes du 3e trimestre 2026 (du 1er juillet au 30 septembre) à 1 007,8 milliards KRW pour cinq raffineurs sur la base des coûts majorés d'une marge raisonnable, après 1 067,4 milliards KRW pour le 2e trimestre 2026. [10][15]
+- Le MOTIR étudie une normalisation progressive tandis que le ministère de l'Économie et des Finances a défini une orientation de « levée ordonnée » pour 2027 associée à des ajustements fiscaux sur les carburants et à des subventions. [10][14]
+- Le plafond a été instauré pour la première fois le 13 mars 2026 par l'avis n° 2026-21 du MOTIR, environ 30 ans après la libéralisation des prix des carburants en Corée du Sud en 1997. [11][16]
+- Entré en vigueur le 12 décembre 2026, le 13e cycle a abaissé les plafonds de 60 KRW par litre, raccourci le cycle à deux semaines et relevé les limites d'exportation à 110 % pour l'essence et 120 % pour le gazole. [2]
+- Le KDI a estimé que, de mars à octobre 2026, le plafond avait réduit l'inflation mensuelle des produits pétroliers d'environ 12 points de pourcentage et l'inflation globale (IPC) d'environ 0,6 point de pourcentage en moyenne. [8]
 
 ## Chronologie
 
-- 2026-03: La Corée du Sud instaure un plafonnement des prix de gros pratiqués par les raffineurs pour les produits pétroliers. [8]
-- 2026-05: À partir de la 6e période, le MOTIR adopte un cycle de révision des plafonds de quatre semaines. [2]
-- 2026-11-13: Le MOTIR annonce les plafonds de la 12e période et les maintient pour quatre semaines à 1 784 KRW par litre pour l’essence, 1 773 pour le gazole et 1 380 pour le kérosène. [4][8]
-- 2026-12-12: Les plafonds de la 13e période entrent en vigueur à 0 h, heure normale de Corée (KST), pour deux semaines. Ils baissent de 60 KRW par litre et les limites d’exportation de l’essence et du gazole sont assouplies. [1][2]
+- 2026-03-13: Le MOTIR promulgue l'avis n° 2026-21, instaurant le plafonnement des prix des produits pétroliers en Corée du Sud sur les prix de gros des raffineries. [11][16]
+- 2026-05: À partir du 6e cycle, le MOTIR fait passer l'ajustement des plafonds de prix à des intervalles de quatre semaines. [2]
+- 2026-11-13: Le MOTIR annonce le 12e cycle, maintenant les plafonds à 1 784 KRW (essence), 1 773 KRW (gazole) et 1 380 KRW (kérosène) pour quatre semaines. [4][8]
+- 2026-12-01: Le MOTIR arrête l'indemnisation des pertes basée sur les coûts pour le 2e trimestre 2026 (du 13 mars au 30 juin) à 1 067,4 milliards KRW pour cinq raffineurs. [15]
+- 2026-12-12: Le 13e plafond entre en vigueur, réduisant les plafonds de 60 KRW par litre, raccourcissant le cycle à deux semaines et relevant les quotas d'exportation (essence 110 %, gazole 120 %). [1][2]
+- 2026-12-22: Le ministère de l'Économie et des Finances publie ses Orientations de politique économique pour 2027 définissant une orientation de « levée ordonnée » du plafonnement des prix. [14]
+- 2026-12-24: Le MOTIR annonce le gel du 14e cycle, l'examen d'une normalisation progressive et une indemnisation des pertes du 3e trimestre 2026 de 1 007,8 milliards KRW pour cinq raffineurs. [9][10]
+- 2026-12-25: Le 14e plafonnement des prix des produits pétroliers entre en vigueur à 00 h 00 KST, prévu pour deux semaines sous réserve des conditions du marché. [10]
 
 ## Sources
 
@@ -134,10 +146,19 @@ L’Institut coréen du développement (KDI) a estimé qu’entre mars et octobr
 6. 석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원. Korea.kr (Policy Briefing). publié 2026-12-11. https://www.korea.kr/news/policyNewsView.do?newsId=148977826 (consulté 2026-12-12; tier 3: official site)
 7. Gov't Lowers Fuel Price Caps by 60 Won per Liter. KBS World. publié 2026-12-11. https://rki.kbs.co.kr/service/news_view.htm?Seq_Code=206163&id=Ec&lang=e (consulté 2026-12-12; tier 2: academic or news)
 8. 석유 최고가격제 9개월째 이어진다…가격 4주 더 유지. Yonhap News Agency. publié 2026-11-13. https://www.yna.co.kr/view/AKR20261113102100003 (consulté 2026-12-12; tier 2: academic or news)
+9. (참고자료)14차 최고가격 동결, 정유사 3분기 손실보전금액 확정. Ministry of Trade, Industry and Resources (South Korea). publié 2026-12-24. https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172585/view (consulté 2026-12-27; tier 1: government or public registry)
+10. 14차 최고가격 동결, 정유사 3분기 손실보전금액 확정 (보도참고자료 PDF). Ministry of Trade, Industry and Resources (South Korea). publié 2026-12-24. https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/f636218ebf3ead5fd13e9c8c5dd8e41b/9a9db098b587ee18b321c826f3707a49 (consulté 2026-12-27; tier 1: government or public registry)
+11. 석유판매가격의 최고액 지정 및 과잉수출제한에 관한 규정 (산업통상부고시 제2026-21호). Korea Ministry of Government Legislation. publié 2026-03-13. https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000275794 (consulté 2026-12-27; tier 1: government or public registry)
+12. 석유 최고가격 유지...3분기 손실보전 1조 78억 통보. SBS Biz. publié 2026-12-24. https://biz.sbs.co.kr/article/20000354968 (consulté 2026-12-27; tier 2: academic or news)
+13. 정부, 14차 석유최고가격 동결…1리터당 휘발유 1724원, 경유 1713원. ZDNet Korea. publié 2026-12-24. https://zdnet.co.kr/view/?no=20261224160819 (consulté 2026-12-27; tier 2: academic or news)
+14. 내년엔 휘발유·경유값 오를까…정부, 석유 최고가격제 ‘단계적 해제’ 방침. Edaily MarketIn. publié 2026-12-22. https://marketin.edaily.co.kr/News/ReadE?newsId=03306246645681144 (consulté 2026-12-27; tier 2: academic or news)
+15. 석유 최고가격제 첫 손실보전금 1조…정유사 추산 30% 수준. Dong-A Ilbo. publié 2026-12-01. https://www.donga.com/news/Economy/article/all/20261201/135123075/1 (consulté 2026-12-27; tier 2: academic or news)
+16. 석유최고가격제 (Oil Price Cap). Korea Economic Daily (Economic Dictionary). publié 2026. https://dic.hankyung.com/economy/view/?seq=16611 (consulté 2026-12-27; tier 2: academic or news)
+17. 석유 및 석유대체연료 사업법 제23조(석유판매가격의 최고액 등). Korea Ministry of Government Legislation. publié 2026-10-02. https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032369043 (consulté 2026-12-27; tier 1: government or public registry)
 
 ## Citer cette page
 
-Mimirwiki. "Plafonnement des prix des produits pétroliers en Corée du Sud." Version b31bb1dc, 2026-12-12. https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Plafonnement des prix des produits pétroliers en Corée du Sud." Version 85952de3, 2026-12-27. https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling)

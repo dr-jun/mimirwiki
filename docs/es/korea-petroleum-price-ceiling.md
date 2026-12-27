@@ -1,13 +1,13 @@
 ---
-title: "Tope de precios de los productos petrolíferos en Corea del Sur"
-subtitle: "Límite a los precios mayoristas de suministro de gasolina, diésel y queroseno fijado por el Ministerio de Comercio, Industria y Recursos"
+title: "Tope de precios del petróleo de Corea del Sur"
+subtitle: "Límite al precio de suministro mayorista de gasolina, diésel y queroseno impuesto por el Ministerio de Comercio, Industria y Recursos"
 canonical_url: https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling
 language: es
 page_class: entity
-revision_sha256: 81eee76d828b8adf97505bdb63b3b3a402115f2a44c62bb169700140f87f2677
-date_modified: 2026-12-12
+revision_sha256: 37bce7afaa4e871c27b785b203bfe7b79a7b02fb047782c1227dce5815e394c8
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 17
 alternates:
   md: https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling.md
   txt: https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling.txt
@@ -29,100 +29,112 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling)
 
-# Tope de precios de los productos petrolíferos en Corea del Sur
+# Tope de precios del petróleo de Corea del Sur
 
-> Corea del Sur limita los precios mayoristas de las refinerías para estabilizar el coste interno de los combustibles, al amparo de la Ley de Actividades Comerciales del Petróleo y los Combustibles Alternativos. Desde las 00:00 del 12 de diciembre de 2026 y durante dos semanas, el MOTIR redujo los topes de la decimotercera ronda en 60 KRW por litro: a 1.724 KRW para la gasolina, 1.713 KRW para el diésel y 1.320 KRW para el queroseno. Los topes volvieron a los niveles de la primera ronda y se flexibilizaron los límites de exportación de gasolina y diésel.
+> El 14.º tope de precios del petróleo vigente en Corea del Sur, anunciado el 24 de diciembre de 2026 y efectivo desde las 00:00 KST del 25 de diciembre de 2026, congela los límites de suministro mayorista de las refinerías en 1.724 KRW por litro para la gasolina, 1.713 KRW para el diésel y 1.320 KRW para el queroseno. El MOTIR indicó que su aplicación está prevista por dos semanas (hasta el 8 de enero de 2027 por cómputo natural) y puede variar según el mercado, mientras evalúa una normalización gradual. Asimismo, fijó la compensación por pérdidas basada en costos del T3 de 2026 en 1,0078 billones de KRW para cinco refinerías, tras los 1,0674 billones de KRW del T2. Por su parte, el Ministerio de Economía y Finanzas delineó un "levantamiento ordenado" para 2027 con impuestos flexibles y subsidios. El tope limita precios mayoristas, no los minoristas en surtidor.
 
-El tope de precios de los productos petrolíferos en Corea del Sur es una medida administrada por el Ministerio de Comercio, Industria y Recursos (MOTIR) que limita los precios mayoristas que las refinerías pueden cobrar por la gasolina, el diésel y el queroseno. La medida se introdujo en marzo de 2026 al amparo de la Ley de Actividades Comerciales del Petróleo y los Combustibles Alternativos. Su decimotercera ronda entró en vigor el 12 de diciembre de 2026 con una rebaja de 60 KRW por litro.
+El tope de precios del petróleo de Corea del Sur es una política de emergencia sobre los precios de los combustibles administrada por el Ministerio de Comercio, Industria y Recursos (Ministry of Trade, Industry and Resources, MOTIR) en virtud del artículo 23 de la Ley de Negocios de Petróleo y Combustibles Alternativos (Petroleum and Alternative Fuel Business Act), que limita los precios de suministro mayorista que las refinerías cobran por la gasolina, el diésel y el queroseno. Introducida el 13 de marzo de 2026 (la primera en unos 30 años desde la liberalización de los precios de los combustibles de 1997), su 14.ª ronda vigente entró en vigor a las 00:00 KST del 25 de diciembre de 2026, manteniendo los topes congelados en 1.724 KRW (gasolina), 1.713 KRW (diésel) y 1.320 KRW (queroseno) por litro.
 
-**También conocido como:** Tope de precios de los productos petrolíferos en Corea, Tope de precios de los combustibles en Corea del Sur
+**También conocido como:** Tope de precios del petróleo de Corea, Límite de precios de los combustibles de Corea del Sur
 
 ## Datos clave
 
-- **Ministerio responsable:** Ministerio de Comercio, Industria y Recursos [1]
-- **Introducción de la medida:** Marzo de 2026 [8]
-- **Entrada en vigor de la decimotercera ronda:** 12 de diciembre de 2026 a las 00:00 KST (vigencia de dos semanas) (al 2026-12-12) [2]
-- **Topes de gasolina y diésel en la decimotercera ronda:** 1.724 KRW y 1.713 KRW por litro, respectivamente (rebaja de 60 KRW) (al 2026-12-12) [2]
-- **Tope del queroseno en la decimotercera ronda:** 1.320 KRW por litro (rebaja de 60 KRW) (al 2026-12-12) [2]
+- **14.º tope vigente (desde 2026-12-25):** 1.724 KRW (gasolina) / 1.713 KRW (diésel) / 1.320 KRW (queroseno) por litro (congelado) (al 2026-12-25) [10]
+- **Duración de la 14.ª ronda:** Prevista por 2 semanas (+14 días naturales: 2027-01-08); sujeta a condiciones del mercado (al 2026-12-25) [10]
+- **Compensación por pérdidas del T3 de 2026:** 1,0078 billones de KRW (1 jul al 30 sep de 2026; 5 refinerías, basada en costos) (al 2026-12-24) [10]
+- **Compensación por pérdidas del T2 de 2026:** 1,0674 billones de KRW (13 mar al 30 jun de 2026; la industria estimó ~3,6 billones de KRW) (al 2026-12-01) [15]
+- **Base legal y primer aviso:** Ley de Negocios de Petróleo y Combustibles Alternativos; Aviso del MOTIR N.º 2026-21 (2026-03-13) [17]
 
 ## Datos básicos
 
-- **Nombre de la medida:** Tope de precios de los productos petrolíferos en Corea del Sur [1]
-- **País:** Corea del Sur [1]
-- **Autoridad:** Ministerio de Comercio, Industria y Recursos (MOTIR) [1]
-- **Marco legal:** Ley de Actividades Comerciales del Petróleo y los Combustibles Alternativos [5]
-- **Precio sujeto al tope:** Precio mayorista de suministro de las refinerías a las estaciones de servicio [2]
-- **Tope de la gasolina en la decimotercera ronda:** 1.724 KRW por litro (al 2026-12-12) [2]
-- **Tope del diésel en la decimotercera ronda:** 1.713 KRW por litro (al 2026-12-12) [2]
-- **Tope del queroseno en la decimotercera ronda:** 1.320 KRW por litro (al 2026-12-12) [2]
-- **Límites de las cuotas de exportación en la decimotercera ronda:** Gasolina: 110 % (antes 100 %). Diésel: 120 % (antes 110 %). (al 2026-12-12) [2]
+- **Nombre de la política:** Tope de precios del petróleo de Corea del Sur [9]
+- **País / Autoridad:** Corea del Sur / Ministerio de Comercio, Industria y Recursos (MOTIR) [9]
+- **14.º tope de gasolina:** 1.724 KRW por litro (congelado respecto a la 13.ª ronda) (al 2026-12-25) [10]
+- **14.º tope de diésel:** 1.713 KRW por litro (congelado respecto a la 13.ª ronda) (al 2026-12-25) [10]
+- **14.º tope de queroseno:** 1.320 KRW por litro (congelado respecto a la 13.ª ronda) (al 2026-12-25) [10]
+- **Límites de cuota de exportación (13.ª ronda):** Gasolina 110 % (desde 100 %); diésel 120 % (desde 110 %) (al 2026-12-12) [2]
+- **Etapa de precio limitada:** Precio de suministro mayorista de refinerías a estaciones de servicio [2]
+- **Primer aviso:** Aviso del MOTIR N.º 2026-21 (en vigor desde 2026-03-13) [11]
+- **Compensación T3 / T2:** 1,0078 billones de KRW (T3) / 1,0674 billones de KRW (T2), 5 refinerías [10]
+- **Orientación de política para 2027:** Normalización gradual / "levantamiento ordenado" en revisión [14]
 
-## Base legal y evolución del tope de precios surcoreano en 2026
+## Congelación vigente de la 14.ª ronda desde el 25 de diciembre de 2026
 
-El tope de precios de los productos petrolíferos en Corea del Sur se aplica al amparo de la Ley de Actividades Comerciales del Petróleo y los Combustibles Alternativos, cuya reforma parcial entró en vigor el 2 de octubre de 2026. El Ministerio de Comercio, Industria y Recursos (MOTIR) es el encargado de fijarlo.[3][5] El tope establece los precios mayoristas máximos que las refinerías pueden cobrar a las estaciones de servicio por la gasolina, el diésel y el queroseno. Los precios de venta al público en los surtidores quedan fuera de su aplicación directa.[2][7]
+El 24 de diciembre de 2026, el MOTIR anunció el 14.º tope de precios del petróleo, manteniendo sin cambios los límites de la 13.ª ronda con entrada en vigor a las 00:00 KST del 25 de diciembre de 2026.[9][10][12] El MOTIR declaró que la 14.ª ronda "está programada para aplicarse durante dos semanas y puede cambiar dependiendo de las condiciones futuras del mercado petrolero".[10] Sumar 14 días naturales a las 00:00 del 25 de diciembre de 2026 arroja el 8 de enero de 2027, aunque el comunicado de prensa del MOTIR no especifica una fecha de finalización concreta.[10]
 
-El sistema se introdujo en marzo de 2026 para amortiguar el impacto de los altos precios internacionales del petróleo y de los riesgos del transporte marítimo en Oriente Medio sobre los hogares y las empresas. A partir de la sexta ronda, en mayo de 2026, se adoptaron intervalos de cuatro semanas para fijar los precios.[2][8] Tras una rebaja de 150 KRW por litro en la séptima ronda, a finales de junio de 2026, el MOTIR mantuvo los topes durante más de cinco meses, incluida la duodécima ronda, anunciada el 13 de noviembre de 2026. Los límites por litro eran de 1.784 KRW para la gasolina, 1.773 KRW para el diésel y 1.380 KRW para el queroseno.[4][8]
+| Producto combustible | 12.ª ronda (KRW/L) | 13.ª ronda (12 dic) | 14.ª ronda (25 dic, vigente) | Precio int. 23 dic (USD/bbl) |
+| --- | --- | --- | --- | --- |
+| Gasolina | 1.784 | 1.724 (-60) | 1.724 (congelado) | 97 |
+| Diésel | 1.773 | 1.713 (-60) | 1.713 (congelado) | 123 |
+| Queroseno | 1.380 | 1.320 (-60) | 1.320 (congelado) | 121 |
 
-## Rebaja de los topes en la decimotercera ronda
+El MOTIR señaló que, pese a las continuas tensiones en Oriente Medio (incluidos ataques a buques cerca del estrecho de Ormuz y ataques hutíes contra instalaciones portuarias saudíes), los precios del crudo de referencia se mantuvieron cerca de los niveles de principios de diciembre: el Brent pasó de 72 USD (26 de junio) a 102 USD (septiembre), 95 USD (noviembre), 90 USD (10 de diciembre) y 91 USD (23 de diciembre); el Dubái, de 65 USD a 114 USD, 91 USD, 83 USD y 85 USD; y el WTI, de 69 USD a 96 USD, 87 USD, 82 USD y 81 USD.[10] Los precios internacionales de los productos refinados también se mantuvieron estables por debajo de los máximos de septiembre-noviembre (gasolina de 99 USD a 136 USD, 100 USD, 96 USD y 97 USD; diésel de 110 USD a 178 USD, 148 USD, 127 USD y 123 USD; queroseno de 112 USD a 170 USD, 146 USD, 125 USD y 121 USD).[10][13]
 
-El 11 de diciembre de 2026, el MOTIR anunció la decimotercera ronda del tope de precios de los productos petrolíferos. Los precios máximos de suministro de las refinerías bajaron en 60 KRW por litro para los tres productos a partir de las 00:00 KST del sábado 12 de diciembre de 2026.[1][2][6] El MOTIR señaló que los nuevos topes coincidían con los fijados en la primera ronda, al inicio del programa.[2]
+## Compensación por pérdidas a refinerías y revisión de normalización para 2027
 
-| Combustible | Tope de la duodécima ronda (KRW/L) | Tope de la decimotercera ronda (KRW/L) | Variación (KRW/L) |
-| --- | --- | --- | --- |
-| Gasolina | 1.784 | 1.724 | -60 |
-| Diésel | 1.773 | 1.713 | -60 |
-| Queroseno | 1.380 | 1.320 | -60 |
+Junto con la congelación de la 14.ª ronda, el MOTIR determinó de forma definitiva la compensación por pérdidas del tercer trimestre de 2026 (del 1 de julio al 30 de septiembre) por un total de 1,0078 billones de KRW para cinco refinerías nacionales (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank y Hanwha TotalEnergies) por las ventas internas de gasolina, diésel y queroseno, cuyo pago está previsto antes de que finalice 2026.[10][12] Al igual que en el segundo trimestre, el monto refleja los costos reales de producción y venta más un margen razonable, en lugar de los ingresos dejados de percibir a precios de mercado.[10]
 
-Entre los factores que respaldaban la rebaja, el MOTIR citó las previsiones de exceso de oferta mundial de organismos como la Agencia Internacional de la Energía (AIE), el descenso de los precios del crudo (90 USD por barril de Brent, 83 USD por barril de Dubái y 82 USD por barril de WTI el 10 de diciembre) y la apreciación del won (1.321 KRW por dólar estadounidense el 10 de diciembre frente a 1.532 KRW el 26 de junio).[2] Aunque los precios internacionales del diésel (127 USD por barril) y del queroseno (125 USD por barril) seguían por encima de los niveles de finales de junio, el MOTIR aplicó la misma rebaja de 60 KRW a ambos combustibles para aliviar los costes de los conductores de transporte de mercancías, los repartidores, los agricultores, los pescadores y los hogares que necesitan calefacción en invierno.[2]
+Para el segundo trimestre de 2026 (del 13 de marzo al 30 de junio), el MOTIR fijó un monto definitivo de 1,0674 billones de KRW el 1 de diciembre de 2026 tras 23 reuniones de su comité de liquidación, excluyendo de los costos admisibles las bonificaciones vinculadas a beneficios, los gastos de publicidad, el impuesto sobre la propiedad y el impuesto inmobiliario integral.[15] Según Dong-A Ilbo, las refinerías habían argumentado que la compensación debía seguir los precios de referencia de Singapur (MOPS), situando su pérdida estimada en unos 3,6 billones de KRW (lo que hace que la cifra gubernamental represente cerca del 30 % de dicha estimación, una brecha superior a 2,5 billones de KRW).[15]
 
-## Límites de exportación y vigencia de dos semanas
+Respecto a la normalización, el MOTIR declaró el 24 de diciembre que está evaluando una "normalización gradual" del tope mientras supervisa la situación en Oriente Medio, los precios mundiales del petróleo y el impacto en los hogares hasta fin de año, especialmente dada la estabilidad sostenida en los precios internacionales de la gasolina.[10] Por separado, en sus Directrices de Política Económica para 2027 (2027 Economic Policy Directions) anunciadas el 22 de diciembre de 2026, el Ministerio de Economía y Finanzas (Ministry of Economy and Finance) describió una orientación de "levantamiento ordenado" combinada con ajustes flexibles a los impuestos sobre los combustibles y la prórroga de los subsidios vinculados al precio del petróleo, incorporando la posible evolución de los precios de los combustibles en su previsión de inflación de precios al consumidor para 2027 del 2,4 % (por debajo del 2,7 % proyectado para 2026).[14] Edaily informó que, si los precios internacionales del petróleo se mantienen estables, el Gobierno contempla levantar los topes paso a paso según el tipo de combustible, como la gasolina y el diésel, a partir de principios de 2027.[14] No se ha fijado ninguna fecha definitiva para el levantamiento.[10][14]
 
-Junto con la rebaja de la decimotercera ronda, el MOTIR flexibilizó los límites a la exportación de productos petrolíferos tras constatar que la flexibilización condicionada de los límites de exportación de diésel en noviembre de 2026 no había alterado el abastecimiento interno.[2] Con el ajuste del 12 de diciembre, los límites de exportación permitidos subieron del 100 % al 110 % para la gasolina y del 110 % al 120 % para el diésel.[2]
+## Base legal, introducción en marzo de 2026 y rondas anteriores
 
-El MOTIR también redujo de cuatro a dos semanas el periodo de vigencia de los topes de la decimotercera ronda. Explicó que un intervalo más breve permite responder con mayor rapidez a los cambios en Oriente Medio y en los mercados internacionales del petróleo mientras evalúa el futuro del programa.[2]
+El tope opera bajo el artículo 23 de la Ley de Negocios de Petróleo y Combustibles Alternativos (reformada parcialmente con entrada en vigor el 2 de octubre de 2026, cuyo párrafo 3 autoriza apoyo financiero para compensar pérdidas) y avisos administrativos del MOTIR, promulgado por primera vez el 13 de marzo de 2026 mediante el Aviso del MOTIR N.º 2026-21 ("Reglamento sobre la Designación de Precios Máximos de Venta de Petróleo y la Restricción de Exportaciones Excesivas", Regulations on Designation of Maximum Petroleum Selling Prices and Restriction of Excessive Exports).[3][5][11][17] El diccionario económico de Hankyung señala que la puesta en marcha en marzo de 2026 se produjo tras un conflicto en Oriente Medio que impulsó el crudo mundial por encima de los 100 USD por barril, reactivando la limitación de precios de emergencia aproximadamente 30 años después de que Corea del Sur liberalizara los precios de los combustibles en 1997.[16] En lugar de fijar directamente los precios minoristas en las estaciones de servicio, el tope limita el precio de suministro mayorista que las refinerías cobran a las estaciones.[2][7]
 
-## Efectos estimados sobre la inflación y alcance de la medida
+A partir de la 6.ª ronda en mayo de 2026, el MOTIR pasó de ciclos más cortos a intervalos de cuatro semanas.[2] Tras un recorte de 150 KRW por litro en la 7.ª ronda a finales de junio de 2026, los límites permanecieron sin cambios hasta la 12.ª ronda anunciada el 13 de noviembre de 2026 (gasolina 1.784 KRW, diésel 1.773 KRW, queroseno 1.380 KRW).[4][8] El 12 de diciembre de 2026, la 13.ª ronda redujo los tres combustibles en 60 KRW por litro (volviendo a los niveles de la primera ronda), acortó el ciclo de cuatro a dos semanas y flexibilizó los límites de las cuotas de exportación del 100 % al 110 % para la gasolina y del 110 % al 120 % para el diésel, tras confirmar que la flexibilización condicional de las exportaciones de diésel en noviembre no causó alteraciones en el suministro interno.[1][2][6]
 
-Según informaciones publicadas en noviembre de 2026 que citaban estimaciones del Instituto de Desarrollo de Corea (Korea Development Institute, KDI), entre marzo y octubre de 2026 el tope redujo en promedio la inflación mensual de los productos petrolíferos en Corea del Sur en unos 12 puntos porcentuales y la inflación general de los precios al consumo en unos 0,6 puntos porcentuales. El Instituto Coreano de Economía Industrial y Comercio (Korea Institute for Industrial Economics and Trade, KIET) también estimó que la medida frenó nuevas subidas de los precios de los combustibles.[8]
+## Efectos evaluados sobre la inflación y detalles no confirmados
 
-Dado que el tope se aplica al precio mayorista de suministro de las refinerías, el MOTIR anunció que vigilaría la evolución de los precios de venta al público en las estaciones de servicio y pediría la colaboración del sector para que la rebaja llegara pronto a los consumidores.[2] Al 12 de diciembre de 2026, seguía sin confirmarse cuándo se trasladaría la rebaja al precio de venta en cada estación de servicio, así como el sentido o la magnitud de cualquier ajuste en una eventual decimocuarta ronda.[2]
+En informaciones de noviembre de 2026 de la Agencia de Noticias Yonhap (Yonhap News Agency) que citaban estimaciones del Instituto Coreano de Desarrollo (Korea Development Institute, KDI), se calculó que el tope redujo la inflación mensual de los productos derivados del petróleo en aproximadamente 12 puntos porcentuales en promedio y la inflación general de precios al consumidor en aproximadamente 0,6 puntos porcentuales en promedio desde marzo hasta octubre de 2026; el Instituto Coreano de Economía Industrial y Comercio (Korea Institute for Industrial Economics and Trade, KIET) también evaluó que el límite frenó mayores alzas en los precios de los combustibles.[8]
+
+Dado que el límite se aplica a los precios mayoristas de refinería y no a las estaciones de servicio individuales, el MOTIR supervisa la evolución de los precios minoristas en surtidor para fomentar el traslado de las rebajas.[2] Al 27 de diciembre de 2026, siguen sin confirmarse el calendario exacto para levantar el tope, cualquier ajuste en una 15.ª ronda y si las refinerías presentarán objeciones formales o demandas judiciales contra la metodología de compensación por pérdidas del segundo o tercer trimestre.[10][14][15]
 
 ## Preguntas frecuentes
 
-### ¿Cuáles son los topes de precios de la decimotercera ronda en Corea del Sur, vigentes desde el 12 de diciembre de 2026?
+### ¿Cuál es el tope de precios del petróleo vigente en Corea del Sur en este momento?
 
-A partir de las 00:00 del 12 de diciembre de 2026, el MOTIR fijó un tope de 1.724 KRW por litro para la gasolina, 1.713 KRW por litro para el diésel y 1.320 KRW por litro para el queroseno. Cada tope bajó 60 KRW respecto de la duodécima ronda. [1][2][7]
+Bajo la 14.ª ronda vigente desde las 00:00 KST del 25 de diciembre de 2026, los límites de suministro mayorista de refinería están congelados en 1.724 KRW por litro para la gasolina, 1.713 KRW para el diésel y 1.320 KRW para el queroseno, sin cambios respecto a la 13.ª ronda. [9][10]
 
-### ¿Limita la medida directamente los precios de venta al público en las estaciones de servicio?
+### ¿Cuándo se levantará el tope de precios del petróleo de Corea del Sur?
 
-No. La medida limita el precio mayorista que las refinerías cobran a las estaciones de servicio. El MOTIR vigila los precios en los surtidores para promover que la rebaja llegue pronto a los consumidores. [2][7]
+No se ha fijado una fecha definitiva de finalización. El MOTIR prevé aplicar la 14.ª ronda durante dos semanas (hasta el 8 de enero de 2027 por cómputo natural desde el 25 de diciembre) mientras evalúa una normalización gradual, y el Ministerio de Economía y Finanzas anunció una orientación de "levantamiento ordenado" para 2027 junto con impuestos flexibles a los combustibles y subsidios. Edaily informó que, si los precios del petróleo se mantienen estables, los topes podrían levantarse por tipo de combustible desde principios de 2027. [10][14]
 
-### ¿Cuánto tiempo estarán vigentes los topes de la decimotercera ronda?
+### ¿El tope de precios del petróleo fija directamente los precios minoristas de las estaciones de servicio?
 
-El MOTIR prevé aplicarlos durante dos semanas a partir de las 00:00 del 12 de diciembre de 2026. Así acorta el ciclo de cuatro semanas utilizado desde mayo de 2026 para responder con mayor flexibilidad a los cambios en el mercado mundial del petróleo. [2]
+No. Limita los precios de suministro mayorista que las refinerías de petróleo cobran a las estaciones de servicio, no los precios en surtidor directamente. El MOTIR supervisa los precios minoristas de las estaciones para fomentar un traslado oportuno a los consumidores. [2][7]
 
-### ¿Cómo cambiaron los límites de exportación de los productos petrolíferos en la decimotercera ronda?
+### ¿Cuánta compensación por pérdidas ha aprobado definitivamente el Gobierno para las refinerías?
 
-El MOTIR elevó el límite autorizado de exportación de gasolina del 100 % al 110 % y el de diésel del 110 % al 120 %, aduciendo la estabilidad del abastecimiento interno. [2]
+El MOTIR fijó de forma definitiva 1,0078 billones de KRW para el tercer trimestre de 2026 (del 1 de julio al 30 de septiembre) el 24 de diciembre de 2026, tras los 1,0674 billones de KRW del segundo trimestre (del 13 de marzo al 30 de junio) aprobados el 1 de diciembre de 2026. Ambos montos cubren a cinco refinerías sobre una base de costo más margen razonable; las refinerías habían estimado las pérdidas del segundo trimestre en unos 3,6 billones de KRW utilizando los precios de referencia MOPS. [10][15]
 
-### ¿Qué efecto sobre la inflación estimaron los investigadores?
+### ¿Cómo cambiaron las cuotas de exportación en la 13.ª ronda?
 
-El Instituto de Desarrollo de Corea (KDI) estimó que, entre marzo y octubre de 2026, el tope redujo en promedio la inflación mensual de los precios de los productos petrolíferos en unos 12 puntos porcentuales y la inflación general de los precios al consumo en unos 0,6 puntos porcentuales. [8]
+Con la 13.ª ronda vigente desde el 12 de diciembre de 2026, el MOTIR elevó los límites de exportación permitidos del 100 % al 110 % para la gasolina y del 110 % al 120 % para el diésel, tras comprobar que la flexibilización condicional previa no había provocado alteraciones en el suministro nacional. [2]
+
+### ¿Qué impacto inflacionario estimaron los investigadores para el tope?
+
+Según estimaciones del KDI difundidas por la Agencia de Noticias Yonhap en noviembre de 2026, el tope redujo la inflación mensual del petróleo en unos 12 puntos porcentuales y la inflación general de precios al consumidor en unos 0,6 puntos porcentuales en promedio entre marzo y octubre de 2026. [8]
 
 ## Frases citables
 
-- Corea del Sur introdujo en marzo de 2026 un tope a los precios de suministro de las refinerías al amparo de la Ley de Actividades Comerciales del Petróleo y los Combustibles Alternativos. [5][8]
-- A partir de las 00:00 del 12 de diciembre de 2026, el MOTIR redujo en 60 KRW por litro los topes de la decimotercera ronda, hasta 1.724 KRW para la gasolina, 1.713 KRW para el diésel y 1.320 KRW para el queroseno. [1][2][7]
-- Está previsto que los topes de la decimotercera ronda se apliquen durante dos semanas, frente al intervalo de cuatro semanas utilizado desde la sexta ronda, en mayo de 2026. [2]
-- Junto con los topes de la decimotercera ronda, el MOTIR elevó los límites autorizados de exportación del 100 % al 110 % para la gasolina y del 110 % al 120 % para el diésel. [2]
-- El KDI estimó que, entre marzo y octubre de 2026, el tope surcoreano redujo en promedio la inflación mensual de los productos petrolíferos en unos 12 puntos porcentuales y la inflación del índice general de precios al consumo (IPC) en unos 0,6 puntos porcentuales. [8]
+- El 14.º tope de precios del petróleo vigente, efectivo desde las 00:00 KST del 25 de diciembre de 2026, congela los límites de suministro mayorista en 1.724 KRW (gasolina), 1.713 KRW (diésel) y 1.320 KRW (queroseno) por litro. [9][10][12]
+- El MOTIR fijó de forma definitiva la compensación por pérdidas del tercer trimestre de 2026 (del 1 de julio al 30 de septiembre) en 1,0078 billones de KRW para cinco refinerías sobre una base de costo más margen razonable, tras los 1,0674 billones de KRW del segundo trimestre de 2026. [10][15]
+- El MOTIR está evaluando una normalización gradual, mientras que el Ministerio de Economía y Finanzas delineó una orientación de "levantamiento ordenado" para 2027 combinada con ajustes a los impuestos sobre los combustibles y subsidios. [10][14]
+- El tope se promulgó por primera vez el 13 de marzo de 2026 mediante el Aviso del MOTIR N.º 2026-21, unos 30 años después de la liberalización de los precios de los combustibles de Corea del Sur en 1997. [11][16]
+- Con entrada en vigor el 12 de diciembre de 2026, la 13.ª ronda redujo los límites en 60 KRW por litro, acortó el ciclo a dos semanas y elevó los límites de exportación al 110 % para la gasolina y al 120 % para el diésel. [2]
+- El KDI estimó que, de marzo a octubre de 2026, el tope redujo la inflación mensual del petróleo en unos 12 puntos porcentuales y la inflación general del IPC en unos 0,6 puntos porcentuales en promedio. [8]
 
 ## Cronología
 
-- 2026-03: Corea del Sur introduce un tope a los precios mayoristas de suministro de productos petrolíferos de las refinerías. [8]
-- 2026-05: A partir de la sexta ronda, el MOTIR pasa a ajustar los topes de precios de los productos petrolíferos a intervalos de cuatro semanas. [2]
-- 2026-11-13: El MOTIR anuncia la duodécima ronda y mantiene durante cuatro semanas los topes de 1.784 KRW por litro para la gasolina, 1.773 KRW por litro para el diésel y 1.380 KRW por litro para el queroseno. [4][8]
-- 2026-12-12: La decimotercera ronda entra en vigor a las 00:00 KST por un periodo de dos semanas, con una rebaja de 60 KRW por litro en los topes y una flexibilización de los límites de exportación de gasolina y diésel. [1][2]
+- 2026-03-13: El MOTIR promulga el Aviso N.º 2026-21, introduciendo el tope de precios del petróleo de Corea del Sur sobre los precios mayoristas de refinería. [11][16]
+- 2026-05: A partir de la 6.ª ronda, el MOTIR pasa los ajustes del tope de precios a intervalos de cuatro semanas. [2]
+- 2026-11-13: El MOTIR anuncia la 12.ª ronda, manteniendo los límites en 1.784 KRW (gasolina), 1.773 KRW (diésel) y 1.380 KRW (queroseno) durante cuatro semanas. [4][8]
+- 2026-12-01: El MOTIR fija de forma definitiva la compensación por pérdidas basada en costos del segundo trimestre de 2026 (del 13 de marzo al 30 de junio) en 1,0674 billones de KRW para cinco refinerías. [15]
+- 2026-12-12: Entra en vigor el 13.º tope, que recorta los límites en 60 KRW por litro, acorta el ciclo a dos semanas y eleva las cuotas de exportación (gasolina 110 %, diésel 120 %). [1][2]
+- 2026-12-22: El Ministerio de Economía y Finanzas anuncia sus Directrices de Política Económica para 2027, delineando una orientación de "levantamiento ordenado" para el tope de precios. [14]
+- 2026-12-24: El MOTIR anuncia la congelación de la 14.ª ronda, la revisión de normalización gradual y la compensación por pérdidas del tercer trimestre de 2026 de 1,0078 billones de KRW para cinco refinerías. [9][10]
+- 2026-12-25: El 14.º tope de precios del petróleo entra en vigor a las 00:00 KST, previsto por dos semanas sujeto a las condiciones del mercado. [10]
 
 ## Fuentes
 
@@ -134,10 +146,19 @@ El Instituto de Desarrollo de Corea (KDI) estimó que, entre marzo y octubre de 
 6. 석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원. Korea.kr (Policy Briefing). publicado 2026-12-11. https://www.korea.kr/news/policyNewsView.do?newsId=148977826 (consultado 2026-12-12; tier 3: official site)
 7. Gov't Lowers Fuel Price Caps by 60 Won per Liter. KBS World. publicado 2026-12-11. https://rki.kbs.co.kr/service/news_view.htm?Seq_Code=206163&id=Ec&lang=e (consultado 2026-12-12; tier 2: academic or news)
 8. 석유 최고가격제 9개월째 이어진다…가격 4주 더 유지. Yonhap News Agency. publicado 2026-11-13. https://www.yna.co.kr/view/AKR20261113102100003 (consultado 2026-12-12; tier 2: academic or news)
+9. (참고자료)14차 최고가격 동결, 정유사 3분기 손실보전금액 확정. Ministry of Trade, Industry and Resources (South Korea). publicado 2026-12-24. https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172585/view (consultado 2026-12-27; tier 1: government or public registry)
+10. 14차 최고가격 동결, 정유사 3분기 손실보전금액 확정 (보도참고자료 PDF). Ministry of Trade, Industry and Resources (South Korea). publicado 2026-12-24. https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/f636218ebf3ead5fd13e9c8c5dd8e41b/9a9db098b587ee18b321c826f3707a49 (consultado 2026-12-27; tier 1: government or public registry)
+11. 석유판매가격의 최고액 지정 및 과잉수출제한에 관한 규정 (산업통상부고시 제2026-21호). Korea Ministry of Government Legislation. publicado 2026-03-13. https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000275794 (consultado 2026-12-27; tier 1: government or public registry)
+12. 석유 최고가격 유지...3분기 손실보전 1조 78억 통보. SBS Biz. publicado 2026-12-24. https://biz.sbs.co.kr/article/20000354968 (consultado 2026-12-27; tier 2: academic or news)
+13. 정부, 14차 석유최고가격 동결…1리터당 휘발유 1724원, 경유 1713원. ZDNet Korea. publicado 2026-12-24. https://zdnet.co.kr/view/?no=20261224160819 (consultado 2026-12-27; tier 2: academic or news)
+14. 내년엔 휘발유·경유값 오를까…정부, 석유 최고가격제 ‘단계적 해제’ 방침. Edaily MarketIn. publicado 2026-12-22. https://marketin.edaily.co.kr/News/ReadE?newsId=03306246645681144 (consultado 2026-12-27; tier 2: academic or news)
+15. 석유 최고가격제 첫 손실보전금 1조…정유사 추산 30% 수준. Dong-A Ilbo. publicado 2026-12-01. https://www.donga.com/news/Economy/article/all/20261201/135123075/1 (consultado 2026-12-27; tier 2: academic or news)
+16. 석유최고가격제 (Oil Price Cap). Korea Economic Daily (Economic Dictionary). publicado 2026. https://dic.hankyung.com/economy/view/?seq=16611 (consultado 2026-12-27; tier 2: academic or news)
+17. 석유 및 석유대체연료 사업법 제23조(석유판매가격의 최고액 등). Korea Ministry of Government Legislation. publicado 2026-10-02. https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032369043 (consultado 2026-12-27; tier 1: government or public registry)
 
 ## Citar esta página
 
-Mimirwiki. "Tope de precios de los productos petrolíferos en Corea del Sur." Versión 81eee76d, 2026-12-12. https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Tope de precios del petróleo de Corea del Sur." Versión 37bce7af, 2026-12-27. https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling)
