@@ -4,7 +4,7 @@ subtitle: "Sistema de compilación y pruebas multilenguaje de código abierto de
 canonical_url: https://mimirwiki.com/es/wiki/bazel
 language: es
 page_class: entity
-revision_sha256: f215ceac7b19174c1646787962c6f70461ee898b0aac955097613b568631c073
+revision_sha256: c0ae5715db528f5748cde337909915ef573b2f72ea6fdb2149800a692245a0db
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -94,7 +94,7 @@ Sobre la base de prototipos iniciales, la propuesta establece **objetivos** (no 
 - **Objetivo de memoria:** **50 %+ de ahorro en el pico de RSS del proceso** (objetivo, aún no alcanzado).[7]
 - **Objetivo de rendimiento:** **25 %+ de reducción en uso de CPU y tiempo total de ejecución (wall-time)** (objetivo, aún no alcanzado), acumulándose a medida que migren subsistemas adicionales.[7]
 
-El issue explica por qué se eligieron **Rust** y un diseño **incremental dentro del mismo proceso** (*in-process*) frente a otras alternativas: **Go** conserva la sobrecarga de recolección de basura en grandes montículos (*heaps*) y rutas con uso intensivo de protobuf; **Zig** se consideró aún no lo bastante estable para la escala y vida útil de Bazel; y **C++** complica la evaluación concurrente del grafo acíclico dirigido (DAG) de Skyframe debido a riesgos de condiciones de carrera de datos y gestión del ciclo de vida.[7] Rust ofrece liberación determinista de recursos y seguridad de memoria e hilos en tiempo de compilación, además de aprovechar antecedentes como **`buck2`** y **`starlark-rust`**.[7] Citando veinte años de la **Ley de Hyrum** (*Hyrum's Law*) acumulados en reglas de compilación e integraciones, el equipo descartó una reescritura desde cero para que Java pueda servir como oráculo continuo, publicando partes migradas detrás de **indicadores de funcionalidades por niveles** (*tiered feature flags*) y compartiendo tipos centrales como `PathFragment` mediante una **disposición en memoria fuera del montículo (*off-heap*) `#[repr(C)]` de copia única** leída directamente por ambos lenguajes.[7]
+El issue explica por qué se eligieron **Rust** y un diseño **incremental dentro del mismo proceso** (*in-process*) frente a otras alternativas: **Go** conserva la sobrecarga de recolección de basura en grandes montículos (*heaps*) y rutas con uso intensivo de protobuf; **Zig** se consideró aún no lo bastante estable para la escala y vida útil de Bazel; y **C++** complica la evaluación concurrente del grafo acíclico dirigido (DAG) de Skyframe debido a riesgos de condiciones de carrera de datos y gestión del ciclo de vida.[7] Rust ofrece liberación determinista de recursos y seguridad de memoria e hilos en tiempo de compilación, además de aprovechar antecedentes como **`buck2`** y **`starlark-rust`**.[7] Citando veinte años de la **Ley de Hyrum** (*Hyrum's Law*) acumulados en reglas de compilación e integraciones, el equipo descartó una reescritura desde cero para que Java pueda servir como oráculo continuo, publicando partes migradas detrás de **indicadores de funcionalidades por niveles** (*tiered feature flags*) y compartiendo tipos centrales como `PathFragment` mediante una **disposición en memoria fuera del montículo (off-heap) `#[repr(C)]` de copia única** leída directamente por ambos lenguajes.[7]
 
 Al 27 de diciembre de 2026, Project Skymetal sigue siendo una **propuesta de seguimiento abierta**, sin cronograma de finalización confirmado, sin una decisión aún sobre cuándo comenzar a trasladar el propio motor Skyframe y sin pruebas de rendimiento verificadas de extremo a extremo en producción.[7]
 
@@ -156,7 +156,7 @@ El issue #32824 señala que Go mantiene la sobrecarga del recolector de basura e
 
 ## Citar esta página
 
-Mimirwiki. "Bazel." Versión f215ceac, 2026-12-27. https://mimirwiki.com/es/wiki/bazel
+Mimirwiki. "Bazel." Versión c0ae5715, 2026-12-27. https://mimirwiki.com/es/wiki/bazel
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/bazel](https://mimirwiki.com/es/wiki/bazel)

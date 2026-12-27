@@ -4,7 +4,7 @@ subtitle: "0.04 mmol Gd/kg की खुराक वाला बायर (Bay
 canonical_url: https://mimirwiki.com/hi/wiki/ambelvist
 language: hi
 page_class: entity
-revision_sha256: cf09fa765f8e3b8875793c7195f96714e809db791f68e4f957e54f26d9f78e18
+revision_sha256: 693cc5e221755c4aebf661e4242c72ac8c9a1b29d4bd073885f0d626070888a0
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 12
@@ -133,9 +133,9 @@ FDA सुरक्षा डेटाबेस में 0.01 mmol/kg एम्
 - 2025-06-12: FDA को एम्बेल्विस्ट (AMBELVIST; गैडोकवाट्रेन) के लिए बायर का नया दवा आवेदन (NDA 219627) प्राप्त होता है। [1]
 - 2026-03: जापान ने गैडोकवाट्रेन को मंजूरी दी, जिसे बायर द्वारा अपनी पहली वैश्विक स्वीकृति के रूप में रिपोर्ट किया गया। [3]
 - 2026-06-12: अमेरिकी FDA ने NDA 219627 के तहत एम्बेल्विस्ट (AMBELVIST; गैडोकवाट्रेन) इंजेक्शन को मंजूरी दी (बायर ने 15 जून 2026 को घोषणा की)। [1][3]
-- 2026-12-09: QUANTI-CNS चरण 3 के परिणाम (PMID 43159127) *Investigative Radiology* में ऑनलाइन प्रकाशित होते हैं। [6]
+- 2026-12-09: QUANTI-CNS चरण 3 के परिणाम (PMID 43159127) Investigative Radiology में ऑनलाइन प्रकाशित होते हैं। [6]
 - 2026-12-10: EMA की CHMP ने एम्बेल्विस्ट (EMEA/H/C/006443) के लिए सकारात्मक राय अपनाई, जिसे 11 दिसंबर 2026 को प्रकाशित किया गया। [4][5]
-- 2026-12-23: चरण 2 CNS खुराक-निर्धारण अध्ययन के परिणाम (PMID 43239638) *Investigative Radiology* में ऑनलाइन प्रकाशित होते हैं। [7]
+- 2026-12-23: चरण 2 CNS खुराक-निर्धारण अध्ययन के परिणाम (PMID 43239638) Investigative Radiology में ऑनलाइन प्रकाशित होते हैं। [7]
 
 ## स्रोत
 
@@ -156,7 +156,7 @@ FDA सुरक्षा डेटाबेस में 0.01 mmol/kg एम्
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "एम्बेल्विस्ट (गैडोकवाट्रेन) (Ambelvist (gadoquatrane))." संस्करण cf09fa76, 2026-12-27. https://mimirwiki.com/hi/wiki/ambelvist
+Mimirwiki. "एम्बेल्विस्ट (गैडोकवाट्रेन) (Ambelvist (gadoquatrane))." संस्करण 693cc5e2, 2026-12-27. https://mimirwiki.com/hi/wiki/ambelvist
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/ambelvist](https://mimirwiki.com/hi/wiki/ambelvist)
