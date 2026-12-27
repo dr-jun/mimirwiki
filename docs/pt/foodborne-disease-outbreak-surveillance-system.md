@@ -4,7 +4,7 @@ subtitle: "Programa dos Centros de Controle e Prevenção de Doenças dos EUA (C
 canonical_url: https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system
 language: pt
 page_class: entity
-revision_sha256: 749ccc9446420f508e6629d6b25be04664b78a7b36b18b22b9ba9620aa5c76de
+revision_sha256: 061a5def9ff37ecea7d2ac2156c18e42a435c1ce3b2737d269a67872c2d6b1f2
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -67,7 +67,7 @@ O FDOSS registra campos epidemiológicos, laboratoriais e ambientais essenciais 
 
 ## Histórico de Notificação e Acesso Público aos Dados
 
-O acompanhamento federal dos surtos alimentares nos EUA começou em **1923**, quando o Serviço de Saúde Pública passou a publicar resumos anuais de surtos associados ao leite; em **1938* *, expandiu-se para todos os surtos alimentares, e em **1961** foi transferido ao CDC (então Centro de Doenças Comunicáveis, Communicable Disease Center) [1]. Após décadas de publicação de relatórios no *Morbidity and Mortality Weekly Report (MMWR)*, de cadernos avulsos, de resumos anuais online (a partir de 2011) e do NORS Dashboard (2018 a 2024), o CDC migrou a exploração pública do NORS para o **BEAM (Bacteria, Enterics, Amoeba e Mycotics) Dashboard** em **2024** [1][3][4]. Os conjuntos de dados públicos também podem ser acessados em `data.cdc.gov` e nos relatórios resumidos do NORS [3][4][6].
+O acompanhamento federal dos surtos alimentares nos EUA começou em **1923**, quando o Serviço de Saúde Pública passou a publicar resumos anuais de surtos associados ao leite; em **1938**, expandiu-se para todos os surtos alimentares, e em **1961** foi transferido ao CDC (então Centro de Doenças Comunicáveis, Communicable Disease Center) [1]. Após décadas de publicação de relatórios no *Morbidity and Mortality Weekly Report (MMWR)*, de cadernos avulsos, de resumos anuais online (a partir de 2011) e do NORS Dashboard (2018 a 2024), o CDC migrou a exploração pública do NORS para o **BEAM (Bacteria, Enterics, Amoeba e Mycotics) Dashboard** em **2024** [1][3][4]. Os conjuntos de dados públicos também podem ser acessados em `data.cdc.gov` e nos relatórios resumidos do NORS [3][4][6].
 
 ## Escala dos Surtos, Uso na Prevenção e Limites da Notificação
 
@@ -122,7 +122,7 @@ Um Surveillance Summary do MMWR do CDC, de março de 2025, que abrange 2014 a 20
 
 ## Citar esta página
 
-Mimirwiki. "Sistema de Vigilância de Surtos de Doenças Transmitidas por Alimentos (FDOSS)." Versão 749ccc94, 2026-11-29. https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system
+Mimirwiki. "Sistema de Vigilância de Surtos de Doenças Transmitidas por Alimentos (FDOSS)." Versão 061a5def, 2026-11-29. https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system)

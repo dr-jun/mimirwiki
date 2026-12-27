@@ -4,7 +4,7 @@ subtitle: "Subclado del virus MPXV vinculado a una transmisión doméstica soste
 canonical_url: https://mimirwiki.com/es/wiki/mpox-clade-ib
 language: es
 page_class: concept
-revision_sha256: fef3e77b49faba3680e6aca5ee020727717a5c9e4a705be6d19c81a7768a7a4d
+revision_sha256: cb92380d8974eb9af27fc17330883dda600421e3eb374e41466bf84ea138f50d
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -64,7 +64,7 @@ La vigilancia internacional y las directrices sobre los brotes de mpox están co
 
 ## Aviso de los CDC de diciembre de 2026 sobre el mpox clado Ib en EE. UU.
 
-El **21 de diciembre de 2026**, los Centros para el Control y la Prevención de Enfermedades de EE. UU. (CDC) emitieron el aviso sanitario de la Red de Alerta de Salud (HAN) **`CDCHAN-00535`», en el que advierten de que los datos recientes de vigilancia sugieren que el **clado Ib está desplazando al clado IIb** como clado predominante en circulación en Estados Unidos, aunque el clado IIb siga circulando en niveles más bajos.[1]
+El **21 de diciembre de 2026**, los Centros para el Control y la Prevención de Enfermedades de EE. UU. (CDC) emitieron el aviso sanitario de la Red de Alerta de Salud (HAN) **`CDCHAN-00535`**, en el que advierten de que los datos recientes de vigilancia sugieren que el **clado Ib está desplazando al clado IIb** como clado predominante en circulación en Estados Unidos, aunque el clado IIb siga circulando en niveles más bajos.[1]
 
 Desde **noviembre de 2024**, se han notificado más de **360 casos de clado Ib confirmados en laboratorio** en **31 estados de EE. UU. y Puerto Rico**, incluidos **más de 300 casos desde junio de 2026**.[1] Mientras que la mayoría de los casos entre noviembre de 2024 y agosto de 2026 estaban vinculados a viajes internacionales, una proporción creciente a partir de **agosto de 2026** no tenía relación con viajes. Para **noviembre de 2026**, la mayoría de los nuevos casos de clado Ib no reportaban viajes internacionales, lo que indica una **transmisión doméstica sostenida**.[1] Pese a este cambio, los CDC mantienen que el riesgo general para la **población general de EE. UU. sigue siendo bajo**.[1]
 
@@ -132,7 +132,7 @@ No. El CDCHAN-00535 señala que la vigilancia continúa específicamente para de
 
 ## Citar esta página
 
-Mimirwiki. "Mpox clado Ib." Versión fef3e77b, 2026-12-22. https://mimirwiki.com/es/wiki/mpox-clade-ib
+Mimirwiki. "Mpox clado Ib." Versión cb92380d, 2026-12-22. https://mimirwiki.com/es/wiki/mpox-clade-ib
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/mpox-clade-ib](https://mimirwiki.com/es/wiki/mpox-clade-ib)
