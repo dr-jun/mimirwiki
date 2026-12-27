@@ -1,13 +1,13 @@
 ---
 title: "Starfield Hanam"
-subtitle: "Shopping and leisure complex in Hanam, Gyeonggi Province, operated by Shinsegae Property"
+subtitle: "Shopping and leisure complex at 750 Misa-daero, Hanam: opening date, floor area, hours, transit, parking, and key facilities"
 canonical_url: https://mimirwiki.com/wiki/starfield-hanam
 language: en
 page_class: entity
-revision_sha256: ce78ee36df0909742d9540390d5ba1f5f95ee8c21113b120d4ef8f6c32bc73f6
-date_modified: 2026-12-18
+revision_sha256: d2044533f71e730a61a15b1775663c87c5514ce344cd14680d08d57bc6a12974
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 16
 alternates:
   md: https://mimirwiki.com/wiki/starfield-hanam.md
   txt: https://mimirwiki.com/wiki/starfield-hanam.txt
@@ -31,36 +31,62 @@ translations:
 
 # Starfield Hanam
 
-> By August 2026, marking its 10th anniversary, Starfield Hanam had recorded 250 million cumulative visitors, averaging roughly 50,000 visitors on weekdays and 100,000 on weekends. In late 2026, the complex hosted seasonal programs including a LEGO Korea 'Christmas Factory' (November 19, 2026 to January 17, 2027) and the ten-day 'BYD Christmas Village' pop-up store from December 18 to 27, 2026.
+> Starfield Hanam is a shopping and leisure complex at 750 Misa-daero, Hanam, Gyeonggi Province (main phone: 1833-9001), with standard mall hours of 10:00-22:00 daily year-round. Shinsegae Department Store (10:30-20:00 weekdays and 10:30-21:00 weekends on its anchor page; 11:00-21:00 shown on the 2026-12-27 Sunday consolidated hours page) and Traders Wholesale Club (10:00-23:00; closed 2nd and 4th Wednesdays) follow separate hours. It is roughly a 10-minute walk from Hanam Geomdansan Station Exit 1 (Subway Line 5) and offers free parking for 6,200 cars. By August 2026, cumulative visits reached 250 million; the LEGO Korea 'Christmas Factory' runs from November 19, 2026 through January 17, 2027.
 
-Starfield Hanam is a large shopping and leisure complex located at 750 Misa-daero, Hanam, Gyeonggi Province, South Korea, opened in September 2016 and operated by Shinsegae Property.
+Starfield Hanam is a large shopping and leisure complex located at 750 Misa-daero, Hanam-si, Gyeonggi-do, South Korea, jointly developed by Shinsegae Property (51%) and U.S. mall developer Taubman (49%) and opened on September 9, 2016. Spanning four underground and four above-ground levels, its gross floor area is listed as 459,504 m2 by Shinsegae Property (approx. 460,000 m2 on Starfield Hanam's store overview; visitor floor guide B2-4F), with free parking for 6,200 vehicles.
 
 **Also known as:** 스타필드 하남, Starfield Hanam Mall
 
 ## Key facts
 
-- **Opened:** September 2016 [6]
-- **Location:** 750 Misa-daero, Hanam-si, Gyeonggi-do, South Korea [5]
+- **Grand opening:** September 9, 2016 (pre-open Sep 5) (as of 2026-12-27) [15]
+- **Floor area & scale:** 459,504 m2 (approx. 460,000 m2), B4-4F (guide B2-4F) (as of 2026-12-27) [14]
+- **Mall hours:** 10:00-22:00 (dept. store & Traders separate) (as of 2026-12-27) [9]
+- **Subway & parking:** Line 5 Hanam Geomdansan Exit 1 (~10 min) / 6,200 free (as of 2026-12-27) [10]
+- **Developers & phone:** Shinsegae Property (51%) & Taubman (49%) / 1833-9001 (as of 2026-12-27) [16]
 - **Cumulative visitors:** 250 million (as of August 2026) [6]
-- **Daily average (Aug 2026):** ~50,000 weekdays / ~100,000 weekends [6]
-- **Dec 2026 pop-up:** BYD Christmas Village (Dec 18-27, 2026, Central Atrium) [2]
 
 ## Basic facts
 
-- **Operator:** Shinsegae Property [6]
 - **Address:** 750 Misa-daero, Hanam-si, Gyeonggi-do [5]
-- **Phone:** 1833-9001 [5]
-- **Floors:** B2 to 4F [5]
-- **Opened:** September 2016 [6]
+- **Main phone:** 1833-9001 (as of 2026-12-27) [9]
+- **Grand opening:** September 9, 2016 (as of 2026-12-27) [15]
+- **Developers:** Shinsegae Property (51%) & Taubman (49%) (as of 2026-12-27) [16]
+- **Operator:** Shinsegae Property [6]
+- **Gross floor area:** 459,504 m2 (Shinsegae Property) / ~460,000 m2 (mall overview) (as of 2026-12-27) [14]
+- **Site area:** 117,990 m2 (2016 announcement) (as of 2026-12-27) [16]
+- **Floors:** B4-4F (retail floor guide B2-4F) (as of 2026-12-27) [8]
+- **Mall hours:** 10:00-22:00 (open year-round) (as of 2026-12-27) [9]
+- **Parking:** 6,200 simultaneous spaces, free (as of 2026-12-27) [11]
+- **Nearest subway:** Line 5 Hanam Geomdansan Station Exit 1 (~10 min walk) (as of 2026-12-27) [10]
 - **Key anchors:** Shinsegae Dept. Store, Traders, Aquafield, Megabox [5]
 
-## Facility layout and anchor tenants
+## Overview, development structure, and anchor tenants
 
-Opened in September 2016, Starfield Hanam sits at 750 Misa-daero, Hanam, Gyeonggi Province, spanning floors B2 through 4F.[5][6] Its operator designed the complex as a stay-oriented retail and leisure destination combining shopping, dining, sports, entertainment, free parking, wide lounge spaces, and pet-friendly entry.[6][7]
+Starfield Hanam was jointly developed by Shinsegae Property (51%) and U.S. shopping-mall developer Taubman (49%) with roughly KRW 1 trillion in investment, holding a pre-opening on September 5, 2016, and its grand opening on September 9, 2016.[15][16] Shinsegae Property operates the complex at **750 Misa-daero, Hanam-si, Gyeonggi-do** (main phone: **1833-9001**).[6][8][9]
 
-According to the official floor guide, major anchors and zones include Shinsegae Department Store, Traders Wholesale Club, Electromart, Molly's Pet Shop, Aquafield, Megabox, Youngpoong Bookstore, Gourmet Street, and Eatopia.[5]
+Official figures vary slightly by rounding and scope: Shinsegae Property's business page lists gross floor area at **459,504 m2** (B2-4F), Starfield Hanam's overview page lists **approx. 460,000 m2** across **B4-4F** (roughly 70 soccer fields), and June 2016 pre-opening press coverage reported **459,498 m2** gross floor area on a **117,990 m2** site.[8][14][16] The public floor guide (B2-4F) lists Shinsegae Department Store, Traders Wholesale Club, Electromart, Molly's Pet Shop, Aquafield, Megabox, Youngpoong Bookstore, Gourmet Street, and Eatopia.[5]
 
-## 10th-anniversary visitor and pop-up statistics
+## Operating hours, subway access, and parking
+
+Operating hours and facility phone numbers verified on Starfield Hanam's official site on 2026-12-27 are summarized below.[9][12][13]
+
+| Facility | Floor | Hours | Notes / closures | Phone |
+| --- | --- | --- | --- | --- |
+| Starfield Hanam (main mall) | B2-4F | 10:00-22:00 | Open 365 days (anchors and some tenants vary) | 1833-9001 |
+| Shinsegae Department Store | B1-3F | Weekdays 10:30-20:00, weekends 10:30-21:00 | Consolidated page showed 11:00-21:00 on Sun 2026-12-27 | 031-8072-1234 |
+| Traders Wholesale Club | B2 | 10:00-23:00 | Closed 2nd and 4th Wednesdays monthly | 031-8069-1234 |
+| Electromart | 1F | 10:00-22:00 | Same as main mall | 031-8069-4030 |
+| Luxury brands zone | 2F | 11:00-21:00 | Varies by brand | - |
+| Aquafield | 3F | Waterpark indoor 10:00-19:00, outdoor 11:00-18:00; Jjimjil Spa 10:00-20:00 | Spa same weekdays/weekends | 031-8072-8800 |
+| Megabox | 4F | 08:00-02:00 (next day) | Cinema schedule | 1544-0070 |
+| Smob | 4F | Weekdays 10:00-21:00, weekends 10:00-22:00 | Sports entertainment zone | 031-8072-8502 |
+| Rooftop futsal field | RF | 06:00-24:00 | Hourly reservation | - |
+
+- **Subway**: Exit **1** of **Hanam Geomdansan Station (Subway Line 5)**, roughly a 10-minute walk toward Changwoo Elementary School.[10]
+- **Parking**: Capacity for **6,200 vehicles simultaneously** with **free parking**. Official directions list East (Misa-daero, underground/above-ground/VIP valet), South (Hanam IC, underground), and West (Sangil IC, underground) entrances; Traders visitors are advised to use underground parking, and EV charging station info is provided.[8][11]
+
+## 10th-anniversary traffic metrics and 2026 tenant updates
 
 | Metric | Value | Period / basis |
 | --- | --- | --- |
@@ -71,69 +97,76 @@ According to the official floor guide, major anchors and zones include Shinsegae
 | Pop-up stores held | ~380 events | 2025 full year [6] |
 | Pet stroller rentals | ~140,000 cumulative (~3,300/mo in Jul 2026) | Jun 2022 - Jul 2026 [6] |
 
-Shinsegae Property stated that a 2025 customer survey found 63% of parents in their 30s and 40s visited specifically to experience pop-up stores.[6] Pet stroller rentals rose roughly 4.7-fold from about 700 in June 2022 to 3,300 in July 2026, alongside dedicated spaces such as Pet Park and Pet Lounge.[6]
+On August 31, 2026, Shinsegae Property announced automotive, fashion, and dining updates marking the 10th anniversary.[6][7] Automotive brands grew to nine with a September Aston Martin pop-up, and monthly pet-stroller rentals reached about 3,300 in July 2026 (up roughly 4.7-fold from June 2022).[6][7] Planned openings included RRL (October), Diesel (November), Gramicci and Musinsa Standard (within 2026), and restaurants including Akairo, Yukyeong Banjeom, Oshimaya's first Korean branch, and Dowon Style; the 10th-anniversary 'HIGH10SION Festival' ran through September 13.[6][7]
 
-## Automotive, fashion, and dining updates in 2026
+## Late-2026 events and past events
 
-Marking its 10th anniversary on August 31, 2026, Starfield Hanam expanded its tenant lineup across cars, apparel, and food and beverage.[6][7] With the addition of an Aston Martin pop-up store in September 2026 alongside existing brands including Genesis, Tesla, Mercedes-Benz, BMW/MINI, Volvo, and Audi, automotive brands rose to nine.[7]
-
-Planned late-2026 openings announced alongside the anniversary included Ralph Lauren's RRL (October), Diesel (November), Gramicci and Musinsa Standard (within 2026), and dining venues including Akairo, Yukyeong Banjeom, Oshimaya's first Korean branch, and Dowon Style.[7] From late August through September 13, 2026, the mall also held its 10th-anniversary 'HIGH10SION Festival'.[6]
-
-## Winter 2026 holiday events and BYD pop-up
-
-As part of Starfield's 'Wish Christmas' campaign announced on November 18, 2026, Starfield Hanam partnered with LEGO Korea to stage a 'Christmas Factory' featuring a 9-meter tree decorated with visitor-built mosaic bricks from November 19, 2026 through January 17, 2027.[1] The mall also offered an interactive holiday media-tower experience in collaboration with BYD Korea, allowing visitors to submit custom photo ornaments from kiosks.[1]
-
-On December 18, 2026, BYD Korea opened the ten-day 'BYD Christmas Village' pop-up store in Starfield Hanam's Central Atrium, running through December 27.[2][3][4] Celebrated alongside Kakao Friends character Ryan's 10th anniversary, the pop-up showcases the plug-in hybrid SUV Sealion 6 DM-i and the mid-size electric SUV Sealion 7, with on-site boarding and test-drive registration.[2][4]
+- **Ongoing: LEGO Korea 'Christmas Factory' (2026-11-19 - 2027-01-17)**: Part of Starfield's 'Wish Christmas' campaign announced November 18, 2026, featuring a 9-meter tree and an interactive media-tower photo-ornament experience.[1]
+- **Past event (concluded 2026-12-27): BYD Korea 'BYD Christmas Village' pop-up (2026-12-18 - 12-27)**: Held for ten days in the Central Atrium celebrating the 10th anniversaries alongside Kakao Friends character Ryan, displaying the Sealion 6 DM-i plug-in hybrid SUV and Sealion 7 electric SUV with on-site boarding and test-drive registration.[2][3][4]
 
 ## Frequently asked questions
 
-### When and where is the BYD Christmas Village pop-up at Starfield Hanam?
+### Where is Starfield Hanam located, and what are its operating hours and phone number?
 
-BYD Korea operates the pop-up in the Central Atrium of Starfield Hanam from December 18 to December 27, 2026, displaying the Sealion 6 DM-i and Sealion 7. [2][4]
+It is located at 750 Misa-daero, Hanam-si, Gyeonggi-do (main phone: 1833-9001). Standard mall hours are 10:00-22:00 daily year-round. Shinsegae Department Store lists 10:30-20:00 weekdays and 10:30-21:00 weekends on its anchor page (the consolidated hours page showed 11:00-21:00 on Sunday 2026-12-27), and Traders Wholesale Club operates 10:00-23:00 (closed 2nd and 4th Wednesdays). [9][12][13]
 
-### How many visitors has Starfield Hanam attracted since opening?
+### How do you reach Starfield Hanam by subway, and is parking free?
 
-Since opening in September 2016, cumulative visitors reached 250 million as of August 2026, averaging about 50,000 per weekday and 100,000 per weekend day. [6][7]
+Take Subway Line 5 to Hanam Geomdansan Station and walk roughly 10 minutes from Exit 1 toward Changwoo Elementary School. Parking holds 6,200 vehicles simultaneously and is free of charge, with East, South, and West entrances (underground parking recommended for Traders). [8][10][11]
 
-### What major facilities are inside Starfield Hanam?
+### When did Starfield Hanam open, how big is it, and who developed it?
 
-The floor guide (B2 to 4F) lists Shinsegae Department Store, Traders Wholesale Club, Electromart, Molly's Pet Shop, Aquafield, Megabox, Youngpoong Bookstore, Gourmet Street, and Eatopia. [5]
+Starfield Hanam held its grand opening on September 9, 2016 (pre-opened September 5), jointly developed by Shinsegae Property (51%) and U.S.-based Taubman (49%) with roughly KRW 1 trillion invested, and operated by Shinsegae Property. Gross floor area is 459,504 m2 on Shinsegae Property's page (~460,000 m2 across B4-4F on the mall overview; 459,498 m2 and 117,990 m2 site in June 2016 press reports). [6][8][14][15][16]
 
-### Are actual visitor counts for December 18, 2026, available?
+### How many visitors has it recorded, and what are its major tenants?
 
-No. Neither operator notices nor news reports cited here disclose single-day foot traffic for December 18, 2026, or confirm the exact driver of search-interest spikes on that date. [2][4]
+As of August 2026, cumulative visitors reached 250 million (~50,000 weekdays, ~100,000 weekends). Major anchors on floors B2-4F include Shinsegae Department Store, Traders Wholesale Club, Electromart, Molly's Pet Shop, Aquafield, Megabox, Youngpoong Bookstore, Gourmet Street, and Eatopia. [5][6][7]
+
+### Is the BYD Christmas Village pop-up still running?
+
+No. BYD Korea's 'BYD Christmas Village' pop-up in the Central Atrium ran from December 18 through December 27, 2026, concluding on December 27. [2][4]
 
 ## Quotable sentences
 
-- Starfield Hanam opened in September 2016 at 750 Misa-daero, Hanam, Gyeonggi Province, and spans floors B2 to 4F. [5][6]
-- Its floor guide includes Shinsegae Department Store, Traders Wholesale Club, Electromart, Molly's Pet Shop, Aquafield, Megabox, Youngpoong Bookstore, Gourmet Street, and Eatopia. [5]
-- As of August 2026, Starfield Hanam recorded 250 million cumulative visitors, with 10% of purchasing customers having visited 40 or more times over 10 years. [6]
-- In August 2026, daily visitors averaged roughly 50,000 on weekdays and 100,000 on weekends, with customers in their 30s and 40s making up about 70%. [6]
-- The mall hosted around 380 pop-up stores in 2025 and rented about 140,000 pet strollers cumulatively between June 2022 and July 2026. [6]
-- From November 19, 2026 to January 17, 2027, Starfield Hanam hosts the LEGO Korea 'Christmas Factory' featuring a 9-meter tree. [1]
-- From December 18 to December 27, 2026, BYD Korea operates the 'BYD Christmas Village' pop-up in the Central Atrium featuring the Sealion 6 DM-i and Sealion 7. [2][3][4]
+- Starfield Hanam is located at 750 Misa-daero, Hanam-si, Gyeonggi-do, with main phone 1833-9001. [5][9]
+- It was jointly developed by Shinsegae Property (51%) and Taubman (49%) and held its grand opening on September 9, 2016 (pre-opened September 5). [15][16]
+- Shinsegae Property lists gross floor area as 459,504 m2, the mall overview states approx. 460,000 m2 (B4-4F), and 2016 pre-opening press coverage reported 459,498 m2 on a 117,990 m2 site. [8][14][16]
+- Main mall hours are 10:00-22:00 daily; Traders operates 10:00-23:00 (closed 2nd and 4th Wednesdays); Shinsegae Department Store lists 10:30-20:00 weekdays and 10:30-21:00 weekends (11:00-21:00 shown on the 2026-12-27 Sunday consolidated page). [9][12][13]
+- The nearest subway is Line 5 Hanam Geomdansan Station Exit 1 (~10 min walk), and parking holds 6,200 cars free of charge. [8][10][11]
+- As of August 2026, cumulative visitors reached 250 million, averaging roughly 50,000 weekdays and 100,000 weekends. [6]
+- LEGO Korea's 'Christmas Factory' (9-meter tree) runs from November 19, 2026 through January 17, 2027. [1]
+- BYD Korea's 'BYD Christmas Village' pop-up ran from December 18 to December 27, 2026. [2][3][4]
 
 ## Timeline
 
-- 2016-09: Starfield Hanam opened under Shinsegae Property as a stay-oriented shopping and leisure complex. [6]
-- 2022-06: Pet stroller rental service launched (around 700 rentals in the first month). [6]
+- 2016-09-09: Starfield Hanam held its grand opening (pre-opened Sep 5), developed jointly by Shinsegae Property (51%) and Taubman (49%). [15][16]
+- 2022-06: Pet stroller rental service launched (~700 rentals in the first month). [6]
 - 2026-08-31: Shinsegae Property announced 250 million cumulative visitors and 10th-anniversary brand updates and festival (through Sep 13). [6][7]
-- 2026-11-19: Starfield Hanam began hosting the LEGO Korea 'Christmas Factory' (scheduled through Jan 17, 2027). [1]
-- 2026-12-18: BYD Korea opened the 10-day 'BYD Christmas Village' pop-up store in the Central Atrium (through Dec 27). [2][4]
+- 2026-11-19: LEGO Korea 'Christmas Factory' opened (scheduled through Jan 17, 2027). [1]
+- 2026-12-18: BYD Korea 'BYD Christmas Village' pop-up opened in Central Atrium (concluded Dec 27, 2026). [2][4]
 
 ## Sources
 
-1. 신세계프라퍼티 스타필드, 소원과 상상이 빛나는 ‘위시 크리스마스’ 선사. Shinsegae Group Newsroom. published 2026-11-18. https://www.shinsegaegroupnewsroom.com/starfield-presents-wish-christmas-where-wishes-and-imagination-shine/ (checked 2026-12-18; tier 3: official site)
-2. BYD코리아, ‘BYD 크리스마스 빌리지’ 팝업 스토어 개최. BYD Korea. published 2026-12-18. https://www.bydauto.kr/brand/news-view/215 (checked 2026-12-18; tier 3: official site)
+1. 신세계프라퍼티 스타필드, 소원과 상상이 빛나는 '위시 크리스마스' 선사. Shinsegae Group Newsroom. published 2026-11-18. https://www.shinsegaegroupnewsroom.com/starfield-presents-wish-christmas-where-wishes-and-imagination-shine/ (checked 2026-12-18; tier 3: official site)
+2. BYD코리아, 'BYD 크리스마스 빌리지' 팝업 스토어 개최. BYD Korea. published 2026-12-18. https://www.bydauto.kr/brand/news-view/215 (checked 2026-12-18; tier 3: official site)
 3. BYD코리아, 스타필드 하남서 크리스마스 팝업스토어 운영. GPKorea. published 2026-12-18. https://www.gpkorea.com/news/articleView.html?idxno=149785 (checked 2026-12-18; tier 2: academic or news)
 4. BYD코리아, 스타필드 하남서 '크리스마스 빌리지' 팝업 운영. Electronic Times (ETNews). published 2026-12-18. https://www.etnews.com/20261218000428 (checked 2026-12-18; tier 2: academic or news)
 5. 층별안내 | 스타필드 하남. Starfield Hanam. https://www.starfield.co.kr/hanam/tenant/floorInfo.do (checked 2026-12-18; tier 3: official site)
-6. 신세계프라퍼티, 스타필드 하남 10주년 “이름이 장르가 되다”. Shinsegae Group Newsroom. published 2026-08-31. https://www.shinsegaegroupnewsroom.com/starfield-hanam-10th-anniversary/ (checked 2026-12-18; tier 3: official site)
-7. "국민 1명당 5번 찾은셈"…스타필드 하남, 누적 2억 5000만명 방문. ZDNet Korea. published 2026-08-31. https://zdnet.co.kr/view/?no=20260831095914 (checked 2026-12-18; tier 2: academic or news)
+6. 신세계프라퍼티, 스타필드 하남 10주년 "이름이 장르가 되다". Shinsegae Group Newsroom. published 2026-08-31. https://www.shinsegaegroupnewsroom.com/starfield-hanam-10th-anniversary/ (checked 2026-12-18; tier 3: official site)
+7. "국민 1명당 5번 찾은셈"...스타필드 하남, 누적 2억 5000만명 방문. ZDNet Korea. published 2026-08-31. https://zdnet.co.kr/view/?no=20260831095914 (checked 2026-12-18; tier 2: academic or news)
+8. 점포 소개 | 스타필드 하남. Starfield Hanam. https://www.starfield.co.kr/hanam/about.do (checked 2026-12-27; tier 3: official site)
+9. 운영시간 | 스타필드 하남. Starfield Hanam. https://www.starfield.co.kr/hanam/about/operatingHour.do (checked 2026-12-27; tier 3: official site)
+10. 오시는길 - 지하철 | 스타필드 하남. Starfield Hanam. https://www.starfield.co.kr/hanam/about/directions.do?type=metro (checked 2026-12-27; tier 3: official site)
+11. 주차안내 | 스타필드 하남. Starfield Hanam. https://www.starfield.co.kr/hanam/about/parkingInfo.do (checked 2026-12-27; tier 3: official site)
+12. 신세계백화점 | 스타필드 하남. Starfield Hanam. https://www.starfield.co.kr/hanam/anchorTenant/shinsegae.do (checked 2026-12-27; tier 3: official site)
+13. 트레이더스 홀세일 클럽 | 스타필드 하남. Starfield Hanam. https://www.starfield.co.kr/hanam/anchorTenant/emartTraders.do (checked 2026-12-27; tier 3: official site)
+14. 스타필드 | 신세계프라퍼티. Shinsegae Property. https://www.shinsegaeproperty.com/ko/propertysad/business/starfield.do (checked 2026-12-27; tier 3: official site)
+15. 레저, 힐링, 스포테인먼트, 식도락까지 쇼핑테마파크. Seoul Shinmun. published 2016-09-09. https://www.seoul.co.kr/news/economy/2016/09/09/20160909500065 (checked 2026-12-27; tier 2: academic or news)
+16. 신세계의 신세계 '스타필드 하남'...국내 최대 복합몰 9월 오픈. Electronic Times (ETNews). published 2016-06-28. https://www.etnews.com/20160628000195 (checked 2026-12-27; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Starfield Hanam." Version ce78ee36, 2026-12-18. https://mimirwiki.com/wiki/starfield-hanam
+Mimirwiki. "Starfield Hanam." Version d2044533, 2026-12-27. https://mimirwiki.com/wiki/starfield-hanam
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/starfield-hanam](https://mimirwiki.com/wiki/starfield-hanam)
