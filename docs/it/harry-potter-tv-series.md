@@ -4,7 +4,7 @@ subtitle: "Adattamento televisivo originale HBO dei romanzi di Harry Potter, in 
 canonical_url: https://mimirwiki.com/it/wiki/harry-potter-tv-series
 language: it
 page_class: entity
-revision_sha256: 15f4d946954ff05213ad5990ba0d02bba5e1e4b7e427bbe370fa509d671c9fe4
+revision_sha256: fe41b6fdfcb35d578fd21cf37d3f3c1733dfc15e6a84b1c7144538a613527b1e
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > La nuova serie HBO su Harry Potter debutta contemporaneamente in tutto il mondo il 25 dicembre 2026, con una prima di due episodi (00:00 PT / 03:00 ET / 08:00 GMT / 17:00 JST), seguita da episodi settimanali la domenica dal 3 gennaio fino al finale del 7 febbraio 2027. Dominic McLaughlin interpreta Harry Potter, affiancato da Arabella Stanton (Hermione Granger) e Alastair Stout (Ron Weasley).
 
-Harry Potter è una serie televisiva originale HBO che adatta la saga di romanzi di J. K. Rowling. La Stagione 1 (Harry Potter e la pietra filosofale, *Harry Potter and the Philosopher's Stone*) va in anteprima in tutto il mondo il 25 dicembre 2026, su HBO e HBO Max. Francesca Gardiner ricopre il ruolo di showrunner e produttrice esecutiva, mentre Mark Mylod dirige più episodi.
+Harry Potter è una serie televisiva originale HBO che adatta la saga di romanzi di J. K. Rowling. La Stagione 1 (Harry Potter e la pietra filosofale, Harry Potter and the Philosopher's Stone) va in anteprima in tutto il mondo il 25 dicembre 2026, su HBO e HBO Max. Francesca Gardiner ricopre il ruolo di showrunner e produttrice esecutiva, mentre Mark Mylod dirige più episodi.
 
 **Noto anche come:** Harry Potter e la pietra filosofale (serie TV), 해리 포터 (TV 시리즈)
 
@@ -129,7 +129,7 @@ Dopo il lancio di due episodi del 25 dicembre 2026, CNET riferisce che gli episo
 
 ## Cita questa pagina
 
-Mimirwiki. "Harry Potter (serie TV)." Versione 15f4d946, 2026-12-21. https://mimirwiki.com/it/wiki/harry-potter-tv-series
+Mimirwiki. "Harry Potter (serie TV)." Versione fe41b6fd, 2026-12-21. https://mimirwiki.com/it/wiki/harry-potter-tv-series
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/harry-potter-tv-series](https://mimirwiki.com/it/wiki/harry-potter-tv-series)

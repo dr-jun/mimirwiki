@@ -4,7 +4,7 @@ subtitle: "Freiwillige globale Kampagne, die Milliardäre einlädt, den größte
 canonical_url: https://mimirwiki.com/de/wiki/giving-pledge
 language: de
 page_class: entity
-revision_sha256: 379486d776ea8952fd8e71ac2ea734e9d81909f892ae3b1ea5a63c89ab5b6fc6
+revision_sha256: 2d891bd7e2c9b8ed83edbb7f8c2c34f3d042f074ccd2e902398f7fec4f930483
 date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ Ein Bericht des Institute for Policy Studies vom Juli 2025 schätzte, dass 80 % 
 - Der Giving Pledge ist weder ein gemeinsamer Fonds noch eine Aufsichtsorganisation, vergibt keine Zuschüsse und schließt politische Spenden aus. [1]
 - Mit Stand 2025 bis 2026 zählt die Kampagne mehr als 250 Unterzeichner in 30 Ländern, was etwa 7 % bis 8 % der weltweiten Milliardäre entspricht. [1][2][7]
 - Eine Analyse der Schreiben vom Dezember 2026 ergab, dass fast 70 % der Unterzeichner aus den Jahren 2020 bis 2025 Pflicht oder Verantwortung nannten, gegenüber 37 % in der Gruppe von 2010. Keiner nannte Steuervorteile. [7]
-- Eine Studie aus dem Jahr 2021 in *Voluntas* zu 187 Schreiben identifizierte eine dominierende sozialnormative Begründung neben einer kleineren personal-konsequenzialistischen Begründung. [6]
+- Eine Studie aus dem Jahr 2021 in Voluntas zu 187 Schreiben identifizierte eine dominierende sozialnormative Begründung neben einer kleineren personal-konsequenzialistischen Begründung. [6]
 - Der IPS-Bericht vom Juli 2025 schätzte, dass die ursprünglichen US-Unterzeichner von 2010 insgesamt 206 Milliarden US-Dollar gespendet haben, davon 164 Milliarden US-Dollar (80 %) an private Stiftungen. [5]
 - Die tatsächlichen wohltätigen Auszahlungen aller Unterzeichner insgesamt und die langfristige Erfüllungsquote des Versprechens insgesamt sind unbestätigt. [1][5][7]
 
@@ -140,7 +140,7 @@ Ein Bericht des Institute for Policy Studies vom Juli 2025 schätzte, dass 80 % 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "The Giving Pledge." Version 379486d7, 2026-12-20. https://mimirwiki.com/de/wiki/giving-pledge
+Mimirwiki. "The Giving Pledge." Version 2d891bd7, 2026-12-20. https://mimirwiki.com/de/wiki/giving-pledge
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/giving-pledge](https://mimirwiki.com/de/wiki/giving-pledge)

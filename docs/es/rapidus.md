@@ -4,7 +4,7 @@ subtitle: "Fabricante japonés de semiconductores lógicos de 2 nanómetros que 
 canonical_url: https://mimirwiki.com/es/wiki/rapidus
 language: es
 page_class: entity
-revision_sha256: 47f21b40eec8bda56684a466ddf2059d325551bc289d906c488645eba9d7c8d1
+revision_sha256: 173a0dda4511f41cd4df8efc8b0597591d2e33e25eb2e938b6c315c743f71450
 date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -90,7 +90,7 @@ En su comunicado oficial del 3 de diciembre de 2026, Rapidus reiteró su objetiv
 
 ### ¿Qué es Rapidus DREAM y cómo participa Nvidia?
 
-Presentado en SEMICON Japan el 9 de diciembre de 2026, Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) es un gemelo digital de la fábrica diseñado para acortar los ciclos de fabricación. Según *Tom's Hardware*, utiliza en parte tecnología de Nvidia, que colabora en el proyecto desde marzo de 2026 con su plataforma Omniverse. [4][6]
+Presentado en SEMICON Japan el 9 de diciembre de 2026, Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) es un gemelo digital de la fábrica diseñado para acortar los ciclos de fabricación. Según Tom's Hardware, utiliza en parte tecnología de Nvidia, que colabora en el proyecto desde marzo de 2026 con su plataforma Omniverse. [4][6]
 
 ### ¿Se han confirmado públicamente el rendimiento de fabricación a 2 nm de Rapidus y sus pedidos de clientes?
 
@@ -125,7 +125,7 @@ No. Al 20 de diciembre de 2026 seguían sin confirmarse el rendimiento real de p
 
 ## Citar esta página
 
-Mimirwiki. "Rapidus Corporation." Versión 47f21b40, 2026-12-20. https://mimirwiki.com/es/wiki/rapidus
+Mimirwiki. "Rapidus Corporation." Versión 173a0dda, 2026-12-20. https://mimirwiki.com/es/wiki/rapidus
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/rapidus](https://mimirwiki.com/es/wiki/rapidus)

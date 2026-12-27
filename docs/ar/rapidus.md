@@ -4,7 +4,7 @@ subtitle: "شركة يابانية لتصنيع أشباه الموصلات ال
 canonical_url: https://mimirwiki.com/ar/wiki/rapidus
 language: ar
 page_class: entity
-revision_sha256: 2253520e828d40bb806483394c66e8b9ba9691fc0d89a7356dcaf6d300a4bea8
+revision_sha256: c88a9a8dc185cc5fc08cb48d0feb8366aed2501305567b6162a5f1186103b3b0
 date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -90,7 +90,7 @@ translations:
 
 ### ما منصة Rapidus DREAM وما دور إنفيديا فيها؟
 
-Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) توأم رقمي يحاكي المصنع بهدف تسريع دورات التصنيع. وكُشف عنه في معرض SEMICON Japan في 9 ديسمبر 2026. وأفادت *تومز هاردوير* بأنه يعتمد جزئيًا على تقنيات إنفيديا، التي تعمل على المشروع منذ مارس 2026 باستخدام منصة Omniverse. [4][6]
+Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) توأم رقمي يحاكي المصنع بهدف تسريع دورات التصنيع. وكُشف عنه في معرض SEMICON Japan في 9 ديسمبر 2026. وأفادت تومز هاردوير بأنه يعتمد جزئيًا على تقنيات إنفيديا، التي تعمل على المشروع منذ مارس 2026 باستخدام منصة Omniverse. [4][6]
 
 ### هل أُكّدت علنًا نسب المردود لتقنية رابيدوس البالغة 2 نانومتر وطلبات العملاء؟
 
@@ -102,7 +102,7 @@ Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) توأم
 - وضعت رابيدوس حجر أساس مصنع IIM-1 في تشيتوسي، هوكايدو، في 1 سبتمبر 2023، وركّبت نظام المسح بالطباعة الضوئية بالأشعة فوق البنفسجية القصوى ASML NXE:3800E في ديسمبر 2024، وبدأت تشغيل خط الإنتاج التجريبي في أبريل 2025. [2]
 - في 3 ديسمبر 2026، أوضحت رابيدوس أن التقارير الإعلامية بشأن موعد بدء إنتاجها لم تكن إعلانات صادرة عنها، وأعادت تأكيد هدفها بدء الإنتاج الكمي في النصف الثاني من السنة المالية 2027. [3]
 - في 9 ديسمبر 2026، كشفت رابيدوس في معرض SEMICON Japan عن Rapidus DREAM، وهي منصة محاكاة قائمة على توأم رقمي تهدف إلى تسريع تطوير أشباه الموصلات وتصنيعها. [4][6]
-- أفادت *تومز هاردوير* بأن إنفيديا تتعاون في تطوير التوأم الرقمي منذ مارس 2026 باستخدام منصتها Omniverse. [4]
+- أفادت تومز هاردوير بأن إنفيديا تتعاون في تطوير التوأم الرقمي منذ مارس 2026 باستخدام منصتها Omniverse. [4]
 - حتى 20 ديسمبر 2026، ظل نطاق عقد إنفيديا ونسب المردود الفعلية لتقنية 2 نانومتر ووجود طلبات مؤكدة من العملاء أمورًا غير مؤكدة. [3][4]
 
 ## الجدول الزمني
@@ -125,7 +125,7 @@ Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) توأم
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "شركة رابيدوس." الإصدار 2253520e, 2026-12-20. https://mimirwiki.com/ar/wiki/rapidus
+Mimirwiki. "شركة رابيدوس." الإصدار c88a9a8d, 2026-12-20. https://mimirwiki.com/ar/wiki/rapidus
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/rapidus](https://mimirwiki.com/ar/wiki/rapidus)

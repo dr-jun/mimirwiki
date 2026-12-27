@@ -4,7 +4,7 @@ subtitle: "通过技术授权与关键员工招聘进行交易配对，无需收
 canonical_url: https://mimirwiki.com/zh/wiki/reverse-acquihire
 language: zh
 page_class: concept
-revision_sha256: df46b6a726b8b38f00f032c01bb212584c52aaf11d2dc2b177dcf32e6eca8e9a
+revision_sha256: d0fa6af832f567ccaa0944e07e80b59c6445966da02aa7d98bd32c6092124743
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -112,7 +112,7 @@ DOJ与FTC表示，当反向人才收购同时包含技术转让（包括非独�
 - 该声明明确取代了先前机构工作人员针对结合技术转让与关键人才转让交易的不一致指导意见。 [5]
 - 机构将创始人、高管、在目标公司持股5%或以上的员工，或从事被转让技术的多数技术人员，认定为关键员工。 [5][6]
 - HSR估值以公允市场价值与收购价格两者中的较高者为准，计入向目标公司、其所有者及符合条件的转让所有者支付的全部对价。 [5][6]
-- DOJ与FTC引用了*United States v. Columbia Pictures Corp.*（189 F. Supp. 153，S.D.N.Y. 1960），以支持对“acquire”与“assets”作宽泛解读。 [5]
+- DOJ与FTC引用了United States v. Columbia Pictures Corp.（189 F. Supp. 153，S.D.N.Y. 1960），以支持对“acquire”与“assets”作宽泛解读。 [5]
 
 ## 时间线
 
@@ -133,7 +133,7 @@ DOJ与FTC表示，当反向人才收购同时包含技术转让（包括非独�
 
 ## 引用本页
 
-Mimirwiki. "反向人才收购." 版本 df46b6a7, 2026-12-21. https://mimirwiki.com/zh/wiki/reverse-acquihire
+Mimirwiki. "反向人才收购." 版本 d0fa6af8, 2026-12-21. https://mimirwiki.com/zh/wiki/reverse-acquihire
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/reverse-acquihire](https://mimirwiki.com/zh/wiki/reverse-acquihire)

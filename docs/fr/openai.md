@@ -4,7 +4,7 @@ subtitle: "Organisation de recherche et de déploiement en intelligence artifici
 canonical_url: https://mimirwiki.com/fr/wiki/openai
 language: fr
 page_class: entity
-revision_sha256: a4efb2b15594a5bb6ecf258a0dee18da0f307c2802a7f9d9d5eba5ac0db37506
+revision_sha256: 492a38041fe3cea8cb9b0279d9bc495c00b34adb3297ca2e7a13a98e9804d6ef
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 20
@@ -33,7 +33,7 @@ translations:
 
 > OpenAI est une organisation américaine de recherche et de produits en intelligence artificielle comprenant l'entité à but non lucratif OpenAI Foundation et sa société d'intérêt public contrôlée à but lucratif, OpenAI Group PBC (restructurée le 28 octobre 2025). Elle développe la famille de modèles GPT et ChatGPT. En décembre 2026, OpenAI a étendu ChatGPT Dots aux abonnés Plus (2 déc.), s'est associée à AWS AI Factories pour le déploiement sur site (2 déc.) et a publié des conditions d'accès pour le secteur public à l'échelle de la Californie (4 déc.) à la suite de l'accord SITeS conclu par l'État le 1er décembre.
 
-OpenAI est une organisation de recherche et de déploiement en intelligence artificielle basée à San Francisco, fondée en 2015 avec pour mission déclarée de veiller à ce que l'intelligence artificielle générale (IAG, ou AGI en anglais) profite à toute l'humanité. À la suite d'une recapitalisation structurelle annoncée le 28 octobre 2025, OpenAI opère à travers l'organisation à but non lucratif OpenAI Foundation et sa filiale contrôlée à but lucratif, OpenAI Group PBC (une société d'intérêt public américaine, ou *public benefit corporation*), développant la plateforme ChatGPT, Codex, ainsi que les familles de modèles GPT-6, GPT-5, GPT-Image, GPT-Live et les modèles à poids ouverts gpt-oss.
+OpenAI est une organisation de recherche et de déploiement en intelligence artificielle basée à San Francisco, fondée en 2015 avec pour mission déclarée de veiller à ce que l'intelligence artificielle générale (IAG, ou AGI en anglais) profite à toute l'humanité. À la suite d'une recapitalisation structurelle annoncée le 28 octobre 2025, OpenAI opère à travers l'organisation à but non lucratif OpenAI Foundation et sa filiale contrôlée à but lucratif, OpenAI Group PBC (une société d'intérêt public américaine, ou public benefit corporation), développant la plateforme ChatGPT, Codex, ainsi que les familles de modèles GPT-6, GPT-5, GPT-Image, GPT-Live et les modèles à poids ouverts gpt-oss.
 
 **Aussi connu sous le nom de:** OpenAI, OpenAI Foundation, OpenAI Group PBC, ChatGPT, GPT-6.2, Agentic AI Foundation
 
@@ -206,7 +206,7 @@ OpenAI sépare ses robots d'indexation web par fonction afin que les propriétai
 
 ## Citer cette page
 
-Mimirwiki. "OpenAI." Version a4efb2b1, 2026-12-25. https://mimirwiki.com/fr/wiki/openai
+Mimirwiki. "OpenAI." Version 492a3804, 2026-12-25. https://mimirwiki.com/fr/wiki/openai
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/openai](https://mimirwiki.com/fr/wiki/openai)

@@ -4,7 +4,7 @@ subtitle: "Missão da NASA com quatro pequenos satélites que produz imagens glo
 canonical_url: https://mimirwiki.com/pt/wiki/nasa-punch
 language: pt
 page_class: entity
-revision_sha256: 037d830da578da3c1349ce800f99c95bb6a431e1a0e82ac8276be8eb2f49778e
+revision_sha256: b7942ed0f95cbc13a0fe692670d4bf75da66323e98875a27d34c3657e12993e9
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -108,13 +108,13 @@ Sim. O SwRI informa que os dados do PUNCH (mais de 2,5 milhões de quadros de c�
 - Em 9 de dezembro de 2026, o SwRI divulgou as primeiras imagens e vídeos 3D com luz polarizada do vento solar obtidos pelo PUNCH. [1]
 - Como o vento solar é cerca de 1.000 vezes mais fraco que a Via Láctea, o pipeline de dados subtrai fundos celestes brilhantes e alinha as imagens com precisão de 1/25 de pixel em um campo de 4.000 x 4.000 pixels. [1]
 - O PUNCH produziu mais de 2,5 milhões de quadros de câmera e mais de 200 tipos de produtos de dados catalogados, de acesso livre pelo endereço punch.space.swri.edu. [1]
-- Um artigo submetido à *Space Weather*, noticiado pela *Universe Today* em 19 de dezembro de 2026, indica que o PUNCH ajudou a reduzir a estimativa do horário de chegada de uma tempestade solar a cerca de 30 minutos. [5]
+- Um artigo submetido à Space Weather, noticiado pela Universe Today em 19 de dezembro de 2026, indica que o PUNCH ajudou a reduzir a estimativa do horário de chegada de uma tempestade solar a cerca de 30 minutos. [5]
 
 ## Linha do tempo
 
 - 2025-03-11: A NASA lançou os quatro pequenos satélites do PUNCH em órbita terrestre baixa. [2]
 - 2026-12-09: O SwRI divulgou as primeiras imagens e vídeos 3D com luz polarizada do vento solar obtidos pelo PUNCH. [1]
-- 2026-12-19: A *Universe Today* destacou um artigo submetido à *Space Weather* que estima, com o PUNCH, uma chegada de tempestade em cerca de 30 minutos. [5]
+- 2026-12-19: A Universe Today destacou um artigo submetido à Space Weather que estima, com o PUNCH, uma chegada de tempestade em cerca de 30 minutos. [5]
 
 ## Fontes
 
@@ -128,7 +128,7 @@ Sim. O SwRI informa que os dados do PUNCH (mais de 2,5 milhões de quadros de c�
 
 ## Citar esta página
 
-Mimirwiki. "NASA PUNCH." Versão 037d830d, 2026-12-19. https://mimirwiki.com/pt/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." Versão b7942ed0, 2026-12-19. https://mimirwiki.com/pt/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/nasa-punch](https://mimirwiki.com/pt/wiki/nasa-punch)

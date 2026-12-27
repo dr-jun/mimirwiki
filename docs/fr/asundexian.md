@@ -4,7 +4,7 @@ subtitle: "Inhibiteur oral du facteur XIa (Sunharbo), développé par Bayer pour
 canonical_url: https://mimirwiki.com/fr/wiki/asundexian
 language: fr
 page_class: entity
-revision_sha256: b36296e8a84c308837ebc158096471c82d7545388b294171cc61451781da31e5
+revision_sha256: 681fb4604eb051797feedd78508cabbc0f91a2c46135a5a66eae455e551f9fdf
 date_modified: 2026-11-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 11
@@ -165,7 +165,7 @@ La National Medical Products Administration (NMPA) chinoise a approuvé l'asunde
 - 2023-01-26: Bayer lance l'essai clinique de phase 3 OCEANIC-STROKE (NCT05686070) évaluant l'asundexian chez 12 327 adultes après un AVC ischémique non cardioembolique aigu ou un AIT à haut risque. [5]
 - 2025-10-23: L'essai de phase 3 OCEANIC-STROKE atteint sa date d'achèvement primaire. [5]
 - 2026-02-05: Les investigateurs présentent les résultats de dernière minute d'OCEANIC-STROKE (résumé LB 009) lors de la conférence internationale sur l'AVC de l'American Stroke Association, à La Nouvelle-Orléans. [9]
-- 2026-04-15: *The New England Journal of Medicine* publie les résultats évalués par les pairs de l'étude de phase 3 OCEANIC-STROKE. [8]
+- 2026-04-15: The New England Journal of Medicine publie les résultats évalués par les pairs de l'étude de phase 3 OCEANIC-STROKE. [8]
 - 2026-10-26: La National Medical Products Administration (NMPA) chinoise approuve l'asundexian. [6]
 - 2026-11-09: La Food and Drug Administration (FDA) américaine approuve Sunharbo (asundexian) 50 mg, comprimés pelliculés (NDA221291), en tant que premier inhibiteur du facteur XIa approuvé par la FDA. [1][2][3]
 - 2026-11-20: Bayer annonce la disponibilité commerciale de Sunharbo à la commande aux États-Unis, au prix catalogue de 748,50 $ pour une cure de 30 jours. [7]
@@ -188,7 +188,7 @@ La National Medical Products Administration (NMPA) chinoise a approuvé l'asunde
 
 ## Citer cette page
 
-Mimirwiki. "Asundexian." Version b36296e8, 2026-11-23. https://mimirwiki.com/fr/wiki/asundexian
+Mimirwiki. "Asundexian." Version 681fb460, 2026-11-23. https://mimirwiki.com/fr/wiki/asundexian
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/asundexian](https://mimirwiki.com/fr/wiki/asundexian)

@@ -4,7 +4,7 @@ subtitle: "Japanische Privatkundenbank, die den Normalsparzins im Februar 2027 a
 canonical_url: https://mimirwiki.com/de/wiki/japan-post-bank
 language: de
 page_class: entity
-revision_sha256: 809e16f7f259683fe5c6731aca25285ae8e9a175c06cdab2e4fcfcf656735803
+revision_sha256: d73cb8ded3e65f021f07487e188dfd03929d61108c455813e34380515da65493
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -31,7 +31,7 @@ translations:
 
 # Japan Post Bank
 
-> Ab dem 8. Februar 2027 erhöht die Japan Post Bank die Verzinsung des Normalsparens (*Tsujo Chokin*) und der Sparkonten vom Typ Normalsparen (*Tsujo Chochiku Chokin*) von 0,500 % auf 0,600 % pro Jahr. Die Erhöhung gilt automatisch für bestehende Guthaben, eine Wiedereinzahlung ist nicht erforderlich. Seit Februar 2026 hat sich der Normalzins von 0,300 % auf 0,600 % verdoppelt und entspricht damit dem für den 1. Februar 2027 geplanten Satz der MUFG Bank. Auch Erhöhungen bei Festbetrags- und Festgeldkonten sind geplant, konkrete Produkte, Sätze und Termine sind jedoch noch nicht bekannt.
+> Ab dem 8. Februar 2027 erhöht die Japan Post Bank die Verzinsung des Normalsparens (Tsujo Chokin) und der Sparkonten vom Typ Normalsparen (Tsujo Chochiku Chokin) von 0,500 % auf 0,600 % pro Jahr. Die Erhöhung gilt automatisch für bestehende Guthaben, eine Wiedereinzahlung ist nicht erforderlich. Seit Februar 2026 hat sich der Normalzins von 0,300 % auf 0,600 % verdoppelt und entspricht damit dem für den 1. Februar 2027 geplanten Satz der MUFG Bank. Auch Erhöhungen bei Festbetrags- und Festgeldkonten sind geplant, konkrete Produkte, Sätze und Termine sind jedoch noch nicht bekannt.
 
 Die Japan Post Bank (Yucho Bank) ist eine zentrale Privatkundenbank-Tochter der Japan Post Holdings (Finanzinstitutscode 9900) und bietet landesweit Normalspar-, Festbetrags- und Festgeldkonten an. Am 22. Dezember 2026 kündigte sie eine Erhöhung des Normalsparzinses um 0,100 Prozentpunkte auf 0,600 % pro Jahr an, wirksam ab dem 8. Februar 2027.
 
@@ -145,7 +145,7 @@ Die Japan Post Bank plant auch hier Erhöhungen. Zum 22. Dezember 2026 waren die
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Japan Post Bank." Version 809e16f7, 2026-12-22. https://mimirwiki.com/de/wiki/japan-post-bank
+Mimirwiki. "Japan Post Bank." Version d73cb8de, 2026-12-22. https://mimirwiki.com/de/wiki/japan-post-bank
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/japan-post-bank](https://mimirwiki.com/de/wiki/japan-post-bank)

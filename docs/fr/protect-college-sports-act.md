@@ -4,7 +4,7 @@ subtitle: "Projet de loi fédéral américain sur le sport universitaire adopté
 canonical_url: https://mimirwiki.com/fr/wiki/protect-college-sports-act
 language: fr
 page_class: entity
-revision_sha256: bb92771776196fa6ae2a32f8d2aec8d5c12761ce817f7c938ab86aed6c32f102
+revision_sha256: b9ead759ce49f215901a81eb6c9127cf4bce9627db3c786b9a0f582cd0c3247f
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -33,7 +33,7 @@ translations:
 
 > Le Protect College Sports Act de 2026 (S. 4668, PCSA) a été adopté par le Congrès américain le 20 décembre 2026 (Sénat 71-27, après un vote de 218-205 à la Chambre des représentants le 15 décembre). Au 25 décembre 2026, il attend la signature du président Trump et n'est donc pas encore une loi. Il autorise un transfert sans pénalité et cinq ans d'éligibilité, impose la déclaration des accords NIL de plus de 600 dollars, plafonne à 5 % les commissions des agents sur les contrats de parrainage, ajoute au plafond de partage des revenus des exceptions allant jusqu'à 22,5 millions de dollars, plus 5 millions pour les sports sans recettes, et limite les athlètes internationaux à 20 % de chaque équipe à partir du 1er juillet 2029. Il ne tranche pas la question du statut de salarié des athlètes.
 
-Le Protect College Sports Act of 2026 (PCSA, projet de loi S. 4668, 119e Congrès), ou loi de 2026 sur la protection des sports universitaires, est un projet de loi fédéral américain sur le sport universitaire adopté par les deux chambres du Congrès le 20 décembre 2026. Il établit des règles nationales concernant la rémunération liée au nom, à l'image et à la ressemblance (NIL, *name, image, and likeness*) des athlètes, les transferts, l'éligibilité, les commissions d'agents, les effectifs internationaux, les frais sportifs étudiants, les transactions des conférences, ainsi que des exemptions antitrust limitées pour la NCAA, les conférences et les établissements membres. À la suite de l'arrêt *NCAA v. Alston* rendu en 2021 par la Cour suprême et de l'accord amiable *House v. NCAA* de 2025, le texte vise à créer un cadre national uniforme tout en restant explicitement neutre sur la question du statut de salarié des étudiants-athlètes. Au 25 décembre 2026, le S. 4668 est un texte définitif adopté (*enrolled bill*) en attente de la signature du président Donald Trump et n'a pas encore été promulgué.
+Le Protect College Sports Act of 2026 (PCSA, projet de loi S. 4668, 119e Congrès), ou loi de 2026 sur la protection des sports universitaires, est un projet de loi fédéral américain sur le sport universitaire adopté par les deux chambres du Congrès le 20 décembre 2026. Il établit des règles nationales concernant la rémunération liée au nom, à l'image et à la ressemblance (NIL, name, image, and likeness) des athlètes, les transferts, l'éligibilité, les commissions d'agents, les effectifs internationaux, les frais sportifs étudiants, les transactions des conférences, ainsi que des exemptions antitrust limitées pour la NCAA, les conférences et les établissements membres. À la suite de l'arrêt NCAA v. Alston rendu en 2021 par la Cour suprême et de l'accord amiable House v. NCAA de 2025, le texte vise à créer un cadre national uniforme tout en restant explicitement neutre sur la question du statut de salarié des étudiants-athlètes. Au 25 décembre 2026, le S. 4668 est un texte définitif adopté (enrolled bill) en attente de la signature du président Donald Trump et n'a pas encore été promulgué.
 
 **Aussi connu sous le nom de:** Protect College Sports Act, PCSA, S. 4668, 2026년 대학스포츠 보호법
 
@@ -152,7 +152,7 @@ Non. La section 122 stipule explicitement que ce titre est neutre sur la questio
 
 ## Citer cette page
 
-Mimirwiki. "Protect College Sports Act of 2026 (S. 4668)." Version bb927717, 2026-12-25. https://mimirwiki.com/fr/wiki/protect-college-sports-act
+Mimirwiki. "Protect College Sports Act of 2026 (S. 4668)." Version b9ead759, 2026-12-25. https://mimirwiki.com/fr/wiki/protect-college-sports-act
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/protect-college-sports-act](https://mimirwiki.com/fr/wiki/protect-college-sports-act)

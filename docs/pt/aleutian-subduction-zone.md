@@ -4,7 +4,7 @@ subtitle: "Limite convergente de placas ao longo do arco das Aleutas, onde a Pla
 canonical_url: https://mimirwiki.com/pt/wiki/aleutian-subduction-zone
 language: pt
 page_class: entity
-revision_sha256: 839a42a34c8ab87636deef1fa2c881bc609982af0a1a32772ac81024e54099f0
+revision_sha256: 80ebdd54c9dd83bd87657f03a148c6c1ae0e1ab28e8fbb1695ac66209e8c1152
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -100,8 +100,8 @@ A magnitude reflete a energia liberada na fonte do terremoto. A geração de um 
 
 ## Linha do tempo
 
-- 1993: O USGS publica o relatório *Open-File Report 93-542*, que documenta as características sísmicas e tectônicas da região Alasca-Aleutas. [7]
-- 1995: O USGS publica o relatório *Open-File Report 95-624*, que examina o comportamento dos terremotos no limite de placas do arco das Aleutas. [8]
+- 1993: O USGS publica o relatório Open-File Report 93-542, que documenta as características sísmicas e tectônicas da região Alasca-Aleutas. [7]
+- 1995: O USGS publica o relatório Open-File Report 95-624, que examina o comportamento dos terremotos no limite de placas do arco das Aleutas. [8]
 - 2026-11-30: O USGS registra um terremoto de magnitude 7,4 (mww) às 03:07:41 UTC, a 295 km a ESE de Attu Station, no Alasca, a 10 km de profundidade, com alerta verde no PAGER. [1][2]
 
 ## Fontes
@@ -117,7 +117,7 @@ A magnitude reflete a energia liberada na fonte do terremoto. A geração de um 
 
 ## Citar esta página
 
-Mimirwiki. "Zona de Subducção das Aleutas." Versão 839a42a3, 2026-11-30. https://mimirwiki.com/pt/wiki/aleutian-subduction-zone
+Mimirwiki. "Zona de Subducção das Aleutas." Versão 80ebdd54, 2026-11-30. https://mimirwiki.com/pt/wiki/aleutian-subduction-zone
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/aleutian-subduction-zone](https://mimirwiki.com/pt/wiki/aleutian-subduction-zone)

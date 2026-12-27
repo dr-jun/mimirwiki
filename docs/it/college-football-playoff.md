@@ -4,7 +4,7 @@ subtitle: "Torneo postseason che determina il campione nazionale della NCAA Divi
 canonical_url: https://mimirwiki.com/it/wiki/college-football-playoff
 language: it
 page_class: entity
-revision_sha256: 691e2ec17661eb0076acd4eb6bef10a1aede1c6d9e241182d685b338a8ee2899
+revision_sha256: 5d2ce75fcebee156fa7256222612b3c492e82f0d5eb02ed37e36ef730f458032
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -41,7 +41,7 @@ Il College Football Playoff (CFP) è il torneo postseason che determina il campi
 
 - **Formato della stagione 2026-27:** Playoff a 12 squadre; National Championship previsto il 25 gennaio 2027 a Las Vegas (al 2026-11-29) [1]
 - **Espansione 2027-28 (approvata il 9 nov. 2026):** 24 squadre, 8 bye al primo turno, 16 partite in campus, 23 partite di Playoff in totale (al 2026-11-29) [7]
-- **Composizione del field a 24 squadre:** 4 campioni (ACC, Big Ten, Big 12, SEC), 1 squadra meglio classificata da altre 6 conference e 19 posti *at-large* (al 2026-11-29) [7]
+- **Composizione del field a 24 squadre:** 4 campioni (ACC, Big Ten, Big 12, SEC), 1 squadra meglio classificata da altre 6 conference e 19 posti at-large (al 2026-11-29) [7]
 - **Diritti televisivi (dal 2027-28 al 2031-32):** Accordo esclusivo per i diritti mediatici a livello mondiale con ESPN (tutte le 23 partite su ESPN e/o ABC) (al 2026-11-29) [6]
 
 ## Dati essenziali
@@ -128,7 +128,7 @@ Sedici delle 23 partite totali di Playoff si giocheranno in campus (contro quatt
 
 ## Cita questa pagina
 
-Mimirwiki. "College Football Playoff (CFP)." Versione 691e2ec1, 2026-11-29. https://mimirwiki.com/it/wiki/college-football-playoff
+Mimirwiki. "College Football Playoff (CFP)." Versione 5d2ce75f, 2026-11-29. https://mimirwiki.com/it/wiki/college-football-playoff
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/college-football-playoff](https://mimirwiki.com/it/wiki/college-football-playoff)

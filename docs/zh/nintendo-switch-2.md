@@ -4,7 +4,7 @@ subtitle: "由任天堂开发的混合式掌机与家用主机游戏机"
 canonical_url: https://mimirwiki.com/zh/wiki/nintendo-switch-2
 language: zh
 page_class: entity
-revision_sha256: bad0690d29fab796470732d3365b7bc96d3419487a4b09fb80922b7a7214c77d
+revision_sha256: a83c812c6872acd9cdab282f801dadefdc408574174afb90e0388f95a0d3f2ca
 date_modified: 2026-11-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -85,11 +85,11 @@ Nintendo Switch 2 是任天堂推出的混合式掌机兼家用主机，继承�
 
 ### 2026年黑色星期五的 Nintendo Switch 2 套装与单独购买主机有何区别？
 
-促销中的 Nintendo Switch 2 + Mario Kart World 套装（2026年11月22日至12月5日，建议零售价499.99美元）包含 Nintendo Switch 2 主机、*Mario Kart World* 完整下载版，以及为期3个月的 Nintendo Switch Online 个人会员，套装价格比原建议零售价便宜50美元。 [1][4]
+促销中的 Nintendo Switch 2 + Mario Kart World 套装（2026年11月22日至12月5日，建议零售价499.99美元）包含 Nintendo Switch 2 主机、Mario Kart World 完整下载版，以及为期3个月的 Nintendo Switch Online 个人会员，套装价格比原建议零售价便宜50美元。 [1][4]
 
 ### 任天堂2026年美国黑色星期五的 Switch 2 优惠何时进行？
 
-*Mario Kart World* 套装499.99美元的促销期为2026年11月22日至12月5日；部分第一方游戏每款减价20美元的促销期为2026年11月22日至29日，或售完为止。 [1]
+Mario Kart World 套装499.99美元的促销期为2026年11月22日至12月5日；部分第一方游戏每款减价20美元的促销期为2026年11月22日至29日，或售完为止。 [1]
 
 ### 任天堂在2026年11月的财报说明会上公布了 Nintendo Switch 2 的哪些销量数据？
 
@@ -102,7 +102,7 @@ Nintendo Switch 2 是任天堂推出的混合式掌机兼家用主机，继承�
 ## 可引用的句子
 
 - 任天堂于2026年11月22日至12月5日在美国推出黑色星期五促销，以499.99美元的建议零售价提供 Nintendo Switch 2 + Mario Kart World 套装，相当于降价50美元。 [1][4]
-- Nintendo Switch 2 + Mario Kart World 套装包含主机、*Mario Kart World* 完整数字下载版，以及为期3个月的 Nintendo Switch Online 个人会员。 [1][4]
+- Nintendo Switch 2 + Mario Kart World 套装包含主机、Mario Kart World 完整数字下载版，以及为期3个月的 Nintendo Switch Online 个人会员。 [1][4]
 - 在2026年11月6日的六个月财务报告说明会上，任天堂公布 Nintendo Switch 2 硬件销量为649万台（同比下降37.4%），软件销量为2449万套（同比增长18.8%）。 [2]
 - 任天堂在其美国官方网站上也列出了 Nintendo Switch 2 + Nintendo Switch Sports Resort 套装，建议零售价为529.99美元。 [4]
 
@@ -126,7 +126,7 @@ Nintendo Switch 2 是任天堂推出的混合式掌机兼家用主机，继承�
 
 ## 引用本页
 
-Mimirwiki. "Nintendo Switch 2." 版本 bad0690d, 2026-11-27. https://mimirwiki.com/zh/wiki/nintendo-switch-2
+Mimirwiki. "Nintendo Switch 2." 版本 a83c812c, 2026-11-27. https://mimirwiki.com/zh/wiki/nintendo-switch-2
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/nintendo-switch-2](https://mimirwiki.com/zh/wiki/nintendo-switch-2)

@@ -4,7 +4,7 @@ subtitle: "In London ansässiges KI-Infrastrukturunternehmen, das den Monarch Co
 canonical_url: https://mimirwiki.com/de/wiki/nscale
 language: de
 page_class: entity
-revision_sha256: 24459e9ca4df339c9acf957a6920664b1008ba248ca3bdf61e9c607bc1ed67a5
+revision_sha256: af44b6457a16a738edb5fc456c3b471d82fd1f25ebb791032702240c8ef2aa7b
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -88,11 +88,11 @@ Am 9. Dezember 2026 kündigte Nscale eine gestaffelte Pause an, weil die vollst�
 
 ### Was geschah beim berichteten Stahleinsturz auf dem Gelände von Nscale in West Virginia?
 
-Am 21. Dezember 2026 fasste Reuters einen Bericht der *Financial Times* zusammen. Demnach stürzte Anfang Dezember ein Teil des Stahlgerüsts eines Gebäudes bei starkem Wind ein. Dabei wurden ein Kran und mindestens zwei Gabelstapler beschädigt, Verletzte gab es nicht. Reuters konnte den Bericht nach eigenen Angaben nicht sofort überprüfen. [5]
+Am 21. Dezember 2026 fasste Reuters einen Bericht der Financial Times zusammen. Demnach stürzte Anfang Dezember ein Teil des Stahlgerüsts eines Gebäudes bei starkem Wind ein. Dabei wurden ein Kran und mindestens zwei Gabelstapler beschädigt, Verletzte gab es nicht. Reuters konnte den Bericht nach eigenen Angaben nicht sofort überprüfen. [5]
 
 ### Verkauft Nscale den Monarch Compute Campus?
 
-Nach einem Bericht der *Financial Times*, wonach der Vorstand einen Verkauf als letzte Option erwogen habe, wies Nscale in Erklärungen vom 10. und 14. Dezember 2026 einen Verkauf zurück. Das Unternehmen verwies darauf, bereits mehr als 2,5 Mrd. US-Dollar in Monarch und das Mason County investiert zu haben. [3][4]
+Nach einem Bericht der Financial Times, wonach der Vorstand einen Verkauf als letzte Option erwogen habe, wies Nscale in Erklärungen vom 10. und 14. Dezember 2026 einen Verkauf zurück. Das Unternehmen verwies darauf, bereits mehr als 2,5 Mrd. US-Dollar in Monarch und das Mason County investiert zu haben. [3][4]
 
 ### Was genehmigten die Behörden von West Virginia am 4. Dezember 2026?
 
@@ -134,7 +134,7 @@ Laut Berichten unter Bezug auf die geänderte Form S-1 von Nscale vom 12. Novemb
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Nscale." Version 24459e9c, 2026-12-21. https://mimirwiki.com/de/wiki/nscale
+Mimirwiki. "Nscale." Version af44b645, 2026-12-21. https://mimirwiki.com/de/wiki/nscale
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/nscale](https://mimirwiki.com/de/wiki/nscale)

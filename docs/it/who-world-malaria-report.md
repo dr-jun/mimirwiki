@@ -4,7 +4,7 @@ subtitle: "Valutazione annuale dell’Organizzazione mondiale della sanità sull
 canonical_url: https://mimirwiki.com/it/wiki/who-world-malaria-report
 language: it
 page_class: entity
-revision_sha256: 37588384d2865651f054fd727047fcef17a8a7a7146fba2404e958a602f57a4e
+revision_sha256: 57ac467b0263c76efc507d2ca3ec90ebe935ebc0d57ad6d114cd2175fb7d3968
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -90,7 +90,7 @@ No. Secondo l’OMS, gli obiettivi mondiali del 2025 per ridurre l’incidenza e
 
 ### Quali minacce rallentano i progressi mondiali nella lotta alla malaria?
 
-L’OMS ha citato i conflitti, gli eventi climatici estremi, la forte carenza di finanziamenti (3,55 miliardi di dollari statunitensi disponibili nel 2025, pari al 38% del fabbisogno), la diffusione in 9 paesi africani della zanzara *Anopheles stephensi*, adattata agli ambienti urbani, la resistenza parziale all’artemisinina in 10 paesi africani e la resistenza agli insetticidi in 49 paesi. [2]
+L’OMS ha citato i conflitti, gli eventi climatici estremi, la forte carenza di finanziamenti (3,55 miliardi di dollari statunitensi disponibili nel 2025, pari al 38% del fabbisogno), la diffusione in 9 paesi africani della zanzara Anopheles stephensi, adattata agli ambienti urbani, la resistenza parziale all’artemisinina in 10 paesi africani e la resistenza agli insetticidi in 49 paesi. [2]
 
 ### In quanti paesi sono stati introdotti i vaccini antimalarici?
 
@@ -101,7 +101,7 @@ Secondo la nota editoriale del rapporto 2026, nel corso del 2025 i vaccini antim
 - Il 9 dicembre 2026 l’OMS ha pubblicato il Rapporto mondiale sulla malaria 2026, in cui stima 287 milioni di casi di malaria e 634.000 decessi nel mondo nel 2025, di cui 464.000 (73%) tra i bambini sotto i cinque anni. [1][2]
 - L’OMS ha riferito che gli obiettivi per il 2025 della Strategia tecnica globale per la malaria 2016-2030 non sono stati raggiunti. L’incidenza nel 2025 è stata di 64,2 casi ogni 1.000 persone a rischio. [2]
 - Nel 2025 i finanziamenti mondiali per la lotta alla malaria sono ammontati a 3,55 miliardi di dollari statunitensi, pari al 38% del fabbisogno stimato. I vaccini antimalarici sono stati introdotti in 24 paesi nel 2025 e il numero era salito a 25 entro dicembre 2026. [2]
-- L’OMS ha riferito che *Anopheles stephensi* è stata rilevata in 9 paesi africani a partire dal 2015, che la resistenza parziale all’artemisinina è confermata o sospettata in 10 paesi africani e che la resistenza agli insetticidi è stata riscontrata in 49 paesi. [2]
+- L’OMS ha riferito che Anopheles stephensi è stata rilevata in 9 paesi africani a partire dal 2015, che la resistenza parziale all’artemisinina è confermata o sospettata in 10 paesi africani e che la resistenza agli insetticidi è stata riscontrata in 49 paesi. [2]
 
 ## Cronologia
 
@@ -122,7 +122,7 @@ Secondo la nota editoriale del rapporto 2026, nel corso del 2025 i vaccini antim
 
 ## Cita questa pagina
 
-Mimirwiki. "Rapporto mondiale dell’OMS sulla malaria." Versione 37588384, 2026-12-09. https://mimirwiki.com/it/wiki/who-world-malaria-report
+Mimirwiki. "Rapporto mondiale dell’OMS sulla malaria." Versione 57ac467b, 2026-12-09. https://mimirwiki.com/it/wiki/who-world-malaria-report
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/who-world-malaria-report](https://mimirwiki.com/it/wiki/who-world-malaria-report)

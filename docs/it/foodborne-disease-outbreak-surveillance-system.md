@@ -4,7 +4,7 @@ subtitle: "Programma dei Centers for Disease Control and Prevention (CDC) statun
 canonical_url: https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system
 language: it
 page_class: entity
-revision_sha256: 048d0afc446a2636a9ab5f3f1ace1646c710b5304df6a70da0a6c1ae39475a6f
+revision_sha256: a7c888cedf166f6997bdb70a9b146ecd939d564066384f22b718026ab199e765
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -91,7 +91,7 @@ Nel 2024 i CDC hanno spostato l'accesso pubblico ai dati NORS dal vecchio NORS D
 
 ### Quante epidemie di malattie di origine alimentare si verificano ogni anno negli Stati Uniti secondo i CDC?
 
-Un *Surveillance Summary* dell'MMWR dei CDC del marzo 2025, che copre il periodo dal 2014 al 2022, indica che negli Stati Uniti si verificano circa 800 epidemie di malattie di origine alimentare ogni anno, con circa 15.000 malati, 800 ricoveri e 20 decessi. [7]
+Un Surveillance Summary dell'MMWR dei CDC del marzo 2025, che copre il periodo dal 2014 al 2022, indica che negli Stati Uniti si verificano circa 800 epidemie di malattie di origine alimentare ogni anno, con circa 15.000 malati, 800 ricoveri e 20 decessi. [7]
 
 ## Frasi citabili
 
@@ -122,7 +122,7 @@ Un *Surveillance Summary* dell'MMWR dei CDC del marzo 2025, che copre il periodo
 
 ## Cita questa pagina
 
-Mimirwiki. "Sistema di sorveglianza delle epidemie di malattie di origine alimentare (FDOSS)." Versione 048d0afc, 2026-11-29. https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system
+Mimirwiki. "Sistema di sorveglianza delle epidemie di malattie di origine alimentare (FDOSS)." Versione a7c888ce, 2026-11-29. https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system](https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system)

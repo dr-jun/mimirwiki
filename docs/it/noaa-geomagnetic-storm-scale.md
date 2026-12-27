@@ -4,7 +4,7 @@ subtitle: "Classificazione della meteorologia spaziale da G1 a G5 che associa i 
 canonical_url: https://mimirwiki.com/it/wiki/noaa-geomagnetic-storm-scale
 language: it
 page_class: concept
-revision_sha256: 2b4360cafad7a243203247a6075ae14e0516f19742b0755065df7c27bb2925ac
+revision_sha256: bc0bf416fee22c4fa6f4edf6e775aef4aba9fd87f30beb366806ce7f34011e42
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -89,11 +89,11 @@ Una tempesta geomagnetica raggiunge il livello G1 (minore) quando l’indice pla
 
 ### Qual è la differenza tra le previsioni della NOAA e gli indici geomagnetici osservati?
 
-Il bollettino *3-Day Forecast* dello SWPC prevede i valori di Kp per i successivi intervalli di tre ore in base alle condizioni del vento solare. Il bollettino *Daily Geomagnetic Data* riporta gli indici K ricavati dalle misurazioni magnetometriche per gli intervalli di tre ore già trascorsi. [1][2]
+Il bollettino 3-Day Forecast dello SWPC prevede i valori di Kp per i successivi intervalli di tre ore in base alle condizioni del vento solare. Il bollettino Daily Geomagnetic Data riporta gli indici K ricavati dalle misurazioni magnetometriche per gli intervalli di tre ore già trascorsi. [1][2]
 
 ### A inizio dicembre 2026 è stata raggiunta la soglia di tempesta geomagnetica della scala G della NOAA?
 
-No. Secondo il bollettino *Daily Geomagnetic Data* del NOAA SWPC, il Kp planetario stimato su tre ore ha raggiunto un massimo di 3,33 il 4 e il 5 dicembre e di 3,00 il 6 dicembre 2026, rimanendo sotto la soglia G1 (Kp 5). [1][2]
+No. Secondo il bollettino Daily Geomagnetic Data del NOAA SWPC, il Kp planetario stimato su tre ore ha raggiunto un massimo di 3,33 il 4 e il 5 dicembre e di 3,00 il 6 dicembre 2026, rimanendo sotto la soglia G1 (Kp 5). [1][2]
 
 ### Si può osservare un’aurora anche quando non viene registrata una tempesta di livello G1?
 
@@ -103,15 +103,15 @@ Sì. Alle alte latitudini possono verificarsi aurore localizzate con Kp tra 3 e 
 
 - La scala NOAA delle tempeste geomagnetiche classifica le perturbazioni geomagnetiche da G1 (minore) a G5 (estrema) in base all’indice planetario Kp su tre ore. Il livello G1 inizia a Kp 5. [1][6]
 - In base alla direttiva 10-1101 del NWS, il NOAA SWPC pubblica, oltre alla scala G, le scale R (blackout radio) e S (tempeste di radiazione solare). [1][4][6]
-- Secondo il bollettino *Daily Geomagnetic Data* del NOAA SWPC, il Kp planetario stimato su tre ore ha raggiunto un massimo di 3,33 il 4 e il 5 dicembre 2026 e di 3,00 il 6 dicembre 2026, sotto la soglia G1. [2]
-- Il bollettino *3-Day Forecast* del NOAA SWPC, pubblicato il 7 dicembre 2026 alle 00:30 UTC, prevedeva un Kp massimo di 3,67 fino al 9 dicembre e nessuna tempesta di livello G1 o superiore. [1]
+- Secondo il bollettino Daily Geomagnetic Data del NOAA SWPC, il Kp planetario stimato su tre ore ha raggiunto un massimo di 3,33 il 4 e il 5 dicembre 2026 e di 3,00 il 6 dicembre 2026, sotto la soglia G1. [2]
+- Il bollettino 3-Day Forecast del NOAA SWPC, pubblicato il 7 dicembre 2026 alle 00:30 UTC, prevedeva un Kp massimo di 3,67 fino al 9 dicembre e nessuna tempesta di livello G1 o superiore. [1]
 - I prodotti storici dello SWPC e gli indici geomagnetici definitivi sono conservati nell’archivio dei NOAA NCEI. Il solo Kp globale non consente di confermare avvistamenti locali di aurore a occhio nudo. [2][3]
 
 ## Cronologia
 
 - 2022-12-02: I NOAA NCEI aggiornano la documentazione sui prodotti di meteorologia spaziale dello SWPC e sugli indici geomagnetici conservati in archivio. [3]
 - 2024-06-12: Il National Weather Service della NOAA pubblica una versione aggiornata della direttiva 10-1101, che disciplina i servizi di meteorologia spaziale. [4]
-- 2026-11-30: Il NOAA SWPC pubblica il rapporto preliminare e le previsioni sui dati geofisici solari (*Preliminary Report and Forecast of Solar Geophysical Data*, PRF 2674). [5]
+- 2026-11-30: Il NOAA SWPC pubblica il rapporto preliminare e le previsioni sui dati geofisici solari (Preliminary Report and Forecast of Solar Geophysical Data, PRF 2674). [5]
 - 2026-12-06: I bollettini del NOAA SWPC riportano per il 4-6 dicembre massimi del Kp planetario compresi tra 3,00 e 3,33, sotto la soglia G1, e non prevedono tempeste di livello G1 o superiore fino al 9 dicembre. [1][2]
 
 ## Fonti
@@ -126,7 +126,7 @@ Sì. Alle alte latitudini possono verificarsi aurore localizzate con Kp tra 3 e 
 
 ## Cita questa pagina
 
-Mimirwiki. "Scala NOAA delle tempeste geomagnetiche." Versione 2b4360ca, 2026-12-06. https://mimirwiki.com/it/wiki/noaa-geomagnetic-storm-scale
+Mimirwiki. "Scala NOAA delle tempeste geomagnetiche." Versione bc0bf416, 2026-12-06. https://mimirwiki.com/it/wiki/noaa-geomagnetic-storm-scale
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/noaa-geomagnetic-storm-scale](https://mimirwiki.com/it/wiki/noaa-geomagnetic-storm-scale)

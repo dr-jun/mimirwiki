@@ -4,7 +4,7 @@ subtitle: "OpenAI によるソフトウェア工学向けAIエージェントス
 canonical_url: https://mimirwiki.com/ja/wiki/openai-codex
 language: ja
 page_class: entity
-revision_sha256: dd5dfcad08065e867afe629401d41723d72843ebf8be97d47de22f75481a0b47
+revision_sha256: fd9c397fa4993954dbd30303aafe5e6d4295ea602530b5d9edc76580cbeda37e
 date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -105,7 +105,7 @@ OpenAI は、2026年12月18日の人間監督に関する調査が、セッシ�
 
 ### Codex Cloud はどのように Web アプリをテストしますか？
 
-Codex Cloud は各タスクを隔離されたリモートワークスペースで実行します。組み込みの Browser Use と Computer Use により、エージェントは localhost のアプリを開いたり、手動の **Take over** に対応した Desktop パネルを表示したり、非公開の HTTP プレビューを共有したりできます。ローカルに Playwright を設定する必要はありません。 [3][4]
+Codex Cloud は各タスクを隔離されたリモートワークスペースで実行します。組み込みの Browser Use と Computer Use により、エージェントは localhost のアプリを開いたり、手動の Take over に対応した Desktop パネルを表示したり、非公開の HTTP プレビューを共有したりできます。ローカルに Playwright を設定する必要はありません。 [3][4]
 
 ## 引用できる文
 
@@ -137,7 +137,7 @@ Codex Cloud は各タスクを隔離されたリモートワークスペース�
 
 ## このページを引用する
 
-Mimirwiki. "OpenAI Codex." 版 dd5dfcad, 2026-12-20. https://mimirwiki.com/ja/wiki/openai-codex
+Mimirwiki. "OpenAI Codex." 版 fd9c397f, 2026-12-20. https://mimirwiki.com/ja/wiki/openai-codex
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/openai-codex](https://mimirwiki.com/ja/wiki/openai-codex)

@@ -4,7 +4,7 @@ subtitle: "Console hybride portable et de salon développée par Nintendo"
 canonical_url: https://mimirwiki.com/fr/wiki/nintendo-switch-2
 language: fr
 page_class: entity
-revision_sha256: 6eb9e36235f3cfc6c73cfcd4f050709114bea0020814074977d97f550dd24cc8
+revision_sha256: d4142e60899acbc84bd492f7eb3b4cda0d9a2b5645c0663068eaadcc4582f08a
 date_modified: 2026-11-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -85,7 +85,7 @@ Les promotions de Nintendo pour la saison 2026 et les pages produits officielles
 
 ### En quoi le pack Black Friday 2026 de la Nintendo Switch 2 diffère-t-il de la console seule ?
 
-Le pack promotionnel Nintendo Switch 2 + Mario Kart World (499,99 $ au prix de catalogue, du 22 novembre au 5 décembre 2026) regroupe la console, le téléchargement complet de *Mario Kart World* et un abonnement individuel Nintendo Switch Online de 3 mois, pour une économie de 50 $ par rapport au prix de catalogue antérieur du pack. [1][4]
+Le pack promotionnel Nintendo Switch 2 + Mario Kart World (499,99 $ au prix de catalogue, du 22 novembre au 5 décembre 2026) regroupe la console, le téléchargement complet de Mario Kart World et un abonnement individuel Nintendo Switch Online de 3 mois, pour une économie de 50 $ par rapport au prix de catalogue antérieur du pack. [1][4]
 
 ### Quand se déroulent les offres américaines du Black Friday 2026 sur la Switch 2 ?
 
@@ -102,7 +102,7 @@ Selon Nintendo et la presse spécialisée, le pack est proposé par plusieurs d�
 ## Phrases citables
 
 - Nintendo a organisé aux États-Unis une promotion du Black Friday du 22 novembre au 5 décembre 2026, proposant le pack Nintendo Switch 2 + Mario Kart World à 499,99 $ au prix de catalogue, soit 50 $ d'économie. [1][4]
-- Le pack Nintendo Switch 2 + Mario Kart World comprend la console, le téléchargement numérique complet de *Mario Kart World* et un abonnement individuel Nintendo Switch Online de 3 mois. [1][4]
+- Le pack Nintendo Switch 2 + Mario Kart World comprend la console, le téléchargement numérique complet de Mario Kart World et un abonnement individuel Nintendo Switch Online de 3 mois. [1][4]
 - Lors de sa présentation semestrielle du 6 novembre 2026, Nintendo a fait état de ventes de matériel Nintendo Switch 2 de 6,49 millions d'unités (-37,4 % en glissement annuel) et de logiciels de 24,49 millions d'unités (+18,8 % en glissement annuel). [2]
 - Nintendo propose également sur son site officiel américain un pack Nintendo Switch 2 + Nintendo Switch Sports Resort à 529,99 $ au prix de catalogue. [4]
 
@@ -126,7 +126,7 @@ Selon Nintendo et la presse spécialisée, le pack est proposé par plusieurs d�
 
 ## Citer cette page
 
-Mimirwiki. "Nintendo Switch 2." Version 6eb9e362, 2026-11-27. https://mimirwiki.com/fr/wiki/nintendo-switch-2
+Mimirwiki. "Nintendo Switch 2." Version d4142e60, 2026-11-27. https://mimirwiki.com/fr/wiki/nintendo-switch-2
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/nintendo-switch-2](https://mimirwiki.com/fr/wiki/nintendo-switch-2)

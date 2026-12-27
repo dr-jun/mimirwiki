@@ -4,7 +4,7 @@ subtitle: "Évaluation annuelle de la charge mondiale du paludisme, de sa préve
 canonical_url: https://mimirwiki.com/fr/wiki/who-world-malaria-report
 language: fr
 page_class: entity
-revision_sha256: a14762079a02fdd3887a74fc79edc41e88dc0e5462bd174cd8ce76804efe2775
+revision_sha256: 19ecaa10394a0ef1da70c641e4a4d874de92968c14d4364bf3ab38ee0d8fc6c2
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -90,7 +90,7 @@ Non. L’OMS a constaté que les objectifs intermédiaires mondiaux de réductio
 
 ### Quelles menaces freinent les progrès de la lutte contre le paludisme dans le monde ?
 
-L’OMS a cité les conflits, les chocs climatiques, un important déficit de financement (3,55 milliards de dollars des États-Unis disponibles en 2025, soit 38 % des besoins), la propagation du moustique *Anopheles stephensi*, adapté au milieu urbain, dans 9 pays africains, la résistance partielle à l’artémisinine dans 10 pays africains et la résistance aux insecticides dans 49 pays. [2]
+L’OMS a cité les conflits, les chocs climatiques, un important déficit de financement (3,55 milliards de dollars des États-Unis disponibles en 2025, soit 38 % des besoins), la propagation du moustique Anopheles stephensi, adapté au milieu urbain, dans 9 pays africains, la résistance partielle à l’artémisinine dans 10 pays africains et la résistance aux insecticides dans 49 pays. [2]
 
 ### Combien de pays déploient des vaccins antipaludiques ?
 
@@ -101,7 +101,7 @@ Selon une note de la rédaction du rapport de 2026, les vaccins antipaludiques a
 - Le 9 décembre 2026, l’OMS a publié le Rapport mondial sur le paludisme 2026, qui estime à 287 millions le nombre de cas et à 634 000 le nombre de décès dans le monde en 2025, dont 464 000 (73 %) chez les enfants de moins de cinq ans. [1][2]
 - L’OMS a indiqué que les objectifs intermédiaires pour 2025 de la Stratégie technique mondiale de lutte contre le paludisme 2016-2030 n’avaient pas été atteints, l’incidence ayant atteint 64,2 cas pour 1 000 personnes exposées au risque en 2025. [2]
 - En 2025, le financement mondial de la lutte contre le paludisme s’élevait à 3,55 milliards de dollars des États-Unis et couvrait 38 % des besoins estimés. Les vaccins antipaludiques avaient été déployés dans 24 pays en 2025, un nombre passé à 25 en décembre 2026. [2]
-- L’OMS a signalé la détection d’*Anopheles stephensi* dans 9 pays africains depuis 2015, une résistance partielle à l’artémisinine confirmée ou soupçonnée dans 10 pays africains et une résistance aux insecticides dans 49 pays. [2]
+- L’OMS a signalé la détection d’Anopheles stephensi dans 9 pays africains depuis 2015, une résistance partielle à l’artémisinine confirmée ou soupçonnée dans 10 pays africains et une résistance aux insecticides dans 49 pays. [2]
 
 ## Chronologie
 
@@ -122,7 +122,7 @@ Selon une note de la rédaction du rapport de 2026, les vaccins antipaludiques a
 
 ## Citer cette page
 
-Mimirwiki. "Rapport mondial de l’OMS sur le paludisme." Version a1476207, 2026-12-09. https://mimirwiki.com/fr/wiki/who-world-malaria-report
+Mimirwiki. "Rapport mondial de l’OMS sur le paludisme." Version 19ecaa10, 2026-12-09. https://mimirwiki.com/fr/wiki/who-world-malaria-report
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/who-world-malaria-report](https://mimirwiki.com/fr/wiki/who-world-malaria-report)

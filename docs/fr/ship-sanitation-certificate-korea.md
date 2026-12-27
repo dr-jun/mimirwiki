@@ -4,7 +4,7 @@ subtitle: "Régime d’inspection et de certification sanitaires des navires nor
 canonical_url: https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea
 language: fr
 page_class: concept
-revision_sha256: ca86715e15ee674d4c55c5fb8b595f4c38aa7346a47fe55afe86135bb31251f3
+revision_sha256: c4ef9ea781b64403944856ab927f8e75e91e475c9d691d9ba58ef87b2bc6bafd
 date_modified: 2026-12-01
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -106,7 +106,7 @@ Les deux types de certificats sont valables six mois en vertu de l’article 27 
 
 ## Chronologie
 
-- 2011-01-24: L’OMS publie le *Manuel pour l’inspection des navires et la délivrance des certificats sanitaires de navire* dans le cadre du RSI (2005). [4]
+- 2011-01-24: L’OMS publie le Manuel pour l’inspection des navires et la délivrance des certificats sanitaires de navire dans le cadre du RSI (2005). [4]
 - 2020-04-22: L’OMS, l’OMI et l’OIT publient une déclaration conjointe sur le maintien de la validité des certificats sanitaires de navire et des certificats médicaux des gens de mer lors de perturbations du transport maritime mondial. [6]
 - 2026-08-31: La Corée du Sud promulgue le règlement d’application modifié de la loi sur la quarantaine afin de normaliser les procédures de certification sanitaire des navires. [1][2]
 - 2026-10-01: La KDCA met en vigueur un barème révisé de droits de délivrance des certificats sanitaires de navire, réparti en 6 tranches de jauge. [1]
@@ -126,7 +126,7 @@ Les deux types de certificats sont valables six mois en vertu de l’article 27 
 
 ## Citer cette page
 
-Mimirwiki. "Certificat de contrôle sanitaire des navires en Corée du Sud." Version ca86715e, 2026-12-01. https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea
+Mimirwiki. "Certificat de contrôle sanitaire des navires en Corée du Sud." Version c4ef9ea7, 2026-12-01. https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea](https://mimirwiki.com/fr/wiki/ship-sanitation-certificate-korea)

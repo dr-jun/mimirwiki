@@ -4,7 +4,7 @@ subtitle: "Jährliche Bewertung der weltweiten Malariakrankheitslast sowie der P
 canonical_url: https://mimirwiki.com/de/wiki/who-world-malaria-report
 language: de
 page_class: entity
-revision_sha256: e7cbf3c86c4f1ef98e67a5cd18147f92716f48f27944edf8fb28295d7c343a23
+revision_sha256: 6393ee62de8083665099ae21992721761b62531e91406f881b2e840392b8d52b
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -90,7 +90,7 @@ Nein. Laut WHO wurden die globalen Zwischenziele für 2025 zur Senkung der Malar
 
 ### Welche Bedrohungen bremsen die weltweiten Fortschritte bei der Malariabekämpfung?
 
-Die WHO nannte Konflikte, extreme Wetterereignisse, eine erhebliche Finanzierungslücke (2025 waren 3,55 Milliarden US-Dollar verfügbar, entsprechend 38 % des Bedarfs), die Ausbreitung der an städtische Lebensräume angepassten Stechmücke *Anopheles stephensi* in neun afrikanischen Ländern, partielle Artemisininresistenz in zehn afrikanischen Ländern und Insektizidresistenz in 49 Ländern. [2]
+Die WHO nannte Konflikte, extreme Wetterereignisse, eine erhebliche Finanzierungslücke (2025 waren 3,55 Milliarden US-Dollar verfügbar, entsprechend 38 % des Bedarfs), die Ausbreitung der an städtische Lebensräume angepassten Stechmücke Anopheles stephensi in neun afrikanischen Ländern, partielle Artemisininresistenz in zehn afrikanischen Ländern und Insektizidresistenz in 49 Ländern. [2]
 
 ### In wie vielen Ländern wurden Malariaimpfstoffe eingeführt?
 
@@ -101,7 +101,7 @@ Laut einem redaktionellen Hinweis im Bericht von 2026 waren Malariaimpfstoffe im
 - Am 9. Dezember 2026 veröffentlichte die WHO den Welt-Malaria-Bericht 2026. Darin schätzte sie für 2025 weltweit 287 Millionen Malariafälle und 634.000 Todesfälle, darunter 464.000 Todesfälle (73 %) bei Kindern unter fünf Jahren. [1][2]
 - Die WHO berichtete, dass die Zwischenziele für 2025 der Globalen technischen Strategie für Malaria 2016–2030 verfehlt wurden. Die Inzidenz lag 2025 bei 64,2 Fällen je 1.000 gefährdete Personen. [2]
 - Die weltweite Finanzierung der Malariabekämpfung belief sich 2025 auf 3,55 Milliarden US-Dollar und deckte 38 % des geschätzten Bedarfs. Malariaimpfstoffe waren 2025 in 24 Ländern eingeführt und bis Dezember 2026 in 25 Ländern. [2]
-- Die WHO berichtete, dass *Anopheles stephensi* seit 2015 in neun afrikanischen Ländern nachgewiesen wurde, in zehn afrikanischen Ländern eine partielle Artemisininresistenz bestätigt wurde oder vermutet wird und in 49 Ländern Insektizidresistenz festgestellt wurde. [2]
+- Die WHO berichtete, dass Anopheles stephensi seit 2015 in neun afrikanischen Ländern nachgewiesen wurde, in zehn afrikanischen Ländern eine partielle Artemisininresistenz bestätigt wurde oder vermutet wird und in 49 Ländern Insektizidresistenz festgestellt wurde. [2]
 
 ## Zeitleiste
 
@@ -122,7 +122,7 @@ Laut einem redaktionellen Hinweis im Bericht von 2026 waren Malariaimpfstoffe im
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Welt-Malaria-Bericht der WHO." Version e7cbf3c8, 2026-12-09. https://mimirwiki.com/de/wiki/who-world-malaria-report
+Mimirwiki. "Welt-Malaria-Bericht der WHO." Version 6393ee62, 2026-12-09. https://mimirwiki.com/de/wiki/who-world-malaria-report
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/who-world-malaria-report](https://mimirwiki.com/de/wiki/who-world-malaria-report)

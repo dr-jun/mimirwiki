@@ -4,7 +4,7 @@ subtitle: "2 नैनोमीटर के लॉजिक अर्धचा�
 canonical_url: https://mimirwiki.com/hi/wiki/rapidus
 language: hi
 page_class: entity
-revision_sha256: f28137487b02b2e197f66735d7ca5553d5969b018c447f274f2ab67057e3fb98
+revision_sha256: 86db05381a3afcecee038d3ab4522554c0add1a40894a62f2c4d0ebd8cd12ea5
 date_modified: 2026-12-20
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -90,7 +90,7 @@ translations:
 
 ### Rapidus DREAM क्या है और इसमें एनवीडिया की क्या भूमिका है?
 
-9 दिसंबर 2026 को SEMICON Japan में पेश किया गया Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) चिप कारखाने की डिजिटल प्रतिकृति है। इसे उत्पादन चक्र में लगने वाला समय घटाने के लिए बनाया गया है। *Tom's Hardware* के अनुसार, यह आंशिक रूप से एनवीडिया की तकनीक पर चलता है। एनवीडिया मार्च 2026 से Omniverse का इस्तेमाल करके इस परियोजना पर काम कर रही है। [4][6]
+9 दिसंबर 2026 को SEMICON Japan में पेश किया गया Rapidus DREAM (Digital Reinvention Engine for Autonomous Manufacturing) चिप कारखाने की डिजिटल प्रतिकृति है। इसे उत्पादन चक्र में लगने वाला समय घटाने के लिए बनाया गया है। Tom's Hardware के अनुसार, यह आंशिक रूप से एनवीडिया की तकनीक पर चलता है। एनवीडिया मार्च 2026 से Omniverse का इस्तेमाल करके इस परियोजना पर काम कर रही है। [4][6]
 
 ### क्या रैपिडस के 2 nm उत्पादन में मानकों पर खरे उतरने वाले चिप की दर और ग्राहकों के ऑर्डर की सार्वजनिक पुष्टि हुई है?
 
@@ -102,7 +102,7 @@ translations:
 - रैपिडस ने 1 सितंबर 2023 को होक्काइदो के चितोसे में IIM-1 का निर्माण शुरू किया, दिसंबर 2024 में ASML NXE:3800E EUV स्कैनर स्थापित किया और अप्रैल 2025 में प्रायोगिक उत्पादन लाइन चालू की। [2]
 - 3 दिसंबर 2026 को रैपिडस ने स्पष्ट किया कि उत्पादन शुरू होने के समय से जुड़ी मीडिया रिपोर्टें कंपनी की घोषणाएँ नहीं थीं। उसने वित्त वर्ष 2027 की दूसरी छमाही में बड़े पैमाने पर उत्पादन शुरू करने का लक्ष्य दोहराया। [3]
 - 9 दिसंबर 2026 को रैपिडस ने SEMICON Japan में Rapidus DREAM पेश किया। यह डिजिटल ट्विन सिमुलेशन प्लेटफ़ॉर्म अर्धचालकों के विकास और विनिर्माण में लगने वाला समय घटाने पर केंद्रित है। [4][6]
-- *Tom's Hardware* के अनुसार, एनवीडिया मार्च 2026 से अपने Omniverse प्लेटफ़ॉर्म का इस्तेमाल करके डिजिटल ट्विन पर सहयोग कर रही है। [4]
+- Tom's Hardware के अनुसार, एनवीडिया मार्च 2026 से अपने Omniverse प्लेटफ़ॉर्म का इस्तेमाल करके डिजिटल ट्विन पर सहयोग कर रही है। [4]
 - 20 दिसंबर 2026 तक एनवीडिया के साथ अनुबंध के दायरे, 2 nm उत्पादन में मानकों पर खरे उतरने वाले चिप की वास्तविक दर और ग्राहकों से मिले पक्के ऑर्डरों की पुष्टि नहीं हुई थी। [3][4]
 
 ## समयरेखा
@@ -125,7 +125,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "रैपिडस कॉर्पोरेशन." संस्करण f2813748, 2026-12-20. https://mimirwiki.com/hi/wiki/rapidus
+Mimirwiki. "रैपिडस कॉर्पोरेशन." संस्करण 86db0538, 2026-12-20. https://mimirwiki.com/hi/wiki/rapidus
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/rapidus](https://mimirwiki.com/hi/wiki/rapidus)
