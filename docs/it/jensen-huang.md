@@ -1,11 +1,11 @@
 ---
 title: "Jensen Huang"
-subtitle: "Cofondatore, presidente e amministratore delegato di NVIDIA"
+subtitle: "Co-fondatore, presidente e amministratore delegato di NVIDIA"
 canonical_url: https://mimirwiki.com/it/wiki/jensen-huang
 language: it
 page_class: entity
-revision_sha256: 76714a4532f391603db43ee1564da82ee41c23c4c702ff95481d14f95cb54235
-date_modified: 2026-12-07
+revision_sha256: bff92b079842a9e5004012612ca555c4f525e2a40c7f5c34643accf8a3eacdbf
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
 alternates:
@@ -31,95 +31,95 @@ translations:
 
 # Jensen Huang
 
-> Huang guida NVIDIA dalla fondazione e ne ha diretto l'espansione dai processori grafici all'hardware per i centri dati dedicati all'IA e al software CUDA. Dimessosi il 12 novembre 2026 e reintegrato all'unanimità dal consiglio di amministrazione il 23 novembre, all'inizio di dicembre ha preso parte alle attività di vigilanza del Congresso statunitense sui controlli alle esportazioni. Il 3 dicembre è stato l'unico testimone a un'audizione della commissione bancaria del Senato. Il 4 dicembre, i presidenti di due commissioni della Camera hanno pubblicato la trascrizione di 253 pagine del colloquio sotto giuramento tenuto a porte chiuse il 1º dicembre.
+> Huang guida NVIDIA dalla sua fondazione, dirigendone l'espansione dai processori grafici all'hardware per data center di intelligenza artificiale e al software CUDA. Dopo essersi dimesso brevemente il 12 novembre 2026 ed essere stato reintegrato all'unanimità dal consiglio di amministrazione il 23 novembre 2026, Huang ha testimoniato davanti al Congresso degli Stati Uniti sulla supervisione dei controlli alle esportazioni all'inizio di dicembre 2026. Il 3 dicembre è comparso come unico testimone a un'audizione della Commissione bancaria del Senato, mentre il 4 dicembre i presidenti delle commissioni della Camera hanno pubblicato la trascrizione di 253 pagine della sua audizione giurata a porte chiuse del 1° dicembre.
 
-Jensen Huang è cofondatore, presidente e amministratore delegato di NVIDIA, società attiva nel settore dei semiconduttori e del calcolo accelerato, fondata nel 1993.
+Jensen Huang è il co-fondatore, presidente e amministratore delegato (CEO) di NVIDIA, l'azienda di semiconduttori e calcolo accelerato fondata nel 1993.
 
 **Noto anche come:** Jen-Hsun Huang, Huang Jen-Hsun
 
 ## Fatti chiave
 
-- **Ruolo:** Cofondatore, presidente e amministratore delegato di NVIDIA [7]
+- **Ruolo:** Co-fondatore, presidente e CEO, NVIDIA [7]
 - **Fondazione di NVIDIA:** 1993 [7]
-- **Formazione:** Bachelor of Science alla Oregon State University e Master of Science alla Stanford University [7]
-- **Colloquio alla Camera:** 1º dicembre 2026 (trascrizione di 253 pagine) [1]
-- **Testimonianza al Senato:** 3 dicembre 2026 (commissione bancaria) [3]
-- **Pubblicazione della trascrizione:** 4 dicembre 2026 (Mast e Moolenaar) [1]
+- **Istruzione:** B.S. Oregon State; M.S. Stanford [7]
+- **Audizione alla Camera:** 1° dicembre 2026 (trascrizione di 253 pagine) [1]
+- **Testimonianza al Senato:** 3 dicembre 2026 (Commissione bancaria) [3]
+- **Pubblicazione trascrizione:** 4 dicembre 2026 (Mast e Moolenaar) [1]
 
 ## Dati essenziali
 
 - **Nome completo:** Jen-Hsun Huang [7]
-- **Professione:** Dirigente d'azienda e ingegnere elettrico [7]
+- **Occupazione:** Dirigente d'azienda, ingegnere elettronico [7]
 - **Organizzazione:** NVIDIA [7]
-- **Carica:** Presidente e amministratore delegato [7]
-- **Formazione:** Oregon State University (B.S.), Stanford University (M.S.) [7]
-- **Attività parlamentari di dicembre 2026:** Colloquio alla Camera (1º dicembre), audizione al Senato (3 dicembre) [3]
+- **Titolo:** Presidente e amministratore delegato [7]
+- **Istruzione:** Oregon State (B.S.), Stanford (M.S.) [7]
+- **Procedimenti dic. 2026:** Audizione alla Camera (1° dic.), udienza al Senato (3 dic.) [3]
 
-## Formazione, carriera e guida di NVIDIA
+## Formazione e guida di NVIDIA
 
-Nato a Tainan, a Taiwan, Jensen Huang ha conseguito un Bachelor of Science in ingegneria elettrica alla Oregon State University e un Master of Science nella stessa disciplina alla Stanford University.[7] Prima di fondare NVIDIA nel 1993 insieme a Chris Malachowsky e Curtis Priem, ha ricoperto incarichi tecnici e dirigenziali presso LSI Logic e AMD.[7] Sotto la sua guida, NVIDIA ha aperto la strada alle moderne unità di elaborazione grafica (GPU) e ha sviluppato la piattaforma di calcolo parallelo CUDA, diventando un fornitore dominante di acceleratori per l'addestramento e l'inferenza dei modelli di IA.[7]
+Nato a Tainan, Taiwan, Jensen Huang ha conseguito una laurea triennale (bachelor's degree) in ingegneria elettronica presso la Oregon State University e una laurea magistrale (master's degree) in ingegneria elettronica presso la Stanford University.[7] Prima di co-fondare NVIDIA nel 1993 insieme a Chris Malachowsky e Curtis Priem, ha ricoperto ruoli ingegneristici e dirigenziali presso LSI Logic e AMD.[7] Sotto la sua guida, NVIDIA è stata pioniera delle moderne GPU e ha sviluppato la piattaforma di calcolo parallelo CUDA, divenendo un fornitore dominante di acceleratori per l'addestramento e l'inferenza nell'intelligenza artificiale.[7]
 
-## Dimissioni e reintegro nel novembre 2026
+## Dimissioni e reintegro del novembre 2026
 
-Nel novembre 2026, la guida di NVIDIA ha subito una breve interruzione quando Huang si è dimesso dalla carica di amministratore delegato il 12 novembre. Dopo aver esaminato la questione, il consiglio di amministrazione di NVIDIA lo ha reintegrato all'unanimità il 23 novembre 2026 nelle cariche di presidente, amministratore delegato e membro del consiglio, prima degli accertamenti già previsti dal Congresso statunitense sui controlli alle esportazioni di semiconduttori.[7]
+Nel novembre 2026, NVIDIA ha attraversato una breve interruzione ai vertici esecutivi quando Huang si è dimesso dalla carica di amministratore delegato il 12 novembre 2026. In seguito alle deliberazioni consiliari, il consiglio di amministrazione di NVIDIA ha reintegrato all'unanimità Huang nei ruoli di presidente, amministratore delegato e membro del consiglio il 23 novembre 2026, prima delle previste indagini del Congresso degli Stati Uniti sui controlli alle esportazioni di semiconduttori.[7]
 
-## Attività di vigilanza del Congresso statunitense nel dicembre 2026
+## Procedimenti di supervisione del Congresso USA del dicembre 2026
 
-All'inizio di dicembre 2026, Huang ha preso parte a due distinte iniziative del Congresso. Il 1º dicembre 2026 ha partecipato a un colloquio sotto giuramento, tenuto a porte chiuse e trascritto, condotto congiuntamente dalla commissione per gli affari esteri della Camera e dalla commissione speciale della Camera sul Partito comunista cinese.[1][6]
+Le comparizioni di Huang all'inizio di dicembre 2026 hanno riguardato due distinti procedimenti congressuali. Il 1° dicembre 2026 ha partecipato a un'audizione giurata trascritta a porte chiuse, condotta congiuntamente dalla Commissione affari esteri della Camera (House Foreign Affairs Committee) e dalla Commissione ristretta della Camera sul Partito Comunista Cinese (House Select Committee on the Chinese Communist Party).[1][6]
 
-Il 3 dicembre 2026 ha testimoniato pubblicamente come unico testimone davanti alla commissione del Senato statunitense per le banche, l'edilizia abitativa e gli affari urbani, nel corso dell'audizione intitolata *Proteggere il vantaggio degli Stati Uniti nell'IA: vigilanza sui controlli statunitensi alle esportazioni* (*Protecting America's AI Advantage: Oversight of U.S. Export Controls*). Ha inoltre depositato una testimonianza scritta, registrata nel Congressional Record (pagina S5934).[3][4][5] Il 4 dicembre 2026 Brian Mast, presidente della commissione per gli affari esteri della Camera, e John Moolenaar, presidente della commissione speciale sul Partito comunista cinese, hanno pubblicato la trascrizione di 253 pagine del colloquio del 1º dicembre alla Camera.[1][2]
+Il 3 dicembre 2026 ha testimoniato pubblicamente come unico testimone dinanzi alla Commissione del Senato degli Stati Uniti per le banche, l'edilizia abitativa e gli affari urbani (U.S. Senate Committee on Banking, Housing, and Urban Affairs) in un'udienza intitolata *Protecting America's AI Advantage: Oversight of U.S. Export Controls*, presentando una testimonianza scritta formale registrata nel Congressional Record (pagina S5934).[3][4][5] Il 4 dicembre 2026, il presidente della Commissione affari esteri della Camera Brian Mast e il presidente della Commissione ristretta sul PCC John Moolenaar hanno pubblicato la trascrizione di 253 pagine dell'audizione alla Camera del 1° dicembre.[1][2]
 
 ## Dichiarazioni dei parlamentari ed esiti non confermati
 
-Parlamentari di entrambi i partiti hanno diffuso dichiarazioni sul colloquio di Huang del 1º dicembre e sulla sua testimonianza del 3 dicembre, riguardanti le restrizioni statunitensi alle esportazioni e le spedizioni di chip per l'IA.[1][3][6] Secondo i presidenti Mast e Moolenaar, la trascrizione pubblicata metteva in evidenza le preoccupazioni circa l'applicazione e il rispetto delle restrizioni sui semiconduttori relative alla Cina. In una distinta dichiarazione del 1º dicembre, Gregory Meeks, esponente di maggior grado del partito di minoranza nella commissione per gli affari esteri della Camera, ha sottolineato il carattere bipartisan dell'esame dei rischi per la sicurezza nazionale e della politica di controllo delle esportazioni.[1][6]
+Parlamentari di entrambi i partiti hanno rilasciato dichiarazioni in merito all'audizione del 1° dicembre e alla testimonianza del 3 dicembre di Huang riguardanti le restrizioni statunitensi alle esportazioni e le spedizioni di chip per l'intelligenza artificiale.[1][3][6] I presidenti Mast e Moolenaar hanno presentato la trascrizione pubblicata come una conferma delle preoccupazioni sull'applicazione e sul rispetto delle restrizioni sui semiconduttori legate alla Cina, mentre il membro di minoranza più anziano (Ranking Member) della Commissione affari esteri della Camera, Gregory Meeks, ha diffuso una dichiarazione separata il 1° dicembre sottolineando il controllo bipartisan sui rischi per la sicurezza nazionale e sulla politica di controllo delle esportazioni.[1][6]
 
-Questi comunicati riportano le valutazioni dei parlamentari e non costituiscono accertamenti giuridici formali. Al 7 dicembre 2026 non risultavano confermati eventuali successivi deferimenti da parte delle commissioni per l'avvio di azioni di applicazione delle norme, modifiche legislative o materiali integrativi privi di omissis.
+Questi comunicati stampa rappresentano le interpretazioni dei parlamentari piuttosto che conclusioni legali formali. Al 7 dicembre 2026, eventuali successivi deferimenti esecutivi da parte delle commissioni, emendamenti legislativi o materiali supplementari non secretati restano privi di conferma.
 
 ## Domande frequenti
 
-### In che cosa differivano il colloquio di Jensen Huang alla Camera del 1º dicembre e l'audizione al Senato del 3 dicembre?
+### In che modo l'audizione alla Camera di Jensen Huang del 1° dicembre differiva dalla sua udienza al Senato del 3 dicembre?
 
-Il 1º dicembre Huang ha partecipato a un colloquio sotto giuramento, tenuto a porte chiuse e trascritto, davanti alla commissione per gli affari esteri della Camera e alla commissione speciale sul Partito comunista cinese. La trascrizione di 253 pagine è stata pubblicata il 4 dicembre. Il 3 dicembre Huang è stato l'unico testimone a un'audizione pubblica della commissione bancaria del Senato statunitense e ha depositato una testimonianza scritta. [1][2][3][4]
+La sessione del 1° dicembre è stata un'audizione giurata trascritta a porte chiuse tenuta dalla Commissione affari esteri della Camera e dalla Commissione ristretta sul PCC, la cui trascrizione di 253 pagine è stata pubblicata il 4 dicembre. La sessione del 3 dicembre è stata un'udienza pubblica della Commissione bancaria del Senato degli Stati Uniti in cui Huang ha deposto come unico testimone e ha presentato una testimonianza scritta. [1][2][3][4]
 
-### I comunicati del Congresso del dicembre 2026 costituivano accertamenti giuridici formali a carico di Huang o di NVIDIA?
+### Le pubblicazioni del Congresso del dicembre 2026 costituivano accertamenti legali formali contro Huang o NVIDIA?
 
-No. Le dichiarazioni del 1º e del 4 dicembre dei vertici delle commissioni esprimono le valutazioni dei parlamentari sul colloquio e sui controlli alle esportazioni. Non costituiscono pronunce giudiziarie né decisioni formali sull'applicazione delle norme. [1][6]
+No. Le dichiarazioni del 1° e del 4 dicembre dei vertici delle commissioni rappresentano le valutazioni dei parlamentari sull'audizione e sulle questioni relative al controllo delle esportazioni, non determinazioni giudiziarie o formali provvedimenti sanzionatori. [1][6]
 
-### Che cosa è accaduto alla guida di NVIDIA nel novembre 2026?
+### Cosa è accaduto alla guida di Jensen Huang in NVIDIA nel novembre 2026?
 
-Huang si è dimesso dalla carica di amministratore delegato il 12 novembre 2026. Il 23 novembre 2026 il consiglio di amministrazione di NVIDIA lo ha reintegrato all'unanimità come presidente, amministratore delegato e consigliere di amministrazione. [7]
+Huang si è dimesso da CEO il 12 novembre 2026 ed è stato reintegrato all'unanimità dal consiglio di amministrazione di NVIDIA come presidente, CEO e consigliere il 23 novembre 2026. [7]
 
-### Dove si possono consultare gli atti ufficiali relativi alle apparizioni di Huang davanti al Congresso nel dicembre 2026?
+### Dove si possono consultare gli atti ufficiali delle comparizioni al Congresso di Huang del dicembre 2026?
 
-Il colloquio del 1º dicembre è documentato dal comunicato della commissione per gli affari esteri della Camera e dal PDF di 253 pagine pubblicato dalla commissione. L'audizione del 3 dicembre è documentata dalla pagina dell'audizione della commissione bancaria del Senato, dal PDF della testimonianza scritta e dalla pagina S5934 del Congressional Record. [1][2][3][4][5]
+Il comunicato stampa della Commissione affari esteri della Camera e il documento PDF pubblicato di 253 pagine attestano l'audizione del 1° dicembre, mentre la pagina dell'udienza della Commissione bancaria del Senato e la pagina S5934 del Congressional Record documentano l'udienza del 3 dicembre. TechPolicy.Press ha pubblicato una trascrizione della testimonianza del 3 dicembre. [1][2][3][4][5]
 
 ## Frasi citabili
 
-- Jensen Huang ha deposto come unico testimone all'audizione della commissione bancaria del Senato statunitense del 3 dicembre 2026, intitolata «Proteggere il vantaggio degli Stati Uniti nell'IA: vigilanza sui controlli statunitensi alle esportazioni» («Protecting America's AI Advantage: Oversight of U.S. Export Controls»). [3][4][5]
-- Il 4 dicembre 2026 Brian Mast, presidente della commissione per gli affari esteri della Camera, e John Moolenaar, presidente della commissione speciale sul Partito comunista cinese, hanno pubblicato la trascrizione di 253 pagine del colloquio sotto giuramento di Huang del 1º dicembre. [1][2]
-- Gregory Meeks, esponente di maggior grado del partito di minoranza nella commissione per gli affari esteri della Camera, ha diffuso il 1º dicembre una distinta dichiarazione sul colloquio di Huang di cui era stata redatta una trascrizione. [6]
-- Al 7 dicembre 2026 non risultavano confermati gli esiti di eventuali ulteriori indagini del Congresso, l'adozione di norme sui controlli alle esportazioni o l'esistenza di ulteriori materiali non pubblicati relativi alle attività parlamentari del dicembre 2026. [1][3]
+- Jensen Huang ha deposto come unico testimone all'udienza del 3 dicembre 2026 della Commissione bancaria del Senato degli Stati Uniti intitolata 'Protecting America's AI Advantage: Oversight of U.S. Export Controls.' [3][4][5]
+- Il 4 dicembre 2026, il presidente della Commissione affari esteri della Camera Brian Mast e il presidente della Commissione ristretta sul PCC John Moolenaar hanno pubblicato la trascrizione di 253 pagine dell'audizione giurata trascritta di Huang del 1° dicembre. [1][2]
+- Il membro di minoranza più anziano (Ranking Member) della Commissione affari esteri della Camera, Gregory Meeks, ha diffuso il 1° dicembre una dichiarazione separata sull'audizione trascritta di Huang. [6]
+- Gli esiti delle successive indagini del Congresso, eventuali norme sul controllo delle esportazioni o ulteriori materiali non divulgati relativi ai procedimenti del dicembre 2026 restano non confermati al 7 dicembre 2026. [1][3]
 
 ## Cronologia
 
-- 1993-04-05: Fonda NVIDIA in California insieme agli altri cofondatori e assume le cariche di presidente e amministratore delegato. [7]
-- 2026-12-01: Partecipa a un colloquio sotto giuramento, tenuto a porte chiuse e trascritto, davanti alla commissione per gli affari esteri della Camera e alla commissione speciale sul Partito comunista cinese. Gregory Meeks, esponente di maggior grado del partito di minoranza nella commissione per gli affari esteri, diffonde una dichiarazione. [1][6]
-- 2026-12-03: Depone come unico testimone all'audizione pubblica della commissione bancaria del Senato sulla vigilanza sui controlli statunitensi alle esportazioni nel settore dell'IA e deposita una testimonianza scritta di cui si dà conto nel Congressional Record. [3][4][5]
-- 2026-12-04: Brian Mast, presidente della commissione per gli affari esteri della Camera, e John Moolenaar, presidente della commissione speciale sul Partito comunista cinese, rendono pubblica la trascrizione di 253 pagine del colloquio di Huang del 1º dicembre. [1][2]
+- 1993-04-05: Co-fonda NVIDIA in California e assume le cariche di presidente e amministratore delegato. [7]
+- 2026-12-01: Partecipa a un'audizione giurata trascritta a porte chiuse dinanzi alla Commissione affari esteri della Camera e alla Commissione ristretta sul PCC; il Ranking Member Gregory Meeks rilascia una dichiarazione. [1][6]
+- 2026-12-03: Depone come unico testimone all'udienza pubblica della Commissione bancaria del Senato sulla supervisione dei controlli statunitensi alle esportazioni per l'IA, presentando una testimonianza scritta registrata nel Congressional Record. [3][4][5]
+- 2026-12-04: Il presidente della Commissione affari esteri della Camera Brian Mast e il presidente della Commissione ristretta sul PCC John Moolenaar rendono pubblica la trascrizione di 253 pagine dell'audizione di Huang del 1° dicembre. [1][2]
 
 ## Fonti
 
 1. Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview. U.S. House Committee on Foreign Affairs. pubblicato 2026-12-04. https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0 (verificato 2026-12-07; tier 1: government or public registry)
 2. Jensen Huang House Interview Transcript (253 pages, PDF). Washington Examiner (published House transcript). pubblicato 2026-12-04. https://www.washingtonexaminer.com/wp-content/uploads/2026/12/Jensen-Huang-House-Interview-Transcript.pdf (verificato 2026-12-07; tier 2: academic or news)
 3. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. pubblicato 2026-12-03. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (verificato 2026-12-07; tier 1: government or public registry)
-4. Written Testimony of Jensen Huang (December 3, 2026). U.S. Senate Committee on Banking, Housing, and Urban Affairs. pubblicato 2026-12-03. https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf (verificato 2026-12-07; tier 1: government or public registry)
+4. Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee. TechPolicy.Press. pubblicato 2026-12-03. https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/ (verificato 2026-12-27; tier 2: academic or news)
 5. Congressional Record, December 3, 2026 (Page S5934). U.S. Government Publishing Office (GovInfo). pubblicato 2026-12-03. https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-pt1-PgS5934-2.pdf (verificato 2026-12-07; tier 1: government or public registry)
 6. Meeks Issues Statement on Transcribed Interview with NVIDIA CEO Jensen Huang. U.S. House Committee on Foreign Affairs Democrats. pubblicato 2026-12-01. https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ (verificato 2026-12-07; tier 1: government or public registry)
 7. Jensen Huang Executive Biography. NVIDIA Newsroom. pubblicato 2026-01-01. https://nvidianews.nvidia.com/bios/jensen-huang (verificato 2026-12-07; tier 3: official site)
 
 ## Cita questa pagina
 
-Mimirwiki. "Jensen Huang." Versione 76714a45, 2026-12-07. https://mimirwiki.com/it/wiki/jensen-huang
+Mimirwiki. "Jensen Huang." Versione bff92b07, 2026-12-27. https://mimirwiki.com/it/wiki/jensen-huang
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/jensen-huang](https://mimirwiki.com/it/wiki/jensen-huang)

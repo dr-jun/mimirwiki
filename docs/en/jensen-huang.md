@@ -4,8 +4,8 @@ subtitle: "Co-founder, president, and CEO of NVIDIA"
 canonical_url: https://mimirwiki.com/wiki/jensen-huang
 language: en
 page_class: entity
-revision_sha256: 2fc1c566940dce426839dd4f2c70b969e3b6d4e5b4f99cc4de2b9b66a392f434
-date_modified: 2026-12-07
+revision_sha256: 9149ddeb27ed5d32d44d2109352f7bdd43a0d98a9337596762353003affe7e9e
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
 alternates:
@@ -91,7 +91,7 @@ Huang resigned as CEO on November 12, 2026, and was unanimously reinstated by NV
 
 ### Where can the official records of Huang's December 2026 Congressional appearances be found?
 
-The House Foreign Affairs Committee press release and published 253-page PDF document the December 1 interview, while the Senate Banking Committee hearing page, written testimony PDF, and Congressional Record page S5934 document the December 3 hearing. [1][2][3][4][5]
+The House Foreign Affairs Committee press release and published 253-page PDF document the December 1 interview, while the Senate Banking Committee hearing page and Congressional Record page S5934 document the December 3 hearing. TechPolicy.Press published a transcript of the December 3 testimony. [1][2][3][4][5]
 
 ## Quotable sentences
 
@@ -112,14 +112,14 @@ The House Foreign Affairs Committee press release and published 253-page PDF doc
 1. Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview. U.S. House Committee on Foreign Affairs. published 2026-12-04. https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0 (checked 2026-12-07; tier 1: government or public registry)
 2. Jensen Huang House Interview Transcript (253 pages, PDF). Washington Examiner (published House transcript). published 2026-12-04. https://www.washingtonexaminer.com/wp-content/uploads/2026/12/Jensen-Huang-House-Interview-Transcript.pdf (checked 2026-12-07; tier 2: academic or news)
 3. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. published 2026-12-03. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (checked 2026-12-07; tier 1: government or public registry)
-4. Written Testimony of Jensen Huang (December 3, 2026). U.S. Senate Committee on Banking, Housing, and Urban Affairs. published 2026-12-03. https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf (checked 2026-12-07; tier 1: government or public registry)
+4. Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee. TechPolicy.Press. published 2026-12-03. https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/ (checked 2026-12-27; tier 2: academic or news)
 5. Congressional Record, December 3, 2026 (Page S5934). U.S. Government Publishing Office (GovInfo). published 2026-12-03. https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-pt1-PgS5934-2.pdf (checked 2026-12-07; tier 1: government or public registry)
 6. Meeks Issues Statement on Transcribed Interview with NVIDIA CEO Jensen Huang. U.S. House Committee on Foreign Affairs Democrats. published 2026-12-01. https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ (checked 2026-12-07; tier 1: government or public registry)
 7. Jensen Huang Executive Biography. NVIDIA Newsroom. published 2026-01-01. https://nvidianews.nvidia.com/bios/jensen-huang (checked 2026-12-07; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "Jensen Huang." Version 2fc1c566, 2026-12-07. https://mimirwiki.com/wiki/jensen-huang
+Mimirwiki. "Jensen Huang." Version 9149ddeb, 2026-12-27. https://mimirwiki.com/wiki/jensen-huang
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/jensen-huang](https://mimirwiki.com/wiki/jensen-huang)

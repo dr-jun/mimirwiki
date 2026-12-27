@@ -4,8 +4,8 @@ subtitle: "엔비디아 공동창업자 겸 사장·최고경영자"
 canonical_url: https://mimirwiki.com/ko/wiki/jensen-huang
 language: ko
 page_class: entity
-revision_sha256: 6ccdae04be433622ef547078e59b4d8bd2d9826a40c25309094f4c51b7d4e8c3
-date_modified: 2026-12-07
+revision_sha256: 5d2ccd26ae51e017d08675f584b10784af1d3e4a8081390a81c2b8847811af1e
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
 alternates:
@@ -91,7 +91,7 @@ translations:
 
 ### 2026년 12월 의회 출석 관련 공식 기록은 어디에서 확인할 수 있나요?
 
-12월 1일 하원 인터뷰는 하원 외교위 보도자료와 공개된 253쪽 녹취록 PDF에서, 12월 3일 상원 청문회는 상원 은행위원회 페이지와 서면 증언 PDF, 미 의회 회의록 S5934면에서 확인할 수 있습니다. [1][2][3][4][5]
+12월 1일 하원 인터뷰는 하원 외교위 보도자료와 공개된 253쪽 녹취록 PDF에서, 12월 3일 상원 청문회는 상원 은행위원회 청문회 페이지와 미 의회 회의록 S5934면에서 확인할 수 있습니다. 테크폴리시 프레스(TechPolicy.Press)는 12월 3일 증언의 녹취록을 공개했습니다. [1][2][3][4][5]
 
 ## 인용 문장
 
@@ -112,14 +112,14 @@ translations:
 1. Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview. U.S. House Committee on Foreign Affairs. 게시일 2026-12-04. https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0 (확인일 2026-12-07; tier 1: government or public registry)
 2. Jensen Huang House Interview Transcript (253 pages, PDF). Washington Examiner (published House transcript). 게시일 2026-12-04. https://www.washingtonexaminer.com/wp-content/uploads/2026/12/Jensen-Huang-House-Interview-Transcript.pdf (확인일 2026-12-07; tier 2: academic or news)
 3. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. 게시일 2026-12-03. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (확인일 2026-12-07; tier 1: government or public registry)
-4. Written Testimony of Jensen Huang (December 3, 2026). U.S. Senate Committee on Banking, Housing, and Urban Affairs. 게시일 2026-12-03. https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf (확인일 2026-12-07; tier 1: government or public registry)
+4. Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee. TechPolicy.Press. 게시일 2026-12-03. https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/ (확인일 2026-12-27; tier 2: academic or news)
 5. Congressional Record, December 3, 2026 (Page S5934). U.S. Government Publishing Office (GovInfo). 게시일 2026-12-03. https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-pt1-PgS5934-2.pdf (확인일 2026-12-07; tier 1: government or public registry)
 6. Meeks Issues Statement on Transcribed Interview with NVIDIA CEO Jensen Huang. U.S. House Committee on Foreign Affairs Democrats. 게시일 2026-12-01. https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ (확인일 2026-12-07; tier 1: government or public registry)
 7. Jensen Huang Executive Biography. NVIDIA Newsroom. 게시일 2026-01-01. https://nvidianews.nvidia.com/bios/jensen-huang (확인일 2026-12-07; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "젠슨 황." 버전 6ccdae04, 2026-12-07. https://mimirwiki.com/ko/wiki/jensen-huang
+Mimirwiki. "젠슨 황." 버전 5d2ccd26, 2026-12-27. https://mimirwiki.com/ko/wiki/jensen-huang
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/jensen-huang](https://mimirwiki.com/ko/wiki/jensen-huang)

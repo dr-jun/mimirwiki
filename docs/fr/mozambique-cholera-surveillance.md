@@ -4,7 +4,7 @@ subtitle: "Pourquoi les chiffres des foyers provinciaux, les totaux nationaux et
 canonical_url: https://mimirwiki.com/fr/wiki/mozambique-cholera-surveillance
 language: fr
 page_class: concept
-revision_sha256: 77f939e25c86ce64ea140d4a42eb4c19c8a5670ff95d5e261354fad3e4bf02b8
+revision_sha256: 1b7ddc797ceee226cfebc7efe96987858c6ea22c421a452068b9393d6d09af13
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -108,7 +108,7 @@ Les sources vérifiées ne contiennent aucun total national cumulé à une même
 - À la mi-décembre 2026, la province mozambicaine de Manica avait enregistré 222 cas de choléra sur trois mois dans les districts de Sussundenga et de Mossurize, et 150 patients restaient hospitalisés. [1][2]
 - AFREEQUE, citant AIM, a signalé zéro décès à Manica et indiqué qu'aucun nouveau cas n'avait été enregistré au cours des 72 heures précédant le 15 décembre 2026. [2]
 - Fin novembre 2026, les autorités ont déclaré un foyer de choléra dans le district d'Ancuabe, province de Cabo Delgado, après deux cas confirmés en laboratoire, à côté de 28 cas de diarrhée aiguë aqueuse et de 22 hospitalisations. [1]
-- Le *Relevé épidémiologique hebdomadaire* de l'OMS, vol. 101, n° 48 (WER 101-48), a signalé 8 247 cas de choléra et de DAA et 71 décès au Mozambique du 1er janvier au 25 octobre 2026 (taux de létalité 0,9 %, 29 pour 100 000). [6]
+- Le Relevé épidémiologique hebdomadaire de l'OMS, vol. 101, n° 48 (WER 101-48), a signalé 8 247 cas de choléra et de DAA et 71 décès au Mozambique du 1er janvier au 25 octobre 2026 (taux de létalité 0,9 %, 29 pour 100 000). [6]
 - L'ECDC a recensé 319 272 cas mondiaux de choléra et 2 953 décès du 1er janvier au 24 novembre 2026, dont 10 973 nouveaux cas entre le 24 octobre et le 24 novembre, le Mozambique figurant parmi les pays notifiants. [3]
 - Le projet ECHO-M de l'IVI, de l'INS du Mozambique et de la KOICA a administré 200 000 doses du vaccin oral contre le choléra Euvichol-S dans la province de Nampula en novembre 2025, et a appuyé le Plan national de lutte contre le choléra du Mozambique, lancé le 22 mai 2026. [5]
 - L'appel humanitaire de l'UNICEF pour le Mozambique en 2027 demande 69,3 millions de dollars US pour atteindre 1,2 million de personnes, en priorisant le WASH, le traitement du choléra et de la malnutrition, et la préparation au phénomène El Niño. [4]
@@ -137,7 +137,7 @@ Les sources vérifiées ne contiennent aucun total national cumulé à une même
 
 ## Citer cette page
 
-Mimirwiki. "Surveillance du choléra au Mozambique." Version 77f939e2, 2026-12-18. https://mimirwiki.com/fr/wiki/mozambique-cholera-surveillance
+Mimirwiki. "Surveillance du choléra au Mozambique." Version 1b7ddc79, 2026-12-18. https://mimirwiki.com/fr/wiki/mozambique-cholera-surveillance
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/mozambique-cholera-surveillance](https://mimirwiki.com/fr/wiki/mozambique-cholera-surveillance)
