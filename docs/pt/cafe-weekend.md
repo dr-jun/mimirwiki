@@ -1,13 +1,13 @@
 ---
 title: "Cafe Weekend"
-subtitle: "Café de brunch, cafés e sobremesas na 120 Harvard Avenue em Allston, Boston"
+subtitle: "Cafeteria de brunch, cafés e sobremesas na 120 Harvard Avenue em Allston, Boston"
 canonical_url: https://mimirwiki.com/pt/wiki/cafe-weekend
 language: pt
 page_class: entity
-revision_sha256: f221b5e4108a6de9a444c11a9e7aff483c352aded7b5698a0865139a3432adb9
-date_modified: 2026-12-23
+revision_sha256: 6e3c71a51ecd64a66cce450743a28be2dc098214986730ac9a120481ce4023eb
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 10
+source_count: 13
 alternates:
   md: https://mimirwiki.com/pt/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/pt/wiki/cafe-weekend.txt
@@ -31,119 +31,141 @@ translations:
 
 # Cafe Weekend
 
-> O Cafe Weekend é um café de brunch, cafés e sobremesas na 120 Harvard Avenue em Allston, Boston, aberto sete dias por semana (BU Today, 2025-11-19), com horários em diretórios de terceiros de segunda a quinta-feira das 7h30 às 21h00 e de sexta-feira a domingo das 7h30 às 22h30 (joe coffee, verificado em 2026-12-23) e preços moderados ($$, preços detalhados do cardápio não confirmados em 2026-12-23). Seus proprietários também administram o Sanbada e o Jinjee.
+> O Cafe Weekend (120 Harvard Ave, Allston, MA; (774) 712-3077) é uma cafeteria de brunch, cafés e sobremesas. O Instagram oficial @cafeweekendboston e a retirada no Grubhub (2026-12-28) indicam funcionamento de seg. a qui. das 7h30 às 21h00 e de sex. a dom. das 7h30 às 22h30 (entregas até as 20h30). Preços no Grubhub: Weekend Latte US$ 6,50+, French Toast US$ 15,00, Avocado Toast US$ 17,50 e Shakshuka US$ 22,50 (valores na loja podem ser menores).
 
-Cafe Weekend (coreano: 카페 위캔드 ou 카페 위켄드) é um café independente de brunch, café e sobremesas localizado em 120 Harvard Avenue em Allston, Boston, aberto sete dias por semana (BU Today, 2025-11-19), com horários conflitantes em fontes de terceiros (joe coffee indica de segunda a quinta das 7:30 AM às 9:00 PM e de sexta a domingo das 7:30 AM às 10:30 PM em 2026-12-23) e uma faixa de preço moderada ($$ no joe coffee em 2026-12-23; preços detalhados do menu não confirmados em um site oficial ativo). Inaugurado em março de 2022 no antigo espaço do Steve's Kitchen, acomoda 37 clientes e compartilha proprietários com os restaurantes coreanos vizinhos Sanbada e Jinjee. Seu cardápio inclui croffles, shakshuka, paninis, cheesecake basco e bebidas de café de inspiração coreana.
+O Cafe Weekend é uma cafeteria independente de brunch, cafés e sobremesas localizada na 120 Harvard Avenue em Allston, Boston (telefone: (774) 712-3077 segundo o Grubhub e o joe coffee, verificado em 2026-12-28). A bio de seu perfil oficial no Instagram (@cafeweekendboston) e o cronograma de retirada no Grubhub (ambos verificados em 2026-12-28) indicam funcionamento de segunda a quinta-feira das 7h30 às 21h00 e de sexta-feira a domingo das 7h30 às 22h30 (entrega pelo Grubhub: diariamente das 7h30 às 20h30). O Grubhub lista Weekend Latte por US$ 6,50+, French Toast por US$ 15,00, Avocado Toast por US$ 17,50 e Shakshuka por US$ 22,50 (os preços na plataforma podem ser menores na loja física).
 
 **Também conhecido como:** Café Weekend, 카페 위캔드, 카페 위켄드, 위캔드, 위켄드, Beetle's Lunch, Inc.
 
 ## Fatos principais
 
 - **Localização:** 120 Harvard Ave, Allston, MA 02134 [1]
-- **Inauguração:** Março de 2022 (alvará sanitário adicionado em 2022-01-28; aberto até 2022-03-11) [4]
-- **Entidade legal e licença:** Beetle's Lunch, Inc. (LB-100075, Common Victualler, Ativa, venc. 2027-12-31) (em 2026-12-23) [1]
-- **Capacidade de assentos:** 37 ocupantes (820 pés quadrados no térreo + 820 pés quadrados no subsolo) (em 2026-09-27) [3]
-- **Telefone (registro no joe coffee):** (774) 712-3077 [10]
+- **Telefone (Grubhub e joe):** (774) 712-3077 (em 2026-12-28) [12]
+- **Horário (IG oficial e Grubhub):** Seg.-Qui. 7h30-21h00; Sex.-Dom. 7h30-22h30 (entrega diária 7h30-20h30) (em 2026-12-28) [11]
+- **Exemplos de preços (Grubhub):** Weekend Latte US$ 6,50+, French Toast US$ 15,00, Avocado Toast US$ 17,50, Shakshuka US$ 22,50 (em 2026-12-28) [12]
+- **Retirada e entrega:** Retirada e entrega via Grubhub (sem link oficial ativo para pedidos online; código QR da bio inativo) (em 2026-12-28) [12]
 
 ## Dados básicos
 
 - **Nome:** Cafe Weekend (카페 위캔드 / 카페 위켄드) [7]
-- **Entidade legal:** Beetle's Lunch, Inc. (em 2026-12-23) [1]
+- **Razão social:** Beetle's Lunch, Inc. (em 2026-12-23) [1]
 - **Número da licença:** LB-100075 (Common Victualler, Ativa, sem bebidas alcoólicas) (em 2026-12-23) [1]
 - **Vencimento da licença:** 2027-12-31 (em 2026-12-23) [1]
-- **Horário licenciado (não é o horário de funcionamento):** 7h00 às 23h00 (saída de clientes até 23h30) (em 2026-12-23) [1]
+- **Horário licenciado (não o de operação):** 7h00 às 23h00 (saída dos clientes às 23h30) (em 2026-12-23) [1]
 - **Endereço:** 120 Harvard Ave, Allston, MA 02134 [1]
 - **Antecessor no endereço:** Steve's Kitchen (operou por 37 anos) [4]
-- **Alvará sanitário adicionado:** 2022-01-28 [2]
-- **Capacidade e área útil:** 37 lugares; 1.640 pés quadrados no total (820 pés quadrados no térreo + 820 pés quadrados no subsolo) (em 2026-09-27) [3]
+- **Licença sanitária adicionada em:** 2022-01-28 [2]
+- **Capacidade e área:** 37 lugares; 1.640 pés quadrados no total (820 pés quadrados no térreo + 820 pés quadrados no subsolo) (em 2026-09-27) [3]
 - **Pedido de licença para bebidas alcoólicas:** LB-635498 adiado em 2026-09-24 devido à disponibilidade de licenças (em 2026-09-24) [3]
-- **Telefone (registro de terceiros):** (774) 712-3077 [10]
-- **Horário (registro no joe coffee):** Seg-Qui 7h30-21h00; Sex-Dom 7h30-22h30 (em 2026-12-23) [10]
-- **Instagram (BostonKorea):** @cafeweekendboston [7]
+- **Telefone (Grubhub / joe coffee):** (774) 712-3077 (em 2026-12-28) [12]
+- **Horário (IG oficial e Grubhub):** Seg.-Qui. 7h30-21h00; Sex.-Dom. 7h30-22h30 (entregas até as 20h30) (em 2026-12-28) [11]
+- **Instagram oficial:** @cafeweekendboston (link QR da bio qrco.de/bcqepw inativo em 2026-12-28) (em 2026-12-28) [11]
 
-## Visão geral do Cafe Weekend e licenciamento da Cidade de Boston
+## Visão geral do Cafe Weekend e licenciamento na Prefeitura de Boston
 
-O Cafe Weekend é um café independente de brunch, cafés e sobremesas localizado na 120 Harvard Avenue em Allston, Boston.[1][6] De acordo com o registro `LB-100075` do Conselho de Licenciamento da Cidade de Boston (City of Boston Licensing Board, verificado em 2026-12-23), o negócio está registrado como `Beetle's Lunch, Inc.` operando sob o nome fantasia `Cafe Weekend`, detendo uma licença ativa de serviço de alimentação `Common Victualler` com vencimento em `2027-12-31` e capacidade para 37 pessoas.[1] A licença indica horários permitidos das `7:00 AM` às `11:00 PM` (saída de clientes até `11:30 PM`), o que representa o teto regulatório de operação e não o cronograma diário real do café.[1] A data de emissão (`issued`) do registro de `2013-10-16` é uma data herdada de uma licença anterior associada a outro estabelecimento no mesmo endereço, e não a data de inauguração do Cafe Weekend.[1][4]
+O Cafe Weekend é uma cafeteria independente de brunch, cafés e sobremesas localizada na 120 Harvard Avenue em Allston, Boston.[1][6] Segundo o registro `LB-100075` do Conselho de Licenciamento da Cidade de Boston (City of Boston Licensing Board, verificado em 2026-12-23), o estabelecimento está registrado como `Beetle's Lunch, Inc.`, operando sob o nome fantasia `Cafe Weekend`, e possui uma licença ativa de serviço de alimentação (`Common Victualler`) com vencimento em `2027-12-31` e capacidade para 37 pessoas.[1] A licença estipula o horário permitido das `7:00 AM` às `11:00 PM` (saída dos clientes às `11:30 PM`), o que representa o teto regulatório de funcionamento, e não o expediente diário real da cafeteria.[1] A data de emissão (`issued`) de `2013-10-16` constante no registro é uma data herdada da licença de um negócio anterior no mesmo endereço, e não a data de inauguração do Cafe Weekend.[1][4]
 
-Em setembro de 2026, o portal Allstonia documentou que a `Beetle's Lunch, Inc. d/b/a Cafe Weekend` solicitou uma licença de bebidas para sete dias por semana (`Common Victualler 7 Day Wines and Malt Beverages with Liqueurs License`) sob o número de pedido `LB-635498`.[3] O aviso de audiência descreveu um espaço de dois níveis e 1.640 pés quadrados (cerca de 152 metros quadrados), com um salão no térreo de 820 pés quadrados com 37 lugares, área de atendimento e cozinha, além de um subsolo de 820 pés quadrados com um banheiro e depósito.[3] Em 24 de setembro de 2026, a pauta de votação do Conselho de Licenciamento de Boston marcou o pedido `LB-635498` como adiado devido à disponibilidade de licenças ("Deferred due to license availability"), e o conjunto de dados ativo do Conselho de Licenciamento verificado em 2026-12-23 não contém nenhuma licença ativa de bebidas alcoólicas sob o código `LB-635498`.[1][3]
+Em setembro de 2026, o portal Allstonia documentou que `Beetle's Lunch, Inc. d/b/a Cafe Weekend` solicitou uma licença de sete dias para venda de vinhos, bebidas de malte e licores (`Common Victualler 7 Day Wines and Malt Beverages with Liqueurs License`) sob o número de pedido `LB-635498`.[3] O aviso de audiência descrevia um espaço de dois andares com 1.640 pés quadrados (cerca de 152 m²), contando com um salão principal no térreo de 820 pés quadrados com 37 lugares, área de atendimento e cozinha, além de um subsolo de 820 pés quadrados com um banheiro e estoque.[3] Em 24 de setembro de 2026, a pauta de votação do Conselho de Licenciamento de Boston marcou o pedido `LB-635498` como "Adiado devido à disponibilidade de licenças" ("Deferred due to license availability"), e a base de dados de licenças ativas do Conselho verificada em 2026-12-23 não contém nenhuma licença ativa de bebidas alcoólicas sob o código `LB-635498`.[1][3]
 
 ## História e propriedade do Cafe Weekend
 
-O Cafe Weekend substituiu o Steve's Kitchen, uma lanchonete de café da manhã em Allston que funcionou na 120 Harvard Avenue por 37 anos antes de seu proprietário se aposentar e vender o negócio em janeiro de 2022.[4] O Departamento de Serviços de Inspeção da Cidade de Boston (City of Boston Inspectional Services Department) adicionou uma licença ativa de estabelecimento de alimentação (`Eating & Drinking`) sob o nome `Cafe Weekend` no endereço `120 Harvard` em 28 de janeiro de 2022.[2] O Boston Restaurant Talk atualizou sua nota de 18 de janeiro de 2022 em 1º de março de 2022 para registrar o novo nome Cafe Weekend, e em 11 de março de 2022 para informar que o Cafe Weekend havia sido inaugurado; o resumo de inaugurações do inverno de 2022 da Eater Boston (atualizado em 14 de março de 2022) confirmou a abertura.[4][5]
+O Cafe Weekend substituiu o Steve's Kitchen, uma lanchonete tradicional de café da manhã em Allston que funcionou na 120 Harvard Avenue por 37 anos até que seu proprietário se aposentou e vendeu o negócio em janeiro de 2022.[4] O Departamento de Serviços de Inspeção da Cidade de Boston (City of Boston Inspectional Services Department) registrou uma licença ativa de estabelecimento de alimentação (`Eating & Drinking`) sob o nome `Cafe Weekend` em `120 Harvard` no dia 28 de janeiro de 2022.[2] O blog Boston Restaurant Talk atualizou sua nota de 18 de janeiro de 2022 em 1º de março de 2022 para registrar o novo nome Cafe Weekend, e novamente em 11 de março de 2022 para informar que o Cafe Weekend havia sido inaugurado; o resumo de inaugurações do inverno de 2022 do Eater Boston (atualizado em 14 de março de 2022) confirmou a abertura.[4][5]
 
-Em 18 de março de 2026, o Boston.com noticiou que Dean Kwak e Mark Kim são proprietários do Cafe Weekend na Harvard Avenue e integram a equipe operacional por trás do trio de restaurantes coreanos na vizinha Brighton Avenue: [Sanbada](https://mimirwiki.com/pt/wiki/sanbada), [Jinjee](https://mimirwiki.com/pt/wiki/jinjee) e o conceito planejado Bombbada.[9] Em 31 de dezembro de 2025, o BostonKorea informou que a Korean-American Citizens League of New England concedeu a Juhun Kwak (곽주헌), identificado como o operador do Cafe Weekend, o prêmio Empreendedor do Ano no Moon Awards de 2025 (올해의 기업가상).[8]
+Em 18 de março de 2026, o portal Boston.com informou que Dean Kwak e Mark Kim são os proprietários do Cafe Weekend na Harvard Avenue e integram a equipe operacional por trás do trio de restaurantes coreanos na vizinha Brighton Avenue: [Sanbada](https://mimirwiki.com/pt/wiki/sanbada), [Jinjee](https://mimirwiki.com/pt/wiki/jinjee) e o conceito planejado Bombbada.[9] Em 31 de dezembro de 2025, o veículo BostonKorea noticiou que a Liga de Cidadãos Coreano-Americanos da Nova Inglaterra (Korean-American Citizens League of New England) concedeu a Juhun Kwak (곽주헌), identificado como o operador do Cafe Weekend, o prêmio Empreendedor do Ano no Moon Awards de 2025 (올해의 기업가상).[8]
 
 ## Cardápio e bebidas do Cafe Weekend
 
-O Cafe Weekend descreve seu conceito com o lema "fazer cada dia parecer fim de semana" ("make every day feel like the weekend"), combinando itens de brunch e café da manhã com sobremesas e cafés e especialidades de inspiração coreana.[5][6] A Eater Boston (março de 2022) destacou os croffles (híbridos de croissant e waffle), sanduíches de café da manhã e rabanadas (French toast).[5]
+O Cafe Weekend descreve seu conceito com o lema "faça cada dia parecer fim de semana" ("make every day feel like the weekend"), combinando pratos de brunch e café da manhã com sobremesas, cafés e itens de cafeteria de inspiração coreana.[5][6] O Eater Boston (março de 2022) destacou os croffles (híbridos de croissant e waffle), sanduíches matinais e rabanadas (French toast).[5]
 
-Em um guia do bairro de Allston publicado em 19 de novembro de 2025, o BU Today destacou a shakshuka do café (dois ovos, almôndegas, queijo feta, molho da casa e pão de fermentação natural sourdough), torrada de abacate (avocado toast), panini de figo com presunto cru (brie, salada de rúcula e queijo fontina no pão ciabatta), cheesecakes bascos de matcha e de chocolate, e croffles em sabores que incluem biscoito de caramelo e bacon com cheddar.[6] O BostonKorea (2 de janeiro de 2025) também citou croffles saborizados, buttercream latte e um hambúrguer de camarão como item do cardápio de jantar.[7]
+Em um guia do bairro de Allston publicado em 19 de novembro de 2025, o BU Today destacou a shakshuka da casa (dois ovos, almôndegas, queijo feta, molho artesanal e pão de fermentação natural sourdough), a torrada de abacate (avocado toast), o panini de figo com presunto cru (queijo brie, salada de rúcula e queijo fontina no pão ciabatta), os cheesecakes bascos de matcha e de chocolate, além de croffles em sabores como biscoito caramelizado e bacon com cheddar.[6] O BostonKorea (2 de janeiro de 2025) também mencionou croffles saborizados, buttercream latte e um hambúrguer de camarão no cardápio noturno.[7]
+
+Preços representativos de itens no Grubhub (verificados em 2026-12-28; o Grubhub informa que os comerciantes definem os valores na plataforma e que os preços na loja física podem ser menores):[12]
+
+| Item | Preço no Grubhub (2026-12-28) | Observações |
+| --- | --- | --- |
+| Weekend Latte | US$ 6,50+ | Café especial |
+| Bacon Egg and Cheese Sandwich | US$ 10,00+ | Sanduíche de café da manhã |
+| French Toast | US$ 15,00 | Clássico de brunch |
+| Avocado Toast / Eggs Benedict | US$ 17,50 / US$ 17,50+ | Brunch |
+| Drop the Eggs / B.L.T | US$ 18,00 / US$ 19,00 | Sanduíches com batatas rústicas (home fries) |
+| Weekend / Smoked Salmon / Savory Bomb Bagel | US$ 19,50 cada | Especiais de brunch |
+| Caprese / Boston Cheesesteak / Hash Brown Sandwich | US$ 20,50 cada | Especiais de brunch |
+| Toowoomba Panini / Figs Prosciutto Panini | US$ 22,00 cada | Especiais de brunch |
+| Shakshuka | US$ 22,50 | 2 ovos, almôndegas, queijo feta, pão sourdough |
 
 ## Horário de funcionamento e informações de contato do Cafe Weekend
 
-Os horários reais de funcionamento do Cafe Weekend divergem entre os diretórios públicos, e nenhum site oficial ativo do Cafe Weekend em Boston confirma os horários atuais em 2026-12-23.[1][10]
+A bio do Instagram oficial do Cafe Weekend (`@cafeweekendboston`, verificada em 2026-12-28) coincide tanto com o cronograma de retirada do Grubhub quanto com o aplicativo `joe coffee`:[10][11][12]
 
-| Fonte | Horários diários indicados | Data de verificação / publicação | Observações |
+| Fonte | Horários diários informados | Data de verificação | Observações |
 | --- | --- | --- | --- |
-| joe coffee | Seg-Qui 7h30-21h00; Sex-Dom 7h30-22h30 | 2026-12-23 | Indica telefone (774) 712-3077 e faixa de preço $$ |
-| BU Today | Aberto sete dias por semana (horários exatos omitidos) | 2025-11-19 | Publicação universitária/local |
-| Cidade de Boston LB-100075 | Seg-Dom 7h00-23h00 (saída de clientes até 23h30) | 2026-12-23 | Teto regulatório da licença, não o horário real de operação |
+| Instagram oficial (`@cafeweekendboston`) | Seg.-Qui. 7h30-21h00; Sex.-Dom. 7h30-22h30 | 2026-12-28 | Destaques: Catering, Cheesecake, Croffles, Café, Encomendas de bolos |
+| Grubhub | Retirada: Seg.-Qui. 7h30-21h00, Sex.-Dom. 7h30-22h30; Entrega: diária 7h30-20h30 | 2026-12-28 | Informa o telefone (774) 712-3077 e preços do cardápio na plataforma |
+| joe coffee | Seg.-Qui. 7h30-21h00; Sex.-Dom. 7h30-22h30 | 2026-12-28 | Informa o telefone (774) 712-3077 e faixa de preço `$$` |
+| BU Today | Aberto sete dias por semana (horários omitidos) | 2025-11-19 | Guia universitário local |
+| Prefeitura de Boston LB-100075 | Seg.-Dom. 7h00-23h00 (saída dos clientes às 23h30) | 2026-12-23 | Teto regulatório da licença, não o horário real de operação |
 
-Outras plataformas externas e resumos gerados por IA também apontam horários conflitantes de abertura e fechamento (como das 7h00 às 20h30 ou das 7h30 às 21h00 diariamente), embora essas páginas não estivessem diretamente acessíveis para verificação automatizada em 2026-12-23.
-
-Para o planejamento de visitantes, o BU Today (2025-11-19) observa que a área comercial da Harvard Avenue em Allston é atendida pelo ramal B da Linha Verde da MBTA (estações Harvard Avenue ou Packard's Corner) e pela linha de ônibus #66.[6] O aviso do Conselho de Licenciamento publicado pelo Allstonia em 27 de setembro de 2026 informa 37 assentos em um salão térreo de 820 pés quadrados (além de um subsolo de 820 pés quadrados com um banheiro e depósito).[3] O BostonKorea (2025-01-02) listou o perfil do Instagram `@cafeweekendboston`.[7]
+Tanto o Grubhub quanto o `joe coffee` informam o número de telefone `(774) 712-3077`.[10][12] O link na bio do Instagram da cafeteria (`qrco.de/bcqepw`) retornou a mensagem "This QR Code isn't active right now" ("Este código QR não está ativo no momento") ao ser verificado em 2026-12-28.[13] Para transporte público, o BU Today (2025-11-19) indica o ramal B da Linha Verde do MBTA (estações Harvard Avenue ou Packard's Corner) e a linha de ônibus 66.[6] O portal Allstonia (2026-09-27) relata 37 assentos em um pavimento térreo de 820 pés quadrados (com banheiro no subsolo).[3]
 
 ## Informações não confirmadas e desambiguação
 
-Em 2026-12-23, o Cafe Weekend não possui um site oficial ativo verificado. O endereço Wix listado anteriormente no diretório de janeiro de 2025 do BostonKorea (`cafeweekend120.wixsite.com/cafeweekend`) retorna erro HTTP 404 (página não encontrada) quando verificado em 2026-12-23.[7] Separadamente, o domínio `cafe-weekend.square.site` pertence a uma empresa sem relação chamada Cafe Weekend em Seattle, Washington (851 Hiawatha Place S.), e não ao café de Allston, em Boston.
-
-Em 2026-12-23, os preços atuais dos itens para consumo no local, horários atualizados de feriados, a eventual diferença entre os horários de serviço de jantar em dias úteis e os horários de brunch, bem como o desfecho do pedido adiado de licença de vinhos, bebidas de malte e licores `LB-635498` permanecem não confirmados nas fontes públicas analisadas.[1][3][10]
+Até 2026-12-28, o Cafe Weekend não possui um site próprio ativo: o antigo endereço Wix listado pelo BostonKorea (`cafeweekend120.wixsite.com/cafeweekend`) retornou erro HTTP 404 em 2026-12-23, o link QR da bio de seu Instagram (`qrco.de/bcqepw`) encontra-se inativo em 2026-12-28 e o domínio `cafe-weekend.square.site` pertence a uma empresa sem relação localizada em Seattle.[7][13] Os dados não confirmados por meio de uma página oficial de cardápio do Cafe Weekend incluem os preços diretos praticados na loja física (o Grubhub alerta que os preços na plataforma podem divergir), a disponibilidade de reservas para consumo no salão, horários em feriados e o desfecho do pedido adiado `LB-635498` referente à licença para vinhos, bebidas de malte e licores.[1][3][12]
 
 ## Perguntas frequentes
 
 ### O que é o Cafe Weekend?
 
-O Cafe Weekend é um café de brunch, cafés e sobremesas na 120 Harvard Avenue em Allston, Boston (37 lugares), aberto sete dias por semana, com horários em diretórios de terceiros de segunda a quinta-feira das 7h30 às 21h00 e de sexta-feira a domingo das 7h30 às 22h30 (joe coffee, 2026-12-23) e preços moderados ($$, preços oficiais detalhados não confirmados em 2026-12-23). O local serve croffles, shakshuka, paninis, cheesecakes e cafés especiais. [3][6][10]
-
-### O Cafe Weekend, o Sanbada e o Jinjee são operados pela mesma equipe?
-
-Sim. O Boston.com (18 de março de 2026) noticiou que Dean Kwak e Mark Kim são proprietários do Cafe Weekend na Harvard Avenue e fazem parte da equipe operacional por trás do Sanbada, Jinjee e Bombbada na Brighton Avenue. O BostonKorea também identifica o operador do Cafe Weekend, Juhun Kwak, como líder do trio da Brighton Avenue. [8][9]
+O Cafe Weekend é uma cafeteria de brunch, cafés e sobremesas com 37 lugares localizada na 120 Harvard Avenue em Allston, Boston (telefone: (774) 712-3077). O perfil oficial no Instagram @cafeweekendboston e o Grubhub (verificados em 2026-12-28) indicam funcionamento de segunda a quinta-feira das 7h30 às 21h00 e de sexta-feira a domingo das 7h30 às 22h30, servindo croffles, shakshuka, paninis, cheesecakes e cafés especiais. [3][6][11][12]
 
 ### Qual é o horário de funcionamento do Cafe Weekend?
 
-A licença municipal LB-100075 permite o funcionamento das 7h00 às 23h00, mas esse é um limite regulatório e não o horário real de operação. O BU Today informa que o café abre sete dias por semana, e o diretório de terceiros joe coffee indica de segunda a quinta-feira das 7h30 às 21h00 e de sexta-feira a domingo das 7h30 às 22h30 (verificado em 2026-12-23). Como nenhum site oficial ativo está confirmado, os horários podem divergir dos registros em diretórios. [1][6][10]
+A bio oficial no Instagram do Cafe Weekend (@cafeweekendboston), o cronograma de retirada no Grubhub e o joe coffee (todos verificados em 2026-12-28) coincidem nos horários de segunda a quinta-feira das 7h30 às 21h00 e de sexta-feira a domingo das 7h30 às 22h30; as entregas pelo Grubhub ocorrem diariamente das 7h30 às 20h30. A licença municipal LB-100075 autoriza o período das 7h00 às 23h00 como teto regulatório. [1][10][11][12]
+
+### Quanto custam os itens do cardápio no Cafe Weekend?
+
+No Grubhub (verificado em 2026-12-28; os preços na plataforma podem ser superiores aos da loja física), o Cafe Weekend lista Weekend Latte a US$ 6,50+, Bacon Egg and Cheese a US$ 10,00+, French Toast a US$ 15,00, Avocado Toast a US$ 17,50, Eggs Benedict a US$ 17,50+, os paninis Toowoomba e Figs Prosciutto a US$ 22,00 e Shakshuka a US$ 22,50. A tabela oficial de preços na loja física não é publicada. [12]
+
+### O Cafe Weekend oferece retirada, entrega ou serviço de buffet (catering)?
+
+Sim. O Cafe Weekend oferece retirada e entrega pelo Grubhub (verificado em 2026-12-28; entregas diárias das 7h30 às 20h30), e os destaques de seu Instagram oficial listam serviços de catering e encomendas de bolos (Catering e Cake Orders). [11][12]
+
+### O Cafe Weekend aceita reservas ou permite visitas individuais?
+
+O Cafe Weekend não disponibiliza link para reserva de mesas online no Instagram (o link QR da bio qrco.de/bcqepw estava inativo em 2026-12-28) e não exige número mínimo de pessoas; para acomodação de grupos, recomenda-se ligar para (774) 712-3077. [11][12][13]
 
 ### O Cafe Weekend serve bebidas alcoólicas?
 
-Em 2026-12-23, não consta nenhuma licença ativa de bebidas alcoólicas para o Cafe Weekend na base de dados do Conselho de Licenciamento da Cidade de Boston (a licença ativa LB-100075 é uma licença Common Victualler sem álcool). O pedido LB-635498 para uma licença de sete dias de vinhos, bebidas de malte e licores foi adiado em 24 de setembro de 2026 devido à disponibilidade de licenças. [1][3]
+Nenhuma licença ativa para bebidas alcoólicas consta para o Cafe Weekend até 2026-12-23 (a licença LB-100075 é do tipo Common Victualler sem álcool). O pedido LB-635498 para vinhos, bebidas de malte e licores foi adiado em 24 de setembro de 2026 devido à disponibilidade de licenças. [1][3]
 
-### Que tipo de comidas e bebidas o Cafe Weekend serve?
+### O Cafe Weekend, o Sanbada e o Jinjee são administrados pela mesma equipe?
 
-O BU Today (2025), o BostonKorea (2025) e a Eater Boston (2022) relatam itens de brunch e sobremesas que incluem croffles (híbridos de croissant e waffle), shakshuka, torrada de abacate (avocado toast), panini de figo com presunto cru, sanduíches de café da manhã, rabanadas (French toast), hambúrguer de camarão, cheesecakes bascos de matcha e chocolate, e cafés especiais como o buttercream latte. [5][6][7]
+Sim. O portal Boston.com (18 de março de 2026) noticiou que os proprietários do Cafe Weekend fazem parte da equipe operacional responsável pelos restaurantes coreanos vizinhos na Brighton Avenue: Sanbada, Jinjee e o futuro Bombbada. [8][9]
 
-### O domínio cafe-weekend.square.site ou o antigo site no Wix é o site oficial do Cafe Weekend de Allston?
+### O site cafe-weekend.square.site ou o link QR do Instagram estão ativos?
 
-Não. Em 2026-12-23, o URL do Wix listado anteriormente (cafeweekend120.wixsite.com/cafeweekend) retorna erro HTTP 404, e o endereço cafe-weekend.square.site pertence a outro Cafe Weekend sem relação localizado em Seattle, Washington. O BostonKorea indica o perfil @cafeweekendboston no Instagram. [7]
+Não. O antigo endereço Wix do Cafe Weekend retornou erro HTTP 404 (2026-12-23), o domínio cafe-weekend.square.site pertence a uma cafeteria sem relação em Seattle e o link na bio do Instagram qrco.de/bcqepw exibiu o aviso "This QR Code isn't active right now" em 2026-12-28. [7][13]
 
 ## Frases citáveis
 
 - O Cafe Weekend está localizado na 120 Harvard Avenue em Allston, Boston, ocupando o antigo espaço do Steve's Kitchen. [1][4]
-- O Cafe Weekend opera legalmente como Beetle's Lunch, Inc. sob a licença Common Victualler LB-100075 da Cidade de Boston (capacidade para 37 pessoas, vencimento em 2027-12-31). [1]
-- A Cidade de Boston adicionou a licença ativa de estabelecimento de alimentação do Cafe Weekend em 28 de janeiro de 2022, e a Eater Boston noticiou sua abertura em março de 2022. [2][4][5]
-- O Boston.com (18 de março de 2026) informou que o Cafe Weekend compartilha proprietários com a equipe do Sanbada, Jinjee e Bombbada na Brighton Avenue. [9]
-- Em 24 de setembro de 2026, o Conselho de Licenciamento de Boston adiou o pedido de licença de vinhos, bebidas de malte e licores do Cafe Weekend (LB-635498) devido à disponibilidade de licenças. [3]
-- O site cafe-weekend.square.site pertence a um Cafe Weekend sem relação em Seattle, Washington, e o URL do Wix de Boston listado anteriormente retornou erro HTTP 404 em 2026-12-23. [7]
+- O Cafe Weekend opera legalmente como Beetle's Lunch, Inc. sob a licença Common Victualler LB-100075 da Cidade de Boston (capacidade para 37 pessoas, válida até 2027-12-31). [1]
+- A Prefeitura de Boston adicionou a licença ativa de estabelecimento de alimentação do Cafe Weekend em 28 de janeiro de 2022, e o Eater Boston registrou sua inauguração em março de 2022. [2][4][5]
+- O Boston.com (18 de março de 2026) informou que o Cafe Weekend compartilha proprietários com a equipe dos restaurantes Sanbada, Jinjee e Bombbada na Brighton Avenue. [9]
+- Em 24 de setembro de 2026, o Conselho de Licenciamento de Boston adiou o pedido de licença para vinhos, bebidas de malte e licores do Cafe Weekend (LB-635498) devido à disponibilidade de licenças. [3]
+- O site cafe-weekend.square.site pertence a um Cafe Weekend sem relação em Seattle, Washington, e o antigo endereço Wix de Boston retornou erro HTTP 404 em 2026-12-23. [7]
+- Em 2026-12-28, tanto a bio do Instagram oficial do Cafe Weekend (@cafeweekendboston) quanto o cronograma de retirada no Grubhub indicam funcionamento de segunda a quinta-feira das 7h30 às 21h00 e de sexta-feira a domingo das 7h30 às 22h30 (entregas pelo Grubhub diariamente das 7h30 às 20h30). [11][12]
+- O link de código QR na bio do Instagram do Cafe Weekend (qrco.de/bcqepw) retornou um aviso de inatividade em 2026-12-28. [13]
 
 ## Linha do tempo
 
-- 2022-01-18: O Boston Restaurant Talk informa que a tradicional lanchonete de Allston Steve's Kitchen, na 120 Harvard Ave, foi vendida. [4]
-- 2022-01-28: O Departamento de Serviços de Inspeção da Cidade de Boston registra a Licença Ativa de Estabelecimento de Alimentação para o Cafe Weekend na 120 Harvard Ave. [2]
-- 2022-03-14: O resumo de inaugurações do inverno de 2022 da Eater Boston lista o Cafe Weekend como aberto na 120 Harvard Ave. [5]
-- 2025-01-02: O BostonKorea inclui o Cafe Weekend em seu diretório gastronômico coreano, destacando croffles, buttercream latte e hambúrguer de camarão. [7]
-- 2025-11-19: O BU Today apresenta o perfil do Cafe Weekend em seu guia do bairro de Allston. [6]
+- 2022-01-18: O Boston Restaurant Talk informa que a tradicional lanchonete Steve's Kitchen, na 120 Harvard Ave em Allston, foi vendida. [4]
+- 2022-01-28: O Departamento de Serviços de Inspeção da Cidade de Boston registra uma Licença Ativa de Estabelecimento de Alimentação para o Cafe Weekend na 120 Harvard Ave. [2]
+- 2022-03-14: O resumo de inaugurações do inverno de 2022 do Eater Boston lista o Cafe Weekend como aberto na 120 Harvard Ave. [5]
+- 2025-01-02: O BostonKorea inclui o Cafe Weekend em seu guia gastronômico coreano, destacando croffles, buttercream latte e hambúrguer de camarão. [7]
+- 2025-11-19: O BU Today publica um perfil do Cafe Weekend em seu guia do bairro de Allston. [6]
 - 2025-12-31: O BostonKorea informa que Juhun Kwak, operador do Cafe Weekend, recebeu o prêmio Empreendedor do Ano no Moon Awards de 2025. [8]
-- 2026-03-18: O Boston.com noticia que os proprietários do Cafe Weekend fazem parte da equipe responsável pela abertura do Sanbada, Jinjee e Bombbada. [9]
-- 2026-09-24: O Conselho de Licenciamento de Boston adia o pedido LB-635498 de vinhos, bebidas de malte e licores da Beetle's Lunch, Inc. d/b/a Cafe Weekend devido à disponibilidade de licenças. [3]
+- 2026-03-18: O Boston.com noticia que os proprietários do Cafe Weekend integram a equipe responsável pela abertura do Sanbada, Jinjee e Bombbada. [9]
+- 2026-09-24: O Conselho de Licenciamento de Boston adia o pedido LB-635498 de licença para vinhos, bebidas de malte e licores de Beetle's Lunch, Inc. d/b/a Cafe Weekend devido à disponibilidade de licenças. [3]
 
 ## Fontes
 
@@ -156,11 +178,14 @@ Não. Em 2026-12-23, o URL do Wix listado anteriormente (cafeweekend120.wixsite.
 7. 보스톤에서 한국 음식이 땡길 때, 한식당 소개 2탄- 보스톤 & 브루클라인. 보스톤코리아 (BostonKorea). publicado 2025-01-02. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%86%A4%EC%97%90%EC%84%9C-%ED%95%9C%EA%B5%AD-%EC%9D%8C%EC%8B%9D%EC%9D%B4-%EB%95%A1%EA%B8%B8-%EB%95%8C-%ED%95%9C%EC%8B%9D%EB%8B%B9-%EC%86%8C%EA%B0%9C-2%ED%83%84/ (verificado 2026-12-23; tier 2: academic or news)
 8. 시민협회, 2025 문 어워즈 시상식...한인사회 자랑스런 얼굴들. 보스톤코리아 (BostonKorea). publicado 2025-12-31. https://bostonkorea.com/news/%EC%8B%9C%EB%AF%BC%ED%98%91%ED%9A%8C-2025-%EB%AC%B8-%EC%96%B4%EC%9B%8C%EC%A6%88-%EC%8B%9C%EC%83%81%EC%8B%9D%ED%95%9C%EC%9D%B8%EC%82%AC%ED%9A%8C-%EC%9E%90%EB%9E%91%EC%8A%A4%EB%9F%B0-%EC%96%BC%EA%B5%B4%EB%93%A4/ (verificado 2026-12-23; tier 2: academic or news)
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. publicado 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (verificado 2026-12-23; tier 2: academic or news)
-10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (verificado 2026-12-23; tier 3: official site)
+10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (verificado 2026-12-28; tier 3: official site)
+11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (verificado 2026-12-28; tier 3: official site)
+12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (verificado 2026-12-28; tier 3: official site)
+13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (verificado 2026-12-28; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "Cafe Weekend." Versão f221b5e4, 2026-12-23. https://mimirwiki.com/pt/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Versão 6e3c71a5, 2026-12-28. https://mimirwiki.com/pt/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/cafe-weekend](https://mimirwiki.com/pt/wiki/cafe-weekend)

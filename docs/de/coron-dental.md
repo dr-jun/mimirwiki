@@ -1,11 +1,11 @@
 ---
 title: "Coron Dental"
-subtitle: "Zahnarztpraxis für Familienzahnheilkunde, ästhetische Zahnmedizin, Implantologie und zahnärztliche Notfälle in Brookline, Massachusetts (Großraum Boston)"
+subtitle: "Zahnarztpraxis für Familienzahnheilkunde, ästhetische Zahnmedizin, Implantologie und Notfallversorgung in Brookline, Massachusetts (Großraum Boston)"
 canonical_url: https://mimirwiki.com/de/wiki/coron-dental
 language: de
 page_class: entity
-revision_sha256: 14d09f71b196aa4c4b2d728b168b5b28422fb75663fb211f2a7ff19cb8380e6b
-date_modified: 2026-12-25
+revision_sha256: 6debc730551952dfaf132424bdb81ec77761c91d5cff1cbec2bd7434434becbb
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 14
 alternates:
@@ -31,131 +31,139 @@ translations:
 
 # Coron Dental
 
-> Unter der Leitung der gründenden Zahnärzte Dr. Hyung Kim, DDS (NPI 1649654286) und Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239) bietet Coron Dental in Brookline, Massachusetts, allgemeine und ästhetische Zahnheilkunde, Invisalign, Implantate, CEREC-Kronen am selben Tag sowie zahnärztliche Notfallversorgung an. Mit Stand vom 25.12.2026 führt die Website 13 akzeptierte Versicherungsgesellschaften, die meisten PPO-Netzwerke sowie vier Aktionsangebote auf. Das Verzeichnis von Delta Dental (aktualisiert am 24.12.2026) gibt für Dr. Park Englisch und Koreanisch als Sprachen an. Auf der eigenen Website von Coron Dental wird eine koreanischsprachige Versorgung nicht erwähnt.
+> Coron Dental (1626 Beacon St, Brookline, MA; (617) 250-8545) ist Mo./Mi./Fr. 10–18 Uhr und Di./Do. 10–19 Uhr geöffnet (Mittagspause 13–14 Uhr; Sa.–So. geschlossen). Leistungen umfassen Implantate, Invisalign, CEREC-Kronen am selben Tag und Notfallversorgung. Das Neupatientenangebot für Implantat + Krone beträgt 2.990 USD (Stand: 28.12.2026). Ein Koreanisch sprechender Zahnarzt ist bei Delta Dental aufgeführt (Stand: 24.12.2026). Terminbuchung erfolgt telefonisch oder über CareStack.
 
-Coron Dental ist eine Zahnarztpraxis für Familienzahnheilkunde, ästhetische und restaurative Zahnmedizin, Implantologie sowie zahnärztliche Notfälle mit Sitz in der 1626 Beacon Street in Brookline, Massachusetts (Großraum Boston). Im US-amerikanischen CMS-NPPES-NPI-Register ist die Praxis als Geschäftsname (Doing Business As, DBA) der Crown Centers LLC (NPI 1457868044) eingetragen. Coron Dental ist an Werktagen mit einer täglichen Mittagspause von 13:00 bis 14:00 Uhr geöffnet und am Samstag sowie Sonntag geschlossen.
+Coron Dental ist eine Zahnarztpraxis für Familienzahnheilkunde, ästhetische Zahnmedizin, Implantologie und Notfallversorgung unter der Adresse 1626 Beacon St, Brookline, MA 02446 (Telefon: (617) 250-8545), geöffnet Mo./Mi./Fr. 10:00–18:00 Uhr und Di./Do. 10:00–19:00 Uhr (Mittagspause 13:00–14:00 Uhr; Sa.–So. geschlossen). Sie bietet Zahnimplantate, Invisalign, CEREC-Kronen am selben Tag und zahnärztliche Notfallversorgung an, mit einem veröffentlichten Neupatientenangebot für Implantat + Krone zu 2.990 US-Dollar (geprüft am 28.12.2026).
 
 **Auch bekannt als:** Crown Centers LLC, Coron Dental Brookline, 코론 덴탈
 
 ## Wichtige Fakten
 
-- **Standort:** 1626 Beacon St, Brookline, MA 02446 (Großraum Boston) [1]
-- **Rechtsträger (NPI-2):** Crown Centers LLC, DBA Coron Dental (NPI 1457868044) [1]
-- **Gründende Zahnärzte:** Dr. Hyung Kim, DDS (NPI 1649654286); Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239) [2]
-- **Kontakt:** (617) 250-8545 / info@corondental.com [7]
-- **Sprechzeiten:** Mo/Mi/Fr 10:00-18:00 Uhr; Di/Do 10:00-19:00 Uhr (Mittagspause 13:00-14:00 Uhr; Sa-So geschlossen) [7]
-- **Akzeptierte Versicherungen:** 13 benannte Versicherer (darunter Aetna, BCBS, Cigna, Delta Dental, Guardian, United Healthcare); die meisten PPO-Anbieter (Stand 2026-12-25) [8]
+- **Adresse:** 1626 Beacon St, Brookline, MA 02446 (Großraum Brookline) (Stand 2026-12-28) [4]
+- **Telefon:** (617) 250-8545 (Stand 2026-12-28) [7]
+- **Sprechzeiten:** Mo./Mi./Fr. 10:00–18:00 Uhr; Di./Do. 10:00–19:00 Uhr (Mittagspause 13:00–14:00 Uhr; Sa.–So. geschlossen) (Stand 2026-12-28) [7]
+- **Veröffentlichtes Angebot:** Implantat + Krone 2.990 USD (Neupatienten); Untersuchung/Röntgen/Reinigung 129 USD; Kronen 1.240 USD; Zoom 499 USD (Stand 2026-12-28) [9]
+- **Finanzierung & Stornierung:** Cherry-Finanzierung (CareCredit nicht aufgeführt); mind. 50 USD Gebühr bei Absage <2 Werktage vorher (Stand 2026-12-28) [8]
+- **Akzeptierte Versicherungen:** 13 genannte Versicherer (darunter Aetna, BCBS, Cigna, Delta Dental, Guardian, UHC); die meisten PPO-Tarife (Stand 2026-12-28) [8]
 
 ## Grunddaten
 
 - **Praxisname:** Coron Dental [4]
-- **Rechtliche Organisation:** Crown Centers LLC (NPI 1457868044) [1]
-- **Datum der NPI-Registrierung:** 4. Januar 2018 (Crown Centers LLC) [1]
+- **Rechtsträger:** Crown Centers LLC (NPI 1457868044) [1]
+- **NPI-Registrierungsdatum:** 4. Januar 2018 (Crown Centers LLC) [1]
 - **Adresse:** 1626 Beacon St, Brookline, MA 02446 [1]
 - **Telefon:** (617) 250-8545 [7]
-- **Sprechzeiten:** Mo/Mi/Fr 10:00-18:00 Uhr; Di/Do 10:00-19:00 Uhr; Mittagspause 13:00-14:00 Uhr; Sa-So geschlossen [7]
+- **Sprechzeiten:** Mo./Mi./Fr. 10:00–18:00 Uhr; Di./Do. 10:00–19:00 Uhr; Mittagspause 13:00–14:00 Uhr; Sa.–So. geschlossen [7]
 - **Behandelnde Zahnärzte:** Dr. Hyung Kim, DDS; Dr. Jongil Daniel Park, DMD, MS [5]
-- **Versorgungen am selben Tag:** Keramikkronen, Veneers und Onlays mittels CEREC CAD/CAM (Stand 2026-12-23) [10]
+- **Versorgungen am selben Tag:** CEREC-CAD/CAM-Keramikkronen, Veneers und Onlays (Stand 2026-12-23) [10]
 - **Akzeptierte Versicherungen:** Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal, United Healthcare (die meisten PPO-Netzwerke) (Stand 2026-12-25) [8]
 - **Veröffentlichte Sonderangebote:** Neupatienten 129 USD; Kronen 1.240 USD (Neupatienten); Implantat + Krone 2.990 USD (Neupatienten); Zoom-Bleaching 499 USD (Stand 2026-12-25) [9]
 - **Aufgeführte Sprachen:** Dr. Park: Englisch, Koreanisch (Delta Dental) / Englisch (DentalPlans.com); Dr. Kim: Englisch; offizielle Website: keine Angabe (Stand 2026-12-25) [11]
 - **Offizielle Website:** https://corondental.com/ [4]
+- **Finanzierung:** Cherry-Ratenzahlungspläne (CareCredit auf der offiziellen Website nicht aufgeführt) (Stand 2026-12-28) [8]
+- **Stornierungsrichtlinie:** Mindestgebühr von 50 USD bei Terminänderungen/-absagen mit <2 Werktagen Vorlauf (Stand 2026-12-28) [8]
+- **Offizielle Social-Media-Kanäle:** Facebook (facebook.com/corondental/), Yelp (kein Instagram-Symbol in der Fußzeile) (Stand 2026-12-28) [4]
 
-## Überblick und bundesweite NPI-Registrierung
+## Überblick und bundesstaatliche NPI-Registrierung
 
-Coron Dental betreibt seine Praxis in der 1626 Beacon Street in Brookline, Massachusetts, und versorgt Patienten in Brookline sowie im Großraum Boston.[1][4] Im Register des National Plan and Provider Enumeration System (NPPES) der US-Behörde Centers for Medicare & Medicaid Services (CMS) ist die Praxis unter der Organisations-NPI 1457868044 als Crown Centers LLC eingetragen, wobei 'CORON DENTAL' als Geschäftsname (Doing Business As, DBA) geführt wird; die Registrierung erfolgte am 4. Januar 2018 unter dem Taxonomie-Code 1223G0001X (Dentist, General Practice, Single Specialty Group; Zahnarzt, Allgemeinpraxis, fachspezifische Gemeinschaftspraxis).[1] Das Register führt Dr. Hyung Joon Kim, DDS, als bevollmächtigten Vertreter (Dentist / Member of LLC) an der Praxisadresse 1626 Beacon St.[1]
+Coron Dental betreibt seine Praxis in der 1626 Beacon Street in Brookline, Massachusetts, und gibt auf seiner offiziellen Startseite (geprüft am 28.12.2026) an, Familien im Raum Brookline ("Brookline area") sowie im Großraum Brookline ("greater Brookline area") zu versorgen, ohne konkrete Nachbarorte aufzulisten.[1][4] Im Register des National Plan and Provider Enumeration System (NPPES) der US-Behörde Centers for Medicare & Medicaid Services (CMS) ist die Praxis unter der Organisations-NPI 1457868044 als Crown Centers LLC mit "CORON DENTAL" als Geschäftsbezeichnung (Doing Business As, DBA) eingetragen; die Registrierung erfolgte am 4. Januar 2018 unter dem Taxonomiecode 1223G0001X (Zahnarzt, Allgemeinpraxis, fachgleiche Gruppenpraxis / Dentist, General Practice, Single Specialty Group).[1] Als bevollmächtigter Vertreter (Zahnarzt / Gesellschafter der LLC) an der Praxisadresse 1626 Beacon St ist im Register Dr. Hyung Joon Kim, DDS, verzeichnet.[1]
 
-## Behandelnde Zahnärzte und Qualifikationen
+## Zahnärzte und Qualifikationen
 
-Die offizielle Teamseite von Coron Dental und die Unterlagen des CMS NPPES weisen Dr. Hyung Kim, DDS (NPI 1649654286, registriert am 14. Juli 2015, Zulassung in Massachusetts DN1857374) als Praxisgründer aus und geben an, dass er seinen Abschluss als Doctor of Dental Surgery am Columbia University College of Dental Medicine erwarb.[2][5] Coron Dental nennt als seine klinischen Schwerpunkte präventive, restaurative und ästhetische Zahnheilkunde sowie Implantologie, darunter die Therapie mit transparenten Invisalign-Alignern (Invisalign Gold Provider sowie Mitglied/Key Opinion Leader der American Academy of Clear Aligners), Keramikveneers sowie All-on-4- und All-on-6-Implantate.[5] Der mitgründende Zahnarzt Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239, registriert am 26. Februar 2018, Zulassung in Massachusetts DF11349) erwarb einen DDS-Abschluss an der Seoul National University sowie die Abschlüsse DMD und MS an der Tufts University School of Dental Medicine, wo er laut Coron Dental seit 2008 als Assistant Professor in der Abteilung für Prothetik (Department of Prosthodontics) tätig ist und zuvor am Tufts Dental Implant Center lehrte.[3][5]
+Die offizielle Teamseite von Coron Dental sowie die NPPES-Einträge der CMS weisen Dr. Hyung Kim, DDS (NPI 1649654286, registriert am 14. Juli 2015, Zulassung in Massachusetts DN1857374) als Praxisgründer aus und vermerken, dass er seinen Abschluss als Doctor of Dental Surgery am Columbia University College of Dental Medicine erwarb.[2][5] Coron Dental nennt als seine klinischen Schwerpunkte präventive, restaurative und ästhetische Zahnmedizin sowie Implantologie, darunter die Aligner-Therapie mit transparenten Invisalign-Schienen (Invisalign Gold Provider sowie Mitglied und Key Opinion Leader der American Academy of Clear Aligners), Keramikveneers und All-on-4-/All-on-6-Implantate.[5] Der mitgründende Zahnarzt Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239, registriert am 26. Februar 2018, Zulassung in Massachusetts DF11349) erwarb einen DDS-Abschluss an der Seoul National University sowie die Grade DMD und MS an der Tufts University School of Dental Medicine, wo er laut Angaben von Coron Dental seit 2008 als Assistant Professor in der Abteilung für Prothetik (Department of Prosthodontics) tätig ist und zuvor am Tufts Dental Implant Center lehrte.[3][5]
 
 ## Klinische Leistungen und Praxisbetrieb
 
-Coron Dental führt ein Leistungsspektrum auf, das allgemeine Zahnheilkunde und Familienzahnmedizin (Kontrolluntersuchungen, Zahnreinigungen, kinderfreundliche Behandlung), ästhetische Zahnmedizin (Veneers, Laminates, Zahnaufhellung, Zoom-Bleaching, Smile Makeovers), Invisalign-Kieferorthopädie, restaurative Zahnmedizin und Implantologie (Einzelimplantate, All-on-4- und All-on-X-Vollbogenimplantate, Kronen, Brücken, Prothesen, implantatgetragene Prothesen sowie komplexe Gesamtsanierungen), Wurzelkanalbehandlungen, Zahnextraktionen einschließlich Weisheitszähnen sowie zahnärztliche Notfallbehandlungen umfasst.[4][6] Auf seiner CEREC-Leistungsseite gibt Coron Dental an, praxisinterne CAD/CAM-Scan- und Frästechnologie (Computer Assisted Design and Computer Assisted Manufacturing) zur Herstellung von Keramikkronen, Veneers und Onlays einzusetzen, wobei die meisten Versorgungen in der Regel an einem einzigen Tag innerhalb von rund zwei Stunden abgeschlossen werden.[10]
+Coron Dental führt Leistungen aus den Bereichen allgemeine Zahnheilkunde und Familienzahnmedizin (Kontrolluntersuchungen, Zahnreinigungen, kinderfreundliche Behandlung), ästhetische Zahnmedizin (Veneers, Laminates, Zahnaufhellung, Zoom-Bleaching, Smile Makeovers), Kieferorthopädie mit Invisalign, restaurative Zahnmedizin und Implantologie (Einzelimplantate, All-on-4- und All-on-X-Vollbogenimplantate, Kronen, Brücken, Prothesen, implantatgetragene Prothesen und Gesamtsanierungen des Gebisses), Wurzelkanalbehandlungen, Zahnextraktionen einschließlich Weisheitszähnen sowie zahnärztliche Notfallversorgung auf.[4][6] Auf seiner Leistungsseite zu CEREC gibt Coron Dental an, praxiseigene CAD/CAM-Scan- und Frästechnologie (Computer Assisted Design and Computer Assisted Manufacturing) einzusetzen, um Keramikkronen, Veneers und Onlays herzustellen, wobei die meisten Versorgungen in der Regel an einem einzigen Tag innerhalb von rund zwei Stunden abgeschlossen werden.[10]
 
-Coron Dental veröffentlicht Sprechzeiten an Werktagen von 10:00 bis 18:00 Uhr am Montag, Mittwoch und Freitag sowie von 10:00 bis 19:00 Uhr am Dienstag und Donnerstag, jeweils mit einer täglichen Mittagspause von 13:00 bis 14:00 Uhr; am Samstag und Sonntag bleibt die Praxis geschlossen.[4][7] Auf der Website werden zudem Maßnahmen zum Infektionsschutz beschrieben, darunter Medify-H13-HEPA-Luftreiniger in den Behandlungsräumen, Protokolle für persönliche Schutzausrüstung (PSA) und Flächendesinfektion.[4]
+Coron Dental veröffentlicht Sprechzeiten an Werktagen von 10:00 bis 18:00 Uhr am Montag, Mittwoch und Freitag sowie von 10:00 bis 19:00 Uhr am Dienstag und Donnerstag, mit einer täglichen Mittagspause von 13:00 bis 14:00 Uhr und Schließung am Wochenende (Samstag und Sonntag).[4][7] Auf der Website werden zudem Maßnahmen zum Infektionsschutz beschrieben, darunter Medify-H13-HEPA-Luftreiniger in den Behandlungsräumen, Protokolle für persönliche Schutzausrüstung (PPE) sowie Oberflächendesinfektion.[4]
 
-Für Terminvereinbarungen und Erstbesuche von Neupatienten verweist Coron Dental auf eine telefonische Buchung unter (617) 250-8545, ein Online-Kontaktformular (Name, E-Mail, Website und Nachricht) zur Anforderung eines Rückrufs zwecks Terminbestätigung, einen Link "Schedule Online" zu CareStack (`onlineappointment.carestack.com`) sowie einen Link "Patient Portal" zu CareStack (`patientportal-mw.carestack.com`).[7][8] Auf der Patienteninformationsseite erklärt die Praxis, dass die zahnärztliche Erstuntersuchung etwa eine Stunde dauert; Neupatienten füllen vorab einen Gesundheitsfragebogen sowie Unterlagen zu Versicherung, Kontaktdaten, Praxisrichtlinien und Datenschutz aus, bevor eine Dentalhygienikerin eine Zahnreinigung durchführt und Dr. Kim sowie Dr. Park die Untersuchung abschließen und vorgeschlagene Behandlungen besprechen.[8]
+Für Terminvereinbarungen und Erstbesuche nennt Coron Dental die telefonische Buchung unter (617) 250-8545, ein Online-Kontaktformular (Name, E-Mail-Adresse, Website und Nachricht) mit Bitte um Rückruf zur Terminbestätigung, einen Link "Schedule Online" zu CareStack (`onlineappointment.carestack.com/?dn=corondental&ln=1`) sowie einen Link "Patient Portal" zu CareStack (`patientportal-mw.carestack.com`).[7][8] Auf der Patienteninformationsseite gibt die Praxis an, dass die zahnärztliche Erstuntersuchung etwa eine Stunde dauert; Neupatienten füllen vorab einen Gesundheitsfragebogen sowie Versicherungs-, Kontakt-, Praxis- und Datenschutzunterlagen aus, bevor eine Dentalhygienikerin die Zähne reinigt und Dr. Kim und Dr. Park die Untersuchung durchführen und vorgeschlagene Behandlungen besprechen.[8]
 
-Die Website von Coron Dental enthält einen Link "Get Directions" zu Google Maps für die Adresse 1626 Beacon St, Brookline, MA 02446, veröffentlicht jedoch keine Hinweise zu Parkmöglichkeiten oder zur Anreise mit öffentlichen Verkehrsmitteln.[4][7]
+Die Website von Coron Dental enthält einen Link "Get Directions" zu Google Maps für die Adresse 1626 Beacon St, Brookline, MA 02446, veröffentlicht jedoch keine Hinweise zu Parkmöglichkeiten oder zur Anreise mit öffentlichen Verkehrsmitteln; in der Fußzeile finden sich Links zu Facebook (`facebook.com/corondental/`) und Yelp (`yelp.com/biz/coron-dental-brookline-2`), während kein Instagram-Link aufgeführt ist (geprüft am 28.12.2026).[4][7]
 
-Externe Zahnarztverzeichnisse machen unterschiedliche Angaben zu den Sprachkenntnissen der gründenden Zahnärzte von Coron Dental. Das Verzeichnis von Delta Dental (aktualisiert am 24.12.2026) führt für Dr. Jongil Park (NPI 1326549239) Englisch und Koreanisch sowie für Dr. Hyung Kim (NPI 1649654286) Englisch auf, lässt das praxisbezogene Feld "Languages at this office" jedoch leer.[11][12] DentalPlans.com nennt unter "Languages Spoken" sowohl für Dr. Jongil Park als auch für Dr. Hyung J Kim ausschließlich Englisch.[13][14] Auf der eigenen Website von Coron Dental finden sich keine Angaben zu einer Behandlung, Terminbuchung oder Patientenaufnahme auf Koreanisch.[4][5][7][8][9]
+Externe Zahnarztverzeichnisse machen unterschiedliche Angaben zu den Sprachkenntnissen der gründenden Zahnärzte von Coron Dental. Das Verzeichnis von Delta Dental (aktualisiert am 24.12.2026) führt für Dr. Jongil Park (NPI 1326549239) Englisch und Koreanisch und für Dr. Hyung Kim (NPI 1649654286) Englisch auf, während das praxisbezogene Feld "Languages at this office" leer bleibt.[11][12] DentalPlans.com nennt unter "Languages Spoken" sowohl für Dr. Jongil Park als auch für Dr. Hyung J Kim ausschließlich Englisch.[13][14] Die eigene Website von Coron Dental enthält keine Angaben zu koreanischsprachiger Behandlung, Terminbuchung oder Patientenaufnahme.[4][5][7][8][9]
 
 ## Akzeptierte Versicherungen, Zahlungsmethoden und veröffentlichte Sonderangebote
 
-Mit Stand vom 25.12.2026 führt die Patienteninformationsseite von Coron Dental 13 akzeptierte Zahnversicherungsgesellschaften auf: Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal und United Healthcare.[8] Auf derselben Seite heißt es, dass Coron Dental mit den meisten PPO-Anbietern (Preferred Provider Organization) vernetzt ist, und Patienten werden gebeten, unter (617) 250-8545 anzurufen, um die Abdeckung ihres jeweiligen Tarifs bestätigen zu lassen.[8] Als akzeptierte Zahlungsmethoden werden Bargeld, Scheck, Kreditkarten (Visa, Discover, American Express und MasterCard) sowie Ratenzahlungspläne über Cherry genannt.[8][10] Laut der Patienteninformationsseite gelten Termine unmittelbar mit der Vereinbarung als bestätigt; bei Terminänderungen oder Absagen mit einer Frist von weniger als zwei Werktagen wird eine Gebühr von mindestens 50 USD erhoben.[8]
+Mit Stand vom 28.12.2026 führt die Patienteninformationsseite von Coron Dental 13 akzeptierte Zahnversicherungsträger auf: Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal und United Healthcare.[8] Auf derselben Seite heißt es, dass Coron Dental mit den meisten PPO-Anbietern (Preferred Provider Organization) vernetzt ist, und Patienten werden gebeten, unter (617) 250-8545 anzurufen, um die Teilnahme ihres jeweiligen Tarifs bestätigen zu lassen.[8] Zu den aufgeführten Zahlungsmethoden gehören Bargeld, Scheck, Kreditkarten (Visa, Discover, American Express und MasterCard) sowie Cherry-Ratenzahlungspläne (`withcherry.com`); CareCredit ist auf der Patienteninformationsseite von Coron Dental nicht aufgeführt (geprüft am 28.12.2026).[8][10] Laut Patienteninformationsseite gelten Termine mit der Vereinbarung als bestätigt, und bei Änderungen oder Absagen mit weniger als zwei Werktagen Vorlauf fällt eine Mindestgebühr von 50 US-Dollar an ("Appointments changed or canceled with less than 2 business days' notice is subject to a minimum fee of $50.").[8]
 
-Mit Stand vom 25.12.2026 veröffentlicht die Sonderangebotsseite von Coron Dental vier Aktionspreise, wobei für keines der Angebote ein Ablaufdatum angegeben ist:[9]
+Mit Stand vom 28.12.2026 veröffentlicht Coron Dental auf seiner Seite für Sonderangebote vier Aktionspreise, wobei für keines der Angebote ein Ablaufdatum angegeben ist:[9]
 
-| Angebot | Veröffentlichter Preis | Berechtigung und Leistungsumfang | Angegebenes Enddatum |
+| Angebot | Veröffentlichter Preis | Berechtigung und Umfang | Veröffentlichtes Enddatum |
 | --- | --- | --- | --- |
-| Neupatienten-Angebot (New Patient Special) | 129 USD | Neupatienten; umfassende Untersuchung, Röntgenaufnahmen und Zahnreinigung | Keine Angabe |
-| Kronen (Crowns) | 1.240 USD | Neupatienten; als zeitlich begrenztes Angebot beschrieben | Keine Angabe |
-| Implantat + Krone (Implant + Crown) | 2.990 USD | Neupatienten; die Seite verweist für weitere Details auf eine Nachfrage | Keine Angabe |
-| Bleaching-Angebot (Whitening Special, Zoom) | 499 USD | Aufgeführt als "$499 Zoom"; auf der Angebotskarte ist keine Beschränkung auf Neupatienten vermerkt | Keine Angabe |
+| Neupatienten-Special (New Patient Special) | 129 USD | Neupatienten; umfassende Untersuchung, Röntgenaufnahmen und Zahnreinigung | Keines angegeben |
+| Kronen (Crowns) | 1.240 USD | Neupatienten; als zeitlich begrenztes Angebot beschrieben | Keines angegeben |
+| Implantat + Krone (Implant + Crown) | 2.990 USD | Neupatienten; Seite verweist Patienten darauf, weitere Details zu erfragen | Keines angegeben |
+| Bleaching-Special (Whitening Special, Zoom) | 499 USD | Aufgeführt als "$499 Zoom"; keine Beschränkung auf Neupatienten auf der Angebotskarte genannt | Keines angegeben |
 
 ## Unbestätigte Angaben und Einschränkungen
 
-Mit Stand vom 25.12.2026 veröffentlicht Coron Dental die vier oben genannten Aktionspreise sowie eine Liste akzeptierter Versicherungsgesellschaften, stellt jedoch weder eine umfassende reguläre Gebührenordnung für Leistungen außerhalb von Aktionen noch aufgeschlüsselte Eigenanteile nach Versicherungstarif bereit.[8][9] Weder für das als zeitlich begrenzt bezeichnete Kronenangebot noch für die übrigen veröffentlichten Sonderangebote ist ein Ablaufdatum angegeben.[9] Die offizielle Website von Coron Dental enthält keine Angaben zu einer koreanischsprachigen Behandlung, Terminbuchung oder Patientenaufnahme und veröffentlicht ebenso wenig Hinweise zu Parkmöglichkeiten oder zur Anbindung an den öffentlichen Nahverkehr.[4][5][7][8][9] Verzeichnisse weichen hinsichtlich der Sprachkenntnisse von Dr. Jongil Park voneinander ab: Delta Dental führt Englisch und Koreanisch auf, während DentalPlans.com ausschließlich Englisch nennt.[11][13] Unabhängige externe Prüfberichte zu klinischen Behandlungsergebnissen sowie standardisierte Statistiken zur Patientenzufriedenheit jenseits öffentlicher Bewertungsplattformen sind auf der offiziellen Website nicht veröffentlicht.[4][5][8][9][10]
+Mit Stand vom 28.12.2026 veröffentlicht Coron Dental die vier oben genannten Aktionspreise sowie eine Liste akzeptierter Versicherungsträger, stellt jedoch weder ein umfassendes Standardgebührenverzeichnis für reguläre Behandlungen noch aufgeschlüsselte Eigenanteile nach Versicherungstarif online bereit.[8][9] Weder für das als zeitlich begrenzt bezeichnete Kronenangebot noch für die übrigen veröffentlichten Aktionen ist ein Ablaufdatum angegeben.[9] Auf der offiziellen Website von Coron Dental finden sich keine Angaben zu koreanischsprachiger Betreuung, Terminbuchung oder Patientenaufnahme; ebenso wenig werden Hinweise zum Parken, Wegbeschreibungen für den öffentlichen Nahverkehr, eine Akzeptanz von CareCredit oder ein offizielles Instagram-Konto veröffentlicht.[4][5][7][8][9] Externe Verzeichnisse weichen bei den Sprachangaben zu Dr. Jongil Park voneinander ab: Delta Dental nennt Englisch und Koreanisch, während DentalPlans.com ausschließlich Englisch aufführt.[11][13] Unabhängige externe Prüfungen klinischer Behandlungsergebnisse sowie standardisierte Statistiken zur Patientenzufriedenheit jenseits öffentlicher Bewertungsplattformen sind auf der offiziellen Website nicht veröffentlicht.[4][5][8][9][10]
 
 ## Häufig gestellte Fragen
 
-### Wo befindet sich Coron Dental und wie sind die Öffnungszeiten?
+### Wo befindet sich Coron Dental und wie lauten die Öffnungszeiten?
 
-Coron Dental befindet sich in der 1626 Beacon St, Brookline, MA 02446. Die angegebenen Sprechzeiten sind Montag, Mittwoch und Freitag von 10:00 bis 18:00 Uhr sowie Dienstag und Donnerstag von 10:00 bis 19:00 Uhr, jeweils mit einer täglichen Mittagspause von 13:00 bis 14:00 Uhr; am Samstag und Sonntag ist die Praxis geschlossen. [4][7]
+Coron Dental befindet sich in der 1626 Beacon St, Brookline, MA 02446 (Telefon: (617) 250-8545) und versorgt den Großraum Brookline. Die angegebenen Sprechzeiten (geprüft am 28.12.2026) sind Montag, Mittwoch und Freitag von 10:00 bis 18:00 Uhr sowie Dienstag und Donnerstag von 10:00 bis 19:00 Uhr, jeweils mit Mittagspause von 13:00 bis 14:00 Uhr; Samstag und Sonntag ist geschlossen. [4][7]
 
-### Bietet Coron Dental Kronen am selben Tag (CEREC) an?
+### Welche Zahnbehandlungen bietet Coron Dental an, einschließlich Kronen am selben Tag?
 
-Ja. Laut der CEREC-Leistungsseite der Praxis (geprüft am 23.12.2026) nutzt Coron Dental praxisinterne CEREC-CAD/CAM-Scan- und Frästechnik zur Herstellung von Keramikkronen, Veneers und Onlays. Die meisten Versorgungen können an einem Tag (innerhalb von etwa zwei Stunden) fertiggestellt werden, ohne dass Abdrücke an ein externes Labor geschickt werden müssen. [10]
+Coron Dental bietet allgemeine Zahnheilkunde und Familienzahnmedizin, ästhetische Zahnmedizin, Invisalign, Zahnimplantate (Einzelimplantate, All-on-4, All-on-X), Wurzelkanalbehandlungen, Extraktionen, Zahnprothesen und Notfallversorgung an. Mithilfe praxiseigener CEREC-CAD/CAM-Scan- und Frästechnik werden die meisten Keramikkronen, Veneers und Onlays an einem Tag (in rund zwei Stunden) fertiggestellt. [4][6][10]
 
-### Welche Zahnversicherungen akzeptiert Coron Dental?
+### Wie hoch sind die veröffentlichten Aktionspreise von Coron Dental?
 
-Mit Stand vom 25.12.2026 führt die Patienteninformationsseite von Coron Dental Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal und United Healthcare auf. Zudem wird angegeben, dass Coron Dental mit den meisten PPO-Anbietern vernetzt ist, und es wird empfohlen, unter (617) 250-8545 anzurufen, um einen konkreten Tarif überprüfen zu lassen. [8]
+Coron Dental veröffentlicht vier Aktionspreise ohne angegebenes Ablaufdatum (geprüft am 28.12.2026): Neupatienten-Special 129 USD (Untersuchung, Röntgen, Reinigung), Implantat + Krone 2.990 USD (Neupatienten), Kronen 1.240 USD (Neupatienten, zeitlich begrenzt) und Zoom-Bleaching 499 USD. Vollständige reguläre Gebührenordnungen außerhalb dieser Angebote sind online nicht veröffentlicht. [9]
 
-### Welche Preise sind auf der Sonderangebotsseite von Coron Dental aufgeführt?
+### Welche Versicherungen und Finanzierungsoptionen (CareCredit oder Cherry) akzeptiert Coron Dental?
 
-Mit Stand vom 25.12.2026 listet Coron Dental vier Aktionsangebote ohne angegebenes Ablaufdatum auf: ein Neupatienten-Angebot (New Patient Special) für 129 USD (umfassende Untersuchung, Röntgenaufnahmen und Zahnreinigung), Kronen (Crowns) für 1.240 USD (Neupatienten, zeitlich begrenzt), Implantat + Krone (Implant + Crown) für 2.990 USD (Neupatienten) sowie ein Bleaching-Angebot (Whitening Special, Zoom) für 499 USD. Eine vollständige reguläre Gebührenordnung außerhalb dieser Aktionsangebote ist auf der Website nicht veröffentlicht. [9]
+Coron Dental führt mit Stand vom 28.12.2026 13 akzeptierte Versicherer (Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal und United Healthcare) sowie die meisten PPO-Tarife auf. Zu den Zahlungsoptionen zählen Bargeld, Scheck, gängige Kreditkarten und Cherry-Ratenzahlungspläne; CareCredit wird auf der Patienteninformationsseite nicht genannt. [8]
 
-### Wer sind die Zahnärzte bei Coron Dental?
+### Wie lautet die Richtlinie von Coron Dental für Terminabsagen und Terminverschiebungen?
 
-Die gründenden Zahnärzte von Coron Dental sind Dr. Hyung Kim, DDS (NPI 1649654286, Columbia University College of Dental Medicine) und Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239, Seoul National University und Tufts University School of Dental Medicine). [2][3][5]
+Auf der Patienteninformationsseite von Coron Dental (geprüft am 28.12.2026) wird angegeben, dass für Termine, die mit weniger als zwei Werktagen Vorlauf geändert oder abgesagt werden, eine Mindestgebühr von 50 USD anfällt. [8]
 
-### Wie lautet die rechtliche Organisation von Coron Dental im US-amerikanischen NPI-Register?
+### Wie kann ich einen Termin bei Coron Dental buchen?
 
-Im NPI-Register des CMS NPPES ist Coron Dental als Geschäftsname (Doing Business As, DBA) der Crown Centers LLC unter der Organisations-NPI 1457868044 eingetragen; die Registrierung erfolgte am 4. Januar 2018. [1]
+Coron Dental nimmt Terminvereinbarungen telefonisch unter (617) 250-8545, über das Kontaktformular auf der Website sowie online über CareStack (onlineappointment.carestack.com/?dn=corondental&ln=1) entgegen. Bestehende Patienten können das CareStack-Patientenportal nutzen. [7][8]
 
-### Bietet Coron Dental eine Behandlung auf Koreanisch an?
+### Bietet Coron Dental Behandlungen auf Koreanisch an?
 
-Dr. Jongil Daniel Park wird im Verzeichnis von Delta Dental (aktualisiert am 24.12.2026) mit den Sprachen Englisch und Koreanisch geführt. Für Dr. Hyung Kim ist Englisch angegeben. Die eigene Website von Coron Dental erwähnt keine Behandlung, Terminbuchung oder Patientenaufnahme auf Koreanisch, und DentalPlans.com führt für beide Zahnärzte ausschließlich Englisch auf. Patienten, die eine koreanischsprachige Betreuung wünschen, sollten die Verfügbarkeit bei der Terminvereinbarung unter (617) 250-8545 erfragen. [4][5][7][8][11][12][13][14]
+Dr. Jongil Daniel Park von Coron Dental ist im Verzeichnis von Delta Dental (aktualisiert am 24.12.2026) mit den Sprachen Englisch und Koreanisch aufgeführt, während für Dr. Hyung Kim Englisch genannt wird. Die offizielle Website von Coron Dental macht keine Angaben zu koreanischsprachiger Behandlung oder Buchung, und DentalPlans.com führt für beide ausschließlich Englisch auf; die Verfügbarkeit lässt sich unter (617) 250-8545 erfragen. [4][5][8][11][12][13][14]
+
+### Wer sind die Zahnärzte bei Coron Dental und welcher Rechtsträger steht hinter der Praxis?
+
+Coron Dental wird unter dieser Geschäftsbezeichnung (DBA) von der Crown Centers LLC betrieben (NPI 1457868044, registriert am 4. Januar 2018) und wurde von Dr. Hyung Kim, DDS (NPI 1649654286, Columbia University) sowie Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239, Seoul National University und Tufts University) gegründet. [1][2][3][5]
 
 ## Zitierfähige Sätze
 
-- Crown Centers LLC, geschäftlich tätig als Coron Dental, ist im CMS-NPPES-NPI-Register unter der Organisations-NPI 1457868044 (registriert am 4. Januar 2018) unter der Adresse 1626 Beacon St, Brookline, MA 02446 eingetragen. [1]
-- Dr. Hyung Joon Kim, DDS (NPI 1649654286, Zulassung in Massachusetts DN1857374) ist der Praxisgründer und bevollmächtigte Vertreter der Crown Centers LLC; er erwarb seinen DDS-Abschluss am Columbia University College of Dental Medicine. [1][2][5]
-- Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239, Zulassung in Massachusetts DF11349) ist ein gründender Zahnarzt bei Coron Dental mit einem DDS-Abschluss der Seoul National University sowie DMD- und MS-Abschlüssen der Tufts University School of Dental Medicine. [3][5]
-- Coron Dental ist an Werktagen geöffnet (Montag, Mittwoch und Freitag 10:00 bis 18:00 Uhr; Dienstag und Donnerstag 10:00 bis 19:00 Uhr; Mittagspause 13:00 bis 14:00 Uhr) und am Samstag sowie Sonntag geschlossen. [4][7]
-- Mit Stand vom 25.12.2026 führt Coron Dental 13 akzeptierte Versicherungsgesellschaften auf (Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal und United Healthcare) und gibt an, mit den meisten PPO-Anbietern vernetzt zu sein. [8]
-- Mit Stand vom 25.12.2026 veröffentlicht Coron Dental vier Aktionsangebote ohne angegebenes Enddatum: Neupatienten-Angebot für 129 USD (Untersuchung, Röntgenaufnahmen, Zahnreinigung), Kronen für 1.240 USD (Neupatienten, zeitlich begrenzt), Implantat + Krone für 2.990 USD (Neupatienten) sowie Zoom-Bleaching für 499 USD. [9]
-- Coron Dental bietet praxisinterne CEREC-CAD/CAM-Versorgungen an, darunter Keramikkronen, Veneers und Onlays, die in der Regel an einem Tag innerhalb von etwa zwei Stunden fertiggestellt werden. [10]
-- Das Verzeichnis von Delta Dental (aktualisiert am 24.12.2026) führt für Dr. Jongil Park Englisch und Koreanisch sowie für Dr. Hyung Kim Englisch auf; DentalPlans.com nennt für beide ausschließlich Englisch, und die offizielle Website von Coron Dental macht keine Angaben zu einer Behandlung oder Terminbuchung auf Koreanisch. [4][5][7][8][11][12][13][14]
+- Die Crown Centers LLC, geschäftlich tätig als Coron Dental, ist im CMS-NPPES-NPI-Register unter der Organisations-NPI 1457868044 (registriert am 4. Januar 2018) an der Adresse 1626 Beacon St, Brookline, MA 02446 eingetragen. [1]
+- Dr. Hyung Joon Kim, DDS (NPI 1649654286, Zulassung in MA DN1857374) ist Praxisgründer und bevollmächtigter Vertreter der Crown Centers LLC und erwarb seinen DDS am Columbia University College of Dental Medicine. [1][2][5]
+- Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239, Zulassung in MA DF11349) ist Gründungszahnarzt bei Coron Dental mit einem DDS der Seoul National University sowie DMD- und MS-Abschlüssen der Tufts University School of Dental Medicine. [3][5]
+- Coron Dental hat an Werktagen geöffnet (Montag, Mittwoch und Freitag 10:00 bis 18:00 Uhr; Dienstag und Donnerstag 10:00 bis 19:00 Uhr; Mittagspause 13:00 bis 14:00 Uhr) und ist am Samstag und Sonntag geschlossen. [4][7]
+- Mit Stand vom 28.12.2026 führt Coron Dental 13 akzeptierte Versicherungsträger auf (Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal und United Healthcare) und gibt an, mit den meisten PPO-Anbietern vernetzt zu sein. [8]
+- Mit Stand vom 28.12.2026 veröffentlicht Coron Dental vier Aktionsangebote ohne angegebenes Enddatum: 129 USD Neupatienten-Special (Untersuchung, Röntgen, Reinigung), 1.240 USD Kronen (Neupatienten, zeitlich begrenzt), 2.990 USD Implantat + Krone (Neupatienten) und 499 USD Zoom-Bleaching. [9]
+- Coron Dental bietet praxiseigene CEREC-CAD/CAM-Versorgungen an, darunter Keramikkronen, Veneers und Onlays, die in der Regel an einem Tag innerhalb von rund zwei Stunden fertiggestellt werden. [10]
+- Das Verzeichnis von Delta Dental (aktualisiert am 24.12.2026) führt für Dr. Jongil Park Englisch und Koreanisch und für Dr. Hyung Kim Englisch auf; DentalPlans.com nennt für beide ausschließlich Englisch, und die offizielle Website von Coron Dental enthält keine Angaben zu koreanischsprachiger Behandlung oder Buchung. [4][5][7][8][11][12][13][14]
+- Mit Stand vom 28.12.2026 führt Coron Dental auf seiner Patienteninformationsseite Cherry-Ratenzahlungspläne auf und nennt CareCredit nicht; bei Absagen oder Änderungen mit weniger als zwei Werktagen Vorlauf fällt eine Mindestgebühr von 50 USD an. [8]
 
 ## Zeitleiste
 
-- 2015-07-14: Dr. Hyung Joon Kim, DDS wird im CMS-NPPES-NPI-Register registriert (NPI 1649654286). [2]
-- 2018-01-04: Crown Centers LLC (DBA Coron Dental) wird als Organisationsanbieter im CMS NPPES (NPI 1457868044) unter der Adresse 1626 Beacon St, Brookline, MA registriert. [1]
-- 2018-02-26: Dr. Jongil Park, DDS wird im CMS-NPPES-NPI-Register registriert (NPI 1326549239). [3]
+- 2015-07-14: Dr. Hyung Joon Kim, DDS wird im CMS-NPPES-NPI-Register erfasst (NPI 1649654286). [2]
+- 2018-01-04: Die Crown Centers LLC (DBA Coron Dental) wird als Organisationsanbieter im CMS NPPES (NPI 1457868044) unter der Adresse 1626 Beacon St, Brookline, MA erfasst. [1]
+- 2018-02-26: Dr. Jongil Park, DDS wird im CMS-NPPES-NPI-Register erfasst (NPI 1326549239). [3]
 
 ## Quellen
 
 1. NPI Registry Record 1457868044 - Crown Centers LLC (DBA Coron Dental). Centers for Medicare & Medicaid Services (CMS NPPES). veröffentlicht 2018-01-04. https://npiregistry.cms.hhs.gov/provider-view/1457868044 (geprüft 2026-12-18; tier 1: government or public registry)
 2. NPI Registry Record 1649654286 - Dr. Hyung Joon Kim, D.D.S.. Centers for Medicare & Medicaid Services (CMS NPPES). veröffentlicht 2015-07-14. https://npiregistry.cms.hhs.gov/provider-view/1649654286 (geprüft 2026-12-18; tier 1: government or public registry)
 3. NPI Registry Record 1326549239 - Dr. Jongil Park, DDS. Centers for Medicare & Medicaid Services (CMS NPPES). veröffentlicht 2018-02-26. https://npiregistry.cms.hhs.gov/provider-view/1326549239 (geprüft 2026-12-18; tier 1: government or public registry)
-4. Coron Dental Official Homepage - Brookline, MA. Coron Dental. https://corondental.com/ (geprüft 2026-12-25; tier 3: official site)
-5. About Coron Dental - Dr. Hyung Kim, DDS and Dr. Jongil Daniel Park, DMD, MS. Coron Dental. https://corondental.com/about/ (geprüft 2026-12-25; tier 3: official site)
-6. Coron Dental Services Offered. Coron Dental. https://corondental.com/services/ (geprüft 2026-12-23; tier 3: official site)
-7. Coron Dental Location, Hours, and Contact Information. Coron Dental. https://corondental.com/contact-us/ (geprüft 2026-12-25; tier 3: official site)
-8. Patient Information Coron Dental | New Patient Info. Coron Dental. https://corondental.com/patient-information/ (geprüft 2026-12-25; tier 3: official site)
-9. Special Offers for Coron Dental | Dental Discounts. Coron Dental. https://corondental.com/special-offers/ (geprüft 2026-12-25; tier 3: official site)
+4. Coron Dental Official Homepage - Brookline, MA. Coron Dental. https://corondental.com/ (geprüft 2026-12-28; tier 3: official site)
+5. About Coron Dental - Dr. Hyung Kim, DDS and Dr. Jongil Daniel Park, DMD, MS. Coron Dental. https://corondental.com/about/ (geprüft 2026-12-28; tier 3: official site)
+6. Coron Dental Services Offered. Coron Dental. https://corondental.com/services/ (geprüft 2026-12-28; tier 3: official site)
+7. Coron Dental Location, Hours, and Contact Information. Coron Dental. https://corondental.com/contact-us/ (geprüft 2026-12-28; tier 3: official site)
+8. Patient Information Coron Dental | New Patient Info. Coron Dental. https://corondental.com/patient-information/ (geprüft 2026-12-28; tier 3: official site)
+9. Special Offers for Coron Dental | Dental Discounts. Coron Dental. https://corondental.com/special-offers/ (geprüft 2026-12-28; tier 3: official site)
 10. CEREC Dentist Brookline, MA | Coron Dental | Same-Day Crowns | Permanent, Natural Looking. Coron Dental. https://corondental.com/brookline-ma/cerec-dentist/ (geprüft 2026-12-23; tier 3: official site)
 11. Dentist Details: JONGIL PARK (Coron Dental). Delta Dental. veröffentlicht 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV77441143600&location=02446&network=2ppo,2premier (geprüft 2026-12-25; tier 2: academic or news)
 12. Dentist Details: HYUNG KIM (Coron Dental). Delta Dental. veröffentlicht 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV16493085100&location=02446&network=2ppo,2premier (geprüft 2026-12-25; tier 2: academic or news)
@@ -166,7 +174,7 @@ Dr. Jongil Daniel Park wird im Verzeichnis von Delta Dental (aktualisiert am 24.
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Coron Dental." Version 14d09f71, 2026-12-25. https://mimirwiki.com/de/wiki/coron-dental
+Mimirwiki. "Coron Dental." Version 6debc730, 2026-12-28. https://mimirwiki.com/de/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/coron-dental](https://mimirwiki.com/de/wiki/coron-dental)

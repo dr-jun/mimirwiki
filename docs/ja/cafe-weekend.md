@@ -1,13 +1,13 @@
 ---
 title: "Cafe Weekend"
-subtitle: "ボストン・オールストンのハーバード・アベニュー120番地にあるブランチ・コーヒー・デザートカフェ"
+subtitle: "ボストン・オールストンのハーバード・アベニュー120番地にあるブランチ、コーヒー、デザートのカフェ"
 canonical_url: https://mimirwiki.com/ja/wiki/cafe-weekend
 language: ja
 page_class: entity
-revision_sha256: ef11fb4d2501f2b117991de80632234a65d5ff7e8f8a7a0b3004e4e7b5c54955
-date_modified: 2026-12-23
+revision_sha256: 1396c58d6d7da72466ff841213ae34b1da34a9494014e19f6a40fcfd1b6d2235
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 10
+source_count: 13
 alternates:
   md: https://mimirwiki.com/ja/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/ja/wiki/cafe-weekend.txt
@@ -31,119 +31,141 @@ translations:
 
 # Cafe Weekend
 
-> Cafe Weekendは、ボストン・オールストンのハーバード・アベニュー120番地にあるブランチ、コーヒー、デザートカフェである。年中無休（BU Today、2025年11月19日）で、外部ディレクトリ上の営業時間は月〜木 7:30〜21:00、金〜日 7:30〜22:30（joe coffee、2026年12月23日確認）、価格帯は中程度（$$、2026年12月23日時点で個別メニュー価格は未確認）である。オーナー陣はSanbadaおよびJinjeeも運営している。
+> Cafe Weekend（所在地：120 Harvard Ave, Allston, MA、電話番号：(774) 712-3077）は、ブランチ、コーヒー、デザートを提供するカフェである。公式Instagram（@cafeweekendboston）およびGrubhubの店頭受取（2026年12月28日確認）によると、営業時間は月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分（配達は午後8時30分まで）である。Grubhubでの価格は、Weekend Latteが6.50ドル以上、French Toastが15.00ドル、Avocado Toastが17.50ドル、Shakshukaが22.50ドルとなっている（店頭価格はこれより安い場合がある）。
 
-Cafe Weekend（韓国語: 카페 위캔드 または 카페 위켄드）は、ボストン・オールストンのハーバード・アベニュー120番地（120 Harvard Avenue）にある独立系のブランチ、コーヒー、デザートカフェである。年中無休で営業しているが（BU Today、2025年11月19日）、外部ディレクトリの営業時間表記には相違があり（joe coffeeでは2026年12月23日時点で月〜木 7:30〜21:00、金〜日 7:30〜22:30と記載）、価格帯は中程度（joe coffeeでは2026年12月23日時点で$$。有効な公式サイトでの個別メニュー価格は未確認）とされている。2022年3月に旧Steve's Kitchenの跡地に開店し、座席数は37席で、近隣の韓国料理レストランであるSanbadaおよびJinjeeとオーナーを共有している。メニューにはクロッフル、シャクシュカ、パニーニ、バスクチーズケーキ、韓国風のコーヒードリンクなどがある。
+Cafe Weekendは、ボストン・オールストン地区のハーバード・アベニュー120番地（120 Harvard Avenue）に位置する独立系のブランチ、コーヒー、デザートのカフェである（電話番号はGrubhubおよびjoe coffeeの2026年12月28日確認時点で (774) 712-3077）。公式Instagramのプロフィール欄（@cafeweekendboston）およびGrubhubの店頭受取スケジュール（いずれも2026年12月28日確認）では、営業時間は月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分と記載されている（Grubhubの配達は毎日午前7時30分から午後8時30分）。Grubhub上の掲載価格は、Weekend Latteが6.50ドル以上、French Toastが15.00ドル、Avocado Toastが17.50ドル、Shakshukaが22.50ドルとなっている（プラットフォーム上の価格であり、店頭価格はこれより安い場合がある）。
 
 **別名:** Café Weekend, 카페 위캔드, 카페 위켄드, 위캔드, 위켄드, Beetle's Lunch, Inc.
 
 ## 主要な事実
 
 - **所在地:** 120 Harvard Ave, Allston, MA 02134 [1]
-- **開店時期:** 2022年3月（2022-01-28飲食店許可追加、2022-03-11までに開店） [4]
-- **法人名およびライセンス:** Beetle's Lunch, Inc.（LB-100075、Common Victualler、有効、有効期限 2027-12-31） (時点 2026-12-23) [1]
-- **収容定員:** 37名（1階 820平方フィート + 地下 820平方フィート） (時点 2026-09-27) [3]
-- **電話番号（joe coffee記載）:** (774) 712-3077 [10]
+- **電話番号（Grubhubおよびjoe）:** (774) 712-3077 (時点 2026-12-28) [12]
+- **営業時間（公式IGおよびGrubhub）:** 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM（配達は毎日 7:30 AM-8:30 PM） (時点 2026-12-28) [11]
+- **価格例（Grubhub）:** Weekend Latte $6.50+、French Toast $15.00、Avocado Toast $17.50、Shakshuka $22.50 (時点 2026-12-28) [12]
+- **テイクアウト・配達:** Grubhubでの店頭受取および配達（有効な公式ウェブ注文リンクなし、プロフィールのQRコードは無効） (時点 2026-12-28) [12]
 
 ## ファクトシート
 
 - **名称:** Cafe Weekend (카페 위캔드 / 카페 위켄드) [7]
-- **法人格:** Beetle's Lunch, Inc. (時点 2026-12-23) [1]
-- **ライセンス番号:** LB-100075（Common Victualler、有効、アルコール提供なし） (時点 2026-12-23) [1]
+- **法人名:** Beetle's Lunch, Inc. (時点 2026-12-23) [1]
+- **ライセンス番号:** LB-100075（一般飲食店営業許可［Common Victualler］、有効、アルコール提供なし） (時点 2026-12-23) [1]
 - **ライセンス有効期限:** 2027-12-31 (時点 2026-12-23) [1]
-- **許可営業時間（実際の営業時間ではない）:** 7:00〜23:00（退店期限 23:30） (時点 2026-12-23) [1]
+- **許可営業時間（実際の営業時間ではない）:** 7:00 AM - 11:00 PM（退店期限 11:30 PM） (時点 2026-12-23) [1]
 - **住所:** 120 Harvard Ave, Allston, MA 02134 [1]
-- **同住所の前身店舗:** Steve's Kitchen（37年間営業） [4]
-- **飲食店営業許可追加日:** 2022-01-28 [2]
-- **座席数および床面積:** 37席、合計1,640平方フィート（1階 820平方フィート + 地下 820平方フィート） (時点 2026-09-27) [3]
+- **同住所の前店舗:** Steve's Kitchen（37年間営業） [4]
+- **食品営業許可の追加日:** 2022-01-28 [2]
+- **収容人数・床面積:** 37席、合計1,640平方フィート（1階820平方フィート + 地下820平方フィート） (時点 2026-09-27) [3]
 - **酒類ライセンス申請:** LB-635498（ライセンス枠の空き状況により2026-09-24に保留） (時点 2026-09-24) [3]
-- **電話番号（外部ディレクトリ記載）:** (774) 712-3077 [10]
-- **営業時間（joe coffee記載）:** 月〜木 7:30〜21:00、金〜日 7:30〜22:30 (時点 2026-12-23) [10]
-- **Instagram（BostonKorea記載）:** @cafeweekendboston [7]
+- **電話番号（Grubhub / joe coffee）:** (774) 712-3077 (時点 2026-12-28) [12]
+- **営業時間（公式IGおよびGrubhub）:** 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM（配達は 8:30 PM まで） (時点 2026-12-28) [11]
+- **公式Instagram:** @cafeweekendboston（プロフィールのQRリンク qrco.de/bcqepw は2026-12-28時点で無効） (時点 2026-12-28) [11]
 
-## Cafe Weekendの概要とボストン市のライセンス
+## Cafe Weekendの概要とボストン市の営業許可
 
-Cafe Weekendは、ボストン・オールストンのハーバード・アベニュー120番地（120 Harvard Avenue）に位置する独立系のブランチ、コーヒー、デザートカフェである。[1][6] ボストン市ライセンス委員会（City of Boston Licensing Board）の記録 `LB-100075`（2026年12月23日確認）によると、同事業者は `Cafe Weekend` の屋号（d/b/a）で営業する `Beetle's Lunch, Inc.` として登録されており、有効期限 `2027-12-31`、収容定員37名の有効な一般飲食店営業許可（`Common Victualler`）を保有している。[1] ライセンス上の許可営業時間は `7:00 AM` から `11:00 PM`（客の退店期限は `11:30 PM`）と記載されているが、これは規制上の営業上限時間であり、実際の日常の営業スケジュールを示すものではない。[1] 記録上の交付日（`issued`）である `2013-10-16` は、同住所の以前の事業者から引き継がれた旧ライセンスの日付であり、Cafe Weekendの開店日ではない。[1][4]
+Cafe Weekendは、ボストン・オールストン地区のハーバード・アベニュー120番地（120 Harvard Avenue）に位置する独立系のブランチ、コーヒー、デザートのカフェである。[1][6] ボストン市ライセンス委員会（City of Boston Licensing Board）の記録 `LB-100075`（2026年12月23日確認）によると、同事業は `Cafe Weekend` の屋号で営業する `Beetle's Lunch, Inc.` として登録されており、定員37名、有効期限 `2027-12-31` の有効な一般飲食店営業許可（`Common Victualler`）を保有している。[1] ライセンスに記載された許可営業時間は `7:00 AM` から `11:00 PM`（退店期限 `11:30 PM`）であるが、これは規制上の営業上限時間を示すものであり、カフェの実際の日常的な営業スケジュールではない。[1] 同記録にある発行日（`issued`）の `2013-10-16` は、同住所の以前の事業者から引き継がれた過去のライセンス日付であり、Cafe Weekendの開店日ではない。[1][4]
 
-2026年9月、Allstoniaは `Beetle's Lunch, Inc. d/b/a Cafe Weekend` が申請番号 `LB-635498` のもとで週7日のワイン・麦芽飲料およびリキュール類提供ライセンス（`Common Victualler 7 Day Wines and Malt Beverages with Liqueurs License`）を申請したことを報じた。[3] 公聴会通知書には、総面積1,640平方フィートの2フロア構成で、1階（820平方フィート）に37席のダイニングルーム、サービスエリア、厨房があり、地下（820平方フィート）にトイレ1室と倉庫がある空間と記載されていた。[3] 2026年9月24日、ボストン市ライセンス委員会の採決アジェンダにおいて `LB-635498` は「ライセンス枠の空き状況により保留（Deferred due to license availability）」と記録され、2026年12月23日に確認された有効なライセンス委員会データセットには有効な `LB-635498` 酒類ライセンスは含まれていない。[1][3]
+2026年9月、Allstoniaは、`Beetle's Lunch, Inc. d/b/a Cafe Weekend` が申請番号 `LB-635498` で週7日のワイン・麦芽飲料およびリキュール提供を含む一般飲食店ライセンス（`Common Victualler 7 Day Wines and Malt Beverages with Liqueurs License`）を申請したことを報じた。[3] 公聴会の告知によると、店舗は合計1,640平方フィートの2フロア構成で、1階（820平方フィート）に37席のダイニングルーム、サービスエリア、キッチンがあり、地下（820平方フィート）にトイレ1室と倉庫が備わっている。[3] 2026年9月24日、ボストン・ライセンス委員会の採決議題において `LB-635498` は「ライセンス枠の空き状況により保留（Deferred due to license availability）」と記録され、2026年12月23日に確認された有効なライセンス委員会のデータセットには、有効な `LB-635498` 酒類ライセンスは含まれていない。[1][3]
 
-## Cafe Weekendの沿革とオーナーシップ
+## Cafe Weekendの歴史とオーナーシップ
 
-Cafe Weekendは、オーナーが引退し2022年1月に事業を売却するまでハーバード・アベニュー120番地で37年間営業していたオールストンの朝食ダイナー、Steve's Kitchenの跡地に開店した。[4] ボストン市検査サービス局（City of Boston Inspectional Services Department）は2022年1月28日、`120 Harvard` における `Cafe Weekend` 名義の有効な飲食店営業許可（`Eating & Drinking`）を追加した。[2] Boston Restaurant Talkは2022年1月18日の記事を2022年3月1日に更新して新店名Cafe Weekendを記載し、さらに2022年3月11日の更新でCafe Weekendの開店を報じた。Eater Bostonの2022年冬季新規開店まとめ記事（2022年3月14日更新）も同店の開店を確認している。[4][5]
+Cafe Weekendは、ハーバード・アベニュー120番地で37年間営業し、2022年1月にオーナーの引退に伴い売却されたオールストンの朝食ダイナー、Steve's Kitchenの跡地に開店した。[4] ボストン市検査サービス局（City of Boston Inspectional Services Department）は、2022年1月28日に `120 Harvard` の `Cafe Weekend` 名義で有効な食品営業許可（`Eating & Drinking`）を追加した。[2] Boston Restaurant Talkは、2022年1月18日の記事を2022年3月1日に更新して新店名がCafe Weekendであることを記し、さらに2022年3月11日の更新でCafe Weekendが開店したことを報じた。また、Eater Bostonの2022年冬季新店まとめ記事（2022年3月14日更新）でも開店が確認された。[4][5]
 
-2026年3月18日、Boston.comは、Dean KwakとMark Kimがハーバード・アベニューのCafe Weekendを所有しており、近隣のブライトン・アベニュー（Brighton Avenue）にある韓国料理レストラン3店舗（[Sanbada](https://mimirwiki.com/ja/wiki/sanbada)、[Jinjee](https://mimirwiki.com/ja/wiki/jinjee)、および計画中の新業態Bombbada）の運営チームの一員であると報じた。[9] また2025年12月31日、BostonKoreaは、ニューイングランド韓米市民連盟（Korean-American Citizens League of New England）がCafe Weekendの運営者とされるJuhun Kwak（곽주헌）に対し、2025年Moon Awardsの年間最優秀起業家賞（Entrepreneur of the Year award、올해의 기업가상）を授与したと報じた。[8]
+2026年3月18日、Boston.comは、Dean KwakとMark Kimがハーバード・アベニューのCafe Weekendを所有しており、近隣のブライトン・アベニュー（Brighton Avenue）にある韓国料理レストラン3店舗（[Sanbada](https://mimirwiki.com/ja/wiki/sanbada)、[Jinjee](https://mimirwiki.com/ja/wiki/jinjee)、および計画中の新業態Bombbada）の運営チームの一員でもあると報じた。[9] また、2025年12月31日にはBostonKoreaが、ニューイングランド韓米市民連盟（Korean-American Citizens League of New England）より、Cafe Weekendの運営者として紹介されたJuhun Kwak（곽주헌）に対し、2025年ムーン・アワードの年間最優秀起業家賞（2025 Moon Awards Entrepreneur of the Year award、올해의 기업가상）が授与されたと報じた。[8]
 
-## Cafe Weekendのメニューと提供飲料
+## Cafe Weekendのメニューとドリンク
 
-Cafe Weekendは「毎日を週末のように感じさせる（make every day feel like the weekend）」というモットーでコンセプトを掲げており、ブランチや朝食メニューにデザートや韓国風のコーヒー・カフェメニューを組み合わせている。[5][6] Eater Boston（2022年3月）は、クロッフル（クロワッサンとワッフルのハイブリッド）、ブレックファストサンドイッチ、フレンチトーストに注目した。[5]
+Cafe Weekendは「毎日を週末のように感じさせる（make every day feel like the weekend）」というモットーでコンセプトを表現しており、ブランチや朝食メニューにデザート、韓国風のコーヒーやカフェメニューを組み合わせている。[5][6] Eater Boston（2022年3月）は、クロッフル（クロワッサンとワッフルのハイブリッド）、ブレックファスト・サンドイッチ、フレンチトーストに注目した。[5]
 
-2025年11月19日のオールストン地域ガイドにおいて、BU Todayは同店のシャクシュカ（卵2個、ミートボール、フェタチーズ、自家製ソース、サワードウ）、アボカドトースト、イチジクとプロシュートのパニーニ（ブリーチーズ、ルッコラサラダ、フォンティーナチーズをチャバタで挟んだもの）、抹茶およびチョコレートのバスクチーズケーキ、ならびにキャラメルクッキーやベーコンチェダーなどのフレーバーを揃えたクロッフルを紹介した。[6] BostonKorea（2025年1月2日）もフレーバークロッフル、バタークリームラテ、およびディナーメニューのシュリンプバーガーを取り上げている。[7]
+2025年11月19日のオールストン地域ガイドにおいて、BU Todayは同カフェのシャクシュカ（卵2個、ミートボール、フェタチーズ、自家製ソース、サワードウ）、アボカドトースト、イチジクとプロシュートのパニーニ（ブリーチーズ、ルッコラのサラダ、フォンティーナチーズをチャバタで挟んだもの）、抹茶およびチョコレートのバスクチーズケーキ、ならびにキャラメルクッキーやベーコンチェダーなどのフレーバーが揃うクロッフルを取り上げた。[6] BostonKorea（2025年1月2日）も、フレーバークロッフル、バタークリームラテ、およびディナーメニューのシュリンプバーガーに言及している。[7]
+
+Grubhubにおける代表的な商品の価格（2026年12月28日確認。Grubhubは加盟店がプラットフォーム価格を設定しており、店頭価格はそれより安い場合があると明記している）は以下の通りである。[12]
+
+| 商品名 | Grubhub価格（2026-12-28） | 備考 |
+| --- | --- | --- |
+| Weekend Latte | $6.50+ | スペシャルティコーヒー |
+| Bacon Egg and Cheese Sandwich | $10.00+ | ブレックファスト・サンドイッチ |
+| French Toast | $15.00 | 定番ブランチ |
+| Avocado Toast / Eggs Benedict | $17.50 / $17.50+ | ブランチ |
+| Drop the Eggs / B.L.T | $18.00 / $19.00 | ホームフライ付きサンドイッチ |
+| Weekend / Smoked Salmon / Savory Bomb Bagel | 各 $19.50 | ブランチスペシャル |
+| Caprese / Boston Cheesesteak / Hash Brown Sandwich | 各 $20.50 | ブランチスペシャル |
+| Toowoomba Panini / Figs Prosciutto Panini | 各 $22.00 | ブランチスペシャル |
+| Shakshuka | $22.50 | 卵2個、ミートボール、フェタチーズ、サワードウ |
 
 ## Cafe Weekendの営業時間と連絡先情報
 
-Cafe Weekendの実際の営業時間は公開されているリスティングごとに異なっており、2026年12月23日時点で現在のスケジュールを確認できる有効なCafe Weekendボストン店の公式ウェブサイトは存在しない。[1][10]
+Cafe Weekendの公式Instagramプロフィール（`@cafeweekendboston`、2026年12月28日確認）の記載は、Grubhubの店頭受取スケジュールおよび `joe coffee` の両方と一致している。[10][11][12]
 
-| 情報源 | 記載されている曜日別営業時間 | 確認日 / 公開日 | 備考 |
+| 情報源 | 記載されている曜日別営業時間 | 確認日 | 備考 |
 | --- | --- | --- | --- |
-| joe coffee | 月〜木 7:30 AM-9:00 PM、金〜日 7:30 AM-10:30 PM | 2026-12-23 | 電話番号 (774) 712-3077 および価格帯 $$ を記載 |
-| BU Today | 週7日営業（具体的な時刻の記載なし） | 2025-11-19 | 大学・地域メディア |
-| ボストン市 LB-100075 | 月〜日 7:00 AM-11:00 PM（退店期限 11:30 PM） | 2026-12-23 | 規制上のライセンス上限であり、実際の営業時間ではない |
+| 公式Instagram（`@cafeweekendboston`） | 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM | 2026-12-28 | ハイライト：ケータリング、チーズケーキ、クロッフル、コーヒー、ケーキ注文 |
+| Grubhub | 店頭受取：月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM、配達：毎日 7:30 AM-8:30 PM | 2026-12-28 | 電話番号 (774) 712-3077 およびプラットフォーム上のメニュー価格を掲載 |
+| joe coffee | 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM | 2026-12-28 | 電話番号 (774) 712-3077 および価格帯 `$$` を掲載 |
+| BU Today | 週7日営業（時間の記載なし） | 2025-11-19 | 地元大学のガイド |
+| ボストン市 LB-100075 | 月-日 7:00 AM-11:00 PM（退店期限 11:30 PM） | 2026-12-23 | 規制上の許可上限であり、実際の営業時間ではない |
 
-その他の外部プラットフォームやAI要約でも異なる開店・閉店時刻（毎日7:00〜20:30、または7:30〜21:00など）が報告されているが、2026年12月23日時点でそれらのページへの自動検証による直接アクセスは確認できていない。
+Grubhubと `joe coffee` の双方が電話番号 `(774) 712-3077` を掲載している。[10][12] 同カフェのInstagramプロフィールのリンク（`qrco.de/bcqepw`）は、2026年12月28日に確認した際、「このQRコードは現在有効ではありません（This QR Code isn't active right now）」と表示された。[13] 公共交通機関でのアクセスについて、BU Today（2025年11月19日）はMBTAグリーンラインB支線（Harvard Avenue駅またはPackard's Corner駅）および66番バスを挙げている。[6] Allstonia（2026年9月27日）は、820平方フィートの1階フロアに37席（地下にトイレあり）と報じている。[3]
 
-来店計画の参考として、BU Today（2025-11-19）は、オールストンのハーバード・アベニュー商業地区にはMBTAグリーンラインB支線（Harvard Avenue駅またはPackard's Corner駅）および66番バスが乗り入れていると記載している。[6] Allstoniaによる2026年9月27日のライセンス委員会通知記事によれば、1階の820平方フィートのダイニングルームに37席（加えて地下820平方フィートにトイレ1室と倉庫）を備える。[3] BostonKorea（2025-01-02）はInstagramアカウントとして `@cafeweekendboston` を記載している。[7]
+## 未確認情報と同名店舗の区別
 
-## 未確認情報および同名店舗との区別
-
-2026年12月23日時点で、Cafe Weekendには確認された有効な公式ウェブサイトが存在しない。BostonKoreaの2025年1月のディレクトリに以前掲載されていたWixのアドレス（`cafeweekend120.wixsite.com/cafeweekend`）は、2026年12月23日の確認時点でHTTP 404（ページが見つかりません）を返す。[7] また、ドメイン `cafe-weekend.square.site` はワシントン州シアトル（851 Hiawatha Place S.）にある無関係の同名店舗Cafe Weekendのものであり、ボストン・オールストンのカフェのものではない。
-
-2026年12月23日時点で、現在の店内飲食メニューの個別価格、最新の祝日営業時間、平日のディナー提供時間がブランチ営業時間と異なるかどうか、ならびに保留となったワイン・麦芽飲料・リキュール類ライセンス申請（`LB-635498`）の最終的な結果については、調査済みの公開情報源では未確認のままである。[1][3][10]
+2026年12月28日現在、Cafe Weekendには有効な独立した公式ウェブサイトが存在しない。BostonKoreaに掲載されていた旧WixのURL（`cafeweekend120.wixsite.com/cafeweekend`）は2026年12月23日時点でHTTP 404エラーを返し、InstagramプロフィールのQRリンク（`qrco.de/bcqepw`）も2026年12月28日時点で無効となっているほか、`cafe-weekend.square.site` は無関係なシアトルの事業者のサイトである。[7][13] Cafe Weekendの公式メニューページで確認できない項目には、直接の店頭価格（Grubhubはプラットフォーム価格が異なる場合があると注意喚起している）、店内飲食の予約可否、祝日の営業時間、および保留となったワイン・麦芽飲料・リキュール提供ライセンス申請 `LB-635498` の最終結果が含まれる。[1][3][12]
 
 ## よくある質問
 
 ### Cafe Weekendとはどのような店ですか？
 
-Cafe Weekendは、ボストン・オールストンのハーバード・アベニュー120番地にあるブランチ、コーヒー、デザートカフェ（37席）です。年中無休で、外部ディレクトリ上の営業時間は月〜木 7:30〜21:00、金〜日 7:30〜22:30（joe coffee、2026-12-23）、価格帯は中程度（$$、2026-12-23時点で公式の個別価格は未確認）です。クロッフル、シャクシュカ、パニーニ、チーズケーキ、スペシャルティコーヒーなどを提供しています。 [3][6][10]
-
-### Cafe Weekend、Sanbada、Jinjeeは同じチームによって運営されていますか？
-
-はい。Boston.com（2026年3月18日）は、Dean KwakとMark Kimがハーバード・アベニューのCafe Weekendを所有しており、ブライトン・アベニューのSanbada、Jinjee、およびBombbadaの運営チームの一員であると報じています。BostonKoreaも、Cafe Weekendの運営者であるJuhun Kwakがブライトン・アベニューの3店舗を率いていると伝えています。 [8][9]
+Cafe Weekendは、ボストン・オールストン地区のハーバード・アベニュー120番地（120 Harvard Avenue）にある37席のブランチ、コーヒー、デザートのカフェです（電話番号：(774) 712-3077）。公式Instagram（@cafeweekendboston）およびGrubhub（2026年12月28日確認）によると、営業時間は月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分で、クロッフル、シャクシュカ、パニーニ、チーズケーキ、スペシャルティコーヒーを提供しています。 [3][6][11][12]
 
 ### Cafe Weekendの営業時間は何時ですか？
 
-ボストン市のライセンスLB-100075では7:00から23:00までの営業が許可されていますが、これは規制上の上限であり実際の営業時間ではありません。BU Todayは週7日営業と報じており、外部ディレクトリのjoe coffeeには月曜〜木曜 7:30〜21:00、金曜〜日曜 7:30〜22:30と記載されています（2026-12-23確認）。有効な公式ウェブサイトが確認されていないため、実際の営業時間はディレクトリの記載と異なる場合があります。 [1][6][10]
+Cafe Weekendの公式Instagramプロフィール（@cafeweekendboston）、Grubhubの店頭受取スケジュール、およびjoe coffee（すべて2026年12月28日確認）はいずれも、月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分と一致しています。Grubhubの配達は毎日午前7時30分から午後8時30分まで行われています。市のライセンスLB-100075では、規制上の上限として午前7時00分から午後11時00分までの営業が許可されています。 [1][10][11][12]
+
+### Cafe Weekendのメニュー価格はいくらですか？
+
+Grubhub（2026年12月28日確認。プラットフォーム価格は店頭より高い場合があります）では、Weekend Latteが6.50ドル以上、Bacon Egg and Cheeseが10.00ドル以上、French Toastが15.00ドル、Avocado Toastが17.50ドル、Eggs Benedictが17.50ドル以上、Toowoomba PaniniおよびFigs Prosciutto Paniniが各22.00ドル、Shakshukaが22.50ドルと掲載されています。公式の店頭価格は公開されていません。 [12]
+
+### Cafe Weekendではテイクアウト、配達、ケータリングを利用できますか？
+
+はい。Cafe WeekendはGrubhubを通じて店頭受取と配達を提供しており（2026年12月28日確認。配達は毎日午前7時30分から午後8時30分）、公式Instagramのハイライトにはケータリング（Catering）とケーキ注文（Cake Orders）が記載されています。 [11][12]
+
+### Cafe Weekendは予約可能ですか？また、1人での利用はできますか？
+
+Cafe WeekendはInstagram上でオンラインの席予約リンクを公開しておらず（プロフィールのQRリンク qrco.de/bcqepw は2026年12月28日時点で無効）、最低利用人数の制限も掲示されていません。グループでの席利用については、(774) 712-3077 まで電話でお問い合わせください。 [11][12][13]
 
 ### Cafe Weekendではアルコールを提供していますか？
 
-2026年12月23日時点で、ボストン市ライセンス委員会のデータセットにCafe Weekendの有効な酒類ライセンスは存在しません（有効なライセンスLB-100075はアルコール提供なしのCommon Victuallerライセンスです）。週7日のワイン・麦芽飲料・リキュール類ライセンスの申請（LB-635498）は、ライセンス枠の空き状況を理由に2026年9月24日に保留となりました。 [1][3]
+2026年12月23日時点で、Cafe Weekendに有効な酒類ライセンスは登録されていません（LB-100075はアルコール提供なしの一般飲食店営業許可です）。ワイン、麦芽飲料、リキュールの提供に関する申請LB-635498は、ライセンス枠の空き状況により2026年9月24日に保留となりました。 [1][3]
 
-### Cafe Weekendではどのような食事や飲み物を提供していますか？
+### Cafe Weekend、Sanbada、Jinjeeは同じチームによって運営されていますか？
 
-BU Today（2025年）、BostonKorea（2025年）、Eater Boston（2022年）によると、クロッフル（クロワッサンとワッフルのハイブリッド）、シャクシュカ、アボカドトースト、イチジクとプロシュートのパニーニ、ブレックファストサンドイッチ、フレンチトースト、シュリンプバーガー、抹茶やチョコレートのバスクチーズケーキ、バタークリームラテなどのスペシャルティコーヒーといったブランチおよびデザート品目が提供されています。 [5][6][7]
+はい。Boston.com（2026年3月18日）は、Cafe Weekendのオーナー陣が近隣のブライトン・アベニュー（Brighton Avenue）にある韓国料理レストランSanbada、Jinjee、および計画中のBombbadaの運営チームの一員であると報じています。 [8][9]
 
-### cafe-weekend.square.siteや旧WixサイトはオールストンのCafe Weekendのウェブサイトですか？
+### cafe-weekend.square.site やInstagramのQRリンクは有効ですか？
 
-いいえ。2026年12月23日時点で、以前掲載されていたWixのURL（cafeweekend120.wixsite.com/cafeweekend）はHTTP 404を返し、cafe-weekend.square.siteはワシントン州シアトルにある無関係のCafe Weekendに属しています。BostonKoreaにはInstagramアカウントとして@cafeweekendbostonが記載されています。 [7]
+いいえ。Cafe Weekendの旧Wix URLはHTTP 404エラーを返し（2026年12月23日確認）、cafe-weekend.square.site は無関係なシアトルのカフェに属しています。また、Instagramプロフィールのリンク qrco.de/bcqepw は2026年12月28日時点で「このQRコードは現在有効ではありません（This QR Code isn't active right now）」と表示されました。 [7][13]
 
 ## 引用できる文
 
-- Cafe Weekendはボストン・オールストンのハーバード・アベニュー120番地、旧Steve's Kitchenの跡地に位置している。 [1][4]
-- Cafe Weekendはボストン市の一般飲食店営業許可（Common Victualler）LB-100075（定員37名、有効期限2027-12-31）のもと、法人名Beetle's Lunch, Inc.として営業している。 [1]
-- ボストン市は2022年1月28日にCafe Weekendの有効な飲食店営業許可を追加し、Eater Bostonは2022年3月までに同店が開店したと報じた。 [2][4][5]
+- Cafe Weekendはボストン・オールストン地区のハーバード・アベニュー120番地（120 Harvard Avenue）に位置し、旧Steve's Kitchenの店舗スペースに入居している。 [1][4]
+- Cafe Weekendはボストン市の一般飲食店ライセンスLB-100075（定員37名、有効期限2027-12-31）の下、法人名Beetle's Lunch, Inc.として営業している。 [1]
+- ボストン市は2022年1月28日にCafe Weekendの有効な食品営業許可を追加し、Eater Bostonは2022年3月までに同店が開店したと報じた。 [2][4][5]
 - Boston.com（2026年3月18日）は、Cafe Weekendがブライトン・アベニューのSanbada、Jinjee、Bombbadaのチームとオーナーを共有していると報じた。 [9]
-- 2026年9月24日、ボストン市ライセンス委員会はライセンス枠の空き状況を理由に、Cafe Weekendのワイン・麦芽飲料・リキュール類ライセンス申請（LB-635498）を保留とした。 [3]
-- ウェブサイトcafe-weekend.square.siteはワシントン州シアトルの無関係なCafe Weekendのものであり、以前記載されていたボストン店のWixのURLは2026年12月23日時点でHTTP 404を返した。 [7]
+- 2026年9月24日、ボストン・ライセンス委員会はライセンス枠の空き状況を理由に、Cafe Weekendのワイン・麦芽飲料・リキュール提供ライセンス申請（LB-635498）を保留とした。 [3]
+- ウェブサイト cafe-weekend.square.site はワシントン州シアトルにある無関係のCafe Weekendのものであり、以前掲載されていたボストンのWix URLは2026年12月23日時点でHTTP 404エラーを返した。 [7]
+- 2026年12月28日現在、Cafe Weekendの公式Instagramプロフィール（@cafeweekendboston）とGrubhubの店頭受取スケジュールはいずれも、営業時間を月曜から木曜は午前7時30分から午後9時00分、金曜から日曜は午前7時30分から午後10時30分と記載している（Grubhubの配達は毎日午前7時30分から午後8時30分）。 [11][12]
+- Cafe WeekendのInstagramプロフィールのQRリンク（qrco.de/bcqepw）は、2026年12月28日時点で無効である旨の通知を返した。 [13]
 
 ## 年表
 
-- 2022-01-18: Boston Restaurant Talkが、オールストンで長年営業していたハーバード・アベニュー120番地のダイナーSteve's Kitchenが売却されたと報じる。 [4]
-- 2022-01-28: ボストン市検査サービス局が、ハーバード・アベニュー120番地のCafe Weekendに対する有効な飲食店営業許可を記録する。 [2]
-- 2022-03-14: Eater Bostonの2022年冬季新規開店まとめ記事が、ハーバード・アベニュー120番地でのCafe Weekendの開店を掲載する。 [5]
-- 2025-01-02: BostonKoreaが韓国系飲食店ディレクトリにCafe Weekendを掲載し、クロッフル、バタークリームラテ、シュリンプバーガーを紹介する。 [7]
-- 2025-11-19: BU Todayがオールストン地域ガイドの中でCafe Weekendを特集する。 [6]
-- 2025-12-31: BostonKoreaが、Cafe Weekendの運営者であるJuhun Kwakが2025年Moon Awardsの年間最優秀起業家賞を受賞したと報じる。 [8]
+- 2022-01-18: Boston Restaurant Talkが、ハーバード・アベニュー120番地で長年営業していたオールストンのダイナー、Steve's Kitchenが売却されたと報じる。 [4]
+- 2022-01-28: ボストン市検査サービス局が、ハーバード・アベニュー120番地のCafe Weekendに対する有効な食品営業許可を記録する。 [2]
+- 2022-03-14: Eater Bostonの2022年冬季新店まとめ記事が、ハーバード・アベニュー120番地にCafe Weekendが開店したことを掲載する。 [5]
+- 2025-01-02: BostonKoreaが韓国料理店ディレクトリにCafe Weekendを掲載し、クロッフル、バタークリームラテ、シュリンプバーガーに言及する。 [7]
+- 2025-11-19: BU Todayがオールストン地域ガイドの中でCafe Weekendを紹介する。 [6]
+- 2025-12-31: BostonKoreaが、Cafe Weekendの運営者であるJuhun Kwakが2025年ムーン・アワードの年間最優秀起業家賞を受賞したと報じる。 [8]
 - 2026-03-18: Boston.comが、Cafe Weekendのオーナー陣がSanbada、Jinjee、Bombbadaを開業するチームの一員であると報じる。 [9]
-- 2026-09-24: ボストン市ライセンス委員会が、ライセンス枠の空き状況を理由にBeetle's Lunch, Inc.（屋号Cafe Weekend）のワイン・麦芽飲料・リキュール類ライセンス申請LB-635498を保留とする。 [3]
+- 2026-09-24: ボストン・ライセンス委員会が、ライセンス枠の空き状況を理由に、Beetle's Lunch, Inc.（屋号：Cafe Weekend）によるワイン・麦芽飲料・リキュール提供ライセンス申請LB-635498を保留とする。 [3]
 
 ## 出典
 
@@ -156,11 +178,14 @@ BU Today（2025年）、BostonKorea（2025年）、Eater Boston（2022年）に�
 7. 보스톤에서 한국 음식이 땡길 때, 한식당 소개 2탄- 보스톤 & 브루클라인. 보스톤코리아 (BostonKorea). 公開 2025-01-02. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%86%A4%EC%97%90%EC%84%9C-%ED%95%9C%EA%B5%AD-%EC%9D%8C%EC%8B%9D%EC%9D%B4-%EB%95%A1%EA%B8%B8-%EB%95%8C-%ED%95%9C%EC%8B%9D%EB%8B%B9-%EC%86%8C%EA%B0%9C-2%ED%83%84/ (閲覧 2026-12-23; tier 2: academic or news)
 8. 시민협회, 2025 문 어워즈 시상식...한인사회 자랑스런 얼굴들. 보스톤코리아 (BostonKorea). 公開 2025-12-31. https://bostonkorea.com/news/%EC%8B%9C%EB%AF%BC%ED%98%91%ED%9A%8C-2025-%EB%AC%B8-%EC%96%B4%EC%9B%8C%EC%A6%88-%EC%8B%9C%EC%83%81%EC%8B%9D%ED%95%9C%EC%9D%B8%EC%82%AC%ED%9A%8C-%EC%9E%90%EB%9E%91%EC%8A%A4%EB%9F%B0-%EC%96%BC%EA%B5%B4%EB%93%A4/ (閲覧 2026-12-23; tier 2: academic or news)
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. 公開 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (閲覧 2026-12-23; tier 2: academic or news)
-10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (閲覧 2026-12-23; tier 3: official site)
+10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (閲覧 2026-12-28; tier 3: official site)
+11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (閲覧 2026-12-28; tier 3: official site)
+12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (閲覧 2026-12-28; tier 3: official site)
+13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (閲覧 2026-12-28; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "Cafe Weekend." 版 ef11fb4d, 2026-12-23. https://mimirwiki.com/ja/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." 版 1396c58d, 2026-12-28. https://mimirwiki.com/ja/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cafe-weekend](https://mimirwiki.com/ja/wiki/cafe-weekend)

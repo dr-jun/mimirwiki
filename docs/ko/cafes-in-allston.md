@@ -4,10 +4,10 @@ subtitle: "미국 보스턴 올스턴(02134) 확인된 커피숍·베이커리·
 canonical_url: https://mimirwiki.com/ko/wiki/cafes-in-allston
 language: ko
 page_class: anchor
-revision_sha256: 877a3dc46c89bccde4d37b3d814eeb41511b2c8dd772a83fff0556ea9364e8d9
-date_modified: 2026-12-23
+revision_sha256: 4e8d36745395bd4ea929607d9c5fb822d37624d275f78a11dc10fc7cfb8f711b
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 17
+source_count: 19
 alternates:
   md: https://mimirwiki.com/ko/wiki/cafes-in-allston.md
   txt: https://mimirwiki.com/ko/wiki/cafes-in-allston.txt
@@ -31,9 +31,9 @@ translations:
 
 # 올스턴의 카페
 
-> 이 문서에 실은 올스턴(02134) 독립·지역 카페는 14곳(리바이벌 카페+키친, 블랭크 스트리트 커피, 소프라 베이커리, 스위스베이커스, 앳유니온, 요마 미얀마 티 카페, 카페 브라질 베이커리, 카페 위캔드, 커피 투르코, 클레이 팟 카페, 터키시 라주리 카페·베이커리, 파크 베이글리, 페이브먼트 커피하우스, 핀 커피 하우스)이며, 체인·차 매장도 별도로 실었습니다. 카페 위캔드는 산바다·진지와 같은 팀이 운영합니다.
+> 이 문서에 실은 올스턴(02134) 독립·지역 카페는 14곳(자체 문서 우선 후 가나다순, 순위 아님)입니다. 카페 위캔드(공식 IG·Grubhub 2026-12-28: 월~목 07:30~21:00·금~일 07:30~22:30, 산바다·진지 동일 팀)가 먼저 오며, 리바이벌 카페+키친, 블랭크 스트리트 커피, 소프라 베이커리, 스위스베이커스, 앳유니온, 요마 미얀마 티 카페, 카페 브라질 베이커리, 커피 투르코, 클레이 팟 카페, 터키시 라주리, 파크 베이글리, 페이브먼트 커피하우스, 핀 커피 하우스가 이어집니다.
 
-올스턴(보스턴 우편번호 02134)의 카페는 하버드 애비뉴, 브라이튼 애비뉴, 커먼웰스 애비뉴, 케임브리지 스트리트, 노스 비콘 스트리트, 웨스턴 애비뉴 일대에 자리한 독립 커피숍, 베이커리 카페, 브런치 카페, 튀르키예·베트남식 스페셜티 카페, 차(tea) 전문점 및 프랜차이즈를 아우른다. 이 문서는 순위·별점·추천 없이 보스턴시 면허위원회(2026-12-23 확인)의 02134 활성 기록을 근거로 독립·지역 카페 14곳을 가나다순 표로 정리하고 체인·차·디저트 매장을 함께 안내한다.
+올스턴(보스턴 우편번호 02134)의 카페는 하버드 애비뉴, 브라이튼 애비뉴, 커먼웰스 애비뉴, 케임브리지 스트리트, 노스 비콘 스트리트, 웨스턴 애비뉴 일대에 자리한 독립 커피숍, 베이커리 카페, 브런치 카페, 튀르키예·베트남식 스페셜티 카페, 차(tea) 전문점 및 프랜차이즈를 아우른다. 이 문서는 순위·별점·추천 없이 보스턴시 면허위원회(2026-12-23 확인)의 02134 활성 기록을 근거로 독립·지역 카페 14곳과 체인·차·디저트 매장을 정리했다(카페 위캔드 2026-12-28 재확인). 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
 
 **다른 이름:** Cafes in Allston, Allston coffee shops, 올스턴 카페
 
@@ -49,19 +49,22 @@ translations:
 - **지역:** 보스턴 올스턴 (MA 02134) [1]
 - **면허 관할:** City of Boston Licensing Board (기준 2026-12-23) [1]
 - **표 수록 독립·지역 카페:** 14곳 (체인·차·디저트 별도 기재) (기준 2026-12-23) [1]
-- **편집 기준:** 가나다순 배열, 순위·별점·추천 배제 [7]
+- **편집 기준:** 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. [7]
 - **확인 기준일:** 2026-12-23 [1]
 
 ## 올스턴 카페 수록 범위와 상권 구성
 
 보스턴 올스턴(우편번호 02134)에는 2026년 12월 23일 기준 보스턴시 면허위원회 활성 기록이 식음료·주류 전체 180건 등록되어 있다.[1] 카페와 베이커리 카페는 크게 하버드·커먼웰스 애비뉴 상권, 유니언 스퀘어 인근 케임브리지·노스 비콘 스트리트, 하버드대 올스턴 캠퍼스 인근 웨스턴 애비뉴 세 축에 분포한다.[1][7] 아래 표의 '좌석·이용 방식' 열은 보스턴시 면허위원회 공간 설명(`location_comments`, 2026-12-23 확인)과 공식 웹사이트에 기재된 매장 식사·포장·테라스·화장실 여부만 적었으며, 와이파이·콘센트 여부는 해당 기록에 없어 기재하지 않았다.[1]
 
-## 이 문서에 실은 올스턴 독립·지역 카페 목록 (가나다순)
+## 이 문서에 실은 올스턴 독립·지역 카페 목록
+
+미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
 
 이 문서에 실은 아래 14개 카페·베이커리 카페 항목은 2026년 12월 23일 기준 보스턴시 면허위원회(02134)에서 유효 면허가 확인되었다.[1][2][3][4]
 
 | 상호 | 주소 | 좌석·이용 방식 (시 면허 기록·공식 사이트) | 면허 종류 및 수용 인원 (2026-12-23) | 영업시간 (출처·기준일) | 가격 (출처·기준일) |
 | --- | --- | --- | --- | --- | --- |
+| [카페 위캔드 (Cafe Weekend)](https://mimirwiki.com/ko/wiki/cafe-weekend) | 120 Harvard Ave | 1층 820제곱피트 브런치 카페(37석) + 지하 화장실 1개 | LB-100075; Common Victualler; 수용 37명 | 월~목 07:30~21:00, 금~일 07:30~22:30 (@cafeweekendboston·Grubhub 픽업, 2026-12-28; 배달 20:30 마감) | Grubhub(2026-12-28): 라떼 $6.50+, 프렌치토스트 $15, 샥슈카 $22.50 (매장가와 다를 수 있음) |
 | 리바이벌 카페+키친 (Revival Cafe + Kitchen) | 60 Western Ave | 400제곱피트 퀵서비스·포장 위주, 좌석 최대 10석 | LB-624267; Common Victualler; 수용 10명 | 월~금 08:00~15:00 (공식 사이트, 2026-12-23) | 첫 화면 미표기 |
 | 블랭크 스트리트 커피 (Blank Street Coffee) | 501 Cambridge St | 3,346제곱피트 커피숍, 후면 고객 화장실 | LB-639134; Common Victualler; 수용 16명 | 공식 접속 미확인 (면허 06:00~19:00) | 미확인 |
 | 소프라 베이커리 (Sofra Bakery) | 210 N Harvard St | 포장 겸 베이커리 카페, 실내 32석·입식 52명·야외 테라스 12석, 화장실 3개 | LB-557424; Common Victualler; 수용 49명 | 매일 08:00~17:00 (공식 사이트, 2026-12-23) | 안내 페이지 미표기 |
@@ -69,7 +72,6 @@ translations:
 | 앳유니온 (@UNION) | 174 Harvard Ave | 1층 커피·브런치 매장 식사 공간 | LB-138284; CV7MWLN(주류 허용); 수용 46명 | 월~목 07:00~16:00, 금~토 07:00~17:00, 일 08:00~17:00 (공식 사이트, 2026-12-23) | 첫 화면 미표기 |
 | 요마 미얀마 티 카페 (Yoma Myanmar Tea Cafe) | 5 N Beacon St | 1층 티 카페·식사 공간 | LB-99947; Common Victualler; 수용 19명 | 공식 사이트 미확인 (면허 11:00~23:00) | 미확인 |
 | 카페 브라질 베이커리 (Cafe Brazil Bakery) | 125 Harvard Ave | 1층 베이커리·커피 매장 식사 공간 | LB-100740; Common Victualler; 수용 12명 | 공식 첫 화면 미표기 (면허 05:00~19:30) | 미확인 |
-| [카페 위캔드 (Cafe Weekend)](https://mimirwiki.com/ko/wiki/cafe-weekend) | 120 Harvard Ave | 1층 820제곱피트 브런치 카페(37석) + 지하 화장실 1개 | LB-100075; Common Victualler; 수용 37명 | 불일치: 월~목 07:30~21:00, 금~일 07:30~22:30 (joe coffee, 2026-12-23); 면허 상한 07:00~23:00 | 중간 가격대 `$$` (joe coffee, 2026-12-23; 단가표 미확인) |
 | 커피 투르코 (Coffee Turco) | 483 Cambridge St | 965제곱피트 카운터 주문·화장실; 면허 설명 35석(수용 필드 18명) | LB-458716; Common Victualler; 수용 18명 | 월~일 09:00~18:00 (joe coffee, 2026-12-23; 면허 07:00~22:00) | 공식 사이트 미확인 |
 | 클레이 팟 카페 (Clay Pot Cafe) | 70 Brighton Ave | 1,200제곱피트 식사 공간 28석(시 면허상 중식당 표기) | LB-581825; Common Victualler; 수용 28명 | 미확인 (면허 07:30~22:00) | 미확인 |
 | 터키시 라주리 카페·베이커리 (Turkish Lazuri) | 1·3 N Beacon St, 487 Cambridge St | 1 N Beacon 60석·화장실 2개; 3 N Beacon 26석; 487 Cambridge 포장 위주 | LB-583152(60)·LB-589601(26)·LB-100281(19); Common Victualler | 공식 사이트 미확인 (면허 종료 23:00~03:00) | 미확인 |
@@ -77,7 +79,7 @@ translations:
 | 페이브먼트 커피하우스 (Pavement Coffeehouse) | 1243 Commonwealth Ave | 1층 커피 로스터리·베이글 카페 | LB-100671; Common Victualler; 수용 19명 | 매일 07:00~16:00 (공식 사이트, 2026-12-23) | 위치 페이지 미표기 |
 | 핀 커피 하우스 (Phin Coffee House) | 20 Western Ave | 428제곱피트 매장, Treehouse 건물 내 101석 공용 푸드코트 좌석 | LB-617036; Common Victualler; 수용 0명 | 월~금 07:00~17:00, 토 09:00~17:00, 일 휴무 (공식 사이트, 2026-12-23) | 첫 화면 미표기 |
 
-보스턴시 API에 기재된 면허 시간은 허용 상한이며 실제 영업시간과 다를 수 있다. 표의 영업시간 및 첫 화면 표기 여부는 2026년 12월 23일 각 공식 사이트와 `joe coffee` 디렉터리 페이지에서 직접 확인한 결과다.[1][8][9][10][11][12][13][14][15][16][17]
+보스턴시 API에 기재된 면허 시간은 허용 상한이며 실제 영업시간과 다를 수 있다. 표의 영업시간 및 첫 화면 표기 여부는 2026년 12월 23일 각 공식 사이트와 `joe coffee` 디렉터리 페이지에서 직접 확인한 결과다.[1][8][9][10][11][12][13][14][15][16][17][18][19]
 
 ## 올스턴(02134) 내 체인 커피점·차 전문점·디저트 매장
 
@@ -151,10 +153,12 @@ Boston.com(2026-03-18) 기준 120 Harvard Ave의 카페 위캔드가 브라이�
 15. Revival Cafe + Kitchen. Revival Cafe + Kitchen. https://www.revivalcafeandkitchen.com/ (확인일 2026-12-23; tier 3: official site)
 16. Contact & Hours | Sofra Bakery and Cafe. Sofra Bakery and Cafe. https://www.sofrabakery.com/contact (확인일 2026-12-23; tier 3: official site)
 17. Locations | swissbakers. swissbakers. https://swissbakers.com/locations/ (확인일 2026-12-23; tier 3: official site)
+18. 카페 위캔드 공식 인스타그램 (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (확인일 2026-12-28; tier 3: official site)
+19. Cafe Weekend 메뉴·영업시간 | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (확인일 2026-12-28; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "올스턴의 카페." 버전 877a3dc4, 2026-12-23. https://mimirwiki.com/ko/wiki/cafes-in-allston
+Mimirwiki. "올스턴의 카페." 버전 4e8d3674, 2026-12-28. https://mimirwiki.com/ko/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cafes-in-allston](https://mimirwiki.com/ko/wiki/cafes-in-allston)

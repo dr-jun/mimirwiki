@@ -4,10 +4,10 @@ subtitle: "보스턴시 및 광역 보스턴 지역 코리안 바비큐 식당 �
 canonical_url: https://mimirwiki.com/ko/wiki/korean-barbecue-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 75a46d919eefd1544e05a5eeeaf57a15564a7ccddb26538485554c24f7fd4e38
-date_modified: 2026-12-23
+revision_sha256: ae2d409933d0a17b941a28a71005eee7f48bc7bb8569c9ed89e49a95f5aea9ba
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 20
+source_count: 21
 alternates:
   md: https://mimirwiki.com/ko/wiki/korean-barbecue-in-boston.md
   txt: https://mimirwiki.com/ko/wiki/korean-barbecue-in-boston.txt
@@ -31,9 +31,9 @@ translations:
 
 # 보스턴의 코리안 바비큐
 
-> 이 문서에 실은 보스턴시 코리안 바비큐 항목은 6곳(영업 확인 5곳: 곱창스토리, 낙산 BBQ, 오미 코리안 그릴, 진지, 코리안 가든 / 면허 유효·개업 여부 미확인 1곳: Jongro BBQ Market)이며, 인접 광역 보스턴 3곳(뉴장수, 수라, 코리아나)을 별도로 다룹니다. 방식은 직원 그릴링(진지·낙산 BBQ)과 무한리필 직접 구이(오미·수라)로 나뉘며, 올스턴의 진지·산바다·카페 위캔드는 같은 팀이 운영합니다.
+> 이 문서에 실은 보스턴시 코리안 바비큐 항목은 6곳(자체 문서 우선 후 가나다순, 순위 아님)으로 진지(직원 그릴링, Toast 11:30~21:30, 2026-12-28), 곱창스토리, 낙산 BBQ, 오미 코리안 그릴(무한리필 $39.99), 종로 BBQ 마켓(면허 유효·개업 미확인), 코리안 가든이며, 인접 광역 보스턴 3곳(뉴장수, 수라, 코리아나)을 별도로 다룹니다.
 
-보스턴의 코리안 바비큐(Korean barbecue)는 보스턴시 행정구역 내부(주로 올스턴·브라이튼의 커먼웰스·브라이튼·하버드 애비뉴 축과 심포니 홀 인근 헌팅턴 애비뉴) 및 케임브리지·메드퍼드·벌링턴 등 인접 도시의 테이블 구이 한식당을 가리킨다. 운영 방식은 직원 그릴링 세트 메뉴, 손님 직접 구이 단품, 곱창·특수부위 구이, 숯불 구이, 무한리필(all-you-can-eat, AYCE) 등으로 나뉜다. 이 문서는 순위·별점·추천 없이 보스턴시 면허 기록(2026-12-23 확인), 각 업소 공식 사이트, 주요 지역 언론을 근거로 확인된 업소를 가나다순으로 정리한 비망라적 참고 목록이다.
+보스턴의 코리안 바비큐(Korean barbecue)는 보스턴시 행정구역 내부(주로 올스턴·브라이튼의 커먼웰스·브라이튼·하버드 애비뉴 축과 심포니 홀 인근 헌팅턴 애비뉴) 및 케임브리지·메드퍼드·벌링턴 등 인접 도시의 테이블 구이 한식당을 가리킨다. 운영 방식은 직원 그릴링 세트 메뉴, 손님 직접 구이 단품, 곱창·특수부위 구이, 숯불 구이, 무한리필(all-you-can-eat, AYCE) 등으로 나뉜다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 보스턴시 면허 기록(2026-12-23 확인), 각 업소 공식 사이트·인스타그램(진지 2026-12-28 확인), 주요 지역 언론을 근거로 정리한 비망라적 참고 목록이다.
 
 **다른 이름:** Korean barbecue in Boston, Boston KBBQ, 보스턴 한식 고기구이
 
@@ -50,26 +50,28 @@ translations:
 - **주요 밀집 구역:** 올스턴·브라이튼 (브라이튼·하버드·커먼웰스 애비뉴) [10]
 - **면허 관할 (보스턴시):** City of Boston Licensing Board (기준 2026-12-23) [1]
 - **자료 확인 기준일:** 2026-12-23 [1]
-- **편집 기준:** 비망라적 가나다순 목록, 순위·추천·별점 배제 [10]
+- **편집 기준:** 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. [10]
 - **추진 중 (미개업):** 젠 코리안 BBQ (케임브리지 하버드스퀘어 26 Brattle St; 올스턴 무산) (기준 2026-10-29) [18]
 
 ## 보스턴 코리안 바비큐 범위와 분류 기준
 
 보스턴 지역의 코리안 바비큐 식당은 올스턴·브라이튼 일대와 심포니 홀 인근, 그리고 보스턴시 경계 밖의 케임브리지·메드퍼드·벌링턴에 분포해 있다.[10][11] Eater Boston은 보스턴에 로스앤젤레스나 뉴욕 같은 대규모 공식 코리아타운은 없지만 올스턴이 한식 밀집지 역할을 한다고 설명했다.[10]
 
-아래 표는 전체 업소 전수 조사가 아니라 이 문서에서 확인해 수록한 업소를 보스턴시 관할과 인접 지자체로 나누어 가나다순으로 정리한 것이다(2026-12-23 기준).[1][2][3][4] 한편 서울장터(`LB-99745`, 151-155 Brighton Ave, 수용 62명, 유효 면허)는 공식 홈페이지(`seouljangteo.com`, 2026-12-23 확인)가 정통 중화요리, 국밥, 찌개, 분식을 주요 메뉴로 소개하고 테이블 구이 안내가 확인되지 않아 아래 바비큐 표 대신 [보스턴의 한식당](https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston)에 수록했다.[5][17]
+아래 표는 전체 업소 전수 조사가 아니라 이 문서에서 확인해 수록한 업소를 보스턴시 관할과 인접 지자체로 나누어 정리한 것이다(2026-12-23 기준; 진지 2026-12-28 재확인). 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.[1][2][3][4] 한편 서울장터(`LB-99745`, 151-155 Brighton Ave, 수용 62명, 유효 면허)는 공식 홈페이지(`seouljangteo.com`, 2026-12-23 확인)가 정통 중화요리, 국밥, 찌개, 분식을 주요 메뉴로 소개하고 테이블 구이 안내가 확인되지 않아 아래 바비큐 표 대신 [보스턴의 한식당](https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston)에 수록했다.[5][17]
 
-## 이 문서에 실은 보스턴시 코리안 바비큐 항목 (가나다순)
+## 이 문서에 실은 보스턴시 코리안 바비큐 항목
 
-이 문서에 실은 보스턴시 관내 코리안 바비큐 항목은 2026년 12월 23일 기준 6곳(영업·테이블 구이 확인 5곳, 면허 유효·개업 여부 미확인 1곳)이며, 시 면허 기록과 업소 공식 사이트·지역 언론 자료로 확인했다.[1][2][3][4][7][8][9][11][12][13][19][20]
+미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
+
+이 문서에 실은 보스턴시 관내 코리안 바비큐 항목은 2026년 12월 23일 기준 6곳(영업·테이블 구이 확인 5곳, 면허 유효·개업 여부 미확인 1곳)이며, 시 면허 기록과 업소 공식 사이트·지역 언론 자료로 확인했다.[1][2][3][4][7][8][9][11][12][13][19][20][21]
 
 | 상호 | 주소 | 조리 방식 | 면허 종류 및 수용 인원 (2026-12-23) | 영업시간 (출처·기준일) | 가격 (출처·기준일) |
 | --- | --- | --- | --- | --- | --- |
+| [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee) | 161 Brighton Ave (면허: 161-165 Brighton Ave), Allston, MA 02134 | 직원 그릴링 세트 메뉴(무한리필 아님) | LB-98955; CV7 All Alc.; 수용 291명 (산바다·밤바다 공유) | Toast(2026-12-28): 매일 11:30~21:30(14:30~14:45 브레이크); Restaurantji: 23:00 | Toast: $30~$60 (2026-12-28); 점심 $30~$70·저녁 $45~$90 (보스톤코리아 2026-05-14) |
 | 곱창스토리 (Gopchang Story) | 973 Commonwealth Ave, Boston, MA 02215 | 소·돼지 곱창 등 특수부위 테이블 구이, 단품(무한리필 아님) | LB-99021; CV7 All Alc.; 수용 86명 | 활성 공식 사이트 미확인 (면허 종료 상한 02:00) | 공식 사이트 단가 미확인 (2026-12-23 기준) |
 | 낙산 BBQ (Naksan BBQ) | 1414 Commonwealth Ave, Boston, MA 02135 | 직원 그릴링 숯불 테이블 구이, 콤보·단품(무한리필 아님) | LB-99531 (면허상 DBA: Jongro BBQ); CV7 Malt Wine; 수용 87명 | 월~금 17:00~24:00, 토~일 12:00~24:00 (공식 사이트, 2026-12-23) | 공식 메뉴 페이지 단가 미표기 (2026-12-23 기준) |
 | 오미 코리안 그릴 (Omi Korean Grill) | 267 Huntington Ave, Boston, MA 02115 | 손님 직접 구이 무한리필(AYCE, 2시간 제한) | LB-445626; CV7 Malt Wine; 수용 104명 | 매일 12:00~23:00 (공식 사이트, 2026-12-23) | 상시 무한리필 1인 39.99달러, 4~8세 반값, 4세 미만 무료 (공식 사이트, 2026-12-23) |
 | 종로 BBQ 마켓 (Jongro BBQ Market) | 116-120 Brighton Ave, Allston, MA 02134 | 면허 유효; 실제 개업·고기구이 영업 여부 미확인 | LB-98957; CV7 All Alc.; 수용 400명 | 영업 여부 미확인 (BRT 2023-01-04 추진 보도; 면허 종료 02:00) | 미확인 (개업 여부 미확인, 2026-12-23 기준) |
-| [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee) | 161 Brighton Ave (면허: 161-165 Brighton Ave), Allston, MA 02134 | 직원 그릴링 세트 메뉴(무한리필 아님) | LB-98955; CV7 All Alc.; 수용 291명 (산바다·밤바다 공유) | 불일치: 매일 11:30~21:30(Secret Boston) / 11:30~23:00(Restaurantji, 2026-12-23) | 점심 30~70달러, 저녁 45~90달러 (보스톤코리아 2026-05-14; Boston.com 2026-08-06) |
 | 코리안 가든 (Korean Garden) | 122 Harvard Ave, Allston, MA 02134 | 손님 직접 구이 테이블 구이·일반 한식(무한리필 아님) | LB-99805; CV7 Malt Wine Liq.; 수용 80명 | 월~수·일 11:30~21:30, 목~토 11:30~01:00 (Time Out, 2026-03-25) | 가격대 4단계 중 2 (Time Out, 2026-03-25; 상세 단가 미확인) |
 
 면허 자료에 적힌 종료 시각(자정, 오전 1시, 오전 2시 등)은 행정상 허용 상한이며 실제 식사 마감 시간과 다를 수 있다.[1][2][3][4]
@@ -141,10 +143,11 @@ translations:
 18. 하버드스퀘어에 3층 한식 바비큐 식당 추진…올스턴 개점은 무산. 보스톤코리아 (BostonKorea). 게시일 2026-10-29. https://bostonkorea.com/news/%ED%95%98%EB%B2%84%EB%93%9C%EC%8A%A4%ED%80%98%EC%96%B4%EC%97%90-3%EC%B8%B5-%ED%95%9C%EC%8B%9D-%EB%B0%94%EB%B9%84%ED%81%90-%EC%8B%9D%EB%8B%B9-%EC%B6%94%EC%A7%84%EC%98%AC%EC%8A%A4%ED%84%B4-%EA%B0%9C%EC%A0%90%EC%9D%80-%EB%AC%B4%EC%82%B0/ (확인일 2026-12-23; tier 2: academic or news)
 19. Jinjee Allston: Korean BBQ set menus, hours and address. Secret Boston. https://secretboston.co/places/jinjee/ (확인일 2026-12-23; tier 3: official site)
 20. JINJEE (진지), Boston - Menu, Reviews, Photos, Hours. Restaurantji. https://www.restaurantji.com/ma/boston/jinjee-jinji-/ (확인일 2026-12-23; tier 3: official site)
+21. 진지 공식 인스타그램 (@jinjee.allston). Jinjee. https://www.instagram.com/jinjee.allston/ (확인일 2026-12-28; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 코리안 바비큐." 버전 75a46d91, 2026-12-23. https://mimirwiki.com/ko/wiki/korean-barbecue-in-boston
+Mimirwiki. "보스턴의 코리안 바비큐." 버전 ae2d4099, 2026-12-28. https://mimirwiki.com/ko/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-barbecue-in-boston](https://mimirwiki.com/ko/wiki/korean-barbecue-in-boston)

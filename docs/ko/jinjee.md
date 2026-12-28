@@ -4,10 +4,10 @@ subtitle: "미국 보스턴 올스턴의 직원 그릴링 코리안 바비큐 �
 canonical_url: https://mimirwiki.com/ko/wiki/jinjee
 language: ko
 page_class: entity
-revision_sha256: 52ed45ee5eda003a8e46e645d76a558c16724389037df5d04d932b6c7e235c71
-date_modified: 2026-12-23
+revision_sha256: 0b81c518217632750dcdba7025f50e526dd643348d2f47ae16a9b30ef8b36fa7
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 12
+source_count: 13
 alternates:
   md: https://mimirwiki.com/ko/wiki/jinjee.md
   txt: https://mimirwiki.com/ko/wiki/jinjee.txt
@@ -31,19 +31,19 @@ translations:
 
 # 진지 (Jinjee)
 
-> 진지(Jinjee)는 보스턴 올스턴 161 Brighton Ave의 직원 그릴링 코리안 바비큐 식당으로, 제3자 자료상 매일 11:30~21:30(Secret Boston) 또는 11:30~23:00(Restaurantji, 2026-12-23 확인) 영업하며 와규·돼지고기 패키지 가격은 점심 30~70달러·저녁 45~90달러(보스톤코리아 2026-05-14 기준)입니다. 산바다·카페 위캔드와 같은 팀이 운영합니다.
+> 진지(Jinjee)는 보스턴 올스턴 161 Brighton Ave((857) 331-0769)의 직원 그릴링 코리안 바비큐 식당입니다. Toast(2026-12-28 확인) 기준 매일 11:30~21:30(14:30~14:45 브레이크; Restaurantji는 23:00), 가격대는 $30~$60(2026-05-14 세트 기준 점심 $30~$70·저녁 $45~$90)입니다. @jinjee.allston의 Toast 링크로 예약하며 온라인 포장 주문은 현재 비활성 상태입니다.
 
-진지(Jinjee)는 미국 보스턴 올스턴 161 Brighton Avenue에 있는 직원 그릴링 코리안 바비큐 식당으로, 제3자 자료상 영업시간이 매일 11:30~21:30(Secret Boston) 또는 11:30~23:00(Restaurantji, 2026-12-23 확인)으로 엇갈리며 세트 메뉴 가격은 점심 30~70달러·저녁 45~90달러다(보스톤코리아 2026-05-14; 저녁 범위 Boston.com 2026-08-06 기준). 2026년 4월 하순 옛 태번인더스퀘어 건물 일부에 약식 개업해 자매 식당 산바다(Sanbada)·밤바다(Bombbada)와 운영팀을 공유한다. 무한리필이 아니라 직원이 테이블에서 모든 고기를 직접 구워 주는 세트 메뉴 방식이다.
+진지(Jinjee)는 미국 보스턴 올스턴 161 Brighton Ave에 있는 직원 그릴링 코리안 바비큐 식당으로, 공식 인스타그램(@jinjee.allston, 2026-12-28 확인)은 전화 (857) 331-0769와 Toast 예약·기프트카드 링크를 안내한다. 연결된 Toast 화면(2026-12-28 확인) 기준 영업시간은 매일 11:30~21:30(예약 화면상 14:30~14:45 브레이크), 가격대는 $30~$60이며, 보스톤코리아(2026-05-14) 기준 세트 메뉴는 점심 $30~$70·저녁 $45~$90이다.
 
 **다른 이름:** Jinjee, JINJEE, 진지, Jinji, Jinjee Allston
 
 ## 핵심 정보
 
-- **개업 시점:** 2026년 4월 하순 약식 개업 (2026-05-06 영업 보도) [4]
-- **주소 (언론 / 면허):** 161 Brighton Ave (면허 LB-98955: 161-165 Brighton Ave), Allston, MA 02134 [1]
-- **조리 방식:** 직원이 테이블에서 구워 주는 세트 메뉴 (무한리필 아님) [7]
-- **패키지 가격 (2026-05-14):** 점심 30~70달러, 저녁 45~90달러 (만 14세 이상 동일 메뉴 통일 주문) (기준 2026-05-14) [5]
-- **전화번호 (언론):** (857) 331-0769 [6]
+- **주소:** 161 Brighton Ave (면허 LB-98955: 161-165 Brighton Ave), Allston, MA 02134 (기준 2026-12-23) [1]
+- **전화번호 (공식 IG):** (857) 331-0769 (기준 2026-12-28) [13]
+- **영업시간 (Toast):** 매일 11:30~21:30 (예약 화면 14:30~14:45 브레이크; Restaurantji는 23:00) (기준 2026-12-28) [13]
+- **가격 정보:** 점심 $30~$70·저녁 $45~$90 (2026-05-14) / Toast 표기 $30~$60 (기준 2026-05-14) [5]
+- **예약·포장:** @jinjee.allston 연결 Toast 예약 / 온라인 포장 현재 불가(Pickup Only) (기준 2026-12-28) [13]
 
 ## 기본 정보
 
@@ -57,9 +57,10 @@ translations:
 - **개업 시점:** 2026년 4월 하순 약식 개업 / 5월 개업 보도 [5]
 - **공유 공간 수용 인원:** 291명 (1층 약 6,500제곱피트, 좌석 148석 공간·84석 공간) (기준 2026-12-23) [1]
 - **서비스 방식:** 직원 테이블 그릴링, 세트 메뉴 [5]
-- **전화번호:** (857) 331-0769 [6]
-- **영업시간 (Secret Boston):** 매일 11:30~21:30 (공식 사이트 미확인) (기준 2026-12-23) [10]
-- **인스타그램 (언론 안내):** @jinjee.allston [8]
+- **전화번호:** (857) 331-0769 (기준 2026-12-28) [13]
+- **영업시간 (Toast / Secret Boston):** 매일 11:30~21:30 (Toast 예약 화면: 14:30~14:45 브레이크) (기준 2026-12-28) [13]
+- **공식 인스타그램:** @jinjee.allston (기준 2026-12-28) [13]
+- **예약:** Toast (@jinjee.allston 프로필 링크); e-기프트카드 지원 (기준 2026-12-28) [13]
 
 ## 진지 개요와 보스턴시 면허 정보
 
@@ -91,47 +92,57 @@ Boston.com(2026-08-06)이 인용한 1인 45~90달러 범위는 위 저녁 패키
 
 ## 진지 영업시간, 대기, 접근성
 
-Boston Magazine(2026-07-02)과 Secret Boston은 모두 진지 전화번호를 `(857) 331-0769`로 기재한다.[6][10] 2026년 12월 23일 기준 공식 웹사이트가 없어 마감 시간이 출처마다 엇갈린다:
+진지 공식 인스타그램(`@jinjee.allston`, 2026-12-28 확인) 소개란에는 전화번호 `(857) 331-0769`와 Toast 예약 링크(`tables.toasttab.com/restaurants/4932080e-b3d9-4149-a3f8-5c1a212a51eb/reserve`), e-기프트카드 링크(`order.toasttab.com/egiftcards/sanbada-jinjee`)가 걸려 있다.[13] 통합 Toast 페이지(`toast.app/r/sanbada-jinjee`) 전화 칸에는 임시값 `0000000000`이 적혀 있으나 공식 인스타그램·Boston Magazine·Secret Boston은 모두 `(857) 331-0769`를 안내한다.[6][10][13] 2026년 12월 28일 기준 출처별 영업시간은 다음과 같다:
 
-| 출처 | 요일별 시간 | 확인·발행일 | 비고 |
+| 출처 | 요일별 시간 | 확인일 | 비고 |
 | --- | --- | --- | --- |
-| Secret Boston | 월~일 11:30~21:30 | 2026-12-23 | 제3자 지역 가이드 |
-| Restaurantji | 월~일 11:30~23:00 | 2026-12-23 | 제3자 식당 디렉터리 |
-| 보스턴시 면허 LB-98955 | 매일 종료 상한 02:00 (퇴장 02:30) | 2026-12-23 | 산바다·밤바다 공유 면허 상한(실제 마감 아님) |
+| Toast 온라인 주문 창 (`order.toasttab.com/online/sanbada-jinjee`) | 월~일 11:30~21:30 | 2026-12-28 | 진지/산바다 통합 페이지; 현재 온라인 주문 불가(Pickup Only) |
+| Toast 예약 화면 (`toast.app/r/sanbada-jinjee`) | 11:30~14:30, 14:45~21:30 | 2026-12-28 | 15분 브레이크 표기, 가격대 `$30-60` |
+| Secret Boston | 월~일 11:30~21:30 | 2026-12-28 | 제3자 지역 가이드 |
+| Restaurantji | 월~일 11:30~23:00 | 2026-12-28 | 제3자 디렉터리 (마감 시각 상충) |
+| 보스턴시 면허 LB-98955 | 종료 상한 02:00 (퇴장 02:30) | 2026-12-23 | 밤바다 포함 면허 상한(실제 마감 아님) |
 
-방문 참고 정보로 BU Today(2025-11-19)에 따르면 올스턴 하버드 애비뉴 상권은 MBTA 그린라인 B선(Harvard Avenue역 또는 Packard's Corner역)과 66번 버스로 접근할 수 있다.[12] 보스톤코리아(2026-05-14)는 별도 대형 전용 주차장이 없어 대중교통이나 블랜차드(Blanchard) 주류판매점 옆 공영주차장·노상 주차 이용을 권했고, 보도 당시 현장 대기자 명단 운영 중이며 예약 시스템 도입을 계획 중이라고 전했다.[5] 시 면허 기록상 공유 건물 1층 좌석 공간은 148석·84석(합산 수용 291명)이고 곽주헌 운영자는 진지 구역을 180~200석 규모로 소개했다(보스톤코리아, 2026-02-05).[1][9] 만 14세 이상 통일 패키지 주문 규정에서 13세 이하 어린이는 제외된다(보스톤코리아, 2026-05-14).[5]
+Toast 예약 취소 문구는 "방문이 어려울 경우 가능한 한 빨리 예약을 취소해 달라"이며 별도 예약금·취소 수수료는 적혀 있지 않다. 예약 인원 선택기에서 `1 guest`(1인) 선택이 가능하나 2026-12-28 확인 시 당일 1인 좌석은 마감 상태였고, 별도의 1인 방문·최소 주문 규정은 공개되지 않았다. 대중교통은 MBTA 그린라인 B선(Harvard Ave·Packard's Corner)과 66번 버스 이용이 가능하며(BU Today, 2025-11-19),[12] 보스톤코리아(2026-05-14)는 대형 전용 주차장 대신 대중교통·노상 주차·Blanchard 주류판매점 옆 공영주차장을 안내했다.[5]
 
 ## 미확인 정보와 도메인 주의사항
 
-2026년 12월 23일 기준 `jinjeeboston.com`은 도메인 네임 시스템(DNS) 기록이 없는 접속 불가 주소이며 진지의 공식 웹사이트가 아니다. Boston Magazine, Boston.com, Secret Boston의 웹사이트 링크는 모두 인스타그램 계정(`@jinjee.allston`)을 가리킨다.[6][8][10]
+2026년 12월 28일 기준 `jinjeeboston.com`은 DNS 기록이 없는 비실존 주소이며 공식 사이트가 아니다. 확인된 공식 채널은 인스타그램(`@jinjee.allston`)과 이에 연결된 Toast 예약·기프트카드 페이지다.[6][8][10][13]
 
-2026년 12월 23일 기준 공식 1차 웹페이지에서 확인되지 않은 항목은 최신 요일별 영업시간, 현재 가동 중인 온라인 예약 플랫폼·취소 규정, 1인 단독 방문 가능 여부 및 최소 주문 인원 규정, 2026년 5월 이후의 메뉴 가격 변동 여부다.[5][7][10]
+2026년 12월 28일 기준 공식 1차 메뉴판·규정 페이지에서 확인되지 않은 항목은 2026년 5월 세트 가격($30~$70 / $45~$90)의 현재 유지 여부, 온라인 주문 중단 중 전화 포장 가능 여부, 1인 방문 시 구이 주문 조건, 공휴일 영업시간 변동 여부다.[5][7][13]
 
 ## 자주 묻는 질문
 
 ### 진지는 어떤 곳인가요?
 
-진지(Jinjee)는 보스턴 올스턴 161 Brighton Ave에서 직원이 테이블에서 와규·돼지고기를 구워 주는 코리안 바비큐 식당으로, 제3자 자료상 매일 11:30~21:30(Secret Boston) 또는 11:30~23:00(Restaurantji, 2026-12-23 확인) 영업하며 패키지 가격은 점심 30~70달러·저녁 45~90달러(보스톤코리아, 2026-05-14 기준)입니다. [5][10][11]
-
-### 진지에서는 직원이 직접 고기를 구워 주나요?
-
-네. Boston.com(2026-08-06), 보스톤코리아(2026-05-14), Secret Boston 보도에 따르면 진지는 직원이 테이블 그릴에서 모든 고기를 직접 구워 주는 풀서비스 방식입니다. [5][7][10]
+진지(Jinjee)는 보스턴 올스턴 161 Brighton Ave((857) 331-0769)에 있는 직원 그릴링 코리안 바비큐 식당입니다. Toast(2026-12-28 확인) 기준 매일 11:30~21:30(14:30~14:45 브레이크) 영업하며 가격대 $30~$60이고, 보스톤코리아(2026-05-14) 기준 세트 메뉴는 점심 $30~$70·저녁 $45~$90입니다. [5][13]
 
 ### 진지는 몇 시에 마감하나요? (21:30인지 23:00인지)
 
-2026년 12월 23일 기준 자료가 엇갈립니다. Secret Boston은 매일 11:30~21:30, Restaurantji는 매일 11:30~23:00으로 표기합니다. 시 면허(LB-98955)의 02:00는 밤바다까지 포함한 허용 상한이므로 실제 마감 시간이 아니며, 방문 전 (857) 331-0769로 확인하는 것이 정확합니다. [1][6][10][11]
+진지의 통합 Toast 페이지(2026-12-28 확인)는 매일 11:30~21:30(예약 화면상 14:30~14:45 브레이크)을 안내해 Secret Boston과 일치합니다. 제3자 디렉터리 Restaurantji는 23:00으로, 시 면허 LB-98955는 밤바다 포함 상한 02:00로 적혀 있으므로 공휴일·라스트오더는 (857) 331-0769로 확인해야 합니다. [1][10][11][13]
 
-### 진지는 무한리필인가요? 가격은 얼마인가요?
+### 진지 예약은 어떻게 하며 취소 수수료가 있나요?
 
-무한리필이 아니며, 무제한 반찬이 곁들여지는 세트 패키지 방식입니다. 보스톤코리아(2026-05-14) 기준 1인 수라(점심 70달러·저녁 90달러), 진지(점심 45달러·저녁 60달러), 반상(점심 30달러·저녁 45달러)이며, Boston.com(2026-08-06)은 저녁 기준 45~90달러로 보도했습니다. [5][7]
+진지는 공식 인스타그램(@jinjee.allston, 2026-12-28 확인) 프로필의 Toast 링크(tables.toasttab.com)로 예약을 받습니다. 예약 화면에는 불참 시 미리 취소해 달라는 문구만 있고 별도 예약금이나 취소 수수료는 적혀 있지 않습니다. [13]
 
-### 같은 테이블에서 서로 다른 세트 메뉴를 시킬 수 있나요?
+### 진지에서 포장이나 온라인 주문이 되나요?
 
-보스톤코리아(2026-05-14)에 따르면 14세 이상 방문객은 한 테이블에서 같은 패키지로 통일해 주문해야 합니다. 13세 이하 어린이는 패키지 선택 의무가 없습니다. [5]
+진지의 통합 Toast 주문 페이지(order.toasttab.com/online/sanbada-jinjee, 2026-12-28 확인)에는 "Pickup Only"로 적혀 있으나 현재 온라인 주문이 비활성 상태라고 표시되며 식당((857) 331-0769)에 문의하도록 안내합니다. [13]
 
-### jinjeeboston.com이 진지 공식 사이트인가요?
+### 진지는 직원이 고기를 구워 주나요? 무한리필인가요?
 
-아닙니다. 2026년 12월 23일 기준 jinjeeboston.com은 DNS 기록이 없는 존재하지 않는 주소입니다. 주요 언론과 Secret Boston은 인스타그램(@jinjee.allston)을 안내합니다. [6][8][10]
+네, 진지는 직원이 테이블 그릴에서 모든 고기를 직접 구워 주는 방식이며 무한리필이 아닙니다. 무제한 반찬과 마무리 소프트 아이스크림이 제공되는 세트 메뉴를 운영합니다. [5][7][10]
+
+### 진지 세트 메뉴 가격과 주문 규칙은 어떻게 되나요?
+
+보스톤코리아(2026-05-14) 기준 진지 패키지는 수라(점심 $70·저녁 $90), 진지(점심 $45·저녁 $60), 반상(점심 $30·저녁 $45)이며 Toast(2026-12-28) 가격대는 $30~$60입니다. 같은 테이블의 만 14세 이상 방문객은 동일 패키지로 통일 주문해야 하며 13세 이하는 제외됩니다. [5][7][13]
+
+### 진지에 1인 단독 방문할 수 있나요?
+
+진지의 Toast 예약 화면에서는 1인(1 guest) 선택이 가능하나 2026-12-28 확인 시 당일 1인 예약 가능 좌석은 없었습니다. 별도의 1인 구이 최소 주문 규정은 공개되어 있지 않아 방문 전 (857) 331-0769로 확인해야 합니다. [13]
+
+### jinjeeboston.com이 공식 사이트인가요? 주차는 어디에 하나요?
+
+아닙니다. jinjeeboston.com은 DNS 기록이 없는 접속 불가 주소이며 공식 채널은 @jinjee.allston 인스타그램과 Toast 링크입니다. 보스톤코리아(2026-05-14)는 대형 전용 주차장이 없어 대중교통, 노상 주차, Blanchard 주류판매점 옆 공영주차장 이용을 안내합니다. [5][12][13]
 
 ## 인용 문장
 
@@ -142,6 +153,7 @@ Boston Magazine(2026-07-02)과 Secret Boston은 모두 진지 전화번호를 `(
 - 보스턴시 면허 LB-98955(Sanbada Allston, LLC)는 161-165 Brighton Ave에서 진지·산바다·밤바다를 함께 포괄한다. [1]
 - Boston Magazine(2026-07-02)과 Secret Boston은 진지 연락처를 (857) 331-0769, 주소를 161 Brighton Ave로 안내한다. [6][10]
 - jinjeeboston.com은 2026년 12월 23일 기준 DNS 기록이 없는 비실존 주소이며 공식 채널 안내로 인스타그램(@jinjee.allston)이 쓰인다. [6][8][10]
+- 2026-12-28 확인 기준 진지 공식 인스타그램(@jinjee.allston) 프로필은 전화 (857) 331-0769와 Toast 예약·e-기프트카드 링크를 안내한다. [13]
 
 ## 연표
 
@@ -165,13 +177,14 @@ Boston Magazine(2026-07-02)과 Secret Boston은 모두 진지 전화번호를 `(
 7. 5 best new restaurant openings and dining updates in Boston (August 6, 2026). Boston.com. 게시일 2026-08-06. https://www.boston.com/food/restaurants/2026/08/06/restaurant-openings-in-boston/ (확인일 2026-12-23; tier 2: academic or news)
 8. Gwyneth Paltrow dined at this Allston restaurant. Boston.com. 게시일 2026-09-16. https://www.boston.com/food/celebs/2026/09/16/gwyneth-paltrow-dined-at-this-allston-restaurant/ (확인일 2026-12-23; tier 2: academic or news)
 9. 올스턴에 고급 고기구이, 생선구이 한정식, 포차 한꺼번에 탄생...산바다, 진지, 밤바다. 보스톤코리아 (BostonKorea). 게시일 2026-02-05. https://bostonkorea.com/news/%EC%98%AC%EC%8A%A4%ED%84%B4%EC%97%90-%EA%B3%A0%EA%B8%89-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4-%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4-%ED%95%9C%EC%A0%95%EC%8B%9D-%ED%8F%AC%EC%B0%A8-%ED%95%9C%EA%BA%BC%EB%B2%88%EC%97%90-%ED%83%84%EC%83%9D%EC%82%B0%EB%B0%94%EB%8B%A4/ (확인일 2026-12-23; tier 2: academic or news)
-10. Jinjee Allston: Korean BBQ set menus, hours and address. Secret Boston. https://secretboston.co/places/jinjee/ (확인일 2026-12-23; tier 3: official site)
-11. JINJEE (진지), Boston - Menu, Reviews, Photos, Hours. Restaurantji. https://www.restaurantji.com/ma/boston/jinjee-jinji-/ (확인일 2026-12-23; tier 3: official site)
+10. Jinjee Allston: Korean BBQ set menus, hours and address. Secret Boston. https://secretboston.co/places/jinjee/ (확인일 2026-12-28; tier 3: official site)
+11. JINJEE (진지), Boston - Menu, Reviews, Photos, Hours. Restaurantji. https://www.restaurantji.com/ma/boston/jinjee-jinji-/ (확인일 2026-12-28; tier 3: official site)
 12. Getting to Know Your Neighborhood: Allston. BU Today (Boston University). 게시일 2025-11-19. https://www.bu.edu/articles/2025/getting-to-know-your-neighborhood-allston/ (확인일 2026-12-23; tier 2: academic or news)
+13. 진지 공식 인스타그램 (@jinjee.allston). Jinjee. https://www.instagram.com/jinjee.allston/ (확인일 2026-12-28; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "진지 (Jinjee)." 버전 52ed45ee, 2026-12-23. https://mimirwiki.com/ko/wiki/jinjee
+Mimirwiki. "진지 (Jinjee)." 버전 0b81c518, 2026-12-28. https://mimirwiki.com/ko/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/jinjee](https://mimirwiki.com/ko/wiki/jinjee)

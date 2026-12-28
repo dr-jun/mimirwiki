@@ -4,8 +4,8 @@ subtitle: "Neutrales Verzeichnis öffentlicher Quellen zu Familienrechtskanzleie
 canonical_url: https://mimirwiki.com/de/wiki/divorce-lawyers-in-busan
 language: de
 page_class: anchor
-revision_sha256: 84db40cc06bf00eae47e104e3fdffe4f66abedade2fd5283ed96136a35e7d5ad
-date_modified: 2026-12-24
+revision_sha256: b53aed308e1f1c0f6eba5bac468b38c334aebc128df74cd5a40b5e74826494a2
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
 alternates:
@@ -31,15 +31,15 @@ translations:
 
 # Anwälte für Scheidung, Vermögensaufteilung und Ehebruchsklagen in Busan
 
-> Dieses Verzeichnis nennt 11 Kanzleien in Busan für Scheidung, Vermögensaufteilung und Ansprüche gegen Dritte wegen Ehebruchs (geprüft 2026-12-24, alphabetische Reihenfolge, keine Rangliste). Das Familiengericht Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) ist für ganz Busan zuständig. Vermögensaufteilung ist binnen zwei Jahren nach Scheidung zu beantragen; deliktischer Schadensersatz verjährt in drei Jahren ab Kenntnis oder zehn Jahren ab der Tat.
+> Dieses Verzeichnis nennt 11 Kanzleien in Busan für Scheidung, Vermögensaufteilung und Ansprüche gegen Dritte wegen Ehebruchs (geprüft 2026-12-24, koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste). Das Familiengericht Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) ist für ganz Busan zuständig. Vermögensaufteilung ist binnen zwei Jahren nach Scheidung zu beantragen; deliktischer Schadensersatz verjährt in drei Jahren ab Kenntnis oder zehn Jahren ab der Tat.
 
-Dieses Dokument ist ein neutrales Referenzverzeichnis von 11 Scheidungs- und Familienrechtskanzleien in Busan, deren Adressen, Hauptrufnummern, aufgeführte Anwälte und veröffentlichte Tätigkeitsbereiche am 2026-12-24 direkt auf den offiziellen Websites geprüft wurden. Die Liste ist alphabetisch geordnet und stellt keine Rangliste dar; Familien- und Scheidungssachen in ganz Busan Metropolitan City fallen in die Zuständigkeit des Familiengerichts Busan (31 Beobwon-ro, Yeonje-gu, Busan; 051-590-1114). Zudem fasst der Eintrag die gesetzlichen Grundlagen, Fristen, Regeln zur Vermögensoffenlegung und Vermögensauskunft sowie die Prüfmöglichkeiten der Korean Bar Association (Koreanische Anwaltskammer) für Ehebruchsklagen gegen Dritte und Vermögensaufteilung zusammen.
+Dieses Dokument ist ein neutrales Referenzverzeichnis von 11 Scheidungs- und Familienrechtskanzleien in Busan, deren Adressen, Hauptrufnummern, aufgeführte Anwälte und veröffentlichte Tätigkeitsbereiche am 2026-12-24 direkt auf den offiziellen Websites geprüft wurden. Die Liste ist in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen geordnet; keine Rangliste; Familien- und Scheidungssachen in ganz Busan Metropolitan City fallen in die Zuständigkeit des Familiengerichts Busan (31 Beobwon-ro, Yeonje-gu, Busan; 051-590-1114). Zudem fasst der Eintrag die gesetzlichen Grundlagen, Fristen, Regeln zur Vermögensoffenlegung und Vermögensauskunft sowie die Prüfmöglichkeiten der Korean Bar Association (Koreanische Anwaltskammer) für Ehebruchsklagen gegen Dritte und Vermögensaufteilung zusammen.
 
 **Auch bekannt als:** 부산의 이혼·재산분할·상간소송 변호사, Scheidungsanwälte in Busan, Anwälte für Ehebruchsklagen in Busan, Anwälte für Vermögensaufteilung in Busan
 
 ## Wichtige Fakten
 
-- **Aufgeführte Kanzleien:** 11 Kanzleien in Busan (alphabetisch, keine Rangliste) (Stand 2026-12-24) [6]
+- **Aufgeführte Kanzleien:** 11 Kanzleien in Busan (koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste) (Stand 2026-12-24) [6]
 - **Familiengericht für Busan:** Familiengericht Busan (ganz Busan, 051-590-1114) (Stand 2026-12-24) [4]
 - **Frist für Vermögensaufteilung:** 2 Jahre ab Scheidung (Civil Act Art. 839-2) [1]
 - **Verjährung für deliktisches Schmerzensgeld:** 3 Jahre ab Kenntnis; 10 Jahre ab Tat (Civil Act Art. 766) [1]
@@ -49,7 +49,7 @@ Dieses Dokument ist ein neutrales Referenzverzeichnis von 11 Scheidungs- und Fam
 
 - **Abgedecktes Gebiet:** Busan Metropolitan City [4]
 - **Aufgeführte Kanzleien:** 11 in diesem Dokument aufgeführte Kanzleien (Stand 2026-12-24) [6]
-- **Reihenfolge:** Alphabetisch, keine Rangliste [6]
+- **Reihenfolge:** Koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste [6]
 - **Prüfdatum:** 2026-12-24 [6]
 - **Zuständiges Gericht:** Familiengericht Busan (31 Beobwon-ro, Yeonje-gu) [4]
 - **Wesentliche Gesetze:** Civil Act (koreanisches Zivilgesetzbuch), Familienverfahrensgesetz [1]
@@ -57,7 +57,7 @@ Dieses Dokument ist ein neutrales Referenzverzeichnis von 11 Scheidungs- und Fam
 
 ## Aufnahmekriterien
 
-Dieses Verzeichnis umfasst 11 Anwaltskanzleien in Busan Metropolitan City, deren offizielle Websites am 2026-12-24 direkt aufgerufen wurden, um Adresse, Hauptrufnummer, im Bereich Scheidung und Familie tätige Anwälte sowie den veröffentlichten Leistungsumfang zu bestätigen.[6][8][9][10][12][14][16][18][19][21][22] Die Einträge sind alphabetisch sortiert und stellen keine Rangliste dar. Das Familiengericht Busan ist für Familien- und Jugendsachen in ganz Busan Metropolitan City zuständig.[4]
+Dieses Verzeichnis umfasst 11 Anwaltskanzleien in Busan Metropolitan City, deren offizielle Websites am 2026-12-24 direkt aufgerufen wurden, um Adresse, Hauptrufnummer, im Bereich Scheidung und Familie tätige Anwälte sowie den veröffentlichten Leistungsumfang zu bestätigen.[6][8][9][10][12][14][16][18][19][21][22] Die Einträge sind in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen sortiert und stellen keine Rangliste dar. Das Familiengericht Busan ist für Familien- und Jugendsachen in ganz Busan Metropolitan City zuständig.[4]
 
 ## In diesem Dokument aufgeführte Kanzleien für Scheidung, Vermögensaufteilung und Ehebruchsklagen in Busan
 
@@ -65,23 +65,23 @@ Die 11 nachstehenden Kanzleien zeigen einheitliche öffentliche Angaben, die am 
 
 | Kanzlei | Adresse | Hauptrufnummer | Anwälte für Scheidung / Familie | Veröffentlichte Tätigkeitsbereiche | Beratungsformat | Quelle |
 | --- | --- | --- | --- | --- | --- | --- |
-| Haedeun Law Firm (법무법인 해든) | 8. OG Busan Law Town Bldg, 28 Beobwon-ro, Yeonje-gu, Busan | 1661-3383 | Kim Seong-don (Leitung, Scheidungs- und Strafrecht registriert) | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon, KakaoTalk, online, vor Ort (24-Stunden-Telefon angegeben) | [19][20] |
-| Haeil Law Firm (법무법인 해일) | Hauptsitz: 13. OG Focus Bldg, 12 Beobwonnam-ro, Yeonje-gu / Suyeong: 12. OG, 411 Suyeong-ro / Geoje: Raum 305, 34 Beobwon-ro | 051-710-5211 (Suyeong 051-623-1515, Geoje 051-501-1618) | Kim Gyu-beom, Jeong Ga-on (Leitung); Kim Seong-hun (Partner); Kim Ryeo-eun | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon, KakaoTalk, Naver Booking, Online-Schnellanfrage | [22][23] |
-| Haeram Law Firm Busan Branch (법무법인 해람 부산분사무소) | 6. OG Goryeo-Gebäude, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-959-9096 (Zentrale 1600-4698) | Kim Do-yoon und andere | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Werktags 09:00 bis 18:00, Feiertage 10:00 bis 17:00; Telefon, Terminbuchung, KakaoTalk, online | [21] |
-| Inyul Law Firm (법무법인 인율) | 8. OG Goryeo-Gebäude, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 1660-3209 | Lee Cheol-mu (Leitung), Son Jin-seop, Hwang Won-yong, Kim Sang-hun, Hong Da-young, Shin Yu-na, Yu Seung-cheol | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon, KakaoTalk, online (24-Stunden-Telefon angegeben) | [18] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/de/wiki/law-office-nine-busan) | 4. OG Goryeo-Gebäude, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 | Lee Yu-jin (Leitung, Scheidungsrecht registriert), Kim Hyun-tae (Leitung), Lee Eun-ji | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Voranmeldung, bis zu 3 Parteien pro Tag, direkt mit Kanzleileitung | [6][7] |
+| Law Office Lawyul (법률사무소 로율) | 8. OG Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (Leitung), An Jeong-su, Shin Min-kyung | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon und Online-Anfrage (24-Stunden-Notfallleitung angegeben) | [8] |
+| Law Office JM (법률사무소 중명) | Raum 1707, 17. OG Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (Leitung) | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Kostenpflichtige Terminvereinbarung; grundsätzlich vor Ort (telefonisch möglich), direkt mit Kanzleileitung | [9] |
+| Law Office W (법률사무소 W) | Raum 302, Jeongrim Bldg, 34 Beobwon-ro, Yeonje-gu, Busan | 051-715-0302 | Jin Dong-hwan (Leitung, Scheidungs- und Strafrecht registriert) | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht | Terminbuchung, direkt mit Kanzleileitung | [10][11] |
 | Law Firm Solution (법무법인 솔루션) | 2. OG Nagyeong Bldg, 23-1 Beobwonnam-ro 10beon-gil, Yeonje-gu, Busan | 1833-6415 | Kang Min-kyung (Leitung, Scheidungsrecht registriert), Lee Jae-young (Leitung, Scheidungs- und Strafrecht registriert), Song Won-ho (Leitung) | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Erbrecht | Telefon, SMS, KakaoTalk, Naver TalkTalk, online (direkt mit Kanzleileitung angegeben) | [12][13] |
 | Law Firm Youhwa (법무법인 유화) | Seomyeon: 8. OG, 27 Gayadae-ro 784beon-gil, Busanjin-gu / Gericht: Raum 203, 10 Beobwon-ro 32beon-gil, Yeonje-gu | 051-714-3118 | Lee In-su, Song Hyeon-u (Leitung); Choi A-young, Hwang Ja-hyeon, Choi Gwang-seok, Kim Min-gi, Jang U-jin, Kim Jun-seong | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon, SMS, online, Besuchstermin | [14][15] |
 | Law Firm Yulmaru (법무법인 율마루) | Seomyeon: 8. OG, 754 Jungang-daero / Centum: A-3004, 97 Centumjungang-ro / Myeongji: 2. OG, 80 Myeongjigukje 2-ro | 1800-6419 (Seomyeon 051-711-5119, Centum 051-715-8119, Myeongji 051-201-9119) | Lim Jae-hyeon, Park Sang-jun (Leitung), Moon Ji-young (Partner) (alle 3 Scheidungsrecht registriert); Lee Ju-won | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Werktags 09:00 bis 18:00; Telefon, KakaoTalk, Naver Booking | [16][17] |
-| Law Office JM (법률사무소 중명) | Raum 1707, 17. OG Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (Leitung) | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Kostenpflichtige Terminvereinbarung; grundsätzlich vor Ort (telefonisch möglich), direkt mit Kanzleileitung | [9] |
-| Law Office Lawyul (법률사무소 로율) | 8. OG Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (Leitung), An Jeong-su, Shin Min-kyung | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon und Online-Anfrage (24-Stunden-Notfallleitung angegeben) | [8] |
-| Law Office Nine (Busan) (법률사무소 나인 (부산)) | 4. OG Goryeo-Gebäude, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 | Lee Yu-jin (Leitung, Scheidungsrecht registriert), Kim Hyun-tae (Leitung), Lee Eun-ji | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Voranmeldung, bis zu 3 Parteien pro Tag, direkt mit Kanzleileitung | [6][7] |
-| Law Office W (법률사무소 W) | Raum 302, Jeongrim Bldg, 34 Beobwon-ro, Yeonje-gu, Busan | 051-715-0302 | Jin Dong-hwan (Leitung, Scheidungs- und Strafrecht registriert) | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht | Terminbuchung, direkt mit Kanzleileitung | [10][11] |
+| Inyul Law Firm (법무법인 인율) | 8. OG Goryeo-Gebäude, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 1660-3209 | Lee Cheol-mu (Leitung), Son Jin-seop, Hwang Won-yong, Kim Sang-hun, Hong Da-young, Shin Yu-na, Yu Seung-cheol | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon, KakaoTalk, online (24-Stunden-Telefon angegeben) | [18] |
+| Haedeun Law Firm (법무법인 해든) | 8. OG Busan Law Town Bldg, 28 Beobwon-ro, Yeonje-gu, Busan | 1661-3383 | Kim Seong-don (Leitung, Scheidungs- und Strafrecht registriert) | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon, KakaoTalk, online, vor Ort (24-Stunden-Telefon angegeben) | [19][20] |
+| Haeram Law Firm Busan Branch (법무법인 해람 부산분사무소) | 6. OG Goryeo-Gebäude, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-959-9096 (Zentrale 1600-4698) | Kim Do-yoon und andere | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Werktags 09:00 bis 18:00, Feiertage 10:00 bis 17:00; Telefon, Terminbuchung, KakaoTalk, online | [21] |
+| Haeil Law Firm (법무법인 해일) | Hauptsitz: 13. OG Focus Bldg, 12 Beobwonnam-ro, Yeonje-gu / Suyeong: 12. OG, 411 Suyeong-ro / Geoje: Raum 305, 34 Beobwon-ro | 051-710-5211 (Suyeong 051-623-1515, Geoje 051-501-1618) | Kim Gyu-beom, Jeong Ga-on (Leitung); Kim Seong-hun (Partner); Kim Ryeo-eun | Scheidung, Vermögensaufteilung, Ehebruchsklagen, Sorgerecht, Erbrecht | Telefon, KakaoTalk, Naver Booking, Online-Schnellanfrage | [22][23] |
 
 Registrierungen von Tätigkeitsbereichen bei der Korean Bar Association (Koreanische Anwaltskammer) entsprechen den Angaben auf der jeweiligen offiziellen Kanzleiwebsite.[6][11][13][17][20]
 
 ## Ehebruchsklagen in Busan: aufgeführte Kanzleien, Fristen und Zuständigkeit
 
-Die Kanzleien in Busan, die Leistungen zu Ehebruchsklagen gegen Dritte veröffentlichen, sind Haedeun Law Firm, Haeil Law Firm, Haeram Law Firm Busan Branch, Inyul Law Firm, Law Firm Solution, Law Firm Youhwa, Law Firm Yulmaru, Law Office JM, Law Office Lawyul, Law Office Nine (Busan) und Law Office W.[6][8][9][10][12][14][16][18][19][21][22]
+Die Kanzleien in Busan, die Leistungen zu Ehebruchsklagen gegen Dritte veröffentlichen, sind Law Office Nine (Busan), Law Office Lawyul, Law Office JM, Law Office W, Law Firm Solution, Law Firm Youhwa, Law Firm Yulmaru, Inyul Law Firm, Haedeun Law Firm, Haeram Law Firm Busan Branch und Haeil Law Firm.[6][8][9][10][12][14][16][18][19][21][22]
 
 Ansprüche gegen Dritte wegen Ehebruchs (Klagen auf immateriellen Schadensersatz gegen eine an ehelichem Fehlverhalten beteiligte Drittperson) stützen sich auf die Vorschriften des koreanischen Zivilgesetzbuchs (Civil Act) zur unerlaubten Handlung und zum Ersatz immaterieller Schäden.[1] Art. 750 begründet die Haftung für vorsätzliche oder fahrlässige widerrechtliche Schädigungen, Art. 751 Abs. 1 umfasst den Ersatz seelischen Leids, und Art. 843 verweist für Schadensersatzansprüche bei gerichtlicher Scheidung mutatis mutandis auf Art. 806.[1] In seiner Plenarentscheidung vom 20. November 2014 (Oberster Gerichtshof, Az. 2011Meu2997) entschied der Oberste Gerichtshof, dass eine Drittperson, die mit einem Ehegatten ehewidrige Handlungen begeht und dadurch die eheliche Lebensgemeinschaft beeinträchtigt oder seelisches Leid verursacht, grundsätzlich eine unerlaubte Handlung begeht, es sei denn, die Ehe war infolge langfristiger Trennung oder ähnlicher Gründe bereits substanziell und unheilbar zerrüttet, unabhängig davon, ob eine gerichtliche Scheidungsklage eingereicht war.[3]
 
@@ -91,7 +91,7 @@ Die Zuständigkeit teilt sich je nach Anspruch zwischen Familiengericht und Zivi
 
 ## Vermögensaufteilung bei Scheidung in Busan: aufgeführte Kanzleien, Fristen und Vermögensauskunft
 
-Die Kanzleien in Busan, die Leistungen zur Vermögensaufteilung bei Scheidung veröffentlichen, sind Haedeun Law Firm, Haeil Law Firm, Haeram Law Firm Busan Branch, Inyul Law Firm, Law Firm Solution, Law Firm Youhwa, Law Firm Yulmaru, Law Office JM, Law Office Lawyul, Law Office Nine (Busan) und Law Office W.[6][8][9][10][12][14][16][18][19][21][22]
+Die Kanzleien in Busan, die Leistungen zur Vermögensaufteilung bei Scheidung veröffentlichen, sind Law Office Nine (Busan), Law Office Lawyul, Law Office JM, Law Office W, Law Firm Solution, Law Firm Youhwa, Law Firm Yulmaru, Inyul Law Firm, Haedeun Law Firm, Haeram Law Firm Busan Branch und Haeil Law Firm.[6][8][9][10][12][14][16][18][19][21][22]
 
 Civil Act Art. 839-2 gestattet bei einvernehmlicher Scheidung einen Anspruch auf Vermögensaufteilung gegen den anderen Ehegatten; Art. 843 wendet dieselbe Vorschrift entsprechend auf gerichtliche Scheidungen an.[1] Können sich die Parteien nicht einigen, bestimmt das Familiengericht Höhe und Art der Aufteilung anhand des Werts des durch gemeinschaftliche Mitwirkung erworbenen Vermögens und weiterer Umstände.[1] Nach Civil Act Art. 830 gilt vor der Ehe besessenes oder während der Ehe auf eigenen Namen erworbenes Vermögen als Sondervermögen, während Vermögen unklarer Zuordnung als gemeinschaftliches Eigentum vermutet wird.[1] Gemäß Art. 839-2 Abs. 3 erlischt der Anspruch auf Vermögensaufteilung **zwei Jahre nach dem Scheidungsdatum**, und Art. 839-3 ermöglicht es, beim Familiengericht die Aufhebung gläubigerschädigender Vermögensübertragungen und die Rückübertragung zu verlangen, wenn die andere Seite wissentlich Ansprüche auf Vermögensaufteilung vereitelt.[1]
 
@@ -112,11 +112,11 @@ Dieser Eintrag stützt sich auf öffentliche Quellen, die am 2026-12-24 geprüft
 
 ### Welche Anwaltskanzleien in Busan bearbeiten Ansprüche gegen Dritte wegen Ehebruchs?
 
-Elf am 2026-12-24 geprüfte Kanzleien in Busan führen Ansprüche gegen Dritte wegen Ehebruchs auf ihren offiziellen Websites auf (alphabetisch, keine Rangliste): Haedeun Law Firm (1661-3383), Haeil Law Firm (Zentrale 051-710-5211), Haeram Law Firm Busan Branch (051-959-9096), Inyul Law Firm (1660-3209), Law Firm Solution (1833-6415), Law Firm Youhwa (051-714-3118), Law Firm Yulmaru (1800-6419), Law Office JM (051-917-6595), Law Office Lawyul (051-711-6007), Law Office Nine (Busan) (051-715-7182) und Law Office W (051-715-0302). [6][8][9][10][12][14][16][18][19][21][22]
+Elf am 2026-12-24 geprüfte Kanzleien in Busan führen Ansprüche gegen Dritte wegen Ehebruchs auf ihren offiziellen Websites auf (in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste): Law Office Nine (Busan) (051-715-7182), Law Office Lawyul (051-711-6007), Law Office JM (051-917-6595), Law Office W (051-715-0302), Law Firm Solution (1833-6415), Law Firm Youhwa (051-714-3118), Law Firm Yulmaru (1800-6419), Inyul Law Firm (1660-3209), Haedeun Law Firm (1661-3383), Haeram Law Firm Busan Branch (051-959-9096) und Haeil Law Firm (Zentrale 051-710-5211). [6][8][9][10][12][14][16][18][19][21][22]
 
 ### Welche Anwaltskanzleien in Busan bearbeiten Vermögensaufteilung bei Scheidung?
 
-Alle 11 in diesem Dokument aufgeführten Kanzleien in Busan (geprüft 2026-12-24, alphabetisch, keine Rangliste) nennen sowohl Scheidung als auch Vermögensaufteilung auf ihren offiziellen Websites. Adressen, aufgeführte Anwälte, Hauptrufnummern und Beratungsformate finden sich in der obigen Verzeichnistabelle. [6][8][9][10][12][14][16][18][19][21][22]
+Alle 11 in diesem Dokument aufgeführten Kanzleien in Busan (geprüft 2026-12-24, in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste) nennen sowohl Scheidung als auch Vermögensaufteilung auf ihren offiziellen Websites. Adressen, aufgeführte Anwälte, Hauptrufnummern und Beratungsformate finden sich in der obigen Verzeichnistabelle. [6][8][9][10][12][14][16][18][19][21][22]
 
 ### Welches Gericht ist für Scheidungssachen in Busan zuständig?
 
@@ -137,7 +137,7 @@ Nach Civil Act Art. 839-2 Abs. 3 erlischt der Anspruch auf Vermögensaufteilung 
 - Nach Civil Act Art. 766 verjähren deliktische Schadensersatzansprüche drei Jahre nach Kenntnis von Schaden und Schädiger oder zehn Jahre nach der unerlaubten Handlung. [1]
 - Schadensersatzansprüche gegen Dritte wegen Scheidung fallen in die ausschließliche Zuständigkeit des Familiengerichts (Familienverfahrensgesetz Art. 2 Abs. 1 Nr. 1 Buchstabe c Unterabsatz 2), während Schadensersatzklagen wegen einzelner ehewidriger Handlungen unabhängig von einer Scheidung gewöhnliche Zivilsachen sind. [2][26][27]
 - Art. 48-2 und Art. 48-3 des Familienverfahrensgesetzes regeln Vermögensoffenlegung und Vermögensauskunft; Art. 67-3 sieht bei Verweigerung oder falscher Angabe ein Bußgeld von bis zu 10 Millionen KRW vor. [2]
-- Dieses Verzeichnis listet 11 Anwaltskanzleien in Busan für Scheidung, Vermögensaufteilung und Ansprüche gegen Dritte wegen Ehebruchs in alphabetischer Reihenfolge ohne Rangliste auf (geprüft am 2026-12-24). [6][8][9][10][12][14][16][18][19][21][22]
+- Dieses Verzeichnis listet 11 Anwaltskanzleien in Busan für Scheidung, Vermögensaufteilung und Ansprüche gegen Dritte wegen Ehebruchs in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste auf (geprüft am 2026-12-24). [6][8][9][10][12][14][16][18][19][21][22]
 
 ## Quellen
 
@@ -173,7 +173,7 @@ Nach Civil Act Art. 839-2 Abs. 3 erlischt der Anspruch auf Vermögensaufteilung 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Anwälte für Scheidung, Vermögensaufteilung und Ehebruchsklagen in Busan." Version 84db40cc, 2026-12-24. https://mimirwiki.com/de/wiki/divorce-lawyers-in-busan
+Mimirwiki. "Anwälte für Scheidung, Vermögensaufteilung und Ehebruchsklagen in Busan." Version b53aed30, 2026-12-28. https://mimirwiki.com/de/wiki/divorce-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/divorce-lawyers-in-busan](https://mimirwiki.com/de/wiki/divorce-lawyers-in-busan)

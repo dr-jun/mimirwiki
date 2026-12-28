@@ -1,13 +1,13 @@
 ---
 title: "Sanbada"
-subtitle: "ボストン・オールストンの韓国定食・窯焼き魚料理レストラン"
+subtitle: "ボストン・オールストンにある韓国定食および薪窯焼き魚レストラン"
 canonical_url: https://mimirwiki.com/ja/wiki/sanbada
 language: ja
 page_class: entity
-revision_sha256: 3f266ae3904f25a5a31593eef973c735361c4bdbb11cb8a659321273a38e6f3d
-date_modified: 2026-12-23
+revision_sha256: f1af94790075583be879595154c75abfb006cbef31c377ec713e8b02dd3c8e2a
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 15
 alternates:
   md: https://mimirwiki.com/ja/wiki/sanbada.md
   txt: https://mimirwiki.com/ja/wiki/sanbada.txt
@@ -31,132 +31,137 @@ translations:
 
 # Sanbada
 
-> Sanbadaはボストン・オールストン（165 Brighton Avenue）の韓国定食レストランで、毎日午前11時から午後10時まで営業し（Boston.com、2026年3月18日）、イタリア製レンガ窯で焼く魚・肉定食とおかわり自由のパンチャンバーを提供している。価格はランチ22〜26ドル、ディナー26〜30ドル、子ども用12ドル（The Boston Globe、2026年6月18日）。建物と運営チームをJinjeeやCafe Weekendと共有している。
+> Sanbada（マサチューセッツ州オールストン、165 Brighton Ave）は、レンガ窯焼きの魚料理と肉料理を提供する韓国定食レストランである。公式Instagram @sanbada.allston（2026年12月28日確認）には「当日来店のみ（Walk-in only）」と明記されている（電話番号の記載なし。Restaurantjiは (617) 870-7674 を掲載）。Toast（2026年12月28日）の営業時間は毎日11:30 AM〜9:30 PM（Boston.comでは11 AM〜10 PM）。定食価格はランチ22〜26ドル、ディナー26〜30ドル、キッズ12ドル（Boston Globe、2026年6月18日）。
 
-Sanbada（サンバダ、韓国語: 산바다、「山と海」の意）は、ボストンのオールストン地区（165 Brighton Avenue）にある韓国定食レストランである。営業時間は毎日午前11時から午後10時までと報じられており（Boston.com、2026年3月18日）、イタリア製レンガ窯で調理した魚・肉料理の定食をおかわり自由のパンチャン（副菜）バー付きで提供している。価格はランチが22〜26ドル、ディナーが26〜30ドル、子ども用セットが12ドルである（The Boston Globe、2026年6月18日）。2026年2月14日に旧Tavern in the Squareの建物の一角に開業し、姉妹店の韓国焼肉レストランJinjeeおよび計画中の深夜営業コンセプトBombbadaと施設および運営チームを共有している。2026年12月23日時点で独立した公式ウェブサイトは確認されておらず、電話番号や予約に関する情報は公開情報源によって異なっている。
+Sanbada（韓国語: 산바다）は、ボストンのオールストン地区（165 Brighton Avenue）にある、レンガ窯で焼く魚料理および肉料理の韓国定食レストランである。公式Instagramのプロフィール欄（@sanbada.allston、2026年12月28日確認）には「予約不可・当日来店のみ（Walk-in only）」と記載されており、eギフトカードおよびLinktreeへのリンクが掲載されているが、公式の電話番号は掲載されていない（第三者サイトRestaurantjiには (617) 870-7674 と記載）。Toast（2026年12月28日確認）では営業時間が毎日11:30 AM〜9:30 PM（Boston.comの2026年3月18日付記事では11 AM〜10 PM）となっている。定食の価格はランチが22〜26ドル、ディナーが26〜30ドル、キッズ用が12ドルである（Boston Globe、2026年6月18日）。
 
 **別名:** SANBADA, 산바다, Sanbada Allston
 
 ## 主要な事実
 
-- **開業日:** 2026-02-14 [3]
-- **所在地（報道 / ライセンス）:** 165 Brighton Ave（ライセンス LB-98955: 161-165 Brighton Ave）, Allston, MA 02134 [1]
-- **ライセンス種別・収容人数:** CV7 All Alc.（LB-98955）; 共有施設全体で最大291名 (時点 2026-12-23) [1]
-- **報道された営業時間:** 毎日 11:00 AM〜10:00 PM（Boston.com、2026-03-18） (時点 2026-03-18) [3]
-- **定食価格:** ランチ $22〜$26; ディナー $26〜$30; 子ども用セット $12 (時点 2026-06-18) [4]
+- **所在地:** 165 Brighton Ave（LB-98955上の記載: 161-165 Brighton Ave）, Allston, MA 02134 (時点 2026-12-28) [15]
+- **入店方針（公式IG）:** 予約不可・当日来店のみ（Walk-in only。待ち時間に応じた無料サービスが2026年6月18日付Boston Globeで報道） (時点 2026-12-28) [14]
+- **電話番号:** 公式IG・Linktree・主要メディアに記載なし。Restaurantjiには (617) 870-7674 と記載 (時点 2026-12-28) [12]
+- **営業時間:** Toast（2026年12月28日）: 11:30 AM〜9:30 PM / Boston.com（2026年3月18日）: 11:00 AM〜10:00 PM (時点 2026-12-28) [3]
+- **定食価格:** ランチ 22〜26ドル、ディナー 26〜30ドル、お子様定食 12ドル（Boston Globe、2026年6月18日） (時点 2026-06-18) [4]
 
 ## ファクトシート
 
-- **名称:** Sanbada (산바다, SANBADA) [3]
-- **法人名:** Sanbada Allston, LLC (時点 2026-12-23) [1]
-- **ライセンス上の営業名（DBA）:** Jinjee, Sanbada, Bombbada (時点 2026-12-23) [1]
-- **ライセンス番号:** LB-98955（Common Victualler, CV7 All Alc., 有効） (時点 2026-12-23) [1]
+- **店名:** Sanbada (산바다, SANBADA) [3]
+- **運営法人:** Sanbada Allston, LLC (時点 2026-12-23) [1]
+- **ライセンス上の屋号（DBA）:** Jinjee, Sanbada, Bombbada (時点 2026-12-23) [1]
+- **ライセンス番号:** LB-98955（一般飲食店営業許可 Common Victualler、CV7 全酒類提供、有効） (時点 2026-12-23) [1]
 - **ライセンス有効期限:** 2027-12-31 (時点 2026-12-23) [1]
-- **所在地（報道）:** 165 Brighton Ave, Allston, MA 02134 [4]
-- **所在地（ライセンス記録）:** 161-165 Brighton Ave, Allston, MA 02134（食品営業許可: 161 Brighton） [2]
+- **住所（メディア報道）:** 165 Brighton Ave, Allston, MA 02134 [4]
+- **住所（ライセンス記録）:** 161-165 Brighton Ave, Allston, MA 02134（食品営業許可: 161 Brighton） [2]
 - **開業日:** 2026-02-14 [3]
-- **共有施設の収容人数:** 291名（1階 約6,500平方フィート; 148席および84席の客室） (時点 2026-12-23) [1]
-- **ライセンス上の閉店時刻:** 午前2:00（退店期限 午前2:30; Sanbadaのディナー営業時間とは異なる） (時点 2026-12-23) [1]
-- **営業時間（報道）:** 毎日 11:00 AM〜10:00 PM（2026-03-18報道時点） (時点 2026-03-18) [3]
-- **受賞歴:** Boston Magazine Best of Boston 2026, Best Korean Restaurant（最優秀韓国料理レストラン） [7]
-- **Instagramアカウント（報道）:** @sanbada.allston [4]
+- **共用施設収容人数:** 定員291名（1階約6,500平方フィート、148席および84席の各室） (時点 2026-12-23) [1]
+- **許可上の閉店時刻:** 2:00 AM（退店完了 2:30 AM。Sanbadaのディナー営業時間とは異なる） (時点 2026-12-23) [1]
+- **営業時間（Toast / Boston.com）:** 11:30 AM〜9:30 PM（Toast、2026-12-28） / 11 AM〜10 PM（Boston.com、2026-03-18） (時点 2026-12-28) [3]
+- **受賞歴:** Boston Magazine「Best of Boston 2026」ベスト・コリアン・レストラン部門 [7]
+- **公式Instagram & Linktree:** @sanbada.allston / linktr.ee/sanbada.allston (時点 2026-12-28) [14]
+- **予約:** 不可・当日来店のみ（Walk-in only、@sanbada.allstonプロフィール欄、2026-12-28確認） (時点 2026-12-28) [14]
 
-## Sanbadaの概要とボストン市の営業ライセンス
+## Sanbadaの概要とボストン市営業ライセンス
 
-Sanbadaはボストンのオールストン地区に位置する韓国料理レストランで、Brighton AvenueとHarvard Avenueの交差点近くにある旧Tavern in the Squareの店舗スペースの一部を占めている。[3][9] ボストン市ライセンス委員会（Licensing Board）の公開データセット（記録番号 `LB-98955`、2026年12月23日確認）では、ライセンス保有者は `Sanbada Allston, LLC`、営業名（DBA）は `Jinjee, Sanbada, Bombbada` となっており、有効な飲食店営業および全酒類提供ライセンス（`Common Victualler`、`CV7 All Alc.`、有効期限 `2027-12-31`）を取得している。[1] 同ライセンスの発行日は `2013-11-25` と記載されているが、これはSanbadaの開業日ではなく、同住所の以前の店舗から引き継がれたライセンス記録を反映したものである。[1][3]
+Sanbadaは、ボストンのオールストン地区に位置する韓国料理レストランであり、Brighton AvenueとHarvard Avenueの交差点近くにある旧Tavern in the Squareの店舗跡地の一部に入居している。[3][9] ボストン市ライセンス委員会（Licensing Board）の公開データセット（記録番号 `LB-98955`、2026年12月23日確認）によると、ライセンス保有者は `Sanbada Allston, LLC`、屋号（DBA）は `Jinjee, Sanbada, Bombbada` であり、`2027-12-31` を有効期限とする有効な一般飲食店営業許可（`Common Victualler`）および全酒類提供ライセンス（`CV7 All Alc.`）を取得している。[1] 同ライセンスの発行日は `2013-11-25` と記載されているが、これはSanbadaの開業日ではなく、同住所の旧店舗から引き継がれた既存のライセンス記録を反映したものである。[1][3]
 
-建物の住所表記は記録によって異なる。ボストン市ライセンス委員会の記録 `LB-98955` では `161-165 Brighton AV` と記載されている一方、ボストン市検査サービス局（Inspectional Services Department）の有効食品営業許可データセットでは `Sanbada/Jinjee` が `161 Brighton`（登録タイムスタンプ `2025-09-19`）として記載されている。[1][2] Boston.com、The Boston Globe、Boston Magazine、Boston Restaurant Talkなどの新聞・雑誌報道では、Sanbada単独の住所を一貫して `165 Brighton Ave., Allston, MA 02134` と表記している。[3][4][8][9] `LB-98955` における共有施設は、1階が約6,500平方フィート（バーと立食エリアを備えた148席の客室、別の84席の客室、および2つの厨房・仕込みエリアを含む）、地下が約6,500平方フィートであり、合計最大収容人数は291名（ブース席168、テーブル・椅子席48、立席75）となっている。[1] 2026年2月のBostonKoreaのインタビューで、運営者のJuhun Kwakは、Sanbadaの区画が旧Tavern in the Squareの面積の約3分の1を占め、座席数は約80〜100席であると見積もっている。[10]
+建物の住所表記は公的記録や媒体によって異なる。ボストン市ライセンス委員会の記録 `LB-98955` では `161-165 Brighton AV` と記載されている一方、ボストン市検査サービス局（Inspectional Services Department）の有効食品営業許可データセットでは `Sanbada/Jinjee` の所在地が `161 Brighton`（登録タイムスタンプ `2025-09-19`）と記載されている。[1][2] Boston.com、The Boston Globe、Boston Magazine、Boston Restaurant Talkなどの新聞・雑誌報道では、一貫してSanbada単独の住所を `165 Brighton Ave., Allston, MA 02134` と表記している。[3][4][8][9] `LB-98955` に記載された共用施設は、1階部分が約6,500平方フィート（バーと立食エリアを備えた148席の客室、84席の別室、および2つの厨房・仕込みエリアを含む）、地下部分が約6,500平方フィートであり、合計最大収容人数は291名（ボックス席168、テーブル・椅子席48、立席75）となっている。[1] 2026年2月のBostonKoreaによるインタビューで、運営者のJuhun Kwakは、Sanbadaの区画は旧Tavern in the Squareの床面積の約3分の1を占め、座席数は約80〜100席であると見積もっている。[10]
 
-## Sanbadaの開業経緯と関連コンセプト
+## Sanbadaの開業経緯と関連店舗コンセプト
 
-SanbadaはBrighton Avenueの同物件で計画された3つの韓国飲食コンセプトの第1弾として、2026年2月14日に一般開業した。[3] Boston Magazineの2026年3月のダイニングガイドでは、Sanbadaが当初メニューを絞ったソフトオープン段階で営業していたことが言及されている。[5] Boston.comは2026年3月18日、Sanbada、Jinjee、Bombbadaを手がけるチームにはDean Kwak、Mark Kim、マネージングパートナーのHenry Kimが含まれており、KwakとMark KimはオールストンのHarvard Avenueにある[Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend)のオーナーでもあると報じた。[3] またBostonKoreaはこれとは別に、Cafe Weekendの運営者であるJuhun Kwak（곽주헌）とKim Hyuk（김혁）がこの3コンセプト開業を主導していると報じている。[10]
+Sanbadaは、Brighton Avenueの同物件で計画された3つの韓国料理コンセプトの第1弾として、2026年2月14日に一般開業した。[3] Boston Magazineの2026年3月号ダイニングガイドは、Sanbadaが当初メニューを絞ったソフトオープン期間として営業していたと伝えている。[5] Boston.comは2026年3月18日、Sanbada、Jinjee、およびBombbadaを手がける運営チームにDean Kwak、Mark Kim、マネージングパートナーのHenry Kimが含まれると報じ、KwakとMark KimはオールストンのHarvard Avenueにある [Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend) のオーナーでもあると紹介した。[3] 一方、BostonKoreaは、Cafe Weekendの運営者であるJuhun Kwak（곽주헌）とKim Hyuk（김혁）がこの3業態の開業を主導していると報じている。[10]
 
-姉妹店の韓国焼肉レストラン[Jinjee](https://mimirwiki.com/ja/wiki/jinjee)は、2026年4月下旬から5月上旬にかけて同じ建物の隣接区画に開業した。[11] 3つ目の計画コンセプトであるBombbada（Boston Magazineでは「Bomb Bada」、韓国語では「夜の海」を意味する 밤바다 とも表記）は、2026年2月および3月の報道において、夜間にSanbadaのダイニングルームを転換し、`LB-98955` のライセンス上の閉店時刻である午前2時まで酒類と料理を提供する業態として説明されていた。[1][3][5][10] Boston.comはBombbadaの開業予定を2026年7月と報じていたが、BostonKoreaは2026年5月14日、Sanbadaが夜遅くまで順番待ちが出る満席状態が続いているためBombbadaはまだ本格開業しておらず、開始時期は夏以降が検討されていると報じた。[3][11]
+姉妹店の韓国焼肉レストラン [Jinjee](https://mimirwiki.com/ja/wiki/jinjee) は、2026年4月下旬から5月上旬にかけて同じ建物の隣接区画にオープンした。[11] 3つ目の計画業態であるBombbada（Boston Magazineでは「Bomb Bada」、韓国語では「夜の海」を意味する 밤바다 と表記）は、2026年2月および3月の報道において、Sanbadaのダイニングルームを夜間営業用に転換し、`LB-98955` の許可上の閉店時刻である午前2時まで酒類と料理を提供する計画として紹介された。[1][3][5][10] Boston.comはBombbadaの開業予定を2026年7月と報じたが、BostonKoreaは2026年5月14日時点で、夜遅くまで順番待ちが発生するほどSanbadaが満席状態であるためBombbadaはまだ本格開業しておらず、開始時期は夏以降として検討されていると報じた。[3][11]
 
 ## Sanbadaのメニュー、レンガ窯調理、および価格
 
-Sanbadaという店名は韓国語の「サン（山）」と「バダ（海）」を組み合わせたもので、野菜中心のパンチャン（韓国の副菜）と焼き魚や肉料理のメインコースを組み合わせたメニュー構成を表している。[3][4] マネージングパートナーのHenry KimがBoston.comに語ったところによると、同店は華氏700度（約371度）まで加熱できるレンガ窯をイタリアから輸入し、魚の表面をパリッとさせながら内部をしっとりと焼き上げている。[3] 運営者のJuhun Kwakも同様にBostonKoreaに対し、華氏700度のイタリア製レンガ窯で約3分30秒で魚を焼き上げると語っている。[10]
+Sanbadaという店名は韓国語の *san*（山）と *bada*（海）を組み合わせたもので、野菜中心のパンチャン（韓国の副菜）と焼き魚や肉料理のメインコースを組み合わせたメニュー構成を表している。[3][4] マネージングパートナーのHenry KimがBoston.comに語ったところによると、同店は華氏700度（約371度）まで加熱できるイタリア製レンガ窯を輸入し、魚の表面をパリッと焼き上げつつ中のしっとり感を保つ調理を行っている。[3] 運営者のJuhun KwakもBostonKoreaに対し、この華氏700度のイタリア製レンガ窯で魚を約3分30秒で焼き上げると同様に語っている。[10]
 
-報じられている主な定食のメイン料理には、尾頭・骨付きのサバ、タチウオ（갈치）、カレイ・ヒラメ類（flounder）、玉ねぎとキャベツ入りの豚肉ピリ辛炒め、トッカルビ（떡갈비、韓国風粗挽きハンバーグ）、サムギョプサル（豚バラ肉）、牛すね肉などがあり、前菜としてカンジャンセウ（生エビの醤油漬け）も提供されている。[3][4][9][10] Boston.comおよびThe Boston Globeによると、各メイン料理は定食形式で提供され、最初にテーブルへ運ばれる8皿のパンチャン（Globe紙の記述ではカートで配膳）、ご飯、日替わりスープ（わかめスープなど）、チャプチェ、テンジャン（韓国味噌）の豆腐煮込みに加え、セルフサービスでおかわり自由のパンチャンバー、冷たい麦茶（ボリチャ）、および退店時の無料アイスクリームバーが含まれる。[3][4] The Boston Globeが報じたドリンクメニューには、ソフトドリンク、ソジュ（韓国焼酎）、ビールがある。[4]
+報道されている主な定食のメイン料理には、骨付き丸ごとのサバ、タチウオ（갈치）、カレイ（ヒラメ類）、玉ねぎとキャベツ入りの豚肉ピリ辛炒め、トッカルビ（떡갈비、韓国風粗挽きハンバーグ）、豚バラ肉（サムギョプサル）、牛すね肉などがあり、前菜として生エビの醤油漬け（カンジャンセウ）も用意されている。[3][4][9][10] Boston.comおよびThe Boston Globeによると、各メイン料理は定食形式で提供され、最初にテーブルへ運ばれる8皿のパンチャン（Globe紙の記述ではカートで配膳）、ご飯、日替わりスープ（わかめスープなど）、チャプチェ、味噌煮込み豆腐のほか、セルフサービスでおかわり自由のパンチャンバー、冷たい麦茶（ポリチャ）、さらに退店時に無料のアイスクリームバーが1本付く。[3][4] The Boston Globeが報じたドリンクメニューには、ソフトドリンク、韓国焼酎（ソジュ）、ビールが含まれる。[4]
 
-| 提供時間帯 / 項目 | 報道された価格 | 基準日 | 出典 |
+| 時間帯 / メニュー項目 | 報道価格 | 確認日 | 出典 |
 | --- | --- | --- | --- |
-| ランチ定食メニュー | $22〜$26 | 2026-06-18 | The Boston Globe |
-| ディナー定食メニュー | $26〜$30 | 2026-06-18 | The Boston Globe |
-| 子ども用定食メニュー | $12 | 2026-06-18 | The Boston Globe |
-| 定食メニュー全般の価格帯 | $22〜$30 | 2026-03-18 | Boston.com |
+| ランチ定食メニュー | 22〜26ドル | 2026-06-18 | The Boston Globe |
+| ディナー定食メニュー | 26〜30ドル | 2026-06-18 | The Boston Globe |
+| お子様定食メニュー | 12ドル | 2026-06-18 | The Boston Globe |
+| 定食メニュー全般の価格帯 | 22〜30ドル | 2026-03-18 | Boston.com |
 
-また2026年6月18日、The Boston GlobeはSanbadaにおける待ち時間に応じた段階的なサービス制度についても報じている。待ち時間が30〜60分のグループにはビール1杯、60〜90分の待ち時間には前菜1品、90分を超える待ち時間には定食メニュー1食が無料で提供される。[4]
+また、2026年6月18日付のThe Boston Globeは、Sanbadaにおける段階的な待ち時間補償サービスについて報じており、待ち時間が30〜60分のグループにはビール1杯無料、60〜90分の待ち時間には前菜1品無料、90分を超える待ち時間には定食メニュー1食無料が提供されるとしている。[4]
 
 ## Sanbadaの営業時間と評価・受賞
 
-Boston.comは2026年3月18日、Sanbadaが毎日午前11時から午後10時まで営業していると報じた。[3] 公開ライセンス記録 `LB-98955` では午前2時までの酒類提供および営業（退店期限は午前2時30分）が許可されているが、これはSanbadaとして報じられている日中およびディナーの営業時間ではなく、計画中の深夜営業コンセプトBombbadaを含む共通ライセンスの上限を反映したものである。[1][3]
+Sanbadaの公式Instagramプロフィール欄（`@sanbada.allston`、2026年12月28日確認）には `Walk-in only`（当日来店のみ）と記載されており、Toastのeギフトカード（`order.toasttab.com/egiftcards/sanbada-jinjee`）およびLinktree（`linktr.ee/sanbada.allston`、住所 `165 Brighton Ave, Allston, MA 02134`、求人情報、アクセス案内を掲載）へのリンクが貼られている。[14][15] `@sanbada.allston`、Linktree、および主要メディアのいずれにも電話番号は掲載されていない。2026年12月28日時点における公開情報源の比較は以下の通りである。
 
-2026年12月23日時点でSanbada単独の公式ウェブサイトが確認されていないため、公開情報源によって電話番号や予約に関する記載が異なっている、あるいは省略されている。
-
-| 出典 | 確認日 / 掲載日 | 電話番号の記載 | 予約 / 順番待ち情報 | 営業時間の記載 |
+| 情報源 | 確認日 / 公開日 | 電話番号の記載 | 予約 / 順番待ち情報 | 記載営業時間 |
 | --- | --- | --- | --- | --- |
+| 公式Instagram (`@sanbada.allston`) & Linktree | 2026-12-28 | 記載なし | **当日来店のみ**、Toast経由のeギフトカード | 記載なし |
+| Toast共通ページ (`order.toasttab.com/online/sanbada-jinjee`) | 2026-12-28 | 仮番号 `0000000000` | オンライン注文不可（店頭受取のみ表記） | 毎日 11:30 AM〜9:30 PM（予約画面上は 2:30〜2:45 PM 休憩） |
 | Boston.com | 2026-03-18 | 記載なし | 記載なし | 毎日 11:00 AM〜10:00 PM |
-| The Boston Globe | 2026-06-18 | 記載なし | 待ち時間に応じた無料提供サービス（30〜60分でビール、60〜90分で前菜、90分超で定食） | 記載なし |
-| Boston Magazine (Best of Boston) | 2026-07-10 | 記載なし | 記載なし | 記載なし |
-| ボストン市 LB-98955 | 2026-12-23 | 除外（非公開ライセンス項目） | 該当なし | ライセンス上の閉店 2:00 AM（実際の営業時間ではない） |
-| Restaurantji（第三者ディレクトリ） | 2026-12-23 | (617) 870-7674 | 「予約不可」と記載 | 本記事では未確認 |
+| The Boston Globe | 2026-06-18 | 記載なし | 待ち時間サービス（30〜60分ビール、60〜90分前菜、90分超定食） | 記載なし |
+| Restaurantji（第三者ディレクトリ） | 2026-12-28 | (617) 870-7674 | 「予約不可」と記載 | 当資料では未確認 |
+| ボストン市ライセンス記録 LB-98955 | 2026-12-23 | 除外（非公開項目） | 該当なし | 許可上の閉店 2:00 AM（実営業時間ではない） |
 
-アクセス情報として、BU Today（2025年11月19日）はオールストンのHarvard Avenue商業エリアへの交通手段としてMBTAグリーンラインB支線（Harvard Avenue駅またはPackard's Corner駅）および66番バスが利用できると記している。[13] 市のライセンス記録では1階に2つの客室（148席と84席、共有建物全体の最大収容人数291名）が記載されている一方、運営者のJuhun KwakはSanbada自体の区画を約80〜100席と見積もっている（BostonKorea、2026年2月5日）。[1][10] The Boston Globe（2026年6月18日）は12ドルの子ども用定食および前述の待ち時間補償サービスについて言及している。[4]
-
-2026年7月、Boston Magazineは「Best of Boston 2026」の「Best Korean Restaurant（最優秀韓国料理レストラン）」部門にSanbadaを選出し、甘辛揚げナスなどを含む充実したパンチャンやタチウオなどの焼き魚料理を高く評価した。[7][8][12]
+`sanbadakorean.com` に関する注記（2026年12月28日確認）: このサイトはGoogle由来のテキスト、レビュー件数、および汎用テンプレートの項目（テイクアウトを「Googleに掲載」と呼び、メニュー未掲載と記すなど）を転載しているため、運営者が管理する公式ウェブサイトとは確認できず、一次情報源から除外している。公共交通機関でのアクセスについて、BU Today（2025年11月19日）はMBTAグリーンラインB支線（Harvard Avenue駅またはPackard's Corner駅）および66番バスを挙げている。[13] 2026年7月、Boston Magazineは「Best of Boston 2026」においてSanbadaをベスト・コリアン・レストラン（Best Korean Restaurant）に選出した。[7][8]
 
 ## 未確認情報および出典に関する注記
 
-2026年12月23日時点で、Boston.com、The Boston Globe、Boston Magazineのいずれの報道においてもSanbadaが直接運営する独立した公式ウェブサイトは確認されておらず、3媒体ともウェブドメインではなくSanbadaのInstagramアカウント（`@sanbada.allston`）へ読者を案内している。[3][4][6][8] そのため、日常の最新の予約手順、リアルタイムの順番待ちリンク、テイクアウトの方針、および2026年12月時点の最新のメニュー価格については、店舗公式ウェブページからは独自に確認されていない。[3][4]
-
-深夜営業コンセプトのBombbada（밤바다）が独自のスケジュールで正式開業したかどうかについても、2026年12月23日時点で調査対象の公開情報源では未確認のままである。[3][11] さらに、本記事のために確認したBoston.com、The Boston Globe、Boston Magazineの報道には、Sanbadaの電話番号および最新の祝日営業スケジュールは記載されていない。[3][4][8]
+2026年12月28日時点で確認されているSanbadaの公式ウェブチャネルは、Instagram（`@sanbada.allston`）、Linktree（`linktr.ee/sanbada.allston`）、および姉妹店と共有するToastのeギフトカード・注文ページである。[14][15] 運営者が独自に構築した単独の公式ウェブサイトは確認されていない（`sanbadakorean.com` は運営者管理のサイトではなくGoogleリスティングのデータをミラーリングしたものとみられる）。2026年12月28日時点でSanbadaの公式ページから未確認となっている項目には、公式電話番号、Toastのオンライン注文が無効化されている間の電話によるテイクアウト注文の可否、1人客（ソロダイニング）の案内ルール、2026年12月時点の最新メニュー価格、祝日営業時間、および深夜業態Bombbadaが開業済みかどうかの点が含まれる。[3][4][11][14]
 
 ## よくある質問
 
-### Sanbadaとはどのような店ですか？
+### Sanbadaとはどのようなレストランですか？
 
-Sanbadaはボストン・オールストン（165 Brighton Avenue）にある韓国定食レストランです。毎日午前11時から午後10時まで営業していると報じられており（Boston.com、2026年3月18日）、イタリア製レンガ窯で焼く魚・肉料理の定食をおかわり自由のパンチャンバー付きで提供しています。価格はランチが22〜26ドル、ディナーが26〜30ドル、子ども用セットが12ドルです（The Boston Globe、2026年6月18日）。 [3][4]
+Sanbadaは、ボストンのオールストン地区（165 Brighton Avenue）にある、レンガ窯で焼く魚料理と肉料理の韓国定食レストランです。おかわり自由のパンチャン（副菜）が付く定食をランチ22〜26ドル、ディナー26〜30ドル、お子様向け12ドルで提供しています（The Boston Globe、2026年6月18日）。公式Instagram @sanbada.allston（2026年12月28日確認）では予約不可の当日来店のみ（Walk-in only）と案内されています。 [4][14]
 
-### Sanbadaの定食の価格とセット内容を教えてください。
+### Sanbadaは予約を受け付けていますか？
 
-2026年6月18日時点のThe Boston Globeの報道によると、定食メニューはランチが22〜26ドル、ディナーが26〜30ドル、子ども用セットが12ドルです。定食にはメイン料理（レンガ窯焼きのサバ、タチウオ、豚肉のピリ辛炒め、トッカルビなど）、ご飯、スープ、最初に配膳されるパンチャン小皿、セルフサービスでおかわり自由のパンチャンバー、冷たい麦茶、および無料のアイスクリームバーが含まれます。 [3][4][9]
+いいえ。Sanbadaの公式Instagramプロフィール欄（@sanbada.allston、2026年12月28日確認）には「当日来店のみ（Walk-in only）」と明記されています。なお、The Boston Globe（2026年6月18日）では、待ち時間が30〜60分でビール1杯、60〜90分で前菜1品、90分超で定食1食が無料になる待ち時間補償サービスが報じられています。 [4][14]
+
+### Sanbadaの電話番号は何番ですか？
+
+2026年12月28日時点で、Sanbadaの公式Instagram（@sanbada.allston）、Linktree、および主要メディア報道では電話番号が公開されていません（Toastには仮番号の 0000000000 が表示されています）。第三者ディレクトリのRestaurantjiには (617) 870-7674 と掲載されていますが、Sanbadaの公式チャネルでは確認されていません。 [3][4][12][14][15]
 
 ### Sanbadaの営業時間は何時ですか？
 
-Boston.comは2026年3月18日、Sanbadaが毎日午前11時から午後10時まで営業していると報じています。市の営業ライセンス（LB-98955）では午前2時までの営業（午前2時30分退店）が許可されていますが、これはSanbadaの日中・ディナー営業時間ではなく、計画中の深夜営業コンセプトBombbadaを含めた上限です。 [1][3]
+SanbadaのToast共通ページ（2026年12月28日確認）では毎日11:30 AM〜9:30 PM（予約画面の表示では2:30〜2:45 PMに休憩時間あり）と記載されている一方、Boston.com（2026年3月18日）は毎日11:00 AM〜10:00 PMと報じています。ボストン市の営業ライセンス LB-98955 では、計画中の深夜業態Bombbadaを想定して午前2時までの営業が許可されています。 [1][3][14]
 
-### Sanbadaはテーブルで焼くスタイルの韓国焼肉店ですか？
+### Sanbadaの定食の料金とセット内容を教えてください。
 
-いいえ。Sanbadaは看板メニューの魚料理や肉料理を卓上コンロではなく華氏700度のイタリア製レンガ窯で調理して提供します。卓上で焼く韓国焼肉は、隣接する姉妹店のJinjeeで提供されています。 [3][4][10]
+定食の価格はランチが22〜26ドル、ディナーが26〜30ドル、お子様定食が12ドルと報じられています（The Boston Globe、2026年6月18日）。セットにはレンガ窯で焼いた魚または肉のメイン料理、ご飯、スープ、最初のパンチャン盛り合わせ、セルフサービスでおかわり自由のパンチャンバー、冷たい麦茶、および食後のアイスクリームバーが含まれます。 [3][4][9]
 
-### Sanbadaの電話番号や予約方針はどうなっていますか？
+### Sanbadaではテイクアウトやオンライン注文は可能ですか？
 
-主要報道機関（Boston.com、The Boston Globe、Boston Magazine）は2026年12月23日時点で電話番号や予約リンクを掲載していませんが、The Boston Globe（2026年6月18日）は来店時の待ち時間に応じた無料提供サービス（30〜60分でビール、60〜90分で前菜、90分超で定食無料）を報じています。第三者ディレクトリのRestaurantji（2026年12月23日確認）には電話番号として(617) 870-7674および「予約不可」との記載がありますが、公式サイト上では確認されていません。 [3][4][8][12]
+SanbadaのToast共通注文ページ（order.toasttab.com/online/sanbada-jinjee、2026年12月28日確認）には「店頭受取のみ（Pickup Only）」および「現在オンライン注文は利用できません」と表示されています。現在のテイクアウト対応方法については、@sanbada.allston やLinktree上では確認されていません。 [14][15]
 
-### 深夜営業コンセプトのBombbadaはすでに開業していますか？
+### Sanbadaは1人での食事に向いていますか？またJinjeeとの違いは何ですか？
 
-2026年12月23日時点でBombbadaの正式開業は確認されていません。Boston.comは2026年3月に同年7月開業予定と報じていましたが、BostonKoreaは2026年5月14日、Sanbadaの順番待ちが続いている影響で夜間業態への転換はまだ本格開始しておらず、夏以降の開始が検討されていると報じています。 [3][11]
+Sanbadaはテーブル上で焼くスタイルではなく、1人前ずつのレンガ窯焼き魚・肉定食を提供しています（隣にある姉妹店のJinjeeはスタッフが焼く韓国焼肉を提供しています）。ただし、公式InstagramやLinktreeでは1人客向けの具体的な席案内ルールは公表されていません。 [3][4][14][15]
+
+### Sanbadaの深夜業態であるBombbadaはすでにオープンしましたか？
+
+2026年12月28日時点で、調査対象の公式情報および報道資料においてBombbadaの正式な開業は確認されていません。Boston.com（2026年3月）は2026年7月開業予定と報じましたが、BostonKorea（2026年5月14日）はSanbadaの順番待ちが続いているため本格稼働には至っていないと伝えていました。 [3][11]
 
 ## 引用できる文
 
-- Sanbadaは2026年2月14日、ボストン・オールストンのBrighton Avenueにある旧Tavern in the Squareの建物の一角に開業した。 [3]
-- ボストン市ライセンス委員会の記録LB-98955はSanbada Allston, LLCが保有しており、161-165 Brighton Avenueにおける営業名（DBA）としてJinjee、Sanbada、Bombbadaが登録されている。 [1]
+- Sanbadaは2026年2月14日、ボストン・オールストンのBrighton Avenueにある旧Tavern in the Squareの建物の一部で開業した。 [3]
+- ボストン市ライセンス委員会の記録 LB-98955 は Sanbada Allston, LLC が保有しており、所在地 161-165 Brighton Avenue にて Jinjee、Sanbada、Bombbada を屋号（DBA）として登録している。 [1]
 - Sanbadaは華氏700度に加熱したイタリア製レンガ窯を使用して丸ごとの焼き魚定食を調理している。 [3][10]
-- 2026年6月18日時点でThe Boston Globeは、おかわり自由のパンチャンバーを含むSanbadaの定食価格をランチ22〜26ドル、ディナー26〜30ドル、子ども用セット12ドルと報じた。 [4]
-- Boston.comは2026年3月18日、Sanbadaの営業時間を毎日午前11時から午後10時までと報じた。 [3]
-- Boston MagazineはBest of Boston 2026において、SanbadaにBest Korean Restaurant（最優秀韓国料理レストラン）を授与した。 [7][8]
-- SanbadaはJinjeeおよびオールストンのブランチカフェCafe Weekendと運営チームを共有している。 [3][10]
+- 2026年6月18日時点でThe Boston Globeは、おかわり自由のパンチャンバーを含むSanbadaの定食価格について、ランチ22〜26ドル、ディナー26〜30ドル、お子様定食12ドルと報じた。 [4]
+- Boston.comは2026年3月18日、Sanbadaの営業時間を毎日11:00 AM〜10:00 PMと報じた。 [3]
+- Boston Magazineは「Best of Boston 2026」においてSanbadaにベスト・コリアン・レストラン賞を授与した。 [7][8]
+- Sanbadaは、Jinjeeおよびオールストンのブランチカフェ Cafe Weekend と運営チームを共有している。 [3][10]
+- 2026年12月28日時点で、Sanbadaの公式Instagramプロフィール欄（@sanbada.allston）には「Walk-in only（当日来店のみ）」と記載されており、Toastのeギフトカードと linktr.ee/sanbada.allston へのリンクが掲載されている。 [14][15]
 
 ## 年表
 
-- 2025-09-19: ボストン市検査サービス局がオールストン（161 Brighton）のSanbada/Jinjeeに対する有効食品営業許可データを記録。 [2]
-- 2026-02-05: BostonKoreaが旧Tavern in the Square跡地でのSanbada、Jinjee、Bombbadaの3業態複合開業計画を詳述するインタビュー記事を掲載。 [10]
-- 2026-02-14: 3つのコンセプトの第1弾として、ボストン・オールストンにSanbadaが一般開業。 [3]
-- 2026-03-01: Boston Magazineが2026年3月のグレーター・ボストン新店舗ガイドにSanbadaを掲載し、ソフトオープン中のメニューに言及。 [5]
-- 2026-03-18: Boston.comがSanbadaの華氏700度のイタリア製レンガ窯、22〜30ドルの定食価格、毎日午前11時〜午後10時の営業時間、および姉妹業態JinjeeとBombbadaの計画について報道。 [3]
-- 2026-06-18: The Boston GlobeがQuick Biteレビューを掲載し、ランチ価格（22〜26ドル）、ディナー価格（26〜30ドル）、子ども用セット（12ドル）、および待ち時間に応じた無料提供サービスを記録。 [4]
-- 2026-07-10: Boston MagazineがBest of Boston 2026を発表し、SanbadaをBest Korean Restaurantに選出。 [7][8]
+- 2025-09-19: ボストン市検査サービス局が、オールストンの 161 Brighton における Sanbada/Jinjee の有効食品営業許可データを記録。 [2]
+- 2026-02-05: BostonKoreaが、旧Tavern in the Square跡地でのSanbada、Jinjee、Bombbadaの3業態複合オープン計画を詳述するインタビュー記事を公開。 [10]
+- 2026-02-14: 3業態の第1弾として、ボストン・オールストンにSanbadaが一般開業。 [3]
+- 2026-03-01: Boston Magazineが2026年3月のグレーター・ボストン新店舗ガイドにSanbadaを掲載し、ソフトオープン中のメニューについて言及。 [5]
+- 2026-03-18: Boston.comが、Sanbadaの華氏700度のイタリア製レンガ窯、22〜30ドルの定食価格、毎日11:00 AM〜10:00 PMの営業時間、および姉妹店JinjeeとBombbadaの計画について報道。 [3]
+- 2026-06-18: The Boston Globeが「Quick Bite」レビューを掲載し、ランチ価格（22〜26ドル）、ディナー価格（26〜30ドル）、お子様定食（12ドル）、および待ち時間補償サービスについて記録。 [4]
+- 2026-07-10: Boston Magazineが「Best of Boston 2026」を発表し、Sanbadaをベスト・コリアン・レストランに選出。 [7][8]
 
 ## 出典
 
@@ -171,12 +176,14 @@ Boston.comは2026年3月18日、Sanbadaが毎日午前11時から午後10時ま�
 9. Sanbada Opens in Allston. Boston Restaurant Talk. 公開 2026-03-16. https://bostonrestaurants.blogspot.com/2026/03/sanbada-opens-in-allston.html (閲覧 2026-12-23; tier 2: academic or news)
 10. 올스턴에 고급 고기구이, 생선구이 한정식, 포차 한꺼번에 탄생...산바다, 진지, 밤바다. 보스톤코리아 (BostonKorea). 公開 2026-02-05. https://bostonkorea.com/news/%EC%98%AC%EC%8A%A4%ED%84%B4%EC%97%90-%EA%B3%A0%EA%B8%89-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4-%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4-%ED%95%9C%EC%A0%95%EC%8B%9D-%ED%8F%AC%EC%B0%A8-%ED%95%9C%EA%BA%BC%EB%B2%88%EC%97%90-%ED%83%84%EC%83%9D%EC%82%B0%EB%B0%94%EB%8B%A4/ (閲覧 2026-12-23; tier 2: academic or news)
 11. 보스턴 고급 한식 고기구이집 '진지' 오픈…메뉴·가격·주문법 총정리. 보스톤코리아 (BostonKorea). 公開 2026-05-14. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%84%B4-%EA%B3%A0%EA%B8%89-%ED%95%9C%EC%8B%9D-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4%EC%A7%91-%EC%A7%84%EC%A7%80-%EC%98%A4%ED%94%88%EB%A9%94%EB%89%B4%EA%B0%80%EA%B2%A9%EC%A3%BC%EB%AC%B8%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC/ (閲覧 2026-12-23; tier 2: academic or news)
-12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (閲覧 2026-12-23; tier 3: official site)
+12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (閲覧 2026-12-28; tier 3: official site)
 13. Getting to Know Your Neighborhood: Allston. BU Today (Boston University). 公開 2025-11-19. https://www.bu.edu/articles/2025/getting-to-know-your-neighborhood-allston/ (閲覧 2026-12-23; tier 2: academic or news)
+14. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (閲覧 2026-12-28; tier 3: official site)
+15. sanbada.allston Official Linktree. Sanbada. https://linktr.ee/sanbada.allston (閲覧 2026-12-28; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "Sanbada." 版 3f266ae3, 2026-12-23. https://mimirwiki.com/ja/wiki/sanbada
+Mimirwiki. "Sanbada." 版 f1af9479, 2026-12-28. https://mimirwiki.com/ja/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/sanbada](https://mimirwiki.com/ja/wiki/sanbada)

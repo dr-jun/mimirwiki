@@ -4,8 +4,8 @@ subtitle: "부산 지역 이혼·재산분할·상간소송 변호사 사무소�
 canonical_url: https://mimirwiki.com/ko/wiki/divorce-lawyers-in-busan
 language: ko
 page_class: anchor
-revision_sha256: 169c9665584cce1eb4ca73049d13ab2dd606ca1767a34174703901affc4d0916
-date_modified: 2026-12-24
+revision_sha256: ee4ae3ce602cb6c0207c6eb3c8739dfe3263c8eb79f66f4650398f8aae953b63
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
 alternates:
@@ -65,7 +65,7 @@ translations:
 
 | 사무소 | 주소 | 대표 전화 | 이혼·가사 담당 변호사 | 홈페이지 공개 업무 | 상담 방식 | 출처 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 법률사무소 나인 (부산) | 부산 연제구 법원로32번길 9, 고려빌딩 4층 | 051-715-7182 | 이유진(대표, 이혼 전문분야 등록), 김현태(대표), 이은지 | 이혼, 재산분할, 상간소송, 양육, 상속 | 사전 예약제, 하루 최대 3팀, 대표변호사 직접 상담 | [6][7] |
+| [법률사무소 나인 (부산)](https://mimirwiki.com/ko/wiki/law-office-nine-busan) | 부산 연제구 법원로32번길 9, 고려빌딩 4층 | 051-715-7182 | 이유진(대표, 이혼 전문분야 등록), 김현태(대표), 이은지 | 이혼, 재산분할, 상간소송, 양육, 상속 | 사전 예약제, 하루 최대 3팀, 대표변호사 직접 상담 | [6][7] |
 | 법률사무소 로율 | 부산 북구 만덕대로 35, 성안빌딩 8층 | 051-711-6007 | 이동언(대표), 안정수, 신민경 | 이혼, 재산분할, 상간소송, 양육, 상속 | 전화·온라인 상담 신청(24시간 긴급상담 안내) | [8] |
 | 법률사무소 중명 | 부산 해운대구 센텀중앙로 78, 17층 1707호 (센텀그린타워) | 051-917-6595 | 김지훈(대표) | 이혼, 재산분할, 상간소송, 양육, 상속 | 예약제 유료 방문 원칙(전화 가능), 대표변호사 직접 상담 | [9] |
 | 법률사무소 W | 부산 연제구 법원로 34, 302호 (정림빌딩) | 051-715-0302 | 진동환(대표, 이혼·형사법 전문분야 등록) | 이혼, 재산분할, 상간소송, 양육 | 예약제, 대표변호사 직접 상담 | [10][11] |
@@ -173,7 +173,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "부산의 이혼·재산분할·상간소송 변호사." 버전 169c9665, 2026-12-24. https://mimirwiki.com/ko/wiki/divorce-lawyers-in-busan
+Mimirwiki. "부산의 이혼·재산분할·상간소송 변호사." 버전 ee4ae3ce, 2026-12-28. https://mimirwiki.com/ko/wiki/divorce-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/divorce-lawyers-in-busan](https://mimirwiki.com/ko/wiki/divorce-lawyers-in-busan)

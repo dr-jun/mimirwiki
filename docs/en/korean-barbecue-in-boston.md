@@ -4,10 +4,10 @@ subtitle: "Neutral reference directory of Korean barbecue restaurants listed for
 canonical_url: https://mimirwiki.com/wiki/korean-barbecue-in-boston
 language: en
 page_class: anchor
-revision_sha256: f779f53058d511b9c517549861486f017beecf793fd5d4d55d45b907675047ce
-date_modified: 2026-12-23
+revision_sha256: 710007c0fada27b55b09a1e0a37610bdc6b669ecb57722dbdd6e2ae19c9aa772
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 20
+source_count: 21
 alternates:
   md: https://mimirwiki.com/wiki/korean-barbecue-in-boston.md
   txt: https://mimirwiki.com/wiki/korean-barbecue-in-boston.txt
@@ -31,9 +31,9 @@ translations:
 
 # Korean barbecue in Boston
 
-> This directory documents six Boston-city Korean barbecue entries (five confirmed operating: Gopchang Story, Jinjee, Korean Garden, Naksan BBQ, and Omi Korean Grill, plus Jongro BBQ Market with an active license but unconfirmed opening) and three neighboring Greater Boston venues (Koreana, New Jang Su, and SURA). Formats span staff-grilled set menus (Jinjee, Naksan BBQ) and AYCE self-grilling (Omi Korean Grill, SURA). Allston venues Jinjee, Sanbada, and Cafe Weekend share one operating team.
+> This directory lists six Boston-city Korean barbecue entries (own Mimirwiki page first, then alphabetical; not a ranking): Jinjee (staff-grilled, Toast 11:30 AM-9:30 PM, 2026-12-28), Gopchang Story, Jongro BBQ Market (active license, opening unconfirmed), Korean Garden, Naksan BBQ, and Omi Korean Grill (AYCE $39.99), plus three neighboring Greater Boston venues (Koreana, New Jang Su, SURA).
 
-Korean barbecue in Boston encompasses tabletop-grilling restaurants within City of Boston limits (primarily along Allston and Brighton's Commonwealth, Brighton, and Harvard Avenue corridors, plus Huntington Avenue near Symphony Hall) and neighboring Greater Boston municipalities including Cambridge, Medford, and Burlington. Formats vary across staff-grilled set menus, self-grilled a la carte cuts, specialty offal grilling, charcoal grilling, and all-you-can-eat (AYCE) dining. This article lists qualifying establishments documented in this directory alphabetically without rankings, ratings, or recommendations, using City of Boston Licensing Board records (checked 2026-12-23), official restaurant websites, and established local reporting; it is not claimed to be an exhaustive census.
+Korean barbecue in Boston encompasses tabletop-grilling restaurants within City of Boston limits (primarily along Allston and Brighton's Commonwealth, Brighton, and Harvard Avenue corridors, plus Huntington Avenue near Symphony Hall) and neighboring Greater Boston municipalities including Cambridge, Medford, and Burlington. Formats vary across staff-grilled set menus, self-grilled a la carte cuts, specialty offal grilling, charcoal grilling, and all-you-can-eat (AYCE) dining. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Data draws from City of Boston Licensing Board records (checked 2026-12-23), official restaurant websites/Instagram (Jinjee checked 2026-12-28), and established local reporting; it is not claimed to be an exhaustive census.
 
 **Also known as:** Korean BBQ in Boston, Boston KBBQ, 보스턴 코리안 바비큐
 
@@ -50,23 +50,25 @@ Korean barbecue in Boston encompasses tabletop-grilling restaurants within City 
 - **Primary Boston corridor:** Allston / Brighton (Brighton Ave, Harvard Ave, Commonwealth Ave) [10]
 - **Licensing authority (Boston):** City of Boston Licensing Board (as of 2026-12-23) [1]
 - **Data verification date:** 2026-12-23 [1]
-- **Editorial policy:** Non-exhaustive alphabetical listing; no rankings or reviews [10]
+- **Editorial policy:** Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. [10]
 - **Proposed (not open):** Gen Korean BBQ (26 Brattle St, Harvard Sq; Allston plan canceled) (as of 2026-10-29) [18]
 
 ## Korean barbecue in Boston scope and format overview
 
 Boston's Korean barbecue landscape is concentrated in Allston and adjacent neighborhoods along Commonwealth Avenue, Brighton Avenue, and Harvard Avenue, with additional venues near Symphony Hall and outside city limits in Cambridge, Medford, and Burlington.[10][11] Eater Boston notes that Boston does not have a single formal Koreatown comparable to Los Angeles or New York City, but Allston functions as the city's primary cluster of Korean dining.[10]
 
-The tables below list only the establishments verified and documented in this directory (not an exhaustive census), strictly in alphabetical order within two jurisdictional groups: City of Boston (covered by Boston Licensing Board API queries checked 2026-12-23) and Greater Boston municipalities outside Boston licensing jurisdiction.[1][2][3][4] Note on Seoul Jangteo (`LB-99745`, 151-155 Brighton Ave, Allston, Active, cap. 62): its official homepage (`seouljangteo.com`, checked 2026-12-23) describes Korean-Chinese dishes, soups, stews, and everyday comfort food rather than tabletop grilling, so Seoul Jangteo is listed in [Korean restaurants in Boston](https://mimirwiki.com/wiki/korean-restaurants-in-boston) instead of the KBBQ table below.[5][17]
+The tables below list only the establishments verified and documented in this directory (not an exhaustive census), in two jurisdictional groups: City of Boston (places that have their own Mimirwiki page are listed first, then the rest in alphabetical order; the order is not a ranking) and Greater Boston municipalities outside Boston licensing jurisdiction (covered by Boston Licensing Board API queries checked 2026-12-23) .[1][2][3][4] Note on Seoul Jangteo (`LB-99745`, 151-155 Brighton Ave, Allston, Active, cap. 62): its official homepage (`seouljangteo.com`, checked 2026-12-23) describes Korean-Chinese dishes, soups, stews, and everyday comfort food rather than tabletop grilling, so Seoul Jangteo is listed in [Korean restaurants in Boston](https://mimirwiki.com/wiki/korean-restaurants-in-boston) instead of the KBBQ table below.[5][17]
 
-## Boston Korean barbecue entries documented in this directory (alphabetical)
+## Boston Korean barbecue entries documented in this directory
 
-The six entries documented in this directory inside City of Boston limits are verified against Boston Licensing Board records as of 2026-12-23 (five confirmed operating and one holding an active license with opening unconfirmed), alongside official restaurant websites and local press reporting.[1][2][3][4][7][8][9][11][12][13][19][20]
+Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+
+The six entries documented in this directory inside City of Boston limits are verified against Boston Licensing Board records as of 2026-12-23 (five confirmed operating and one holding an active license with opening unconfirmed), alongside official restaurant websites and local press reporting.[1][2][3][4][7][8][9][11][12][13][19][20][21]
 
 | Name | Address | Cooking / service style | License type & capacity (Boston LB, 2026-12-23) | Operating hours (source, date) | Price info (source, date) |
 | --- | --- | --- | --- | --- | --- |
+| [Jinjee](https://mimirwiki.com/wiki/jinjee) | 161 Brighton Ave (LB: 161-165 Brighton Ave), Allston, MA 02134 | Staff-grilled tabletop set menus (not AYCE) | LB-98955; CV7 All Alc.; cap. 291 (shared w/ Sanbada & Bombbada) | Toast (2026-12-28): daily 11:30 AM-9:30 PM (2:30-2:45 PM break); Restaurantji: 11:00 PM | Toast: $30-$60 (2026-12-28); lunch $30-$70, dinner $45-$90 (BostonKorea, 2026-05-14) |
 | Gopchang Story | 973 Commonwealth Ave, Boston, MA 02215 | Specialty beef/pork intestine tabletop grilling; a la carte (not AYCE) | LB-99021; CV7 All Alc.; cap. 86 | Unconfirmed on active official site (LB close 2:00 AM) | Unconfirmed on active official site as of 2026-12-23 |
-| [Jinjee](https://mimirwiki.com/wiki/jinjee) | 161 Brighton Ave (LB: 161-165 Brighton Ave), Allston, MA 02134 | Staff-grilled tabletop set menus (not AYCE) | LB-98955; CV7 All Alc.; cap. 291 (shared w/ Sanbada & Bombbada) | Conflicting: daily 11:30 AM-9:30 PM (Secret Boston) or 11:30 AM-11:00 PM (Restaurantji, 2026-12-23) | Lunch $30-$70; dinner $45-$90 per person (BostonKorea, 2026-05-14; Boston.com dinner range, 2026-08-06) |
 | Jongro BBQ Market | 116-120 Brighton Ave, Allston, MA 02134 | Active license; cooking style and actual opening unconfirmed | LB-98957; CV7 All Alc.; cap. 400 | Opening/operation unconfirmed (BRT reported proposal 2023-01-04; LB close 2:00 AM) | Unconfirmed (not confirmed open as of 2026-12-23) |
 | Korean Garden | 122 Harvard Ave, Allston, MA 02134 | Self-grilled tabletop BBQ and classic Korean dishes (not AYCE) | LB-99805; CV7 Malt Wine Liq.; cap. 80 | Mon-Wed & Sun 11:30 AM-9:30 PM; Thu-Sat 11:30 AM-1:00 AM (Time Out, 2026-03-25) | Price tier 2 of 4 (Time Out, 2026-03-25); exact menu prices unconfirmed |
 | Naksan BBQ | 1414 Commonwealth Ave, Boston, MA 02135 | Staff-grilled charcoal tabletop BBQ; combos & a la carte (not AYCE) | LB-99531 (DBA Jongro BBQ on record); CV7 Malt Wine; cap. 87 | Mon-Fri 5:00 PM-12:00 AM; Sat-Sun 12:00 PM-12:00 AM (official site, 2026-12-23) | Unconfirmed on official site menu page as of 2026-12-23 |
@@ -141,10 +143,11 @@ As checked on 2026-12-23, Seoul Jangteo's official homepage (151 Brighton Ave, A
 18. 하버드스퀘어에 3층 한식 바비큐 식당 추진…올스턴 개점은 무산. 보스톤코리아 (BostonKorea). published 2026-10-29. https://bostonkorea.com/news/%ED%95%98%EB%B2%84%EB%93%9C%EC%8A%A4%ED%80%98%EC%96%B4%EC%97%90-3%EC%B8%B5-%ED%95%9C%EC%8B%9D-%EB%B0%94%EB%B9%84%ED%81%90-%EC%8B%9D%EB%8B%B9-%EC%B6%94%EC%A7%84%EC%98%AC%EC%8A%A4%ED%84%B4-%EA%B0%9C%EC%A0%90%EC%9D%80-%EB%AC%B4%EC%82%B0/ (checked 2026-12-23; tier 2: academic or news)
 19. Jinjee Allston: Korean BBQ set menus, hours and address. Secret Boston. https://secretboston.co/places/jinjee/ (checked 2026-12-23; tier 3: official site)
 20. JINJEE (진지), Boston - Menu, Reviews, Photos, Hours. Restaurantji. https://www.restaurantji.com/ma/boston/jinjee-jinji-/ (checked 2026-12-23; tier 3: official site)
+21. Jinjee Official Instagram (@jinjee.allston). Jinjee. https://www.instagram.com/jinjee.allston/ (checked 2026-12-28; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "Korean barbecue in Boston." Version f779f530, 2026-12-23. https://mimirwiki.com/wiki/korean-barbecue-in-boston
+Mimirwiki. "Korean barbecue in Boston." Version 710007c0, 2026-12-28. https://mimirwiki.com/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-barbecue-in-boston](https://mimirwiki.com/wiki/korean-barbecue-in-boston)
