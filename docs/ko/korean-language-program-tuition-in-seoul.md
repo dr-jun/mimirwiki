@@ -4,7 +4,7 @@ subtitle: "서울 소재 4년제 대학 21곳의 유학생용 한국어 과정 �
 canonical_url: https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul
 language: ko
 page_class: anchor
-revision_sha256: 7bee3f6089d3d004526615ddb9ad024a973141b42cd26351bb9e5cf8d243e48b
+revision_sha256: 8484d9547a3d99ddd4ee45f81aee2fd9686a75be9222f9e6a6036e8c37caaa2c
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울 대학의 한국어 과정 등록금." 버전 7bee3f60, 2026-12-27. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "서울 대학의 한국어 과정 등록금." 버전 8484d954, 2026-12-27. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul)

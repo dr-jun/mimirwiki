@@ -4,7 +4,7 @@ subtitle: "Rette trimestrali, tasse di iscrizione, calendari accademici e dettag
 canonical_url: https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul
 language: it
 page_class: anchor
-revision_sha256: 65f91c76a4b87f1ad5432b3b70b76f1f6c08adfa2fc65e2b75cd547d5341142d
+revision_sha256: 71822ed4f54ef27c2981637bd9d39e45b84bee8de3adea81e405e75873598e42
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ I requisiti variano per ateneo e nazionalità: Hansung (OCSE/Grande Cina 2 trime
 
 ## Cita questa pagina
 
-Mimirwiki. "Rette dei corsi di lingua coreana nelle università di Seul." Versione 65f91c76, 2026-12-27. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Rette dei corsi di lingua coreana nelle università di Seul." Versione 71822ed4, 2026-12-27. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul)

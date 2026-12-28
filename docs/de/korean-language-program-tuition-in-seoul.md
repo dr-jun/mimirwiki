@@ -4,7 +4,7 @@ subtitle: "Studiengebühren pro Trimester/Quartal, Bewerbungsgebühren, akademis
 canonical_url: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
 language: de
 page_class: anchor
-revision_sha256: ab6c6846800893ec0780d64813bd94497ae37ff774adab4858a82d3e17017e36
+revision_sha256: bb0525fd7365c3ff767fe97be55ddcba20bd5e581fc5e5dc9039b42da625cf93
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ Die Anforderungen variieren je nach Universität und Nationalität: Hansung (OEC
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul." Version ab6c6846, 2026-12-27. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul." Version bb0525fd, 2026-12-27. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "Frais de scolarité par session, frais de candidature, calendriers ac
 canonical_url: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul
 language: fr
 page_class: anchor
-revision_sha256: 18ddf063deae283dae7648751d82cadd13545de2a8c5fe29158bae17f4af3e70
+revision_sha256: 1ee15b3aa31dd74c2a6dedb0360f4c71e86599baac4f502d6b5b5c5f8cc07937
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ Les exigences varient selon l'université et la nationalité : Hansung (OCDE/Gra
 
 ## Citer cette page
 
-Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Séoul." Version 18ddf063, 2026-12-27. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Séoul." Version 1ee15b3a, 2026-12-27. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul)

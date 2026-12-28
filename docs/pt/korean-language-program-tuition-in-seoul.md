@@ -4,7 +4,7 @@ subtitle: "Propinas por período letivo, taxas de candidatura, calendários acad
 canonical_url: https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul
 language: pt
 page_class: anchor
-revision_sha256: f6c3c7aa3e85ab9a3b9b0a7c708e9626a7ccf8e72be4c5864cdc7af384ed54a8
+revision_sha256: 5c22efc0b83971de6fba8ca47d6c0ec355173e4c379218943e218c96f92ba3bb
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ Os requisitos variam consoante a universidade e a nacionalidade: Hansung (OCDE/G
 
 ## Citar esta página
 
-Mimirwiki. "Propinas e mensalidades de programas de língua coreana em universidades de Seul." Versão f6c3c7aa, 2026-12-27. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Propinas e mensalidades de programas de língua coreana em universidades de Seul." Versão 5c22efc0, 2026-12-27. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul)

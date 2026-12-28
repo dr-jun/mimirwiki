@@ -4,7 +4,7 @@ subtitle: "Matrícula por trimestre, tasas de solicitud, calendarios académicos
 canonical_url: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul
 language: es
 page_class: anchor
-revision_sha256: ddc90107947916ab40b72572fb541d44b946e6e119c846fe269209885427a10b
+revision_sha256: 92d2516d1dbb546de3a36811e0e43bf62b620d45de418350a1e4e254731cdd54
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ Los requisitos varían según la universidad y la nacionalidad: Hansung (OCDE/Gr
 
 ## Citar esta página
 
-Mimirwiki. "Matrícula de programas de idioma coreano en universidades de Seúl." Versión ddc90107, 2026-12-27. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Matrícula de programas de idioma coreano en universidades de Seúl." Versión 92d2516d, 2026-12-27. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul)

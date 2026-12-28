@@ -4,7 +4,7 @@ subtitle: "首尔21所四年制大学的单学期学费、报名费、校历日�
 canonical_url: https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-seoul
 language: zh
 page_class: anchor
-revision_sha256: 787e6bccb9bee2700b19404f839353dee579403e65f5339743457d42c04e11c2
+revision_sha256: 1ee89bdacc85e0a52040c3d02a6c48e026762342005ea6686fd5c67aeeb3fc92
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "首尔各大学韩国语课程学费." 版本 787e6bcc, 2026-12-27. https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "首尔各大学韩国语课程学费." 版本 1ee89bda, 2026-12-27. https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-seoul)

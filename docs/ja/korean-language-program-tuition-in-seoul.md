@@ -4,7 +4,7 @@ subtitle: "ソウル市内4年制大学21校の学期あたり授業料、選考
 canonical_url: https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul
 language: ja
 page_class: anchor
-revision_sha256: 3739ca561b2bced516ea53e54b16de23fe405c53f209065ffd87b510266c275a
+revision_sha256: 69005d52f53bdd9b8e3f30ac1c954760c1905050a145908623f56f3fa37eff8d
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ソウルの大学における韓国語課程の学費." 版 3739ca56, 2026-12-27. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "ソウルの大学における韓国語課程の学費." 版 69005d52, 2026-12-27. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul)

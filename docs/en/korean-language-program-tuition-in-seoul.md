@@ -4,7 +4,7 @@ subtitle: "Per-term tuition, application fees, academic schedules, and admission
 canonical_url: https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul
 language: en
 page_class: anchor
-revision_sha256: f85c4833361a947394c3722c16aaf0c65d70881d232e47be9ced45533a1fd1fa
+revision_sha256: 5a098ccba9dde2d86e2866852cc847191fdbf17eb44ce3f71320b365344a2743
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 40
@@ -202,7 +202,7 @@ Requirements vary by university and nationality: Hansung (OECD/Greater China 2 t
 
 ## Cite this page
 
-Mimirwiki. "Korean language program tuition at universities in Seoul." Version f85c4833, 2026-12-27. https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Korean language program tuition at universities in Seoul." Version 5a098ccb, 2026-12-27. https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul)
