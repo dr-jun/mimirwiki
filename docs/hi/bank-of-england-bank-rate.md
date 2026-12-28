@@ -4,7 +4,7 @@ subtitle: "बैंक ऑफ़ इंग्लैंड की मौद्�
 canonical_url: https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate
 language: hi
 page_class: entity
-revision_sha256: 268fea5e014da5d1c01db8984ada5e6a29ff5409aa6e9ce08e299bfc503f3339
+revision_sha256: 74b79742f069db47fdde3a46f320266ef1fc6f8c21a56125f2c1904681aa4c57
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -56,7 +56,7 @@ translations:
 
 ## बैंक रेट और मौद्रिक नीति समिति की भूमिका
 
-बैंक रेट वह ब्याज दर है जो बैंक ऑफ़ इंग्लैंड केंद्रीय बैंक के पास रखे गए रिजर्व पर वाणिज्यिक बैंकों को भुगतान करता है, जो यूनाइटेड किंगडम मेंmortgage दरों, व्यावसायिक ऋण और बचत रिटर्न को प्रभावित करती है।[2] नीतिगत निर्णय वर्ष में आठ बार नौ सदस्यीय मौद्रिक नीति समिति (MPC) द्वारा लिए जाते हैं, जो प्रत्येक निर्णय के साथ एक मौद्रिक नीति सारांश और विस्तृत मिनट प्रकाशित करती है।[1][6]
+बैंक रेट वह ब्याज दर है जो बैंक ऑफ़ इंग्लैंड केंद्रीय बैंक के पास रखे गए रिजर्व पर वाणिज्यिक बैंकों को भुगतान करता है, जो यूनाइटेड किंगडम में मॉर्गेज दरों, व्यावसायिक ऋण और बचत रिटर्न को प्रभावित करती है।[2] नीतिगत निर्णय वर्ष में आठ बार नौ सदस्यीय मौद्रिक नीति समिति (MPC) द्वारा लिए जाते हैं, जो प्रत्येक निर्णय के साथ एक मौद्रिक नीति सारांश और विस्तृत मिनट प्रकाशित करती है।[1][6]
 
 ## दिसंबर 2026 में 4% पर यथास्थिति और 5-4 का विभाजित मतदान
 
@@ -112,7 +112,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बैंक ऑफ़ इंग्लैंड बैंक रेट (Bank of England Bank Rate)." संस्करण 268fea5e, 2026-12-17. https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate
+Mimirwiki. "बैंक ऑफ़ इंग्लैंड बैंक रेट (Bank of England Bank Rate)." संस्करण 74b79742, 2026-12-17. https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate](https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate)

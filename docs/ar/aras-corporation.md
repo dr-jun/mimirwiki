@@ -4,7 +4,7 @@ subtitle: "مزوّد أمريكي لبرمجيات إدارة دورة حياة
 canonical_url: https://mimirwiki.com/ar/wiki/aras-corporation
 language: ar
 page_class: entity
-revision_sha256: e07676ae2660c30cac03ebf728dc57c2d1d1748e3d4aaa336261c2c9a0ea5d92
+revision_sha256: 20c7bb235aadcbcfe1ef9d2008f6f65827fac723d8c7ea937601a2341505a957
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -40,7 +40,7 @@ translations:
 ## حقائق أساسية
 
 - **المقر والتأسيس:** أندوفر، ماساتشوستس، الولايات المتحدة؛ تأسست في مارس 2000 [2]
-- **الرئيس التنفيذي:** ليون لاورtrack‑ISSUE [2]
+- **الرئيس التنفيذي:** ليون لاوريتسن (Leon Lauritsen) [2]
 - **Flagship platform:** Aras Innovator (PLM & digital thread) and InnovatorEdge AI [1]
 - **Acquisition base price:** US$2.25 billion cash (~¥364.5 billion at ¥162/USD) [2]
 - **Expected closing:** First half of 2027 (subject to regulatory approvals) [2]
@@ -135,7 +135,7 @@ Renesas expects closing in the first half of 2027, subject to regulatory approva
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "شركة أراس (Aras Corporation)." الإصدار e07676ae, 2026-12-19. https://mimirwiki.com/ar/wiki/aras-corporation
+Mimirwiki. "شركة أراس (Aras Corporation)." الإصدار 20c7bb23, 2026-12-19. https://mimirwiki.com/ar/wiki/aras-corporation
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/aras-corporation](https://mimirwiki.com/ar/wiki/aras-corporation)

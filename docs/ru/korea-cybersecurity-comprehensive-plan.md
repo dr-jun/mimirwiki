@@ -4,7 +4,7 @@ subtitle: "Межведомственный план, который перев�
 canonical_url: https://mimirwiki.com/ru/wiki/korea-cybersecurity-comprehensive-plan
 language: ru
 page_class: entity
-revision_sha256: 3315277e290a269ca6d83cf94c313db6c3883e4dd9c39a5949b4a326dee890c9
+revision_sha256: 21bb771187feed26a162374fab6a21d10390be86441da0082db68a097be8f0cb
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -119,7 +119,7 @@ MOTIE опубликовало материал о защите ключевых
 - 2026-12-21: MOTIE объявляет о мерах по киберзащите ключевых технологий, а PIPC созывает CPO министерств для обсуждения реагирования на утечки в госсекторе. [3][4]
 - 2027-01: Целевой месяц раннего промежуточного внедрения специализированной для кибербезопасности модели ИИ Кореи. [6]
 - 2027-Q1: Срок интенсивных проверок слепых зон в госучреждениях и частных компаниях. [5]
-- 2028: Целевой год institutionalизации непрерывного управления рисками безопасности на уровне всей организации. [5]
+- 2028: Целевой год институционализации непрерывного управления рисками безопасности на уровне всей организации. [5]
 
 ## Источники
 
@@ -133,7 +133,7 @@ MOTIE опубликовало материал о защите ключевых
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Комплексный план Южной Кореи по кибербезопасности и защите персональных данных (2026)." Версия 3315277e, 2026-12-21. https://mimirwiki.com/ru/wiki/korea-cybersecurity-comprehensive-plan
+Mimirwiki. "Комплексный план Южной Кореи по кибербезопасности и защите персональных данных (2026)." Версия 21bb7711, 2026-12-21. https://mimirwiki.com/ru/wiki/korea-cybersecurity-comprehensive-plan
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-cybersecurity-comprehensive-plan](https://mimirwiki.com/ru/wiki/korea-cybersecurity-comprehensive-plan)

@@ -1,13 +1,13 @@
 ---
 title: "Korean language program tuition at universities in Busan"
-subtitle: "Per-term tuition, application fees, academic calendars, and contacts for 5 Busan university Korean language programs"
+subtitle: "Published tuition, application fees, 2027 term dates and how to apply at 13 four-year universities in Busan, South Korea"
 canonical_url: https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
 language: en
 page_class: anchor
-revision_sha256: d4d540232bd4c8a1de857ad13f7d8e22b45b26ea3ede4be76ebb164ea2ef47c2
-date_modified: 2026-12-25
+revision_sha256: 01a7583f762a05b5eaa5af23505e99b14c6a544534f11a01e2f79a074d751d4e
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 15
+source_count: 26
 alternates:
   md: https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan.md
   txt: https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan.txt
@@ -31,115 +31,194 @@ translations:
 
 # Korean language program tuition at universities in Busan
 
-> Among the 3 Busan universities specifying 2027 tuition (checked 2026-12-25), per-term tuition is KRW 1,300,000 at Pukyong National University (application fee KRW 60,000), KRW 1,400,000 at Busan University of Foreign Studies (KRW 70,000), and KRW 1,500,000 (AM) / KRW 1,350,000 (PM) at Pusan National University (KRW 80,000). Including programs without a stated effective year, Tongmyong University and Dongseo University publish the lowest figure at KRW 1,200,000/term (application fee not listed); among those stating 2027 applicability, Pukyong National University is lowest at KRW 1,300,000.
+> Seven universities in Busan share the lowest Korean language program tuition, KRW 1,200,000 for a 10-week term: Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong and Youngsan (as of December 27, 2026, 13 four-year universities compared). Among amounts that apply to 2027, National Korea Maritime & Ocean is lowest at KRW 2,400,000 for two terms, followed by Pukyong National and Dong-A (KRW 1,300,000), Pusan National afternoon classes (KRW 1,350,000), Kyungsung and Busan University of Foreign Studies (KRW 1,400,000), and Pusan National morning classes (KRW 1,500,000). Application fees run from KRW 50,000 to KRW 100,000. D-4 visa applicants must register for two terms or longer, depending on the university.
 
-This document lists 5 universities in Busan, South Korea, whose official web pages and 2027 admission guidebook PDF were checked on 2026-12-25 for regular Korean language program tuition, application fees, term schedules, application windows, and phone numbers; entries are ordered alphabetically and are not ranked. Pukyong National University (KRW 1,300,000), Pusan National University (AM KRW 1,500,000, PM KRW 1,350,000), and Busan University of Foreign Studies (KRW 1,400,000) state 2027 applicability, while Tongmyong University (KRW 1,200,000) and Dongseo University (KRW 1,200,000) omit an effective year and are recorded as checked on 2026-12-25.
+Korean language programs at universities in Busan, South Korea, are regular language courses that university language institutes run for international students and overseas Koreans. A term usually lasts 10 weeks with 200 class hours, and programs start four times a year. As of December 27, 2026, 13 four-year universities in Busan list tuition of KRW 1,200,000 to KRW 1,500,000 for a 10-week term. Seven of them share the lowest figure, KRW 1,200,000: Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong and Youngsan. Six universities give amounts that apply to 2027: Busan University of Foreign Studies, Dong-A, Kyungsung, National Korea Maritime & Ocean, Pukyong National and Pusan National.
 
 **Also known as:** 부산 대학의 한국어 과정 등록금, Busan Korean language school tuition, Korean language institute Busan cost
 
 ## Key facts
 
-- **Universities listed:** 5 Busan universities (alphabetical) (as of 2026-12-25) [3]
-- **Lowest 2027-stated tuition:** PKNU KRW 1,300,000/term (as of 2026-12-25) [3]
-- **Lowest year-unspecified:** Tongmyong & Dongseo KRW 1,200,000 (checked 2026-12-25) (as of 2026-12-25) [4]
-- **Published application fees:** PKNU 60K / BUFS 70K / PNU 80K KRW (as of 2026-12-25) [9]
-- **Official portals:** Study in Korea & HiKorea (as of 2026-12-25) [1]
+- **Universities compared:** 13 four-year universities in Busan (as of 2026-12-27) [3]
+- **Lowest tuition per term:** KRW 1,200,000 (Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong, Youngsan) (as of 2026-12-27) [16]
+- **Lowest amount that applies to 2027:** National Korea Maritime & Ocean University, KRW 1,200,000 (KRW 2,400,000 for two terms) (as of 2026-12-27) [23]
+- **Highest tuition per term:** Pusan National University morning classes, KRW 1,500,000 (textbooks included) (as of 2026-12-27) [12]
+- **Application fees:** KRW 50,000 to KRW 100,000; no entrance fee at Youngsan (as of 2026-12-27) [16]
+- **Government information sites:** Study in Korea, HiKorea (as of 2026-12-27) [1]
 
 ## Basic facts
 
-- **Region:** Busan Metropolitan City, South Korea [3]
-- **Universities listed:** 5 (official pages & PDF verified) (as of 2026-12-25) [3]
-- **Check date:** 2026-12-25 [3]
-- **2027-stated tuition:** PKNU 1.3M / PNU PM 1.35M / BUFS 1.4M / PNU AM 1.5M KRW (as of 2026-12-25) [11]
-- **Year-unspecified tuition:** Tongmyong & Dongseo 1.2M KRW (2026-12-25) (as of 2026-12-25) [6]
-- **Application fee:** PKNU 60K / BUFS 70K / PNU 80K KRW [3]
-- **Study portal:** studyinkorea.go.kr [1]
-- **Visa portal:** hikorea.go.kr [2]
+- **Region:** Busan, South Korea (as of 2026-12-27) [3]
+- **Universities compared:** 13 four-year universities (as of 2026-12-27) [3]
+- **Length of a term:** 10 weeks, 200 hours (Silla: 20 weeks, 400 hours) (as of 2026-12-27) [25]
+- **KRW 1,200,000:** Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong, Youngsan (as of 2026-12-27) [16]
+- **KRW 1,300,000:** Dong-A, Pukyong National, Silla (half of KRW 2,600,000 for 20 weeks) (as of 2026-12-27) [26]
+- **KRW 1,350,000:** Pusan National, afternoon classes (as of 2026-12-27) [12]
+- **KRW 1,400,000:** Busan University of Foreign Studies, Kyungsung (as of 2026-12-27) [8]
+- **KRW 1,500,000:** Pusan National, morning classes (as of 2026-12-27) [12]
+- **Application fee KRW 50,000:** Catholic University of Pusan, Dong-A, Kosin (as of 2026-12-27) [15]
+- **Application fee KRW 60,000:** Kyungsung, Pukyong National (as of 2026-12-27) [13]
+- **Application fee KRW 70,000 or more:** Busan University of Foreign Studies and Silla KRW 70,000, Pusan National KRW 80,000, National Korea Maritime & Ocean KRW 100,000 (as of 2026-12-27) [23]
+- **Government information sites:** studyinkorea.go.kr, hikorea.go.kr (as of 2026-12-27) [1]
 
-## Busan university Korean language program comparison (alphabetical)
+## Korean language program tuition at 13 universities in Busan
 
-The table below compiles regular Korean language program figures verified on 2026-12-25 from official university pages and the 2027 PKNU admission guidebook PDF.[3][4][6][9][11] Tongmyong University and Dongseo University do not state an effective year on their pages and are marked as checked on 2026-12-25.
+Thirteen four-year universities in Busan list tuition of KRW 1,200,000 to KRW 1,500,000 for a 10-week term of their regular Korean language programs. The amounts are as of December 27, 2026, and the universities are in alphabetical order. Dong-eui, Kosin and National Korea Maritime & Ocean publish a two-term amount and Silla publishes a 20-week amount, so the table also gives half of each figure.
 
-| University & office | Term tuition | Effective year / checked | Application fee | Term schedule | Application window & URL | Phone | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Busan University of Foreign Studies (KLCE) | KRW 1,400,000 | From Spring 2027 (posted 2026-10-02) | KRW 70,000 (non-refundable) | 10 wks, 200 hrs: Spr 2027-03-02~05-12, Sum 05-20~07-29 (revised notice), Fall 09-01~11-16, Win 11-19~2028-02-02 | Spr 2026-12-01~2027-01-11, Sum 03-08~04-10, Fall 06-01~07-10, Win 08-31~09-30 (`https://m.bufs.ac.kr/institute_default.aspx`) | 051-509-5000 (main) | [11][12][13][14] |
-| Dongseo University (Institute of Korean Language Education) | KRW 1,200,000 | Year not listed (checked 2026-12-25) | Not listed on checked page | 4 terms/yr, Mon-Fri 10 wks (AM 09:00-13:00, PM 14:00-18:00) | Document submission: International Exchange Center (EN 051-320-2093, ZH 051-320-2092) | 051-320-2097 | [6][7][8] |
-| Pukyong National University (Office of International Affairs KLP) | KRW 1,300,000 | 2027 academic year | KRW 60,000 (non-refundable; waived for Type C) | 10 wks, 200 hrs: Spr 2027-03-02~05-12, Sum 06-01~08-10, Fall 09-01~11-16, Win 12-01~2028-02-14 | Spr A 2026-12-01~12-18 / B,C ~2027-01-22; Sum A 03-02~03-19 / B,C ~04-23; Fall A 06-01~06-18 / B,C ~07-23; Win A 09-01~09-17 / B,C ~10-22 (`https://pknu-global.kr`) | 051-629-6918 | [3] |
-| Pusan National University (Language Education Institute) | AM (09:00-12:50) KRW 1,500,000 (2 terms KRW 3,000,000); PM (13:00-16:50) KRW 1,350,000 | 2027 | KRW 80,000 (non-refundable; D-4-1 process) | Spr 2027-02-22~04-30, Sum 05-24~07-30, Fall 08-23~11-05, Win 11-29~2028-02-11 | Spr 2026-11-30~12-18, Sum 2027-03-02~03-19, Fall from 2027-05-31, Win 08-30~09-17 (LEI website) | 051-510-7143 | [9][10][15] |
-| Tongmyong University (Korean Language Institute) | KRW 1,200,000 | Year not listed (checked 2026-12-25) | Not listed on checked page | 4 terms/yr, 10 wks, 200 hrs (Mon-Fri 4 hrs/day: AM 09:00-12:50, PM 13:00-16:50) | Not listed on checked page | 051-629-0620 | [4][5] |
+| University | Tuition per 10-week term | Applies to | Application or entrance fee | Phone | Source |
+| --- | --- | --- | --- | --- | --- |
+| Busan University of Foreign Studies | KRW 1,400,000 | New students from spring 2027 | KRW 70,000 | +82-51-509-5335 | [8][11] |
+| Catholic University of Pusan | KRW 1,200,000 | No year stated | KRW 50,000 | +82-51-515-5811 | [15] |
+| Dong-A University | KRW 1,300,000 | 2026 and 2027 | KRW 50,000 | +82-51-200-6446 | [19][26] |
+| Dong-eui University | KRW 1,200,000 (KRW 2,400,000 for two terms) | No year stated | Not listed | +82-51-890-1770 | [21] |
+| Dongseo University | KRW 1,200,000 | No year stated | Not listed | +82-51-320-2097 | [5] |
+| Kosin University | KRW 1,200,000 (KRW 2,400,000 for two terms) | Winter term 2026 | KRW 50,000 | +82-51-990-2239 | [14] |
+| Kyungsung University | KRW 1,400,000 | 2027 | KRW 60,000 | +82-51-663-4167 | [13] |
+| National Korea Maritime & Ocean University | KRW 1,200,000 (KRW 2,400,000 for two terms) | Guideline for the first term of 2027 | KRW 100,000 (admitted applicants only) | +82-51-410-4774 | [22][23] |
+| Pukyong National University | KRW 1,300,000 | 2027 | KRW 60,000 | +82-51-629-6918 | [3] |
+| Pusan National University | Morning KRW 1,500,000, afternoon KRW 1,350,000 | 2027 | KRW 80,000 | +82-51-510-7143 | [6][7][12] |
+| Silla University | KRW 1,300,000 (KRW 2,600,000 for 20 weeks) | 2026 | KRW 70,000 | +82-51-999-5511 | [24][25] |
+| Tongmyong University | KRW 1,200,000 | No year stated | Not listed | +82-51-629-0620 | [4] |
+| Youngsan University | KRW 1,200,000 | No year stated | No entrance fee | +82-51-540-7174 | [16] |
 
-## Minimum terms, extra costs, and refund rules by university
+Pusan National University's tuition includes textbooks and cultural activities.[12] Busan University of Foreign Studies, Catholic University of Pusan, Dong-A, Dongseo, Kosin, Kyungsung, National Korea Maritime & Ocean and Pukyong National charge for textbooks separately.[3][5][11][13][14][15][23][26] Pusan National gives a 30% discount to its own students and 20% to its staff, and Dong-A gives its own students 50%.[12][19]
 
-Minimum required terms, textbooks, insurance, dormitories, and refund terms differ across the 5 Busan universities.
+## Universities in Busan with the lowest Korean language tuition
 
-- **Pukyong National University (45 Yongso-ro, Nam-gu, Busan; 051-629-6918)**: Under the 2027 guidebook, Type A and B applicants requiring a D-4 visa must register for at least **2 terms (KRW 2,600,000)**; Type C registers for 1 term (KRW 1,300,000). Textbooks are about KRW 40,000 for 1 term (about KRW 80,000 for 2 terms); insurance is KRW 110,000/yr (2 terms) or KRW 50,000/3 mos (1 term); dormitory is KRW 2,600,000 (optional, 2+ terms). Refunds are full before classes start, 2/3 before 1/3 of term, 1/2 before 1/2, and none thereafter; dormitory applicants must follow the Type A deadline.[3]
-- **Dongseo University (47 Jurye-ro, Sasang-gu, Busan; 051-320-2097)**: Textbooks are purchased separately.[6]
-- **Pusan National University (Rm 504, 91 Geumgang-ro 279beon-gil, Geumjeong-gu, Busan; 051-510-7143)**: Insurance is KRW 80,000 (1 term) or KRW 120,000 (2 terms). Discounts apply for enrolled PNU students (30%, KRW 1,050,000) and staff (20%, KRW 1,200,000). Morning classes run 09:00-12:50 (KRW 1,500,000; 2 terms KRW 3,000,000) and afternoon classes run 13:00-16:50 (KRW 1,350,000). The LEI course introduction page and International Office English page note that textbooks and cultural activities are included. Refunds deduct 5% before start or on visa denial, returning 2/3 before 1/3 of class days, 1/2 before 1/2, and none after.[9][10][15]
-- **Busan University of Foreign Studies (65 Geumsaem-ro 485beon-gil, Geumjeong-gu, Busan; 051-509-5000)**: International student insurance is KRW 80,000 (6 months); textbooks are separate and vary by level. English guidance states full refund before start and 2/3 before 1/3 of the term.[11][13][14]
+Seven universities in Busan have the lowest regular Korean language program tuition, KRW 1,200,000 for a 10-week term: Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong and Youngsan.[4][5][14][15][16][21][23] Dong-eui, Kosin and National Korea Maritime & Ocean state the price as KRW 2,400,000 for two terms, and Youngsan collects two terms of tuition at first enrollment.[14][16][21][23]
 
-## 2027-stated tuition versus year-unspecified figures
+Six universities give amounts that apply to 2027. From lowest to highest, they are:
 
-Separating programs that state 2027 applicability from those without a stated year yields two comparisons.
+- **KRW 1,200,000**: National Korea Maritime & Ocean (KRW 2,400,000 for two terms)[22][23]
+- **KRW 1,300,000**: Pukyong National and Dong-A[3][26]
+- **KRW 1,350,000**: Pusan National, afternoon classes[12]
+- **KRW 1,400,000**: Kyungsung and Busan University of Foreign Studies[8][13]
+- **KRW 1,500,000**: Pusan National, morning classes[7][12]
 
-- **Stated for 2027 (3 universities)**: Pukyong National University KRW 1,300,000, Pusan National University PM KRW 1,350,000 (AM KRW 1,500,000), and Busan University of Foreign Studies KRW 1,400,000 (from Spring 2027). Lowest among these is Pukyong National University (KRW 1,300,000).[3][9][11][15]
-- **No effective year listed, checked 2026-12-25 (2 universities)**: Tongmyong University KRW 1,200,000 and Dongseo University KRW 1,200,000.[4][6]
+Kosin and Silla publish 2026 amounts. Catholic University of Pusan, Dong-eui, Dongseo, Tongmyong and Youngsan do not state a year. The academic calendars on the same sites are for 2024 at Tongmyong, March 2025 to February 2026 at Youngsan, and 2026 at Dong-eui.[4][14][17][21][24]
 
-## Official Korean government study and visa portals
+## 2027 term dates and application periods
 
-General guidance for international students studying in South Korea is published on **Study in Korea (`studyinkorea.go.kr`)** and **HiKorea (`hikorea.go.kr`)**.[1][2] The 2027 Pukyong National University admission guidebook notes mandatory National Health Insurance enrollment for foreigners staying in South Korea for 6 months or longer.[3]
+Busan University of Foreign Studies, Dong-A, Kyungsung, Pukyong National and Pusan National have published exact 2027 dates for their Korean language programs. Pusan National starts its spring term first, on February 22, and Kyungsung starts on March 15. National Korea Maritime & Ocean opens terms in March, June, September and December every year.[23]
+
+| University | Spring | Summer | Fall | Winter | Source |
+| --- | --- | --- | --- | --- | --- |
+| Busan University of Foreign Studies | 2027-03-02 to 05-12 | 2027-05-20 to 07-29 | 2027-09-01 to 11-16 | 2027-11-19 to 2028-02-02 | [9] |
+| Dong-A | 2027-03-02 to 05-07 | 2027-05-31 to 08-06 | 2027-08-30 to 11-05 | 2027-11-29 to 2028-02-04 | [26] |
+| Kyungsung | 2027-03-15 to 05-26 | 2027-06-14 to 08-24 | 2027-09-13 to 11-26 | 2027-12-13 to 2028-02-24 | [13] |
+| Pukyong National | 2027-03-02 to 05-12 | 2027-06-01 to 08-10 | 2027-09-01 to 11-16 | 2027-12-01 to 2028-02-14 | [3] |
+| Pusan National | 2027-02-22 to 04-30 | 2027-05-24 to 07-30 | 2027-08-23 to 11-05 | 2027-11-29 to 2028-02-11 | [12] |
+
+Application periods and addresses for new students are as follows.
+
+- **Busan University of Foreign Studies** (`https://m.bufs.ac.kr/institute_default.aspx`): spring 2026-12-01 to 2027-01-11, summer 2027-03-08 to 04-10, fall 2027-06-01 to 07-10, winter 2027-08-31 to 09-30.[9][11]
+- **Catholic University of Pusan**: closes on January 31 for spring, April 30 for summer, July 31 for fall and October 31 for winter.[15]
+- **Dong-A** (`https://apply.donga.ac.kr`): spring 2026-11-23 to 2027-01-01, summer 2027-02-15 to 04-02, fall 2027-05-17 to 07-02, winter 2027-08-16 to 10-01.[20][26]
+- **Kosin** (`korean@kosin.ac.kr`): spring 2027, from 2026-12-07 to 2027-01-08.[14]
+- **Kyungsung** (`https://apply.ks.ac.kr`): spring 2026-12-16 to 12-29, summer 2027-03-08 to 03-26, fall 2027-06-07 to 06-25, winter 2027-09-06 to 09-24. Applicants already living in South Korea have until 2027-01-29 for spring, 04-30 for summer, 07-30 for fall and 10-29 for winter.[13]
+- **National Korea Maritime & Ocean** (`https://kli.kmou.ac.kr/application/`): first term of 2027, round one 2026-12-01 to 12-11, round two 2027-01-04 to 01-15.[22]
+- **Pukyong National** (`https://pknu-global.kr`): Type A, for people who apply for a visa abroad, is open for spring 2026-12-01 to 12-18, summer 2027-03-02 to 03-19, fall 2027-06-01 to 06-18 and winter 2027-09-01 to 09-17. Type B, for people who apply for or change a visa inside South Korea, and Type C, for people who need no D-4 visa, close on 2027-01-22 for spring, 04-23 for summer, 07-23 for fall and 10-22 for winter.[3]
+- **Pusan National** (`https://lei.pusan.ac.kr`): spring 2026-11-30 to 12-18, summer 2027-03-02 to 03-19, fall 2027-05-31 to 06-18, winter 2027-08-30 to 09-17.[12]
+
+## Insurance, dormitories, minimum registration and refunds
+
+Korean language programs at universities in Busan cost more than tuition alone: students also pay for insurance and textbooks, and for a dormitory if they use one. The bank balance in the table is the minimum shown on the bank statement that applicants for a D-4 (language training) visa submit.
+
+| University | Textbooks | Insurance | Dormitory | Bank balance | Source |
+| --- | --- | --- | --- | --- | --- |
+| Busan University of Foreign Studies | Separate | KRW 80,000 for 6 months | Not listed | KRW 8,000,000 | [11] |
+| Catholic University of Pusan | Separate | KRW 100,000 for 6 months | Not listed | KRW 8,000,000 | [15] |
+| Dong-A | About KRW 50,000 | About KRW 70,000 | About KRW 756,000 for 3 months (required for new arrivals) | KRW 8,000,000 | [26] |
+| Kosin | KRW 70,000 | KRW 120,000 for 1 year | KRW 1,100,000 for 6 months in a 4-person room (first 6 months required) | KRW 8,000,000 | [14] |
+| Kyungsung | KRW 72,000 per term | KRW 70,000 for 6 months | KRW 750,000 (double) or KRW 550,000 (triple) for 3 months | KRW 8,000,000 | [13] |
+| National Korea Maritime & Ocean | Separate | About KRW 60,000 for 6 months | KRW 900,000 for 6 months (meals separate) | KRW 8,000,000 | [23] |
+| Pukyong National | About KRW 40,000 per term | KRW 50,000 for 3 months, KRW 110,000 for 1 year | About KRW 2,600,000 for 6 months (optional) | KRW 8,000,000 | [3] |
+| Pusan National | Included in tuition | KRW 80,000 for one term, KRW 120,000 for two | Amount not listed | KRW 8,000,000 | [6][12] |
+| Youngsan | Not listed | KRW 80,000 for 6 months | Not listed | USD 10,000 | [16][18] |
+
+Kyungsung does not ask nationals of OECD member countries or residents of South Korea for a bank statement.[13] Pusan National asks Chinese nationals for at least CNY 70,000 (USD 10,000), and Silla asks for at least USD 8,000.[6][25]
+
+Applicants for a D-4 visa must register for a minimum period set by the university.
+
+- **Two terms**: Pukyong National and Pusan National. Kosin's minimum is 6 months, and Youngsan collects two terms of tuition at first enrollment.[3][6][14][16]
+- **Two or four terms**: Dong-A. Applicants from the United States, China, France, Australia and some other countries register for two terms, and applicants from Russia, Central Asia and Southeast Asia for four.[26]
+- **One year**: Busan University of Foreign Studies, except for nationals of Japan, Taiwan, the European Union and North America.[11]
+
+Students who cancel before classes start get all of their tuition back at Busan University of Foreign Studies, Dong-A, Dong-eui, National Korea Maritime & Ocean and Pukyong National, while Pusan National deducts 5%. After classes start, Busan University of Foreign Studies, Dong-A, National Korea Maritime & Ocean, Pukyong National and Pusan National refund two-thirds before one-third of the course has passed, half before the midpoint, and nothing after that. Dong-eui applies the same shares to the class hours of the month in which the student cancels.[3][6][11][21][23][26]
+
+## Government sites for study and visas
+
+**Study in Korea (`studyinkorea.go.kr`)** is the South Korean government's site for international students, and **HiKorea (`hikorea.go.kr`)** is the Ministry of Justice immigration service's site for entry and residence.[1][2] Foreign nationals who stay in South Korea for 6 months or longer must join the National Health Insurance. Busan University of Foreign Studies, Catholic University of Pusan, Dong-A and Pukyong National include this in their Korean language program information.[3][10][15][26]
 
 ## Frequently asked questions
 
-### How much is 2027 per-term tuition for Korean language programs in Busan?
+### How much is per-term tuition for Korean language programs in Busan?
 
-Among programs specifying 2027 applicability (checked 2026-12-25), per-term tuition is KRW 1,300,000 at Pukyong National University, KRW 1,400,000 at Busan University of Foreign Studies (from Spring 2027), and KRW 1,500,000 for morning classes (09:00-12:50; 2 terms KRW 3,000,000) or KRW 1,350,000 for afternoon classes (13:00-16:50) at Pusan National University. Tongmyong University and Dongseo University each list KRW 1,200,000 without stating an effective year. [3][4][6][9][11][15]
+Tuition for a 10-week term is KRW 1,200,000 to KRW 1,500,000 at the 13 four-year universities compared as of December 27, 2026. It is KRW 1,200,000 at Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong and Youngsan, KRW 1,300,000 at Dong-A, Pukyong National and Silla, and KRW 1,400,000 at Busan University of Foreign Studies and Kyungsung. Pusan National charges KRW 1,350,000 for afternoon classes and KRW 1,500,000 for morning classes. [3][4][5][8][12][13][14][15][16][21][23][24][26]
 
 ### Which Busan university has the lowest Korean language program tuition per term?
 
-Among universities stating 2027 tuition, Pukyong National University is lowest at KRW 1,300,000 per term. Including programs whose pages do not state an effective year (checked 2026-12-25), Tongmyong University and Dongseo University list KRW 1,200,000 per term. [3][4][6][9][11]
+Seven universities tie at KRW 1,200,000 for a 10-week term: Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong and Youngsan. Among amounts that apply to 2027, National Korea Maritime & Ocean is the lowest, at KRW 2,400,000 for two terms, followed by Pukyong National and Dong-A at KRW 1,300,000 per term. Catholic University of Pusan, Dong-eui, Dongseo, Tongmyong and Youngsan do not state a year, and the Kosin amount is for the winter term of 2026. [3][4][5][14][15][16][21][23][26]
 
-### How much are the application fees for Busan Korean language programs?
+### How much are the application and entrance fees for Busan Korean language programs?
 
-Verified on 2026-12-25: Pukyong National University KRW 60,000 (non-refundable; waived for Type C not needing a D-4 visa), Busan University of Foreign Studies KRW 70,000 (non-refundable), and Pusan National University KRW 80,000 (non-refundable; D-4-1 process). Tongmyong University and Dongseo University did not list application fees on the checked pages. [3][4][6][9][11]
+Application fees are KRW 50,000 to KRW 100,000. Catholic University of Pusan, Dong-A and Kosin charge KRW 50,000, Kyungsung and Pukyong National KRW 60,000, Busan University of Foreign Studies and Silla KRW 70,000, and Pusan National KRW 80,000. National Korea Maritime & Ocean charges KRW 100,000 to admitted applicants only, and Youngsan has no entrance fee. Pukyong National waives the fee for applicants who do not need a D-4 visa, and Kyungsung waives it for returning and enrolled students. [3][6][8][13][14][15][16][23][25][26]
 
 ### How many terms must D-4 visa applicants register for?
 
-Under Pukyong National University's 2027 guidebook, Type A and B applicants requiring a D-4 visa must register for at least 2 terms (KRW 2,600,000), while Type C applicants register for 1 term (KRW 1,300,000). Visa guidance is available on HiKorea (hikorea.go.kr) and each university's admissions notice. [2][3]
+The minimum ranges from two terms to one year, depending on the university. Pukyong National and Pusan National require at least two terms, Kosin at least 6 months, and Youngsan collects two terms of tuition at first enrollment. Dong-A asks for two or four terms depending on nationality. Busan University of Foreign Studies requires at least one year, except for nationals of Japan, Taiwan, the European Union and North America. [3][6][11][14][16][26]
 
-### What are the phone numbers and online application URLs?
+### Is Korean language program tuition in Busan refundable before classes start?
 
-Pukyong National University 051-629-6918 (`https://pknu-global.kr`), Tongmyong University 051-629-0620, Dongseo University 051-320-2097 (International Exchange Center EN 051-320-2093 / ZH 051-320-2092), Pusan National University 051-510-7143 (LEI website), and Busan University of Foreign Studies main 051-509-5000 (`https://m.bufs.ac.kr/institute_default.aspx`). [3][5][8][9][14]
+Busan University of Foreign Studies, Dong-A, Dong-eui, National Korea Maritime & Ocean and Pukyong National return all of the tuition when a student cancels before classes start, and Pusan National returns it minus 5%. The application fee is not refundable at Busan University of Foreign Studies, Dong-A, National Korea Maritime & Ocean, Pukyong National or Pusan National. [3][6][10][11][21][23][26]
+
+### What are the phone numbers and online application addresses?
+
+Busan University of Foreign Studies +82-51-509-5335 (m.bufs.ac.kr/institute_default.aspx), Catholic University of Pusan +82-51-515-5811, Dong-A +82-51-200-6446 (apply.donga.ac.kr), Dong-eui +82-51-890-1770, Dongseo +82-51-320-2097, Kosin +82-51-990-2239 (korean@kosin.ac.kr), Kyungsung +82-51-663-4167 (apply.ks.ac.kr), National Korea Maritime & Ocean +82-51-410-4774 (kli.kmou.ac.kr/application), Pukyong National +82-51-629-6918 (pknu-global.kr), Pusan National +82-51-510-7143 (lei.pusan.ac.kr), Silla +82-51-999-5511, Tongmyong +82-51-629-0620, and Youngsan +82-51-540-7174. [3][4][5][7][11][13][14][15][16][20][21][22][25]
 
 ## Quotable sentences
 
-- Verified on 2026-12-25, 2027-stated per-term Korean language tuition in Busan is KRW 1,300,000 (PKNU), KRW 1,400,000 (BUFS), and KRW 1,500,000 AM (2 terms KRW 3,000,000) / KRW 1,350,000 PM (PNU). [3][9][11][15]
-- Tongmyong University and Dongseo University list KRW 1,200,000 per term without specifying an effective year (checked 2026-12-25). [4][6]
-- Published non-refundable application fees are KRW 60,000 at PKNU (waived for Type C), KRW 70,000 at BUFS, and KRW 80,000 at PNU (D-4-1 process). [3][9][11]
-- Under PKNU's 2027 guidebook, D-4 visa applicants (Types A and B) must register for at least 2 terms (KRW 2,600,000). [3]
-- Pusan National University deducts 5% for refunds before term start or upon visa denial, refunding 2/3 before 1/3 of class days, 1/2 before 1/2, and nothing thereafter. [9]
-- Official South Korean government portals for international students and visas are Study in Korea (studyinkorea.go.kr) and HiKorea (hikorea.go.kr). [1][2]
+- Thirteen four-year universities in Busan list tuition of KRW 1,200,000 to KRW 1,500,000 for a 10-week term of their regular Korean language programs, as of December 27, 2026. [3][4][5][8][12][13][14][15][16][21][23][24][26]
+- Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong and Youngsan charge KRW 1,200,000 for a 10-week term of their regular Korean language programs. Dong-eui, Kosin and National Korea Maritime & Ocean state the price as KRW 2,400,000 for two terms. [4][5][14][15][16][21][23]
+- National Korea Maritime & Ocean University's guideline for the first term of 2027 lists KRW 2,400,000 for two terms (6 months) and a KRW 100,000 application fee for admitted applicants. [22][23]
+- Tuition for the 2027 regular Korean language programs at Pukyong National University and Dong-A University is KRW 1,300,000 per term. [3][26]
+- Pusan National University's Language Education Institute charges KRW 1,500,000 per term for morning classes and KRW 1,350,000 for afternoon classes, including textbooks and cultural activities. [7][12]
+- Busan University of Foreign Studies announced on October 2, 2026 that tuition of KRW 1,400,000 and an application fee of KRW 70,000 apply to new students from spring 2027. [8]
+- Kyungsung University's 2027 guideline puts the total for one term at KRW 1,542,000: tuition of KRW 1,400,000, textbooks of KRW 72,000 and insurance of KRW 70,000. [13]
+- D-4 visa applicants must register for at least two terms at Pukyong National and Pusan National and for at least one year at Busan University of Foreign Studies, which exempts nationals of Japan, Taiwan, the European Union and North America. [3][6][11]
 
 ## Sources
 
-1. Study in Korea | 대한민국 정부 유학 안내. 국립국제교육원 (NIIED). https://www.studyinkorea.go.kr/ (checked 2026-12-25; tier 1: government or public registry)
-2. 하이코리아 | 전자정부 출입국·체류 안내. 법무부 출입국·외국인정책본부. https://www.hikorea.go.kr/Main.pt (checked 2026-12-25; tier 1: government or public registry)
-3. 2027학년도 국립부경대학교 한국어연수과정 모집요강 (PDF). 국립부경대학교 국제교류부. http://admission.pknu.ac.kr/pdf/Admission_Guidebook_for_the_PKNU_Korean_Language_Program_2027.pdf (checked 2026-12-25; tier 3: official site)
-4. 등록금 안내 | 동명대학교 한국어학당. 동명대학교 한국어학당. https://www.tu.ac.kr/kli/sub02_02.do (checked 2026-12-25; tier 3: official site)
-5. 동명대학교 한국어학당 공식 홈페이지. 동명대학교 한국어학당. https://www.tu.ac.kr/kli/index.do (checked 2026-12-25; tier 3: official site)
-6. 등록·수업 안내 | 동서대학교 동서한국어교육원. 동서대학교 동서한국어교육원. https://uni.dongseo.ac.kr/ikle/?pCode=MN3000039 (checked 2026-12-25; tier 3: official site)
-7. 교육과정 안내 | 동서대학교 동서한국어교육원. 동서대학교 동서한국어교육원. https://uni.dongseo.ac.kr/ikle/index.php?pCode=MN3000034 (checked 2026-12-25; tier 3: official site)
-8. 지원 안내 | 동서대학교 동서한국어교육원. 동서대학교 동서한국어교육원. https://uni.dongseo.ac.kr/ikle/index.php?pCode=MN3000040 (checked 2026-12-25; tier 3: official site)
-9. 지원방법 > 한국어강좌 정규과정 | 부산대학교 언어교육원. 부산대학교 언어교육원. https://lei.pusan.ac.kr/page?menuCD=000000000000209 (checked 2026-12-25; tier 3: official site)
-10. Korean Language Program | Pusan National University International. 부산대학교 국제처. https://international.pusan.ac.kr/international/15206/subview.do (checked 2026-12-25; tier 3: official site)
-11. 2027학년도 등록금 안내 | 부산외국어대학교 한국어문화교육원. 부산외국어대학교 한국어문화교육원. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_board&wr_id=117 (checked 2026-12-25; tier 3: official site)
-12. 2027학년도 학사일정 안내 | 부산외국어대학교 한국어문화교육원. 부산외국어대학교 한국어문화교육원. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_board&wr_id=118 (checked 2026-12-25; tier 3: official site)
-13. 정규과정 안내 | 부산외국어대학교 한국어문화교육원. 부산외국어대학교 한국어문화교육원. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_pm02&sca=%EC%A0%95%EA%B7%9C%EA%B3%BC%EC%A0%95%20%EC%95%88%EB%82%B4 (checked 2026-12-25; tier 3: official site)
-14. Admission Process | BUFS KLCE. 부산외국어대학교 한국어문화교육원. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_pm02&sca=Admission%20Process (checked 2026-12-25; tier 3: official site)
-15. 강좌소개 > 한국어강좌 정규과정 | 부산대학교 언어교육원. 부산대학교 언어교육원. https://lei.pusan.ac.kr/page?menuCD=000000000000207 (checked 2026-12-25; tier 3: official site)
+1. Study in Korea | Run by Korean Government. 대한민국 정부. https://www.studyinkorea.go.kr/ (checked 2026-12-27; tier 1: government or public registry)
+2. 하이코리아. 법무부 출입국·외국인정책본부. https://www.hikorea.go.kr/Main.pt (checked 2026-12-27; tier 1: government or public registry)
+3. 2027학년도 국립부경대학교 한국어연수과정 모집요강 (PDF). 국립부경대학교 국제교류부. http://admission.pknu.ac.kr/pdf/Admission_Guidebook_for_the_PKNU_Korean_Language_Program_2027.pdf (checked 2026-12-27; tier 3: official site)
+4. 정규과정 | 교육과정 | 한국어학당. 동명대학교 한국어학당. https://www.tu.ac.kr/kli/sub02_02.do (checked 2026-12-27; tier 3: official site)
+5. 동서한국어교육원 등록금. 동서대학교 동서한국어교육원. https://uni.dongseo.ac.kr/ikle/?pCode=MN3000039 (checked 2026-12-27; tier 3: official site)
+6. 부산대학교 언어교육원 - 신청절차 및 환불규정, 제출서류. 부산대학교 언어교육원. https://lei.pusan.ac.kr/page?menuCD=000000000000209 (checked 2026-12-27; tier 3: official site)
+7. Korean Language Course. 부산대학교 국제처. https://international.pusan.ac.kr/international/15206/subview.do (checked 2026-12-27; tier 3: official site)
+8. 2027학년도 등록금 인상 안내 Tuition Fee Adjustment. 부산외국어대학교 한국어문화교육원. published 2026-10-02. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_board&wr_id=117 (checked 2026-12-27; tier 3: official site)
+9. 2027학년도 한국어정규과정 일정 변동사항 안내. 부산외국어대학교 한국어문화교육원. published 2026-10-21. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_board&wr_id=118 (checked 2026-12-27; tier 3: official site)
+10. 한국어 정규과정 - 정규과정 안내. 부산외국어대학교 한국어문화교육원. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_pm02&sca=%EC%A0%95%EA%B7%9C%EA%B3%BC%EC%A0%95%20%EC%95%88%EB%82%B4 (checked 2026-12-27; tier 3: official site)
+11. 한국어 정규과정 - Admission Process. 부산외국어대학교 한국어문화교육원. https://www.bufs.ac.kr/bbs/board.php?bo_table=klce_pm02&sca=Admission%20Process (checked 2026-12-27; tier 3: official site)
+12. 부산대학교 언어교육원 - 과정소개, 일정 (한국어강좌 정규과정). 부산대학교 언어교육원. https://lei.pusan.ac.kr/page?menuCD=000000000000207 (checked 2026-12-27; tier 3: official site)
+13. 2027학년도 한국어연수 정규과정 모집요강 (PDF). 경성대학교 국제처 언어교육센터. https://kscms.ks.ac.kr/lec/ajx_json/UploadMgr/downloadRun.do?qcode=Q29udGVudE1nciwyMTI5NzksWQ== (checked 2026-12-27; tier 3: official site)
+14. 고신대학교 Global 안내 데이터 (어학연수, 어학연수 비용). 고신대학교 국제교류팀. published 2026-12-22. https://global.kosin.ac.kr/data/content.js (checked 2026-12-27; tier 3: official site)
+15. 부산가톨릭대학교 | 국제교류처 | 국제교육원 | 한국어교육과정 | 정규과정. 부산가톨릭대학교 국제교류처 국제교육원. https://text.cup.ac.kr/organ/ext/front/conts/106003001000000.do (checked 2026-12-27; tier 3: official site)
+16. 한국어교육센터>입학안내>등록금 안내. 영산대학교 한국어교육센터. https://klec.ysu.ac.kr/klec/CMS/Contents/Contents.do?mCode=MN029 (checked 2026-12-27; tier 3: official site)
+17. 한국어교육센터>학사안내>학사일정. 영산대학교 한국어교육센터. https://klec.ysu.ac.kr/klec/CMS/Contents/Contents.do?mCode=MN025 (checked 2026-12-27; tier 3: official site)
+18. 한국어교육센터>입학안내>지원절차 및 안내. 영산대학교 한국어교육센터. https://klec.ysu.ac.kr/klec/CMS/Contents/Contents.do?mCode=MN028 (checked 2026-12-27; tier 3: official site)
+19. 동아대학교 대외국제처 국제교류과 > 한국어학당 > 특별활동 및 등록안내. 동아대학교 대외국제처 국제교류과. https://global.donga.ac.kr/global/CMS/Contents/Contents.do?mCode=MN031 (checked 2026-12-27; tier 3: official site)
+20. 2027학년도 1학기 한국어학당 신입생 모집 요강 및 지원 안내. 동아대학교 대외국제처 국제교류과. published 2026-11-16. https://global.donga.ac.kr/global/CMS/Board/Board.do?mCode=MN066&mode=view&mgr_seq=717&board_seq=8520282 (checked 2026-12-27; tier 3: official site)
+21. 한국어연수과정 안내. 동의대학교 국제언어교육원. https://deuhome.deu.ac.kr/language/sub08_01.do (checked 2026-12-27; tier 3: official site)
+22. [KMOU] Application for Year 2027 1st semester Korean Language Program. 국립한국해양대학교 한국어교육원. https://www.kmou.ac.kr/global/na/ntt/selectNttInfo.do?nttSn=10372090&mi=4763&currPage=1 (checked 2026-12-27; tier 3: official site)
+23. 한국어학연수 정규과정 모집요강 (PDF). 국립한국해양대학교 한국어교육원. https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=f8a056b78bd7b67e67c86e99ea2ff1ab (checked 2026-12-27; tier 3: official site)
+24. 학비안내>입학안내 | 한국어교육원. 신라대학교 한국어교육원. https://skli.silla.ac.kr/klec/index.php?pCode=admission02 (checked 2026-12-27; tier 3: official site)
+25. 2026학년도 2학기 외국인유학생 어학연수 모집요강 (PDF). 신라대학교 국제교류팀. published 2026-04-29. https://skli.silla.ac.kr/klec/index.php?pCode=notice&mode=fdn&idx=628&num=1 (checked 2026-12-27; tier 3: official site)
+26. 2026-2027 한국어 강좌 안내 (PDF). 동아대학교 국제교류과. https://global.donga.ac.kr/global/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTIyNzM3LFk= (checked 2026-12-27; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "Korean language program tuition at universities in Busan." Version d4d54023, 2026-12-25. https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Korean language program tuition at universities in Busan." Version 01a7583f, 2026-12-27. https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan)

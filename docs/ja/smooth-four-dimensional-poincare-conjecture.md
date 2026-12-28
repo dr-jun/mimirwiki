@@ -1,13 +1,13 @@
 ---
-title: "4次元滑らかなポアンカレ予想"
-subtitle: "4次元球面上のエキゾチックな滑らか構造に関する、4次元多様体のトポロジーの未解決問題"
+title: "滑らかな4次元ポアンカレ予想"
+subtitle: "数十年にわたり未解決であったが、2026年12月に偽であることが示された4次元球面に関する問題"
 canonical_url: https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture
 language: ja
 page_class: concept
-revision_sha256: 5e844bbaad216453eafe1f14c9426a1dac5f2673592908e945e32a1efa02b735
-date_modified: 2026-12-07
+revision_sha256: 841ec40aeeb6cab43e8905891f9bc4f7ae3ed127c2a510971454d004afae4927
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 9
+source_count: 13
 alternates:
   md: https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture.md
   txt: https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture.txt
@@ -29,97 +29,163 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture)
 
-# 4次元滑らかなポアンカレ予想
+# 滑らかな4次元ポアンカレ予想
 
-> 1982年、マイケル・H・フリードマンは、S^4 にホモトピー同値な位相4次元多様体が S^4 と同相であることを示し、位相的な4次元ポアンカレ予想を証明した。滑らかな場合の微分同相性は未解決であり、その反例はエキゾチック4次元球面と呼ばれる。2026年12月4日、OpenAIは github.com/openai/math に6本のプレプリント（family 381）と付随するLean形式化を追加し、社内のAIモデルがコバノフホモロジーと非可換モノポールを用いてエキゾチック4次元球面を構成したと主張した。独立した検証、査読、Leanで用いた公理の監査は確認されていない。
+> 滑らかな4次元ポアンカレ予想（SPC4）は偽である。この予想は、球面であることの基本的な条件を満たすすべての滑らかな4次元図形は、比較において折り目を一切許さない場合でも標準的な4次元球面と一致するというものであった。2026年12月4日、OpenAIが反例のコンピュータ検証済み証明を公開した。また、Anthropicのレヴェント・アルポゲ（Levent Alpöge）がClaudeの社内バージョンを用いて作成した2つ目の証明が12月7日に投稿された。MITのアンドリュー・V・サザーランドが両方の証明を再構築し、12月8日までにどちらも検証を通過した。これにより、少なくとも1つのエキゾチック4次元球面が存在することが確認された。エキゾチック4次元球面が無限に存在するという主張については、2026年12月10日時点では完全な検証が終わっていなかった。なお、マイケル・フリードマン（Michael Freedman）が1982年に証明した、より緩やかな位相幾何学版（位相ポアンカレ予想）は依然として真である。
 
-4次元滑らかなポアンカレ予想（SPC4）は、4次元球面 S^4 にホモトピー同値な滑らかな閉4次元多様体がすべて、標準的な滑らか構造を持つ4次元球面と微分同相であるかを問う。
+滑らかな4次元ポアンカレ予想（SPC4、S4PCとも表記される）とは、位相幾何学の基本的な意味で球面とみなされるすべての滑らかな4次元図形が、折り目を一切許さない最も厳密な比較基準のもとでも標準的な4次元球面と同一であるという命題である。この予想は偽である。2026年12月、OpenAIが12月4日に公開した証明と、Anthropicで作成され12月7日に投稿された証明という2つの独立したコンピュータ検証済み証明によって反例の存在が示され、マサチューセッツ工科大学（MIT）のアンドリュー・V・サザーランド（Andrew V. Sutherland）が12月8日までに両方の証明を再構築して検証した。このような反例はエキゾチック4次元球面（異種4次元球面）と呼ばれる。それが無限に存在するというさらなる主張については、2026年12月10日時点では完全には検証されていなかった。
 
-**別名:** SPC4, 4次元の滑らかなポアンカレ予想, 滑らかな4次元ポアンカレ予想
+**別名:** SPC4, S4PC, 滑らかな4Dポアンカレ予想, 微分同相4次元ポアンカレ予想
 
 ## 主要な事実
 
-- **分野:** 微分トポロジーおよび幾何トポロジー [9]
-- **解決状況:** 未解決（2026年12月に反証の主張が公表されたが、未検証） [2]
-- **位相的な場合:** マイケル・H・フリードマンが1982年に証明 [9]
-- **反例の名称:** エキゾチック4次元球面 [1]
-- **2026年12月の主張:** OpenAIの github.com/openai/math（family 381） [1]
-- **査読:** 2026年12月7日時点で未確認 [2]
+- **予想は真か？:** いいえ、少なくとも1つの反例が存在する (時点 2026-12-08) [1]
+- **反例の名称:** エキゾチック4次元球面（異種4次元球面） [2]
+- **コンピュータ検証済み証明:** OpenAI（2026年12月4日）およびAnthropicのレヴェント・アルポゲ（2026年12月7日投稿） [1]
+- **独立した検証:** MITのアンドリュー・V・サザーランド（2026年12月8日） [1]
+- **未完了の検証:** エキゾチック4次元球面が無限に存在すること (時点 2026-12-10) [2]
+- **位相幾何学版:** 真（1982年にマイケル・フリードマンが証明） [2]
 
 ## ファクトシート
 
-- **数学分野:** 微分トポロジー [9]
-- **略称:** SPC4 [1]
-- **位相的な場合の定理:** マイケル・H・フリードマン（1982年） [9]
-- **区別すべき概念:** 同相と微分同相 [9]
-- **2026年の主な動き:** OpenAIが6本のプレプリントとLean形式化をリポジトリで公開（2026年12月4日） [1]
-- **検証状況:** 独立した検証は未確認 [2]
+- **分野:** 幾何学的トポロジー [7]
+- **略称:** SPC4, S4PC [8]
+- **結論:** 偽 (時点 2026-12-27) [1]
+- **位相幾何学版:** 真（マイケル・フリードマン、1982年） [2]
+- **第1の証明の公開:** 2026年12月4日、OpenAI [3]
+- **第2の証明の公開:** 2026年12月7日、レヴェント・アルポゲ（Anthropic）、チプリアン・マノレスク（Ciprian Manolescu）が投稿 [6]
+- **第3の証明の公開:** 2026年12月12日、OpenAI（ホヴァノフ・ホモロジーに基づく手法） [9]
+- **独立した検証:** アンドリュー・V・サザーランド（MIT）、最初の2つの証明 [1]
+- **証明言語:** Lean 4 [1]
+- **関連する未解決問題:** 滑らかな4次元シェーンフリース予想 [8]
 
-## 予想の定式化と位相的な場合との違い
+## 滑らかな4次元ポアンカレ予想の内容
 
-一般化ポアンカレ予想は、n 次元球面 S^n にホモトピー同値な閉 n 次元多様体が、S^n 自身と同値であるかを問う。4次元では、どの圏で同値性を考えるかが決定的な違いを生む。1982年、マイケル・H・フリードマンは位相的な4次元ポアンカレ予想を証明した。すなわち、S^4 にホモトピー同値な閉位相4次元多様体はすべて S^4 と同相であり、その間に逆写像も連続な連続全単射が存在する。[9]
+滑らかな4次元ポアンカレ予想とは、球面であることの基本的な判定条件を満たす滑らかな4次元図形は、常に標準的な4次元球面であるという命題である。[7][8] 通常のボールの表面が2次元球面であるのと同様に、4次元球面とは5次元の球体（ボール）の表面のことである。[2]
 
-4次元滑らかなポアンカレ予想（SPC4）は、滑らかなホモトピー4次元球面がすべて、標準的な滑らか構造を持つ S^4 と微分同相であるか、すなわち逆写像も滑らかな滑らかな全単射が存在するかという、より強い条件を問う。S^4 と同相でありながら微分同相ではない滑らかな4次元多様体は、エキゾチック4次元球面と呼ばれる。[9]
+数学者は2つの基準で図形を比較する。同相（homeomorphism）と呼ばれるより緩やかな基準では、折り目をつけることを許したうえで一方の図形を引き伸ばしたり曲げたりして他方に変形できれば、2つの図形は同じとみなされる。微分同相（diffeomorphism）と呼ばれるより厳密な基準では、変形は折り目や折れ曲がりのない滑らかなものでなければならない。[2] 球面であることの基本的な判定条件は、図形内部のあらゆるループ（閉曲線）や高次元球面が、球面の場合と同じように1点に縮められるかどうかだけを問うものである。この条件を満たす図形はホモトピー球面と呼ばれる。[2][8]
 
-## 4次元の特殊性
+緩やかな基準では4次元球面であるが、厳密な基準では標準的な4次元球面と異なる滑らかな図形を**エキゾチック4次元球面**（異種4次元球面）と呼ぶ。[2][12] 2009年の論文で、マイケル・フリードマン、ロバート・ゴンプ（Robert Gompf）、キム・モリソン（Kim Morrison）、ケヴィン・ウォーカー（Kevin Walker）は、この予想を古典的な幾何学的トポロジーの大問題における「最後の生き残り（last man standing）」と呼んだ。[7]
 
-多様体のトポロジーにおいて、4次元は特異な位置を占める。1次元、2次元、3次元では、微分同相の違いを除けば滑らか構造は位相構造によって一意に定まり、3次元ポアンカレ予想は2000年代初頭にグリゴリー・ペレルマンによって解決された。5次元以上では、スティーヴン・スメールの h コボルディズム定理によって位相的な場合と区分線形の場合が解決され、ジョン・ミルナーとミシェル・ケルヴェールが多くの高次元でエキゾチック球面を分類した。4次元の滑らかな圏では高次元で使えるホイットニーのトリックを適用できず、SPC4は滑らかなポアンカレ予想で唯一残る未解決の場合となっている。[9]
+## 各次元におけるポアンカレ予想
 
-## OpenAIによる2026年12月のプレプリントとLean形式化に関する主張
+ポアンカレ予想の真偽は、次元と用いられる基準によって異なる。より緩やかな位相幾何学的基準では、すべての次元で真である。一方、滑らかな基準では次元ごとに答えが変わる。[8]
 
-2026年12月4日、OpenAIは、名称を公表していない社内モデルが作成した6本の原稿（family 381）を、公開リポジトリ `github.com/openai/math` に追加した。[1][2] これらのプレプリントは、エキゾチック4次元球面を構成してSPC4を反証するための二つの独立した手法を提案している。一つはコバノフホモロジーとスケイン幅の貼り合わせに用いる掃引作用素（skein-width gluing sweep operators）を使う手法で、もう一つは多項式モノポール次数（polynomial monopole degrees）を用いて、エキゾチック4次元球面が無限に存在すると論じる手法である。[3][4][6]
+| 次元 | 位相幾何学版 | 滑らかな版 | 解決者・解決年 | 出典 |
+| --- | --- | --- | --- | --- |
+| 1および2 | 真 | 真 | 古典的結果 | [8] |
+| 3 | 真 | 真 | グリゴリー・ペレルマン（Grigori Perelman）、2002年および2003年 | [8][13] |
+| 4 | 真 | 偽 | マイケル・フリードマン、1982年（位相幾何学版）；2026年12月の反例（滑らかな版） | [1][2] |
+| 5以上 | 真 | 次元に依存する | スティーヴン・スメイル（Stephen Smale）、1960年代（位相幾何学版）；ジョン・ミルナー（John Milnor）、1956年（7次元における最初のエキゾチック球面） | [2][8][12] |
 
-関連原稿では、結び目群が無限巡回群である滑らかに結ばれた2次元球面、エキゾチック4次元球面の山辺不変量の厳密値、滑らかなホモトピー4次元球面の連結和モノイドが扱われている。[5][7][8] OpenAIのリポジトリの変更履歴には、S^4 と同相だが微分同相ではない滑らかな4次元多様体の存在を示したとされる、付随のLean形式化にも言及がある。[1]
+7次元には、標準的な球面を含め、鏡像を別々に数えると28種類の滑らかな球面が存在する。[2][8] 4より大きい奇数次元のうち、滑らかな版が真となるのは5次元と61次元のみであり、この結果は2017年にワン（Wang）とシュー（Xu）によって完成された。[8]
 
-## 検証上の留意点と未解決の課題
+## 2026年12月の2つのコンピュータ検証済み証明
 
-OpenAIはリポジトリのREADMEで、`github.com/openai/math` に掲載された原稿は検証の進み具合がそれぞれ異なり、すべての結果がLeanで形式化されているわけではなく、形式化されていない議論には誤りが含まれる可能性があると明記している。[2] 4次元多様体に関する高度な結果を証明支援系で形式化する場合、採用した定義が標準的な数学の定義と一致し、健全性を損なう公理や暗黙の仮定に依存していないことも確かめる必要がある。そのため、トポロジーとLeanの専門家による独立した精査が求められる。[1][2] 2026年12月7日時点で、独立した数学的検証、査読を経た出版、第三者によるLeanの公理と依存関係の監査はいずれも確認されておらず、SPC4は依然として解決済みとはいえない。
+2026年12月、滑らかな4次元ポアンカレ予想が偽であることを示す2つの証明が3日違いで公開された。どちらも、証明のすべてのステップをコンピュータが検証する言語であるLeanで記述されている。[1]
+
+12月4日、OpenAIは公開リポジトリ `openai/math` に6本の原稿とともに、エキゾチック4次元球面が存在することを示すLeanによる証明を追加した。[3] これらは名称未公表のOpenAI社内モデルが生成したものである。[5] 原稿にはエキゾチック4次元球面を構成する2つの方法が記されている。1つは結び目理論の手法であるホヴァノフ・ホモロジー（Khovanov homology）を用いるもので、もう1つは物理学に由来するモノポール方程式（monopole equations）を用いるものである。[2][3][7] Leanによる証明はモノポールの数え上げを用いており、原稿内の議論とは異なっている。[4]
+
+12月7日、スタンフォード大学の数学者チプリアン・マノレスクが2つ目のLean証明を投稿した。これはレヴェント・アルポゲがAnthropicにおいて同社のAIモデルClaudeの社内バージョンを用いて作成したものである。[6] この証明もモノポールを用いているが、異なる方法でエキゾチック4次元球面を構成している。投稿したグループは、コードに付属していた解説論文2本（これらもClaudeを用いて作成された）について、「我々はまだこれらの文書を理解しているとは主張しない」と記している。[6]
+
+|  | OpenAI | Anthropic |
+| --- | --- | --- |
+| 公開日 | 2026年12月4日[3] | 2026年12月7日[1] |
+| 作成者 | 名称未公表の社内モデル[5] | レヴェント・アルポゲ（Claudeの社内バージョンを使用）[6] |
+| リポジトリ | `github.com/openai/math`[1] | `github.com/manolesc/ExoticFourSphere`[1] |
+| モノポール方程式における対称群 | `SU(2)^4`[6] | `SU(2) × SU(2) × U(1) × U(1)`[6] |
+| 規模 | 2,545モジュール、417,326行[1] | 6,421モジュール、722,721行[1] |
+| アンドリュー・V・サザーランドによる検証 | 通過[1] | 通過[1] |
+
+同手法を研究するスタンフォード大学の数学者チウユ・レン（Qiuyu Ren）によると、12月12日にOpenAIはエキゾチック4次元球面の存在を示す別のLean証明を公開したが、今回はホヴァノフ・ホモロジーに基づく経路によるものであった。[9][10]
+
+## 確認されたことと未確認のこと
+
+少なくとも1つのエキゾチック4次元球面が存在することは確認されており、これにより滑らかな4次元ポアンカレ予想は偽となる。[1][2] MITの数学者アンドリュー・V・サザーランドは、12月4日と12月7日の証明をそれぞれのコードから再構築し、各証明に対して複数の独立した検証プログラムを実行した。両方とも検証を通過し、またどちらもLeanの3つの標準公理（システムが証明なしに受け入れる基本的な前提）のみに依拠している。[1] 2つの証明はコードを一切共有しておらず、サザーランドは両者が証明している命題が同値であることを示した。[1] 結果を掲載したページの最終更新日は12月8日であるため、12月12日の証明は対象に含まれていない。[1][9]
+
+レンは12月5日、OpenAIのLeanファイルにおける命題の定式化は正しいと見られ、「S4PCの反証が存在することを確信している」と記した。[8] 科学誌Scientific Americanは12月10日、この予想が4次元において成り立たないことが独立に確認されたと報じた。カリフォルニア大学バークレー校のイアン・アゴル（Ian Agol）は同誌に対し、「1つの時代の終わりだ」と語った。[2]
+
+一方で、これらの検証によって解決されなかった主張や問題もある。
+
+- **無限に多くのエキゾチック4次元球面**: OpenAIの原稿はエキゾチック4次元球面が無限に存在すると主張している。Scientific Americanは12月10日、これについてはまだ完全には検証されていないと報じた。[2][3]
+- **残りの原稿**: OpenAIはこれらの原稿を洗練された論文ではなく生の研究データと位置づけており、Leanによる証明を伴わない結果には問題が含まれている可能性があると述べている。[5]
+- **滑らかな4次元シェーンフリース予想**: 小さな球体をくり抜いたエキゾチック4次元球面は、標準的な4次元球面の内部に埋め込むことができないという予想である。レンは、この予想は依然として未解決であると述べている。[8]
+
+## エキゾチック4次元球面に関する過去の試みと後続研究
+
+数学者たちは2026年12月以前にも数十年にわたりエキゾチック4次元球面を探し続けてきたが、見つけることはできていなかった。[2][7] 2009年、フリードマン、ゴンプ、モリソン、ウォーカーは、ホヴァノフ・ホモロジーから導かれる量を用いて、候補となる図形の族であるカペル・シェインソン球面（Cappell-Shaneson spheres）の検証に乗り出した。彼らが論文を投稿した6日後、セルマン・アクブルト（Selman Akbulut）は、彼らが調査を予定していた候補がすべて標準的な球面であることの証明を投稿した。[7]
+
+OpenAIの証明はフリードマンの1982年の定理の一部に依存していたが、この定理については一部の数学者が留保を示していた。[2] Leanのコードは同定理のうち滑らかな図形に適用されるケースを証明しているため、そのケースについてもコンピュータによる検証が完了したことになる。[1][2]
+
+アナル・アフメドフ（Anar Akhmedov）とB・ダグ・パーク（B. Doug Park）は、OpenAIのLean証明から得られたエキゾチック4次元球面を用いて、もう1つの標準的な4次元空間である複素射影平面のエキゾチック版を構成した。彼らは2026年12月5日に最初のプレプリントを投稿し、12月22日に改訂版を公開した。[11]
 
 ## よくある質問
 
-### 4次元滑らかなポアンカレ予想は反証されたのか？
+### 滑らかな4次元ポアンカレ予想は真ですか、それとも偽ですか？
 
-反証が成立したという数学界の合意は得られていない。2026年12月4日、OpenAIはエキゾチック4次元球面を構成したとするAI生成のプレプリント6本とLean形式化を公開したが、2026年12月7日時点で、独立した数学的検証、査読、第三者によるLeanで用いた公理の監査は確認されていない。 [1][2]
+偽です。2026年12月4日と12月7日に公開された2つのコンピュータ検証済み証明がそれぞれエキゾチック4次元球面の存在を示しており、MITのアンドリュー・V・サザーランドが12月8日までに両方を再構築して検証しました。 [1][2]
 
-### フリードマンの1982年の定理とSPC4はどう違うのか？
+### 誰が滑らかな4次元ポアンカレ予想を反証したのですか？
 
-フリードマンは、S^4 にホモトピー同値な位相4次元多様体がすべて S^4 と同相、すなわち互いに逆となる連続写像で対応することを証明した。SPC4は、そのような滑らかな多様体がすべて S^4 と微分同相、すなわち互いに逆となる滑らかな写像で対応するかを問う。 [9]
+OpenAIが2026年12月4日に最初の証明を公開しました。これは名称未公表のOpenAI社内モデルが生成したものです。また、レヴェント・アルポゲがAnthropicでClaudeの社内バージョンを用いて2つ目の証明を作成し、スタンフォード大学のチプリアン・マノレスクが2026年12月7日に投稿しました。 [1][3][5][6]
 
-### OpenAIの2026年12月のプレプリントはどのような手法を提案したのか？
+### この反証は検証されていますか？
 
-family 381の6本のプレプリントは、エキゾチック4次元球面の二つの構成法を提案している。一つはコバノフホモロジーとスケイン幅の掃引作用素を用いる方法で、もう一つは多項式モノポール次数を用いる方法である。関連論文では、結ばれた2次元球面、山辺不変量、連結和を扱っている。 [1][3][4][6]
+反例が1つ存在することは検証済みですが、より広範な主張の一部は未検証です。アンドリュー・V・サザーランドによる検証は2026年12月4日と12月7日の証明を対象としています。エキゾチック4次元球面が無限に存在するという主張は2026年12月10日時点では完全には検証されておらず、OpenAIもLeanによる証明がない結果には問題がある可能性があると述べています。 [1][2][5]
 
-### Leanで形式化しても、なぜ独立した検証が必要なのか？
+### エキゾチック4次元球面はいくつ存在しますか？
 
-Leanが証明を型検査で受理した場合でも、形式化された定義が標準的な数学の定義と一致し、健全性を損なう公理や暗黙の仮定に依存していないことを、独立した数学者とLeanの専門家が精査する必要がある。 [1][2]
+少なくとも1つ存在します。OpenAIの原稿は無限に存在すると主張していますが、Scientific Americanは2026年12月10日、これについてはまだ完全には検証されていないと報じました。比較として、7次元には標準的なものを含めて28種類の滑らかな球面が存在します。 [1][2][3][8]
+
+### これはミレニアム懸賞問題と同じものですか？
+
+いいえ。クレイ数学研究所のミレニアム懸賞問題は3次元における元のポアンカレ予想であり、グリゴリー・ペレルマンが2002年と2003年に投稿したプレプリントで解決しました。ペレルマンは2010年に100万ドルの賞金を辞退しています。 [2][13]
+
+### マイケル・フリードマンの1982年の定理は今でも真ですか？
+
+はい。その定理は折り目を許すより緩やかな基準を用いており、その基準では4次元ポアンカレ予想は真です。2026年12月の証明は滑らかな基準のみに関するものです。なお、OpenAIのLeanコードは、フリードマンの定理のうち滑らかな図形に適用されるケースも証明しています。 [1][2][8]
 
 ## 引用できる文
 
-- マイケル・H・フリードマンは1982年に位相的な4次元ポアンカレ予想を証明し、S^4 との同相性を示した。滑らかな場合の微分同相性は未解決のまま残った。 [9]
-- 2026年12月4日、OpenAIは github.com/openai/math に6本のプレプリント（family 381）とLean形式化を公開し、コバノフホモロジーと非可換モノポールを用いてエキゾチック4次元球面を構成したと主張した。 [1][2][3][6]
-- リポジトリ github.com/openai/math では、掲載された結果は検証の進み具合がそれぞれ異なり、形式化されていない議論には問題が含まれる可能性があると明記されている。 [2]
-- OpenAIが2026年12月に公開したプレプリントとLean形式化が4次元滑らかなポアンカレ予想の反証として成立するかどうかは、独立した査読とLeanで用いた公理の監査を待つ段階にあり、未検証である。 [1][2]
+- 滑らかな4次元ポアンカレ予想は偽であり、少なくとも1つのエキゾチック4次元球面が存在する。 [1][2]
+- OpenAIは2026年12月4日、6本の原稿とエキゾチック4次元球面の存在を示すLean証明を公開した。これらは名称未公表の社内モデルが生成したものである。 [3][5]
+- チプリアン・マノレスクは2026年12月7日に2つ目のLean証明を投稿した。これはレヴェント・アルポゲがAnthropicでClaudeの社内バージョンを用いて作成したものである。 [1][6]
+- MITのアンドリュー・V・サザーランドは両方の証明を再構築し、それらがコードを共有しておらず、Leanの3つの標準公理のみに依拠しており、同値な命題を証明していることを2026年12月8日までに報告した。 [1]
+- エキゾチック4次元球面が無限に存在するという主張は、2026年12月10日時点では完全には検証されていなかった。 [2]
+- マイケル・フリードマンは1982年に4次元ポアンカレ予想の位相幾何学版を証明しており、それは依然として真である。 [2][8]
+- 滑らかな4次元シェーンフリース予想は、OpenAIが2026年12月に証明を公開した後も依然として未解決であった。 [8]
 
 ## 年表
 
-- 1982-01-01: マイケル・H・フリードマンが論文「The topology of four-dimensional manifolds」を発表し、位相的な4次元ポアンカレ予想を証明する。滑らかな場合は未解決のまま残る。 [9]
-- 2026-12-04: OpenAIが、エキゾチック4次元球面を構成したとするAI生成のプレプリント6本（family 381）と付随するLean形式化を github.com/openai/math に追加する。 [1][2][3][6]
+- 1956: ジョン・ミルナーが7次元におけるエキゾチック球面を発見する。 [2][12]
+- 1982: マイケル・フリードマンが4次元における位相幾何学版を証明する。 [2]
+- 2003: グリゴリー・ペレルマンが3次元における証明を完成させる。 [2][13]
+- 2009-06-28: フリードマン、ゴンプ、モリソン、ウォーカーがエキゾチック4次元球面の候補の検証に関する論文を投稿する。 [7]
+- 2026-12-04: OpenAIが6本の原稿とエキゾチック4次元球面の存在を示すLean証明を公開する。 [3]
+- 2026-12-07: チプリアン・マノレスクが、レヴェント・アルポゲがAnthropicで作成したLean証明を投稿する。 [1][6]
+- 2026-12-08: アンドリュー・V・サザーランドが両方の証明の検証を完了する。 [1]
+- 2026-12-10: Scientific Americanが、この予想が4次元において成り立たないことが独立に確認されたと報じる。 [2]
+- 2026-12-12: OpenAIがホヴァノフ・ホモロジーに基づく経路によるLean証明を公開する。 [9]
 
 ## 出典
 
-1. openai/math Repository History (Family 381 Entry). OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/history.md (閲覧 2026-12-07; tier 3: official site)
-2. openai/math GitHub Repository and README. OpenAI (GitHub). 公開 2026-12-04. https://github.com/openai/math (閲覧 2026-12-07; tier 3: official site)
-3. Exotic four-spheres detected by Khovanov homology (Preprint PDF). OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf (閲覧 2026-12-07; tier 3: official site)
-4. Gluing sweep operators and skein width in dimension four (Preprint PDF). OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf (閲覧 2026-12-07; tier 3: official site)
-5. A smoothly knotted two-sphere with infinite cyclic knot group (Preprint PDF). OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf (閲覧 2026-12-07; tier 3: official site)
-6. Polynomial monopole degrees and infinitely many exotic four-spheres (Preprint PDF). OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf (閲覧 2026-12-07; tier 3: official site)
-7. The exact Yamabe invariant of an exotic four-sphere (Preprint PDF). OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf (閲覧 2026-12-07; tier 3: official site)
-8. The connected-sum monoid of smooth homotopy four-spheres (Preprint PDF). OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf (閲覧 2026-12-07; tier 3: official site)
-9. The topology of four-dimensional manifolds (Michael H. Freedman, J. Diff. Geom. 1982). Journal of Differential Geometry (hosted by University of Glasgow). 公開 1982-01-01. https://www.maths.gla.ac.uk/~mpowell/1982_The%20topology%20of%20four-dimensional%20manifolds.pdf (閲覧 2026-12-07; tier 2: academic or news)
+1. Verification files for two Lean proofs that the smooth Poincaré conjecture fails in dimension four. Andrew V. Sutherland (MIT). 公開 2026-12-08. https://math.mit.edu/~drew/exotic4sphere/ (閲覧 2026-12-27; tier 2: academic or news)
+2. Last big question in topology solved by AI through infinite hordes of exotic spheres. Scientific American. 公開 2026-12-10. https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/ (閲覧 2026-12-27; tier 2: academic or news)
+3. openai/math history.md. OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/history.md (閲覧 2026-12-27; tier 3: official site)
+4. Exotic four-spheres and the smooth Poincaré conjecture. OpenAI (GitHub). 公開 2026-12-04. https://raw.githubusercontent.com/openai/math/main/lean/docs/381.md (閲覧 2026-12-27; tier 3: official site)
+5. Readme. OpenAI (GitHub). https://raw.githubusercontent.com/openai/math/main/README.md (閲覧 2026-12-27; tier 3: official site)
+6. manolesc/ExoticFourSphere. Ciprian Manolescu (GitHub). 公開 2026-12-07. https://github.com/manolesc/ExoticFourSphere (閲覧 2026-12-27; tier 3: official site)
+7. Man and machine thinking about the smooth 4-dimensional Poincaré conjecture. arXiv (Quantum Topology 1, 2010). 公開 2009-06-28. https://arxiv.org/abs/0906.5177 (閲覧 2026-12-27; tier 2: academic or news)
+8. Diary 1: Initial thoughts | Qiuyu Ren. Qiuyu Ren (Stanford University). 公開 2026-12-05. https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html (閲覧 2026-12-27; tier 2: academic or news)
+9. Diary 5: The thickened torus category | Qiuyu Ren. Qiuyu Ren (Stanford University). 公開 2026-12-14. https://web.stanford.edu/~qren18/blog/s4pc/2026-12-14-the-thickened-torus-category.html (閲覧 2026-12-27; tier 2: academic or news)
+10. SmoothPoincareClearing.lean. OpenAI (GitHub). https://raw.githubusercontent.com/openai/math/main/lean/OAI/Geometry/SmoothPoincareClearing.lean (閲覧 2026-12-27; tier 3: official site)
+11. [2612.08655] Homotopy four-spheres, projective planes and circle surgery. arXiv (preprint). 公開 2026-12-05. https://arxiv.org/abs/2612.08655 (閲覧 2026-12-27; tier 2: academic or news)
+12. Exotic Sphere. Wolfram MathWorld. 公開 2026-12-22. https://mathworld.wolfram.com/ExoticSphere.html (閲覧 2026-12-27; tier 2: academic or news)
+13. Poincaré Conjecture - Clay Mathematics Institute. Clay Mathematics Institute. https://www.claymath.org/millennium/poincare-conjecture/ (閲覧 2026-12-27; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "4次元滑らかなポアンカレ予想." 版 5e844bba, 2026-12-07. https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture
+Mimirwiki. "滑らかな4次元ポアンカレ予想." 版 841ec40a, 2026-12-27. https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/ja/wiki/smooth-four-dimensional-poincare-conjecture)

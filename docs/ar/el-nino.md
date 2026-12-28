@@ -4,7 +4,7 @@ subtitle: "الطور الدافئ من نمط التذبذب الجنوبي ل�
 canonical_url: https://mimirwiki.com/ar/wiki/el-nino
 language: ar
 page_class: concept
-revision_sha256: d0ae9ece0fd3c80fe060fafa67a9f357025289a95b569b61b5a00b06aafd7daa
+revision_sha256: 36b911a0ea50da3ca78add3da4a2ec600de8a68a7483cbdff38e6059216e3fe3
 date_modified: 2026-11-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -80,7 +80,7 @@ translations:
 
 ## عدم اليقين في التوقعات الموسمية لإل نينيو
 
-تعبّر التوقعات الموسمية لـ NOAA عن احتمالات معدَّلة، وليست ضمانات حتمية للطقس لأي عاصفة أو مدينة بعينها.[4] واعتبارًا من 27 نوفمبر 2026، تظل الشدة القصوى الفعلية لإل نينيo في شتاء 2026-2027، والتأثيرات الفعلية على هطول الأمطار والعواصف الإقليمية في الولايات المتحدة، غير مؤكدة حتى ينتهي موسم الشتاء.[2][4]
+تعبّر التوقعات الموسمية لـ NOAA عن احتمالات معدَّلة، وليست ضمانات حتمية للطقس لأي عاصفة أو مدينة بعينها.[4] واعتبارًا من 27 نوفمبر 2026، تظل الشدة القصوى الفعلية لإل نينيو في شتاء 2026-2027، والتأثيرات الفعلية على هطول الأمطار والعواصف الإقليمية في الولايات المتحدة، غير مؤكدة حتى ينتهي موسم الشتاء.[2][4]
 
 ## الأسئلة الشائعة
 
@@ -124,7 +124,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "إل نينيو (El Niño)." الإصدار d0ae9ece, 2026-11-27. https://mimirwiki.com/ar/wiki/el-nino
+Mimirwiki. "إل نينيو (El Niño)." الإصدار 36b911a0, 2026-11-27. https://mimirwiki.com/ar/wiki/el-nino
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/el-nino](https://mimirwiki.com/ar/wiki/el-nino)

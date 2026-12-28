@@ -1,13 +1,13 @@
 ---
 title: "Conjecture de Poincaré lisse en dimension quatre"
-subtitle: "Problème ouvert de topologie des variétés de dimension 4 portant sur les structures lisses exotiques de la sphère de dimension 4"
+subtitle: "Une question sur les sphères à quatre dimensions restée ouverte pendant des décennies et réfutée en décembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture
 language: fr
 page_class: concept
-revision_sha256: 336c36a38547134317cfdb0ecab0db8904c90a56422b0c899d2dadb3b295ab43
-date_modified: 2026-12-07
+revision_sha256: d1ad5fd536049bfd982942008548a3e64b194e33221b859571a22881e3d29402
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 9
+source_count: 13
 alternates:
   md: https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture.md
   txt: https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture.txt
@@ -31,95 +31,161 @@ translations:
 
 # Conjecture de Poincaré lisse en dimension quatre
 
-> En 1982, Michael H. Freedman a démontré la conjecture topologique de Poincaré en dimension 4 : toute variété topologique de dimension 4 homotopiquement équivalente à S^4 lui est homéomorphe. La question de l’équivalence lisse (difféomorphisme) est restée ouverte. Un contre-exemple est appelé sphère exotique de dimension 4. Le 4 décembre 2026, OpenAI a ajouté six prépublications (famille 381) et une formalisation en Lean à github.com/openai/math, affirmant qu’un modèle d’IA interne avait construit des sphères exotiques de dimension 4 à l’aide de l’homologie de Khovanov et de monopôles non abéliens. La vérification indépendante, l’évaluation par les pairs et l’audit des axiomes utilisés dans Lean restent à confirmer.
+> La conjecture de Poincaré lisse en dimension quatre (SPC4) est fausse. Elle énonçait que toute forme lisse à quatre dimensions satisfaisant au critère élémentaire d'une sphère est la 4-sphère standard, même lorsqu'aucun pli n'est autorisé dans la comparaison. OpenAI a publié le 4 décembre 2026 une preuve d'un contre-exemple vérifiée par ordinateur. Une seconde preuve, produite par Levent Alpöge chez Anthropic avec une version interne de Claude, a été mise en ligne le 7 décembre. Andrew V. Sutherland du MIT a recompilé les deux preuves, qui ont réussi les vérifications le 8 décembre. Cela confirme l'existence d'au moins une 4-sphère exotique. L'existence d'une infinité d'entre elles n'était pas entièrement vérifiée au 10 décembre 2026. La version topologique plus souple, démontrée par Michael Freedman en 1982, demeure vraie.
 
-La conjecture de Poincaré lisse en dimension quatre (SPC4) demande si toute variété lisse fermée de dimension 4 qui est homotopiquement équivalente à la sphère S^4 est difféomorphe à la sphère S^4 standard.
+La conjecture de Poincaré lisse en dimension quatre (SPC4, aussi notée S4PC) énonce que toute forme lisse à quatre dimensions assimilable à une sphère au sens élémentaire de la topologie est identique à la 4-sphère standard, même selon le critère de comparaison le plus strict, qui n'autorise aucun pli. Cette conjecture est fausse. En décembre 2026, deux démonstrations distinctes vérifiées par ordinateur, l'une publiée par OpenAI le 4 décembre et l'autre élaborée chez Anthropic et mise en ligne le 7 décembre, ont montré qu'un contre-exemple existe, et Andrew V. Sutherland du MIT a recompilé et vérifié les deux dès le 8 décembre. Un tel contre-exemple est appelé une 4-sphère exotique. Une affirmation supplémentaire, selon laquelle il en existerait une infinité, n'avait pas été entièrement vérifiée au 10 décembre 2026.
 
-**Aussi connu sous le nom de:** SPC4, Conjecture de Poincaré lisse en dimension 4, Conjecture de Poincaré différentiable en dimension 4
+**Aussi connu sous le nom de:** SPC4, S4PC, Conjecture de Poincaré lisse 4D, Conjecture de Poincaré différentiable en dimension quatre
 
 ## Faits clés
 
-- **Domaine:** Topologie différentielle et géométrique [9]
-- **Statut:** Ouverte (réfutation annoncée en décembre 2026, encore non vérifiée) [2]
-- **Version topologique:** Démontrée par Michael H. Freedman en 1982 [9]
-- **Nom d’un contre-exemple:** Sphère exotique de dimension 4 [1]
-- **Annonce de décembre 2026:** OpenAI, github.com/openai/math (famille 381) [1]
-- **Évaluation par les pairs:** Non confirmée au 7 décembre 2026 [2]
+- **La conjecture est-elle vraie ?:** Non, au moins un contre-exemple existe (au 2026-12-08) [1]
+- **Nom d'un contre-exemple:** 4-sphère exotique [2]
+- **Preuves vérifiées par ordinateur:** OpenAI (4 décembre 2026) et Levent Alpöge chez Anthropic (mise en ligne le 7 décembre 2026) [1]
+- **Vérification indépendante:** Andrew V. Sutherland, MIT (8 décembre 2026) [1]
+- **Non entièrement vérifié:** L'existence d'une infinité de 4-sphères exotiques (au 2026-12-10) [2]
+- **Version topologique:** Vraie, démontrée par Michael Freedman en 1982 [2]
 
 ## Informations de base
 
-- **Discipline:** Topologie différentielle [9]
-- **Abréviation:** SPC4 [1]
-- **Théorème topologique:** Michael H. Freedman (1982) [9]
-- **Distinction centrale:** Homéomorphisme et difféomorphisme [9]
-- **Fait marquant de 2026:** Six prépublications d’OpenAI et dépôt Lean (4 décembre 2026) [1]
-- **État de la vérification:** Examen indépendant non confirmé [2]
+- **Domaine:** Topologie géométrique [7]
+- **Abréviations:** SPC4, S4PC [8]
+- **Réponse:** Fausse (au 2026-12-27) [1]
+- **Version topologique:** Vraie (Michael Freedman, 1982) [2]
+- **Première preuve publiée:** 4 décembre 2026, OpenAI [3]
+- **Deuxième preuve publiée:** 7 décembre 2026, Levent Alpöge (Anthropic), mise en ligne par Ciprian Manolescu [6]
+- **Troisième preuve publiée:** 12 décembre 2026, OpenAI, par une approche fondée sur l'homologie de Khovanov [9]
+- **Vérification indépendante:** Andrew V. Sutherland (MIT), deux premières preuves [1]
+- **Langage de preuve:** Lean 4 [1]
+- **Problème ouvert connexe:** Conjecture de Schoenflies lisse en dimension quatre [8]
 
-## Énoncé et distinction entre les versions topologique et lisse
+## Ce qu'énonce la conjecture de Poincaré lisse en dimension quatre
 
-La conjecture de Poincaré généralisée demande si toute variété fermée de dimension n qui est homotopiquement équivalente à la sphère S^n doit être équivalente à S^n. En dimension quatre, la notion d’équivalence dépend fortement de la catégorie considérée. En 1982, Michael H. Freedman a démontré la conjecture topologique de Poincaré en dimension quatre : toute variété topologique fermée de dimension 4 qui est homotopiquement équivalente à S^4 lui est homéomorphe, c’est-à-dire qu’il existe entre elles une bijection continue dont l’inverse est continu.[9]
+La conjecture de Poincaré lisse en dimension quatre énonce qu'une forme lisse à quatre dimensions qui passe le test élémentaire caractérisant une sphère est toujours la 4-sphère standard.[7][8] Une 4-sphère est la surface d'une boule à cinq dimensions, de la même manière que la surface d'une boule ordinaire est une 2-sphère.[2]
 
-La conjecture de Poincaré lisse en dimension quatre (SPC4) pose une question plus forte : toute sphère d’homotopie lisse de dimension 4 est-elle difféomorphe à S^4 munie de sa structure lisse standard, c’est-à-dire qu’il existe entre elles une bijection lisse dont l’inverse est lisse ? Une variété lisse de dimension 4 qui est homéomorphe à S^4 sans lui être difféomorphe est appelée sphère exotique de dimension 4.[9]
+Les mathématiciens comparent les formes selon deux critères. Selon le critère le plus souple, appelé homéomorphisme, deux formes sont identiques si l'une peut être étirée et courbée pour devenir l'autre, les plis étant autorisés. Selon le critère le plus strict, appelé difféomorphisme, la transformation doit être lisse, sans plis ni cassures.[2] Le test élémentaire caractérisant une sphère consiste uniquement à vérifier si chaque boucle et chaque sphère de dimension supérieure à l'intérieur de la forme peut se contracter en un point comme c'est le cas dans une sphère. Une forme qui réussit ce test est appelée une sphère d'homotopie.[2][8]
 
-## Le cas particulier de la dimension quatre
+Une forme lisse qui est une 4-sphère selon le critère souple mais diffère de la sphère standard selon le critère strict est une **4-sphère exotique**.[2][12] Dans un article de 2009, Michael Freedman, Robert Gompf, Kim Morrison et Kevin Walker ont qualifié la conjecture de « dernier survivant » (last man standing) parmi les grands problèmes de la topologie géométrique classique.[7]
 
-La dimension quatre occupe une place particulière dans la topologie des variétés. En dimensions 1, 2 et 3, les structures topologiques et lisses coïncident à difféomorphisme près, et Grigori Perelman a résolu la conjecture de Poincaré en dimension trois au début des années 2000. À partir de la dimension 5, le théorème du h-cobordisme de Stephen Smale a permis de résoudre les cas topologique et linéaire par morceaux, tandis que John Milnor et Michel Kervaire ont classé les sphères exotiques dans de nombreuses dimensions supérieures. En dimension quatre, l’astuce de Whitney employée en dimension supérieure ne s’applique pas dans la catégorie lisse. La SPC4 reste ainsi le seul cas ouvert de la conjecture de Poincaré lisse.[9]
+## La conjecture de Poincaré dans chaque dimension
 
-## Prépublications et formalisation en Lean annoncées par OpenAI en décembre 2026
+La réponse à la conjecture de Poincaré dépend de la dimension et du critère utilisé. Selon le critère topologique, plus souple, elle est vraie dans toutes les dimensions. Selon le critère lisse, la réponse varie d'une dimension à l'autre.[8]
 
-Le 4 décembre 2026, OpenAI a ajouté à son dépôt public `github.com/openai/math` un ensemble de six manuscrits, désigné comme la famille 381, produits par un modèle interne dont le nom n’a pas été communiqué.[1][2] Les prépublications proposent deux approches distinctes pour réfuter la SPC4 en construisant des sphères exotiques de dimension 4. La première utilise l’homologie de Khovanov et des opérateurs de balayage pour le recollement associés à la largeur d’écheveau (*skein width*). La seconde s’appuie sur des degrés polynomiaux de monopôles pour avancer l’existence d’une infinité de sphères exotiques de dimension 4.[3][4][6]
+| Dimension | Version topologique | Version lisse | Résolue par | Source |
+| --- | --- | --- | --- | --- |
+| 1 et 2 | Vraie | Vraie | Résultats classiques | [8] |
+| 3 | Vraie | Vraie | Grigori Perelman, 2002 et 2003 | [8][13] |
+| 4 | Vraie | Fausse | Michael Freedman, 1982 (topologique) ; les contre-exemples de décembre 2026 (lisse) | [1][2] |
+| 5 et plus | Vraie | Dépend de la dimension | Stephen Smale, années 1960 (topologique) ; John Milnor, 1956 (premières sphères exotiques, en dimension 7) | [2][8][12] |
 
-Les manuscrits connexes portent sur une sphère de dimension 2 nouée dans la catégorie lisse dont le groupe du nœud est cyclique infini, sur la valeur exacte de l’invariant de Yamabe d’une sphère exotique de dimension 4 et sur le monoïde des sphères d’homotopie lisses de dimension 4 pour l’opération de somme connexe.[5][7][8] L’historique du dépôt d’OpenAI mentionne également une formalisation en Lean qui, selon OpenAI, établit l’existence d’une variété lisse de dimension 4 homéomorphe à S^4 sans lui être difféomorphe.[1]
+En dimension 7, il existe 28 sphères lisses, en comptant la sphère standard et en distinguant les images miroir.[2][8] Parmi les dimensions impaires supérieures à 4, la version lisse n'est vraie qu'en dimensions 5 et 61, un résultat complété par Wang et Xu en 2017.[8]
 
-## État de la vérification et questions ouvertes
+## Les deux démonstrations vérifiées par ordinateur de décembre 2026
 
-Le fichier README du dépôt `github.com/openai/math` précise que les manuscrits en sont à différents stades de vérification, que certains résultats ne sont pas formalisés en Lean et que les arguments non formalisés peuvent contenir des erreurs.[2] La formalisation d’un résultat profond sur les variétés de dimension 4 dans un assistant de preuve exige aussi de vérifier que les définitions formalisées correspondent aux définitions mathématiques usuelles et que la preuve ne repose sur aucun axiome non valide ni sur aucune hypothèse implicite. Un examen indépendant par des spécialistes de la topologie et de Lean est donc nécessaire.[1][2] Au 7 décembre 2026, la vérification mathématique indépendante, la publication après évaluation par les pairs et l’audit par des tiers des axiomes et des dépendances de la formalisation Lean restent à confirmer. La SPC4 demeure donc ouverte.
+Deux démonstrations établissant que la conjecture de Poincaré lisse en dimension quatre est fausse ont été publiées à trois jours d'intervalle en décembre 2026. Toutes deux sont rédigées en Lean, un langage dans lequel un ordinateur vérifie chaque étape d'une preuve.[1]
+
+Le 4 décembre, OpenAI a ajouté six manuscrits à son dépôt public `openai/math`, accompagnés d'une preuve en Lean de l'existence d'une 4-sphère exotique.[3] Un modèle interne non nommé d'OpenAI les a produits.[5] Les manuscrits décrivent deux façons de construire des 4-sphères exotiques. L'une utilise l'homologie de Khovanov, un outil issu de l'étude des nœuds, et l'autre recourt aux équations des monopôles, issues de la physique.[2][3][7] La preuve en Lean s'appuie sur un comptage de monopôles et diffère des arguments développés dans les manuscrits.[4]
+
+Le 7 décembre, Ciprian Manolescu, mathématicien à Stanford, a mis en ligne une seconde preuve en Lean. Levent Alpöge l'avait produite chez Anthropic à l'aide d'une version interne du modèle d'IA de l'entreprise, Claude.[6] Elle utilise également des monopôles, mais construit la 4-sphère exotique d'une manière différente. Le groupe qui l'a mise en ligne a écrit : « Nous ne prétendons pas encore comprendre ces documents », au sujet des deux articles explicatifs accompagnant le code, eux aussi produits avec Claude.[6]
+
+|  | OpenAI | Anthropic |
+| --- | --- | --- |
+| Publication | 4 décembre 2026[3] | 7 décembre 2026[1] |
+| Produite par | Un modèle interne non nommé[5] | Levent Alpöge, avec une version interne de Claude[6] |
+| Dépôt | `github.com/openai/math`[1] | `github.com/manolesc/ExoticFourSphere`[1] |
+| Groupe de symétrie dans les équations des monopôles | `SU(2)^4`[6] | `SU(2) × SU(2) × U(1) × U(1)`[6] |
+| Taille | 2 545 modules, 417 326 lignes[1] | 6 421 modules, 722 721 lignes[1] |
+| Vérification par Andrew V. Sutherland | Réussie[1] | Réussie[1] |
+
+Le 12 décembre, OpenAI a publié une autre preuve en Lean de l'existence d'une 4-sphère exotique, cette fois par une approche fondée sur l'homologie de Khovanov, selon Qiuyu Ren, un mathématicien de Stanford qui travaille sur cette méthode.[9][10]
+
+## Ce qui a été confirmé et ce qui ne l'est pas
+
+Il est confirmé qu'au moins une 4-sphère exotique existe, ce qui rend fausse la conjecture de Poincaré lisse en dimension quatre.[1][2] Andrew V. Sutherland, mathématicien au MIT, a recompilé les preuves du 4 décembre et du 7 décembre à partir de leur code et a exécuté plusieurs programmes de vérification distincts sur chacune d'elles. Toutes deux ont réussi les tests et ne reposent que sur les trois axiomes standards de Lean, les hypothèses fondamentales que le système accepte sans démonstration.[1] Les deux preuves ne partagent aucun code, et Sutherland a montré que les énoncés qu'elles démontrent sont équivalents.[1] La page présentant les résultats ayant été mise à jour pour la dernière fois le 8 décembre, elle ne couvre pas la preuve du 12 décembre.[1][9]
+
+Ren a écrit le 5 décembre que l'énoncé figurant dans le fichier Lean d'OpenAI semblait exact et a ajouté : « Je suis convaincu qu'une réfutation de la S4PC existe. »[8] Scientific American a rapporté le 10 décembre qu'il avait été confirmé de manière indépendante que la conjecture échoue en dimension quatre. « C'est la fin d'une époque », a déclaré au magazine Ian Agol, de l'université de Californie à Berkeley.[2]
+
+D'autres affirmations et questions n'ont pas été tranchées par ces vérifications.
+
+- **Une infinité de 4-sphères exotiques** : les manuscrits d'OpenAI affirment qu'il en existe une infinité. Scientific American a rapporté le 10 décembre que ce point n'avait pas été entièrement vérifié.[2][3]
+- **Le reste des manuscrits** : OpenAI les décrit comme des données de recherche brutes plutôt que comme des articles aboutis et précise que les résultats dépourvus de preuve en Lean pourraient présenter des problèmes.[5]
+- **La conjecture de Schoenflies lisse en dimension quatre** : elle énonce qu'aucune 4-sphère exotique privée d'une petite boule ne peut se plonger dans la 4-sphère standard. Ren l'a décrite comme toujours ouverte.[8]
+
+## Tentatives antérieures et travaux ultérieurs sur les 4-sphères exotiques
+
+Les mathématiciens cherchaient une 4-sphère exotique depuis des décennies avant décembre 2026 sans en trouver.[2][7] En 2009, Freedman, Gompf, Morrison et Walker ont entrepris de tester une famille de candidates, les sphères de Cappell-Shaneson, à l'aide d'une grandeur dérivée de l'homologie de Khovanov. Six jours après la mise en ligne de leur article, Selman Akbulut a publié une démonstration établissant que les candidates qu'ils prévoyaient d'étudier étaient toutes des sphères standards.[7]
+
+La preuve d'OpenAI reposait sur une partie du théorème de Freedman de 1982, au sujet de laquelle certains mathématiciens émettaient des réserves.[2] Le code Lean démontre le cas particulier de ce théorème qui s'applique aux formes lisses, de sorte que ce cas a désormais lui aussi été vérifié par ordinateur.[1][2]
+
+Anar Akhmedov et B. Doug Park ont utilisé la 4-sphère exotique issue de la preuve en Lean d'OpenAI pour construire une version exotique du plan projectif complexe, un autre espace standard à quatre dimensions. Ils ont mis en ligne une première prépublication le 5 décembre 2026, puis l'ont révisée le 22 décembre.[11]
 
 ## Questions fréquentes
 
-### La conjecture de Poincaré lisse en dimension quatre a-t-elle été réfutée ?
+### La conjecture de Poincaré lisse en dimension quatre est-elle vraie ou fausse ?
 
-Aucune réfutation ne fait encore consensus parmi les mathématiciens. Le 4 décembre 2026, OpenAI a publié six prépublications produites par une IA et une formalisation en Lean qui prétendent établir une construction de sphères exotiques de dimension 4. Au 7 décembre 2026, la vérification mathématique indépendante, l’évaluation par les pairs et l’audit par des tiers des axiomes utilisés dans Lean restent à confirmer. [1][2]
+Elle est fausse. Deux démonstrations vérifiées par ordinateur, publiées les 4 et 7 décembre 2026, montrent chacune qu'une 4-sphère exotique existe, et Andrew V. Sutherland du MIT a recompilé et vérifié les deux dès le 8 décembre. [1][2]
 
-### Quelle est la différence entre le théorème de Freedman de 1982 et la SPC4 ?
+### Qui a réfuté la conjecture de Poincaré lisse en dimension quatre ?
 
-Freedman a démontré que toute variété topologique de dimension 4 homotopiquement équivalente à S^4 lui est homéomorphe, par une bijection continue à inverse continu. La SPC4 demande si toute variété lisse satisfaisant cette même condition d’homotopie est difféomorphe à S^4, par une bijection lisse à inverse lisse. [9]
+OpenAI a publié la première preuve le 4 décembre 2026. Un modèle interne non nommé d'OpenAI l'a produite. Levent Alpöge a produit une seconde preuve chez Anthropic avec une version interne de Claude, et Ciprian Manolescu de Stanford l'a mise en ligne le 7 décembre 2026. [1][3][5][6]
 
-### Quelles approches les prépublications d’OpenAI de décembre 2026 proposent-elles ?
+### La réfutation a-t-elle été vérifiée ?
 
-Les six prépublications de la famille 381 proposent deux constructions de sphères exotiques de dimension 4, l’une à l’aide de l’homologie de Khovanov et d’opérateurs de balayage associés à la largeur d’écheveau, l’autre à l’aide de degrés polynomiaux de monopôles. Les manuscrits connexes portent sur les sphères nouées de dimension 2, l’invariant de Yamabe et les sommes connexes. [1][3][4][6]
+L'existence d'un contre-exemple a été vérifiée, mais certaines affirmations plus larges ne l'ont pas été. Les vérifications d'Andrew V. Sutherland portent sur les preuves des 4 et 7 décembre 2026. L'affirmation selon laquelle il existerait une infinité de 4-sphères exotiques n'avait pas été entièrement vérifiée au 10 décembre 2026, et OpenAI précise que les résultats sans preuve en Lean pourraient présenter des problèmes. [1][2][5]
 
-### Pourquoi une formalisation en Lean nécessite-t-elle encore un examen indépendant ?
+### Combien existe-t-il de 4-sphères exotiques ?
 
-Même lorsque la preuve passe la vérification de types de Lean, des mathématiciens et des spécialistes de Lean indépendants doivent vérifier que les définitions formalisées correspondent aux définitions mathématiques usuelles et que la preuve ne repose sur aucun axiome non valide ni sur aucune hypothèse implicite. [1][2]
+Au moins une. Les manuscrits d'OpenAI affirment qu'il en existe une infinité, mais Scientific American a rapporté le 10 décembre 2026 que cela n'avait pas été entièrement vérifié. En dimension 7, à titre de comparaison, il existe 28 sphères lisses, en comptant la sphère standard. [1][2][3][8]
+
+### Est-ce le même problème que celui du prix du millénaire ?
+
+Non. Le problème du prix du millénaire de l'Institut de mathématiques Clay (Clay Mathematics Institute) porte sur la question originale en dimension 3, que Grigori Perelman a résolue dans des prépublications mises en ligne en 2002 et 2003. Perelman a refusé le prix d'un million de dollars en 2010. [2][13]
+
+### Le théorème de Michael Freedman de 1982 est-il toujours vrai ?
+
+Oui. Il repose sur le critère plus souple, qui autorise les plis, et selon ce critère la conjecture de Poincaré en dimension quatre est vraie. Les preuves de décembre 2026 ne concernent que le critère lisse. Le code Lean d'OpenAI démontre également le cas du théorème de Freedman qui s'applique aux formes lisses. [1][2][8]
 
 ## Phrases citables
 
-- En 1982, Michael H. Freedman a démontré la conjecture topologique de Poincaré en dimension quatre, établissant l’homéomorphisme avec S^4 et laissant ouverte la question du difféomorphisme. [9]
-- Le 4 décembre 2026, OpenAI a publié six prépublications (famille 381) et une formalisation en Lean dans github.com/openai/math, affirmant avoir construit des sphères exotiques de dimension 4 à l’aide de l’homologie de Khovanov et de monopôles non abéliens. [1][2][3][6]
-- Le dépôt github.com/openai/math précise que les résultats mis en ligne en sont à différents stades de vérification et que les arguments non formalisés peuvent présenter des problèmes. [2]
-- Il reste à vérifier si les prépublications d’OpenAI de décembre 2026 et leur formalisation en Lean réfutent la conjecture de Poincaré lisse en dimension 4. Une évaluation indépendante par les pairs et un audit des axiomes utilisés dans Lean sont encore attendus. [1][2]
+- La conjecture de Poincaré lisse en dimension quatre est fausse : il existe au moins une 4-sphère exotique. [1][2]
+- OpenAI a publié six manuscrits et une preuve en Lean de l'existence d'une 4-sphère exotique le 4 décembre 2026. Un modèle interne non nommé les a produits. [3][5]
+- Ciprian Manolescu a mis en ligne une seconde preuve en Lean le 7 décembre 2026. Levent Alpöge l'a produite chez Anthropic à l'aide d'une version interne de Claude. [1][6]
+- Andrew V. Sutherland du MIT a recompilé les deux preuves et a indiqué dès le 8 décembre 2026 qu'elles ne partagent aucun code, ne reposent que sur les trois axiomes standards de Lean et démontrent des énoncés équivalents. [1]
+- L'affirmation selon laquelle il existe une infinité de 4-sphères exotiques n'avait pas été entièrement vérifiée au 10 décembre 2026. [2]
+- Michael Freedman a démontré la version topologique de la conjecture de Poincaré en dimension quatre en 1982, et elle demeure vraie. [2][8]
+- La conjecture de Schoenflies lisse en dimension quatre était toujours ouverte après la publication par OpenAI de sa preuve en décembre 2026. [8]
 
 ## Chronologie
 
-- 1982-01-01: Michael H. Freedman publie « The topology of four-dimensional manifolds ». Il y démontre la conjecture topologique de Poincaré en dimension 4 et laisse ouvert le cas lisse. [9]
-- 2026-12-04: OpenAI ajoute six prépublications produites par une IA (famille 381) et une formalisation en Lean à github.com/openai/math, affirmant avoir construit des sphères exotiques de dimension 4. [1][2][3][6]
+- 1956: John Milnor découvre des sphères exotiques en dimension 7. [2][12]
+- 1982: Michael Freedman démontre la version topologique en dimension 4. [2]
+- 2003: Grigori Perelman achève la démonstration en dimension 3. [2][13]
+- 2009-06-28: Freedman, Gompf, Morrison et Walker mettent en ligne un article sur la mise à l'épreuve de candidates au titre de 4-sphères exotiques. [7]
+- 2026-12-04: OpenAI publie six manuscrits et une preuve en Lean de l'existence d'une 4-sphère exotique. [3]
+- 2026-12-07: Ciprian Manolescu met en ligne la preuve en Lean produite par Levent Alpöge chez Anthropic. [1][6]
+- 2026-12-08: Andrew V. Sutherland termine la vérification des deux preuves. [1]
+- 2026-12-10: Scientific American rapporte qu'il a été confirmé de manière indépendante que la conjecture échoue en dimension 4. [2]
+- 2026-12-12: OpenAI publie une preuve en Lean suivant une approche fondée sur l'homologie de Khovanov. [9]
 
 ## Sources
 
-1. openai/math Repository History (Family 381 Entry). OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/history.md (consulté 2026-12-07; tier 3: official site)
-2. openai/math GitHub Repository and README. OpenAI (GitHub). publié 2026-12-04. https://github.com/openai/math (consulté 2026-12-07; tier 3: official site)
-3. Exotic four-spheres detected by Khovanov homology (Preprint PDF). OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf (consulté 2026-12-07; tier 3: official site)
-4. Gluing sweep operators and skein width in dimension four (Preprint PDF). OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf (consulté 2026-12-07; tier 3: official site)
-5. A smoothly knotted two-sphere with infinite cyclic knot group (Preprint PDF). OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf (consulté 2026-12-07; tier 3: official site)
-6. Polynomial monopole degrees and infinitely many exotic four-spheres (Preprint PDF). OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf (consulté 2026-12-07; tier 3: official site)
-7. The exact Yamabe invariant of an exotic four-sphere (Preprint PDF). OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf (consulté 2026-12-07; tier 3: official site)
-8. The connected-sum monoid of smooth homotopy four-spheres (Preprint PDF). OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf (consulté 2026-12-07; tier 3: official site)
-9. The topology of four-dimensional manifolds (Michael H. Freedman, J. Diff. Geom. 1982). Journal of Differential Geometry (hosted by University of Glasgow). publié 1982-01-01. https://www.maths.gla.ac.uk/~mpowell/1982_The%20topology%20of%20four-dimensional%20manifolds.pdf (consulté 2026-12-07; tier 2: academic or news)
+1. Verification files for two Lean proofs that the smooth Poincaré conjecture fails in dimension four. Andrew V. Sutherland (MIT). publié 2026-12-08. https://math.mit.edu/~drew/exotic4sphere/ (consulté 2026-12-27; tier 2: academic or news)
+2. Last big question in topology solved by AI through infinite hordes of exotic spheres. Scientific American. publié 2026-12-10. https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/ (consulté 2026-12-27; tier 2: academic or news)
+3. openai/math history.md. OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/history.md (consulté 2026-12-27; tier 3: official site)
+4. Exotic four-spheres and the smooth Poincaré conjecture. OpenAI (GitHub). publié 2026-12-04. https://raw.githubusercontent.com/openai/math/main/lean/docs/381.md (consulté 2026-12-27; tier 3: official site)
+5. Readme. OpenAI (GitHub). https://raw.githubusercontent.com/openai/math/main/README.md (consulté 2026-12-27; tier 3: official site)
+6. manolesc/ExoticFourSphere. Ciprian Manolescu (GitHub). publié 2026-12-07. https://github.com/manolesc/ExoticFourSphere (consulté 2026-12-27; tier 3: official site)
+7. Man and machine thinking about the smooth 4-dimensional Poincaré conjecture. arXiv (Quantum Topology 1, 2010). publié 2009-06-28. https://arxiv.org/abs/0906.5177 (consulté 2026-12-27; tier 2: academic or news)
+8. Diary 1: Initial thoughts | Qiuyu Ren. Qiuyu Ren (Stanford University). publié 2026-12-05. https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html (consulté 2026-12-27; tier 2: academic or news)
+9. Diary 5: The thickened torus category | Qiuyu Ren. Qiuyu Ren (Stanford University). publié 2026-12-14. https://web.stanford.edu/~qren18/blog/s4pc/2026-12-14-the-thickened-torus-category.html (consulté 2026-12-27; tier 2: academic or news)
+10. SmoothPoincareClearing.lean. OpenAI (GitHub). https://raw.githubusercontent.com/openai/math/main/lean/OAI/Geometry/SmoothPoincareClearing.lean (consulté 2026-12-27; tier 3: official site)
+11. [2612.08655] Homotopy four-spheres, projective planes and circle surgery. arXiv (preprint). publié 2026-12-05. https://arxiv.org/abs/2612.08655 (consulté 2026-12-27; tier 2: academic or news)
+12. Exotic Sphere. Wolfram MathWorld. publié 2026-12-22. https://mathworld.wolfram.com/ExoticSphere.html (consulté 2026-12-27; tier 2: academic or news)
+13. Poincaré Conjecture - Clay Mathematics Institute. Clay Mathematics Institute. https://www.claymath.org/millennium/poincare-conjecture/ (consulté 2026-12-27; tier 2: academic or news)
 
 ## Citer cette page
 
-Mimirwiki. "Conjecture de Poincaré lisse en dimension quatre." Version 336c36a3, 2026-12-07. https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture
+Mimirwiki. "Conjecture de Poincaré lisse en dimension quatre." Version d1ad5fd5, 2026-12-27. https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture](https://mimirwiki.com/fr/wiki/smooth-four-dimensional-poincare-conjecture)

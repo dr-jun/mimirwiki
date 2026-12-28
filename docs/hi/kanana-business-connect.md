@@ -4,7 +4,7 @@ subtitle: "काकाओ (Kakao) का एआई एजेंट एकीक
 canonical_url: https://mimirwiki.com/hi/wiki/kanana-business-connect
 language: hi
 page_class: entity
-revision_sha256: 211b318ab87b6509ecdc77d9440af89dd5ef81d6dfd860c29119adece4e936ba
+revision_sha256: b069c33de61bef4b2c67157387be753a586855549078821e3e619d02b078be0e
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -31,7 +31,7 @@ translations:
 
 # कनाना बिजनेस कनेक्ट (Kanana Business Connect)
 
-> जीएस शॉप (GS Shop), डब्ल्यू कॉन्सेप्ट (W Concept), एडिडास (Adidas), हुंडई होम शॉपिंग, जीएस25 (GS25), सीयू (CU), योगiyo (Yogiyo) और बर्गर किंग सहित 14 संस्थापक भागीदारों के साथ सियोल में अनावरण किया गया, यह प्लेटफॉर्म व्यापारियों को कनाना काउंसलिंग मैनेजर (Kanana Counseling Manager) से शुरू करते हुए कई काकाओ एआई एजेंटों को जोड़ने के लिए अपने मौजूदा काकाओटॉक चैनल और ऑनलाइन स्टोर को एक बार एकीकृत करने देता है। काकाओ कूपन, पिकअप/डिलीवरी और सदस्यता एकीकरण जैसी सुविधाओं का विस्तार करते हुए लगभग 20 ब्रांड चैनलों पर पहले प्लेटफॉर्म को रोल आउट करने की योजना बना रहा है; भागीदार-विशिष्ट कार्यक्रम और रूपांतरण परिणाम अनिर्दिष्ट हैं।
+> जीएस शॉप (GS Shop), डब्ल्यू कॉन्सेप्ट (W Concept), एडिडास (Adidas), हुंडई होम शॉपिंग, जीएस25 (GS25), सीयू (CU), योगियो (Yogiyo) और बर्गर किंग सहित 14 संस्थापक भागीदारों के साथ सियोल में अनावरण किया गया, यह प्लेटफॉर्म व्यापारियों को कनाना काउंसलिंग मैनेजर (Kanana Counseling Manager) से शुरू करते हुए कई काकाओ एआई एजेंटों को जोड़ने के लिए अपने मौजूदा काकाओटॉक चैनल और ऑनलाइन स्टोर को एक बार एकीकृत करने देता है। काकाओ कूपन, पिकअप/डिलीवरी और सदस्यता एकीकरण जैसी सुविधाओं का विस्तार करते हुए लगभग 20 ब्रांड चैनलों पर पहले प्लेटफॉर्म को रोल आउट करने की योजना बना रहा है; भागीदार-विशिष्ट कार्यक्रम और रूपांतरण परिणाम अनिर्दिष्ट हैं।
 
 कनाना बिजनेस कनेक्ट काकाओ (Kakao) द्वारा 16 दिसंबर 2026 को लॉन्च किया गया एक एआई एजेंट एकीकरण प्लेटफॉर्म है, जो काकाओटॉक के भीतर ग्राहक परामर्श, सिफारिशों, ऑर्डर देने और उपयोगकर्ता-स्वीकृत भुगतान का समर्थन करने के लिए व्यावसायिक उत्पाद कैटलॉग और ऑर्डर प्रणालियों को काकाओ के एआई एजेंटों से जोड़ता है।
 
@@ -110,7 +110,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "कनाना बिजनेस कनेक्ट (Kanana Business Connect)." संस्करण 211b318a, 2026-12-17. https://mimirwiki.com/hi/wiki/kanana-business-connect
+Mimirwiki. "कनाना बिजनेस कनेक्ट (Kanana Business Connect)." संस्करण b069c33d, 2026-12-17. https://mimirwiki.com/hi/wiki/kanana-business-connect
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/kanana-business-connect](https://mimirwiki.com/hi/wiki/kanana-business-connect)

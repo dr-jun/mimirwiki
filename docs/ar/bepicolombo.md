@@ -1,10 +1,10 @@
 ---
 title: "بيبيكولومبو"
-subtitle: "مهمة مشتركة بين وكالة الفضاء الأوروبية ووكالة الجاكسا لاستكشاف عطارد بمدارMPO وMio"
+subtitle: "مهمة مشتركة بين وكالة الفضاء الأوروبية ووكالة الجاكسا لاستكشاف عطارد بالمسبارين MPO وMio"
 canonical_url: https://mimirwiki.com/ar/wiki/bepicolombo
 language: ar
 page_class: entity
-revision_sha256: 33805b2d5bc87809482fda16ba085a3a332d6788dda7d6c4d5b03baf39bbc1a6
+revision_sha256: e763ee8792c4cd17769be0be958e5d9657b58350dbd8cb9188bf30c165697435
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -114,7 +114,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "بيبيكولومبو." الإصدار 33805b2d, 2026-12-18. https://mimirwiki.com/ar/wiki/bepicolombo
+Mimirwiki. "بيبيكولومبو." الإصدار e763ee87, 2026-12-18. https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/bepicolombo](https://mimirwiki.com/ar/wiki/bepicolombo)

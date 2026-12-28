@@ -4,7 +4,7 @@ subtitle: "مضاد لمستقبل الإنترفيرون من النوع الأ
 canonical_url: https://mimirwiki.com/ar/wiki/saphnelo-lavender
 language: ar
 page_class: entity
-revision_sha256: 9670e1eeac93b9b1fe2e719105e1204e74b6271eb3af860a3a9db4af383394a2
+revision_sha256: 87314e8980757eaed28bc2bbe3a5b856115452e0fa7fd091e54a925a98dc19bb
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -110,7 +110,7 @@ translations:
 
 ## الجدول الزمني
 
-- 2021: منحت FDA موافقتها الأولى على سافنيلo الوريدي (BLA 761123) للذئبة الجهازية متوسطة إلى شديدة لدى البالغين. [6]
+- 2021: منحت FDA موافقتها الأولى على سافنيلو الوريدي (BLA 761123) للذئبة الجهازية متوسطة إلى شديدة لدى البالغين. [6]
 - 2024-06-29: بدأت تجربة LAVENDER للمرحلة الثالثة (NCT06015737) تسجيل مرضى ذئبة الجلد الحمامية. [3]
 - 2026-04: عكس تحديث الملصق الدوائي لدى FDA (BLA 761451) الإعطاء الوريدي وتحت الجلد. [5]
 - 2026-11-02: بلغت تجربة LAVENDER الإكمال الأولي بعد تسجيل 339 بالغاً. [3]
@@ -130,7 +130,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Saphnelo (تجربة LAVENDER)." الإصدار 9670e1ee, 2026-12-22. https://mimirwiki.com/ar/wiki/saphnelo-lavender
+Mimirwiki. "Saphnelo (تجربة LAVENDER)." الإصدار 87314e89, 2026-12-22. https://mimirwiki.com/ar/wiki/saphnelo-lavender
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/saphnelo-lavender](https://mimirwiki.com/ar/wiki/saphnelo-lavender)

@@ -4,7 +4,7 @@ subtitle: "Многоагентный фреймворк ИИ-тестирова
 canonical_url: https://mimirwiki.com/ru/wiki/artex
 language: ru
 page_class: entity
-revision_sha256: 5c4668dd6b56471cf8b8e61e859330fb5e5c2c01658992b643362b0c1ecfc64a
+revision_sha256: a53fa44f10461590be623203ab78faab131df117a1c5d8418f1b50a12375317e
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -87,7 +87,7 @@ ARTEX  -  автономный многоагентный фреймворк д�
 
 ### Что такое ARTEX?
 
-ARTEX  -  это многоагентный фреймворк для тестирования на проникновение на базе LLM, написанный на Go. Изначально опубликован на GitHub в июле 2026 года для санкционированного тестирования, а позже использован для автоматизации кибervторжений от разведки до эксфильтрации данных. [1]
+ARTEX  -  это многоагентный фреймворк для тестирования на проникновение на базе LLM, написанный на Go. Изначально опубликован на GitHub в июле 2026 года для санкционированного тестирования, а позже использован для автоматизации кибервторжений от разведки до эксфильтрации данных. [1]
 
 ### Почему ARTEX остаётся активным после удаления репозитория на GitHub?
 
@@ -130,7 +130,7 @@ IC3 ФБР опубликовало индикаторы и рекомендац
 
 ## Цитировать эту страницу
 
-Mimirwiki. "ARTEX." Версия 5c4668dd, 2026-12-21. https://mimirwiki.com/ru/wiki/artex
+Mimirwiki. "ARTEX." Версия a53fa44f, 2026-12-21. https://mimirwiki.com/ru/wiki/artex
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/artex](https://mimirwiki.com/ru/wiki/artex)

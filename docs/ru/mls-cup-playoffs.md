@@ -4,7 +4,7 @@ subtitle: "Ежегодный послесезонный турнир, опре�
 canonical_url: https://mimirwiki.com/ru/wiki/mls-cup-playoffs
 language: ru
 page_class: entity
-revision_sha256: c2e56899113b2dce5742c8cd7bc5e4b1cef9e8797b095c9bfaa06f58df7b5e06
+revision_sha256: a06188e3a2464e395aadd3d3b883efb78380d7f3a165db79045e4f066001b47b
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -79,7 +79,7 @@ translations:
 
 ## Трансляции и потоковое распространение плей-офф MLS Cup
 
-Apple TV показал все матчи Audi 2026 MLS Cup Playoffs: раунд Wild Card, серии первого раунда «до двух побед», полуфиналы конференций, финалы конференций и финал MLS Cup.[2][3][4][6] Для финала 18 декабря 2026 года Apple объявила о прямой трансляции более чем в 100 странах и территориях через приложение Apple TV на устройствах Apple и Android, смart-телевизорах, стриминговых приставках, игровых консолях и на сайте `tv.apple.com`. Предматчевые программы продолжительностью 90 минут (*MLS Countdown* и *MLS La Previa*) начинались в 19:30 ET, за полтора часа до начала матча в 21:00 ET.[6]
+Apple TV показал все матчи Audi 2026 MLS Cup Playoffs: раунд Wild Card, серии первого раунда «до двух побед», полуфиналы конференций, финалы конференций и финал MLS Cup.[2][3][4][6] Для финала 18 декабря 2026 года Apple объявила о прямой трансляции более чем в 100 странах и территориях через приложение Apple TV на устройствах Apple и Android, смарт-телевизорах, стриминговых приставках, игровых консолях и на сайте `tv.apple.com`. Предматчевые программы продолжительностью 90 минут (*MLS Countdown* и *MLS La Previa*) начинались в 19:30 ET, за полтора часа до начала матча в 21:00 ET.[6]
 
 ## Будущие условия плей-офф MLS Cup и неподтвержденные детали
 
@@ -133,7 +133,7 @@ Apple TV показал все матчи Audi 2026 MLS Cup Playoffs: раунд
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Плей-офф MLS Cup." Версия c2e56899, 2026-12-19. https://mimirwiki.com/ru/wiki/mls-cup-playoffs
+Mimirwiki. "Плей-офф MLS Cup." Версия a06188e3, 2026-12-19. https://mimirwiki.com/ru/wiki/mls-cup-playoffs
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/mls-cup-playoffs](https://mimirwiki.com/ru/wiki/mls-cup-playoffs)

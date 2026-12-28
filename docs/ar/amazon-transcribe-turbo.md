@@ -4,7 +4,7 @@ subtitle: "نموذج الجيل التالي لتحويل الكلام إلى �
 canonical_url: https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 language: ar
 page_class: entity
-revision_sha256: 1e91f2cc71104ed472eed2acb67bdcfa1cce4af254c83af04a96cd1b3f1f0b49
+revision_sha256: c35ccfb72eee323f04d2c22408a0c9a86350dd54bda3486705f5b3ed0867bc62
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -54,7 +54,7 @@ translations:
 
 ## نظرة عامة ضمن أمازون ترانسكرايب
 
-**أمازون ترانسكرايب توربo** هو نموذج تحويل الكلام إلى نص من الجيل التالي ضمن **أمازون ترانسكرايب (Amazon Transcribe)**، وهي خدمة التعرف التلقائي على الكلام المُدارة من AWS لتحويل ملفات الصوت وتدفقات الصوت المباشرة إلى نص [1][3][7]. أُعلن عن المعاينة العامة في **25 نوفمبر 2026** في منطقة **شرق الولايات المتحدة (أوهايو)** التابعة لـ AWS، ويُصمَّم Turbo لمراكز الاتصال وخطوط أنظمة الاستجابة الصوتية التفاعلية (IVR) ووكلاء الصوت بالذكاء الاصطناعي [1][2].
+**أمازون ترانسكرايب توربو** هو نموذج تحويل الكلام إلى نص من الجيل التالي ضمن **أمازون ترانسكرايب (Amazon Transcribe)**، وهي خدمة التعرف التلقائي على الكلام المُدارة من AWS لتحويل ملفات الصوت وتدفقات الصوت المباشرة إلى نص [1][3][7]. أُعلن عن المعاينة العامة في **25 نوفمبر 2026** في منطقة **شرق الولايات المتحدة (أوهايو)** التابعة لـ AWS، ويُصمَّم Turbo لمراكز الاتصال وخطوط أنظمة الاستجابة الصوتية التفاعلية (IVR) ووكلاء الصوت بالذكاء الاصطناعي [1][2].
 
 ضمن البنية الأوسع لأمازون ترانسكرايب، يختار المطورون بين **التفريغ الدفعي** غير المتزامن (معالجة ملفات صوتية مخزنة) و**التفريغ بالبث المباشر** الفوري (إرسال الصوت المباشر عبر اتصالات HTTP/2 أو WebSocket)، ويُحتسب الاستخدام وفق نموذج التسعير حسب الاستخدام (pay-as-you-go) في أمازون ترانسكرايب [3][4][6][7].
 
@@ -120,7 +120,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "أمازون ترانسكرايب توربو (Amazon Transcribe Turbo)." الإصدار 1e91f2cc, 2026-11-29. https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
+Mimirwiki. "أمازون ترانسكرايب توربو (Amazon Transcribe Turbo)." الإصدار c35ccfb7, 2026-11-29. https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo](https://mimirwiki.com/ar/wiki/amazon-transcribe-turbo)

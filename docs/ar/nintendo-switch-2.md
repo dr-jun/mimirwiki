@@ -4,7 +4,7 @@ subtitle: "جهاز ألعاب فيديو هجين محمول ومنزلي طو�
 canonical_url: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 language: ar
 page_class: entity
-revision_sha256: f78a7ed0831373387f265c95641dec9caa5c9a1b8995e4f81d1a5ed169aacc5e
+revision_sha256: b82638dfd2950b1ba33ec03f367c837896ceffe55d077393679a144fa314abfb
 date_modified: 2026-11-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -69,7 +69,7 @@ Nintendo Switch 2 نظام ألعاب فيديو هجين، يجمع بين ال
 
 في 12 نوفمبر 2026، أعلنت نينتندو عروض موسم العطلات الترويجية في الولايات المتحدة لعام 2026، وفي مقدمتها خصم 50 دولارًا على *حزمة Nintendo Switch 2 + Mario Kart World*، ليصبح سعرها المقترح للبيع 499.99 دولارًا من 22 نوفمبر حتى 5 ديسمبر 2026، أو حتى نفاد المخزون.[1] وذكرت نينتندو أن الحزمة تقدم قيمة إجمالية قدرها 87.98 دولارًا مقارنةً بشراء الجهاز واللعبة والعضوية بشكل منفصل.[4]
 
-وبين 22 و29 نوفمبر 2026، خفّضت نينتندو أيضًا أسعار عناوين مختارة بمقدار 20 دولارًا عن سعرها المقترح للبيع، ومنها عناوين Nintendo Switch 2 مثل *Donkey Kong Bananza*، وعناوين Nintendo Switch مثل *Super Mario Galaxy + Super Mario Galaxy 2*.[1][6] وأفادت TechRadar وTom's Guide بأن تجار تجزئة كبارًا في الولايات المتحدة، منهم Amazon وBest Buy وWalmart، طابقوا خصم 50 دولارًا على الحزمة، إلى جانب متجر نينتندo الإلكتروني ومتجريها Nintendo NEW YORK وNintendo SAN FRANCISCO.[1][5][7]
+وبين 22 و29 نوفمبر 2026، خفّضت نينتندو أيضًا أسعار عناوين مختارة بمقدار 20 دولارًا عن سعرها المقترح للبيع، ومنها عناوين Nintendo Switch 2 مثل *Donkey Kong Bananza*، وعناوين Nintendo Switch مثل *Super Mario Galaxy + Super Mario Galaxy 2*.[1][6] وأفادت TechRadar وTom's Guide بأن تجار تجزئة كبارًا في الولايات المتحدة، منهم Amazon وBest Buy وWalmart، طابقوا خصم 50 دولارًا على الحزمة، إلى جانب متجر نينتندو الإلكتروني ومتجريها Nintendo NEW YORK وNintendo SAN FRANCISCO.[1][5][7]
 
 ## مبيعات Nintendo Switch 2 في نتائج نينتندو لنوفمبر 2026
 
@@ -126,7 +126,7 @@ Nintendo Switch 2 نظام ألعاب فيديو هجين، يجمع بين ال
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "نينتندو سويتش 2 (Nintendo Switch 2)." الإصدار f78a7ed0, 2026-11-27. https://mimirwiki.com/ar/wiki/nintendo-switch-2
+Mimirwiki. "نينتندو سويتش 2 (Nintendo Switch 2)." الإصدار b82638df, 2026-11-27. https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/nintendo-switch-2](https://mimirwiki.com/ar/wiki/nintendo-switch-2)

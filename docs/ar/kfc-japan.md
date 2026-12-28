@@ -4,7 +4,7 @@ subtitle: "المشغل الياباني لمطاعم كنتاكي وتطبيق 
 canonical_url: https://mimirwiki.com/ar/wiki/kfc-japan
 language: ar
 page_class: entity
-revision_sha256: eb8d36dbcf9a0ff2b1b53d7939201a4caad4331c6aee0de3626d39ed10e09f60
+revision_sha256: add5665623b36a767019542889ecd1921cc9bbea404d6cdbf4b3868c60858ab7
 date_modified: 2026-12-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -113,7 +113,7 @@ translations:
 
 ### هل أثرت الحادثة في حجوزات دجاج عيد الميلاد المقلي؟
 
-لا. أعلنت كنتاكي اليابان، وأفادت وسائل إعلام يابانية من بينها صحيفة أساهي شيمبون (Asاهي Shimbun) وشبكة FNN Prime Online، بأن الطلب عبر تطبيق KFC والحجوزات الإلكترونية واستلام طلبات عيد الميلاد من المتاجر ظلت متاحة كالمعتاد. [5]
+لا. أعلنت كنتاكي اليابان، وأفادت وسائل إعلام يابانية من بينها صحيفة أساهي شيمبون (Asahi Shimbun) وشبكة FNN Prime Online، بأن الطلب عبر تطبيق KFC والحجوزات الإلكترونية واستلام طلبات عيد الميلاد من المتاجر ظلت متاحة كالمعتاد. [5]
 
 ### ما حوادث البيانات الكبرى الأخرى التي شهدتها اليابان خلال الأسبوع نفسه تقريباً؟
 
@@ -147,7 +147,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "كنتاكي اليابان (KFC Japan - Kentucky Fried Chicken Japan)." الإصدار eb8d36db, 2026-12-26. https://mimirwiki.com/ar/wiki/kfc-japan
+Mimirwiki. "كنتاكي اليابان (KFC Japan - Kentucky Fried Chicken Japan)." الإصدار add56656, 2026-12-26. https://mimirwiki.com/ar/wiki/kfc-japan
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/kfc-japan](https://mimirwiki.com/ar/wiki/kfc-japan)

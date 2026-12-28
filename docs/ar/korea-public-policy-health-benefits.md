@@ -4,7 +4,7 @@ subtitle: "إطار مقترح لسداد التأمين الصحي الوطني
 canonical_url: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 language: ar
 page_class: concept
-revision_sha256: 9082f677d9152999cabed4e835144f554eda36735c120e5adda4cd409edc3f56
+revision_sha256: 2c6910f21a0480b6e3fbc8dfeeeadef8636baa04b800104310facccddfa4b46d
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -68,7 +68,7 @@ translations:
 
 ## دعم إضافي لمستهلكات مرض تخزين الجليكوجين
 
-تشمل الحزمة التنظيمية ذاتها الصادرة في 27 نوفمبر 2026 توسيعاً لتغطية نفقات الرعاية الطبية في التأمين الصحي الوطني لمستهلكات قياس سكر الدم التي يستخدمها مرضى تخزين الجليكوجen، وهو اضطراب أيضي وراثي نادر يتطلب مراقبة متكررة لمستوى الغلوكوز.[3][7] يبدأ تطبيق هذا البند في 1 مايو 2027، ويتيح أيضاً للموردين المسجلين لدى خدمة التأمين الصحي الوطني تقديم مطالبات السداد بالوكالة، للتخفيف من أعباء الإدارة والتكاليف المدفوعة مقدماً على المرضى.[3][7]
+تشمل الحزمة التنظيمية ذاتها الصادرة في 27 نوفمبر 2026 توسيعاً لتغطية نفقات الرعاية الطبية في التأمين الصحي الوطني لمستهلكات قياس سكر الدم التي يستخدمها مرضى تخزين الجليكوجين، وهو اضطراب أيضي وراثي نادر يتطلب مراقبة متكررة لمستوى الغلوكوز.[3][7] يبدأ تطبيق هذا البند في 1 مايو 2027، ويتيح أيضاً للموردين المسجلين لدى خدمة التأمين الصحي الوطني تقديم مطالبات السداد بالوكالة، للتخفيف من أعباء الإدارة والتكاليف المدفوعة مقدماً على المرضى.[3][7]
 
 ## تفاصيل المرسوم النهائي غير المؤكدة حتى نوفمبر 2026
 
@@ -120,7 +120,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "استحقاقات السياسات الصحية العامة في كوريا الجنوبية." الإصدار 9082f677, 2026-11-28. https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
+Mimirwiki. "استحقاقات السياسات الصحية العامة في كوريا الجنوبية." الإصدار 2c6910f2, 2026-11-28. https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits](https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits)

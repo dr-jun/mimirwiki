@@ -4,7 +4,7 @@ subtitle: "مصنع شارب السابق لألواح LCD في محافظة م�
 canonical_url: https://mimirwiki.com/ar/wiki/renesas-kameyama-plant-2
 language: ar
 page_class: entity
-revision_sha256: 401ab628b73a5833c41e896103674b0823d89c576f2cc0b1e09475eefda34ba6
+revision_sha256: f0e72160e8c3e3ca28fab43f6e94fd11e3a0f7df05eccf16a3fdda631501e650
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -33,7 +33,7 @@ translations:
 
 > في 15 ديسمبر 2026، أعلنت رينيساس وشارب عن اتفاق بقيمة 85 مليار ين لشراء الأرض والمباني والمرافق في كاميياما رقم 2 (مساحة أرضيات نحو 310,000 م² على موقع مساحته 120,000 م²)، على أن يُسلَّم الموقع في 9 أبريل 2027. تخطط رينيساس لخط إنتاج متكامل لرقائق 300 ملم لأشباه موصلات الطاقة، يشمل المراحل الأمامية والخلفية، لتلبية الطلب المتزايد ومنه مراكز بيانات الذكاء الاصطناعي، مع دراسة تعاون تقني في الجيل التالي مع شارب. لم تُؤكَّد بعد مواعيد التسليم النهائي والطاقة الإنتاجية وبدء الإنتاج الكمي.
 
-كاميياما رقم 2 هو مصنع تصنيع كبير أنشأته شركة شارب (Sharp Corporation) عام 2006 في مدينة كاميياما بمحافظة مي اليابانية، وقد بُني في الأصل لإنتاج ألواح شاشات الكristal السائل (LCD)، ومن المقرر نقله إلى شركة رينيساس إلكترونيكس (Renesas Electronics Corporation) لتحويله إلى مصنع لأشباه موصلات الطاقة بقطر رقائق 300 ملم.
+كاميياما رقم 2 هو مصنع تصنيع كبير أنشأته شركة شارب (Sharp Corporation) عام 2006 في مدينة كاميياما بمحافظة مي اليابانية، وقد بُني في الأصل لإنتاج ألواح شاشات الكريستال السائل (LCD)، ومن المقرر نقله إلى شركة رينيساس إلكترونيكس (Renesas Electronics Corporation) لتحويله إلى مصنع لأشباه موصلات الطاقة بقطر رقائق 300 ملم.
 
 **يُعرف أيضاً بـ:** مصنع شارب كاميياما رقم 2 (Sharp Kameyama Plant No. 2), مصنع رينيساس كاميياما رقم 2 (Renesas Kameyama Plant No. 2), 가메야마 제2공장
 
@@ -111,7 +111,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "كاميياما رقم 2 (Kameyama Plant No. 2)." الإصدار 401ab628, 2026-12-18. https://mimirwiki.com/ar/wiki/renesas-kameyama-plant-2
+Mimirwiki. "كاميياما رقم 2 (Kameyama Plant No. 2)." الإصدار f0e72160, 2026-12-18. https://mimirwiki.com/ar/wiki/renesas-kameyama-plant-2
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/renesas-kameyama-plant-2](https://mimirwiki.com/ar/wiki/renesas-kameyama-plant-2)

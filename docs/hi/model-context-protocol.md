@@ -4,7 +4,7 @@ subtitle: "AI अनुप्रयोगों को बाहरी उपक
 canonical_url: https://mimirwiki.com/hi/wiki/model-context-protocol
 language: hi
 page_class: anchor
-revision_sha256: b5d69c4a13b1288303566094edb18c15f46988dd5706bfb4089217f7437ed2c2
+revision_sha256: f345a926076ed5b1b6c54cafc213b7c7ab9ed3b21ca7a409ce506daef4672d30
 date_modified: 2026-11-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -124,7 +124,7 @@ MCP एक प्रोटोकॉल विनिर्देश है और
 
 2026-11-21 तक प्रोटोकॉल का वर्तमान संस्करण 2026-07-28 है। संस्करण YYYY-MM-DD प्रारूप वाली तिथि-स्ट्रिंग हैं। पहचानकर्ता केवल तब बदलता है जब पिछले संस्करणों के साथ असंगत बदलाव किए जाते हैं। [2]
 
-### मॉडल कॉन्टेक்ஸ्ट प्रोटोकॉल का संचालन कौन करता है?
+### मॉडल कॉन्टेक्स्ट प्रोटोकॉल का संचालन कौन करता है?
 
 Linux Foundation इस परियोजना को Model Context Protocol a Series of LF Projects, LLC के रूप में होस्ट करता है। Anthropic ने इसे Agentic AI Foundation को सौंपा, जिसकी घोषणा 2025-12-09 को हुई। तकनीकी निर्णय व्यक्तिगत अनुरक्षक लेते हैं और अंतिम निर्णय का अधिकार प्रमुख अनुरक्षकों के पास है। [6][9]
 
@@ -182,7 +182,7 @@ MCP संदेश JSON-RPC 2.0 प्रारूप में होते �
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "मॉडल कॉन्टेक्स्ट प्रोटोकॉल." संस्करण b5d69c4a, 2026-11-21. https://mimirwiki.com/hi/wiki/model-context-protocol
+Mimirwiki. "मॉडल कॉन्टेक्स्ट प्रोटोकॉल." संस्करण f345a926, 2026-11-21. https://mimirwiki.com/hi/wiki/model-context-protocol
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/model-context-protocol](https://mimirwiki.com/hi/wiki/model-context-protocol)

@@ -4,7 +4,7 @@ subtitle: "Пероральный ингибитор CETP, одобренный 
 canonical_url: https://mimirwiki.com/ru/wiki/obicetrapib
 language: ru
 page_class: concept
-revision_sha256: ad74f14db87d563d6d9dceec85cfe3d1c133d79d64f4127d9521f2697d548e7b
+revision_sha256: 271985841f56210ae33af433b3487a2595e1a3e34769a12c6a08a3948dc777c7
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -69,7 +69,7 @@ translations:
 
 ## Регуляторные этапы 2026 года в Европе и Великобритании
 
-Решение MHRA от 26 ноября 2026 года последовало за одобрением Европейской комиссией препаратов Ubeslo и Evlarco в сентябре 2026 года, которое стало первым глобальным регуляторным одобрением лекарственного средства класса ингибиторов CETP.[4][6] Компании NewAmsterdam Pharma и группа Menarini координируют коммercializацию в Европе и Великобритании наряду с продолжающейся клинической и регуляторной работой.[2][3][6]
+Решение MHRA от 26 ноября 2026 года последовало за одобрением Европейской комиссией препаратов Ubeslo и Evlarco в сентябре 2026 года, которое стало первым глобальным регуляторным одобрением лекарственного средства класса ингибиторов CETP.[4][6] Компании NewAmsterdam Pharma и группа Menarini координируют коммерциализацию в Европе и Великобритании наряду с продолжающейся клинической и регуляторной работой.[2][3][6]
 
 ## Не подтвержденные данные о выводе на рынок, возмещении и исходах на ноябрь 2026 года
 
@@ -120,7 +120,7 @@ Ubeslo - таблетка с монотерапией обицетрапибом
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Обицетрапиб (Obicetrapib)." Версия ad74f14d, 2026-11-28. https://mimirwiki.com/ru/wiki/obicetrapib
+Mimirwiki. "Обицетрапиб (Obicetrapib)." Версия 27198584, 2026-11-28. https://mimirwiki.com/ru/wiki/obicetrapib
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/obicetrapib](https://mimirwiki.com/ru/wiki/obicetrapib)

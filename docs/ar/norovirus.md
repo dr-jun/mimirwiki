@@ -4,7 +4,7 @@ subtitle: "فيروس شديد العدوى يسبب التهاب المعدة �
 canonical_url: https://mimirwiki.com/ar/wiki/norovirus
 language: ar
 page_class: concept
-revision_sha256: c56db0097a4e8a6a3abb3d85fe74da349417b0b0cb99e576f8dd0bd90c80370d
+revision_sha256: 2e1cf53639ed76bab9cdeb8428b0aab9c93673c3dbf7bd41b579cfb7d3752fa5
 date_modified: 2026-11-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -95,7 +95,7 @@ translations:
 
 ## جمل قابلة للاقتباس
 
-- النوروفيroس فيروس معدٍ يسبب التهاب المعدة والأمعاء الحاد مع القيء والإسهال، وينتشر عبر الاتصال المباشر بين الأشخاص، والأسطح الملوثة، والأغذية أو المياه. [2][5]
+- النوروفيروس فيروس معدٍ يسبب التهاب المعدة والأمعاء الحاد مع القيء والإسهال، وينتشر عبر الاتصال المباشر بين الأشخاص، والأسطح الملوثة، والأغذية أو المياه. [2][5]
 - ينشر برنامج صحة السفن (VSP) التابع لمراكز CDC علنا تفشيات أمراض الجهاز الهضمي على السفن السياحية عندما يبلغ 3% أو أكثر من الركاب أو أفراد الطاقم عن أعراض، وذلك على الرحلات الواقعة ضمن نطاق VSP. [3]
 - في 24 نوفمبر 2026، حدّثت مراكز CDC تفشي كاريبيان برنسيس (من 11 إلى 23 نوفمبر 2026) إلى 233 راكبا مريضا من أصل 2,936 (7.9%) و35 من أفراد الطاقم من أصل 1,132 (3.1%)، مصنفة النوروفيروس بوصفه العامل المسبب. [1][6]
 - حتى 28 نوفمبر 2026، لا يزال المصدر الأصلي لتفشي كاريبيان برنسيس ونتائج الفحوص المخبرية الفردية لجميع الحالات البالغ عددها 268 غير مؤكدة. [1]
@@ -119,7 +119,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "نوروفيروس (Norovirus)." الإصدار c56db009, 2026-11-28. https://mimirwiki.com/ar/wiki/norovirus
+Mimirwiki. "نوروفيروس (Norovirus)." الإصدار 2e1cf536, 2026-11-28. https://mimirwiki.com/ar/wiki/norovirus
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/norovirus](https://mimirwiki.com/ar/wiki/norovirus)
