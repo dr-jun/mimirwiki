@@ -4,7 +4,7 @@ subtitle: "开发消费者应用 HomeDen 与诊所 SaaS 平台 HomeDen Connect �
 canonical_url: https://mimirwiki.com/zh/wiki/iclo
 language: zh
 page_class: entity
-revision_sha256: b2d1f1355d9f468ea095246c9b3cf85c6b3ef90be4bf959780167ec78f54ed17
+revision_sha256: 9a7d32c3c38ae87eedddcce655bfabb272fac24054768368e78a519eeb231034
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 10
@@ -47,7 +47,7 @@ ICLO（ICLO Inc.）是一家成立于2020年的韩国牙科人工智能公司，
 ## 事实摘要
 
 - **法定名称:** ICLO Inc. (주식회사 아이클로) [8]
-- **联席首席执行官:** 金俊培（Kim Jun-bae）、孔成培（Kong Sung-bae） [10]
+- **联席首席执行官:** Kim Jun-bae、孔成培（Kong Sung-bae） [10]
 - **成立时间:** 2020年 [9]
 - **总部地址:** 韩国济州特别自治道济州市尖端路330号（330 Cheomdan-ro） [8]
 - **研发实验室:** 首尔麻浦区（另设光州分部） [9]
@@ -57,7 +57,7 @@ ICLO（ICLO Inc.）是一家成立于2020年的韩国牙科人工智能公司，
 
 ## ICLO 公司历史与管理层
 
-ICLO Inc. 于2020年由韩国牙科行业及临床专业人士创立，注册总部位于济州市科学技术园区，在首尔麻浦区设有企业研究所，并在光州设有分支机构。[7][9] 公司管理层页面列出了两位联席首席执行官：金俊培（Kim Jun-bae）在牙科材料及分销领域拥有20年经验，负责商业战略；孔成培（Kong Sung-bae）为获得专科认证的综合牙科专家兼诊所院长，负责主导产品开发。[10] 2025年4月的一篇采访还提到，另有一名牙医与他们共同担任首席运营官（COO）。[7]
+ICLO Inc. 于2020年由韩国牙科行业及临床专业人士创立，注册总部位于济州市科学技术园区，在首尔麻浦区设有企业研究所，并在光州设有分支机构。[7][9] 公司管理层页面列出了两位联席首席执行官：Kim Jun-bae在牙科材料及分销领域拥有20年经验，负责商业战略；孔成培（Kong Sung-bae）为获得专科认证的综合牙科专家兼诊所院长，负责主导产品开发。[10] 2025年4月的一篇采访还提到，另有一名牙医与他们共同担任首席运营官（COO）。[7]
 
 ICLO 公司大事记中列出的早期里程碑包括：2021年申请核心 AI 牙齿分析专利，在 CES 2022 上展示原型产品并于2022年4月入选韩国中小风险企业部的 TIPS 计划，2023年2月发布消费者应用 HomeDen，以及2024年5月与光州广域市合作开展市级远程口腔检查试点。[7][9] 2024年11月，ICLO 在第一届政府科技创业大赛（GovTech Startup Competition）中荣获科学技术信息通信部长官奖。[4][9] 在2025年和2026年，公司列出的入选项目包括 Google Play 窗口（Changgoo）计划第7期前十强（2025年12月）、韩国调达厅（Public Procurement Service）创新产品认定（2026年），以及参与保健福祉部智能居家护理项目（2026年5月）。[9]
 
@@ -69,7 +69,7 @@ HomeDen Connect 是面向牙科诊所的订阅制 B2B SaaS 平台。[1][2] 据�
 
 ## ICLO 监管解释、医疗器械地位与局限性
 
-2025年3月，韩国医疗媒体《The Medical》报道了韩国保健福祉部（MOHW）于2025年1月针对 ICLO 问询所作出的官方法令解释。[4] 保健福祉部表示，使用数码相机（报道原文作“DSR 相机”）拍摄患者口腔以进行口腔筛查可能构成医疗行为，这意味着由非医疗人员进行的拍摄可能构成《医疗法》（Medical Service Act）第27条规定的无证行医（援引了2012年大法院判例）。[4] 保健福祉部进一步指出，在没有视频或电话问诊的情况下反馈口腔筛查结果，不属于远程医疗试点项目的范畴。[4] 据《The Medical》报道，收到该答复后，HomeDen 仅作为免费咨询渠道运营，没有国民健康筛查收入；而联席首席执行官金俊培则认为，非侵入性的口腔拍照不应被视作无证行医。[4]
+2025年3月，韩国医疗媒体《The Medical》报道了韩国保健福祉部（MOHW）于2025年1月针对 ICLO 问询所作出的官方法令解释。[4] 保健福祉部表示，使用数码相机（报道原文作“DSR 相机”）拍摄患者口腔以进行口腔筛查可能构成医疗行为，这意味着由非医疗人员进行的拍摄可能构成《医疗法》（Medical Service Act）第27条规定的无证行医（援引了2012年大法院判例）。[4] 保健福祉部进一步指出，在没有视频或电话问诊的情况下反馈口腔筛查结果，不属于远程医疗试点项目的范畴。[4] 据《The Medical》报道，收到该答复后，HomeDen 仅作为免费咨询渠道运营，没有国民健康筛查收入；而联席首席执行官Kim Jun-bae则认为，非侵入性的口腔拍照不应被视作无证行医。[4]
 
 2026年12月，《Economy Times》和《Dental Arirang》报道称，ICLO 计划将其远程口腔筛查工作流改造为符合韩国修订后《医疗法》的牙科远程医疗平台，该法案定于2026年12月24日正式实施远程医疗。[1][2] 在医疗器械监管方面，截至2026年12月23日，在已审阅的官方公开资料中，尚未确认 HomeDen 或 HomeDen Connect 获得韩国食品医药品安全处（MFDS）的官方医疗器械许可或批准。[9] 尽管 ICLO 官网页面援引韩国公认认证机构（KOLAS）认证和数据集规模声明了内部准确率数据，但鉴于官方测试证书及独立临床验证研究均未获确认，本文省略了未经核实的准确率百分比。[6][9]
 
@@ -99,7 +99,7 @@ HomeDen Connect 是面向牙科诊所的订阅制 B2B SaaS 平台。[1][2] 据�
 
 ## 可引用的句子
 
-- ICLO Inc. 成立于2020年，由联席首席执行官金俊培（Kim Jun-bae）和孔成培（Kong Sung-bae）领导。 [9][10]
+- ICLO Inc. 成立于2020年，由联席首席执行官Kim Jun-bae和孔成培（Kong Sung-bae）领导。 [9][10]
 - ICLO 运营消费者应用 HomeDen 和牙科诊所 SaaS 平台 HomeDen Connect，其中 AI 分析作为初步筛查手段，最终判断由牙医做出。 [1][3][8]
 - 2025年1月，韩国保健福祉部发布法令解释警告称，由非医疗人员进行的口腔筛查拍照可能构成《医疗法》第27条规定的无证行医。 [4]
 - 2026年12月22日，ICLO 宣布获得来自 Friend Investment Partners 的未公开金额投资。 [1][2]
@@ -134,7 +134,7 @@ HomeDen Connect 是面向牙科诊所的订阅制 B2B SaaS 平台。[1][2] 据�
 
 ## 引用本页
 
-Mimirwiki. "ICLO（HomeDen Connect）." 版本 b2d1f135, 2026-12-23. https://mimirwiki.com/zh/wiki/iclo
+Mimirwiki. "ICLO（HomeDen Connect）." 版本 9a7d32c3, 2026-12-23. https://mimirwiki.com/zh/wiki/iclo
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/iclo](https://mimirwiki.com/zh/wiki/iclo)

@@ -4,7 +4,7 @@ subtitle: "韩国金融业于2020年共同设立的按需缴资基金，旨在�
 canonical_url: https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund
 language: zh
 page_class: entity
-revision_sha256: 99b973a8962271c72a2dd466d71906f38ad4c3c52472d366428aba8ee70d3e04
+revision_sha256: 63a4147021db7ae45f489836254e6e12a8fa5bca670dfa01b3c5fdea36b049e3
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -67,7 +67,7 @@ translations:
 
 ## 2026年11月30日开始缴款与基金扩容计划
 
-**2026年11月30日**，韩国金融委员会委员长李억원（Lee Eok-won）主持召开**金融业市场稳定紧急检查会议**。出席者包括金融监督院院长李灿振（Lee Chan-jin）、韩国产业银行（**KDB**）会长朴相镇（Park Sang-jin）、五大金融控股集团高管，以及银行、证券和保险业协会负责人 [1][2]。与会者将近期市场波动归因于全球利率预期，以及人工智能与半导体投资回报的不确定性，并提到政府此前采取的措施，包括临时豁免信用交易担保维持比率要求（11月9日）、放宽每日股票回购上限（11月24日），以及组建打击非法卖空的联合工作组（自11月24日起） [1]。
+**2026年11月30日**，韩国金融委员会委员长李억원（Lee Eok-won）主持召开**金融业市场稳定紧急检查会议**。出席者包括金融监督院院长Lee Chan-jin、韩国产业银行（**KDB**）会长Park Sang-jin、五大金融控股集团高管，以及银行、证券和保险业协会负责人 [1][2]。与会者将近期市场波动归因于全球利率预期，以及人工智能与半导体投资回报的不确定性，并提到政府此前采取的措施，包括临时豁免信用交易担保维持比率要求（11月9日）、放宽每日股票回购上限（11月24日），以及组建打击非法卖空的联合工作组（自11月24日起） [1]。
 
 投资管理委员会于**2026年11月29日**通过出资调用决议并发出缴款通知后，出资机构确认将于**2026年11月30日立即开始缴款** [1][2]。鉴于韩国股市总市值自2020年以来大幅增长，与会者还同意**将基金规模扩大至现有的10.76万亿韩元以上**。韩国产业银行牵头与金融业协会拟订具体条款，政府则审议针对认缴金额提出的放宽审慎监管和流动性监管要求的请求 [1][2]。
 
@@ -118,7 +118,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国股市稳定基金." 版本 99b973a8, 2026-11-30. https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund
+Mimirwiki. "韩国股市稳定基金." 版本 63a41470, 2026-11-30. https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund](https://mimirwiki.com/zh/wiki/korea-stock-market-stabilization-fund)

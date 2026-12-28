@@ -4,7 +4,7 @@ subtitle: "2026年12月9日至11日在首尔COEX举办的第八届韩国年度�
 canonical_url: https://mimirwiki.com/zh/wiki/comeup-2026
 language: zh
 page_class: entity
-revision_sha256: ad3a3a411b3edb9a9be1e70081c0bb7320b37f0deab7061e1ee292cfee89a0a5
+revision_sha256: b5004a8a2c29ae833e9bdd676821d30941f520a9bea74078e45c3fa9bcb9fede
 date_modified: 2026-12-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -61,7 +61,7 @@ COMEUP 2026是韩国旗舰级年度全球初创企业盛会的第八届，该活
 
 COMEUP创办于**2019年**，是韩国连接初创企业、投资者、大型企业及生态服务机构的旗舰级年度全球初创企业盛会。[1] **COMEUP 2026**为该活动的**第八届**，于**2026年12月9日至11日**在**首尔COEX会展中心**举行。[1][2]
 
-该活动采用公私合作治理模式运作：由**中小风险企业部（MSS）**主办，**韩国创业振兴院（KISED）**担任执行主管机构，并由三家民间行业协会（**韩国初创企业论坛**、**韩国风险企业协会**及**韩国风险投资协会**）联合承办相关日程。[1] 在12月9日的开幕式之前，双方举行了双边会谈并签署了**韩国与爱沙尼亚初创企业、人才及深科技合作谅解备忘录（MOU）**；随后，中小风险企业部部长李素永（Lee So-young）在开幕式上将该盛会定位为AI与深科技时代初创企业腾飞的跳板。[1]
+该活动采用公私合作治理模式运作：由**中小风险企业部（MSS）**主办，**韩国创业振兴院（KISED）**担任执行主管机构，并由三家民间行业协会（**韩国初创企业论坛**、**韩国风险企业协会**及**韩国风险投资协会**）联合承办相关日程。[1] 在12月9日的开幕式之前，双方举行了双边会谈并签署了**韩国与爱沙尼亚初创企业、人才及深科技合作谅解备忘录（MOU）**；随后，中小风险企业部部长Lee So-young在开幕式上将该盛会定位为AI与深科技时代初创企业腾飞的跳板。[1]
 
 ## 展览规模、国家馆与议程架构
 
@@ -138,7 +138,7 @@ COMEUP创办于2019年，因此2026年12月举办的盛会是其第八届年度�
 
 ## 引用本页
 
-Mimirwiki. "COMEUP 2026（全球初创企业盛会）." 版本 ad3a3a41, 2026-12-26. https://mimirwiki.com/zh/wiki/comeup-2026
+Mimirwiki. "COMEUP 2026（全球初创企业盛会）." 版本 b5004a8a, 2026-12-26. https://mimirwiki.com/zh/wiki/comeup-2026
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/comeup-2026](https://mimirwiki.com/zh/wiki/comeup-2026)

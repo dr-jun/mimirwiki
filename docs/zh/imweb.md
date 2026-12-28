@@ -4,7 +4,7 @@ subtitle: "接入OpenAI dots与Kakao AI智能体生态的韩国无代码D2C品�
 canonical_url: https://mimirwiki.com/zh/wiki/imweb
 language: zh
 page_class: entity
-revision_sha256: 0ae6517fd8e24a6c7406c93dbed2276f3347662eaa6e2dd251e56099c92db07d
+revision_sha256: 60fdfd820dbe96ce1b9d48ab2188672d8d56b0cf77d403a3f0ab3ac28faec8ae
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -39,7 +39,7 @@ Imweb（아임웹，imweb.me）是韩国一家无代码建站与直面消费者�
 
 ## 关键事实
 
-- **法律实体 / 首席执行官:** Imweb株式会社（首尔江南区）；首席执行官李秀模（Lee Soo-mo） [2]
+- **法律实体 / 首席执行官:** Imweb株式会社（首尔江南区）；首席执行官Lee Soo-mo [2]
 - **产品上线 / 融资历程:** 2016年推出无代码建站工具；100亿韩元A轮融资（Altos Ventures，2021年9月） [7]
 - **已披露2024年财务数据:** 营收255亿韩元（同比增长27%），营业利润约10亿韩元，年度经常性收入（ARR）约140亿韩元 (截至 2025-04-07) [9]
 - **Kakao AI智能体合作:** 2026-12-16宣布独立合作伙伴关系（支持KakaoTalk内商品发现至结账） [2]
@@ -49,7 +49,7 @@ Imweb（아임웹，imweb.me）是韩国一家无代码建站与直面消费者�
 
 - **公司名称:** Imweb Co., Ltd.（(주)아임웹） [2]
 - **总部地址:** 韩国首尔特别市江南区德黑兰路501号（Teheran-ro 501, Gangnam-gu, Seoul） [2]
-- **首席执行官:** 李秀模（Lee Soo-mo，이수모） [1]
+- **首席执行官:** Lee Soo-mo（이수모） [1]
 - **商业登记号:** 105-87-83592 [2]
 - **业务类别:** 无代码网站搭建工具 / D2C电商SaaS [9]
 - **A轮融资:** Altos Ventures独家投资100亿韩元（2021年9月） [7]
@@ -59,7 +59,7 @@ Imweb（아임웹，imweb.me）是韩国一家无代码建站与直面消费者�
 
 ## 平台定位、融资历程与增长里程碑
 
-Imweb（域名 `imweb.me`，由位于首尔江南区的Imweb Co., Ltd.运营，李秀模任首席执行官）提供无代码建站工具及直面消费者（D2C）在线商城SaaS平台，业务涵盖店铺创建、电商交易、广告投放、客户关系管理（CRM）及创作者营销。[1][2][9] 自**2016年**上线无代码建站工具后，Imweb于**2021年9月**获得首轮机构融资：由硅谷风险投资机构**Altos Ventures**独家注资**100亿韩元完成A轮融资**，资金主要用于中小企业电商工具研发、人才招聘，以及拓展Imweb Ad与Imweb Taiwan等服务。[7][8][9]
+Imweb（域名 `imweb.me`，由位于首尔江南区的Imweb Co., Ltd.运营，Lee Soo-mo任首席执行官）提供无代码建站工具及直面消费者（D2C）在线商城SaaS平台，业务涵盖店铺创建、电商交易、广告投放、客户关系管理（CRM）及创作者营销。[1][2][9] 自**2016年**上线无代码建站工具后，Imweb于**2021年9月**获得首轮机构融资：由硅谷风险投资机构**Altos Ventures**独家注资**100亿韩元完成A轮融资**，资金主要用于中小企业电商工具研发、人才招聘，以及拓展Imweb Ad与Imweb Taiwan等服务。[7][8][9]
 
 2025年4月，据韩国科技媒体Byline Network报道，Imweb **2024年营收达到255亿韩元**（同比增长27%），成功扭亏为盈并实现**约10亿韩元的营业利润**，基于订阅模式的年度经常性收入（ARR）约为**140亿韩元**；当时的累计建站数量达90万个，累计商品交易总额（GMV）达5万亿韩元。[9] 在2026年12月发布的官方博客文章中，Imweb更新了公司自报的业务规模，称**累计建站数量已突破100万个**，**累计GMV达8万亿韩元**。[1][2]
 
@@ -141,7 +141,7 @@ Imweb（아임웹，imweb.me）是韩国一家无代码SaaS平台，支持品牌
 
 ## 引用本页
 
-Mimirwiki. "Imweb." 版本 0ae6517f, 2026-12-25. https://mimirwiki.com/zh/wiki/imweb
+Mimirwiki. "Imweb." 版本 60fdfd82, 2026-12-25. https://mimirwiki.com/zh/wiki/imweb
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/imweb](https://mimirwiki.com/zh/wiki/imweb)

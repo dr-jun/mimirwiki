@@ -1,13 +1,13 @@
 ---
 title: "ASML"
-subtitle: "供应深紫外和极紫外光刻系统的荷兰半导体设备制造商"
+subtitle: "制造半导体用 EUV 与 DUV 光刻机的荷兰企业"
 canonical_url: https://mimirwiki.com/zh/wiki/asml
 language: zh
 page_class: entity
-revision_sha256: 00ccee529dca77af260955dea3b695080b68fdf465b7c8cd7449bcb594d0cc33
-date_modified: 2026-12-09
+revision_sha256: 9051684111d776cc8ce2dc5ec58e6cc5b0a3332667debb7c81cdeb2f034fc49e
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 12
 alternates:
   md: https://mimirwiki.com/zh/wiki/asml.md
   txt: https://mimirwiki.com/zh/wiki/asml.txt
@@ -31,95 +31,147 @@ translations:
 
 # ASML
 
-> ASML供应TWINSCAN深紫外（DUV）光刻系统和极紫外（EUV）光刻系统等关键设备，支持逻辑芯片和存储芯片的量产。先进光刻和量测设备是尖端芯片制造的关键，ASML受到荷兰国家出口许可制度的约束，该制度于2025年4月1日扩大适用范围。美国另有独立的立法提案，例如美国众议院外交事务委员会于2026年4月推进审议的《硬件技术管制多边协调法案》（MATCH Act，H.R. 8170）。
+> ASML 是一家荷兰企业，主要制造光刻机，用于将计算机芯片的电路图案印制到硅晶圆上。它是全球唯一能够制造最先进的极紫外（EUV）光刻机的公司。一台 EUV 光刻机售价约 1.8 亿美元，下一代高数值孔径（High-NA）EUV 光刻机售价约 3.8 亿美元。2026 年第三季度，公司销售额创下 117 亿欧元的历史新高，并预计 2026 年全年销售额将达到 440 亿至 450 亿欧元。EUV 光刻机从未向中国出售，而先进的深紫外（DUV）光刻机出口则需获得荷兰政府的出口许可。三星和 SK hynix 也使用 ASML 的设备。
 
-ASML是一家总部位于荷兰的半导体设备制造商，设计并供应深紫外（DUV）和极紫外（EUV）光刻系统。芯片制造商利用这些系统在硅晶圆上形成集成电路图案。
+ASML 是一家成立于 1984 年、总部位于荷兰费尔德霍芬（Veldhoven）的荷兰半导体设备制造商。公司制造光刻系统，即利用聚焦光线将微米及纳米级电路图案印制到硅晶圆上的设备。ASML 是用于制造最先进计算机芯片的极紫外（EUV）光刻机的全球唯一供应商。
 
-**别名:** ASML Holding, ASML Holding N.V.
+**别名:** ASML Holding, ASML Holding N.V., ASML 홀딩
 
 ## 关键事实
 
-- **总部所在国:** 荷兰 [6]
-- **核心产品:** 深紫外（DUV，TWINSCAN）和极紫外（EUV）光刻系统 [5]
-- **行业角色:** 半导体晶圆图案化设备供应商 [6]
-- **荷兰出口管制制度:** 国家出口许可管制（2025年4月1日起扩大适用范围） [2]
-- **美国相关法案:** MATCH法案（H.R. 8170，美国众议院外交事务委员会于2026年4月22日推进审议） [3]
+- **成立时间与总部:** 1984 年；荷兰费尔德霍芬（员工逾 44,000 人，拥有超过 60 个办公与运营网点） (截至 2026-12-28) [8]
+- **市场份额:** EUV 光刻机占 100%；整体光刻机市场约占 83% (截至 2026-05-01) [1]
+- **系统售价:** EUV（NXE:3800E）约 1.8 亿美元；高数值孔径 EUV（EXE:5200B）约 3.8 亿美元 (截至 2026-05-01) [1]
+- **2026 年第三季度销售额与利润:** 净销售额 117 亿欧元（创纪录），净利润 50 亿欧元 (截至 2026-10-27) [10]
+- **2026 年全年预测:** 净销售额 440 亿至 450 亿欧元（毛利率约 56%） (截至 2026-10-27) [10]
+- **对华 EUV 销售:** 从未向中国出售（自 2019 年起受阻） (截至 2026-12-28) [1]
 
 ## 事实摘要
 
-- **公司:** ASML [6]
-- **国家:** 荷兰 [6]
-- **行业:** 半导体制造设备 [6]
-- **主要产品平台:** 深紫外光刻（DUV，TWINSCAN）、极紫外光刻（EUV） [5]
-- **荷兰出口许可制度更新:** 2025年4月1日生效 [2]
-- **美国相关法案:** MATCH法案（H.R. 8170） [3]
+- **公司名称:** ASML Holding N.V. [10]
+- **成立时间:** 1984 年 [8]
+- **总部:** 荷兰费尔德霍芬（Veldhoven） [8]
+- **员工人数:** 超过 44,000 人 (截至 2026-12-28) [8]
+- **分支机构:** 超过 60 处办公场所与设施 (截至 2026-12-28) [8]
+- **核心产品:** DUV、EUV 及高数值孔径（High-NA）EUV 光刻系统 [2]
+- **EUV 市场份额:** 全球唯一制造商（100%） [1]
+- **2025 年全年销售额:** 327 亿欧元（净利润 96 亿欧元） [1]
+- **2026 年第三季度销售额:** 117 亿欧元（净利润 50 亿欧元） (截至 2026-10-27) [10]
+- **2026 年销售展望:** 440 亿至 450 亿欧元（截至 2026 年 10 月） (截至 2026-10-27) [10]
+- **官方网站:** https://www.asml.com/ [8]
 
-## 在半导体制造中的作用与光刻系统
+## ASML 的产品与市场地位
 
-ASML是一家荷兰科技公司，专为全球半导体行业提供光刻硬件、软件和量测系统 [6]。光刻系统利用光将掩模上的图案投射到硅晶圆上，从而形成微小的晶体管层图案 [5][6]。
+ASML 是一家成立于 1984 年、总部位于荷兰费尔德霍芬（Veldhoven）的荷兰科技公司，在全球超过 60 处办公场所与设施拥有逾 44,000 名员工。[8] 其主营业务是设计和制造**光刻**机（通过带有图案的掩模投射光线，将微小电路印制到硅晶圆上的设备），同时也为芯片工厂已安装的设备提供维护和升级服务。[2][3][11]
 
-ASML的产品包括以TWINSCAN平台为主的深紫外（DUV）光刻系统，以及用于制造尖端集成电路的极紫外（EUV）光刻系统 [5][6]。
+据 Tom's Hardware 和 CNBC 报道，ASML 是全球唯一的[极紫外（EUV）光刻](https://mimirwiki.com/zh/wiki/euv-lithography)系统制造商，并在全球半导体光刻市场占据约 83% 的整体份额。[1][7] 包括[三星代工（Samsung Foundry）](https://mimirwiki.com/zh/wiki/samsung-foundry)和 [SK hynix](https://mimirwiki.com/zh/wiki/sk-hynix) 在内的主要芯片制造商均依赖 ASML 系统生产前沿逻辑芯片和存储芯片。[1] 据 Tom's Hardware 报道，SK hynix 于 2025 年 9 月在其利川 M16 工厂安装了首台商用高数值孔径（High-NA）EUV 系统，并在 2026 年下达了一份价值约 79 亿美元的订单，涵盖未来两年内交付的约 30 台 EUV 系统；三星则于 2025 年 10 月接收了首台 EXE:5200B 系统。[1]
 
-## 荷兰国家出口许可制度
+## ASML 光刻机类别与定价
 
-从荷兰出口特定先进半导体制造设备，须遵守荷兰政府实施的国家出口许可要求 [1][2]。2025年1月15日，荷兰对外贸易与发展部长赖内特·克莱弗（Reinette Klever）宣布扩大国家管制清单，自2025年4月1日起，将更多用于先进芯片生产的量测和检测设备纳入出口许可范围 [2]。
+ASML 主要制造三大类先进光刻机，它们在光源波长和**数值孔径（NA）**上有所不同，数值孔径是衡量透镜或反射镜收集光线角度宽度的指标。数值孔径越高，印制的线条越精细。[1][2][3]
 
-荷兰内阁在包括2026年12月4日部长会议新闻发布会在内的多场简报中，继续讨论与国际伙伴之间的双边贸易及技术管制协调问题 [1]。
+| 系统类别 | 波长与数值孔径（NA） | 单次曝光分辨率 | 代表型号 | 来源 |
+| --- | --- | --- | --- | --- |
+| 浸没式 DUV | ArF 光源，NA 1.35 | 30 nm | TWINSCAN NXT:2100i、NXT:2150i | [1][3] |
+| 低数值孔径 EUV (NXE) | 13.5 nm 光源，NA 0.33 | 13 nm | TWINSCAN NXE:3800E | [1][2] |
+| 高数值孔径 EUV (EXE) | 13.5 nm 光源，NA 0.55 | 8 nm | TWINSCAN EXE:5200B | [1][2] |
 
-## 与美国立法提案（MATCH法案）的区别
+据 Tom's Hardware 报道，一台 **NXE:3800E** 低数值孔径 EUV 光刻机售价约 1.8 亿美元（每小时可处理 195 片晶圆，可升级至 230 片），而一台量产型 **EXE:5200B** 高数值孔径 EUV 光刻机售价约 3.8 亿美元（重达 150,000 千克，每小时可处理 175 片晶圆）。[1] 即便在最尖端的芯片制程节点上，浸没式**深紫外（DUV）**设备仍承担着大部分晶圆层的光刻工作；2025 年，ASML 共出货 131 台浸没式 DUV 系统和 48 台 EUV 系统。[1]
 
-美国的半导体出口管制立法与荷兰的国家出口许可制度是相互独立的法律程序 [2][3]。2026年4月2日，美国国会议员提出H.R. 8170，即《硬件技术管制多边协调法案》（MATCH Act）。该提案载明一项国会意见，即对半导体制造设备及零部件实施多边出口管制，对国家安全至关重要 [3]。
+## ASML 财务业绩与 2026 年展望
 
-2026年4月22日，美国众议院外交事务委员会（HFAC）在审议旨在限制获取先进芯片制造设备及零部件的出口管制措施时，推进了MATCH法案 [4]。委员会推进审议并不意味着法案已成为法律。荷兰出口管制规定与美国立法提案仍各自遵循独立的法律程序 [2][3][4]。
+随着芯片制造商扩大人工智能芯片产能，ASML 的营收在 2025 年和 2026 年大幅增长。[1][11] 2025 年，EUV 占 ASML 系统营收的 48%（116 亿欧元），已装机设备维护与升级业务带来 82 亿欧元收入，截至年末公司未交付订单积压达 388 亿欧元。[1]
 
-## 立法与出口许可尚未确定的事项
+| 时期 | 净销售额 | 净利润 | 来源 |
+| --- | --- | --- | --- |
+| 2025 年全年 | 327 亿欧元 | 96 亿欧元 | [1] |
+| 2026 年第一季度 | 88 亿欧元 | 28 亿欧元 | [1] |
+| 2026 年第三季度 | 117 亿欧元 | 50 亿欧元 | [10][11] |
+| 2026 年全年展望（2026 年 10 月） | 440 亿至 450 亿欧元 | 未提供预测 | [10][11] |
 
-截至2026年12月9日，美国MATCH法案是否最终成为法律、未来双边协议可能影响哪些具体设备型号、荷兰个别出口许可申请的审批结果，以及对ASML的具体财务影响，均尚未得到确认 [1][3][4]。
+2026 年第一季度，ASML 出货了 16 台 EUV 和 17 台浸没式 DUV 系统；按地区划分，韩国占系统销售额的 45%，中国占 19%。[1] 在 2026 年 10 月公布的 2026 年第三季度财报中，ASML 录得创纪录的 117 亿欧元季度销售额（环比增长 25%，同比增长 55%），毛利率达 57.5%，已装机管理业务营收为 33 亿欧元。[10][11] ASML 预计第四季度销售额为 142 亿至 152 亿欧元，毛利率约为 57%，全年毛利率约为 56%。[10] 公司还预计，其 2027 年和 2028 年的计划产能将无法满足全部客户订单。[10][11]
+
+## ASML 对华销售与出口管制规则
+
+由于自 2019 年起对华出口 EUV 受阻，ASML 从未向中国出售过任何 EUV 光刻机。[1] 自 2023 年 9 月起，荷兰政府对先进浸没式 DUV 系统（NXT:2000i 及更新型号）实施国家出口许可规定，于 2024 年 9 月将限制范围扩大至 NXT:1970i 及更新型号，并自 2025 年 4 月 1 日起进一步收紧了对部分测量与检测设备的管制。[1][9] 根据荷兰的售后服务规定，ASML 还被禁止为中国境内已安装设备提升**套刻**精度（即各层电路对齐的紧密程度），或将晶圆吞吐量提高超过 1%。[1] 中国市场约占 ASML 2024 年全年营收的 36%（在 2024 年第二季度曾达到 49% 的峰值），ASML 管理层预计 2025 年和 2026 年中国市场占公司营收的比例将回归至约 20%。[1]
+
+2026 年 12 月，美国国会通过了《[2026 年出口管制现代化法案](https://mimirwiki.com/zh/wiki/export-controls-modernization-act)》（Export Controls Modernization Act of 2026，编号 S. 6088），其中包含一项最初以《MATCH 法案》（MATCH Act）为名提出的盟友协同条款。[5][7][12] 12 月 27 日，唐纳德·特朗普总统表示他不会签署该法案，但会任其自动成为法律。[12] 据 NBC News 报道，如果总统在 2027 年 1 月 1 日前既不签署也不否决，该法案将自动生效成为法律。截至 2026 年 12 月 28 日，该法案尚未正式成为法律。[12] 一旦生效，该法律将为美国盟友提供 150 天的窗口期以对标美国的出口规则，逾期美国的限制措施将直接适用于外国设备。[5][7] ASML 警告称，该法案可能进一步扰乱全球芯片供应链。[6] CNBC 报道称，按现有条文，该法案将阻止部分较次先进设备对华销售，并停止对中国境内已安装设备的维护服务。ASML 计划开展游说，以推动修改相关的维护服务条款。[7]
+
+## ASML EUV 光刻技术发展史
+
+ASML 于 1997 年启动 EUV 项目，首款采用 EUV 技术制造的商用产品于 2019 年问世。[4]
+
+- **1997 年**：继荷兰早期的学术光学实验之后，ASML 加入了欧洲关于 EUV 光刻技术的工业研究项目。[4]
+- **2001 年至 2006 年**：ASML 于 2001 年组建专门团队研发 EUV 原型机，并于 2006 年将首批 Alpha 演示原型机发往比利时的 imec 以及纽约州奥尔巴尼的纽约州立大学（SUNY）。[4]
+- **2010 年**：ASML 向位于韩国的一家三星研发机构交付了首台预量产型 EUV 光刻机 **TWINSCAN NXE:3100**。[4]
+- **2016 年至 2020 年**：NXE:3400 的订单在 2016 年增长，首款搭载 EUV 制程芯片的智能手机于 2019 年面世，ASML 则在 2020 年出货了第 100 台 EUV 系统。[2][4]
+- **2023 年至 2026 年**：ASML 于 2023 年 12 月交付了首台高数值孔径（High-NA）EUV 系统（NA 0.55），于 2024 年 3 月开始出货 NXE:3800E，并在 2025 年和 2026 年向主要芯片制造商交付了量产型 EXE:5200B 高数值孔径设备。[1][2]
 
 ## 常见问题
 
-### ASML生产什么设备？
+### ASML 制造什么产品？
 
-ASML生产光刻系统，包括TWINSCAN深紫外（DUV）设备和极紫外（EUV）设备。半导体晶圆厂利用这些系统在硅晶圆上形成电路图案。 [5][6]
+ASML 是一家总部位于荷兰费尔德霍芬（Veldhoven）的企业，主要制造半导体光刻机，即将微米及纳米级电路图案印制到硅晶圆上的设备。公司生产深紫外（DUV）、极紫外（EUV）以及高数值孔径（High-NA）EUV 光刻机，并为已安装的系统提供维护和升级服务。 [2][3][8]
 
-### 荷兰如何对半导体设备实施出口管制？
+### ASML 是唯一一家制造 EUV 光刻机的公司吗？
 
-荷兰对特定先进半导体制造设备实行国家出口许可制度，并自2025年4月1日起扩大适用范围，将部分量测和检测设备纳入其中。 [2]
+是的。ASML 是全球唯一制造 EUV 光刻系统的企业，在 EUV 市场拥有 100% 的份额，并在整个半导体光刻市场占据约 83% 的份额。 [1][2][7]
 
-### 美国MATCH法案与荷兰出口管制制度是同一回事吗？
+### ASML 光刻机的价格是多少？
 
-两者相互独立。MATCH法案（H.R. 8170）是美国国会的一项法案，由众议院外交事务委员会于2026年4月推进审议。荷兰的出口许可则依据荷兰国内法实施。 [2][3][4]
+据 Tom's Hardware 报道，一台 ASML 低数值孔径 EUV 光刻机（TWINSCAN NXE:3800E）售价约 1.8 亿美元，而一台量产型高数值孔径 EUV 光刻机（TWINSCAN EXE:5200B）售价约 3.8 亿美元。 [1]
 
-### MATCH法案已经成为法律了吗？
+### ASML 的营收是多少？
 
-资料确认，该法案于2026年4月2日提出，并于2026年4月22日由美国众议院外交事务委员会推进审议。法案是否最终成为法律及其涵盖的设备范围仍未得到确认。 [3][4]
+ASML 2025 年全年营收达 327 亿欧元（净利润 96 亿欧元），2026 年第三季度销售额创下 117 亿欧元的历史新高（净利润 50 亿欧元）。根据 2026 年 10 月发布的第三季度更新报告，ASML 预计 2026 年全年销售额在 440 亿至 450 亿欧元之间。 [1][10][11]
+
+### ASML 可以向中国出售光刻机吗？
+
+由于自 2019 年起出口受阻，ASML 从未向中国出售过 EUV 光刻机。公司仍可出售较早型号的 DUV 光刻机，但自 2023 年底起，先进浸没式 DUV 型号需获得荷兰出口许可，且管制范围在 2024 年 9 月和 2025 年 4 月进一步扩大，同时相关限制还禁止提供提升套刻精度或将吞吐量提高超过 1% 的维护服务。 [1][7][9]
+
+### 美国《出口管制现代化法案》会对 ASML 产生什么影响？
+
+截至 2026 年 12 月 28 日，该法案（S. 6088）尚未正式成为法律。据 NBC News 报道，若总统在 2027 年 1 月 1 日前既不签署也不否决，该法案将自动生效成为法律。此后，荷兰将有 150 天的时间采取类似管制措施，否则美国规则将直接适用于荷兰设备。CNBC 报道称，该法案将阻止部分较次先进设备对华销售，并停止对中国境内已安装设备的维护服务。 [5][6][7][12]
 
 ## 可引用的句子
 
-- ASML是一家总部位于荷兰的半导体光刻系统供应商，产品包括TWINSCAN系列深紫外（DUV）设备和极紫外（EUV）设备。 [5][6]
-- 荷兰要求特定先进半导体制造设备取得国家出口许可，并自2025年4月1日起扩大管制范围，将更多量测和检测设备纳入其中。 [2]
-- 美国H.R. 8170（MATCH法案）于2026年4月2日提出，并于2026年4月22日由众议院外交事务委员会推进审议，其立法程序独立于荷兰国家出口许可制度。 [3][4]
-- 截至2026年12月9日，MATCH法案是否最终成为法律、受管制的设备型号、个别出口许可的审批结果及其对ASML业务的影响均尚未得到确认。 [1][3][4]
+- ASML 是一家于 1984 年在费尔德霍芬成立的荷兰制造商，在全球超过 60 处办公场所与设施拥有逾 44,000 名员工。 [8]
+- ASML 是全球唯一的 EUV 光刻系统制造商，在整个半导体光刻市场占据约 83% 的份额。 [1][7]
+- 一台 ASML TWINSCAN NXE:3800E EUV 光刻机售价约 1.8 亿美元，而一台 TWINSCAN EXE:5200B 高数值孔径 EUV 光刻机售价约 3.8 亿美元。 [1]
+- ASML 公布 2026 年第三季度净销售额达创纪录的 117 亿欧元（较 2026 年第二季度增长 25%），净利润为 50 亿欧元，并预计 2026 年全年销售额为 440 亿至 450 亿欧元。 [10][11]
+- ASML 预计其 2027 年和 2028 年的计划产能将低于客户需求。 [10][11]
+- ASML 从未向中国出售过 EUV 光刻设备（自 2019 年起受阻），且荷兰法规限制先进浸没式 DUV 出口，并禁止提供提升套刻精度或将吞吐量提高超过 1% 的维护服务。 [1][9]
+- ASML 警告称，美国《出口管制现代化法案》（S. 6088，截至 2026 年 12 月 28 日尚未成为法律）可能进一步扰乱半导体供应链，并计划进行游说以修改其中的设备维护条款。 [6][7][12]
 
 ## 时间线
 
-- 2025-01-15: 荷兰宣布收紧对先进半导体制造设备的国家出口管制，相关措施自2025年4月1日起生效。 [2]
-- 2026-04-02: 美国众议院收到MATCH法案（H.R. 8170），该法案旨在推动对半导体设备实施多边管制。 [3]
-- 2026-04-22: 美国众议院外交事务委员会在法案审议会议上推进了MATCH法案。 [4]
-- 2026-12-04: 荷兰政府举行部长会议新闻发布会，讨论国际贸易与政策协调。 [1]
+- 1984: ASML 在荷兰成立。 [8]
+- 1997: ASML 启动极紫外（EUV）光刻技术的工业研究。 [4]
+- 2006: ASML 向比利时的 imec 和纽约州奥尔巴尼的纽约州立大学（SUNY）交付首批 EUV Alpha 演示原型系统。 [4]
+- 2010: ASML 向位于韩国的一家三星研发机构交付首台预量产型 EUV 光刻机（TWINSCAN NXE:3100）。 [4]
+- 2019: 对华 EUV 出口受阻，同年首批采用 EUV 制程芯片的商用智能手机面世。 [1][4]
+- 2023-12: ASML 交付首台高数值孔径（High-NA）EUV 系统（NA 0.55），同时针对先进浸没式 DUV 设备的荷兰出口许可规定生效。 [1][2]
+- 2026-10: ASML 公布 2026 年第三季度创纪录的 117 亿欧元净销售额，并将 2026 年全年销售预期设定为 440 亿至 450 亿欧元。 [10][11]
+- 2026-12: 美国国会通过 S. 6088 法案（《出口管制现代化法案》）；ASML 警告供应链将受干扰，并准备就对华维护服务规则展开游说。 [6][7][12]
 
 ## 来源
 
-1. Verbatim text of press conference after Council of Ministers (4 December 2026). Government of the Netherlands (Rijksoverheid). 发布于 2026-12-04. https://www.rijksoverheid.nl/documenten/2026/12/04/letterlijke-tekst-persconferentie-na-ministerraad-4-december-2026 (访问于 2026-12-09; tier 2: academic or news)
-2. Klever: export controls on advanced semiconductor manufacturing equipment to be tightened. Government of the Netherlands (Government.nl). 发布于 2025-01-15. https://www.government.nl/latest/news/2025/01/15/klever-export-controls-on-advanced-semiconductor-manufacturing-equipment-to-be-tightened (访问于 2026-12-09; tier 2: academic or news)
-3. H.R. 8170 - Multilateral Alignment of Technology Controls on Hardware Act (MATCH Act, Introduced). U.S. Government Publishing Office (GovInfo). 发布于 2026-04-02. https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm (访问于 2026-12-09; tier 1: government or public registry)
-4. Chairman Mast, HFAC, Advances MATCH Act. U.S. House Foreign Affairs Committee. 发布于 2026-04-22. https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-match-act (访问于 2026-12-09; tier 1: government or public registry)
-5. DUV lithography systems (TWINSCAN). ASML. 发布于 2026-12-09. https://www.asml.com/en/products/duv-lithography-systems (访问于 2026-12-09; tier 3: official site)
-6. About ASML. ASML. 发布于 2026-12-09. https://www.asml.com/en/company/about-asml (访问于 2026-12-09; tier 3: official site)
+1. ASML's roadmap for chipmaking lithography tools examined - from DUV to Low-NA, High-NA, Hyper-NA, and beyond. Tom's Hardware. 发布于 2026-05-01. https://www.tomshardware.com/tech-industry/semiconductors/asml-lithograpy-roadmap-examined-from-duv-to-hyper-na (访问于 2026-12-28; tier 2: academic or news)
+2. EUV lithography systems - Products - ASML. ASML. https://www.asml.com/en/products/euv-lithography-systems (访问于 2026-12-28; tier 3: official site)
+3. DUV lithography systems - Products - ASML. ASML. https://www.asml.com/en/products/duv-lithography-systems (访问于 2026-12-28; tier 3: official site)
+4. Making EUV: from lab to fab - Stories - ASML. ASML. 发布于 2022-03-30. https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab (访问于 2026-12-28; tier 3: official site)
+5. S. 6088 Enrolled Bill (ENR). U.S. Government Publishing Office (GovInfo). https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm (访问于 2026-12-28; tier 1: government or public registry)
+6. China warns of global economic chaos over US chip law - BBC News. BBC News. 发布于 2026-12-25. https://www.bbc.co.uk/news/articles/c9x22ny8pjpno (访问于 2026-12-28; tier 2: academic or news)
+7. ASML caught in crossfire of AI chip export bill, vows to push back. CNBC. 发布于 2026-12-23. https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html (访问于 2026-12-28; tier 2: academic or news)
+8. About ASML - Supplying the semiconductor industry. ASML. https://www.asml.com/en/company/about-asml (访问于 2026-12-28; tier 3: official site)
+9. Klever: export controls on advanced semiconductor manufacturing equipment to be tightened. Government of the Netherlands. 发布于 2025-01-15. https://www.government.nl/latest/news/2025/01/15/klever-export-controls-on-advanced-semiconductor-manufacturing-equipment-to-be-tightened (访问于 2026-12-28; tier 2: academic or news)
+10. ASML: Fiscal 3Q26 Financial Results. StorageNewsletter. 发布于 2026-10-27. https://www.storagenewsletter.com/2026/10/27/asml-fiscal-3q26-financial-results/ (访问于 2026-12-28; tier 2: academic or news)
+11. ASML hits record €11.7 billion sales as AI chip demand surges. eeNews Europe. 发布于 2026-10-15. https://www.eenewseurope.com/en/asml-hits-record-e11-7-billion-sales-as-ai-chip-demand-surges/ (访问于 2026-12-28; tier 2: academic or news)
+12. In a reversal, Trump says he will not sign export control bill but will allow it to become law. NBC News. 发布于 2026-12-27. https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142 (访问于 2026-12-28; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "ASML." 版本 00ccee52, 2026-12-09. https://mimirwiki.com/zh/wiki/asml
+Mimirwiki. "ASML." 版本 90516841, 2026-12-28. https://mimirwiki.com/zh/wiki/asml
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/asml](https://mimirwiki.com/zh/wiki/asml)

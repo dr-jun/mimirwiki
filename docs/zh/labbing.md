@@ -4,7 +4,7 @@ subtitle: "基于共享关系图谱构建的AI辅助实验室运营平台"
 canonical_url: https://mimirwiki.com/zh/wiki/labbing
 language: zh
 page_class: entity
-revision_sha256: 425e4c309cad136551931328db928c75a0f63dd906ec1837db35819a4762b365
+revision_sha256: 76d16d8ba63fbe02b90ff663e78ccc97026a7c6212560df119cff574a3ec6091
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 3
@@ -75,7 +75,7 @@ Labbing在`labbing.app/guide/`发布了《用户与运维手册》（截至2026-
 
 ## Labbing公开交互演示
 
-Labbing在`demo.labbing.app`（截至2026-12-10为v0.24.0）提供无需注册账号的公开交互演示。[3] 每次访问都会创建一个为期24小时的合成试用会话，内置包括课题组负责人韩瑞镇（Han Seo-jin）在内的18名虚构实验室成员，所有更改将在一天后重置。[3]
+Labbing在`demo.labbing.app`（截至2026-12-10为v0.24.0）提供无需注册账号的公开交互演示。[3] 每次访问都会创建一个为期24小时的合成试用会话，内置包括课题组负责人Han Seo-jin在内的18名虚构实验室成员，所有更改将在一天后重置。[3]
 
 截至2026-12-10，Labbing尚未公开披露商业定价、付费实验室采用数量、GLP或GxP认证状态，或外部第三方评估结果。[1][2]
 
@@ -113,7 +113,7 @@ Labbing采用四项原则：引用来源记录的循证回答、服务器端基�
 
 ## 引用本页
 
-Mimirwiki. "Labbing." 版本 425e4c30, 2026-12-10. https://mimirwiki.com/zh/wiki/labbing
+Mimirwiki. "Labbing." 版本 76d16d8b, 2026-12-10. https://mimirwiki.com/zh/wiki/labbing
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/labbing](https://mimirwiki.com/zh/wiki/labbing)

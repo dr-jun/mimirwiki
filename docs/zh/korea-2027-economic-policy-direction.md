@@ -4,7 +4,7 @@ subtitle: "韩国年度经济蓝图，以3.9%的GDP增长预期配合50万亿韩
 canonical_url: https://mimirwiki.com/zh/wiki/korea-2027-economic-policy-direction
 language: zh
 page_class: entity
-revision_sha256: 566de4767fea226820f15dff58551d1a2088818c14a0b7372b2959422ced2af8
+revision_sha256: 67a7d8fe0e70d0eb795aef7cffe37c7cf68f3e5e94b92bf2df3ab4fba2317efb
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -49,7 +49,7 @@ translations:
 
 - **政策名称:** 2027年经济政策方向 [1]
 - **适用范围:** 大韩民国（韩国） [1]
-- **主要负责人:** 副总理李亨一（Lee Hyeong-il） [5]
+- **主要负责人:** 副总理Lee Hyeong-il [5]
 - **公布日期:** 2026年12月22日 [1]
 - **2027年GDP预测:** 3.9%（高于2026年的3.8%） [7]
 - **三大支柱预算:** 50万亿韩元（约700万人次重复受益） [8]
@@ -58,7 +58,7 @@ translations:
 
 ## 2027年经济政策方向：宏观展望与政策转向
 
-2026年12月22日，韩国在第54次国务会议上定案《2027年经济政策方向》，副总理李亨一与相关部长共同向记者通报。[1][5] 《每日经济新闻》与《韩民族日报》报道称，政府预测2026年实际GDP增长3.8%，2027年增长3.9%。[7][8]
+2026年12月22日，韩国在第54次国务会议上定案《2027年经济政策方向》，副总理Lee Hyeong-il与相关部长共同向记者通报。[1][5] 《每日经济新闻》与《韩民族日报》报道称，政府预测2026年实际GDP增长3.8%，2027年增长3.9%。[7][8]
 
 《韩民族日报》指出，尽管整体增长表现强劲，但2026年实际家庭收入与消费有所下滑，且由于增长集中于半导体等行业，分配指标恶化。[8] 对此，2027年方案转向以普惠型民生稳定为重点，将生活成本措施与未来增长投资（三大超大型项目与7项SEED计划）相结合，同日还召开了第6次生产性金融委员会会议。[5][6]
 
@@ -130,7 +130,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "2027年经济政策方向（韩国）." 版本 566de476, 2026-12-22. https://mimirwiki.com/zh/wiki/korea-2027-economic-policy-direction
+Mimirwiki. "2027年经济政策方向（韩国）." 版本 67a7d8fe, 2026-12-22. https://mimirwiki.com/zh/wiki/korea-2027-economic-policy-direction
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-2027-economic-policy-direction](https://mimirwiki.com/zh/wiki/korea-2027-economic-policy-direction)

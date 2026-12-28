@@ -1,13 +1,13 @@
 ---
-title: "SSD搭載GPUメモリ拡張"
-subtitle: "高速NVMe SSDと細粒度データアクセス・ソフトウェアを用いて、HBMを超えてGPUの実効メモリ空間を拡張するアーキテクチャ"
+title: "SSD拡張GPUメモリ"
+subtitle: "高速メモリが不足した際にAIサーバーがGPUからSSDのデータを直接読み取る仕組み"
 canonical_url: https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory
 language: ja
 page_class: concept
-revision_sha256: d9750842b75815ec755faf34ff2a4bf735b059e9116eebaa35882d929be52aa4
-date_modified: 2026-11-28
+revision_sha256: 6931271612abe6c6148163b54e464f130e6e4871f3acb73004f34b6ad4b9143f
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 6
+source_count: 8
 alternates:
   md: https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory.md
   txt: https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory.txt
@@ -29,100 +29,141 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory)
 
-# SSD搭載GPUメモリ拡張
+# SSD拡張GPUメモリ
 
-> SSD搭載GPUメモリ拡張は、GPUが高速NVMe SSD上の細粒度データにアクセスできるようにすることで、高帯域幅メモリ（HBM）を超えてGPUの実効メモリを拡張する。2026年11月末、キオクシアとNVIDIAは、NVIDIA GB200 NVL72ラック、144基のKioxia XD8 7.68 TB SSD（生SSD容量は約1.1 PB）、NVIDIA SCADAソフトウェアを用いた概念実証を示し、2兆ベクトルを対象とした。
+> SSD拡張GPUメモリは、AIサーバーのGPUが高速メモリ（HBM）の不足時にSSDからデータを直接読み取ることを可能にする技術である。HBMを置き換えるものではない。SCADAと呼ばれるNVIDIAのソフトウェアにより、GPUはリクエストごとにCPUを経由することなく、必要なデータのみを512バイト単位で取得できる。2026年11月、キオクシアとNVIDIAは約1.1ペタバイトの容量を持つ144台のSSDでこの構想を実証した。この用途向けに開発されたキオクシアのSSDであるGP1は選定パートナーによるテストが行われており、より高速なGP2の評価サンプルは2027年末までに提供される予定である。商用発売日はまだ発表されていない。
 
-SSD搭載GPUメモリ拡張は、大規模なAIデータセットを、GPUが直接アクセスできる高速NVMe SSD（Solid-State Drive）に配置することで、高帯域幅メモリ（HBM: High-Bandwidth Memory）の上限を超えてGPUの実効メモリ空間を拡張する、データセンター向けのストレージ・メモリ・アーキテクチャである。2026年11月25日から27日にかけて発表された地域別の発表（北米、日本、欧州）において、キオクシア（Kioxia）とNVIDIAは、NVIDIA GB200 NVL72ラック（サーバーノード18台）、合計で約1.1 PBの生のSSDストレージ容量を持つ144基のKioxia XD8 Series 7.68 TB E1.S NVMe SSD、そして512バイトの細粒度アクセスに対応するNVIDIA SCADA（Scaled Accelerated Data Access）ソフトウェアを用いた、ラック規模の概念実証（PoC）を公表した。対象は2兆ベクトルのデータベースである。
+SSD拡張GPUメモリ（SSD-backed GPU memory）とは、AIサーバー内の画像処理半導体（GPU）が、自身の高速メモリが不足した際にソリッドステートドライブ（SSD）からデータを直接読み取る仕組みである。GPUのすぐ隣に配置されるこの高速メモリは広帯域メモリ（HBM）と呼ばれる。この手法はHBMを取り除くものではなく、GPUがアクセスできるデータの領域を広げるものである。キオクシア（Kioxia）とNVIDIAは2026年11月、144台のSSD（約1.1ペタバイト）を搭載したサーバーラックを用いてこの技術を披露した。
 
-**別名:** SSD搭載GPUメモリ, SSD 기반 GPU 메모리 확장
+**別名:** SSDによるGPUメモリ拡張 (SSD-backed GPU Memory Expansion), SSDベースのGPUメモリ, SSDバックドGPUメモリ
 
 ## 主要な事実
 
-- **PoCラック基盤:** NVIDIA GB200 NVL72（サーバーノード18台） (時点 2026-11-26) [1]
-- **生SSDストレージ容量:** 約1.1 PB（144基 × Kioxia XD8 7.68 TB E1.S NVMe SSD） (時点 2026-11-26) [1]
-- **ソフトウェア層と粒度:** NVIDIA SCADA（Scaled Accelerated Data Access）、512バイトの細粒度アクセス (時点 2026-11-27) [5]
-- **ベンダーが示す対象規模:** 2兆ベクトル規模のデータベースを処理できる可能性 (時点 2026-11-26) [1]
+- **AIサーバーにおける役割:** SSDを用いて利用可能なGPUメモリを拡張する（HBMを置き換えるものではない） (時点 2026-12-28) [4]
+- **NVIDIAソフトウェア:** SCADA（Scaled Accelerated Data Access）、512バイトの細粒度読み取り (時点 2026-12-28) [2]
+- **2026年11月のラック実証:** GB200 NVL72上にキオクシア製XD8 7.68 TB SSDを144台搭載（計算値1,105.92 TB、約1.1 PB） (時点 2026-11-25) [2]
+- **Storage-Next参加企業:** ストレージ、フラッシュメモリ、コントローラー関連の40社以上 (時点 2026-08-19) [7]
+- **専用SSDのロードマップ:** キオクシアのGP1は選定パートナーとテスト中、GP2の評価サンプルは2027年末までに提供予定 (時点 2026-11-27) [4]
 
 ## ファクトシート
 
-- **アーキテクチャの種類:** NVMe SSDで拡張された実効GPUメモリ層 [1]
-- **協業企業:** キオクシア株式会社（Kioxia Corporation）およびNVIDIA [1]
-- **ラックシステム:** NVIDIA GB200 NVL72（サーバーノード18台） [4]
-- **SSDハードウェア:** 144基のKioxia XD8 Series 7.68 TB EDSFF E1.S NVMe SSD（生容量約1.1 PB） [6]
-- **ソフトウェア・フレームワーク:** NVIDIA SCADA（Scaled Accelerated Data Access）/ Storage-Nextイニシアチブ [1]
-- **HBMに対する役割:** HBM容量の制約を補うものであり、搭載済みのHBMを置き換えるものではない [5]
+- **概念:** SSD拡張GPUメモリ（SSD-backed GPU memory） [2]
+- **補完対象の主メモリ:** 広帯域メモリ（HBM: High-Bandwidth Memory） [2]
+- **中核ソフトウェアフレームワーク:** NVIDIA SCADA (Scaled Accelerated Data Access) [2]
+- **業界イニシアチブ:** NVIDIA Storage-Next（2026年8月時点で40社以上が参加） (時点 2026-08-19) [7]
+- **読み取りブロックサイズ:** 512バイト（一般的なNVMeの読み取りは4 KB） [6]
+- **2026年11月のデモ容量:** 7.68 TB SSD × 144台（物理容量で約1.1 PB、計算値1,105.92 TB） (時点 2026-11-25) [2]
+- **専用SSDの例:** キオクシア GP1（最大1,000万IOPS）、GP2（1,800万IOPS超） (時点 2026-11-27) [4]
+- **商用化状況:** 概念実証（PoC）およびパートナーテスト段階、発売日未発表 (時点 2026-12-28) [4]
 
-## AIシステムがHBMを超えてGPUメモリを拡張する理由
+## SSD拡張GPUメモリの概要とAIサーバーにおける必要性
 
-現代のAIサーバーは、GPUを高帯域幅メモリ（HBM）と組み合わせて搭載している。HBMの物理容量によって、ラックがメモリ上に直接保持できるデータ量が制約される。[1][5] AIデータセットやベクトルデータベースが大規模化するにつれ、HBMのみで処理しようとすると、ワークロードはより小さなチャンクに分割され、GPUメモリと低速なストレージ層との間で繰り返し移動させられることになる。[1]
+SSD拡張GPUメモリを用いると、AIサーバーは大規模なデータセットをソリッドステートドライブ（SSD）に保持し、GPUは必要な小さなデータ片をそれらのドライブから直接読み取ることができる。[1][2] 現代のAIアクセラレータは、次世代の[HBM4E](https://mimirwiki.com/ja/wiki/hbm4e)のようにGPUのすぐ横に積層された非常に高速なメモリチップである**広帯域メモリ（HBM）**に依存している一方、大型サーバーは[3D NANDフラッシュ](https://mimirwiki.com/ja/wiki/3d-nand-flash)で構築された低速なストレージに数テラバイトのデータを保持している。[2][4]
 
-SSD搭載GPUメモリ拡張は、高密度のエンタープライズ向けNVMeフラッシュ・ドライブと細粒度のGPUデータアクセス・ソフトウェアを組み合わせることで、このボトルネックに対処する。これにより、容量負荷の大きい作業データセットの部分をSSDが受け持つ一方、HBMは超高速な演算用メモリとしての役割を引き続き担う。[1][5]
+AIモデルがより長い入力を処理し、巨大な知識ベースを検索するようになるにつれて、データセットのサイズがHBMやシステムDRAM単体に収まる容量を超えることが多くなっている。[2][7] HBM内部だけで処理を完結させようとすると、ソフトウェアはジョブを小さな塊に分割し、高速メモリと低速ストレージの間でデータを繰り返し往復させなければならない。[2] TrendForceが日本経済新聞の報道を引用して伝えたところによると、フラッシュストレージよりもHBMの方がはるかに高速であるため、SSD拡張GPUメモリはHBMを廃止することなく、容量負担の一部をSSDに肩代わりさせる仕組みとなっている。[4]
 
-## 2026年11月のキオクシアとNVIDIAの概念実証における1.1 PBという数値の意味
+## NVIDIA SCADAの仕組みとGPUDirect Storageとの比較
 
-2026年11月25日から27日にかけて、キオクシアは、北米（11月25日）、日本（11月26日）、欧州（11月27日）の各地域向けにプレスリリースを公表した。これらは、NVIDIAのStorage-Nextイニシアチブの下で行われた、NVIDIAとの単一の共同概念実証を詳述するものである。[1][2][3]
+従来のサーバーでは、GPUからのストレージ要求は中央演算処理装置（CPU）、オペレーティングシステムのファイルシステム、およびCPUメモリを経由してからSSDに到達する。[7][8] [NVIDIA](https://mimirwiki.com/ja/wiki/nvidia)はこの経路を短縮するために、互いに関連する2つのソフトウェア手法を採用している。**GPUDirect Storage (GDS)** と、2026年8月のFuture of Memory and Storage（FMS 2026）カンファレンスにて `cuFile` のオープンソース化とともに正式発表された **SCADA (Scaled Accelerated Data Access)** である。[7][8]
 
-| PoC構成要素 | 仕様 | 重要な区別 |
+| 特徴 | GPUDirect Storage (GDS) | NVIDIA SCADA | 出典 |
+| --- | --- | --- | --- |
+| データ経路 | CPUのバウンスバッファを省略し、ストレージとGPUメモリ間をダイレクトメモリアクセス経路で接続 | リクエストごとにCPUやファイルシステムを経由せず、GPUがストレージの読み取りを直接開始・管理 | [7][8] |
+| 読み取り粒度 | 標準的なファイルおよびブロックI/O転送 | GPUが必要な断片のみを取得できるよう細分化された512バイト単位の読み取り | [2][6][8] |
+| 主な目的 | ストレージ転送時の帯域幅ボトルネックの解消とCPU負荷の軽減 | SSD上のデータに高いランダム読み取り速度でアクセスし、拡張メモリとしてGPUに利用させる | [2][7][8] |
+
+**512バイト**単位での読み取りが重要になるのは、データセンター向けの標準的なNVMe SSDが通常4キロバイトのブロック単位で読み取りを行うため、AIタスクがごく小さな参照しか必要としない場合にバス帯域幅が無駄になるからである。[6] FMS 2026において、Micronは44台のMicron 9650 PCIe 6.0 SSD（PCIeはサーバー内部の高速データレーン）を3基のBroadcom製スイッチ経由で3基のNVIDIA H100 GPUに接続するSCADAのデモンストレーションを実施し、単一サーバーで512バイトのランダム読み取りにおいて約2億3,000万**IOPS**（1秒あたりの入出力操作数、ドライブが毎秒処理できる小さな読み取りの回数を示す指標）を達成した。[7]
+
+## 2026年11月のキオクシアとNVIDIAによるラックスケール実証
+
+2026年11月25日および26日、キオクシアとNVIDIAは、18台のサーバーノードにわたって36基のGrace CPUと72基のBlackwell GPUを接続する **NVIDIA GB200 NVL72** ラック上で、NVIDIA SCADAソフトウェアとキオクシアのXD8シリーズNVMe SSDを組み合わせたラックスケールの概念実証（PoC）デモンストレーションを発表した。[1][2][3]
+
+| 項目 | 実証仕様 | 出典 |
 | --- | --- | --- |
-| ラックアーキテクチャ | NVIDIA GB200 NVL72（サーバーノード18台） | ラック規模のAIサーバー基盤 |
-| SSDアレイ | 144基のKioxia XD8 Series 7.68 TB E1.S NVMe SSD | 約1.1 PBは生のSSDストレージ容量であり、搭載HBMではない |
-| アクセス・ソフトウェア | NVIDIA SCADA（Scaled Accelerated Data Access） | 512バイトの細粒度データ要求に対応 |
-| 対象ワークロード | 2兆ベクトルのデータベース | ベンダーが示す処理規模の可能性 |
+| サーバープラットフォーム | NVIDIA GB200 NVL72ラック（18サーバーノード、72 Blackwell GPU） | [2][3] |
+| SSDハードウェア | キオクシア XD8シリーズ 7.68 TB E1.S NVMe SSD × 144台（ノードあたり8台） | [2] |
+| SSD物理容量（ラック全体） | 発表値で約1.1 PB（144 × 7.68 TBによる計算値は1,105.92 TB） | [2] |
+| SSD物理容量（ノードあたり） | 発表値で約60 TB弱（8 × 7.68 TBによる計算値は61.44 TB） | [2] |
+| ソフトウェアおよびアクセス単位 | NVIDIA SCADAソフトウェア、512バイト読み取り | [2] |
+| 示された目標規模 | アーキテクチャ全体で2兆個の512バイトベクトルをサポートできる潜在能力 | [1][2] |
 
-約1.1 PBという容量指標は、搭載HBM容量ではなく、144基のEDSFF E1.S NVMe SSD（OCP Datacenter NVMe SSD仕様に準拠して設計され、1ドライブあたり最大7.68 TB）の生ストレージ容量の合計を表す。[1][5][6]
+両社はこの取り組みを技術的な可能性を示す概念実証デモンストレーションと位置づけており、SCADAおよびStorage-Nextアーキテクチャの技術的実現可能性と性能の評価に引き続き取り組んでいると述べた。[1][2] 2兆ベクトルという数値は、クエリ速度の完了したベンチマーク結果ではなく、同アーキテクチャがサポートし得る容量規模を表すものであり、キオクシアがGPUあたりの利用可能容量、検索レイテンシ、スループット指標、および商用リリース日程を公表していないことをTrendForceは指摘している。[2][4]
 
-## NVIDIA SCADAと512バイトの細粒度GPUアクセス
+## SSD拡張GPUメモリに適したAIワークロード
 
-従来のストレージ経路では、AIワークロードがごく小さなレコードしか必要としない場合でも大きなブロックを取得するため、帯域幅が無駄になる。[5] キオクシアおよびTrendForceの報道によれば、NVIDIAのScaled Accelerated Data Access（SCADA）ライブラリにより、GPUはNVMe SSDに対して512バイト単位で直接データを要求できる。これにより、大規模なベクトルデータベースや同様の知識集約型AIワークロードに必要な部分だけを取得できるという。[1][5]
+SSD拡張GPUメモリは、HBM単体では収まりきらない大規模データセットに対して膨大な数の小さなランダム参照を発生させる、データ集約型のAI推論ワークロードを対象としている。[2][6][7]
 
-## 2026年11月時点で未検証の遅延と商用化
+- **ベクトルデータベース**: AI検索システムはテキストや画像の意味を**ベクトル**（数値のリスト）として保存し、検索拡張生成（RAG）の際に一致する項目を取得する。キオクシアとNVIDIAは、数兆規模のベクトルデータベースを主なターゲットとして挙げている。[1][2][7]
+- **グラフニューラルネットワーク (GNN)**: 接続された点と線として表現される関係性を分析するAIモデルであり、GPUメモリを超える可能性のある大規模な連結データセットを走査する必要がある。[1][2]
+- **長文コンテキストおよびエージェント型AI向けのKVキャッシュ**: 会話中、AIモデルは以前の単語を再計算しなくて済むよう、**キー・バリュー（KV）キャッシュ**と呼ばれる中間計算値を保持する。コンテキストウィンドウが数百万トークンに拡大し、多数のAIエージェントが同時に動作するようになると、KVキャッシュはHBMやDRAMからあふれ出し、NVIDIAのContext Memory Storage（CMX）やキオクシアのCM9 SSDといった高耐久フラッシュ階層へと格納される。[5][6][7]
 
-2026年11月28日時点で、キオクシアとNVIDIAの協業は概念実証のデモンストレーションである。本番環境での遅延値、エンドツーエンドのアプリケーション・ベンチマーク、商用提供の時期は公表されていない。[1][5]
+## Storage-NextイニシアチブとGPUアクセス専用SSD
+
+従来のサーバーストレージではなくGPU主導の小さな読み取りに最適化されたドライブを構築するため、NVIDIAは **Storage-Next** と呼ばれる協業を主導しており、2026年8月時点でDDN、キオクシア、Micronなど40社以上のストレージ、フラッシュメモリ、コントローラーベンダーが参加している。[5][7] キオクシアによる関連エンタープライズSSDの開発については、[Kioxia Leo SSD](https://mimirwiki.com/ja/wiki/kioxia-leo-ssd)でも扱われている。
+
+- **キオクシア GPシリーズの発表（2026年3月16日）**: キオクシアは、GPU主導の512バイト読み取り向けにストレージクラスメモリ「XL-FLASH」を採用した「Super High IOPS」のGPシリーズを発表し、発表時点で2026年末までに選定顧客へ評価サンプルを届けるとした。[5]
+- **GP1（2026年8月）**: 第2世代XL-FLASHとPCIe 6.0を採用してFMS 2026で公開されたGP1は、SSDあたり最大1,000万のランダム読み取りIOPSを実現する。[7] TrendForceは2026年11月、キオクシアが概念実証テスト向けに選定パートナーへのGP1試作品の供給を開始したと報じた。[4]
+- **GP2（2026年11月26日）**: 第3世代XL-FLASHを採用したGP2は、GP1の約2倍にあたる1,800万超のランダム読み取りIOPSを実現し、2027年末までに選定顧客向けの評価サンプル提供が計画されている。[4]
+- **2028年の目標**: TrendForceの報道によると、キオクシアはPCIe 7.0、第3世代XL-FLASH、および改良型コントローラーを組み合わせた次世代GPシリーズSSDにより、2028年に最大1億のランダム読み取りIOPS達成を目指している。[4]
+- **KVキャッシュ向けCM9**: GPシリーズと並行して、キオクシアはKVキャッシュ保存向けにPCIe 5.0対応のCM9 SSD（25.6 TB、1日あたり3回のドライブ書き換え耐性［3 DWPD］）を発表しており、2026年第3四半期にサンプル出荷を開始する予定としている。[5][6]
 
 ## よくある質問
 
-### SSD搭載GPUメモリ拡張とは何か？
+### SSD拡張GPUメモリとは何ですか？
 
-エンタープライズ向けNVMe SSDと細粒度のGPUデータアクセス・ソフトウェアを組み合わせ、GPUラックがアドレスできる実効データセット空間を、HBM容量の制約を超えて拡張するアーキテクチャである。 [1][5]
+AIサーバー内のGPUが、自身の高速メモリ（HBM）がいっぱいになった際に、ソリッドステートドライブ（SSD）から512バイトという小さな単位でデータを直接読み取る仕組みです。超大規模なベクトルデータベースの検索、グラフニューラルネットワーク、およびAIモデルが長い会話の中で使用するKVキャッシュの保存向けに開発が進められています。 [1][2][6]
 
-### キオクシアとNVIDIAのデモンストレーションにおける1.1 PBとは、どのような容量か？
+### SSD拡張GPUメモリはHBMを置き換えるものですか？
 
-約1.1 PBという数値は、NVIDIA GB200 NVL72ラックに搭載された144基のKioxia XD8 Series 7.68 TB E1.S NVMe SSDの生のフラッシュ・ストレージ容量である。搭載HBM容量ではなく、HBMの必要性をなくすものでもない。 [1][5][6]
+いいえ。HBMは引き続きGPUの隣に配置されて最も高速な処理を担い、SSDはHBMに収まりきらない大規模なデータセットを保持します。 [2][4]
 
-### NVIDIA SCADAはSSD上のデータにどのようにアクセスするか？
+### NVIDIA SCADAとは何ですか？
 
-NVIDIAのScaled Accelerated Data Access（SCADA）ソフトウェア・ライブラリにより、GPUはNVMe SSDに対して細粒度の512バイト単位のデータ要求を発行できる。これにより、ベクトルデータベースなどの大規模データセットのうち必要な部分だけを取得できる。 [1][5]
+NVIDIA SCADA（Scaled Accelerated Data Access）は2026年8月に発表されたソフトウェアフレームワークで、リクエストごとにCPUやファイルシステムを経由することなく、GPUがNVMe SSDからの細粒度な512バイト読み取りを直接開始・管理できるようにするものです。略称は同じですが、産業用のSCADA制御システムとは無関係です。 [2][7]
 
-### 本番環境の遅延ベンチマークや商用リリース日は利用可能か？
+### NVIDIA SCADAはGPUDirect Storageとどう違うのですか？
 
-いいえ。2026年11月28日時点で、キオクシアとNVIDIAはこれを概念実証のデモンストレーションとして提示しており、本番サービスの遅延値や商用化スケジュールは公表していない。 [1][5]
+GPUDirect Storageは、ストレージとGPUメモリの間に直接のデータ経路を作ることで、CPUメモリ上での一時的な中継を省略します。SCADAはそれをさらに進め、GPU自体が512バイトの微小なストレージ読み取りを直接開始・管理できるようにすることで、リクエストごとのCPUやファイルシステムによる処理をバイパスします。 [7][8]
+
+### キオクシアとNVIDIAはSSD拡張GPUメモリで何を実証したのですか？
+
+2026年11月、キオクシアとNVIDIAは、NVIDIA GB200 NVL72ラック（18サーバーノード）に144台のキオクシア製XD8 7.68 TB SSD（物理容量で約1.1ペタバイト、計算値1,105.92 TB）とSCADAソフトウェアを組み合わせた概念実証を行いました。この実証では2兆個の512バイトベクトルをサポートできる可能性が示され、両社は引き続き実現可能性と性能の評価を進めています。 [1][2][4]
+
+### SSD拡張GPUメモリ向けに作られたSSDはいつ入手可能になりますか？
+
+キオクシアは2026年11月時点で、すでに選定パートナーへテスト用にGP1試作品（最大1,000万IOPS）の供給を開始しており、2027年末までに選定顧客へGP2の評価サンプル（1,800万IOPS超）を提供する計画です。2028年には1億IOPSを目標とする次世代GPシリーズドライブが目指されていますが、一般小売や広範な商用発売の日程は公表されていません。 [4][5][7]
 
 ## 引用できる文
 
-- 2026年11月25日から27日の地域発表で、キオクシアとNVIDIAは、NVIDIA GB200 NVL72ラック、144基のKioxia XD8 7.68 TB E1.S NVMe SSD（生SSD容量約1.1 PB）、およびNVIDIA SCADAソフトウェアを組み合わせたラック規模の概念実証を公表した。 [1][2][3][4]
-- 約1.1 PBという数値は、搭載HBM容量ではなく、HBMを補完する生のNVMe SSDストレージ容量を表す。 [1][5]
-- NVIDIA SCADAは、NVMe SSDに対する512バイトの細粒度データアクセスに対応しており、2兆ベクトルのデータベースなどのワークロードを対象としている。 [1][5]
-- Kioxia XD8 Series SSDは、EDSFF E1.S形状とOCP Datacenter NVMe SSD仕様に準拠し、容量は最大7.68 TBである。 [6]
+- SSD拡張GPUメモリは、AIサーバーのGPUがNVMe SSDから512バイト単位でデータを直接読み取ることを可能にし、HBMを廃止することなく実効メモリ容量を拡張する。 [2][4]
+- NVIDIAは2026年8月のFMS 2026において、GPUがリクエストごとにCPUやファイルシステムを経由せずストレージの読み取りを直接開始・管理できるようにするSCADA（Scaled Accelerated Data Access）を正式発表した。 [7]
+- 2026年11月の概念実証において、キオクシアとNVIDIAはNVIDIA GB200 NVL72ラック（18サーバーノード）に144台のキオクシア製XD8 7.68 TB SSDを搭載し、約1.1 PBの物理容量（計算値1,105.92 TB）を実現するとともに、2兆個の512バイトベクトルをサポートできる潜在能力を示した。 [1][2]
+- FMS 2026において、Micronは44台のMicron 9650 PCIe 6.0 SSDと3基のNVIDIA H100 GPUでNVIDIA SCADAを稼働させ、単一サーバーから約2億3,000万の512バイト・ランダム読み取りIOPSを達成した。 [7]
+- GPU直結型SSDに向けたNVIDIAのStorage-Nextイニシアチブには、2026年8月時点でストレージ、フラッシュ、コントローラー関連の40社以上が参加していた。 [7]
+- キオクシアは2026年8月にPCIe 6.0対応のGP1 SSD（ランダム読み取り最大1,000万IOPS）を、2026年11月26日にGP2 SSD（1,800万IOPS超、2027年末までに評価サンプル提供予定）を公開した。 [4][7]
+- TrendForceは、キオクシアがPCIe 7.0対応のGPシリーズSSDで2028年に最大1億のランダム読み取りIOPS達成を目指していること、またキオクシアとNVIDIAのラック試験は技術検証段階にありレイテンシ指標や商用化日程は未公表であることを報じた。 [4]
 
 ## 年表
 
-- 2026-11-25: キオクシア・アメリカが、キオクシアとNVIDIAによるラック規模のSSD搭載GPUメモリ拡張の概念実証を共同で発表する。 [2]
-- 2026-11-26: キオクシア株式会社（日本）が、144基のXD8 SSDとNVIDIA SCADAを詳述する対応発表を公表する。 [1]
-- 2026-11-27: キオクシア・ヨーロッパが、1.1 PBのPoCテストに関する地域リリースと、TrendForceの報道を公表する。 [3][5]
+- 2026-03-16: キオクシアがNVIDIA Storage-Nextのもと、GPU主導の512バイトAIワークロード向けに「Super High IOPS」を掲げるGPシリーズSSDを発表し、2026年末までの初期評価サンプル提供を目標とした。 [5]
+- 2026-08: FMS 2026において、NVIDIAがSCADAを発表してStorage-Nextを40社超に拡大し、キオクシアが1,000万IOPSのGP1 SSDを公開、Micronが単一サーバーで約2億3,000万の512バイトIOPSを実証した。 [7]
+- 2026-11-25: キオクシアとNVIDIAが144台のXD8 SSD（約1.1 PB）を用いたGB200 NVL72ラックの概念実証を発表し、2兆ベクトルをサポートできる可能性を示した。 [1][2]
+- 2026-11-26: キオクシアが1,800万超のランダム読み取りIOPSを実現するGP2 SSDを公開し、2027年末までに選定顧客向けの評価サンプル提供を計画していると発表した。 [4]
 
 ## 出典
 
-1. Kioxia SSDs and NVIDIA SCADA Software Demonstrate Potential Memory Space Expansion Beyond 1 PB and Processing of 2 Trillion Vectors. Kioxia Corporation (Japan). 公開 2026-11-26. https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html (閲覧 2026-11-28; tier 3: official site)
-2. Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth GPU Memory Capacity. Kioxia America. 公開 2026-11-25. https://americas.kioxia.com/en-ca/business/news/2026/ssd-20261125-1.html (閲覧 2026-11-28; tier 3: official site)
-3. Kioxia Europe Press Release on Kioxia-NVIDIA GPU Memory Expansion Collaboration. Kioxia Europe. 公開 2026-11-27. https://europe.kioxia.com/content/dam/kioxia/en-europe/business/news/2026/asset/KIE_PR_20261127-1_EN.pdf (閲覧 2026-11-28; tier 3: official site)
-4. NVIDIA GB200 NVL72. NVIDIA. https://www.nvidia.com/en-us/data-center/gb200-nvl72/ (閲覧 2026-11-28; tier 3: official site)
-5. Kioxia, NVIDIA Begin 1.1 PB SSD-Based GPU Memory Expansion Tests to Address HBM Capacity Limits. TrendForce. 公開 2026-11-27. https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits/ (閲覧 2026-11-28; tier 2: academic or news)
-6. KIOXIA XD8 Series Data Center NVMe SSDs. Kioxia Corporation. https://www.kioxia.com/en-jp/business/ssd/data-center-ssd/xd8.html (閲覧 2026-11-28; tier 3: official site)
+1. Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs - KIOXIA Japan. Kioxia Corporation. 公開 2026-11-26. https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html (閲覧 2026-12-28; tier 3: official site)
+2. Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs - KIOXIA America. Kioxia America. 公開 2026-11-25. https://americas.kioxia.com/en-us/business/news/2026/ssd-20261125-1.html (閲覧 2026-12-28; tier 3: official site)
+3. GB200 NVL72 - NVIDIA. NVIDIA. https://www.nvidia.com/en-us/data-center/gb200-nvl72/ (閲覧 2026-12-28; tier 3: official site)
+4. [News] Kioxia, NVIDIA Begin 1.1 PB SSD-Based GPU Memory Expansion Tests to Address HBM Capacity Limits. TrendForce. 公開 2026-11-27. https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits/ (閲覧 2026-12-28; tier 2: academic or news)
+5. KIOXIA Announces New SSD Model Optimized for AI GPU-Initiated Workloads. Kioxia America. 公開 2026-03-16. https://americas.kioxia.com/en-us/business/news/2026/ssd-20260316-1.html (閲覧 2026-12-28; tier 3: official site)
+6. KIOXIA GP Series and CM9 Launched for the Era of Agentic AI Storage - ServeTheHome. ServeTheHome. 公開 2026-03-18. https://www.servethehome.com/kioxia-gp-series-and-cm9-launched-for-the-era-of-agentic-ai-storage/ (閲覧 2026-12-28; tier 2: academic or news)
+7. FMS 2026: AI Moving Boundaries Between Memory & Storage - NAND Research. NAND Research. 公開 2026-08-19. https://nand-research.com/fms-2026-ai-moving-boundaries-between-memory-storage/ (閲覧 2026-12-28; tier 2: academic or news)
+8. Overview Guide - GPUDirect Storage Overview Guide. NVIDIA. 公開 2026-11-17. https://docs.nvidia.com/gpudirect-storage/overview-guide/index.html (閲覧 2026-12-28; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "SSD搭載GPUメモリ拡張." 版 d9750842, 2026-11-28. https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory
+Mimirwiki. "SSD拡張GPUメモリ." 版 69312716, 2026-12-28. https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory](https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory)

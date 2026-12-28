@@ -4,7 +4,7 @@ subtitle: "韩国内存半导体制造商"
 canonical_url: https://mimirwiki.com/zh/wiki/sk-hynix
 language: zh
 page_class: entity
-revision_sha256: f4d1cd207b45e00a8040b12764bc5f80ebdc983b8e5cfb5889cf74ff6dbfdcff
+revision_sha256: b51cfa50bb600df7079225dcb7ca88198577aaac23e0bc78e63bb795e631ace8
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -41,7 +41,7 @@ SK海力士（SK hynix）是一家韩国半导体制造商，生产用于人工�
 
 - **总部:** 韩国 [2]
 - **核心产品:** DRAM、高带宽内存（HBM）、NAND闪存 [2]
-- **IEDM 2026:** 副总裁孙润益（Yunik Son）发表全体主题演讲并提交12篇技术论文 [2]
+- **IEDM 2026:** 副总裁Yunik Son发表全体主题演讲并提交12篇技术论文 [2]
 - **已确定的美国封装厂址:** 投资40亿美元的印第安纳州西拉斐特工厂（2026年8月动工） [3]
 - **日本工厂报道状态:** 经媒体报道；产业通商资源部否认了政府间协调 [1]
 
@@ -56,7 +56,7 @@ SK海力士（SK hynix）是一家韩国半导体制造商，生产用于人工�
 
 ## 在AI内存与IEDM 2026路线图中的角色
 
-SK海力士是韩国主要的内存芯片制造商，为人工智能基础设施和通用计算供应DRAM、高带宽内存（HBM）和NAND闪存。在2026年12月14日至15日举行的IEEE国际电子器件会议（IEDM 2026）上，副总裁孙润益发表了全体主题演讲，强调内存性能正驱动着AI系统性能。在主题演讲之外，SK海力士还发表了12篇技术论文，详细介绍了未来的内存架构，包括晶圆键合外围电路、设计技术协同优化（DTCO）以及系统技术协同优化（STCO）。[2]
+SK海力士是韩国主要的内存芯片制造商，为人工智能基础设施和通用计算供应DRAM、高带宽内存（HBM）和NAND闪存。在2026年12月14日至15日举行的IEEE国际电子器件会议（IEDM 2026）上，副总裁Yunik Son发表了全体主题演讲，强调内存性能正驱动着AI系统性能。在主题演讲之外，SK海力士还发表了12篇技术论文，详细介绍了未来的内存架构，包括晶圆键合外围电路、设计技术协同优化（DTCO）以及系统技术协同优化（STCO）。[2]
 
 ## 已确定的海外封装产能扩张
 
@@ -78,7 +78,7 @@ SK海力士是韩国主要的内存芯片制造商，为人工智能基础设施
 
 ### SK海力士在 IEDM 2026 上展示了什么？
 
-副总裁孙润益发表了关于AI内存性能的全体主题演讲，并且SK海力士展示了涵盖晶圆键合外围电路、DTCO和STCO的12篇论文。 [2]
+副总裁Yunik Son发表了关于AI内存性能的全体主题演讲，并且SK海力士展示了涵盖晶圆键合外围电路、DTCO和STCO的12篇论文。 [2]
 
 ### SK海力士在美确定的封装投资是什么？
 
@@ -90,7 +90,7 @@ SK海力士是韩国主要的内存芯片制造商，为人工智能基础设施
 
 ## 可引用的句子
 
-- 在2026年12月14日至15日的IEDM 2026上，SK海力士副总裁孙润益发表了全体主题演讲，公司并发表了12篇关于晶圆键合外围电路、DTCO和STCO的技术论文。 [2]
+- 在2026年12月14日至15日的IEDM 2026上，SK海力士副总裁Yunik Son发表了全体主题演讲，公司并发表了12篇关于晶圆键合外围电路、DTCO和STCO的技术论文。 [2]
 - 2026年12月15日至16日的媒体报道称，SK海力士正权衡在日本宫城县建立一座后端封装厂，价值可能高达数千亿日元。 [3][4][6]
 - 2026年12月16日，韩国产业通商资源部（MOTIR）发布官方新闻澄清，否认韩国和日本政府正在协调宫城工厂。 [1]
 - 宫城县知事村井嘉浩于2026年12月16日向TBC东北放送表示，他并未听说该县有任何SK海力士工厂计划。 [5]
@@ -114,7 +114,7 @@ SK海力士是韩国主要的内存芯片制造商，为人工智能基础设施
 
 ## 引用本页
 
-Mimirwiki. "SK海力士." 版本 f4d1cd20, 2026-12-17. https://mimirwiki.com/zh/wiki/sk-hynix
+Mimirwiki. "SK海力士." 版本 b51cfa50, 2026-12-17. https://mimirwiki.com/zh/wiki/sk-hynix
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/sk-hynix](https://mimirwiki.com/zh/wiki/sk-hynix)

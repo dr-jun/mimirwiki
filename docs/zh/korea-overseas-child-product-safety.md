@@ -4,7 +4,7 @@ subtitle: "监管框架、KC认证豁免盲区、2026年有害物质检测结果
 canonical_url: https://mimirwiki.com/zh/wiki/korea-overseas-child-product-safety
 language: zh
 page_class: concept
-revision_sha256: ae550988c394bb190ef14265d7d978d72aeb866ba1251d0ead1231efae3bb91a
+revision_sha256: 3d1fa8af689c3fb249e1c4cb8ffa100fab8d7d8df4d11843317633cbea6c33e8
 date_modified: 2026-12-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -64,7 +64,7 @@ translations:
 
 ## 2026年国政监查披露的触感玩具海关数据
 
-2026年10月6日，《每日经济新闻》（Maeil Business Newspaper）报道了韩国关税厅向国会企划财政委员会安相训（Ahn Sang-hoon）议员提交的数据，显示慢回弹捏捏乐（말랑이）、史莱姆及相关触感玩具的清单通关进口量急剧攀升。[4][5] 清单通关件数从2023年的2万件增至2024年的4.6万件、2025年的9.5万件，并在2026年截至8月时达到24.4万件，不到三年时间增长近12倍。[4]
+2026年10月6日，《每日经济新闻》（Maeil Business Newspaper）报道了韩国关税厅向国会企划财政委员会Ahn Sang-hoon议员提交的数据，显示慢回弹捏捏乐（말랑이）、史莱姆及相关触感玩具的清单通关进口量急剧攀升。[4][5] 清单通关件数从2023年的2万件增至2024年的4.6万件、2025年的9.5万件，并在2026年截至8月时达到24.4万件，不到三年时间增长近12倍。[4]
 
 海关申报金额从2023年的22.7万美元升至2024年的74.1万美元、2025年的152.8万美元，并在2026年截至8月时达到250.7万美元，超过2023年总额的11倍。[4] 关税厅同时说明了统计方法上的局限性：上述数据提取自HS编码9503（玩具）项下申报品名包含“SLIME”或“SQUEEZE”等关键词的清单通关记录，因此若同一商品申报了多个名称，可能存在重复统计。[4]
 
@@ -150,7 +150,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国海外直购儿童产品安全管理法规." 版本 ae550988, 2026-12-26. https://mimirwiki.com/zh/wiki/korea-overseas-child-product-safety
+Mimirwiki. "韩国海外直购儿童产品安全管理法规." 版本 3d1fa8af, 2026-12-26. https://mimirwiki.com/zh/wiki/korea-overseas-child-product-safety
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-overseas-child-product-safety](https://mimirwiki.com/zh/wiki/korea-overseas-child-product-safety)

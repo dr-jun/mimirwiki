@@ -4,7 +4,7 @@ subtitle: "旨在将药品上市许可与生产设施分离的韩国《药事法
 canonical_url: https://mimirwiki.com/zh/wiki/korea-mah-system
 language: zh
 page_class: concept
-revision_sha256: d8e0e94408c018bf3158a268db16624b860890d23d7aeacd91203212f41da03f
+revision_sha256: 5811073afc338f121ff71e3cab150e64b7ac716c7311b6435c1246972bfb0a3f
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -66,7 +66,7 @@ translations:
 
 ## 背景与2025年9月生物创新论坛
 
-2025年9月5日，在一场总统主持的生物创新论坛（Bio Innovation Forum）上，这一改革呼声重新回到公众视野 [8]。据Hitnews报道，Alteogen副总裁李荣弼（Lee Young-pil）直接提出了该问题，指出无实体工厂、专注于研发的生物技术企业在原料药、制剂和包装阶段分由多家CMO承担时面临责任划分不清的问题，且尽管投资建设了内部实验室，仍无法运行自身的质量体系以进行国内放行 [8]。在该论坛上，MFDS处长吴裕耕（Oh Yoo-kyung）回应称研发企业可以注册为检验检测机构，但业内观察人士指出，仅靠该项注册只能涵盖检验环节，无法涵盖最终批次放行批准 [8]。
+2025年9月5日，在一场总统主持的生物创新论坛（Bio Innovation Forum）上，这一改革呼声重新回到公众视野 [8]。据Hitnews报道，Alteogen副总裁Lee Young-pil直接提出了该问题，指出无实体工厂、专注于研发的生物技术企业在原料药、制剂和包装阶段分由多家CMO承担时面临责任划分不清的问题，且尽管投资建设了内部实验室，仍无法运行自身的质量体系以进行国内放行 [8]。在该论坛上，MFDS处长Oh Yoo-kyung回应称研发企业可以注册为检验检测机构，但业内观察人士指出，仅靠该项注册只能涵盖检验环节，无法涵盖最终批次放行批准 [8]。
 
 此后，MFDS委托东国大学产学协力团开展了题为《生物医药品委托制造销售业制度改善方案研究》（바이오의약품 위탁제조판매업 제도 개선 방안 연구）的课题 [5][6]。相关报道还援引了该研究中收集到的常见运营障碍，包括CMO因多场地质量责任不明而拒绝承接合同，以及研发企业尽管拥有内部实验室，每年仍需花费数十亿韩元用于外部检验 [5][6][7]。
 
@@ -82,7 +82,7 @@ translations:
 | 检验再外包 | 未设立由研发企业主导的MAH放行体制 [5] | 选择直接检验的研发企业禁止将检验再次外包；违规或伪造报告将面临最高级别处罚 [5][6] |
 | 研发企业单独最终放行 | 现行解释下不允许 [8] | 推迟作为中长期课题，需进行更广泛的法律修订 [5][7] |
 
-参与该研究评审的韩国生物医药产业协会（Korea Biomedicine Industry Association）理事崔正敏（Choi Jung-min）向韩联社表示，该报告提供了涵盖法律条文、表格及行政处罚的逐条修订草案，可作为未来立法审议的基础材料 [5]。Biobook Media还指出业内存在担忧，认为维护内部分析设备、合格人员及数据完整性体系，一旦发生差错，可能给规模较小或处于早期阶段的生物技术企业带来较高风险 [6]。
+参与该研究评审的韩国生物医药产业协会（Korea Biomedicine Industry Association）理事Choi Jung-min向韩联社表示，该报告提供了涵盖法律条文、表格及行政处罚的逐条修订草案，可作为未来立法审议的基础材料 [5]。Biobook Media还指出业内存在担忧，认为维护内部分析设备、合格人员及数据完整性体系，一旦发生差错，可能给规模较小或处于早期阶段的生物技术企业带来较高风险 [6]。
 
 ## 与欧盟、日本及美国框架的比较
 
@@ -131,7 +131,7 @@ translations:
 
 ## 时间线
 
-- 2025-09-05: Alteogen副总裁李荣弼在总统主持的生物创新论坛上提出研发企业缺乏质量控制及放行权限的问题。 [8]
+- 2025-09-05: Alteogen副总裁Lee Young-pil在总统主持的生物创新论坛上提出研发企业缺乏质量控制及放行权限的问题。 [8]
 - 2026-11: 东国大学产学协力团完成受MFDS委托的研究，提出过渡性的《药事法》修订建议。 [5][6]
 - 2026-12-23: 《药事法》（第21963号法律，2026年9月22日修订）正式施行，维持了原有的第31条委托制造销售框架。 [1]
 - 2026-12-24: 韩国媒体报道了2026年11月已完成研究报告的内容；目前尚无政策采纳或修正案提交得到确认。 [5][6][7]
@@ -149,7 +149,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "上市许可持有人制度（韩国）." 版本 d8e0e944, 2026-12-24. https://mimirwiki.com/zh/wiki/korea-mah-system
+Mimirwiki. "上市许可持有人制度（韩国）." 版本 5811073a, 2026-12-24. https://mimirwiki.com/zh/wiki/korea-mah-system
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-mah-system](https://mimirwiki.com/zh/wiki/korea-mah-system)

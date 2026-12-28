@@ -4,7 +4,7 @@ subtitle: "韩国首个十年期法定循环经济规划（2027年至2036年）"
 canonical_url: https://mimirwiki.com/zh/wiki/korea-circular-economy-master-plan
 language: zh
 page_class: concept
-revision_sha256: a799bf0420f047ede5896b2f7bb7f82c191a8da83effba2d81c2c8cc568ab821
+revision_sha256: 757dd0da47aa999c87678273db7c2c58926a866ffe0b07ef646a52638a572c4a
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -62,7 +62,7 @@ translations:
 
 ## 第一期基本计划（2027年至2036年）的主要目标
 
-2026年12月9日，韩国气候能源环境部长官金成焕（Kim Sung-hwan）向由国务总理韩成淑（Han Seong-sook）主持的国家气候危机应对委员会第五次全体会议提交《第一期循环经济基本计划（2027年至2036年）》，会议审议并通过了该计划 [1][2]。
+2026年12月9日，韩国气候能源环境部长官Kim Sung-hwan向由国务总理Han Seong-sook主持的国家气候危机应对委员会第五次全体会议提交《第一期循环经济基本计划（2027年至2036年）》，会议审议并通过了该计划 [1][2]。
 
 以法定基准年2020年为参照，计划提出到2036年将人均生活垃圾产生量降低10%，将单位国内生产总值的工业废弃物产生量降低30% [1]。对于已产生的废弃物，政府的目标是到2036年将循环利用率提高至82.1%，同时将填埋率从5.1%的基准值减半至2.6% [1]。
 
@@ -119,7 +119,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国循环经济基本计划." 版本 a799bf04, 2026-12-09. https://mimirwiki.com/zh/wiki/korea-circular-economy-master-plan
+Mimirwiki. "韩国循环经济基本计划." 版本 757dd0da, 2026-12-09. https://mimirwiki.com/zh/wiki/korea-circular-economy-master-plan
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-circular-economy-master-plan](https://mimirwiki.com/zh/wiki/korea-circular-economy-master-plan)

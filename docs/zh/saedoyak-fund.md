@@ -4,7 +4,7 @@ subtitle: "韩国收购并重组长期逾期无担保债务的公共基金"
 canonical_url: https://mimirwiki.com/zh/wiki/saedoyak-fund
 language: zh
 page_class: entity
-revision_sha256: e970d12ec5a7f4f9739f36955e4eeaa355e53a2108ac6eead3de923b4a9dbbc2
+revision_sha256: 06be906bd5696cde7db6fc253113bb44356e8cd7e20f9681eb12a851d009d15e
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -62,7 +62,7 @@ translations:
 
 新飞跃基金（韩语罗马字音译为Saedoyak Fund）于2025年10月1日在首尔信用恢复委员会（Credit Counseling and Recovery Service）总部由韩国金融委员会（Financial Services Commission，简称FSC）与韩国资产管理公社（Korea Asset Management Corporation，简称KAMCO）正式发起成立 [1][9]。该名称选自2025年7月至8月举行的公开征名活动，该活动共收到1042份投稿 [1]。成立当天，共有15家机构签署了项目协议，包括银行业、保险业、储蓄银行、信用金融、互助金融及贷款行业协会，以及韩国资产管理公社、庶民金融振兴院（Korea Inclusive Finance Agency）和新飞跃基金本身 [1]。
 
-梁赫胜（Yang Hyeok-seung）出任该基金首席执行官，韩国资产管理公社则担任资产管理机构，负责执行债权收购及资产管理程序 [1]。金融委员会在基金成立时预估，该基金将在约一年时间内通过向参与机构批量收购的方式，收购涵盖113.4万名借款人的16.4万亿韩元长期逾期债务 [1]。由于债权是从参与机构批量收购，借款人无需向基金另行提交申请；在债权转让时及偿还能力审查结束后，基金将向借款人单独发送通知，相关状态信息也会通过官方网站 www.newleap.or.kr 发布 [1][2]。
+Yang Hyeok-seung出任该基金首席执行官，韩国资产管理公社则担任资产管理机构，负责执行债权收购及资产管理程序 [1]。金融委员会在基金成立时预估，该基金将在约一年时间内通过向参与机构批量收购的方式，收购涵盖113.4万名借款人的16.4万亿韩元长期逾期债务 [1]。由于债权是从参与机构批量收购，借款人无需向基金另行提交申请；在债权转让时及偿还能力审查结束后，基金将向借款人单独发送通知，相关状态信息也会通过官方网站 www.newleap.or.kr 发布 [1][2]。
 
 ## 合格债务人、债务标准与处置路径
 
@@ -82,7 +82,7 @@ translations:
 
 ## 2026年12月24日贷款行业扩大参与方案
 
-2026年12月24日，韩国金融委员会副委员长申镇昌（Shin Jin-chang）主持召开由金融监督院（Financial Supervisory Service）、韩国资产管理公社、韩国贷金金融协会（Korea Loan Finance Association）以及债权收购催收公司参加的会议，以解决贷款行业参与度偏低的问题 [4][5]。截至2026年11月底，排名前30位的债权收购类贷款机构中有15家加入了该基金，累计出售了9338亿韩元符合条件的七年以上逾期债务 [4][7]。业内机构此前表示担忧出现经营亏损，因为该基金原先的平均收购价格（约为剩余本金的5%）低于其债权购入成本 [4][6]。据《韩国经济新闻》（Korean Economic Daily）与Edaily报道，债权收购机构购入此类不良贷款的价格通常为本金的20%至30% [6][8]。
+2026年12月24日，韩国金融委员会副委员长Shin Jin-chang主持召开由金融监督院（Financial Supervisory Service）、韩国资产管理公社、韩国贷金金融协会（Korea Loan Finance Association）以及债权收购催收公司参加的会议，以解决贷款行业参与度偏低的问题 [4][5]。截至2026年11月底，排名前30位的债权收购类贷款机构中有15家加入了该基金，累计出售了9338亿韩元符合条件的七年以上逾期债务 [4][7]。业内机构此前表示担忧出现经营亏损，因为该基金原先的平均收购价格（约为剩余本金的5%）低于其债权购入成本 [4][6]。据《韩国经济新闻》（Korean Economic Daily）与Edaily报道，债权收购机构购入此类不良贷款的价格通常为本金的20%至30% [6][8]。
 
 作为韩国政府2026年12月22日民生支援一揽子计划的一部分，2026年12月24日公布的主要措施包括 [4][5][7]：
 
@@ -149,7 +149,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "新飞跃基金（Saedoyak Fund）." 版本 e970d12e, 2026-12-24. https://mimirwiki.com/zh/wiki/saedoyak-fund
+Mimirwiki. "新飞跃基金（Saedoyak Fund）." 版本 06be906b, 2026-12-24. https://mimirwiki.com/zh/wiki/saedoyak-fund
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/saedoyak-fund](https://mimirwiki.com/zh/wiki/saedoyak-fund)

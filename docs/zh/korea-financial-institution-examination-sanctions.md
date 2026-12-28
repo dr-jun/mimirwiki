@@ -4,7 +4,7 @@ subtitle: "规范金融委员会和金融监督院对金融机构开展检查、
 canonical_url: https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions
 language: zh
 page_class: concept
-revision_sha256: de1e1a21cce67aa3c27a9d5c723b43209e9299dc55069d78acd0cb48240cf5cf
+revision_sha256: d79b69c17b3821daf225b33f6a9a55f0be5f586ccb9669afd6cc85ac5abf6e55
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -66,7 +66,7 @@ translations:
 
 ## 金融委员会和金融监督院2026年11月27日公布的金融行政改革方案
 
-**2026年11月27日**，金融委员会委员长李억원（Lee Eok-won）和金融监督院院长李灿镇（Lee Chan-jin）在韩国政府首尔办公大楼联合公布**《金融行政改革方案》**，旨在加强检查、制裁和许可工作的公共问责与透明度 [1]。
+**2026年11月27日**，金融委员会委员长李억원（Lee Eok-won）和金融监督院院长Lee Chan-jin在韩国政府首尔办公大楼联合公布**《金融行政改革方案》**，旨在加强检查、制裁和许可工作的公共问责与透明度 [1]。
 
 | 检查事项 | 改革前的规定 | 2026年11月27日公布的改革方向 |
 | --- | --- | --- |
@@ -119,7 +119,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国金融机构检查与制裁制度." 版本 de1e1a21, 2026-11-29. https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions
+Mimirwiki. "韩国金融机构检查与制裁制度." 版本 d79b69c1, 2026-11-29. https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions](https://mimirwiki.com/zh/wiki/korea-financial-institution-examination-sanctions)

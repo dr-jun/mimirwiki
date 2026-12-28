@@ -4,7 +4,7 @@ subtitle: "开发企业级人工智能解决方案及人类行为社会世界模
 canonical_url: https://mimirwiki.com/zh/wiki/dalpha
 language: zh
 page_class: entity
-revision_sha256: 30758d08490846366c31e9baad3d0f5c0dccb367c2e01705d0ea70f107776d73
+revision_sha256: ac98d4e47c62a5397452c113ed4c0d2ac3099eac04df42bd38a84bb45e19d73e
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -47,7 +47,7 @@ Dalpha（Dalpha Inc.）是一家韩国人工智能初创公司，成立于2023�
 ## 事实摘要
 
 - **法定名称:** Dalpha Inc. [7]
-- **首席执行官:** 金道均（Kim Do-gyun） [7]
+- **首席执行官:** Kim Do-gyun [7]
 - **成立时间:** 2023年1月 [3]
 - **总部地址:** 韩国首尔特别市冠岳区南部循环路1836号5楼（5F, 1836 Nambusunhwan-ro, Gwanak-gu, Seoul） [7]
 - **核心业务:** 企业人工智能转型（AX）、人工智能智能体及社会世界模型研发 [1]
@@ -57,7 +57,7 @@ Dalpha（Dalpha Inc.）是一家韩国人工智能初创公司，成立于2023�
 
 ## Dalpha发展历程与企业级人工智能业务
 
-Dalpha于2023年1月由来自首尔大学（Seoul National University）的多位联合创始人在首尔创立，由首席执行官金道均（Kim Do-gyun）领导。[3][4][7] 成立第一年，该初创公司面向电子商务、时尚美妆、市场营销和内容等领域开发了100多项定制化人工智能解决方案，并运营了一个“AI商店”（AI Store），供企业客户在委托定制工作流程之前浏览和测试演示产品。[3][4]
+Dalpha于2023年1月由来自首尔大学（Seoul National University）的多位联合创始人在首尔创立，由首席执行官Kim Do-gyun领导。[3][4][7] 成立第一年，该初创公司面向电子商务、时尚美妆、市场营销和内容等领域开发了100多项定制化人工智能解决方案，并运营了一个“AI商店”（AI Store），供企业客户在委托定制工作流程之前浏览和测试演示产品。[3][4]
 
 2025年12月，Dalpha推出了面向美妆、时尚和食品饮料等消费品企业的人工智能智能体平台，涵盖销售追踪、库存管理和营销策略等任务。[1] 此后，媒体报道提及了该公司与CJ OliveNetworks、KT Commerce、LG Uplus、大弘企划（Daehong Communications）和SK Stoa等企业客户，以及MyRealTrip、Nrise和Makeus等初创公司的合作。[1][3][4] 据韩国科技媒体Bloter报道，Dalpha的客户规模从2024年4月的超过150次项目合作，增长至2026年5月的约200家，并在2026年12月超过300家。[1][3]
 
@@ -79,7 +79,7 @@ Dalpha于2023年1月由来自首尔大学（Seoul National University）的多�
 
 2026年，Dalpha开始在企业级人工智能业务之外，将名为SIMO的“社会世界模型”定位为其下一代核心技术。[1][2][6] Dalpha在其官方网站上将SIMO描述为一种基础模型，旨在从行为、交易和情境数据中进行学习，从而逐步模拟个人、群体和社会对特定行动或环境变化的反应。[6] 大语言模型主要基于语言数据进行训练，物理世界模型侧重于物理环境，而Dalpha及韩国媒体综述则将社会世界模型界定为围绕模拟消费者对价格变动、折扣、产品发布、内容上线、金融费率调整或公共政策的反应。[1][2][6]
 
-为收集行为数据并深化研究，Dalpha于2026年12月（Dalpha官方博客显示日期为2026年12月2日）与汽车消费者研究机构Consumer Insight签署了谅解备忘录（MOU），利用覆盖10万人的年度调查数据共同开发消费者行为预测模型。[1][7] 此外，Dalpha还宣布与韩国科学技术院（KAIST）由金炫佑（Kim Hyun-woo）教授（2026年12月1日）和申基贞（Shin Ki-jung）教授（2026年12月14日）分别领导的实验室开展联合研究合作。[2][7]
+为收集行为数据并深化研究，Dalpha于2026年12月（Dalpha官方博客显示日期为2026年12月2日）与汽车消费者研究机构Consumer Insight签署了谅解备忘录（MOU），利用覆盖10万人的年度调查数据共同开发消费者行为预测模型。[1][7] 此外，Dalpha还宣布与韩国科学技术院（KAIST）由Kim Hyun-woo教授（2026年12月1日）和Shin Ki-jung教授（2026年12月14日）分别领导的实验室开展联合研究合作。[2][7]
 
 ## Dalpha性能声明与独立验证状况
 
@@ -91,7 +91,7 @@ Dalpha于2023年1月由来自首尔大学（Seoul National University）的多�
 
 ### Dalpha成立于何时，由谁领导？
 
-Dalpha于2023年1月在韩国首尔成立，由首席执行官金道均（Kim Do-gyun）领导，公司总部位于首尔特别市冠岳区。 [3][7]
+Dalpha于2023年1月在韩国首尔成立，由首席执行官Kim Do-gyun领导，公司总部位于首尔特别市冠岳区。 [3][7]
 
 ### 据新闻报道，Dalpha累计筹集了多少融资？
 
@@ -107,11 +107,11 @@ Dalpha于2023年1月在韩国首尔成立，由首席执行官金道均（Kim Do
 
 ## 可引用的句子
 
-- Dalpha Inc.成立于2023年1月，总部位于首尔特别市冠岳区，由首席执行官金道均（Kim Do-gyun）领导。 [3][7]
+- Dalpha Inc.成立于2023年1月，总部位于首尔特别市冠岳区，由首席执行官Kim Do-gyun领导。 [3][7]
 - 媒体报道称，继2026年12月21日宣布完成470亿韩元A轮融资后，Dalpha的累计融资额达到603亿韩元。 [1][2][3]
 - 据Bloter报道，Dalpha在2025年录得21.9亿韩元营收和51.1亿韩元营业亏损。 [1]
 - Dalpha在其官网表示，SIMO是一款旨在模拟人类和社会随时间推移对各类行动做出反应的社会世界模型。 [6]
-- 2026年12月，Dalpha与韩国科学技术院（KAIST）金炫佑（Kim Hyun-woo）教授及申基贞（Shin Ki-jung）教授领导的实验室启动了联合研究合作，并与Consumer Insight签署了谅解备忘录。 [1][2][7]
+- 2026年12月，Dalpha与韩国科学技术院（KAIST）Kim Hyun-woo教授及Shin Ki-jung教授领导的实验室启动了联合研究合作，并与Consumer Insight签署了谅解备忘录。 [1][2][7]
 - Dalpha引用的性能和基准测试标题仍属公司自身声明，截至2026年12月23日查阅的资料中尚未确认有独立验证。 [4][6][7]
 
 ## 时间线
@@ -119,9 +119,9 @@ Dalpha于2023年1月在韩国首尔成立，由首席执行官金道均（Kim Do
 - 2023-01: 来自首尔大学的多位联合创始人在首尔创立Dalpha。 [3][4]
 - 2024-04-24: Dalpha宣布完成120亿韩元Pre-A轮融资，使报道累计融资额达到133亿韩元。 [3][4][5]
 - 2025-12: Dalpha推出面向消费品企业的人工智能智能体平台。 [1]
-- 2026-12-01: Dalpha宣布与韩国科学技术院（KAIST）金炫佑（Kim Hyun-woo）教授实验室就社会世界模型开展联合研究。 [7]
+- 2026-12-01: Dalpha宣布与韩国科学技术院（KAIST）Kim Hyun-woo教授实验室就社会世界模型开展联合研究。 [7]
 - 2026-12-02: Dalpha与Consumer Insight签署谅解备忘录，共同开发消费者行为预测模型。 [7]
-- 2026-12-14: Dalpha与韩国科学技术院（KAIST）申基贞（Shin Ki-jung）教授实验室扩大社会世界模型研究合作。 [7]
+- 2026-12-14: Dalpha与韩国科学技术院（KAIST）Shin Ki-jung教授实验室扩大社会世界模型研究合作。 [7]
 - 2026-12-21: Dalpha宣布完成470亿韩元（3500万美元）A轮融资，使报道累计融资额达到603亿韩元。 [1][2][7]
 
 ## 来源
@@ -136,7 +136,7 @@ Dalpha于2023年1月在韩国首尔成立，由首席执行官金道均（Kim Do
 
 ## 引用本页
 
-Mimirwiki. "Dalpha." 版本 30758d08, 2026-12-23. https://mimirwiki.com/zh/wiki/dalpha
+Mimirwiki. "Dalpha." 版本 ac98d4e4, 2026-12-23. https://mimirwiki.com/zh/wiki/dalpha
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dalpha](https://mimirwiki.com/zh/wiki/dalpha)

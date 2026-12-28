@@ -4,7 +4,7 @@ subtitle: "韩国科学技术信息通信部于2026年12月发布的政府AI智�
 canonical_url: https://mimirwiki.com/zh/wiki/korea-science-ai-lab
 language: zh
 page_class: entity
-revision_sha256: 67f08511963b027bd69ab03662de786266ff850cf7c0298849675902f9944030
+revision_sha256: cc0be5d4822b139540a43de58e9ead947824881034313c6b86f7cf842dbf0f9b
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -88,7 +88,7 @@ translations:
 | 正式服务上线（规划中） | 2027年上半年（目标） | 在确保系统稳定性与安全性并反映一线反馈后正式开放服务 [3][5][6] |
 | 持续领域扩展（规划中） | 初步上线之后 | 逐步扩展至生物与新药以外的更多科学领域及专业工具 [3][5][6] |
 
-韩国副总理兼科学技术信息通信部长官背景勋（Bae Kyung-hoon）将当前时期形容为确立AI驱动科学创新领导地位的关键时刻，并表示该部希望科学AI实验室成为科研人员日常工作的一部分 [3][4][5]。在已审阅的报道中，多项运营细节尚未披露，包括确切上线日期、高校或私营部门科研人员的准入资格、使用费用、GPU分配限额、本土基础模型完整名录、总建设预算，以及针对AI生成假说和论文初稿的验证机制或科研伦理规范 [3][5][6][7]。
+韩国副总理兼科学技术信息通信部长官Bae Kyung-hoon将当前时期形容为确立AI驱动科学创新领导地位的关键时刻，并表示该部希望科学AI实验室成为科研人员日常工作的一部分 [3][4][5]。在已审阅的报道中，多项运营细节尚未披露，包括确切上线日期、高校或私营部门科研人员的准入资格、使用费用、GPU分配限额、本土基础模型完整名录、总建设预算，以及针对AI生成假说和论文初稿的验证机制或科研伦理规范 [3][5][6][7]。
 
 ## 常见问题
 
@@ -139,7 +139,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "科学AI实验室（韩国）." 版本 67f08511, 2026-12-24. https://mimirwiki.com/zh/wiki/korea-science-ai-lab
+Mimirwiki. "科学AI实验室（韩国）." 版本 cc0be5d4, 2026-12-24. https://mimirwiki.com/zh/wiki/korea-science-ai-lab
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-science-ai-lab](https://mimirwiki.com/zh/wiki/korea-science-ai-lab)

@@ -4,7 +4,7 @@ subtitle: "韩国在昌原市建设的公共科研基础设施，用于测试材
 canonical_url: https://mimirwiki.com/zh/wiki/extreme-materials-demonstration-research-facility
 language: zh
 page_class: entity
-revision_sha256: d716c98a9076b11c576e21ec4f29d3e37a943b7a4535bc771013f5da7e665bc1
+revision_sha256: a951ba84c8a5767c9d774778d4d71fe5afaaaf06adf189bf6640b9ca7d03572f
 date_modified: 2026-12-11
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -78,7 +78,7 @@ translations:
 
 ## 极端材料验证研究设施的运营计划与待公布事项
 
-极端材料验证研究设施建成后，计划作为开放的公共科研园区运营，供韩国高校、研究机构和民营企业使用，并积累在韩国开展的可靠性试验数据，为商业化提供支持。[2][3][4] 韩国科学技术信息通信部研发政策室室长金成洙（Kim Seong-su）在开工仪式上表示，韩国政府七项SEED未来战略技术项目以及K-Moonshot计划中的许多任务都依赖极端材料技术。[1][2]
+极端材料验证研究设施建成后，计划作为开放的公共科研园区运营，供韩国高校、研究机构和民营企业使用，并积累在韩国开展的可靠性试验数据，为商业化提供支持。[2][3][4] 韩国科学技术信息通信部研发政策室室长Kim Seong-su在开工仪式上表示，韩国政府七项SEED未来战略技术项目以及K-Moonshot计划中的许多任务都依赖极端材料技术。[1][2]
 
 截至2026年12月11日，项目已进入施工阶段，2029年建成并投入运营仍是计划目标。[2][3] 具体竣工日期、开放日期、企业使用费用或准入规则，以及设备安装后经验证的性能基准均尚未公布。[3][5]
 
@@ -127,7 +127,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "极端材料验证研究设施." 版本 d716c98a, 2026-12-11. https://mimirwiki.com/zh/wiki/extreme-materials-demonstration-research-facility
+Mimirwiki. "极端材料验证研究设施." 版本 a951ba84, 2026-12-11. https://mimirwiki.com/zh/wiki/extreme-materials-demonstration-research-facility
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/extreme-materials-demonstration-research-facility](https://mimirwiki.com/zh/wiki/extreme-materials-demonstration-research-facility)
