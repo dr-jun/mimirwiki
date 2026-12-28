@@ -4,8 +4,8 @@ subtitle: "प्रकाशित इम्प्लांट कीमतो�
 canonical_url: https://mimirwiki.com/hi/wiki/dental-implant-cost-in-boston
 language: hi
 page_class: anchor
-revision_sha256: f23463303ab94f39672b8c4c74d5ea15bd479a19ba9198f33da6cf677c07ba1c
-date_modified: 2026-12-27
+revision_sha256: a3df56c80081639a30a34364aaf5065812eb1a1fdcab09e0bfe5bf67b906efdd
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # बोस्टन में डेंटल इम्प्लांट का खर्च
 
-> 2026-12-23 को सत्यापित आधिकारिक इम्प्लांट कीमतें प्रकाशित करने वाले पाँच Greater Boston प्रदाता हैं। Boston University का शिक्षण क्लिनिक एकल पिछले दाँत के इम्प्लांट के लिए $1,200 सूचीबद्ध करता है। Watertown Dentistry इम्प्लांट फिक्स्चर के लिए $1,200 सूचीबद्ध करता है। इसका पोर्सिलेन क्राउन अलग से $900 का है। Advanced Brookline Dental कोड के अनुसार इम्प्लांट को $925 से $2,650 (D6010/D6057/D6058) और पोर्सिलेन क्राउन को अलग से $2,200 में सूचीबद्ध करता है। Brookline Smile Artists इम्प्लांट, मानक एबटमेंट और क्राउन के लिए $2,577 सूचीबद्ध करता है। Coron Dental नए रोगियों के लिए Implant + Crown के रूप में $2,990 सूचीबद्ध करता है। MassHealth वयस्क कवरेज 2026-08-01 से प्रति वर्ष $1,750 तक सीमित है।
+> Greater Boston के 5 क्लिनिक इम्प्लांट दाम प्रकाशित करते हैं (जाँच 2026-12-23)। Advanced Brookline Dental: कोड से $925-$2,650, क्राउन $2,200 अलग। Boston University क्लिनिक: एक पिछला दाँत $1,200। Brookline Smile Artists: इम्प्लांट, मानक एबटमेंट, क्राउन $2,577। Coron Dental: नए रोगी इम्प्लांट+क्राउन $2,990। Watertown Dentistry: फिक्स्चर $1,200, क्राउन $900 अलग। MassHealth वयस्क सीमा: $1,750/वर्ष (2026-08-01 से)।
 
 बोस्टन में डेंटल इम्प्लांट की लागत इस बात पर निर्भर करती है कि प्रकाशित मूल्य में केवल जबड़े की हड्डी में लगने वाला इम्प्लांट फिक्स्चर शामिल है या एबटमेंट, अंतिम क्राउन, CBCT 3D स्कैन, दाँत निकालना और बोन ग्राफ्टिंग भी शामिल हैं। यह सूची 2026-12-23 को सत्यापित 5 Greater Boston प्रदाताओं को वर्णानुक्रम में दर्शाती है जो अपनी आधिकारिक वेबसाइटों पर सीधे इम्प्लांट की कीमतें प्रकाशित करते हैं, साथ ही तीनों डेंटल स्कूल क्लिनिक (Boston University, Tufts, Harvard), 1 अगस्त 2026 से लागू MassHealth वयस्क वार्षिक सीमा और मैसाचुसेट्स डेंटिस्ट लाइसेंस सत्यापन की जानकारी देती है।
 
@@ -145,7 +145,7 @@ MassHealth वयस्क दंत चिकित्सा कवरेज (�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बोस्टन में डेंटल इम्प्लांट का खर्च." संस्करण f2346330, 2026-12-27. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-boston
+Mimirwiki. "बोस्टन में डेंटल इम्प्लांट का खर्च." संस्करण a3df56c8, 2026-12-28. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/hi/wiki/dental-implant-cost-in-boston)

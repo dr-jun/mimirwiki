@@ -4,8 +4,8 @@ subtitle: "دليل أبجدي لأسعار زراعة الأسنان المنش
 canonical_url: https://mimirwiki.com/ar/wiki/dental-implant-cost-in-boston
 language: ar
 page_class: anchor
-revision_sha256: ab2690e14e72166ccbac5bb85f969897ee23e740bdc5fde8adee709c97927e0d
-date_modified: 2026-12-27
+revision_sha256: 358828125b67cee3ce0ce219bee64b4cfbfa20dc433de254ecdaa0b8c939234c
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # تكلفة زراعة الأسنان في بوسطن
 
-> نشر خمسة مزودين في Greater Boston أسعاراً رسمية لزراعة الأسنان جرى التحقق منها في 2026-12-23. تدرج عيادة التدريس في Boston University سعر $1,200 لزراعة سن خلفية واحدة. وتدرج Watertown Dentistry سعر $1,200 لغرسة الزراعة وحدها. ويُحسب تاجها الخزفي بشكل منفصل بسعر $900. ويدرج Advanced Brookline Dental الغرسات بسعر $925 إلى $2,650 حسب الرمز (D6010/D6057/D6058)، والتيجان الخزفية بسعر $2,200 منفصل. وتدرج Brookline Smile Artists سعر $2,577 للغرسة والدعامة القياسية والتاج. وتدرج Coron Dental سعر $2,990 لعرض المرضى الجدد (Implant + Crown). ويحدد برنامج MassHealth سقف التغطية للبالغين عند $1,750 سنوياً منذ 2026-08-01.
+> تنشر 5 عيادات في بوسطن الكبرى أسعار زراعة الأسنان (تحقق 2026-12-23). Advanced Brookline Dental: $925-$2,650 حسب الرمز، التاج $2,200 منفصل. عيادة Boston University: سن خلفية واحدة $1,200. Brookline Smile Artists: $2,577 غرسة ودعامة قياسية وتاج. Coron Dental: $2,990 غرسة وتاج لمرضى جدد. Watertown Dentistry: الغرسة $1,200 والتاج $900 منفصل. سقف MassHealth للبالغين: $1,750 سنوياً (منذ 2026-08-01).
 
 تعتمد تكلفة زراعة الأسنان في بوسطن على ما إذا كان السعر المنشور يغطي غرسة الزراعة وحدها أم يشمل أيضاً الدعامة والتاج النهائي وتصوير CBCT ثلاثي الأبعاد والخلع وترقيع العظم. يدرج هذا الدليل أبجدياً خمسة مزودين في Greater Boston تنشر مواقعهم الرسمية أسعار زراعة الأسنان مباشرة كما تم التحقق منها في 2026-12-23، إلى جانب عيادات كليات طب الأسنان الثلاث (Boston University وTufts وHarvard)، والحد السنوي لتغطية MassHealth للبالغين الساري منذ 1 أغسطس 2026، والتحقق من تراخيص أطباء الأسنان في ماساتشوستس.
 
@@ -145,7 +145,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تكلفة زراعة الأسنان في بوسطن." الإصدار ab2690e1, 2026-12-27. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-boston
+Mimirwiki. "تكلفة زراعة الأسنان في بوسطن." الإصدار 35882812, 2026-12-28. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/ar/wiki/dental-implant-cost-in-boston)

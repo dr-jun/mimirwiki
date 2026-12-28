@@ -4,8 +4,8 @@ subtitle: "Diretório alfabético de preços publicados de implantes, clínicas 
 canonical_url: https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
 language: pt
 page_class: anchor
-revision_sha256: d29a24556fdff1e6493022ae54038c9b4fcc7840f128feb0cbf034ed99e3db09
-date_modified: 2026-12-27
+revision_sha256: 5393dce728e9748e4f8a79a3136e373baa3322f6af69fde7c2f1e1baa8bbfa91
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # Custo de implante dentário em Boston
 
-> Cinco prestadores da Grande Boston publicaram preços oficiais de implantes verificados em 2026-12-23. A clínica-escola da Boston University lista $1,200 para um implante unitário de dente posterior. Watertown Dentistry lista $1,200 para a fixação do implante. A coroa de porcelana custa $900 à parte. Advanced Brookline Dental lista implantes de $925 a $2,650 por código (D6010/D6057/D6058) e coroas de porcelana a $2,200 separadamente. Brookline Smile Artists lista $2,577 para implante, pilar padrão e coroa. Coron Dental lista $2,990 para a oferta de novos pacientes Implant + Crown. A cobertura adulta do MassHealth tem teto de $1,750 por ano desde 2026-08-01.
+> 5 clínicas da Grande Boston publicam preços de implantes (verificado 2026-12-23). Advanced Brookline Dental: $925-$2,650 por código, coroa $2,200 à parte. Clínica Boston University: $1,200 molar. Brookline Smile Artists: $2,577, implante, pilar e coroa. Coron Dental: $2,990 implante e coroa, novos pacientes. Watertown Dentistry: $1,200 fixação, coroa $900 à parte. Teto MassHealth adultos: $1,750/ano (desde 2026-08-01).
 
 O custo de um implante dentário em Boston depende de o orçamento publicado cobrir apenas o pino do implante ou incluir também o componente protético (abutment), a coroa final, tomografia CBCT 3D, extrações ou enxerto ósseo. Este diretório lista em ordem alfabética cinco prestadores da Grande Boston cujos sites oficiais publicam diretamente preços de implantes verificados em 2026-12-23, além das três clínicas-escola (Boston University, Tufts e Harvard), do limite anual odontológico do MassHealth para adultos em vigor desde 1º de agosto de 2026 e da verificação de licenças odontológicas em Massachusetts.
 
@@ -145,7 +145,7 @@ Conforme verificado em 2026-12-23, nenhum dos cinco prestadores da tabela de pre
 
 ## Citar esta página
 
-Mimirwiki. "Custo de implante dentário em Boston." Versão d29a2455, 2026-12-27. https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Custo de implante dentário em Boston." Versão 5393dce7, 2026-12-28. https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston)
