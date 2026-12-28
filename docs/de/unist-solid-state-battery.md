@@ -1,11 +1,11 @@
 ---
-title: "UNIST-Niederdruck-Anode für Festkörperbatterien"
-subtitle: "SiO- und Li21Si5-Verbundanode für den Betrieb bei 10 MPa in Festkörperbatterien"
+title: "Niederdruck-Festkörperbatterie-Anode des UNIST"
+subtitle: "Eine experimentelle Elektrode auf Siliziumbasis, mit der eine Festkörperbatterie bei etwa einem Fünftel des üblichen Prüfdrucks funktioniert"
 canonical_url: https://mimirwiki.com/de/wiki/unist-solid-state-battery
 language: de
 page_class: concept
-revision_sha256: 3f8cd38ed18359358bf41c1bf9d4613efea0c31006f1ead98c88848bbfc973dd
-date_modified: 2026-12-21
+revision_sha256: 861efb00609487b21eb65f2ecc5693c52ca851b439baa32556a62e0888ecb813
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
 alternates:
@@ -29,102 +29,113 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/de/wiki/unist-solid-state-battery](https://mimirwiki.com/de/wiki/unist-solid-state-battery)
 
-# UNIST-Niederdruck-Anode für Festkörperbatterien
+# Niederdruck-Festkörperbatterie-Anode des UNIST
 
-> Südkoreanische Medien berichteten am 21. Dezember 2026 (unter Verweis auf die Online-Veröffentlichung in Advanced Science am 15. November), dass die SiO-Li21Si5-Verbundanode der UNIST bei 10 MPa eine initiale Coulomb-Effizienz von 77,0 % erreichte. Eine konventionelle SiO-Verbundanode kam unter gleichem Niederdruck auf 7,42 %, also weniger als ein Zehntel. Nach 100 Zyklen bei 10 MPa und 45 °C behielt die Anode 77,0 % ihrer Kapazität.
+> Die als SiO/PreLiSi bezeichnete Niederdruck-Festkörperbatterie-Anode des UNIST ist eine Mischung aus Siliziummonoxid und einer Lithium-Silizium-Legierung (Li21Si5), mit der eine Festkörperbatterie bei 10 MPa arbeitet, also etwa einem Fünftel des in den meisten früheren Studien zu Siliziumanoden verwendeten Drucks. In Laborzellen bei 10 MPa konnten 77,0 % der beim ersten Laden eingebrachten Ladung wieder entnommen werden, verglichen mit 7,42 % bei einer herkömmlichen Siliziummonoxid-Anode. Bei 45 °C betrug die Kapazität im 100. Zyklus noch 77,0 % der Kapazität des zweiten Zyklus. Die Studie erschien am 15. November 2026 in Advanced Science. Ein Übersichtsartikel aus dem Jahr 2026 setzt die praktische Grenze für in Serie gefertigte Zellen mit höchstens 2 MPa noch niedriger an.
 
-Die Niederdruck-Anode für Festkörperbatterien der UNIST ist eine siliziumbasierte Verbundelektrode, die Siliziummonoxid (SiO) mit einer flexiblen Lithium-Silizium-Legierung (Li21Si5) kombiniert. Sie wurde von der Arbeitsgruppe um Professor Hyun-Wook Lee am Ulsan National Institute of Science and Technology (UNIST) entwickelt und arbeitet bei 10 MPa, einem Fünftel typischer Stapeldrücke von 50 MPa und mehr.
+Die Niederdruck-Festkörperbatterie-Anode des UNIST ist eine experimentelle negative Elektrode für Festkörperbatterien, die durch Mischen von Siliziummonoxid (SiO) mit einer Lithium-Silizium-Legierung (Li21Si5) hergestellt wird. Ihre Entwickler am Ulsan National Institute of Science and Technology (UNIST) in Südkorea bezeichnen sie als SiO/PreLiSi. Sie funktionierte bei einem Druck von 10 MPa, während in den meisten früheren Studien zu siliziumbasierten Anoden die Zelle mit mehr als 50 MPa verpresst wurde. Die Studie von Jiyu Lee, Hyun-Wook Lee und Kollegen wurde am 15. November 2026 online in Advanced Science veröffentlicht.
 
-**Auch bekannt als:** 전고체전지 저압 구동 실리콘 복합 음극, SiO-Li21Si5-Verbundanode
+**Auch bekannt als:** SiO/PreLiSi-Anode, SiO-Li21Si5-Kompositanode, 전고체전지 저압 구동 실리콘 복합 음극
 
 ## Wichtige Fakten
 
-- **Forschungsgruppe:** Prof. Hyun-Wook Lee; Lee Ji-yu (UNIST, Erstautorschaft) [1]
-- **Betriebsdruck:** 10 MPa (gegenüber üblichen 50 MPa und mehr) [2]
-- **Initiale Effizienz (10 MPa):** 77,0 % (gegenüber 7,42 % bei konventioneller SiO-Anode) [1]
-- **Zyklenerhalt (100 Zyklen):** 77,0 % bei 10 MPa, 45 °C (Laborzelle) [3]
-- **Berichtete Fachzeitschrift:** Advanced Science (online am 15. November) [1]
+- **Entwickler:** Team von Hyun-Wook Lee am UNIST, Südkorea [5]
+- **Material:** Siliziummonoxid (SiO) und eine Lithium-Silizium-Legierung (Li21Si5) [5]
+- **Prüfdruck:** 10 MPa (über 50 MPa in den meisten früheren Studien zu Siliziumanoden) [5]
+- **Wirkungsgrad im ersten Zyklus bei 10 MPa:** 77,0 % (herkömmliche Anode: 7,42 %) [5]
+- **Kapazität im 100. Zyklus:** 77,0 % des zweiten Zyklus, bei 10 MPa und 45 °C [5]
+- **Veröffentlicht:** Advanced Science, 15. November 2026 [5]
 
 ## Grunddaten
 
-- **Institution:** UNIST (Fakultät für Energie- und Chemieingenieurwesen) [1]
-- **Leitung / Erstautorschaft:** Hyun-Wook Lee / Lee Ji-yu [1]
-- **Material:** SiO- und Li21Si5-Legierungs-Verbundanode [1]
-- **Prüfdruck im Stapel:** 10 MPa (ca. 1/5 typischer 50 MPa und mehr) [2]
-- **Initiale Effizienz:** 77,0 % (konventionell: 7,42 %) [1]
-- **Zyklenerhalt nach 100 Zyklen:** 77,0 % (10 MPa, 45 °C) [3]
-- **Genannte Förderung:** MSIT und NRF Korea [2]
-- **Fachzeitschrift:** Advanced Science [1]
+- **Typ:** Siliziumbasierte Kompositanode (experimentell) [5]
+- **Entwickler:** Ulsan National Institute of Science and Technology (UNIST) [5]
+- **Autoren:** Jiyu Lee, Hyun-Wook Lee und sechs weitere [5]
+- **Material:** SiO und Li21Si5, gemischt in einer Kugelmühle [5]
+- **Testzelle:** Laborzelle mit Sulfid-Festelektrolyt und NCM811-Kathode [5]
+- **Prüfdruck:** 10 MPa [5]
+- **Wirkungsgrad im ersten Zyklus:** 77,0 % (herkömmliche Anode: 7,42 % bei 10 MPa, 11,1 % bei 40 MPa) [5]
+- **Fachzeitschrift:** Advanced Science, Artikel e78812 [5]
+- **DOI:** 10.1002/advs.78812 [5]
+- **Förderung:** UNIST und National Research Foundation of Korea [5]
 
-## Warum Festkörperbatterien üblicherweise hohen Druck benötigen
+## Warum Festkörperbatterien so stark verpresst werden
 
-Vollständig feste Batterien ersetzen brennbare flüssige Elektrolyte durch feste Elektrolyte, um das Brand- und Explosionsrisiko zu senken. Sie sind ein aktiver Schwerpunkt der Forschung und Entwicklung für Batterien von Elektrofahrzeugen.[1][6] Siliziumbasierte Anoden dehnen sich beim Laden und Entladen jedoch stark aus und ziehen sich wieder zusammen, und feste Elektrolyte können nicht wie Flüssigkeiten in neu entstehende Spalte fließen.[2][3] Daher benötigen Zellen typischerweise einen äußeren Stapeldruck von **50 MPa oder mehr** (laut *Kyungsang Ilbo* etwa 510 kg pro Quadratzentimeter), um den Grenzflächenkontakt aufrechtzuerhalten. Dafür sind sperrige, schwere Halterungen in Batteriepacks für Elektrofahrzeuge nötig.[2][4]
+Eine Festkörperbatterie verwendet einen festen Elektrolyten anstelle der brennbaren Flüssigkeit in einer herkömmlichen Lithium-Ionen-Batterie, was die Brand- und Explosionsgefahr senkt.[1][5] Der Festelektrolyt muss in Kontakt mit den Elektroden bleiben, was bei siliziumbasierten Anoden schwierig ist. Sie dehnen sich beim Laden der Batterie aus und schrumpfen beim Entladen, wodurch Lücken zwischen Anode und Elektrolyt entstehen. Eine Flüssigkeit würde in die Lücken fließen. Ein Feststoff kann das nicht, weshalb die Zelle zusammengepresst wird, um die Bauteile in Kontakt zu halten.[2][4]
 
-## SiO-Li21Si5-Verbundanode und Operando-Diagnose
+In den meisten Studien zu siliziumbasierten Anoden wurden mehr als 50 MPa verwendet.[5] Das entspricht etwa dem Druck einer Masse von 510 kg auf einem Quadratzentimeter.[2] In der UNIST-Publikation wird ein solcher Druck als unpraktikabel für reale Zellen bezeichnet, insbesondere in Elektrofahrzeugen.[5] Die Vorrichtungen, die diesen Druck aufbringen, erhöhen Größe und Gewicht eines Batteriepakets.[2]
 
-Die Arbeitsgruppe um Professor Hyun-Wook Lee an der UNIST (Erstautorschaft **Lee Ji-yu**) kombinierte **Siliziummonoxid (SiO)** mit einer weicheren **Lithium-Silizium-Legierung (`Li21Si5`)**.[1][2] Mithilfe einer **Operando**-Analyse des inneren Drucks in Echtzeit zeigten die Forschenden, dass konventionelle SiO-Partikel bei niedrigerem äußeren Druck den Kontakt untereinander verlieren. Dadurch konzentriert sich Lithium ungleichmäßig in einzelnen Partikeln.[1][2]
+## Funktionsweise der UNIST-Anode bei niedrigem Druck
 
-Die zugesetzte Legierung Li21Si5 verformt sich flexibel zusammen mit den Volumenänderungen des SiO. So bleibt der Kontakt zwischen den Partikeln erhalten, während sowohl Lithiumionen als auch Elektronen transportiert werden. Dadurch verteilt sich Lithium gleichmäßig in der Anode.[1][3]
+Das Team von Hyun-Wook Lee am UNIST stellte die Anode her, indem es Pulver aus Siliziummonoxid (SiO) und einer Lithium-Silizium-Legierung (Li21Si5) gemeinsam in einer Kugelmühle vermahlte.[5] Die Legierung leitet sowohl Lithium-Ionen als auch Elektronen, sodass die Anode keinen zugesetzten Festelektrolyten und keinen Kohlenstoff benötigt. Zudem gibt die Legierung unter Druck nach und hält den Kontakt zwischen den Partikeln aufrecht. Dadurch verteilt sich das Lithium selbst bei niedrigem Druck gleichmäßig in der Anode.[5]
 
-## Berichteter Vergleich der Leistung bei 10 MPa
+Das Team gelangte zu diesem Aufbau, indem es den Druck im Inneren arbeitender Zellen während des Ladens und Entladens maß, ein Verfahren namens Operando-Druckmessung (operando pressiometry).[5] Die Messungen zeigten, wie gleichmäßig eine Anode reagiert. Sie belegten außerdem, dass das Beimischen von mehr Festelektrolyt in eine herkömmliche Anode unerwünschte Nebenreaktionen verstärken oder zur Ablagerung von metallischem Lithium führen kann.[5]
 
-Medienberichte aus Südkorea vom 21. Dezember 2026 (unter Verweis auf *Advanced Science*, online am 15. November) nannten folgende Messwerte für Laborzellen bei **10 MPa**:[1][2][3][4]
+## Testergebnisse bei 10 MPa
 
-| Messgröße (10 MPa) | Konventionelle SiO-Verbundanode | SiO-Li21Si5-Verbundanode der UNIST | Quelle |
+Das UNIST testete die Anode in Festkörper-Laborzellen mit einem Sulfid-Festelektrolyten und einer NCM811-Kathode.[5] Der Wirkungsgrad im ersten Zyklus ist der Anteil der beim ersten Laden eingebrachten Ladung, der beim ersten Entladen wieder entnommen werden kann.[2][3]
+
+| Messgröße | Herkömmliche Anode (SiO631) | UNIST-Anode (SiO/PreLiSi) | Quelle |
 | --- | --- | --- | --- |
-| Initiale Coulomb-Effizienz | 7,42 % | **77,0 %** (über 10-fach höher) | Newsis, Viva100 [1][3] |
-| Kapazitätserhalt (100 Zyklen) | Nicht angegeben | **77,0 %** (bei 45 °C gegenüber dem 2. Zyklus) | Viva100 [3] |
+| Wirkungsgrad im ersten Zyklus bei 10 MPa | 7,42 % | 77,0 % | [5] |
+| Kapazität im 100. Zyklus im Vergleich zum zweiten, bei 10 MPa und 45 °C | Geringer als bei der UNIST-Anode | 77,0 % | [5] |
 
-Die Forschung wurde vom südkoreanischen Ministerium für Wissenschaft und IKT (MSIT) und von der National Research Foundation of Korea (NRF) unterstützt.[2][4]
+Die herkömmliche Anode in diesem Vergleich, SiO631, besteht aus Siliziummonoxid, Festelektrolyt und Kohlenstoffnanofasern, gemischt im Verhältnis 6:3:1. Ein Verpressen mit 40 MPa erhöhte ihren Wirkungsgrad im ersten Zyklus lediglich auf 11,1 %.[5] Der Test über 100 Zyklen wurde bei einer Rate von 0,5 C durchgeführt, bei der eine vollständige Ladung etwa zwei Stunden dauert.[5]
 
-## Unbestätigte Punkte zur UNIST-Anode für Festkörperbatterien
+## Offene Fragen der UNIST-Anodenstudie
 
-Am 21. Dezember 2026 lieferte der direkte Zugriff auf den Originalartikel in *Advanced Science* bei Wiley HTTP 403. Daher konnten DOI, vollständiges Versuchsprotokoll und das auf der Journalseite angegebene Erscheinungsjahr nicht unmittelbar überprüft werden. Bestätigt ist lediglich die Angabe der südkoreanischen Presse, wonach die Veröffentlichung „am 15. November online“ erfolgte.[1][2] Reproduzierbarkeit in großformatigen Pouch-Zellen, Herstellungskosten sowie die Übernahme durch Batteriehersteller für Elektrofahrzeuge und die dazugehörigen Zeitpläne sind weiterhin nicht bestätigt.[3][4]
+Die Kennzahlen für die UNIST-Anode stammen aus kleinen Laborzellen, und der Test über 100 Zyklen fand bei 45 °C statt.[3][5] Die Publikation enthält keine Ergebnisse für die großen Pouch-Zellen, wie sie in Elektrofahrzeugen eingesetzt werden, und Medienberichte über die Studie nennen keinen Termin für eine kommerzielle Nutzung.[1][2][3][4][5]
+
+Ein Übersichtsartikel von Forschenden der Jiaotong-Universität Xi'an (Xi'an Jiaotong University) und der FAW Group aus dem Jahr 2026 beziffert die praktische Druckgrenze für die großtechnische Herstellung und Nutzung solcher Zellen auf höchstens 2 MPa. Das liegt unter den 10 MPa in der UNIST-Studie.[6]
 
 ## Häufig gestellte Fragen
 
-### Warum benötigen Festkörperbatterien einen Stapeldruck?
+### Warum benötigen Festkörperbatterien Druck?
 
-Feste Elektrolyte können nicht wie Flüssigkeiten fließen, um Hohlräume zu füllen, die bei der Ausdehnung und Kontraktion siliziumbasierter Anoden entstehen. Ohne hohen äußeren Druck (typischerweise 50 MPa und mehr) verlieren die Partikel den Kontakt, und die Leistung sinkt stark. [2][3]
+Ein Festelektrolyt kann nicht in die Lücken fließen, die sich öffnen, wenn eine siliziumbasierte Anode anschwillt und schrumpft. Daher wird die Zelle verpresst, um die Bauteile in Kontakt zu halten. Die meisten Studien zu siliziumbasierten Anoden verwendeten mehr als 50 MPa. [2][4][5]
 
-### Welche Leistung erzielte die UNIST bei 10 MPa?
+### Welche Leistung erreichte die UNIST-Anode bei 10 MPa?
 
-Bei 10 MPa erreichte die SiO-Li21Si5-Verbundanode der UNIST eine initiale Coulomb-Effizienz von 77,0 % (gegenüber 7,42 % bei einer konventionellen SiO-Verbundanode). In Labortests bei 45 °C behielt sie nach 100 Zyklen 77,0 % ihrer Kapazität. [1][3]
+Ihr Wirkungsgrad im ersten Zyklus lag bei 77,0 %, verglichen mit 7,42 % für eine herkömmliche Siliziummonoxid-Anode beim selben Druck. Bei 10 MPa und 45 °C betrug ihre Kapazität im 100. Zyklus 77,0 % der Kapazität des zweiten Zyklus. [1][3][5]
 
-### Wie hilft Li21Si5 beim Betrieb bei niedrigem Druck?
+### Welche Funktion hat Li21Si5 in der Anode?
 
-Die Legierung verformt sich flexibel, sodass der Kontakt erhalten bleibt, während sich SiO ausdehnt und zusammenzieht. Zugleich leitet sie sowohl Lithiumionen als auch Elektronen, sodass sich Lithium gleichmäßig in der Elektrode einlagert. [1][3]
+Es transportiert sowohl Lithium-Ionen als auch Elektronen und gibt unter Druck nach, sodass die Partikel in Kontakt bleiben und sich das Lithium gleichmäßig verteilt. Die Anode benötigt keinen zugesetzten Festelektrolyten und keinen Kohlenstoff. [5]
 
-### Ist die Technologie für Batteriepacks von Elektrofahrzeugen marktreif?
+### Ist die UNIST-Anode bereit für Elektrofahrzeuge?
 
-Nicht bestätigt. Die berichteten Ergebnisse stammen aus Laborzellen. Die Validierung großformatiger Pouch-Zellen, die Produktionskosten und die Zeitpläne für eine industrielle Übernahme sind am 21. Dezember 2026 weiterhin nicht bestätigt. [3][4]
+Nein. Die veröffentlichten Ergebnisse stammen aus kleinen Laborzellen, und es wurde kein Termin für eine kommerzielle Nutzung genannt. Ein Übersichtsartikel aus dem Jahr 2026 setzt die praktische Grenze für in Serie gefertigte Zellen auf höchstens 2 MPa an, was unter den 10 MPa dieser Studie liegt. [3][5][6]
+
+### Wer hat die Niederdruck-Anode entwickelt?
+
+Entwickelt wurde sie vom Team um Hyun-Wook Lee am Ulsan National Institute of Science and Technology (UNIST) in Südkorea. Jiyu Lee ist Erstautor der Arbeit, die am 15. November 2026 online in Advanced Science veröffentlicht wurde. [1][5]
 
 ## Zitierfähige Sätze
 
-- Die Arbeitsgruppe um Prof. Hyun-Wook Lee an der UNIST (Erstautorschaft Lee Ji-yu) entwickelte eine Verbundanode aus SiO und Li21Si5 für Festkörperbatterien. [1][2]
-- Konventionelle Festkörperbatterien benötigen häufig einen äußeren Druck von 50 MPa oder mehr (ca. 510 kg/cm²), um den Grenzflächenkontakt aufrechtzuerhalten. [2]
-- Bei 10 MPa erreichte die Anode der UNIST eine initiale Effizienz von 77,0 %, gegenüber 7,42 % bei einer konventionellen SiO-Verbundanode. [1][3]
-- In Labortests bei 10 MPa und 45 °C behielt die Zelle nach 100 Zyklen 77,0 % ihrer Kapazität, verglichen mit dem 2. Zyklus. [3]
-- Operando-Diagnosen des inneren Drucks zeigten, dass eine ungleichmäßige Lithiumkonzentration und der Verlust des Partikelkontakts konventionelles SiO bei niedrigem Druck degradieren lassen. [1][2]
-- Der DOI und der Volltext des Fachartikels (Wiley HTTP 403), die Reproduzierbarkeit in Pouch-Zellen und die Zeitpläne zur Kommerzialisierung sind am 21. Dezember 2026 weiterhin nicht bestätigt. [1][3]
+- Das Team von Hyun-Wook Lee am UNIST entwickelte SiO/PreLiSi, eine Anode für Festkörperbatterien aus Siliziummonoxid und der Lithium-Silizium-Legierung Li21Si5. [1][5]
+- Die meisten Studien zu siliziumbasierten Anoden für Festkörperbatterien verwendeten Drücke von über 50 MPa. [5][6]
+- Bei 10 MPa betrug der Wirkungsgrad im ersten Zyklus der UNIST-Anode 77,0 %, verglichen mit 7,42 % bei einer herkömmlichen Siliziummonoxid-Anode. [1][3][5]
+- Bei 10 MPa und 45 °C lag die Kapazität der UNIST-Anode im 100. Zyklus bei 77,0 % ihrer Kapazität im zweiten Zyklus. [3][5]
+- Die Studie wurde am 15. November 2026 online in Advanced Science als Artikel e78812 veröffentlicht. [5]
+- Ein Übersichtsartikel aus dem Jahr 2026 beziffert die praktische Druckgrenze für die großtechnische Herstellung und Nutzung siliziumbasierter Festkörperbatterien auf höchstens 2 MPa. [6]
 
 ## Zeitleiste
 
-- 2026-11-15: Südkoreanische Presseberichte geben an, die Studie sei am 15. November online in Advanced Science veröffentlicht worden (das Jahr konnte wegen HTTP 403 bei Wiley nicht verifiziert werden). [1][2]
-- 2026-12-21: Newsis, Kyungsang Ilbo, Viva100, Seoul Economic Daily und Edaily berichteten über die 10-MPa-Verbundanode der UNIST. [1][2][3][4][5]
+- 2026-11-15: Die Studie wird online in Advanced Science veröffentlicht. [5]
+- 2026-12-21: Das UNIST gibt das Ergebnis bekannt, und südkoreanische Medien berichten darüber. [1][2][3][4]
 
 ## Quellen
 
-1. UNIST, 낮은 압력에서도 성능 유지 전고체전지 음극 개발. 뉴시스 (Newsis). veröffentlicht 2026-12-21. https://www.newsis.com/view/NISX20261221_0003916929 (geprüft 2026-12-21; tier 2: academic or news)
-2. UNIST, 초기 충·방전 효율 10배 높인 실리콘계 복합 음극 개발. 경상일보. veröffentlicht 2026-12-21. https://www.ksilbo.co.kr/news/articleView.html?idxno=1075763 (geprüft 2026-12-21; tier 2: academic or news)
-3. 덜 눌러도 충·방전 되는 전고체전지…UNIST, 새 음극 개발. 브릿지경제. veröffentlicht 2026-12-21. https://www.viva100.com/article/20261221501153 (geprüft 2026-12-21; tier 2: academic or news)
-4. 세게 안 눌러도 된다…전고체전지 저압 음극 나왔다. 서울경제. veröffentlicht 2026-12-21. https://www.sedaily.com/article/20129040 (geprüft 2026-12-21; tier 2: academic or news)
-5. UNIST, 전고체전지 저압 충·방전 효율 10배 높였다. 이데일리. veröffentlicht 2026-12-21. https://www.edaily.co.kr/News/Read?newsId=01348086645680816&mediaCodeNo=257 (geprüft 2026-12-21; tier 2: academic or news)
-6. Batteries | U.S. Department of Energy. U.S. Department of Energy. https://www.energy.gov/cmei/vehicles/batteries (geprüft 2026-12-21; tier 1: government or public registry)
+1. UNIST, 낮은 압력에서도 성능 유지 전고체전지 음극 개발. 뉴시스 (Newsis). veröffentlicht 2026-12-21. https://www.newsis.com/view/NISX20261221_0003916929 (geprüft 2026-12-27; tier 2: academic or news)
+2. UNIST, 초기 충·방전 효율 10배 높인 실리콘계 복합 음극 개발. 경상일보. veröffentlicht 2026-12-21. https://www.ksilbo.co.kr/news/articleView.html?idxno=1075763 (geprüft 2026-12-27; tier 2: academic or news)
+3. 덜 눌러도 충·방전 되는 전고체전지…UNIST, 새 음극 개발. 브릿지경제. veröffentlicht 2026-12-21. https://www.viva100.com/article/20261221501153 (geprüft 2026-12-27; tier 2: academic or news)
+4. UNIST, 전고체전지 저압 충·방전 효율 10배 높였다. 이데일리. veröffentlicht 2026-12-21. https://www.edaily.co.kr/News/Read?newsId=01348086645680816&mediaCodeNo=257 (geprüft 2026-12-27; tier 2: academic or news)
+5. Decoding Electro-Chemo-Mechanical Coupled Failure in Silicon Monoxide-Based Anodes via Operando Pressure Monitoring for All-Solid-State Batteries. Advanced Science. veröffentlicht 2026-11-15. https://pmc.ncbi.nlm.nih.gov/articles/PMC13771295/ (geprüft 2026-12-27; tier 2: academic or news)
+6. Enabling Low-Stack-Pressure Silicon-Based All-Solid-State Batteries: Mechanisms, Materials and Manufacturing. Interdisciplinary Materials (Xi'an Jiaotong University). veröffentlicht 2026. https://scholar.xjtu.edu.cn/en/publications/enabling-low-stack-pressure-silicon-based-all-solid-state-batteri/ (geprüft 2026-12-27; tier 2: academic or news)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "UNIST-Niederdruck-Anode für Festkörperbatterien." Version 3f8cd38e, 2026-12-21. https://mimirwiki.com/de/wiki/unist-solid-state-battery
+Mimirwiki. "Niederdruck-Festkörperbatterie-Anode des UNIST." Version 861efb00, 2026-12-27. https://mimirwiki.com/de/wiki/unist-solid-state-battery
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/unist-solid-state-battery](https://mimirwiki.com/de/wiki/unist-solid-state-battery)

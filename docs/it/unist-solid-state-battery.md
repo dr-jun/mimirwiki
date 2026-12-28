@@ -1,11 +1,11 @@
 ---
 title: "Anodo a bassa pressione per batterie allo stato solido dell'UNIST"
-subtitle: "Anodo composito di SiO e Li21Si5 che consente il funzionamento a 10 MPa nelle batterie allo stato solido"
+subtitle: "Un elettrodo sperimentale a base di silicio che consente a una batteria interamente allo stato solido di funzionare a circa un quinto della consueta pressione di prova"
 canonical_url: https://mimirwiki.com/it/wiki/unist-solid-state-battery
 language: it
 page_class: concept
-revision_sha256: 32ad3817cf4fb41ce84e4768e2d1177c8d4de7ae85321afd3c63565ddd53f4d2
-date_modified: 2026-12-21
+revision_sha256: ba4963f4a11c9396a71a4b7f1d69c99334cfb8552b4d71f5c41f9e472721e9ef
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
 alternates:
@@ -31,100 +31,111 @@ translations:
 
 # Anodo a bassa pressione per batterie allo stato solido dell'UNIST
 
-> Riportato dalle testate sudcoreane il 21 dicembre 2026 (citando la pubblicazione online su Advanced Science del 15 novembre), l'anodo composito SiO-Li21Si5 dell'UNIST ha raggiunto un'efficienza coulombiana iniziale del 77,0% a 10 MPa, oltre dieci volte il 7,42% di un anodo composito SiO convenzionale alla stessa bassa pressione, e ha mantenuto il 77,0% della capacità dopo 100 cicli a 10 MPa e 45 °C.
+> L'anodo a bassa pressione dell'UNIST, chiamato SiO/PreLiSi, è una miscela di monossido di silicio e una lega di litio-silicio (Li21Si5) che consente a una batteria interamente allo stato solido di funzionare a 10 MPa, circa un quinto della pressione usata nella maggior parte degli studi precedenti sugli anodi al silicio. In celle di laboratorio a 10 MPa, è stato restituito il 77,0% della carica immessa durante la prima carica, rispetto al 7,42% di un anodo convenzionale in monossido di silicio. A 45 °C, la capacità al 100° ciclo era pari al 77,0% di quella al secondo ciclo. Lo studio è apparso su Advanced Science il 15 novembre 2026. Una rassegna del 2026 fissa il limite pratico per le celle prodotte in serie a un valore ancora inferiore, pari o inferiore a 2 MPa.
 
-L'anodo a bassa pressione per batterie allo stato solido dell'UNIST è un elettrodo composito a base di silicio che combina monossido di silicio (SiO) con una lega litio-silicio flessibile (Li21Si5). È stato sviluppato dal team del professor Hyun-Wook Lee presso l'Ulsan National Institute of Science and Technology (UNIST) per funzionare a 10 MPa, un quinto delle tipiche pressioni di impilaggio di 50 MPa.
+L'anodo a bassa pressione per batterie allo stato solido dell'UNIST è un elettrodo negativo sperimentale per batterie interamente allo stato solido, realizzato mescolando monossido di silicio (SiO) con una lega di litio-silicio (Li21Si5). I suoi sviluppatori presso l'Istituto nazionale di scienza e tecnologia di Ulsan (Ulsan National Institute of Science and Technology, UNIST), in Corea del Sud, lo chiamano SiO/PreLiSi. Ha funzionato a una pressione di 10 MPa, mentre la maggior parte degli studi precedenti sugli anodi a base di silicio comprimeva la cella a oltre 50 MPa. Lo studio di Jiyu Lee, Hyun-Wook Lee e colleghi è stato pubblicato online su Advanced Science il 15 novembre 2026.
 
-**Noto anche come:** 전고체전지 저압 구동 실리콘 복합 음극, Anodo composito SiO-Li21Si5
+**Noto anche come:** Anodo SiO/PreLiSi, Anodo composito SiO-Li21Si5, 전고체전지 저압 구동 실리콘 복합 음극
 
 ## Fatti chiave
 
-- **Gruppo di ricerca:** Prof. Hyun-Wook Lee; primo autore Lee Ji-yu (UNIST) [1]
-- **Pressione di esercizio:** 10 MPa (rispetto al tipico 50 MPa+) [2]
-- **Efficienza iniziale (10 MPa):** 77,0% (rispetto al 7,42% del SiO convenzionale) [1]
-- **Ritenzione dopo cicli (100 cicli):** 77,0% a 10 MPa, 45 °C (cella di laboratorio) [3]
-- **Rivista:** Advanced Science (online il 15 novembre) [1]
+- **Sviluppatore:** Il gruppo di ricerca di Hyun-Wook Lee presso l'UNIST, Corea del Sud [5]
+- **Materiale:** Monossido di silicio (SiO) e una lega di litio-silicio (Li21Si5) [5]
+- **Pressione di prova:** 10 MPa (oltre 50 MPa nella maggior parte degli studi precedenti sugli anodi al silicio) [5]
+- **Efficienza al primo ciclo a 10 MPa:** 77,0% (anodo convenzionale: 7,42%) [5]
+- **Capacità al 100° ciclo:** 77,0% rispetto al secondo ciclo, a 10 MPa e 45 °C [5]
+- **Pubblicazione:** Advanced Science, 15 novembre 2026 [5]
 
 ## Dati essenziali
 
-- **Istituzione:** UNIST (Energy & Chemical Engineering) [1]
-- **Responsabile / primo autore:** Hyun-Wook Lee / Lee Ji-yu [1]
-- **Materiale:** Anodo composito di SiO + lega Li21Si5 [1]
-- **Pressione di prova dello stack:** 10 MPa (circa 1/5 del tipico 50 MPa+) [2]
-- **Efficienza iniziale:** 77,0% (convenzionale: 7,42%) [1]
-- **Ritenzione dopo 100 cicli:** 77,0% (10 MPa, 45 °C) [3]
-- **Finanziamento citato:** MSIT e NRF Corea [2]
-- **Rivista:** Advanced Science [1]
+- **Tipo:** Anodo composito a base di silicio (sperimentale) [5]
+- **Sviluppatore:** Istituto nazionale di scienza e tecnologia di Ulsan (Ulsan National Institute of Science and Technology, UNIST) [5]
+- **Autori:** Jiyu Lee, Hyun-Wook Lee e altri sei [5]
+- **Materiale:** SiO e Li21Si5, miscelati in un mulino a sfere [5]
+- **Cella di prova:** Cella di laboratorio con elettrolita solido a base di solfuro e catodo NCM811 [5]
+- **Pressione di prova:** 10 MPa [5]
+- **Efficienza al primo ciclo:** 77,0% (anodo convenzionale: 7,42% a 10 MPa, 11,1% a 40 MPa) [5]
+- **Rivista:** Advanced Science, articolo e78812 [5]
+- **DOI:** 10.1002/advs.78812 [5]
+- **Finanziamento:** UNIST e Fondazione nazionale per la ricerca della Corea (National Research Foundation of Korea) [5]
 
-## Perché le batterie allo stato solido richiedono normalmente alta pressione
+## Perché le batterie interamente allo stato solido vengono compresse così fortemente
 
-Le batterie a stato solido completamente solido sostituiscono gli elettroliti liquidi infiammabili con elettroliti solidi per ridurre il rischio di incendio ed esplosione, e rappresentano un'area attiva di ricerca e sviluppo per le batterie dei veicoli elettrici.[1][6] Tuttavia, gli anodi a base di silicio si espandono e si contraggono in modo sostanziale durante la carica e la scarica, e gli elettroliti solidi non possono riempire le nuove intercapedini come fanno i liquidi.[2][3] Di conseguenza, le celle richiedono tipicamente una pressione esterna di impilaggio di **50 MPa o più** (circa 510 kg per centimetro quadrato secondo il *Kyungsang Ilbo*) per mantenere il contatto all'interfaccia, aggiungendo attacchi voluminosi e pesanti ai pacchi batteria dei veicoli elettrici.[2][4]
+Una batteria interamente allo stato solido utilizza un elettrolita solido al posto del liquido infiammabile presente in una normale batteria agli ioni di litio, riducendo il rischio di incendi ed esplosioni.[1][5] L'elettrolita solido deve rimanere a contatto con gli elettrodi, il che risulta difficile con gli anodi a base di silicio. Questi infatti si gonfiano quando la batteria si carica e si restringono quando si scarica, aprendo fessure tra l'anodo e l'elettrolita. Un liquido fluirebbe all'interno delle fessure. Un solido non può farlo, perciò la cella viene compressa per mantenere unite le parti.[2][4]
 
-## Anodo composito SiO-Li21Si5 e diagnostica operando
+La maggior parte degli studi sugli anodi a base di silicio ha utilizzato pressioni superiori a 50 MPa.[5] Tale valore corrisponde all'incirca alla pressione esercitata da un peso di 510 kg poggiato su un centimetro quadrato.[2] L'articolo dell'UNIST definisce una simile pressione poco pratica per le celle reali, specialmente nei veicoli elettrici.[5] Le apparecchiature necessarie per applicarla aumentano infatti le dimensioni e il peso del pacco batteria.[2]
 
-Il team del professor Hyun-Wook Lee (primo autore **Lee Ji-yu**) dell'UNIST ha combinato **monossido di silicio (SiO)** con una più morbida **lega litio-silicio (`Li21Si5`)**.[1][2] Utilizzando un'analisi **operando** della pressione interna in tempo reale, i ricercatori hanno dimostrato che, a pressioni esterne più basse, le particelle di SiO convenzionali perdono il contatto reciproco, causando una concentrazione non uniforme del litio in alcune particelle.[1][2]
+## Come funziona a bassa pressione l'anodo dell'UNIST
 
-La lega `Li21Si5` aggiunta si deforma in modo flessibile insieme alle variazioni di volume del SiO per preservare il contatto tra le particelle, trasportando al tempo stesso ioni di litio ed elettroni, così che il litio si distribuisce uniformemente nell'anodo.[1][3]
+Il gruppo di ricerca di Hyun-Wook Lee all'UNIST ha realizzato l'anodo macinando insieme polveri di monossido di silicio (SiO) e di una lega di litio-silicio (Li21Si5) in un mulino a sfere.[5] La lega lascia passare sia gli ioni di litio sia gli elettroni, pertanto l'anodo non necessita dell'aggiunta di elettrolita solido o di carbonio. Inoltre, la lega cede sotto pressione e mantiene le particelle a contatto. Di conseguenza, il litio si distribuisce uniformemente attraverso l'anodo anche a bassa pressione.[5]
 
-## Confronto delle prestazioni riportate a 10 MPa
+Il gruppo è giunto a questa configurazione misurando la pressione all'interno delle celle in funzione durante la carica e la scarica, un metodo di misurazione della pressione in corso d'opera chiamato pressiometria in operando (operando pressiometry).[5] Le misurazioni hanno mostrato il grado di uniformità con cui reagisce un anodo. Hanno inoltre evidenziato che miscelare una maggiore quantità di elettrolita solido in un anodo convenzionale può peggiorare le reazioni secondarie indesiderate o causare l'accumulo di litio metallico.[5]
 
-Le segnalazioni dei media coreani pubblicate il 21 dicembre 2026 (citando *Advanced Science*, online il 15 novembre) hanno riportato i seguenti parametri su cella di laboratorio a **10 MPa**:[1][2][3][4]
+## Risultati dei test a 10 MPa
 
-| Parametro (10 MPa) | Composito SiO convenzionale | Composito SiO-Li21Si5 dell'UNIST | Fonte |
+L'UNIST ha testato l'anodo in celle di laboratorio interamente allo stato solido dotate di un elettrolita solido a base di solfuro e di un catodo NCM811.[5] L'efficienza al primo ciclo è la quota della carica immessa durante la prima carica che viene restituita nella prima scarica.[2][3]
+
+| Misurazione | Anodo convenzionale (SiO631) | Anodo UNIST (SiO/PreLiSi) | Fonte |
 | --- | --- | --- | --- |
-| Efficienza coulombiana iniziale | 7,42% | **77,0%** (>10x più alta) | Newsis, Viva100 [1][3] |
-| Ritenzione della capacità (100 cicli) | Non specificato | **77,0%** (a 45 °C rispetto al 2° ciclo) | Viva100 [3] |
+| Efficienza al primo ciclo a 10 MPa | 7,42% | 77,0% | [5] |
+| Capacità al 100° ciclo rispetto al secondo, a 10 MPa e 45 °C | Inferiore rispetto all'anodo UNIST | 77,0% | [5] |
 
-La ricerca è stata sostenuta dal Ministero della Scienza e delle TIC della Corea del Sud (MSIT) e dalla National Research Foundation of Korea (NRF).[2][4]
+L'anodo convenzionale in questo confronto, SiO631, è composto da monossido di silicio, elettrolita solido e nanofibre di carbonio miscelati in un rapporto 6:3:1. Comprimendolo a 40 MPa, la sua efficienza al primo ciclo è salita solo all'11,1%.[5] Il test sui 100 cicli ha utilizzato una velocità di 0,5 C, alla quale una carica completa richiede circa due ore.[5]
 
-## Elementi non confermati sull'anodo per batterie allo stato solido dell'UNIST
+## Questioni lasciate aperte dallo studio sull'anodo dell'UNIST
 
-Al 21 dicembre 2026, l'accesso diretto all'articolo originale di *Advanced Science* sul sito Wiley ha restituito HTTP 403. Pertanto il DOI dell'articolo, il protocollo sperimentale completo e l'anno esatto di pubblicazione indicato nella pagina della rivista non sono stati verificati direttamente, oltre alle descrizioni della stampa coreana che riportano "online il 15 novembre".[1][2] La riproducibilità su celle pouch di grande formato, i costi di produzione e i tempi di adozione da parte dei produttori commerciali di batterie per veicoli elettrici restano non confermati.[3][4]
+I dati relativi all'anodo dell'UNIST provengono da piccole celle di laboratorio e il test sui 100 cicli è stato condotto a 45 °C.[3][5] L'articolo non riporta risultati per le grandi celle a sacchetto (pouch cell) utilizzate nei veicoli elettrici, e gli articoli di stampa sullo studio non indicano alcuna data per l'impiego commerciale.[1][2][3][4][5]
+
+Una rassegna del 2026 condotta da ricercatori dell'Università Jiaotong di Xi'an (Xi'an Jiaotong University) e di FAW Group fissa a 2 MPa o meno il limite pratico di pressione per produrre e utilizzare tali celle su larga scala. Si tratta di un valore inferiore ai 10 MPa dello studio dell'UNIST.[6]
 
 ## Domande frequenti
 
-### Perché le batterie allo stato solido necessitano di pressione di impilaggio?
+### Perché le batterie allo stato solido hanno bisogno di pressione?
 
-Gli elettroliti solidi non possono scorrere come i liquidi per riempire i vuoti creati quando gli anodi a base di silicio si espandono e si contraggono. Senza un'alta pressione esterna (tipicamente 50 MPa+), le particelle perdono contatto e le prestazioni calano bruscamente. [2][3]
+Un elettrolita solido non può fluire nelle fessure che si aprono quando un anodo a base di silicio si gonfia e si restringe, perciò la cella viene compressa per mantenere le parti a contatto. La maggior parte degli studi sugli anodi a base di silicio ha utilizzato più di 50 MPa. [2][4][5]
 
-### Quali prestazioni ha ottenuto l'UNIST a 10 MPa?
+### Quali prestazioni ha raggiunto l'anodo dell'UNIST a 10 MPa?
 
-A 10 MPa, l'anodo composito SiO-Li21Si5 dell'UNIST ha raggiunto un'efficienza coulombiana iniziale del 77,0% (rispetto al 7,42% di un anodo composito SiO convenzionale) e ha mantenuto il 77,0% della capacità dopo 100 cicli a 45 °C nei test di laboratorio. [1][3]
+La sua efficienza al primo ciclo è stata del 77,0%, rispetto al 7,42% di un anodo convenzionale in monossido di silicio alla stessa pressione. A 10 MPa e 45 °C, la sua capacità al 100° ciclo è stata pari al 77,0% della capacità al secondo ciclo. [1][3][5]
 
-### In che modo il Li21Si5 aiuta il funzionamento a bassa pressione?
+### Che funzione svolge Li21Si5 nell'anodo?
 
-Si deforma in modo flessibile per mantenere il contatto mentre il SiO si espande e si contrae, conducendo al tempo stesso sia ioni di litio sia elettroni, così che il litio si immagazzina uniformemente nell'elettrodo. [1][3]
+Trasporta sia gli ioni di litio sia gli elettroni e cede sotto pressione, in modo che le particelle rimangano a contatto e il litio si distribuisca uniformemente. L'anodo non richiede l'aggiunta di elettrolita solido né di carbonio. [5]
 
-### La tecnologia è pronta per i pacchi batteria commerciali dei veicoli elettrici?
+### L'anodo dell'UNIST è pronto per i veicoli elettrici?
 
-Non confermato. I risultati riportati provengono da celle di laboratorio; la validazione su celle pouch di grande area, i costi di produzione e i tempi di adozione industriale restano non confermati al 21 dicembre 2026. [3][4]
+No. I risultati pubblicati provengono da piccole celle di laboratorio e non è stata fornita alcuna data per l'uso commerciale. Una rassegna del 2026 fissa il limite pratico per le celle prodotte in serie a 2 MPa o meno, un valore inferiore ai 10 MPa di questo studio. [3][5][6]
+
+### Chi ha sviluppato l'anodo a bassa pressione?
+
+Lo ha sviluppato il gruppo di ricerca di Hyun-Wook Lee presso l'Istituto nazionale di scienza e tecnologia di Ulsan (Ulsan National Institute of Science and Technology, UNIST), in Corea del Sud. Jiyu Lee è il primo autore dell'articolo, pubblicato online su Advanced Science il 15 novembre 2026. [1][5]
 
 ## Frasi citabili
 
-- Il team del professor Hyun-Wook Lee dell'UNIST (primo autore Lee Ji-yu) ha sviluppato un anodo composito di SiO e Li21Si5 per batterie allo stato solido. [1][2]
-- Le batterie allo stato solido convenzionali richiedono spesso una pressione esterna di 50 MPa o più (~510 kg/cm2) per mantenere il contatto all'interfaccia. [2]
-- A 10 MPa, l'anodo dell'UNIST ha raggiunto un'efficienza iniziale del 77,0% contro il 7,42% di un anodo composito SiO convenzionale. [1][3]
-- Nei test di laboratorio a 10 MPa e 45 °C, la cella ha mantenuto il 77,0% della capacità dopo 100 cicli rispetto al suo secondo ciclo. [3]
-- La diagnostica operando della pressione interna ha mostrato che una concentrazione non uniforme del litio e la perdita di contatto tra le particelle degradano il SiO convenzionale a bassa pressione. [1][2]
-- Il DOI e il testo completo dell'articolo (Wiley HTTP 403), la riproducibilità delle celle pouch e i tempi di commercializzazione restano non confermati al 21 dicembre 2026. [1][3]
+- Il gruppo di ricerca di Hyun-Wook Lee presso l'UNIST ha sviluppato SiO/PreLiSi, un anodo per batterie interamente allo stato solido composto da monossido di silicio e dalla lega di litio-silicio Li21Si5. [1][5]
+- La maggior parte degli studi sugli anodi a base di silicio per batterie interamente allo stato solido ha utilizzato pressioni superiori a 50 MPa. [5][6]
+- A 10 MPa, l'efficienza al primo ciclo dell'anodo dell'UNIST è stata del 77,0%, rispetto al 7,42% di un anodo convenzionale in monossido di silicio. [1][3][5]
+- A 10 MPa e 45 °C, la capacità dell'anodo dell'UNIST al 100° ciclo è stata pari al 77,0% della sua capacità al secondo ciclo. [3][5]
+- Lo studio è stato pubblicato online su Advanced Science il 15 novembre 2026 come articolo e78812. [5]
+- Una rassegna del 2026 fissa a 2 MPa o meno il limite pratico di pressione per produrre e utilizzare su larga scala batterie interamente allo stato solido a base di silicio. [6]
 
 ## Cronologia
 
-- 2026-11-15: La stampa coreana riporta che lo studio è stato pubblicato online su Advanced Science il 15 novembre (anno non verificato su Wiley a causa dell'HTTP 403). [1][2]
-- 2026-12-21: Newsis, Kyungsang Ilbo, Viva100, Seoul Economic Daily ed Edaily hanno pubblicato articoli sull'anodo composito a 10 MPa dell'UNIST. [1][2][3][4][5]
+- 2026-11-15: Lo studio viene pubblicato online su Advanced Science. [5]
+- 2026-12-21: L'UNIST annuncia il risultato e gli organi di stampa sudcoreani ne danno notizia. [1][2][3][4]
 
 ## Fonti
 
-1. UNIST, 낮은 압력에서도 성능 유지 전고체전지 음극 개발. 뉴시스 (Newsis). pubblicato 2026-12-21. https://www.newsis.com/view/NISX20261221_0003916929 (verificato 2026-12-21; tier 2: academic or news)
-2. UNIST, 초기 충·방전 효율 10배 높인 실리콘계 복합 음극 개발. 경상일보. pubblicato 2026-12-21. https://www.ksilbo.co.kr/news/articleView.html?idxno=1075763 (verificato 2026-12-21; tier 2: academic or news)
-3. 덜 눌러도 충·방전 되는 전고체전지…UNIST, 새 음극 개발. 브릿지경제. pubblicato 2026-12-21. https://www.viva100.com/article/20261221501153 (verificato 2026-12-21; tier 2: academic or news)
-4. 세게 안 눌러도 된다…전고체전지 저압 음극 나왔다. 서울경제. pubblicato 2026-12-21. https://www.sedaily.com/article/20129040 (verificato 2026-12-21; tier 2: academic or news)
-5. UNIST, 전고체전지 저압 충·방전 효율 10배 높였다. 이데일리. pubblicato 2026-12-21. https://www.edaily.co.kr/News/Read?newsId=01348086645680816&mediaCodeNo=257 (verificato 2026-12-21; tier 2: academic or news)
-6. Batteries | U.S. Department of Energy. U.S. Department of Energy. https://www.energy.gov/cmei/vehicles/batteries (verificato 2026-12-21; tier 1: government or public registry)
+1. UNIST, 낮은 압력에서도 성능 유지 전고체전지 음극 개발. 뉴시스 (Newsis). pubblicato 2026-12-21. https://www.newsis.com/view/NISX20261221_0003916929 (verificato 2026-12-27; tier 2: academic or news)
+2. UNIST, 초기 충·방전 효율 10배 높인 실리콘계 복합 음극 개발. 경상일보. pubblicato 2026-12-21. https://www.ksilbo.co.kr/news/articleView.html?idxno=1075763 (verificato 2026-12-27; tier 2: academic or news)
+3. 덜 눌러도 충·방전 되는 전고체전지…UNIST, 새 음극 개발. 브릿지경제. pubblicato 2026-12-21. https://www.viva100.com/article/20261221501153 (verificato 2026-12-27; tier 2: academic or news)
+4. UNIST, 전고체전지 저압 충·방전 효율 10배 높였다. 이데일리. pubblicato 2026-12-21. https://www.edaily.co.kr/News/Read?newsId=01348086645680816&mediaCodeNo=257 (verificato 2026-12-27; tier 2: academic or news)
+5. Decoding Electro-Chemo-Mechanical Coupled Failure in Silicon Monoxide-Based Anodes via Operando Pressure Monitoring for All-Solid-State Batteries. Advanced Science. pubblicato 2026-11-15. https://pmc.ncbi.nlm.nih.gov/articles/PMC13771295/ (verificato 2026-12-27; tier 2: academic or news)
+6. Enabling Low-Stack-Pressure Silicon-Based All-Solid-State Batteries: Mechanisms, Materials and Manufacturing. Interdisciplinary Materials (Xi'an Jiaotong University). pubblicato 2026. https://scholar.xjtu.edu.cn/en/publications/enabling-low-stack-pressure-silicon-based-all-solid-state-batteri/ (verificato 2026-12-27; tier 2: academic or news)
 
 ## Cita questa pagina
 
-Mimirwiki. "Anodo a bassa pressione per batterie allo stato solido dell'UNIST." Versione 32ad3817, 2026-12-21. https://mimirwiki.com/it/wiki/unist-solid-state-battery
+Mimirwiki. "Anodo a bassa pressione per batterie allo stato solido dell'UNIST." Versione ba4963f4, 2026-12-27. https://mimirwiki.com/it/wiki/unist-solid-state-battery
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/unist-solid-state-battery](https://mimirwiki.com/it/wiki/unist-solid-state-battery)

@@ -1,11 +1,11 @@
 ---
-title: "Veículo Lançador H3 (H3 Launch Vehicle)"
-subtitle: "Foguete orbital japonês de dois estágios e combustível líquido, principal veículo da JAXA e da Mitsubishi Heavy Industries, desenvolvido em conjunto"
+title: "Veículo Lançador H3"
+subtitle: "Principal foguete lançador de satélites do Japão, desenvolvido pela JAXA e pela Mitsubishi Heavy Industries"
 canonical_url: https://mimirwiki.com/pt/wiki/h3-launch-vehicle
 language: pt
 page_class: entity
-revision_sha256: 7774104cf7187d9b53ac8be3b4f954cb94b2e1d8cba37caacde9ec27dccd7fd6
-date_modified: 2026-11-27
+revision_sha256: af2033a41fb150e6afb5442405024f2369322bd07ef840b0f0954c555a8b592a
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
 alternates:
@@ -29,102 +29,130 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/pt/wiki/h3-launch-vehicle](https://mimirwiki.com/pt/wiki/h3-launch-vehicle)
 
-# Veículo Lançador H3 (H3 Launch Vehicle)
+# Veículo Lançador H3
 
-> O H3 é o foguete orbital japonês de dois estágios e combustível líquido, desenvolvido em conjunto pela JAXA e pela Mitsubishi Heavy Industries (MHI) para suceder os H-IIA e H-IIB. Em 20 de novembro de 2026, a JAXA e a MHI acordaram transferir à MHI a responsabilidade legal de operadora de lançamento dos foguetes H3-22 com motores LE-9 Tipo 1A, a partir do Voo 11, programado para 11 de janeiro de 2027.
+> O Veículo Lançador H3 é o principal foguete orbital do Japão, um veículo de dois estágios movido a combustível líquido desenvolvido desde 2014 pela JAXA e pela Mitsubishi Heavy Industries (MHI) para substituir o H-IIA e o H-IIB. Em 27 de dezembro de 2026, dois lançamentos estavam programados: o Voo 11 em 11 de janeiro de 2027, com um satélite de coleta de informações do governo japonês, e o Voo 12 em 27 de fevereiro de 2027, com um satélite do Ministério da Defesa. O Voo 11 será o primeiro em que a MHI assumirá da JAXA a função de operadora legal de lançamento. A configuração H3-22 obteve sucesso em cinco de seus sete lançamentos até 20 de novembro de 2026.
 
-O Veículo Lançador H3 (H3 Launch Vehicle) é o foguete orbital japonês de dois estágios e combustível líquido, principal veículo do país, desenvolvido em conjunto desde 2014 pela Agência de Exploração Aeroespacial do Japão (Japan Aerospace Exploration Agency, JAXA) e pela Mitsubishi Heavy Industries (MHI) para substituir os veículos lançadores H-IIA e H-IIB. Embora a MHI forneça serviços comerciais de transporte de lançamento desde o Voo 4, a JAXA manteve anteriormente a responsabilidade legal como operadora oficial de lançamento, nos termos da Lei sobre Atividades Espaciais do Japão. Em 20 de novembro de 2026, a JAXA e a MHI anunciaram um acordo para transferir gradualmente à MHI as operações de lançamento da configuração H3-22, equipada com motores principais de primeiro estágio LE-9 Tipo 1A, começando pelo Voo 11 (H3-F11), que a MHI programou para 11 de janeiro de 2027, a partir do Centro Espacial de Tanegashima, transportando um satélite japonês de coleta de informações do governo.
+O Veículo Lançador H3 (H3 Launch Vehicle) é o principal foguete do Japão para colocar satélites em órbita. Ele possui dois estágios e utiliza combustível líquido. A Agência Japonesa de Exploração Aeroespacial (JAXA) e a Mitsubishi Heavy Industries (MHI) o desenvolvem desde 2014 para substituir os foguetes H-IIA e H-IIB. Até agora, a JAXA tem sido a operadora legal de lançamento em todos os voos do H3. Em 20 de novembro de 2026, a JAXA e a MHI concordaram que a MHI assumirá essa função para a configuração H3-22 a partir do Voo 11, programado para 11 de janeiro de 2027.
 
 **Também conhecido como:** Foguete H3, H3ロケット
 
 ## Fatos principais
 
-- **Desenvolvedores:** JAXA e Mitsubishi Heavy Industries (MHI) (em 2026-11-20) [3]
-- **Configuração inicial transferida:** H3-22 com motores de primeiro estágio LE-9 Tipo 1A (em 2026-11-20) [1]
-- **Primeiro voo operado pela MHI:** Voo 11 do H3 (programado para 11 de janeiro de 2027, das 08:00 às 10:00 JST) (em 2026-11-20) [5]
-- **Local de lançamento:** Centro Espacial de Tanegashima, Prefeitura de Kagoshima, Japão (em 2026-11-20) [5]
+- **Desenvolvedores:** JAXA e Mitsubishi Heavy Industries (MHI) [3]
+- **Próximo lançamento:** Voo 11, programado para 11 de janeiro de 2027, das 08:00 às 10:00 (horário do Japão) (em 2026-12-27) [2]
+- **Lançamento seguinte:** Voo 12, programado para 27 de fevereiro de 2027, das 15:50 às 17:30 (horário do Japão) (em 2026-12-27) [7]
+- **Operadora legal de lançamento:** MHI para o H3-22 a partir do Voo 11; JAXA anteriormente (em 2026-11-20) [1]
+- **Histórico de lançamentos do H3-22:** 5 sucessos em 7 lançamentos (em 2026-11-20) [5]
+- **Local de lançamento:** Centro Espacial de Tanegashima, Japão [2]
 
 ## Dados básicos
 
-- **Tipo de veículo:** Veículo lançador orbital de dois estágios e combustível líquido [6]
-- **Desenvolvedores conjuntos:** JAXA e Mitsubishi Heavy Industries (MHI) [3]
-- **Início do desenvolvimento:** 2014 (sucessor dos H-IIA e H-IIB) [3]
-- **Provedora de transporte de lançamento:** Mitsubishi Heavy Industries (desde o Voo 4) [1]
-- **Operadora legal de lançamento:** Transferência da JAXA para a MHI para o H3-22 (LE-9 Tipo 1A) a partir do Voo 11 [1]
-- **Carga útil planejada para o Voo 11:** Satélite japonês de coleta de informações do governo (Optical Time-Axis Diversification 1) [2]
-- **Local de lançamento:** Centro Espacial de Tanegashima, Japão [5]
+- **Tipo:** Foguete orbital de dois estágios a combustível líquido [5]
+- **Desenvolvedores:** JAXA e Mitsubishi Heavy Industries (MHI) [3]
+- **Início do desenvolvimento:** 2014 [3]
+- **Substitui:** H-IIA e H-IIB [3]
+- **Carga útil para órbita de transferência geoestacionária:** Cerca de 2 a 7 toneladas, dependendo da configuração [3]
+- **Comprimento:** 63 metros (H3-24L) [4]
+- **Primeiro voo:** Março de 2023 (falhou) [3]
+- **Serviço de lançamento:** MHI desde o Voo 4, exceto no Voo 6 [1]
+- **Operadora legal de lançamento:** MHI para o H3-22 a partir do Voo 11; JAXA anteriormente (em 2026-11-20) [1]
+- **Próximo lançamento:** Voo 11, 11 de janeiro de 2027 (programado) (em 2026-12-27) [2]
+- **Local de lançamento:** Centro Espacial de Tanegashima, Japão [2]
 
-## Histórico de desenvolvimento e registro de voos do H3
+## Desenvolvimento e histórico de voos do H3
 
-O desenvolvimento do Veículo Lançador H3 começou em 2014 para substituir os foguetes H-IIA e H-IIB do Japão, com a Mitsubishi Heavy Industries como contratante principal, coordenando o desenvolvimento do veículo e codesenvolvendo o sistema de motores com a JAXA.[3][4] Problemas na qualificação do motor LE-9 adiaram o lançamento inaugural de 2021 para 2023. Em março de 2023, o primeiro veículo de teste (TF1) falhou devido a uma falha na ignição do motor do segundo estágio.[3]
+A JAXA classifica o Veículo Lançador H3 como o principal veículo lançador do Japão.[4] Seu desenvolvimento começou em 2014 para substituir os foguetes H-IIA e H-IIB. A Mitsubishi Heavy Industries (MHI) coordena o desenvolvimento do veículo como contratante principal e desenvolveu o sistema de propulsão em conjunto com a JAXA.[3] Problemas encontrados em testes do motor principal LE-9 em 2020 adiaram o primeiro voo de 2021 para 2023.[3]
 
-Após as medidas corretivas, os Voos 2 a 5 foram bem-sucedidos.[3] Segundo reportagem da Jiji Press de novembro de 2026, publicada no The Japan Times, o programa H3 também sofreu uma falha com o Voo 8, em dezembro de 2025, e depois registrou três lançamentos consecutivos bem-sucedidos antes da decisão de transferência operacional de novembro de 2026.[6]
+O primeiro H3, lançado em março de 2023, falhou porque o motor do segundo estágio não entrou em ignição. Os voos 2 a 5 obtiveram sucesso.[3] O Voo 8 falhou em dezembro de 2025 e os três lançamentos seguintes foram bem-sucedidos, informou o The Japan Times em novembro de 2026.[5]
 
-## Quem cuida do desenvolvimento do foguete e quem opera os serviços de lançamento
+O H3-22, a configuração utilizada com mais frequência, havia obtido sucesso em cinco de seus sete lançamentos até 20 de novembro de 2026.[5]
 
-No anúncio de 20 de novembro de 2026, a JAXA detalhou como as responsabilidades de desenvolvimento e de operadora de lançamento são divididas entre a JAXA e a MHI.[1] Desde o Voo 4, a MHI já fornecia serviços de transporte de lançamento, enquanto a JAXA atuava como operadora de lançamento prevista em lei, nos termos da Lei sobre o Lançamento de Espaçonaves, etc. e o Controle de Espaçonaves (Act on Launching of Spacecraft, etc. and Control of Spacecraft).[1]
+## As três configurações do H3
 
-| Função | Arranjo anterior (Voos 4-10) | Transferência gradual (a partir do Voo 11, H3-22 Tipo 1A) |
-| --- | --- | --- |
-| Serviço de transporte de lançamento | Mitsubishi Heavy Industries (MHI) | Mitsubishi Heavy Industries (MHI) |
-| Operadora legal de lançamento | JAXA | Mitsubishi Heavy Industries (MHI) |
-| Motor LE-9 Tipo 2 e melhorias do foguete | JAXA (com a MHI) | A JAXA continua o desenvolvimento; transferência gradual prevista |
+O H3 é construído em três configurações, de modo que o foguete possa ser adequado ao peso e à órbita de cada satélite.[3][4] O nome indica a montagem. No H3-22, o primeiro dígito corresponde ao número de motores principais LE-9 e o segundo, ao número de propulsores auxiliares a combustível sólido. Uma letra após os dígitos (S, L ou W) indica o tamanho da coifa, a cobertura que protege o satélite durante o lançamento.[3]
 
-Sob o acordo, a MHI assume tanto a prestação do serviço de transporte de lançamento quanto as funções de operadora legal de lançamento para a configuração H3-22, equipada com motores LE-9 Tipo 1A.[1][7] A JAXA continuará desenvolvendo o motor LE-9 Tipo 2 e buscando melhorias de desempenho e operabilidade do H3. As demais configurações e os lançamentos com o Tipo 2 devem passar gradualmente para operações do setor privado, após consultas às partes interessadas.[1]
+| Configuração | Motores principais LE-9 | Propulsores a combustível sólido | Fonte |
+| --- | --- | --- | --- |
+| H3-30 | 3 | Nenhum | [3] |
+| H3-22 | 2 | 2 | [3] |
+| H3-24 | 2 | 4 | [3] |
 
-## Plano de lançamento do Voo 11 do H3 sob operação da MHI
+Dependendo da configuração, o H3 pode transportar cerca de 2 a 7 toneladas para uma órbita de transferência geoestacionária, a trajetória que leva à órbita elevada usada por muitos satélites de comunicações.[3] O H3-24L tem 63 metros de comprimento e pesa 574 toneladas sem satélite.[4]
 
-Em 20 de novembro de 2026, a MHI anunciou que o Voo 11 (H3-F11) levará o satélite japonês de coleta de informações Optical Time-Axis Diversification 1, operado pelo Centro de Inteligência por Satélite do Gabinete (Cabinet Satellite Intelligence Center).[2][5] O lançamento está programado para 11 de janeiro de 2027, com janela entre 08:00 e 10:00 JST, no Centro Espacial de Tanegashima, na Prefeitura de Kagoshima.[5]
+## Quem desenvolve e quem lança o H3
 
-## Marcos do H3 ainda não verificados em novembro de 2026
+A MHI presta o serviço de lançamento do H3 desde o Voo 4, enquanto a JAXA atua como operadora de lançamento nos termos da legislação japonesa sobre lançamento de satélites.[1] O Voo 6 foi uma exceção: tratou-se de um veículo de teste para a configuração H3-30, e a JAXA realizou o lançamento sem o serviço de lançamento da MHI.[1] Em 20 de novembro de 2026, a JAXA anunciou que a MHI assumirá ambas as funções para o H3-22 equipado com a versão atual do motor principal, o LE-9 Tipo 1A (Type 1A).[1][6]
 
-Até 27 de novembro de 2026, permanecem não confirmadas a execução real do Voo 11 do H3 sob a responsabilidade legal de operadora de lançamento da MHI e as datas exatas para ampliar a transferência ao setor privado para outras configurações do H3 e para os lançamentos com o motor LE-9 Tipo 2.[1][5]
+| Função | Voos 4 a 10 do H3 | H3-22 a partir do Voo 11 | Fonte |
+| --- | --- | --- | --- |
+| Serviço de lançamento | MHI, exceto no Voo 6 | MHI | [1] |
+| Operadora legal de lançamento | JAXA | MHI | [1] |
+
+A JAXA continuará desenvolvendo a próxima versão do motor, o LE-9 Tipo 2 (Type 2), e aprimorando o foguete. Os lançamentos das demais configurações, bem como os lançamentos com o motor Tipo 2, deverão ser transferidos ao setor privado em etapas, após consultas.[1] A JAXA continuará conduzindo lançamentos que coloquem em uso componentes recém-desenvolvidos.[5]
+
+## Próximos lançamentos do H3
+
+Dois lançamentos do H3 têm datas anunciadas até 27 de dezembro de 2026. O Voo 11 será o primeiro com a MHI como operadora legal de lançamento. Ele levará um satélite de coleta de informações do governo japonês, e a MHI realizará o lançamento para o Centro de Inteligência por Satélite do Gabinete (Cabinet Satellite Intelligence Center).[1][2] O Voo 12 transportará um satélite que o Ministério da Defesa está desenvolvendo para consciência situacional espacial (space domain awareness), a atividade de monitorar o que acontece no espaço.[7]
+
+| Voo | Carga útil | Lançamento programado (horário do Japão) | Período de reserva | Local de lançamento | Fonte |
+| --- | --- | --- | --- | --- | --- |
+| Voo 11 | Satélite de coleta de informações, Diversificação Óptica de Eixo Temporal 1 (Optical Time-Axis Diversification 1) | Segunda-feira, 11 de janeiro de 2027, das 08:00 às 10:00 | 12 de janeiro a 28 de fevereiro de 2027 | Centro Espacial de Tanegashima | [2] |
+| Voo 12 | Satélite de Consciência Situacional Espacial (SDA) | Sábado, 27 de fevereiro de 2027, das 15:50 às 17:30 | 28 de fevereiro a 31 de março de 2027 | Centro Espacial de Tanegashima | [7] |
+
+A MHI anunciou a data do Voo 11 em 20 de novembro de 2026, e a JAXA anunciou a data do Voo 12 em 22 de dezembro de 2026.[2][7]
 
 ## Perguntas frequentes
 
 ### O que é o Veículo Lançador H3?
 
-O Veículo Lançador H3 é o foguete orbital japonês de dois estágios e combustível líquido, principal veículo do país, desenvolvido em conjunto pela JAXA e pela Mitsubishi Heavy Industries desde 2014 para suceder os foguetes H-IIA e H-IIB. [3][6]
+É o principal foguete do Japão para colocar satélites em órbita. A JAXA e a Mitsubishi Heavy Industries desenvolvem o foguete de dois estágios e combustível líquido desde 2014 para substituir o H-IIA e o H-IIB. [3][5]
 
-### Quem cuida do desenvolvimento do foguete H3 e quem opera os serviços de lançamento?
+### Quando será o próximo lançamento do H3?
 
-A JAXA e a MHI desenvolvem o foguete em conjunto, e a JAXA continua o desenvolvimento do motor LE-9 Tipo 2 e as melhorias do veículo. Nas operações de lançamento, a MHI presta serviços de transporte desde o Voo 4 e, pelo acordo de 20 de novembro de 2026, também assume as funções de operadora legal de lançamento para os lançamentos do H3-22 (LE-9 Tipo 1A) a partir do Voo 11. [1][3]
+O Voo 11 está programado para 11 de janeiro de 2027, entre 08:00 e 10:00 (horário do Japão), a partir do Centro Espacial de Tanegashima. Em caso de adiamento, o período de reserva vai de 12 de janeiro a 28 de fevereiro de 2027. O Voo 12 está programado para 27 de fevereiro de 2027. [2][7]
 
-### Quando está programado o primeiro lançamento do H3 sob responsabilidade legal da MHI?
+### Quem lança o H3, a JAXA ou a Mitsubishi Heavy Industries?
 
-A MHI programou o Voo 11 do H3 (H3-F11) para 11 de janeiro de 2027, entre 08:00 e 10:00 JST, a partir do Centro Espacial de Tanegashima, transportando um satélite japonês de coleta de informações do governo. [2][5]
+Ambas participaram até agora. A Mitsubishi Heavy Industries presta o serviço de lançamento desde o Voo 4, exceto no Voo 6, e a JAXA atuou como operadora legal de lançamento. A partir do Voo 11, a Mitsubishi Heavy Industries assume ambas as funções para a configuração H3-22. [1]
 
-### Todas as configurações do H3 foram transferidas à MHI de uma só vez?
+### Qual é a confiabilidade do H3?
 
-Não. A transferência inicial abrange apenas a configuração H3-22, com motores LE-9 Tipo 1A. As demais configurações e os lançamentos com o motor LE-9 Tipo 2 devem passar gradualmente para operações do setor privado, após novas consultas. [1]
+A configuração H3-22 havia obtido sucesso em cinco de seus sete lançamentos até 20 de novembro de 2026. O primeiro H3 falhou em março de 2023 e o Voo 8 falhou em dezembro de 2025, mas os três lançamentos após o Voo 8 foram bem-sucedidos. [3][5]
+
+### Todas as configurações do H3 serão transferidas para a Mitsubishi Heavy Industries de uma só vez?
+
+Não. A primeira etapa abrange apenas o H3-22 com o motor LE-9 Tipo 1A. As demais configurações e os lançamentos com o motor LE-9 Tipo 2 deverão passar ao setor privado em etapas, após consultas. [1]
 
 ## Frases citáveis
 
-- Em 20 de novembro de 2026, a JAXA e a MHI acordaram que a MHI assumirá tanto a prestação do serviço de transporte de lançamento quanto as funções de operadora legal de lançamento para os foguetes H3-22 com motores LE-9 Tipo 1A. [1][7]
-- A MHI programou o Voo 11 do H3 para 11 de janeiro de 2027 (08:00-10:00 JST), a partir do Centro Espacial de Tanegashima, transportando um satélite japonês de coleta de informações do governo. [2][5]
-- O desenvolvimento do H3 começou em 2014 para substituir os H-IIA e H-IIB, com a MHI como contratante principal e codesenvolvedora do sistema de motores com a JAXA. [3]
-- A JAXA continuará desenvolvendo o motor LE-9 Tipo 2 e melhorando o desempenho do H3, enquanto as demais configurações e os lançamentos com o Tipo 2 passarão gradualmente para operações privadas. [1]
+- A JAXA e a Mitsubishi Heavy Industries desenvolvem o Veículo Lançador H3 desde 2014 para substituir o H-IIA e o H-IIB. [3]
+- Em 20 de novembro de 2026, a JAXA e a Mitsubishi Heavy Industries concordaram que a Mitsubishi Heavy Industries será a operadora legal de lançamento do H3-22 equipado com motores LE-9 Tipo 1A. [1][6]
+- O Voo 11 do H3 está programado para 11 de janeiro de 2027, das 08:00 às 10:00 (horário do Japão), a partir do Centro Espacial de Tanegashima, transportando um satélite de coleta de informações do governo japonês. [2]
+- O Voo 12 do H3 está programado para 27 de fevereiro de 2027, das 15:50 às 17:30 (horário do Japão), a partir do Centro Espacial de Tanegashima, transportando um satélite de Consciência Situacional Espacial do Ministério da Defesa. [7]
+- A configuração H3-22 havia obtido sucesso em cinco de seus sete lançamentos até 20 de novembro de 2026. [5]
 
 ## Linha do tempo
 
-- 2014: A JAXA e a MHI iniciam o desenvolvimento do Veículo Lançador H3 para suceder os H-IIA e H-IIB. [3]
-- 2023-03: O primeiro veículo de teste do H3 (TF1) falha devido a uma falha na ignição do motor do segundo estágio. [3]
-- 2025-12: O Voo 8 do H3 falha, e depois o veículo registra três lançamentos consecutivos bem-sucedidos. [6]
-- 2026-11-20: A JAXA e a MHI anunciam a transferência gradual das operações de lançamento do H3-22 (LE-9 Tipo 1A) para a MHI, e a MHI programa o Voo 11 para 11 de janeiro de 2027. [1][2][5]
+- 2014: Inicia-se o desenvolvimento do H3. [3]
+- 2023-03: O primeiro H3 falha porque o motor do segundo estágio não entra em ignição. [3]
+- 2025-12: O Voo 8 falha. [5]
+- 2026-11-20: A JAXA e a Mitsubishi Heavy Industries anunciam a mudança de operadora de lançamento para o H3-22, e o Voo 11 é programado para 11 de janeiro de 2027. [1][2]
+- 2026-12-22: A JAXA programa o Voo 12 para 27 de fevereiro de 2027. [7]
 
 ## Fontes
 
-1. Phased Transition to Private-Sector Launches of the H3 Launch Vehicle. Japan Aerospace Exploration Agency (JAXA). publicado 2026-11-20. https://www.jaxa.jp/press/2026/11/20261120-1_j.html (verificado 2026-11-27; tier 2: academic or news)
-2. Launch of H3 Launch Vehicle No. 11. Mitsubishi Heavy Industries (MHI). publicado 2026-11-20. https://www.mhi.com/jp/news/261120.html (verificado 2026-11-27; tier 3: official site)
-3. Continued Evolution of H3 Launch Vehicle to Achieve Globally Preferred Launch Service. Mitsubishi Heavy Industries Technical Review. publicado 2025-12. https://www.mhi.com/technology/review/sites/g/files/jwhtju2326/files/2025-12/e624120.pdf (verificado 2026-11-27; tier 3: official site)
-4. H3 Launch Vehicle. Japan Aerospace Exploration Agency (JAXA). https://global.jaxa.jp/projects/rockets/h3/ (verificado 2026-11-27; tier 2: academic or news)
-5. Japan to Transfer H3 Rocket Launch Operations to Mitsubishi. Nippon.com (Jiji Press). publicado 2026-11-20. https://www.nippon.com/en/articles/-/57796 (verificado 2026-11-27; tier 2: academic or news)
-6. Mitsubishi Heavy Industries to take on launch operations for Japan's H3 rocket. The Japan Times. publicado 2026-11-20. https://www.japantimes.co.jp/business/2026/11/20/companies/h3-rocket-mitsubishi/ (verificado 2026-11-27; tier 2: academic or news)
-7. Mitsubishi Heavy to operate select H3 launches under JAXA agreement. International Business Times Japan. publicado 2026-11-20. https://jp.ibtimes.com/mitsubishi-heavy-operate-select-h3-launches-under-jaxa-agreement-105291 (verificado 2026-11-27; tier 2: academic or news)
+1. H3ロケットの民間による打上げへの段階的移行. Japan Aerospace Exploration Agency (JAXA). publicado 2026-11-20. https://www.jaxa.jp/press/2026/11/20261120-1_j.html (verificado 2026-12-27; tier 2: academic or news)
+2. H3ロケット11号機の打上げについて. Mitsubishi Heavy Industries (MHI). publicado 2026-11-20. https://www.mhi.com/jp/news/261120.html (verificado 2026-12-27; tier 3: official site)
+3. Continued Evolution of H3 Launch Vehicle to Achieve Globally Preferred Launch Service. Mitsubishi Heavy Industries Technical Review. publicado 2025-12. https://www.mhi.com/technology/review/sites/g/files/jwhtju2326/files/2025-12/e624120.pdf (verificado 2026-12-27; tier 3: official site)
+4. H3 Launch Vehicle. Japan Aerospace Exploration Agency (JAXA). https://global.jaxa.jp/projects/rockets/h3/ (verificado 2026-12-27; tier 2: academic or news)
+5. Mitsubishi Heavy Industries to take on launch operations for Japan's H3 rocket. The Japan Times. publicado 2026-11-20. https://www.japantimes.co.jp/business/2026/11/20/companies/h3-rocket-mitsubishi/ (verificado 2026-12-27; tier 2: academic or news)
+6. Mitsubishi Heavy to operate select H3 launches under JAXA agreement. International Business Times Japan. publicado 2026-11-20. https://jp.ibtimes.com/mitsubishi-heavy-operate-select-h3-launches-under-jaxa-agreement-105291 (verificado 2026-12-27; tier 2: academic or news)
+7. Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12). Japan Aerospace Exploration Agency (JAXA). publicado 2026-12-22. https://global.jaxa.jp/press/2026/12/20261222-1_e.html (verificado 2026-12-27; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "Veículo Lançador H3 (H3 Launch Vehicle)." Versão 7774104c, 2026-11-27. https://mimirwiki.com/pt/wiki/h3-launch-vehicle
+Mimirwiki. "Veículo Lançador H3." Versão af2033a4, 2026-12-27. https://mimirwiki.com/pt/wiki/h3-launch-vehicle
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/h3-launch-vehicle](https://mimirwiki.com/pt/wiki/h3-launch-vehicle)

@@ -1,11 +1,11 @@
 ---
 title: "UNIST low-pressure solid-state battery anode"
-subtitle: "SiO and Li21Si5 composite anode enabling 10 MPa operation in solid-state batteries"
+subtitle: "An experimental silicon-based electrode that lets an all-solid-state battery work at about one-fifth of the usual test pressure"
 canonical_url: https://mimirwiki.com/wiki/unist-solid-state-battery
 language: en
 page_class: concept
-revision_sha256: de249a6c9809fbce4f2a194cc8770f9ac1a0c62d5be3a8396f173d82f2f9164b
-date_modified: 2026-12-21
+revision_sha256: d554c12490e9ec69d1b986527a28c116a42f75e1f6655468cfa5662bd20995f9
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
 alternates:
@@ -31,100 +31,111 @@ translations:
 
 # UNIST low-pressure solid-state battery anode
 
-> Reported across South Korean news outlets on December 21, 2026 (citing online publication in Advanced Science on November 15), UNIST's SiO-Li21Si5 composite anode achieved 77.0% initial Coulombic efficiency at 10 MPa, more than ten times the 7.42% of a conventional SiO composite anode under the same low pressure, and retained 77.0% capacity after 100 cycles at 10 MPa and 45 C.
+> The UNIST low-pressure solid-state battery anode, called SiO/PreLiSi, is a mixture of silicon monoxide and a lithium-silicon alloy (Li21Si5) that lets an all-solid-state battery work at 10 MPa, about one-fifth of the pressure used in most earlier silicon-anode studies. In laboratory cells at 10 MPa, 77.0% of the charge put in during the first charge came back out, compared with 7.42% for a conventional silicon monoxide anode. At 45°C, the capacity at the 100th cycle was 77.0% of the capacity at the second. The study appeared in Advanced Science on November 15, 2026. A 2026 review puts the practical limit for mass-produced cells lower still, at 2 MPa or less.
 
-The UNIST low-pressure solid-state battery anode is a silicon-based composite electrode combining silicon monoxide (SiO) with a flexible lithium-silicon alloy (Li21Si5), developed by Professor Hyun-Wook Lee's team at Ulsan National Institute of Science and Technology (UNIST) to operate at 10 MPa, one-fifth of typical 50 MPa stack pressures.
+The UNIST low-pressure solid-state battery anode is an experimental negative electrode for all-solid-state batteries, made by mixing silicon monoxide (SiO) with a lithium-silicon alloy (Li21Si5). Its developers at the Ulsan National Institute of Science and Technology (UNIST) in South Korea call it SiO/PreLiSi. It worked at a pressure of 10 MPa, while most earlier studies of silicon-based anodes pressed the cell at more than 50 MPa. The study by Jiyu Lee, Hyun-Wook Lee and colleagues was published online in Advanced Science on November 15, 2026.
 
-**Also known as:** 전고체전지 저압 구동 실리콘 복합 음극, SiO-Li21Si5 composite anode
+**Also known as:** SiO/PreLiSi anode, SiO-Li21Si5 composite anode, 전고체전지 저압 구동 실리콘 복합 음극
 
 ## Key facts
 
-- **Research group:** Prof. Hyun-Wook Lee; first author Lee Ji-yu (UNIST) [1]
-- **Operating pressure:** 10 MPa (vs. typical 50 MPa+) [2]
-- **Initial efficiency (10 MPa):** 77.0% (vs. 7.42% conventional SiO) [1]
-- **Cycle retention (100 cycles):** 77.0% at 10 MPa, 45 C (lab cell) [3]
-- **Journal reported:** Advanced Science (online Nov 15) [1]
+- **Developer:** Hyun-Wook Lee's team at UNIST, South Korea [5]
+- **Material:** Silicon monoxide (SiO) and a lithium-silicon alloy (Li21Si5) [5]
+- **Test pressure:** 10 MPa (over 50 MPa in most earlier silicon-anode studies) [5]
+- **First-cycle efficiency at 10 MPa:** 77.0% (conventional anode: 7.42%) [5]
+- **Capacity at the 100th cycle:** 77.0% of the second cycle, at 10 MPa and 45°C [5]
+- **Published:** Advanced Science, November 15, 2026 [5]
 
 ## Basic facts
 
-- **Institution:** UNIST (Energy & Chemical Engineering) [1]
-- **Lead / first author:** Hyun-Wook Lee / Lee Ji-yu [1]
-- **Material:** SiO + Li21Si5 alloy composite anode [1]
-- **Test stack pressure:** 10 MPa (~1/5 of typical 50 MPa+) [2]
-- **Initial efficiency:** 77.0% (conventional: 7.42%) [1]
-- **100-cycle retention:** 77.0% (10 MPa, 45 C) [3]
-- **Funding cited:** MSIT & NRF Korea [2]
-- **Journal:** Advanced Science [1]
+- **Type:** Silicon-based composite anode (experimental) [5]
+- **Developer:** Ulsan National Institute of Science and Technology (UNIST) [5]
+- **Authors:** Jiyu Lee, Hyun-Wook Lee and six others [5]
+- **Material:** SiO and Li21Si5, mixed in a ball mill [5]
+- **Test cell:** Laboratory cell with a sulfide solid electrolyte and an NCM811 cathode [5]
+- **Test pressure:** 10 MPa [5]
+- **First-cycle efficiency:** 77.0% (conventional anode: 7.42% at 10 MPa, 11.1% at 40 MPa) [5]
+- **Journal:** Advanced Science, article e78812 [5]
+- **DOI:** 10.1002/advs.78812 [5]
+- **Funding:** UNIST and the National Research Foundation of Korea [5]
 
-## Why solid-state batteries normally require high pressure
+## Why all-solid-state batteries are pressed so hard
 
-All-solid-state batteries replace flammable liquid electrolytes with solid electrolytes to lower fire and explosion risk, representing an active focus of electric-vehicle battery R&D.[1][6] However, silicon-based anodes expand and contract substantially during charging and discharging, and solid electrolytes cannot flow into newly formed gaps the way liquids do.[2][3] As a result, cells typically require **50 MPa or more** of external stack pressure (roughly 510 kg per square centimeter per *Kyungsang Ilbo*) to maintain interfacial contact, adding bulky, heavy fixtures to EV battery packs.[2][4]
+An all-solid-state battery uses a solid electrolyte in place of the flammable liquid in an ordinary lithium-ion battery, which lowers the risk of fire and explosion.[1][5] The solid electrolyte has to stay in contact with the electrodes, and this is hard with silicon-based anodes. They swell when the battery charges and shrink when it discharges, and gaps open between the anode and the electrolyte. A liquid would flow into the gaps. A solid cannot, so the cell is pressed to keep the parts together.[2][4]
 
-## SiO-Li21Si5 composite anode and operando diagnostics
+Most studies of silicon-based anodes have used more than 50 MPa.[5] That is about the pressure of a 510 kg weight resting on one square centimeter.[2] The UNIST paper calls such pressure impractical for real cells, especially in electric vehicles.[5] The equipment that applies it adds size and weight to a battery pack.[2]
 
-Professor Hyun-Wook Lee's team (first author **Lee Ji-yu**) at UNIST combined **silicon monoxide (SiO)** with a softer **lithium-silicon alloy (`Li21Si5`)**.[1][2] Using **operando** real-time internal pressure analysis, the researchers showed that at lower external pressures conventional SiO particles lose contact with one another, causing lithium to concentrate unevenly in certain particles.[1][2]
+## How the UNIST anode works at low pressure
 
-The added `Li21Si5` alloy deforms flexibly alongside SiO volume changes to preserve inter-particle contact while transporting both lithium ions and electrons so lithium distributes evenly across the anode.[1][3]
+Hyun-Wook Lee's team at UNIST made the anode by grinding powders of silicon monoxide (SiO) and a lithium-silicon alloy (Li21Si5) together in a ball mill.[5] The alloy lets both lithium ions and electrons pass, so the anode needs no added solid electrolyte or carbon. The alloy also gives way under pressure and keeps the particles touching. As a result, lithium spreads evenly through the anode even at low pressure.[5]
 
-## Reported 10 MPa performance comparison
+The team arrived at this design by measuring the pressure inside working cells while they charged and discharged, a method called operando pressiometry.[5] The measurements showed how evenly an anode reacts. They also showed that mixing more solid electrolyte into a conventional anode can make unwanted side reactions worse or cause lithium metal to build up.[5]
 
-Korean media reports published on December 21, 2026 (citing *Advanced Science*, online November 15) reported the following laboratory-cell metrics at **10 MPa**:[1][2][3][4]
+## Test results at 10 MPa
 
-| Metric (10 MPa) | Conventional SiO composite | UNIST SiO-Li21Si5 composite | Source |
+UNIST tested the anode in laboratory all-solid-state cells with a sulfide solid electrolyte and an NCM811 cathode.[5] First-cycle efficiency is the share of the charge put in during the first charge that comes back out in the first discharge.[2][3]
+
+| Measurement | Conventional anode (SiO631) | UNIST anode (SiO/PreLiSi) | Source |
 | --- | --- | --- | --- |
-| Initial Coulombic efficiency | 7.42% | **77.0%** (>10x higher) | Newsis, Viva100 [1][3] |
-| Capacity retention (100 cycles) | Not specified | **77.0%** (at 45 C vs. 2nd cycle) | Viva100 [3] |
+| First-cycle efficiency at 10 MPa | 7.42% | 77.0% | [5] |
+| Capacity at the 100th cycle compared with the second, at 10 MPa and 45°C | Lower than the UNIST anode | 77.0% | [5] |
 
-Research was supported by South Korea's Ministry of Science and ICT (MSIT) and the National Research Foundation of Korea (NRF).[2][4]
+The conventional anode in this comparison, SiO631, is silicon monoxide, solid electrolyte and carbon nanofiber mixed in a 6:3:1 ratio. Pressing it at 40 MPa raised its first-cycle efficiency only to 11.1%.[5] The 100-cycle test used a rate of 0.5 C, at which a full charge takes about two hours.[5]
 
-## UNIST solid-state battery anode unconfirmed items
+## What the UNIST anode study leaves open
 
-As of December 21, 2026, direct access to the original *Advanced Science* article on Wiley returned HTTP 403, so the paper's DOI, full experimental protocol, and exact publication year listed on the journal page were not directly verified beyond Korean press descriptions saying "online November 15."[1][2] Large-format pouch-cell reproducibility, manufacturing costs, and commercial EV battery maker adoption timelines remain unconfirmed.[3][4]
+The figures for the UNIST anode come from small laboratory cells, and the 100-cycle test was run at 45°C.[3][5] The paper reports no results for the large pouch cells used in electric vehicles, and news reports on the study give no date for commercial use.[1][2][3][4][5]
+
+A 2026 review by researchers at Xi'an Jiaotong University and FAW Group puts the practical pressure limit for making and using such cells at scale at 2 MPa or less. That is lower than the 10 MPa in the UNIST study.[6]
 
 ## Frequently asked questions
 
-### Why do solid-state batteries need stack pressure?
+### Why do solid-state batteries need pressure?
 
-Solid electrolytes cannot flow like liquids to fill voids created as silicon-based anodes expand and contract. Without high external pressure (typically 50 MPa+), particles lose contact and performance drops sharply. [2][3]
+A solid electrolyte cannot flow into the gaps that open when a silicon-based anode swells and shrinks, so the cell is pressed to keep the parts in contact. Most studies of silicon-based anodes have used more than 50 MPa. [2][4][5]
 
-### What performance did UNIST achieve at 10 MPa?
+### What performance did the UNIST anode reach at 10 MPa?
 
-At 10 MPa, UNIST's SiO-Li21Si5 composite anode achieved 77.0% initial Coulombic efficiency (compared to 7.42% for a conventional SiO composite anode) and retained 77.0% capacity after 100 cycles at 45 C in laboratory tests. [1][3]
+Its first-cycle efficiency was 77.0%, compared with 7.42% for a conventional silicon monoxide anode at the same pressure. At 10 MPa and 45°C, its capacity at the 100th cycle was 77.0% of its capacity at the second. [1][3][5]
 
-### How does Li21Si5 help low-pressure operation?
+### What does Li21Si5 do in the anode?
 
-It deforms flexibly to maintain contact as SiO expands and contracts, while conducting both lithium ions and electrons so lithium stores uniformly across the electrode. [1][3]
+It carries both lithium ions and electrons and gives way under pressure, so the particles stay in contact and lithium spreads evenly. The anode needs no added solid electrolyte or carbon. [5]
 
-### Is the technology ready for commercial EV battery packs?
+### Is the UNIST anode ready for electric vehicles?
 
-Not confirmed. Reported results come from laboratory cells; large-area pouch-cell validation, production costs, and industry adoption timelines remain unconfirmed as of December 21, 2026. [3][4]
+No. The published results come from small laboratory cells, and no date for commercial use has been given. A 2026 review puts the practical limit for mass-produced cells at 2 MPa or less, which is lower than the 10 MPa in this study. [3][5][6]
+
+### Who developed the low-pressure anode?
+
+Hyun-Wook Lee's team at the Ulsan National Institute of Science and Technology (UNIST) in South Korea developed it. Jiyu Lee is the first author of the paper, which was published online in Advanced Science on November 15, 2026. [1][5]
 
 ## Quotable sentences
 
-- UNIST Prof. Hyun-Wook Lee's team (first author Lee Ji-yu) developed a SiO and Li21Si5 composite anode for solid-state batteries. [1][2]
-- Conventional solid-state batteries often require 50 MPa or more of external pressure (~510 kg/cm2) to maintain interfacial contact. [2]
-- At 10 MPa, the UNIST anode achieved 77.0% initial efficiency versus 7.42% for a conventional SiO composite anode. [1][3]
-- In lab tests at 10 MPa and 45 C, the cell retained 77.0% capacity after 100 cycles compared with its second cycle. [3]
-- Operando internal-pressure diagnostics showed uneven lithium concentration and lost particle contact degrade conventional SiO under low pressure. [1][2]
-- The journal article DOI/full text (Wiley HTTP 403), pouch-cell reproducibility, and commercialization timelines remain unconfirmed as of December 21, 2026. [1][3]
+- Hyun-Wook Lee's team at UNIST developed SiO/PreLiSi, an anode for all-solid-state batteries made of silicon monoxide and the lithium-silicon alloy Li21Si5. [1][5]
+- Most studies of silicon-based anodes for all-solid-state batteries have used pressures above 50 MPa. [5][6]
+- At 10 MPa, the first-cycle efficiency of the UNIST anode was 77.0%, compared with 7.42% for a conventional silicon monoxide anode. [1][3][5]
+- At 10 MPa and 45°C, the capacity of the UNIST anode at the 100th cycle was 77.0% of its capacity at the second cycle. [3][5]
+- The study was published online in Advanced Science on November 15, 2026, as article e78812. [5]
+- A 2026 review puts the practical pressure limit for making and using silicon-based all-solid-state batteries at scale at 2 MPa or less. [6]
 
 ## Timeline
 
-- 2026-11-15: Korean press reports state the study was published online in Advanced Science on November 15 (year unverified on Wiley due to HTTP 403). [1][2]
-- 2026-12-21: Newsis, Kyungsang Ilbo, Viva100, Seoul Economic Daily, and Edaily publish coverage of UNIST's 10 MPa composite anode. [1][2][3][4][5]
+- 2026-11-15: The study is published online in Advanced Science. [5]
+- 2026-12-21: UNIST announces the result, and South Korean news outlets report it. [1][2][3][4]
 
 ## Sources
 
-1. UNIST, 낮은 압력에서도 성능 유지 전고체전지 음극 개발. 뉴시스 (Newsis). published 2026-12-21. https://www.newsis.com/view/NISX20261221_0003916929 (checked 2026-12-21; tier 2: academic or news)
-2. UNIST, 초기 충·방전 효율 10배 높인 실리콘계 복합 음극 개발. 경상일보. published 2026-12-21. https://www.ksilbo.co.kr/news/articleView.html?idxno=1075763 (checked 2026-12-21; tier 2: academic or news)
-3. 덜 눌러도 충·방전 되는 전고체전지…UNIST, 새 음극 개발. 브릿지경제. published 2026-12-21. https://www.viva100.com/article/20261221501153 (checked 2026-12-21; tier 2: academic or news)
-4. 세게 안 눌러도 된다…전고체전지 저압 음극 나왔다. 서울경제. published 2026-12-21. https://www.sedaily.com/article/20129040 (checked 2026-12-21; tier 2: academic or news)
-5. UNIST, 전고체전지 저압 충·방전 효율 10배 높였다. 이데일리. published 2026-12-21. https://www.edaily.co.kr/News/Read?newsId=01348086645680816&mediaCodeNo=257 (checked 2026-12-21; tier 2: academic or news)
-6. Batteries | U.S. Department of Energy. U.S. Department of Energy. https://www.energy.gov/cmei/vehicles/batteries (checked 2026-12-21; tier 1: government or public registry)
+1. UNIST, 낮은 압력에서도 성능 유지 전고체전지 음극 개발. 뉴시스 (Newsis). published 2026-12-21. https://www.newsis.com/view/NISX20261221_0003916929 (checked 2026-12-27; tier 2: academic or news)
+2. UNIST, 초기 충·방전 효율 10배 높인 실리콘계 복합 음극 개발. 경상일보. published 2026-12-21. https://www.ksilbo.co.kr/news/articleView.html?idxno=1075763 (checked 2026-12-27; tier 2: academic or news)
+3. 덜 눌러도 충·방전 되는 전고체전지…UNIST, 새 음극 개발. 브릿지경제. published 2026-12-21. https://www.viva100.com/article/20261221501153 (checked 2026-12-27; tier 2: academic or news)
+4. UNIST, 전고체전지 저압 충·방전 효율 10배 높였다. 이데일리. published 2026-12-21. https://www.edaily.co.kr/News/Read?newsId=01348086645680816&mediaCodeNo=257 (checked 2026-12-27; tier 2: academic or news)
+5. Decoding Electro-Chemo-Mechanical Coupled Failure in Silicon Monoxide-Based Anodes via Operando Pressure Monitoring for All-Solid-State Batteries. Advanced Science. published 2026-11-15. https://pmc.ncbi.nlm.nih.gov/articles/PMC13771295/ (checked 2026-12-27; tier 2: academic or news)
+6. Enabling Low-Stack-Pressure Silicon-Based All-Solid-State Batteries: Mechanisms, Materials and Manufacturing. Interdisciplinary Materials (Xi'an Jiaotong University). published 2026. https://scholar.xjtu.edu.cn/en/publications/enabling-low-stack-pressure-silicon-based-all-solid-state-batteri/ (checked 2026-12-27; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "UNIST low-pressure solid-state battery anode." Version de249a6c, 2026-12-21. https://mimirwiki.com/wiki/unist-solid-state-battery
+Mimirwiki. "UNIST low-pressure solid-state battery anode." Version d554c124, 2026-12-27. https://mimirwiki.com/wiki/unist-solid-state-battery
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/unist-solid-state-battery](https://mimirwiki.com/wiki/unist-solid-state-battery)

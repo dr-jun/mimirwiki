@@ -1,10 +1,10 @@
 ---
 title: "부산 대학의 한국어 과정 등록금"
-subtitle: "부산의 4년제 대학 13곳이 공개한 한국어 정규과정 등록금, 전형료, 2027년 학기 일정과 신청 방법"
+subtitle: "부산 4년제 대학 13곳의 한 학기 등록금, 전형료, 2027년 일정 비교"
 canonical_url: https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan
 language: ko
 page_class: anchor
-revision_sha256: d014d8fcb2279f7eb393266320649d0972e2628966a93ae7ca69289be6ca9310
+revision_sha256: 79dc3b0534a46b5085faced25b869e0041cea77a1489a6321625ad49b3d6c292
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "부산 대학의 한국어 과정 등록금." 버전 d014d8fc, 2026-12-27. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "부산 대학의 한국어 과정 등록금." 버전 79dc3b05, 2026-12-27. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan)

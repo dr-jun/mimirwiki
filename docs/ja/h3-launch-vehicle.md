@@ -1,11 +1,11 @@
 ---
-title: "H3ロケット (H3 Launch Vehicle)"
-subtitle: "JAXAと三菱重工業が共同開発した、日本の二段式液体燃料の基幹軌道ロケット"
+title: "H3ロケット"
+subtitle: "JAXAと三菱重工業が開発した日本の主力人工衛星打ち上げロケット"
 canonical_url: https://mimirwiki.com/ja/wiki/h3-launch-vehicle
 language: ja
 page_class: entity
-revision_sha256: 7e20658df55f90343dd069ec25c9bc17489e30e98606049e69e94dc4e15bd36e
-date_modified: 2026-11-27
+revision_sha256: 29c8e74a9bc18531a475787d73e3c503fa8e9cfb1c24f26ace703e36306735bd
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
 alternates:
@@ -29,102 +29,130 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ja/wiki/h3-launch-vehicle](https://mimirwiki.com/ja/wiki/h3-launch-vehicle)
 
-# H3ロケット (H3 Launch Vehicle)
+# H3ロケット
 
-> H3ロケットは、H-IIAおよびH-IIBの後継としてJAXAと三菱重工業（MHI）が共同開発した、二段式液体燃料の日本の基幹軌道ロケットである。2026年11月20日、JAXAとMHIは、LE-9 Type 1Aエンジンを搭載するH3-22について、2027年1月11日に予定されたフライト11から法的な打ち上げ事業者の責任をMHIへ移管することで合意した。
+> H3ロケットは、H-IIAおよびH-IIBの後継機としてJAXAと三菱重工業（MHI）が2014年から開発してきた2段式液体燃料式の日本の主力軌道投入ロケットである。2026年12月27日時点で、日本政府の情報収集衛星を搭載する2027年1月11日の11号機と、防衛省の衛星を搭載する2027年2月27日の12号機の2回の打ち上げが予定されている。11号機は、法律上の打上げ実施者をMHIがJAXAから引き継ぐ最初の機体となる。H3-22形態は、2026年11月20日時点で7回の打ち上げのうち5回成功している。
 
-H3ロケットは、H-IIAおよびH-IIBロケットの後継として2014年から宇宙航空研究開発機構（JAXA）と三菱重工業（MHI）が共同で開発している、二段式液体燃料の日本の基幹軌道ロケットである。MHIはフライト4以降、商業的な打ち上げ輸送サービスを提供してきた。一方、JAXAは人工衛星等の打上げ及び人工衛星の管理に関する法律（Act on Launching of Spacecraft, etc. and Control of Spacecraft）に基づく公式の打ち上げ事業者として、法的責任を引き続き負っていた。2026年11月20日、JAXAとMHIは、LE-9 Type 1A第1段主エンジンを搭載するH3-22形態の打ち上げ運用を、フライト11（H3-F11）から段階的にMHIへ移管することで合意したと発表した。MHIは同フライトを2027年1月11日に予定しており、日本政府の情報収集衛星を搭載して種子島宇宙センターから打ち上げる計画である。
+H3ロケット（H3 Launch Vehicle）は、人工衛星を軌道に投入する日本の主力ロケットである。2段式の液体燃料ロケットであり、宇宙航空研究開発機構（JAXA）と三菱重工業（MHI）がH-IIAおよびH-IIBロケットの後継機として2014年から開発してきた。これまでH3のすべての打ち上げにおいてJAXAが法律上の打上げ実施者を務めてきたが、2026年11月20日、JAXAとMHIは2027年1月11日に予定されている11号機から、H3-22形態における同役割をMHIが引き継ぐことで合意した。
 
-**別名:** H3 rocket, H3ロケット
+**別名:** H3 Launch Vehicle, H3ロケット
 
 ## 主要な事実
 
-- **開発者:** JAXAと三菱重工業 (MHI) (時点 2026-11-20) [3]
-- **移管の初期対象形態:** LE-9 Type 1A第1段エンジンを搭載するH3-22 (時点 2026-11-20) [1]
-- **MHIが運用する最初のフライト:** H3フライト11（2027年1月11日予定、08:00〜10:00 JST） (時点 2026-11-20) [5]
-- **打ち上げ場所:** 種子島宇宙センター（鹿児島県、日本） (時点 2026-11-20) [5]
+- **開発者:** JAXAおよび三菱重工業（MHI） [3]
+- **次回の打ち上げ:** 11号機、2027年1月11日8時00分〜10時00分（日本時間）予定 (時点 2026-12-27) [2]
+- **その次の打ち上げ:** 12号機、2027年2月27日15時50分〜17時30分（日本時間）予定 (時点 2026-12-27) [7]
+- **法律上の打上げ実施者:** 11号機以降のH3-22はMHI、それ以前はJAXA (時点 2026-11-20) [1]
+- **H3-22の打ち上げ実績:** 7回中5回成功 (時点 2026-11-20) [5]
+- **射場:** 種子島宇宙センター（日本） [2]
 
 ## ファクトシート
 
-- **機体の種類:** 二段式液体燃料軌道打ち上げロケット [6]
-- **共同開発者:** JAXAと三菱重工業 (MHI) [3]
-- **開発開始:** 2014年（H-IIAおよびH-IIBの後継） [3]
-- **打ち上げ輸送サービス提供者:** 三菱重工業（フライト4以降） [1]
-- **法的な打ち上げ事業者:** H3-22（LE-9 Type 1A）について、フライト11からJAXAからMHIへ移管 [1]
-- **フライト11の搭載予定物:** 日本政府の情報収集衛星（Optical Time-Axis Diversification 1） [2]
-- **打ち上げ場所:** 種子島宇宙センター（日本） [5]
+- **種類:** 2段式液体燃料軌道投入ロケット [5]
+- **開発者:** JAXAおよび三菱重工業（MHI） [3]
+- **開発開始:** 2014年 [3]
+- **前身機:** H-IIAおよびH-IIB [3]
+- **静止トランスファ軌道への打ち上げ能力:** 約2〜7トン（形態による） [3]
+- **全長:** 63メートル（H3-24L） [4]
+- **初飛行:** 2023年3月（失敗） [3]
+- **打上げ輸送サービス:** 4号機以降MHI（6号機を除く） [1]
+- **法律上の打上げ実施者:** 11号機以降のH3-22はMHI、それ以前はJAXA (時点 2026-11-20) [1]
+- **次回の打ち上げ:** 11号機、2027年1月11日（予定） (時点 2026-12-27) [2]
+- **射場:** 種子島宇宙センター（日本） [2]
 
-## H3の開発経緯と飛行実績
+## H3の開発と打ち上げ実績
 
-H3ロケットの開発は、日本のH-IIAおよびH-IIBロケットを代替するため2014年に始まった。三菱重工業が元請として機体開発を取りまとめ、エンジンシステムはJAXAと共同で開発した。[3][4] LE-9エンジンの認定上の問題により初号機の打ち上げは2021年から2023年へ延期されたが、初の試験機（TF1）は2023年3月に第2段エンジンの着火失敗により失敗した。[3]
+JAXAはH3ロケットを日本の基幹ロケットと位置づけている。[4] H-IIAおよびH-IIBロケットの後継機として2014年に開発が始まった。三菱重工業（MHI）がプライムコントラクターとして機体開発を取りまとめ、JAXAとともにエンジンシステムを開発してきた。[3] 2020年にメインエンジンLE-9の試験で問題が見つかったため、初飛行は2021年から2023年に延期された。[3]
 
-是正措置の後、フライト2からフライト5までは成功した。[3] ジャパンタイムズが掲載した2026年11月の時事通信の報道によれば、H3計画では2025年12月のフライト8でも失敗が起きたが、2026年11月の運用移管の決定に先立ち、その後3回連続で打ち上げに成功したという。[6]
+2023年3月に打ち上げられたH3初号機は、第2段エンジンが着火せず失敗した。2号機から5号機までは成功した。[3] 2026年11月のジャパンタイムズ（The Japan Times）の報道によると、2025年12月に8号機が失敗し、その後の3回の打ち上げは成功した。[5]
 
-## ロケットの開発と打ち上げ運用の役割分担
+最も多く使用されている形態であるH3-22は、2026年11月20日時点で7回の打ち上げのうち5回成功している。[5]
 
-2026年11月20日の発表で、JAXAは開発と打ち上げ事業者としての責任がJAXAとMHIの間でどのように分担されるかを詳しく説明した。[1] フライト4以降、MHIはすでに打ち上げ輸送サービスを提供しており、JAXAは人工衛星等の打上げ及び人工衛星の管理に関する法律（Act on Launching of Spacecraft, etc. and Control of Spacecraft）に基づく法定の打ち上げ事業者であった。[1]
+## H3の3つの形態
 
-| 機能 | 従来の体制（フライト4〜10） | 段階的移管（フライト11以降、H3-22 Type 1A） |
-| --- | --- | --- |
-| 打ち上げ輸送サービス | 三菱重工業 (MHI) | 三菱重工業 (MHI) |
-| 法的な打ち上げ事業者 | JAXA | 三菱重工業 (MHI) |
-| LE-9 Type 2およびロケットの改良 | JAXA（MHIと共同） | JAXAが開発を継続し、段階的な引き渡しを計画 |
+H3は人工衛星の重量や軌道に合わせられるよう、3つの形態で製造される。[3][4] 名称はその構成を示している。H3-22では、最初の数字がメインエンジンLE-9の数、2番目の数字が固体ロケットブースターの数を表す。数字の後のアルファベット（S、L、またはW）は、打ち上げ時に衛星を保護するカバーであるフェアリングの大きさを表す。[3]
 
-今回の合意により、MHIはLE-9 Type 1Aエンジンを搭載するH3-22形態について、打ち上げ輸送サービスの提供と法定の打ち上げ事業者の業務の両方を引き受ける。[1][7] JAXAはLE-9 Type 2エンジンの開発と、H3の性能および運用性の向上を継続する。その他の形態およびType 2エンジンによる打ち上げは、関係者との協議を経て、段階的に民間運用へ移行する予定である。[1]
+| 形態 | LE-9メインエンジン | 固体ロケットブースター | 出典 |
+| --- | --- | --- | --- |
+| H3-30 | 3 | なし | [3] |
+| H3-22 | 2 | 2 | [3] |
+| H3-24 | 2 | 4 | [3] |
 
-## MHI運用下のH3フライト11打ち上げ計画
+形態に応じて、H3は多くの通信衛星が利用する高高度軌道への経路である静止トランスファ軌道に約2〜7トンを運ぶことができる。[3] H3-24Lは全長63メートルで、衛星を除いた重量は574トンである。[4]
 
-2026年11月20日、MHIはフライト11（H3-F11）が日本政府の情報収集衛星Optical Time-Axis Diversification 1を搭載すると発表した。同衛星は内閣衛星情報センター（Cabinet Satellite Intelligence Center）が運用する。[2][5] 打ち上げは2027年1月11日に予定されており、打ち上げ時間帯は鹿児島県の種子島宇宙センターにおいて08:00〜10:00 JSTである。[5]
+## H3の開発と打ち上げの役割分担
 
-## 2026年11月時点で未確認のH3の事項
+4号機以降、MHIがH3の打上げ輸送サービスを提供し、日本の人工衛星等の打上げに関する法律に基づく打上げ実施者はJAXAが務めてきた。[1] 6号機は例外であった。H3-30形態の試験機であったため、MHIの打上げ輸送サービスを介さずJAXAが打ち上げた。[1] 2026年11月20日、JAXAはメインエンジンの現行型であるLE-9エンジン Type1Aを搭載するH3-22について、MHIが両方の役割を担うと発表した。[1][6]
 
-2026年11月27日時点では、MHIの法的な打ち上げ事業者の責任の下でのH3フライト11の実際の実施と、民間への引き渡しをさらに多くのH3形態およびLE-9 Type 2エンジンによる打ち上げへ拡大する正確な時期は、いずれも確認されていない。[1][5]
+| 役割 | H3の4号機〜10号機 | 11号機以降のH3-22 | 出典 |
+| --- | --- | --- | --- |
+| 打上げ輸送サービス | MHI（6号機を除く） | MHI | [1] |
+| 法律上の打上げ実施者 | JAXA | MHI | [1] |
+
+JAXAは引き続き次期型のエンジンであるLE-9エンジン Type2の開発およびロケットの改良を進める。他の形態の打ち上げやType2エンジンを使用した打ち上げについては、協議を経た上で段階的に民間へ移行する予定である。[1] 新たに開発した部品を実用化する打ち上げは、引き続きJAXAが実施する。[5]
+
+## 今後のH3打ち上げ予定
+
+2026年12月27日時点で、2回のH3打ち上げ日程が発表されている。11号機はMHIが法律上の打上げ実施者となる最初の機体である。日本政府の情報収集衛星を搭載し、MHIが内閣衛星情報センター向けに打ち上げを実施する。[1][2] 12号機は、宇宙空間の状況を把握する業務である宇宙領域把握（Space Domain Awareness）のために防衛省が開発中の衛星を搭載する。[7]
+
+| 機体 | 搭載衛星 | 打上げ予定日（日本時間） | 予備期間 | 射場 | 出典 |
+| --- | --- | --- | --- | --- | --- |
+| 11号機 | 情報収集衛星 光学時間軸多様化1号機 | 2027年1月11日（月）8時00分〜10時00分 | 2027年1月12日〜2月28日 | 種子島宇宙センター | [2] |
+| 12号機 | 宇宙領域把握（SDA）衛星 | 2027年2月27日（土）15時50分〜17時30分 | 2027年2月28日〜3月31日 | 種子島宇宙センター | [7] |
+
+MHIは2026年11月20日に11号機の日程を発表し、JAXAは2026年12月22日に12号機の日程を発表した。[2][7]
 
 ## よくある質問
 
-### H3ロケットとは何か？
+### H3ロケットとは何ですか？
 
-H3ロケットは、2014年以降にJAXAと三菱重工業が共同で開発している、H-IIAおよびH-IIBロケットの後継となる二段式液体燃料の日本の基幹軌道ロケットである。 [3][6]
+人工衛星を軌道に投入する日本の主力ロケットです。H-IIAおよびH-IIBの後継機として、JAXAと三菱重工業が2014年から2段式液体燃料ロケットとして開発してきました。 [3][5]
 
-### H3ロケットの開発と打ち上げ運用は誰が担当しているのか？
+### 次回のH3の打ち上げはいつですか？
 
-JAXAとMHIが共同でロケットを開発しており、JAXAはLE-9 Type 2エンジンの開発と機体の改良を継続している。打ち上げ運用については、MHIがフライト4以降、輸送サービスを提供してきた。2026年11月20日の合意により、フライト11からはH3-22（LE-9 Type 1A）の打ち上げについて、法的な打ち上げ事業者の責任もMHIが引き継ぐ。 [1][3]
+11号機が2027年1月11日の日本時間8時00分から10時00分の間に、種子島宇宙センターから打ち上げられる予定です。延期された場合の予備期間は2027年1月12日から2月28日までです。12号機は2027年2月27日に予定されています。 [2][7]
 
-### MHIが法的な打ち上げ事業者として行う最初のH3打ち上げはいつ予定されているか？
+### H3を打ち上げるのはJAXAと三菱重工業のどちらですか？
 
-MHIはH3フライト11（H3-F11）を2027年1月11日の08:00〜10:00 JSTに、種子島宇宙センターから打ち上げる予定である。搭載物は日本政府の情報収集衛星である。 [2][5]
+双方が役割を担ってきました。6号機を除く4号機以降は三菱重工業が打上げ輸送サービスを提供し、JAXAが法律上の打上げ実施者を務めてきました。11号機からは、H3-22形態において三菱重工業が両方の役割を担います。 [1]
 
-### すべてのH3形態が一度にMHIに移管されるのか？
+### H3の信頼性はどの程度ですか？
 
-いいえ。初期の移管対象はLE-9 Type 1Aエンジンを使用するH3-22形態のみである。その他の形態やLE-9 Type 2エンジンを使用する打ち上げは、さらなる協議を経て、段階的に民間運用へ移行する予定である。 [1]
+H3-22形態は、2026年11月20日時点で7回の打ち上げのうち5回成功しています。2023年3月にH3初号機が失敗し、2025年12月に8号機が失敗しましたが、8号機の後の3回の打ち上げは成功しています。 [3][5]
+
+### H3のすべての形態が一度に三菱重工業へ移管されるのですか？
+
+いいえ。最初の段階の対象となるのは、LE-9エンジン Type1Aを搭載したH3-22のみです。他の形態やLE-9エンジン Type2を使用した打ち上げは、協議を経た上で段階的に民間へ移行される予定です。 [1]
 
 ## 引用できる文
 
-- 2026年11月20日、JAXAとMHIは、LE-9 Type 1Aエンジンを使用するH3-22ロケットについて、MHIが打ち上げ輸送サービスの提供と法定の打ち上げ事業者の業務の両方を引き受けることで合意した。 [1][7]
-- MHIは、日本政府の情報収集衛星を搭載するH3フライト11を、2027年1月11日（08:00〜10:00 JST）に種子島宇宙センターから打ち上げる予定とした。 [2][5]
-- H3の開発は、H-IIAおよびH-IIBを代替するため2014年に始まり、MHIが元請として、エンジンシステムをJAXAと共同で開発している。 [3]
-- JAXAはLE-9 Type 2エンジンの開発とH3の性能向上を継続し、その他の形態およびType 2エンジンによる打ち上げは段階的に民間運用へ移行する。 [1]
+- JAXAと三菱重工業は、H-IIAおよびH-IIBの後継機として2014年からH3ロケットを開発してきた。 [3]
+- 2026年11月20日、JAXAと三菱重工業は、LE-9エンジン Type1Aを搭載するH3-22の法律上の打上げ実施者を三菱重工業とすることで合意した。 [1][6]
+- H3ロケット11号機は、日本政府の情報収集衛星を搭載し、2027年1月11日の日本時間8時00分から10時00分に種子島宇宙センターから打ち上げられる予定である。 [2]
+- H3ロケット12号機は、防衛省の宇宙領域把握衛星を搭載し、2027年2月27日の日本時間15時50分から17時30分に種子島宇宙センターから打ち上げられる予定である。 [7]
+- H3-22形態は、2026年11月20日時点で7回の打ち上げのうち5回成功している。 [5]
 
 ## 年表
 
-- 2014: JAXAとMHIが、H-IIAおよびH-IIBの後継となるH3ロケットの開発を開始する。 [3]
-- 2023-03: H3の初の試験機（TF1）が、第2段エンジンの着火失敗により失敗する。 [3]
-- 2025-12: H3フライト8が失敗し、その後、機体は3回連続で打ち上げに成功する。 [6]
-- 2026-11-20: JAXAとMHIが、H3-22（LE-9 Type 1A）の打ち上げ運用を段階的にMHIへ移管することを発表し、MHIはフライト11を2027年1月11日に予定する。 [1][2][5]
+- 2014: H3の開発が始まる。 [3]
+- 2023-03: H3初号機が第2段エンジンの不着火により失敗する。 [3]
+- 2025-12: 8号機が失敗する。 [5]
+- 2026-11-20: JAXAと三菱重工業がH3-22の打上げ実施者の変更を発表し、11号機の打ち上げが2027年1月11日に設定される。 [1][2]
+- 2026-12-22: JAXAが12号機の打ち上げを2027年2月27日に設定する。 [7]
 
 ## 出典
 
-1. Phased Transition to Private-Sector Launches of the H3 Launch Vehicle. Japan Aerospace Exploration Agency (JAXA). 公開 2026-11-20. https://www.jaxa.jp/press/2026/11/20261120-1_j.html (閲覧 2026-11-27; tier 2: academic or news)
-2. Launch of H3 Launch Vehicle No. 11. Mitsubishi Heavy Industries (MHI). 公開 2026-11-20. https://www.mhi.com/jp/news/261120.html (閲覧 2026-11-27; tier 3: official site)
-3. Continued Evolution of H3 Launch Vehicle to Achieve Globally Preferred Launch Service. Mitsubishi Heavy Industries Technical Review. 公開 2025-12. https://www.mhi.com/technology/review/sites/g/files/jwhtju2326/files/2025-12/e624120.pdf (閲覧 2026-11-27; tier 3: official site)
-4. H3 Launch Vehicle. Japan Aerospace Exploration Agency (JAXA). https://global.jaxa.jp/projects/rockets/h3/ (閲覧 2026-11-27; tier 2: academic or news)
-5. Japan to Transfer H3 Rocket Launch Operations to Mitsubishi. Nippon.com (Jiji Press). 公開 2026-11-20. https://www.nippon.com/en/articles/-/57796 (閲覧 2026-11-27; tier 2: academic or news)
-6. Mitsubishi Heavy Industries to take on launch operations for Japan's H3 rocket. The Japan Times. 公開 2026-11-20. https://www.japantimes.co.jp/business/2026/11/20/companies/h3-rocket-mitsubishi/ (閲覧 2026-11-27; tier 2: academic or news)
-7. Mitsubishi Heavy to operate select H3 launches under JAXA agreement. International Business Times Japan. 公開 2026-11-20. https://jp.ibtimes.com/mitsubishi-heavy-operate-select-h3-launches-under-jaxa-agreement-105291 (閲覧 2026-11-27; tier 2: academic or news)
+1. H3ロケットの民間による打上げへの段階的移行. Japan Aerospace Exploration Agency (JAXA). 公開 2026-11-20. https://www.jaxa.jp/press/2026/11/20261120-1_j.html (閲覧 2026-12-27; tier 2: academic or news)
+2. H3ロケット11号機の打上げについて. Mitsubishi Heavy Industries (MHI). 公開 2026-11-20. https://www.mhi.com/jp/news/261120.html (閲覧 2026-12-27; tier 3: official site)
+3. Continued Evolution of H3 Launch Vehicle to Achieve Globally Preferred Launch Service. Mitsubishi Heavy Industries Technical Review. 公開 2025-12. https://www.mhi.com/technology/review/sites/g/files/jwhtju2326/files/2025-12/e624120.pdf (閲覧 2026-12-27; tier 3: official site)
+4. H3 Launch Vehicle. Japan Aerospace Exploration Agency (JAXA). https://global.jaxa.jp/projects/rockets/h3/ (閲覧 2026-12-27; tier 2: academic or news)
+5. Mitsubishi Heavy Industries to take on launch operations for Japan's H3 rocket. The Japan Times. 公開 2026-11-20. https://www.japantimes.co.jp/business/2026/11/20/companies/h3-rocket-mitsubishi/ (閲覧 2026-12-27; tier 2: academic or news)
+6. Mitsubishi Heavy to operate select H3 launches under JAXA agreement. International Business Times Japan. 公開 2026-11-20. https://jp.ibtimes.com/mitsubishi-heavy-operate-select-h3-launches-under-jaxa-agreement-105291 (閲覧 2026-12-27; tier 2: academic or news)
+7. Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12). Japan Aerospace Exploration Agency (JAXA). 公開 2026-12-22. https://global.jaxa.jp/press/2026/12/20261222-1_e.html (閲覧 2026-12-27; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "H3ロケット (H3 Launch Vehicle)." 版 7e20658d, 2026-11-27. https://mimirwiki.com/ja/wiki/h3-launch-vehicle
+Mimirwiki. "H3ロケット." 版 29c8e74a, 2026-12-27. https://mimirwiki.com/ja/wiki/h3-launch-vehicle
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/h3-launch-vehicle](https://mimirwiki.com/ja/wiki/h3-launch-vehicle)
