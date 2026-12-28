@@ -4,7 +4,7 @@ subtitle: "Seven rates from 10% to 37%, the income ranges for each filing status
 canonical_url: https://mimirwiki.com/wiki/us-federal-income-tax-brackets
 language: en
 page_class: concept
-revision_sha256: 124de85c02068ccc4c365b8ff7f384bc4aa5d5a6ee7bd807f2a560467d19f395
+revision_sha256: a605abaa6825b923048564ecd4cda8ff612e7c9f669302efd8d784055dba6111
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -31,7 +31,7 @@ translations:
 
 # U.S. federal income tax brackets for 2026 and 2027
 
-> The tax return filed in early 2027 uses the 2026 brackets. For a single filer in 2026, the 10% rate applies up to $12,400 of taxable income, 12% up to $50,400, 22% up to $105,700, 24% up to $201,775, 32% up to $256,225, 35% up to $640,600, and 37% above that. The standard deduction for 2026 is $16,100 for a single filer and $32,200 for a married couple filing jointly. For income earned in 2027, the 10% range for a single filer ends at $12,800, the 37% rate starts above $661,375, and the standard deduction is $16,600. For a married couple filing jointly, the 37% rate starts above $768,700 in 2026 and above $793,650 in 2027. A higher rate applies only to the part of income inside that range.
+> The tax return filed in early 2027 uses the 2026 brackets. For a single filer in 2026, the 10% rate applies up to $12,400 of taxable income and the 12% rate up to $50,400. The next limits are $105,700 for 22%, $201,775 for 24%, $256,225 for 32%, and $640,600 for 35%. Income above that is taxed at 37%. The 2026 standard deduction is $16,100 for a single filer and $32,200 for a married couple filing jointly. New brackets apply to income earned in 2027. For a single filer, the 10% range then ends at $12,800 and the 37% rate starts above $661,375. The 2027 standard deduction for a single filer is $16,600. A higher rate applies only to the part of income inside that range.
 
 U.S. federal income tax brackets are the income ranges that decide what rate of tax each part of a person's income is taxed at. There are seven rates, from 10% to 37%. The IRS, the U.S. tax agency, adjusts the ranges for inflation every year.
 
@@ -59,7 +59,9 @@ U.S. federal income tax brackets are the income ranges that decide what rate of 
 
 ## How U.S. federal income tax brackets work
 
-The U.S. federal income tax is charged in layers called brackets. The tax applies to **taxable income**, which is the income left after deductions. When income moves into a higher bracket, only the dollars inside that bracket are taxed at the higher rate, and the dollars below it keep their lower rates.[5] The ranges rise every year with inflation. For 2027 they are about 3.2% higher on average than for 2026, according to the Tax Foundation, a U.S. tax research group.[7]
+The U.S. federal income tax is charged in layers called brackets. The tax applies to **taxable income**, which is the income left after deductions. A higher rate applies only to the dollars inside the higher bracket. The dollars below it keep their lower rates.[5]
+
+The ranges rise every year with inflation. For 2027 they are about 3.2% higher on average than for 2026, according to the Tax Foundation, a U.S. tax research group.[7]
 
 The two examples below were calculated from the official brackets for a single filer with **$60,000 of taxable income**, after the standard deduction.[1][2]
 
@@ -68,7 +70,7 @@ The two examples below were calculated from the official brackets for a single f
 
 ## Tax year 2026 federal income tax brackets (returns filed in 2027)
 
-Taxpayers filing their federal return in early 2027 for income earned during 2026 use the brackets published by the IRS in **Revenue Procedure 2025-32** on October 9, 2025.[1][3]
+The return filed in early 2027 covers income from 2026. It uses the brackets below, which the IRS published on October 9, 2025.[1][3]
 
 | Rate | Single | Married filing jointly | Head of household | Source |
 | --- | --- | --- | --- | --- |
@@ -80,11 +82,11 @@ Taxpayers filing their federal return in early 2027 for income earned during 202
 | 35% | $256,226 to $640,600 | $512,451 to $768,700 | $256,201 to $640,600 | [1] |
 | 37% | Over $640,600 | Over $768,700 | Over $640,600 | [1] |
 
-For married individuals filing separately in 2026, the brackets match single filers through the 32% bracket, while the 35% bracket ends at $384,350 and the **37% rate starts over $384,350**.[1]
+Married people who file separately use the same ranges as single filers up to the 32% rate. For them, the 37% rate starts above **$384,350**.[1]
 
 ## Tax year 2027 federal income tax brackets (returns filed in 2028)
 
-For income earned during calendar year 2027 (reported on returns filed in early 2028), the IRS published updated brackets in **Revenue Procedure 2026-35** on November 5, 2026.[2][4]
+These brackets apply to income earned in 2027, which is reported on returns filed in early 2028. The IRS published them on November 5, 2026.[2][4]
 
 | Rate | Single | Married filing jointly | Head of household | Source |
 | --- | --- | --- | --- | --- |
@@ -96,7 +98,9 @@ For income earned during calendar year 2027 (reported on returns filed in early 
 | 35% | $264,551 to $661,375 | $529,101 to $793,650 | $264,551 to $661,350 | [2] |
 | 37% | Over $661,375 | Over $793,650 | Over $661,350 | [2] |
 
-For married individuals filing separately in 2027, the brackets again follow single filers through 32%, while the **37% rate starts over $396,825**.[2] Money paid into a workplace or individual retirement account can lower taxable income. The yearly limits are in [401(k) and IRA contribution limits](https://mimirwiki.com/wiki/us-401k-and-ira-contribution-limits).
+Married people who file separately use the same ranges as single filers up to the 32% rate. For them, the 37% rate starts above **$396,825**.[2]
+
+Money paid into a workplace or individual retirement account can lower taxable income. The yearly limits are in [401(k) and IRA contribution limits](https://mimirwiki.com/wiki/us-401k-and-ira-contribution-limits).
 
 ## U.S. federal standard deduction for 2026 and 2027
 
@@ -110,11 +114,11 @@ The **standard deduction** is a fixed amount that is subtracted from income befo
 | Additional amount for unmarried filer aged 65 or older or blind | $2,050 | $2,100 | [1][2] |
 | Additional amount per married spouse aged 65 or older or blind | $1,650 | $1,700 | [1][2] |
 
-People aged 65 or older can also claim a separate **$6,000 deduction per person** for tax years 2025 through 2028, under the 2025 tax law that the IRS calls the Working Families Tax Cuts.[6] That $6,000 senior deduction begins phasing out when **modified adjusted gross income (MAGI)** exceeds $75,000 for single filers or $150,000 for married couples filing jointly.[6] The age for full retirement benefits is explained in [Social Security full retirement age](https://mimirwiki.com/wiki/social-security-full-retirement-age).
+People aged 65 or older can also claim a separate deduction of up to **$6,000 per person** for tax years 2025 through 2028. It comes from the 2025 tax law that the IRS calls the Working Families Tax Cuts.[6] It shrinks when income passes $75,000 for single filers or $150,000 for married couples filing jointly. The income used here is modified adjusted gross income (MAGI).[6] The age for full retirement benefits is explained in [Social Security full retirement age](https://mimirwiki.com/wiki/social-security-full-retirement-age).
 
 ## Long-term capital gains brackets and the Child Tax Credit for 2026 and 2027
 
-Profits from selling investments such as stocks held for more than one year (**long-term capital gains**) are taxed at separate federal rates of 0%, 15%, or 20% based on total taxable income.[1][2] Taxable income at or below the 0% ceiling pays 0%, income up to the 15% ceiling pays 15%, and income above the 15% ceiling pays 20%.[1][2]
+A profit from selling stocks or other investments held for more than one year is a **long-term capital gain**. These gains have their own rates of 0%, 15%, and 20%. The rate depends on taxable income. It is 0% up to the first limit in the table and 15% up to the second. Above that it is 20%.[1][2]
 
 | Filing status | 2026 0% ceiling | 2026 15% ceiling | 2027 0% ceiling | 2027 15% ceiling | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -122,17 +126,17 @@ Profits from selling investments such as stocks held for more than one year (**l
 | Married filing jointly | $98,900 | $613,700 | $102,100 | $633,600 | [1][2] |
 | Head of household | $66,200 | $579,600 | $68,350 | $598,400 | [1][2] |
 
-The **Child Tax Credit** (a dollar-for-dollar reduction in tax owed per qualifying child) has a maximum of **$2,200** in 2026 (with up to **$1,700** refundable) and rises to **$2,300** in 2027 (with up to **$1,800** refundable), indexed for inflation.[1][2][4]
+The **Child Tax Credit** takes a set amount per child off the tax owed. The maximum is **$2,200** per child in 2026, and up to $1,700 of it can be paid out as a refund. In 2027 the maximum is **$2,300**, with up to $1,800 as a refund.[1][2][4]
 
 ## Frequently asked questions
 
 ### What are the 2026 federal income tax brackets?
 
-For the return filed in early 2027, a single filer's 2026 taxable income is taxed at 10% up to $12,400, 12% up to $50,400, 22% up to $105,700, 24% up to $201,775, 32% up to $256,225, 35% up to $640,600, and 37% above that. For a married couple filing jointly, the limits are $24,800, $100,800, $211,400, $403,550, $512,450, and $768,700. For a head of household, they are $17,700, $67,450, $105,700, $201,750, $256,200, and $640,600. [1][3]
+For the return filed in early 2027, a single filer's 2026 taxable income is taxed at 10% up to $12,400 and 12% up to $50,400. The next limits are $105,700 (22%), $201,775 (24%), $256,225 (32%), and $640,600 (35%). Income above that is taxed at 37%. For a married couple filing jointly, the limits are $24,800, $100,800, $211,400, $403,550, $512,450, and $768,700. For a head of household, they are $17,700, $67,450, $105,700, $201,750, $256,200, and $640,600. [1][3]
 
 ### What are the 2027 federal income tax brackets?
 
-For income earned in 2027, a single filer's taxable income is taxed at 10% up to $12,800, 12% up to $52,025, 22% up to $109,125, 24% up to $208,325, 32% up to $264,550, 35% up to $661,375, and 37% above that. For a married couple filing jointly, the limits are $25,600, $104,050, $218,250, $416,650, $529,100, and $793,650. For a head of household, they are $18,250, $69,650, $109,100, $208,300, $264,550, and $661,350. [2][4]
+For income earned in 2027, a single filer's taxable income is taxed at 10% up to $12,800 and 12% up to $52,025. The next limits are $109,125 (22%), $208,325 (24%), $264,550 (32%), and $661,375 (35%). Income above that is taxed at 37%. For a married couple filing jointly, the limits are $25,600, $104,050, $218,250, $416,650, $529,100, and $793,650. For a head of household, they are $18,250, $69,650, $109,100, $208,300, $264,550, and $661,350. [2][4]
 
 ### Which federal income tax brackets do I use for the return I file in 2027?
 
@@ -148,7 +152,7 @@ In 2026, the standard deduction is $16,100 for single filers and married people 
 
 ### At what income does the 37% U.S. federal tax rate start?
 
-In 2026, the 37% top rate begins on taxable income over $640,600 for single and head-of-household filers, over $768,700 for married couples filing jointly, and over $384,350 for married filing separately. In 2027, those thresholds rise to over $661,375 (single), $793,650 (joint), $661,350 (head of household), and $396,825 (married filing separately). [1][2]
+In 2026, the 37% rate starts above $640,600 of taxable income for single filers and heads of household. It starts above $768,700 for married couples filing jointly and above $384,350 for married people filing separately. In 2027, the amounts are $661,375 for single filers, $661,350 for heads of household, $793,650 for joint filers, and $396,825 for separate filers. [1][2]
 
 ## Quotable sentences
 
@@ -181,7 +185,7 @@ In 2026, the 37% top rate begins on taxable income over $640,600 for single and 
 
 ## Cite this page
 
-Mimirwiki. "U.S. federal income tax brackets for 2026 and 2027." Version 124de85c, 2026-12-28. https://mimirwiki.com/wiki/us-federal-income-tax-brackets
+Mimirwiki. "U.S. federal income tax brackets for 2026 and 2027." Version a605abaa, 2026-12-28. https://mimirwiki.com/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/wiki/us-federal-income-tax-brackets)

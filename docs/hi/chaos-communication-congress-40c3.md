@@ -1,0 +1,186 @@
+---
+title: "Chaos Communication Congress (40C3)"
+subtitle: "हैम्बर्ग में हैकर सम्मेलन, 27 से 30 दिसंबर"
+canonical_url: https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3
+language: hi
+page_class: entity
+revision_sha256: 5a2104fa21315fb9db2661a9dbec96b4a9d29caeeb3beb770f5f2356e7d24ddd
+date_modified: 2026-12-28
+provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
+source_count: 10
+alternates:
+  md: https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3.md
+  txt: https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3.txt
+  json: https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3.json
+  jsonld: https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3.jsonld
+translations:
+  en: https://mimirwiki.com/wiki/chaos-communication-congress-40c3
+  ko: https://mimirwiki.com/ko/wiki/chaos-communication-congress-40c3
+  ja: https://mimirwiki.com/ja/wiki/chaos-communication-congress-40c3
+  zh: https://mimirwiki.com/zh/wiki/chaos-communication-congress-40c3
+  es: https://mimirwiki.com/es/wiki/chaos-communication-congress-40c3
+  de: https://mimirwiki.com/de/wiki/chaos-communication-congress-40c3
+  fr: https://mimirwiki.com/fr/wiki/chaos-communication-congress-40c3
+  pt: https://mimirwiki.com/pt/wiki/chaos-communication-congress-40c3
+  ru: https://mimirwiki.com/ru/wiki/chaos-communication-congress-40c3
+  it: https://mimirwiki.com/it/wiki/chaos-communication-congress-40c3
+  ar: https://mimirwiki.com/ar/wiki/chaos-communication-congress-40c3
+---
+
+> Canonical page: [https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3](https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3)
+
+# Chaos Communication Congress (40C3)
+
+> 40वीं Chaos Communication Congress (40C3) का आयोजन 27 से 30 दिसंबर 2026 तक जर्मनी के हैम्बर्ग स्थित Hamburg Messe में होता है। इसकी थीम Model Citizens है। मानक टिकट की कीमत 200 यूरो थी। कार्यक्रम शुरू होने से पहले ही सभी टिकट बिक गए थे, और प्रवेश द्वार पर कोई टिकट नहीं बेचा जाता है। व्याख्यान बिना टिकट के ऑनलाइन मुफ्त देखे जा सकते हैं: लाइव स्ट्रीम streaming.media.ccc.de/40c3 पर और रिकॉर्डिंग media.ccc.de/c/40c3 पर उपलब्ध हैं। आयोजकों के अनुसार इस आयोजन में 16,000 से अधिक आगंतुक आते हैं। 2026 में इसे Congress Center Hamburg (CCH) से पास के बड़े प्रदर्शनी कक्षों में स्थानांतरित किया गया क्योंकि पुरानी इमारत में बहुत भीड़ हो जाती थी। 27 दिसंबर 2026 को आयोजकों ने छह अंकों के घाटे की आशंका जताई और आगंतुकों से स्वैच्छिक अतिरिक्त भुगतान का अनुरोध किया।
+
+Chaos Communication Congress (केओस कम्युनिकेशन कांग्रेस) प्रौद्योगिकी और समाज पर आधारित चार दिवसीय सम्मेलन है, जो हर साल क्रिसमस और नए साल के बीच आयोजित किया जाता है। इसका आयोजन जर्मन हैकर संगठन Chaos Computer Club और स्वयंसेवकों द्वारा किया जाता है। इसका 40वां संस्करण, जिसे 40C3 कहा जाता है, 27 से 30 दिसंबर 2026 तक हैम्बर्ग के प्रदर्शनी कक्षों (Hamburg Messe) में आयोजित होता है।
+
+**अन्य नाम:** 40C3, Chaos Communication Congress, CCC Congress, 40वीं Chaos Communication Congress, केओस कम्युनिकेशन कांग्रेस, 40C3 Model Citizens
+
+## मुख्य तथ्य
+
+- **40C3 की तिथियां और स्थान:** 27 से 30 दिसंबर 2026; Hamburg Messe, हैम्बर्ग, जर्मनी (स्थिति 2026-12-28) [1]
+- **40C3 की थीम:** Model Citizens (12 सितंबर 2026 को घोषित) (स्थिति 2026-09-12) [2]
+- **आगंतुक:** 16,000 से अधिक (आयोजक); प्रति वर्ष 17,000 से अधिक (EDRi) (स्थिति 2026-12-28) [2]
+- **मानक टिकट मूल्य:** 200 यूरो (2025 में 190 यूरो); सभी बिक चुके हैं, प्रवेश द्वार पर कोई बिक्री नहीं (स्थिति 2026-12-28) [9]
+- **मुफ्त ऑनलाइन देखें:** लाइव: streaming.media.ccc.de/40c3। रिकॉर्डिंग: media.ccc.de/c/40c3 (स्थिति 2026-12-28) [4]
+- **वित्तपोषण:** टिकट और स्वैच्छिक भुगतान; कोई कॉर्पोरेट प्रायोजक नहीं (स्थिति 2026-12-27) [3]
+
+## बुनियादी जानकारी
+
+- **आयोजन का नाम:** 40वीं Chaos Communication Congress (40C3) [1]
+- **आयोजक:** Chaos Computer Club (CCC) और स्वयंसेवक [1]
+- **पहला आयोजन:** 1984 [1]
+- **40C3 की तिथियां:** 27 से 30 दिसंबर 2026 [1]
+- **40C3 का स्थान:** Hamburg Messe, हैम्बर्ग, जर्मनी [6]
+- **40C3 की थीम:** Model Citizens [2]
+- **आगंतुक:** 16,000 से अधिक (CCC); प्रति वर्ष 17,000 से अधिक (EDRi) [6]
+- **व्याख्यान मंच:** 5 (access, distribute, fork, inspect, modify) [4]
+- **मानक टिकट:** 200 यूरो (केवल अग्रिम बिक्री) [9]
+- **रिकॉर्डिंग पोर्टल:** https://media.ccc.de/c/40c3 [4]
+
+## Chaos Communication Congress क्या है
+
+Chaos Communication Congress सूचना प्रौद्योगिकी, सुरक्षा और प्रौद्योगिकी द्वारा समाज में लाए जाने वाले बदलावों पर आधारित एक वार्षिक चार दिवसीय सम्मेलन है। जर्मन हैकर संगठन **Chaos Computer Club (CCC)** ने 1984 में इसकी शुरुआत की थी और वह स्वयंसेवकों के साथ मिलकर इसका आयोजन करता है।[1] जर्मन समाचार वेबसाइट netzpolitik.org इसे यूरोप का सबसे बड़ा हैकर सम्मेलन बताती है।[7]
+
+CCC का कहना है कि इसमें 16,000 से अधिक आगंतुक शामिल होते हैं और हजारों अवैतनिक सहायक इस आयोजन में सहयोग करते हैं।[2] डिजिटल अधिकार समूहों के संघ European Digital Rights (EDRi) के अनुसार यह संख्या प्रति वर्ष 17,000 से अधिक है।[6] व्याख्यानों के अलावा, यहां कार्यशालाएं, प्रतिभागियों द्वारा संचालित सत्र और **असेंबली** (**assemblies**) होती हैं, जो ऐसे साझा स्थान हैं जहां समूह अपनी परियोजनाओं पर काम करते हैं।[1][6]
+
+## 40C3 की तिथियां, Hamburg Messe में स्थानांतरण और हालिया थीम
+
+**40C3** का आयोजन **27 से 30 दिसंबर 2026** तक जर्मनी के हैम्बर्ग शहर के मध्य में स्थित प्रदर्शनी कक्षों, **Hamburg Messe** में होता है।[1][6] इसकी थीम **Model Citizens** (आदर्श नागरिक) है, जिसकी घोषणा CCC ने 12 सितंबर 2026 को की थी।[2]
+
+CCC ने 2 जुलाई 2026 को नए आयोजन स्थल की घोषणा की थी। यह सम्मेलन पास के Congress Center Hamburg (CCH) में आठ बार आयोजित किया जा चुका था। CCC ने कहा कि आयोजन उस इमारत के हिसाब से बहुत बड़ा हो गया था: कई लोगों को टिकट नहीं मिल पाता था, और समूहों को अपनी परियोजनाओं के लिए जगह नहीं मिल पाती थी। हैम्बर्ग से पहले, यह सम्मेलन तीन साल तक लीपज़िग (Leipzig) के प्रदर्शनी केंद्र में आयोजित हुआ था। 40C3 हैम्बर्ग के सभी कक्षों का उपयोग नहीं करता है।[8]
+
+| संस्करण | वर्ष | थीम | स्रोत |
+| --- | --- | --- | --- |
+| 36C3 | 2019 | Resource Exhaustion | [2] |
+| 37C3 | 2023 | Unlocked | [2] |
+| 38C3 | 2024 | Illegal Instructions | [2] |
+| 39C3 | 2025 | Power Cycles | [2] |
+| 40C3 | 2026 | Model Citizens | [2] |
+
+2020 और 2021 में CCC ने इसके स्थान पर **rC3** नामक ऑनलाइन कार्यक्रम आयोजित किया था।[2]
+
+## 40C3 के व्याख्यान और उन्हें ऑनलाइन कैसे देखें
+
+40C3 में व्याख्यान पांच मंचों पर होते हैं जिनके नाम **access**, **distribute**, **fork**, **inspect**, और **modify** हैं।[4][7] समय-सारणी को Fahrplan कहा जाता है, जो समय-सारणी के लिए जर्मन शब्द है।
+
+कोई भी व्यक्ति बिना टिकट के मुफ्त में देख सकता है। लाइव व्याख्यान `streaming.media.ccc.de/40c3` पर और रिकॉर्डिंग `media.ccc.de/c/40c3` पर उपलब्ध हैं।[4][7]
+
+उद्घाटन दिवस, 27 दिसंबर 2026 को प्रकाशित व्याख्यानों में शामिल हैं:[4]
+
+- **40C3: Opening Ceremony** (23 मिनट)।[4]
+- **Jucheware: Inside the Everyday Software of North Korean IT Workers** (39 मिनट, Peter Kálnai और Ettore Bordoni), उत्तर कोरियाई IT कर्मियों द्वारा उपयोग किए जाने वाले सॉफ्टवेयर पर।[4]
+- **Digitale Brieftaschen für alle? Wohin führt die EUDI-Wallet?** (61 मिनट, Bianca Kastl), यूरोपीय संघ के डिजिटल पहचान वॉलेट पर, जर्मन भाषा में।[4]
+- **A SpaceX Odyssey: Hacking the Starlink User Terminal** (39 मिनट), Starlink उपग्रह इंटरनेट टर्मिनल में सुरक्षा अनुसंधान पर।[4]
+- **The big lobby hack? EU Digital Omnibus targeting GDPR** (60 मिनट, Max Schrems), यूरोपीय संघ के डेटा संरक्षण कानून, General Data Protection Regulation (GDPR) में प्रस्तावित बदलावों पर।[4]
+
+## 40C3 के टिकट मूल्य और आगंतुकों के लिए नियम
+
+40C3 के टिकट केवल अग्रिम रूप से बेचे गए थे, और कार्यक्रम शुरू होने से पहले ही वे सभी बिक गए।[7] प्रवेश द्वार पर कोई टिकट नहीं बेचा जाता है।[9] मानक टिकट की कीमत **200 यूरो** थी, जो 2025 में 190 यूरो से बढ़कर हुई है।[5]
+
+| टिकट श्रेणी | मूल्य (40C3) | स्रोत |
+| --- | --- | --- |
+| Standard Ticket (मानक टिकट) | 200 यूरो | [9] |
+| Supporter Ticket (समर्थक टिकट) | 230 यूरो से शुरू | [9] |
+| Business Ticket (नियोक्ता द्वारा भुगतान किया गया व्यावसायिक टिकट) | 575 यूरो से शुरू | [9] |
+| Up-and-coming Ticket (18 वर्ष से कम आयु के लिए) | 60 यूरो | [9] |
+| 12 वर्ष से कम आयु के बच्चे | मुफ्त, माता-पिता या अभिभावक के साथ | [9] |
+| Member Ticket (CCC e.V. सदस्यों के लिए) | 185 यूरो | [9] |
+| Friends Ticket (वित्तीय आवश्यकता के लिए रियायती मूल्य) | आवेदन के बाद व्यक्तिगत रूप से निर्धारित | [9] |
+
+सबसे पहले स्थानीय हैकर समूहों और पिछले वर्ष के स्वयंसेवकों को दिए गए वाउचर के माध्यम से टिकट बेचे गए। इसके बाद 8 नवंबर, 11 नवंबर, 19 नवंबर और 8 दिसंबर 2026 को सार्वजनिक बिक्री हुई। जिन लोगों को अब अपने टिकट की आवश्यकता नहीं है, वे इसे CCC के अपने टिकट मार्केटप्लेस पर बेच सकते हैं।[9]
+
+आगंतुकों को तस्वीर लेने से पहले उसमें दिखने वाले प्रत्येक व्यक्ति से अनुमति लेनी होती है। अधिकांश सेवाएं केवल नकद स्वीकार करती हैं। कक्षों में सोना संभव नहीं है।[10]
+
+## सम्मेलन का खर्च कैसे चलता है और 2026 का घाटा
+
+CCC इस सम्मेलन के लिए कॉर्पोरेट प्रायोजक स्वीकार नहीं करता है। टिकटों की बिक्री से इसका खर्च चलता है।[3] 40C3 के बजट के लिए औसतन 210 यूरो के टिकट मूल्य की आवश्यकता थी। जो लोग अधिक भुगतान कर सकते हैं वे Supporter या Business टिकट खरीदते हैं, जिससे दूसरों के लिए सस्ते टिकट संभव हो पाते हैं।[9]
+
+27 दिसंबर 2026 को CCC ने कहा कि 40C3 **छह अंकों के घाटे** की ओर बढ़ रहा है, जिसका अर्थ कम से कम 100,000 यूरो का नुकसान है। उसने कहा कि टिकट मूल्य का उसका पहला अनुमान बहुत कम था। उसने **40C3 top-up** (अतिरिक्त सहयोग राशि) शुरू किया, जो 10, 23 या 42 यूरो या किसी भी अन्य राशि का स्वैच्छिक अतिरिक्त भुगतान है।[3]
+
+CCC की इवेंट कंपनी, CCCV ने वर्षों में आरक्षित निधि जमा की है। CCC ने कहा कि इस निधि के कारण इस नुकसान का मतलब भविष्य के सम्मेलनों का तत्काल अंत नहीं है। उसने यह भी कहा कि टिकटों की बिक्री शुरू होने से बहुत पहले कई खर्चों का भुगतान करने के लिए इस आरक्षित निधि की आवश्यकता होती है।[3]
+
+## अक्सर पूछे जाने वाले प्रश्न
+
+### 40C3 कब और कहां है?
+
+40C3 का आयोजन 27 से 30 दिसंबर 2026 तक जर्मनी के हैम्बर्ग शहर के मध्य में स्थित प्रदर्शनी कक्षों, Hamburg Messe में होता है। [1][6]
+
+### Chaos Communication Congress क्या है?
+
+Chaos Communication Congress प्रौद्योगिकी, सुरक्षा और समाज पर आधारित एक वार्षिक चार दिवसीय सम्मेलन है। जर्मनी के Chaos Computer Club (CCC) ने 1984 में इसकी शुरुआत की थी और वह स्वयंसेवकों के साथ मिलकर इसका आयोजन करता है। इसमें व्याख्यान, कार्यशालाएं और परियोजना स्थल उपलब्ध होते हैं, और CCC के अनुसार इसमें 16,000 से अधिक आगंतुक आते हैं। [1][2]
+
+### मैं 40C3 के व्याख्यान ऑनलाइन कैसे देख सकता हूं?
+
+आप बिना टिकट के 40C3 के व्याख्यान मुफ्त में देख सकते हैं। लाइव स्ट्रीम streaming.media.ccc.de/40c3 पर और रिकॉर्डिंग media.ccc.de/c/40c3 पर उपलब्ध हैं। [4][7]
+
+### 40C3 के टिकट की कीमत कितनी है, और क्या मैं इसे प्रवेश द्वार पर खरीद सकता हूं?
+
+40C3 के मानक टिकट की कीमत 200 यूरो थी। कार्यक्रम शुरू होने से पहले ही सभी टिकट बिक गए थे, और प्रवेश द्वार पर टिकट नहीं बेचे जाते हैं। 18 वर्ष से कम आयु के लोगों के लिए टिकट की कीमत 60 यूरो है, और 12 वर्ष से कम आयु के बच्चों को माता-पिता या अभिभावक के साथ मुफ्त प्रवेश मिलता है। CCC सदस्यों ने 185 यूरो का भुगतान किया, Supporter टिकट 230 यूरो से शुरू हुए, और Business टिकट 575 यूरो से शुरू हुए। जो लोग मानक टिकट का खर्च नहीं उठा सकते थे, वे सस्ते Friends टिकट के लिए आवेदन कर सकते थे। अप्रयुक्त टिकटों को CCC के अपने टिकट मार्केटप्लेस पर फिर से बेचा जाता है। [7][9]
+
+### 40C3 की थीम क्या है?
+
+40C3 की थीम Model Citizens है। Chaos Computer Club ने 12 सितंबर 2026 को इसकी घोषणा की थी। इससे पहले की थीम Power Cycles (39C3, 2025), Illegal Instructions (38C3, 2024), और Unlocked (37C3, 2023) थीं। [2]
+
+### Chaos Communication Congress को Hamburg Messe में क्यों स्थानांतरित किया गया?
+
+आठ सम्मेलनों के बाद पुराना आयोजन स्थल, Congress Center Hamburg (CCH), बहुत छोटा पड़ गया था। कई लोगों को टिकट नहीं मिल पाता था, और समूहों को अपनी परियोजनाओं के लिए जगह नहीं मिल पाती थी। भीड़ कम करने के लिए Chaos Computer Club ने 2 जुलाई 2026 को पास के Hamburg Messe कक्षों में स्थानांतरित होने की घोषणा की। [8]
+
+## उद्धृत करने योग्य वाक्य
+
+- 40वीं Chaos Communication Congress (40C3) का आयोजन 27 से 30 दिसंबर 2026 तक जर्मनी के हैम्बर्ग स्थित Hamburg Messe में Model Citizens थीम के तहत होता है। [1][2][6]
+- Chaos Communication Congress की शुरुआत 1984 में हुई थी और इसका आयोजन जर्मनी के Chaos Computer Club और स्वयंसेवकों द्वारा किया जाता है, तथा netzpolitik.org इसे यूरोप का सबसे बड़ा हैकर सम्मेलन कहता है। [1][7]
+- Chaos Computer Club का कहना है कि इस सम्मेलन में 16,000 से अधिक आगंतुक आते हैं, और Congress Center Hamburg (CCH) में आठ संस्करणों के बाद उसने 2026 में इस आयोजन को Hamburg Messe में स्थानांतरित कर दिया। [2][8]
+- 40C3 के मानक टिकट की कीमत 200 यूरो थी, जो 2025 में 190 यूरो से बढ़ी है, और कार्यक्रम शुरू होने से पहले ही सभी टिकट बिक गए। [5][7][9]
+- 40C3 के व्याख्यान streaming.media.ccc.de/40c3 और media.ccc.de/c/40c3 पर ऑनलाइन मुफ्त देखे जा सकते हैं। [4][7]
+- 27 दिसंबर 2026 को आयोजकों ने कहा कि 40C3 छह अंकों के घाटे की ओर बढ़ रहा है और उन्होंने आगंतुकों से 40C3 top-up नामक स्वैच्छिक अतिरिक्त भुगतान का अनुरोध किया। [3]
+- 40C3 के आगंतुकों को तस्वीर लेने से पहले उसमें शामिल प्रत्येक व्यक्ति से अनुमति लेनी होती है। [10]
+
+## समयरेखा
+
+- 1984: Chaos Computer Club पहली Chaos Communication Congress का आयोजन करता है। [1]
+- 2026-07-02: CCC घोषणा करता है कि 40C3 को Congress Center Hamburg (CCH) से पास के Hamburg Messe कक्षों में स्थानांतरित किया जाएगा। [8]
+- 2026-09-12: Chaos Computer Club 40C3 की थीम के रूप में Model Citizens की घोषणा करता है। [2]
+- 2026-10-19: CCC 40C3 के टिकट मूल्य प्रकाशित करता है। [5]
+- 2026-12-27: Hamburg Messe में 40C3 शुरू होता है। CCC छह अंकों के संभावित घाटे की घोषणा करता है और 40C3 top-up शुरू करता है। [1][3]
+
+## स्रोत
+
+1. 40th Chaos Communication Congress Infos. Chaos Computer Club (CCC). https://events.ccc.de/congress/2026/infos/ (जांचा गया 2026-12-28; tier 3: official site)
+2. CCC invites all model citizens to 40C3 - CCC Event Blog. Chaos Computer Club (CCC). प्रकाशित 2026-09-12. https://events.ccc.de/en/2026/09/12/40c3-model-citizens/ (जांचा गया 2026-12-28; tier 3: official site)
+3. The 40C3 top-up takes your Congress support to the next level - CCC Event Blog. Chaos Computer Club (CCC). प्रकाशित 2026-12-27. https://events.ccc.de/en/2026/12/27/40c3-top-up/ (जांचा गया 2026-12-28; tier 3: official site)
+4. 40C3: Model Citizens - media.ccc.de. Chaos Computer Club (CCC). https://media.ccc.de/c/40c3 (जांचा गया 2026-12-28; tier 3: official site)
+5. 40C3 Presale: Modus Operandi - CCC Event Blog. Chaos Computer Club (CCC). प्रकाशित 2026-10-19. https://events.ccc.de/en/2026/10/19/40c3-presale-modus-operandi/ (जांचा गया 2026-12-28; tier 3: official site)
+6. 40th Chaos Communication Congress (40C3) - European Digital Rights (EDRi). European Digital Rights (EDRi). https://edri.org/take-action/events/40th-chaos-communication-congress-40c3/ (जांचा गया 2026-12-28; tier 2: academic or news)
+7. Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress. netzpolitik.org. प्रकाशित 2026-12-25. https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/ (जांचा गया 2026-12-28; tier 2: academic or news)
+8. 40C3 is moving. Just around the corner. Come and help pack up - CCC Event Blog. Chaos Computer Club (CCC). प्रकाशित 2026-07-02. https://events.ccc.de/en/2026/07/02/were-moving/ (जांचा गया 2026-12-28; tier 3: official site)
+9. Tickets - 40th Chaos Communication Congress Infos. Chaos Computer Club (CCC). https://events.ccc.de/congress/2026/infos/tickets/ (जांचा गया 2026-12-28; tier 3: official site)
+10. Fundamentals and faq - 40th Chaos Communication Congress Infos. Chaos Computer Club (CCC). https://events.ccc.de/congress/2026/infos/fundamentals-and-faq/ (जांचा गया 2026-12-28; tier 3: official site)
+
+## इस पृष्ठ का उद्धरण दें
+
+Mimirwiki. "Chaos Communication Congress (40C3)." संस्करण 5a2104fa, 2026-12-28. https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3
+---
+
+Canonical page: [https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3](https://mimirwiki.com/hi/wiki/chaos-communication-congress-40c3)
