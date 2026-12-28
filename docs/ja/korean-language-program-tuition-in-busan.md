@@ -4,7 +4,7 @@ subtitle: "韓国・釜山にある4年制大学13校の公表学費、出願料
 canonical_url: https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-busan
 language: ja
 page_class: anchor
-revision_sha256: b721fc709712604164153db24834b1bcbedc2f487c80710ca2ab10d709593710
+revision_sha256: 50dc1c1cfcc6f6f633868c00fae6ffc637c793270461cdab1a9114581d151bd7
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ D-4ビザの申請者は、大学が定める最低期間以上の登録を行�
 
 ## このページを引用する
 
-Mimirwiki. "釜山の大学における韓国語課程の学費." 版 b721fc70, 2026-12-27. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "釜山の大学における韓国語課程の学費." 版 50dc1c1c, 2026-12-27. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-busan)

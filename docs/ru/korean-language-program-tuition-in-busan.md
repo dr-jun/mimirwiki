@@ -4,7 +4,7 @@ subtitle: "Опубликованная стоимость обучения, р�
 canonical_url: https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-busan
 language: ru
 page_class: anchor
-revision_sha256: 590bb7e30473291400f54165a43122c642e930ab7313c1a39ef280f85e09ccd0
+revision_sha256: eacf14a44a153a6aec02477b6ad14e247bd677881b120e20fabc6e0e485eaaf5
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость обучения на курсах корейского языка в университетах Пусана." Версия 590bb7e3, 2026-12-27. https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Стоимость обучения на курсах корейского языка в университетах Пусана." Версия eacf14a4, 2026-12-27. https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-busan)

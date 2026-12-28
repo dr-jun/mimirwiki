@@ -4,7 +4,7 @@ subtitle: "韩国釜山13所四年制大学的公布学费、申请费、2027年
 canonical_url: https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-busan
 language: zh
 page_class: anchor
-revision_sha256: eeaa411002905711da2852b98f9701919e0be3ac790cd399504ad98109c6fa1a
+revision_sha256: 622cc3d452254096ef6d9ae243a85d0fe1a024d089ab4545ec82d4ecc5af36f3
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ D-4签证申请人必须按各大学规定的最低期限注册。
 
 ## 引用本页
 
-Mimirwiki. "釜山高校韩国语课程学费." 版本 eeaa4110, 2026-12-27. https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "釜山高校韩国语课程学费." 版本 622cc3d4, 2026-12-27. https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-busan)

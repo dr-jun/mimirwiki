@@ -4,7 +4,7 @@ subtitle: "부산 4년제 대학 13곳의 한 학기 등록금, 전형료, 2027�
 canonical_url: https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan
 language: ko
 page_class: anchor
-revision_sha256: 79dc3b0534a46b5085faced25b869e0041cea77a1489a6321625ad49b3d6c292
+revision_sha256: f0680bc48c9fd5e486c0d24d08f5e79b20a79977d2fb09e04c86ae3d4cb91404
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "부산 대학의 한국어 과정 등록금." 버전 79dc3b05, 2026-12-27. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "부산 대학의 한국어 과정 등록금." 버전 f0680bc4, 2026-12-27. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-busan)

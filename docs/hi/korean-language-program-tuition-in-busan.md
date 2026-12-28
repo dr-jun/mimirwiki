@@ -4,7 +4,7 @@ subtitle: "बुसान, दक्षिण कोरिया के 13 च�
 canonical_url: https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan
 language: hi
 page_class: anchor
-revision_sha256: fceae90aeed8de564c1a403f3857b853297e9744de79525b2ef02cbebd110fbe
+revision_sha256: 9855e58b83194b9e37f26d04f479a2bec8a18627c9327cbbad6e44506441c72b
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ D-4 वीज़ा के आवेदकों को विश्वविद
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बुसान के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम का शिक्षण शुल्क." संस्करण fceae90a, 2026-12-27. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "बुसान के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम का शिक्षण शुल्क." संस्करण 9855e58b, 2026-12-27. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan)

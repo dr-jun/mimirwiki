@@ -4,7 +4,7 @@ subtitle: "Matrícula publicada, tasas de solicitud, fechas de trimestres de 202
 canonical_url: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
 language: es
 page_class: anchor
-revision_sha256: e4c498b5b5d627fccc0cc6216e6a0828771fa31f88814200141fca8a8cdbdaca
+revision_sha256: 1d1865bb96abeb5333e5c1a0e752cc7affb7d484a5da5321187559db769ede6f
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ Universidad de Estudios Extranjeros de Busan +82-51-509-5335 (m.bufs.ac.kr/insti
 
 ## Citar esta página
 
-Mimirwiki. "Matrícula de los programas de idioma coreano en universidades de Busan." Versión e4c498b5, 2026-12-27. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Matrícula de los programas de idioma coreano en universidades de Busan." Versión 1d1865bb, 2026-12-27. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan)

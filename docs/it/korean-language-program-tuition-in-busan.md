@@ -4,7 +4,7 @@ subtitle: "Rette pubblicate, tasse di candidatura, date dei trimestri 2027 e mod
 canonical_url: https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan
 language: it
 page_class: anchor
-revision_sha256: 4ca95f10bfb612878fe237c91484cb74d4e8b5e74fb122ced840cee20ff5f207
+revision_sha256: da7dc4bb404b2fe32cc1ccf1f6d124c758a06c9edeebdd4663af090032cee485
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ Busan University of Foreign Studies +82-51-509-5335 (m.bufs.ac.kr/institute_defa
 
 ## Cita questa pagina
 
-Mimirwiki. "Retta dei corsi di lingua coreana nelle università di Busan." Versione 4ca95f10, 2026-12-27. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Retta dei corsi di lingua coreana nelle università di Busan." Versione da7dc4bb, 2026-12-27. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan)

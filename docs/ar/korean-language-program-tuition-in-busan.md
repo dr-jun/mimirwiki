@@ -4,7 +4,7 @@ subtitle: "الرسوم الدراسية المعلنة، ورسوم التقد�
 canonical_url: https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-busan
 language: ar
 page_class: anchor
-revision_sha256: f81f9916ef8c19cbe4f0ecb1c2ab2a1210625dd2fe5849e0c084bbb04f3e6e79
+revision_sha256: 58e8cdc9545f671fb04c9a0a644d4234b192f2a73dabf3992d92d1ac316d1822
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الرسوم الدراسية لبرامج اللغة الكورية في جامعات بوسان." الإصدار f81f9916, 2026-12-27. https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "الرسوم الدراسية لبرامج اللغة الكورية في جامعات بوسان." الإصدار 58e8cdc9, 2026-12-27. https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-busan)

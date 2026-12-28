@@ -4,7 +4,7 @@ subtitle: "Veröffentlichte Kursgebühren, Bewerbungsgebühren, Kursdaten für 2
 canonical_url: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan
 language: de
 page_class: anchor
-revision_sha256: 0571be3c314fa8a0446c04e8daae0b03451c6078cca0cc034c50df23d0546773
+revision_sha256: 73a3e8da829108513c15656102a74653047f8f5985bcbc304565e3edafb4f33e
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ Busan University of Foreign Studies +82-51-509-5335 (m.bufs.ac.kr/institute_defa
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Busan." Version 0571be3c, 2026-12-27. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Busan." Version 73a3e8da, 2026-12-27. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan)

@@ -4,7 +4,7 @@ subtitle: "Published tuition, application fees, 2027 term dates and how to apply
 canonical_url: https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
 language: en
 page_class: anchor
-revision_sha256: 01a7583f762a05b5eaa5af23505e99b14c6a544534f11a01e2f79a074d751d4e
+revision_sha256: 3951e087dded3c2e5b205200e2ec0179b9295df5f43d30cc3dadcf2796a8e8e5
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ Busan University of Foreign Studies +82-51-509-5335 (m.bufs.ac.kr/institute_defa
 
 ## Cite this page
 
-Mimirwiki. "Korean language program tuition at universities in Busan." Version 01a7583f, 2026-12-27. https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Korean language program tuition at universities in Busan." Version 3951e087, 2026-12-27. https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan)

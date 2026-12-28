@@ -4,7 +4,7 @@ subtitle: "Frais de scolarité publiés, frais de dossier, dates des sessions 20
 canonical_url: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
 language: fr
 page_class: anchor
-revision_sha256: ced3197e0ffede80110e0e0638d5e98e9e583b5b5e5237819c717ae7efe71c91
+revision_sha256: 4093d02d7955cff8ef7db3840e513cac8a36003d498c88ded1e51e37fc29a64a
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ Université des études étrangères de Busan +82-51-509-5335 (m.bufs.ac.kr/inst
 
 ## Citer cette page
 
-Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Busan." Version ced3197e, 2026-12-27. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Busan." Version 4093d02d, 2026-12-27. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan)

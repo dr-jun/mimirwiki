@@ -4,7 +4,7 @@ subtitle: "Propinas publicadas, taxas de inscrição, datas dos períodos letivo
 canonical_url: https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan
 language: pt
 page_class: anchor
-revision_sha256: 3f6a94f5c13960e962ddd7543d1c831af71d8be1ae675f522e2f76ad8e8e067a
+revision_sha256: 038c1e499135aa1d67750e5a79373a547b81f0bf8d318510f91b7239a0fe6a53
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -218,7 +218,7 @@ Busan University of Foreign Studies +82-51-509-5335 (m.bufs.ac.kr/institute_defa
 
 ## Citar esta página
 
-Mimirwiki. "Propinas de cursos de língua coreana em universidades de Busan." Versão 3f6a94f5, 2026-12-27. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Propinas de cursos de língua coreana em universidades de Busan." Versão 038c1e49, 2026-12-27. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan)
