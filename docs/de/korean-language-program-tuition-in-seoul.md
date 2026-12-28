@@ -1,13 +1,13 @@
 ---
 title: "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul"
-subtitle: "Studiengebühren pro Trimester/Quartal, Bewerbungsgebühren, akademische Zeitpläne und Zulassungsdetails für 21 vierjährige Universitäten in Seoul"
+subtitle: "Gebühren pro Kursabschnitt, Bewerbungsgebühren und Termine 2027 an 27 Universitäten"
 canonical_url: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
 language: de
 page_class: anchor
-revision_sha256: bb0525fd7365c3ff767fe97be55ddcba20bd5e581fc5e5dc9039b42da625cf93
-date_modified: 2026-12-27
+revision_sha256: 63d86c86a529ab87e5107164fea507b967b38741de842cff74b851c846078489
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 40
+source_count: 44
 alternates:
   md: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul.md
   txt: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul.txt
@@ -31,178 +31,224 @@ translations:
 
 # Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul
 
-> Stand 27.12.2026 hat unter den fünf Seouler Universitäten mit ausgewiesenem Gültigkeitszeitraum ab Ende 2026 oder 2027 für reguläre 10-Wochen-Kurse (200 Stunden) die Hansung University mit 1.450.000 KRW pro Kursabschnitt die niedrigsten Studiengebühren (inkl. Kulturkursen; 70.000 KRW Bewerbungsgebühr nach Zulassung), gefolgt von Sangmyung (1.500.000 KRW), University of Seoul (1.600.000 KRW) sowie Kyung Hee und Ewha (je 1.850.000 KRW). Der Kurs der Seoul National University für 1.450.000 KRW ist eine separate Research Class ohne Jahresangabe (10 Wochen, 160 Stunden; SNU regulär nachmittags 1.650.000 KRW, vormittags 1.800.000 KRW). Die niedrigste Bewerbungsgebühr beträgt 50.000 KRW (Kwangwoon, Sangmyung, SeoulTech, University of Seoul).
+> An 27 am 28. Dezember 2026 geprüften vierjährigen Universitäten in Seoul liegen die Studiengebühren für Koreanischkurse zwischen 1.200.000 Won und 1.960.000 Won pro Kursabschnitt. Die Sungkonghoe University und die Korean Bible University sind mit 1.200.000 Won für Viertageskurse von rund 160 Stunden am günstigsten. Unter den Fünftagesprogrammen mit 200 Stunden und ausgewiesenem Tarif für 2027 hat die Hansung University mit 1.450.000 Won die niedrigste Gebühr. Der Vormittagskurs der Sogang University ist mit 1.960.000 Won am teuersten, und die Bewerbungsgebühren reichen von 50.000 Won bis 150.000 Won.
 
-Dieses Dokument listet 21 vierjährige Universitäten in Seoul in alphabetischer Reihenfolge (ohne Rangliste) auf, deren offizielle Webseiten und Zulassungsleitfäden (PDF) am 25.12.2026 und 27.12.2026 abgerufen wurden, um Studiengebühren für Koreanisch-Sprachprogramme, Bewerbungsgebühren, Zeitpläne, Adressen und Telefonnummern für internationale Studierende zu überprüfen. Fünf Universitäten geben einen Gültigkeitszeitraum ab Ende 2026 oder für 2027 an: Hansung University (1.450.000 KRW im Leitfaden-PDF für 2027), Sangmyung University (1.500.000 KRW für Frühjahr 2027), University of Seoul (1.600.000 KRW im KLCP-PDF für 2026-2027), Kyung Hee University (1.850.000 KRW ab Herbst 2026) und Ewha Womans University (1.850.000 KRW ab Winter 2026). Die übrigen 16 Universitäten führen Gebühren ohne Jahresangabe auf oder verweisen auf Basiswerte von 2024 oder 2025 und werden separat ausgewiesen.
+Koreanisch-Sprachprogramme an Universitäten in Seoul sind reguläre Sprachkurse, die von universitären Sprachinstituten für internationale Studierende und im Ausland lebende Koreaner durchgeführt werden. Die meisten Programme umfassen vier zehnwöchige Kursabschnitte pro Jahr mit jeweils 200 Unterrichtsstunden, wobei zwei Universitäten Viertageskurse mit rund 160 Stunden anbieten. Unter den 27 vierjährigen Universitäten in Seoul, deren offizielle Websites am 28. Dezember 2026 Gebühren pro Kursabschnitt auswiesen, liegen die Studiengebühren zwischen 1.200.000 Won und 1.960.000 Won pro Abschnitt.
 
-**Auch bekannt als:** 서울 대학의 한국어 과정 등록금, Studiengebühren für Koreanisch-Sprachkurse an Universitäten in Seoul, Seoul KLI Gebührenvergleich 2027
+**Auch bekannt als:** 서울 대학의 한국어 과정 등록금, Studiengebühren für Koreanischkurse an Universitäten in Seoul, Vergleich der KLI-Studiengebühren in Seoul 2027
 
 ## Wichtige Fakten
 
-- **Erfasste Universitäten:** 21 vierjährige in Seoul (alphabetisch) (Stand 2026-12-27) [32]
-- **Niedrigste Angabe 2026-2027 (200 Std.):** Hansung 1.450.000 KRW/Kursabschnitt (inkl. Kultur) (Stand 2026-12-27) [32]
-- **Gültigkeitszeitraum angegeben (5):** Hansung 1,45 Mio., Sangmyung 1,5 Mio., UOS 1,6 Mio., KHU/Ewha 1,85 Mio. (Stand 2026-12-27) [34]
-- **Anderes Format / Vorjahr:** SNU Research Class 1.450.000 KRW (10 Wo., 160 Std.) (Stand 2026-12-25) [16]
-- **Niedrigste Bewerbungsgebühr:** 50.000 KRW (Kwangwoon, Sangmyung, SeoulTech, UOS) (Stand 2026-12-27) [35]
-- **Regierungsportale:** Study in Korea & HiKorea (Stand 2026-12-25) [1]
+- **Verglichene Universitäten:** 27 vierjährige Universitäten in Seoul mit veröffentlichten Studiengebühren (Stand 2026-12-28) [38]
+- **Niedrigste Gebühr pro Abschnitt:** 1.200.000 Won (Sungkonghoe University, Korean Bible University; 4 Tage pro Woche) (Stand 2026-12-28) [27]
+- **Niedrigster Fünftagestarif 2027:** 1.450.000 Won (Hansung University; 200 Stunden, inklusive Kulturgebühr) (Stand 2026-12-28) [38]
+- **Höchste Gebühr pro Abschnitt:** 1.960.000 Won (Sogang University Vormittagskurs; 1.860.000 Won am Nachmittag) (Stand 2026-12-28) [19]
+- **Bewerbungs- oder Einschreibegebühren:** 50.000 Won bis 150.000 Won (Stand 2026-12-28) [3]
+- **Offizielle Visaportale:** Study in Korea, HiKorea (Stand 2026-12-28) [1]
 
 ## Grunddaten
 
-- **Standort:** Seoul (vierjährige Universitäten) [32]
-- **Gelistete Universitäten:** 21 (geprüft auf offiziellen Seiten/PDFs) (Stand 2026-12-27) [32]
-- **Letztes Prüfdatum:** 2026-12-27 [32]
-- **Für 2026-2027 ausgewiesen (5):** Hansung 1,45 Mio., Sangmyung 1,5 Mio., UOS 1,6 Mio., KHU 1,85 Mio., Ewha 1,85 Mio. KRW (Stand 2026-12-27) [34]
-- **Basisjahr 2024/2025 (2):** SeoulTech 1,5 Mio. (Erstattung 2025), Hongik 1,75 Mio. (2024) (Stand 2026-12-27) [35]
-- **Ohne Jahresangabe (14):** Regulär 1.500.000 - 1.850.000 KRW (SNU Research 1,45 Mio. separat) (Stand 2026-12-27) [39]
-- **Niedrigste Bewerbungsgebühr:** 50.000 KRW (Kwangwoon, Sangmyung, SeoulTech, UOS) (Stand 2026-12-27) [35]
-- **Spanne der Bewerbungsgebühren:** 50.000 - 150.000 KRW (meist nicht erstattungsfähig) (Stand 2026-12-25) [3]
-- **Studienportal:** studyinkorea.go.kr [1]
-- **Portal für Visum & Aufenthalt:** hikorea.go.kr [2]
+- **Region:** Seoul, Südkorea (Stand 2026-12-28) [1]
+- **Verglichene Universitäten:** 27 vierjährige Universitäten mit veröffentlichten Studiengebühren (Stand 2026-12-28) [38]
+- **Gebührenspanne pro Abschnitt:** 1.200.000 Won bis 1.960.000 Won (Stand 2026-12-28) [27]
+- **1.200.000 Won (4 Tage/Woche):** Sungkonghoe University, Korean Bible University (Stand 2026-12-28) [36]
+- **1.450.000 Won (2027, 200 Stunden):** Hansung University (Stand 2026-12-28) [38]
+- **1.500.000 bis 1.520.000 Won:** Kwangwoon, Duksung, Dongduk, Myongji (1.520.000), Sahmyook, Sangmyung, SeoulTech, Seoul Women's (Stand 2026-12-28) [16]
+- **1.600.000 bis 1.750.000 Won:** Kookmin (1.650.000/1.700.000), SNU Nachmittag (1.650.000), UOS, Sungshin, Sejong, Soongsil, Chung-Ang, HUFS, Hongik (Stand 2026-12-28) [10]
+- **1.800.000 bis 1.960.000 Won:** Konkuk, Kyung Hee, Korea, Dongguk, Sogang (1.860.000/1.960.000), SNU Vormittag, Ewha, Hanyang (Stand 2026-12-28) [19]
+- **Spanne der Bewerbungsgebühren:** 50.000 Won bis 150.000 Won (Stand 2026-12-28) [3]
+- **Übliche Abschnittsdauer:** 10 Wochen, 200 Stunden (160 bis 180 Stunden bei 4-Tages-Kursen) (Stand 2026-12-28) [28]
+- **Mindestdauer für D-4-Visum:** In der Regel 2 Abschnitte (4 Abschnitte für bestimmte Staatsangehörigkeiten) (Stand 2026-12-28) [25]
+- **Regierungsportale:** studyinkorea.go.kr, hikorea.go.kr (Stand 2026-12-28) [2]
 
-## Vergleich der Studiengebühren an 21 Universitäten in Seoul (alphabetisch)
+## Studiengebühren für Koreanisch-Sprachprogramme an 27 Universitäten in Seoul
 
-Die Tabelle fasst die direkt auf offiziellen Universitätswebseiten und in Leitfaden-PDFs überprüften Details zu Koreanisch-Sprachprogrammen zusammen.[3][6][8][10][13][14][15][16][20][22][23][25][27][30][32][34][35][36][37][38][39] Die fünf Programme mit ausgewiesenem Gültigkeitszeitraum ab Ende 2026 oder für 2027, zwei Programme mit Basiswerten aus 2024/2025 sowie 14 Programme ohne Angabe des Gebührenjahres sind explizit gekennzeichnet; Terminkalender, zusätzliche Telefonnummern, Gebühren und Erstattungsregeln folgen weiter unten.
+Unter den 27 vierjährigen Universitäten in Seoul, deren offizielle Websites mit Stand vom 28. Dezember 2026 Studiengebühren pro Kursabschnitt auswiesen, liegen die Gebühren für reguläre Koreanisch-Sprachprogramme zwischen 1.200.000 Won und 1.960.000 Won pro zehnwöchigem Abschnitt.[27][19] Die Universitäten sind in koreanischer alphabetischer Reihenfolge aufgeführt; die Reihenfolge stellt keine Rangliste dar. Die Duksung Women's University gibt einen Betrag von 3.000.000 Won für zwei Kursabschnitte an, weshalb die Tabelle neben dem veröffentlichten Wert den rechnerischen Gegenwert von 1.500.000 Won pro Abschnitt ausweist.[12]
 
-| Universität (Koreanischer Name) | Gebühr pro Abschnitt (KRW) | Gültigkeitszeitraum / geprüft | Bewerbungsgebühr | Adresse | Telefon | Quellen |
-| --- | --- | --- | --- | --- | --- | --- |
-| Chung-Ang University, Seoul (중앙대학교) | 1.700.000 (10 Wo.) | Ohne Jahresangabe (2026-12-27) | 100.000 | 84 Heukseok-ro, Dongjak-gu, Bldg 101 Rm 102 | 02-820-6490 (ZH), 02-820-6492 (EN) | [39][40] |
-| Dongduk Women's University (동덕여자대학교) | 1.500.000 | Ohne Jahresangabe (2026-12-25) | 100.000 (nicht erst.) | 60 Hwarang-ro 13-gil, Seongbuk-gu, Main 106 | 02-940-4850 | [13] |
-| Dongguk University (동국대학교) | 1.800.000 | Ohne Jahresangabe (2026-12-25) | 100.000 (nicht erst.) | 30 Pildong-ro 1-gil, Jung-gu, Hyehwa 501 | 02-2260-3471 | [10][11][12] |
-| Ewha Womans University (이화여자대학교) | 1.850.000 (2026 F/So/H: 1.800.000) | Ab Winter 2026 (2026-12-25) | 120.000 (Zul.; zuvor 100.000) | 52 Ewhayeodae-gil, Seodaemun-gu, Rm 203/204 | 02-3277-6958 | [23][24] |
-| Hankuk Univ. of Foreign Studies, Seoul (한국외국어대학교) | 1.600.000 (10 Wo. 200 Std.) | Kal. 2027; Gebühr o. Jahr (2026-12-25) | 100.000 (nicht erst.) | 107 Imun-ro, Dongdaemun-gu, FLEX 506 | 02-2173-2262 | [25][26] |
-| Hansung University (한성대학교) | 1.450.000 (10 Wo. 200 Std., inkl. Kultur) | Leitfaden-PDF 2027 (2026-12-27) | 70.000 (nach Zul., nicht erst.) | 116 Samseongyo-ro 16-gil, Seongbuk-gu, B109/303 | 02-760-4369, 02-760-4374 | [32][33] |
-| Hanyang University, Seoul (한양대학교) | 1.850.000 (10 Wo. 200 Std.) | Ohne Jahresangabe (2026-12-25) | 150.000 (nicht erst.) | 222 Wangsimni-ro, Seongdong-gu, Int'l 308 | 02-2220-1663 | [27][28][29] |
-| Hongik University (홍익대학교) | 1.750.000 (10 Wo.) | Ab Frühjahr 2024 (2026-12-25) | 100.000 (nicht erst.) | 101 Dongmak-ro, Mapo-gu, Yemun A 411 | 02-2176-5676 | [30][31] |
-| Konkuk University (건국대학교) | 1.800.000 (10 Wo. 200 Std.) | O. Jahr; Update März (2026-12-25) | 150.000 (+Interview) | 120 Neungdong-ro, Gwangjin-gu | 02-450-3075 | [3][4][5] |
-| Korea University (고려대학교) | 1.800.000 (allgemein/akademisch) | Kal. 2026/27; Gebühr o. Jahr (2026-12-25) | 120.000 | 41 Bugaksan-ro 27-gil, Seongbuk-gu, Rm 301 | 02-3290-2971 (KO/EN) | [6][7] |
-| Kwangwoon University (광운대학교) | 1.500.000 (10 Wo. 200 Std.) | Ohne Jahresangabe (2026-12-25) | 50.000 (nicht erst.) | 20 Kwangwoon-ro, Nowon-gu, Hwado 102/103 | 02-940-5014 | [8][9] |
-| Kyung Hee University (경희대학교) | 1.850.000 (bis Sommer 2026: 1.800.000) | Ab Herbst 2026 (2026-12-27) | 120.000 (einmalig, nicht erst.) | 26 Kyungheedae-ro, Dongdaemun-gu | 02-961-0081, 02-961-0083 | [34] |
-| Sahmyook University (삼육대학교) | 1.500.000 (10 Wo. 200 Std.) | Kal. 2027; Gebühr o. Jahr (2026-12-25) | 100.000 (nicht erst.) | 815 Hwarang-ro, Nowon-gu, Daniel 108 | 02-3399-3606 | [14] |
-| Sangmyung University, Seoul (상명대학교) | 1.500.000 | Bekanntmachung Frühjahr 2027 (2026-11-09) | 50.000 (nicht erst.) | 133 Dongsung-gil, Jongno-gu, Rm 401 | 02-2075-2179, 02-2287-5298 | [15] |
-| Sejong University (세종대학교) | 1.650.000 | Ohne Jahresangabe (2026-12-27) | 100.000 (nicht erst.) | 195-16 Neungdong-ro, Gwangjin-gu, Kimwon 2F | 02-3408-4051 | [37] |
-| Seoul Nat'l Univ. of Science & Tech. (서울과학기술대학교) | 1.500.000 (10 Wo.) | Erstattungstab.: ab 2025 (2026-12-27) | 50.000 (nicht erst.) | 232 Gongneung-ro, Nowon-gu | 02-970-9206, 02-970-9207 | [35] |
-| Seoul National University (서울대학교) | VM 1.800.000 / NM 1.650.000 (Research 1.450.000, 160 Std.) | Ohne Jahresangabe (2026-12-25) | 100.000 (nicht erst.) | 1 Gwanak-ro, Gwanak-gu, Bldg 137 Rm 101 | 02-880-8570, 02-880-5488 | [16][17][18][19] |
-| Seoul Women's University (서울여자대학교) | 1.500.000 | Ohne Jahresangabe (2026-12-25) | 85.000 (nicht erst.) | 621 Hwarang-ro, Nowon-gu, Rm 303 | 02-970-7802 (KO), 02-970-7804 (EN) | [22] |
-| Soongsil University (숭실대학교) | 1.600.000 | O. Jahr; Kal. Winter 2026 (2026-12-27) | 70.000 (Zul., einmalig) | 369 Sangdo-ro, Dongjak-gu, CSI 510 | 02-820-0783, 02-820-0784 | [38] |
-| Sungshin Women's University (성신여자대학교) | 1.600.000 | O. Jahr; Kal. 2026 (2026-12-27) | 80.000 (einmalig) | 2 Bomun-ro 34da-gil, Seongbuk-gu | 02-920-7788, 02-920-7749 | [36] |
-| University of Seoul, KLCP (서울시립대학교) | 1.600.000 (10 Wo. 200 Std.) | KLCP-PDF 2026-2027 (2026-12-25) | 50.000 (1. Gesamt 1.650.000) | 163 Seoulsiripdae-ro, Dongdaemun-gu, Rm 509 | 02-6490-6670 | [20][21] |
+| Universität | Gebühr pro Abschnitt (Won) | Gültig für | Bewerbungs- oder Einschreibegebühr (Won) | Telefon | Quelle |
+| --- | --- | --- | --- | --- | --- |
+| Konkuk University | 1.800.000 | Kein Jahr angegeben (Änderung jeweils im März möglich) | 150.000 | +82-2-450-3075 | [3] |
+| Kyung Hee University | 1.850.000 | Ab Herbst 2026 | 120.000 | +82-2-961-0081 | [6] |
+| Korea University | 1.800.000 | Kein Jahr angegeben | 120.000 | +82-2-3290-2971 | [7][8] |
+| Kwangwoon University | 1.500.000 | Kein Jahr angegeben | 50.000 | +82-2-940-5014 | [9] |
+| Kookmin University | 1.650.000 (Frühjahr 2027) / 1.700.000 (Sommer 2027) | 2027 | 100.000 (Registrierungsgebühr) | +82-2-910-5818 | [10][11] |
+| Duksung Women's University | 1.500.000 (berechnet aus 3.000.000 für 2 Abschnitte, inklusive Kulturgebühr) | Ab Herbst 2024 | 100.000 | +82-2-901-4602 | [12] |
+| Dongguk University | 1.800.000 | Kein Jahr angegeben | 100.000 | +82-2-2260-3471 | [13] |
+| Dongduk Women's University | 1.500.000 | Kein Jahr angegeben | 100.000 | +82-2-940-4850 | [15] |
+| Myongji University (Seoul Humanities Campus) | 1.520.000 (Versicherung, 4 Lehrbücher, 1 Kulturveranstaltung inklusive) | Sommer bis Winter 2026 | 50.000 (nur zugelassene Bewerber) | +82-2-300-1499 | [16] |
+| Sahmyook University | 1.500.000 (150.000 für Lehrbücher und Kulturaktivitäten inklusive) | Kein Jahr angegeben | 100.000 | +82-2-3399-3606 | [17] |
+| Sangmyung University (Seoul) | 1.500.000 | Frühjahr 2027 | 50.000 | +82-2-2075-2179 | [18] |
+| Sogang University | Vormittag 1.960.000 / Nachmittag 1.860.000 | Ab Frühjahr 2027 | 130.000 | +82-2-705-8088 | [19] |
+| Seoul National University of Science and Technology (SeoulTech) | 1.500.000 | Rückerstattungstabelle nennt ab Studienjahr 2025 | 50.000 | +82-2-970-9206 | [20] |
+| Seoul National University | Vormittag 1.800.000 / Nachmittag 1.650.000 (Research Class 160 Stunden: 1.450.000) | Kein Jahr angegeben | 100.000 | +82-2-880-8570 | [21][22][23] |
+| University of Seoul | 1.600.000 | Broschüre 2026-2027 | 50.000 | +82-2-6490-6670 | [25] |
+| Seoul Women's University | 1.500.000 | Kein Jahr angegeben | 85.000 | +82-2-970-7802 | [26] |
+| Sungkonghoe University | 1.200.000 (4 Tage/Woche, 160 Stunden) | Kein Jahr angegeben | 100.000 (Einschreibegebühr) | +82-2-2610-4114 | [27][28] |
+| Sungshin Women's University | 1.600.000 | Kein Jahr angegeben | 80.000 | +82-2-920-7788 | [30] |
+| Sejong University | 1.650.000 | Kein Jahr angegeben | 100.000 | +82-2-3408-4051 | [31] |
+| Soongsil University | 1.600.000 | Kein Jahr angegeben | 70.000 (Einschreibegebühr) | +82-2-820-0783 | [32] |
+| Ewha Womans University | 1.850.000 | Ab Winter 2026 | 120.000 (Einschreibegebühr) | +82-2-3277-6958 | [33] |
+| Chung-Ang University (Seoul) | 1.700.000 | Kein Jahr angegeben | 100.000 | +82-2-820-6492 | [34][35] |
+| Korean Bible University | 1.200.000 (4 Tage/Woche, 4 bis 5 Stunden/Tag) | Kein Jahr angegeben | 50.000 | +82-2-950-5401 | [36] |
+| Hankuk University of Foreign Studies (Seoul) | 1.600.000 | Entspricht der Rückerstattungstabelle Herbst 2026 | 100.000 | +82-2-2173-2262 | [37] |
+| Hansung University | 1.450.000 (Kulturkursgebühr inklusive) | Studienjahr 2027 | 70.000 (nur zugelassene Bewerber) | +82-2-760-4369 | [38][39] |
+| Hanyang University (Seoul) | 1.850.000 | Kein Jahr angegeben | 150.000 | +82-2-2220-1663 | [40] |
+| Hongik University | 1.750.000 | Ab Frühjahr 2024 | 100.000 | +82-2-2176-5676 | [42] |
 
-## Terminkalender 2027, Zusatzkosten, Mindesteinschreibung und Erstattungsrichtlinien
+Die Myongji University führt an ihrem Seoul Humanities Campus 50 Unterrichtstage pro Kursabschnitt durch, und die Kookmin University bietet zehnwöchige Abschnitte mit jeweils 4 Unterrichtsstunden pro Tag an.[16][11] Der außerhalb Seouls gelegene Anseong Da Vinci Campus der Chung-Ang University erhebt einen gesonderten Tarif von 1.500.000 Won.[34]
 
-Bewerbungsgebühren, Versicherungen, Lehrbücher, Wohnheime, Kursdaten für 2027 sowie die Mindesteinschreibedauer für ein D-4-Visum variieren je nach Universität.
+## Vergleich der günstigsten Koreanisch-Sprachprogramme in Seoul nach Unterrichtsstunden
 
-- **Chung-Ang University, Seoul (02-820-6490 ZH / 6492 EN)**: 10 Wo. 1.700.000 KRW, Bewerbungsgebühr 100.000 KRW (2 Kursabschnitte gesamt 3.500.000 KRW). Lehrbücher 56.000-60.000 KRW, Versicherung und Wohnheim separat. Mindestens 2 Kursabschnitte für ein Visum (4 Kursabschnitte für Vietnam, Myanmar, Mongolei, Usbekistan). Der Da-Vinci-Campus in Anseong wird separat mit 1.500.000 KRW berechnet.[39][40]
-- **Dongduk Women's University (02-940-4850)**: Bewerberinnen aus dem Ausland mit Staatsangehörigkeit Mongolei melden sich für 4 Kursabschnitte an, andere für 2 Kursabschnitte (mit gültigem Visum: 1 Kursabschnitt). Keine Erstattung nach Visumausstellung (die ersten 2 Kursabschnitte sind für neue D-4-Einreisende aus dem Ausland nicht erstattungsfähig).[13]
-- **Dongguk University (02-2260-3471)**: 2027 Frühjahr `03-15 - 05-26` (Bewerbung `2026-12-21 - 2027-02-15`, teils `02-22`), Sommer `06-14 - 08-27` (`03-22 - 05-17`), Herbst `09-20 - 11-30` (`06-21 - 08-16`), Winter `12-13 - 2028-02-25` (`09-27 - 11-15`). Mindestens 2 Kursabschnitte für die Zulassungsbescheinigung (Certificate of Admission); es gilt eine Gruppenversicherung.[10][11][12]
-- **Ewha Womans University (02-3277-6958)**: 2027 Frühjahr `03-05 - 05-18` (Bewerbung `2026-12-07 - 2027-01-26`), Sommer `06-03 - 08-12` (`03-08 - 04-27`), Herbst `09-02 - 11-17` (`06-07 - 07-27`), Winter `12-02 - 2028-02-15` (`09-06 - 10-26`). Lehrbücher 70.000-80.000 KRW separat.[23][24]
-- **Hankuk Univ. of Foreign Studies, Seoul (02-2173-2262)**: 2027 Frühjahr `03-04 - 05-18`, Sommer `06-03 - 08-12`, Herbst `09-02 - 11-17`, Winter `12-02 - 2028-02-15`. Versicherung 30.000 KRW/Kursabschnitt; Erstattungen gemäß dem Gesetz über lebenslanges Lernen (Lifelong Education Act).[25][26]
-- **Hansung University (02-760-4369, 4374 Koreanischprogramm / 4205 Zulassung / 8091 Wohnheim)**: Laut **Leitfaden-PDF 2027** dauern die Kurse 10 Wochen mit 200 Stunden (Mo-Fr 09:00-12:50), maximal 20 Studierende, Stufen 1-6. Die Studiengebühr beträgt **1.450.000 KRW/Kursabschnitt (inkl. Kulturkursen)**, die Bewerbungsgebühr **70.000 KRW** (zahlbar nach Zulassung, bei Stornierung nicht erstattungsfähig) und die 6-Monats-Versicherung **100.000 KRW** (erster Kursabschnitt, nach Kursbeginn nicht erstattungsfähig). Die Vorauszahlungen betragen insgesamt **3.070.000 KRW für 2 Kursabschnitte** (Minimum für OECD/Großchina) und **5.970.000 KRW für 4 Kursabschnitte** (andere Nationalitäten). 2027 Frühjahr `03-02 - 05-07` (Bewerbung `2026-11-30 - 12-10`), Sommer `05-31 - 08-06` (`02-22 - 03-04`), Herbst `08-30 - 11-12` (`05-24 - 06-03`), Winter `11-29 - 2028-02-11` (`08-23 - 09-02`). Wohnheim (Basis 2026, pro Tag): Doppelzimmer 9.980 KRW, Dreibettzimmer 9.450 KRW, Vierbettzimmer 8.930 KRW (Kaution 150.000 KRW). Stipendien: Bestnote 100.000 KRW, OECD 100.000 KRW (2. Kursabschnitt), Aufnahme eines regulären Studiums 20 % (3 Kursabschnitte) oder 30 % (ab 4 Kursabschnitten).[32][33]
-- **Hanyang University (02-2220-1663)**: Lehrbücher ca. 55.000 KRW/Kursabschnitt separat. Erstattungen: 2/3 vor Ablauf von 1/3 der Monatsstunden, 1/2 vor Ablauf der Hälfte, danach 0 % (100.000 KRW Abzug nach dem Kulturkurs).[27][28][29]
-- **Hongik University (02-2176-5676)**: 2027 Frühjahr `03-08 - 05-14`, Sommer `06-07 - 08-13`, Herbst `09-06 - 11-12`, Winter `12-06 - 2028-02-11`. Für D-4 werden 2 Kursabschnitte zusammen bezahlt; Lehrbücher 50.000-70.000 KRW separat; Erstattungsverordnung gemäß Artikel 23.[30][31]
-- **Konkuk University (02-450-3075 Zahlung / 3956 Asien / 3958 Amerika-EU-Ozeanien / 4171 China-HK-TW / 4172 Japan / 4173 Mongolei-Usbekistan / 4174 Vietnam)**: 2027 Frühjahr `03-03 - 05-12`, Sommer `06-02 - 08-11`, Herbst `09-01 - 11-18`, Winter `12-01 - 2028-02-14`. Private Versicherung 100.000 KRW; bei D-4-Erstattungen wird eine Verwaltungsgebühr von 800.000 KRW einbehalten.[3][4][5]
-- **Korea University (02-3290-2971 KO/EN / 2972 ZH / 2980 JA)**: 2027 Frühjahr `03-18 - 05-31` (Bewerbung `2026-12-07 - 2027-01-22`), Sommer `06-16 - 08-26` (`03-08 - 04-23`), Herbst `09-10 - 11-26` (`06-07 - 07-23`), Winter `12-14 - 2028-02-28` (`09-06 - 10-22`). D-4-1 mindestens 2 Kursabschnitte (4 für Vietnam, Mongolei, Usbekistan).[6][7]
-- **Kwangwoon University (02-940-5014)**: 4 Kursabschnitte/Jahr, 10 Wo. 200 Std. (Mo-Fr 09:00-13:00), Online-Bewerbung über Study in Korea.[8][9]
-- **Kyung Hee University (02-961-0081, 0082, 0083, 2296)**: 2027 Frühjahr `03-29 - 06-09` (Bewerbung `2026-12-07 - 2027-01-22`), Sommer `06-17 - 08-27` (`03-08 - 04-23`), Herbst `09-29 - 12-09` (`06-07 - 07-23`), Winter `12-15 - 2028-02-28` (`09-06 - 10-22`). 10 Wo. (200 Std. regulär; 150 Std. Koreastudien); Lehrbücher separat. Die Bewerbungsgebühr wurde von 90.000 KRW pro Kursabschnitt (bis Sommer 2026) auf einmalig 120.000 KRW (nicht erstattungsfähig, ab Herbst 2026) umgestellt.[34]
-- **Sahmyook University (02-3399-3606)**: 2027 Frühjahr `03-08 - 05-18`, Sommer `06-07 - 08-13`, Herbst `09-06 - 11-23`, Winter `12-06 - 2028-02-07`. Beinhaltet Lehrbücher und Kulturgebühr (150.000 KRW).[14]
-- **Sangmyung University (02-2075-2179 / 2287-5298)**: 2027 Frühjahr `03-08 - 05-19` (Bewerbungsfrist `2027-01-22`, Einstufungstest `03-03`). D-4-1 erfordert 2 Kursabschnitte.[15]
-- **Sejong University (02-3408-4051)**: Studiengebühr 1.650.000 KRW, Bewerbungsgebühr 100.000 KRW (nicht erstattungsfähig). Erstattungen: 1.650.000 vor Kursbeginn, Tage 1-7: 1.330.000, 8-10: 1.220.000, 11-20: 890.000, 21-27: 670.000, 28-30: 560.000, 31-40: 230.000, 41-50: 0.[37]
-- **Seoul National University (02-880-8570, 5488)**: 2027 Frühjahr `03-08 - 05-14` (Bewerbung `2026-11-02 - 12-24`), Sommer `06-07 - 08-13` (`2027-02-01 - 03-29`), Herbst `09-06 - 11-12` (`05-03 - 06-28`), Winter `12-06 - 2028-02-11` (`08-02 - 09-24`). Regulär vormittags (09:00-13:00) 1.800.000 KRW, nachmittags (13:30-17:20) 1.650.000 KRW, **separate Research Class (10 Wo., 160 Std., Mo-Do)** 1.450.000 KRW. Erstattungen: 100 % vor Kursbeginn (ohne Bewerbungsgebühr), Tage 1-7: 87 %, 8-10: 80 %, 11-20: 60 %, 21-27: 47 %, 28-30: 40 %, 31-40: 20 %, 41-50: 0 %.[16][17][18][19]
-- **SeoulTech (02-970-9206, 9207)**: 10 Wo., Zahlung über Flywire (50.000 KRW nicht erstattungsfähig). Je nach Nationalität sind 4 Kursabschnitte erforderlich (für einige 2 Kursabschnitte). Die Erstattungstabelle (ab 2025) weist 1.500.000 KRW als volle Erstattung vor Kursbeginn aus.[35]
-- **Seoul Women's University (02-970-7802 KO / 7804 EN)**: Lehrbücher separat; Versicherung für 2 Kursabschnitte 75.000 KRW (nicht erstattungsfähig). Volle Erstattung vor Kursbeginn oder bei Visumablehnung; die ersten 2 Kursabschnitte sind für neue D-4-Einreisende nicht erstattungsfähig.[22]
-- **Soongsil University (02-820-0783, 0784)**: Studiengebühr 1.600.000 KRW (Lehrbücher separat), einmalige Zulassungsgebühr 70.000 KRW, Versicherung geschätzt 60.000-70.000 KRW (7 Monate). D-4-1 mindestens 2 Kursabschnitte (4 für bestimmte Länder). Wohnheim für 12 Wochen (Revision 2025): Residence Doppelzimmer 1.117.000 KRW, Global Brain Doppelzimmer 586.000 KRW, Vierbettzimmer 477.000 KRW.[38]
-- **Sungshin Women's University (02-920-7788, 7749)**: Die Seite führt den Kalender für 2026 auf (Frühjahr `03-09 - 05-18`, Sommer `06-08 - 08-14`, Herbst `09-07 - 11-19`, Winter `12-07 - 2027-02-18`) und verlinkt auf einen Leitfaden für 2025-2026; einmalige Gebühr 80.000 KRW.[36]
-- **University of Seoul (02-6490-6670)**: Laut KLCP-PDF 2026-2027: 2027 Frühjahr `03-08 - 05-18`, Sommer `05-28 - 08-05`, Herbst `09-06 - 11-19`, Winter `11-30 - 2028-02-11` (Fristen für MOJ-Länder/andere Auslandsbewerber: Frühjahr `01-08`/`01-22`, Sommer `03-29`/`04-12`, Herbst `07-06`/`07-16`, Winter `10-06`/`10-20`). 10-16 Studierende, 160 Std. Anwesenheit zum Vorrücken, MOJ-Länder 4 Kursabschnitte / China 2 Kursabschnitte; Exkursionen inklusive, Lehrbücher separat. Stipendien (100 %, 50 %, 20 %, 10 %, Aufnahme eines regulären Studiums 1.000.000 KRW). Separater 2-wöchiger Kurzzeitkurs im August für 1.250.000 KRW + 50.000 KRW Gebühr (kein D-4), Wohnheim-Doppelzimmer 352.000 KRW (2026 vorläufig 22.000 KRW/Tag).[20][21]
+Ein Vergleich der Koreanisch-Sprachprogramme in Seoul anhand der Kosten pro Stunde verändert die Reihenfolge der günstigsten Angebote, da die Anzahl der Unterrichtsstunden pro Kursabschnitt zwischen den Hochschulen variiert. Die nachfolgenden Stundensätze sind rechnerische Werte, die sich aus der Division der veröffentlichten Gebühr pro Abschnitt durch die Zahl der Unterrichtsstunden ergeben.
 
-## Trennung der für Ende 2026/2027 ausgewiesenen Gebühren (5) von älteren/unbestimmten Basiswerten (16)
+- **Sungkonghoe University (1.200.000 Won, kein Gültigkeitsjahr bei der Gebühr angegeben)**: Der Unterricht umfasst 10 Wochen an 4 Tagen pro Woche zu je 4 Stunden pro Tag, insgesamt also 160 Stunden pro Kursabschnitt (rechnerischer Satz: 7.500 Won pro Stunde).[27][28] Die Gebührenseite führt Terminpläne für 2025 und 2026 bis zum 25. Februar 2027 auf.[27]
+- **Korean Bible University (1.200.000 Won, kein Gültigkeitsjahr bei der Gebühr angegeben)**: Der Unterricht findet über 10 Wochen an 4 Tagen pro Woche von Montag bis Donnerstag statt, mit 4 Stunden täglich in den Stufen 1 und 2 (160 Stunden, rechnerischer Satz: 7.500 Won pro Stunde) sowie mit zwei 5-Stunden-Tagen pro Woche ab Stufe 3 aufwärts (180 Stunden, rechnerischer Satz: rund 6.667 Won pro Stunde).[36] Auf derselben Seite ist ein Terminplan für 2027 abgedruckt.[36]
+- **Hansung University (1.450.000 Won, Studienjahr 2027)**: Der Unterricht läuft über 10 Wochen an 5 Tagen pro Woche mit 200 Stunden pro Kursabschnitt einschließlich Kulturkursgebühren (rechnerischer Satz: 7.250 Won pro Stunde und damit pro Stunde günstiger als ein 160-Stunden-Abschnitt für 1.200.000 Won).[38]
+- **Seoul National University Research Class (1.450.000 Won, kein Jahr angegeben)**: Im Gegensatz zu den regulären 200-Stunden-Kursen der SNU (1.800.000 Won am Vormittag, 1.650.000 Won am Nachmittag) findet die separate Research Class (Forschungsklasse) an 4 Tagen pro Woche von Montag bis Donnerstag über insgesamt 160 Stunden statt (rechnerischer Satz: 9.063 Won pro Stunde).[21][22]
+- **Weitere Fünftagesprogramme mit Angabe für 2027**: Die Sangmyung University berechnet für das Frühjahr 2027 1.500.000 Won (rechnerischer Satz: 7.500 Won pro Stunde bei 200 Stunden), die University of Seoul nennt in ihrer Broschüre 2026-2027 1.600.000 Won (rechnerischer Satz: 8.000 Won pro Stunde), die Kookmin University erhebt 1.650.000 Won im Frühjahr 2027 und 1.700.000 Won im Sommer 2027, und die Sogang University verlangt ab Frühjahr 2027 1.860.000 Won für Nachmittagskurse (9.300 Won pro Stunde) sowie 1.960.000 Won für Vormittagskurse (9.800 Won pro Stunde).[10][18][19][25]
 
-Ein Vergleich der niedrigsten Studiengebühren erfordert die Trennung nach Gültigkeitsjahren und Programmumfang (reguläre 10-Wochen-Kurse mit 200 Stunden gegenüber 10-Wochen-Forschungsklassen mit 160 Stunden).
+Sechs weitere Universitäten geben 1.500.000 Won ohne Kennzeichnung für 2027 an: die Duksung Women's University (ab Herbst 2024, 200 Stunden), die SeoulTech (Rückerstattungstabelle 2025), die Kwangwoon University (200 Stunden), die Dongduk Women's University, die Sahmyook University (200 Stunden, inklusive Lehrbüchern und Kulturgebühren) sowie die Seoul Women's University.[9][12][15][17][20][26] Die Myongji University weist für Sommer bis Winter 2026 einen Betrag von 1.520.000 Won aus, der Versicherung, vier Lehrbücher und eine Kulturveranstaltung einschließt.[16]
 
-- **Gültigkeitszeitraum ab Ende 2026 oder für 2027 angegeben (5 Universitäten, alle 10 Wo. / 200 Std.)**: Hansung University **1.450.000 KRW** (Leitfaden-PDF 2027, inkl. Kulturkursen), Sangmyung University **1.500.000 KRW** (Bekanntmachung Frühjahr 2027), University of Seoul **1.600.000 KRW** (KLCP-PDF 2026-2027), Kyung Hee University **1.850.000 KRW** (ab Herbst 2026) und Ewha Womans University **1.850.000 KRW** (ab Winter 2026). Die Hansung University ist in dieser Gruppe am günstigsten.[15][20][23][32][34]
-- **Früheres Basisjahr angegeben (2 Universitäten)**: SeoulTech **1.500.000 KRW** (Erstattungstabelle gültig ab 2025) und Hongik University **1.750.000 KRW** (gültig ab Frühjahr 2024).[30][35]
-- **Gebührenjahr nicht angegeben (14 Universitäten)**: Kwangwoon, Dongduk Women's, Sahmyook und Seoul Women's 1.500.000 KRW; Sungshin Women's, Soongsil und HUFS 1.600.000 KRW; Sejong 1.650.000 KRW; SNU regulär nachmittags 1.650.000 KRW und vormittags 1.800.000 KRW (**separate Research Class, 10 Wo. / 160 Std.: 1.450.000 KRW**); Chung-Ang (Seoul) 1.700.000 KRW; Konkuk, Korea University und Dongguk 1.800.000 KRW; sowie Hanyang 1.850.000 KRW.[3][6][8][10][13][14][16][22][25][27][36][37][38][39]
+## Akademischer Kalender 2027 für Koreanisch-Sprachprogramme in Seoul
 
-## Offizielle Regierungsportale für Studium und Visa
+Siebzehn der 27 Universitäten in Seoul hatten mit Stand vom 28. Dezember 2026 Kursdaten für ihre Koreanisch-Sprachprogramme im Jahr 2027 veröffentlicht.[4][6][7][11][12][14][16][17][18][19][25][33][36][37][38][43][44] Die Universitäten in der Tabelle sind in koreanischer alphabetischer Reihenfolge aufgeführt; die Reihenfolge stellt keine Rangliste dar. Die Korean Bible University bietet zwei Startrunden pro Kursabschnitt an, und die Sangmyung University hatte ihre Ausschreibung für das Frühjahr 2027 veröffentlicht.[18][36]
 
-Offizielle Informationen zum Studium in Korea sowie Online-Bewerbungen bietet das Portal **Study in Korea (`studyinkorea.go.kr`)**, das auch von der Kwangwoon University für Online-Bewerbungen zum Koreanischprogramm genutzt wird.[1][8] Informationen zu D-4-Sprachkursvisa, Aufenthaltskarten (Residence Cards) und Einwanderungsbestimmungen werden vom Justizministerium auf **HiKorea (`hikorea.go.kr`)** veröffentlicht.[2] In der KLCP-Broschüre 2026-2027 der University of Seoul wird angegeben, dass in festgelegten Zeiträumen Sammelanträge für Aufenthaltskarten und Visumverlängerungen unterstützt werden, wobei die Antragsgebühren von den Studierenden selbst getragen werden.[20]
+| Universität | Frühjahr 2027 | Sommer 2027 | Herbst 2027 | Winter 2027 | Quelle |
+| --- | --- | --- | --- | --- | --- |
+| Konkuk University | 2027-03-03 bis 05-12 | 2027-06-02 bis 08-11 | 2027-09-01 bis 11-18 | 2027-12-01 bis 2028-02-14 | [4] |
+| Kyung Hee University | 2027-03-29 bis 06-09 | 2027-06-17 bis 08-27 | 2027-09-29 bis 12-09 | 2027-12-15 bis 2028-02-28 | [6] |
+| Korea University | 2027-03-18 bis 05-31 | 2027-06-16 bis 08-26 | 2027-09-10 bis 11-26 | 2027-12-14 bis 2028-02-28 | [7] |
+| Kookmin University | 2027-03-15 bis 05-24 | 2027-06-14 bis 08-24 | 2027-09-08 bis 11-23 | 2027-12-13 bis 2028-02-23 | [11] |
+| Duksung Women's University | 2027-03-02 bis 05-12 | 2027-05-31 bis 08-09 | 2027-08-30 bis 11-12 | 2027-11-29 bis 2028-02-10 | [12] |
+| Dongguk University | 2027-03-15 bis 05-26 | 2027-06-14 bis 08-27 | 2027-09-20 bis 11-30 | 2027-12-13 bis 2028-02-25 | [14] |
+| Myongji University | 2027-03-10 bis 05-21 | 2027-06-08 bis 08-18 | 2027-09-03 bis 11-23 | 2027-12-06 bis 2028-02-22 | [16] |
+| Sahmyook University | 2027-03-08 bis 05-18 | 2027-06-07 bis 08-13 | 2027-09-06 bis 11-23 | 2027-12-06 bis 2028-02-07 | [17] |
+| Sangmyung University | 2027-03-08 bis 05-19 | Noch nicht veröffentlicht | Noch nicht veröffentlicht | Noch nicht veröffentlicht | [18] |
+| Sogang University | 2027-03-09 bis 05-25 | 2027-06-08 bis 08-25 | 2027-09-07 bis 11-24 | 2027-12-07 bis 2028-02-24 | [19] |
+| Seoul National University | 2027-03-08 bis 05-14 | 2027-06-07 bis 08-13 | 2027-09-06 bis 11-12 | 2027-12-06 bis 2028-02-11 | [43] |
+| University of Seoul | 2027-03-08 bis 05-18 | 2027-05-28 bis 08-05 | 2027-09-06 bis 11-19 | 2027-11-30 bis 2028-02-11 | [25] |
+| Ewha Womans University | 2027-03-05 bis 05-18 | 2027-06-03 bis 08-12 | 2027-09-02 bis 11-17 | 2027-12-02 bis 2028-02-15 | [33] |
+| Korean Bible University | 1. 03-02 bis 05-11 / 2. 03-22 bis 05-18 | 1. 05-31 bis 08-05 / 2. 06-21 bis 08-13 | 1. 08-30 bis 11-15 / 2. 09-27 bis 11-23 | 1. 11-22 bis 2028-02-02 / 2. 12-13 bis 2028-02-10 | [36] |
+| Hankuk University of Foreign Studies | 2027-03-04 bis 05-18 | 2027-06-03 bis 08-12 | 2027-09-02 bis 11-17 | 2027-12-02 bis 2028-02-15 | [37] |
+| Hansung University | 2027-03-02 bis 05-07 | 2027-05-31 bis 08-06 | 2027-08-30 bis 11-12 | 2027-11-29 bis 2028-02-11 | [38] |
+| Hongik University | 2027-03-08 bis 05-14 | 2027-06-07 bis 08-13 | 2027-09-06 bis 11-12 | 2027-12-06 bis 2028-02-11 | [44] |
+
+Die Bewerbungsfristen für das Frühjahr 2027 liegen überwiegend zwischen Dezember 2026 und Januar 2027: Bei der Hansung endete die Frist am 10. Dezember 2026; bei der Seoul National am 24. Dezember 2026; bei der Duksung endet sie am 8. Januar 2027; die zweite Runde der Kookmin endet am 10. Januar 2027; die zweite Runde der Myongji endet am 14. Januar 2027; bei der Sogang endet sie am 15. Januar 2027; bei der Hongik am 20. Januar 2027; bei der Korean Bible am 21. Januar 2027; bei der Kyung Hee, Korea, Sangmyung und University of Seoul (allgemeine Auslandsbewerber) endet sie am 22. Januar 2027; bei der Ewha am 26. Januar 2027; und bei der Dongguk läuft sie bis zum 15. Februar 2027.[6][7][11][12][14][16][18][19][25][33][36][38][43][44] Die Sungkonghoe University und die Sungshin Women's University führten auf ihren Seiten lediglich Terminpläne für 2026 auf, wobei der Winterabschnitt 2026 der Sungkonghoe vom 21. Dezember 2026 bis zum 25. Februar 2027 läuft.[27][30]
+
+## Zusatzkosten und Rückerstattungsregeln für Koreanisch-Sprachprogramme in Seoul
+
+Die Studiengebühren decken nur einen Teil der Gesamtkosten eines Koreanisch-Sprachprogramms in Seoul ab, da die meisten Universitäten gesonderte Gebühren für Bewerbung, Lehrbücher, Versicherung und Unterkunft erheben.[3][10][25][38]
+
+- **Bewerbungs- und Einschreibegebühren**: Die Gebühren reichen von 50.000 Won (Kwangwoon, Myongji, Sangmyung, SeoulTech, University of Seoul, Korean Bible) bis 150.000 Won (Konkuk, Hanyang).[3][9][16][18][20][25][36][40] Die meisten Universitäten geben an, dass Bewerbungs- oder Einschreibegebühren nicht erstattungsfähig sind, während die Myongji und die Hansung die Gebühr nur von zugelassenen Bewerbern erheben.[16][29][38]
+- **Lehrbücher und Kulturaktivitäten**: Die Myongji (vier Lehrbücher, Versicherung und eine Kulturveranstaltung) sowie die Sahmyook (Lehrbücher und Kulturaktivitäten im Wert von 150.000 Won) schließen Bücher in die Studiengebühr ein, und die Duksung sowie die Hansung beinhalten Kulturkursgebühren.[12][16][17][38] Andernorts werden Lehrbücher separat erworben, etwa für rund 55.000 Won pro Kursabschnitt an der Hanyang, 56.000 bis 60.000 Won an der Chung-Ang, 50.000 bis 70.000 Won an der Hongik und 70.000 bis 80.000 Won an der Ewha.[33][34][40][42]
+- **Versicherung und gebündelte Ausgaben**: Zu den veröffentlichten Versicherungsbeiträgen zählen 30.000 Won pro Kursabschnitt an der Hankuk University of Foreign Studies, rund 60.000 bis 70.000 Won (7 Monate) an der Soongsil, 75.000 Won für zwei Abschnitte an der Seoul Women's, 100.000 Won an der Konkuk, Kookmin (einmalig bei Zulassung) und Hansung (6 Monate) sowie 244.000 Won an der Korean Bible für 6 Monate Versicherung und Lehrbücher zusammen.[3][10][26][32][36][37][38]
+- **Wohnheime**: Zu den veröffentlichten Wohnheimpreisen gehören 659.000 Won pro Kursabschnitt an der Kookmin (bis zu zwei Abschnitte), 783.000 Won (Vierbettzimmer) bis 1.089.000 Won (Einzelzimmer) pro Abschnitt an der Duksung, 477.000 Won bis 1.117.000 Won für 12 Wochen an der Soongsil (Angabe für 2025) sowie Tagessätze von 8.930 Won bis 9.980 Won an der Hansung (Angabe für 2026).[10][12][32][38] Die Sogang bietet für Studierende der regulären Kursabschnitte keine Wohnheimplätze an.[19]
+- **Rückerstattungsregeln**: Eine Stornierung vor Kursbeginn führt in der Regel zu einer vollständigen Rückerstattung der Studiengebühren abzüglich der Bewerbungsgebühr, wie es von der Seoul National, SeoulTech, Sejong, Seoul Women's und Sungkonghoe (bei Visumsablehnung oder gemäß der Durchführungsverordnung zum Gesetz über lebenslange Bildung, Enforcement Decree of the Lifelong Education Act) ausgewiesen wird.[20][24][26][29][31] Nach Unterrichtsbeginn reduzieren die Seoul National und die Sejong die Rückerstattungen in tagesbasierten Stufen bis auf null nach dem 40. Tag, während die Sungkonghoe, die Hankuk University of Foreign Studies, die Hanyang und die Hongik der Staffel des Gesetzes über lebenslange Bildung folgen (zwei Drittel vor Ablauf eines Drittels des Unterrichts, die Hälfte vor der Kursmitte, danach keine Erstattung).[24][29][31][37][41][42] Die Konkuk zieht bei D-4-Rückerstattungen eine Verwaltungsgebühr von 800.000 Won ab, und die Dongduk sowie die Seoul Women's erstatten bei neuen ausländischen D-4-Teilnehmenden nach Visumserteilung die ersten beiden Kursabschnitte nicht zurück.[5][15][26]
+
+## Mindestanzahl an Kursabschnitten für das D-4-Visum und offizielle Portale für Programme in Seoul
+
+Internationale Studierende, die ein D-4-1-Visum (allgemeines Sprachtraining) benötigen, müssen in der Regel die Studiengebühren für mindestens zwei Kursabschnitte im Voraus entrichten, um eine Zulassungsbescheinigung (Certificate of Admission) von einer Universität in Seoul zu erhalten, und Bewerber aus vom Justizministerium benannten Ländern müssen sich häufig für vier Abschnitte anmelden.[8][16][25][38]
+
+- **Mindestens zwei Kursabschnitte (allgemein)**: Die Dongguk, Sangmyung, Sogang und Hongik verlangen von D-4-1-Bewerbern mindestens zwei Kursabschnitte.[13][18][19][42]
+- **Zwei oder vier Kursabschnitte je nach Staatsangehörigkeit**: Die Korea, Dongduk, Myongji, SeoulTech, University of Seoul, Soongsil, Chung-Ang und Hansung verlangen vier Kursabschnitte für bestimmte Staatsangehörigkeiten (etwa Länder auf der 21-Länder-Mitteilung oder der 5-Länder-Schwerpunktliste des Justizministeriums) und zwei Abschnitte für andere Bewerber aus dem Ausland.[8][15][16][20][25][32][34][38] Die Hansung weist anfängliche Gesamtzahlungen von 3.070.000 Won für zwei Kursabschnitte und 5.970.000 Won für vier Abschnitte aus, einschließlich der Bewerbungsgebühr von 70.000 Won und der Versicherungsgebühr von 100.000 Won.[38]
+- **Nachweis über Kontoguthaben**: Die Korea, Kookmin, Myongji, Seoul National und Sungkonghoe verlangen eine Bankguthabenbescheinigung über mindestens 10.000.000 Won, während die Duksung und die Sogang mindestens 10.000 US-Dollar fordern.[8][10][12][16][19][29][43]
+
+Das Portal **Study in Korea** (`studyinkorea.go.kr`) der südkoreanischen Regierung bietet allgemeine Informationen zum Studium in Korea und wickelt Online-Bewerbungen für Hochschulen wie die Kwangwoon University ab, während das Portal **HiKorea** (`hikorea.go.kr`) des Justizministeriums für die Bestimmungen zum D-4-Visum, die Ausländerregistrierung und Aufenthaltsverlängerungen zuständig ist.[1][2][9] Leser, die verschiedene Städte vergleichen, können außerdem die veröffentlichten Tarife für [Koreanisch-Sprachprogramme in Busan](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan) sowie [Koreanisch-Sprachprogramme in Daegu und Gyeongsan](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu) einsehen.
 
 ## Häufig gestellte Fragen
 
 ### Welche Universität in Seoul hat 2027 die niedrigsten Studiengebühren für ein Koreanisch-Sprachprogramm?
 
-Überprüft am 27.12.2026 ist unter den fünf Universitäten mit ausgewiesenem Gültigkeitszeitraum ab Ende 2026 oder für 2027 für reguläre 10-Wochen-Kurse (200 Stunden) die Hansung University mit 1.450.000 KRW pro Kursabschnitt am günstigsten (einschließlich Kulturkursen; 70.000 KRW Bewerbungsgebühr nach Zulassung). Es folgen Sangmyung (1.500.000 KRW, Frühjahr 2027), University of Seoul (1.600.000 KRW, KLCP 2026-2027) sowie Kyung Hee und Ewha (jeweils 1.850.000 KRW). Der Tarif der SNU von 1.450.000 KRW gilt für eine separate, 10-wöchige Research Class mit 160 Stunden ohne Jahresangabe. [15][16][20][23][32][34]
+Unter den 27 am 28. Dezember 2026 geprüften Universitäten in Seoul weisen die Sungkonghoe University und die Korean Bible University mit 1.200.000 Won die niedrigste Gebühr pro Kursabschnitt aus, allerdings bieten beide Viertageskurse an und nennen bei der Gebührenangabe kein Gültigkeitsjahr. Unter den Universitäten, die ausdrücklich einen Tarif für 2027 für ein Fünftagesprogramm mit 200 Stunden angeben, ist die Hansung University mit 1.450.000 Won pro Abschnitt einschließlich Kulturkursgebühren am günstigsten. [27][28][36][38]
 
-### Wie hoch sind die Gebühren und wie lautet der Zeitplan für das Koreanisch-Sprachprogramm der Hansung University im Jahr 2027?
+### Wie hoch sind die Gebühren und wie lautet der Terminplan für das Koreanisch-Sprachprogramm der Hansung University im Jahr 2027?
 
-Laut Leitfaden-PDF für 2027 beträgt die Studiengebühr 1.450.000 KRW/Kursabschnitt (10 Wo., 200 Std., inkl. Kulturkursen), die Bewerbungsgebühr 70.000 KRW (zahlbar nach Zulassung, bei Stornierung nicht erstattungsfähig) und die 6-Monats-Versicherung 100.000 KRW (erster Kursabschnitt). Die Gesamtsummen belaufen sich auf 3.070.000 KRW für 2 Kursabschnitte (Minimum für OECD/Großchina) und 5.970.000 KRW für 4 Kursabschnitte (andere Nationalitäten). Kurszeiten 2027: Frühjahr 03-02 - 05-07, Sommer 05-31 - 08-06, Herbst 08-30 - 11-12, Winter 11-29 - 2028-02-11. Telefonnummern: 02-760-4369, 02-760-4374 (Zulassung 02-760-4205, Wohnheim 02-760-8091). [32][33]
+Der Zulassungsleitfaden der Hansung University für 2027 legt die Studiengebühr auf 1.450.000 Won pro zehnwöchigem Kursabschnitt mit 200 Stunden fest (Kulturkursgebühr inklusive), zuzüglich einer Bewerbungsgebühr von 70.000 Won für zugelassene Studierende und 100.000 Won für sechs Monate Versicherung. Die anfänglichen Gesamtzahlungen betragen 3.070.000 Won für zwei Abschnitte und 5.970.000 Won für vier Abschnitte. Die Kursabschnitte 2027 laufen vom 2. März bis 7. Mai, 31. Mai bis 6. August, 30. August bis 12. November sowie vom 29. November bis 11. Februar 2028. [38][39]
 
-### Wie unterscheidet sich die Research Class der SNU für 1.450.000 KRW vom Kurs der Hansung University für 1.450.000 KRW?
+### Worin unterscheidet sich die Research Class der SNU für 1.450.000 KRW vom Kurs der Hansung für 1.450.000 KRW?
 
-Das Angebot der Hansung University für 1.450.000 KRW ist ein für 2027 ausgewiesenes, reguläres 10-wöchiges Koreanischprogramm mit 200 Stunden (Mo-Fr 09:00-12:50) inklusive Kulturkursen. Der Kurs der Seoul National University für 1.450.000 KRW ist eine separate 10-wöchige Research Class mit 160 Stunden (Mo-Do) ohne Jahresangabe; die regulären Kurse der SNU kosten 1.800.000 KRW (vormittags) und 1.650.000 KRW (nachmittags), ebenfalls ohne Jahresangabe. [16][17][32]
+Die Research Class der Seoul National University für 1.450.000 Won findet an vier Tagen pro Woche (Montag bis Donnerstag) mit insgesamt 160 Stunden pro zehnwöchigem Kursabschnitt statt, was rechnerisch 9.063 Won pro Stunde ergibt, und auf der Website ist kein Gültigkeitsjahr angegeben. Der Kurs der Hansung University für 1.450.000 Won ist ein reguläres Programm für 2027 an fünf Tagen pro Woche mit 200 Stunden (rechnerisch 7.250 Won pro Stunde) und schließt die Kulturkursgebühren ein. [21][22][38]
 
-### Wie hoch sind die Bewerbungsgebühren an diesen 21 Universitäten in Seoul?
+### Wie hoch sind die Bewerbungsgebühren an diesen 27 Universitäten in Seoul?
 
-50.000 KRW an der Kwangwoon, Sangmyung, SeoulTech und UOS; 70.000 KRW an der Hansung (nach Zulassung) und Soongsil (Zulassungsgebühr); 80.000 KRW an der Sungshin Women's; 85.000 KRW an der Seoul Women's; 100.000 KRW an der Chung-Ang, Dongduk Women's, Dongguk, HUFS, Hongik, Sahmyook, Sejong und SNU; 120.000 KRW an der Kyung Hee (einmalig), Korea University und Ewha; sowie 150.000 KRW an der Konkuk (Interview separat) und Hanyang. [3][6][8][10][13][14][15][16][20][22][23][25][27][30][32][34][35][36][37][38][39]
+Die Bewerbungs- oder Einschreibegebühren an den 27 Universitäten in Seoul reichen von 50.000 Won bis 150.000 Won. Die Kwangwoon, Myongji, Sangmyung, SeoulTech, University of Seoul und Korean Bible erheben 50.000 Won, während die Konkuk und die Hanyang 150.000 Won verlangen. Die meisten Universitäten berechnen zwischen 70.000 Won und 130.000 Won und behandeln die Gebühr als nicht erstattungsfähig. [3][9][16][18][19][20][25][36][38][40]
 
 ### Wie viele Kursabschnitte müssen für ein D-4-Visum im Voraus bezahlt werden?
 
-Die Anforderungen variieren je nach Universität und Nationalität: Hansung (OECD/Großchina 2 Kursabschnitte, andere 4), Korea University, Dongduk Women's, UOS und Chung-Ang (Standard 2 Kursabschnitte, bestimmte Länder 4), SeoulTech und Soongsil (2 oder 4 je nach Nationalität), Konkuk (Aufenthalt ab 6 Monaten) sowie Dongguk, Sangmyung und Hongik (2 Kursabschnitte). [3][7][11][13][15][20][30][32][35][38][39]
+Die meisten Universitäten in Seoul verlangen von Bewerbern aus dem Ausland, die ein D-4-1-Sprachvisum beantragen, die Anmeldung und Vorauszahlung für mindestens zwei Kursabschnitte. Bewerber mit vom Justizministerium benannten Staatsangehörigkeiten müssen sich an Universitäten wie der Korea, Dongduk, Myongji, SeoulTech, University of Seoul, Soongsil, Chung-Ang und Hansung häufig für vier Abschnitte anmelden. [8][13][15][16][18][19][20][25][32][34][38][42]
+
+### Was kostet ein Jahr in einem Koreanisch-Sprachprogramm in Seoul?
+
+Multipliziert man die Gebühr pro Kursabschnitt mit vier Abschnitten, ergeben sich rechnerische Jahresstudiengebühren von 4.800.000 Won an der Sungkonghoe University und der Korean Bible University, 5.800.000 Won an der Hansung University sowie 7.840.000 Won für den Vormittagskurs der Sogang University. Bewerbungs- oder Einschreibegebühren (50.000 Won bis 150.000 Won), Versicherung, Lehrbücher und Unterkunft fallen an den meisten Universitäten zusätzlich an. [19][27][36][38]
 
 ## Zitierfähige Sätze
 
-- Stand 27.12.2026 geben fünf vierjährige Universitäten in Seoul Gültigkeitszeiträume ab Ende 2026 oder für 2027 für reguläre 10-Wochen-Kurse (200 Stunden) an: Hansung 1.450.000 KRW, Sangmyung 1.500.000 KRW, UOS 1.600.000 KRW, Kyung Hee 1.850.000 KRW und Ewha 1.850.000 KRW. [15][20][23][32][34]
-- Das Leitfaden-PDF 2027 der Hansung University führt 1.450.000 KRW Studiengebühr pro Kursabschnitt (inkl. Kulturkursen), 70.000 KRW Bewerbungsgebühr (nach Zulassung, nicht erstattungsfähig) und 100.000 KRW für eine sechsmonatige Versicherung auf, was insgesamt 3.070.000 KRW (2 Kursabschnitte) bzw. 5.970.000 KRW (4 Kursabschnitte) ergibt. [32]
-- Die Research Class der Seoul National University (10 Wo., 160 Std., Mo-Do) kostet 1.450.000 KRW und ist getrennt von den regulären Kursen am Vormittag (1.800.000 KRW) und Nachmittag (1.650.000 KRW, ohne Jahresangabe). [16][17]
-- Die niedrigste bestätigte Bewerbungsgebühr beträgt 50.000 KRW an der Kwangwoon, Sangmyung, SeoulTech und University of Seoul. [8][15][20][35]
-- Die Kyung Hee University erhebt ab Herbst 2026 eine Studiengebühr von 1.850.000 KRW sowie eine einmalige, nicht erstattungsfähige Bewerbungsgebühr von 120.000 KRW. [34]
-- Das KLCP-PDF 2026-2027 der University of Seoul nennt 10-16 Studierende pro Klasse, 160 Anwesenheitsstunden für den Abschluss, einen zweiwöchigen Kurs im August für 1.250.000 KRW (zuzüglich 50.000 KRW Gebühr) sowie ein Stipendium von 1.000.000 KRW bei Aufnahme eines regulären Studiums. [20]
-- Offizielle Portale der koreanischen Regierung für Studienbewerbungen und Visabestimmungen sind Study in Korea (studyinkorea.go.kr) und HiKorea (hikorea.go.kr). [1][2]
+- Unter den 27 vierjährigen Universitäten in Seoul, deren offizielle Websites mit Stand vom 28. Dezember 2026 Gebühren pro Kursabschnitt auswiesen, liegen die Studiengebühren für Koreanisch-Sprachprogramme zwischen 1.200.000 Won und 1.960.000 Won pro Abschnitt. [3][6][7][9][10][12][13][15][16][17][18][19][20][21][25][26][27][30][31][32][33][34][36][37][38][40][42]
+- Die Sungkonghoe University und die Korean Bible University weisen unter den 27 Universitäten in Seoul mit 1.200.000 Won die niedrigsten Studiengebühren pro Kursabschnitt aus, jeweils mit Unterricht an vier Tagen pro Woche und ohne Angabe eines Gültigkeitsjahres beim Gebührenbetrag. [27][28][36]
+- Die Hansung University hat mit 1.450.000 Won pro Kursabschnitt einschließlich Kulturkursgebühren die niedrigste ausdrücklich für 2027 datierte Studiengebühr für einen regulären Fünftages-Koreanischkurs mit 200 Stunden in Seoul. [38]
+- Die Sogang University weist unter den 27 Universitäten in Seoul ab Frühjahr 2027 die höchsten Studiengebühren pro Kursabschnitt aus, mit 1.960.000 Won für Vormittagskurse (KGP200) und 1.860.000 Won für Nachmittagskurse (KAP200). [19]
+- Die Kookmin University setzt die Studiengebühren für reguläre Koreanischkurse auf 1.650.000 Won für das Frühjahr 2027 und 1.700.000 Won für den Sommer 2027 fest, zuzüglich einer Registrierungsgebühr von 100.000 Won und einer Versicherungsgebühr von 100.000 Won bei Zulassung. [10]
+- Der Seoul Humanities Campus der Myongji University erhebt von Sommer bis Winter 2026 eine Gebühr von 1.520.000 Won pro Kursabschnitt, die Versicherung, vier Lehrbücher und eine Kulturveranstaltung abdeckt, sowie eine Bewerbungsgebühr von 50.000 Won für zugelassene Bewerber. [16]
+- Die Bewerbungs- oder Einschreibegebühren an den 27 Universitäten in Seoul reichen von 50.000 Won bis 150.000 Won, und Antragsteller für ein D-4-1-Visum bezahlen je nach Staatsangehörigkeit in der Regel zwei oder vier Kursabschnitte im Voraus. [3][8][9][16][19][25][36][38][40]
+
+## Zeitleiste
+
+- 2024-03: Die Hongik University wendet erstmals ihren Studiengebührensatz von 1.750.000 Won pro Kursabschnitt an. [42]
+- 2024-09: Die Duksung Women's University wendet erstmals ihren Gebührensatz von 3.000.000 Won für zwei Kursabschnitte an (rechnerisch 1.500.000 Won pro Abschnitt). [12]
+- 2026-09: Die Kyung Hee University erhöht die Studiengebühr für reguläre Koreanischkurse auf 1.850.000 Won und stellt auf eine einmalige Bewerbungsgebühr von 120.000 Won um. [6]
+- 2026-12: Die Ewha Womans University erhöht die Studiengebühr für den Koreanisch-Intensivkurs ab dem Winterabschnitt 2026 auf 1.850.000 Won. [33]
+- 2027-03: Aktualisierte Tarife für 2027 treten an der Hansung (1.450.000 Won), Sangmyung (1.500.000 Won), Kookmin (1.650.000 Won im Frühjahr, 1.700.000 Won im Sommer) und Sogang (1.960.000 Won am Vormittag, 1.860.000 Won am Nachmittag) in Kraft. [10][18][19][38]
 
 ## Quellen
 
-1. Study in Korea. 국립국제교육원 (NIIED). https://www.studyinkorea.go.kr/ (geprüft 2026-12-25; tier 1: government or public registry)
-2. 하이코리아. 법무부 출입국·외국인정책본부. https://www.hikorea.go.kr/Main.pt (geprüft 2026-12-25; tier 1: government or public registry)
-3. 정규과정 등록 안내 | 건국대학교 언어교육원. 건국대학교 언어교육원. https://kli.konkuk.ac.kr/kli/18967/subview.do (geprüft 2026-12-25; tier 3: official site)
-4. 정규과정 일정 안내 | 건국대학교 언어교육원. 건국대학교 언어교육원. https://kli.konkuk.ac.kr/kli/18968/subview.do (geprüft 2026-12-25; tier 3: official site)
-5. 환불 안내 | 건국대학교 언어교육원. 건국대학교 언어교육원. https://kli.konkuk.ac.kr/kli/18970/subview.do (geprüft 2026-12-25; tier 3: official site)
-6. 정규과정 소개 | 고려대학교 한국어센터. 고려대학교 한국어센터. https://klc.korea.ac.kr/klckor/course/regular_intro.do (geprüft 2026-12-25; tier 3: official site)
-7. 정규과정 입학 안내 | 고려대학교 한국어센터. 고려대학교 한국어센터. https://klc.korea.ac.kr/klckor/course/regular_guide.do (geprüft 2026-12-25; tier 3: official site)
-8. 한국어과정 안내 | 광운대학교 글로벌전략팀. 광운대학교 글로벌전략팀. https://oia.kw.ac.kr/admission/KRcourse.php (geprüft 2026-12-25; tier 3: official site)
-9. 오시는 길 | 광운대학교 글로벌전략팀. 광운대학교 글로벌전략팀. https://oia.kw.ac.kr/guide/road.php (geprüft 2026-12-25; tier 3: official site)
-10. 정규과정 안내 | 동국대학교 한국어교육원. 동국대학교 한국어교육원. https://interlang.dongguk.edu/interlang2_3_22.php (geprüft 2026-12-25; tier 3: official site)
-11. 입학·모집 안내 | 동국대학교 한국어교육원. 동국대학교 한국어교육원. https://interlang.dongguk.edu/bbs/board.php?bo_table=interlang2_2 (geprüft 2026-12-25; tier 3: official site)
-12. 공지사항 | 동국대학교 한국어교육원. 동국대학교 한국어교육원. https://interlang.dongguk.edu/bbs/board.php?bo_table=interlang2_8 (geprüft 2026-12-25; tier 3: official site)
-13. 등록·환불 안내 | 동덕여자대학교 한국어교육원. 동덕여자대학교 한국어교육원. https://kli.dongduk.ac.kr/page/p1_5 (geprüft 2026-12-25; tier 3: official site)
-14. Regular Course | Sahmyook University Institute of International Education. 삼육대학교 국제교육원. https://iie.syu.ac.kr/en/korean-language-school/regular-course (geprüft 2026-12-25; tier 3: official site)
-15. 2027학년도 봄학기 신입생 모집 공고 | 상명대학교 국제언어문화교육원. 상명대학교 국제언어문화교육원. https://smuchina.smu.ac.kr/international/community/notice.do?mode=view&articleNo=770132 (geprüft 2026-12-25; tier 3: official site)
-16. 정규과정 입학 안내 | 서울대학교 언어교육원 한국어교육센터. 서울대학교 언어교육원 한국어교육센터. https://lei.snu.ac.kr/mobile/kr/klec/regular/admission.jsp (geprüft 2026-12-25; tier 3: official site)
-17. 정규과정 소개 | 서울대학교 언어교육원 한국어교육센터. 서울대학교 언어교육원 한국어교육센터. https://lei.snu.ac.kr/mobile/kr/klec/regular/regular.jsp (geprüft 2026-12-25; tier 3: official site)
-18. 지원 일정 | 서울대학교 언어교육원 한국어교육센터. 서울대학교 언어교육원 한국어교육센터. https://lei.snu.ac.kr/mobile/kr/klec/regular/application.jsp (geprüft 2026-12-25; tier 3: official site)
-19. 환불 안내 | 서울대학교 언어교육원 한국어교육센터. 서울대학교 언어교육원 한국어교육센터. https://lei.snu.ac.kr/mobile/kr/klec/studyConsult/refund.jsp (geprüft 2026-12-25; tier 3: official site)
-20. 2026-2027 UOS KLCP Brochure (PDF). 서울시립대학교 한국어교육센터. https://file.uos.ac.kr/upload/klcp/2026-2027%20UOS%20KLCP%20Brochure%20(ENG).pdf (geprüft 2026-12-25; tier 3: official site)
-21. 서울시립대학교 국제교육원. 서울시립대학교 국제교육원. https://oia.uos.ac.kr/ (geprüft 2026-12-25; tier 3: official site)
-22. 정규과정 안내 | 서울여자대학교 한국어교육센터. 서울여자대학교 한국어교육센터. https://klc.swu.ac.kr/skin/page/graduate01.html (geprüft 2026-12-25; tier 3: official site)
-23. 집중과정 안내 | 이화여자대학교 언어교육원. 이화여자대학교 언어교육원. https://elc.ewha.ac.kr/elc/intensive/intro.do (geprüft 2026-12-25; tier 3: official site)
-24. 이화여자대학교 언어교육원. 이화여자대학교 언어교육원. https://elc.ewha.ac.kr/elc/main.do (geprüft 2026-12-25; tier 3: official site)
-25. 정규과정 안내 | 한국외국어대학교 한국어문화교육원. 한국외국어대학교 한국어문화교육원. https://dep.hufs.ac.kr/hufskorean/13653/subview.do (geprüft 2026-12-25; tier 3: official site)
-26. 한국외국어대학교 한국어문화교육원. 한국외국어대학교 한국어문화교육원. https://dep.hufs.ac.kr/hufskorean/index.do (geprüft 2026-12-25; tier 3: official site)
-27. 등록금 안내 | 한양대학교 국제교육원. 한양대학교 국제교육원. https://iie.hanyang.ac.kr/front/regular/admission/tuition (geprüft 2026-12-25; tier 3: official site)
-28. 정규과정 소개 | 한양대학교 국제교육원. 한양대학교 국제교육원. https://iie.hanyang.ac.kr/front/regular/introduce/process (geprüft 2026-12-25; tier 3: official site)
-29. 환불 안내 | 한양대학교 국제교육원. 한양대학교 국제교육원. https://iie.hanyang.ac.kr/front/regular/admission/refund (geprüft 2026-12-25; tier 3: official site)
-30. 등록·모집 안내 | 홍익대학교 국제언어교육원. 홍익대학교 국제언어교육원. https://koreanle.hongik.ac.kr/program/program_02.php?sMenu=kor22 (geprüft 2026-12-25; tier 3: official site)
-31. 과정 소개 | 홍익대학교 국제언어교육원. 홍익대학교 국제언어교육원. https://koreanle.hongik.ac.kr/program/program_01.php?sMenu=kor21 (geprüft 2026-12-25; tier 3: official site)
-32. 2027학년도 한국어과정 모집요강 (PDF) | 한성대학교. 한성대학교 언어교육센터. https://hansung.ac.kr/bbs/hansung/2174/64911/download.do (geprüft 2026-12-27; tier 3: official site)
-33. 언어교육센터 한국어과정 | 한성대학교. 한성대학교 언어교육센터. https://hansung.ac.kr/sites/korean/index.do (geprüft 2026-12-27; tier 3: official site)
-34. 정규과정-OnCampus | 경희대학교 국제교육원. 경희대학교 국제교육원. https://iie.khu.ac.kr/bbs/content.php?co_id=OnCampus (geprüft 2026-12-27; tier 3: official site)
-35. 입학(등록) 안내 | 서울과학기술대학교 한국어과정. 서울과학기술대학교 국제교류처. https://klc.seoultech.ac.kr/course/admission (geprüft 2026-12-27; tier 3: official site)
-36. 등록안내 | 성신여자대학교 국제교육원 한국어학당. 성신여자대학교 국제교육원. https://www.sungshin.ac.kr/siie_kor/20213/subview.do (geprüft 2026-12-27; tier 3: official site)
-37. 전형료 및 등록금 납부 안내 | 세종대학교 세종어학원. 세종대학교 세종어학원. https://ili.sejong.ac.kr/ili/education/tuition.do (geprüft 2026-12-27; tier 3: official site)
-38. 등록안내 | 숭실대학교 한국어교육원. 숭실대학교 한국어교육원. https://language.ssu.ac.kr/app/html/dep_03/3100.php (geprüft 2026-12-27; tier 3: official site)
-39. 수강료 안내 | 중앙대학교 언어교육원 국제교육팀. 중앙대학교 언어교육원 국제교육팀. https://korean.cau.ac.kr/korean/registration.php?mid=m03_01_05 (geprüft 2026-12-27; tier 3: official site)
-40. 오시는길 및 연락처 | 중앙대학교 언어교육원 국제교육팀. 중앙대학교 언어교육원 국제교육팀. https://korean.cau.ac.kr/korean/about.php?mid=m01_05_01 (geprüft 2026-12-27; tier 3: official site)
+1. Study in Korea. National Institute for International Education (NIIED). https://www.studyinkorea.go.kr/ (geprüft 2026-12-28; tier 1: government or public registry)
+2. 하이코리아. Korea Immigration Service, Ministry of Justice. https://www.hikorea.go.kr/Main.pt (geprüft 2026-12-28; tier 1: government or public registry)
+3. 정규과정 등록 안내 - 건국대학교 언어교육원. Konkuk University Language Institute. https://kli.konkuk.ac.kr/kli/18967/subview.do (geprüft 2026-12-28; tier 3: official site)
+4. 정규과정 일정 안내 - 건국대학교 언어교육원. Konkuk University Language Institute. https://kli.konkuk.ac.kr/kli/18968/subview.do (geprüft 2026-12-28; tier 3: official site)
+5. 환불 안내 - 건국대학교 언어교육원. Konkuk University Language Institute. https://kli.konkuk.ac.kr/kli/18970/subview.do (geprüft 2026-12-28; tier 3: official site)
+6. 정규과정-OnCampus - 경희대학교 국제교육원. Kyung Hee University Institute of International Education. https://iie.khu.ac.kr/bbs/content.php?co_id=OnCampus (geprüft 2026-12-28; tier 3: official site)
+7. 정규과정 소개 - 고려대학교 한국어센터. Korea University Korean Language Center. https://klc.korea.ac.kr/klckor/course/regular_intro.do (geprüft 2026-12-28; tier 3: official site)
+8. 정규과정 입학 안내 - 고려대학교 한국어센터. Korea University Korean Language Center. https://klc.korea.ac.kr/klckor/course/regular_guide.do (geprüft 2026-12-28; tier 3: official site)
+9. 한국어과정 안내 - 광운대학교 글로벌전략팀. Kwangwoon University Office of International Affairs. https://oia.kw.ac.kr/admission/KRcourse.php (geprüft 2026-12-28; tier 3: official site)
+10. 국민대학교::한국어교육센터. Kookmin University Korean Language Center. https://iie.kookmin.ac.kr/ko/regular/admission (geprüft 2026-12-28; tier 3: official site)
+11. 국민대학교::한국어교육센터. Kookmin University Korean Language Center. https://iie.kookmin.ac.kr/ko/regular/academic (geprüft 2026-12-28; tier 3: official site)
+12. 덕성여자대학교 글로벌교육원. Duksung Women's University Global Education Institute. https://dilc.ds.ac.kr/kor/kor03.php (geprüft 2026-12-28; tier 3: official site)
+13. 정규과정 안내 - 동국대학교 한국어교육원. Dongguk University Korean Language Institute. https://interlang.dongguk.edu/interlang2_3_22.php (geprüft 2026-12-28; tier 3: official site)
+14. 입학·모집 안내 - 동국대학교 한국어교육원. Dongguk University Korean Language Institute. https://interlang.dongguk.edu/bbs/board.php?bo_table=interlang2_2 (geprüft 2026-12-28; tier 3: official site)
+15. 등록·환불 안내 - 동덕여자대학교 한국어교육원. Dongduk Women's University Korean Language Institute. https://kli.dongduk.ac.kr/page/p1_5 (geprüft 2026-12-28; tier 3: official site)
+16. 명지대학교 한국어교육센터 홈페이지 방문을 환영합니다.. Myongji University Korean Language Education Center. https://klec.mju.ac.kr/application/application_01.php?sMenu=kor21 (geprüft 2026-12-28; tier 3: official site)
+17. Regular Course - Sahmyook University Institute of International Education. Sahmyook University Institute of International Education. https://iie.syu.ac.kr/en/korean-language-school/regular-course (geprüft 2026-12-28; tier 3: official site)
+18. 2027학년도 봄학기 신입생 모집 공고 - 상명대학교 국제언어문화교육원. Sangmyung University International Language and Culture Education Center. veröffentlicht 2026-11-09. https://smuchina.smu.ac.kr/international/community/notice.do?mode=view&articleNo=770132 (geprüft 2026-12-28; tier 3: official site)
+19. 서강대학교 한국어교육원. Sogang University Korean Language Education Center. https://klec.sogang.ac.kr/?url=%2Fdep_03%2F3100.php (geprüft 2026-12-28; tier 3: official site)
+20. 입학(등록) 안내 - 서울과학기술대학교 한국어과정. SeoulTech Office of International Affairs. https://klc.seoultech.ac.kr/course/admission (geprüft 2026-12-28; tier 3: official site)
+21. 정규과정 입학 안내 - 서울대학교 언어교육원 한국어교육센터. Seoul National University Language Education Institute. https://lei.snu.ac.kr/mobile/kr/klec/regular/admission.jsp (geprüft 2026-12-28; tier 3: official site)
+22. 정규과정 소개 - 서울대학교 언어교육원 한국어교육센터. Seoul National University Language Education Institute. https://lei.snu.ac.kr/mobile/kr/klec/regular/regular.jsp (geprüft 2026-12-28; tier 3: official site)
+23. 지원 일정 - 서울대학교 언어교육원 한국어교육센터. Seoul National University Language Education Institute. https://lei.snu.ac.kr/mobile/kr/klec/regular/application.jsp (geprüft 2026-12-28; tier 3: official site)
+24. 환불 안내 - 서울대학교 언어교육원 한국어교육센터. Seoul National University Language Education Institute. https://lei.snu.ac.kr/mobile/kr/klec/studyConsult/refund.jsp (geprüft 2026-12-28; tier 3: official site)
+25. 2026-2027 UOS KLCP Brochure (PDF). University of Seoul Korean Language and Culture Program. https://file.uos.ac.kr/upload/klcp/2026-2027%20UOS%20KLCP%20Brochure%20(ENG).pdf (geprüft 2026-12-28; tier 3: official site)
+26. 정규과정 안내 - 서울여자대학교 한국어교육센터. Seoul Women's University Korean Language Center. https://klc.swu.ac.kr/skin/page/graduate01.html (geprüft 2026-12-28; tier 3: official site)
+27. 수업료와 학기 일정. Sungkonghoe University International Education Institute. https://www.skhu.ac.kr/studykorean/3407/subview.do (geprüft 2026-12-28; tier 3: official site)
+28. 과정안내. Sungkonghoe University International Education Institute. https://www.skhu.ac.kr/studykorean/3405/subview.do (geprüft 2026-12-28; tier 3: official site)
+29. 등록안내. Sungkonghoe University International Education Institute. https://www.skhu.ac.kr/studykorean/3408/subview.do (geprüft 2026-12-28; tier 3: official site)
+30. 등록안내 - 성신여자대학교 국제교육원 한국어학당. Sungshin Women's University Institute of International Education. https://www.sungshin.ac.kr/siie_kor/20213/subview.do (geprüft 2026-12-28; tier 3: official site)
+31. 전형료 및 등록금 납부 안내 - 세종대학교 세종어학원. Sejong University International Language Institute. https://ili.sejong.ac.kr/ili/education/tuition.do (geprüft 2026-12-28; tier 3: official site)
+32. 등록안내 - 숭실대학교 한국어교육원. Soongsil University Korean Language Institute. https://language.ssu.ac.kr/app/html/dep_03/3100.php (geprüft 2026-12-28; tier 3: official site)
+33. 집중과정 안내 - 이화여자대학교 언어교육원. Ewha Womans University Language Center. https://elc.ewha.ac.kr/elc/intensive/intro.do (geprüft 2026-12-28; tier 3: official site)
+34. 수강료 안내 - 중앙대학교 언어교육원 국제교육팀. Chung-Ang University Institute of Language Education. https://korean.cau.ac.kr/korean/registration.php?mid=m03_01_05 (geprüft 2026-12-28; tier 3: official site)
+35. 오시는길 및 연락처 - 중앙대학교 언어교육원 국제교육팀. Chung-Ang University Institute of Language Education. https://korean.cau.ac.kr/korean/about.php?mid=m01_05_01 (geprüft 2026-12-28; tier 3: official site)
+36. 한국어과정 소개 - 한국성서대학교. Korean Bible University Korean Language Education Center. https://www.bible.ac.kr/ko/center/korean_greet (geprüft 2026-12-28; tier 3: official site)
+37. 정규과정 안내 - 한국외국어대학교 한국어문화교육원. Hankuk University of Foreign Studies Center for Korean Language and Culture. https://dep.hufs.ac.kr/hufskorean/13653/subview.do (geprüft 2026-12-28; tier 3: official site)
+38. 2027학년도 한국어과정 모집요강 (PDF). Hansung University Language Education Center. https://hansung.ac.kr/bbs/hansung/2174/64911/download.do (geprüft 2026-12-28; tier 3: official site)
+39. 언어교육센터 한국어과정 - 한성대학교. Hansung University Language Education Center. https://hansung.ac.kr/sites/korean/index.do (geprüft 2026-12-28; tier 3: official site)
+40. 등록금 안내 - 한양대학교 국제교육원. Hanyang University Institute of International Education. https://iie.hanyang.ac.kr/front/regular/admission/tuition (geprüft 2026-12-28; tier 3: official site)
+41. 환불 안내 - 한양대학교 국제교육원. Hanyang University Institute of International Education. https://iie.hanyang.ac.kr/front/regular/admission/refund (geprüft 2026-12-28; tier 3: official site)
+42. 등록·모집 안내 - 홍익대학교 국제언어교육원. Hongik University International Language Institute. https://koreanle.hongik.ac.kr/program/program_02.php?sMenu=kor22 (geprüft 2026-12-28; tier 3: official site)
+43. 2026-2027 한국어과정 안내서 (PDF) - 서울대학교 언어교육원 한국어교육센터. 서울대학교 언어교육원. https://language.snu.ac.kr/mobile/brochure/2026_KR.pdf (geprüft 2026-12-28; tier 3: official site)
+44. 과정 소개 - 홍익대학교 국제언어교육원. 홍익대학교 국제언어교육원. https://koreanle.hongik.ac.kr/program/program_01.php?sMenu=kor21 (geprüft 2026-12-28; tier 3: official site)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul." Version bb0525fd, 2026-12-27. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul." Version 63d86c86, 2026-12-28. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul)

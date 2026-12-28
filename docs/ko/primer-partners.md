@@ -4,7 +4,7 @@ subtitle: "1억 원을 투자하고 지분 10%를 받는 한국 최초의 액셀
 canonical_url: https://mimirwiki.com/ko/wiki/primer-partners
 language: ko
 page_class: entity
-revision_sha256: fb4aed00a08a604db5a3d675c7612c9a8ed27a703bde6635d770bba2ffacc1f3
+revision_sha256: f024e54950fed5733cb157633e481b423344b966965f06b74ddd5a2122179c81
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -124,7 +124,7 @@ translations:
 
 ## 프라이머 구성원과 비슷한 이름의 회사 구별
 
-프라이머는 이니시스와 이니텍 등을 창업한 **권도균** 대표가 이끈다.[3][4] 공식 팀 쪽에는 액팅 파트너로 **노태준**, **최필준**, **문경원**, **이정희**가, 벤처 파트너로 **이기하**(Sazze)와 **배기홍**(Strong Ventures)이 올라 있다.[4] 배치 30기 모집 쪽에는 **주언규** 파트너도 함께 안내된다.[3]
+프라이머는 이니시스와 이니텍 등을 창업한 **권도균** 대표가 이끈다.[3][4] 공식 홈페이지의 팀 소개에는 액팅 파트너로 **노태준**, **최필준**, **문경원**, **이정희**가, 벤처 파트너로 **이기하**(Sazze)와 **배기홍**(Strong Ventures)이 올라 있다.[4] 배치 30기 모집 안내에는 **주언규** 파트너도 나온다.[3]
 
 프라이머와 이름이 비슷한 회사가 두 곳 있다. **사제파트너스**(Sazze Partners, `sazze.vc`)의 옛 이름은 프라이머사제파트너스다.[12] 이 회사는 미국과 한국에 거점을 두고 투자하는 별도 벤처캐피털이며, 창업자 이기하가 프라이머의 벤처 파트너로 참여한다.[4][11][12] 미국의 **Primer Partners**(`primerpartners.com`)는 국부펀드와 기관 투자자에게 AI 시설과 에너지 투자를 자문하는 회사로, 프라이머와 다른 회사다.[13]
 
@@ -189,7 +189,7 @@ apply.primer.kr에서 정규 배치와 크리에이터 이코노미 파운더 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "프라이머 (스타트업 액셀러레이터)." 버전 fb4aed00, 2026-12-28. https://mimirwiki.com/ko/wiki/primer-partners
+Mimirwiki. "프라이머 (스타트업 액셀러레이터)." 버전 f024e549, 2026-12-28. https://mimirwiki.com/ko/wiki/primer-partners
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/primer-partners](https://mimirwiki.com/ko/wiki/primer-partners)
