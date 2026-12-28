@@ -4,8 +4,8 @@ subtitle: "Elenco alfabetico dei prezzi pubblicati per gli impianti, cliniche un
 canonical_url: https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 language: it
 page_class: anchor
-revision_sha256: 62d42a029aefdb91071c63354fd89ade007eecbd70adfc879b5a21ae85a9cc9b
-date_modified: 2026-12-23
+revision_sha256: 62fdf88033b9e3189dd9593f702439e88122ee21936967e29f21345b7dca6e97
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # Costo degli impianti dentali a Boston
 
-> Tra le cinque strutture della Greater Boston con prezzi ufficiali pubblicati verificati il 2026-12-23, le cifre vanno da $1,200 (clinica didattica Boston University per un singolo impianto, oppure Watertown Dentistry solo per la fixture con corona a $900 a parte) a $2,577 (Brookline Smile Artists: impianto + moncone standard + corona) e $2,990 (Coron Dental: offerta nuovi pazienti «Implant + Crown»). Advanced Brookline Dental indica impianti da $925 a $2,650 (D6010/D6057/D6058) e corone in porcellana a $2,200 a parte. MassHealth per adulti limita la copertura a $1,750/anno (dal 2026-08-01).
+> Cinque strutture della Greater Boston pubblicano prezzi ufficiali per gli impianti verificati il 2026-12-23. La clinica didattica della Boston University indica $1,200 per un singolo impianto molare. Watertown Dentistry indica $1,200 per la sola fixture implantare. La corona in porcellana costa $900 a parte. Advanced Brookline Dental indica impianti da $925 a $2,650 per codice (D6010/D6057/D6058) e corone in porcellana a $2,200 a parte. Brookline Smile Artists indica $2,577 per impianto, moncone standard e corona. Coron Dental indica $2,990 per l'offerta nuovi pazienti Implant + Crown. La copertura adulti di MassHealth prevede un massimale di $1,750 all'anno dal 2026-08-01.
 
 Il costo di un impianto dentale a Boston dipende dal fatto che il preventivo pubblicato copra soltanto l'impianto osseo oppure includa anche il moncone (abutment), la corona definitiva, la scansione CBCT 3D, eventuali estrazioni o l'innesto osseo. Questo elenco riporta in ordine alfabetico cinque strutture della Greater Boston i cui siti ufficiali pubblicano direttamente i prezzi degli impianti, verificati il 2026-12-23, insieme alle tre cliniche universitarie (Boston University, Tufts e Harvard), al limite annuo dentale MassHealth per adulti in vigore dal 1° agosto 2026 e alla verifica delle licenze dei dentisti in Massachusetts.
 
@@ -145,7 +145,7 @@ Al controllo del 2026-12-23 nessuna delle cinque strutture nella tabella dei pre
 
 ## Cita questa pagina
 
-Mimirwiki. "Costo degli impianti dentali a Boston." Versione 62d42a02, 2026-12-23. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Costo degli impianti dentali a Boston." Versione 62fdf880, 2026-12-27. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston)

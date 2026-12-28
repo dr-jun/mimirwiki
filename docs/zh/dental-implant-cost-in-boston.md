@@ -4,8 +4,8 @@ subtitle: "公开种植牙价格、牙医学院诊所、MassHealth 报销规则�
 canonical_url: https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
 language: zh
 page_class: anchor
-revision_sha256: 0193ac91be896f2693ea0c38922ea8c82cbb982850721f8b8464b9fedb5b38c2
-date_modified: 2026-12-23
+revision_sha256: 702921c4a85d18eaf6c752709c1c609ae15b0380e27746f5fb83f00ac6659232
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # 波士顿种植牙费用
 
-> 在 2026-12-23 核实的 5 家公开官方价格的大波士顿机构中，列出金额介于 $1,200（Boston University 教学诊所单颗种植牙，或 Watertown Dentistry 仅种植体且牙冠 $900 另计）至 $2,577（Brookline Smile Artists，含种植体 + 标准基台 + 牙冠）及 $2,990（Coron Dental 新患者 Implant + Crown）。Advanced Brookline Dental 将种植体列为 $925 至 $2,650（D6010/D6057/D6058），瓷牙冠另列 $2,200。MassHealth 成人保障上限为每年 $1,750（自 2026-08-01 起生效）。
+> 截至2026-12-23，大波士顿地区有5家机构公开了官方种植牙价格。Boston University 教学诊所将单颗后牙种植牙列为 $1,200。Watertown Dentistry 将种植体本体（fixture）列为 $1,200。其瓷牙冠另计 $900。Advanced Brookline Dental 按代码将种植牙列为 $925 至 $2,650（D6010/D6057/D6058），瓷牙冠另列 $2,200。Brookline Smile Artists 将种植体、标准基台与牙冠列为 $2,577。Coron Dental 将新患者 Implant + Crown 列为 $2,990。MassHealth 成人保障上限自 2026-08-01 起为每年 $1,750。
 
 波士顿的种植牙费用取决于公布报价是仅包含植入颌骨的种植体（fixture），还是同时涵盖基台、最终牙冠、CBCT 3D 影像扫描、拔牙或骨移植。本文按字母顺序列出截至 2026-12-23 在官方网站直接公布种植牙价格的 5 家大波士顿机构，并介绍波士顿大学、塔夫茨大学和哈佛大学 3 所牙医学院教学诊所、自 2026 年 8 月 1 日生效的 MassHealth 成人年度上限，以及马萨诸塞州牙医执业执照核查方式。
 
@@ -145,7 +145,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "波士顿种植牙费用." 版本 0193ac91, 2026-12-23. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
+Mimirwiki. "波士顿种植牙费用." 版本 702921c4, 2026-12-27. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston)

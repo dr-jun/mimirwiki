@@ -4,8 +4,8 @@ subtitle: "Alphabetisches Verzeichnis veröffentlichter Implantatpreise, Univers
 canonical_url: https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston
 language: de
 page_class: anchor
-revision_sha256: d024e32da697a3fa6503b7c87ed6838eb794f738faa65a32135ec036434ff44a
-date_modified: 2026-12-23
+revision_sha256: b4c0372feea9240f81589b99f016b583838efb03b478b1b5c3814e380ebb294a
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # Kosten für Zahnimplantate in Boston
 
-> Bei den fünf Anbietern in Greater Boston mit am 2026-12-23 verifizierten offiziellen Preisangaben reichen die genannten Beträge von $1,200 (Einzelimplantat in der Lehrklinik der Boston University bzw. nur Implantatkörper bei Watertown Dentistry mit separater Krone für $900) bis zu $2,577 (Brookline Smile Artists, Implantat + Standard-Abutment + Krone) und $2,990 (Coron Dental, Neupatientenangebot Implant + Crown). Advanced Brookline Dental listet Implantate mit $925 bis $2,650 (D6010/D6057/D6058) und Porzellankronen separat mit $2,200. Die MassHealth-Zahnversorgung für Erwachsene ist auf $1,750/Jahr begrenzt (seit 2026-08-01).
+> Fünf Anbieter in Greater Boston veröffentlichen offizielle Implantatpreise, die am 2026-12-23 geprüft wurden. Die Lehrklinik der Boston University nennt $1,200 für ein einzelnes Backenzahnimplantat. Watertown Dentistry nennt $1,200 für den Implantatkörper. Die Porzellankrone kostet dort separat weitere $900. Advanced Brookline Dental listet Implantate nach Code mit $925 bis $2,650 (D6010/D6057/D6058) und Porzellankronen separat mit $2,200. Brookline Smile Artists nennt $2,577 für Implantat, Standard-Abutment und Krone. Coron Dental nennt $2,990 für das Neupatientenangebot Implant + Crown. Die MassHealth-Zahnversorgung für Erwachsene ist seit 2026-08-01 auf $1,750 pro Jahr begrenzt.
 
 Die Kosten für ein Zahnimplantat in Boston hängen davon ab, ob ein veröffentlichter Preis nur den Implantatkörper umfasst oder auch Abutment, Krone, 3D-CBCT-Aufnahme, Extraktionen oder Knochenaufbau einschließt. Dieses Verzeichnis listet fünf Anbieter in Greater Boston alphabetisch auf, deren offizielle Websites laut Prüfung vom 2026-12-23 konkrete Implantatpreise veröffentlichen, ergänzt um die drei Universitätszahnkliniken (Boston University, Tufts und Harvard), die MassHealth-Jahresgrenze für Erwachsene ab dem 1. August 2026 sowie die Zulassungsprüfung für Zahnärzte in Massachusetts.
 
@@ -145,7 +145,7 @@ Laut Prüfung vom 2026-12-23 nennt keiner der fünf Anbieter in der Preistabelle
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kosten für Zahnimplantate in Boston." Version d024e32d, 2026-12-23. https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Kosten für Zahnimplantate in Boston." Version b4c0372f, 2026-12-27. https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston)

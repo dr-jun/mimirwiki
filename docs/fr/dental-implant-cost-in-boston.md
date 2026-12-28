@@ -4,8 +4,8 @@ subtitle: "Répertoire alphabétique des tarifs d'implants publiés, des cliniqu
 canonical_url: https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston
 language: fr
 page_class: anchor
-revision_sha256: f13504767006d704c708820ee6a3d65a9aa3b59f806c2d77e780b61d05a6bae7
-date_modified: 2026-12-23
+revision_sha256: 1c90acecb8c6c5d9b74ca3ae4f13fe806c22ccccfba065d5447cd978260ef7d7
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # Coût d'un implant dentaire à Boston
 
-> Parmi les cinq prestataires du Grand Boston affichant des tarifs officiels publiés vérifiés le 2026-12-23, les montants indiqués vont de $1,200 (clinique d'enseignement de Boston University pour un implant unitaire, ou Watertown Dentistry pour l'implant seul avec couronne à $900 en sus) à $2,577 (Brookline Smile Artists, implant + pilier standard + couronne) et $2,990 (Coron Dental, offre nouveau patient implant + couronne). Advanced Brookline Dental affiche des implants de $925 à $2,650 (D6010/D6057/D6058) et des couronnes en porcelaine à $2,200 séparément. La couverture adulte de MassHealth est plafonnée à $1,750/an (depuis le 2026-08-01).
+> Cinq prestataires du Grand Boston publient des tarifs officiels d'implants vérifiés le 2026-12-23. La clinique d'enseignement de Boston University affiche $1,200 pour un implant unitaire de molaire. Watertown Dentistry affiche $1,200 pour la fixation de l'implant. Sa couronne en porcelaine coûte $900 en sus. Advanced Brookline Dental affiche des implants de $925 à $2,650 selon le code (D6010/D6057/D6058) et des couronnes en porcelaine séparément à $2,200. Brookline Smile Artists affiche $2,577 pour un implant, un pilier standard et une couronne. Coron Dental affiche $2,990 pour l'offre nouveau patient Implant + Crown. La couverture adulte de MassHealth est plafonnée à $1,750 par an depuis le 2026-08-01.
 
 Le coût d'un implant dentaire à Boston dépend du fait que le tarif publié couvre uniquement l'implant lui-même ou inclue également le pilier, la couronne finale, l'imagerie CBCT 3D, les extractions ou la greffe osseuse. Ce répertoire présente par ordre alphabétique cinq prestataires du Grand Boston dont les sites officiels publient directement des tarifs d'implants vérifiés le 2026-12-23, ainsi que les trois cliniques universitaires (Boston University, Tufts et Harvard), le plafond annuel MassHealth pour adultes en vigueur depuis le 1er août 2026 et la vérification des licences dentaires du Massachusetts.
 
@@ -145,7 +145,7 @@ Selon la vérification du 2026-12-23, aucun des cinq prestataires du tableau des
 
 ## Citer cette page
 
-Mimirwiki. "Coût d'un implant dentaire à Boston." Version f1350476, 2026-12-23. https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Coût d'un implant dentaire à Boston." Version 1c90acec, 2026-12-27. https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston)

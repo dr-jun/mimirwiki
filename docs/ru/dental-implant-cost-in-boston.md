@@ -4,8 +4,8 @@ subtitle: "Алфавитный справочник опубликованны�
 canonical_url: https://mimirwiki.com/ru/wiki/dental-implant-cost-in-boston
 language: ru
 page_class: anchor
-revision_sha256: 7fb9641d7bfa8de0ee2d015298aaf81c173c61d93d0c3e6e7f32a14d30e9e4da
-date_modified: 2026-12-23
+revision_sha256: 1bb8141ad037964cc8fdb743ad164f0f9d49431879fe487e8f832b5a475b41a2
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # Стоимость зубного импланта в Бостоне
 
-> У пяти поставщиков Большого Бостона с официально опубликованными ценами (проверено 2026-12-23) указанные суммы составляют от $1,200 (учебная клиника Boston University за один имплант либо Watertown Dentistry только за стержень при отдельной оплате коронки $900) до $2,577 (Brookline Smile Artists: имплант, стандартный абатмент и коронка) и $2,990 (Coron Dental: акция для новых пациентов «Имплант + коронка»). Advanced Brookline Dental указывает импланты по $925-$2,650 (D6010/D6057/D6058) и фарфоровую коронку $2,200 отдельно. Годовой лимит MassHealth для взрослых составляет $1,750 (с 2026-08-01).
+> Пять поставщиков Большого Бостона публикуют официальные цены на импланты, проверенные 2026-12-23. Учебная клиника Boston University указывает $1,200 за один имплант жевательного зуба. Watertown Dentistry указывает $1,200 за сам имплант (стержень). Фарфоровая коронка оплачивается отдельно и стоит $900. Advanced Brookline Dental указывает импланты по коду от $925 до $2,650 (D6010/D6057/D6058) и фарфоровые коронки отдельно по $2,200. Brookline Smile Artists указывает $2,577 за имплант, стандартный абатмент и коронку. Coron Dental указывает $2,990 по акции для новых пациентов Implant + Crown. Годовой лимит стоматологического покрытия MassHealth для взрослых составляет $1,750 с 2026-08-01.
 
 Стоимость зубного импланта в Бостоне зависит от того, покрывает ли опубликованная цена только тело импланта или также включает абатмент, итоговую коронку, 3D-томографию CBCT, удаление зуба или костную пластику. В этом справочнике в алфавитном порядке указаны пять учреждений Большого Бостона, на официальных сайтах которых на дату 2026-12-23 опубликованы цены на импланты, а также три университетские стоматологические клиники (Boston University, Tufts и Harvard), годовой лимит MassHealth для взрослых с 1 августа 2026 года и проверка лицензии стоматолога в Массачусетсе.
 
@@ -145,7 +145,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость зубного импланта в Бостоне." Версия 7fb9641d, 2026-12-23. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Стоимость зубного импланта в Бостоне." Версия 1bb8141a, 2026-12-27. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/ru/wiki/dental-implant-cost-in-boston)

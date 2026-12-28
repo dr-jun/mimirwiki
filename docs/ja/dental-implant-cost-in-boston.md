@@ -4,8 +4,8 @@ subtitle: "公開インプラント料金・歯学部クリニック・MassHealt
 canonical_url: https://mimirwiki.com/ja/wiki/dental-implant-cost-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 00e9fe2ab444e2e7294c91c3f4906d6d971d86048cc65f6f8cf0fa448c9888cd
-date_modified: 2026-12-23
+revision_sha256: cb1e8b52637f85d76647f6dfdd9cd6d30f9bbe04be7d842cf9cd76cd9678ed5b
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # ボストンの歯科インプラント費用
 
-> 2026-12-23確認時点で公式価格を公開しているグレーター・ボストンの5機関の掲載額は、$1,200（Boston University教育クリニックの単歯インプラント、またはWatertown Dentistryのフィクスチャーのみ［クラウン$900別途］）から、$2,577（Brookline Smile Artists: インプラント＋標準アバットメント＋クラウン）、$2,990（Coron Dental: 新規患者向けImplant + Crown）である。Advanced Brookline Dentalはインプラントを$925〜$2,650（D6010/D6057/D6058）、ポーセレンクラウンを$2,200（別途）と記載する。MassHealth成人給付の上限は年間$1,750（2026-08-01施行）である。
+> 2026-12-23時点で公式価格を公開しているグレーター・ボストンの機関は5か所ある。Boston University教育クリニックは単歯の奥歯インプラントを$1,200と掲載している。Watertown Dentistryはインプラント本体（フィクスチャー）を$1,200と掲載している。ポーセレンクラウンは別途$900である。Advanced Brookline Dentalはコード別にインプラントを$925から$2,650（D6010/D6057/D6058）、ポーセレンクラウンを別途$2,200と掲載している。Brookline Smile Artistsはインプラント、標準アバットメント、クラウンを$2,577と掲載している。Coron Dentalは新規患者向けのImplant + Crownを$2,990と掲載している。MassHealth成人給付の上限は2026-08-01施行で年間$1,750である。
 
 ボストンの歯科インプラント費用は、公開価格が顎骨に埋入するインプラント体（fixture）のみを指すのか、アバットメント、最終クラウン、CBCT 3D画像撮影、抜歯、骨造成を含むのかによって大きく異なる。本文書は、2026-12-23時点で公式ウェブサイトにインプラント料金を直接公開しているグレーター・ボストンの5機関をアルファベット順に掲載し、ボストン大学・タフツ大学・ハーバード大学の3歯学部クリニック、2026年8月1日施行のMassHealth成人年間上限、およびマサチューセッツ州歯科医師免許の確認方法を案内する。
 
@@ -145,7 +145,7 @@ MassHealthの成人歯科給付（21歳以上）は2026年8月1日から給付�
 
 ## このページを引用する
 
-Mimirwiki. "ボストンの歯科インプラント費用." 版 00e9fe2a, 2026-12-23. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-boston
+Mimirwiki. "ボストンの歯科インプラント費用." 版 cb1e8b52, 2026-12-27. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/ja/wiki/dental-implant-cost-in-boston)

@@ -4,8 +4,8 @@ subtitle: "Alphabetical directory of published implant prices, dental school cli
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: ca30cf573fa67b295348b03c5ad4a461a04003de753ced6362c2eb877c5c94c6
-date_modified: 2026-12-23
+revision_sha256: 59c081456bc2322e1a836509ec9dcff90324e2814c41233ef6dd32c6bb4f5775
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # Dental implant cost in Boston
 
-> Among the five Greater Boston providers with official published prices verified on 2026-12-23, listed figures range from $1,200 (Boston University teaching clinic single implant, or Watertown Dentistry fixture only with crown $900 separate) to $2,577 (Brookline Smile Artists, implant + standard abutment + crown) and $2,990 (Coron Dental new-patient Implant + Crown). Advanced Brookline Dental lists implants at $925 to $2,650 (D6010/D6057/D6058) and porcelain crowns at $2,200 separately. MassHealth adult coverage caps benefits at $1,750/year (since 2026-08-01).
+> Five Greater Boston providers published official implant prices verified on 2026-12-23. Boston University's teaching clinic lists $1,200 for a single back-tooth implant. Watertown Dentistry lists $1,200 for the implant fixture. Its porcelain crown costs another $900. Advanced Brookline Dental lists implants at $925 to $2,650 by code (D6010/D6057/D6058), and porcelain crowns separately at $2,200. Brookline Smile Artists lists $2,577 for an implant, standard abutment, and crown. Coron Dental lists $2,990 for a new-patient Implant + Crown. MassHealth adult coverage caps benefits at $1,750 per year as of 2026-08-01.
 
 Dental implant cost in Boston depends on whether a published quote covers only the titanium or ceramic implant fixture placed in the jawbone or also includes the abutment connector, final crown, imaging (CBCT 3D scan), extractions, or bone grafting. This directory lists five Greater Boston providers alphabetically whose official websites directly publish dental implant prices as verified on 2026-12-23, alongside Boston's three dental school clinics (Boston University, Tufts, and Harvard), MassHealth adult dental coverage limits effective August 1, 2026, and Massachusetts dentist-license verification.
 
@@ -145,7 +145,7 @@ As checked on 2026-12-23, none of the five providers in the published-price tabl
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Boston." Version ca30cf57, 2026-12-23. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Dental implant cost in Boston." Version 59c08145, 2026-12-27. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/wiki/dental-implant-cost-in-boston)
