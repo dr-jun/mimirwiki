@@ -1,10 +1,10 @@
 ---
 title: "H3 발사체 (H3 Launch Vehicle)"
-subtitle: "일본 우주항공연구개발기구(JAXA)와 미쓰비시중공업이 개발한 일본의 주력 위성 발사 로켓"
+subtitle: "JAXA와 미쓰비시중공업이 개발한 일본의 주력 로켓"
 canonical_url: https://mimirwiki.com/ko/wiki/h3-launch-vehicle
 language: ko
 page_class: entity
-revision_sha256: 04436812e12d43fba36811997c2840b3ba24c0a081b84b4861bd29b02c3d5280
+revision_sha256: 9899b43598e06feef185a7e9a8daa92ddb282cbefff2119385bb0e55e23bacfa
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -152,7 +152,7 @@ JAXA는 다음 판의 엔진인 LE-9 Type 2 개발과 로켓 성능 개선을 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "H3 발사체 (H3 Launch Vehicle)." 버전 04436812, 2026-12-27. https://mimirwiki.com/ko/wiki/h3-launch-vehicle
+Mimirwiki. "H3 발사체 (H3 Launch Vehicle)." 버전 9899b435, 2026-12-27. https://mimirwiki.com/ko/wiki/h3-launch-vehicle
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/h3-launch-vehicle](https://mimirwiki.com/ko/wiki/h3-launch-vehicle)

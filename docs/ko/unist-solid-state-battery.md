@@ -1,10 +1,10 @@
 ---
 title: "전고체전지 저압 구동 실리콘 복합 음극 (UNIST)"
-subtitle: "보통 시험 압력의 약 5분의 1에서 전고체전지를 작동시킨 실험 단계의 실리콘계 전극"
+subtitle: "10MPa에서 작동한 실험 단계의 실리콘계 전극"
 canonical_url: https://mimirwiki.com/ko/wiki/unist-solid-state-battery
 language: ko
 page_class: concept
-revision_sha256: b451ba4166a57d09b80153cdcdec378fa91c40285dd6bcb27dd98344460b7b61
+revision_sha256: 403b7f89f63c01f0da3cf1b5465eec0a08b9fe3689e46f6d0fc391590b1407f3
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -135,7 +135,7 @@ UNIST 음극의 수치는 작은 실험용 전지에서 잰 값이고, 100회 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "전고체전지 저압 구동 실리콘 복합 음극 (UNIST)." 버전 b451ba41, 2026-12-27. https://mimirwiki.com/ko/wiki/unist-solid-state-battery
+Mimirwiki. "전고체전지 저압 구동 실리콘 복합 음극 (UNIST)." 버전 403b7f89, 2026-12-27. https://mimirwiki.com/ko/wiki/unist-solid-state-battery
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/unist-solid-state-battery](https://mimirwiki.com/ko/wiki/unist-solid-state-battery)
