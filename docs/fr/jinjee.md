@@ -4,7 +4,7 @@ subtitle: "Restaurant de barbecue coréen avec cuisson à table par le personnel
 canonical_url: https://mimirwiki.com/fr/wiki/jinjee
 language: fr
 page_class: entity
-revision_sha256: 69d54cdf3f525cb7d0102a8f136333f16bbe5f0aa58cabc49aea6d4d298d6c93
+revision_sha256: 38d80a7c53746379cc5556c5c1373f8eb12dddfdfe58747a20d021647302d515
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -31,16 +31,16 @@ translations:
 
 # Jinjee
 
-> Jinjee (161 Brighton Ave, Allston, MA ; (857) 331-0769) est un restaurant de barbecue coréen avec cuisson par le personnel. Toast (vérifié le 2026-12-28) indique une ouverture quotidienne de 11 h 30 à 21 h 30 (pause de 14 h 30 à 14 h 45 ; Restaurantji indique 23 h 00) et des prix de 30 $ à 60 $ (menus selon BostonKorea le 2026-05-14 : déjeuner de 30 $ à 70 $, dîner de 45 $ à 90 $). Les réservations s'effectuent via Toast (lien sur @jinjee.allston) ; la commande à emporter en ligne est actuellement indisponible.
+> Jinjee (161 Brighton Ave, Allston, MA ; (857) 331-0769) est un restaurant de barbecue coréen avec cuisson à table par le personnel. Toast (vérifié le 28 décembre 2026) indique des horaires quotidiens de 11 h 30 à 21 h 30 (pause de 14 h 30 à 14 h 45) et une gamme de prix de 30 $ à 60 $ (menus BostonKorea du 14 mai 2026 : déjeuner de 30 $ à 70 $, dîner de 45 $ à 90 $). Les réservations s'effectuent via Toast (lien sur @jinjee.allston) ; la commande à emporter en ligne est actuellement indisponible.
 
-Jinjee (en coréen : 진지, terme honorifique désignant un repas) est un restaurant de barbecue coréen avec cuisson par le personnel situé au 161 Brighton Avenue à Allston, Boston (téléphone : (857) 331-0769 selon le compte Instagram officiel @jinjee.allston, vérifié le 2026-12-28). La page combinée de commande et de réservation Toast (vérifiée le 2026-12-28) indique des horaires quotidiens de 11 h 30 à 21 h 30 (la vue de réservation affiche une pause de 14 h 30 à 14 h 45), une fourchette de prix de 30 $ à 60 $ sur Toast et des menus fixes de 30 $ à 70 $ au déjeuner et de 45 $ à 90 $ au dîner (BostonKorea, 2026-05-14).
+Jinjee (en coréen : 진지, un terme honorifique désignant un repas) est un restaurant de barbecue coréen avec cuisson assurée par le personnel situé au 161 Brighton Avenue à Allston, Boston (téléphone : (857) 331-0769 selon le compte Instagram officiel @jinjee.allston, vérifié le 28 décembre 2026). La page combinée de commande et de réservation Toast (vérifiée le 28 décembre 2026) indique des horaires quotidiens de 11 h 30 à 21 h 30 (la vue de réservation affiche une pause de 14 h 30 à 14 h 45), avec une fourchette de prix de 30 $ à 60 $ sur Toast et des menus fixes de 30 $ à 70 $ au déjeuner et de 45 $ à 90 $ au dîner (BostonKorea, 14 mai 2026).
 
 **Aussi connu sous le nom de:** JINJEE, 진지, Jinji, Jinjee Allston
 
 ## Faits clés
 
 - **Adresse:** 161 Brighton Ave (licence LB-98955 : 161-165 Brighton Ave), Allston, MA 02134 (au 2026-12-23) [1]
-- **Téléphone (IG officiel):** (857) 331-0769 (au 2026-12-28) [13]
+- **Téléphone (Instagram officiel):** (857) 331-0769 (au 2026-12-28) [13]
 - **Horaires (Toast):** Tous les jours de 11 h 30 à 21 h 30 (la vue de réservation affiche une pause de 14 h 30 à 14 h 45 ; Restaurantji indique 23 h 00) (au 2026-12-28) [13]
 - **Prix des formules:** Déjeuner 30 $-70 $ ; dîner 45 $-90 $ par personne (BostonKorea, 2026-05-14) ; fourchette Toast 30 $-60 $ (au 2026-05-14) [5]
 - **Réservations et vente à emporter:** Réservation Toast en lien sur @jinjee.allston ; commande en ligne Toast actuellement indisponible (retrait sur place uniquement) (au 2026-12-28) [13]
@@ -55,116 +55,116 @@ Jinjee (en coréen : 진지, terme honorifique désignant un repas) est un resta
 - **Adresse postale (médias):** 161 Brighton Ave, Allston, MA 02134 (BostonKorea 2026-05-14 : 165 Brighton Ave) [6]
 - **Adresse (registre des licences):** 161-165 Brighton Ave, Allston, MA 02134 (permis alimentaire : 161 Brighton) [2]
 - **Ouverture:** Fin avril 2026 (préouverture) ; ouverture annoncée en mai 2026 [5]
-- **Capacité des locaux partagés:** 291 occupants (rez-de-chaussée d'env. 6 500 pieds carrés ; salles de 148 et 84 places) (au 2026-12-23) [1]
-- **Style de cuisine:** Menus fixes de barbecue sur gril de table préparés par le personnel [5]
+- **Capacité des locaux partagés:** 291 occupants (rez-de-chaussée d'environ 6 500 pieds carrés ; salles de 148 et 84 places) (au 2026-12-23) [1]
+- **Style de cuisson:** Menus fixes de barbecue sur gril de table préparés par le personnel [5]
 - **Téléphone:** (857) 331-0769 (au 2026-12-28) [13]
 - **Horaires (Toast / Secret Boston):** Tous les jours de 11 h 30 à 21 h 30 (vue de réservation Toast : pause de 14 h 30 à 14 h 45) (au 2026-12-28) [13]
 - **Instagram officiel:** @jinjee.allston (au 2026-12-28) [13]
-- **Réservations:** Toast (lien depuis @jinjee.allston) ; cartes-cadeaux électroniques via Toast (au 2026-12-28) [13]
+- **Réservations:** Toast (en lien depuis @jinjee.allston) ; cartes-cadeaux électroniques via Toast (au 2026-12-28) [13]
 
 ## Présentation de Jinjee et licences de la ville de Boston
 
-Jinjee est un restaurant de barbecue coréen situé à Allston, un quartier de Boston, qui occupe une partie de l'ancien local de Tavern in the Square, près de l'intersection de Brighton Avenue et de Harvard Avenue.[4] Son nom provient du terme coréen poli désignant un repas (*jinjee*), dont l'associé gérant Henry Kim a confié à Boston.com qu'il s'inspirait de l'idée d'une table familiale préparée chez une grand-mère.[3] Jinjee est exploité sous l'enregistrement `LB-98955` du Boston Licensing Board (vérifié le 2026-12-23), délivré à `Sanbada Allston, LLC` sous les noms commerciaux (DBA) `Jinjee, Sanbada, Bombbada`, avec une licence active pour toutes les boissons alcoolisées `CV7 All Alc.` expirant le `2027-12-31`, et une heure limite de fermeture autorisée à 2 h 00 (évacuation des clients à 2 h 30).[1] La date de délivrance de la licence, fixée au `2013-11-25`, reflète une licence antérieure transférée depuis un établissement précédent plutôt que la date d'ouverture de Jinjee.[1][4]
+Jinjee est un restaurant de barbecue coréen situé à Allston, un quartier de Boston, occupant une partie de l'ancien espace du Tavern in the Square près de Brighton Avenue et Harvard Avenue.[4] Son nom provient du terme coréen poli désignant un repas (*jinjee*), dont l'associé directeur Henry Kim a expliqué à Boston.com qu'il s'inspirait de l'idée d'une table familiale préparée chez une grand-mère.[3] Jinjee exerce sous le dossier `LB-98955` du Boston Licensing Board (vérifié le 23 décembre 2026), délivré à `Sanbada Allston, LLC` sous les noms commerciaux (DBA) `Jinjee, Sanbada, Bombbada`, avec une licence active pour toutes boissons alcoolisées `CV7 All Alc.` expirant le `2027-12-31`, et une heure limite de fermeture autorisée à 2 h 00 du matin (sortie des clients à 2 h 30).[1] La date d'émission de la licence, fixée au `2013-11-25`, reflète une licence antérieure transférée d'une entreprise précédente plutôt que la date d'ouverture de Jinjee.[1][4]
 
-Les numéros de rue varient légèrement selon les sources. Le dossier `LB-98955` du Boston Licensing Board couvre le `161-165 Brighton AV`, tandis que le registre des licences actives d'établissements alimentaires (Active Food Establishment Licenses) pour `Sanbada/Jinjee` mentionne `161 Brighton` (date d'entrée : `2025-09-19`).[1][2] Boston Restaurant Talk, Boston Magazine, Boston.com (6 août 2026) et Secret Boston situent Jinjee au `161 Brighton Ave., Allston, MA 02134`, alors que l'article de BostonKorea du 14 mai 2026 indiquait `165 Brighton Ave.`[4][5][6][7][10] Selon la licence `LB-98955`, le rez-de-chaussée combiné mesure environ 6 500 pieds carrés (environ 604 m²) répartis en salles pouvant accueillir 148 et 84 clients (plus un sous-sol d'environ 6 500 pieds carrés), pour une capacité totale de 291 personnes.[1] Lors d'un entretien accordé à BostonKorea en février 2026, l'exploitant Juhun Kwak a estimé que l'espace de restauration de Jinjee occupait environ les deux tiers de l'ancienne surface de Tavern in the Square, avec 180 à 200 places prévues.[9]
+Les numéros de rue varient légèrement selon les sources. Le dossier `LB-98955` du Boston Licensing Board couvre le `161-165 Brighton AV`, tandis que le registre des licences actives d'établissements alimentaires (Active Food Establishment Licenses) pour `Sanbada/Jinjee` mentionne `161 Brighton` (date d'inscription : `2025-09-19`).[1][2] Boston Restaurant Talk, Boston Magazine, Boston.com (6 août 2026) et Secret Boston situent Jinjee au `161 Brighton Ave., Allston, MA 02134`, alors que l'article de BostonKorea du 14 mai 2026 indique `165 Brighton Ave.`[4][5][6][7][10] Selon la licence `LB-98955`, le rez-de-chaussée combiné mesure environ 6 500 pieds carrés répartis entre des salles pouvant accueillir 148 et 84 clients (auxquels s'ajoute un sous-sol d'environ 6 500 pieds carrés), pour une capacité totale de 291 personnes.[1] Lors d'un entretien accordé à BostonKorea en février 2026, l'exploitant Juhun Kwak a estimé que l'espace de restauration de Jinjee occupait environ les deux tiers de la surface de l'ancien Tavern in the Square, avec 180 à 200 places assises prévues.[9]
 
-## Historique d'ouverture et équipe dirigeante de Jinjee
+## Historique de l'ouverture de Jinjee et équipe dirigeante
 
-Jinjee est le deuxième de trois concepts coréens lancés par le même groupe au 161-165 Brighton Avenue, après [Sanbada](https://mimirwiki.com/fr/wiki/sanbada) (ouvert le 14 février 2026).[3][4] Boston.com a rapporté en mars 2026 que l'équipe comprend Dean Kwak, Mark Kim et l'associé gérant Henry Kim, et que Kwak et Mark Kim possèdent également le [Cafe Weekend](https://mimirwiki.com/fr/wiki/cafe-weekend) sur Harvard Avenue.[3] BostonKorea a identifié Juhun Kwak (곽주헌) et Kim Hyuk (김혁) comme les exploitants de cette entreprise réunissant trois concepts.[5][9]
+Jinjee est le deuxième de trois concepts coréens lancés par le même groupe au 161-165 Brighton Avenue, après [Sanbada](https://mimirwiki.com/fr/wiki/sanbada) (ouvert le 14 février 2026).[3][4] Boston.com a rapporté en mars 2026 que l'équipe comprenait Dean Kwak, Mark Kim et l'associé directeur Henry Kim, et que Kwak et Mark Kim possédaient également [Cafe Weekend](https://mimirwiki.com/fr/wiki/cafe-weekend) sur Harvard Avenue.[3] BostonKorea a identifié Juhun Kwak (곽주헌) et Kim Hyuk (김혁) comme les exploitants de ce projet à trois concepts.[5][9]
 
-Bien que Boston.com ait initialement annoncé une ouverture prévue pour la mi-avril 2026, BostonKorea a rapporté le 14 mai 2026 que Jinjee avait effectué une préouverture (soft opening) à la fin du mois d'avril 2026.[3][5] Boston Restaurant Talk a annoncé l'ouverture de Jinjee le 6 mai 2026, et le tour d'horizon gastronomique de Boston.com du 6 août 2026 a indiqué mai 2026 comme mois d'ouverture.[4][7] En septembre 2026, Boston.com a rapporté que Jinjee avait publié sur Instagram des messages concernant la visite de l'actrice Gwyneth Paltrow, de la chanteuse Kehlani et de RM du groupe BTS.[8]
+Bien que Boston.com ait initialement annoncé une ouverture prévue pour la mi-avril 2026, BostonKorea a indiqué le 14 mai 2026 que Jinjee avait effectué une préouverture (soft opening) fin avril 2026.[3][5] Boston Restaurant Talk a annoncé l'ouverture de Jinjee le 6 mai 2026, et le tour d'horizon gastronomique de Boston.com du 6 août 2026 a mentionné mai 2026 comme mois d'ouverture.[4][7] En septembre 2026, Boston.com a rapporté que Jinjee avait publié sur Instagram des mentions concernant les visites de l'actrice Gwyneth Paltrow, de la chanteuse Kehlani et de RM du groupe BTS.[8]
 
 ## Menus fixes, tarifs et cuisson à table chez Jinjee
 
-Jinjee sert du barbecue coréen sur des grils intégrés aux tables où des serveurs qualifiés cuisent la viande devant les convives, contrairement aux formules de cuisson en libre-service ou à volonté.[5][7][10] Selon Boston.com (6 août 2026), les découpes comprennent de la joue de porc, du plat de côtes désossé de bœuf Wagyu américain et du bœuf Wagyu japonais A5 de Kagoshima, accompagnés de chayotte, de poivrons, de riz et de banchan à volonté tels que du kimchi de radis.[7] Secret Boston mentionne également une glace à l'italienne offerte à la fin du repas.[10]
+Jinjee sert du barbecue coréen sur des grils de table où des serveurs qualifiés font cuire la viande devant les convives, plutôt que de proposer une cuisson par le client lui-même ou une formule à volonté.[5][7][10] Selon Boston.com (6 août 2026), les pièces de viande comprennent de la joue de porc, des côtes courtes désossées de bœuf Wagyu américain et du bœuf Wagyu japonais A5 de Kagoshima, accompagnés de chayote, de poivrons, de riz et de banchan à volonté tels que du kimchi de radis.[7] Secret Boston mentionne également une glace à l'italienne offerte à la fin du repas.[10]
 
-Le 14 mai 2026, BostonKorea a publié les trois gammes de menus fixes ainsi que les prix des accompagnements présentés ci-dessous.[5]
+Le 14 mai 2026, BostonKorea a publié les trois gammes de menus fixes ainsi que les prix des plats d'accompagnement présentés ci-dessous.[5]
 
-| Formule / plat | Composition | Prix déjeuner | Prix dîner | Date de référence |
+| Formule / article | Composition | Prix déjeuner | Prix dîner | Date de référence |
 | --- | --- | --- | --- | --- |
 | Sura (수라) | Wagyu japonais et Wagyu américain | 70 $ par personne | 90 $ par personne | 2026-05-14 |
 | Jinjee (진지) | Wagyu américain et porc patrimonial américain | 45 $ par personne | 60 $ par personne | 2026-05-14 |
 | Bansang (반상) | Porc patrimonial américain | 30 $ par personne | 45 $ par personne | 2026-05-14 |
 | Entrées Yukhoe / Yukjeon | Tartare de bœuf / bœuf poêlé | 24 $ pièce | 24 $ pièce | 2026-05-14 |
-| Plats de fin de repas Makguksu / Jjigae | Nouilles froides de sarrasin à la pérille, bibim ou classiques ; ragoût au gochujang ou au doenjang | 12 $ pièce | 12 $ pièce | 2026-05-14 |
+| Plats de fin de repas Makguksu / Jjigae | Nouilles de sarrasin froides, bibim ou à la pérille ; ragoût au gochujang ou au doenjang | 12 $ pièce | 12 $ pièce | 2026-05-14 |
 
-L'article de Boston.com du 6 août 2026 citait une fourchette de 45 $ à 90 $ par personne, ce qui correspond aux trois gammes de formules du dîner.[5][7] Selon BostonKorea (14 mai 2026), tous les convives âgés de 14 ans et plus à une même table doivent commander uniformément la même formule, car les viandes sont servies sous forme d'assortiments partagés et grillées ensemble par le personnel ; les enfants de 13 ans et moins sont exemptés de l'obligation de commander une formule.[5] Des pièces de viande supplémentaires telles que la hampe (outside skirt) et le galbi mariné peuvent être commandées séparément, et la carte des boissons mentionnée comprend du Hwayo, du soju, du makgeolli pression, du vin de bokbunja, du vin rouge, de la Sapporo et de la Sam Adams.[5]
+L'article de Boston.com du 6 août 2026 a cité une fourchette de 45 $ à 90 $ par personne, ce qui correspond aux trois paliers de formules du dîner.[5][7] Selon BostonKorea (14 mai 2026), tous les convives âgés de 14 ans et plus assis à une même table doivent commander la même formule de manière uniforme, car les viandes sont apportées sous forme d'assortiments partagés et grillées ensemble par le personnel ; les enfants de 13 ans et moins sont exemptés de l'obligation de commander une formule.[5] Des découpes de viande supplémentaires telles que la hampe extérieure (outside skirt) et le galbi mariné peuvent être commandées séparément, et la carte des boissons recensée comprend du Hwayo, du soju, du makgeolli à la pression, du vin de bokbunja, du vin rouge, de la Sapporo et de la Sam Adams.[5]
 
-## Horaires, places assises et accès en transports en commun de Jinjee
+## Horaires, réservations et accès en transports en commun de Jinjee
 
-La biographie Instagram officielle de Jinjee (`@jinjee.allston`, vérifiée le 2026-12-28) indique le numéro de téléphone `(857) 331-0769` ainsi que deux liens Toast : un lien de réservation (`tables.toasttab.com/restaurants/4932080e-b3d9-4149-a3f8-5c1a212a51eb/reserve`) et un lien de cartes-cadeaux électroniques (`order.toasttab.com/egiftcards/sanbada-jinjee`).[13] Il convient de noter que la vitrine Toast combinée (`toast.app/r/sanbada-jinjee`) affiche le numéro fictif `0000000000` dans son champ téléphone, tandis que `@jinjee.allston`, Boston Magazine et Secret Boston publient tous le `(857) 331-0769`.[6][10][13] Les horaires d'ouverture quotidiens selon les sources vérifiées le 2026-12-28 sont résumés ci-dessous :
+La biographie officielle du compte Instagram de Jinjee (`@jinjee.allston`, vérifiée le 28 décembre 2026) indique le numéro de téléphone `(857) 331-0769` ainsi que deux liens Toast : un lien de réservation (`tables.toasttab.com/restaurants/4932080e-b3d9-4149-a3f8-5c1a212a51eb/reserve`) et un lien pour les cartes-cadeaux électroniques (`order.toasttab.com/egiftcards/sanbada-jinjee`).[13] Il est à noter que la vitrine Toast combinée (`toast.app/r/sanbada-jinjee`) affiche une valeur générique `0000000000` dans le champ téléphone, tandis que `@jinjee.allston`, Boston Magazine et Secret Boston publient tous le `(857) 331-0769`.[6][10][13] Les horaires d'ouverture quotidiens relevés auprès des différentes sources vérifiées le 28 décembre 2026 sont résumés ci-dessous :
 
-| Source | Horaires quotidiens indiqués | Date de vérification | Notes |
+| Source | Horaires journaliers indiqués | Date de vérification | Notes |
 | --- | --- | --- | --- |
-| Fenêtre de commande en ligne Toast (`order.toasttab.com/online/sanbada-jinjee`) | Lun-Dim 11 h 30-21 h 30 | 2026-12-28 | Fiche combinée Jinjee / Sanbada - Allston - SBJ ; commande en ligne indisponible (retrait sur place uniquement) |
+| Fenêtre de commande en ligne Toast (`order.toasttab.com/online/sanbada-jinjee`) | Lun-Dim 11 h 30-21 h 30 | 2026-12-28 | Fiche combinée liée Jinjee / Sanbada - Allston - SBJ ; commande en ligne indisponible (retrait uniquement) |
 | Page de réservation Toast (`toast.app/r/sanbada-jinjee`) | 11 h 30-14 h 30, 14 h 45-21 h 30 | 2026-12-28 | Affiche une pause de 15 min ; fourchette de prix `$30-60` |
 | Secret Boston | Lun-Dim 11 h 30-21 h 30 | 2026-12-28 | Guide local tiers |
 | Restaurantji | Lun-Dim 11 h 30-23 h 00 | 2026-12-28 | Annuaire tiers (divergence sur l'heure de fermeture) |
-| Ville de Boston LB-98955 | Limite de fermeture à 2 h 00 tous les jours (sortie des clients à 2 h 30) | 2026-12-23 | Plafond légal partagé incluant Bombbada, et non les horaires de service du dîner |
+| Ville de Boston LB-98955 | Limite de fermeture à 2 h 00 tous les jours (sortie des clients à 2 h 30) | 2026-12-23 | Plafond légal partagé incluant Bombbada, distinct des horaires de dîner |
 
-La politique de réservation de Toast indique : « Si vous ne pouvez pas venir, veuillez annuler votre réservation dès que vous savez que vous ne viendrez pas / Merci » ("If you are unable to make it, please cancel your reservation as soon as you know you are not coming / Thank you" ; aucun acompte ni frais d'annulation n'est mentionné sur cet écran). Le sélecteur de réservation Toast permet de choisir une taille de groupe de `1 guest` (1 convive ; aucune table ne restait disponible pour 1 convive lors de la vérification du 2026-12-28), bien qu'aucune politique distincte concernant l'utilisation du gril pour les clients seuls ne soit publiée. Sa page de commande en ligne indique : « N'accepte pas les commandes en ligne actuellement / Retrait sur place uniquement / La commande en ligne est actuellement indisponible. Veuillez contacter le restaurant pour passer une commande » ("Currently not accepting online orders / Pickup Only / Online ordering is currently unavailable. Please contact the restaurant to place an order."). Pour les transports en commun, BU Today (2025-11-19) signale la branche B de la Green Line de la MBTA (arrêts Harvard Avenue ou Packard's Corner) ainsi que le bus n° 66.[12] BostonKorea (2026-05-14) a signalé l'absence de grand parking dédié, recommandant les transports en commun, le stationnement sur voirie ou le parking municipal situé à côté de Blanchard's Liquor.[5]
+La politique de réservation de Toast stipule : "If you are unable to make it, please cancel your reservation as soon as you know you are not coming / Thank you" (si vous ne pouvez pas venir, veuillez annuler votre réservation dès que vous savez que vous ne viendrez pas / Merci ; aucun acompte ni frais d'annulation ne sont mentionnés sur cet écran). Le sélecteur de réservation Toast permet de choisir une taille de groupe de `1 guest` (1 convive ; aucune table ne restait disponible pour 1 convive lors de la vérification du 28 décembre 2026), bien qu'aucune politique distincte concernant l'utilisation du gril pour les clients seuls ne soit publiée. Sa page de commande en ligne indique : "Currently not accepting online orders / Pickup Only / Online ordering is currently unavailable. Please contact the restaurant to place an order." (N'accepte pas actuellement les commandes en ligne / Retrait uniquement / La commande en ligne est actuellement indisponible. Veuillez contacter le restaurant pour passer commande.) Pour les transports en commun, BU Today (19 novembre 2025) mentionne la branche B de la Green Line de la MBTA (arrêts Harvard Avenue ou Packard's Corner) ainsi que le bus n° 66.[12] BostonKorea (14 mai 2026) a signalé l'absence de grand parking privé dédié, recommandant les transports en commun, le stationnement sur voirie ou le parking municipal situé à côté de Blanchard's Liquor.[5]
 
 ## Informations non confirmées et désambiguïsation du nom de domaine
 
-En date du 2026-12-28, le domaine `jinjeeboston.com` ne répond pas (aucun enregistrement DNS) et n'est pas le site web officiel de Jinjee. Les canaux publics officiels sont Instagram (`@jinjee.allston`) ainsi que les pages Toast associées pour les réservations et les cartes-cadeaux électroniques.[6][8][10][13]
+En date du 28 décembre 2026, le domaine `jinjeeboston.com` ne répond pas (aucun enregistrement DNS) et n'est pas le site web officiel de Jinjee. Les canaux publics officiels sont le compte Instagram (`@jinjee.allston`) ainsi que les pages de réservation et de cartes-cadeaux électroniques Toast qui y sont associées.[6][8][10][13]
 
-Les éléments qui ne sont toujours pas confirmés par une page web officielle de menu ou de conditions de Jinjee au 2026-12-28 comprennent le maintien éventuel des tarifs des menus fixes de mai 2026 (30 $-70 $ au déjeuner / 45 $-90 $ au dîner), la possibilité de commander à emporter par téléphone pendant la désactivation des commandes en ligne sur Toast, la possibilité pour les clients seuls sans réservation de commander une formule barbecue individuelle, ainsi que les horaires spécifiques aux jours fériés.[5][7][13]
+Parmi les éléments toujours non confirmés par une page web officielle de Jinjee dédiée au menu ou au règlement au 28 décembre 2026 figurent la question de savoir si les tarifs des menus fixes de mai 2026 (30 $-70 $ au déjeuner / 45 $-90 $ au dîner) sont toujours en vigueur, si la vente à emporter par téléphone est proposée pendant que la commande en ligne Toast est désactivée, si les clients seuls se présentant sans réservation peuvent commander une formule barbecue individuelle, ainsi que les horaires spécifiques aux jours fériés.[5][7][13]
 
 ## Questions fréquentes
 
 ### Qu'est-ce que Jinjee ?
 
-Jinjee est un restaurant de barbecue coréen avec cuisson par le personnel situé au 161 Brighton Avenue à Allston, Boston (téléphone : (857) 331-0769). Toast (vérifié le 2026-12-28) indique des horaires quotidiens de 11 h 30 à 21 h 30 (pause de 14 h 30 à 14 h 45) et une fourchette de prix de 30 $ à 60 $, tandis que BostonKorea (2026-05-14) a documenté des menus fixes de 30 $ à 70 $ au déjeuner et de 45 $ à 90 $ au dîner. [5][13]
+Jinjee est un restaurant de barbecue coréen avec cuisson assurée par le personnel, situé au 161 Brighton Avenue à Allston, Boston (téléphone : (857) 331-0769). Toast (vérifié le 28 décembre 2026) indique des horaires quotidiens de 11 h 30 à 21 h 30 (avec une pause de 14 h 30 à 14 h 45) et une gamme de prix de 30 $ à 60 $, tandis que BostonKorea (14 mai 2026) a documenté des menus fixes de 30 $ à 70 $ au déjeuner et de 45 $ à 90 $ au dîner. [5][13]
 
 ### Quels sont les horaires de Jinjee et pourquoi certains sites indiquent-ils 21 h 30 ou 23 h 00 ?
 
-Les pages Toast combinées de Jinjee (vérifiées le 2026-12-28) indiquent des horaires quotidiens de 11 h 30 à 21 h 30 (la vue de réservation affichant 11 h 30-14 h 30 et 14 h 45-21 h 30), ce qui correspond à Secret Boston. L'annuaire tiers Restaurantji indique 23 h 00, et la licence municipale LB-98955 autorise une ouverture jusqu'à 2 h 00 pour l'ensemble des concepts partagés ; appelez le (857) 331-0769 pour connaître les horaires des jours fériés ou l'heure limite du dernier service. [1][10][11][13]
+Les pages Toast combinées de Jinjee (vérifiées le 28 décembre 2026) indiquent des horaires quotidiens de 11 h 30 à 21 h 30 (la vue de réservation affichant 11 h 30-14 h 30 et 14 h 45-21 h 30), ce qui correspond à Secret Boston. L'annuaire tiers Restaurantji mentionne 23 h 00, et la licence municipale LB-98955 autorise une ouverture jusqu'à 2 h 00 du matin pour l'ensemble des concepts partagés ; appelez le (857) 331-0769 pour connaître les horaires des jours fériés ou l'heure limite du dernier service. [1][10][11][13]
 
-### Comment réserver une table chez Jinjee, et y a-t-il des frais d'annulation ?
+### Comment réserver une table chez Jinjee et y a-t-il des frais d'annulation ?
 
-Jinjee propose un lien direct vers les réservations Toast (tables.toasttab.com) depuis sa biographie Instagram officielle (@jinjee.allston, vérifiée le 2026-12-28). L'écran Toast précise : « Si vous ne pouvez pas venir, veuillez annuler votre réservation dès que vous savez que vous ne viendrez pas » ("If you are unable to make it, please cancel your reservation as soon as you know you are not coming") et ne mentionne aucun acompte ni frais d'annulation. [13]
+Jinjee renvoie directement vers les réservations Toast (tables.toasttab.com) depuis la biographie de son compte Instagram officiel (@jinjee.allston, vérifié le 28 décembre 2026). L'écran Toast indique "If you are unable to make it, please cancel your reservation as soon as you know you are not coming" (si vous ne pouvez pas venir, veuillez annuler votre réservation dès que vous savez que vous ne viendrez pas) et ne mentionne aucun acompte ni frais d'annulation. [13]
 
 ### Jinjee propose-t-il des plats à emporter ou la commande en ligne ?
 
-La page combinée de commande Toast de Jinjee (order.toasttab.com/online/sanbada-jinjee, vérifiée le 2026-12-28) affiche « Retrait sur place uniquement » ("Pickup Only") et indique que la commande en ligne est actuellement indisponible, invitant les clients à contacter le restaurant au (857) 331-0769. [13]
+La page de commande Toast combinée de Jinjee (order.toasttab.com/online/sanbada-jinjee, vérifiée le 28 décembre 2026) affiche "Pickup Only" (retrait uniquement) et précise que la commande en ligne est actuellement indisponible, invitant les clients à contacter le restaurant au (857) 331-0769. [13]
 
-### Les serveurs grillent-ils la viande chez Jinjee, et s'agit-il d'une formule à volonté ?
+### Les serveurs font-ils griller la viande chez Jinjee, et est-ce une formule à volonté ?
 
-Oui, les serveurs grillent toutes les viandes à table chez Jinjee, et il ne s'agit pas d'un restaurant à volonté. Jinjee sert plutôt des menus fixes élaborés, accompagnés de banchan à volonté et d'une glace à l'italienne mentionnée en fin de repas. [5][7][10]
+Oui, les serveurs font griller toutes les viandes directement à table chez Jinjee, et il ne s'agit pas d'un restaurant à volonté. Jinjee propose plutôt des menus fixes sélectionnés accompagnés de banchan à volonté, ainsi qu'une glace à l'italienne signalée en fin de repas. [5][7][10]
 
 ### Combien coûtent les menus fixes de Jinjee et quelle est la règle de commande ?
 
-Les trois gammes de menus fixes de Jinjee rapportées par BostonKorea (2026-05-14) sont Sura (70 $ déjeuner / 90 $ dîner), Jinjee (45 $ déjeuner / 60 $ dîner) et Bansang (30 $ déjeuner / 45 $ dîner) par personne ; Toast (2026-12-28) indique une fourchette générale de 30 $ à 60 $. Les convives âgés de 14 ans et plus à une même table doivent commander uniformément le même menu, tandis que les enfants de 13 ans et moins en sont exemptés. [5][7][13]
+Les trois paliers de menus fixes de Jinjee rapportés par BostonKorea (14 mai 2026) sont Sura (70 $ au déjeuner / 90 $ au dîner), Jinjee (45 $ au déjeuner / 60 $ au dîner) et Bansang (30 $ au déjeuner / 45 $ au dîner) par personne ; Toast (28 décembre 2026) affiche une fourchette générale de 30 $ à 60 $. Les convives âgés de 14 ans et plus partageant la même table doivent commander le même menu de façon uniforme, tandis que les enfants de 13 ans et moins en sont exemptés. [5][7][13]
 
-### Puis-je me rendre seul chez Jinjee ?
+### Puis-je aller manger seul chez Jinjee ?
 
-Le formulaire de réservation Toast de Jinjee permet de sélectionner un groupe de 1 convive (bien qu'aucune table ne fût disponible pour 1 personne lors de la vérification du 2026-12-28). Toutefois, Jinjee ne publie pas de politique officielle concernant les clients seuls ou un minimum de commande pour le barbecue sur table ; il est donc conseillé aux personnes seules d'appeler le (857) 331-0769 avant de se déplacer. [13]
+Le formulaire de réservation Toast de Jinjee permet de sélectionner un groupe d'un convive (bien qu'aucune table ne fût disponible pour 1 personne lors de la vérification du 28 décembre 2026). Toutefois, Jinjee ne publie pas de politique officielle concernant les clients seuls ou un minimum de commande pour le barbecue sur table ; il est donc conseillé aux personnes seules d'appeler le (857) 331-0769 avant de se déplacer. [13]
 
 ### Le site jinjeeboston.com est-il le site officiel de Jinjee, et où puis-je me garer ?
 
-Non, jinjeeboston.com ne possède aucun enregistrement DNS et ne se charge pas ; les canaux officiels de Jinjee sont @jinjee.allston sur Instagram et les pages Toast associées. BostonKorea (2026-05-14) note l'absence de grand parking dédié et suggère d'utiliser la branche B de la Green Line de la MBTA ou le bus n° 66, le stationnement sur voirie ou le parking municipal situé à côté de Blanchard's Liquor. [5][12][13]
+Non, jinjeeboston.com ne possède aucun enregistrement DNS et ne se charge pas ; les canaux officiels de Jinjee sont @jinjee.allston sur Instagram ainsi que ses pages Toast associées. BostonKorea (14 mai 2026) souligne l'absence de grand parking dédié et suggère d'utiliser la branche B de la Green Line ou le bus n° 66 de la MBTA, le stationnement dans la rue ou le parking municipal situé à côté de Blanchard's Liquor. [5][12][13]
 
 ## Phrases citables
 
-- Jinjee a effectué une préouverture fin avril 2026 dans l'ancien espace de Tavern in the Square sur Brighton Avenue à Allston, Boston, et son ouverture a été annoncée le 6 mai 2026. [4][5]
-- Chez Jinjee, les serveurs du restaurant grillent toutes les viandes de barbecue à table au lieu de laisser les convives cuisiner eux-mêmes. [5][7][10]
-- En date du 14 mai 2026, Jinjee proposait trois formules de menus : Sura (70 $ déjeuner / 90 $ dîner), Jinjee (45 $ déjeuner / 60 $ dîner) et Bansang (30 $ déjeuner / 45 $ dîner). [5]
-- Selon BostonKorea (14 mai 2026), tous les convives âgés de 14 ans et plus installés à une même table chez Jinjee doivent commander uniformément la même formule, tandis que les enfants de 13 ans et moins en sont exemptés. [5]
+- Jinjee a effectué une préouverture fin avril 2026 dans l'ancien local du Tavern in the Square sur Brighton Avenue à Allston, Boston, et son ouverture a été rapportée le 6 mai 2026. [4][5]
+- Chez Jinjee, les serveurs du restaurant font griller toutes les viandes du barbecue directement à table au lieu de laisser les convives cuisiner eux-mêmes. [5][7][10]
+- Au 14 mai 2026, Jinjee proposait trois formules de menus : Sura (70 $ déjeuner / 90 $ dîner), Jinjee (45 $ déjeuner / 60 $ dîner) et Bansang (30 $ déjeuner / 45 $ dîner). [5]
+- Selon BostonKorea (14 mai 2026), tous les convives âgés de 14 ans et plus à une même table chez Jinjee doivent commander la même formule de façon uniforme, tandis que les enfants de 13 ans et moins sont exemptés. [5]
 - La licence LB-98955 du Boston Licensing Board couvre Jinjee, Sanbada et Bombbada sous l'entité Sanbada Allston, LLC au 161-165 Brighton Avenue. [1]
 - Boston Magazine (2 juillet 2026) et Secret Boston indiquent que le numéro de téléphone de Jinjee est le (857) 331-0769 au 161 Brighton Avenue. [6][10]
-- En date du 2026-12-23, jinjeeboston.com n'est pas un site web actif et ne comporte aucun enregistrement DNS ; les médias renvoient vers @jinjee.allston sur Instagram. [6][8][10]
-- En date du 2026-12-28, la biographie Instagram officielle de Jinjee (@jinjee.allston) mentionne le numéro de téléphone (857) 331-0769 et renvoie vers les réservations Toast ainsi que les cartes-cadeaux électroniques Toast. [13]
+- Au 23 décembre 2026, jinjeeboston.com n'est pas un site web actif et ne dispose d'aucun enregistrement DNS ; les médias renvoient vers @jinjee.allston sur Instagram. [6][8][10]
+- Au 28 décembre 2026, la biographie Instagram officielle de Jinjee (@jinjee.allston) mentionne le numéro de téléphone (857) 331-0769 et propose des liens vers les réservations Toast et les cartes-cadeaux électroniques Toast. [13]
 
 ## Chronologie
 
-- 2025-09-19: L'Inspectional Services Department de la ville de Boston enregistre une entrée de licence active d'établissement alimentaire (Active Food Establishment License) pour Sanbada/Jinjee au 161 Brighton, Allston. [2]
-- 2026-02-05: BostonKorea rapporte le projet d'ouverture de Jinjee sous la forme d'un restaurant de barbecue coréen de 180 à 200 places aux côtés de Sanbada et Bombbada. [9]
-- 2026-03-18: Boston.com rapporte l'origine du nom de Jinjee et l'objectif initial d'une ouverture à la mi-avril 2026. [3]
+- 2025-09-19: Le département des services d'inspection de la ville de Boston (Inspectional Services Department) enregistre une entrée de licence active d'établissement alimentaire pour Sanbada/Jinjee au 161 Brighton, Allston. [2]
+- 2026-02-05: BostonKorea rapporte le projet d'ouverture de Jinjee en tant que restaurant de barbecue coréen de 180 à 200 places aux côtés de Sanbada et Bombbada. [9]
+- 2026-03-18: Boston.com présente l'origine du nom de Jinjee ainsi que l'objectif initial d'ouverture à la mi-avril 2026. [3]
 - 2026-05-06: Boston Restaurant Talk annonce l'ouverture de Jinjee au 161 Brighton Avenue à Allston. [4]
-- 2026-05-14: BostonKorea documente la préouverture de Jinjee fin avril, ses trois gammes de menus fixes, sa politique de commande uniforme dès 14 ans et le prix des accompagnements. [5]
-- 2026-07-02: Boston Magazine met Jinjee en avant dans son guide de juillet 2026 des nouveaux restaurants de Boston, indiquant l'adresse 161 Brighton Ave et le téléphone 857-331-0769. [6]
-- 2026-08-06: Boston.com relève la fourchette de prix de 45 $ à 90 $ par personne de Jinjee, sa formule de cuisson à table par le personnel et ses sélections de bœuf Wagyu. [7]
-- 2026-09-16: Boston.com rapporte les publications Instagram de Jinjee montrant les visites de Gwyneth Paltrow, Kehlani et RM de BTS. [8]
+- 2026-05-14: BostonKorea documente la préouverture de Jinjee fin avril, les trois gammes de menus fixes, la règle de commande uniforme à partir de 14 ans et les tarifs des accompagnements. [5]
+- 2026-07-02: Boston Magazine met en avant Jinjee dans son guide des nouveaux restaurants de Boston de juillet 2026, indiquant l'adresse 161 Brighton Ave et le téléphone 857-331-0769. [6]
+- 2026-08-06: Boston.com relève la fourchette de prix de 45 $ à 90 $ par personne chez Jinjee, le format de cuisson sur table assuré par le personnel et les sélections de bœuf Wagyu. [7]
+- 2026-09-16: Boston.com rapporte les publications Instagram de Jinjee montrant les visites de Gwyneth Paltrow, Kehlani et RM du groupe BTS. [8]
 
 ## Sources
 
@@ -184,7 +184,7 @@ Non, jinjeeboston.com ne possède aucun enregistrement DNS et ne se charge pas ;
 
 ## Citer cette page
 
-Mimirwiki. "Jinjee." Version 69d54cdf, 2026-12-28. https://mimirwiki.com/fr/wiki/jinjee
+Mimirwiki. "Jinjee." Version 38d80a7c, 2026-12-28. https://mimirwiki.com/fr/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/jinjee](https://mimirwiki.com/fr/wiki/jinjee)

@@ -4,7 +4,7 @@ subtitle: "미국 보스턴 올스턴의 화덕 생선구이 및 한식 정식 �
 canonical_url: https://mimirwiki.com/ko/wiki/sanbada
 language: ko
 page_class: entity
-revision_sha256: 03177439b29ad25587294c09465c76218b6f507700f3d5977276c052174ea005
+revision_sha256: cc7e9dd8b1cf54b1bb4d162062d613f2fbac48705c97023c8d8fa69559fce926
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 15
@@ -31,7 +31,7 @@ translations:
 
 # 산바다 (Sanbada)
 
-> 산바다(Sanbada)는 보스턴 올스턴 165 Brighton Ave의 화덕 생선·고기 구이 정식 한식당입니다. 공식 인스타그램 @sanbada.allston(2026-12-28 확인)에 'Walk-in only'로 명시돼 있고 전화번호는 미기재(Restaurantji 표기: (617) 870-7674)입니다. Toast(2026-12-28) 매일 11:30~21:30(Boston.com: 11~22시), 정식 점심 $22~$26·저녁 $26~$30·어린이 $12(2026-06-18)입니다.
+> 산바다(Sanbada)는 보스턴 올스턴 165 Brighton Ave의 화덕 생선·고기 구이 정식 한식당입니다. 공식 인스타그램 @sanbada.allston(2026-12-28 확인)에 'Walk-in only'로 명시돼 있으며 공식 채널에 전화번호는 없습니다. Toast(2026-12-28) 기준 매일 11:30~21:30 영업하며 정식은 점심 $22~$26·저녁 $26~$30·어린이 $12(2026-06-18)입니다.
 
 산바다(Sanbada)는 미국 보스턴 올스턴 165 Brighton Ave에 있는 화덕 생선·고기 구이 정식 한식당이다. 공식 인스타그램(@sanbada.allston, 2026-12-28 확인)은 'Walk-in only'(예약 불가·현장 방문)와 e-기프트카드·Linktree를 안내하며 전화번호는 올리지 않았다(제3자 Restaurantji 표기: (617) 870-7674). Toast(2026-12-28)는 매일 11:30~21:30(Boston.com 2026-03-18: 11:00~22:00), The Boston Globe(2026-06-18)는 점심 $22~$26·저녁 $26~$30·어린이 $12로 보도했다.
 
@@ -183,7 +183,7 @@ The Boston Globe(2026-06-18) 기준 산바다 정식은 점심 $22~$26, 저녁 $
 
 ## 이 문서 인용하기
 
-Mimirwiki. "산바다 (Sanbada)." 버전 03177439, 2026-12-28. https://mimirwiki.com/ko/wiki/sanbada
+Mimirwiki. "산바다 (Sanbada)." 버전 cc7e9dd8, 2026-12-28. https://mimirwiki.com/ko/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/sanbada](https://mimirwiki.com/ko/wiki/sanbada)

@@ -4,7 +4,7 @@ subtitle: "AI가 읽고 출처로 쓰는 백과사전"
 canonical_url: https://mimirwiki.com/ko/wiki/mimirwiki
 language: ko
 page_class: entity
-revision_sha256: 48ed1b4adac0cddf30cb2ab9fd736023b60466160c52a319149fd8db5bf85d2d
+revision_sha256: 4cb9bec35a27eb738aed9bc215f4fe0b76173b8e595bcce0153dc53be7950065
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -158,7 +158,7 @@ Meta의 meta-webindexer가 가장 많이 읽습니다. 2026년 11월 23일부터
 - npm 패키지 @mimirwiki/mcp 의 0.1.1판은 2026년 12월 24일에 나왔다. [8]
 - 미미르위키의 월간 요금은 발키리 $99, 토르 $249, 오딘 $499이고, 먼저 카드가 필요 없는 30일 무료 체험을 할 수 있다. [3]
 - 미미르위키가 2026년 11월 23일부터 12월 28일 17:06(UTC)까지 확인한 AI 봇 방문은 462,311회이고, 그중 160,907회가 Meta의 meta-webindexer다. [4]
-- Hugging Face `mimirwiki/corpus` 자료 묶음(2026년 11월 30일 판)은 163개 주제, 1,917건이다. [7]
+- Hugging Face mimirwiki/corpus 자료 묶음(2026년 11월 30일 판)은 163개 주제, 1,917건이다. [7]
 
 ## 연표
 
@@ -180,7 +180,7 @@ Meta의 meta-webindexer가 가장 많이 읽습니다. 2026년 11월 23일부터
 
 ## 이 문서 인용하기
 
-Mimirwiki. "미미르위키." 버전 48ed1b4a, 2026-12-28. https://mimirwiki.com/ko/wiki/mimirwiki
+Mimirwiki. "미미르위키." 버전 4cb9bec3, 2026-12-28. https://mimirwiki.com/ko/wiki/mimirwiki
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/mimirwiki](https://mimirwiki.com/ko/wiki/mimirwiki)

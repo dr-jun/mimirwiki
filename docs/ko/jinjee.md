@@ -4,7 +4,7 @@ subtitle: "미국 보스턴 올스턴의 직원 그릴링 코리안 바비큐 �
 canonical_url: https://mimirwiki.com/ko/wiki/jinjee
 language: ko
 page_class: entity
-revision_sha256: 0b81c518217632750dcdba7025f50e526dd643348d2f47ae16a9b30ef8b36fa7
+revision_sha256: 44cb4d5b64b991ac3087359419bc240da560c783cd6bbcd28714f69a143ffa8f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -31,7 +31,7 @@ translations:
 
 # 진지 (Jinjee)
 
-> 진지(Jinjee)는 보스턴 올스턴 161 Brighton Ave((857) 331-0769)의 직원 그릴링 코리안 바비큐 식당입니다. Toast(2026-12-28 확인) 기준 매일 11:30~21:30(14:30~14:45 브레이크; Restaurantji는 23:00), 가격대는 $30~$60(2026-05-14 세트 기준 점심 $30~$70·저녁 $45~$90)입니다. @jinjee.allston의 Toast 링크로 예약하며 온라인 포장 주문은 현재 비활성 상태입니다.
+> 진지(Jinjee)는 보스턴 올스턴 161 Brighton Ave((857) 331-0769)의 직원 그릴링 코리안 바비큐 식당입니다. Toast(2026-12-28 확인) 기준 매일 11:30~21:30(14:30~14:45 브레이크), 가격대는 $30~$60(2026-05-14 세트 기준 점심 $30~$70·저녁 $45~$90)입니다. @jinjee.allston의 Toast 링크로 예약하며 온라인 포장 주문은 현재 비활성 상태입니다.
 
 진지(Jinjee)는 미국 보스턴 올스턴 161 Brighton Ave에 있는 직원 그릴링 코리안 바비큐 식당으로, 공식 인스타그램(@jinjee.allston, 2026-12-28 확인)은 전화 (857) 331-0769와 Toast 예약·기프트카드 링크를 안내한다. 연결된 Toast 화면(2026-12-28 확인) 기준 영업시간은 매일 11:30~21:30(예약 화면상 14:30~14:45 브레이크), 가격대는 $30~$60이며, 보스톤코리아(2026-05-14) 기준 세트 메뉴는 점심 $30~$70·저녁 $45~$90이다.
 
@@ -184,7 +184,7 @@ Toast 예약 취소 문구는 "방문이 어려울 경우 가능한 한 빨리 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "진지 (Jinjee)." 버전 0b81c518, 2026-12-28. https://mimirwiki.com/ko/wiki/jinjee
+Mimirwiki. "진지 (Jinjee)." 버전 44cb4d5b, 2026-12-28. https://mimirwiki.com/ko/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/jinjee](https://mimirwiki.com/ko/wiki/jinjee)

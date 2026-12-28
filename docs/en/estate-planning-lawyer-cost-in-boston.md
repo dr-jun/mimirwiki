@@ -4,7 +4,7 @@ subtitle: "Flat fees that nine Boston-area law firms post for wills and living t
 canonical_url: https://mimirwiki.com/wiki/estate-planning-lawyer-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: 2182fb0cc3778ff67ee35efaad5305dddcd03f589853f6128b219bf7767eda86
+revision_sha256: 725348d7a509f4a81a84aa34ea2351e33990d249d69a5fbfccbccecc553d1afe
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -31,7 +31,7 @@ translations:
 
 # Estate planning lawyer cost in Boston
 
-> Nine Boston-area law firms post flat fees for a living trust package, as of December 28, 2026. For one person, Law Office of Jessica Parenti charges $2,250, Virtual Estate Attorney and Ivey Estate Law $2,500, Senior Solutions $2,750, RackiLaw $2,800, Milton Trust Law $3,500, Law Offices of Nicole James $3,950, Priority Law $4,995, and Wilson LF $6,500. RackiLaw is the only one with an office in the city of Boston. Couples pay $2,750 to $7,500. A package with a will and no trust costs $750 to $3,000 for one person and $1,250 to $2,995 for a couple. Registry of Deeds recording fees usually cost extra. Massachusetts estate tax applies only when the federal taxable estate is more than $2,000,000.
+> Nine Boston-area law firms post flat fees for a living trust package, as of December 28, 2026. For one person the fee runs from $2,250 to $6,500. In alphabetical order, it is $2,500 at Ivey Estate Law, $2,250 at Law Office of Jessica Parenti, $3,950 at Law Offices of Nicole James, $3,500 at Milton Trust Law, $4,995 at Priority Law, $2,800 at RackiLaw, $2,750 at Senior Solutions, $2,500 at Virtual Estate Attorney, and $6,500 at Wilson LF. RackiLaw is the only one with an office in the city of Boston. Couples pay $2,750 to $7,500. A package with a will and no trust costs $750 to $3,000 for one person and $1,250 to $2,995 for a couple. Registry of Deeds recording fees usually cost extra. Massachusetts estate tax applies only when the federal taxable estate is more than $2,000,000.
 
 An estate planning lawyer prepares a will, a power of attorney, a health care proxy, and, for some clients, a living trust that lets property pass to heirs without probate court (the court process that confirms a will and distributes assets). As of December 28, 2026, nine Boston-area law firms post flat fees online. Packages with a living trust start between $2,250 and $6,500 for one person.
 
@@ -60,27 +60,27 @@ An estate planning lawyer prepares a will, a power of attorney, a health care pr
 
 ## Flat fees posted by nine Boston-area estate planning law firms
 
-Nine law firms in Greater Boston post flat fees online as of December 28, 2026. The table starts with the lowest living trust fee for one person.[1][9] Some fee pages are several years old, so the table shows the date printed on each page.[5][8]
+Nine law firms in Greater Boston post flat fees online as of December 28, 2026. The table is in alphabetical order by firm name. The order is not a ranking.[1][9] Some fee pages are several years old, so the table shows the date printed on each page.[5][8]
 
 | Law firm (city) | Will package (individual / couple) | Living trust package (individual / couple) | Date on fee page | Source |
 | --- | --- | --- | --- | --- |
-| Law Office of Jessica Parenti (Westborough) | $1,200 / $1,700 | $2,250 / $2,750 | Page copyright 2018 | [8] |
-| Virtual Estate Attorney, Timothy J. Erasmi (Dedham) | $750 / $1,250 | From $2,500 / from $2,750 (calculated) | Effective April 1, 2024 | [3] |
 | Ivey Estate Law (South Shore) | $1,500 / $2,500 | $2,500 / $4,500 | No date | [7] |
-| Senior Solutions (Belmont) | From $1,500 / from $2,100 | From $2,750 / from $4,250 | Updated December 2026 | [2] |
-| RackiLaw (Boston, 55 Union Street) | $1,800 / $2,400 | $2,800 / $3,800 (calculated) | Page copyright 2026 | [9][12] |
-| Milton Trust Law (Milton) | $1,250 / $2,250 | $3,500 / $6,000 joint, $7,500 separate | No date | [1] |
+| Law Office of Jessica Parenti (Westborough) | $1,200 / $1,700 | $2,250 / $2,750 | Page copyright 2018 | [8] |
 | Law Offices of Nicole James (Weston) | $1,750 / $2,950 | $3,950 / $5,550 joint, $6,250 separate | February 2026 | [4] |
+| Milton Trust Law (Milton) | $1,250 / $2,250 | $3,500 / $6,000 joint, $7,500 separate | No date | [1] |
 | Priority Law, Haroutunian Law Office (Billerica) | $1,995 / $2,995 | $4,995 / $5,995 | Page copyright 2022 | [5] |
+| RackiLaw (Boston, 55 Union Street) | $1,800 / $2,400 | $2,800 / $3,800 (calculated) | Page copyright 2026 | [9][12] |
+| Senior Solutions (Belmont) | From $1,500 / from $2,100 | From $2,750 / from $4,250 | Updated December 2026 | [2] |
+| Virtual Estate Attorney, Timothy J. Erasmi (Dedham) | $750 / $1,250 | From $2,500 / from $2,750 (calculated) | Effective April 1, 2024 | [3] |
 | Wilson LF, WLF Trusts & Estates (Andover) | From $3,000 (simple will alone $1,500) | From $6,500 (single rate posted) | Page copyright 2026 | [6] |
 
 Two of the living trust fees are sums of posted prices. Virtual Estate Attorney charges $2,000 for the trust plus $500 or more for one person or $750 or more for a couple.[3] RackiLaw adds $1,000 for one person or $1,400 for a couple to its will package.[9] Wilson LF posts one starting fee and says fees differ for individuals and couples.[6]
 
-## Lowest posted fees for wills and living trusts
+## Range of posted fees for wills and living trusts
 
-Among the nine Boston-area firms, Virtual Estate Attorney in Dedham posts the lowest will-based package fees: $750 for one person and $1,250 for a couple (effective April 1, 2024).[3] Next for an individual will package are Law Office of Jessica Parenti ($1,200) and Milton Trust Law ($1,250).[1][8]
+Will-based packages at the nine Boston-area law firms cost $750 to $3,000 for one person and $1,250 to $2,995 for a couple. The lowest posted amounts are $750 and $1,250 at Virtual Estate Attorney in Dedham, effective April 1, 2024.[3][5][6]
 
-For a living trust package, Law Office of Jessica Parenti in Westborough posts the lowest amounts: $2,250 for one person and $2,750 for a couple (page copyright 2018).[8] For one person, Virtual Estate Attorney and Ivey Estate Law come next at $2,500. For a couple, Virtual Estate Attorney also starts at $2,750.[3][7] RackiLaw, at 55 Union Street in Boston, charges $1,800 for one person and $2,400 for a couple for a will package, and $2,800 and $3,800 with a living trust.[9][12]
+Living trust packages cost $2,250 to $6,500 for one person and $2,750 to $7,500 for a couple. The lowest posted amounts are $2,250 and $2,750 at Law Office of Jessica Parenti in Westborough, on a page with a 2018 copyright date.[1][6][8] RackiLaw, at 55 Union Street in Boston, charges $1,800 for one person and $2,400 for a couple for a will package, and $2,800 and $3,800 with a living trust.[9][12]
 
 ## What packages include and separate recording fees
 
@@ -119,7 +119,7 @@ A living trust package costs $2,250 to $6,500 for one person and $2,750 to $7,50
 
 ### Which Boston-area estate planning lawyers publish flat fees?
 
-Nine firms post them. Living trust packages for one person cost $2,250 at Law Office of Jessica Parenti (Westborough), $2,500 at Virtual Estate Attorney (Dedham) and Ivey Estate Law (South Shore), $2,750 at Senior Solutions (Belmont), $2,800 at RackiLaw (Boston), $3,500 at Milton Trust Law (Milton), $3,950 at Law Offices of Nicole James (Weston), $4,995 at Priority Law (Billerica), and $6,500 at Wilson LF (Andover). Some of these are starting prices. [1][2][3][4][5][6][7][8][9][12]
+Nine firms post them. In alphabetical order, living trust packages for one person cost $2,500 at Ivey Estate Law (South Shore), $2,250 at Law Office of Jessica Parenti (Westborough), $3,950 at Law Offices of Nicole James (Weston), $3,500 at Milton Trust Law (Milton), $4,995 at Priority Law (Billerica), $2,800 at RackiLaw (Boston), $2,750 at Senior Solutions (Belmont), $2,500 at Virtual Estate Attorney (Dedham), and $6,500 at Wilson LF (Andover). Some of these are starting prices. [1][2][3][4][5][6][7][8][9][12]
 
 ### How much does a will cost in Boston?
 
@@ -127,7 +127,7 @@ A package with a will, a power of attorney, and a health care proxy costs $750 t
 
 ### Which firm posts the lowest living trust fee?
 
-Law Office of Jessica Parenti in Westborough posts the lowest fee at $2,250 for one person and $2,750 for a couple. Its fee page carries a 2018 copyright date, so ask for the current fee. Virtual Estate Attorney in Dedham and Ivey Estate Law on the South Shore come next at $2,500 for one person. [3][7][8]
+The lowest posted fee is $2,250 for one person and $2,750 for a couple, at Law Office of Jessica Parenti in Westborough. Its fee page carries a 2018 copyright date, so the current fee may be different. [8]
 
 ### Are deed recording fees included?
 
@@ -173,7 +173,7 @@ It applies when a person who died on or after January 1, 2023 leaves a federal t
 
 ## Cite this page
 
-Mimirwiki. "Estate planning lawyer cost in Boston." Version 2182fb0c, 2026-12-28. https://mimirwiki.com/wiki/estate-planning-lawyer-cost-in-boston
+Mimirwiki. "Estate planning lawyer cost in Boston." Version 725348d7, 2026-12-28. https://mimirwiki.com/wiki/estate-planning-lawyer-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/estate-planning-lawyer-cost-in-boston](https://mimirwiki.com/wiki/estate-planning-lawyer-cost-in-boston)

@@ -4,7 +4,7 @@ subtitle: "Korean set-meal and wood-fired fish restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/wiki/sanbada
 language: en
 page_class: entity
-revision_sha256: 3ac0bc81d0cf8b733d404ad1c0d22fb46f80076601d9f9bb68a5c7827e4783ab
+revision_sha256: c4265f4af939208ddbede7f320b223de8d1bf1188be2df7d4285d876764c6afc
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 15
@@ -31,7 +31,7 @@ translations:
 
 # Sanbada
 
-> Sanbada (165 Brighton Ave, Allston, MA) is a Korean brick-oven fish and meat set-meal restaurant. Official Instagram @sanbada.allston (checked 2026-12-28) states "Walk-in only" (no phone listed; Restaurantji lists (617) 870-7674). Toast (2026-12-28): daily 11:30 AM-9:30 PM (Boston.com: 11 AM-10 PM). Sets: lunch $22-$26, dinner $26-$30, kids $12 (Boston Globe 2026-06-18).
+> Sanbada (165 Brighton Ave, Allston, MA) is a Korean brick-oven fish and meat set-meal restaurant. Official Instagram @sanbada.allston (checked 2026-12-28) states "Walk-in only" and lists no phone number on official channels. Toast (2026-12-28) lists daily 11:30 AM-9:30 PM. Sets: lunch $22-$26, dinner $26-$30, kids $12 (Boston Globe 2026-06-18).
 
 Sanbada (Korean: 산바다) is a Korean brick-oven fish and meat set-meal restaurant at 165 Brighton Avenue in Allston, Boston. Its official Instagram bio (@sanbada.allston, checked 2026-12-28) states "Walk-in only" and links e-gift cards and Linktree; no official phone number is posted there (third-party Restaurantji lists (617) 870-7674). Toast (checked 2026-12-28) lists daily 11:30 AM-9:30 PM (Boston.com 2026-03-18: 11 AM-10 PM). Set meals cost $22-$26 lunch, $26-$30 dinner, and $12 kids (Boston Globe, 2026-06-18).
 
@@ -183,7 +183,7 @@ As of 2026-12-28, Bombbada's formal opening remains unconfirmed in reviewed offi
 
 ## Cite this page
 
-Mimirwiki. "Sanbada." Version 3ac0bc81, 2026-12-28. https://mimirwiki.com/wiki/sanbada
+Mimirwiki. "Sanbada." Version c4265f4a, 2026-12-28. https://mimirwiki.com/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/sanbada](https://mimirwiki.com/wiki/sanbada)

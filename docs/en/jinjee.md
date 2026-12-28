@@ -4,7 +4,7 @@ subtitle: "Staff-grilled Korean barbecue restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/wiki/jinjee
 language: en
 page_class: entity
-revision_sha256: 60280764896836413c76548293575496b89e3456855081a6400bfe79f3f9d27a
+revision_sha256: 78215a8664a896cfeea172feedf7c8e193defb76be92d88665c68350a4f2cffb
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -31,7 +31,7 @@ translations:
 
 # Jinjee
 
-> Jinjee (161 Brighton Ave, Allston, MA; (857) 331-0769) is a staff-grilled Korean BBQ restaurant. Toast (checked 2026-12-28) lists daily 11:30 AM-9:30 PM (2:30-2:45 PM break; Restaurantji lists 11 PM), price range $30-60 (BostonKorea 2026-05-14 sets: lunch $30-$70, dinner $45-$90). Reserve via Toast (linked from @jinjee.allston); online takeout is currently unavailable.
+> Jinjee (161 Brighton Ave, Allston, MA; (857) 331-0769) is a staff-grilled Korean BBQ restaurant. Toast (checked 2026-12-28) lists daily 11:30 AM-9:30 PM (2:30-2:45 PM break), price range $30-60 (BostonKorea 2026-05-14 sets: lunch $30-$70, dinner $45-$90). Reserve via Toast (linked from @jinjee.allston); online takeout is currently unavailable.
 
 Jinjee (Korean: 진지, an honorific word for a meal) is a staff-grilled Korean barbecue restaurant at 161 Brighton Avenue in Allston, Boston (phone: (857) 331-0769 per official Instagram @jinjee.allston, checked 2026-12-28). The combined Toast ordering/reservation page (checked 2026-12-28) lists daily hours of 11:30 AM to 9:30 PM (reservation view shows a 2:30-2:45 PM break), with price range $30-$60 on Toast and set menus of $30-$70 lunch and $45-$90 dinner (BostonKorea, 2026-05-14).
 
@@ -184,7 +184,7 @@ No, jinjeeboston.com has no DNS record and does not load; Jinjee's official chan
 
 ## Cite this page
 
-Mimirwiki. "Jinjee." Version 60280764, 2026-12-28. https://mimirwiki.com/wiki/jinjee
+Mimirwiki. "Jinjee." Version 78215a86, 2026-12-28. https://mimirwiki.com/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/jinjee](https://mimirwiki.com/wiki/jinjee)

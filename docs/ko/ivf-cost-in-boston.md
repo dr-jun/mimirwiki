@@ -4,7 +4,7 @@ subtitle: "난임 병원 4곳의 자비 부담 가격과 매사추세츠주 보�
 canonical_url: https://mimirwiki.com/ko/wiki/ivf-cost-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 5414f6318734ac332762a165a3c29f5c9ef605a93e627da116a828ebfa4abc6a
+revision_sha256: a21b6a36616be45a312e8df39ae49e8a241e156fac76112769d9482d83dd946f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -31,7 +31,7 @@ translations:
 
 # 보스턴 시험관 시술(IVF) 비용
 
-> 2026년 12월 28일 기준 보스턴 환자가 갈 수 있는 난임 병원 4곳이 시험관 시술의 자비 가격을 공개한다. 약값을 뺀 1회 가격은 Fertility Centers of New England $14,300, Terra Fertility $15,900이다. CCRM Fertility of Boston은 약과 검사에 따라 $12,660~$30,780이다. CNY Fertility는 $4,999부터이고 모니터링과 표준 약을 더하면 $7,994이며, 시술은 뉴욕주 Albany에서 한다. 약값은 1회에 $1,500에서 $7,000 이상 드는 경우가 많다. 매사추세츠주 법은 임신·출산을 보장하는 주 관할 건강보험에 난임 치료도 보장하도록 정했다. 회사가 직접 비용을 대는 직장 보험, 메디케어, MassHealth는 이 법의 적용을 받지 않는다.
+> 2026년 12월 28일 기준 보스턴 환자가 갈 수 있는 난임 병원 4곳이 시험관 시술의 자비 가격을 공개한다. 1회 가격은 CCRM Fertility of Boston이 약과 검사에 따라 $12,660~$30,780이다. CNY Fertility는 $4,999부터이고 모니터링과 표준 약을 더하면 $7,994이며, 시술은 뉴욕주 Albany에서 한다. Fertility Centers of New England는 $14,300, Terra Fertility는 $15,900이고 두 곳 모두 약값은 따로 낸다. 약값은 1회에 $1,500에서 $7,000 이상 드는 경우가 많다. 매사추세츠주 법은 임신·출산을 보장하는 주 관할 건강보험에 난임 치료도 보장하도록 정했다. 회사가 직접 비용을 대는 직장 보험, 메디케어, MassHealth는 이 법의 적용을 받지 않는다.
 
 시험관 시술(IVF)은 난자와 정자를 실험실에서 수정시킨 뒤 배아를 자궁에 옮기는 난임 치료다. 2026년 12월 28일 기준 보스턴 권역에 지점을 둔 병원 3곳의 1회 자비 가격은 $12,660에서 $30,780 사이다. 매사추세츠주 Westborough에서 검사하고 뉴욕주 Albany에서 시술하는 CNY Fertility는 $4,999부터 시작한다.
 
@@ -60,14 +60,14 @@ translations:
 
 ## 난임 병원 4곳의 시험관 시술 1회 자비 가격
 
-보스턴 환자가 갈 수 있는 난임 병원 4곳이 시험관 시술의 자비 가격을 홈페이지에 공개한다(2026년 12월 28일 기준).[1][2][6][8] 3곳은 보스턴 권역에 있다. CNY Fertility는 매사추세츠주 Westborough에서 검사와 모니터링을 하고 뉴욕주 Albany에서 난자 채취와 배아 이식을 한다.[8][9]
+보스턴 환자가 갈 수 있는 난임 병원 4곳이 시험관 시술의 자비 가격을 홈페이지에 공개한다(2026년 12월 28일 기준).[1][2][6][8] 3곳은 보스턴 권역에 있다. CNY Fertility는 매사추세츠주 Westborough에서 검사와 모니터링을 하고 뉴욕주 Albany에서 난자 채취와 배아 이식을 한다.[8][9] 표는 영문 이름의 알파벳순이다. 순서는 순위가 아니다.
 
 | 병원 (위치) | 1회 가격 | 포함 항목 | 제외 항목 | 가격표 날짜 | 출처 |
 | --- | --- | --- | --- | --- | --- |
-| Fertility Centers of New England (Boston, Braintree, Cambridge 등) | $14,300 (IVF Assist, 난임 보험 없는 환자) | 모니터링, 난자 채취와 마취, ICSI, 배양과 이식, 임신 혈액 검사 | 약값 | 표시 없음 (저작권 표시 2026년) | [2] |
-| Terra Fertility (Dedham, 보스턴 Seaport) | $15,900 | 얼린 배아 이식 1회 (이식할 배아가 있을 때) | 약값, 유전 검사, 보관료 | 2026년 12월 1일 시행 | [1] |
 | CCRM Fertility of Boston (Chestnut Hill) | $12,660~$30,780 | 약, 검사, 시술에 따라 달라짐 | 표시 없음 | 저작권 표시 2026년 | [6] |
 | CNY Fertility (Westborough 모니터링, 뉴욕주 Albany 시술) | 기본 $4,999, 모니터링과 표준 약 포함 $7,994 | 기본 시술 | $4,999에는 모니터링과 약 제외 | 2026년 7월 7일 갱신 | [8][9] |
+| Fertility Centers of New England (Boston, Braintree, Cambridge 등) | $14,300 (IVF Assist, 난임 보험 없는 환자) | 모니터링, 난자 채취와 마취, ICSI, 배양과 이식, 임신 혈액 검사 | 약값 | 표시 없음 (저작권 표시 2026년) | [2] |
+| Terra Fertility (Dedham, 보스턴 Seaport) | $15,900 | 얼린 배아 이식 1회 (이식할 배아가 있을 때) | 약값, 유전 검사, 보관료 | 2026년 12월 1일 시행 | [1] |
 
 ICSI(난자 안에 정자 한 마리를 직접 넣어 수정시키는 시술)는 Fertility Centers of New England의 $14,300 IVF Assist에 포함된다.[2]
 
@@ -108,11 +108,11 @@ Fertility Centers of New England는 Boston, Braintree, Cambridge 등에 지점�
 
 ### 보스턴에서 시험관 시술(IVF) 1회 비용은 얼마인가요?
 
-약값을 뺀 1회 가격은 Fertility Centers of New England $14,300, Terra Fertility $15,900입니다. CCRM Fertility of Boston은 $12,660~$30,780, CNY Fertility는 기본 $4,999(모니터링·표준 약 포함 $7,994, 시술은 뉴욕주 Albany)입니다. [1][2][6][8]
+1회 가격은 CCRM Fertility of Boston이 $12,660~$30,780, CNY Fertility가 기본 $4,999(모니터링과 표준 약 포함 $7,994, 시술은 뉴욕주 Albany)입니다. Fertility Centers of New England는 $14,300, Terra Fertility는 $15,900이고 두 곳 모두 약값은 따로 냅니다. [1][2][6][8]
 
 ### 보스턴에서 IVF 가격을 공개한 난임 병원은 어디인가요?
 
-4곳입니다. Fertility Centers of New England는 $14,300, Terra Fertility는 $15,900, CCRM Fertility of Boston은 $12,660~$30,780이고, CNY Fertility는 $4,999부터입니다. CNY Fertility는 Westborough에서 모니터링하고 뉴욕주 Albany에서 시술합니다. 가격에 들어 있는 항목은 병원마다 다릅니다. [1][2][6][8][9]
+4곳입니다. CCRM Fertility of Boston은 $12,660~$30,780, CNY Fertility는 $4,999부터, Fertility Centers of New England는 $14,300, Terra Fertility는 $15,900입니다. CNY Fertility는 Westborough에서 모니터링하고 뉴욕주 Albany에서 시술합니다. 가격에 들어 있는 항목은 병원마다 다릅니다. [1][2][6][8][9]
 
 ### 보스턴 환자가 받을 수 있는 가장 낮은 IVF 가격은 얼마인가요?
 
@@ -168,7 +168,7 @@ Boston IVF는 이제 Everleap Fertility에 속하며, `bostonivf.com`을 열면 
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴 시험관 시술(IVF) 비용." 버전 5414f631, 2026-12-28. https://mimirwiki.com/ko/wiki/ivf-cost-in-boston
+Mimirwiki. "보스턴 시험관 시술(IVF) 비용." 버전 a21b6a36, 2026-12-28. https://mimirwiki.com/ko/wiki/ivf-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/ivf-cost-in-boston](https://mimirwiki.com/ko/wiki/ivf-cost-in-boston)

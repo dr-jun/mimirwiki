@@ -4,7 +4,7 @@ subtitle: "Self-pay prices at four fertility clinics and how the Massachusetts i
 canonical_url: https://mimirwiki.com/wiki/ivf-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: e925f1688af27c2f82b1ccc23fddced14d85df8f0a27e8a27db3c88e87deb5e0
+revision_sha256: 7057d7e9cde26c5d70a88d2aefb695a388eb975e8dc9cc33aa72110ee84c2d24
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -31,7 +31,7 @@ translations:
 
 # IVF cost in Boston
 
-> Four fertility clinics that serve Boston post self-pay IVF prices, as of December 28, 2026. One cycle costs $14,300 at Fertility Centers of New England and $15,900 at Terra Fertility, not counting medications. CCRM Fertility of Boston lists $12,660 to $30,780, depending on medications and tests. CNY Fertility starts at $4,999, or $7,994 with monitoring and standard medications, but performs the procedures in Albany, New York. Fertility medications often cost $1,500 to more than $7,000 per cycle. Massachusetts law requires state-regulated health plans that cover pregnancy to cover infertility treatment. Self-insured employer plans, Medicare, and MassHealth are exempt.
+> Four fertility clinics that serve Boston post self-pay IVF prices, as of December 28, 2026. For one cycle, CCRM Fertility of Boston lists $12,660 to $30,780, depending on medications and tests. CNY Fertility starts at $4,999, or $7,994 with monitoring and standard medications, but performs the procedures in Albany, New York. Fertility Centers of New England charges $14,300 and Terra Fertility $15,900, not counting medications. Fertility medications often cost $1,500 to more than $7,000 per cycle. Massachusetts law requires state-regulated health plans that cover pregnancy to cover infertility treatment. Self-insured employer plans, Medicare, and MassHealth are exempt.
 
 IVF (in vitro fertilization) is a fertility treatment in which eggs are fertilized with sperm in a laboratory and an embryo is placed in the uterus. As of December 28, 2026, three clinics with offices in the Boston area post self-pay prices between $12,660 and $30,780 for one cycle. CNY Fertility, which monitors patients in Westborough and performs procedures in Albany, New York, starts at $4,999.
 
@@ -60,14 +60,14 @@ IVF (in vitro fertilization) is a fertility treatment in which eggs are fertiliz
 
 ## One-cycle self-pay IVF prices at four clinics serving Boston
 
-Four fertility clinics serving Boston patients post self-pay IVF pricing online as of December 28, 2026.[1][2][6][8] Three of them are based in the Boston area. CNY Fertility does tests and monitoring in Westborough, Massachusetts, and performs egg retrievals and embryo transfers in Albany, New York.[8][9]
+Four fertility clinics serving Boston patients post self-pay IVF pricing online as of December 28, 2026.[1][2][6][8] Three of them are based in the Boston area. CNY Fertility does tests and monitoring in Westborough, Massachusetts, and performs egg retrievals and embryo transfers in Albany, New York.[8][9] The table is in alphabetical order. The order is not a ranking.
 
 | Clinic (locations) | One IVF cycle | Included | Not included | Date on price page | Source |
 | --- | --- | --- | --- | --- | --- |
-| Fertility Centers of New England (Boston, Braintree, Cambridge, others) | $14,300 (IVF Assist, uninsured patients) | Monitoring, retrieval with anesthesia, ICSI, culture, transfer, pregnancy blood test | Medications | No date (page copyright 2026) | [2] |
-| Terra Fertility (Dedham, Boston Seaport) | $15,900 | One frozen embryo transfer (if embryo available) | Medications, genetic testing, storage | Effective December 1, 2026 | [1] |
 | CCRM Fertility of Boston (Chestnut Hill) | $12,660-$30,780 | Depends on medications, tests, and procedures | Not listed | Page copyright 2026 | [6] |
 | CNY Fertility (monitoring in Westborough; procedures in Albany, NY) | $4,999 base; $7,994 with monitoring and standard medications | Core IVF services | The $4,999 price does not include monitoring or medications | Updated July 7, 2026 | [8][9] |
+| Fertility Centers of New England (Boston, Braintree, Cambridge, others) | $14,300 (IVF Assist, uninsured patients) | Monitoring, retrieval with anesthesia, ICSI, culture, transfer, pregnancy blood test | Medications | No date (page copyright 2026) | [2] |
+| Terra Fertility (Dedham, Boston Seaport) | $15,900 | One frozen embryo transfer (if embryo available) | Medications, genetic testing, storage | Effective December 1, 2026 | [1] |
 
 ICSI (intracytoplasmic sperm injection, injecting one sperm directly into an egg) is included in Fertility Centers of New England's $14,300 IVF Assist package.[2]
 
@@ -108,11 +108,11 @@ Fertility Centers of New England has offices in Boston, Braintree, Cambridge, an
 
 ### How much does one IVF cycle cost in Boston?
 
-One cycle costs $14,300 at Fertility Centers of New England and $15,900 at Terra Fertility, not counting medications, as of December 28, 2026. CCRM Fertility of Boston lists $12,660 to $30,780, depending on medications and tests. CNY Fertility starts at $4,999, or $7,994 with monitoring and standard medications, and performs the procedures in Albany, New York. [1][2][6][8]
+As of December 28, 2026, CCRM Fertility of Boston lists $12,660 to $30,780 for one cycle, depending on medications and tests. CNY Fertility starts at $4,999, or $7,994 with monitoring and standard medications, and performs the procedures in Albany, New York. Fertility Centers of New England charges $14,300 and Terra Fertility $15,900, not counting medications. [1][2][6][8]
 
 ### Which Boston fertility clinics publish IVF prices?
 
-Four post them: Fertility Centers of New England ($14,300), Terra Fertility ($15,900), CCRM Fertility of Boston ($12,660 to $30,780), and CNY Fertility (from $4,999, with monitoring in Westborough and procedures in Albany, New York). What the price includes differs by clinic. [1][2][6][8][9]
+Four post them: CCRM Fertility of Boston ($12,660 to $30,780), CNY Fertility (from $4,999, with monitoring in Westborough and procedures in Albany, New York), Fertility Centers of New England ($14,300), and Terra Fertility ($15,900). What the price includes differs by clinic. [1][2][6][8][9]
 
 ### What is the lowest IVF price for Boston patients?
 
@@ -168,7 +168,7 @@ Boston IVF is now part of Everleap Fertility, and `bostonivf.com` opens the Ever
 
 ## Cite this page
 
-Mimirwiki. "IVF cost in Boston." Version e925f168, 2026-12-28. https://mimirwiki.com/wiki/ivf-cost-in-boston
+Mimirwiki. "IVF cost in Boston." Version 7057d7e9, 2026-12-28. https://mimirwiki.com/wiki/ivf-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/ivf-cost-in-boston](https://mimirwiki.com/wiki/ivf-cost-in-boston)

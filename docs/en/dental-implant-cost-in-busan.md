@@ -4,7 +4,7 @@ subtitle: "Per-tooth prices posted by 16 dental clinics and hospitals, by brand,
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-busan
 language: en
 page_class: anchor
-revision_sha256: 98d55e9a344bc73297538e4da14c8e8934dcd9554364074e5a40ee2b9eed8d58
+revision_sha256: 2e103ffcb543fefb4e62a6216949cec6dd3dd719724a0f9b4de7e5c71f3bee93
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -31,7 +31,7 @@ translations:
 
 # Dental implant cost in Busan
 
-> Sixteen dental clinics and hospitals in Busan post implant prices on their websites, mostly 590,000 to 1.8 million won per tooth as of December 28, 2026. The lowest price at each is: Goruda, Sarangmoa, and Today Plant 590,000 won, Seomyeon Baro 750,000, Dongnae Roden 790,000, Ijoeun and Haeundaero 800,000, CS 850,000, 365 Dream 900,000, Ieum 990,000, Dasom and Soomok 1 million, Digital Art 1.1 million, and Hive 1.4 million won. Busan New York Dental Clinic (from 490,000 won) and Busan Adventist Hospital (1.2 million won) charge 500,000 won more for the crown. Across Busan, an implant with a zirconia crown costs 1,168,906 won on average, and the median is 1.2 million won, according to 2026 government statistics. Bone grafts and sinus lifts usually cost extra.
+> Sixteen dental clinics and hospitals in Busan post implant prices on their websites, mostly 590,000 to 1.8 million won per tooth as of December 28, 2026. The lowest price at each, in Korean alphabetical order, is 590,000 won at Goruda, 1 million at Dasom, 790,000 at Dongnae Roden, 1.1 million at Digital Art, 590,000 at Sarangmoa, 900,000 at 365 Dream, 750,000 at Seomyeon Baro, 590,000 at Today Plant, 1 million at Soomok, 850,000 at CS, 990,000 at Ieum, 800,000 at Ijoeun, 1.4 million at Hive, and 800,000 won at Haeundaero. Busan New York Dental Clinic (from 490,000 won) and Busan Adventist Hospital (1.2 million won) charge 500,000 won more for the crown. Across Busan, an implant with a zirconia crown costs 1,168,906 won on average, and the median is 1.2 million won, according to 2026 government statistics. Bone grafts and sinus lifts usually cost extra.
 
 A dental implant is a treatment that places an artificial tooth root into the jawbone where a tooth is missing and attaches an artificial tooth on top. As of December 28, 2026, per-tooth prices posted on the websites of 16 dental clinics and hospitals in Busan mostly range from 590,000 won to 1.8 million won. Most clinics charge extra for bone grafting and sinus lifts.
 
@@ -61,7 +61,7 @@ A dental implant is a treatment that places an artificial tooth root into the ja
 
 ## Per-tooth dental implant prices posted by 16 clinics in Busan
 
-These are the per-tooth prices that 16 dental clinics and hospitals in Busan post on their websites, as of December 28, 2026. The table is in Korean alphabetical order.[1][20]
+These are the per-tooth prices that 16 dental clinics and hospitals in Busan post on their websites, as of December 28, 2026. The table is in Korean alphabetical order. The order is not a ranking.[1][20]
 
 | Clinic and district | Price per tooth by brand (won) | Crown / abutment noted | Bone graft / sinus lift (won) | Table date | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -91,25 +91,25 @@ Posted prices in Busan for one Osstem implant are 590,000 won to 1.7 million won
 | Brand | Clinic | Posted price (won) | Source |
 | --- | --- | --- | --- |
 | Osstem | Goruda Dental Clinic Busan | 590,000 | [1] |
+| Osstem | Dongnae Roden Dental Hospital | 890,000 | [3] |
 | Osstem | Sarangmoa Dental Clinic (CA) | 590,000 | [19] |
 | Osstem | Sarangmoa Dental Clinic (BA) | 690,000 | [19] |
-| Osstem | Seomyeon Today Plant Dental Clinic | 790,000 | [9] |
-| Osstem | Dongnae Roden Dental Hospital | 890,000 | [3] |
 | Osstem | Sarangmoa Dental Clinic (SOI) | 900,000 | [19] |
 | Osstem | 365 Dream Dental Hospital (SOI) | 1,000,000 | [6] |
-| Osstem | Ijoeun Dental Clinic | 1,100,000 | [13] |
+| Osstem | Seomyeon Today Plant Dental Clinic | 790,000 | [9] |
 | Osstem | CS Dental Hospital (zirconia) | 1,280,000 | [11] |
+| Osstem | Ijoeun Dental Clinic | 1,100,000 | [13] |
 | Osstem | Hive Dental Clinic (CA) | 1,500,000 | [20] |
 | Osstem | Hive Dental Clinic (BA) | 1,700,000 | [20] |
-| Dio | Seomyeon Today Plant Dental Clinic | 590,000 | [9] |
-| Dio | Ijoeun Dental Clinic | 900,000 | [13] |
 | Dio | 365 Dream Dental Hospital | 900,000 | [6] |
+| Dio | Seomyeon Today Plant Dental Clinic | 590,000 | [9] |
 | Dio | CS Dental Hospital (zirconia) | 1,180,000 | [11] |
+| Dio | Ijoeun Dental Clinic | 900,000 | [13] |
 | Dio | Hive Dental Clinic | 1,400,000 | [20] |
-| Straumann | 365 Dream Dental Hospital | 1,500,000 | [6] |
 | Straumann | Dongnae Roden Dental Hospital | 1,800,000 | [3] |
+| Straumann | 365 Dream Dental Hospital | 1,500,000 | [6] |
 
-CA, BA, and SOI are Osstem product types. The same brand can cover different items at different clinics. Check whether the price includes the abutment (the post that connects the root and the crown) and the crown before comparing.[1][7][13]
+CA, BA, and SOI are Osstem product types. The same brand can cover different items at different clinics. Some prices include the abutment (the post that connects the root and the crown) and the crown, and others do not.[1][7][13]
 
 ## What is included and typical extra fees
 
@@ -151,15 +151,15 @@ Sixteen dental clinics and hospitals in Busan post prices of mostly 590,000 won 
 
 ### Which Busan dental clinics post implant prices on their websites?
 
-Sixteen post them. Goruda Dental Clinic Busan, Sarangmoa, and Seomyeon Today Plant start at 590,000 won, Seomyeon Baro at 750,000 won, Dongnae Roden at 790,000 won, Ijoeun and Haeundaero at 800,000 won, CS Dental Hospital at 850,000 won, 365 Dream at 900,000 won, Ieum at 990,000 won, Dasom and Soomok at 1 million won, Digital Art Seomyeon at 1.1 million won, and Hive at 1.4 million won. Busan New York Dental Clinic (from 490,000 won) and Busan Adventist Hospital (1.2 million won) charge 500,000 won more for the crown. [1][2][3][4][5][6][7][8][9][10][11][12][13][14][19][20]
+Sixteen post them. In Korean alphabetical order, prices start at 590,000 won at Goruda Dental Clinic Busan, 1 million won at Dasom, 790,000 won at Dongnae Roden, 1.1 million won at Digital Art Seomyeon, 590,000 won at Sarangmoa, 900,000 won at 365 Dream, 750,000 won at Seomyeon Baro, 590,000 won at Seomyeon Today Plant, 1 million won at Soomok, 850,000 won at CS Dental Hospital, 990,000 won at Ieum, 800,000 won at Ijoeun, 1.4 million won at Hive, and 800,000 won at Haeundaero. Busan New York Dental Clinic (from 490,000 won) and Busan Adventist Hospital (1.2 million won) charge 500,000 won more for the crown. [1][2][3][4][5][6][7][8][9][10][11][12][13][14][19][20]
 
 ### How much is an Osstem implant in Busan?
 
-An Osstem implant costs 590,000 won to 1.7 million won. Posted prices are 590,000 won at Goruda, 590,000 to 900,000 won at Sarangmoa, 790,000 won at Seomyeon Today Plant, 890,000 won at Dongnae Roden, 1 million won at 365 Dream, 1.1 million won at Ijoeun, 1.28 million won at CS Dental Hospital, and 1.5 million to 1.7 million won at Hive. Prices differ by product type and by whether the crown is included. [1][3][6][9][11][13][19][20]
+An Osstem implant costs 590,000 won to 1.7 million won. Posted prices are 590,000 won at Goruda, 890,000 won at Dongnae Roden, 590,000 to 900,000 won at Sarangmoa, 1 million won at 365 Dream, 790,000 won at Seomyeon Today Plant, 1.28 million won at CS Dental Hospital, 1.1 million won at Ijoeun, and 1.5 million to 1.7 million won at Hive. Prices differ by product type and by whether the crown is included. [1][3][6][9][11][13][19][20]
 
 ### How much is a Straumann implant in Busan?
 
-A Straumann implant costs 1.5 million won at 365 Dream Dental Hospital and 1.8 million won at Dongnae Roden Dental Hospital. Neither price list says whether the crown and abutment are included, so ask the clinic before comparing. [3][6]
+A Straumann implant costs 1.8 million won at Dongnae Roden Dental Hospital and 1.5 million won at 365 Dream Dental Hospital. Neither price list says whether the crown and abutment are included. [3][6]
 
 ### Is bone grafting charged separately?
 
@@ -216,7 +216,7 @@ Yes, adults aged 65 and older who still have some natural teeth receive coverage
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Busan." Version 98d55e9a, 2026-12-28. https://mimirwiki.com/wiki/dental-implant-cost-in-busan
+Mimirwiki. "Dental implant cost in Busan." Version 2e103ffc, 2026-12-28. https://mimirwiki.com/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/wiki/dental-implant-cost-in-busan)

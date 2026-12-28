@@ -4,7 +4,7 @@ subtitle: "Koreanisches Menü- und Holzofenfisch-Restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/de/wiki/sanbada
 language: de
 page_class: entity
-revision_sha256: ffb9f1f8bfa01b6b3bde93d83ad5fda04f415ef269b4e1e182a19b9ab4f42346
+revision_sha256: b6ace5e8a8d818f66ffbed21f60b31bde5cc9b94759ef90d0448cfec5e17e8ef
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 15
@@ -31,19 +31,19 @@ translations:
 
 # Sanbada
 
-> Sanbada (165 Brighton Ave, Allston, MA) ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen. Das offizielle Instagram-Profil @sanbada.allston (geprüft am 28.12.2026) vermerkt „Walk-in only“ ohne Reservierungen (keine Telefonnummer angegeben; Restaurantji nennt (617) 870-7674). Laut Toast (28.12.2026) ist täglich von 11:30 bis 21:30 Uhr geöffnet (Boston.com: 11:00 bis 22:00 Uhr). Menüs kosten mittags 22-26 $, abends 26-30 $ und für Kinder 12 $ (The Boston Globe, 18.06.2026).
+> Sanbada (165 Brighton Ave, Allston, MA) ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen. Das offizielle Instagram-Profil @sanbada.allston (geprüft am 2026-12-28) gibt "Walk-in only" (nur ohne Reservierung) an und nennt auf offiziellen Kanälen keine Telefonnummer. Laut Toast (2026-12-28) ist täglich von 11:30 bis 21:30 Uhr geöffnet. Menüpreise: Mittagessen 22-26 $, Abendessen 26-30 $, Kindermenü 12 $ (Boston Globe, 2026-06-18).
 
-Sanbada (Koreanisch: 산바다) ist ein koreanisches Restaurant für im Steinofen zubereiteten Fisch und Fleisch als Menü (Set-Meal) in der 165 Brighton Avenue im Stadtteil Allston in Boston. Das offizielle Instagram-Profil (@sanbada.allston, geprüft am 28.12.2026) gibt „Walk-in only“ (nur Laufkundschaft, keine Reservierungen) an und verlinkt auf digitale Geschenkkarten sowie Linktree; eine offizielle Telefonnummer ist dort nicht aufgeführt (das Drittverzeichnis Restaurantji nennt (617) 870-7674). Toast (geprüft am 28.12.2026) gibt täglich 11:30 bis 21:30 Uhr an (Boston.com am 18.03.2026: 11:00 bis 22:00 Uhr). Die Menüs kosten mittags 22 bis 26 US-Dollar, abends 26 bis 30 US-Dollar und für Kinder 12 US-Dollar (The Boston Globe, 18.06.2026).
+Sanbada (koreanisch: 산바다) ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen in der 165 Brighton Avenue im Bostoner Stadtteil Allston. Im offiziellen Instagram-Profil (@sanbada.allston, geprüft am 2026-12-28) steht "Walk-in only" (nur ohne Reservierung) sowie Links zu digitalen Geschenkkarten und Linktree; eine offizielle Telefonnummer ist dort nicht angegeben (das Drittanbieterverzeichnis Restaurantji nennt (617) 870-7674). Toast (geprüft am 2026-12-28) führt tägliche Öffnungszeiten von 11:30 bis 21:30 Uhr auf (Boston.com vom 2026-03-18: 11:00 bis 22:00 Uhr). Menüs kosten mittags 22-26 $, abends 26-30 $ und für Kinder 12 $ (Boston Globe, 2026-06-18).
 
 **Auch bekannt als:** SANBADA, 산바다, Sanbada Allston
 
 ## Wichtige Fakten
 
 - **Adresse:** 165 Brighton Ave (LB-98955: 161-165 Brighton Ave), Allston, MA 02134 (Stand 2026-12-28) [15]
-- **Platzvergabe (offizielles IG):** Nur ohne Reservierung / Walk-in only (Wartezeit-Entschädigungen laut The Boston Globe vom 18.06.2026) (Stand 2026-12-28) [14]
-- **Telefon:** Nicht auf offiziellem IG/Linktree oder in großen Medien; Restaurantji nennt (617) 870-7674 (Stand 2026-12-28) [12]
-- **Öffnungszeiten:** Toast (28.12.2026): 11:30-21:30 Uhr; Boston.com (18.03.2026): 11:00-22:00 Uhr (Stand 2026-12-28) [3]
-- **Menüpreise:** Mittagessen 22-26 $; Abendessen 26-30 $; Kindermenüs 12 $ (The Boston Globe, 18.06.2026) (Stand 2026-06-18) [4]
+- **Platzvergabe (offizielles IG):** Nur ohne Reservierung / "Walk-in only" (Wartezeit-Vergünstigungen laut Boston Globe vom 2026-06-18) (Stand 2026-12-28) [14]
+- **Telefon:** Nicht auf offiziellem IG/Linktree/in großen Medien; Restaurantji nennt (617) 870-7674 (Stand 2026-12-28) [12]
+- **Öffnungszeiten:** Toast (2026-12-28): 11:30-21:30 Uhr; Boston.com (2026-03-18): 11:00-22:00 Uhr (Stand 2026-12-28) [3]
+- **Menüpreise:** Mittagessen 22-26 $; Abendessen 26-30 $; Kindermenüs 12 $ (Boston Globe, 2026-06-18) (Stand 2026-06-18) [4]
 
 ## Grunddaten
 
@@ -51,116 +51,116 @@ Sanbada (Koreanisch: 산바다) ist ein koreanisches Restaurant für im Steinofe
 - **Rechtsträger:** Sanbada Allston, LLC (Stand 2026-12-23) [1]
 - **Geschäftsbezeichnungen (DBA) laut Lizenz:** Jinjee, Sanbada, Bombbada (Stand 2026-12-23) [1]
 - **Lizenznummer:** LB-98955 (Common Victualler, CV7 All Alc., aktiv) (Stand 2026-12-23) [1]
-- **Lizenzablauf:** 2027-12-31 (Stand 2026-12-23) [1]
-- **Straßenadresse (Medien):** 165 Brighton Ave, Allston, MA 02134 [4]
-- **Adresse (Lizenzregister):** 161-165 Brighton Ave, Allston, MA 02134 (Lebensmittelgenehmigung: 161 Brighton) [2]
+- **Ablaufdatum der Lizenz:** 2027-12-31 (Stand 2026-12-23) [1]
+- **Anschrift (Medien):** 165 Brighton Ave, Allston, MA 02134 [4]
+- **Anschrift (Lizenzeintrag):** 161-165 Brighton Ave, Allston, MA 02134 (Lebensmittelgenehmigung: 161 Brighton) [2]
 - **Eröffnungsdatum:** 2026-02-14 [3]
-- **Kapazität der Gesamträumlichkeiten:** 291 Personen (Erdgeschoss ca. 6.500 Quadratfuß / ca. 604 m²; Räume mit 148 und 84 Sitzplätzen) (Stand 2026-12-23) [1]
-- **Konzessionierte Sperrstunde:** 02:00 Uhr (Gäste außer Haus bis 02:30 Uhr; entspricht nicht den regulären Abendöffnungszeiten von Sanbada) (Stand 2026-12-23) [1]
-- **Öffnungszeiten (Toast / Boston.com):** 11:30-21:30 Uhr (Toast, 28.12.2026) / 11:00-22:00 Uhr (Boston.com, 18.03.2026) (Stand 2026-12-28) [3]
-- **Auszeichnungen:** Boston Magazine Best of Boston 2026, Bestes koreanisches Restaurant (Best Korean Restaurant) [7]
+- **Kapazität der Gesamträumlichkeiten:** 291 Personen (Erdgeschoss ca. 6.500 sq ft / ca. 604 m²; Räume mit 148 und 84 Sitzplätzen) (Stand 2026-12-23) [1]
+- **Lizenzierte Sperrstunde:** 02:00 Uhr (Gäste verabschiedet bis 02:30 Uhr; entspricht nicht den Abendöffnungszeiten von Sanbada) (Stand 2026-12-23) [1]
+- **Öffnungszeiten (Toast / Boston.com):** 11:30-21:30 Uhr (Toast, 2026-12-28) / 11:00-22:00 Uhr (Boston.com, 2026-03-18) (Stand 2026-12-28) [3]
+- **Auszeichnung:** Boston Magazine Best of Boston 2026, Bestes koreanisches Restaurant (Best Korean Restaurant) [7]
 - **Offizielles Instagram & Linktree:** @sanbada.allston / linktr.ee/sanbada.allston (Stand 2026-12-28) [14]
-- **Reservierungen:** Nur ohne Reservierung / Walk-in only (laut Profil @sanbada.allston, geprüft am 28.12.2026) (Stand 2026-12-28) [14]
+- **Reservierungen:** Nur ohne Reservierung / "Walk-in only" (laut Profil von @sanbada.allston, geprüft am 2026-12-28) (Stand 2026-12-28) [14]
 
 ## Überblick zu Sanbada und Lizenzierung durch die Stadt Boston
 
-Sanbada ist ein koreanisches Restaurant im Bostoner Stadtteil Allston, das einen Teil der ehemaligen Räumlichkeiten von Tavern in the Square nahe der Kreuzung Brighton Avenue und Harvard Avenue einnimmt.[3][9] Im öffentlichen Datensatz der Bostoner Lizenzbehörde (Licensing Board, Datensatz `LB-98955`, geprüft am 23.12.2026) ist als Lizenzinhaber die `Sanbada Allston, LLC` mit den Geschäftsbezeichnungen (Doing Business As, DBA) `Jinjee, Sanbada, Bombbada` unter einer aktiven Gastronomie- und Vollalkohollizenz (`Common Victualler`, `CV7 All Alc.`) eingetragen, die am `2027-12-31` abläuft.[1] Die Lizenz verzeichnet ein Ausstellungsdatum vom `2013-11-25`, was auf einen von einem früheren Betrieb an dieser Adresse übertragenen Altbestand zurückgeht und nicht das Eröffnungsdatum von Sanbada widerspiegelt.[1][3]
+Sanbada ist ein koreanisches Restaurant im Bostoner Stadtteil Allston, das einen Teil der ehemaligen Räumlichkeiten von Tavern in the Square nahe der Kreuzung Brighton Avenue und Harvard Avenue einnimmt.[3][9] Im öffentlichen Datensatz der Bostoner Lizenzbehörde (Licensing Board, Eintrag `LB-98955`, geprüft am 2026-12-23) ist `Sanbada Allston, LLC` als Lizenzinhaber mit den Geschäftsbezeichnungen (doing-business-as, DBA) `Jinjee, Sanbada, Bombbada` unter einer aktiven Gastronomie- und Vollalkohollizenz (`Common Victualler`, `CV7 All Alc.`) mit Gültigkeit bis zum `2027-12-31` eingetragen.[1] Als Ausstellungsdatum der Lizenz ist der `2013-11-25` vermerkt, was auf einen übernommenen Altbestand eines früheren Betriebs an dieser Adresse zurückgeht und nicht das Eröffnungsdatum von Sanbada darstellt.[1][3]
 
-Die Adressangaben für das Gebäude variieren je nach Register. Der Datensatz `LB-98955` des Boston Licensing Board nennt `161-165 Brighton AV`, während der Datensatz für aktive Gastronomiebetriebe (Active Food Establishment Licenses) des Inspectional Services Department der Stadt Boston `Sanbada/Jinjee` unter `161 Brighton` mit einem Zeitstempel vom `2025-09-19` führt.[1][2] Zeitungs- und Zeitschriftenberichte, darunter Boston.com, The Boston Globe, Boston Magazine und Boston Restaurant Talk, geben für Sanbada einheitlich die Einzeladresse `165 Brighton Ave., Allston, MA 02134` an.[3][4][8][9] Die gemeinsam genutzten Räumlichkeiten unter `LB-98955` umfassen rund 6.500 Quadratfuß (ca. 604 Quadratmeter) im Erdgeschoss (darunter ein Gastraum mit 148 Sitzplätzen, Bar und Stehbereich sowie ein separater Raum mit 84 Sitzplätzen und zwei Küchen- bzw. Vorbereitungsbereiche) sowie rund 6.500 Quadratfuß im Untergeschoss, bei einer maximalen Gesamtkapazität von 291 Personen (168 Sitzbankplätze, 48 Plätze an Tischen mit Stühlen, 75 Stehplätze).[1] In einem Interview mit BostonKorea im Februar 2026 schätzte Betreiber Juhun Kwak, dass der Bereich von Sanbada etwa ein Drittel der ehemaligen Fläche von Tavern in the Square einnimmt und rund 80 bis 100 Sitzplätze bietet.[10]
+Die Adressangaben für das Gebäude variieren je nach Register. Der Eintrag `LB-98955` des Boston Licensing Board nennt `161-165 Brighton AV`, während der Datensatz für aktive Gastronomiebetriebe (Active Food Establishment Licenses) des Inspectional Services Department der Stadt Boston `Sanbada/Jinjee` unter `161 Brighton` mit einem Zeitstempel vom `2025-09-19` führt.[1][2] Zeitungs- und Zeitschriftenberichte, darunter Boston.com, The Boston Globe, Boston Magazine und Boston Restaurant Talk, geben für Sanbada durchgängig die Einzeladresse `165 Brighton Ave., Allston, MA 02134` an.[3][4][8][9] Die gemeinsam genutzten Räumlichkeiten unter `LB-98955` umfassen rund 6.500 Quadratfuß (ca. 604 m²) im Erdgeschoss (darunter ein Gastraum mit 148 Sitzplätzen, Bar und Stehbereich sowie ein separater Raum mit 84 Sitzplätzen und zwei Küchen- bzw. Vorbereitungsbereiche) sowie etwa 6.500 Quadratfuß im Untergeschoss, mit einer zulässigen Gesamtkapazität von 291 Personen (168 Sitzplätze in Sitznischen, 48 an Tischen mit Stühlen, 75 Stehplätze).[1] In einem Interview mit BostonKorea im Februar 2026 schätzte Betreiber Juhun Kwak, dass der Bereich von Sanbada etwa ein Drittel der ehemaligen Fläche von Tavern in the Square einnimmt und rund 80 bis 100 Sitzplätze bietet.[10]
 
 ## Eröffnungsgeschichte von Sanbada und verwandte Konzepte
 
-Sanbada eröffnete am 14. Februar 2026 als erstes von drei geplanten koreanischen Gastronomiekonzepten in der Immobilie an der Brighton Avenue.[3] Der Gastronomieführer des Boston Magazine vom März 2026 merkte an, dass Sanbada zunächst in einer Soft-Opening-Phase mit eingeschränkter Speisekarte betrieben wurde.[5] Boston.com berichtete am 18. März 2026, dass zum Team hinter Sanbada, Jinjee und Bombbada Dean Kwak, Mark Kim und der geschäftsführende Gesellschafter (Managing Partner) Henry Kim gehören, wobei Kwak und Mark Kim auch Eigentümer des [Cafe Weekend](https://mimirwiki.com/de/wiki/cafe-weekend) an der Harvard Avenue in Allston sind.[3] BostonKorea nannte unabhängig davon Juhun Kwak (곽주헌), den Betreiber des Cafe Weekend, sowie Kim Hyuk (김혁) als Verantwortliche für die Eröffnung der drei Konzepte.[10]
+Sanbada eröffnete am 14. Februar 2026 für die Öffentlichkeit als erstes von drei geplanten koreanischen Gastronomiekonzepten auf dem Grundstück an der Brighton Avenue.[3] Der Restaurantführer des Boston Magazine vom März 2026 vermerkte, dass Sanbada zunächst in einer Soft-Opening-Phase mit eingeschränkter Speisekarte betrieben wurde.[5] Boston.com berichtete am 18. März 2026, dass zum Team hinter Sanbada, Jinjee und Bombbada Dean Kwak, Mark Kim und der geschäftsführende Gesellschafter (Managing Partner) Henry Kim gehören, wobei Kwak und Mark Kim auch das [Cafe Weekend](https://mimirwiki.com/de/wiki/cafe-weekend) an der Harvard Avenue in Allston besitzen.[3] Unabhängig davon nannte BostonKorea Juhun Kwak (곽주헌), den Betreiber des Cafe Weekend, sowie Kim Hyuk (김혁) als Verantwortliche für die Eröffnung der drei Konzepte.[10]
 
-Das Schwesterrestaurant für koreanisches Barbecue, [Jinjee](https://mimirwiki.com/de/wiki/jinjee), eröffnete Ende April bis Anfang Mai 2026 im angrenzenden Gebäudeteil.[11] Das dritte geplante Konzept, Bombbada (im Boston Magazine auch „Bomb Bada“ geschrieben, koreanisch 밤바다 mit der Bedeutung „Nachtmeer“), wurde in Berichten vom Februar und März 2026 als geplante abendliche Umwandlung des Gastraums von Sanbada beschrieben, in der Getränke und Speisen bis 02:00 Uhr morgens, der konzessionierten Sperrstunde gemäß `LB-98955`, serviert werden sollten.[1][3][5][10] Boston.com berichtete von einem voraussichtlichen Start von Bombbada im Juli 2026, während BostonKorea am 14. Mai 2026 meldete, dass Bombbada noch nicht vollständig eröffnet habe, da Sanbada bis in den späten Abend hinein voll ausgelastet sei und Wartelisten führe, weshalb ein Start im Sommer oder später im Gespräch sei.[3][11]
+Das Schwesterrestaurant für koreanisches Barbecue, [Jinjee](https://mimirwiki.com/de/wiki/jinjee), eröffnete Ende April bis Anfang Mai 2026 im angrenzenden Gebäudeteil.[11] Das dritte geplante Konzept, Bombbada (im Boston Magazine auch "Bomb Bada" geschrieben, koreanisch 밤바다 mit der Bedeutung "Nachtmeer"), wurde in Berichten vom Februar und März 2026 als geplante nächtliche Umgestaltung des Gastraums von Sanbada beschrieben, in der Getränke und Speisen bis 02:00 Uhr morgens, der gemäß `LB-98955` lizenzierten Sperrstunde, serviert werden sollten.[1][3][5][10] Boston.com stellte einen Start von Bombbada für Juli 2026 in Aussicht, während BostonKorea am 14. Mai 2026 berichtete, dass Bombbada noch nicht vollständig eröffnet hatte, da Sanbada bis in den späten Abend hinein voll ausgelastet war und Wartelisten führte, sodass eine Einführung im Sommer oder später erwogen wurde.[3][11]
 
-## Speisekarte, Zubereitung im Steinofen und Preise
+## Speisekarte, Steinofenküche und Preise von Sanbada
 
-Der Name Sanbada setzt sich aus den koreanischen Wörtern *san* (Berg) und *bada* (Meer) zusammen und verweist auf eine Speisekarte, die gemüsebetonte Banchan (koreanische Beilagen) mit Hauptgerichten aus gegrilltem Fisch und Fleisch kombiniert.[3][4] Der geschäftsführende Gesellschafter Henry Kim erklärte gegenüber Boston.com, das Restaurant habe einen Steinofen aus Italien importiert, der sich auf 700 Grad Fahrenheit (ca. 370 Grad Celsius) aufheizt, um Fisch so zu garen, dass die Außenseite knusprig wird, während das Innere saftig bleibt.[3] Betreiber Juhun Kwak gab gegenüber BostonKorea ebenfalls an, dass der 700 Grad Fahrenheit heiße italienische Steinofen Fisch in rund 3 Minuten und 30 Sekunden gart.[10]
+Der Name Sanbada setzt sich aus den koreanischen Wörtern *san* (Berg) und *bada* (Meer) zusammen und verweist auf eine Speisekarte, die gemüsebetonte Banchan (koreanische Beilagen) mit gegrillten Fisch- und Fleischhauptgerichten kombiniert.[3][4] Der geschäftsführende Gesellschafter Henry Kim erklärte gegenüber Boston.com, das Restaurant habe einen Steinofen aus Italien importiert, der auf 700 Grad Fahrenheit (ca. 370 Grad Celsius) aufgeheizt wird, um Fisch außen knusprig und innen saftig zu garen.[3] Betreiber Juhun Kwak gab gegenüber BostonKorea ebenfalls an, dass der italienische Steinofen bei 700 Grad Fahrenheit Fisch in etwa 3 Minuten und 30 Sekunden gart.[10]
 
-Zu den dokumentierten Hauptgerichten der Menüs zählen ganze Makrele mit Gräten, Haarschwanz (Beltfish, 갈치), Flunder, scharf gebratenes Schweinefleisch mit Zwiebeln und Kohl, Bulgogi-Frikadellen (떡갈비), Schweinebauch und Rinderhesse sowie in Sojasauce marinierte rohe Garnelen als Vorspeise.[3][4][9][10] Laut Boston.com und The Boston Globe wird jedes Hauptgericht als Menü (Set-Meal) serviert, das acht anfängliche, an den Tisch gebrachte Banchan-Teller (laut Bericht des Globe per Servierwagen), Reis, eine Tagessuppe (etwa Seetangsuppe), Japchae, in Sojabohnenpaste geschmorten Tofu, Zugang zu einer unbegrenzten Banchan-Selbstbedienungstheke, gekühlten Boricha (Gerstentee) sowie beim Verlassen des Restaurants ein kostenloses Eis am Stiel umfasst.[3][4] Zu den von The Boston Globe genannten Getränkeoptionen gehören Limonaden, Soju und Bier.[4]
+Zu den dokumentierten Hauptgerichten im Menüangebot zählen ganze Makrele mit Gräten, Haarschwanz (갈치), Flunder, scharf gebratenes Schweinefleisch mit Zwiebeln und Kohl, Bulgogi-Frikadellen (떡갈비), Schweinebauch und Rinderhesse sowie als Vorspeise in Sojasauce marinierte rohe Garnelen.[3][4][9][10] Laut Boston.com und The Boston Globe wird jedes Hauptgericht als Menü (Set Meal) serviert, bestehend aus acht zu Beginn an den Tisch gebrachten Banchan-Tellern (laut Globe per Servierwagen), Reis, Tagessuppe (etwa Seetangsuppe), Japchae, in Sojabohnenpaste geschmortem Tofu, Zugang zu einer unbegrenzten Banchan-Selbstbedienungstheke, gekühltem Boricha (Gerstentee) sowie einem kostenlosen Eis am Stiel beim Verlassen des Restaurants.[3][4] An Getränken nennt The Boston Globe Limonaden, Soju und Bier.[4]
 
-| Tageszeit / Position | Dokumentierter Preis | Stand | Quelle |
+| Tageszeit / Angebot | Berichteter Preis | Stand | Quelle |
 | --- | --- | --- | --- |
 | Mittagsmenü | 22 $ bis 26 $ | 2026-06-18 | The Boston Globe |
 | Abendmenü | 26 $ bis 30 $ | 2026-06-18 | The Boston Globe |
 | Kindermenü | 12 $ | 2026-06-18 | The Boston Globe |
-| Allgemeine Menüpreisspanne | 22 $ bis 30 $ | 2026-03-18 | Boston.com |
+| Allgemeine Preisspanne für Menüs | 22 $ bis 30 $ | 2026-03-18 | Boston.com |
 
-Am 18. Juni 2026 berichtete The Boston Globe zudem über eine gestaffelte Entschädigungsregelung für Wartezeiten bei Sanbada: ein Freibier für eine Gruppe bei einer Wartezeit von 30 bis 60 Minuten, eine kostenlose Vorspeise bei 60 bis 90 Minuten Wartezeit und ein kostenloses Menü bei Wartezeiten von über 90 Minuten.[4]
+Am 18. Juni 2026 berichtete The Boston Globe zudem über eine gestaffelte Wartezeit-Entschädigung bei Sanbada: ein Gratisbier für eine Gruppe bei 30 bis 60 Minuten Wartezeit, eine kostenlose Vorspeise bei 60 bis 90 Minuten Wartezeit und ein kostenloses Menü bei Wartezeiten von mehr als 90 Minuten.[4]
 
-## Öffnungszeiten und Auszeichnungen
+## Öffnungszeiten und Auszeichnungen von Sanbada
 
-Das offizielle Instagram-Profil von Sanbada (`@sanbada.allston`, geprüft am 28.12.2026) gibt `Walk-in only` an und verlinkt auf digitale Toast-Geschenkkarten (`order.toasttab.com/egiftcards/sanbada-jinjee`) sowie auf Linktree (`linktr.ee/sanbada.allston`, mit der Angabe `165 Brighton Ave, Allston, MA 02134`, Stellenangeboten und Wegbeschreibung).[14][15] Weder `@sanbada.allston` noch Linktree oder große Presseberichte führen eine Telefonnummer auf. Vergleich öffentlicher Quellen mit Stand vom 28.12.2026:
+Im offiziellen Instagram-Profil von Sanbada (`@sanbada.allston`, geprüft am 2026-12-28) steht `Walk-in only` (nur ohne Reservierung) sowie Verlinkungen zu digitalen Geschenkkarten über Toast (`order.toasttab.com/egiftcards/sanbada-jinjee`) und zu Linktree (`linktr.ee/sanbada.allston`, mit der Angabe `165 Brighton Ave, Allston, MA 02134`, Stellenangeboten und Wegbeschreibung).[14][15] Weder `@sanbada.allston` noch Linktree oder größere Presseberichte nennen eine Telefonnummer. Vergleich öffentlicher Quellen mit Stand vom 2026-12-28:
 
 | Quelle | Prüf- / Veröffentlichungsdatum | Angegebene Telefonnummer | Infos zu Reservierung / Warteliste | Angegebene Öffnungszeiten |
 | --- | --- | --- | --- | --- |
-| Offizielles Instagram (`@sanbada.allston`) & Linktree | 2026-12-28 | Nicht angegeben | **Walk-in only** (keine Reservierung); E-Geschenkkarten über Toast | Nicht angegeben |
+| Offizielles Instagram (`@sanbada.allston`) & Linktree | 2026-12-28 | Nicht angegeben | **Walk-in only**; digitale Geschenkkarten über Toast | Nicht angegeben |
 | Gemeinsamer Toast-Eintrag (`order.toasttab.com/online/sanbada-jinjee`) | 2026-12-28 | Platzhalter `0000000000` | Online-Bestellung nicht verfügbar (nur Abholung) | Täglich 11:30-21:30 Uhr (Reservierungsseite: Pause 14:30-14:45 Uhr) |
 | Boston.com | 2026-03-18 | Nicht angegeben | Nicht angegeben | Täglich 11:00-22:00 Uhr |
-| The Boston Globe | 2026-06-18 | Nicht angegeben | Wartezeit-Extras (Bier 30-60 Min., Vorspeise 60-90 Min., Menü >90 Min.) | Nicht angegeben |
-| Restaurantji (Drittverzeichnis) | 2026-12-28 | (617) 870-7674 | Gibt an: „nimmt keine Reservierungen an“ | Hier nicht bestätigt |
-| Stadt Boston LB-98955 | 2026-12-23 | Ausgeschlossen (nichtöffentliches Feld) | Entfällt | Konzessionierte Sperrstunde 02:00 Uhr (keine tatsächlichen Öffnungszeiten) |
+| The Boston Globe | 2026-06-18 | Nicht angegeben | Wartezeit-Vergünstigungen (Bier 30-60 Min., Vorspeise 60-90 Min., Menü >90 Min.) | Nicht angegeben |
+| Restaurantji (Drittanbieterverzeichnis) | 2026-12-28 | (617) 870-7674 | Gibt "nimmt keine Reservierungen an" an | Hier nicht bestätigt |
+| Stadt Boston LB-98955 | 2026-12-23 | Ausgeschlossen (nichtöffentliches Feld) | Entfällt | Lizenzierte Sperrstunde 02:00 Uhr (nicht tatsächliche Öffnungszeiten) |
 
-Hinweis zu `sanbadakorean.com` (geprüft am 28.12.2026): Diese Website wiederholt aus Google stammende Texte, Bewertungszahlen und generische Vorlagenabschnitte (bezeichnet Essen zum Mitnehmen als „Listed on Google“ und vermerkt, dass keine Speisekarte veröffentlicht sei); sie ist daher nicht als vom Betreiber gepflegte offizielle Website verifiziert und wird als Primärquelle ausgeschlossen. Zur Anbindung an den öffentlichen Nahverkehr nennt BU Today (19.11.2025) die MBTA Green Line B (Haltestellen Harvard Avenue oder Packard's Corner) sowie die Buslinie 66.[13] Im Juli 2026 kürte das Boston Magazine Sanbada im Rahmen von Best of Boston 2026 zum besten koreanischen Restaurant (Best Korean Restaurant).[7][8]
+Hinweis zu `sanbadakorean.com` (geprüft am 2026-12-28): Diese Website gibt aus Google stammende Texte, Bewertungszahlen und generische Vorlagenabschnitte wieder (bezeichnet Mitnahmeessen als "Listed on Google" und vermerkt, dass keine Speisekarte veröffentlicht sei); sie ist daher nicht als vom Betreiber gepflegte offizielle Website verifiziert und wird als Primärquelle ausgeschlossen. Zur Anbindung an den öffentlichen Nahverkehr verweist BU Today (2025-11-19) auf die MBTA Green Line B (Haltestellen Harvard Avenue oder Packard's Corner) sowie die Buslinie 66.[13] Im Juli 2026 kürte das Boston Magazine Sanbada im Rahmen von Best of Boston 2026 zum besten koreanischen Restaurant (Best Korean Restaurant).[7][8]
 
 ## Unbestätigte Angaben und Quellenhinweise
 
-Mit Stand vom 28.12.2026 sind die verifizierten offiziellen Online-Kanäle von Sanbada Instagram (`@sanbada.allston`), Linktree (`linktr.ee/sanbada.allston`) sowie die gemeinsamen Toast-Einträge für digitale Geschenkkarten und Bestellungen.[14][15] Eine eigenständige, vom Betreiber erstellte Website wurde nicht verifiziert (`sanbadakorean.com` scheint Daten aus Google-Einträgen zu spiegeln, anstatt eine betreibergesteuerte Seite zu sein). Zu den Angaben, die auf den offiziellen Seiten von Sanbada mit Stand vom 28.12.2026 weiterhin unbestätigt sind, gehören eine offizielle Telefonnummer, die Frage, ob telefonische Bestellungen zum Mitnehmen angenommen werden, solange die Toast-Onlinebestellung deaktiviert ist, Regelungen zur Platzvergabe für Alleinreisende bzw. Einzelgäste, die aktuellen Menüpreise vom Dezember 2026, Feiertagsöffnungszeiten sowie die Frage, ob das Spätabendkonzept Bombbada inzwischen eröffnet hat.[3][4][11][14]
+Mit Stand vom 2026-12-28 sind die verifizierten offiziellen Online-Kanäle von Sanbada Instagram (`@sanbada.allston`), Linktree (`linktr.ee/sanbada.allston`) sowie die gemeinsamen Toast-Einträge für digitale Geschenkkarten und Bestellungen.[14][15] Eine eigenständige, vom Betreiber erstellte Website wurde nicht verifiziert (`sanbadakorean.com` spiegelt offenbar Daten aus dem Google-Eintrag statt einer vom Betreiber verwalteten Seite). Zu den Angaben, die auf offiziellen Seiten von Sanbada mit Stand vom 2026-12-28 weiterhin unbestätigt sind, zählen eine offizielle Telefonnummer, die Frage, ob telefonische Bestellungen zur Abholung angenommen werden, solange die Online-Bestellung über Toast deaktiviert ist, Regelungen zur Platzvergabe für Einzelgäste, aktuelle Menüpreise vom Dezember 2026, Öffnungszeiten an Feiertagen sowie die Frage, ob das Spätabendkonzept Bombbada eröffnet hat.[3][4][11][14]
 
 ## Häufig gestellte Fragen
 
 ### Was ist Sanbada?
 
-Sanbada ist ein koreanisches Restaurant für im Steinofen zubereitete Fisch- und Fleischmenüs in der 165 Brighton Avenue in Allston, Boston. Es bietet unbegrenzte Banchan (Beilagen) zu Menüpreisen von 22-26 $ zum Mittagessen, 26-30 $ zum Abendessen und 12 $ für Kinder (The Boston Globe, 18.06.2026). Laut dem offiziellen Instagram-Profil @sanbada.allston (geprüft am 28.12.2026) werden Gäste ausschließlich ohne Reservierung („Walk-in only“) bedient. [4][14]
+Sanbada ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen in der 165 Brighton Avenue in Allston, Boston, das unbegrenzte Banchan zu Menüs im Preis von 22-26 $ mittags, 26-30 $ abends und 12 $ für Kinder anbietet (The Boston Globe, 2026-06-18). Laut dem offiziellen Instagram-Profil @sanbada.allston (geprüft am 2026-12-28) ist ein Besuch nur ohne Reservierung möglich ("Walk-in only"). [4][14]
 
-### Nimmt Sanbada Reservierungen entgegen?
+### Nimmt Sanbada Reservierungen an?
 
-Nein. Das offizielle Instagram-Profil von Sanbada (@sanbada.allston, geprüft am 28.12.2026) gibt ausdrücklich „Walk-in only“ (nur ohne Reservierung) an. The Boston Globe (18.06.2026) berichtete zudem über Entschädigungen bei Wartezeiten: ein Freibier bei 30-60 Minuten Wartezeit, eine Vorspeise bei 60-90 Minuten und ein kostenloses Menü bei Wartezeiten von über 90 Minuten. [4][14]
+Nein. Im offiziellen Instagram-Profil von Sanbada (@sanbada.allston, geprüft am 2026-12-28) heißt es ausdrücklich "Walk-in only" (nur ohne Reservierung). The Boston Globe (2026-06-18) berichtete zudem über Wartezeit-Vergünstigungen: ein Gratisbier bei 30-60 Min. Wartezeit, eine Vorspeise bei 60-90 Min. und ein kostenloses Menü bei Wartezeiten über 90 Min. [4][14]
 
 ### Wie lautet die Telefonnummer von Sanbada?
 
-Das offizielle Instagram-Profil (@sanbada.allston), Linktree und große Presseberichte veröffentlichen mit Stand vom 28.12.2026 keine Telefonnummer (Toast zeigt den Platzhalter 0000000000). Das Drittverzeichnis Restaurantji führt die Nummer (617) 870-7674 auf, die jedoch bislang auf keinem offiziellen Kanal von Sanbada bestätigt ist. [3][4][12][14][15]
+Das offizielle Instagram-Profil von Sanbada (@sanbada.allston), Linktree und größere Presseberichte veröffentlichen mit Stand vom 2026-12-28 keine Telefonnummer (Toast zeigt den Platzhalter 0000000000). Das Drittanbieterverzeichnis Restaurantji führt (617) 870-7674 auf, was jedoch bislang auf keinem offiziellen Kanal von Sanbada bestätigt ist. [3][4][12][14][15]
 
 ### Wie sind die Öffnungszeiten von Sanbada?
 
-Der gemeinsame Toast-Eintrag von Sanbada (geprüft am 28.12.2026) gibt tägliche Öffnungszeiten von 11:30 bis 21:30 Uhr an (die Reservierungsansicht zeigt eine Pause von 14:30 bis 14:45 Uhr), während Boston.com (18.03.2026) täglich 11:00 bis 22:00 Uhr meldete. Die städtische Lizenz LB-98955 erlaubt eine Öffnung bis 02:00 Uhr morgens, um das geplante Spätabendkonzept Bombbada abzudecken. [1][3][14]
+Der gemeinsame Toast-Eintrag von Sanbada (geprüft am 2026-12-28) gibt tägliche Öffnungszeiten von 11:30 bis 21:30 Uhr an (die Reservierungsansicht zeigt eine Pause von 14:30-14:45 Uhr), während Boston.com (2026-03-18) täglich 11:00 bis 22:00 Uhr meldete. Die städtische Lizenz LB-98955 erlaubt eine Öffnung bis 02:00 Uhr morgens, um das geplante Spätabendkonzept Bombbada abzudecken. [1][3][14]
 
-### Wie viel kosten die Menüs bei Sanbada und was ist enthalten?
+### Was kosten die Menüs bei Sanbada und was ist darin enthalten?
 
-Die Menüs bei Sanbada wurden mit 22-26 $ für das Mittagessen, 26-30 $ für das Abendessen und 12 $ für Kindermenüs angegeben (The Boston Globe, 18.06.2026). Sie umfassen ein Fisch- oder Fleischhauptgericht aus dem Steinofen, Reis, Suppe, eine Erstauswahl an Banchan, eine unbegrenzte Banchan-Selbstbedienungstheke, gekühlten Gerstentee sowie ein Eis am Stiel. [3][4][9]
+Die Preise für Menüs bei Sanbada wurden mit 22-26 $ zum Mittagessen, 26-30 $ zum Abendessen und 12 $ für Kindermenüs angegeben (The Boston Globe, 2026-06-18). Ein Menü umfasst ein Fisch- oder Fleischhauptgericht aus dem Steinofen, Reis, Suppe, zu Beginn servierte Banchan, eine unbegrenzte Banchan-Selbstbedienungstheke, gekühlten Gerstentee und ein Eis am Stiel. [3][4][9]
 
 ### Bietet Sanbada Essen zum Mitnehmen oder Online-Bestellungen an?
 
-Die gemeinsame Toast-Bestellseite von Sanbada (order.toasttab.com/online/sanbada-jinjee, geprüft am 28.12.2026) vermerkt „Pickup Only“ (nur Abholung) und „Online ordering is currently unavailable“ (Online-Bestellung derzeit nicht verfügbar). Aktuelle Abläufe für Speisen zum Mitnehmen sind weder auf @sanbada.allston noch auf Linktree bestätigt. [14][15]
+Die gemeinsame Toast-Bestellseite von Sanbada (order.toasttab.com/online/sanbada-jinjee, geprüft am 2026-12-28) gibt "Pickup Only" (nur Abholung) und "Online ordering is currently unavailable" (Online-Bestellung derzeit nicht verfügbar) an. Aktuelle Abläufe für Mitnahmeessen sind weder auf @sanbada.allston noch auf Linktree bestätigt. [14][15]
 
-### Eignet sich Sanbada für Einzelgäste und wie unterscheidet es sich von Jinjee?
+### Eignet sich Sanbada für Einzelgäste und worin unterscheidet es sich von Jinjee?
 
-Sanbada serviert individuelle Fisch- und Fleischmenüs aus dem Steinofen statt Grillgerichte am Tisch (das Schwesterrestaurant Jinjee nebenan bietet am Tisch vom Personal gegrilltes koreanisches BBQ an). Allerdings veröffentlicht Sanbada auf seinem offiziellen Instagram-Profil oder bei Linktree keine spezifischen Regeln zur Platzvergabe für Einzelgäste. [3][4][14][15]
+Sanbada serviert individuelle Fisch- und Fleischmenüs aus dem Steinofen statt Speisen vom Tischgrill (das Schwesterrestaurant Jinjee nebenan bietet koreanisches Barbecue an, das vom Personal am Tisch gegrillt wird). Allerdings veröffentlicht Sanbada auf seinem offiziellen Instagram-Profil oder Linktree keine speziellen Richtlinien zur Platzvergabe für Einzelgäste. [3][4][14][15]
 
 ### Hat Bombbada (das Spätabendkonzept von Sanbada) bereits eröffnet?
 
-Mit Stand vom 28.12.2026 ist eine offizielle Eröffnung von Bombbada in den geprüften offiziellen Quellen und Presseberichten weiterhin unbestätigt. Boston.com (März 2026) stellte Juli 2026 in Aussicht, während BostonKorea (14. Mai 2026) anmerkte, dass das Konzept aufgrund der Wartelisten bei Sanbada noch nicht vollständig gestartet sei. [3][11]
+Mit Stand vom 2026-12-28 ist eine offizielle Eröffnung von Bombbada in den geprüften offiziellen Quellen und Presseberichten weiterhin unbestätigt. Boston.com (März 2026) stellte Juli 2026 in Aussicht, während BostonKorea (14. Mai 2026) vermerkte, dass das Konzept aufgrund der Wartelisten bei Sanbada noch nicht vollständig gestartet sei. [3][11]
 
 ## Zitierfähige Sätze
 
 - Sanbada eröffnete am 14. Februar 2026 in einem Teil des ehemaligen Gebäudes von Tavern in the Square an der Brighton Avenue in Allston, Boston. [3]
-- Der Lizenzeintrag LB-98955 des City of Boston Licensing Board wird von der Sanbada Allston, LLC unter den Geschäftsbezeichnungen (DBA) Jinjee, Sanbada und Bombbada für die Adresse 161-165 Brighton Avenue gehalten. [1]
-- Sanbada verwendet einen auf 700 Grad Fahrenheit (ca. 370 Grad Celsius) aufgeheizten italienischen Steinofen, um ganze gegrillte Fische für seine Menüs zuzubereiten. [3][10]
-- Mit Stand vom 18. Juni 2026 berichtete The Boston Globe über Menüpreise bei Sanbada von 22 bis 26 US-Dollar zum Mittagessen, 26 bis 30 US-Dollar zum Abendessen und 12 US-Dollar für Kindermenüs, jeweils einschließlich einer unbegrenzten Banchan-Theke. [4]
+- Der Lizenzeintrag LB-98955 des Licensing Board der Stadt Boston wird von der Sanbada Allston, LLC mit den Geschäftsbezeichnungen (DBA) Jinjee, Sanbada und Bombbada unter der Adresse 161-165 Brighton Avenue gehalten. [1]
+- Sanbada nutzt einen auf 700 Grad Fahrenheit (ca. 370 Grad Celsius) aufgeheizten italienischen Steinofen, um Menüs mit ganzem Grillfisch zuzubereiten. [3][10]
+- Mit Stand vom 18. Juni 2026 berichtete The Boston Globe über Menüpreise bei Sanbada von 22 $ bis 26 $ zum Mittagessen, 26 $ bis 30 $ zum Abendessen und 12 $ für Kindermenüs, jeweils einschließlich einer unbegrenzten Banchan-Theke. [4]
 - Boston.com berichtete am 18. März 2026, dass Sanbada täglich von 11:00 bis 22:00 Uhr geöffnet sei. [3]
-- Das Boston Magazine zeichnete Sanbada bei seinen Best of Boston 2026 Awards als bestes koreanisches Restaurant (Best Korean Restaurant) aus. [7][8]
-- Sanbada teilt sich das Betreiberteam mit Jinjee sowie dem Brunch-Café Cafe Weekend in Allston. [3][10]
-- Mit Stand vom 28.12.2026 gibt das offizielle Instagram-Profil von Sanbada (@sanbada.allston) „Walk-in only“ an und verlinkt auf digitale Geschenkkarten von Toast sowie auf linktr.ee/sanbada.allston. [14][15]
+- Das Boston Magazine zeichnete Sanbada bei den Best of Boston 2026 Awards als bestes koreanisches Restaurant (Best Korean Restaurant) aus. [7][8]
+- Sanbada teilt sich das Betreiberteam mit Jinjee und dem Brunch-Café Cafe Weekend in Allston. [3][10]
+- Mit Stand vom 2026-12-28 gibt das offizielle Instagram-Profil von Sanbada (@sanbada.allston) "Walk-in only" (nur ohne Reservierung) an und verlinkt auf digitale Geschenkkarten von Toast sowie auf linktr.ee/sanbada.allston. [14][15]
 
 ## Zeitleiste
 
-- 2025-09-19: Das Inspectional Services Department der Stadt Boston verzeichnet einen aktiven Gastronomielizenzeintrag (Active Food Establishment License) für Sanbada/Jinjee unter 161 Brighton, Allston. [2]
-- 2026-02-05: BostonKorea veröffentlicht ein Interview mit Details zur bevorstehenden Eröffnung des Drei-Konzepte-Projekts Sanbada, Jinjee und Bombbada in den ehemaligen Räumen von Tavern in the Square. [10]
-- 2026-02-14: Sanbada eröffnet im Bostoner Stadtteil Allston als erstes der drei Konzepte für das Publikum. [3]
-- 2026-03-01: Das Boston Magazine nimmt Sanbada in seinen Führer vom März 2026 zu neuen Restaurants im Großraum Boston auf und verweist auf die Soft-Opening-Speisekarte. [5]
-- 2026-03-18: Boston.com berichtet über den 700 Grad Fahrenheit heißen italienischen Steinofen von Sanbada, die Menüpreise von 22 bis 30 US-Dollar, die täglichen Öffnungszeiten von 11:00 bis 22:00 Uhr sowie die Pläne für die Schwesterkonzepte Jinjee und Bombbada. [3]
-- 2026-06-18: The Boston Globe veröffentlicht eine Kurzrezension (Quick Bite), welche die Mittagspreise (22 bis 26 US-Dollar), Abendpreise (26 bis 30 US-Dollar), Kindermenüs (12 US-Dollar) und die Entschädigungsregelung bei Wartezeiten dokumentiert. [4]
+- 2025-09-19: Das Inspectional Services Department der Stadt Boston erfasst einen Eintrag für eine aktive Gastronomielizenz (Active Food Establishment License) für Sanbada/Jinjee unter 161 Brighton, Allston. [2]
+- 2026-02-05: BostonKorea veröffentlicht ein Interview mit Einzelheiten zur bevorstehenden Eröffnung des Mehrfachkonzepts aus Sanbada, Jinjee und Bombbada in den ehemaligen Räumlichkeiten von Tavern in the Square. [10]
+- 2026-02-14: Sanbada eröffnet in Allston, Boston, als erstes der drei Konzepte für die Öffentlichkeit. [3]
+- 2026-03-01: Das Boston Magazine nimmt Sanbada in seinen Führer vom März 2026 zu neuen Restaurants im Großraum Boston auf und verweist auf die Speisekarte der Soft-Opening-Phase. [5]
+- 2026-03-18: Boston.com berichtet über Sanbadas italienischen Steinofen mit 700 Grad Fahrenheit, Menüpreise von 22 $ bis 30 $, tägliche Öffnungszeiten von 11:00 bis 22:00 Uhr sowie Pläne für die Schwesterkonzepte Jinjee und Bombbada. [3]
+- 2026-06-18: The Boston Globe veröffentlicht eine Kurzrezension (Quick Bite), die Mittagspreise (22 $ bis 26 $), Abendpreise (26 $ bis 30 $), Kindermenüs (12 $) und die Wartezeit-Vergünstigungen dokumentiert. [4]
 - 2026-07-10: Das Boston Magazine veröffentlicht Best of Boston 2026 und kürt Sanbada zum besten koreanischen Restaurant (Best Korean Restaurant). [7][8]
 
 ## Quellen
@@ -183,7 +183,7 @@ Mit Stand vom 28.12.2026 ist eine offizielle Eröffnung von Bombbada in den gepr
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Sanbada." Version ffb9f1f8, 2026-12-28. https://mimirwiki.com/de/wiki/sanbada
+Mimirwiki. "Sanbada." Version b6ace5e8, 2026-12-28. https://mimirwiki.com/de/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/sanbada](https://mimirwiki.com/de/wiki/sanbada)
