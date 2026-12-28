@@ -1,13 +1,13 @@
 ---
 title: "GitReels"
-subtitle: "GitHubリポジトリをREADME向けの20秒モーショングラフィックスリールに変換するウェブサービス"
+subtitle: "GitHubリポジトリを20秒のアニメーションリールに変換するウェブサービス"
 canonical_url: https://mimirwiki.com/ja/wiki/gitreels
 language: ja
 page_class: entity
-revision_sha256: a1e03ebde722da9ac400ca3800f975e0898e6bc845beebb8282ca7c155f29287
-date_modified: 2026-12-10
+revision_sha256: 2a51ab0c0278d9384de7871a1060f5363bc9106b6af95f8e50e227c4a2b4b631
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 4
+source_count: 7
 alternates:
   md: https://mimirwiki.com/ja/wiki/gitreels.md
   txt: https://mimirwiki.com/ja/wiki/gitreels.txt
@@ -31,90 +31,113 @@ translations:
 
 # GitReels
 
-> GitReelsは、任意のGitHubリポジトリをREADMEの先頭向けに設計された20秒のモーショングラフィックスリールへ変換するgitreels.com上のウェブアプリケーションです。github.com/owner/repoをgitreels.com/owner/repoに変更すると、ClaudeがリポジトリのREADMEを読み取り、プロジェクトの概要と重要性を説明する埋め込み可能なリールを、WebPプレビューやREADMEバッジ、検索可能な公開リールライブラリとともに生成します。
+> GitReels（gitreels.com）は、GitHubプロジェクトを20秒間のアニメーション紹介動画に変換するサービスである。ClaudeがプロジェクトのREADMEを読み取って作成する。利用するには、プロジェクトのアドレスの「hub」を「reels」に置き換える（github.com/owner/repoをgitreels.com/owner/repoにする）。プロジェクトにまだリールがない場合は、GitHubアカウントでサインインして作成できる。リールはWebPまたはMP4としてダウンロードでき、誰でもプルリクエストを通じてREADMEへのリールの追加を提案できる。2026年12月28日時点で、ホームページには546件の新着リールが掲載されていた。
 
-GitReelsは、GitHubリポジトリをREADMEの先頭に配置できる20秒のモーショングラフィックスリールへ変換するgitreels.com上のウェブサービスです。利用者がGitHub URLの「hub」を「reels」に置き換えると、Claudeを用いてリポジトリのREADMEからリールを生成します。WebPプレビュー、README用バッジスニペット、検索可能な公開リールライブラリを提供しています。
+GitReels（gitreels.com）は、GitHubのソフトウェアプロジェクトを紹介する「リール」と呼ばれる20秒間のアニメーション動画を作成するウェブサービスである。[Claude](/wiki/claude)がプロジェクトのREADMEファイルを読み取り、そのプロジェクトの機能や有用性を示す。作成されたリールはREADMEの先頭に配置できるほか、WebP画像またはMP4動画としてダウンロードできる。
 
-**別名:** gitreels.com, GitReels READMEリールジェネレーター
+**別名:** gitreels.com, GitReels README Reel Generator
 
 ## 主要な事実
 
-- **ウェブサイト:** https://gitreels.com/ [1]
-- **リールの長さ:** 20秒 [1]
-- **公開ライブラリの規模:** 最新リール495件 (時点 2026-12-10) [1]
-- **インターフェース言語:** 英語、韓国語、中国語 (時点 2026-12-10) [1]
+- **ウェブサイトおよびURL規則:** gitreels.com/owner/repo（hubをreelsに置換） [1]
+- **リールの長さと形式:** 20秒間のリール、WebPおよびMP4でのダウンロード [2]
+- **公開カタログ（2026年12月28日）:** ホームページに546件の新着リール (時点 2026-12-28) [1]
+- **テキスト広告料金:** 週29米ドル（税抜、Polar経由での支払い） (時点 2026-12-28) [6]
+- **報告された訪問者数:** 2026年12月10日以降3,661人（サイト発表の数値） (時点 2026-12-28) [6]
 
 ## ファクトシート
 
 - **名称:** GitReels [1]
-- **種別:** ウェブアプリケーション [1]
-- **URL:** https://gitreels.com/ [1]
+- **種別:** ウェブサービス [1]
+- **ウェブサイト:** https://gitreels.com/ [1]
 - **URLパターン:** gitreels.com/owner/repo [1]
-- **AIモデル:** Claude [1]
-- **出力形式:** 20秒リール、WebPプレビュー、READMEバッジ [1]
-- **サインイン方法:** GitHub [1]
-- **関連リポジトリ:** dr-jun/awesome-showreels（MITライセンス） [4]
+- **AI読み取り機能:** Claude（リポジトリのREADMEを読み取り） [1]
+- **出力形式:** 20秒間のリール、WebP、MP4、READMEバッジ [2]
+- **インターフェース言語:** 英語、韓国語、中国語 [1]
+- **サインイン:** GitHubアカウント [3]
+- **スポンサーテキスト広告:** 週29米ドル（税抜、最大6枠のローテーション広告） (時点 2026-12-28) [6]
+- **関連ツール:** dr-jun/awesome-showreels（MITライセンス） [4]
 
 ## GitReelsの概要
 
-GitReelsは、GitHubリポジトリ向けの短いモーショングラフィックスリールを生成するgitreels.com上のウェブアプリケーションです。[1] ソフトウェアリポジトリを視覚的に要約することに重点を置いており、メンテナーがGitHub READMEの先頭にプレビューを配置できるようにしています。[1]
+GitReels（`gitreels.com`）は、GitHubリポジトリ向けに「リール」と呼ばれる20秒間のアニメーション紹介動画を生成するウェブサービスである。[1] [Claude](https://mimirwiki.com/ja/wiki/claude)が各リポジトリのREADMEファイルを読み取り、プロジェクトの機能や重要性を示す短いモーショングラフィックスの要約を作成する。[1]
 
-GitReelsはURL置換パターンを採用しており、GitHubアドレスの「hub」を「reels」に置き換えること（`github.com/owner/repo`を`gitreels.com/owner/repo`に変更すること）で、そのリポジトリのリール生成が開始されます。[1] `dr-jun/awesome-showreels`のエントリーなどの公開リールページには、サイト上で直接アクセスできます。[2]
+同サイトのインターフェースは、英語（`EN`）、韓国語（`한`）、中国語（`中`）で提供されている。[1] `robots.txt`ファイルによると、GitReelsはリポジトリのページを自動クローラーに開放しており、`/api/`パスのみをブロックしている。[7]
 
-## GitReelsの生成ワークフローと埋め込み
+## GitReelsでリールを作成・ダウンロードする方法
 
-GitReelsはClaudeを使用して対象リポジトリのREADMEを読み取り、プロジェクトの内容と重要性を説明する20秒のモーショングラフィックスリールを生成します。[1] 生成された各リールは、GitHub READMEの先頭に埋め込める形式で出力されます。[1]
+GitReelsでは、リポジトリのリールページを作成または開くためにURL置換のワークフローを採用している。[1][3]
 
-GitReelsはWebPプレビューアセットに加えて、「Made with GitReels」や「Reel of the Week」といった埋め込み可能なREADMEバッジスニペットを提供しています。[1] リポジトリのメンテナーはこれらのスニペットをGitHubのドキュメントへ直接コピーできます。[1][2]
+1. `github.com/owner/repo`のようなGitHubリポジトリのアドレスを開き、`hub`を`reels`に変更して`gitreels.com/owner/repo`にする。[1] 2. リポジトリにまだリールがない場合は、GitHubアカウントでサインインして生成をリクエストする。[3] サインインしたリポジトリ所有者は、自作したリールをアップロードすることもできる。[2][3] 3. 生成されると、リールページにはリポジトリのリールの複数バージョン（例えば、`dr-jun/awesome-showreels`における`v1`から`v4`）が保持される。[2] 4. 完成したリールを`WebP`（アニメーション画像）または`MP4`（動画）のいずれかの形式でダウンロードする。[2]
 
-## GitReelsのインターフェースと公開ライブラリ
+## READMEへのGitReelsの追加とプルリクエストの送信
 
-GitReelsは英語（`EN`）、韓国語（`한`）、中国語（`中`）に対応する多言語ウェブインターフェースを備え、GitHubによるアカウントサインインをサポートしています。[1] 2026-12-10時点で、ホームページには495件の最新リールを収録した検索可能な公開ライブラリが表示されています。[1]
+GitReelsは、リポジトリの`README.md`ファイルの先頭に配置できるように設計された、コピー可能な`GitHub HTML`および`Markdown`のコードスニペットを、「Made with GitReels」や「Reel of the Week」といったバッジとともに提供している。[2]
 
-GitReelsでは、公開リールライブラリをランダム（Random）、新着順（Newest）、スター数順（Most stars）、視聴回数順（Most watched）、名前順（Name）で並べ替えることができます。[1] また、サイトはルートドメインに標準の`robots.txt`クローラーポリシーファイルを公開しています。[3]
+訪問者がリポジトリの所有者でなくても、GitReelsにはプルリクエスト（GitHub上で提案される編集）としてリールの追加を提案するワンクリックボタンが用意されている。[2] この提案はリポジトリ所有者に届き、所有者はそれをマージまたはクローズすることができる。[2]
 
-## GitReelsに関連するオープンソースエコシステム
+## GitReelsの公開カタログ、ランキング、個人ライブラリ
 
-GitReelsは、MITライセンスで公開されているオープンソースリポジトリ`dr-jun/awesome-showreels`で言及されています。[4] 同リポジトリは、リポジトリ、論文、ブランド、またはアイデアをスタイル付きのMP4ショーリールに変換する、Claude Code、Codex CLI、Gemini CLI向けのエージェントスキルを提供しています。[4]
+2026年12月28日時点で、GitReelsのホームページには546件の新着リールが表示されており、ランダム（Random）、新着順（Newest）、スター数順（Most stars）、視聴回数順（Most watched）、名前順（Name）で並べ替えが可能となっている。[1]
 
-GitReelsは`dr-jun/awesome-showreels`のREADME内に埋め込みリールとバッジとして直接掲載されており、gitreels.com上にも対となる公開ページが存在します。[2][4] 2026-12-10時点で、GitReelsの公開ページでは料金プラン、月間アクティブユーザー数、内部のレンダリング遅延、サーバー側インフラストラクチャの詳細は公開されていません。[1]
+GitReelsは、README内にリールを配置しているリポジトリを追跡し、週間視聴回数と累計視聴回数によってランク付けしている。[3][5] 毎週金曜日には、上位10件にランクインしたリポジトリに「Reel of the Week」バッジが付与される。[3][5] 訪問者はまた、`Library`ページ内のフォルダに保存または「いいね」したリールを収集できる。サインインしていない場合、そのライブラリは現在のブラウザ内にのみ保存されるが、GitHubでサインインするとデバイス間で同期される。[5]
+
+## GitReelsの広告とawesome-showreelsツール
+
+GitReelsは、Polarを通じて決済される週29米ドル（税抜）のローテーション形式テキスト広告を販売しており、ワイド画面ではページの横に、リールページではREADMEの下に配置される最大6つのスポンサー枠で表示される。[6] 2026年12月28日時点で、広告ページには2026年12月10日以降の訪問者数が3,661人であると報告されていた（サイト自身が記載した数値）。[6]
+
+同サイトの「How reels are made」（リールの作られ方）のリンクは、GitHubリポジトリ`dr-jun/awesome-showreels`を指している。[1][4] MITライセンスの下で公開されている`awesome-showreels`は、リポジトリ、論文、またはアイデアをMP4のショーリール（紹介映像）に変換する、Claude Code、Codex CLI、およびGemini CLI向けのエージェントスキル（agent skill）である。[4]
 
 ## よくある質問
 
-### GitReelsでリールを生成するにはどうすればよいですか？
+### GitReelsとは何ですか？
 
-利用者はGitHubリポジトリのURLに含まれる「hub」を「reels」に置き換え、github.com/owner/repoをgitreels.com/owner/repoに変更します。するとGitReelsがClaudeでリポジトリのREADMEを読み取り、20秒のモーショングラフィックスリールを生成します。 [1]
+GitReels（gitreels.com）は、Claudeに各リポジトリのREADMEを読み取らせることで、GitHubリポジトリの20秒間のアニメーション紹介動画（リール）を作成するウェブサービスです。英語、韓国語、中国語のインターフェースに対応しています。 [1]
 
-### GitReelsはGitHub README向けにどのようなアセットを提供しますか？
+### 自分のGitHubリポジトリのリールを作成するにはどうすればよいですか？
 
-GitReelsはREADMEの先頭向けに整形された20秒のモーショングラフィックスリール、WebPプレビュー、および「Made with GitReels」や「Reel of the Week」などのREADMEバッジスニペットを提供します。 [1]
+リポジトリURLの「hub」を「reels」に置き換え、github.com/owner/repoをgitreels.com/owner/repoにします。まだリールが存在しない場合は、GitHubでサインインして生成するか、リポジトリの所有者であれば自作したリールをアップロードできます。 [1][2][3]
 
-### GitReelsのライブラリはどの言語と並べ替えオプションに対応していますか？
+### サインインは必要ですか？
 
-2026-12-10時点で、GitReelsは英語、韓国語、中国語のインターフェースオプションを提供しており、495件のリールをランダム、新着順、スター数順、視聴回数順、名前順で並べ替えられる検索可能な公開ライブラリを備えています。 [1]
+既存のリールの閲覧にサインインは不要であり、保存または「いいね」したリールはブラウザのローカルに保持できます。リールがまだないリポジトリでのリール生成、自作リールのアップロード、プルリクエスト提案の送信、またはデバイス間でのライブラリの同期を行うには、GitHubでのサインインが必要です。 [2][3][5]
 
-### GitReelsはawesome-showreelsとどのような関係がありますか？
+### リールを動画としてダウンロードできますか？
 
-MITライセンスのdr-jun/awesome-showreelsリポジトリは、スタイル付きMP4ショーリールを作成するClaude Code、Codex CLI、Gemini CLI向けのエージェントスキルであり、README内にGitReelsのリールとバッジを埋め込んでいます。 [2][4]
+はい。リールページではWebP（アニメーション画像）とMP4（動画）の両方の形式でダウンロードが提供されており、リポジトリのリールの複数バージョン（v1からv4など）が保持されます。 [2]
+
+### 自分が所有していないREADMEにリールを追加するにはどうすればよいですか？
+
+リールページでGitHub HTMLまたはMarkdownのスニペットをコピーするか、ワンクリックの提案ボタンを使用してリポジトリ所有者にプルリクエスト（GitHub上で提案される変更）を送信します。所有者はそれを承認してマージするか、クローズすることができます。 [2]
+
+### Reel of the Weekとは何ですか？
+
+GitReelsは、READMEにリールを埋め込んでいるリポジトリを週間視聴回数でランク付けしています。毎週金曜日に、上位10件のリポジトリに「Reel of the Week」バッジが付与されます。 [2][3][5]
 
 ## 引用できる文
 
-- GitReelsは、リポジトリURLの「hub」を「reels」に置き換えることで、GitHubリポジトリを20秒のモーショングラフィックスリールに変換します。 [1]
-- GitReelsはClaudeを使用してリポジトリのREADMEを読み取り、プロジェクトの内容と重要性を説明する視覚的な要約を生成します。 [1]
-- GitReelsはWebPプレビューのほか、「Made with GitReels」や「Reel of the Week」を含むREADMEバッジスニペットを提供します。 [1]
-- 2026-12-10時点で、GitReelsは英語、韓国語、中国語のインターフェースオプションを備えた、495件の最新リールの検索可能な公開ライブラリを表示しています。 [1]
-- MITライセンスのリポジトリdr-jun/awesome-showreelsは、READMEにGitReelsのリールとバッジを埋め込むことでGitReelsを参照しています。 [2][4]
+- GitReels（gitreels.com）は、ClaudeにREADMEファイルを読み取らせることで、GitHubリポジトリの20秒間のアニメーション紹介リールを作成する。 [1]
+- GitHubアドレスの「hub」を「reels」に変更する（github.com/owner/repoをgitreels.com/owner/repoにする）とリポジトリのリールページが開き、リールが存在しない場合に新しいリールを生成するにはGitHubでのサインインが必要である。 [1][3]
+- GitReelsはWebPおよびMP4でのダウンロードを提供し、dr-jun/awesome-showreelsにおけるv1からv4のように、リポジトリごとに複数のリールバージョンを保持する。 [2]
+- GitReelsは、コピー可能なGitHub HTMLおよびMarkdownのREADMEスニペットと、リポジトリを所有していないコントリビューター向けのワンクリックのプルリクエスト提案フローを提供する。 [2]
+- 2026年12月28日時点で、GitReelsのホームページには546件の新着リールが表示され、ランダム（Random）、新着順（Newest）、スター数順（Most stars）、視聴回数順（Most watched）、名前順（Name）で並べ替えが可能であった。 [1]
+- GitReelsは、READMEにリールを埋め込んでいるリポジトリを週間視聴回数でランク付けし、毎週金曜日に上位10件に「Reel of the Week」バッジを授与する。 [3][5]
+- GitReelsはPolarを通じて週29米ドル（税抜）でローテーション形式のテキスト広告を販売しており、広告ページで2026年12月10日以降の訪問者数を3,661人と報告した。 [6]
+- GitReelsは「How reels are made」から、MP4ショーリールを作成するClaude Code、Codex CLI、およびGemini CLI向けのスキルであるMITライセンスのリポジトリdr-jun/awesome-showreelsへリンクしている。 [1][4]
 
 ## 出典
 
-1. GitReels official homepage. GitReels. https://gitreels.com/ (閲覧 2026-12-10; tier 3: official site)
-2. GitReels sample reel page for dr-jun/awesome-showreels. GitReels. https://gitreels.com/dr-jun/awesome-showreels (閲覧 2026-12-10; tier 3: official site)
-3. GitReels robots.txt crawler policy. GitReels. https://gitreels.com/robots.txt (閲覧 2026-12-10; tier 3: official site)
-4. dr-jun/awesome-showreels GitHub repository. GitHub. https://github.com/dr-jun/awesome-showreels (閲覧 2026-12-10; tier 3: official site)
+1. GitReels: any GitHub repo, a 20-second reel. GitReels. https://gitreels.com/ (閲覧 2026-12-28; tier 3: official site)
+2. dr-jun/awesome-showreels · GitReels. GitReels. https://gitreels.com/dr-jun/awesome-showreels (閲覧 2026-12-28; tier 3: official site)
+3. expo/expo · GitReels. GitReels. https://gitreels.com/expo/expo (閲覧 2026-12-28; tier 3: official site)
+4. GitHub - dr-jun/awesome-showreels: Agent skill for Claude Code, Codex & Gemini CLI that turns any repo, paper, or idea into a styled MP4 showreel.. GitHub. https://github.com/dr-jun/awesome-showreels (閲覧 2026-12-28; tier 3: official site)
+5. Your library · GitReels. GitReels. https://gitreels.com/library (閲覧 2026-12-28; tier 3: official site)
+6. Advertise on GitReels · GitReels. GitReels. https://gitreels.com/advertise (閲覧 2026-12-28; tier 3: official site)
+7. GitReels robots.txt. GitReels. https://gitreels.com/robots.txt (閲覧 2026-12-28; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "GitReels." 版 a1e03ebd, 2026-12-10. https://mimirwiki.com/ja/wiki/gitreels
+Mimirwiki. "GitReels." 版 2a51ab0c, 2026-12-28. https://mimirwiki.com/ja/wiki/gitreels
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/gitreels](https://mimirwiki.com/ja/wiki/gitreels)

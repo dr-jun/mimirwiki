@@ -1,13 +1,13 @@
 ---
 title: "GitReels"
-subtitle: "خدمة ويب تحول مستودعات GitHub إلى مقاطع رسوم متحركة مدتها 20 ثانية لملفات README"
+subtitle: "خدمة ويب تحول مستودعات GitHub إلى مقاطع فيديو متحركة مدتها 20 ثانية"
 canonical_url: https://mimirwiki.com/ar/wiki/gitreels
 language: ar
 page_class: entity
-revision_sha256: e01bbba6b32e8d28a51ced7270dcca0d54a26c0868acc29764aa7fb7c02b3c9b
-date_modified: 2026-12-10
+revision_sha256: b1fb662f7699d7fbc3d198fe3220b39a57628a712beb388b39e3c9a4e51487ef
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 4
+source_count: 7
 alternates:
   md: https://mimirwiki.com/ar/wiki/gitreels.md
   txt: https://mimirwiki.com/ar/wiki/gitreels.txt
@@ -31,90 +31,113 @@ translations:
 
 # GitReels
 
-> GitReels هو تطبيق ويب على gitreels.com يحول أي مستودع GitHub إلى مقطع رسوم متحركة مدته 20 ثانية مصمم لأعلى ملف README. عند تغيير github.com/owner/repo إلى gitreels.com/owner/repo، يقرأ Claude ملف README الخاص بالمستودع وينتج مقطعا قابلا للتضمين يوضح ماهية المشروع وأهميته، إلى جانب معاينات WebP وشارات README ومكتبة عامة قابلة للبحث.
+> تحول خدمة GitReels (gitreels.com) مشروع GitHub إلى مقطع فيديو تعريفي متحرك مدته 20 ثانية. يقرأ Claude ملف README الخاص بالمشروع لإنشائه. لاستخدام الخدمة، استبدل "hub" بكلمة "reels" في عنوان المشروع، ليصبح github.com/owner/repo على الشكل gitreels.com/owner/repo. إذا لم يكن للمشروع مقطع بعد، فسجل الدخول عبر GitHub لإنشاء واحد. يمكن تنزيل المقاطع بصيغة WebP أو MP4، ويمكن لأي شخص اقتراح إضافة مقطع إلى ملف README عبر طلب سحب (pull request). عرضت الصفحة الرئيسية 546 مقطعا حديثا في 28 ديسمبر 2026.
 
-GitReels هي خدمة ويب على العنوان gitreels.com تحول مستودع GitHub إلى مقطع رسوم متحركة مدته 20 ثانية مخصص لأعلى ملف README في المستودع. يستبدل المستخدمون كلمة "hub" بكلمة "reels" في رابط GitHub لتوليد مقطع من ملف README الخاص بالمستودع باستخدام Claude. توفر المنصة معاينات بصيغة WebP ومقتطفات شارات لملف README ومكتبة عامة قابلة للبحث تضم المقاطع المولدة.
+GitReels (gitreels.com) هي خدمة ويب تنشئ مقطع فيديو متحركا مدته 20 ثانية، يسمى ريل (reel)، يقدم مشروعا برمجيا على GitHub. يقرأ [Claude](/wiki/claude) ملف README الخاص بالمشروع ويعرض وظيفة المشروع وسبب فائدته. يمكن وضع المقطع في أعلى ملف README، أو تنزيله بصيغة صورة WebP أو فيديو MP4.
 
-**يُعرف أيضاً بـ:** gitreels.com, مولد مقاطع README من GitReels
+**يُعرف أيضاً بـ:** gitreels.com, GitReels README Reel Generator
 
 ## حقائق أساسية
 
-- **الموقع الإلكتروني:** https://gitreels.com/ [1]
-- **مدة المقطع:** 20 ثانية [1]
-- **حجم المكتبة العامة:** 495 مقطعا جديدا (بتاريخ 2026-12-10) [1]
-- **لغات الواجهة:** الإنجليزية، الكورية، الصينية (بتاريخ 2026-12-10) [1]
+- **الموقع وقاعدة العنوان (URL):** gitreels.com/owner/repo (استبدل hub بكلمة reels) [1]
+- **مدة المقطع والصيغ:** مقطع مدته 20 ثانية؛ تنزيل بصيغتي WebP و MP4 [2]
+- **الفهرس العام (2026-12-28):** 546 مقطعا حديثا على الصفحة الرئيسية (بتاريخ 2026-12-28) [1]
+- **سعر الإعلان النصي:** 29 دولارا في الأسبوع قبل الضريبة (تدفع عبر Polar) (بتاريخ 2026-12-28) [6]
+- **الزوار المعلن عنهم:** 3,661 منذ 2026-12-10 (رقم أعلنه الموقع) (بتاريخ 2026-12-28) [6]
 
 ## معلومات أساسية
 
 - **الاسم:** GitReels [1]
-- **النوع:** تطبيق ويب [1]
-- **الرابط:** https://gitreels.com/ [1]
-- **نمط الرابط:** gitreels.com/owner/repo [1]
-- **نموذج الذكاء الاصطناعي:** Claude [1]
-- **صيغة المخرجات:** مقطع مدته 20 ثانية، معاينة WebP، شارات README [1]
-- **طريقة تسجيل الدخول:** GitHub [1]
-- **المستودع المرتبط:** dr-jun/awesome-showreels (رخصة MIT) [4]
+- **النوع:** خدمة ويب [1]
+- **الموقع الإلكتروني:** https://gitreels.com/ [1]
+- **نمط العنوان (URL):** gitreels.com/owner/repo [1]
+- **قارئ الذكاء الاصطناعي:** Claude (يقرأ ملف README الخاص بالمستودع) [1]
+- **صيغ الإخراج:** مقطع مدته 20 ثانية، WebP، و MP4، وشارات README [2]
+- **لغات الواجهة:** الإنجليزية، الكورية، الصينية [1]
+- **تسجيل الدخول:** حساب GitHub [3]
+- **إعلان نصي للرعاة:** 29 دولارا في الأسبوع قبل الضريبة (حتى 6 إعلانات متناوبة) (بتاريخ 2026-12-28) [6]
+- **أداة ذات صلة:** dr-jun/awesome-showreels (رخصة MIT) [4]
 
-## نظرة عامة على GitReels
+## ما هي خدمة GitReels
 
-GitReels هو تطبيق ويب مستضاف على gitreels.com يولد مقاطع رسوم متحركة قصيرة لمستودعات GitHub.[1] تركز الخدمة على تلخيص المستودعات البرمجية بصريا ليتمكن المشرفون من وضع معاينة في أعلى ملف README على GitHub.[1]
+GitReels (`gitreels.com`) هي خدمة ويب تولد مقاطع فيديو تعريفية متحركة مدتها 20 ثانية، تسمى مقاطع ريلز (reels)، لمستودعات GitHub.[1] يقرأ [Claude](https://mimirwiki.com/ar/wiki/claude) ملف README الخاص بكل مستودع وينتج ملخصا قصيرا بالرسوم المتحركة يوضح ما يفعله المشروع وأهميته.[1]
 
-يعتمد GitReels على نمط استبدال الرابط، حيث يؤدي استبدال "hub" بـ "reels" في عنوان GitHub (من `github.com/owner/repo` إلى `gitreels.com/owner/repo`) إلى بدء إنشاء مقطع لذلك المستودع.[1] كما يمكن الوصول مباشرة على الموقع إلى صفحات المقاطع العامة، مثل صفحة `dr-jun/awesome-showreels`.[2]
+يوفر الموقع واجهته باللغات الإنجليزية (`EN`) والكورية (`한`) والصينية (`中`).[1] ووفقا لملف `robots.txt` الخاص به، يبقي GitReels صفحات المستودعات مفتوحة لبرامج الزحف الآلية ويحظر مسارات `/api/` فقط.[7]
 
-## آلية التوليد والتضمين في GitReels
+## كيفية إنشاء مقطع وتنزيله على GitReels
 
-يستخدم GitReels نموذج Claude لقراءة ملف README الخاص بالمستودع المستهدف وإنتاج مقطع رسوم متحركة مدته 20 ثانية يشرح ماهية المشروع وأهميته.[1] ويُنسق كل مقطع مولد بحيث يكون جاهزا للتضمين في أعلى ملف README على GitHub.[1]
+تعتمد خدمة GitReels آلية استبدال في عنوان URL لإنشاء صفحة المقطع الخاصة بالمستودع أو فتحها.[1][3]
 
-يوفر GitReels ملفات معاينة بصيغة WebP إلى جانب مقتطفات شارات README القابلة للتضمين، بما في ذلك شارتا "Made with GitReels" و"Reel of the Week".[1] ويمكن لمشرفي المستودعات نسخ هذه المقتطفات مباشرة إلى وثائق GitHub الخاصة بهم.[1][2]
+1. افتح عنوان مستودع على GitHub مثل `github.com/owner/repo` وغير `hub` إلى `reels` ليصبح `gitreels.com/owner/repo`.[1] 2. إذا لم يكن للمستودع مقطع بعد، فسجل الدخول بحساب GitHub لطلب توليده.[3] ويمكن لمالكي المستودعات الذين يسجلون الدخول أيضا رفع مقطع صنعوه بأنفسهم.[2][3] 3. بمجرد توليده، تحتفظ صفحة المقطع بإصدارات متعددة من مقطع المستودع (على سبيل المثال، من `v1` إلى `v4` في `dr-jun/awesome-showreels`).[2] 4. نزل المقطع المكتمل إما بصيغة `WebP` (صورة متحركة) أو بصيغة `MP4` (فيديو).[2]
 
-## الواجهة والمكتبة العامة في GitReels
+## إضافة مقاطع GitReels إلى ملف README وإرسال طلبات السحب
 
-يوفر GitReels واجهة ويب متعددة اللغات تدعم الإنجليزية (`EN`) والكورية (`한`) والصينية (`中`)، كما يدعم تسجيل الدخول عبر حساب GitHub.[1] واعتبارا من 2026-12-10، تعرض الصفحة الرئيسية مكتبة عامة قابلة للبحث تضم 495 مقطعا جديدا.[1]
+توفر خدمة GitReels مقتطفات برمجية قابلة للنسخ بصيغتي `GitHub HTML` و `Markdown` مصممة لتوضع في أعلى ملف `README.md` الخاص بالمستودع، إلى جانب شارات مثل "Made with GitReels" و "Reel of the Week".[2]
 
-يتيح GitReels للزوار فرز مكتبة المقاطع العامة حسب عشوائي (Random)، والأحدث (Newest)، والأكثر نجوما (Most stars)، والأكثر مشاهدة (Most watched)، والاسم (Name).[1] كما ينشر الموقع ملف سياسة زحف قياسيا باسم `robots.txt` على نطاقه الجذري.[3]
+حتى إذا لم يكن الزائر مالكا للمستودع، يوفر GitReels زرا بنقرة واحدة لاقتراح إضافة المقطع عبر طلب سحب (pull request، وهو تعديل مقترح على GitHub).[2] يصل هذا الاقتراح إلى مالك المستودع، الذي يمكنه دمجه أو إغلاقه.[2]
 
-## المنظومة مفتوحة المصدر المرتبطة بـ GitReels
+## الفهرس العام والتصنيفات والمكتبة الشخصية في GitReels
 
-يُشار إلى GitReels في المستودع مفتوح المصدر `dr-jun/awesome-showreels` المنشور تحت رخصة MIT.[4] ويوفر ذلك المستودع مهارة وكيل لكل من Claude Code وCodex CLI وGemini CLI لتحويل مستودع أو ورقة بحثية أو علامة تجارية أو فكرة إلى مقطع تعريفي MP4 منسق.[4]
+حتى 28 ديسمبر 2026، عرضت الصفحة الرئيسية لخدمة GitReels نحو 546 مقطعا حديثا، قابلة للفرز حسب العشوائي (Random)، والأحدث (Newest)، والأكثر نجوما (Most stars)، والأكثر مشاهدة (Most watched)، والاسم (Name).[1]
 
-يظهر GitReels مباشرة داخل ملف README الخاص بـ `dr-jun/awesome-showreels` عبر مقطع وشارة مضمنين، وله صفحة عامة مقابلة على gitreels.com.[2][4] واعتبارا من 2026-12-10، لا تفصح الصفحات العامة لـ GitReels عن خطط الأسعار أو عدد المستخدمين النشطين شهريا أو زمن التصيير الداخلي أو تفاصيل البنية التحتية للخادم.[1]
+يتتبع GitReels المستودعات التي تضع مقطعا داخل ملف README الخاص بها ويصنفها حسب المشاهدات الأسبوعية وإجمالي المشاهدات منذ البداية.[3][5] وفي كل يوم جمعة، تحصل المستودعات العشرة الأولى في التصنيف على شارة "Reel of the Week" (مقطع الأسبوع).[3][5] كما يمكن للزوار جمع المقاطع المحفوظة أو التي نالت إعجابهم في مجلدات داخل صفحة المكتبة (`Library`)؛ وبدون تسجيل الدخول، تظل تلك المكتبة مخزنة في المتصفح الحالي فقط، بينما يؤدي تسجيل الدخول عبر GitHub إلى مزامنتها عبر الأجهزة.[5]
+
+## الإعلانات في GitReels وأداة awesome-showreels
+
+تبيع خدمة GitReels إعلانات نصية متناوبة مقابل 29 دولارا في الأسبوع قبل الضريبة، تتم معالجتها عبر Polar، موزعة على ما يصل إلى ست مساحات للرعاة توضع بجانب الصفحات على الشاشات العريضة وتحت ملف README في صفحات المقاطع.[6] وفي 28 ديسمبر 2026، أفادت صفحة الإعلانات بوجود 3,661 زائرا منذ 10 ديسمبر 2026 (وهو رقم ذكره الموقع نفسه).[6]
+
+يشير رابط "How reels are made" (كيف تصنع المقاطع) في الموقع إلى مستودع GitHub المسمى `dr-jun/awesome-showreels`.[1][4] وتعد `awesome-showreels`، الصادرة بموجب رخصة MIT، مهارة وكيل ذكي (agent skill) لأدوات Claude Code و Codex CLI و Gemini CLI تحول المستودع أو الورقة البحثية أو الفكرة إلى مقطع عرض مرئي (showreel) بصيغة MP4.[4]
 
 ## الأسئلة الشائعة
 
-### كيف ينشئ المستخدم مقطعا على GitReels؟
+### ما هي خدمة GitReels؟
 
-يستبدل المستخدم كلمة "hub" بكلمة "reels" في رابط مستودع GitHub ليصبح github.com/owner/repo هو gitreels.com/owner/repo. بعد ذلك يقرأ GitReels ملف README الخاص بالمستودع باستخدام Claude وينتج مقطع رسوم متحركة مدته 20 ثانية. [1]
+GitReels (gitreels.com) هي خدمة ويب تنشئ مقاطع فيديو تعريفية متحركة مدتها 20 ثانية (reels) لمستودعات GitHub عن طريق جعل Claude يقرأ ملف README الخاص بكل مستودع. وهي تدعم واجهات باللغات الإنجليزية والكورية والصينية. [1]
 
-### ما الأصول التي يوفرها GitReels لملف README على GitHub؟
+### كيف أصنع مقطعا لمستودعي على GitHub؟
 
-يوفر GitReels مقطع رسوم متحركة مدته 20 ثانية منسقا لأعلى ملف README، ومعاينة بصيغة WebP، ومقتطفات شارات README مثل "Made with GitReels" و"Reel of the Week". [1]
+استبدل "hub" بكلمة "reels" في عنوان URL الخاص بالمستودع بحيث يصبح github.com/owner/repo على الشكل gitreels.com/owner/repo. إذا لم يكن هناك مقطع موجود بعد، فسجل الدخول عبر GitHub لتوليد واحد، أو ارفع مقطعا صنعته بنفسك إذا كنت تملك المستودع. [1][2][3]
 
-### ما اللغات وخيارات الفرز التي تدعمها مكتبة GitReels؟
+### هل أحتاج إلى تسجيل الدخول؟
 
-اعتبارا من 2026-12-10، يوفر GitReels خيارات واجهة بالإنجليزية والكورية والصينية، ومكتبة عامة قابلة للبحث تضم 495 مقطعا يمكن فرزها حسب عشوائي، والأحدث، والأكثر نجوما، والأكثر مشاهدة، والاسم. [1]
+لا يتطلب تصفح المقاطع الموجودة تسجيل الدخول، ويمكن الاحتفاظ بالمقاطع المحفوظة أو التي نالت إعجابك محليا في المتصفح. يلزم تسجيل الدخول عبر GitHub لتوليد مقطع لمستودع يفتقر إليه، أو رفع مقطعك الخاص، أو إرسال اقتراحات طلبات السحب (pull requests)، أو مزامنة مكتبتك عبر الأجهزة. [2][3][5]
 
-### ما علاقة GitReels بمستودع awesome-showreels؟
+### هل يمكنني تنزيل المقطع كملف فيديو؟
 
-المستودع dr-jun/awesome-showreels المرخص تحت رخصة MIT هو مهارة وكيل لـ Claude Code وCodex CLI وGemini CLI تنشئ مقاطع تعريفية MP4 منسقة وتضمن مقطعا وشارة من GitReels في ملف README الخاص بها. [2][4]
+نعم. توفر صفحات المقاطع إمكانية التنزيل بصيغتي WebP (صورة متحركة) و MP4 (فيديو)، وتحتفظ بإصدارات متعددة من مقطع المستودع (مثل v1 إلى v4). [2]
+
+### كيف أضيف مقطعا إلى ملف README لا أملكه؟
+
+في صفحة المقطع، انسخ مقتطف GitHub HTML أو Markdown، أو استخدم زر الاقتراح بنقرة واحدة لإرسال طلب سحب (pull request، أي تغيير مقترح على GitHub) إلى مالك المستودع. يمكن للمالك قبوله ودمجه أو إغلاقه. [2]
+
+### ما هي شارة Reel of the Week؟
+
+يصنف GitReels المستودعات التي تضمن مقطعا في ملف README الخاص بها حسب المشاهدات الأسبوعية. وفي كل يوم جمعة، تحصل المستودعات العشرة الأولى على شارة "Reel of the Week" (مقطع الأسبوع). [2][3][5]
 
 ## جمل قابلة للاقتباس
 
-- يحول GitReels مستودع GitHub إلى مقطع رسوم متحركة مدته 20 ثانية عند استبدال "hub" بكلمة "reels" في رابط المستودع. [1]
-- يستخدم GitReels نموذج Claude لقراءة ملف README الخاص بالمستودع وتوليد ملخص بصري يوضح ماهية المشروع وأهميته. [1]
-- يوفر GitReels معاينات WebP ومقتطفات شارات README تشمل "Made with GitReels" و"Reel of the Week". [1]
-- اعتبارا من 2026-12-10، يعرض GitReels مكتبة عامة قابلة للبحث تضم 495 مقطعا جديدا مع خيارات واجهة بالإنجليزية والكورية والصينية. [1]
-- يشير المستودع المرخص تحت رخصة MIT المسمى dr-jun/awesome-showreels إلى GitReels عبر تضمين مقطع وشارة من GitReels في ملف README الخاص به. [2][4]
+- تنشئ خدمة GitReels (gitreels.com) مقاطع تعريفية متحركة مدتها 20 ثانية لمستودعات GitHub عن طريق جعل Claude يقرأ ملف README. [1]
+- يؤدي تغيير "hub" إلى "reels" في عنوان GitHub (من github.com/owner/repo إلى gitreels.com/owner/repo) إلى فتح صفحة المقطع الخاصة بالمستودع، ويلزم تسجيل الدخول عبر GitHub لتوليد مقطع جديد عند عدم وجوده. [1][3]
+- توفر خدمة GitReels تنزيلات بصيغتي WebP و MP4 وتحتفظ بإصدارات متعددة من المقاطع لكل مستودع، مثل الإصدارات من v1 إلى v4 في dr-jun/awesome-showreels. [2]
+- توفر خدمة GitReels مقتطفات README قابلة للنسخ بصيغتي GitHub HTML و Markdown، وآلية لاقتراح طلب سحب (pull request) بنقرة واحدة للمساهمين الذين لا يملكون المستودع. [2]
+- حتى 28 ديسمبر 2026، عرضت الصفحة الرئيسية لخدمة GitReels نحو 546 مقطعا حديثا، قابلة للفرز حسب العشوائي، والأحدث، والأكثر نجوما، والأكثر مشاهدة، والاسم. [1]
+- تصنف خدمة GitReels المستودعات التي تضمن مقاطع في ملف README الخاص بها حسب المشاهدات الأسبوعية وتمنح شارة Reel of the Week للمراكز العشرة الأولى كل يوم جمعة. [3][5]
+- تبيع خدمة GitReels إعلانات نصية متناوبة مقابل 29 دولارا في الأسبوع قبل الضريبة عبر Polar، وأعلنت عن 3,661 زائرا منذ 10 ديسمبر 2026 على صفحة الإعلانات الخاصة بها. [6]
+- تربط خدمة GitReels رابط "How reels are made" بالمستودع المرخص بموجب رخصة MIT والمسمى dr-jun/awesome-showreels، وهو مهارة لأدوات Claude Code و Codex CLI و Gemini CLI تنشئ مقاطع عرض مرئية (showreels) بصيغة MP4. [1][4]
 
 ## المصادر
 
-1. GitReels official homepage. GitReels. https://gitreels.com/ (تم التحقق 2026-12-10; tier 3: official site)
-2. GitReels sample reel page for dr-jun/awesome-showreels. GitReels. https://gitreels.com/dr-jun/awesome-showreels (تم التحقق 2026-12-10; tier 3: official site)
-3. GitReels robots.txt crawler policy. GitReels. https://gitreels.com/robots.txt (تم التحقق 2026-12-10; tier 3: official site)
-4. dr-jun/awesome-showreels GitHub repository. GitHub. https://github.com/dr-jun/awesome-showreels (تم التحقق 2026-12-10; tier 3: official site)
+1. GitReels: any GitHub repo, a 20-second reel. GitReels. https://gitreels.com/ (تم التحقق 2026-12-28; tier 3: official site)
+2. dr-jun/awesome-showreels · GitReels. GitReels. https://gitreels.com/dr-jun/awesome-showreels (تم التحقق 2026-12-28; tier 3: official site)
+3. expo/expo · GitReels. GitReels. https://gitreels.com/expo/expo (تم التحقق 2026-12-28; tier 3: official site)
+4. GitHub - dr-jun/awesome-showreels: Agent skill for Claude Code, Codex & Gemini CLI that turns any repo, paper, or idea into a styled MP4 showreel.. GitHub. https://github.com/dr-jun/awesome-showreels (تم التحقق 2026-12-28; tier 3: official site)
+5. Your library · GitReels. GitReels. https://gitreels.com/library (تم التحقق 2026-12-28; tier 3: official site)
+6. Advertise on GitReels · GitReels. GitReels. https://gitreels.com/advertise (تم التحقق 2026-12-28; tier 3: official site)
+7. GitReels robots.txt. GitReels. https://gitreels.com/robots.txt (تم التحقق 2026-12-28; tier 3: official site)
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "GitReels." الإصدار e01bbba6, 2026-12-10. https://mimirwiki.com/ar/wiki/gitreels
+Mimirwiki. "GitReels." الإصدار b1fb662f, 2026-12-28. https://mimirwiki.com/ar/wiki/gitreels
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/gitreels](https://mimirwiki.com/ar/wiki/gitreels)

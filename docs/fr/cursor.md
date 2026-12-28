@@ -1,13 +1,13 @@
 ---
-title: "Cursor"
-subtitle: "Agent de codage IA et environnement de développement logiciel créé par Anysphere, Inc. et inclus dans The X Subscription"
+title: "Grok Build (anciennement Cursor)"
+subtitle: "Application de codage assisté par IA de SpaceX, appelée Cursor jusqu'en novembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/cursor
 language: fr
 page_class: entity
-revision_sha256: d6d6ce01caef96570133e2e5e4e6adf0ce9905a42198946d56490c83ced05e9d
-date_modified: 2026-11-25
+revision_sha256: 95d2b74b8a03bdf5e564c17fe90c0ad81bc7fe7e760d56d8bd0a6fa20c17a61f
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 9
+source_count: 12
 alternates:
   md: https://mimirwiki.com/fr/wiki/cursor.md
   txt: https://mimirwiki.com/fr/wiki/cursor.txt
@@ -29,211 +29,143 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/fr/wiki/cursor](https://mimirwiki.com/fr/wiki/cursor)
 
-# Cursor
+# Grok Build (anciennement Cursor)
 
-> Cursor est un agent de codage IA et un environnement de développement créé par Anysphere, Inc., fondée en 2022. En juin 2026, SpaceX a accepté d'acquérir Cursor pour 60 milliards de dollars en actions. Au 2026-11-23, Cursor est vendu via The X Subscription, entre 0 et 200 dollars par mois, et prend en charge Agent, les complétions Tab, les Cloud Agents, Rules, Skills, MCP, la CLI et plusieurs fournisseurs de modèles.
+> Cursor s'appelle désormais Grok Build. L'application de codage par IA a changé de nom le 30 novembre 2026, après la finalisation du rachat de Cursor par SpaceX le 14 août 2026. L'éditeur de code, les discussions avec les agents et les modèles d'autres entreprises fonctionnent toujours comme auparavant. Au 28 décembre 2026, les forfaits coûtent 0 $ (Free), 8 $ (Plus), 30 $ (Premium), 100 $ (Super) et 200 $ (Ultra) par mois. Les abonnés aux anciens forfaits Cursor, comme Pro à 20 $ par mois, les conservent jusqu'à ce qu'ils en changent ou résilient. Dans Slack, GitHub, Linear et Jira, les équipes mentionnent désormais @Build au lieu de @Cursor.
 
-Cursor est un agent de codage IA et un environnement de développement logiciel développé par Anysphere, Inc. pour comprendre des bases de code, planifier et développer des fonctionnalités, déboguer et relire des modifications de code. Fondée en 2022 sous le nom d'Anysphere, la start-up a accepté en juin 2026 d'être rachetée par SpaceX pour une transaction en actions d'une valeur de 60 milliards de dollars, après la fusion antérieure de SpaceX avec xAI. Au 2026-11-23, Cursor est distribué dans le cadre de The X Subscription par X Subscription Corp., avec les formules Gratuite, Plus (8 $/mois), Premium (30 $/mois), Super (100 $/mois), Ultra (200 $/mois), Teams (de 30 à 200 $ par siège/mois) et Enterprise sur mesure, les formules historiques de Cursor restant actives pour les anciens abonnés. Cursor fonctionne via un IDE de bureau intégré, une fenêtre Agents dédiée, une interface en ligne de commande (CLI), le web et iOS, et prend en charge les modèles propriétaires Grok et Composer ainsi que des modèles tiers d'OpenAI, d'Anthropic et de Google.
+Grok Build est un outil de codage assisté par intelligence artificielle (IA) de SpaceX qui s'appelait Cursor jusqu'au 30 novembre 2026. Les agents IA intégrés à son application de bureau et à son outil en terminal écrivent, corrigent et révisent du code logiciel. Anysphere, une entreprise fondée en 2022, a créé Cursor, et SpaceX a finalisé son rachat le 14 août 2026.
 
-**Aussi connu sous le nom de:** Cursor IDE, Éditeur Cursor, Anysphere Cursor
+**Aussi connu sous le nom de:** Cursor, 커서, Cursor AI, Grok Build, Grok Build TUI
 
 ## Faits clés
 
-- **Éditeur:** Anysphere, Inc. [9]
-- **Accord d'acquisition par SpaceX:** 60 milliards de dollars en actions, rapporté le 2026-06-16 [1]
-- **Prix des formules individuelles:** Gratuite (0 $), Plus (8 $/mois), Premium (30 $/mois), Super (100 $/mois), Ultra (200 $/mois) (au 2026-11-23) [5]
-- **Prix des formules Teams:** 30, 100 ou 200 $ par siège/mois (au 2026-11-23) [5]
-- **Certifications de sécurité:** SOC 2 Type II, ISO/IEC 27001:2022, ISO/IEC 42001:2023, AIUC-1 (au 2026-11-23) [8]
+- **Renommé en Grok Build:** 2026-11-30 (fusion de SpaceXSI et Cursor) (au 2026-11-30) [1]
+- **Acquisition par SpaceX finalisée:** 2026-08-14 (accord en actions de 60 Md$ annoncé le 16 juin) (au 2026-08-14) [3]
+- **Forfaits individuels (2026-12-28):** Free 0 $, Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $/mois (au 2026-12-28) [4]
+- **Teams / Enterprise:** Teams 30 $, 100 $ ou 200 $/poste/mois ; Enterprise sur mesure (au 2026-12-28) [5]
+- **Changement de mention de chat:** @Build remplace @Cursor (depuis le 2026-12-07) (au 2026-12-07) [1]
 
 ## Informations de base
 
-- **Éditeur:** Anysphere, Inc. [9]
-- **Fondation:** 2022 (sous le nom d'Anysphere) [1]
-- **Accord d'acquisition:** SpaceX, 60 milliards de dollars en actions (rapporté le 2026-06-16, clôture prévue au T3 2026) [1]
-- **Distributeur de l'abonnement:** X Subscription Corp. (The X Subscription) (au 2026-11-23) [4]
-- **Surfaces prises en charge:** Éditeur, fenêtre Agents, CLI, SDK Cursor, application iOS (au 2026-11-23) [6]
-- **Personnalisation:** Plugins, Rules, Skills, Subagents, Hooks, MCP (au 2026-11-23) [3]
-- **Modèles Cursor inclus:** Grok 4.7, Grok 4.6, Grok 4.5, Composer 2.5 (au 2026-11-23) [5]
-- **Formules individuelles:** Gratuite (0 $), Plus (8 $/mois), Premium (30 $/mois), Super (100 $/mois), Ultra (200 $/mois) (au 2026-11-23) [5]
-- **Teams et Enterprise:** Teams (30, 100 ou 200 $/siège/mois) ; Enterprise (sur mesure) (au 2026-11-23) [5]
-- **ARR rapporté (juin 2025):** Plus de 500 millions de dollars (selon Bloomberg et TechCrunch) (au 2025-06-05) [2]
-- **Certifications de sécurité:** AIUC-1, ISO/IEC 27001:2022, ISO/IEC 42001:2023, SOC 2 Type II (au 2026-11-23) [8]
-- **Site officiel:** cursor.com [9]
+- **Nom actuel:** Grok Build [1]
+- **Ancien nom:** Cursor (développé par Anysphere, fondée en 2022) [12]
+- **Propriétaire:** SpaceX (acquisition finalisée le 2026-08-14) [3]
+- **Date de renommage:** 2026-11-30 [1]
+- **Produits:** Application de bureau Grok Build, Grok Build TUI, Web, mobile [1]
+- **Tarification individuelle:** Free 0 $, Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $/mois (au 2026-12-28) [4]
+- **Tarification Teams:** 30 $, 100 $ ou 200 $ par poste/mois (plus Enterprise sur mesure) (au 2026-12-28) [5]
+- **Modèles propriétaires:** Grok 4.7, Grok 4.6, Grok 4.5, Composer 2.5 (au 2026-12-28) [5]
+- **Modèles tiers:** Anthropic, Google et modèles ouverts (Premium+ facturés séparément) (au 2026-12-28) [5]
+- **URL de documentation / tarifs:** docs.grok.com/build et grok.com/pricing [4]
 
-## Fonctionnalités, personnalisation et interfaces de Cursor
+## Pourquoi Cursor est devenu Grok Build
 
-Cursor est documenté par Anysphere, Inc. comme un agent de codage destiné à la création de logiciels, avec des usages incluant le traçage et la compréhension des dépôts, le cadrage et l'implémentation de fonctionnalités avec le mode Plan, la reproduction et la correction de bogues, l'inspection des diffs et l'exécution de vérifications avant fusion, ainsi que la connexion à des outils de développement externes.[3] Dès la formule gratuite, Cursor donne un accès limité à Agent, Chat et aux complétions Tab, en utilisant les modèles propres de Cursor.[6]
+Le 30 novembre 2026, SpaceXSI et Cursor ont unifié leurs outils de codage assisté par IA sous un seul nom : Grok Build.[1][2] Ce changement a suivi le rachat de Cursor par SpaceX, finalisé le 14 août.[3][9][10]
 
-L'interface Agent de Cursor couvre un IDE de bureau, une fenêtre Agents dédiée, un client web, Cursor pour iOS et une interface en ligne de commande (CLI).[3][6][7] Au 2026-11-23, la documentation Agent couvre Projects, Agent Review, Planning, Prompting, Voice Chat, Debugging, Design Mode, Tools et Security, tandis que la documentation de la CLI couvre Shell Mode, ACP et l'exécution Headless ou CI.[3] Cursor publie également un SDK Cursor pour les intégrations TypeScript, Python et Bridge.[3]
+Cursor est devenu l'application de bureau Grok Build, associée à l'outil en terminal Grok Build (TUI, une interface textuelle intégrée à la ligne de commande du développeur).[1][6] Sous la marque unifiée [Grok](https://mimirwiki.com/fr/wiki/grok), Grok désigne l'assistant conversationnel généraliste, Grok Build est l'application de codage, Grok Bot prend en charge le travail intellectuel, Grok API couvre les outils vocaux et d'image, et Grok Origin est le service d'hébergement de dépôts de code.[1] L'éditeur de code principal, les discussions avec les agents et la prise en charge des modèles tiers restent disponibles comme auparavant.[1][2]
 
-Cursor organise la personnalisation des workflows selon six mécanismes documentés : Plugins, Rules, Skills, Subagents, Hooks et serveurs [Model Context Protocol](https://mimirwiki.com/fr/wiki/model-context-protocol) (MCP).[3] Sur les formules Teams et Enterprise, les organisations reçoivent également une marketplace d'équipe pour distribuer des règles, des skills et des plugins internes.[4][5]
+## Fonctionnalités de Grok Build sur ordinateur, terminal et dans le cloud
 
-La section Integrations de la documentation de Cursor répertorie GitHub, GitLab, Azure DevOps, Bitbucket, JetBrains, Xcode, Slack, Microsoft Teams, Jira, Linear, Notion, Tailscale et Deeplinks.[3]
+Lors de la version du 30 novembre 2026, l'application de bureau a introduit une fenêtre des agents réécrite (Agents Window, l'écran principal permettant d'exécuter des agents de codage en parallèle), détachée de l'ancienne architecture interne de l'éditeur basée sur VS Code.[1] Selon l'entreprise, cette nouvelle fenêtre des agents consomme moins de mémoire et est trois fois plus réactive.[1]
 
-## Cloud Agents de Cursor, Origin, Agent SDK et Voice Chat
+- **Bureau et Web :** Prend en charge l'exécution simultanée de nombreux agents de codage, l'édition de code, la saisie semi-automatique Tab et un accès Web reposant sur la même base technique.[1][5]
+- **Terminal (`Grok Build TUI`) :** S'exécute via la commande `grok` sur macOS, Linux et Windows, intégrant l'environnement d'exécution d'agents (agent harness) de Cursor, la prise en charge des modèles d'[Anthropic](https://mimirwiki.com/fr/wiki/anthropic), de Google et des modèles ouverts, la messagerie entre agents, une mémoire dynamique d'une session à l'autre, le pilotage à distance depuis un mobile, ainsi que des commandes permettant d'importer les paramètres de [Claude](https://mimirwiki.com/fr/wiki/claude) Code (`/import-claude`) ou de reprendre d'anciennes sessions Claude Code et Codex.[1][6]
+- **Cloud et automatisation :** Les forfaits payants supérieurs à Plus incluent les agents cloud (Cloud Agents), les automatisations (Automations), les revues de code Bugbot et l'hébergement de code, tandis que les automatisations en ligne de commande et par API continuent de fonctionner comme avant.[1][5] Depuis le 7 décembre 2026, plusieurs membres d'une équipe peuvent piloter le même agent cloud depuis Slack, Microsoft Teams ou GitHub.[8] Les paramètres importés depuis Claude Code incluent les connexions à des outils externes via le [Model Context Protocol](https://mimirwiki.com/fr/wiki/model-context-protocol) (MCP).[1]
 
-Cursor inclut les Cloud Agents, les Automations, l'hébergement de code Origin et les revues de code IA Bugbot à partir de la formule Premium.[4][5] Au 2026-11-23, la documentation des Cloud Agents couvre la configuration des environnements, les builds, les applications, les automations, Bugbot, la revue de sécurité, la remédiation des vulnérabilités, le routage et l'approbation des pull requests, les déploiements progressifs, l'accès mobile, les machines auto-hébergées et une API.[3] Origin fournit l'hébergement de dépôts avec une CLI, la mise en miroir GitHub, CloneKit en CI, les pull requests, les Code Tours, la navigation et la recherche dans les dépôts, ainsi que des politiques d'accès.[3]
+## Modèles et tarifs de Grok Build au 28 décembre 2026
 
-Entre octobre et novembre 2026, Cursor a publié les ajouts de plateforme suivants dans son journal des modifications.[7]
+Grok Build est commercialisé au sein d'un abonnement unique regroupant Grok Chat, Grok Build, Grok Bot et les avantages X (les prix s'entendent hors taxes).[4][5] Les modèles propriétaires (`Grok 4.7`, `Grok 4.6`, `Grok 4.5` et `Composer 2.5`) puisent dans un quota d'utilisation hebdomadaire partagé, tandis que les modèles tiers, dont Claude et [Google Gemini](https://mimirwiki.com/fr/wiki/google-gemini), sont accessibles à partir du forfait Premium et facturés séparément au tarif public de l'API sur un crédit prépayé.[5][7]
 
-- **Origin App Marketplace (13 octobre 2026)** : lancée avec plus de 20 intégrations et des soumissions publiques d'applications, couvrant les déploiements ([Cloudflare](https://mimirwiki.com/fr/wiki/cloudflare), Netlify, Render, Spacelift, Vercel), la CI (Buildkite, CircleCI, CloudBees, Depot, EngFlow, Namespace, RWX), la revue de code (CodeRabbit, Greptile, Tenki), la sécurité (Artemis Security, Semgrep, Socket Security, Upwind), la supervision (Sentry) et la gestion de projet (Linear). Les applications Origin s'authentifient avec un JWT d'application et des jetons d'accès d'installation, reçoivent des événements webhook et écrivent des check runs, des commentaires de pull request et des revues.[7]
-- **Cloud Agent Canvases et API Environments (16 octobre 2026)** : ajout de Canvases interactifs partageables créés par les cloud agents, lancement en bêta de l'API Environments pour la gestion programmatique des environnements cloud des agents, extension de la capacité des environnements jusqu'à 300 dépôts et accélération par 5 du chargement des grands environnements.[7]
-- **Agent SDK (20 octobre 2026)** : disponibilité générale permettant de définir des agents sous forme de dossiers de code contenant `instructions.md` pour les prompts, `tools/` pour les actions typées, `skills/` pour les procédures à la demande, `mcp-connections/` pour les outils de serveurs MCP et `channels/` pour les déclencheurs issus de GitHub, GitLab, Bitbucket, Slack, des webhooks et des planifications cron. Le SDK fournit une configuration locale et des playgrounds (`npx @cursor/agent-sdk init`, `agent-sdk dev`), la validation (`agent-sdk validate`), l'évaluation et le rejeu des webhooks de pull request (`agent-sdk eval`, `agent-sdk github replay`), des modèles (agent de revue de sécurité, approbateur de politique de propriétaires, correcteur automatique de PR, trieur Linear ou Jira) et le déploiement (`agent-sdk deploy`) vers l'infrastructure de Cursor ou une infrastructure auto-hébergée.[7]
-- **Live Apps (5 novembre 2026)** : disponibles sur toutes les formules payantes où les cloud agents sont activés. Un cloud agent génère une application web à partir d'un dépôt Cursor Origin ou GitHub, nouveau ou existant, provisionne une base Postgres si nécessaire, place l'authentification derrière Cursor SSO, exécute des contrôles de sécurité déterministes et agentiques pour détecter des problèmes tels que des identifiants exposés, puis déploie l'application vers une URL choisie. Les administrateurs d'équipe peuvent inspecter toutes les applications et tous les secrets, ajouter des règles de sécurité personnalisées, approuver les publications bloquées ou dépublier des applications. Les utilisateurs individuels peuvent partager leurs applications publiquement et provisionner des clés API Cursor pour des scripts ou Grok Bot.[7]
-
-Le 6 novembre 2026, Cursor a ajouté Voice Chat avec les coding agents dans la fenêtre Agents, l'IDE, le web et Cursor pour iOS, y compris l'activation via Siri (`« Hey Siri, call Cursor »`) et les commandes Live Activity sur l'écran verrouillé d'iOS.[7] Voice Chat fonctionne avec Grok Voice, avec des voix sélectionnables dont Ara, Eve, Leo, Rex et Sal, et sans conservation des données lorsque Privacy Mode est activé.[7] Voice Chat assure une conversation vocale bidirectionnelle et est distinct de la dictée vocale vers texte (anciennement Voice Mode, activée dans l'IDE avec `Cmd+Shift+Space`).[7]
-
-## Modèles pris en charge par Cursor et Cursor Router
-
-Cursor prend en charge des modèles d'[OpenAI](https://mimirwiki.com/fr/wiki/openai), d'[Anthropic](https://mimirwiki.com/fr/wiki/anthropic), de Google, de SpaceXSI et d'autres fournisseurs. Au 2026-11-23, ils se répartissent entre les modèles propriétaires de Cursor, couverts par le pool hebdomadaire d'usage d'un abonnement, et les modèles tiers facturés au tarif public de l'API à partir de crédits prépayés.[3][5] L'option de résidence régionale des données ajoute une majoration de 10 % sur les tarifs des modèles éligibles.[5]
-
-Le pool propriétaire de Cursor couvre [Grok](https://mimirwiki.com/fr/wiki/grok) 4.7, Grok 4.6, Grok 4.5 et Composer 2.5.[5] Lorsque l'usage dépasse le pool hebdomadaire, les tarifs suivants par million de jetons s'appliquent au 2026-11-23.[3][5]
-
-| Modèle Cursor | Contexte par défaut / max | Entrée standard / lecture du cache / sortie (par 1M de jetons) | Entrée / lecture du cache / sortie en mode rapide (par 1M de jetons) | Résidence des données aux États-Unis |
+| Forfait | Prix mensuel | Prix annuel | Quota d'utilisation | Modèles tiers |
 | --- | --- | --- | --- | --- |
-| Grok 4.7 | 256k / 500k | $2 / $0.5 / $6 (500k : $4 / $1 / $12) | $4 / $1 / $12 (500k en mode rapide : $6 / $1.5 / $18) | Oui |
-| Grok 4.6 | 256k / - | $2 / $0.5 / $6 | $4 / $1 / $12 | Oui |
-| Grok 4.5 | 256k / - | $2 / $0.5 / $6 | $4 / $1 / $18 | Oui |
-| Composer 2.5 | 200k / - | $0.5 / $0.2 / $2.5 | $3 / $0.5 / $15 | Oui |
+| Free | 0 $ | - | Limité (modèles Grok et Composer) | Non inclus |
+| Plus | 8 $ | 80 $ | Base | Non inclus |
+| Premium | 30 $ | 300 $ | 4x Plus | Facturés séparément (tarif public de l'API) |
+| Super | 100 $ | 1 000 $ | 15x Plus | Facturés séparément (tarif public de l'API) |
+| Ultra | 200 $ | 2 000 $ | 50x Plus | Facturés séparément (tarif public de l'API) |
+| Teams | 30 $, 100 $ ou 200 $ par poste | - | Correspond au niveau du poste | Facturés séparément |
+| Enterprise | Sur mesure | Sur mesure | Mutualisé entre Grok et Grok Build | Facturés séparément |
 
-Les modèles tiers ne sont pas disponibles sur les formules Free et Plus. Ils sont proposés à partir de la formule Premium au tarif public de l'API, dès la première requête.[5] Au 2026-11-23, la documentation de Cursor répertorie les modèles tiers suivants, dont [Claude](https://mimirwiki.com/fr/wiki/claude), GPT-5.6 et les modèles [Google Gemini](https://mimirwiki.com/fr/wiki/google-gemini), avec leurs prix par million de jetons.[3][5]
+Avec le forfait Free, les utilisateurs disposent d'un accès limité aux fonctions Agent, Chat et saisie semi-automatique Tab avec les modèles Grok et Composer.[5] Le forfait Plus exclut Auto, Cloud Agents, Automations, Bugbot, Origin et les modèles tiers.[5]
 
-| Modèle tiers | Contexte par défaut / max | Entrée | Écriture du cache | Lecture du cache | Sortie | Résidence des données aux États-Unis |
-| --- | --- | --- | --- | --- | --- | --- |
-| Claude Fable 5.2 | 300k / 1M | $8 | $10 | $0.2 | $40 | Oui |
-| Claude Opus 5.5 | 300k / 1M | $4 | $5 | $0.2 | $20 | Oui |
-| Claude Sonnet 5.5 | 200k / 1M | $2 | $2.5 | $0.1 | $10 | Oui |
-| Claude Haiku 5.5 | 300k / 1M | $0.1 | $0.125 | $0.01 | $0.5 | Oui |
-| GPT-5.6 Sol | 272k / 1M | $4 | $5 | $0.4 | $20 | Oui |
-| GPT-5.6 Terra | 272k / 1M | $2 | $2.5 | $0.2 | $12 | Oui |
-| GPT-5.6 Luna | 272k / 1M | $0.2 | $0.25 | $0.02 | $1.2 | Oui |
-| Gemini 4 Neon | 200k / 1M | $3 | - | $0.15 | $15 | Oui |
-| Gemini 4 Carbon | 200k / 1M | $2 | - | $0.1 | $10 | Oui |
-| Gemini 4 Argon | 200k / 1M | $2 | - | $0.1 | $10 | Oui |
-| Gemini 4 Hydrogen | 200k / 1M | $1.5 | - | $0.075 | $7.5 | Oui |
-| Gemini 3.1 Pro | 200k / 1M | $2 | - | $0.2 | $12 | Non |
-| Gemini 3.8 Flash | 200k / 1M | $0.75 | - | $0.075 | $3.75 | Oui |
-| Muse Wonder | 300k / 1M | $4 | - | $0.2 | $20 | Non |
+## Ce que les anciens utilisateurs de Cursor doivent savoir
 
-La fonctionnalité Auto de Cursor répartit la sélection des modèles en trois modes via Cursor Router : Cost, Balance et Intelligence.[5][6] Les formules individuelles prennent en charge le mode Cost (successeur du mode Auto antérieur), qui facture une requête comme une requête de modèle Cursor sur le pool hebdomadaire, quel que soit le modèle qui la traite.[5][6] Cursor indique que Cursor Router, qui fournit les modes Balance et Intelligence, sera lancé pour les formules Teams et Enterprise dans la fenêtre Agents, l'éditeur, la CLI, le SDK Cursor et l'application iOS. Les équipes Enterprise démarreront avec cette option désactivée jusqu'à ce qu'un administrateur l'active. Les routages vers des modèles Cursor puisent dans le pool hebdomadaire, tandis que les routages vers des modèles tiers sont facturés au tarif public de l'API à partir de crédits prépayés, plus le Cursor Token Rate lorsqu'il s'applique.[5][6]
+Les anciens utilisateurs de Cursor conservent les fonctionnalités existantes de leur éditeur de code, leurs sessions et leurs scripts d'automatisation, avec trois changements visibles.[1][5]
 
-## Formules Cursor, The X Subscription et tarification historique
+- **Nouvelle balise de mention (`@Build`) :** À compter du 7 décembre 2026, les équipes qui appellent l'agent de codage dans Slack, GitHub, Linear ou Jira doivent saisir `@Build` au lieu de `@Cursor`.[1][2]
+- **Nouvelles URL de documentation et de tarification :** Les anciens liens `cursor.com/docs` et `cursor.com/pricing` redirigent désormais vers `docs.grok.com/build` et `grok.com/pricing`.[4][5][6][7]
+- **Anciens forfaits Cursor :** Les forfaits commercialisés avant The X Subscription (tels que Pro à 20 $/mois et Pro+ à 60 $/mois) ne sont plus ouverts aux nouvelles inscriptions, mais les abonnés existants conservent leur forfait, leur tarif et leurs fonctionnalités jusqu'à ce qu'ils changent d'offre ou résilient.[5]
 
-Cursor est vendu dans le cadre de The X Subscription, un abonnement unique qui combine Grok, Cursor et X, distribué directement par X Subscription Corp. sans revendeur autorisé ni vendeur tiers.[4][5][6] Tous les prix publiés hors taxes applicables, telles que la TVA.[4][5] Au 2026-11-23, Cursor propose les formules suivantes dans The X Subscription.[4][5][6]
+## Histoire de Cursor et acquisition par SpaceX
 
-| Formule | Prix mensuel | Prix annuel | Pool hebdomadaire inclus | Modèles tiers |
-| --- | --- | --- | --- | --- |
-| Gratuite (Free) | $0 | - | Limité | Non disponibles |
-| Plus | $8 | $80 | De base | Non disponibles |
-| Premium | $30 | $300 | 4x Plus | Tarif public de l'API à partir de crédits prépayés |
-| Super | $100 | $1,000 | 15x Plus | Tarif public de l'API à partir de crédits prépayés |
-| Ultra | $200 | $2,000 | 50x Plus | Tarif public de l'API à partir de crédits prépayés |
-| Teams | $30, $100 ou $200 par siège | - | Correspond au palier du siège (4x à 50x Plus) | Tarif public de l'API plus Cursor Token Rate sur les modèles éligibles |
-| Enterprise | Sur mesure | Sur mesure | Mutualisé entre Grok et Cursor | Tarif public de l'API plus Cursor Token Rate sur les modèles éligibles |
+Cursor a vu le jour chez Anysphere, une entreprise fondée en 2022.[12] Le 5 juin 2025, TechCrunch a rapporté qu'Anysphere avait atteint une valorisation de 9,9 milliards de dollars et franchi le cap des 500 millions de dollars de revenus récurrents annualisés.[12]
 
-Chaque formule payante donne accès à un pool hebdomadaire renouvelable pour les modèles Cursor, partagé entre Agent dans l'éditeur, la CLI, les Cloud Agents, Grok Bot et les applications Grok (Chat, Imagine, Voice et Bot). L'accès à l'API Grok est inclus dans les formules payantes, mais facturé séparément aux tarifs standard des modèles.[4][5] Plus exécute les modèles Cursor avec des réglages fixes (mode rapide désactivé, effort moyen et Grok 4.7 avec une fenêtre de contexte de 256k). Il exclut Auto, les Cloud Agents, Automations, Bugbot, Origin, les modèles tiers et les clés API propres à l'utilisateur (BYOK).[5] Super ajoute un accès prioritaire aux modèles aux heures de pointe, et Ultra un accès anticipé aux nouveaux produits et modèles.[4][5] Lorsqu'un utilisateur épuise son pool hebdomadaire, Cursor ne réduit ni la qualité ni la vitesse des requêtes. L'utilisateur peut attendre la réinitialisation hebdomadaire, acheter des recharges de crédits prépayés (manuelles ou Auto Top-up avec un plafond de dépenses mensuel géré sur `grok.com/dashboard/billing`) ou passer à une formule supérieure.[5] Les formules en libre-service acceptent les principales cartes de crédit et de débit et permettent une résiliation jusqu'à 24 heures avant le renouvellement. Les mises à niveau prennent effet immédiatement et les rétrogradations à la fin de la période de facturation.[4][6]
-
-Les formules Teams permettent de mélanger les paliers de siège Premium, Super et Ultra au sein d'une même équipe (Plus n'est pas disponible pour les équipes). Elles ajoutent la facturation centralisée, les analyses d'usage, l'application de Privacy Mode à l'échelle de l'équipe, une conservation personnalisée des données de Chat, une marketplace d'équipe et le SSO SAML/OIDC.[4][5] Enterprise ajoute l'usage mutualisé, la facturation par facture, bon de commande ou virement, la gestion des sièges SCIM, des contrôles de dépenses granulaires, des limites au niveau des groupes, des journaux d'audit, des comptes de service, des contrôles réseau et MCP avancés, ainsi que le support prioritaire.[4][5] Sur les formules Teams et Enterprise, les requêtes éligibles vers des modèles tiers et l'usage BYOK entraînent un Cursor Token Rate de 0,25 $ par million de jetons (entrée, sortie et jetons en cache). Les formules individuelles, les modèles Cursor, les requêtes en mode Cost et les modèles tiers dont le prix de lecture du cache est strictement inférieur à 0,10 $ par million de jetons, sur tous les paliers tarifaires, en sont exemptés.[5]
-
-Cursor maintient également des formules historiques vendues avant The X Subscription pour les abonnés existants.[5][6] Ces formules sont fermées aux nouveaux clients. Elles se poursuivent sauf résiliation ou passage définitif à The X Subscription (qui annule l'abonnement historique avec un remboursement au prorata). Elles sont gérées via Stripe sur `cursor.com/dashboard/billing` et fournissent deux pools d'usage mensuels (Cursor Models et Other Models), avec facturation à la demande pour les requêtes supplémentaires.[5][6] Les anciennes formules à base de requêtes incluaient aussi le Max Mode pour des fenêtres de contexte étendues, facturé au tarif API du modèle majoré de 20 %.[5]
-
-| Formule historique Cursor | Prix | Formule équivalente dans The X Subscription |
-| --- | --- | --- |
-| Hobby | Gratuit | Free |
-| Start (Inde uniquement) | ₹649/mois (taxes comprises) | Plus |
-| Pro | 20 $/mois | Premium |
-| Pro+ | 60 $/mois | Super |
-| Ultra | 200 $/mois | Ultra |
-| Teams Standard | 40 $/utilisateur/mois | Teams (siège Premium) |
-| Teams Premium | 120 $/utilisateur/mois | Teams (siège Super) |
-
-## Sécurité, conformité et contrôles de confidentialité de Cursor
-
-Cursor publie son architecture de sécurité sur `cursor.com/security` (dernière mise à jour le 25 août 2026) et sa politique de confidentialité sur `cursor.com/privacy` (dernière mise à jour le 6 novembre 2026).[8][9] Au 2026-11-23, Cursor détient les certifications AIUC-1, ISO/IEC 27001:2022 et ISO/IEC 42001:2023, ainsi qu'une attestation SOC 2 Type II. Il met à disposition sur demande les certificats, rapports et une synthèse de test d'intrusion via `trust.cursor.com`, où il publie aussi la liste de ses sous-traitants.[4][8][9] Cursor s'engage à réaliser au moins un test d'intrusion annuel par un tiers.[8]
-
-Cursor indique que chaque sous-traitant fait l'objet d'une évaluation des risques fournisseurs et d'un réexamen annuel, que l'accès à l'infrastructure suit le principe du moindre privilège avec l'authentification multifacteur (MFA) et la surveillance des journaux, et que des listes de blocage de modèles sont appliquées afin que les requêtes ne soient jamais routées vers des modèles bloqués.[8] Cursor indique qu'il n'utilise ni n'exploite d'infrastructure en Chine et ne fait pas appel à des sociétés dont le siège est en Chine comme sous-traitants.[8] Les vulnérabilités signalées à `security-reports@cursor.com` sont accusées de réception dans un délai de cinq jours ouvrés, et les incidents de sécurité critiques sont communiqués par e-mail aux utilisateurs concernés.[8] Cursor utilise également Bugbot et les automations de Cloud Agent pour contribuer à la sécurité de sa propre base de code.[8]
-
-Cursor indique que Privacy Mode est accessible à tous, y compris aux utilisateurs gratuits, qu'il peut être activé par les utilisateurs dans leurs paramètres ou par un administrateur d'équipe ou d'entreprise, et que les nouveaux membres d'équipe héritent du paramètre de l'équipe.[4][8] Lorsque Privacy Mode est actif, Cursor indique que les données de code des utilisateurs ne servent pas à l'entraînement par Cursor ni par ses fournisseurs de modèles, grâce à des contrôles techniques et aux conditions contractuelles des fournisseurs, et que Voice Chat fonctionne sans conservation des données.[4][7][8] Selon la politique de confidentialité, Anysphere, Inc. couvre les comptes individuels, tandis que les comptes professionnels provisionnés par un employeur, lorsqu'Anysphere agit comme sous-traitant de données, sont régis par les contrats clients.[9] Anysphere indique que les Inputs et Suggestions ne servent pas à entraîner les modèles, sauf s'ils sont signalés pour une revue de sécurité, explicitement remontés comme retours ou explicitement approuvés par l'utilisateur. Anysphere indique aussi ne pas collecter sciemment de données génétiques, biométriques, de santé ou religieuses, et ne pas s'adresser aux utilisateurs de moins de 18 ans.[9] Les utilisateurs peuvent supprimer leur compte directement depuis le tableau de bord des paramètres.[8]
-
-Pour les déploiements organisationnels, Cursor documente le SSO SAML/OIDC, le provisionnement SCIM, la journalisation de conformité et d'audit, les comptes de service, le déploiement par gestion des appareils mobiles (MDM), le chiffrement des données et les clés de chiffrement gérées par le client (CMEK), les contrôles d'exécution automatique, de navigateur et de réseau, ainsi que les contrôles d'accès aux dépôts, aux modèles, aux serveurs MCP et à Grok Bot.[4][8]
-
-## Historique d'entreprise, financement et accord d'acquisition par SpaceX
-
-Cursor a été créé par Anysphere, Inc., fondée en 2022, qui a intégré l'accélérateur de start-ups d'[OpenAI](https://mimirwiki.com/fr/wiki/openai) en 2024.[1][9] Fin 2024, Anysphere a levé 100 millions de dollars sur la base d'une valorisation pré-money de 2,5 milliards de dollars.[2] Au début de 2025, OpenAI et d'autres acquéreurs potentiels ont approché Anysphere au sujet d'un rachat, et Anysphere a décliné ces offres.[2]
-
-Le chiffre d'affaires récurrent annualisé (ARR) d'Anysphere a été rapporté par TechCrunch à 300 millions de dollars à la mi-avril 2025, puis a dépassé 500 millions de dollars au 5 juin 2025, selon des sources citées par Bloomberg et TechCrunch.[2] Le 5 juin 2025, TechCrunch a rapporté qu'Anysphere avait clôturé une série C de 900 millions de dollars (sa troisième levée de fonds en un an) sur la base d'une valorisation de 9,9 milliards de dollars, menée par le fonds Thrive Capital avec la participation d'Andreessen Horowitz, Accel et DST Global.[1][2] À cette date, Cursor proposait un essai gratuit de deux semaines, converti en abonnement Pro à 20 $ par mois ou Business à 40 $ par mois, ainsi que de nouvelles licences entreprise.[2] Fin 2025, Anysphere a levé 2,3 milliards de dollars supplémentaires, et TechCrunch a évalué sa valorisation à environ 29 milliards de dollars avant l'annonce de l'accord avec SpaceX.[1]
-
-Au début de 2026, xAI a recruté deux dirigeants seniors de l'ingénierie de Cursor. En avril 2026, Business Insider a rapporté que xAI avait accepté de louer à Cursor de la capacité de centres de données.[1] Avant l'offre de rachat de SpaceX, Cursor était sur le point de boucler une levée de fonds de 2 milliards de dollars sur la base d'une valorisation de 50 milliards de dollars, auprès d'investisseurs dont Andreessen Horowitz, Thrive Capital et Nvidia.[1] En avril 2026, avant l'introduction en bourse initiale de SpaceX, SpaceX a annoncé un accord aux termes duquel elle acquerrait Cursor pour 60 milliards de dollars en actions, ou verserait des indemnités de rupture de 10 milliards de dollars si la transaction n'aboutissait pas.[1]
-
-Le 16 juin 2026, quelques jours après l'introduction en bourse de SpaceX à 135 dollars par action et à la suite de la fusion antérieure de SpaceX avec xAI en 2026, TechCrunch a rapporté que SpaceX avait accepté d'acquérir Cursor pour 60 milliards de dollars en actions. SpaceX a indiqué que la transaction devait être finalisée au troisième trimestre 2026.[1] Au 2026-11-23, le site web et la documentation publics de Cursor présentent Cursor comme intégré à The X Subscription, vendu par X Subscription Corp. aux côtés de [Grok](https://mimirwiki.com/fr/wiki/grok) et de X. Ils renvoient vers les conditions d'abonnement SpaceXSI et citent SpaceXSI parmi les fournisseurs de modèles, tout en conservant la mention `Anysphere, Inc.` dans la notice de copyright du site et dans la politique de confidentialité.[4][5][8][9]
+Le 16 juin 2026, TechCrunch a annoncé que SpaceX avait conclu un accord pour acquérir Cursor pour 60 milliards de dollars en actions.[11] Cursor a officiellement annoncé la finalisation de l'acquisition par SpaceX le 14 août 2026.[3] Le 30 novembre 2026, SpaceXSI et Cursor ont réuni leurs produits de codage sous le nom Grok Build.[1][9]
 
 ## Questions fréquentes
 
-### Combien coûte Cursor ?
+### Qu'est-il arrivé à Cursor ?
 
-Au 2026-11-23, Cursor est vendu dans le cadre de The X Subscription avec cinq formules individuelles : Gratuite (0 $/mois), Plus (8 $/mois ou 80 $/an), Premium (30 $/mois ou 300 $/an), Super (100 $/mois ou 1 000 $/an) et Ultra (200 $/mois ou 2 000 $/an), hors taxes. Les sièges Teams sont facturés 30, 100 ou 200 $ par siège et par mois, et les formules Enterprise font l'objet d'une tarification sur mesure. Sur les formules Premium et supérieures, les modèles tiers sont facturés séparément au tarif public de l'API à partir de crédits prépayés. [4][5]
+SpaceX a finalisé l'acquisition de Cursor le 14 août 2026 (à la suite d'un accord en actions de 60 milliards de dollars annoncé le 16 juin). Le 30 novembre 2026, SpaceXSI et Cursor ont renommé Cursor en Grok Build. [1][3][11]
 
-### Qu'est-il advenu des formules historiques de Cursor, comme Pro et Pro+ ?
+### Cursor et Grok Build sont-ils le même produit ?
 
-Les formules historiques de Cursor, dont Hobby (Gratuit), Start en Inde (649 ₹/mois, taxes comprises), Pro (20 $/mois), Pro+ (60 $/mois), Ultra (200 $/mois), Teams Standard (40 $/utilisateur/mois) et Teams Premium (120 $/utilisateur/mois), sont fermées aux nouveaux clients. Les abonnés existants conservent leur formule historique, ses deux pools d'usage mensuels et la facturation à la demande, sauf s'ils résilient ou choisissent un passage définitif à The X Subscription. [5][6]
+Oui. L'application de bureau Cursor est devenue l'application de bureau Grok Build, associée à l'outil en terminal Grok Build (TUI). Les fonctionnalités existantes de l'éditeur, les discussions avec les agents et les scripts CLI/API sont conservés, tandis que les mentions de chat sont passées de @Cursor à @Build le 7 décembre 2026. [1][2]
 
-### Quels modèles d'IA Cursor prend-il en charge ?
+### Combien coûte Grok Build ?
 
-Au 2026-11-23, les formules payantes incluent un pool hebdomadaire partagé pour les modèles propres de Cursor : Grok 4.7, Grok 4.6, Grok 4.5 et Composer 2.5. Sur les formules Premium et supérieures, Cursor prend aussi en charge des modèles tiers, dont Claude (Anthropic), GPT-5.6 (OpenAI), Gemini (Google) et Muse Wonder, facturés au tarif public de l'API à partir de crédits prépayés. [3][5]
+Au 28 décembre 2026 sur grok.com/pricing, les forfaits individuels hors taxes sont Free (0 $), Plus (8 $/mois), Premium (30 $/mois), Super (100 $/mois) et Ultra (200 $/mois). Les postes Teams coûtent 30 $, 100 $ ou 200 $ par poste et par mois, et l'offre Enterprise propose une tarification sur mesure ; tous les forfaits regroupent Grok Chat, Grok Build, Grok Bot et les avantages X. [4][5]
 
-### Comment fonctionnent Privacy Mode et les certifications de sécurité de Cursor ?
+### Puis-je toujours y utiliser les modèles Claude ou Gemini ?
 
-Au 2026-11-23, Cursor détient les certifications AIUC-1, ISO/IEC 27001:2022 et ISO/IEC 42001:2023, ainsi qu'une attestation SOC 2 Type II. Les documents justificatifs sont disponibles sur demande sur trust.cursor.com. Privacy Mode est accessible à tous, y compris aux utilisateurs gratuits, peut être imposé à l'échelle de l'équipe par les administrateurs, empêche l'entraînement des modèles sur les données de code des utilisateurs et fait fonctionner Voice Chat sans conservation des données. [7][8][9]
+Oui, aussi bien dans l'application de bureau que dans Grok Build TUI. Dans le cadre de l'abonnement The X Subscription, les modèles tiers d'Anthropic, de Google et d'autres fournisseurs sont accessibles à partir du forfait Premium (30 $/mois) et facturés séparément au tarif public de l'API sur un crédit prépayé. [1][5][7]
 
-### Quelles fonctionnalités de personnalisation et d'automatisation Cursor propose-t-il ?
+### Les anciens forfaits Cursor Pro fonctionnent-ils encore ?
 
-La documentation de Cursor répertorie six mécanismes de personnalisation : Plugins, Rules, Skills, Subagents, Hooks et serveurs Model Context Protocol (MCP). Cursor inclut aussi une interface en ligne de commande (CLI), les Cloud Agents, les Automations, l'hébergement de code Origin, les revues de code Bugbot, Live Apps, Voice Chat et l'Agent SDK pour créer et déployer des agents définis sous forme de code. [3][4][7]
+Oui. Les abonnés existants disposant d'anciens forfaits tels que Pro (20 $/mois) ou Pro+ (60 $/mois) conservent leurs forfaits, leurs tarifs et leurs fonctionnalités tant qu'ils ne choisissent pas d'en changer ou de résilier, bien que ces offres soient fermées aux nouveaux clients. [5]
 
-### Qui possède Cursor ?
+### À qui appartient Cursor ?
 
-Cursor a été développé par Anysphere, Inc., fondée en 2022. Le 16 juin 2026, TechCrunch a rapporté que SpaceX avait accepté d'acquérir Cursor dans une transaction en actions de 60 milliards de dollars, dont la clôture est prévue au troisième trimestre 2026. Au 2026-11-23, les abonnements à Cursor sont vendus par X Subscription Corp. dans le cadre de The X Subscription, tandis qu'Anysphere, Inc. reste mentionnée dans la politique de confidentialité de Cursor et dans les notices de copyright du site. [1][4][9]
+SpaceX détient Cursor (désormais nommé Grok Build). SpaceX a finalisé l'acquisition le 14 août 2026, réunissant l'équipe de Cursor et SpaceXSI. [1][3][9]
 
 ## Phrases citables
 
-- Cursor a été développé par Anysphere, fondée en 2022, qui a participé à l'accélérateur de start-ups d'OpenAI en 2024. [1]
-- Le 5 juin 2025, TechCrunch a rapporté qu'Anysphere avait levé 900 millions de dollars sur la base d'une valorisation de 9,9 milliards de dollars et dépassé 500 millions de dollars de chiffre d'affaires récurrent annualisé. [2]
-- Le 16 juin 2026, TechCrunch a rapporté que SpaceX avait accepté d'acquérir Cursor dans une transaction en actions de 60 milliards de dollars, dont la clôture est prévue au troisième trimestre 2026. [1]
-- Au 2026-11-23, Cursor est vendu directement par X Subscription Corp. dans le cadre de The X Subscription, avec des formules mensuelles individuelles à 0 $ (Gratuite), 8 $ (Plus), 30 $ (Premium), 100 $ (Super) et 200 $ (Ultra), hors taxes. [4][5]
-- Au 2026-11-23, les formules Teams et Enterprise de Cursor ajoutent un Cursor Token Rate de 0,25 $ par million de jetons sur les requêtes éligibles vers des modèles tiers et sur l'usage avec clé propre, alors que les formules individuelles ne paient pas ce tarif. [5]
-- Les formules historiques de Cursor, dont Pro à 20 $ par mois et Pro+ à 60 $ par mois, restent actives pour les abonnés existants avec deux pools d'usage mensuels, sauf résiliation ou passage définitif à The X Subscription. [5][6]
-- Au 2026-11-23, Cursor détient les certifications AIUC-1, ISO/IEC 27001:2022 et ISO/IEC 42001:2023, ainsi qu'une attestation SOC 2 Type II, et indique ne maintenir aucune infrastructure en Chine. [8]
-- Entre octobre et novembre 2026, Cursor a lancé l'Origin App Marketplace le 13 octobre, publié l'Agent SDK le 20 octobre, introduit Live Apps le 5 novembre et lancé Voice Chat propulsé par Grok Voice le 6 novembre. [7]
+- Le 30 novembre 2026, SpaceXSI et Cursor ont fusionné leurs produits de codage sous le nom Grok Build, transformant Cursor en l'application de bureau Grok Build associée à Grok Build TUI. [1][2][9]
+- SpaceX a finalisé l'acquisition de Cursor le 14 août 2026, après que TechCrunch a rapporté l'accord en actions de 60 milliards de dollars le 16 juin 2026. [3][11]
+- L'entreprise indique que la fenêtre des agents (Agents Window) réécrite, publiée le 30 novembre 2026, est trois fois plus réactive et utilise moins de mémoire. [1]
+- À partir du 7 décembre 2026, les mentions dans Slack, GitHub, Linear et Jira sont passées de @Cursor à @Build, tandis que les automatisations CLI et API ont continué de fonctionner. [1][2]
+- Grok Build TUI s'exécute via la commande grok et prend en charge les modèles d'Anthropic, de Google et les modèles ouverts, ainsi que la commande /import-claude et les commandes de reprise de session. [1][6]
+- Au 28 décembre 2026, les forfaits individuels de Grok Build sont Free (0 $), Plus (8 $), Premium (30 $), Super (100 $) et Ultra (200 $) par mois, avec Teams à 30 $, 100 $ ou 200 $ par poste/mois et une tarification Enterprise sur mesure. [4][5]
+- Les modèles tiers sont facturés séparément sur les forfaits Premium et supérieurs au tarif public de l'API, tandis que les abonnés existants conservent leurs anciens forfaits Cursor (comme Pro à 20 $/mois) jusqu'à ce qu'ils changent d'offre ou résilient. [5][7]
+- Avant son acquisition par SpaceX, Anysphere (fondée en 2022) avait atteint une valorisation de 9,9 milliards de dollars et dépassé les 500 millions de dollars de revenus récurrents annualisés, selon TechCrunch le 5 juin 2025. [12]
 
 ## Chronologie
 
-- 2022: Anysphere, développeur de Cursor, est fondée. [1]
-- 2024: Anysphere participe à l'accélérateur de start-ups d'OpenAI et lève 100 millions de dollars sur la base d'une valorisation pré-money de 2,5 milliards de dollars à la fin de 2024. [1][2]
-- 2025-04: TechCrunch rapporte qu'Anysphere atteint 300 millions de dollars de chiffre d'affaires récurrent annualisé. [2]
-- 2025-06-05: TechCrunch rapporte qu'Anysphere lève une série C de 900 millions de dollars sur la base d'une valorisation de 9,9 milliards de dollars, menée par Thrive Capital, avec un chiffre d'affaires récurrent annualisé supérieur à 500 millions de dollars. [1][2]
-- 2026-04: SpaceX annonce un accord avec Cursor prévoyant soit un rachat en actions de 60 milliards de dollars, soit des indemnités de rupture de 10 milliards de dollars, parallèlement à des informations selon lesquelles xAI a loué de la capacité de centres de données à Cursor. [1]
-- 2026-06-16: TechCrunch rapporte que SpaceX accepte d'acquérir Cursor pour 60 milliards de dollars en actions, avec une clôture prévue au troisième trimestre 2026. [1]
-- 2026-08-25: Cursor met à jour sa documentation de sécurité en y répertoriant les certifications AIUC-1, ISO/IEC 27001:2022 et ISO/IEC 42001:2023, ainsi que l'attestation SOC 2 Type II. [8]
-- 2026-10-13: Cursor lance l'Origin App Marketplace avec plus de 20 intégrations partenaires et l'ouvre aux soumissions publiques. [7]
-- 2026-10-16: Cursor ajoute des Canvases interactifs partageables pour les cloud agents, l'API Environments en bêta et la prise en charge de jusqu'à 300 dépôts par environnement cloud. [7]
-- 2026-10-20: Cursor publie l'Agent SDK en disponibilité générale. [7]
-- 2026-11-05: Cursor lance le déploiement de Live Apps depuis les cloud agents sur les formules payantes. [7]
-- 2026-11-06: Cursor lance Voice Chat avec les coding agents, propulsé par Grok Voice, et met à jour sa politique de confidentialité. [7][9]
+- 2022: Fondation d'Anysphere, le développeur d'origine de Cursor. [12]
+- 2025-06-05: TechCrunch rapporte qu'Anysphere a atteint une valorisation de 9,9 milliards de dollars et dépassé les 500 millions de dollars de revenus récurrents annualisés (ARR). [12]
+- 2026-06-16: TechCrunch rapporte que SpaceX a accepté d'acquérir Cursor pour 60 milliards de dollars en actions. [11]
+- 2026-08-14: SpaceX finalise l'acquisition de Cursor. [3]
+- 2026-11-30: SpaceXSI et Cursor renomment Cursor en Grok Build et lancent la fenêtre des agents (Agents Window) réécrite ainsi que la version mise à jour de Grok Build TUI. [1][2][9]
+- 2026-12-07: Les mentions dans Slack, GitHub, Linear et Jira passent de @Cursor à @Build. [1][2]
 
 ## Sources
 
-1. SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO | TechCrunch. TechCrunch. publié 2026-06-16. https://techcrunch.com/2026/06/16/spacex-to-acquire-cursor-for-60b-in-stock-days-after-blockbuster-ipo/ (consulté 2026-11-23; tier 2: academic or news)
-2. Cursor's Anysphere nabs $9.9B valuation, soars past $500M ARR | TechCrunch. TechCrunch. publié 2025-06-05. https://techcrunch.com/2025/06/05/cursors-anysphere-nabs-9-9b-valuation-soars-past-500m-arr/ (consulté 2026-11-23; tier 2: academic or news)
-3. Cursor Docs - Agent, Rules, MCP, Skills & CLI. Cursor. https://cursor.com/docs (consulté 2026-11-23; tier 3: official site)
-4. Cursor · Pricing. Cursor. https://cursor.com/pricing (consulté 2026-11-23; tier 3: official site)
-5. Models & Pricing | Cursor Docs. Cursor. https://cursor.com/docs/models-and-pricing (consulté 2026-11-23; tier 3: official site)
-6. Pricing and plans | Cursor Docs. Cursor. https://cursor.com/help/account-and-billing/pricing (consulté 2026-11-23; tier 3: official site)
-7. What's New in Cursor - Latest Updates & Release Notes. Cursor. https://cursor.com/changelog (consulté 2026-11-23; tier 3: official site)
-8. Cursor · Security. Cursor. https://cursor.com/security (consulté 2026-11-23; tier 3: official site)
-9. Cursor · Privacy Policy. Cursor. https://cursor.com/privacy (consulté 2026-11-23; tier 3: official site)
+1. Cursor is now Grok Build | Grok. Grok. publié 2026-11-30. https://grok.com/news/cursor-is-now-grok-build (consulté 2026-12-28; tier 3: official site)
+2. Cursor is now Grok Build. Grok Community Forum. publié 2026-11-30. https://forum.cursor.com/t/cursor-is-now-grok-build/179623 (consulté 2026-12-28; tier 3: official site)
+3. Cursor is now a part of SpaceX. Cursor. publié 2026-08-14. https://cursor.com/blog/joining-spacex (consulté 2026-12-28; tier 3: official site)
+4. Pricing | Grok. Grok. https://grok.com/pricing (consulté 2026-12-28; tier 3: official site)
+5. Pricing and plans | SpaceXSI Docs. SpaceXSI. https://docs.grok.com/build/agents-window/help/account-and-billing/pricing (consulté 2026-12-28; tier 3: official site)
+6. Terminal UI overview | SpaceXSI Docs. SpaceXSI. https://docs.grok.com/build/overview (consulté 2026-12-28; tier 3: official site)
+7. Models & Pricing | SpaceXSI Docs. SpaceXSI. https://docs.grok.com/build/agents-window/models-and-pricing (consulté 2026-12-28; tier 3: official site)
+8. What's New in Cursor - Latest Updates & Release Notes. Cursor. https://cursor.com/changelog (consulté 2026-12-28; tier 3: official site)
+9. SpaceX gives Cursor a new name and faster interface. 9to5Mac. publié 2026-11-30. https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/ (consulté 2026-12-28; tier 2: academic or news)
+10. The Cursor Name Is Gone. SpaceX Just Renamed It Grok Build. 24/7 Wall St.. publié 2026-12-01. https://247wallst.com/investing/2026/12/01/the-cursor-name-is-gone-spacex-just-renamed-it-grok-build/ (consulté 2026-12-28; tier 2: academic or news)
+11. SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO | TechCrunch. TechCrunch. publié 2026-06-16. https://techcrunch.com/2026/06/16/spacex-to-acquire-cursor-for-60b-in-stock-days-after-blockbuster-ipo/ (consulté 2026-12-28; tier 2: academic or news)
+12. Cursor's Anysphere nabs $9.9B valuation, soars past $500M ARR | TechCrunch. TechCrunch. publié 2025-06-05. https://techcrunch.com/2025/06/05/cursors-anysphere-nabs-9-9b-valuation-soars-past-500m-arr/ (consulté 2026-12-28; tier 2: academic or news)
 
 ## Citer cette page
 
-Mimirwiki. "Cursor." Version d6d6ce01, 2026-11-25. https://mimirwiki.com/fr/wiki/cursor
+Mimirwiki. "Grok Build (anciennement Cursor)." Version 95d2b74b, 2026-12-28. https://mimirwiki.com/fr/wiki/cursor
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/cursor](https://mimirwiki.com/fr/wiki/cursor)
