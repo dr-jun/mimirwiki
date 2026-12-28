@@ -4,8 +4,8 @@ subtitle: "광역 보스턴 공식 공개 임플란트 가격, 치과대학 진�
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 69350daff7c42e2ddfafead5c4b4beb47ac1457d71291ac5c6bbb575f8f9d911
-date_modified: 2026-12-23
+revision_sha256: 562fdba0ef340da48264dbdc793da4fe36f7776ccfc246ecbad4c0baab7ef470
+date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 18
 alternates:
@@ -31,7 +31,7 @@ translations:
 
 # 보스턴의 치과 임플란트 비용
 
-> 이 문서에 실은 공식 가격 공개 기관 5곳(2026-12-23 확인)의 게시 금액은 보스턴대 치과대학 단일 어금니 임플란트 $1,200, Watertown Dentistry 임플란트 본체 $1,200(크라운 $900 별도), Advanced Brookline Dental 코드별 $925~$2,650(도재 크라운 $2,200 별도), Brookline Smile Artists $2,577(임플란트·표준 지대주*·크라운 포함), Coron Dental 신규 환자 $2,990(Implant + Crown)입니다. MassHealth 성인 치과 보장은 2026년 8월 1일부터 연 $1,750 한도가 적용됩니다.
+> 보스턴대 치과대학 진료소의 어금니 임플란트 1개 가격은 $1,200입니다. Watertown Dentistry의 임플란트 본체 가격은 $1,200이고, 크라운은 $900 별도입니다. Advanced Brookline Dental은 코드별(D6010/D6057/D6058) $925~$2,650이며 도재 크라운은 $2,200 별도입니다. Brookline Smile Artists는 임플란트·표준 지대주·크라운 포함 $2,577입니다. Coron Dental은 신규 환자 Implant + Crown $2,990입니다. MassHealth 성인 치과 보장 한도는 2026-08-01부터 연 $1,750입니다. 이 5곳의 가격은 2026-12-23 공식 홈페이지에서 확인했습니다.
 
 보스턴의 치과 임플란트 비용은 공개된 금액이 턱뼈에 식립하는 임플란트 본체(fixture)만 가리키는지, 지대주(abutment), 보철 크라운(crown), 3D CT(CBCT) 촬영, 발치·뼈이식까지 포함하는지에 따라 크게 달라진다. 이 문서는 2026년 12월 23일 기준 공식 홈페이지에 임플란트 가격을 직접 공개한 광역 보스턴 기관·치과 5곳을 가나다순으로 정리하고, 보스턴대·터프츠대·하버드대 치과대학 진료소 이용 방법, 2026년 8월 1일 시행된 MassHealth 성인 연간 한도, 매사추세츠 치과의사 면허 조회 방법을 안내한다.
 
@@ -145,7 +145,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 69350daf, 2026-12-23. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
+Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 562fdba0, 2026-12-27. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston)
