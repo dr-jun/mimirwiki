@@ -1,13 +1,13 @@
 ---
 title: "Export Controls Modernization Act of 2026 (S. 6088)"
-subtitle: "Projet de loi bipartisan américain renforçant les contrôles à l'exportation des puces d'IA, la vérification de localisation et l'alignement des équipements alliés"
+subtitle: "Projet de loi américain interdisant l'exportation des puces d'IA les plus puissantes vers la Chine et imposant leur suivi"
 canonical_url: https://mimirwiki.com/fr/wiki/export-controls-modernization-act
 language: fr
 page_class: entity
-revision_sha256: c320be5e51b52b6584df246b33854d38885f85e533cae42f49420c09bad4913e
-date_modified: 2026-12-25
+revision_sha256: 6b47f44bc88e15b14ca030161c8f89cffdb787a5f87460b62aa73ac3f1ca3923
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 18
+source_count: 10
 alternates:
   md: https://mimirwiki.com/fr/wiki/export-controls-modernization-act.md
   txt: https://mimirwiki.com/fr/wiki/export-controls-modernization-act.txt
@@ -31,139 +31,147 @@ translations:
 
 # Export Controls Modernization Act of 2026 (S. 6088)
 
-> Après l'adoption du projet de loi S. 6088 par consentement unanime au Sénat le 20 décembre 2026, puis par la Chambre des représentants par 331 voix contre 0 (101 non-votants) le 21 décembre (scrutin nominal 382), le texte attend la signature du président Donald Trump. Le 24 décembre 2026, Donald Trump a déclaré à NBC News qu'il signerait le projet de loi et n'y opposerait pas son veto. Au 25 décembre 2026, il a annoncé son intention de le signer, mais le texte n'est pas encore promulgué.
+> Au 28 décembre 2026, le projet S. 6088 n'a pas encore force de loi. Le 27 décembre, le président Donald Trump a déclaré qu'il ne signerait pas le texte mais n'y opposerait pas non plus son veto, lui permettant ainsi de suivre son cours. NBC News a rapporté que le Congrès ayant transmis le projet de loi à Donald Trump le 21 décembre, il entrera automatiquement en vigueur s'il n'agit pas d'ici le 1er janvier 2027.
 
-L'Export Controls Modernization Act of 2026 (loi de modernisation des contrôles à l'exportation de 2026, S. 6088, 119e Congrès) est un projet de loi fédéral américain modifiant l'Export Control Reform Act of 2018 afin de renforcer l'octroi de licences d'exportation, la surveillance du Congrès, la vérification de la localisation des puces et l'alignement avec les pays alliés sur les équipements de semi-conducteurs ciblant les pays préoccupants. Ce texte n'a pas encore été promulgué.
+L'Export Controls Modernization Act of 2026 (loi de 2026 sur la modernisation des contrôles à l'exportation, S. 6088) est un projet de loi américain, adopté par le Congrès en décembre 2026, qui interdirait la vente des puces d'IA les plus puissantes à la Chine et aux autres pays soumis à un embargo américain sur les armes. Les puces d'IA moins puissantes nécessiteraient une licence pour chaque vente ainsi qu'un moyen de vérifier qu'elles n'ont pas été détournées. Le texte couvre également l'accès en nuage (cloud) à ces puces, les équipements de fabrication de semi-conducteurs et la copie de modèles d'IA. Il modifierait l'Export Control Reform Act of 2018.
 
-**Aussi connu sous le nom de:** S. 6088, Export Controls Modernization Act, Ensemble législatif sur le contrôle des exportations de puces d'IA
+**Aussi connu sous le nom de:** S. 6088, Export Controls Modernization Act, Paquet législatif sur le contrôle des exportations de puces d'IA
 
 ## Faits clés
 
-- **Numéro du projet de loi:** S. 6088 (119e Congrès, 2e session) [3]
-- **Adoption au Sénat:** 20 décembre 2026 (consentement unanime) (au 2026-12-20) [3]
-- **Adoption à la Chambre:** 331 pour, 0 contre, 101 non-votants (21 déc.) (au 2026-12-21) [1]
-- **Plafond de puces RPC/Macao:** ≤ 50 % des expéditions destinées à un usage final aux États-Unis [3]
-- **Statut (25 déc. 2026):** Intention de signer annoncée ; non encore promulgué (au 2026-12-25) [14]
+- **Statut (28/12/2026):** Adopté par le Congrès ; pas encore promulgué (Trump a déclaré qu'il ne signerait pas le texte et n'y mettrait pas son veto) (au 2026-12-28) [4]
+- **Adoption au Sénat:** 20 décembre 2026 (consentement unanime) (au 2026-12-20) [8]
+- **Adoption à la Chambre:** 331 pour, 0 contre, 101 non-votants (21 déc., scrutin n° 382) (au 2026-12-21) [2]
+- **Puces interdites vers la Chine:** Performance totale de traitement de 21 000 ou plus, ou bande passante DRAM de 6 500 Go/s ou plus [1]
+- **Plafond sur les puces d'IA moins puissantes:** Expéditions vers la Chine et Macao limitées à 50 % maximum des expéditions destinées aux clients américains [1]
 
 ## Informations de base
 
-- **Titre abrégé:** Export Controls Modernization Act of 2026 [3]
-- **Identifiant du texte:** S. 6088 (119e Congrès) [2]
-- **Statut (25/12/2026):** Adopté par le Congrès ; intention présidentielle de signer exprimée (non encore promulgué) (au 2026-12-25) [14]
-- **Loi de base modifiée:** Export Controls Act of 2018 (50 U.S.C. 4811+) [3]
-- **Vote du Sénat:** Consentement unanime (20 déc. 2026) [5]
-- **Scrutin 382 de la Chambre:** 331 pour (166 R, 165 D), 0 contre, 101 NV [1]
-- **Horodatage du vote à la Chambre:** 21 déc. 2026, 16 h 33 EST [1]
-- **Règle sur les agents de contrôle:** ≥ 30 agents sur un programme de 5 ans [3]
-- **Prolongation du Fentanyl Act:** Jusqu'au 31 décembre 2033 (art. 7) [3]
+- **Titre abrégé:** Export Controls Modernization Act of 2026 [1]
+- **Numéro du projet de loi:** S. 6088 (119e Congrès) [1]
+- **Statut (28/12/2026):** Pas encore promulgué ; Trump a refusé de signer ou d'opposer son veto (au 2026-12-28) [4]
+- **Date limite d'entrée en vigueur automatique:** 1er janvier 2027 (selon NBC News) [4]
+- **Vote du Sénat:** Consentement unanime (20/12/2026) [8]
+- **Vote de la Chambre:** 331 pour, 0 contre, 101 non-votants (21/12/2026, scrutin n° 382) [2]
+- **Pays préoccupants:** Pays sous embargo américain sur les armes (Country Group D:5), plus Hong Kong et Macao [1]
+- **Plafond des sanctions civiles:** 1 200 000 $ ou 4 fois la valeur de la transaction (actuellement 300 000 $ ou le double) [1]
+- **Agents à l'étranger:** Au moins 30 agents de contrôle des exportations pendant 5 ans [1]
 
-## Adoption de l'Export Controls Modernization Act par le Congrès
+## Les puces d'IA couvertes par l'Export Controls Modernization Act
 
-Le **20 décembre 2026** (journée législative du 19 décembre), le Sénat des États-Unis a adopté le projet de loi **S. 6088**, l'Export Controls Modernization Act of 2026, par consentement unanime, après avoir dissocié les dispositions relatives au contrôle des exportations de semi-conducteurs de la loi d'autorisation de la défense nationale pour l'exercice 2027 (FY2027 National Defense Authorization Act, NDAA), alors bloquée et dont le vote de clôture avait échoué par 56 voix contre 42 selon ETNews.[3][4][5] CNBC a rapporté que ce projet de loi sur la défense n'avait pas été adopté pour la première fois depuis plus de six décennies, ce qui a accéléré l'adoption d'un texte autonome dans un contexte de surveillance accrue du détournement de puces d'IA vers la Chine.[5]
+L'Export Controls Modernization Act of 2026 classe les puces d'IA destinées aux centres de données en deux groupes selon des indices techniques.[1] La performance totale de traitement (total processing performance, TPP) est l'indice américain de contrôle des exportations mesurant la puissance de calcul, et la densité de performance rapporte cet indice à la taille de la puce.[1][8] La bande passante DRAM correspond à la quantité de données qu'une puce lit depuis la mémoire chaque seconde, et la bande passante d'interconnexion à la quantité de données qu'elle échange avec d'autres puces.[1][8] Les pays préoccupants (countries of concern) sont ceux soumis à un embargo américain sur les armes (Country Group D:5 dans la réglementation américaine sur les exportations) au jour de l'entrée en vigueur de la loi ; Hong Kong et Macao en font partie.[1]
 
-Le lendemain, le **21 décembre 2026 à 16 h 33 EST**, la Chambre des représentants des États-Unis a adopté le projet de loi S. 6088 selon la procédure de suspension du règlement (**scrutin nominal 382**, majorité des deux tiers requise) par **331 voix pour et 0 contre**, avec **101 membres non-votants** (Républicains : 166 pour, 52 non-votants ; Démocrates : 165 pour, 48 non-votants ; Indépendant : 1 non-votant).[1] Ayant franchi l'étape des deux chambres, le texte a été transmis vers la Maison-Blanche pour décision présidentielle et n'a pas encore force de loi.[4][14][17]
+| Catégorie | Indice minimal | Exemple de puce cité | Ventes vers la Chine |
+| --- | --- | --- | --- |
+| Restreinte (Restricted) | TPP de 21 000, ou bande passante DRAM de 6 500 Go/s [1] | [Nvidia](https://mimirwiki.com/fr/wiki/nvidia) Blackwell (ABC News) [5] | Toute demande de licence pour un acheteur situé dans un pays préoccupant est rejetée. Il en va de même partout dans le monde pour les entreprises figurant sur la liste américaine des sociétés militaires chinoises (Section 1260H) et leurs filiales [1][8] |
+| Couverte (Covered) | TPP de 4 800 ; ou TPP de 2 400 avec une densité de 1,6 ; ou TPP de 1 600 avec une densité de 3,2 ; ou bande passante DRAM de 1 400 Go/s, bande passante d'interconnexion de 1 100 Go/s, ou 1 700 Go/s pour les deux cumulées [1] | Nvidia H200 (ABC News) [5] | Une licence est requise pour chaque exportation, et le Congrès examine la demande au moins 15 jours avant son approbation. Les expéditions d'une puce vers la Chine et Macao ne peuvent dépasser 50 % des expéditions destinées aux clients américains [1] |
 
-## Principales dispositions de l'Export Controls Modernization Act (S. 6088)
+Une entreprise située dans un pays tiers mais dont le siège social ou la société mère ultime se trouve dans un pays préoccupant ferait l'objet d'une présomption de refus, ce qui signifie que la réponse par défaut est négative.[1][8] Les puces qui ne sont ni conçues ni vendues pour des centres de données sont exemptées, tout comme les processeurs tels que les CPU qui ne sont pas des processeurs graphiques (GPU) ou des produits similaires.[1]
 
-Selon la version finale adoptée par le Sénat (`BILLS-119s6088es.xml`) et un résumé de la commission des Affaires étrangères de la Chambre des représentants (House Foreign Affairs Committee), le texte S. 6088 comporte sept articles réunissant des dispositions issues des textes **AI Overwatch Act**, **Remote Access Security Act**, **Chip Security Act**, **MATCH Act** et **BLADE Act** :[2][3][4][5][16]
+## Autres règles prévues par l'Export Controls Modernization Act
 
-- **Art. 2 (Circuits intégrés couverts) :** Exige des licences individuelles (interdisant explicitement les licences générales) pour les exportations, réexportations ou transferts nationaux de circuits intégrés couverts ou restreints vers des entités situées, ayant leur siège social ou détenues en dernier ressort dans un pays préoccupant. Impose une certification auprès du Congrès au moins **15 jours** avant l'approbation d'une licence, confirmant notamment un approvisionnement suffisant aux États-Unis, des procédures de connaissance du client (KYC) bloquant tout accès à distance non autorisé, et le fait que le volume total des expéditions vers la RPC et Macao ne dépasse pas **50 %** du total des expéditions destinées à un usage final aux États-Unis.[3]
-- **Art. 3 (Alignement multilatéral sur les équipements) :** Exige une certification conjointe dans un délai de **150 jours** suivant la promulgation afin de confirmer si les pays fournisseurs alliés ont mis en œuvre des contrôles harmonisés sur les équipements de fabrication de semi-conducteurs.[3]
-- **Art. 4 (Sécurité des puces) :** Porte sur les mesures de lutte contre le détournement, notamment la **vérification de localisation** par signal (ping) via des serveurs repères de confiance ou une combinaison de mécanismes sécurisés logiciels et micrologiciels (firmware).[3]
-- **Art. 5 (Application et contrôle) :** Établit un **programme quinquennal d'agents de contrôle des exportations** (Export Control Officer Program) déployant au moins **30 agents** dans des postes diplomatiques ou consulaires américains, relève les plafonds des sanctions civiles prévues par l'Export Control Reform Act of 2018 de **300 000 dollars** à **1 200 000 dollars** et du **double** au **quadruple** de la valeur de la transaction, et porte le délai de prescription des infractions au contrôle des exportations à **10 ans**.[3][16][18]
-- **Art. 6 et Art. 7 :** Exprime l'avis du Congrès (Sense of Congress) contre les opérations adverses à grande échelle de **distillation** de modèles d'IA (art. 6) et prolonge l'article 7234 du **Fentanyl Sanctions Act** jusqu'au **31 décembre 2033** (art. 7).[3]
+L'Export Controls Modernization Act of 2026 couvre également cinq autres domaines. Les délais courent à compter du jour de l'entrée en vigueur de la loi.[1]
 
-## Contexte réglementaire et défis d'application de l'Export Controls Modernization Act
+- **Accès en nuage (cloud) :** Dans un délai de 60 jours, le département du Commerce doit publier des règles définitives imposant une licence lorsque des utilisateurs situés dans des pays préoccupants accèdent à des puces couvertes ou restreintes par Internet ou via un service d'informatique en nuage.[1][8]
+- **Suivi des puces :** Dans un délai d'un an, les puces d'IA exportées doivent être sécurisées par une méthode permettant de vérifier si elles ont été détournées ; une évaluation est attendue à 210 jours et un projet de réglementation à 270 jours.[1] Le texte mentionne des audits sur site, des déclarations périodiques d'entreprises ayant leur siège aux États-Unis attestant que toutes leurs puces sont répertoriées, ainsi que des vérifications de localisation via un serveur de confiance.[1] Il n'impose pas de dispositif d'arrêt à distance (kill switch, une fonction permettant de désactiver une puce à distance) ni de vérifications de localisation nécessitant des modifications matérielles, mais le cabinet d'avocats Baker McKenzie souligne qu'il n'interdit pas au département du Commerce de les exiger.[1][8]
+- **Équipements de fabrication de puces :** Dans un délai de 90 jours, le département du Commerce doit dresser la liste des équipements et installations clés. Dans les 150 jours, il doit instaurer des contrôles sur les équipements fabriqués aux États-Unis et certifier si chaque pays fournisseur allié applique des contrôles équivalents, avec une prolongation possible allant jusqu'à 90 jours.[1][8] Si un allié n'a pas aligné ses contrôles, la réglementation américaine s'appliquerait également aux équipements de ce pays ; cette disposition prend fin au bout de cinq ans.[1][8] Les machines les plus avancées fabriquées par [ASML](https://mimirwiki.com/fr/wiki/asml), qui utilisent le [rayonnement ultraviolet extrême (EUV)](https://mimirwiki.com/fr/wiki/euv-lithography), sont déjà interdites d'exportation vers la Chine, mais des machines moins avancées et les activités de maintenance pourraient être touchées.[7]
+- **Copie de modèles d'IA :** Le projet de loi cible les attaques par extraction de modèle (model extraction attacks), c'est-à-dire la copie non autorisée et à grande échelle des capacités d'un modèle d'IA fermé afin de construire ou d'améliorer un autre modèle.[1] Dans un délai de 210 jours, le département du Commerce doit décider s'il inscrit les attaquants étrangers répertoriés sur l'[Entity List](https://mimirwiki.com/fr/wiki/bis-entity-list), et le président peut sanctionner les fournisseurs étrangers des comptes frauduleux utilisés lors de ces attaques.[1][8] Ces pouvoirs prennent fin au bout de cinq ans.[1]
+- **Sanctions et effectifs :** L'amende civile maximale prévue par l'Export Control Reform Act passerait de 300 000 $ à 1 200 000 $, ou du double au quadruple de la valeur de la transaction.[1][8] Le délai de prescription des poursuites passerait de cinq à dix ans, et au moins 30 agents chargés du contrôle des exportations seraient affectés dans des ambassades et consulats américains pendant cinq ans.[1][3][8]
 
-Le projet de loi a progressé parallèlement à un renforcement des mesures d'application du pouvoir exécutif contre le détournement de puces via l'Asie du Sud-Est. Le **25 novembre 2026**, le Bureau de l'industrie et de la sécurité (Bureau of Industry and Security, BIS) a publié une règle définitive au Federal Register (`FR Doc. 2026-23999`, entrée en vigueur le 23 novembre 2026) ajoutant des entités situées en **Malaisie, à Singapour et en Thaïlande** sur la liste des entités soumises à restrictions (Entity List).[7] Le **18 décembre 2026**, CNBC a rapporté que le département du Commerce avait inscrit **47 entreprises** sur liste noire, dont **la filiale indonésienne de Megaspeed**, au lendemain de l'audition du secrétaire au Commerce Howard Lutnick devant la commission bancaire du Sénat (Senate Banking Committee), sur fond de controverse concernant le détournement présumé de puces Nvidia vers la Chine.[5][6]
+## Calendrier de mise en œuvre en cas d'entrée en vigueur du projet S. 6088
 
-Le **22 décembre 2026**, NPR a cité huit responsables actuels et anciens du BIS et du département du Commerce (dont six s'exprimant sous couvert d'anonymat) indiquant que des projets de règles ciblant le détournement en Asie du Sud-Est (Malaisie, Thaïlande, Singapour) et l'accès à distance étaient bloqués depuis **plus d'un an** en raison de retards procéduraux, de microgestion et d'indécision sous la direction du sous-secrétaire au BIS **Jeffrey Kessler**, en étroite coordination avec le secrétaire **Howard Lutnick**.[11] Un porte-parole du BIS a rejeté l'allégation selon laquelle Jeffrey Kessler examinait personnellement l'ensemble des plus de 30 000 demandes annuelles de licences et a renvoyé aux orientations non contraignantes de mai 2025 relatives aux procédures KYC et à l'accès à distance.[11] Par ailleurs, BBC News a rapporté le **23 décembre 2026** que l'application concrète demeure difficile, car les puces Nvidia sont couramment expédiées dans des baies de serveurs préassemblées contenant **72 puces et 36 processeurs** (à peu près de la taille d'un grand réfrigérateur et du poids d'une voiture moyenne), ce qui dissimule les composants en silicium lors des contrôles douaniers ; la BBC a également indiqué que la Malaisie, Singapour, la Thaïlande, l'Indonésie et le Brésil figuraient sur une liste d'interdiction et a évoqué une restriction prévue pour la mi-février 2027 interdisant aux centres de données situés à l'étranger de louer de la puissance de calcul haut de gamme à des entreprises chinoises.[10] ETNews a souligné que, s'il était promulgué, le texte S. 6088 pourrait affecter **Samsung Electronics** et **SK hynix** concernant les dérogations accordées à leurs usines de fabrication en Chine, ainsi que les équipementiers coréens exposés au marché chinois.[4]
+L'Export Controls Modernization Act of 2026 décompte ses échéances à partir du jour où le projet de loi entre en vigueur.[1]
 
-## Position de la Maison-Blanche et réactions de l'industrie face à l'Export Controls Modernization Act
+| Délai après l'entrée en vigueur | Exigences du texte |
+| --- | --- |
+| Immédiatement | Les licences deviennent obligatoires pour les puces couvertes et restreintes, et les demandes d'envoi de puces restreintes vers des pays préoccupants sont rejetées. Les sanctions relevées s'appliquent aux nouvelles infractions [1] |
+| 60 jours | Règles définitives sur l'accès en nuage à ces puces depuis les pays préoccupants [1][8] |
+| 90 jours | Liste des équipements et installations clés de fabrication de puces, et lancement du programme quinquennal d'agents en poste à l'étranger [1] |
+| 120 jours | Premier rapport annuel sur les pourparlers avec les pays alliés concernant le contrôle des équipements [1] |
+| 150 jours | Contrôles sur les équipements de fabrication de puces produits aux États-Unis, et certification pour chaque pays fournisseur allié (une prolongation possible jusqu'à 90 jours) [1][8] |
+| 180 jours | Rapport au Congrès sur la stratégie en matière d'IA [1] |
+| 210 jours | Rapport sur les méthodes de suivi des puces, et décision sur l'inscription des attaquants étrangers copiant des modèles d'IA [1] |
+| 270 jours | Projet de règles sur le suivi des puces [1] |
+| 1 an | Les puces d'IA exportées doivent être sécurisées par une méthode permettant de vérifier si elles ont été détournées [1] |
+| 18 mois | Le département du Commerce peut commencer à modifier les seuils techniques applicables aux puces couvertes et restreintes [1] |
+| 5 ans | Fin des dispositions relatives aux équipements de fabrication de puces et à la copie de modèles d'IA [1][8] |
 
-Le **24 décembre 2026**, le président Donald Trump a déclaré à NBC News, lors d'un entretien téléphonique depuis la Floride, qu'il signerait le projet de loi S. 6088 et n'y opposerait pas son veto : « Je pense que c'est un projet de loi qui peut causer beaucoup de problèmes, mais je vais le signer », ajoutant : « Je ne vais pas opposer de veto » et précisant qu'il le signerait « bientôt, dès qu'il me sera transmis ».[14] S'adressant aux journalistes à Mar-a-Lago plus tard dans la soirée, Donald Trump a affirmé qu'il lirait attentivement le texte avant de le signer et a fait remarquer que les États-Unis souhaitaient protéger leurs puces d'élite tout en vendant davantage de puces standard dans le monde entier.[14][15] Au **25 décembre 2026**, la Maison-Blanche n'avait pas annoncé la signature du texte S. 6088. Le président a fait part de son intention de le signer, et le projet de loi n'est pas encore promulgué.[14][17]
+## Parcours législatif du projet S. 6088 au Congrès et transmission à Donald Trump
 
-Les déclarations de Donald Trump du 24 décembre sont revenues sur ses hésitations antérieures. Le **22 décembre 2026**, devant Mar-a-Lago, il avait répondu aux journalistes **« Nous verrons »** (« We'll see ») lorsqu'on lui demandait s'il signerait le texte (selon CNBC et Mashable), et dans des propos accordés au **Wall Street Journal**, il avait averti que le projet de loi risquait de nuire à l'industrie américaine des semi-conducteurs, de pénaliser le cours en bourse des fabricants de puces et de déclencher une guerre commerciale majeure, voire pire.[8][9][12][13][14] À Washington, l'ambassade de Chine a déclaré à Reuters que les États-Unis devaient cesser de politiser et d'instrumentaliser les questions commerciales et technologiques et interrompre le processus législatif, avertissant que la Chine réagirait dans le cas contraire par des contre-mesures résolues.[15]
+Les parlementaires avaient initialement intégré les dispositions de l'Export Controls Modernization Act dans la loi d'autorisation de la défense nationale (National Defense Authorization Act) pour l'exercice budgétaire 2027, avant de les en extraire pour en faire un projet de loi autonome (`S. 6088`) à la suite du blocage de ce texte de défense.[8] Le Sénat a approuvé le projet S. 6088 par consentement unanime le 20 décembre 2026.[8] La Chambre des représentants l'a adopté le 21 décembre 2026 (scrutin n° 382) par 331 voix contre 0, avec 101 membres non-votants.[2][3]
 
-Dans le contexte connexe des relations commerciales bilatérales, Asia Economy a rapporté le 24 décembre 2026 que le secrétaire américain au Trésor **Scott Bessent** et le représentant américain au Commerce **Jamieson Greer** avaient annoncé le 23 décembre (heure locale) une prolongation de six mois de la trêve commerciale entre les États-Unis et la Chine (initialement censée expirer le 10 janvier 2027), jusqu'au **10 juillet 2027**.[12] NPR a noté séparément que la précédente trêve commerciale sino-américaine conclue à Busan en octobre 2025 avait suspendu l'élaboration de règles sur les puces visant la Chine dans le cadre de négociations sur les terres rares.[11]
+Le 24 décembre 2026, le président Donald Trump a déclaré à NBC News qu'il signerait le projet de loi et n'y opposerait pas son veto.[9] Trois jours plus tard, le 27 décembre, il est revenu sur sa position sur Truth Social, qualifiant le texte de « non nécessaire » et affirmant qu'il « porte gravement atteinte à notre relation avec la Chine », tout en précisant qu'il ne le signerait pas mais le laisserait suivre son cours.[4][5][6] En vertu de la Constitution des États-Unis, si le Congrès est en session et que le président ne signe pas un projet de loi et n'y oppose pas son veto dans les 10 jours suivant sa réception (dimanches exclus), le texte acquiert automatiquement force de loi.[6] Selon NBC News, les registres du Congrès indiquent que le projet de loi a été remis à Donald Trump le 21 décembre, ce qui fixe l'échéance au 1er janvier 2027.[4]
 
-En Europe, **CNBC** a rapporté le **23 décembre 2026** (citant une source anonyme proche du dossier) que le fournisseur néerlandais d'équipements de lithographie **ASML** prévoyait de faire du lobbying auprès des parlementaires américains afin de modifier les règles d'application du MATCH Act, dans le but de pouvoir continuer à assurer la maintenance des équipements déjà installés en Chine (évalués jusqu'à **100 millions de dollars** par machine) et de solliciter des licences au cas par cas plutôt que de subir une interdiction générale.[9] Un porte-parole d'ASML a indiqué à CNBC que l'entreprise restait préoccupée par le fait qu'un arrêt de la maintenance sur site puisse compromettre ses obligations contractuelles, sa propriété intellectuelle et son savoir-faire, tout en soulignant que le vote du Congrès n'entraînait aucun changement opérationnel immédiat tant que la loi n'était pas promulguée et que la période d'alignement de **150 jours** entre les États-Unis, les Pays-Bas et le Japon n'était pas arrivée à terme.[9] **Bernd Lange**, président de la commission du commerce international du Parlement européen, a déclaré dans l'émission *Squawk Box Europe* sur CNBC que cette disposition constituait une « mesure extraterritoriale » inacceptable, et le **gouvernement néerlandais** a fait savoir le 21 décembre qu'il continuerait de s'opposer au projet de loi.[9]
+## Réactions de la Chine, des alliés des États-Unis et d'ASML
 
-## Éléments non confirmés concernant l'Export Controls Modernization Act
+Les réactions internationales à l'Export Controls Modernization Act of 2026 se sont concentrées sur la perturbation des chaînes d'approvisionnement et sur la portée du texte à l'égard des entreprises situées hors des États-Unis.[7][8]
 
-Au **25 décembre 2026**, le calendrier exact de la signature du président Trump, l'éventuel numéro de loi publique (Public Law) en résultant, les dates d'entrée en vigueur ainsi que les règlements d'application du BIS demeurent non confirmés.[14][17] Le projet de lobbying privé prêté à ASML provient d'une source anonyme citée par CNBC et non d'une déclaration officielle de l'entreprise.[9] Le document précis de l'exécutif sur lequel repose la mention par BBC News d'une restriction sur la location de puissance de calcul à l'étranger dès la mi-février 2027 et d'une liste d'interdiction visant cinq pays, tout comme les critères détaillés d'exemption pour les usines de semi-conducteurs de pays alliés implantées en Chine au titre du texte `BILLS-119s6088es`, restent également non confirmés.[4][10]
+- **Chine :** Le 25 décembre 2026, BBC News a rapporté que le ministère chinois du Commerce avait averti que le projet de loi provoquerait des « perturbations massives » et le chaos dans les chaînes d'approvisionnement internationales s'il entrait en vigueur, promettant des « contre-mesures résolues ».[7]
+- **Alliés des États-Unis :** L'Union européenne, le Japon et les Pays-Bas se sont opposés à la portée extraterritoriale du texte (l'application de règles américaines à des entreprises situées en dehors des États-Unis).[7][8] La Chambre de commerce de l'UE en Chine a prévenu que ses membres risquaient de s'exposer à des sanctions à la fois de la part des États-Unis et de la Chine.[7]
+- **ASML :** Le 23 décembre 2026, citant une source anonyme proche du dossier, CNBC a rapporté que le fabricant néerlandais de systèmes de lithographie [ASML](https://mimirwiki.com/fr/wiki/asml) envisageait de faire pression sur les parlementaires américains afin d'assouplir les règles relatives aux équipements et de pouvoir continuer à assurer la maintenance des machines déjà installées en Chine.[10] ASML a averti que ces règles pourraient perturber davantage les chaînes d'approvisionnement mondiales des semi-conducteurs et aggraver les pénuries existantes, selon BBC News.[7]
 
 ## Questions fréquentes
 
-### Le projet de loi S. 6088 est-il promulgué au 25 décembre 2026 ?
+### L'Export Controls Modernization Act of 2026 est-il actuellement en vigueur ?
 
-Non. Le 24 décembre 2026, le président Donald Trump a déclaré à NBC News qu'il signerait le texte S. 6088 et n'y opposerait pas son veto dès qu'il lui serait transmis, mais au 25 décembre 2026, aucune annonce officielle de signature n'avait été publiée par la Maison-Blanche. Il a exprimé son intention de signer, mais le projet de loi n'est pas encore promulgué. [14][17]
+Non. Au 28 décembre 2026, le projet S. 6088 a été adopté par le Congrès mais n'a pas encore force de loi. NBC News a rapporté qu'ayant été transmis au président Donald Trump le 21 décembre, le texte entrera automatiquement en vigueur s'il ne le signe pas et n'y oppose pas son veto d'ici le 1er janvier 2027. [4][6]
 
-### Qu'a déclaré le président Trump au sujet de la signature ou d'un veto concernant le texte S. 6088 ?
+### Le président Donald Trump va-t-il signer le projet S. 6088 ?
 
-Après avoir répondu « Nous verrons » le 22 décembre 2026 et évoqué auprès du Wall Street Journal des risques pour l'industrie et de guerre commerciale, Donald Trump a déclaré à NBC News le 24 décembre que, même s'il estime que ce texte « peut causer beaucoup de problèmes », il le signera et « n'opposera pas de veto ». [8][12][13][14]
+Donald Trump a déclaré le 27 décembre 2026 qu'il ne signerait pas le projet S. 6088, revenant sur ses propos tenus le 24 décembre auprès de NBC News selon lesquels il le signerait. Il a ajouté qu'il laisserait le texte suivre son cours sans y opposer son veto, lui permettant ainsi d'entrer automatiquement en vigueur en vertu de la Constitution si le Congrès reste en session. [4][5][6][9]
 
-### Quel a été le résultat du vote de la Chambre des représentants des États-Unis sur le texte S. 6088 ?
+### Quelles puces Nvidia seraient interdites en Chine en vertu de ce projet de loi ?
 
-Le 21 décembre 2026 à 16 h 33 EST (scrutin nominal 382), la Chambre des représentants a adopté le projet de loi S. 6088 par 331 voix pour et 0 contre, avec 0 vote « présent » et 101 non-votants. [1]
+ABC News a rapporté que les puces Blackwell de Nvidia relèvent de la catégorie restreinte. Toute demande de licence visant à les expédier à un acheteur en Chine ou dans un autre pays préoccupant serait rejetée. Le modèle plus ancien Nvidia H200 relève quant à lui de la catégorie couverte, soumise à une licence pour chaque exportation, à un préavis de 15 jours au Congrès et à un plafonnement des expéditions vers la Chine et Macao à 50 % maximum des expéditions destinées aux clients américains. [1][5]
 
-### Pourquoi ASML se préparerait-elle à mener des actions de lobbying sur ce projet de loi ?
+### Quand les dispositions du projet de loi prendraient-elles effet ?
 
-CNBC a rapporté le 23 décembre 2026, en citant une personne proche du dossier, qu'ASML prévoit de demander des aménagements dans l'application du MATCH Act afin de pouvoir continuer à entretenir ses machines existantes en Chine (valant jusqu'à 100 millions de dollars chacune) et de solliciter des licences au cas par cas plutôt que de subir une interdiction générale. [9]
+L'obligation de licence, l'interdiction d'expédier des puces restreintes vers des pays préoccupants et le relèvement des sanctions s'appliqueraient dès le jour de l'entrée en vigueur de la loi. Les règles sur l'accès en nuage doivent être publiées sous 60 jours, les contrôles sur les équipements de fabrication de puces sous 150 jours et le suivi des puces dans un délai d'un an. [1][8]
 
-### Quelles limites à l'exportation l'article 2 impose-t-il aux puces d'IA couvertes ?
+### Le projet de loi empêche-t-il les entreprises chinoises d'utiliser des puces restreintes via le cloud ?
 
-Il impose des licences individuelles (en interdisant les licences générales), une certification préalable auprès du Congrès 15 jours à l'avance, un filtrage KYC contre tout accès à distance non autorisé, et plafonne les expéditions vers la RPC et Macao à 50 % maximum du total des expéditions destinées à un usage final aux États-Unis. [3]
+Oui, s'il est promulgué. Dans les 60 jours suivant son entrée en vigueur, le département du Commerce doit publier des règles définitives exigeant une licence lorsque des utilisateurs situés en Chine ou dans d'autres pays préoccupants accèdent à distance à des puces d'IA couvertes ou restreintes par l'intermédiaire de services d'informatique en nuage ou d'Internet. [1][8]
 
-### Quel est le lien entre la prolongation de la trêve commerciale sino-américaine et le contrôle des puces ?
+### Comment le projet de loi pourrait-il affecter les fabricants d'équipements tels qu'ASML ?
 
-Le 23 décembre 2026, des responsables américains ont annoncé une prolongation de six mois de la trêve commerciale entre les États-Unis et la Chine jusqu'au 10 juillet 2027 (selon Asia Economy), tandis que NPR a rapporté que la précédente trêve d'octobre 2025 avait déjà suspendu l'élaboration de réglementations sur les puces visant la Chine lors de pourparlers sur les terres rares. [11][12]
+Les machines les plus avancées d'ASML sont déjà interdites en Chine, mais le texte pourrait toucher des machines moins avancées ainsi que leur maintenance. Si les Pays-Bas n'alignent pas leurs contrôles sur ceux des États-Unis dans un délai de 150 jours (avec une prolongation possible jusqu'à 90 jours), les règles américaines s'appliqueraient à leurs équipements. Citant une source anonyme, CNBC a rapporté qu'ASML prévoyait de plaider en faveur d'aménagements afin de pouvoir continuer à assurer l'entretien de ses machines en Chine. [1][7][8][10]
 
 ## Phrases citables
 
-- Le Sénat américain a adopté le projet de loi S. 6088 par consentement unanime le 20 décembre 2026, et la Chambre des représentants l'a adopté par 331 voix contre 0 (101 non-votants) le 21 décembre 2026 lors du scrutin nominal 382. [1][3][5]
-- Le 24 décembre 2026, le président Donald Trump a déclaré à NBC News qu'il signerait le texte S. 6088 et n'y opposerait pas son veto « bientôt, dès qu'il me sera transmis », bien qu'aucun avis de signature de la Maison-Blanche n'ait été publié au 25 décembre 2026. [14][17]
-- Reuters a rapporté le 24 décembre 2026 que l'ambassade de Chine à Washington avait exhorté les États-Unis à interrompre l'adoption de cette législation et averti de contre-mesures résolues. [15]
-- CNBC a rapporté le 23 décembre 2026, citant une source bien informée, qu'ASML envisageait de faire du lobbying pour protéger la maintenance de ses machines installées en Chine et obtenir des licences au cas par cas dans le cadre du MATCH Act. [9]
-- NPR a rapporté le 22 décembre 2026 que des responsables du BIS décrivaient les projets de règles sur le détournement de puces en Asie du Sud-Est et l'accès à distance comme bloqués depuis plus d'un an sous l'autorité du sous-secrétaire Jeffrey Kessler, une allégation contestée par le BIS concernant l'examen des licences. [11]
-- Asia Economy a rapporté que le secrétaire américain au Trésor Scott Bessent et le représentant au Commerce (USTR) Jamieson Greer avaient annoncé le 23 décembre 2026 une prolongation de six mois de la trêve commerciale entre les États-Unis et la Chine jusqu'au 10 juillet 2027. [12]
-- L'article 2 interdit les licences générales pour les puces couvertes destinées aux pays préoccupants, impose une certification préalable de 15 jours auprès du Congrès et plafonne les expéditions vers la RPC et Macao à 50 % des expéditions destinées à un usage final aux États-Unis. [3]
-- L'article 3 exige une certification conjointe dans les 150 jours suivant la promulgation concernant les contrôles à l'exportation des équipements de semi-conducteurs par les pays fournisseurs alliés, et l'article 5 porte les plafonds des sanctions civiles à 1 200 000 dollars ou quatre fois la valeur de la transaction, avec un délai de prescription de 10 ans. [3][16][18]
+- L'Export Controls Modernization Act of 2026 (S. 6088) a été adopté par le Sénat américain par consentement unanime le 20 décembre 2026, puis par la Chambre des représentants par 331 voix contre 0 (101 non-votants) le 21 décembre 2026. [2][3][8]
+- Le 27 décembre 2026, le président Donald Trump est revenu sur son intention annoncée le 24 décembre de signer le projet S. 6088, déclarant qu'il ne le signerait pas mais le laisserait entrer en vigueur sans opposer son veto. [4][5][6][9]
+- NBC News a rapporté que, selon les registres du Congrès, le projet S. 6088 a été transmis à Donald Trump le 21 décembre 2026, ce qui signifie qu'il entrera automatiquement en vigueur s'il n'agit pas d'ici le 1er janvier 2027. [4][6]
+- Le projet S. 6088 obligerait le gouvernement américain à rejeter toute demande de licence visant à expédier des puces d'IA restreintes (performance totale de traitement d'au moins 21 000 ou bande passante DRAM d'au moins 6 500 Go/s) à des acheteurs situés dans des pays préoccupants ; selon ABC News, cette catégorie inclut les puces Nvidia Blackwell. [1][5]
+- Pour les puces d'IA couvertes, catégorie qui inclut selon ABC News la puce Nvidia H200, le projet S. 6088 imposerait une licence pour chaque exportation, un préavis de 15 jours au Congrès et des expéditions vers la Chine et Macao limitées à 50 % maximum des expéditions destinées aux clients américains. [1][5]
+- Le projet S. 6088 exigerait l'établissement de règles sur l'accès en nuage aux puces d'IA sous 60 jours, des contrôles sur les équipements de fabrication de puces sous 150 jours et un moyen de vérifier si les puces d'IA exportées ont été détournées dans un délai d'un an. [1][8]
+- Le projet S. 6088 porterait l'amende civile maximale pour violation des contrôles à l'exportation de 300 000 $ à 1 200 000 $, ou du double au quadruple de la valeur de la transaction, et ferait passer le délai de prescription des poursuites de cinq à dix ans. [1][3][8]
+- Le ministère chinois du Commerce a mis en garde contre une perturbation massive des chaînes d'approvisionnement si le projet S. 6088 entre en vigueur, tandis que l'UE, le Japon et les Pays-Bas se sont opposés à sa portée sur les entreprises non américaines. [7][8]
 
 ## Chronologie
 
-- 2026-11-25: Le BIS publie des ajouts à l'Entity List (FR Doc. 2026-23999, en vigueur le 23 nov.) ciblant la Malaisie, Singapour et la Thaïlande. [7]
-- 2026-12-18: Le département du Commerce ajoute 47 entreprises, dont Megaspeed Indonesia, à sa liste noire commerciale. [6]
-- 2026-12-20: Le Sénat américain adopte le texte S. 6088 par consentement unanime après l'avoir dissocié du projet de loi bloqué FY2027 NDAA. [3][4][5]
-- 2026-12-21: La Chambre des représentants américaine adopte le texte S. 6088 par 331 voix contre 0 (scrutin nominal 382, 16 h 33 EST), le transmettant à la Maison-Blanche. [1][4]
-- 2026-12-22: Donald Trump répond aux journalistes « Nous verrons » concernant la signature du texte S. 6088 et s'entretient avec le Wall Street Journal ; NPR publie une enquête sur les retards réglementaires du BIS. [8][9][11]
-- 2026-12-23: CNBC fait état des projets de lobbying d'ASML et des objections européennes et néerlandaises ; la BBC souligne les obstacles à l'inspection des baies de serveurs ; des responsables américains annoncent une prolongation de six mois de la trêve commerciale sino-américaine jusqu'au 10 juillet 2027. [9][10][12]
-- 2026-12-24: Donald Trump déclare à NBC News qu'il signera le texte S. 6088 et n'y opposera pas son veto dès qu'il lui sera transmis ; Reuters rapporte que l'ambassade de Chine à Washington a mis en garde contre des contre-mesures. [14][15]
+- 2026-12-20: Le Sénat américain adopte le projet S. 6088 par consentement unanime après avoir dissocié les contrôles sur les puces du projet de loi sur la défense pour l'exercice 2027, alors bloqué. [8]
+- 2026-12-21: La Chambre des représentants américaine adopte le projet S. 6088 par 331 voix contre 0 (101 non-votants, scrutin n° 382), et les registres du Congrès cités par NBC News montrent qu'il est transmis au président. [2][3][4]
+- 2026-12-23: Citant une source anonyme, CNBC rapporte qu'ASML prévoit de faire pression sur les parlementaires américains afin de préserver les activités de maintenance de ses équipements en Chine. [10]
+- 2026-12-24: Le président Donald Trump déclare à NBC News qu'il signera le projet S. 6088 et n'y opposera pas son veto. [9]
+- 2026-12-25: BBC News rapporte que le ministère chinois du Commerce a mis en garde contre des perturbations massives des chaînes d'approvisionnement et promis des contre-mesures résolues si le texte entre en vigueur. [7]
+- 2026-12-27: Donald Trump revient sur sa position sur Truth Social, affirmant qu'il ne signera pas le projet S. 6088 mais le laissera suivre son cours sans opposer son veto. [4][5][6]
 
 ## Sources
 
-1. Roll Call 382, Bill Number: S. 6088 (Export Controls Modernization Act). Office of the Clerk, U.S. House of Representatives. publié 2026-12-21. https://clerk.house.gov/Votes/2026382 (consulté 2026-12-24; tier 1: government or public registry)
-2. S. 6088 (ES) - Export Controls Modernization Act of 2026. U.S. Government Publishing Office (GovInfo). publié 2026-12-20. https://www.govinfo.gov/app/details/BILLS-119s6088es (consulté 2026-12-22; tier 1: government or public registry)
-3. S. 6088 (ES) Full Text XML - Export Controls Modernization Act of 2026. U.S. Government Publishing Office (GovInfo). publié 2026-12-20. https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xml/BILLS-119s6088es.xml (consulté 2026-12-22; tier 1: government or public registry)
-4. 美 하원, '반도체 수출통제 패키지' 331대 0 만장일치 통과…트럼프 서명만 남아. 전자신문 (ETNews). publié 2026-12-22. https://www.etnews.com/20261222000003 (consulté 2026-12-22; tier 2: academic or news)
-5. Senate approves AI chip export control bills amid Nvidia scandal. CNBC. publié 2026-12-20. https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html (consulté 2026-12-22; tier 2: academic or news)
-6. Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing. CNBC. publié 2026-12-18. https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html (consulté 2026-12-22; tier 2: academic or news)
-7. Additions to the Entity List (FR Doc. 2026-23999). Federal Register (BIS). publié 2026-11-25. https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list (consulté 2026-12-22; tier 1: government or public registry)
-8. Trump leaves open whether he'll sign AI chip export control bill. CNBC. publié 2026-12-22. https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html (consulté 2026-12-24; tier 2: academic or news)
-9. ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia. CNBC. publié 2026-12-23. https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html (consulté 2026-12-24; tier 2: academic or news)
-10. Why new US chip controls will be all but impossible to enforce. BBC News. publié 2026-12-23. https://www.bbc.co.uk/news/articles/cm200p74pq3eo (consulté 2026-12-24; tier 2: academic or news)
-11. Commerce office delayed AI chip rules for more than a year. NPR. publié 2026-12-22. https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule (consulté 2026-12-24; tier 2: academic or news)
-12. [뉴욕증시]미·중 무역 휴전 6개월 연장…나스닥 1.1% ↑. 아시아경제 (Asia Economy). publié 2026-12-24. https://www.asiae.co.kr/article/2026122405334778537 (consulté 2026-12-24; tier 2: academic or news)
-13. Trump hesitates to sign AI chip export bill: 'We'll see.'. Mashable. publié 2026-12-23. https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law (consulté 2026-12-24; tier 2: academic or news)
-14. Trump will sign sweeping export controls bill despite reservations. NBC News. publié 2026-12-24. https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312 (consulté 2026-12-25; tier 2: academic or news)
-15. Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation. Reuters (via Yahoo News). publié 2026-12-24. https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html (consulté 2026-12-25; tier 2: academic or news)
-16. Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026. U.S. House Foreign Affairs Committee. publié 2026-12-21. https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026 (consulté 2026-12-25; tier 1: government or public registry)
-17. Briefings & Statements. The White House. https://www.whitehouse.gov/briefings-statements/ (consulté 2026-12-25; tier 1: government or public registry)
-18. Congress Just Passed 'Significant' New Export-Control Legislation. Here's What It Would Do.. Kharon. publié 2026-12-22. https://www.kharon.com/brief/chip-export-controls-congress-trump-china (consulté 2026-12-25; tier 2: academic or news)
+1. S. 6088 Enrolled Bill (ENR). U.S. Government Publishing Office. https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm (consulté 2026-12-28; tier 1: government or public registry)
+2. Roll Call 382, Bill Number: S. 6088, 119th Congress, 2nd Session. Office of the Clerk, U.S. House of Representatives. publié 2026-12-21. https://clerk.house.gov/Votes/2026382 (consulté 2026-12-28; tier 1: government or public registry)
+3. Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026. U.S. House Foreign Affairs Committee. publié 2026-12-21. https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026 (consulté 2026-12-28; tier 1: government or public registry)
+4. In a reversal, Trump says he will not sign export control bill but will allow it to become law. NBC News. publié 2026-12-27. https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142 (consulté 2026-12-28; tier 2: academic or news)
+5. Trump says he won't sign chip export control bill but will let it become law. ABC News. publié 2026-12-27. https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507 (consulté 2026-12-28; tier 2: academic or news)
+6. Trump says he won't sign chip export control bill, but will allow it to move forward. CBS News. publié 2026-12-27. https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/ (consulté 2026-12-28; tier 2: academic or news)
+7. China warns of global economic chaos over US chip law. BBC News. publié 2026-12-25. https://www.bbc.co.uk/news/articles/c9x22ny8pjpno (consulté 2026-12-28; tier 2: academic or news)
+8. The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More. Baker McKenzie. publié 2026-12-24. https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/ (consulté 2026-12-28; tier 2: academic or news)
+9. Trump will sign sweeping export controls bill despite reservations. NBC News. publié 2026-12-24. https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312 (consulté 2026-12-28; tier 2: academic or news)
+10. ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia. CNBC. publié 2026-12-23. https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html (consulté 2026-12-28; tier 2: academic or news)
 
 ## Citer cette page
 
-Mimirwiki. "Export Controls Modernization Act of 2026 (S. 6088)." Version c320be5e, 2026-12-25. https://mimirwiki.com/fr/wiki/export-controls-modernization-act
+Mimirwiki. "Export Controls Modernization Act of 2026 (S. 6088)." Version 6b47f44b, 2026-12-28. https://mimirwiki.com/fr/wiki/export-controls-modernization-act
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/export-controls-modernization-act](https://mimirwiki.com/fr/wiki/export-controls-modernization-act)

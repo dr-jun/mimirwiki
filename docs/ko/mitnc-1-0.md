@@ -1,13 +1,13 @@
 ---
-title: "MITNC-1.0 라이선스 (MIT + NO CLAUDE 라이선스)"
-subtitle: "Anthropic, PBC만 권리에서 배제하고 나머지에 MIT식 권한을 부여하는 맞춤형 소스 공개 라이선스"
+title: "MITNC 라이선스 (MIT + No Claude)"
+subtitle: "앤트로픽 등 일부 AI 회사의 이용을 금지하는 소스 공개 라이선스"
 canonical_url: https://mimirwiki.com/ko/wiki/mitnc-1-0
 language: ko
 page_class: entity
-revision_sha256: 45ad9d61ac9c9253905fd85214a2f152fb2be96d41bfc90368a3e2ca9631e7e3
-date_modified: 2026-12-21
+revision_sha256: f4fd5b02d634637b62cef7c9ebcd95cfca7b0fe80e436a15a9a94e5378884e81
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 12
 alternates:
   md: https://mimirwiki.com/ko/wiki/mitnc-1-0.md
   txt: https://mimirwiki.com/ko/wiki/mitnc-1-0.txt
@@ -29,108 +29,139 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/ko/wiki/mitnc-1-0](https://mimirwiki.com/ko/wiki/mitnc-1-0)
 
-# MITNC-1.0 라이선스 (MIT + NO CLAUDE 라이선스)
+# MITNC 라이선스 (MIT + No Claude)
 
-> 앤트로픽이 차기 Opus 모델의 외부 LLM 사전학습 연구 차단을 발표한 다음 날(2026년 12월 19일) 공개된 MITNC-1.0은 파생 가중치·데이터셋 전파(flow-down) 조항과 EU DSM 지침 제4조 제3항 TDM 거부를 결합해 Anthropic을 배제한다. 특정 기업을 차별하므로 표준 MIT·자유 소프트웨어 라이선스와 구별되는 맞춤형 소스 공개 라이선스이며, 12월 21일 GitHub 별 17,132개를 기록했다.
+> MITNC는 2026년 12월 19일 'MIT + NO CLAUDE License(MITNC-1.0)'라는 이름으로 처음 나왔다. 앤트로픽이 다음 Claude Opus 모델부터 외부의 대형언어모델 사전학습 연구를 막겠다고 발표한 다음 날이다. 12월 24일 나온 1.1 버전 'MIT + No Capture License'는 회사 이름을 빼고 행동을 기준으로 AI 회사를 제외한다. 12월 28일 깃허브 별표는 약 25,700개다.
 
-MITNC-1.0(MIT + NO CLAUDE License, SPDX 표기 LicenseRef-MITNC-1.0)은 2026년 12월 19일 The Shop이 GitHub에 공개한 맞춤형 소스 공개(source-available) 라이선스다. Anthropic, PBC와 계열사·크롤러·모델만 모든 권리에서 제외하고 나머지 이용자에게 MIT식 권한을 부여한다.
+MITNC는 누구나 코드와 데이터, AI 모델 가중치를 자유롭게 쓰고 고치고 나눌 수 있게 하되 앤트로픽(1.0 버전) 또는 정해진 행동 기준에 해당하는 AI 회사(1.1 버전)는 쓰지 못하게 하는 라이선스다. The Shop이 2026년 12월 깃허브에 공개했다. 내용은 누구나 볼 수 있지만 모두에게 같은 권리를 주지는 않으므로, 저장소는 이 라이선스를 오픈소스와 구분해 소스 공개(source-available) 라이선스라고 부른다.
 
-**다른 이름:** MITNC-1.0, MIT + NO CLAUDE License, LicenseRef-MITNC-1.0
+**다른 이름:** MITNC-1.0, MITNC-1.1, MIT + NO CLAUDE License, MIT + No Capture License, LicenseRef-MITNC-1.0, LicenseRef-MITNC-1.1
 
 ## 핵심 정보
 
-- **SPDX 식별자:** LicenseRef-MITNC-1.0 [2]
-- **공개처·저장소:** The Shop (github.com/the-shop/mitnc) [1]
-- **생성 시각:** 2026-12-19T13:24:49Z [4]
-- **GitHub 지표 (12/21):** 별 17,132개 · 포크 439개 (기준 2026-12-21) [4]
-- **배제 대상:** Anthropic, PBC·계열사·크롤러·모델 [2]
+- **발행·저장소:** The Shop (github.com/the-shop/mitnc) [3]
+- **버전 공개일:** 1.0: 2026년 12월 19일, 1.1: 2026년 12월 24일 [12]
+- **제외 대상:** 1.0은 앤트로픽, 1.1은 행동 기준에 해당하는 AI 회사 [3]
+- **분류:** 소스 공개 (OSI 오픈소스 아님) [3]
+- **깃허브 별표 (2026-12-28):** 약 25,700개, 포크 734개 (기준 2026-12-28) [3]
 
 ## 기본 정보
 
-- **라이선스명:** MIT + NO CLAUDE License (MITNC-1.0) [2]
-- **SPDX 식별자:** LicenseRef-MITNC-1.0 [2]
-- **작성·공개:** The Shop [2]
-- **공개 일시:** 2026-12-19T13:24:49Z [4]
-- **분류:** 맞춤형 소스 공개(비자유 소프트웨어) [6]
-- **적용 범위:** 코드·연구·문서·벤치마크·데이터셋·가중치 [2]
-- **배제 대상:** Anthropic, PBC 및 계열사 [2]
-- **GitHub 별 / 포크:** 17,132개 / 439개 (2026-12-21) [4]
+- **라이선스 이름:** MIT + NO CLAUDE (1.0), MIT + No Capture (1.1) [1]
+- **발행 주체:** The Shop [3]
+- **1.0 버전 공개일:** 2026-12-19 [12]
+- **1.1 버전 공개일:** 2026-12-24 [12]
+- **SPDX 식별자 (1.1 버전):** LicenseRef-MITNC-1.1 [1]
+- **오픈소스 여부:** 소스 공개 (OSI 오픈소스 아님) [3]
+- **권리 회복 조건 (1.1):** 행동을 멈춘 사실이 30일 연속 공개적으로 확인될 때 [1]
+- **깃허브 규모 (2026-12-28):** 별표 약 25,700개, 포크 734개 (기준 2026-12-28) [3]
 
-## MITNC-1.0 등장 배경과 확산
+## MITNC 라이선스의 허용 범위와 작동 방식
 
-**MITNC-1.0**(`the-shop/mitnc`)은 [앤트로픽](https://mimirwiki.com/ko/wiki/anthropic)이 2026년 12월 18일 차기 Opus 모델의 외부 LLM 사전학습 연구를 차단하고 내부 연구 모델은 제외한다고 발표한 하루 뒤(`2026-12-19T13:24:49Z`) GitHub에 공개됐다.[3][4][5] **2026년 12월 21일** GitHub API 실시간 조회 기준 **별 17,132개·포크 439개**를 기록했으며, `manuelpaulo/awesome-mitnc` 같은 채택 목록 저장소도 등장했다.[4][8]
+MITNC 라이선스는 제외 대상이 아닌 모든 사람에게 자료를 쓰고, 복사하고, 고치고, 배포하고, 팔 권리를 준다. 소프트웨어, 연구, 문서, 벤치마크, 데이터셋, AI 모델 가중치에 붙일 수 있다.[1][2] 제외 조건은 자료를 따라간다. 다시 배포한 사본, 그 자료로 만든 데이터셋과 벤치마크, 미세 조정한(fine-tuned) 가중치에도 같은 조건이 적용된다.[1][2]
 
-## MITNC-1.0 핵심 조항: 배제·전파·TDM 거부
+일반 이용자는 자기 일을 위해 MITNC 코드를 AI 서비스에 넣어도 된다.[1][3] 그렇게 해도 제외 대상 AI 회사가 그 내용을 보관하거나, 학습에 쓰거나, 모델 평가에 쓸 권리를 얻지는 않는다.[1][2] 저장소는 이 라이선스가 법률 자문이 아니며, 깃허브나 허깅페이스 같은 사이트는 이용자가 동의한 약관에 따라 따로 권리를 가질 수 있다고 안내한다.[3]
 
-라이선스는 소프트웨어·소스코드·연구·산문·문서·벤치마크·데이터셋·가중치·설정 파일('Work') 전반에 적용된다.[2] 핵심 조항은 세 가지다.
+## MITNC 1.0 버전과 1.1 버전 비교
 
-- **제외 대상(제2조 a):** Anthropic, PBC와 승계인·양수인·계열사, 대리 임직원·계약자, 운영 크롤러, 학습·사후학습·증류·평가 파이프라인, 제품, 내부 연구 모델에는 어떠한 저작권·특허·이용 권리도 부여하지 않는다.[2][3]
-- **전파·종료(제1조·제2조 d):** 재배포·재라이선스 및 학습된 가중치·데이터셋·벤치마크를 포함한 파생물에도 제2조 배제가 그대로 전파된다. 위반 시 위반자 권리가 자동 종료되나, 제3자 비배제 이용자의 비의도적 위반은 서면 통지 후 30일 내 시정 시 복구된다.[2]
-- **TDM 거부(제2조):** EU 디지털 단일시장 저작권 지침(`Directive 2019/790`) 제4조 제3항 등 전 세계 텍스트·데이터 마이닝(TDM) 예외에 대한 명시적 거부(opt-out)를 담는다. 공개 저장소 게시나 독립 이용자의 비(非)앤트로픽 목적 도구 사용이 앤트로픽에 보유·학습·평가·증류 권한을 주지 않음을 명시한다.[2][3]
+The Shop은 2026년 12월 19일 MITNC-1.0을 공개했고 12월 24일 MITNC-1.1로 바꿨다.[12] 1.0 버전 원문은 저장소의 `versions` 폴더에 남아 있고, 이미 1.0으로 공개한 자료에는 계속 1.0이 적용된다.[3]
 
-## 표준 MIT·자유 소프트웨어 라이선스와의 비교
-
-MITNC-1.0은 표준 **MIT 라이선스**(SPDX `MIT`) 문구를 차용했지만, 특정 단일 기업을 배제하고 파생물까지 제한을 전파하므로 성격이 다르다.[2][6]
-
-| 비교 항목 | 표준 MIT (`MIT`) | MITNC-1.0 (`LicenseRef-MITNC-1.0`) |
+| 항목 | 1.0 버전 (`MITNC-1.0`) | 1.1 버전 (`MITNC-1.1`) |
 | --- | --- | --- |
-| 모든 개인·기업에 동일 권한 | 부여 [6] | 불가 (Anthropic, PBC 배제) [2] |
-| 연구·데이터셋·가중치 명시 | 주로 코드·문서 | 가중치·데이터셋·벤치마크 명시 [2] |
-| 파생물 전파(flow-down) 배제 | 없음(고지 의무만) [6] | 있음(제2조 파생물 적용) [2] |
-| TDM 거부 조항 | 없음 | 있음(EU 지침 2019/790 제4조 제3항 인용) [2] |
-| 자유 소프트웨어 분류 | 자유 소프트웨어(GNU 목록 Expat/MIT) [7] | 맞춤형 소스 공개(특정 기업 배제) [2][6] |
+| 공개일 | 2026-12-19 [12] | 2026-12-24 [12] |
+| 이름 | MIT + NO CLAUDE License [2] | MIT + No Capture License [1] |
+| 제외 대상 | [앤트로픽](https://mimirwiki.com/ko/wiki/anthropic)과 계열사, 앤트로픽을 위해 일하는 사람, Claude와 크롤러 등 앤트로픽의 시스템 [2] | 회사 이름을 적지 않는다. 공개된 남의 저작물로 범용 AI 모델을 학습시킨 회사가 (1) 공개 모델에서는 합법적인 과학, 소프트웨어, 보안, AI 연구를 막으면서 내부 모델에는 그런 제한을 두지 않거나, (2) 최신 모델을 초대하거나 심사한 고객에게만 주고 대중에게는 같은 수준의 모델을 주지 않으면 제외한다 [1] |
+| 제외가 풀리는 조건 | 앤트로픽이 권리를 되찾는 조항 없음 [2] | 그 행동을 멈춘 사실이 30일 연속 공개적으로 확인되면 권리가 자동으로 돌아옴 [1] |
+| 예외 | 없음 [2] | 제한 없는 모델 가중치 공개, 불법 행위·아동 성착취물·대량살상무기·무단 사이버 공격을 막는 좁은 안전장치, 제재·수출통제 등 법적 의무, 90일까지의 출시 전 시험 등 [1] |
 
-## MITNC-1.0 미확인 사항 및 제외 출처
+2026년 12월 28일 기준 `the-shop/mitnc` 깃허브 저장소는 별표 약 25,700개, 포크 734개를 기록했다.[3]
 
-2026년 12월 21일 기준 특정 기업 단일 배제 조항과 파생 학습 가중치로의 전파 조항이 법원에서 집행 가능한지 여부는 판례로 검증되지 않았다.[2] 앤트로픽의 공식 입장이나 크롤링·학습 정책 변경 여부도 미확인이다.[5] 언론 요약에서 언급된 `the-shop/robotic` 저장소는 12월 21일 직접 확인 시 HTTP 404를 반환했고, EU EUR-Lex(`2019/790`)와 `opensource.org/osd`도 각각 HTTP 202·403으로 직접 본문 확인 출처에서 제외했다.
+## MITNC가 오픈소스로 분류되지 않는 이유
+
+MITNC 저장소는 이 라이선스가 소스 공개(source-available) 라이선스이고 오픈소스가 아니라고 적는다.[3] 오픈소스 정의(Open Source Definition)는 특정한 사람이나 집단을 차별하지 못하게 하는데, MITNC는 일부 회사를 제외하기 때문이다.[3] 반면 표준 MIT 라이선스(SPDX `MIT`)는 누구에게나 똑같은 권리를 준다.[4]
+
+저장소 안내에 따르면 MITNC는 GPL, AGPL 코드와 섞어 쓸 수 없고 데비안(Debian), 페도라(Fedora) 같은 오픈소스 저장소에도 맞지 않는다.[3]
+
+## MITNC 조항을 쓴 프로젝트
+
+2026년 12월 중국 AI 팀 두 곳이 MITNC 조항을 썼다. 한 곳은 라이선스를 그대로 적용했고, 다른 한 곳은 한 조항만 가져다 썼다.[5][6][7][8]
+
+| 프로젝트 | 회사 | 날짜 | 적용 방식 |
+| --- | --- | --- | --- |
+| RefineICL-2 (표 데이터용 AI 모델) | 앤트그룹의 AI 연구팀 InclusionAI [6] | 2026-12-22 [6] | 원본 코드, 모델 가중치, 기술 보고서에 MITNC-1.0 적용 [5] |
+| StartLux-Prism v1.1 (추론 엔진) | StartLux | 2026-12-24 [7][8] | 자체 라이선스에 앤트로픽을 제외하는 MITNC-1.0의 2조만 넣음 [7] |
+
+StartLux의 자체 라이선스(StartLux-Prism v1.1 Source-Available License)는 MITNC보다 조건이 엄격하다. 비상업적 이용만 허용하고, 회사가 상업적으로 쓰려면 따로 계약해야 한다.[7]
+
+## 앤트로픽의 연구 제한과 양쪽의 주장
+
+MITNC는 앤트로픽이 2026년 12월 18일 발표한 정책에 반발해 나왔다.[8] 앤트로픽은 다음 Opus 모델부터 외부 이용자가 Claude로 대형언어모델(LLM)의 사전학습을 연구하지 못하게 하겠다고 밝혔다. 사전학습은 대형언어모델을 만드는 첫 단계다. 학습 데이터, 토크나이저(글을 작은 단위로 나누는 도구), 모델 구조, 최적화 기법, 확장에 관한 작업이 막히며, 앤트로픽의 내부 연구용 모델에는 이 제한이 없다.[9] 제한은 12월 21일 나온 [Claude Opus 5.6](https://mimirwiki.com/ko/wiki/claude-5-6)부터 적용됐고, 해당 요청은 Opus 5.5로 넘어간다. 앤트로픽은 전체 세션의 0.1% 미만이 영향을 받는다고 추정했다.[10]
+
+앤트로픽은 세 가지 이유를 들었다. 안전장치가 없는 강력한 모델이 퍼질 수 있고, AI의 발전이 사람의 통제를 앞지를 수 있으며, 중국이 따라잡을 수 있다는 것이다.[9] 비판하는 쪽은 앤트로픽이 자기 연구자에게는 그 능력을 남겨 둔 점을 문제 삼는다. 일부 연구자는 Claude 구독을 끊었고, 이런 반발은 'de-Claude'라고 불린다고 The Indian Express가 보도했다.[11] 앤트로픽은 12월 21일 회사 안의 AI 연구에도 한계가 있어야 한다는 비판에 공감한다며, 다음 대형 사전학습을 6주 이상 미뤘다고 밝혔다.[10]
 
 ## 자주 묻는 질문
 
-### MITNC-1.0 라이선스란 무엇입니까?
+### MITNC 라이선스란 무엇인가요?
 
-2026년 12월 19일 The Shop이 공개한 맞춤형 소스 공개 라이선스(LicenseRef-MITNC-1.0)로, Anthropic, PBC 및 계열사·크롤러·모델만 모든 권리에서 배제하고 나머지 이용자에게 MIT식 권한을 부여합니다. [1][2]
+MITNC는 The Shop이 2026년 12월 깃허브에 공개한 소스 공개 라이선스입니다. 코드, 데이터, AI 모델 가중치를 자유롭게 쓰고 고치고 나눌 수 있게 하되, 1.0 버전은 앤트로픽을, 1.1 버전은 정해진 행동 기준에 해당하는 AI 회사를 제외합니다. [1][2][3]
 
-### MITNC-1.0이 만들어진 계기는 무엇입니까?
+### MITNC는 오픈소스인가요?
 
-앤트로픽이 2026년 12월 18일 차기 Opus 모델에서 외부 이용자의 LLM 사전학습 연구를 차단하되 내부 연구 모델에는 제한을 두지 않겠다고 발표한 직후 반발 성격으로 공개됐습니다. [3][5]
+아닙니다. 저장소 스스로 오픈소스가 아닌 소스 공개 라이선스라고 밝힙니다. 오픈소스 정의는 특정한 사람이나 집단에 대한 차별을 금지하기 때문입니다. GPL이나 AGPL 코드와 섞어 쓸 수 없고 데비안, 페도라 같은 저장소에도 맞지 않습니다. 표준 MIT 라이선스는 누구에게나 같은 권리를 줍니다. [3][4]
 
-### 표준 MIT나 자유 소프트웨어 라이선스로 볼 수 있습니까?
+### 1.1 버전에서 무엇이 바뀌었나요?
 
-아닙니다. GNU 목록에 자유 소프트웨어로 등재된 표준 MIT(SPDX MIT)와 달리 특정 기업을 명시적으로 차별·배제하므로 맞춤형 소스 공개 라이선스로 구분됩니다. [2][6][7]
+2026년 12월 24일 나온 1.1 버전(MIT + No Capture License)은 앤트로픽의 이름을 뺐습니다. 공개 모델에서는 합법적인 연구를 막으면서 내부 모델에는 제한을 두지 않거나, 최신 모델을 일부 고객에게만 주는 AI 회사를 제외합니다. 그 행동을 멈춘 사실이 30일 연속 공개적으로 확인되면 권리가 돌아옵니다. [1][12]
 
-### 파생 AI 가중치나 데이터셋에도 배제가 적용됩니까?
+### MITNC 코드를 Claude에 넣어도 되나요?
 
-조항 문언상 제1조가 학습된 가중치·데이터셋·벤치마크 등 파생물에도 제2조 배제가 전파된다고 명시합니다. 다만 실제 법원 집행 가능성은 미검증입니다. [2]
+네, 자기 일을 위해 Claude 같은 AI 서비스에 넣어도 됩니다. 라이선스에는 그렇게 해도 제외 대상 회사가 그 코드를 보관하거나, 학습에 쓰거나, 모델 평가에 쓸 권리를 얻지 않는다고 적혀 있습니다. [1][2][3]
+
+### 어떤 회사가 쓰고 있나요?
+
+앤트그룹의 AI 연구팀 InclusionAI가 2026년 12월 22일 RefineICL-2 모델에 MITNC-1.0을 적용했습니다. StartLux는 라이선스 전체를 쓰지 않고, 앤트로픽을 제외하는 조항만 12월 24일 StartLux-Prism v1.1의 자체 라이선스에 넣었습니다. [5][6][7][8]
+
+### 왜 만들어졌나요?
+
+앤트로픽이 2026년 12월 18일, 외부 이용자는 Claude로 대형언어모델 사전학습을 연구하지 못하게 하고 내부 모델에는 제한을 두지 않겠다고 발표한 다음 날 공개됐습니다. 앤트로픽은 안전 위험과 중국과의 경쟁을 이유로 들었습니다. [9][12]
 
 ## 인용 문장
 
-- The Shop은 앤트로픽 발표 하루 뒤인 2026-12-19T13:24:49Z에 GitHub `the-shop/mitnc`로 MITNC-1.0을 공개했다. [3][4][5]
-- 2026년 12월 21일 GitHub API 기준 `the-shop/mitnc`는 별 17,132개, 포크 439개를 기록했다. [4]
-- MITNC-1.0은 Anthropic, PBC·계열사·크롤러·학습·평가 파이프라인·제품·내부 모델만 모든 권리에서 제외한다. [2]
-- 제1조는 학습 가중치·데이터셋·벤치마크 파생물 전파를, 제2조는 EU 지침 2019/790 제4조 제3항 TDM 거부를 규정한다. [2]
-- 표준 MIT(GNU 자유 소프트웨어 목록 등재)와 달리 특정 기업을 배제해 맞춤형 소스 공개 라이선스로 분류된다. [2][6][7]
-- 파생 가중치 배제 조항의 법적 집행 가능성과 앤트로픽의 공식 입장은 2026년 12월 21일 기준 미확인이다. [2][5]
+- The Shop은 2026년 12월 19일 앤트로픽과 그 계열사, Claude와 크롤러 같은 시스템을 제외하는 MITNC-1.0(MIT + NO CLAUDE License)을 공개했다. [2][12]
+- 2026년 12월 24일 나온 MITNC-1.1(MIT + No Capture License)은 회사 이름을 적지 않고 행동을 기준으로 AI 회사를 제외하며, 그 행동을 멈춘 사실이 30일 연속 공개적으로 확인되면 권리를 돌려준다. [1][12]
+- MITNC의 두 버전 모두 다시 배포한 사본과 그 자료로 만든 데이터셋, 벤치마크, 미세 조정한 모델 가중치에 같은 제외 조건을 적용한다. [1][2]
+- MITNC 저장소는 이 라이선스를 소스 공개 라이선스로 분류하며, GPL이나 AGPL 코드와 섞을 수 없고 데비안, 페도라 저장소에 맞지 않는다고 안내한다. [3]
+- 2026년 12월 28일 기준 the-shop/mitnc 깃허브 저장소는 별표 약 25,700개, 포크 734개를 기록했다. [3]
+- 앤트그룹의 AI 연구팀 InclusionAI는 RefineICL-2 모델에 MITNC-1.0을 적용했고, StartLux는 비상업용 자체 라이선스에 MITNC-1.0의 2조만 넣었다. [5][6][7][8]
+- 앤트로픽은 2026년 12월 18일 외부의 대형언어모델 사전학습 연구를 막겠다고 발표했고, 12월 21일 나온 Claude Opus 5.6부터 적용했다. 내부 연구용 모델에는 이 제한이 없다. [9][10]
+- 앤트로픽은 AI 연구 제한의 이유로 안전 위험과 중국과의 경쟁을 들고, 비판하는 쪽은 앤트로픽의 내부 모델이 제한에서 빠진 점을 문제 삼는다. [9][11]
 
 ## 연표
 
-- 2026-12-18: 앤트로픽이 차기 Opus 모델의 외부 LLM 사전학습 연구 차단을 발표했다. [5]
-- 2026-12-19: The Shop이 GitHub에 `the-shop/mitnc`(MITNC-1.0)를 공개했다. [1][2][4]
-- 2026-12-21: GitHub API 실시간 조회 기준 별 17,132개, 포크 439개를 기록했다. [4]
+- 2026-12-18: 앤트로픽이 다음 Opus 모델부터 외부 이용자의 사전학습 연구를 막고 내부 연구 모델은 제외한다고 발표한다. [9]
+- 2026-12-19: The Shop이 깃허브에 MITNC-1.0(MIT + NO CLAUDE License)을 공개한다. [2][12]
+- 2026-12-21: 사전학습 연구를 막는 제한이 적용된 Claude Opus 5.6이 나온다. [10]
+- 2026-12-22: SCMP에 따르면 InclusionAI가 RefineICL-2 모델에 MITNC-1.0을 적용한다. [5][6]
+- 2026-12-24: The Shop이 MITNC-1.1(MIT + No Capture License)을 공개하고, StartLux가 MITNC-1.0의 2조를 넣은 자체 라이선스로 StartLux-Prism v1.1을 공개한다. [1][7][12]
 
 ## 출처
 
-1. GitHub: the-shop/mitnc (MIT + NO CLAUDE License). GitHub (The Shop). 게시일 2026-12-19. https://github.com/the-shop/mitnc (확인일 2026-12-21; tier 3: official site)
-2. the-shop/mitnc LICENSE (MITNC-1.0 text). GitHub Raw (The Shop). 게시일 2026-12-19. https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE (확인일 2026-12-21; tier 3: official site)
-3. the-shop/mitnc README.md. GitHub Raw (The Shop). 게시일 2026-12-19. https://raw.githubusercontent.com/the-shop/mitnc/main/README.md (확인일 2026-12-21; tier 3: official site)
-4. GitHub API: repos/the-shop/mitnc (stars=17,132, forks=439). GitHub API. https://api.github.com/repos/the-shop/mitnc (확인일 2026-12-21; tier 3: official site)
-5. Expanding our safeguards on AI research. Anthropic. 게시일 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (확인일 2026-12-21; tier 3: official site)
-6. MIT License (SPDX standard comparison). SPDX. https://spdx.org/licenses/MIT.html (확인일 2026-12-21; tier 2: academic or news)
-7. Various Licenses and Comments about Them. GNU Project. https://www.gnu.org/licenses/license-list.html (확인일 2026-12-21; tier 2: academic or news)
-8. GitHub: manuelpaulo/awesome-mitnc. GitHub. https://github.com/manuelpaulo/awesome-mitnc (확인일 2026-12-21; tier 2: academic or news)
+1. MIT + No Capture License (MITNC-1.1). The Shop (GitHub). 게시일 2026-12-24. https://raw.githubusercontent.com/the-shop/mitnc/v1.1/LICENSE (확인일 2026-12-28; tier 3: official site)
+2. MIT + NO CLAUDE License (MITNC-1.0). The Shop (GitHub). 게시일 2026-12-19. https://raw.githubusercontent.com/the-shop/mitnc/main/versions/MITNC-1.0/LICENSE (확인일 2026-12-28; tier 3: official site)
+3. GitHub - the-shop/mitnc. The Shop (GitHub). 게시일 2026-12-24. https://github.com/the-shop/mitnc (확인일 2026-12-28; tier 3: official site)
+4. MIT License. SPDX. https://spdx.org/licenses/MIT.html (확인일 2026-12-28; tier 2: academic or news)
+5. LICENSE · inclusionAI/LingSante-Pulse-RefineICL-2 at main. InclusionAI (Hugging Face). https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE (확인일 2026-12-28; tier 3: official site)
+6. Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models. South China Morning Post. 게시일 2026-12-27. https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models (확인일 2026-12-28; tier 2: academic or news)
+7. StartLux-Prism v1.1 Source-Available License. StartLux (GitHub). 게시일 2026-12-24. https://github.com/StartLuxLabs/StartLux-Prism/blob/main/LICENSE.md (확인일 2026-12-28; tier 3: official site)
+8. "中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한"(종합). 연합뉴스. 게시일 2026-12-27. https://www.yna.co.kr/view/AKR20261227055951083 (확인일 2026-12-28; tier 2: academic or news)
+9. Expanding our safeguards on AI research. Anthropic. 게시일 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (확인일 2026-12-28; tier 3: official site)
+10. Introducing Claude Opus 5.6 and Claude Sonnet 5.6. Anthropic. 게시일 2026-12-21. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (확인일 2026-12-28; tier 3: official site)
+11. The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?. The Indian Express. 게시일 2026-12-24. https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/ (확인일 2026-12-28; tier 2: academic or news)
+12. Commits - the-shop/mitnc - GitHub. The Shop (GitHub). 게시일 2026-12-24. https://github.com/the-shop/mitnc/commits/main (확인일 2026-12-28; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "MITNC-1.0 라이선스 (MIT + NO CLAUDE 라이선스)." 버전 45ad9d61, 2026-12-21. https://mimirwiki.com/ko/wiki/mitnc-1-0
+Mimirwiki. "MITNC 라이선스 (MIT + No Claude)." 버전 f4fd5b02, 2026-12-28. https://mimirwiki.com/ko/wiki/mitnc-1-0
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/mitnc-1-0](https://mimirwiki.com/ko/wiki/mitnc-1-0)

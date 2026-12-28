@@ -1,13 +1,13 @@
 ---
 title: "Export Controls Modernization Act of 2026 (S. 6088)"
-subtitle: "Bipartisan U.S. bill tightening AI chip exports, location verification, and allied equipment controls"
+subtitle: "U.S. bill that bars the most powerful AI chips from China and requires chip tracking"
 canonical_url: https://mimirwiki.com/wiki/export-controls-modernization-act
 language: en
 page_class: entity
-revision_sha256: 1ef8e6d1fc4bf8727d453c39de9b23426661feef0dc2a2c0cfa08fa5b1d89804
-date_modified: 2026-12-25
+revision_sha256: 31e3b254b6d4fce70ba1b31f6561272c1d40fddd1c31c45d05f73e1fbc0e4591
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 18
+source_count: 10
 alternates:
   md: https://mimirwiki.com/wiki/export-controls-modernization-act.md
   txt: https://mimirwiki.com/wiki/export-controls-modernization-act.txt
@@ -31,139 +31,147 @@ translations:
 
 # Export Controls Modernization Act of 2026 (S. 6088)
 
-> After the Senate passed S. 6088 by unanimous consent on December 20, 2026 and the House passed it 331 to 0 (101 not voting) on December 21 (Roll Call 382), the bill awaited President Donald Trump's signature. On December 24, 2026, Trump told NBC News he will sign the bill and will not veto it. As of December 25, 2026, he has announced his intent to sign, and the bill is not yet enacted law.
+> As of December 28, 2026, S. 6088 is not yet law. On December 27, President Donald Trump said he would not sign the bill but would not veto it either, allowing it to move forward. NBC News reported that because Congress sent the bill to Trump on December 21, it becomes law automatically if he takes no action by January 1, 2027.
 
-The Export Controls Modernization Act of 2026 (S. 6088, 119th Congress) is a U.S. federal bill amending the Export Control Reform Act of 2018 to tighten export licensing, congressional oversight, chip location verification, and allied semiconductor-equipment alignment targeting countries of concern. It is not yet enacted law.
+The Export Controls Modernization Act of 2026 (S. 6088) is a U.S. bill, passed by Congress in December 2026, that would ban sales of the most powerful AI chips to China and other countries under a U.S. arms embargo. Less powerful AI chips would need a license for each sale and a way to verify that they were not diverted. The bill also covers cloud access to these chips, chipmaking equipment, and the copying of AI models. It would amend the Export Control Reform Act of 2018.
 
 **Also known as:** S. 6088, Export Controls Modernization Act, AI chip export control package
 
 ## Key facts
 
-- **Bill number:** S. 6088 (119th Congress, 2d Session) [3]
-- **Senate passage:** December 20, 2026 (unanimous consent) (as of 2026-12-20) [3]
-- **House passage:** 331 yea, 0 nay, 101 not voting (Dec 21) (as of 2026-12-21) [1]
-- **PRC/Macau chip cap:** ≤50% of U.S. end-use shipments [3]
-- **Status (Dec 25, 2026):** Intent to sign announced; not yet enacted law (as of 2026-12-25) [14]
+- **Status (2026-12-28):** Passed Congress; not yet law (Trump said he will neither sign nor veto) (as of 2026-12-28) [4]
+- **Senate passage:** December 20, 2026 (unanimous consent) (as of 2026-12-20) [8]
+- **House passage:** 331 yea, 0 nay, 101 not voting (Dec 21, Roll Call 382) (as of 2026-12-21) [2]
+- **Chips barred from China:** Total processing performance of 21,000 or more, or DRAM bandwidth of 6,500 GB/s or more [1]
+- **Cap on less powerful AI chips:** China and Macau shipments at most 50% of shipments to U.S. customers [1]
 
 ## Basic facts
 
-- **Short title:** Export Controls Modernization Act of 2026 [3]
-- **Bill ID:** S. 6088 (119th Congress) [2]
-- **Status (2026-12-25):** Passed Congress; president stated intent to sign (not yet law) (as of 2026-12-25) [14]
-- **Base statute amended:** Export Controls Act of 2018 (50 U.S.C. 4811+) [3]
-- **Senate vote:** Unanimous consent (Dec 20, 2026) [5]
-- **House Roll Call 382:** 331 Yea (166 R, 165 D), 0 Nay, 101 NV [1]
-- **House vote timestamp:** Dec 21, 2026, 4:33 p.m. EST [1]
-- **Enforcement officer rule:** ≥30 officers over 5-year program [3]
-- **Fentanyl Act extension:** Through December 31, 2033 (Sec. 7) [3]
+- **Short title:** Export Controls Modernization Act of 2026 [1]
+- **Bill number:** S. 6088 (119th Congress) [1]
+- **Status (2026-12-28):** Not yet law; Trump declined to sign or veto (as of 2026-12-28) [4]
+- **Automatic-law deadline:** January 1, 2027 (reported by NBC News) [4]
+- **Senate vote:** Unanimous consent (2026-12-20) [8]
+- **House vote:** 331 yea, 0 nay, 101 not voting (2026-12-21, Roll Call 382) [2]
+- **Countries of concern:** Countries under a U.S. arms embargo (Country Group D:5), plus Hong Kong and Macau [1]
+- **Civil penalty cap:** $1,200,000 or 4 times the transaction value (now $300,000 or twice) [1]
+- **Overseas officers:** At least 30 export control officers for 5 years [1]
 
-## Export Controls Modernization Act congressional passage
+## Which AI chips the Export Controls Modernization Act covers
 
-On **December 20, 2026** (legislative day December 19), the U.S. Senate passed **S. 6088**, the Export Controls Modernization Act of 2026, by unanimous consent after separating semiconductor export-control provisions from the stalled FY2027 National Defense Authorization Act (NDAA), whose cloture vote failed 56 to 42 according to ETNews.[3][4][5] CNBC reported that the defense bill failed to pass for the first time in over six decades, accelerating standalone passage amid heightened scrutiny of AI chip diversion to China.[5]
+The Export Controls Modernization Act of 2026 sorts AI chips for data centers into two groups by technical scores.[1] Total processing performance (TPP) is the U.S. export-control score for computing power, and performance density relates that score to chip size.[1][8] DRAM bandwidth is how much data a chip reads from memory each second, and interconnect bandwidth is how much it exchanges with other chips.[1][8] Countries of concern are those under a U.S. arms embargo (Country Group D:5 in U.S. export rules) on the day the bill becomes law; Hong Kong and Macau are included.[1]
 
-One day later, at **4:33 p.m. EST on December 21, 2026**, the U.S. House of Representatives passed S. 6088 under suspension of the rules (**Roll Call 382**, 2/3 required) by **331 yeas to 0 nays**, with **101 members not voting** (Republicans: 166 yea, 52 not voting; Democrats: 165 yea, 48 not voting; Independent: 1 not voting).[1] Having cleared both chambers, the bill moved toward the White House for presidential action and is not yet enacted law.[4][14][17]
+| Category | Minimum score | Example chip reported | Sales to China |
+| --- | --- | --- | --- |
+| Restricted | TPP of 21,000, or DRAM bandwidth of 6,500 GB/s [1] | [Nvidia](https://mimirwiki.com/wiki/nvidia) Blackwell (ABC News) [5] | Every license application for a buyer located in a country of concern is denied. The same applies anywhere to companies on the U.S. list of Chinese military companies (Section 1260H) and companies they own [1][8] |
+| Covered | TPP of 4,800; or TPP of 2,400 with density of 1.6; or TPP of 1,600 with density of 3.2; or DRAM bandwidth of 1,400 GB/s, interconnect bandwidth of 1,100 GB/s, or 1,700 GB/s for both together [1] | Nvidia H200 (ABC News) [5] | A license is needed for each export, and Congress sees the application at least 15 days before approval. Shipments of a chip to China and Macau may not exceed 50% of its shipments to U.S. customers [1] |
 
-## Export Controls Modernization Act key provisions (S. 6088)
+A company in another country whose headquarters or top parent company is in a country of concern would face a presumption of denial, meaning the default answer is no.[1][8] Chips that are not designed or sold for data centers are exempt, and so are processors such as CPUs that are not graphics chips (GPUs) or similar products.[1]
 
-According to the engrossed Senate text (`BILLS-119s6088es.xml`) and a House Foreign Affairs Committee summary, S. 6088 comprises seven sections combining provisions from the **AI Overwatch Act**, **Remote Access Security Act**, **Chip Security Act**, **MATCH Act**, and **BLADE Act**:[2][3][4][5][16]
+## Other rules in the Export Controls Modernization Act
 
-- **Sec. 2 (Covered integrated circuits):** Requires individual licenses (explicitly prohibiting general licenses) for exports, reexports, or in-country transfers of covered or restricted integrated circuits to entities located or headquartered in (or ultimately owned in) a country of concern. Requires congressional certification at least **15 days** before approving a license, including confirming adequate U.S. supply, KYC procedures blocking unauthorized remote access, and that aggregate shipments to the PRC and Macau do not exceed **50%** of total shipments for U.S. end use.[3]
-- **Sec. 3 (Multilateral equipment alignment):** Requires a joint certification within **150 days** of enactment confirming whether allied supplier countries have implemented harmonized semiconductor-equipment controls.[3]
-- **Sec. 4 (Chip Security):** Addresses anti-diversion measures including ping-based **location verification** through trusted landmark servers or combined secure software/firmware mechanisms.[3]
-- **Sec. 5 (Enforcement & oversight):** Establishes a **5-year Export Control Officer Program** placing at least **30 officers** at U.S. diplomatic or consular posts, raises civil penalty caps under the Export Control Reform Act of 2018 from **$300,000** to **$1,200,000** and from **twice** to **four times** the transaction value, and extends the statute of limitations for export-control violations to **10 years**.[3][16][18]
-- **Sec. 6 & Sec. 7:** Expresses a Sense of Congress against large-scale adversarial AI **distillation** efforts (Sec. 6) and extends Section 7234 of the **Fentanyl Sanctions Act** through **December 31, 2033** (Sec. 7).[3]
+The Export Controls Modernization Act of 2026 also covers five other areas. The deadlines run from the day the bill becomes law.[1]
 
-## Export Controls Modernization Act context and enforcement challenges
+- **Cloud access:** Within 60 days, the Commerce Department must issue final rules that require a license when users in countries of concern reach covered or restricted chips over the internet or through a cloud service.[1][8]
+- **Chip tracking:** Within one year, exported AI chips must be secured by a method that can verify whether they were diverted; an assessment is due at 210 days and draft rules at 270 days.[1] The text lists on-site audits, periodic statements by U.S.-headquartered companies that all of their chips are accounted for, and location checks through a trusted server.[1] It does not require a kill switch (a feature that disables a chip remotely) or location checks that need hardware changes, but the law firm Baker McKenzie notes that it does not forbid Commerce from requiring them.[1][8]
+- **Chipmaking equipment:** Within 90 days Commerce must list key equipment and facilities. Within 150 days it must issue controls on U.S.-made equipment and certify whether each allied supplier country has matching controls, with one extension of up to 90 days.[1][8] If an ally has not matched them, U.S. rules would apply to that country's equipment as well; this section ends after five years.[1][8] The most advanced machines made by [ASML](https://mimirwiki.com/wiki/asml), which use [extreme ultraviolet (EUV) light](https://mimirwiki.com/wiki/euv-lithography), are already banned from China, but less advanced machines and maintenance could be affected.[7]
+- **Copying of AI models:** The bill targets model extraction attacks, meaning the unauthorized, large-scale copying of a closed AI model's abilities to build or improve another model.[1] Within 210 days Commerce must decide whether to put listed foreign attackers on the [Entity List](https://mimirwiki.com/wiki/bis-entity-list), and the president may sanction foreign providers of the fraudulent accounts used in such attacks.[1][8] These powers end after five years.[1]
+- **Penalties and staff:** The maximum civil penalty under the Export Control Reform Act would rise from $300,000 to $1,200,000, or from twice to four times the value of the transaction.[1][8] The time limit for bringing cases would go from five years to 10, and at least 30 export control officers would be posted at U.S. embassies and consulates for five years.[1][3][8]
 
-The bill advanced alongside escalating executive-branch enforcement against chip diversion through Southeast Asia. On **November 25, 2026**, the Bureau of Industry and Security (BIS) published a final rule in the Federal Register (`FR Doc. 2026-23999`, effective November 23, 2026) adding entities in **Malaysia, Singapore, and Thailand** to the Entity List.[7] On **December 18, 2026**, CNBC reported that the Commerce Department blacklisted **47 companies**, including **Megaspeed's Indonesia operation**, a day after Commerce Secretary Howard Lutnick testified to the Senate Banking Committee amid controversy over alleged diversion of Nvidia chips to China.[5][6]
+## Implementation timetable if S. 6088 becomes law
 
-On **December 22, 2026**, NPR cited eight current and former BIS and Commerce officials (six speaking anonymously) reporting that draft rules targeting Southeast Asian diversion (Malaysia, Thailand, Singapore) and remote access had stalled for **more than a year** amid procedural delays, micromanagement, and indecision under BIS Under Secretary **Jeffrey Kessler**, closely coordinated with Secretary **Howard Lutnick**.[11] A BIS spokesperson rejected the allegation that Kessler personally reviewed all 30,000+ annual license applications and pointed to nonbinding May 2025 KYC and remote-access guidance.[11] Separately, BBC News reported on **December 23, 2026** that practical enforcement remains difficult because Nvidia chips commonly ship in pre-assembled server racks holding **72 chips and 36 processors** (roughly the size of a large refrigerator and weight of an average car), obscuring internal silicon during customs checks; BBC also reported that Malaysia, Singapore, Thailand, Indonesia, and Brazil sit on a banned list and cited a mid-February 2027 restriction barring overseas data centers from renting high-end compute to Chinese firms.[10] ETNews noted that if enacted, S. 6088 could affect **Samsung Electronics** and **SK hynix** regarding Chinese fabrication-plant exceptions and Korean equipment suppliers exposed to China.[4]
+The Export Controls Modernization Act of 2026 counts its deadlines from the day the bill becomes law.[1]
 
-## Export Controls Modernization Act White House status and industry pushback
+| Time after becoming law | What the bill requires |
+| --- | --- |
+| Immediately | Licenses are mandatory for covered and restricted chips, and applications to send restricted chips to countries of concern are denied. Higher penalties apply to new violations [1] |
+| 60 days | Final rules on cloud access to these chips from countries of concern [1][8] |
+| 90 days | A list of key chipmaking equipment and facilities, and the start of the five-year overseas officer program [1] |
+| 120 days | First annual report on talks with allied countries about equipment controls [1] |
+| 150 days | Controls on U.S.-made chipmaking equipment, and a certification for each allied supplier country (one extension of up to 90 days) [1][8] |
+| 180 days | An AI strategy report to Congress [1] |
+| 210 days | A report on ways to track chips, and a decision on listing foreign attackers who copy AI models [1] |
+| 270 days | Draft rules on chip tracking [1] |
+| 1 year | Exported AI chips must be secured by a method that can verify whether they were diverted [1] |
+| 18 months | Commerce may start changing the technical thresholds for covered and restricted chips [1] |
+| 5 years | The sections on chipmaking equipment and on the copying of AI models end [1][8] |
 
-On **December 24, 2026**, President Donald Trump told NBC News in a phone interview from Florida that he will sign S. 6088 and will not veto it: "I think it's a bill that can cause lots of problems but I'm going to sign it," adding "I'm not going to do a veto" and saying he would sign it "soon, as it gets sent to me."[14] Speaking to reporters at Mar-a-Lago later that evening, Trump said he would read the bill carefully before signing and remarked that the United States wants to guard elite chips while selling more standard chips worldwide.[14][15] As of **December 25, 2026**, the White House had not announced a signing of S. 6088. The president has stated his intent to sign, and the bill is not yet enacted law.[14][17]
+## How S. 6088 moved through Congress and reached Trump
 
-Trump's December 24 remarks reversed earlier hesitation. On **December 22, 2026**, outside Mar-a-Lago, he had told reporters **"We'll see"** when asked whether he would sign (CNBC and Mashable), and in remarks to **The Wall Street Journal** he warned that the bill could harm the U.S. chip industry, hurt chipmakers' shares, and trigger a major trade war or worse.[8][9][12][13][14] In Washington, the Chinese Embassy told Reuters that the United States should stop politicizing and weaponizing trade and technology issues and halt the legislative process, warning that China would otherwise respond with resolute countermeasures.[15]
+Lawmakers originally included the Export Controls Modernization Act provisions in the fiscal year 2027 National Defense Authorization Act, then pulled them out into a standalone bill (`S. 6088`) after that defense bill stalled.[8] The Senate approved S. 6088 by unanimous consent on December 20, 2026.[8] The House of Representatives passed it on December 21, 2026 (Roll Call 382) by 331 yeas to 0 nays, with 101 members not voting.[2][3]
 
-In related bilateral trade context, Asia Economy reported on December 24, 2026 that U.S. Treasury Secretary **Scott Bessent** and U.S. Trade Representative **Jamieson Greer** announced on December 23 (local time) a six-month extension of the U.S.-China trade truce (originally set to expire January 10, 2027) through **July 10, 2027**.[12] NPR separately noted that the prior October 2025 Busan U.S.-China trade truce had held off China-focused chip rulemaking amid rare-earths negotiations.[11]
+On December 24, 2026, President Donald Trump told NBC News he would sign the bill and would not veto it.[9] Three days later, on December 27, he reversed course on Truth Social, calling the bill "not necessary" and saying it "does serious damage to our relationship with China," while stating he would not sign it yet would allow it to move forward.[4][5][6] Under the U.S. Constitution, if Congress is in session and the president neither signs nor vetoes a bill within 10 days of receiving it (excluding Sundays), the bill becomes law automatically.[6] NBC News reported congressional records show the bill reached Trump on December 21, setting a deadline of January 1, 2027.[4]
 
-In Europe, **CNBC** reported on **December 23, 2026** (citing an unnamed person familiar with the matter) that Netherlands-based lithography supplier **ASML** plans to lobby U.S. lawmakers to modify MATCH Act implementation rules so it can continue servicing existing equipment in China (valued up to **$100 million** per machine) and seek case-by-case licenses rather than a blanket ban.[9] An ASML spokesperson told CNBC the company remains concerned that halting on-site servicing could jeopardize obligations, intellectual property, and expertise, while noting the congressional vote introduces no immediate operational changes until enacted and the **150-day** U.S.-Netherlands-Japan alignment period closes.[9] **Bernd Lange**, chair of the European Parliament's international trade committee, told CNBC's *Squawk Box Europe* the measure is an unacceptable "extraterritorial measure," and the **Dutch government** said on December 21 it will continue opposing the bill.[9]
+## Reactions from China, U.S. allies, and ASML
 
-## Export Controls Modernization Act unconfirmed items
+International reaction to the Export Controls Modernization Act of 2026 focused on supply-chain disruption and the bill's reach over companies outside the United States.[7][8]
 
-As of **December 25, 2026**, the exact timing of President Trump's signature, any resulting Public Law number, effective dates, and implementing BIS regulations remain unconfirmed.[14][17] ASML's reported private lobbying plan comes from an anonymous source cited by CNBC rather than a formal company filing.[9] The specific executive-branch document underlying BBC News's reference to a mid-February 2027 overseas compute-rental restriction and five-country ban list, as well as detailed exemption criteria for allied-country fabs in China under `BILLS-119s6088es`, remain unconfirmed.[4][10]
+- **China:** On December 25, 2026, BBC News reported that China's Ministry of Commerce warned the bill would cause "massive disruption" and chaos in international supply chains if it became law, and pledged "resolute countermeasures."[7]
+- **U.S. allies:** The European Union, Japan, and the Netherlands opposed the bill's extraterritorial reach (U.S. rules applied to companies outside the United States).[7][8] The EU Chamber of Commerce in China warned members could face penalties from both the United States and China.[7]
+- **ASML:** CNBC reported on December 23, 2026, citing an unnamed person familiar with the matter, that Dutch lithography maker [ASML](https://mimirwiki.com/wiki/asml) plans to lobby U.S. lawmakers to adjust the equipment rules so it can keep servicing machines already installed in China.[10] ASML warned that the rules could further disrupt global semiconductor supply chains and worsen existing shortages, BBC News reported.[7]
 
 ## Frequently asked questions
 
-### Is S. 6088 enacted law as of December 25, 2026?
+### Is the Export Controls Modernization Act of 2026 currently law?
 
-No. On December 24, 2026, President Donald Trump told NBC News he will sign S. 6088 and will not veto it as soon as it reaches him, but as of December 25, 2026 no White House signing announcement has been issued. He has stated his intent to sign, and the bill is not yet enacted law. [14][17]
+No. As of December 28, 2026, S. 6088 has passed Congress but is not yet law. NBC News reported that because it reached President Donald Trump on December 21, it becomes law automatically if he neither signs nor vetoes it by January 1, 2027. [4][6]
 
-### What has President Trump said about signing or vetoing S. 6088?
+### Will President Donald Trump sign S. 6088?
 
-After saying "We'll see" on December 22, 2026 and raising industry and trade-war concerns to The Wall Street Journal, Trump told NBC News on December 24 that despite thinking it "can cause lots of problems," he will sign the bill and is "not going to do a veto." [8][12][13][14]
+Trump said on December 27, 2026 that he will not sign S. 6088, reversing his December 24 remark to NBC News that he would sign it. He added that he will allow it to move forward without a veto, letting it become law automatically under the Constitution if Congress stays in session. [4][5][6][9]
 
-### What was the U.S. House vote on S. 6088?
+### Which Nvidia chips would be barred from China under the bill?
 
-On December 21, 2026 at 4:33 p.m. EST (Roll Call 382), the House passed S. 6088 by 331 yeas to 0 nays, with 0 present and 101 not voting. [1]
+ABC News reported that Nvidia's Blackwell chips fall into the restricted group. Every license application to send them to a buyer in China or another country of concern would be denied. The older Nvidia H200 falls into the covered group, which needs a license for each export, a 15-day notice to Congress, and shipments to China and Macau of no more than 50% of U.S. customer shipments. [1][5]
 
-### Why is ASML reportedly preparing to lobby on the bill?
+### When would the bill's provisions take effect?
 
-CNBC reported on December 23, 2026, citing a person familiar with the matter, that ASML plans to seek changes to MATCH Act implementation so it can keep servicing existing machines in China (up to $100 million each) and request case-by-case licenses rather than face a blanket ban. [9]
+The license requirement, the ban on sending restricted chips to countries of concern, and the higher penalties would apply from the day the bill becomes law. Rules on cloud access are due within 60 days, controls on chipmaking equipment within 150 days, and chip tracking within one year. [1][8]
 
-### What export limits does Section 2 impose on covered AI chips?
+### Does the bill stop Chinese firms from using restricted chips through the cloud?
 
-It requires individual licenses (banning general licenses), 15-day prior congressional certification, KYC screening against unauthorized remote access, and caps PRC/Macau shipments at no more than 50% of total shipments for U.S. end use. [3]
+Yes, if enacted. Within 60 days of becoming law, the Commerce Department must issue final rules requiring a license when users in China or other countries of concern remotely access covered or restricted AI chips via cloud services or the internet. [1][8]
 
-### How does the U.S.-China trade truce extension relate to chip controls?
+### How could the bill affect equipment makers such as ASML?
 
-On December 23, 2026, U.S. officials announced a six-month extension of the U.S.-China trade truce through July 10, 2027 (Asia Economy), and NPR reported that the prior October 2025 truce had previously paused China-focused chip rulemaking amid rare-earths talks. [11][12]
+ASML's most advanced machines are already banned from China, but the bill could affect less advanced machines and maintenance. If the Netherlands does not match the U.S. controls within 150 days (one extension of up to 90 days), U.S. rules would apply to its equipment. CNBC reported, citing an unnamed source, that ASML plans to lobby for changes so it can keep servicing machines in China. [1][7][8][10]
 
 ## Quotable sentences
 
-- The U.S. Senate passed S. 6088 by unanimous consent on December 20, 2026, and the House passed it 331 to 0 (101 not voting) on December 21, 2026 in Roll Call 382. [1][3][5]
-- On December 24, 2026, President Donald Trump told NBC News he will sign S. 6088 and will not veto it "soon, as it gets sent to me," though no White House signing notice was posted as of December 25, 2026. [14][17]
-- Reuters reported on December 24, 2026 that the Chinese Embassy in Washington urged the United States to halt the legislation and warned of resolute countermeasures. [15]
-- CNBC reported on December 23, 2026, citing a knowledgeable source, that ASML plans to lobby for servicing protections on its China-installed machines and case-by-case licensing under the MATCH Act. [9]
-- NPR reported on December 22, 2026 that BIS officials described draft Southeast Asia chip-diversion and remote-access rules as stalled for over a year under Under Secretary Jeffrey Kessler, an allegation BIS disputed regarding license screening. [11]
-- Asia Economy reported that U.S. Treasury Secretary Scott Bessent and USTR Jamieson Greer announced on December 23, 2026 a six-month extension of the U.S.-China trade truce through July 10, 2027. [12]
-- Section 2 bars general licenses for covered chips to countries of concern, mandates 15-day prior congressional certification, and caps PRC/Macau shipments at 50% of U.S. end-use shipments. [3]
-- Section 3 requires a joint certification within 150 days of enactment on allied supplier countries' semiconductor-equipment export controls, and Section 5 raises civil penalty caps to $1,200,000 or four times transaction value with a 10-year statute of limitations. [3][16][18]
+- The Export Controls Modernization Act of 2026 (S. 6088) passed the U.S. Senate by unanimous consent on December 20, 2026 and the House by 331 yeas to 0 nays (101 not voting) on December 21, 2026. [2][3][8]
+- On December 27, 2026, President Donald Trump reversed his December 24 plan to sign S. 6088, saying he will not sign it but will allow it to become law without his veto. [4][5][6][9]
+- NBC News reported that congressional records show S. 6088 reached Trump on December 21, 2026, meaning it becomes law automatically if he takes no action by January 1, 2027. [4][6]
+- S. 6088 would require the U.S. government to deny every license to send restricted AI chips (total processing performance of 21,000 or more, or DRAM bandwidth of 6,500 GB/s or more) to buyers in countries of concern; ABC News reported that this group includes Nvidia Blackwell. [1][5]
+- For covered AI chips, a group that ABC News reported includes the Nvidia H200, S. 6088 would require a license for each export, a 15-day notice to Congress, and shipments to China and Macau of no more than 50% of shipments to U.S. customers. [1][5]
+- S. 6088 would require rules on cloud access to AI chips within 60 days, controls on chipmaking equipment within 150 days, and a way to verify whether exported AI chips were diverted within one year. [1][8]
+- S. 6088 would raise the maximum civil penalty for export-control violations from $300,000 to $1,200,000, or from twice to four times the transaction value, and extend the time limit for bringing cases from five years to 10. [1][3][8]
+- China's Ministry of Commerce warned of massive supply-chain disruption if S. 6088 becomes law, while the EU, Japan, and the Netherlands opposed its reach over non-U.S. companies. [7][8]
 
 ## Timeline
 
-- 2026-11-25: BIS publishes Entity List additions (FR Doc. 2026-23999, effective Nov 23) targeting Malaysia, Singapore, and Thailand. [7]
-- 2026-12-18: Commerce Department adds 47 companies, including Megaspeed Indonesia, to its trade blacklist. [6]
-- 2026-12-20: U.S. Senate passes S. 6088 by unanimous consent after separating it from the stalled FY2027 NDAA. [3][4][5]
-- 2026-12-21: U.S. House passes S. 6088 by 331 to 0 (Roll Call 382, 4:33 p.m. EST), sending it to the White House. [1][4]
-- 2026-12-22: Trump tells reporters "We'll see" on signing S. 6088 and speaks to the Wall Street Journal; NPR publishes investigation into delayed BIS rules. [8][9][11]
-- 2026-12-23: CNBC reports ASML lobbying plans and EU/Dutch objections; BBC reports rack-inspection hurdles; U.S. officials announce six-month U.S.-China trade truce extension to July 10, 2027. [9][10][12]
-- 2026-12-24: Trump tells NBC News he will sign S. 6088 and will not veto it once sent to him; Reuters reports the Chinese Embassy in Washington warned of countermeasures. [14][15]
+- 2026-12-20: The U.S. Senate passes S. 6088 by unanimous consent after separating the chip controls from the stalled FY2027 defense bill. [8]
+- 2026-12-21: The U.S. House passes S. 6088 by 331 yeas to 0 nays (101 not voting, Roll Call 382), and congressional records cited by NBC News show it is sent to the president. [2][3][4]
+- 2026-12-23: CNBC reports, citing an unnamed source, that ASML plans to lobby U.S. lawmakers to protect servicing for equipment in China. [10]
+- 2026-12-24: President Donald Trump tells NBC News he will sign S. 6088 and will not veto it. [9]
+- 2026-12-25: BBC News reports China's Ministry of Commerce warned of massive supply-chain disruption and resolute countermeasures if the bill becomes law. [7]
+- 2026-12-27: Trump reverses course on Truth Social, saying he will not sign S. 6088 but will allow it to move forward without a veto. [4][5][6]
 
 ## Sources
 
-1. Roll Call 382, Bill Number: S. 6088 (Export Controls Modernization Act). Office of the Clerk, U.S. House of Representatives. published 2026-12-21. https://clerk.house.gov/Votes/2026382 (checked 2026-12-24; tier 1: government or public registry)
-2. S. 6088 (ES) - Export Controls Modernization Act of 2026. U.S. Government Publishing Office (GovInfo). published 2026-12-20. https://www.govinfo.gov/app/details/BILLS-119s6088es (checked 2026-12-22; tier 1: government or public registry)
-3. S. 6088 (ES) Full Text XML - Export Controls Modernization Act of 2026. U.S. Government Publishing Office (GovInfo). published 2026-12-20. https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xml/BILLS-119s6088es.xml (checked 2026-12-22; tier 1: government or public registry)
-4. 美 하원, '반도체 수출통제 패키지' 331대 0 만장일치 통과…트럼프 서명만 남아. 전자신문 (ETNews). published 2026-12-22. https://www.etnews.com/20261222000003 (checked 2026-12-22; tier 2: academic or news)
-5. Senate approves AI chip export control bills amid Nvidia scandal. CNBC. published 2026-12-20. https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html (checked 2026-12-22; tier 2: academic or news)
-6. Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing. CNBC. published 2026-12-18. https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html (checked 2026-12-22; tier 2: academic or news)
-7. Additions to the Entity List (FR Doc. 2026-23999). Federal Register (BIS). published 2026-11-25. https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list (checked 2026-12-22; tier 1: government or public registry)
-8. Trump leaves open whether he'll sign AI chip export control bill. CNBC. published 2026-12-22. https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html (checked 2026-12-24; tier 2: academic or news)
-9. ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia. CNBC. published 2026-12-23. https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html (checked 2026-12-24; tier 2: academic or news)
-10. Why new US chip controls will be all but impossible to enforce. BBC News. published 2026-12-23. https://www.bbc.co.uk/news/articles/cm200p74pq3eo (checked 2026-12-24; tier 2: academic or news)
-11. Commerce office delayed AI chip rules for more than a year. NPR. published 2026-12-22. https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule (checked 2026-12-24; tier 2: academic or news)
-12. [뉴욕증시]미·중 무역 휴전 6개월 연장…나스닥 1.1% ↑. 아시아경제 (Asia Economy). published 2026-12-24. https://www.asiae.co.kr/article/2026122405334778537 (checked 2026-12-24; tier 2: academic or news)
-13. Trump hesitates to sign AI chip export bill: 'We'll see.'. Mashable. published 2026-12-23. https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law (checked 2026-12-24; tier 2: academic or news)
-14. Trump will sign sweeping export controls bill despite reservations. NBC News. published 2026-12-24. https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312 (checked 2026-12-25; tier 2: academic or news)
-15. Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation. Reuters (via Yahoo News). published 2026-12-24. https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html (checked 2026-12-25; tier 2: academic or news)
-16. Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026. U.S. House Foreign Affairs Committee. published 2026-12-21. https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026 (checked 2026-12-25; tier 1: government or public registry)
-17. Briefings & Statements. The White House. https://www.whitehouse.gov/briefings-statements/ (checked 2026-12-25; tier 1: government or public registry)
-18. Congress Just Passed 'Significant' New Export-Control Legislation. Here's What It Would Do.. Kharon. published 2026-12-22. https://www.kharon.com/brief/chip-export-controls-congress-trump-china (checked 2026-12-25; tier 2: academic or news)
+1. S. 6088 Enrolled Bill (ENR). U.S. Government Publishing Office. https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm (checked 2026-12-28; tier 1: government or public registry)
+2. Roll Call 382, Bill Number: S. 6088, 119th Congress, 2nd Session. Office of the Clerk, U.S. House of Representatives. published 2026-12-21. https://clerk.house.gov/Votes/2026382 (checked 2026-12-28; tier 1: government or public registry)
+3. Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026. U.S. House Foreign Affairs Committee. published 2026-12-21. https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026 (checked 2026-12-28; tier 1: government or public registry)
+4. In a reversal, Trump says he will not sign export control bill but will allow it to become law. NBC News. published 2026-12-27. https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142 (checked 2026-12-28; tier 2: academic or news)
+5. Trump says he won't sign chip export control bill but will let it become law. ABC News. published 2026-12-27. https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507 (checked 2026-12-28; tier 2: academic or news)
+6. Trump says he won't sign chip export control bill, but will allow it to move forward. CBS News. published 2026-12-27. https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/ (checked 2026-12-28; tier 2: academic or news)
+7. China warns of global economic chaos over US chip law. BBC News. published 2026-12-25. https://www.bbc.co.uk/news/articles/c9x22ny8pjpno (checked 2026-12-28; tier 2: academic or news)
+8. The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More. Baker McKenzie. published 2026-12-24. https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/ (checked 2026-12-28; tier 2: academic or news)
+9. Trump will sign sweeping export controls bill despite reservations. NBC News. published 2026-12-24. https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312 (checked 2026-12-28; tier 2: academic or news)
+10. ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia. CNBC. published 2026-12-23. https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html (checked 2026-12-28; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Export Controls Modernization Act of 2026 (S. 6088)." Version 1ef8e6d1, 2026-12-25. https://mimirwiki.com/wiki/export-controls-modernization-act
+Mimirwiki. "Export Controls Modernization Act of 2026 (S. 6088)." Version 31e3b254, 2026-12-28. https://mimirwiki.com/wiki/export-controls-modernization-act
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/export-controls-modernization-act](https://mimirwiki.com/wiki/export-controls-modernization-act)

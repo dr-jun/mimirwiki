@@ -1,13 +1,13 @@
 ---
-title: "MIT + NO CLAUDE License (MITNC-1.0)"
-subtitle: "Custom source-available license granting MIT-style terms to everyone except Anthropic, PBC"
+title: "MITNC license (MIT + No Claude, MIT + No Capture)"
+subtitle: "Source-available license that keeps Anthropic, and in version 1.1 any AI lab with similar limits, from using the work"
 canonical_url: https://mimirwiki.com/wiki/mitnc-1-0
 language: en
 page_class: entity
-revision_sha256: 2a24b7e394c4c9cb4f1f7a72c6b2023f25726721f04409d400a76158c20d88ed
-date_modified: 2026-12-21
+revision_sha256: 1181c5c718ef6a7712de93dfb55e2528e60efd4ae31701ffb679d8277f70ff68
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 12
 alternates:
   md: https://mimirwiki.com/wiki/mitnc-1-0.md
   txt: https://mimirwiki.com/wiki/mitnc-1-0.txt
@@ -29,108 +29,139 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/wiki/mitnc-1-0](https://mimirwiki.com/wiki/mitnc-1-0)
 
-# MIT + NO CLAUDE License (MITNC-1.0)
+# MITNC license (MIT + No Claude, MIT + No Capture)
 
-> Published on December 19, 2026, one day after Anthropic announced blocks on external LLM pretraining research starting with its next Opus model, MITNC-1.0 grants permissive MIT-style rights to independent users while excluding Anthropic, PBC via a flow-down clause and an EU DSM Directive Article 4(3) text-and-data-mining opt-out. Because it discriminates against a named company, it is source-available rather than a standard free/MIT license. On December 21, 2026, the-shop/mitnc reached 17,132 GitHub stars.
+> MITNC first appeared on December 19, 2026 as the MIT + NO CLAUDE License (MITNC-1.0), one day after Anthropic said it would block outside research on pretraining large language models with its next Claude Opus model. Version 1.1, the MIT + No Capture License of December 24, drops the company name and excludes AI companies by conduct. Its GitHub repository had about 25,700 stars on December 28, 2026.
 
-The MIT + NO CLAUDE License (MITNC-1.0; SPDX identifier LicenseRef-MITNC-1.0) is a custom source-available license published by The Shop on GitHub on December 19, 2026. It grants MIT-style permissions for software, research, datasets, and weights to everyone except Anthropic, PBC and its affiliates, crawlers, pipelines, and models.
+MITNC is a license that lets people freely use, change, and share code, data, and AI model weights but shuts out Anthropic (version 1.0) or any AI company whose conduct meets set criteria (version 1.1). The Shop published it on GitHub in December 2026. The project calls it source-available, which means that anyone can read the material but not everyone gets the same rights, so it is not an open-source license.
 
-**Also known as:** MITNC-1.0, LicenseRef-MITNC-1.0, NO CLAUDE license
+**Also known as:** MITNC-1.0, MITNC-1.1, MIT + NO CLAUDE License, MIT + No Capture License, LicenseRef-MITNC-1.0, LicenseRef-MITNC-1.1
 
 ## Key facts
 
-- **SPDX identifier:** LicenseRef-MITNC-1.0 [2]
-- **Author / repo:** The Shop (github.com/the-shop/mitnc) [1]
-- **Published:** 2026-12-19 (13:24:49 UTC) [4]
-- **GitHub traction (Dec 21):** 17,132 stars, 439 forks (as of 2026-12-21) [4]
-- **Excluded party:** Anthropic, PBC, affiliates, crawlers, models [2]
+- **Publisher / repository:** The Shop (github.com/the-shop/mitnc) [3]
+- **Version dates:** 1.0 on December 19, 2026; 1.1 on December 24, 2026 [12]
+- **Who is excluded:** Anthropic by name (1.0); AI companies that meet conduct criteria (1.1) [3]
+- **Classification:** Source-available (not OSI Open Source) [3]
+- **GitHub stars (2026-12-28):** About 25,700 stars, 734 forks (as of 2026-12-28) [3]
 
 ## Basic facts
 
-- **License name:** MIT + NO CLAUDE License (MITNC-1.0) [2]
-- **SPDX identifier:** LicenseRef-MITNC-1.0 [2]
-- **Publisher:** The Shop [2]
-- **Created timestamp:** 2026-12-19T13:24:49Z [4]
-- **Classification:** Custom source-available license (non-free) [6]
-- **Covered material:** Code, research, prose, docs, benchmarks, datasets, weights [2]
-- **Excluded entity:** Anthropic, PBC and affiliates [2]
-- **GitHub stars / forks:** 17,132 stars / 439 forks (Dec 21, 2026) [4]
+- **License names:** MIT + NO CLAUDE (1.0); MIT + No Capture (1.1) [1]
+- **Publisher:** The Shop [3]
+- **Version 1.0 released:** 2026-12-19 [12]
+- **Version 1.1 released:** 2026-12-24 [12]
+- **SPDX identifier (version 1.1):** LicenseRef-MITNC-1.1 [1]
+- **Open-source status:** Source-available (not OSI Open Source) [3]
+- **How a company regains its rights (1.1):** 30 days in a row of publicly verifiable change in conduct [1]
+- **GitHub metrics (2026-12-28):** About 25,700 stars, 734 forks (as of 2026-12-28) [3]
 
-## MITNC-1.0 origins and December 2026 adoption
+## How the MITNC license works
 
-**MITNC-1.0** (`the-shop/mitnc`) was created on GitHub at `2026-12-19T13:24:49Z`, one day after [Anthropic](https://mimirwiki.com/wiki/anthropic) published *Expanding our safeguards on AI research* announcing that its next Opus model will block public users from LLM pretraining research while exempting internal Anthropic research models.[3][4][5] By **December 21, 2026**, the GitHub API reported **17,132 stars and 439 forks**, with curated adoption trackers such as `manuelpaulo/awesome-mitnc` appearing within 48 hours.[4][8]
+The MITNC license lets anyone who is not excluded use, copy, change, publish, distribute, and sell the covered material, which can be software, research, documentation, benchmarks, datasets, or AI model weights.[1][2] The exclusion travels with the material: copies that are passed on, and datasets, benchmarks, or fine-tuned model weights made from it, stay under the same terms.[1][2]
 
-## MITNC-1.0 key clauses: exclusion, flow-down, and TDM opt-out
+People may paste MITNC-licensed code into an AI service for their own work.[1][3] Doing so does not give an excluded AI company the right to keep that material, train on it, or evaluate models with it.[1][2] The project adds that the license is not legal advice, and that sites such as GitHub or Hugging Face may hold rights of their own under the terms users accept there.[3]
 
-The license text applies broadly to software, source code, research, prose, documentation, benchmarks, datasets, weights, and configuration files ("the Work").[2] Three structural elements define its restrictions:
+## Comparison of MITNC version 1.0 and version 1.1
 
-- **Excluded Party (Section 2a):** Grants zero copyright, patent, or other rights to Anthropic, PBC, its successors, assigns, affiliates, personnel acting on its behalf, crawlers, training/post-training/distillation/evaluation pipelines, products, and internal research models.[2][3]
-- **Flow-down and termination (Sections 1 & 2d):** Redistributions, sublicenses, and derivative works (explicitly including trained weights, datasets, and benchmarks) remain bound by Section 2. Violations automatically terminate the breaching party's rights without harming compliant downstream recipients; unintentional breaches by non-Excluded licensees can be cured within 30 days of written notice.[2]
-- **TDM opt-out (Section 2):** Contains an express machine-readable and contractual opt-out from text and data mining (citing Article 4(3) of EU Directive 2019/790 and equivalent laws worldwide).[2][3] It explicitly clarifies that publishing the Work publicly or using third-party tools for non-Anthropic purposes does not grant Anthropic any right to retain, train on, evaluate on, or distill from it.[2]
+The Shop published MITNC-1.0 on December 19, 2026 and replaced it with MITNC-1.1 on December 24.[12] The 1.0 text stays in the repository's `versions` folder, and work already released under 1.0 stays under 1.0.[3]
 
-## MITNC-1.0 compared with standard MIT and free software licenses
-
-Although modeled on the permissive wording of the standard **MIT License** (SPDX `MIT`), MITNC-1.0 diverges fundamentally by barring a named company and propagating that restriction downstream.[2][6]
-
-| Attribute | Standard MIT (`MIT`) | MITNC-1.0 (`LicenseRef-MITNC-1.0`) |
+| Item | Version 1.0 (`MITNC-1.0`) | Version 1.1 (`MITNC-1.1`) |
 | --- | --- | --- |
-| Grants rights to all persons/entities | Yes [6] | No (excludes Anthropic, PBC) [2] |
-| Covers research, datasets & weights | Typically code/docs | Explicitly includes weights, datasets, benchmarks [2] |
-| Derivative flow-down exclusion | No (notice only) [6] | Yes (Section 2 applies downstream) [2] |
-| Explicit TDM opt-out | No | Yes (EU Dir. 2019/790 Art. 4(3) cited) [2] |
-| Free/non-discriminatory status | Free software (Expat/MIT in GNU list) [7] | Custom source-available (excludes named party) [2][6] |
+| Release date | 2026-12-19 [12] | 2026-12-24 [12] |
+| Official name | MIT + NO CLAUDE License [2] | MIT + No Capture License [1] |
+| Excluded party | [Anthropic](https://mimirwiki.com/wiki/anthropic), PBC, its affiliates, people acting for it, and its systems such as Claude and crawlers [2] | No company is named. A company is excluded if it trains a general-purpose AI model on publicly available works of others and either (1) blocks lawful scientific, software, security, or AI research in its public model but not in its internal one, or (2) gives a frontier model only to invited or vetted customers with no equivalent for the public [1] |
+| How exclusion ends | No provision for Anthropic to regain rights [2] | Rights return automatically once the company has stopped the conduct for 30 days in a row and this can be publicly verified [1] |
+| Exceptions | None [2] | Public release of unrestricted model weights; narrow safeguards against illegal acts, child sexual abuse material, weapons of mass destruction, or unauthorized cyberattacks; legal duties such as sanctions and export controls; pre-release testing up to 90 days [1] |
 
-## MITNC-1.0 unconfirmed legal and ecosystem items
+As of December 28, 2026, the `the-shop/mitnc` GitHub repository displayed about 25,700 stars and 734 forks.[3]
 
-As of December 21, 2026, the enforceability of single-company exclusions and downstream flow-down terms to trained model weights has not been tested in court.[2] No official public response from Anthropic regarding MITNC-1.0 or changes to its crawler/training policies has been confirmed.[5] A related blocking repository referenced in news summaries (`the-shop/robotic`) returned HTTP 404 on December 21, and direct automated fetches of EU EUR-Lex (`2019/790`) and `opensource.org/osd` returned HTTP 202 and 403 respectively, so they were omitted from primary citations.
+## Why MITNC is not considered open source
+
+The MITNC repository states directly that the license is source-available and "not OSI Open Source."[3] The Open Source Definition forbids discrimination against persons or groups, and MITNC excludes certain companies.[3] By contrast, the standard MIT License (SPDX `MIT`) grants the same rights to everyone without restricting who may use the code.[4]
+
+Because of that restriction, the MITNC repository advises that MITNC cannot be combined with GPL or AGPL copyleft code and is incompatible with open-source package repositories such as Debian and Fedora.[3]
+
+## Projects that use MITNC terms
+
+Two Chinese AI teams used MITNC terms in December 2026, one by adopting the license and one by copying a single section of it.[5][6][7][8]
+
+| Project | Organization | Date | How it applies MITNC |
+| --- | --- | --- | --- |
+| RefineICL-2 (AI model for tables of data) | InclusionAI, the AI research team of Ant Group [6] | 2026-12-22 [6] | MITNC-1.0 covers its original code, model weights, and technical report [5] |
+| StartLux-Prism v1.1 (inference engine) | StartLux | 2026-12-24 [7][8] | Its own license includes only Section 2 of MITNC-1.0, the part that excludes Anthropic [7] |
+
+StartLux's license, the StartLux-Prism v1.1 Source-Available License, is stricter than MITNC. It allows only non-commercial use, and companies need a separate contract for commercial use.[7]
+
+## Anthropic research limits and competing viewpoints
+
+MITNC is a response to a policy that Anthropic announced on December 18, 2026.[8] Starting with its next Opus model, the company said, Claude would no longer help outside users with research on pretraining large language models, the first stage of building them. The block covers training data, tokenizers (tools that split text into units), model architecture, optimizers, and scaling. Anthropic's internal research models do not have this limit.[9] The block took effect with [Claude Opus 5.6](https://mimirwiki.com/wiki/claude-5-6) on December 21, 2026, which passes such requests to Opus 5.5. Anthropic estimated that fewer than 0.1% of sessions are affected.[10]
+
+Anthropic gave three reasons: powerful models without safeguards could spread, AI progress could outpace human control, and China could catch up.[9] Critics object that the company keeps the capability for its own researchers. Some researchers canceled their Claude subscriptions, a backlash known as "de-Claude," *The Indian Express* reported.[11] On December 21, Anthropic said it was sympathetic to the criticism that AI research inside the company should have limits too, and noted that it had delayed its next major pretraining run by at least six weeks.[10]
 
 ## Frequently asked questions
 
-### What is MITNC-1.0?
+### What is the MITNC license?
 
-MITNC-1.0 (MIT + NO CLAUDE License, LicenseRef-MITNC-1.0) is a custom source-available license published by The Shop on December 19, 2026, granting MIT-style permissions to everyone except Anthropic, PBC, its affiliates, crawlers, pipelines, and models. [1][2]
+MITNC is a source-available license that The Shop published on GitHub in December 2026. It lets people use, change, and share code, data, and AI model weights, but excludes Anthropic (version 1.0) or any AI company whose conduct meets set criteria (version 1.1). [1][2][3]
 
-### Why was MITNC-1.0 created?
+### Is MITNC an open-source license?
 
-Its README states it was published in response to Anthropic's December 18, 2026 announcement blocking external users of its next Opus model from LLM pretraining research while exempting internal Anthropic research models. [3][5]
+No. The project itself says MITNC is source-available and not open source, because the Open Source Definition forbids discrimination against persons or groups. MITNC code cannot be combined with GPL or AGPL code, and it does not fit repositories such as Debian and Fedora. The standard MIT License gives everyone the same rights. [3][4]
 
-### Is MITNC-1.0 a standard MIT or free software license?
+### What changed in MITNC version 1.1?
 
-No. Unlike the standard MIT License (SPDX MIT, listed as free software by the GNU Project), MITNC-1.0 explicitly excludes a named company and attaches a downstream flow-down restriction, making it a custom source-available license. [2][6][7]
+Version 1.1, released on December 24, 2026 as the MIT + No Capture License, no longer names Anthropic. It excludes AI companies that block lawful research in their public models but not in their internal ones, or that give frontier models only to selected customers. A company regains its rights after 30 days in a row of publicly verified change. [1][12]
 
-### Does MITNC-1.0 apply to derivative AI weights and datasets?
+### Can people put MITNC-licensed code into Claude?
 
-Yes, by its written terms: Section 1 specifies that any redistribution, sublicense, or derivative work, including trained weights, datasets, or benchmarks, remains subject to Section 2. However, court enforceability has not been tested. [2]
+Yes, people may paste MITNC-licensed code into Claude or another AI service for their own work. The license says this gives an excluded company no right to keep the code, train on it, or evaluate models with it. [1][2][3]
+
+### Which companies use MITNC?
+
+InclusionAI, the AI research team of Ant Group, applied MITNC-1.0 to its RefineICL-2 model on December 22, 2026. StartLux did not adopt the whole license; it put only the section that excludes Anthropic into its own license for StartLux-Prism v1.1 on December 24. [5][6][7][8]
+
+### Why was the MITNC license created?
+
+MITNC was published one day after Anthropic announced, on December 18, 2026, that Claude would stop helping outside users with research on pretraining large language models while its own internal models kept that ability. Anthropic cited safety risks and competition from China. [9][12]
 
 ## Quotable sentences
 
-- The Shop published MITNC-1.0 (LicenseRef-MITNC-1.0) on GitHub at 2026-12-19T13:24:49Z, one day after Anthropic's December 18 AI-research safeguard post. [3][4][5]
-- As of December 21, 2026, the GitHub API reported 17,132 stars and 439 forks for the-shop/mitnc. [4]
-- MITNC-1.0 grants MIT-style rights to non-excluded parties while barring Anthropic, PBC, its affiliates, personnel acting for it, crawlers, pipelines, products, and internal models. [2]
-- Section 1 extends Section 2 exclusions downstream to derivative works including trained weights, datasets, and benchmarks, and Section 2 includes a TDM opt-out citing EU Directive 2019/790 Art. 4(3). [2]
-- Unlike the standard MIT License (SPDX MIT, recognized as free software by GNU), MITNC-1.0 discriminates against a named entity and is a custom source-available license. [2][6][7]
-- Legal enforceability of single-company exclusions on derived weights and any official Anthropic response remain unconfirmed as of December 21, 2026. [2][5]
+- The Shop released MITNC-1.0, the MIT + NO CLAUDE License, on December 19, 2026; it excludes Anthropic, its affiliates, and systems such as Claude and its crawlers. [2][12]
+- MITNC-1.1, released on December 24, 2026 as the MIT + No Capture License, names no company and excludes AI companies by conduct; an excluded company regains its rights after 30 days in a row of publicly verified change. [1][12]
+- Under both MITNC versions, the exclusion also applies to redistributed copies and to datasets, benchmarks, and fine-tuned model weights made from the material. [1][2]
+- The MITNC project classifies the license as source-available and says it cannot be combined with GPL or AGPL code and does not fit repositories such as Debian and Fedora. [3]
+- As of December 28, 2026, the the-shop/mitnc GitHub repository had about 25,700 stars and 734 forks. [3]
+- InclusionAI, the AI research team of Ant Group, applied MITNC-1.0 to its RefineICL-2 model, while StartLux put only Section 2 of MITNC-1.0 into its own non-commercial license. [5][6][7][8]
+- Anthropic announced on December 18, 2026 that it would block outside research on pretraining large language models; the block took effect with Claude Opus 5.6 on December 21, and its internal research models are exempt. [9][10]
+- Anthropic says its limits on AI research address safety risks and competition from China; critics object that the company's own internal models are exempt. [9][11]
 
 ## Timeline
 
-- 2026-12-18: Anthropic announces LLM pretraining research blocks for external users starting with its next Opus model. [5]
-- 2026-12-19: The Shop creates github.com/the-shop/mitnc publishing MITNC-1.0 (LicenseRef-MITNC-1.0). [1][2][4]
-- 2026-12-21: the-shop/mitnc reaches 17,132 stars and 439 forks via GitHub API. [4]
+- 2026-12-18: Anthropic announces it will restrict external LLM pretraining research starting with its next Opus model while exempting internal research models. [9]
+- 2026-12-19: The Shop publishes MITNC-1.0, the MIT + NO CLAUDE License, on GitHub. [2][12]
+- 2026-12-21: Claude Opus 5.6 launches with the block on pretraining research. [10]
+- 2026-12-22: InclusionAI applies MITNC-1.0 to its RefineICL-2 model, according to SCMP. [5][6]
+- 2026-12-24: The Shop releases MITNC-1.1, the MIT + No Capture License, and StartLux releases StartLux-Prism v1.1 under its own license with Section 2 of MITNC-1.0. [1][7][12]
 
 ## Sources
 
-1. GitHub: the-shop/mitnc (MIT + NO CLAUDE License). GitHub (The Shop). published 2026-12-19. https://github.com/the-shop/mitnc (checked 2026-12-21; tier 3: official site)
-2. the-shop/mitnc LICENSE (MITNC-1.0 text). GitHub Raw (The Shop). published 2026-12-19. https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE (checked 2026-12-21; tier 3: official site)
-3. the-shop/mitnc README.md. GitHub Raw (The Shop). published 2026-12-19. https://raw.githubusercontent.com/the-shop/mitnc/main/README.md (checked 2026-12-21; tier 3: official site)
-4. GitHub API: repos/the-shop/mitnc (stars=17,132, forks=439). GitHub API. https://api.github.com/repos/the-shop/mitnc (checked 2026-12-21; tier 3: official site)
-5. Expanding our safeguards on AI research. Anthropic. published 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (checked 2026-12-21; tier 3: official site)
-6. MIT License (SPDX standard comparison). SPDX. https://spdx.org/licenses/MIT.html (checked 2026-12-21; tier 2: academic or news)
-7. Various Licenses and Comments about Them. GNU Project. https://www.gnu.org/licenses/license-list.html (checked 2026-12-21; tier 2: academic or news)
-8. GitHub: manuelpaulo/awesome-mitnc. GitHub. https://github.com/manuelpaulo/awesome-mitnc (checked 2026-12-21; tier 2: academic or news)
+1. MIT + No Capture License (MITNC-1.1). The Shop (GitHub). published 2026-12-24. https://raw.githubusercontent.com/the-shop/mitnc/v1.1/LICENSE (checked 2026-12-28; tier 3: official site)
+2. MIT + NO CLAUDE License (MITNC-1.0). The Shop (GitHub). published 2026-12-19. https://raw.githubusercontent.com/the-shop/mitnc/main/versions/MITNC-1.0/LICENSE (checked 2026-12-28; tier 3: official site)
+3. GitHub - the-shop/mitnc. The Shop (GitHub). published 2026-12-24. https://github.com/the-shop/mitnc (checked 2026-12-28; tier 3: official site)
+4. MIT License. SPDX. https://spdx.org/licenses/MIT.html (checked 2026-12-28; tier 2: academic or news)
+5. LICENSE · inclusionAI/LingSante-Pulse-RefineICL-2 at main. InclusionAI (Hugging Face). https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE (checked 2026-12-28; tier 3: official site)
+6. Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models. South China Morning Post. published 2026-12-27. https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models (checked 2026-12-28; tier 2: academic or news)
+7. StartLux-Prism v1.1 Source-Available License. StartLux (GitHub). published 2026-12-24. https://github.com/StartLuxLabs/StartLux-Prism/blob/main/LICENSE.md (checked 2026-12-28; tier 3: official site)
+8. "中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한"(종합). 연합뉴스. published 2026-12-27. https://www.yna.co.kr/view/AKR20261227055951083 (checked 2026-12-28; tier 2: academic or news)
+9. Expanding our safeguards on AI research. Anthropic. published 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research (checked 2026-12-28; tier 3: official site)
+10. Introducing Claude Opus 5.6 and Claude Sonnet 5.6. Anthropic. published 2026-12-21. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (checked 2026-12-28; tier 3: official site)
+11. The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?. The Indian Express. published 2026-12-24. https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/ (checked 2026-12-28; tier 2: academic or news)
+12. Commits - the-shop/mitnc - GitHub. The Shop (GitHub). published 2026-12-24. https://github.com/the-shop/mitnc/commits/main (checked 2026-12-28; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "MIT + NO CLAUDE License (MITNC-1.0)." Version 2a24b7e3, 2026-12-21. https://mimirwiki.com/wiki/mitnc-1-0
+Mimirwiki. "MITNC license (MIT + No Claude, MIT + No Capture)." Version 1181c5c7, 2026-12-28. https://mimirwiki.com/wiki/mitnc-1-0
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/mitnc-1-0](https://mimirwiki.com/wiki/mitnc-1-0)
