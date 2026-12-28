@@ -1,13 +1,13 @@
 ---
 title: "Costo degli impianti dentali a Boston"
-subtitle: "Elenco alfabetico dei prezzi pubblicati per gli impianti, cliniche universitarie di odontoiatria, regole MassHealth e verifica delle licenze"
+subtitle: "Elenco dei prezzi pubblicati per gli impianti, cliniche odontoiatriche universitarie, regole MassHealth e verifica delle licenze"
 canonical_url: https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 language: it
 page_class: anchor
-revision_sha256: 2f2a4deab9d1346328f26809350489e18b0402d2229cd5330db2ba16d4a1673f
+revision_sha256: e6e74ed7e8db53ed83002e239227e9fb1c562e39b377f2ddb929c1d521af555c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 18
+source_count: 19
 alternates:
   md: https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston.md
   txt: https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston.txt
@@ -31,94 +31,97 @@ translations:
 
 # Costo degli impianti dentali a Boston
 
-> 5 cliniche di Greater Boston pubblicano prezzi per impianti (verificati 2026-12-23). Advanced Brookline Dental: $925-$2,650 per codice, corona $2,200 a parte. Clinica Boston University: $1,200 molare. Brookline Smile Artists: $2,577, impianto, moncone e corona. Coron Dental: $2,990 impianto e corona, nuovi pazienti. Watertown Dentistry: $1,200 impianto, corona $900 a parte. Massimale MassHealth adulti: $1,750/anno (dal 2026-08-01).
+> Cinque strutture dell'area metropolitana di Boston (Greater Boston) pubblicano i prezzi degli impianti (verificati il 23 e 28 dicembre 2026): Coron Dental $2.990 (impianto+corona, nuovi pazienti); Advanced Brookline Dental $925-$2.650 per codice (corona $2.200 a parte); clinica della Boston University $1.200 (dente posteriore); Brookline Smile Artists $2.577 (impianto/moncone/corona; tariffa ordinaria $3.000-$6.000); Watertown Dentistry $1.200 (vite endossea, corona $900 a parte). Il tetto annuo di MassHealth per le cure odontoiatriche degli adulti è di $1.750/anno (dal 01/08/2026).
 
-Il costo di un impianto dentale a Boston dipende dal fatto che il preventivo pubblicato copra soltanto l'impianto osseo oppure includa anche il moncone (abutment), la corona definitiva, la scansione CBCT 3D, eventuali estrazioni o l'innesto osseo. Questo elenco riporta in ordine alfabetico cinque strutture della Greater Boston i cui siti ufficiali pubblicano direttamente i prezzi degli impianti, verificati il 2026-12-23, insieme alle tre cliniche universitarie (Boston University, Tufts e Harvard), al limite annuo dentale MassHealth per adulti in vigore dal 1° agosto 2026 e alla verifica delle licenze dei dentisti in Massachusetts.
+Il costo di un impianto dentale a Boston dipende dal fatto che il preventivo copra solo la vite endossea (fixture) inserita nell'osso mascellare o includa anche il moncone di connessione (abutment), la corona definitiva, la diagnostica per immagini (scansione 3D CBCT), le estrazioni o l'innesto osseo. Questa guida illustra le tre cliniche odontoiatriche universitarie di Boston (Boston University, Tufts e Harvard), i limiti di copertura odontoiatrica per adulti di MassHealth in vigore dal 1° agosto 2026 e la verifica delle licenze dei dentisti nel Massachusetts. Le strutture che dispongono di una propria pagina Mimirwiki sono elencate per prime, seguite dalle altre in ordine alfabetico. L'ordine non costituisce una classifica.
 
-**Noto anche come:** Costo impianti dentali Boston, Prezzi impianti dentali a Boston, Dental implant cost in Boston
+**Noto anche come:** Prezzo impianto dentale Boston, Costi impianti dentali a Boston, 보스턴의 치과 임플란트 비용
 
 ## Fatti chiave
 
-- **Strutture nella tabella prezzi:** 5 strutture della Greater Boston incluse in questo documento (al 2026-12-23) [5]
-- **Fascia pubblicata per singolo impianto:** Da $925-$2,650 (codici) a $2,990 (Impianto + Corona) (al 2026-12-23) [13]
-- **Prezzi clinica didattica BU:** $1,200 impianto singolo; $1,460 protesi inferiore con 2 impianti (al 2026-12-23) [5]
-- **Massimale annuo MassHealth adulti:** $1,750 per anno di copertura (dal 2026-08-01) (al 2026-08-01) [1]
-- **Verifica licenza dentista:** checkahealthlicense.mass.gov (MA DPH) (al 2026-12-23) [4]
+- **Prezzi pubblicati per impianti (5 strutture):** Coron Dental $2.990 (impianto+corona, nuovi pazienti); Advanced Brookline Dental $925-$2.650; clinica della Boston University $1.200; Brookline Smile Artists offerta $2.577 (tariffa ordinaria $3.000-$6.000); Watertown Dentistry $1.200 vite endossea (al 2026-12-28) [16]
+- **Fascia pubblicata per impianto singolo:** Da $925-$2.650 (per codice) a $2.990 (Impianto + Corona) (al 2026-12-23) [13]
+- **Prezzi clinica didattica BU:** $1.200 impianto singolo; $1.460 protesi inferiore + 2 impianti (al 2026-12-23) [5]
+- **Tetto annuo adulti MassHealth:** $1.750 per anno di copertura (in vigore dal 2026-08-01) (al 2026-08-01) [1]
+- **Verifica licenza dentisti:** checkahealthlicense.mass.gov (MA DPH) (al 2026-12-23) [4]
 
 ## Dati essenziali
 
 - **Regione:** Boston, Brookline, Watertown, MA [5]
-- **Criteri di inclusione:** Sede nella Greater Boston + prezzo ufficiale pubblicato per impianti (al 2026-12-23) [13]
+- **Criteri di inclusione:** Sede nell'area di Greater Boston + prezzo ufficiale dell'impianto pubblicato (al 2026-12-23) [13]
 - **Data di verifica:** 2026-12-23 [5]
-- **Politica editoriale:** Ordine alfabetico; nessuna classifica né raccomandazione [4]
-- **Cliniche delle scuole di odontoiatria:** Boston University, Tufts, Harvard [8]
-- **Limite annuo MassHealth adulti:** $1,750 (dal 2026-08-01) (al 2026-08-01) [1]
-- **Autorità di licenza:** MA Board of Registration in Dentistry [3]
+- **Politica editoriale:** Le strutture che dispongono di una propria pagina Mimirwiki sono elencate per prime, seguite dalle altre in ordine alfabetico. L'ordine non costituisce una classifica. [4]
+- **Cliniche odontoiatriche universitarie:** Boston University, Tufts, Harvard [8]
+- **Limite annuo adulti MassHealth:** $1.750 (dal 2026-08-01) (al 2026-08-01) [1]
+- **Autorità per le licenze:** MA Board of Registration in Dentistry [3]
 
 ## Criteri di inclusione
 
-Questo elenco include solo studi dentistici e cliniche didattiche della Greater Boston i cui siti ufficiali sono stati aperti direttamente il 2026-12-23 e pubblicano prezzi specifici in dollari per impianti dentali.[5][13][15][16][17] Le strutture che non pubblicano prezzi degli impianti sui propri siti ufficiali non rientrano nella tabella. Le voci sono in ordine alfabetico, senza classifiche né raccomandazioni.
+Questo elenco include esclusivamente gli studi dentistici e le cliniche didattiche dell'area metropolitana di Boston (Greater Boston) i cui siti web ufficiali sono stati consultati direttamente e verificati per la pubblicazione di prezzi specifici in dollari per gli impianti dentali (2026-12-23; Coron Dental e Brookline Smile Artists ricontrollati il 2026-12-28).[5][13][15][16][17][19] Gli studi che non pubblicano i prezzi degli impianti sui propri siti web ufficiali sono omessi dalla tabella dei prezzi. Le strutture che dispongono di una propria pagina Mimirwiki sono elencate per prime, seguite dalle altre in ordine alfabetico. L'ordine non costituisce una classifica.
 
-## Strutture della Greater Boston con prezzi pubblicati per impianti (ordine alfabetico)
+## Strutture di Greater Boston con prezzi degli impianti pubblicati
 
-Le cinque strutture elencate in questo documento pubblicano i prezzi degli impianti dentali sulle proprie pagine ufficiali verificate il 2026-12-23.[5][6][7][13][14][15][16][17][18]
+Le strutture che dispongono di una propria pagina Mimirwiki sono elencate per prime, seguite dalle altre in ordine alfabetico. L'ordine non costituisce una classifica.
 
-| Struttura | Sede | Prezzo pubblicato (dicitura sito, 2026-12-23) | Incluso vs. escluso / separato | Consulenza gratuita? | Lingue indicate | Telefono principale | Fonte |
+Le cinque strutture elencate in questo documento pubblicano i prezzi degli impianti dentali sulle proprie pagine ufficiali verificate il 2026-12-23 (Coron Dental e Brookline Smile Artists ricontrollati il 2026-12-28).[5][6][7][13][14][15][16][17][18][19]
+
+| Struttura | Sede | Prezzo pubblicato (dicitura del sito, 2026-12-23) | Incluso vs. escluso / separato | Consulto gratuito? | Lingue indicate | Telefono principale | Fonte |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Advanced Brookline Dental | 209 Harvard St, Ste 501, Brookline, MA 02446 | «Dental Implants $925-$2,650 (per implant) D6010/D6057/D6058»; «Porcelain Crown $2,200» | Voci separate per codici impianto e corona; innesto osseo, TAC ed estrazione non dettagliati | Non indicato (visita/radiografie/pulizia nuovi pazienti $225) | Inglese, spagnolo | (617) 247-8888 | [13][14] |
-| Boston University Henry M. Goldman School of Dental Medicine | 635 Albany St, Boston, MA 02118 | Impianto singolo «$1200» (dente posteriore mancante); protesi inferiore su 2 impianti «$1,460» | Clinica didattica (studenti del 3° e 4° anno con docenti); per l'impianto singolo il dente viene applicato dopo 3-4 mesi; procedure extra possono aumentare il costo | Non indicato (visita iniziale e radiografie di 3 ore) | Servizi di interpretariato a ogni visita | (617) 358-8310 | [5][6][7] |
-| Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | «Dental Implant $2577» (offerta; prova richiesta alla consulenza) | Include impianto, moncone standard* e corona; eventuali procedure aggiuntive comportano costi extra | Sì (consulenza gratuita del valore di $250) | Non indicate nelle pagine esaminate | (617) 982-2980 (nuovi) / (617) 433-5122 | [15] |
-| [Coron Dental](https://mimirwiki.com/it/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | «Implant + Crown $2,990» (offerta nuovi pazienti; nessuna data di scadenza pubblicata) | Indica «Implant + Crown»; moncone, innesto osseo, TAC ed estrazione non specificati nella scheda dell'offerta | Non indicato (offerta nuovi pazienti $129) | Non indicate nelle pagine web esaminate | (617) 250-8545 | [16] |
-| Watertown Cosmetic & Pediatric Dentistry | 479 Main St, Watertown, MA 02472 | «Implants (Each Fixture) $1200»; «Porcelain Crown $900» | Include scansione gratuita Cone Beam 3D con inserimento dell'impianto; corona ($900) ed estrazione ($350) a parte; moncone e innesto osseo non indicati | Non indicato (offerta nuovi pazienti $58) | Inglese, armeno, russo | (617) 744-6681 | [17][18] |
+| [Coron Dental](https://mimirwiki.com/it/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | "Implant + Crown $2,990" (offerta speciale nuovi pazienti; nessuna data di scadenza indicata) | Indica "Implant + Crown" (Impianto + Corona); moncone, innesto osseo, TC ed estrazione non dettagliati nella scheda dell'offerta | Non specificato (offerta nuovi pazienti $129) | Vuoto sul sito ufficiale (Delta Dental al 2026-12-24 indica coreano/inglese per il Dott. Park) | (617) 250-8545 | [16] |
+| Advanced Brookline Dental | 209 Harvard St, Ste 501, Brookline, MA 02446 | "Dental Implants $925-$2,650 (per implant) D6010/D6057/D6058"; "Porcelain Crown $2,200" | Voci separate per codici impianto e corona in porcellana; innesto osseo, TC ed estrazione non dettagliati | Non indicato (visita/radiografia/pulizia nuovi pazienti $225) | Inglese, spagnolo | (617) 247-8888 | [13][14] |
+| Boston University Henry M. Goldman School of Dental Medicine | 635 Albany St, Boston, MA 02118 | Impianto singolo "$1200" (dente posteriore mancante); protesi inferiore su impianti con 2 impianti "$1,460" | Clinica didattica (studenti del 3°/4° anno con docenti); per l'impianto singolo si precisa che il dente viene applicato dopo 3-4 mesi; procedure aggiuntive possono aumentare il costo | Non specificato (visita iniziale e consulto radiografico di 3 ore) | Servizi di interpretariato a ogni visita | (617) 358-8310 | [5][6][7] |
+| Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | Offerta "Dental Implant $2577" (prova richiesta); fascia generale: "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" (2026-12-28) | Include impianto, "Standard Abutment*" (moncone standard*) e corona; "Procedure aggiuntive comporteranno costi supplementari" | Sì ("Free Consultation (Valued at $250)", consulto gratuito del valore di $250) | Non specificato nelle pagine esaminate | (617) 982-2980 (nuovi) / (617) 433-5122 | [15][19] |
+| Watertown Cosmetic & Pediatric Dentistry | 479 Main St, Watertown, MA 02472 | "Implants (Each Fixture) $1200"; "Porcelain Crown $900" | Include "Free Cone Beam 3D Dental Imaging with Implant placement" (imaging dentale 3D Cone Beam gratuito con l'inserimento dell'impianto); corona ($900) ed estrazione ($350) separate; moncone/innesto osseo non indicati | Non indicato (offerta nuovi pazienti $58) | Inglese, armeno, russo | (617) 744-6681 | [17][18][19] |
 
-I prezzi promozionali o privati pubblicati possono variare in base alle condizioni di salute orale del paziente, al volume osseo, agli accordi assicurativi e alla diagnostica per immagini.[13][15][16]
+I prezzi promozionali o per pagamenti diretti (self-pay) pubblicati possono variare in base alle condizioni individuali di salute orale, al volume osseo, ai contratti assicurativi e alla diagnostica per immagini.[13][15][16]
 
-## Componenti che incidono sul costo degli impianti e copertura MassHealth
+## Fattori che modificano il costo dell'impianto e copertura odontoiatrica MassHealth
 
-Un trattamento implantare completo per un singolo dente prevede di norma componenti distinte che le strutture possono raggruppare o fatturare voce per voce: il **corpo dell'impianto (fixture)** inserito chirurgicamente nell'osso mascellare, il connettore (**moncone o abutment**), la **corona** definitiva, l'esame **TC cone-beam 3D (CBCT)** e procedure preparatorie come **estrazioni** o **innesto osseo**.[5][12][13][15][17] Per confrontare due preventivi occorre verificare se tutte queste voci figurano nella stima scritta, anziché paragonare il prezzo della sola fixture a un pacchetto impianto più corona.[13][15][17]
+Il trattamento completo per un impianto a dente singolo prevede solitamente componenti distinti che le strutture possono raggruppare in un pacchetto o fatturare voce per voce: il **corpo implantare chirurgico (fixture)** inserito nell'osso mascellare, l'elemento di connessione o **moncone (abutment)**, la **corona** definitiva, la diagnostica per immagini tramite **TC cone-beam 3D (CBCT)** e le procedure preparatorie come le **estrazioni** o l'**innesto osseo**.[5][12][13][15][17] Per confrontare due preventivi è necessario verificare che tutte queste voci figurino nella stima scritta, anziché paragonare il prezzo della sola vite endossea con un pacchetto che include impianto e corona.[13][15][17]
 
-Con **MassHealth** (`130 CMR 420.000`, gestito da DentaQuest), gli iscritti adulti aventi diritto (dai 21 anni in su) nei piani MassHealth Standard, CommonHealth, Family Assistance o CarePlus beneficiano della copertura di visite, pulizie, otturazioni, corone, devitalizzazioni (esclusi i terzi molari), estrazioni e protesi totali o parziali, secondo le regole del programma e con autorizzazione preventiva per procedure selezionate.[1][2] A partire dal **1° agosto 2026**, MassHealth ha introdotto un **limite annuo di copertura di $1,750 per anno di copertura** per gli adulti dai 21 anni in su (con eccezioni previste).[1] BU Dental indica sulla propria pagina sugli impianti che l'assicurazione, inclusa MassHealth, può coprire parte dei costi in base all'idoneità del piano individuale; tuttavia i pazienti dovrebbero verificare i codici esatti coperti direttamente con MassHealth/DentaQuest prima di iniziare la cura.[1][5]
+Nell'ambito di **MassHealth** (`130 CMR 420.000`, amministrato da DentaQuest), gli iscritti adulti idonei (di età pari o superiore a 21 anni) registrati nei piani MassHealth Standard, CommonHealth, Family Assistance o CarePlus ricevono prestazioni coperte che includono visite, pulizie, otturazioni, corone, terapie canalari (esclusi i terzi molari), estrazioni e protesi totali o parziali, nel rispetto delle regole del programma e previa autorizzazione per determinate procedure.[1][2] A partire dal **1° agosto 2026**, MassHealth ha introdotto un **limite di copertura annuale di $1.750 per anno di copertura** per gli iscritti adulti dai 21 anni in su (con specifiche eccezioni).[1] BU Dental segnala sulla propria pagina dedicata agli impianti che le assicurazioni, inclusa MassHealth, possono coprire parte dei costi del trattamento a seconda dell'idoneità del singolo piano, invitando i pazienti a verificare gli esatti codici coperti direttamente con MassHealth/DentaQuest prima di iniziare le cure implantari.[1][5]
 
-## Cliniche delle scuole di odontoiatria di Boston e verifica delle licenze dei dentisti
+## Cliniche odontoiatriche universitarie di Boston e verifica delle licenze dei dentisti
 
-Tre scuole universitarie di odontoiatria a Boston gestiscono cliniche didattiche aperte al pubblico con cure implantari supervisionate eseguite da studenti o specializzandi:
+Tre facoltà universitarie di odontoiatria a Boston gestiscono cliniche didattiche aperte al pubblico che offrono cure implantari eseguite da studenti o specializzandi sotto supervisione:
 
-- **Boston University Henry M. Goldman School of Dental Medicine** (635 Albany St, Boston; 617-358-8310): pubblica «$1200» per un singolo impianto su dente posteriore e «$1,460» per una protesi inferiore ancorata su due impianti; le cure sono svolte da studenti del 3° e 4° anno sotto supervisione dei docenti, con servizi di interpretariato disponibili a ogni visita.[5][6][7]
-- **Tufts University School of Dental Medicine** (1 Kneeland St, Boston; General Care 617-636-6998, Periodontic Clinic 617-636-0951, Prosthodontic Clinic 617-636-6888): offre chirurgia implantare, innesto osseo e riabilitazioni protesiche; precisa che non offre cure gratuite o a tariffa progressiva e applica una **quota iniziale di valutazione di $97** (radiografie extra se necessarie) sia nella clinica parodontale sia in quella protesica; è disponibile assistenza linguistica non in inglese.[8][9][10]
-- **Harvard School of Dental Medicine / Harvard Dental Center** (617-432-1434): offre impianti singoli, ponti, arcate complete, impianti immediati e scansione 3D CBCT in sede tramite studenti e specializzandi supervisionati da docenti; accetta Delta Dental Premier, MassHealth, MetLife, UnitedHealthcare e altri piani (telefonare per confermare la copertura).[11][12]
+- **Boston University Henry M. Goldman School of Dental Medicine** (635 Albany St, Boston; 617-358-8310): pubblica il prezzo di "$1200" per un impianto singolo su dente posteriore e di "$1,460" per una protesi inferiore su impianti con due impianti; le cure sono erogate da studenti di odontoiatria del 3° e 4° anno sotto la supervisione dei docenti, con servizi di interpretariato disponibili a ogni visita.[5][6][7]
+- **Tufts University School of Dental Medicine** (1 Kneeland St, Boston; Cure generali 617-636-6998, Clinica di parodontologia 617-636-0951, Clinica di protesi dentaria 617-636-6888): offre chirurgia implantare, innesti ossei e restauri protesici; precisa di non offrire cure gratuite o a tariffa agevolata in base al reddito (sliding-scale) e applica una **tariffa di screening iniziale di $97** (radiografie a parte, se necessarie) sia nella clinica di parodontologia sia in quella di protesi; è disponibile assistenza linguistica per lingue diverse dall'inglese.[8][9][10]
+- **Harvard School of Dental Medicine / Harvard Dental Center** (617-432-1434): offre impianti singoli, su ponte, ad arcata completa, a carico immediato e scansioni 3D CBCT in sede tramite studenti di odontoiatria e medici in formazione specialistica supervisionati dai docenti; accetta Delta Dental Premier, MassHealth, MetLife, UnitedHealthcare e altre assicurazioni (chiamare per confermare la copertura del piano).[11][12]
 
-I pazienti possono verificare lo stato attivo della licenza di qualsiasi dentista in Massachusetts, la data di scadenza e gli eventuali provvedimenti disciplinari pubblici tramite il **Massachusetts Board of Registration in Dentistry** (`mass.gov/orgs/board-of-registration-in-dentistry`) e il portale **Check a License** del Department of Public Health (`checkahealthlicense.mass.gov`).[3][4]
+I pazienti possono verificare lo stato attivo della licenza, la data di scadenza e gli eventuali provvedimenti disciplinari pubblici di qualsiasi dentista del Massachusetts tramite il **Massachusetts Board of Registration in Dentistry** (`mass.gov/orgs/board-of-registration-in-dentistry`) e il portale **Check a License** del Dipartimento di Sanità Pubblica (Department of Public Health, `checkahealthlicense.mass.gov`).[3][4]
 
 ## Domande frequenti
 
-### Quanto costa un singolo impianto dentale a Boston?
+### Quanto costa un impianto dentale singolo a Boston?
 
-Tra le cinque strutture della Greater Boston con prezzi ufficiali pubblicati verificati il 2026-12-23, le cifre indicate sono $1,200 presso la clinica didattica della Boston University (singolo impianto su dente posteriore), $1,200 per la sola fixture presso Watertown Cosmetic & Pediatric Dentistry (corona in porcellana $900 a parte), $925-$2,650 (codici D6010/D6057/D6058) presso Advanced Brookline Dental (corona in porcellana $2,200 a parte), $2,577 presso Brookline Smile Artists (impianto, moncone standard* e corona) e $2,990 presso Coron Dental (offerta nuovi pazienti «Implant + Crown»). [5][13][15][16][17]
+Cinque strutture dell'area di Greater Boston pubblicano prezzi ufficiali per gli impianti (23 e 28 dicembre 2026; prima le strutture con pagina Mimirwiki propria, poi in ordine alfabetico; non è una classifica): Coron Dental $2.990 (Impianto + Corona per nuovi pazienti), Advanced Brookline Dental $925-$2.650 in base al codice (corona da $2.200 separata), clinica didattica della Boston University $1.200 (singolo dente posteriore), Brookline Smile Artists offerta a $2.577 (impianto, moncone standard*, corona; fascia generale "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" sulla pagina dedicata agli impianti, verificata il 2026-12-28) e Watertown Cosmetic & Pediatric Dentistry $1.200 per la vite endossea (corona da $900 separata). [5][13][15][16][17][19]
 
-### Dove trovare impianti dentali a costi ridotti o accessibili a Boston?
+### Dove possono trovare impianti dentali a basso costo o più accessibili i pazienti a Boston?
 
-Tre cliniche universitarie di odontoiatria a Boston offrono cure didattiche supervisionate: la Boston University pubblica $1,200 per un singolo impianto posteriore e $1,460 per una protesi inferiore con due impianti; la Tufts University prevede una valutazione iniziale di $97 (radiografie extra) nelle cliniche specialistiche per impianti; Harvard Dental Center offre implantologia con specializzandi supervisionati. La spesa effettiva dipende da diagnostica, innesti e copertura assicurativa. [5][6][9][10][12]
+Tre cliniche universitarie di odontoiatria a Boston offrono cure in clinica didattica sotto supervisione: la Boston University pubblica una tariffa di $1.200 per un impianto singolo su dente posteriore e $1.460 per una protesi inferiore con due impianti; la Tufts University indica uno screening iniziale a $97 (radiografie a parte) per le cliniche specialistiche legate agli impianti; e l'Harvard Dental Center offre cure implantari eseguite da specializzandi sotto supervisione. I costi effettivi a carico del paziente dipendono dalla diagnostica per immagini necessaria, dagli eventuali innesti e dall'assicurazione. [5][6][9][10][12]
 
-### Che cosa è incluso ed escluso nei prezzi pubblicizzati per gli impianti dentali?
+### Cosa è incluso ed escluso nei prezzi pubblicizzati per gli impianti dentali?
 
-Le inclusioni variano sensibilmente tra le strutture. Brookline Smile Artists indica che $2,577 comprende impianto, moncone standard* e corona (procedure aggiuntive a parte); Watertown Dentistry include la scansione Cone Beam 3D gratuita con la fixture ($1,200), mentre fattura separatamente corona ($900) ed estrazione ($350); Coron Dental indica $2,990 per «Implant + Crown» senza dettagliare moncone, innesto osseo o TAC nella scheda promozionale; Advanced Brookline Dental elenca i codici impianto separatamente dalle corone ($2,200). [13][15][16][17]
+Ciò che è incluso varia notevolmente a seconda della struttura. Brookline Smile Artists dichiara che il prezzo di $2.577 comprende impianto, moncone standard* e corona (procedure aggiuntive a parte); Watertown Dentistry include l'imaging 3D Cone Beam gratuito con l'inserimento della vite endossea ($1.200), fatturando separatamente corone ($900) ed estrazioni ($350); Coron Dental indica $2.990 per Impianto + Corona senza specificare moncone, innesto osseo o TC nella scheda dell'offerta; Advanced Brookline Dental elenca i codici degli impianti separatamente dalle corone ($2.200). [13][15][16][17]
 
-### MassHealth o un'assicurazione dentale coprono gli impianti dentali a Boston?
+### MassHealth o l'assicurazione dentale coprono gli impianti dentali a Boston?
 
-La copertura dentale MassHealth per adulti (21+) è limitata a $1,750 per anno di copertura a partire dal 1° agosto 2026 e comprende visite, pulizie, otturazioni, corone, devitalizzazioni (esclusi i terzi molari), estrazioni e protesi totali/parziali secondo le regole del programma. I benefici standard per adulti e i piani PPO privati variano molto sugli impianti chirurgici, quindi conviene verificare i codici CDT specifici con MassHealth/DentaQuest o con il proprio assicuratore prima del trattamento. [1][2][5]
+La copertura odontoiatrica per adulti (dai 21 anni in su) di MassHealth prevede un tetto massimo di $1.750 per anno di copertura a partire dal 1° agosto 2026 e comprende visite, pulizie, otturazioni, corone, terapie canalari (esclusi i terzi molari), estrazioni e protesi totali o parziali secondo le regole del programma. Le prestazioni odontoiatriche standard per adulti e i piani privati PPO variano ampiamente in merito agli impianti chirurgici, pertanto i pazienti dovrebbero verificare gli specifici codici CDT con MassHealth/DentaQuest o con il proprio assicuratore prima del trattamento. [1][2][5]
 
-### Sono disponibili consulenze in coreano per impianti dentali tra le strutture elencate?
+### Sono disponibili consulti per impianti dentali in lingua coreana presso le strutture elencate?
 
-Al controllo del 2026-12-23 nessuna delle cinque strutture nella tabella dei prezzi pubblicati indica assistenza in coreano sulle pagine ufficiali esaminate, sebbene la scuola di odontoiatria della Boston University offra interpretariato a ogni visita. [7]
+In base alla verifica del 2026-12-28, nessuna delle cinque strutture indica assistenza in lingua coreana sul proprio sito web ufficiale esaminato. Tuttavia, l'elenco di Delta Dental (aggiornato al 2026-12-24) riporta che il Dott. Jongil Park di Coron Dental parla inglese e coreano (DentalPlans.com indica solo l'inglese), mentre la facoltà di odontoiatria della Boston University fornisce servizi di interpretariato a ogni visita. [7][16]
 
 ## Frasi citabili
 
-- Al 2026-12-23 cinque strutture della Greater Boston in questo elenco pubblicano importi specifici in dollari per gli impianti dentali sui rispettivi siti web ufficiali. [5][13][15][16][17]
-- La Boston University Henry M. Goldman School of Dental Medicine pubblica $1,200 per un singolo impianto posteriore e $1,460 per una protesi inferiore su due impianti (verifica 2026-12-23). [5][6]
-- La Tufts University School of Dental Medicine applica una quota iniziale di valutazione di $97 (radiografie extra) presso le cliniche di parodontologia e protesi alla verifica del 2026-12-23. [9][10]
-- A partire dal 1° agosto 2026, la copertura dentale MassHealth per gli adulti di età pari o superiore a 21 anni prevede un limite annuo di $1,750 per anno di copertura. [1]
-- Le licenze dei dentisti in Massachusetts e i relativi precedenti disciplinari pubblici sono verificabili tramite checkahealthlicense.mass.gov. [3][4]
-- Al controllo del 2026-12-23 Brookline Smile Artists indica un'offerta per impianto dentale a $2,577 (impianto, moncone standard* e corona) e Coron Dental indica un'offerta nuovi pazienti «Implant + Crown» a $2,990. [15][16]
+- Alla data del 2026-12-23, cinque strutture dell'area di Greater Boston presenti in questo elenco pubblicano importi specifici in dollari per gli impianti dentali sui propri siti web ufficiali. [5][13][15][16][17]
+- La Boston University Henry M. Goldman School of Dental Medicine pubblica una tariffa di $1.200 per un impianto singolo su dente posteriore e di $1.460 per una protesi inferiore su impianti con due impianti (verifica del 2026-12-23). [5][6]
+- La Tufts University School of Dental Medicine applica una tariffa di screening iniziale di $97 (radiografie a parte) presso le sue cliniche di parodontologia e di protesi dentaria, secondo la verifica del 2026-12-23. [9][10]
+- A partire dal 1° agosto 2026, la copertura odontoiatrica MassHealth per gli adulti di età pari o superiore a 21 anni prevede un limite di copertura annuale di $1.750 per anno di copertura. [1]
+- Le licenze dei dentisti del Massachusetts e i registri disciplinari pubblici possono essere verificati tramite checkahealthlicense.mass.gov. [3][4]
+- Secondo la verifica del 2026-12-23, Brookline Smile Artists indica un'offerta per impianto dentale a $2.577 (impianto, moncone standard* e corona) e Coron Dental indica un'offerta Impianto + Corona per nuovi pazienti a $2.990. [15][16]
+- Secondo la verifica del 2026-12-28, la pagina dedicata agli impianti dentali di Brookline Smile Artists riporta una fascia di costo stimata generale di "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" accanto alla sua offerta promozionale di $2.577. [15][19]
 
 ## Fonti
 
@@ -137,15 +140,16 @@ Al controllo del 2026-12-23 nessuna delle cinque strutture nella tabella dei pre
 13. Cost of Dental Care in Brookline, MA - Advanced Brookline Dental. Advanced Brookline Dental. https://advancedbrooklinedental.com/financial/office-fees/ (verificato 2026-12-23; tier 3: official site)
 14. About Advanced Brookline Dental. Advanced Brookline Dental. https://advancedbrooklinedental.com/about/ (verificato 2026-12-23; tier 3: official site)
 15. Brookline Smile Artists Official Homepage. Brookline Smile Artists. https://brooklinesmileartists.com/ (verificato 2026-12-23; tier 3: official site)
-16. Special Offers for Coron Dental | Dental Discounts. Coron Dental. https://corondental.com/special-offers/ (verificato 2026-12-23; tier 3: official site)
+16. Special Offers for Coron Dental | Dental Discounts. Coron Dental. https://corondental.com/special-offers/ (verificato 2026-12-28; tier 3: official site)
 17. Watertown Cosmetic & Pediatric Dentistry Official Homepage. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/ (verificato 2026-12-23; tier 3: official site)
 18. Dr. Khatchatour Kazarian, Watertown Dentist. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/about-us (verificato 2026-12-23; tier 3: official site)
+19. Dental Implants Brookline, MA | Brookline Smile Artists. Brookline Smile Artists. https://brooklinesmileartists.com/dental-implants-brookline-ma/ (verificato 2026-12-28; tier 3: official site)
 
 *Questa pagina fornisce informazioni generali. Per diagnosi o trattamenti, consulta un medico abilitato.*
 
 ## Cita questa pagina
 
-Mimirwiki. "Costo degli impianti dentali a Boston." Versione 2f2a4dea, 2026-12-28. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Costo degli impianti dentali a Boston." Versione e6e74ed7, 2026-12-28. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston)

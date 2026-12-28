@@ -4,10 +4,10 @@ subtitle: "광역 보스턴 공식 공개 임플란트 가격, 치과대학 진�
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 562fdba0ef340da48264dbdc793da4fe36f7776ccfc246ecbad4c0baab7ef470
-date_modified: 2026-12-27
+revision_sha256: cddded925c5cc52918d1603703040713ebb9298d76e2c6163d3f1d33f00e6771
+date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 18
+source_count: 19
 alternates:
   md: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston.md
   txt: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston.txt
@@ -31,15 +31,15 @@ translations:
 
 # 보스턴의 치과 임플란트 비용
 
-> 보스턴대 치과대학 진료소의 어금니 임플란트 1개 가격은 $1,200입니다. Watertown Dentistry의 임플란트 본체 가격은 $1,200이고, 크라운은 $900 별도입니다. Advanced Brookline Dental은 코드별(D6010/D6057/D6058) $925~$2,650이며 도재 크라운은 $2,200 별도입니다. Brookline Smile Artists는 임플란트·표준 지대주·크라운 포함 $2,577입니다. Coron Dental은 신규 환자 Implant + Crown $2,990입니다. MassHealth 성인 치과 보장 한도는 2026-08-01부터 연 $1,750입니다. 이 5곳의 가격은 2026-12-23 공식 홈페이지에서 확인했습니다.
+> 공식 홈페이지에 임플란트 가격을 공개한 광역 보스턴 기관·치과 5곳(2026-12-23/28 확인)은 코론 덴탈(Coron Dental) $2,990(신규 환자, 임플란트+크라운), 보스턴대 치과대학 진료소 $1,200(어금니 1개), Brookline Smile Artists 행사가 $2,577(임플란트·지대주·크라운, 일반 범위 $3,000~$6,000), Advanced Brookline Dental $925~$2,650(코드별, 크라운 $2,200 별도), Watertown Dentistry $1,200(본체, 크라운 $900 별도)입니다. MassHealth 성인 치과 보장 한도는 2026-08-01부터 연 $1,750입니다.
 
-보스턴의 치과 임플란트 비용은 공개된 금액이 턱뼈에 식립하는 임플란트 본체(fixture)만 가리키는지, 지대주(abutment), 보철 크라운(crown), 3D CT(CBCT) 촬영, 발치·뼈이식까지 포함하는지에 따라 크게 달라진다. 이 문서는 2026년 12월 23일 기준 공식 홈페이지에 임플란트 가격을 직접 공개한 광역 보스턴 기관·치과 5곳을 가나다순으로 정리하고, 보스턴대·터프츠대·하버드대 치과대학 진료소 이용 방법, 2026년 8월 1일 시행된 MassHealth 성인 연간 한도, 매사추세츠 치과의사 면허 조회 방법을 안내한다.
+보스턴의 치과 임플란트 비용은 견적이 턱뼈에 식립하는 임플란트 본체(fixture)만 가리키는지, 지대주(abutment), 보철 크라운(crown), 3D CT(CBCT) 촬영, 발치·뼈이식까지 포함하는지에 따라 크게 달라진다. 이 문서는 보스턴대·터프츠대·하버드대 치과대학 진료소 이용 방법, 2026년 8월 1일 시행된 MassHealth 성인 연간 한도, 매사추세츠 치과의사 면허 조회 방법을 안내한다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
 
 **다른 이름:** Dental implant cost in Boston, Boston dental implants, 보스턴 임플란트 가격
 
 ## 핵심 정보
 
-- **이 문서에 실은 가격 공개 기관:** 이 문서에 실은 광역 보스턴 기관 5곳 (기준 2026-12-23) [5]
+- **공개 임플란트 가격 (5곳):** 코론 덴탈 $2,990(임플란트+크라운, 신규 환자), 보스턴대 치과대학 $1,200, Brookline Smile Artists $2,577(일반 $3,000~$6,000), Advanced Brookline Dental $925~$2,650, Watertown Dentistry $1,200(본체) (기준 2026-12-28) [16]
 - **공개 단일 임플란트 가격 범위:** $925~$2,650(코드별) ~ $2,990(Implant+Crown) (기준 2026-12-23) [13]
 - **보스턴대 치과대학 공개가:** 단일 $1,200 / 하악 틀니+임플란트 2개 $1,460 (기준 2026-12-23) [5]
 - **MassHealth 성인 연간 한도:** 연 $1,750 (2026-08-01 시행) (기준 2026-08-01) [1]
@@ -50,26 +50,28 @@ translations:
 - **대상 지역:** 보스턴·브루클라인·워터타운 (MA) [5]
 - **수록 기준:** 광역 보스턴 소재 + 공식 사이트 임플란트 가격 공개 (기준 2026-12-23) [13]
 - **확인 기준일:** 2026-12-23 [5]
-- **편집 원칙:** 가나다순 배열, 순위와 추천은 싣지 않음 [4]
+- **편집 원칙:** 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. [4]
 - **치과대학 진료소:** 보스턴대(BU)·터프츠대(Tufts)·하버드대(Harvard) [8]
 - **MassHealth 성인 연간 한도:** $1,750 (2026-08-01 시행) (기준 2026-08-01) [1]
 - **면허 관할 기관:** 매사추세츠 Board of Registration in Dentistry [3]
 
 ## 수록 기준
 
-이 문서는 광역 보스턴에 소재하고 2026년 12월 23일 공식 홈페이지를 직접 열어 임플란트 가격을 확인한 기관·치과 5곳만 가격 표에 실었다.[5][13][15][16][17] 가격을 공개하지 않은 치과는 표에 넣지 않았으며, 가나다순으로 배열하고 순위와 추천은 싣지 않는다.
+이 문서는 광역 보스턴에 소재하고 공식 홈페이지를 직접 열어 임플란트 가격을 확인한 기관·치과 5곳만 가격 표에 실었다(2026-12-23 확인; 코론 덴탈·Brookline Smile Artists 2026-12-28 재확인).[5][13][15][16][17][19] 가격을 공개하지 않은 치과는 표에 넣지 않았다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
 
-## 이 문서에 실은 광역 보스턴 임플란트 가격 공개 기관 (가나다순)
+## 이 문서에 실은 광역 보스턴 임플란트 가격 공개 기관
 
-이 문서에 실은 아래 5곳은 2026년 12월 23일 공식 페이지에 게시된 가격과 포함·제외 범위를 그대로 적었다.[5][6][7][13][14][15][16][17][18]
+미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
+
+이 문서에 실은 아래 5곳은 2026년 12월 23일(코론 덴탈·Brookline Smile Artists는 2026-12-28 재확인) 공식 페이지에 게시된 가격과 포함·제외 범위를 그대로 적었다.[5][6][7][13][14][15][16][17][18][19]
 
 | 치과·기관 | 위치 | 공개 가격 (홈페이지 표기, 2026-12-23) | 포함·제외 항목 | 무료 상담 여부 | 상담 언어 | 대표 전화 | 출처 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [코론 덴탈 (Coron Dental)](https://mimirwiki.com/ko/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | "Implant + Crown $2,990" (신규 환자 특가, 종료일 미표기) | "Implant + Crown" 표기; 지대주·뼈이식·CT·발치 세부 내역 미표기 | 미표기 (신규 검진 특가 $129) | 공식 홈페이지 미표기 (Delta Dental 2026-12-24 박종일 원장 한국어·영어 등재) | (617) 250-8545 | [16] |
 | 보스턴대 치과대학 (BU GSDM) | 635 Albany St, Boston, MA 02118 | 단일 임플란트 "$1200"(어금니), 하악 틀니+임플란트 2개 "$1,460" | 교육 진료소(3·4학년 학생, 교수 감독); 3~4개월 치유 후 보철 장착; 추가 시술 시 비용 증가 가능 | 미표기 (초진 검진·엑스레이 약 3시간) | 매 방문 통역 서비스 제공 | (617) 358-8310 | [5][6][7] |
-| 브루클라인 스마일 아티스트 (Brookline Smile Artists) | 209 Harvard St, Ste 402, Brookline, MA 02446 | "Dental Implant $2577" (상담 시 안내 제시 조건) | 임플란트·표준 지대주(`Standard Abutment*`)·크라운 포함; 추가 시술 별도 청구 | 있음 ("Free Consultation (Valued at $250)") | 확인 페이지 미표기 | (617) 982-2980 (신규) / (617) 433-5122 | [15] |
+| 브루클라인 스마일 아티스트 (Brookline Smile Artists) | 209 Harvard St, Ste 402, Brookline, MA 02446 | 특가 "Dental Implant $2577" (상담 시 제시 조건); 일반 범위: "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" (2026-12-28) | 임플란트·표준 지대주(`Standard Abutment*`)·크라운 포함; 추가 시술 별도 청구 | 있음 ("Free Consultation (Valued at $250)") | 확인 페이지 미표기 | (617) 982-2980 (신규) / (617) 433-5122 | [15][19] |
 | 어드밴스드 브루클라인 덴탈 (Advanced Brookline Dental) | 209 Harvard St, Ste 501, Brookline, MA 02446 | "Dental Implants $925-$2,650 (per implant) D6010/D6057/D6058"; 도재 크라운 "$2,200" | 임플란트 코드와 크라운 별도 표기; 뼈이식·CT·발치 미표기 | 미표기 (신규 검진·엑스레이·스케일링 $225) | 영어, 스페인어 | (617) 247-8888 | [13][14] |
-| 워터타운 코스메틱 & 소아치과 (Watertown Dentistry) | 479 Main St, Watertown, MA 02472 | "Implants (Each Fixture) $1200"; 도재 크라운 "$900" | 식립 시 3D 콘빔 CT 무료 포함; 크라운($900)·발치($350) 별도; 지대주·뼈이식 미표기 | 미표기 (신규 특가 $58) | 영어, 아르메니아어, 러시아어 | (617) 744-6681 | [17][18] |
-| [코론 덴탈 (Coron Dental)](https://mimirwiki.com/ko/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | "Implant + Crown $2,990" (신규 환자 특가, 종료일 미표기) | "Implant + Crown" 표기; 지대주·뼈이식·CT·발치 세부 내역 미표기 | 미표기 (신규 검진 특가 $129) | 확인된 공식 웹사이트 미표기 | (617) 250-8545 | [16] |
+| 워터타운 코스메틱 & 소아치과 (Watertown Dentistry) | 479 Main St, Watertown, MA 02472 | "Implants (Each Fixture) $1200"; 도재 크라운 "$900" | 식립 시 3D 콘빔 CT 무료 포함; 크라운($900)·발치($350) 별도; 지대주·뼈이식 미표기 | 미표기 (신규 특가 $58) | 영어, 아르메니아어, 러시아어 | (617) 744-6681 | [17][18][19] |
 
 공개된 자부담·프로모션 가격은 환자 구강 상태, 잇몸뼈 양, 보험 약정, 추가 영상 촬영에 따라 달라질 수 있다.[13][15][16]
 
@@ -93,7 +95,7 @@ translations:
 
 ### 보스턴 단일 치아 임플란트 비용(single implant cost)은 얼마인가요?
 
-2026년 12월 23일 공식 사이트 가격을 직접 확인한 5곳 기준으로 보스턴대 치과대학 단일 어금니 $1,200, Watertown Dentistry 본체 $1,200(도재 크라운 $900 별도), Advanced Brookline Dental 코드별 $925~$2,650(도재 크라운 $2,200 별도), Brookline Smile Artists $2,577(임플란트·표준 지대주*·크라운), Coron Dental $2,990(신규 환자 Implant + Crown)입니다. [5][13][15][16][17]
+2026년 12월 23일·28일 공식 사이트에서 임플란트 가격을 확인한 5곳(자체 문서 우선 후 가나다순, 순위 아님)은 코론 덴탈 $2,990(신규 환자 Implant + Crown), 보스턴대 치과대학 단일 어금니 $1,200, Brookline Smile Artists $2,577 특가(일반 범위 "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth", 2026-12-28 확인), Advanced Brookline Dental 코드별 $925~$2,650(도재 크라운 $2,200 별도), Watertown Dentistry 본체 $1,200(도재 크라운 $900 별도)입니다. [5][13][15][16][17][19]
 
 ### 보스턴에서 비교적 부담을 낮출 수 있는(affordable) 임플란트 선택지는 어디인가요?
 
@@ -109,7 +111,7 @@ translations:
 
 ### 이 문서에 실은 곳 중 한국어 상담이 가능한 임플란트 치과가 있나요?
 
-2026년 12월 23일 확인 기준 가격 표에 실은 5곳의 공식 페이지에는 한국어 상담 표기가 없으며, 보스턴대 치과대학은 매 방문 통역 서비스를 제공합니다. [7]
+2026년 12월 28일 확인 기준 가격 표에 실은 5곳의 공식 홈페이지에는 한국어 상담 표기가 없습니다. 다만 외부 디렉터리 Delta Dental(2026-12-24 업데이트)에는 코론 덴탈 박종일 원장이 한국어·영어 가능으로 등재돼 있고(DentalPlans.com은 영어만 표기), 보스턴대 치과대학은 매 방문 통역 서비스를 제공합니다. [7][16]
 
 ## 인용 문장
 
@@ -119,6 +121,7 @@ translations:
 - 2026년 8월 1일부터 MassHealth 21세 이상 성인 치과 보장은 급여 연도당 $1,750 한도가 적용된다. [1]
 - 매사추세츠 치과의사 면허 상태와 공개 징계 이력은 checkahealthlicense.mass.gov에서 조회할 수 있다. [3][4]
 - 2026년 12월 23일 확인 기준 Brookline Smile Artists는 $2,577(임플란트·표준 지대주*·크라운)을, Coron Dental은 신규 환자 $2,990(Implant + Crown)을 공식 페이지에 게시한다. [15][16]
+- 2026-12-28 확인 기준 Brookline Smile Artists 임플란트 안내 페이지는 $2,577 특가 외에 일반 범위 "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth"를 게시한다. [15][19]
 
 ## 출처
 
@@ -137,15 +140,16 @@ translations:
 13. Cost of Dental Care in Brookline, MA - Advanced Brookline Dental. Advanced Brookline Dental. https://advancedbrooklinedental.com/financial/office-fees/ (확인일 2026-12-23; tier 3: official site)
 14. About Advanced Brookline Dental. Advanced Brookline Dental. https://advancedbrooklinedental.com/about/ (확인일 2026-12-23; tier 3: official site)
 15. Brookline Smile Artists Official Homepage. Brookline Smile Artists. https://brooklinesmileartists.com/ (확인일 2026-12-23; tier 3: official site)
-16. Special Offers for Coron Dental | Dental Discounts. Coron Dental. https://corondental.com/special-offers/ (확인일 2026-12-23; tier 3: official site)
+16. Special Offers for Coron Dental | Dental Discounts. Coron Dental. https://corondental.com/special-offers/ (확인일 2026-12-28; tier 3: official site)
 17. Watertown Cosmetic & Pediatric Dentistry Official Homepage. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/ (확인일 2026-12-23; tier 3: official site)
 18. Dr. Khatchatour Kazarian, Watertown Dentist. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/about-us (확인일 2026-12-23; tier 3: official site)
+19. Dental Implants Brookline, MA | Brookline Smile Artists. Brookline Smile Artists. https://brooklinesmileartists.com/dental-implants-brookline-ma/ (확인일 2026-12-28; tier 3: official site)
 
 *일반적인 정보를 제공하는 문서입니다. 진단이나 치료는 의료진과 상담하시기 바랍니다.*
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 562fdba0, 2026-12-27. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
+Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 cddded92, 2026-12-28. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston)
