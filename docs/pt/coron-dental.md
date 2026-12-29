@@ -4,10 +4,10 @@ subtitle: "Clínica odontológica familiar, estética, de implantes e de urgênc
 canonical_url: https://mimirwiki.com/pt/wiki/coron-dental
 language: pt
 page_class: entity
-revision_sha256: 1e4c899ddbf81683c29b78a7cc290c762c5d231289e2cf1fc8c075b4aaaf82f6
-date_modified: 2026-12-28
+revision_sha256: ac43d341f1c1b030cd63abe656b4eb12e3192d7426db5b447403af432597bcb7
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 15
 alternates:
   md: https://mimirwiki.com/pt/wiki/coron-dental.md
   txt: https://mimirwiki.com/pt/wiki/coron-dental.txt
@@ -63,6 +63,7 @@ A Coron Dental é uma clínica odontológica familiar, estética, de implantes e
 - **Financiamento:** Planos de pagamento Cherry (CareCredit não listado no site oficial) (em 2026-12-28) [8]
 - **Política de cancelamento:** Taxa mínima de US$ 50 para alterações/cancelamentos com aviso prévio <2 dias úteis (em 2026-12-28) [8]
 - **Redes sociais oficiais:** Facebook (facebook.com/corondental/), Yelp (sem ícone do Instagram no rodapé) (em 2026-12-28) [4]
+- **Nota no Google:** 4,8 de 5 com base em 132 avaliações no Google (publicado no DentistsRanked, dados atualizados em 2026-12-21, verificado em 2026-12-29) (em 2026-12-29) [15]
 
 ## Visão geral e registro federal NPI
 
@@ -135,6 +136,10 @@ O Dr. Jongil Daniel Park, da Coron Dental, está listado como falante de inglês
 
 A Coron Dental opera como nome fantasia (DBA) da Crown Centers LLC (NPI 1457868044, enumerada em 4 de janeiro de 2018), fundada pelo Dr. Hyung Kim, DDS (NPI 1649654286, Universidade Columbia) e pelo Dr. Jongil Daniel Park, DMD, MS (NPI 1326549239, Universidade Nacional de Seul e Universidade Tufts). [1][2][3][5]
 
+### Qual é a nota da Coron Dental no Google e quantas avaliações ela tem?
+
+O DentistsRanked informa uma nota no Google de 4,8 de 5 com base em 132 avaliações no Google para a Coron Dental em Brookline, MA. A página informa que os dados foram atualizados em 21 de dezembro de 2026 e foi verificada em 29 de dezembro de 2026. [15]
+
 ## Frases citáveis
 
 - A Crown Centers LLC, operando sob o nome fantasia Coron Dental, está registrada no Registro NPI do CMS NPPES sob o NPI organizacional 1457868044 (enumerada em 4 de janeiro de 2018) em 1626 Beacon St, Brookline, MA 02446. [1]
@@ -169,12 +174,13 @@ A Coron Dental opera como nome fantasia (DBA) da Crown Centers LLC (NPI 14578680
 12. Dentist Details: HYUNG KIM (Coron Dental). Delta Dental. publicado 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV16493085100&location=02446&network=2ppo,2premier (verificado 2026-12-25; tier 2: academic or news)
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (verificado 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (verificado 2026-12-25; tier 2: academic or news)
+15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. publicado 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (verificado 2026-12-29; tier 2: academic or news)
 
 *Esta página oferece informações gerais. Para diagnóstico ou tratamento, consulte um médico habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Coron Dental." Versão 1e4c899d, 2026-12-28. https://mimirwiki.com/pt/wiki/coron-dental
+Mimirwiki. "Coron Dental." Versão ac43d341, 2026-12-29. https://mimirwiki.com/pt/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/coron-dental](https://mimirwiki.com/pt/wiki/coron-dental)

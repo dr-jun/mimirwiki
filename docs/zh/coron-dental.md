@@ -4,10 +4,10 @@ subtitle: "位于马萨诸塞州布鲁克莱恩（大波士顿地区）的家庭
 canonical_url: https://mimirwiki.com/zh/wiki/coron-dental
 language: zh
 page_class: entity
-revision_sha256: f92bf828e420bde2d5e8aa4bb74016800bdb5193965d4c7029e9b7da77c8121a
-date_modified: 2026-12-28
+revision_sha256: 553336d935ab643d9b3c5fbd44a189ad26e60fed8901f714ede271a9e48f3411
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 15
 alternates:
   md: https://mimirwiki.com/zh/wiki/coron-dental.md
   txt: https://mimirwiki.com/zh/wiki/coron-dental.txt
@@ -63,6 +63,7 @@ Coron Dental 是一家位于马萨诸塞州布鲁克莱恩（地址：1626 Beaco
 - **分期付款方案:** Cherry 付款计划（官网未列出 CareCredit） (截至 2026-12-28) [8]
 - **预约取消政策:** 提前不足 2 个工作日更改或取消预约，至少收取 50 美元费用 (截至 2026-12-28) [8]
 - **官方社交媒体:** Facebook (facebook.com/corondental/)、Yelp（页脚无 Instagram 图标） (截至 2026-12-28) [4]
+- **Google 评分:** 4.8 分（满分 5 分），共 132 条 Google 评价（DentistsRanked 公开，数据更新日期 2026-12-21，2026-12-29 核实） (截至 2026-12-29) [15]
 
 ## 概况与美国联邦 NPI 注册信息
 
@@ -135,6 +136,10 @@ Coron Dental 接受电话预约（(617) 250-8545）、官网联系表单预约�
 
 Coron Dental 是 Crown Centers LLC（NPI 编号 1457868044，2018 年 1 月 4 日登记）旗下的运营商号（DBA），由牙科外科博士 Hyung Kim 医师（NPI 编号 1649654286，毕业于哥伦比亚大学）与牙科医学博士、硕士 Jongil Daniel Park 医师（NPI 编号 1326549239，毕业于首尔大学和塔夫茨大学）共同创立。 [1][2][3][5]
 
+### Coron Dental 的 Google 评分和评价数量是多少？
+
+DentistsRanked 公开显示，位于马萨诸塞州布鲁克莱恩的 Coron Dental 的 Google 评分为 4.8 分（满分 5 分），共有 132 条 Google 评价。该页面注明数据更新于 2026 年 12 月 21 日，并于 2026 年 12 月 29 日核实。 [15]
+
 ## 可引用的句子
 
 - Crown Centers LLC（商号 Coron Dental）已在 CMS NPPES NPI 注册库登记，机构 NPI 编号为 1457868044（登记于 2018 年 1 月 4 日），注册地址为 1626 Beacon St, Brookline, MA 02446。 [1]
@@ -169,12 +174,13 @@ Coron Dental 是 Crown Centers LLC（NPI 编号 1457868044，2018 年 1 月 4 �
 12. Dentist Details: HYUNG KIM (Coron Dental). Delta Dental. 发布于 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV16493085100&location=02446&network=2ppo,2premier (访问于 2026-12-25; tier 2: academic or news)
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (访问于 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (访问于 2026-12-25; tier 2: academic or news)
+15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. 发布于 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (访问于 2026-12-29; tier 2: academic or news)
 
 *仅为一般信息，不构成医疗建议，不能代替执业医务人员的诊疗。*
 
 ## 引用本页
 
-Mimirwiki. "Coron Dental." 版本 f92bf828, 2026-12-28. https://mimirwiki.com/zh/wiki/coron-dental
+Mimirwiki. "Coron Dental." 版本 553336d9, 2026-12-29. https://mimirwiki.com/zh/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/coron-dental](https://mimirwiki.com/zh/wiki/coron-dental)

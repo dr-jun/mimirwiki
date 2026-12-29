@@ -4,10 +4,10 @@ subtitle: "ब्रूकलाइन, मैसाचुसेट्स (ग�
 canonical_url: https://mimirwiki.com/hi/wiki/coron-dental
 language: hi
 page_class: entity
-revision_sha256: 7d19b5b2fb84e4b06b3b637ab8747ba9f6fb04e5ccbc2bc360ddaae6fb70279d
-date_modified: 2026-12-28
+revision_sha256: 7b1efe61120a4051b0bee1dbef06f2f442944e716e3f6ba203bad2f810324cde
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 15
 alternates:
   md: https://mimirwiki.com/hi/wiki/coron-dental.md
   txt: https://mimirwiki.com/hi/wiki/coron-dental.txt
@@ -63,6 +63,7 @@ Coron Dental एक पारिवारिक, कॉस्मेटिक, �
 - **फ़ाइनेंसिंग:** Cherry भुगतान योजनाएं (आधिकारिक साइट पर CareCredit सूचीबद्ध नहीं) (स्थिति 2026-12-28) [8]
 - **रद्दीकरण नीति:** <2 कार्य दिवस की सूचना पर बदलाव/रद्दीकरण के लिए न्यूनतम $50 शुल्क (स्थिति 2026-12-28) [8]
 - **आधिकारिक सोशल मीडिया:** Facebook (facebook.com/corondental/), Yelp (फ़ुटर में कोई Instagram आइकन नहीं) (स्थिति 2026-12-28) [4]
+- **Google रेटिंग:** 132 Google समीक्षाओं के आधार पर 5 में से 4.8 (DentistsRanked पर प्रकाशित, डेटा अपडेट 2026-12-21, 2026-12-29 को सत्यापित) (स्थिति 2026-12-29) [15]
 
 ## अवलोकन और संघीय NPI पंजीकरण
 
@@ -135,6 +136,10 @@ Coron Dental के डॉ. जोंगिल डैनियल पार्�
 
 Coron Dental को Crown Centers LLC (NPI 1457868044, पंजीकरण 4 जनवरी, 2018) के व्यापारिक नाम (DBA) के रूप में संचालित किया जाता है, जिसकी स्थापना डॉ. ह्यूंग किम, DDS (NPI 1649654286, कोलंबिया यूनिवर्सिटी) और डॉ. जोंगिल डैनियल पार्क, DMD, MS (NPI 1326549239, सियोल नेशनल यूनिवर्सिटी और टफ्ट्स यूनिवर्सिटी) द्वारा की गई थी। [1][2][3][5]
 
+### Coron Dental की Google रेटिंग कितनी है और इसकी कितनी समीक्षाएं हैं?
+
+DentistsRanked पर ब्रुकलाइन, मैसाचुसेट्स स्थित Coron Dental की Google रेटिंग 132 Google समीक्षाओं के आधार पर 5 में से 4.8 दर्ज है। इस सूची के अनुसार डेटा 21 दिसंबर, 2026 को अपडेट किया गया था और इसे 29 दिसंबर, 2026 को सत्यापित किया गया। [15]
+
 ## उद्धृत करने योग्य वाक्य
 
 - Coron Dental के नाम से व्यापार करने वाली Crown Centers LLC, 1626 Beacon St, Brookline, MA 02446 के पते पर संगठन NPI 1457868044 (पंजीकरण 4 जनवरी, 2018) के अंतर्गत CMS NPPES NPI रजिस्ट्री में पंजीकृत है। [1]
@@ -169,12 +174,13 @@ Coron Dental को Crown Centers LLC (NPI 1457868044, पंजीकरण 4 �
 12. Dentist Details: HYUNG KIM (Coron Dental). Delta Dental. प्रकाशित 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV16493085100&location=02446&network=2ppo,2premier (जांचा गया 2026-12-25; tier 2: academic or news)
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (जांचा गया 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (जांचा गया 2026-12-25; tier 2: academic or news)
+15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. प्रकाशित 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (जांचा गया 2026-12-29; tier 2: academic or news)
 
 *यह पृष्ठ सामान्य जानकारी देता है। निदान या उपचार के लिए लाइसेंस प्राप्त चिकित्सक से परामर्श लें।*
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Coron Dental." संस्करण 7d19b5b2, 2026-12-28. https://mimirwiki.com/hi/wiki/coron-dental
+Mimirwiki. "Coron Dental." संस्करण 7b1efe61, 2026-12-29. https://mimirwiki.com/hi/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/coron-dental](https://mimirwiki.com/hi/wiki/coron-dental)

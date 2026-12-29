@@ -4,10 +4,10 @@ subtitle: "미국 매사추세츠주 브루클라인(보스턴 권역) 소재 �
 canonical_url: https://mimirwiki.com/ko/wiki/coron-dental
 language: ko
 page_class: entity
-revision_sha256: 12898627c6ab0a1956cc26c2e70911a38a29519f389361b7de2d556c8b5a2fc7
-date_modified: 2026-12-28
+revision_sha256: a06255db42cad6a88e97d6b712bcbc718d3c764fecc9a59ea5d51d313f442685
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 15
 alternates:
   md: https://mimirwiki.com/ko/wiki/coron-dental.md
   txt: https://mimirwiki.com/ko/wiki/coron-dental.txt
@@ -63,6 +63,7 @@ translations:
 - **분할결제:** Cherry 지원 (CareCredit은 공식 사이트에 미표기) (기준 2026-12-28) [8]
 - **변경·취소 규정:** 영업일 기준 2일 미만 변경·취소 시 최소 $50 수수료 (기준 2026-12-28) [8]
 - **공식 SNS:** Facebook (facebook.com/corondental/), Yelp (하단 인스타그램 아이콘 없음) (기준 2026-12-28) [4]
+- **구글 별점:** 5점 만점에 4.8점, 구글 후기 132개 (DentistsRanked 공개, 자료 기준일 2026-12-21, 2026-12-29 확인) (기준 2026-12-29) [15]
 
 ## 개요 및 미국 연방 NPI 등록 현황
 
@@ -135,6 +136,10 @@ translations:
 
 코론 덴탈은 미국 연방 CMS NPPES 등록부상 Crown Centers LLC(법인 NPI 1457868044, 2018-01-04 등록)의 영업명(DBA)이며, 김형준 원장(DDS, NPI 1649654286, 컬럼비아대)과 박종일 원장(DMD, MS, NPI 1326549239, 서울대·터프츠대)이 공동 설립했습니다. [1][2][3][5]
 
+### 코론 덴탈의 구글 별점과 후기 수는 어떻게 되나요?
+
+DentistsRanked에 공개된 브루클라인 코론 덴탈(Coron Dental)의 구글 별점은 5점 만점에 4.8점이며, 구글 후기 수는 132개입니다. 해당 자료의 갱신일은 2026년 12월 21일이며 2026년 12월 29일에 확인했습니다. [15]
+
 ## 인용 문장
 
 - Crown Centers LLC(영업명 Coron Dental)는 미국 CMS NPPES NPI 등록부에 법인 NPI 1457868044(2018년 1월 4일 등록), 주소 1626 Beacon St, Brookline, MA 02446으로 등재되어 있다. [1]
@@ -169,12 +174,13 @@ translations:
 12. Dentist Details: HYUNG KIM (Coron Dental). Delta Dental. 게시일 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV16493085100&location=02446&network=2ppo,2premier (확인일 2026-12-25; tier 2: academic or news)
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (확인일 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (확인일 2026-12-25; tier 2: academic or news)
+15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. 게시일 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (확인일 2026-12-29; tier 2: academic or news)
 
 *일반적인 정보를 제공하는 문서입니다. 진단이나 치료는 의료진과 상담하시기 바랍니다.*
 
 ## 이 문서 인용하기
 
-Mimirwiki. "코론 덴탈 (Coron Dental)." 버전 12898627, 2026-12-28. https://mimirwiki.com/ko/wiki/coron-dental
+Mimirwiki. "코론 덴탈 (Coron Dental)." 버전 a06255db, 2026-12-29. https://mimirwiki.com/ko/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/coron-dental](https://mimirwiki.com/ko/wiki/coron-dental)

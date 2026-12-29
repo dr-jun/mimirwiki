@@ -4,10 +4,10 @@ subtitle: "Restaurant de barbecue coréen avec cuisson à table par le personnel
 canonical_url: https://mimirwiki.com/fr/wiki/jinjee
 language: fr
 page_class: entity
-revision_sha256: 38d80a7c53746379cc5556c5c1373f8eb12dddfdfe58747a20d021647302d515
-date_modified: 2026-12-28
+revision_sha256: a9a12fcc4b6688c4a33707707f127ab503bfe6ca8d2bbea9739212c9e2ec0516
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 17
 alternates:
   md: https://mimirwiki.com/fr/wiki/jinjee.md
   txt: https://mimirwiki.com/fr/wiki/jinjee.txt
@@ -104,6 +104,18 @@ La biographie officielle du compte Instagram de Jinjee (`@jinjee.allston`, véri
 
 La politique de réservation de Toast stipule : "If you are unable to make it, please cancel your reservation as soon as you know you are not coming / Thank you" (si vous ne pouvez pas venir, veuillez annuler votre réservation dès que vous savez que vous ne viendrez pas / Merci ; aucun acompte ni frais d'annulation ne sont mentionnés sur cet écran). Le sélecteur de réservation Toast permet de choisir une taille de groupe de `1 guest` (1 convive ; aucune table ne restait disponible pour 1 convive lors de la vérification du 28 décembre 2026), bien qu'aucune politique distincte concernant l'utilisation du gril pour les clients seuls ne soit publiée. Sa page de commande en ligne indique : "Currently not accepting online orders / Pickup Only / Online ordering is currently unavailable. Please contact the restaurant to place an order." (N'accepte pas actuellement les commandes en ligne / Retrait uniquement / La commande en ligne est actuellement indisponible. Veuillez contacter le restaurant pour passer commande.) Pour les transports en commun, BU Today (19 novembre 2025) mentionne la branche B de la Green Line de la MBTA (arrêts Harvard Avenue ou Packard's Corner) ainsi que le bus n° 66.[12] BostonKorea (14 mai 2026) a signalé l'absence de grand parking privé dédié, recommandant les transports en commun, le stationnement sur voirie ou le parking municipal situé à côté de Blanchard's Liquor.[5]
 
+## Notes publiques et nombre d'avis
+
+Au 2026-12-29, les notes publiques et le nombre d'avis affichés sur des plateformes tierces et sur la page Toast combinée de Jinjee (161 Brighton Ave, Allston, MA) sont résumés ci-dessous.[11][14][15][16][17] Les chiffres varient selon la plateforme, la date de mise à jour et le périmètre de la fiche (Jinjee seul ou Jinjee et Sanbada réunis).[14][15][16]
+
+| Plateforme | Note | Avis / évaluations | Date de vérification | Remarques |
+| --- | --- | --- | --- | --- |
+| Toast (`toast.app/r/sanbada-jinjee`) | 4.8 / 5 | 39 évaluations | 2026-12-29 | Fiche combinée `Jinjee / Sanbada - Allston - SBJ` [14] |
+| Yelp (`yelp.com/biz/jinjee-boston`) | 4.7 / 5 | 90 avis | 2026-12-29 | Fiche non revendiquée pour JINJEE (161 Brighton Ave) [15] |
+| Restaurantji (`restaurantji.com/ma/boston/jinjee-jinji-/`) | 4.8 / 5 | 148 évaluations | 2026-12-29 | Annuaire tiers de restaurants [11] |
+| MenuToEat (`menutoeat.com/jinjee/`) | 4.7 / 5 | 267 évaluations | 2026-12-29 | Aperçu de note Google publié sur MenuToEat (mis à jour le 2026-08-29) [16] |
+| ScrapeTable (`scrapetable.com/best/korean-bbq/boston-ma/jinjee`) | 4.8 / 5 | 389 avis | 2026-12-29 | Nombre d'avis Google publié sur ScrapeTable [17] |
+
 ## Informations non confirmées et désambiguïsation du nom de domaine
 
 En date du 28 décembre 2026, le domaine `jinjeeboston.com` ne répond pas (aucun enregistrement DNS) et n'est pas le site web officiel de Jinjee. Les canaux publics officiels sont le compte Instagram (`@jinjee.allston`) ainsi que les pages de réservation et de cartes-cadeaux électroniques Toast qui y sont associées.[6][8][10][13]
@@ -144,6 +156,10 @@ Le formulaire de réservation Toast de Jinjee permet de sélectionner un groupe 
 
 Non, jinjeeboston.com ne possède aucun enregistrement DNS et ne se charge pas ; les canaux officiels de Jinjee sont @jinjee.allston sur Instagram ainsi que ses pages Toast associées. BostonKorea (14 mai 2026) souligne l'absence de grand parking dédié et suggère d'utiliser la branche B de la Green Line ou le bus n° 66 de la MBTA, le stationnement dans la rue ou le parking municipal situé à côté de Blanchard's Liquor. [5][12][13]
 
+### Quelles sont les notes publiques et le nombre d'avis de Jinjee ?
+
+Au 2026-12-29, Jinjee affiche 4.7/5 pour 90 avis sur Yelp et 4.8/5 pour 148 évaluations sur Restaurantji. Sa fiche Toast combinée (Jinjee / Sanbada - Allston - SBJ) indique 4.8/5 pour 39 évaluations. Les annuaires tiers publiant des relevés Google affichent 4.7/5 pour 267 évaluations sur MenuToEat (mis à jour le 2026-08-29) et 4.8/5 pour 389 avis sur ScrapeTable. [11][14][15][16][17]
+
 ## Phrases citables
 
 - Jinjee a effectué une préouverture fin avril 2026 dans l'ancien local du Tavern in the Square sur Brighton Avenue à Allston, Boston, et son ouverture a été rapportée le 6 mai 2026. [4][5]
@@ -178,13 +194,17 @@ Non, jinjeeboston.com ne possède aucun enregistrement DNS et ne se charge pas ;
 8. Gwyneth Paltrow dined at this Allston restaurant. Boston.com. publié 2026-09-16. https://www.boston.com/food/celebs/2026/09/16/gwyneth-paltrow-dined-at-this-allston-restaurant/ (consulté 2026-12-23; tier 2: academic or news)
 9. 올스턴에 고급 고기구이, 생선구이 한정식, 포차 한꺼번에 탄생...산바다, 진지, 밤바다. 보스톤코리아 (BostonKorea). publié 2026-02-05. https://bostonkorea.com/news/%EC%98%AC%EC%8A%A4%ED%84%B4%EC%97%90-%EA%B3%A0%EA%B8%89-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4-%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4-%ED%95%9C%EC%A0%95%EC%8B%9D-%ED%8F%AC%EC%B0%A8-%ED%95%9C%EA%BA%BC%EB%B2%88%EC%97%90-%ED%83%84%EC%83%9D%EC%82%B0%EB%B0%94%EB%8B%A4/ (consulté 2026-12-23; tier 2: academic or news)
 10. Jinjee Allston: Korean BBQ set menus, hours and address. Secret Boston. https://secretboston.co/places/jinjee/ (consulté 2026-12-28; tier 3: official site)
-11. JINJEE (진지), Boston - Menu, Reviews, Photos, Hours. Restaurantji. https://www.restaurantji.com/ma/boston/jinjee-jinji-/ (consulté 2026-12-28; tier 3: official site)
+11. JINJEE (진지), Boston - Menu, Reviews, Photos, Hours. Restaurantji. https://www.restaurantji.com/ma/boston/jinjee-jinji-/ (consulté 2026-12-29; tier 3: official site)
 12. Getting to Know Your Neighborhood: Allston. BU Today (Boston University). publié 2025-11-19. https://www.bu.edu/articles/2025/getting-to-know-your-neighborhood-allston/ (consulté 2026-12-23; tier 2: academic or news)
 13. Jinjee Allston Official Instagram (@jinjee.allston). Jinjee. https://www.instagram.com/jinjee.allston/ (consulté 2026-12-28; tier 3: official site)
+14. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (consulté 2026-12-29; tier 3: official site)
+15. JINJEE - Updated December 2026 - 90 Reviews - 360 Photos - 161 Brighton Ave, Boston, Massachusetts - Korean - Restaurant Reviews - Phone Number - Yelp. Yelp. https://www.yelp.com/biz/jinjee-boston (consulté 2026-12-29; tier 3: official site)
+16. JINJEE (진지) Menu, Prices & Photos - Boston, MA. MenuToEat. publié 2026-08-29. https://menutoeat.com/jinjee/ (consulté 2026-12-29; tier 3: official site)
+17. JINJEE (진지): Hours, Photos, Phone & Reviews (Boston, MA) | ScrapeTable. ScrapeTable. https://www.scrapetable.com/best/korean-bbq/boston-ma/jinjee (consulté 2026-12-29; tier 3: official site)
 
 ## Citer cette page
 
-Mimirwiki. "Jinjee." Version 38d80a7c, 2026-12-28. https://mimirwiki.com/fr/wiki/jinjee
+Mimirwiki. "Jinjee." Version a9a12fcc, 2026-12-29. https://mimirwiki.com/fr/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/jinjee](https://mimirwiki.com/fr/wiki/jinjee)

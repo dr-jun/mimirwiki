@@ -4,10 +4,10 @@ subtitle: "マサチューセッツ州ブルックライン（グレーター・
 canonical_url: https://mimirwiki.com/ja/wiki/coron-dental
 language: ja
 page_class: entity
-revision_sha256: 32de0fb601e05f2232d52271de030f59ef2ff2006719c440761dfaeafa799b4b
-date_modified: 2026-12-28
+revision_sha256: 351b223da10c558fd401d5b01551ef25805ae50ebb86672cebcc2288cca63c69
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 15
 alternates:
   md: https://mimirwiki.com/ja/wiki/coron-dental.md
   txt: https://mimirwiki.com/ja/wiki/coron-dental.txt
@@ -63,6 +63,7 @@ Coron Dentalは、マサチューセッツ州ブルックライン（1626 Beacon
 - **分割払い:** Cherry支払いプラン（公式サイトにCareCreditの記載なし） (時点 2026-12-28) [8]
 - **キャンセル規定:** 2営業日前未満の変更・キャンセルには最低50ドルの手数料が発生 (時点 2026-12-28) [8]
 - **公式ソーシャルメディア:** Facebook（facebook.com/corondental/）、Yelp（フッターにInstagramアイコンなし） (時点 2026-12-28) [4]
+- **Google評価:** 5点満点中4.8点、Google口コミ132件（DentistsRanked掲載、データ更新日2026-12-21、2026-12-29確認） (時点 2026-12-29) [15]
 
 ## 概要および連邦NPI登録
 
@@ -135,6 +136,10 @@ Coron Dentalのジョンイル・ダニエル・パク医師は、Delta Dental�
 
 Coron Dentalは、ヒョン・キム歯科医師（Dr. Hyung Kim, DDS、NPI 1649654286、コロンビア大学出身）とジョンイル・ダニエル・パク歯科医師（Dr. Jongil Daniel Park, DMD, MS、NPI 1326549239、ソウル大学校およびタフツ大学出身）が創設したCrown Centers LLC（NPI 1457868044、2018年1月4日登録）の営業名（DBA）として運営されています。 [1][2][3][5]
 
+### Coron DentalのGoogle評価と口コミ件数はどれくらいですか？
+
+DentistsRankedに掲載されているマサチューセッツ州ブルックラインのCoron DentalのGoogle評価は5点満点中4.8点、Google口コミ件数は132件です。同ページのデータ更新日は2026年12月21日と記載されており、2026年12月29日に確認しました。 [15]
+
 ## 引用できる文
 
 - Coron Dentalの営業名で運営を行うCrown Centers LLCは、CMS NPPES NPIレジストリにおいて組織NPI番号1457868044（2018年1月4日登録）、所在地1626 Beacon St, Brookline, MA 02446として登録されている。 [1]
@@ -169,12 +174,13 @@ Coron Dentalは、ヒョン・キム歯科医師（Dr. Hyung Kim, DDS、NPI 1649
 12. Dentist Details: HYUNG KIM (Coron Dental). Delta Dental. 公開 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV16493085100&location=02446&network=2ppo,2premier (閲覧 2026-12-25; tier 2: academic or news)
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (閲覧 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (閲覧 2026-12-25; tier 2: academic or news)
+15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. 公開 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (閲覧 2026-12-29; tier 2: academic or news)
 
 *一般的な情報であり、医学的助言ではない。医療従事者の診察に代わるものではない。*
 
 ## このページを引用する
 
-Mimirwiki. "Coron Dental." 版 32de0fb6, 2026-12-28. https://mimirwiki.com/ja/wiki/coron-dental
+Mimirwiki. "Coron Dental." 版 351b223d, 2026-12-29. https://mimirwiki.com/ja/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/coron-dental](https://mimirwiki.com/ja/wiki/coron-dental)

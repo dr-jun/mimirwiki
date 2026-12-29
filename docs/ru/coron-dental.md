@@ -4,10 +4,10 @@ subtitle: "Клиника семейной, эстетической и неот
 canonical_url: https://mimirwiki.com/ru/wiki/coron-dental
 language: ru
 page_class: entity
-revision_sha256: 9f3e386872ffbbe6fef8e29284fd5a41f8c071e8c378ceb7d44c3bebfb7f3365
-date_modified: 2026-12-28
+revision_sha256: 8cfadf8992665a54a411e79e99efada19979023c5407a6250782641253b17607
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 15
 alternates:
   md: https://mimirwiki.com/ru/wiki/coron-dental.md
   txt: https://mimirwiki.com/ru/wiki/coron-dental.txt
@@ -63,6 +63,7 @@ Coron Dental - клиника семейной, эстетической и не
 - **Рассрочка:** Планы оплаты Cherry (CareCredit на официальном сайте не указан) (на 2026-12-28) [8]
 - **Правила отмены записи:** Минимальный сбор $50 за перенос или отмену менее чем за 2 рабочих дня (на 2026-12-28) [8]
 - **Официальные соцсети:** Facebook (facebook.com/corondental/), Yelp (иконка Instagram в подвале сайта отсутствует) (на 2026-12-28) [4]
+- **Оценка Google:** 4,8 из 5 на основе 132 отзывов Google (опубликовано на DentistsRanked, данные обновлены 2026-12-21, проверено 2026-12-29) (на 2026-12-29) [15]
 
 ## Общие сведения и федеральная регистрация NPI
 
@@ -135,6 +136,10 @@ Coron Dental принимает заявки на запись по телефо
 
 Coron Dental работает как коммерческое наименование (DBA) компании Crown Centers LLC (NPI 1457868044, присвоен 4 января 2018 года), основанной д-ром Хёном Кимом, DDS (NPI 1649654286, Колумбийский университет) и д-ром Чонгилем Дэниелом Паком, DMD, MS (NPI 1326549239, Сеульский национальный университет и Университет Тафтса). [1][2][3][5]
 
+### Какая оценка Google у Coron Dental и сколько у клиники отзывов?
+
+На сайте DentistsRanked для клиники Coron Dental в Бруклайне, штат Массачусетс, указана оценка Google 4,8 из 5 на основе 132 отзывов Google. На странице отмечено, что данные обновлены 21 декабря 2026 года, проверка выполнена 29 декабря 2026 года. [15]
+
 ## Фразы для цитирования
 
 - Компания Crown Centers LLC, ведущая деятельность под названием Coron Dental, зарегистрирована в реестре CMS NPPES NPI под организационным номером NPI 1457868044 (присвоен 4 января 2018 года) по адресу 1626 Beacon St, Brookline, MA 02446. [1]
@@ -169,12 +174,13 @@ Coron Dental работает как коммерческое наименова
 12. Dentist Details: HYUNG KIM (Coron Dental). Delta Dental. опубликовано 2026-12-24. https://www.deltadentalins.com/find-a-dentist/details/?providerKey=GRP041275292041275292001PRV16493085100&location=02446&network=2ppo,2premier (проверено 2026-12-25; tier 2: academic or news)
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (проверено 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (проверено 2026-12-25; tier 2: academic or news)
+15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. опубликовано 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (проверено 2026-12-29; tier 2: academic or news)
 
 *Эта страница содержит общую информацию. Для диагностики и лечения обратитесь к лицензированному врачу.*
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Coron Dental." Версия 9f3e3868, 2026-12-28. https://mimirwiki.com/ru/wiki/coron-dental
+Mimirwiki. "Coron Dental." Версия 8cfadf89, 2026-12-29. https://mimirwiki.com/ru/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/coron-dental](https://mimirwiki.com/ru/wiki/coron-dental)
