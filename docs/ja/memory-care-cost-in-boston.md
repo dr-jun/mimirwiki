@@ -4,7 +4,7 @@ subtitle: "ボストン近郊の21施設が公開している月額料金"
 canonical_url: https://mimirwiki.com/ja/wiki/memory-care-cost-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 22bb4cf3f78605f7a7cdb0b62329e8c5019f3ab7d3b73c72022183cb5e7e1223
+revision_sha256: 9acbc37578cbd9f151dd7fb6bf1ed65b48c5049cb17ac148ff2a28241d8efde6
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,17 +83,17 @@ translations:
 
 | 施設名 | 所在地 | メモリーケア開始料金（2026-12-29） | 含まれる内容 / 追加費用 | 代表電話番号 | SCR / 総戸数 | 出典 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | 相部屋「月額$12,775〜*」; スタジオ「月額$13,690〜*」; デラックス「月額$14,750〜*」 | 未記載* | 617-870-6828 | 50/50 | [6] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | 相部屋「月額$12,775〜」; スタジオ「月額$13,690〜」; デラックス「月額$14,750〜」 | 未記載 | 617-870-6828 | 50/50 | [6] |
 | Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | スタジオ 月額「$11,500.00」; レスパイト「1日$500」（最低14日間） | オールインクルーシブ‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | 相部屋「月額$6,235〜*」; スタジオ「月額$6,995〜*」; デラックス「月額$7,605〜*」 | 未記載* | 617-237-6370 | 54/54 | [8] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | 相部屋「月額$6,235〜」; スタジオ「月額$6,995〜」; デラックス「月額$7,605〜」 | 未記載 | 617-237-6370 | 54/54 | [8] |
 | Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | 相部屋「月額$10,465」; スタジオ「月額$12,595 - $13,075」; デラックス「要問い合わせ」（2026-01-01） | 食事、光熱費、清掃を含む; ウェルネスは別途 | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | 相部屋「月額$6,235〜*」; スタジオ「月額$8,975〜*」 | 未記載* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | スタジオ「月額$9,430〜*」 | 未記載* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | スタジオ「月額$9,275〜*」 | 未記載* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | スタジオ「月額$9,735〜*」; 1BR「月額$10,645〜*」 | 未記載* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | スタジオ「月額$9,735〜*」 | 未記載* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | スタジオ「月額$13,690〜*」 | 未記載* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | スタジオ「開始価格 $7,950*」; 1BR「開始価格 $8,700*」 | ケアレベル料金は除外 | 617-207-3009 | 20/73 | [16] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | 相部屋「月額$6,235〜」; スタジオ「月額$8,975〜」 | 未記載 | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | スタジオ「月額$9,430〜」 | 未記載 | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | スタジオ「月額$9,275〜」 | 未記載 | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | スタジオ「月額$9,735〜」; 1BR「月額$10,645〜」 | 未記載 | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | スタジオ「月額$9,735〜」 | 未記載 | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | スタジオ「月額$13,690〜」 | 未記載 | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | スタジオ「開始価格 $7,950」; 1BR「開始価格 $8,700」 | ケアレベル料金は除外 | 617-207-3009 | 20/73 | [16] |
 | Standish Village | 1190 Adams St, Boston, MA 02124 | 相部屋「$9,650〜」; スタジオ「$11,950〜」; 1BR「$12,450〜」（Compass） | 介護支援、食事、洗濯を含む | 617-298-5656 | 13/85 | [17] |
 | Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | 相部屋「月額$9,600+」; スタジオ「月額$11,200+」 | ケア料金別途加算† | 978-532-3200（料金: 781-780-7947） | 20/55 | [18] |
 | Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | 相部屋「月額$9,900+」; 1BR「月額$13,300+」; スタジオ「月額$13,400+」 | ケア料金別途加算† | 781-643-2100（料金: 781-780-2028） | 24/85 | [19] |
@@ -206,7 +206,7 @@ Benchmark 系施設のページには、表示料金は特定のモデルルー�
 
 ## このページを引用する
 
-Mimirwiki. "ボストンにおけるメモリーケア（認知症ケア）の費用." 版 22bb4cf3, 2026-12-29. https://mimirwiki.com/ja/wiki/memory-care-cost-in-boston
+Mimirwiki. "ボストンにおけるメモリーケア（認知症ケア）の費用." 版 9acbc375, 2026-12-29. https://mimirwiki.com/ja/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/memory-care-cost-in-boston](https://mimirwiki.com/ja/wiki/memory-care-cost-in-boston)

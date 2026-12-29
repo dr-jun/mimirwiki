@@ -4,7 +4,7 @@ subtitle: "الأسعار الشهرية لدى 21 منشأة"
 canonical_url: https://mimirwiki.com/ar/wiki/memory-care-cost-in-boston
 language: ar
 page_class: anchor
-revision_sha256: 60651d5943cf367f4c8558c927acbe4b0e43241b45155a6923d28678b7343999
+revision_sha256: 3d97aeac0ade2827a56574634eb15c8f9706c11b61cb00bb6393372f0f324a75
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,17 +83,17 @@ translations:
 
 | المنشأة | العنوان | السعر المبدئي لرعاية الذاكرة (2026-12-29) | المشمولات / الإضافات | الهاتف الرئيسي | وحدات SCR / الإجمالي | المصدر |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | جناح مشترك "يبدأ من 12,775 دولاراً/شهرياً*"؛ استوديو "يبدأ من 13,690 دولاراً/شهرياً*"؛ ديلوكس "يبدأ من 14,750 دولاراً/شهرياً*" | غير مدرج* | 617-870-6828 | 50/50 | [6] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | جناح مشترك "يبدأ من 12,775 دولاراً/شهرياً"؛ استوديو "يبدأ من 13,690 دولاراً/شهرياً"؛ ديلوكس "يبدأ من 14,750 دولاراً/شهرياً" | غير مدرج | 617-870-6828 | 50/50 | [6] |
 | Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | استوديو "11,500.00 دولار"/شهرياً؛ إقامة مؤقتة (Respite) "500 دولار يومياً" (بحد أدنى 14 يوماً) | شامل كلياً‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | جناح مشترك "يبدأ من 6,235 دولاراً/شهرياً*"؛ استوديو "يبدأ من 6,995 دولاراً/شهرياً*"؛ ديلوكس "يبدأ من 7,605 دولارات/شهرياً*" | غير مدرج* | 617-237-6370 | 54/54 | [8] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | جناح مشترك "يبدأ من 6,235 دولاراً/شهرياً"؛ استوديو "يبدأ من 6,995 دولاراً/شهرياً"؛ ديلوكس "يبدأ من 7,605 دولارات/شهرياً" | غير مدرج | 617-237-6370 | 54/54 | [8] |
 | Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | جناح مشترك "10,465 دولاراً/شهرياً"؛ استوديو "12,595 - 13,075 دولاراً/شهرياً"؛ ديلوكس "يرجى الاستفسار" (2026-01-01) | وجبات ومرافق وتدبير منزلي؛ باقات العافية إضافية | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | جناح مشترك "يبدأ من 6,235 دولاراً/شهرياً*"؛ استوديو "يبدأ من 8,975 دولاراً/شهرياً*" | غير مدرج* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | استوديو "يبدأ من 9,430 دولاراً/شهرياً*" | غير مدرج* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | استوديو "يبدأ من 9,275 دولاراً/شهرياً*" | غير مدرج* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | استوديو "يبدأ من 9,735 دولاراً/شهرياً*"؛ غرفة نوم واحدة "تبدأ من 10,645 دولاراً/شهرياً*" | غير مدرج* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | استوديو "يبدأ من 9,735 دولاراً/شهرياً*" | غير مدرج* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | استوديو "يبدأ من 13,690 دولاراً/شهرياً*" | غير مدرج* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | استوديو "سعر مبدئي 7,950 دولاراً*"؛ غرفة نوم واحدة "سعر مبدئي 8,700 دولار*" | مستوى الرعاية غير مشمول | 617-207-3009 | 20/73 | [16] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | جناح مشترك "يبدأ من 6,235 دولاراً/شهرياً"؛ استوديو "يبدأ من 8,975 دولاراً/شهرياً" | غير مدرج | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | استوديو "يبدأ من 9,430 دولاراً/شهرياً" | غير مدرج | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | استوديو "يبدأ من 9,275 دولاراً/شهرياً" | غير مدرج | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | استوديو "يبدأ من 9,735 دولاراً/شهرياً"؛ غرفة نوم واحدة "تبدأ من 10,645 دولاراً/شهرياً" | غير مدرج | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | استوديو "يبدأ من 9,735 دولاراً/شهرياً" | غير مدرج | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | استوديو "يبدأ من 13,690 دولاراً/شهرياً" | غير مدرج | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | استوديو "سعر مبدئي 7,950 دولاراً"؛ غرفة نوم واحدة "سعر مبدئي 8,700 دولار" | مستوى الرعاية غير مشمول | 617-207-3009 | 20/73 | [16] |
 | Standish Village | 1190 Adams St, Boston, MA 02124 | جناح مشترك "يبدأ من 9,650 دولاراً"؛ استوديو "يبدأ من 11,950 دولاراً"؛ غرفة نوم واحدة "تبدأ من 12,450 دولاراً" (Compass) | يشمل المساعدة في الرعاية والوجبات وغسيل الملابس | 617-298-5656 | 13/85 | [17] |
 | Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | جناح مشترك "9,600+ دولار شهرياً"؛ استوديو "11,200+ دولار شهرياً" | تُضاف تكلفة الرعاية† | 978-532-3200 (الأسعار: 781-780-7947) | 20/55 | [18] |
 | Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | جناح مشترك "9,900+ دولار شهرياً"؛ غرفة نوم واحدة "13,300+ دولار شهرياً"؛ استوديو "13,400+ دولار شهرياً" | تُضاف تكلفة الرعاية† | 781-643-2100 (الأسعار: 781-780-2028) | 24/85 | [19] |
@@ -206,7 +206,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تكلفة رعاية الذاكرة في بوسطن." الإصدار 60651d59, 2026-12-29. https://mimirwiki.com/ar/wiki/memory-care-cost-in-boston
+Mimirwiki. "تكلفة رعاية الذاكرة في بوسطن." الإصدار 3d97aeac, 2026-12-29. https://mimirwiki.com/ar/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/memory-care-cost-in-boston](https://mimirwiki.com/ar/wiki/memory-care-cost-in-boston)

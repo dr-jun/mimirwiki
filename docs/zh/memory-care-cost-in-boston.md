@@ -4,7 +4,7 @@ subtitle: "波士顿附近21家社区公布的月费"
 canonical_url: https://mimirwiki.com/zh/wiki/memory-care-cost-in-boston
 language: zh
 page_class: anchor
-revision_sha256: c4417045442dc0f995f3876ddb0af8d929990dd705d2c8b465a8d326f2966eda
+revision_sha256: 9cc76382f566c52c8f08fe22b4c373df8a292103cc41f5721df9b28fd65f060c
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,17 +83,17 @@ translations:
 
 | 机构名称 | 地址 | 记忆照护起价 (2026-12-29) | 包含 / 额外费用 | 总机电话 | SCR / 总床位 | 来源 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | 双人合住 "起价 $12,775/月*"；单间公寓 "起价 $13,690/月*"；豪华房 "起价 $14,750/月*" | 未列出* | 617-870-6828 | 50/50 | [6] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | 双人合住 "起价 $12,775/月"；单间公寓 "起价 $13,690/月"；豪华房 "起价 $14,750/月" | 未列出 | 617-870-6828 | 50/50 | [6] |
 | Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | 单间公寓 "$11,500.00"/月；暂托照护 "每天 $500"（至少14天） | 全包‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | 双人合住 "起价 $6,235/月*"；单间公寓 "起价 $6,995/月*"；豪华房 "起价 $7,605/月*" | 未列出* | 617-237-6370 | 54/54 | [8] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | 双人合住 "起价 $6,235/月"；单间公寓 "起价 $6,995/月"；豪华房 "起价 $7,605/月" | 未列出 | 617-237-6370 | 54/54 | [8] |
 | Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | 双人合住 "$10,465 /月"；单间公寓 "$12,595 - $13,075 /月"；豪华房 "详询" (2026-01-01) | 含餐饮、水电、家政；健康照护另计 | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | 双人合住 "起价 $6,235/月*"；单间公寓 "起价 $8,975/月*" | 未列出* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | 单间公寓 "起价 $9,430/月*" | 未列出* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | 单间公寓 "起价 $9,275/月*" | 未列出* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | 单间公寓 "起价 $9,735/月*"；一居室 "起价 $10,645/月*" | 未列出* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | 单间公寓 "起价 $9,735/月*" | 未列出* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | 单间公寓 "起价 $13,690/月*" | 未列出* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | 单间公寓 "$7,950* 起价"；一居室 "$8,700* 起价" | 不含照护等级费用 | 617-207-3009 | 20/73 | [16] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | 双人合住 "起价 $6,235/月"；单间公寓 "起价 $8,975/月" | 未列出 | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | 单间公寓 "起价 $9,430/月" | 未列出 | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | 单间公寓 "起价 $9,275/月" | 未列出 | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | 单间公寓 "起价 $9,735/月"；一居室 "起价 $10,645/月" | 未列出 | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | 单间公寓 "起价 $9,735/月" | 未列出 | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | 单间公寓 "起价 $13,690/月" | 未列出 | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | 单间公寓 "$7,950 起价"；一居室 "$8,700 起价" | 不含照护等级费用 | 617-207-3009 | 20/73 | [16] |
 | Standish Village | 1190 Adams St, Boston, MA 02124 | 双人合住 "起价 $9,650"；单间公寓 "起价 $11,950"；一居室 "起价 $12,450" (Compass) | 含照护协助、餐饮、洗衣 | 617-298-5656 | 13/85 | [17] |
 | Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | 双人合住 "每月 $9,600+"；单间公寓 "每月 $11,200+" | 照护费另加† | 978-532-3200 (费用咨询: 781-780-7947) | 20/55 | [18] |
 | Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | 双人合住 "每月 $9,900+"；一居室 "每月 $13,300+"；单间公寓 "每月 $13,400+" | 照护费另加† | 781-643-2100 (费用咨询: 781-780-2028) | 24/85 | [19] |
@@ -206,7 +206,7 @@ Benchmark 页面注明，所示价格适用于特定房型且可能随时变动�
 
 ## 引用本页
 
-Mimirwiki. "波士顿记忆照护费用." 版本 c4417045, 2026-12-29. https://mimirwiki.com/zh/wiki/memory-care-cost-in-boston
+Mimirwiki. "波士顿记忆照护费用." 版本 9cc76382, 2026-12-29. https://mimirwiki.com/zh/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/memory-care-cost-in-boston](https://mimirwiki.com/zh/wiki/memory-care-cost-in-boston)

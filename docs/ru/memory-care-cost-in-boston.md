@@ -4,7 +4,7 @@ subtitle: "Месячные тарифы 21 учреждения"
 canonical_url: https://mimirwiki.com/ru/wiki/memory-care-cost-in-boston
 language: ru
 page_class: anchor
-revision_sha256: 0ceffdf625a1077badcd2080f70baf43521c38e8f5f7aee21921eebf80f65d33
+revision_sha256: 640ee7c0117bec334375609db3918dbdf2c5c3894262c2152a8ba69932169ef3
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,17 +83,17 @@ translations:
 
 | Учреждение | Адрес | Стартовый тариф на уход при деменции (29.12.2026) | Включено / доп. плата | Основной телефон | Мест SCR / всего | Источник |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Двухместный: «от $12 775/мес.*»; студия: «от $13 690/мес.*»; делюкс: «от $14 750/мес.*» | Не указано* | 617-870-6828 | 50/50 | [6] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Двухместный: «от $12 775/мес.»; студия: «от $13 690/мес.»; делюкс: «от $14 750/мес.» | Не указано | 617-870-6828 | 50/50 | [6] |
 | Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | Студия: «$11 500,00»/мес.; временный уход: «$500 в день» (мин. 14 дней) | Все включено‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Двухместный: «от $6 235/мес.*»; студия: «от $6 995/мес.*»; делюкс: «от $7 605/мес.*» | Не указано* | 617-237-6370 | 54/54 | [8] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Двухместный: «от $6 235/мес.»; студия: «от $6 995/мес.»; делюкс: «от $7 605/мес.» | Не указано | 617-237-6370 | 54/54 | [8] |
 | Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | Двухместный: «$10 465 /мес.»; студия: «$12 595 - $13 075 /мес.»; делюкс: «по запросу» (01.01.2026) | Питание, комм. услуги, уборка; пакеты ухода за доп. плату | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Двухместный: «от $6 235/мес.*»; студия: «от $8 975/мес.*» | Не указано* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Студия: «от $9 430/мес.*» | Не указано* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Студия: «от $9 275/мес.*» | Не указано* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Студия: «от $9 735/мес.*»; 1 спальня: «от $10 645/мес.*» | Не указано* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Студия: «от $9 735/мес.*» | Не указано* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Студия: «от $13 690/мес.*» | Не указано* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Студия: «стартовая цена $7 950*»; 1 спальня: «стартовая цена $8 700*» | Без учета уровня ухода | 617-207-3009 | 20/73 | [16] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Двухместный: «от $6 235/мес.»; студия: «от $8 975/мес.» | Не указано | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Студия: «от $9 430/мес.» | Не указано | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Студия: «от $9 275/мес.» | Не указано | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Студия: «от $9 735/мес.»; 1 спальня: «от $10 645/мес.» | Не указано | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Студия: «от $9 735/мес.» | Не указано | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Студия: «от $13 690/мес.» | Не указано | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Студия: «стартовая цена $7 950»; 1 спальня: «стартовая цена $8 700» | Без учета уровня ухода | 617-207-3009 | 20/73 | [16] |
 | Standish Village | 1190 Adams St, Boston, MA 02124 | Двухместный: «от $9 650»; студия: «от $11 950»; 1 спальня: «от $12 450» (Compass) | Помощь в уходе, питание и прачечная включены | 617-298-5656 | 13/85 | [17] |
 | Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | Двухместный: «$9 600+ в месяц»; студия: «$11 200+ в месяц» | Уход добавляется† | 978-532-3200 (тарифы: 781-780-7947) | 20/55 | [18] |
 | Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | Двухместный: «$9 900+ в месяц»; 1 спальня: «$13 300+ в месяц»; студия: «$13 400+ в месяц» | Уход добавляется† | 781-643-2100 (тарифы: 781-780-2028) | 24/85 | [19] |
@@ -206,7 +206,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость ухода при деменции в Бостоне." Версия 0ceffdf6, 2026-12-29. https://mimirwiki.com/ru/wiki/memory-care-cost-in-boston
+Mimirwiki. "Стоимость ухода при деменции в Бостоне." Версия 640ee7c0, 2026-12-29. https://mimirwiki.com/ru/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/memory-care-cost-in-boston](https://mimirwiki.com/ru/wiki/memory-care-cost-in-boston)

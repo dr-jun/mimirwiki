@@ -4,7 +4,7 @@ subtitle: "보스턴 근교 시설 21곳이 공개한 월 요금"
 canonical_url: https://mimirwiki.com/ko/wiki/memory-care-cost-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 8fa7211443c483e63a0e62f9d102df264c2500ad0aadfb565290ebe91cdbf086
+revision_sha256: 727e07f39c33a6d325903601ddc1c130ada2e0f4560826e6fe4a262d61099ed4
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,9 +83,9 @@ translations:
 
 | 시설 | 주소 | 치매 케어 월 시작 요금 (2026-12-29) | 포함·별도 | 대표 전화 | SCR/전체 | 출처 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 벤치마크 시니어 리빙 앳 우번 (Benchmark Senior Living at Woburn) | 1 Cedar St, Woburn, MA 01801 | 스튜디오 "Starting at $9,430/mo*" | 미기재* | 781-469-0777 | 20/87 | [11] |
-| 벤치마크 시니어 리빙 앳 월섬 크로싱스 (Benchmark Senior Living at Waltham Crossings) | 126 Smith St, Waltham, MA 02451 | 2인 "Starting at $6,235/mo*"; 스튜디오 "Starting at $8,975/mo*" | 미기재* | 781-609-7145 | 22/89 | [10] |
-| 벤치마크 시니어 리빙 온 클랩보드트리 (Benchmark Senior Living on Clapboardtree) | 40 Clapboardtree St, Norwood, MA 02062 | 스튜디오 "Starting at $9,275/mo*" | 미기재* | 781-352-0002 | 21/90 | [12] |
+| 벤치마크 시니어 리빙 앳 우번 (Benchmark Senior Living at Woburn) | 1 Cedar St, Woburn, MA 01801 | 스튜디오 "Starting at $9,430/mo" | 미기재 | 781-469-0777 | 20/87 | [11] |
+| 벤치마크 시니어 리빙 앳 월섬 크로싱스 (Benchmark Senior Living at Waltham Crossings) | 126 Smith St, Waltham, MA 02451 | 2인 "Starting at $6,235/mo"; 스튜디오 "Starting at $8,975/mo" | 미기재 | 781-609-7145 | 22/89 | [10] |
+| 벤치마크 시니어 리빙 온 클랩보드트리 (Benchmark Senior Living on Clapboardtree) | 40 Clapboardtree St, Norwood, MA 02062 | 스튜디오 "Starting at $9,275/mo" | 미기재 | 781-352-0002 | 21/90 | [12] |
 | 선라이즈 앳 가드너 파크 (Sunrise at Gardner Park) | 73 Margin St, Peabody, MA 01960 | 2인 "$9,600+ Per Month"; 스튜디오 "$11,200+ Per Month" | 돌봄 별도† | 978-532-3200 (요금: 781-780-7947) | 20/55 | [18] |
 | 선라이즈 오브 노우드 (Sunrise of Norwood) | 86 Saunders Rd, Norwood, MA 02062 | 스튜디오 "$11,600+ Per Month" | 돌봄 별도† | 781-762-1333 (요금: 781-780-7899) | 27/72 | [25] |
 | 선라이즈 오브 뉴턴 (Sunrise of Newton) | 431 Washington St, Newton, MA 02458 | 2인 "$11,700+ Per Month"; 스튜디오 "$13,900+ Per Month"; 1BR "$16,200+ Per Month" | 돌봄 별도† | 617-663-1122 (요금: 617-992-9038) | 43/85 | [24] |
@@ -96,14 +96,14 @@ translations:
 | 선라이즈 오브 웨이랜드 (Sunrise of Wayland) | 285 Commonwealth Rd, Wayland, MA 01778 | 2인 "$9,800+ Per Month"; 스튜디오 "$11,700+ Per Month"; 1BR "$13,200+ Per Month" | 돌봄 별도† | 508-652-6300 (요금: 781-780-2030) | 16/59 | [26] |
 | 선라이즈 오브 코해셋 (Sunrise of Cohasset) | 125 King St, Cohasset, MA 02025 | 2인 "$9,800+ Per Month"; 스튜디오 "$12,500+ Per Month"; 1BR "$13,300+ Per Month" | 돌봄 별도† | 781-383-6300 (요금: 781-780-2109) | 22/62 | [22] |
 | 스탠디시 빌리지 (Standish Village) | 1190 Adams St, Boston, MA 02124 | 2인 "Starting at $9,650"; 스튜디오 "Starting at $11,950"; 1BR "Starting at $12,450" | 돌봄 도움·식사·세탁 포함 | 617-298-5656 | 13/85 | [17] |
-| 아델라이드 오브 뉴턴 센터 (Adelaide of Newton Centre) | 157 Herrick Rd, Newton, MA 02459 | 2인 "Starting at $12,775/mo*"; 스튜디오 "Starting at $13,690/mo*"; 디럭스 "Starting at $14,750/mo*" | 미기재* | 617-870-6828 | 50/50 | [6] |
+| 아델라이드 오브 뉴턴 센터 (Adelaide of Newton Centre) | 157 Herrick Rd, Newton, MA 02459 | 2인 "Starting at $12,775/mo"; 스튜디오 "Starting at $13,690/mo"; 디럭스 "Starting at $14,750/mo" | 미기재 | 617-870-6828 | 50/50 | [6] |
 | 아비타 오브 니덤 (Avita of Needham) | 880 Greendale Ave, Needham, MA 02492 | 2인 "$10,465 /mo"; 스튜디오 "$12,595 - $13,075 /mo"; 디럭스 문의 (2026-01-01) | 식사·공과금 포함; 돌봄 별도 | 781-444-2266 | 62/62 | [9] |
-| 아트리움 앳 팩슨 우즈 (The Atrium at Faxon Woods) | 2003 Falls Blvd, Quincy, MA 02169 | 2인 "Starting at $6,235/mo*"; 스튜디오 "Starting at $6,995/mo*"; 디럭스 "Starting at $7,605/mo*" | 미기재* | 617-237-6370 | 54/54 | [8] |
+| 아트리움 앳 팩슨 우즈 (The Atrium at Faxon Woods) | 2003 Falls Blvd, Quincy, MA 02169 | 2인 "Starting at $6,235/mo"; 스튜디오 "Starting at $6,995/mo"; 디럭스 "Starting at $7,605/mo" | 미기재 | 617-237-6370 | 54/54 | [8] |
 | 아티스 시니어 리빙 오브 렉싱턴 (Artis Senior Living of Lexington) | 430 Concord Ave, Lexington, MA 02421 | 스튜디오 "$11,500.00"; 단기 "$500 Per Day"(최소 14일) | 모두 포함‡ | 339-215-8709 | 72/72 | [7] |
-| 에번스 파크 앳 뉴턴 코너 (Evans Park at Newton Corner) | 430 Centre St, Newton, MA 02458 | 스튜디오 "Starting at $9,735/mo*" | 미기재* | 617-454-4431 | 17/112 | [14] |
-| 체스트넛 파크 앳 클리블랜드 서클 (Chestnut Park at Cleveland Circle) | 50 Sutherland Rd, Brighton, MA 02135 | 스튜디오 "Starting at $9,735/mo*"; 1BR "Starting at $10,645/mo*" | 미기재* | 617-396-4031 | 28/84 | [13] |
-| 파크 앳 하버 뷰 (The Parc at Harbor View) | 46 Lincoln St, Winthrop, MA 02152 | 스튜디오 "$7,950* Starting Price"; 1BR "$8,700* Starting Price" | 돌봄 단계 제외 | 617-207-3009 | 20/73 | [16] |
-| 폴스 앳 코딩리 댐 (The Falls at Cordingly Dam) | 2300 Washington St, Newton, MA 02462 | 스튜디오 "Starting at $13,690/mo*" | 미기재* | 617-454-4808 | 27/90 | [15] |
+| 에번스 파크 앳 뉴턴 코너 (Evans Park at Newton Corner) | 430 Centre St, Newton, MA 02458 | 스튜디오 "Starting at $9,735/mo" | 미기재 | 617-454-4431 | 17/112 | [14] |
+| 체스트넛 파크 앳 클리블랜드 서클 (Chestnut Park at Cleveland Circle) | 50 Sutherland Rd, Brighton, MA 02135 | 스튜디오 "Starting at $9,735/mo"; 1BR "Starting at $10,645/mo" | 미기재 | 617-396-4031 | 28/84 | [13] |
+| 파크 앳 하버 뷰 (The Parc at Harbor View) | 46 Lincoln St, Winthrop, MA 02152 | 스튜디오 "$7,950 Starting Price"; 1BR "$8,700 Starting Price" | 돌봄 단계 제외 | 617-207-3009 | 20/73 | [16] |
+| 폴스 앳 코딩리 댐 (The Falls at Cordingly Dam) | 2300 Washington St, Newton, MA 02462 | 스튜디오 "Starting at $13,690/mo" | 미기재 | 617-454-4808 | 27/90 | [15] |
 
 벤치마크 8곳은 방 모델과 조건에 따라 요금이 바뀔 수 있다고 적으며 돌봄 포함 여부는 밝히지 않는다.[6][8][10][11][12][13][14][15] 선라이즈 9곳은 방값에 돌봄 단계 요금과 일부 약 관리 비용을 따로 더하고, 아티스 렉싱턴은 안내한 항목을 모두 포함한다.[7][18] 아비타 오브 니덤은 2026년 1월 1일 기준 요금이며, 스탠디시 빌리지는 식사·일상 돌봄·세탁 포함 항목을 함께 안내한다.[9][17]
 
@@ -206,7 +206,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 치매 케어 시설 비용." 버전 8fa72114, 2026-12-29. https://mimirwiki.com/ko/wiki/memory-care-cost-in-boston
+Mimirwiki. "보스턴의 치매 케어 시설 비용." 버전 727e07f3, 2026-12-29. https://mimirwiki.com/ko/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/memory-care-cost-in-boston](https://mimirwiki.com/ko/wiki/memory-care-cost-in-boston)

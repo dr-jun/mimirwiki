@@ -4,7 +4,7 @@ subtitle: "Tarifas mensais de 21 residências"
 canonical_url: https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston
 language: pt
 page_class: anchor
-revision_sha256: 675e791efb7f072c99035d9fc6673cbc4e4544ed838ed45395410f89e2858e3e
+revision_sha256: b89076fcc984cb177cc906303fde9cb4bdc73c5dc322738b0e1b5f271b07d8cf
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,17 +83,17 @@ Todas as 21 residências abaixo operam na região da Grande Boston (os 101 munic
 
 | Instalação | Endereço | Tarifa inicial de Cuidados para Demência (2026-12-29) | Incluído / extra | Telefone principal | SCR / total | Fonte |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Compartilhado "A partir de US$ 12.775/mês*"; Estúdio "A partir de US$ 13.690/mês*"; Deluxe "A partir de US$ 14.750/mês*" | Não listado* | 617-870-6828 | 50/50 | [6] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Compartilhado "A partir de US$ 12.775/mês"; Estúdio "A partir de US$ 13.690/mês"; Deluxe "A partir de US$ 14.750/mês" | Não listado | 617-870-6828 | 50/50 | [6] |
 | Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | Estúdio "US$ 11.500,00"/mês; Estadia temporária "US$ 500 por dia" (mín. 14 dias) | Tudo incluído‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Compartilhado "A partir de US$ 6.235/mês*"; Estúdio "A partir de US$ 6.995/mês*"; Deluxe "A partir de US$ 7.605/mês*" | Não listado* | 617-237-6370 | 54/54 | [8] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Compartilhado "A partir de US$ 6.235/mês"; Estúdio "A partir de US$ 6.995/mês"; Deluxe "A partir de US$ 7.605/mês" | Não listado | 617-237-6370 | 54/54 | [8] |
 | Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | Compartilhado "US$ 10.465 /mês"; Estúdio "US$ 12.595 - US$ 13.075 /mês"; Deluxe "Sob consulta" (2026-01-01) | Refeições, serviços públicos, limpeza; bem-estar à parte | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Compartilhado "A partir de US$ 6.235/mês*"; Estúdio "A partir de US$ 8.975/mês*" | Não listado* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Estúdio "A partir de US$ 9.430/mês*" | Não listado* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Estúdio "A partir de US$ 9.275/mês*" | Não listado* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Estúdio "A partir de US$ 9.735/mês*"; 1 quarto "A partir de US$ 10.645/mês*" | Não listado* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Estúdio "A partir de US$ 9.735/mês*" | Não listado* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Estúdio "A partir de US$ 13.690/mês*" | Não listado* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Estúdio "Preço inicial US$ 7.950*"; 1 quarto "Preço inicial US$ 8.700*" | Nível de cuidado excluído | 617-207-3009 | 20/73 | [16] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Compartilhado "A partir de US$ 6.235/mês"; Estúdio "A partir de US$ 8.975/mês" | Não listado | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Estúdio "A partir de US$ 9.430/mês" | Não listado | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Estúdio "A partir de US$ 9.275/mês" | Não listado | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Estúdio "A partir de US$ 9.735/mês"; 1 quarto "A partir de US$ 10.645/mês" | Não listado | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Estúdio "A partir de US$ 9.735/mês" | Não listado | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Estúdio "A partir de US$ 13.690/mês" | Não listado | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Estúdio "Preço inicial US$ 7.950"; 1 quarto "Preço inicial US$ 8.700" | Nível de cuidado excluído | 617-207-3009 | 20/73 | [16] |
 | Standish Village | 1190 Adams St, Boston, MA 02124 | Compartilhado "A partir de US$ 9.650"; Estúdio "A partir de US$ 11.950"; 1 quarto "A partir de US$ 12.450" (Compass) | Ajuda com cuidados, refeições e lavanderia incl. | 617-298-5656 | 13/85 | [17] |
 | Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | Compartilhado "US$ 9.600+ por mês"; Estúdio "US$ 11.200+ por mês" | Cuidado adicionado† | 978-532-3200 (tarifas: 781-780-7947) | 20/55 | [18] |
 | Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | Compartilhado "US$ 9.900+ por mês"; 1 quarto "US$ 13.300+ por mês"; Estúdio "US$ 13.400+ por mês" | Cuidado adicionado† | 781-643-2100 (tarifas: 781-780-2028) | 24/85 | [19] |
@@ -206,7 +206,7 @@ Residentes elegíveis em residências participantes podem usar o MassHealth Grou
 
 ## Citar esta página
 
-Mimirwiki. "Custo de cuidados para demência em Boston." Versão 675e791e, 2026-12-29. https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston
+Mimirwiki. "Custo de cuidados para demência em Boston." Versão b89076fc, 2026-12-29. https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston](https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston)

@@ -4,7 +4,7 @@ subtitle: "Monthly rates published by 21 communities near Boston"
 canonical_url: https://mimirwiki.com/wiki/memory-care-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: 8c13c2e54335b60e2ea96cf3225cbe2277db2e1a85c00b957d59caca3130d49b
+revision_sha256: 4257bebad8c9496149c310b0653a76da43e75f3e8713db5a56862ea06cd90faa
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,17 +83,17 @@ All 21 communities below operate in the Greater Boston area (MAPC's 101 municipa
 
 | Facility | Address | Memory Care starting rate (2026-12-29) | Included / extra | Main phone | SCR / total | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Companion "Starting at $12,775/mo*"; Studio "Starting at $13,690/mo*"; Deluxe "Starting at $14,750/mo*" | Not listed* | 617-870-6828 | 50/50 | [6] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Companion "Starting at $12,775/mo"; Studio "Starting at $13,690/mo"; Deluxe "Starting at $14,750/mo" | Not listed | 617-870-6828 | 50/50 | [6] |
 | Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | Studio "$11,500.00"/mo; Respite "$500 Per Day" (14-day min) | All-inclusive‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Companion "Starting at $6,235/mo*"; Studio "Starting at $6,995/mo*"; Deluxe "Starting at $7,605/mo*" | Not listed* | 617-237-6370 | 54/54 | [8] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Companion "Starting at $6,235/mo"; Studio "Starting at $6,995/mo"; Deluxe "Starting at $7,605/mo" | Not listed | 617-237-6370 | 54/54 | [8] |
 | Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | Companion "$10,465 /mo"; Studio "$12,595 - $13,075 /mo"; Deluxe "Inquire" (2026-01-01) | Meals, util, hskp; wellness extra | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Companion "Starting at $6,235/mo*"; Studio "Starting at $8,975/mo*" | Not listed* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Studio "Starting at $9,430/mo*" | Not listed* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Studio "Starting at $9,275/mo*" | Not listed* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Studio "Starting at $9,735/mo*"; 1BR "Starting at $10,645/mo*" | Not listed* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Studio "Starting at $9,735/mo*" | Not listed* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Studio "Starting at $13,690/mo*" | Not listed* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Studio "$7,950* Starting Price"; 1BR "$8,700* Starting Price" | Care level excluded | 617-207-3009 | 20/73 | [16] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Companion "Starting at $6,235/mo"; Studio "Starting at $8,975/mo" | Not listed | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Studio "Starting at $9,430/mo" | Not listed | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Studio "Starting at $9,275/mo" | Not listed | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Studio "Starting at $9,735/mo"; 1BR "Starting at $10,645/mo" | Not listed | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Studio "Starting at $9,735/mo" | Not listed | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Studio "Starting at $13,690/mo" | Not listed | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Studio "$7,950 Starting Price"; 1BR "$8,700 Starting Price" | Care level excluded | 617-207-3009 | 20/73 | [16] |
 | Standish Village | 1190 Adams St, Boston, MA 02124 | Companion "Starting at $9,650"; Studio "Starting at $11,950"; 1BR "Starting at $12,450" (Compass) | Care help, meals, laundry incl. | 617-298-5656 | 13/85 | [17] |
 | Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | Companion "$9,600+ Per Month"; Studio "$11,200+ Per Month" | Care added† | 978-532-3200 (rates: 781-780-7947) | 20/55 | [18] |
 | Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | Companion "$9,900+ Per Month"; 1BR "$13,300+ Per Month"; Studio "$13,400+ Per Month" | Care added† | 781-643-2100 (rates: 781-780-2028) | 24/85 | [19] |
@@ -206,7 +206,7 @@ Eligible residents at participating communities may use MassHealth Group Adult F
 
 ## Cite this page
 
-Mimirwiki. "Memory care cost in Boston." Version 8c13c2e5, 2026-12-29. https://mimirwiki.com/wiki/memory-care-cost-in-boston
+Mimirwiki. "Memory care cost in Boston." Version 4257beba, 2026-12-29. https://mimirwiki.com/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/memory-care-cost-in-boston](https://mimirwiki.com/wiki/memory-care-cost-in-boston)

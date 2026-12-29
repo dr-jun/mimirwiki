@@ -4,7 +4,7 @@ subtitle: "बोस्टन के पास के 21 समुदायो�
 canonical_url: https://mimirwiki.com/hi/wiki/memory-care-cost-in-boston
 language: hi
 page_class: anchor
-revision_sha256: 2bd130dbb674f46c3265dd4f5723e9e3d84219c47d9db5f709d7ea5d4ec67c72
+revision_sha256: c6698b35b5e1e9ebcb666fa1b726b28eb1de20c0c304ac9470a8b0d5b94b806e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -83,17 +83,17 @@ translations:
 
 | केंद्र | पता | स्मृति देखभाल शुरुआती दर (2026-12-29) | शामिल / अतिरिक्त | मुख्य फोन | SCR / कुल | स्रोत |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | साझा "Starting at $12,775/mo*"; स्टूडियो "Starting at $13,690/mo*"; डीलक्स "Starting at $14,750/mo*" | सूचीबद्ध नहीं* | 617-870-6828 | 50/50 | [6] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | साझा "Starting at $12,775/mo"; स्टूडियो "Starting at $13,690/mo"; डीलक्स "Starting at $14,750/mo" | सूचीबद्ध नहीं | 617-870-6828 | 50/50 | [6] |
 | Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | स्टूडियो "$11,500.00"/माह; अल्पकालिक राहत देखभाल (Respite) "$500 Per Day" (न्यूनतम 14 दिन) | सर्व-समावेशी‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | साझा "Starting at $6,235/mo*"; स्टूडियो "Starting at $6,995/mo*"; डीलक्स "Starting at $7,605/mo*" | सूचीबद्ध नहीं* | 617-237-6370 | 54/54 | [8] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | साझा "Starting at $6,235/mo"; स्टूडियो "Starting at $6,995/mo"; डीलक्स "Starting at $7,605/mo" | सूचीबद्ध नहीं | 617-237-6370 | 54/54 | [8] |
 | Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | साझा "$10,465 /mo"; स्टूडियो "$12,595 - $13,075 /mo"; डीलक्स "Inquire" (2026-01-01) | भोजन, उपयोगिताएं, हाउसकीपिंग; वेलनेस अतिरिक्त | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | साझा "Starting at $6,235/mo*"; स्टूडियो "Starting at $8,975/mo*" | सूचीबद्ध नहीं* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | स्टूडियो "Starting at $9,430/mo*" | सूचीबद्ध नहीं* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | स्टूडियो "Starting at $9,275/mo*" | सूचीबद्ध नहीं* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | स्टूडियो "Starting at $9,735/mo*"; 1BR "Starting at $10,645/mo*" | सूचीबद्ध नहीं* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | स्टूडियो "Starting at $9,735/mo*" | सूचीबद्ध नहीं* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | स्टूडियो "Starting at $13,690/mo*" | सूचीबद्ध नहीं* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | स्टूडियो "$7,950* Starting Price"; 1BR "$8,700* Starting Price" | देखभाल स्तर शामिल नहीं | 617-207-3009 | 20/73 | [16] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | साझा "Starting at $6,235/mo"; स्टूडियो "Starting at $8,975/mo" | सूचीबद्ध नहीं | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | स्टूडियो "Starting at $9,430/mo" | सूचीबद्ध नहीं | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | स्टूडियो "Starting at $9,275/mo" | सूचीबद्ध नहीं | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | स्टूडियो "Starting at $9,735/mo"; 1BR "Starting at $10,645/mo" | सूचीबद्ध नहीं | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | स्टूडियो "Starting at $9,735/mo" | सूचीबद्ध नहीं | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | स्टूडियो "Starting at $13,690/mo" | सूचीबद्ध नहीं | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | स्टूडियो "$7,950 Starting Price"; 1BR "$8,700 Starting Price" | देखभाल स्तर शामिल नहीं | 617-207-3009 | 20/73 | [16] |
 | Standish Village | 1190 Adams St, Boston, MA 02124 | साझा "Starting at $9,650"; स्टूडियो "Starting at $11,950"; 1BR "Starting at $12,450" (Compass) | देखभाल सहायता, भोजन, कपड़े धोना शामिल | 617-298-5656 | 13/85 | [17] |
 | Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | साझा "$9,600+ Per Month"; स्टूडियो "$11,200+ Per Month" | देखभाल शुल्क अलग से† | 978-532-3200 (दरें: 781-780-7947) | 20/55 | [18] |
 | Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | साझा "$9,900+ Per Month"; 1BR "$13,300+ Per Month"; स्टूडियो "$13,400+ Per Month" | देखभाल शुल्क अलग से† | 781-643-2100 (दरें: 781-780-2028) | 24/85 | [19] |
@@ -206,7 +206,7 @@ Benchmark के पृष्ठों पर उल्लेख है कि �
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बोस्टन में स्मृति देखभाल (Memory Care) की लागत." संस्करण 2bd130db, 2026-12-29. https://mimirwiki.com/hi/wiki/memory-care-cost-in-boston
+Mimirwiki. "बोस्टन में स्मृति देखभाल (Memory Care) की लागत." संस्करण c6698b35, 2026-12-29. https://mimirwiki.com/hi/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/memory-care-cost-in-boston](https://mimirwiki.com/hi/wiki/memory-care-cost-in-boston)
