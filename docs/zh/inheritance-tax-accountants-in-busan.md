@@ -4,7 +4,7 @@ subtitle: "釜山15家税务会计机构公开简介、收费标准、海外继�
 canonical_url: https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-busan
 language: zh
 page_class: anchor
-revision_sha256: 6d6bf40a7fc6cd2847ebe0188fb9131e550e00623a7699be39032358a331e3f5
+revision_sha256: 4671675ad9179adc2379bc38567c66615aecbb37a9bdeb13e0ed0a3566e35fe9
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 29
@@ -106,7 +106,7 @@ translations:
 - **申报与缴纳期限（《继承税及赠与税法》第67条）**：自继承开始当月月末起**6个月**内；若被继承人或继承人在海外有住址，则为**9个月**内。国税厅申报期限说明页列出了必须提交的附表（基本申报书及附表1-4）。[1][3]
 - **管辖税务署（第6条）**：向管辖被继承人住所地的税务署申报；若继承在海外开始，则向韩国境内主要继承财产所在地管辖税务署申报（若不明确则按主要继承人住所地）。[2][3]
 - **3%按期申报税额抵免（第69条）**：在法定期限内完成申报可按算出税额（扣除特定排除项及延期项后）享受**3%**的税额抵免。逾期申报或少报将失去该抵免并产生加算税（罚款）。[2][3]
-- **注册资质核验（《税务师法》第2条、第6条、第16-4条、第17条）**：注册税务师及税务法人必须在财政经济部（现企划财政部）名册中登记（包括姓名、事务所名称/地址、是否曾任公务员、资格证编号）；惩戒处分由所属协会公开公示至少3个月。可通过韩国税务师会 **KACPTA (`kacpta.or.kr`)** 首页的**查找税务师 (세무사 찾기)** 菜单进行查询。[4][5]
+- **注册资质核验（《税务师法》第2条、第6条、第16-4条、第17条）**：注册税务师及税务法人必须在财政经济部名册中登记（包括姓名、事务所名称/地址、是否曾任公务员、资格证编号）；惩戒处分由所属协会公开公示至少3个月。可通过韩国税务师会 **KACPTA (`kacpta.or.kr`)** 首页的**查找税务师 (세무사 찾기)** 菜单进行查询。[4][5]
 
 ## 常见问题
 
@@ -128,7 +128,7 @@ NICE U Tax Accounting Corporation釜山分所 (051-291-4811) 办理海外居住�
 
 ### 遗产税应向哪个税务署申报，如何核验税务师的注册资质？
 
-申报书应提交至管辖被继承人住所地的税务署（若继承在海外开始，则提交至管辖韩国境内主要遗产所在地的税务署）。根据《税务师法》第6条，税务师必须在财政经济部（企划财政部）名册登记，可通过韩国税务师会 KACPTA (kacpta.or.kr) 网站的“查找税务师”菜单进行核验查询。 [2][3][4][5]
+申报书应提交至管辖被继承人住所地的税务署（若继承在海外开始，则提交至管辖韩国境内主要遗产所在地的税务署）。根据《税务师法》第6条，税务师必须在财政经济部名册登记，可通过韩国税务师会 KACPTA (kacpta.or.kr) 网站的“查找税务师”菜单进行核验查询。 [2][3][4][5]
 
 ## 可引用的句子
 
@@ -139,7 +139,7 @@ NICE U Tax Accounting Corporation釜山分所 (051-291-4811) 办理海外居住�
 - 韩国遗产税申报期限为被继承人死亡当月月末起6个月内，若被继承人或继承人在海外有住址则为9个月内（第67条）。 [1][3]
 - 按期提交遗产税申报可享受3%的税额抵免（《继承税及赠与税法》第69条）。 [2][3]
 - 遗产税申报应向被继承人住所地管辖税务署提交，若继承在海外开始则向韩国境内主要继承财产所在地管辖税务署提交（第6条）。 [2][3]
-- 根据《税务师法》第6条和第16-4条，税务师及税务法人须在财政经济部（企划财政部）名册注册；可通过 KACPTA (kacpta.or.kr) 进行查询。 [4][5]
+- 根据《税务师法》第6条和第16-4条，税务师及税务法人须在财政经济部名册注册；可通过 KACPTA (kacpta.or.kr) 进行查询。 [4][5]
 
 ## 来源
 
@@ -177,7 +177,7 @@ NICE U Tax Accounting Corporation釜山分所 (051-291-4811) 办理海外居住�
 
 ## 引用本页
 
-Mimirwiki. "釜山办理遗产税申报的税务师." 版本 6d6bf40a, 2026-12-25. https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "釜山办理遗产税申报的税务师." 版本 4671675a, 2026-12-25. https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-busan)
