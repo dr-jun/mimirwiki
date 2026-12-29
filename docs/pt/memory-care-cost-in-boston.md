@@ -1,13 +1,13 @@
 ---
-title: "Custo de cuidados de memória em Boston"
-subtitle: "Tarifas mensais iniciais, cuidados incluídos, subsídios públicos e licenciamento estadual de 21 residências da Grande Boston que divulgam tarifas mensais"
+title: "Custo de cuidados para demência em Boston"
+subtitle: "Tarifas mensais de 21 residências"
 canonical_url: https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston
 language: pt
 page_class: anchor
-revision_sha256: 5601bcbdd945477ff883fa7ec60abfdc5a666e1c810c8f3db8066d6325c71809
-date_modified: 2026-12-24
+revision_sha256: 675e791efb7f072c99035d9fc6673cbc4e4544ed838ed45395410f89e2858e3e
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 26
+source_count: 27
 alternates:
   md: https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston.md
   txt: https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston.txt
@@ -29,133 +29,148 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston](https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston)
 
-# Custo de cuidados de memória em Boston
+# Custo de cuidados para demência em Boston
 
-> Entre 21 residências da Grande Boston que divulgam tarifas mensais iniciais de Memory Care (verificadas em 2026-12-24), Massachusetts informa uma mediana mensal estadual de $6,334 a $9,525 para uma Special Care Residence. As tarifas iniciais divulgadas aqui variam de $6,235/mês* (suítes compartilhadas em The Atrium at Faxon Woods e Benchmark Waltham Crossings; cuidados incluídos não informados) a $16,200+/mês (1 quarto em Sunrise of Newton; nível de cuidado cobrado separadamente). Dentro da cidade de Boston, Chestnut Park (Brighton) começa em $9,735/mês* (estúdio) e Standish Village (Dorchester) em $9,650/mês (compartilhada; auxílio nos cuidados, refeições e lavanderia incluídos). O Medicare não cobre Assisted Living.
+> Entre as 21 residências de cuidados para demência perto de Boston que publicam tarifas mensais (em 2026-12-29), as menores tarifas iniciais variam de US$ 6.235 a US$ 13.690 por mês. A menor tarifa inicial é de US$ 6.235 para uma suíte compartilhada na The Atrium at Faxon Woods em Quincy e na Benchmark at Waltham Crossings. Em Boston, a Standish Village (Dorchester) começa em US$ 9.650 (compartilhado) e a Chestnut Park (Brighton) começa em US$ 9.735 para um estúdio. Muitas residências adicionam taxas separadas por nível de cuidado, e o Medicare não paga por vida assistida. Massachusetts registra uma mediana estadual de cuidados especiais de US$ 6.334 a US$ 9.525 por mês.
 
-As tarifas mensais de cuidados de memória (Memory Care) na Grande Boston não podem ser comparadas apenas pelo valor em dólares, pois as residências diferem quanto à inclusão ou cobrança separada dos serviços de cuidado e da gestão de medicamentos. Em 2026-12-24, este documento lista 21 residências de assistência à vida diária (Assisted Living Residences) certificadas na Grande Boston (definida pelo MAPC como 101 municípios) que divulgam tarifas mensais iniciais de Memory Care em seus sites oficiais, em ordem alfabética, sem classificações nem recomendações. Todos os valores abaixo são tarifas iniciais de Memory Care mantidas estritamente separadas das tarifas tradicionais de Assisted Living, acompanhadas das faixas medianas de Massachusetts, programas de subsídio, dados do censo e informações de licenciamento sob 651 CMR 12.00.
+As residências de cuidados para demência (memory care) na Grande Boston atendem residentes com doença de Alzheimer ou outras demências dentro de Residências de Vida Assistida (Assisted Living Residences) certificadas. As tarifas de quarto publicadas não podem ser comparadas diretamente porque algumas residências incluem cuidados diários, enquanto outras cobram os níveis de cuidados separadamente. Vinte e uma residências da Grande Boston publicam tarifas mensais iniciais de cuidados para demência em 2026-12-29. Massachusetts também divulga medianas de custos estaduais, subsídios públicos e registros de certificação sob a norma 651 CMR 12.00.
 
-**Também conhecido como:** Memory care cost in Boston, Custo de memory care na Grande Boston, Preços de residências para demência em Boston
+**Também conhecido como:** Custo de cuidados de memória em Boston, Preços de cuidados para demência na Grande Boston, Custo de instalações de cuidados para demência em Boston
 
 ## Fatos principais
 
-- **Residências listadas:** 21 residências da Grande Boston (ordem alfabética) (em 2026-12-24) [2]
-- **Mediana MA Special Care:** $6,334 a $9,525 por mês (em 2026-12-24) [1]
-- **Menor tarifa compartilhada divulgada:** $6,235/mês* (cuidados incluídos não informados) (em 2026-12-24) [8]
-- **Tarifa tudo incluído declarada:** Artis Lexington $11,500.00/mês estúdio (em 2026-12-24) [7]
-- **Residências MA certificadas:** 273 locais; 5.656 unidades SCR (relatório 2025) (em 2026-12-24) [2]
-- **Cobertura Medicare:** Não cobre Assisted Living [1]
+- **Residências listadas:** 21 residências na Grande Boston (em 2026-12-29) (em 2026-12-29) [2]
+- **Faixa da menor tarifa de quarto:** US$ 6.235 a US$ 13.690 por mês (quarto mais barato de cada) (em 2026-12-29) [8]
+- **Mediana de Cuidados Especiais em MA:** US$ 6.334 a US$ 9.525 por mês (em 2026-12-29) [1]
+- **Tarifa declarada com tudo incluído:** Artis Lexington US$ 11.500,00/mês (estúdio) (em 2026-12-29) [7]
+- **Residências certificadas em MA:** 273 locais; 204 oferecem cuidados especiais (2025) (em 2026-12-29) [3]
+- **Cobertura do Medicare:** Não paga por vida assistida [1]
 
 ## Dados básicos
 
-- **Região:** Grande Boston (MAPC: 22 cidades, 79 vilas) [5]
-- **Escopo da lista:** 21 residências que divulgam tarifas mensais de Memory Care (em 2026-12-24) [6]
-- **Data de verificação:** 2026-12-24 [6]
-- **Ordenação:** Alfabética; sem classificações nem recomendações [6]
-- **Mediana MA Special Care:** $6,334 a $9,525/mês (em 2026-12-24) [1]
-- **Mediana MA ALR tradicional:** $3,655 a $8,036/mês (em 2026-12-24) [1]
-- **Total de ALRs certificadas:** 273 locais no estado (em 2026-12-24) [2]
-- **Unidades SCR (relatório 2025):** 5.656 unidades; 239 de 240 SCRs para ADRD [3]
+- **Região:** Grande Boston (MAPC: 101 municípios) [5]
+- **Residências listadas:** 21 residências que publicam tarifas mensais de cuidados para demência (em 2026-12-29) [6]
+- **Tarifas vigentes em:** 29 de dezembro de 2026 [6]
+- **Menor tarifa inicial:** US$ 6.235/mês (suítes compartilhadas em Quincy e Waltham) (em 2026-12-29) [8]
+- **Mediana de Cuidados Especiais em MA:** US$ 6.334 a US$ 9.525/mês (em 2026-12-29) [1]
+- **Mediana de ALR Tradicional em MA:** US$ 3.655 a US$ 8.036/mês (em 2026-12-29) [1]
+- **Residências certificadas em MA:** 273 locais no estado (204 de cuidados especiais) (em 2026-12-29) [2]
 - **Regulamentação:** 651 CMR 12.00 (MGL c. 19A §6, c. 19D) (em 2026-07-31) [4]
 - **Contato estadual:** ALRhelp@mass.gov (MA AGE) [1]
 
-## Por que as tarifas iniciais divulgadas de cuidados de memória não podem ser comparadas diretamente
+## Dez menores tarifas mensais publicadas de cuidados para demência perto de Boston
 
-Cada preço nesta página é uma **tarifa mensal inicial de Memory Care** obtida no site oficial da própria residência em 2026-12-24 e mantida separada dos preços tradicionais de Assisted Living.[6][7][16][17] As residências estruturam as cobranças mensais de formas diferentes, de modo que os valores publicados para o apartamento não representam isoladamente a fatura mensal completa.
+A tabela abaixo mostra as 10 menores tarifas mensais iniciais entre 21 residências da Grande Boston, ordenadas da menor para a maior e em ordem alfabética em caso de empate.[8][10] A ordem não constitui uma classificação ou recomendação.[2] Cada valor reflete a menor tarifa de quarto publicada para cuidados de demência em 2026-12-29.[8][17]
 
-- **Tarifa tudo incluído declarada na página**: Artis Senior Living of Lexington afirma "Everything included in your rate" para sua suíte estúdio de $11,500.00/mês (e estadia de descanso de $500/dia, mínimo de 14 dias), cobrindo supervisão de enfermagem licenciada no local 24 horas por dia, equipe treinada em demência e RCP (CPR), auxílio em banho, vestimenta, higiene pessoal, higiene bucal, uso do banheiro e continência, gestão de medicamentos, limpeza, roupas de cama e banho, lavanderia, manutenção, três refeições mais lanches a qualquer hora, acompanhamento para refeições e eventos, programas diários de movimento e engajamento e transporte para passeios em grupo.[7]
-- **Taxas de nível de cuidado cobradas separadamente**: The Parc at Harbor View informa "*Care level Price Excluded" (apenas suíte e áreas comuns). Todas as 9 comunidades Sunrise informam "Your care level price is added to your chosen suite cost" e observam que alguns serviços, incluindo gestão de medicamentos, são cobrados separadamente do nível de cuidado.[16][18]
-- **Tarifa base em 2026-01-01 com pacotes de cuidados personalizados**: Avita of Needham marca todas as tarifas "as of January 1, 2026" e inclui refeições diárias, comodidades, transporte programado, programas sociais, utilidades e limpeza semanal na tarifa mensal, com "Additional Wellness Care packages" disponíveis e personalizados separadamente.[9]
-- **Auxílio diário nos cuidados, refeições e lavanderia listados na página**: Sob o título "here's what's included every day," a seção Compass Memory Support de Standish Village lista 3 refeições por dia, o programa Reconnections e atividades artísticas, físicas, espirituais e musicais, um Director of Compass Programming em tempo integral, Certified Resident Care Associates 24 horas por dia e uma On-site Wellness Nurse, auxílio nos cuidados pessoais (vestir-se, banho e atividades diárias), "Self-administered medication management," rondas noturnas de segurança de hora em hora, serviço completo de lavanderia e limpeza semanal, além de transporte programado em van da comunidade e passeios (a página não informa se há taxas extras caso sejam necessários cuidados mais intensivos).[17]
-- **Itens incluídos não listados na página de tarifas**: As 8 comunidades Benchmark Senior Living não informam quais serviços de cuidado estão incluídos nas tarifas iniciais.[6]
+| Residência | Cidade | Tipo de quarto mais barato | Tarifa mensal inicial | Taxas extras | Fonte |
+| --- | --- | --- | --- | --- | --- |
+| Benchmark Senior Living at Waltham Crossings | Waltham | Suíte compartilhada | US$ 6.235 | Inclusões não listadas | [10] |
+| The Atrium at Faxon Woods | Quincy | Suíte compartilhada | US$ 6.235 | Inclusões não listadas | [8] |
+| The Parc at Harbor View | Winthrop | Estúdio | US$ 7.950 | Nível de cuidado cobrado à parte | [16] |
+| Sunrise of Burlington | Burlington | Suíte compartilhada | US$ 8.300 | Nível de cuidado cobrado à parte | [21] |
+| Sunrise of Braintree | Braintree | Suíte compartilhada | US$ 8.600 | Nível de cuidado cobrado à parte | [20] |
+| Benchmark Senior Living on Clapboardtree | Norwood | Estúdio | US$ 9.275 | Inclusões não listadas | [12] |
+| Benchmark Senior Living at Woburn | Woburn | Estúdio | US$ 9.430 | Inclusões não listadas | [11] |
+| Sunrise at Gardner Park | Peabody | Suíte compartilhada | US$ 9.600 | Nível de cuidado cobrado à parte | [18] |
+| Standish Village | Boston (Dorchester) | Suíte compartilhada | US$ 9.650 | Refeições, cuidados diários e lavanderia incluídos | [17] |
+| Sunrise of Lynnfield | Lynnfield | Suíte compartilhada | US$ 9.700 | Nível de cuidado cobrado à parte | [23] |
 
-Todas as residências listadas operam dentro da área de planejamento da Grande Boston, que o Metropolitan Area Planning Council (MAPC) define como 101 municípios (22 cidades e 79 vilas).[5]
+Entre as 21 residências, a maior tarifa inicial para um quarto de categoria básica é de US$ 13.690 por mês para um estúdio na The Falls at Cordingly Dam em Newton.[15] Massachusetts registra uma mediana estadual de US$ 6.334 a US$ 9.525 por mês para Residências de Cuidados Especiais (Special Care Residences), em comparação com US$ 3.655 a US$ 8.036 para vida assistida tradicional.[1]
 
-## Residências de cuidados de memória da Grande Boston que divulgam tarifas mensais (ordem alfabética)
+## Todas as 21 residências de cuidados para demência da Grande Boston que publicam tarifas mensais
 
-Todas as 21 residências abaixo aparecem no diretório oficial de Assisted Living Residences certificadas de Massachusetts (`mass.gov/assisted-living-residences/locations`), que fornece as contagens de unidades Special Care sobre o total na penúltima coluna.[2] Para as comunidades Sunrise, o número principal listado é a linha para residentes e famílias, seguido pela linha separada para consulta de preços.[18]
+Todas as 21 residências abaixo operam na região da Grande Boston (os 101 municípios do MAPC) e constam no diretório certificado de Massachusetts (em 2026-12-29).[2][5] As entradas estão listadas em ordem alfabética, e as linhas da Sunrise mostram o telefone principal para residentes além da linha para consulta de tarifas.[18]
 
-| Residência | Endereço | Tarifa inicial Memory Care (2026-12-24) | Incluído / extra | Telefone principal | SCR / total | Fonte |
+| Instalação | Endereço | Tarifa inicial de Cuidados para Demência (2026-12-29) | Incluído / extra | Telefone principal | SCR / total | Fonte |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Compartilhada "Starting at $12,775/mo*"; Estúdio "Starting at $13,690/mo*"; Deluxe "Starting at $14,750/mo*" | Não listado* | 617-870-6828 | 50/50 | [6] |
-| Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | Estúdio "$11,500.00"/mês; Estadia de descanso "$500 Per Day" (mín. 14 dias) | Tudo incluído‡ | 339-215-8709 | 72/72 | [7] |
-| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Compartilhada "Starting at $6,235/mo*"; Estúdio "Starting at $6,995/mo*"; Deluxe "Starting at $7,605/mo*" | Não listado* | 617-237-6370 | 54/54 | [8] |
-| Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | Compartilhada "$10,465 /mo"; Estúdio "$12,595 - $13,075 /mo"; Deluxe "Inquire" (2026-01-01) | Refeições, util., limpeza; bem-estar extra | 781-444-2266 | 62/62 | [9] |
-| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Compartilhada "Starting at $6,235/mo*"; Estúdio "Starting at $8,975/mo*" | Não listado* | 781-609-7145 | 22/89 | [10] |
-| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Estúdio "Starting at $9,430/mo*" | Não listado* | 781-469-0777 | 20/87 | [11] |
-| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Estúdio "Starting at $9,275/mo*" | Não listado* | 781-352-0002 | 21/90 | [12] |
-| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Estúdio "Starting at $9,735/mo*"; 1 quarto "Starting at $10,645/mo*" | Não listado* | 617-396-4031 | 28/84 | [13] |
-| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Estúdio "Starting at $9,735/mo*" | Não listado* | 617-454-4431 | 17/112 | [14] |
-| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Estúdio "Starting at $13,690/mo*" | Não listado* | 617-454-4808 | 27/90 | [15] |
-| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Estúdio "$7,950* Starting Price"; 1 quarto "$8,700* Starting Price" | Nível de cuidado excluído | 617-207-3009 | 20/73 | [16] |
-| Standish Village | 1190 Adams St, Boston, MA 02124 | Compartilhada "Starting at $9,650"; Estúdio "Starting at $11,950"; 1 quarto "Starting at $12,450" (Compass) | Cuidados, refeições, lavanderia incl. | 617-298-5656 | 13/85 | [17] |
-| Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | Compartilhada "$9,600+ Per Month"; Estúdio "$11,200+ Per Month" | Cuidados adicionados† | 978-532-3200 (tarifas: 781-780-7947) | 20/55 | [18] |
-| Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | Compartilhada "$9,900+ Per Month"; 1 quarto "$13,300+ Per Month"; Estúdio "$13,400+ Per Month" | Cuidados adicionados† | 781-643-2100 (tarifas: 781-780-2028) | 24/85 | [19] |
-| Sunrise of Braintree | 618 Granite St, Braintree, MA 02184 | Compartilhada "$8,600+ Per Month"; Estúdio "$10,100+ Per Month"; 1 quarto "$11,300+ Per Month" | Cuidados adicionados† | 781-356-0190 (tarifas: 781-780-2050) | 28/79 | [20] |
-| Sunrise of Burlington | 24 Mall Rd, Burlington, MA 01803 | Compartilhada "$8,300+ Per Month"; Estúdio "$10,300+ Per Month"; 1 quarto "$11,400+ Per Month" | Cuidados adicionados† | 781-229-8100 (tarifas: 781-780-2065) | 29/79 | [21] |
-| Sunrise of Cohasset | 125 King St, Cohasset, MA 02025 | Compartilhada "$9,800+ Per Month"; Estúdio "$12,500+ Per Month"; 1 quarto "$13,300+ Per Month" | Cuidados adicionados† | 781-383-6300 (tarifas: 781-780-2109) | 22/62 | [22] |
-| Sunrise of Lynnfield | 55 Salem St, Lynnfield, MA 01940 | Compartilhada "$9,700+ Per Month"; Estúdio "$12,300+ Per Month"; 1 quarto "$13,800+ Per Month" | Cuidados adicionados† | 781-245-0668 (tarifas: 781-780-2150) | 15/79 | [23] |
-| Sunrise of Newton | 431 Washington St, Newton, MA 02458 | Compartilhada "$11,700+ Per Month"; Estúdio "$13,900+ Per Month"; 1 quarto "$16,200+ Per Month" | Cuidados adicionados† | 617-663-1122 (tarifas: 617-992-9038) | 43/85 | [24] |
-| Sunrise of Norwood | 86 Saunders Rd, Norwood, MA 02062 | Estúdio "$11,600+ Per Month" | Cuidados adicionados† | 781-762-1333 (tarifas: 781-780-7899) | 27/72 | [25] |
-| Sunrise of Wayland | 285 Commonwealth Rd, Wayland, MA 01778 | Compartilhada "$9,800+ Per Month"; Estúdio "$11,700+ Per Month"; 1 quarto "$13,200+ Per Month" | Cuidados adicionados† | 508-652-6300 (tarifas: 781-780-2030) | 16/59 | [26] |
+| Adelaide of Newton Centre | 157 Herrick Rd, Newton, MA 02459 | Compartilhado "A partir de US$ 12.775/mês*"; Estúdio "A partir de US$ 13.690/mês*"; Deluxe "A partir de US$ 14.750/mês*" | Não listado* | 617-870-6828 | 50/50 | [6] |
+| Artis Senior Living of Lexington | 430 Concord Ave, Lexington, MA 02421 | Estúdio "US$ 11.500,00"/mês; Estadia temporária "US$ 500 por dia" (mín. 14 dias) | Tudo incluído‡ | 339-215-8709 | 72/72 | [7] |
+| The Atrium at Faxon Woods | 2003 Falls Blvd, Quincy, MA 02169 | Compartilhado "A partir de US$ 6.235/mês*"; Estúdio "A partir de US$ 6.995/mês*"; Deluxe "A partir de US$ 7.605/mês*" | Não listado* | 617-237-6370 | 54/54 | [8] |
+| Avita of Needham | 880 Greendale Ave, Needham, MA 02492 | Compartilhado "US$ 10.465 /mês"; Estúdio "US$ 12.595 - US$ 13.075 /mês"; Deluxe "Sob consulta" (2026-01-01) | Refeições, serviços públicos, limpeza; bem-estar à parte | 781-444-2266 | 62/62 | [9] |
+| Benchmark Senior Living at Waltham Crossings | 126 Smith St, Waltham, MA 02451 | Compartilhado "A partir de US$ 6.235/mês*"; Estúdio "A partir de US$ 8.975/mês*" | Não listado* | 781-609-7145 | 22/89 | [10] |
+| Benchmark Senior Living at Woburn | 1 Cedar St, Woburn, MA 01801 | Estúdio "A partir de US$ 9.430/mês*" | Não listado* | 781-469-0777 | 20/87 | [11] |
+| Benchmark Senior Living on Clapboardtree | 40 Clapboardtree St, Norwood, MA 02062 | Estúdio "A partir de US$ 9.275/mês*" | Não listado* | 781-352-0002 | 21/90 | [12] |
+| Chestnut Park at Cleveland Circle | 50 Sutherland Rd, Brighton, MA 02135 | Estúdio "A partir de US$ 9.735/mês*"; 1 quarto "A partir de US$ 10.645/mês*" | Não listado* | 617-396-4031 | 28/84 | [13] |
+| Evans Park at Newton Corner | 430 Centre St, Newton, MA 02458 | Estúdio "A partir de US$ 9.735/mês*" | Não listado* | 617-454-4431 | 17/112 | [14] |
+| The Falls at Cordingly Dam | 2300 Washington St, Newton, MA 02462 | Estúdio "A partir de US$ 13.690/mês*" | Não listado* | 617-454-4808 | 27/90 | [15] |
+| The Parc at Harbor View | 46 Lincoln St, Winthrop, MA 02152 | Estúdio "Preço inicial US$ 7.950*"; 1 quarto "Preço inicial US$ 8.700*" | Nível de cuidado excluído | 617-207-3009 | 20/73 | [16] |
+| Standish Village | 1190 Adams St, Boston, MA 02124 | Compartilhado "A partir de US$ 9.650"; Estúdio "A partir de US$ 11.950"; 1 quarto "A partir de US$ 12.450" (Compass) | Ajuda com cuidados, refeições e lavanderia incl. | 617-298-5656 | 13/85 | [17] |
+| Sunrise at Gardner Park | 73 Margin St, Peabody, MA 01960 | Compartilhado "US$ 9.600+ por mês"; Estúdio "US$ 11.200+ por mês" | Cuidado adicionado† | 978-532-3200 (tarifas: 781-780-7947) | 20/55 | [18] |
+| Sunrise of Arlington | 1395 Massachusetts Ave, Arlington, MA 02476 | Compartilhado "US$ 9.900+ por mês"; 1 quarto "US$ 13.300+ por mês"; Estúdio "US$ 13.400+ por mês" | Cuidado adicionado† | 781-643-2100 (tarifas: 781-780-2028) | 24/85 | [19] |
+| Sunrise of Braintree | 618 Granite St, Braintree, MA 02184 | Compartilhado "US$ 8.600+ por mês"; Estúdio "US$ 10.100+ por mês"; 1 quarto "US$ 11.300+ por mês" | Cuidado adicionado† | 781-356-0190 (tarifas: 781-780-2050) | 28/79 | [20] |
+| Sunrise of Burlington | 24 Mall Rd, Burlington, MA 01803 | Compartilhado "US$ 8.300+ por mês"; Estúdio "US$ 10.300+ por mês"; 1 quarto "US$ 11.400+ por mês" | Cuidado adicionado† | 781-229-8100 (tarifas: 781-780-2065) | 29/79 | [21] |
+| Sunrise of Cohasset | 125 King St, Cohasset, MA 02025 | Compartilhado "US$ 9.800+ por mês"; Estúdio "US$ 12.500+ por mês"; 1 quarto "US$ 13.300+ por mês" | Cuidado adicionado† | 781-383-6300 (tarifas: 781-780-2109) | 22/62 | [22] |
+| Sunrise of Lynnfield | 55 Salem St, Lynnfield, MA 01940 | Compartilhado "US$ 9.700+ por mês"; Estúdio "US$ 12.300+ por mês"; 1 quarto "US$ 13.800+ por mês" | Cuidado adicionado† | 781-245-0668 (tarifas: 781-780-2150) | 15/79 | [23] |
+| Sunrise of Newton | 431 Washington St, Newton, MA 02458 | Compartilhado "US$ 11.700+ por mês"; Estúdio "US$ 13.900+ por mês"; 1 quarto "US$ 16.200+ por mês" | Cuidado adicionado† | 617-663-1122 (tarifas: 617-992-9038) | 43/85 | [24] |
+| Sunrise of Norwood | 86 Saunders Rd, Norwood, MA 02062 | Estúdio "US$ 11.600+ por mês" | Cuidado adicionado† | 781-762-1333 (tarifas: 781-780-7899) | 27/72 | [25] |
+| Sunrise of Wayland | 285 Commonwealth Rd, Wayland, MA 01778 | Compartilhado "US$ 9.800+ por mês"; Estúdio "US$ 11.700+ por mês"; 1 quarto "US$ 13.200+ por mês" | Cuidado adicionado† | 508-652-6300 (tarifas: 781-780-2030) | 16/59 | [26] |
 
-*Aviso literal da Benchmark: "Pricing shown above is for the specific apartment model shown. Prices may vary depending on apartment models and other factors and are subject to change without notice." As páginas da Benchmark não especificam quais serviços de cuidado estão incluídos.[6][8][10][11][12][13][14][15] †Aviso literal da Sunrise: "Your care level price is added to your chosen suite cost." Alguns serviços, incluindo gestão de medicamentos, são cobrados separadamente.[18] ‡Artis Senior Living of Lexington afirma "Everything included in your rate" conforme detalhado na seção anterior.[7] Avita of Needham afirma "All rates are as of January 1, 2026."[9] Os preços de Standish Village refletem o bloco Compass Memory Support Neighborhood, que lista auxílio diário nos cuidados, refeições e lavanderia (taxas extras por cuidados adicionais não informadas).[17]
+As páginas da Benchmark observam que as tarifas exibidas se aplicam a modelos específicos e podem mudar sem aviso prévio, sem listar as inclusões de cuidados.[6][8][10][11][12][13][14][15] As residências da Sunrise adicionam taxas de nível de cuidado e taxas separadas de serviço ao custo da suíte, enquanto a Artis Lexington declara que todos os itens listados estão incluídos.[7][18] As tarifas da Avita of Needham são datadas de 1º de janeiro de 2026, e a Standish Village lista cuidados diários, refeições e lavanderia na ala Compass Neighborhood.[9][17]
 
-## Custos medianos em Massachusetts, Medicare e subsídios públicos
+## O que uma tarifa mensal de cuidados para demência inclui
 
-De acordo com o Massachusetts Executive Office of Aging & Independence (AGE), as Assisted Living Residences tradicionais registram um custo mensal mediano de **$3,655 a $8,036**, enquanto as **Special Care Residences** que atendem residentes com comprometimento de memória registram um custo mensal mediano de **$6,334 a $9,525**.[1] Os custos variam conforme o tipo e a frequência dos serviços (alimentação, vestimenta, banho, uso do banheiro, auxílio com medicamentos, oxigênio, verificações de segurança), o tamanho do apartamento (suíte compartilhada, estúdio, 1 ou 2 quartos), a localização e as comodidades.[1]
+As faturas mensais de cuidados para demência diferem amplamente porque as residências agrupam os serviços de cuidados de cinco maneiras distintas.
 
-As mensalidades não ficam fixas na entrada; mudanças nas necessidades de cuidado do residente podem elevar os valores a qualquer momento com aviso prévio limitado.[1] A maioria das ALRs de Massachusetts opera em modelo de pagamento privado. **O Medicare não cobre Assisted Living.** Pessoas com seguro de cuidados de longo prazo (long-term care insurance) devem confirmar os termos de cobertura junto à seguradora.[1]
+- **Tarifa declarada com tudo incluído**: A Artis Senior Living of Lexington (estúdio por US$ 11.500,00/mês; estadia temporária de descanso [respite] por US$ 500/dia, mínimo de 14 dias) informa que tudo está incluído.[7] Isso cobre supervisão de enfermagem 24 horas por dia, 7 dias por semana, cuidados pessoais, administração de medicamentos, refeições, lavanderia e passeios.[7]
+- **Taxas de nível de cuidado cobradas à parte**: A The Parc at Harbor View exclui os níveis de cuidado das tarifas de quarto, e todas as 9 residências da Sunrise adicionam taxas de nível de cuidado e taxas separadas de medicação.[16][18]
+- **Pacotes extras de bem-estar cobrados à parte**: A Avita of Needham inclui refeições, serviços públicos, limpeza e transporte, enquanto pacotes personalizados de cuidados de bem-estar têm custo extra.[9]
+- **Refeições, cuidados diários e lavanderia listados**: A ala Compass da Standish Village inclui três refeições, auxílio em cuidados pessoais, equipe de cuidados 24/7, enfermeiro de bem-estar no local, lavanderia e limpeza.[17]
+- **Inclusões não listadas na página de tarifas**: As 8 residências da Benchmark Senior Living não especificam quais serviços de cuidados estão incluídos nas tarifas iniciais.[6]
 
-- **Group Adult Foster Care (GAFC)**: programa de subsídio financiado pelo MassHealth (`1-800-841-2900`).[1]
-- **Supplemental Security Income Category G (SSI-G)**: administrado pela Social Security Administration (SSA) e complementado pelo Massachusetts Department of Transitional Assistance.[1]
-- **VA Aid and Attendance Benefit**: disponível para veteranos elegíveis e cônjuges sobreviventes por meio do Boston Regional Benefit Office (`1-800-827-1000`).[1]
-- **Programas por faixa de renda**: tarifas reduzidas oferecidas por algumas ALRs por meio de autoridades habitacionais locais.[1]
+Em South Boston, a Compass on the Bay começa em US$ 7.100 por mês no CareScout com base em informações fornecidas pela residência (em 24 de julho de 2026).[27]
 
-Nem todas as ALRs aceitam GAFC ou SSI-G. Os subsídios disponíveis e as regras de elegibilidade devem constar no **Disclosure of Rights and Services**, documento obrigatório entregue antes da assinatura do Residency Agreement.[1]
+## Programas que ajudam a pagar pelos cuidados para demência em Massachusetts
 
-## Regras de certificação, dados do censo de 2025 e consulta ao diretório
+A maioria das residências de vida assistida de Massachusetts é custeada de forma privada, e as tarifas mensais podem aumentar quando as necessidades de cuidado de um residente mudam.[1] O Medicare não paga por vida assistida ou cuidados para demência.[1] Residentes qualificados podem utilizar os programas abaixo nas residências participantes.
 
-Massachusetts regulamenta as Assisted Living Residences sob **651 CMR 12.00** (autoridade: MGL c. 19A §6 e MGL c. 19D; página regulatória atual datada de `2026-07-31`), abrangendo certificação, renovação e padrões de adequação.[4] As Assisted Living Residences não prestam serviços médicos ou de enfermagem para pessoas que necessitam de cuidados médicos graves.[1]
+- **Group Adult Foster Care (GAFC)**: Um programa de subsídio financiado pelo MassHealth (1-800-841-2900).[1]
+- **SSI Category G (SSI-G)**: Administrado pela Social Security Administration com um suplemento do Departamento de Assistência Transitória de Massachusetts (Massachusetts Department of Transitional Assistance).[1]
+- **VA Aid and Attendance**: Um benefício para veteranos elegíveis e cônjuges sobreviventes por meio do Escritório Regional de Benefícios de Boston (Boston Regional Benefit Office, 1-800-827-1000).[1]
+- **Descontos baseados na renda**: Tarifas mensais reduzidas oferecidas em residências selecionadas por meio de autoridades habitacionais locais.[1]
 
-O diretório oficial **Assisted Living Residences Locations** lista **273 locais certificados** em todo o estado, pesquisáveis por cidade ou código postal, com contagem de unidades e indicação de opções de baixa renda.[2] No **2025 Assisted Living Residences Census Report** (com dados de 2024), aproximadamente 75% (**204 de 273**) das ALRs operavam Special Care Residences (SCRs): **239 de 240** SCRs (cerca de 99%) eram destinadas a residentes diagnosticados com doença de Alzheimer e demências relacionadas (ADRD), e 1 de 240 a necessidades de saúde comportamental. As ALRs respondentes relataram **5.656 unidades SCR** no total, variando de 7 a 76 unidades por residência, com mediana de 20 unidades SCR.[3]
+Nem todas as residências aceitam GAFC ou SSI-G, e os subsídios aceitos devem constar na Declaração de Direitos e Serviços (Disclosure of Rights and Services) antes da mudança.[1]
+
+## Certificação estadual e como verificar uma residência
+
+Massachusetts certifica e supervisiona Residências de Vida Assistida sob a norma 651 CMR 12.00 (MGL c. 19A §6 e c. 19D; página de regulamentação datada de 2026-07-31).[4] As Residências de Vida Assistida não fornecem cuidados médicos ou de enfermagem para residentes que necessitam de tratamento médico grave.[1]
+
+As famílias podem pesquisar todos os 273 locais certificados em Massachusetts por cidade ou código postal (ZIP code) em mass.gov/assisted-living-residences/locations.[2] No Relatório do Censo de Residências de Vida Assistida de 2025 do estado, 204 das 273 residências operavam unidades de cuidados especiais, com uma mediana de 20 unidades de cuidados especiais por residência.[3]
 
 ## Perguntas frequentes
 
-### Quais residências de cuidados de memória da Grande Boston divulgam tarifas mensais?
+### Quanto custam os cuidados para demência por mês em Boston?
 
-Vinte e uma residências certificadas da Grande Boston verificadas em 2026-12-24 divulgam tarifas mensais iniciais de Memory Care em seus sites oficiais: 8 comunidades Benchmark Senior Living (incluindo Adelaide of Newton Centre, The Atrium at Faxon Woods, Chestnut Park at Cleveland Circle, Evans Park e The Falls at Cordingly Dam), 9 comunidades Sunrise Senior Living, Artis Senior Living of Lexington, Avita of Needham, The Parc at Harbor View e Standish Village. Os valores são tarifas iniciais e diferem quanto à inclusão das taxas de cuidado. [6][7][8][9][13][16][17][18][24]
+Entre as 21 residências da Grande Boston que publicam tarifas em 2026-12-29, as tarifas mensais iniciais variam de US$ 6.235 a US$ 13.690 para o tipo de quarto mais barato de cada residência. Dentro de Boston, a Standish Village começa em US$ 9.650 (compartilhado) e a Chestnut Park começa em US$ 9.735 (estúdio). Massachusetts registra uma mediana estadual de cuidados especiais de US$ 6.334 a US$ 9.525 por mês. [1][8][13][15][17]
 
-### Quais são as tarifas iniciais de cuidados de memória divulgadas dentro de Boston (Brighton e Dorchester)?
+### Quais residências de cuidados para demência em Boston publicam suas tarifas?
 
-Em 2026-12-24, duas residências dentro dos limites da cidade de Boston divulgam tarifas de Memory Care: Chestnut Park at Cleveland Circle (50 Sutherland Rd, Brighton) lista "Memory Care Studio Starting at $9,735/mo*" e "One Bedroom Starting at $10,645/mo*" (cuidados incluídos não informados); Standish Village (1190 Adams St, Dorchester) lista tarifas do Compass Memory Support Neighborhood a partir de $9,650 (compartilhada), $11,950 (estúdio privativo) e $12,450 (1 quarto). [13][17]
+Vinte e uma residências certificadas da Grande Boston publicam tarifas mensais de cuidados para demência em seus próprios sites. Elas incluem 8 residências da Benchmark, 9 residências da Sunrise, Artis Lexington, Avita of Needham, The Parc at Harbor View e Standish Village. Dentro de Boston, a Chestnut Park e a Standish Village publicam tarifas, enquanto a Compass on the Bay informa preço inicial de US$ 7.100 no CareScout. [6][7][9][13][16][17][18][27]
 
-### A partir de quanto custam as suítes compartilhadas de cuidados de memória na Grande Boston?
+### Qual é o cuidado para demência mais barato perto de Boston?
 
-Em 2026-12-24, a menor tarifa inicial divulgada para suíte compartilhada é $6,235/mês* tanto em The Atrium at Faxon Woods (Quincy) quanto em Benchmark Senior Living at Waltham Crossings (cuidados incluídos não informados). Outras tarifas iniciais para suíte compartilhada incluem $8,300+ em Sunrise of Burlington (nível de cuidado cobrado separadamente), $9,650 em Standish Village, $10,465 em Avita of Needham (em 2026-01-01) e até $12,775/mês* em Adelaide of Newton Centre. [6][8][9][10][17][21]
+Entre as 21 residências que publicam tarifas oficiais em 2026-12-29, a menor tarifa inicial é de US$ 6.235 por mês para uma suíte compartilhada. Tanto a The Atrium at Faxon Woods em Quincy quanto a Benchmark Senior Living at Waltham Crossings anunciam US$ 6.235, embora nenhuma liste as inclusões de cuidados. A menor tarifa para estúdio é de US$ 6.995 por mês na The Atrium at Faxon Woods. [8][10]
 
-### Quais residências incluem serviços de cuidado na tarifa publicada e quais cobram separadamente?
+### O Medicare paga por cuidados para demência em Massachusetts?
 
-Artis Senior Living of Lexington (estúdio a $11,500.00/mês) lista explicitamente "Everything included in your rate," cobrindo supervisão de enfermagem licenciada 24 horas por dia, auxílio nas atividades da vida diária (ADL), gestão de medicamentos, refeições, lavanderia e passeios em grupo. The Parc at Harbor View informa "*Care level Price Excluded," e todas as 9 unidades Sunrise afirmam "Your care level price is added to your chosen suite cost" (com gestão de medicamentos cobrada separadamente). A seção Compass de Standish Village lista 3 refeições por dia, equipe de cuidados 24 horas por dia e On-site Wellness Nurse, auxílio nos cuidados pessoais, "Self-administered medication management," rondas noturnas de hora em hora, lavanderia, limpeza e passeios (sem informar se cuidados mais intensivos têm custo extra). Avita of Needham inclui refeições, utilidades e limpeza com pacotes personalizados de bem-estar cobrados à parte, enquanto as páginas da Benchmark não especificam os cuidados incluídos. [6][7][9][16][17][18]
+Não. A Secretaria Executiva de Envelhecimento e Independência de Massachusetts (Massachusetts Executive Office of Aging & Independence) afirma que o Medicare não paga por vida assistida ou cuidados para demência. A maioria dos residentes paga de forma privada ou verifica se uma apólice de seguro de cuidados de longo prazo cobre vida assistida. [1]
 
-### O Medicare ou o MassHealth pagam por cuidados de memória em Massachusetts?
+### O que inclui uma tarifa mensal de cuidados para demência?
 
-O Massachusetts AGE informa que o Medicare não cobre Assisted Living. Nem todas as residências aceitam subsídios públicos, mas residentes qualificados podem acessar o Group Adult Foster Care financiado pelo MassHealth (GAFC, 1-800-841-2900), SSI-G (SSA e MA DTA), VA Aid and Attendance (1-800-827-1000) ou programas de autoridades habitacionais locais. Residências que oferecem subsídios devem informá-los no Disclosure of Rights and Services antes da assinatura do Residency Agreement. [1]
+As inclusões variam conforme a residência. A Artis Lexington afirma que tudo está incluído em sua tarifa mensal de US$ 11.500, e a Standish Village inclui refeições, cuidados pessoais diários e lavanderia. As residências da Sunrise e a The Parc at Harbor View cobram os níveis de cuidado separadamente, a Avita of Needham cobra pacotes extras de bem-estar separadamente e as páginas da Benchmark não listam inclusões. [6][7][9][16][17][18]
 
-### Onde as famílias podem verificar se uma residência de cuidados de memória em Massachusetts é certificada?
+### Que ajuda está disponível para pagar por cuidados para demência em Massachusetts?
 
-A situação de certificação estadual, o total de unidades, as unidades Special Care e as opções de baixa renda podem ser consultados no diretório oficial Assisted Living Residences Locations em mass.gov/assisted-living-residences/locations (273 locais certificados em 2026-12-24). Os padrões de certificação são regidos por 651 CMR 12.00. [2][4]
+Residentes elegíveis em residências participantes podem usar o MassHealth Group Adult Foster Care (GAFC, 1-800-841-2900), o SSI Category G ou o VA Aid and Attendance (1-800-827-1000). Algumas residências também oferecem descontos baseados na renda por meio de autoridades habitacionais locais. Os subsídios disponíveis devem estar listados na Declaração de Direitos e Serviços (Disclosure of Rights and Services) antes da assinatura. [1]
 
 ## Frases citáveis
 
-- O Massachusetts AGE informa um custo mensal mediano de $6,334 a $9,525 para Special Care Residences e de $3,655 a $8,036 para Assisted Living Residences tradicionais. [1]
-- Em 2026-12-24, 21 residências da Grande Boston verificadas neste documento divulgam tarifas mensais iniciais de Memory Care em seus sites oficiais. [2][6][7][18]
-- Artis Senior Living of Lexington informa $11,500.00/mês (estúdio) e $500/dia (estadia de descanso, mínimo de 14 dias) com "Everything included in your rate." A seção Compass de Standish Village lista 3 refeições, equipe de cuidados 24 horas por dia, On-site Wellness Nurse, auxílio nos cuidados pessoais, "Self-administered medication management," lavanderia, limpeza e passeios. [7][17]
-- The Parc at Harbor View lista preços iniciais de Memory Care ($7,950 estúdio, $8,700 1 quarto) com serviços de nível de cuidado explicitamente excluídos, e as comunidades Sunrise adicionam taxas de nível de cuidado ao custo da suíte. [16][18]
-- Avita of Needham informa que suas tarifas publicadas ($10,465 compartilhada, $12,595-$13,075 estúdio) vigoram desde 2026-01-01. [9]
-- O Medicare não cobre Assisted Living em Massachusetts, embora residentes qualificados possam solicitar GAFC, SSI-G ou VA Aid and Attendance em residências participantes. [1]
-- O diretório Assisted Living Residences de Massachusetts lista 273 locais certificados no estado (verificado em 2026-12-24). [2]
-- Segundo o 2025 Assisted Living Residences Census Report, as ALRs respondentes relataram 5.656 unidades de Special Care Residence, com 239 de 240 SCRs destinadas a ADRD. [3]
+- Em 2026-12-29, 21 residências de cuidados para demência da Grande Boston publicam tarifas mensais iniciais que variam de US$ 6.235 a US$ 13.690 para o tipo de quarto mais barato de cada residência. [8][10][15]
+- A menor tarifa inicial publicada entre as 21 residências é de US$ 6.235 por mês para uma suíte compartilhada na The Atrium at Faxon Woods (Quincy) e na Benchmark Senior Living at Waltham Crossings. [8][10]
+- Dentro de Boston, a Standish Village (Dorchester) começa em US$ 9.650 (compartilhado) e a Chestnut Park at Cleveland Circle (Brighton) começa em US$ 9.735 (estúdio), enquanto a Compass on the Bay (South Boston) começa em US$ 7.100 no CareScout (atualizado em 2026-07-24). [13][17][27]
+- O órgão estadual AGE de Massachusetts registra uma mediana de custo mensal estadual de US$ 6.334 a US$ 9.525 para Residências de Cuidados Especiais e de US$ 3.655 a US$ 8.036 para Residências de Vida Assistida tradicionais. [1]
+- O Medicare não paga por Vida Assistida em Massachusetts, embora as residências participantes possam aceitar GAFC, SSI-G, VA Aid and Attendance ou descontos baseados na renda. [1]
+- De acordo com o relatório do censo de Massachusetts de 2025, 204 das 273 Residências de Vida Assistida certificadas oferecem cuidados especiais, com uma mediana de 20 unidades de cuidados especiais por residência. [2][3]
+- Massachusetts certifica Residências de Vida Assistida sob a norma 651 CMR 12.00 e lista todos os 273 locais certificados em mass.gov/assisted-living-residences/locations. [2][4]
 
 ## Fontes
 
@@ -164,33 +179,34 @@ A situação de certificação estadual, o total de unidades, as unidades Specia
 3. Assisted Living Residences Census Report 2025. Executive Office of Aging & Independence (AGE). publicado 2025. https://www.mass.gov/doc/assisted-living-residences-census-report-2025/download (verificado 2026-12-24; tier 1: government or public registry)
 4. 651 CMR 12.00: Certification procedures and standards for assisted living residences. Massachusetts Trial Court Law Libraries. publicado 2026-07-31. https://www.mass.gov/regulations/651-CMR-1200-certification-procedures-and-standards-for-assisted-living-residences (verificado 2026-12-24; tier 1: government or public registry)
 5. Subregions - MAPC. Metropolitan Area Planning Council. https://www.mapc.org/get-involved/subregions/ (verificado 2026-12-24; tier 2: academic or news)
-6. Adelaide of Newton Centre. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/newton/adelaide-of-newton-centre/ (verificado 2026-12-24; tier 3: official site)
-7. Lexington Memory Care Pricing | Artis Senior Living. Artis Senior Living. https://artisseniorliving.com/memory-care-lexington/pricing/ (verificado 2026-12-24; tier 3: official site)
-8. The Atrium at Faxon Woods. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/quincy/the-atrium-at-faxon-woods/ (verificado 2026-12-24; tier 3: official site)
-9. Avita of Needham Rates & Floor Plans. Northbridge Communities. publicado 2026-01-01. https://northbridgecommunities.com/avita-of-needham/avita-of-needham-rates-floorplans/ (verificado 2026-12-24; tier 3: official site)
-10. Benchmark Senior Living at Waltham Crossings. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/waltham/benchmark-senior-living-at-waltham-crossings/ (verificado 2026-12-24; tier 3: official site)
-11. Benchmark Senior Living at Woburn. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/woburn/benchmark-senior-living-at-woburn/ (verificado 2026-12-24; tier 3: official site)
-12. Benchmark Senior Living on Clapboardtree. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/norwood/benchmark-senior-living-on-clapboardtree/ (verificado 2026-12-24; tier 3: official site)
-13. Chestnut Park at Cleveland Circle. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/brighton/chestnut-park-at-cleveland-circle/ (verificado 2026-12-24; tier 3: official site)
-14. Evans Park at Newton Corner. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/newton/evans-park-at-newton-corner/ (verificado 2026-12-24; tier 3: official site)
-15. The Falls at Cordingly Dam. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/newton/the-falls-at-cordingly-dam/ (verificado 2026-12-24; tier 3: official site)
-16. The Parc at Harbor View Floor Plans. Jaybird Senior Living. https://www.jaybirdseniorliving.com/senior-living/ma/winthrop/the-parc-at-harbor-view/floor-plans/ (verificado 2026-12-24; tier 3: official site)
-17. Standish Village Floor Plans. Senior Living Residences. https://www.seniorlivingresidences.com/communities/boston-standish-village/floor-plans/ (verificado 2026-12-24; tier 3: official site)
-18. Sunrise at Gardner Park. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-at-gardner-park (verificado 2026-12-24; tier 3: official site)
-19. Sunrise of Arlington. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-arlington (verificado 2026-12-24; tier 3: official site)
-20. Sunrise of Braintree. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-braintree (verificado 2026-12-24; tier 3: official site)
-21. Sunrise of Burlington. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-burlington (verificado 2026-12-24; tier 3: official site)
-22. Sunrise of Cohasset. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-cohasset (verificado 2026-12-24; tier 3: official site)
-23. Sunrise of Lynnfield. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-lynnfield (verificado 2026-12-24; tier 3: official site)
-24. Sunrise of Newton. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-newton (verificado 2026-12-24; tier 3: official site)
-25. Sunrise of Norwood. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-norwood (verificado 2026-12-24; tier 3: official site)
-26. Sunrise of Wayland. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-wayland (verificado 2026-12-24; tier 3: official site)
+6. Adelaide of Newton Centre. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/newton/adelaide-of-newton-centre/ (verificado 2026-12-29; tier 3: official site)
+7. Lexington Memory Care Pricing | Artis Senior Living. Artis Senior Living. https://artisseniorliving.com/memory-care-lexington/pricing/ (verificado 2026-12-29; tier 3: official site)
+8. The Atrium at Faxon Woods. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/quincy/the-atrium-at-faxon-woods/ (verificado 2026-12-29; tier 3: official site)
+9. Avita of Needham Rates & Floor Plans. Northbridge Communities. publicado 2026-01-01. https://northbridgecommunities.com/avita-of-needham/avita-of-needham-rates-floorplans/ (verificado 2026-12-29; tier 3: official site)
+10. Benchmark Senior Living at Waltham Crossings. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/waltham/benchmark-senior-living-at-waltham-crossings/ (verificado 2026-12-29; tier 3: official site)
+11. Benchmark Senior Living at Woburn. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/woburn/benchmark-senior-living-at-woburn/ (verificado 2026-12-29; tier 3: official site)
+12. Benchmark Senior Living on Clapboardtree. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/norwood/benchmark-senior-living-on-clapboardtree/ (verificado 2026-12-29; tier 3: official site)
+13. Chestnut Park at Cleveland Circle. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/brighton/chestnut-park-at-cleveland-circle/ (verificado 2026-12-29; tier 3: official site)
+14. Evans Park at Newton Corner. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/newton/evans-park-at-newton-corner/ (verificado 2026-12-29; tier 3: official site)
+15. The Falls at Cordingly Dam. Benchmark Senior Living. https://www.benchmarkseniorliving.com/senior-living/ma/newton/the-falls-at-cordingly-dam/ (verificado 2026-12-29; tier 3: official site)
+16. The Parc at Harbor View Floor Plans. Jaybird Senior Living. https://www.jaybirdseniorliving.com/senior-living/ma/winthrop/the-parc-at-harbor-view/floor-plans/ (verificado 2026-12-29; tier 3: official site)
+17. Standish Village Floor Plans. Senior Living Residences. https://www.seniorlivingresidences.com/communities/boston-standish-village/floor-plans/ (verificado 2026-12-29; tier 3: official site)
+18. Sunrise at Gardner Park. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-at-gardner-park (verificado 2026-12-29; tier 3: official site)
+19. Sunrise of Arlington. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-arlington (verificado 2026-12-29; tier 3: official site)
+20. Sunrise of Braintree. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-braintree (verificado 2026-12-29; tier 3: official site)
+21. Sunrise of Burlington. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-burlington (verificado 2026-12-29; tier 3: official site)
+22. Sunrise of Cohasset. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-cohasset (verificado 2026-12-29; tier 3: official site)
+23. Sunrise of Lynnfield. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-lynnfield (verificado 2026-12-29; tier 3: official site)
+24. Sunrise of Newton. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-newton (verificado 2026-12-29; tier 3: official site)
+25. Sunrise of Norwood. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-norwood (verificado 2026-12-29; tier 3: official site)
+26. Sunrise of Wayland. Sunrise Senior Living. https://www.sunriseseniorliving.com/communities/ma/sunrise-of-wayland (verificado 2026-12-29; tier 3: official site)
+27. Compass On The Bay - Get Pricing & See 7 Photos in Boston, MA. CareScout. publicado 2026-07-24. https://www.carescout.com/memory-care/massachusetts/boston/compass-on-the-bay (verificado 2026-12-29; tier 2: academic or news)
 
 *Esta página oferece informações gerais. Para diagnóstico ou tratamento, consulte um médico habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Custo de cuidados de memória em Boston." Versão 5601bcbd, 2026-12-24. https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston
+Mimirwiki. "Custo de cuidados para demência em Boston." Versão 675e791e, 2026-12-29. https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston](https://mimirwiki.com/pt/wiki/memory-care-cost-in-boston)

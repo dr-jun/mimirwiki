@@ -1,13 +1,13 @@
 ---
 title: "Dental implant cost in Boston"
-subtitle: "Directory of published implant prices, dental school clinics, MassHealth rules, and license verification"
+subtitle: "Published implant prices at 13 Greater Boston offices"
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: 95bf36ef2534a9a71a675364df209dfbc542116378f7a7e92a033655972deb54
-date_modified: 2026-12-28
+revision_sha256: 557dfff5fefd268db7a572f4118bb3c0920233ca565b04b0350df2d43ee6f798
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 19
+source_count: 28
 alternates:
   md: https://mimirwiki.com/wiki/dental-implant-cost-in-boston.md
   txt: https://mimirwiki.com/wiki/dental-implant-cost-in-boston.txt
@@ -31,97 +31,120 @@ translations:
 
 # Dental implant cost in Boston
 
-> Five Greater Boston providers publish implant prices (checked 2026-12-23/28): Coron Dental $2,990 (implant+crown, new patients); Advanced Brookline Dental $925-$2,650 codes (crown $2,200 extra); Boston University clinic $1,200 (back tooth); Brookline Smile Artists $2,577 (implant/abutment/crown; usual $3,000-$6,000); Watertown Dentistry $1,200 (fixture, crown $900 extra). MassHealth adult dental cap is $1,750/year (from 2026-08-01).
+> Thirteen Greater Boston dental offices publish implant prices (December 29, 2026), and five prices include the crown. They are Coron Dental $2,990 (new patients), Brito Family Dental $3,999, Brookline Smile Artists $2,577 (offer), DENTOLOGY Boston $2,999 (special), and Dr. Armin Dental Associates $3,000-$5,500. Eight other offices publish fixture, starting, or area range figures. Boston University clinic lists $1,200, Watertown Dentistry $1,200 (crown $900 extra), and Advanced Brookline Dental $925-$2,650 (crown $2,200 extra). A Plus Dentistry lists from $2,800, Ace Dental Boston $2,800-$4,500 or $4,500, Longwood Dental Group roughly $3,200, and ZircTeeth $3,295. Smiley Dental Boston posts a $3,500-$6,000 area guide. MassHealth adult dental coverage is capped at $1,750 per year from August 1, 2026.
 
-Dental implant cost in Boston depends on whether a quote covers only the implant fixture placed in the jawbone or also includes the abutment connector, final crown, imaging (CBCT 3D scan), extractions, or bone grafting. This guide covers Boston's three dental school clinics (Boston University, Tufts, and Harvard), MassHealth adult dental coverage limits effective August 1, 2026, and Massachusetts dentist-license verification. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+Dental implant cost in Boston depends on whether a quote covers only the jawbone post or adds the abutment, crown, 3D scan, extraction, or bone graft. Boston also has three university dental school clinics: Boston University, Tufts, and Harvard. MassHealth sets an adult dental benefit limit of $1,750 per year starting August 1, 2026. Patients can verify any Massachusetts dentist license through the state checkahealthlicense.mass.gov portal.
 
 **Also known as:** Boston dental implant cost, Dental implants Boston price, 보스턴의 치과 임플란트 비용
 
 ## Key facts
 
-- **Published implant prices (5 providers):** Coron Dental $2,990 (implant+crown, new patients); Advanced Brookline Dental $925-$2,650; Boston University clinic $1,200; Brookline Smile Artists $2,577 offer ($3,000-$6,000 usual); Watertown Dentistry $1,200 fixture (as of 2026-12-28) [16]
-- **Published single-implant range:** $925-$2,650 (codes) to $2,990 (Implant + Crown) (as of 2026-12-23) [13]
-- **BU teaching clinic prices:** $1,200 single implant; $1,460 lower denture + 2 implants (as of 2026-12-23) [5]
-- **MassHealth adult yearly cap:** $1,750 per benefit year (effective 2026-08-01) (as of 2026-08-01) [1]
-- **Dentist license lookup:** checkahealthlicense.mass.gov (MA DPH) (as of 2026-12-23) [4]
+- **Offices with published prices:** 13 Greater Boston dental offices (as of 2026-12-29) (as of 2026-12-29) [24]
+- **Published implant + crown range:** $2,577 offer to $5,500 estimate (5 offices) (as of 2026-12-29) [15]
+- **Fixture / starting price range:** $925-$2,650 (codes) to $4,500 (8 other offices) (as of 2026-12-29) [13]
+- **BU teaching clinic prices:** $1,200 single back tooth; $1,460 lower denture + 2 implants (as of 2026-12-23) [5]
+- **MassHealth adult annual cap:** $1,750 per benefit year (effective 2026-08-01) (as of 2026-08-01) [1]
+- **Dentist license lookup:** checkahealthlicense.mass.gov (MA DPH) [4]
 
 ## Basic facts
 
 - **Region:** Boston, Brookline, Watertown, MA [5]
-- **Inclusion criteria:** Greater Boston office + published official implant price (as of 2026-12-23) [13]
-- **Verification date:** 2026-12-23 [5]
-- **Editorial policy:** Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. [4]
+- **Offices listed:** 13 offices publishing official implant prices (as of 2026-12-29) [24]
+- **Prices as of:** December 23 to 29, 2026 [24]
+- **Listing order:** Own Mimirwiki page first, then alphabetical; not a ranking [4]
+- **Crown-included prices:** 5 offices ($2,577 to $5,500) (as of 2026-12-29) [15]
 - **Dental school clinics:** Boston University, Tufts, Harvard [8]
-- **MassHealth adult annual limit:** $1,750 (from 2026-08-01) (as of 2026-08-01) [1]
+- **MassHealth adult limit:** $1,750 per benefit year (from 2026-08-01) (as of 2026-08-01) [1]
 - **License authority:** MA Board of Registration in Dentistry [3]
 
-## Inclusion criteria
+## Five Greater Boston offices publishing implant prices with a crown
 
-This directory includes only Greater Boston dental practices and teaching clinics whose official websites were opened directly and verified to publish specific dollar pricing for dental implants (2026-12-23; Coron Dental and Brookline Smile Artists re-checked 2026-12-28).[5][13][15][16][17][19] Practices that do not publish implant pricing on their official websites are omitted from the price table. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Each office includes different parts and exclusions, so published implant prices cannot be compared directly.[15][16][23][24][25]
 
-## Greater Boston providers with published implant prices
+The five Greater Boston offices below publish a single-tooth implant price that includes the final crown (as of 2026-12-29).[15][16][23][24][25]
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+| Office | Address | Published price | Included and excluded | Phone | Source |
+| --- | --- | --- | --- | --- | --- |
+| [Coron Dental](https://mimirwiki.com/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | Implant + Crown $2,990 (new patients) | States implant and crown; abutment, bone graft, CT, extraction not listed | (617) 250-8545 | [16] |
+| Brito Family Dental | 272 W Broadway, Boston, MA 02127 | $3,999 | Includes implant body, abutment, and crown | (617) 766-8496 | [23] |
+| Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | $2,577 offer; general $3,000-$6,000 | Implant, standard abutment, crown; extra procedures billed separately | (617) 982-2980 | [15][19] |
+| DENTOLOGY Boston | 330 Congress St, Boston, MA 02210 | $2,999 special; front tooth from $4,499 | 1 implant, stock abutment, crown; excludes CBCT, extraction, graft, upper front, 2nd molars | (617) 615-6040 | [24] |
+| Dr. Armin Dental Associates | 1234 Hyde Park Ave, Ste 201, Hyde Park, MA 02136 | $3,000-$5,500 | General estimate for post, abutment, crown; graft $400-$3,000, extraction $75-$450 | (617) 361-2754 | [25] |
 
-The five providers listed in this document publish dental implant prices on their official pages checked on 2026-12-23 (Coron Dental and Brookline Smile Artists re-checked 2026-12-28).[5][6][7][13][14][15][16][17][18][19]
+DENTOLOGY notes its special may change without notice and excludes ceramic implants and custom abutments.[24] Brookline Smile Artists also lists (617) 433-5122 for existing patients and requires proof of the offer at consultation.[15]
 
-| Provider | Location | Published price (site wording, 2026-12-23) | Included vs. excluded / separate | Free consult? | Languages listed | Main phone | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | "Implant + Crown $2,990" (New Patient Special; no end date posted) | States "Implant + Crown"; abutment, bone graft, CT, extraction not itemized on offer card | Not stated (new-patient special $129) | Official site blank (Delta Dental 2026-12-24 lists Korean/English for Dr. Park) | (617) 250-8545 | [16] |
-| Advanced Brookline Dental | 209 Harvard St, Ste 501, Brookline, MA 02446 | "Dental Implants $925-$2,650 (per implant) D6010/D6057/D6058"; "Porcelain Crown $2,200" | Separate lines for implant codes and crown; bone graft, CT, extraction not itemized | Not listed (new-patient exam/X-ray/cleaning $225) | English, Spanish | (617) 247-8888 | [13][14] |
-| Boston University Henry M. Goldman School of Dental Medicine | 635 Albany St, Boston, MA 02118 | Single implant "$1200" (missing back tooth); implant-retained lower denture w/ 2 implants "$1,460" | Teaching clinic (3rd/4th-year students w/ faculty); single implant states tooth placed after 3-4 months; extra procedures may raise cost | Not stated (3-hr initial exam & X-ray consult) | Interpreter services at every visit | (617) 358-8310 | [5][6][7] |
-| Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | Offer "Dental Implant $2577" (proof required); general range: "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" (2026-12-28) | Includes implant, "Standard Abutment*" and crown; "Additional procedures will incur additional fees" | Yes ("Free Consultation (Valued at $250)") | Not stated on reviewed pages | (617) 982-2980 (new) / (617) 433-5122 | [15][19] |
-| Watertown Cosmetic & Pediatric Dentistry | 479 Main St, Watertown, MA 02472 | "Implants (Each Fixture) $1200"; "Porcelain Crown $900" | Includes "Free Cone Beam 3D Dental Imaging with Implant placement"; crown ($900) and extraction ($350) separate; abutment/bone graft not listed | Not listed (new-patient special $58) | English, Armenian, Russian | (617) 744-6681 | [17][18][19] |
+## Eight Greater Boston offices publishing fixture, starting, or area range prices
 
-Published promotional or self-pay prices may vary based on individual oral health conditions, bone volume, insurance contracts, and diagnostic imaging.[13][15][16]
+The eight Greater Boston offices below publish fixture-only fees, starting prices, or a general Boston area range (as of 2026-12-29).[5][13][17][20][21][26][27][28] They are listed in alphabetical order, and the order is not a ranking.[5]
 
-## What changes implant cost and MassHealth dental coverage
+| Office | Address | Published price | Included and excluded | Phone | Source |
+| --- | --- | --- | --- | --- | --- |
+| A Plus Dentistry | 320 Washington St, 3rd Fl, Brookline, MA 02445 | Starting at $2,800 | Inclusions not listed; gives itemized written estimate after exam | (617) 264-9200 | [20] |
+| Ace Dental Boston | 1138 River St, Boston 02136; 1840 Centre St, Boston 02132 | Fee schedule $2,800-$4,500; page $4,500 | $4,500 without bone graft; porcelain crown listed separately at $850-$1,944 | (617) 361-5020 / (617) 327-5700 | [21][22] |
+| Advanced Brookline Dental | 209 Harvard St, Ste 501, Brookline, MA 02446 | $925-$2,650 (D6010/D6057/D6058) | Porcelain crown listed separately at $2,200; graft, CT, extraction not listed | (617) 247-8888 | [13][14] |
+| Boston University Dental School | 635 Albany St, Boston, MA 02118 | $1,200 single back tooth; $1,460 lower denture + 2 implants | Teaching clinic (students with faculty); extra procedures may raise cost | (617) 358-8310 | [5][6][7] |
+| Longwood Dental Group | 1842 Beacon St, Ste 100, Brookline, MA 02445 | Roughly $3,200 | Bone grafting billed separately | (617) 566-5445 | [26] |
+| Smiley Dental Boston | 950 American Legion Hwy, Roslindale, MA 02131 | Between $3,500 and $6,000 | General Boston area guide (post, abutment, crown); not a fixed office price | (857) 888-8000 | [27] |
+| Watertown Dentistry | 479 Main St, Watertown, MA 02472 | $1,200 per fixture | Free 3D CBCT included; crown $900 and extraction $350 separate | (617) 744-6681 | [17][18] |
+| ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | $3,295; $3,775 w/ graft; $4,675 w/ sinus lift | Excludes extraction; abutment and crown inclusion not stated on page | (617) 524-1110 | [28] |
 
-Total single-tooth implant treatment typically involves separate components that providers may bundle or bill line by line: the surgical **implant body (fixture)** placed into the jawbone, the **abutment** connector piece, the final **crown**, **3D cone-beam CT (CBCT)** imaging, and preparatory procedures such as **extractions** or **bone grafting**.[5][12][13][15][17] Comparing two quotes requires confirming whether all of those items appear on the written estimate rather than comparing a fixture-only price against an implant-plus-crown package.[13][15][17]
+Ace Dental Boston lists CDT codes D6010, D6057, and D6058 on its office fee page.[21] ZircTeeth also posts (617) 362-8138 for new patients, and Smiley Dental Boston notes final fees require a consultation.[27][28]
 
-Under **MassHealth** (`130 CMR 420.000`, administered by DentaQuest), eligible adult members (ages 21 and older) enrolled in MassHealth Standard, CommonHealth, Family Assistance, or CarePlus receive covered benefits including exams, cleanings, fillings, crowns, root canals (excluding third molars), extractions, and dentures/partial dentures, subject to program rules and prior authorization for select procedures.[1][2] Beginning **August 1, 2026**, MassHealth implemented an **annual coverage limit of $1,750 per benefit year** for adult members 21 and older (with noted exceptions).[1] BU Dental notes on its implant page that insurance including MassHealth may cover part of treatment costs depending on individual plan eligibility, while patients should verify exact covered codes directly with MassHealth/DentaQuest before starting implant care.[1][5]
+## What changes dental implant cost in Boston and MassHealth rules
 
-## Boston dental school clinics and dentist license verification
+A single dental implant usually involves several separate parts and procedures.[5][12][13][15] Those include the implant post placed in the jawbone, the abutment connector, the final crown, 3D cone-beam CT imaging, tooth extraction, and bone grafting.[12][13][24] Patients comparing quotes need written estimates that show every component instead of comparing a post-only fee with a full package.[13][20][24]
 
-Three university dental schools in Boston operate public teaching clinics providing supervised student or resident implant care:
+MassHealth (Massachusetts Medicaid, governed by 130 CMR 420.000) covers core dental services for eligible adults aged 21 and older.[1][2] Covered adult care includes exams, cleanings, fillings, crowns, root canals outside third molars, extractions, and dentures under program rules.[1][2] Starting August 1, 2026, MassHealth caps adult dental benefits at $1,750 per benefit year, with limited exceptions.[1] Patients should confirm exact CDT code coverage with MassHealth or their private dental insurer before treatment.[1][5]
 
-- **Boston University Henry M. Goldman School of Dental Medicine** (635 Albany St, Boston; 617-358-8310): Publishes "$1200" for a single back-tooth implant and "$1,460" for an implant-retained lower denture with two implants; care is delivered by 3rd- and 4th-year dental students under faculty supervision, with interpreter services available at every visit.[5][6][7]
-- **Tufts University School of Dental Medicine** (1 Kneeland St, Boston; General Care 617-636-6998, Periodontic Clinic 617-636-0951, Prosthodontic Clinic 617-636-6888): Offers implant surgery, bone grafting, and prosthodontic restorations; states no free or sliding-scale care, and charges a **$97 initial screening fee** (X-rays extra if needed) in both the Periodontic and Prosthodontic clinics; non-English language assistance is available.[8][9][10]
-- **Harvard School of Dental Medicine / Harvard Dental Center** (617-432-1434): Offers single, bridge, full-arch, immediate implants, and onsite CBCT 3D scanning via student dentists and specialty residents supervised by faculty; accepts Delta Dental Premier, MassHealth, MetLife, UnitedHealthcare, and others (call to confirm plan coverage).[11][12]
+## Boston dental school clinics offering implant treatment
 
-Patients can verify any Massachusetts dentist's active license status, expiration date, and public disciplinary history through the **Massachusetts Board of Registration in Dentistry** (`mass.gov/orgs/board-of-registration-in-dentistry`) and the Department of Public Health's **Check a License** portal (`checkahealthlicense.mass.gov`).[3][4]
+Three Boston university dental schools treat the public in teaching clinics where students or specialty residents work under faculty supervision.[7][8][11]
+
+- **Boston University Henry M. Goldman School of Dental Medicine** (635 Albany St, Boston; (617) 358-8310): Publishes $1,200 for a single back-tooth implant and $1,460 for a lower denture with two implants.[5][6] Interpreter services are available at every visit.[7]
+- **Tufts University School of Dental Medicine** (1 Kneeland St, Boston): Offers implant surgery, grafting, and restorations with a $97 screening fee (X-rays extra) and language support.[8][9][10] Numbers are General Care (617) 636-6998, Periodontics (617) 636-0951, and Prosthodontics (617) 636-6888.[9][10]
+- **Harvard Dental Center** ((617) 432-1434): Provides single, bridge, and full-arch implants plus onsite 3D CBCT scanning through supervised students and residents.[11][12] It accepts Delta Dental Premier, MassHealth, MetLife, and UnitedHealthcare.[11]
+
+## Dentist license verification and language options in Boston
+
+Patients can look up any Massachusetts dentist's active license status, expiration date, and public disciplinary record through state portals.[3][4] The Massachusetts Board of Registration in Dentistry oversees licensing, and the Department of Public Health runs the public Check a License lookup at checkahealthlicense.mass.gov.[3][4]
+
+Language listings vary across the 13 offices.[7][14][18][26] Boston University Dental School provides interpreter services at every visit, and Tufts provides non-English language support.[7][8] Advanced Brookline Dental lists English and Spanish, Watertown Dentistry lists English, Armenian, and Russian, and Longwood Dental Group lists eight languages including Spanish, French, Russian, and Portuguese.[14][18][26] Coron Dental's own site leaves languages blank, while the Delta Dental directory (2026-12-24) lists Dr. Jongil Park for English and Korean.[16]
 
 ## Frequently asked questions
 
 ### How much does a single dental implant cost in Boston?
 
-Five Greater Boston providers publish official implant prices (2026-12-23/28; own Mimirwiki page first, then alphabetical; not a ranking): Coron Dental $2,990 (new-patient Implant + Crown), Advanced Brookline Dental $925-$2,650 by code ($2,200 crown separate), Boston University teaching clinic $1,200 (single back tooth), Brookline Smile Artists $2,577 offer (implant, standard abutment*, crown; general range "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" on its implants page, checked 2026-12-28), and Watertown Cosmetic & Pediatric Dentistry $1,200 fixture ($900 crown separate). [5][13][15][16][17][19]
+Across 13 Greater Boston dental offices publishing official figures as of December 29, 2026, prices range from $925 to $6,000 depending on what is included. Five offices publish implant-plus-crown totals between $2,577 and $5,500. Boston University's teaching clinic lists $1,200 for a single back tooth. [5][13][15][16][24][25][27]
 
-### Where can patients find lower-cost or affordable dental implants in Boston?
+### Which Boston dental offices publish implant prices including the crown?
 
-Three Boston dental school clinics offer supervised teaching-clinic care: Boston University publishes $1,200 for a single back-tooth implant and $1,460 for a lower denture with two implants; Tufts University lists a $97 initial screening (X-rays extra) for implant-related specialty clinics; and Harvard Dental Center offers supervised resident implant care. Exact out-of-pocket costs depend on required imaging, grafting, and insurance. [5][6][9][10][12]
+Five offices include the crown in their published price. Coron Dental lists $2,990 for new patients, Brito Family Dental lists $3,999, and DENTOLOGY Boston lists $2,999 as a special. Brookline Smile Artists offers $2,577 ($3,000 to $6,000 general), and Dr. Armin Dental Associates estimates $3,000 to $5,500. [15][16][19][23][24][25]
 
-### What is included and excluded in advertised dental implant prices?
+### Where can patients find lower-cost dental implants at Boston dental schools?
 
-Inclusion varies sharply by provider. Brookline Smile Artists states $2,577 includes the implant, standard abutment*, and crown (additional procedures extra); Watertown Dentistry includes Free Cone Beam 3D imaging with fixture placement ($1,200) while billing crowns ($900) and extractions ($350) separately; Coron Dental lists $2,990 for Implant + Crown without itemizing abutment, bone graft, or CT on the offer card; Advanced Brookline Dental lists implant codes separately from crowns ($2,200). [13][15][16][17]
+Boston University, Tufts University, and Harvard operate public teaching clinics in Boston. Boston University publishes $1,200 for a single back-tooth implant and $1,460 for a lower denture with two implants. Tufts charges a $97 screening fee (X-rays extra), and Harvard Dental Center offers supervised resident implant care. [5][6][9][10][12]
 
-### Does MassHealth or dental insurance cover dental implants in Boston?
+### What is included and excluded in published Boston dental implant prices?
 
-MassHealth adult dental coverage (ages 21+) is capped at $1,750 per benefit year starting August 1, 2026, covering exams, cleanings, fillings, crowns, root canals (except third molars), extractions, and dentures/partial dentures under program rules. Standard adult dental benefits and private PPO plans vary widely on surgical implants, so patients should verify specific CDT codes with MassHealth/DentaQuest or their insurer before treatment. [1][2][5]
+Inclusions differ sharply across offices, so posted figures cannot be compared directly. Some quotes cover the implant post, abutment, and crown, while others bill the crown, 3D CBCT scan, tooth extraction, bone graft, or sinus lift separately. Always request an itemized written estimate before starting care. [13][17][20][24][25]
 
-### Are Korean-speaking dental implant consultations available among the listed providers?
+### Does MassHealth cover dental implants in Boston?
 
-As checked on 2026-12-28, none of the five providers lists Korean-language care on its reviewed official website. However, Delta Dental's directory (updated 2026-12-24) lists Coron Dental's Dr. Jongil Park as speaking English and Korean (DentalPlans.com lists English only), and Boston University Dental School provides interpreter services at every visit. [7][16]
+Starting August 1, 2026, MassHealth caps adult dental benefits for members aged 21 and older at $1,750 per benefit year. The program pays for services such as exams, fillings, crowns, extractions, and dentures under program rules. Patients should verify exact implant CDT codes with MassHealth or DentaQuest before treatment. [1][2][5]
+
+### How can patients check a dentist's license and language options in Boston?
+
+Patients can verify any Massachusetts dentist's license and public disciplinary history at checkahealthlicense.mass.gov. For language support, Boston University Dental School offers interpreters at every visit, and several clinics list multilingual staff. Delta Dental's directory lists Coron Dental's Dr. Jongil Park for English and Korean. [3][4][7][16]
 
 ## Quotable sentences
 
-- As of 2026-12-23, five Greater Boston providers in this directory publish specific dental implant dollar figures on their official websites. [5][13][15][16][17]
-- Boston University Henry M. Goldman School of Dental Medicine publishes $1,200 for a single back-tooth implant and $1,460 for an implant-retained lower denture with two implants (2026-12-23 check). [5][6]
-- Tufts University School of Dental Medicine charges a $97 initial screening fee (X-rays extra) at its Periodontic and Prosthodontic clinics as checked on 2026-12-23. [9][10]
-- Starting August 1, 2026, MassHealth dental coverage for adults 21 and older has a yearly coverage limit of $1,750 per benefit year. [1]
+- As of December 29, 2026, 13 Greater Boston dental offices in this list publish dental implant dollar figures on their official websites. [5][13][15][16][17][20][21][23][24][25][26][27][28]
+- Five Greater Boston offices publish single-tooth implant prices that include the crown: Coron Dental ($2,990 new patients), Brito Family Dental ($3,999), Brookline Smile Artists ($2,577 offer; $3,000-$6,000 general), DENTOLOGY Boston ($2,999 special), and Dr. Armin Dental Associates ($3,000-$5,500 estimate). [15][16][19][23][24][25]
+- Boston University Henry M. Goldman School of Dental Medicine publishes $1,200 for a single back-tooth implant and $1,460 for an implant-retained lower denture with two implants. [5][6]
+- ZircTeeth publishes $3,295 for a single implant, $3,775 with bone grafting, and $4,675 with a sinus lift, excluding extractions. [28]
+- Ace Dental Boston publishes $2,800 to $4,500 per site on its fee schedule ($850 to $1,944 for a porcelain crown) and $4,500 without bone grafting on its implant page. [21][22]
+- Starting August 1, 2026, MassHealth adult dental coverage for members aged 21 and older carries an annual limit of $1,750 per benefit year. [1]
 - Massachusetts dentist licenses and public disciplinary records can be verified through checkahealthlicense.mass.gov. [3][4]
-- As checked on 2026-12-23, Brookline Smile Artists lists a $2,577 dental implant offer (implant, standard abutment*, and crown) and Coron Dental lists a $2,990 new-patient Implant + Crown offer. [15][16]
-- As checked on 2026-12-28, Brookline Smile Artists' dental implants page lists a general estimated range of "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" alongside its $2,577 promotional offer. [15][19]
 
 ## Sources
 
@@ -144,12 +167,21 @@ As checked on 2026-12-28, none of the five providers lists Korean-language care 
 17. Watertown Cosmetic & Pediatric Dentistry Official Homepage. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/ (checked 2026-12-23; tier 3: official site)
 18. Dr. Khatchatour Kazarian, Watertown Dentist. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/about-us (checked 2026-12-23; tier 3: official site)
 19. Dental Implants Brookline, MA | Brookline Smile Artists. Brookline Smile Artists. https://brooklinesmileartists.com/dental-implants-brookline-ma/ (checked 2026-12-28; tier 3: official site)
+20. Dental Implants Brookline From $2,800 | A Plus Dentistry. A Plus Dentistry. https://aplusdentist.com/dental-implants-specials-brookline-ma/ (checked 2026-12-29; tier 3: official site)
+21. Cost of Dental Care in Boston, MA - Ace Dental Boston. Ace Dental Boston. https://acedentalboston.com/financial/office-fees/ (checked 2026-12-29; tier 3: official site)
+22. Dental Implants in Boston, MA - Ace Dental Boston. Ace Dental Boston. https://acedentalboston.com/services/dental-implants/ (checked 2026-12-29; tier 3: official site)
+23. Cost Of Dental Implants | Brito Family Dental. Brito Family Dental. https://britofamilydental.com/cost-of-dental-implants/ (checked 2026-12-29; tier 3: official site)
+24. Dental Implant Cost in Boston & Woburn | DENTOLOGY. DENTOLOGY Boston. https://dentologyboston.com/dental-implants/dental-implant-cost/ (checked 2026-12-29; tier 3: official site)
+25. Dental Implant Cost Hyde Park MA | Dr. Armin Dental Associates. Dr. Armin Dental Associates. https://drarmin.com/dental-implant-cost-hyde-park-ma/ (checked 2026-12-29; tier 3: official site)
+26. Dental Implants in Brookline MA - Longwood Dental Group. Longwood Dental Group. https://longwood-dental.com/dental-implants/ (checked 2026-12-29; tier 3: official site)
+27. How Much Do Dental Implants Cost in the Boston Area in 2026?. Smiley Dental Boston. https://www.smileydentalboston.com/dental-implant-cost-boston-2026-price-guide/ (checked 2026-12-29; tier 3: official site)
+28. Dental Implant Dentist In Jamaica Plain | Jamaica Plain Implant Dentist | Implant Dentist 02130 | Zirc Teeth. ZircTeeth. https://zircteeth.com/dental-implants-in-jamaica-plain-boston-ma/ (checked 2026-12-29; tier 3: official site)
 
 *This page provides general information. For diagnosis or treatment, consult a licensed clinician.*
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Boston." Version 95bf36ef, 2026-12-28. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Dental implant cost in Boston." Version 557dfff5, 2026-12-29. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/wiki/dental-implant-cost-in-boston)

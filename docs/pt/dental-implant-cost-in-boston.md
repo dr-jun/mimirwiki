@@ -1,13 +1,13 @@
 ---
 title: "Custo de implante dentário em Boston"
-subtitle: "Diretório de preços publicados de implantes, clínicas de faculdades de odontologia, regras do MassHealth e verificação de licenças"
+subtitle: "Preços publicados por 13 clínicas"
 canonical_url: https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
 language: pt
 page_class: anchor
-revision_sha256: 5ec06a8fd1fbaa903b45519e98ca671252b911311cbf663c6fc8d5ce1fbe19bc
-date_modified: 2026-12-28
+revision_sha256: 099823e1ca2a5374a983ff51c84d84395cded9da8f1f4034ac0faf7e4c3756b4
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 19
+source_count: 28
 alternates:
   md: https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston.md
   txt: https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston.txt
@@ -31,97 +31,120 @@ translations:
 
 # Custo de implante dentário em Boston
 
-> Cinco prestadores da Grande Boston publicam preços de implantes (verificados em 2026-12-23/28): Coron Dental US$ 2.990 (implante+coroa, novos pacientes); Advanced Brookline Dental US$ 925-US$ 2.650 por código (coroa US$ 2.200 extra); clínica da Boston University US$ 1.200 (dente posterior); Brookline Smile Artists US$ 2.577 (implante/pilar/coroa; habitual US$ 3.000-US$ 6.000); Watertown Dentistry US$ 1.200 (pino, coroa US$ 900 extra). O teto odontológico anual para adultos do MassHealth é de US$ 1.750/ano (desde 2026-08-01).
+> Treze clínicas da Grande Boston publicam preços de implantes (29 de dezembro de 2026), e cinco incluem a coroa: Coron Dental US$ 2.990 (novos pacientes), Brito Family Dental US$ 3.999, Brookline Smile Artists US$ 2.577 (oferta), DENTOLOGY Boston US$ 2.999 (promoção) e Dr. Armin Dental Associates US$ 3.000-US$ 5.500. Oito clínicas divulgam valores do pino, preços iniciais ou faixas regionais. A clínica da Boston University lista US$ 1.200, Watertown Dentistry US$ 1.200 (coroa +US$ 900) e Advanced Brookline Dental US$ 925-US$ 2.650 (coroa +US$ 2.200). A Plus Dentistry parte de US$ 2.800, Ace Dental Boston US$ 2.800-US$ 4.500 ou US$ 4.500, Longwood Dental Group cerca de US$ 3.200 e ZircTeeth US$ 3.295. Smiley Dental Boston indica faixa regional de US$ 3.500-US$ 6.000. O teto anual adulto do MassHealth é de US$ 1.750 a partir de 1/8/2026.
 
-O custo de um implante dentário em Boston depende de o orçamento cobrir apenas o pino do implante (fixture) colocado no osso maxilar ou incluir também o pilar conector (abutment), a coroa definitiva, exames de imagem (tomografia 3D CBCT), extrações ou enxerto ósseo. Este guia abrange as três clínicas de faculdades de odontologia de Boston (Boston University, Tufts e Harvard), os limites de cobertura odontológica para adultos do MassHealth em vigor a partir de 1 de agosto de 2026 e a verificação de licenças de dentistas em Massachusetts. Os locais que possuem página própria na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não constitui uma classificação.
+O custo de um implante dentário em Boston depende de o orçamento cobrir apenas o pino no osso maxilar ou incluir também o pilar (abutment), a coroa, a tomografia 3D, a extração ou o enxerto ósseo. Boston também conta com três clínicas universitárias de faculdades de odontologia: Universidade de Boston (Boston University), Tufts e Harvard. O MassHealth estabelece um limite anual de benefício odontológico para adultos de US$ 1.750 a partir de 1º de agosto de 2026. Os pacientes podem verificar a licença de qualquer dentista de Massachusetts por meio do portal estadual checkahealthlicense.mass.gov.
 
-**Também conhecido como:** Preço de implante dentário em Boston, Custo de implantes dentários em Boston, 보스턴의 치과 임플란트 비용
+**Também conhecido como:** Preço de implante dentário em Boston, Implantes dentários em Boston: preços, 보스턴의 치과 임플란트 비용
 
 ## Fatos principais
 
-- **Preços publicados de implantes (5 prestadores):** Coron Dental US$ 2.990 (implante+coroa, novos pacientes); Advanced Brookline Dental US$ 925-US$ 2.650; clínica da Boston University US$ 1.200; oferta da Brookline Smile Artists US$ 2.577 (US$ 3.000-US$ 6.000 habitual); Watertown Dentistry US$ 1.200 pelo pino (em 2026-12-28) [16]
-- **Faixa publicada para implante unitário:** US$ 925-US$ 2.650 (por códigos) a US$ 2.990 (Implante + Coroa) (em 2026-12-23) [13]
-- **Preços da clínica-escola da BU:** US$ 1.200 implante unitário; US$ 1.460 prótese inferior + 2 implantes (em 2026-12-23) [5]
-- **Limite anual para adultos do MassHealth:** US$ 1.750 por ano de benefício (em vigor a partir de 2026-08-01) (em 2026-08-01) [1]
-- **Consulta de licença de dentista:** checkahealthlicense.mass.gov (MA DPH) (em 2026-12-23) [4]
+- **Clínicas com preços publicados:** 13 clínicas odontológicas da Grande Boston (em 2026-12-29) (em 2026-12-29) [24]
+- **Faixa publicada (implante + coroa):** Oferta de US$ 2.577 a estimativa de US$ 5.500 (5 clínicas) (em 2026-12-29) [15]
+- **Faixa de pino / preço inicial:** US$ 925-US$ 2.650 (códigos) a US$ 4.500 (outras 8 clínicas) (em 2026-12-29) [13]
+- **Preços da clínica-escola da BU:** US$ 1.200 dente posterior unitário; US$ 1.460 prótese inferior + 2 implantes (em 2026-12-23) [5]
+- **Teto anual para adultos no MassHealth:** US$ 1.750 por ano de benefício (vigente a partir de 2026-08-01) (em 2026-08-01) [1]
+- **Consulta de licença odontológica:** checkahealthlicense.mass.gov (MA DPH) [4]
 
 ## Dados básicos
 
 - **Região:** Boston, Brookline, Watertown, MA [5]
-- **Critérios de inclusão:** Consultório na Grande Boston + preço oficial de implante publicado (em 2026-12-23) [13]
-- **Data de verificação:** 2026-12-23 [5]
-- **Política editorial:** Os locais que possuem página própria na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não constitui uma classificação. [4]
-- **Clínicas de faculdades de odontologia:** Boston University, Tufts, Harvard [8]
-- **Limite anual para adultos do MassHealth:** US$ 1.750 (desde 2026-08-01) (em 2026-08-01) [1]
-- **Autoridade licenciadora:** Conselho de Registro em Odontologia de Massachusetts (MA Board of Registration in Dentistry) [3]
+- **Clínicas listadas:** 13 clínicas que publicam preços oficiais de implantes (em 2026-12-29) [24]
+- **Data dos preços:** 23 a 29 de dezembro de 2026 [24]
+- **Ordem de listagem:** Locais com página própria na Mimirwiki primeiro, depois ordem alfabética; não é classificação [4]
+- **Preços com coroa incluída:** 5 clínicas (US$ 2.577 a US$ 5.500) (em 2026-12-29) [15]
+- **Clínicas universitárias:** Boston University, Tufts, Harvard [8]
+- **Limite para adultos no MassHealth:** US$ 1.750 por ano de benefício (a partir de 2026-08-01) (em 2026-08-01) [1]
+- **Órgão de licenciamento:** Conselho de Registro em Odontologia de MA (MA Board of Registration in Dentistry) [3]
 
-## Critérios de inclusão
+## Cinco clínicas da Grande Boston que publicam preços de implantes com coroa
 
-Este diretório inclui apenas consultórios odontológicos e clínicas-escola da Grande Boston cujos sites oficiais foram acessados diretamente e verificados quanto à publicação de preços específicos em dólares para implantes dentários (2026-12-23; Coron Dental e Brookline Smile Artists verificados novamente em 2026-12-28).[5][13][15][16][17][19] Consultórios que não publicam preços de implantes em seus sites oficiais são omitidos da tabela de preços. Os locais que possuem página própria na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não constitui uma classificação.
+Os locais que possuem sua própria página na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não representa um ranking. Cada clínica inclui diferentes componentes e exclusões, de modo que os preços de implantes publicados não podem ser comparados diretamente.[15][16][23][24][25]
 
-## Prestadores da Grande Boston com preços de implantes publicados
+As cinco clínicas da Grande Boston abaixo publicam um preço de implante unitário que inclui a coroa definitiva (em 2026-12-29).[15][16][23][24][25]
 
-Os locais que possuem página própria na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não constitui uma classificação.
+| Clínica | Endereço | Preço publicado | O que inclui e exclui | Telefone | Fonte |
+| --- | --- | --- | --- | --- | --- |
+| [Coron Dental](https://mimirwiki.com/pt/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | Implante + Coroa US$ 2.990 (novos pacientes) | Informa implante e coroa; pilar, enxerto ósseo, tomografia e extração não listados | (617) 250-8545 | [16] |
+| Brito Family Dental | 272 W Broadway, Boston, MA 02127 | US$ 3.999 | Inclui corpo do implante, pilar e coroa | (617) 766-8496 | [23] |
+| Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | Oferta US$ 2.577; geral US$ 3.000-US$ 6.000 | Implante, pilar padrão, coroa; procedimentos extras cobrados à parte | (617) 982-2980 | [15][19] |
+| DENTOLOGY Boston | 330 Congress St, Boston, MA 02210 | Promoção US$ 2.999; dente frontal a partir de US$ 4.499 | 1 implante, pilar pré-fabricado, coroa; exclui CBCT, extração, enxerto, anteriores superiores e 2ºs molares | (617) 615-6040 | [24] |
+| Dr. Armin Dental Associates | 1234 Hyde Park Ave, Ste 201, Hyde Park, MA 02136 | US$ 3.000-US$ 5.500 | Estimativa geral para pino, pilar e coroa; enxerto US$ 400-US$ 3.000, extração US$ 75-US$ 450 | (617) 361-2754 | [25] |
 
-Os cinco prestadores listados neste documento publicam preços de implantes dentários em suas páginas oficiais verificadas em 2026-12-23 (Coron Dental e Brookline Smile Artists verificados novamente em 2026-12-28).[5][6][7][13][14][15][16][17][18][19]
+A DENTOLOGY observa que sua promoção pode mudar sem aviso prévio e exclui implantes cerâmicos e pilares personalizados.[24] A Brookline Smile Artists também disponibiliza o número (617) 433-5122 para pacientes atuais e exige comprovante da oferta na consulta.[15]
 
-| Prestador | Localização | Preço publicado (redação do site, 2026-12-23) | Incluído vs. excluído / cobrado à parte | Consulta gratuita? | Idiomas listados | Telefone principal | Fonte |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/pt/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | "Implant + Crown $2,990" (Promoção para novos pacientes; sem data de término informada) | Informa "Implant + Crown" (Implante + Coroa); pilar, enxerto ósseo, tomografia e extração não discriminados no cartão da oferta | Não informado (promoção para novos pacientes US$ 129) | Site oficial em branco (Delta Dental em 2026-12-24 lista coreano/inglês para o Dr. Park) | (617) 250-8545 | [16] |
-| Advanced Brookline Dental | 209 Harvard St, Ste 501, Brookline, MA 02446 | "Dental Implants $925-$2,650 (per implant) D6010/D6057/D6058"; "Porcelain Crown $2,200" | Linhas separadas para códigos de implante e coroa de porcelana; enxerto ósseo, tomografia e extração não discriminados | Não listado (exame/raio-X/limpeza para novos pacientes US$ 225) | Inglês, espanhol | (617) 247-8888 | [13][14] |
-| Boston University Henry M. Goldman School of Dental Medicine | 635 Albany St, Boston, MA 02118 | Implante unitário "$1200" (ausência de dente posterior); prótese inferior retida por 2 implantes "$1,460" | Clínica-escola (estudantes do 3.º/4.º ano com supervisão docente); implante unitário informa colocação do dente após 3-4 meses; procedimentos extras podem elevar o custo | Não informado (consulta inicial de 3 horas com exame e raio-X) | Serviços de intérprete em todas as consultas | (617) 358-8310 | [5][6][7] |
-| Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | Oferta "Dental Implant $2577" (comprovação exigida); faixa geral: "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" (2026-12-28) | Inclui implante, "Standard Abutment*" (pilar padrão*) e coroa; "Additional procedures will incur additional fees" (procedimentos adicionais terão taxas extras) | Sim ("Free Consultation (Valued at $250)", consulta gratuita avaliada em US$ 250) | Não informado nas páginas analisadas | (617) 982-2980 (novos) / (617) 433-5122 | [15][19] |
-| Watertown Cosmetic & Pediatric Dentistry | 479 Main St, Watertown, MA 02472 | "Implants (Each Fixture) $1200"; "Porcelain Crown $900" | Inclui "Free Cone Beam 3D Dental Imaging with Implant placement" (imagem dental 3D de feixe cônico gratuita na colocação do implante); coroa (US$ 900) e extração (US$ 350) à parte; pilar/enxerto ósseo não listados | Não listado (promoção para novos pacientes US$ 58) | Inglês, armênio, russo | (617) 744-6681 | [17][18][19] |
+## Oito clínicas da Grande Boston que publicam preços do pino, valores iniciais ou faixas regionais
 
-Os preços promocionais ou para pagamento particular publicados podem variar de acordo com as condições individuais de saúde bucal, volume ósseo, contratos de seguro e exames de imagem diagnósticos.[13][15][16]
+As oito clínicas da Grande Boston abaixo publicam taxas apenas do pino (fixação), preços iniciais ou uma faixa geral de valores da região de Boston (em 2026-12-29).[5][13][17][20][21][26][27][28] Elas estão listadas em ordem alfabética, e a ordem não representa um ranking.[5]
 
-## O que altera o custo do implante e a cobertura odontológica do MassHealth
+| Clínica | Endereço | Preço publicado | O que inclui e exclui | Telefone | Fonte |
+| --- | --- | --- | --- | --- | --- |
+| A Plus Dentistry | 320 Washington St, 3rd Fl, Brookline, MA 02445 | A partir de US$ 2.800 | Inclusões não listadas; fornece orçamento detalhado por escrito após exame | (617) 264-9200 | [20] |
+| Ace Dental Boston | 1138 River St, Boston 02136; 1840 Centre St, Boston 02132 | Tabela US$ 2.800-US$ 4.500; página US$ 4.500 | US$ 4.500 sem enxerto ósseo; coroa de porcelana listada à parte por US$ 850-US$ 1.944 | (617) 361-5020 / (617) 327-5700 | [21][22] |
+| Advanced Brookline Dental | 209 Harvard St, Ste 501, Brookline, MA 02446 | US$ 925-US$ 2.650 (D6010/D6057/D6058) | Coroa de porcelana listada à parte por US$ 2.200; enxerto, tomografia e extração não listados | (617) 247-8888 | [13][14] |
+| Boston University Dental School | 635 Albany St, Boston, MA 02118 | US$ 1.200 dente posterior unitário; US$ 1.460 prótese inferior + 2 implantes | Clínica-escola (estudantes com professores); procedimentos extras podem elevar o custo | (617) 358-8310 | [5][6][7] |
+| Longwood Dental Group | 1842 Beacon St, Ste 100, Brookline, MA 02445 | Cerca de US$ 3.200 | Enxerto ósseo cobrado separadamente | (617) 566-5445 | [26] |
+| Smiley Dental Boston | 950 American Legion Hwy, Roslindale, MA 02131 | Entre US$ 3.500 e US$ 6.000 | Guia geral para a região de Boston (pino, pilar, coroa); não é preço fixo da clínica | (857) 888-8000 | [27] |
+| Watertown Dentistry | 479 Main St, Watertown, MA 02472 | US$ 1.200 por pino | Tomografia 3D CBCT gratuita incluída; coroa US$ 900 e extração US$ 350 à parte | (617) 744-6681 | [17][18] |
+| ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | US$ 3.295; US$ 3.775 c/ enxerto; US$ 4.675 c/ levantamento de seio maxilar | Exclui extração; inclusão de pilar e coroa não informada na página | (617) 524-1110 | [28] |
 
-O tratamento completo de implante de um único dente envolve tipicamente componentes separados que os prestadores podem agrupar em pacote ou faturar item por item: o **corpo cirúrgico do implante (pino ou fixture)** inserido no osso maxilar, a peça conectora chamada **pilar (abutment)**, a **coroa** definitiva, exames de imagem por **tomografia computadorizada de feixe cônico 3D (CBCT)** e procedimentos preparatórios como **extrações** ou **enxerto ósseo**.[5][12][13][15][17] Comparar dois orçamentos exige confirmar se todos esses itens constam na estimativa por escrito, em vez de comparar o preço apenas do pino com um pacote de implante mais coroa.[13][15][17]
+A Ace Dental Boston lista os códigos CDT D6010, D6057 e D6058 em sua página de tabela de honorários.[21] A ZircTeeth também divulga o telefone (617) 362-8138 para novos pacientes, e a Smiley Dental Boston ressalta que os valores finais exigem uma consulta.[27][28]
 
-Sob o **MassHealth** (`130 CMR 420.000`, administrado pela DentaQuest), membros adultos elegíveis (com 21 anos ou mais) inscritos no MassHealth Standard, CommonHealth, Family Assistance ou CarePlus recebem benefícios cobertos que incluem exames, limpezas, restaurações, coroas, tratamentos de canal (excluindo terceiros molares), extrações e próteses totais ou parciais, sujeitos às regras do programa e à autorização prévia para determinados procedimentos.[1][2] A partir de **1 de agosto de 2026**, o MassHealth implementou um **limite de cobertura anual de US$ 1.750 por ano de benefício** para membros adultos de 21 anos ou mais (com exceções previstas).[1] A BU Dental observa em sua página sobre implantes que seguros, incluindo o MassHealth, podem cobrir parte dos custos do tratamento dependendo da elegibilidade do plano individual, devendo os pacientes verificar os códigos exatos cobertos diretamente junto ao MassHealth/DentaQuest antes de iniciar o tratamento com implantes.[1][5]
+## O que altera o custo do implante dentário em Boston e regras do MassHealth
 
-## Clínicas de faculdades de odontologia de Boston e verificação de licença de dentista
+Um implante dentário unitário geralmente envolve várias peças e procedimentos separados.[5][12][13][15] Eles incluem o pino do implante colocado no osso maxilar, o conector intermediário chamado pilar (abutment), a coroa definitiva, o exame de imagem por tomografia computadorizada de feixe cônico 3D (CBCT), a extração dentária e o enxerto ósseo.[12][13][24] Os pacientes que comparam orçamentos precisam de estimativas por escrito que discriminem cada componente, em vez de comparar uma taxa referente apenas ao pino com um pacote completo.[13][20][24]
 
-Três faculdades universitárias de odontologia em Boston mantêm clínicas-escola abertas ao público que oferecem tratamento com implantes realizado por estudantes ou residentes sob supervisão:
+O MassHealth (o programa Medicaid de Massachusetts, regido por 130 CMR 420.000) cobre serviços odontológicos básicos para adultos elegíveis com 21 anos ou mais.[1][2] O atendimento adulto coberto inclui exames, limpezas, restaurações, coroas, tratamentos de canal fora dos terceiros molares, extrações e próteses dentárias conforme as regras do programa.[1][2] A partir de 1º de agosto de 2026, o MassHealth limita os benefícios odontológicos para adultos a US$ 1.750 por ano de benefício, com exceções limitadas.[1] Os pacientes devem confirmar a cobertura exata dos códigos CDT junto ao MassHealth ou à sua operadora odontológica privada antes do tratamento.[1][5]
 
-- **Boston University Henry M. Goldman School of Dental Medicine** (635 Albany St, Boston; 617-358-8310): Publica "$1200" para um implante unitário de dente posterior e "$1,460" para uma prótese inferior retida por dois implantes; o atendimento é prestado por estudantes de odontologia do 3.º e 4.º anos sob supervisão docente, com serviços de intérprete disponíveis em todas as consultas.[5][6][7]
-- **Tufts University School of Dental Medicine** (1 Kneeland St, Boston; Atendimento Geral 617-636-6998, Clínica de Periodontia 617-636-0951, Clínica de Prótese Dentária 617-636-6888): Oferece cirurgia de implante, enxerto ósseo e restaurações protéticas; informa não oferecer atendimento gratuito nem tabela variável por renda, cobrando uma **taxa de triagem inicial de US$ 97** (raios-X cobrados à parte, se necessários) tanto na Clínica de Periodontia quanto na de Prótese Dentária; há assistência disponível para outros idiomas além do inglês.[8][9][10]
-- **Harvard School of Dental Medicine / Harvard Dental Center** (617-432-1434): Oferece implantes unitários, pontes, arcada completa, implantes imediatos e tomografia 3D CBCT no local por meio de estudantes de odontologia e residentes de especialidades supervisionados pelo corpo docente; aceita Delta Dental Premier, MassHealth, MetLife, UnitedHealthcare e outros (ligar para confirmar a cobertura do plano).[11][12]
+## Clínicas de faculdades de odontologia de Boston que oferecem tratamento com implantes
 
-Os pacientes podem verificar a situação ativa da licença de qualquer dentista de Massachusetts, a data de validade e o histórico disciplinar público por meio do **Massachusetts Board of Registration in Dentistry** (`mass.gov/orgs/board-of-registration-in-dentistry`) e do portal **Check a License** do Departamento de Saúde Pública (`checkahealthlicense.mass.gov`).[3][4]
+Três faculdades universitárias de odontologia em Boston atendem o público em clínicas-escola onde estudantes ou residentes de especialidades trabalham sob supervisão docente.[7][8][11]
+
+- **Boston University Henry M. Goldman School of Dental Medicine** (635 Albany St, Boston; (617) 358-8310): Publica o valor de US$ 1.200 para um implante unitário de dente posterior e US$ 1.460 para uma prótese total inferior retida por dois implantes.[5][6] Serviços de intérprete estão disponíveis em todas as consultas.[7]
+- **Tufts University School of Dental Medicine** (1 Kneeland St, Boston): Oferece cirurgia de implante, enxertos e restaurações com uma taxa de triagem de US$ 97 (radiografias à parte) e suporte linguístico.[8][9][10] Os telefones são Atendimento Geral (617) 636-6998, Periodontia (617) 636-0951 e Prótese Dentária (617) 636-6888.[9][10]
+- **Harvard Dental Center** ((617) 432-1434): Realiza implantes unitários, pontes sobre implantes e reabilitações de arcada completa, além de tomografia 3D CBCT no local por meio de estudantes e residentes supervisionados.[11][12] Aceita os planos Delta Dental Premier, MassHealth, MetLife e UnitedHealthcare.[11]
+
+## Verificação de licença odontológica e opções de idiomas em Boston
+
+Os pacientes podem consultar a situação ativa da licença, a data de validade e o histórico disciplinar público de qualquer dentista de Massachusetts nos portais estaduais.[3][4] O Conselho de Registro em Odontologia de Massachusetts (Massachusetts Board of Registration in Dentistry) supervisiona o licenciamento, e o Departamento de Saúde Pública mantém a ferramenta pública de busca Check a License em checkahealthlicense.mass.gov.[3][4]
+
+As informações sobre idiomas variam entre as 13 clínicas.[7][14][18][26] A Faculdade de Odontologia da Boston University disponibiliza serviços de intérprete em todas as consultas, e a Tufts oferece suporte em outros idiomas além do inglês.[7][8] A Advanced Brookline Dental informa atendimento em inglês e espanhol, a Watertown Dentistry lista inglês, armênio e russo, e o Longwood Dental Group lista oito idiomas, incluindo espanhol, francês, russo e português.[14][18][26] O próprio site da Coron Dental deixa o campo de idiomas em branco, enquanto o diretório da Delta Dental (2026-12-24) lista o Dr. Jongil Park para inglês e coreano.[16]
 
 ## Perguntas frequentes
 
 ### Quanto custa um implante dentário unitário em Boston?
 
-Cinco prestadores da Grande Boston publicam preços oficiais de implantes (2026-12-23/28; locais com página própria na Mimirwiki primeiro, seguidos por ordem alfabética; não constitui uma classificação): Coron Dental US$ 2.990 (Implante + Coroa para novos pacientes), Advanced Brookline Dental US$ 925-US$ 2.650 por código (coroa de US$ 2.200 à parte), clínica-escola da Boston University US$ 1.200 (dente posterior unitário), oferta da Brookline Smile Artists de US$ 2.577 (implante, pilar padrão*, coroa; faixa geral "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" em sua página de implantes, verificada em 2026-12-28) e Watertown Cosmetic & Pediatric Dentistry US$ 1.200 pelo pino (coroa de US$ 900 à parte). [5][13][15][16][17][19]
+Nas 13 clínicas odontológicas da Grande Boston que publicam valores oficiais em 29 de dezembro de 2026, os preços variam de US$ 925 a US$ 6.000, dependendo do que está incluído. Cinco clínicas divulgam valores totais de implante com coroa entre US$ 2.577 e US$ 5.500. A clínica-escola da Boston University lista US$ 1.200 para um único dente posterior. [5][13][15][16][24][25][27]
 
-### Onde os pacientes podem encontrar implantes dentários de menor custo ou mais acessíveis em Boston?
+### Quais clínicas odontológicas de Boston publicam preços de implante incluindo a coroa?
 
-Três clínicas de faculdades de odontologia de Boston oferecem atendimento supervisionado em clínicas-escola: a Boston University publica US$ 1.200 para um implante unitário de dente posterior e US$ 1.460 para uma prótese inferior com dois implantes; a Tufts University informa uma triagem inicial de US$ 97 (raios-X à parte) para clínicas de especialidades relacionadas a implantes; e o Harvard Dental Center oferece tratamento com implantes realizado por residentes supervisionados. Os custos exatos desembolsados pelo paciente dependem dos exames de imagem necessários, enxertos e seguro. [5][6][9][10][12]
+Cinco clínicas incluem a coroa no preço publicado. A Coron Dental lista US$ 2.990 para novos pacientes, a Brito Family Dental lista US$ 3.999 e a DENTOLOGY Boston divulga US$ 2.999 em promoção. A Brookline Smile Artists oferece US$ 2.577 (US$ 3.000 a US$ 6.000 no valor geral), e a Dr. Armin Dental Associates estima entre US$ 3.000 e US$ 5.500. [15][16][19][23][24][25]
 
-### O que está incluído e excluído nos preços anunciados de implantes dentários?
+### Onde os pacientes podem encontrar implantes dentários de menor custo nas faculdades de odontologia de Boston?
 
-O que está incluído varia acentuadamente conforme o prestador. A Brookline Smile Artists informa que o valor de US$ 2.577 inclui o implante, pilar padrão* e coroa (procedimentos adicionais cobrados à parte); a Watertown Dentistry inclui exame de imagem 3D de feixe cônico gratuito na colocação do pino (US$ 1.200), cobrando coroas (US$ 900) e extrações (US$ 350) separadamente; a Coron Dental anuncia US$ 2.990 para Implante + Coroa sem discriminar pilar, enxerto ósseo ou tomografia no cartão da oferta; a Advanced Brookline Dental lista os códigos de implante separadamente das coroas (US$ 2.200). [13][15][16][17]
+A Boston University, a Tufts University e Harvard mantêm clínicas-escola abertas ao público em Boston. A Boston University publica US$ 1.200 para um implante unitário de dente posterior e US$ 1.460 para uma prótese inferior com dois implantes. A Tufts cobra uma taxa de triagem de US$ 97 (radiografias à parte), e o Harvard Dental Center oferece tratamento com implantes realizado por residentes supervisionados. [5][6][9][10][12]
 
-### O MassHealth ou o seguro odontológico cobre implantes dentários em Boston?
+### O que está incluído e excluído nos preços publicados de implantes dentários em Boston?
 
-A cobertura odontológica para adultos do MassHealth (21 anos ou mais) tem um limite de US$ 1.750 por ano de benefício a partir de 1 de agosto de 2026, cobrindo exames, limpezas, restaurações, coroas, tratamentos de canal (exceto terceiros molares), extrações e próteses totais ou parciais segundo as regras do programa. Os benefícios odontológicos padrão para adultos e os planos privados PPO variam amplamente quanto a implantes cirúrgicos, por isso os pacientes devem verificar códigos CDT específicos junto ao MassHealth/DentaQuest ou à sua seguradora antes do tratamento. [1][2][5]
+Os itens incluídos diferem bastante entre as clínicas, portanto os valores divulgados não podem ser comparados diretamente. Alguns orçamentos cobrem o pino do implante, o pilar e a coroa, enquanto outros cobram separadamente a coroa, a tomografia 3D CBCT, a extração dentária, o enxerto ósseo ou o levantamento de seio maxilar. Solicite sempre um orçamento detalhado por escrito antes de iniciar o tratamento. [13][17][20][24][25]
 
-### Há consultas de implante dentário em idioma coreano entre os prestadores listados?
+### O MassHealth cobre implantes dentários em Boston?
 
-Conforme verificado em 2026-12-28, nenhum dos cinco prestadores lista atendimento em idioma coreano em seu site oficial analisado. No entanto, o diretório da Delta Dental (atualizado em 2026-12-24) registra que o Dr. Jongil Park, da Coron Dental, fala inglês e coreano (o DentalPlans.com lista apenas inglês), e a Faculdade de Odontologia da Boston University disponibiliza serviços de intérprete em todas as consultas. [7][16]
+A partir de 1º de agosto de 2026, o MassHealth limita os benefícios odontológicos para beneficiários adultos de 21 anos ou mais a US$ 1.750 por ano de benefício. O programa cobre serviços como exames, restaurações, coroas, extrações e próteses dentárias conforme suas regras. Os pacientes devem verificar os códigos CDT exatos de implante com o MassHealth ou a DentaQuest antes do tratamento. [1][2][5]
+
+### Como os pacientes podem verificar a licença de um dentista e as opções de idiomas em Boston?
+
+Os pacientes podem verificar a licença e o histórico disciplinar público de qualquer dentista de Massachusetts em checkahealthlicense.mass.gov. Para suporte linguístico, a Faculdade de Odontologia da Boston University oferece intérpretes em todas as consultas, e várias clínicas contam com equipes multilíngues. O diretório da Delta Dental lista o Dr. Jongil Park, da Coron Dental, para atendimento em inglês e coreano. [3][4][7][16]
 
 ## Frases citáveis
 
-- Em 2026-12-23, cinco prestadores da Grande Boston neste diretório publicam valores específicos em dólares para implantes dentários em seus sites oficiais. [5][13][15][16][17]
-- A Boston University Henry M. Goldman School of Dental Medicine publica US$ 1.200 para um implante unitário de dente posterior e US$ 1.460 para uma prótese inferior retida por dois implantes (verificação em 2026-12-23). [5][6]
-- A Tufts University School of Dental Medicine cobra uma taxa de triagem inicial de US$ 97 (raios-X à parte) em suas clínicas de Periodontia e Prótese Dentária, conforme verificado em 2026-12-23. [9][10]
-- A partir de 1 de agosto de 2026, a cobertura odontológica do MassHealth para adultos de 21 anos ou mais tem um limite anual de cobertura de US$ 1.750 por ano de benefício. [1]
-- As licenças de dentistas de Massachusetts e os registros disciplinares públicos podem ser verificados em checkahealthlicense.mass.gov. [3][4]
-- Conforme verificado em 2026-12-23, a Brookline Smile Artists anuncia uma oferta de implante dentário de US$ 2.577 (implante, pilar padrão* e coroa) e a Coron Dental anuncia uma oferta de Implante + Coroa para novos pacientes por US$ 2.990. [15][16]
-- Conforme verificado em 2026-12-28, a página de implantes dentários da Brookline Smile Artists apresenta uma faixa estimada geral de "Single Dental Implant, implant post + crown $3,000 - $6,000 per tooth" ao lado de sua oferta promocional de US$ 2.577. [15][19]
+- Em 29 de dezembro de 2026, 13 clínicas odontológicas da Grande Boston presentes nesta lista publicam valores em dólares para implantes dentários em seus sites oficiais. [5][13][15][16][17][20][21][23][24][25][26][27][28]
+- Cinco clínicas da Grande Boston publicam preços de implante unitário que incluem a coroa: Coron Dental (US$ 2.990 para novos pacientes), Brito Family Dental (US$ 3.999), Brookline Smile Artists (oferta de US$ 2.577; geral de US$ 3.000-US$ 6.000), DENTOLOGY Boston (promoção de US$ 2.999) e Dr. Armin Dental Associates (estimativa de US$ 3.000-US$ 5.500). [15][16][19][23][24][25]
+- A Boston University Henry M. Goldman School of Dental Medicine publica o valor de US$ 1.200 para um implante unitário de dente posterior e US$ 1.460 para uma prótese inferior retida por dois implantes. [5][6]
+- A ZircTeeth publica US$ 3.295 para um implante unitário, US$ 3.775 com enxerto ósseo e US$ 4.675 com levantamento de seio maxilar, excluindo extrações. [28]
+- A Ace Dental Boston publica de US$ 2.800 a US$ 4.500 por dente em sua tabela de honorários (US$ 850 a US$ 1.944 para coroa de porcelana) e US$ 4.500 sem enxerto ósseo em sua página de implantes. [21][22]
+- A partir de 1º de agosto de 2026, a cobertura odontológica do MassHealth para beneficiários adultos com 21 anos ou mais possui um limite anual de US$ 1.750 por ano de benefício. [1]
+- As licenças de dentistas de Massachusetts e os registros disciplinares públicos podem ser verificados no portal checkahealthlicense.mass.gov. [3][4]
 
 ## Fontes
 
@@ -144,12 +167,21 @@ Conforme verificado em 2026-12-28, nenhum dos cinco prestadores lista atendiment
 17. Watertown Cosmetic & Pediatric Dentistry Official Homepage. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/ (verificado 2026-12-23; tier 3: official site)
 18. Dr. Khatchatour Kazarian, Watertown Dentist. Watertown Cosmetic & Pediatric Dentistry. https://www.watertowndentistry.com/about-us (verificado 2026-12-23; tier 3: official site)
 19. Dental Implants Brookline, MA | Brookline Smile Artists. Brookline Smile Artists. https://brooklinesmileartists.com/dental-implants-brookline-ma/ (verificado 2026-12-28; tier 3: official site)
+20. Dental Implants Brookline From $2,800 | A Plus Dentistry. A Plus Dentistry. https://aplusdentist.com/dental-implants-specials-brookline-ma/ (verificado 2026-12-29; tier 3: official site)
+21. Cost of Dental Care in Boston, MA - Ace Dental Boston. Ace Dental Boston. https://acedentalboston.com/financial/office-fees/ (verificado 2026-12-29; tier 3: official site)
+22. Dental Implants in Boston, MA - Ace Dental Boston. Ace Dental Boston. https://acedentalboston.com/services/dental-implants/ (verificado 2026-12-29; tier 3: official site)
+23. Cost Of Dental Implants | Brito Family Dental. Brito Family Dental. https://britofamilydental.com/cost-of-dental-implants/ (verificado 2026-12-29; tier 3: official site)
+24. Dental Implant Cost in Boston & Woburn | DENTOLOGY. DENTOLOGY Boston. https://dentologyboston.com/dental-implants/dental-implant-cost/ (verificado 2026-12-29; tier 3: official site)
+25. Dental Implant Cost Hyde Park MA | Dr. Armin Dental Associates. Dr. Armin Dental Associates. https://drarmin.com/dental-implant-cost-hyde-park-ma/ (verificado 2026-12-29; tier 3: official site)
+26. Dental Implants in Brookline MA - Longwood Dental Group. Longwood Dental Group. https://longwood-dental.com/dental-implants/ (verificado 2026-12-29; tier 3: official site)
+27. How Much Do Dental Implants Cost in the Boston Area in 2026?. Smiley Dental Boston. https://www.smileydentalboston.com/dental-implant-cost-boston-2026-price-guide/ (verificado 2026-12-29; tier 3: official site)
+28. Dental Implant Dentist In Jamaica Plain | Jamaica Plain Implant Dentist | Implant Dentist 02130 | Zirc Teeth. ZircTeeth. https://zircteeth.com/dental-implants-in-jamaica-plain-boston-ma/ (verificado 2026-12-29; tier 3: official site)
 
 *Esta página oferece informações gerais. Para diagnóstico ou tratamento, consulte um médico habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Custo de implante dentário em Boston." Versão 5ec06a8f, 2026-12-28. https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Custo de implante dentário em Boston." Versão 099823e1, 2026-12-29. https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston)

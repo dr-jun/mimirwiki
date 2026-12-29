@@ -1,13 +1,13 @@
 ---
 title: "Tax accountants in Seoul that file inheritance tax returns"
-subtitle: "Public directory of 20 tax accounting offices, tax firms, and accounting firms in Seoul, published fees, overseas-heir services, and NTS filing rules"
+subtitle: "16 fee tables, 29 offices"
 canonical_url: https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul
 language: en
 page_class: anchor
-revision_sha256: 8e6db5fc6ffcbf41aece909fec79592282b6ce98d8595c0752ee2313791a8829
-date_modified: 2026-12-25
+revision_sha256: ef06a6b9b9953cc5daaba1df479f18449b452cd80568d9968d71bb182dc2aa70
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 43
+source_count: 52
 alternates:
   md: https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul.md
   txt: https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul.txt
@@ -31,131 +31,178 @@ translations:
 
 # Tax accountants in Seoul that file inheritance tax returns
 
-> As of 2026-12-25, 7 of the 20 Seoul firms publish numerical inheritance tax filing fees: Kim & Jung (ex-VAT, from KRW 3,000,000 for <1B), Divel (ex-VAT, from KRW 1,500,000 for <=500M), Moneytree (ex-VAT, from KRW 2,000,000 for <=500M), Tax Accounting Taek (ex-VAT, simple from KRW 2,000,000 / general from KRW 3,000,000), Songjung (VAT unstated, from KRW 4,000,000 for <1B), Eeho (ex-VAT, from KRW 3,000,000 for <1B), and Hankyung (VAT unstated, KRW 500,000 + 0.2% over 100M + 0.1% over 1B). Paid consult fees are published by Haeon (KRW 300,000, credited) and Taek (30 min from KRW 100,000). Eight firms explicitly handle overseas or non-resident heirs.
+> Sixteen Seoul tax offices publish numerical inheritance tax filing fees (as of 2026-12-29). For a KRW 1.5 billion estate, published schedules calculate to KRW 2,500,000 to KRW 6,000,000. The lowest calculated fees at KRW 1.5 billion are Belight at KRW 2,500,000, Divel at KRW 3,300,000, Hankyung at KRW 3,800,000, and Yeonwoo at KRW 3,900,000. Many offices bill VAT and formal tax audits separately. The statutory deadline is 6 months from month-end, or 9 months if the decedent or an heir lives abroad.
 
-This document lists 20 tax offices, tax firms, and accounting firms in Seoul in alphabetical order, not ranked, whose official websites and fee-guide PDF were opened on 2026-12-25 to verify addresses, official phone numbers (including 010 numbers listed as main consultation lines), representatives, inheritance services, published fees, and consultation channels. Under Korean law, inheritance tax returns are due within 6 months from the end of the month of death (9 months if the decedent or an heir resides abroad), and timely filing earns a 3% tax credit.
+Tax accountants and accounting firms in Seoul file Korean inheritance tax returns for estates based on asset value and case complexity. As of 2026-12-29, 16 Seoul offices publish their filing fees in numbers. Under Korean law, returns are due within 6 months from the end of the month of death, or 9 months if the decedent or an heir resides abroad. Filing on time earns a 3% tax credit.
 
 **Also known as:** 서울에서 상속세 신고를 맡는 세무사, Seoul inheritance tax accountant, Seoul inheritance tax filing fee
 
 ## Key facts
 
-- **Firms listed:** 20 in Seoul (alphabetical) (as of 2026-12-25) [6]
-- **Numerical filing fees:** 7 firms (starting 1.5M - 4.0M KRW) (as of 2026-12-25) [9]
-- **Paid consult fees:** Haeon 300,000 / Taek 100,000+ KRW (as of 2026-12-25) [28]
-- **Overseas/non-resident:** 8 firms (incl. Seojin, Songjung, Tax Guide) (as of 2026-12-25) [40]
+- **Offices publishing fees:** 16 Seoul offices (as of 2026-12-29) (as of 2026-12-29) [45]
+- **KRW 1.5B estate fee range:** KRW 2,500,000 to KRW 6,000,000 (calculated) (as of 2026-12-29) [50]
+- **Total Seoul contacts:** 29 offices across Seoul (as of 2026-12-29) [44]
+- **Overseas-heir offices:** 9 offices (incl. Hyunyoung, Seojin, Tax Guide) (as of 2026-12-29) [52]
 - **Filing deadline:** 6 months from month-end (9 if abroad) [1]
-- **Credit & lookup:** 3% credit / KACPTA (kacpta.or.kr) (as of 2026-12-25) [5]
+- **Timely credit & registry:** 3% credit / KACPTA (kacpta.or.kr) (as of 2026-12-25) [5]
 
 ## Basic facts
 
 - **Location:** Seoul Metropolitan City [6]
-- **Firms listed:** 20 (verified on official sites/PDF) (as of 2026-12-25) [6]
-- **Checked date:** 2026-12-25 [6]
-- **Filing fee published:** 7 firms (Kim & Jung, Divel, Moneytree, Taek, Songjung, Eeho, Hankyung) (as of 2026-12-25) [31]
-- **Overseas/non-resident:** 8 firms (3D, Selim, Seoul Tax, Seojin, Haeon, Songjung, Yeil, Tax Guide) (as of 2026-12-25) [18]
+- **Offices listed:** 29 offices in Seoul (as of 2026-12-29) [44]
+- **Checked date:** 2026-12-29 (20 earlier offices: 2026-12-25) [45]
+- **Published filing fees:** 16 offices (KRW 2.5M-6.0M at KRW 1.5B) (as of 2026-12-29) [45]
+- **Overseas/non-resident:** 9 offices (as of 2026-12-29) [52]
 - **Filing deadline:** 6 months / 9 months if abroad [3]
-- **Tax office:** Decedent's domicile (main domestic asset if abroad) [2]
+- **Competent tax office:** Decedent's domicile (main Korean asset if abroad) [2]
 - **Filing credit:** 3% of calculated tax (Art. 69) [3]
-- **Registry statute:** Certified Tax Accountant Act Art. 6 & 16-4 (MOEF) [4]
+- **Registry statute:** Certified Tax Accountant Act Art. 6 & 16-4 [4]
 
-## Directory of 20 inheritance tax firms in Seoul (alphabetical)
+## Inheritance tax filing fees by estate size (16 Seoul offices)
 
-The table lists 20 Seoul offices verified directly on official websites on 2026-12-25.[6][7][9][12][14][15][17][18][20][22][25][28][30][32][34][35][37][38][40][42] Full bracketed fee schedules appear in the next section.
+All tables in this guide are listed in alphabetical order, which is not a ranking or recommendation.[6] Every figure below is calculated from each office's published fee bracket table (as of 2026-12-29).[7][9][25][31][32][38][42][44][45][46][47][48][49][50][51][52] Amounts labeled "From" indicate a published starting fee rather than a fixed total.[31][46][52]
 
-| Firm | Representative(s) | Seoul address | Phone | Inheritance work | Published fee (summary) | Consultation | Sources |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 3D Sangsok (DS Tax Accounting) (3D상속) | Park Doo-soon, Hwang Sun-woong | Rm 1301, 6 Wiryeseong-daero, Songpa-gu | 02-6368-0521 | Filing, division planning, audits, overseas/non-resident filings | Not published | Web, phone (wkdays 09:00-18:00) | [6] |
-| Ando Tax Accounting (안도세무회계) | Seo Yeon-woo | Rm 202, 22 Songpa-daero 20-gil, Songpa-gu | 02-2039-3122 | Assets/debts, pre-death withdrawals, valuation, filing | Filing unlisted (free if opened; pre-gift paid) | Phone, 1:1 web booking | [34] |
-| Daseung Tax Firm (세무법인 다승) | Kim Jae-hyung, Choi Jun-soo | Rm 809-811, 130 Seonyu-ro, Yeongdeungpo-gu | 02-2135-7080 | Planning, filing, business succession, audits/appeals | Not published | Phone, web | [17] |
-| Dasol Tax Firm (세무법인 다솔) | Ahn Soo-nam, Ahn Won-yong | 4F, 16 Teheran-ro 70-gil, Gangnam-gu | 02-550-2000 | Filing, valuation/division, installments/in-kind, audits | Filing unlisted (free CPA/tax & lawyer consult if opened) | Phone, web | [15][16] |
-| Divel Inheritance Tax Center (디벨 상속세센터) | Kim Jin-gyu, Kim Hyun-joo | 5F, 522 Nonhyeon-ro, Gangnam-gu | 02-332-7124 | Asset search/valuation, prior gifts, filing, inquiries | Filing published (ex-VAT): from 1,500,000 (<=500M); 1st consult free if opened | Phone, KakaoTalk, Naver booking | [9][10][11] |
-| Eeho Tax Accounting (이호세무회계) | Lee Hyun-jong | Bldg B Rm 813, 1024 Cheonho-daero, Gangdong-gu | 010-9413-1937 | Valuation, deductions, division, installments, inquiries | Filing published (ex-VAT): from 3,000,000 (<1B; 30B+ custom) | Phone (daily), KakaoTalk, Naver | [38][39] |
-| Ewha Tax Firm (세무법인 이화) | Choi Beom-jin et al. | 3F, 21 Nonhyeon-ro 86-gil, Gangnam-gu | 02-6959-0621 | Filing, spouse deduction, installments, audits (2+ review) | Not published | Phone, web | [20][21] |
-| Haeon Tax Accounting Office (세무회계사무소 해온) | Jang Hyun-min | 3F, 26 Beobwon-ro 3-gil, Seocho-gu | 02-2039-1571 | Filing, audits, emigration/int'l tax, residency status | CPA consult 300,000 (credited); fee table text absent | Web (overseas separate), phone | [28][29] |
-| Hankyung Tax Accounting (한경세무회계) | Jung Young-rok, Kim Min-jung | 3F, 32 Seonyudong 1-ro, Yeongdeungpo-gu | 02-3667-4243 | Valuation, division comparison, filing (remote ok) | Filing published: 500,000 + 0.2% (>100M) + 0.1% (>1B) (VAT unstated) | Phone (wkdays 09:00-18:00), KakaoTalk | [42][43] |
-| Iroom Tax Firm Seoul Branch (이룸세무법인 서울지점) | Lee Gi-gun, Kim Young-taek | 14 Mokdongdong-ro 10-gil, Yangcheon-gu | 02-2654-3225 | Capital gains, inheritance/gift filing, audits | Not published | Phone, KakaoTalk | [37] |
-| Kim & Jung Tax Group Inheritance Center (김&정세무그룹 상속전담센터) | Jung Ji-hoon | Bldg A Rm 403, 371-28 Gasan-dong, Geumcheon-gu | 02-6953-1768 | Filing, post-filing inquiries, tax audits | Filing published (ex-VAT): from 3,000,000 (<1B; 30B+ custom) | Web, phone | [7][8] |
-| Moneytree Tax Accounting (세무회계 머니트리) | Song Jin-hyung | Rm 713/714, 118 Seongsui-ro, Seongdong-gu | 02-2039-3294 | Valuation, deductions, filing, post-filing inquiries | Filing published (ex-VAT): from 2,000,000 (<=500M); consult paid | Visit, phone (wkdays 10:00-18:00), KakaoTalk | [25][26][27] |
-| Selim Tax Firm (세림세무법인) | Kim Chang-jin et al. | 488 Siheung-daero, Geumcheon-gu | 02-854-2100 | Inheritance/gift filings, international tax | Filing unlisted (consult fee may apply) | Web booking, phone | [12][13] |
-| Seojin Tax Firm (세무법인 서진) | Lee Ryong-kwon | Rm 501, 750 Gukhoe-daero, Yeongdeungpo-gu | 010-9171-2732 | Non-resident inheritance/CGT, remittances, POA | Unlisted (written quote after doc review) | Phone, KakaoTalk (daily 09:00-22:00) | [18][19] |
-| Seoul Tax Group (세무그룹 서울택스) | Jang Jun-hwa | Rm 102, 302 Gwangnaru-ro, Seongdong-gu | 02-6280-0285, 010-4763-0285 | Inheritance, gift, CGT, non-resident filings | Not published | Phone, KakaoTalk channel, web | [14] |
-| Songjung Accounting Corp. Inheritance & Gift Center (송정회계법인 상속증여센터) | Lee Woo-yong | Rm 1102, 347 Seocho-daero, Seocho-gu | 02-2039-6149 | Filing, succession, residency, overseas foreign-national heirs | 10-min free; from 4,000,000 (<1B; VAT unstated) | Phone (10-min free), web | [32][33] |
-| Tax Accounting Taek (세무회계택) | Kim Tae-hyung | Rm 1313, 200 Wangsan-ro, Dongdaemun-gu | 02-6952-6357 | Pre-estimates, filing, refund claims, audits | Filing published (ex-VAT, PDF): simple 2,000,000+, gen 3,000,000+; consult 100,000+ | Phone, visit, KakaoTalk, web | [30][31] |
-| Tax Guide Tax Accounting Office (택스가이드 세무회계사무소) | Park Dong-guk | Rm 612, 32 63-ro, Yeongdeungpo-gu | 02-846-3398 | Residency, overseas heirs (9-mo), tax rep, funds source | Not published | Phone, KakaoTalk, web (KO/EN/ZH) | [40][41] |
-| Teheran Tax Firm (세무법인 테헤란) | Seo Hyuk-jin | 5F, 418 Teheran-ro, Gangnam-gu | 1668-5710 | Filing, valuation/gifts, remote e-filing, appeals | Basic consult free (fee agreed first) | Phone, web (nationwide remote) | [22][23][24] |
-| Yeil Tax Firm (예일세무법인) | Lim Seung-hwan et al. | 3F, 313 Teheran-ro, Gangnam-gu (+5 Seoul branches) | 02-2188-8100, 02-3012-0255 | Inheritance/gift, business succession, foreign tax credit | Filing unlisted (bookkeeping free; inheritance paid) | Phone (wkdays 09:00-18:00), KakaoTalk, web | [35][36] |
+| Office | District | KRW 800M | KRW 1.5B | KRW 2.5B | VAT | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Belight Tax Firm Inheritance Center (세무법인 비라이트 상속전문센터) | Seocho-gu | KRW 1,500,000 | KRW 2,500,000 | KRW 4,350,000 | Unstated | [45] |
+| Connect Tax Accounting (커넥트 세무회계) | Mapo-gu | KRW 2,600,000 | KRW 4,250,000 | KRW 6,500,000 | Excluded | [51] |
+| Divel Inheritance Tax Center (디벨 상속세센터) | Gangnam-gu | KRW 2,200,000 | KRW 3,300,000 | KRW 5,400,000 | Excluded | [9] |
+| Eeho Tax Accounting (이호세무회계) | Gangdong-gu | KRW 3,000,000 | KRW 4,000,000 | KRW 5,750,000 | Excluded | [38] |
+| Hankyung Tax Accounting (한경세무회계) | Yeongdeungpo-gu | KRW 1,900,000 | KRW 3,800,000 | KRW 6,800,000 | Unstated | [42][43] |
+| Hyunyoung Tax Accounting (현영세무회계) | Mapo-gu | From KRW 1,650,000 (simple from 1,100,000) | Brackets unlisted | Brackets unlisted | Included | [52] |
+| Kim & Jung Tax Group Inheritance Center (김&정세무그룹 상속전담센터) | Geumcheon-gu | KRW 3,000,000 | KRW 4,000,000 | KRW 5,750,000 | Excluded | [7] |
+| Kim Woo-young Tax Accountant (세무사 김우영) | Eunpyeong-gu | KRW 2,400,000 | KRW 4,500,000 | KRW 7,500,000 | Unstated | [48] |
+| Moneytree Tax Accounting (세무회계 머니트리) | Seongdong-gu | KRW 2,600,000 | KRW 4,250,000 | KRW 6,500,000 | Excluded | [25][26] |
+| Sangsoktok / Shinseung Tax Firm (상속톡, 신승세무법인) | Gangnam-gu | KRW 2,500,000 | KRW 4,000,000 | KRW 6,500,000 | Excluded | [44] |
+| Songjung Accounting Corp. Inheritance & Gift Center (송정회계법인 상속증여센터) | Seocho-gu | From KRW 4,000,000 | Unlisted | Unlisted | Unstated | [32] |
+| Songwoo Tax Firm Bangbae Branch (세무법인 송우 방배지점) | Seocho-gu | From KRW 2,400,000 | From KRW 4,500,000 | From KRW 7,500,000 | Unstated | [46] |
+| Tax Accounting Bon (세무회계본) | Songpa-gu | KRW 2,600,000 | KRW 4,250,000 | KRW 6,500,000 | Excluded | [49] |
+| Tax Accounting Taek (세무회계택) | Dongdaemun-gu | From KRW 3,000,000 | From KRW 4,500,000 | From KRW 7,500,000 | Excluded | [31] |
+| Wontax Tax Accounting (원택스 세무회계) | Songpa-gu | KRW 3,200,000 | KRW 6,000,000 | KRW 10,000,000 | Excluded | [50] |
+| Yeonwoo Tax Firm Yeongdeungpo HQ (세무법인 연우 영등포본부) | Yeongdeungpo-gu | KRW 2,600,000 | KRW 3,900,000 | KRW 5,600,000 | Excluded | [47] |
 
-## Detailed filing fees (7 firms) and consultation fee disclosures
+Final quotes depend on asset types, prior gifts, appraisals, and whether VAT and tax audits are billed separately.[9][45][51]
 
-Seven firms publish numerical inheritance tax filing fees; 5 specify VAT excluded, and 2 (Songjung, Hankyung) do not state VAT basis.
+## How each office structures filing and consultation fees
 
-- **Divel Inheritance Tax Center (02-332-7124, ex-VAT)**: Fixed upfront on gross estate with no post-filing surcharge: <=500M KRW 1,500,000; <=1B 2,200,000; <=1.5B 3,300,000; <=2B 4,400,000; <=3B 4,400,000 + 0.2% over 2B; <=5B 6,400,000 + 0.15% over 3B; >5B negotiated. First consult free if inheritance already opened. Field audits, appraisals, judicial scrivener, unlisted shares, and business-succession deductions separate.[9][10][11]
-- **Eeho Tax Accounting (010-9413-1937, ex-VAT)**: Gross estate incl. prior gifts; KRW 1,000,000 retainer included (covers filing, inquiries, consults): <1B 3,000,000; 1B-2B 3,000,000 + 0.2% over 1B (1.5B = 4,000,000); 2B-3B 5,000,000 + 0.15% over 2B; 3B-5B 6,500,000 + 0.1% over 3B; 5B-10B 8,500,000 + 0.09% over 5B; 10B-20B 13,000,000 + 0.08% over 10B; 20B-30B 21,000,000 + 0.07% over 20B; 30B+ negotiated. Scrivener, appraisal, audits separate.[38][39]
-- **Hankyung Tax Accounting (02-3667-4243, VAT basis unstated)**: Base KRW 500,000 + 0.2% over 100M + 0.1% over 1B (examples: 700M = 1,700,000; 1B = 2,300,000). Detailed reviews quoted after consult, billed upon agreement.[42][43]
-- **Kim & Jung Tax Group Inheritance Center (02-6953-1768, ex-VAT)**: KRW 1,000,000 retainer included, settled on gross estate post-filing: <1B 3,000,000; 1B-2B 3,000,000 + 0.2% over 1B; 2B-3B 5,000,000 + 0.15% over 2B; 3B-5B 7,000,000 + 0.1% over 3B; 5B-10B 9,000,000 + 0.09% over 5B; 10B-20B 13,500,000 + 0.08% over 10B; 20B-30B 21,500,000 + 0.07% over 20B; 30B+ negotiated. Written inquiries included; formal audits (district office <=5B: 3,000,000-5,000,000; NTS >=5B: 5,000,000-20,000,000), registration, appraisals separate.[7][8]
-- **Moneytree Tax Accounting (02-2039-3294, ex-VAT)**: <=500M 2,000,000; 500M-1B 2,000,000 + 0.2% over 500M (1B = 3,000,000); 1B-2B 3,000,000 + 0.25% over 1B (2B = 5,500,000); 2B-3B 5,500,000 + 0.2% over 2B (3B = 7,500,000); 3B-5B 7,500,000 + 0.15% over 3B (5B = 10,500,000); 5B-10B 10,500,000 + 0.1% over 5B. Property-tax consults are paid.[25][26][27]
-- **Songjung Accounting Corp. Inheritance & Gift Center (02-2039-6149, VAT basis unstated)**: 10-min free consult. Taxable estate <1B from KRW 4,000,000 (>1B tiered, 50% retainer settled upon finalization). Audits separate (30% discount if filed with firm).[32][33]
-- **Tax Accounting Taek (02-6952-6357, ex-VAT, V6 PDF 2026-11-25)**: Simple filing from KRW 2,000,000 (<=1B, no bank check or real-estate appraisal); general filing from KRW 3,000,000 (>1B from 0.3%; bank check, prior gifts, unlisted shares, multiple heirs negotiated); pre-calculation from KRW 200,000 (fully credited); consult 30 min from KRW 100,000 (pre-doc review from KRW 200,000); audit response from KRW 1,500,000. Per PDF, bookkeeping clients receive a 20% discount on transfer, inheritance, and gift services.[30][31]
+Each office publishes its own bracket table and consultation terms, as follows.
 
-Consultation-only and free-consult disclosures:
+**Sangsoktok / Shinseung Tax Firm (상속톡, 신승세무법인)** charges KRW 1,500,000 up to KRW 300M and KRW 2,000,000 up to KRW 500M. Estates up to KRW 1B cost KRW 2,500,000, and higher tiers add 0.3% (1B-2B), 0.2% (2B-3B), 0.15% (3B-5B), and 0.1% (5B-10B), excluding VAT. Contact: 1899-9533, 14F Yeoksam Bldg, 114 Teheran-ro, Gangnam-gu (Rep. Byun Ki-young).[44]
 
-- **Haeon Tax Accounting Office (02-2039-1571)**: CPA consult KRW 300,000 (fully credited toward filing or audit fee). Filing/audit table text is absent from the page body.[28][29]
-- **Free or conditional status**: Divel, Dasol (tax & lawyer), and Ando (free if inheritance already opened; Ando charges for pre-gift/succession); Teheran (basic free); Songjung (10-min free); Yeil (bookkeeping free; inheritance paid); Selim (consult fee may apply).[9][12][15][23][32][34][35]
+**Belight Tax Firm Inheritance Center (세무법인 비라이트 상속전문센터)** charges KRW 1,500,000 below KRW 1B and KRW 2,000,000 plus 0.1% from KRW 1B to 2B. Higher tiers run KRW 4,000,000 plus 0.07% (2B-3B), KRW 8,000,000 plus 0.05% (3B-5B), KRW 10,000,000 plus 0.03% (5B-10B), and KRW 30,000,000 plus 0.01% (10B+). Consultations cost KRW 110,000 or KRW 550,000 (credited if hired), while audit attendance (from KRW 3,000,000), registration, and appraisals are separate. Contact: 02-6956-0483, 2F RM Bldg, 63-6 Seochojungang-ro, Seocho-gu.[45]
 
-## 8 Seoul firms serving overseas-resident and non-resident heirs
+**Songwoo Tax Firm Bangbae Branch (세무법인 송우 방배지점)** starts at 0.3% of the estate value and includes initial post-filing tax audit response. Consultations are paid. Contact: 02-6954-0958, Rm 605 Donghwa Bldg, 10 Bangbaecheon-ro, Seocho-gu (Rep. Kim Hyung-joon).[46]
 
-When either the decedent or an heir resides abroad, the inheritance tax return deadline extends to **9 months** from the end of the month of death (Inheritance and Gift Tax Act Art. 67).[1][3] Eight of the 20 Seoul firms explicitly state overseas, non-resident, or international tax work on their official sites.
+**Yeonwoo Tax Firm Yeongdeungpo HQ (세무법인 연우 영등포본부)** charges KRW 2,000,000 up to KRW 500M, excluding VAT. Higher tiers add 0.2% (500M-1B), 0.18% (1B-2B), 0.16% (2B-3B), 0.15% (3B-5B), and 0.1% (5B-10B). Inquiry replies are included, while formal audits cost KRW 3,000,000 (under KRW 5B) or KRW 5,000,000 (KRW 5B+) separately. First consultation is KRW 50,000 (credited if hired); phone 02-2038-4265, Rm 1705 IS Biz Tower, 26 Yangpyeong-ro 21-gil, Yeongdeungpo-gu (Rep. Kwon Woo-hyuk).[47]
 
-- **3D Sangsok (DS Tax Accounting) (02-6368-0521)**: Korean inheritance/gift filings and cross-border planning for overseas permanent residents and foreign-citizen non-residents.[6]
-- **Haeon Tax Accounting Office (02-2039-1571)**: Emigration/international tax, residency determinations, domestic asset management (separate overseas client booking).[28][29]
-- **Selim Tax Firm (02-854-2100)**: Inheritance/gift filings and international tax support.[12][13]
-- **Seojin Tax Firm (010-9171-2732)**: Non-resident inheritance/CGT, overseas-Korean asset repatriation, funds-source/sale certificates, remote POA filing (KakaoTalk daily 09:00-22:00).[18][19]
-- **Seoul Tax Group (02-6280-0285, 010-4763-0285)**: Inheritance, gift, CGT, and non-resident tax filings.[14]
-- **Songjung Accounting Corp. Inheritance & Gift Center (02-2039-6149)**: Residency determinations and remote filings for overseas foreign-national heirs.[32][33]
-- **Tax Guide Tax Accounting Office (02-846-3398)**: Residency determinations, non-resident decedents, 9-month deadline management for overseas heirs, tax representative guidance, remittance source inquiries (KO/EN/ZH pages).[40][41]
-- **Yeil Tax Firm (02-2188-8100, 02-3012-0255)**: Inheritance/gift returns and foreign tax credits on overseas equities.[35][36]
+**Kim Woo-young Tax Accountant (세무사 김우영)** charges 0.3% of the estate at KRW 500M or more, or 0.5% with tax audit representation. Estates between KRW 400M and KRW 500M cost KRW 1,500,000. Simple estates with clear assets and debts cost KRW 500,000 up to KRW 300M, or KRW 1,000,000 up to KRW 400M. Contact: 070-7341-3048, 3F, 738 Tongil-ro, Eunpyeong-gu.[48]
 
-## Deadlines, competent tax office, tax credit, and credential lookup
+**Tax Accounting Bon (세무회계본)** lists KRW 2,000,000 up to KRW 500M, KRW 3,000,000 at KRW 1B, and KRW 5,500,000 at KRW 2B (VAT excluded). Higher tiers are KRW 7,500,000 at KRW 3B, KRW 10,500,000 at KRW 5B, and KRW 15,500,000 at KRW 10B. Complex cases carry a 25% to 50% surcharge, and consultation fees are credited if hired. Contact: 02-597-5830, Rm 505, 5F Jamsil Le-el Arcade, 329 Olympic-ro, Songpa-gu (Rep. Chun Ah-reum).[49]
 
-Key rules from the National Tax Service (NTS), the Inheritance and Gift Tax Act, and the Certified Tax Accountant Act:
+**Wontax Tax Accounting (원택스 세무회계)** charges KRW 1,500,000 below KRW 500M and 0.4% of gross estate at KRW 500M or above, excluding VAT. Tax audit representation costs 0.2% separately, and a 1-hour consultation is KRW 100,000 (refunded if hired). Contact: 02-555-9107, 4F Yuin Bldg, 32 Olympic-ro 32-gil, Songpa-gu (Rep. Choi Joo-hee).[50]
 
-- **Filing deadline (Art. 67)**: Within **6 months** from the end of the month of death, or **9 months** if the decedent or an heir resides abroad.[1][3]
-- **Competent tax office (Art. 6)**: File at the tax office covering the decedent's domicile, or the location of the main domestic inherited asset if death occurred abroad.[2][3]
-- **3% timely-filing credit (Art. 69)**: Filing by the statutory deadline grants a **3%** credit on calculated tax (after specified deferrals and credits).[2][3]
-- **Registry check (Certified Tax Accountant Act Art. 2, 6, 16-4, 17)**: Tax accountants and tax firms must register with the Ministry of Economy and Finance (재정경제부). Users can look up registered professionals via **Find a Tax Accountant** on the **KACPTA (`kacpta.or.kr`)** homepage.[4][5]
+**Connect Tax Accounting (커넥트 세무회계)** lists KRW 1,500,000 up to KRW 300M, KRW 2,000,000 up to KRW 500M, and KRW 3,000,000 at KRW 1B (VAT excluded). Higher tiers are KRW 5,500,000 at KRW 2B, KRW 7,500,000 at KRW 3B, and KRW 10,500,000 at KRW 5B. Document inquiries are included, formal audits, appraisals, and registration are separate, and the first consultation is free. Contact: 02-6949-6396, 3F, 41 Donggyo-ro 23-gil, Mapo-gu (Rep. Lim Ji-won).[51]
+
+**Hyunyoung Tax Accounting (현영세무회계)** starts filing fees at KRW 1,650,000 and simple filings at KRW 1,100,000, with VAT included. The initial phone consultation is free, and the office handles non-resident inheritance filings. Contact: 02-6941-1332, 4F, 30 Donggyo-ro 15-gil, Mapo-gu (Reps. Shin Hyun-seob, Lee Eun-young).[52]
+
+Kim & Jung (02-6953-1768) and Eeho (010-9413-1937) both start at KRW 3,000,000 below KRW 1B plus 0.2% over KRW 1B, excluding VAT.[7][8][38][39] Divel (02-332-7124) sets upfront tiers from KRW 1,500,000, and Moneytree (02-2039-3294) starts at KRW 2,000,000, both excluding VAT.[9][25]
+
+Tax Accounting Taek (02-6952-6357, PDF) starts at KRW 2,000,000 simple or KRW 3,000,000 general (0.3%+ over KRW 1B), excluding VAT.[31] Songjung (02-2039-6149) starts at KRW 4,000,000 under KRW 1B, and Hankyung (02-3667-4243) uses KRW 500,000 plus 0.2% over KRW 100M plus 0.1% over KRW 1B.[32][42][43] Haeon (02-2039-1571) lists a KRW 300,000 consultation fee credited if hired.[28]
+
+## Contacts for 29 inheritance tax offices in Seoul
+
+The directory below lists 29 Seoul offices with addresses, phone numbers (including mobile numbers listed as official main lines), and overseas-heir service notes.[6][44]
+
+| Office | District and address | Phone | Overseas heirs | Source |
+| --- | --- | --- | --- | --- |
+| 3D Sangsok (DS Tax Accounting) (3D상속) | Songpa-gu, Rm 1301, 6 Wiryeseong-daero | 02-6368-0521 | Yes | [6] |
+| Ando Tax Accounting (안도세무회계) | Songpa-gu, Rm 202, 22 Songpa-daero 20-gil | 02-2039-3122 | Not stated | [34] |
+| Belight Tax Firm Inheritance Center (세무법인 비라이트 상속전문센터) | Seocho-gu, 2F, 63-6 Seochojungang-ro | 02-6956-0483 | Not stated | [45] |
+| Connect Tax Accounting (커넥트 세무회계) | Mapo-gu, 3F, 41 Donggyo-ro 23-gil | 02-6949-6396 | Not stated | [51] |
+| Daseung Tax Firm (세무법인 다승) | Yeongdeungpo-gu, Rm 809-811, 130 Seonyu-ro | 02-2135-7080 | Not stated | [17] |
+| Dasol Tax Firm (세무법인 다솔) | Gangnam-gu, 4F, 16 Teheran-ro 70-gil | 02-550-2000 | Not stated | [15][16] |
+| Divel Inheritance Tax Center (디벨 상속세센터) | Gangnam-gu, 5F, 522 Nonhyeon-ro | 02-332-7124 | Not stated | [9][10][11] |
+| Eeho Tax Accounting (이호세무회계) | Gangdong-gu, Bldg B Rm 813, 1024 Cheonho-daero | 010-9413-1937 | Not stated | [38][39] |
+| Ewha Tax Firm (세무법인 이화) | Gangnam-gu, 3F, 21 Nonhyeon-ro 86-gil | 02-6959-0621 | Not stated | [20][21] |
+| Haeon Tax Accounting Office (세무회계사무소 해온) | Seocho-gu, 3F, 26 Beobwon-ro 3-gil | 02-2039-1571 | Yes | [28][29] |
+| Hankyung Tax Accounting (한경세무회계) | Yeongdeungpo-gu, 3F, 32 Seonyudong 1-ro | 02-3667-4243 | Not stated | [42][43] |
+| Hyunyoung Tax Accounting (현영세무회계) | Mapo-gu, 4F, 30 Donggyo-ro 15-gil | 02-6941-1332 | Yes | [52] |
+| Iroom Tax Firm Seoul Branch (이룸세무법인 서울지점) | Yangcheon-gu, 14 Mokdongdong-ro 10-gil | 02-2654-3225 | Not stated | [37] |
+| Kim & Jung Tax Group Inheritance Center (김&정세무그룹 상속전담센터) | Geumcheon-gu, Bldg A Rm 403, 371-28 Gasan-dong | 02-6953-1768 | Not stated | [7][8] |
+| Kim Woo-young Tax Accountant (세무사 김우영) | Eunpyeong-gu, 3F, 738 Tongil-ro | 070-7341-3048 | Not stated | [48] |
+| Moneytree Tax Accounting (세무회계 머니트리) | Seongdong-gu, Rm 713-714, 118 Seongsui-ro | 02-2039-3294 | Not stated | [25][26][27] |
+| Sangsoktok / Shinseung Tax Firm (상속톡, 신승세무법인) | Gangnam-gu, 14F, 114 Teheran-ro | 1899-9533 | Not stated | [44] |
+| Selim Tax Firm (세림세무법인) | Geumcheon-gu, 488 Siheung-daero | 02-854-2100 | Yes | [12][13] |
+| Seojin Tax Firm (세무법인 서진) | Yeongdeungpo-gu, Rm 501, 750 Gukhoe-daero | 010-9171-2732 | Yes | [18][19] |
+| Seoul Tax Group (세무그룹 서울택스) | Seongdong-gu, Rm 102, 302 Gwangnaru-ro | 02-6280-0285, 010-4763-0285 | Yes | [14] |
+| Songjung Accounting Corp. Inheritance & Gift Center (송정회계법인 상속증여센터) | Seocho-gu, Rm 1102, 347 Seocho-daero | 02-2039-6149 | Yes | [32][33] |
+| Songwoo Tax Firm Bangbae Branch (세무법인 송우 방배지점) | Seocho-gu, Rm 605, 10 Bangbaecheon-ro | 02-6954-0958 | Not stated | [46] |
+| Tax Accounting Bon (세무회계본) | Songpa-gu, Rm 505, 5F, 329 Olympic-ro | 02-597-5830 | Not stated | [49] |
+| Tax Accounting Taek (세무회계택) | Dongdaemun-gu, Rm 1313, 200 Wangsan-ro | 02-6952-6357 | Not stated | [30][31] |
+| Tax Guide Tax Accounting Office (택스가이드 세무회계사무소) | Yeongdeungpo-gu, Rm 612, 32 63-ro | 02-846-3398 | Yes | [40][41] |
+| Teheran Tax Firm (세무법인 테헤란) | Gangnam-gu, 5F, 418 Teheran-ro | 1668-5710 | Not stated | [22][23][24] |
+| Wontax Tax Accounting (원택스 세무회계) | Songpa-gu, 4F, 32 Olympic-ro 32-gil | 02-555-9107 | Not stated | [50] |
+| Yeil Tax Firm (예일세무법인) | Gangnam-gu, 3F, 313 Teheran-ro (+5 Seoul branches) | 02-2188-8100, 02-3012-0255 | Yes | [35][36] |
+| Yeonwoo Tax Firm Yeongdeungpo HQ (세무법인 연우 영등포본부) | Yeongdeungpo-gu, Rm 1705, 26 Yangpyeong-ro 21-gil | 02-2038-4265 | Not stated | [47] |
+
+## Nine Seoul offices serving heirs living abroad
+
+When the decedent or an heir resides outside Korea, the filing deadline extends to 9 months from the end of the month of death.[1][3] Nine offices in this directory state that they handle overseas, non-resident, or cross-border inheritance filings.
+
+- **3D Sangsok (DS Tax Accounting)** (02-6368-0521): Korean inheritance and gift filings for overseas permanent residents and foreign-citizen non-residents.[6]
+- **Haeon Tax Accounting Office** (02-2039-1571): Emigration and international tax, residency determinations, and separate overseas booking.[28][29]
+- **Hyunyoung Tax Accounting** (02-6941-1332): Non-resident inheritance tax filings with free initial phone consultations.[52]
+- **Selim Tax Firm** (02-854-2100): Inheritance and gift tax filings alongside international tax support.[12][13]
+- **Seojin Tax Firm** (010-9171-2732): Non-resident inheritance, asset repatriation, funds-source certificates, and remote power-of-attorney filings.[18][19]
+- **Seoul Tax Group** (02-6280-0285, 010-4763-0285): Inheritance, gift, capital gains, and non-resident tax filings.[14]
+- **Songjung Accounting Corp. Inheritance & Gift Center** (02-2039-6149): Residency reviews and remote filings for foreign-national heirs abroad.[32][33]
+- **Tax Guide Tax Accounting Office** (02-846-3398): Residency status, 9-month deadline tracking, tax representatives, and Korean, English, and Chinese pages.[40][41]
+- **Yeil Tax Firm** (02-2188-8100, 02-3012-0255): Inheritance returns and foreign tax credit work for overseas holdings.[35][36]
+
+## Filing deadlines, tax office jurisdiction, and credential checks
+
+Korean statutory rules from the National Tax Service, the Inheritance and Gift Tax Act, and the Certified Tax Accountant Act apply to every filing.
+
+- **Filing deadline**: File and pay within 6 months from the end of the month of death, or 9 months if the decedent or an heir resides abroad (Art. 67).[1][3]
+- **Competent tax office**: Submit the return to the tax office covering the decedent's Korean domicile, or the location of the main Korean asset if death occurred abroad (Art. 6).[2][3]
+- **Timely-filing credit**: Filing within the statutory deadline earns a 3% credit on calculated tax (Art. 69).[2][3]
+- **Credential lookup**: Tax accountants and tax firms register with the Ministry of Economy and Finance (Art. 6, 16-4) and can be verified on the KACPTA homepage at kacpta.or.kr.[4][5]
 
 ## Frequently asked questions
 
-### Which tax accountants in Seoul publish numerical inheritance tax filing fees?
+### How much does inheritance tax filing cost in Seoul?
 
-Seven firms as of 2026-12-25: ex-VAT brackets at Kim & Jung (from KRW 3,000,000 for <1B), Divel (from KRW 1,500,000 for <=500M), Moneytree (from KRW 2,000,000 for <=500M), Tax Accounting Taek (simple from KRW 2,000,000, general from KRW 3,000,000, 20% bookkeeping-client discount), and Eeho (from KRW 3,000,000 for <1B); VAT basis unstated at Songjung (from KRW 4,000,000 for <1B) and Hankyung (KRW 500,000 + 0.2% over 100M + 0.1% over 1B). [7][9][25][31][32][38][42]
+Among 16 Seoul offices publishing numerical fees as of 2026-12-29, calculated fees for a KRW 1.5 billion estate range from KRW 2,500,000 to KRW 6,000,000. For a KRW 800 million estate, fees range from KRW 1,500,000 to KRW 4,000,000+. VAT, appraisals, registration, and formal tax audits are often billed separately. [7][9][32][45][50]
 
-### Which Seoul firms disclose consultation fees or free initial consultations?
+### Which tax accountants in Seoul publish inheritance tax filing fees?
 
-Paid consultation fees are disclosed by Haeon (CPA consult KRW 300,000, fully credited toward filing/audit) and Tax Accounting Taek (30-min from KRW 100,000, pre-doc review from KRW 200,000, pre-calc from KRW 200,000). Divel, Dasol, and Ando offer free consults if inheritance already opened (Ando charges for pre-gift/succession); Teheran offers free basic consults; Songjung offers 10 minutes free. Yeil offers free bookkeeping consults only (inheritance paid); Moneytree charges; Selim notes fees may apply. [9][12][15][23][25][28][31][32][34][35]
+Sixteen Seoul offices in this directory publish numerical filing fees. The first eight alphabetically are Belight, Connect, Divel, Eeho, Hankyung, Hyunyoung, Kim & Jung, and Kim Woo-young. The other eight are Moneytree, Sangsoktok (Shinseung), Songjung, Songwoo Bangbae, Tax Accounting Bon, Tax Accounting Taek, Wontax, and Yeonwoo Yeongdeungpo HQ. [7][9][25][31][32][38][42][44][45][46][47][48][49][50][51][52]
 
-### What are the phone numbers for these 20 inheritance tax firms in Seoul?
+### Which Seoul tax office has the lowest published fee for a KRW 1.5 billion estate?
 
-3D Sangsok 02-6368-0521, Ando 02-2039-3122, Daseung 02-2135-7080, Dasol 02-550-2000, Divel 02-332-7124, Eeho 010-9413-1937, Ewha 02-6959-0621, Haeon 02-2039-1571, Hankyung 02-3667-4243, Iroom Seoul 02-2654-3225, Kim & Jung 02-6953-1768, Moneytree 02-2039-3294, Selim 02-854-2100, Seojin 010-9171-2732, Seoul Tax 02-6280-0285 / 010-4763-0285, Songjung 02-2039-6149, Taek 02-6952-6357, Tax Guide 02-846-3398, Teheran 1668-5710, and Yeil 02-2188-8100 / 02-3012-0255. [6][7][9][12][14][15][17][18][20][22][25][28][30][32][34][35][37][38][40][42]
+Based on published bracket schedules as of 2026-12-29, Belight Tax Firm Inheritance Center calculates to KRW 2,500,000 (VAT unstated). Next are Divel at KRW 3,300,000 (ex-VAT), Hankyung at KRW 3,800,000 (VAT unstated), and Yeonwoo Yeongdeungpo HQ at KRW 3,900,000 (ex-VAT). [9][42][45][47]
 
-### Which Seoul tax accountants handle overseas-resident or non-resident heirs?
+### Does an inheritance tax filing fee include tax audit representation?
 
-Eight firms explicitly state overseas, non-resident, or international tax work: 3D Sangsok (02-6368-0521), Haeon (02-2039-1571), Selim (02-854-2100), Seojin (010-9171-2732), Seoul Tax (02-6280-0285, 010-4763-0285), Songjung (02-2039-6149), Tax Guide (02-846-3398, KO/EN/ZH pages), and Yeil (02-2188-8100, 02-3012-0255). [6][12][14][18][28][32][35][40]
+In most offices, routine tax-office inquiry replies are included, while formal tax audit representation is billed separately. Examples include KRW 3,000,000 to KRW 5,000,000 at Yeonwoo or 0.2% at Wontax. Songwoo Bangbae states that initial audit response is included, and Kim Woo-young offers a bundled 0.5% rate. [45][46][47][48][50][51]
 
-### What are the inheritance tax deadline, filing credit, and verification portal?
+### Can heirs living abroad hire a Seoul tax accountant for inheritance tax filing?
 
-Under Art. 67 of the Inheritance and Gift Tax Act, returns are due within 6 months from the end of the month of death (9 months if the decedent or an heir resides abroad), and timely filing earns a 3% credit under Art. 69. Registered tax accountants (MOEF registry under Certified Tax Accountant Act Art. 6) can be checked on KACPTA's homepage (kacpta.or.kr). [1][2][3][4][5]
+Yes. Nine Seoul offices in this directory handle overseas-resident, non-resident, or cross-border inheritance filings. They are 3D Sangsok, Haeon, Hyunyoung, Selim, Seojin, Seoul Tax Group, Songjung, Tax Guide, and Yeil. When the decedent or an heir lives abroad, the filing deadline extends to 9 months. [1][6][12][14][18][28][32][35][40][52]
+
+### What is the deadline to file inheritance tax in South Korea?
+
+Under Article 67 of the Inheritance and Gift Tax Act, the return is due within 6 months from the end of the month of death. If either the decedent or an heir resides outside Korea, the deadline extends to 9 months. Filing on time grants a 3% tax credit under Article 69. [1][2][3]
 
 ## Quotable sentences
 
-- Twenty Seoul tax offices, tax firms, and accounting firms were verified on official websites on 2026-12-25 for this directory. [6][7][9][12][14][15][17][18][20][22][25][28][30][32][34][35][37][38][40][42]
-- Seven firms publish numerical inheritance tax filing fees (Kim & Jung, Divel, Moneytree, Tax Accounting Taek, Songjung, Eeho, and Hankyung). [7][9][25][31][32][38][42]
-- Tax Accounting Taek's 2026-11-25 V6 PDF lists simple filing from KRW 2,000,000, general filing from KRW 3,000,000, 30-min consults from KRW 100,000 (ex-VAT), and a 20% discount for bookkeeping clients. [31]
-- Haeon Tax Accounting Office publishes a KRW 300,000 CPA consultation fee, fully credited toward filing or audit fees. [28]
-- Eight Seoul firms explicitly handle overseas-resident, non-resident, or international tax work (3D Sangsok, Selim, Seoul Tax, Seojin, Haeon, Songjung, Yeil, and Tax Guide). [6][12][14][18][28][32][35][40]
-- The inheritance tax filing deadline is 6 months from the end of the month of death, or 9 months if the decedent or an heir resides abroad (Art. 67). [1][3]
-- Timely filing earns a 3% tax credit (Art. 69), and returns go to the tax office covering the decedent's domicile (or main domestic asset if death occurred abroad). [2][3]
-- Tax accountants and tax firms must register with the Ministry of Economy and Finance under Art. 6 and 16-4 and may be checked on KACPTA (kacpta.or.kr). [4][5]
+- As of 2026-12-29, 16 Seoul tax and accounting offices in this directory publish numerical inheritance tax filing fees, and contacts are listed for 29 offices. [6][44][45][46][47][48][49][50][51][52]
+- For a KRW 1.5 billion estate, calculated filing fees across the 14 bracket-disclosing offices range from KRW 2,500,000 (Belight) to KRW 6,000,000 (Wontax). [45][50]
+- At KRW 1.5 billion, the four lowest calculated published fees are Belight (KRW 2,500,000), Divel (KRW 3,300,000), Hankyung (KRW 3,800,000), and Yeonwoo Yeongdeungpo HQ (KRW 3,900,000). [9][42][45][47]
+- Hyunyoung Tax Accounting publishes VAT-included starting fees from KRW 1,650,000 (simple from KRW 1,100,000) and handles non-resident inheritance filings. [52]
+- Nine Seoul offices in this directory state overseas-resident, non-resident, or international inheritance tax work. [6][12][14][18][28][32][35][40][52]
+- Korean inheritance tax returns are due within 6 months from the end of the month of death, or 9 months if the decedent or an heir resides abroad, with a 3% timely-filing credit. [1][2][3]
+- Registered Korean tax accountants and tax firms can be verified through the KACPTA homepage (kacpta.or.kr). [4][5]
 
 ## Sources
 
@@ -202,12 +249,21 @@ Under Art. 67 of the Inheritance and Gift Tax Act, returns are due within 6 mont
 41. 택스가이드 세무회계사무소 공식 홈페이지. 택스가이드 세무회계사무소. https://krtaxguide.com/ (checked 2026-12-25; tier 3: official site)
 42. 상속세 신고 대리 | 한경세무회계. 한경세무회계. https://www.protax.co.kr/service/inheritance-tax-filing/ (checked 2026-12-25; tier 3: official site)
 43. 보수 안내 | 한경세무회계. 한경세무회계. https://www.protax.co.kr/plan (checked 2026-12-25; tier 3: official site)
+44. 상속톡 | 강남 상속세 신고 전문 – 신승세무법인. 신승세무법인. https://www.taxtok.kr/tax_inheritance/ (checked 2026-12-29; tier 3: official site)
+45. 세무법인 비라이트 상속전문센터 | 상속세 신고·세무조사 대응 전문. 세무법인 비라이트 상속전문센터. https://tkdthr.com/ (checked 2026-12-29; tier 3: official site)
+46. 상속세 | 방배동 세무사 김형준 직접 상담 | 방배동 상속세 전문 세무사 김형준. 세무법인 송우 방배지점. https://songwootax.com/services/inheritance-tax (checked 2026-12-29; tier 3: official site)
+47. 상속·증여 상담 | 세무법인 연우 영등포본부. 세무법인 연우 영등포본부. https://www.yeonwootax.com/inheritance/ (checked 2026-12-29; tier 3: official site)
+48. 은평구 상속세 상담·신고｜세무사 김우영. 세무사 김우영. https://www.taxkwy.co.kr/inheritance (checked 2026-12-29; tier 3: official site)
+49. 서비스 및 요금 | 잠실 세무사 세무회계본. 세무회계본. https://taxbon.com/fees/ (checked 2026-12-29; tier 3: official site)
+50. 원택스 세무회계 | 대표님의 세금, 원택스가 책임집니다. 원택스 세무회계. https://www.wontax.kr/ (checked 2026-12-29; tier 3: official site)
+51. 상속세 세무사 상담, 비용과 신고 절차 | 커넥트 세무회계. 커넥트 세무회계. https://taxfirm.co.kr/inheritance (checked 2026-12-29; tier 3: official site)
+52. 현영세무회계 | 마포 서교동 상속세·세무조사 전문 세무사. 현영세무회계. https://hyunyoungtax.com/ (checked 2026-12-29; tier 3: official site)
 
 *This page provides general information. For financial, tax or investment decisions, consult a professional.*
 
 ## Cite this page
 
-Mimirwiki. "Tax accountants in Seoul that file inheritance tax returns." Version 8e6db5fc, 2026-12-25. https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Tax accountants in Seoul that file inheritance tax returns." Version ef06a6b9, 2026-12-29. https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul)

@@ -1,13 +1,13 @@
 ---
-title: "Coût de la construction résidentielle à Boston"
-subtitle: "Tarifs publiés au pied carré de 12 entrepreneurs du Grand Boston, 3 références au coût total du projet et règles contractuelles du Massachusetts"
+title: "Coût de construction résidentielle à Boston"
+subtitle: "Prix au pied carré de 16 constructeurs"
 canonical_url: https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston
 language: fr
 page_class: anchor
-revision_sha256: a9bedbd75e472bc5500cad4fb74fed01baef583190397743336767d519a6851c
-date_modified: 2026-12-24
+revision_sha256: 72eb9ca733deaebe06eb9f3510d4d1f95625d383e5b37e6f9749ec471630d0d2
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 34
+source_count: 41
 alternates:
   md: https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston.md
   txt: https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston.txt
@@ -29,136 +29,142 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston](https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston)
 
-# Coût de la construction résidentielle à Boston
+# Coût de construction résidentielle à Boston
 
-> Parmi les 12 entrepreneurs du Grand Boston publiant des tarifs au pied carré (vérifiés le 2026-12-24), les fourchettes publiées par type de projet sont les suivantes : construction neuve de $275-$325/sq ft (immeuble de 3 logements, hors terrain) à $500-$1,000/sq ft (sur mesure) ; agrandissements de $100-$300/sq ft à $1,200+/sq ft (avec des écarts internes relevés pour Aureli, North Heritage et Schlickmann) ; rénovations complètes (gut) de $150/sq ft (début simple) à $600+/sq ft (structurel ou haut de gamme). En vertu de M.G.L. c. 142A §2, un contrat écrit est obligatoire au-delà de $1,000 et l'acompte est plafonné au plus élevé d'un tiers du prix du contrat ou du coût réel des matériaux sur commande spéciale.
+> Dans le Grand Boston, les prix publiés pour les maisons neuves sur mesure vont de 350 $ à plus de 1 200 $ le pied carré (au 29 décembre 2026). Les tarifs de départ les plus bas sont proposés par North Heritage à 350 $, puis par Walsh Brothers, Boston Construct, Group Design Build et Longfellow à 400 $. Winter Group et Bradford débutent à 450 $. Abacus indique 275 $ à 325 $ pour un immeuble à trois logements. Les agrandissements coûtent généralement de 150 $ à 650 $ le pied carré, et les rénovations intégrales débutent entre 150 $ et 500 $. Les constructeurs précisant leurs exclusions n'incluent pas le terrain.
 
-Les coûts de construction résidentielle dans le Grand Boston varient fortement selon l'ampleur des travaux, si bien que la construction neuve, les agrandissements et les rénovations complètes (gut renovations) doivent être comparés séparément. Le 2026-12-24, ce document a vérifié 12 entrepreneurs du Grand Boston publiant leurs propres tarifs au pied carré (sq ft) sur leurs sites officiels, ainsi que 3 entrepreneurs publiant des fourchettes de coût total pour des rénovations globales, des agrandissements, des terrasses de toit, des cuisines et des salles de bains. Les chiffres publiés reflètent les fourchettes prévisionnelles ou les projets passés de chaque entrepreneur et sont présentés par ordre alphabétique, sans classement ni recommandation. Cette page résume également les règles du Massachusetts sur les contrats résidentiels, les plafonds d'acompte, les exemptions d'enregistrement, la licence de superviseur de chantier (CSL) et l'outil de recherche HIC.
+Le coût de construction résidentielle à Boston dépend de la nature des travaux : maison neuve, agrandissement ou rénovation intégrale (gut renovation). Au 29 décembre 2026, seize constructeurs du Grand Boston publient des prix de construction au pied carré, et trois autres publient des budgets globaux par projet. Les prix varient selon les permis, la conception, l'aménagement du terrain et les finitions. Le chapitre 142A des lois générales du Massachusetts (Massachusetts General Laws Chapter 142A) fixe également les règles relatives aux contrats écrits, au plafonnement des acomptes et à la vérification de l'enregistrement des entrepreneurs.
 
-**Aussi connu sous le nom de:** Home construction cost in Boston, Coût de construction de maison à Boston, Coût d'agrandissement résidentiel Grand Boston
+**Aussi connu sous le nom de:** Coût de construction d'une maison à Boston, Coût d'agrandissement résidentiel au pied carré à Boston, 보스턴의 주택 공사 비용
 
 ## Faits clés
 
-- **Entrepreneurs au sq ft recensés:** 12 entrepreneurs (ordre alphabétique) (au 2026-12-24) [8]
-- **Entrepreneurs au coût total recensés:** 3 entrepreneurs (tableau séparé) (au 2026-12-24) [30]
-- **Construction neuve (publiée):** $275-$325/sf (3 logements) à $500-$1,000/sf (sur mesure) (au 2026-12-24) [18]
-- **Seuil du contrat écrit:** Plus de $1,000 (M.G.L. c. 142A §2) [1]
-- **Plafond d'acompte:** Plus élevé d'un tiers du total ou du coût des matériaux sur commande [1]
-- **Plafond du Guaranty Fund HIC:** Jusqu'à $25,000 (au 2026-12-24) [4]
+- **Constructeurs au pi² répertoriés:** 16 constructeurs du Grand Boston (au 2026-12-29) (au 2026-12-29) [40]
+- **Fourchette maison neuve sur mesure:** 350 $ à 1 200 $+ par pi² (au 2026-12-29) [38]
+- **Agrandissements / rénovations intégrales:** 150 $-650 $ courant / 150 $-800 $ rénovation intégrale (au 2026-12-29) [13]
+- **Seuil de contrat écrit:** Plus de 1 000 $ (M.G.L. c. 142A §2) [1]
+- **Plafond d'acompte:** Le plus élevé entre 1/3 du total ou matériaux sur commande [1]
+- **Plafond du fonds de garantie HIC:** Jusqu'à 25 000 $ (OCABR) (au 2026-12-29) [4]
 
 ## Informations de base
 
 - **Région:** Boston et Grand Boston, MA [8]
-- **Périmètre du tableau 1:** 12 entrepreneurs publiant des tarifs au sq ft (au 2026-12-24) [8]
-- **Périmètre du tableau 2:** 3 entrepreneurs publiant des fourchettes totales par projet (au 2026-12-24) [30]
-- **Date de vérification:** 2026-12-24 [8]
-- **Ordre:** Alphabétique ; sans classement ni recommandation [8]
+- **Constructeurs au pi²:** 16 constructeurs (maisons neuves, agrandissements, rénovation intégrale) (au 2026-12-29) [40]
+- **Constructeurs au budget global:** 3 constructeurs (Colony, DiPierro, Nexus Pro) (au 2026-12-29) [30]
+- **Prix en date du:** 29 décembre 2026 [40]
+- **Départ maison neuve sur mesure:** 350 $ à 600 $+ par pi² (au 2026-12-29) [38]
 - **Loi sur les contrats:** M.G.L. c. 142A §§2, 9, 14 [1]
-- **Plafond d'acompte:** 1/3 du prix du contrat ou coût réel sur commande spéciale [1]
-- **Guaranty Fund:** Jusqu'à $25,000 (OCABR) (au 2026-12-24) [4]
-- **Vérification d'enregistrement:** contractorhub.mass.gov/s/hic-contractor-search (au 2026-12-24) [5]
-- **Règles de licence:** HIC (logement existant 1 à 4 unités occupé par son propriétaire) et CSL (au 2026-12-24) [7]
+- **Plafond d'acompte:** 1/3 du prix du contrat ou coût des commandes spéciales [1]
+- **Fonds de garantie:** Jusqu'à 25 000 $ (OCABR) [4]
+- **Vérification d'enregistrement:** contractorhub.mass.gov/s/hic-contractor-search [5]
+- **Règles de licence:** HIC (1 à 4 logements occupés par le propriétaire) et CSL [7]
 
-## Fourchettes de coût de construction résidentielle par type de projet
+## Coût de construction d'une maison neuve au pied carré (10 constructeurs)
 
-Cette référence recense 15 entrepreneurs du Grand Boston dont les sites officiels publiaient leurs propres tarifs de construction lors de la vérification du 2026-12-24 : 12 publiant des tarifs au pied carré (sq ft) dans le tableau 1 et 3 publiant des fourchettes totales par projet dans le tableau 2.[8][30] Les fourchettes ci-dessous restent séparées par type de projet, car les constructions neuves, les agrandissements et les rénovations complètes impliquent des travaux structurels, techniques et de chantier différents.
+Les tableaux sont présentés par ordre alphabétique, ce qui ne constitue ni un classement ni une recommandation.[8] Dix constructeurs du Grand Boston publient des prix au pied carré pour les maisons neuves au 29 décembre 2026.[8][38][40] Abacus, Bradford, North Heritage et Walsh Brothers précisent que le terrain est facturé séparément.[8][16][38][40]
 
-- **Construction neuve (au sq ft)** : Abacus Builders indique $275-$325/sq ft pour des immeubles de 3 logements (hors acquisition du terrain) ; Bradford Construction Management indique $450-$600+/sq ft pour des maisons sur mesure (hors terrain) ; Boston Construct indique une fourchette de base de $500-$650/sq ft (et $800-$1,200+/sq ft pour le sur mesure de luxe) ; Hawthorn Builders indique $500-$1,000/sq ft pour des maisons sur mesure.[8][15][16][18]
-- **Agrandissements et logements accessoires (ADU) (au sq ft)** : Aureli Construction publie différents montants selon les pages ($100-$300, $170-$350+, $250-$600+ et $400-$550 pour un deuxième étage standard) ; Boston Construct indique $500-$800 en entrée de gamme, $800-$1,200 en milieu de gamme, $1,200+ en haut de gamme et des ADU débutant vers $400 ; Kneeland Construction indique $150-$400 ($300-$700+ pour un deuxième étage) ; North Heritage Construction indique $150-$400 et $200-$400 sur deux pages ; PEGASUS Design-to-Build indique $345-$555 (fondations incluses, projets 2020-2025) et $355-$590 pour des agrandissements de cuisine ; Schlickmann Construction indique $150-$350+ et $300-$650 dans deux articles ; Tinbercraft Construction indique $200-$400.[9][10][11][12][14][19][20][21][22][23][24][26][27][29]
-- **Rénovation complète (gut renovation) et réhabilitation intégrale (au sq ft)** : Beantown Builders indique $150/sq ft pour des rénovations complètes simples et $250-$400/sq ft en général ; Abacus Builders indique $225-$300 par pied carré brut pour des rénovations complètes d'immeubles de 3 logements ; PEGASUS Design-to-Build indique $130-$210/sq ft pour les pièces entourant un agrandissement de cuisine ; Schlickmann Construction indique $150-$250 pour du cosmétique, $250-$400 pour une rénovation complète et $400-$600+ pour des travaux structurels ou haut de gamme ; Sleeping Dog Properties précise que les rénovations complètes de brownstones et maisons de ville à Boston commencent généralement autour de $500/sq ft.[8][13][24][25][28]
+| Constructeur | Zone | Coût par pi² | Inclus et exclus | Téléphone | Source |
+| --- | --- | --- | --- | --- | --- |
+| Abacus Builders & General Contractors | Boston | 275 $-325 $ (triplex) | Terrain exclu ; 4 500-5 500 pi² totalisent 1,24 M$-1,79 M$ | 617-269-1213 | [8] |
+| Boston Construct, LLC | Boston | FAQ ~400 $+ ; Sur mesure 500 $-650 $ ; Luxe 800 $-1 200 $+ | Permis, inspections, aménagement paysager et raccordements exclus | 617-697-1719 | [14][15] |
+| Bradford Construction Management | Est du MA | 450 $-600 $+ | Terrain exclu ; exemple de 2 500 pi² à 1 125 000 $-1 500 000 $+ | 978-945-9771 | [16][17] |
+| Group Design Build | Grand Boston | Environ 400 $-1 200 $ | Fourchette globale de construction ; varie selon l'ampleur, les finitions et le site | Non indiqué | [35] |
+| Hawthorn Builders | Needham | 500 $-1 000 $ | Varie selon le terrain, la complexité, les finitions et la performance | 781-707-6564 | [18] |
+| Longfellow Design Build | Grand Boston, Cape Cod | 400 $-700 $+ | Les projets débutent généralement autour de 500 000 $ | 774-255-1709 | [36][37] |
+| North Heritage Construction | Grand Boston | 350 $-600 $ | Terrain exclu ; 2 500 pi² débute à 875 000 $ | 508-353-2368 | [38] |
+| Sleeping Dog Properties | Boston | Environ 600 $+ (luxe de base) | Augmente selon la menuiserie sur mesure, la mécanique et la complexité des finitions | 617-576-6100 | [39] |
+| Walsh Brothers Builders | Walpole | À partir de 400 $ | Inclut honoraires et travaux de terrain courants ; terrain, conception et démolition en sus ; 2 500 pi² ~1 M$ | 508-326-0290 | [40] |
+| Winter Group LLC | Shrewsbury | À partir de 450 $ | Durée habituelle de construction de 10 à 16 mois | 978-514-2508 | [41] |
 
-Tous les montants publiés sont des fourchettes générales de planification ou des fourchettes de projets antérieurs issues du site de chaque entrepreneur, vérifiées le 2026-12-24, et n'incluent pas l'ingénierie spécifique au site ni les exigences de permis.[8][16][23]
+Walsh Brothers donne l'exemple d'une maison de 3 500 pieds carrés sur un terrain avec bâtiment à démolir débutant vers 2 240 000 $ : 800 000 $ pour le terrain, 40 000 $ pour la démolition et 1 400 000 $ pour la construction.[40] Son guide indique que les terrains du Grand Boston coûtent généralement entre 400 000 $ et 1 500 000 $ et que la démolition varie de 30 000 $ à 50 000 $, tandis que les honoraires d'architecte et les intérêts d'emprunt restent en sus.[40]
 
-## Entrepreneurs publiant des tarifs au pied carré (ordre alphabétique)
+## Coût d'un agrandissement résidentiel au pied carré (7 constructeurs)
 
-Le tableau 1 regroupe les 12 entrepreneurs du Grand Boston qui publiaient des tarifs au pied carré sur leurs propres sites officiels au 2026-12-24.[8][9][13][14][16][18][19][21][23][25][28][29] Les entrées sont classées par ordre alphabétique, les adresses restant vides lorsqu'aucune adresse postale ne figurait sur les pages vérifiées.
+Sept constructeurs du Grand Boston publient des prix au pied carré pour les agrandissements résidentiels et les logements accessoires (ADU, accessory dwelling units) au 29 décembre 2026.[9][14][19][21][23][26][29]
 
-| Entrepreneur | Zone / Adresse | Type de projet | Tarif publié au sq ft (2026-12-24) | Inclusions et exclusions | Téléphone principal | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| Abacus Builders & General Contractors | 190 Old Colony Ave, Boston, MA 02127 | Rénovation complète 3 logements ; construction neuve 3 logements | Rénovation complète : "$225 - $300 per gross square foot"; Neuf : "$275 - $325 per square foot" | Neuf hors acquisition du terrain ; total rénovation complète $750,000-$1,000,000+ (3 logements) ; total neuf $1.24M-$1.79M (4 500-5 500 sq ft) | 617-269-1213 | [8] |
-| Aureli Construction | Medford, MA | Agrandissement ; 2e étage ; rénovation | FAQ : "$100 - $300 per square foot"; Page rénovation : "$170 to $350 per square foot or more"; Page agrandissement (2026-08-01) : "$250 and $600+ per square foot all-in"; 2e étage standard : "$400 to $550 per square foot"* | Des pages distinctes affichent des fourchettes différentes ; 2e étage de luxe affiché à $600-$850+/sq ft | 617-480-6836 | [9][10][11][12] |
-| Beantown Builders | 867 Boylston Street, 5th Floor #1055, Boston, MA 02116 | Rénovation complète (gut) | Typique : "$250-400 a square foot"; Simple : "start at $150" | Dépend de l'état de la maison et de l'ampleur des travaux | (617) 291-8501 | [13] |
-| Boston Construct, LLC | Boston, MA | Agrandissement ; ADU ; construction neuve sur mesure | Agrandissement basique "$500-$800 per sq ft", Milieu de gamme "$800-$1,200 per sq ft", Haut de gamme "$1,200+ per sq ft"; ADU débutant vers "$400 per square foot"; Base neuf sur mesure "$500 - $650 per sq ft" | Neuf sur mesure de luxe affiché à $800-$1,200+/sq ft ; adresse postale absente des pages vérifiées | 617-697-1719 | [14][15] |
-| Bradford Construction Management |  | Construction neuve sur mesure | Fourchette prévisionnelle : "$450-$600+ per square foot" | Hors terrain ("before land") ; exemple de 2 500 sq ft à $1,125,000-$1,500,000+ ; la borne haute ne constitue pas un plafond | 978-945-9771 | [16][17] |
-| Hawthorn Builders | 97 Chapel Street, Suite 3, Needham, MA 02492 | Construction neuve sur mesure | "$500-$1,000 per square foot" | Dépend du terrain, de la complexité, des finitions et des performances | 781-707-6564 | [18] |
-| Kneeland Construction Corporation | 407R Mystic Ave, Suite 34B, Medford, MA 02155 | Agrandissement ; ajout de 2e étage | Agrandissement : "$150 to $400 per square foot"; 2e étage : "$300 to $700+ per square foot" | Plupart des agrandissements cités entre $50,000-$250,000 au total ; 2e étage $120,000-$350,000+ | 781-393-9899 | [19][20] |
-| North Heritage Construction | Greater Boston, MA | Agrandissement | Article du 2026-03-05 : "$150 and $400 per square foot" (milieu de gamme "$250-$325/sq ft"); Page services : "$200 to $400 per square foot"* | La borne basse diffère entre deux pages ($150 contre $200) ; aucune adresse postale affichée | 508-353-2368 | [21][22] |
-| PEGASUS Design-to-Build | 727 Main St, Melrose, MA 02176 | Agrandissement ; extension de cuisine ; rénovation adjacente | Surface ajoutée (150 sq ft+) : "$345-$555"; Extension de cuisine : "$355-$590 per square foot"; Pièces adjacentes : "$130-$210 per square foot" | Fondations incluses ; fondé sur les montants payés pour les projets PEGASUS réalisés en 2020-2025 | 781-662-1593 | [23][24] |
-| Schlickmann Construction | 270 Main St, Suite 3, Stoneham, MA 02180 | Rénovation intégrale ; rénovation complète ; agrandissement | Cosmétique : "$150-$250"; Rénovation complète : "$250-$400"; Structurel / haut de gamme : "$400-$600+"; Agrandissement (2026-05-06) : "$150 to $350+"; Agrandissement (2026-07-13) : "$300 to $650" (majoritairement $350-$500)* | Deux articles sur les agrandissements affichent des fourchettes différentes ; la rénovation complète remplace électricité, plomberie, CVC, isolation et cloisons sèches | (978) 608-3636 | [25][26][27] |
-| Sleeping Dog Properties | 1745 Washington Street, Suite 200, Boston, MA 02118 | Rénovation complète de brownstone et maison de ville | Débute généralement autour de "$500 per square foot" | Augmente avec la menuiserie sur mesure, les installations techniques et l'enveloppe historique | (617) 576-6100 | [28] |
-| Tinbercraft Construction | Medford, MA | Agrandissement (associé à une rénovation) | "Additions add $200-$400 per square foot." | Devis détaillé après visite sur place ; adresse postale non affichée | 857-261-4034 | [29] |
+| Constructeur | Zone | Coût par pi² | Inclus et exclus | Téléphone | Source |
+| --- | --- | --- | --- | --- | --- |
+| Aureli Construction | Medford | FAQ 100 $-300 $ ; Rénovation 170 $-350 $+ ; Guide 250 $-600 $+ ; 2e étage 400 $-550 $ | 2e étage luxe 600 $-850 $+ ; les fourchettes diffèrent selon la page du site | 617-480-6836 | [9][10][11][12] |
+| Boston Construct, LLC | Boston | De base 500 $-800 $ ; Intermédiaire 800 $-1 200 $ ; Haut de gamme 1 200 $+ ; ADU ~400 $+ | L'ADU exclut la mise à niveau électrique et les postes de pompage d'égout | 617-697-1719 | [14] |
+| Kneeland Construction Corporation | Medford | Agrandissement 150 $-400 $ ; 2e étage 300 $-700 $+ | Plupart des agrandissements 50 000 $-250 000 $ ; 2e étage 120 000 $-350 000 $+ | 781-393-9899 | [19][20] |
+| North Heritage Construction | Grand Boston | Blog 150 $-400 $ (moyenne 250 $-325 $) ; Page Services 200 $-400 $ | La limite inférieure diffère entre deux pages du site | 508-353-2368 | [21][22] |
+| PEGASUS Design-to-Build | Melrose | Espace ajouté 345 $-555 $ ; Agrandissement cuisine 355 $-590 $ | Fondations incluses ; données de projets 2020-2025 ; électroménagers exclus | 781-662-1593 | [23][24] |
+| Schlickmann Construction | Stoneham | Billet mai 2026 : 150 $-350 $+ ; Billet juillet 2026 : 300 $-650 $ (surtout 350 $-500 $) | Agrandissements cuisine ou salle de bain 500 $-700 $+ ; diffère selon le billet | 978-608-3636 | [26][27] |
+| Tinbercraft Construction | Medford | 200 $-400 $ | Agrandissements jumelés à une rénovation ; devis après visite des lieux | 857-261-4034 | [29] |
 
-*Trois entrepreneurs publient des fourchettes au pied carré différentes sur des pages distinctes de leurs propres sites : Aureli Construction ($100-$300 sur la FAQ, $170-$350+ dans le guide de rénovation, $250-$600+ dans le guide d'agrandissement du 2026-08-01, $400-$550 pour un deuxième étage standard), North Heritage Construction ($150-$400 dans l'article du 2026-03-05 contre $200-$400 sur la page services) et Schlickmann Construction ($150-$350+ dans l'article du 2026-05-06 contre $300-$650 dans celui du 2026-07-13).[9][10][11][12][21][22][26][27]
+Aureli Construction, North Heritage Construction et Schlickmann Construction affichent des fourchettes différentes sur des pages distinctes de leurs propres sites Web ; les propriétaires doivent donc vérifier quel périmètre de travaux s'applique.[9][11][21][22][26][27]
 
-## Entrepreneurs publiant des fourchettes au coût total du projet (ordre alphabétique)
+## Coût d'une rénovation intégrale au pied carré et constructeurs au budget global
 
-Le tableau 2 isole 3 entrepreneurs du Grand Boston qui publient des budgets forfaitaires par projet au lieu de tarifs au pied carré, vérifiés le 2026-12-24.[30][31][32][33][34]
+Cinq constructeurs du Grand Boston publient des fourchettes au pied carré pour les rénovations intégrales (mise à nu de la structure) ou le réaménagement des pièces adjacentes (au 29 décembre 2026).[8][13][24][25][28]
 
-| Entrepreneur | Zone / Adresse | Type de projet | Coût total publié (2026-12-24) | Périmètre et remarques | Téléphone principal | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| Colony Home Improvement | 280 Hillside Avenue, Needham, MA 02494 | Rénovation intérieure importante ; agrandissement de salon familial ; extension de cuisine | Intérieur : "$300,000-$600,000+"; Salon familial : "$150,000-$300,000+"; Nouvelle cuisine : "$200,000-$400,000+" | Fourchettes prévisionnelles par projet total | 781-453-9977 | [30][31][32] |
-| DiPierro Construction | Boston, MA | Terrasse de toit de 16ft x 16ft | Accès toit existant : "start at approximately $36K"; Escalier hélicoïdal métallique depuis porche arrière : "start at approximately $45K"; Escalier intérieur / édicule : "start at approximately $64K" | Platelage composite, garde-corps PVC, une prise électrique ; poutres en acier, lignes gaz/eau et bois dur augmentent le coût | (617) 592-6447 | [33] |
-| Nexus Pro Construction |  | Rénovation de cuisine ; rénovation de salle de bains | Cuisine : "$45K-$150K+"; Salle de bains : "$25K-$75K" | Fourchettes par projet total ; adresse postale non affichée | (781) 888-8935 | [34] |
+| Constructeur | Zone | Coût par pi² | Inclus et exclus | Téléphone | Source |
+| --- | --- | --- | --- | --- | --- |
+| Abacus Builders & General Contractors | Boston | 225 $-300 $ par pi² brut (triplex) | Total pour un triplex : 750 000 $-1 000 000 $+ | 617-269-1213 | [8] |
+| Beantown Builders | Boston | Simple 150 $+ ; Courant 250 $-400 $ ; Luxe complexe jusqu'à 800 $ | Varie selon l'état de la maison et le niveau de finition | 617-291-8501 | [13] |
+| PEGASUS Design-to-Build | Melrose | 130 $-210 $ (pièces adjacentes) | Rénovation des pièces voisines jumelée à un agrandissement de cuisine | 781-662-1593 | [24] |
+| Schlickmann Construction | Stoneham | Esthétique 150 $-250 $ ; Intégrale 250 $-400 $ ; Structurelle/haut de gamme 400 $-600 $+ | La rénovation intégrale remplace électricité, plomberie, CVC (HVAC), isolation et cloisons sèches | 978-608-3636 | [25] |
+| Sleeping Dog Properties | Boston | Environ 500 $+ (brownstone/maison de ville) | Augmente avec la menuiserie, la mécanique et les travaux sur l'enveloppe patrimoniale | 617-576-6100 | [28] |
 
-Dans son jeu de données de projets 2020-2025, PEGASUS Design-to-Build (listé dans le tableau 1) publie également des montants totaux pour les agrandissements : $205,000-$360,000 sur 18 agrandissements avec salle de bains et $355,000-$545,000 sur 24 agrandissements avec cuisine et salle de bains.[23]
+Beantown Builders précise que si les rénovations intégrales simples commencent à 150 $ et les projets courants se situent entre 250 $ et 400 $, les travaux de luxe complexes peuvent atteindre 800 $ le pied carré.[13] Trois autres constructeurs locaux publient des budgets globaux par projet plutôt que des tarifs au pied carré.
 
-## Règles du Massachusetts sur les contrats de rénovation résidentielle et les acomptes
+- **Colony Home Improvement** (Needham ; 781-453-9977) : Rénovation intérieure approfondie de 300 000 $ à 600 000 $+, agrandissement de salle familiale de 150 000 $ à 300 000 $+ et agrandissement de cuisine de 200 000 $ à 400 000 $+.[30][31][32]
+- **DiPierro Construction** (Boston ; 617-592-6447) : Terrasse de toit en composite de 16 pi x 16 pi à partir d'environ 36 000 $ (accès existant), 45 000 $ (escalier hélicoïdal arrière) ou 64 000 $ (escalier intérieur/édicule d'accès).[33]
+- **Nexus Pro Construction** (781-888-8935) : Rénovations de cuisine de 45 000 $ à 150 000 $+ et rénovations de salle de bain de 25 000 $ à 75 000 $.[34]
 
-Le Chapter 142A des Massachusetts General Laws encadre les contrats écrits, les paiements et l'enregistrement pour les travaux de rénovation résidentielle.[1][2][3]
+## Facteurs faisant varier le coût de construction résidentielle à Boston
 
-- **Contrat écrit au-delà de $1,000 (`M.G.L. c. 142A §2`)** : Tout accord portant sur des travaux résidentiels dépassant $1,000 doit être conclu par écrit et comporter les noms complets, les numéros de sécurité sociale, les adresses physiques (sans boîte postale), le numéro d'enregistrement de l'entrepreneur, la date de signature, les dates prévues de début et d'achèvement substantiel, la description détaillée des travaux et matériaux, le prix total, l'échéancier des paiements en dollars, le droit de rétractation de trois jours, les garanties, les avis relatifs aux privilèges (liens), les signatures de toutes les parties et un avertissement en gras de 10 points au-dessus de la signature indiquant "Do not sign this contract if there are any blank spaces".[1]
-- **Plafond d'acompte (`M.G.L. c. 142A §2(a)(6)`)** : Tout acompte exigé avant le début des travaux ne peut dépasser le plus élevé d'un tiers du prix total du contrat ou du coût réel des matériaux ou équipements spéciaux ou sur mesure commandés à l'avance pour respecter le calendrier du projet. Aucun paiement final ne peut être exigé tant que le contrat n'est pas achevé à la satisfaction des parties.[1]
-- **Guaranty Fund et litiges** : L'Office of Consumer Affairs and Business Regulation (OCABR) gère le Home Improvement Contractor (HIC) Program, qui traite l'arbitrage, les plaintes et le Residential Contractor's Guaranty Fund, offrant une indemnisation allant jusqu'à $25,000 pour les jugements impayés admissibles rendus contre des entrepreneurs enregistrés.[4] Les permis de construire précisent que les propriétaires qui engagent des entrepreneurs non enregistrés perdent l'accès au Guaranty Fund.[7]
+Les chiffres publiés au pied carré constituent des repères de planification plutôt que des devis définitifs, car chaque constructeur inclut des postes différents.[14][40] L'achat du terrain, la démolition, les honoraires d'architecte, les permis, les raccordements aux réseaux publics et l'aménagement paysager se situent souvent en dehors du montant de base de la construction.[14][40]
 
-## Enregistrement HIC, licence CSL, exemptions et vérification
+- **État du terrain et démolition** : L'accès urbain étroit, la pente, le désamiantage ou le retrait des peintures au plomb ainsi que les études sur les zones humides ou les aquifères augmentent à la fois les délais et les coûts.[14][40]
+- **Permis et commissions historiques** : Les examens du Boston Inspectional Services Department, les dérogations du Zoning Board of Appeals et les commissions d'architecture de Beacon Hill ou de Back Bay prolongent les calendriers.[39][40]
+- **Finitions et équipements techniques** : L'ébénisterie sur mesure, les façades en pierre, les systèmes CVC (HVAC), l'isolation énergétique haute performance et la densité de cuisines ou de salles de bain tirent les prix vers le haut de chaque fourchette.[14][25][40]
 
-Le Massachusetts distingue l'enregistrement **Home Improvement Contractor (HIC)** de la licence **Construction Supervisor License (CSL)**, et ces deux statuts ne sont pas interchangeables.[7]
+## Règles du Massachusetts sur les contrats, les acomptes et les licences d'entrepreneur
 
-- **Qui doit s'enregistrer comme HIC (`M.G.L. c. 142A §9` et OCABR)** : Les entrepreneurs, sous-traitants, sociétés de personnes et sociétés commerciales qui sollicitent, soumissionnent ou exécutent des travaux sur un bien non commercial existant de 1 à 4 logements occupé par son propriétaire doivent détenir un enregistrement HIC actif, et l'entrepreneur signant le contrat avec le propriétaire doit être enregistré HIC.[2][7] Les contrats, permis de construire et publicités de travaux résidentiels doivent afficher le numéro d'enregistrement HIC actif.[7]
-- **Exemptions légales HIC (`M.G.L. c. 142A §14`)** : Sont exemptés de l'enregistrement par la loi le Commonwealth et ses subdivisions politiques ; les écoles professionnelles publiques ou privées ; les métiers réglementés agissant exclusivement dans le cadre de leur licence (électriciens, plombiers et architectes, à l'exception des superviseurs de chantier) ; les vendeurs de matériaux n'effectuant aucune installation ; les propriétaires construisant ou rénovant leur propre résidence ; les employés salariés ; les projets inférieurs à $500 au total ; les entrepreneurs à temps partiel ayant un chiffre d'affaires brut inférieur à $5,000 au cours des 12 mois précédents ; et les entreprises d'étudiants à temps plein admissibles comptant au moins deux tiers d'employés inscrits en études et dont le chiffre d'affaires brut ne dépasse pas (et n'est pas raisonnablement censé dépasser) $5,000 ; les personnes installant des systèmes de chauffage central, de climatisation ou des dispositifs d'économie d'énergie ou fournissant des services d'économie d'énergie dans le cadre d'un programme de service public approuvé par le Department of Public Utilities ; ainsi que les entrepreneurs ou sous-traitants travaillant exclusivement dans l'aménagement paysager, la peinture intérieure ou les revêtements muraux intérieurs, les revêtements de sol finis (y compris moquette, vinyle et carrelage), les clôtures ou murs de maçonnerie autoportants, les piscines hors sol, l'installation de volets ou d'auvents, les terrasses de plain-pied (patios), ou la pose et l'entretien d'asphalte et d'allées.[3]
-- **Exigences CSL** : Les réparations ordinaires comme la peinture extérieure, la pose de papier peint ou la réparation d'une terrasse existante requièrent uniquement un enregistrement HIC (le tableau de cette même page indique que la peinture intérieure ne requiert ni CSL ni enregistrement HIC) ; la construction d'une nouvelle terrasse ou d'un agrandissement exige une CSL, et les rénovations structurelles de cuisine peuvent nécessiter les deux (détenues par le signataire ou un sous-traitant agréé).[7] Le Massachusetts exige une CSL ou un Registered Design Professional (RDP) pour les maisons unifamiliales et bifamiliales et les structures accessoires de toute taille, la plupart des logements existants de 1 à 4 familles occupés par leur propriétaire (en complément du HIC) et les bâtiments de moins de 35 000 pieds cubes ; les bâtiments de plus de 35 000 pieds cubes exigent un RDP au lieu d'une CSL, et les licences d'entrepreneurs d'autres États ne sont pas reconnues.[6]
-- **Comment vérifier** : Consultez le statut et l'historique d'enregistrement HIC sur le MA Contractor Hub (`contractorhub.mass.gov/s/hic-contractor-search`) par nom commercial, nom d'entrepreneur, numéro d'enregistrement HIC, DBA, ville ou code postal.[5]
+Le chapitre 142A des lois générales du Massachusetts (Massachusetts General Laws Chapter 142A) établit des mesures obligatoires de protection des consommateurs pour les travaux résidentiels effectués sur des habitations existantes d'un à quatre logements occupées par leur propriétaire.[1][2][7]
+
+- **Contrat écrit au-delà de 1 000 $** : Les contrats résidentiels supérieurs à 1 000 $ doivent être établis par écrit et comporter les noms complets, adresses, numéro d'enregistrement HIC, dates, description des travaux, échéancier de paiement et droit de rétractation de trois jours.[1]
+- **Plafond d'acompte** : Avant le début des travaux, un entrepreneur ne peut exiger plus du montant le plus élevé entre un tiers du prix du contrat et le coût réel des matériaux sur commande spéciale.[1]
+- **Enregistrement HIC et fonds de garantie** : Il est possible de vérifier les enregistrements actifs de Home Improvement Contractor (HIC, entrepreneur en rénovation résidentielle) sur contractorhub.mass.gov/s/hic-contractor-search ; le fonds de garantie (Guaranty Fund) de l'OCABR verse jusqu'à 25 000 $ pour les jugements impayés admissibles rendus contre des entrepreneurs enregistrés.[4][5]
+- **Licence de superviseur de construction (CSL)** : Les travaux structurels tels que les nouvelles terrasses ou les agrandissements exigent une Construction Supervisor License (CSL) (ou un professionnel de la conception agréé, Registered Design Professional, au-delà de 35 000 pieds cubes).[6][7] Les licences délivrées hors de l'État ne sont pas acceptées.[6]
+
+Les exemptions légales d'enregistrement HIC couvrent les chantiers de moins de 500 $, les entreprises réalisant moins de 5 000 $, les propriétaires-constructeurs, les métiers réglementés, les vendeurs de matériaux, les travaux CVC des services publics ainsi que les métiers de l'aménagement paysager, de la peinture intérieure, des revêtements de sol, des clôtures ou des allées.[3]
 
 ## Questions fréquentes
 
-### Quels entrepreneurs du Grand Boston publient des tarifs de construction résidentielle au pied carré ?
+### Combien coûte la construction d'une maison au pied carré à Boston ?
 
-Douze entrepreneurs du Grand Boston vérifiés le 2026-12-24 publient des tarifs au pied carré sur leurs sites officiels : Abacus Builders & General Contractors, Aureli Construction, Beantown Builders, Boston Construct, Bradford Construction Management, Hawthorn Builders, Kneeland Construction Corporation, North Heritage Construction, PEGASUS Design-to-Build, Schlickmann Construction, Sleeping Dog Properties et Tinbercraft Construction. Trois autres entrepreneurs (Colony Home Improvement, DiPierro Construction et Nexus Pro Construction) publient des fourchettes de coût total par projet. [8][9][13][14][16][18][19][21][23][25][28][29][30][33][34]
+Parmi les 10 constructeurs du Grand Boston publiant des tarifs pour les maisons neuves au 29 décembre 2026, les maisons individuelles sur mesure vont de 350 $ à plus de 1 200 $ le pied carré. North Heritage débute à 350 $, Walsh Brothers, Boston Construct (FAQ), Group Design Build et Longfellow commencent à 400 $, tandis que Winter Group et Bradford débutent à 450 $. Abacus affiche 275 $ à 325 $ pour un immeuble à trois logements. [8][14][16][35][36][38][40][41]
 
-### Combien coûte un agrandissement de maison au pied carré à Boston ?
+### Quels constructeurs de Boston publient leur coût au pied carré ?
 
-Parmi les entrepreneurs vérifiés le 2026-12-24, les fourchettes publiées pour un agrandissement vont de $150-$400/sq ft (Kneeland ; article North Heritage du 2026-03-05), $200-$400/sq ft (page services North Heritage ; Tinbercraft), $345-$555/sq ft fondations incluses (PEGASUS, projets 2020-2025), $355-$590/sq ft pour un agrandissement de cuisine (PEGASUS) et $500-$800 en basique jusqu'à $1,200+ en haut de gamme (Boston Construct). Aureli ($100-$300, $170-$350+, $250-$600+, $400-$550 pour un deuxième étage) et Schlickmann ($150-$350+, $300-$650) présentent des fourchettes divergentes selon les pages de leurs sites. [9][10][11][12][14][19][21][22][23][24][26][27][29]
+Seize constructeurs du Grand Boston figurant dans ce guide publient des tarifs au pied carré. Il s'agit notamment d'Abacus, Aureli, Beantown, Boston Construct, Bradford, Group Design Build, Hawthorn et Kneeland. Les huit autres sont Longfellow, North Heritage, PEGASUS, Schlickmann, Sleeping Dog, Tinbercraft, Walsh Brothers et Winter Group. [8][9][13][14][16][18][19][21][23][25][28][29][35][36][40][41]
 
-### Combien coûte une rénovation complète (gut renovation) au pied carré à Boston ?
+### Combien coûte un agrandissement de maison à Boston ?
 
-Au 2026-12-24, Beantown Builders indique $150/sq ft en tarif de départ pour des rénovations complètes simples et $250-$400/sq ft en général. Abacus Builders indique $225-$300 par pied carré brut pour les rénovations complètes d'immeubles de 3 logements. Schlickmann Construction indique $150-$250 pour les rénovations cosmétiques, $250-$400 pour les rénovations complètes et $400-$600+ pour les travaux structurels ou haut de gamme. Sleeping Dog Properties indique des rénovations complètes de brownstones et maisons de ville à Boston débutant vers $500/sq ft. [8][13][25][28]
+Les fourchettes publiées pour les agrandissements vont généralement de 150 $ à 650 $ le pied carré, et atteignent plus de 1 200 $ pour les travaux haut de gamme à Boston. Kneeland indique 150 $ à 400 $ (300 $ à 700 $+ pour un deuxième étage), PEGASUS affiche 345 $ à 555 $ fondations comprises, et Boston Construct indique 500 $ à 1 200 $+. Aureli, North Heritage et Schlickmann présentent des fourchettes différentes selon les pages de leurs sites. [9][14][19][21][23][26][29]
 
-### Combien coûte la construction d'une maison neuve au pied carré à Boston ?
+### Combien coûte une rénovation intégrale à Boston ?
 
-Au 2026-12-24, Abacus Builders indique $275-$325/sq ft pour la construction neuve de 3 logements (hors acquisition du terrain). Bradford Construction Management indique $450-$600+/sq ft pour les maisons sur mesure (hors terrain). Boston Construct affiche une fourchette de base de $500-$650/sq ft ($800-$1,200+/sq ft pour le sur mesure de luxe), et Hawthorn Builders indique $500-$1,000/sq ft pour les maisons sur mesure. [8][15][16][18]
+Les tarifs publiés pour une rénovation intégrale débutent à 150 $ le pied carré pour des projets simples et atteignent 500 $ à 800 $ pour des travaux de luxe complexes. Beantown Builders mentionne 250 $ à 400 $ en général et jusqu'à 800 $ pour les projets de luxe. Abacus indique 225 $ à 300 $ pour les immeubles à trois logements, Schlickmann affiche 250 $ à 600 $+, et Sleeping Dog débute autour de 500 $ pour les maisons de type brownstone. [8][13][25][28]
 
-### Combien coûte une terrasse de toit à Boston ?
+### Quel acompte un entrepreneur du Massachusetts peut-il demander ?
 
-Sur sa page tarifaire vérifiée le 2026-12-24, DiPierro Construction affiche des prix de départ pour une terrasse de toit de 16ft x 16ft avec platelage composite, garde-corps PVC et une prise électrique : environ $36K avec un accès légal existant au toit, environ $45K avec un escalier hélicoïdal métallique depuis un porche arrière et environ $64K avec un escalier intérieur menant à une trappe ou un édicule. Le platelage en bois dur, les garde-corps à câbles, les conduites de gaz ou d'eau, les avertisseurs d'alarme incendie ou les poutres en acier augmentent le coût. [33]
+En vertu de l'article 2 du chapitre 142A des lois générales du Massachusetts (M.G.L. c. 142A Section 2), les acomptes ne peuvent dépasser le montant le plus élevé entre un tiers du prix du contrat et le coût réel des matériaux sur commande spéciale. Les contrats supérieurs à 1 000 $ doivent être conclus par écrit. Le paiement final ne peut être exigé avant l'achèvement satisfaisant des travaux. [1]
 
-### Quel est l'acompte maximal pour des travaux de construction résidentielle dans le Massachusetts ?
+### Comment vérifier l'enregistrement d'un entrepreneur au Massachusetts ?
 
-Selon M.G.L. c. 142A §2(a)(6), tout acompte exigé avant le début des travaux résidentiels ne peut excéder le plus élevé d'un tiers du prix total du contrat ou du coût réel des matériaux ou équipements spéciaux ou sur mesure commandés à l'avance pour maintenir le calendrier du projet. Aucun paiement final ne peut être demandé avant l'achèvement des travaux à la satisfaction des parties. [1]
-
-### Où les propriétaires peuvent-ils vérifier si un entrepreneur du Massachusetts est enregistré ?
-
-Les propriétaires peuvent rechercher les enregistrements HIC actifs et l'historique sur contractorhub.mass.gov/s/hic-contractor-search par nom commercial, nom de l'entrepreneur, numéro d'enregistrement HIC, DBA, ville ou code postal. L'OCABR administre le programme et le Guaranty Fund (jusqu'à $25,000), et les permis de construire confirment que recourir à des entrepreneurs non enregistrés fait perdre l'accès au Guaranty Fund. [4][5][7]
+Il suffit de rechercher les enregistrements actifs de Home Improvement Contractor sur contractorhub.mass.gov/s/hic-contractor-search par nom d'entreprise, nom de l'entrepreneur, numéro HIC, ville ou code postal (ZIP code). Faire appel à un entrepreneur enregistré HIC préserve l'accès au fonds de garantie (Guaranty Fund) de l'OCABR, qui couvre jusqu'à 25 000 $ pour les jugements impayés admissibles. [4][5][7]
 
 ## Phrases citables
 
-- Au 2026-12-24, 12 entrepreneurs du Grand Boston vérifiés pour ce document publient des tarifs de construction résidentielle au pied carré et 3 publient des fourchettes de coût total par projet. [8][30]
-- Les tarifs publiés pour la construction neuve vont de $275-$325/sq ft pour des immeubles de 3 logements (Abacus, hors terrain) à $500-$1,000/sq ft pour des maisons sur mesure (Hawthorn) au 2026-12-24. [8][18]
-- PEGASUS Design-to-Build indique $345-$555 par pied carré ajouté (fondations incluses) selon les montants payés par les propriétaires sur ses projets de 2020-2025. [23]
-- DiPierro Construction indique des prix de départ d'environ $36K, $45K et $64K pour une terrasse de toit de 16ft x 16ft selon le type d'accès au toit (vérifié le 2026-12-24). [33]
-- Selon M.G.L. c. 142A §2, les contrats de travaux résidentiels du Massachusetts dépassant $1,000 doivent être écrits et les acomptes ne peuvent dépasser le plus élevé d'un tiers du prix total ou du coût réel des matériaux sur commande spéciale. [1]
-- Le Massachusetts Home Improvement Contractor Guaranty Fund verse jusqu'à $25,000 pour les jugements impayés admissibles contre des entrepreneurs enregistrés. [4]
-- Selon les règles de l'OCABR, l'enregistrement HIC s'applique aux travaux sur des propriétés non commerciales existantes de 1 à 4 logements occupées par leur propriétaire. [7]
-- Le statut et l'historique d'enregistrement HIC au Massachusetts peuvent être recherchés par nom commercial, nom d'entrepreneur, numéro d'enregistrement, DBA, ville ou code postal sur contractorhub.mass.gov/s/hic-contractor-search. [5]
+- Au 29 décembre 2026, 16 constructeurs du Grand Boston publient des prix de construction au pied carré sur leurs sites Web, et 3 autres publient des fourchettes de budget global par projet. [8][30][35][36][40][41]
+- Les prix publiés pour la construction de maisons neuves sur mesure dans le Grand Boston vont de 350 $ le pied carré (North Heritage) à plus de 1 200 $ le pied carré (Boston Construct, Group Design Build). [15][35][38]
+- Walsh Brothers Builders affiche des maisons sur mesure à partir de 400 $ le pied carré (incluant les honoraires du constructeur et les travaux de terrain courants) et illustre un projet de 3 500 pieds carrés avec démolition débutant vers 2 240 000 $. [40]
+- Beantown Builders indique des rénovations intégrales à partir de 150 $ le pied carré pour les projets simples, de 250 $ à 400 $ en général, et jusqu'à 800 $ pour les travaux de luxe complexes. [13]
+- En vertu de l'article 2 du chapitre 142A des lois générales du Massachusetts (M.G.L. c. 142A Section 2), les contrats résidentiels du Massachusetts supérieurs à 1 000 $ doivent être établis par écrit et les acomptes ne peuvent excéder le plus élevé entre un tiers du prix du contrat et le coût réel des matériaux sur commande spéciale. [1]
+- Le fonds de garantie HIC du Massachusetts accorde jusqu'à 25 000 $ pour les jugements impayés admissibles rendus contre des entrepreneurs enregistrés, et les enregistrements peuvent être vérifiés sur contractorhub.mass.gov/s/hic-contractor-search. [4][5]
 
 ## Sources
 
@@ -169,39 +175,46 @@ Les propriétaires peuvent rechercher les enregistrements HIC actifs et l'histor
 5. HIC Contractor Search | MA Contractor Hub. Office of Consumer Affairs and Business Regulation. https://contractorhub.mass.gov/s/hic-contractor-search (consulté 2026-12-24; tier 1: government or public registry)
 6. When is a Construction Supervisor License required?. Commonwealth of Massachusetts. https://www.mass.gov/info-details/when-is-a-construction-supervisor-license-required (consulté 2026-12-24; tier 1: government or public registry)
 7. HIC Contractor Resources. Office of Consumer Affairs and Business Regulation. https://www.mass.gov/info-details/hic-contractor-resources (consulté 2026-12-24; tier 1: government or public registry)
-8. Costs To Build | Abacus Builders. Abacus Builders & General Contractors. https://abacusbuilders.com/costs-to-build/ (consulté 2026-12-24; tier 3: official site)
+8. Costs To Build | Abacus Builders. Abacus Builders & General Contractors. https://abacusbuilders.com/costs-to-build/ (consulté 2026-12-29; tier 3: official site)
 9. Addition Cost Per Square Foot: Greater Boston Pricing Guide. Aureli Construction. publié 2026-08-01. https://homeadditionma.com/addition-cost-per-square-foot/ (consulté 2026-12-24; tier 3: official site)
 10. Second Story Addition Cost Calculator: 2026 Greater Boston Pricing Guide. Aureli Construction. https://homeadditionma.com/second-story-addition-cost-calculator-2026-greater-boston-pricing-guide/ (consulté 2026-12-24; tier 3: official site)
 11. FAQ's - Aureli Construction. Aureli Construction. https://homeadditionma.com/faqs/ (consulté 2026-12-24; tier 3: official site)
 12. Home Remodeling Costs in Massachusetts. Aureli Construction. https://homeadditionma.com/home-remodeling-costs/ (consulté 2026-12-24; tier 3: official site)
-13. Gut Renovation Cost. Beantown Builders. https://beantownbuilders.com/insights/gut-renovation-cost/ (consulté 2026-12-24; tier 3: official site)
-14. FAQs | Boston Construct, LLC. Boston Construct, LLC. https://bostonconstruct.com/faqs (consulté 2026-12-24; tier 3: official site)
-15. Boston Custom Home Builders | Boston Construct, LLC. Boston Construct, LLC. https://bostonconstruct.com/boston-custom-home-builders (consulté 2026-12-24; tier 3: official site)
-16. Cost to Build a House in Massachusetts (2026): $450-$600+/Sq Ft. Bradford Construction Management. https://bradfordcm.com/custom-homes/custom-home-cost/ (consulté 2026-12-24; tier 3: official site)
+13. Gut Renovation Cost. Beantown Builders. https://beantownbuilders.com/insights/gut-renovation-cost/ (consulté 2026-12-29; tier 3: official site)
+14. FAQs | Boston Construct, LLC. Boston Construct, LLC. https://bostonconstruct.com/faqs (consulté 2026-12-29; tier 3: official site)
+15. Boston Custom Home Builders | Boston Construct, LLC. Boston Construct, LLC. https://bostonconstruct.com/boston-custom-home-builders (consulté 2026-12-29; tier 3: official site)
+16. Cost to Build a House in Massachusetts (2026): $450-$600+/Sq Ft. Bradford Construction Management. https://bradfordcm.com/custom-homes/custom-home-cost/ (consulté 2026-12-29; tier 3: official site)
 17. Contact | Bradford Construction Management. Bradford Construction Management. https://bradfordcm.com/contact/ (consulté 2026-12-24; tier 3: official site)
-18. Custom Home Builder in Greater Boston | Hawthorn Builders. Hawthorn Builders. https://www.hawthorn-builders.com/services/custom-homes (consulté 2026-12-24; tier 3: official site)
+18. Custom Home Builder in Greater Boston | Hawthorn Builders. Hawthorn Builders. https://www.hawthorn-builders.com/services/custom-homes (consulté 2026-12-29; tier 3: official site)
 19. How Much Does a Home Addition Cost in Massachusetts?. Kneeland Construction Corporation. https://www.kneelandconstruction.com/post/how-much-does-a-home-addition-cost-in-massachusetts (consulté 2026-12-24; tier 3: official site)
 20. How Much Does a Second Story Addition Cost in Massachusetts?. Kneeland Construction Corporation. https://www.kneelandconstruction.com/post/how-much-does-a-second-story-addition-cost-in-massachusetts (consulté 2026-12-24; tier 3: official site)
-21. Home Addition Cost in Massachusetts. North Heritage Construction. publié 2026-03-05. https://northheritage.com/2026/03/05/home-addition-cost-in-massachusetts/ (consulté 2026-12-24; tier 3: official site)
+21. Home Addition Cost in Massachusetts. North Heritage Construction. publié 2026-03-05. https://northheritage.com/2026/03/05/home-addition-cost-in-massachusetts/ (consulté 2026-12-29; tier 3: official site)
 22. Remodeling & Additions | North Heritage Construction. North Heritage Construction. https://northheritage.com/remodeling-additions/ (consulté 2026-12-24; tier 3: official site)
 23. How Much Does a Design-Build Home Addition Cost in Greater Boston?. PEGASUS Design-to-Build. https://pegdesign.net/en/blog-resources/how-much-does-design-build-home-addition-cost-greater-boston-area (consulté 2026-12-24; tier 3: official site)
-24. Kitchen Additions | PEGASUS Design-to-Build. PEGASUS Design-to-Build. https://pegdesign.net/services/kitchen-additions (consulté 2026-12-24; tier 3: official site)
+24. Kitchen Additions | PEGASUS Design-to-Build. PEGASUS Design-to-Build. https://pegdesign.net/services/kitchen-additions (consulté 2026-12-29; tier 3: official site)
 25. Full Home Renovation Greater Boston Cost & Timeline (2026). Schlickmann Construction. https://schlickmannconstruction.com/blog/full-home-renovation-greater-boston-cost-timeline-2026 (consulté 2026-12-24; tier 3: official site)
-26. Home Addition Cost Per Square Foot in Greater Boston (2026). Schlickmann Construction. publié 2026-07-13. https://schlickmannconstruction.com/blog/home-addition-cost-per-square-foot-greater-boston (consulté 2026-12-24; tier 3: official site)
-27. Home Addition Cost Massachusetts - 2026 Price Guide. Schlickmann Construction. publié 2026-05-06. https://schlickmannconstruction.com/blog/home-addition-cost-massachusetts (consulté 2026-12-24; tier 3: official site)
-28. Luxury Home Renovation in Boston and New England. Sleeping Dog Properties. https://www.sleepingdog.com/luxury-home-renovation-in-boston-and-new-england (consulté 2026-12-24; tier 3: official site)
+26. Home Addition Cost Per Square Foot in Greater Boston (2026). Schlickmann Construction. publié 2026-07-13. https://schlickmannconstruction.com/blog/home-addition-cost-per-square-foot-greater-boston (consulté 2026-12-29; tier 3: official site)
+27. Home Addition Cost Massachusetts - 2026 Price Guide. Schlickmann Construction. publié 2026-05-06. https://schlickmannconstruction.com/blog/home-addition-cost-massachusetts (consulté 2026-12-29; tier 3: official site)
+28. Luxury Home Renovation in Boston and New England. Sleeping Dog Properties. https://www.sleepingdog.com/luxury-home-renovation-in-boston-and-new-england (consulté 2026-12-29; tier 3: official site)
 29. Full Home Renovation | Tinbercraft Construction. Tinbercraft Construction. https://tinbercraftconstruction.com/full-home-renovation/ (consulté 2026-12-24; tier 3: official site)
 30. Whole-Home Renovation Cost in Massachusetts. Colony Home Improvement. https://colonyhome.com/whole-home-renovation-cost-in-massachusetts-budget-scope-and-timeline/ (consulté 2026-12-24; tier 3: official site)
 31. Family Room Addition Cost in Massachusetts. Colony Home Improvement. https://colonyhome.com/family-room-addition-cost-in-massachusetts-budget-design-and-timeline/ (consulté 2026-12-24; tier 3: official site)
 32. Kitchen Addition Cost in Massachusetts. Colony Home Improvement. https://colonyhome.com/kitchen-addition-cost-in-massachusetts-remodel-vs-expand/ (consulté 2026-12-24; tier 3: official site)
 33. Cost to Build | DiPierro Construction. DiPierro Construction. https://www.dipierroconstruction.com/cost-to-build (consulté 2026-12-24; tier 3: official site)
 34. Nexus Pro Construction. Nexus Pro Construction. https://nexusproconstruction.com/ (consulté 2026-12-24; tier 3: official site)
+35. Construction | Group Design Build. Group Design Build. https://www.groupdesignbuild.com/construction (consulté 2026-12-29; tier 3: official site)
+36. Custom Home Design & Build FAQ | Longfellow Design Build. Longfellow Design Build. https://www.longfellowdb.com/faq (consulté 2026-12-29; tier 3: official site)
+37. Contact Our Design-Build Team | Longfellow Design Build. Longfellow Design Build. https://www.longfellowdb.com/contact (consulté 2026-12-29; tier 3: official site)
+38. Custom Home Construction in Greater Boston | North Heritage. North Heritage Construction. publié 2026-03-03. https://northheritage.com/new-homes/ (consulté 2026-12-29; tier 3: official site)
+39. Luxury Custom Home Builder in Boston | Sleeping Dog Properties. Sleeping Dog Properties. https://www.sleepingdog.com/luxury-custom-home-builder-in-boston (consulté 2026-12-29; tier 3: official site)
+40. What It Really Costs to Build a Custom Home in Greater Boston (2026 Edition). Walsh Brothers Builders. publié 2026. http://walshbrothersbuilders.com/s/Walsh_Brothers_Custom_Home_Cost_Guide_1.pdf (consulté 2026-12-29; tier 3: official site)
+41. Custom Home Builder in Greater Boston & Western MA | Winter Group LLC. Winter Group LLC. https://www.wintergroupllc.com/services/custom-homes (consulté 2026-12-29; tier 3: official site)
 
 *Cette page fournit des informations générales. Pour une question juridique précise, consultez un avocat agréé.*
 
 ## Citer cette page
 
-Mimirwiki. "Coût de la construction résidentielle à Boston." Version a9bedbd7, 2026-12-24. https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston
+Mimirwiki. "Coût de construction résidentielle à Boston." Version 72eb9ca7, 2026-12-29. https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston](https://mimirwiki.com/fr/wiki/home-construction-cost-in-boston)
