@@ -4,10 +4,10 @@ subtitle: "مقهى للفطور المتأخر والقهوة والحلويا�
 canonical_url: https://mimirwiki.com/ar/wiki/cafe-weekend
 language: ar
 page_class: entity
-revision_sha256: 86182eea509f6b882884bf2a78a8f2f6eddb045b3625276a9818736aed8eb560
-date_modified: 2026-12-28
+revision_sha256: 5983dda05e0223331c26785d8a52fdbd6ff5bb3fdf433033860b83020aa6877f
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 17
 alternates:
   md: https://mimirwiki.com/ar/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/ar/wiki/cafe-weekend.txt
@@ -107,6 +107,18 @@ translations:
 
 تُدرج كل من Grubhub و`joe coffee` رقم الهاتف `(774) 712-3077`.[10][12] وقد أظهر الرابط الموجود في النبذة التعريفية لحساب المقهى على إنستغرام (`qrco.de/bcqepw`) رسالة تفيد بأن "رمز الاستجابة السريعة هذا غير نشط حالياً" عند التحقق منه في 2026-12-28.[13] وفيما يتعلق بالمواصلات العامة، تشير نشرة BU Today (بتاريخ 2025-11-19) إلى خط القطار الأخضر MBTA Green Line B (محطة Harvard Avenue أو محطة Packard's Corner) والحافلة رقم 66.[6] كما يفيد موقع Allstonia (بتاريخ 2026-09-27) بوجود 37 مقعداً في طابق أرضي بمساحة 820 قدماً مربعة (مع دورة مياه في القبو).[3]
 
+## التقييمات العامة وعدد المراجعات
+
+اعتبارا من 2026-12-29، يلخص الجدول التالي التقييمات العامة وعدد المراجعات لمقهى Cafe Weekend (120 Harvard Ave, Allston, MA) على المنصات التي تضم 10 تقييمات أو أكثر.[12][14][15][16][17] تختلف الأرقام بين المنصات بحسب قاعدة المستخدمين وتوقيت التحديث في كل خدمة.[14][15][16]
+
+| المنصة | التقييم | عدد المراجعات / التقييمات | تاريخ التحقق | ملاحظات |
+| --- | --- | --- | --- | --- |
+| Uber Eats (`ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA`) | 4.8 / 5 | 2,000+ تقييم | 2026-12-29 | تقييمات منصة التوصيل [14] |
+| Wanderlog (`wanderlog.com/place/details/2348314/cafe-weekend`) | 4.7 / 5 | 1,142 مراجعة | 2026-12-29 | إدراج في دليل سفر خارجي [15] |
+| Yelp (`yelp.com/biz/cafe-weekend-allston`) | 4.5 / 5 | 363 مراجعة | 2026-12-29 | صفحة موثقة لمقهى Cafe Weekend (120 Harvard Ave) [16] |
+| Restaurantji (`restaurantji.com/ma/boston/cafe-weekend-/`) | 4.6 / 5 | 351 تقييما | 2026-12-29 | دليل مطاعم طرف ثالث [17] |
+| Grubhub (`grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000`) | 5.0 / 5 | 166 تقييما | 2026-12-29 | تقييمات التوصيل والاستلام [12] |
+
 ## معلومات غير مؤكدة وتوضيح الالتباس
 
 حتى تاريخ 2026-12-28، لا يمتلك مقهى Cafe Weekend موقعاً إلكترونياً مستقلاً ونشطاً؛ إذ أظهر رابط Wix القديم المذكور في صحيفة BostonKorea (`cafeweekend120.wixsite.com/cafeweekend`) خطأ HTTP 404 بتاريخ 2026-12-23، كما أن رابط رمز QR في نبذة إنستغرام (`qrco.de/bcqepw`) غير نشط حتى تاريخ 2026-12-28، بينما يعود موقع `cafe-weekend.square.site` إلى نشاط تجاري غير ذي صلة في مدينة سياتل.[7][13] وتشمل الجوانب غير المؤكدة لعدم وجود صفحة قائمة طعام رسمية لمقهى Cafe Weekend: أسعار الأصناف المباشرة داخل المقهى (تحذر Grubhub من أن أسعار المنصة قد تختلف)، ومدى توفر حجوزات الطاولات لتناول الطعام في المقهى، وساعات العمل في العطلات الرسمية، والنتيجة النهائية لطلب ترخيص النبيذ ومشروبات الشعير والمشروبات الكحولية المُحلاة المؤجل برقم `LB-635498`.[1][3][12]
@@ -145,6 +157,10 @@ Cafe Weekend هو مقهى للفطور المتأخر والقهوة والحل
 
 لا. أظهر رابط Wix القديم الخاص بمقهى Cafe Weekend خطأ HTTP 404 (بتاريخ 2026-12-23)، ويعود موقع cafe-weekend.square.site إلى مقهى غير ذي صلة في مدينة سياتل، كما أظهر رابط النبذة التعريفية على إنستغرام qrco.de/bcqepw رسالة تفيد بأن "رمز الاستجابة السريعة هذا غير نشط حالياً" بتاريخ 2026-12-28. [7][13]
 
+### ما هي التقييمات العامة وعدد المراجعات لمقهى Cafe Weekend؟
+
+اعتبارا من 2026-12-29، يعرض Cafe Weekend تقييم 4.8/5 من 2,000+ تقييم على Uber Eats، و4.7/5 من 1,142 مراجعة على Wanderlog، و4.5/5 من 363 مراجعة على Yelp. كما يسجل 4.6/5 من 351 تقييما على Restaurantji و5.0/5 من 166 تقييما على Grubhub. [12][14][15][16][17]
+
 ## جمل قابلة للاقتباس
 
 - يقع مقهى Cafe Weekend في 120 شارع هارفارد (120 Harvard Avenue) في حي أولستون بمدينة بوسطن، ويشغل الموقع السابق لمطعم Steve's Kitchen. [1][4]
@@ -180,12 +196,16 @@ Cafe Weekend هو مقهى للفطور المتأخر والقهوة والحل
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. نُشر 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (تم التحقق 2026-12-23; tier 2: academic or news)
 10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (تم التحقق 2026-12-28; tier 3: official site)
 11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (تم التحقق 2026-12-28; tier 3: official site)
-12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (تم التحقق 2026-12-28; tier 3: official site)
+12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (تم التحقق 2026-12-29; tier 3: official site)
 13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (تم التحقق 2026-12-28; tier 3: official site)
+14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (تم التحقق 2026-12-29; tier 3: official site)
+15. Cafe Weekend, Boston, MA - Reviews, Ratings, Tips and Why You Should Go - Wanderlog. Wanderlog. https://wanderlog.com/place/details/2348314/cafe-weekend (تم التحقق 2026-12-29; tier 3: official site)
+16. CAFE WEEKEND - Updated December 2026 - 363 Reviews - 769 Photos - 120 Harvard Ave, Allston, Massachusetts - Breakfast & Brunch - Restaurant Reviews - Phone Number - Menu - Yelp. Yelp. https://www.yelp.com/biz/cafe-weekend-allston (تم التحقق 2026-12-29; tier 3: official site)
+17. Cafe Weekend, Boston - Menu, Reviews (350), Photos (48) - Restaurantji. Restaurantji. https://www.restaurantji.com/ma/boston/cafe-weekend-/ (تم التحقق 2026-12-29; tier 3: official site)
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Cafe Weekend." الإصدار 86182eea, 2026-12-28. https://mimirwiki.com/ar/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." الإصدار 5983dda0, 2026-12-29. https://mimirwiki.com/ar/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/cafe-weekend](https://mimirwiki.com/ar/wiki/cafe-weekend)

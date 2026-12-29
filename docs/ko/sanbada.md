@@ -4,10 +4,10 @@ subtitle: "미국 보스턴 올스턴의 화덕 생선구이 및 한식 정식 �
 canonical_url: https://mimirwiki.com/ko/wiki/sanbada
 language: ko
 page_class: entity
-revision_sha256: cc7e9dd8b1cf54b1bb4d162062d613f2fbac48705c97023c8d8fa69559fce926
-date_modified: 2026-12-28
+revision_sha256: 87f54563c97011435ea779e35ec278fd20ad958a8768faaea9786b4e7a08ae58
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 18
 alternates:
   md: https://mimirwiki.com/ko/wiki/sanbada.md
   txt: https://mimirwiki.com/ko/wiki/sanbada.txt
@@ -104,6 +104,17 @@ The Boston Globe(2026-06-18)는 산바다의 대기 보상 규정도 함께 보�
 
 참고로 `sanbadakorean.com`(2026-12-28 확인)은 구글 리뷰·문구를 그대로 옮긴 템플릿형 제3자 사이트로 보여(메뉴 미게시, "Listed on Google" 표기) 운영자 공식 홈페이지로 확인되지 않았다. 대중교통은 MBTA 그린라인 B선(Harvard Ave·Packard's Corner)과 66번 버스 이용이 가능하며(BU Today, 2025-11-19),[13] 2026년 7월 Boston Magazine의 Best of Boston 2026에서 'Best Korean Restaurant'에 선정되었다.[7][8]
 
+## 공개 평점 및 후기 수
+
+2026-12-29 기준 공개 플랫폼과 통합 Toast 페이지의 산바다(165 Brighton Ave, Allston, MA) 별점과 후기 수다.[12][16][17][18] 플랫폼별 집계 기준, 갱신 시점, 진지 통합 여부에 따라 수치가 다르다.[16][17][18]
+
+| 플랫폼 | 별점 | 후기·평가 수 | 확인일 | 비고 |
+| --- | --- | --- | --- | --- |
+| Toast (`toast.app/r/sanbada-jinjee`) | 4.8 / 5 | 39건 | 2026-12-29 | 진지·산바다 통합 페이지(`Jinjee / Sanbada - Allston - SBJ`) [16] |
+| Yelp (`yelp.com/biz/sanbada-boston`) | 4.7 / 5 | 173건 | 2026-12-29 | 산바다(165 Brighton Ave) Claimed 페이지 [17] |
+| Restaurantji (`restaurantji.com/ma/allston/sanbada-/`) | 4.6 / 5 | 175건 | 2026-12-29 | 제3자 식당 디렉터리 [12] |
+| ScrapeTable (`scrapetable.com/best/korean-bbq/boston-ma/sanbada`) | 4.8 / 5 | 827건 | 2026-12-29 | ScrapeTable(2026년 12월 갱신 표기)에 공개된 Google 후기 집계 [18] |
+
 ## 미확인 정보와 출처상 한계
 
 2026년 12월 28일 기준 산바다의 확인된 공식 온라인 채널은 인스타그램(`@sanbada.allston`), Linktree(`linktr.ee/sanbada.allston`), 공유 Toast e-기프트카드·주문 페이지다.[14][15] 운영자가 직접 관리하는 독립 공식 홈페이지는 확인되지 않았다(`sanbadakorean.com`은 구글 목록 미러형 제3자 사이트로 판단되어 1차 출처에서 제외). 공식 채널에서 아직 확인되지 않은 항목은 대표 전화번호, 온라인 주문 중단 중 전화 포장 가능 여부, 1인 단독 방문 좌석 규정, 2026년 12월 최신 정식 가격, 공휴일 영업시간, 야간 콘셉트 밤바다 개업 여부다.[3][4][11][14]
@@ -142,6 +153,10 @@ The Boston Globe(2026-06-18) 기준 산바다 정식은 점심 $22~$26, 저녁 $
 
 2026-12-28 기준 공식·언론 자료에서 밤바다의 정식 개업은 확인되지 않습니다. 2026년 3월 Boston.com은 7월 개업을 예상했으나, 5월 14일 보스톤코리아는 산바다 대기 인파 때문에 본격 영업하지 못하고 있다고 보도했습니다. [3][11]
 
+### 산바다의 공개 평점과 후기 수는 어느 정도인가요?
+
+2026-12-29 확인 기준 Yelp 4.7점(173건), Restaurantji 4.6점(175건)입니다. 진지·산바다 통합 Toast 페이지(Jinjee / Sanbada - Allston - SBJ)는 4.8점(39건)입니다. ScrapeTable(2026년 12월 갱신 표기)에는 Google 집계 기준 4.8점(827건)이 공개되어 있습니다. [12][16][17][18]
+
 ## 인용 문장
 
 - 산바다는 2026년 2월 14일 미국 보스턴 올스턴 브라이튼 애비뉴의 옛 태번인더스퀘어 건물 일부에 개업했다. [3]
@@ -176,14 +191,17 @@ The Boston Globe(2026-06-18) 기준 산바다 정식은 점심 $22~$26, 저녁 $
 9. Sanbada Opens in Allston. Boston Restaurant Talk. 게시일 2026-03-16. https://bostonrestaurants.blogspot.com/2026/03/sanbada-opens-in-allston.html (확인일 2026-12-23; tier 2: academic or news)
 10. 올스턴에 고급 고기구이, 생선구이 한정식, 포차 한꺼번에 탄생...산바다, 진지, 밤바다. 보스톤코리아 (BostonKorea). 게시일 2026-02-05. https://bostonkorea.com/news/%EC%98%AC%EC%8A%A4%ED%84%B4%EC%97%90-%EA%B3%A0%EA%B8%89-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4-%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4-%ED%95%9C%EC%A0%95%EC%8B%9D-%ED%8F%AC%EC%B0%A8-%ED%95%9C%EA%BA%BC%EB%B2%88%EC%97%90-%ED%83%84%EC%83%9D%EC%82%B0%EB%B0%94%EB%8B%A4/ (확인일 2026-12-23; tier 2: academic or news)
 11. 보스턴 고급 한식 고기구이집 '진지' 오픈…메뉴·가격·주문법 총정리. 보스톤코리아 (BostonKorea). 게시일 2026-05-14. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%84%B4-%EA%B3%A0%EA%B8%89-%ED%95%9C%EC%8B%9D-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4%EC%A7%91-%EC%A7%84%EC%A7%80-%EC%98%A4%ED%94%88%EB%A9%94%EB%89%B4%EA%B0%80%EA%B2%A9%EC%A3%BC%EB%AC%B8%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC/ (확인일 2026-12-23; tier 2: academic or news)
-12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (확인일 2026-12-28; tier 3: official site)
+12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (확인일 2026-12-29; tier 3: official site)
 13. Getting to Know Your Neighborhood: Allston. BU Today (Boston University). 게시일 2025-11-19. https://www.bu.edu/articles/2025/getting-to-know-your-neighborhood-allston/ (확인일 2026-12-23; tier 2: academic or news)
 14. 산바다 공식 인스타그램 (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (확인일 2026-12-28; tier 3: official site)
 15. 산바다 공식 Linktree. Sanbada. https://linktr.ee/sanbada.allston (확인일 2026-12-28; tier 3: official site)
+16. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (확인일 2026-12-29; tier 3: official site)
+17. SANBADA - Updated December 2026 - 173 Reviews - 500 Photos - 165 Brighton Ave, Boston, Massachusetts - Korean - Restaurant Reviews - Phone Number - Yelp. Yelp. https://www.yelp.com/biz/sanbada-boston (확인일 2026-12-29; tier 3: official site)
+18. SANBADA: Hours, Photos, Phone & Reviews (Boston, MA) | ScrapeTable. ScrapeTable. https://www.scrapetable.com/best/korean-bbq/boston-ma/sanbada (확인일 2026-12-29; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "산바다 (Sanbada)." 버전 cc7e9dd8, 2026-12-28. https://mimirwiki.com/ko/wiki/sanbada
+Mimirwiki. "산바다 (Sanbada)." 버전 87f54563, 2026-12-29. https://mimirwiki.com/ko/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/sanbada](https://mimirwiki.com/ko/wiki/sanbada)

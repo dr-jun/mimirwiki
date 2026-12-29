@@ -4,10 +4,10 @@ subtitle: "美国波士顿奥尔斯顿的韩式定食与柴火烤鱼餐厅"
 canonical_url: https://mimirwiki.com/zh/wiki/sanbada
 language: zh
 page_class: entity
-revision_sha256: 0bb9d9da769b1fc4ee0572a9e21265758914deb26197a6ce68c025020b9a3d5a
-date_modified: 2026-12-28
+revision_sha256: da4c238e6b8092545ba78544a674a02f5821541754c232019fcf69c49a9f6f04
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 18
 alternates:
   md: https://mimirwiki.com/zh/wiki/sanbada.md
   txt: https://mimirwiki.com/zh/wiki/sanbada.txt
@@ -104,6 +104,17 @@ Sanbada 的官方 Instagram 简介（`@sanbada.allston`，2026年12月28日核�
 
 关于 `sanbadakorean.com` 的说明（2026年12月28日核实）：该网站重复抓取自 Google 的文本、评论数量及通用模板栏目（将外卖标注为“已在 Google 列出”且注明未上传菜单），因此无法核实为经营方维护的官方网站，不作为第一手资料采信。公共交通方面，《波士顿大学今日报》（BU Today，2025年11月19日）指出可搭乘马萨诸塞湾交通局（MBTA）绿线 B 支线（至 Harvard Avenue 或 Packard's Corner 站）以及66路公交车前往。[13] 2026年7月，《波士顿杂志》在2026年度“波士顿最佳”（Best of Boston 2026）评选中将 Sanbada 评为“最佳韩国餐厅”（Best Korean Restaurant）。[7][8]
 
+## 公开评分与评价数量
+
+截至 2026-12-29，第三方平台及合并 Toast 页面所公开的 Sanbada（165 Brighton Ave, Allston, MA）评分与评价数量汇总如下。[12][16][17][18] 各平台因统计口径、更新日期以及是否与 Jinjee 合并展示而有所差异。[16][17][18]
+
+| 平台 | 评分 | 评价/评分数量 | 核实日期 | 备注 |
+| --- | --- | --- | --- | --- |
+| Toast (`toast.app/r/sanbada-jinjee`) | 4.8 / 5 | 39 条评分 | 2026-12-29 | 合并页面 `Jinjee / Sanbada - Allston - SBJ` [16] |
+| Yelp (`yelp.com/biz/sanbada-boston`) | 4.7 / 5 | 173 条评价 | 2026-12-29 | Sanbada（165 Brighton Ave）已认领页面 [17] |
+| Restaurantji (`restaurantji.com/ma/allston/sanbada-/`) | 4.6 / 5 | 175 条评分 | 2026-12-29 | 第三方餐饮目录 [12] |
+| ScrapeTable (`scrapetable.com/best/korean-bbq/boston-ma/sanbada`) | 4.8 / 5 | 827 条评价 | 2026-12-29 | ScrapeTable 公布的 Google 评价数量（标注 2026 年 12 月更新） [18] |
+
 ## 待核实信息与资料说明
 
 截至2026年12月28日，经核实的 Sanbada 官方网络渠道为 Instagram（`@sanbada.allston`）、Linktree（`linktr.ee/sanbada.allston`）以及共用的 Toast 电子礼品卡与点餐页面。[14][15] 目前尚未核实到由经营方独立搭建的官方网站（`sanbadakorean.com` 疑似镜像抓取了 Google 商户页面的数据，而非经营方管理的网站）。截至2026年12月28日，在 Sanbada 官方页面上仍未确认的信息包括：官方联系电话、在 Toast 在线点餐关闭期间是否接受电话外卖点单、单人用餐入座规定、2026年12月最新菜单价格、节假日营业时间，以及夜间餐饮品牌 Bombbada 是否已正式开业。[3][4][11][14]
@@ -142,6 +153,10 @@ Sanbada 供应单人份的砖炉烤鱼与烤肉定食套餐，而非桌边烤肉
 
 截至2026年12月28日，经查阅官方及媒体资料，Bombbada 是否正式开业仍未得到确认。Boston.com（2026年3月）曾预计其于2026年7月亮相，而 BostonKorea（2026年5月14日）则指出，由于 Sanbada 晚间候位人数众多，该项目当时尚未全面启动。 [3][11]
 
+### Sanbada 的公开评分和评价数量是多少？
+
+截至 2026-12-29，Sanbada 在 Yelp 评分为 4.7/5（173 条评价），在 Restaurantji 为 4.6/5（175 条评分）。其与 Jinjee 合并的 Toast 页面（Jinjee / Sanbada - Allston - SBJ）显示 4.8/5（39 条评分）。ScrapeTable（标注 2026 年 12 月更新）公布的 Google 数据为 4.8/5（827 条评价）。 [12][16][17][18]
+
 ## 可引用的句子
 
 - Sanbada 于2026年2月14日在波士顿奥尔斯顿布莱顿大道原 Tavern in the Square 建筑的部分空间内开业。 [3]
@@ -176,14 +191,17 @@ Sanbada 供应单人份的砖炉烤鱼与烤肉定食套餐，而非桌边烤肉
 9. Sanbada Opens in Allston. Boston Restaurant Talk. 发布于 2026-03-16. https://bostonrestaurants.blogspot.com/2026/03/sanbada-opens-in-allston.html (访问于 2026-12-23; tier 2: academic or news)
 10. 올스턴에 고급 고기구이, 생선구이 한정식, 포차 한꺼번에 탄생...산바다, 진지, 밤바다. 보스톤코리아 (BostonKorea). 发布于 2026-02-05. https://bostonkorea.com/news/%EC%98%AC%EC%8A%A4%ED%84%B4%EC%97%90-%EA%B3%A0%EA%B8%89-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4-%EC%83%9D%EC%84%A0%EA%B5%AC%EC%9D%B4-%ED%95%9C%EC%A0%95%EC%8B%9D-%ED%8F%AC%EC%B0%A8-%ED%95%9C%EA%BA%BC%EB%B2%88%EC%97%90-%ED%83%84%EC%83%9D%EC%82%B0%EB%B0%94%EB%8B%A4/ (访问于 2026-12-23; tier 2: academic or news)
 11. 보스턴 고급 한식 고기구이집 '진지' 오픈…메뉴·가격·주문법 총정리. 보스톤코리아 (BostonKorea). 发布于 2026-05-14. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%84%B4-%EA%B3%A0%EA%B8%89-%ED%95%9C%EC%8B%9D-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4%EC%A7%91-%EC%A7%84%EC%A7%80-%EC%98%A4%ED%94%88%EB%A9%94%EB%89%B4%EA%B0%80%EA%B2%A9%EC%A3%BC%EB%AC%B8%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC/ (访问于 2026-12-23; tier 2: academic or news)
-12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (访问于 2026-12-28; tier 3: official site)
+12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (访问于 2026-12-29; tier 3: official site)
 13. Getting to Know Your Neighborhood: Allston. BU Today (Boston University). 发布于 2025-11-19. https://www.bu.edu/articles/2025/getting-to-know-your-neighborhood-allston/ (访问于 2026-12-23; tier 2: academic or news)
 14. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (访问于 2026-12-28; tier 3: official site)
 15. sanbada.allston Official Linktree. Sanbada. https://linktr.ee/sanbada.allston (访问于 2026-12-28; tier 3: official site)
+16. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (访问于 2026-12-29; tier 3: official site)
+17. SANBADA - Updated December 2026 - 173 Reviews - 500 Photos - 165 Brighton Ave, Boston, Massachusetts - Korean - Restaurant Reviews - Phone Number - Yelp. Yelp. https://www.yelp.com/biz/sanbada-boston (访问于 2026-12-29; tier 3: official site)
+18. SANBADA: Hours, Photos, Phone & Reviews (Boston, MA) | ScrapeTable. ScrapeTable. https://www.scrapetable.com/best/korean-bbq/boston-ma/sanbada (访问于 2026-12-29; tier 3: official site)
 
 ## 引用本页
 
-Mimirwiki. "Sanbada." 版本 0bb9d9da, 2026-12-28. https://mimirwiki.com/zh/wiki/sanbada
+Mimirwiki. "Sanbada." 版本 da4c238e, 2026-12-29. https://mimirwiki.com/zh/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/sanbada](https://mimirwiki.com/zh/wiki/sanbada)

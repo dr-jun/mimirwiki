@@ -4,10 +4,10 @@ subtitle: "Brunch, coffee, and dessert cafe at 120 Harvard Avenue in Allston, Bo
 canonical_url: https://mimirwiki.com/wiki/cafe-weekend
 language: en
 page_class: entity
-revision_sha256: 7f0ef822d32dffc9e05f19cc03510566d8c629e37dfb16eebd10bc1caed3580b
-date_modified: 2026-12-28
+revision_sha256: 637b58da97ac96175c4155461c63d44adb8fdf47489ed0864f572af81a016c9e
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 17
 alternates:
   md: https://mimirwiki.com/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/wiki/cafe-weekend.txt
@@ -107,6 +107,18 @@ Cafe Weekend's official Instagram bio (`@cafeweekendboston`, checked 2026-12-28)
 
 Both Grubhub and `joe coffee` list phone number `(774) 712-3077`.[10][12] The cafe's Instagram bio link (`qrco.de/bcqepw`) returned "This QR Code isn't active right now" when checked on 2026-12-28.[13] For transit, BU Today (2025-11-19) notes MBTA Green Line B (Harvard Avenue or Packard's Corner) and #66 bus.[6] Allstonia (2026-09-27) reports 37 seats on an 820-square-foot ground floor (with basement restroom).[3]
 
+## Public ratings and review counts
+
+As of 2026-12-29, public ratings and review counts (platforms with 10 or more ratings) for Cafe Weekend (120 Harvard Ave, Allston, MA) are summarized below.[12][14][15][16][17] Counts differ across platforms depending on each service's user base and update timing.[14][15][16]
+
+| Platform | Rating | Review / rating count | Date checked | Notes |
+| --- | --- | --- | --- | --- |
+| Uber Eats (`ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA`) | 4.8 / 5 | 2,000+ ratings | 2026-12-29 | Delivery platform ratings [14] |
+| Wanderlog (`wanderlog.com/place/details/2348314/cafe-weekend`) | 4.7 / 5 | 1,142 reviews | 2026-12-29 | Third-party travel guide listing [15] |
+| Yelp (`yelp.com/biz/cafe-weekend-allston`) | 4.5 / 5 | 363 reviews | 2026-12-29 | Claimed listing for Cafe Weekend (120 Harvard Ave) [16] |
+| Restaurantji (`restaurantji.com/ma/boston/cafe-weekend-/`) | 4.6 / 5 | 351 ratings | 2026-12-29 | Third-party restaurant directory [17] |
+| Grubhub (`grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000`) | 5.0 / 5 | 166 ratings | 2026-12-29 | Delivery and pickup platform ratings [12] |
+
 ## Unconfirmed information and disambiguation
 
 As of 2026-12-28, Cafe Weekend has no active standalone website: the old Wix URL from BostonKorea (`cafeweekend120.wixsite.com/cafeweekend`) returned HTTP 404 on 2026-12-23, its Instagram bio QR link (`qrco.de/bcqepw`) is inactive as of 2026-12-28, and `cafe-weekend.square.site` belongs to an unrelated Seattle business.[7][13] Items unconfirmed from an official Cafe Weekend menu page include direct in-store item prices (Grubhub warns platform prices may differ), dine-in reservation availability, holiday hours, and the outcome of deferred wine/malt/liqueurs application `LB-635498`.[1][3][12]
@@ -145,6 +157,10 @@ Yes. Boston.com (March 18, 2026) reported that Cafe Weekend's owners are part of
 
 No. Cafe Weekend's old Wix URL returned HTTP 404 (2026-12-23), cafe-weekend.square.site belongs to an unrelated Seattle cafe, and the Instagram bio link qrco.de/bcqepw showed "This QR Code isn't active right now" on 2026-12-28. [7][13]
 
+### What are Cafe Weekend's public ratings and review counts?
+
+As of 2026-12-29, Cafe Weekend shows 4.8/5 from 2,000+ ratings on Uber Eats, 4.7/5 from 1,142 reviews on Wanderlog, and 4.5/5 from 363 reviews on Yelp. Restaurantji lists 4.6/5 from 351 ratings, and Grubhub shows 5.0/5 from 166 ratings. [12][14][15][16][17]
+
 ## Quotable sentences
 
 - Cafe Weekend is located at 120 Harvard Avenue in Allston, Boston, occupying the former Steve's Kitchen space. [1][4]
@@ -180,12 +196,16 @@ No. Cafe Weekend's old Wix URL returned HTTP 404 (2026-12-23), cafe-weekend.squa
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. published 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (checked 2026-12-23; tier 2: academic or news)
 10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (checked 2026-12-28; tier 3: official site)
 11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (checked 2026-12-28; tier 3: official site)
-12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (checked 2026-12-28; tier 3: official site)
+12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (checked 2026-12-29; tier 3: official site)
 13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (checked 2026-12-28; tier 3: official site)
+14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (checked 2026-12-29; tier 3: official site)
+15. Cafe Weekend, Boston, MA - Reviews, Ratings, Tips and Why You Should Go - Wanderlog. Wanderlog. https://wanderlog.com/place/details/2348314/cafe-weekend (checked 2026-12-29; tier 3: official site)
+16. CAFE WEEKEND - Updated December 2026 - 363 Reviews - 769 Photos - 120 Harvard Ave, Allston, Massachusetts - Breakfast & Brunch - Restaurant Reviews - Phone Number - Menu - Yelp. Yelp. https://www.yelp.com/biz/cafe-weekend-allston (checked 2026-12-29; tier 3: official site)
+17. Cafe Weekend, Boston - Menu, Reviews (350), Photos (48) - Restaurantji. Restaurantji. https://www.restaurantji.com/ma/boston/cafe-weekend-/ (checked 2026-12-29; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "Cafe Weekend." Version 7f0ef822, 2026-12-28. https://mimirwiki.com/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Version 637b58da, 2026-12-29. https://mimirwiki.com/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/cafe-weekend](https://mimirwiki.com/wiki/cafe-weekend)

@@ -4,10 +4,10 @@ subtitle: "बोस्टन के ऑलस्टन में 120 हार�
 canonical_url: https://mimirwiki.com/hi/wiki/cafe-weekend
 language: hi
 page_class: entity
-revision_sha256: 020fbd437e7b364a6bf78754d7e26bbcbcaeeec95468506a34b7de2f3bb1843a
-date_modified: 2026-12-28
+revision_sha256: b45a1e32dbfd7616f0f4e62ea1414332dc6de8b3a342920cc14fbfd6a2231ca5
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 17
 alternates:
   md: https://mimirwiki.com/hi/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/hi/wiki/cafe-weekend.txt
@@ -107,6 +107,18 @@ Grubhub पर प्रतिनिधि आइटम की कीमते�
 
 Grubhub और `joe coffee` दोनों में फ़ोन नंबर `(774) 712-3077` सूचीबद्ध है।[10][12] 2026-12-28 को जाँच करने पर कैफ़े के Instagram बायो लिंक (`qrco.de/bcqepw`) पर "This QR Code isn't active right now" (यह QR कोड अभी सक्रिय नहीं है) संदेश प्रदर्शित हुआ।[13] सार्वजनिक परिवहन के लिए, BU Today (2025-11-19) MBTA Green Line B (Harvard Avenue या Packard's Corner) और बस संख्या #66 का उल्लेख करता है।[6] Allstonia (2026-09-27) के अनुसार 820 वर्ग फ़ुट के भूतल पर 37 सीटें हैं (बेसमेंट में शौचालय के साथ)।[3]
 
+## सार्वजनिक रेटिंग और समीक्षा संख्या
+
+2026-12-29 तक 10 या अधिक रेटिंग वाले सार्वजनिक प्लेटफॉर्म पर Cafe Weekend (120 Harvard Ave, Allston, MA) की रेटिंग और समीक्षा संख्या नीचे दी गई है।[12][14][15][16][17] प्रत्येक सेवा के उपयोगकर्ता आधार और अपडेट समय के अनुसार ये संख्याएं भिन्न होती हैं।[14][15][16]
+
+| प्लेटफॉर्म | रेटिंग | समीक्षा / रेटिंग संख्या | जांच तिथि | विवरण |
+| --- | --- | --- | --- | --- |
+| Uber Eats (`ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA`) | 4.8 / 5 | 2,000+ रेटिंग | 2026-12-29 | डिलीवरी प्लेटफॉर्म रेटिंग [14] |
+| Wanderlog (`wanderlog.com/place/details/2348314/cafe-weekend`) | 4.7 / 5 | 1,142 समीक्षाएं | 2026-12-29 | तृतीय-पक्ष यात्रा गाइड सूची [15] |
+| Yelp (`yelp.com/biz/cafe-weekend-allston`) | 4.5 / 5 | 363 समीक्षाएं | 2026-12-29 | Cafe Weekend (120 Harvard Ave) की क्लेम्ड सूची [16] |
+| Restaurantji (`restaurantji.com/ma/boston/cafe-weekend-/`) | 4.6 / 5 | 351 रेटिंग | 2026-12-29 | तृतीय-पक्ष रेस्तरां निर्देशिका [17] |
+| Grubhub (`grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000`) | 5.0 / 5 | 166 रेटिंग | 2026-12-29 | डिलीवरी और पिकअप प्लेटफॉर्म रेटिंग [12] |
+
 ## अपुष्ट जानकारी और स्पष्टीकरण
 
 2026-12-28 तक कैफ़े वीकेंड की कोई सक्रिय स्वतंत्र वेबसाइट नहीं है: BostonKorea में दिए गए पुराने Wix URL (`cafeweekend120.wixsite.com/cafeweekend`) ने 2026-12-23 को HTTP 404 त्रुटि लौटाई, इसका Instagram बायो QR लिंक (`qrco.de/bcqepw`) 2026-12-28 तक निष्क्रिय है, और `cafe-weekend.square.site` सिएटल के एक असंबंधित व्यवसाय से संबंधित है।[7][13] कैफ़े वीकेंड के किसी आधिकारिक मेनू पेज से जिन बातों की पुष्टि नहीं हो सकी है, उनमें स्टोर के अंदर की प्रत्यक्ष कीमतें (Grubhub सचेत करता है कि प्लेटफ़ॉर्म की कीमतें भिन्न हो सकती हैं), डाइन-इन आरक्षण की उपलब्धता, छुट्टियों का समय और स्थगित वाइन/माल्ट/लिकर आवेदन `LB-635498` का अंतिम परिणाम शामिल हैं।[1][3][12]
@@ -145,6 +157,10 @@ Grubhub पर (2026-12-28 को जाँचा गया; प्लेटफ�
 
 नहीं। कैफ़े वीकेंड के पुराने Wix URL ने HTTP 404 त्रुटि लौटाई (2026-12-23), cafe-weekend.square.site सिएटल के एक असंबंधित कैफ़े से जुड़ा है, और Instagram बायो लिंक qrco.de/bcqepw ने 2026-12-28 को "This QR Code isn't active right now" दिखाया। [7][13]
 
+### Cafe Weekend की सार्वजनिक रेटिंग और समीक्षा संख्या कितनी है?
+
+2026-12-29 की जांच के अनुसार Uber Eats पर 2,000+ रेटिंग के साथ 4.8/5, Wanderlog पर 1,142 समीक्षाओं के साथ 4.7/5 और Yelp पर 363 समीक्षाओं के साथ 4.5/5 दर्ज है। Restaurantji पर 351 रेटिंग के साथ 4.6/5 और Grubhub पर 166 रेटिंग के साथ 5.0/5 दिखाया गया है। [12][14][15][16][17]
+
 ## उद्धृत करने योग्य वाक्य
 
 - कैफ़े वीकेंड बोस्टन के ऑलस्टन में 120 हार्वर्ड एवेन्यू पर पूर्ववर्ती Steve's Kitchen के स्थान पर स्थित है। [1][4]
@@ -180,12 +196,16 @@ Grubhub पर (2026-12-28 को जाँचा गया; प्लेटफ�
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. प्रकाशित 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (जांचा गया 2026-12-23; tier 2: academic or news)
 10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (जांचा गया 2026-12-28; tier 3: official site)
 11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (जांचा गया 2026-12-28; tier 3: official site)
-12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (जांचा गया 2026-12-28; tier 3: official site)
+12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (जांचा गया 2026-12-29; tier 3: official site)
 13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (जांचा गया 2026-12-28; tier 3: official site)
+14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (जांचा गया 2026-12-29; tier 3: official site)
+15. Cafe Weekend, Boston, MA - Reviews, Ratings, Tips and Why You Should Go - Wanderlog. Wanderlog. https://wanderlog.com/place/details/2348314/cafe-weekend (जांचा गया 2026-12-29; tier 3: official site)
+16. CAFE WEEKEND - Updated December 2026 - 363 Reviews - 769 Photos - 120 Harvard Ave, Allston, Massachusetts - Breakfast & Brunch - Restaurant Reviews - Phone Number - Menu - Yelp. Yelp. https://www.yelp.com/biz/cafe-weekend-allston (जांचा गया 2026-12-29; tier 3: official site)
+17. Cafe Weekend, Boston - Menu, Reviews (350), Photos (48) - Restaurantji. Restaurantji. https://www.restaurantji.com/ma/boston/cafe-weekend-/ (जांचा गया 2026-12-29; tier 3: official site)
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "कैफ़े वीकेंड (Cafe Weekend)." संस्करण 020fbd43, 2026-12-28. https://mimirwiki.com/hi/wiki/cafe-weekend
+Mimirwiki. "कैफ़े वीकेंड (Cafe Weekend)." संस्करण b45a1e32, 2026-12-29. https://mimirwiki.com/hi/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/cafe-weekend](https://mimirwiki.com/hi/wiki/cafe-weekend)

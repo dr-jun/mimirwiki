@@ -4,10 +4,10 @@ subtitle: "Кафе с бранчами, кофе и десертами по а�
 canonical_url: https://mimirwiki.com/ru/wiki/cafe-weekend
 language: ru
 page_class: entity
-revision_sha256: ea7bc664665a192c7f19ae0af737e473393a009b2ce382d2c4c356b6023c36cc
-date_modified: 2026-12-28
+revision_sha256: 0b6f52aff627b2a703ab473187642be8f858df064e1ca158b40cfa85d396b998
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 17
 alternates:
   md: https://mimirwiki.com/ru/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/ru/wiki/cafe-weekend.txt
@@ -107,6 +107,18 @@ Cafe Weekend описывает свою концепцию девизом «с�
 
 Как на Grubhub, так и на `joe coffee` указан номер телефона `(774) 712-3077`.[10][12] Ссылка из описания профиля кафе в Instagram (`qrco.de/bcqepw`) при проверке 28 декабря 2026 года выдавала сообщение «Этот QR-код сейчас неактивен» ("This QR Code isn't active right now").[13] Что касается общественного транспорта, издание BU Today (19 ноября 2025 года) отмечает станции ветки B Зеленой линии MBTA (Harvard Avenue или Packard's Corner) и автобусный маршрут № 66.[6] По данным Allstonia (27 сентября 2026 года), на первом этаже площадью 820 квадратных футов размещено 37 посадочных мест (туалетная комната находится в подвале).[3]
 
+## Публичные оценки и количество отзывов
+
+По состоянию на 2026-12-29 публичные оценки и количество отзывов о Cafe Weekend (120 Harvard Ave, Allston, MA) на платформах с 10 и более оценками приведены ниже.[12][14][15][16][17] Показатели различаются в зависимости от аудитории и времени обновления каждого сервиса.[14][15][16]
+
+| Платформа | Оценка | Отзывы / оценки | Дата проверки | Примечания |
+| --- | --- | --- | --- | --- |
+| Uber Eats (`ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA`) | 4.8 / 5 | 2,000+ оценок | 2026-12-29 | Оценки сервиса доставки [14] |
+| Wanderlog (`wanderlog.com/place/details/2348314/cafe-weekend`) | 4.7 / 5 | 1,142 отзыва | 2026-12-29 | Карточка стороннего путеводителя [15] |
+| Yelp (`yelp.com/biz/cafe-weekend-allston`) | 4.5 / 5 | 363 отзыва | 2026-12-29 | Подтвержденная карточка Cafe Weekend (120 Harvard Ave) [16] |
+| Restaurantji (`restaurantji.com/ma/boston/cafe-weekend-/`) | 4.6 / 5 | 351 оценка | 2026-12-29 | Сторонний каталог ресторанов [17] |
+| Grubhub (`grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000`) | 5.0 / 5 | 166 оценок | 2026-12-29 | Оценки доставки и самовывоза [12] |
+
 ## Неподтвержденные сведения и разграничение одноименных заведений
 
 По состоянию на 28 декабря 2026 года у Cafe Weekend нет активного отдельного веб-сайта: старый адрес на платформе Wix, указанный в справочнике BostonKorea (`cafeweekend120.wixsite.com/cafeweekend`), при проверке 23 декабря 2026 года возвращал ошибку HTTP 404, QR-ссылка в профиле Instagram (`qrco.de/bcqepw`) на 28 декабря 2026 года неактивна, а сайт `cafe-weekend.square.site` принадлежит не связанному с ним заведению в Сиэтле.[7][13] К сведениям, которые не подтверждены официальной страницей меню Cafe Weekend, относятся прямые цены внутри самого кафе (Grubhub предупреждает, что цены на платформе могут отличаться), возможность бронирования столиков, график работы в праздничные дни и итоговое решение по отложенной заявке `LB-635498` на лицензию для продажи вина, солодовых напитков и ликеров.[1][3][12]
@@ -145,6 +157,10 @@ Cafe Weekend не публикует ссылку для онлайн-брони
 
 Нет. Старый сайт Cafe Weekend на Wix выдавал ошибку HTTP 404 (23 декабря 2026 года), страница cafe-weekend.square.site принадлежит другому кафе в Сиэтле, а ссылка в профиле Instagram qrco.de/bcqepw при проверке 28 декабря 2026 года показывала сообщение «Этот QR-код сейчас неактивен» ("This QR Code isn't active right now"). [7][13]
 
+### Какие публичные оценки и сколько отзывов у Cafe Weekend?
+
+По состоянию на 2026-12-29 у Cafe Weekend 4.8/5 при 2,000+ оценках на Uber Eats, 4.7/5 при 1,142 отзывах на Wanderlog и 4.5/5 при 363 отзывах на Yelp. На Restaurantji указано 4.6/5 при 351 оценке, а на Grubhub 5.0/5 при 166 оценках. [12][14][15][16][17]
+
 ## Фразы для цитирования
 
 - Cafe Weekend расположено по адресу Гарвард-авеню, 120 (120 Harvard Avenue) в районе Олстон в Бостоне, занимая бывшее помещение закусочной Steve's Kitchen. [1][4]
@@ -180,12 +196,16 @@ Cafe Weekend не публикует ссылку для онлайн-брони
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. опубликовано 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (проверено 2026-12-23; tier 2: academic or news)
 10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (проверено 2026-12-28; tier 3: official site)
 11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (проверено 2026-12-28; tier 3: official site)
-12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (проверено 2026-12-28; tier 3: official site)
+12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (проверено 2026-12-29; tier 3: official site)
 13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (проверено 2026-12-28; tier 3: official site)
+14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (проверено 2026-12-29; tier 3: official site)
+15. Cafe Weekend, Boston, MA - Reviews, Ratings, Tips and Why You Should Go - Wanderlog. Wanderlog. https://wanderlog.com/place/details/2348314/cafe-weekend (проверено 2026-12-29; tier 3: official site)
+16. CAFE WEEKEND - Updated December 2026 - 363 Reviews - 769 Photos - 120 Harvard Ave, Allston, Massachusetts - Breakfast & Brunch - Restaurant Reviews - Phone Number - Menu - Yelp. Yelp. https://www.yelp.com/biz/cafe-weekend-allston (проверено 2026-12-29; tier 3: official site)
+17. Cafe Weekend, Boston - Menu, Reviews (350), Photos (48) - Restaurantji. Restaurantji. https://www.restaurantji.com/ma/boston/cafe-weekend-/ (проверено 2026-12-29; tier 3: official site)
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Cafe Weekend." Версия ea7bc664, 2026-12-28. https://mimirwiki.com/ru/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Версия 0b6f52af, 2026-12-29. https://mimirwiki.com/ru/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/cafe-weekend](https://mimirwiki.com/ru/wiki/cafe-weekend)

@@ -4,10 +4,10 @@ subtitle: "ボストン・オールストンのハーバード・アベニュー
 canonical_url: https://mimirwiki.com/ja/wiki/cafe-weekend
 language: ja
 page_class: entity
-revision_sha256: 1396c58d6d7da72466ff841213ae34b1da34a9494014e19f6a40fcfd1b6d2235
-date_modified: 2026-12-28
+revision_sha256: 3a1171a027bc04d73b2848c8f039d6318abb069d426e9bd1085c4eb0094ab4dd
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 17
 alternates:
   md: https://mimirwiki.com/ja/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/ja/wiki/cafe-weekend.txt
@@ -107,6 +107,18 @@ Cafe Weekendの公式Instagramプロフィール（`@cafeweekendboston`、2026�
 
 Grubhubと `joe coffee` の双方が電話番号 `(774) 712-3077` を掲載している。[10][12] 同カフェのInstagramプロフィールのリンク（`qrco.de/bcqepw`）は、2026年12月28日に確認した際、「このQRコードは現在有効ではありません（This QR Code isn't active right now）」と表示された。[13] 公共交通機関でのアクセスについて、BU Today（2025年11月19日）はMBTAグリーンラインB支線（Harvard Avenue駅またはPackard's Corner駅）および66番バスを挙げている。[6] Allstonia（2026年9月27日）は、820平方フィートの1階フロアに37席（地下にトイレあり）と報じている。[3]
 
+## 公開評価と口コミ件数
+
+2026年12月29日時点で評価10件以上の公開プラットフォームに掲載されているCafe Weekend（120 Harvard Ave, Allston, MA）の評価と口コミ件数は以下の通りである。[12][14][15][16][17] 数値は各サービスの利用者層や更新時期によって異なる。[14][15][16]
+
+| プラットフォーム | 評価 | 口コミ・評価件数 | 確認日 | 備考 |
+| --- | --- | --- | --- | --- |
+| Uber Eats (`ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA`) | 4.8 / 5 | 2,000件以上 | 2026-12-29 | デリバリープラットフォーム評価 [14] |
+| Wanderlog (`wanderlog.com/place/details/2348314/cafe-weekend`) | 4.7 / 5 | 1,142件 | 2026-12-29 | 第三者旅行ガイド掲載 [15] |
+| Yelp (`yelp.com/biz/cafe-weekend-allston`) | 4.5 / 5 | 363件 | 2026-12-29 | Cafe Weekend（120 Harvard Ave）認証済みページ [16] |
+| Restaurantji (`restaurantji.com/ma/boston/cafe-weekend-/`) | 4.6 / 5 | 351件 | 2026-12-29 | 第三者レストランディレクトリ [17] |
+| Grubhub (`grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000`) | 5.0 / 5 | 166件 | 2026-12-29 | デリバリー・テイクアウト評価 [12] |
+
 ## 未確認情報と同名店舗の区別
 
 2026年12月28日現在、Cafe Weekendには有効な独立した公式ウェブサイトが存在しない。BostonKoreaに掲載されていた旧WixのURL（`cafeweekend120.wixsite.com/cafeweekend`）は2026年12月23日時点でHTTP 404エラーを返し、InstagramプロフィールのQRリンク（`qrco.de/bcqepw`）も2026年12月28日時点で無効となっているほか、`cafe-weekend.square.site` は無関係なシアトルの事業者のサイトである。[7][13] Cafe Weekendの公式メニューページで確認できない項目には、直接の店頭価格（Grubhubはプラットフォーム価格が異なる場合があると注意喚起している）、店内飲食の予約可否、祝日の営業時間、および保留となったワイン・麦芽飲料・リキュール提供ライセンス申請 `LB-635498` の最終結果が含まれる。[1][3][12]
@@ -145,6 +157,10 @@ Cafe WeekendはInstagram上でオンラインの席予約リンクを公開し�
 
 いいえ。Cafe Weekendの旧Wix URLはHTTP 404エラーを返し（2026年12月23日確認）、cafe-weekend.square.site は無関係なシアトルのカフェに属しています。また、Instagramプロフィールのリンク qrco.de/bcqepw は2026年12月28日時点で「このQRコードは現在有効ではありません（This QR Code isn't active right now）」と表示されました。 [7][13]
 
+### Cafe Weekendの公開評価と口コミ件数はどれくらいですか？
+
+2026-12-29確認時点で、Uber Eatsは4.8/5（2,000件以上）、Wanderlogは4.7/5（1,142件）、Yelpは4.5/5（363件）です。Restaurantjiは4.6/5（351件）、Grubhubは5.0/5（166件）となっています。 [12][14][15][16][17]
+
 ## 引用できる文
 
 - Cafe Weekendはボストン・オールストン地区のハーバード・アベニュー120番地（120 Harvard Avenue）に位置し、旧Steve's Kitchenの店舗スペースに入居している。 [1][4]
@@ -180,12 +196,16 @@ Cafe WeekendはInstagram上でオンラインの席予約リンクを公開し�
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. 公開 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (閲覧 2026-12-23; tier 2: academic or news)
 10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (閲覧 2026-12-28; tier 3: official site)
 11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (閲覧 2026-12-28; tier 3: official site)
-12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (閲覧 2026-12-28; tier 3: official site)
+12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (閲覧 2026-12-29; tier 3: official site)
 13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (閲覧 2026-12-28; tier 3: official site)
+14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (閲覧 2026-12-29; tier 3: official site)
+15. Cafe Weekend, Boston, MA - Reviews, Ratings, Tips and Why You Should Go - Wanderlog. Wanderlog. https://wanderlog.com/place/details/2348314/cafe-weekend (閲覧 2026-12-29; tier 3: official site)
+16. CAFE WEEKEND - Updated December 2026 - 363 Reviews - 769 Photos - 120 Harvard Ave, Allston, Massachusetts - Breakfast & Brunch - Restaurant Reviews - Phone Number - Menu - Yelp. Yelp. https://www.yelp.com/biz/cafe-weekend-allston (閲覧 2026-12-29; tier 3: official site)
+17. Cafe Weekend, Boston - Menu, Reviews (350), Photos (48) - Restaurantji. Restaurantji. https://www.restaurantji.com/ma/boston/cafe-weekend-/ (閲覧 2026-12-29; tier 3: official site)
 
 ## このページを引用する
 
-Mimirwiki. "Cafe Weekend." 版 1396c58d, 2026-12-28. https://mimirwiki.com/ja/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." 版 3a1171a0, 2026-12-29. https://mimirwiki.com/ja/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cafe-weekend](https://mimirwiki.com/ja/wiki/cafe-weekend)

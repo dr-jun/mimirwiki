@@ -4,10 +4,10 @@ subtitle: "미국 보스턴 올스턴 120 Harvard Ave의 브런치·커피·디�
 canonical_url: https://mimirwiki.com/ko/wiki/cafe-weekend
 language: ko
 page_class: entity
-revision_sha256: 84af1121f26df1336a99f3c59a0b5be189cb6feaa9ea795593d41192a64ec2b0
-date_modified: 2026-12-28
+revision_sha256: 7a1b8f39507d4feaa56a5749259746315acb6b7d6aeba82cc69e0f833c834266
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 17
 alternates:
   md: https://mimirwiki.com/ko/wiki/cafe-weekend.md
   txt: https://mimirwiki.com/ko/wiki/cafe-weekend.txt
@@ -107,6 +107,18 @@ BU Today(2025-11-19)의 올스턴 지역 안내는 샥슈카(달걀 2개, 미트
 
 Grubhub과 `joe coffee` 모두 전화번호 `(774) 712-3077`을 기재한다.[10][12] 인스타그램 소개란 QR 링크(`qrco.de/bcqepw`)는 2026년 12월 28일 확인 시 비활성 상태(`This QR Code isn't active right now`)였다.[13] 대중교통은 MBTA 그린라인 B선(Harvard Ave·Packard's Corner)과 66번 버스로 접근할 수 있으며(BU Today, 2025-11-19),[6] Allstonia(2026-09-27) 기준 1층(820제곱피트) 37석·지하 화장실 1개 규모다.[3]
 
+## 공개 평점 및 후기 수
+
+2026-12-29 기준 평가 10건 이상 플랫폼의 카페 위캔드(120 Harvard Ave, Allston, MA) 별점과 후기 수다.[12][14][15][16][17] 플랫폼별 이용자층과 갱신 시점에 따라 수치가 다르다.[14][15][16]
+
+| 플랫폼 | 별점 | 후기·평가 수 | 확인일 | 비고 |
+| --- | --- | --- | --- | --- |
+| Uber Eats (`ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA`) | 4.8 / 5 | 2,000건 이상 | 2026-12-29 | 배달 플랫폼 평점 [14] |
+| Wanderlog (`wanderlog.com/place/details/2348314/cafe-weekend`) | 4.7 / 5 | 1,142건 | 2026-12-29 | 제3자 여행 가이드 공개 집계 [15] |
+| Yelp (`yelp.com/biz/cafe-weekend-allston`) | 4.5 / 5 | 363건 | 2026-12-29 | Cafe Weekend(120 Harvard Ave) Claimed 페이지 [16] |
+| Restaurantji (`restaurantji.com/ma/boston/cafe-weekend-/`) | 4.6 / 5 | 351건 | 2026-12-29 | 제3자 식당 디렉터리 [17] |
+| Grubhub (`grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000`) | 5.0 / 5 | 166건 | 2026-12-29 | 배달·포장 플랫폼 평점 [12] |
+
 ## 미확인 정보와 동명 업소 구분
 
 2026년 12월 28일 기준 보스턴 카페 위캔드의 활성 공식 웹사이트는 확인되지 않는다: 기존 보스톤코리아에 실린 Wix 주소(`cafeweekend120.wixsite.com/cafeweekend`)는 HTTP 404, 인스타그램 QR 링크(`qrco.de/bcqepw`)는 비활성 상태이며, `cafe-weekend.square.site`는 워싱턴주 시애틀의 별개 동명 카페다.[7][13] 미확인 항목은 매장 내 실제 단가(Grubhub 가격은 플랫폼 설정 가격으로 매장가와 다를 수 있음), 테이블 예약 가능 여부, 공휴일 영업시간, 주류 면허 신청(`LB-635498`) 후속 결과다.[1][3][12]
@@ -145,6 +157,10 @@ Grubhub(2026-12-28 확인, 매장가보다 높을 수 있음) 기준 주말 라�
 
 아니요. 기존 Wix 주소는 HTTP 404(2026-12-23 확인), cafe-weekend.square.site는 시애틀의 별개 카페 사이트이며, 인스타그램 QR 링크(qrco.de/bcqepw)는 2026-12-28 확인 시 비활성 상태입니다. [7][13]
 
+### 카페 위캔드의 공개 평점과 후기 수는 어느 정도인가요?
+
+2026-12-29 확인 기준 Uber Eats 4.8점(2,000건 이상), Wanderlog 4.7점(1,142건), Yelp 4.5점(363건)입니다. Restaurantji는 4.6점(351건), Grubhub은 5.0점(166건)으로 표시됩니다. [12][14][15][16][17]
+
 ## 인용 문장
 
 - 카페 위캔드는 보스턴 올스턴 120 Harvard Ave 옛 스티브스 키친 자리에 있다. [1][4]
@@ -180,12 +196,16 @@ Grubhub(2026-12-28 확인, 매장가보다 높을 수 있음) 기준 주말 라�
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. 게시일 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (확인일 2026-12-23; tier 2: academic or news)
 10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (확인일 2026-12-28; tier 3: official site)
 11. 카페 위캔드 공식 인스타그램 (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (확인일 2026-12-28; tier 3: official site)
-12. Cafe Weekend 메뉴·영업시간 | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (확인일 2026-12-28; tier 3: official site)
+12. Cafe Weekend 메뉴·영업시간 | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (확인일 2026-12-29; tier 3: official site)
 13. 카페 위캔드 인스타그램 QR 링크(비활성). QR Code Generator. https://qrco.de/bcqepw (확인일 2026-12-28; tier 3: official site)
+14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (확인일 2026-12-29; tier 3: official site)
+15. Cafe Weekend, Boston, MA - Reviews, Ratings, Tips and Why You Should Go - Wanderlog. Wanderlog. https://wanderlog.com/place/details/2348314/cafe-weekend (확인일 2026-12-29; tier 3: official site)
+16. CAFE WEEKEND - Updated December 2026 - 363 Reviews - 769 Photos - 120 Harvard Ave, Allston, Massachusetts - Breakfast & Brunch - Restaurant Reviews - Phone Number - Menu - Yelp. Yelp. https://www.yelp.com/biz/cafe-weekend-allston (확인일 2026-12-29; tier 3: official site)
+17. Cafe Weekend, Boston - Menu, Reviews (350), Photos (48) - Restaurantji. Restaurantji. https://www.restaurantji.com/ma/boston/cafe-weekend-/ (확인일 2026-12-29; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "카페 위캔드 (Cafe Weekend)." 버전 84af1121, 2026-12-28. https://mimirwiki.com/ko/wiki/cafe-weekend
+Mimirwiki. "카페 위캔드 (Cafe Weekend)." 버전 7a1b8f39, 2026-12-29. https://mimirwiki.com/ko/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cafe-weekend](https://mimirwiki.com/ko/wiki/cafe-weekend)
