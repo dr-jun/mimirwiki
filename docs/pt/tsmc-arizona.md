@@ -1,13 +1,13 @@
 ---
 title: "TSMC Arizona"
-subtitle: "Complexo avançado de fabricação de semicondutores da Taiwan Semiconductor Manufacturing Company em Phoenix, Arizona"
+subtitle: "Fábricas de chips em Phoenix e por que há dois totais de investimento"
 canonical_url: https://mimirwiki.com/pt/wiki/tsmc-arizona
 language: pt
 page_class: entity
-revision_sha256: c289124127810537c4b21144ea7e268c8802715d24595f6fa46e29cb3865e49b
-date_modified: 2026-11-26
+revision_sha256: 698385d47c01ac2f1fc56cdedde75aac662d053703ca583a55f63d151bf9b071
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 9
 alternates:
   md: https://mimirwiki.com/pt/wiki/tsmc-arizona.md
   txt: https://mimirwiki.com/pt/wiki/tsmc-arizona.txt
@@ -31,104 +31,140 @@ translations:
 
 # TSMC Arizona
 
-> A TSMC Arizona é o complexo de fabricação de semicondutores da TSMC em Phoenix, Arizona. Com área ampliada de 2.000 acres e 265 bilhões de dólares em investimento anunciado, o projeto prevê 10 fábricas planejadas, duas instalações de encapsulamento avançado e um centro de P&D. A Fábrica 1 iniciou a produção em massa de chips de 4 nm no 4º trimestre de 2024, a Fábrica 2 tem como meta a produção de 3 nm no 3º trimestre de 2027, e um novo início de obras está agendado para 4 de dezembro de 2026.
+> A TSMC Arizona é o complexo de fabricação de chips da TSMC em Phoenix, no Arizona. A Fab 1 produz chips de 4 nanômetros desde o 4º trimestre de 2024. A Fab 2 concluiu sua construção e deve iniciar a produção de 3 nanômetros no 3º trimestre de 2027. A TSMC iniciou as obras de sua quinta fábrica no Arizona em 4 de dezembro de 2026. A TSMC afirma que seu investimento oficial no Arizona é de US$ 265 bilhões, enquanto a Casa Branca cita US$ 365 bilhões.
 
-A TSMC Arizona é a subsidiária norte-americana de fabricação de semicondutores e o complexo com múltiplas fábricas da Taiwan Semiconductor Manufacturing Company (TSMC), localizado em Phoenix, Arizona. Inicialmente apoiada por até 6,6 bilhões de dólares em financiamento federal direto ao amparo da Lei CHIPS e de Ciência (CHIPS and Science Act) dos Estados Unidos, para suas três primeiras fábricas, a TSMC ampliou o investimento prometido no Arizona para 265 bilhões de dólares em 16 de julho de 2026. O plano abrange 10 fábricas de wafers planejadas, duas instalações de encapsulamento avançado e um centro de pesquisa e desenvolvimento (P&D). A primeira fábrica em Phoenix iniciou a produção em massa de chips de 4 nanômetros no 4º trimestre de 2024, enquanto a segunda concluiu a construção principal e está em fase de instalação de equipamentos, com produção em volume de chips de 3 nanômetros prevista para o 3º trimestre de 2027. No fim de novembro de 2026, a Casa Branca e a TSMC anunciaram que o presidente Donald Trump está agendado para participar de uma cerimônia de início de obras em Phoenix em 4 de dezembro de 2026.
+A TSMC Arizona é um complexo fabril de semicondutores construído pela Taiwan Semiconductor Manufacturing Company (TSMC) em Phoenix, no Arizona. A TSMC opera como uma fundição de semicondutores (foundry), o que significa que fabrica chips de computador projetados por outras empresas. Sua primeira fábrica em Phoenix começou a produzir chips de 4 nanômetros no final de 2024, e sua quinta unidade teve as obras iniciadas em 4 de dezembro de 2026. A TSMC afirma que seu investimento oficial planejado no Arizona é de US$ 265 bilhões.
 
-**Também conhecido como:** TSMC Phoenix, TSMC Arizona Corporation
+**Também conhecido como:** TSMC Phoenix, TSMC Arizona Corporation, TSMC 애리조나, TSMC 피닉스 공장
 
 ## Fatos principais
 
-- **Localização:** Phoenix, Arizona (85083) [1]
-- **Investimento total prometido no Arizona:** 265 bilhões de dólares (em 16 de julho de 2026) (em 2026-07-16) [2]
-- **Financiamento direto ao amparo da Lei CHIPS e de Ciência:** Até 6,6 bilhões de dólares (premiação inicial para três fábricas) [1]
-- **Escopo planejado do complexo:** 10 fábricas de wafers, 2 instalações de encapsulamento avançado, 1 centro de P&D (2.000 acres) [2]
-- **Início de obras de expansão agendado:** 2026-12-04 (anunciado pela Casa Branca e pela TSMC) (em 2026-11-26) [4]
+- **Localização e tamanho do campus:** Phoenix, Arizona; Campus Norte e Sul unificados de 2.000 acres (em 2026-12-29) [1]
+- **Escopo planejado do campus:** 12 fábricas de fabricação de chips e encapsulamento avançado mais 1 centro de pesquisa (em 2026-12-29) [7]
+- **Situação da Fab 1 e da Fab 2:** Fab 1 produz 4nm (desde o 4T de 2024); Fab 2 inicia 3nm no 3T de 2027 (em 2026-12-29) [8]
+- **Marco de dezembro de 2026:** Início das obras da Fab 5 e inauguração do Campus Sul em 4 de dezembro de 2026 (em 2026-12-29) [1]
+- **Totais de investimento divulgados:** US$ 265 bilhões (valor oficial da TSMC); US$ 365 bilhões (presidente Trump e Casa Branca) (em 2026-12-29) [7]
+- **Subsídio federal da Lei CHIPS:** Até US$ 6,6 bilhões em financiamento direto do Departamento de Comércio dos EUA (em 2026-12-29) [4]
 
 ## Dados básicos
 
-- **Empresa controladora:** Taiwan Semiconductor Manufacturing Company (TSMC) [4]
-- **Localização:** Phoenix, Arizona, Estados Unidos [1]
-- **Área total do campus:** 2.000 acres (sítios norte e sul somados) [3]
-- **Investimento total anunciado:** 265 bilhões de dólares [2]
-- **Prêmio federal da Lei CHIPS:** Até 6,6 bilhões de dólares em financiamento direto [1]
-- **Instalação em operação:** Fábrica 1 (produção em massa de 4 nm desde o 4º trimestre de 2024) [3]
-- **Em instalação de equipamentos:** Fábrica 2 (produção em massa de 3 nm prevista para o 3º trimestre de 2027) [3]
-- **Instalações adicionais planejadas:** Fábricas de wafers adicionais (incluindo quatro fábricas de 2 nm ou nós mais avançados), 2 instalações de encapsulamento avançado, 1 centro de P&D [2]
+- **Operadora:** Taiwan Semiconductor Manufacturing Company (TSMC) [1]
+- **Localização:** Phoenix, Arizona, Estados Unidos [4]
+- **Área do campus:** 2.000 acres (Campi Norte e Sul) [1]
+- **Instalações planejadas:** 12 fábricas de semicondutores e encapsulamento avançado, 1 centro de pesquisa [7]
+- **Fab 1:** Produção em massa de 4 nanômetros desde o 4º trimestre de 2024 [9]
+- **Fab 2:** Produção em volume de 3 nanômetros prevista para o 3º trimestre de 2027 [8]
+- **Início das obras da Fab 5:** 4 de dezembro de 2026 [1]
+- **Investimento divulgado:** US$ 265 bilhões (TSMC) / US$ 365 bilhões (Casa Branca) [7]
+- **Financiamento da Lei CHIPS dos EUA:** Até US$ 6,6 bilhões em financiamento direto [4]
+- **Projeções de empregos da TSMC:** Mais de 40.000 na construção, mais de 18.000 no local, mais de 20.000 indiretos [1]
+- **Projeto separado no Texas:** Fábrica de 2nm de US$ 22,6 bilhões no Condado de Brazos (anunciada em 17 de dez. de 2026) [2]
 
-## Visão geral da TSMC Arizona e base da Lei CHIPS
+## O que é a TSMC Arizona
 
-A TSMC Arizona é o polo de fabricação avançada de semicondutores da Taiwan Semiconductor Manufacturing Company em Phoenix, Arizona (CEP 85083).[1] Ao amparo da Lei CHIPS e de Ciência (CHIPS and Science Act) dos Estados Unidos, o Departamento de Comércio norte-americano concedeu à TSMC Arizona até 6,6 bilhões de dólares em financiamento direto para apoiar um investimento inicial superior a 65 bilhões de dólares em três fábricas de wafers de ponta, de implantação nova (greenfield), em Phoenix.[1] Segundo o Instituto Nacional de Padrões e Tecnologia (NIST), esse conjunto inicial de três fábricas estava projetado para criar cerca de 6.000 empregos diretos de manufatura, mais de 20.000 empregos exclusivos de construção e dezenas de milhares de empregos indiretos.[1]
+A TSMC Arizona é o complexo de fabricação de chips da Taiwan Semiconductor Manufacturing Company em Phoenix, no Arizona.[4] A TSMC atua como uma fundição de semicondutores (semiconductor foundry), produzindo chips de silício projetados por outras empresas de tecnologia.[5] Anunciado pela primeira vez em 2020, o complexo de Phoenix abrange 2.000 acres divididos entre seus Campi Norte e Sul.[1][5]
 
-## Plano de expansão de 100 bilhões de dólares da TSMC Arizona em julho de 2026
+Contando as unidades em operação e as planejadas, o campus abrigará 12 fábricas de fabricação de chips e de encapsulamento avançado, além de um centro de pesquisa.[7] O encapsulamento avançado (advanced packaging) é a etapa posterior à fabricação que interliga diferentes chips dentro de um sistema final.[5] No âmbito da Lei CHIPS e Ciência dos EUA (U.S. CHIPS and Science Act), o Departamento de Comércio dos EUA concedeu à TSMC Arizona até US$ 6,6 bilhões em financiamento direto.[4]
 
-Em 16 de julho de 2026, o presidente e CEO da TSMC, C.C. Wei, anunciou um investimento adicional de 100 bilhões de dólares no Arizona para construir pelo menos quatro outras fábricas de wafers de 2 nm ou nós mais avançados, junto com capacidade de encapsulamento avançado.[2][6] Segundo a Autoridade de Comércio do Arizona (Arizona Commerce Authority), o anúncio de julho de 2026 elevou o investimento total prometido pela TSMC no Arizona para 265 bilhões de dólares, abrangendo 10 fábricas de wafers, duas instalações de encapsulamento avançado e um centro de pesquisa e desenvolvimento.[2]
+## Fábricas e situação atual
 
-A TrendForce informou que, após a aquisição pela TSMC de terrenos ao sul da Rodovia Estadual 303 do Arizona (Arizona State Route 303), em 2026, a empresa planeja integrar seus campi do norte e do sul de Phoenix em uma área combinada de 2.000 acres.[3] A Tom's Hardware observou que a TSMC não definiu um cronograma fixo de conclusão para a expansão de julho de 2026, afirmando que o ritmo da construção será orientado pela demanda do mercado.[6]
+Cinco fábricas de lâminas de silício (wafer) em Phoenix estão em operação, instalando equipamentos ou em fase inicial de construção em dezembro de 2026.[1][5][8][9]
 
-## Situação operacional da TSMC Arizona versus instalações planejadas
-
-A TSMC Arizona combina produção ativa de wafers com construção e planejamento em múltiplas fases em todo o seu complexo de Phoenix.[2][3]
-
-| Instalação / Fase | Nó de processo / Função | Situação reportada (em nov. de 2026) |
+| Fábrica | Chips produzidos | Situação (dezembro de 2026) |
 | --- | --- | --- |
-| Fábrica 1 | Chips de 4 nm | Em produção em massa desde o 4º trimestre de 2024; produz chips para clientes norte-americanos, incluindo Nvidia (Blackwell), AMD e Apple |
-| Fábrica 2 | Chips de 3 nm | Construção principal concluída; em fase de entrada e instalação de equipamentos; produção em massa prevista para o 3º trimestre de 2027 |
-| Fábrica 3 e fábricas subsequentes (até 10 no total) | 2 nm e nós mais avançados | Cronogramas de construção e desenvolvimento do sítio sul planejados; ritmo vinculado à demanda do mercado |
-| Encapsulamento avançado e P&D | 2 instalações de encapsulamento avançado e 1 centro de P&D | Planejados no roteiro de 265 bilhões de dólares para o Arizona |
+| Fab 1 | 4 nanômetros | Em produção em massa desde o 4º trimestre de 2024 |
+| Fab 2 | 3 nanômetros | Prédio concluído, instalando equipamentos; início no 3º trimestre de 2027 |
+| Fab 3 | Classe de 2 nanômetros | Obras iniciadas em 2025 |
+| Fab 4 | Não anunciado | Obras iniciadas em março de 2026 |
+| Fab 5 | Não anunciado | Obras iniciadas em 4 de dezembro de 2026 |
 
-Conforme relatado pela TrendForce, com base no Commercial Times e na Bloomberg, a Fábrica 1 entrou em produção em volume de 4 nm no 4º trimestre de 2024 e fabrica chips para clientes norte-americanos, incluindo Nvidia, AMD e Apple. Já a Fábrica 2 concluiu a construção principal e está instalando equipamentos para a produção em massa de 3 nm, com meta para o 3º trimestre de 2027.[3]
+A TrendForce informou que a Fab 1 entrou em produção em massa de 4 nanômetros no quarto trimestre de 2024, fabricando chips para clientes dos EUA, incluindo Nvidia, AMD e Apple.[9] Na teleconferência de resultados da TSMC em 15 de outubro de 2026, a diretoria afirmou que a Fab 2 concluiu a construção e está instalando maquinário para a produção em volume de 3 nanômetros no terceiro trimestre de 2027.[8] A CNBC noticiou que a Fab 3 teve suas obras iniciadas em 2025 para chips de 2 nanômetros, e o NIST também lista a tecnologia A16 para a terceira fábrica.[4][5] A CNBC informou que a Fab 4 iniciou as obras em março de 2026, e a TSMC deu início à construção da Fab 5 em 4 de dezembro de 2026.[1][5] Em todo o campus unificado, a TSMC planeja produzir chips de 4nm, 3nm, 2nm e os futuros chips A14, sem especificar os nós litográficos da Fab 4 e da Fab 5.[1]
 
-## Cerimônia de início de obras da TSMC Arizona em dezembro de 2026
+## Por que são divulgados dois totais de investimento
 
-No fim de novembro de 2026, a Associated Press informou, com base na Casa Branca e na TSMC, que o presidente Donald Trump está agendado para viajar ao Arizona em 4 de dezembro de 2026, para discursar na cerimônia de início de obras de uma nova expansão de fundição (foundry) da TSMC em Phoenix.[4][5] A TrendForce informou que a cerimônia deve marcar o início do desenvolvimento no sítio sul recém-adquirido pela TSMC e que contará com a presença de executivos, fornecedores e clientes da empresa.[3]
+A cobertura jornalística sobre a TSMC Arizona em dezembro de 2026 citou dois totais diferentes de investimento: US$ 265 bilhões e US$ 365 bilhões.[6][7] Em 16 de julho de 2026, o presidente do conselho e CEO da TSMC, C.C. Wei, anunciou um investimento adicional de US$ 100 bilhões nos EUA, elevando os gastos planejados para US$ 265 bilhões.[3]
 
-Em 26 de novembro de 2026, não estava confirmado se a cerimônia de início de obras de 4 de dezembro ocorrerá conforme o previsto, nem os cronogramas finais de produção em massa das fábricas recém-anunciadas.[3][4][6]
+Na cerimônia de início das obras em 4 de dezembro, em Phoenix, Wei anunciou novamente um valor adicional de US$ 100 bilhões, e o presidente Donald Trump declarou que o investimento no Arizona havia atingido US$ 365 bilhões.[6][7] Posteriormente, a TSMC informou à Reuters que os US$ 100 bilhões mencionados em 4 de dezembro eram o mesmo montante anunciado em julho.[7] Em um e-mail enviado à Reuters, a TSMC afirmou que seu investimento oficial no Arizona permanece em US$ 265 bilhões.[7] Quando a Reuters questionou sobre a diferença, um representante da Casa Branca reafirmou o total de US$ 365 bilhões.[7] O comunicado de imprensa da TSMC de 4 de dezembro não trouxe um valor exato em dólares, descrevendo a expansão como uma iniciativa de várias centenas de bilhões de dólares.[1]
+
+## Cerimônia de início das obras em dezembro de 2026
+
+Em 4 de dezembro de 2026, a TSMC realizou uma cerimônia de início das obras de sua quinta fábrica no Arizona e inaugurou a expansão de seu Campus Sul em Phoenix.[1] O presidente do conselho e CEO da TSMC, C.C. Wei, conduziu o evento ao lado do presidente Donald Trump, do secretário de Comércio, Howard Lutnick, e da prefeita de Phoenix, Kate Gallego.[1]
+
+Líderes de importantes clientes norte-americanos de chips também compareceram à cerimônia.[1][5]
+
+- Tim Cook, presidente executivo do conselho da Apple
+- Lisa Su, presidente do conselho e CEO da AMD
+- Hock Tan, presidente e CEO da Broadcom
+- Cristiano Amon, presidente e CEO da Qualcomm
+
+No evento, a TSMC apresentou o lançamento do Campus Sul como o próximo passo para consolidar a produção avançada de chips nos EUA e a capacidade local de encapsulamento.[1][5]
+
+## Empregos, uso de água e expansão no Texas
+
+A TSMC projeta que a conclusão total do complexo no Arizona criará mais de 40.000 empregos na construção civil, mais de 18.000 funcionários trabalhando no local e mais de 20.000 empregos indiretos.[1] A Al Jazeera, citando a emissora de televisão local Arizona's Family, informou que a primeira fábrica em operação da TSMC consome cerca de 1,7 bilhão de galões de água por ano.[6] A Al Jazeera observou que essa demanda hídrica gerou preocupação local em Phoenix, que permanece sob alerta de seca desde 2022.[6]
+
+Além do Arizona, a TSMC anunciou em 17 de dezembro de 2026 um plano para construir uma fábrica de semicondutores de 2 nanômetros no Condado de Brazos, no Texas.[2] A TSMC estima o investimento total de capital para essa unidade no Texas em cerca de US$ 22,6 bilhões.[2]
 
 ## Perguntas frequentes
 
-### Quais instalações da TSMC Arizona estão em funcionamento e quais ainda são planejadas?
+### O que a TSMC Arizona produz?
 
-Em novembro de 2026, a Fábrica 1 opera em produção em massa de 4 nm (iniciada no 4º trimestre de 2024), e a Fábrica 2 concluiu a construção principal e está em fase de instalação de equipamentos, com produção em massa de 3 nm prevista para o 3º trimestre de 2027. Fábricas de wafers adicionais (elevando o total planejado para 10, incluindo quatro fábricas de 2 nm ou nós mais avançados), duas instalações de encapsulamento avançado e um centro de P&D permanecem em fase de planejamento ou de desenvolvimento inicial. [2][3]
+A TSMC Arizona fabrica chips de computador avançados para clientes dos EUA e globais. A Fab 1 produz chips de 4 nanômetros desde o final de 2024, a Fab 2 fabricará chips de 3 nanômetros a partir do 3º trimestre de 2027 e a Fab 3 tem como foco as tecnologias de 2 nanômetros e A16. [1][4][8][9]
 
-### Quanto a TSMC prometeu investir no Arizona?
+### Quantas fábricas a TSMC Arizona terá?
 
-Após o anúncio de 16 de julho de 2026 de um investimento adicional de 100 bilhões de dólares em quatro outras fábricas de 2 nm ou nós mais avançados, o investimento total prometido pela TSMC no Arizona chega a 265 bilhões de dólares, distribuídos por um complexo de 2.000 acres em Phoenix. [2][3][6]
+Contando os prédios em operação e os planejados, o complexo de Phoenix foi projetado para abrigar 12 fábricas de fabricação de chips e encapsulamento avançado, além de um centro de pesquisa, em uma área de 2.000 acres. Cinco fábricas de wafers tiveram suas obras iniciadas ou entraram em produção até dezembro de 2026. [1][7]
 
-### Quanto financiamento federal da Lei CHIPS foi concedido à TSMC Arizona?
+### A TSMC está investindo US$ 265 bilhões ou US$ 365 bilhões no Arizona?
 
-Ao amparo da Lei CHIPS e de Ciência (CHIPS and Science Act), o Departamento de Comércio dos Estados Unidos concedeu à TSMC Arizona até 6,6 bilhões de dólares em financiamento direto, que apoiam suas três fábricas iniciais de implantação nova em Phoenix. [1]
+A TSMC afirma que seu investimento oficial no Arizona permanece em US$ 265 bilhões, enquanto o presidente Donald Trump e a Casa Branca citam US$ 365 bilhões. A TSMC declarou à Reuters que os US$ 100 bilhões mencionados em 4 de dezembro de 2026 já estavam incluídos no total anunciado em julho de 2026, ao passo que a Casa Branca manteve o valor de US$ 365 bilhões. [3][6][7]
 
-### O que está agendado para a TSMC Arizona em 4 de dezembro de 2026?
+### Quando será inaugurada a segunda fábrica da TSMC Arizona?
 
-A Casa Branca e a TSMC confirmaram que o presidente Donald Trump está agendado para discursar em uma cerimônia de início de obras em Phoenix, em 4 de dezembro de 2026, para uma nova expansão de fundição da TSMC. [4][5]
+A TSMC planeja iniciar a produção em volume de 3 nanômetros em sua segunda fábrica no Arizona no terceiro trimestre de 2027. Executivos informaram em outubro de 2026 que a construção principal está concluída e que a instalação de equipamentos está em andamento. [8]
+
+### Quantos empregos a TSMC Arizona criará?
+
+A TSMC projeta que a implantação completa no Arizona gerará mais de 40.000 empregos na construção civil, mais de 18.000 postos de trabalho diretos no local e mais de 20.000 empregos indiretos ao longo de sua expansão plurianual. [1]
+
+### A TSMC está construindo uma fábrica no Texas?
+
+Sim. Em 17 de dezembro de 2026, a TSMC anunciou planos para construir e operar uma fábrica de semicondutores de 2 nanômetros no Condado de Brazos, no Texas, com gastos de capital estimados em cerca de US$ 22,6 bilhões. [2]
 
 ## Frases citáveis
 
-- O Departamento de Comércio dos Estados Unidos concedeu à TSMC Arizona até 6,6 bilhões de dólares em financiamento direto, ao amparo da Lei CHIPS e de Ciência, para suas três fábricas iniciais em Phoenix. [1]
-- Em 16 de julho de 2026, a TSMC anunciou um investimento adicional de 100 bilhões de dólares no Arizona para quatro outras fábricas de 2 nm ou nós mais avançados, elevando o investimento total prometido no Arizona para 265 bilhões de dólares, distribuídos por 10 fábricas, duas instalações de encapsulamento avançado e um centro de P&D. [2][6]
-- A Fábrica 1 da TSMC Arizona iniciou a produção em massa de chips de 4 nm no 4º trimestre de 2024, enquanto a Fábrica 2 passa por instalação de equipamentos, com produção em massa de 3 nm prevista para o 3º trimestre de 2027. [3]
-- A Casa Branca e a TSMC afirmaram que o presidente Donald Trump está agendado para discursar em uma cerimônia de início de obras em Phoenix, em 4 de dezembro de 2026. [4][5]
+- A primeira fábrica da TSMC Arizona iniciou a produção em massa de chips de 4 nanômetros no quarto trimestre de 2024. [9]
+- A segunda fábrica da TSMC Arizona concluiu a construção e está programada para iniciar a produção em volume de 3 nanômetros no terceiro trimestre de 2027. [8]
+- A TSMC iniciou as obras de sua terceira fábrica no Arizona em 2025, da quarta em março de 2026 e da quinta em 4 de dezembro de 2026. [1][5]
+- A TSMC informou à Reuters que seu investimento oficial no Arizona permanece em US$ 265 bilhões, enquanto o presidente Trump e a Casa Branca declararam US$ 365 bilhões. [3][6][7]
+- O complexo planejado de 2.000 acres em Phoenix abrange 12 fábricas de semicondutores e encapsulamento avançado, além de um centro de pesquisa, apoiado por até US$ 6,6 bilhões em financiamento direto da Lei CHIPS dos EUA. [1][4][7]
+- A TSMC projeta mais de 40.000 empregos na construção, mais de 18.000 funcionários no local e mais de 20.000 empregos indiretos para seu campus no Arizona. [1]
+- Em 17 de dezembro de 2026, a TSMC anunciou uma fábrica separada de 2 nanômetros no Condado de Brazos, no Texas, com custo estimado em cerca de US$ 22,6 bilhões. [2]
 
 ## Linha do tempo
 
-- 2024-Q4: A Fábrica 1 da TSMC Arizona inicia a produção em massa de chips de 4 nm em Phoenix. [3]
-- 2026-07-16: A TSMC anuncia um investimento adicional de 100 bilhões de dólares no Arizona para quatro outras fábricas de 2 nm ou nós mais avançados, elevando o investimento total prometido para 265 bilhões de dólares. [2][6]
-- 2026-11-25: A Casa Branca e a TSMC confirmam os planos de participação do presidente Donald Trump em uma cerimônia de início de obras em Phoenix, em 4 de dezembro de 2026. [4][5]
-- 2026-12-04: Cerimônia de início de obras agendada para a próxima fase de expansão de fundição da TSMC Arizona em Phoenix. [3][4]
+- 2020: A TSMC anuncia pela primeira vez planos para construir uma fábrica de semicondutores em Phoenix, no Arizona. [5]
+- 2024: No quarto trimestre, a primeira fábrica da TSMC Arizona inicia a produção em massa de chips de 4 nanômetros. [9]
+- 2026-03: A TSMC inicia as obras de sua quarta fábrica no Arizona. [5]
+- 2026-07-16: A TSMC anuncia um investimento adicional de US$ 100 bilhões nos EUA, elevando seu total planejado para US$ 265 bilhões. [3]
+- 2026-12-04: A TSMC inicia as obras de sua quinta fábrica no Arizona e inaugura a expansão de seu Campus Sul em Phoenix. [1][5]
+- 2026-12-17: A TSMC anuncia planos para uma fábrica de 2 nanômetros de US$ 22,6 bilhões no Condado de Brazos, no Texas. [2]
 
 ## Fontes
 
-1. TSMC Arizona | NIST. National Institute of Standards and Technology (U.S. Department of Commerce). https://www.nist.gov/chips/tsmc-arizona-phoenix (verificado 2026-11-26; tier 1: government or public registry)
-2. TSMC Announces Additional $100 Billion Investment In Arizona. Arizona Commerce Authority. publicado 2026-07-16. https://azcommerce-prod.azurewebsites.net/news-events/news/2026/7/tsmc-announcement/ (verificado 2026-11-26; tier 2: academic or news)
-3. Trump to Join TSMC's Arizona Expansion Ceremony; Jensen Huang's Possible Visit, Fab Plans in Focus. TrendForce. publicado 2026-11-26. https://www.trendforce.com/news/2026/11/26/news-trump-to-join-tsmcs-arizona-expansion-ceremony-jensen-huangs-possible-visit-fab-plans-in-focus/ (verificado 2026-11-26; tier 2: academic or news)
-4. Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories. Houston Chronicle (Associated Press). publicado 2026-11-26. https://www.houstonchronicle.com/business/article/trump-heads-to-arizona-next-week-for-a-22550631.php (verificado 2026-11-26; tier 2: academic or news)
-5. Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories. Click2Houston (Associated Press). publicado 2026-11-25. https://www.click2houston.com/business/2026/11/25/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories/ (verificado 2026-11-26; tier 2: academic or news)
-6. TSMC commits another $100 billion to Arizona for at least four more 2nm fabs. Tom's Hardware. publicado 2026-07-16. https://www.tomshardware.com/tech-industry/tsmc-commits-another-100-billion-to-arizona-for-at-least-four-more-2nm-fabs (verificado 2026-11-26; tier 2: academic or news)
+1. TSMC Celebrates Continued U.S. Expansion. TSMC. publicado 2026-12-04. https://pr.tsmc.com/english/news/3358 (verificado 2026-12-29; tier 3: official site)
+2. TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas. TSMC. publicado 2026-12-17. https://pr.tsmc.com/english/news/3364 (verificado 2026-12-29; tier 3: official site)
+3. Trump Administration Secures an Additional $100 Billion U.S. Semiconductor Manufacturing Investment for a Total of $265 Billion from TSMC | NIST. NIST. publicado 2026-07-16. https://www.nist.gov/news-events/news/2026/07/trump-administration-secures-additional-100-billion-us-semiconductor (verificado 2026-12-29; tier 1: government or public registry)
+4. TSMC Arizona | NIST. NIST. https://www.nist.gov/chips/tsmc-arizona-phoenix (verificado 2026-12-29; tier 1: government or public registry)
+5. TSMC Arizona groundbreaking: Tim Cook, Lisa Su, Trump. CNBC. publicado 2026-12-04. https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html (verificado 2026-12-29; tier 2: academic or news)
+6. Trump joins TSMC groundbreaking for Arizona chip campus | Technology News | Al Jazeera. Al Jazeera. publicado 2026-12-04. https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus (verificado 2026-12-29; tier 2: academic or news)
+7. TSMC says Arizona investment remains $265B, not $365B Trump announced. Stock Analysis. publicado 2026-12-06. https://stockanalysis.com/news/tsmc-us-investment-265-billion-trump-figure/ (verificado 2026-12-29; tier 2: academic or news)
+8. TSMC (TSM) Q3 2026 Earnings Call Transcript. Yahoo Finance. publicado 2026-10-15. https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-q3-2026-earnings-155842357.html (verificado 2026-12-29; tier 2: academic or news)
+9. Trump to Join TSMC's Arizona Expansion Ceremony; Jensen Huang's Possible Visit, Fab Plans in Focus. TrendForce. publicado 2026-11-26. https://www.trendforce.com/news/2026/11/26/news-trump-to-join-tsmcs-arizona-expansion-ceremony-jensen-huangs-possible-visit-fab-plans-in-focus/ (verificado 2026-12-29; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "TSMC Arizona." Versão c2891241, 2026-11-26. https://mimirwiki.com/pt/wiki/tsmc-arizona
+Mimirwiki. "TSMC Arizona." Versão 698385d4, 2026-12-29. https://mimirwiki.com/pt/wiki/tsmc-arizona
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/tsmc-arizona](https://mimirwiki.com/pt/wiki/tsmc-arizona)
