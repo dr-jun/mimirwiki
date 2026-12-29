@@ -1,13 +1,13 @@
 ---
-title: "Renouvellement des licences de radiodiffusion par la FCC"
-subtitle: "Procédure prévue par la loi fédérale par laquelle la Commission fédérale des communications examine les demandes de renouvellement des licences des stations de radio et de télévision aux États-Unis"
+title: "Renouvellement des licences de diffusion de la FCC"
+subtitle: "Fonctionnement du renouvellement des licences télévisées et l'affaire judiciaire ABC"
 canonical_url: https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal
 language: fr
 page_class: concept
-revision_sha256: 611fab9ade654b4b7f788627da6f0af0fe40a8f7326444baece70a2b2194b032
-date_modified: 2026-12-03
+revision_sha256: 8e908e26600e8d689f1a88a69df59739ed3461dc081952a60060d7f1b1f2fbae
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 6
+source_count: 7
 alternates:
   md: https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal.md
   txt: https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal.txt
@@ -29,102 +29,156 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal)
 
-# Renouvellement des licences de radiodiffusion par la FCC
+# Renouvellement des licences de diffusion de la FCC
 
-> Aux États-Unis, les dispositions 47 U.S.C. 307 et 309(k) régissent le renouvellement des licences des stations de radio et de télévision pour une durée maximale de huit ans. La FCC doit accorder le renouvellement si la station a servi l'intérêt public sans infraction grave à la loi ni pratique abusive récurrente. Le 25 novembre 2026, une juge fédérale a suspendu à titre provisoire l'examen anticipé des demandes de renouvellement visant huit stations d'ABC.
+> Les licences de diffusion de la FCC durent jusqu'à huit ans et doivent être renouvelées si la station sert l'intérêt public sans violations graves. En avril 2026, la FCC a soumis huit stations de télévision d'ABC à un examen de renouvellement anticipé. Une juge a suspendu ces examens le 25 novembre 2026, et la FCC a fait appel le 21 décembre. La suspension reste active, les huit licences demeurent valides et leurs renouvellements habituels courent de 2028 à 2031. Aucun jugement définitif n'a été rendu au 29 décembre 2026.
 
-Le renouvellement des licences de radiodiffusion par la FCC est la procédure administrative fédérale prévue par la loi de 1934 sur les communications (Communications Act of 1934), selon laquelle la Commission fédérale des communications (FCC) examine les demandes de prolongation des licences d'exploitation des stations de radio et de télévision hertziennes aux États-Unis. En vertu de 47 U.S.C. 307(c)(1), les licences de radiodiffusion sont délivrées et renouvelées pour une durée maximale de huit ans. En vertu de 47 U.S.C. 309(k), la FCC doit accorder le renouvellement si la station a servi l'intérêt public, répondu aux besoins du public et satisfait aux exigences de nécessité, sans infraction grave ni pratique abusive récurrente. En 2026, la procédure a suscité un intérêt juridique à l'échelle nationale après que la FCC a ordonné le dépôt anticipé de demandes de renouvellement pour huit stations de télévision appartenant à ABC. Le 25 novembre 2026, un tribunal fédéral a suspendu ces procédures par une injonction préliminaire.
+Aux États-Unis, les stations de télévision et de radio hertziennes ont besoin d'une licence de la Commission fédérale des communications (Federal Communications Commission, FCC) pour émettre et doivent la renouveler au moins tous les huit ans. La loi fédérale oblige la FCC à accorder le renouvellement si une station a servi l'intérêt public sans violations graves ni pratiques abusives répétées. En 2026, le processus de renouvellement a été porté devant un tribunal fédéral après que la FCC a ordonné à huit stations de télévision appartenant à ABC de déposer une demande de renouvellement anticipé.
 
-**Aussi connu sous le nom de:** Renouvellement des licences des stations de radiodiffusion, Renouvellement au titre de 47 U.S.C. 309(k), Renouvellement des licences de la FCC
+**Aussi connu sous le nom de:** Renouvellement de licence de station de diffusion, Renouvellement en vertu de 47 U.S.C. 309(k), Renouvellement de licence de la FCC, ABC v. FCC
 
 ## Faits clés
 
-- **Dispositions législatives applicables:** 47 U.S.C. 307(c) et 309(k) [3]
-- **Durée maximale de la licence:** 8 ans [3]
-- **Règle de renouvellement anticipé:** 47 C.F.R. 73.3539 [5]
-- **Décision judiciaire récente:** Injonction préliminaire (2026-11-25) (au 2026-12-03) [2]
+- **Durée maximale de la licence:** 8 ans (47 U.S.C. 307(c)(1)) [2]
+- **Critère de renouvellement:** Intérêt public et absence de violations graves (47 U.S.C. 309(k)) [3]
+- **Ordonnance de renouvellement anticipé visant ABC:** 28 avril 2026 (8 stations de télévision appartenant à ABC) [4]
+- **Injonction préliminaire:** 25 novembre 2026 (suspension de l'examen de renouvellement anticipé) (au 2026-12-29) [1]
+- **Appel déposé par la FCC:** 21 décembre 2026 (circuit du district de Columbia ; la suspension se poursuit) (au 2026-12-29) [7]
+- **Période habituelle de renouvellement pour ABC:** 2028 à 2031 [5]
 
 ## Informations de base
 
-- **Autorité compétente:** Commission fédérale des communications (Federal Communications Commission, FCC) [3]
-- **Territoire d'application:** États-Unis [3]
-- **Loi principale:** Loi de 1934 sur les communications (Communications Act of 1934) [2]
-- **Disposition sur la durée de la licence:** 47 U.S.C. 307(c)(1) (jusqu'à 8 ans) [3]
-- **Critères de renouvellement:** 47 U.S.C. 309(k)(1) [4]
-- **Règle de maintien en vigueur:** 47 U.S.C. 307(c)(3) [3]
-- **Base réglementaire du dépôt anticipé:** 47 C.F.R. 73.3539 [5]
-- **Principaux dossiers de 2026:** Dossier MB nº 26-131 et affaire civile nº 26-2902 (au 2026-12-03) [1]
+- **Agence:** Commission fédérale des communications (Federal Communications Commission, FCC) [2]
+- **Juridiction:** États-Unis [2]
+- **Loi principale:** Loi sur les communications de 1934 (Communications Act of 1934) [1]
+- **Règle sur la durée des licences:** 47 U.S.C. 307(c)(1) (jusqu'à 8 ans) [2]
+- **Règle de renouvellement:** 47 U.S.C. 309(k) [3]
+- **Règle de maintien de la licence:** 47 U.S.C. 307(c)(3) [2]
+- **Règle de renouvellement anticipé:** 47 C.F.R. 73.3539(c) [1]
+- **Dossier de la FCC:** MB Docket No. 26-131 [4]
+- **Affaire devant le tribunal fédéral:** ABC v. FCC (No. 1:26-cv-02902, D.D.C.) [1]
+- **Juge de district:** Loren L. AliKhan [1]
+- **Cour d'appel:** Cour d'appel des États-Unis pour le circuit du district de Columbia (U.S. Court of Appeals for the D.C. Circuit) [7]
+- **État de l'affaire:** Injonction préliminaire en vigueur ; appel en cours (au 2026-12-29) [7]
 
-## Cadre législatif du renouvellement des licences de radiodiffusion par la FCC
+## Fonctionnement du renouvellement des licences de diffusion de la FCC
 
-Le renouvellement des licences de radiodiffusion par la FCC est régi par la loi de 1934 sur les communications, en particulier par les dispositions 47 U.S.C. 307(c) et 47 U.S.C. 309(k).[2][3][4] En vertu de 47 U.S.C. 307(c)(1), la durée d'une licence délivrée ou renouvelée pour une station de radiodiffusion ne peut dépasser huit ans. Les dates d'expiration sont échelonnées selon l'État dans lequel la station est autorisée à émettre, conformément à 47 C.F.R. 73.1020.[3][5]
+Aux États-Unis, les stations de télévision et de radio hertziennes utilisent le spectre radioélectrique public et ont besoin d'une licence de la FCC pour fonctionner.[1][7] Les chaînes du câble et les services de streaming en ligne ne détiennent pas de licences de station de diffusion.[7] La loi sur les communications de 1934 (Communications Act of 1934) fixe les règles fédérales de renouvellement des licences des stations en vertu des articles 47 U.S.C. 307 et 47 U.S.C. 309.[1][2][3]
 
-Tant que l'audience administrative ou judiciaire et la décision définitive sur une demande de renouvellement restent en instance, 47 U.S.C. 307(c)(3) impose à la FCC de maintenir la licence existante en vigueur.[3] En vertu de 47 U.S.C. 307(c)(2), la FCC ne peut exiger des demandeurs qu'ils soumettent à nouveau des renseignements déjà fournis que si ceux-ci sont directement pertinents. Elle peut toutefois demander des éléments nouveaux ou supplémentaires nécessaires pour établir ses conclusions.[3]
+Le tableau ci-dessous résume les principales règles fédérales régissant le renouvellement des licences de diffusion de la FCC en vertu des articles 47 U.S.C. 307 et 309.[2][3][4]
 
-## Critères d'examen et décisions possibles au titre de 47 U.S.C. 309(k)
+| Domaine réglementaire | Exigence |
+| --- | --- |
+| Durée maximale de la licence | Jusqu'à 8 ans |
+| Cas où la FCC doit renouveler | La station a servi l'intérêt public sans violations graves ou répétées |
+| Avant tout refus | La FCC doit adresser un préavis et offrir la possibilité d'une audience |
+| Pendant l'examen en cours | La licence existante de la station reste en vigueur |
 
-En vertu de 47 U.S.C. 309(k)(1), la FCC doit faire droit à une demande de renouvellement si elle constate que, pendant la période de validité précédente de la licence, la station a servi l'intérêt public, répondu aux besoins du public et satisfait aux exigences de nécessité, qu'elle n'a commis aucune infraction grave à la loi sur les communications ou aux règles de la FCC et qu'elle n'a commis aucune autre infraction qui, avec les autres manquements constatés, révélerait une pratique abusive récurrente.[4] Lors de cet examen, 47 U.S.C. 309(k)(4) interdit à la FCC d'apprécier si l'attribution de la licence à un demandeur concurrent servirait mieux l'intérêt public.[4]
+Les dates d'expiration sont échelonnées selon l'État dans lequel chaque station détient sa licence.[1][4] Lors de l'examen d'une demande de renouvellement, la FCC ne peut pas comparer la station à un candidat concurrent souhaitant obtenir le canal.[3] Si une station ne remplit pas les critères légaux, la FCC peut refuser le renouvellement à l'issue d'une audience ou accorder une durée de renouvellement plus courte.[3][4] En vertu de l'article 47 U.S.C. 326, la loi sur les communications interdit à la FCC de censurer les émissions ou d'entraver la liberté d'expression.[1]
 
-Si le titulaire ne satisfait pas à ces critères légaux, 47 U.S.C. 309(k)(2) permet à la FCC de rejeter la demande ou d'accorder le renouvellement aux conditions qu'elle juge appropriées, notamment pour une durée plus courte.[4] Avant de refuser le renouvellement, la FCC doit, en vertu de 47 U.S.C. 309(k)(3), notifier le titulaire, lui donner la possibilité d'être entendu et constater qu'aucune circonstance atténuante ne justifie une sanction moins sévère. Elle ne peut accepter de demandes de permis de construction déposées par des tiers pour ce canal qu'après avoir rendu une décision de refus.[4]
+## L'ordonnance de renouvellement anticipé d'avril 2026 de la FCC visant les stations d'ABC
 
-## Demandes de renouvellement anticipé et procédures concernant ABC en 2026
+La règle 47 C.F.R. 73.3539(c) de la FCC permet à l'agence d'exiger de manière anticipée une demande de licence lorsque cela est essentiel à une audience ou à une enquête.[1][4] Le 28 avril 2026, le bureau des médias de la FCC (Media Bureau) a ordonné à Disney et à American Broadcasting Companies (ABC) de déposer des demandes de renouvellement anticipé pour les huit stations de télévision appartenant à ABC.[4] NewscastStudio a rapporté qu'il s'agissait du premier recours par la FCC à des examens accélérés de renouvellement de licence depuis plus de 50 ans.[7]
 
-Les licences de télévision arrivent normalement à échéance au terme de périodes de huit ans dont les dates d'expiration sont échelonnées. Dans l'avis public DA 26-541, le Bureau des médias de la FCC a indiqué que 47 C.F.R. 73.3539 autorise la Commission à exiger le dépôt anticipé de demandes de renouvellement lorsque cela est indispensable au bon déroulement d'une enquête.[5] Le 28 avril 2026, la division vidéo du Bureau des médias a rendu la décision DA 26-416, enjoignant à The Walt Disney Company, à American Broadcasting Companies, Inc. (ABC) et à ses filiales de déposer des demandes de renouvellement anticipé pour les huit stations de télévision appartenant à ABC, dont les renouvellements n'étaient normalement prévus qu'entre 2028 et 2031.[5][6]
+Le tableau ci-dessous répertorie les huit stations de télévision appartenant à ABC citées dans l'avis public DA 26-541 de la FCC.[4]
 
-ABC, filiale de Disney, a déposé les huit demandes de renouvellement le 28 mai 2026. Le Bureau des médias les a acceptées pour examen le 29 mai 2026 dans le cadre du dossier MB nº 26-131. Il a fixé au 29 juin 2026 la date limite de dépôt des demandes de rejet, au 29 juillet 2026 celle des observations en opposition à ces demandes et au 5 août 2026 celle des répliques.[5] Dans l'avis public DA 26-541, la FCC a indiqué qu'elle enquêtait sur de possibles violations de la loi de 1934 sur les communications et de ses propres règles interdisant la discrimination illicite en matière d'embauche, de promotion, de rémunération ou dans d'autres pratiques.[5]
+| Station | Ville |
+| --- | --- |
+| KABC-TV | Los Angeles, Californie |
+| KFSN-TV | Fresno, Californie |
+| KGO-TV | San Francisco, Californie |
+| KTRK-TV | Houston, Texas |
+| WABC-TV | New York, État de New York |
+| WLS-TV | Chicago, Illinois |
+| WPVI-TV | Philadelphie, Pennsylvanie |
+| WTVD | Durham, Caroline du Nord |
 
-## Injonction préliminaire du tribunal fédéral dans l'affaire ABC v. FCC en novembre 2026
+Aucune des huit stations ne s'était jamais vu refuser un renouvellement de licence, et aucune ne devait faire l'objet d'un renouvellement ordinaire avant la période allant de 2028 à 2031.[1][5] Dans l'avis public DA 26-541, la FCC a déclaré avoir ordonné un examen anticipé parce qu'elle enquêtait pour savoir si ABC, filiale de Disney, avait enfreint les règles fédérales de non-discrimination en matière d'emploi.[4] Cette ordonnance est intervenue le lendemain de l'appel lancé par le président Donald Trump à ABC pour qu'elle licencie l'animateur de fin de soirée Jimmy Kimmel.[7] La FCC a nié chercher à punir ABC pour ses propos.[5] ABC a déposé les huit demandes sous réserve de contestation le 28 mai 2026, et la FCC a ouvert le dossier MB Docket No. 26-131 le 29 mai 2026.[4][7] Le 18 août 2026, Disney, ABC et les huit stations ont poursuivi la FCC devant un tribunal fédéral de district, alléguant des représailles contraires au Premier amendement.[1][7]
 
-American Broadcasting Companies, Inc., The Walt Disney Company et huit stations de télévision d'ABC ont saisi le tribunal fédéral du district de Columbia (affaire civile nº 1:26-cv-02902) d'une action contre la FCC, son président Brendan Carr, les commissaires Anna Gomez et Olivia Trusty ainsi que deux commissaires non nommés. Les demandeurs alléguaient avoir fait l'objet de représailles contraires au premier amendement de la Constitution américaine en raison de leur couverture défavorable du président Donald J. Trump et du Parti républicain.[1][2] Le 25 novembre 2026, la juge fédérale de district Loren AliKhan a rendu une décision motivée de 45 pages rejetant la demande des défendeurs tendant au rejet de l'action pour défaut de compétence matérielle et faisant partiellement droit à la demande d'injonction préliminaire des demandeurs.[2][6]
+## L'ordonnance judiciaire de novembre 2026 dans l'affaire ABC v. FCC
 
-Selon CBS News, la juge AliKhan a estimé qu'ABC avait de sérieuses chances de démontrer que l'examen anticipé constituait une mesure de représailles. Elle a interdit à la FCC de poursuivre les démarches en cours ou d'en entreprendre de nouvelles dans le cadre des procédures de renouvellement anticipé pendant l'instance. Elle a rejeté la demande plus large d'ABC visant à interdire toute démarche, formelle ou informelle, destinée à influer sur les choix éditoriaux.[6] Un porte-parole d'ABC News a qualifié la décision de victoire importante pour le premier amendement. Un porte-parole de la FCC a estimé que la décision était erronée tant en fait qu'en droit et a indiqué que la Commission s'attendait à obtenir gain de cause.[6] Au 3 décembre 2026, le jugement définitif sur le fond et les suites que la FCC donnerait à l'affaire restaient en suspens.[1][6]
+Le 25 novembre 2026, la juge fédérale de district Loren L. AliKhan a rendu un avis motivé de 45 pages dans l'affaire ABC v. FCC.[1][5] La juge AliKhan a rejeté la requête en irrecevabilité de la FCC et a accordé à ABC une injonction préliminaire (une suspension judiciaire temporaire pendant la poursuite d'un procès).[1][5] L'ordonnance interdit à la FCC de poursuivre ou de prendre de nouvelles mesures concernant les examens de renouvellement anticipé des huit stations d'ABC pendant la durée de l'affaire.[5]
+
+La juge AliKhan a écrit qu'ABC a de fortes chances de démontrer que l'ordonnance de renouvellement anticipé constituait une mesure de représailles violant le Premier amendement.[1][5] CBS News a rapporté que la juge avait relevé au moins 11 déclarations publiques du président Trump exhortant la FCC à retirer les licences d'ABC.[5] La juge AliKhan a rejeté la demande plus large d'ABC visant à interdire à la FCC toute action formelle ou informelle destinée à influencer ses choix éditoriaux.[1][5]
+
+Chaque partie a exposé son point de vue après la décision.[5] Un porte-parole d'ABC News a qualifié la décision de victoire importante pour le Premier amendement.[5] Un porte-parole de la FCC a déclaré que la décision était erronée sur les faits comme sur le droit et a affirmé que l'agence s'attendait à l'emporter.[5]
+
+## L'appel de la FCC et le statut actuel des licences de diffusion d'ABC
+
+Le 21 décembre 2026, la FCC a déposé un acte d'appel auprès de la Cour d'appel des États-Unis pour le circuit du district de Columbia.[6][7] Le dépôt de l'appel ne lève pas l'injonction préliminaire de la juge AliKhan et n'autorise pas la FCC à relancer les examens anticipés de licences.[7] Le 22 décembre 2026, ABC et la FCC ont convenu dans un dépôt judiciaire de suspendre la phase de communication des pièces (discovery, collecte de preuves) ainsi que les autres échéances du tribunal de district pendant la durée de l'appel.[6]
+
+La FCC soutient que le tribunal fédéral de district n'avait pas compétence (autorité légale) pour juger le recours d'ABC.[6][7] Selon la FCC, les contestations visant des mesures de cette nature prises par la FCC doivent être portées directement devant une cour d'appel fédérale.[6][7] Par ailleurs, le président de la FCC, Brendan Carr, a déclaré aux journalistes le 17 décembre 2026 que l'enquête de l'agence sur les pratiques de diversité de Disney restait ouverte malgré l'injonction.[7]
+
+Au 29 décembre 2026, les huit stations de télévision appartenant à ABC détiennent toujours des licences de diffusion actives.[1][2][7] Tant l'injonction préliminaire que l'article 47 U.S.C. 307(c)(3), qui maintient les licences existantes actives tant qu'un examen est en cours, permettent aux stations de fonctionner normalement.[2][4][7]
+
+## Prochaines étapes dans l'affaire du renouvellement des licences de diffusion de la FCC
+
+Aucun jugement définitif sur le fond de l'affaire ABC v. FCC n'a été rendu au 29 décembre 2026.[1][6] La cour d'appel du circuit du district de Columbia examinera d'abord l'appel formé par la FCC contre la décision du 25 novembre 2026.[6][7] Cet examen porte sur la question de savoir si le tribunal de district avait compétence pour connaître du litige et si la suspension temporaire doit être maintenue.[6][7]
+
+Pendant le déroulement de l'appel, les échéances devant le tribunal de district restent suspendues d'un commun accord entre ABC et la FCC.[6] L'injonction préliminaire restant active durant l'appel, la FCC ne peut pas faire avancer le dossier de renouvellement anticipé concernant les huit stations d'ABC.[7] En l'absence d'examen anticipé, le renouvellement ordinaire des licences de huit ans de ces huit stations n'est prévu qu'entre 2028 et 2031.[4][5][7]
 
 ## Questions fréquentes
 
-### Quelle est la durée habituelle d'une licence de radiodiffusion aux États-Unis ?
+### À quelle fréquence les licences de diffusion de la FCC doivent-elles être renouvelées ?
 
-En vertu de 47 U.S.C. 307(c)(1), toute licence initiale ou renouvelée que la FCC accorde à une station de radiodiffusion est valable pour une durée maximale de huit ans. Les dates d'expiration sont échelonnées par État conformément à 47 C.F.R. 73.1020. [3][5]
+En vertu de la loi fédérale, les licences de diffusion de la FCC accordées aux stations américaines de télévision et de radio durent jusqu'à huit ans. Les dates d'expiration sont échelonnées selon l'État dans lequel chaque station détient sa licence. [2][4]
 
-### Quels critères la FCC applique-t-elle pour examiner une demande de renouvellement d'une licence de radiodiffusion ?
+### La FCC a-t-elle retiré les licences de diffusion d'ABC ?
 
-En vertu de 47 U.S.C. 309(k)(1), la FCC doit accorder le renouvellement si, pendant la période de validité précédente de la licence, la station a servi l'intérêt public, répondu aux besoins du public et satisfait aux exigences de nécessité, sans infraction grave à la loi sur les communications ou aux règles de la FCC et sans autres infractions constituant ensemble une pratique abusive récurrente. [4]
+Non. Les huit stations de télévision appartenant à ABC détiennent toujours des licences de diffusion actives de la FCC au 29 décembre 2026. Un tribunal fédéral a suspendu l'examen de renouvellement anticipé engagé par la FCC, et la loi fédérale maintient également les licences existantes en vigueur tant qu'un examen de renouvellement est en cours. [2][4][7]
 
-### Quand la FCC peut-elle obliger une station de radiodiffusion à déposer une demande de renouvellement anticipé ?
+### Pourquoi la FCC a-t-elle ordonné un renouvellement anticipé des licences des stations d'ABC ?
 
-Dans l'avis public DA 26-541, le Bureau des médias de la FCC a invoqué 47 C.F.R. 73.3539, qui autorise la Commission à exiger le dépôt anticipé de demandes de renouvellement lorsqu'elle estime cette mesure indispensable au bon déroulement d'une enquête. [5]
+La FCC a déclaré avoir ordonné des examens de renouvellement anticipé parce qu'elle enquêtait pour savoir si Disney et ABC avaient enfreint les règles fédérales de non-discrimination en matière d'emploi. ABC a intenté une action en justice en alléguant des représailles contraires au Premier amendement en raison d'une couverture critique dans ses journaux télévisés et émissions de fin de soirée. L'ordonnance a été prise le lendemain de l'appel du président Trump demandant à ABC de licencier l'animateur Jimmy Kimmel. [4][5][7]
 
-### Quel a été l'effet de la décision du 25 novembre 2026 dans l'affaire ABC v. FCC ?
+### Qu'a décidé le tribunal au sujet de la FCC et d'ABC en novembre 2026 ?
 
-La juge fédérale de district Loren AliKhan a rejeté la demande de la FCC visant à faire rejeter l'action et a rendu une injonction préliminaire interdisant à la Commission de poursuivre les démarches en cours ou d'en entreprendre de nouvelles dans le cadre des procédures de renouvellement anticipé des licences de huit stations de télévision d'ABC, pendant l'examen du recours fondé sur le premier amendement. [2][6]
+Le 25 novembre 2026, la juge fédérale de district Loren L. AliKhan a rejeté la requête en irrecevabilité de la FCC et a suspendu les examens de renouvellement anticipé menés par la FCC sur les huit stations d'ABC. La juge a estimé qu'ABC avait de fortes chances de prouver que l'ordonnance constituait une mesure de représailles contraire au Premier amendement. Elle a rejeté la demande plus large d'ABC visant à interdire d'autres actions de la FCC liées aux décisions éditoriales. [1][5]
+
+### L'appel de la FCC relance-t-il l'examen des licences d'ABC ?
+
+Non. La FCC a fait appel devant le circuit du district de Columbia le 21 décembre 2026, mais cet appel ne lève pas l'injonction préliminaire. L'examen de renouvellement anticipé des licences demeure suspendu tant que l'appel est en cours. [6][7]
+
+### Quand les licences des stations d'ABC devaient-elles être renouvelées ?
+
+Aucune des huit stations de télévision appartenant à ABC ne devait faire l'objet d'un renouvellement ordinaire de huit ans avant la période comprise entre 2028 et 2031. Les documents judiciaires indiquent également qu'aucune des huit stations ne s'est jamais vu refuser un renouvellement de licence. [1][5][7]
 
 ## Phrases citables
 
-- En vertu de 47 U.S.C. 307(c)(1), la FCC délivre et renouvelle les licences des stations de radiodiffusion pour une durée maximale de huit ans. [3]
-- En vertu de 47 U.S.C. 309(k)(1), la FCC doit faire droit à une demande de renouvellement si la station a servi l'intérêt public sans infraction grave ni pratique abusive récurrente. [4]
-- La disposition 47 U.S.C. 309(k)(4) interdit à la FCC de comparer le demandeur du renouvellement à un candidat concurrent à l'obtention de la licence lors de l'examen de la demande. [4]
-- Le 28 avril 2026, la division vidéo du Bureau des médias de la FCC a ordonné à ABC, filiale de Disney, de déposer des demandes de renouvellement anticipé des licences de huit stations de télévision. [5]
-- Le 25 novembre 2026, la juge fédérale de district Loren AliKhan a rendu une injonction préliminaire interdisant à la FCC de poursuivre les procédures de renouvellement anticipé concernant les huit stations d'ABC. [2][6]
-- L'ordonnance du 25 novembre 2026 dans l'affaire civile nº 1:26-cv-02902 est une injonction préliminaire. Au 3 décembre 2026, le jugement définitif sur le fond restait en instance. [1][2][6]
+- En vertu de l'article 47 U.S.C. 307(c)(1), les licences de diffusion de la FCC pour les stations américaines de radio et de télévision ont une durée maximale de huit ans. [2]
+- En vertu de l'article 47 U.S.C. 309(k)(1), la FCC doit renouveler une licence de diffusion si la station a servi l'intérêt public sans violations graves ni pratiques abusives répétées. [3]
+- En vertu de l'article 47 U.S.C. 307(c)(3), une licence de diffusion existante reste en vigueur tant qu'un examen de renouvellement ou une procédure judiciaire est en cours. [2][4]
+- Le 28 avril 2026, le bureau des médias de la FCC a ordonné le dépôt de demandes de renouvellement anticipé de licence pour les huit stations de télévision appartenant à ABC, une première pour l'agence depuis plus de 50 ans. [4][7]
+- Le 25 novembre 2026, la juge fédérale de district Loren L. AliKhan a émis une injonction préliminaire suspendant les examens de renouvellement anticipé menés par la FCC sur les huit stations d'ABC. [1][5]
+- Le 21 décembre 2026, la FCC a fait appel de l'injonction préliminaire devant la Cour d'appel des États-Unis pour le circuit du district de Columbia, laissant la suspension en vigueur et l'issue judiciaire finale indécise au 29 décembre 2026. [6][7]
+- Les huit stations de télévision appartenant à ABC ne se sont jamais vu refuser un renouvellement et leur renouvellement ordinaire est normalement prévu entre 2028 et 2031. [1][5][7]
 
 ## Chronologie
 
-- 2026-04-28: La division vidéo du Bureau des médias de la FCC rend la décision DA 26-416, qui enjoint à ABC, filiale de Disney, de déposer des demandes de renouvellement anticipé pour huit stations de télévision. [5]
-- 2026-05-28: ABC, filiale de Disney, dépose des demandes de renouvellement anticipé pour les huit stations de télévision dont elle est propriétaire. [5]
-- 2026-05-29: Le Bureau des médias de la FCC publie l'avis DA 26-541, qui accepte pour examen les demandes d'ABC dans le dossier MB nº 26-131 et fixe le calendrier de dépôt des écritures. [5]
-- 2026-11-25: La juge fédérale de district Loren AliKhan rejette la demande de la FCC visant à faire rejeter l'action et suspend à titre provisoire les procédures de renouvellement anticipé dans l'affaire ABC v. FCC. [1][2][6]
+- 2026-04-28: Le bureau des médias de la FCC ordonne à Disney et ABC de soumettre des demandes de renouvellement anticipé pour les huit stations de télévision appartenant à ABC. [4][7]
+- 2026-05-28: ABC soumet les huit demandes de renouvellement anticipé sous réserve de contestation. [4][7]
+- 2026-05-29: Le bureau des médias de la FCC enregistre officiellement les demandes sous le numéro de dossier MB Docket No. 26-131. [4]
+- 2026-08-18: Disney, ABC et les huit stations de télévision poursuivent la FCC devant le tribunal fédéral de district à Washington, D.C. [1]
+- 2026-11-25: La juge fédérale de district Loren L. AliKhan rejette la requête en irrecevabilité de la FCC et suspend la procédure de renouvellement anticipé. [1][5]
+- 2026-12-17: Le président de la FCC, Brendan Carr, déclare aux journalistes que l'enquête distincte de l'agence sur la diversité en matière d'emploi chez Disney reste ouverte. [7]
+- 2026-12-21: La FCC dépose un acte d'appel auprès de la Cour d'appel des États-Unis pour le circuit du district de Columbia. [6][7]
+- 2026-12-22: ABC et la FCC conviennent de suspendre la phase de communication des pièces et les échéances devant le tribunal de district tant que l'appel est en cours. [6]
 
 ## Sources
 
-1. 26-2902 - AMERICAN BROADCASTING COMPANIES, INC. et al v. FEDERAL COMMUNICATIONS COMMISSION et al. U.S. Government Publishing Office (GovInfo). publié 2026-11-25. https://www.govinfo.gov/app/details/USCOURTS-dcd-1_26-cv-02902/context (consulté 2026-12-03; tier 1: government or public registry)
-2. Memorandum Opinion, American Broadcasting Companies, Inc. et al. v. Federal Communications Commission et al., Case 1:26-cv-02902-LLA. Reporters Committee for Freedom of the Press (court filing copy). publié 2026-11-25. https://www.rcfp.org/wp-content/uploads/2026/11/2026-11-25-ABC-v.-FCC-ruling.pdf (consulté 2026-12-03; tier 2: academic or news)
-3. 47 U.S.C. 307 - Licenses. U.S. Government Publishing Office (GovInfo). publié 2024-01-01. https://www.govinfo.gov/content/pkg/USCODE-2024-title47/html/USCODE-2024-title47-chap5-subchapIII-partI-sec307.htm (consulté 2026-12-03; tier 1: government or public registry)
-4. 47 U.S.C. 309 - Application for license. U.S. Government Publishing Office (GovInfo). publié 2023-01-01. https://www.govinfo.gov/content/pkg/USCODE-2023-title47/html/USCODE-2023-title47-chap5-subchapIII-partI-sec309.htm (consulté 2026-12-03; tier 1: government or public registry)
-5. FCC's Media Bureau Establishes Pleading Cycle and Ex Parte Procedures for the Early Renewal Applications of The Walt Disney Company's ABC Licenses (DA 26-541). Federal Communications Commission. publié 2026-05-29. https://docs.fcc.gov/public/attachments/DA-26-541A1.pdf (consulté 2026-12-03; tier 1: government or public registry)
-6. Judge temporarily blocks FCC from reviewing ABC's licenses after network alleged retaliation by Trump. CBS News. publié 2026-11-25. https://www.cbsnews.com/news/judge-temporarily-blocks-fcc-from-reviewing-abc-licenses/ (consulté 2026-12-03; tier 2: academic or news)
+1. Memorandum Opinion, American Broadcasting Companies, Inc. et al. v. Federal Communications Commission et al.. U.S. Government Publishing Office (GovInfo). publié 2026-11-25. https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_26-cv-02902/pdf/USCOURTS-dcd-1_26-cv-02902-0.pdf (consulté 2026-12-29; tier 1: government or public registry)
+2. 47 U.S.C. 307 - Licenses. U.S. Government Publishing Office (GovInfo). publié 2024-01-01. https://www.govinfo.gov/content/pkg/USCODE-2024-title47/html/USCODE-2024-title47-chap5-subchapIII-partI-sec307.htm (consulté 2026-12-03; tier 1: government or public registry)
+3. 47 U.S.C. 309 - Application for license. U.S. Government Publishing Office (GovInfo). publié 2023-01-01. https://www.govinfo.gov/content/pkg/USCODE-2023-title47/html/USCODE-2023-title47-chap5-subchapIII-partI-sec309.htm (consulté 2026-12-03; tier 1: government or public registry)
+4. FCC's Media Bureau Establishes Pleading Cycle and Ex Parte Procedures for the Early Renewal Applications of The Walt Disney Company's ABC Licenses (DA 26-541). Federal Communications Commission. publié 2026-05-29. https://docs.fcc.gov/public/attachments/DA-26-541A1.pdf (consulté 2026-12-29; tier 1: government or public registry)
+5. Judge temporarily blocks FCC from reviewing ABC's licenses after network alleged retaliation by Trump. CBS News. publié 2026-11-25. https://www.cbsnews.com/news/judge-temporarily-blocks-fcc-from-reviewing-abc-licenses/ (consulté 2026-12-29; tier 2: academic or news)
+6. FCC Appeals Judge's Ruling Favoring ABC's Challenge To License Renewal. Deadline. publié 2026-12-22. https://deadline.com/2026/12/fcc-abc-appeal-license-renewal-1237256453/ (consulté 2026-12-29; tier 2: academic or news)
+7. FCC appeals ruling blocking early review of ABC station licenses. NewscastStudio. publié 2026-12-23. https://www.newscaststudio.com/2026/12/23/fcc-appeal-abc-licenses/ (consulté 2026-12-29; tier 2: academic or news)
+
+*Cette page fournit des informations générales. Pour une question juridique précise, consultez un avocat agréé.*
 
 ## Citer cette page
 
-Mimirwiki. "Renouvellement des licences de radiodiffusion par la FCC." Version 611fab9a, 2026-12-03. https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal
+Mimirwiki. "Renouvellement des licences de diffusion de la FCC." Version 8e908e26, 2026-12-29. https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal](https://mimirwiki.com/fr/wiki/fcc-broadcast-license-renewal)

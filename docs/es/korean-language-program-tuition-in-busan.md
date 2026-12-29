@@ -1,13 +1,13 @@
 ---
-title: "Matrícula de los programas de idioma coreano en universidades de Busan"
-subtitle: "Matrícula publicada, tasas de solicitud, fechas de trimestres de 2027 y cómo postularse en 13 universidades de cuatro años en Busan, Corea del Sur"
+title: "Matrícula de programas de idioma coreano en universidades de Busan"
+subtitle: "Matrícula por trimestre, tasas de solicitud y fechas de 2027 en 17 universidades e institutos técnicos superiores"
 canonical_url: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
 language: es
 page_class: anchor
-revision_sha256: 1d1865bb96abeb5333e5c1a0e752cc7affb7d484a5da5321187559db769ede6f
-date_modified: 2026-12-27
+revision_sha256: 05a1649e9a74db2364ae7149ffa11b92b8b46f6e4f293bc6990829751603dd00
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 26
+source_count: 31
 alternates:
   md: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan.md
   txt: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan.txt
@@ -29,163 +29,183 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan)
 
-# Matrícula de los programas de idioma coreano en universidades de Busan
+# Matrícula de programas de idioma coreano en universidades de Busan
 
-> Siete universidades de Busan comparten la matrícula más baja en programas de coreano, de 1,200,000 KRW por trimestre de 10 semanas: Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, Nacional Marítima y Oceánica de Corea, Tongmyong y Youngsan (al 27 de diciembre de 2026, entre 13 universidades de cuatro años). Para 2027, la Nacional Marítima y Oceánica de Corea es la más económica con 2,400,000 KRW por dos trimestres, seguida por la Nacional Pukyong y Dong-A (1,300,000 KRW), clases vespertinas de la Nacional de Pusan (1,350,000 KRW), Kyungsung y Estudios Extranjeros de Busan (1,400,000 KRW), y clases matutinas de la Nacional de Pusan (1,500,000 KRW). Las tasas de solicitud van de 50,000 a 100,000 KRW. Quienes solicitan visa D-4 deben inscribirse por al menos dos trimestres según la institución.
+> Busan Health University ofrece la matrícula más baja con KRW 1,000,000 por trimestre (calculada sobre KRW 4,000,000 anuales). Le sigue Busan Institute of Science and Technology con KRW 1,100,000 (sobre KRW 2,200,000 por 6 meses). Siete universidades de cuatro años empatan en KRW 1,200,000: Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong y Youngsan. Las tasas de solicitud van de KRW 50,000 a KRW 100,000. Entre 17 instituciones de Busan (13 universidades de cuatro años y cuatro institutos técnicos) al 29 de diciembre de 2026, Busan Institute of Science and Technology tiene la menor tarifa confirmada para 2027, seguida por National Korea Maritime & Ocean University con KRW 1,200,000. Los solicitantes de visa D-4 se inscriben por al menos dos trimestres o un año según la institución.
 
-Los programas de idioma coreano en las universidades de Busan, Corea del Sur, son cursos regulares de lengua impartidos por los institutos de idiomas universitarios para estudiantes internacionales y coreanos residentes en el extranjero. Un trimestre suele durar 10 semanas con 200 horas de clase, y los programas comienzan cuatro veces al año. Al 27 de diciembre de 2026, 13 universidades de cuatro años en Busan publican matrículas de entre 1,200,000 KRW y 1,500,000 KRW por un trimestre de 10 semanas. Siete de ellas comparten la cifra más baja, 1,200,000 KRW: Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, Nacional Marítima y Oceánica de Corea, Tongmyong y Youngsan. Seis universidades indican montos aplicables a 2027: Universidad de Estudios Extranjeros de Busan, Dong-A, Kyungsung, Nacional Marítima y Oceánica de Corea, Nacional Pukyong y Nacional de Pusan.
+Los programas de idioma coreano en universidades e institutos técnicos superiores (colleges) de Busan, Corea del Sur, son cursos regulares de lengua sin titulación académica dirigidos a estudiantes internacionales y coreanos residentes en el extranjero. Por lo general, un trimestre dura 10 semanas con entre 180 y 200 horas de clase, y los programas comienzan cuatro veces al año. Al 29 de diciembre de 2026, 17 instituciones en Busan (13 universidades de cuatro años y cuatro institutos técnicos superiores) registran matrículas de entre KRW 1,000,000 y KRW 1,500,000 por trimestre de 10 semanas. Busan Health University tiene la tarifa más baja en general con KRW 1,000,000 (calculada a partir de KRW 4,000,000 al año), seguida por Busan Institute of Science and Technology con KRW 1,100,000.
 
 **También conocido como:** 부산 대학의 한국어 과정 등록금, Matrícula de escuelas de idioma coreano en Busan, Costo de institutos de lengua coreana en Busan
 
 ## Datos clave
 
-- **Universidades comparadas:** 13 universidades de cuatro años en Busan (al 2026-12-27) [3]
-- **Matrícula más baja por trimestre:** 1,200,000 KRW (Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, Nacional Marítima y Oceánica de Corea, Tongmyong, Youngsan) (al 2026-12-27) [16]
-- **Monto más bajo aplicable a 2027:** Universidad Nacional Marítima y Oceánica de Corea, 1,200,000 KRW (2,400,000 KRW por dos trimestres) (al 2026-12-27) [23]
-- **Matrícula más alta por trimestre:** Clases matutinas de la Universidad Nacional de Pusan, 1,500,000 KRW (libros de texto incluidos) (al 2026-12-27) [12]
-- **Tasas de solicitud:** 50,000 KRW a 100,000 KRW; sin cuota de ingreso en Youngsan (al 2026-12-27) [16]
-- **Sitios de información gubernamental:** Study in Korea, HiKorea (al 2026-12-27) [1]
+- **Instituciones comparadas:** 17 instituciones en Busan (13 universidades de cuatro años, 4 institutos técnicos superiores) (al 2026-12-29) [27]
+- **Más baja en general por trimestre:** Busan Health University, KRW 1,000,000 (calculada a partir de KRW 4,000,000 al año) (al 2026-12-29) [27]
+- **Segunda más baja y menor tarifa de 2027:** Busan Institute of Science and Technology, KRW 1,100,000 (a partir de KRW 2,200,000 por seis meses) (al 2026-12-29) [28]
+- **Más baja en universidades de cuatro años:** KRW 1,200,000, cobrada por 7 universidades de cuatro años (al 2026-12-29) [31]
+- **Matrícula más alta por trimestre:** Clases matutinas de Pusan National University, KRW 1,500,000 (libros de texto incluidos) (al 2026-12-29) [12]
+- **Tasas de solicitud:** KRW 50,000 a KRW 100,000; sin tasa de ingreso en Youngsan (al 2026-12-29) [27]
 
 ## Datos básicos
 
-- **Región:** Busan, Corea del Sur (al 2026-12-27) [3]
-- **Universidades comparadas:** 13 universidades de cuatro años (al 2026-12-27) [3]
-- **Duración de un trimestre:** 10 semanas, 200 horas (Silla: 20 semanas, 400 horas) (al 2026-12-27) [25]
-- **1,200,000 KRW:** Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, Nacional Marítima y Oceánica de Corea, Tongmyong, Youngsan (al 2026-12-27) [16]
-- **1,300,000 KRW:** Dong-A, Nacional Pukyong, Silla (la mitad de 2,600,000 KRW por 20 semanas) (al 2026-12-27) [26]
-- **1,350,000 KRW:** Nacional de Pusan, clases vespertinas (al 2026-12-27) [12]
-- **1,400,000 KRW:** Universidad de Estudios Extranjeros de Busan, Kyungsung (al 2026-12-27) [8]
-- **1,500,000 KRW:** Nacional de Pusan, clases matutinas (al 2026-12-27) [12]
-- **Tasa de solicitud de 50,000 KRW:** Universidad Católica de Pusan, Dong-A, Kosin (al 2026-12-27) [15]
-- **Tasa de solicitud de 60,000 KRW:** Kyungsung, Nacional Pukyong (al 2026-12-27) [13]
-- **Tasa de solicitud de 70,000 KRW o más:** Universidad de Estudios Extranjeros de Busan y Silla 70,000 KRW, Nacional de Pusan 80,000 KRW, Nacional Marítima y Oceánica de Corea 100,000 KRW (al 2026-12-27) [23]
-- **Sitios de información gubernamental:** studyinkorea.go.kr, hikorea.go.kr (al 2026-12-27) [1]
+- **Región:** Busan, Corea del Sur (al 2026-12-29) [3]
+- **Instituciones comparadas:** 17 (13 universidades de cuatro años, 4 institutos técnicos superiores) (al 2026-12-29) [27]
+- **Duración de un trimestre:** 10 semanas, 180 a 200 horas (Silla: 20 semanas, 400 horas) (al 2026-12-29) [28]
+- **KRW 1,000,000:** Busan Health University (calculada a partir de KRW 4,000,000 al año) (al 2026-12-29) [27]
+- **KRW 1,100,000:** Busan Institute of Science and Technology (calculada a partir de KRW 2,200,000 por seis meses) (al 2026-12-29) [28]
+- **KRW 1,200,000:** 7 universidades de cuatro años y Kyungnam College of Information & Technology (al 2026-12-29) [31]
+- **KRW 1,300,000:** Dong-A, Dong-Eui Institute of Technology (según Sallae), Pukyong National, Silla (al 2026-12-29) [30]
+- **KRW 1,350,000:** Pusan National, clases vespertinas (al 2026-12-29) [12]
+- **KRW 1,400,000:** Busan University of Foreign Studies, Kyungsung (al 2026-12-29) [8]
+- **KRW 1,500,000:** Pusan National, clases matutinas (al 2026-12-29) [12]
+- **Tasa de solicitud KRW 50,000:** Busan Health, Catholic University of Pusan, Dong-A, Kosin (al 2026-12-29) [27]
+- **Tasa de solicitud KRW 60,000 a 100,000:** KRW 60,000 (2 instituciones), KRW 70,000 (2), KRW 80,000 (1), KRW 100,000 (2) (al 2026-12-29) [30]
+- **Sitios gubernamentales de información:** studyinkorea.go.kr, hikorea.go.kr (al 2026-12-29) [1]
 
-## Matrícula de los programas de idioma coreano en 13 universidades de Busan
+## Matrícula de programas de idioma coreano en 17 instituciones de Busan
 
-Trece universidades de cuatro años en Busan publican matrículas de entre 1,200,000 KRW y 1,500,000 KRW por un trimestre de 10 semanas en sus programas regulares de idioma coreano. Los montos corresponden al 27 de diciembre de 2026 y las universidades siguen el orden alfabético en inglés. Dong-eui, Kosin y la Nacional Marítima y Oceánica de Corea publican un monto por dos trimestres, mientras que Silla publica una tarifa por 20 semanas, por lo que la tabla también muestra la mitad de cada cifra.
+Diecisiete instituciones en Busan (13 universidades de cuatro años y cuatro institutos técnicos superiores) registran matrículas de entre KRW 1,000,000 y KRW 1,500,000 por trimestre de 10 semanas al 29 de diciembre de 2026.[27][28] La tabla está ordenada alfabéticamente. Cuando una institución publica una cifra anual, semestral o de dos trimestres, la tabla muestra tanto el importe calculado para 10 semanas como el importe original publicado. Las tarifas de Dong-Eui Institute of Technology provienen de Sallae (sallae.com), un sitio de comparación de centros educativos.[30]
 
-| Universidad | Matrícula por trimestre de 10 semanas | Aplicable a | Tasa de solicitud o cuota de ingreso | Teléfono | Fuente |
-| --- | --- | --- | --- | --- | --- |
-| Universidad de Estudios Extranjeros de Busan (Busan University of Foreign Studies) | 1,400,000 KRW | Nuevos estudiantes desde primavera de 2027 | 70,000 KRW | +82-51-509-5335 | [8][11] |
-| Universidad Católica de Pusan (Catholic University of Pusan) | 1,200,000 KRW | Año no especificado | 50,000 KRW | +82-51-515-5811 | [15] |
-| Universidad Dong-A | 1,300,000 KRW | 2026 y 2027 | 50,000 KRW | +82-51-200-6446 | [19][26] |
-| Universidad Dong-eui | 1,200,000 KRW (2,400,000 KRW por dos trimestres) | Año no especificado | No figura | +82-51-890-1770 | [21] |
-| Universidad Dongseo | 1,200,000 KRW | Año no especificado | No figura | +82-51-320-2097 | [5] |
-| Universidad Kosin | 1,200,000 KRW (2,400,000 KRW por dos trimestres) | Trimestre de invierno de 2026 | 50,000 KRW | +82-51-990-2239 | [14] |
-| Universidad Kyungsung | 1,400,000 KRW | 2027 | 60,000 KRW | +82-51-663-4167 | [13] |
-| Universidad Nacional Marítima y Oceánica de Corea (National Korea Maritime & Ocean University) | 1,200,000 KRW (2,400,000 KRW por dos trimestres) | Guía para el primer trimestre de 2027 | 100,000 KRW (solo aspirantes admitidos) | +82-51-410-4774 | [22][23] |
-| Universidad Nacional Pukyong (Pukyong National University) | 1,300,000 KRW | 2027 | 60,000 KRW | +82-51-629-6918 | [3] |
-| Universidad Nacional de Pusan (Pusan National University) | Mañana 1,500,000 KRW, tarde 1,350,000 KRW | 2027 | 80,000 KRW | +82-51-510-7143 | [6][7][12] |
-| Universidad Silla | 1,300,000 KRW (2,600,000 KRW por 20 semanas) | 2026 | 70,000 KRW | +82-51-999-5511 | [24][25] |
-| Universidad Tongmyong | 1,200,000 KRW | Año no especificado | No figura | +82-51-629-0620 | [4] |
-| Universidad Youngsan | 1,200,000 KRW | Año no especificado | Sin cuota de ingreso | +82-51-540-7174 | [16] |
+| Institución | Tipo | Matrícula por trimestre de 10 semanas | Vigencia | Tasa de solicitud | Teléfono | Fuente |
+| --- | --- | --- | --- | --- | --- | --- |
+| Busan Health University | Instituto técnico | KRW 1,000,000 (calculada; KRW 4,000,000 por 1 año, 40 sem.) | Año no indicado (actualizado 2026-09-03) | KRW 50,000 (no reembolsable) | +82-51-200-3466 | [27] |
+| Busan Institute of Science and Technology | Instituto técnico | KRW 1,100,000 (calculada; KRW 2,200,000 por 6 meses, 180 h/trim.) | Guía de 2027 (2026-11-10) | No figura en la guía | +82-51-330-7393 | [28] |
+| Busan University of Foreign Studies | Cuatro años | KRW 1,400,000 | Nuevos estudiantes desde primavera de 2027 | KRW 70,000 | +82-51-509-5335 | [8][11] |
+| Catholic University of Pusan | Cuatro años | KRW 1,200,000 | Año no indicado | KRW 50,000 | +82-51-515-5811 | [15] |
+| Dong-A University | Cuatro años | KRW 1,300,000 | 2026 y 2027 | KRW 50,000 | +82-51-200-6446 | [19][26] |
+| Dong-Eui Institute of Technology | Instituto técnico | KRW 1,300,000 (según Sallae) | Año no indicado | KRW 100,000 (según Sallae) | No indicado | [30] |
+| Dong-eui University | Cuatro años | KRW 1,200,000 (calculada; KRW 2,400,000 por 2 trimestres) | Año no indicado | No indicado | +82-51-890-1770 | [21] |
+| Dongseo University | Cuatro años | KRW 1,200,000 | Año no indicado | No indicado | +82-51-320-2097 | [5] |
+| Kosin University | Cuatro años | KRW 1,200,000 (calculada; KRW 2,400,000 por 2 trimestres) | Trimestre de invierno de 2026 | KRW 50,000 | +82-51-990-2239 | [14] |
+| Kyungnam College of Information & Technology | Instituto técnico | KRW 1,200,000 (calculada; KRW 4,800,000 por 1 año, 4 trimestres) | Año no indicado | No indicado | +82-51-320-1480 | [29][31] |
+| Kyungsung University | Cuatro años | KRW 1,400,000 | 2027 | KRW 60,000 | +82-51-663-4167 | [13] |
+| National Korea Maritime & Ocean University | Cuatro años | KRW 1,200,000 (calculada; KRW 2,400,000 por 2 trimestres) | Guía para el 1.er trimestre de 2027 | KRW 100,000 (solo admitidos) | +82-51-410-4774 | [22][23] |
+| Pukyong National University | Cuatro años | KRW 1,300,000 | 2027 | KRW 60,000 | +82-51-629-6918 | [3] |
+| Pusan National University | Cuatro años | Mañana KRW 1,500,000, tarde KRW 1,350,000 | 2027 | KRW 80,000 | +82-51-510-7143 | [6][7][12] |
+| Silla University | Cuatro años | KRW 1,300,000 (calculada; KRW 2,600,000 por 20 sem.) | 2026 | KRW 70,000 | +82-51-999-5511 | [24][25] |
+| Tongmyong University | Cuatro años | KRW 1,200,000 | Año no indicado | No indicado | +82-51-629-0620 | [4] |
+| Youngsan University | Cuatro años | KRW 1,200,000 | Año no indicado | Sin tasa de ingreso | +82-51-540-7174 | [16] |
 
-La matrícula de la Universidad Nacional de Pusan incluye libros de texto y actividades culturales.[12] La Universidad de Estudios Extranjeros de Busan, la Universidad Católica de Pusan, Dong-A, Dongseo, Kosin, Kyungsung, la Nacional Marítima y Oceánica de Corea y la Nacional Pukyong cobran los libros de texto por separado.[3][5][11][13][14][15][23][26] La Nacional de Pusan ofrece un descuento del 30 % a sus propios estudiantes y del 20 % a su personal, mientras que Dong-A otorga un 50 % a sus estudiantes.[12][19]
+Kyungnam College of Information & Technology imparte trimestres de 10 semanas y 200 horas de lunes a viernes de 9:00 a. m. a 1:00 p. m.[29] La matrícula de Pusan National University incluye libros de texto y actividades culturales.[12] Otras ocho universidades de cuatro años cobran los libros de texto por separado.[3][5][11][13][14][15][23][26] Pusan National ofrece un descuento del 30% a sus propios estudiantes y del 20% a su personal, mientras que Dong-A otorga un 50% a sus estudiantes.[12][19]
 
-## Universidades en Busan con la matrícula de idioma coreano más baja
+## Instituciones de Busan con la matrícula de idioma coreano más baja
 
-Siete universidades en Busan tienen la matrícula más baja para programas regulares de idioma coreano, de 1,200,000 KRW por un trimestre de 10 semanas: Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, Nacional Marítima y Oceánica de Corea, Tongmyong y Youngsan.[4][5][14][15][16][21][23] Dong-eui, Kosin y la Nacional Marítima y Oceánica de Corea expresan el precio como 2,400,000 KRW por dos trimestres, y Youngsan cobra dos trimestres de matrícula en la primera inscripción.[14][16][21][23]
+Entre las 17 instituciones de Busan, Busan Health University tiene la tarifa más baja con KRW 1,000,000 por trimestre.[27] Es una cifra calculada al dividir su tarifa publicada de un año (40 semanas) de KRW 4,000,000 entre cuatro trimestres.[27] La segunda más baja corresponde a Busan Institute of Science and Technology con KRW 1,100,000, calculada al dividir a la mitad su tarifa de seis meses de KRW 2,200,000.[28]
 
-Seis universidades indican montos aplicables a 2027. De menor a mayor, son:
+Ocho instituciones cobran KRW 1,200,000 por trimestre, el importe más bajo entre las universidades de cuatro años.[4][5][14][15][16][21][23][31]
 
-- **1,200,000 KRW**: Nacional Marítima y Oceánica de Corea (2,400,000 KRW por dos trimestres)[22][23]
-- **1,300,000 KRW**: Nacional Pukyong y Dong-A[3][26]
-- **1,350,000 KRW**: Nacional de Pusan, clases vespertinas[12]
-- **1,400,000 KRW**: Kyungsung y Universidad de Estudios Extranjeros de Busan[8][13]
-- **1,500,000 KRW**: Nacional de Pusan, clases matutinas[7][12]
+- **Universidades de cuatro años (7):** Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong y Youngsan.[4][5][14][15][16][21][23]
+- **Instituto técnico superior (1):** Kyungnam College of Information & Technology (calculada a partir de KRW 4,800,000 por un año).[31]
 
-Kosin y Silla publican montos de 2026. La Universidad Católica de Pusan, Dong-eui, Dongseo, Tongmyong y Youngsan no especifican el año. Los calendarios académicos en esos mismos sitios corresponden a 2024 en Tongmyong, de marzo de 2025 a febrero de 2026 en Youngsan, y a 2026 en Dong-eui.[4][14][17][21][24]
+Siete instituciones indican montos confirmados para 2027, ordenados de menor a mayor.
+
+- **KRW 1,100,000:** Busan Institute of Science and Technology (calculada a partir de KRW 2,200,000 por 6 meses)[28]
+- **KRW 1,200,000:** National Korea Maritime & Ocean (calculada a partir de KRW 2,400,000 por dos trimestres)[22][23]
+- **KRW 1,300,000:** Pukyong National y Dong-A[3][26]
+- **KRW 1,350,000:** Pusan National, clases vespertinas[12]
+- **KRW 1,400,000:** Kyungsung y Busan University of Foreign Studies[8][13]
+- **KRW 1,500,000:** Pusan National, clases matutinas[7][12]
+
+Kosin y Silla registran tarifas de 2026.[14][24] Las otras ocho instituciones no especifican un año de vigencia.[4][5][15][16][17][21][27][30][31]
 
 ## Fechas de trimestres y períodos de solicitud para 2027
 
-La Universidad de Estudios Extranjeros de Busan, Dong-A, Kyungsung, la Nacional Pukyong y la Nacional de Pusan han publicado fechas exactas en 2027 para sus programas de idioma coreano. La Nacional de Pusan inicia primero su trimestre de primavera, el 22 de febrero, y Kyungsung comienza el 15 de marzo. La Nacional Marítima y Oceánica de Corea abre trimestres en marzo, junio, septiembre y diciembre de cada año.[23]
+Seis instituciones de Busan han publicado las fechas exactas de los trimestres de 2027 para sus programas de idioma coreano.[3][9][12][13][26][28] Pusan National inicia el trimestre de primavera más temprano, el 22 de febrero, y National Korea Maritime & Ocean abre trimestres cada marzo, junio, septiembre y diciembre.[12][23]
 
-| Universidad | Primavera | Verano | Otoño | Invierno | Fuente |
+| Institución | Primavera | Verano | Otoño | Invierno | Fuente |
 | --- | --- | --- | --- | --- | --- |
-| Universidad de Estudios Extranjeros de Busan | 2027-03-02 al 05-12 | 2027-05-20 al 07-29 | 2027-09-01 al 11-16 | 2027-11-19 al 2028-02-02 | [9] |
-| Dong-A | 2027-03-02 al 05-07 | 2027-05-31 al 08-06 | 2027-08-30 al 11-05 | 2027-11-29 al 2028-02-04 | [26] |
-| Kyungsung | 2027-03-15 al 05-26 | 2027-06-14 al 08-24 | 2027-09-13 al 11-26 | 2027-12-13 al 2028-02-24 | [13] |
-| Nacional Pukyong | 2027-03-02 al 05-12 | 2027-06-01 al 08-10 | 2027-09-01 al 11-16 | 2027-12-01 al 2028-02-14 | [3] |
-| Nacional de Pusan | 2027-02-22 al 04-30 | 2027-05-24 al 07-30 | 2027-08-23 al 11-05 | 2027-11-29 al 2028-02-11 | [12] |
+| Busan Institute of Science and Technology | 2027-03-08 a 05-20 | 2027-06-07 a 08-17 | 2027-09-06 a 11-19 | 2027-12-06 a 2028-02-17 | [28] |
+| Busan University of Foreign Studies | 2027-03-02 a 05-12 | 2027-05-20 a 07-29 | 2027-09-01 a 11-16 | 2027-11-19 a 2028-02-02 | [9] |
+| Dong-A University | 2027-03-02 a 05-07 | 2027-05-31 a 08-06 | 2027-08-30 a 11-05 | 2027-11-29 a 2028-02-04 | [26] |
+| Kyungsung University | 2027-03-15 a 05-26 | 2027-06-14 a 08-24 | 2027-09-13 a 11-26 | 2027-12-13 a 2028-02-24 | [13] |
+| Pukyong National University | 2027-03-02 a 05-12 | 2027-06-01 a 08-10 | 2027-09-01 a 11-16 | 2027-12-01 a 2028-02-14 | [3] |
+| Pusan National University | 2027-02-22 a 04-30 | 2027-05-24 a 07-30 | 2027-08-23 a 11-05 | 2027-11-29 a 2028-02-11 | [12] |
 
-Los períodos y direcciones de solicitud para nuevos estudiantes son los siguientes.
+A continuación se resumen los períodos de solicitud publicados para 2027 y los portales de solicitud en línea.[3][9][11][12][13][14][15][20][22][26][28]
 
-- **Universidad de Estudios Extranjeros de Busan** (`https://m.bufs.ac.kr/institute_default.aspx`): primavera del 2026-12-01 al 2027-01-11, verano del 2027-03-08 al 04-10, otoño del 2027-06-01 al 07-10, invierno del 2027-08-31 al 09-30.[9][11]
-- **Universidad Católica de Pusan**: cierra el 31 de enero para primavera, el 30 de abril para verano, el 31 de julio para otoño y el 31 de octubre para invierno.[15]
-- **Dong-A** (`https://apply.donga.ac.kr`): primavera del 2026-11-23 al 2027-01-01, verano del 2027-02-15 al 04-02, otoño del 2027-05-17 al 07-02, invierno del 2027-08-16 al 10-01.[20][26]
-- **Kosin** (`korean@kosin.ac.kr`): primavera de 2027, del 2026-12-07 al 2027-01-08.[14]
-- **Kyungsung** (`https://apply.ks.ac.kr`): primavera del 2026-12-16 al 12-29, verano del 2027-03-08 al 03-26, otoño del 2027-06-07 al 06-25, invierno del 2027-09-06 al 09-24. Los solicitantes que ya residen en Corea del Sur tienen plazo hasta el 2027-01-29 para primavera, el 04-30 para verano, el 07-30 para otoño y el 10-29 para invierno.[13]
-- **Nacional Marítima y Oceánica de Corea** (`https://kli.kmou.ac.kr/application/`): primer trimestre de 2027, primera ronda del 2026-12-01 al 12-11, segunda ronda del 2027-01-04 al 01-15.[22]
-- **Nacional Pukyong** (`https://pknu-global.kr`): el Tipo A, para quienes solicitan visa en el extranjero, abre para primavera del 2026-12-01 al 12-18, verano del 2027-03-02 al 03-19, otoño del 2027-06-01 al 06-18 e invierno del 2027-09-01 al 09-17. El Tipo B, para quienes solicitan o cambian de visa dentro de Corea del Sur, y el Tipo C, para quienes no necesitan visa D-4, cierran el 2027-01-22 para primavera, el 04-23 para verano, el 07-23 para otoño y el 10-22 para invierno.[3]
-- **Nacional de Pusan** (`https://lei.pusan.ac.kr`): primavera del 2026-11-30 al 12-18, verano del 2027-03-02 al 03-19, otoño del 2027-05-31 al 06-18, invierno del 2027-08-30 al 09-17.[12]
+| Institución | Primavera | Verano | Otoño | Invierno | Portal o correo electrónico |
+| --- | --- | --- | --- | --- | --- |
+| Busan Institute of Science and Technology | 2026-12-07 a 2027-01-13 | 2027-03-08 a 04-21 | 2027-06-07 a 07-14 | 2027-09-06 a 10-20 | +82-51-330-7393 |
+| Busan University of Foreign Studies | 2026-12-01 a 2027-01-11 | 2027-03-08 a 04-10 | 2027-06-01 a 07-10 | 2027-08-31 a 09-30 | m.bufs.ac.kr/institute_default.aspx |
+| Catholic University of Pusan | Cierra 31 ene. | Cierra 30 abr. | Cierra 31 jul. | Cierra 31 oct. | +82-51-515-5811 |
+| Dong-A University | 2026-11-23 a 2027-01-01 | 2027-02-15 a 04-02 | 2027-05-17 a 07-02 | 2027-08-16 a 10-01 | apply.donga.ac.kr |
+| Kosin University | 2026-12-07 a 2027-01-08 | No indicado | No indicado | No indicado | korean@kosin.ac.kr |
+| Kyungsung University (desde el extranjero) | 2026-12-16 a 12-29 | 2027-03-08 a 03-26 | 2027-06-07 a 06-25 | 2027-09-06 a 09-24 | apply.ks.ac.kr |
+| National Korea Maritime & Ocean | R1 12-01 a 12-11, R2 01-04 a 01-15 | No indicado | No indicado | No indicado | kli.kmou.ac.kr/application |
+| Pukyong National (Tipo A en el extranjero) | 2026-12-01 a 12-18 | 2027-03-02 a 03-19 | 2027-06-01 a 06-18 | 2027-09-01 a 09-17 | pknu-global.kr |
+| Pusan National University | 2026-11-30 a 12-18 | 2027-03-02 a 03-19 | 2027-05-31 a 06-18 | 2027-08-30 a 09-17 | lei.pusan.ac.kr |
+
+Los solicitantes que ya residen en Corea del Sur cuentan con fechas límite posteriores en Kyungsung (primavera 29 de enero, verano 30 de abril, otoño 30 de julio, invierno 29 de octubre).[13] Las categorías nacionales Tipo B y Tipo C de Pukyong National cierran el 22 de enero, 23 de abril, 23 de julio y 22 de octubre.[3]
 
 ## Seguro, residencias estudiantiles, inscripción mínima y reembolsos
 
-Los programas de idioma coreano en las universidades de Busan cuestan más que solo la matrícula: los estudiantes también pagan seguro y libros de texto, además de residencia estudiantil si la utilizan. El saldo bancario de la tabla es el mínimo que debe figurar en el estado de cuenta bancario presentado por quienes solicitan una visa D-4 (capacitación lingüística).
+Los estudiantes también pagan seguro, libros de texto y alojamiento en residencia estudiantil cuando hacen uso de él. La columna de saldo bancario muestra el estado de cuenta mínimo exigido para obtener una visa de formación lingüística D-4.
 
-| Universidad | Libros de texto | Seguro | Residencia estudiantil | Saldo bancario | Fuente |
+| Institución | Libros de texto | Seguro | Residencia estudiantil | Saldo bancario | Fuente |
 | --- | --- | --- | --- | --- | --- |
-| Universidad de Estudios Extranjeros de Busan | Por separado | 80,000 KRW por 6 meses | No figura | 8,000,000 KRW | [11] |
-| Universidad Católica de Pusan | Por separado | 100,000 KRW por 6 meses | No figura | 8,000,000 KRW | [15] |
-| Dong-A | Unos 50,000 KRW | Unos 70,000 KRW | Unos 756,000 KRW por 3 meses (obligatorio para recién llegados) | 8,000,000 KRW | [26] |
-| Kosin | 70,000 KRW | 120,000 KRW por 1 año | 1,100,000 KRW por 6 meses en habitación cuádruple (primeros 6 meses obligatorios) | 8,000,000 KRW | [14] |
-| Kyungsung | 72,000 KRW por trimestre | 70,000 KRW por 6 meses | 750,000 KRW (doble) o 550,000 KRW (triple) por 3 meses | 8,000,000 KRW | [13] |
-| Nacional Marítima y Oceánica de Corea | Por separado | Unos 60,000 KRW por 6 meses | 900,000 KRW por 6 meses (comidas por separado) | 8,000,000 KRW | [23] |
-| Nacional Pukyong | Unos 40,000 KRW por trimestre | 50,000 KRW por 3 meses, 110,000 KRW por 1 año | Unos 2,600,000 KRW por 6 meses (opcional) | 8,000,000 KRW | [3] |
-| Nacional de Pusan | Incluidos en la matrícula | 80,000 KRW por un trimestre, 120,000 KRW por dos | Monto no especificado | 8,000,000 KRW | [6][12] |
-| Youngsan | No figura | 80,000 KRW por 6 meses | No figura | 10,000 USD | [16][18] |
+| Busan Health University | No indicado | KRW 100,000 por 6 meses | KRW 1,250,000 por 6 meses (comidas aparte) | No indicado | [27] |
+| Busan Institute of Science and Technology | No indicado | No indicado | 6 meses: KRW 700,000 dentro del campus, KRW 920,000 fuera del campus | No indicado | [28] |
+| Busan University of Foreign Studies | Por separado | KRW 80,000 por 6 meses | No indicado | KRW 8,000,000 | [11] |
+| Catholic University of Pusan | Por separado | KRW 100,000 por 6 meses | No indicado | KRW 8,000,000 | [15] |
+| Dong-A University | Unos KRW 50,000 | Unos KRW 70,000 | Unos KRW 756,000 por 3 meses (obligatorio para recién llegados) | KRW 8,000,000 | [26] |
+| Kosin University | KRW 70,000 | KRW 120,000 por 1 año | KRW 1,100,000 por 6 meses en habitación cuádruple (primeros 6 meses obligatorios) | KRW 8,000,000 | [14] |
+| Kyungnam College of Information & Technology | No indicado | No indicado | 180 días: KRW 1,140,000 (doble), KRW 800,000 (triple) | No indicado | [31] |
+| Kyungsung University | KRW 72,000 por trimestre | KRW 70,000 por 6 meses | KRW 750,000 (doble) o KRW 550,000 (triple) por 3 meses | KRW 8,000,000 | [13] |
+| National Korea Maritime & Ocean | Por separado | Unos KRW 60,000 por 6 meses | KRW 900,000 por 6 meses (comidas aparte) | KRW 8,000,000 | [23] |
+| Pukyong National University | Unos KRW 40,000 por trimestre | KRW 50,000 (3 meses), KRW 110,000 (1 año) | Unos KRW 2,600,000 por 6 meses (opcional) | KRW 8,000,000 | [3] |
+| Pusan National University | Incluidos en la matrícula | KRW 80,000 (1 trim.), KRW 120,000 (2 trim.) | Monto no indicado | KRW 8,000,000 | [6][12] |
+| Youngsan University | No indicado | KRW 80,000 por 6 meses | No indicado | USD 10,000 | [16][18] |
 
-Kyungsung no solicita estado de cuenta bancario a ciudadanos de países miembros de la OCDE ni a residentes en Corea del Sur.[13] La Nacional de Pusan exige a los ciudadanos chinos al menos 70,000 CNY (10,000 USD), y Silla solicita al menos 8,000 USD.[6][25]
+Busan Institute of Science and Technology ofrece una beca de KRW 500,000 a los estudiantes que posean el nivel 2 o superior del examen TOPIK.[28] Kyungsung exime del certificado bancario a los ciudadanos de países de la OECD y a residentes en Corea, Pusan National solicita CNY 70,000 a los ciudadanos chinos y Silla exige USD 8,000.[6][13][25]
 
-Los solicitantes de una visa D-4 deben inscribirse por un período mínimo fijado por la universidad.
+Los solicitantes de visa D-4 deben inscribirse por un período mínimo establecido por cada institución.
 
-- **Dos trimestres**: Nacional Pukyong y Nacional de Pusan. El mínimo de Kosin es de 6 meses, y Youngsan cobra dos trimestres de matrícula en la primera inscripción.[3][6][14][16]
-- **Dos o cuatro trimestres**: Dong-A. Los solicitantes de Estados Unidos, China, Francia, Australia y algunos otros países se inscriben por dos trimestres, y los de Rusia, Asia Central y el Sudeste Asiático por cuatro.[26]
-- **Un año**: Universidad de Estudios Extranjeros de Busan, excepto para ciudadanos de Japón, Taiwán, la Unión Europea y América del Norte.[11]
+- **Dos trimestres:** Pukyong National, Pusan National, Kosin (6 meses) y Youngsan (se cobran dos trimestres al matricularse).[3][6][14][16]
+- **Dos o cuatro trimestres:** Dong-A exige dos trimestres a solicitantes estadounidenses, chinos, franceses y australianos, y cuatro a solicitantes rusos, centroasiáticos y del Sudeste Asiático.[26]
+- **Un año:** Busan University of Foreign Studies, excepto para ciudadanos de Japón, Taiwán, la EU y América del Norte.[11]
 
-Los estudiantes que cancelan antes del inicio de clases recuperan la totalidad de su matrícula en la Universidad de Estudios Extranjeros de Busan, Dong-A, Dong-eui, la Nacional Marítima y Oceánica de Corea y la Nacional Pukyong, mientras que la Nacional de Pusan deduce un 5 %. Una vez iniciadas las clases, la Universidad de Estudios Extranjeros de Busan, Dong-A, la Nacional Marítima y Oceánica de Corea, la Nacional Pukyong y la Nacional de Pusan reembolsan dos tercios antes de que haya transcurrido un tercio del curso, la mitad antes de la mitad del curso, y nada después de ese punto. Dong-eui aplica las mismas proporciones a las horas de clase del mes en que el estudiante cancela.[3][6][11][21][23][26]
+Antes del inicio de las clases, cinco instituciones reembolsan la totalidad de la matrícula en caso de cancelación, mientras que Pusan National deduce un 5%.[3][6][11][21][23][26] Una vez iniciadas las clases, esas universidades suelen reembolsar dos tercios antes de que transcurra un tercio del curso y la mitad antes de llegar a la mitad del período, sin reembolso posterior.[3][6][11][23][26] Dong-eui aplica las mismas proporciones a las horas de clase del mes de cancelación.[21]
 
 ## Sitios gubernamentales para estudios y visas
 
-**Study in Korea (`studyinkorea.go.kr`)** es el sitio del gobierno surcoreano para estudiantes internacionales, y **HiKorea (`hikorea.go.kr`)** es el portal del servicio de inmigración del Ministerio de Justicia para entrada y residencia.[1][2] Los ciudadanos extranjeros que permanecen en Corea del Sur durante 6 meses o más deben afiliarse al Seguro Nacional de Salud (National Health Insurance). La Universidad de Estudios Extranjeros de Busan, la Universidad Católica de Pusan, Dong-A y la Nacional Pukyong incluyen este requisito en la información de sus programas de idioma coreano.[3][10][15][26]
+**Study in Korea (`studyinkorea.go.kr`)** es el portal oficial del gobierno de Corea del Sur para estudiantes internacionales.[1] **HiKorea (`hikorea.go.kr`)** es el portal del servicio de inmigración del Ministerio de Justicia sobre visas y normas de residencia.[2] Los ciudadanos extranjeros que permanezcan en Corea del Sur durante seis meses o más deben afiliarse al Seguro Nacional de Salud (National Health Insurance).[3][10][15][26][27]
 
 ## Preguntas frecuentes
 
-### ¿Cuánto cuesta la matrícula por trimestre de los programas de idioma coreano en Busan?
+### ¿Cuánto cuesta la matrícula por trimestre en los programas de idioma coreano en Busan?
 
-La matrícula por un trimestre de 10 semanas oscila entre 1,200,000 KRW y 1,500,000 KRW en las 13 universidades de cuatro años comparadas al 27 de diciembre de 2026. Es de 1,200,000 KRW en la Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, la Nacional Marítima y Oceánica de Corea, Tongmyong y Youngsan; de 1,300,000 KRW en Dong-A, la Nacional Pukyong y Silla; y de 1,400,000 KRW en la Universidad de Estudios Extranjeros de Busan y Kyungsung. La Nacional de Pusan cobra 1,350,000 KRW para las clases vespertinas y 1,500,000 KRW para las matutinas. [3][4][5][8][12][13][14][15][16][21][23][24][26]
+Entre 17 instituciones de Busan al 29 de diciembre de 2026, la matrícula oscila entre KRW 1,000,000 y KRW 1,500,000 por trimestre de 10 semanas. Busan Health University cuesta KRW 1,000,000 y Busan Institute of Science and Technology cuesta KRW 1,100,000. Ocho instituciones cobran KRW 1,200,000, cuatro cobran KRW 1,300,000, dos cobran KRW 1,400,000 y Pusan National cobra entre KRW 1,350,000 y KRW 1,500,000. [3][8][12][16][27][28][30][31]
 
-### ¿Qué universidad de Busan tiene la matrícula por trimestre más baja en programas de idioma coreano?
+### ¿Qué institución de Busan tiene la matrícula más baja por trimestre en su programa de idioma coreano?
 
-Siete universidades empatan en 1,200,000 KRW por un trimestre de 10 semanas: Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, Nacional Marítima y Oceánica de Corea, Tongmyong y Youngsan. Entre los montos aplicables a 2027, la Nacional Marítima y Oceánica de Corea es la más baja, con 2,400,000 KRW por dos trimestres, seguida por la Nacional Pukyong y Dong-A con 1,300,000 KRW por trimestre. La Universidad Católica de Pusan, Dong-eui, Dongseo, Tongmyong y Youngsan no especifican el año, y el monto de Kosin corresponde al trimestre de invierno de 2026. [3][4][5][14][15][16][21][23][26]
+Busan Health University tiene la tarifa más baja en general con KRW 1,000,000 por trimestre, calculada a partir de KRW 4,000,000 por un año. Le sigue Busan Institute of Science and Technology con KRW 1,100,000 (a partir de KRW 2,200,000 por seis meses), que también es la tarifa confirmada más baja para 2027. Entre las universidades de cuatro años, siete empatan en KRW 1,200,000. [4][5][14][15][16][21][23][27][28]
 
-### ¿Cuánto cuestan las tasas de solicitud y cuotas de ingreso de los programas de idioma coreano en Busan?
+### ¿Cuánto cuestan las tasas de solicitud para los programas de idioma coreano en Busan?
 
-Las tasas de solicitud van de 50,000 KRW a 100,000 KRW. La Universidad Católica de Pusan, Dong-A y Kosin cobran 50,000 KRW; Kyungsung y la Nacional Pukyong, 60,000 KRW; la Universidad de Estudios Extranjeros de Busan y Silla, 70,000 KRW; y la Nacional de Pusan, 80,000 KRW. La Nacional Marítima y Oceánica de Corea cobra 100,000 KRW únicamente a los aspirantes admitidos, y Youngsan no tiene cuota de ingreso. La Nacional Pukyong exime de la tasa a quienes no necesitan visa D-4, y Kyungsung exime a los estudiantes que regresan o ya están matriculados. [3][6][8][13][14][15][16][23][25][26]
+Las tasas de solicitud van de KRW 50,000 a KRW 100,000 entre las instituciones de Busan que las publican. Cuatro instituciones cobran KRW 50,000, dos cobran KRW 60,000, dos cobran KRW 70,000 y Pusan National cobra KRW 80,000. National Korea Maritime & Ocean y Dong-Eui Institute of Technology (según el sitio comparador Sallae) registran KRW 100,000, mientras que Youngsan no cobra tasa de ingreso. [3][6][8][13][14][15][16][23][25][26][27][30]
 
-### ¿En cuántos trimestres deben inscribirse los solicitantes de visa D-4?
+### ¿En cuántos trimestres deben inscribirse los solicitantes de visa D-4 en los programas de idioma coreano en Busan?
 
-El mínimo varía desde dos trimestres hasta un año, según la universidad. La Nacional Pukyong y la Nacional de Pusan exigen al menos dos trimestres, Kosin al menos 6 meses, y Youngsan cobra dos trimestres de matrícula en la primera inscripción. Dong-A pide dos o cuatro trimestres según la nacionalidad. La Universidad de Estudios Extranjeros de Busan exige al menos un año, salvo para ciudadanos de Japón, Taiwán, la Unión Europea y América del Norte. [3][6][11][14][16][26]
+La inscripción mínima va de dos trimestres a un año según la institución. Pukyong National, Pusan National, Kosin y Youngsan exigen al menos dos trimestres o seis meses. Dong-A exige dos o cuatro trimestres según la nacionalidad, y Busan University of Foreign Studies exige un año con exenciones regionales. [3][6][11][14][16][26]
 
-### ¿Es reembolsable la matrícula del programa de idioma coreano en Busan antes de que empiecen las clases?
+### ¿Es reembolsable la matrícula de los programas de idioma coreano en Busan antes de que empiecen las clases?
 
-La Universidad de Estudios Extranjeros de Busan, Dong-A, Dong-eui, la Nacional Marítima y Oceánica de Corea y la Nacional Pukyong devuelven toda la matrícula cuando un estudiante cancela antes del inicio de clases, y la Nacional de Pusan la devuelve menos un 5 %. La tasa de solicitud no es reembolsable en la Universidad de Estudios Extranjeros de Busan, Dong-A, la Nacional Marítima y Oceánica de Corea, la Nacional Pukyong ni la Nacional de Pusan. [3][6][10][11][21][23][26]
+Cinco universidades devuelven el 100% de la matrícula en caso de cancelación antes del comienzo de las clases, mientras que Pusan National deduce un 5%. Las tasas de solicitud no son reembolsables en Busan Health University ni en cinco universidades de cuatro años que publican condiciones de reembolso. [3][6][10][11][21][23][26][27]
 
-### ¿Cuáles son los números de teléfono y las direcciones de solicitud en línea?
+### ¿Cuáles son los números de teléfono de los programas de idioma coreano en Busan?
 
-Universidad de Estudios Extranjeros de Busan +82-51-509-5335 (m.bufs.ac.kr/institute_default.aspx), Universidad Católica de Pusan +82-51-515-5811, Dong-A +82-51-200-6446 (apply.donga.ac.kr), Dong-eui +82-51-890-1770, Dongseo +82-51-320-2097, Kosin +82-51-990-2239 (korean@kosin.ac.kr), Kyungsung +82-51-663-4167 (apply.ks.ac.kr), Nacional Marítima y Oceánica de Corea +82-51-410-4774 (kli.kmou.ac.kr/application), Nacional Pukyong +82-51-629-6918 (pknu-global.kr), Nacional de Pusan +82-51-510-7143 (lei.pusan.ac.kr), Silla +82-51-999-5511, Tongmyong +82-51-629-0620 y Youngsan +82-51-540-7174. [3][4][5][7][11][13][14][15][16][20][21][22][25]
+El de Busan Health University es +82-51-200-3466, el de Busan Institute of Science and Technology es +82-51-330-7393 y el de Kyungnam College of Information & Technology es +82-51-320-1480. Entre las universidades de cuatro años figuran Pusan National (+82-51-510-7143), Pukyong National (+82-51-629-6918), Dong-A (+82-51-200-6446) y National Korea Maritime & Ocean (+82-51-410-4774). Las tablas anteriores detallan los teléfonos y páginas de solicitud de las demás instituciones. [3][7][20][22][27][28][31]
 
 ## Frases citables
 
-- Trece universidades de cuatro años en Busan publican matrículas de entre 1,200,000 KRW y 1,500,000 KRW por un trimestre de 10 semanas en sus programas regulares de idioma coreano, al 27 de diciembre de 2026. [3][4][5][8][12][13][14][15][16][21][23][24][26]
-- La Universidad Católica de Pusan, Dong-eui, Dongseo, Kosin, la Nacional Marítima y Oceánica de Corea, Tongmyong y Youngsan cobran 1,200,000 KRW por un trimestre de 10 semanas de sus programas regulares de idioma coreano. Dong-eui, Kosin y la Nacional Marítima y Oceánica de Corea indican el precio como 2,400,000 KRW por dos trimestres. [4][5][14][15][16][21][23]
-- La guía de la Universidad Nacional Marítima y Oceánica de Corea para el primer trimestre de 2027 indica 2,400,000 KRW por dos trimestres (6 meses) y una tasa de solicitud de 100,000 KRW para los aspirantes admitidos. [22][23]
-- La matrícula para los programas regulares de idioma coreano de 2027 en la Universidad Nacional Pukyong y la Universidad Dong-A es de 1,300,000 KRW por trimestre. [3][26]
-- El Instituto de Educación Lingüística de la Universidad Nacional de Pusan cobra 1,500,000 KRW por trimestre para las clases matutinas y 1,350,000 KRW para las clases vespertinas, incluidos libros de texto y actividades culturales. [7][12]
-- La Universidad de Estudios Extranjeros de Busan anunció el 2 de octubre de 2026 que una matrícula de 1,400,000 KRW y una tasa de solicitud de 70,000 KRW se aplican a los nuevos estudiantes desde la primavera de 2027. [8]
-- La guía de 2027 de la Universidad Kyungsung fija el total de un trimestre en 1,542,000 KRW: matrícula de 1,400,000 KRW, libros de texto de 72,000 KRW y seguro de 70,000 KRW. [13]
-- Los solicitantes de visa D-4 deben inscribirse por al menos dos trimestres en la Nacional Pukyong y la Nacional de Pusan, y por al menos un año en la Universidad de Estudios Extranjeros de Busan, que exime a los ciudadanos de Japón, Taiwán, la Unión Europea y América del Norte. [3][6][11]
+- Diecisiete instituciones de Busan (13 universidades de cuatro años y cuatro institutos técnicos superiores) registran matrículas de idioma coreano de entre KRW 1,000,000 y KRW 1,500,000 por trimestre de 10 semanas al 29 de diciembre de 2026. [3][12][27][28][30][31]
+- Busan Health University ofrece la tarifa más baja en general con KRW 1,000,000 por trimestre, calculada a partir de su tarifa publicada de un año (40 semanas) de KRW 4,000,000. [27]
+- Busan Institute of Science and Technology ocupa el segundo lugar más bajo y el más bajo entre las tarifas confirmadas para 2027 con KRW 1,100,000 por trimestre de 10 semanas (180 horas), calculado a partir de KRW 2,200,000 por seis meses. [28]
+- Siete universidades de cuatro años empatan con la tarifa más baja de su categoría en KRW 1,200,000 por trimestre, junto con el instituto técnico superior Kyungnam College of Information & Technology (calculada a partir de KRW 4,800,000 al año). [4][5][14][15][16][21][23][31]
+- Dong-Eui Institute of Technology registra KRW 1,300,000 por trimestre de 10 semanas y una tasa de solicitud de KRW 100,000 según Sallae, un sitio de comparación de centros educativos. [30]
+- Pukyong National University y Dong-A University cobran KRW 1,300,000 por trimestre para 2027, mientras que Busan University of Foreign Studies y Kyungsung University cobran KRW 1,400,000. [3][8][13][26]
+- Pusan National University cobra KRW 1,500,000 por las clases matutinas y KRW 1,350,000 por las clases vespertinas, incluidos libros de texto y actividades culturales. [7][12]
+- Busan Institute of Science and Technology ofrece una beca de KRW 500,000 para el nivel 2 o superior de TOPIK y residencias estudiantiles por seis meses a KRW 700,000 dentro del campus o KRW 920,000 fuera del campus. [28]
 
 ## Fuentes
 
@@ -215,10 +235,15 @@ Universidad de Estudios Extranjeros de Busan +82-51-509-5335 (m.bufs.ac.kr/insti
 24. 학비안내>입학안내 | 한국어교육원. 신라대학교 한국어교육원. https://skli.silla.ac.kr/klec/index.php?pCode=admission02 (consultado 2026-12-27; tier 3: official site)
 25. 2026학년도 2학기 외국인유학생 어학연수 모집요강 (PDF). 신라대학교 국제교류팀. publicado 2026-04-29. https://skli.silla.ac.kr/klec/index.php?pCode=notice&mode=fdn&idx=628&num=1 (consultado 2026-12-27; tier 3: official site)
 26. 2026-2027 한국어 강좌 안내 (PDF). 동아대학교 국제교류과. https://global.donga.ac.kr/global/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTIyNzM3LFk= (consultado 2026-12-27; tier 3: official site)
+27. 수업료. Busan Health University International Exchange Institute. https://intl.bhu.ac.kr/intl/content/19 (consultado 2026-12-29; tier 3: official site)
+28. [어학센터] 2027학년도 한국어 어학연수과정 모집요강 안내. Busan Institute of Science and Technology. publicado 2026-11-10. http://kj.bist.ac.kr/pub/sub07/01.php?bbs=see&data=cGFnZWNudD0wJmlkeD0zNTUyMCZsZXR0ZXJfbm89MjYmb2Zmc2V0PTAmc2VhcmNoPSZzZWFyY2hzdHJpbmc9JkJvYXJka2V5PTEwMTAmU3ViX05vPTAmREJUYWJsZT1iYnNfc2VydmljZQ%3D%3D%7C%7C (consultado 2026-12-29; tier 3: official site)
+29. 외국인 유학생. Kyungnam College of Information & Technology International Education Institute. https://iec.kit.ac.kr/business/foreign-student (consultado 2026-12-29; tier 3: official site)
+30. 동의과학대학교 한국어 과정 학비·학기·기숙사. Sallae. https://kr.sallae.com/school/dit (consultado 2026-12-29; tier 2: academic or news)
+31. 학비안내. Kyungnam College of Information & Technology Office of International Affairs. https://www.kit.ac.kr/iec/lang/expenses (consultado 2026-12-29; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "Matrícula de los programas de idioma coreano en universidades de Busan." Versión 1d1865bb, 2026-12-27. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Matrícula de programas de idioma coreano en universidades de Busan." Versión 05a1649e, 2026-12-29. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan)

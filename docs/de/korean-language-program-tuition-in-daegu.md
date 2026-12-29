@@ -1,13 +1,13 @@
 ---
-title: "Studiengebühren für Koreanisch-Sprachkurse an Universitäten in Daegu und Gyeongsan"
-subtitle: "Gebühren pro Trimester bzw. Kursabschnitt, Bewerbungsgebühren und Termine für 2027 an neun Universitäten und Hochschulen"
+title: "Studiengebühren für Koreanisch-Sprachprogramme an Hochschulen in Daegu und Gyeongsan"
+subtitle: "Studiengebühren pro Trimester bzw. Kursabschnitt, Bewerbungsgebühren und Termine für 2027 an zwölf Universitäten und Colleges"
 canonical_url: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu
 language: de
 page_class: anchor
-revision_sha256: ffc78f50296c4e6232e961499f26d7364c2a810e378402b6efe9bb4e299dd6ff
-date_modified: 2026-12-28
+revision_sha256: 74a902cdc06207ec0397649eb04f765b23d55b5bf01e203a5c528e4ad8b8d3ac
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 11
+source_count: 14
 alternates:
   md: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu.md
   txt: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu.txt
@@ -29,146 +29,166 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu)
 
-# Studiengebühren für Koreanisch-Sprachkurse an Universitäten in Daegu und Gyeongsan
+# Studiengebühren für Koreanisch-Sprachprogramme an Hochschulen in Daegu und Gyeongsan
 
-> Mit Stand vom 28. Dezember 2026 bietet das Daegu Health College unter neun Hochschulen in Daegu und Gyeongsan die niedrigste Kursgebühr für Koreanisch: 1 Mio. Won pro Abschnitt (4 Mio. Won jährlich geteilt durch vier). Es folgen die Suseong University und die Yeungjin University mit 1,1 Mio. Won. Günstigste vierjährige Universität ist die Daegu Haany University mit 1,125 Mio. Won (4,5 Mio. Won jährlich geteilt durch vier). Die Keimyung College University verlangt 1,2 Mio. Won. Die Daegu Catholic University, die Daegu University und die Yeungnam University berechnen 1,3 Mio. Won, die Kyungpook National University 1,4 Mio. Won. Bewerbungsgebühren liegen bei 50.000 bis 100.000 Won. Für das Frühjahr 2027 können sich Auslandsbewerber bis 8. Januar an der Keimyung College University und bis 19. Januar an der Yeungnam University bewerben.
+> Die Daeshin University ist in Daegu und Gyeongsan mit 950.000 Won pro Kursabschnitt am günstigsten (berechnet aus 3,8 Mio. Won pro Jahr laut der Hochschulvergleichsseite Sallae). Das Daegu Health College (aus 4 Mio. Won pro Jahr) und das Yeungnam University College (laut Sallae) folgen mit 1 Mio. Won. Die Suseong University und die Yeungjin University liegen bei 1,1 Mio. Won. Bewerbungsgebühren betragen 50.000 bis 100.000 Won. Unter den vierjährigen Universitäten ist die Daeshin University am günstigsten, gefolgt von der Daegu Haany University mit 1,125 Mio. Won (aus 4,5 Mio. Won pro Jahr).
 
-Koreanisch-Sprachprogramme an Universitäten und Hochschulen in Daegu und Gyeongsan, Südkorea, sind reguläre Sprachkurse ohne Studienabschluss für internationale Studierende und im Ausland lebende Koreaner. Die meisten Programme umfassen vier Kursabschnitte (Terms) pro Jahr, wobei ein typischer Abschnitt 10 Wochen mit 200 Unterrichtsstunden dauert. Mit Stand vom 28. Dezember 2026 verlangen neun Universitäten und Hochschulen mit veröffentlichten Gebühren zwischen 1 Million Won und 1,4 Millionen Won pro Kursabschnitt.
+Koreanisch-Sprachprogramme an Universitäten und Colleges in Daegu und Gyeongsan, Südkorea, sind reguläre Sprachkurse ohne akademischen Abschluss für internationale Studierende und im Ausland lebende Koreaner. Die meisten Hochschulen bieten vier Kursabschnitte (Terms) pro Jahr an, die in der Regel jeweils 10 Wochen und 200 Unterrichtsstunden umfassen. Mit Stand vom 29. Dezember 2026 verlangen zwölf Einrichtungen mit veröffentlichten Gebühren zwischen 950.000 Won und 1,4 Millionen Won pro Kursabschnitt.
 
-**Auch bekannt als:** 대구 어학당 등록금, 경산 한국어학당 학비, Studiengebühren für Koreanisch-Sprachkurse in Daegu
+**Auch bekannt als:** 대구 어학당 등록금, 경산 한국어학당 학비, Studiengebühren für Koreanischkurse in Daegu
 
 ## Wichtige Fakten
 
-- **Verglichene Einrichtungen:** 9 Universitäten und Hochschulen in Daegu und Gyeongsan (Stand 2026-12-28) [1]
-- **Niedrigste Gebühr pro Abschnitt:** 1 Million Won (Daegu Health College, 4 Millionen Won / 4 Abschnitte) (Stand 2026-12-28) [5]
-- **Niedrigste an einer vierjährigen Universität:** 1,125 Millionen Won (Daegu Haany University, 4,5 Millionen Won / 4 Abschnitte) (Stand 2026-12-28) [6]
-- **Höchste Gebühr pro Abschnitt:** 1,4 Millionen Won (Kyungpook National University) (Stand 2026-12-28) [1]
-- **Bewerbungsgebühren:** 50.000 Won bis 100.000 Won (sofern angegeben) (Stand 2026-12-28) [2]
-- **Staatliche Informationsportale:** Study in Korea, HiKorea (Stand 2026-12-28) [10]
+- **Verglichene Einrichtungen:** 12 Universitäten und Colleges in Daegu und Gyeongsan (Stand 2026-12-29) [1]
+- **Niedrigster Preis gesamt und bei 4-jährigen Universitäten:** Daeshin University, 950.000 Won (3,8 Millionen Won pro Jahr geteilt durch vier, laut Sallae) (Stand 2026-12-29) [12]
+- **Niedrigster Preis für 200-Stunden-Abschnitt:** Yeungnam University College, 1.000.000 Won (laut Sallae; 5.000 Won/Std.) (Stand 2026-12-29) [13]
+- **Zweitniedrigster Preis gesamt:** Daegu Health College (4 Millionen Won pro Jahr geteilt durch vier) und Yeungnam University College, 1.000.000 Won (Stand 2026-12-29) [5]
+- **Höchste Gebühr pro Kursabschnitt:** Kyungpook National University und Keimyung University (laut Sallae), 1,4 Millionen Won (Stand 2026-12-29) [14]
+- **Bewerbungsgebühren:** 50.000 Won bis 100.000 Won (sofern angegeben) (Stand 2026-12-29) [2]
 
 ## Grunddaten
 
 - **Region:** Daegu und Gyeongsan, Südkorea [1]
-- **Verglichene Einrichtungen:** 9 Universitäten und Hochschulen (Stand 2026-12-28) [1]
-- **Typische Kursdauer:** 10 Wochen, 200 Stunden (Daegu Health College 11 Wochen, 165 Stunden; Daegu Haany University 9 Wochen, 180 Stunden) [5]
-- **1.000.000 Won:** Daegu Health College (jährlich 4.000.000 Won / 4) [5]
-- **1.100.000 Won:** Suseong University, Yeungjin University [7]
-- **1.125.000 Won:** Daegu Haany University (jährlich 4.500.000 Won / 4) [6]
+- **Verglichene Einrichtungen:** 12 Universitäten und Colleges (Stand 2026-12-29) [1]
+- **Typische Kursdauer:** 10 Wochen, 200 Stunden (Daeshin: 3 Std./Tag; Daegu Health: 11 Wochen, 165 Std.) [12]
+- **950.000 Won:** Daeshin University (3,8 Millionen Won pro Jahr geteilt durch vier, laut Sallae) [12]
+- **1.000.000 Won:** Daegu Health College (4 Millionen Won pro Jahr geteilt durch vier), Yeungnam University College (laut Sallae) [13]
+- **1.100.000 Won:** Suseong University (4,4 Millionen Won pro Jahr geteilt durch vier), Yeungjin University [7]
+- **1.125.000 Won:** Daegu Haany University (4,5 Millionen Won pro Jahr geteilt durch vier) [6]
 - **1.200.000 Won:** Keimyung College University [2]
 - **1.300.000 Won:** Daegu Catholic University, Daegu University, Yeungnam University [8]
-- **1.400.000 Won:** Kyungpook National University [1]
-- **Bewerbungsgebühren:** 50.000 Won bis 100.000 Won [6]
-- **Veröffentlichte Termine 2027:** Kyungpook National, Keimyung College, Suseong, Yeungnam (nur Frühjahr) [1]
+- **1.400.000 Won:** Keimyung University (laut Sallae), Kyungpook National University [14]
+- **Spanne der Bewerbungsgebühren:** 50.000 Won bis 100.000 Won [6]
 - **Offizielle Portale:** studyinkorea.go.kr, hikorea.go.kr [10]
 
-## Studiengebühren für Koreanisch-Sprachkurse an neun Universitäten und Hochschulen in Daegu und Gyeongsan
+## Studiengebühren für Koreanisch-Sprachprogramme an zwölf Hochschulen in Daegu und Gyeongsan
 
-Neun Universitäten und Hochschulen in Daegu und Gyeongsan veröffentlichen mit Stand vom 28. Dezember 2026 Studiengebühren für Koreanisch-Sprachprogramme zwischen 1 Million Won und 1,4 Millionen Won pro Kursabschnitt.[1][5] Die Tabelle folgt der koreanischen alphabetischen Reihenfolge.
+Zwölf Universitäten und Colleges in Daegu und Gyeongsan führen mit Stand vom 29. Dezember 2026 Studiengebühren für Koreanischkurse zwischen 950.000 Won und 1,4 Millionen Won pro Kursabschnitt auf.[1][12] Die Tabelle ist alphabetisch sortiert. Die Beträge für die Daeshin University, das Yeungnam University College und die Keimyung University stammen von Sallae (sallae.com), einer Hochschulvergleichsseite, die Zahlen aus den Leitfäden der jeweiligen Hochschulen übernimmt.[12][13][14]
 
 | Einrichtung und Abteilung (Stadt) | Gebühr pro Abschnitt (Won) | Kursdauer | Angegebener Zeitraum | Bewerbungsgebühr (Won) | Telefon | Quelle |
 | --- | --- | --- | --- | --- | --- | --- |
-| Kyungpook National University Global Education Center (Daegu) | 1.400.000 | 10 Wochen, 200 Stunden | Veröffentlicht mit Zeitplan 2027 | 70.000 | +82-53-950-2445 | [1] |
-| Keimyung College University Korean Language Education Center (Daegu) | 1.200.000 (4.800.000/Jahr) | 10 Wochen, 200 Stunden | Leitfaden 2027 | 100.000 | +82-53-589-7794 | [2] |
 | Daegu Catholic University Language Education Center (Gyeongsan) | 1.300.000 | 10 Wochen, 9:00 bis 13:00 Uhr | Kein Jahr angegeben | Nicht aufgeführt | +82-53-859-4991 | [3] |
+| Daegu Haany University International Exchange Team (Gyeongsan) | 1.125.000 (berechnet; 4.500.000/Jahr) | 9 Wochen, 180 Stunden | Studienjahr 2026 | 50.000 | +82-53-819-1742 | [6] |
+| Daegu Health College Office of International Exchange (Daegu) | 1.000.000 (berechnet; 4.000.000/Jahr) | 11 Wochen, 165 Stunden | 2026 | Nicht aufgeführt | +82-53-320-4558 | [5] |
 | Daegu University Korean Language Education Center (Gyeongsan) | 1.300.000 | 4 reguläre Abschnitte, 2 Kurzabschnitte | Betrag von 2024 | 100.000 | +82-53-850-5681 | [4] |
-| Daegu Health College Office of International Exchange (Daegu) | 1.000.000 (4.000.000/Jahr) | 11 Wochen, 165 Stunden | 2026 | Nicht aufgeführt | +82-53-320-4558 | [5] |
-| Daegu Haany University International Exchange Team (Gyeongsan) | 1.125.000 (4.500.000/Jahr) | 9 Wochen, 180 Stunden | Studienjahr 2026 | 50.000 | +82-53-819-1742 | [6] |
-| Suseong University Korean Language Institute (Daegu) | 1.100.000 (4.400.000/Jahr) | 10 Wochen, 200 Stunden | Leitfaden Winter 2026 | 50.000 | +82-53-749-7221 | [7] |
-| Yeungnam University Korean and International Language Institute (Gyeongsan/Daegu) | 1.300.000 | 10 Wochen, 200 Stunden | Veröffentlicht mit Frühjahrsterminen 2027 | 80.000 | +82-53-810-8765 | [8] |
+| Daeshin University International Exchange Center (Gyeongsan) | 950.000 (berechnet; 3.800.000/Jahr, laut Sallae) | 5 Tage/Woche, 3 Std./Tag | Kein Jahr angegeben (laut Sallae) | Nicht aufgeführt | +82-53-810-0811 | [12] |
+| Keimyung College University Korean Language Center (Daegu) | 1.200.000 (4.800.000/Jahr) | 10 Wochen, 200 Stunden | Leitfaden 2027 | 100.000 | +82-53-589-7794 | [2] |
+| Keimyung University (Daegu) | 1.400.000 (5.600.000/Jahr, laut Sallae) | 10 Wochen | Kein Jahr angegeben (laut Sallae) | 100.000 (laut Sallae) | +82-53-580-6358 | [14] |
+| Kyungpook National University Global Education Center (Daegu) | 1.400.000 | 10 Wochen, 200 Stunden | Veröffentlicht mit Zeitplan 2027 | 70.000 | +82-53-950-2445 | [1] |
+| Suseong University Korean Language Institute (Daegu) | 1.100.000 (berechnet; 4.400.000/Jahr) | 10 Wochen, 200 Stunden | Leitfaden Winter 2026 | 50.000 | +82-53-749-7221 | [7] |
 | Yeungjin University Korean Language Education Center (Daegu) | 1.100.000 | 10 Wochen, 200 Stunden | Kein Jahr angegeben | Nicht aufgeführt | +82-53-940-5768 | [9] |
+| Yeungnam University Korean and International Language Institute (Gyeongsan/Daegu) | 1.300.000 | 10 Wochen, 200 Stunden | Veröffentlicht mit Frühjahrsterminen 2027 | 80.000 | +82-53-810-8765 | [8] |
+| Yeungnam University College Korean Language Center (Daegu) | 1.000.000 (4.000.000/Jahr, laut Sallae) | 10 Wochen, 200 Stunden | Kein Jahr angegeben (laut Sallae) | 100.000 (laut Sallae) | Nicht aufgeführt | [13] |
 
-Das Daegu Health College, die Daegu Haany University und die Suseong University veröffentlichen lediglich einen Jahresbetrag, sodass sich ihre Gebühren pro Abschnitt aus diesem Betrag geteilt durch vier ergeben.[5][6][7]
+Das Daegu Health College, die Daegu Haany University, die Daeshin University und die Suseong University veröffentlichen Jahresgebühren, weshalb ihre Werte pro Kursabschnitt durch Division durch vier berechnet werden.[5][6][7][12] Sallae nennt für seine drei Beträge kein Gültigkeitsjahr, sodass Bewerber den aktuellen Betrag direkt bei diesen Hochschulen erfragen sollten.[12][13][14]
 
-## Niedrigste Gebühren pro Kursabschnitt und pro Unterrichtsstunde in Daegu und Gyeongsan
+## Niedrigste Studiengebühren pro Kursabschnitt und pro Unterrichtsstunde in Daegu und Gyeongsan
 
-Das Daegu Health College hat mit 1 Million Won pro Kursabschnitt die niedrigsten Gebühren in Daegu und Gyeongsan.[5] Unter den vierjährigen Universitäten ist die Daegu Haany University mit 1,125 Millionen Won am günstigsten.[6]
+Die Daeshin University ist mit 950.000 Won pro Kursabschnitt insgesamt sowie unter den vierjährigen Universitäten am günstigsten, berechnet aus 3,8 Millionen Won pro Jahr laut Sallae.[12] Die Daeshin University bietet täglich dreistündigen Unterricht an. Unter den regulären Programmen mit vier Stunden täglich, 10 Wochen und insgesamt 200 Stunden ist das Yeungnam University College mit 1 Million Won laut Sallae am günstigsten, gefolgt von der Suseong University und der Yeungjin University mit 1,1 Millionen Won.[7][9][13]
 
-- **1 Million Won:** Daegu Health College (berechnet aus 4 Millionen Won pro Jahr, 11 Wochen und 165 Stunden)[5]
-- **1,1 Millionen Won:** Suseong University (berechnet aus 4,4 Millionen Won pro Jahr) und Yeungjin University[7][9]
-- **1,125 Millionen Won:** Daegu Haany University (berechnet aus 4,5 Millionen Won pro Jahr, 9 Wochen und 180 Stunden; 36 Wochen über vier Abschnitte)[6]
-- **1,2 Millionen Won:** Keimyung College University[2]
-- **1,3 Millionen Won:** Daegu Catholic University, Daegu University (Angabe von 2024) und Yeungnam University[3][4][8]
-- **1,4 Millionen Won:** Kyungpook National University[1]
+- **950.000 Won:** Daeshin University (3,8 Millionen Won pro Jahr geteilt durch vier, laut Sallae; 3 Stunden/Tag)[12]
+- **1.000.000 Won:** Daegu Health College (4 Millionen Won pro Jahr geteilt durch vier; 11 Wochen, 165 Stunden) und Yeungnam University College (laut Sallae; 10 Wochen, 200 Stunden)[5][13]
+- **1.100.000 Won:** Suseong University (4,4 Millionen Won pro Jahr geteilt durch vier) und Yeungjin University[7][9]
+- **1.125.000 Won:** Daegu Haany University (4,5 Millionen Won pro Jahr geteilt durch vier; 9 Wochen, 180 Stunden; zweitgünstigste vierjährige Hochschule)[6]
+- **1.200.000 Won:** Keimyung College University[2]
+- **1.300.000 Won:** Daegu Catholic University, Daegu University (Wert von 2024) und Yeungnam University[3][4][8]
+- **1.400.000 Won:** Keimyung University (laut Sallae) und Kyungpook National University[1][14]
 
-Da sich die Anzahl der Unterrichtsstunden je nach Hochschule unterscheidet, ändert sich die Reihenfolge, wenn man die Kursgebühren durch die Unterrichtsstunden teilt. Die Suseong University und die Yeungjin University sind mit 5.500 Won pro Unterrichtsstunde am günstigsten. Die Keimyung College University kommt auf 6.000 Won, das Daegu Health College auf rund 6.061 Won, die Daegu Haany University auf 6.250 Won, die Yeungnam University auf 6.500 Won und die Kyungpook National University auf 7.000 Won.[1][2][5][6][7][8][9]
+Teilt man die Studiengebühren durch die Unterrichtsstunden, ändert sich die Reihenfolge.[1][2][5][6][7][8][9][13]
 
-## Kurstermine 2027 und Bewerbungsfristen
+- **5.000 Won/Std.:** Yeungnam University College (1.000.000 Won geteilt durch 200 Stunden, laut Sallae)
+- **5.500 Won/Std.:** Suseong University und Yeungjin University
+- **6.000 Won/Std.:** Keimyung College University
+- **Etwa 6.061 Won/Std.:** Daegu Health College
+- **6.250 Won/Std.:** Daegu Haany University
+- **6.500 Won/Std.:** Yeungnam University
+- **7.000 Won/Std.:** Kyungpook National University
 
-Vier Einrichtungen in Daegu und Gyeongsan haben mit Stand vom 28. Dezember 2026 Kurstermine für das Jahr 2027 für ihre regulären Koreanisch-Sprachprogramme veröffentlicht.[1][2][7][8] Die Yeungnam University gibt nur die Termine für das Frühjahr 2027 an, während die Suseong University die Termine vom Frühjahr bis zum Herbst 2027 ausweist.[7][8]
+Für die Daeshin University wird kein Stundensatz berechnet, da die Wochenanzahl pro Kursabschnitt nicht angegeben ist.[12]
+
+## Kurstermine und Bewerbungsfristen für 2027
+
+Vier Einrichtungen in Daegu und Gyeongsan haben mit Stand vom 29. Dezember 2026 offizielle Kurstermine für 2027 veröffentlicht.[1][2][7][8] Die Yeungnam University veröffentlicht lediglich Termine für das Frühjahr 2027, während die Suseong University Termine vom Frühjahr bis zum Herbst 2027 angibt.[7][8]
 
 | Einrichtung | Frühjahr 2027 | Sommer 2027 | Herbst 2027 | Winter 2027 | Quelle |
 | --- | --- | --- | --- | --- | --- |
-| Kyungpook National University | 2027-03-02 bis 05-12 | 2027-06-01 bis 08-10 | 2027-09-01 bis 11-16 | 2027-12-01 bis 2028-02-14 | [1] |
 | Keimyung College University | 2027-03-02 bis 05-12 | 2027-06-02 bis 08-11 | 2027-09-01 bis 11-18 | 2027-12-06 bis 2028-02-17 | [2] |
+| Kyungpook National University | 2027-03-02 bis 05-12 | 2027-06-01 bis 08-10 | 2027-09-01 bis 11-16 | 2027-12-01 bis 2028-02-14 | [1] |
 | Suseong University | 2027-03-15 bis 05-21 | 2027-06-14 bis 08-20 | 2027-09-20 bis 11-26 | Nicht aufgeführt | [7] |
 | Yeungnam University | 2027-03-02 bis 05-12 | Nicht aufgeführt | Nicht aufgeführt | Nicht aufgeführt | [8] |
 
-Die veröffentlichten Bewerbungszeiträume lauten wie folgt. Kyungpook National University (für Bewerber aus dem Ausland, die ein D-4-Studentenvisum beantragen): Frühjahr 14. bis 24. Dezember 2026, Sommer 8. bis 19. März 2027, Herbst 7. bis 18. Juni 2027 und Winter 6. bis 17. September 2027.[1] Keimyung College University: Frühjahr 14. Dezember 2026 bis 8. Januar 2027, Sommer 9. März bis 2. April 2027, Herbst 8. Juni bis 2. Juli 2027 und Winter 7. September bis 1. Oktober 2027.[2] Die Yeungnam University legt ihre Bewerbungsfrist für Auslandsbewerber für das Frühjahr 2027 auf den 19. Januar 2027 fest.[8]
+Die veröffentlichten Bewerbungszeiträume für D-4-Antragsteller aus dem Ausland lauten wie folgt.[1][2][8]
 
-## Lehrbücher, Versicherung, Wohnheime, Bankguthaben und Rückerstattungen
+- **Keimyung College University:** Frühjahr 2026-12-14 bis 2027-01-08, Sommer 03-09 bis 04-02, Herbst 06-08 bis 07-02, Winter 09-07 bis 10-01.
+- **Kyungpook National University:** Frühjahr 2026-12-14 bis 12-24, Sommer 03-08 bis 03-19, Herbst 06-07 bis 06-18, Winter 09-06 bis 09-17.
+- **Yeungnam University:** Die Bewerbungsfrist aus dem Ausland für das Frühjahr 2027 endet am 19. Januar 2027.
 
-Studierende, die sich für Koreanisch-Sprachprogramme in Daegu und Gyeongsan einschreiben, zahlen in der Regel zusätzlich für Lehrbücher, Versicherungen und Unterkunft. Personen, die ein D-4-Studentenvisum beantragen, müssen einen Kontoauszug (Bankguthabennachweis) vorlegen, der belegt, dass sie für Studiengebühren und Lebenshaltungskosten aufkommen können.[1][2][5][6][7]
+## Lehrbücher, Versicherung, Wohnheime, Vermögensnachweise und Rückerstattungen
 
-| Einrichtung | Lehrbücher | Versicherung | Wohnheim | Bankguthabennachweis | Quelle |
+Studierende zahlen in der Regel separat für Lehrbücher, Versicherung und Unterkunft. Antragsteller für ein D-4-Studentenvisum müssen zudem einen Kontoauszug als Vermögensnachweis vorlegen, der belegt, dass sie Studiengebühren und Lebenshaltungskosten decken können.[1][2][5][6][7][12]
+
+| Einrichtung | Lehrbücher | Versicherung | Wohnheim | Vermögensnachweis (Bankguthaben) | Quelle |
 | --- | --- | --- | --- | --- | --- |
-| Kyungpook National University | Separat zu erwerben | Erforderlich | Nicht aufgeführt | 10.000 USD oder mehr | [1] |
-| Keimyung College University | Nicht aufgeführt (TOPIK-Gebühr 100.000 Won) | 150.000 Won pro Jahr | Nicht aufgeführt | 8.000.000 Won oder mehr | [2] |
-| Daegu Health College | Separat zu erwerben | Staatliche Krankenversicherung ca. 80.000 Won/Monat | 550.000 Won für 3 Monate | 8.000.000 Won oder mehr | [5] |
-| Daegu Haany University | Separat | Unfallversicherung erforderlich | Nicht aufgeführt | 6.100 USD oder mehr (3+ Monate gehalten) | [6] |
-| Suseong University | 150.000 Won für 2 Abschnitte | 100.000 Won | 1.500.000 Won für 6 Monate (Doppelzimmer) | 8.000.000 Won oder mehr | [7] |
-| Yeungnam University | Nicht aufgeführt | Nicht aufgeführt | 792.000 oder 801.000 Won für 3 Monate (Doppelzimmer; Kaution 100.000 Won) | Nicht aufgeführt | [8] |
-| Yeungjin University | Nicht aufgeführt | Nicht aufgeführt | Wohnheimplatz für alle Studierenden zugewiesen | Nicht aufgeführt | [9] |
+| Daegu Haany University | Separat | Unfallversicherung erforderlich | Nicht aufgeführt | ab 6.100 USD (mind. 3 Monate gehalten) | [6] |
+| Daegu Health College | Separat | Staatliche Krankenversicherung ~80.000 Won/Monat | 550.000 Won für 3 Monate | ab 8.000.000 Won | [5] |
+| Daeshin University | Nicht aufgeführt | 100.000 Won/Jahr separat (laut Sallae) | Nicht aufgeführt | Nicht aufgeführt | [12] |
+| Keimyung College University | Nicht aufgeführt (TOPIK 100.000 Won) | 150.000 Won/Jahr | Nicht aufgeführt | ab 8.000.000 Won | [2] |
+| Kyungpook National University | Separat | Erforderlich | Nicht aufgeführt | ab 10.000 USD | [1] |
+| Suseong University | 150.000 Won für 2 Abschnitte | 100.000 Won | 1.500.000 Won für 6 Monate (Doppelzimmer) | ab 8.000.000 Won | [7] |
+| Yeungjin University | Nicht aufgeführt | Nicht aufgeführt | Wohnheimplatz für alle zugewiesen | Nicht aufgeführt | [9] |
+| Yeungnam University | Nicht aufgeführt | Nicht aufgeführt | 792.000 oder 801.000 Won für 3 Monate (Kaution 100.000) | Nicht aufgeführt | [8] |
 
-An der Kyungpook National University zahlen neue Studierende normalerweise vier Kursabschnitte auf einmal (5,6 Millionen Won, berechnet als 1,4 Millionen Won mal vier).[1] Auch die Rückerstattungsregeln variieren. Die Kyungpook National University erstattet vor Kursbeginn die gesamten Gebühren, an den Tagen 1 bis 7 einen Betrag von 1.213.330 Won und ab Tag 41 nichts mehr.[1] Die Daegu University erstattet 100 % vor Kursbeginn, 80 % innerhalb von drei Tagen, 50 % während der ersten Woche und danach nichts mehr.[4] Die Daegu Haany University erstattet vor Kursbeginn die gesamten Gebühren. Sie erstattet 80 % des laufenden Abschnitts, bevor ein Drittel der Unterrichtsstunden verstrichen ist, und 50 % vor Erreichen der Hälfte; Gebühren für spätere Abschnitte zahlt sie vollständig zurück.[6] Die Keimyung College University erstattet die Kursgebühren abzüglich der Bewerbungsgebühr von 100.000 Won, falls ein Bewerber nicht zugelassen wird.[2]
+An der Kyungpook National University zahlen neue Studierende normalerweise vier Kursabschnitte im Voraus (5,6 Millionen Won, berechnet aus viermal 1,4 Millionen Won).[1] Die Kyungpook National erstattet 100 % vor Kursbeginn, 1.213.330 Won an den Tagen 1 bis 7 und ab Tag 41 nichts mehr.[1] Die Daegu University erstattet 100 % vor Kursbeginn, 80 % innerhalb von drei Tagen, 50 % in der ersten Woche und danach nichts mehr.[4]
+
+Die Daegu Haany University erstattet 100 % vor Kursbeginn. Nach Beginn des Unterrichts zahlt sie 80 % des laufenden Kursabschnitts zurück, bevor ein Drittel verstrichen ist, und 50 % vor Ablauf der Hälfte, zuzüglich voller Rückerstattung für nicht genutzte spätere Kursabschnitte.[6] Die Keimyung College University erstattet die Studiengebühren abzüglich der Bewerbungsgebühr von 100.000 Won, falls ein Bewerber nicht zugelassen wird.[2]
 
 ## Offizielle Portale für Studien- und Visabestimmungen
 
-**Study in Korea (`studyinkorea.go.kr`)** ist die offizielle Informationsseite der südkoreanischen Regierung für internationale Studierende, und **HiKorea (`hikorea.go.kr`)** ist das Einwanderungsportal des Justizministeriums für Visa- und Aufenthaltsbestimmungen.[10][11] Internationale Studierende müssen der staatlichen Krankenversicherung Südkoreas (National Health Insurance) beitreten; das Daegu Health College gibt den Beitrag mit rund 80.000 Won pro Monat an.[5]
-
-Informationen zu anderen Städten finden sich unter [Studiengebühren für Koreanisch-Sprachkurse in Busan](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan) und [Studiengebühren für Koreanisch-Sprachkurse in Seoul](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul).
+**Study in Korea (`studyinkorea.go.kr`)** ist die offizielle Informationsseite der südkoreanischen Regierung für internationale Studierende.[10] **HiKorea (`hikorea.go.kr`)** ist das Einwanderungsportal des Justizministeriums für Visa- und Aufenthaltsbestimmungen.[11] Internationale Studierende müssen der staatlichen Krankenversicherung Südkoreas (National Health Insurance) beitreten, deren Kosten das Daegu Health College auf etwa 80.000 Won pro Monat schätzt.[5]
 
 ## Häufig gestellte Fragen
 
 ### Wie viel kostet ein Kursabschnitt eines Koreanisch-Sprachprogramms in Daegu oder Gyeongsan?
 
-Die Kursgebühren betragen mit Stand vom 28. Dezember 2026 zwischen 1 Million Won und 1,4 Millionen Won pro Abschnitt. Das Daegu Health College verlangt 1 Million Won, die Suseong University und die Yeungjin University 1,1 Millionen Won, die Daegu Haany University 1,125 Millionen Won, die Keimyung College University 1,2 Millionen Won, die Daegu Catholic University, die Daegu University und die Yeungnam University 1,3 Millionen Won sowie die Kyungpook National University 1,4 Millionen Won. Bei den Beträgen für das Daegu Health College, die Suseong University und die Daegu Haany University handelt es sich um die Jahresgebühr geteilt durch vier. [1][2][3][4][5][6][7][8][9]
+Über zwölf Hochschulen hinweg liegen die Studiengebühren mit Stand vom 29. Dezember 2026 zwischen 950.000 Won und 1,4 Millionen Won pro Kursabschnitt. Die Daeshin University liegt bei 950.000 Won (laut der Vergleichsseite Sallae), während das Daegu Health College und das Yeungnam University College (laut Sallae) 1 Million Won kosten. Andere Hochschulen bewegen sich zwischen 1,1 Millionen Won und 1,4 Millionen Won. [1][2][5][6][7][12][13][14]
 
-### Welche Hochschule in Daegu oder Gyeongsan hat die niedrigsten Gebühren für Koreanisch-Sprachkurse?
+### Welche Hochschule in Daegu oder Gyeongsan hat die niedrigsten Studiengebühren für ein Koreanisch-Sprachprogramm?
 
-Das Daegu Health College hat mit 1 Million Won pro Kursabschnitt die niedrigsten Gebühren. Das entspricht der Jahresgebühr für 2026 von 4 Millionen Won geteilt durch vier, wobei jeder Abschnitt 11 Wochen und 165 Unterrichtsstunden umfasst. Es folgen die Suseong University und die Yeungjin University mit 1,1 Millionen Won für einen 10-wöchigen Abschnitt mit 200 Stunden. [5][7][9]
+Die Daeshin University ist mit 950.000 Won pro Kursabschnitt insgesamt am günstigsten, berechnet aus 3,8 Millionen Won pro Jahr laut der Vergleichsseite Sallae (drei Stunden täglich). Danach folgen das Daegu Health College und das Yeungnam University College (laut Sallae) mit 1 Million Won. Unter den 10-wöchigen Programmen mit 200 Stunden ist das Yeungnam University College mit 1 Million Won am günstigsten. [5][7][9][12][13]
 
-### Welche vierjährige Universität in Daegu oder Gyeongsan hat die niedrigsten Gebühren?
+### Welche vierjährige Universität in Daegu oder Gyeongsan hat die niedrigsten Gebühren für Koreanischkurse?
 
-Die Daegu Haany University ist unter den vierjährigen Universitäten mit 1,125 Millionen Won pro Abschnitt am günstigsten, berechnet durch Teilung des Jahresgesamtbetrags von 4,5 Millionen Won durch vier (9 Wochen, 180 Stunden pro Abschnitt, Studienjahr 2026). Danach folgen die Daegu Catholic University, die Daegu University (Angabe von 2024) und die Yeungnam University mit jeweils 1,3 Millionen Won. [3][4][6][8]
+Die Daeshin University ist unter den vierjährigen Universitäten mit 950.000 Won pro Kursabschnitt am günstigsten (berechnet aus 3,8 Millionen Won pro Jahr laut der Vergleichsseite Sallae). An zweiter Stelle steht die Daegu Haany University mit 1,125 Millionen Won (berechnet aus 4,5 Millionen Won pro Jahr, 9 Wochen und 180 Stunden). Darauf folgen die Daegu Catholic University, die Daegu University und die Yeungnam University mit 1,3 Millionen Won. [3][4][6][8][12]
 
-### Wie hoch sind die Bewerbungsgebühren?
+### Wie hoch sind die Bewerbungsgebühren für Koreanisch-Sprachprogramme in Daegu und Gyeongsan?
 
-Die Bewerbungsgebühren reichen bei den Einrichtungen, die diese ausweisen, von 50.000 Won bis 100.000 Won. Die Daegu Haany University und die Suseong University verlangen 50.000 Won, die Kyungpook National University berechnet 70.000 Won, die Yeungnam University 80.000 Won, und die Keimyung College University sowie die Daegu University verlangen 100.000 Won. [1][2][4][6][7][8]
+Sofern veröffentlicht, reichen die Bewerbungsgebühren von 50.000 Won bis 100.000 Won. Daegu Haany und Suseong verlangen 50.000 Won, die Kyungpook National verlangt 70.000 Won und die Yeungnam University erhebt 80.000 Won. Das Keimyung College, die Daegu University, das Yeungnam University College (laut der Vergleichsseite Sallae) und die Keimyung University (laut Sallae) geben 100.000 Won an. [1][2][4][6][7][8][13][14]
 
-### Wann endet die Bewerbungsfrist für das Frühjahrstrimester 2027?
+### Wann endet die Bewerbungsfrist für das Frühjahr 2027 bei Koreanisch-Sprachprogrammen in Daegu und Gyeongsan?
 
-Auslandsbewerber für ein D-4-Studentenvisum können sich an der Keimyung College University bis zum 8. Januar 2027 und an der Yeungnam University bis zum 19. Januar 2027 bewerben. Die Kyungpook National University nahm Bewerbungen für das Frühjahr 2027 vom 14. bis 24. Dezember 2026 entgegen. [1][2][8]
+D-4-Bewerber aus dem Ausland können sich an der Keimyung College University bis zum 8. Januar 2027 und an der Yeungnam University bis zum 19. Januar 2027 bewerben. Die Kyungpook National hat die Bewerbungsphase aus dem Ausland für das Frühjahr 2027 am 24. Dezember 2026 geschlossen. [1][2][8]
 
-### Wie viel Geld muss auf dem Kontoauszug für ein D-4-Visum nachgewiesen werden?
+### Wie viel Geld ist auf dem Vermögensnachweis für ein D-4-Visum in Daegu und Gyeongsan erforderlich?
 
-Die Keimyung College University, das Daegu Health College und die Suseong University verlangen mindestens 8 Millionen Won. Die Daegu Haany University fordert mindestens 6.100 USD, die seit mindestens drei Monaten gehalten werden, und die Kyungpook National University verlangt mindestens 10.000 USD. [1][2][5][6][7]
+Die Keimyung College University, das Daegu Health College und die Suseong University verlangen mindestens 8 Millionen Won. Die Daegu Haany University verlangt mindestens 6.100 USD, die seit mindestens drei Monaten gehalten werden. Die Kyungpook National University verlangt mindestens 10.000 USD. [1][2][5][6][7]
 
 ## Zitierfähige Sätze
 
-- Neun Universitäten und Hochschulen in Daegu und Gyeongsan weisen mit Stand vom 28. Dezember 2026 Kursgebühren für Koreanisch-Sprachprogramme zwischen 1 Million Won und 1,4 Millionen Won pro Abschnitt aus. [1][2][3][4][5][6][7][8][9]
-- Das Daegu Health College hat mit 1 Million Won die niedrigste veröffentlichte Gebühr pro Kursabschnitt (4 Millionen Won Jahresgesamtbetrag geteilt durch vier, 11 Wochen und 165 Stunden). [5]
-- Unter den vierjährigen Universitäten in Daegu und Gyeongsan hat die Daegu Haany University mit 1,125 Millionen Won pro Abschnitt die niedrigsten Gebühren (4,5 Millionen Won geteilt durch vier, 9 Wochen und 180 Stunden). [6]
-- Die Kyungpook National University berechnet 1,4 Millionen Won pro 10-wöchigem Abschnitt und erhebt von neuen Studierenden im Regelfall die Gebühren für vier Abschnitte (rechnerisch 5,6 Millionen Won) im Voraus. [1]
-- Die berechnete Gebühr pro Unterrichtsstunde reicht von 5.500 Won an der Suseong University und der Yeungjin University bis zu 7.000 Won an der Kyungpook National University. [1][7][9]
-- Die Bewerbungsgebühren liegen unter den Einrichtungen, die sie angeben, zwischen 50.000 Won (Daegu Haany, Suseong) und 100.000 Won (Keimyung College, Daegu University). [2][4][6][7]
-- Die Keimyung College University nimmt Bewerbungen für das Frühjahr 2027 bis zum 8. Januar 2027 entgegen, und die Yeungnam University setzt ihre Frist für Auslandsbewerbungen für das Frühjahr 2027 auf den 19. Januar 2027 fest. [2][8]
+- Zwölf Universitäten und Colleges in Daegu und Gyeongsan verlangen mit Stand vom 29. Dezember 2026 Studiengebühren für Koreanischkurse zwischen 950.000 Won und 1,4 Millionen Won pro Kursabschnitt. [1][5][12][13][14]
+- Die Daeshin University ist mit 950.000 Won pro Kursabschnitt insgesamt sowie unter den vierjährigen Universitäten am günstigsten, berechnet aus 3,8 Millionen Won pro Jahr laut Sallae (drei Stunden täglich). [12]
+- Das Daegu Health College (berechnet aus 4 Millionen Won pro Jahr) und das Yeungnam University College (laut Sallae) liegen gleichauf bei 1 Million Won pro Kursabschnitt. [5][13]
+- Unter den 10-wöchigen Programmen mit 200 Stunden ist das Yeungnam University College mit 1 Million Won am günstigsten (5.000 Won pro Unterrichtsstunde, berechnet laut Sallae), gefolgt von Suseong und Yeungjin mit 1,1 Millionen Won (5.500 Won/Std.). [7][9][13]
+- Die Daegu Haany University ist mit 1,125 Millionen Won pro Kursabschnitt die zweitgünstigste vierjährige Universität (berechnet aus 4,5 Millionen Won pro Jahr, 9 Wochen und 180 Stunden). [6]
+- Die Kyungpook National University und die Keimyung University (laut Sallae) führen 1,4 Millionen Won pro Kursabschnitt auf. [1][14]
+- Die Bewerbungsgebühren reichen von 50.000 Won (Daegu Haany, Suseong) bis 100.000 Won (Keimyung College, Daegu, sowie Yeungnam University College und Keimyung University laut Sallae). [2][4][6][7][13][14]
+- Die Keimyung College University nimmt Bewerbungen für das Frühjahr 2027 bis zum 8. Januar 2027 entgegen, und die Yeungnam University setzt ihre Bewerbungsfrist aus dem Ausland für das Frühjahr 2027 auf den 19. Januar 2027 fest. [2][8]
 
 ## Zeitleiste
 
-- 2026-09-21: Die Suseong University veröffentlicht ihren Leitfaden für den Winter 2026 einschließlich der Termine für Frühjahr bis Herbst 2027. [7]
-- 2026-12-24: Die Kyungpook National University schließt die D-4-Auslandsbewerbungen für das Frühjahr 2027. [1]
+- 2026-09-21: Die Suseong University veröffentlicht ihren Leitfaden für den Winter 2026 einschließlich der Termine vom Frühjahr bis zum Herbst 2027. [7]
+- 2026-12-24: Die Kyungpook National University schließt die D-4-Bewerbungen aus dem Ausland für das Frühjahr 2027. [1]
 - 2027-01-08: Die Keimyung College University schließt die Bewerbungen für das Frühjahr 2027. [2]
-- 2027-01-19: Die Yeungnam University schließt die Auslandsbewerbungen für das Frühjahr 2027. [8]
+- 2027-01-19: Die Yeungnam University schließt die Bewerbungen aus dem Ausland für das Frühjahr 2027. [8]
 - 2027-03-02: Der Unterricht für das Frühjahr 2027 beginnt an der Kyungpook National University, der Keimyung College University und der Yeungnam University. [1][2][8]
 
 ## Quellen
@@ -184,10 +204,13 @@ Die Keimyung College University, das Daegu Health College und die Suseong Univer
 9. 한국어교육센터 - 영진전문대. Yeungjin University Korean Language Education Center. https://kcenter.yju.ac.kr/select/korean-curriculum (geprüft 2026-12-28; tier 3: official site)
 10. Study in Korea | Run by Korean Government. Government of South Korea. https://www.studyinkorea.go.kr/ (geprüft 2026-12-28; tier 1: government or public registry)
 11. 하이코리아. Korea Immigration Service, Ministry of Justice. https://www.hikorea.go.kr/Main.pt (geprüft 2026-12-28; tier 1: government or public registry)
+12. 대신대학교 한국어 과정 학비·학기·기숙사. Sallae. https://kr.sallae.com/school/daeshin (geprüft 2026-12-29; tier 2: academic or news)
+13. 영남이공대학교 한국어 과정 학비·학기·기숙사. Sallae. https://kr.sallae.com/school/ync (geprüft 2026-12-29; tier 2: academic or news)
+14. 계명대학교 한국어 과정 학비·학기·기숙사. Sallae. https://kr.sallae.com/school/keimyung (geprüft 2026-12-29; tier 2: academic or news)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Studiengebühren für Koreanisch-Sprachkurse an Universitäten in Daegu und Gyeongsan." Version ffc78f50, 2026-12-28. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Hochschulen in Daegu und Gyeongsan." Version 74a902cd, 2026-12-29. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu)

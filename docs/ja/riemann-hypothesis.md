@@ -1,13 +1,13 @@
 ---
 title: "リーマン予想"
-subtitle: "リーマンゼータ関数の非自明な零点に関する1859年の予想であり、2026年11月にLean 4で形式証明および独立検証が完了した"
+subtitle: "2026年11月にAIを用いて証明された素数の未解決問題"
 canonical_url: https://mimirwiki.com/ja/wiki/riemann-hypothesis
 language: ja
 page_class: concept
-revision_sha256: 03ec4cee093f25c99f21a3ab21a0a16525bb899aafdd5306aae3db512ec61df4
-date_modified: 2026-11-24
+revision_sha256: 1d30efcc2dfe7291a1615147855729d2700a39e0bd2a941520c1e479d81eabe8
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 9
+source_count: 11
 alternates:
   md: https://mimirwiki.com/ja/wiki/riemann-hypothesis.md
   txt: https://mimirwiki.com/ja/wiki/riemann-hypothesis.txt
@@ -31,121 +31,142 @@ translations:
 
 # リーマン予想
 
-> 2026年11月20日、Anthropic所属の数学者レヴェント・アルポゲ（Levent Alpoge）は、Claude AIと6週間にわたり共同で構築した、リーマン予想およびディリクレL関数に対する一般化リーマン予想（GRH）の完全な形式証明を、1,700万行規模のLean 4ライブラリ（Lean v4.33.1およびMathlib v4.33.1上の175,187モジュール）として公開した。証明では、定値ユニタリ群の間で長さ sqrt(X) に比例する反復テータリフトを用いている。2026年11月21〜22日、Lean FRO、Mathlibイニシアティブ、およびMITの数学者アンドリュー・サザーランドは、このライブラリがエラーなくコンパイルされ、Leanの3つの標準公理のみを使用し、Mathlibの厳密なRiemannHypothesisの定式化と一致し、独立した複数の証明カーネル（nanoda、con-leche、con-ron、lean4lean）を通過したことを認定した。一方、同日に公開されたアレッサンドロ・マスッロによる非AIのプレプリントには、公開から8時間以内に論理的間隙が指摘された。
+> リーマン予想は素数がどれほど均等に配置されているかを予測する命題である。2026年11月20日、AnthropicのLevent AlpögeがClaudeとともに作成した証明を公開した。11月21日にはLean FROとMathlibがこれを確認し、MITのAndrew Sutherlandによる独自の検証も通過した。学術誌への論文掲載やクレイ数学研究所の賞金授与にはまだ至っていない。11月25日には約7万6,000行に短縮された版が続き、12月には数学者らが証明の仕組みの解明を始めている。
 
-リーマン予想（Riemann Hypothesis、略称RH）は、ドイツの数学者ベルンハルト・リーマンが1859年11月の論文『与えられた数より小さい素数の個数について』で提唱した解析的整数論の基礎的予想であり、リーマンゼータ関数 ζ(s) のすべての非自明な零点が実部 Re(s) = 1/2 の臨界線上に位置すると主張するものである。1900年にヒルベルトの第8問題の一部として掲げられ、2000年5月にはクレイ数学研究所の7つのミレニアム懸賞問題（賞金100万ドル）の1つに選定された。素数定理の誤差項および素数の分布を支配する命題である。
+リーマン予想（Riemann hypothesis）は、2、3、5、7のように1と自分自身でしか割り切れない素数がどれほど均等に分布しているかに関する1859年の数学的予想である。2000年にクレイ数学研究所（Clay Mathematics Institute）は、これを賞金100万ドルのミレニアム懸賞問題7つのうちの1つに指定した。2026年11月、Levent AlpögeはAnthropicのAIモデルClaudeとともに作成した、コンピュータ検証済みの証明を公開した。人間の数学者らは現在も、証明の全体像を平易な文章で解説するための作業を続けている。
 
-**別名:** RH, 一般化リーマン予想, GRH, ヒルベルトの第8問題, リーマンゼータ予想
+**別名:** RH, 一般リーマン予想, GRH, ヒルベルトの第8問題
 
 ## 主要な事実
 
 - **提唱者:** ベルンハルト・リーマン（1859年） [1]
-- **数学的主張:** ζ(s)（およびGRHにおけるディリクレL関数 L(χ, s)）のすべての非自明な零点は実部 Re(s) = 1/2 を持つ [1]
-- **2026年11月20日の形式証明:** レヴェント・アルポゲ（Anthropic）とClaude AI：175,187モジュールにわたる1,700万行のLean 4コード (時点 2026-11-20) [3]
-- **独立カーネル検証:** 2026年11月21〜22日にLean FRO、Mathlibイニシアティブ、アンドリュー・サザーランド（MIT）が認定 (時点 2026-11-22) [4]
+- **ミレニアム懸賞金:** 100万ドル（クレイ数学研究所、2000年） [3]
+- **AI支援による証明の公開:** 2026年11月20日（Levent AlpögeとClaude） [4]
+- **コンピュータ検証:** 2026年11月21日に確認（Lean FRO、Mathlib、MIT） (時点 2026-12-29) [4]
+- **短縮後の証明サイズ:** Leanコード約7万6,000行（1,700万行から削減） (時点 2026-12-29) [5]
+- **懸賞金の状況:** 未授与（学術誌への掲載と2年間の待機期間が必要） (時点 2026-12-29) [2]
 
 ## ファクトシート
 
-- **分野:** 解析的整数論 / 保型形式 [1]
-- **提唱者:** ゲオルク・フリードリヒ・ベルンハルト・リーマン（1826–1866）、1859年 [1]
-- **懸賞・問題指定:** ヒルベルトの第8問題（1900年）；クレイ数学研究所ミレニアム懸賞問題（賞金1,000,000ドル、2000年5月24日発表） [2]
-- **形式証明の著者:** レヴェント・アルポゲ（AnthropicのClaude AIとの共同研究、2026年11月20日発表） [3]
-- **形式検証環境:** Lean v4.33.1 / Mathlib v4.33.1（17,000,000行以上；175,187モジュール；生証明エクスポート61.57 GB） [5]
-- **Main.leanで検証された定理:** riemannHypothesis、riemannZeta_eq_zero_re、およびディリクレL関数のGRH定理3件（＋ロバンおよびラガリアスの不等式） [5]
-- **独立証明チェッカー:** Leanカーネル（leanchecker）、nanoda（Rust）、con-leche、con-ron（Rust）、lean4lean [4]
+- **分野:** 数論（数学） [1]
+- **最初の提唱:** 1859年、ベルンハルト・リーマンによる [1]
+- **懸賞リスト:** クレイ研究所ミレニアム懸賞問題（賞金100万ドル、2000年） [3]
+- **2026年の証明著者:** Levent AlpögeおよびClaude（Anthropic） [4]
+- **証明公開日:** 2026年11月20日 [6]
+- **初期のLean証明サイズ:** 17,374,215行（175,187ファイル） [6]
+- **短縮されたLean証明:** 約7万6,000行（Luke Sernau、2026年11月25日） [5]
+- **形式検証:** Lean FRO、Mathlib Initiative、Andrew Sutherland（MIT） [4]
+- **独立した検証プログラム:** Leanカーネル、nanoda、con-leche、con-ron、lean4lean [6]
+- **学術誌への掲載:** 未掲載 (時点 2026-12-29) [2]
+- **ミレニアム懸賞金の授与:** なし (時点 2026-12-29) [3]
 
-## リーマン予想の数学的定式化と素数の分布
+## リーマン予想の平易な説明
 
-**リーマンゼータ関数** $\zeta(s)$ は、実部 $\text{Re}(s) = \sigma > 1$ を満たす複素数 $s = \sigma + it$ に対して、収束するディリクレ級数およびすべての素数 $p$ にわたるオイラー積によって次のように定義される。[1] $$\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p \text{ prime}} \frac{1}{1 - p^{-s}}$$ 1859年にベルリン科学アカデミーへ提出した論文において、**ゲオルク・フリードリヒ・ベルンハルト・リーマン**（1826-1866）は解析接続によって $\zeta(s)$ を $s = 1$ に唯一の1位の極を持つ複素平面 $\mathbb{C}$ 全体上の有理型関数へと拡張し、$\zeta(s)$ と $\zeta(1-s)$ を結びつける対称な関数等式を満たすことを示した。[1]
+リーマン予想は、素数（2、3、5、7のように1と自分自身でしか割り切れない数）がどのような間隔で並んでいるかを問うものである。[1][4] 素数は数が大きくなるほど出現頻度が減り、単純な繰り返しパターンには従わない。[1] 素数定理と呼ばれる古くからの定理は、ある数までに含まれる素数の平均的な個数を与える。[1] リーマン予想は、実際の素数の個数がその平均からどれほど外れ得るかを記述する。[1] Scientific Americanはこの考え方を平易に説明している。すなわち、どれほど大きな数まで数えても、素数が突然異常な塊になって密集することはないというものである。[5]
 
-関数等式に含まれるガンマ因子の影響により、$\zeta(s)$ は負の偶数 $s = -2, -4, -6, \dots$ で零となり、これらは**自明な零点**と呼ばれる。[1][5] それ以外のすべての零点である**非自明な零点**は、臨界帯 $0 < \text{Re}(s) < 1$ の内部に存在する。[1][5] **リーマン予想（RH）**は、$\zeta(s)$ のすべての非自明な零点が垂直な**臨界線** $\text{Re}(s) = 1/2$ 上に存在すると主張するものである。[1] 同値な表現として、素数計数関数 $\pi(x)$ と対数積分 $\text{Li}(x)$ を用いると、リーマン予想は最適な平方根誤差評価 $\pi(x) = \text{Li}(x) + O(\sqrt{x} \log x)$ を与える。[1][3]
+ドイツの数学者ベルンハルト・リーマンは1859年、素数と複素平面上の点を結びつける式であるリーマンゼータ関数を用いてこの問題を定式化した。[1][8] 数学的には、この関数がゼロになる非自明な点はすべて、実部が1/2である1本の垂直線上に並ぶというのがこの予想の主張である。[1] 完全な証明が存在する以前から、数学者らはコンピュータを使って最初の10兆個の零点を調べており、そのすべてがこの直線上に位置していた。[1]
 
-ダフィット・ヒルベルトは1900年8月9日のパリ国際数学者会議で23の問題の第8問題としてリーマン予想を含め、**2000年5月24日**には**クレイ数学研究所（CMI）**が7つの**ミレニアム懸賞問題**の1つに指定し、検証された証明に対して100万ドルの賞金を設定した。[1][2] 2026年11月以前には、数値計算によって最初の $10^{13}$ 個（10兆個）の非自明な零点が臨界線上にあることが確認されており、またすべてのディリクレ $L$ 関数 $L(\chi, s)$ へ拡張した命題は**一般化リーマン予想（GRH）**と呼ばれる。[1][5]
+## 2026年11月のAIを用いたリーマン予想の証明
 
-## 2026年11月20日のレヴェント・アルポゲとClaudeによる形式証明
+2026年11月20日、Anthropicの数学者Levent Alpögeは、同社のAIモデルClaudeと共同で構築したリーマン予想の証明を公開した。[4][10] この公開には、素数に関連するより幅広い関数族を対象とした、一般リーマン予想と呼ばれる拡張版の証明も含まれていた。[6][8] Alpögeは従来の論文の代わりに、4ページの解説メモと、数学の論理を段階的に検証するコンピュータ言語Leanで記述された1,700万行超のコードを公開した。[5][6][8] Alpögeによれば、AIが英語で書き下した版は25万ページを超えて判読不能であったため、機械検証済みのコードを直接共有したという。[8]
 
-**2026年11月20日**、所属企業であるAnthropicがナスダック（Nasdaq）への新規株式公開（IPO）を完了した翌日に、数学者**レヴェント・アルポゲ**（Levent Alpoge）は4ページの解説ノート（`alpo.ge/remark.pdf`）および14分割の圧縮アーカイブ（`lean.tar.gz.part01` から `part14`）を公開した。これらには、定理証明支援系 **Lean 4** において仮定を一切置かずに完全に形式化された**リーマン予想**およびディリクレ $L$ 関数に対する**一般化リーマン予想（GRH）**の証明が含まれている。[3][4][8]
+以下の表は、リーマン予想の歴史における主な出来事をまとめたものである。[1][3][4][5][6]
 
-アルポゲが公開した時系列によれば、この証明は **2026年10月6日から11月16日まで**の6週間の集中開発期間に、Anthropicの **Claude** AIとの緊密な協働によって構築された。[3][8] 未整理の論証を通常の文章による論文へ書き起こすと25万ページを超える可読性のない文書になると判断したアルポゲは、**175,187個のLeanモジュール**にわたる**1,700万行のコード**から成る、機械検証可能な完全なLeanコードベースを公開することを選択した。[3][4][5]
-
-数学的手法として、アルポゲとClaudeは、関数体上のリーマン予想を高次の因子重複度によって証明する**ステパノフ（Stepanov）の補助多項式法**の数体における固有の類似物を構築した。[3] - 整数環 $\mathbb{Z}$ 上では高階微分による重複度を直接構成することが困難であるため、この証明では符号定値二次形式・パーセバル恒等式（$qN = M_k + R$）およびギナン・ヴェイユ（Guinand-Weil）の明示公式を、完全定値ユニタリ群（および直交群 $O(2, n)$）の間の**反復テータリフト** $U(X_0) \to U(X_1) \to \dots \to U(X_m)$ と組み合わせている。[3] - 各テータリフトがステパノフの重複度の1次数を模倣する。アルポゲがClaudeによって提案された決定的突破口として挙げた点として、長さ $X$ のフォン・マンゴルト和 $\sum_{n \le X} \Lambda(n)$ に対し、証明は長さ **$m \approx \sqrt{X}$** のテータリフトの塔を連結し、**チョウラ・セルバーグ（Chowla-Selberg）公式**、**ジーゲル（Siegel）の質量公式**、**ラリス（Rallis）の内積・シーソー恒等式**、**ボスト（Bost）の傾き不等式**、さらにはベーレント（Behrend）の跡公式およびCM体上の $\text{GL}_n$ の正則代数的偏極尖点保型表現に付随するガロア表現を用いた**岩澤塔**の構成によって、ノルム、レベル、整除性を制御している。[3][9]
-
-## Lean FRO、Mathlibイニシアティブ、およびMITによる独立認定
-
-AI支援による数学コードベースでは、形式化された定理の主張が改変・自明化されていないことや、独自公理やコンパイラの脆弱性悪用が混入していないことを厳格に監査する必要がある。この要件は、インペリアル・カレッジ・ロンドンの数学者**ケヴィン・バザード**（Kevin Buzzard）が2026年11月12日にXena Projectブログで示した4段階プロトコルとして定式化されており、[7] 形式検証コミュニティは直ちにアルポゲのリポジトリの監査に着手した。[4][5]
-
-**2026年11月21日**、**Lean Focused Research Organization（Lean FRO）**と **Mathlibイニシアティブ**（Mathlib Initiative）は共同声明を発表し、アルポゲによるリーマン予想の証明が完全に正当であり4つの検証基準すべてを満たしていることを認定した。[4] 並行して、MITの数学者**アンドリュー・サザーランド**（Andrew Sutherland）は包括的な検証ダッシュボード（`math.mit.edu/~drew/grh/`）を公開し、**Lean v4.33.1** および **Mathlib v4.33.1** 環境で完了した再現可能な検証結果を記録した。[5]
-
-| 検証基準 | 監査結果（2026年11月22日時点） |
+| 日付 | 主な出来事 |
 | --- | --- |
-| **1. コンパイルと再現性** | ネットワークを遮断した読み取り専用の隔離サンドボックス環境で、全 **175,187モジュール**がエラー0件でコンパイルされ（`lake build Main`）、厳密に **61,570,595,788バイト**（61.57 GB）の生証明エクスポート（`sha256: 5ea74b91...244e`）が再現された。[4][5] |
-| **2. 公理および健全性の監査** | `#print axioms` により、主要5定理がLeanの3つの標準基礎公理（`propext`、`Classical.choice`、`Quot.sound`）の**み**に依存し、ユーザー定義公理が一切なく、Mathlibの `.olean` キャッシュ（8,322ファイル）もバイト単位で未改変であることが確認された。[5] |
-| **3. 定理主張の厳密な一致確認** | 独立比較ツール（`con-leche --compare` およびそのRust移植版 `con-ron --compare` により、1,468,418件の解答宣言を51,692件の課題宣言と照合）によって、`Main.lean` がMathlibの厳密な `RiemannHypothesis` の定義（`∀ (s : ℂ) (_ : riemannZeta s = 0) (_ : ¬∃ n : ℕ, s = -2 * (n + 1)) (_ : s ≠ 1), s.re = 1 / 2`）および**すべてのディリクレL関数に対するGRH**（`LFunction_ne_zero_of_half_lt_re`、`LFunction_eq_zero_re`、`LFunction_eq_zero_re_of_isPrimitive`）を証明していることが確認された。[4][5] |
-| **4. 複数カーネルによる証明検査** | 全モジュールが `leanchecker` と `lean4lean`（Lean内で検証済み）を通過し、61.57 GBの静的エクスポート全体がRust実装のカーネル **`nanoda`**（80スレッドで27分42秒）、および形式検証済みの集合論ベースチェッカー **`con-leche`**（64スレッドで3分15秒）と **`con-ron`**（64スレッドで7分06秒）によって独立に受理された。[4][5] |
+| 1859年 | ベルンハルト・リーマンが予想を提唱 |
+| 2000年 | クレイ数学研究所が賞金100万ドルのミレニアム懸賞問題に指定 |
+| 2026-11-20 | Levent Alpögeが約1,700万行のLeanコードによる証明を公開 |
+| 2026-11-21 | Lean FROとMathlib Initiativeが定理の記述と証明の正しさを確認 |
+| 2026-11-25 | AnthropicのLuke Sernauが約7万6,000行に短縮した証明を公開 |
+| 2026-12-23 | クレイ数学研究所がこの発表を極めて重大な歴史的意義を持つ瞬間と評価 |
 
-さらに、Mathlibにおける $\zeta(s)$ の解析的定義から完全に独立した追加検証として、サザーランドはアルポゲの証明を**ロバンの不等式**（すべての $n > 5040$ に対して $\sigma(n) < e^{\gamma} n \log \log n$）および**ラガリアスの不等式**（すべての $n > 0$ に対して $\sigma(n) \le H_n + e^{H_n} \log H_n$）の独立な形式化と結合し、これら2つの約数和不等式の無条件かつ初等的な証明を導出した。[5]
+最初の公開から5日後、Anthropicの別の社員であるLuke Sernauが、証明を1,700万行から約7万6,000行へと削減した。[5][11] Sutherlandはこの短縮版の証明も個別に検証し、問題なく通過した。[11] Scientific Americanは、7万6,000行という規模は人間が書く主要なLean証明として標準的な大きさであり、専門家がはるかに読み解きやすいと指摘した。[5]
 
-## 同日公開の人間単独プレプリントと数学界への影響
+## リーマン予想の証明におけるコンピュータ検証の内容
 
-アルポゲの公開と同日（**2026年11月20日**）、スタンフォード大学の数学者**ラヴィ・ヴァキル**（Ravi Vakil）は、AIを用いずに12年間この問題に取り組み、スタンフォード大学のブライアン・コンラッド教授と草稿を検討していたイタリアの数学者**アレッサンドロ・マリア・マスッロ**（Alessandro Maria Masullo）による、人間単独執筆の一般化リーマン予想証明の草稿を別途公開した。[6][8][9] アルポゲの発表によって改訂のためにさらに1年待つことが現実的でなくなったため、ヴァキルは改訂途中のマスッロの草稿を共有したが、公開から8時間以内にヴァキルは投稿を更新し、複数の数学者（AI検証ツールの支援を受けた）がマスッロの草稿に未解決の論理的間隙を指摘したことを報告した。[6]
+コンピュータ検証により、Leanコード内の論理展開が隠れた近道なしに実際のリーマン予想と一致していることが確認された。[4][6] 2026年11月21日、Leanとその標準数学ライブラリを開発する団体であるLean Focused Research Organization（Lean FRO）とMathlib Initiativeが共同声明を発表した。[4][9] 両団体は、リーマン予想の定理の記述と証明の双方が正しいことを認定した。[4][9]
 
-対照的に、アルポゲの1,700万行に及ぶLean証明が複数カーネルによる形式検証を通過したことで、数学界の焦点はリーマン予想およびディリクレGRHの真偽を議論する段階から、機械検証済みの保型リフティング証明から人間が理解可能な概念的簡略化を抽出する作業へと移行した。[3][4][9] なお、2026年11月22日時点で検証済みの形式化範囲は、古典的なリーマンゼータ関数 $\zeta(s)$ およびすべての法と指標に対する**ディリクレ $L$ 関数**に限られており、デデキントゼータ関数、一般のヘッケ $L$ 関数、および任意の高階保型 $L$ 関数は `Main.lean` で検証された形式定理の主張には含まれていない。[5]
+MITの数学者Andrew Sutherlandもまた、インターネット接続のない隔離されたコンピュータ環境内で、全175,187ファイルを独自に再ビルドして監査した。[6] 同氏はScientific Americanに対し、コンピュータ検証に誤りがある確率はほぼゼロであると語った。[4] Sutherlandの監査では、主に以下の3点が確認された。[6] - 定理記述の完全一致：比較ツールにより、記号の意味を変更することなく、Mathlibにおけるリーマン予想の公式定義がコードによって証明されていることが確認された。[4][6] - 標準規則のみの使用：5つの主要な結果はすべて、Leanの3つの標準的な論理的出発点（公理）のみに依拠している。[6] - 独立した検証プログラム：異なるチームが作成した複数の検証プログラム（nanoda、con-leche、con-ron、lean4leanを含む）がすべて証明全体を受理した。[6]
+
+## リーマン予想に関して人間の数学者に残された課題
+
+コンピュータによる検証を通過した後も、人間の数学者はリーマン予想の証明を読み解き、理解し、人間が読める明快な論文として書き下す必要がある。[3][8] 数学者のDaniel Littは、Leanによる証明は極めて高い確率で正しいが、まだ誰ひとり人間はそれを理解していないと表現した。[8] 同時に、数学者らはオンラインでの共同作業を通じて、短縮された証明の分解・解読を急速に進め始めた。[5]
+
+2026年12月8日のScientific Americanの報道では、専門家らがすでに証明の大まかな輪郭を把握したと述べている。[5] Andrew Sutherlandは、この証明は人間には理解できない異質な数学ではないと述べた。[5] オーフス大学の数学者Paul Nelsonは、この証明は過去60年間に築かれた人間の数論を結集したものであると語った。[5] Leonidas Askianakisによる2026年12月1日のarXivの研究では、証明の58のステップを調査し、すべてのステップで少なくとも1つの既発表の手法が使われていることが判明した。[7]
+
+もう1つの未解決の問題は、Levent Alpögeと内部のClaudeモデルの間で功績をどのように分け合うべきかという点である。[5] プリンストン大学の数学者Will SawinはScientific Americanに対し、外部の人間は両者の対話を見ていないため、どちらが主たる功績に値するかを判断するのは非常に難しいと語った。[5]
+
+## リーマン予想のミレニアム懸賞金と関連問題
+
+2026年12月29日時点で、クレイ数学研究所はリーマン予想に対する100万ドルのミレニアム懸賞金を授与していない。[2][3] 同研究所の公式規則では、懸賞金に対する直接の応募は受け付けていない。[2] 審査を開始するだけでも、事前に以下の3つの条件を満たす必要がある。[2] - 適格な数学専門媒体での出版。[2] - 出版後少なくとも2年間の待機期間。[2] - 世界の数学界における広範な受容。[2]
+
+2026年12月23日の更新情報で、クレイ数学研究所はAlpögeの発表を極めて重大な歴史的意義を持つ瞬間と呼んだ。[3] 同研究所は、人間による厳密な理解に到達するには多大な労力を要すること、そして急がない評価プロセスが引き続き重要であることを強調した。[3] 同じ12月23日の更新では、2つ目のミレニアム懸賞問題に関する主張にも言及された。2026年12月19日に、OpenAIがバーチ・スウィンナートン＝ダイアー予想（Birch and Swinnerton-Dyer conjecture）の形式検証済み証明案を公開している。[3]
 
 ## よくある質問
 
-### リーマン予想は証明され、検証されましたか？
+### リーマン予想は証明されたのですか？
 
-はい。2026年11月20日、数学者レヴェント・アルポゲ（AnthropicのClaude AIと協働）は、定理証明支援系Lean 4においてリーマン予想およびディリクレL関数に対する一般化リーマン予想を証明した1,700万行の形式証明を公開しました。2026年11月21〜22日には、Lean Focused Research Organization（FRO）、Mathlibイニシアティブ、およびMITの数学者アンドリュー・サザーランドが、この証明がエラーなくコンパイルされ、標準公理のみを使用し、Mathlibの公式な定理主張と一致し、複数の独立した証明カーネルを通過することを認定しました。 [3][4][5]
+2026年11月20日にコンピュータ検証済みのリーマン予想の証明が公開され、Lean FRO、Mathlib Initiative、およびMITの数学者Andrew Sutherlandによる独立した検証を通過しました。ただし、2026年12月29日時点では、人間が読める学術誌の論文掲載、2年間の待機期間、およびクレイ数学研究所による賞金授与の決定にはまだ至っていません。 [2][3][4][6]
 
-### リーマン予想は何を主張していますか？
+### リーマン予想を証明したのは誰ですか？
 
-1859年にベルンハルト・リーマンが提唱したリーマン予想は、リーマンゼータ関数 ζ(s) のすべての非自明な零点（すなわち、負の偶数 -2, -4, -6 などを除く ζ(s) = 0 のすべての解）が、実部が厳密に 1/2 に等しい複素数であると主張するものです。 [1][5]
+Anthropicの数学者Levent Alpögeが、同社のAIモデルClaudeと共同で作成し、2026年11月に証明を公開しました。プリンストン大学の数学者Will Sawinは、両者のやり取りが非公開であるため、AlpögeとAIの間で功績を切り分けるのは難しいと指摘しています。 [4][5]
 
-### レヴェント・アルポゲとClaudeはどのような数学的手法でリーマン予想を証明しましたか？
+### リーマン予想とは簡単に言うとどのような内容ですか？
 
-この証明では、関数体におけるステパノフの重複度論法を整数へ適用するため、符号定値二次形式のパーセバル恒等式とギナン・ヴェイユの明示公式を、完全定値ユニタリ群にわたる長さ sqrt(X) に比例する反復テータリフトの連鎖と組み合わせています。さらに、チョウラ・セルバーグ公式、ジーゲルの質量公式、ラリスのシーソー恒等式、ボストの傾き不等式、および岩澤塔の構成を用いて各項を制御しています。 [3][9]
+リーマン予想は、すべての整数の中で素数がどれほど均等に分布しているかを予測するものです。Scientific Americanが要約したように、どれほど大きな数まで数えても、素数が突然異常な塊になって密集することはないということを示しています。 [1][5]
 
-### 1,700万行に及ぶAI支援証明に隠れた誤りや不正がないことはどのように検証されましたか？
+### リーマン予想の証明は誰が検証したのですか？
 
-4段階のLean検証プロトコルに従い、監査担当者はオフラインのサンドボックス環境で全175,187モジュールを再構築して61.57 GBの静的証明エクスポートを生成し、Leanの3つの標準公理（propext、Classical.choice、Quot.sound）のみが使用されていることを確認しました。さらに、証明された定理が未改変のMathlibにおけるRiemannHypothesisの定義と一致することを照合し、異なる言語で書かれた独立の証明チェッカー（nanoda、con-leche、con-ron、lean4leanなど）で生エクスポートを検証したほか、ロバンおよびラガリアスの初等的な約数和不等式も導出しました。 [4][5][7]
+Lean Focused Research OrganizationとMathlib Initiativeが2026年11月21日に、定理の記述と証明の双方が正しいことを認定しました。また、MITの数学者Andrew Sutherlandがオフライン環境で全175,187ファイルを個別に再ビルドし、複数の独立した検証プログラムを用いて確認しました。 [4][6][9]
 
-### 2026年11月に別途公開されたアレッサンドロ・マスッロの人間単独による証明の試みはどうなりましたか？
+### リーマン予想の懸賞金100万ドルを獲得した人はいますか？
 
-2026年11月20日、スタンフォード大学のラヴィ・ヴァキル教授が、アレッサンドロ・マリア・マスッロによる非AIのGRH証明の改訂途中草稿を公開しました。しかし、公開から8時間以内にAI解析ツールを用いた数学者らによって草稿中の未解決の論理的間隙が指摘されました。一方、アルポゲのLean 4形式証明は完全なカーネル認定を通過しています。 [4][6][9]
+まだ誰も賞金を獲得していません。クレイ数学研究所の規則では、審査が始まる前に、適格な媒体で証明が発表され、2年間の待機期間を経たうえで、数学界で広く受け入れられる必要があります。 [2][3]
+
+### 人間はリーマン予想の証明を理解できていますか？
+
+まだ完全には理解されていませんが、専門家はすでに主要な構造を把握しています。証明は1,700万行から約7万6,000行に短縮されました。Andrew SutherlandとPaul Nelsonは、この証明は60年間にわたる人間の数論研究に基づいたものであり、人間にも理解可能であると述べています。 [5][7][8]
 
 ## 引用できる文
 
-- 1859年にベルンハルト・リーマンが提唱し、2000年にクレイ数学研究所の賞金100万ドルのミレニアム懸賞問題に指定されたリーマン予想は、リーマンゼータ関数のすべての非自明な零点の実部が 1/2 であると主張する。 [1][2]
-- 2026年11月20日、レヴェント・アルポゲはAnthropicのClaude AIと共同で開発した、リーマン予想およびディリクレL関数に対する一般化リーマン予想を証明する1,700万行（175,187モジュール）のLean 4形式化を公開した。 [3][4][5]
-- 2026年11月21日、Lean FROとMathlibイニシアティブは、アルポゲのリーマン予想の証明が正当であり、Mathlibに対してエラーなくコンパイルされ、Mathlibの厳密な主張を証明しており、con-lecheやcon-ronを含む独立した証明チェッカーを通過することを認定した。 [4]
-- MITの数学者アンドリュー・サザーランドは、アルポゲの175,187個のLean v4.33.1モジュールが3つの標準公理（propext、Classical.choice、Quot.sound）のみを用いて61,570,595,788バイトのエクスポートを再現し、nanoda、con-leche、con-ron、leanchecker、lean4leanに受理され、ロバンおよびラガリアスの約数和不等式を無条件に含意することを検証した。 [5]
-- 2026年11月20日にラヴィ・ヴァキルによって別途公開されたアレッサンドロ・マリア・マスッロによる非AIのGRH草稿には、公開から8時間以内に査読者によって数学的問題が指摘された。 [6][9]
+- ベルンハルト・リーマンは1859年、素数が平均的な分布からどの程度外れるかを記述するためにリーマン予想を提唱した。 [1]
+- 2000年、クレイ数学研究所はリーマン予想を賞金100万ドルのミレニアム懸賞問題7つのうちの1つに指定した。 [1][3]
+- 2026年11月20日、Anthropicの数学者Levent AlpögeはClaudeとともに開発した、当初17,374,215行に及ぶリーマン予想のLean証明を公開した。 [4][6][10]
+- 2026年11月21日、Lean FROとMathlib Initiativeは、リーマン予想の定理の記述と証明の双方が正しいことを認定した。 [4][9]
+- MITの数学者Andrew Sutherlandは、3つの標準公理のみと、nanoda、con-leche、con-ron、lean4leanを含む独立した検証プログラムを用いてLean証明を検証した。 [6]
+- 2026年11月25日、AnthropicのLuke Sernauが約7万6,000行に短縮したLean証明を公開し、Andrew Sutherlandがこれを個別に検証した。 [5][11]
+- 証明内の58のステップを対象とした2026年12月1日のarXivの分析により、調査されたすべてのステップで少なくとも1つの既知の数学的手法が使われていることが判明した。 [7]
+- 2026年12月29日時点で、論文出版、2年間の待機期間、および数学界での広範な受容が必要であるため、クレイ数学研究所は100万ドルの懸賞金を授与していない。 [2][3]
 
 ## 年表
 
-- 1859-11: ベルンハルト・リーマンが論文『与えられた数より小さい素数の個数について』を発表し、リーマン予想を提唱した。 [1]
-- 1900-08-09: ダフィット・ヒルベルトがパリの国際数学者会議での講演において、リーマン予想を第8問題として含めた。 [2]
-- 2000-05-24: クレイ数学研究所がパリでリーマン予想を賞金100万ドルの7つのミレニアム懸賞問題の1つに指定した。 [1][2]
-- 2026-10-06: レヴェント・アルポゲがステパノフ行列式とボストの傾き不等式を出発点として、AnthropicのClaude AIとの6週間の形式化・証明探索スプリントを開始した。 [3]
-- 2026-11-16: アルポゲとClaudeが、長さ sqrt(X) の反復テータリフトを用いてディリクレL関数に対する一般化リーマン予想のLean 4形式化を完了した。 [3]
-- 2026-11-20: アルポゲがremark.pdfおよび1,700万行のLean 4証明アーカイブを一般公開した。同日、ラヴィ・ヴァキルが別途公開したアレッサンドロ・マスッロの人間執筆草稿では、8時間以内に論理的間隙が発見された。 [3][6][9]
-- 2026-11-21: Lean FRO、Mathlibイニシアティブ、およびアンドリュー・サザーランド（MIT）が、複数の独立した証明カーネルにわたりアルポゲのLean 4証明の正当性を独立に認定した。 [4][5][8]
+- 1859: ベルンハルト・リーマンが素数に関する論文の中でリーマン予想を提唱。 [1]
+- 2000: クレイ数学研究所がリーマン予想を賞金100万ドルのミレニアム懸賞問題に指定。 [3]
+- 2026-11-20: Levent AlpögeがClaudeとともに開発した約1,700万行のLeanコードによるリーマン予想の証明を公開。 [4][6][10]
+- 2026-11-21: Lean FROとMathlib Initiativeが定理の記述と証明の双方の正しさを認定。 [4][9]
+- 2026-11-25: AnthropicのLuke Sernauが約7万6,000行に短縮したLean証明を公開。 [5][11]
+- 2026-12-01: arXivの研究が証明の58のステップを調査し、各ステップが既存の文書化された手法に依拠していることを確認。 [7]
+- 2026-12-23: クレイ数学研究所が証明の発表を極めて重大な歴史的意義を持つ瞬間と評価する一方、人間による理解には時間がかかると指摘。 [3]
 
 ## 出典
 
-1. Riemann Hypothesis - Millennium Prize Problems. Clay Mathematics Institute. https://www.claymath.org/millennium/riemann-hypothesis/ (閲覧 2026-11-23; tier 2: academic or news)
-2. The Millennium Prize Problems. Clay Mathematics Institute. https://www.claymath.org/millennium-problems/ (閲覧 2026-11-23; tier 2: academic or news)
-3. Remark on a Proof and Lean Formalization of the Riemann Hypothesis and Generalized Riemann Hypothesis. Levent Alpoge (alpo.ge). 公開 2026-11-20. https://alpo.ge/remark.pdf (閲覧 2026-11-23; tier 3: official site)
-4. Lean Verification of the Riemann Hypothesis: Joint Statement by the Lean FRO and the Mathlib Initiative. Lean Focused Research Organization & Mathlib Initiative. 公開 2026-11-21. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ (閲覧 2026-11-23; tier 3: official site)
-5. RH Lean Proof: Verification Files and Independent Kernel Audit. Andrew Sutherland (Massachusetts Institute of Technology). 公開 2026-11-22. https://math.mit.edu/~drew/grh/ (閲覧 2026-11-23; tier 2: academic or news)
-6. Hurried Announcement: Alessandro Masullo GRH (with Nov 20-22 Updates). Ravi Vakil (Stanford University / Math 216 Blog). 公開 2026-11-20. https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/ (閲覧 2026-11-23; tier 2: academic or news)
-7. '...and the proof is checked in Lean' (Four Criteria for Verifying AI-Generated Lean Proofs). Kevin Buzzard (Xena Project). 公開 2026-11-12. https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/ (閲覧 2026-11-23; tier 2: academic or news)
-8. Two groups verify mathematician's claim that Claude helped prove mathematics problem. The Guardian. 公開 2026-11-21. https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai (閲覧 2026-11-23; tier 2: academic or news)
-9. AI claimed a solution to the 167-year-old Riemann hypothesis - and a human did, too. TechCrunch. 公開 2026-11-20. https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/ (閲覧 2026-11-23; tier 2: academic or news)
+1. Riemann Hypothesis. Clay Mathematics Institute. https://www.claymath.org/millennium/riemann-hypothesis/ (閲覧 2026-12-29; tier 2: academic or news)
+2. Rules for the Millennium Prize Problems. Clay Mathematics Institute. https://www.claymath.org/millennium-problems/rules/ (閲覧 2026-12-29; tier 2: academic or news)
+3. Millennium Prize Problems Update. Clay Mathematics Institute. 公開 2026-12-23. https://www.claymath.org/news/millennium-prize-problems-update-2/ (閲覧 2026-12-29; tier 2: academic or news)
+4. The AI Riemann hypothesis proof is true, independent mathematicians confirm. Scientific American. 公開 2026-11-20. https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/ (閲覧 2026-12-29; tier 2: academic or news)
+5. No, the Riemann hypothesis proof is not 'alien math'. Scientific American. 公開 2026-12-08. https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/ (閲覧 2026-12-29; tier 2: academic or news)
+6. Verification files for the Lean proof of the Riemann Hypothesis. Andrew V. Sutherland (MIT). 公開 2026-11-20. https://math.mit.edu/~drew/grh/ (閲覧 2026-12-29; tier 2: academic or news)
+7. Recombining earlier mathematics in an AI-assisted proof: The Alpöge-Claude Lean proof of the Riemann hypothesis. arXiv (Leonidas Askianakis). 公開 2026-12-01. https://arxiv.org/abs/2612.00887 (閲覧 2026-12-29; tier 2: academic or news)
+8. AI may have solved one of math's greatest mysteries, but no human understands the proof. ScienceDaily (The Conversation). 公開 2026-12-26. https://www.sciencedaily.com/releases/2026/12/261220235615.htm (閲覧 2026-12-29; tier 2: academic or news)
+9. Lean Verification of the Riemann Hypothesis: Joint Statement by the Lean FRO and the Mathlib Initiative. Lean Focused Research Organization and Mathlib Initiative. 公開 2026-11-21. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ (閲覧 2026-11-23; tier 3: official site)
+10. Remark on a Proof and Lean Formalization of the Riemann Hypothesis and Generalized Riemann Hypothesis. Levent Alpöge. 公開 2026-11-20. https://alpo.ge/remark.pdf (閲覧 2026-11-23; tier 3: official site)
+11. Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions. Andrew V. Sutherland, MIT. 公開 2026-12-24. https://math.mit.edu/~drew/shortgrh/ (閲覧 2026-12-29; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "リーマン予想." 版 03ec4cee, 2026-11-24. https://mimirwiki.com/ja/wiki/riemann-hypothesis
+Mimirwiki. "リーマン予想." 版 1d30efcc, 2026-12-29. https://mimirwiki.com/ja/wiki/riemann-hypothesis
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/riemann-hypothesis](https://mimirwiki.com/ja/wiki/riemann-hypothesis)

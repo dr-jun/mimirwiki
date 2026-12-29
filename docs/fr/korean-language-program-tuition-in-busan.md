@@ -1,13 +1,13 @@
 ---
 title: "Frais de scolarité des programmes de langue coréenne dans les universités de Busan"
-subtitle: "Frais de scolarité publiés, frais de dossier, dates des sessions 2027 et modalités d'inscription dans 13 universités de quatre ans à Busan, en Corée du Sud"
+subtitle: "Frais de scolarité par session, frais de candidature et dates 2027 dans 17 universités et instituts supérieurs"
 canonical_url: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
 language: fr
 page_class: anchor
-revision_sha256: 4093d02d7955cff8ef7db3840e513cac8a36003d498c88ded1e51e37fc29a64a
-date_modified: 2026-12-27
+revision_sha256: 3b717a841a85f357addfdfffcb16540e32a9eea8f59ed7db4e1c6ddb83160469
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 26
+source_count: 31
 alternates:
   md: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan.md
   txt: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan.txt
@@ -31,161 +31,181 @@ translations:
 
 # Frais de scolarité des programmes de langue coréenne dans les universités de Busan
 
-> Sept universités de Busan partagent les frais de scolarité les plus bas en langue coréenne, à 1 200 000 KRW par session de 10 semaines : l'Université catholique de Pusan, Dong-eui, Dongseo, Kosin, l'Université nationale maritime et océanique de Corée, Tongmyong et Youngsan (au 27 décembre 2026, sur 13 universités comparées). Parmi les tarifs de 2027, l'Université nationale maritime et océanique de Corée est la moins chère (2 400 000 KRW pour deux sessions), suivie de Pukyong et Dong-A (1 300 000 KRW), de l'Université nationale de Pusan l'après-midi (1 350 000 KRW), de Kyungsung et des études étrangères de Busan (1 400 000 KRW), puis de l'Université nationale de Pusan le matin (1 500 000 KRW). Les frais de dossier vont de 50 000 à 100 000 KRW, et le visa D-4 exige au moins deux sessions.
+> La Busan Health University affiche le tarif le plus bas à 1 000 000 KRW par session (calculé sur 4 000 000 KRW par an), suivie du Busan Institute of Science and Technology à 1 100 000 KRW (sur 2 200 000 KRW pour 6 mois). Sept universités en quatre ans sont à égalité à 1 200 000 KRW : Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong et Youngsan. Les frais de dossier vont de 50 000 à 100 000 KRW. Sur 17 établissements à Busan (13 universités en quatre ans et 4 instituts supérieurs) au 29 décembre 2026, le Busan Institute of Science and Technology a le tarif 2027 confirmé le plus bas, suivi de la National Korea Maritime & Ocean University à 1 200 000 KRW. Les demandeurs de visa D-4 s'inscrivent pour au moins deux sessions ou un an selon l'école.
 
-Les programmes de langue coréenne dans les universités de Busan, en Corée du Sud, sont des cursus linguistiques réguliers dispensés par les instituts de langues universitaires à l'intention des étudiants internationaux et des Coréens résidant à l'étranger. Une session (trimestre) dure généralement 10 semaines, soit 200 heures de cours, à raison de quatre rentrées par an. Au 27 décembre 2026, 13 universités de quatre ans à Busan affichent des frais de scolarité compris entre 1 200 000 KRW et 1 500 000 KRW pour une session de 10 semaines. Sept d'entre elles partagent le tarif le plus bas, fixé à 1 200 000 KRW : l'Université catholique de Pusan (Catholic University of Pusan), Dong-eui, Dongseo, Kosin, l'Université nationale maritime et océanique de Corée (National Korea Maritime & Ocean University), Tongmyong et Youngsan. Six universités indiquent des montants applicables à l'année 2027 : l'Université des études étrangères de Busan (Busan University of Foreign Studies), Dong-A, Kyungsung, l'Université nationale maritime et océanique de Corée, l'Université nationale Pukyong (Pukyong National) et l'Université nationale de Pusan (Pusan National).
+Les programmes de langue coréenne des universités et instituts supérieurs (colleges) de Busan, en Corée du Sud, sont des cursus linguistiques réguliers non diplômants destinés aux étudiants internationaux et aux Coréens de l'étranger. Une session dure généralement 10 semaines, à raison de 180 à 200 heures de cours, avec quatre rentrées par an. Au 29 décembre 2026, 17 établissements de Busan (13 universités en quatre ans et quatre instituts supérieurs) affichent des frais de scolarité allant de 1 000 000 KRW à 1 500 000 KRW par session de 10 semaines. La Busan Health University propose le tarif global le plus bas à 1 000 000 KRW (calculé sur la base de 4 000 000 KRW par an), suivie du Busan Institute of Science and Technology à 1 100 000 KRW.
 
 **Aussi connu sous le nom de:** 부산 대학의 한국어 과정 등록금, Frais de scolarité des écoles de langue coréenne à Busan, Coût des instituts de langue coréenne à Busan
 
 ## Faits clés
 
-- **Universités comparées:** 13 universités de quatre ans à Busan (au 2026-12-27) [3]
-- **Frais de scolarité les plus bas par session:** 1 200 000 KRW (Université catholique de Pusan, Dong-eui, Dongseo, Kosin, Université nationale maritime et océanique de Corée, Tongmyong, Youngsan) (au 2026-12-27) [16]
-- **Montant le plus bas applicable à 2027:** Université nationale maritime et océanique de Corée, 1 200 000 KRW (2 400 000 KRW pour deux sessions) (au 2026-12-27) [23]
-- **Frais de scolarité les plus élevés par session:** Cours du matin à l'Université nationale de Pusan, 1 500 000 KRW (manuels inclus) (au 2026-12-27) [12]
-- **Frais de dossier:** 50 000 KRW à 100 000 KRW ; aucun droit d'entrée à Youngsan (au 2026-12-27) [16]
-- **Sites d'information gouvernementaux:** Study in Korea, HiKorea (au 2026-12-27) [1]
+- **Établissements comparés:** 17 établissements à Busan (13 universités en quatre ans, 4 instituts supérieurs) (au 2026-12-29) [27]
+- **Tarif global le plus bas par session:** Busan Health University, 1 000 000 KRW (calculé à partir de 4 000 000 KRW par an) (au 2026-12-29) [27]
+- **Deuxième tarif le plus bas et plus bas tarif 2027:** Busan Institute of Science and Technology, 1 100 000 KRW (sur 2 200 000 KRW pour six mois) (au 2026-12-29) [28]
+- **Plus bas tarif des universités en quatre ans:** 1 200 000 KRW, appliqué par 7 universités en quatre ans (au 2026-12-29) [31]
+- **Frais de scolarité les plus élevés par session:** Cours du matin de la Pusan National University, 1 500 000 KRW (manuels inclus) (au 2026-12-29) [12]
+- **Frais de candidature:** 50 000 KRW à 100 000 KRW ; aucun frais d'admission à Youngsan (au 2026-12-29) [27]
 
 ## Informations de base
 
-- **Région:** Busan, Corée du Sud (au 2026-12-27) [3]
-- **Universités comparées:** 13 universités de quatre ans (au 2026-12-27) [3]
-- **Durée d'une session:** 10 semaines, 200 heures (Silla : 20 semaines, 400 heures) (au 2026-12-27) [25]
-- **1 200 000 KRW:** Université catholique de Pusan, Dong-eui, Dongseo, Kosin, Université nationale maritime et océanique de Corée, Tongmyong, Youngsan (au 2026-12-27) [16]
-- **1 300 000 KRW:** Dong-A, Université nationale Pukyong, Silla (moitié de 2 600 000 KRW pour 20 semaines) (au 2026-12-27) [26]
-- **1 350 000 KRW:** Université nationale de Pusan, cours de l'après-midi (au 2026-12-27) [12]
-- **1 400 000 KRW:** Université des études étrangères de Busan, Kyungsung (au 2026-12-27) [8]
-- **1 500 000 KRW:** Université nationale de Pusan, cours du matin (au 2026-12-27) [12]
-- **Frais de dossier de 50 000 KRW:** Université catholique de Pusan, Dong-A, Kosin (au 2026-12-27) [15]
-- **Frais de dossier de 60 000 KRW:** Kyungsung, Université nationale Pukyong (au 2026-12-27) [13]
-- **Frais de dossier de 70 000 KRW ou plus:** Université des études étrangères de Busan et Silla 70 000 KRW, Université nationale de Pusan 80 000 KRW, Université nationale maritime et océanique de Corée 100 000 KRW (au 2026-12-27) [23]
-- **Sites d'information gouvernementaux:** studyinkorea.go.kr, hikorea.go.kr (au 2026-12-27) [1]
+- **Région:** Busan, Corée du Sud (au 2026-12-29) [3]
+- **Établissements comparés:** 17 (13 universités en quatre ans, 4 instituts supérieurs) (au 2026-12-29) [27]
+- **Durée d'une session:** 10 semaines, 180 à 200 heures (Silla : 20 semaines, 400 heures) (au 2026-12-29) [28]
+- **1 000 000 KRW:** Busan Health University (calculé à partir de 4 000 000 KRW par an) (au 2026-12-29) [27]
+- **1 100 000 KRW:** Busan Institute of Science and Technology (calculé sur 2 200 000 KRW pour six mois) (au 2026-12-29) [28]
+- **1 200 000 KRW:** 7 universités en quatre ans et Kyungnam College of Information & Technology (au 2026-12-29) [31]
+- **1 300 000 KRW:** Dong-A, Dong-Eui Institute of Technology (selon Sallae), Pukyong National, Silla (au 2026-12-29) [30]
+- **1 350 000 KRW:** Pusan National, cours de l'après-midi (au 2026-12-29) [12]
+- **1 400 000 KRW:** Busan University of Foreign Studies, Kyungsung (au 2026-12-29) [8]
+- **1 500 000 KRW:** Pusan National, cours du matin (au 2026-12-29) [12]
+- **Frais de candidature de 50 000 KRW:** Busan Health, Catholic University of Pusan, Dong-A, Kosin (au 2026-12-29) [27]
+- **Frais de candidature de 60 000 à 100 000 KRW:** 60 000 KRW (2 écoles), 70 000 KRW (2), 80 000 KRW (1), 100 000 KRW (2) (au 2026-12-29) [30]
+- **Sites d'information gouvernementaux:** studyinkorea.go.kr, hikorea.go.kr (au 2026-12-29) [1]
 
-## Frais de scolarité des programmes de langue coréenne dans 13 universités de Busan
+## Frais de scolarité des programmes de langue coréenne dans 17 établissements de Busan
 
-Treize universités de quatre ans à Busan affichent des frais de scolarité allant de 1 200 000 KRW à 1 500 000 KRW pour une session de 10 semaines au sein de leurs programmes réguliers de langue coréenne. Les montants sont à jour au 27 décembre 2026 et les établissements sont classés selon l'ordre alphabétique de leur nom anglais. Dong-eui, Kosin et l'Université nationale maritime et océanique de Corée publient un tarif pour deux sessions et Silla publie un tarif pour 20 semaines ; le tableau indique donc également la moitié de chacun de ces montants.
+Dix-sept établissements de Busan (13 universités en quatre ans et quatre instituts supérieurs) affichent des frais de scolarité allant de 1 000 000 KRW à 1 500 000 KRW par session de 10 semaines au 29 décembre 2026.[27][28] Le tableau est classé par ordre alphabétique. Lorsqu'un établissement publie un tarif annuel, semestriel ou pour deux sessions, le tableau indique à la fois le montant calculé sur 10 semaines et le montant initialement publié. Les tarifs du Dong-Eui Institute of Technology proviennent de Sallae (sallae.com), un site de comparaison d'établissements.[30]
 
-| Université | Frais de scolarité par session de 10 semaines | Période d'application | Frais de dossier ou d'entrée | Téléphone | Source |
+| Établissement | Type | Frais par session de 10 semaines | Période d'application | Frais de candidature | Téléphone | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Busan Health University | Institut supérieur | 1 000 000 KRW (calculé ; 4 000 000 KRW pour 1 an, 40 sem.) | Année non précisée (mis à jour le 2026-09-03) | 50 000 KRW (non remboursable) | +82-51-200-3466 | [27] |
+| Busan Institute of Science and Technology | Institut supérieur | 1 100 000 KRW (calculé ; 2 200 000 KRW pour 6 mois, 180 h/session) | Directives 2027 (2026-11-10) | Non mentionné dans les directives | +82-51-330-7393 | [28] |
+| Busan University of Foreign Studies | Quatre ans | 1 400 000 KRW | Nouveaux étudiants dès le printemps 2027 | 70 000 KRW | +82-51-509-5335 | [8][11] |
+| Catholic University of Pusan | Quatre ans | 1 200 000 KRW | Année non précisée | 50 000 KRW | +82-51-515-5811 | [15] |
+| Dong-A University | Quatre ans | 1 300 000 KRW | 2026 et 2027 | 50 000 KRW | +82-51-200-6446 | [19][26] |
+| Dong-Eui Institute of Technology | Institut supérieur | 1 300 000 KRW (selon Sallae) | Année non précisée | 100 000 KRW (selon Sallae) | Non indiqué | [30] |
+| Dong-eui University | Quatre ans | 1 200 000 KRW (calculé ; 2 400 000 KRW pour 2 sessions) | Année non précisée | Non indiqué | +82-51-890-1770 | [21] |
+| Dongseo University | Quatre ans | 1 200 000 KRW | Année non précisée | Non indiqué | +82-51-320-2097 | [5] |
+| Kosin University | Quatre ans | 1 200 000 KRW (calculé ; 2 400 000 KRW pour 2 sessions) | Session d'hiver 2026 | 50 000 KRW | +82-51-990-2239 | [14] |
+| Kyungnam College of Information & Technology | Institut supérieur | 1 200 000 KRW (calculé ; 4 800 000 KRW pour 1 an, 4 sessions) | Année non précisée | Non indiqué | +82-51-320-1480 | [29][31] |
+| Kyungsung University | Quatre ans | 1 400 000 KRW | 2027 | 60 000 KRW | +82-51-663-4167 | [13] |
+| National Korea Maritime & Ocean University | Quatre ans | 1 200 000 KRW (calculé ; 2 400 000 KRW pour 2 sessions) | Directives pour la 1re session 2027 | 100 000 KRW (admis uniquement) | +82-51-410-4774 | [22][23] |
+| Pukyong National University | Quatre ans | 1 300 000 KRW | 2027 | 60 000 KRW | +82-51-629-6918 | [3] |
+| Pusan National University | Quatre ans | Matin 1 500 000 KRW, après-midi 1 350 000 KRW | 2027 | 80 000 KRW | +82-51-510-7143 | [6][7][12] |
+| Silla University | Quatre ans | 1 300 000 KRW (calculé ; 2 600 000 KRW pour 20 sem.) | 2026 | 70 000 KRW | +82-51-999-5511 | [24][25] |
+| Tongmyong University | Quatre ans | 1 200 000 KRW | Année non précisée | Non indiqué | +82-51-629-0620 | [4] |
+| Youngsan University | Quatre ans | 1 200 000 KRW | Année non précisée | Aucun frais d'admission | +82-51-540-7174 | [16] |
+
+Le Kyungnam College of Information & Technology organise des sessions de 10 semaines et 200 heures du lundi au vendredi, de 9 h 00 à 13 h 00.[29] Les frais de scolarité de la Pusan National University incluent les manuels et les activités culturelles.[12] Huit autres universités en quatre ans facturent les manuels séparément.[3][5][11][13][14][15][23][26] La Pusan National accorde une réduction de 30 % à ses propres étudiants et de 20 % à son personnel, tandis que Dong-A offre 50 % de remise à ses étudiants.[12][19]
+
+## Établissements de Busan ayant les frais de scolarité en langue coréenne les plus bas
+
+Parmi les 17 établissements de Busan, la Busan Health University affiche le tarif le plus bas à 1 000 000 KRW par session.[27] Ce montant est calculé en divisant ses frais annuels publiés (40 semaines) de 4 000 000 KRW par quatre sessions.[27] Le deuxième tarif le plus bas est celui du Busan Institute of Science and Technology à 1 100 000 KRW, obtenu en divisant par deux ses frais semestriels de 2 200 000 KRW.[28]
+
+Huit établissements facturent 1 200 000 KRW par session, soit le montant le plus bas parmi les universités en quatre ans.[4][5][14][15][16][21][23][31]
+
+- **Universités en quatre ans (7) :** Catholic University of Pusan, Dong-eui, Dongseo, Kosin, National Korea Maritime & Ocean, Tongmyong et Youngsan.[4][5][14][15][16][21][23]
+- **Institut supérieur (1) :** Kyungnam College of Information & Technology (calculé à partir de 4 800 000 KRW pour un an).[31]
+
+Sept établissements indiquent des montants confirmés pour 2027, classés du plus bas au plus élevé.
+
+- **1 100 000 KRW :** Busan Institute of Science and Technology (calculé sur 2 200 000 KRW pour 6 mois)[28]
+- **1 200 000 KRW :** National Korea Maritime & Ocean (calculé sur 2 400 000 KRW pour deux sessions)[22][23]
+- **1 300 000 KRW :** Pukyong National et Dong-A[3][26]
+- **1 350 000 KRW :** Pusan National, cours de l'après-midi[12]
+- **1 400 000 KRW :** Kyungsung et Busan University of Foreign Studies[8][13]
+- **1 500 000 KRW :** Pusan National, cours du matin[7][12]
+
+Kosin et Silla affichent les tarifs de 2026.[14][24] Les huit autres établissements ne précisent pas d'année de validité.[4][5][15][16][17][21][27][30][31]
+
+## Dates des sessions et périodes de candidature pour 2027
+
+Six établissements de Busan ont publié les dates exactes des sessions 2027 pour leurs programmes de langue coréenne.[3][9][12][13][26][28] La Pusan National débute le semestre de printemps le plus tôt, le 22 février, tandis que la National Korea Maritime & Ocean ouvre ses sessions chaque année en mars, juin, septembre et décembre.[12][23]
+
+| Établissement | Printemps | Été | Automne | Hiver | Source |
 | --- | --- | --- | --- | --- | --- |
-| Université des études étrangères de Busan (Busan University of Foreign Studies) | 1 400 000 KRW | Nouveaux étudiants dès le printemps 2027 | 70 000 KRW | +82-51-509-5335 | [8][11] |
-| Université catholique de Pusan (Catholic University of Pusan) | 1 200 000 KRW | Aucune année précisée | 50 000 KRW | +82-51-515-5811 | [15] |
-| Université Dong-A (Dong-A University) | 1 300 000 KRW | 2026 et 2027 | 50 000 KRW | +82-51-200-6446 | [19][26] |
-| Université Dong-eui (Dong-eui University) | 1 200 000 KRW (2 400 000 KRW pour deux sessions) | Aucune année précisée | Non indiqué | +82-51-890-1770 | [21] |
-| Université Dongseo (Dongseo University) | 1 200 000 KRW | Aucune année précisée | Non indiqué | +82-51-320-2097 | [5] |
-| Université Kosin (Kosin University) | 1 200 000 KRW (2 400 000 KRW pour deux sessions) | Session d'hiver 2026 | 50 000 KRW | +82-51-990-2239 | [14] |
-| Université Kyungsung (Kyungsung University) | 1 400 000 KRW | 2027 | 60 000 KRW | +82-51-663-4167 | [13] |
-| Université nationale maritime et océanique de Corée (National Korea Maritime & Ocean University) | 1 200 000 KRW (2 400 000 KRW pour deux sessions) | Directive pour la première session de 2027 | 100 000 KRW (candidats admis uniquement) | +82-51-410-4774 | [22][23] |
-| Université nationale Pukyong (Pukyong National University) | 1 300 000 KRW | 2027 | 60 000 KRW | +82-51-629-6918 | [3] |
-| Université nationale de Pusan (Pusan National University) | Matin 1 500 000 KRW, après-midi 1 350 000 KRW | 2027 | 80 000 KRW | +82-51-510-7143 | [6][7][12] |
-| Université Silla (Silla University) | 1 300 000 KRW (2 600 000 KRW pour 20 semaines) | 2026 | 70 000 KRW | +82-51-999-5511 | [24][25] |
-| Université Tongmyong (Tongmyong University) | 1 200 000 KRW | Aucune année précisée | Non indiqué | +82-51-629-0620 | [4] |
-| Université Youngsan (Youngsan University) | 1 200 000 KRW | Aucune année précisée | Aucun droit d'entrée | +82-51-540-7174 | [16] |
+| Busan Institute of Science and Technology | 2027-03-08 au 05-20 | 2027-06-07 au 08-17 | 2027-09-06 au 11-19 | 2027-12-06 au 2028-02-17 | [28] |
+| Busan University of Foreign Studies | 2027-03-02 au 05-12 | 2027-05-20 au 07-29 | 2027-09-01 au 11-16 | 2027-11-19 au 2028-02-02 | [9] |
+| Dong-A University | 2027-03-02 au 05-07 | 2027-05-31 au 08-06 | 2027-08-30 au 11-05 | 2027-11-29 au 2028-02-04 | [26] |
+| Kyungsung University | 2027-03-15 au 05-26 | 2027-06-14 au 08-24 | 2027-09-13 au 11-26 | 2027-12-13 au 2028-02-24 | [13] |
+| Pukyong National University | 2027-03-02 au 05-12 | 2027-06-01 au 08-10 | 2027-09-01 au 11-16 | 2027-12-01 au 2028-02-14 | [3] |
+| Pusan National University | 2027-02-22 au 04-30 | 2027-05-24 au 07-30 | 2027-08-23 au 11-05 | 2027-11-29 au 2028-02-11 | [12] |
 
-Les frais de scolarité de l'Université nationale de Pusan comprennent les manuels et les activités culturelles.[12] L'Université des études étrangères de Busan, l'Université catholique de Pusan, Dong-A, Dongseo, Kosin, Kyungsung, l'Université nationale maritime et océanique de Corée et l'Université nationale Pukyong facturent les manuels séparément.[3][5][11][13][14][15][23][26] L'Université nationale de Pusan accorde une réduction de 30 % à ses propres étudiants et de 20 % à son personnel, tandis que Dong-A offre une remise de 50 % à ses propres étudiants.[12][19]
+Les périodes de candidature publiées pour 2027 ainsi que les portails de candidature en ligne sont résumés ci-dessous.[3][9][11][12][13][14][15][20][22][26][28]
 
-## Universités de Busan proposant les frais de scolarité les plus bas en langue coréenne
-
-Sept universités de Busan affichent les frais de scolarité les plus bas pour un programme régulier de langue coréenne, soit 1 200 000 KRW pour une session de 10 semaines : l'Université catholique de Pusan, Dong-eui, Dongseo, Kosin, l'Université nationale maritime et océanique de Corée, Tongmyong et Youngsan.[4][5][14][15][16][21][23] Dong-eui, Kosin et l'Université nationale maritime et océanique de Corée indiquent un prix de 2 400 000 KRW pour deux sessions, et Youngsan perçoit les frais de deux sessions lors de la première inscription.[14][16][21][23]
-
-Six universités communiquent des montants applicables à 2027. Du plus bas au plus élevé, ces tarifs sont :
-
-- **1 200 000 KRW** : Université nationale maritime et océanique de Corée (2 400 000 KRW pour deux sessions)[22][23]
-- **1 300 000 KRW** : Université nationale Pukyong et Dong-A[3][26]
-- **1 350 000 KRW** : Université nationale de Pusan, cours de l'après-midi[12]
-- **1 400 000 KRW** : Kyungsung et Université des études étrangères de Busan[8][13]
-- **1 500 000 KRW** : Université nationale de Pusan, cours du matin[7][12]
-
-Kosin et Silla publient des montants pour 2026. L'Université catholique de Pusan, Dong-eui, Dongseo, Tongmyong et Youngsan ne précisent pas d'année. Les calendriers universitaires figurant sur ces mêmes sites portent sur l'année 2024 à Tongmyong, sur la période de mars 2025 à février 2026 à Youngsan, et sur l'année 2026 à Dong-eui.[4][14][17][21][24]
-
-## Dates des sessions 2027 et périodes de candidature
-
-L'Université des études étrangères de Busan, Dong-A, Kyungsung, l'Université nationale Pukyong et l'Université nationale de Pusan ont publié les dates exactes de leurs programmes de langue coréenne pour 2027. L'Université nationale de Pusan entame sa session de printemps en premier, le 22 février, et Kyungsung commence le 15 mars. L'Université nationale maritime et océanique de Corée ouvre des sessions en mars, juin, septembre et décembre chaque année.[23]
-
-| Université | Printemps | Été | Automne | Hiver | Source |
+| Établissement | Printemps | Été | Automne | Hiver | Portail ou courriel |
 | --- | --- | --- | --- | --- | --- |
-| Université des études étrangères de Busan | 2027-03-02 au 05-12 | 2027-05-20 au 07-29 | 2027-09-01 au 11-16 | 2027-11-19 au 2028-02-02 | [9] |
-| Dong-A | 2027-03-02 au 05-07 | 2027-05-31 au 08-06 | 2027-08-30 au 11-05 | 2027-11-29 au 2028-02-04 | [26] |
-| Kyungsung | 2027-03-15 au 05-26 | 2027-06-14 au 08-24 | 2027-09-13 au 11-26 | 2027-12-13 au 2028-02-24 | [13] |
-| Université nationale Pukyong | 2027-03-02 au 05-12 | 2027-06-01 au 08-10 | 2027-09-01 au 11-16 | 2027-12-01 au 2028-02-14 | [3] |
-| Université nationale de Pusan | 2027-02-22 au 04-30 | 2027-05-24 au 07-30 | 2027-08-23 au 11-05 | 2027-11-29 au 2028-02-11 | [12] |
+| Busan Institute of Science and Technology | 2026-12-07 au 2027-01-13 | 2027-03-08 au 04-21 | 2027-06-07 au 07-14 | 2027-09-06 au 10-20 | +82-51-330-7393 |
+| Busan University of Foreign Studies | 2026-12-01 au 2027-01-11 | 2027-03-08 au 04-10 | 2027-06-01 au 07-10 | 2027-08-31 au 09-30 | m.bufs.ac.kr/institute_default.aspx |
+| Catholic University of Pusan | Fin le 31 janv. | Fin le 30 avr. | Fin le 31 juil. | Fin le 31 oct. | +82-51-515-5811 |
+| Dong-A University | 2026-11-23 au 2027-01-01 | 2027-02-15 au 04-02 | 2027-05-17 au 07-02 | 2027-08-16 au 10-01 | apply.donga.ac.kr |
+| Kosin University | 2026-12-07 au 2027-01-08 | Non indiqué | Non indiqué | Non indiqué | korean@kosin.ac.kr |
+| Kyungsung University (étranger) | 2026-12-16 au 12-29 | 2027-03-08 au 03-26 | 2027-06-07 au 06-25 | 2027-09-06 au 09-24 | apply.ks.ac.kr |
+| National Korea Maritime & Ocean | T1 12-01 au 12-11, T2 01-04 au 01-15 | Non indiqué | Non indiqué | Non indiqué | kli.kmou.ac.kr/application |
+| Pukyong National (Type A étranger) | 2026-12-01 au 12-18 | 2027-03-02 au 03-19 | 2027-06-01 au 06-18 | 2027-09-01 au 09-17 | pknu-global.kr |
+| Pusan National University | 2026-11-30 au 12-18 | 2027-03-02 au 03-19 | 2027-05-31 au 06-18 | 2027-08-30 au 09-17 | lei.pusan.ac.kr |
 
-Les périodes et adresses de candidature pour les nouveaux étudiants sont les suivantes.
-
-- **Université des études étrangères de Busan** (`https://m.bufs.ac.kr/institute_default.aspx`) : printemps du 2026-12-01 au 2027-01-11, été du 2027-03-08 au 04-10, automne du 2027-06-01 au 07-10, hiver du 2027-08-31 au 09-30.[9][11]
-- **Université catholique de Pusan** : clôture le 31 janvier pour le printemps, le 30 avril pour l'été, le 31 juillet pour l'automne et le 31 octobre pour l'hiver.[15]
-- **Dong-A** (`https://apply.donga.ac.kr`) : printemps du 2026-11-23 au 2027-01-01, été du 2027-02-15 au 04-02, automne du 2027-05-17 au 07-02, hiver du 2027-08-16 au 10-01.[20][26]
-- **Kosin** (`korean@kosin.ac.kr`) : printemps 2027, du 2026-12-07 au 2027-01-08.[14]
-- **Kyungsung** (`https://apply.ks.ac.kr`) : printemps du 2026-12-16 au 12-29, été du 2027-03-08 au 03-26, automne du 2027-06-07 au 06-25, hiver du 2027-09-06 au 09-24. Les candidats résidant déjà en Corée du Sud ont jusqu'au 2027-01-29 pour le printemps, au 04-30 pour l'été, au 07-30 pour l'automne et au 10-29 pour l'hiver.[13]
-- **Université nationale maritime et océanique de Corée** (`https://kli.kmou.ac.kr/application/`) : première session de 2027, première phase du 2026-12-01 au 12-11, seconde phase du 2027-01-04 au 01-15.[22]
-- **Université nationale Pukyong** (`https://pknu-global.kr`) : le type A, destiné aux personnes demandant un visa depuis l'étranger, est ouvert du 2026-12-01 au 12-18 pour le printemps, du 2027-03-02 au 03-19 pour l'été, du 2027-06-01 au 06-18 pour l'automne et du 2027-09-01 au 09-17 pour l'hiver. Le type B, destiné aux personnes demandant ou modifiant un visa en Corée du Sud, et le type C, pour celles qui n'ont pas besoin de visa D-4, clôturent le 2027-01-22 pour le printemps, le 04-23 pour l'été, le 07-23 pour l'automne et le 10-22 pour l'hiver.[3]
-- **Université nationale de Pusan** (`https://lei.pusan.ac.kr`) : printemps du 2026-11-30 au 12-18, été du 2027-03-02 au 03-19, automne du 2027-05-31 au 06-18, hiver du 2027-08-30 au 09-17.[12]
+Les candidats résidant déjà en Corée du Sud bénéficient de dates limites plus tardives à Kyungsung (printemps : 29 janvier, été : 30 avril, automne : 30 juillet, hiver : 29 octobre).[13] À la Pukyong National, les candidatures locales de types B et C se clôturent les 22 janvier, 23 avril, 23 juillet et 22 octobre.[3]
 
 ## Assurance, résidences universitaires, durée minimale d'inscription et remboursements
 
-Les programmes de langue coréenne dans les universités de Busan ne se limitent pas aux seuls frais de scolarité : les étudiants paient également l'assurance et les manuels, ainsi que la résidence universitaire s'ils y logent. Le solde bancaire indiqué dans le tableau correspond au minimum devant figurer sur le relevé bancaire présenté par les demandeurs d'un visa D-4 (formation linguistique).
+Les étudiants paient également l'assurance, les manuels et l'hébergement en résidence universitaire le cas échéant. La colonne du solde bancaire indique le relevé minimum exigé pour un visa de stage linguistique D-4.
 
-| Université | Manuels | Assurance | Résidence universitaire | Solde bancaire | Source |
+| Établissement | Manuels | Assurance | Résidence universitaire | Solde bancaire | Source |
 | --- | --- | --- | --- | --- | --- |
-| Université des études étrangères de Busan | En sus | 80 000 KRW pour 6 mois | Non indiqué | 8 000 000 KRW | [11] |
-| Université catholique de Pusan | En sus | 100 000 KRW pour 6 mois | Non indiqué | 8 000 000 KRW | [15] |
-| Dong-A | Environ 50 000 KRW | Environ 70 000 KRW | Environ 756 000 KRW pour 3 mois (obligatoire pour les nouveaux arrivants) | 8 000 000 KRW | [26] |
-| Kosin | 70 000 KRW | 120 000 KRW pour 1 an | 1 100 000 KRW pour 6 mois en chambre de 4 personnes (6 premiers mois obligatoires) | 8 000 000 KRW | [14] |
-| Kyungsung | 72 000 KRW par session | 70 000 KRW pour 6 mois | 750 000 KRW (chambre double) ou 550 000 KRW (chambre triple) pour 3 mois | 8 000 000 KRW | [13] |
-| Université nationale maritime et océanique de Corée | En sus | Environ 60 000 KRW pour 6 mois | 900 000 KRW pour 6 mois (repas en sus) | 8 000 000 KRW | [23] |
-| Université nationale Pukyong | Environ 40 000 KRW par session | 50 000 KRW pour 3 mois, 110 000 KRW pour 1 an | Environ 2 600 000 KRW pour 6 mois (facultatif) | 8 000 000 KRW | [3] |
-| Université nationale de Pusan | Inclus dans la scolarité | 80 000 KRW pour une session, 120 000 KRW pour deux | Montant non indiqué | 8 000 000 KRW | [6][12] |
-| Youngsan | Non indiqué | 80 000 KRW pour 6 mois | Non indiqué | 10 000 USD | [16][18] |
+| Busan Health University | Non indiqué | 100 000 KRW pour 6 mois | 1 250 000 KRW pour 6 mois (repas en sus) | Non indiqué | [27] |
+| Busan Institute of Science and Technology | Non indiqué | Non indiqué | 6 mois : 700 000 KRW sur le campus, 920 000 KRW hors campus | Non indiqué | [28] |
+| Busan University of Foreign Studies | En sus | 80 000 KRW pour 6 mois | Non indiqué | 8 000 000 KRW | [11] |
+| Catholic University of Pusan | En sus | 100 000 KRW pour 6 mois | Non indiqué | 8 000 000 KRW | [15] |
+| Dong-A University | Environ 50 000 KRW | Environ 70 000 KRW | Environ 756 000 KRW pour 3 mois (obligatoire pour les nouveaux arrivants) | 8 000 000 KRW | [26] |
+| Kosin University | 70 000 KRW | 120 000 KRW pour 1 an | 1 100 000 KRW pour 6 mois en chambre de 4 (6 premiers mois obligatoires) | 8 000 000 KRW | [14] |
+| Kyungnam College of Information & Technology | Non indiqué | Non indiqué | 180 jours : 1 140 000 KRW (double), 800 000 KRW (triple) | Non indiqué | [31] |
+| Kyungsung University | 72 000 KRW par session | 70 000 KRW pour 6 mois | 750 000 KRW (double) ou 550 000 KRW (triple) pour 3 mois | 8 000 000 KRW | [13] |
+| National Korea Maritime & Ocean | En sus | Environ 60 000 KRW pour 6 mois | 900 000 KRW pour 6 mois (repas en sus) | 8 000 000 KRW | [23] |
+| Pukyong National University | Environ 40 000 KRW par session | 50 000 KRW (3 mois), 110 000 KRW (1 an) | Environ 2 600 000 KRW pour 6 mois (facultatif) | 8 000 000 KRW | [3] |
+| Pusan National University | Inclus dans la scolarité | 80 000 KRW (1 session), 120 000 KRW (2 sessions) | Montant non indiqué | 8 000 000 KRW | [6][12] |
+| Youngsan University | Non indiqué | 80 000 KRW pour 6 mois | Non indiqué | 10 000 USD | [16][18] |
 
-Kyungsung ne demande pas de relevé bancaire aux ressortissants des pays membres de l'OCDE ni aux résidents de Corée du Sud.[13] L'Université nationale de Pusan exige des ressortissants chinois un minimum de 70 000 CNY (10 000 USD), et Silla demande au moins 8 000 USD.[6][25]
+Le Busan Institute of Science and Technology offre une bourse de 500 000 KRW aux étudiants titulaires du niveau 2 ou supérieur au TOPIK.[28] Kyungsung dispense les ressortissants de l'OCDE et les résidents en Corée de relevé bancaire, la Pusan National demande 70 000 CNY aux ressortissants chinois, et Silla exige 8 000 USD.[6][13][25]
 
-Les candidats à un visa D-4 doivent s'inscrire pour une durée minimale fixée par l'université.
+Les demandeurs de visa D-4 doivent s'inscrire pour une durée minimale fixée par l'établissement.
 
-- **Deux sessions** : Université nationale Pukyong et Université nationale de Pusan. Le minimum à Kosin est de 6 mois, et Youngsan perçoit deux sessions de frais de scolarité lors de la première inscription.[3][6][14][16]
-- **Deux ou quatre sessions** : Dong-A. Les candidats originaires des États-Unis, de Chine, de France, d'Australie et de certains autres pays s'inscrivent pour deux sessions, tandis que ceux de Russie, d'Asie centrale et d'Asie du Sud-Est s'inscrivent pour quatre sessions.[26]
-- **Un an** : Université des études étrangères de Busan, à l'exception des ressortissants du Japon, de Taïwan, de l'Union européenne et d'Amérique du Nord.[11]
+- **Deux sessions :** Pukyong National, Pusan National, Kosin (6 mois) et Youngsan (deux sessions perçues à l'inscription).[3][6][14][16]
+- **Deux ou quatre sessions :** Dong-A exige deux sessions pour les candidats américains, chinois, français et australiens, et quatre pour les candidats russes, d'Asie centrale et d'Asie du Sud-Est.[26]
+- **Un an :** Busan University of Foreign Studies, à l'exception des ressortissants du Japon, de Taïwan, de l'UE et d'Amérique du Nord.[11]
 
-Les étudiants qui annulent avant le début des cours récupèrent l'intégralité de leurs frais de scolarité à l'Université des études étrangères de Busan, à Dong-A, à Dong-eui, à l'Université nationale maritime et océanique de Corée et à l'Université nationale Pukyong, tandis que l'Université nationale de Pusan retient 5 %. Après le début des cours, l'Université des études étrangères de Busan, Dong-A, l'Université nationale maritime et océanique de Corée, l'Université nationale Pukyong et l'Université nationale de Pusan remboursent les deux tiers avant l'écoulement du premier tiers du cursus, la moitié avant la mi-parcours, et rien au-delà. Dong-eui applique les mêmes proportions aux heures de cours du mois au cours duquel l'étudiant annule.[3][6][11][21][23][26]
+Avant le début des cours, cinq établissements remboursent l'intégralité des frais de scolarité en cas d'annulation, tandis que la Pusan National retient 5 %.[3][6][11][21][23][26] Après le début des cours, ces universités remboursent généralement les deux tiers avant qu'un tiers des cours ne soit écoulé et la moitié avant la mi-session, sans aucun remboursement au-delà.[3][6][11][23][26] Dong-eui applique ces mêmes proportions aux heures de cours du mois de l'annulation.[21]
 
-## Sites gouvernementaux dédiés aux études et aux visas
+## Sites gouvernementaux pour les études et les visas
 
-**Study in Korea (`studyinkorea.go.kr`)** est le portail du gouvernement sud-coréen destiné aux étudiants internationaux, et **HiKorea (`hikorea.go.kr`)** est le site du service de l'immigration du ministère de la Justice consacré à l'entrée et au séjour.[1][2] Les ressortissants étrangers qui séjournent en Corée du Sud pendant 6 mois ou plus doivent s'affilier à l'Assurance maladie nationale (National Health Insurance). L'Université des études étrangères de Busan, l'Université catholique de Pusan, Dong-A et l'Université nationale Pukyong mentionnent cette obligation dans la documentation de leur programme de langue coréenne.[3][10][15][26]
+**Study in Korea (`studyinkorea.go.kr`)** est le portail officiel du gouvernement sud-coréen destiné aux étudiants internationaux.[1] **HiKorea (`hikorea.go.kr`)** est le portail des services d'immigration du ministère de la Justice pour les visas et les règles de séjour.[2] Les ressortissants étrangers séjournant en Corée du Sud pendant six mois ou plus doivent s'affilier à l'assurance maladie nationale (National Health Insurance).[3][10][15][26][27]
 
 ## Questions fréquentes
 
 ### À combien s'élèvent les frais de scolarité par session pour les programmes de langue coréenne à Busan ?
 
-Les frais de scolarité pour une session de 10 semaines vont de 1 200 000 KRW à 1 500 000 KRW dans les 13 universités de quatre ans comparées au 27 décembre 2026. Ils s'élèvent à 1 200 000 KRW à l'Université catholique de Pusan, Dong-eui, Dongseo, Kosin, l'Université nationale maritime et océanique de Corée, Tongmyong et Youngsan, à 1 300 000 KRW à Dong-A, l'Université nationale Pukyong et Silla, et à 1 400 000 KRW à l'Université des études étrangères de Busan et Kyungsung. L'Université nationale de Pusan facture 1 350 000 KRW pour les cours de l'après-midi et 1 500 000 KRW pour les cours du matin. [3][4][5][8][12][13][14][15][16][21][23][24][26]
+Dans 17 établissements de Busan au 29 décembre 2026, les frais de scolarité varient de 1 000 000 KRW à 1 500 000 KRW par session de 10 semaines. La Busan Health University est à 1 000 000 KRW et le Busan Institute of Science and Technology à 1 100 000 KRW. Huit écoles facturent 1 200 000 KRW, quatre facturent 1 300 000 KRW, deux facturent 1 400 000 KRW, et la Pusan National facture entre 1 350 000 KRW et 1 500 000 KRW. [3][8][12][16][27][28][30][31]
 
-### Quelle université de Busan propose les frais de scolarité les plus bas par session en langue coréenne ?
+### Quel établissement de Busan propose les frais de scolarité par session les plus bas pour son programme de coréen ?
 
-Sept universités arrivent à égalité à 1 200 000 KRW pour une session de 10 semaines : l'Université catholique de Pusan, Dong-eui, Dongseo, Kosin, l'Université nationale maritime et océanique de Corée, Tongmyong et Youngsan. Parmi les tarifs applicables à 2027, l'Université nationale maritime et océanique de Corée est la moins chère, à 2 400 000 KRW pour deux sessions, suivie de l'Université nationale Pukyong et de Dong-A à 1 300 000 KRW par session. L'Université catholique de Pusan, Dong-eui, Dongseo, Tongmyong et Youngsan ne précisent pas d'année, et le montant de Kosin correspond à la session d'hiver 2026. [3][4][5][14][15][16][21][23][26]
+La Busan Health University propose le tarif global le plus bas à 1 000 000 KRW par session, calculé à partir de 4 000 000 KRW pour un an. Vient ensuite le Busan Institute of Science and Technology à 1 100 000 KRW (sur la base de 2 200 000 KRW pour six mois), qui est également le tarif confirmé le plus bas pour 2027. Parmi les universités en quatre ans, sept sont à égalité à 1 200 000 KRW. [4][5][14][15][16][21][23][27][28]
 
-### À combien s'élèvent les frais de dossier et d'entrée pour les programmes de langue coréenne à Busan ?
+### Quel est le montant des frais de candidature pour les programmes de langue coréenne à Busan ?
 
-Les frais de dossier varient de 50 000 KRW à 100 000 KRW. L'Université catholique de Pusan, Dong-A et Kosin facturent 50 000 KRW, Kyungsung et l'Université nationale Pukyong 60 000 KRW, l'Université des études étrangères de Busan et Silla 70 000 KRW, et l'Université nationale de Pusan 80 000 KRW. L'Université nationale maritime et océanique de Corée demande 100 000 KRW aux seuls candidats admis, tandis que Youngsan n'applique aucun droit d'entrée. L'Université nationale Pukyong exonère de ces frais les candidats n'ayant pas besoin de visa D-4, et Kyungsung en dispense les anciens élèves qui se réinscrivent ainsi que ses étudiants déjà inscrits. [3][6][8][13][14][15][16][23][25][26]
+Les frais de candidature varient de 50 000 KRW à 100 000 KRW parmi les établissements de Busan qui les indiquent. Quatre écoles facturent 50 000 KRW, deux facturent 60 000 KRW, deux facturent 70 000 KRW, et la Pusan National facture 80 000 KRW. La National Korea Maritime & Ocean et le Dong-Eui Institute of Technology (selon le site comparatif Sallae) affichent 100 000 KRW, tandis que Youngsan n'applique aucun frais d'admission. [3][6][8][13][14][15][16][23][25][26][27][30]
 
-### Pour combien de sessions les demandeurs d'un visa D-4 doivent-ils s'inscrire ?
+### À combien de sessions les demandeurs de visa D-4 doivent-ils s'inscrire dans les programmes de langue coréenne à Busan ?
 
-Le minimum requis va de deux sessions à un an selon l'université. L'Université nationale Pukyong et l'Université nationale de Pusan exigent au moins deux sessions, Kosin au moins 6 mois, et Youngsan perçoit deux sessions de frais de scolarité dès la première inscription. Dong-A demande deux ou quatre sessions selon la nationalité. L'Université des études étrangères de Busan exige au moins un an, sauf pour les ressortissants du Japon, de Taïwan, de l'Union européenne et d'Amérique du Nord. [3][6][11][14][16][26]
+La durée minimale d'inscription va de deux sessions à un an selon l'établissement. La Pukyong National, la Pusan National, Kosin et Youngsan exigent au moins deux sessions ou six mois. Dong-A demande deux ou quatre sessions selon la nationalité, et la Busan University of Foreign Studies exige un an, avec des exemptions régionales. [3][6][11][14][16][26]
 
 ### Les frais de scolarité des programmes de langue coréenne à Busan sont-ils remboursables avant le début des cours ?
 
-L'Université des études étrangères de Busan, Dong-A, Dong-eui, l'Université nationale maritime et océanique de Corée et l'Université nationale Pukyong remboursent la totalité des frais de scolarité lorsqu'un étudiant annule avant le début des cours, et l'Université nationale de Pusan les restitue après déduction de 5 %. Les frais de dossier ne sont remboursables ni à l'Université des études étrangères de Busan, ni à Dong-A, ni à l'Université nationale maritime et océanique de Corée, ni à l'Université nationale Pukyong, ni à l'Université nationale de Pusan. [3][6][10][11][21][23][26]
+Cinq universités remboursent 100 % des frais de scolarité en cas d'annulation avant le début des cours, tandis que la Pusan National retient 5 %. Les frais de candidature ne sont pas remboursables à la Busan Health University ni dans cinq universités en quatre ans qui publient leurs conditions de remboursement. [3][6][10][11][21][23][26][27]
 
-### Quels sont les numéros de téléphone et les adresses de candidature en ligne ?
+### Quels sont les numéros de téléphone des programmes de langue coréenne à Busan ?
 
-Université des études étrangères de Busan +82-51-509-5335 (m.bufs.ac.kr/institute_default.aspx), Université catholique de Pusan +82-51-515-5811, Dong-A +82-51-200-6446 (apply.donga.ac.kr), Dong-eui +82-51-890-1770, Dongseo +82-51-320-2097, Kosin +82-51-990-2239 (korean@kosin.ac.kr), Kyungsung +82-51-663-4167 (apply.ks.ac.kr), Université nationale maritime et océanique de Corée +82-51-410-4774 (kli.kmou.ac.kr/application), Université nationale Pukyong +82-51-629-6918 (pknu-global.kr), Université nationale de Pusan +82-51-510-7143 (lei.pusan.ac.kr), Silla +82-51-999-5511, Tongmyong +82-51-629-0620 et Youngsan +82-51-540-7174. [3][4][5][7][11][13][14][15][16][20][21][22][25]
+Le numéro de la Busan Health University est le +82-51-200-3466, celui du Busan Institute of Science and Technology est le +82-51-330-7393 et celui du Kyungnam College of Information & Technology est le +82-51-320-1480. Parmi les universités en quatre ans figurent la Pusan National (+82-51-510-7143), la Pukyong National (+82-51-629-6918), Dong-A (+82-51-200-6446) et la National Korea Maritime & Ocean (+82-51-410-4774). Les tableaux ci-dessus répertorient les numéros et les pages de candidature des autres établissements. [3][7][20][22][27][28][31]
 
 ## Phrases citables
 
-- Treize universités de quatre ans à Busan affichent des frais de scolarité de 1 200 000 KRW à 1 500 000 KRW pour une session de 10 semaines au sein de leurs programmes réguliers de langue coréenne, au 27 décembre 2026. [3][4][5][8][12][13][14][15][16][21][23][24][26]
-- L'Université catholique de Pusan, Dong-eui, Dongseo, Kosin, l'Université nationale maritime et océanique de Corée, Tongmyong et Youngsan facturent 1 200 000 KRW pour une session de 10 semaines de leur programme régulier de langue coréenne. Dong-eui, Kosin et l'Université nationale maritime et océanique de Corée indiquent un prix de 2 400 000 KRW pour deux sessions. [4][5][14][15][16][21][23]
-- La directive de l'Université nationale maritime et océanique de Corée pour la première session de 2027 indique 2 400 000 KRW pour deux sessions (6 mois) et des frais de dossier de 100 000 KRW pour les candidats admis. [22][23]
-- Les frais de scolarité pour les programmes réguliers de langue coréenne en 2027 à l'Université nationale Pukyong et à l'Université Dong-A s'élèvent à 1 300 000 KRW par session. [3][26]
-- L'Institut d'enseignement des langues (Language Education Institute) de l'Université nationale de Pusan facture 1 500 000 KRW par session pour les cours du matin et 1 350 000 KRW pour les cours de l'après-midi, manuels et activités culturelles compris. [7][12]
-- L'Université des études étrangères de Busan a annoncé le 2 octobre 2026 que des frais de scolarité de 1 400 000 KRW et des frais de dossier de 70 000 KRW s'appliquent aux nouveaux étudiants à compter du printemps 2027. [8]
-- La directive 2027 de l'Université Kyungsung fixe le total pour une session à 1 542 000 KRW : 1 400 000 KRW de frais de scolarité, 72 000 KRW de manuels et 70 000 KRW d'assurance. [13]
-- Les demandeurs d'un visa D-4 doivent s'inscrire pour au moins deux sessions à l'Université nationale Pukyong et à l'Université nationale de Pusan, et pour au moins un an à l'Université des études étrangères de Busan, qui exempte les ressortissants du Japon, de Taïwan, de l'Union européenne et d'Amérique du Nord. [3][6][11]
+- Dix-sept établissements de Busan (13 universités en quatre ans et quatre instituts supérieurs) affichent des frais de scolarité en langue coréenne allant de 1 000 000 KRW à 1 500 000 KRW par session de 10 semaines au 29 décembre 2026. [3][12][27][28][30][31]
+- La Busan Health University affiche le tarif global le plus bas à 1 000 000 KRW par session, calculé à partir de son tarif annuel publié (40 semaines) de 4 000 000 KRW. [27]
+- Le Busan Institute of Science and Technology propose le deuxième tarif le plus bas et le plus bas parmi les tarifs confirmés pour 2027, à 1 100 000 KRW par session de 10 semaines (180 heures), calculé sur la base de 2 200 000 KRW pour six mois. [28]
+- Sept universités en quatre ans sont à égalité au tarif le plus bas de leur catégorie à 1 200 000 KRW par session, aux côtés de l'institut supérieur Kyungnam College of Information & Technology (calculé à partir de 4 800 000 KRW par an). [4][5][14][15][16][21][23][31]
+- Le Dong-Eui Institute of Technology affiche 1 300 000 KRW par session de 10 semaines et 100 000 KRW de frais de candidature selon Sallae, un site de comparaison d'établissements. [30]
+- La Pukyong National University et la Dong-A University facturent 1 300 000 KRW par session pour 2027, tandis que la Busan University of Foreign Studies et la Kyungsung University facturent 1 400 000 KRW. [3][8][13][26]
+- La Pusan National University facture 1 500 000 KRW pour les cours du matin et 1 350 000 KRW pour les cours de l'après-midi, manuels et activités culturelles inclus. [7][12]
+- Le Busan Institute of Science and Technology offre une bourse de 500 000 KRW pour le niveau 2 ou supérieur au TOPIK et propose un hébergement en résidence de six mois à 700 000 KRW sur le campus ou 920 000 KRW hors campus. [28]
 
 ## Sources
 
@@ -215,10 +235,15 @@ Université des études étrangères de Busan +82-51-509-5335 (m.bufs.ac.kr/inst
 24. 학비안내>입학안내 | 한국어교육원. 신라대학교 한국어교육원. https://skli.silla.ac.kr/klec/index.php?pCode=admission02 (consulté 2026-12-27; tier 3: official site)
 25. 2026학년도 2학기 외국인유학생 어학연수 모집요강 (PDF). 신라대학교 국제교류팀. publié 2026-04-29. https://skli.silla.ac.kr/klec/index.php?pCode=notice&mode=fdn&idx=628&num=1 (consulté 2026-12-27; tier 3: official site)
 26. 2026-2027 한국어 강좌 안내 (PDF). 동아대학교 국제교류과. https://global.donga.ac.kr/global/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTIyNzM3LFk= (consulté 2026-12-27; tier 3: official site)
+27. 수업료. Busan Health University International Exchange Institute. https://intl.bhu.ac.kr/intl/content/19 (consulté 2026-12-29; tier 3: official site)
+28. [어학센터] 2027학년도 한국어 어학연수과정 모집요강 안내. Busan Institute of Science and Technology. publié 2026-11-10. http://kj.bist.ac.kr/pub/sub07/01.php?bbs=see&data=cGFnZWNudD0wJmlkeD0zNTUyMCZsZXR0ZXJfbm89MjYmb2Zmc2V0PTAmc2VhcmNoPSZzZWFyY2hzdHJpbmc9JkJvYXJka2V5PTEwMTAmU3ViX05vPTAmREJUYWJsZT1iYnNfc2VydmljZQ%3D%3D%7C%7C (consulté 2026-12-29; tier 3: official site)
+29. 외국인 유학생. Kyungnam College of Information & Technology International Education Institute. https://iec.kit.ac.kr/business/foreign-student (consulté 2026-12-29; tier 3: official site)
+30. 동의과학대학교 한국어 과정 학비·학기·기숙사. Sallae. https://kr.sallae.com/school/dit (consulté 2026-12-29; tier 2: academic or news)
+31. 학비안내. Kyungnam College of Information & Technology Office of International Affairs. https://www.kit.ac.kr/iec/lang/expenses (consulté 2026-12-29; tier 3: official site)
 
 ## Citer cette page
 
-Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Busan." Version 4093d02d, 2026-12-27. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Busan." Version 3b717a84, 2026-12-29. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan)

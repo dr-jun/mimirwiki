@@ -1,13 +1,13 @@
 ---
 title: "Hipótese de Riemann"
-subtitle: "Conjectura de 1859 sobre os zeros não triviais da função zeta de Riemann, demonstrada formalmente e verificada em Lean 4 em novembro de 2026"
+subtitle: "O problema dos números primos demonstrado com IA em novembro de 2026"
 canonical_url: https://mimirwiki.com/pt/wiki/riemann-hypothesis
 language: pt
 page_class: concept
-revision_sha256: 4ce87058dfe4f8d8ae7c567c75048b29aef53e43fdf8d3bfe5f7bbda112a56bf
-date_modified: 2026-11-24
+revision_sha256: cc8766fd4c7b79070d00bf98e7058423b72c7617d766ca82acda0cff9132453a
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 9
+source_count: 11
 alternates:
   md: https://mimirwiki.com/pt/wiki/riemann-hypothesis.md
   txt: https://mimirwiki.com/pt/wiki/riemann-hypothesis.txt
@@ -31,121 +31,142 @@ translations:
 
 # Hipótese de Riemann
 
-> Em 20 de novembro de 2026, o matemático Levent Alpoge, da Anthropic, publicou uma prova formal completa da Hipótese de Riemann e da Hipótese Generalizada de Riemann (GRH) para funções L de Dirichlet. A biblioteca reúne 17 milhões de linhas em 175.187 módulos (Lean e Mathlib v4.33.1) e foi desenvolvida em seis semanas com a IA Claude, usando uma cadeia de levantamentos teta entre grupos unitários definidos de comprimento proporcional a √X. Em 21 e 22 de novembro, a Lean FRO, a Mathlib Initiative e Andrew Sutherland, do MIT, certificaram que a biblioteca compila sem erros, usa apenas os três axiomas padrão do Lean, demonstra o enunciado exato de `RiemannHypothesis` na Mathlib e passa pela verificação independente de nanoda, con-leche, con-ron e lean4lean. Em um preprint separado, elaborado por Alessandro Masullo sem IA, foram identificadas lacunas em até oito horas.
+> A hipótese de Riemann prevê a regularidade do espaçamento entre os números primos. Em 20 de novembro de 2026, Levent Alpöge, da Anthropic, divulgou uma demonstração criada com o Claude. Em 21 de novembro, a Lean FRO e a Mathlib confirmaram o resultado, e Andrew Sutherland, do MIT, realizou verificações independentes com sucesso. Ainda não há artigo em periódico científico nem concessão do prêmio do Clay Mathematics Institute. Uma versão de cerca de 76.000 linhas seguiu-se em 25 de novembro e, em dezembro, os matemáticos começaram a explicar como a demonstração funciona.
 
-A Hipótese de Riemann (RH), formulada pelo matemático alemão Bernhard Riemann em seu artigo de novembro de 1859, «Sobre o número de primos menores que uma grandeza dada», é uma conjectura fundamental da teoria analítica dos números. Ela afirma que todo zero não trivial da função zeta de Riemann ζ(s) está na reta crítica de parte real Re(s) = 1/2. Incluída em 1900 no Oitavo Problema de Hilbert e, em maio de 2000, entre os sete Problemas do Milênio do Instituto Clay de Matemática, com prêmio de US$ 1 milhão, a hipótese determina o termo de erro no teorema dos números primos e está ligada à distribuição dos primos.
+A hipótese de Riemann é uma conjectura de 1859 sobre a regularidade com que os números primos (como 2, 3, 5 e 7, divisíveis apenas por 1 e por si mesmos) estão distribuídos. Em 2000, o Clay Mathematics Institute classificou-a como um dos sete Problemas do Prêmio do Milênio, com uma recompensa de 1 milhão de dólares. Em novembro de 2026, Levent Alpöge divulgou uma demonstração verificada por computador, criada com o modelo de IA Claude, da Anthropic. Matemáticos humanos ainda trabalham para explicar a demonstração completa em texto corrente.
 
-**Também conhecido como:** RH, Hipótese Generalizada de Riemann, GRH, Oitavo Problema de Hilbert, Conjectura sobre a função zeta de Riemann
+**Também conhecido como:** RH, Hipótese de Riemann Generalizada, GRH, Oitavo Problema de Hilbert
 
 ## Fatos principais
 
-- **Autor da conjectura:** Bernhard Riemann (1859) [1]
-- **Enunciado matemático:** Todo zero não trivial de ζ(s), e de L(χ, s) de Dirichlet sob a GRH, tem parte real Re(s) = 1/2 [1]
-- **Prova formal de 20 de novembro de 2026:** Levent Alpoge (Anthropic), com a IA Claude, produziu 17 milhões de linhas de código Lean 4 em 175.187 módulos (em 2026-11-20) [3]
-- **Verificação por núcleos independentes:** Certificada em 21 e 22 de novembro de 2026 pela Lean FRO, pela Mathlib Initiative e por Andrew Sutherland (MIT) (em 2026-11-22) [4]
+- **Proposta por:** Bernhard Riemann (1859) [1]
+- **Prêmio do Milênio:** US$ 1.000.000 (Clay Mathematics Institute, 2000) [3]
+- **Demonstração assistida por IA divulgada:** 20 de novembro de 2026 (Levent Alpöge com Claude) [4]
+- **Verificação computacional:** Confirmada em 21 de novembro de 2026 (Lean FRO, Mathlib, MIT) (em 2026-12-29) [4]
+- **Tamanho da demonstração reduzida:** Cerca de 76.000 linhas de código Lean (reduzidas de 17 milhões) (em 2026-12-29) [5]
+- **Situação do prêmio:** Não concedido; exige publicação em periódico e espera de 2 anos (em 2026-12-29) [2]
 
 ## Dados básicos
 
-- **Área:** Teoria analítica dos números / formas automórficas [1]
-- **Autor da conjectura:** Georg Friedrich Bernhard Riemann (1826-1866), em 1859 [1]
-- **Listas de problemas:** Oitavo Problema de Hilbert (1900) e Problema do Milênio do Instituto Clay de Matemática (prêmio de US$ 1.000.000, anunciado em 24 de maio de 2000) [2]
-- **Autor da prova formal:** Levent Alpoge, em colaboração com a IA Claude da Anthropic (prova anunciada em 20 de novembro de 2026) [3]
-- **Ambiente de verificação formal:** Lean v4.33.1 / Mathlib v4.33.1 (mais de 17.000.000 de linhas, 175.187 módulos e 61,57 GB de dados brutos da prova exportada) [5]
-- **Teoremas verificados em Main.lean:** riemannHypothesis, riemannZeta_eq_zero_re e três teoremas da GRH para funções L de Dirichlet, além das desigualdades de Robin e Lagarias [5]
-- **Verificadores de prova independentes:** Núcleo do Lean (leanchecker), nanoda (Rust), con-leche, con-ron (Rust) e lean4lean [4]
+- **Área:** Teoria dos números (matemática) [1]
+- **Primeira proposição:** 1859 por Bernhard Riemann [1]
+- **Lista de prêmios:** Problemas do Prêmio do Milênio do Clay (US$ 1 milhão, 2000) [3]
+- **Autor da demonstração de 2026:** Levent Alpöge com Claude (Anthropic) [4]
+- **Data de divulgação da demonstração:** 20 de novembro de 2026 [6]
+- **Tamanho inicial da demonstração em Lean:** 17.374.215 linhas (175.187 arquivos) [6]
+- **Demonstração reduzida em Lean:** Cerca de 76.000 linhas (Luke Sernau, 25 de novembro de 2026) [5]
+- **Verificação formal:** Lean FRO, Mathlib Initiative, Andrew Sutherland (MIT) [4]
+- **Verificadores independentes:** Kernel do Lean, nanoda, con-leche, con-ron, lean4lean [6]
+- **Publicação em periódico:** Ainda não publicada (em 2026-12-29) [2]
+- **Prêmio do Milênio concedido:** Não (em 2026-12-29) [3]
 
-## Formulação matemática e distribuição dos números primos
+## O que diz a hipótese de Riemann em termos simples
 
-A **função zeta de Riemann** $\zeta(s)$ é definida, para números complexos $s = \sigma + it$ com parte real $\text{Re}(s) = \sigma > 1$, pela série convergente de Dirichlet e pelo produto de Euler sobre todos os números primos $p$ [1]: $$\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p \text{ primo}} \frac{1}{1 - p^{-s}}$$ Em seu artigo de 1859, apresentado à Academia de Ciências de Berlim, **Georg Friedrich Bernhard Riemann** (1826-1866) estendeu $\zeta(s)$ por continuação analítica a uma função meromorfa em todo o plano complexo $\mathbb{C}$, com um único polo simples em $s = 1$. A função satisfaz uma equação funcional simétrica que relaciona $\zeta(s)$ e $\zeta(1-s)$ [1].
+A hipótese de Riemann investiga como os números primos (números como 2, 3, 5 e 7, divisíveis apenas por 1 e por si mesmos) estão espaçados.[1][4] Os números primos tornam-se mais raros à medida que se avança na contagem e não seguem um padrão repetitivo simples.[1] Um resultado mais antigo, chamado teorema dos números primos, fornece a quantidade média de primos até qualquer número.[1] A hipótese de Riemann descreve o quanto a contagem real de primos pode se afastar dessa média.[1] A revista Scientific American explicou a ideia de forma simples: não importa quão alto se conte, os primos nunca se acumulam em um agrupamento súbito e anormal.[5]
 
-Devido aos fatores gama na equação funcional, $\zeta(s)$ se anula nos inteiros pares negativos $s = -2, -4, -6, \dots$, conhecidos como **zeros triviais** [1][5]. Todos os demais zeros, chamados **zeros não triviais**, pertencem à faixa crítica $0 < \text{Re}(s) < 1$ [1][5]. A **Hipótese de Riemann (RH)** afirma que todo zero não trivial de $\zeta(s)$ está na **reta crítica** vertical $\text{Re}(s) = 1/2$ [1]. De forma equivalente, em termos da função de contagem de primos $\pi(x)$ e da integral logarítmica $\text{Li}(x)$, a RH fornece o limite ótimo de erro de ordem raiz quadrada $\pi(x) = \text{Li}(x) + O(\sqrt{x} \log x)$ [1][3].
+O matemático alemão Bernhard Riemann formulou o problema em 1859 usando a função zeta de Riemann, uma fórmula que relaciona números primos a pontos em um plano numérico.[1][8] Em termos matemáticos, a conjectura afirma que todo ponto não óbvio (não trivial) onde essa função é igual a zero situa-se sobre uma mesma linha vertical com parte real igual a 1/2.[1] Antes de existir qualquer demonstração completa, os matemáticos já haviam verificado por computador os primeiros 10 trilhões desses zeros, e todos caíram sobre essa linha.[1]
 
-David Hilbert incluiu a Hipótese de Riemann como o oitavo de seus 23 problemas no Congresso Internacional de Matemáticos, em Paris, em 9 de agosto de 1900. Em **24 de maio de 2000**, o **Instituto Clay de Matemática (CMI)** incluiu a hipótese entre os sete **Problemas do Milênio** e destinou um prêmio de US$ 1 milhão a uma prova verificada [1][2]. Antes de novembro de 2026, cálculos numéricos já haviam verificado que os primeiros $10^{13}$ (10 trilhões) de zeros não triviais estavam na reta crítica, enquanto a **Hipótese Generalizada de Riemann (GRH)** estendia a conjectura a todas as funções $L$ de Dirichlet $L(\chi, s)$ [1][5].
+## A demonstração da hipótese de Riemann com IA em novembro de 2026
 
-## Prova de Levent Alpoge e Claude em 20 de novembro de 2026
+Em 20 de novembro de 2026, o matemático da Anthropic Levent Alpöge publicou uma demonstração da hipótese de Riemann construída em conjunto com o modelo de IA Claude, da própria Anthropic.[4][10] A divulgação também abrangeu uma versão mais ampla, chamada hipótese de Riemann generalizada, voltada a uma família maior de funções ligadas aos números primos.[6][8] Em vez de um artigo tradicional, Alpöge divulgou uma nota de quatro páginas e mais de 17 milhões de linhas em Lean, uma linguagem computacional que verifica a lógica matemática passo a passo.[5][6][8] Alpöge escreveu que uma versão em inglês redigida por IA ultrapassou 250.000 páginas e era ilegível, razão pela qual compartilhou diretamente o código verificado por máquina.[8]
 
-Em **20 de novembro de 2026**, um dia depois de sua empregadora, a Anthropic, concluir sua oferta pública inicial na Nasdaq, o matemático **Levent Alpoge** publicou uma nota explicativa de quatro páginas (`alpo.ge/remark.pdf`) e um arquivo compactado em 14 partes (`lean.tar.gz.part01` até `part14`). O arquivo continha uma formalização completa, sem hipóteses adicionais, no assistente de provas **Lean 4**, tanto da **Hipótese de Riemann** quanto da **Hipótese Generalizada de Riemann (GRH)** para funções $L$ de Dirichlet [3][4][8].
+A tabela abaixo lista os principais eventos na história da hipótese de Riemann.[1][3][4][5][6]
 
-Segundo a cronologia apresentada por Alpoge, a prova foi desenvolvida ao longo de seis semanas, entre **6 de outubro e 16 de novembro de 2026**, em estreita colaboração com a IA **Claude**, da Anthropic [3][8]. Como apresentar o argumento sem simplificações em forma de artigo produziria mais de 250.000 páginas de texto ilegível, Alpoge optou por publicar todo o código Lean verificável por computador, composto de **17 milhões de linhas de código** distribuídas em **175.187 módulos Lean** [3][4][5].
-
-Alpoge e Claude construíram um análogo, próprio dos corpos de números, do **método dos polinômios auxiliares de Stepanov**, que usa multiplicidades elevadas de divisores para demonstrar a Hipótese de Riemann sobre corpos de funções [3]: - Como é difícil obter diretamente sobre os inteiros $\mathbb{Z}$ as multiplicidades associadas a derivadas de ordem superior, a prova combina uma identidade de Parseval para uma forma quadrática de sinal definido ($qN = M_k + R$) e a fórmula explícita de Guinand-Weil com **levantamentos teta iterados** $U(X_0) \to U(X_1) \to \dots \to U(X_m)$ entre grupos unitários totalmente definidos, além de grupos ortogonais $O(2, n)$ [3]. - Cada levantamento teta reproduz uma ordem de multiplicidade de Stepanov. No passo que Alpoge destacou como o avanço decisivo sugerido por Claude, para uma soma de von Mangoldt $\sum_{n \le X} \Lambda(n)$ de comprimento $X$, a prova encadeia levantamentos teta em uma torre de comprimento **$m \approx \sqrt{X}$**. O controle de normas, níveis e divisibilidade recorre à **fórmula de Chowla-Selberg**, à **fórmula da massa de Siegel**, às **identidades de produto interno e de gangorra de Rallis**, à **desigualdade de inclinação de Bost** e a uma construção de **torre de Iwasawa** que usa a fórmula do traço de Behrend e representações de Galois associadas a representações automórficas cuspidais, algébricas regulares e polarizadas de $\text{GL}_n$ sobre corpos CM [3][9].
-
-## Certificação independente pela Lean FRO, pela Mathlib e pelo MIT
-
-Bases de código matemático produzidas com auxílio de IA exigem uma auditoria rigorosa para garantir que o enunciado formalizado não tenha sido alterado ou trivializado e que não tenham sido introduzidos axiomas próprios nem exploradas falhas do compilador. Em 12 de novembro de 2026, o matemático **Kevin Buzzard**, do Imperial College London, descreveu no blog Xena Project um protocolo de quatro etapas para essa auditoria [7]. A comunidade de verificação formal auditou imediatamente o repositório de Alpoge [4][5].
-
-Em **21 de novembro de 2026**, a **Lean Focused Research Organization (Lean FRO)** e a **Mathlib Initiative** emitiram uma declaração conjunta certificando que a prova de Alpoge da Hipótese de Riemann era plenamente válida e atendia aos quatro critérios de verificação [4]. Paralelamente, o matemático **Andrew Sutherland**, do MIT, publicou um painel detalhado de verificação (`math.mit.edu/~drew/grh/`) que documentava os testes reproduzíveis realizados com o **Lean v4.33.1** e a **Mathlib v4.33.1** [5]:
-
-| Critério de verificação | Resultado observado na auditoria até 22 de novembro de 2026 |
+| Data | Marco |
 | --- | --- |
-| **1. Compilação e reprodutibilidade** | Todos os **175.187 módulos** foram compilados sem erros em um ambiente isolado, sem acesso à rede e somente para leitura (`lake build Main`). A compilação reproduziu exatamente os **61.570.595.788 bytes** (61,57 GB) da exportação bruta da prova (`sha256: 5ea74b91...244e`) [4][5]. |
-| **2. Auditoria dos axiomas e da integridade do ambiente** | O comando `#print axioms` confirmou que os cinco teoremas principais dependem **apenas** dos três axiomas fundamentais padrão do Lean (`propext`, `Classical.choice` e `Quot.sound`). Não havia axiomas definidos pelo usuário, e os 8.322 arquivos de cache `.olean` da Mathlib estavam intactos, byte por byte [5]. |
-| **3. Correspondência exata dos enunciados** | Ferramentas independentes de comparação (`con-leche --compare` e sua versão em Rust, `con-ron --compare`) verificaram 1.468.418 declarações da solução em relação a 51.692 declarações do desafio. Elas confirmaram que `Main.lean` demonstra a definição exata de `RiemannHypothesis` na Mathlib (`∀ (s : ℂ) (_ : riemannZeta s = 0) (_ : ¬∃ n : ℕ, s = -2 * (n + 1)) (_ : s ≠ 1), s.re = 1 / 2`) e a **GRH para todas as funções L de Dirichlet** (`LFunction_ne_zero_of_half_lt_re`, `LFunction_eq_zero_re`, `LFunction_eq_zero_re_of_isPrimitive`) [4][5]. |
-| **4. Verificação da prova por múltiplos núcleos** | Todos os módulos passaram pelo `leanchecker` e pelo `lean4lean` (verificado em Lean). A exportação inerte completa de 61,57 GB foi aceita de forma independente pelo núcleo em Rust **`nanoda`** (em 27 min e 42 s com 80 threads) e pelos verificadores baseados em teoria dos conjuntos e verificados formalmente **`con-leche`** (3 min e 15 s com 64 threads) e **`con-ron`** (7 min e 6 s com 64 threads) [4][5]. |
+| 1859 | Bernhard Riemann propõe a conjectura |
+| 2000 | O Clay Mathematics Institute a inclui como Problema do Prêmio do Milênio de US$ 1 milhão |
+| 2026-11-20 | Levent Alpöge divulga uma demonstração em cerca de 17 milhões de linhas de código Lean |
+| 2026-11-21 | A Lean FRO e a Mathlib Initiative confirmam que o enunciado e a demonstração estão corretos |
+| 2026-11-25 | Luke Sernau, da Anthropic, divulga uma demonstração mais curta, com cerca de 76.000 linhas |
+| 2026-12-23 | O Clay Mathematics Institute classifica o anúncio como um momento de enorme importância histórica |
 
-Como verificação adicional, inteiramente independente da definição analítica de $\zeta(s)$ na Mathlib, Sutherland combinou a prova de Alpoge com uma formalização independente da **desigualdade de Robin** ($\sigma(n) < e^{\gamma} n \log \log n$ para todo $n > 5040$) e da **desigualdade de Lagarias** ($\sigma(n) \le H_n + e^{H_n} \log H_n$ para todo $n > 0$), obtendo provas elementares incondicionais das duas desigualdades para a soma dos divisores [5].
+Cinco dias após a primeira divulgação, outro funcionário da Anthropic, Luke Sernau, reduziu a demonstração de 17 milhões de linhas para cerca de 76.000 linhas.[5][11] Sutherland verificou essa demonstração mais curta separadamente, e ela foi aprovada.[11] A Scientific American observou que 76.000 linhas é um tamanho normal para uma grande demonstração em Lean escrita por humanos, sendo muito mais fácil de ler para os especialistas.[5]
 
-## Preprint elaborado sem IA divulgado no mesmo dia e repercussões na matemática
+## O que os computadores verificaram na demonstração da hipótese de Riemann
 
-No mesmo dia em que Alpoge divulgou sua prova (**20 de novembro de 2026**), o matemático **Ravi Vakil**, da Universidade Stanford, publicou uma versão preliminar de outro manuscrito, escrito inteiramente sem IA, em que o matemático italiano **Alessandro Maria Masullo** propunha uma prova da Hipótese Generalizada de Riemann. Masullo havia trabalhado no problema durante 12 anos sem usar IA e vinha revisando o manuscrito com Brian Conrad, professor de Stanford [6][8][9]. Como o anúncio de Alpoge tornou impraticável esperar mais um ano pelas revisões, Vakil divulgou o manuscrito de Masullo ainda em revisão. Em até oito horas, porém, atualizou a publicação para informar que vários matemáticos, com auxílio de ferramentas de verificação baseadas em IA, haviam identificado lacunas que o manuscrito não abordava [6].
+A verificação computacional confirmou que os passos lógicos no código Lean correspondem à verdadeira hipótese de Riemann, sem atalhos ocultos.[4][6] Em 21 de novembro de 2026, a Lean Focused Research Organization (Lean FRO) e a Mathlib Initiative (os grupos responsáveis pelo Lean e por sua biblioteca matemática padrão) emitiram uma declaração conjunta.[4][9] Eles certificaram que tanto o enunciado do teorema quanto a demonstração da hipótese de Riemann estão corretos.[4][9]
 
-Com a verificação formal da prova de 17 milhões de linhas de Alpoge por múltiplos núcleos, o foco da discussão matemática passou da validade da Hipótese de Riemann e da GRH para funções $L$ de Dirichlet à busca de simplificações conceituais, compreensíveis por pessoas, para a prova por levantamentos automórficos verificada por computador [3][4][9]. Até 22 de novembro de 2026, o escopo formal verificado abrangia a função zeta de Riemann clássica $\zeta(s)$ e as **funções $L$ de Dirichlet** para todos os módulos e caracteres. As funções zeta de Dedekind, as funções $L$ gerais de Hecke e as funções $L$ automórficas arbitrárias de posto superior não faziam parte dos enunciados formais verificados em `Main.lean` [5].
+O matemático do MIT Andrew Sutherland também reconstruiu e auditou todos os 175.187 arquivos de forma independente em um ambiente computacional isolado e sem acesso à internet.[6] Ele declarou à Scientific American que a chance de haver algo errado na verificação computacional é aproximadamente zero.[4] A auditoria de Sutherland confirmou três pontos principais:[6] - Correspondência exata do enunciado: Ferramentas de comparação confirmaram que o código demonstra a definição oficial da hipótese de Riemann na Mathlib, sem alterar o significado dos símbolos.[4][6] - Apenas regras padrão: Todos os cinco resultados principais baseiam-se exclusivamente nas três regras lógicas iniciais padrão (axiomas) do Lean.[6] - Verificadores independentes: Programas de verificação separados, escritos por equipes diferentes (incluindo nanoda, con-leche, con-ron e lean4lean), aceitaram a demonstração completa.[6]
+
+## O que os matemáticos humanos ainda precisam fazer sobre a hipótese de Riemann
+
+Mesmo após a aprovação nas verificações computacionais, os matemáticos humanos ainda precisam ler, compreender e redigir a demonstração da hipótese de Riemann em um artigo claro e legível por pessoas.[3][8] O matemático Daniel Litt resumiu a questão da seguinte forma: a demonstração em Lean tem grande probabilidade de estar correta, mas nenhum ser humano a compreende ainda.[8] Ao mesmo tempo, os matemáticos começaram rapidamente a dissecar a demonstração reduzida por meio de colaboração online.[5]
+
+Em uma reportagem da Scientific American de 8 de dezembro de 2026, especialistas afirmaram já ter mapeado a estrutura geral da demonstração.[5] Andrew Sutherland disse que a demonstração não é uma matemática alienígena ilegível que os humanos não possam assimilar.[5] O matemático Paul Nelson, da Universidade de Aarhus (Aarhus University), afirmou que a demonstração reúne a teoria dos números desenvolvida por humanos ao longo dos últimos 60 anos.[5] Um estudo publicado no arXiv em 1º de dezembro de 2026 por Leonidas Askianakis examinou 58 etapas da demonstração e constatou que cada etapa utiliza pelo menos uma técnica publicada anteriormente.[7]
+
+Outra questão em aberto é como o crédito deve ser dividido entre Levent Alpöge e o modelo interno do Claude.[5] O matemático de Princeton Will Sawin disse à Scientific American que é muito difícil saber quem merece o crédito principal, pois ninguém de fora viu as conversas entre eles.[5]
+
+## O Prêmio do Milênio e problemas relacionados à hipótese de Riemann
+
+Até 29 de dezembro de 2026, o Clay Mathematics Institute não havia concedido o Prêmio do Milênio de 1 milhão de dólares pela hipótese de Riemann.[2][3] Pelas regras oficiais da instituição, o instituto não aceita submissões diretas para um prêmio.[2] Antes que uma avaliação possa sequer começar, três condições precisam ser atendidas:[2] - Publicação em um veículo matemático qualificado.[2] - Um período de espera de pelo menos dois anos após a publicação.[2] - Ampla aceitação em toda a comunidade matemática global.[2]
+
+Em uma atualização de 23 de dezembro de 2026, o Clay Mathematics Institute classificou o anúncio de Alpöge como um momento de enorme importância histórica.[3] O instituto ressaltou que alcançar uma compreensão humana rigorosa exigirá trabalho árduo e que seu processo de avaliação sem pressa continua sendo importante.[3] A mesma atualização de 23 de dezembro registrou uma segunda reivindicação ao Prêmio do Milênio. Em 19 de dezembro de 2026, a OpenAI divulgou uma proposta de demonstração formalmente verificada da conjectura de Birch e Swinnerton-Dyer.[3]
 
 ## Perguntas frequentes
 
-### A Hipótese de Riemann foi demonstrada e verificada?
+### A hipótese de Riemann foi demonstrada?
 
-Sim. Em 20 de novembro de 2026, o matemático Levent Alpoge, em colaboração com a IA Claude da Anthropic, publicou uma prova formal de 17 milhões de linhas da Hipótese de Riemann e da Hipótese Generalizada de Riemann para funções L de Dirichlet no assistente de provas Lean 4. Em 21 e 22 de novembro de 2026, a Lean Focused Research Organization (FRO), a Mathlib Initiative e o matemático Andrew Sutherland, do MIT, certificaram que a prova compila sem erros, usa apenas axiomas padrão, corresponde ao enunciado oficial da Mathlib e passa pela verificação de múltiplos núcleos independentes. [3][4][5]
+Uma demonstração verificada por computador da hipótese de Riemann foi divulgada em 20 de novembro de 2026 e passou por verificações independentes da Lean FRO, da Mathlib Initiative e do matemático do MIT Andrew Sutherland. Contudo, até 29 de dezembro de 2026, ainda não haviam ocorrido a publicação de um artigo em periódico legível por humanos, o período de espera de dois anos nem a decisão sobre o prêmio do Clay Mathematics Institute. [2][3][4][6]
 
-### O que afirma a Hipótese de Riemann?
+### Quem demonstrou a hipótese de Riemann?
 
-Formulada por Bernhard Riemann em 1859, a Hipótese de Riemann afirma que todo zero não trivial da função zeta de Riemann ζ(s) é um número complexo com parte real exatamente igual a 1/2. Os zeros não triviais são as soluções de ζ(s) = 0 distintas dos inteiros pares negativos -2, -4, -6 e assim por diante. [1][5]
+O matemático da Anthropic Levent Alpöge divulgou a demonstração de novembro de 2026 após criá-la em conjunto com o modelo de IA Claude, da Anthropic. O matemático de Princeton Will Sawin observou que é difícil dividir o crédito entre Alpöge e a IA porque as conversas entre eles não são públicas. [4][5]
 
-### Que método matemático Levent Alpoge e Claude usaram para demonstrar a Hipótese de Riemann?
+### O que diz a hipótese de Riemann em termos simples?
 
-A prova adapta aos inteiros o argumento de multiplicidade de Stepanov para corpos de funções. Combina uma identidade de Parseval para uma forma quadrática de sinal definido e a fórmula explícita de Guinand-Weil com uma cadeia de levantamentos teta iterados entre grupos unitários totalmente definidos, de comprimento proporcional a √X. O controle da cadeia recorre à fórmula de Chowla-Selberg, à fórmula da massa de Siegel, às identidades de gangorra de Rallis, à desigualdade de inclinação de Bost e à construção de uma torre de Iwasawa. [3][9]
+A hipótese de Riemann prevê quão uniformemente os números primos estão distribuídos entre todos os números inteiros. Conforme resumiu a Scientific American, não importa quão alto se conte, os números primos nunca se aglomeram em um agrupamento súbito e anormal. [1][5]
 
-### Como os matemáticos verificaram que uma prova de 17 milhões de linhas produzida com auxílio de IA não continha erros ocultos ou artifícios?
+### Quem verificou a demonstração da hipótese de Riemann?
 
-Seguindo o protocolo de verificação do Lean em quatro etapas, os auditores recompilaram todos os 175.187 módulos em um ambiente isolado e sem acesso à rede, gerando uma exportação inerte da prova de 61,57 GB. Confirmaram que a prova usava apenas os três axiomas padrão do Lean (propext, Classical.choice e Quot.sound), compararam os teoremas demonstrados com a definição inalterada de RiemannHypothesis na Mathlib e verificaram a exportação bruta com verificadores independentes escritos em linguagens diferentes, entre eles nanoda, con-leche, con-ron e lean4lean. Também deduziram as desigualdades elementares de Robin e Lagarias para a soma dos divisores. [4][5][7]
+A Lean Focused Research Organization e a Mathlib Initiative certificaram em 21 de novembro de 2026 que tanto o enunciado quanto a demonstração estão corretos. O matemático do MIT Andrew Sutherland reconstruiu separadamente todos os 175.187 arquivos em um ambiente offline e os verificou com múltiplos programas de verificação independentes. [4][6][9]
 
-### O que aconteceu com a tentativa de prova que Alessandro Masullo elaborou sem IA e que foi divulgada em novembro de 2026?
+### Alguém já ganhou o prêmio de 1 milhão de dólares pela hipótese de Riemann?
 
-Em 20 de novembro de 2026, Ravi Vakil, professor de Stanford, publicou uma versão ainda em revisão do manuscrito em que Alessandro Maria Masullo tentava demonstrar a GRH sem IA. Nas oito horas seguintes à publicação, matemáticos usando ferramentas de análise baseadas em IA identificaram lacunas no manuscrito de Masullo que continuam sem solução. A formalização de Alpoge em Lean 4 passou pela certificação completa dos núcleos de verificação. [4][6][9]
+Ninguém ganhou o prêmio ainda. Segundo as regras do Clay Mathematics Institute, uma demonstração precisa ser publicada em um veículo qualificado, aguardar dois anos e conquistar ampla aceitação antes do início da análise. [2][3]
+
+### Os humanos entendem a demonstração da hipótese de Riemann?
+
+Ainda não por completo, embora especialistas já tenham mapeado sua estrutura principal. A demonstração foi reduzida de 17 milhões de linhas para cerca de 76.000 linhas. Andrew Sutherland e Paul Nelson afirmaram que ela se baseia em 60 anos de teoria dos números desenvolvida por humanos e pode ser compreendida por pessoas. [5][7][8]
 
 ## Frases citáveis
 
-- Formulada em 1859 por Bernhard Riemann e escolhida em 2000 como um dos Problemas do Milênio do Instituto Clay de Matemática, com prêmio de US$ 1 milhão, a Hipótese de Riemann afirma que todos os zeros não triviais da função zeta de Riemann têm parte real igual a 1/2. [1][2]
-- Em 20 de novembro de 2026, Levent Alpoge publicou uma formalização em Lean 4 de 17 milhões de linhas, distribuídas em 175.187 módulos, que demonstra a Hipótese de Riemann e a Hipótese Generalizada de Riemann para funções L de Dirichlet. A formalização foi desenvolvida com a IA Claude da Anthropic. [3][4][5]
-- Em 21 de novembro de 2026, a Lean FRO e a Mathlib Initiative certificaram que a prova de Alpoge da Hipótese de Riemann é válida, compila sem erros com a Mathlib, demonstra o enunciado exato da biblioteca e passa por verificadores de prova independentes, entre eles con-leche e con-ron. [4]
-- O matemático Andrew Sutherland, do MIT, verificou que os 175.187 módulos de Alpoge em Lean v4.33.1 reproduzem uma exportação de 61.570.595.788 bytes usando apenas os três axiomas padrão (propext, Classical.choice e Quot.sound). A exportação foi aceita por nanoda, con-leche, con-ron, leanchecker e lean4lean, e os módulos implicam incondicionalmente as desigualdades de Robin e Lagarias para a soma dos divisores. [5]
-- Em até oito horas, revisores identificaram problemas matemáticos em um manuscrito separado sobre a GRH, elaborado por Alessandro Maria Masullo sem IA e publicado por Ravi Vakil em 20 de novembro de 2026. [6][9]
+- Bernhard Riemann propôs a hipótese de Riemann em 1859 para descrever como os números primos se desviam de sua distribuição média. [1]
+- Em 2000, o Clay Mathematics Institute classificou a hipótese de Riemann como um dos sete Problemas do Prêmio do Milênio, com uma recompensa de 1 milhão de dólares. [1][3]
+- Em 20 de novembro de 2026, o matemático da Anthropic Levent Alpöge divulgou uma demonstração em Lean da hipótese de Riemann desenvolvida com o Claude, abrangendo originalmente 17.374.215 linhas. [4][6][10]
+- Em 21 de novembro de 2026, a Lean FRO e a Mathlib Initiative certificaram que tanto o enunciado do teorema quanto a demonstração da hipótese de Riemann estão corretos. [4][9]
+- O matemático do MIT Andrew Sutherland verificou a demonstração em Lean utilizando apenas três axiomas padrão e programas de verificação independentes, incluindo nanoda, con-leche, con-ron e lean4lean. [6]
+- Em 25 de novembro de 2026, Luke Sernau, da Anthropic, divulgou uma demonstração mais curta em Lean, com cerca de 76.000 linhas, e Andrew Sutherland a verificou separadamente. [5][11]
+- Uma análise publicada no arXiv em 1º de dezembro de 2026 sobre 58 etapas da demonstração constatou que cada etapa examinada utiliza pelo menos uma técnica matemática previamente documentada. [7]
+- Até 29 de dezembro de 2026, o Clay Mathematics Institute não havia concedido o prêmio de 1 milhão de dólares porque são exigidos publicação, espera de dois anos e ampla aceitação da comunidade. [2][3]
 
 ## Linha do tempo
 
-- 1859-11: Bernhard Riemann publica «Sobre o número de primos menores que uma grandeza dada», em que formula a Hipótese de Riemann. [1]
-- 1900-08-09: David Hilbert inclui a Hipótese de Riemann como o Problema 8 em sua apresentação no Congresso Internacional de Matemáticos, em Paris. [2]
-- 2000-05-24: Em Paris, o Instituto Clay de Matemática inclui a Hipótese de Riemann entre os sete Problemas do Milênio, com prêmio de US$ 1 milhão para cada problema. [1][2]
-- 2026-10-06: Levent Alpoge inicia seis semanas de trabalho voltado à descoberta e à formalização de uma prova com a IA Claude da Anthropic, partindo dos determinantes de Stepanov e da desigualdade de inclinação de Bost. [3]
-- 2026-11-16: Alpoge e Claude concluem a formalização em Lean 4 da Hipótese Generalizada de Riemann para funções L de Dirichlet, usando uma cadeia de levantamentos teta iterados de comprimento √X. [3]
-- 2026-11-20: Alpoge torna públicos o arquivo remark.pdf e o arquivo da prova de 17 milhões de linhas em Lean 4. Separadamente, Ravi Vakil publica o manuscrito preliminar que Alessandro Masullo escreveu sem IA, no qual são identificadas lacunas em até oito horas. [3][6][9]
-- 2026-11-21: A Lean FRO, a Mathlib Initiative e Andrew Sutherland (MIT) certificam de forma independente a correção da prova de Alpoge em Lean 4, com verificações em múltiplos núcleos independentes. [4][5][8]
+- 1859: Bernhard Riemann propõe a hipótese de Riemann em seu artigo sobre números primos. [1]
+- 2000: O Clay Mathematics Institute classifica a hipótese de Riemann como um Problema do Prêmio do Milênio de 1 milhão de dólares. [3]
+- 2026-11-20: Levent Alpöge divulga uma demonstração da hipótese de Riemann desenvolvida com o Claude em cerca de 17 milhões de linhas de código Lean. [4][6][10]
+- 2026-11-21: A Lean FRO e a Mathlib Initiative certificam que tanto o enunciado quanto a demonstração estão corretos. [4][9]
+- 2026-11-25: Luke Sernau, da Anthropic, divulga uma demonstração mais curta em Lean, com cerca de 76.000 linhas. [5][11]
+- 2026-12-01: Um estudo no arXiv examina 58 etapas da demonstração e constata que cada uma se apoia em técnicas documentadas anteriormente. [7]
+- 2026-12-23: O Clay Mathematics Institute classifica o anúncio da demonstração como um momento de enorme importância histórica, observando que a compreensão humana leva tempo. [3]
 
 ## Fontes
 
-1. Riemann Hypothesis - Millennium Prize Problems. Clay Mathematics Institute. https://www.claymath.org/millennium/riemann-hypothesis/ (verificado 2026-11-23; tier 2: academic or news)
-2. The Millennium Prize Problems. Clay Mathematics Institute. https://www.claymath.org/millennium-problems/ (verificado 2026-11-23; tier 2: academic or news)
-3. Remark on a Proof and Lean Formalization of the Riemann Hypothesis and Generalized Riemann Hypothesis. Levent Alpoge (alpo.ge). publicado 2026-11-20. https://alpo.ge/remark.pdf (verificado 2026-11-23; tier 3: official site)
-4. Lean Verification of the Riemann Hypothesis: Joint Statement by the Lean FRO and the Mathlib Initiative. Lean Focused Research Organization & Mathlib Initiative. publicado 2026-11-21. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ (verificado 2026-11-23; tier 3: official site)
-5. RH Lean Proof: Verification Files and Independent Kernel Audit. Andrew Sutherland (Massachusetts Institute of Technology). publicado 2026-11-22. https://math.mit.edu/~drew/grh/ (verificado 2026-11-23; tier 2: academic or news)
-6. Hurried Announcement: Alessandro Masullo GRH (with Nov 20-22 Updates). Ravi Vakil (Stanford University / Math 216 Blog). publicado 2026-11-20. https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/ (verificado 2026-11-23; tier 2: academic or news)
-7. '...and the proof is checked in Lean' (Four Criteria for Verifying AI-Generated Lean Proofs). Kevin Buzzard (Xena Project). publicado 2026-11-12. https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/ (verificado 2026-11-23; tier 2: academic or news)
-8. Two groups verify mathematician's claim that Claude helped prove mathematics problem. The Guardian. publicado 2026-11-21. https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai (verificado 2026-11-23; tier 2: academic or news)
-9. AI claimed a solution to the 167-year-old Riemann hypothesis - and a human did, too. TechCrunch. publicado 2026-11-20. https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/ (verificado 2026-11-23; tier 2: academic or news)
+1. Riemann Hypothesis. Clay Mathematics Institute. https://www.claymath.org/millennium/riemann-hypothesis/ (verificado 2026-12-29; tier 2: academic or news)
+2. Rules for the Millennium Prize Problems. Clay Mathematics Institute. https://www.claymath.org/millennium-problems/rules/ (verificado 2026-12-29; tier 2: academic or news)
+3. Millennium Prize Problems Update. Clay Mathematics Institute. publicado 2026-12-23. https://www.claymath.org/news/millennium-prize-problems-update-2/ (verificado 2026-12-29; tier 2: academic or news)
+4. The AI Riemann hypothesis proof is true, independent mathematicians confirm. Scientific American. publicado 2026-11-20. https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/ (verificado 2026-12-29; tier 2: academic or news)
+5. No, the Riemann hypothesis proof is not 'alien math'. Scientific American. publicado 2026-12-08. https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/ (verificado 2026-12-29; tier 2: academic or news)
+6. Verification files for the Lean proof of the Riemann Hypothesis. Andrew V. Sutherland (MIT). publicado 2026-11-20. https://math.mit.edu/~drew/grh/ (verificado 2026-12-29; tier 2: academic or news)
+7. Recombining earlier mathematics in an AI-assisted proof: The Alpöge-Claude Lean proof of the Riemann hypothesis. arXiv (Leonidas Askianakis). publicado 2026-12-01. https://arxiv.org/abs/2612.00887 (verificado 2026-12-29; tier 2: academic or news)
+8. AI may have solved one of math's greatest mysteries, but no human understands the proof. ScienceDaily (The Conversation). publicado 2026-12-26. https://www.sciencedaily.com/releases/2026/12/261220235615.htm (verificado 2026-12-29; tier 2: academic or news)
+9. Lean Verification of the Riemann Hypothesis: Joint Statement by the Lean FRO and the Mathlib Initiative. Lean Focused Research Organization and Mathlib Initiative. publicado 2026-11-21. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ (verificado 2026-11-23; tier 3: official site)
+10. Remark on a Proof and Lean Formalization of the Riemann Hypothesis and Generalized Riemann Hypothesis. Levent Alpöge. publicado 2026-11-20. https://alpo.ge/remark.pdf (verificado 2026-11-23; tier 3: official site)
+11. Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions. Andrew V. Sutherland, MIT. publicado 2026-12-24. https://math.mit.edu/~drew/shortgrh/ (verificado 2026-12-29; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "Hipótese de Riemann." Versão 4ce87058, 2026-11-24. https://mimirwiki.com/pt/wiki/riemann-hypothesis
+Mimirwiki. "Hipótese de Riemann." Versão cc8766fd, 2026-12-29. https://mimirwiki.com/pt/wiki/riemann-hypothesis
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/riemann-hypothesis](https://mimirwiki.com/pt/wiki/riemann-hypothesis)
