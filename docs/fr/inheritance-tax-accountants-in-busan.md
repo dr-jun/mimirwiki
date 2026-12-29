@@ -4,7 +4,7 @@ subtitle: "Profils publics, honoraires, services aux héritiers résidant à l'�
 canonical_url: https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-busan
 language: fr
 page_class: anchor
-revision_sha256: 947107a8a5f0c9e28286e893df02752bd1a2e0af8be43744c04d621c977e73c4
+revision_sha256: e623c206332cb18e278a606780e0e2b3579eb7800099d76e1779eca264f19f7b
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 29
@@ -106,7 +106,7 @@ Les principales règles légales issues du Service national des impôts de Coré
 - **Délai de déclaration et de paiement (Loi sur l'impôt sur les successions et les donations, art. 67)** : dans les **6 mois** suivant la fin du mois d'ouverture de la succession, ou **9 mois** si le défunt ou un héritier a une adresse à l'étranger. La page du NTS relative aux délais énumère les formulaires annexes requis (déclaration principale et annexes 1-4).[1][3]
 - **Bureau fiscal compétent (art. 6)** : dépôt auprès du bureau fiscal couvrant le domicile du défunt ; si la succession s'ouvre à l'étranger, dépôt au lieu où se situe le principal actif successoral en Corée (ou au domicile de l'héritier principal en cas d'incertitude).[2][3]
 - **Crédit d'impôt de 3 % pour dépôt dans les délais (art. 69)** : le dépôt dans le délai légal ouvre droit à un crédit de **3 %** sur l'impôt calculé (après certaines exclusions et reports prévus par la loi). Les déclarations tardives ou insuffisantes font perdre ce crédit et entraînent des pénalités.[2][3]
-- **Vérification de l'inscription (Loi sur les experts-comptables fiscaux, art. 2, 6, 16-4 et 17)** : les experts-comptables fiscaux et les sociétés fiscales doivent être inscrits au registre du ministère de l'Économie et des Finances (재정경제부) (nom, dénomination et adresse du cabinet, qualité éventuelle d'ancien fonctionnaire, numéro de licence) ; toute sanction disciplinaire est publiée par l'association affiliée pendant au moins 3 mois. Utilisez le menu **Trouver un expert-comptable fiscal (세무사 찾기)** sur la page d'accueil de la **KACPTA (`kacpta.or.kr`)**.[4][5]
+- **Vérification de l'inscription (Loi sur les experts-comptables fiscaux, art. 2, 6, 16-4 et 17)** : les experts-comptables fiscaux et les sociétés fiscales doivent être inscrits au registre du ministère des Finances et de l'Économie (재정경제부) (nom, dénomination et adresse du cabinet, qualité éventuelle d'ancien fonctionnaire, numéro de licence) ; toute sanction disciplinaire est publiée par l'association affiliée pendant au moins 3 mois. Utilisez le menu **Trouver un expert-comptable fiscal (세무사 찾기)** sur la page d'accueil de la **KACPTA (`kacpta.or.kr`)**.[4][5]
 
 ## Questions fréquentes
 
@@ -128,7 +128,7 @@ En vertu de l'article 67 de la Loi sur l'impôt sur les successions et les donat
 
 ### Quel bureau fiscal reçoit la déclaration et comment vérifier l'inscription d'un expert-comptable fiscal ?
 
-La déclaration est transmise au bureau fiscal couvrant le domicile du défunt (ou le principal actif situé en Corée si la succession s'ouvre à l'étranger). Les experts-comptables fiscaux doivent être inscrits au registre du ministère de l'Économie et des Finances (재정경제부) en vertu de l'article 6 de la Loi sur les experts-comptables fiscaux et peuvent être recherchés via le menu Trouver un expert-comptable fiscal (세무사 찾기) sur KACPTA (kacpta.or.kr). [2][3][4][5]
+La déclaration est transmise au bureau fiscal couvrant le domicile du défunt (ou le principal actif situé en Corée si la succession s'ouvre à l'étranger). Les experts-comptables fiscaux doivent être inscrits au registre du ministère des Finances et de l'Économie (재정경제부) en vertu de l'article 6 de la Loi sur les experts-comptables fiscaux et peuvent être recherchés via le menu Trouver un expert-comptable fiscal (세무사 찾기) sur KACPTA (kacpta.or.kr). [2][3][4][5]
 
 ## Phrases citables
 
@@ -139,7 +139,7 @@ La déclaration est transmise au bureau fiscal couvrant le domicile du défunt (
 - Le délai de déclaration de droits de succession en Corée du Sud est de 6 mois à compter de la fin du mois du décès, ou 9 mois si le défunt ou un héritier a une adresse à l'étranger (article 67). [1][3]
 - Le dépôt dans les délais d'une déclaration de droits de succession ouvre droit à un crédit d'impôt de 3 % (article 69, Loi sur l'impôt sur les successions et les donations). [2][3]
 - Les déclarations de droits de succession sont déposées auprès du bureau fiscal du domicile du défunt, ou du lieu où se trouve le principal actif successoral en Corée en cas d'ouverture à l'étranger (article 6). [2][3]
-- En vertu des articles 6 et 16-4 de la Loi sur les experts-comptables fiscaux, les experts-comptables fiscaux et les sociétés fiscales sont inscrits au registre du ministère de l'Économie et des Finances (재정경제부) ; la vérification est accessible via KACPTA (kacpta.or.kr). [4][5]
+- En vertu des articles 6 et 16-4 de la Loi sur les experts-comptables fiscaux, les experts-comptables fiscaux et les sociétés fiscales sont inscrits au registre du ministère des Finances et de l'Économie (재정경제부) ; la vérification est accessible via KACPTA (kacpta.or.kr). [4][5]
 
 ## Sources
 
@@ -177,7 +177,7 @@ La déclaration est transmise au bureau fiscal couvrant le domicile du défunt (
 
 ## Citer cette page
 
-Mimirwiki. "Experts-comptables fiscaux à Busan chargés des déclarations de droits de succession." Version 947107a8, 2026-12-25. https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "Experts-comptables fiscaux à Busan chargés des déclarations de droits de succession." Version e623c206, 2026-12-25. https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-busan)

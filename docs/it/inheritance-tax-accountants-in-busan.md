@@ -4,7 +4,7 @@ subtitle: "Profili pubblici, tariffe, servizi per eredi residenti all'estero e r
 canonical_url: https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-busan
 language: it
 page_class: anchor
-revision_sha256: 8e858256d1115c4f964eeb5a591618bb9a5bc140a3c144f9ffaa73174a523d18
+revision_sha256: 91253e2abc6b6afe3f31df59fac403cce5a35b8fd59d470ae4b38fe7602c70aa
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 29
@@ -106,7 +106,7 @@ Le principali norme del Servizio Fiscale Nazionale sudcoreano (NTS) e della legi
 - **Scadenza di presentazione e versamento (Legge sull'imposta di successione e donazione, art. 67)**: Entro **6 mesi** dalla fine del mese in cui si apre la successione, oppure **9 mesi** se il defunto o un erede ha un indirizzo all'estero. La pagina sulle scadenze del NTS elenca gli allegati richiesti (dichiarazione base e prospetti 1-4).[1][3]
 - **Ufficio fiscale competente (art. 6)**: La dichiarazione si presenta all'ufficio competente per il domicilio del defunto; se la successione si apre all'estero, va presentata nel luogo in cui si trova il principale bene ereditario in Corea (oppure al domicilio dell'erede principale se non determinabile).[2][3]
 - **Credito del 3% per presentazione puntuale (art. 69)**: Presentare entro il termine legale attribuisce un credito del **3%** sull'imposta calcolata (al netto di specifiche esclusioni o differimenti). Le dichiarazioni tardive o infedeli perdono questo credito e comportano sanzioni.[2][3]
-- **Verifica della registrazione (Legge sui consulenti fiscali certificati, art. 2, 6, 16-4, 17)**: I consulenti fiscali certificati e le società fiscali devono iscriversi al registro del Ministero dell'Economia e delle Finanze (재정경제부) con nome, denominazione e indirizzo dello studio, eventuale status di ex funzionario pubblico e numero di licenza; eventuali provvedimenti disciplinari sono pubblicati dall'associazione di appartenenza per almeno 3 mesi. Utilizzare il menu **«Find a Tax Accountant» (세무사 찾기)** sulla pagina iniziale di **KACPTA (`kacpta.or.kr`)**.[4][5]
+- **Verifica della registrazione (Legge sui consulenti fiscali certificati, art. 2, 6, 16-4, 17)**: I consulenti fiscali certificati e le società fiscali devono iscriversi al registro del Ministero delle Finanze e dell'Economia (재정경제부) con nome, denominazione e indirizzo dello studio, eventuale status di ex funzionario pubblico e numero di licenza; eventuali provvedimenti disciplinari sono pubblicati dall'associazione di appartenenza per almeno 3 mesi. Utilizzare il menu **«Find a Tax Accountant» (세무사 찾기)** sulla pagina iniziale di **KACPTA (`kacpta.or.kr`)**.[4][5]
 
 ## Domande frequenti
 
@@ -128,7 +128,7 @@ Ai sensi dell'art. 67 della Legge sull'imposta di successione e donazione, la di
 
 ### A quale ufficio fiscale va presentata la dichiarazione e come verificare l'iscrizione del consulente?
 
-La dichiarazione va indirizzata all'ufficio fiscale competente per il domicilio del defunto (oppure al luogo del principale bene in Corea se la successione si apre all'estero). I consulenti fiscali devono iscriversi al registro del Ministero dell'Economia e delle Finanze (재정경제부) ai sensi dell'art. 6 della Legge sui consulenti fiscali certificati e sono verificabili tramite il menu «Find a Tax Accountant» (세무사 찾기) su KACPTA (kacpta.or.kr). [2][3][4][5]
+La dichiarazione va indirizzata all'ufficio fiscale competente per il domicilio del defunto (oppure al luogo del principale bene in Corea se la successione si apre all'estero). I consulenti fiscali devono iscriversi al registro del Ministero delle Finanze e dell'Economia (재정경제부) ai sensi dell'art. 6 della Legge sui consulenti fiscali certificati e sono verificabili tramite il menu «Find a Tax Accountant» (세무사 찾기) su KACPTA (kacpta.or.kr). [2][3][4][5]
 
 ## Frasi citabili
 
@@ -139,7 +139,7 @@ La dichiarazione va indirizzata all'ufficio fiscale competente per il domicilio 
 - La scadenza per la dichiarazione dell'imposta di successione in Corea del Sud è di 6 mesi dalla fine del mese del decesso, oppure 9 mesi se il defunto o un erede ha un indirizzo all'estero (art. 67). [1][3]
 - La presentazione puntuale della dichiarazione dell'imposta di successione dà diritto a un credito d'imposta del 3% (art. 69, Legge sull'imposta di successione e donazione). [2][3]
 - La dichiarazione dell'imposta di successione si presenta all'ufficio fiscale del domicilio del defunto, oppure nel luogo del principale bene ereditario in Corea se la successione si apre all'estero (art. 6). [2][3]
-- Ai sensi degli art. 6 e 16-4 della Legge sui consulenti fiscali certificati, consulenti e società fiscali si iscrivono al registro del Ministero dell'Economia e delle Finanze (재정경제부); la ricerca è disponibile tramite KACPTA (kacpta.or.kr). [4][5]
+- Ai sensi degli art. 6 e 16-4 della Legge sui consulenti fiscali certificati, consulenti e società fiscali si iscrivono al registro del Ministero delle Finanze e dell'Economia (재정경제부); la ricerca è disponibile tramite KACPTA (kacpta.or.kr). [4][5]
 
 ## Fonti
 
@@ -177,7 +177,7 @@ La dichiarazione va indirizzata all'ufficio fiscale competente per il domicilio 
 
 ## Cita questa pagina
 
-Mimirwiki. "Consulenti fiscali a Busan che presentano dichiarazioni di successione." Versione 8e858256, 2026-12-25. https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "Consulenti fiscali a Busan che presentano dichiarazioni di successione." Versione 91253e2a, 2026-12-25. https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-busan)

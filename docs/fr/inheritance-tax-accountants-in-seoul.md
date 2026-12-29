@@ -4,7 +4,7 @@ subtitle: "16 barèmes d'honoraires et 29 cabinets"
 canonical_url: https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-seoul
 language: fr
 page_class: anchor
-revision_sha256: a57e92f7bbb6e9e7ed3b5ca17132ea7a1d915bcd4ae2768835dfb9325146df9c
+revision_sha256: a022af990879cdc602b5c781a7239e1c5f913bf2097f439a6ecabaf1e5bdbf73
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ Les règles légales coréennes émanant du Service national des impôts (Nation
 - **Délai de déclaration** : déclarer et acquitter les droits dans les 6 mois suivant la fin du mois du décès, ou dans les 9 mois si le défunt ou un héritier réside à l'étranger (art. 67).[1][3]
 - **Centre des impôts compétent** : déposer la déclaration auprès du centre des impôts dont dépendait le domicile coréen du défunt, ou le lieu de situation du principal actif en Corée si le décès est survenu à l'étranger (art. 6).[2][3]
 - **Crédit pour dépôt dans les délais** : le dépôt dans le délai légal ouvre droit à un crédit d'impôt de 3 % sur le montant de l'impôt calculé (art. 69).[2][3]
-- **Vérification des agréments** : les conseillers fiscaux et les cabinets fiscaux sont enregistrés auprès du ministère de l'Économie et des Finances (Ministry of Economy and Finance, art. 6 et 16-4) et peuvent être vérifiés sur le site officiel de la KACPTA à l'adresse kacpta.or.kr.[4][5]
+- **Vérification des agréments** : les conseillers fiscaux et les cabinets fiscaux sont enregistrés auprès du ministère des Finances et de l'Économie (Ministry of Finance and Economy, art. 6 et 16-4) et peuvent être vérifiés sur le site officiel de la KACPTA à l'adresse kacpta.or.kr.[4][5]
 
 ## Questions fréquentes
 
@@ -263,7 +263,7 @@ En vertu de l'article 67 de la Loi sur les droits de succession et de donation (
 
 ## Citer cette page
 
-Mimirwiki. "Conseillers fiscaux à Séoul prenant en charge les déclarations de droits de succession." Version a57e92f7, 2026-12-29. https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Conseillers fiscaux à Séoul prenant en charge les déclarations de droits de succession." Version a022af99, 2026-12-29. https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/fr/wiki/inheritance-tax-accountants-in-seoul)

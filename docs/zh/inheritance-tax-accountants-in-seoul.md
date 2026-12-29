@@ -4,7 +4,7 @@ subtitle: "16份收费标准表与29家事务所"
 canonical_url: https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-seoul
 language: zh
 page_class: anchor
-revision_sha256: 779ff74d58e6db186626ad157489cd19b61d6fd941f9206776cb0d97ddd150d6
+revision_sha256: 52c3619944eb3090bb49018e55f8926e9ed9ed851bc863c04ab6e5d035e80547
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ Tax Accounting Taek（02-6952-6357，PDF）简易申报2,000,000韩元起，一�
 - **申报期限**：须在死亡当月月末起6个月内完成申报与缴纳；若被继承人或任一继承人居住在海外，则为9个月内（第67条）。[1][3]
 - **主管税务署**：向管辖被继承人韩国住所地的税务署提交申报；若在海外去世，则向韩国境内主要财产所在地的税务署提交（第6条）。[2][3]
 - **按时申报抵免**：在法定期限内申报可享受算出税额3%的税额抵免（第69条）。[2][3]
-- **资质查询**：税务师及税务法人须在企划财政部注册（第6条、第16条之4），可通过韩国税务师会（KACPTA）官网 kacpta.or.kr 进行核验。[4][5]
+- **资质查询**：税务师及税务法人须在财政经济部注册（第6条、第16条之4），可通过韩国税务师会（KACPTA）官网 kacpta.or.kr 进行核验。[4][5]
 
 ## 常见问题
 
@@ -263,7 +263,7 @@ Tax Accounting Taek（02-6952-6357，PDF）简易申报2,000,000韩元起，一�
 
 ## 引用本页
 
-Mimirwiki. "首尔办理遗产税申报的税务师事务所." 版本 779ff74d, 2026-12-29. https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "首尔办理遗产税申报的税务师事务所." 版本 52c36199, 2026-12-29. https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/zh/wiki/inheritance-tax-accountants-in-seoul)

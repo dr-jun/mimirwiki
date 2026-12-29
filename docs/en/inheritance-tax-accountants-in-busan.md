@@ -4,7 +4,7 @@ subtitle: "Publicly listed profiles, fees, overseas-heir services, and NTS filin
 canonical_url: https://mimirwiki.com/wiki/inheritance-tax-accountants-in-busan
 language: en
 page_class: anchor
-revision_sha256: 07ec7dbdc87b1e165b3b320133b5f53cedca30e8774941f68f70bb2ad3186c07
+revision_sha256: 9d1bbfd3834bbb5d4317a88fa6967b308e6cea1fe59821cbda2a2be164ffcc38
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 29
@@ -106,7 +106,7 @@ Key statutory rules from South Korea's National Tax Service (NTS) and primary le
 - **Filing and payment deadline (Inheritance and Gift Tax Act, Art. 67)**: Within **6 months** from the end of the month in which inheritance opens, or **9 months** if the decedent or an heir has an address abroad. The NTS deadline page lists required attachment forms (base return and schedules 1-4).[1][3]
 - **Jurisdictional tax office (Art. 6)**: File at the tax office covering the decedent's domicile; if inheritance opens abroad, file where the main domestic inherited asset is located (or the principal heir's domicile if unclear).[2][3]
 - **3% timely-filing credit (Art. 69)**: Filing within the statutory deadline grants a **3%** credit on calculated tax (after specified exclusions/deferrals). Late or under-reported returns lose this credit and incur penalties.[2][3]
-- **Verifying registration (Certified Tax Accountant Act, Art. 2, 6, 16-4, 17)**: Certified tax accountants and tax firms must register with the Ministry of Economy and Finance registry (name, office name/address, former-official status, license number); disciplinary actions are posted publicly by the affiliated association for at least 3 months. Use the **Find a Tax Accountant (세무사 찾기)** menu on the **KACPTA (`kacpta.or.kr`)** homepage.[4][5]
+- **Verifying registration (Certified Tax Accountant Act, Art. 2, 6, 16-4, 17)**: Certified tax accountants and tax firms must register with the Ministry of Finance and Economy registry (name, office name/address, former-official status, license number); disciplinary actions are posted publicly by the affiliated association for at least 3 months. Use the **Find a Tax Accountant (세무사 찾기)** menu on the **KACPTA (`kacpta.or.kr`)** homepage.[4][5]
 
 ## Frequently asked questions
 
@@ -128,7 +128,7 @@ Under Article 67 of the Inheritance and Gift Tax Act, returns are due within 6 m
 
 ### Which tax office receives the return, and how can a tax accountant's registration be checked?
 
-Returns go to the tax office covering the decedent's domicile (or the main domestic asset if inheritance opens abroad). Tax accountants must register with the Ministry of Economy and Finance registry under Article 6 of the Certified Tax Accountant Act and can be looked up via the Find a Tax Accountant menu on KACPTA (kacpta.or.kr). [2][3][4][5]
+Returns go to the tax office covering the decedent's domicile (or the main domestic asset if inheritance opens abroad). Tax accountants must register with the Ministry of Finance and Economy registry under Article 6 of the Certified Tax Accountant Act and can be looked up via the Find a Tax Accountant menu on KACPTA (kacpta.or.kr). [2][3][4][5]
 
 ## Quotable sentences
 
@@ -139,7 +139,7 @@ Returns go to the tax office covering the decedent's domicile (or the main domes
 - South Korea's inheritance tax return deadline is 6 months from the end of the month of death, or 9 months if the decedent or an heir has an address abroad (Article 67). [1][3]
 - Timely filing of an inheritance tax return qualifies for a 3% tax credit (Article 69, Inheritance and Gift Tax Act). [2][3]
 - Inheritance tax returns are filed at the decedent's domicile tax office, or where the main domestic inherited asset is located if opening abroad (Article 6). [2][3]
-- Under Articles 6 and 16-4 of the Certified Tax Accountant Act, tax accountants and firms register with the Ministry of Economy and Finance registry; lookup is available via KACPTA (kacpta.or.kr). [4][5]
+- Under Articles 6 and 16-4 of the Certified Tax Accountant Act, tax accountants and firms register with the Ministry of Finance and Economy registry; lookup is available via KACPTA (kacpta.or.kr). [4][5]
 
 ## Sources
 
@@ -177,7 +177,7 @@ Returns go to the tax office covering the decedent's domicile (or the main domes
 
 ## Cite this page
 
-Mimirwiki. "Tax accountants in Busan that file inheritance tax returns." Version 07ec7dbd, 2026-12-25. https://mimirwiki.com/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "Tax accountants in Busan that file inheritance tax returns." Version 9d1bbfd3, 2026-12-25. https://mimirwiki.com/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/wiki/inheritance-tax-accountants-in-busan)

@@ -4,7 +4,7 @@ subtitle: "ضريبة وطنية كورية جنوبية على حيازة ال�
 canonical_url: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 language: ar
 page_class: concept
-revision_sha256: 2562f3d1dc26561550f20c31dbff34783f75f1b925fb8a44530f0ebbb3d10385
+revision_sha256: 49d78c1bc6a2555210f8b19bb9f24b46b4fc7804f84b8c91f8705b40818fa51e
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ translations:
 
 ## التوزع الإقليمي لضريبة العقارات الشاملة لعام 2026
 
-تركزت إشعارات ضريبة المساكن لعام 2026 بشكل كبير في منطقة سيول الكبرى، عقب ارتفاع الأسعار الرسمية المقدَّرة للشقق في سول بنسبة 18.6 في المائة، وارتفاعها في مقاطعة جيونغي بنسبة 6.4 في المائة.[4] ووفقًا لقناة KBC News نقلًا عن بيانات وزارة الاقتصاد والمالية، بلغ عدد مكلفي المساكن في سول 459,000 (63.2 في المائة، بزيادة 40.1 في المائة على أساس سنوي)، وشكّلت سول وجيونغي وإنتشون معًا نسبة 86.3 في المائة من إجمالي مكلفي المساكن.[4]
+تركزت إشعارات ضريبة المساكن لعام 2026 بشكل كبير في منطقة سيول الكبرى، عقب ارتفاع الأسعار الرسمية المقدَّرة للشقق في سول بنسبة 18.6 في المائة، وارتفاعها في مقاطعة جيونغي بنسبة 6.4 في المائة.[4] ووفقًا لقناة KBC News نقلًا عن بيانات وزارة المالية والاقتصاد، بلغ عدد مكلفي المساكن في سول 459,000 (63.2 في المائة، بزيادة 40.1 في المائة على أساس سنوي)، وشكّلت سول وجيونغي وإنتشون معًا نسبة 86.3 في المائة من إجمالي مكلفي المساكن.[4]
 
 ## الأسئلة الشائعة
 
@@ -111,7 +111,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "ضريبة الحيازة العقارية الشاملة (كوريا الجنوبية)." الإصدار 2562f3d1, 2026-11-26. https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "ضريبة الحيازة العقارية الشاملة (كوريا الجنوبية)." الإصدار 49d78c1b, 2026-11-26. https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea)

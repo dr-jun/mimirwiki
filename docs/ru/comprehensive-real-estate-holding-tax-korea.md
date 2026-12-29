@@ -4,7 +4,7 @@ subtitle: "Общенациональный налог Республики Ко
 canonical_url: https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea
 language: ru
 page_class: concept
-revision_sha256: 6af7c2ba12159eec18c5e24173d44ae7af11c53dd478aeaa685cedc04ca2d288
+revision_sha256: c722b5ac2cbe3fa3b4b1da8995ae42fcf67297c72ab51d39aeb4b745ab717c32
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ Korea Economic Daily и KBC News сообщили, что общее число 
 
 ## Региональная концентрация комплексного налога на недвижимость в 2026 году
 
-Уведомления по жилью в рамках комплексного налога на недвижимость в 2026 году были сильно сконцентрированы в столичном регионе Сеула после роста официально оцененных цен на квартиры в Сеуле на 18,6 процента и в провинции Кёнгидо на 6,4 процента.[4] По данным KBC News со ссылкой на данные Министерства экономики и финансов, на Сеул пришлось 459 000 налогоплательщиков по жилью (63,2 процента, рост на 40,1 процента год к году), а Сеул, Кёнгидо и Инчхон вместе составили 86,3 процента всех налогоплательщиков по жилью.[4]
+Уведомления по жилью в рамках комплексного налога на недвижимость в 2026 году были сильно сконцентрированы в столичном регионе Сеула после роста официально оцененных цен на квартиры в Сеуле на 18,6 процента и в провинции Кёнгидо на 6,4 процента.[4] По данным KBC News со ссылкой на данные Министерства финансов и экономики, на Сеул пришлось 459 000 налогоплательщиков по жилью (63,2 процента, рост на 40,1 процента год к году), а Сеул, Кёнгидо и Инчхон вместе составили 86,3 процента всех налогоплательщиков по жилью.[4]
 
 ## Частые вопросы
 
@@ -111,7 +111,7 @@ Korea Economic Daily и KBC News сообщили, что общее число 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Комплексный налог на владение недвижимостью (Республика Корея)." Версия 6af7c2ba, 2026-11-26. https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "Комплексный налог на владение недвижимостью (Республика Корея)." Версия c722b5ac, 2026-11-26. https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea)

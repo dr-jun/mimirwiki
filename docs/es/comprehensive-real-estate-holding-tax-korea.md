@@ -4,7 +4,7 @@ subtitle: "Impuesto nacional surcoreano sobre la tenencia de viviendas y terreno
 canonical_url: https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea
 language: es
 page_class: concept
-revision_sha256: d2d5bb915c9fcff0af1b16673bb1f388d3c6b6f6dd443a74bbd6d47442b4ec2b
+revision_sha256: f2ca53a20e5c789a6bffceecacfc206982ec541b94de12e9bc1458a645ea375f
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ Los propietarios elegibles de un único hogar con una sola vivienda que tengan 6
 
 ## Concentración regional del Impuesto Integral sobre Bienes Inmuebles en 2026
 
-Los avisos del Impuesto Integral sobre Bienes Inmuebles por viviendas de 2026 se concentraron en gran medida en el área metropolitana de Seúl, tras un aumento del 18,6 por ciento en los precios oficiales evaluados de los apartamentos en Seúl y del 6,4 por ciento en la provincia de Gyeonggi.[4] Según KBC News, citando cifras del Ministerio de Economía y Finanzas, Seúl concentró 459.000 contribuyentes por viviendas (63,2 por ciento, un 40,1 por ciento más que el año anterior), y Seúl, Gyeonggi e Incheon juntos representaron el 86,3 por ciento de todos los contribuyentes por viviendas.[4]
+Los avisos del Impuesto Integral sobre Bienes Inmuebles por viviendas de 2026 se concentraron en gran medida en el área metropolitana de Seúl, tras un aumento del 18,6 por ciento en los precios oficiales evaluados de los apartamentos en Seúl y del 6,4 por ciento en la provincia de Gyeonggi.[4] Según KBC News, citando cifras del Ministerio de Finanzas y Economía, Seúl concentró 459.000 contribuyentes por viviendas (63,2 por ciento, un 40,1 por ciento más que el año anterior), y Seúl, Gyeonggi e Incheon juntos representaron el 86,3 por ciento de todos los contribuyentes por viviendas.[4]
 
 ## Preguntas frecuentes
 
@@ -111,7 +111,7 @@ Puede presentar una declaración voluntaria a través de Hometax antes del 15 de
 
 ## Citar esta página
 
-Mimirwiki. "Impuesto Integral sobre Bienes Inmuebles de Corea del Sur (Comprehensive Real Estate Holding Tax)." Versión d2d5bb91, 2026-11-26. https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "Impuesto Integral sobre Bienes Inmuebles de Corea del Sur (Comprehensive Real Estate Holding Tax)." Versión f2ca53a2, 2026-11-26. https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea)

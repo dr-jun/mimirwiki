@@ -4,7 +4,7 @@ subtitle: "住宅および土地の保有が法定控除基準額を超える場
 canonical_url: https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea
 language: ja
 page_class: concept
-revision_sha256: 56d27dd362a207fab8b1c8b3bb5d365eaee8f85d4dd57f33327becb46cb1facc
+revision_sha256: 9fba710ff2785b7912f57b8c3f12d98ad40632c0acb28016314158dd6a137661
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ translations:
 
 ## 2026年度の総合不動産保有税の地域別集中状況
 
-2026年度の住宅分の通知は、ソウル首都圏に大きく集中した。公的評価アパート価格はソウルで18.6%、京畿道で6.4%上昇した。[4] KBC Newsが企画財政部（Ministry of Economy and Finance）の数値を引用して伝えたところによると、ソウルの住宅納税者は45万9000人（63.2%、前年比40.1%増）であった。ソウル・京畿道・仁川を合わせると、全住宅納税者の86.3%を占める。[4]
+2026年度の住宅分の通知は、ソウル首都圏に大きく集中した。公的評価アパート価格はソウルで18.6%、京畿道で6.4%上昇した。[4] KBC Newsが財政経済部（Ministry of Finance and Economy）の数値を引用して伝えたところによると、ソウルの住宅納税者は45万9000人（63.2%、前年比40.1%増）であった。ソウル・京畿道・仁川を合わせると、全住宅納税者の86.3%を占める。[4]
 
 ## よくある質問
 
@@ -111,7 +111,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "総合不動産保有税（韓国）." 版 56d27dd3, 2026-11-26. https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "総合不動産保有税（韓国）." 版 9fba710f, 2026-11-26. https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea)

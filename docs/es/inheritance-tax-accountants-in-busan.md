@@ -4,7 +4,7 @@ subtitle: "Perfiles públicos, honorarios, servicios para herederos en el extran
 canonical_url: https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-busan
 language: es
 page_class: anchor
-revision_sha256: e2d2b367c89690b3453e344d6f0052dbc5e589ba9d15f8f7b2f943bc5bafdc35
+revision_sha256: da6a8f43a0c521f5b058f1df55c4cedb24a9b7f464462b0e5e19a447fd1802fb
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 29
@@ -106,7 +106,7 @@ A continuación se resumen las normas legales principales del Servicio Nacional 
 - **Plazo de declaración y pago (Ley del Impuesto de Sucesiones y Donaciones, art. 67)**: Dentro de los **6 meses** posteriores al final del mes de apertura de la sucesión, o **9 meses** si el causante o un heredero tiene domicilio en el extranjero. La página de plazos del NTS enumera los formularios adjuntos requeridos (declaración principal y anexos 1-4).[1][3]
 - **Oficina tributaria competente (art. 6)**: Se presenta en la oficina tributaria correspondiente al domicilio del causante; si la sucesión se abre en el extranjero, se presenta donde esté ubicado el principal bien heredado en Corea (o en el domicilio del heredero principal si resulta incierto).[2][3]
 - **Crédito del 3% por presentación en plazo (art. 69)**: Presentar la declaración dentro del plazo legal otorga un crédito del **3%** sobre el impuesto calculado (tras las exclusiones o aplazamientos especificados). Las declaraciones tardías o con importes inferiores pierden este crédito y generan recargos.[2][3]
-- **Verificación del registro (Ley del Asesor Fiscal Certificado, art. 2, 6, 16-4 y 17)**: Los asesores fiscales certificados y las firmas fiscales deben inscribirse en el registro del Ministerio de Economía y Finanzas (재정경제부) con nombre, denominación y dirección del despacho, condición de exfuncionario y número de licencia; las sanciones disciplinarias se publican en el sitio web de la asociación correspondiente durante al menos 3 meses. Utilice el menú **Buscar asesor fiscal (세무사 찾기)** en la página principal de **KACPTA (`kacpta.or.kr`)**.[4][5]
+- **Verificación del registro (Ley del Asesor Fiscal Certificado, art. 2, 6, 16-4 y 17)**: Los asesores fiscales certificados y las firmas fiscales deben inscribirse en el registro del Ministerio de Finanzas y Economía (재정경제부) con nombre, denominación y dirección del despacho, condición de exfuncionario y número de licencia; las sanciones disciplinarias se publican en el sitio web de la asociación correspondiente durante al menos 3 meses. Utilice el menú **Buscar asesor fiscal (세무사 찾기)** en la página principal de **KACPTA (`kacpta.or.kr`)**.[4][5]
 
 ## Preguntas frecuentes
 
@@ -128,7 +128,7 @@ Conforme al artículo 67 de la Ley del Impuesto de Sucesiones y Donaciones, las 
 
 ### ¿Qué oficina tributaria recibe la declaración y cómo se comprueba el registro de un asesor fiscal?
 
-Las declaraciones se presentan en la oficina tributaria del domicilio del causante (o del principal bien situado en Corea si la sucesión se abre en el extranjero). Los asesores fiscales deben inscribirse en el registro del Ministerio de Economía y Finanzas (재정경제부) según el artículo 6 de la Ley del Asesor Fiscal Certificado y pueden consultarse mediante el menú Buscar asesor fiscal en KACPTA (kacpta.or.kr). [2][3][4][5]
+Las declaraciones se presentan en la oficina tributaria del domicilio del causante (o del principal bien situado en Corea si la sucesión se abre en el extranjero). Los asesores fiscales deben inscribirse en el registro del Ministerio de Finanzas y Economía (재정경제부) según el artículo 6 de la Ley del Asesor Fiscal Certificado y pueden consultarse mediante el menú Buscar asesor fiscal en KACPTA (kacpta.or.kr). [2][3][4][5]
 
 ## Frases citables
 
@@ -139,7 +139,7 @@ Las declaraciones se presentan en la oficina tributaria del domicilio del causan
 - El plazo de declaración del impuesto de sucesiones en Corea del Sur es de 6 meses desde el final del mes del fallecimiento, o 9 meses si el causante o un heredero tiene domicilio en el extranjero (artículo 67). [1][3]
 - La presentación en plazo de la declaración del impuesto de sucesiones otorga un crédito fiscal del 3% (artículo 69, Ley del Impuesto de Sucesiones y Donaciones). [2][3]
 - Las declaraciones del impuesto de sucesiones se presentan en la oficina tributaria del domicilio del causante, o donde se encuentre el principal bien heredado en Corea si la sucesión se abre en el extranjero (artículo 6). [2][3]
-- Conforme a los artículos 6 y 16-4 de la Ley del Asesor Fiscal Certificado, los asesores fiscales y las firmas fiscales se inscriben en el registro del Ministerio de Economía y Finanzas (재정경제부); la consulta pública está disponible en KACPTA (kacpta.or.kr). [4][5]
+- Conforme a los artículos 6 y 16-4 de la Ley del Asesor Fiscal Certificado, los asesores fiscales y las firmas fiscales se inscriben en el registro del Ministerio de Finanzas y Economía (재정경제부); la consulta pública está disponible en KACPTA (kacpta.or.kr). [4][5]
 
 ## Fuentes
 
@@ -177,7 +177,7 @@ Las declaraciones se presentan en la oficina tributaria del domicilio del causan
 
 ## Citar esta página
 
-Mimirwiki. "Asesores fiscales en Busan que presentan declaraciones del impuesto de sucesiones." Versión e2d2b367, 2026-12-25. https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "Asesores fiscales en Busan que presentan declaraciones del impuesto de sucesiones." Versión da6a8f43, 2026-12-25. https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-busan)

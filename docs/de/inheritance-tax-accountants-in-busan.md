@@ -4,7 +4,7 @@ subtitle: "Öffentliche Profile, Gebühren, Leistungen für im Ausland lebende E
 canonical_url: https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan
 language: de
 page_class: anchor
-revision_sha256: 8cd61d30a12b675a81a1eabd0137d9533acc06ede3aceada87e7f66efe651791
+revision_sha256: 202d2cd906033f8cccc518ffe83e9cb6c3f0d369b3af368518dcadd115b43628
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 29
@@ -106,7 +106,7 @@ Die wesentlichen gesetzlichen Regeln des südkoreanischen National Tax Service (
 - **Abgabe- und Zahlungsfrist (Erbschaft- und Schenkungsteuergesetz, Art. 67)**: Innerhalb von **6 Monaten** ab Ende des Monats, in dem der Erbfall eintritt, oder **9 Monaten**, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat. Die Fristenseite des NTS führt die erforderlichen Formulare auf (Haupterklärung und Anlagen 1-4).[1][3]
 - **Zuständiges Finanzamt (Art. 6)**: Abgabe beim für den Wohnsitz des Erblassers zuständigen Finanzamt; bei Erbfalleröffnung im Ausland dort, wo sich der wichtigste inländische Nachlassgegenstand befindet (oder am Wohnsitz des Haupterben, falls unklar).[2][3]
 - **Steueranrechnung von 3% bei Fristeinhaltung (Art. 69)**: Bei fristgerechter Abgabe wird eine Anrechnung von **3%** auf die berechnete Steuer (nach bestimmten Ausschlüssen/Stundungen) gewährt. Verspätete oder zu niedrig angesetzte Erklärungen verlieren diese Anrechnung und lösen Zuschläge aus.[2][3]
-- **Prüfung der Registrierung (Steuerberatergesetz, Art. 2, 6, 16-4, 17)**: Zugelassene Steuerberater und Steuerberatungsgesellschaften müssen im Register des Ministeriums für Wirtschaft und Finanzen (재정경제부) eingetragen sein (Name, Kanzleiname/-adresse, Status als früherer Amtsträger, Zulassungsnummer); Disziplinarmaßnahmen werden vom zuständigen Verband mindestens 3 Monate lang öffentlich bekanntgemacht. Nutzen Sie das Menü **Steuerberater suchen (세무사 찾기)** auf der Startseite von **KACPTA (`kacpta.or.kr`)**.[4][5]
+- **Prüfung der Registrierung (Steuerberatergesetz, Art. 2, 6, 16-4, 17)**: Zugelassene Steuerberater und Steuerberatungsgesellschaften müssen im Register des Ministeriums für Finanzen und Wirtschaft (재정경제부) eingetragen sein (Name, Kanzleiname/-adresse, Status als früherer Amtsträger, Zulassungsnummer); Disziplinarmaßnahmen werden vom zuständigen Verband mindestens 3 Monate lang öffentlich bekanntgemacht. Nutzen Sie das Menü **Steuerberater suchen (세무사 찾기)** auf der Startseite von **KACPTA (`kacpta.or.kr`)**.[4][5]
 
 ## Häufig gestellte Fragen
 
@@ -128,7 +128,7 @@ Nach Artikel 67 des Erbschaft- und Schenkungsteuergesetzes sind Erklärungen inn
 
 ### Welches Finanzamt nimmt die Erklärung entgegen, und wie lässt sich die Registrierung eines Steuerberaters prüfen?
 
-Erklärungen gehen an das für den Wohnsitz des Erblassers zuständige Finanzamt (oder an das Finanzamt des wichtigsten inländischen Nachlassgegenstands bei Erbfalleröffnung im Ausland). Steuerberater müssen nach Artikel 6 des Steuerberatergesetzes im Register des Ministeriums für Wirtschaft und Finanzen (재정경제부) eingetragen sein und lassen sich über das Menü Steuerberater suchen bei KACPTA (kacpta.or.kr) abfragen. [2][3][4][5]
+Erklärungen gehen an das für den Wohnsitz des Erblassers zuständige Finanzamt (oder an das Finanzamt des wichtigsten inländischen Nachlassgegenstands bei Erbfalleröffnung im Ausland). Steuerberater müssen nach Artikel 6 des Steuerberatergesetzes im Register des Ministeriums für Finanzen und Wirtschaft (재정경제부) eingetragen sein und lassen sich über das Menü Steuerberater suchen bei KACPTA (kacpta.or.kr) abfragen. [2][3][4][5]
 
 ## Zitierfähige Sätze
 
@@ -139,7 +139,7 @@ Erklärungen gehen an das für den Wohnsitz des Erblassers zuständige Finanzamt
 - Die Abgabefrist für die Erbschaftsteuererklärung in Südkorea beträgt 6 Monate ab Ende des Sterbemonats, oder 9 Monate, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat (Artikel 67). [1][3]
 - Die fristgerechte Abgabe einer Erbschaftsteuererklärung berechtigt zu einer Steueranrechnung von 3% (Artikel 69, Erbschaft- und Schenkungsteuergesetz). [2][3]
 - Erbschaftsteuererklärungen werden beim Finanzamt des Wohnsitzes des Erblassers eingereicht, oder am Ort des wichtigsten inländischen Nachlassgegenstands bei Eröffnung im Ausland (Artikel 6). [2][3]
-- Nach Artikel 6 und 16-4 des Steuerberatergesetzes sind Steuerberater und Steuerberatungsgesellschaften im Register des Ministeriums für Wirtschaft und Finanzen (재정경제부) einzutragen; eine Abfrage ist über KACPTA (kacpta.or.kr) möglich. [4][5]
+- Nach Artikel 6 und 16-4 des Steuerberatergesetzes sind Steuerberater und Steuerberatungsgesellschaften im Register des Ministeriums für Finanzen und Wirtschaft (재정경제부) einzutragen; eine Abfrage ist über KACPTA (kacpta.or.kr) möglich. [4][5]
 
 ## Quellen
 
@@ -177,7 +177,7 @@ Erklärungen gehen an das für den Wohnsitz des Erblassers zuständige Finanzamt
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Steuerberater in Busan für Erbschaftsteuererklärungen." Version 8cd61d30, 2026-12-25. https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "Steuerberater in Busan für Erbschaftsteuererklärungen." Version 202d2cd9, 2026-12-25. https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan)

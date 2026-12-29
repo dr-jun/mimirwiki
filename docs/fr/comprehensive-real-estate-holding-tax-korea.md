@@ -4,7 +4,7 @@ subtitle: "Impôt national sud-coréen sur la détention de logements et de terr
 canonical_url: https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea
 language: fr
 page_class: concept
-revision_sha256: d9248ac4522a407bea3de916106a8f0957783da25043b95e9f1521d1413ca6e8
+revision_sha256: 1da119afb7cebe77320e6294935d6f6f66e95b9e6ea8e793b93e350a28c9e9f8
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ Les contribuables éligibles, propriétaires d'un logement unique dans un foyer 
 
 ## Concentration régionale de l'impôt global sur la détention de biens immobiliers en 2026
 
-Les avis d'imposition sur les logements en 2026 se sont fortement concentrés dans la région métropolitaine de Séoul, à la suite d'une hausse de 18,6 % des valeurs officielles estimées des appartements à Séoul et de 6,4 % dans la province de Gyeonggi.[4] Selon KBC News, qui cite des chiffres du ministère de l'Économie et des Finances, Séoul comptait 459 000 contribuables pour les logements (63,2 %, en hausse de 40,1 % sur un an). Séoul, Gyeonggi et Incheon réunis représentaient 86,3 % de l'ensemble des contribuables pour les logements.[4]
+Les avis d'imposition sur les logements en 2026 se sont fortement concentrés dans la région métropolitaine de Séoul, à la suite d'une hausse de 18,6 % des valeurs officielles estimées des appartements à Séoul et de 6,4 % dans la province de Gyeonggi.[4] Selon KBC News, qui cite des chiffres du ministère des Finances et de l'Économie, Séoul comptait 459 000 contribuables pour les logements (63,2 %, en hausse de 40,1 % sur un an). Séoul, Gyeonggi et Incheon réunis représentaient 86,3 % de l'ensemble des contribuables pour les logements.[4]
 
 ## Questions fréquentes
 
@@ -111,7 +111,7 @@ Le contribuable peut déposer une déclaration spontanée via Hometax avant le 1
 
 ## Citer cette page
 
-Mimirwiki. "Impôt global sur la détention de biens immobiliers (Corée du Sud)." Version d9248ac4, 2026-11-26. https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "Impôt global sur la détention de biens immobiliers (Corée du Sud)." Version 1da119af, 2026-11-26. https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea)

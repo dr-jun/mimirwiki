@@ -4,7 +4,7 @@ subtitle: "दक्षिण कोरिया का राष्ट्री
 canonical_url: https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea
 language: hi
 page_class: concept
-revision_sha256: 3946fd11652b521419a034c0f090cdd80fb56b4aeedca01d0ba99788e9b81a99
+revision_sha256: 1d684925339e363151abe351440157cda1cd6a0e9e68a36ed5d95801e72cef26
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ Korea Economic Daily और KBC News ने बताया कि कुल स
 
 ## व्यापक अचल संपत्ति धारिता कर 2026 का क्षेत्रीय संकेंद्रण
 
-2026 में आवास नोटिस सियोल महानगरीय क्षेत्र में भारी रूप से केंद्रित रहे, जब सियोल में आधिकारिक मूल्यांकित अपार्टमेंट कीमतें 18.6 प्रतिशत और ग्योंगगी प्रांत में 6.4 प्रतिशत बढ़ीं।[4] आर्थिक मंत्रालय (Ministry of Economy and Finance) के आंकड़ों के हवाले से KBC News के अनुसार, सियोल में 459,000 आवास करदाता थे (63.2 प्रतिशत, वर्ष-दर-वर्ष 40.1 प्रतिशत की वृद्धि), और सियोल, ग्योंगगी तथा इंचियोन मिलकर सभी आवास करदाताओं के 86.3 प्रतिशत थे।[4]
+2026 में आवास नोटिस सियोल महानगरीय क्षेत्र में भारी रूप से केंद्रित रहे, जब सियोल में आधिकारिक मूल्यांकित अपार्टमेंट कीमतें 18.6 प्रतिशत और ग्योंगगी प्रांत में 6.4 प्रतिशत बढ़ीं।[4] वित्त और अर्थव्यवस्था मंत्रालय (Ministry of Finance and Economy) के आंकड़ों के हवाले से KBC News के अनुसार, सियोल में 459,000 आवास करदाता थे (63.2 प्रतिशत, वर्ष-दर-वर्ष 40.1 प्रतिशत की वृद्धि), और सियोल, ग्योंगगी तथा इंचियोन मिलकर सभी आवास करदाताओं के 86.3 प्रतिशत थे।[4]
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
@@ -111,7 +111,7 @@ Korea Economic Daily और KBC News ने बताया कि कुल स
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया का व्यापक अचल संपत्ति धारिता कर (Comprehensive Real Estate Holding Tax)." संस्करण 3946fd11, 2026-11-26. https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "दक्षिण कोरिया का व्यापक अचल संपत्ति धारिता कर (Comprehensive Real Estate Holding Tax)." संस्करण 1d684925, 2026-11-26. https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea)

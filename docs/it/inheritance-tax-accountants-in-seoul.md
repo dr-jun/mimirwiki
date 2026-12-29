@@ -4,7 +4,7 @@ subtitle: "16 tariffari e 29 studi"
 canonical_url: https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-seoul
 language: it
 page_class: anchor
-revision_sha256: 0314988400ed253c2cc9c725cbf3a2263ab5a27a00cf3a2ba52f3d96c9f77383
+revision_sha256: 7f3870cf490ac355a2621ef896655b636e33084ede2f6872e57ce993d6347ea0
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ A ogni dichiarazione si applicano le norme di legge coreane emanate dal Servizio
 - **Scadenza di presentazione**: dichiarare e versare l'imposta entro 6 mesi dalla fine del mese del decesso, o 9 mesi se il defunto o un erede risiede all'estero (Art. 67).[1][3]
 - **Ufficio fiscale competente**: presentare la dichiarazione all'ufficio fiscale competente per il domicilio coreano del defunto, o per il luogo in cui si trova il bene principale in Corea se il decesso è avvenuto all'estero (Art. 6).[2][3]
 - **Credito per dichiarazione nei termini**: la presentazione entro la scadenza di legge dà diritto a un credito del 3% sull'imposta calcolata (Art. 69).[2][3]
-- **Verifica delle abilitazioni**: i consulenti fiscali e gli studi tributari sono registrati presso il Ministero dell'Economia e delle Finanze (Ministry of Economy and Finance, Art. 6, 16-4) e possono essere verificati sul sito ufficiale della KACPTA all'indirizzo kacpta.or.kr.[4][5]
+- **Verifica delle abilitazioni**: i consulenti fiscali e gli studi tributari sono registrati presso il Ministero delle Finanze e dell'Economia (Ministry of Finance and Economy, Art. 6, 16-4) e possono essere verificati sul sito ufficiale della KACPTA all'indirizzo kacpta.or.kr.[4][5]
 
 ## Domande frequenti
 
@@ -263,7 +263,7 @@ Ai sensi dell'Articolo 67 della Legge sulle imposte di successione e donazione (
 
 ## Cita questa pagina
 
-Mimirwiki. "Consulenti fiscali a Seul per la dichiarazione dell'imposta di successione." Versione 03149884, 2026-12-29. https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Consulenti fiscali a Seul per la dichiarazione dell'imposta di successione." Versione 7f3870cf, 2026-12-29. https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/it/wiki/inheritance-tax-accountants-in-seoul)

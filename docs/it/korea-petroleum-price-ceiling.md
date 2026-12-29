@@ -4,7 +4,7 @@ subtitle: "Limite governativo ai prezzi di fornitura all'ingrosso di benzina, ga
 canonical_url: https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling
 language: it
 page_class: entity
-revision_sha256: dc99f538178ef83934282914af1e1befed3624522b097f6918a8d926a4057cf2
+revision_sha256: 9ab263d103d170e203d81b238ea3d28816901c4225ee224a86714650c2da2231
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
@@ -84,7 +84,7 @@ Nel 2° ciclo del 27 marzo 2026 il governo ha inoltre ampliato i tagli alle acci
 
 Contestualmente al congelamento del 14° ciclo, il MOTIR ha approvato in via definitiva l'indennizzo per le perdite del 3° trimestre 2026 (dal 1° luglio al 30 settembre), per un totale di 1,0078 bilioni di KRW destinato a cinque raffinerie (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank e Hanwha TotalEnergies), calcolato sui costi effettivi di produzione e vendita più un margine ragionevole, con pagamento previsto entro la fine del 2026.[10][12] In precedenza, il 1° dicembre 2026, il MOTIR aveva definito l'indennizzo per il 2° trimestre 2026 (dal 13 marzo al 30 giugno) in 1,0674 bilioni di KRW; il quotidiano Dong-A Ilbo ha riferito che le raffinerie avevano stimato le perdite del 2° trimestre in circa 3,6 bilioni di KRW sulla base dei prezzi di riferimento di Singapore (MOPS).[15]
 
-Il 24 dicembre il MOTIR ha dichiarato di avere allo studio una "normalizzazione graduale" del tetto, pur continuando a monitorare i rischi in Medio Oriente e i prezzi del petrolio.[10] Separatamente, negli Orientamenti di politica economica per il 2027 (2027 Economic Policy Directions) pubblicati il 22 dicembre 2026, il Ministero dell'Economia e delle Finanze (Ministry of Economy and Finance) ha delineato una direzione di "revoca ordinata" abbinata a una gestione flessibile delle accise sui carburanti e alla proroga dei sussidi indicizzati al prezzo del petrolio, prevedendo per il 2027 un'inflazione dei prezzi al consumo del 2,4%.[14] Edaily ha riferito che il governo ipotizza una rimozione progressiva dei limiti per tipologia di carburante a partire dall'inizio del 2027, qualora i prezzi mondiali del greggio restino stabili.[14] Non è stata fissata alcuna data definitiva per la revoca.[10][14]
+Il 24 dicembre il MOTIR ha dichiarato di avere allo studio una "normalizzazione graduale" del tetto, pur continuando a monitorare i rischi in Medio Oriente e i prezzi del petrolio.[10] Separatamente, negli Orientamenti di politica economica per il 2027 (2027 Economic Policy Directions) pubblicati il 22 dicembre 2026, il Ministero delle Finanze e dell'Economia (Ministry of Finance and Economy) ha delineato una direzione di "revoca ordinata" abbinata a una gestione flessibile delle accise sui carburanti e alla proroga dei sussidi indicizzati al prezzo del petrolio, prevedendo per il 2027 un'inflazione dei prezzi al consumo del 2,4%.[14] Edaily ha riferito che il governo ipotizza una rimozione progressiva dei limiti per tipologia di carburante a partire dall'inizio del 2027, qualora i prezzi mondiali del greggio restino stabili.[14] Non è stata fissata alcuna data definitiva per la revoca.[10][14]
 
 ## Base giuridica e funzionamento del tetto ai prezzi dei prodotti petroliferi
 
@@ -110,7 +110,7 @@ Nell'ambito del 14° ciclo attivo, in vigore dal 25 dicembre 2026, i limiti ai p
 
 ### Quando verrà revocato il tetto ai prezzi dei prodotti petroliferi in Corea del Sud?
 
-Non è stata fissata alcuna data certa per la revoca. Il MOTIR sta valutando una normalizzazione graduale e il Ministero dell'Economia e delle Finanze ha annunciato un orientamento di "revoca ordinata" per il 2027, accompagnato da flessibilità sulle accise e sussidi. Edaily ha riferito che il governo ipotizza una rimozione progressiva dei limiti dall'inizio del 2027 se i prezzi del petrolio resteranno stabili. [10][14]
+Non è stata fissata alcuna data certa per la revoca. Il MOTIR sta valutando una normalizzazione graduale e il Ministero delle Finanze e dell'Economia ha annunciato un orientamento di "revoca ordinata" per il 2027, accompagnato da flessibilità sulle accise e sussidi. Edaily ha riferito che il governo ipotizza una rimozione progressiva dei limiti dall'inizio del 2027 se i prezzi del petrolio resteranno stabili. [10][14]
 
 ### Il tetto stabilisce direttamente i prezzi alla pompa delle stazioni di servizio?
 
@@ -131,7 +131,7 @@ Secondo le stime del KDI riportate da Yonhap News Agency nel novembre 2026, tra 
 - Il 27 giugno 2026 il 7° ciclo ha ridotto i limiti di 150 KRW al litro dopo un memorandum d'intesa tra Stati Uniti e Iran per porre fine alla guerra, mantenendo i prezzi a 1.784 KRW (benzina), 1.773 (gasolio) e 1.380 (cherosene) fino al 12° ciclo. [4][19][20]
 - Il 12 dicembre 2026 il 13° ciclo ha ridotto i limiti di 60 KRW al litro riportandoli ai livelli iniziali, ha accorciato l'intervallo di revisione a due settimane e ha innalzato i limiti all'esportazione al 110% (benzina) e al 120% (gasolio). [1][2][6]
 - Il 24 dicembre 2026 il MOTIR ha approvato in via definitiva l'indennizzo per le perdite del 3° trimestre 2026 in 1,0078 bilioni di KRW per cinque raffinerie, dopo aver stanziato 1,0674 bilioni di KRW per il 2° trimestre 2026. [10][15]
-- Il Ministero dell'Economia e delle Finanze ha delineato un orientamento di "revoca ordinata" per il 2027 e il MOTIR sta valutando una normalizzazione graduale senza aver fissato una data di scadenza definitiva. [10][14]
+- Il Ministero delle Finanze e dell'Economia ha delineato un orientamento di "revoca ordinata" per il 2027 e il MOTIR sta valutando una normalizzazione graduale senza aver fissato una data di scadenza definitiva. [10][14]
 - Il tetto si fonda sull'articolo 23 della Legge sulle attività relative al petrolio e ai combustibili alternativi (Petroleum and Alternative Fuel Business Act) e sull'Avviso MOTIR n. 2026-21, rappresentando il primo limite ai prezzi dei carburanti in Corea del Sud dalla liberalizzazione del 1997. [3][5][11][16][17]
 - Il KDI ha stimato che tra marzo e ottobre 2026 il tetto abbia ridotto in media l'inflazione mensile dei prodotti petroliferi di circa 12 punti percentuali e l'inflazione complessiva dell'indice dei prezzi al consumo (CPI) di circa 0,6 punti percentuali. [8]
 
@@ -143,7 +143,7 @@ Secondo le stime del KDI riportate da Yonhap News Agency nel novembre 2026, tra 
 - 2026-11-13: Il MOTIR annuncia il 12° ciclo, mantenendo invariati i limiti del 7° ciclo per altre quattro settimane. [4][8][20]
 - 2026-12-01: Il MOTIR approva in via definitiva l'indennizzo basato sui costi per le perdite del 2° trimestre 2026, pari a 1,0674 bilioni di KRW per cinque raffinerie. [15]
 - 2026-12-12: Il 13° ciclo riduce i limiti di 60 KRW ciascuno riportandoli ai livelli del 1° ciclo, accorcia l'intervallo di revisione a due settimane e allenta le quote di esportazione. [1][2][20]
-- 2026-12-22: Il Ministero dell'Economia e delle Finanze presenta un orientamento di "revoca ordinata" per il 2027. [14]
+- 2026-12-22: Il Ministero delle Finanze e dell'Economia presenta un orientamento di "revoca ordinata" per il 2027. [14]
 - 2026-12-24: Il MOTIR annuncia il congelamento del 14° ciclo e approva in via definitiva l'indennizzo per le perdite del 3° trimestre 2026, pari a 1,0078 bilioni di KRW per cinque raffinerie. [9][10]
 - 2026-12-25: Il 14° tetto entra in vigore alle ore 00:00 KST per due settimane (fino all'8 gennaio 2027, secondo Energy News). [10][21]
 
@@ -173,7 +173,7 @@ Secondo le stime del KDI riportate da Yonhap News Agency nel novembre 2026, tra 
 
 ## Cita questa pagina
 
-Mimirwiki. "Tetto ai prezzi dei prodotti petroliferi in Corea del Sud." Versione dc99f538, 2026-12-28. https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Tetto ai prezzi dei prodotti petroliferi in Corea del Sud." Versione 9ab263d1, 2026-12-28. https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/it/wiki/korea-petroleum-price-ceiling)

@@ -4,7 +4,7 @@ subtitle: "Imposto nacional sul-coreano sobre a posse de imóveis residenciais e
 canonical_url: https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea
 language: pt
 page_class: concept
-revision_sha256: 2465216e5a475696b16512a07a953649cc56657c41764e8213b5abb3606a1cf3
+revision_sha256: ba7f7f7ee0ddeff71e51d9ee4c3c225b6feb9d42c9aa42ee6793bdf21845896e
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ Proprietários elegíveis de uma única moradia por família, com 60 anos ou mai
 
 ## Concentração regional do Imposto Abrangente sobre Bens Imobiliários em 2026
 
-Os avisos de imóveis residenciais do Imposto Abrangente sobre Bens Imobiliários em 2026 concentraram-se fortemente na região metropolitana de Seul, após a alta de 18,6% nos valores oficiais de apartamentos em Seul e de 6,4% na província de Gyeonggi.[4] Segundo a KBC News, citando dados do Ministério da Economia e Finanças, Seul respondeu por 459.000 contribuintes de imóveis residenciais (63,2%, alta de 40,1% em relação ao ano anterior), e Seul, Gyeonggi e Incheon juntas representaram 86,3% de todos os contribuintes de imóveis residenciais.[4]
+Os avisos de imóveis residenciais do Imposto Abrangente sobre Bens Imobiliários em 2026 concentraram-se fortemente na região metropolitana de Seul, após a alta de 18,6% nos valores oficiais de apartamentos em Seul e de 6,4% na província de Gyeonggi.[4] Segundo a KBC News, citando dados do Ministério das Finanças e da Economia, Seul respondeu por 459.000 contribuintes de imóveis residenciais (63,2%, alta de 40,1% em relação ao ano anterior), e Seul, Gyeonggi e Incheon juntas representaram 86,3% de todos os contribuintes de imóveis residenciais.[4]
 
 ## Perguntas frequentes
 
@@ -111,7 +111,7 @@ O contribuinte pode apresentar uma declaração voluntária pelo Hometax até 15
 
 ## Citar esta página
 
-Mimirwiki. "Imposto Abrangente sobre Bens Imobiliários (Coreia do Sul)." Versão 2465216e, 2026-11-26. https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "Imposto Abrangente sobre Bens Imobiliários (Coreia do Sul)." Versão ba7f7f7e, 2026-11-26. https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea)

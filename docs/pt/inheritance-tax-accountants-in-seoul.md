@@ -4,7 +4,7 @@ subtitle: "16 tabelas de honorários e 29 escritórios"
 canonical_url: https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-seoul
 language: pt
 page_class: anchor
-revision_sha256: 73f2e14423b6c5d3d3700ae73f1dfac137d84013f69b87c9c6d8728e19172980
+revision_sha256: 6fa930e7bb6dc775963b5f907a73d287315289c8d21c94488ef9f26104085db7
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ As normas legais sul-coreanas do Serviço Nacional de Impostos (National Tax Ser
 - **Prazo de declaração**: Declarar e pagar em até 6 meses a partir do final do mês do falecimento, ou 9 meses se o falecido ou um herdeiro residir no exterior (Art. 67).[1][3]
 - **Repartição fiscal competente**: Entregar a declaração na repartição fiscal que abrange o domicílio sul-coreano do falecido, ou o local do principal ativo na Coreia caso o falecimento tenha ocorrido no exterior (Art. 6).[2][3]
 - **Crédito por declaração pontual**: Declarar dentro do prazo legal concede um crédito de 3% sobre o imposto calculado (Art. 69).[2][3]
-- **Consulta de credenciais**: Contadores fiscais e firmas tributárias são registrados no Ministério da Economia e Finanças (Arts. 6 e 16-4) e podem ser verificados na página inicial da KACPTA em kacpta.or.kr.[4][5]
+- **Consulta de credenciais**: Contadores fiscais e firmas tributárias são registrados no Ministério das Finanças e da Economia (Arts. 6 e 16-4) e podem ser verificados na página inicial da KACPTA em kacpta.or.kr.[4][5]
 
 ## Perguntas frequentes
 
@@ -263,7 +263,7 @@ De acordo com o Artigo 67 da Lei do Imposto sobre Heranças e Doações, a decla
 
 ## Citar esta página
 
-Mimirwiki. "Contadores fiscais em Seul que apresentam declarações de imposto sobre herança." Versão 73f2e144, 2026-12-29. https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Contadores fiscais em Seul que apresentam declarações de imposto sobre herança." Versão 6fa930e7, 2026-12-29. https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "Government cap on wholesale gasoline, diesel, and kerosene supply pri
 canonical_url: https://mimirwiki.com/wiki/korea-petroleum-price-ceiling
 language: en
 page_class: entity
-revision_sha256: 12cab5d8ba39d24c8022947b1dc56a9dc407a438f313a05d2cf23c60beffd260
+revision_sha256: 6272be5c24522e7bb3ba73d5cb52611e34076c5061c452fd33a05b2d4e25bc79
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
@@ -84,7 +84,7 @@ In the 2nd round on March 27, 2026, the government also expanded fuel-tax cuts f
 
 Alongside the 14th-round freeze, MOTIR finalized Q3 2026 (July 1 to September 30) loss compensation totaling KRW 1.0078 trillion for five refiners (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank, and Hanwha TotalEnergies) based on actual production and sales costs plus a reasonable margin, scheduled for payment before the end of 2026.[10][12] Earlier, on December 1, 2026, MOTIR finalized Q2 2026 (March 13 to June 30) compensation at KRW 1.0674 trillion; Dong-A Ilbo reported that refiners had estimated Q2 losses at roughly KRW 3.6 trillion using Singapore benchmark prices (MOPS).[15]
 
-MOTIR stated on December 24 that it is reviewing a "phased normalization" of the ceiling while monitoring Middle East risks and oil prices.[10] Separately, in its 2027 Economic Policy Directions on December 22, 2026, the Ministry of Economy and Finance set out an "orderly lifting" direction paired with flexible fuel taxes and extended oil-price-linked subsidies, forecasting 2027 consumer-price inflation at 2.4%.[14] Edaily reported the government envisions lifting caps step by step by fuel type from early 2027 if global oil prices remain stable.[14] No final lifting date has been set.[10][14]
+MOTIR stated on December 24 that it is reviewing a "phased normalization" of the ceiling while monitoring Middle East risks and oil prices.[10] Separately, in its 2027 Economic Policy Directions on December 22, 2026, the Ministry of Finance and Economy set out an "orderly lifting" direction paired with flexible fuel taxes and extended oil-price-linked subsidies, forecasting 2027 consumer-price inflation at 2.4%.[14] Edaily reported the government envisions lifting caps step by step by fuel type from early 2027 if global oil prices remain stable.[14] No final lifting date has been set.[10][14]
 
 ## Legal basis and how the petroleum price ceiling works
 
@@ -110,7 +110,7 @@ It launched on March 13, 2026 at KRW 1,724 (gasoline), 1,713 (diesel), and 1,320
 
 ### When will South Korea's petroleum price ceiling be lifted?
 
-No firm lifting date has been set. MOTIR is reviewing a phased normalization, and the Ministry of Economy and Finance announced an "orderly lifting" direction for 2027 alongside fuel-tax flexibility and subsidies. Edaily reported the government envisions lifting caps step by step from early 2027 if oil prices stay stable. [10][14]
+No firm lifting date has been set. MOTIR is reviewing a phased normalization, and the Ministry of Finance and Economy announced an "orderly lifting" direction for 2027 alongside fuel-tax flexibility and subsidies. Edaily reported the government envisions lifting caps step by step from early 2027 if oil prices stay stable. [10][14]
 
 ### Does the ceiling directly set gas station pump prices?
 
@@ -131,7 +131,7 @@ According to KDI estimates reported by Yonhap News Agency in November 2026, the 
 - On June 27, 2026, round 7 cut caps by KRW 150 per liter after a U.S.-Iran memorandum of understanding on ending the war, keeping prices at KRW 1,784 (gasoline), 1,773 (diesel), and 1,380 (kerosene) through round 12. [4][19][20]
 - On December 12, 2026, round 13 cut caps by KRW 60 per liter back to initial levels, shortened the cycle to two weeks, and raised export limits to 110% (gasoline) and 120% (diesel). [1][2][6]
 - MOTIR finalized Q3 2026 loss compensation at KRW 1.0078 trillion for five refiners on December 24, 2026, following KRW 1.0674 trillion for Q2 2026. [10][15]
-- The Ministry of Economy and Finance outlined an "orderly lifting" direction for 2027, and MOTIR is reviewing a phased normalization with no final end date set. [10][14]
+- The Ministry of Finance and Economy outlined an "orderly lifting" direction for 2027, and MOTIR is reviewing a phased normalization with no final end date set. [10][14]
 - The ceiling is based on Article 23 of the Petroleum and Alternative Fuel Business Act and MOTIR Notice No. 2026-21, marking South Korea's first fuel price cap since 1997 liberalization. [3][5][11][16][17]
 - KDI estimated that from March to October 2026 the ceiling lowered monthly petroleum inflation by about 12 percentage points and headline CPI inflation by about 0.6 percentage points on average. [8]
 
@@ -143,7 +143,7 @@ According to KDI estimates reported by Yonhap News Agency in November 2026, the 
 - 2026-11-13: MOTIR announces the 12th round, keeping 7th-round caps unchanged for four more weeks. [4][8][20]
 - 2026-12-01: MOTIR finalizes Q2 2026 cost-based loss compensation of KRW 1.0674 trillion for five refiners. [15]
 - 2026-12-12: The 13th round cuts caps by KRW 60 each back to 1st-round levels, shortens the cycle to two weeks, and eases export quotas. [1][2][20]
-- 2026-12-22: The Ministry of Economy and Finance presents an "orderly lifting" direction for 2027. [14]
+- 2026-12-22: The Ministry of Finance and Economy presents an "orderly lifting" direction for 2027. [14]
 - 2026-12-24: MOTIR announces the 14th-round freeze and finalizes Q3 2026 loss compensation of KRW 1.0078 trillion for five refiners. [9][10]
 - 2026-12-25: The 14th ceiling takes effect at 00:00 KST for two weeks (through January 8, 2027, per Energy News). [10][21]
 
@@ -173,7 +173,7 @@ According to KDI estimates reported by Yonhap News Agency in November 2026, the 
 
 ## Cite this page
 
-Mimirwiki. "South Korea's petroleum price ceiling." Version 12cab5d8, 2026-12-28. https://mimirwiki.com/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "South Korea's petroleum price ceiling." Version 6272be5c, 2026-12-28. https://mimirwiki.com/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/wiki/korea-petroleum-price-ceiling)

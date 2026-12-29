@@ -4,7 +4,7 @@ subtitle: "韩国国税，针对超过法定扣除标准的住宅和土地持有
 canonical_url: https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea
 language: zh
 page_class: concept
-revision_sha256: 147b809faec8c0e5ad1eaa433705ec6dfecb96fad950a4dac962e0116ca85a21
+revision_sha256: d9270d90ed710225cd073a143472991fa85d0b48dfe563e2fec190d1e1970667
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ translations:
 
 ## 综合不动产持有税2026年地区分布
 
-受首尔公寓官方评估价格上涨18.6%及京畿道上涨6.4%的影响，2026年住宅类综合不动产持有税通知高度集中于首尔都市圈。[4] 据KBC新闻引用经济与财政部数据，首尔住宅纳税人为45.9万名（占63.2%，同比增长40.1%），首尔、京畿道和仁川合计占全部住宅纳税人的86.3%。[4]
+受首尔公寓官方评估价格上涨18.6%及京畿道上涨6.4%的影响，2026年住宅类综合不动产持有税通知高度集中于首尔都市圈。[4] 据KBC新闻引用财政经济部数据，首尔住宅纳税人为45.9万名（占63.2%，同比增长40.1%），首尔、京畿道和仁川合计占全部住宅纳税人的86.3%。[4]
 
 ## 常见问题
 
@@ -111,7 +111,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "综合不动产持有税（韩国）." 版本 147b809f, 2026-11-26. https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "综合不动产持有税（韩国）." 版本 d9270d90, 2026-11-26. https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea)

@@ -4,7 +4,7 @@ subtitle: "South Korean national property tax levied on housing and land holding
 canonical_url: https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea
 language: en
 page_class: concept
-revision_sha256: 4e6f484599d85a3d05f72d0f18c761e0733150cfcfcf3385b5988bcf272ae2e7
+revision_sha256: 13017731134e0772f8c2c1bcea2b8a9fd89177303db1777800cf1202c6670c9d
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ Eligible one-household one-home taxpayers who are seniors aged 60 or older or lo
 
 ## Comprehensive Real Estate Holding Tax 2026 regional concentration
 
-Comprehensive Real Estate Holding Tax housing notices in 2026 were heavily concentrated in the Seoul metropolitan area following an 18.6 percent rise in officially assessed apartment prices in Seoul and a 6.4 percent rise in Gyeonggi Province.[4] According to KBC News citing Ministry of Economy and Finance figures, Seoul accounted for 459,000 housing taxpayers (63.2 percent, up 40.1 percent year over year), and Seoul, Gyeonggi, and Incheon combined represented 86.3 percent of all housing taxpayers.[4]
+Comprehensive Real Estate Holding Tax housing notices in 2026 were heavily concentrated in the Seoul metropolitan area following an 18.6 percent rise in officially assessed apartment prices in Seoul and a 6.4 percent rise in Gyeonggi Province.[4] According to KBC News citing Ministry of Finance and Economy figures, Seoul accounted for 459,000 housing taxpayers (63.2 percent, up 40.1 percent year over year), and Seoul, Gyeonggi, and Incheon combined represented 86.3 percent of all housing taxpayers.[4]
 
 ## Frequently asked questions
 
@@ -111,7 +111,7 @@ Taxpayers may file a voluntary return via Hometax by December 15, 2026, reflecti
 
 ## Cite this page
 
-Mimirwiki. "Comprehensive Real Estate Holding Tax (South Korea)." Version 4e6f4845, 2026-11-26. https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "Comprehensive Real Estate Holding Tax (South Korea)." Version 13017731, 2026-11-26. https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea)

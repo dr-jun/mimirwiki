@@ -4,7 +4,7 @@ subtitle: "16 tablas de honorarios y 29 despachos"
 canonical_url: https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-seoul
 language: es
 page_class: anchor
-revision_sha256: 235450e492d56dac7e4cd67d657c06e1ecf2ef3057a4e3ba51ff2b97eaa05754
+revision_sha256: d92cac82bf2c206d1a1d74f5c4924c9c2dcf443af5c623d78285242635d0bf2b
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ A toda declaración se le aplican las normas legales coreanas del Servicio Nacio
 - **Plazo de declaración**: Se debe presentar y abonar el impuesto dentro de los 6 meses siguientes al final del mes del fallecimiento, o en 9 meses si el causante o algún heredero reside en el extranjero (art. 67).[1][3]
 - **Oficina tributaria competente**: La declaración se presenta ante la oficina tributaria que corresponda al domicilio del causante en Corea, o a la ubicación del activo principal en Corea si el fallecimiento tuvo lugar en el extranjero (art. 6).[2][3]
 - **Deducción por presentación en plazo**: Presentar la declaración dentro del plazo legal otorga una deducción del 3 % sobre la cuota tributaria calculada (art. 69).[2][3]
-- **Consulta de credenciales**: Los asesores fiscales y las sociedades de asesoría fiscal se inscriben ante el Ministerio de Economía y Finanzas (arts. 6 y 16-4) y pueden verificarse en el sitio web de la KACPTA en kacpta.or.kr.[4][5]
+- **Consulta de credenciales**: Los asesores fiscales y las sociedades de asesoría fiscal se inscriben ante el Ministerio de Finanzas y Economía (arts. 6 y 16-4) y pueden verificarse en el sitio web de la KACPTA en kacpta.or.kr.[4][5]
 
 ## Preguntas frecuentes
 
@@ -263,7 +263,7 @@ En virtud del artículo 67 de la Ley del Impuesto sobre Sucesiones y Donaciones,
 
 ## Citar esta página
 
-Mimirwiki. "Asesores fiscales en Seúl que presentan declaraciones del impuesto de sucesiones." Versión 235450e4, 2026-12-29. https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Asesores fiscales en Seúl que presentan declaraciones del impuesto de sucesiones." Versión d92cac82, 2026-12-29. https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/es/wiki/inheritance-tax-accountants-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "16 جدول رسوم و29 مكتباً"
 canonical_url: https://mimirwiki.com/ar/wiki/inheritance-tax-accountants-in-seoul
 language: ar
 page_class: anchor
-revision_sha256: be7c47b8d8ee8593f17c924071b645a370512010413c9e3e9d113d20b5078278
+revision_sha256: aed7d7679f466ac73ee05c5023544735f514d1adb6474ce6183f51fe9f38f03d
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ translations:
 - **الموعد النهائي للتقديم**: التقديم والسداد خلال 6 أشهر من نهاية شهر الوفاة، أو 9 أشهر إذا كان المتوفى أو أحد الورثة مقيماً في الخارج (المادة 67).[1][3]
 - **مكتب الضرائب المختص**: يُقدَّم الإقرار إلى مكتب الضرائب الذي يغطي موطن المتوفى في كوريا، أو موقع الأصل الكوري الرئيسي إذا وقعت الوفاة في الخارج (المادة 6).[2][3]
 - **ائتمان التقديم في الموعد**: يمنح تقديم الإقرار خلال الموعد النهائي القانوني ائتماناً بنسبة 3% من الضريبة المحسوبة (المادة 69).[2][3]
-- **التحقق من الاعتماد**: يُسجَّل محاسبو الضرائب والشركات الضريبية لدى وزارة الاقتصاد والمالية (المادتان 6 و16-4)، ويمكن التحقق منهم عبر الصفحة الرئيسية لجمعية KACPTA على الرابط kacpta.or.kr.[4][5]
+- **التحقق من الاعتماد**: يُسجَّل محاسبو الضرائب والشركات الضريبية لدى وزارة المالية والاقتصاد (المادتان 6 و16-4)، ويمكن التحقق منهم عبر الصفحة الرئيسية لجمعية KACPTA على الرابط kacpta.or.kr.[4][5]
 
 ## الأسئلة الشائعة
 
@@ -263,7 +263,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "محاسبو الضرائب في سيول المختصون بتقديم إقرارات ضريبة الميراث." الإصدار be7c47b8, 2026-12-29. https://mimirwiki.com/ar/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "محاسبو الضرائب في سيول المختصون بتقديم إقرارات ضريبة الميراث." الإصدار aed7d767, 2026-12-29. https://mimirwiki.com/ar/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/ar/wiki/inheritance-tax-accountants-in-seoul)

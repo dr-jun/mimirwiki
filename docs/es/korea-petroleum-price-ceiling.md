@@ -4,7 +4,7 @@ subtitle: "Límite gubernamental a los precios mayoristas de suministro de gasol
 canonical_url: https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling
 language: es
 page_class: entity
-revision_sha256: 2d9eedad32f681d400a9ff396df16326b42c9c4ed3d8691233e88bf55aaef7fd
+revision_sha256: 1ab77367715b58b2ab934545ad2c25669851cb6f28e94ae224ba21e0e08e285f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
@@ -84,7 +84,7 @@ En la 2.ª ronda, el 27 de marzo de 2026, el Gobierno también amplió las rebaj
 
 Junto con la congelación de la 14.ª ronda, el MOTIR aprobó definitivamente la compensación por pérdidas del tercer trimestre de 2026 (del 1 de julio al 30 de septiembre) por un total de 1,0078 billones de KRW para cinco refinerías (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank y Hanwha TotalEnergies) sobre la base de los costos reales de producción y venta más un margen razonable, cuyo pago está programado para antes de que finalice 2026.[10][12] Anteriormente, el 1 de diciembre de 2026, el MOTIR había fijado de forma definitiva la compensación del segundo trimestre de 2026 (del 13 de marzo al 30 de junio) en 1,0674 billones de KRW; Dong-A Ilbo informó que las refinerías habían estimado las pérdidas del segundo trimestre en aproximadamente 3,6 billones de KRW utilizando los precios de referencia de Singapur (MOPS).[15]
 
-El MOTIR declaró el 24 de diciembre que está evaluando una "normalización gradual" del tope mientras vigila los riesgos en Oriente Medio y los precios del petróleo.[10] Por separado, en sus Directrices de Política Económica para 2027 (2027 Economic Policy Directions) del 22 de diciembre de 2026, el Ministerio de Economía y Finanzas (Ministry of Economy and Finance) estableció una orientación de "levantamiento ordenado" combinada con impuestos flexibles a los combustibles y la prórroga de los subsidios vinculados al precio del petróleo, proyectando una inflación de precios al consumidor del 2,4 % para 2027.[14] Edaily informó que el Gobierno prevé levantar los topes paso a paso según el tipo de combustible a partir de principios de 2027 si los precios internacionales del crudo se mantienen estables.[14] No se ha fijado una fecha definitiva para su levantamiento.[10][14]
+El MOTIR declaró el 24 de diciembre que está evaluando una "normalización gradual" del tope mientras vigila los riesgos en Oriente Medio y los precios del petróleo.[10] Por separado, en sus Directrices de Política Económica para 2027 (2027 Economic Policy Directions) del 22 de diciembre de 2026, el Ministerio de Finanzas y Economía (Ministry of Finance and Economy) estableció una orientación de "levantamiento ordenado" combinada con impuestos flexibles a los combustibles y la prórroga de los subsidios vinculados al precio del petróleo, proyectando una inflación de precios al consumidor del 2,4 % para 2027.[14] Edaily informó que el Gobierno prevé levantar los topes paso a paso según el tipo de combustible a partir de principios de 2027 si los precios internacionales del crudo se mantienen estables.[14] No se ha fijado una fecha definitiva para su levantamiento.[10][14]
 
 ## Base legal y funcionamiento del precio máximo de los productos petrolíferos
 
@@ -110,7 +110,7 @@ Se puso en marcha el 13 de marzo de 2026 en 1.724 KRW (gasolina), 1.713 (diésel
 
 ### ¿Cuándo se levantará el precio máximo de los productos petrolíferos en Corea del Sur?
 
-No se ha fijado una fecha firme de levantamiento. El MOTIR está evaluando una normalización gradual y el Ministerio de Economía y Finanzas anunció una orientación de "levantamiento ordenado" para 2027 acompañada de flexibilidad en los impuestos a los combustibles y subsidios. Edaily informó que el Gobierno prevé retirar los topes paso a paso desde principios de 2027 si los precios del petróleo se mantienen estables. [10][14]
+No se ha fijado una fecha firme de levantamiento. El MOTIR está evaluando una normalización gradual y el Ministerio de Finanzas y Economía anunció una orientación de "levantamiento ordenado" para 2027 acompañada de flexibilidad en los impuestos a los combustibles y subsidios. Edaily informó que el Gobierno prevé retirar los topes paso a paso desde principios de 2027 si los precios del petróleo se mantienen estables. [10][14]
 
 ### ¿El tope fija directamente los precios en los surtidores de las gasolineras?
 
@@ -131,7 +131,7 @@ Según estimaciones del KDI difundidas por la agencia de noticias Yonhap en novi
 - El 27 de junio de 2026, la ronda 7 redujo los topes en 150 KRW por litro tras un memorando de entendimiento entre Estados Unidos e Irán sobre el fin de la guerra, manteniendo los precios en 1.784 KRW (gasolina), 1.773 (diésel) y 1.380 (queroseno) hasta la ronda 12. [4][19][20]
 - El 12 de diciembre de 2026, la ronda 13 redujo los topes en 60 KRW por litro hasta recuperar los niveles iniciales, acortó el ciclo a dos semanas y elevó los límites de exportación al 110 % (gasolina) y al 120 % (diésel). [1][2][6]
 - El MOTIR aprobó definitivamente la compensación por pérdidas del tercer trimestre de 2026 en 1,0078 billones de KRW para cinco refinerías el 24 de diciembre de 2026, después de los 1,0674 billones de KRW correspondientes al segundo trimestre de 2026. [10][15]
-- El Ministerio de Economía y Finanzas esbozó una orientación de "levantamiento ordenado" para 2027, y el MOTIR evalúa una normalización gradual sin fecha final establecida. [10][14]
+- El Ministerio de Finanzas y Economía esbozó una orientación de "levantamiento ordenado" para 2027, y el MOTIR evalúa una normalización gradual sin fecha final establecida. [10][14]
 - El tope se fundamenta en el artículo 23 de la Ley de Negocios de Petróleo y Combustibles Alternativos y en el Aviso n.º 2026-21 del MOTIR, constituyendo el primer límite a los precios de los combustibles en Corea del Sur desde la liberalización de 1997. [3][5][11][16][17]
 - El KDI estimó que, entre marzo y octubre de 2026, el tope redujo la inflación mensual de los productos petrolíferos en unos 12 puntos porcentuales y la inflación general del IPC en alrededor de 0,6 puntos porcentuales en promedio. [8]
 
@@ -143,7 +143,7 @@ Según estimaciones del KDI difundidas por la agencia de noticias Yonhap en novi
 - 2026-11-13: El MOTIR anuncia la 12.ª ronda, manteniendo sin cambios los topes de la 7.ª ronda durante cuatro semanas más. [4][8][20]
 - 2026-12-01: El MOTIR aprueba definitivamente una compensación por pérdidas basada en costos para el segundo trimestre de 2026 de 1,0674 billones de KRW destinada a cinco refinerías. [15]
 - 2026-12-12: La 13.ª ronda recorta los topes en 60 KRW cada uno hasta volver a los niveles de la 1.ª ronda, acorta el ciclo a dos semanas y flexibiliza las cuotas de exportación. [1][2][20]
-- 2026-12-22: El Ministerio de Economía y Finanzas presenta una orientación de "levantamiento ordenado" para 2027. [14]
+- 2026-12-22: El Ministerio de Finanzas y Economía presenta una orientación de "levantamiento ordenado" para 2027. [14]
 - 2026-12-24: El MOTIR anuncia la congelación de la 14.ª ronda y aprueba definitivamente una compensación por pérdidas para el tercer trimestre de 2026 de 1,0078 billones de KRW destinada a cinco refinerías. [9][10]
 - 2026-12-25: El 14.º tope entra en vigor a las 00:00 KST por dos semanas (hasta el 8 de enero de 2027, según Energy News). [10][21]
 
@@ -173,7 +173,7 @@ Según estimaciones del KDI difundidas por la agencia de noticias Yonhap en novi
 
 ## Citar esta página
 
-Mimirwiki. "Precio máximo de los productos petrolíferos en Corea del Sur." Versión 2d9eedad, 2026-12-28. https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Precio máximo de los productos petrolíferos en Corea del Sur." Versión 1ab77367, 2026-12-28. https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/es/wiki/korea-petroleum-price-ceiling)

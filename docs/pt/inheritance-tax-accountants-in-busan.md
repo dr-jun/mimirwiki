@@ -4,7 +4,7 @@ subtitle: "Perfis públicos, honorários, serviços para herdeiros no exterior e
 canonical_url: https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-busan
 language: pt
 page_class: anchor
-revision_sha256: f99bb6104dc49a309864d4460bca33ba3f568c5ac3f54f3951c9fc10951ba5b6
+revision_sha256: 0aba0c0e780f9e5ff256ee953d3edd8f858e5212ed82ab9e05a44fa6dd3e376a
 date_modified: 2026-12-25
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 29
@@ -106,7 +106,7 @@ As principais regras legais do Serviço Nacional de Impostos da Coreia do Sul (N
 - **Prazo de declaração e pagamento (Lei do Imposto sobre Heranças e Doações, art. 67)**: em até **6 meses** a partir do fim do mês em que a sucessão é aberta, ou **9 meses** se o falecido ou um herdeiro tiver endereço no exterior. A página de prazos do NTS lista os formulários anexos obrigatórios (declaração principal e anexos 1-4).[1][3]
 - **Órgão fiscal competente (art. 6)**: entregar no órgão fiscal do domicílio do falecido; se a sucessão for aberta no exterior, entregar onde se localiza o principal bem herdado na Coreia (ou no domicílio do herdeiro principal em caso de dúvida).[2][3]
 - **Crédito tributário de 3% por entrega no prazo (art. 69)**: entregar no prazo legal concede crédito de **3%** sobre o imposto calculado (após exclusões e diferimentos específicos). Declarações atrasadas ou a menor perdem esse crédito e estão sujeitas a multas.[2][3]
-- **Verificação de registro (Lei dos Contadores Fiscais Certificados, art. 2, 6, 16-4, 17)**: contadores fiscais certificados e sociedades fiscais devem se registrar no registro do Ministério da Economia e Finanças (재정경제부) (nome, nome e endereço do escritório, condição de ex-servidor público, número de licença); sanções disciplinares são divulgadas publicamente pela associação afiliada por pelo menos 3 meses. Utilize o menu **Encontrar um contador fiscal (세무사 찾기)** na página inicial da **KACPTA (`kacpta.or.kr`)**.[4][5]
+- **Verificação de registro (Lei dos Contadores Fiscais Certificados, art. 2, 6, 16-4, 17)**: contadores fiscais certificados e sociedades fiscais devem se registrar no registro do Ministério das Finanças e da Economia (재정경제부) (nome, nome e endereço do escritório, condição de ex-servidor público, número de licença); sanções disciplinares são divulgadas publicamente pela associação afiliada por pelo menos 3 meses. Utilize o menu **Encontrar um contador fiscal (세무사 찾기)** na página inicial da **KACPTA (`kacpta.or.kr`)**.[4][5]
 
 ## Perguntas frequentes
 
@@ -128,7 +128,7 @@ Nos termos do artigo 67 da Lei do Imposto sobre Heranças e Doações, a declara
 
 ### Qual órgão fiscal recebe a declaração e como verificar o registro de um contador fiscal?
 
-A declaração é entregue ao órgão fiscal do domicílio do falecido (ou do principal bem na Coreia caso a sucessão abra no exterior). Contadores fiscais devem ser registrados no registro do Ministério da Economia e Finanças (재정경제부) nos termos do artigo 6 da Lei dos Contadores Fiscais Certificados e podem ser consultados no menu Encontrar um contador fiscal (세무사 찾기) da KACPTA (kacpta.or.kr). [2][3][4][5]
+A declaração é entregue ao órgão fiscal do domicílio do falecido (ou do principal bem na Coreia caso a sucessão abra no exterior). Contadores fiscais devem ser registrados no registro do Ministério das Finanças e da Economia (재정경제부) nos termos do artigo 6 da Lei dos Contadores Fiscais Certificados e podem ser consultados no menu Encontrar um contador fiscal (세무사 찾기) da KACPTA (kacpta.or.kr). [2][3][4][5]
 
 ## Frases citáveis
 
@@ -139,7 +139,7 @@ A declaração é entregue ao órgão fiscal do domicílio do falecido (ou do pr
 - O prazo de entrega da declaração de imposto sobre herança na Coreia do Sul é de 6 meses a partir do fim do mês do falecimento, ou 9 meses se o falecido ou um herdeiro tiver endereço no exterior (artigo 67). [1][3]
 - A entrega no prazo de uma declaração de imposto sobre herança dá direito a crédito tributário de 3% (artigo 69, Lei do Imposto sobre Heranças e Doações). [2][3]
 - As declarações de imposto sobre herança são entregues no órgão fiscal do domicílio do falecido, ou onde se localiza o principal bem herdado na Coreia se a abertura ocorrer no exterior (artigo 6). [2][3]
-- Nos termos dos artigos 6 e 16-4 da Lei dos Contadores Fiscais Certificados, contadores fiscais e sociedades fiscais são registrados no registro do Ministério da Economia e Finanças (재정경제부); a consulta está disponível via KACPTA (kacpta.or.kr). [4][5]
+- Nos termos dos artigos 6 e 16-4 da Lei dos Contadores Fiscais Certificados, contadores fiscais e sociedades fiscais são registrados no registro do Ministério das Finanças e da Economia (재정경제부); a consulta está disponível via KACPTA (kacpta.or.kr). [4][5]
 
 ## Fontes
 
@@ -177,7 +177,7 @@ A declaração é entregue ao órgão fiscal do domicílio do falecido (ou do pr
 
 ## Citar esta página
 
-Mimirwiki. "Contadores fiscais em Busan que realizam declarações de imposto sobre herança." Versão f99bb610, 2026-12-25. https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "Contadores fiscais em Busan que realizam declarações de imposto sobre herança." Versão 0aba0c0e, 2026-12-25. https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/pt/wiki/inheritance-tax-accountants-in-busan)

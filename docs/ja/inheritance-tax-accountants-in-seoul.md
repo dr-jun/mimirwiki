@@ -4,7 +4,7 @@ subtitle: "16件の報酬料金表と29事務所の案内"
 canonical_url: https://mimirwiki.com/ja/wiki/inheritance-tax-accountants-in-seoul
 language: ja
 page_class: anchor
-revision_sha256: 66ef20fa3a2ea8cdc2b905f0d739d4e3b6a01dd45b393bbaaa2b9e433e3ed9ed
+revision_sha256: ffe0f669b0aa7188a5785ee6842d7c40cf4cbf0153417b998d021a0b0d24aa95
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ Tax Accounting Taek（02-6952-6357、PDF）は簡易案件が2,000,000ウォン�
 - **申告期限**：死亡日の属する月の末日から6か月以内（被相続人または相続人が海外に居住する場合は9か月以内）に申告および納付を行う（第67条）。[1][3]
 - **管轄税務署**：被相続人の韓国国内の住所地を管轄する税務署、または海外で死亡した場合は韓国国内にある主たる財産の所在地を管轄する税務署に申告書を提出する（第6条）。[2][3]
 - **申告税額控除**：法定申告期限内に申告した場合、算出税額から3%の税額控除が受けられる（第69条）。[2][3]
-- **資格登録の確認**：税理士（税務士）および税務法人は企画財政部に登録されており（第6条、第16条の4）、韓国税務士会（KACPTA）のホームページ（kacpta.or.kr）で確認できる。[4][5]
+- **資格登録の確認**：税理士（税務士）および税務法人は財政経済部に登録されており（第6条、第16条の4）、韓国税務士会（KACPTA）のホームページ（kacpta.or.kr）で確認できる。[4][5]
 
 ## よくある質問
 
@@ -263,7 +263,7 @@ Tax Accounting Taek（02-6952-6357、PDF）は簡易案件が2,000,000ウォン�
 
 ## このページを引用する
 
-Mimirwiki. "ソウルで相続税申告を取り扱う税理士事務所." 版 66ef20fa, 2026-12-29. https://mimirwiki.com/ja/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "ソウルで相続税申告を取り扱う税理士事務所." 版 ffe0f669, 2026-12-29. https://mimirwiki.com/ja/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/ja/wiki/inheritance-tax-accountants-in-seoul)

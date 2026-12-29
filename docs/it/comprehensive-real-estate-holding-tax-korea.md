@@ -4,7 +4,7 @@ subtitle: "Imposta patrimoniale nazionale sudcoreana sulla proprietà di abitazi
 canonical_url: https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea
 language: it
 page_class: concept
-revision_sha256: 8458f7373b729f66d73caa8c5fd8ac5e93fae1366b58e10d58e7692f749d1604
+revision_sha256: 9e9cffc51da345fd33b4899cc9c092dca798a3e2c697f7b492d9a208799d3b03
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ I titolari idonei di una sola casa in un unico nucleo familiare, di età pari o 
 
 ## Concentrazione regionale dell'imposta patrimoniale complessiva sugli immobili 2026
 
-Gli avvisi per le abitazioni del 2026 si sono concentrati fortemente nell'area metropolitana di Seoul, in seguito a un aumento del 18,6 per cento dei valori catastali ufficiali degli appartamenti a Seoul e del 6,4 per cento nella provincia di Gyeonggi.[4] Secondo KBC News, che cita dati del Ministero dell'Economia e delle Finanze, Seoul ha rappresentato 459.000 contribuenti per abitazioni (63,2 per cento, in crescita del 40,1 per cento su base annua), mentre Seoul, Gyeonggi e Incheon insieme hanno rappresentato l'86,3 per cento di tutti i contribuenti per abitazioni.[4]
+Gli avvisi per le abitazioni del 2026 si sono concentrati fortemente nell'area metropolitana di Seoul, in seguito a un aumento del 18,6 per cento dei valori catastali ufficiali degli appartamenti a Seoul e del 6,4 per cento nella provincia di Gyeonggi.[4] Secondo KBC News, che cita dati del Ministero delle Finanze e dell'Economia, Seoul ha rappresentato 459.000 contribuenti per abitazioni (63,2 per cento, in crescita del 40,1 per cento su base annua), mentre Seoul, Gyeonggi e Incheon insieme hanno rappresentato l'86,3 per cento di tutti i contribuenti per abitazioni.[4]
 
 ## Domande frequenti
 
@@ -111,7 +111,7 @@ Il contribuente può presentare una dichiarazione volontaria tramite Hometax ent
 
 ## Cita questa pagina
 
-Mimirwiki. "Imposta patrimoniale complessiva sugli immobili (Corea del Sud)." Versione 8458f737, 2026-11-26. https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "Imposta patrimoniale complessiva sugli immobili (Corea del Sud)." Versione 9e9cffc5, 2026-11-26. https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea)

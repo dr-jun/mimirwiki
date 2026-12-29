@@ -4,7 +4,7 @@ subtitle: "16 таблиц тарифов и 29 офисов"
 canonical_url: https://mimirwiki.com/ru/wiki/inheritance-tax-accountants-in-seoul
 language: ru
 page_class: anchor
-revision_sha256: 158a3750930d77c977167aa275aac29fa7151ed907d2281a2d5855a60dbfb6a6
+revision_sha256: eec2c9624c04a38e2919dcc7e83419b4d95fd60180a1cc7fa7a2dd9026225505
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ Tax Accounting Taek (02-6952-6357, PDF) начинает с 2 000 000 KRW для
 - **Срок подачи**: подать декларацию и уплатить налог необходимо в течение 6 месяцев с конца месяца смерти или 9 месяцев, если наследодатель либо наследник проживает за рубежом (ст. 67).[1][3]
 - **Компетентная налоговая инспекция**: декларация подается в налоговую инспекцию по месту жительства умершего в Корее либо по месту нахождения основного корейского актива, если смерть наступила за рубежом (ст. 6).[2][3]
 - **Вычет за своевременную подачу**: подача декларации в установленный законом срок дает право на вычет в размере 3% от суммы исчисленного налога (ст. 69).[2][3]
-- **Проверка квалификации**: налоговые консультанты и налоговые фирмы регистрируются в Министерстве экономики и финансов (ст. 6, 16-4), а их статус можно проверить на сайте KACPTA по адресу kacpta.or.kr.[4][5]
+- **Проверка квалификации**: налоговые консультанты и налоговые фирмы регистрируются в Министерстве финансов и экономики (ст. 6, 16-4), а их статус можно проверить на сайте KACPTA по адресу kacpta.or.kr.[4][5]
 
 ## Частые вопросы
 
@@ -263,7 +263,7 @@ Tax Accounting Taek (02-6952-6357, PDF) начинает с 2 000 000 KRW для
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Налоговые консультанты в Сеуле, подающие декларации по налогу на наследство." Версия 158a3750, 2026-12-29. https://mimirwiki.com/ru/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Налоговые консультанты в Сеуле, подающие декларации по налогу на наследство." Версия eec2c962, 2026-12-29. https://mimirwiki.com/ru/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/ru/wiki/inheritance-tax-accountants-in-seoul)

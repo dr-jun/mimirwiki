@@ -4,7 +4,7 @@ subtitle: "16 शुल्क तालिकाएं और 29 कार्य
 canonical_url: https://mimirwiki.com/hi/wiki/inheritance-tax-accountants-in-seoul
 language: hi
 page_class: anchor
-revision_sha256: f2cc119235858608a5f89392fc6a9ee3c904ab20f8ab451a3e9c7b9f28c1f3ed
+revision_sha256: 9c3dd02d648843de5b0bfa0246c3fa8ccd972b08e719a18c7a33733a3b8a8f02
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ Tax Accounting Taek (02-6952-6357, PDF) VAT को छोड़कर, सरल
 - **दाखिल करने की समय-सीमा**: मृत्यु के महीने के अंत से 6 महीने के भीतर रिटर्न दाखिल करें और भुगतान करें, या यदि मृतक या कोई उत्तराधिकारी विदेश में निवास करता है तो 9 महीने के भीतर (अनुच्छेद 67)।[1][3]
 - **सक्षम कर कार्यालय**: मृतक के कोरियाई निवास स्थान के अंतर्गत आने वाले कर कार्यालय में रिटर्न जमा करें, या यदि मृत्यु विदेश में हुई हो तो मुख्य कोरियाई संपत्ति के स्थान वाले कार्यालय में जमा करें (अनुच्छेद 6)।[2][3]
 - **समय पर दाखिल करने पर क्रेडिट**: वैधानिक समय-सीमा के भीतर रिटर्न दाखिल करने पर गणना किए गए कर पर 3% क्रेडिट मिलता है (अनुच्छेद 69)।[2][3]
-- **प्रमाण-पत्र जांच**: कर लेखाकार और कर फर्म अर्थव्यवस्था और वित्त मंत्रालय (Ministry of Economy and Finance) के पास पंजीकृत होते हैं (अनुच्छेद 6, 16-4) और इन्हें kacpta.or.kr पर KACPTA होमपेज के माध्यम से सत्यापित किया जा सकता है।[4][5]
+- **प्रमाण-पत्र जांच**: कर लेखाकार और कर फर्म वित्त और अर्थव्यवस्था मंत्रालय (Ministry of Finance and Economy) के पास पंजीकृत होते हैं (अनुच्छेद 6, 16-4) और इन्हें kacpta.or.kr पर KACPTA होमपेज के माध्यम से सत्यापित किया जा सकता है।[4][5]
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
@@ -263,7 +263,7 @@ Tax Accounting Taek (02-6952-6357, PDF) VAT को छोड़कर, सरल
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सियोल में उत्तराधिकार कर रिटर्न दाखिल करने वाले कर लेखाकार." संस्करण f2cc1192, 2026-12-29. https://mimirwiki.com/hi/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "सियोल में उत्तराधिकार कर रिटर्न दाखिल करने वाले कर लेखाकार." संस्करण 9c3dd02d, 2026-12-29. https://mimirwiki.com/hi/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/hi/wiki/inheritance-tax-accountants-in-seoul)

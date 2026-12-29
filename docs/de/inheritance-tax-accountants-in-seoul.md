@@ -4,7 +4,7 @@ subtitle: "Gebühren von 16 Kanzleien"
 canonical_url: https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-seoul
 language: de
 page_class: anchor
-revision_sha256: 298f04841a9ace18a20f3d606856780e67fc383b3b9c0b60994acb2cdf1c5d6b
+revision_sha256: b9ab1e9aa9af1314b74a4a7ea5087948e66869524c22cffe49a97809d2747c1f
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ Für jede Einreichung gelten die gesetzlichen Bestimmungen Koreas des Nationalen
 - **Abgabefrist**: Einreichung und Zahlung innerhalb von 6 Monaten ab Ende des Sterbemonats, oder innerhalb von 9 Monaten, wenn der Erblasser oder ein Erbe im Ausland wohnt (Art. 67).[1][3]
 - **Zuständiges Finanzamt**: Abgabe der Erklärung beim Finanzamt, das für den koreanischen Wohnsitz des Erblassers zuständig ist, oder am Standort des wichtigsten koreanischen Vermögenswerts, sofern der Tod im Ausland eingetreten ist (Art. 6).[2][3]
 - **Gutschrift bei fristgerechter Abgabe**: Die Einreichung innerhalb der gesetzlichen Frist bringt eine Gutschrift von 3 % auf die berechnete Steuer (Art. 69).[2][3]
-- **Zulassungsprüfung**: Steuerberater und Steuerberatungsgesellschaften sind beim Ministerium für Wirtschaft und Finanzen (Ministry of Economy and Finance) registriert (Art. 6, 16-4) und können auf der KACPTA-Website unter kacpta.or.kr überprüft werden.[4][5]
+- **Zulassungsprüfung**: Steuerberater und Steuerberatungsgesellschaften sind beim Ministerium für Finanzen und Wirtschaft (Ministry of Finance and Economy) registriert (Art. 6, 16-4) und können auf der KACPTA-Website unter kacpta.or.kr überprüft werden.[4][5]
 
 ## Häufig gestellte Fragen
 
@@ -263,7 +263,7 @@ Gemäß Artikel 67 des Erbschaft- und Schenkungsteuergesetzes (Inheritance and G
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Steuerberater in Seoul für Erbschaftsteuererklärungen." Version 298f0484, 2026-12-29. https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Steuerberater in Seoul für Erbschaftsteuererklärungen." Version b9ab1e9a, 2026-12-29. https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-seoul)

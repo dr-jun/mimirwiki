@@ -4,7 +4,7 @@ subtitle: "16 fee tables, 29 offices"
 canonical_url: https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul
 language: en
 page_class: anchor
-revision_sha256: ef06a6b9b9953cc5daaba1df479f18449b452cd80568d9968d71bb182dc2aa70
+revision_sha256: 2859b62226f974991a8784b889e9bd7dd8742b03d32b1544609088c0dd8a05cd
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 52
@@ -166,7 +166,7 @@ Korean statutory rules from the National Tax Service, the Inheritance and Gift T
 - **Filing deadline**: File and pay within 6 months from the end of the month of death, or 9 months if the decedent or an heir resides abroad (Art. 67).[1][3]
 - **Competent tax office**: Submit the return to the tax office covering the decedent's Korean domicile, or the location of the main Korean asset if death occurred abroad (Art. 6).[2][3]
 - **Timely-filing credit**: Filing within the statutory deadline earns a 3% credit on calculated tax (Art. 69).[2][3]
-- **Credential lookup**: Tax accountants and tax firms register with the Ministry of Economy and Finance (Art. 6, 16-4) and can be verified on the KACPTA homepage at kacpta.or.kr.[4][5]
+- **Credential lookup**: Tax accountants and tax firms register with the Ministry of Finance and Economy (Art. 6, 16-4) and can be verified on the KACPTA homepage at kacpta.or.kr.[4][5]
 
 ## Frequently asked questions
 
@@ -263,7 +263,7 @@ Under Article 67 of the Inheritance and Gift Tax Act, the return is due within 6
 
 ## Cite this page
 
-Mimirwiki. "Tax accountants in Seoul that file inheritance tax returns." Version ef06a6b9, 2026-12-29. https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul
+Mimirwiki. "Tax accountants in Seoul that file inheritance tax returns." Version 2859b622, 2026-12-29. https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul](https://mimirwiki.com/wiki/inheritance-tax-accountants-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "Staatliche Obergrenze für die von Raffinerien berechneten Großhande
 canonical_url: https://mimirwiki.com/de/wiki/korea-petroleum-price-ceiling
 language: de
 page_class: entity
-revision_sha256: 59bd21fdb835c18ea1f514750606a100e54ddb1cfa9411bd3b9e2ec0074d063a
+revision_sha256: acd624c223db6d4c4db703e1bcc92602b00cfef33af818fb098bcb454790c6b2
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
@@ -84,7 +84,7 @@ In der 2. Runde am 27. März 2026 weitete die Regierung zudem die Kraftstoffsteu
 
 Parallel zum Einfrieren in der 14. Runde setzte das MOTIR den Verlustausgleich für das 3. Quartal 2026 (1. Juli bis 30. September) auf insgesamt 1,0078 Billionen KRW für fünf Raffinerien (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank und Hanwha TotalEnergies) endgültig fest; die Berechnung beruht auf den tatsächlichen Produktions- und Vertriebskosten zuzüglich einer angemessenen Marge, wobei die Auszahlung noch vor Ende 2026 vorgesehen ist.[10][12] Zuvor hatte das MOTIR am 1. Dezember 2026 die Entschädigung für das 2. Quartal 2026 (13. März bis 30. Juni) auf 1,0674 Billionen KRW festgelegt; die Zeitung Dong-A Ilbo berichtete, dass die Raffinerien ihre Verluste im 2. Quartal anhand der Singapurer Referenzpreise (MOPS) auf rund 3,6 Billionen KRW geschätzt hatten.[15]
 
-Das MOTIR erklärte am 24. Dezember, es prüfe unter Beobachtung der Risiken im Nahen Osten und der Ölpreise eine "schrittweise Normalisierung" der Preisobergrenze.[10] Unabhängig davon gab das Ministerium für Wirtschaft und Finanzen (Ministry of Economy and Finance) am 22. Dezember 2026 in seinen Wirtschaftspolitischen Leitlinien für 2027 (2027 Economic Policy Directions) die Richtung einer "geordneten Aufhebung" vor, flankiert von flexiblen Kraftstoffsteuern und verlängerten ölpreisgebundenen Subventionen, und prognostizierte für 2027 eine Verbraucherpreisinflation von 2,4 %.[14] Edaily berichtete, die Regierung erwäge, die Obergrenzen ab Anfang 2027 schrittweise nach Kraftstoffart aufzuheben, sofern die weltweiten Ölpreise stabil bleiben.[14] Ein endgültiges Aufhebungsdatum wurde nicht festgelegt.[10][14]
+Das MOTIR erklärte am 24. Dezember, es prüfe unter Beobachtung der Risiken im Nahen Osten und der Ölpreise eine "schrittweise Normalisierung" der Preisobergrenze.[10] Unabhängig davon gab das Ministerium für Finanzen und Wirtschaft (Ministry of Finance and Economy) am 22. Dezember 2026 in seinen Wirtschaftspolitischen Leitlinien für 2027 (2027 Economic Policy Directions) die Richtung einer "geordneten Aufhebung" vor, flankiert von flexiblen Kraftstoffsteuern und verlängerten ölpreisgebundenen Subventionen, und prognostizierte für 2027 eine Verbraucherpreisinflation von 2,4 %.[14] Edaily berichtete, die Regierung erwäge, die Obergrenzen ab Anfang 2027 schrittweise nach Kraftstoffart aufzuheben, sofern die weltweiten Ölpreise stabil bleiben.[14] Ein endgültiges Aufhebungsdatum wurde nicht festgelegt.[10][14]
 
 ## Rechtsgrundlage und Funktionsweise der Mineralölpreisobergrenze
 
@@ -110,7 +110,7 @@ Er startete am 13. März 2026 bei 1.724 KRW (Benzin), 1.713 (Diesel) und 1.320 (
 
 ### Wann wird die Mineralölpreisobergrenze in Südkorea aufgehoben?
 
-Ein festes Aufhebungsdatum wurde noch nicht bestimmt. Das MOTIR prüft eine schrittweise Normalisierung, und das Ministerium für Wirtschaft und Finanzen kündigte für 2027 die Leitlinie einer "geordneten Aufhebung" begleitet von flexiblen Kraftstoffsteuern und Subventionen an. Laut Edaily plant die Regierung, die Obergrenzen ab Anfang 2027 schrittweise aufzuheben, sofern die Ölpreise stabil bleiben. [10][14]
+Ein festes Aufhebungsdatum wurde noch nicht bestimmt. Das MOTIR prüft eine schrittweise Normalisierung, und das Ministerium für Finanzen und Wirtschaft kündigte für 2027 die Leitlinie einer "geordneten Aufhebung" begleitet von flexiblen Kraftstoffsteuern und Subventionen an. Laut Edaily plant die Regierung, die Obergrenzen ab Anfang 2027 schrittweise aufzuheben, sofern die Ölpreise stabil bleiben. [10][14]
 
 ### Legt die Obergrenze direkt die Zapfsäulenpreise an Tankstellen fest?
 
@@ -131,7 +131,7 @@ Laut Schätzungen des KDI, über die die Nachrichtenagentur Yonhap im November 2
 - Am 27. Juni 2026 senkte Runde 7 die Obergrenzen nach einer Absichtserklärung zwischen den USA und dem Iran zur Kriegsbeendigung um 150 KRW pro Liter und hielt die Preise bis Runde 12 bei 1.784 KRW (Benzin), 1.773 (Diesel) und 1.380 (Petroleum). [4][19][20]
 - Am 12. Dezember 2026 senkte Runde 13 die Obergrenzen um 60 KRW pro Liter zurück auf das Ausgangsniveau, verkürzte den Zyklus auf zwei Wochen und hob die Exportgrenzen auf 110 % (Benzin) und 120 % (Diesel) an. [1][2][6]
 - Das MOTIR legte am 24. Dezember 2026 den Verlustausgleich für das 3. Quartal 2026 für fünf Raffinerien auf 1,0078 Billionen KRW fest, nach 1,0674 Billionen KRW für das 2. Quartal 2026. [10][15]
-- Das Ministerium für Wirtschaft und Finanzen skizzierte für 2027 die Richtung einer "geordneten Aufhebung", und das MOTIR prüft eine schrittweise Normalisierung ohne festgelegtes Enddatum. [10][14]
+- Das Ministerium für Finanzen und Wirtschaft skizzierte für 2027 die Richtung einer "geordneten Aufhebung", und das MOTIR prüft eine schrittweise Normalisierung ohne festgelegtes Enddatum. [10][14]
 - Die Obergrenze basiert auf Artikel 23 des Gesetzes über das Mineralöl- und Alternativkraftstoffgewerbe sowie der MOTIR-Bekanntmachung Nr. 2026-21 und ist Südkoreas erster Kraftstoffpreisdeckel seit der Liberalisierung von 1997. [3][5][11][16][17]
 - Das KDI schätzte, dass die Obergrenze von März bis Oktober 2026 die monatliche Mineralölinflation um etwa 12 Prozentpunkte und die allgemeine VPI-Inflation im Durchschnitt um etwa 0,6 Prozentpunkte senkte. [8]
 
@@ -143,7 +143,7 @@ Laut Schätzungen des KDI, über die die Nachrichtenagentur Yonhap im November 2
 - 2026-11-13: Das MOTIR gibt die 12. Runde bekannt und belässt die Obergrenzen der 7. Runde für vier weitere Wochen unverändert. [4][8][20]
 - 2026-12-01: Das MOTIR legt den kostenbasierten Verlustausgleich für das 2. Quartal 2026 in Höhe von 1,0674 Billionen KRW für fünf Raffinerien endgültig fest. [15]
 - 2026-12-12: Die 13. Runde senkt die Obergrenzen um jeweils 60 KRW zurück auf das Niveau der 1. Runde, verkürzt den Zyklus auf zwei Wochen und lockert die Exportquoten. [1][2][20]
-- 2026-12-22: Das Ministerium für Wirtschaft und Finanzen stellt für 2027 die Leitlinie einer "geordneten Aufhebung" vor. [14]
+- 2026-12-22: Das Ministerium für Finanzen und Wirtschaft stellt für 2027 die Leitlinie einer "geordneten Aufhebung" vor. [14]
 - 2026-12-24: Das MOTIR gibt das Einfrieren in der 14. Runde bekannt und setzt den Verlustausgleich für das 3. Quartal 2026 auf 1,0078 Billionen KRW für fünf Raffinerien endgültig fest. [9][10]
 - 2026-12-25: Die 14. Obergrenze tritt um 00:00 Uhr KST für zwei Wochen in Kraft (laut Energy News bis zum 8. Januar 2027). [10][21]
 
@@ -173,7 +173,7 @@ Laut Schätzungen des KDI, über die die Nachrichtenagentur Yonhap im November 2
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Mineralölpreisobergrenze in Südkorea." Version 59bd21fd, 2026-12-28. https://mimirwiki.com/de/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Mineralölpreisobergrenze in Südkorea." Version acd624c2, 2026-12-28. https://mimirwiki.com/de/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/de/wiki/korea-petroleum-price-ceiling)

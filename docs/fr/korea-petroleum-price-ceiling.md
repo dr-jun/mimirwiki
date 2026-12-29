@@ -4,7 +4,7 @@ subtitle: "Plafond gouvernemental sur les prix de fourniture en gros d'essence, 
 canonical_url: https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
 language: fr
 page_class: entity
-revision_sha256: f0e9b2e40e1fe1e77b038e2274418091af12914ffd0e396e6cf03643673b0089
+revision_sha256: 03ca51e1d06b445b2c07216a57405a581d0bb08bd846ea801175615e50c54ac2
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
@@ -84,7 +84,7 @@ Lors du 2e cycle le 27 mars 2026, le gouvernement a également élargi les rédu
 
 Parallèlement au gel du 14e cycle, le MOTIR a arrêté l'indemnisation des pertes du T3 2026 (du 1er juillet au 30 septembre) à un total de 1 007,8 milliards KRW pour cinq raffineurs (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank et Hanwha TotalEnergies), calculée sur la base des coûts réels de production et de vente majorés d'une marge raisonnable, dont le versement est prévu avant la fin de 2026.[10][12] Auparavant, le 1er décembre 2026, le MOTIR avait fixé l'indemnisation du T2 2026 (du 13 mars au 30 juin) à 1 067,4 milliards KRW ; le Dong-A Ilbo a rapporté que les raffineurs avaient estimé leurs pertes du T2 à environ 3 600 milliards KRW en s'appuyant sur les prix de référence de Singapour (MOPS).[15]
 
-Le MOTIR a déclaré le 24 décembre qu'il étudiait une « normalisation progressive » du plafond tout en surveillant les risques au Moyen-Orient et les cours pétroliers.[10] Par ailleurs, dans ses orientations de politique économique pour 2027 (2027 Economic Policy Directions) publiées le 22 décembre 2026, le ministère de l'Économie et des Finances a défini une orientation de « levée ordonnée » associée à une fiscalité flexible sur les carburants et à la prolongation des subventions indexées sur les prix du pétrole, prévoyant une inflation des prix à la consommation de 2,4 % en 2027.[14] Edaily a indiqué que le gouvernement envisageait de lever les plafonds étape par étape et par type de carburant dès le début de 2027 si les cours mondiaux du pétrole demeurent stables.[14] Aucune date définitive de levée n'a été fixée.[10][14]
+Le MOTIR a déclaré le 24 décembre qu'il étudiait une « normalisation progressive » du plafond tout en surveillant les risques au Moyen-Orient et les cours pétroliers.[10] Par ailleurs, dans ses orientations de politique économique pour 2027 (2027 Economic Policy Directions) publiées le 22 décembre 2026, le ministère des Finances et de l'Économie a défini une orientation de « levée ordonnée » associée à une fiscalité flexible sur les carburants et à la prolongation des subventions indexées sur les prix du pétrole, prévoyant une inflation des prix à la consommation de 2,4 % en 2027.[14] Edaily a indiqué que le gouvernement envisageait de lever les plafonds étape par étape et par type de carburant dès le début de 2027 si les cours mondiaux du pétrole demeurent stables.[14] Aucune date définitive de levée n'a été fixée.[10][14]
 
 ## Base juridique et fonctionnement du plafonnement des prix des produits pétroliers
 
@@ -110,7 +110,7 @@ Il a été lancé le 13 mars 2026 à 1 724 KRW (essence), 1 713 KRW (diesel) et 
 
 ### Quand le plafonnement des prix des produits pétroliers en Corée du Sud sera-t-il levé ?
 
-Aucune date ferme de levée n'a été arrêtée. Le MOTIR étudie une normalisation progressive, et le ministère de l'Économie et des Finances a annoncé une orientation de « levée ordonnée » pour 2027, accompagnée d'une flexibilité des taxes sur les carburants et de subventions. Edaily a rapporté que le gouvernement envisage de lever les plafonds progressivement dès le début de 2027 si les cours du pétrole restent stables. [10][14]
+Aucune date ferme de levée n'a été arrêtée. Le MOTIR étudie une normalisation progressive, et le ministère des Finances et de l'Économie a annoncé une orientation de « levée ordonnée » pour 2027, accompagnée d'une flexibilité des taxes sur les carburants et de subventions. Edaily a rapporté que le gouvernement envisage de lever les plafonds progressivement dès le début de 2027 si les cours du pétrole restent stables. [10][14]
 
 ### Le plafond fixe-t-il directement les prix à la pompe dans les stations-service ?
 
@@ -131,7 +131,7 @@ D'après les estimations du KDI rapportées par l'agence de presse Yonhap en nov
 - Le 27 juin 2026, le 7e cycle a réduit les plafonds de 150 KRW par litre après un protocole d'accord entre les États-Unis et l'Iran sur la fin de la guerre, maintenant les prix à 1 784 KRW (essence), 1 773 KRW (diesel) et 1 380 KRW (kérosène) jusqu'au 12e cycle. [4][19][20]
 - Le 12 décembre 2026, le 13e cycle a abaissé les plafonds de 60 KRW par litre pour revenir aux niveaux initiaux, a raccourci le cycle à deux semaines et a relevé les limites d'exportation à 110 % (essence) et 120 % (diesel). [1][2][6]
 - Le MOTIR a arrêté l'indemnisation des pertes du T3 2026 à 1 007,8 milliards KRW pour cinq raffineurs le 24 décembre 2026, à la suite de 1 067,4 milliards KRW pour le T2 2026. [10][15]
-- Le ministère de l'Économie et des Finances a présenté une orientation de « levée ordonnée » pour 2027, et le MOTIR étudie une normalisation progressive sans date de fin définitive fixée. [10][14]
+- Le ministère des Finances et de l'Économie a présenté une orientation de « levée ordonnée » pour 2027, et le MOTIR étudie une normalisation progressive sans date de fin définitive fixée. [10][14]
 - Le plafond s'appuie sur l'article 23 de la loi sur les activités liées au pétrole et aux carburants de substitution ainsi que sur l'avis n° 2026-21 du MOTIR, constituant le premier plafonnement des prix des carburants en Corée du Sud depuis la libéralisation de 1997. [3][5][11][16][17]
 - Le KDI a estimé que de mars à octobre 2026, le plafond avait réduit l'inflation mensuelle des produits pétroliers d'environ 12 points de pourcentage et l'inflation globale de l'IPC d'environ 0,6 point de pourcentage en moyenne. [8]
 
@@ -143,7 +143,7 @@ D'après les estimations du KDI rapportées par l'agence de presse Yonhap en nov
 - 2026-11-13: Le MOTIR annonce le 12e cycle, maintenant inchangés les plafonds du 7e cycle pour quatre semaines supplémentaires. [4][8][20]
 - 2026-12-01: Le MOTIR arrête l'indemnisation des pertes du T2 2026 fondée sur les coûts à 1 067,4 milliards KRW pour cinq raffineurs. [15]
 - 2026-12-12: Le 13e cycle réduit les plafonds de 60 KRW chacun pour revenir aux niveaux du 1er cycle, raccourcit la périodicité à deux semaines et assouplit les quotas d'exportation. [1][2][20]
-- 2026-12-22: Le ministère de l'Économie et des Finances présente une orientation de « levée ordonnée » pour 2027. [14]
+- 2026-12-22: Le ministère des Finances et de l'Économie présente une orientation de « levée ordonnée » pour 2027. [14]
 - 2026-12-24: Le MOTIR annonce le gel du 14e cycle et arrête l'indemnisation des pertes du T3 2026 à 1 007,8 milliards KRW pour cinq raffineurs. [9][10]
 - 2026-12-25: Le 14e plafond entre en vigueur à 00 h 00 KST pour deux semaines (jusqu'au 8 janvier 2027, selon Energy News). [10][21]
 
@@ -173,7 +173,7 @@ D'après les estimations du KDI rapportées par l'agence de presse Yonhap en nov
 
 ## Citer cette page
 
-Mimirwiki. "Plafonnement des prix des produits pétroliers en Corée du Sud." Version f0e9b2e4, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Plafonnement des prix des produits pétroliers en Corée du Sud." Version 03ca51e1, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/fr/wiki/korea-petroleum-price-ceiling)

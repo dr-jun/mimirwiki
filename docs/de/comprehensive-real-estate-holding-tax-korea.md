@@ -4,7 +4,7 @@ subtitle: "Nationale Immobilienbesitzsteuer Südkoreas auf Wohnimmobilien- und G
 canonical_url: https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea
 language: de
 page_class: concept
-revision_sha256: 59a7de0b0bd6e6704b31ac3822d277ae91f8c26c68fedf092a623bb8c8f2faf6
+revision_sha256: 3973012908dfd2e6fac3b3fea38b000afd26dca3cfc5026c028be7423e2b1c27
 date_modified: 2026-11-26
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -71,7 +71,7 @@ Berechtigte Eigentümer eines einzigen Hauses im Haushalt, die 60 Jahre oder äl
 
 ## Regionale Konzentration der Gesamtimmobilienbesitzsteuer 2026
 
-Die Wohnimmobiliensteuer-Bescheide der Gesamtimmobilienbesitzsteuer 2026 konzentrierten sich stark auf den Großraum Seoul. Auslöser war ein Anstieg der amtlich festgesetzten Apartmentpreise in Seoul um 18,6 Prozent und in der Provinz Gyeonggi um 6,4 Prozent.[4] Laut KBC News unter Berufung auf Zahlen des Ministeriums für Wirtschaft und Finanzen (Ministry of Economy and Finance) entfielen auf Seoul 459.000 Wohnimmobilien-Steuerpflichtige (63,2 Prozent, Anstieg um 40,1 Prozent gegenüber dem Vorjahr). Seoul, Gyeonggi und Incheon zusammen stellten 86,3 Prozent aller Wohnimmobilien-Steuerpflichtigen.[4]
+Die Wohnimmobiliensteuer-Bescheide der Gesamtimmobilienbesitzsteuer 2026 konzentrierten sich stark auf den Großraum Seoul. Auslöser war ein Anstieg der amtlich festgesetzten Apartmentpreise in Seoul um 18,6 Prozent und in der Provinz Gyeonggi um 6,4 Prozent.[4] Laut KBC News unter Berufung auf Zahlen des Ministeriums für Finanzen und Wirtschaft (Ministry of Finance and Economy) entfielen auf Seoul 459.000 Wohnimmobilien-Steuerpflichtige (63,2 Prozent, Anstieg um 40,1 Prozent gegenüber dem Vorjahr). Seoul, Gyeonggi und Incheon zusammen stellten 86,3 Prozent aller Wohnimmobilien-Steuerpflichtigen.[4]
 
 ## Häufig gestellte Fragen
 
@@ -111,7 +111,7 @@ Steuerpflichtige können bis zum 15. Dezember 2026 über Hometax eine freiwillig
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Gesamtimmobilienbesitzsteuer (Comprehensive Real Estate Holding Tax, Südkorea)." Version 59a7de0b, 2026-11-26. https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea
+Mimirwiki. "Gesamtimmobilienbesitzsteuer (Comprehensive Real Estate Holding Tax, Südkorea)." Version 39730129, 2026-11-26. https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea](https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea)

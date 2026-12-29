@@ -4,7 +4,7 @@ subtitle: "Limite governamental sobre os preços de fornecimento no atacado de g
 canonical_url: https://mimirwiki.com/pt/wiki/korea-petroleum-price-ceiling
 language: pt
 page_class: entity
-revision_sha256: c6aea9b7702baf86bb3c95973a3a3c506f1bb88c3085b810a4774af3be94a930
+revision_sha256: 7758111d6ff49ac7d331f66a20e1b1d92cbfd781dcdd6167137a8fc7d7ad1b14
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
@@ -84,7 +84,7 @@ Na 2.ª rodada, em 27 de março de 2026, o governo também ampliou os cortes de 
 
 Juntamente com o congelamento da 14.ª rodada, o MOTIR definiu a compensação de perdas do 3.º trimestre de 2026 (1 de julho a 30 de setembro), totalizando 1,0078 trilhão de KRW para cinco refinarias (SK Energy, GS Caltex, S-OIL, HD Hyundai Oilbank e Hanwha TotalEnergies) com base nos custos reais de produção e venda acrescidos de uma margem razoável, com pagamento previsto para antes do final de 2026.[10][12] Anteriormente, em 1 de dezembro de 2026, o MOTIR havia fechado a compensação do 2.º trimestre de 2026 (13 de março a 30 de junho) em 1,0674 trilhão de KRW; o Dong-A Ilbo informou que as refinarias haviam estimado as perdas do 2.º trimestre em cerca de 3,6 trilhões de KRW utilizando os preços de referência de Singapura (MOPS).[15]
 
-O MOTIR declarou em 24 de dezembro que está avaliando uma "normalização gradual" do teto enquanto monitora os riscos no Oriente Médio e os preços do petróleo.[10] Paralelamente, em suas Diretrizes de Política Econômica para 2027 (2027 Economic Policy Directions) divulgadas em 22 de dezembro de 2026, o Ministério da Economia e Finanças (Ministry of Economy and Finance) estabeleceu uma diretriz de "suspensão ordenada" combinada com impostos flexíveis sobre combustíveis e prorrogação de subsídios vinculados ao preço do petróleo, projetando a inflação de preços ao consumidor para 2027 em 2,4%.[14] O Edaily relatou que o governo prevê suspender os tetos passo a passo, por tipo de combustível, a partir do início de 2027 caso os preços globais do petróleo permaneçam estáveis.[14] Nenhuma data definitiva para o fim da medida foi estabelecida.[10][14]
+O MOTIR declarou em 24 de dezembro que está avaliando uma "normalização gradual" do teto enquanto monitora os riscos no Oriente Médio e os preços do petróleo.[10] Paralelamente, em suas Diretrizes de Política Econômica para 2027 (2027 Economic Policy Directions) divulgadas em 22 de dezembro de 2026, o Ministério das Finanças e da Economia (Ministry of Finance and Economy) estabeleceu uma diretriz de "suspensão ordenada" combinada com impostos flexíveis sobre combustíveis e prorrogação de subsídios vinculados ao preço do petróleo, projetando a inflação de preços ao consumidor para 2027 em 2,4%.[14] O Edaily relatou que o governo prevê suspender os tetos passo a passo, por tipo de combustível, a partir do início de 2027 caso os preços globais do petróleo permaneçam estáveis.[14] Nenhuma data definitiva para o fim da medida foi estabelecida.[10][14]
 
 ## Base legal e funcionamento do teto de preços do petróleo
 
@@ -110,7 +110,7 @@ Ele foi lançado em 13 de março de 2026 em 1.724 KRW (gasolina), 1.713 (diesel)
 
 ### Quando o teto de preços do petróleo na Coreia do Sul será suspenso?
 
-Nenhuma data firme de encerramento foi definida. O MOTIR está avaliando uma normalização gradual, e o Ministério da Economia e Finanças anunciou uma diretriz de "suspensão ordenada" para 2027, acompanhada de flexibilidade nos impostos sobre combustíveis e subsídios. O Edaily informou que o governo prevê suspender os tetos passo a passo a partir do início de 2027 caso os preços do petróleo permaneçam estáveis. [10][14]
+Nenhuma data firme de encerramento foi definida. O MOTIR está avaliando uma normalização gradual, e o Ministério das Finanças e da Economia anunciou uma diretriz de "suspensão ordenada" para 2027, acompanhada de flexibilidade nos impostos sobre combustíveis e subsídios. O Edaily informou que o governo prevê suspender os tetos passo a passo a partir do início de 2027 caso os preços do petróleo permaneçam estáveis. [10][14]
 
 ### O teto define diretamente os preços nas bombas dos postos de combustíveis?
 
@@ -131,7 +131,7 @@ De acordo com estimativas do KDI divulgadas pela agência Yonhap em novembro de 
 - Em 27 de junho de 2026, a 7.ª rodada reduziu os limites em 150 KRW por litro após um memorando de entendimento entre EUA e Irã sobre o fim da guerra, mantendo os preços em 1.784 KRW (gasolina), 1.773 (diesel) e 1.380 (querosene) até a 12.ª rodada. [4][19][20]
 - Em 12 de dezembro de 2026, a 13.ª rodada reduziu os limites em 60 KRW por litro de volta aos níveis iniciais, encurtou o ciclo para duas semanas e elevou os limites de exportação para 110% (gasolina) e 120% (diesel). [1][2][6]
 - O MOTIR definiu a compensação de perdas do 3.º trimestre de 2026 em 1,0078 trilhão de KRW para cinco refinarias em 24 de dezembro de 2026, após 1,0674 trilhão de KRW referentes ao 2.º trimestre de 2026. [10][15]
-- O Ministério da Economia e Finanças traçou uma diretriz de "suspensão ordenada" para 2027, e o MOTIR analisa uma normalização gradual sem data final definida. [10][14]
+- O Ministério das Finanças e da Economia traçou uma diretriz de "suspensão ordenada" para 2027, e o MOTIR analisa uma normalização gradual sem data final definida. [10][14]
 - O teto baseia-se no Artigo 23 da Lei de Negócios de Petróleo e Combustíveis Alternativos e no Aviso do MOTIR n.º 2026-21, representando o primeiro limite de preços de combustíveis na Coreia do Sul desde a liberalização de 1997. [3][5][11][16][17]
 - O KDI estimou que, de março a outubro de 2026, o teto reduziu a inflação mensal do petróleo em cerca de 12 pontos percentuais e a inflação geral medida pelo IPC em cerca de 0,6 ponto percentual, em média. [8]
 
@@ -143,7 +143,7 @@ De acordo com estimativas do KDI divulgadas pela agência Yonhap em novembro de 
 - 2026-11-13: O MOTIR anuncia a 12.ª rodada, mantendo inalterados os limites da 7.ª rodada por mais quatro semanas. [4][8][20]
 - 2026-12-01: O MOTIR define a compensação de perdas baseada em custos do 2.º trimestre de 2026 em 1,0674 trilhão de KRW para cinco refinarias. [15]
 - 2026-12-12: A 13.ª rodada reduz os limites em 60 KRW cada, retornando aos níveis da 1.ª rodada, encurta o ciclo para duas semanas e flexibiliza as cotas de exportação. [1][2][20]
-- 2026-12-22: O Ministério da Economia e Finanças apresenta uma diretriz de "suspensão ordenada" para 2027. [14]
+- 2026-12-22: O Ministério das Finanças e da Economia apresenta uma diretriz de "suspensão ordenada" para 2027. [14]
 - 2026-12-24: O MOTIR anuncia o congelamento da 14.ª rodada e define a compensação de perdas do 3.º trimestre de 2026 em 1,0078 trilhão de KRW para cinco refinarias. [9][10]
 - 2026-12-25: O 14.º teto entra em vigor às 00:00 KST por duas semanas (até 8 de janeiro de 2027, segundo o Energy News). [10][21]
 
@@ -173,7 +173,7 @@ De acordo com estimativas do KDI divulgadas pela agência Yonhap em novembro de 
 
 ## Citar esta página
 
-Mimirwiki. "Teto de preços do petróleo na Coreia do Sul." Versão c6aea9b7, 2026-12-28. https://mimirwiki.com/pt/wiki/korea-petroleum-price-ceiling
+Mimirwiki. "Teto de preços do petróleo na Coreia do Sul." Versão 7758111d, 2026-12-28. https://mimirwiki.com/pt/wiki/korea-petroleum-price-ceiling
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-petroleum-price-ceiling](https://mimirwiki.com/pt/wiki/korea-petroleum-price-ceiling)
