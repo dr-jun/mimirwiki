@@ -1,13 +1,13 @@
 ---
-title: "Custo de advogado de divórcio em Boston"
-subtitle: "Honorários publicados, adiantamentos (retainers), tarifas de mediação, taxas judiciais em Massachusetts e opções de consulta de baixo custo"
+title: "Custo de um advogado de divórcio em Boston"
+subtitle: "Honorários fixos publicados, tarifas por hora, taxas de consulta, adiantamentos, tarifas de mediação e custas judiciais de Massachusetts em 26 escritórios"
 canonical_url: https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston
 language: pt
 page_class: anchor
-revision_sha256: 5dcaaffaaa03e3697da62f51c1135d088305b0c14c7671642923043cf1bdb76e
-date_modified: 2026-12-23
+revision_sha256: 9bf4e575a02d5c28bfe3732055f1fe2f8dc6626c7add94ac54b574f651daacaa
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 38
+source_count: 56
 alternates:
   md: https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston.md
   txt: https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston.txt
@@ -29,118 +29,164 @@ translations:
 
 > Canonical page: [https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston](https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston)
 
-# Custo de advogado de divórcio em Boston
+# Custo de um advogado de divórcio em Boston
 
-> Em Massachusetts, as taxas judiciais de protocolo para divórcio sem atribuição de culpa são de $200 mais uma sobretaxa de $15 para petição conjunta 1A ($215) e mais $5 de taxa de citação para ação 1B ($220), além de $22 e taxa de processamento de cartão de crédito ao protocolar um novo processo por eFiling. Entre os 14 escritórios e organizações de mediação da Grande Boston listados neste documento (verificados em 2026-12-23), os valores horários publicados variam de $50/h (tarifa reduzida mediante elegibilidade no programa Justice for All LAR) a $700/h (mediadores neutros/advogados do Boston Law Collaborative), a mediação varia de $300/h a $700/h, e 11 entradas informam consulta inicial gratuita.
+> Perto de Boston, Hochman publica taxas fixas de divórcio consensual 1A de US$ 2.500-US$ 4.500, o Wright Family Law Group lista um pacote LAR de US$ 2.950 e a Next Phase Legal lista US$ 3.250,00. Com advogado, um divórcio consensual 1A em Massachusetts soma a taxa judicial de US$ 215 a honorários como taxas fixas de US$ 2.500-US$ 4.500 (US$ 2.950 no Wright) ou US$ 5.000-US$ 10.000. As tarifas horárias publicadas vão de US$ 50/h (LAR da Turco Legal) e US$ 350/h (Hochman) a US$ 425-US$ 600/h (Skylark), US$ 500/h (Galloway) e US$ 475-US$ 700/h (Boston Law Collaborative). Nos 26 escritórios verificados em 2026-12-30, 18 listam consulta ou ligação inicial gratuita e 6 publicam taxas de consulta paga (US$ 200-US$ 750).
 
-O custo de um advogado de divórcio em Boston e nos municípios vizinhos da Grande Boston compreende taxas judiciais separadas, fixadas pela legislação de Massachusetts, e honorários advocatícios ou de mediação cobrados por hora, por valor fixo ou por meio de representação por assistência limitada (Limited Assistance Representation, LAR). Este diretório lista, em ordem alfabética, 14 escritórios de advocacia e organizações de mediação da Grande Boston cujos sites oficiais ou registros ADR dos tribunais de Massachusetts publicam diretamente condições de consulta, honorários advocatícios, adiantamentos (retainers) ou tarifas de mediação conforme verificado em 2026-12-23, juntamente com as taxas oficiais da Probate and Family Court, isenções por hipossuficiência, prazos de 1A e 1B, consultas por indicação da ordem de advogados e ferramentas de consulta de licença profissional.
+O custo de um advogado de divórcio perto de Boston combina custas judiciais estatutárias de protocolo (US$ 215 para o tipo 1A ou US$ 220 para o tipo 1B) com honorários de advogados particulares ou de mediação. Os escritórios particulares cobram por hora, por taxa fixa ou por meio de Representação de Assistência Limitada (Limited Assistance Representation, LAR). Este diretório lista em ordem alfabética 26 escritórios e organizações de mediação cujos sites ou registros judiciais publicam termos de honorários ou de consulta (verificado em 2026-12-30). Cada valor reproduz a redação de cada site sem calcular médias ou publicar classificações.
 
-**Também conhecido como:** Custo de advogado de divórcio em Boston, Honorários de advogado de divórcio em Massachusetts, Divorce lawyer cost in Boston
+**Também conhecido como:** Custo de advogado de divórcio em Boston, Honorários de advogado de divórcio em Massachusetts, 보스턴의 이혼 변호사 비용
 
 ## Fatos principais
 
-- **Organizações listadas neste documento:** 12 escritórios de advocacia + 2 organizações de mediação (em 2026-12-23) [13]
-- **Taxa judicial de protocolo (1A / 1B):** $215 (1A) / $220 (1B, incl. $5 de citação) (em 2026-12-23) [2]
-- **Taxa extra de eFiling (novo processo):** $22.00 + taxa de processamento de cartão de crédito (em 2026-12-23) [5]
-- **Valores horários publicados:** $50/h (tarifa reduzida elegível) a $700/h (em 2026-12-23) [13]
-- **Consulta inicial por indicação da ordem:** $25 máx. por 30 min (Boston Bar Association) (em 2026-12-23) [10]
+- **Organizações listadas (2026-12-30):** 26 no total: 24 escritórios de advocacia (incl. 1 advogado-mediador) + 2 organizações de mediação (em 2026-12-30) [41]
+- **Taxas fixas publicadas para divórcio consensual 1A:** Hochman US$ 2.500-US$ 4.500 (excl. taxa judicial); Wright US$ 2.950 (LAR); Next Phase Legal US$ 3.250,00 (LAR) (em 2026-12-30) [53]
+- **Tarifas horárias de advogados publicadas:** US$ 50/h (LAR da Turco) a US$ 350, US$ 425-US$ 600 (Skylark), US$ 500 (Galloway), US$ 475-US$ 700 (BLC) (em 2026-12-30) [13]
+- **Taxa de protocolo judicial (1A / 1B):** US$ 215 (1A) / US$ 220 (1B, incl. citação de US$ 5); +US$ 22,00 + taxa de cartão para protocolo eletrônico (eFiling) (em 2026-12-23) [2]
+- **Consultas pagas vs. gratuitas:** 18 listam consulta ou ligação inicial gratuita; 6 publicam taxas de consulta/avaliação pagas (US$ 200-US$ 750); BBA máx. de US$ 25 (em 2026-12-30) [54]
 
 ## Dados básicos
 
-- **Região:** Boston e Grande Boston, MA [13]
-- **Critérios de inclusão:** Escritório na Grande Boston + honorário ou condição de consulta publicados (em 2026-12-23) [13]
-- **Data de verificação:** 2026-12-23 [1]
-- **Política editorial:** Ordem alfabética; sem classificação nem recomendação [12]
-- **Taxa judicial legal:** $200 + sobretaxa de $15 (+ $5 de citação para 1B) [4]
+- **Área de cobertura:** Boston e municípios dentro ou ao longo da Interstate 495, MA [41]
+- **Organizações listadas:** 26 (24 escritórios de advocacia, 2 organizações de mediação) (em 2026-12-30) [41]
+- **Data de verificação:** 2026-12-30 (registros de Mass.gov em 2026-12-23) [41]
+- **Política editorial:** Ordem alfabética; taxas literais; sem médias ou classificações [12]
+- **Taxa de protocolo estatutária:** US$ 200 + sobretaxa de US$ 15 (+ citação de US$ 5 para 1B) [4]
 - **Consulta de licença:** Massachusetts BBO (massbbo.org) [12]
-- **Lista ADR do tribunal:** ADR da Probate & Family Court no Mass.gov [8]
+- **Lista de ADR do tribunal:** Mass.gov Probate & Family Court ADR [8]
 
 ## Critérios de inclusão
 
-Este diretório abrange escritórios de advocacia de divórcio e organizações de mediação da Grande Boston (Boston, Dedham, Lexington, Milton, Newton, Quincy, Waltham e Wellesley) cujos sites oficiais ou registros ADR dos tribunais de Massachusetts foram acessados diretamente em 2026-12-23 e verificados por publicarem condições de consulta inicial, valores horários, honorários fixos, adiantamentos (retainers) ou tarifas de mediação.[9][13][34] As entradas listadas neste documento aparecem em ordem alfabética, com as organizações de mediação diferenciadas dos escritórios de advocacia, e não contêm classificações nem recomendações.
+Este diretório abrange escritórios em Boston e em municípios dentro ou ao longo da Interstate 495.[13][41][51] Os sites listados ou registros judiciais de resolução alternativa de disputas (Alternative Dispute Resolution, ADR) publicam termos de consulta inicial, taxas fixas, tarifas por hora, adiantamentos (retainers) ou tarifas de mediação.[9][13][41] Todas as declarações de honorários nos sites próprios dos 26 escritórios foram verificadas em 2026-12-30, enquanto as páginas dos tribunais de Massachusetts e a lista de ADR de Suffolk mantêm a data de 2026-12-23.[1][9][34][41] As entradas aparecem em ordem alfabética usando a redação exata dos sites, sem médias, classificações ou recomendações.
 
-## Escritórios de advocacia e organizações de mediação da Grande Boston listados neste documento (ordem alfabética)
+## Taxas fixas publicadas para serviços de divórcio
 
-As 14 entradas listadas neste documento refletem condições publicadas verificadas diretamente em 2026-12-23; as organizações de mediação estão identificadas separadamente dos escritórios de advocacia.[9][13][15][16][17][18][21][24][25][26][27][31][32][33][36]
+Quatro escritórios de advocacia listados publicam taxas fixas em dólares para serviços de divórcio ou pacotes de taxa fixa de Representação de Assistência Limitada (LAR) (verificado em 2026-12-30).[41][48][49][53] Os preços do FlexCounsel do Wright Family Law Group são taxas fixas de LAR de escopo limitado para tarefas definidas.[53] O Hochman Law Office observa que as custas judiciais de protocolo são cobradas à parte.[41] O Roots Family Law informa que sua Petição Inicial de Divórcio (Initial Divorce Complaint) de US$ 1.250 inclui a taxa de protocolo e a taxa de citação processual.[49]
 
-| Escritório / Organização | Localização | Consulta inicial (texto do site, 2026-12-23) | Honorários advocatícios / valor por hora / adiantamento | Tarifa de mediação | Idiomas | Telefone principal | Fonte |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Boston Law Collaborative, LLC | 383 Elliot St, Ste F, Newton, MA 02464 | Não informado nas páginas de honorários/FAQ consultadas | Advogados/mediadores neutros $475-$700/h; paralegais $125-$225/h; adiantamento $8,000 (colaborativo) a $15,000 (judicial) | $475-$700/h | Não informado nas páginas consultadas | 617-439-4700 | [13][14] |
-| Centre for Mediation & Dispute Resolution (organização de mediação, não é um escritório de advocacia) | 37 Walnut St, Ste 220, Wellesley, MA 02481 | "Free in-person or telephone consultations available" | Não se aplica (organização de mediação) | Não informado na página consultada | Não informado na página consultada | 781-239-1600 | [15] |
-| Goldman Law, LLC | 275 Grove St, Ste 2-400, Newton, MA 02466 | Não informado na página de mediação consultada | Honorários de litígio não informados | "typically costs $300 per hour" (dividido igualmente) | Não informado na página consultada | (617) 668-1718 | [16] |
-| Hannon De Palma LLC | 20 Park Plaza #4001-13, Boston, MA 02116 | "FREE CONSULTATION" | Não informado na página consultada | Não informado na página consultada | Não informado na página consultada | (857) 567-4814 | [17] |
-| Hera Law Group | 464 Granite Ave, Ste 23, Milton, MA 02186 | "free initial 15 minute phone consultation" | Não informado nas páginas consultadas | Não informado nas páginas consultadas | Inglês, chinês mandarim | 978-637-2048 | [18][19][20] |
-| Infinity Law Group LLC | 75 State St, Fl 1, Boston, MA 02109 | "Call for a Free Consultation" | Opção de honorário fixo ou por hora; valor fixo litigioso cobrado por período de 4 meses (valores não divulgados como orçamento firme) | Não informado na página de preços | Inglês, chinês (cantonês) | (617) 652-5748 | [21][22][23] |
-| Kelly & Murstein Family Law LLC | 20 Walnut St, Ste 101, Wellesley Hills, MA 02481 | "Free Case Evaluation" | Não informado na página consultada | Não informado na página consultada | Não informado na página consultada | 617-203-8500 | [24] |
-| Law Office of Gina M. Ghioldi, P.C. | 1666 Massachusetts Ave, Ste 1, Lexington, MA 02420 | "Initial consultations are free." | Não informado na página consultada | Não informado na página consultada | Não informado na página consultada | (781) 674-2161 | [25] |
-| Law Offices of John Cascarano Jr. | 15 Foster St, Quincy, MA 02169 | "FREE Initial Consultation" | Não informado na página consultada | Não informado na página consultada | Não informado na página consultada | (617) 774-0401 | [26] |
-| Legal Solutions Law Group PC | 990 Washington St, Ste 201, Dedham, MA 02026 | "FREE CONSULTATION" | Valor por hora (sem honorários fixos). Página de resumo de honorários: $6,000-$10,000 litigioso. Artigo sobre custos de divórcio: busca $3,000-$5,000 litigioso | $2,000-$3,000 | Não informado nas páginas consultadas | (781) 471-5055 | [27][28][29][30] |
-| Pardoe Law, P.C. | 107 Woburn St, Lexington, MA 02420 | "free, confidential consultations" | Não informado na página consultada | Não informado na página consultada | Não informado na página consultada | 774-392-0066 | [31] |
-| The Mediation Group (organização de mediação, não é um escritório de advocacia) | 800 South St, Ste 190, Waltham, MA 02453 (a partir de 2026-02-01) | Não informado nas páginas consultadas | Não se aplica (organização de mediação) | Lista ADR aprovada pelo tribunal no Mass.gov: $450-$650/h (dividido; redução/isenção pode se aplicar) | Inglês (lista ADR do Mass.gov) | (617) 277-9232 | [9][32] |
-| Turco Legal, P.C. | 31 State St, Ste 800, Boston, MA 02109 | "initial consultations are always free" | Adiantamentos: $1,000 (consensual), $2,500 (litigioso), $3,500 (após audiência preliminar); Justice for All LAR com tarifa reduzida a partir de $50/h (adiantamento de $1,000-$1,500) | Não informado na página de preços | Não informado nas páginas consultadas | (617) 657-4878 | [33][34][35][38] |
-| Wilkinson & Finkbeiner, LLP | 101 Federal St, Ste 705, Boston, MA 02110 | "brief, private initial consultation" ("Free Consultation") | Divórcio 1A simples: geralmente $5,000-$10,000; média informada para litigioso: "$10,000 - $20,000" | Não informado nas páginas consultadas | Não informado nas páginas consultadas | (617) 795-3611 | [36][37] |
+| Escritório | O que cobre | Taxa fixa | Incluído | Fonte |
+| --- | --- | --- | --- | --- |
+| Hochman Law Office | Divórcio consensual (1A): sem filhos, sem imóveis | US$ 2.500 | Petição Conjunta, declarações financeiras, acordo de separação, 1 audiência judicial (custas judiciais à parte) | [41] |
+| Hochman Law Office | Divórcio consensual (1A): com filhos ou imóvel residencial | US$ 3.500 | Itens acima mais plano parental, planilha de pensão alimentícia e termos imobiliários (custas judiciais à parte) | [41] |
+| Hochman Law Office | Divórcio consensual (1A): filhos e imóvel residencial, ou partilha de aposentadoria | US$ 4.500 | Itens acima mais elaboração de cláusulas de partilha de aposentadoria (QDRO cobrada separadamente; custas judiciais à parte) | [41] |
+| Hochman Law Office | Modificação conjunta (consensual), Regra 412 | US$ 1.500 | Acordo, petição conjunta e protocolo para alterações consensuais de pensão ou tempo de convivência parental (custas judiciais à parte) | [41] |
+| Hochman Law Office | Acordo pré-nupcial (elaboração / apenas revisão) | US$ 3.000 / US$ 1.500 | Elaboração, 1 rodada de negociação, assinatura (US$ 3.000); revisão de minuta, memorando escrito, 1 ligação (US$ 1.500) | [41] |
+| Hochman Law Office | Revisão de acordo de separação | US$ 1.000 | Revisão linha por linha, uma ligação para análise conjunta e sugestões de alterações | [41] |
+| Hochman Law Office | QDRO (ordem de partilha de aposentadoria) | US$ 750 por plano | Elaboração e obtenção de aprovação do administrador do plano | [41] |
+| Next Phase Legal LLC | Pacote 1: Divórcio Consensual em Massachusetts (LAR de taxa fixa) | US$ 3.250,00 | Formulários de admissão, ligação de 1h com advogado, acordo de separação e formulários judiciais, ligação de acompanhamento de 30 min | [48] |
+| Next Phase Legal LLC | Pacote 2: Consultoria Jurídica Mensal (LAR de taxa fixa) | US$ 325,00 / mês | Assinatura mensal para até 2 horas de acesso por portal seguro a um advogado de família de Massachusetts | [48] |
+| Next Phase Legal LLC | Pacote 3: Medidas Provisórias (LAR de taxa fixa) | US$ 1.500,00 | Preparação para audiência e comparecimento do advogado na audiência de medidas provisórias | [48] |
+| Next Phase Legal LLC | Pacote 4: Conferência Pré-Julgamento (LAR de taxa fixa) | US$ 2.250,00 | Elaboração do memorando pré-julgamento e comparecimento do advogado na conferência pré-julgamento | [48] |
+| Next Phase Legal LLC | Pacote 5: Revisão de Documentos (LAR de taxa fixa) | A partir de US$ 50,00 | Revisão por advogado de formulários judiciais ou documentos redigidos pelo cliente, com sugestões e comentários | [48] |
+| Roots Family Law | Petição Inicial de Divórcio (Initial Divorce Complaint) | US$ 1.250 | Protocolo e citação de uma petição inicial de divórcio; inclui taxa de protocolo e taxa de citação processual | [49] |
+| Roots Family Law | LAR: Meio Período / Dia Inteiro no Tribunal | US$ 750 / US$ 1.500 | Comparecimento do advogado em juízo até o intervalo de almoço (US$ 750) ou dia inteiro de expediente forense (US$ 1.500) | [49] |
+| Roots Family Law | Ação por Descumprimento Judicial (Complaint for Contempt) | US$ 499 | Protocolo e citação processual | [49] |
+| Roots Family Law | Ação de Modificação (Complaint for Modification) | US$ 499 | Protocolo e citação processual | [49] |
+| Roots Family Law | Redação de Petição (Motion Writing) | US$ 250 por petição | Elaboração de uma petição incidental para o processo | [49] |
+| Roots Family Law | Criação de Declaração Juramentada (Affidavit Creation) | US$ 450 por declaração | Elaboração de uma declaração juramentada para o processo | [49] |
+| Wright Family Law Group | Pacote de Divórcio Consensual 1A (LAR FlexCounsel) | US$ 2.950 | Assistência jurídica de escopo limitado com taxa fixa para um divórcio consensual e acordado em Massachusetts | [53] |
+| Wright Family Law Group | Acordo de Separação (Elaboração / Revisão, LAR FlexCounsel) | US$ 2.500 / US$ 1.850 | Advogado prepara o acordo de separação (US$ 2.500) ou revisa e explica questões jurídicas (US$ 1.850) | [53] |
+| Wright Family Law Group | Memorando Pré-Julgamento (LAR FlexCounsel) | US$ 1.500 | Advogado prepara o memorando pré-julgamento antes da conferência pré-julgamento | [53] |
+| Wright Family Law Group | Sessão de Estratégia de 1 Hora / Preparação para Tribunal (LAR FlexCounsel) | US$ 750 / US$ 750 | Aconselhamento jurídico focado (US$ 750) ou orientação de preparação para audiência para partes sem advogado (US$ 750) | [53] |
+| Wright Family Law Group | Modificação Conjunta / de Pensão Alimentícia (LAR FlexCounsel) | US$ 2.950 / US$ 2.950 | Assistência jurídica de escopo limitado para modificação consensual de decisão (US$ 2.950) ou modificação de pensão alimentícia (US$ 2.950) | [53] |
+| Wright Family Law Group | Comparecimentos em Juízo (LAR FlexCounsel) | US$ 2.500-US$ 3.800 | Conferência de Gestão do Caso US$ 2.500; Audiência de Petição ou Conferência de Status US$ 2.800; Conferência Pré-Julgamento US$ 3.800 | [53] |
 
-Em sua página de preços, Turco Legal também publica faixas de referência gerais (consensual $3,000-$8,000; moderadamente litigioso encerrado antes do julgamento $10,000-$30,000; altamente litigioso $30,000-$75,000+; complexo/alto patrimônio $75,000-$250,000+), ressaltando expressamente que esses números são referências gerais e não estimativas nem garantias.[34] Legal Solutions Law Group PC informa valores diferentes para divórcio litigioso conforme a página.[27][28]
+A Infinity Law Group LLC, a Mavrides Law e o Law Office of Wyckoff Nissenbaum também oferecem taxas fixas para divórcio consensual ou tarefas definidas sem publicar valores fixos.[22][42][43][45]
 
-## Taxas judiciais de Massachusetts, isenções de custas e prazos de 1A vs. 1B
+## Escritórios de advocacia e organizações de mediação listados neste documento (26 entradas, ordem alfabética)
 
-As taxas judiciais de protocolo são distintas dos honorários advocatícios ou de mediação e são regidas pelo Massachusetts General Laws Chapter 262, Section 40 e pelas tabelas da Probate and Family Court.[1][4] Conforme verificado em 2026-12-23, pedidos de **divórcio sem atribuição de culpa 1A (petição conjunta consensual)** exigem **$215** ($200 de taxa de protocolo + sobretaxa de $15), enquanto ações **sem atribuição de culpa 1B (litigioso ou apresentado por uma só parte)** exigem **$220** ($200 de taxa de protocolo + sobretaxa de $15 + $5 de citação).[2][3] O protocolo eletrônico de um novo processo pelo eFileMA acrescenta uma taxa única de **$22.00** mais taxa de processamento de cartão de crédito.[5]
+Todas as 26 entradas abaixo aparecem em ordem alfabética com a redação dos honorários retirada diretamente de sites oficiais verificados em 2026-12-30.[13][15][16][17][18][21][24][25][26][27][31][32][33][36][39][40][41][42][44][45][46][48][49][51][52][53] O valor de US$ 450-US$ 650 por hora do The Mediation Group provém da lista de ADR do Condado de Suffolk em Mass.gov, verificada em 2026-12-23.[9]
 
-| Procedimento / item | Taxa de protocolo / cobrança | Prazo ou regra principal (Mass.gov, verificado em 2026-12-23) |
+| Escritório / Organização | Localização | Consulta inicial | Honorários advocatícios / tarifa horária / adiantamento | Taxa de mediação | Telefone principal | Fonte |
+| --- | --- | --- | --- | --- | --- | --- |
+| Bolgen & Bolgen, Attorneys at Law (mediação de divórcio) | 110 Winn St, Ste 204, Woburn, MA 01801 | Não publicado na página de preços | Cobrança apenas de advogado-mediador (sem adiantamento único inicial para mediação) | US$ 290/h (pago por sessão; acordo de separação 2-6 h) | 781-938-5819 | [39] |
+| Boston Law Collaborative, LLC | 383 Elliot St, Ste F, Newton, MA 02464 | Não publicado nas páginas analisadas | Advogados/neutros US$ 475-US$ 700/h; paralegais US$ 125-US$ 225/h; adiantamento US$ 8.000-US$ 15.000 | US$ 475-US$ 700/h | 617-439-4700 | [13][14] |
+| Brigantine Law (passará a se chamar Dalton Murray em 4 de jan. de 2027) | 458 Boston St (Rte 1), 2F Ste 6, Topsfield, MA 01983 | Paga: consulta inicial de 1 hora, taxa fixa de US$ 250 | Tarifas horárias/adiantamentos não publicados na página de contato | Não publicado | 978-561-3090 | [40] |
+| Centre for Mediation & Dispute Resolution (org. de mediação) | 37 Walnut St, Ste 220, Wellesley, MA 02481 | Consultas gratuitas presenciais ou por telefone disponíveis | Não aplicável (organização de mediação, não escritório de advocacia) | Não publicado | 781-239-1600 | [15] |
+| Galloway Law & Consulting (Tracy D. Galloway, Esq., M.A.) | 108 Williams St, Wrentham, MA 02093 | Ligação gratuita de 15 min (processo não iniciado); consulta estratégica de 60 min por US$ 500 | Hora do advogado US$ 500/h (todos os casos); adiantamento varia (confirmado por escrito) | Não publicado | Não publicado | [52] |
+| Goldman Law, LLC | 275 Grove St, Ste 2-400, Newton, MA 02466 | Não publicado na página de mediação | Honorários de contencioso não publicados | "custa tipicamente US$ 300 por hora" (divididos igualmente) | (617) 668-1718 | [16] |
+| Hannon De Palma LLC | 20 Park Plaza #4001-13, Boston, MA 02116 | "CONSULTA GRATUITA" | Não publicado na página analisada | Não publicado | (857) 567-4814 | [17] |
+| Hera Law Group | 464 Granite Ave, Ste 23, Milton, MA 02186 | "consulta telefônica inicial gratuita de 15 minutos" | Não publicado nas páginas analisadas (inglês, chinês mandarim) | Não publicado | 978-637-2048 | [18][19][20] |
+| Hochman Law Office | 200 Chauncy St, Ste 115, Mansfield, MA 02048 | 30 min gratuitos por telefone/vídeo; sessão estratégica opcional de 1h por US$ 350 | Advogado US$ 350/h; paralegal US$ 125/h; 1A fixo US$ 2.500-US$ 4.500; adiantamento 1B US$ 6.000 (acordo US$ 11.500-US$ 29.000; julgamento US$ 35.000-US$ 70.000+) | Não publicado | (508) 261-5224 | [41] |
+| Infinity Law Group LLC | 75 State St, Fl 1, Boston, MA 02109 | "Ligue para uma Consulta Gratuita" | Taxa fixa ou por hora; taxa fixa para contencioso por período de 4 meses (valores não publicados; inglês, cantonês) | Não publicado | (617) 652-5748 | [21][22][23] |
+| Kelly & Murstein Family Law LLC | 20 Walnut St, Ste 101, Wellesley Hills, MA 02481 | "Avaliação Gratuita do Caso" | Não publicado na página analisada | Não publicado | 617-203-8500 | [24] |
+| Law Office of Gina M. Ghioldi, P.C. | 1666 Massachusetts Ave, Ste 1, Lexington, MA 02420 | "As consultas iniciais são gratuitas." | Não publicado na página analisada | Não publicado | (781) 674-2161 | [25] |
+| Law Office of Wyckoff Nissenbaum | 775 Broadway, Somerville, MA 02144 | Consulta gratuita de 10 min; Revisão de Caso com taxa fixa (valor não publicado) | Por hora, taxas fixas para tarefas definidas ou honorários alternativos (valores não publicados) | Não publicado | (617) 410-6467 | [42][43] |
+| Law Offices of John Cascarano Jr. | 15 Foster St, Quincy, MA 02169 | "Consulta Inicial GRATUITA" | Não publicado na página analisada | Não publicado | (617) 774-0401 | [26] |
+| Legal Solutions Law Group PC | 990 Washington St, Ste 201, Dedham, MA 02026 | "CONSULTA GRATUITA" | Apenas por hora (sem taxas fixas); página de honorários: US$ 6.000-US$ 10.000 litigioso; artigo de custos: meta de US$ 3.000-US$ 5.000 litigioso | US$ 2.000-US$ 3.000 | (781) 471-5055 | [27][28][29][30] |
+| Levin and Levin, LLP | 875 Southern Artery, Ste 1, Quincy, MA 02169 | Consulta inicial gratuita com advogado de direito de família | Não publicado na página analisada | Não publicado | 617-471-5700 | [44] |
+| Mavrides Law | 10 High St, Ste 1002, Boston, MA 02110 | Não publicado na página analisada | Frequentemente conclui documentação de divórcio consensual por uma taxa fixa única (valor não publicado) | Não publicado | 617-723-9900 | [45] |
+| Michael I. Flores, PC | 380 Washington St, Wellesley, MA 02481 (com hora marcada; sede em Orleans) | Paga: avaliação de caso com taxa fixa de US$ 600 | Serviços profissionais e de paralegais cobrados por hora (tarifa não publicada) | Não publicado | (508) 240-1115 | [46][47] |
+| Next Phase Legal LLC | 65 Holbrook St, Ste 270, Norfolk, MA 02056 | Não publicado na página de pacotes | Pacotes LAR de taxa fixa: consensual US$ 3.250, consultoria US$ 325/mês, medidas provisórias US$ 1.500, pré-julgamento US$ 2.250, revisão US$ 50+ | Não publicado | (508) 359-4043 | [48] |
+| Pardoe Law, P.C. | 107 Woburn St, Lexington, MA 02420 | "consultas gratuitas e confidenciais" | Não publicado na página analisada | Não publicado | 774-392-0066 | [31] |
+| Roots Family Law | Quincy, MA (sem endereço de rua no site) | Consulta confidencial gratuita de 30 min | Taxas fixas: petição inicial US$ 1.250 (incl. protocolo e citação), tribunal LAR US$ 750/US$ 1.500, descumprimento/mod. US$ 499, petição US$ 250, declaração US$ 450 | Não publicado | 617-770-0080 | [49][50] |
+| Skylark Law & Mediation, PC | 9 Main St, Southborough, MA 01772 | Ligação gratuita de 10-15 min; consulta de 1h por US$ 200; avaliação de 2h por US$ 600 | Advogados/mediadores: J. H. Kelsey US$ 425/h, J. L. Kelsey US$ 600/h, K. Van Kooy US$ 425/h | Mesmas tarifas horárias; mediação típica de 10-15 h | 508-655-5980 | [51] |
+| The Mediation Group (org. de mediação) | 800 South St, Ste 190, Waltham, MA 02453 (a partir de 2026-02-01) | Não publicado nas páginas analisadas | Não aplicável (organização de mediação, não escritório de advocacia) | Lista de ADR em Mass.gov (verificada em 2026-12-23): US$ 450-US$ 650/h | (617) 277-9232 | [9][32] |
+| Turco Legal, P.C. | 31 State St, Ste 800, Boston, MA 02109 | "as consultas iniciais são sempre gratuitas" | Adiantamentos: consensual US$ 1.000, litigioso US$ 2.500, pós-pré-julgamento US$ 3.500; LAR Justice for All a partir de US$ 50/h | Não publicado | (617) 657-4878 | [33][34][35][38] |
+| Wilkinson & Finkbeiner, LLP | 101 Federal St, Ste 705, Boston, MA 02110 | "consulta inicial breve e privada" (Gratuita) | 1A simples: tipicamente US$ 5.000-US$ 10.000; média de litigioso informada como "US$ 10.000 - US$ 20.000" | Não publicado | (617) 795-3611 | [36][37] |
+| Wright Family Law Group | 1445 Main St, Tewksbury, MA 01876; 10 Liberty St, Danvers, MA 01923; 1121 Washington St, West Newton, MA 02465 | Ligação inicial gratuita de 15 min; sessão estratégica de 1h por US$ 750 (taxas de consulta pagas no agendamento, não reembolsáveis) | Taxas fixas LAR FlexCounsel: consensual 1A US$ 2.950, acordo US$ 2.500/US$ 1.850, memorando pré-julgamento US$ 1.500, tribunal US$ 2.500-US$ 3.800 | Não publicado | 978-851-2291 | [53][54][55][56] |
+
+A Turco Legal também publica faixas gerais de orientação (consensual US$ 3.000-US$ 8.000; moderadamente litigioso US$ 10.000-US$ 30.000; altamente litigioso US$ 30.000-US$ 75.000+; complexo US$ 75.000-US$ 250.000+). O escritório observa que não se trata de orçamentos ou garantias.[34] O Legal Solutions Law Group PC informa diferentes faixas de custo para divórcio litigioso em páginas distintas.[27][28]
+
+## Custas judiciais de Massachusetts, isenções de taxas e prazos de 1A vs. 1B
+
+As taxas de protocolo judicial são independentes dos honorários de advogados ou de mediação e são definidas pelo Capítulo 262, Seção 40 das Leis Gerais de Massachusetts (Massachusetts General Laws).[1][4] Verificado em 2026-12-23, um protocolo **sem culpa 1A (consensual conjunto)** custa **US$ 215** (US$ 200 mais sobretaxa de US$ 15).[2] Um protocolo **sem culpa 1B (litigioso ou unilateral)** custa **US$ 220** (US$ 200 mais sobretaxa de US$ 15 mais US$ 5 de citação).[3] Protocolar um novo processo on-line pelo eFileMA acrescenta **US$ 22,00** mais uma taxa de processamento de cartão de crédito.[5]
+
+| Procedimento / item | Taxa de protocolo / encargo | Prazo ou regra principal (Mass.gov, verificado em 2026-12-23) |
 | --- | --- | --- |
-| Sem atribuição de culpa 1A (petição conjunta) | $200 + sobretaxa de $15 ($215) | As partes concordam com todos os termos; o acordo de separação reconhecido em cartório vence em 90 dias se não for protocolado inicialmente; o divórcio torna-se definitivo **120 dias** após a data da sentença |
-| Sem atribuição de culpa 1B (ação) | $200 + sobretaxa de $15 + citação de $5 ($220) | A audiência não pode ocorrer antes de **6 meses** do protocolo, salvo dispensa; o divórcio torna-se definitivo **90 dias** após a data da sentença |
-| Protocolo eletrônico eFiling (novo processo) | +$22.00 + taxa de processamento de cartão de crédito | Envio online opcional via eFileMA; cobrado uma vez por novo envelope de processo |
-| Citação / pedido de mudança de nome (nisi) | $15 por citação; $100 pelo pedido de mudança de nome | Cobranças legais separadas quando aplicáveis conforme M.G.L. c. 262, § 40 |
+| Sem culpa 1A (petição conjunta) | US$ 200 + sobretaxa de US$ 15 (US$ 215) | Acordo de separação autenticado em cartório exigido em até 90 dias se não protocolado inicialmente; definitivo **120 dias** após a sentença |
+| Sem culpa 1B (petição unilateral) | US$ 200 + sobretaxa de US$ 15 + citação de US$ 5 (US$ 220) | Audiência não antes de **6 meses** a partir do protocolo, salvo dispensa; definitivo **90 dias** após a sentença |
+| eFiling (novo processo) | +US$ 22,00 + taxa de processamento de cartão de crédito | Protocolo eletrônico opcional via eFileMA; cobrado uma vez por envelope de novo processo |
+| Citação adicional / pedido de mudança de nome | US$ 15 por citação; US$ 100 para pedido de mudança de nome | Encargos estatutários separados, quando aplicáveis, nos termos de M.G.L. c. 262, § 40 |
 
-As partes que não puderem arcar com as custas judiciais podem apresentar um **Affidavit of Indigency** solicitando isenção ou pagamento pelo Estado das taxas judiciais normais e extras, conforme as diretrizes de hipossuficiência de Massachusetts (G. L. c. 261, § 27A; S.J.C. Rule 3:10).[6]
+As partes que não puderem arcar com as custas judiciais podem apresentar uma **Declaração de Hipossuficiência (Affidavit of Indigency)** para solicitar isenção ou pagamento pelo Estado segundo as regras de Massachusetts (G. L. c. 261, § 27A).[6]
 
-## Como os honorários são estruturados, consultas de baixo custo, ADR e verificação de licença
+## Estruturas de honorários, consultas pagas vs. gratuitas, ADR e verificação de licença
 
-O custo total de um divórcio depende tanto do grau de disputa entre as partes quanto do modelo de cobrança adotado: **cobrança por hora** (com um **adiantamento** mantido em conta fiduciária de cliente IOLTA: Boston Law Collaborative fatura mensalmente, desconta o valor do adiantamento e devolve o saldo não utilizado ao final do caso, enquanto Turco Legal mantém o adiantamento na conta fiduciária como reserva, cobra semanalmente pelo meio de pagamento cadastrado e pode usar o adiantamento temporariamente se o pagamento falhar), **honorários fixos** (valor único para etapas definidas ou casos consensuais, conforme oferecido por Infinity Law Group), **representação por assistência limitada (Limited Assistance Representation, LAR)** sob a Trial Court Rule XVI (contratação de advogado certificado em LAR para tarefas específicas, como redação, orientação ou uma audiência única, enquanto a parte conduz o restante de forma independente) e **mediação** (facilitação por terceiro neutro, geralmente com custo horário dividido entre os cônjuges).[7][13][22][34]
+Os custos jurídicos de divórcio seguem quatro estruturas de cobrança em Massachusetts. A **cobrança por hora** combina uma tarifa horária com um adiantamento depositado em conta fiduciária IOLTA.[13][41] As tarifas horárias publicadas incluem US$ 350/h no Hochman Law Office, US$ 425-US$ 600/h na Skylark, US$ 500/h na Galloway e US$ 475-US$ 700/h no Boston Law Collaborative.[13][41][51][52] As **taxas fixas** cobram um valor predeterminado por um trabalho definido, como divórcios 1A ou petições judiciais.[41][49] A **Representação de Assistência Limitada (LAR)**, sob a Regra XVI do Tribunal de Primeira Instância (Trial Court Rule XVI), abrange pacotes de taxa fixa como os da Next Phase Legal LLC e o FlexCounsel do Wright Family Law Group.[7][48][53] A **mediação** divide a tarifa horária de um mediador neutro entre os cônjuges, como US$ 290/h no Bolgen & Bolgen ou US$ 300/h no Goldman Law.[16][39]
 
-As opções de consulta de menor custo e os programas de ADR aprovados pelo tribunal verificados em 2026-12-23 incluem:
+As opções de consulta de baixo custo e de ADR aprovadas pelo tribunal verificadas em 2026-12-23 incluem:
 
-- **Boston Bar Association (BBA) Lawyer Referral Service:** A primeira consulta de 30 minutos com um advogado indicado custa **no máximo $25** (`bostonbar.org/lawyer-referral/`).[10]
-- **Massachusetts Bar Association Lawyer Referral Service (MassLawHelp):** Serviço gratuito de indicação que conecta solicitantes a advogados particulares (`617-654-0400` ou `866-627-7577`, seg-sex 10h00-15h00), com indicações de tarifa reduzida em áreas selecionadas e a linha telefônica gratuita **Dial-A-Lawyer** na primeira quarta-feira de cada mês, das 17h30 às 19h30 (`617-338-0610` ou `877-686-0711`).[11]
-- **Programas de ADR aprovados pela Probate and Family Court:** Massachusetts mantém listas por condado de programas de mediação aprovados com isenções ou taxas reduzidas para litigantes elegíveis.[8] No **lista de programas ADR aprovados pelo tribunal do Condado de Suffolk (julho de 2026)**, o **Community Dispute Settlement Center** (Cambridge) informa **isenção de taxas** para casos encaminhados pela Trial Court (com atendimento em espanhol, português, russo, francês, hebraico, mandarim e coreano), o **Massachusetts Council on Family Mediation (MCFM)** informa isenção de taxas para serviços presenciais no fórum, e o **The Mediation Group** informa $450-$650/h divididos entre as partes com opções de redução ou isenção de tarifa.[9][32]
+- **Serviço de Indicação de Advogados da Boston Bar Association (BBA):** A primeira consulta de 30 minutos com um advogado indicado custa **no máximo US$ 25** (`bostonbar.org/lawyer-referral/`).[10]
+- **Massachusetts Bar Association (MassLawHelp):** Linha gratuita de indicação (`617-654-0400`, dias úteis das 10h00 às 15h00). Sua linha gratuita **Dial-A-Lawyer** (`617-338-0610`) funciona na primeira quarta-feira de cada mês, das 17h30 às 19h30.[11]
+- **Programas de ADR aprovados pelo tribunal (Condado de Suffolk, julho de 2026):** O **Community Dispute Settlement Center** não cobra taxa para casos encaminhados pelo tribunal (incluindo atendimento em coreano e mandarim). O **MCFM** não cobra taxa para atendimento presencial no tribunal, e o **The Mediation Group** lista US$ 450-US$ 650/h.[8][9][32]
 
-Antes de contratar qualquer advogado em Massachusetts, a situação da licença e o histórico disciplinar público podem ser verificados por meio da consulta Attorney Lookup do **Massachusetts Board of Bar Overseers (BBO)** (`massbbo.org/s/attorney-lookup`).[12]
+Os clientes podem verificar a situação da licença e o histórico disciplinar público de qualquer advogado de Massachusetts por meio da ferramenta de busca de advogados (Attorney Lookup) do **Massachusetts Board of Bar Overseers (BBO)** (`massbbo.org/s/attorney-lookup`).[12]
 
 ## Perguntas frequentes
 
-### Quanto custa um advogado de divórcio em Massachusetts e qual é o valor por hora?
+### Quais advogados de divórcio perto de Boston publicam taxas fixas para um divórcio consensual?
 
-Os honorários publicados variam bastante conforme o modelo de cobrança e o nível de disputa. Entre os escritórios da Grande Boston verificados em 2026-12-23, Boston Law Collaborative informa $475-$700/h para advogados/mediadores neutros ($125-$225/h para paralegais) e adiantamentos de $8,000-$15,000; Turco Legal informa adiantamentos de $1,000-$3,500 (e a partir de $50/h em seu programa Justice for All LAR, sujeito a elegibilidade). As taxas judiciais separadas são de $215 (1A) ou $220 (1B). [2][3][13][34][35]
+Conforme verificado em 2026-12-30, o Hochman Law Office (Mansfield) publica taxas fixas de divórcio consensual 1A de US$ 2.500, US$ 3.500 e US$ 4.500, excluindo custas judiciais de protocolo. O Wright Family Law Group (Tewksbury, Danvers, West Newton) lista um Pacote de Divórcio Consensual 1A de escopo limitado FlexCounsel com taxa fixa de US$ 2.950. A Next Phase Legal LLC (Norfolk) lista um pacote LAR de taxa fixa de US$ 3.250,00 para um divórcio consensual em Massachusetts. O Roots Family Law (Quincy) lista US$ 1.250 para uma petição inicial de divórcio, incluindo taxas de protocolo e citação. Infinity Law Group, Mavrides Law e Wyckoff Nissenbaum oferecem taxas fixas sem publicar os valores. [22][41][42][43][45][48][49][53]
 
-### Quais advogados de divórcio em Boston listados aqui oferecem consulta gratuita?
+### Quanto custa um divórcio consensual em Massachusetts com um advogado?
 
-Conforme verificado em 2026-12-23, 11 entradas listadas neste documento anunciam consulta inicial gratuita ou avaliação gratuita do caso em suas páginas oficiais: Centre for Mediation & Dispute Resolution (organização de mediação, não é um escritório de advocacia), Hannon De Palma LLC, Hera Law Group (15 min por telefone), Infinity Law Group LLC, Kelly & Murstein Family Law LLC, Law Office of Gina M. Ghioldi, Law Offices of John Cascarano Jr., Legal Solutions Law Group PC, Pardoe Law, Turco Legal e Wilkinson & Finkbeiner. Separadamente, o Boston Bar Association Lawyer Referral Service limita a primeira consulta de 30 minutos a $25. [10][15][17][18][21][24][25][26][29][31][33][37]
+A taxa de protocolo judicial de Massachusetts para um divórcio consensual conjunto 1A é de US$ 215 (US$ 200 mais sobretaxa de US$ 15; o protocolo eletrônico pelo eFiling acrescenta US$ 22,00 mais processamento de cartão). Os honorários advocatícios adicionais dependem do escritório e do modelo de serviço verificados em 2026-12-30. O Hochman Law Office publica taxas fixas de US$ 2.500-US$ 4.500 sem incluir custas judiciais, e o Wright Family Law Group publica um pacote 1A de escopo limitado por US$ 2.950. A Next Phase Legal LLC publica um pacote LAR de taxa fixa de US$ 3.250,00. A Turco Legal lista um adiantamento para divórcio consensual de US$ 1.000 (com orientação geral de US$ 3.000-US$ 8.000, que não constitui orçamento), e o Wilkinson & Finkbeiner informa que casos 1A simples costumam ficar entre US$ 5.000 e US$ 10.000. [2][5][34][36][41][48][53]
 
-### Quanto custa um divórcio consensual em Massachusetts?
+### Quanto custa por hora um advogado de divórcio em Boston?
 
-Apenas as taxas de protocolo para um divórcio conjunto consensual 1A somam $215 ($200 + sobretaxa de $15; adicione $22 + processamento de cartão se usar eFiling). Os valores de advogados variam: Wilkinson & Finkbeiner informa $5,000-$10,000 para um divórcio 1A relativamente simples; Turco Legal informa adiantamento típico de $1,000 para caso consensual (indicando $3,000-$8,000 como referência geral, não como estimativa nem garantia); e Infinity Law Group oferece cobrança de honorário fixo para casos consensuais. [2][5][22][34][36]
+As tarifas horárias publicadas entre os 26 escritórios listados e verificados em 2026-12-30 variam conforme o escritório e o tipo de serviço. A Turco Legal lista tarifas reduzidas de LAR do programa Justice for All a partir de US$ 50/h para clientes elegíveis, e o Bolgen & Bolgen lista US$ 290/h para sessões com advogado-mediador. O Hochman Law Office cobra US$ 350/h pelo tempo do advogado (US$ 125/h para paralegal), e a Skylark Law & Mediation lista US$ 425/h e US$ 600/h conforme o advogado. A Galloway Law & Consulting cobra US$ 500/h, e o Boston Law Collaborative lista US$ 475-US$ 700/h (US$ 125-US$ 225/h para paralegal). [13][35][39][41][51][52]
 
-### Quanto custa a mediação de divórcio em Massachusetts?
+### Quais escritórios de advocacia de divórcio na região de Boston cobram pela consulta inicial e quais oferecem consulta gratuita?
 
-As tarifas de mediação publicadas e verificadas em 2026-12-23 incluem $300/h divididos igualmente em Goldman Law, $450-$650/h divididos entre as partes em The Mediation Group (lista de programas ADR aprovados pelo tribunal do Condado de Suffolk, julho de 2026; redução/isenção pode se aplicar), $475-$700/h em Boston Law Collaborative e $2,000-$3,000 no total registrados na página de visão geral de Legal Solutions Law Group PC. Community Dispute Settlement Center não cobra taxas para casos encaminhados pela Trial Court. [9][14][16][27]
+Seis escritórios listados publicam taxas pagas de consulta ou avaliação conforme verificado em 2026-12-30 (US$ 200-US$ 750). A Brigantine Law cobra US$ 250 por uma consulta de uma hora, e Michael I. Flores, PC cobra US$ 600 por uma avaliação de caso. A Skylark cobra US$ 200 (1h) ou US$ 600 (avaliação de 2h) além de uma ligação gratuita de 10-15 minutos, e o Hochman oferece uma sessão estratégica opcional de US$ 350 além de uma consulta gratuita de 30 minutos. A Galloway cobra US$ 500 por uma sessão estratégica de 60 minutos além de uma ligação gratuita de 15 minutos caso o processo ainda não tenha começado. O Wright Family Law Group lista uma sessão estratégica de 1 hora por US$ 750 (taxas de consulta pagas no agendamento, não reembolsáveis) além de uma ligação inicial gratuita de 15 minutos. Dezoito escritórios listados anunciam uma consulta inicial ou ligação breve gratuita, e a Boston Bar Association limita a consulta de 30 minutos por indicação ao teto de US$ 25. [10][15][17][18][21][24][25][26][29][31][33][37][40][41][42][44][46][49][50][51][52][53][54]
 
-### Qual é a taxa de protocolo de divórcio em Massachusetts?
+### Quanto custa a mediação de divórcio perto de Boston?
 
-Pelas tabelas da Probate and Family Court de Massachusetts verificadas em 2026-12-23, uma petição conjunta sem atribuição de culpa 1A custa $215 ($200 de taxa de protocolo + sobretaxa de $15) e uma ação sem atribuição de culpa 1B custa $220 ($200 + sobretaxa de $15 + $5 de citação). O eFiling opcional para um novo processo acrescenta $22.00 mais taxa de processamento de cartão de crédito. Litigantes que não podem pagar podem apresentar um Affidavit of Indigency. [1][2][3][5][6]
+As tarifas de mediação publicadas e verificadas em 2026-12-30 incluem US$ 290/h sem adiantamento único inicial no Bolgen & Bolgen e US$ 300/h divididos igualmente no Goldman Law. A Skylark Law & Mediation lista US$ 425-US$ 600/h (uma mediação típica dura em média de 10 a 15 horas), e o Boston Law Collaborative lista US$ 475-US$ 700/h. O Legal Solutions Law Group indica um total de US$ 2.000-US$ 3.000 em sua página de visão geral de honorários. Na lista de ADR de Suffolk em Mass.gov (verificada em 2026-12-23), o The Mediation Group lista US$ 450-US$ 650/h divididos entre as partes. O Community Dispute Settlement Center não cobra taxa para casos encaminhados pelo Tribunal de Primeira Instância (Trial Court). [9][14][16][27][39][51]
 
-### Quanto tempo leva um divórcio consensual em Massachusetts?
+### Qual é a taxa de protocolo de divórcio em Massachusetts e quanto tempo leva um divórcio 1A?
 
-Segundo o Mass.gov (verificado em 2026-12-23), em um divórcio conjunto consensual 1A, qualquer acordo de separação reconhecido em cartório que não seja enviado inicialmente deve ser protocolado em até 90 dias e, após a audiência judicial e a data da sentença, o divórcio torna-se definitivo 120 dias depois. Em comparação, a audiência de um divórcio 1B não pode ocorrer antes de 6 meses do protocolo (salvo dispensa) e o divórcio torna-se definitivo 90 dias após a sentença. [2][3]
+Segundo as tabelas judiciais de Massachusetts (verificadas em 2026-12-23), uma petição conjunta sem culpa 1A custa US$ 215 (US$ 200 mais sobretaxa de US$ 15). Uma petição sem culpa 1B custa US$ 220 (US$ 200 mais sobretaxa de US$ 15 mais US$ 5 de citação). O protocolo eletrônico opcional (eFiling) para um novo processo acrescenta US$ 22,00 mais uma taxa de processamento de cartão de crédito, e requerentes elegíveis podem apresentar uma Declaração de Hipossuficiência (Affidavit of Indigency). Um divórcio 1A torna-se definitivo 120 dias após a sentença. Uma audiência de divórcio 1B não pode ocorrer antes de 6 meses a partir do protocolo, salvo dispensa, e o divórcio torna-se definitivo 90 dias após a sentença. [1][2][3][5][6]
 
 ## Frases citáveis
 
-- As taxas de protocolo da Probate and Family Court de Massachusetts para divórcio sem atribuição de culpa são de $215 para 1A ($200 + sobretaxa de $15) e $220 para 1B ($200 + sobretaxa de $15 + $5 de citação), conforme verificado em 2026-12-23. [2][3][4]
-- O protocolo eletrônico (eFiling) de um novo processo na Probate and Family Court via eFileMA acrescenta uma taxa única de $22.00 mais taxa de processamento de cartão de crédito. [5]
-- Um divórcio sem atribuição de culpa 1A em Massachusetts torna-se definitivo 120 dias após a data da sentença, enquanto a audiência de um divórcio 1B não pode ocorrer antes de 6 meses do protocolo (salvo dispensa) e torna-se definitivo 90 dias após a sentença. [2][3]
-- Boston Law Collaborative informa valores horários de $475-$700/h para mediadores neutros e advogados ($125-$225/h para paralegais) e adiantamentos de $8,000 (colaborativo) a $15,000 (judicial), conforme verificado em 2026-12-23. [13][14]
-- O Boston Bar Association Lawyer Referral Service limita a primeira consulta de 30 minutos com advogado a $25. [10]
-- Segundo a lista de programas ADR aprovados pelo tribunal do Condado de Suffolk (julho de 2026), The Mediation Group informa $450-$650/h divididos entre as partes, e Community Dispute Settlement Center informa isenção de taxas para casos encaminhados pela Trial Court. [9]
+- As taxas de protocolo da Vara de Família e Sucessões de Massachusetts (Probate and Family Court) para divórcio sem culpa são de US$ 215 para o tipo 1A (US$ 200 + sobretaxa de US$ 15) e US$ 220 para o tipo 1B (US$ 200 + sobretaxa de US$ 15 + citação de US$ 5), mais US$ 22,00 e taxas de cartão para protocolo eletrônico (eFiling) de um novo processo. [2][3][4][5]
+- O Hochman Law Office publica taxas fixas de divórcio consensual 1A de US$ 2.500, US$ 3.500 ou US$ 4.500, excluindo custas judiciais de protocolo, e uma tarifa horária de advogado de US$ 350/h (verificado em 2026-12-30). [41]
+- A Next Phase Legal LLC publica pacotes de taxa fixa de Representação de Assistência Limitada (LAR), incluindo US$ 3.250,00 para um divórcio consensual em Massachusetts e US$ 325,00 por mês para consultoria com advogado (verificado em 2026-12-30). [48]
+- O Roots Family Law publica taxas fixas que incluem US$ 1.250 para uma Petição Inicial de Divórcio (incluindo taxas de protocolo e citação) e US$ 750/US$ 1.500 para comparecimentos judiciais em regime LAR de meio período ou dia inteiro (verificado em 2026-12-30). [49]
+- O Wright Family Law Group publica taxas fixas de escopo limitado FlexCounsel que incluem US$ 2.950 para um Pacote de Divórcio Consensual 1A, US$ 2.500/US$ 1.850 para elaboração ou revisão de acordo de separação, US$ 1.500 para um memorando pré-julgamento, US$ 750 para uma sessão estratégica de 1 hora e US$ 2.500-US$ 3.800 para comparecimentos em juízo (verificado em 2026-12-30). [53][54]
+- As tarifas horárias de advogados publicadas nos escritórios listados incluem US$ 50/h (LAR com tarifa reduzida da Turco Legal), US$ 350/h (Hochman), US$ 425-US$ 600/h (Skylark), US$ 500/h (Galloway) e US$ 475-US$ 700/h (Boston Law Collaborative). [13][35][41][51][52]
+- Seis escritórios listados publicam taxas pagas de consulta inicial ou avaliação conforme verificado em 2026-12-30 (US$ 200-US$ 750): Skylark (US$ 200/US$ 600), Brigantine Law (US$ 250), Hochman (US$ 350 estratégia opcional), Galloway (US$ 500 estratégia), Michael I. Flores (US$ 600 avaliação) e Wright Family Law Group (US$ 750 sessão estratégica). [40][41][46][51][52][53][54]
 
 ## Fontes
 
@@ -156,38 +202,56 @@ Segundo o Mass.gov (verificado em 2026-12-23), em um divórcio conjunto consensu
 10. Lawyer Referral Service | Boston Bar Association. Boston Bar Association. https://bostonbar.org/lawyer-referral/ (verificado 2026-12-23; tier 2: academic or news)
 11. Massachusetts Bar Association Lawyer Referral Service (MassLawHelp). Massachusetts Bar Association. https://www.masslawhelp.com/ (verificado 2026-12-23; tier 2: academic or news)
 12. Attorney Lookup | Massachusetts Board of Bar Overseers. Massachusetts Board of Bar Overseers (BBO). https://www.massbbo.org/s/attorney-lookup (verificado 2026-12-23; tier 2: academic or news)
-13. Fee Policies | Boston Law Collaborative, LLC. Boston Law Collaborative, LLC. https://blc.law/about-blc/policies/fees/ (verificado 2026-12-23; tier 3: official site)
-14. FAQ | Boston Law Collaborative, LLC. Boston Law Collaborative, LLC. https://blc.law/about-blc/faq/ (verificado 2026-12-23; tier 3: official site)
-15. Contact Us | Centre for Mediation & Dispute Resolution. Centre for Mediation & Dispute Resolution. https://www.bostonmediation.com/contact/ (verificado 2026-12-23; tier 3: official site)
-16. Divorce Mediation | Goldman Law, LLC. Goldman Law, LLC. https://goldmanlawma.com/divorce-mediation/ (verificado 2026-12-23; tier 3: official site)
-17. Hannon De Palma LLC. Hannon De Palma LLC. https://www.hannondepalma.com/ (verificado 2026-12-23; tier 3: official site)
-18. Keeping Legal Costs Reasonable During a Divorce | Hera Law Group. Hera Law Group. https://heralawgroup.com/keeping-legal-costs-reasonable-during-a-divorce/ (verificado 2026-12-23; tier 3: official site)
-19. Tianyue Liao, Esq. | Hera Law Group. Hera Law Group. https://heralawgroup.com/about/tianyue-liao/ (verificado 2026-12-23; tier 3: official site)
-20. Contact | Hera Law Group. Hera Law Group. https://heralawgroup.com/contact/ (verificado 2026-12-23; tier 3: official site)
-21. Infinity Law Group LLC. Infinity Law Group LLC. https://www.infinlaw.com/ (verificado 2026-12-23; tier 3: official site)
-22. Legal Pricing | Infinity Law Group LLC. Infinity Law Group LLC. https://www.infinlaw.com/legal-pricing/ (verificado 2026-12-23; tier 3: official site)
-23. Gabriel Cheong, Esq. | Infinity Law Group LLC. Infinity Law Group LLC. https://www.infinlaw.com/team/gabriel-cheong-esq/ (verificado 2026-12-23; tier 3: official site)
-24. Kelly & Murstein Family Law LLC. Kelly & Murstein Family Law LLC. https://www.kellymurstein.com/ (verificado 2026-12-23; tier 3: official site)
-25. Post-Divorce and Paternity | Law Office of Gina M. Ghioldi, P.C.. The Law Office of Gina M. Ghioldi, P.C.. https://www.ghioldilaw.com/practice-areas/post-divorce-and-paternity-attorney/ (verificado 2026-12-23; tier 3: official site)
-26. About Divorce Lawyer | Law Offices of John Cascarano Jr.. Law Offices of John Cascarano Jr.. https://www.johncascaranofamilylaw.com/abut-divorce-lawyer (verificado 2026-12-23; tier 3: official site)
-27. Overview of Attorney Fees | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/overview-attorney-fees/ (verificado 2026-12-23; tier 3: official site)
-28. What is the Cost of a Divorce in Massachusetts? | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/what-is-the-cost-of-a-divorce-in-massachusetts/ (verificado 2026-12-23; tier 3: official site)
-29. Fees | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/fees/ (verificado 2026-12-23; tier 3: official site)
-30. Contact Us | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/contact-us/ (verificado 2026-12-23; tier 3: official site)
-31. Contact Us | Pardoe Law, P.C.. Pardoe Law, P.C.. https://www.pardoelaw.com/contact-us/ (verificado 2026-12-23; tier 3: official site)
-32. Contact | The Mediation Group. The Mediation Group. https://www.themediationgroup.org/contact (verificado 2026-12-23; tier 3: official site)
-33. Turco Legal, P.C.. Turco Legal, P.C.. https://turcolegal.com/ (verificado 2026-12-23; tier 3: official site)
-34. Pricing | Turco Legal, P.C.. Turco Legal, P.C.. https://turcolegal.com/pricing/ (verificado 2026-12-23; tier 3: official site)
-35. Justice for All Program | Turco Legal, P.C.. Turco Legal, P.C.. https://turcolegal.com/pricing/justice-for-all/ (verificado 2026-12-23; tier 3: official site)
-36. Attorney Fees and Costs | Wilkinson & Finkbeiner, LLP. Wilkinson & Finkbeiner, LLP. https://www.massdivorceattorney.net/attorney-fees-and-costs/ (verificado 2026-12-23; tier 3: official site)
-37. Free Consultation | Wilkinson & Finkbeiner, LLP. Wilkinson & Finkbeiner, LLP. https://www.massdivorceattorney.net/free-consultation/ (verificado 2026-12-23; tier 3: official site)
-38. Massachusetts Divorce Attorneys | Turco Legal. Turco Legal, P.C.. https://turcolegal.com/massachusetts/divorce-lawyers/ (verificado 2026-12-23; tier 3: official site)
+13. Fee Policies | Boston Law Collaborative, LLC. Boston Law Collaborative, LLC. https://blc.law/about-blc/policies/fees/ (verificado 2026-12-30; tier 3: official site)
+14. FAQ | Boston Law Collaborative, LLC. Boston Law Collaborative, LLC. https://blc.law/about-blc/faq/ (verificado 2026-12-30; tier 3: official site)
+15. Contact Us | Centre for Mediation & Dispute Resolution. Centre for Mediation & Dispute Resolution. https://www.bostonmediation.com/contact/ (verificado 2026-12-30; tier 3: official site)
+16. Divorce Mediation | Goldman Law, LLC. Goldman Law, LLC. https://goldmanlawma.com/divorce-mediation/ (verificado 2026-12-30; tier 3: official site)
+17. Hannon De Palma LLC. Hannon De Palma LLC. https://www.hannondepalma.com/ (verificado 2026-12-30; tier 3: official site)
+18. Keeping Legal Costs Reasonable During a Divorce | Hera Law Group. Hera Law Group. https://heralawgroup.com/keeping-legal-costs-reasonable-during-a-divorce/ (verificado 2026-12-30; tier 3: official site)
+19. Tianyue Liao, Esq. | Hera Law Group. Hera Law Group. https://heralawgroup.com/about/tianyue-liao/ (verificado 2026-12-30; tier 3: official site)
+20. Contact | Hera Law Group. Hera Law Group. https://heralawgroup.com/contact/ (verificado 2026-12-30; tier 3: official site)
+21. Infinity Law Group LLC. Infinity Law Group LLC. https://www.infinlaw.com/ (verificado 2026-12-30; tier 3: official site)
+22. Legal Pricing | Infinity Law Group LLC. Infinity Law Group LLC. https://www.infinlaw.com/legal-pricing/ (verificado 2026-12-30; tier 3: official site)
+23. Gabriel Cheong, Esq. | Infinity Law Group LLC. Infinity Law Group LLC. https://www.infinlaw.com/team/gabriel-cheong-esq/ (verificado 2026-12-30; tier 3: official site)
+24. Kelly & Murstein Family Law LLC. Kelly & Murstein Family Law LLC. https://www.kellymurstein.com/ (verificado 2026-12-30; tier 3: official site)
+25. Post-Divorce and Paternity | Law Office of Gina M. Ghioldi, P.C.. The Law Office of Gina M. Ghioldi, P.C.. https://www.ghioldilaw.com/practice-areas/post-divorce-and-paternity-attorney/ (verificado 2026-12-30; tier 3: official site)
+26. About Divorce Lawyer | Law Offices of John Cascarano Jr.. Law Offices of John Cascarano Jr.. https://www.johncascaranofamilylaw.com/abut-divorce-lawyer (verificado 2026-12-30; tier 3: official site)
+27. Overview of Attorney Fees | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/overview-attorney-fees/ (verificado 2026-12-30; tier 3: official site)
+28. What is the Cost of a Divorce in Massachusetts? | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/what-is-the-cost-of-a-divorce-in-massachusetts/ (verificado 2026-12-30; tier 3: official site)
+29. Fees | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/fees/ (verificado 2026-12-30; tier 3: official site)
+30. Contact Us | Legal Solutions Law Group PC. Legal Solutions Law Group PC. https://legal.solutions/contact-us/ (verificado 2026-12-30; tier 3: official site)
+31. Contact Us | Pardoe Law, P.C.. Pardoe Law, P.C.. https://www.pardoelaw.com/contact-us/ (verificado 2026-12-30; tier 3: official site)
+32. Contact | The Mediation Group. The Mediation Group. https://www.themediationgroup.org/contact (verificado 2026-12-30; tier 3: official site)
+33. Turco Legal, P.C.. Turco Legal, P.C.. https://turcolegal.com/ (verificado 2026-12-30; tier 3: official site)
+34. Pricing | Turco Legal, P.C.. Turco Legal, P.C.. https://turcolegal.com/pricing/ (verificado 2026-12-30; tier 3: official site)
+35. Justice for All Program | Turco Legal, P.C.. Turco Legal, P.C.. https://turcolegal.com/pricing/justice-for-all/ (verificado 2026-12-30; tier 3: official site)
+36. Attorney Fees and Costs | Wilkinson & Finkbeiner, LLP. Wilkinson & Finkbeiner, LLP. https://www.massdivorceattorney.net/attorney-fees-and-costs/ (verificado 2026-12-30; tier 3: official site)
+37. Free Consultation | Wilkinson & Finkbeiner, LLP. Wilkinson & Finkbeiner, LLP. https://www.massdivorceattorney.net/free-consultation/ (verificado 2026-12-30; tier 3: official site)
+38. Massachusetts Divorce Attorneys | Turco Legal. Turco Legal, P.C.. https://turcolegal.com/massachusetts/divorce-lawyers/ (verificado 2026-12-30; tier 3: official site)
+39. Pricing | Bolgen & Bolgen, Attorneys at Law (Divorce Mediation). Bolgen & Bolgen, Attorneys at Law. https://divorcemediationwoburn.com/pricing/ (verificado 2026-12-30; tier 3: official site)
+40. Schedule a Consultation | Brigantine Law. Brigantine Law. https://www.brigantine.law/contact.html (verificado 2026-12-30; tier 3: official site)
+41. Pricing - Hochman Law Office. Hochman Law Office. https://hochmanlawoffice.com/pricing (verificado 2026-12-30; tier 3: official site)
+42. Home - Law Office of Wyckoff Nissenbaum. Law Office of Wyckoff Nissenbaum. https://www.somervillelawoffice.com/ (verificado 2026-12-30; tier 3: official site)
+43. Legal Fees | Law Office of Wyckoff Nissenbaum. Law Office of Wyckoff Nissenbaum. https://www.somervillelawoffice.com/legal-fees/ (verificado 2026-12-30; tier 3: official site)
+44. Quincy Divorce Lawyer | Massachusetts Family Law Attorney | Levin and Levin, LLP. Levin and Levin, LLP. https://www.levinandlevin.com/divorce/ (verificado 2026-12-30; tier 3: official site)
+45. Uncontested Divorce | Mavrides Law. Mavrides Law. https://www.mavrideslaw.com/uncontested-divorce/ (verificado 2026-12-30; tier 3: official site)
+46. Pricing - Divorce & Family Lawyers | Michael I. Flores, PC. Michael I. Flores, PC. https://www.miflorespc.com/pricing/ (verificado 2026-12-30; tier 3: official site)
+47. Contact Us | Michael I. Flores, PC. Michael I. Flores, PC. https://www.miflorespc.com/contact/ (verificado 2026-12-30; tier 3: official site)
+48. Limited Assistance Representation Packages - Next Phase Legal LLC. Next Phase Legal LLC. https://nextphaselegal.com/services/do-it-yourself/packages/ (verificado 2026-12-30; tier 3: official site)
+49. Rates | Roots Family Law. Roots Family Law. https://www.rootsfamilylaw.com/rates.html (verificado 2026-12-30; tier 3: official site)
+50. Contact Us | Roots Family Law. Roots Family Law. https://www.rootsfamilylaw.com/contact.html (verificado 2026-12-30; tier 3: official site)
+51. Pricing - Skylark Law & Mediation, PC. Skylark Law & Mediation, PC. https://skylarklaw.com/pricing/ (verificado 2026-12-30; tier 3: official site)
+52. Divorce & Child Custody Lawyer in Wrentham, MA - Tracy D. Galloway, Esq., M.A.. Galloway Law & Consulting (Tracy D. Galloway, Esq., M.A.). https://www.tracygalloway.com/ (verificado 2026-12-30; tier 3: official site)
+53. FlexCounsel | Limited-Scope Family Law Help in MA. Wright Family Law Group. https://wrightfamilylawgroup.com/flexcounsel/ (verificado 2026-12-30; tier 3: official site)
+54. Consultation FAQ - Wright Family Law Group - Tewksbury, MA. Wright Family Law Group. https://wrightfamilylawgroup.com/frequently-asked-questions/consultation/ (verificado 2026-12-30; tier 3: official site)
+55. Our Locations - Wright Family Law Group - Tewksbury, MA. Wright Family Law Group. https://wrightfamilylawgroup.com/locations/ (verificado 2026-12-30; tier 3: official site)
+56. Newton Family Law Attorney - Wright Family Law Group. Wright Family Law Group. https://wrightfamilylawgroup.com/newton-family-law/ (verificado 2026-12-30; tier 3: official site)
 
 *Esta página oferece informações gerais. Para uma questão jurídica específica, consulte um advogado habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Custo de advogado de divórcio em Boston." Versão 5dcaaffa, 2026-12-23. https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston
+Mimirwiki. "Custo de um advogado de divórcio em Boston." Versão 9bf4e575, 2026-12-30. https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston](https://mimirwiki.com/pt/wiki/divorce-lawyer-cost-in-boston)
