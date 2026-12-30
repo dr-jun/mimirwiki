@@ -1,11 +1,11 @@
 ---
 title: "CDC FluView"
-subtitle: "Système de publication des rapports hebdomadaires sur la surveillance de la grippe aux États-Unis, géré par les Centres américains de contrôle et de prévention des maladies"
+subtitle: "Grippe aux États-Unis, semaine finissant le 19 décembre 2026"
 canonical_url: https://mimirwiki.com/fr/wiki/cdc-fluview
 language: fr
 page_class: concept
-revision_sha256: daca65bc4046da839ef8405761e46f92fff4dc95791fc0b2e6d03112aaf0b4d6
-date_modified: 2026-12-05
+revision_sha256: a8e3d7055d997902abbf940d1a5851ed33497e014c9d34956afec1764045a328
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
 alternates:
@@ -31,97 +31,155 @@ translations:
 
 # CDC FluView
 
-> CDC FluView est le système hebdomadaire de surveillance de la grippe des Centres américains de contrôle et de prévention des maladies (CDC). Il s’appuie sur des tableaux de bord interactifs et les données transmises par les États pour suivre la positivité des tests en laboratoire clinique, les consultations ambulatoires pour syndrome grippal, les taux d’hospitalisation pour grippe confirmée en laboratoire (FluSurv-NET) et les décès pédiatriques. Le bulletin du 4 décembre 2026, couvrant la semaine 47, close le 28 novembre, faisait état d’une hausse de l’activité grippale à l’échelle nationale, d’environ 5 % de consultations ambulatoires pour syndrome grippal et d’au moins 6,4 millions de cas estimés depuis le début de la saison.
+> Au cours de la semaine 50 (se terminant le 19 décembre 2026), 19,4 % des tests cliniques de la grippe aux États-Unis étaient positifs (contre 15,0 % en semaine 49), et les CDC estiment au moins 12 millions de cas de grippe, 170 000 hospitalisations et 9 700 décès jusqu'à présent pour la saison 2026-2027. Les consultations ambulatoires pour syndrome grippal ont atteint 5,5 %, dépassant le seuil national de 2,9 % pour une septième semaine consécutive. Le virus grippal A(H1N1)pdm09 représentait 99,2 % des virus grippaux A sous-typés, et tous les échantillons H1N1 séquencés appartenaient au sous-clade E. Les CDC ont recensé 27 décès pédiatriques cumulés et évalué la gravité de la saison comme faible dans l'ensemble et modérée chez les 65 ans et plus. Les CDC publieront le rapport de la semaine 51 le 5 janvier 2027.
 
-CDC FluView est le système de publication des rapports hebdomadaires de surveillance nationale de la grippe utilisé par les Centres américains de contrôle et de prévention des maladies (CDC) pour suivre la positivité des tests en laboratoire, les consultations ambulatoires pour syndrome grippal, les hospitalisations et la mortalité pédiatrique.
+CDC FluView est le rapport hebdomadaire sur la grippe publié par les Centres américains pour le contrôle et la prévention des maladies (U.S. Centers for Disease Control and Prevention, CDC). FluView recense les tests positifs à la grippe, les consultations ambulatoires pour syndrome grippal, les hospitalisations et les décès à travers les États-Unis.
 
-**Aussi connu sous le nom de:** FluView, FluView Interactive, Rapport hebdomadaire des CDC sur la surveillance de la grippe aux États-Unis
+**Aussi connu sous le nom de:** FluView, FluView Interactive, Rapport hebdomadaire de surveillance de la grippe aux États-Unis des CDC (CDC Weekly U.S. Influenza Surveillance Report), Activité grippale aux États-Unis, Saison grippale 2026-2027
 
 ## Faits clés
 
-- **Organisme responsable:** Centres américains de contrôle et de prévention des maladies [1]
-- **Fréquence de publication:** Hebdomadaire (selon les semaines de surveillance du MMWR) [1]
-- **Principaux indicateurs:** Positivité des tests en laboratoire, consultations ambulatoires pour syndrome grippal et hospitalisations [1]
-- **Bulletin de la semaine 47:** Publié le 4 décembre 2026 (semaine close le 28 novembre 2026) [6]
-- **Bilan saisonnier estimé:** Au moins 6,4 millions de cas, 85 000 hospitalisations et 4 800 décès [6]
-- **Distinction avec les prévisions:** Les données de surveillance se distinguent des prévisions de FluSight [1]
+- **Positivité en labo (semaine 50):** 19,4 % sur 96 241 tests cliniques (semaine 49 : 15,0 %) [1]
+- **Fardeau saisonnier estimé:** Au moins 12 millions de cas, 170 000 hospitalisations, 9 700 décès [1]
+- **Consultations ambulatoires pour syndrome grippal:** 5,5 % des consultations (7e semaine au-dessus du seuil de 2,9 %) [1]
+- **Virus prédominant:** 99,2 % de virus A(H1N1)pdm09 parmi les virus A sous-typés ; tous du sous-clade E [1]
+- **Décès pédiatriques:** 27 décès cumulés au cours de la saison 2026-2027 [1]
+- **Prochaine publication de FluView:** 5 janvier 2027 (rapport de la semaine 51) [1]
 
 ## Informations de base
 
-- **Pays:** États-Unis [1]
-- **Organisme:** CDC [1]
-- **Portail des données ambulatoires et virologiques:** gis.cdc.gov/grasp/fluview/fluportaldashboard.html [1]
-- **Portail des hospitalisations:** FluSurv-NET (FluHospRates) [2]
-- **Mortalité pédiatrique:** Tableau de bord de surveillance PedFluDeath [5]
-- **Révision des données:** Chiffres hebdomadaires provisoires susceptibles d’être révisés [3]
+- **Éditeur:** Centres américains pour le contrôle et la prévention des maladies (U.S. Centers for Disease Control and Prevention, CDC) [3]
+- **Dernier rapport:** Semaine 50 (se terminant le 19 décembre 2026), publié le 29 décembre 2026 [1]
+- **Positivité en laboratoire clinique:** 19,4 % (en hausse par rapport à 15,0 % en semaine 49) [1]
+- **Consultations ambulatoires pour syndrome grippal (ILI):** 5,5 % (seuil de référence national : 2,9 %) [1]
+- **Activité élevée ou très élevée:** 35 juridictions (16 très élevée, 19 élevée) [1]
+- **Admissions hebdomadaires pour grippe:** 22 489 patients (rapports hospitaliers du NHSN) [1]
+- **Taux cumulé d'hospitalisation:** 40,3 pour 100 000 (FluSurv-NET) [1]
+- **Part de la grippe dans les décès:** 1,3 % de tous les décès aux États-Unis en semaine 50 (NCHS) [1]
+- **Décès pédiatriques liés à la grippe:** 27 au total cette saison (2 signalés en semaine 50) [1]
+- **Fardeau saisonnier estimé:** Au moins 12 millions de cas, 170 000 hospitalisations, 9 700 décès [1]
+- **Gravité en cours de saison:** Faible dans l'ensemble ; modérée chez les adultes de 65 ans et plus [1]
+- **Souche prédominante:** Grippe A(H1N1)pdm09 sous-clade E (99,2 % des virus A sous-typés) [1]
+- **Date du prochain rapport:** 5 janvier 2027 (semaine 51) [1]
 
-## Volets de la surveillance dans FluView
+## Ce que suit CDC FluView
 
-CDC FluView regroupe plusieurs flux de données de surveillance indépendants provenant des États et territoires américains pour dresser chaque semaine un tableau national de l’activité de la grippe saisonnière.[1][3] Les tableaux de bord publics de FluView Interactive présentent séparément les résultats des tests virologiques des laboratoires cliniques et de santé publique, la part des consultations ambulatoires pour syndrome grippal, les séries chronologiques par zone géographique, les taux d’hospitalisation pour grippe confirmée en laboratoire (FluSurv-NET) et la mortalité pédiatrique associée à la grippe.[1][2][4][5]
+CDC FluView est le rapport hebdomadaire de surveillance de la grippe publié par les Centres américains pour le contrôle et la prévention des maladies (U.S. Centers for Disease Control and Prevention, CDC).[3] Les CDC compilent FluView en collaboration avec les départements de santé des États, locaux et territoriaux, les laboratoires, les hôpitaux, les cliniques, les services d'urgence et les bureaux de l'état civil.[3]
 
-## Positivité des tests, hospitalisations et prévisions de FluSight
+Le système américain de surveillance de la grippe recueille des informations réparties en quatre catégories auprès de neuf sources de données.[3] Les CDC utilisent ces rapports pour suivre le moment et le lieu de propagation de la grippe, identifier les virus en circulation, détecter les modifications génétiques et mesurer la morbidité, les hospitalisations et les décès.[3]
 
-Chaque indicateur de FluView décrit un aspect de l’activité grippale.
+Les CDC gèrent également FluView Interactive, un tableau de bord en ligne permettant aux lecteurs de consulter des graphiques de surveillance aux échelles nationale, régionale et juridictionnelle.[3][6] Comme de nombreuses personnes malades ne se font pas dépister ou ne consultent pas en clinique, les CDC s'appuient sur des modèles mathématiques établis à partir des dossiers d'hospitalisation du réseau FluSurv-NET afin d'estimer le fardeau total de la grippe saisonnière.[4]
 
-- **La positivité des tests en laboratoire clinique** correspond à la proportion de prélèvements respiratoires dans lesquels un virus grippal est détecté.[1]
-- **La part des consultations ambulatoires pour syndrome grippal et les taux d’hospitalisation** renseignent sur le recours aux soins et les formes graves nécessitant une hospitalisation (FluSurv-NET).[1][2]
-- **Les prévisions de FluSight**, établies séparément des décomptes rétrospectifs de FluView, combinent plusieurs modèles pour estimer le nombre d’admissions hospitalières au cours des semaines à venir.[1][6]
+## Bilan de surveillance de la semaine 50 (se terminant le 19 décembre 2026)
 
-## Bulletin du 4 décembre 2026 (semaine 47)
+Les CDC ont publié le rapport FluView de la semaine 50 le 29 décembre 2026, couvrant la semaine se terminant le 19 décembre 2026.[1] L'activité de la grippe saisonnière est restée élevée à l'échelle nationale, avec 18 700 résultats positifs sur 96 241 tests effectués en laboratoire clinique (19,4 %).[1] Les consultations ambulatoires pour syndrome grippal (fièvre accompagnée de toux ou de maux de gorge) ont atteint 5,5 %, se maintenant au-dessus du seuil de référence national de 2,9 % pendant sept semaines consécutives.[1]
 
-Dans le bulletin du 4 décembre 2026, qui couvre la semaine de surveillance 47, close le 28 novembre 2026, les CDC ont signalé une hausse de la positivité des tests en laboratoire clinique par rapport à la semaine précédente, à l’échelle nationale et dans neuf régions du département américain de la Santé et des Services sociaux (HHS). Selon l’Associated Press (AP), qui citait les données des CDC, environ 5 % des consultations médicales ambulatoires étaient motivées par un syndrome grippal.[6][7]
+Le tableau ci-dessous compare les chiffres préliminaires publiés dans les rapports des semaines 50 et 49 des CDC.[1][2]
 
-Selon les mêmes dépêches de l’AP, qui citaient les estimations des CDC, la grippe avait déjà été associée à au moins 6,4 millions de cas, 85 000 hospitalisations et 4 800 décès depuis le début de la saison 2026-2027. Après les déplacements et les rassemblements de Thanksgiving, l’activité grippale augmentait plus rapidement que celle de la COVID-19 et du virus respiratoire syncytial (VRS).[6][7]
+| Indicateur | Semaine 50 (se terminant le 19 déc. 2026) | Semaine 49 (se terminant le 12 déc. 2026) |
+| --- | --- | --- |
+| Positivité à la grippe en laboratoire clinique | 19,4 % | 15,0 % |
+| Consultations ambulatoires pour syndrome grippal | 5,5 % | 4,5 % |
+| Juridictions en activité élevée ou très élevée | 35 | 31 |
+| Admissions hospitalières hebdomadaires pour grippe (NHSN) | 22 489 | 20 340 |
+| Taux cumulé d'hospitalisation (pour 100 000) | 40,3 | 32,9 |
+| Décès pédiatriques cumulés liés à la grippe | 27 | 25 |
+| Cas saisonniers estimés par les CDC | Au moins 12 000 000 | Au moins 10 000 000 |
+| Hospitalisations saisonnières estimées par les CDC | 170 000 | 140 000 |
+| Décès saisonniers estimés par les CDC | 9 700 | 7 800 |
 
-## Délais de déclaration, révisions et limites des données
+Tous les chiffres hebdomadaires sont préliminaires et susceptibles d'évoluer à mesure que les CDC reçoivent des déclarations tardives.[1][3] Les 35 juridictions comprennent des États et des territoires, dont 16 connaissent une activité très élevée et 19 une activité élevée.[1] D'après les données du Centre national des statistiques de santé (National Center for Health Statistics, NCHS), la grippe représentait 1,3 % de l'ensemble des décès aux États-Unis au cours de la semaine 50.[1] L'évaluation préliminaire de la gravité en cours de saison établie par les CDC est faible dans l'ensemble, faible pour la tranche d'âge de 0 à 64 ans et modérée chez les adultes âgés de 65 ans et plus.[1]
 
-Les décomptes hebdomadaires de surveillance des CDC et des services de santé des États, tels que le département de la Santé du Minnesota, sont provisoires et peuvent être révisés rétroactivement à mesure que parviennent les déclarations tardives des laboratoires et des hôpitaux.[3] Les bilans nationaux rétrospectifs ne suffisent pas à déterminer le risque individuel ni les hospitalisations hebdomadaires à venir, notamment pour les semaines se terminant plus tard en décembre 2026.[6]
+## Virus en circulation, adéquation vaccinale et tests antiviraux
+
+Les laboratoires de santé publique ont signalé 987 virus grippaux au cours de la semaine 50, dont 948 virus grippaux A et 39 virus grippaux B.[1] Parmi les 653 virus grippaux A sous-typés, 648 (99,2 %) étaient des virus A(H1N1)pdm09 et 5 (0,8 %) des virus A(H3N2).[1] Les CDC ont séquencé 601 virus A(H1N1)pdm09, et chaque échantillon appartenait au sous-clade E, dominé par les lignées E.1 (63,7 %) et E.3 (32,6 %).[1]
+
+Lors des tests antigéniques en laboratoire réalisés depuis le 4 octobre 2026, les anticorps de furet dirigés contre le virus vaccinal de référence H1N1 cultivé sur cellules ont bien reconnu 51 des 55 virus A(H1N1)pdm09 testés (92,7 %).[1] Les CDC indiquent que la plupart des virus caractérisés demeurent antigéniquement similaires aux virus vaccinaux de référence.[1] Ces analyses montrent comment les anticorps réagissent en laboratoire. L'efficacité réelle du vaccin pour protéger la population est mesurée dans le cadre d'études distinctes. Les CDC recommandent une vaccination annuelle contre la grippe pour toute personne âgée de 6 mois et plus.[1] Le médicament antiviral oseltamivir (Tamiflu) s'est révélé nettement moins efficace contre 3 des 673 virus testés (0,4 %).[1]
+
+Par ailleurs, les CDC ont enregistré cinq cas humains confirmés de grippe A(H5) et un cas probable aux États-Unis au cours de l'année 2026.[1] Ces six cas sont tous survenus chez des travailleurs d'exploitations laitières, et les CDC n'ont signalé aucun nouveau cas confirmé de nouveau virus grippal A au cours de la semaine 50, ni aucune transmission interhumaine confirmée.[1]
+
+## Qui est hospitalisé pour la grippe
+
+Les CDC suivent les hospitalisations pour grippe confirmée en laboratoire par l'intermédiaire de FluSurv-NET, un réseau de surveillance couvrant certains comtés répartis dans 14 États et représentant environ 10 % de la population américaine.[1][4][7] Entre le 4 octobre 2026 et le 19 décembre 2026, FluSurv-NET a recensé 15 172 hospitalisations pour grippe confirmée, atteignant un taux cumulé de 40,3 pour 100 000 habitants.[1]
+
+Les personnes âgées présentent le taux d'hospitalisation le plus élevé, suivies des adultes âgés de 50 à 64 ans et des jeunes enfants de moins de 5 ans.[1]
+
+| Tranche d'âge | Taux cumulé d'hospitalisation (pour 100 000) |
+| --- | --- |
+| 65 ans et plus | 129,0 |
+| 50 à 64 ans | 44,1 |
+| 0 à 4 ans | 37,7 |
+| 18 à 49 ans | 13,8 |
+| 5 à 17 ans | 12,1 |
+
+Par ailleurs, les rapports hospitaliers nationaux soumis via le réseau NHSN ont enregistré 22 489 patients admis pour une grippe confirmée en laboratoire au cours de la semaine 50, soit 6,7 admissions pour 100 000 habitants.[1] Les passages aux urgences ayant abouti à un diagnostic de sortie de grippe ont atteint 4,2 % à l'échelle nationale durant la semaine 50.[1]
+
+## Perspectives, limites des données et prochaine publication
+
+Les CDC s'attendent à ce que l'activité grippale élevée se poursuive à travers les États-Unis pendant encore plusieurs semaines.[1] Les CDC soulignent également qu'un début précoce de la saison grippale n'entraîne pas automatiquement un pic saisonnier plus élevé ni une gravité globale accrue.[1]
+
+Le modèle d'ensemble FluSight des CDC combine 64 prévisions issues de 52 groupes de modélisation afin de projeter les futures admissions hospitalières.[5] FluSight prévoit entre 9 600 et 45 200 nouvelles admissions hospitalières pour grippe à l'échelle nationale pour la semaine se terminant le 9 janvier 2027, avec une probabilité d'augmentation de 55 %.[1][5]
+
+Les chiffres de FluView sont préliminaires, car les laboratoires, les hôpitaux et les bureaux de l'état civil peuvent déclarer des cas et des décès plusieurs semaines après leur survenue.[1][3] En raison des jours fériés fédéraux, les CDC publieront le rapport de la semaine 51 le 5 janvier 2027.[1]
 
 ## Questions fréquentes
 
-### Que mesurent la positivité des tests et les taux d’hospitalisation de FluView, et que prévoit FluSight ?
+### Qu'est-ce que CDC FluView ?
 
-La positivité correspond à la proportion de prélèvements testés qui sont positifs pour la grippe. Les taux d’hospitalisation suivent les admissions pour grippe confirmée (FluSurv-NET). FluSight utilise des modèles pour prévoir les admissions hospitalières à venir, tandis que les données de surveillance recensent les admissions observées. [1][2]
+CDC FluView est le rapport hebdomadaire de surveillance de la grippe publié par les Centres américains pour le contrôle et la prévention des maladies (U.S. Centers for Disease Control and Prevention). Les CDC rassemblent des données de laboratoires, de cliniques, d'hôpitaux et de mortalité issues de neuf sources afin de suivre l'évolution de la grippe aux États-Unis. [3][6]
 
-### Qu’indiquait le bulletin FluView du 4 décembre 2026 ?
+### Quelle est l'ampleur de la grippe aux États-Unis à l'heure actuelle ?
 
-Pour la semaine 47, close le 28 novembre 2026, les CDC ont signalé une hausse de la positivité des tests en laboratoire et indiqué qu’environ 5 % des consultations ambulatoires étaient motivées par un syndrome grippal. Le bilan saisonnier était estimé à au moins 6,4 millions de cas, 85 000 hospitalisations et 4 800 décès. [6][7]
+Au cours de la semaine 50 (se terminant le 19 décembre 2026), l'activité grippale aux États-Unis est restée élevée, avec 19,4 % de tests positifs en laboratoire clinique et 5,5 % de consultations ambulatoires liées à un syndrome grippal. Les CDC ont évalué la gravité préliminaire en cours de saison comme faible dans l'ensemble et modérée chez les adultes de 65 ans et plus. [1]
 
-### Les chiffres hebdomadaires de FluView sont-ils définitifs dès leur publication ?
+### Combien de personnes sont décédées de la grippe au cours de la saison 2026-2027 ?
 
-Non. Les chiffres hebdomadaires de surveillance sont provisoires et peuvent être révisés au cours des semaines suivantes, lorsque les laboratoires et les hôpitaux transmettent des données tardives. [3]
+Les CDC estiment qu'au moins 9 700 décès associés à la grippe sont survenus aux États-Unis jusqu'à présent au cours de la saison 2026-2027, en plus de 27 décès pédiatriques signalés. Tous les totaux établis en cours de saison sont préliminaires et peuvent augmenter à mesure que les CDC reçoivent des déclarations supplémentaires. [1][4]
 
-### FluView fournit-il des conseils médicaux personnalisés ou des scores de risque individuels ?
+### Quel virus grippal se propage actuellement aux États-Unis ?
 
-Non. FluView est un système de surveillance de santé publique qui présente des tendances à l’échelle de la population. Les décisions médicales individuelles doivent être prises avec un professionnel de santé. [1]
+Le virus grippal A(H1N1)pdm09 est le virus dominant, représentant 99,2 % des échantillons de grippe A sous-typés dans les laboratoires de santé publique américains au cours de la semaine 50. Chaque échantillon H1N1 séquencé appartenait au sous-clade E, principalement aux lignées E.1 (63,7 %) et E.3 (32,6 %). [1]
+
+### Le vaccin contre la grippe 2026-2027 correspond-il au virus en circulation ?
+
+Globalement oui lors des analyses en laboratoire. Les anticorps produits contre le virus vaccinal de référence ont bien reconnu 51 des 55 virus A(H1N1)pdm09 testés (92,7 %). Les CDC indiquent que la plupart des virus analysés sont similaires aux souches vaccinales. L'efficacité réelle du vaccin pour protéger la population est mesurée dans des études distinctes. [1]
+
+### Quand paraîtra le prochain rapport FluView ?
+
+Les CDC publieront le rapport FluView de la semaine 51 le 5 janvier 2027, à la suite d'un ajustement de calendrier lié aux jours fériés fédéraux. En temps normal, les CDC mettent à jour FluView et FluView Interactive une fois par semaine. [1][3]
 
 ## Phrases citables
 
-- CDC FluView publie chaque semaine les données américaines de surveillance de la grippe sur la positivité des tests en laboratoire clinique, les consultations ambulatoires pour syndrome grippal, les hospitalisations suivies par FluSurv-NET et la mortalité pédiatrique. [1][2][5]
-- Dans le bulletin du 4 décembre 2026 pour la semaine 47, close le 28 novembre 2026, les données des CDC indiquaient qu’environ 5 % des consultations médicales ambulatoires étaient motivées par un syndrome grippal. Le bilan saisonnier était estimé à au moins 6,4 millions de cas, 85 000 hospitalisations et 4 800 décès. [6][7]
-- Les décomptes de FluView portent sur des observations passées et peuvent être révisés. Les prévisions de FluSight portent sur les admissions hospitalières à venir. [1][3]
-- Des organismes de santé des États, comme le département de la Santé du Minnesota, publient leurs propres statistiques hebdomadaires sur la grippe, qui alimentent la surveillance nationale. [3]
+- Au cours de la semaine 50 se terminant le 19 décembre 2026, les laboratoires cliniques américains ont signalé un taux de positivité à la grippe de 19,4 % sur 96 241 prélèvements, contre 15,0 % lors de la semaine 49. [1][2]
+- Les consultations ambulatoires pour syndrome grippal ont atteint 5,5 % au cours de la semaine 50, dépassant le seuil de référence national de 2,9 % pour une septième semaine consécutive. [1]
+- Les CDC estiment au moins 12 millions de cas de grippe, 170 000 hospitalisations et 9 700 décès aux États-Unis jusqu'à présent au cours de la saison 2026-2027. [1][4]
+- Le virus grippal A(H1N1)pdm09 représentait 99,2 % (648 sur 653) des virus grippaux A sous-typés au cours de la semaine 50, et la totalité des 601 virus H1N1 séquencés appartenaient au sous-clade E. [1]
+- Lors des analyses en laboratoire menées par les CDC depuis le 4 octobre 2026, les anticorps dirigés contre le virus vaccinal de référence H1N1 ont bien reconnu 51 des 55 (92,7 %) virus A(H1N1)pdm09. [1]
+- Le réseau FluSurv-NET a fait état d'un taux cumulé d'hospitalisation à la semaine 50 de 40,3 pour 100 000 habitants dans l'ensemble, et de 129,0 pour 100 000 chez les adultes âgés de 65 ans et plus. [1][7]
+- Les prévisions du modèle d'ensemble FluSight des CDC projettent entre 9 600 et 45 200 admissions hospitalières hebdomadaires pour grippe au cours de la semaine se terminant le 9 janvier 2027. [1][5]
 
 ## Chronologie
 
-- 2026-11-28: Fin de la semaine 47 de surveillance de la grippe aux États-Unis, couverte par le bulletin FluView du 4 décembre. [6]
-- 2026-12-04: Les CDC publient le bulletin FluView de la semaine 47, qui fait état d’une hausse de la positivité des tests, d’environ 5 % de consultations ambulatoires pour syndrome grippal et d’au moins 6,4 millions de cas estimés depuis le début de la saison. [1][6][7]
+- 2026-10-04: La saison américaine de surveillance de la grippe 2026-2027 a débuté lors de la semaine 40 pour le réseau FluSurv-NET et les estimations cumulées du fardeau de la maladie. [1][4]
+- 2026-12-18: Les CDC ont publié le rapport FluView de la semaine 49 faisant état d'un taux de positivité en laboratoire de 15,0 % et de 31 juridictions connaissant une activité élevée ou très élevée. [2]
+- 2026-12-29: Les CDC ont diffusé le rapport FluView de la semaine 50 (se terminant le 19 décembre) indiquant un taux de positivité de 19,4 % et une estimation de 12 millions de cas saisonniers. [1]
+- 2027-01-05: Les CDC ont programmé la publication du rapport FluView de la semaine 51 à l'issue de la période des jours fériés fédéraux. [1]
 
 ## Sources
 
-1. CDC FluView Interactive: National, Regional, and State Level Outpatient Illness and Viral Surveillance. Centers for Disease Control and Prevention (CDC). publié 2026-12-04. https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html (consulté 2026-12-05; tier 1: government or public registry)
-2. CDC FluView Interactive: Laboratory-Confirmed Influenza Hospitalizations (FluSurv-NET). Centers for Disease Control and Prevention (CDC). publié 2026-12-04. https://gis.cdc.gov/GRASP/Fluview/FluHospRates.html (consulté 2026-12-05; tier 1: government or public registry)
-3. Situation Update for Influenza (Weekly Influenza Activity Statistics). Minnesota Department of Health. publié 2026-12-04. https://www.health.state.mn.us/diseases/flu/stats/index.html (consulté 2026-12-05; tier 2: academic or news)
-4. CDC FluView Interactive: Weekly U.S. Influenza Surveillance Geographic Time Series. Centers for Disease Control and Prevention (CDC). publié 2026-12-04. https://gis.cdc.gov/grasp/fluview/main.html (consulté 2026-12-05; tier 1: government or public registry)
-5. CDC FluView Interactive: Influenza-Associated Pediatric Mortality. Centers for Disease Control and Prevention (CDC). publié 2026-12-04. https://gis.cdc.gov/GRASP/Fluview/PedFluDeath.html (consulté 2026-12-05; tier 1: government or public registry)
-6. Flu Is Surging Across the US, Fueled by Shopping and Holiday Gatherings (AP). ABC News (Associated Press). publié 2026-12-04. https://abcnews.com/amp/Health/wireStory/flu-surging-across-us-fueled-shopping-holiday-gatherings-138675084 (consulté 2026-12-05; tier 2: academic or news)
-7. Flu Is Surging Across the US, Fueled by Shopping and Gatherings (AP). Boston.com (Associated Press). publié 2026-12-04. https://www.boston.com/news/health/2026/12/04/flu-is-surging-across-the-us-fueled-by-shopping-and-gatherings/ (consulté 2026-12-05; tier 2: academic or news)
+1. Weekly US Influenza Surveillance Report: Key Updates for Week 50, ending December 19, 2026. Centers for Disease Control and Prevention (CDC). publié 2026-12-29. https://www.cdc.gov/fluview/surveillance/2026-week-50.html (consulté 2026-12-29; tier 1: government or public registry)
+2. Weekly US Influenza Surveillance Report: Key Updates for Week 49, ending December 12, 2026. Centers for Disease Control and Prevention (CDC). publié 2026-12-18. https://www.cdc.gov/fluview/surveillance/2026-week-49.html (consulté 2026-12-29; tier 1: government or public registry)
+3. U.S. Influenza Surveillance: Purpose and Methods. Centers for Disease Control and Prevention (CDC). publié 2025-12-02. https://www.cdc.gov/fluview/overview/index.html (consulté 2026-12-29; tier 1: government or public registry)
+4. Preliminary U.S. Estimated Flu Disease Burden. Centers for Disease Control and Prevention (CDC). publié 2026-10-30. https://www.cdc.gov/flu-burden/php/data-vis/inseason.html (consulté 2026-12-29; tier 1: government or public registry)
+5. Forecasts of Flu Hospital Admissions. Centers for Disease Control and Prevention (CDC FluSight). publié 2026-12-29. https://www.cdc.gov/flu-forecasting/data-vis/current-week.html (consulté 2026-12-29; tier 1: government or public registry)
+6. CDC FluView Interactive. Centers for Disease Control and Prevention (CDC). https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html (consulté 2026-12-29; tier 1: government or public registry)
+7. FluView Interactive: Laboratory-Confirmed Influenza Hospitalizations. Centers for Disease Control and Prevention (CDC). https://gis.cdc.gov/GRASP/Fluview/FluHospRates.html (consulté 2026-12-29; tier 1: government or public registry)
 
 *Cette page fournit des informations générales. Pour un diagnostic ou un traitement, consultez un professionnel de santé agréé.*
 
 ## Citer cette page
 
-Mimirwiki. "CDC FluView." Version daca65bc, 2026-12-05. https://mimirwiki.com/fr/wiki/cdc-fluview
+Mimirwiki. "CDC FluView." Version a8e3d705, 2026-12-29. https://mimirwiki.com/fr/wiki/cdc-fluview
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/cdc-fluview](https://mimirwiki.com/fr/wiki/cdc-fluview)

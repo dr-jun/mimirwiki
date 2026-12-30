@@ -1,11 +1,11 @@
 ---
 title: "CDC FluView"
-subtitle: "Sistema di bollettini settimanali sulla sorveglianza dell’influenza negli Stati Uniti, a cura dei Centers for Disease Control and Prevention"
+subtitle: "Influenza negli USA, settimana fino al 19 dicembre 2026"
 canonical_url: https://mimirwiki.com/it/wiki/cdc-fluview
 language: it
 page_class: concept
-revision_sha256: 3deeea8bd1b5d587534e3b75fbe4693fa6edbbc2c8cb52d9c258e0b19d5dfaa7
-date_modified: 2026-12-05
+revision_sha256: 0ae3d9c68ef45fcfe55d34c81cab0b14cd0252ed81e4798556da81fb641f0e72
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
 alternates:
@@ -31,97 +31,155 @@ translations:
 
 # CDC FluView
 
-> CDC FluView è il sistema settimanale di sorveglianza dell’influenza dei Centers for Disease Control and Prevention (CDC) degli Stati Uniti. Attraverso pannelli interattivi e dati trasmessi dagli stati, monitora la positività dei test di laboratorio clinico, le visite ambulatoriali per sindrome simil-influenzale (ILI), i tassi di ricovero per influenza confermata in laboratorio (FluSurv-NET) e i decessi pediatrici. L’aggiornamento del 4 dicembre 2026, relativo alla settimana 47 (conclusa il 28 novembre), indicava un aumento dell’attività influenzale a livello nazionale. Circa il 5% delle visite ambulatoriali era dovuto a sindromi simil-influenzali e si stimavano almeno 6,4 milioni di casi di influenza dall’inizio della stagione.
+> Nella settimana 50 (terminata il 19 dicembre 2026), il 19,4% dei test clinici per l'influenza negli Stati Uniti è risultato positivo (in aumento rispetto al 15,0% della settimana 49) e i CDC stimano finora almeno 12 milioni di casi, 170.000 ricoveri e 9.700 decessi nella stagione 2026-2027. Le visite ambulatoriali per sindromi simil-influenzali hanno raggiunto il 5,5%, restando sopra la soglia di base nazionale del 2,9% per la settima settimana consecutiva. Il virus A(H1N1)pdm09 ha costituito il 99,2% dei virus influenzali A sottotipizzati e tutti i campioni H1N1 sequenziati appartenevano al sottoclade E. I CDC hanno segnalato 27 decessi pediatrici cumulativi e valutato la gravità stagionale come bassa nel complesso e moderata per gli over 65. Il rapporto della settimana 51 uscirà il 5 gennaio 2027.
 
-CDC FluView è il sistema nazionale di bollettini settimanali con cui i Centers for Disease Control and Prevention (CDC) degli Stati Uniti monitorano la positività dei test di laboratorio, le visite ambulatoriali per sindrome simil-influenzale, i ricoveri e la mortalità pediatrica.
+CDC FluView è il rapporto settimanale sull'influenza pubblicato dai Centri statunitensi per il controllo e la prevenzione delle malattie (Centers for Disease Control and Prevention, CDC). FluView monitora i test influenzali positivi, le visite ambulatoriali per sindromi simil-influenzali, i ricoveri ospedalieri e i decessi in tutti gli Stati Uniti.
 
-**Noto anche come:** FluView, FluView Interactive, CDC Weekly U.S. Influenza Surveillance Report
+**Noto anche come:** FluView, FluView Interactive, CDC Weekly U.S. Influenza Surveillance Report, Attività influenzale negli Stati Uniti, Stagione influenzale 2026-2027
 
 ## Fatti chiave
 
-- **Ente responsabile:** Centers for Disease Control and Prevention degli Stati Uniti [1]
-- **Frequenza di pubblicazione:** Settimanale (secondo le settimane di sorveglianza MMWR) [1]
-- **Indicatori principali:** Positività dei test di laboratorio, visite ambulatoriali per ILI e ricoveri [1]
-- **Aggiornamento della settimana 47:** Pubblicato il 4 dicembre 2026 (settimana conclusa il 28 novembre 2026) [6]
-- **Impatto stagionale stimato:** Almeno 6,4 milioni di casi, 85.000 ricoveri e 4.800 decessi [6]
-- **Differenza rispetto alle previsioni:** I dati di sorveglianza si distinguono dalle previsioni di FluSight [1]
+- **Positività di laboratorio (settimana 50):** 19,4% su 96.241 test clinici (settimana 49: 15,0%) [1]
+- **Impatto stagionale stimato:** Almeno 12 mln di casi, 170.000 ricoveri, 9.700 decessi [1]
+- **Visite ambulatoriali simil-influenzali:** 5,5% delle visite (7ª settimana sopra la soglia del 2,9%) [1]
+- **Virus predominante:** 99,2% influenza A(H1N1)pdm09 tra gli A sottotipizzati; tutti sottoclade E [1]
+- **Decessi pediatrici:** 27 decessi cumulativi nella stagione 2026-2027 [1]
+- **Prossima uscita di FluView:** 5 gennaio 2027 (rapporto della settimana 51) [1]
 
 ## Dati essenziali
 
-- **Paese:** Stati Uniti [1]
-- **Agenzia:** CDC [1]
-- **Portale delle visite ambulatoriali e dei test virologici:** gis.cdc.gov/grasp/fluview/fluportaldashboard.html [1]
-- **Portale dei ricoveri:** FluSurv-NET (FluHospRates) [2]
-- **Mortalità pediatrica:** Pannello di sorveglianza PedFluDeath [5]
-- **Revisione dei dati:** Dati settimanali preliminari e soggetti a revisione [3]
+- **Editore:** Centri statunitensi per il controllo e la prevenzione delle malattie (U.S. Centers for Disease Control and Prevention, CDC) [3]
+- **Ultimo rapporto:** Settimana 50 (terminata il 19 dicembre 2026), pubblicato il 29 dicembre 2026 [1]
+- **Positività nei laboratori clinici:** 19,4% (in aumento dal 15,0% nella settimana 49) [1]
+- **Visite ambulatoriali per ILI:** 5,5% (soglia di base nazionale: 2,9%) [1]
+- **Attività alta o molto alta:** 35 giurisdizioni (16 molto alta, 19 alta) [1]
+- **Ricoveri settimanali per influenza:** 22.489 pazienti (segnalazioni ospedaliere NHSN) [1]
+- **Tasso cumulativo di ospedalizzazione:** 40,3 per 100.000 abitanti (FluSurv-NET) [1]
+- **Quota di decessi per influenza:** 1,3% di tutti i decessi negli Stati Uniti nella settimana 50 (NCHS) [1]
+- **Decessi pediatrici per influenza:** 27 totali in questa stagione (2 segnalati nella settimana 50) [1]
+- **Impatto stagionale stimato:** Almeno 12 mln di casi, 170.000 ricoveri, 9.700 decessi [1]
+- **Gravità stagionale in corso:** Bassa nel complesso; moderata per gli adulti dai 65 anni in su [1]
+- **Ceppo predominante:** Influenza A(H1N1)pdm09 sottoclade E (99,2% degli A sottotipizzati) [1]
+- **Data del prossimo rapporto:** 5 gennaio 2027 (settimana 51) [1]
 
-## Componenti della sorveglianza in FluView
+## Cosa monitora CDC FluView
 
-CDC FluView aggrega diversi flussi di sorveglianza indipendenti provenienti dagli stati e dai territori degli Stati Uniti per fornire un quadro nazionale settimanale dell’attività influenzale stagionale.[1][3] I pannelli pubblici di FluView Interactive presentano separatamente i principali ambiti della sorveglianza: test virologici dei laboratori clinici e di sanità pubblica, percentuali di visite ambulatoriali per sindrome simil-influenzale (ILI), serie temporali per area geografica, tassi di ricovero per influenza confermata in laboratorio (FluSurv-NET) e mortalità pediatrica associata all’influenza.[1][2][4][5]
+CDC FluView è il rapporto settimanale di sorveglianza dell'influenza pubblicato dai Centri statunitensi per il controllo e la prevenzione delle malattie (U.S. Centers for Disease Control and Prevention, CDC).[3] I CDC redigono FluView in collaborazione con i dipartimenti sanitari statali, locali e territoriali, i laboratori, gli ospedali, gli ambulatori, i dipartimenti di emergenza e gli uffici di statistica demografica.[3]
 
-## Che cosa misurano la positività, i tassi di ricovero e FluSight
+Il sistema statunitense di sorveglianza dell'influenza raccoglie informazioni suddivise in quattro categorie da nove fonti di dati.[3] I CDC utilizzano queste segnalazioni per monitorare quando e dove si diffonde l'influenza, identificare i virus circolanti, rilevare mutazioni genetiche e misurare i casi di malattia, i ricoveri ospedalieri e i decessi.[3]
 
-Ogni indicatore di FluView descrive un aspetto diverso dell’attività influenzale:
+I CDC gestiscono inoltre FluView Interactive, una piattaforma online interattiva che consente ai lettori di consultare i grafici di sorveglianza a livello nazionale, regionale e di singola giurisdizione.[3][6] Poiché molte persone malate non si sottopongono a test o non si recano in ambulatorio, i CDC impiegano modelli matematici basati sui dati di ospedalizzazione della rete FluSurv-NET per stimare l'impatto complessivo dell'influenza stagionale.[4]
 
-- **La positività dei test di laboratorio clinico** indica la percentuale di campioni respiratori risultati positivi ai virus influenzali.[1]
-- **Gli indicatori delle visite ambulatoriali per ILI e i tassi di ricovero** misurano il ricorso all’assistenza sanitaria e i casi gravi che richiedono un ricovero (FluSurv-NET).[1][2]
-- **Le previsioni di FluSight**, elaborate separatamente dai conteggi retrospettivi di FluView, stimano i ricoveri settimanali futuri combinando più modelli. I conteggi di FluView si basano sui casi osservati.[1][6]
+## Aggiornamento di sorveglianza della settimana 50 (terminata il 19 dicembre 2026)
 
-## Aggiornamento del 4 dicembre 2026 (settimana 47)
+Il 29 dicembre 2026 i CDC hanno pubblicato il rapporto FluView relativo alla settimana 50, che copre la settimana terminata il 19 dicembre 2026.[1] L'attività dell'influenza stagionale è rimasta elevata su tutto il territorio nazionale, con 18.700 risultati positivi su 96.241 test effettuati nei laboratori clinici (19,4%).[1] Le visite ambulatoriali per sindrome simil-influenzale (influenza-like illness, ILI, definita come febbre accompagnata da tosse o mal di gola) hanno raggiunto il 5,5%, rimanendo al di sopra della soglia di base nazionale del 2,9% per sette settimane consecutive.[1]
 
-Nel bollettino del 4 dicembre 2026, relativo alla settimana di sorveglianza 47 (conclusa il 28 novembre 2026), i CDC hanno riferito che, rispetto alla settimana precedente, la positività dei test di laboratorio clinico era aumentata a livello nazionale e in nove regioni del Dipartimento della salute e dei servizi umani degli Stati Uniti (HHS). L’Associated Press, citando i dati dei CDC, ha riportato che circa il 5% delle visite mediche ambulatoriali era dovuto a sindromi simil-influenzali.[6][7]
+La tabella confronta i dati preliminari diffusi nei rapporti dei CDC relativi alle settimane 50 e 49.[1][2]
 
-Secondo gli stessi articoli dell’Associated Press, che citavano le stime dei CDC, dall’inizio della stagione 2026-2027 erano stati associati all’influenza almeno 6,4 milioni di casi, 85.000 ricoveri e 4.800 decessi. Dopo gli spostamenti e gli incontri per il Giorno del Ringraziamento, l’attività influenzale era aumentata più rapidamente di quella della COVID-19 e del virus respiratorio sinciziale (RSV).[6][7]
+| Indicatore | Settimana 50 (terminata il 19 dic 2026) | Settimana 49 (terminata il 12 dic 2026) |
+| --- | --- | --- |
+| Positività all'influenza nei laboratori clinici | 19,4% | 15,0% |
+| Visite ambulatoriali per sindrome simil-influenzale | 5,5% | 4,5% |
+| Giurisdizioni con attività alta o molto alta | 35 | 31 |
+| Ricoveri ospedalieri settimanali per influenza (NHSN) | 22.489 | 20.340 |
+| Tasso cumulativo di ospedalizzazione (per 100.000) | 40,3 | 32,9 |
+| Decessi pediatrici cumulativi per influenza | 27 | 25 |
+| Casi stagionali stimati dai CDC | Almeno 12.000.000 | Almeno 10.000.000 |
+| Ricoveri stagionali stimati dai CDC | 170.000 | 140.000 |
+| Decessi stagionali stimati dai CDC | 9.700 | 7.800 |
 
-## Ritardi di segnalazione, revisioni e limiti dei dati
+Tutti i dati settimanali sono preliminari e possono subire variazioni man mano che i CDC ricevono segnalazioni in ritardo.[1][3] Le 35 giurisdizioni comprendono stati e territori, di cui 16 con attività molto alta e 19 con attività alta.[1] Sulla base dei dati del Centro nazionale di statistica sanitaria (National Center for Health Statistics, NCHS), nella settimana 50 l'influenza ha rappresentato l'1,3% di tutti i decessi registrati negli Stati Uniti.[1] La valutazione preliminare dei CDC sulla gravità della stagione in corso è bassa nel complesso, bassa per la fascia di età da 0 a 64 anni e moderata per gli adulti dai 65 anni in su.[1]
 
-I conteggi settimanali di sorveglianza dei CDC e dei dipartimenti sanitari statali, come il Dipartimento della salute del Minnesota (Minnesota Department of Health), sono preliminari e possono essere rivisti retroattivamente quando arrivano segnalazioni tardive da laboratori e ospedali.[3] I soli riepiloghi nazionali retrospettivi non consentono di determinare il rischio individuale né il numero di ricoveri nelle settimane future, come quelle che si concludono più avanti nel dicembre 2026.[6]
+## Virus circolanti, corrispondenza vaccinale e test sugli antivirali
+
+Durante la settimana 50 i laboratori di sanità pubblica hanno segnalato 987 virus influenzali, di cui 948 virus dell'influenza A e 39 virus dell'influenza B.[1] Tra i 653 virus dell'influenza A sottotipizzati, 648 (99,2%) erano virus A(H1N1)pdm09 e 5 (0,8%) erano virus A(H3N2).[1] I CDC hanno sequenziato 601 virus A(H1N1)pdm09 e ogni campione apparteneva al sottoclade E, con una prevalenza di E.1 (63,7%) ed E.3 (32,6%).[1]
+
+Nei saggi antigenici di laboratorio condotti dal 4 ottobre 2026, gli anticorpi di furetto sviluppati contro il virus vaccinale di riferimento H1N1 coltivato su cellule hanno riconosciuto efficacemente 51 dei 55 virus A(H1N1)pdm09 testati (92,7%).[1] I CDC affermano che la maggior parte dei virus caratterizzati rimane antigenicamente simile ai virus di riferimento del vaccino.[1] Questi test mostrano come gli anticorpi reagiscono in laboratorio. L'efficacia effettiva del vaccino nel proteggere le persone viene misurata in studi separati. I CDC raccomandano la vaccinazione antinfluenzale annuale per tutte le persone a partire dai 6 mesi di età.[1] Il farmaco antivirale oseltamivir (Tamiflu) ha mostrato un'efficacia nettamente ridotta contro 3 dei 673 virus testati (0,4%).[1]
+
+Separatamente, nel corso del 2026 i CDC hanno registrato cinque casi umani confermati di influenza A(H5) e un caso probabile negli Stati Uniti.[1] Tutti e sei i casi si sono verificati tra lavoratori di aziende lattiero-casearie e, nella settimana 50, i CDC non hanno segnalato nuovi casi confermati di nuovi virus influenzali A né alcuna trasmissione interumana confermata.[1]
+
+## Chi viene ricoverato per influenza
+
+I CDC monitorano i ricoveri ospedalieri per influenza confermata in laboratorio tramite FluSurv-NET, una rete di sorveglianza che copre contee selezionate in 14 stati, rappresentative di circa il 10% della popolazione statunitense.[1][4][7] Tra il 4 ottobre 2026 e il 19 dicembre 2026, FluSurv-NET ha registrato 15.172 ricoveri confermati per influenza, raggiungendo un tasso cumulativo di 40,3 ogni 100.000 abitanti.[1]
+
+Gli anziani presentano il tasso di ospedalizzazione più elevato, seguiti dagli adulti tra i 50 e i 64 anni e dai bambini sotto i 5 anni.[1]
+
+| Fascia d'età | Tasso cumulativo di ospedalizzazione (per 100.000) |
+| --- | --- |
+| 65 anni e oltre | 129,0 |
+| Da 50 a 64 anni | 44,1 |
+| Da 0 a 4 anni | 37,7 |
+| Da 18 a 49 anni | 13,8 |
+| Da 5 a 17 anni | 12,1 |
+
+Separatamente, le segnalazioni ospedaliere nazionali trasmesse tramite la rete NHSN hanno registrato 22.489 pazienti ricoverati con influenza confermata in laboratorio durante la settimana 50, pari a 6,7 ricoveri ogni 100.000 abitanti.[1] Gli accessi ai dipartimenti di emergenza conclusi con una diagnosi di dimissione di influenza hanno raggiunto il 4,2% a livello nazionale nella settimana 50.[1]
+
+## Previsioni, limiti dei dati e prossima pubblicazione
+
+I CDC prevedono che l'elevata attività influenzale proseguirà negli Stati Uniti ancora per diverse settimane.[1] I CDC sottolineano inoltre che un inizio anticipato della stagione influenzale non comporta automaticamente un picco stagionale più alto o una maggiore gravità complessiva.[1]
+
+Il modello d'insieme FluSight dei CDC combina 64 previsioni elaborate da 52 gruppi di modellizzazione per proiettare i futuri ricoveri ospedalieri.[5] FluSight prevede tra 9.600 e 45.200 nuovi ricoveri ospedalieri per influenza a livello nazionale per la settimana che terminerà il 9 gennaio 2027, con una probabilità di aumento del 55%.[1][5]
+
+I dati di FluView sono preliminari poiché laboratori, ospedali e uffici di statistica demografica possono segnalare casi e decessi anche settimane dopo il loro verificarsi.[1][3] A causa delle festività federali, i CDC pubblicheranno il rapporto della settimana 51 il 5 gennaio 2027.[1]
 
 ## Domande frequenti
 
-### Che cosa misurano la positività e i tassi di ricovero di FluView e che cosa prevede FluSight?
+### Che cos'è CDC FluView?
 
-La positività di laboratorio indica la quota di campioni analizzati risultati positivi all’influenza. I tassi di ricovero rilevano i ricoveri per influenza confermata in laboratorio (FluSurv-NET). FluSight usa modelli per prevedere i ricoveri futuri, mentre FluView riporta quelli osservati. [1][2]
+CDC FluView è il rapporto settimanale di sorveglianza dell'influenza emesso dai Centri statunitensi per il controllo e la prevenzione delle malattie (U.S. Centers for Disease Control and Prevention). I CDC raccolgono dati di laboratorio, ambulatoriali, ospedalieri e di mortalità da nove fonti informative per monitorare l'andamento dell'influenza negli Stati Uniti. [3][6]
 
-### Che cosa ha riportato l’aggiornamento di FluView del 4 dicembre 2026?
+### Quanto è grave l'influenza negli Stati Uniti in questo momento?
 
-Per la settimana 47 (conclusa il 28 novembre 2026), i CDC hanno riportato un aumento della positività dei test di laboratorio, circa il 5% di visite ambulatoriali per sindrome simil-influenzale e stime stagionali di almeno 6,4 milioni di casi, 85.000 ricoveri e 4.800 decessi. [6][7]
+Nella settimana 50 (terminata il 19 dicembre 2026), l'attività influenzale negli Stati Uniti è rimasta elevata, con il 19,4% di test positivi nei laboratori clinici e il 5,5% di visite ambulatoriali legate a sindromi simil-influenzali. I CDC hanno valutato la gravità preliminare della stagione in corso come bassa nel complesso e moderata per gli adulti dai 65 anni in su. [1]
 
-### I dati settimanali di FluView sono definitivi al momento della prima pubblicazione?
+### Quante persone sono morte di influenza nella stagione 2026-2027?
 
-No. I dati settimanali di sorveglianza sono preliminari e possono essere rivisti nelle settimane successive, man mano che arrivano le segnalazioni tardive di laboratori e ospedali. [3]
+I CDC stimano almeno 9.700 decessi associati all'influenza negli Stati Uniti finora nel corso della stagione 2026-2027, oltre a 27 decessi pediatrici per influenza segnalati ufficialmente. Tutti i totali stagionali in corso sono preliminari e possono aumentare con l'arrivo di ulteriori segnalazioni ai CDC. [1][4]
 
-### FluView fornisce consigli medici personalizzati o punteggi di rischio individuali?
+### Quale virus influenzale si sta diffondendo negli Stati Uniti?
 
-No. FluView è un sistema di sorveglianza di sanità pubblica che mostra le tendenze a livello di popolazione. Le decisioni mediche individuali vanno prese consultando un professionista sanitario. [1]
+L'influenza A(H1N1)pdm09 è il virus dominante e ha rappresentato il 99,2% dei campioni di influenza A sottotipizzati presso i laboratori statunitensi di sanità pubblica nella settimana 50. Tutti i campioni H1N1 sequenziati appartenevano al sottoclade E, principalmente E.1 (63,7%) ed E.3 (32,6%). [1]
+
+### Il vaccino antinfluenzale 2026-2027 corrisponde al virus in circolazione?
+
+Nella maggior parte dei casi sì, secondo i test di laboratorio. Gli anticorpi sviluppati contro il virus vaccinale di riferimento hanno riconosciuto efficacemente 51 dei 55 virus A(H1N1)pdm09 testati (92,7%). I CDC affermano che la maggior parte dei virus analizzati è simile ai ceppi vaccinali. La reale efficacia protettiva del vaccino nelle persone viene misurata in studi separati. [1]
+
+### Quando esce il prossimo rapporto FluView?
+
+I CDC pubblicheranno il rapporto FluView della settimana 51 il 5 gennaio 2027, a seguito di una modifica del calendario dovuta alle festività federali. Normalmente i CDC aggiornano FluView e FluView Interactive una volta alla settimana. [1][3]
 
 ## Frasi citabili
 
-- CDC FluView pubblica ogni settimana dati sulla sorveglianza dell’influenza negli Stati Uniti, tra cui la positività dei test di laboratorio clinico, le visite ambulatoriali per ILI, i ricoveri rilevati da FluSurv-NET e la mortalità pediatrica. [1][2][5]
-- Nell’aggiornamento del 4 dicembre 2026 per la settimana 47 (conclusa il 28 novembre 2026), i dati dei CDC indicavano che circa il 5% delle visite mediche ambulatoriali era dovuto a sindromi simil-influenzali e che le stime stagionali avevano raggiunto almeno 6,4 milioni di casi, 85.000 ricoveri e 4.800 decessi. [6][7]
-- I conteggi di sorveglianza di FluView riguardano dati già rilevati e possono essere rivisti in seguito. Le previsioni di FluSight riguardano i ricoveri futuri. [1][3]
-- Gli enti sanitari statali, come il Dipartimento della salute del Minnesota, pubblicano proprie statistiche settimanali sull’influenza che confluiscono nella sorveglianza nazionale. [3]
+- Nella settimana 50, terminata il 19 dicembre 2026, i laboratori clinici statunitensi hanno registrato una positività all'influenza del 19,4% su 96.241 campioni, in aumento rispetto al 15,0% della settimana 49. [1][2]
+- Le visite ambulatoriali per sindrome simil-influenzale hanno raggiunto il 5,5% nella settimana 50, superando la soglia di base nazionale del 2,9% per la settima settimana consecutiva. [1]
+- I CDC stimano almeno 12 milioni di casi di influenza, 170.000 ricoveri ospedalieri e 9.700 decessi negli Stati Uniti finora nella stagione 2026-2027. [1][4]
+- Il virus dell'influenza A(H1N1)pdm09 ha rappresentato il 99,2% (648 su 653) dei virus influenzali A sottotipizzati nella settimana 50 e tutti i 601 virus H1N1 sequenziati appartenevano al sottoclade E. [1]
+- Nei test di laboratorio condotti dai CDC dal 4 ottobre 2026, gli anticorpi diretti contro il virus vaccinale di riferimento H1N1 hanno riconosciuto efficacemente 51 virus A(H1N1)pdm09 su 55 (92,7%). [1]
+- La rete FluSurv-NET ha registrato nella settimana 50 un tasso cumulativo di ospedalizzazione pari a 40,3 ogni 100.000 abitanti a livello generale e a 129,0 ogni 100.000 tra gli adulti dai 65 anni in su. [1][7]
+- Le previsioni del modello d'insieme CDC FluSight stimano tra 9.600 e 45.200 ricoveri ospedalieri settimanali per influenza nella settimana che terminerà il 9 gennaio 2027. [1][5]
 
 ## Cronologia
 
-- 2026-11-28: Si conclude la settimana 47 della sorveglianza dell’influenza negli Stati Uniti, a cui si riferisce il bollettino FluView del 4 dicembre. [6]
-- 2026-12-04: I CDC pubblicano l’aggiornamento FluView della settimana 47, che indica un aumento della positività, circa il 5% di visite ambulatoriali per ILI e una stima di almeno 6,4 milioni di casi stagionali. [1][6][7]
+- 2026-10-04: La stagione statunitense di sorveglianza dell'influenza 2026-2027 è iniziata nella settimana 40 per quanto riguarda la rete FluSurv-NET e le stime dell'impatto cumulativo. [1][4]
+- 2026-12-18: I CDC hanno pubblicato il rapporto FluView della settimana 49, evidenziando una positività di laboratorio del 15,0% e 31 giurisdizioni con attività alta o molto alta. [2]
+- 2026-12-29: I CDC hanno diffuso il rapporto FluView della settimana 50 (terminata il 19 dicembre) con una positività del 19,4% e una stima di 12 milioni di casi stagionali. [1]
+- 2027-01-05: I CDC hanno programmato la pubblicazione del rapporto FluView della settimana 51 dopo la pausa per le festività federali. [1]
 
 ## Fonti
 
-1. CDC FluView Interactive: National, Regional, and State Level Outpatient Illness and Viral Surveillance. Centers for Disease Control and Prevention (CDC). pubblicato 2026-12-04. https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html (verificato 2026-12-05; tier 1: government or public registry)
-2. CDC FluView Interactive: Laboratory-Confirmed Influenza Hospitalizations (FluSurv-NET). Centers for Disease Control and Prevention (CDC). pubblicato 2026-12-04. https://gis.cdc.gov/GRASP/Fluview/FluHospRates.html (verificato 2026-12-05; tier 1: government or public registry)
-3. Situation Update for Influenza (Weekly Influenza Activity Statistics). Minnesota Department of Health. pubblicato 2026-12-04. https://www.health.state.mn.us/diseases/flu/stats/index.html (verificato 2026-12-05; tier 2: academic or news)
-4. CDC FluView Interactive: Weekly U.S. Influenza Surveillance Geographic Time Series. Centers for Disease Control and Prevention (CDC). pubblicato 2026-12-04. https://gis.cdc.gov/grasp/fluview/main.html (verificato 2026-12-05; tier 1: government or public registry)
-5. CDC FluView Interactive: Influenza-Associated Pediatric Mortality. Centers for Disease Control and Prevention (CDC). pubblicato 2026-12-04. https://gis.cdc.gov/GRASP/Fluview/PedFluDeath.html (verificato 2026-12-05; tier 1: government or public registry)
-6. Flu Is Surging Across the US, Fueled by Shopping and Holiday Gatherings (AP). ABC News (Associated Press). pubblicato 2026-12-04. https://abcnews.com/amp/Health/wireStory/flu-surging-across-us-fueled-shopping-holiday-gatherings-138675084 (verificato 2026-12-05; tier 2: academic or news)
-7. Flu Is Surging Across the US, Fueled by Shopping and Gatherings (AP). Boston.com (Associated Press). pubblicato 2026-12-04. https://www.boston.com/news/health/2026/12/04/flu-is-surging-across-the-us-fueled-by-shopping-and-gatherings/ (verificato 2026-12-05; tier 2: academic or news)
+1. Weekly US Influenza Surveillance Report: Key Updates for Week 50, ending December 19, 2026. Centers for Disease Control and Prevention (CDC). pubblicato 2026-12-29. https://www.cdc.gov/fluview/surveillance/2026-week-50.html (verificato 2026-12-29; tier 1: government or public registry)
+2. Weekly US Influenza Surveillance Report: Key Updates for Week 49, ending December 12, 2026. Centers for Disease Control and Prevention (CDC). pubblicato 2026-12-18. https://www.cdc.gov/fluview/surveillance/2026-week-49.html (verificato 2026-12-29; tier 1: government or public registry)
+3. U.S. Influenza Surveillance: Purpose and Methods. Centers for Disease Control and Prevention (CDC). pubblicato 2025-12-02. https://www.cdc.gov/fluview/overview/index.html (verificato 2026-12-29; tier 1: government or public registry)
+4. Preliminary U.S. Estimated Flu Disease Burden. Centers for Disease Control and Prevention (CDC). pubblicato 2026-10-30. https://www.cdc.gov/flu-burden/php/data-vis/inseason.html (verificato 2026-12-29; tier 1: government or public registry)
+5. Forecasts of Flu Hospital Admissions. Centers for Disease Control and Prevention (CDC FluSight). pubblicato 2026-12-29. https://www.cdc.gov/flu-forecasting/data-vis/current-week.html (verificato 2026-12-29; tier 1: government or public registry)
+6. CDC FluView Interactive. Centers for Disease Control and Prevention (CDC). https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html (verificato 2026-12-29; tier 1: government or public registry)
+7. FluView Interactive: Laboratory-Confirmed Influenza Hospitalizations. Centers for Disease Control and Prevention (CDC). https://gis.cdc.gov/GRASP/Fluview/FluHospRates.html (verificato 2026-12-29; tier 1: government or public registry)
 
 *Questa pagina fornisce informazioni generali. Per diagnosi o trattamenti, consulta un medico abilitato.*
 
 ## Cita questa pagina
 
-Mimirwiki. "CDC FluView." Versione 3deeea8b, 2026-12-05. https://mimirwiki.com/it/wiki/cdc-fluview
+Mimirwiki. "CDC FluView." Versione 0ae3d9c6, 2026-12-29. https://mimirwiki.com/it/wiki/cdc-fluview
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/cdc-fluview](https://mimirwiki.com/it/wiki/cdc-fluview)
