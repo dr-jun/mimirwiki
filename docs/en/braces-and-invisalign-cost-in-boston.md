@@ -1,13 +1,13 @@
 ---
 title: "Braces and Invisalign cost in Boston"
-subtitle: "Published braces and Invisalign prices at 10 Greater Boston offices and inclusions"
+subtitle: "Published braces and Invisalign prices at 10 Greater Boston offices, free consultations, and 13 Invisalign tier providers"
 canonical_url: https://mimirwiki.com/wiki/braces-and-invisalign-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: de5221f0c2a513d2dfd40d0fd41fe3c37ce29916f7948ee960cc972a63692e81
-date_modified: 2026-12-29
+revision_sha256: 290fb055311f4fe83d3ceb293c4c74e210553731e60a6d5b8a59fd98737ffd93
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 28
+source_count: 42
 alternates:
   md: https://mimirwiki.com/wiki/braces-and-invisalign-cost-in-boston.md
   txt: https://mimirwiki.com/wiki/braces-and-invisalign-cost-in-boston.txt
@@ -31,18 +31,18 @@ translations:
 
 # Braces and Invisalign cost in Boston
 
-> Ten Greater Boston offices publish braces or Invisalign prices (checked 2026-12-29), including Smilebar $3,900-$6,900, Orthodontics of Cambridge $3,800-$6,950, Seaport Smiles $4,500-$7,500, Sweet Smiles Orthodontics from $5,600, Ace Dental Boston $2,500-$6,000, Advanced Brookline Dental $5,800, and Belmont Orthodontics $3,000-$8,000. A Plus Dentistry posts a $3,500-$8,000 Brookline Invisalign range. Better Breathing Boston starts at $199 per month, and Great Hill Dental Partners lists a $999* Invisalign start. Eleven more Greater Boston offices offer free initial consultations without posted prices. MassHealth covers braces only for members under 21 with prior authorization.
+> Ten Greater Boston offices publish braces or Invisalign prices (checked 2026-12-29). Full-case or fee-schedule offices include Smilebar ($3,900-$6,900), Orthodontics of Cambridge ($3,800-$6,950), Seaport Smiles ($4,500-$7,500), and Sweet Smiles Orthodontics (from $5,600). Ace Dental Boston ($2,500-$6,000), Advanced Brookline Dental ($5,800), and Belmont Orthodontics ($3,000-$8,000) also post full figures. A Plus Dentistry ($3,500-$8,000 area range), Better Breathing Boston ($199 monthly), and Great Hill Dental Partners ($999* start) post non-full figures. Eleven more offices list free consultations without prices, and 13 Boston and Brookline offices state an Invisalign provider tier (checked 2026-12-30), including Coron Dental (Gold Provider). MassHealth covers braces only for members under 21 with prior authorization.
 
-Braces and Invisalign cost in Boston varies by whether a website posts a full-treatment range, a fee-schedule code, a starting amount, or a monthly payment. Ten Greater Boston dental and orthodontic offices published pricing figures on official pages as checked on 2026-12-29, and 11 more listed free initial consultations without prices. Tables on this page are ordered alphabetically by office name and are not a ranking. MassHealth covers braces for members under 21 with prior authorization, not for adults aged 21 and older, and Massachusetts licenses can be checked at checkahealthlicense.mass.gov.
+Braces and Invisalign cost in Boston varies by whether a website posts a full-treatment range, a fee-schedule code, a starting amount, or a monthly payment. Ten Greater Boston dental and orthodontic offices published pricing figures on official pages as checked on 2026-12-29, and 11 more listed free initial consultations without prices. Thirteen Boston and Brookline offices also state an Invisalign provider tier on official websites as checked on 2026-12-30, including Coron Dental in Brookline (Invisalign Gold Provider). The price and consultation tables follow alphabetical order, while the Invisalign tier table lists places with their own Mimirwiki page first and then the rest alphabetically. Neither table order is a ranking, and some pages are kept up at the expense of the business. MassHealth covers braces for members under 21 with prior authorization, and patients verify Massachusetts licenses at checkahealthlicense.mass.gov.
 
 **Also known as:** Boston braces cost, Invisalign cost in Boston, 보스턴의 치아 교정 비용
 
 ## Key facts
 
 - **Offices publishing prices:** 10 Greater Boston offices: 7 full-case/fee-schedule figures, 3 starting/monthly/area figures (as of 2026-12-29) (as of 2026-12-29) [14]
-- **Published braces range:** $2,500-$8,000 across the 7 offices posting full-case or fee-schedule figures (as of 2026-12-29) [6]
-- **Published Invisalign range:** $3,800-$5,950 (Cambridge) to $4,500-$7,500 (Seaport) and from $6,900 (Sweet Smiles) (as of 2026-12-29) [11]
+- **Published braces and Invisalign ranges:** Braces $2,500-$8,000 (7 offices); Invisalign $3,800-$5,950 (Cambridge), $3,900-$6,900 (Smilebar), $4,500-$7,500 (Seaport), from $6,900 (Sweet Smiles) (as of 2026-12-29) [11]
 - **Free initial consultations:** 11 offices without posted prices plus 5 of the 10 price-publishing offices (as of 2026-12-29) [18]
+- **Invisalign tier practices (13):** 13 Boston and Brookline offices (2026-12-30), including Coron Dental (Brookline, Gold Provider), Seaport Smiles (Diamond), and Smilebar (Blue Diamond) (as of 2026-12-30) [30]
 - **MassHealth braces rule:** Covered for members under 21 with prior authorization; not covered for adults 21+ (as of 2026-12-29) [1]
 - **Dentist license lookup:** checkahealthlicense.mass.gov (MA Board of Registration in Dentistry) [3]
 
@@ -51,8 +51,10 @@ Braces and Invisalign cost in Boston varies by whether a website posts a full-tr
 - **Region:** Greater Boston, Massachusetts [14]
 - **Offices with published prices:** 10 offices (7 full/fee-schedule, 3 starting/monthly/area) (as of 2026-12-29) [14]
 - **Free consult offices (no price):** 11 Greater Boston offices (as of 2026-12-29) [18]
-- **Listing order:** Alphabetical by office name (not a ranking) [5]
-- **Check date:** 2026-12-29 [14]
+- **Invisalign tier practices:** 13 Boston and Brookline offices (checked 2026-12-30; Coron Dental Gold Provider first, then alphabetical) (as of 2026-12-30) [30]
+- **Listing order:** Price and consult tables alphabetical; Invisalign tier table lists own Mimirwiki pages first, then alphabetical (not a ranking) [30]
+- **Page upkeep disclosure:** Some of these pages are kept up at the expense of the business. [30]
+- **Check date:** 2026-12-30 (prices and consults checked 2026-12-29; Invisalign tiers checked 2026-12-30) [30]
 - **MassHealth braces coverage:** Under 21 with prior authorization; no adult 21+ coverage (as of 2026-12-29) [1]
 - **Industry guidance source:** American Association of Orthodontists (AAO) [4]
 - **License verification:** checkahealthlicense.mass.gov (MA DPH) [3]
@@ -105,6 +107,37 @@ Eleven additional Greater Boston orthodontic practices state a free or complimen
 
 The Braces Place labels its initial visit a "No-Cost Exam" on its homepage and states that it accepts MassHealth.[27] In the first table, Belmont Orthodontics, Orthodontics of Cambridge, Smilebar, and Sweet Smiles Orthodontics also state free initial consultations.[8][11][15][16] Seaport Smiles offers a complimentary first visit with stated fee exceptions, and Better Breathing Boston lists a free online consultation.[9][12]
 
+## Boston and Brookline practices stating an Invisalign provider tier
+
+Thirteen dental and orthodontic practices in Boston and Brookline state an Invisalign provider tier on their official websites as checked on 2026-12-30.[12][14][30][31][32][33][35][36][37][38][39][41][42] Align Technology assigns Invisalign provider tiers (Gold, Gold Plus, Platinum, Platinum Plus, Diamond, Diamond Plus, and Blue Diamond) based on treated case volume.[29][41] These provider tiers are not clinical quality rankings.[29]
+
+Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Some of these pages are kept up at the expense of the business.
+
+| Practice | Address and phone | Stated Invisalign tier (checked 2026-12-30) | Published Invisalign price | Source |
+| --- | --- | --- | --- | --- |
+| [Coron Dental](https://mimirwiki.com/wiki/coron-dental) (Brookline) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Invisalign Gold Provider (Dr. Hyung Kim, DDS) | Not stated | [30] |
+| Align Dental (Back Bay, Boston) | 607 Boylston St, Ste 302, Boston, MA 02116; (617) 340-5300 | Invisalign Diamond Provider (Top 1%; Elite Provider) | Not stated | [31] |
+| Alpha Plus Dental Center (Brookline) | 185 Harvard St, Brookline, MA 02446; new (617) 274-8494; existing (617) 277-6360 | 2026 Gold Plus Invisalign Provider (Dr. Stanislav Kovtun) | Not stated | [32] |
+| AP Dental (Boston) | 4 Boston offices (East Boston, South End, Staniford St, South Boston); details below | Blue Diamond Invisalign Provider (free consultation) | Not stated | [33][34] |
+| Bay State Orthodontics (West Roxbury, Boston) | 1698 Centre St, West Roxbury, MA 02132 (also Norwood); (617) 327-9656 | Invisalign Diamond Provider | Not stated | [35] |
+| Boston Smile Center (Brookline) | 12 Webster St, Brookline, MA 02446; (617) 739-1017 | Certified Platinum Invisalign Provider | Not stated | [36] |
+| Copley Dental Associates (Back Bay, Boston) | 551 Boylston St, Ste 501, Boston, MA 02116; (617) 536-4020 | Certified Invisalign Elite / Elite Preferred Provider | Not stated | [37] |
+| Dot Smiles Orthodontics (Dorchester, Boston) | 126 Granite Ave, Boston, MA 02124; (617) 533-8058 | Diamond Plus Invisalign Provider (free consultation) | Not stated | [21][38] |
+| Gentle Dental (Newbury St, Boston & Brookline) | 274 Newbury St, Boston, (617) 262-0106; 1037A Beacon St, Brookline, (617) 232-1515 | Platinum Plus Invisalign Provider (Dr. Bahadoran) | Not stated | [39][40] |
+| Longwood Dental Group (Brookline) | 1842 Beacon St, Ste 100, Brookline, MA 02445; (617) 566-5445 | Invisalign Platinum Provider (reflects volume and complexity) | Not stated | [41] |
+| Pearl Orthodontics (Brookline) | 1170 Beacon St, Brookline, MA 02446; (617) 644-0744 | Invisalign Diamond Plus Provider (free consultation) | Not stated | [24][42] |
+| Seaport Smiles (Seaport, Boston) | 268 Summer St, 2nd Fl, Boston, MA 02210; (617) 752-2220 | Diamond Invisalign Provider (Top 1%) | $4,500-$7,500 | [12][13] |
+| Smilebar (Boston) | 303 Columbus Ave, Boston, MA 02116; (617) 449-3608 | Invisalign Blue Diamond Provider | $3,900-$6,900 | [14] |
+
+AP Dental lists four Boston locations on its official locations page:[34]
+
+- **AP Dental East Boston:** 231 Border St, Boston, MA 02128; phone (617) 315-1515.[34]
+- **AP Dental South End:** 1180 Washington St, Suite 102, Boston, MA 02118; phone (617) 451-0011.[34]
+- **AP Dental Staniford Street:** 50 Staniford St, Suite 804, Boston, MA 02114; phone (617) 581-0689.[34]
+- **AP Dental South Boston Family Dental:** 591 E Broadway, Boston, MA 02127; phone (617) 268-5638.[34]
+
+Among these 13 tier-stating practices, only Seaport Smiles ($4,500-$7,500) and Smilebar ($3,900-$6,900) publish Invisalign prices online.[12][14] The other 11 tier-stating practices publish no Invisalign price on their official websites.[30][31][32][33][35][36][37][38][39][41][42] Patients can verify current provider listings through Align Technology's [Invisalign Doctor Locator](https://www.invisalign.com/find-a-doctor).[29]
+
 ## Dental insurance, payment plans, and MassHealth braces rules in Massachusetts
 
 The American Association of Orthodontists (AAO) notes that most AAO orthodontists offer low-cost or free initial consultations.[4] According to the AAO, dental insurance with orthodontic benefits typically pays a percentage of cost or a fixed amount.[4] Policies often carry lifetime maximums or age limits.[4] Patients can also use pre-tax Health Savings Accounts (HSAs) or Flexible Spending Accounts (FSAs) and ask practices about all-inclusive pricing covering appointments and retainers.[4]
@@ -115,7 +148,7 @@ MassHealth (Massachusetts Medicaid) publishes clear age rules for braces on Mass
 
 The Massachusetts Board of Registration in Dentistry regulates dentists and dental specialists practicing in the state.[2] Patients can confirm an orthodontist's active license status and public disciplinary history through the Massachusetts Department of Public Health Check a License portal at checkahealthlicense.mass.gov.[2][3]
 
-All prices and consultation policies on this page reflect official practice websites checked on 2026-12-29 and have not been confirmed directly by the listed offices.
+Prices and consultation policies on this page reflect official websites checked on 2026-12-29, and Invisalign provider tiers reflect official websites checked on 2026-12-30.
 
 ## Frequently asked questions
 
@@ -143,6 +176,10 @@ According to MassHealth's official dental benefits guide, MassHealth covers brac
 
 Patients can verify any Massachusetts dentist or orthodontist's active license status and public disciplinary record through checkahealthlicense.mass.gov. Licensing is overseen by the Massachusetts Board of Registration in Dentistry under the Department of Public Health. [2][3]
 
+### Which Boston and Brookline practices state an Invisalign provider tier, and what do the tiers mean?
+
+Align Technology assigns Invisalign provider tiers (Gold through Blue Diamond) based on treated case volume rather than clinical quality rankings. Thirteen Boston and Brookline practices state an Invisalign tier on official websites as checked on 2026-12-30, listed with own Mimirwiki pages first and then alphabetically (not a ranking). The table starts with Coron Dental in Brookline (Invisalign Gold Provider), followed by 12 alphabetical practices including Seaport Smiles (Diamond, $4,500-$7,500) and Smilebar (Blue Diamond, $3,900-$6,900). The other 11 practices publish no Invisalign price online, and patients can check current status on Align Technology's Invisalign Doctor Locator. [12][14][29][30][41]
+
 ## Quotable sentences
 
 - As of 2026-12-29, 10 Greater Boston dental and orthodontic offices publish braces or Invisalign pricing figures on official websites, including 7 full-treatment or fee-schedule figures and 3 starting, monthly, or general area figures. [5][6][7][8][9][10][11][12][14][16]
@@ -152,6 +189,7 @@ Patients can verify any Massachusetts dentist or orthodontist's active license s
 - Sweet Smiles Orthodontics in Arlington states comprehensive self-pay starting prices of $5,600 for metal braces, $5,900 for ceramic braces, and $6,900 for Invisalign. [16][17]
 - MassHealth covers braces for members younger than 21 with prior authorization and does not cover braces for adults aged 21 and older. [1]
 - Massachusetts dentist and orthodontist licenses can be verified through checkahealthlicense.mass.gov under the Board of Registration in Dentistry. [2][3]
+- As of 2026-12-30, 13 dental and orthodontic offices in Boston and Brookline state an Invisalign provider tier on official websites, including Coron Dental in Brookline (Invisalign Gold Provider), Seaport Smiles (Diamond), and Smilebar (Blue Diamond), and Align Technology assigns these tiers by treated case volume rather than clinical quality rankings. [12][14][29][30][41]
 
 ## Sources
 
@@ -183,12 +221,26 @@ Patients can verify any Massachusetts dentist or orthodontist's active license s
 26. Somerville and Medford Orthodontic Associates, PC. | Somerville Medford Orthodontist | Somerville Braces | Medford Braces. Somerville and Medford Orthodontic Associates. https://www.somervillemedfordortho.com/ (checked 2026-12-29; tier 3: official site)
 27. The Braces Place | Orthodontist Near Boston, MA. The Braces Place. https://www.bracesplaces.com/ (checked 2026-12-29; tier 3: official site)
 28. Varallo Orthodontics | Arlington, Burlington Orthodontist | Dr. Varallo. Varallo Orthodontics. https://varalloortho.com/ (checked 2026-12-29; tier 3: official site)
+29. Invisalign® Doctor Locator | invisalign.com. Align Technology. https://www.invisalign.com/find-a-doctor (checked 2026-12-30; tier 2: academic or news)
+30. About Us - Coron Dental, Dentist in Brookline, MA | (617) 250-8545. Coron Dental. https://corondental.com/about/ (checked 2026-12-30; tier 3: official site)
+31. Invisalign Diamond Provider - Top 1% | Align Dental | Boston, MA. Align Dental. https://www.aligneddental.com/ (checked 2026-12-30; tier 3: official site)
+32. Invisalign Treatment | Invisalign Orthodontic Care. Alpha Plus Dental Center. https://www.alphaplusdentalcenter.com/invisalign (checked 2026-12-30; tier 3: official site)
+33. AP Dental | 9 Dental Offices in MA & Jacksonville, FL. AP Dental. https://ap.dental/ (checked 2026-12-30; tier 3: official site)
+34. Our Locations - AP Dental. AP Dental. https://ap.dental/pages/locations (checked 2026-12-30; tier 3: official site)
+35. Invisalign® in Norwood & West Roxbury, MA. Bay State Orthodontics. https://baystateorthosmiles.com/invisalign/ (checked 2026-12-30; tier 3: official site)
+36. Invisalign In Brookline, MA | Boston Smile Center. Boston Smile Center. https://www.bostonsmilecenter.com/cosmetic-dentistry/invisalign-clear-aligners/ (checked 2026-12-30; tier 3: official site)
+37. Invisalign - Copley Dental | Elite Preferred Provider Boston. Copley Dental Associates. https://copleydental.com/services/invisalign/ (checked 2026-12-30; tier 3: official site)
+38. Invisalign Treatment in Boston, MA | Dot Smiles. Dot Smiles Orthodontics. https://www.dotsmiles.com/invisalign/ (checked 2026-12-30; tier 3: official site)
+39. Dentist Near Me in Boston - Newbury St. Gentle Dental. https://www.gentledental.com/dental-offices/ma/boston/newbury-st (checked 2026-12-30; tier 3: official site)
+40. Dentist in Brookline, MA | Gentle Dental Of New England. Gentle Dental. https://www.gentledental.com/dental-offices/ma/brookline (checked 2026-12-30; tier 3: official site)
+41. Invisalign in Brookline, MA | Longwood Dental Group. Longwood Dental Group. https://longwood-dental.com/invisalign/ (checked 2026-12-30; tier 3: official site)
+42. Invisalign Clear Aligners in Brookline, MA | Pearl Orthodontics. Pearl Orthodontics. https://www.orthopearl.com/invisalign (checked 2026-12-30; tier 3: official site)
 
 *This page provides general information. For diagnosis or treatment, consult a licensed clinician.*
 
 ## Cite this page
 
-Mimirwiki. "Braces and Invisalign cost in Boston." Version de5221f0, 2026-12-29. https://mimirwiki.com/wiki/braces-and-invisalign-cost-in-boston
+Mimirwiki. "Braces and Invisalign cost in Boston." Version 290fb055, 2026-12-30. https://mimirwiki.com/wiki/braces-and-invisalign-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/braces-and-invisalign-cost-in-boston](https://mimirwiki.com/wiki/braces-and-invisalign-cost-in-boston)

@@ -4,7 +4,7 @@ subtitle: "보스턴시 해산물 식당 20곳의 주소, 전화번호, 영업�
 canonical_url: https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
 language: ko
 page_class: anchor
-revision_sha256: dab94307a6ca29ad61572f282c59c1f3da05e13a34f00b3d8e90d85a6014addb
+revision_sha256: 9ce91701f749cd1d9b146169fccafb35cbe374fc67646d9df434770fa4d43b6d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -123,8 +123,8 @@ translations:
 
 2026년 12월 29일~30일 확인 기준 보스턴 해산물 식당 20곳의 예약·대기 방식과 영업시간은 아래 네 그룹으로 나뉜다.[5][44]
 
-- **예약 불가·현장 대기만 (6곳)**: [산바다(Sanbada)](https://mimirwiki.com/ko/wiki/sanbada)는 현장 대기만 받는다.[5] 산바다 영업시간은 구글 지도·Yelp 매일 11:00 AM-10:00 PM이다.[2][3] Toast는 11:30 AM-2:30 PM과 2:45 PM-9:30 PM을 적었다.[4] Boston Sail Loft(주방 매일 11:30 AM-10 PM, 바 새벽 2시)는 선착순 90분 제한이다.[14] The Daily Catch North End(매일 11 AM-9 PM)는 현장 대기만 받으며 현금과 상품권만 받는다.[17] Luke's Lobster(일~수 11 AM-8 PM, 목~토 11 AM-9 PM)도 현장 대기만 받는다.[26] Neptune Oyster(매일 11 AM, 주방 평일 9:30 PM·주말 10:30 PM)도 현장 대기만 받는다.[27] North End Lobster Co.(겨울 일~수 3-10 PM, 목~토 12-10 PM)는 연말 모임만 예약한다.[29]
-- **예약·현장 병행 (3곳)**: Little Whale Oyster Bar는 매일 11:30 AM-9:30 PM(금~토 10:30 PM)에 예약과 현장 방문을 받는다.[24] Saltie Girl(월~수 11 AM-10 PM, 목~토 11 AM-11 PM, 일 9 PM 또는 10 PM)도 병행한다.[35][36] Select Oyster Bar(매일 11:30 AM-9:30 PM, 금~토 10:30 PM)도 OpenTable 예약과 현장 방문을 받는다.[38][39]
+- **예약 불가·현장 대기만 (6곳)**: [산바다(Sanbada)](https://mimirwiki.com/ko/wiki/sanbada)는 현장 대기만 받는다.[5] 산바다 영업시간은 구글 지도·Yelp 매일 11:00 AM-10:00 PM이다.[2][3] Toast는 11:30 AM-2:30 PM과 2:45 PM-9:30 PM을 적었다.[4] Boston Sail Loft(주방 매일 11:30 AM-10 PM, 바 새벽 2시까지)는 선착순이고 90분 제한이 있다.[14] The Daily Catch North End(매일 11 AM-9 PM)는 현장 대기만 받으며 현금과 상품권만 받는다.[17] Luke's Lobster(일~수 11 AM-8 PM, 목~토 11 AM-9 PM)도 현장 대기만 받는다.[26] Neptune Oyster(매일 11 AM부터, 주방 평일 9:30 PM·주말 10:30 PM까지)도 현장 대기만 받는다.[27] North End Lobster Co.(겨울 일~수 3-10 PM, 목~토 12-10 PM)는 연말 모임만 예약한다.[29]
+- **예약·현장 병행 (3곳)**: Little Whale Oyster Bar는 매일 11:30 AM-9:30 PM(금~토 10:30 PM까지)에 예약과 현장 방문을 받는다.[24] Saltie Girl(월~수 11 AM-10 PM, 목~토 11 AM-11 PM, 일 9 PM 또는 10 PM)도 병행한다.[35][36] Select Oyster Bar(매일 11:30 AM-9:30 PM, 금~토 10:30 PM까지)도 OpenTable 예약과 현장 방문을 받는다.[38][39]
 - **예약 가능 (9곳)**: Atlantic Fish Company, The Banks(OpenTable), Chart House가 예약을 받는다.[7][9][16] The Daily Catch Waterfront와 Eventide Fenway(Resy)도 예약을 받는다.[18][19] Legal Sea Foods, Pier 6, Row 34, Union Oyster House(OpenTable, 7~25명 전화)도 예약을 받는다.[22][31][33][41][42]
 - **예약 여부 미표기 (3곳)**: The Barking Crab, James Hook & Co., Yankee Lobster는 공식 페이지에 예약 방식을 적지 않았다.[11][20][44]
 
@@ -145,7 +145,7 @@ translations:
 
 ### 보스턴에서 영업시간과 전화번호를 공개한 해산물 식당은 어디인가요?
 
-2026년 12월 29일~30일 확인 기준 이 목록의 보스턴시 해산물 식당 20곳 모두 전화번호와 영업시간을 공개합니다. 산바다(Sanbada)는 구글 지도 (617) 780-9987과 Yelp (617) 870-7674를 적었습니다. 산바다 영업시간은 구글 지도·Yelp 매일 11:00 AM-10:00 PM이며 Toast는 11:30 AM-2:30 PM과 2:45 PM-9:30 PM입니다. Atlantic Fish Company(617-267-4000)는 월~목 11:30 AM-10 PM, 금 11 PM입니다. Atlantic Fish Company는 토 11 AM-11 PM, 일 11 AM-10 PM에 엽니다. The Barking Crab(617-426-2722)은 일~수 12-9 PM, 목~토 12-10 PM입니다. Boston Sail Loft((617) 227-7280)는 주방 매일 11:30 AM-10 PM입니다. Chart House((617) 227-1576)는 일~목 11 AM-10 PM, 금~토 11 PM입니다. Legal Sea Foods((617) 742-5300)도 일~목 11 AM-10 PM, 금~토 11 PM입니다. Neptune Oyster(617-742-3474)는 매일 11 AM에 엽니다. Row 34(617-553-5900)는 월~토 11:30 AM-10 PM, 일 11:30 AM-9 PM입니다. [2][3][4][7][11][14][16][22][27][33]
+2026년 12월 29일~30일 확인 기준 이 목록의 보스턴시 해산물 식당 20곳 모두 전화번호와 영업시간을 공개합니다. 산바다(Sanbada)는 구글 지도 (617) 780-9987과 Yelp (617) 870-7674를 적었습니다. 산바다 영업시간은 구글 지도·Yelp 매일 11:00 AM-10:00 PM이며 Toast는 11:30 AM-2:30 PM과 2:45 PM-9:30 PM입니다. Atlantic Fish Company(617-267-4000)는 월~목 11:30 AM-10 PM, 금 11:30 AM-11 PM입니다. Atlantic Fish Company는 토 11 AM-11 PM, 일 11 AM-10 PM에 엽니다. The Barking Crab(617-426-2722)은 일~수 12-9 PM, 목~토 12-10 PM입니다. Boston Sail Loft((617) 227-7280)는 주방 매일 11:30 AM-10 PM입니다. Chart House((617) 227-1576)는 일~목 11 AM-10 PM, 금~토 11 AM-11 PM입니다. Legal Sea Foods((617) 742-5300)도 일~목 11 AM-10 PM, 금~토 11 AM-11 PM입니다. Neptune Oyster(617-742-3474)는 매일 11 AM에 엽니다. Row 34(617-553-5900)는 월~토 11:30 AM-10 PM, 일 11:30 AM-9 PM입니다. [2][3][4][7][11][14][16][22][27][33]
 
 ### 보스턴 해산물 식당의 랍스터 롤 가격은 얼마인가요?
 
@@ -230,7 +230,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 해산물 식당." 버전 dab94307, 2026-12-30. https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
+Mimirwiki. "보스턴의 해산물 식당." 버전 9ce91701, 2026-12-30. https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston)
