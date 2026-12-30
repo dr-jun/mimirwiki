@@ -4,7 +4,7 @@ subtitle: "内閣府経済社会総合研究所が作成する四半期別国民
 canonical_url: https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates
 language: ja
 page_class: concept
-revision_sha256: ab3ec10ba48fab9ad35e0d05822bf4e576d056749001b06b81d00f0a55274e1f
+revision_sha256: ecd90f3b499e0615856a0bb47ab3c58e6f201adde77295bdd077e6a901b77093
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "日本の四半期別GDP速報." 版 ab3ec10b, 2026-12-07. https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "日本の四半期別GDP速報." 版 ecd90f3b, 2026-12-07. https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ja/wiki/japan-quarterly-gdp-estimates)

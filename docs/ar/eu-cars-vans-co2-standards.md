@@ -4,7 +4,7 @@ subtitle: "معايير الاتحاد الأوروبي لانبعاثات ثا�
 canonical_url: https://mimirwiki.com/ar/wiki/eu-cars-vans-co2-standards
 language: ar
 page_class: entity
-revision_sha256: 53046f46a67f4221545f1afad82aa266013e850c668d349ab27f87447ec3e984
+revision_sha256: 8d45252d76b1837ee03a6763e431a26b73a5fffe24f4ddede4233a7329249686
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "معايير أداء انبعاثات ثاني أكسيد الكربون للسيارات والشاحنات الصغيرة في الاتحاد الأوروبي." الإصدار 53046f46, 2026-12-14. https://mimirwiki.com/ar/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "معايير أداء انبعاثات ثاني أكسيد الكربون للسيارات والشاحنات الصغيرة في الاتحاد الأوروبي." الإصدار 8d45252d, 2026-12-14. https://mimirwiki.com/ar/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/ar/wiki/eu-cars-vans-co2-standards)

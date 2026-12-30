@@ -4,7 +4,7 @@ subtitle: "Vorläufige Quartalsdaten der Volkswirtschaftlichen Gesamtrechnungen,
 canonical_url: https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates
 language: de
 page_class: concept
-revision_sha256: fa5c3d10de0410cd5243fc1973b9a399127045e5b0042c91b5e80868073707af
+revision_sha256: 31d2eaac1da4c0fda5eb90adae17ed8026055eb718113bb88193801596571769
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ Die erste vorläufige Veröffentlichung vom 16. November 2026 wies für Juli bis
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Vierteljährliche Schätzungen des Bruttoinlandsprodukts Japans." Version fa5c3d10, 2026-12-07. https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "Vierteljährliche Schätzungen des Bruttoinlandsprodukts Japans." Version 31d2eaac, 2026-12-07. https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/de/wiki/japan-quarterly-gdp-estimates)

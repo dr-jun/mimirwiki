@@ -4,7 +4,7 @@ subtitle: "유럽연합 시장에 신규 등록되는 승용차와 경상용차(
 canonical_url: https://mimirwiki.com/ko/wiki/eu-cars-vans-co2-standards
 language: ko
 page_class: entity
-revision_sha256: 1fa1cb7f77e63636481ada23f31d6a4fe3cb292da36e21f341bc81c55cfca8df
+revision_sha256: 591270ac6f97e3f9c9500f3b3415d467adb8537333821e6b508e3b47ae46bef4
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ EU 집행위원회는 2025년 12월 자동차 산업 미래 행동계획의 일�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "EU 승용차·밴 이산화탄소 배출 기준." 버전 1fa1cb7f, 2026-12-14. https://mimirwiki.com/ko/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "EU 승용차·밴 이산화탄소 배출 기준." 버전 591270ac, 2026-12-14. https://mimirwiki.com/ko/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/ko/wiki/eu-cars-vans-co2-standards)

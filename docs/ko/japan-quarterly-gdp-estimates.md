@@ -4,7 +4,7 @@ subtitle: "일본 내각부 경제사회종합연구소(ESRI)가 공표하는 �
 canonical_url: https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates
 language: ko
 page_class: concept
-revision_sha256: 83c75eab284033048a9dfe39d39def61a9c2c02ca96504e778e099ed001e5e85
+revision_sha256: 6f49453534d7fbfb06d3c028368f679c78a96299b2817b4818be017887acffc1
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "일본 분기 GDP 속보." 버전 83c75eab, 2026-12-07. https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "일본 분기 GDP 속보." 버전 6f494535, 2026-12-07. https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ko/wiki/japan-quarterly-gdp-estimates)

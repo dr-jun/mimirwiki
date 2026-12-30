@@ -4,7 +4,7 @@ subtitle: "Общепарковые стандарты Европейского 
 canonical_url: https://mimirwiki.com/ru/wiki/eu-cars-vans-co2-standards
 language: ru
 page_class: entity
-revision_sha256: 7e2745ebb9d2f64212297bed63d31697eea21677a5ae23d2268218853e9ca96e
+revision_sha256: aaa1085ba446424e6361dd46c7b39e56240107971a444e34a6da76fa874a9e3d
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стандарты ЕС по выбросам CO2 для легковых автомобилей и фургонов." Версия 7e2745eb, 2026-12-14. https://mimirwiki.com/ru/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "Стандарты ЕС по выбросам CO2 для легковых автомобилей и фургонов." Версия aaa1085b, 2026-12-14. https://mimirwiki.com/ru/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/ru/wiki/eu-cars-vans-co2-standards)

@@ -4,7 +4,7 @@ subtitle: "日本内阁府经济社会综合研究所编制的季度国民账户
 canonical_url: https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates
 language: zh
 page_class: concept
-revision_sha256: 2649d918a72a72a3103197576fd3b44159b93c3275526a7980fc12d23f85e054
+revision_sha256: ec9b1bbcb040867198e3c6e7da38a664d27c04bfe9ca3baa1fc808d34340e9b0
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "日本季度GDP初步估算." 版本 2649d918, 2026-12-07. https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "日本季度GDP初步估算." 版本 ec9b1bbc, 2026-12-07. https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/zh/wiki/japan-quarterly-gdp-estimates)

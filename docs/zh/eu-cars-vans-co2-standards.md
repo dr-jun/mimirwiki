@@ -4,7 +4,7 @@ subtitle: "适用于欧盟市场新注册乘用车及轻型商用车的全车队
 canonical_url: https://mimirwiki.com/zh/wiki/eu-cars-vans-co2-standards
 language: zh
 page_class: entity
-revision_sha256: 472e9732aa4a71a7e22c032943a78a20443c45894b3fbc6a8bf7706cdf47608d
+revision_sha256: 1d1d78d4bf6bebe241ee6b86a500d17e8edef265151e19c7ea05450a107e48b4
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "欧盟乘用车与厢式货车二氧化碳排放性能标准." 版本 472e9732, 2026-12-14. https://mimirwiki.com/zh/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "欧盟乘用车与厢式货车二氧化碳排放性能标准." 版本 1d1d78d4, 2026-12-14. https://mimirwiki.com/zh/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/zh/wiki/eu-cars-vans-co2-standards)

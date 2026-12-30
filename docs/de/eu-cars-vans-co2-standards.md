@@ -4,7 +4,7 @@ subtitle: "Flottenweite CO2-Emissionsvorgaben der Europäischen Union für neu z
 canonical_url: https://mimirwiki.com/de/wiki/eu-cars-vans-co2-standards
 language: de
 page_class: entity
-revision_sha256: fbe302d996a1c09212f250c2b7bfc92f47818e48a7fc333c0a31c6ca91e8914f
+revision_sha256: e73d4a27b2c052afd55b5e6c639c7641ed82bd6bc01a442072ec23904094db3c
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ Nein. Mit Stand vom 14. Dezember 2026 sind der endgültige vereinbarte Wortlaut,
 
 ## Diese Seite zitieren
 
-Mimirwiki. "EU-CO2-Emissionsnormen für Pkw und leichte Nutzfahrzeuge." Version fbe302d9, 2026-12-14. https://mimirwiki.com/de/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "EU-CO2-Emissionsnormen für Pkw und leichte Nutzfahrzeuge." Version e73d4a27, 2026-12-14. https://mimirwiki.com/de/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/de/wiki/eu-cars-vans-co2-standards)

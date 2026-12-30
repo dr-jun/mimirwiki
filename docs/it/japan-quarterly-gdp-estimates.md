@@ -4,7 +4,7 @@ subtitle: "Statistiche trimestrali preliminari di contabilità nazionale elabora
 canonical_url: https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates
 language: it
 page_class: concept
-revision_sha256: a1ea318e8de5f1e71b2af204eddd724bdeeaa45ced10ee2c2d3173511ea3f13d
+revision_sha256: e5c66b484bffc8c0eb8c98edae4422626808f92d671dfb2f2ea44e72d10edb64
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ La prima stima preliminare per luglio-settembre 2026, pubblicata il 16 novembre 
 
 ## Cita questa pagina
 
-Mimirwiki. "Stime trimestrali del PIL del Giappone." Versione a1ea318e, 2026-12-07. https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "Stime trimestrali del PIL del Giappone." Versione e5c66b48, 2026-12-07. https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/it/wiki/japan-quarterly-gdp-estimates)

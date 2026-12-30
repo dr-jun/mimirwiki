@@ -4,7 +4,7 @@ subtitle: "जापान के कैबिनेट कार्यालय
 canonical_url: https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates
 language: hi
 page_class: concept
-revision_sha256: 4753760220f1b9d3664323e103760c84969e0211efb693c65d50038fadddf98f
+revision_sha256: 40b552cc370948e9642909eb11d9298c1e2ed196fe2531307df174066ec7e48a
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "जापान के सकल घरेलू उत्पाद के तिमाही अनुमान." संस्करण 47537602, 2026-12-07. https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "जापान के सकल घरेलू उत्पाद के तिमाही अनुमान." संस्करण 40b552cc, 2026-12-07. https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/hi/wiki/japan-quarterly-gdp-estimates)

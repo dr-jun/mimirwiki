@@ -4,7 +4,7 @@ subtitle: "नए पंजीकृत यात्री कारों औ�
 canonical_url: https://mimirwiki.com/hi/wiki/eu-cars-vans-co2-standards
 language: hi
 page_class: entity
-revision_sha256: 27fca9acd7510006bfaac8aa09d9320041848e04aa236e27ec20d8120cdc9f33
+revision_sha256: 0609ca5c25a9a0de66024bef9f2abadb941d84c062d751499ecf984869903c9a
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "कारों और वैन के लिए यूरोपीय संघ CO2 उत्सर्जन प्रदर्शन मानक." संस्करण 27fca9ac, 2026-12-14. https://mimirwiki.com/hi/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "कारों और वैन के लिए यूरोपीय संघ CO2 उत्सर्जन प्रदर्शन मानक." संस्करण 0609ca5c, 2026-12-14. https://mimirwiki.com/hi/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/hi/wiki/eu-cars-vans-co2-standards)

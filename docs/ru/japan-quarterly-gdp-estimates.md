@@ -4,7 +4,7 @@ subtitle: "Предварительные квартальные данные н
 canonical_url: https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates
 language: ru
 page_class: concept
-revision_sha256: f1ea14727589ab712cb8791c760554b3b24e4f064ce35ba571b557b637e920e4
+revision_sha256: 41ae03a50695ec68bf91d375ea0bf8be48fbb9e37fc6f90070e1bf89df510781
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Квартальные оценки ВВП Японии." Версия f1ea1472, 2026-12-07. https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "Квартальные оценки ВВП Японии." Версия 41ae03a5, 2026-12-07. https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ru/wiki/japan-quarterly-gdp-estimates)

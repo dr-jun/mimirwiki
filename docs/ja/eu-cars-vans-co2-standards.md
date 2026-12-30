@@ -4,7 +4,7 @@ subtitle: "欧州連合市場に新規登録される乗用車および小型商
 canonical_url: https://mimirwiki.com/ja/wiki/eu-cars-vans-co2-standards
 language: ja
 page_class: entity
-revision_sha256: 3cbaef3303c4f28d89671bf6d21b36f0c925d3551659095706d52e125d986bad
+revision_sha256: 7b1deebaf51d0948692f72653325daa6373e54721ae6ff4cf9728e7918a55cec
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ EU市場に新規登録される乗用車および小型商用車（バン）の
 
 ## このページを引用する
 
-Mimirwiki. "EUの乗用車・バンCO2排出性能基準." 版 3cbaef33, 2026-12-14. https://mimirwiki.com/ja/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "EUの乗用車・バンCO2排出性能基準." 版 7b1deeba, 2026-12-14. https://mimirwiki.com/ja/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/ja/wiki/eu-cars-vans-co2-standards)

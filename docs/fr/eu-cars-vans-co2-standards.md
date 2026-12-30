@@ -4,7 +4,7 @@ subtitle: "Normes européennes d'émissions de CO2 à l'échelle de la flotte po
 canonical_url: https://mimirwiki.com/fr/wiki/eu-cars-vans-co2-standards
 language: fr
 page_class: entity
-revision_sha256: 6fd65fe371c94d6a71ec8458c06a215ba29c694548ce314e5bb7fa00b1809259
+revision_sha256: 00d972a4987c94c821d257a729a0cd462d293b52b1059400d02b65018a47f687
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ Non. Au 14 décembre 2026, le libellé final convenu, l'adoption formelle par le
 
 ## Citer cette page
 
-Mimirwiki. "Normes de performance en matière d'émissions de CO2 de l'UE pour les voitures et camionnettes." Version 6fd65fe3, 2026-12-14. https://mimirwiki.com/fr/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "Normes de performance en matière d'émissions de CO2 de l'UE pour les voitures et camionnettes." Version 00d972a4, 2026-12-14. https://mimirwiki.com/fr/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/fr/wiki/eu-cars-vans-co2-standards)

@@ -4,7 +4,7 @@ subtitle: "European Union fleet-wide CO2 emission standards for newly registered
 canonical_url: https://mimirwiki.com/wiki/eu-cars-vans-co2-standards
 language: en
 page_class: entity
-revision_sha256: 40091fd160f175c6d8e15e45de2d27be39077b88248f4dcb3b496a407addefab
+revision_sha256: 28e6747b6c405a4101e118e24b79cd7fd2c1acb2c0e395b9484e4ed2d4daf169
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -118,7 +118,7 @@ No. As of December 14, 2026, final agreed wording, formal adoption by Parliament
 
 ## Cite this page
 
-Mimirwiki. "EU CO2 emission performance standards for cars and vans." Version 40091fd1, 2026-12-14. https://mimirwiki.com/wiki/eu-cars-vans-co2-standards
+Mimirwiki. "EU CO2 emission performance standards for cars and vans." Version 28e6747b, 2026-12-14. https://mimirwiki.com/wiki/eu-cars-vans-co2-standards
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/eu-cars-vans-co2-standards](https://mimirwiki.com/wiki/eu-cars-vans-co2-standards)

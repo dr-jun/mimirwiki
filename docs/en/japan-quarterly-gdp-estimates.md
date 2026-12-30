@@ -4,7 +4,7 @@ subtitle: "Preliminary quarterly national accounts statistics compiled by Japan'
 canonical_url: https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates
 language: en
 page_class: concept
-revision_sha256: 325589e92142cdfcdf2dd98eaf85236bdc117ed18b3f96a8634fc84dfcb775fb
+revision_sha256: 794ebfffe8e2e843076b89eb6dd5712940d4f377b30bbec0afd2f11f7a56e88e
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ The July-September 2026 First Preliminary release on November 16, 2026 reported 
 
 ## Cite this page
 
-Mimirwiki. "Japan Quarterly Estimates of GDP." Version 325589e9, 2026-12-07. https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "Japan Quarterly Estimates of GDP." Version 794ebfff, 2026-12-07. https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/wiki/japan-quarterly-gdp-estimates)

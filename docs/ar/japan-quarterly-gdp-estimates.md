@@ -4,7 +4,7 @@ subtitle: "إحصاءات فصلية أولية للحسابات القومية 
 canonical_url: https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 language: ar
 page_class: concept
-revision_sha256: 12309a8854445c0630167a54c5563615ed47784537e62e71e76794c5e13011d6
+revision_sha256: b657bfe5f16f24a35ee4e7041e295cd7ed7a4a9da5146b8fbc4a44cb234d81fc
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -131,7 +131,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "التقديرات الفصلية للناتج المحلي الإجمالي في اليابان." الإصدار 12309a88, 2026-12-07. https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
+Mimirwiki. "التقديرات الفصلية للناتج المحلي الإجمالي في اليابان." الإصدار b657bfe5, 2026-12-07. https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates](https://mimirwiki.com/ar/wiki/japan-quarterly-gdp-estimates)
