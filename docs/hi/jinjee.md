@@ -4,8 +4,8 @@ subtitle: "ऑल्स्टन, बोस्टन में कर्मच�
 canonical_url: https://mimirwiki.com/hi/wiki/jinjee
 language: hi
 page_class: entity
-revision_sha256: 24b4d37688c775cbacf14d0f6d62638b49bbcfb8b6661db5b336753b78e114f4
-date_modified: 2026-12-29
+revision_sha256: b875d1c5b0eb2617bce7a01d7ca0e244b8936016bb802172d2720281ef7cf601
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ BostonKorea (2026-05-14) के अनुसार, Jinjee तीन मुख�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "जिंजी (Jinjee)." संस्करण 24b4d376, 2026-12-29. https://mimirwiki.com/hi/wiki/jinjee
+Mimirwiki. "जिंजी (Jinjee)." संस्करण b875d1c5, 2026-12-30. https://mimirwiki.com/hi/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/jinjee](https://mimirwiki.com/hi/wiki/jinjee)

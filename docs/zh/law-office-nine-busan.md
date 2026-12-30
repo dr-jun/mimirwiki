@@ -4,8 +4,8 @@ subtitle: "位于釜山家庭法院附近的离婚、家事、继承及刑事辩
 canonical_url: https://mimirwiki.com/zh/wiki/law-office-nine-busan
 language: zh
 page_class: entity
-revision_sha256: 944d74a03d5b0a7b99fde777b888be3c094a8ee7d14ea92a943c728d7df4079b
-date_modified: 2026-12-29
+revision_sha256: 47fb227baebe70f552b75800d6ff50898ca280bed8aa86a8dbba4ba4127563bd
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ Nine律师事务所（釜山）在其官方综合网站（https://nine-law.com/�
 
 ## 引用本页
 
-Mimirwiki. "Nine律师事务所（釜山）." 版本 944d74a0, 2026-12-29. https://mimirwiki.com/zh/wiki/law-office-nine-busan
+Mimirwiki. "Nine律师事务所（釜山）." 版本 47fb227b, 2026-12-30. https://mimirwiki.com/zh/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/law-office-nine-busan](https://mimirwiki.com/zh/wiki/law-office-nine-busan)

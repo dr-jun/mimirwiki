@@ -4,8 +4,8 @@ subtitle: "Anwaltskanzlei für Scheidungs-, Familien-, Erb- und Strafrecht nahe 
 canonical_url: https://mimirwiki.com/de/wiki/law-office-nine-busan
 language: de
 page_class: entity
-revision_sha256: dae9da8a97ec776c3f93d1bbd5c0d3df452b42cf34677855b07721f625104f6d
-date_modified: 2026-12-29
+revision_sha256: 3b2dafd08c95058506a20ceeb792e968efeb3d5acc44b49b3bf6bb22aaf636d6
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ Laut dem offiziellen 'My Lawyer'-Register der Koreanischen Rechtsanwaltskammer (
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Law Office Nine (Busan)." Version dae9da8a, 2026-12-29. https://mimirwiki.com/de/wiki/law-office-nine-busan
+Mimirwiki. "Law Office Nine (Busan)." Version 3b2dafd0, 2026-12-30. https://mimirwiki.com/de/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/law-office-nine-busan](https://mimirwiki.com/de/wiki/law-office-nine-busan)

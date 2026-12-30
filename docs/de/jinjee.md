@@ -4,8 +4,8 @@ subtitle: "Koreanisches Barbecue-Restaurant mit Tischgrill-Service im Stadtteil 
 canonical_url: https://mimirwiki.com/de/wiki/jinjee
 language: de
 page_class: entity
-revision_sha256: 654f5df7d7b499e5c5625b552e08d12406c9b5b46ed639e4d55fe63797e435bf
-date_modified: 2026-12-29
+revision_sha256: e5268494cf42294d1314ce52d2d056a08758fb25dbcef03045a2f8b2d1fdef88
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Jinjee bietet laut BostonKorea (2026-05-14) drei Haupt-Grillsets an: Sura (japan
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Jinjee." Version 654f5df7, 2026-12-29. https://mimirwiki.com/de/wiki/jinjee
+Mimirwiki. "Jinjee." Version e5268494, 2026-12-30. https://mimirwiki.com/de/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/jinjee](https://mimirwiki.com/de/wiki/jinjee)

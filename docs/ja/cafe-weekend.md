@@ -4,8 +4,8 @@ subtitle: "ボストン・オールストンのハーバード・アベニュー
 canonical_url: https://mimirwiki.com/ja/wiki/cafe-weekend
 language: ja
 page_class: entity
-revision_sha256: 3de02cfae2f031afd230b3bcb4ba1bb40ed404b07927c8e7849ad1110cf959f9
-date_modified: 2026-12-29
+revision_sha256: 5288767c0e89776de848eaf84e8a4c727e0540dcc62d2bf844d929b294bd0572
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Cafe Weekendはヴィーガン専門店ではありませんが、卵と乳製�
 
 ## このページを引用する
 
-Mimirwiki. "Cafe Weekend." 版 3de02cfa, 2026-12-29. https://mimirwiki.com/ja/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." 版 5288767c, 2026-12-30. https://mimirwiki.com/ja/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cafe-weekend](https://mimirwiki.com/ja/wiki/cafe-weekend)

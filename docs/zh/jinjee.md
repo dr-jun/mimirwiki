@@ -4,8 +4,8 @@ subtitle: "位于波士顿奥尔斯顿的店员代烤韩式烤肉餐厅"
 canonical_url: https://mimirwiki.com/zh/wiki/jinjee
 language: zh
 page_class: entity
-revision_sha256: b44fc3a5db6d47b01d0d4c9a214efdd9b49649b7a0a4bb5f69564fbcd6ab0783
-date_modified: 2026-12-29
+revision_sha256: eae946831af5f00dbc0822f0d94da7abe32eebce65d17114961978bb91fa88e4
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Jinjee 的 Toast 预订页面（2026-12-29 核实）人数选择器支持 2 人�
 
 ## 引用本页
 
-Mimirwiki. "Jinjee." 版本 b44fc3a5, 2026-12-29. https://mimirwiki.com/zh/wiki/jinjee
+Mimirwiki. "Jinjee." 版本 eae94683, 2026-12-30. https://mimirwiki.com/zh/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/jinjee](https://mimirwiki.com/zh/wiki/jinjee)

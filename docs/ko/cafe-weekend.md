@@ -4,8 +4,8 @@ subtitle: "미국 보스턴 올스턴 120 Harvard Ave의 브런치·커피·디�
 canonical_url: https://mimirwiki.com/ko/wiki/cafe-weekend
 language: ko
 page_class: entity
-revision_sha256: 903dd12b51958ec51439f310ed3d9b104b4bb2c51693ae20639f18483f9a330e
-date_modified: 2026-12-29
+revision_sha256: 2acce5f5a7ecea9bb8bb52224d5043b3f7dd0cb8d90af2701339fd4551fd51c6
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Grubhub, `joe coffee`, Yelp는 모두 카페 위캔드의 전화번호를 `(774)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "카페 위캔드 (Cafe Weekend)." 버전 903dd12b, 2026-12-29. https://mimirwiki.com/ko/wiki/cafe-weekend
+Mimirwiki. "카페 위캔드 (Cafe Weekend)." 버전 2acce5f5, 2026-12-30. https://mimirwiki.com/ko/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cafe-weekend](https://mimirwiki.com/ko/wiki/cafe-weekend)

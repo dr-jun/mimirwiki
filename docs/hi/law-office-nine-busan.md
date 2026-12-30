@@ -4,8 +4,8 @@ subtitle: "बुसान फैमिली कोर्ट के पास �
 canonical_url: https://mimirwiki.com/hi/wiki/law-office-nine-busan
 language: hi
 page_class: entity
-revision_sha256: 3fc4a0a43c72fe70dc668ac60ec2acfd9c26f0a7ac78e97906cec2e22daf61ba
-date_modified: 2026-12-29
+revision_sha256: 5fcd3b52404a7fda64d605dd4d7e0fd72e39aa8b3776e71d186ace28b3f79a41
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ Naver Booking (2026-12-29 को जांचा गया) के अनुस�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "लॉ ऑफ़िस नाइन (बुसान) (Law Office Nine (Busan))." संस्करण 3fc4a0a4, 2026-12-29. https://mimirwiki.com/hi/wiki/law-office-nine-busan
+Mimirwiki. "लॉ ऑफ़िस नाइन (बुसान) (Law Office Nine (Busan))." संस्करण 5fcd3b52, 2026-12-30. https://mimirwiki.com/hi/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/law-office-nine-busan](https://mimirwiki.com/hi/wiki/law-office-nine-busan)

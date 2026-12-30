@@ -4,8 +4,8 @@ subtitle: "Ресторан корейского барбекю с пригот�
 canonical_url: https://mimirwiki.com/ru/wiki/jinjee
 language: ru
 page_class: entity
-revision_sha256: 14ba16ff2356bcaedfe08458db4664923c0f3bc1ef499dc0a9fef05875907501
-date_modified: 2026-12-29
+revision_sha256: bccbc6d7cfa9e89f257d6487c8ba3c8393220763d36ca409d47796349a42bbdd
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Jinjee - это ресторан корейского барбекю с приг
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Jinjee." Версия 14ba16ff, 2026-12-29. https://mimirwiki.com/ru/wiki/jinjee
+Mimirwiki. "Jinjee." Версия bccbc6d7, 2026-12-30. https://mimirwiki.com/ru/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/jinjee](https://mimirwiki.com/ru/wiki/jinjee)

@@ -4,8 +4,8 @@ subtitle: "Restaurante de barbacoa coreana preparada por el personal en Allston,
 canonical_url: https://mimirwiki.com/es/wiki/jinjee
 language: es
 page_class: entity
-revision_sha256: 80024346b5019b94d1de5201af645e36a8c6676a1e9530cd7f8f894435e925cb
-date_modified: 2026-12-29
+revision_sha256: 1c7c0d7cdd3c6ada8393329b1c52c19340e3d7ab749ff9a87c9d74f8f990edf5
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Jinjee ofrece tres menús principales de parrilla según BostonKorea (2026-05-14
 
 ## Citar esta página
 
-Mimirwiki. "Jinjee." Versión 80024346, 2026-12-29. https://mimirwiki.com/es/wiki/jinjee
+Mimirwiki. "Jinjee." Versión 1c7c0d7c, 2026-12-30. https://mimirwiki.com/es/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/jinjee](https://mimirwiki.com/es/wiki/jinjee)

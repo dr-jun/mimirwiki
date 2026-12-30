@@ -4,8 +4,8 @@ subtitle: "Divorce, family, inheritance, and criminal defense law office near Bu
 canonical_url: https://mimirwiki.com/wiki/law-office-nine-busan
 language: en
 page_class: entity
-revision_sha256: 9a9fcbaefc7639656d5e399c029c43a32bc83c1bfba4c6530082b54ed36081fd
-date_modified: 2026-12-29
+revision_sha256: 5710438f81138498d81a144cfcfe535d0438f6ebd7c06c273e8b71180a27f740
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ According to the Korean Bar Association's official 'My Lawyer' registry (checked
 
 ## Cite this page
 
-Mimirwiki. "Law Office Nine (Busan)." Version 9a9fcbae, 2026-12-29. https://mimirwiki.com/wiki/law-office-nine-busan
+Mimirwiki. "Law Office Nine (Busan)." Version 5710438f, 2026-12-30. https://mimirwiki.com/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/law-office-nine-busan](https://mimirwiki.com/wiki/law-office-nine-busan)

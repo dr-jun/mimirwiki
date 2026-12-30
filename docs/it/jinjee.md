@@ -4,8 +4,8 @@ subtitle: "Ristorante di barbecue coreano con cottura al tavolo da parte del per
 canonical_url: https://mimirwiki.com/it/wiki/jinjee
 language: it
 page_class: entity
-revision_sha256: 1035a2abf7bc7938d75a307444f58dd81a53a04da933f5e756a813ac41bc7bcf
-date_modified: 2026-12-29
+revision_sha256: fe30b72992725e575309fda0c5b84a6e1cf76a672befd2d77bbe00bf693905e0
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Secondo BostonKorea (2026-05-14), Jinjee propone tre menu fissi principali alla 
 
 ## Cita questa pagina
 
-Mimirwiki. "Jinjee." Versione 1035a2ab, 2026-12-29. https://mimirwiki.com/it/wiki/jinjee
+Mimirwiki. "Jinjee." Versione fe30b729, 2026-12-30. https://mimirwiki.com/it/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/jinjee](https://mimirwiki.com/it/wiki/jinjee)

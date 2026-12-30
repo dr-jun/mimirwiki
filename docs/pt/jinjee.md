@@ -4,8 +4,8 @@ subtitle: "Restaurante de churrasco coreano grelhado pela equipe em Allston, Bos
 canonical_url: https://mimirwiki.com/pt/wiki/jinjee
 language: pt
 page_class: entity
-revision_sha256: e0021d04e7da2bc37c82acfdbdb7e9c98ffc27b46be055811f58b35f0318964e
-date_modified: 2026-12-29
+revision_sha256: 2365f00c62eb7a35b83352f1157b07a992287ce164f82d110620ece47917d988
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Segundo o BostonKorea (2026-05-14), o Jinjee serve três menus fechados principa
 
 ## Citar esta página
 
-Mimirwiki. "Jinjee." Versão e0021d04, 2026-12-29. https://mimirwiki.com/pt/wiki/jinjee
+Mimirwiki. "Jinjee." Versão 2365f00c, 2026-12-30. https://mimirwiki.com/pt/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/jinjee](https://mimirwiki.com/pt/wiki/jinjee)

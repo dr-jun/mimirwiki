@@ -4,8 +4,8 @@ subtitle: "बोस्टन के ऑलस्टन में 120 हार�
 canonical_url: https://mimirwiki.com/hi/wiki/cafe-weekend
 language: hi
 page_class: entity
-revision_sha256: cd6878a902fe9dda20fafbc2b83aabfca1786bf8a8bea709acdf24faaf8a0047
-date_modified: 2026-12-29
+revision_sha256: cdf9fcb4ed3981bdd34843da155d550cb465c7508170903aa1b358096201dc5c
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Grubhub पर (2026-12-28 को जाँचा गया; प्लेटफ�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "कैफ़े वीकेंड (Cafe Weekend)." संस्करण cd6878a9, 2026-12-29. https://mimirwiki.com/hi/wiki/cafe-weekend
+Mimirwiki. "कैफ़े वीकेंड (Cafe Weekend)." संस्करण cdf9fcb4, 2026-12-30. https://mimirwiki.com/hi/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/cafe-weekend](https://mimirwiki.com/hi/wiki/cafe-weekend)

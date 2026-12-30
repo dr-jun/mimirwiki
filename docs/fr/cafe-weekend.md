@@ -4,8 +4,8 @@ subtitle: "Café servant des brunchs, des cafés et des desserts au 120 Harvard 
 canonical_url: https://mimirwiki.com/fr/wiki/cafe-weekend
 language: fr
 page_class: entity
-revision_sha256: 84fbf3d12f7016e340535458afaa112f9281f61075930e7fccd23c2f4797cd02
-date_modified: 2026-12-29
+revision_sha256: e02c827beba6b1790502e63bb05719ab8f8eb0777a2dcde55e1c5dd11c6eff0a
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Cafe Weekend n'est pas un établissement végane, mais Cafe Weekend sert plusieu
 
 ## Citer cette page
 
-Mimirwiki. "Cafe Weekend." Version 84fbf3d1, 2026-12-29. https://mimirwiki.com/fr/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Version e02c827b, 2026-12-30. https://mimirwiki.com/fr/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/cafe-weekend](https://mimirwiki.com/fr/wiki/cafe-weekend)

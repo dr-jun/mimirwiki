@@ -4,8 +4,8 @@ subtitle: "Кафе с бранчами, кофе и десертами по а�
 canonical_url: https://mimirwiki.com/ru/wiki/cafe-weekend
 language: ru
 page_class: entity
-revision_sha256: 28916f8af262a4dc76c04aa0e0c16e3820894e05c78dd433b9ac424c67dbb654
-date_modified: 2026-12-29
+revision_sha256: 8eb2ce35735817ede0962bf798247a1eda0dbed9cdb7126ddbc8547ff752cf95
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Cafe Weekend не является чисто веганским кафе, но 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Cafe Weekend." Версия 28916f8a, 2026-12-29. https://mimirwiki.com/ru/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Версия 8eb2ce35, 2026-12-30. https://mimirwiki.com/ru/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/cafe-weekend](https://mimirwiki.com/ru/wiki/cafe-weekend)

@@ -4,8 +4,8 @@ subtitle: "Юридическое бюро вблизи Семейного су�
 canonical_url: https://mimirwiki.com/ru/wiki/law-office-nine-busan
 language: ru
 page_class: entity
-revision_sha256: 669c6b335739514be84357f97d8daf26dce88be55d2a128a188cd52f4b2ff643
-date_modified: 2026-12-29
+revision_sha256: b2283735fdfc8c66f6d856e49c0fc9916ce54e789415e32d0b24e8b4e3c542b8
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Юридическое бюро Nine (Пусан)." Версия 669c6b33, 2026-12-29. https://mimirwiki.com/ru/wiki/law-office-nine-busan
+Mimirwiki. "Юридическое бюро Nine (Пусан)." Версия b2283735, 2026-12-30. https://mimirwiki.com/ru/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/law-office-nine-busan](https://mimirwiki.com/ru/wiki/law-office-nine-busan)

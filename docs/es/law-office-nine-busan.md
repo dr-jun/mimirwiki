@@ -4,8 +4,8 @@ subtitle: "Despacho de abogados de divorcio, familia, sucesiones y defensa penal
 canonical_url: https://mimirwiki.com/es/wiki/law-office-nine-busan
 language: es
 page_class: entity
-revision_sha256: b5e303ce1c0848f12849e23ba19a673c24a59ccfe82eb7ad97659b25b7f96d5c
-date_modified: 2026-12-29
+revision_sha256: 955d3b0df9d65d0eb7f783a5f94627d9f7c94ff7259f74e8fe0c9d8aa69cb2e7
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ Según el registro oficial 'My Lawyer' del Colegio de Abogados de Corea (verific
 
 ## Citar esta página
 
-Mimirwiki. "Law Office Nine (Busan)." Versión b5e303ce, 2026-12-29. https://mimirwiki.com/es/wiki/law-office-nine-busan
+Mimirwiki. "Law Office Nine (Busan)." Versión 955d3b0d, 2026-12-30. https://mimirwiki.com/es/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/law-office-nine-busan](https://mimirwiki.com/es/wiki/law-office-nine-busan)

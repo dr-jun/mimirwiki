@@ -4,8 +4,8 @@ subtitle: "位于波士顿奥尔斯顿哈佛大道120号的早午餐、咖啡与
 canonical_url: https://mimirwiki.com/zh/wiki/cafe-weekend
 language: zh
 page_class: entity
-revision_sha256: cb3f55f17d11c33a67e7f23475d514866fb4e5d55d443649e81c08d142ffb5d6
-date_modified: 2026-12-29
+revision_sha256: 2e26cac534f25fa6fc7e88da2e68ac78dfb3e2b84366fe386faa87f31e02c93a
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Cafe Weekend 并非纯素食餐厅，但 Cafe Weekend 供应多款含鸡蛋与�
 
 ## 引用本页
 
-Mimirwiki. "Cafe Weekend." 版本 cb3f55f1, 2026-12-29. https://mimirwiki.com/zh/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." 版本 2e26cac5, 2026-12-30. https://mimirwiki.com/zh/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/cafe-weekend](https://mimirwiki.com/zh/wiki/cafe-weekend)

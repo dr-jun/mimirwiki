@@ -4,8 +4,8 @@ subtitle: "مكتب محاماة متخصص في قضايا الطلاق وال�
 canonical_url: https://mimirwiki.com/ar/wiki/law-office-nine-busan
 language: ar
 page_class: entity
-revision_sha256: 14208c00ca486f4dc8f1434a506e7926d6eace73cf007da3b97b97a9e4bf2ea2
-date_modified: 2026-12-29
+revision_sha256: 407e5b06a545735de1b22b42936ce5c5c01735066a282b4cddb2f19a6648ab93
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مكتب المحاماة ناين - بوسان (Law Office Nine - Busan)." الإصدار 14208c00, 2026-12-29. https://mimirwiki.com/ar/wiki/law-office-nine-busan
+Mimirwiki. "مكتب المحاماة ناين - بوسان (Law Office Nine - Busan)." الإصدار 407e5b06, 2026-12-30. https://mimirwiki.com/ar/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/law-office-nine-busan](https://mimirwiki.com/ar/wiki/law-office-nine-busan)

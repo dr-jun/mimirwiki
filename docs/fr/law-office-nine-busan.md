@@ -4,8 +4,8 @@ subtitle: "Cabinet d'avocats spécialisé en divorce, droit de la famille, succe
 canonical_url: https://mimirwiki.com/fr/wiki/law-office-nine-busan
 language: fr
 page_class: entity
-revision_sha256: 363295dd6cec93ae5c8d4a63260aaa90b45e182205342b3de6d2453ceb2e6aa4
-date_modified: 2026-12-29
+revision_sha256: f74b3829a4257ab64ca4b947505f35a4d8c71b5466a23b54dd44d51200762069
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ Le registre officiel « My Lawyer » de l'Association du barreau coréen (vérif
 
 ## Citer cette page
 
-Mimirwiki. "Law Office Nine (Busan)." Version 363295dd, 2026-12-29. https://mimirwiki.com/fr/wiki/law-office-nine-busan
+Mimirwiki. "Law Office Nine (Busan)." Version f74b3829, 2026-12-30. https://mimirwiki.com/fr/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/law-office-nine-busan](https://mimirwiki.com/fr/wiki/law-office-nine-busan)

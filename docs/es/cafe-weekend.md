@@ -4,8 +4,8 @@ subtitle: "Cafetería de brunch, café y postres en 120 Harvard Avenue en Allsto
 canonical_url: https://mimirwiki.com/es/wiki/cafe-weekend
 language: es
 page_class: entity
-revision_sha256: 9038430d7bc491abeb89c9f47c41f3cb09a6e8aaa988e3549347ecf505742080
-date_modified: 2026-12-29
+revision_sha256: 94ff8593d30b01366aa0b6db313be8e04ddb8fa6435944496fc3b431c5cef3d8
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Cafe Weekend no es un restaurante exclusivamente vegano, pero Cafe Weekend ofrec
 
 ## Citar esta página
 
-Mimirwiki. "Cafe Weekend." Versión 9038430d, 2026-12-29. https://mimirwiki.com/es/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Versión 94ff8593, 2026-12-30. https://mimirwiki.com/es/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/cafe-weekend](https://mimirwiki.com/es/wiki/cafe-weekend)

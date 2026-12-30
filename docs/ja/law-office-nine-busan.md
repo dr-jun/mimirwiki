@@ -4,8 +4,8 @@ subtitle: "釜山家庭法院近くの離婚・家事・相続・刑事弁護を
 canonical_url: https://mimirwiki.com/ja/wiki/law-office-nine-busan
 language: ja
 page_class: entity
-revision_sha256: 79c7009fd57c8059e6ba395ea485984a3f150febdfd0bf19600b78d2d0fc241c
-date_modified: 2026-12-29
+revision_sha256: 11c21d607d327d58f599e55d87250cbfa2154e64bfc8fea43a32cca3432391bf
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ Naver予約（2026年12月29日確認）の記載によると、法律事務所�
 
 ## このページを引用する
 
-Mimirwiki. "法律事務所ナイン（釜山）." 版 79c7009f, 2026-12-29. https://mimirwiki.com/ja/wiki/law-office-nine-busan
+Mimirwiki. "法律事務所ナイン（釜山）." 版 11c21d60, 2026-12-30. https://mimirwiki.com/ja/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/law-office-nine-busan](https://mimirwiki.com/ja/wiki/law-office-nine-busan)

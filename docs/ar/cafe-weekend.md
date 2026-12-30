@@ -4,8 +4,8 @@ subtitle: "مقهى للفطور المتأخر والقهوة والحلويا�
 canonical_url: https://mimirwiki.com/ar/wiki/cafe-weekend
 language: ar
 page_class: entity
-revision_sha256: 6607ea94f1dc7ca82d7540aafbc58a6ff036d431da5b0d243d51ac0af4e2faee
-date_modified: 2026-12-29
+revision_sha256: 67d8c95a84e43f7b66ee75fbb74c57444797d5e3dd8a4297afacad8d5434f2fe
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Cafe Weekend." الإصدار 6607ea94, 2026-12-29. https://mimirwiki.com/ar/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." الإصدار 67d8c95a, 2026-12-30. https://mimirwiki.com/ar/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/cafe-weekend](https://mimirwiki.com/ar/wiki/cafe-weekend)

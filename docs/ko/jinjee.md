@@ -4,8 +4,8 @@ subtitle: "미국 보스턴 올스턴의 직원 그릴링 코리안 바비큐 �
 canonical_url: https://mimirwiki.com/ko/wiki/jinjee
 language: ko
 page_class: entity
-revision_sha256: 62f42f942baa397f27ff9e2926e1b0c3b74ec543d1d913e72443c90fea920df8
-date_modified: 2026-12-29
+revision_sha256: 759f00b3a4f002ebd70012e023ebafef17c0588989b66da2e34e654a7169966c
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Toast 예약 취소 문구는 "방문이 어려울 경우 가능한 한 빨리 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "진지 (Jinjee)." 버전 62f42f94, 2026-12-29. https://mimirwiki.com/ko/wiki/jinjee
+Mimirwiki. "진지 (Jinjee)." 버전 759f00b3, 2026-12-30. https://mimirwiki.com/ko/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/jinjee](https://mimirwiki.com/ko/wiki/jinjee)

@@ -4,8 +4,8 @@ subtitle: "ボストン・オールストンにあるスタッフ焼き上げ式
 canonical_url: https://mimirwiki.com/ja/wiki/jinjee
 language: ja
 page_class: entity
-revision_sha256: 45ee73906353094cbfb85df29ccd566b1c38e86a36ce4015b0de504ddf01a89b
-date_modified: 2026-12-29
+revision_sha256: 9e87185a01ec13edb0fe34139890ea5d4f412fa41ccaa0e53d82fc9c58fe9e4d
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ BostonKorea（2026-05-14）によると、Jinjeeの主な焼肉セットはSura�
 
 ## このページを引用する
 
-Mimirwiki. "Jinjee." 版 45ee7390, 2026-12-29. https://mimirwiki.com/ja/wiki/jinjee
+Mimirwiki. "Jinjee." 版 9e87185a, 2026-12-30. https://mimirwiki.com/ja/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/jinjee](https://mimirwiki.com/ja/wiki/jinjee)

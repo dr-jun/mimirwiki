@@ -4,8 +4,8 @@ subtitle: "Brunch, coffee, and dessert cafe at 120 Harvard Avenue in Allston, Bo
 canonical_url: https://mimirwiki.com/wiki/cafe-weekend
 language: en
 page_class: entity
-revision_sha256: 9a3332d6bc671ab0d2f2619748a14147353c796707fd0aef5d907bacb8954579
-date_modified: 2026-12-29
+revision_sha256: 114a53d2e8bcaffcab54d8765fd96aa5f26a97b8f13c3fe23c6ff1e6b895969e
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Cafe Weekend is not a vegan-only cafe, but Cafe Weekend offers several meatless 
 
 ## Cite this page
 
-Mimirwiki. "Cafe Weekend." Version 9a3332d6, 2026-12-29. https://mimirwiki.com/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Version 114a53d2, 2026-12-30. https://mimirwiki.com/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/cafe-weekend](https://mimirwiki.com/wiki/cafe-weekend)

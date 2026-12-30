@@ -4,8 +4,8 @@ subtitle: "Escritório de advocacia especializado em divórcio, família, sucess
 canonical_url: https://mimirwiki.com/pt/wiki/law-office-nine-busan
 language: pt
 page_class: entity
-revision_sha256: b59d10794e0e4900646850e96c3be0f3db747593665cf1bdb0673de3e7b9bda3
-date_modified: 2026-12-29
+revision_sha256: e2b1f2e6eb4d7791339eb9d676f22aae244e299d8e076262786f628db65e3dc8
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ O registro oficial «My Lawyer» da Ordem dos Advogados da Coreia (verificado em
 
 ## Citar esta página
 
-Mimirwiki. "Law Office Nine (Busan)." Versão b59d1079, 2026-12-29. https://mimirwiki.com/pt/wiki/law-office-nine-busan
+Mimirwiki. "Law Office Nine (Busan)." Versão e2b1f2e6, 2026-12-30. https://mimirwiki.com/pt/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/law-office-nine-busan](https://mimirwiki.com/pt/wiki/law-office-nine-busan)

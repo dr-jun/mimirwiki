@@ -4,8 +4,8 @@ subtitle: "Staff-grilled Korean barbecue restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/wiki/jinjee
 language: en
 page_class: entity
-revision_sha256: 7f088383108487fc6607c8b8b6554fdfa6ac0b3a6d6730766ceb30e7d5152b84
-date_modified: 2026-12-29
+revision_sha256: d980864fcb24dd0da50172550065618d1d336dc59f57d3f7e0fa9b771b1f6ae6
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Jinjee serves three core grill sets: Sura (Japanese and American Wagyu), Jinjee 
 
 ## Cite this page
 
-Mimirwiki. "Jinjee." Version 7f088383, 2026-12-29. https://mimirwiki.com/wiki/jinjee
+Mimirwiki. "Jinjee." Version d980864f, 2026-12-30. https://mimirwiki.com/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/jinjee](https://mimirwiki.com/wiki/jinjee)

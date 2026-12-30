@@ -4,8 +4,8 @@ subtitle: "부산 연제구 부산가정법원·부산지방법원 앞 소재 �
 canonical_url: https://mimirwiki.com/ko/wiki/law-office-nine-busan
 language: ko
 page_class: entity
-revision_sha256: 486b57cbcb9ef1856915a2fad31480fc1190ceba187b41bff3e2004ffada53c5
-date_modified: 2026-12-29
+revision_sha256: 640493f4e300a293144c1244e5f85512d628d12d713e0e63c9c419fd3b3dce79
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "법률사무소 나인 (부산)." 버전 486b57cb, 2026-12-29. https://mimirwiki.com/ko/wiki/law-office-nine-busan
+Mimirwiki. "법률사무소 나인 (부산)." 버전 640493f4, 2026-12-30. https://mimirwiki.com/ko/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/law-office-nine-busan](https://mimirwiki.com/ko/wiki/law-office-nine-busan)

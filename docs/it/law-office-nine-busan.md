@@ -4,8 +4,8 @@ subtitle: "Studio legale specializzato in divorzi, diritto di famiglia, successi
 canonical_url: https://mimirwiki.com/it/wiki/law-office-nine-busan
 language: it
 page_class: entity
-revision_sha256: 870ca2b7e441b7baf1106435384ab752f32bc220737d4b14640416a3447a608c
-date_modified: 2026-12-29
+revision_sha256: 73425e829155c9f37f688417920365661da995d3a7ac863f7efd1b5a128b26ac
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 21
 alternates:
@@ -212,7 +212,7 @@ Il registro ufficiale 'My Lawyer' dell'Ordine degli Avvocati Coreano (verificato
 
 ## Cita questa pagina
 
-Mimirwiki. "Studio Legale Nine (Busan) (Law Office Nine (Busan))." Versione 870ca2b7, 2026-12-29. https://mimirwiki.com/it/wiki/law-office-nine-busan
+Mimirwiki. "Studio Legale Nine (Busan) (Law Office Nine (Busan))." Versione 73425e82, 2026-12-30. https://mimirwiki.com/it/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/law-office-nine-busan](https://mimirwiki.com/it/wiki/law-office-nine-busan)

@@ -4,8 +4,8 @@ subtitle: "Restaurant de barbecue coréen avec cuisson à table par le personnel
 canonical_url: https://mimirwiki.com/fr/wiki/jinjee
 language: fr
 page_class: entity
-revision_sha256: d05a655672d27441277983d71c6ede3934870749d96218ea1a9f62c9d0273d52
-date_modified: 2026-12-29
+revision_sha256: e24cb12fd33cc6f1fa3f596b5a6997a7a343262cacd6fcd7bb076bcb223ad204
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ Jinjee propose trois formules principales de grillades selon BostonKorea (2026-0
 
 ## Citer cette page
 
-Mimirwiki. "Jinjee." Version d05a6556, 2026-12-29. https://mimirwiki.com/fr/wiki/jinjee
+Mimirwiki. "Jinjee." Version e24cb12f, 2026-12-30. https://mimirwiki.com/fr/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/jinjee](https://mimirwiki.com/fr/wiki/jinjee)

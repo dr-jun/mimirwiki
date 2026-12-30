@@ -4,8 +4,8 @@ subtitle: "مطعم مشويات كورية يشويها طاقم الخدمة �
 canonical_url: https://mimirwiki.com/ar/wiki/jinjee
 language: ar
 page_class: entity
-revision_sha256: c7d52a6879580c8720af718a88fbcfb19e1c302e004d92e2cc70bb4f4c60781f
-date_modified: 2026-12-29
+revision_sha256: 76ee3a0d028a84614bd0e3332280b3c285f93d723170804011047934c44c7884
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -212,7 +212,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "جينجي (Jinjee)." الإصدار c7d52a68, 2026-12-29. https://mimirwiki.com/ar/wiki/jinjee
+Mimirwiki. "جينجي (Jinjee)." الإصدار 76ee3a0d, 2026-12-30. https://mimirwiki.com/ar/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/jinjee](https://mimirwiki.com/ar/wiki/jinjee)

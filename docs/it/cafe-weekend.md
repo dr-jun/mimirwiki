@@ -4,8 +4,8 @@ subtitle: "Caffetteria per brunch, caffè e dessert al 120 Harvard Avenue ad All
 canonical_url: https://mimirwiki.com/it/wiki/cafe-weekend
 language: it
 page_class: entity
-revision_sha256: 07cb23fd191737198cfd608429dd40377ee08b7b97bfeca4a33547b9619fa73c
-date_modified: 2026-12-29
+revision_sha256: 197f0eeb151d2b002de635820b379a68893caed5ed7916525c5a8ed384916911
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -245,7 +245,7 @@ Cafe Weekend non è un locale esclusivamente vegano, ma Cafe Weekend propone var
 
 ## Cita questa pagina
 
-Mimirwiki. "Cafe Weekend." Versione 07cb23fd, 2026-12-29. https://mimirwiki.com/it/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Versione 197f0eeb, 2026-12-30. https://mimirwiki.com/it/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/cafe-weekend](https://mimirwiki.com/it/wiki/cafe-weekend)
