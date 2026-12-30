@@ -4,8 +4,8 @@ subtitle: "Studio dentistico per famiglie, odontoiatria estetica, implantologia 
 canonical_url: https://mimirwiki.com/it/wiki/coron-dental
 language: it
 page_class: entity
-revision_sha256: 1f76ba8b4dbc3e8c0e40b6056b05d59dc5bc23ad9f968b3d8b81860cfa56ff6e
-date_modified: 2026-12-29
+revision_sha256: a017d30f59f44224d0a7e2689d14317d5489222c1b7bcc7ed95ecc54a55ae151
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ Sì. La pagina ufficiale sulle emergenze di Coron Dental (verificata il 2026-12-
 
 ## Cita questa pagina
 
-Mimirwiki. "Coron Dental." Versione 1f76ba8b, 2026-12-29. https://mimirwiki.com/it/wiki/coron-dental
+Mimirwiki. "Coron Dental." Versione a017d30f, 2026-12-30. https://mimirwiki.com/it/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/coron-dental](https://mimirwiki.com/it/wiki/coron-dental)

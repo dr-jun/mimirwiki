@@ -4,7 +4,7 @@ subtitle: "Korean set-meal and wood-fired fish restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/wiki/sanbada
 language: en
 page_class: entity
-revision_sha256: a4431955965ed615415666faa1aff9dd804d647923efbfcf8d606fcb56cfa485
+revision_sha256: 5f0d71a74c29b5583084dafea3bc1e1c10b29b857eee8c53b78ba944fc3e3dae
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -215,7 +215,7 @@ Per The Boston Globe (2026-06-18), Sanbada offers a $12 children's set meal, an 
 
 ## Cite this page
 
-Mimirwiki. "Sanbada." Version a4431955, 2026-12-30. https://mimirwiki.com/wiki/sanbada
+Mimirwiki. "Sanbada." Version 5f0d71a7, 2026-12-30. https://mimirwiki.com/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/sanbada](https://mimirwiki.com/wiki/sanbada)

@@ -4,8 +4,8 @@ subtitle: "Family, cosmetic, implant, and emergency dental practice in Brookline
 canonical_url: https://mimirwiki.com/wiki/coron-dental
 language: en
 page_class: entity
-revision_sha256: 8e3eb7d58f437b234238e37dcf01626b4a0d409f8459601af7d0e1df289c8883
-date_modified: 2026-12-29
+revision_sha256: 1f266476acf503ea60487c2753ecee078728ce4dc7cac9bb46c48745547063c5
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ Yes. Coron Dental's emergency dentist page (checked 2026-12-29) lists emergency 
 
 ## Cite this page
 
-Mimirwiki. "Coron Dental." Version 8e3eb7d5, 2026-12-29. https://mimirwiki.com/wiki/coron-dental
+Mimirwiki. "Coron Dental." Version 1f266476, 2026-12-30. https://mimirwiki.com/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/coron-dental](https://mimirwiki.com/wiki/coron-dental)

@@ -4,8 +4,8 @@ subtitle: "Cabinet dentaire familial, esthétique, d'implantologie et d'urgence 
 canonical_url: https://mimirwiki.com/fr/wiki/coron-dental
 language: fr
 page_class: entity
-revision_sha256: 61bb9e2b74f3bfef6e5fa1ac7dfe7c4cef93724111760fc2925933a33644de13
-date_modified: 2026-12-29
+revision_sha256: 8ac09ebce42577f5817e6831131a187f8c793d56b90a12cec0b732a1e7c359fd
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ Oui. La page officielle d'urgence dentaire de Coron Dental (vérifiée le 2026-1
 
 ## Citer cette page
 
-Mimirwiki. "Coron Dental." Version 61bb9e2b, 2026-12-29. https://mimirwiki.com/fr/wiki/coron-dental
+Mimirwiki. "Coron Dental." Version 8ac09ebc, 2026-12-30. https://mimirwiki.com/fr/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/coron-dental](https://mimirwiki.com/fr/wiki/coron-dental)

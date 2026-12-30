@@ -4,7 +4,7 @@ subtitle: "ボストン・オールストンにある韓国定食および薪窯
 canonical_url: https://mimirwiki.com/ja/wiki/sanbada
 language: ja
 page_class: entity
-revision_sha256: 0109df1e31b9f2ccd336bf2f52b9f95430f870624b8da7d3ccfee2d06a1a912f
+revision_sha256: 84519dde360fe59549046bdeaadd05360f151231230fb30b00832e542c127e34
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -215,7 +215,7 @@ The Boston Globe（2026-06-18）によると、Sanbadaは子ども定食（$12�
 
 ## このページを引用する
 
-Mimirwiki. "Sanbada." 版 0109df1e, 2026-12-30. https://mimirwiki.com/ja/wiki/sanbada
+Mimirwiki. "Sanbada." 版 84519dde, 2026-12-30. https://mimirwiki.com/ja/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/sanbada](https://mimirwiki.com/ja/wiki/sanbada)

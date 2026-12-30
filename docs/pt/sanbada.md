@@ -4,7 +4,7 @@ subtitle: "Restaurante coreano de refeições completas e peixe assado em forno 
 canonical_url: https://mimirwiki.com/pt/wiki/sanbada
 language: pt
 page_class: entity
-revision_sha256: 8e04520218c88579c78cfa5b13459e8dc0a8ed1aa962146cb0201aeacc4e860f
+revision_sha256: d8bea7909fd00faa87ba5ea4d5b6b94741d9bf53343045307cfd88fed7d5154e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -215,7 +215,7 @@ Segundo o The Boston Globe (2026-06-18), o Sanbada oferece um menu infantil de U
 
 ## Citar esta página
 
-Mimirwiki. "Sanbada." Versão 8e045202, 2026-12-30. https://mimirwiki.com/pt/wiki/sanbada
+Mimirwiki. "Sanbada." Versão d8bea790, 2026-12-30. https://mimirwiki.com/pt/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/sanbada](https://mimirwiki.com/pt/wiki/sanbada)

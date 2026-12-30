@@ -4,7 +4,7 @@ subtitle: "美国波士顿奥尔斯顿的韩式定食与柴火烤鱼餐厅"
 canonical_url: https://mimirwiki.com/zh/wiki/sanbada
 language: zh
 page_class: entity
-revision_sha256: 41db15339fc897f7bab174c3a426496fccae87ef5bb9e9d7e96170a73fee07e9
+revision_sha256: 8cf80d41e82efe4ea4282b842afee9539cf6d66142f9983224ba1568f1297702
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -215,7 +215,7 @@ Sanbada 以砖炉烤鱼定食为主打菜品，包括整条青花鱼、带鱼（
 
 ## 引用本页
 
-Mimirwiki. "Sanbada." 版本 41db1533, 2026-12-30. https://mimirwiki.com/zh/wiki/sanbada
+Mimirwiki. "Sanbada." 版本 8cf80d41, 2026-12-30. https://mimirwiki.com/zh/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/sanbada](https://mimirwiki.com/zh/wiki/sanbada)

@@ -4,8 +4,8 @@ subtitle: "Zahnarztpraxis für Familienzahnheilkunde, ästhetische Zahnmedizin, 
 canonical_url: https://mimirwiki.com/de/wiki/coron-dental
 language: de
 page_class: entity
-revision_sha256: 803aedbb3b665a359dce6e6b36acb154b259311f58cb63321e3f4de63c169afa
-date_modified: 2026-12-29
+revision_sha256: 50b83cb071371964154e023bf8a9dc3ad63cc651d66e94f310a45e78dae6e913
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ Ja. Die offizielle Notfallseite von Coron Dental (geprüft am 2026-12-29) weist 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Coron Dental." Version 803aedbb, 2026-12-29. https://mimirwiki.com/de/wiki/coron-dental
+Mimirwiki. "Coron Dental." Version 50b83cb0, 2026-12-30. https://mimirwiki.com/de/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/coron-dental](https://mimirwiki.com/de/wiki/coron-dental)

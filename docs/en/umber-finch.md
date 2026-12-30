@@ -4,10 +4,10 @@ subtitle: "Device check that Anthropic removed from Claude Desktop in December 2
 canonical_url: https://mimirwiki.com/wiki/umber-finch
 language: en
 page_class: entity
-revision_sha256: 10621692ed846466d8c7b2021a1adf73d164f817d840023d65f41507eb606b26
-date_modified: 2026-12-29
+revision_sha256: 56944e939ead60fbe4333cd90c185e5beaee7163fe9f96ef8974949a20f806f1
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 11
 alternates:
   md: https://mimirwiki.com/wiki/umber-finch.md
   txt: https://mimirwiki.com/wiki/umber-finch.txt
@@ -31,7 +31,7 @@ translations:
 
 # Umber Finch
 
-> Umber Finch was an undisclosed device check in Claude Desktop, Anthropic's app for computers. Anthropic tested it from December 15 to 27, 2026, on fewer than 10% of the Free, Pro, Max and Ultra accounts that used the app. Anthropic says the check did not read chats, documents or typed text. Version 20.3155.2 of the default Stable channel no longer contains the code. The test was meant to find accounts that were made in bulk or resold. It collected hashed device identifiers, hardware details, and security, network and region settings, and Anthropic says it is deleting that data.
+> Umber Finch was an undisclosed device check in Claude Desktop, Anthropic's app for computers. Anthropic tested it from December 15 to 27, 2026, on fewer than 10% of the Free, Pro, Max and Ultra accounts that used the app. Anthropic says the check did not read chats, documents or typed text. Version 20.3155.2 of the default Stable channel no longer contains the code. The test was meant to find accounts that were made in bulk or resold. It collected hashed device identifiers, hardware details, and security, network and region settings, and Anthropic says it is deleting that data. Anthropic also says its iOS and Android apps contained code for a similar test that is now switched off.
 
 Umber Finch was an undisclosed device check built into Claude Desktop, the computer app for Anthropic's AI assistant Claude. It read technical details about a computer to find accounts made in bulk or resold. Anthropic tested it on some personal accounts from December 15 to 27, 2026. Outside developers found it in late December, and Anthropic then switched it off and removed the code.
 
@@ -56,11 +56,11 @@ Umber Finch was an undisclosed device check built into Claude Desktop, the compu
 - **Scope:** Fewer than 10% of Free, Pro, Max and Ultra accounts on Claude Desktop [1]
 - **First versions without it:** 20.3155.2 (Stable), 20.9373.0 (Latest), 19.39161.8 (Staggered) [1]
 - **Affected versions:** 19.28495.x, 19.39161.0-7, 19.56994.x, 20.3155.0-1 (LayoutXML) [3]
-- **Status (Dec 29, 2026):** Disabled for all users; removed from updated desktop releases (as of 2026-12-29) [1]
+- **Status (Dec 30, 2026):** Disabled for all users; removed from updated desktop releases (as of 2026-12-30) [1]
 
 ## What Umber Finch was and how it ran
 
-Umber Finch was a part of the Claude Desktop app that inspected the computer it ran on. It shipped inside the app as an encrypted file named `umber-finch.bin`.[2] The file stayed locked until a user signed in and Anthropic's server sent a key and a list of checks.[2][4] BleepingComputer described it as an undocumented component that Anthropic's servers could control remotely.[5]
+Umber Finch was a part of the Claude Desktop app that inspected the computer it ran on. It shipped inside the app as an encrypted file named `umber-finch.bin`.[2] The file stayed locked until a user signed in and Anthropic's server sent a key and a list of checks.[2] BleepingComputer described it as an undocumented component that Anthropic's servers could control remotely.[5]
 
 Anthropic says it saw a rise in fake accounts that were made in bulk and resold to banned users or to people in regions it does not support.[1] The test was meant to help identify those accounts. It ran from December 15 to 27, 2026, on fewer than 10% of the Free, Pro, Max and Ultra accounts that used Claude Desktop.[1]
 
@@ -81,9 +81,11 @@ Anthropic says the test did not read chats, documents or anything users typed.[1
 | Tools | Whether certain tools were present, such as ones that disguise a device | Debuggers, virtual machines, code-injection tools |
 | User activity | Not on the list | User name, and the number of key and mouse events in five seconds (not which keys) |
 
-In that offline run, the code asked the computer 153 questions and built a report with 136 fields.[2] LiteLoaderCC says these numbers show what the code could ask, not what the app sent from real users.[2] In the one real sign-in that the project recorded, Anthropic's server asked for 26 checks.[2][4]
+In that offline run, the code asked the computer 153 questions and built a report with 136 fields.[2] LiteLoaderCC says these numbers show what the code could ask, not what the app sent from real users.[2] In the one real sign-in that the project recorded, Anthropic's server asked for 26 checks.[2]
 
 Anthropic acknowledged that the code was broader than the test required and could have reached data that it did not collect.[1][6]
+
+Security researcher Patrick Wardle examined the macOS version separately and found that the Mac payload collected 37 pieces of data.[9] Those fields included the macOS version, processor, memory, system language, time zone, and system uptime.[9]
 
 ## Versions without Umber Finch and deletion of the data
 
@@ -120,11 +122,13 @@ The affected versions are 19.28495.x, 19.39161.0 to 19.39161.7, 19.56994.x, and 
 
 ## How Umber Finch was found and how people reacted
 
-LiteLoaderCC, an unofficial project that makes a plugin tool for Claude Desktop, published a long report on Umber Finch in late December 2026.[2][4] On December 27, Anthropic engineer Addy Osmani confirmed on X that it was a test on some accounts to catch account farms and resellers.[4]
+Umber Finch became public on December 27, 2026, after a Chinese developer using the name WildVariable posted an analysis on X.[9][11] LiteLoaderCC, an unofficial project that makes a plugin tool for Claude Desktop, published a long report on Umber Finch in late December 2026.[2][4] On December 27, Anthropic engineer Addy Osmani confirmed on X that it was a test on some accounts to catch account farms and resellers.[11] Osmani later posted an apology.[4][11] He wrote, "People have every right to be upset based on the code they found, and the lack of communication from us".[11]
 
-Some security experts and users called the check spyware.[4] LiteLoaderCC wrote that its report was "not a panic piece".[4] Anthropic said it would find ways to be more transparent with users about similar tests in the future.[1]
+Reactions from security specialists and users were divided. Some experts and users called the check spyware, and some raised concerns that it may have broken European Union privacy laws.[4][9] CrowdStrike chief executive George Kurtz wrote on X, "Trust. Earned in drips. Lost in buckets".[4][10] The Next Web, citing Axios, reported that some developers and security leaders were ending their Claude subscriptions.[4]
 
-In July 2026, Anthropic removed hidden code from Claude Code that looked for signs that a user was in China, The Next Web reported.[4] Anthropic's privacy policy says that devices send details such as their type, operating system and identifiers.[7] It does not mention antivirus software, keyboards or mice.[4]
+Patrick Wardle stated that based on what he could verify on macOS, he would not classify Umber Finch as spyware in the traditional sense.[9] Wardle also said Anthropic's account-farm explanation sounded plausible.[9] LiteLoaderCC wrote that its report was "not a panic piece".[4] Anthropic said it would find ways to be more transparent with users about similar tests in the future.[1]
+
+In July 2026, Anthropic removed hidden code from Claude Code that looked for signs that a user was in China, The Next Web reported.[4] Anthropic's privacy policy says that devices send details such as their type, operating system and identifiers.[7] It does not mention antivirus software, keyboards or mice.[7]
 
 ## Frequently asked questions
 
@@ -138,7 +142,7 @@ Anthropic says no: the test did not read chats, documents or anything users type
 
 ### Which Claude accounts were included in the Umber Finch test?
 
-Anthropic says the test ran on fewer than 10% of the Free, Pro, Max and Ultra accounts that used Claude Desktop from December 15 to 27, 2026. Team, Enterprise and API accounts and Claude Code in the terminal were not included. A personal account on a work computer could have been. [1]
+Anthropic says the test ran on fewer than 10% of the Free, Pro, Max and Ultra accounts that used Claude Desktop from December 15 to 27, 2026. Team, Enterprise and API accounts and Claude Code in the terminal were not included. A personal account on a work computer could have been. The code was present in both the macOS and Windows desktop apps. [1][9]
 
 ### Which version of Claude Desktop no longer has Umber Finch?
 
@@ -157,9 +161,9 @@ Anthropic says it is deleting the data, except where the law requires it to keep
 - Umber Finch was an undisclosed device check that Anthropic ran in Claude Desktop from December 15 to 27, 2026. [1][2]
 - Anthropic says the Umber Finch test reached fewer than 10% of the Free, Pro, Max and Ultra accounts that used Claude Desktop. [1]
 - Anthropic says the Umber Finch test did not read chats, documents or anything users typed. [1]
-- The Umber Finch test did not run on Team, Enterprise or API accounts, according to Anthropic. [1]
 - The first Stable version of Claude Desktop without the Umber Finch code is 20.3155.2. [1][2]
 - In an offline run by LiteLoaderCC, the Umber Finch code asked a Windows computer 153 questions and built a report with 136 fields. [2][4]
+- Security researcher Patrick Wardle found that the macOS version of Umber Finch collected 37 pieces of data. [9]
 - Anthropic acknowledged that the Umber Finch code was broader than the test required. [1][6]
 - Anthropic says it is deleting the data collected by Umber Finch, except where the law requires it to keep some. [1]
 
@@ -167,23 +171,27 @@ Anthropic says it is deleting the data, except where the law requires it to keep
 
 - 2026-12-15: Anthropic starts the Umber Finch test in Claude Desktop. [1]
 - 2026-12-25: LiteLoaderCC records the traffic between Claude Desktop and Anthropic's server after a sign-in. [2]
-- 2026-12-27: The test ends, and Anthropic engineer Addy Osmani confirms on X that it was a test. [1][4]
+- 2026-12-27: The test ends, and Anthropic engineer Addy Osmani confirms on X that it was a test. [1][11]
 - 2026-12-28: Claude Desktop 20.3155.2 and 19.39161.8 come out without the Umber Finch code. [2][4]
+- 2026-12-29: Anthropic lists what the test collected and says its iOS and Android apps had code for a similar test. [1][9]
 
 ## Sources
 
-1. Removing a fraud prevention test from Claude | Claude Help Center. Anthropic. https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude (checked 2026-12-29; tier 3: official site)
+1. Removing a fraud prevention test from Claude | Claude Help Center. Anthropic. https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude (checked 2026-12-30; tier 3: official site)
 2. claude-risk-control-report/README.en.md at main · LiteLoaderCC/claude-risk-control-report · GitHub. LiteLoaderCC. published 2026-12-28. https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md (checked 2026-12-29; tier 3: official site)
 3. GitHub - LayoutXML/Umber-Finch-check: Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed · GitHub. LayoutXML. https://github.com/LayoutXML/Umber-Finch-check (checked 2026-12-29; tier 3: official site)
-4. Anthropic removes a hidden Claude check that scanned some computers. The Next Web. published 2026-12-28. https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic (checked 2026-12-29; tier 2: academic or news)
+4. Anthropic's Osmani apologises for hidden check on Claude users' devices. The Next Web. published 2026-12-28. https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic (checked 2026-12-30; tier 2: academic or news)
 5. Anthropic removes Claude app system scanner after privacy backlash. BleepingComputer. published 2026-12-28. https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/ (checked 2026-12-29; tier 2: academic or news)
 6. Anthropic Disables Claude Fraud-Prevention Test After Privacy Concerns - BW Businessworld. BW Businessworld. published 2026-12-29. https://www.businessworld.in/article/anthropic-disables-claude-fraud-prevention-test-after-privacy-concerns-640440 (checked 2026-12-29; tier 2: academic or news)
 7. Privacy Policy \ Anthropic. Anthropic. published 2026-12-10. https://www.anthropic.com/legal/privacy (checked 2026-12-29; tier 3: official site)
 8. Install Claude Desktop | Claude Help Center. Anthropic. https://support.claude.com/en/articles/10065433-install-claude-desktop (checked 2026-12-29; tier 3: official site)
+9. Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code. The Hacker News. published 2026-12-29. https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html (checked 2026-12-30; tier 2: academic or news)
+10. Anthropic ends Claude Desktop fraud test after privacy backlash. CNBC. published 2026-12-29. https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html (checked 2026-12-30; tier 2: academic or news)
+11. Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash. Engadget. published 2026-12-29. https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/ (checked 2026-12-30; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Umber Finch." Version 10621692, 2026-12-29. https://mimirwiki.com/wiki/umber-finch
+Mimirwiki. "Umber Finch." Version 56944e93, 2026-12-30. https://mimirwiki.com/wiki/umber-finch
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/umber-finch](https://mimirwiki.com/wiki/umber-finch)

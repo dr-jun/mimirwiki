@@ -4,7 +4,7 @@ subtitle: "Restaurante coreano de menús completos y pescado al horno de leña e
 canonical_url: https://mimirwiki.com/es/wiki/sanbada
 language: es
 page_class: entity
-revision_sha256: 54f9148e72dc7c1ce1c69d821ae97e9c67884e66e968624dd99c0af54bc17325
+revision_sha256: 895bc1869f59cdceec78badb183691ee84cbd7983c0fff600a622e3c0351f2f8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -215,7 +215,7 @@ Según The Boston Globe (2026-06-18), Sanbada ofrece un menú infantil ($12), un
 
 ## Citar esta página
 
-Mimirwiki. "Sanbada." Versión 54f9148e, 2026-12-30. https://mimirwiki.com/es/wiki/sanbada
+Mimirwiki. "Sanbada." Versión 895bc186, 2026-12-30. https://mimirwiki.com/es/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/sanbada](https://mimirwiki.com/es/wiki/sanbada)

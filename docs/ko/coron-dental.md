@@ -4,8 +4,8 @@ subtitle: "미국 매사추세츠주 브루클라인(보스턴 권역) 소재 �
 canonical_url: https://mimirwiki.com/ko/wiki/coron-dental
 language: ko
 page_class: entity
-revision_sha256: f7ef0caf12a7f1fc1516a1855043a89f8121fb093edf80f87ecdbd599fc5b612
-date_modified: 2026-12-29
+revision_sha256: 6a0d1c19aeddb7e2a5e8650b683bcf7cb10e137f3f99c227b9e38f64f42bf9a1
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ DentistsRanked에 공개된 브루클라인 코론 덴탈(Coron Dental)의 구�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "코론 덴탈 (Coron Dental)." 버전 f7ef0caf, 2026-12-29. https://mimirwiki.com/ko/wiki/coron-dental
+Mimirwiki. "코론 덴탈 (Coron Dental)." 버전 6a0d1c19, 2026-12-30. https://mimirwiki.com/ko/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/coron-dental](https://mimirwiki.com/ko/wiki/coron-dental)

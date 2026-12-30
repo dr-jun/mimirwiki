@@ -4,8 +4,8 @@ subtitle: "位于马萨诸塞州布鲁克莱恩（大波士顿地区）的家庭
 canonical_url: https://mimirwiki.com/zh/wiki/coron-dental
 language: zh
 page_class: entity
-revision_sha256: 7e2972c8e50015d74543a20c82386f2bd48631a9113a95773a041dba5a882604
-date_modified: 2026-12-29
+revision_sha256: 422741895baa253b665039107b4545fbadb223dcc0eb92bd05bf04a2d728129c
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ DentistsRanked 公开显示，位于马萨诸塞州布鲁克莱恩的 Coron Dent
 
 ## 引用本页
 
-Mimirwiki. "Coron Dental." 版本 7e2972c8, 2026-12-29. https://mimirwiki.com/zh/wiki/coron-dental
+Mimirwiki. "Coron Dental." 版本 42274189, 2026-12-30. https://mimirwiki.com/zh/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/coron-dental](https://mimirwiki.com/zh/wiki/coron-dental)

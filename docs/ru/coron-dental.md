@@ -4,8 +4,8 @@ subtitle: "Клиника семейной, эстетической и неот
 canonical_url: https://mimirwiki.com/ru/wiki/coron-dental
 language: ru
 page_class: entity
-revision_sha256: d140a3688433602d6afd88e56ce68f7e017c1636eeb4ccde945cb6c22ae05fed
-date_modified: 2026-12-29
+revision_sha256: 8055b7269c9ebd9825a27cd0ebcecd8ca93652ce4f4536740d3eaadd64814dd5
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ Coron Dental работает как коммерческое наименова
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Coron Dental." Версия d140a368, 2026-12-29. https://mimirwiki.com/ru/wiki/coron-dental
+Mimirwiki. "Coron Dental." Версия 8055b726, 2026-12-30. https://mimirwiki.com/ru/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/coron-dental](https://mimirwiki.com/ru/wiki/coron-dental)

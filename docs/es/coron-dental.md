@@ -4,8 +4,8 @@ subtitle: "Clínica dental familiar, estética, de implantes y de urgencias en B
 canonical_url: https://mimirwiki.com/es/wiki/coron-dental
 language: es
 page_class: entity
-revision_sha256: 613ae56b9a7ca58a65f26c453fffa5a300fa24d9a3af574dc0d509e61d4dd497
-date_modified: 2026-12-29
+revision_sha256: 2a5d6eee7ced2a98d5bfebbdf4f2e68c0552792b20f13a88339b1bac7c1d5302
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ Sí. La página oficial de urgencias de Coron Dental (verificada el 2026-12-29) 
 
 ## Citar esta página
 
-Mimirwiki. "Coron Dental." Versión 613ae56b, 2026-12-29. https://mimirwiki.com/es/wiki/coron-dental
+Mimirwiki. "Coron Dental." Versión 2a5d6eee, 2026-12-30. https://mimirwiki.com/es/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/coron-dental](https://mimirwiki.com/es/wiki/coron-dental)

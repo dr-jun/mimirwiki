@@ -4,8 +4,8 @@ subtitle: "マサチューセッツ州ブルックライン（グレーター・
 canonical_url: https://mimirwiki.com/ja/wiki/coron-dental
 language: ja
 page_class: entity
-revision_sha256: 79e99e61e238b56f2fe6a648aab69d0c5f2c94dd6e3d06dcd58d574c651f0bff
-date_modified: 2026-12-29
+revision_sha256: 9930546f3dc56e6055ca6f7e08cdd1e0d4c73847fe581ff34d516ceed8fd6cac
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ DentistsRankedに掲載されているマサチューセッツ州ブルックラ
 
 ## このページを引用する
 
-Mimirwiki. "Coron Dental." 版 79e99e61, 2026-12-29. https://mimirwiki.com/ja/wiki/coron-dental
+Mimirwiki. "Coron Dental." 版 9930546f, 2026-12-30. https://mimirwiki.com/ja/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/coron-dental](https://mimirwiki.com/ja/wiki/coron-dental)

@@ -4,8 +4,8 @@ subtitle: "عيادة طب أسنان الأسرة والتجميل والزرا
 canonical_url: https://mimirwiki.com/ar/wiki/coron-dental
 language: ar
 page_class: entity
-revision_sha256: e00151506a3e3752b559f943ab667b1d68661a068ba6701fa1860a5aac1f0c38
-date_modified: 2026-12-29
+revision_sha256: 737f237a99c5d2aa691af4ce0defdda2c814fd03258d5701781d26c4f4b42b99
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Coron Dental." الإصدار e0015150, 2026-12-29. https://mimirwiki.com/ar/wiki/coron-dental
+Mimirwiki. "Coron Dental." الإصدار 737f237a, 2026-12-30. https://mimirwiki.com/ar/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/coron-dental](https://mimirwiki.com/ar/wiki/coron-dental)

@@ -4,8 +4,8 @@ subtitle: "ब्रूकलाइन, मैसाचुसेट्स (ग�
 canonical_url: https://mimirwiki.com/hi/wiki/coron-dental
 language: hi
 page_class: entity
-revision_sha256: 255602939bf49443ac4f26642fe50d5501a2ce73adeeb1960012d7372bc17837
-date_modified: 2026-12-29
+revision_sha256: 2313cd038819524269b8f6dda5b2638abbe5b8018fd8392b9b2d80b39989600f
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
 alternates:
@@ -198,7 +198,7 @@ DentistsRanked पर ब्रुकलाइन, मैसाचुसेट�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Coron Dental." संस्करण 25560293, 2026-12-29. https://mimirwiki.com/hi/wiki/coron-dental
+Mimirwiki. "Coron Dental." संस्करण 2313cd03, 2026-12-30. https://mimirwiki.com/hi/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/coron-dental](https://mimirwiki.com/hi/wiki/coron-dental)

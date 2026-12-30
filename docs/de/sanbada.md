@@ -4,7 +4,7 @@ subtitle: "Koreanisches Menü- und Holzofenfisch-Restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/de/wiki/sanbada
 language: de
 page_class: entity
-revision_sha256: 45e48261ac23658001034b174ab2d896787d7b0c7f6fbf1f9810af22bad4743d
+revision_sha256: 33c4044cb9b6ba9872874b68c36777c02e211a5a54d93dbd886a1bffad4820c2
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -215,7 +215,7 @@ Laut The Boston Globe (2026-06-18) bietet Sanbada ein Kindermenü für $12, eine
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Sanbada." Version 45e48261, 2026-12-30. https://mimirwiki.com/de/wiki/sanbada
+Mimirwiki. "Sanbada." Version 33c4044c, 2026-12-30. https://mimirwiki.com/de/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/sanbada](https://mimirwiki.com/de/wiki/sanbada)
