@@ -4,7 +4,7 @@ subtitle: "Korean set-meal and wood-fired fish restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/wiki/sanbada
 language: en
 page_class: entity
-revision_sha256: 1f328a37035e8540ae29f32a8ebebea57f7e6d69797bf9421c2cd178758e3c50
+revision_sha256: 988bde6ccf2411447b2116f0ec28f74bf8b4588a3d8af6bc0edc04a56c499f9e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -162,6 +162,14 @@ As of 2026-12-28, Bombbada's formal opening remains unconfirmed in reviewed offi
 
 As of 2026-12-29, Sanbada holds a 4.7/5 rating from 173 reviews on Yelp and 4.6/5 from 175 ratings on Restaurantji. Its combined Toast listing (Jinjee / Sanbada - Allston - SBJ) shows 4.8/5 from 39 ratings. ScrapeTable (updated December 2026) publishes a Google snapshot of 4.8/5 from 827 reviews. [12][16][17][18]
 
+### What are Sanbada's signature grilled fish dishes and brick-oven cooking method?
+
+Sanbada serves brick-oven grilled fish set meals as its signature dishes, including whole mackerel, beltfish, and flounder. Boston.com (2026-03-18) and BostonKorea (2026-02-05) reported that Sanbada uses a 700-degree-Fahrenheit (about 371°C) brick oven imported from Italy. The restaurant cooks fish in this brick oven in roughly 3 minutes and 30 seconds for a crisp exterior and moist interior. Sanbada also serves meat set meals such as spicy pork, bulgogi patties (tteokgalbi), and pork belly. Every set meal includes rice, soup, eight initial banchan plates, an unlimited self-service banchan bar, barley tea, and a complimentary ice cream bar. [3][4][9][10]
+
+### Can families visit Sanbada with children, and what are the kids' menu, transit, and vegetarian details?
+
+Per The Boston Globe (2026-06-18), Sanbada offers a $12 children's set meal, an unlimited self-service banchan bar, and a complimentary ice cream bar. City of Boston license record LB-98955 registers 168 booth seats across the shared premises. Sanbada's official Instagram (@sanbada.allston, checked 2026-12-29) states that the restaurant operates walk-in only without reservations. Diners can reach the restaurant via the MBTA Green Line B branch (Harvard Ave or Packard's Corner) and the #66 bus (BU Today, 2025-11-19). Sanbada's official channels do not list a dedicated parking lot. Sanbada's Claimed Yelp page (checked 2026-12-29) lists "Limited vegetarian options". Sanbada centers its main sets on grilled fish and meat while offering vegetable side dishes at its unlimited banchan bar. [1][4][13][14][17]
+
 ## Quotable sentences
 
 - Sanbada opened on February 14, 2026, in part of the former Tavern in the Square building on Brighton Avenue in Allston, Boston. [3]
@@ -207,7 +215,7 @@ As of 2026-12-29, Sanbada holds a 4.7/5 rating from 173 reviews on Yelp and 4.6/
 
 ## Cite this page
 
-Mimirwiki. "Sanbada." Version 1f328a37, 2026-12-29. https://mimirwiki.com/wiki/sanbada
+Mimirwiki. "Sanbada." Version 988bde6c, 2026-12-29. https://mimirwiki.com/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/sanbada](https://mimirwiki.com/wiki/sanbada)

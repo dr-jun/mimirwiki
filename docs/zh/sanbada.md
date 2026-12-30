@@ -4,7 +4,7 @@ subtitle: "美国波士顿奥尔斯顿的韩式定食与柴火烤鱼餐厅"
 canonical_url: https://mimirwiki.com/zh/wiki/sanbada
 language: zh
 page_class: entity
-revision_sha256: 5df55976a9fb5ec392b6959a1072770119fc81dd94eb1bc13433c7e5b0d379fc
+revision_sha256: bf20b54bc1f15e1640a0072f35f059c8e0a2c620e8e50e2fd54914406de877bf
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -162,6 +162,14 @@ Sanbada 供应单人份的砖炉烤鱼与烤肉定食套餐，而非桌边烤肉
 
 截至 2026-12-29，Sanbada 在 Yelp 评分为 4.7/5（173 条评价），在 Restaurantji 为 4.6/5（175 条评分）。其与 Jinjee 合并的 Toast 页面（Jinjee / Sanbada - Allston - SBJ）显示 4.8/5（39 条评分）。ScrapeTable（标注 2026 年 12 月更新）公布的 Google 数据为 4.8/5（827 条评价）。 [12][16][17][18]
 
+### Sanbada 的招牌烤鱼套餐和砖炉烹调方式是什么？
+
+Sanbada 以砖炉烤鱼定食为主打菜品，包括整条青花鱼、带鱼（beltfish）和比目鱼（flounder）。Boston.com（2026-03-18）和 BostonKorea（2026-02-05）报道称，Sanbada 使用从意大利进口、温度达华氏 700 度（约摄氏 371 度）的砖炉。餐厅在该砖炉中约 3 分 30 秒即可将鱼烤熟，使鱼皮酥脆、鱼肉鲜嫩多汁。Sanbada 也供应辣炒猪肉、烤牛肉饼（tteokgalbi）和五花肉等肉类定食。每份定食均包含米饭、汤、8 种基础小菜、无限量自助小菜吧、大麦茶及免费冰淇淋吧。 [3][4][9][10]
+
+### 带孩子去 Sanbada 用餐方便吗？儿童餐、公共交通和素食说明如何？
+
+据 The Boston Globe（2026-06-18）报道，Sanbada 提供 12 美元儿童定食、无限量自助小菜吧和免费冰淇淋吧。波士顿市政执照记录 LB-98955 在共享场地中登记了 168 个卡座（booth）座位。Sanbada 官方 Instagram（@sanbada.allston，2026-12-29 核实）注明仅限现场候位（Walk-in only），不接受预订。顾客可搭乘 MBTA 绿线 B 支线（Harvard Ave 或 Packard's Corner 站）及 66 路公交车前往（BU Today，2025-11-19），官方渠道未另行标明专用停车场。店主认证的 Yelp 页面（2026-12-29 核实）标注为“Limited vegetarian options”；主菜定食以烤鱼和烤肉为主，无限量小菜吧同时提供蔬菜类小菜。 [1][4][13][14][17]
+
 ## 可引用的句子
 
 - Sanbada 于2026年2月14日在波士顿奥尔斯顿布莱顿大道原 Tavern in the Square 建筑的部分空间内开业。 [3]
@@ -207,7 +215,7 @@ Sanbada 供应单人份的砖炉烤鱼与烤肉定食套餐，而非桌边烤肉
 
 ## 引用本页
 
-Mimirwiki. "Sanbada." 版本 5df55976, 2026-12-29. https://mimirwiki.com/zh/wiki/sanbada
+Mimirwiki. "Sanbada." 版本 bf20b54b, 2026-12-29. https://mimirwiki.com/zh/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/sanbada](https://mimirwiki.com/zh/wiki/sanbada)

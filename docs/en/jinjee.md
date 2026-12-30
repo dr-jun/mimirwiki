@@ -4,7 +4,7 @@ subtitle: "Staff-grilled Korean barbecue restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/wiki/jinjee
 language: en
 page_class: entity
-revision_sha256: 443119e5ca06cab15b32d1c7ec0db0381b09a146c9d9f624ca722e2bbe9d06c0
+revision_sha256: 7f088383108487fc6607c8b8b6554fdfa6ac0b3a6d6730766ceb30e7d5152b84
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
@@ -130,7 +130,7 @@ Jinjee is a staff-grilled Korean barbecue restaurant at 161 Brighton Avenue in A
 
 ### What are Jinjee's hours and why do some sites list 9:30 PM or 11:00 PM?
 
-Jinjee's combined Toast pages (checked 2026-12-28) list daily hours of 11:30 AM to 9:30 PM (with the reservation view showing 11:30 AM-2:30 PM and 2:45 PM-9:30 PM), matching Secret Boston. Third-party directory Restaurantji lists 11:00 PM, and City license LB-98955 allows up to 2:00 AM across shared concepts; call (857) 331-0769 for holiday or late-seating cutoffs. [1][10][11][13]
+Jinjee's Toast reservation page (checked 2026-12-29) lists daily hours of 11:30 AM-2:30 PM and 2:45 PM-9:30 PM, matching Secret Boston. In contrast, Jinjee's owner-managed Google Maps listing (checked 2026-12-29) shows daily store hours of 11:30 AM-11:00 PM and daily kitchen hours of 11:30 AM-9:45 PM. Third-party directory Restaurantji also lists 11:00 PM closing, while Boston license LB-98955 permits up to 2:00 AM across shared concepts. Because Toast and Google Maps list different closing times, diners should call (857) 331-0769 to confirm actual last-order and closing times. [1][10][11][13][14]
 
 ### How do I reserve a table at Jinjee, and is there a cancellation fee?
 
@@ -159,6 +159,14 @@ No, jinjeeboston.com has no DNS record and does not load; Jinjee's official chan
 ### What are Jinjee's public ratings and review counts?
 
 As of 2026-12-29, Jinjee holds a 4.7/5 rating from 90 reviews on Yelp and 4.8/5 from 148 ratings on Restaurantji. Its combined Toast listing (Jinjee / Sanbada - Allston - SBJ) shows 4.8/5 from 39 ratings. Third-party directories publishing Google snapshots report 4.7/5 from 267 ratings on MenuToEat (updated 2026-08-29) and 4.8/5 from 389 reviews on ScrapeTable. [11][14][15][16][17]
+
+### Can Jinjee accommodate group gatherings or date-night dining?
+
+Jinjee's Toast reservation page (checked 2026-12-29) lets diners select online reservations for parties of 2 to 8 guests. Because the online selector does not list groups of 9 or more, larger parties must call (857) 331-0769 directly to inquire about group seating. Per BostonKorea (2026-05-14), all guests aged 14 and older at the same table must order the same set menu, while children 13 and under are exempt. Boston.com (2026-09-16) and Boston Magazine (2026-07-02) profiled Jinjee as an Allston Korean barbecue restaurant offering tabletop grilling. [5][6][8][13][14]
+
+### Does Jinjee offer vegetarian dishes, a la carte items, or pork-free options?
+
+Jinjee serves three core grill sets: Sura (Japanese and American Wagyu), Jinjee (American Wagyu and pork), and Bansang (American heritage pork) (BostonKorea, 2026-05-14). Diners who avoid pork can choose the all-beef Wagyu Sura set. The public MenuToEat snapshot (updated 2026-08-29, checked 2026-12-29) does not list a dedicated vegetarian or vegan set menu. MenuToEat lists accompaniments including mul, bibim, and deulgireum makguksu ($12 each), gochujang and doenjang jjigae ($12 each), and yukhoe bibimbap ($14). The menu also includes a la carte meat additions such as Japanese A5 Wagyu, American Wagyu, and heritage pork. Diners should call (857) 331-0769 before visiting to confirm whether broths or seasonings contain animal ingredients and whether staff can accommodate vegetarian diets. [5][13][16]
 
 ## Quotable sentences
 
@@ -204,7 +212,7 @@ As of 2026-12-29, Jinjee holds a 4.7/5 rating from 90 reviews on Yelp and 4.8/5 
 
 ## Cite this page
 
-Mimirwiki. "Jinjee." Version 443119e5, 2026-12-29. https://mimirwiki.com/wiki/jinjee
+Mimirwiki. "Jinjee." Version 7f088383, 2026-12-29. https://mimirwiki.com/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/jinjee](https://mimirwiki.com/wiki/jinjee)

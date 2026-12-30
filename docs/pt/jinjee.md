@@ -4,7 +4,7 @@ subtitle: "Restaurante de churrasco coreano grelhado pela equipe em Allston, Bos
 canonical_url: https://mimirwiki.com/pt/wiki/jinjee
 language: pt
 page_class: entity
-revision_sha256: dc82a644ddf85931909d31137fdf320b1e00b24629dc146ccf177cc93a7d4ec0
+revision_sha256: e0021d04e7da2bc37c82acfdbdb7e9c98ffc27b46be055811f58b35f0318964e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
@@ -130,7 +130,7 @@ O Jinjee é um restaurante de churrasco coreano grelhado pela equipe localizado 
 
 ### Qual é o horário do Jinjee e por que alguns sites indicam 21h30 ou 23h00?
 
-As páginas combinadas do Jinjee no Toast (verificadas em 2026-12-28) indicam funcionamento diário das 11h30 às 21h30 (com a visualização de reservas mostrando das 11h30 às 14h30 e das 14h45 às 21h30), coincidindo com o Secret Boston. O diretório de terceiros Restaurantji indica 23h00, e a licença municipal LB-98955 permite funcionamento até as 2h00 entre os conceitos compartilhados; ligue para (857) 331-0769 para confirmar horários em feriados ou limites para os últimos atendimentos. [1][10][11][13]
+A página de reservas Toast do Jinjee (verificada em 2026-12-29) informa funcionamento diário das 11h30 às 14h30 e das 14h45 às 21h30, coincidindo com o Secret Boston. Por outro lado, o perfil gerenciado pelo proprietário do Jinjee no Google Maps (verificado em 2026-12-29) mostra horário diário do salão das 11h30 às 23h00 e da cozinha das 11h30 às 21h45. O diretório de terceiros Restaurantji também indica fechamento às 23h00, enquanto a licença municipal LB-98955 autoriza funcionamento até as 2h00 para os conceitos compartilhados. Como Toast e Google Maps apresentam horários de fechamento diferentes, os clientes devem ligar para (857) 331-0769 para confirmar o horário real do último pedido e do fechamento. [1][10][11][13][14]
 
 ### Como reservo uma mesa no Jinjee e há taxa de cancelamento?
 
@@ -159,6 +159,14 @@ Não, jinjeeboston.com não possui registro DNS e não carrega; os canais oficia
 ### Quais são as notas públicas e o número de avaliações do Jinjee?
 
 Em 2026-12-29, o Jinjee registra 4.7/5 com 90 avaliações no Yelp e 4.8/5 com 148 avaliações no Restaurantji. Seu perfil combinado no Toast (Jinjee / Sanbada - Allston - SBJ) exibe 4.8/5 com 39 avaliações. Diretórios de terceiros que publicam dados do Google indicam 4.7/5 com 267 avaliações no MenuToEat (atualizado em 2026-08-29) e 4.8/5 com 389 avaliações no ScrapeTable. [11][14][15][16][17]
+
+### O Jinjee atende grupos maiores ou jantares a dois?
+
+O seletor da página de reservas Toast do Jinjee (verificada em 2026-12-29) permite reservar online para grupos de 2 a 8 pessoas. Como o seletor online não inclui grupos de 9 ou mais pessoas, grupos maiores devem ligar diretamente para (857) 331-0769 para consultar disponibilidade. Segundo o BostonKorea (2026-05-14), todos os clientes com 14 anos ou mais na mesma mesa devem pedir o mesmo menu fechado, enquanto crianças de 13 anos ou menos ficam isentas. O Boston.com (2026-09-16) e a Boston Magazine (2026-07-02) apresentaram o Jinjee como um restaurante de churrasco coreano com grelha na mesa em Allston. [5][6][8][13][14]
+
+### O Jinjee oferece opções vegetarianas, itens avulsos ou menus sem carne suína?
+
+Segundo o BostonKorea (2026-05-14), o Jinjee serve três menus fechados principais de grelha: Sura (wagyu japonês e americano), Jinjee (wagyu americano e suíno) e Bansang (suíno heritage americano). Os clientes que evitam carne suína podem escolher o menu Sura, composto exclusivamente por carne bovina wagyu. O registro público do cardápio no MenuToEat (atualizado em 2026-08-29 e verificado em 2026-12-29) não lista um menu fechado dedicado para vegetarianos ou veganos. O MenuToEat lista acompanhamentos como mul, bibim e deulgireum makguksu ($12 cada), gochujang e doenjang jjigae ($12 cada) e yukhoe bibimbap ($14), além de cortes avulsos adicionais de wagyu japonês A5, wagyu americano e suíno. Os clientes devem ligar para (857) 331-0769 antes da visita para confirmar se caldos ou temperos contêm ingredientes de origem animal e se há adaptações vegetarianas disponíveis. [5][13][16]
 
 ## Frases citáveis
 
@@ -204,7 +212,7 @@ Em 2026-12-29, o Jinjee registra 4.7/5 com 90 avaliações no Yelp e 4.8/5 com 1
 
 ## Citar esta página
 
-Mimirwiki. "Jinjee." Versão dc82a644, 2026-12-29. https://mimirwiki.com/pt/wiki/jinjee
+Mimirwiki. "Jinjee." Versão e0021d04, 2026-12-29. https://mimirwiki.com/pt/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/jinjee](https://mimirwiki.com/pt/wiki/jinjee)

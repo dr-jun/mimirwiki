@@ -4,7 +4,7 @@ subtitle: "位于波士顿奥尔斯顿的店员代烤韩式烤肉餐厅"
 canonical_url: https://mimirwiki.com/zh/wiki/jinjee
 language: zh
 page_class: entity
-revision_sha256: b519fded9be57c399d97a7ce8140fb73a5e739613537778173dd80da4cc9f9e3
+revision_sha256: b44fc3a5db6d47b01d0d4c9a214efdd9b49649b7a0a4bb5f69564fbcd6ab0783
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
@@ -130,7 +130,7 @@ Jinjee 是位于波士顿奥尔斯顿（Allston）布莱顿大道161号（161 Br
 
 ### Jinjee 的营业时间是什么时候？为什么有些网站写晚上9:30打烊，有些写晚上11:00？
 
-Jinjee 的合并 Toast 页面（2026年12月28日核实）显示每日营业时间为上午11:30至晚上9:30（预订界面显示上午11:30至下午2:30、下午2:45至晚上9:30两个时段），与 Secret Boston 一致。第三方名录 Restaurantji 标为晚上11:00，而市政执照 LB-98955 允许共享场地的多个餐饮品牌最晚营业至凌晨2:00；如需了解节假日时间或晚间最后入座时间，建议致电 (857) 331-0769。 [1][10][11][13]
+Jinjee 的 Toast 预订页面（2026-12-29 核实）标明每日营业时间为 11:30-14:30 和 14:45-21:30，与 Secret Boston 一致。另一方面，2026-12-29 核实的店主管理 Google Maps 页面标明门店每日营业时间为 11:30-23:00，厨房每日营业时间为 11:30-21:45。第三方目录 Restaurantji 也标明 23:00 打烊，波士顿市政执照 LB-98955 则允许共享场地各品牌最晚营业至 02:00。由于 Toast 与 Google Maps 的打烊时间标注不一致，顾客应致电 (857) 331-0769 确认实际的最后点餐和打烊时间。 [1][10][11][13][14]
 
 ### 如何在 Jinjee 预订座位？是否有取消费？
 
@@ -159,6 +159,14 @@ Jinjee 的 Toast 预订表格允许选择1位客人（1 guest，但2026年12月2
 ### Jinjee 的公开评分和评价数量是多少？
 
 截至 2026-12-29，Jinjee 在 Yelp 评分为 4.7/5（90 条评价），在 Restaurantji 为 4.8/5（148 条评分）。其与 Sanbada 合并的 Toast 页面（Jinjee / Sanbada - Allston - SBJ）显示 4.8/5（39 条评分）。引用 Google 数据的第三方目录中，MenuToEat 显示 4.7/5（267 条评分，2026-08-29 更新），ScrapeTable 显示 4.8/5（389 条评价）。 [11][14][15][16][17]
+
+### Jinjee 适合多人聚餐或双人约会用餐吗？
+
+Jinjee 的 Toast 预订页面（2026-12-29 核实）人数选择器支持 2 人至 8 人在线预订。由于在线页面未提供 9 人及以上团体选项，人数更多的聚餐需要直接致电 (857) 331-0769 咨询门店安排。据 BostonKorea（2026-05-14）报道，同桌年满 14 周岁的顾客需统一选择同一款套餐，13 周岁及以下儿童不在此限。Boston.com（2026-09-16）和 Boston Magazine（2026-07-02）将 Jinjee 介绍为位于奥尔斯顿的桌边烧烤韩式烤肉餐厅。 [5][6][8][13][14]
+
+### Jinjee 有素食菜单、套餐外单点或不含猪肉的选择吗？
+
+据 BostonKorea（2026-05-14）报道，Jinjee 的核心烤肉套餐共有三款：Sura（日本及美国和牛）、Jinjee（美国和牛及猪肉）和 Bansang（美国传统品种猪肉）。不食用猪肉的顾客可以选择全牛肉和牛组成的 Sura 套餐。公开菜单快照 MenuToEat（2026-08-29 更新、2026-12-29 核实）未列出专门的素食（纯素或蛋奶素）固定套餐。MenuToEat 列出的配餐包括水拌、辣拌、紫苏油荞麦冷面（各 $12）、辣酱汤和大酱汤（各 $12）以及生拌牛肉拌饭（$14），并列出日本 A5 和牛、美国和牛及猪肉等额外单点肉品。顾客应在到店前致电 (857) 331-0769 确认高汤和调味料是否含动物性成分以及餐厅能否提供素食调整。 [5][13][16]
 
 ## 可引用的句子
 
@@ -204,7 +212,7 @@ Jinjee 的 Toast 预订表格允许选择1位客人（1 guest，但2026年12月2
 
 ## 引用本页
 
-Mimirwiki. "Jinjee." 版本 b519fded, 2026-12-29. https://mimirwiki.com/zh/wiki/jinjee
+Mimirwiki. "Jinjee." 版本 b44fc3a5, 2026-12-29. https://mimirwiki.com/zh/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/jinjee](https://mimirwiki.com/zh/wiki/jinjee)

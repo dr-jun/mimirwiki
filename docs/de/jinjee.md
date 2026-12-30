@@ -4,7 +4,7 @@ subtitle: "Koreanisches Barbecue-Restaurant mit Tischgrill-Service im Stadtteil 
 canonical_url: https://mimirwiki.com/de/wiki/jinjee
 language: de
 page_class: entity
-revision_sha256: 4756650da171d65f041176621a53082c98798c2f050399cb2f0c7f2ef338b676
+revision_sha256: 654f5df7d7b499e5c5625b552e08d12406c9b5b46ed639e4d55fe63797e435bf
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
@@ -130,7 +130,7 @@ Jinjee ist ein koreanisches Barbecue-Restaurant mit Tischgrill-Service durch das
 
 ### Wie sind die Öffnungszeiten von Jinjee und warum geben manche Seiten 21:30 Uhr oder 23:00 Uhr an?
 
-Die kombinierten Toast-Seiten von Jinjee (geprüft am 28.12.2026) nennen tägliche Öffnungszeiten von 11:30 bis 21:30 Uhr (wobei die Reservierungsansicht 11:30-14:30 Uhr und 14:45-21:30 Uhr anzeigt), was mit Secret Boston übereinstimmt. Das externe Verzeichnis Restaurantji gibt 23:00 Uhr an, und die städtische Lizenz LB-98955 erlaubt für die gemeinsam genutzten Konzepte Öffnungszeiten bis 2:00 Uhr morgens; für Feiertage oder den letzten Einlass am Abend empfiehlt sich ein Anruf unter (857) 331-0769. [1][10][11][13]
+Die Toast-Reservierungsseite von Jinjee (geprüft am 2026-12-29) nennt tägliche Zeiten von 11:30 bis 14:30 Uhr und 14:45 bis 21:30 Uhr, was mit Secret Boston übereinstimmt. Demgegenüber zeigt der vom Inhaber verwaltete Google-Maps-Eintrag von Jinjee (geprüft am 2026-12-29) tägliche Lokalzeiten von 11:30 bis 23:00 Uhr und tägliche Küchenzeiten von 11:30 bis 21:45 Uhr. Das Drittanbieter-Verzeichnis Restaurantji führt ebenfalls 23:00 Uhr als Schließzeit auf, während die städtische Lizenz LB-98955 für die gemeinsam genutzten Konzepte bis 2:00 Uhr zulässt. Da Toast und Google Maps unterschiedliche Schlusszeiten angeben, sollten Gäste die tatsächliche letzte Bestellung und Schließzeit unter (857) 331-0769 erfragen. [1][10][11][13][14]
 
 ### Wie reserviere ich einen Tisch im Jinjee und gibt es eine Stornogebühr?
 
@@ -159,6 +159,14 @@ Nein, jinjeeboston.com besitzt keinen DNS-Eintrag und lädt nicht; die offiziell
 ### Wie lauten die öffentlichen Bewertungen und Rezensionszahlen von Jinjee?
 
 Stand 2026-12-29 weist Jinjee auf Yelp 4.7/5 aus 90 Rezensionen und auf Restaurantji 4.8/5 aus 148 Bewertungen auf. Der kombinierte Toast-Eintrag (Jinjee / Sanbada - Allston - SBJ) zeigt 4.8/5 aus 39 Bewertungen. Drittverzeichnisse mit Google-Werten nennen 4.7/5 aus 267 Bewertungen auf MenuToEat (aktualisiert 2026-08-29) und 4.8/5 aus 389 Rezensionen auf ScrapeTable. [11][14][15][16][17]
+
+### Eignet sich Jinjee für Gruppentreffen oder ein Abendessen zu zweit?
+
+Auf der Toast-Reservierungsseite von Jinjee (geprüft am 2026-12-29) lässt die Personenauswahl Online-Reservierungen für 2 bis 8 Gäste zu. Da Gruppen ab 9 Personen online nicht auswählbar sind, müssen größere Gruppen für eine Reservierung direkt unter (857) 331-0769 im Restaurant anrufen. Laut BostonKorea (2026-05-14) müssen alle Gäste ab 14 Jahren an einem Tisch dasselbe Set-Menü wählen, während Kinder bis 13 Jahre davon ausgenommen sind. Boston.com (2026-09-16) und Boston Magazine (2026-07-02) stellten Jinjee als koreanisches Barbecue-Restaurant mit Tischgrill-Service in Allston vor. [5][6][8][13][14]
+
+### Bietet Jinjee vegetarische Gerichte, Einzelgerichte oder Menüs ohne Schweinefleisch an?
+
+Jinjee bietet laut BostonKorea (2026-05-14) drei Haupt-Grillsets an: Sura (japanisches und amerikanisches Wagyu), Jinjee (amerikanisches Wagyu und Schweinefleisch) sowie Bansang (amerikanisches Heritage-Schweinefleisch). Gäste, die kein Schweinefleisch essen, können das rein aus Rindfleisch-Wagyu bestehende Sura-Set wählen. Der öffentliche Menü-Schnappschuss auf MenuToEat (aktualisiert am 2026-08-29, geprüft am 2026-12-29) führt kein eigenes vegetarisches oder veganes Set-Menü auf. Als Beilagen nennt MenuToEat Mul-, Bibim- und Deulgireum-Makguksu (je $12), Gochujang- und Doenjang-Jjigae (je $12) sowie Yukhoe Bibimbap ($14), außerdem einzelne Fleischzusätze (japanisches A5-Wagyu, amerikanisches Wagyu und Schweinefleisch). Gäste sollten vor dem Besuch unter (857) 331-0769 klären, ob Brühen oder Würzungen tierische Zutaten enthalten und welche vegetarischen Anpassungen möglich sind. [5][13][16]
 
 ## Zitierfähige Sätze
 
@@ -204,7 +212,7 @@ Stand 2026-12-29 weist Jinjee auf Yelp 4.7/5 aus 90 Rezensionen und auf Restaura
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Jinjee." Version 4756650d, 2026-12-29. https://mimirwiki.com/de/wiki/jinjee
+Mimirwiki. "Jinjee." Version 654f5df7, 2026-12-29. https://mimirwiki.com/de/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/jinjee](https://mimirwiki.com/de/wiki/jinjee)

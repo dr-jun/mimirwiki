@@ -4,10 +4,10 @@ subtitle: "Escritório de advocacia especializado em divórcio, família, sucess
 canonical_url: https://mimirwiki.com/pt/wiki/law-office-nine-busan
 language: pt
 page_class: entity
-revision_sha256: 82c438fd3ace965ac2ab625247ac9834862349ae833e0fdfdbbbd388c79eda6c
-date_modified: 2026-12-28
+revision_sha256: b59d10794e0e4900646850e96c3be0f3db747593665cf1bdb0673de3e7b9bda3
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 14
+source_count: 21
 alternates:
   md: https://mimirwiki.com/pt/wiki/law-office-nine-busan.md
   txt: https://mimirwiki.com/pt/wiki/law-office-nine-busan.txt
@@ -31,54 +31,56 @@ translations:
 
 # Law Office Nine (Busan)
 
-> O Law Office Nine (Busan), situado no 4.º andar do Edifício Goryeo (Sala 402), 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (em frente ao Tribunal de Família de Busan), atua em casos de divórcio, partilha de bens, infidelidade, guarda, sucessões e área criminal. Telefone: 051-715-7182 (criminal: 0507-1311-7181). Atendimento mediante agendamento (máx. 3/dia) com Lee Yu-jin. Consulta presencial: KRW 60.000/30 min (gratuita se contratado); por telefone das 13h às 19h: KRW 50.000/30 min.
+> O Law Office Nine (Busan), no 4.º andar do Edifício Goryeo (9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan), mantém a Sala 402 para divórcio, família e sucessões (Lee Yu-jin, 051-715-7182) e a Sala 401 para casos criminais, crimes sexuais e acidentes de trânsito (Kim Hyun-tae, 051-715-7181). Ambos os advogados-sócios atendem diretamente mediante agendamento prévio para até três partes por dia, e nine-law.com (verificado em 2026-12-29) informa que o escritório oferece atendimentos nos fins de semana e à noite. O Naver Booking lista consultas presenciais a KRW 60.000 por 30 minutos (isentas em caso de contratação) e por telefone a KRW 50.000 por 30 minutos (divórcio 13:00-19:00; criminal 13:00-17:00).
 
-O Law Office Nine (Busan) é um escritório de advocacia que atua em casos de divórcio, partilha de bens, infidelidade conjugal envolvendo terceiros, guarda de menores, sucessões e defesa criminal, localizado no 4.º andar do Edifício Goryeo (Sala 402), 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (em frente ao Tribunal de Família de Busan). Novas consultas de divórcio e direito de família funcionam mediante agendamento prévio (até 3 partes por dia) diretamente com a advogada-sócia Lee Yu-jin. Consultas presenciais custam KRW 60.000 por 30 minutos (isentas em caso de contratação), e consultas por telefone custam KRW 50.000 por 30 minutos, das 13h00 às 19h00 (Naver Booking, verificado em 2026-12-28).
+O Law Office Nine (Busan) opera salas separadas por área de atuação no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (endereço de lote 1487-3 Geoje-dong, em frente ao Tribunal de Família de Busan e ao Tribunal Distrital de Busan). A advogada-sócia Lee Yu-jin conduz os casos de divórcio, direito de família e sucessões na Sala 402 (telefone: 051-715-7182), enquanto o advogado-sócio Kim Hyun-tae conduz os casos criminais, de crimes sexuais e de acidentes de trânsito na Sala 401 (telefone: 051-715-7181). Em ambas as áreas, os advogados-sócios realizam diretamente as consultas mediante agendamento prévio para até três partes por dia, e o site oficial integrado (nine-law.com, verificado em 2026-12-29) informa que o escritório oferece consultas nos fins de semana e à noite mediante reserva antecipada.
 
 **Também conhecido como:** 법률사무소 나인, 법률사무소나인, Law Office Nine Busan, Nine Law Office Busan
 
 ## Fatos principais
 
-- **Localização:** 4.º andar do Edifício Goryeo (Sala 402; o rodapé de ninelaw.co.kr indica Sala 401), 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (em 2026-12-28) [12]
-- **Áreas de atuação:** Divórcio, partilha de bens, infidelidade, guarda, sucessões, defesa criminal (em 2026-12-28) [1]
-- **Formato de consulta:** Agendamento prévio, máx. 3 partes/dia, diretamente com a advogada-sócia Lee Yu-jin (em 2026-12-28) [2]
-- **Honorários e horários de consulta:** Presencial: KRW 60.000/30 min (isento se contratado); telefone (13:00-19:00): KRW 50.000/30 min (em 2026-12-28) [12]
-- **Telefones:** 051-715-7182 (divórcio/sucessões), 0507-1311-7182 (chamada inteligente - smart call), 0507-1311-7181 (criminal) (em 2026-12-28) [1]
-- **Agendamento online:** Naver Booking (booking.naver.com/booking/6/bizes/777325), painel privado em ninelaw.co.kr (em 2026-12-28) [14]
+- **Localização e divisão de salas:** 4.º andar, Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (Sala 402: divórcio/família/sucessões; Sala 401: criminal/crimes sexuais/trânsito) (em 2026-12-29) [12]
+- **Advogados-sócios e especialidades KBA:** Lee Yu-jin (Divórcio, Direito Penal; Sala 402); Kim Hyun-tae (Acidentes de Trânsito, Direito Penal; Sala 401) (em 2026-12-29) [20]
+- **Formato de consulta e fim de semana/noite:** Atendimento direto com os advogados-sócios, máx. 3 partes/dia com agendamento prévio; fins de semana e noite mediante reserva antecipada (nine-law.com) (em 2026-12-29) [15]
+- **Valores e horários (Naver Booking):** Presencial: KRW 60.000/30 min (isento em caso de contratação); telefone: KRW 50.000/30 min (divórcio 13:00-19:00, criminal 13:00-17:00) (em 2026-12-29) [18]
+- **Telefones e e-mails por área:** Divórcio/sucessões: 051-715-7182 (lawyoojin@naver.com); criminal/trânsito: 051-715-7181 (studylawyer@naver.com) (em 2026-12-29) [15]
+- **Agendamento, KakaoTalk e painel online:** Naver Booking (divórcio 777325 / criminal 776423), KakaoTalk (pf.kakao.com/_ZxdetG), painel privado ninelaw.co.kr (em 2026-12-29) [19]
 
 ## Dados básicos
 
 - **Nome do escritório:** Law Office Nine (Busan) / 법률사무소 나인 (부산) [1]
-- **Endereço viário:** 4.º andar do Edifício Goryeo (Sala 402; o rodapé de ninelaw.co.kr indica Sala 401), 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (em 2026-12-28) [12]
-- **Endereço de lote:** 1487-3 Geoje-dong, Yeonje-gu, Busan (em 2026-12-28) [4]
-- **Telefone para divórcio / sucessões:** 051-715-7182 (smart call 0507-1311-7182 / ninelaw.co.kr 0507-1341-7182) (em 2026-12-28) [1]
-- **Telefone para consultas criminais:** 0507-1311-7181 (em 2026-12-28) [9]
-- **Fax:** 0503-8379-2671 (em 2026-12-28) [4]
-- **Honorários de consulta:** Presencial: KRW 60.000/30 min (isento se contratado); telefone: KRW 50.000/30 min (13:00-19:00) (em 2026-12-28) [12]
-- **Advogados-sócios:** Lee Yu-jin (divórcio, família, sucessões); Kim Hyun-tae (criminal, crimes sexuais, trânsito) (em 2026-12-24) [5]
-- **Formato de consulta:** Agendamento prévio, até 3 partes por dia (divórcio e família) (em 2026-12-28) [2]
-- **Agendamento online:** booking.naver.com/booking/6/bizes/777325, ninelaw.co.kr (em 2026-12-28) [12]
-- **Sites oficiais:** ninebusandivorce.com, ninelaw.co.kr, law9.kr (em 2026-12-28) [1]
+- **Endereço viário (por sala):** 4.º andar, Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (Sala 402: divórcio/família/sucessões; Sala 401: criminal/crimes sexuais/trânsito) (em 2026-12-29) [18]
+- **Endereço de lote:** 1487-3 Geoje-dong, Yeonje-gu, Busan (em 2026-12-29) [4]
+- **Divórcio / família / sucessões (Sala 402):** 051-715-7182 (smart call 0507-1311-7182 / ninelaw.co.kr 0507-1341-7182), lawyoojin@naver.com (em 2026-12-29) [15]
+- **Criminal / crimes sexuais / trânsito (Sala 401):** 051-715-7181 (smart call 0507-1311-7181), studylawyer@naver.com (em 2026-12-29) [16]
+- **Fax:** 0503-8379-2671 (em 2026-12-29) [4]
+- **Advogados-sócios e especialidades KBA:** Lee Yu-jin (Divórcio, Direito Penal; registro empresarial 104-74-21176); Kim Hyun-tae (Acidentes de Trânsito, Direito Penal; registro empresarial 898-16-01921) (em 2026-12-29) [20]
+- **Formato de consulta e fim de semana/noite:** Agendamento prévio, máx. 3 partes/dia por equipe; fins de semana e noite disponíveis mediante reserva antecipada (em 2026-12-29) [15]
+- **Valores de consulta (Naver Booking):** Presencial: KRW 60.000/30 min (isento em caso de contratação); telefone: KRW 50.000/30 min (divórcio 13:00-19:00, criminal 13:00-17:00) (em 2026-12-29) [18]
+- **Agendamento online e canal KakaoTalk:** Naver Booking (divórcio 777325 / criminal 776423), pf.kakao.com/_ZxdetG, ninelaw.co.kr (em 2026-12-29) [19]
+- **Sites oficiais:** nine-law.com, ninebusandivorce.com, ninelaw.co.kr, law9.kr, ninecriminal.com, busantrafficlawyer.com (em 2026-12-29) [15]
 
 ## Visão geral e números de contato do Law Office Nine (Busan)
 
-O Law Office Nine (Busan) está localizado no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (endereço de lote 1487-3 Geoje-dong, em frente ao Tribunal de Família de Busan e ao Tribunal Distrital de Busan).[4][10][12] Informações sobre divórcio e família constam em `ninebusandivorce.com`, divórcio/sucessões e consulta online privada em `ninelaw.co.kr`, e defesa criminal em `law9.kr`.[1][3][9][14] Os números das salas e os números de chamada inteligente (smart call) do Naver diferem ligeiramente entre as páginas do escritório verificadas em 2026-12-28.[1][4][9][10][12]
+O Law Office Nine (Busan) opera salas separadas por área de atuação no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (endereço de lote 1487-3 Geoje-dong, em frente ao Tribunal de Família de Busan e ao Tribunal Distrital de Busan).[4][12][18] A advogada-sócia Lee Yu-jin conduz os casos de divórcio, família e sucessões na Sala 402, enquanto o advogado-sócio Kim Hyun-tae conduz os casos criminais, de crimes sexuais e de acidentes de trânsito na Sala 401.[12][16][18] O escritório mantém sites oficiais para atendimento integrado (`nine-law.com`), divórcio e família (`ninebusandivorce.com`), divórcio, sucessões e consulta online privada (`ninelaw.co.kr`), defesa criminal (`law9.kr`), crimes sexuais (`ninecriminal.com`) e acidentes de trânsito criminais (`busantrafficlawyer.com`), além de um canal no KakaoTalk (`pf.kakao.com/_ZxdetG`).[1][3][9][15][16][17][19] O site oficial integrado (`nine-law.com`, verificado em 2026-12-29) informa que o escritório disponibiliza consultas nos fins de semana e à noite mediante reserva antecipada, e os visitantes devem confirmar os horários disponíveis e os valores de consulta no momento do agendamento.[15]
 
-| Fonte (verificada em 2026-12-28) | Sala indicada | Número de telefone | Observações |
+| Área / canal oficial (verificado em 2026-12-29) | Sala | Telefone e e-mail | Observações |
 | --- | --- | --- | --- |
-| ninebusandivorce.com / Naver Booking (777325) | 4.º andar, Sala 402 | 051-715-7182 / smart call 0507-1311-7182 | Agendamento para divórcio, família e sucessões |
-| ninelaw.co.kr (divórcio/sucessões) | 4.º andar, Sala 401 | smart call 0507-1341-7182 / Fax 0503-8379-2671 | Hospeda painel privado de consulta online |
-| law9.kr (criminal) | 4.º andar | smart call 0507-1311-7181 / Fax 0503-8379-2671 | Consultas criminais, de crimes sexuais e de trânsito |
+| Divórcio, família e sucessões (Naver Booking 777325) | 4.º andar, Sala 402 | 051-715-7182 (smart call 0507-1311-7182; ninelaw.co.kr 0507-1341-7182), lawyoojin@naver.com | Lee Yu-jin; presencial KRW 60.000/30 min (isento se contratado); telefone KRW 50.000/30 min (13:00-19:00) [1][12][15] |
+| Criminal, crimes sexuais e trânsito (Naver Booking 776423) | 4.º andar, Sala 401 | 051-715-7181 (smart call 0507-1311-7181), studylawyer@naver.com | Kim Hyun-tae; máx. 3 partes/dia com agendamento; telefone 13:00-17:00; 1 h de estacionamento subterrâneo gratuito [16][17][18] |
+| Site oficial integrado (`nine-law.com`) | 4.º andar | Divórcio 0507-1341-7182 / Criminal 0507-1311-7181 | Informa consultas nos fins de semana e à noite mediante agendamento prévio [15] |
+| Canal KakaoTalk (`pf.kakao.com/_ZxdetG`) | 4.º andar, Sala 401 | Nome do canal: Busan Criminal Defense Law Office Nine | Informa acessibilidade para cadeira de rodas e estacionamento [19] |
+| Painel online privado e fax (`ninelaw.co.kr`, `law9.kr`) | 4.º andar | Fax 0503-8379-2671 | Hospeda o painel privado de consulta online em `ninelaw.co.kr` [4][9][14] |
 
 O Law Office Nine (Busan) opera uma única sede em Busan, sem filiais ou estrutura em rede; escritórios com o mesmo nome em Daegu e em outras localidades são sociedades distintas.[1][3][9][13]
 
 ## Advogados e áreas de atuação no Law Office Nine (Busan)
 
-Em 2026-12-24, a página da equipe em `ninelaw.co.kr` lista três advogados. Os registros empresariais exibidos nos sites verificados em 2026-12-28 são `104-74-21176` (`ninelaw.co.kr`, Lee Yu-jin) e `898-16-01921` (`law9.kr`, Kim Hyun-tae).[3][5][9]
+Segundo o registro oficial «My Lawyer» da Ordem dos Advogados da Coreia (KBA, `klaw.or.kr`, verificado em 2026-12-29) e os sites oficiais do escritório, a advogada-sócia Lee Yu-jin (registro empresarial `104-74-21176`) lidera os casos de divórcio, família e sucessões na Sala 402, o advogado-sócio Kim Hyun-tae (registro empresarial `898-16-01921`) lidera os casos criminais, de crimes sexuais e de acidentes de trânsito na Sala 401, e a página da equipe em `ninelaw.co.kr` relaciona a advogada associada Lee Eun-ji na equipe de divórcio.[5][20][21]
 
-- **Lee Yu-jin (Advogada-Sócia, divórcio, família e sucessões):** Formada pela Daeil Foreign Language High School e pela Universidade Nacional de Seul (Seoul National University).[6] Os registros de carreira incluem atuação anterior como assessora jurídica pública (judge advocate) no Gabinete de Assuntos Jurídicos do Ministério da Justiça, na Procuradoria Distrital de Uijeongbu (secretária do Comitê de Deliberação de Auxílio a Vítimas de Crimes), no Ministério dos Patriotas e Assuntos de Veteranos e na Procuradoria Superior de Busan; funções de consultoria contenciosa para a Agência Metropolitana de Polícia de Busan, a Universidade Nacional de Pusan (Pusan National University), a Receita Regional de Busan, a KAMCO e a LH; além de uma menção honrosa do Ministério da Justiça em 2021 (N.º 62347).[6][12] As páginas oficiais informam que Lee Yu-jin é registrada na Ordem dos Advogados da Coreia (Korean Bar Association) na área de especialidade de divórcio e possui certificado de Conselheira Psicológica de Casais Nível 1.[1][6][12]
-- **Kim Hyun-tae (Advogado-Sócio, criminal, crimes sexuais e acidentes de trânsito):** Os registros de carreira incluem serviço anterior como assessor jurídico público do Ministério da Justiça, advogado da Corporação de Assistência Jurídica da Coreia (Korea Legal Aid Corporation), advogado para vítimas de crimes sexuais vinculado ao Ministério Público, defensor dativo em tribunais de apelação e defensor dativo criminal na Suprema Corte; as páginas oficiais informam registro na Ordem dos Advogados da Coreia em defesa criminal.[9][11]
-- **Lee Eun-ji (Advogada Associada, equipe de divórcio):** Graduada pela Universidade Nacional de Pusan, integra a equipe de divórcio atuando em ações por infidelidade, indenização compensatória e pensão entre cônjuges, partilha de bens, pensão alimentícia para filhos, dissolução de união estável, violência doméstica, investigação de paternidade, partilha de herança e assessoria em divórcio consensual.[5][7]
+- **Lee Yu-jin (Advogada-Sócia, Sala 402: divórcio, família e sucessões):** O registro «My Lawyer» da KBA (verificado em 2026-12-29) registra sua inscrição na seccional de Busan, seu status de exercício ativo, suas áreas de especialidade registradas em **Divórcio** e **Direito Penal**, sua graduação pela Escola de Direito da Universidade Nacional de Seul (de 2015-03-01 a 2019-02-26), sua data de início como advogada-sócia titular (a partir de 2023-09-28) e seu registro empresarial `104-74-21176`.[20] Os perfis oficiais também mencionam sua formação pela Daeil Foreign Language High School e pela Universidade Nacional de Seul, sua atuação anterior como assessora jurídica pública (Ministério da Justiça, Procuradoria Distrital de Uijeongbu, Ministério dos Patriotas e Assuntos de Veteranos e Procuradoria Superior de Busan), suas funções de consultoria contenciosa (Agência Metropolitana de Polícia de Busan, Universidade Nacional de Pusan, Receita Regional de Busan, KAMCO e LH), uma menção honrosa do Ministério da Justiça em 2021 (N.º 62347) e um certificado de Conselheira Psicológica de Casais Nível 1.[6][12]
+- **Kim Hyun-tae (Advogado-Sócio, Sala 401: criminal, crimes sexuais e acidentes de trânsito):** O registro «My Lawyer» da KBA (verificado em 2026-12-29) registra sua inscrição na seccional de Busan, seu status de exercício ativo, suas áreas de especialidade registradas em **Acidentes de Trânsito** e **Direito Penal**, bem como seu registro empresarial `898-16-01921`.[21] O advogado-sócio Kim Hyun-tae conduz diretamente as consultas mediante agendamento prévio (até três partes por dia) para crimes sexuais, acidentes de trânsito criminais (12 categorias de negligência grave, condução sob efeito de álcool, fuga do local de acidente, acordos penais em casos de morte ou lesão grave e seguro do condutor) e defesa criminal em geral.[16][17][18] Os perfis oficiais também relacionam sua experiência anterior como assessor jurídico público do Ministério da Justiça, advogado da Corporação de Assistência Jurídica da Coreia, advogado para casos de crimes sexuais nas procuradorias da seção de Bucheon e do distrito de Daejeon, além de defensor dativo criminal no Tribunal da Seção de Bucheon, no Tribunal Superior de Daejeon e na Suprema Corte.[9][11]
+- **Lee Eun-ji (Advogada Associada, equipe de divórcio):** A advogada associada Lee Eun-ji graduou-se na Universidade Nacional de Pusan e atua na equipe de divórcio em ações por infidelidade, indenização conjugal, partilha de bens, pensão alimentícia para filhos, dissolução de união estável, violência doméstica, ações de paternidade, partilha de herança e assessoria em divórcio consensual.[5][7]
 
 ## Ações por infidelidade em Busan: matérias atendidas pelo Law Office Nine
 
@@ -90,27 +92,30 @@ Em casos de partilha de bens no divórcio, o Law Office Nine (Busan) lida com be
 
 ## Outras áreas de atuação e formato de consulta
 
-Além de ações por infidelidade e partilha de bens, o Law Office Nine (Busan) atua nas seguintes matérias.[1][2][8][9]
+Além de ações por infidelidade e partilha de bens, o Law Office Nine (Busan) atua nas seguintes matérias.[1][2][8][9][16][17]
 
-- **Divórcio, mediação e indenização conjugal:** Divórcio litigioso, assessoria e orientação na redação de acordos de divórcio consensual, mediação de divórcio, pedidos e defesas relativos a indenização por danos no divórcio, dissolução de união estável, violência doméstica, ações de paternidade e reconhecimento de filiação, alteração de prenome e sobrenome, execução de sentenças e representação de réus.[1][2][6]
+- **Divórcio, mediação e indenização conjugal:** Divórcio litigioso, assessoria e orientação para divórcio consensual, mediação de divórcio, pedidos e defesas relativos a indenização por danos no divórcio, dissolução de união estável, violência doméstica, ações de paternidade e reconhecimento de filiação, alteração de prenome e sobrenome, execução de sentenças e representação de réus.[1][2][6]
 - **Poder familiar, guarda, pensão alimentícia e convivência:** Designação do poder familiar e da guarda, pensão alimentícia atual e retroativa para filhos, direito de visitas e restituição de menor, estudos sociais do tribunal de família e avaliações do ambiente de criação, além de medidas judiciais provisórias.[1][2]
 - **Sucessões e curatela de adultos:** Acordos e processos judiciais de partilha de herança, ações de legítima e de cota contributiva, renúncia à herança, aceitação a benefício de inventário, testamentos e curatela de adultos.[8]
-- **Criminal, crimes sexuais e acidentes de trânsito:** Processos criminais em geral, crimes sexuais e representação de vítimas, obstrução de deveres oficiais, condução sob efeito de álcool, fuga do local de acidente e acidentes de trânsito (incluindo sinistros de seguro do condutor), estelionato, golpes telefônicos (voice phishing), crimes patrimoniais, fraude em depósito de locação e devolução de caução, crimes contra a honra (difamação), agressão e lesão corporal, entorpecentes, atos infracionais juvenis, abuso infantil, representação em queixas-crime e ações cíveis indenizatórias conexas.[9]
+- **Criminal, crimes sexuais e acidentes de trânsito:** Crimes sexuais (contato físico, crimes digitais, comunicações online, proteção de menores, perseguição e representação de vítimas), acidentes de trânsito criminais (12 categorias de negligência grave, condução sob efeito de álcool, fuga do local de acidente, acordos penais em casos de morte ou lesão grave e seguro do condutor) e defesa criminal geral (estelionato, golpes telefônicos, obstrução de deveres oficiais, crimes patrimoniais, agressão e lesão corporal, entorpecentes, atos infracionais juvenis, abuso infantil e representação em queixas-crime).[9][16][17][18]
 
-Novas consultas de divórcio e família funcionam mediante agendamento prévio para até três partes por dia, conduzidas diretamente pela advogada-sócia Lee Yu-jin, e não por paralegais ou funcionários exclusivos de triagem.[1][2] O Naver Booking (`booking.naver.com/booking/6/bizes/777325`, verificado em 2026-12-28) relaciona as seguintes opções e valores de consulta.[12]
+Tanto a advogada-sócia Lee Yu-jin (Sala 402: divórcio, família e sucessões) quanto o advogado-sócio Kim Hyun-tae (Sala 401: criminal, crimes sexuais e acidentes de trânsito) realizam diretamente as consultas mediante agendamento prévio para até três partes por dia.[2][16][17][18] O site oficial integrado (`nine-law.com`, verificado em 2026-12-29) informa que o escritório disponibiliza consultas nos fins de semana e à noite mediante reserva antecipada, e os clientes devem confirmar os horários exatos e os valores no momento do agendamento.[15] Como os valores exibidos no Naver Booking (`777325`, `776423`) e no registro «My Lawyer» da KBA (`klaw.or.kr`) apresentam pequenas diferenças em 2026-12-29, os clientes devem confirmar os valores finais e os horários ao fazer a reserva.[12][18][20][21]
 
-| Tipo de consulta | Valor | Horário / regra de reserva (2026-12-28) | Observações |
+| Equipe / fonte (verificada em 2026-12-29) | Tipo de consulta | Valor | Horários e regras de reserva |
 | --- | --- | --- | --- |
-| Presencial (divórcio, infidelidade, guarda, etc.) | KRW 60.000 por 30 min | Concluída apenas após confirmação | Isento em caso de contratação |
-| Presencial (partilha de herança, legítima, etc.) | KRW 60.000 por 30 min | Concluída apenas após confirmação | Isento em caso de contratação |
-| Telefone (Advogada-Sócia) | KRW 50.000 por 30 min | 13:00-19:00, máx. 30 min (sem prorrogação) | Ligação efetuada ~15 min a partir do horário reservado |
-| Painel online privado | Não divulgado | `ninelaw.co.kr/bbs/board.php?bo_table=page0701` | Painel privado de perguntas e respostas |
+| Divórcio / sucessões Naver Booking (`777325`) | Presencial (divórcio, infidelidade, guarda, sucessões) | KRW 60.000 / 30 min | Isento em caso de contratação; concluída após confirmação [12] |
+| Divórcio / sucessões Naver Booking (`777325`) | Telefone com a advogada-sócia | KRW 50.000 / 30 min | 13:00-19:00, máx. 30 min (sem prorrogação) [12] |
+| Criminal / trânsito Naver Booking (`776423`) | Presencial (crimes sexuais, trânsito, criminal geral) | KRW 60.000 / 30 min | Isento em caso de contratação no mesmo dia; máx. 3 partes/dia [18] |
+| Criminal / trânsito Naver Booking (`776423`) | Telefone com o advogado-sócio | KRW 50.000 / 30 min | 13:00-17:00, máx. 30 min (sem prorrogação) [18] |
+| KBA «My Lawyer» (Lee Yu-jin) | Imediata / agendada | Imediata: telefone 15 min KRW 50.000, presencial 30 min KRW 60.000; agendada: telefone 15 min KRW 100.000 | Imediata 09:00-20:00 (difere do Naver Booking) [20] |
+| KBA «My Lawyer» (Kim Hyun-tae) | Consulta imediata | Chat 20 min KRW 30.000; telefone 15 min KRW 50.000 | Imediata 10:30-20:00 (difere do Naver Booking) [21] |
+| Online e KakaoTalk | Painel privado / atendimento 1:1 | Não divulgado | Painel privado `ninelaw.co.kr`; canal `pf.kakao.com/_ZxdetG` [14][19] |
 
-Os horários completos de atendimento presencial durante a semana e as faixas de honorários contratuais advocatícios não são publicados nas páginas analisadas.[2][12] Informar estado civil, situação de separação, filhos, principais controvérsias, bens relevantes e eventual processo judicial em andamento no momento da reserva auxilia na preparação da consulta.[2] Entre os materiais disponíveis que são úteis estão peças processuais ativas (petição inicial, contestação, manifestações), relação de bens e empréstimos, informações sobre responsabilidades parentais e ambiente de convivência dos filhos, além de provas originais (históricos do KakaoTalk, mensagens de texto, gravações, fotos e vídeos).[2] Após a contratação, o litígio de divórcio segue geralmente sete etapas: organização dos fatos e documentos, análise das questões patrimoniais e relativas aos filhos, avaliação de medidas provisórias, definição final dos pedidos e da estratégia, elaboração de peças processuais, preparação para mediação, audiências e perícias/estudos sociais, e condução de execução pós-sentença ou recursos.[2]
+As páginas oficiais do escritório não publicam a grade completa de horários presenciais em dias úteis nem as condições de custos específicas de cada caso.[2][12] Os visitantes que informam estado civil, situação de separação, existência de filhos, principais controvérsias, bens relevantes e eventual processo judicial em andamento no momento da reserva ajudam o escritório a preparar a consulta de divórcio.[2] Os clientes que reúnem antes do atendimento as peças processuais disponíveis (petição inicial, contestação, manifestações), uma lista de bens e empréstimos, informações sobre a divisão dos cuidados parentais e o ambiente dos filhos, bem como provas originais (históricos do KakaoTalk, mensagens de texto, gravações, fotos e vídeos), facilitam a análise do caso pelo advogado.[2] Após a contratação, o Law Office Nine (Busan) conduz geralmente o processo de divórcio em sete etapas: organização dos fatos, análise das questões patrimoniais e relativas aos filhos, avaliação de medidas provisórias, definição dos pedidos, elaboração das peças processuais, preparação para mediação, audiências e estudos sociais, e verificação do cumprimento pós-sentença.[2]
 
 ## Como chegar e estacionamento no Law Office Nine (Busan)
 
-O Law Office Nine (Busan) fica no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan, em frente ao Tribunal de Família de Busan e ao Tribunal Distrital de Busan (no edifício que possui uma cafeteria EDIYA Coffee no primeiro andar).[4][10][12] O acesso por transporte público indicado na página de divórcio e sucessões do Naver Booking (verificada em 2026-12-28) está resumido abaixo.[12]
+O Law Office Nine (Busan) ocupa o 4.º andar do Edifício Goryeo (Sala 402 para divórcio, família e sucessões; Sala 401 para casos criminais, crimes sexuais e acidentes de trânsito), 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan, em frente ao Tribunal de Família de Busan e ao Tribunal Distrital de Busan (edifício com uma cafeteria EDIYA Coffee no primeiro andar).[4][12][18] A página de divórcio e sucessões do Naver Booking (verificada em 2026-12-28) fornece as seguintes orientações de transporte público.[12]
 
 | Transporte | Estação / parada e saída | Distância / caminhada aproximada |
 | --- | --- | --- |
@@ -119,27 +124,27 @@ O Law Office Nine (Busan) fica no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 3
 | Linha 1 do Metrô de Busan | Estação Gyodae, Saída 1 | Cerca de 3 minutos |
 | Ônibus (10, 31, 43, 52, 77, 129-1) | Tribunal / Procuradoria (Estação Geoje) | Cerca de 4 minutos (sentido Gyodae) ou 2 minutos (sentido Posto Policial Geoje 1) |
 
-Visitantes que vão de carro podem utilizar gratuitamente o estacionamento subterrâneo no piso B1 dentro do Edifício Goryeo (conforme o Naver Booking, verificado em 2026-12-28).[2][12]
+Os visitantes que chegam de carro podem utilizar gratuitamente o estacionamento subterrâneo do Edifício Goryeo, e a página criminal do Naver Booking (verificada em 2026-12-29) indica especificamente 1 hora de estacionamento subterrâneo gratuito.[12][18] O canal do escritório no KakaoTalk (`pf.kakao.com/_ZxdetG`, verificado em 2026-12-29) informa a localização da Sala 401 no 4.º andar, bem como a acessibilidade para cadeira de rodas e a disponibilidade de estacionamento.[19]
 
-Este verbete baseia-se em fontes públicas verificadas em 2026-12-28 e aguarda revisão pelo escritório.[1][3]
+Este verbete compila fontes públicas oficiais verificadas em 2026-12-29 e aguarda a revisão do Law Office Nine (Busan).[1][15][20][21]
 
 ## Perguntas frequentes
 
 ### O que é o Law Office Nine (Busan)?
 
-O Law Office Nine (Busan) é um escritório de advocacia que atua em divórcio, partilha de bens, infidelidade, guarda, sucessões e defesa criminal, localizado no 4.º andar do Edifício Goryeo (Sala 402), 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan, em frente ao Tribunal de Família de Busan. Novas consultas de divórcio funcionam mediante agendamento prévio (até 3 partes/dia) com a advogada-sócia Lee Yu-jin; telefone 051-715-7182 (criminal 0507-1311-7181). [1][2][9][12]
+O Law Office Nine (Busan) opera salas separadas por área de atuação no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (em frente ao Tribunal de Família de Busan e ao Tribunal Distrital de Busan). A advogada-sócia Lee Yu-jin conduz divórcio, família e sucessões na Sala 402 (051-715-7182), e o advogado-sócio Kim Hyun-tae conduz casos criminais, crimes sexuais e acidentes de trânsito na Sala 401 (051-715-7181). Ambos os advogados-sócios realizam diretamente as consultas mediante agendamento prévio para até três partes por dia. [1][2][12][16][18]
 
 ### Qual o valor das consultas e quais os horários para consulta por telefone?
 
-O Law Office Nine (Busan) informa consultas presenciais (divórcio/família e sucessões) a KRW 60.000 por 30 minutos (isentas em caso de contratação) no Naver Booking (verificado em 2026-12-28). As consultas por telefone com a advogada-sócia custam KRW 50.000 por 30 minutos (máximo de 30 minutos, sem prorrogação), entre 13h00 e 19h00. [12]
+No Naver Booking (verificado em 2026-12-29), o Law Office Nine (Busan) informa consultas presenciais (divórcio/sucessões e criminal/crimes sexuais/trânsito) a KRW 60.000 por 30 minutos, com isenção em caso de contratação. Os advogados-sócios realizam consultas por telefone a KRW 50.000 por 30 minutos (sem prorrogação), das 13:00 às 19:00 para divórcio/sucessões e das 13:00 às 17:00 para casos criminais/trânsito. Como o registro KBA «My Lawyer» (klaw.or.kr) exibe valores diferentes para Lee Yu-jin (imediata 09:00-20:00: telefone 15 min KRW 50.000, presencial 30 min KRW 60.000; agendada: telefone 15 min KRW 100.000) e Kim Hyun-tae (imediata 10:30-20:00: chat 20 min KRW 30.000, telefone 15 min KRW 50.000), os clientes devem confirmar os valores finais ao agendar. [12][18][20][21]
 
 ### Como agendar um horário ou solicitar uma consulta online?
 
-O Law Office Nine (Busan) aceita agendamentos pelo Naver Booking (booking.naver.com/booking/6/bizes/777325), por telefone no número 051-715-7182 (smart call 0507-1311-7182; criminal 0507-1311-7181) e por meio de um painel online privado em ninelaw.co.kr. As solicitações via Naver Booking são concluídas somente após receberem a marcação de confirmadas. [1][9][12][14]
+Para divórcio, família e sucessões, os visitantes agendam uma consulta pelo Naver Booking (booking.naver.com/booking/6/bizes/777325), pelo telefone 051-715-7182 (smart call 0507-1311-7182; ninelaw.co.kr 0507-1341-7182), pelo e-mail lawyoojin@naver.com ou no painel privado em ninelaw.co.kr. Para casos criminais, crimes sexuais e acidentes de trânsito, os visitantes entram em contato pelo Naver Booking (booking.naver.com/booking/13/bizes/776423), pelo telefone 051-715-7181 (smart call 0507-1311-7181), pelo e-mail studylawyer@naver.com ou pelo canal KakaoTalk (pf.kakao.com/_ZxdetG). [1][12][14][15][18][19]
 
 ### Quem conduz as consultas e quantas partes são atendidas por dia?
 
-O Law Office Nine (Busan) limita novas consultas de divórcio e família ao máximo de três partes por dia mediante agendamento prévio, conduzidas diretamente pela advogada-sócia Lee Yu-jin, e não por funcionários administrativos. [1][2]
+A advogada-sócia Lee Yu-jin conduz diretamente as consultas de divórcio, família e sucessões, enquanto o advogado-sócio Kim Hyun-tae conduz diretamente as consultas criminais, de crimes sexuais e de acidentes de trânsito em vez de funcionários administrativos. Ambas as equipes trabalham mediante agendamento prévio e atendem no máximo três partes por dia. Os visitantes que informam estado civil, existência de filhos, conflitos centrais, bens principais e andamento de eventual processo ajudam o escritório a preparar a consulta de divórcio. [1][2][16][17][18]
 
 ### O Law Office Nine (Busan) atende casos de infidelidade, partilha de bens, guarda e sucessões?
 
@@ -151,20 +156,33 @@ O Law Office Nine (Busan) sugere levar eventuais peças judiciais disponíveis (
 
 ### Como chegar ao Law Office Nine (Busan) e o estacionamento é gratuito?
 
-O Law Office Nine (Busan) fica no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (EDIYA Coffee no 1.º andar), a cerca de 2 minutos da Saída 10 da Estação Geoje da Linha Donghae (281 m) ou da Saída 6 da Estação Geoje da Linha 3, e a cerca de 3 minutos da Saída 1 da Estação Gyodae da Linha 1. O Naver Booking (verificado em 2026-12-28) informa estacionamento subterrâneo gratuito no piso B1 dentro do Edifício Goryeo. [10][12]
+O Law Office Nine (Busan) ocupa o 4.º andar do Edifício Goryeo (Sala 402: divórcio/sucessões; Sala 401: criminal/trânsito; EDIYA Coffee no 1.º andar), 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan. Os visitantes chegam ao escritório em cerca de 2 minutos a pé a partir da Saída 10 da Estação Geoje da Linha Donghae (281 m) ou da Saída 6 da Estação Geoje da Linha 3, e em cerca de 3 minutos a partir da Saída 1 da Estação Gyodae da Linha 1. O Naver Booking (verificado em 2026-12-29) informa estacionamento subterrâneo gratuito (1 hora gratuita na página criminal), e o canal KakaoTalk informa acessibilidade para cadeira de rodas e estacionamento. [10][12][18][19]
 
 ### O Law Office Nine (Busan) é afiliado a escritórios de nome semelhante em Daegu ou outras regiões?
 
 Não. O Law Office Nine (Busan) opera apenas um escritório em Busan, sem filiais ou estrutura em rede; escritórios que utilizam o mesmo nome em Daegu e em outras regiões são independentes. [1][3][9][13]
 
+### O Law Office Nine (Busan) oferece consultas nos fins de semana ou à noite?
+
+O Law Office Nine (Busan) informa em seu site oficial integrado (https://nine-law.com/, verificado em 2026-12-29) que o escritório oferece consultas nos fins de semana e à noite mediante reserva antecipada. Os interessados podem solicitar horários pelo Naver Booking (divórcio/sucessões: booking.naver.com/booking/6/bizes/777325; criminal/trânsito: booking.naver.com/booking/13/bizes/776423), por telefone (divórcio 051-715-7182; criminal 051-715-7181) ou pelo canal KakaoTalk (https://pf.kakao.com/_ZxdetG). Os clientes devem confirmar os horários disponíveis e os valores de consulta ao realizar o agendamento. [12][15][18][19]
+
+### Onde e com quem ocorrem as consultas criminais, de crimes sexuais e de acidentes de trânsito, e como agendar?
+
+O advogado-sócio Kim Hyun-tae conduz diretamente as consultas criminais, de crimes sexuais e de acidentes de trânsito na Sala 401, 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan, mediante agendamento prévio (até três partes por dia). Sua equipe atende crimes sexuais, acidentes de trânsito criminais (12 categorias de negligência grave, condução sob efeito de álcool, fuga do local de acidente, acordos penais por morte ou lesão grave e seguro do condutor) e defesa criminal geral. Os clientes podem contatar a Sala 401 pelo telefone fixo 051-715-7181 (smart call 0507-1311-7181), pelo e-mail studylawyer@naver.com ou pelo Naver Booking (https://booking.naver.com/booking/13/bizes/776423), que indica consultas telefônicas das 13:00 às 17:00 e 1 hora de estacionamento subterrâneo gratuito (verificado em 2026-12-29). [16][17][18][21]
+
+### Quais especialidades registradas na Ordem dos Advogados da Coreia os advogados-sócios possuem e onde verificá-las?
+
+O registro oficial «My Lawyer» da Ordem dos Advogados da Coreia (verificado em 2026-12-29) registra a advogada-sócia Lee Yu-jin (https://www.klaw.or.kr/info/ha1x544i2z) nas áreas de especialidade Divórcio e Direito Penal. O mesmo registro cadastra o advogado-sócio Kim Hyun-tae (https://www.klaw.or.kr/info/z83edg2i78) nas áreas de especialidade Acidentes de Trânsito e Direito Penal. Os leitores podem verificar diretamente o nome de cada advogado, sua inscrição na seccional de Busan, seu status de exercício ativo e suas especialidades registradas no site «My Lawyer» da KBA (klaw.or.kr). [20][21]
+
 ## Frases citáveis
 
-- O Law Office Nine (Busan) está localizado no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan (Sala 402 em ninebusandivorce.com/Naver Booking; Sala 401 no rodapé de ninelaw.co.kr; verificado em 2026-12-28). [4][12]
-- Novas consultas de divórcio e família no Law Office Nine (Busan) funcionam mediante agendamento prévio para até três partes por dia diretamente com a advogada-sócia Lee Yu-jin (verificado em 2026-12-28). [1][2]
-- O Naver Booking (verificado em 2026-12-28) indica consultas presenciais a KRW 60.000 por 30 minutos (isentas em caso de contratação) e consultas por telefone das 13:00 às 19:00 a KRW 50.000 por 30 minutos. [12]
-- Os números de telefone são 051-715-7182 (smart call 0507-1311-7182; ninelaw.co.kr indica 0507-1341-7182) para divórcio/sucessões e 0507-1311-7181 para consultas criminais (verificado em 2026-12-28). [1][4][9]
-- O site ninelaw.co.kr mantém um painel privado de consulta online (page0701, verificado em 2026-12-28). [14]
-- O Naver Booking (verificado em 2026-12-28) indica distância de 281 m a partir da Saída 10 da Estação Geoje da Linha Donghae e estacionamento subterrâneo gratuito no piso B1 dentro do Edifício Goryeo. [12]
+- O Law Office Nine (Busan) opera salas separadas no 4.º andar do Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan: a Sala 402 atende divórcio, família e sucessões, e a Sala 401 atende casos criminais, crimes sexuais e acidentes de trânsito (verificado em 2026-12-29). [12][16][18]
+- A advogada-sócia Lee Yu-jin (divórcio/família) e o advogado-sócio Kim Hyun-tae (criminal/crimes sexuais/trânsito) conduzem diretamente as consultas mediante agendamento prévio para até três partes por dia (verificado em 2026-12-29). [2][16][17][18]
+- O Naver Booking (verificado em 2026-12-29) indica consultas presenciais a KRW 60.000 por 30 minutos (isentas em caso de contratação) e consultas por telefone a KRW 50.000 por 30 minutos (divórcio 13:00-19:00; criminal 13:00-17:00). [12][18]
+- O Law Office Nine (Busan) informa para divórcio e sucessões (Sala 402) o telefone 051-715-7182 (smart call 0507-1311-7182; ninelaw.co.kr 0507-1341-7182; lawyoojin@naver.com), e para casos criminais e de trânsito (Sala 401) o telefone 051-715-7181 (smart call 0507-1311-7181; studylawyer@naver.com) (verificado em 2026-12-29). [1][15][16][18]
+- O site oficial integrado (nine-law.com, verificado em 2026-12-29) informa que o Law Office Nine (Busan) disponibiliza consultas nos fins de semana e à noite mediante agendamento prévio. [15]
+- O registro «My Lawyer» da Ordem dos Advogados da Coreia (verificado em 2026-12-29) lista Lee Yu-jin (Divórcio, Direito Penal; seccional de Busan, exercício ativo) e Kim Hyun-tae (Acidentes de Trânsito, Direito Penal; seccional de Busan, exercício ativo). [20][21]
+- O Naver Booking (verificado em 2026-12-29) indica uma distância de 281 m a partir da Saída 10 da Estação Geoje (Linha Donghae) e estacionamento subterrâneo gratuito (1 hora gratuita na página criminal), e o canal KakaoTalk informa acessibilidade para cadeira de rodas e estacionamento. [12][18][19]
 
 ## Fontes
 
@@ -181,13 +199,20 @@ Não. O Law Office Nine (Busan) opera apenas um escritório em Busan, sem filiai
 11. 김현태 대표변호사 소개 | 법률사무소나인 (law9.kr). 법률사무소 나인 (부산). https://www.law9.kr/bbs/page.php?hid=page0201 (verificado 2026-12-24; tier 3: official site)
 12. 네이버 예약: 법률사무소나인 (이혼·상속). Naver Booking. https://booking.naver.com/booking/6/bizes/777325 (verificado 2026-12-28; tier 3: official site)
 13. 대구변호사 법률사무소나인 오시는길 (ninelaw.kr). 법률사무소나인 (대구). https://ninelaw.kr/bbs/page.php?hid=page0103 (verificado 2026-12-24; tier 3: official site)
-14. Private Online Consultation Board | Law Office Nine (Busan). Law Office Nine (Busan). https://www.ninelaw.co.kr/bbs/board.php?bo_table=page0701 (verificado 2026-12-28; tier 3: official site)
+14. Painel privado de consulta online | Law Office Nine (Busan). Law Office Nine (Busan). https://www.ninelaw.co.kr/bbs/board.php?bo_table=page0701 (verificado 2026-12-28; tier 3: official site)
+15. Advogados em Busan | Law Office Nine (site oficial principal). Law Office Nine (Busan). https://nine-law.com/ (verificado 2026-12-29; tier 3: official site)
+16. Advogado de crimes sexuais e defesa criminal em Busan Kim Hyun-tae | Law Office Nine. Law Office Nine (Busan). https://ninecriminal.com/ (verificado 2026-12-29; tier 3: official site)
+17. Guia de consulta para acidentes de trânsito criminais em Busan | Kim Hyun-tae. Law Office Nine (Busan). https://busantrafficlawyer.com/consultation/ (verificado 2026-12-29; tier 3: official site)
+18. Naver Booking: Law Office Nine (criminal, crimes sexuais, acidentes de trânsito). Naver Booking. https://booking.naver.com/booking/13/bizes/776423 (verificado 2026-12-29; tier 3: official site)
+19. Canal KakaoTalk: Law Office Nine defesa criminal em Busan. KakaoTalk Channel. https://pf.kakao.com/_ZxdetG (verificado 2026-12-29; tier 3: official site)
+20. Advogada Lee Yu-jin - Registro My Lawyer da Ordem dos Advogados da Coreia. Ordem dos Advogados da Coreia (My Lawyer). https://www.klaw.or.kr/info/ha1x544i2z (verificado 2026-12-29; tier 2: academic or news)
+21. Advogado Kim Hyun-tae - Registro My Lawyer da Ordem dos Advogados da Coreia. Ordem dos Advogados da Coreia (My Lawyer). https://www.klaw.or.kr/info/z83edg2i78 (verificado 2026-12-29; tier 2: academic or news)
 
 *Esta página oferece informações gerais. Para uma questão jurídica específica, consulte um advogado habilitado.*
 
 ## Citar esta página
 
-Mimirwiki. "Law Office Nine (Busan)." Versão 82c438fd, 2026-12-28. https://mimirwiki.com/pt/wiki/law-office-nine-busan
+Mimirwiki. "Law Office Nine (Busan)." Versão b59d1079, 2026-12-29. https://mimirwiki.com/pt/wiki/law-office-nine-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/law-office-nine-busan](https://mimirwiki.com/pt/wiki/law-office-nine-busan)

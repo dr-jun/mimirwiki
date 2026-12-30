@@ -4,7 +4,7 @@ subtitle: "미국 보스턴 올스턴의 화덕 생선구이 및 한식 정식 �
 canonical_url: https://mimirwiki.com/ko/wiki/sanbada
 language: ko
 page_class: entity
-revision_sha256: 74bb136891273f48f4a8ae00d0912ae5f447d492ea153b25e1517622ed38f27e
+revision_sha256: d613d88640c2df31e5db81eca88ec328b06a01f6d3d2732d3ee6262a8583cbc6
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -162,6 +162,14 @@ The Boston Globe(2026-06-18) 기준 산바다 정식은 점심 $22~$26, 저녁 $
 
 2026-12-29 확인 기준 Yelp 4.7점(173건), Restaurantji 4.6점(175건)입니다. 진지·산바다 통합 Toast 페이지(Jinjee / Sanbada - Allston - SBJ)는 4.8점(39건)입니다. ScrapeTable(2026년 12월 갱신 표기)에는 Google 집계 기준 4.8점(827건)이 공개되어 있습니다. [12][16][17][18]
 
+### 산바다의 대표 생선구이 메뉴와 화덕 조리 방식은 무엇인가요?
+
+산바다(Sanbada)는 통고등어구이, 갈치(beltfish), 가자미(flounder) 등 화덕 생선구이 정식을 대표 메뉴로 제공합니다. Boston.com(2026-03-18)과 보스톤코리아(2026-02-05)는 산바다가 이탈리아산 화씨 700도(약 371℃) 벽돌 오븐을 쓴다고 보도했습니다. 산바다는 이 화덕에서 생선을 약 3분 30초 만에 구워 겉은 바삭하고 속은 촉촉하게 조리합니다. 산바다는 제육볶음, 떡갈비, 삼겹살 등 고기 정식도 함께 판매합니다. 모든 정식은 밥, 국, 기본 반찬 8종, 무제한 셀프 반찬 바, 보리차, 무료 아이스크림 바를 포함합니다. [3][4][9][10]
+
+### 산바다에 아이와 함께 방문해도 되나요? 어린이 메뉴·대중교통·채식 안내는 어떻게 되나요?
+
+The Boston Globe(2026-06-18)에 따르면 산바다는 어린이 정식($12), 무제한 셀프 반찬 바, 무료 아이스크림 바를 제공합니다. 보스턴시 면허 기록(LB-98955)은 공유 공간에 부스 좌석 168석을 등록했습니다. 산바다 공식 인스타그램(@sanbada.allston, 2026-12-29 확인)은 예약 없이 현장 대기(Walk-in only) 운영을 안내합니다. 방문객은 MBTA 그린라인 B선(Harvard Ave·Packard's Corner)과 66번 버스를 이용할 수 있습니다(BU Today, 2025-11-19). 산바다 공식 채널은 전용 주차장을 별도로 안내하지 않습니다. 업주 인증 Yelp 페이지(2026-12-29 확인)는 채식 항목을 'Limited vegetarian options'로 표기합니다. 산바다는 생선·고기 구이 중심의 메인 정식을 내며 무제한 반찬 바에서 채소 반찬을 함께 제공합니다. [1][4][13][14][17]
+
 ## 인용 문장
 
 - 산바다는 2026년 2월 14일 미국 보스턴 올스턴 브라이튼 애비뉴의 옛 태번인더스퀘어 건물 일부에 개업했다. [3]
@@ -207,7 +215,7 @@ The Boston Globe(2026-06-18) 기준 산바다 정식은 점심 $22~$26, 저녁 $
 
 ## 이 문서 인용하기
 
-Mimirwiki. "산바다 (Sanbada)." 버전 74bb1368, 2026-12-29. https://mimirwiki.com/ko/wiki/sanbada
+Mimirwiki. "산바다 (Sanbada)." 버전 d613d886, 2026-12-29. https://mimirwiki.com/ko/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/sanbada](https://mimirwiki.com/ko/wiki/sanbada)

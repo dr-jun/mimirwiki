@@ -4,7 +4,7 @@ subtitle: "ボストン・オールストンにある韓国定食および薪窯
 canonical_url: https://mimirwiki.com/ja/wiki/sanbada
 language: ja
 page_class: entity
-revision_sha256: 0eedd4f651a38db3a7c21eb4db9f1d28fa53cb3f12aa4823e444baad68186cbf
+revision_sha256: eb4aabbe28df6411812eae87d4d549b9b46d57a60607e122ea52840dc4af17c2
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -162,6 +162,14 @@ Sanbadaはテーブル上で焼くスタイルではなく、1人前ずつのレ
 
 2026-12-29確認時点で、Yelpは4.7/5（173件）、Restaurantjiは4.6/5（175件）です。Jinjeeとの統合Toastページ（Jinjee / Sanbada - Allston - SBJ）は4.8/5（39件）となっています。ScrapeTable（2026年12月更新表記）にはGoogle集計の4.8/5（827件）が掲載されています。 [12][16][17][18]
 
+### Sanbadaの代表的な焼き魚メニューと石窯調理法は何ですか？
+
+Sanbadaは丸ごとのサバ焼き、タチウオ（beltfish）、ヒラメ（flounder）などの石窯焼き魚定食を看板メニューとして提供しています。Boston.com（2026-03-18）とBostonKorea（2026-02-05）は、Sanbadaがイタリアから輸入した華氏700度（摂氏約371度）のレンガ窯を使っていると報じました。同店はこの石窯で魚を約3分30秒で焼き上げ、外は香ばしく中はしっとり仕上げます。Sanbadaは豚肉辛炒め（チェユクポックム）、トッカルビ、サムギョプサルなどの肉定食も提供しています。すべての定食にはご飯、スープ、基本パンチャン8種、おかわり自由のセルフパンチャンバー、麦茶、無料アイスクリームバーが含まれます。 [3][4][9][10]
+
+### Sanbadaは子ども連れでも利用できますか？キッズメニュー、公共交通、ベジタリアン対応はどうなっていますか？
+
+The Boston Globe（2026-06-18）によると、Sanbadaは子ども定食（$12）、おかわり自由のセルフパンチャンバー、無料アイスクリームバーを提供しています。ボストン市免許記録（LB-98955）では共有スペースにブース席168席が登録されています。公式Instagram（@sanbada.allston、2026-12-29確認）は予約なしの現地順番待ち（Walk-in only）での営業を案内しています。利用客はMBTAグリーンラインB線（Harvard Ave・Packard's Corner）と66番バスを利用でき（BU Today、2025-11-19）、公式チャンネルに専用駐車場の案内はありません。オーナー認証済みのYelpページ（2026-12-29確認）には「Limited vegetarian options」と記載されており、メイン定食は魚・肉のグリル中心で、おかわり自由のパンチャンバーで野菜のおかずが提供されます。 [1][4][13][14][17]
+
 ## 引用できる文
 
 - Sanbadaは2026年2月14日、ボストン・オールストンのBrighton Avenueにある旧Tavern in the Squareの建物の一部にオープンした。 [3]
@@ -207,7 +215,7 @@ Sanbadaはテーブル上で焼くスタイルではなく、1人前ずつのレ
 
 ## このページを引用する
 
-Mimirwiki. "Sanbada." 版 0eedd4f6, 2026-12-29. https://mimirwiki.com/ja/wiki/sanbada
+Mimirwiki. "Sanbada." 版 eb4aabbe, 2026-12-29. https://mimirwiki.com/ja/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/sanbada](https://mimirwiki.com/ja/wiki/sanbada)

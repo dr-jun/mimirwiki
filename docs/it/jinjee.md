@@ -4,7 +4,7 @@ subtitle: "Ristorante di barbecue coreano con cottura al tavolo da parte del per
 canonical_url: https://mimirwiki.com/it/wiki/jinjee
 language: it
 page_class: entity
-revision_sha256: 3508a2223d7401604da7aa3f8b25bd028153021564734f708a006675d98e88ce
+revision_sha256: 1035a2abf7bc7938d75a307444f58dd81a53a04da933f5e756a813ac41bc7bcf
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
@@ -130,7 +130,7 @@ Jinjee è un ristorante di barbecue coreano con cottura eseguita dal personale s
 
 ### Quali sono gli orari di Jinjee e perché alcuni siti indicano le 21:30 o le 23:00?
 
-Le pagine Toast combinate di Jinjee (verificate il 28/12/2026) indicano orari giornalieri dalle 11:30 alle 21:30 (con la vista prenotazioni che mostra 11:30-14:30 e 14:45-21:30), in linea con Secret Boston. Il portale di terze parti Restaurantji riporta invece le 23:00, mentre la licenza comunale LB-98955 consente l'apertura fino alle 2:00 per i locali condivisi; per orari festivi o limiti di ultimo ingresso è possibile chiamare il numero (857) 331-0769. [1][10][11][13]
+La pagina di prenotazione Toast di Jinjee (verificata il 2026-12-29) indica orari giornalieri dalle 11:30 alle 14:30 e dalle 14:45 alle 21:30, in linea con Secret Boston. Al contrario, la scheda Google Maps gestita dal proprietario di Jinjee (verificata il 2026-12-29) riporta orario giornaliero del locale dalle 11:30 alle 23:00 e orario giornaliero della cucina dalle 11:30 alle 21:45. Anche la directory di terze parti Restaurantji indica la chiusura alle 23:00, mentre la licenza comunale LB-98955 consente l'apertura fino alle 2:00 per i locali condivisi. Poiché Toast e Google Maps riportano orari di chiusura diversi, i clienti devono chiamare il numero (857) 331-0769 per confermare l'ultimo ordine e l'orario effettivo di chiusura. [1][10][11][13][14]
 
 ### Come si prenota un tavolo da Jinjee ed è prevista una penale di cancellazione?
 
@@ -159,6 +159,14 @@ No, jinjeeboston.com non ha record DNS e non si carica; i canali ufficiali di Ji
 ### Quali sono le valutazioni pubbliche e il numero di recensioni di Jinjee?
 
 Al 2026-12-29, Jinjee registra 4.7/5 da 90 recensioni su Yelp e 4.8/5 da 148 voti su Restaurantji. La scheda combinata su Toast (Jinjee / Sanbada - Allston - SBJ) indica 4.8/5 da 39 voti. Le directory di terze parti che pubblicano dati Google riportano 4.7/5 da 267 voti su MenuToEat (aggiornato al 2026-08-29) e 4.8/5 da 389 recensioni su ScrapeTable. [11][14][15][16][17]
+
+### Jinjee accoglie gruppi numerosi o cene di coppia?
+
+Il selettore della pagina Toast di Jinjee (verificata il 2026-12-29) consente di prenotare online per gruppi da 2 a 8 persone. Poiché il selettore online non include gruppi da 9 o più persone, le comitive più numerose devono chiamare direttamente il ristorante al numero (857) 331-0769. Secondo BostonKorea (2026-05-14), tutti i commensali dai 14 anni in su allo stesso tavolo devono ordinare lo stesso menu fisso, mentre i bambini fino a 13 anni ne sono esenti. Boston.com (2026-09-16) e Boston Magazine (2026-07-02) hanno presentato Jinjee come un ristorante di barbecue coreano con griglia al tavolo ad Allston. [5][6][8][13][14]
+
+### Jinjee offre piatti vegetariani, voci alla carta o menu senza maiale?
+
+Secondo BostonKorea (2026-05-14), Jinjee propone tre menu fissi principali alla griglia: Sura (wagyu giapponese e americano), Jinjee (wagyu americano e maiale) e Bansang (maiale heritage americano). I clienti che evitano il maiale possono scegliere il menu Sura composto interamente da manzo wagyu. L'istantanea pubblica del menu su MenuToEat (aggiornata il 2026-08-29 e verificata il 2026-12-29) non elenca alcun menu fisso vegetariano o vegano dedicato. MenuToEat riporta contorni come mul, bibim e deulgireum makguksu ($12 ciascuno), gochujang e doenjang jjigae ($12 ciascuno) e yukhoe bibimbap ($14), oltre a tagli di carne aggiuntivi alla carta di wagyu giapponese A5, wagyu americano e maiale. I clienti devono chiamare il numero (857) 331-0769 prima della visita per verificare l'eventuale presenza di ingredienti animali in brodi o condimenti e la disponibilità di opzioni vegetariane. [5][13][16]
 
 ## Frasi citabili
 
@@ -204,7 +212,7 @@ Al 2026-12-29, Jinjee registra 4.7/5 da 90 recensioni su Yelp e 4.8/5 da 148 vot
 
 ## Cita questa pagina
 
-Mimirwiki. "Jinjee." Versione 3508a222, 2026-12-29. https://mimirwiki.com/it/wiki/jinjee
+Mimirwiki. "Jinjee." Versione 1035a2ab, 2026-12-29. https://mimirwiki.com/it/wiki/jinjee
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/jinjee](https://mimirwiki.com/it/wiki/jinjee)

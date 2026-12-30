@@ -4,7 +4,7 @@ subtitle: "Restaurante coreano de refeições completas e peixe assado em forno 
 canonical_url: https://mimirwiki.com/pt/wiki/sanbada
 language: pt
 page_class: entity
-revision_sha256: 69339ec56915355914d0a8f80e46f1278a934aec33450da3385a5eec9cc3d294
+revision_sha256: e848bc6c373d8d4875c70678ce8f4e4b906ce2b348d07c4348b833654f7a139d
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
@@ -162,6 +162,14 @@ Até 2026-12-28, a inauguração formal do Bombbada permanece sem confirmação 
 
 Em 2026-12-29, o Sanbada registra 4.7/5 com 173 avaliações no Yelp e 4.6/5 com 175 avaliações no Restaurantji. Seu perfil combinado no Toast (Jinjee / Sanbada - Allston - SBJ) exibe 4.8/5 com 39 avaliações. O ScrapeTable (atualizado em dezembro de 2026) publica dados do Google de 4.8/5 com 827 avaliações. [12][16][17][18]
 
+### Quais são os pratos principais de peixe assado e o método de forno a lenha/tijolo do Sanbada?
+
+O Sanbada serve menus completos de peixe assado em forno de tijolo como seus pratos principais, incluindo cavala inteira, peixe-espada (beltfish) e linguado (flounder). O Boston.com (2026-03-18) e o BostonKorea (2026-02-05) relataram que o Sanbada usa um forno de tijolo importado da Itália que atinge 700 graus Fahrenheit (cerca de 371 °C). O restaurante assa o peixe nesse forno em cerca de 3 minutos e 30 segundos para deixar a parte externa crocante e o interior úmido. O Sanbada também oferece menus de carne como porco picante, hambúrgueres de bulgogi (tteokgalbi) e barriga de porco. Todos os menus incluem arroz, sopa, oito banchan iniciais, bar ilimitado de banchan em autosserviço, chá de cevada e bar gratuito de sorvete. [3][4][9][10]
+
+### Famílias podem visitar o Sanbada com crianças, e quais são as informações sobre menu infantil, transporte e opções vegetarianas?
+
+Segundo o The Boston Globe (2026-06-18), o Sanbada oferece um menu infantil de US$ 12, um bar ilimitado de banchan em autosserviço e um bar gratuito de sorvete. O registro municipal LB-98955 de Boston contabiliza 168 lugares em cabines (booths) no espaço compartilhado. O perfil oficial do Sanbada no Instagram (@sanbada.allston, verificado em 2026-12-29) informa atendimento somente por ordem de chegada, sem reservas (Walk-in only). Os clientes podem chegar pela linha verde B do MBTA (Harvard Ave ou Packard's Corner) e pelo ônibus 66 (BU Today, 2025-11-19), e os canais oficiais não listam estacionamento próprio. A página reivindicada pelo proprietário no Yelp (verificada em 2026-12-29) indica "Limited vegetarian options"; os pratos principais concentram-se em peixes e carnes grelhadas, enquanto o bar ilimitado de banchan inclui acompanhamentos de legumes. [1][4][13][14][17]
+
 ## Frases citáveis
 
 - O Sanbada inaugurou em 14 de fevereiro de 2026 em parte do antigo edifício do Tavern in the Square na Brighton Avenue, em Allston, Boston. [3]
@@ -207,7 +215,7 @@ Em 2026-12-29, o Sanbada registra 4.7/5 com 173 avaliações no Yelp e 4.6/5 com
 
 ## Citar esta página
 
-Mimirwiki. "Sanbada." Versão 69339ec5, 2026-12-29. https://mimirwiki.com/pt/wiki/sanbada
+Mimirwiki. "Sanbada." Versão e848bc6c, 2026-12-29. https://mimirwiki.com/pt/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/sanbada](https://mimirwiki.com/pt/wiki/sanbada)

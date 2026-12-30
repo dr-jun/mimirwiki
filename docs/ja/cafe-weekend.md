@@ -4,7 +4,7 @@ subtitle: "ボストン・オールストンのハーバード・アベニュー
 canonical_url: https://mimirwiki.com/ja/wiki/cafe-weekend
 language: ja
 page_class: entity
-revision_sha256: 3a1171a027bc04d73b2848c8f039d6318abb069d426e9bd1085c4eb0094ab4dd
+revision_sha256: 3de02cfae2f031afd230b3bcb4ba1bb40ed404b07927c8e7849ad1110cf959f9
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
@@ -31,19 +31,19 @@ translations:
 
 # Cafe Weekend
 
-> Cafe Weekend（所在地：120 Harvard Ave, Allston, MA、電話番号：(774) 712-3077）は、ブランチ、コーヒー、デザートを提供するカフェである。公式Instagram（@cafeweekendboston）およびGrubhubの店頭受取（2026年12月28日確認）によると、営業時間は月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分（配達は午後8時30分まで）である。Grubhubでの価格は、Weekend Latteが6.50ドル以上、French Toastが15.00ドル、Avocado Toastが17.50ドル、Shakshukaが22.50ドルとなっている（店頭価格はこれより安い場合がある）。
+> Cafe Weekendはボストン・オールストンの120 Harvard Avenue（電話：(774) 712-3077）にあるブランチ・コーヒー・デザートのカフェである。2026年12月29日時点で営業時間は媒体により異なり、公式Instagram・Grubhub店頭受取・joe coffeeは月-木 7:30-21:00・金-日 7:30-22:30（Grubhub配達は毎日7:30-20:30）、Yelp認証ページは毎日7:30-21:00、Googleマップは毎日7:00-20:30（キッチン7:30-20:30）を記載している。訪問客は来店前に(774) 712-3077で実際の営業時間を確認する必要がある。GrubhubとUber Eatsでは、Cafe WeekendはWeekend Latte $6.50+、クロッフル $8.00-$10.00、バスクチーズケーキ $9.00-$10.50、フレンチトースト $15.00-$16.52、アボカドトースト $17.50-$17.70を販売している。
 
-Cafe Weekendは、ボストン・オールストン地区のハーバード・アベニュー120番地（120 Harvard Avenue）に位置する独立系のブランチ、コーヒー、デザートのカフェである（電話番号はGrubhubおよびjoe coffeeの2026年12月28日確認時点で (774) 712-3077）。公式Instagramのプロフィール欄（@cafeweekendboston）およびGrubhubの店頭受取スケジュール（いずれも2026年12月28日確認）では、営業時間は月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分と記載されている（Grubhubの配達は毎日午前7時30分から午後8時30分）。Grubhub上の掲載価格は、Weekend Latteが6.50ドル以上、French Toastが15.00ドル、Avocado Toastが17.50ドル、Shakshukaが22.50ドルとなっている（プラットフォーム上の価格であり、店頭価格はこれより安い場合がある）。
+Cafe Weekendは、ボストン・オールストン地区の120 Harvard Avenueにある独立系のブランチ・コーヒー・デザートのカフェである。Grubhub、joe coffee、Yelpは2026年12月29日時点でCafe Weekendの電話番号を(774) 712-3077と掲載している。2026年12月29日時点で、Cafe Weekendの営業時間はプラットフォームごとに表記が異なる。公式Instagram、Grubhub店頭受取、joe coffeeは月-木 7:30-21:00・金-日 7:30-22:30を掲載している。Yelpのオーナー認証ページは毎日7:30-21:00、Googleマップは毎日7:00-20:30（キッチン7:30-20:30）を掲載している。訪問客は早朝や夜間の来店前に電話(774) 712-3077で実際の営業時間を確認する必要がある。配達プラットフォームのメニューでは、Cafe WeekendはWeekend Latte（$6.50+）、クロッフル（$8.00-$10.00）、バスクチーズケーキ（$9.00-$10.50）、フレンチトースト（$15.00-$16.52）、シャクシュカ（$22.50-$23.01）を販売している。
 
 **別名:** Café Weekend, 카페 위캔드, 카페 위켄드, 위캔드, 위켄드, Beetle's Lunch, Inc.
 
 ## 主要な事実
 
 - **所在地:** 120 Harvard Ave, Allston, MA 02134 [1]
-- **電話番号（Grubhubおよびjoe）:** (774) 712-3077 (時点 2026-12-28) [12]
-- **営業時間（公式IGおよびGrubhub）:** 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM（配達は毎日 7:30 AM-8:30 PM） (時点 2026-12-28) [11]
-- **価格例（Grubhub）:** Weekend Latte $6.50+、French Toast $15.00、Avocado Toast $17.50、Shakshuka $22.50 (時点 2026-12-28) [12]
-- **テイクアウト・配達:** Grubhubでの店頭受取および配達（有効な公式ウェブ注文リンクなし、プロフィールのQRコードは無効） (時点 2026-12-28) [12]
+- **電話番号（Grubhub・joe・Yelp）:** (774) 712-3077 (時点 2026-12-29) [12]
+- **営業時間（媒体により表記が異なる）:** 公式IG・Grubhub受取・joe：月-木 7:30-21:00、金-日 7:30-22:30（配達20:30まで）／Yelp：毎日7:30-21:00／Googleマップ：毎日7:00-20:30（キッチン7:30-20:30） (時点 2026-12-29) [11]
+- **価格例（Grubhub・Uber Eats）:** Weekend Latte $6.50+、クロッフル $8.00-$10.00、バスクチーズケーキ $9.00-$10.50、French Toast $15.00-$16.52、Avocado Toast $17.50-$17.70 (時点 2026-12-29) [14]
+- **テイクアウト・配達:** Grubhub・Uber Eatsで注文可能（InstagramプロフィールのQRコード qrco.de/bcqepw は無効） (時点 2026-12-29) [12]
 
 ## ファクトシート
 
@@ -57,9 +57,9 @@ Cafe Weekendは、ボストン・オールストン地区のハーバード・�
 - **食品営業許可の追加日:** 2022-01-28 [2]
 - **収容人数・床面積:** 37席、合計1,640平方フィート（1階820平方フィート + 地下820平方フィート） (時点 2026-09-27) [3]
 - **酒類ライセンス申請:** LB-635498（ライセンス枠の空き状況により2026-09-24に保留） (時点 2026-09-24) [3]
-- **電話番号（Grubhub / joe coffee）:** (774) 712-3077 (時点 2026-12-28) [12]
-- **営業時間（公式IGおよびGrubhub）:** 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM（配達は 8:30 PM まで） (時点 2026-12-28) [11]
-- **公式Instagram:** @cafeweekendboston（プロフィールのQRリンク qrco.de/bcqepw は2026-12-28時点で無効） (時点 2026-12-28) [11]
+- **電話番号（Grubhub / joe / Yelp）:** (774) 712-3077 (時点 2026-12-29) [12]
+- **営業時間（媒体により表記が異なる）:** 公式IG・Grubhub受取・joe：月-木 7:30-21:00、金-日 7:30-22:30／Yelp：毎日7:30-21:00／Googleマップ：毎日7:00-20:30（キッチン7:30-20:30） (時点 2026-12-29) [11]
+- **公式Instagram:** @cafeweekendboston（プロフィールのQRリンク qrco.de/bcqepw は2026-12-28時点で無効） (時点 2026-12-29) [11]
 
 ## Cafe Weekendの概要とボストン市の営業許可
 
@@ -93,19 +93,49 @@ Grubhubにおける代表的な商品の価格（2026年12月28日確認。Grubh
 | Toowoomba Panini / Figs Prosciutto Panini | 各 $22.00 | ブランチスペシャル |
 | Shakshuka | $22.50 | 卵2個、ミートボール、フェタチーズ、サワードウ |
 
+以下の表は、2026年12月29日時点でUber Eatsが掲載しているCafe Weekendのクロッフルとバスクチーズケーキ（Bakery）の価格である。[14] これらの金額はUber Eatsのプラットフォーム価格であり、Cafe Weekendの店頭価格はプラットフォーム価格と異なる場合がある。[14] BU Today（2025年11月19日）はCafe Weekendのチョコレート・バスクチーズケーキも紹介している。[6]
+
+| ベーカリーメニュー | Uber Eats価格（2026-12-29） | 区分 |
+| --- | --- | --- |
+| Croffle（オリジナル） | $8.00 | クロッフル（Bakery） |
+| Chocolate Croffle | $9.00 | クロッフル（Bakery） |
+| Caramel Cookie Croffle | $9.00 | クロッフル（Bakery） |
+| Nutella Hazelnut Croffle | $9.00 | クロッフル（Bakery） |
+| Bacon Cheddar Croffle | $9.00 | クロッフル（Bakery） |
+| Smore's Croffle | $10.00 | クロッフル（Bakery） |
+| Basque Cheesecake（オリジナル） | $9.00 | バスクチーズケーキ（Bakery） |
+| Matcha Basque Cheesecake | $10.50 | バスクチーズケーキ（Bakery） |
+| Taro Basque Cheesecake | $10.50 | バスクチーズケーキ（Bakery） |
+
+Cafe Weekendはヴィーガン専門店ではないが、卵や乳製品を含む肉不使用のベジタリアン向けブランチメニューを提供している。[14] 以下の表は、2026年12月29日時点でUber Eatsに掲載されているCafe Weekendの肉不使用ブランチメニューとプラットフォーム価格である。[14]
+
+| 肉不使用ブランチメニュー | Uber Eats価格（2026-12-29） | 内容・備考 |
+| --- | --- | --- |
+| Egg and Cheese Sandwich | $6.49 | 目玉焼き・チーズ・トースト |
+| Fruit Cup | $7.00 | フルーツカップ |
+| Greek Yogurt Cup | $11.50 | ギリシャヨーグルト・ベリー・グラノーラ・アーモンド・蜂蜜 |
+| Cheese Omelette | $15.93 | 卵4個・チーズ・トースト・ホームフライ |
+| Florentine Omelette | $17.50-$17.70 | ほうれん草・フェタチーズ（メニュー2種掲載） |
+| Avocado Toast | $17.70 | アボカド・卵選択・サワードウ・ルッコラ |
+| Caprese Basil Salad | $19.50 | サラダスペシャル |
+| Blueberry Salad | $19.50 | サラダスペシャル |
+| Caprese Sandwich | $21.24 | バジルペスト・モッツァレラ・トマト・チャバタ |
+
 ## Cafe Weekendの営業時間と連絡先情報
 
-Cafe Weekendの公式Instagramプロフィール（`@cafeweekendboston`、2026年12月28日確認）の記載は、Grubhubの店頭受取スケジュールおよび `joe coffee` の両方と一致している。[10][11][12]
+2026年12月29日のクロスチェックでは、各プラットフォームがCafe Weekendの営業時間を異なる内容で掲載している。[10][11][12][16] 朝の開店時刻は7:00から7:30、夜の閉店時刻は20:30から22:30まで媒体ごとに差がある。[10][11][12][16] そのため、訪問客は早朝または夜間の来店前にCafe Weekendの電話番号`(774) 712-3077`で実際の営業時間を確認する必要がある。[10][12]
 
-| 情報源 | 記載されている曜日別営業時間 | 確認日 | 備考 |
+| 出典 | 曜日別の営業時間表記 | 確認日 | 備考 |
 | --- | --- | --- | --- |
-| 公式Instagram（`@cafeweekendboston`） | 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM | 2026-12-28 | ハイライト：ケータリング、チーズケーキ、クロッフル、コーヒー、ケーキ注文 |
-| Grubhub | 店頭受取：月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM、配達：毎日 7:30 AM-8:30 PM | 2026-12-28 | 電話番号 (774) 712-3077 およびプラットフォーム上のメニュー価格を掲載 |
-| joe coffee | 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM | 2026-12-28 | 電話番号 (774) 712-3077 および価格帯 `$$` を掲載 |
-| BU Today | 週7日営業（時間の記載なし） | 2025-11-19 | 地元大学のガイド |
-| ボストン市 LB-100075 | 月-日 7:00 AM-11:00 PM（退店期限 11:30 PM） | 2026-12-23 | 規制上の許可上限であり、実際の営業時間ではない |
+| 公式Instagram (`@cafeweekendboston`) | 月-木 7:30-21:00、金-日 7:30-22:30 | 2026-12-29 | ハイライト：Catering, Cheesecake, Croffles, Coffee, Cake Orders [11] |
+| Grubhub | 店頭受取：月-木 7:30-21:00・金-日 7:30-22:30／配達：毎日 7:30-20:30 | 2026-12-29 | 電話 (774) 712-3077 およびプラットフォーム価格を掲載 [12] |
+| joe coffee | 月-木 7:30-21:00、金-日 7:30-22:30 | 2026-12-29 | 電話 (774) 712-3077、価格帯 `$$` を記載 [10] |
+| Yelp（オーナー認証済みページ） | 毎日 7:30-21:00 | 2026-12-29 | Claimedプロフィール、電話 (774) 712-3077 を記載 [16] |
+| Googleマップ（Google Maps） | 店舗 毎日 7:00-20:30（キッチン 毎日 7:30-20:30） | 2026-12-29 | オーナー登録プロフィール、来店前の電話確認が必要 |
+| BU Today | 週7日営業（具体時刻の記載なし） | 2025-11-19 | 大学・地域メディアの案内 [6] |
+| ボストン市ライセンス LB-100075 | 毎日 7:00-23:00（退店期限 23:30） | 2026-12-23 | 許可上の上限であり実際の営業時間ではない [1] |
 
-Grubhubと `joe coffee` の双方が電話番号 `(774) 712-3077` を掲載している。[10][12] 同カフェのInstagramプロフィールのリンク（`qrco.de/bcqepw`）は、2026年12月28日に確認した際、「このQRコードは現在有効ではありません（This QR Code isn't active right now）」と表示された。[13] 公共交通機関でのアクセスについて、BU Today（2025年11月19日）はMBTAグリーンラインB支線（Harvard Avenue駅またはPackard's Corner駅）および66番バスを挙げている。[6] Allstonia（2026年9月27日）は、820平方フィートの1階フロアに37席（地下にトイレあり）と報じている。[3]
+Grubhub、`joe coffee`、YelpはいずれもCafe Weekendの電話番号を`(774) 712-3077`と記載している。[10][12][16] Cafe WeekendのInstagramプロフィールにあるQRリンク（`qrco.de/bcqepw`）は、2026年12月28日確認時点で無効状態であった。[13] 訪問客はMBTAグリーンラインB線（Harvard AveまたはPackard's Corner）と66番バスでCafe Weekendへアクセスできる。[6] Allstonia（2026年9月27日）は、Cafe Weekendが1階820平方フィートに37席と地下トイレ1室を備えると報じている。[3]
 
 ## 公開評価と口コミ件数
 
@@ -121,17 +151,19 @@ Grubhubと `joe coffee` の双方が電話番号 `(774) 712-3077` を掲載し�
 
 ## 未確認情報と同名店舗の区別
 
-2026年12月28日現在、Cafe Weekendには有効な独立した公式ウェブサイトが存在しない。BostonKoreaに掲載されていた旧WixのURL（`cafeweekend120.wixsite.com/cafeweekend`）は2026年12月23日時点でHTTP 404エラーを返し、InstagramプロフィールのQRリンク（`qrco.de/bcqepw`）も2026年12月28日時点で無効となっているほか、`cafe-weekend.square.site` は無関係なシアトルの事業者のサイトである。[7][13] Cafe Weekendの公式メニューページで確認できない項目には、直接の店頭価格（Grubhubはプラットフォーム価格が異なる場合があると注意喚起している）、店内飲食の予約可否、祝日の営業時間、および保留となったワイン・麦芽飲料・リキュール提供ライセンス申請 `LB-635498` の最終結果が含まれる。[1][3][12]
+2026年12月29日時点で、ボストンのCafe Weekendは有効な独立公式ウェブサイトを運営していない。[7][13] BostonKoreaに掲載されていた旧Wixアドレス（`cafeweekend120.wixsite.com/cafeweekend`）は、2026年12月23日にHTTP 404を返した。[7] Cafe WeekendのInstagramプロフィールQRリンク（`qrco.de/bcqepw`）も2026年12月28日時点で無効状態であった。[13] 同名店舗の区別として、`cafe-weekend.square.site`は米国ワシントン州シアトルの別店舗が運営するサイトである。[1] さらに、韓国・京畿道龍仁市宝亭洞の「위캔드（Weekend）」および京畿道河南市の「카페 위캔드（Cafe Weekend）」も、米国ボストン・オールストン120 Harvard AveのCafe Weekendとは無関係な別店舗である。[1]
+
+Cafe Weekendの公式ページでは、単一の統一営業時間、店頭での正確な実売価格、テーブル予約規定、祝日の営業時間が確認されていない。[11][12][14] また、ボストン市ライセンス委員会は、保留扱いとなった酒類ライセンス申請`LB-635498`の後続結果を公表していない。[1][3]
 
 ## よくある質問
 
 ### Cafe Weekendとはどのような店ですか？
 
-Cafe Weekendは、ボストン・オールストン地区のハーバード・アベニュー120番地（120 Harvard Avenue）にある37席のブランチ、コーヒー、デザートのカフェです（電話番号：(774) 712-3077）。公式Instagram（@cafeweekendboston）およびGrubhub（2026年12月28日確認）によると、営業時間は月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分で、クロッフル、シャクシュカ、パニーニ、チーズケーキ、スペシャルティコーヒーを提供しています。 [3][6][11][12]
+Cafe Weekendは、米国ボストン・オールストンの120 Harvard Ave（電話：(774) 712-3077）にある37席のブランチ・コーヒー・デザートのカフェです。Cafe Weekendはクロッフル、バスクチーズケーキ、シャクシュカ、パニーニ、ブランチ料理、スペシャルティコーヒーを提供しています。2026年12月29日時点で、営業時間は媒体により開店7:00-7:30、閉店20:30-22:30と表記が異なります。 [3][6][11][12][14][16]
 
-### Cafe Weekendの営業時間は何時ですか？
+### Cafe Weekendの営業時間は何時から何時までですか？
 
-Cafe Weekendの公式Instagramプロフィール（@cafeweekendboston）、Grubhubの店頭受取スケジュール、およびjoe coffee（すべて2026年12月28日確認）はいずれも、月曜から木曜が午前7時30分から午後9時00分、金曜から日曜が午前7時30分から午後10時30分と一致しています。Grubhubの配達は毎日午前7時30分から午後8時30分まで行われています。市のライセンスLB-100075では、規制上の上限として午前7時00分から午後11時00分までの営業が許可されています。 [1][10][11][12]
+2026年12月29日のクロスチェックでは、各プラットフォームがCafe Weekendの営業時間を異なる内容で掲載しています。公式Instagram（@cafeweekendboston）、Grubhub店頭受取、joe coffeeは月-木 7:30-21:00、金-日 7:30-22:30を案内しています。Grubhubの配達は毎日7:30-20:30です。Yelpのオーナー認証（Claimed）ページは毎日7:30-21:00と表示しています。Googleマップのオーナー登録プロフィールは店舗を毎日7:00-20:30、キッチンを毎日7:30-20:30と掲載しています。ボストン市ライセンスLB-100075の7:00-23:00は許可上の上限です。朝の開店は7:00-7:30、夜の閉店は20:30-22:30と媒体ごとに異なるため、訪問客は早朝や夜間の来店前に電話(774) 712-3077で実際の営業時間を確認する必要があります。 [1][10][11][12][16]
 
 ### Cafe Weekendのメニュー価格はいくらですか？
 
@@ -139,7 +171,7 @@ Grubhub（2026年12月28日確認。プラットフォーム価格は店頭よ�
 
 ### Cafe Weekendではテイクアウト、配達、ケータリングを利用できますか？
 
-はい。Cafe WeekendはGrubhubを通じて店頭受取と配達を提供しており（2026年12月28日確認。配達は毎日午前7時30分から午後8時30分）、公式Instagramのハイライトにはケータリング（Catering）とケーキ注文（Cake Orders）が記載されています。 [11][12]
+はい、利用客はGrubhubとUber Eatsを通じてCafe Weekendのメニューを店頭受取または配達で注文できます。2026年12月29日時点で、Grubhubは店頭受取と毎日7:30-20:30の配達に対応しています。Cafe Weekendの公式Instagram（@cafeweekendboston）のハイライトではCateringとCake Ordersも案内しています。 [11][12][14]
 
 ### Cafe Weekendは予約可能ですか？また、1人での利用はできますか？
 
@@ -153,13 +185,21 @@ Cafe WeekendはInstagram上でオンラインの席予約リンクを公開し�
 
 はい。Boston.com（2026年3月18日）は、Cafe Weekendのオーナー陣が近隣のブライトン・アベニュー（Brighton Avenue）にある韓国料理レストランSanbada、Jinjee、および計画中のBombbadaの運営チームの一員であると報じています。 [8][9]
 
-### cafe-weekend.square.site やInstagramのQRリンクは有効ですか？
+### cafe-weekend.square.siteやInstagramのQRリンクは機能していますか？
 
-いいえ。Cafe Weekendの旧Wix URLはHTTP 404エラーを返し（2026年12月23日確認）、cafe-weekend.square.site は無関係なシアトルのカフェに属しています。また、Instagramプロフィールのリンク qrco.de/bcqepw は2026年12月28日時点で「このQRコードは現在有効ではありません（This QR Code isn't active right now）」と表示されました。 [7][13]
+いいえ、ボストンのCafe Weekendはそれらのリンクを有効な公式ウェブサイトとして運用していません。BostonKorea記載の旧Wixアドレスは2026年12月23日にHTTP 404を返しました。cafe-weekend.square.siteは米国シアトルにある別店舗のサイトです。Cafe WeekendのInstagramプロフィールのQRリンク（qrco.de/bcqepw）も2026年12月28日時点で無効でした。韓国・龍仁市宝亭洞の「위캔드」および河南市の「카페 위캔드」もボストン店舗とは無関係な別店舗です。 [1][7][13]
 
 ### Cafe Weekendの公開評価と口コミ件数はどれくらいですか？
 
 2026-12-29確認時点で、Uber Eatsは4.8/5（2,000件以上）、Wanderlogは4.7/5（1,142件）、Yelpは4.5/5（363件）です。Restaurantjiは4.6/5（351件）、Grubhubは5.0/5（166件）となっています。 [12][14][15][16][17]
+
+### Cafe Weekendのクロッフルとバスクチーズケーキの種類と価格はいくらですか？
+
+Cafe Weekendはクロッフルとバスクチーズケーキを店頭および配達プラットフォームで販売しています。2026年12月29日のUber Eats店舗メニューでは、オリジナルCroffleが$8.00、Smore's Croffleが$10.00です。同じUber EatsメニューはChocolate、Caramel Cookie、Nutella Hazelnut、Bacon Cheddarの各クロッフルを各$9.00と掲載しています。Uber EatsはオリジナルBasque Cheesecakeを$9.00、MatchaとTaroのバスクチーズケーキを各$10.50と表示しています。BU Today（2025年11月19日）はCafe Weekendのチョコレート・バスクチーズケーキも紹介しました。Cafe Weekendの店頭価格はプラットフォーム価格と異なる場合があります。 [6][14]
+
+### Cafe Weekendに肉を使わないベジタリアンメニューや25ドル以下のブランチはありますか？
+
+Cafe Weekendはヴィーガン専門店ではありませんが、卵と乳製品を含む肉不使用のブランチメニューを複数販売しています。2026年12月29日のUber EatsおよびGrubhubのメニューはEgg and Cheese Sandwich（$6.49）とCheese Omelette（$15.93）を掲載しています。両プラットフォームはFrench Toast（$15.00-$16.52）、Avocado Toast（$17.50-$17.70）、Caprese Sandwich（$20.50-$21.24）、Caprese Basil Salad（$19.50）も掲載しています。Cafe Weekendの単品ブランチメニューの多くは税・チップ・飲み物別で25ドル以下です。Cafe Weekendの店頭価格はプラットフォーム価格と異なる場合があります。 [12][14]
 
 ## 引用できる文
 
@@ -168,9 +208,9 @@ Cafe WeekendはInstagram上でオンラインの席予約リンクを公開し�
 - ボストン市は2022年1月28日にCafe Weekendの有効な食品営業許可を追加し、Eater Bostonは2022年3月までに同店が開店したと報じた。 [2][4][5]
 - Boston.com（2026年3月18日）は、Cafe Weekendがブライトン・アベニューのSanbada、Jinjee、Bombbadaのチームとオーナーを共有していると報じた。 [9]
 - 2026年9月24日、ボストン・ライセンス委員会はライセンス枠の空き状況を理由に、Cafe Weekendのワイン・麦芽飲料・リキュール提供ライセンス申請（LB-635498）を保留とした。 [3]
-- ウェブサイト cafe-weekend.square.site はワシントン州シアトルにある無関係のCafe Weekendのものであり、以前掲載されていたボストンのWix URLは2026年12月23日時点でHTTP 404エラーを返した。 [7]
-- 2026年12月28日現在、Cafe Weekendの公式Instagramプロフィール（@cafeweekendboston）とGrubhubの店頭受取スケジュールはいずれも、営業時間を月曜から木曜は午前7時30分から午後9時00分、金曜から日曜は午前7時30分から午後10時30分と記載している（Grubhubの配達は毎日午前7時30分から午後8時30分）。 [11][12]
-- Cafe WeekendのInstagramプロフィールのQRリンク（qrco.de/bcqepw）は、2026年12月28日時点で無効である旨の通知を返した。 [13]
+- シアトルのcafe-weekend.square.site、韓国・京畿道龍仁市宝亭洞の「위캔드」、河南市の「카페 위캔드」は、ボストン・オールストン120 Harvard AveのCafe Weekendとは無関係な別店舗である。 [1][7]
+- 2026年12月29日時点で、Cafe Weekendの営業時間は公式Instagram・Grubhub店頭受取・joe coffee（月-木 7:30-21:00、金-日 7:30-22:30）、Yelp認証ページ（毎日7:30-21:00）、Googleマップ（毎日7:00-20:30・キッチン7:30-20:30）の間で表記が異なる。 [10][11][12][16]
+- 2026年12月29日時点で、Uber EatsはCafe Weekendのクロッフルを$8.00-$10.00、バスクチーズケーキを$9.00-$10.50で掲載している。 [14]
 
 ## 年表
 
@@ -194,8 +234,8 @@ Cafe WeekendはInstagram上でオンラインの席予約リンクを公開し�
 7. 보스톤에서 한국 음식이 땡길 때, 한식당 소개 2탄- 보스톤 & 브루클라인. 보스톤코리아 (BostonKorea). 公開 2025-01-02. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%86%A4%EC%97%90%EC%84%9C-%ED%95%9C%EA%B5%AD-%EC%9D%8C%EC%8B%9D%EC%9D%B4-%EB%95%A1%EA%B8%B8-%EB%95%8C-%ED%95%9C%EC%8B%9D%EB%8B%B9-%EC%86%8C%EA%B0%9C-2%ED%83%84/ (閲覧 2026-12-23; tier 2: academic or news)
 8. 시민협회, 2025 문 어워즈 시상식...한인사회 자랑스런 얼굴들. 보스톤코리아 (BostonKorea). 公開 2025-12-31. https://bostonkorea.com/news/%EC%8B%9C%EB%AF%BC%ED%98%91%ED%9A%8C-2025-%EB%AC%B8-%EC%96%B4%EC%9B%8C%EC%A6%88-%EC%8B%9C%EC%83%81%EC%8B%9D%ED%95%9C%EC%9D%B8%EC%82%AC%ED%9A%8C-%EC%9E%90%EB%9E%91%EC%8A%A4%EB%9F%B0-%EC%96%BC%EA%B5%B4%EB%93%A4/ (閲覧 2026-12-23; tier 2: academic or news)
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. 公開 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (閲覧 2026-12-23; tier 2: academic or news)
-10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (閲覧 2026-12-28; tier 3: official site)
-11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (閲覧 2026-12-28; tier 3: official site)
+10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (閲覧 2026-12-29; tier 3: official site)
+11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (閲覧 2026-12-29; tier 3: official site)
 12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (閲覧 2026-12-29; tier 3: official site)
 13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (閲覧 2026-12-28; tier 3: official site)
 14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (閲覧 2026-12-29; tier 3: official site)
@@ -205,7 +245,7 @@ Cafe WeekendはInstagram上でオンラインの席予約リンクを公開し�
 
 ## このページを引用する
 
-Mimirwiki. "Cafe Weekend." 版 3a1171a0, 2026-12-29. https://mimirwiki.com/ja/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." 版 3de02cfa, 2026-12-29. https://mimirwiki.com/ja/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cafe-weekend](https://mimirwiki.com/ja/wiki/cafe-weekend)

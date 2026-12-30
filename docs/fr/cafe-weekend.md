@@ -4,7 +4,7 @@ subtitle: "Café servant des brunchs, des cafés et des desserts au 120 Harvard 
 canonical_url: https://mimirwiki.com/fr/wiki/cafe-weekend
 language: fr
 page_class: entity
-revision_sha256: 964f6e7fc8c88f17ea56a2bac97962a4f8049b2cc9f110fa89ee4edd5f7afafb
+revision_sha256: 84fbf3d12f7016e340535458afaa112f9281f61075930e7fccd23c2f4797cd02
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 17
@@ -31,19 +31,19 @@ translations:
 
 # Cafe Weekend
 
-> Cafe Weekend (120 Harvard Ave, Allston, MA ; (774) 712-3077) est un café de brunchs, cafés et desserts. Selon son Instagram officiel @cafeweekendboston et Grubhub (2026-12-28), le retrait est assuré du lundi au jeudi de 7 h 30 à 21 h 00 et du vendredi au dimanche de 7 h 30 à 22 h 30 (livraison jusqu'à 20 h 30). Prix sur Grubhub : Weekend Latte dès 6,50 $, French Toast 15,00 $, Avocado Toast 17,50 $, Shakshuka 22,50 $ (les prix sur place peuvent être inférieurs).
+> Cafe Weekend est un café de brunch, café et desserts situé au 120 Harvard Avenue à Allston, Boston (téléphone : (774) 712-3077). Au 2026-12-29, les horaires diffèrent selon les canaux : Instagram, le retrait Grubhub et joe coffee indiquent lun.-jeu. 7 h 30-21 h 00 et ven.-dim. 7 h 30-22 h 30 (livraison Grubhub tous les jours 7 h 30-20 h 30), Yelp revendiqué indique tous les jours 7 h 30-21 h 00, et Google Maps indique tous les jours 7 h 00-20 h 30 (cuisine 7 h 30-20 h 30). Les visiteurs doivent appeler le (774) 712-3077 pour vérifier les horaires réels. Grubhub et Uber Eats affichent Weekend Latte $6.50+, croffles $8.00-$10.00, cheesecakes basques $9.00-$10.50, French Toast $15.00-$16.52 et Avocado Toast $17.50-$17.70.
 
-Cafe Weekend est un café indépendant proposant brunchs, cafés et desserts au 120 Harvard Avenue à Allston, Boston (téléphone : (774) 712-3077 selon Grubhub et joe coffee, vérifié le 2026-12-28). Sa biographie Instagram officielle (@cafeweekendboston) et les horaires de retrait sur Grubhub (tous deux vérifiés le 2026-12-28) indiquent du lundi au jeudi de 7 h 30 à 21 h 00 et du vendredi au dimanche de 7 h 30 à 22 h 30 (livraison Grubhub : tous les jours de 7 h 30 à 20 h 30). Grubhub affiche le Weekend Latte à partir de 6,50 $, le pain perdu (French Toast) à 15,00 $, le toast à l'avocat (Avocado Toast) à 17,50 $ et la chakchouka (Shakshuka) à 22,50 $ (les prix sur place peuvent être inférieurs à ceux de la plateforme).
+Cafe Weekend est un café indépendant de brunch, café et desserts situé au 120 Harvard Avenue à Allston, Boston. Au 2026-12-29, Grubhub, joe coffee et Yelp indiquent le numéro de téléphone (774) 712-3077 pour Cafe Weekend. Au 2026-12-29, les horaires publiés pour Cafe Weekend varient selon les plateformes. Instagram, le retrait Grubhub et joe coffee affichent lun.-jeu. 7 h 30-21 h 00 et ven.-dim. 7 h 30-22 h 30. La page Yelp revendiquée affiche tous les jours 7 h 30-21 h 00, tandis que Google Maps affiche tous les jours 7 h 00-20 h 30 (cuisine 7 h 30-20 h 30). Les clients doivent appeler le (774) 712-3077 pour confirmer les horaires réels avant une visite tôt le matin ou tard le soir. Les menus des plateformes indiquent que Cafe Weekend sert Weekend Latte ($6.50+), croffles ($8.00-$10.00), cheesecakes basques ($9.00-$10.50), French Toast ($15.00-$16.52) et Shakshuka ($22.50-$23.01).
 
 **Aussi connu sous le nom de:** Café Weekend, 카페 위캔드, 카페 위켄드, 위캔드, 위켄드, Beetle's Lunch, Inc.
 
 ## Faits clés
 
 - **Adresse:** 120 Harvard Ave, Allston, MA 02134 [1]
-- **Téléphone (Grubhub et joe):** (774) 712-3077 (au 2026-12-28) [12]
-- **Horaires (IG officiel et Grubhub):** Lun.-jeu. 7 h 30-21 h 00 ; ven.-dim. 7 h 30-22 h 30 (livraison tous les jours 7 h 30-20 h 30) (au 2026-12-28) [11]
-- **Exemples de prix (Grubhub):** Weekend Latte 6,50 $+, French Toast 15,00 $, Avocado Toast 17,50 $, Shakshuka 22,50 $ (au 2026-12-28) [12]
-- **Retrait et livraison:** Retrait et livraison via Grubhub (aucun lien officiel de commande en ligne actif ; code QR de la bio inactif) (au 2026-12-28) [12]
+- **Téléphone (Grubhub, joe, Yelp):** (774) 712-3077 (au 2026-12-29) [12]
+- **Horaires (variables selon le canal):** IG/Grubhub retrait/joe : lun.-jeu. 7 h 30-21 h 00, ven.-dim. 7 h 30-22 h 30 (livraison 20 h 30) ; Yelp : tlj 7 h 30-21 h 00 ; Google Maps : tlj 7 h 00-20 h 30 (cuisine 7 h 30-20 h 30) (au 2026-12-29) [11]
+- **Exemples de prix (Grubhub et Uber Eats):** Weekend Latte $6.50+, croffles $8.00-$10.00, cheesecakes basques $9.00-$10.50, French Toast $15.00-$16.52, Avocado Toast $17.50-$17.70 (au 2026-12-29) [14]
+- **Retrait et livraison:** Commandes disponibles via Grubhub et Uber Eats (lien QR Instagram qrco.de/bcqepw inactif) (au 2026-12-29) [12]
 
 ## Informations de base
 
@@ -57,9 +57,9 @@ Cafe Weekend est un café indépendant proposant brunchs, cafés et desserts au 
 - **Ajout de la licence alimentaire:** 2022-01-28 [2]
 - **Capacité et superficie:** 37 places ; 1 640 pi² au total (820 pi² au rez-de-chaussée + 820 pi² au sous-sol) (au 2026-09-27) [3]
 - **Demande de licence d'alcool:** LB-635498 ajournée le 2026-09-24 en raison de la disponibilité des licences (au 2026-09-24) [3]
-- **Téléphone (Grubhub / joe coffee):** (774) 712-3077 (au 2026-12-28) [12]
-- **Horaires (IG officiel et Grubhub):** Lun.-jeu. 7 h 30-21 h 00 ; ven.-dim. 7 h 30-22 h 30 (livraison jusqu'à 20 h 30) (au 2026-12-28) [11]
-- **Instagram officiel:** @cafeweekendboston (lien QR de la bio qrco.de/bcqepw inactif le 2026-12-28) (au 2026-12-28) [11]
+- **Téléphone (Grubhub / joe / Yelp):** (774) 712-3077 (au 2026-12-29) [12]
+- **Horaires (variables selon le canal):** IG/Grubhub retrait/joe : lun.-jeu. 7 h 30-21 h 00, ven.-dim. 7 h 30-22 h 30 ; Yelp : tlj 7 h 30-21 h 00 ; Google Maps : tlj 7 h 00-20 h 30 (cuisine 7 h 30-20 h 30) (au 2026-12-29) [11]
+- **Instagram officiel:** @cafeweekendboston (lien QR qrco.de/bcqepw inactif au 2026-12-28) (au 2026-12-29) [11]
 
 ## Présentation de Cafe Weekend et licences de la ville de Boston
 
@@ -93,19 +93,49 @@ Prix indicatifs relevés sur Grubhub (vérifiés le 2026-12-28 ; Grubhub précis
 | Toowoomba Panini / Figs Prosciutto Panini | 22,00 $ chacun | Spécialités brunch |
 | Shakshuka | 22,50 $ | 2 œufs, boulettes de viande, feta, pain au levain |
 
+Le tableau ci-dessous recense les prix des croffles et cheesecakes basques (Bakery) de Cafe Weekend publiés sur Uber Eats au 2026-12-29.[14] Ces montants correspondent aux tarifs de la plateforme Uber Eats et les prix en salle de Cafe Weekend peuvent différer.[14] BU Today (2025-11-19) a également mentionné le cheesecake basque au chocolat de Cafe Weekend.[6]
+
+| Pâtisserie (Bakery) | Prix Uber Eats (2026-12-29) | Catégorie |
+| --- | --- | --- |
+| Croffle (original) | $8.00 | Croffle (Bakery) |
+| Chocolate Croffle | $9.00 | Croffle (Bakery) |
+| Caramel Cookie Croffle | $9.00 | Croffle (Bakery) |
+| Nutella Hazelnut Croffle | $9.00 | Croffle (Bakery) |
+| Bacon Cheddar Croffle | $9.00 | Croffle (Bakery) |
+| Smore's Croffle | $10.00 | Croffle (Bakery) |
+| Basque Cheesecake (original) | $9.00 | Cheesecake basque (Bakery) |
+| Matcha Basque Cheesecake | $10.50 | Cheesecake basque (Bakery) |
+| Taro Basque Cheesecake | $10.50 | Cheesecake basque (Bakery) |
+
+Cafe Weekend n'est pas un établissement exclusivement végane, mais Cafe Weekend propose des plats de brunch végétariens sans viande contenant des œufs et des produits laitiers.[14] Le tableau ci-dessous présente les options de brunch sans viande de Cafe Weekend et leurs prix Uber Eats au 2026-12-29.[14]
+
+| Plat de brunch sans viande | Prix Uber Eats (2026-12-29) | Ingrédients / notes |
+| --- | --- | --- |
+| Egg and Cheese Sandwich | $6.49 | Œufs frits, fromage, pain grillé |
+| Fruit Cup | $7.00 | Coupe de fruits |
+| Greek Yogurt Cup | $11.50 | Yaourt grec, baies, granola, amandes, miel |
+| Cheese Omelette | $15.93 | 4 œufs, fromage, toast, pommes de terre |
+| Florentine Omelette | $17.50-$17.70 | Épinards et feta (deux entrées au menu) |
+| Avocado Toast | $17.70 | Avocat, œuf au choix, levain, roquette |
+| Caprese Basil Salad | $19.50 | Salade spéciale |
+| Blueberry Salad | $19.50 | Salade spéciale |
+| Caprese Sandwich | $21.24 | Pesto basilic, mozzarella, tomate, ciabatta |
+
 ## Horaires d'ouverture et coordonnées de Cafe Weekend
 
-La biographie Instagram officielle de Cafe Weekend (`@cafeweekendboston`, vérifiée le 2026-12-28) concorde à la fois avec les horaires de retrait de Grubhub et avec `joe coffee` :[10][11][12]
+Les vérifications croisées du 2026-12-29 montrent que les plateformes publiques affichent des horaires différents pour Cafe Weekend.[10][11][12][16] L'ouverture indiquée varie de 7 h 00 à 7 h 30 et la fermeture varie de 20 h 30 à 22 h 30.[10][11][12][16] Les visiteurs doivent appeler Cafe Weekend au `(774) 712-3077` afin de confirmer les horaires réels avant une visite matinale ou tardive.[10][12]
 
-| Source | Horaires journaliers indiqués | Date de vérification | Notes |
+| Source | Horaires publiés par jour | Date vérifiée | Remarques |
 | --- | --- | --- | --- |
-| Instagram officiel (`@cafeweekendboston`) | Lun.-jeu. 7 h 30-21 h 00 ; ven.-dim. 7 h 30-22 h 30 | 2026-12-28 | Stories à la une : service traiteur (Catering), Cheesecake, Croffles, Café, commandes de gâteaux (Cake Orders) |
-| Grubhub | Retrait : lun.-jeu. 7 h 30-21 h 00, ven.-dim. 7 h 30-22 h 30 ; livraison : tous les jours 7 h 30-20 h 30 | 2026-12-28 | Indique le téléphone (774) 712-3077 et les tarifs de la plateforme |
-| joe coffee | Lun.-jeu. 7 h 30-21 h 00 ; ven.-dim. 7 h 30-22 h 30 | 2026-12-28 | Indique le téléphone (774) 712-3077 et la gamme de prix `$$` |
-| BU Today | Ouvert sept jours sur sept (horaires non précisés) | 2025-11-19 | Guide universitaire local |
-| Ville de Boston LB-100075 | Lun.-dim. 7 h 00-23 h 00 (évacuation des clients à 23 h 30) | 2026-12-23 | Plafond réglementaire de la licence, et non horaires d'ouverture réels |
+| Instagram officiel (`@cafeweekendboston`) | Lun.-jeu. 7 h 30-21 h 00 ; ven.-dim. 7 h 30-22 h 30 | 2026-12-29 | À la une : Catering, Cheesecake, Croffles, Coffee, Cake Orders [11] |
+| Grubhub | Retrait : lun.-jeu. 7 h 30-21 h 00, ven.-dim. 7 h 30-22 h 30 ; Livraison : tlj 7 h 30-20 h 30 | 2026-12-29 | Publie le téléphone (774) 712-3077 et les prix plateforme [12] |
+| joe coffee | Lun.-jeu. 7 h 30-21 h 00 ; ven.-dim. 7 h 30-22 h 30 | 2026-12-29 | Publie le téléphone (774) 712-3077 et la gamme `$$` [10] |
+| Yelp (fiche revendiquée) | Tous les jours 7 h 30-21 h 00 | 2026-12-29 | Fiche revendiquée (Claimed), téléphone (774) 712-3077 [16] |
+| Google Maps | Établissement tlj 7 h 00-20 h 30 (cuisine tlj 7 h 30-20 h 30) | 2026-12-29 | Fiche gérée par l'établissement ; confirmer par téléphone |
+| BU Today | Ouvert sept jours sur sept (sans horaires précis) | 2025-11-19 | Guide universitaire local [6] |
+| Ville de Boston LB-100075 | Tous les jours 7 h 00-23 h 00 (sortie 23 h 30) | 2026-12-23 | Plafond réglementaire de licence, non les horaires réels [1] |
 
-Grubhub et `joe coffee` mentionnent tous deux le numéro de téléphone `(774) 712-3077`.[10][12] Le lien figurant dans la biographie Instagram du café (`qrco.de/bcqepw`) renvoyait le message « Ce code QR n'est pas actif pour le moment » ("This QR Code isn't active right now") lors de la vérification du 2026-12-28.[13] Pour l'accès en transports en commun, BU Today (2025-11-19) indique la ligne verte B de la MBTA (arrêts Harvard Avenue ou Packard's Corner) ainsi que le bus n° 66.[6] Allstonia (2026-09-27) fait état de 37 places assises au rez-de-chaussée de 820 pieds carrés (avec toilettes au sous-sol).[3]
+Grubhub, `joe coffee` et Yelp publient tous le numéro `(774) 712-3077` pour joindre Cafe Weekend.[10][12][16] Le lien QR figurant dans la biographie Instagram de Cafe Weekend (`qrco.de/bcqepw`) affichait un état inactif le 2026-12-28.[13] Les visiteurs accèdent à Cafe Weekend par la ligne verte B du MBTA (Harvard Avenue ou Packard's Corner) et par le bus 66.[6] Allstonia (2026-09-27) précise que Cafe Weekend dispose de 37 places sur 820 pieds carrés au rez-de-chaussée et d'une salle de bain au sous-sol.[3]
 
 ## Notes publiques et nombre d'avis
 
@@ -121,17 +151,19 @@ Au 2026-12-29, les notes publiques et le nombre d'avis (plateformes comptant au 
 
 ## Informations non confirmées et homonymie
 
-Au 2026-12-28, Cafe Weekend ne dispose d'aucun site Web indépendant actif : l'ancienne adresse Wix citée par BostonKorea (`cafeweekend120.wixsite.com/cafeweekend`) a renvoyé une erreur HTTP 404 le 2026-12-23, le lien QR de sa biographie Instagram (`qrco.de/bcqepw`) est inactif au 2026-12-28, et le site `cafe-weekend.square.site` appartient à une entreprise distincte située à Seattle.[7][13] Les éléments non confirmés faute d'une carte officielle publiée en propre par Cafe Weekend comprennent les tarifs exacts pratiqués directement sur place (Grubhub avertit que les prix de la plateforme peuvent différer), la possibilité de réserver une table pour manger sur place, les horaires des jours fériés et l'issue de la demande ajournée de licence pour vins, boissons maltées et liqueurs `LB-635498`.[1][3][12]
+Au 2026-12-29, le Cafe Weekend de Boston n'exploite aucun site web autonome actif.[7][13] L'ancienne adresse Wix citée par BostonKorea (`cafeweekend120.wixsite.com/cafeweekend`) a renvoyé une erreur HTTP 404 le 2026-12-23.[7] Le lien QR du profil Instagram de Cafe Weekend (`qrco.de/bcqepw`) restait inactif le 2026-12-28.[13] Pour éviter toute confusion, le site `cafe-weekend.square.site` appartient à un café distinct situé à Seattle, dans l'État de Washington.[1] De même, Weekend ('위캔드') à Bojeong-dong (Yongin) et Cafe Weekend ('카페 위캔드') à Hanam, province de Gyeonggi en Corée du Sud, sont des établissements indépendants sans lien avec Cafe Weekend au 120 Harvard Ave à Allston, Boston.[1]
+
+Les pages officielles de Cafe Weekend ne confirment ni un horaire unique harmonisé, ni les prix directs en salle, ni la politique de réservation de tables, ni les horaires des jours fériés.[11][12][14] Par ailleurs, la Boston Licensing Board n'a publié aucune décision ultérieure sur la demande de licence d'alcool ajournée `LB-635498`.[1][3]
 
 ## Questions fréquentes
 
 ### Qu'est-ce que Cafe Weekend ?
 
-Cafe Weekend est un café de 37 places proposant des brunchs, des cafés et des desserts au 120 Harvard Avenue à Allston, Boston (téléphone : (774) 712-3077). Le compte Instagram officiel @cafeweekendboston et Grubhub (vérifiés le 2026-12-28) indiquent une ouverture du lundi au jeudi de 7 h 30 à 21 h 00 et du vendredi au dimanche de 7 h 30 à 22 h 30, avec au menu des croffles, de la chakchouka (shakshuka), des paninis, des cheesecakes et des cafés de spécialité. [3][6][11][12]
+Cafe Weekend est un café de brunch, café et desserts de 37 places situé au 120 Harvard Avenue à Allston, Boston (téléphone : (774) 712-3077). Cafe Weekend sert des croffles, des cheesecakes basques, de la shakshuka, des paninis, des plats de brunch et des cafés de spécialité. Au 2026-12-29, les canaux publics indiquent des horaires différents allant d'une ouverture entre 7 h 00 et 7 h 30 à une fermeture entre 20 h 30 et 22 h 30. [3][6][11][12][14][16]
 
 ### Quels sont les horaires d'ouverture de Cafe Weekend ?
 
-La biographie Instagram officielle de Cafe Weekend (@cafeweekendboston), le planning de retrait de Grubhub et joe coffee (tous vérifiés le 2026-12-28) concordent sur des horaires allant du lundi au jeudi de 7 h 30 à 21 h 00 et du vendredi au dimanche de 7 h 30 à 22 h 30 ; la livraison via Grubhub fonctionne tous les jours de 7 h 30 à 20 h 30. La licence municipale LB-100075 autorise une ouverture de 7 h 00 à 23 h 00 à titre de plafond réglementaire. [1][10][11][12]
+Au 2026-12-29, les plateformes publiques indiquent des horaires différents pour Cafe Weekend. Le compte Instagram officiel (@cafeweekendboston), le retrait Grubhub et joe coffee affichent lun.-jeu. 7 h 30-21 h 00 et ven.-dim. 7 h 30-22 h 30. La livraison Grubhub fonctionne tous les jours de 7 h 30 à 20 h 30. La fiche Yelp revendiquée (Claimed) affiche tous les jours 7 h 30-21 h 00. La fiche Google Maps indique l'établissement tous les jours de 7 h 00 à 20 h 30 et la cuisine de 7 h 30 à 20 h 30. La licence municipale LB-100075 fixe un plafond réglementaire de 7 h 00 à 23 h 00. Comme l'ouverture (7 h 00-7 h 30) et la fermeture (20 h 30-22 h 30) varient selon le canal, les visiteurs doivent appeler le (774) 712-3077 avant une visite matinale ou tardive. [1][10][11][12][16]
 
 ### Combien coûtent les articles au menu de Cafe Weekend ?
 
@@ -139,7 +171,7 @@ Sur Grubhub (vérifié le 2026-12-28 ; les tarifs de la plateforme peuvent être
 
 ### Cafe Weekend propose-t-il la vente à emporter, la livraison ou un service traiteur ?
 
-Oui. Cafe Weekend propose le retrait sur place et la livraison via Grubhub (vérifié le 2026-12-28 ; livraison tous les jours de 7 h 30 à 20 h 30), et les stories à la une de son compte Instagram officiel mentionnent un service traiteur (Catering) ainsi que les commandes de gâteaux (Cake Orders). [11][12]
+Oui, les clients peuvent commander les plats de Cafe Weekend à emporter ou en livraison via Grubhub et Uber Eats. Au 2026-12-29, Grubhub propose le retrait et la livraison quotidienne de 7 h 30 à 20 h 30. Les stories à la une du compte Instagram officiel de Cafe Weekend (@cafeweekendboston) présentent également les rubriques Catering et Cake Orders. [11][12][14]
 
 ### Cafe Weekend prend-il les réservations ou accepte-t-il les clients seuls ?
 
@@ -153,13 +185,21 @@ Aucune licence d'alcool active n'est enregistrée pour Cafe Weekend au 2026-12-2
 
 Oui. Boston.com (18 mars 2026) a rapporté que les propriétaires de Cafe Weekend font partie de l'équipe d'exploitation des restaurants coréens voisins situés sur Brighton Avenue : Sanbada, Jinjee et le futur Bombbada. [8][9]
 
-### Le site cafe-weekend.square.site ou le lien QR sur Instagram sont-ils actifs ?
+### Le site cafe-weekend.square.site ou le lien QR Instagram sont-ils actifs ?
 
-Non. L'ancienne URL Wix de Cafe Weekend a renvoyé une erreur HTTP 404 (le 2026-12-23), le site cafe-weekend.square.site appartient à un café homonyme sans lien situé à Seattle, et le lien de la biographie Instagram qrco.de/bcqepw affichait « This QR Code isn't active right now » (ce code QR n'est pas actif pour le moment) le 2026-12-28. [7][13]
+Non, le Cafe Weekend de Boston n'exploite aucun de ces liens comme site actif. L'ancienne URL Wix de Cafe Weekend a renvoyé une erreur HTTP 404 le 2026-12-23. Le domaine cafe-weekend.square.site appartient à un autre café situé à Seattle. Le lien QR du profil Instagram (qrco.de/bcqepw) était inactif le 2026-12-28. Weekend à Bojeong-dong (Yongin) et Cafe Weekend à Hanam en Corée du Sud sont aussi des établissements sans lien avec Boston. [1][7][13]
 
 ### Quelles sont les notes publiques et le nombre d'avis de Cafe Weekend ?
 
 Au 2026-12-29, Cafe Weekend affiche 4.8/5 pour 2,000+ évaluations sur Uber Eats, 4.7/5 pour 1,142 avis sur Wanderlog et 4.5/5 pour 363 avis sur Yelp. Restaurantji indique 4.6/5 pour 351 évaluations et Grubhub affiche 5.0/5 pour 166 évaluations. [12][14][15][16][17]
+
+### Quels parfums et prix Cafe Weekend propose-t-il pour les croffles et cheesecakes basques ?
+
+Cafe Weekend vend des croffles et des cheesecakes basques sur place et sur les plateformes de livraison. Sur Uber Eats (vérifié le 2026-12-29), Cafe Weekend affiche le Croffle original à $8.00 et le Smore's Croffle à $10.00. Uber Eats affiche les croffles Chocolate, Caramel Cookie, Nutella Hazelnut et Bacon Cheddar à $9.00 pièce. Uber Eats indique le Basque Cheesecake original à $9.00 et les versions Matcha et Taro à $10.50 chacune. BU Today (2025-11-19) a aussi mentionné le cheesecake basque au chocolat de Cafe Weekend. Les prix en salle de Cafe Weekend peuvent différer des prix des plateformes. [6][14]
+
+### Cafe Weekend propose-t-il des plats végétariens sans viande et des brunchs à moins de 25 dollars ?
+
+Cafe Weekend n'est pas un établissement végane, mais Cafe Weekend sert plusieurs plats de brunch sans viande contenant des œufs et des produits laitiers. Au 2026-12-29, Uber Eats et Grubhub affichent Egg and Cheese Sandwich ($6.49) et Cheese Omelette ($15.93). Ces plateformes listent aussi French Toast ($15.00-$16.52), Avocado Toast ($17.50-$17.70), Caprese Sandwich ($20.50-$21.24) et Caprese Basil Salad ($19.50). La plupart des plats individuels de brunch chez Cafe Weekend coûtent moins de 25 dollars hors taxes, pourboire et boissons. Les prix en salle peuvent différer des prix des plateformes. [12][14]
 
 ## Phrases citables
 
@@ -168,9 +208,9 @@ Au 2026-12-29, Cafe Weekend affiche 4.8/5 pour 2,000+ évaluations sur Uber Eats
 - La ville de Boston a enregistré la licence active d'établissement alimentaire de Cafe Weekend le 28 janvier 2022, et Eater Boston a annoncé son ouverture en mars 2022. [2][4][5]
 - Boston.com (18 mars 2026) a rapporté que Cafe Weekend partage des propriétaires avec l'équipe de Sanbada, Jinjee et Bombbada sur Brighton Avenue. [9]
 - Le 24 septembre 2026, le Boston Licensing Board a ajourné la demande de licence pour vins, boissons maltées et liqueurs de Cafe Weekend (LB-635498) en raison de la disponibilité des licences. [3]
-- Le site Web cafe-weekend.square.site appartient à un autre établissement nommé Cafe Weekend sans aucun lien situé à Seattle (État de Washington), et l'URL Wix de Boston précédemment répertoriée a renvoyé une erreur HTTP 404 le 2026-12-23. [7]
-- Au 2026-12-28, la biographie Instagram officielle de Cafe Weekend (@cafeweekendboston) et les horaires de retrait sur Grubhub indiquent tous deux une ouverture du lundi au jeudi de 7 h 30 à 21 h 00 et du vendredi au dimanche de 7 h 30 à 22 h 30 (livraison Grubhub tous les jours de 7 h 30 à 20 h 30). [11][12]
-- Le lien QR figurant dans la biographie Instagram de Cafe Weekend (qrco.de/bcqepw) a affiché un avis d'inactivité le 2026-12-28. [13]
+- Le site cafe-weekend.square.site de Seattle ainsi que Weekend à Bojeong-dong (Yongin) et Cafe Weekend à Hanam (Corée du Sud) n'ont aucun lien avec Cafe Weekend au 120 Harvard Avenue à Allston, Boston. [1][7]
+- Au 2026-12-29, les horaires publiés de Cafe Weekend varient selon le canal : Instagram, retrait Grubhub et joe coffee indiquent lun.-jeu. 7 h 30-21 h 00 et ven.-dim. 7 h 30-22 h 30, Yelp revendiqué indique tlj 7 h 30-21 h 00, et Google Maps indique tlj 7 h 00-20 h 30 (cuisine 7 h 30-20 h 30). [10][11][12][16]
+- Au 2026-12-29, Uber Eats affiche les croffles de Cafe Weekend entre $8.00 et $10.00 et les cheesecakes basques entre $9.00 et $10.50. [14]
 
 ## Chronologie
 
@@ -194,8 +234,8 @@ Au 2026-12-29, Cafe Weekend affiche 4.8/5 pour 2,000+ évaluations sur Uber Eats
 7. 보스톤에서 한국 음식이 땡길 때, 한식당 소개 2탄- 보스톤 & 브루클라인. 보스톤코리아 (BostonKorea). publié 2025-01-02. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%86%A4%EC%97%90%EC%84%9C-%ED%95%9C%EA%B5%AD-%EC%9D%8C%EC%8B%9D%EC%9D%B4-%EB%95%A1%EA%B8%B8-%EB%95%8C-%ED%95%9C%EC%8B%9D%EB%8B%B9-%EC%86%8C%EA%B0%9C-2%ED%83%84/ (consulté 2026-12-23; tier 2: academic or news)
 8. 시민협회, 2025 문 어워즈 시상식...한인사회 자랑스런 얼굴들. 보스톤코리아 (BostonKorea). publié 2025-12-31. https://bostonkorea.com/news/%EC%8B%9C%EB%AF%BC%ED%98%91%ED%9A%8C-2025-%EB%AC%B8-%EC%96%B4%EC%9B%8C%EC%A6%88-%EC%8B%9C%EC%83%81%EC%8B%9D%ED%95%9C%EC%9D%B8%EC%82%AC%ED%9A%8C-%EC%9E%90%EB%9E%91%EC%8A%A4%EB%9F%B0-%EC%96%BC%EA%B5%B4%EB%93%A4/ (consulté 2026-12-23; tier 2: academic or news)
 9. A Korean trio of restaurants heads to Allston, starting with Sanbada. Boston.com. publié 2026-03-18. https://www.boston.com/food/food-news/2026/03/18/korean-restaurants-allston-sanbada/ (consulté 2026-12-23; tier 2: academic or news)
-10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (consulté 2026-12-28; tier 3: official site)
-11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (consulté 2026-12-28; tier 3: official site)
+10. Cafe Weekend - Boston, MA. joe coffee. https://joe.coffee/locations/ma/boston/cafe-weekend-boston/ (consulté 2026-12-29; tier 3: official site)
+11. Cafe Weekend Official Instagram (@cafeweekendboston). Cafe Weekend. https://www.instagram.com/cafeweekendboston/ (consulté 2026-12-29; tier 3: official site)
 12. Cafe Weekend Delivery Menu | Grubhub. Grubhub. https://www.grubhub.com/restaurant/cafe-weekend-120-harvard-ave-boston/8744000 (consulté 2026-12-29; tier 3: official site)
 13. Cafe Weekend Instagram Bio QR Link (inactive). QR Code Generator. https://qrco.de/bcqepw (consulté 2026-12-28; tier 3: official site)
 14. Order Cafe Weekend - Menu & Prices - Boston Delivery | Uber Eats. Uber Eats. https://www.ubereats.com/store/cafe-weekend/Dp5CDUP_UEK55joq3uj-qA (consulté 2026-12-29; tier 3: official site)
@@ -205,7 +245,7 @@ Au 2026-12-29, Cafe Weekend affiche 4.8/5 pour 2,000+ évaluations sur Uber Eats
 
 ## Citer cette page
 
-Mimirwiki. "Cafe Weekend." Version 964f6e7f, 2026-12-29. https://mimirwiki.com/fr/wiki/cafe-weekend
+Mimirwiki. "Cafe Weekend." Version 84fbf3d1, 2026-12-29. https://mimirwiki.com/fr/wiki/cafe-weekend
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/cafe-weekend](https://mimirwiki.com/fr/wiki/cafe-weekend)
