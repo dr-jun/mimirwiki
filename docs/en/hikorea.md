@@ -4,10 +4,10 @@ subtitle: "South Korea's immigration website: reservations, services, data breac
 canonical_url: https://mimirwiki.com/wiki/hikorea
 language: en
 page_class: entity
-revision_sha256: 7eb1c7021305d6c38b445a218d16116457df24d3f5efe63536f40f90a8f2e298
+revision_sha256: e42fd3cd01734e8863307f4f93cf2497fdd9922f4a250bc44daf46a3920edef4
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 13
+source_count: 14
 alternates:
   md: https://mimirwiki.com/wiki/hikorea.md
   txt: https://mimirwiki.com/wiki/hikorea.txt
@@ -31,7 +31,7 @@ translations:
 
 # HiKorea
 
-> HiKorea is South Korea's immigration website, and intruders viewed passport numbers and four other kinds of personal data on it on December 14 and 19, 2026. Users can check whether their data was exposed by emailing an application form to seoulimmigration@korea.kr. Since December 15, 2026, guest users cannot book visits or check records without registering an account. Since December 24, 2026, foreigners who have not registered their residence cannot book online and may visit their local office without a reservation. Existing reservations remain valid, and the immigration helpline is 1345.
+> HiKorea is South Korea's immigration website, and attacks on December 14 and 19, 2026, are estimated to have leaked about 34,000 records on foreigners' stays from it. Users can check whether their data was exposed by emailing an application form to seoulimmigration@korea.kr. Since December 15, 2026, guest users cannot book visits or check records without registering an account. Since December 24, 2026, foreigners who have not registered their residence cannot book online and may visit their local office without a reservation. Existing reservations remain valid, and the immigration helpline is 1345.
 
 HiKorea is the South Korean government website where foreign residents apply for visa and stay permits and book visits to immigration offices. South Korea's Ministry of Justice runs HiKorea. Its menus are in Korean, English, and Chinese.
 
@@ -40,7 +40,7 @@ HiKorea is the South Korean government website where foreign residents apply for
 ## Key facts
 
 - **Operating agency:** Ministry of Justice (the Seoul Immigration Office manages the system) [4]
-- **Confirmed breach dates:** December 14 and December 19, 2026 (affected headcount undisclosed) (as of 2026-12-30) [2]
+- **Estimated leak:** About 34,000 HiKorea stay records (attacks on December 14 and 19, 2026; provisional) (as of 2026-12-29) [14]
 - **Exposed data items:** Passport number, nationality, date of birth, status of stay, expiration date [2]
 - **Breach check email:** seoulimmigration@korea.kr (with attached confirmation form) [1]
 - **Guest reservation rule:** Suspended from December 15, 2026; member account required (as of 2026-12-30) [5]
@@ -53,7 +53,7 @@ HiKorea is the South Korean government website where foreign residents apply for
 - **Site languages:** Korean, English, Chinese [5]
 - **Core services:** e-Application, Reserve Visit, visa status lookup, office locator [9]
 - **Breach timestamps:** December 14, 2026 (11:25 KST) and December 19, 2026 (19:14 KST) [2]
-- **Affected user count:** Not disclosed by the Ministry of Justice (as of 2026-12-30) [2]
+- **Estimated HiKorea leak:** About 34,000 stay records (provisional) (as of 2026-12-29) [14]
 - **Breach inquiry email:** seoulimmigration@korea.kr [1]
 - **Guest access suspended:** December 15, 2026 [5]
 - **Short-term booking suspended:** December 24, 2026 (walk-in visits permitted) (as of 2026-12-30) [6]
@@ -86,9 +86,18 @@ HiKorea's December 22 English notice said that services for looking up another p
 
 In its December 23, 2026 notice, the Ministry of Justice announced that unauthorized external access viewed personal data on HiKorea.[2] The unauthorized access occurred around 11:25 KST on December 14 and 19:14 KST on December 19, 2026.[2] Five types of personal data were exposed: passport number, nationality, date of birth, status of stay, and expiration date of period of stay.[2]
 
-The Ministry of Justice initially described a possible leak in its December 15 notice before confirming actual viewing in its December 23 update.[2][4] As of December 30, 2026, the Ministry of Justice has not announced how many HiKorea users were affected.[2]
+The Ministry of Justice initially described a possible leak in its December 15 notice before confirming actual viewing in its December 23 update.[2][4] On December 29, it estimated that about 34,000 HiKorea stay records had leaked.[14] The number is provisional, and the Personal Information Protection Commission's investigation is expected to settle the final count.[14] The leaked items differ from person to person.[14]
 
-The ministry's December 14 notice said a similar attack had hit the Korea Electronic Travel Authorization (K-ETA) website a day earlier.[12] It estimated that K-ETA application data of about 12,000 foreigners had leaked.[12][13] That number covers K-ETA only.[12]
+Three immigration websites were attacked in the same week.[12][14] The table shows the estimate the ministry announced for each site on December 29.[14]
+
+| Website | Date of attack | Estimated leak |
+| --- | --- | --- |
+| Korea Electronic Travel Authorization (K-ETA) | December 13, 2026 | About 12,000 applications |
+| Korea Visa Portal | December 14, 2026 | About 352,000 visa applications |
+| HiKorea | December 14 and 19, 2026 | About 34,000 stay records |
+| Total | December 13 to 19 | About 398,000 records |
+
+The K-ETA estimate was first announced on December 14.[12][13] The ministry has notified people whose data appears to have leaked, listing the items and ways to prevent harm.[14] For people it could not contact, it posted a notice on the website.[14] The privacy commission and the police are investigating.[14]
 
 ## How to check HiKorea breach status and listed legal rights
 
@@ -114,9 +123,9 @@ HiKorea is the South Korean government's official immigration website, run by th
 
 Download and complete the Application for Confirmation of Personal Information Breach from the December 28, 2026 HiKorea notice and email it to seoulimmigration@korea.kr. Include your nationality, full name, date of birth, gender, passport number, and the email or phone number that received notice. Officials reply by email only when details match HiKorea records. [1]
 
-### What information was exposed in the HiKorea breach?
+### What information was exposed in the HiKorea breach, and how much?
 
-The Ministry of Justice reported that unauthorized access on December 14 and 19, 2026, viewed five personal data fields on HiKorea. The exposed fields are passport number, nationality, date of birth, status of stay, and stay expiration date. Officials have not disclosed how many HiKorea users were affected; the reported 12,000 figure belongs to the separate K-ETA system. [2][12]
+About 34,000 HiKorea stay records are estimated to have leaked, and the intruders viewed five items: passport number, nationality, date of birth, status of stay, and stay expiration date. The Ministry of Justice announced this provisional number on December 29, 2026, and says the leaked items differ by person. The estimates of about 352,000 for the Korea Visa Portal and about 12,000 for K-ETA belong to other websites. [2][14]
 
 ### Do I need an account to book a HiKorea visit?
 
@@ -137,7 +146,7 @@ South Korea's Immigration Contact Center helpline is 1345 inside Korea and +82-2
 - HiKorea restricted guest visit reservations and lookup menus starting December 15, 2026, requiring users to register an account. [5]
 - HiKorea suspended online visit reservations on December 24, 2026, for foreigners who have not registered their residence, and lets them visit local immigration offices without a reservation. [6]
 - Visit reservations already booked on HiKorea remain valid, while stay expiration and employment eligibility lookups are suspended through December 31, 2026. [3]
-- The estimate of about 12,000 people announced on December 14, 2026, covers the K-ETA website; the Ministry of Justice has not said how many people were affected on HiKorea. [2][12][13]
+- On December 29, 2026, the Ministry of Justice estimated that about 34,000 HiKorea stay records, 352,000 Korea Visa Portal applications, and 12,000 K-ETA applications had leaked. [14]
 - The Seoul Immigration Office relocated to 55 Jeongui-ro, Songpa-gu, Seoul, on October 19, 2026, and closed its Mok-dong office. [10]
 
 ## Timeline
@@ -149,6 +158,7 @@ South Korea's Immigration Contact Center helpline is 1345 inside Korea and +82-2
 - 2026-12-23: HiKorea confirms the exposure of five personal data items and lists users' statutory damage and mediation rights. [2]
 - 2026-12-24: HiKorea suspends online visit reservations for foreigners who have not registered their residence and lets them visit offices without one. [6]
 - 2026-12-28: The Seoul Immigration Office publishes the breach confirmation form and dedicated email address seoulimmigration@korea.kr. [1]
+- 2026-12-29: The Ministry of Justice estimates that about 398,000 records leaked from three immigration websites, including about 34,000 from HiKorea. [14]
 
 ## Sources
 
@@ -165,12 +175,13 @@ South Korea's Immigration Contact Center helpline is 1345 inside Korea and +82-2
 11. Beware of Fake e-Arrival Card Websites. Ministry of Justice, HiKorea. https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=2&BBS_GB_CD=BS10&NTCCTT_SEQ=1526&page=1 (checked 2026-12-30; tier 1: government or public registry)
 12. (법무부 알림) 비자포털, 하이코리아, 전자여행허가(K-ETA) 홈페이지 공격 관련. Ministry of Justice. published 2026-12-14. https://www.moj.go.kr/bbs/immigration/215/613245/artclView.do (checked 2026-12-30; tier 1: government or public registry)
 13. K-ETA cyberattack may have exposed data of 12,000 foreign travelers. Korea JoongAng Daily. published 2026-12-14. https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreign-nationals/13022832 (checked 2026-12-30; tier 2: academic or news)
+14. (법무부 알림) 출입국 홈페이지 개인정보 유출 관련. Korea Policy Briefing (Ministry of Justice). published 2026-12-29. https://www.korea.kr/briefing/actuallyView.do?newsId=148978964 (checked 2026-12-30; tier 2: academic or news)
 
 *This page provides general information. For a specific legal matter, consult a licensed attorney.*
 
 ## Cite this page
 
-Mimirwiki. "HiKorea." Version 7eb1c702, 2026-12-30. https://mimirwiki.com/wiki/hikorea
+Mimirwiki. "HiKorea." Version e42fd3cd, 2026-12-30. https://mimirwiki.com/wiki/hikorea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/hikorea](https://mimirwiki.com/wiki/hikorea)
