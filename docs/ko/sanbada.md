@@ -4,10 +4,10 @@ subtitle: "미국 보스턴 올스턴의 화덕 생선구이 및 한식 정식 �
 canonical_url: https://mimirwiki.com/ko/wiki/sanbada
 language: ko
 page_class: entity
-revision_sha256: 87f54563c97011435ea779e35ec278fd20ad958a8768faaea9786b4e7a08ae58
+revision_sha256: 74bb136891273f48f4a8ae00d0912ae5f447d492ea153b25e1517622ed38f27e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 18
+source_count: 19
 alternates:
   md: https://mimirwiki.com/ko/wiki/sanbada.md
   txt: https://mimirwiki.com/ko/wiki/sanbada.txt
@@ -31,9 +31,9 @@ translations:
 
 # 산바다 (Sanbada)
 
-> 산바다(Sanbada)는 보스턴 올스턴 165 Brighton Ave의 화덕 생선·고기 구이 정식 한식당입니다. 공식 인스타그램 @sanbada.allston(2026-12-28 확인)에 'Walk-in only'로 명시돼 있으며 공식 채널에 전화번호는 없습니다. Toast(2026-12-28) 기준 매일 11:30~21:30 영업하며 정식은 점심 $22~$26·저녁 $26~$30·어린이 $12(2026-06-18)입니다.
+> 산바다(Sanbada)는 보스턴 올스턴 165 Brighton Ave에 위치한 화덕 생선·고기 구이 정식 한식당입니다. 2026년 12월 29일 기준, 업주가 관리하는 구글 지도 프로필은 전화번호 (617) 780-9987을 표시합니다. 업주 인증(Claimed) Yelp 페이지는 전화번호 (617) 870-7674를 등록했고, Toast 통합 페이지는 0000000000을 표시합니다. 영업시간은 구글 지도·Yelp가 매일 11:00 AM-10:00 PM, Toast가 11:30 AM-2:30 PM, 2:45 PM-9:30 PM을 표기합니다. 공식 인스타그램(@sanbada.allston)은 현장 방문 전용(Walk-in only)을 안내하며 전화번호를 기재하지 않았습니다. The Boston Globe(2026-06-18)는 정식 가격을 점심 $22~$26, 저녁 $26~$30, 어린이 $12로 보도했습니다.
 
-산바다(Sanbada)는 미국 보스턴 올스턴 165 Brighton Ave에 있는 화덕 생선·고기 구이 정식 한식당이다. 공식 인스타그램(@sanbada.allston, 2026-12-28 확인)은 'Walk-in only'(예약 불가·현장 방문)와 e-기프트카드·Linktree를 안내하며 전화번호는 올리지 않았다(제3자 Restaurantji 표기: (617) 870-7674). Toast(2026-12-28)는 매일 11:30~21:30(Boston.com 2026-03-18: 11:00~22:00), The Boston Globe(2026-06-18)는 점심 $22~$26·저녁 $26~$30·어린이 $12로 보도했다.
+산바다(Sanbada)는 미국 보스턴 올스턴 165 Brighton Ave에 있는 화덕 생선·고기 구이 정식 한식당이다. 2026년 12월 29일 기준, 업주가 관리하는 산바다 구글 지도 프로필은 전화번호 (617) 780-9987을 표시한다. 업주 인증(Claimed) Yelp 페이지는 전화번호 (617) 870-7674를 등록했고, Toast 통합 페이지는 0000000000을 표시한다. 영업시간은 구글 지도와 Yelp가 매일 11:00 AM-10:00 PM, Toast가 11:30 AM-2:30 PM, 2:45 PM-9:30 PM을 표기한다. 공식 인스타그램(@sanbada.allston)은 현장 방문 전용(Walk-in only)을 안내하며 전화번호와 영업시간을 기재하지 않았다. The Boston Globe(2026-06-18)는 정식 가격을 점심 $22~$26, 저녁 $26~$30, 어린이 $12로 보도했다.
 
 **다른 이름:** Sanbada, SANBADA, 산바다, Sanbada Allston
 
@@ -41,8 +41,8 @@ translations:
 
 - **주소:** 165 Brighton Ave (면허 LB-98955: 161-165 Brighton Ave), Allston, MA 02134 (기준 2026-12-28) [15]
 - **예약 여부 (공식 IG):** Walk-in only (현장 대기만 가능, 대기 보상 규정 보도됨) (기준 2026-12-28) [14]
-- **전화번호:** 공식 IG·Linktree·주요 언론 미기재 (Restaurantji 표기: (617) 870-7674) (기준 2026-12-28) [12]
-- **영업시간:** Toast(2026-12-28): 11:30~21:30 / Boston.com(2026-03-18): 11:00~22:00 (기준 2026-12-28) [3]
+- **전화번호:** 구글 지도(업주 관리): (617) 780-9987 / Yelp(Claimed): (617) 870-7674 / Toast: 0000000000 / 공식 IG·Linktree: 미기재 (기준 2026-12-29) [19]
+- **영업시간:** 구글 지도·Yelp(Claimed, 2026-12-29): 매일 11:00 AM - 10:00 PM / Toast(2026-12-29): 11:30 AM - 2:30 PM, 2:45 PM - 9:30 PM (기준 2026-12-29) [19]
 - **정식 가격:** 점심 $22~$26, 저녁 $26~$30, 어린이 $12 (The Boston Globe, 2026-06-18) (기준 2026-06-18) [4]
 
 ## 기본 정보
@@ -57,7 +57,8 @@ translations:
 - **개업일:** 2026-02-14 [3]
 - **공유 공간 수용 인원:** 291명 (1층 약 6,500제곱피트, 좌석 148석 공간·84석 공간) (기준 2026-12-23) [1]
 - **면허상 종료 시각:** 오전 2:00 (퇴장 2:30, 산바다 실제 저녁 영업시간과 다름) (기준 2026-12-23) [1]
-- **영업시간 (Toast / Boston.com):** 11:30~21:30 (Toast, 2026-12-28) / 11:00~22:00 (Boston.com, 2026-03-18) (기준 2026-12-28) [3]
+- **전화번호:** 구글 지도(업주 관리): (617) 780-9987 / Yelp(Claimed): (617) 870-7674 / Toast: 0000000000 / 공식 IG·Linktree: 미기재 (기준 2026-12-29) [19]
+- **영업시간:** 매일 11:00 AM - 10:00 PM (구글 지도·Yelp Claimed, 2026-12-29) / 11:30 AM - 2:30 PM, 2:45 PM - 9:30 PM (Toast, 2026-12-29) (기준 2026-12-29) [19]
 - **수상:** Boston Magazine Best of Boston 2026, Best Korean Restaurant [7]
 - **공식 인스타그램·Linktree:** @sanbada.allston / linktr.ee/sanbada.allston (기준 2026-12-28) [14]
 - **예약:** Walk-in only (@sanbada.allston 소개란, 2026-12-28 확인) (기준 2026-12-28) [14]
@@ -91,15 +92,17 @@ The Boston Globe(2026-06-18)는 산바다의 대기 보상 규정도 함께 보�
 
 ## 산바다 영업시간과 수상 기록
 
-산바다 공식 인스타그램(`@sanbada.allston`, 2026-12-28 확인) 소개란에는 `Walk-in only`라고 명시돼 있으며 Toast e-기프트카드(`order.toasttab.com/egiftcards/sanbada-jinjee`)와 Linktree(`linktr.ee/sanbada.allston`, `165 Brighton Ave, Allston, MA 02134` 주소·채용·길찾기 안내) 링크가 걸려 있다.[14][15] 공식 인스타그램·Linktree·주요 언론 기사에는 전화번호가 없다. 2026년 12월 28일 기준 출처별 비교는 다음과 같다:
+산바다 공식 인스타그램(`@sanbada.allston`, 2026-12-29 확인) 소개란은 현장 방문 전용(`Walk-in only`)을 안내한다.[14] 산바다 인스타그램과 Linktree(`linktr.ee/sanbada.allston`)는 기프트카드·주소·채용·길찾기를 안내하며 전화번호와 영업시간을 싣지 않는다.[14][15] 업주가 관리하는 구글 지도 프로필과 업주 인증(Claimed) Yelp 페이지는 서로 다른 전화번호를 표시한다.[17][19] 반면 두 페이지는 영업시간을 모두 매일 11:00 AM - 10:00 PM으로 같게 안내한다.[17][19] 2026년 12월 29일 기준 출처별 전화번호와 영업시간 비교는 아래와 같다.
 
 | 출처 | 발행·확인일 | 전화번호 | 예약·대기 안내 | 영업시간 |
 | --- | --- | --- | --- | --- |
-| 공식 인스타그램 (`@sanbada.allston`)·Linktree | 2026-12-28 | 미기재 | **Walk-in only**; e-기프트카드 링크 | 미기재 |
-| Toast 통합 페이지 (`order.toasttab.com/online/sanbada-jinjee`) | 2026-12-28 | 임시값 `0000000000` | 온라인 주문 불가(Pickup Only) | 매일 11:30~21:30 (예약 화면 14:30~14:45 브레이크) |
+| 구글 지도 (업주 관리 프로필) [19] | 2026-12-29 | (617) 780-9987 | 업주가 리뷰 답글 및 'From the owner' e-기프트 공지 운영 | 매일 11:00 AM - 10:00 PM |
+| Yelp (업주 인증 Claimed) [17] | 2026-12-29 | (617) 870-7674 | 산바다(165 Brighton Ave) 업주 인증 페이지 | 매일 11:00 AM - 10:00 PM |
+| Toast 통합 페이지 (`toast.app/r/sanbada-jinjee`) [16] | 2026-12-29 | 미입력 `0000000000` | 온라인 주문 불가(Pickup Only) | 매일 11:30 AM - 2:30 PM, 2:45 PM - 9:30 PM |
+| 공식 인스타그램 (`@sanbada.allston`)·Linktree [14][15] | 2026-12-29 | 미기재 | **Walk-in only**; e-기프트카드 링크 | 미기재 |
 | Boston.com | 2026-03-18 | 미기재 | 미기재 | 매일 11:00~22:00 |
 | The Boston Globe | 2026-06-18 | 미기재 | 대기 보상(30~60분 맥주, 60~90분 전채, 90분 초과 정식 무료) | 미기재 |
-| Restaurantji (제3자 디렉터리) | 2026-12-28 | (617) 870-7674 | 예약 불가 표기 | 별도 미확인 |
+| Restaurantji (제3자 디렉터리) | 2026-12-29 | (617) 870-7674 | 예약 불가 표기 | 별도 미확인 |
 | 보스턴시 면허 LB-98955 | 2026-12-23 | 비공개(개인 연락처 제외) | 해당 없음 | 면허상 02:00 종료(실제 영업시간 아님) |
 
 참고로 `sanbadakorean.com`(2026-12-28 확인)은 구글 리뷰·문구를 그대로 옮긴 템플릿형 제3자 사이트로 보여(메뉴 미게시, "Listed on Google" 표기) 운영자 공식 홈페이지로 확인되지 않았다. 대중교통은 MBTA 그린라인 B선(Harvard Ave·Packard's Corner)과 66번 버스 이용이 가능하며(BU Today, 2025-11-19),[13] 2026년 7월 Boston Magazine의 Best of Boston 2026에서 'Best Korean Restaurant'에 선정되었다.[7][8]
@@ -117,7 +120,9 @@ The Boston Globe(2026-06-18)는 산바다의 대기 보상 규정도 함께 보�
 
 ## 미확인 정보와 출처상 한계
 
-2026년 12월 28일 기준 산바다의 확인된 공식 온라인 채널은 인스타그램(`@sanbada.allston`), Linktree(`linktr.ee/sanbada.allston`), 공유 Toast e-기프트카드·주문 페이지다.[14][15] 운영자가 직접 관리하는 독립 공식 홈페이지는 확인되지 않았다(`sanbadakorean.com`은 구글 목록 미러형 제3자 사이트로 판단되어 1차 출처에서 제외). 공식 채널에서 아직 확인되지 않은 항목은 대표 전화번호, 온라인 주문 중단 중 전화 포장 가능 여부, 1인 단독 방문 좌석 규정, 2026년 12월 최신 정식 가격, 공휴일 영업시간, 야간 콘셉트 밤바다 개업 여부다.[3][4][11][14]
+2026년 12월 29일 기준, 업주가 관리하는 산바다 구글 지도 프로필에는 (617) 780-9987이 등록되어 있다.[19] 같은 날 확인한 업주 인증(Claimed) Yelp 페이지에는 (617) 870-7674로 다른 전화번호가 등록되어 있다.[17] Toast 통합 페이지는 0000000000을 표시하고, 공식 인스타그램(`@sanbada.allston`)과 Linktree는 전화번호를 기재하지 않았다.[14][15][16] 방문객은 두 번호 가운데 실제 매장 대표 번호가 무엇인지 방문이나 문의 전에 확인해야 한다.[17][19] 영업시간은 구글 지도와 Yelp 인증 계정이 모두 매일 11:00 AM - 10:00 PM으로 일치한다.[17][19] 반면 Toast 통합 페이지는 영업시간을 11:30 AM - 2:30 PM, 2:45 PM - 9:30 PM으로 다르게 표기한다.[16]
+
+산바다의 확인된 공식·업주 관리 채널은 인스타그램(`@sanbada.allston`), Linktree, Toast, 구글 지도, Yelp다.[14][15][16][17][19] 운영자가 직접 관리하는 독립 공식 홈페이지는 확인되지 않았으며, `sanbadakorean.com`은 구글 목록 미러형 제3자 사이트로 보인다.[14] 산바다 공식 채널은 온라인 주문 중단 중 전화 포장 가능 여부와 1인 단독 방문 좌석 규정을 아직 안내하지 않는다.[14] 또한 공식 채널은 2026년 12월 최신 정식 가격, 공휴일 영업시간, 야간 콘셉트 밤바다의 개업 여부도 공개하지 않았다.[3][4][11][14]
 
 ## 자주 묻는 질문
 
@@ -131,11 +136,11 @@ The Boston Globe(2026-06-18)는 산바다의 대기 보상 규정도 함께 보�
 
 ### 산바다 전화번호는 무엇인가요?
 
-산바다의 공식 인스타그램(@sanbada.allston), Linktree, 주요 언론 기사에는 2026-12-28 기준 전화번호가 기재돼 있지 않습니다(Toast에는 임시값 0000000000 표기). 제3자 디렉터리 Restaurantji는 (617) 870-7674를 안내하나 공식 채널에서는 아직 확인되지 않았습니다. [3][4][12][14][15]
+2026년 12월 29일 기준, 업주가 관리하는 산바다 구글 지도 프로필에는 (617) 780-9987이 등록되어 있습니다. 반면 업주 인증(Claimed) Yelp 페이지에는 (617) 870-7674로 다른 전화번호가 등록되어 있습니다. Toast 통합 페이지는 0000000000을 표시하고, 공식 인스타그램(@sanbada.allston)과 Linktree는 전화번호를 기재하지 않았습니다. 방문객은 두 번호 가운데 실제 매장 대표 번호를 방문이나 문의 전에 확인해야 합니다. [14][15][16][17][19]
 
 ### 산바다 영업시간은 몇 시까지인가요?
 
-산바다의 공유 Toast 페이지(2026-12-28 확인)는 매일 11:30~21:30(예약 화면 14:30~14:45 브레이크)을 표기하며, Boston.com(2026-03-18)은 매일 11:00~22:00로 보도했습니다. 보스턴시 면허 LB-98955의 02:00 종료 상한은 야간 콘셉트 밤바다를 포함한 수치입니다. [1][3][14]
+2026년 12월 29일 기준, 산바다 구글 지도 프로필과 Yelp 인증 계정은 모두 매일 11:00 AM - 10:00 PM 영업을 안내합니다. Boston.com(2026-03-18)도 산바다 영업시간을 매일 11:00 AM - 10:00 PM으로 보도했습니다. 반면 Toast 통합 페이지는 영업시간을 11:30 AM - 2:30 PM, 2:45 PM - 9:30 PM으로 다르게 표기합니다. 공식 인스타그램과 Linktree는 영업시간을 기재하지 않았습니다. 보스턴시 면허 LB-98955의 02:00 종료 상한은 야간 콘셉트 밤바다를 포함한 기준입니다. [1][3][14][15][16][17][19]
 
 ### 산바다 정식 가격과 구성은 어떻게 되나요?
 
@@ -193,15 +198,16 @@ The Boston Globe(2026-06-18) 기준 산바다 정식은 점심 $22~$26, 저녁 $
 11. 보스턴 고급 한식 고기구이집 '진지' 오픈…메뉴·가격·주문법 총정리. 보스톤코리아 (BostonKorea). 게시일 2026-05-14. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%84%B4-%EA%B3%A0%EA%B8%89-%ED%95%9C%EC%8B%9D-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4%EC%A7%91-%EC%A7%84%EC%A7%80-%EC%98%A4%ED%94%88%EB%A9%94%EB%89%B4%EA%B0%80%EA%B2%A9%EC%A3%BC%EB%AC%B8%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC/ (확인일 2026-12-23; tier 2: academic or news)
 12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (확인일 2026-12-29; tier 3: official site)
 13. Getting to Know Your Neighborhood: Allston. BU Today (Boston University). 게시일 2025-11-19. https://www.bu.edu/articles/2025/getting-to-know-your-neighborhood-allston/ (확인일 2026-12-23; tier 2: academic or news)
-14. 산바다 공식 인스타그램 (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (확인일 2026-12-28; tier 3: official site)
-15. 산바다 공식 Linktree. Sanbada. https://linktr.ee/sanbada.allston (확인일 2026-12-28; tier 3: official site)
+14. 산바다 공식 인스타그램 (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (확인일 2026-12-29; tier 3: official site)
+15. 산바다 공식 Linktree. Sanbada. https://linktr.ee/sanbada.allston (확인일 2026-12-29; tier 3: official site)
 16. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (확인일 2026-12-29; tier 3: official site)
 17. SANBADA - Updated December 2026 - 173 Reviews - 500 Photos - 165 Brighton Ave, Boston, Massachusetts - Korean - Restaurant Reviews - Phone Number - Yelp. Yelp. https://www.yelp.com/biz/sanbada-boston (확인일 2026-12-29; tier 3: official site)
 18. SANBADA: Hours, Photos, Phone & Reviews (Boston, MA) | ScrapeTable. ScrapeTable. https://www.scrapetable.com/best/korean-bbq/boston-ma/sanbada (확인일 2026-12-29; tier 3: official site)
+19. SANBADA - Google Maps. Google Maps. https://www.google.com/maps/search/SANBADA+165+Brighton+Ave+Allston+MA (확인일 2026-12-29; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "산바다 (Sanbada)." 버전 87f54563, 2026-12-29. https://mimirwiki.com/ko/wiki/sanbada
+Mimirwiki. "산바다 (Sanbada)." 버전 74bb1368, 2026-12-29. https://mimirwiki.com/ko/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/sanbada](https://mimirwiki.com/ko/wiki/sanbada)

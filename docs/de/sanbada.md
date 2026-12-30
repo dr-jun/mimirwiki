@@ -4,10 +4,10 @@ subtitle: "Koreanisches Menü- und Holzofenfisch-Restaurant in Allston, Boston"
 canonical_url: https://mimirwiki.com/de/wiki/sanbada
 language: de
 page_class: entity
-revision_sha256: c9e7f5dff4d755305e77e2fffca3e92833c28b0074c7fe39c09868fe3b0a67ec
+revision_sha256: f2d8dcedf87733946679da66bded691d1e36424d8ba2ce5a76d5e8d29083a7b1
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 18
+source_count: 19
 alternates:
   md: https://mimirwiki.com/de/wiki/sanbada.md
   txt: https://mimirwiki.com/de/wiki/sanbada.txt
@@ -31,9 +31,9 @@ translations:
 
 # Sanbada
 
-> Sanbada (165 Brighton Ave, Allston, MA) ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen. Das offizielle Instagram-Profil @sanbada.allston (geprüft am 2026-12-28) gibt "Walk-in only" (nur ohne Reservierung) an und nennt auf offiziellen Kanälen keine Telefonnummer. Laut Toast (2026-12-28) ist täglich von 11:30 bis 21:30 Uhr geöffnet. Menüpreise: Mittagessen 22-26 $, Abendessen 26-30 $, Kindermenü 12 $ (Boston Globe, 2026-06-18).
+> Sanbada (165 Brighton Ave, Allston, MA) ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen. Mit Stand vom 29. Dezember 2026 nennt das vom Inhaber verwaltete Google-Maps-Profil von Sanbada die Telefonnummer (617) 780-9987, und das bestätigte Yelp-Profil (Claimed) nennt (617) 870-7674. Google Maps und Yelp zeigen täglich 11:00-22:00 Uhr an, während Toast 11:30-14:30 Uhr und 14:45-21:30 Uhr angibt. Das offizielle Instagram-Profil @sanbada.allston gibt "Walk-in only" an und nennt keine Telefonnummer. Der Boston Globe (2026-06-18) berichtete über Menüpreise von 22-26 $ mittags, 26-30 $ abends und 12 $ für Kinder.
 
-Sanbada (koreanisch: 산바다) ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen in der 165 Brighton Avenue im Bostoner Stadtteil Allston. Im offiziellen Instagram-Profil (@sanbada.allston, geprüft am 2026-12-28) steht "Walk-in only" (nur ohne Reservierung) sowie Links zu digitalen Geschenkkarten und Linktree; eine offizielle Telefonnummer ist dort nicht angegeben (das Drittanbieterverzeichnis Restaurantji nennt (617) 870-7674). Toast (geprüft am 2026-12-28) führt tägliche Öffnungszeiten von 11:30 bis 21:30 Uhr auf (Boston.com vom 2026-03-18: 11:00 bis 22:00 Uhr). Menüs kosten mittags 22-26 $, abends 26-30 $ und für Kinder 12 $ (Boston Globe, 2026-06-18).
+Sanbada (koreanisch: 산바다) ist ein koreanisches Restaurant für Fisch- und Fleischmenüs aus dem Steinofen in der 165 Brighton Avenue im Bostoner Stadtteil Allston. Mit Stand vom 29. Dezember 2026 zeigt das vom Inhaber verwaltete Google-Maps-Profil von Sanbada die Nummer (617) 780-9987, während das bestätigte Yelp-Profil (Claimed) die Nummer (617) 870-7674 angibt. Sowohl Google Maps als auch das bestätigte Yelp-Profil nennen tägliche Öffnungszeiten von 11:00 bis 22:00 Uhr, während die gemeinsame Toast-Seite 11:30-14:30 Uhr und 14:45-21:30 Uhr anzeigt. Das offizielle Instagram-Profil von Sanbada (@sanbada.allston) nennt "Walk-in only" (nur ohne Reservierung) und führt weder eine Telefonnummer noch Öffnungszeiten auf. Der Boston Globe (2026-06-18) berichtete über Menüpreise von 22-26 $ mittags, 26-30 $ abends und 12 $ für Kinder.
 
 **Auch bekannt als:** SANBADA, 산바다, Sanbada Allston
 
@@ -41,8 +41,8 @@ Sanbada (koreanisch: 산바다) ist ein koreanisches Restaurant für Fisch- und 
 
 - **Adresse:** 165 Brighton Ave (LB-98955: 161-165 Brighton Ave), Allston, MA 02134 (Stand 2026-12-28) [15]
 - **Platzvergabe (offizielles IG):** Nur ohne Reservierung / "Walk-in only" (Wartezeit-Vergünstigungen laut Boston Globe vom 2026-06-18) (Stand 2026-12-28) [14]
-- **Telefon:** Nicht auf offiziellem IG/Linktree/in großen Medien; Restaurantji nennt (617) 870-7674 (Stand 2026-12-28) [12]
-- **Öffnungszeiten:** Toast (2026-12-28): 11:30-21:30 Uhr; Boston.com (2026-03-18): 11:00-22:00 Uhr (Stand 2026-12-28) [3]
+- **Telefon:** Google Maps (Inhaber-Profil): (617) 780-9987; Yelp (Claimed): (617) 870-7674; Toast: 0000000000; offizielles IG/Linktree: nicht angegeben (Stand 2026-12-29) [19]
+- **Öffnungszeiten:** Google Maps & Yelp Claimed (2026-12-29): täglich 11:00-22:00 Uhr; Toast (2026-12-29): 11:30-14:30 Uhr, 14:45-21:30 Uhr (Stand 2026-12-29) [19]
 - **Menüpreise:** Mittagessen 22-26 $; Abendessen 26-30 $; Kindermenüs 12 $ (Boston Globe, 2026-06-18) (Stand 2026-06-18) [4]
 
 ## Grunddaten
@@ -57,7 +57,8 @@ Sanbada (koreanisch: 산바다) ist ein koreanisches Restaurant für Fisch- und 
 - **Eröffnungsdatum:** 2026-02-14 [3]
 - **Kapazität der Gesamträumlichkeiten:** 291 Personen (Erdgeschoss ca. 6.500 sq ft / ca. 604 m²; Räume mit 148 und 84 Sitzplätzen) (Stand 2026-12-23) [1]
 - **Lizenzierte Sperrstunde:** 02:00 Uhr (Gäste verabschiedet bis 02:30 Uhr; entspricht nicht den Abendöffnungszeiten von Sanbada) (Stand 2026-12-23) [1]
-- **Öffnungszeiten (Toast / Boston.com):** 11:30-21:30 Uhr (Toast, 2026-12-28) / 11:00-22:00 Uhr (Boston.com, 2026-03-18) (Stand 2026-12-28) [3]
+- **Telefon:** Google Maps (Inhaber-Profil): (617) 780-9987; Yelp (Claimed): (617) 870-7674; Toast: 0000000000; IG/Linktree: nicht angegeben (Stand 2026-12-29) [19]
+- **Öffnungszeiten:** Täglich 11:00-22:00 Uhr (Google Maps & Yelp Claimed, 2026-12-29) / 11:30-14:30 Uhr, 14:45-21:30 Uhr (Toast, 2026-12-29) (Stand 2026-12-29) [19]
 - **Auszeichnung:** Boston Magazine Best of Boston 2026, Bestes koreanisches Restaurant (Best Korean Restaurant) [7]
 - **Offizielles Instagram & Linktree:** @sanbada.allston / linktr.ee/sanbada.allston (Stand 2026-12-28) [14]
 - **Reservierungen:** Nur ohne Reservierung / "Walk-in only" (laut Profil von @sanbada.allston, geprüft am 2026-12-28) (Stand 2026-12-28) [14]
@@ -91,15 +92,17 @@ Am 18. Juni 2026 berichtete The Boston Globe zudem über eine gestaffelte Wartez
 
 ## Öffnungszeiten und Auszeichnungen von Sanbada
 
-Im offiziellen Instagram-Profil von Sanbada (`@sanbada.allston`, geprüft am 2026-12-28) steht `Walk-in only` (nur ohne Reservierung) sowie Verlinkungen zu digitalen Geschenkkarten über Toast (`order.toasttab.com/egiftcards/sanbada-jinjee`) und zu Linktree (`linktr.ee/sanbada.allston`, mit der Angabe `165 Brighton Ave, Allston, MA 02134`, Stellenangeboten und Wegbeschreibung).[14][15] Weder `@sanbada.allston` noch Linktree oder größere Presseberichte nennen eine Telefonnummer. Vergleich öffentlicher Quellen mit Stand vom 2026-12-28:
+Das offizielle Instagram-Profil von Sanbada (`@sanbada.allston`, geprüft am 2026-12-29) nennt `Walk-in only` (nur ohne Reservierung) und führt weder Telefonnummer noch Öffnungszeiten auf.[14] Das Profil verlinkt auf digitale Geschenkkarten über Toast sowie auf Linktree (`linktr.ee/sanbada.allston`), wo Sanbada die Adresse 165 Brighton Avenue, Stellenangebote und Wegbeschreibungen zeigt.[14][15] Das vom Inhaber verwaltete Google-Maps-Profil und das bestätigte Yelp-Profil (Claimed) nennen unterschiedliche Telefonnummern, stimmen aber bei den täglichen Öffnungszeiten von 11:00 bis 22:00 Uhr überein.[17][19] Öffentliche Quellen mit Prüfstand 2026-12-29 weisen folgende Telefonnummern und Öffnungszeiten aus:
 
 | Quelle | Prüf- / Veröffentlichungsdatum | Angegebene Telefonnummer | Infos zu Reservierung / Warteliste | Angegebene Öffnungszeiten |
 | --- | --- | --- | --- | --- |
-| Offizielles Instagram (`@sanbada.allston`) & Linktree | 2026-12-28 | Nicht angegeben | **Walk-in only**; digitale Geschenkkarten über Toast | Nicht angegeben |
-| Gemeinsamer Toast-Eintrag (`order.toasttab.com/online/sanbada-jinjee`) | 2026-12-28 | Platzhalter `0000000000` | Online-Bestellung nicht verfügbar (nur Abholung) | Täglich 11:30-21:30 Uhr (Reservierungsseite: Pause 14:30-14:45 Uhr) |
+| Google Maps (vom Inhaber verwaltetes Profil) [19] | 2026-12-29 | (617) 780-9987 | Inhaber beantwortet Bewertungen und veröffentlicht eGift-Beitrag "From the owner" | Täglich 11:00-22:00 Uhr |
+| Yelp (bestätigtes Claimed-Profil) [17] | 2026-12-29 | (617) 870-7674 | Bestätigter Eintrag für Sanbada (165 Brighton Ave) | Täglich 11:00-22:00 Uhr |
+| Gemeinsame Toast-Seite (`toast.app/r/sanbada-jinjee`) [16] | 2026-12-29 | Platzhalter `0000000000` | Online-Bestellung nicht verfügbar (nur Abholung) | Täglich 11:30-14:30 Uhr, 14:45-21:30 Uhr |
+| Offizielles Instagram (`@sanbada.allston`) & Linktree [14][15] | 2026-12-29 | Nicht angegeben | **Walk-in only**; digitale Geschenkkarten über Toast | Nicht angegeben |
 | Boston.com | 2026-03-18 | Nicht angegeben | Nicht angegeben | Täglich 11:00-22:00 Uhr |
 | The Boston Globe | 2026-06-18 | Nicht angegeben | Wartezeit-Vergünstigungen (Bier 30-60 Min., Vorspeise 60-90 Min., Menü >90 Min.) | Nicht angegeben |
-| Restaurantji (Drittanbieterverzeichnis) | 2026-12-28 | (617) 870-7674 | Gibt "nimmt keine Reservierungen an" an | Hier nicht bestätigt |
+| Restaurantji (Drittanbieterverzeichnis) | 2026-12-29 | (617) 870-7674 | Gibt "nimmt keine Reservierungen an" an | Hier nicht bestätigt |
 | Stadt Boston LB-98955 | 2026-12-23 | Ausgeschlossen (nichtöffentliches Feld) | Entfällt | Lizenzierte Sperrstunde 02:00 Uhr (nicht tatsächliche Öffnungszeiten) |
 
 Hinweis zu `sanbadakorean.com` (geprüft am 2026-12-28): Diese Website gibt aus Google stammende Texte, Bewertungszahlen und generische Vorlagenabschnitte wieder (bezeichnet Mitnahmeessen als "Listed on Google" und vermerkt, dass keine Speisekarte veröffentlicht sei); sie ist daher nicht als vom Betreiber gepflegte offizielle Website verifiziert und wird als Primärquelle ausgeschlossen. Zur Anbindung an den öffentlichen Nahverkehr verweist BU Today (2025-11-19) auf die MBTA Green Line B (Haltestellen Harvard Avenue oder Packard's Corner) sowie die Buslinie 66.[13] Im Juli 2026 kürte das Boston Magazine Sanbada im Rahmen von Best of Boston 2026 zum besten koreanischen Restaurant (Best Korean Restaurant).[7][8]
@@ -117,7 +120,9 @@ Stand 2026-12-29 fasst die folgende Tabelle öffentliche Bewertungen und Rezensi
 
 ## Unbestätigte Angaben und Quellenhinweise
 
-Mit Stand vom 2026-12-28 sind die verifizierten offiziellen Online-Kanäle von Sanbada Instagram (`@sanbada.allston`), Linktree (`linktr.ee/sanbada.allston`) sowie die gemeinsamen Toast-Einträge für digitale Geschenkkarten und Bestellungen.[14][15] Eine eigenständige, vom Betreiber erstellte Website wurde nicht verifiziert (`sanbadakorean.com` spiegelt offenbar Daten aus dem Google-Eintrag statt einer vom Betreiber verwalteten Seite). Zu den Angaben, die auf offiziellen Seiten von Sanbada mit Stand vom 2026-12-28 weiterhin unbestätigt sind, zählen eine offizielle Telefonnummer, die Frage, ob telefonische Bestellungen zur Abholung angenommen werden, solange die Online-Bestellung über Toast deaktiviert ist, Regelungen zur Platzvergabe für Einzelgäste, aktuelle Menüpreise vom Dezember 2026, Öffnungszeiten an Feiertagen sowie die Frage, ob das Spätabendkonzept Bombbada eröffnet hat.[3][4][11][14]
+Mit Stand vom 29. Dezember 2026 zeigt das vom Inhaber verwaltete Google-Maps-Profil von Sanbada die Nummer (617) 780-9987, während das bestätigte Yelp-Profil (Claimed) die Nummer (617) 870-7674 führt.[17][19] Dagegen zeigt die gemeinsame Toast-Seite den Platzhalter `0000000000`, und das offizielle Instagram-Profil (`@sanbada.allston`) sowie Linktree nennen keine Telefonnummer.[14][15][16] Gäste sollten vor einem Besuch oder Anruf prüfen, welche der beiden aktiven Nummern direkt zum Restaurant führt.[17][19] Google Maps und das bestätigte Yelp-Profil stimmen bei täglichen Öffnungszeiten von 11:00 bis 22:00 Uhr überein, während die gemeinsame Toast-Seite 11:30-14:30 Uhr und 14:45-21:30 Uhr ausweist.[16][17][19]
+
+Zu den verifizierten Online-Kanälen von Sanbada gehören Instagram (`@sanbada.allston`), Linktree (`linktr.ee/sanbada.allston`), Toast, Google Maps und das bestätigte Yelp-Profil.[14][15][16][17][19] Die Recherche bestätigt keine eigenständige, vom Betreiber erstellte Website, da `sanbadakorean.com` offenbar Daten aus dem Google-Eintrag spiegelt.[14] Offizielle Seiten von Sanbada bestätigen weiterhin nicht, ob das Restaurant telefonische Abholbestellungen annimmt, welche Sitzregeln für Einzelgäste gelten, wie hoch die Menüpreise im Dezember 2026 sind, wie die Feiertagsöffnungszeiten lauten und ob das Spätabendkonzept Bombbada eröffnet hat.[3][4][11][14]
 
 ## Häufig gestellte Fragen
 
@@ -131,11 +136,11 @@ Nein. Im offiziellen Instagram-Profil von Sanbada (@sanbada.allston, geprüft am
 
 ### Wie lautet die Telefonnummer von Sanbada?
 
-Das offizielle Instagram-Profil von Sanbada (@sanbada.allston), Linktree und größere Presseberichte veröffentlichen mit Stand vom 2026-12-28 keine Telefonnummer (Toast zeigt den Platzhalter 0000000000). Das Drittanbieterverzeichnis Restaurantji führt (617) 870-7674 auf, was jedoch bislang auf keinem offiziellen Kanal von Sanbada bestätigt ist. [3][4][12][14][15]
+Mit Stand vom 29. Dezember 2026 nennt das vom Inhaber verwaltete Google-Maps-Profil von Sanbada die Nummer (617) 780-9987, während das bestätigte Yelp-Profil (Claimed) die Nummer (617) 870-7674 angibt. Die gemeinsame Toast-Seite zeigt den Platzhalter 0000000000, und das offizielle Instagram-Profil (@sanbada.allston) sowie Linktree nennen keine Telefonnummer. Gäste sollten vor einem Anruf oder Besuch prüfen, welche der beiden Nummern direkt das Restaurant erreicht. [14][15][16][17][19]
 
 ### Wie sind die Öffnungszeiten von Sanbada?
 
-Der gemeinsame Toast-Eintrag von Sanbada (geprüft am 2026-12-28) gibt tägliche Öffnungszeiten von 11:30 bis 21:30 Uhr an (die Reservierungsansicht zeigt eine Pause von 14:30-14:45 Uhr), während Boston.com (2026-03-18) täglich 11:00 bis 22:00 Uhr meldete. Die städtische Lizenz LB-98955 erlaubt eine Öffnung bis 02:00 Uhr morgens, um das geplante Spätabendkonzept Bombbada abzudecken. [1][3][14]
+Mit Stand vom 29. Dezember 2026 nennen sowohl das vom Inhaber verwaltete Google-Maps-Profil von Sanbada als auch das bestätigte Yelp-Profil (Claimed) tägliche Öffnungszeiten von 11:00 bis 22:00 Uhr. Boston.com (2026-03-18) meldete ebenfalls täglich 11:00 bis 22:00 Uhr, während die gemeinsame Toast-Seite 11:30-14:30 Uhr und 14:45-21:30 Uhr aufführt. Das offizielle Instagram-Profil und Linktree nennen keine Öffnungszeiten, und die städtische Lizenz LB-98955 erlaubt eine Sperrstunde bis 02:00 Uhr für das geplante Spätabendkonzept Bombbada. [1][3][14][15][16][17][19]
 
 ### Was kosten die Menüs bei Sanbada und was ist darin enthalten?
 
@@ -193,15 +198,16 @@ Stand 2026-12-29 weist Sanbada auf Yelp 4.7/5 aus 173 Rezensionen und auf Restau
 11. 보스턴 고급 한식 고기구이집 '진지' 오픈…메뉴·가격·주문법 총정리. 보스톤코리아 (BostonKorea). veröffentlicht 2026-05-14. https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%84%B4-%EA%B3%A0%EA%B8%89-%ED%95%9C%EC%8B%9D-%EA%B3%A0%EA%B8%B0%EA%B5%AC%EC%9D%B4%EC%A7%91-%EC%A7%84%EC%A7%80-%EC%98%A4%ED%94%88%EB%A9%94%EB%89%B4%EA%B0%80%EA%B2%A9%EC%A3%BC%EB%AC%B8%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC/ (geprüft 2026-12-23; tier 2: academic or news)
 12. SANBADA, Allston - Menu, Reviews, Photos, Hours, Location. Restaurantji. https://www.restaurantji.com/ma/allston/sanbada-/ (geprüft 2026-12-29; tier 3: official site)
 13. Getting to Know Your Neighborhood: Allston. BU Today (Boston University). veröffentlicht 2025-11-19. https://www.bu.edu/articles/2025/getting-to-know-your-neighborhood-allston/ (geprüft 2026-12-23; tier 2: academic or news)
-14. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (geprüft 2026-12-28; tier 3: official site)
-15. sanbada.allston Official Linktree. Sanbada. https://linktr.ee/sanbada.allston (geprüft 2026-12-28; tier 3: official site)
+14. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (geprüft 2026-12-29; tier 3: official site)
+15. sanbada.allston Official Linktree. Sanbada. https://linktr.ee/sanbada.allston (geprüft 2026-12-29; tier 3: official site)
 16. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (geprüft 2026-12-29; tier 3: official site)
 17. SANBADA - Updated December 2026 - 173 Reviews - 500 Photos - 165 Brighton Ave, Boston, Massachusetts - Korean - Restaurant Reviews - Phone Number - Yelp. Yelp. https://www.yelp.com/biz/sanbada-boston (geprüft 2026-12-29; tier 3: official site)
 18. SANBADA: Hours, Photos, Phone & Reviews (Boston, MA) | ScrapeTable. ScrapeTable. https://www.scrapetable.com/best/korean-bbq/boston-ma/sanbada (geprüft 2026-12-29; tier 3: official site)
+19. SANBADA - Google Maps. Google Maps. https://www.google.com/maps/search/SANBADA+165+Brighton+Ave+Allston+MA (geprüft 2026-12-29; tier 3: official site)
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Sanbada." Version c9e7f5df, 2026-12-29. https://mimirwiki.com/de/wiki/sanbada
+Mimirwiki. "Sanbada." Version f2d8dced, 2026-12-29. https://mimirwiki.com/de/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/sanbada](https://mimirwiki.com/de/wiki/sanbada)
