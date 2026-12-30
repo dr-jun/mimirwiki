@@ -4,7 +4,7 @@ subtitle: "سعر الفائدة الرئيسي للسياسة النقدية ف
 canonical_url: https://mimirwiki.com/ar/wiki/bank-of-england-bank-rate
 language: ar
 page_class: entity
-revision_sha256: fc9788a20f69b9c9df58c97e2dad06f656f18fffd932505fc4b0950ee8e0bad6
+revision_sha256: 6eec4f2148289523f97f87a1f889e78f0d12b5ad6ae2457aab2c65ad23dbf451
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "سعر الفائدة لبنك إنجلترا (Bank of England Bank Rate)." الإصدار fc9788a2, 2026-12-17. https://mimirwiki.com/ar/wiki/bank-of-england-bank-rate
+Mimirwiki. "سعر الفائدة لبنك إنجلترا (Bank of England Bank Rate)." الإصدار 6eec4f21, 2026-12-17. https://mimirwiki.com/ar/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/bank-of-england-bank-rate](https://mimirwiki.com/ar/wiki/bank-of-england-bank-rate)

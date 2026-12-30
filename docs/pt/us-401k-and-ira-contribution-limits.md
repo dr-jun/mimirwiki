@@ -4,7 +4,7 @@ subtitle: "Quanto os americanos podem depositar em contas de aposentadoria"
 canonical_url: https://mimirwiki.com/pt/wiki/us-401k-and-ira-contribution-limits
 language: pt
 page_class: concept
-revision_sha256: 2d22919652d77271d81f9c36c789f9eab850a31ec63b5d2a21184b6c2ad4f068
+revision_sha256: d9ae6440abfabaaee6e52dd7ad4455f9856b178e6d2fb3eaf03b6f3b5f785c92
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ Sim, os limites do 401(k) e do IRA são independentes, de modo que um trabalhado
 
 ## Citar esta página
 
-Mimirwiki. "Limites de contribuição de 401(k) e IRA para 2027." Versão 2d229196, 2026-12-28. https://mimirwiki.com/pt/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "Limites de contribuição de 401(k) e IRA para 2027." Versão d9ae6440, 2026-12-28. https://mimirwiki.com/pt/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/pt/wiki/us-401k-and-ira-contribution-limits)

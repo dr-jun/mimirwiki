@@ -4,7 +4,7 @@ subtitle: "Annual enrollment period for individuals and families to sign up for 
 canonical_url: https://mimirwiki.com/wiki/health-insurance-marketplace-open-enrollment
 language: en
 page_class: entity
-revision_sha256: c1220028b85436d943d339e81f5783a688e7d9e6035564be28b573fde519da29
+revision_sha256: 2adbf108120cd634d34876d755c7d8ada9d40e0ed07b6095c9d52e5352e69276
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ No. States that run their own State-Based Marketplaces may set separate enrollme
 
 ## Cite this page
 
-Mimirwiki. "Health Insurance Marketplace open enrollment." Version c1220028, 2026-12-14. https://mimirwiki.com/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "Health Insurance Marketplace open enrollment." Version 2adbf108, 2026-12-14. https://mimirwiki.com/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/wiki/health-insurance-marketplace-open-enrollment)

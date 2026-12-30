@@ -4,7 +4,7 @@ subtitle: "Автономное персональное приложение с
 canonical_url: https://mimirwiki.com/ru/wiki/naver-bird
 language: ru
 page_class: entity
-revision_sha256: f44614d506bd740a88febb083baa28cb65d1652b1ff30da665fff4e235ba231f
+revision_sha256: 2f2237ac3662b0f1ab8eb3ee1372c687d73ac91c5469fec0e6ab312c6da002fc
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ NAVER Bird  -  это автономное мобильное приложени
 
 ## Цитировать эту страницу
 
-Mimirwiki. "NAVER Bird." Версия f44614d5, 2026-12-17. https://mimirwiki.com/ru/wiki/naver-bird
+Mimirwiki. "NAVER Bird." Версия 2f2237ac, 2026-12-17. https://mimirwiki.com/ru/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/naver-bird](https://mimirwiki.com/ru/wiki/naver-bird)

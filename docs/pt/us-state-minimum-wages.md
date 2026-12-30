@@ -4,7 +4,7 @@ subtitle: "16 estados aumentam o valor mínimo por hora em 1º de janeiro"
 canonical_url: https://mimirwiki.com/pt/wiki/us-state-minimum-wages
 language: pt
 page_class: concept
-revision_sha256: b013334a8c09ed7e4ed0e234945ccaa3fee06bd492208e2b4acf3a6d10b0f510
+revision_sha256: e0f61b26bca0d7c80b450140fedee1f9cf5bdcf8dd9a911125ce8b612f7316d4
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ Aplica-se o valor mais alto. Em 2027, o mínimo de Seattle é de US$ 22,14 e o d
 
 ## Citar esta página
 
-Mimirwiki. "Salários mínimos estaduais dos EUA em 2027." Versão b013334a, 2026-12-28. https://mimirwiki.com/pt/wiki/us-state-minimum-wages
+Mimirwiki. "Salários mínimos estaduais dos EUA em 2027." Versão e0f61b26, 2026-12-28. https://mimirwiki.com/pt/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/us-state-minimum-wages](https://mimirwiki.com/pt/wiki/us-state-minimum-wages)

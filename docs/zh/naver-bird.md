@@ -4,7 +4,7 @@ subtitle: "NAVER 推出的独立个人 AI 智能体应用，连接购物、预�
 canonical_url: https://mimirwiki.com/zh/wiki/naver-bird
 language: zh
 page_class: entity
-revision_sha256: 68e390910647affb494b30773836440476e2be55ef166eea9e3b8dc8e221b421
+revision_sha256: f200e95cd491ad65b01da99a8696924d8ad2526b47d23ee69d1dc55d3a8f5e24
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ NAVER 表示，在某些优惠券价格和预订查询任务中，Bird 的运行
 
 ## 引用本页
 
-Mimirwiki. "NAVER Bird." 版本 68e39091, 2026-12-17. https://mimirwiki.com/zh/wiki/naver-bird
+Mimirwiki. "NAVER Bird." 版本 f200e95c, 2026-12-17. https://mimirwiki.com/zh/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/naver-bird](https://mimirwiki.com/zh/wiki/naver-bird)

@@ -4,7 +4,7 @@ subtitle: "Finestra annuale per singoli e famiglie per aderire o modificare i pi
 canonical_url: https://mimirwiki.com/it/wiki/health-insurance-marketplace-open-enrollment
 language: it
 page_class: entity
-revision_sha256: f75e185c79e53e161af07d959b2cb0d8c362369a102043e72d8933fb814a6ef1
+revision_sha256: 028dbac1aefdceb1d50e815193ebbe578eb84d2132c3e705171d7e007b76d83f
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ No. Gli stati che gestiscono propri mercati statali possono fissare scadenze di 
 
 ## Cita questa pagina
 
-Mimirwiki. "Iscrizione aperta del Health Insurance Marketplace." Versione f75e185c, 2026-12-14. https://mimirwiki.com/it/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "Iscrizione aperta del Health Insurance Marketplace." Versione 028dbac1, 2026-12-14. https://mimirwiki.com/it/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/it/wiki/health-insurance-marketplace-open-enrollment)

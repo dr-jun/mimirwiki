@@ -4,7 +4,7 @@ subtitle: "Сколько Medicare платит врачам с 1 января 2
 canonical_url: https://mimirwiki.com/ru/wiki/cms-cy-2027-physician-fee-schedule
 language: ru
 page_class: concept
-revision_sha256: ec9c58188c307bca480fa99672384923d7345c9ade5a8b1bf29c8cf029f45838
+revision_sha256: 0d8a2c4b8b2f5247a12b502550c9e544aefdfa2d01632b21b724f4226f13bf1a
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ CMS переводят код G2211 классификатора HCPCS на пр
 
 ## Цитировать эту страницу
 
-Mimirwiki. "График тарифов для врачей по программе Medicare на 2027 год." Версия ec9c5818, 2026-12-28. https://mimirwiki.com/ru/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "График тарифов для врачей по программе Medicare на 2027 год." Версия 0d8a2c4b, 2026-12-28. https://mimirwiki.com/ru/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/ru/wiki/cms-cy-2027-physician-fee-schedule)

@@ -4,7 +4,7 @@ subtitle: "Öffentliche Initiative des Ministeriums für Wissenschaft und IKT mi
 canonical_url: https://mimirwiki.com/de/wiki/korea-ai-for-all
 language: de
 page_class: concept
-revision_sha256: 1baf62d1d597bf250943e6be03813b782f637934c05c1a22de203c73c8951f06
+revision_sha256: f8f67d7a9b3d886d2e6db0e03d6f1ef05d19408c4ab5600bb1f65b1711cb418d
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ Das MSIT und die Konsortien kündigten Unterstützung für KTX-Bahnreservierunge
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Südkorea AI for All." Version 1baf62d1, 2026-12-15. https://mimirwiki.com/de/wiki/korea-ai-for-all
+Mimirwiki. "Südkorea AI for All." Version f8f67d7a, 2026-12-15. https://mimirwiki.com/de/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-ai-for-all](https://mimirwiki.com/de/wiki/korea-ai-for-all)

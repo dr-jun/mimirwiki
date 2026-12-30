@@ -4,7 +4,7 @@ subtitle: "16个州于1月1日上调每小时最低工资"
 canonical_url: https://mimirwiki.com/zh/wiki/us-state-minimum-wages
 language: zh
 page_class: concept
-revision_sha256: 73c5bf679ef6e8e4d6f79040c356dbb8221273f489028aa446cfc194ec38d820
+revision_sha256: a426f2804e2c421ef2c851e07b3b5f026f9e22e4801f4e31e6f1295d31a3cfae
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "2027年美国各州最低工资标准." 版本 73c5bf67, 2026-12-28. https://mimirwiki.com/zh/wiki/us-state-minimum-wages
+Mimirwiki. "2027年美国各州最低工资标准." 版本 a426f280, 2026-12-28. https://mimirwiki.com/zh/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/us-state-minimum-wages](https://mimirwiki.com/zh/wiki/us-state-minimum-wages)

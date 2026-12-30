@@ -4,7 +4,7 @@ subtitle: "面向韩国市场的个人AI智能体，可跨应用与网站代为�
 canonical_url: https://mimirwiki.com/zh/wiki/pickle-ai
 language: zh
 page_class: entity
-revision_sha256: 7d65d8847166084bb0240ad1f22e38ce4ed0388a9228145097f227e8f88318da
+revision_sha256: d727082de3d94916636fa5713bac40a7ae978570e9ce6fc89ab429094ae3a468
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ Pickle于2024年9月在美国由朴采根创立，并于2025年6月完成了约*
 
 ## 引用本页
 
-Mimirwiki. "Pickle（AI智能体）." 版本 7d65d884, 2026-12-23. https://mimirwiki.com/zh/wiki/pickle-ai
+Mimirwiki. "Pickle（AI智能体）." 版本 d727082d, 2026-12-23. https://mimirwiki.com/zh/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/pickle-ai](https://mimirwiki.com/zh/wiki/pickle-ai)

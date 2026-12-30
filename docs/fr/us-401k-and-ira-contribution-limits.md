@@ -4,7 +4,7 @@ subtitle: "Combien les Américains peuvent verser sur leurs comptes de retraite"
 canonical_url: https://mimirwiki.com/fr/wiki/us-401k-and-ira-contribution-limits
 language: fr
 page_class: concept
-revision_sha256: f082601ce34d4ede2bbedf905c36d8ea5f391060bb5ea0c86e4007251c9a7fbf
+revision_sha256: 2862024720ee2b9f07ced84274dea68c166b67ec394a99cd98f612f35f520f51
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ Oui, les plafonds du 401(k) et de l'IRA sont distincts, de sorte qu'un même tra
 
 ## Citer cette page
 
-Mimirwiki. "Plafonds de cotisation aux plans 401(k) et aux comptes IRA pour 2027." Version f082601c, 2026-12-28. https://mimirwiki.com/fr/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "Plafonds de cotisation aux plans 401(k) et aux comptes IRA pour 2027." Version 28620247, 2026-12-28. https://mimirwiki.com/fr/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/fr/wiki/us-401k-and-ira-contribution-limits)

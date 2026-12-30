@@ -4,7 +4,7 @@ subtitle: "अमेरिकी शहरी उपभोक्ताओं द
 canonical_url: https://mimirwiki.com/hi/wiki/us-consumer-price-index
 language: hi
 page_class: concept
-revision_sha256: 272135a8b3a18bb5be7a2cee54d98d3bf4c895fb3075f18d63f207e710b0e378
+revision_sha256: 3a67a75b3b8d214f5d0666c2313458d73acfd7291adcb1da18ccfd892864936d
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ BLS से प्राप्त मुख्य FRED श्रृंखला�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "संयुक्त राज्य अमेरिका उपभोक्ता मूल्य सूचकांक." संस्करण 272135a8, 2026-12-10. https://mimirwiki.com/hi/wiki/us-consumer-price-index
+Mimirwiki. "संयुक्त राज्य अमेरिका उपभोक्ता मूल्य सूचकांक." संस्करण 3a67a75b, 2026-12-10. https://mimirwiki.com/hi/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/us-consumer-price-index](https://mimirwiki.com/hi/wiki/us-consumer-price-index)

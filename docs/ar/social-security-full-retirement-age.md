@@ -4,7 +4,7 @@ subtitle: "السن القانونية حسب سنة الميلاد للحصول
 canonical_url: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 language: ar
 page_class: concept
-revision_sha256: feb2b5b0b69538cb397b95a606288d8a0d3afa104ac9bc2c2a80e1ae23f78cea
+revision_sha256: 1528824bad72481594c8c07baed9ad1fbcbd7ba0315ea9d145b2ace99a6858e1
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "سن التقاعد الكامل في الضمان الاجتماعي (Social Security Full Retirement Age)." الإصدار feb2b5b0, 2026-11-29. https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
+Mimirwiki. "سن التقاعد الكامل في الضمان الاجتماعي (Social Security Full Retirement Age)." الإصدار 1528824b, 2026-11-29. https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/social-security-full-retirement-age](https://mimirwiki.com/ar/wiki/social-security-full-retirement-age)

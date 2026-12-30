@@ -4,7 +4,7 @@ subtitle: "ショッピング、予約、地図、カレンダー、メールを
 canonical_url: https://mimirwiki.com/ja/wiki/naver-bird
 language: ja
 page_class: entity
-revision_sha256: cbf131a80c453fce549ba935fb70b8f6dabe5d3acf2cab996c409dfb01ae9cee
+revision_sha256: 32bed277dea01aac1d69ddd482084013ce283c09ec3fcacb53753a0c48889790
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ NAVERは、特定のクーポン価格比較や予約検索のタスクにおい
 
 ## このページを引用する
 
-Mimirwiki. "NAVER Bird." 版 cbf131a8, 2026-12-17. https://mimirwiki.com/ja/wiki/naver-bird
+Mimirwiki. "NAVER Bird." 版 32bed277, 2026-12-17. https://mimirwiki.com/ja/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/naver-bird](https://mimirwiki.com/ja/wiki/naver-bird)

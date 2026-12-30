@@ -4,7 +4,7 @@ subtitle: "Установленный законом возраст по год�
 canonical_url: https://mimirwiki.com/ru/wiki/social-security-full-retirement-age
 language: ru
 page_class: concept
-revision_sha256: 82ba68292c00e454ee40f4ba15bc128e5574b3d6b9eaf109a6a0baa40571f181
+revision_sha256: 65460493c81bc949bda299b5a1c748794af16833577def901c36be8293f0b97b
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Полный пенсионный возраст по социальному обеспечению (Social Security Full Retirement Age)." Версия 82ba6829, 2026-11-29. https://mimirwiki.com/ru/wiki/social-security-full-retirement-age
+Mimirwiki. "Полный пенсионный возраст по социальному обеспечению (Social Security Full Retirement Age)." Версия 65460493, 2026-11-29. https://mimirwiki.com/ru/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/social-security-full-retirement-age](https://mimirwiki.com/ru/wiki/social-security-full-retirement-age)

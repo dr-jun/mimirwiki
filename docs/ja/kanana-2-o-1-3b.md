@@ -4,7 +4,7 @@ subtitle: "テキスト・画像・音声を処理し、テキストで応答す
 canonical_url: https://mimirwiki.com/ja/wiki/kanana-2-o-1-3b
 language: ja
 page_class: entity
-revision_sha256: 686002ede72f526efa2026f609557ae7c1285b7ef756f990fa1975fbab9c7ca5
+revision_sha256: 0c797e11e554b8778ec4ba99b5bc4555258312f6303967fb208982707d3750f0
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kanana-2-o-1.3bは韓国語と英語に対応し、テキスト・画像・音�
 
 ## このページを引用する
 
-Mimirwiki. "Kanana-2-o-1.3b." 版 686002ed, 2026-12-12. https://mimirwiki.com/ja/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." 版 0c797e11, 2026-12-12. https://mimirwiki.com/ja/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/kanana-2-o-1-3b](https://mimirwiki.com/ja/wiki/kanana-2-o-1-3b)

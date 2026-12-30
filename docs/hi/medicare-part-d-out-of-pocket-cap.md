@@ -4,7 +4,7 @@ subtitle: "कवर की गई दवाओं की लागत पर �
 canonical_url: https://mimirwiki.com/hi/wiki/medicare-part-d-out-of-pocket-cap
 language: hi
 page_class: concept
-revision_sha256: 29ff2da2c46b9c16a2c0ca6649dc70d9296ee4117e8c3483d20515f355cdc091
+revision_sha256: 610bb1415707aacb5caaaca4ea70846f43337e945e28afaa94e0b4b96bd9e5f1
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ CMS प्रति-नामांकित व्यक्ति पार्�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "मेडिकेयर पार्ट D जेब से खर्च की अधिकतम सीमा." संस्करण 29ff2da2, 2026-12-29. https://mimirwiki.com/hi/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "मेडिकेयर पार्ट D जेब से खर्च की अधिकतम सीमा." संस्करण 610bb141, 2026-12-29. https://mimirwiki.com/hi/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/hi/wiki/medicare-part-d-out-of-pocket-cap)

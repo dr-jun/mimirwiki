@@ -4,7 +4,7 @@ subtitle: "अमेरिकी सामाजिक सुरक्षा क
 canonical_url: https://mimirwiki.com/hi/wiki/social-security-full-retirement-age
 language: hi
 page_class: concept
-revision_sha256: 011f494e30f2a579ebc5fdd2f1549a6862516345c82b44af102ce023360a1b70
+revision_sha256: 41ec0fbe0c455033e93341329b0b0f98148528cda8a4be8883282eb6fb5d66b9
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ H.R. 5284 की धारा 2 के तहत, सामाजिक सु�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सामाजिक सुरक्षा पूर्ण सेवानिवृत्ति आयु." संस्करण 011f494e, 2026-11-29. https://mimirwiki.com/hi/wiki/social-security-full-retirement-age
+Mimirwiki. "सामाजिक सुरक्षा पूर्ण सेवानिवृत्ति आयु." संस्करण 41ec0fbe, 2026-11-29. https://mimirwiki.com/hi/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/social-security-full-retirement-age](https://mimirwiki.com/hi/wiki/social-security-full-retirement-age)

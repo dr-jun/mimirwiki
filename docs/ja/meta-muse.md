@@ -4,7 +4,7 @@ subtitle: "Metaの個人向けAIエージェント・エコシステム。Muse�
 canonical_url: https://mimirwiki.com/ja/wiki/meta-muse
 language: ja
 page_class: entity
-revision_sha256: 0f76d001b28916b44a8e3a38adf03729bc0a5a8f78b6b9a5d5e93896789dd6a6
+revision_sha256: 1b7e193b5925f364f3f3e3eb347cc5e725952024cc973c6375bc8418894c66d7
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -180,7 +180,7 @@ Meta Museは2026年12月10日（韓国時間）に、iOS、Android、muse.aiで�
 
 ## このページを引用する
 
-Mimirwiki. "Meta Muse." 版 0f76d001, 2026-12-24. https://mimirwiki.com/ja/wiki/meta-muse
+Mimirwiki. "Meta Muse." 版 1b7e193b, 2026-12-24. https://mimirwiki.com/ja/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/meta-muse](https://mimirwiki.com/ja/wiki/meta-muse)

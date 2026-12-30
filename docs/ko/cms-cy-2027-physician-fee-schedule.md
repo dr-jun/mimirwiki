@@ -4,7 +4,7 @@ subtitle: "2027년 1월 1일부터 미국 메디케어가 의사에게 주는 �
 canonical_url: https://mimirwiki.com/ko/wiki/cms-cy-2027-physician-fee-schedule
 language: ko
 page_class: concept
-revision_sha256: 7087c4b8813acdd40002c47766a454fa98e8997f3b726d344fd875089ced087b
+revision_sha256: 60a4ce3c2c132c751dbd1529aa9699193097ddf7762c261292ff4b5779b1ea61
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ CMS는 2027년 전환 계수를 두 갈래로 정했다. 성과 기반 대체 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "2027년 메디케어 의사 수가표." 버전 7087c4b8, 2026-12-28. https://mimirwiki.com/ko/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "2027년 메디케어 의사 수가표." 버전 60a4ce3c, 2026-12-28. https://mimirwiki.com/ko/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/ko/wiki/cms-cy-2027-physician-fee-schedule)

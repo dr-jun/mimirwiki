@@ -4,7 +4,7 @@ subtitle: "Государственная инициатива Министер�
 canonical_url: https://mimirwiki.com/ru/wiki/korea-ai-for-all
 language: ru
 page_class: concept
-revision_sha256: 3636b7ab92888e3deffa99a6fe3cf81310f046a80d209460c2030dc0a2359edb
+revision_sha256: 37f2d2ee6ea51ccd5ebfccf4b643b81610a52bdf5539df4e1823257924836b10
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ MSIT и консорциумы объявили о поддержке брони
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Южнокорейский проект «ИИ для всех»." Версия 3636b7ab, 2026-12-15. https://mimirwiki.com/ru/wiki/korea-ai-for-all
+Mimirwiki. "Южнокорейский проект «ИИ для всех»." Версия 37f2d2ee, 2026-12-15. https://mimirwiki.com/ru/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-ai-for-all](https://mimirwiki.com/ru/wiki/korea-ai-for-all)

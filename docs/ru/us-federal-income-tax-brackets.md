@@ -4,7 +4,7 @@ subtitle: "Семь ставок от 10% до 37%, диапазоны дохо�
 canonical_url: https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets
 language: ru
 page_class: concept
-revision_sha256: 1c559fb769959f7b780296d09dd87faab00efd245b9830ec87c0e8a922643504
+revision_sha256: 7e35e5d7064c323b9a575e3141f6b41b2f515adf1f9aaa49cdd789fe9ecef331
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Шкала федерального подоходного налога США на 2026 и 2027 годы." Версия 1c559fb7, 2026-12-28. https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets
+Mimirwiki. "Шкала федерального подоходного налога США на 2026 и 2027 годы." Версия 7e35e5d7, 2026-12-28. https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ru/wiki/us-federal-income-tax-brackets)

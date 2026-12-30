@@ -4,7 +4,7 @@ subtitle: "1 जनवरी 2027 से मेडिकेयर डॉक्�
 canonical_url: https://mimirwiki.com/hi/wiki/cms-cy-2027-physician-fee-schedule
 language: hi
 page_class: concept
-revision_sha256: b6370fcc73170c9a1905e5669af45e07358479953ac98157352dfd4807c33b98
+revision_sha256: 833902791cfa0825cf210e61197515c74814988ed14e22f6e5443ed6824cb121
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ CMS, HCPCS कोड G2211 को प्रतिशत-आधारित स�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "2027 मेडिकेयर चिकित्सक शुल्क अनुसूची (Medicare Physician Fee Schedule)." संस्करण b6370fcc, 2026-12-28. https://mimirwiki.com/hi/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "2027 मेडिकेयर चिकित्सक शुल्क अनुसूची (Medicare Physician Fee Schedule)." संस्करण 83390279, 2026-12-28. https://mimirwiki.com/hi/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/hi/wiki/cms-cy-2027-physician-fee-schedule)

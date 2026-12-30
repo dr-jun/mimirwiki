@@ -4,7 +4,7 @@ subtitle: "Sieben Steuersätze von 10 % bis 37 %, die Einkommensspannen je Veran
 canonical_url: https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets
 language: de
 page_class: concept
-revision_sha256: a89d8d5dfbf8608d8a97394e7db35b35a28741cda4d411dbde7cbc65d4d2e012
+revision_sha256: 0c0608e9266f5a9e006f8bd2dd645a6eddeb646a5011abdc942aab1177a1e17d
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ Im Jahr 2026 beginnt der Steuersatz von 37 % bei einem zu versteuernden Einkomme
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Steuerstufen der US-Bundeseinkommensteuer für 2026 und 2027." Version a89d8d5d, 2026-12-28. https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets
+Mimirwiki. "Steuerstufen der US-Bundeseinkommensteuer für 2026 und 2027." Version 0c0608e9, 2026-12-28. https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/de/wiki/us-federal-income-tax-brackets)

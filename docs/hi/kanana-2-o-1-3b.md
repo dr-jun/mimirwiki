@@ -4,7 +4,7 @@ subtitle: "काकाओ का छोटा ऑम्निमोडल ए�
 canonical_url: https://mimirwiki.com/hi/wiki/kanana-2-o-1-3b
 language: hi
 page_class: entity
-revision_sha256: 91765e306c37b5ac8c8d49067795e6d1bb05828063cc769601e0da2e68564f97
+revision_sha256: 9d1640587fd131d27bf19906d88472af5fae97a3c72651bda7bd915d7710c4c3
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kanana-2-o-1.3b कोरियाई और अंग्रेज़ी मे�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Kanana-2-o-1.3b." संस्करण 91765e30, 2026-12-12. https://mimirwiki.com/hi/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." संस्करण 9d164058, 2026-12-12. https://mimirwiki.com/hi/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/kanana-2-o-1-3b](https://mimirwiki.com/hi/wiki/kanana-2-o-1-3b)

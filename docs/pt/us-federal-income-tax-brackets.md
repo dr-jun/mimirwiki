@@ -4,7 +4,7 @@ subtitle: "Sete alíquotas de 10% a 37%, as faixas de renda para cada modalidade
 canonical_url: https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets
 language: pt
 page_class: concept
-revision_sha256: 6066aac52ae3fc791e7225a4cbe6887a01f26e39aa472c8e960fe24be5aa79eb
+revision_sha256: 147666efff3df949ee36d646547074f279d64d8a6edffcad4c5c1d32de8740d3
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ Em 2026, a alíquota de 37% começa acima de US$ 640.600 de renda tributável pa
 
 ## Citar esta página
 
-Mimirwiki. "Faixas do imposto de renda federal dos EUA para 2026 e 2027." Versão 6066aac5, 2026-12-28. https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets
+Mimirwiki. "Faixas do imposto de renda federal dos EUA para 2026 e 2027." Versão 147666ef, 2026-12-28. https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/pt/wiki/us-federal-income-tax-brackets)

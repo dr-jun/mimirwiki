@@ -4,7 +4,7 @@ subtitle: "وكيل ذكاء اصطناعي شخصي ينفذ المكالمات
 canonical_url: https://mimirwiki.com/ar/wiki/pickle-ai
 language: ar
 page_class: entity
-revision_sha256: 1e9503577871cb005eb6c80bff1b90ea61674a5e00702bfdc593c8b1844ca688
+revision_sha256: 98b8929278e20bdc5237d3becc431baba659e24882681d00ed74c818f7531951
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "بيكل (Pickle) (وكيل ذكاء اصطناعي)." الإصدار 1e950357, 2026-12-23. https://mimirwiki.com/ar/wiki/pickle-ai
+Mimirwiki. "بيكل (Pickle) (وكيل ذكاء اصطناعي)." الإصدار 98b89292, 2026-12-23. https://mimirwiki.com/ar/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/pickle-ai](https://mimirwiki.com/ar/wiki/pickle-ai)

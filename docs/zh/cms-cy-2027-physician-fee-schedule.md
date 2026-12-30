@@ -4,7 +4,7 @@ subtitle: "2027年1月1日起联邦医疗保险向医生支付的费用标准"
 canonical_url: https://mimirwiki.com/zh/wiki/cms-cy-2027-physician-fee-schedule
 language: zh
 page_class: concept
-revision_sha256: a58399e5fab0797c9fbfd7a0c18bb1cf1b8a88e43ba0bc43ea572eb3b77e4268
+revision_sha256: 3949f85da2fc7f5db52dac028c499104d339fa22483829006e53f4bfab18b3d1
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ CMS将HCPCS代码G2211过渡为基于百分比的修饰符B1和B2。修饰符B1�
 
 ## 引用本页
 
-Mimirwiki. "2027年美国联邦医疗保险医师收费表." 版本 a58399e5, 2026-12-28. https://mimirwiki.com/zh/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "2027年美国联邦医疗保险医师收费表." 版本 3949f85d, 2026-12-28. https://mimirwiki.com/zh/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/zh/wiki/cms-cy-2027-physician-fee-schedule)

@@ -4,7 +4,7 @@ subtitle: "Statutory age by birth cohort for unreduced U.S. Social Security reti
 canonical_url: https://mimirwiki.com/wiki/social-security-full-retirement-age
 language: en
 page_class: concept
-revision_sha256: 98df81308f60bc7a1a5e9e406b6c1faf82ff3a4cb7503c6b2654b4ef9e7f7285
+revision_sha256: cdf6a2eb2beda54a3f9b558324202c98b865032b011b35bcb390e0c1a5a85d9b
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Under Section 2 of H.R. 5284, the Commissioner of Social Security must implement
 
 ## Cite this page
 
-Mimirwiki. "Social Security Full Retirement Age." Version 98df8130, 2026-11-29. https://mimirwiki.com/wiki/social-security-full-retirement-age
+Mimirwiki. "Social Security Full Retirement Age." Version cdf6a2eb, 2026-11-29. https://mimirwiki.com/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/social-security-full-retirement-age](https://mimirwiki.com/wiki/social-security-full-retirement-age)

@@ -4,7 +4,7 @@ subtitle: "英国国家统计局每月发布的通胀指标，用于衡量家庭
 canonical_url: https://mimirwiki.com/zh/wiki/uk-consumer-price-index
 language: zh
 page_class: entity
-revision_sha256: 78799efee3fd4dcccd9a82ec9114b3c0a886d167ea04173834a122679138241a
+revision_sha256: c512058a1961260712e9dbfa3d9f2fbe73d840a30a73e15a6217f32948a08483
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ ONS计划于2027年1月20日发布2026年12月英国消费者物价通胀数据�
 
 ## 引用本页
 
-Mimirwiki. "英国消费者物价指数 (UK CPI)." 版本 78799efe, 2026-12-16. https://mimirwiki.com/zh/wiki/uk-consumer-price-index
+Mimirwiki. "英国消费者物价指数 (UK CPI)." 版本 c512058a, 2026-12-16. https://mimirwiki.com/zh/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/uk-consumer-price-index](https://mimirwiki.com/zh/wiki/uk-consumer-price-index)

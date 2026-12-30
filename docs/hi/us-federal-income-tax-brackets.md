@@ -4,7 +4,7 @@ subtitle: "10% से 37% तक सात दरें, प्रत्ये�
 canonical_url: https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets
 language: hi
 page_class: concept
-revision_sha256: f2d3fd12d9d5351b8ea3f52e528a7f227f50ab7341079bde98276a2c98496fb8
+revision_sha256: 2e4d9ecd7fd4ff29766c29070fe2460e03a434d16aa0dc2636868f10aa5c2439
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "2026 और 2027 के लिए अमेरिकी संघीय आयकर श्रेणियाँ." संस्करण f2d3fd12, 2026-12-28. https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets
+Mimirwiki. "2026 और 2027 के लिए अमेरिकी संघीय आयकर श्रेणियाँ." संस्करण 2e4d9ecd, 2026-12-28. https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/hi/wiki/us-federal-income-tax-brackets)

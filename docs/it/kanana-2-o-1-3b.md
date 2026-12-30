@@ -4,7 +4,7 @@ subtitle: "Modello omnimodale compatto di Kakao per l’esecuzione sul dispositi
 canonical_url: https://mimirwiki.com/it/wiki/kanana-2-o-1-3b
 language: it
 page_class: entity
-revision_sha256: 15ebe32001e1adedbdb21837495597a59489c98ac35b2147e67e020fd4ab1514
+revision_sha256: fd7d002ec285d89aa1c0d66d2198f47675f5822238b060564fc08189d32b1ebb
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kakao ha dichiarato di aver condotto la valutazione su 52 benchmark in 6 ambiti,
 
 ## Cita questa pagina
 
-Mimirwiki. "Kanana-2-o-1.3b." Versione 15ebe320, 2026-12-12. https://mimirwiki.com/it/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." Versione fd7d002e, 2026-12-12. https://mimirwiki.com/it/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/kanana-2-o-1-3b](https://mimirwiki.com/it/wiki/kanana-2-o-1-3b)

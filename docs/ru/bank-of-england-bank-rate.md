@@ -4,7 +4,7 @@ subtitle: "Основная процентная ставка денежно-к�
 canonical_url: https://mimirwiki.com/ru/wiki/bank-of-england-bank-rate
 language: ru
 page_class: entity
-revision_sha256: efde68e5c9d65e6bbdf94479cd38c240cac06d57bc1f27f6c5b4c77387bac963
+revision_sha256: 03534d73185b811affeeb2e924207008b5fdbc787b04a36e3ee47cf245e5bb0f
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Базовая ставка Банка Англии (Bank Rate)." Версия efde68e5, 2026-12-17. https://mimirwiki.com/ru/wiki/bank-of-england-bank-rate
+Mimirwiki. "Базовая ставка Банка Англии (Bank Rate)." Версия 03534d73, 2026-12-17. https://mimirwiki.com/ru/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/bank-of-england-bank-rate](https://mimirwiki.com/ru/wiki/bank-of-england-bank-rate)

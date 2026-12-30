@@ -4,7 +4,7 @@ subtitle: "1월 1일 16개 주에서 오르는 시급"
 canonical_url: https://mimirwiki.com/ko/wiki/us-state-minimum-wages
 language: ko
 page_class: concept
-revision_sha256: 338b73666bf61fefda9a51adf55f27dbd8432e42facdcfa0539bad9445587613
+revision_sha256: 5fe653e11d320caf8fac81d75de70d420167af9e95fb49ba4c8f2e13e343df22
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "2027년 미국 주별 최저임금." 버전 338b7366, 2026-12-28. https://mimirwiki.com/ko/wiki/us-state-minimum-wages
+Mimirwiki. "2027년 미국 주별 최저임금." 버전 5fe653e1, 2026-12-28. https://mimirwiki.com/ko/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/us-state-minimum-wages](https://mimirwiki.com/ko/wiki/us-state-minimum-wages)

@@ -4,7 +4,7 @@ subtitle: "Indice mensuel des prix suivant les biens et services achetés par le
 canonical_url: https://mimirwiki.com/fr/wiki/us-consumer-price-index
 language: fr
 page_class: concept
-revision_sha256: a8c5693a382751e8a6207c539252191f91dc157123d43185c6728391ac72e69b
+revision_sha256: 805157e085a2bb7242d0e2982c16dd41dfa0ae02e87d5afda5b5dbda3af8ba0b
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ L'indice est mis à jour chaque mois selon le calendrier de publication de l'ind
 
 ## Citer cette page
 
-Mimirwiki. "Indice des prix à la consommation des États-Unis." Version a8c5693a, 2026-12-10. https://mimirwiki.com/fr/wiki/us-consumer-price-index
+Mimirwiki. "Indice des prix à la consommation des États-Unis." Version 805157e0, 2026-12-10. https://mimirwiki.com/fr/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/us-consumer-price-index](https://mimirwiki.com/fr/wiki/us-consumer-price-index)

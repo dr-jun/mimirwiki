@@ -4,7 +4,7 @@ subtitle: "10%부터 37%까지의 세율, 신고 방식별 소득 구간, 표준
 canonical_url: https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets
 language: ko
 page_class: concept
-revision_sha256: 1ba4efde7a36a5fd3c2dc9f2f115458007507eb7535b60eb6419164deb88f03e
+revision_sha256: 9143419d587e645c3588c9d81acdb2c569c4fba07b9f44a1a83b6d3023093e59
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "미국 연방 소득세 구간 (2026년·2027년)." 버전 1ba4efde, 2026-12-28. https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets
+Mimirwiki. "미국 연방 소득세 구간 (2026년·2027년)." 버전 9143419d, 2026-12-28. https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ko/wiki/us-federal-income-tax-brackets)

@@ -4,7 +4,7 @@ subtitle: "Kompaktes omnimodales KI-Modell von Kakao, das Text, Bilder und Audio
 canonical_url: https://mimirwiki.com/de/wiki/kanana-2-o-1-3b
 language: de
 page_class: entity
-revision_sha256: 2f9382c2ee0e763dd495164348e6efa7318fe985d8fbc116c704fced3247f8ae
+revision_sha256: 4b4d0369c783048b0140df26a22fc78c0ce4861f5d4e00673a0493671909df57
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kakao berichtete von einer Evaluation anhand von 52 Benchmarks in 6 Bereichen mi
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kanana-2-o-1.3b." Version 2f9382c2, 2026-12-12. https://mimirwiki.com/de/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." Version 4b4d0369, 2026-12-12. https://mimirwiki.com/de/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/kanana-2-o-1-3b](https://mimirwiki.com/de/wiki/kanana-2-o-1-3b)

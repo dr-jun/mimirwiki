@@ -4,7 +4,7 @@ subtitle: "Seven rates from 10% to 37%, the income ranges for each filing status
 canonical_url: https://mimirwiki.com/wiki/us-federal-income-tax-brackets
 language: en
 page_class: concept
-revision_sha256: a605abaa6825b923048564ecd4cda8ff612e7c9f669302efd8d784055dba6111
+revision_sha256: 1f053e59928b650ffd370d650a148ea47164332e81468fef0bfba4e3679b6341
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ In 2026, the 37% rate starts above $640,600 of taxable income for single filers 
 
 ## Cite this page
 
-Mimirwiki. "U.S. federal income tax brackets for 2026 and 2027." Version a605abaa, 2026-12-28. https://mimirwiki.com/wiki/us-federal-income-tax-brackets
+Mimirwiki. "U.S. federal income tax brackets for 2026 and 2027." Version 1f053e59, 2026-12-28. https://mimirwiki.com/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/wiki/us-federal-income-tax-brackets)

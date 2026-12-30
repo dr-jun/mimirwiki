@@ -4,7 +4,7 @@ subtitle: "Tipo de interés oficial de política monetaria del Reino Unido estab
 canonical_url: https://mimirwiki.com/es/wiki/bank-of-england-bank-rate
 language: es
 page_class: entity
-revision_sha256: 1af32f17befb5c4aa4538441ded0bb7fa843aaec589f12f31e61becdac363d22
+revision_sha256: a3094af7be5aeb098d8a39a6a28c41fae073703718b6173791f705c30b35205a
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ No. El MPC indicó explícitamente que sigue siendo posible un nuevo incremento 
 
 ## Citar esta página
 
-Mimirwiki. "Tipo de interés oficial del Banco de Inglaterra (Bank Rate)." Versión 1af32f17, 2026-12-17. https://mimirwiki.com/es/wiki/bank-of-england-bank-rate
+Mimirwiki. "Tipo de interés oficial del Banco de Inglaterra (Bank Rate)." Versión a3094af7, 2026-12-17. https://mimirwiki.com/es/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/bank-of-england-bank-rate](https://mimirwiki.com/es/wiki/bank-of-england-bank-rate)

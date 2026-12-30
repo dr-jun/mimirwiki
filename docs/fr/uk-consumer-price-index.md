@@ -4,7 +4,7 @@ subtitle: "Indicateur mensuel d'inflation de l'Office for National Statistics br
 canonical_url: https://mimirwiki.com/fr/wiki/uk-consumer-price-index
 language: fr
 page_class: entity
-revision_sha256: 0e69abdb60b1f2b43be175ce6130e7b813398f4f5255fc7a96ccefdf6b1ef656
+revision_sha256: dae793655a18781b215a78acf1a1a7e9a96faf7376e08d555718c35d6b950d22
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ L'ONS doit publier les données sur l'inflation des prix à la consommation au R
 
 ## Citer cette page
 
-Mimirwiki. "Indice des prix à la consommation du Royaume-Uni (CPI)." Version 0e69abdb, 2026-12-16. https://mimirwiki.com/fr/wiki/uk-consumer-price-index
+Mimirwiki. "Indice des prix à la consommation du Royaume-Uni (CPI)." Version dae79365, 2026-12-16. https://mimirwiki.com/fr/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/uk-consumer-price-index](https://mimirwiki.com/fr/wiki/uk-consumer-price-index)

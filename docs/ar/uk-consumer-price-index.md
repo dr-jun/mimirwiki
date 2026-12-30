@@ -4,7 +4,7 @@ subtitle: "مقياس التضخم الشهري لمكتب الإحصاءات ا
 canonical_url: https://mimirwiki.com/ar/wiki/uk-consumer-price-index
 language: ar
 page_class: entity
-revision_sha256: e254dd9bf2534a7f54b79ab64335dd7dd0ee9800c334be93715446e1a9a612cd
+revision_sha256: d16bfd9e3b3a40a78313c37037968b28ea060dc8a74f11762517c38b49dc07e8
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مؤشر أسعار المستهلكين في المملكة المتحدة (CPI)." الإصدار e254dd9b, 2026-12-16. https://mimirwiki.com/ar/wiki/uk-consumer-price-index
+Mimirwiki. "مؤشر أسعار المستهلكين في المملكة المتحدة (CPI)." الإصدار d16bfd9e, 2026-12-16. https://mimirwiki.com/ar/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/uk-consumer-price-index](https://mimirwiki.com/ar/wiki/uk-consumer-price-index)

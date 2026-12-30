@@ -4,7 +4,7 @@ subtitle: "米国社会保障制度において減額されない老齢給付を
 canonical_url: https://mimirwiki.com/ja/wiki/social-security-full-retirement-age
 language: ja
 page_class: concept
-revision_sha256: 8ca1ba0f43f6f2325fefee2d3803adf24eeb50805739051e48620e3597e1e2dc
+revision_sha256: c58c234436555e1d5b88081a393870a444481867d7df31cf0cec4eea5996e765
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ H.R. 5284 の第2条の下で、社会保障局長は、施行から12か月後�
 
 ## このページを引用する
 
-Mimirwiki. "社会保障制度の完全退職年齢 (Full Retirement Age)." 版 8ca1ba0f, 2026-11-29. https://mimirwiki.com/ja/wiki/social-security-full-retirement-age
+Mimirwiki. "社会保障制度の完全退職年齢 (Full Retirement Age)." 版 c58c2344, 2026-11-29. https://mimirwiki.com/ja/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/social-security-full-retirement-age](https://mimirwiki.com/ja/wiki/social-security-full-retirement-age)

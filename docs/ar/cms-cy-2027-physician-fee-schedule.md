@@ -4,7 +4,7 @@ subtitle: "ما يدفعه برنامج Medicare للأطباء اعتبارًا
 canonical_url: https://mimirwiki.com/ar/wiki/cms-cy-2027-physician-fee-schedule
 language: ar
 page_class: concept
-revision_sha256: 31c0e637b17b6556ebb312c8cb0bc1873ce02a5da93850ceda129cbe969aebf8
+revision_sha256: 39ba2f6093b84ea69d39045864d3ecc0d43745b6056e3beb03124bec7e9f2a95
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "جدول رسوم الأطباء في برنامج Medicare لعام 2027." الإصدار 31c0e637, 2026-12-28. https://mimirwiki.com/ar/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "جدول رسوم الأطباء في برنامج Medicare لعام 2027." الإصدار 39ba2f60, 2026-12-28. https://mimirwiki.com/ar/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/ar/wiki/cms-cy-2027-physician-fee-schedule)

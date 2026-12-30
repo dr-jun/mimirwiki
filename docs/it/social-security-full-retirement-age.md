@@ -4,7 +4,7 @@ subtitle: "Età prevista dalla legge, per coorte di nascita, per le prestazioni 
 canonical_url: https://mimirwiki.com/it/wiki/social-security-full-retirement-age
 language: it
 page_class: concept
-revision_sha256: 91843cdf5d53e4be60ef80153f62d97d18230ffd7e5951eaa8d9a76cedd5171f
+revision_sha256: b2e6a0b1feb50e696ff578369211c8b0aa3d55b9a3bc6425f3573aa86cf88ed9
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Ai sensi della Sezione 2 della H.R. 5284, il Commissioner of Social Security dev
 
 ## Cita questa pagina
 
-Mimirwiki. "Età Piena di Pensionamento della Previdenza Sociale (Social Security Full Retirement Age)." Versione 91843cdf, 2026-11-29. https://mimirwiki.com/it/wiki/social-security-full-retirement-age
+Mimirwiki. "Età Piena di Pensionamento della Previdenza Sociale (Social Security Full Retirement Age)." Versione b2e6a0b1, 2026-11-29. https://mimirwiki.com/it/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/social-security-full-retirement-age](https://mimirwiki.com/it/wiki/social-security-full-retirement-age)

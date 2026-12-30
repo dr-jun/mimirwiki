@@ -4,7 +4,7 @@ subtitle: "英国国家統計局が毎月公表する家計の財・サービス
 canonical_url: https://mimirwiki.com/ja/wiki/uk-consumer-price-index
 language: ja
 page_class: entity
-revision_sha256: af4363ec22406890f5b3570c8d6b14dce0286f0e009163036bfd53e60c2cc031
+revision_sha256: 66e05ef15dd79a21279b6aca0acefe6ffa7f7c08fa2b87150ad373ff807cd76a
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ ONSは2026年12月分の英国消費者物価インフレデータを2027年1月
 
 ## このページを引用する
 
-Mimirwiki. "英国消費者物価指数 (UK CPI)." 版 af4363ec, 2026-12-16. https://mimirwiki.com/ja/wiki/uk-consumer-price-index
+Mimirwiki. "英国消費者物価指数 (UK CPI)." 版 66e05ef1, 2026-12-16. https://mimirwiki.com/ja/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/uk-consumer-price-index](https://mimirwiki.com/ja/wiki/uk-consumer-price-index)

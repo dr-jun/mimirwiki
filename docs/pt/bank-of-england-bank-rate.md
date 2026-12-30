@@ -4,7 +4,7 @@ subtitle: "Taxa de juros básica de política monetária do Reino Unido definida
 canonical_url: https://mimirwiki.com/pt/wiki/bank-of-england-bank-rate
 language: pt
 page_class: entity
-revision_sha256: 096c6e0dd99d0ad5d117f5184584469202594aed128cbaa2775a76296da3e4ad
+revision_sha256: 9b33a5dc019d89db747c5195afd8dce5439744588ef39375f9bf1e3a3915cf93
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Não. O MPC observou explicitamente que um novo aumento já em fevereiro permane
 
 ## Citar esta página
 
-Mimirwiki. "Taxa de juros do Banco da Inglaterra (Bank Rate)." Versão 096c6e0d, 2026-12-17. https://mimirwiki.com/pt/wiki/bank-of-england-bank-rate
+Mimirwiki. "Taxa de juros do Banco da Inglaterra (Bank Rate)." Versão 9b33a5dc, 2026-12-17. https://mimirwiki.com/pt/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-england-bank-rate](https://mimirwiki.com/pt/wiki/bank-of-england-bank-rate)

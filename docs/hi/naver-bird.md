@@ -4,7 +4,7 @@ subtitle: "खरीदने, बुकिंग, मैप्स, कैले
 canonical_url: https://mimirwiki.com/hi/wiki/naver-bird
 language: hi
 page_class: entity
-revision_sha256: 364465171c24f8f5cf5e3aca1cdc935e8c3592b192f92045eaf8d4480da80e26
+revision_sha256: a278ec74ca78ca39d856444fa9e78f0d47b773e37910a8dc19aea9d9d8d499bc
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "नेवर बर्ड (NAVER Bird)." संस्करण 36446517, 2026-12-17. https://mimirwiki.com/hi/wiki/naver-bird
+Mimirwiki. "नेवर बर्ड (NAVER Bird)." संस्करण a278ec74, 2026-12-17. https://mimirwiki.com/hi/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/naver-bird](https://mimirwiki.com/hi/wiki/naver-bird)

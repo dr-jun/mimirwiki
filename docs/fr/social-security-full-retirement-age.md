@@ -4,7 +4,7 @@ subtitle: "Âge légal par cohorte de naissance pour les prestations de retraite
 canonical_url: https://mimirwiki.com/fr/wiki/social-security-full-retirement-age
 language: fr
 page_class: concept
-revision_sha256: 6fa40fc6323fc3f725638ad02b576124ec49c1a02f190bff7436a97b2c5d1387
+revision_sha256: 7e83beac367747a668228416827f1d6269bbcc5f8d30d2e51a275f1ffdbaba19
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ En vertu de l'article 2 de H.R. 5284, le Commissaire à la Sécurité sociale do
 
 ## Citer cette page
 
-Mimirwiki. "Âge de la retraite à taux plein de la Sécurité sociale américaine." Version 6fa40fc6, 2026-11-29. https://mimirwiki.com/fr/wiki/social-security-full-retirement-age
+Mimirwiki. "Âge de la retraite à taux plein de la Sécurité sociale américaine." Version 7e83beac, 2026-11-29. https://mimirwiki.com/fr/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/social-security-full-retirement-age](https://mimirwiki.com/fr/wiki/social-security-full-retirement-age)

@@ -4,7 +4,7 @@ subtitle: "मेटा का व्यक्तिगत AI एजेंट �
 canonical_url: https://mimirwiki.com/hi/wiki/meta-muse
 language: hi
 page_class: entity
-revision_sha256: 5ba0eb569b80559086f4639a5aa25e97ae0f70b16f49f67d835b47f261ebacb7
+revision_sha256: f056505d56618ff0b596c21114ec860771c2dc7ab54a7f02ed49c928f5f27fe3
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ Magnitude के मॉडल कार्ड के अनुसार, IQ3_XXS
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "मेटा म्यूज़ (Meta Muse)." संस्करण 5ba0eb56, 2026-12-24. https://mimirwiki.com/hi/wiki/meta-muse
+Mimirwiki. "मेटा म्यूज़ (Meta Muse)." संस्करण f056505d, 2026-12-24. https://mimirwiki.com/hi/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/meta-muse](https://mimirwiki.com/hi/wiki/meta-muse)

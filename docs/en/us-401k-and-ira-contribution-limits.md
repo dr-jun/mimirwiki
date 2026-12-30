@@ -4,7 +4,7 @@ subtitle: "How much Americans can put into retirement accounts"
 canonical_url: https://mimirwiki.com/wiki/us-401k-and-ira-contribution-limits
 language: en
 page_class: concept
-revision_sha256: cb33e603596142789e9e4f626afb86f82c24893aad1dbf27c13776232e202a94
+revision_sha256: f1f1e7e4791ce0a78a74e5f008fa4c2282f720edf67a45fdc7c6a6946c0d6913
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ Yes, 401(k) and IRA limits are separate, so one worker can contribute up to the 
 
 ## Cite this page
 
-Mimirwiki. "401(k) and IRA contribution limits for 2027." Version cb33e603, 2026-12-28. https://mimirwiki.com/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "401(k) and IRA contribution limits for 2027." Version f1f1e7e4, 2026-12-28. https://mimirwiki.com/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/wiki/us-401k-and-ira-contribution-limits)

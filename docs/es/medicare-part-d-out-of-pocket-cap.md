@@ -4,7 +4,7 @@ subtitle: "Límite anual de costos en medicamentos cubiertos, de $2,400 en 2027"
 canonical_url: https://mimirwiki.com/es/wiki/medicare-part-d-out-of-pocket-cap
 language: es
 page_class: concept
-revision_sha256: 03972aedf087b1845620d3249981ceab94dda52d28ee55aa9fb441233a67c00e
+revision_sha256: 985017315ae06a272fadeb77137f5436bf6f2b17bd575b5fb35d7a869353c864
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ Los CMS actualizan cada año el límite y el deducible de la Parte D según la t
 
 ## Citar esta página
 
-Mimirwiki. "Límite de gastos de bolsillo de la Parte D de Medicare." Versión 03972aed, 2026-12-29. https://mimirwiki.com/es/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "Límite de gastos de bolsillo de la Parte D de Medicare." Versión 98501731, 2026-12-29. https://mimirwiki.com/es/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/es/wiki/medicare-part-d-out-of-pocket-cap)

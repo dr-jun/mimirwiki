@@ -4,7 +4,7 @@ subtitle: "Monthly UK Office for National Statistics inflation gauge measuring p
 canonical_url: https://mimirwiki.com/wiki/uk-consumer-price-index
 language: en
 page_class: entity
-revision_sha256: 2fe54f1d27de86db46fc7e07abb310c6c9faffeaa6cb070805021e6bddb7f830
+revision_sha256: 8e9c25f9d5159a17283c7d7566d241d42390da0535dda6911cb72f6fe5c63e46
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ The ONS is scheduled to release December 2026 UK consumer price inflation data o
 
 ## Cite this page
 
-Mimirwiki. "UK Consumer Prices Index (CPI)." Version 2fe54f1d, 2026-12-16. https://mimirwiki.com/wiki/uk-consumer-price-index
+Mimirwiki. "UK Consumer Prices Index (CPI)." Version 8e9c25f9, 2026-12-16. https://mimirwiki.com/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/uk-consumer-price-index](https://mimirwiki.com/wiki/uk-consumer-price-index)

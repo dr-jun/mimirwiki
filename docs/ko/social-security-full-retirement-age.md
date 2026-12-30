@@ -4,7 +4,7 @@ subtitle: "감액 없이 미국 사회보장 퇴직연금을 받을 수 있는 �
 canonical_url: https://mimirwiki.com/ko/wiki/social-security-full-retirement-age
 language: ko
 page_class: concept
-revision_sha256: 1298c064fcfdc4df38dddf084b51f60b02c4bd0cd1f6bd318b97234ed36de178
+revision_sha256: 850755752bb356919bff198d7e56d4bfc8cbea9d2a614a8cf40f992cfd986022
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ H.R. 5284 제2조에 따라 법률 제정일로부터 12개월 뒤 또는 2027�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "미국 사회보장연금 정상 수급 연령 (Social Security Full Retirement Age)." 버전 1298c064, 2026-11-29. https://mimirwiki.com/ko/wiki/social-security-full-retirement-age
+Mimirwiki. "미국 사회보장연금 정상 수급 연령 (Social Security Full Retirement Age)." 버전 85075575, 2026-11-29. https://mimirwiki.com/ko/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/social-security-full-retirement-age](https://mimirwiki.com/ko/wiki/social-security-full-retirement-age)

@@ -4,7 +4,7 @@ subtitle: "Quanto o Medicare paga aos médicos a partir de 1º de janeiro de 202
 canonical_url: https://mimirwiki.com/pt/wiki/cms-cy-2027-physician-fee-schedule
 language: pt
 page_class: concept
-revision_sha256: 8f67de7f26e291f0f731d91900a1841a6b731c9377e0db72322c01385b1f9917
+revision_sha256: da467950052ec0a160c935277b61aeaecc6c2d13b349d2d944ef57b2f9bb0d8f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ A partir de 2027, o monitoramento terapêutico remoto (RTM) fica restrito a paci
 
 ## Citar esta página
 
-Mimirwiki. "Tabela de Honorários Médicos do Medicare de 2027." Versão 8f67de7f, 2026-12-28. https://mimirwiki.com/pt/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "Tabela de Honorários Médicos do Medicare de 2027." Versão da467950, 2026-12-28. https://mimirwiki.com/pt/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/pt/wiki/cms-cy-2027-physician-fee-schedule)

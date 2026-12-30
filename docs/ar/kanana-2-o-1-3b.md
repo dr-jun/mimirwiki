@@ -4,7 +4,7 @@ subtitle: "نموذج ذكاء اصطناعي مدمج من كاكاو يعمل 
 canonical_url: https://mimirwiki.com/ar/wiki/kanana-2-o-1-3b
 language: ar
 page_class: entity
-revision_sha256: ff44f3c362c98e87219030e07836b3ec52c0902ad7ce7f0cc86e92be8d546331
+revision_sha256: 3a56bb66a183a1357618c9c6653764e2330dc9aa369321a07f9bead614ae3257
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kanana-2-o-1.3b نموذج ذكاء اصطناعي مدمج متعدد الوس�
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Kanana-2-o-1.3b." الإصدار ff44f3c3, 2026-12-12. https://mimirwiki.com/ar/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." الإصدار 3a56bb66, 2026-12-12. https://mimirwiki.com/ar/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/kanana-2-o-1-3b](https://mimirwiki.com/ar/wiki/kanana-2-o-1-3b)

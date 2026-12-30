@@ -4,7 +4,7 @@ subtitle: "Agente personale basato sull'IA che effettua chiamate telefoniche, pr
 canonical_url: https://mimirwiki.com/it/wiki/pickle-ai
 language: it
 page_class: entity
-revision_sha256: 9cf808e29fb875f92f0ce5131cecb83139937b1e76c1cb353383775cd65fb0c7
+revision_sha256: c33913e20ad2332cf9fe43e4ad1305d6607cc40f8e0c4b1660b75cfe328628a1
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ Seoul Economic TV riferisce che Naver ha limitato l'integrazione degli account e
 
 ## Cita questa pagina
 
-Mimirwiki. "Pickle (Agente IA)." Versione 9cf808e2, 2026-12-23. https://mimirwiki.com/it/wiki/pickle-ai
+Mimirwiki. "Pickle (Agente IA)." Versione c33913e2, 2026-12-23. https://mimirwiki.com/it/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/pickle-ai](https://mimirwiki.com/it/wiki/pickle-ai)

@@ -4,7 +4,7 @@ subtitle: "米国の都市部消費者が購入する財・サービスの価格
 canonical_url: https://mimirwiki.com/ja/wiki/us-consumer-price-index
 language: ja
 page_class: concept
-revision_sha256: 26c5459730f344979eea1a59db9eb12a985bcc0cf199d786ce7e4448803b2c03
+revision_sha256: 6528a007995fd3e665df01b6a842ecb31628d80669e7f7087192d659ee9cc68c
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ FREDリリースID 10で管理される消費者物価指数の公表スケジ�
 
 ## このページを引用する
 
-Mimirwiki. "米国消費者物価指数." 版 26c54597, 2026-12-10. https://mimirwiki.com/ja/wiki/us-consumer-price-index
+Mimirwiki. "米国消費者物価指数." 版 6528a007, 2026-12-10. https://mimirwiki.com/ja/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/us-consumer-price-index](https://mimirwiki.com/ja/wiki/us-consumer-price-index)

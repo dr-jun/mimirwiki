@@ -4,7 +4,7 @@ subtitle: "Экосистема персональных ИИ-агентов Met
 canonical_url: https://mimirwiki.com/ru/wiki/meta-muse
 language: ru
 page_class: entity
-revision_sha256: 1026a26dd020593c724441c6698fe403240f44da8205bb6df7d032c9f5ec3839
+revision_sha256: b6848e20063b56013fc3c189bb0187a5cd2b176c379834db226e1e9dab03c977
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ Meta Muse вышел в Южной Корее 10 декабря 2026 года (K
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Meta Muse." Версия 1026a26d, 2026-12-24. https://mimirwiki.com/ru/wiki/meta-muse
+Mimirwiki. "Meta Muse." Версия b6848e20, 2026-12-24. https://mimirwiki.com/ru/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/meta-muse](https://mimirwiki.com/ru/wiki/meta-muse)

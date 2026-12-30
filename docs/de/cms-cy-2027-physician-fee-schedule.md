@@ -4,7 +4,7 @@ subtitle: "Was Medicare Ärzten ab dem 1. Januar 2027 vergütet"
 canonical_url: https://mimirwiki.com/de/wiki/cms-cy-2027-physician-fee-schedule
 language: de
 page_class: concept
-revision_sha256: 52a3a0d5f49db3e17193430c0e7a3e9fa8ba701b0647ef8c1daca1d022dc7733
+revision_sha256: da329a906681f7a90780320cff88d201034a6ee6c80782b1bcb146043667e68b
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ Ab 2027 ist die therapeutische Fernüberwachung (RTM) auf Bestandspatienten besc
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Medicare-Arztgebührenordnung 2027 (Medicare Physician Fee Schedule)." Version 52a3a0d5, 2026-12-28. https://mimirwiki.com/de/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "Medicare-Arztgebührenordnung 2027 (Medicare Physician Fee Schedule)." Version da329a90, 2026-12-28. https://mimirwiki.com/de/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/de/wiki/cms-cy-2027-physician-fee-schedule)

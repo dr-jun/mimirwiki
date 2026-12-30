@@ -4,7 +4,7 @@ subtitle: "Limite anual de gastos com medicamentos cobertos, US$ 2.400 em 2027"
 canonical_url: https://mimirwiki.com/pt/wiki/medicare-part-d-out-of-pocket-cap
 language: pt
 page_class: concept
-revision_sha256: 769471c4eb5dc1b0f88acd67b474fdce5b2cd60561bf1d9533e9e4a219191bfc
+revision_sha256: f5b4b6e35ab20b91660b3c83da6f989f24080dc19be48a5264914bdc4700678e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ O CMS atualiza o teto e a franquia da Parte D anualmente com base na taxa de cre
 
 ## Citar esta página
 
-Mimirwiki. "Teto de despesas diretas do Medicare Parte D." Versão 769471c4, 2026-12-29. https://mimirwiki.com/pt/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "Teto de despesas diretas do Medicare Parte D." Versão f5b4b6e3, 2026-12-29. https://mimirwiki.com/pt/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/pt/wiki/medicare-part-d-out-of-pocket-cap)

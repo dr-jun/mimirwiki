@@ -4,7 +4,7 @@ subtitle: "从10%到37%的七档税率、各报税身份对应的收入区间及
 canonical_url: https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets
 language: zh
 page_class: concept
-revision_sha256: 9d9c4deeab2488d9fd85046a7a783cc638e9a967b5411a2a77cf35e2dcc37ef6
+revision_sha256: f88f19c7ca6431b47027f3c90409b589c4585a535d57a70fe145a1febd516a15
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "2026年和2027年美国联邦个人所得税税级." 版本 9d9c4dee, 2026-12-28. https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets
+Mimirwiki. "2026年和2027年美国联邦个人所得税税级." 版本 f88f19c7, 2026-12-28. https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/zh/wiki/us-federal-income-tax-brackets)

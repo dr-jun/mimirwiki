@@ -4,7 +4,7 @@ subtitle: "由英格兰银行货币政策委员会设定的英国政策利率"
 canonical_url: https://mimirwiki.com/zh/wiki/bank-of-england-bank-rate
 language: zh
 page_class: entity
-revision_sha256: c3a07207d0d5eb27d6686c797b6a2bb1b47057860b614f66d0ed237034727c7f
+revision_sha256: 9d63c0cb722d5851a8997afea2ea7afe3a9027f6a54499218b88e01ebd4c335e
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "英格兰银行基准利率." 版本 c3a07207, 2026-12-17. https://mimirwiki.com/zh/wiki/bank-of-england-bank-rate
+Mimirwiki. "英格兰银行基准利率." 版本 9d63c0cb, 2026-12-17. https://mimirwiki.com/zh/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/bank-of-england-bank-rate](https://mimirwiki.com/zh/wiki/bank-of-england-bank-rate)

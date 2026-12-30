@@ -4,7 +4,7 @@ subtitle: "अमेरिकी नागरिक सेवानिवृत�
 canonical_url: https://mimirwiki.com/hi/wiki/us-401k-and-ira-contribution-limits
 language: hi
 page_class: concept
-revision_sha256: 6340422375f25db6a739bde49ad081bf093b0ef37bbd4bb1f01a9c09868f1a50
+revision_sha256: 1e6972764926869006c15f5ee154e49e493afd7873eda3aa6097211c0402ea05
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ IRS संघीय कर कानून के तहत जीवन-या�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "2027 के लिए 401(k) और IRA योगदान सीमाएँ." संस्करण 63404223, 2026-12-28. https://mimirwiki.com/hi/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "2027 के लिए 401(k) और IRA योगदान सीमाएँ." संस्करण 1e697276, 2026-12-28. https://mimirwiki.com/hi/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/hi/wiki/us-401k-and-ira-contribution-limits)

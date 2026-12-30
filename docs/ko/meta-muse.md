@@ -4,7 +4,7 @@ subtitle: "개인 AI 에이전트·Realtime Voice API·Glimmer 1.5 모델군을 
 canonical_url: https://mimirwiki.com/ko/wiki/meta-muse
 language: ko
 page_class: entity
-revision_sha256: 5b16d950d43499c089b3513555ddb6fa77290fb963f874b6395b71016c2a4235
+revision_sha256: f2dd78a09388e01a10580695416777934483d36fb0dffe6e60843bf900bac0b0
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ Magnitude 모델 카드 자체 측정 기준 IQ3_XXS(11.29GB)는 Forward KL 0.06
 
 ## 이 문서 인용하기
 
-Mimirwiki. "메타 뮤즈 (Meta Muse)." 버전 5b16d950, 2026-12-24. https://mimirwiki.com/ko/wiki/meta-muse
+Mimirwiki. "메타 뮤즈 (Meta Muse)." 버전 f2dd78a0, 2026-12-24. https://mimirwiki.com/ko/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/meta-muse](https://mimirwiki.com/ko/wiki/meta-muse)

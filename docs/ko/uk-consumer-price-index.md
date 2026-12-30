@@ -4,7 +4,7 @@ subtitle: "영국 통계청(ONS)이 매월 발표하는 가계 상품·서비스
 canonical_url: https://mimirwiki.com/ko/wiki/uk-consumer-price-index
 language: ko
 page_class: entity
-revision_sha256: 4d43f8b08162569d8bf9990ffb526df8722246d86d911d571657ba9e740be43f
+revision_sha256: d357948bad3a945db4b99adebd7250ca7b2dcaa62a70fdca71a673ddda8f12e7
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ ONS는 11월 CPI와 CPIH 연간 상승률 변화에서 자동차 연료를 포�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "영국 소비자물가지수 (UK Consumer Prices Index, CPI)." 버전 4d43f8b0, 2026-12-16. https://mimirwiki.com/ko/wiki/uk-consumer-price-index
+Mimirwiki. "영국 소비자물가지수 (UK Consumer Prices Index, CPI)." 버전 d357948b, 2026-12-16. https://mimirwiki.com/ko/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/uk-consumer-price-index](https://mimirwiki.com/ko/wiki/uk-consumer-price-index)

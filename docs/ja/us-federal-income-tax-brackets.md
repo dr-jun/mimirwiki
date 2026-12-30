@@ -4,7 +4,7 @@ subtitle: "10%から37%までの7段階の税率、申告区分ごとの所得�
 canonical_url: https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets
 language: ja
 page_class: concept
-revision_sha256: 053b63851bd19938a7e82d767710768dffec2d6e61d5eaed8992103b0ceb7923
+revision_sha256: a3c1c635589ee7c0d482644df0b52bfc41c64ea104d6be6e23acdc6c777c7e9f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "2026年および2027年の米国連邦所得税区分." 版 053b6385, 2026-12-28. https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets
+Mimirwiki. "2026年および2027年の米国連邦所得税区分." 版 a3c1c635, 2026-12-28. https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ja/wiki/us-federal-income-tax-brackets)

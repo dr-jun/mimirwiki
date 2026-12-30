@@ -4,7 +4,7 @@ subtitle: "美国社会保障制度下，按出生队列划分的法定年龄，
 canonical_url: https://mimirwiki.com/zh/wiki/social-security-full-retirement-age
 language: zh
 page_class: concept
-revision_sha256: ac9f4a83f5b0ca78049ab567b08b08bbe6a4c105a06aae48853d41b56885ca97
+revision_sha256: c42b8e3bc4f6f52b76d3b43490e1a7356e5b5cefdaee56d9ddfbd1dff8585a8a
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "社会保障全额退休年龄." 版本 ac9f4a83, 2026-11-29. https://mimirwiki.com/zh/wiki/social-security-full-retirement-age
+Mimirwiki. "社会保障全额退休年龄." 版本 c42b8e3b, 2026-11-29. https://mimirwiki.com/zh/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/social-security-full-retirement-age](https://mimirwiki.com/zh/wiki/social-security-full-retirement-age)

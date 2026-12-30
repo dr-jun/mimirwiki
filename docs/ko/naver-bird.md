@@ -4,7 +4,7 @@ subtitle: "쇼핑·예약·지도·일정·메일을 대화로 연결하는 네�
 canonical_url: https://mimirwiki.com/ko/wiki/naver-bird
 language: ko
 page_class: entity
-revision_sha256: 44ca5c6b8a22b08659b8531d2eec0ba2c7528e35e9ad0000a9ac78521ff37672
+revision_sha256: fb279c70678298d54c10dd3f9f58e3ff357598bbbba9d4c06412520d53ec67f1
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "네이버 버드." 버전 44ca5c6b, 2026-12-17. https://mimirwiki.com/ko/wiki/naver-bird
+Mimirwiki. "네이버 버드." 버전 fb279c70, 2026-12-17. https://mimirwiki.com/ko/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/naver-bird](https://mimirwiki.com/ko/wiki/naver-bird)

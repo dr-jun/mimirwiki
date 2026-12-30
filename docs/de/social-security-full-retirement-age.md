@@ -4,7 +4,7 @@ subtitle: "Gesetzliches Alter nach Geburtsjahrgang für ungekürzte Altersleistu
 canonical_url: https://mimirwiki.com/de/wiki/social-security-full-retirement-age
 language: de
 page_class: concept
-revision_sha256: 969873bd646b3261406c03d891e6fca799f53e7db6448f78052951d507548259
+revision_sha256: 2be006c161ecf4fcc72307b3fad60e9058fb97fb022da9749df654e7cffc6ede
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Nach Abschnitt 2 von H.R. 5284 muss der Commissioner of Social Security die Term
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Vollständiges Rentenalter der Sozialversicherung (Social Security Full Retirement Age)." Version 969873bd, 2026-11-29. https://mimirwiki.com/de/wiki/social-security-full-retirement-age
+Mimirwiki. "Vollständiges Rentenalter der Sozialversicherung (Social Security Full Retirement Age)." Version 2be006c1, 2026-11-29. https://mimirwiki.com/de/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/social-security-full-retirement-age](https://mimirwiki.com/de/wiki/social-security-full-retirement-age)

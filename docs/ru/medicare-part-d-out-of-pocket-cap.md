@@ -4,7 +4,7 @@ subtitle: "Годовой предел расходов на покрываем�
 canonical_url: https://mimirwiki.com/ru/wiki/medicare-part-d-out-of-pocket-cap
 language: ru
 page_class: concept
-revision_sha256: 53588989a2c741adc022ea2ceb1ded6cc046df5fbb11abfca33dea4200577497
+revision_sha256: 48814f0b7538fdd4784d75a0bb48003edf344cb21f0366405b7fbe001fd6ca8f
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ Medicare является федеральной программой медиц
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Лимит собственных расходов по программе Medicare Part D." Версия 53588989, 2026-12-29. https://mimirwiki.com/ru/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "Лимит собственных расходов по программе Medicare Part D." Версия 48814f0b, 2026-12-29. https://mimirwiki.com/ru/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/ru/wiki/medicare-part-d-out-of-pocket-cap)

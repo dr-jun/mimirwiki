@@ -4,7 +4,7 @@ subtitle: "16 États augmentent le salaire horaire minimum le 1er janvier"
 canonical_url: https://mimirwiki.com/fr/wiki/us-state-minimum-wages
 language: fr
 page_class: concept
-revision_sha256: 293a8d164be28bbb731707cdebe1488d9e4f3cfa22a9ec0f41565c1106f90e0e
+revision_sha256: 849eed250440bed3064303ea339531f0975d55de68b84dc7b9b84e813b1287b3
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ Le taux le plus élevé s'applique. En 2027, le minimum de Seattle est de 22,14 
 
 ## Citer cette page
 
-Mimirwiki. "Salaires minimums des États américains en 2027." Version 293a8d16, 2026-12-28. https://mimirwiki.com/fr/wiki/us-state-minimum-wages
+Mimirwiki. "Salaires minimums des États américains en 2027." Version 849eed25, 2026-12-28. https://mimirwiki.com/fr/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/us-state-minimum-wages](https://mimirwiki.com/fr/wiki/us-state-minimum-wages)

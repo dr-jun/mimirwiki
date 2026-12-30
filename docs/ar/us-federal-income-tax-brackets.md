@@ -4,7 +4,7 @@ subtitle: "سبع نسب ضريبية من 10% إلى 37%، ونطاقات ال�
 canonical_url: https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 language: ar
 page_class: concept
-revision_sha256: 401e3d343a8b44fd89aaf7588d9b249c56b81fab1b1e561c73b24339bd73593a
+revision_sha256: 52384f4019a8e8ed02730d968b8ee03d795ddd86508e33633a02f2738636cc55
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "شرائح ضريبة الدخل الفيدرالية الأمريكية لعامي 2026 و2027." الإصدار 401e3d34, 2026-12-28. https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
+Mimirwiki. "شرائح ضريبة الدخل الفيدرالية الأمريكية لعامي 2026 و2027." الإصدار 52384f40, 2026-12-28. https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/ar/wiki/us-federal-income-tax-brackets)

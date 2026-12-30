@@ -4,7 +4,7 @@ subtitle: "韓国国内のアプリやウェブサイトを横断して、電話
 canonical_url: https://mimirwiki.com/ja/wiki/pickle-ai
 language: ja
 page_class: entity
-revision_sha256: 764ea2fe0ad6e8ac771536c9a8b632f6dd8482eb14cbfc626406341ed6004820
+revision_sha256: cee4e024e4aaad098b51a6a99f833a8e03f02537b72aec0bc972ad81d94ff03d
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ SierraとMeta（ShopifyやStripe、Walmartを含む100社以上）が主導す�
 
 ## このページを引用する
 
-Mimirwiki. "Pickle（AIエージェント）." 版 764ea2fe, 2026-12-23. https://mimirwiki.com/ja/wiki/pickle-ai
+Mimirwiki. "Pickle（AIエージェント）." 版 cee4e024, 2026-12-23. https://mimirwiki.com/ja/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/pickle-ai](https://mimirwiki.com/ja/wiki/pickle-ai)

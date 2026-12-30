@@ -4,7 +4,7 @@ subtitle: "Siete tasas del 10 % al 37 %, los rangos de ingresos para cada estado
 canonical_url: https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets
 language: es
 page_class: concept
-revision_sha256: a9b2500a4ae4aa12d35a8a0d9870eca1f4d65dfc367e374a7506a3e101c35cab
+revision_sha256: cd26b30dc2e6fe8e6fc05482ed050c56d09b9ad1dc643e703d8f541ea80a2508
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ En 2026, la tasa del 37 % comienza por encima de los $640,600 de ingresos imponi
 
 ## Citar esta página
 
-Mimirwiki. "Tramos del impuesto federal sobre la renta de EE. UU. para 2026 y 2027." Versión a9b2500a, 2026-12-28. https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets
+Mimirwiki. "Tramos del impuesto federal sobre la renta de EE. UU. para 2026 y 2027." Versión cd26b30d, 2026-12-28. https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/es/wiki/us-federal-income-tax-brackets)

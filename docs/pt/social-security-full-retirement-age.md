@@ -4,7 +4,7 @@ subtitle: "Idade legal por coorte de nascimento para benefícios de aposentadori
 canonical_url: https://mimirwiki.com/pt/wiki/social-security-full-retirement-age
 language: pt
 page_class: concept
-revision_sha256: 99731df1f8ef7aa69cc6cbc7a695ac5ff59e9acf9fd7523e2ee4b1deace1d1b9
+revision_sha256: 6fe9d628b77fca3b12f1918682162d45a3fe57db414fefa1b14038917fe3cb21
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Pela Seção 2 da H.R. 5284, o Comissário da Seguridade Social deve implementar
 
 ## Citar esta página
 
-Mimirwiki. "Idade Plena de Aposentadoria da Seguridade Social." Versão 99731df1, 2026-11-29. https://mimirwiki.com/pt/wiki/social-security-full-retirement-age
+Mimirwiki. "Idade Plena de Aposentadoria da Seguridade Social." Versão 6fe9d628, 2026-11-29. https://mimirwiki.com/pt/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/social-security-full-retirement-age](https://mimirwiki.com/pt/wiki/social-security-full-retirement-age)

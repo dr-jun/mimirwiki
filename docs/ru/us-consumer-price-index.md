@@ -4,7 +4,7 @@ subtitle: "Ежемесячный индекс цен на товары и ус�
 canonical_url: https://mimirwiki.com/ru/wiki/us-consumer-price-index
 language: ru
 page_class: concept
-revision_sha256: 414d4651569a3220f716667e6dcd3547373ca6dad2281d1e2a63a4cd6367786d
+revision_sha256: b3023270402a029ecd4d87731dfac80e19e0867b371e27b530777f2c8284d055
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Индекс потребительских цен США." Версия 414d4651, 2026-12-10. https://mimirwiki.com/ru/wiki/us-consumer-price-index
+Mimirwiki. "Индекс потребительских цен США." Версия b3023270, 2026-12-10. https://mimirwiki.com/ru/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/us-consumer-price-index](https://mimirwiki.com/ru/wiki/us-consumer-price-index)

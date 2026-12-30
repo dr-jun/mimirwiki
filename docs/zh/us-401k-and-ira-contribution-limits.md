@@ -4,7 +4,7 @@ subtitle: "美国人可存入退休账户的金额上限"
 canonical_url: https://mimirwiki.com/zh/wiki/us-401k-and-ira-contribution-limits
 language: zh
 page_class: concept
-revision_sha256: a904ba25ad12c4eacc8c52e1d1d4f06817873952c87379c412098e4bab4feccc
+revision_sha256: d592d3139e2a34e070cc89376ea5174130f9d6275a7bce6ddc4746daeadda227
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "2027年401(k)与IRA缴款限额." 版本 a904ba25, 2026-12-28. https://mimirwiki.com/zh/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "2027年401(k)与IRA缴款限额." 版本 d592d313, 2026-12-28. https://mimirwiki.com/zh/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/zh/wiki/us-401k-and-ira-contribution-limits)

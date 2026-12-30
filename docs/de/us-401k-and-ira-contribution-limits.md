@@ -4,7 +4,7 @@ subtitle: "Wie viel Amerikaner auf Altersvorsorgekonten einzahlen können"
 canonical_url: https://mimirwiki.com/de/wiki/us-401k-and-ira-contribution-limits
 language: de
 page_class: concept
-revision_sha256: 28d1a1cd2dcd739d06daee7bb1c19c915adead26fe0433482c374dd9995b2449
+revision_sha256: 0bedf3348ecfa6effd3dec70275857fd087e33a446a514b534e5bc9068ee92c3
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ Ja, die Grenzen für 401(k) und IRA gelten getrennt, sodass ein Arbeitnehmer auf
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Einzahlungsgrenzen für 401(k) und IRA für 2027." Version 28d1a1cd, 2026-12-28. https://mimirwiki.com/de/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "Einzahlungsgrenzen für 401(k) und IRA für 2027." Version 0bedf334, 2026-12-28. https://mimirwiki.com/de/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/de/wiki/us-401k-and-ira-contribution-limits)

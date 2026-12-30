@@ -4,7 +4,7 @@ subtitle: "承保药物费用的年度限额，2027 年为 2,400 美元"
 canonical_url: https://mimirwiki.com/zh/wiki/medicare-part-d-out-of-pocket-cap
 language: zh
 page_class: concept
-revision_sha256: 099828a4ad2a101b74693e8488fd6585cd99bacb755fac047d6bdc92b503776a
+revision_sha256: d70ecf517fadeb0e8fd0750f8b486beaf6b9f1376061fea68ca19337210fca21
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ CMS 每年都会根据参保人人均 D 部分药物支出的年度增长率来�
 
 ## 引用本页
 
-Mimirwiki. "联邦医疗保险 D 部分自付费用上限." 版本 099828a4, 2026-12-29. https://mimirwiki.com/zh/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "联邦医疗保险 D 部分自付费用上限." 版本 d70ecf51, 2026-12-29. https://mimirwiki.com/zh/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/zh/wiki/medicare-part-d-out-of-pocket-cap)

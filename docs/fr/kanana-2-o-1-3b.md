@@ -4,7 +4,7 @@ subtitle: "Modèle d’IA omnimodal compact de Kakao, conçu pour traiter locale
 canonical_url: https://mimirwiki.com/fr/wiki/kanana-2-o-1-3b
 language: fr
 page_class: entity
-revision_sha256: cc0d386e3eb441f9391f622a2c4bfc3137d1f5d9c2f907867410bdfb3a032d05
+revision_sha256: 6af28e4374ffd39d26626dbe8260238f630431033b88abc135f178ae181d6cce
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kakao indique avoir réalisé 52 tests de référence dans 6 domaines, avec des 
 
 ## Citer cette page
 
-Mimirwiki. "Kanana-2-o-1.3b." Version cc0d386e, 2026-12-12. https://mimirwiki.com/fr/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." Version 6af28e43, 2026-12-12. https://mimirwiki.com/fr/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/kanana-2-o-1-3b](https://mimirwiki.com/fr/wiki/kanana-2-o-1-3b)

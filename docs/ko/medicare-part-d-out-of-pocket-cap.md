@@ -4,7 +4,7 @@ subtitle: "처방약에 내는 돈의 연간 한도, 2027년 2,400달러"
 canonical_url: https://mimirwiki.com/ko/wiki/medicare-part-d-out-of-pocket-cap
 language: ko
 page_class: concept
-revision_sha256: e322c48227490bfcae010e7f65c55bae42851de71b8c1c4d580fda2bfcfa4e5b
+revision_sha256: 0f0a54730212eee68e2e0c1cbf35c3ae6f233936b165e1a94ee471bcb31e647f
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ CURE의 예시에 따르면 1월 첫 약에서 2,400달러가 나오면 12개월
 
 ## 이 문서 인용하기
 
-Mimirwiki. "메디케어 파트 D 본인부담 상한." 버전 e322c482, 2026-12-29. https://mimirwiki.com/ko/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "메디케어 파트 D 본인부담 상한." 버전 0f0a5473, 2026-12-29. https://mimirwiki.com/ko/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/ko/wiki/medicare-part-d-out-of-pocket-cap)

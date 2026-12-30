@@ -4,7 +4,7 @@ subtitle: "यूके राष्ट्रीय सांख्यिकी 
 canonical_url: https://mimirwiki.com/hi/wiki/uk-consumer-price-index
 language: hi
 page_class: entity
-revision_sha256: d7154b7710d2e4b124cced79d39db86ca6316c09c2055d0069db1a68705f5ef8
+revision_sha256: a3b68deb547ea0d3da39139e7087899e1baa6750a293fb5d73fe5c47a90bfab7
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ ONS द्वारा दिसंबर 2026 के यूके उपभो�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "यूके उपभोक्ता मूल्य सूचकांक (UK CPI)." संस्करण d7154b77, 2026-12-16. https://mimirwiki.com/hi/wiki/uk-consumer-price-index
+Mimirwiki. "यूके उपभोक्ता मूल्य सूचकांक (UK CPI)." संस्करण a3b68deb, 2026-12-16. https://mimirwiki.com/hi/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/uk-consumer-price-index](https://mimirwiki.com/hi/wiki/uk-consumer-price-index)

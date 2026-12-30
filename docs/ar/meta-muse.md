@@ -4,7 +4,7 @@ subtitle: "منظومة وكلاء الذكاء الاصطناعي الشخصي�
 canonical_url: https://mimirwiki.com/ar/wiki/meta-muse
 language: ar
 page_class: entity
-revision_sha256: 610ce6badbc9724050cc51a3fe3c373620f0e5a7b606db191ddc1260adfd4fa1
+revision_sha256: f4bb5e1a0f376597337d7d18e424bda65bc8c1bb0bc53fb1969595dd0481be77
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "ميتا ميوز." الإصدار 610ce6ba, 2026-12-24. https://mimirwiki.com/ar/wiki/meta-muse
+Mimirwiki. "ميتا ميوز." الإصدار f4bb5e1a, 2026-12-24. https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/meta-muse](https://mimirwiki.com/ar/wiki/meta-muse)

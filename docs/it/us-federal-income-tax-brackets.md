@@ -4,7 +4,7 @@ subtitle: "Sette aliquote dal 10% al 37%, le fasce di reddito per ciascuno stato
 canonical_url: https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets
 language: it
 page_class: concept
-revision_sha256: 71463ee50885a90931ad3a83c388815add4f756e7ba69367c72dede90bec6003
+revision_sha256: 15e9fe0daae7c7812e4e60f06fa58353a6087d6057d08e0188ce07aba519d9c6
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ Nel 2026, l'aliquota del 37% scatta oltre 640.600 $ di reddito imponibile per i 
 
 ## Cita questa pagina
 
-Mimirwiki. "Scaglioni dell'imposta federale sul reddito degli Stati Uniti per il 2026 e il 2027." Versione 71463ee5, 2026-12-28. https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets
+Mimirwiki. "Scaglioni dell'imposta federale sul reddito degli Stati Uniti per il 2026 e il 2027." Versione 15e9fe0d, 2026-12-28. https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/it/wiki/us-federal-income-tax-brackets)

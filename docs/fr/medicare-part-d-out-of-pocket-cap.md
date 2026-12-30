@@ -4,7 +4,7 @@ subtitle: "Limite annuelle des dépenses pour les médicaments couverts, fixée 
 canonical_url: https://mimirwiki.com/fr/wiki/medicare-part-d-out-of-pocket-cap
 language: fr
 page_class: concept
-revision_sha256: 300696e577e71c02e6e8f22ce2102095de03e55ad494ff0952cd1b8d9e8c3e8f
+revision_sha256: 464682d4431614f1634500c1282ca5e3715157ce5eeea2bf4b3a7facc3d943cf
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ Les CMS actualisent chaque année le plafond et la franchise de la partie D en f
 
 ## Citer cette page
 
-Mimirwiki. "Plafond des restes à charge de Medicare Part D." Version 300696e5, 2026-12-29. https://mimirwiki.com/fr/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "Plafond des restes à charge de Medicare Part D." Version 464682d4, 2026-12-29. https://mimirwiki.com/fr/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/fr/wiki/medicare-part-d-out-of-pocket-cap)

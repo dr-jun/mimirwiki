@@ -4,7 +4,7 @@ subtitle: "영란은행 통화정책위원회(MPC)가 결정하는 영국의 공
 canonical_url: https://mimirwiki.com/ko/wiki/bank-of-england-bank-rate
 language: ko
 page_class: entity
-revision_sha256: 9dca2b5b09410d443cbe85239d20d61932ff5340af7cbe65a7578b4dbcaee873
+revision_sha256: c47fa3818f753bf130f32d8aab771436f44a0af3ae4dbc2a3b6d90cf48c490d6
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ MPC는 2026년 11월 5일 기준금리를 4%로 인상한 데 이어, 12월 16�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "영란은행 기준금리." 버전 9dca2b5b, 2026-12-17. https://mimirwiki.com/ko/wiki/bank-of-england-bank-rate
+Mimirwiki. "영란은행 기준금리." 버전 c47fa381, 2026-12-17. https://mimirwiki.com/ko/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/bank-of-england-bank-rate](https://mimirwiki.com/ko/wiki/bank-of-england-bank-rate)

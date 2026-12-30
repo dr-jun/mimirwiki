@@ -4,7 +4,7 @@ subtitle: "Indicador mensual de inflación de la Oficina Nacional de Estadístic
 canonical_url: https://mimirwiki.com/es/wiki/uk-consumer-price-index
 language: es
 page_class: entity
-revision_sha256: 38da72774a543136bcacc154de1c9386c65b20c5e2467655b76a02fc7cccfc16
+revision_sha256: 51fb47d2869c5800efa9a2d7c38e623d260aa384226352a295999de75b775c3c
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ Está previsto que la ONS publique los datos de inflación de precios al consumi
 
 ## Citar esta página
 
-Mimirwiki. "Índice de Precios al Consumidor del Reino Unido (UK CPI)." Versión 38da7277, 2026-12-16. https://mimirwiki.com/es/wiki/uk-consumer-price-index
+Mimirwiki. "Índice de Precios al Consumidor del Reino Unido (UK CPI)." Versión 51fb47d2, 2026-12-16. https://mimirwiki.com/es/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/uk-consumer-price-index](https://mimirwiki.com/es/wiki/uk-consumer-price-index)

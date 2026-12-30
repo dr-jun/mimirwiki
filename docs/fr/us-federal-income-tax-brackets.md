@@ -4,7 +4,7 @@ subtitle: "Sept taux de 10 % à 37 %, les seuils de revenu selon le statut fisca
 canonical_url: https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets
 language: fr
 page_class: concept
-revision_sha256: 09f1180a5ffae4a5dc5286cfaea4c2c3013981981dd58cf01332450c77f0a43f
+revision_sha256: 9a70ebfda3b45cae6c00895f5aeb4f0981b7b548da07be47c260348cfa19370e
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -185,7 +185,7 @@ En 2026, le taux de 37 % s'applique au-delà de 640 600 $ de revenu imposable po
 
 ## Citer cette page
 
-Mimirwiki. "Tranches d'imposition fédérale sur le revenu aux États-Unis pour 2026 et 2027." Version 09f1180a, 2026-12-28. https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets
+Mimirwiki. "Tranches d'imposition fédérale sur le revenu aux États-Unis pour 2026 et 2027." Version 9a70ebfd, 2026-12-28. https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets](https://mimirwiki.com/fr/wiki/us-federal-income-tax-brackets)

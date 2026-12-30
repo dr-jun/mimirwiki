@@ -4,7 +4,7 @@ subtitle: "Taux d'intérêt directeur du Royaume-Uni fixé par le Comité de pol
 canonical_url: https://mimirwiki.com/fr/wiki/bank-of-england-bank-rate
 language: fr
 page_class: entity
-revision_sha256: 799e05d45dd8be4631b93ed2c8196153283faa34d6412167aee58e13c4a63809
+revision_sha256: adac1928f7b87f4aa2fd1d51a2df98c5d98ba5064b388eb44b3e33caacf91d7a
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Non. Le MPC a explicitement indiqué qu'une nouvelle augmentation, dès le mois 
 
 ## Citer cette page
 
-Mimirwiki. "Taux directeur de la Banque d'Angleterre (Bank Rate)." Version 799e05d4, 2026-12-17. https://mimirwiki.com/fr/wiki/bank-of-england-bank-rate
+Mimirwiki. "Taux directeur de la Banque d'Angleterre (Bank Rate)." Version adac1928, 2026-12-17. https://mimirwiki.com/fr/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/bank-of-england-bank-rate](https://mimirwiki.com/fr/wiki/bank-of-england-bank-rate)

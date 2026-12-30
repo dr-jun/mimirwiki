@@ -4,7 +4,7 @@ subtitle: "NAVER's standalone personal AI agent app connecting shopping, booking
 canonical_url: https://mimirwiki.com/wiki/naver-bird
 language: en
 page_class: entity
-revision_sha256: 6fd4eef97cf2221779f968fff4ded7662a5b427b748f47e2eb8ad285f772eee0
+revision_sha256: ad51dc99a1d3afb95f90bbda7d1190beb72d17221be42454fb3b9e97cb1efac1
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Launch integrations focus on NAVER's own services, while expanding external thir
 
 ## Cite this page
 
-Mimirwiki. "NAVER Bird." Version 6fd4eef9, 2026-12-17. https://mimirwiki.com/wiki/naver-bird
+Mimirwiki. "NAVER Bird." Version ad51dc99, 2026-12-17. https://mimirwiki.com/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/naver-bird](https://mimirwiki.com/wiki/naver-bird)

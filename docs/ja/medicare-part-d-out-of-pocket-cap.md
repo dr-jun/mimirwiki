@@ -4,7 +4,7 @@ subtitle: "対象薬剤費の年間上限（2027年は2,400ドル）"
 canonical_url: https://mimirwiki.com/ja/wiki/medicare-part-d-out-of-pocket-cap
 language: ja
 page_class: concept
-revision_sha256: 92ad5e4f11cc1105d59c368972f6bf744eec07c383cdf8536c41bbc630d91d4f
+revision_sha256: 58d76591c6d79c402f50f20194a7c263ee6f59f1108178d53ad835aa51c00d67
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ CMSは、加入者1人あたりのパートD薬剤費支出の年間伸び率に
 
 ## このページを引用する
 
-Mimirwiki. "メディケア・パートD自己負担上限額." 版 92ad5e4f, 2026-12-29. https://mimirwiki.com/ja/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "メディケア・パートD自己負担上限額." 版 58d76591, 2026-12-29. https://mimirwiki.com/ja/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/ja/wiki/medicare-part-d-out-of-pocket-cap)

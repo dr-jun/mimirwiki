@@ -4,7 +4,7 @@ subtitle: "イングランド銀行の金融政策委員会が決定する英国
 canonical_url: https://mimirwiki.com/ja/wiki/bank-of-england-bank-rate
 language: ja
 page_class: entity
-revision_sha256: d39687c1b2db4420efc935903426f755735b34dbafa551176583c42e5d674439
+revision_sha256: 2bd845aa07cf9fbc87acd5970aa6d0ead8409830e112773e77dce89834b4db32
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "イングランド銀行の政策金利 (Bank of England Bank Rate)." 版 d39687c1, 2026-12-17. https://mimirwiki.com/ja/wiki/bank-of-england-bank-rate
+Mimirwiki. "イングランド銀行の政策金利 (Bank of England Bank Rate)." 版 2bd845aa, 2026-12-17. https://mimirwiki.com/ja/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/bank-of-england-bank-rate](https://mimirwiki.com/ja/wiki/bank-of-england-bank-rate)

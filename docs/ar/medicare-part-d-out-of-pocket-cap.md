@@ -4,7 +4,7 @@ subtitle: "السقف السنوي لتكاليف الأدوية المغطاة�
 canonical_url: https://mimirwiki.com/ar/wiki/medicare-part-d-out-of-pocket-cap
 language: ar
 page_class: concept
-revision_sha256: 734d653376e12711b2a34d808ce749aefac3819aad8ced41ca06a1f9f2f9b392
+revision_sha256: 209c89f3fd65eaeba122a619cabba9ef6d6360c6dbded2f445b9ddd6c1bb90ab
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الحد الأقصى للإنفاق من الجيب الخاص في الجزء D من ميديكير." الإصدار 734d6533, 2026-12-29. https://mimirwiki.com/ar/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "الحد الأقصى للإنفاق من الجيب الخاص في الجزء D من ميديكير." الإصدار 209c89f3, 2026-12-29. https://mimirwiki.com/ar/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/ar/wiki/medicare-part-d-out-of-pocket-cap)

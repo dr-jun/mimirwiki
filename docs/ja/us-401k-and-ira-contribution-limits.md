@@ -4,7 +4,7 @@ subtitle: "米国人が退職貯蓄口座に拠出できる上限額"
 canonical_url: https://mimirwiki.com/ja/wiki/us-401k-and-ira-contribution-limits
 language: ja
 page_class: concept
-revision_sha256: 3504f346fbd6c92b16c58ca8d7c97dd36a036799a210c263019ca6ee21f0f948
+revision_sha256: b9b53d4c9f26ecd506408949e08688de0f8ee11f0639e24a0c934ff456b0151f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ IRSは連邦税法に基づき、生計費の変動を反映させるために�
 
 ## このページを引用する
 
-Mimirwiki. "2027年の401(k)およびIRAの拠出限度額." 版 3504f346, 2026-12-28. https://mimirwiki.com/ja/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "2027年の401(k)およびIRAの拠出限度額." 版 b9b53d4c, 2026-12-28. https://mimirwiki.com/ja/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/ja/wiki/us-401k-and-ira-contribution-limits)

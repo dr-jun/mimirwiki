@@ -4,7 +4,7 @@ subtitle: "Jährliche Höchstgrenze für erstattungsfähige Arzneimittelkosten, 
 canonical_url: https://mimirwiki.com/de/wiki/medicare-part-d-out-of-pocket-cap
 language: de
 page_class: concept
-revision_sha256: a993708f08afe0315dde55dbc0ffaa82bb3c78dfd94831a301516c9fc55b38a8
+revision_sha256: b9482ae2805a8b9cb4ecfbb7dce254af85bcc3cd059125f74a0f6b9b72227b16
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ CMS aktualisiert die Part-D-Obergrenze und den Selbstbehalt jedes Jahr auf Basis
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Zuzahlungsobergrenze bei Medicare Part D." Version a993708f, 2026-12-29. https://mimirwiki.com/de/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "Zuzahlungsobergrenze bei Medicare Part D." Version b9482ae2, 2026-12-29. https://mimirwiki.com/de/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/de/wiki/medicare-part-d-out-of-pocket-cap)

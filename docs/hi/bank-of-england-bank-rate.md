@@ -4,7 +4,7 @@ subtitle: "बैंक ऑफ़ इंग्लैंड की मौद्�
 canonical_url: https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate
 language: hi
 page_class: entity
-revision_sha256: 74b79742f069db47fdde3a46f320266ef1fc6f8c21a56125f2c1904681aa4c57
+revision_sha256: 451def51fdd1235e1034d2639c19a74ac660004e711824f89a9159002d187dd6
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बैंक ऑफ़ इंग्लैंड बैंक रेट (Bank of England Bank Rate)." संस्करण 74b79742, 2026-12-17. https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate
+Mimirwiki. "बैंक ऑफ़ इंग्लैंड बैंक रेट (Bank of England Bank Rate)." संस्करण 451def51, 2026-12-17. https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate](https://mimirwiki.com/hi/wiki/bank-of-england-bank-rate)

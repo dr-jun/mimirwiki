@@ -4,7 +4,7 @@ subtitle: "16 Bundesstaaten erhöhen zum 1. Januar den Mindeststundenlohn"
 canonical_url: https://mimirwiki.com/de/wiki/us-state-minimum-wages
 language: de
 page_class: concept
-revision_sha256: 1506965c064c22eed3f5d94d06b3525171c106595e51f4f6e85dcdbb48579a37
+revision_sha256: 3f7e078d9f185aa66eb8e5705c4e75fff321e3d02365a210856e1d9ca6c595a8
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ Es gilt der höhere Satz. Im Jahr 2027 liegt der Mindestlohn in Seattle bei 22,1
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Mindestlöhne der US-Bundesstaaten im Jahr 2027." Version 1506965c, 2026-12-28. https://mimirwiki.com/de/wiki/us-state-minimum-wages
+Mimirwiki. "Mindestlöhne der US-Bundesstaaten im Jahr 2027." Version 3f7e078d, 2026-12-28. https://mimirwiki.com/de/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/us-state-minimum-wages](https://mimirwiki.com/de/wiki/us-state-minimum-wages)

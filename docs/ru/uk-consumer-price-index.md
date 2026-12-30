@@ -4,7 +4,7 @@ subtitle: "Ежемесячный показатель инфляции Упра
 canonical_url: https://mimirwiki.com/ru/wiki/uk-consumer-price-index
 language: ru
 page_class: entity
-revision_sha256: d013dc767c6d6fe87848cb9d97a263d1123592ece5a5256cd2473b3f1f65e84b
+revision_sha256: e5c1f5e560bc8a3cd74cec428935bd9673c49d24162b7a45cc27f6f1063504dc
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ ONS планирует опубликовать данные по инфляци
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Индекс потребительских цен Великобритании (UK CPI)." Версия d013dc76, 2026-12-16. https://mimirwiki.com/ru/wiki/uk-consumer-price-index
+Mimirwiki. "Индекс потребительских цен Великобритании (UK CPI)." Версия e5c1f5e5, 2026-12-16. https://mimirwiki.com/ru/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/uk-consumer-price-index](https://mimirwiki.com/ru/wiki/uk-consumer-price-index)

@@ -4,7 +4,7 @@ subtitle: "Kakao's compact on-device omnimodal AI model processing text, images,
 canonical_url: https://mimirwiki.com/wiki/kanana-2-o-1-3b
 language: en
 page_class: entity
-revision_sha256: c2a213f06fef0a02275073d5912b1bf5306b619d1e9071aa3ecebd2eb1c564b2
+revision_sha256: 9b52b6c512bbab07b18a10f69cad0df9c25b863ec99b06658e97c277c7d6dcbb
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kakao reported evaluating 52 benchmarks across 6 domains (scoring 74.1 in Korean
 
 ## Cite this page
 
-Mimirwiki. "Kanana-2-o-1.3b." Version c2a213f0, 2026-12-12. https://mimirwiki.com/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." Version 9b52b6c5, 2026-12-12. https://mimirwiki.com/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/kanana-2-o-1-3b](https://mimirwiki.com/wiki/kanana-2-o-1-3b)

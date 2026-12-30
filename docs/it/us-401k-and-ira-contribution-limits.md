@@ -4,7 +4,7 @@ subtitle: "Quanto possono versare gli statunitensi nei conti previdenziali"
 canonical_url: https://mimirwiki.com/it/wiki/us-401k-and-ira-contribution-limits
 language: it
 page_class: concept
-revision_sha256: 16f3e563eaf91a6e5f0a7282a56510ba821029022f989711f7e3b07ae0ecaba0
+revision_sha256: 93d52ad4f6f3815705db266b95b1064e39d115388809be479304447db07c7252
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ Sì, i limiti dei piani 401(k) e dei conti IRA sono separati, quindi un lavorato
 
 ## Cita questa pagina
 
-Mimirwiki. "Limiti di contribuzione per i piani 401(k) e IRA nel 2027." Versione 16f3e563, 2026-12-28. https://mimirwiki.com/it/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "Limiti di contribuzione per i piani 401(k) e IRA nel 2027." Versione 93d52ad4, 2026-12-28. https://mimirwiki.com/it/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/it/wiki/us-401k-and-ira-contribution-limits)

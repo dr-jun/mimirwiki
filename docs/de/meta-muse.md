@@ -4,7 +4,7 @@ subtitle: "Metas Ökosystem persönlicher KI-Agenten mit den Muse-Apps, der Real
 canonical_url: https://mimirwiki.com/de/wiki/meta-muse
 language: de
 page_class: entity
-revision_sha256: b62e24906bab20107af14db232a29434f35d154a4d360ac6b284942e8cd6a8cd
+revision_sha256: 0b1861976349ed387660538e44fd8fb6585969b05569b15c307aa8fa4ac7e7bf
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ Beim EU-Start am 7. Dezember 2026 erklärte Meta, dass Muse-Unterhaltungen und V
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Meta Muse." Version b62e2490, 2026-12-24. https://mimirwiki.com/de/wiki/meta-muse
+Mimirwiki. "Meta Muse." Version 0b186197, 2026-12-24. https://mimirwiki.com/de/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/meta-muse](https://mimirwiki.com/de/wiki/meta-muse)

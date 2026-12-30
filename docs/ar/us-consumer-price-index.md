@@ -4,7 +4,7 @@ subtitle: "مؤشر أسعار شهري يتتبع السلع والخدمات �
 canonical_url: https://mimirwiki.com/ar/wiki/us-consumer-price-index
 language: ar
 page_class: concept
-revision_sha256: 34fd44deeffec4b70f40b9e260d29d28bda6471e2eab7cf23ce28758fc4837a7
+revision_sha256: 81dec63be1be35d6eeef67e11565b97b78472ee43092c92e4188f926f8f0c5c7
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مؤشر أسعار المستهلكين في الولايات المتحدة." الإصدار 34fd44de, 2026-12-10. https://mimirwiki.com/ar/wiki/us-consumer-price-index
+Mimirwiki. "مؤشر أسعار المستهلكين في الولايات المتحدة." الإصدار 81dec63b, 2026-12-10. https://mimirwiki.com/ar/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/us-consumer-price-index](https://mimirwiki.com/ar/wiki/us-consumer-price-index)

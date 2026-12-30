@@ -4,7 +4,7 @@ subtitle: "Lo que Medicare paga a los médicos a partir del 1 de enero de 2027"
 canonical_url: https://mimirwiki.com/es/wiki/cms-cy-2027-physician-fee-schedule
 language: es
 page_class: concept
-revision_sha256: 236af61e294d488b72cc942195231bef0646780998ade02f7142f8d608af4c8b
+revision_sha256: e0aaf4284cb126e74a3840725a53bbf34f48a7ec7572a2461ae3611a1a02d9df
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ A partir de 2027, la monitorización terapéutica remota (RTM) se limita a pacie
 
 ## Citar esta página
 
-Mimirwiki. "Lista de tarifas médicas de Medicare para 2027." Versión 236af61e, 2026-12-28. https://mimirwiki.com/es/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "Lista de tarifas médicas de Medicare para 2027." Versión e0aaf428, 2026-12-28. https://mimirwiki.com/es/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/es/wiki/cms-cy-2027-physician-fee-schedule)

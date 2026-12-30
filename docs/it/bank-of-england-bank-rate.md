@@ -4,7 +4,7 @@ subtitle: "Tasso di interesse di politica monetaria del Regno Unito stabilito da
 canonical_url: https://mimirwiki.com/it/wiki/bank-of-england-bank-rate
 language: it
 page_class: entity
-revision_sha256: c045174d6bb5958e633cdab97130eef3c9a9cd5a4db188bccf55e9d38964b6eb
+revision_sha256: 265fe7d670fb0da543f5757e0dd732dd8a2790e10b44c7005deb165c53f3294d
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ No. L'MPC ha esplicitamente osservato che un ulteriore incremento già a febbrai
 
 ## Cita questa pagina
 
-Mimirwiki. "Tasso di riferimento della Banca d'Inghilterra." Versione c045174d, 2026-12-17. https://mimirwiki.com/it/wiki/bank-of-england-bank-rate
+Mimirwiki. "Tasso di riferimento della Banca d'Inghilterra." Versione 265fe7d6, 2026-12-17. https://mimirwiki.com/it/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/bank-of-england-bank-rate](https://mimirwiki.com/it/wiki/bank-of-england-bank-rate)

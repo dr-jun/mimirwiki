@@ -4,7 +4,7 @@ subtitle: "미국 퇴직연금 계좌에 한 해 동안 넣을 수 있는 금액
 canonical_url: https://mimirwiki.com/ko/wiki/us-401k-and-ira-contribution-limits
 language: ko
 page_class: concept
-revision_sha256: e3082597b2c7d8c18607eab32f4e2829c6aa41497a38e37dee817a834424ed95
+revision_sha256: 562370b8cac4c420e79c65e4068d76fbb53e88c95d251ea71ac6f057aa9797e8
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ IRS는 물가 변동을 반영해 보통 해마다 11월에 다음 해 퇴직연
 
 ## 이 문서 인용하기
 
-Mimirwiki. "2027년 401(k)와 IRA 납입 한도." 버전 e3082597, 2026-12-28. https://mimirwiki.com/ko/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "2027년 401(k)와 IRA 납입 한도." 버전 562370b8, 2026-12-28. https://mimirwiki.com/ko/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/ko/wiki/us-401k-and-ira-contribution-limits)

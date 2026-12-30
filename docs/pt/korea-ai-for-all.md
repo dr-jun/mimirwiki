@@ -4,7 +4,7 @@ subtitle: "Iniciativa pública do Ministério da Ciência e TIC que oferece serv
 canonical_url: https://mimirwiki.com/pt/wiki/korea-ai-for-all
 language: pt
 page_class: concept
-revision_sha256: 8724da6258367687c8b14b73ddd6463018da24fa37eaf79e9669d063ee14d6c7
+revision_sha256: 65f25efa5fe6e4931555e050680476a24f1d60e6f2dcb5759c943a3da7be6143
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ O MSIT e os consórcios anunciaram suporte para reserva de passagens KTX, emiss�
 
 ## Citar esta página
 
-Mimirwiki. "IA para Todos da Coreia do Sul." Versão 8724da62, 2026-12-15. https://mimirwiki.com/pt/wiki/korea-ai-for-all
+Mimirwiki. "IA para Todos da Coreia do Sul." Versão 65f25efa, 2026-12-15. https://mimirwiki.com/pt/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-ai-for-all](https://mimirwiki.com/pt/wiki/korea-ai-for-all)

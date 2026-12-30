@@ -4,7 +4,7 @@ subtitle: "Yearly limit on covered drug costs, $2,400 in 2027"
 canonical_url: https://mimirwiki.com/wiki/medicare-part-d-out-of-pocket-cap
 language: en
 page_class: concept
-revision_sha256: a52d462f22c7d758c541724fc50b9cbb10307f8abef1b86687cd12a6ef83b28a
+revision_sha256: 469abc31b6a167a30e2b285efead603fc7037d7575e893fc1f5a7f49b689f537
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -172,7 +172,7 @@ CMS updates the Part D cap and deductible each year based on the annual growth r
 
 ## Cite this page
 
-Mimirwiki. "Medicare Part D out-of-pocket cap." Version a52d462f, 2026-12-29. https://mimirwiki.com/wiki/medicare-part-d-out-of-pocket-cap
+Mimirwiki. "Medicare Part D out-of-pocket cap." Version 469abc31, 2026-12-29. https://mimirwiki.com/wiki/medicare-part-d-out-of-pocket-cap
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/medicare-part-d-out-of-pocket-cap](https://mimirwiki.com/wiki/medicare-part-d-out-of-pocket-cap)

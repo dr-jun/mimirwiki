@@ -4,7 +4,7 @@ subtitle: "미국 도시 소비자 가구의 상품·서비스 가격 변화를 
 canonical_url: https://mimirwiki.com/ko/wiki/us-consumer-price-index
 language: ko
 page_class: concept
-revision_sha256: 66ab78abfe4a47eb3aa4fae84f5c6bc95fcaf598f50cdc1fc3fbeda732fd6db6
+revision_sha256: e36c3753c35178089426deeecca0590740fb6aa9fab1ed99703be9e70607653e
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ FRED 공표 일정(release ID 10)에 따라 매월 발표됩니다. [5]
 
 ## 이 문서 인용하기
 
-Mimirwiki. "미국 소비자물가지수 (CPI-U)." 버전 66ab78ab, 2026-12-10. https://mimirwiki.com/ko/wiki/us-consumer-price-index
+Mimirwiki. "미국 소비자물가지수 (CPI-U)." 버전 e36c3753, 2026-12-10. https://mimirwiki.com/ko/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/us-consumer-price-index](https://mimirwiki.com/ko/wiki/us-consumer-price-index)

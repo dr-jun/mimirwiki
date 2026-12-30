@@ -4,7 +4,7 @@ subtitle: "美国个人和家庭参保或变更《平价医疗法案》市场健
 canonical_url: https://mimirwiki.com/zh/wiki/health-insurance-marketplace-open-enrollment
 language: zh
 page_class: entity
-revision_sha256: 391194703195c0e68b9221abc7b89adbf1ac9874a802372a83d9f9a2aa914927
+revision_sha256: ad98569fff13dcaf17a94b8516c4af15714c37f24497fa522d55825c42f04bbb
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ CMS在2026年11月23日发布的2027保险年度情况说明书中指出，在�
 
 ## 引用本页
 
-Mimirwiki. "美国健康保险市场开放投保期." 版本 39119470, 2026-12-14. https://mimirwiki.com/zh/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "美国健康保险市场开放投保期." 版本 ad98569f, 2026-12-14. https://mimirwiki.com/zh/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/zh/wiki/health-insurance-marketplace-open-enrollment)

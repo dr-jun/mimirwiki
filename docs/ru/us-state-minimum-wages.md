@@ -4,7 +4,7 @@ subtitle: "16 штатов повышают почасовой минимум с
 canonical_url: https://mimirwiki.com/ru/wiki/us-state-minimum-wages
 language: ru
 page_class: concept
-revision_sha256: 05d1ae7f4fc7e15465e661c0f3d2634dafce21482db3162a4818141e90c495e9
+revision_sha256: 198f65cf0dc76d053fa5133db6bcb9b9f198fe53fac7e271d633dc6f9ea81301
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Минимальная заработная плата в штатах США в 2027 году." Версия 05d1ae7f, 2026-12-28. https://mimirwiki.com/ru/wiki/us-state-minimum-wages
+Mimirwiki. "Минимальная заработная плата в штатах США в 2027 году." Версия 198f65cf, 2026-12-28. https://mimirwiki.com/ru/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/us-state-minimum-wages](https://mimirwiki.com/ru/wiki/us-state-minimum-wages)

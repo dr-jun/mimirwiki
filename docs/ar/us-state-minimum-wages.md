@@ -4,7 +4,7 @@ subtitle: "16 ولاية ترفع الحد الأدنى للأجر بالساع�
 canonical_url: https://mimirwiki.com/ar/wiki/us-state-minimum-wages
 language: ar
 page_class: concept
-revision_sha256: 0b120e099a499c5cf86e1400926877f23270548ccd1da9041ae6a1a0cc49377f
+revision_sha256: 3e04018a1f81fe8353ebdfc2dfa66b595b36fb133545edee5b3a98063968d400
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الحد الأدنى للأجور في الولايات الأمريكية في عام 2027." الإصدار 0b120e09, 2026-12-28. https://mimirwiki.com/ar/wiki/us-state-minimum-wages
+Mimirwiki. "الحد الأدنى للأجور في الولايات الأمريكية في عام 2027." الإصدار 3e04018a, 2026-12-28. https://mimirwiki.com/ar/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/us-state-minimum-wages](https://mimirwiki.com/ar/wiki/us-state-minimum-wages)

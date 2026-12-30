@@ -4,7 +4,7 @@ subtitle: "United Kingdom policy interest rate set by the Bank of England's Mone
 canonical_url: https://mimirwiki.com/wiki/bank-of-england-bank-rate
 language: en
 page_class: entity
-revision_sha256: 6c106ec72ee4b5297f9b16dfee1e98034107e9359f6a0b6b59b2326b6786248c
+revision_sha256: c3eb084280fafa2343f1e9a421e5d30a71f9d966d2d5346f0476ed43205d28ac
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ No. The MPC explicitly noted that a further increase as soon as February remains
 
 ## Cite this page
 
-Mimirwiki. "Bank of England Bank Rate." Version 6c106ec7, 2026-12-17. https://mimirwiki.com/wiki/bank-of-england-bank-rate
+Mimirwiki. "Bank of England Bank Rate." Version c3eb0842, 2026-12-17. https://mimirwiki.com/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/bank-of-england-bank-rate](https://mimirwiki.com/wiki/bank-of-england-bank-rate)

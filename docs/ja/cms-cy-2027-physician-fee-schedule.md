@@ -4,7 +4,7 @@ subtitle: "2027年1月1日からメディケアが医師に支払う報酬の内
 canonical_url: https://mimirwiki.com/ja/wiki/cms-cy-2027-physician-fee-schedule
 language: ja
 page_class: concept
-revision_sha256: e802a7a89b8e64c8a91d139debd8dbae9ba8d42e894ba133beb2413070ccd589
+revision_sha256: 348dc1d60ebf62e898dbeadc24355c426d14d421fc3bd870c17cbd877a6c82e7
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ CMSはHCPCSコード G2211 を、パーセンテージに基づく修飾子 B1 �
 
 ## このページを引用する
 
-Mimirwiki. "2027年メディケア医師報酬スケジュール." 版 e802a7a8, 2026-12-28. https://mimirwiki.com/ja/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "2027年メディケア医師報酬スケジュール." 版 348dc1d6, 2026-12-28. https://mimirwiki.com/ja/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/ja/wiki/cms-cy-2027-physician-fee-schedule)

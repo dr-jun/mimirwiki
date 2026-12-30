@@ -4,7 +4,7 @@ subtitle: "Monatlicher Inflationsindikator des britischen Office for National St
 canonical_url: https://mimirwiki.com/de/wiki/uk-consumer-price-index
 language: de
 page_class: entity
-revision_sha256: 8680ddd5dd7dabb8daf81310192a7234bd266fdda44db6d8ee7861e291f147ad
+revision_sha256: 6a787ca57afde230789834106fef1176c5815e97273b61674917f68f2d132a66
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -126,7 +126,7 @@ Das ONS wird die britischen Verbraucherpreisinflationsdaten für Dezember 2026 p
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Britischer Verbraucherpreisindex (UK CPI)." Version 8680ddd5, 2026-12-16. https://mimirwiki.com/de/wiki/uk-consumer-price-index
+Mimirwiki. "Britischer Verbraucherpreisindex (UK CPI)." Version 6a787ca5, 2026-12-16. https://mimirwiki.com/de/wiki/uk-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/uk-consumer-price-index](https://mimirwiki.com/de/wiki/uk-consumer-price-index)

@@ -4,7 +4,7 @@ subtitle: "Monatlicher Preisindex für Waren und Dienstleistungen städtischer V
 canonical_url: https://mimirwiki.com/de/wiki/us-consumer-price-index
 language: de
 page_class: concept
-revision_sha256: baf622f14b522fd97d4dc44c79df0a3eff04bbe2596a208d587d1cb028500134
+revision_sha256: ff65fe2729c3f5036bda926efc1dfa45a62a49e0a1bc3db045b4dd406ac5684a
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ Der Index wird monatlich gemäß dem unter der FRED-Release-ID 10 geführten Ver
 
 ## Diese Seite zitieren
 
-Mimirwiki. "US-Verbraucherpreisindex." Version baf622f1, 2026-12-10. https://mimirwiki.com/de/wiki/us-consumer-price-index
+Mimirwiki. "US-Verbraucherpreisindex." Version ff65fe27, 2026-12-10. https://mimirwiki.com/de/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/us-consumer-price-index](https://mimirwiki.com/de/wiki/us-consumer-price-index)

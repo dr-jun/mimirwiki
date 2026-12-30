@@ -4,7 +4,7 @@ subtitle: "카카오가 공개한 텍스트·이미지·음성 입력 기반 경
 canonical_url: https://mimirwiki.com/ko/wiki/kanana-2-o-1-3b
 language: ko
 page_class: entity
-revision_sha256: a488218acb123cfc1147f2843460f54ac33b809bf45c9c84ea343e62dbb5c725
+revision_sha256: 379ff934c0d38a51fd98cf104d94eaf5eded3514d1bd439cc77bdcd8aa0a3386
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "카나나-2-o-1.3b (Kanana-2-o-1.3b)." 버전 a488218a, 2026-12-12. https://mimirwiki.com/ko/wiki/kanana-2-o-1-3b
+Mimirwiki. "카나나-2-o-1.3b (Kanana-2-o-1.3b)." 버전 379ff934, 2026-12-12. https://mimirwiki.com/ko/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/kanana-2-o-1-3b](https://mimirwiki.com/ko/wiki/kanana-2-o-1-3b)

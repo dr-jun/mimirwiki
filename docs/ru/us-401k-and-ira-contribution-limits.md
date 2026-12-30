@@ -4,7 +4,7 @@ subtitle: "Сколько американцы могут откладывать
 canonical_url: https://mimirwiki.com/ru/wiki/us-401k-and-ira-contribution-limits
 language: ru
 page_class: concept
-revision_sha256: da46b3f5aae161264ecad20864ecf685dd5b0e8164824cc46850e944410b3768
+revision_sha256: bfe596cf58985f1a27886b7cabb2f1177ec9ceb7ce1be821f50b4a33da044ed4
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ IRS ежегодно корректирует лимиты пенсионных 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Лимиты взносов на счета 401(k) и IRA на 2027 год." Версия da46b3f5, 2026-12-28. https://mimirwiki.com/ru/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "Лимиты взносов на счета 401(k) и IRA на 2027 год." Версия bfe596cf, 2026-12-28. https://mimirwiki.com/ru/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/ru/wiki/us-401k-and-ira-contribution-limits)

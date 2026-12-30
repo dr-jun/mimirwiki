@@ -4,7 +4,7 @@ subtitle: "المبالغ التي يمكن للأمريكيين إيداعها 
 canonical_url: https://mimirwiki.com/ar/wiki/us-401k-and-ira-contribution-limits
 language: ar
 page_class: concept
-revision_sha256: aa7f4ade7835dc6cc183a60423410afdaa4160b1d8062856cd1dff0a84846d73
+revision_sha256: b7a05676d1d50fcfc0cc3aca37d7522524545d17856a16fd03c0a4ffd538fd95
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -158,7 +158,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "حدود المساهمة في حسابات 401(k) و IRA لعام 2027." الإصدار aa7f4ade, 2026-12-28. https://mimirwiki.com/ar/wiki/us-401k-and-ira-contribution-limits
+Mimirwiki. "حدود المساهمة في حسابات 401(k) و IRA لعام 2027." الإصدار b7a05676, 2026-12-28. https://mimirwiki.com/ar/wiki/us-401k-and-ira-contribution-limits
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/us-401k-and-ira-contribution-limits](https://mimirwiki.com/ar/wiki/us-401k-and-ira-contribution-limits)

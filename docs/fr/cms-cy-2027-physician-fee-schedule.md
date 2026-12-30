@@ -4,7 +4,7 @@ subtitle: "Ce que Medicare verse aux médecins à compter du 1er janvier 2027"
 canonical_url: https://mimirwiki.com/fr/wiki/cms-cy-2027-physician-fee-schedule
 language: fr
 page_class: concept
-revision_sha256: 53e7b0f89cc30527ad3834e067e591bfc80cf018551aa7edb2a6b81dc0583181
+revision_sha256: 259ac412fabb55d238c1bc7d9f70eee93483e6b2e295e4146b35413131072220
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -149,7 +149,7 @@ Oui, les règles assouplies, telles que la levée des limites liées au lieu de 
 
 ## Citer cette page
 
-Mimirwiki. "Barème des honoraires médicaux de Medicare 2027." Version 53e7b0f8, 2026-12-28. https://mimirwiki.com/fr/wiki/cms-cy-2027-physician-fee-schedule
+Mimirwiki. "Barème des honoraires médicaux de Medicare 2027." Version 259ac412, 2026-12-28. https://mimirwiki.com/fr/wiki/cms-cy-2027-physician-fee-schedule
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/cms-cy-2027-physician-fee-schedule](https://mimirwiki.com/fr/wiki/cms-cy-2027-physician-fee-schedule)

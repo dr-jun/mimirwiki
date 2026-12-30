@@ -4,7 +4,7 @@ subtitle: "Edad legal por cohorte de nacimiento para obtener beneficios de jubil
 canonical_url: https://mimirwiki.com/es/wiki/social-security-full-retirement-age
 language: es
 page_class: concept
-revision_sha256: eb7cbe9b3e0fa445008932e1015ba08e34b73fb007563b121f7c1bb3f71d5c3a
+revision_sha256: 0c48ae7bcfea547a0c68cd6e916536bf6a8343dd0396566240d12b95b8a5ae18
 date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -120,7 +120,7 @@ Según la Sección 2 de H.R. 5284, el Comisionado del Seguro Social debe aplicar
 
 ## Citar esta página
 
-Mimirwiki. "Edad de Jubilación Plena del Seguro Social (Social Security Full Retirement Age)." Versión eb7cbe9b, 2026-11-29. https://mimirwiki.com/es/wiki/social-security-full-retirement-age
+Mimirwiki. "Edad de Jubilación Plena del Seguro Social (Social Security Full Retirement Age)." Versión 0c48ae7b, 2026-11-29. https://mimirwiki.com/es/wiki/social-security-full-retirement-age
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/social-security-full-retirement-age](https://mimirwiki.com/es/wiki/social-security-full-retirement-age)

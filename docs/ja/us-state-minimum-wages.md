@@ -4,7 +4,7 @@ subtitle: "16州が1月1日に最低時給を引き上げ"
 canonical_url: https://mimirwiki.com/ja/wiki/us-state-minimum-wages
 language: ja
 page_class: concept
-revision_sha256: f128e19d067f1c65a2b58cd2c2b75ac54422a30684dc60c65dabaf4445a5a46f
+revision_sha256: 444f42112453adf7925edfa0005f6fdfcdddf6a0797559db56ad765dcad73b8f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "2027年の米国州別最低賃金." 版 f128e19d, 2026-12-28. https://mimirwiki.com/ja/wiki/us-state-minimum-wages
+Mimirwiki. "2027年の米国州別最低賃金." 版 444f4211, 2026-12-28. https://mimirwiki.com/ja/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/us-state-minimum-wages](https://mimirwiki.com/ja/wiki/us-state-minimum-wages)

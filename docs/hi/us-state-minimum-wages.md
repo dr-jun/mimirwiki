@@ -4,7 +4,7 @@ subtitle: "16 राज्य 1 जनवरी को प्रति घंट
 canonical_url: https://mimirwiki.com/hi/wiki/us-state-minimum-wages
 language: hi
 page_class: concept
-revision_sha256: 0e0efb1cc849be7346cc56d9906ac3aa54f104a59f44ac454bbf4d44b9d18307
+revision_sha256: ef2154090db487598037e0bbb30f1632cf8bef8369bc9da92c5447ac5be5b71a
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "2027 में अमेरिकी राज्यों में न्यूनतम वेतन." संस्करण 0e0efb1c, 2026-12-28. https://mimirwiki.com/hi/wiki/us-state-minimum-wages
+Mimirwiki. "2027 में अमेरिकी राज्यों में न्यूनतम वेतन." संस्करण ef215409, 2026-12-28. https://mimirwiki.com/hi/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/us-state-minimum-wages](https://mimirwiki.com/hi/wiki/us-state-minimum-wages)

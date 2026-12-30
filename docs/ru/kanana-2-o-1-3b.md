@@ -4,7 +4,7 @@ subtitle: "Компактная омнимодальная модель ИИ к�
 canonical_url: https://mimirwiki.com/ru/wiki/kanana-2-o-1-3b
 language: ru
 page_class: entity
-revision_sha256: 90a51afb738d46e4bbea9eaf33a1c03495753d72183c4e3114142ade73a3aed2
+revision_sha256: 7c16e99c36ce562bf9d402a6ee27c2e91ad7951a439b4049cf8b21005a680f59
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kakao сообщила об оценке по 52 тестам в 6 област�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Kanana-2-o-1.3b." Версия 90a51afb, 2026-12-12. https://mimirwiki.com/ru/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." Версия 7c16e99c, 2026-12-12. https://mimirwiki.com/ru/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/kanana-2-o-1-3b](https://mimirwiki.com/ru/wiki/kanana-2-o-1-3b)

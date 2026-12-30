@@ -4,7 +4,7 @@ subtitle: "전화·예약·쇼핑 등 일상 과업을 웹과 앱에서 대신 �
 canonical_url: https://mimirwiki.com/ko/wiki/pickle-ai
 language: ko
 page_class: entity
-revision_sha256: a8dc37f3db9099aa9e368b4d4308d60c61c8dc31df13682465fe7d624c968ba7
+revision_sha256: 43570c0c0c197f9a1c9ce01609c17b12dd36082961ccfca3331b230d3aa74e0a
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "피클 (AI 에이전트)." 버전 a8dc37f3, 2026-12-23. https://mimirwiki.com/ko/wiki/pickle-ai
+Mimirwiki. "피클 (AI 에이전트)." 버전 43570c0c, 2026-12-23. https://mimirwiki.com/ko/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/pickle-ai](https://mimirwiki.com/ko/wiki/pickle-ai)

@@ -4,7 +4,7 @@ subtitle: "追踪美国城市消费者购买的商品和服务价格的月度物
 canonical_url: https://mimirwiki.com/zh/wiki/us-consumer-price-index
 language: zh
 page_class: concept
-revision_sha256: 9e50cf5ee8fc9ac650ad6fe643500e247a4a5ca66b815ffe5889cfdb89339657
+revision_sha256: 6b542101036a044a8032b79c7445fee716c7ff92669b13b01e26e1d175e7d934
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "美国消费者价格指数." 版本 9e50cf5e, 2026-12-10. https://mimirwiki.com/zh/wiki/us-consumer-price-index
+Mimirwiki. "美国消费者价格指数." 版本 6b542101, 2026-12-10. https://mimirwiki.com/zh/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/us-consumer-price-index](https://mimirwiki.com/zh/wiki/us-consumer-price-index)

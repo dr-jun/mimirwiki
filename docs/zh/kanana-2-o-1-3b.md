@@ -4,7 +4,7 @@ subtitle: "Kakao 的轻量级端侧全模态 AI 模型，可处理文本、图�
 canonical_url: https://mimirwiki.com/zh/wiki/kanana-2-o-1-3b
 language: zh
 page_class: entity
-revision_sha256: ccd2b9238d48ecc7684bed8de65034d01bc922e5f4d80507ddca6f6c80c4b41c
+revision_sha256: 33653c0f3be8b2f3b45c66f99f79a04fb35310e52b153adcb13746298f36eba3
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ Kakao 称评测涵盖 6 个领域的 52 项基准，其中韩语图像理解得�
 
 ## 引用本页
 
-Mimirwiki. "Kanana-2-o-1.3b." 版本 ccd2b923, 2026-12-12. https://mimirwiki.com/zh/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." 版本 33653c0f, 2026-12-12. https://mimirwiki.com/zh/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/kanana-2-o-1-3b](https://mimirwiki.com/zh/wiki/kanana-2-o-1-3b)

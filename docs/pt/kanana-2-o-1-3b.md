@@ -4,7 +4,7 @@ subtitle: "Modelo omnimodal compacto de IA da Kakao que processa texto, imagens 
 canonical_url: https://mimirwiki.com/pt/wiki/kanana-2-o-1-3b
 language: pt
 page_class: entity
-revision_sha256: d6e6eeae21bd1ddbc1a6a05dbbe39a605adb9ae3a0f86397a33f4da387b15a53
+revision_sha256: 4d5fce49076c824873c72fe2cd28ff2339ee43fe4d0777578772a4e3ee45544b
 date_modified: 2026-12-12
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -141,7 +141,7 @@ A Kakao informou ter usado 52 testes de referência em 6 domínios, com médias 
 
 ## Citar esta página
 
-Mimirwiki. "Kanana-2-o-1.3b." Versão d6e6eeae, 2026-12-12. https://mimirwiki.com/pt/wiki/kanana-2-o-1-3b
+Mimirwiki. "Kanana-2-o-1.3b." Versão 4d5fce49, 2026-12-12. https://mimirwiki.com/pt/wiki/kanana-2-o-1-3b
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/kanana-2-o-1-3b](https://mimirwiki.com/pt/wiki/kanana-2-o-1-3b)

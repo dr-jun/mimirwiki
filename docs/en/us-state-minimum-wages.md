@@ -4,7 +4,7 @@ subtitle: "16 states raise the hourly minimum on January 1"
 canonical_url: https://mimirwiki.com/wiki/us-state-minimum-wages
 language: en
 page_class: concept
-revision_sha256: c7dc3dc08cdcc9f42b0f3b68c0eafa57dfea9db3b7fcb5eea1717c55bfda4804
+revision_sha256: e836d124ab2616589e9bad3bb7bfa21c566099e92de433648929a5e69a64a187
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 9
@@ -179,7 +179,7 @@ The higher one applies. In 2027, Seattle's minimum is $22.14 and Tukwila's is $2
 
 ## Cite this page
 
-Mimirwiki. "U.S. state minimum wages in 2027." Version c7dc3dc0, 2026-12-28. https://mimirwiki.com/wiki/us-state-minimum-wages
+Mimirwiki. "U.S. state minimum wages in 2027." Version e836d124, 2026-12-28. https://mimirwiki.com/wiki/us-state-minimum-wages
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/us-state-minimum-wages](https://mimirwiki.com/wiki/us-state-minimum-wages)

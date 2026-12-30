@@ -4,7 +4,7 @@ subtitle: "Leitzins des Vereinigten Königreichs, festgelegt vom Ausschuss für 
 canonical_url: https://mimirwiki.com/de/wiki/bank-of-england-bank-rate
 language: de
 page_class: entity
-revision_sha256: 099906761e98aa3f06120c660922413062b05fd2d93f9e32df3995035f9a6470
+revision_sha256: f45b58d4d52800cfb75480595331c2c5e5f2c4543014ff0eb5277fcd03f74a16
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Nein. Das MPC wies ausdrücklich darauf hin, dass eine weitere Erhöhung bereits
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Bank of England Bank Rate." Version 09990676, 2026-12-17. https://mimirwiki.com/de/wiki/bank-of-england-bank-rate
+Mimirwiki. "Bank of England Bank Rate." Version f45b58d4, 2026-12-17. https://mimirwiki.com/de/wiki/bank-of-england-bank-rate
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/bank-of-england-bank-rate](https://mimirwiki.com/de/wiki/bank-of-england-bank-rate)

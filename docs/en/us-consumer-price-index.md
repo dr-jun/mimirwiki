@@ -4,7 +4,7 @@ subtitle: "Monthly price index tracking goods and services purchased by U.S. urb
 canonical_url: https://mimirwiki.com/wiki/us-consumer-price-index
 language: en
 page_class: concept
-revision_sha256: bd689e0b73ec0669615410c182cde4a1fb11e080a813c499602e0a4b6154396f
+revision_sha256: 91d5e98a17c3af46181b5205cf3aa7fc56c734ad7aab793ca9ee29b8ebb51cff
 date_modified: 2026-12-10
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -128,7 +128,7 @@ The index is updated monthly according to the Consumer Price Index release sched
 
 ## Cite this page
 
-Mimirwiki. "United States Consumer Price Index." Version bd689e0b, 2026-12-10. https://mimirwiki.com/wiki/us-consumer-price-index
+Mimirwiki. "United States Consumer Price Index." Version 91d5e98a, 2026-12-10. https://mimirwiki.com/wiki/us-consumer-price-index
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/us-consumer-price-index](https://mimirwiki.com/wiki/us-consumer-price-index)
