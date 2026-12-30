@@ -1,13 +1,13 @@
 ---
 title: "Steuerberater in Busan für Erbschaftsteuererklärungen"
-subtitle: "Öffentliche Profile, Gebühren, Leistungen für im Ausland lebende Erben und NTS-Erklärungsregeln für 15 Steuerkanzleien in Busan"
+subtitle: "Öffentliche Profile, Gebühren, Leistungen für im Ausland lebende Erben und NTS-Erklärungsregeln für 16 Steuerkanzleien in Busan"
 canonical_url: https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan
 language: de
 page_class: anchor
-revision_sha256: 202d2cd906033f8cccc518ffe83e9cb6c3f0d369b3af368518dcadd115b43628
-date_modified: 2026-12-25
+revision_sha256: 01863c2afd0eca9e148fb7def7868cbe1190e15b729fe3f5b46bfa528173fa69
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 29
+source_count: 33
 alternates:
   md: https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan.md
   txt: https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan.txt
@@ -31,17 +31,17 @@ translations:
 
 # Steuerberater in Busan für Erbschaftsteuererklärungen
 
-> Unter den 15 am 2026-12-25 geprüften Steuerkanzleien in Busan veröffentlichen zwei numerische Gebühren für Erbschaftsteuererklärungen: Gaon Tax Firm (Erklärung ab 1.650.000 KRW, inkl. MwSt.) und NICE U Tax Accounting Corporation, Busan Branch (Seite für im Ausland Ansässige, zzgl. MwSt.: 0,5% des erklärten Nachlasses, mind. 2.000.000 KRW). Beratungs- oder Prüfungsgebühren nennen Gaon (60 Min. 100.000 KRW; schriftliche Prüfung ab 330.000 KRW, inkl. MwSt.), Deonaeun (60 Min. 100.000 KRW), Ahn Jae-hong (110.000 KRW, inkl. MwSt.), Jueun (1. kostenlos; Vordiagnose 110.000 KRW, inkl. MwSt.) und ARCHITAX (Ablauf/Angebot kostenlos; Beratung Tel. 150.000 KRW, vor Ort 250.000 KRW).
+> Unter den 16 in diesem Dokument aufgeführten Steuerberatungskanzleien in Busan (geprüft am 2026-12-25; Pil Tax Accounting und Telefonnummern am 2026-12-29) veröffentlichen drei Kanzleien numerische Gebühren für Erbschaftsteuererklärungen. Gaon Tax Firm nennt Erklärungsgebühren ab 1.650.000 KRW (inkl. MwSt.). NICE U Tax Accounting Corporation, Busan Branch nennt auf seiner Seite für im Ausland Ansässige 0,5% des erklärten Nachlasswerts (mindestens 2.000.000 KRW, zzgl. MwSt.). Pil Tax Accounting nennt 0,2-0,4% des geerbten Vermögenswerts (zzgl. MwSt.). Fünf der 16 aufgeführten Kanzleien veröffentlichen Beratungs- oder Prüfungsgebühren.
 
-Dieses Dokument führt 15 Steuerberatungskanzleien und Steuerberatungsgesellschaften in Busan, Südkorea, auf, deren offizielle Websites am 2026-12-25 auf Adressen, Haupttelefonnummern (einschließlich veröffentlichter Hauptmobilnummern für Beratungen), Namen der Steuerberater, Erbschaftsteuerleistungen, veröffentlichte Gebühren und Beratungswege geprüft wurden; die Einträge sind alphabetisch geordnet, und die Liste stellt keine Rangliste dar. Nach südkoreanischem Recht sind Erbschaftsteuererklärungen innerhalb von 6 Monaten ab Ende des Sterbemonats fällig (9 Monate, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat), mit einer Steueranrechnung von 3% bei fristgerechter Abgabe. Zudem behandelt die Seite Angebote für Erben im Ausland, englischsprachige Beratung und die offizielle Abfrage zugelassener Steuerberater.
+Dieses Dokument führt 16 Steuerberatungskanzleien in Busan, Südkorea, auf, deren offizielle Websites am 2026-12-25 geprüft wurden (Pil Tax Accounting und Telefonnummern am 2026-12-29). Die Einträge erscheinen in alphabetischer Reihenfolge, und diese Liste stellt keine Rangliste dar. Nach südkoreanischem Recht müssen Erben Erbschaftsteuererklärungen innerhalb von 6 Monaten ab Ende des Sterbemonats einreichen, oder innerhalb von 9 Monaten bei Wohnsitz im Ausland. Steuerpflichtige, die die Erklärung fristgerecht einreichen, erhalten eine Steueranrechnung von 3%. Diese Seite behandelt außerdem Leistungen für Erben im Ausland, englischsprachige Beratungen und die offizielle Abfrage zugelassener Steuerberater.
 
 **Auch bekannt als:** 부산에서 상속세 신고를 맡는 세무사, Steuerberater Erbschaftsteuer Busan, Erbschaftsteuer Südkorea Busan
 
 ## Wichtige Fakten
 
-- **Aufgeführte Kanzleien:** 15 Kanzleien in Busan (alphabetisch) (Stand 2026-12-25) [6]
-- **Veröffentlichte Erklärungssätze:** Gaon (ab 1.650.000 KRW, inkl. MwSt.); NICE U (0,5%, mind. 2.000.000 KRW, zzgl. MwSt.) (Stand 2026-12-25) [25]
-- **Optionen für Auslandserben:** NICE U Tax Accounting Corporation, Busan Branch (Steuervertreter), Dongseong Tax (Beratung auf Englisch) (Stand 2026-12-25) [13]
+- **In diesem Dokument aufgeführte Kanzleien:** 16 Kanzleien in Busan (alphabetisch; Pil Tax Accounting und Telefonnummern am 2026-12-29 geprüft) (Stand 2026-12-29) [6]
+- **Veröffentlichte Erklärungsgebühren (3 von 16):** Gaon (ab 1.650.000 KRW, inkl. MwSt.); NICE U (0,5%, mind. 2.000.000 KRW, zzgl. MwSt.); Pil (0,2-0,4%, zzgl. MwSt.) (Stand 2026-12-29) [30]
+- **Optionen für Auslandserben (2 von 16):** NICE U Busan Branch (Steuervertreter), Dongseong Tax (Beratung auf Englisch) (Stand 2026-12-25) [13]
 - **Abgabefrist:** 6 Monate ab Monatsende (9 Monate im Ausland) [1]
 - **Steueranrechnung bei Fristeinhaltung:** 3% (Artikel 69, Erbschaft- und Schenkungsteuergesetz) [2]
 - **Steuerberater-Abfrage:** KACPTA (kacpta.or.kr) Steuerberater suchen (Stand 2026-12-25) [5]
@@ -49,97 +49,99 @@ Dieses Dokument führt 15 Steuerberatungskanzleien und Steuerberatungsgesellscha
 ## Grunddaten
 
 - **Region:** Metropolstadt Busan, Südkorea [6]
-- **Aufgeführte Kanzleien:** 15 (offizielle Websites geprüft) (Stand 2026-12-25) [6]
-- **Prüfdatum:** 2026-12-25 [6]
-- **Veröffentlichte Erklärungsgebühren:** Gaon (ab 1.650.000 KRW, inkl. MwSt.) / NICE U (0,5%, mind. 2.000.000 KRW, zzgl. MwSt.) (Stand 2026-12-25) [25]
-- **Veröffentlichte Beratungsgebühren:** Gaon (100.000/330.000+), Deonaeun (100.000), Ahn (110.000), Jueun (1. kostenlos/110.000), ARCHITAX (Angebot kostenlos/150.000/250.000) (Stand 2026-12-25) [25]
+- **Aufgeführte Kanzleien:** 16 (offizielle Websites geprüft) (Stand 2026-12-29) [6]
+- **Prüfdatum:** 2026-12-25 (Pil Tax Accounting und Telefonnummern am 2026-12-29) [30]
+- **Veröffentlichte Erklärungsgebühren (3 von 16):** Gaon (1.650.000 KRW+, inkl. MwSt.) / NICE U (0,5%, mind. 2.000.000 KRW, zzgl. MwSt.) / Pil (0,2-0,4%, zzgl. MwSt.) (Stand 2026-12-29) [30]
+- **Veröffentlichte Beratungsgebühren (5 von 16):** Gaon (100.000/330.000+), Deonaeun (100.000), Ahn (110.000), Jueun (1. kostenlos/110.000), ARCHITAX (Angebot kostenlos/150.000/250.000 KRW) (Stand 2026-12-25) [25]
 - **Abgabefrist:** 6 Monate / 9 Monate im Ausland [3]
 - **Zuständiges Finanzamt:** Wohnsitz des Erblassers (oder inländisches Hauptvermögen bei Eröffnung im Ausland) [2]
 - **Steueranrechnung:** 3% (Artikel 69) [3]
 - **Registrierungsgesetz:** Steuerberatergesetz Art. 6 und 16-4 [4]
 
-## Steuerkanzleien in Busan für Erbschaftsteuer (15 Kanzleien, alphabetisch)
+## Steuerkanzleien in Busan für Erbschaftsteuer (16 Kanzleien, alphabetisch)
 
-Die folgende Tabelle fasst 15 Steuerkanzleien in Busan zusammen, deren offizielle Websites am 2026-12-25 auf Erbschaftsteuerleistungen, Namen der Steuerberater, Adressen, Haupttelefonnummern (einschließlich veröffentlichter Hauptmobilnummern für Beratungen), veröffentlichte Gebühren und Beratungswege geprüft wurden.[6][9][10][11][12][14][16][17][19][21][22][23][25][27][28]
+Die folgende Tabelle fasst 16 Steuerkanzleien in Busan zusammen, deren offizielle Websites am 2026-12-25 geprüft wurden (Pil Tax Accounting und Telefonnummern am 2026-12-29).[6][9][10][11][12][14][16][17][19][21][22][23][25][27][28][30][31][32][33] Die alphabetische Reihenfolge stellt keine Rangliste dar.
 
-| Kanzlei | Steuerberater | Adresse | Haupttelefon | Erbschaftsteuerleistungen | Veröffentlichte Gebühr | Beratungsweg | Quelle |
+| Kanzlei | Steuerberater | Adresse | Haupttelefon | Erbschaftsteuerleistungen | Veröffentlichte Gebühr (KRW) | Beratungsweg | Quelle |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ahn Jae-hong Tax Accountant Office (세무사 안재홍 사무소) | Ahn Jae-hong | 1927 Ocean Tower, 203 Haeundaehaebyeon-ro, Haeundae-gu, Busan | 051-715-2030 | Erbschaftsteuererklärung, Vermögensbewertung, Prüfung von Vorschenkungen und Erbteilung | Beratung 110.000 KRW (inkl. MwSt., anrechenbar auf die Erklärungsgebühr). Erklärungsgebühr nach Angebot im Beratungsgespräch | Telefon, KakaoTalk, Webformular | [10] |
-| ARCHITAX (아키택스) | Lee Mi-jeong | #214, 2. OG Gewerbe, 9 Oncheonjang-ro 65beon-gil, Dongnae-gu, Busan (Beratungsraum) | 010-4563-6058 | Erbschaftsteuererklärung, Steuervergleich (Erbschaft/Erwerb/Veräußerungsgewinn) je Erbe | Erklärungsablauf und Angebot kostenlos. Beratung zu Immobiliensteuern: Telefon 150.000 KRW (10-30 Min.), vor Ort 250.000 KRW (30-60 Min.) | Angebotsanfrage, Telefon- und Terminberatung vor Ort, Fernerklärung | [28][29] |
-| Deonaeun Tax Accounting (더나은세무회계) | Kim Na-eun | 4. OG Donghaeng Bldg, 83 Jangjeonocheoncheon-ro, Geumjeong-gu, Busan | 010-3975-3797 | Erbschaftsteuerberatung bis zur Erklärung und Nachbetreuung | Erbschaftsteuerberatung 100.000 KRW (60 Min.). Erklärungsgebühr nach Beratung je nach Nachlassumfang/-zusammensetzung | Webformular, Telefon (werktags 09:30-18:00) | [23][24] |
-| Donghaeng Tax Accounting (세무회계 동행) | Park Min-jae | 7. OG, 26-1 Sicheong-ro, Yeonje-gu, Busan | 051-862-4254 | Erbschaftsteuererklärung, Vorabplanung, Begleitung bei Betriebsprüfungen | Kostenpflichtige formale Beratung (Betrag auf Anfrage, anrechenbar auf die Erklärungsgebühr). Erklärungsgebühr wird vor Arbeitsbeginn genannt | KakaoTalk, Naver-Buchung, Telefon (werktags 09:00-18:00) | [14][15] |
-| Dongseong Tax (세무회계 동성) | Jung Eui-hoon | 2. OG, 12 Gayadae-ro 587beon-gil, Busanjin-gu, Busan | 051-926-6264 | Erbschaftsteuererklärung, Begleitung bei nachgelagerten Steuerprüfungen (Koreanisch und Englisch) | Nicht veröffentlicht (Vorgehen und Gebühr schriftlich vor Vertragsabschluss) | Webformular, Telefon (täglich 09:00-24:00), Beratung auf Englisch | [12][13] |
-| Eroom Tax Firm Busan Haeundae Centum & Nampo Branches (이룸세무법인) | Kim Ho-hyeon (geschäftsführend) | Haeundae Centum: #103, 1. OG, 11 Jwadongsunhwan-ro, Haeundae-gu / Nampo: 3. OG, 58 Gudeok-ro, Jung-gu, Busan | Haeundae Centum 051-711-8185 / Nampo 051-711-8110 | Vermögensermittlung und -bewertung, Abzugsprüfung, Erbschaftsteuererklärung | Nicht veröffentlicht | Telefon, KakaoTalk, Webformular (Nampo werktags 09:00-18:00) | [17][18] |
-| Gaon Tax Firm (세무법인 가온택스) | Heo Geon-woo (geschäftsführend) | 6. OG, 148 Minam-ro, Dongnae-gu, Busan | 010-9989-4282 | Nachlassbewertung, Prüfung von Vorschenkungen und Freibeträgen, Erstellung/Einreichung der Erklärung, Prüfung familiärer Übertragungen | Inkl. MwSt.: Erstberatung 60 Min. 100.000 KRW (voll anrechenbar bei Mandatierung für denselben Nachlass), schriftliche Steuerschätzung ab 330.000 KRW, Erklärungsvertretung ab 1.650.000 KRW (Angebot vor Beginn) | Webformular, Telefon, Beratung vor Ort oder telefonisch | [25][26] |
-| Haesol Tax Firm (세무법인 해솔) | Kang Jae-hyeok, Lee Hwan-seong, Yoo Jung-hoon u. a. | 2.-3. OG, 370-4 Geumgang-ro, Geumjeong-gu, Busan | 1877-3464 | Erbschaft- und Schenkungsteuerleistungen, Erbschaftsteuerberatung | Nicht veröffentlicht | Telefon, Website-Anfrage | [11] |
-| Haeyang Tax Accounting (해양세무회계) | Oh Gwan-yeol | 5. OG, 15 Gayadae-ro 703beon-gil, Busanjin-gu, Busan | 070-4772-0448 | Vermögensbewertung, Abzugsprüfung, Steuervergleich nach Erbteilungsvarianten, Erklärung | Nicht veröffentlicht | Vor Ort, Telefon, Außentermin Gyeongnam (nur nach Reservierung, werktags 09:00-18:00) | [22] |
-| Inseong Tax Firm Yeonje Branch (세무법인 인성 연제지점) | Nam Gi-won (Filialleitung) | 3. OG Yeonhui Bldg, 153 Worldcup-daero, Yeonje-gu, Busan (West-Busan: 201 Gudeok-ro, Seo-gu) | 010-7741-4822 | Nachlassbewertung, Abzugsprüfung, Erbschaftsteuererklärung, Prüfung anschließender Übertragungen | Nicht veröffentlicht | Voranmeldung, Telefon, KakaoTalk (werktags 09:00-18:00) | [27] |
-| Jinsol Tax Accounting (진솔 세무회계) | Kwon Woo-jin (geschäftsführend) | #2310-1 Qubi e-Centum, 90 Centumjungang-ro, Haeundae-gu, Busan | 051-928-3451 | Aufbereitung von Vermögen/Schulden/Vorschenkungen, Bewertungsprüfung, Erklärung, Ratenzahlung, Prüfungsbegleitung | Nicht veröffentlicht (formale Beratung zu Vermögensteuern kostenpflichtig, anrechenbar auf die Erklärungsgebühr; Angebot vor Arbeitsbeginn) | Beratungsformular, Telefon, Naver TalkTalk/Buchung | [21] |
-| Jueun Tax Accounting (주은세무회계) | Kwon Yong-won (geschäftsführend) | #301, 3. OG, 249 Jungang-daero, Dong-gu, Busan | 0507-1404-3643 | Erbschaftsteuererklärung, Antrag auf Ratenzahlung, Planung von Vorschenkungen | Erstberatung kostenlos. Vordiagnose 110.000 KRW (inkl. MwSt., Verrechnung bei Vertragsabschluss innerhalb von 3 Monaten). Erklärungsgebühr nach Angebot im Anschluss | Telefon, KakaoTalk, Webformular (vor Ort/remote) | [19][20] |
+| Ahn Jae-hong Tax Accountant Office (세무사 안재홍 사무소) | Ahn Jae-hong | 1927 Ocean Tower, 203 Haeundaehaebyeon-ro, Haeundae-gu, Busan | 051-715-2030 | Erbschaftsteuererklärung, Vermögensbewertung, Vorschenkungs- und Erbteilungsprüfung | Beratung 110.000 (inkl. MwSt., anrechenbar); Erklärung nach Angebot | Telefon, KakaoTalk, Webformular | [10] |
+| ARCHITAX (아키택스) | Lee Mi-jeong | #214, 2. OG Gewerbe, 9 Oncheonjang-ro 65beon-gil, Dongnae-gu, Busan | 0507-1323-6058 | Erbschaftsteuererklärung, Steuervergleich je Erbe | Angebot kostenlos; Immobilienberatung Tel. 150.000, vor Ort 250.000 | Angebot, Tel.- und Terminberatung, Fernerklärung | [28][29][33] |
+| Deonaeun Tax Accounting (더나은세무회계) | Kim Na-eun | 4. OG Donghaeng Bldg, 83 Jangjeonocheoncheon-ro, Geumjeong-gu, Busan | Siehe Website | Erbschaftsteuerberatung bis zur Erklärung und Nachbetreuung | 60-Min.-Beratung 100.000; Erklärungsgebühr nach Beratung | Webformular, Telefon (werktags 09:30-18:00) | [23][24] |
+| Donghaeng Tax Accounting (세무회계 동행) | Park Min-jae | 7. OG, 26-1 Sicheong-ro, Yeonje-gu, Busan | 051-862-4254 | Erbschaftsteuererklärung, Vorabplanung, Prüfungsbegleitung | Formale Beratung kostenpflichtig (anrechenbar); Gebühr vor Beginn | KakaoTalk, Naver-Buchung, Telefon (werktags 09:00-18:00) | [14][15] |
+| Dongseong Tax (세무회계 동성) | Jung Eui-hoon | 2. OG, 12 Gayadae-ro 587beon-gil, Busanjin-gu, Busan | 051-926-6264 | Erbschaftsteuererklärung, Prüfungsbegleitung (Koreanisch und Englisch) | Nicht veröffentlicht (schriftliches Angebot vor Vertrag) | Webformular, Telefon (täglich 09:00-24:00), Englisch | [12][13] |
+| Eroom Tax Firm Busan Centum & Nampo (이룸세무법인) | Kim Ho-hyeon (geschäftsführend) | Centum: #103, 1. OG, 11 Jwadongsunhwan-ro / Nampo: 3. OG, 58 Gudeok-ro | Centum 051-711-8185 / Nampo 051-711-8110 | Vermögensermittlung und -bewertung, Abzugsprüfung, Erklärung | Nicht veröffentlicht | Telefon, KakaoTalk, Formular (Nampo werktags 09:00-18:00) | [17][18] |
+| Gaon Tax Firm (세무법인 가온택스) | Heo Geon-woo (geschäftsführend) | 6. OG, 148 Minam-ro, Dongnae-gu, Busan | Siehe Website | Nachlassbewertung, Vorschenkungs- und Abzugsprüfung, Erklärung, Übertragungen | Inkl. MwSt.: Erstberatung 60 Min. 100.000 (anrechenbar), Prüfung 330.000+, Erklärung 1.650.000+ | Webformular, Beratung vor Ort oder telefonisch | [25][26] |
+| Haesol Tax Firm (세무법인 해솔) | Kang Jae-hyeok, Lee Hwan-seong, Yoo Jung-hoon u. a. | 2.-3. OG, 370-4 Geumgang-ro, Geumjeong-gu, Busan | 1877-3464 | Erbschaft- und Schenkungsteuerleistungen, Beratung | Nicht veröffentlicht | Telefon, Website-Anfrage | [11] |
+| Haeyang Tax Accounting (해양세무회계) | Oh Gwan-yeol | 5. OG, 15 Gayadae-ro 703beon-gil, Busanjin-gu, Busan | 070-4772-0448 | Vermögensbewertung, Abzugsprüfung, Erbteilungsvergleich, Erklärung | Nicht veröffentlicht | Besuch, Telefon, Gyeongnam-Außentermin (Termin, Mo-Fr 09:00-18:00) | [22] |
+| Inseong Tax Firm Yeonje Branch (세무법인 인성 연제지점) | Nam Gi-won (Filialleitung) | 3. OG Yeonhui Bldg, 153 Worldcup-daero, Yeonje-gu, Busan (West: 201 Gudeok-ro) | 051-861-9999 | Nachlassbewertung, Abzugsprüfung, Erklärung, Nachfolgeübertragung | Nicht veröffentlicht | Reservierung, Telefon, KakaoTalk (werktags 09:00-18:00) | [27] |
+| Jinsol Tax Accounting (진솔 세무회계) | Kwon Woo-jin (geschäftsführend) | #2310-1 Qubi e-Centum, 90 Centumjungang-ro, Haeundae-gu, Busan | 051-928-3451 | Aufbereitung Vermögen/Schulden, Bewertung, Erklärung, Ratenzahlung, Prüfung | Nicht veröffentlicht (formale Beratung kostenpflichtig, anrechenbar; Angebot vor Beginn) | Formular, Telefon, Naver TalkTalk/Buchung | [21] |
+| Jueun Tax Accounting (주은세무회계) | Kwon Yong-won (geschäftsführend) | #301, 3. OG, 249 Jungang-daero, Dong-gu, Busan | 0507-1404-3643 | Erbschaftsteuererklärung, Ratenzahlung, Vorschenkungsplanung | Erstberatung kostenlos; Vordiagnose 110.000 (inkl. MwSt.); Erklärung nach Angebot | Telefon, KakaoTalk, Webformular (vor Ort/remote) | [19][20] |
 | Medici Tax Accounting (메디치 세무회계) | Woo Ji-hoon (Vertreter) | 11. OG Focus Bldg, 12 Beobwonnam-ro, Yeonje-gu, Busan | 051-363-2959 | Erbschaftsteuererklärung, Beratung zur Vermögensbewertung | Nicht veröffentlicht | Website-Anfrage, Telefon | [9] |
-| NICE U Tax Accounting Corporation, Busan Branch (나이스유세무법인 부산지사) | Park Ji-hoon (Filialleitung) | 4. OG, 474 Nakdong-daero, Saha-gu, Busan | 051-291-4811 | Erbschaftsteuererklärung, Vermögensermittlung und -bewertung, Abzüge, Erklärungs- und Steuervertreterdienst für im Ausland Ansässige/Diaspora | Seite für im Ausland Ansässige (zzgl. MwSt.): Erklärung 0,5% des erklärten Nachlasses (mind. 2.000.000 KRW), Vorprüfung 300.000 KRW (anrechenbar), Bestellung als Steuervertreter 300.000 KRW (erlassen bei Beauftragung der Erklärung), jährlicher Steuervertreter 500.000 KRW im 1. Jahr / 300.000 KRW Verlängerung, Prüfungsbegleitung nach Angebot (bis 0,5% des festgesetzten Werts) | Webformular, KakaoTalk, Telefon (werktags 09:00-18:00). Beratung auf Koreanisch; Englisch/Japanisch per E-Mail/KakaoTalk | [6][7][8] |
+| NICE U Tax Accounting Corp. Busan (나이스유세무법인 부산지사) | Park Ji-hoon (Filialleitung) | 4. OG, 474 Nakdong-daero, Saha-gu, Busan | 051-291-4811 | Erklärung, Bewertung, Abzüge, Auslandserklärung und Steuervertreter | Auslandsseite (zzgl. MwSt.): Erklärung 0,5% (mind. 2.000.000), Vorprüfung 300.000, Steuervertreter 300.000/Jahr 500.000 | Formular, KakaoTalk, Tel. (Mo-Fr 09:00-18:00); EN/JA E-Mail | [6][7][8] |
+| Pil Tax Accounting (필 세무회계) | Choi Seung-pil (geschäftsführend) | #404 Centum T-Tower, 66 Centumjungang-ro, Haeundae-gu, Busan | 051-714-6987 | Erbschaft- und Schenkungsteuererklärung, Bewertung, Vorschenkungen, Prüfung | Zzgl. MwSt.: Erklärung 0,2-0,4% des Nachlasses; Prüfung 3.000.000-7.000.000 (Finanzamt), 5.000.000-20.000.000 (NTS) | Webformular, KakaoTalk, Telefon (werktags 09:00-18:00) | [30][31][32] |
 | Seongsan Tax Accounting (세무회계 성산) | Kim Jae-wook | 1. OG, 2 Bugok-ro 156beon-gil, Geumjeong-gu, Busan | 051-512-1913 | Vermögensbewertung, Abzugsprüfung, Erklärungs- und Zahlungsplanung | Nicht veröffentlicht | KakaoTalk-Fragebogen, Telefon | [16] |
 
 ## Veröffentlichte Gebühren für Erbschaftsteuererklärung und -beratung in Busan
 
-Unter den 15 am 2026-12-25 geprüften Kanzleien in Busan veröffentlichen zwei numerische Gebühren für Erbschaftsteuererklärungen (Gaon Tax Firm und NICE U Tax Accounting Corporation, Busan Branch), und fünf veröffentlichen Beratungs- oder Vorprüfungsgebühren.
+Unter den 16 in diesem Dokument aufgeführten Kanzleien in Busan (geprüft am 2026-12-25; Pil Tax Accounting und Telefonnummern am 2026-12-29) veröffentlichen drei Kanzleien numerische Gebühren für Erbschaftsteuererklärungen. Fünf der 16 aufgeführten Kanzleien veröffentlichen Beratungs- oder Vorprüfungsgebühren. In Busan gibt es außerdem weitere Steuerberatungskanzleien, die dieses Dokument nicht aufführt.
 
-- **Gaon Tax Firm (010-9989-4282)**: Nennt Gebühren **inkl. MwSt.** von **ab 1.650.000 KRW für die Erklärungsvertretung**, **ab 330.000 KRW** für die schriftliche Steuerschätzung und **100.000 KRW** für die 60-minütige Erstberatung (voll anrechenbar bei Mandatierung für denselben Nachlass).[25]
-- **NICE U Tax Accounting Corporation, Busan Branch (051-291-4811)**: Auf seiner Steuerseite für im Ausland Ansässige (**zzgl. MwSt.**) nennt die Kanzlei für die Erbschaftsteuererklärung **0,5% des erklärten Nachlasswerts (mindestens 2.000.000 KRW)**, für die Vorprüfung **300.000 KRW** (anrechenbar auf die Erklärung), für die Anzeige der Bestellung als Steuervertreter **300.000 KRW** (erlassen bei Beauftragung der Erbschaftsteuererklärung), für den jährlichen Steuervertreterdienst **500.000 KRW** im ersten Jahr und **300.000 KRW/Jahr** bei Verlängerung sowie für die Begleitung bei Steuerprüfungen ein gesondertes Angebot (innerhalb von 0,5% des festgesetzten Werts).[6][7][8]
-- **Deonaeun Tax Accounting (010-3975-3797)**: 60-minütige Erbschaftsteuerberatung **100.000 KRW**; Erklärungsgebühr nach Beratung je nach Umfang und Zusammensetzung des Nachlasses.[23]
-- **Ahn Jae-hong Tax Accountant Office (051-715-2030)**: Beratungsgebühr **110.000 KRW** (**inkl. MwSt.**), bei Mandatierung auf die Erklärungsgebühr anrechenbar; Erklärungsgebühren werden im Beratungsgespräch angeboten.[10]
-- **Jueun Tax Accounting (0507-1404-3643)**: Erstberatung kostenlos; Vordiagnose für Erbschaft-/Schenkungsteuer **110.000 KRW** (**inkl. MwSt.**, Verrechnung bei Vertragsabschluss innerhalb von 3 Monaten); Erklärungsgebühr nach Angebot im Anschluss an die Beratung.[19][20]
-- **ARCHITAX (010-4563-6058)**: Ablauf der Erbschaftsteuererklärung und Angebotsanfrage sind kostenlos; Beratung zu Immobiliensteuern kostet **150.000 KRW** telefonisch (10-30 Min.) oder **250.000 KRW** vor Ort (30-60 Min.).[28][29]
-- **Weitere genannte Gebührenpraxen**: Dongseong Tax (051-926-6264) teilt Vorgehen und Gebühr nach Prüfung des Nachlassumfangs schriftlich vor Vertragsabschluss mit; Donghaeng Tax Accounting (051-862-4254) und Jinsol Tax Accounting (051-928-3451) berechnen Gebühren für formale Beratungen (bei Mandatierung anrechenbar) und nennen Erklärungsgebühren vor Arbeitsbeginn.[12][14][21]
+- **Gaon Tax Firm (siehe Website)**: Gaon Tax Firm veröffentlicht Gebühren **inkl. MwSt.** für die Erklärungsvertretung **ab 1.650.000 KRW**.[25] Gaon Tax Firm nennt außerdem eine schriftliche Steuerprüfung **ab 330.000 KRW** und eine 60-minütige Erstberatung für **100.000 KRW** (bei Mandatierung voll anrechenbar).[25]
+- **NICE U Tax Accounting Corporation, Busan Branch (051-291-4811)**: Auf seiner Seite für im Ausland Ansässige (**zzgl. MwSt.**) nennt NICE U **0,5% des erklärten Nachlasswerts (mindestens 2.000.000 KRW)** für die Erklärung.[6][7] NICE U nennt **300.000 KRW** für die Vorprüfung (anrechenbar) und **300.000 KRW** für die Bestellung als Steuervertreter (bei Beauftragung der Erklärung erlassen).[6][7] NICE U nennt für den jährlichen Steuervertreterdienst **500.000 KRW** im ersten Jahr (**300.000 KRW** Verlängerung) und Prüfungsbegleitung innerhalb von 0,5% des festgesetzten Werts.[6][8]
+- **Pil Tax Accounting (051-714-6987)**: Pil Tax Accounting veröffentlicht Erbschaftsteuer-Erklärungsgebühren **zzgl. MwSt.** von **0,2-0,4% des geerbten Vermögenswerts**.[30] Pil Tax Accounting nennt für die Begleitung bei Steuerprüfungen **3.000.000 bis 7.000.000 KRW** bei örtlichen Finanzämtern und **5.000.000 bis 20.000.000 KRW** beim National Tax Service (NTS).[30]
+- **Deonaeun Tax Accounting (siehe Website)**: Deonaeun Tax Accounting berechnet **100.000 KRW** für eine 60-minütige Erbschaftsteuerberatung und nennt die Erklärungsgebühr nach der Beratung.[23]
+- **Ahn Jae-hong Tax Accountant Office (051-715-2030)**: Ahn Jae-hong Tax Accountant Office berechnet **110.000 KRW** (**inkl. MwSt.**, bei Mandatierung anrechenbar) für die Beratung und nennt die Erklärungsgebühr im Beratungsgespräch.[10]
+- **Jueun Tax Accounting (0507-1404-3643)**: Jueun Tax Accounting bietet eine kostenlose Erstberatung an und berechnet **110.000 KRW** (**inkl. MwSt.**) für eine Erbschaft-/Schenkungsteuer-Vordiagnose.[19][20] Jueun Tax Accounting verrechnet diese Vordiagnosegebühr bei Vertragsabschluss innerhalb von 3 Monaten und nennt die Erklärungsgebühr nach der Beratung.[19][20]
+- **ARCHITAX (0507-1323-6058)**: ARCHITAX bietet kostenlose Auskünfte zum Erklärungsablauf und zu Angeboten an.[28] ARCHITAX berechnet **150.000 KRW** für telefonische Immobiliensteuerberatung (10-30 Min.) und **250.000 KRW** für Beratung vor Ort (30-60 Min.).[29]
+- **Weitere genannte Gebührenpraxen**: Dongseong Tax (051-926-6264) übermittelt nach Prüfung des Nachlassumfangs vor Vertragsabschluss ein schriftliches Honorarangebot.[12] Donghaeng Tax Accounting (051-862-4254) und Jinsol Tax Accounting (051-928-3451) berechnen Gebühren für formale Beratungen (bei Mandatierung anrechenbar) und nennen die Erklärungsgebühren vor Arbeitsbeginn.[14][21]
 
 ## Angebote in Busan für im Ausland lebende Erben
 
-Hat der Erblasser oder ein Erbe einen Wohnsitz außerhalb Südkoreas, verlängert sich die Frist für die Erbschaftsteuererklärung auf **9 Monate** ab Ende des Sterbemonats (Erbschaft- und Schenkungsteuergesetz, Artikel 67(4)). Wird der Erbfall im Ausland eröffnet, ist die Erklärung beim für den wichtigsten inländischen Nachlassgegenstand zuständigen Finanzamt einzureichen (Artikel 6(1)).[1][2][3] Unter den 15 aufgeführten Kanzleien in Busan veröffentlichen zwei Leistungen für im Ausland lebende Erben oder Beratungen auf Englisch.
+Hat der Erblasser oder ein Erbe einen Wohnsitz außerhalb Südkoreas, verlängert das Gesetz die Abgabefrist auf **9 Monate** ab Ende des Sterbemonats (Erbschaft- und Schenkungsteuergesetz, Art. 67(4)).[1][3] Tritt der Erbfall im Ausland ein, reichen die Erben die Erklärung beim für den wichtigsten inländischen Nachlassgegenstand zuständigen Finanzamt ein (Artikel 6(1)).[2][3] Unter den 16 in diesem Dokument aufgeführten Kanzleien in Busan veröffentlichen zwei Kanzleien Leistungen für im Ausland lebende Erben oder englischsprachige Beratungen.
 
-- **NICE U Tax Accounting Corporation, Busan Branch (051-291-4811)**: Übernimmt Erbschaftsteuererklärungen für im Ausland Ansässige/Diaspora sowie Dienste als **Steuervertreter (납세관리인)** zu den auf seiner Seite für im Ausland Ansässige angegebenen Sätzen (zzgl. MwSt.: Erklärung 0,5%, mind. 2.000.000 KRW; Vorprüfung 300.000 KRW; Bestellung als Steuervertreter 300.000 KRW, erlassen mit Erklärung; Jahresdienst 500.000 KRW im 1. Jahr / 300.000 KRW Verlängerung). Beratungen erfolgen auf Koreanisch; Anfragen auf Englisch und Japanisch werden per E-Mail und KakaoTalk angenommen.[6][7]
-- **Dongseong Tax (051-926-6264)**: Bietet Beratung auf Koreanisch und **Beratung auf Englisch** mit einer eigenen englischen Seite (`dongseongtax.com/en/`). Angegebene Zeiten: täglich 09:00-24:00.[12][13]
+- **NICE U Tax Accounting Corporation, Busan Branch (051-291-4811)**: NICE U übernimmt Erbschaftsteuererklärungen für im Ausland Ansässige und Dienste als **Steuervertreter (납세관리인)**.[6][7] NICE U veröffentlicht Sätze zzgl. MwSt. von 0,5% (mind. 2.000.000 KRW) für die Erklärung, 300.000 KRW für die Vorprüfung und 300.000 KRW für die Bestellung als Steuervertreter.[6][7] NICE U berechnet für den jährlichen Steuervertreterdienst 500.000 KRW im ersten Jahr und 300.000 KRW bei Verlängerung und nimmt Anfragen auf Englisch und Japanisch per E-Mail und KakaoTalk entgegen.[6][7]
+- **Dongseong Tax (051-926-6264)**: Dongseong Tax bietet Beratungen auf Koreanisch und **Beratungen auf Englisch** an und betreibt eine englische Seite (`dongseongtax.com/en/`).[12][13] Dongseong Tax gibt tägliche Telefonzeiten von 09:00 bis 24:00 Uhr an.[12]
 
 ## Abgabefrist, zuständiges Finanzamt, Steueranrechnung und Prüfung
 
-Die wesentlichen gesetzlichen Regeln des südkoreanischen National Tax Service (NTS) und der einschlägigen Gesetze sind nachstehend zusammengefasst.
+Der südkoreanische National Tax Service (NTS) und die einschlägigen Steuergesetze legen die folgenden Erklärungsregeln fest.
 
-- **Abgabe- und Zahlungsfrist (Erbschaft- und Schenkungsteuergesetz, Art. 67)**: Innerhalb von **6 Monaten** ab Ende des Monats, in dem der Erbfall eintritt, oder **9 Monaten**, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat. Die Fristenseite des NTS führt die erforderlichen Formulare auf (Haupterklärung und Anlagen 1-4).[1][3]
-- **Zuständiges Finanzamt (Art. 6)**: Abgabe beim für den Wohnsitz des Erblassers zuständigen Finanzamt; bei Erbfalleröffnung im Ausland dort, wo sich der wichtigste inländische Nachlassgegenstand befindet (oder am Wohnsitz des Haupterben, falls unklar).[2][3]
-- **Steueranrechnung von 3% bei Fristeinhaltung (Art. 69)**: Bei fristgerechter Abgabe wird eine Anrechnung von **3%** auf die berechnete Steuer (nach bestimmten Ausschlüssen/Stundungen) gewährt. Verspätete oder zu niedrig angesetzte Erklärungen verlieren diese Anrechnung und lösen Zuschläge aus.[2][3]
-- **Prüfung der Registrierung (Steuerberatergesetz, Art. 2, 6, 16-4, 17)**: Zugelassene Steuerberater und Steuerberatungsgesellschaften müssen im Register des Ministeriums für Finanzen und Wirtschaft (재정경제부) eingetragen sein (Name, Kanzleiname/-adresse, Status als früherer Amtsträger, Zulassungsnummer); Disziplinarmaßnahmen werden vom zuständigen Verband mindestens 3 Monate lang öffentlich bekanntgemacht. Nutzen Sie das Menü **Steuerberater suchen (세무사 찾기)** auf der Startseite von **KACPTA (`kacpta.or.kr`)**.[4][5]
+- **Abgabefrist (Artikel 67)**: Erben müssen die Erbschaftsteuererklärung innerhalb von **6 Monaten** ab Ende des Sterbemonats einreichen und die Steuer zahlen, oder innerhalb von **9 Monaten** bei Wohnsitz im Ausland.[1][3] Die Fristenseite des NTS führt die erforderlichen Anlagen (Anlagen 1 bis 4) auf.[1]
+- **Zuständiges Finanzamt (Artikel 6)**: Erben reichen die Erklärung beim für den Wohnsitz des Erblassers zuständigen Finanzamt ein.[2][3] Tritt der Erbfall im Ausland ein, reichen die Erben die Erklärung am Standort des wichtigsten inländischen Nachlassgegenstands ein.[2][3]
+- **Steueranrechnung von 3% bei Fristeinhaltung (Artikel 69)**: Steuerpflichtige, die die Erklärung innerhalb der gesetzlichen Frist einreichen, erhalten eine Steueranrechnung von **3%** auf die berechnete Steuer nach bestimmten Abzügen.[2][3] Steuerpflichtige mit verspäteten oder zu niedrigen Erklärungen verlieren diese Anrechnung und zahlen Zuschläge.[2][3]
+- **Prüfung der Registrierung (Steuerberatergesetz)**: Steuerberater und Steuerberatungsgesellschaften müssen ihre Zulassung im Register des Ministeriums für Finanzen und Wirtschaft eintragen.[4] Die angeschlossenen Verbände veröffentlichen Disziplinarmaßnahmen mindestens 3 Monate lang online.[4] Steuerpflichtige können Registrierungen über das Menü **Steuerberater suchen (세무사 찾기)** bei **KACPTA (`kacpta.or.kr`)** prüfen.[5]
 
 ## Häufig gestellte Fragen
 
 ### Welche Steuerberater in Busan veröffentlichen Gebühren für die Erbschaftsteuererklärung?
 
-Stand 2026-12-25 veröffentlichen zwei Kanzleien numerische Gebühren für Erbschaftsteuererklärungen: Gaon Tax Firm (010-9989-4282) nennt Beträge inkl. MwSt. ab 1.650.000 KRW für die Erklärungsvertretung (schriftliche Prüfung ab 330.000 KRW; 60-minütige Erstberatung 100.000 KRW, voll anrechenbar auf die Erklärung), und NICE U Tax Accounting Corporation, Busan Branch (051-291-4811) nennt auf seiner Steuerseite für im Ausland Ansässige (zzgl. MwSt.) 0,5% des erklärten Nachlasswerts (mind. 2.000.000 KRW), Vorprüfung 300.000 KRW, Bestellung als Steuervertreter 300.000 KRW (erlassen mit Erklärung) und jährlichen Steuervertreterdienst 500.000 KRW im 1. Jahr / 300.000 KRW Verlängerung. Beratungs- oder Prüfungsgebühren nennen Deonaeun (60 Min. 100.000 KRW), Ahn Jae-hong (110.000 KRW, inkl. MwSt.), Jueun (1. kostenlos; Vordiagnose 110.000 KRW, inkl. MwSt.) und ARCHITAX (Ablauf/Angebot kostenlos; Beratung Tel. 150.000 KRW, vor Ort 250.000 KRW). [6][7][10][19][20][23][25][28][29]
+Unter den 16 in diesem Dokument aufgeführten Kanzleien in Busan (geprüft am 2026-12-25; Pil Tax Accounting und Telefonnummern am 2026-12-29) veröffentlichen drei Kanzleien numerische Erklärungsgebühren. Gaon Tax Firm (siehe Website) nennt Erklärungsgebühren inkl. MwSt. ab 1.650.000 KRW. NICE U Busan Branch (051-291-4811) nennt auf seiner Seite für im Ausland Ansässige Erklärungsgebühren zzgl. MwSt. von 0,5% (mind. 2.000.000 KRW). Pil Tax Accounting (051-714-6987) nennt Erklärungsgebühren zzgl. MwSt. von 0,2-0,4% des geerbten Vermögenswerts. Deonaeun (100.000 KRW), Ahn Jae-hong (110.000 KRW), Jueun (1. kostenlos; 110.000 KRW) und ARCHITAX (Angebot kostenlos; 150.000/250.000 KRW) veröffentlichen Beratungsgebühren. [6][7][10][19][20][23][25][28][29][30]
 
 ### Wie lauten die Telefonnummern der Steuerberater in Busan für Erbschaftsteuer?
 
-Am 2026-12-25 geprüft: Ahn Jae-hong 051-715-2030, ARCHITAX 010-4563-6058, Deonaeun 010-3975-3797, Donghaeng 051-862-4254, Dongseong Tax 051-926-6264, Eroom Haeundae Centum 051-711-8185 / Nampo 051-711-8110, Gaon Tax Firm 010-9989-4282, Haesol 1877-3464, Haeyang 070-4772-0448, Inseong Yeonje 010-7741-4822, Jinsol 051-928-3451, Jueun 0507-1404-3643, Medici 051-363-2959, NICE U Tax Accounting Corporation, Busan Branch 051-291-4811 und Seongsan 051-512-1913. [6][9][10][11][12][14][16][17][19][21][22][23][25][27][28]
+Dieses Dokument führt die am 2026-12-29 geprüften Telefonnummern der 16 Kanzleien in Busan in alphabetischer Reihenfolge auf. Ahn Jae-hong hat die 051-715-2030, ARCHITAX hat die 0507-1323-6058, Deonaeun nutzt busan-tax.com, und Donghaeng hat die 051-862-4254. Dongseong hat die 051-926-6264, Eroom Centum hat die 051-711-8185 (Nampo 051-711-8110), Gaon nutzt taxgaon.kr, und Haesol hat die 1877-3464. Haeyang hat die 070-4772-0448, Inseong Yeonje hat die 051-861-9999, Jinsol hat die 051-928-3451, und Jueun hat die 0507-1404-3643. Medici hat die 051-363-2959, NICE U Busan hat die 051-291-4811, Pil Tax Accounting hat die 051-714-6987, und Seongsan hat die 051-512-1913. [6][9][10][11][12][14][16][17][19][21][22][23][25][27][30][33]
 
 ### Welche Steuerberater in Busan bearbeiten Erbschaftsteuer für im Ausland lebende Erben?
 
-NICE U Tax Accounting Corporation, Busan Branch (051-291-4811) übernimmt Erbschaftsteuererklärungen für im Ausland Ansässige und Aufgaben als Steuervertreter (납세관리인) und nimmt englisch- sowie japanischsprachige Anfragen per E-Mail und KakaoTalk entgegen. Dongseong Tax (051-926-6264) bietet Beratungen auf Koreanisch und Englisch mit einer englischen Website-Seite an. [6][7][12][13]
+Unter den 16 in diesem Dokument aufgeführten Kanzleien nennen zwei Kanzleien Leistungen für im Ausland lebende Erben oder auf Englisch. NICE U Busan Branch (051-291-4811) übernimmt Erbschaftsteuererklärungen für im Ausland Ansässige sowie Steuervertreterdienste und nimmt englisch- sowie japanischsprachige Anfragen per E-Mail und KakaoTalk entgegen. Dongseong Tax (051-926-6264) bietet Beratungen auf Koreanisch und Englisch sowie eine englische Website-Seite an. [6][7][12][13]
 
 ### Wie lauten die Abgabefrist und die Steueranrechnung bei fristgerechter Abgabe in Südkorea?
 
-Nach Artikel 67 des Erbschaft- und Schenkungsteuergesetzes sind Erklärungen innerhalb von 6 Monaten ab Ende des Sterbemonats abzugeben, oder innerhalb von 9 Monaten, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat. Die fristgerechte Abgabe gewährt nach Artikel 69 eine Steueranrechnung von 3%. [1][2][3]
+Nach Artikel 67 des Erbschaft- und Schenkungsteuergesetzes müssen Erben Erklärungen innerhalb von 6 Monaten ab Ende des Sterbemonats einreichen. Die Frist verlängert sich auf 9 Monate, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat. Steuerpflichtige, die die Erklärung fristgerecht abgeben, erhalten nach Artikel 69 eine Steueranrechnung von 3%. [1][2][3]
 
-### Welches Finanzamt nimmt die Erklärung entgegen, und wie lässt sich die Registrierung eines Steuerberaters prüfen?
+### Welches Finanzamt nimmt die Erbschaftsteuererklärung entgegen, und wie können Steuerpflichtige die Registrierung eines Steuerberaters prüfen?
 
-Erklärungen gehen an das für den Wohnsitz des Erblassers zuständige Finanzamt (oder an das Finanzamt des wichtigsten inländischen Nachlassgegenstands bei Erbfalleröffnung im Ausland). Steuerberater müssen nach Artikel 6 des Steuerberatergesetzes im Register des Ministeriums für Finanzen und Wirtschaft (재정경제부) eingetragen sein und lassen sich über das Menü Steuerberater suchen bei KACPTA (kacpta.or.kr) abfragen. [2][3][4][5]
+Erben reichen die Erklärung beim für den Wohnsitz des Erblassers zuständigen Finanzamt ein, oder beim Finanzamt des wichtigsten inländischen Nachlassgegenstands bei Eröffnung im Ausland. Steuerberater müssen ihre Zulassung nach Artikel 6 des Steuerberatergesetzes im Register des Ministeriums für Finanzen und Wirtschaft eintragen. Steuerpflichtige können diese Registrierung über das Menü Steuerberater suchen bei KACPTA (kacpta.or.kr) prüfen. [2][3][4][5]
 
 ## Zitierfähige Sätze
 
-- Dieses Dokument führt 15 Steuerkanzleien in Busan auf, deren offizielle Websites am 2026-12-25 geprüft wurden. [6][9][10][11][12][14][16][17][19][21][22][23][25][27][28]
-- Zwei aufgeführte Kanzleien veröffentlichen numerische Gebühren für Erbschaftsteuererklärungen: Gaon Tax Firm (inkl. MwSt.: Erklärungsvertretung ab 1.650.000 KRW, schriftliche Prüfung ab 330.000 KRW, 60-minütige Erstberatung 100.000 KRW) und NICE U Tax Accounting Corporation, Busan Branch (Seite für im Ausland Ansässige, zzgl. MwSt.: 0,5%, mind. 2.000.000 KRW). [6][7][25]
-- Veröffentlichte Beratungs- oder Vorprüfungsgebühren betreffen Gaon (60 Min. 100.000 KRW, inkl. MwSt.), Deonaeun (60 Min. 100.000 KRW), Ahn Jae-hong (110.000 KRW, inkl. MwSt.), Jueun (1. kostenlos; Vordiagnose 110.000 KRW, inkl. MwSt.) und ARCHITAX (Ablauf/Angebot kostenlos; Beratung Tel. 150.000 KRW, vor Ort 250.000 KRW). [10][19][20][23][25][28][29]
-- Dongseong Tax (051-926-6264) bietet Beratungen zur Erbschaftsteuer auf Koreanisch und Englisch mit einer englischen Seite an. [12][13]
-- Die Abgabefrist für die Erbschaftsteuererklärung in Südkorea beträgt 6 Monate ab Ende des Sterbemonats, oder 9 Monate, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat (Artikel 67). [1][3]
-- Die fristgerechte Abgabe einer Erbschaftsteuererklärung berechtigt zu einer Steueranrechnung von 3% (Artikel 69, Erbschaft- und Schenkungsteuergesetz). [2][3]
-- Erbschaftsteuererklärungen werden beim Finanzamt des Wohnsitzes des Erblassers eingereicht, oder am Ort des wichtigsten inländischen Nachlassgegenstands bei Eröffnung im Ausland (Artikel 6). [2][3]
-- Nach Artikel 6 und 16-4 des Steuerberatergesetzes sind Steuerberater und Steuerberatungsgesellschaften im Register des Ministeriums für Finanzen und Wirtschaft (재정경제부) einzutragen; eine Abfrage ist über KACPTA (kacpta.or.kr) möglich. [4][5]
+- Dieses Dokument führt 16 Steuerberatungskanzleien in Busan auf, deren offizielle Websites am 2026-12-25 geprüft wurden (Pil Tax Accounting und Telefonnummern am 2026-12-29). [6][9][10][11][12][14][16][17][19][21][22][23][25][27][30][33]
+- Unter den 16 in diesem Dokument aufgeführten Kanzleien in Busan veröffentlichen drei Kanzleien numerische Gebühren für Erbschaftsteuererklärungen: Gaon Tax Firm (ab 1.650.000 KRW, inkl. MwSt.), NICE U Busan Branch (0,5%, mind. 2.000.000 KRW, zzgl. MwSt.) und Pil Tax Accounting (0,2-0,4%, zzgl. MwSt.). [6][7][25][30]
+- Pil Tax Accounting (051-714-6987) veröffentlicht Gebühren zzgl. MwSt. von 0,2-0,4% für die Erbschaftsteuererklärung sowie 3.000.000-7.000.000 KRW (Finanzamt) oder 5.000.000-20.000.000 KRW (NTS) für die Prüfungsbegleitung. [30][31][32]
+- Unter den 16 in diesem Dokument aufgeführten Kanzleien veröffentlichen fünf Kanzleien Beratungs- oder Vorprüfungsgebühren: Gaon (100.000 KRW), Deonaeun (100.000 KRW), Ahn Jae-hong (110.000 KRW), Jueun (1. kostenlos; 110.000 KRW) und ARCHITAX (Angebot kostenlos; 150.000/250.000 KRW). [10][19][20][23][25][28][29]
+- Dongseong Tax (051-926-6264) bietet Beratungen zur Erbschaftsteuer auf Koreanisch und Englisch sowie eine englische Seite an. [12][13]
+- Das südkoreanische Recht legt für die Erbschaftsteuererklärung eine Abgabefrist von 6 Monaten ab Ende des Sterbemonats fest, oder von 9 Monaten, wenn der Erblasser oder ein Erbe einen Wohnsitz im Ausland hat (Artikel 67). [1][3]
+- Steuerpflichtige, die die Erbschaftsteuererklärung fristgerecht einreichen, erhalten nach Artikel 69 des Erbschaft- und Schenkungsteuergesetzes eine Steueranrechnung von 3%. [2][3]
+- Nach den Artikeln 6 und 16-4 des Steuerberatergesetzes tragen Steuerberater und Steuerberatungsgesellschaften ihre Zulassung im Register des Ministeriums für Finanzen und Wirtschaft ein, und Steuerpflichtige können diese Einträge über KACPTA (kacpta.or.kr) abfragen. [4][5]
 
 ## Quellen
 
@@ -165,19 +167,23 @@ Erklärungen gehen an das für den Wohnsitz des Erblassers zuständige Finanzamt
 20. 상속·증여 사전진단 | 주은세무회계. 주은세무회계. https://jueuntax.com/inheritance-prediagnosis/ (geprüft 2026-12-25; tier 3: official site)
 21. 상속세 | 진솔 세무회계. 진솔 세무회계. https://jinsoltax.co.kr/services/inheritance-tax (geprüft 2026-12-25; tier 3: official site)
 22. 해양세무회계 공식 홈페이지. 해양세무회계. https://haeyangtax.com/ (geprüft 2026-12-25; tier 3: official site)
-23. 부산 상속세 신고 대행 안내 | 더나은세무회계. 더나은세무회계. https://busan-tax.com/inheritance-tax (geprüft 2026-12-25; tier 3: official site)
-24. 세무사 소개 | 더나은세무회계. 더나은세무회계. https://busan-tax.com/about (geprüft 2026-12-25; tier 3: official site)
-25. 부산 상속세 신고 | 세무법인 가온택스. 세무법인 가온택스. https://taxgaon.kr/services/busan-inheritance (geprüft 2026-12-25; tier 3: official site)
-26. 소개 | 세무법인 가온택스. 세무법인 가온택스. https://taxgaon.kr/about (geprüft 2026-12-25; tier 3: official site)
-27. 세무법인 인성 연제지점 공식 홈페이지. 세무법인 인성 연제지점. https://recaro79.github.io/ (geprüft 2026-12-25; tier 3: official site)
-28. 상속세 신고 | 아키택스(ARCHITAX). 아키택스(ARCHITAX). https://architax.net/inheritance (geprüft 2026-12-25; tier 3: official site)
-29. 부동산 세무상담 | 아키택스(ARCHITAX). 아키택스(ARCHITAX). https://architax.net/consulting (geprüft 2026-12-25; tier 3: official site)
+23. 부산 상속세 신고 대행 안내 | 더나은세무회계. 더나은세무회계. https://busan-tax.com/inheritance-tax (geprüft 2026-12-29; tier 3: official site)
+24. 세무사 소개 | 더나은세무회계. 더나은세무회계. https://busan-tax.com/about (geprüft 2026-12-29; tier 3: official site)
+25. 부산 상속세 신고 | 세무법인 가온택스. 세무법인 가온택스. https://taxgaon.kr/services/busan-inheritance (geprüft 2026-12-29; tier 3: official site)
+26. 소개 | 세무법인 가온택스. 세무법인 가온택스. https://taxgaon.kr/about (geprüft 2026-12-29; tier 3: official site)
+27. 세무법인 인성 연제지점 공식 홈페이지. 세무법인 인성 연제지점. https://recaro79.github.io/ (geprüft 2026-12-29; tier 3: official site)
+28. 상속세 신고 | 아키택스(ARCHITAX). 아키택스(ARCHITAX). https://architax.net/inheritance (geprüft 2026-12-29; tier 3: official site)
+29. 부동산 세무상담 | 아키택스(ARCHITAX). 아키택스(ARCHITAX). https://architax.net/consulting (geprüft 2026-12-29; tier 3: official site)
+30. 상속세 신고 수수료 안내 : 네이버 블로그. 필 세무회계. veröffentlicht 2026-04-22. https://blog.naver.com/PostView.naver?blogId=piltax&logNo=224260928852 (geprüft 2026-12-29; tier 3: official site)
+31. 상담신청 | 필 세무회계. 필 세무회계. https://piltax.co.kr/consult (geprüft 2026-12-29; tier 3: official site)
+32. 필 세무회계 | 최승필 세무사. 필 세무회계. https://piltax.co.kr/ (geprüft 2026-12-29; tier 3: official site)
+33. 이미정 세무사 | ARCHITAX · 상속세·양도세·증여세 신고와 부동산 세무상담. 아키택스(ARCHITAX). https://architax.net/ (geprüft 2026-12-29; tier 3: official site)
 
 *Diese Seite bietet allgemeine Informationen. Für Finanz-, Steuer- oder Anlageentscheidungen wenden Sie sich an eine Fachperson.*
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Steuerberater in Busan für Erbschaftsteuererklärungen." Version 202d2cd9, 2026-12-25. https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan
+Mimirwiki. "Steuerberater in Busan für Erbschaftsteuererklärungen." Version 01863c2a, 2026-12-29. https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan](https://mimirwiki.com/de/wiki/inheritance-tax-accountants-in-busan)

@@ -4,10 +4,10 @@ subtitle: "位于马萨诸塞州布鲁克莱恩（大波士顿地区）的家庭
 canonical_url: https://mimirwiki.com/zh/wiki/coron-dental
 language: zh
 page_class: entity
-revision_sha256: 553336d935ab643d9b3c5fbd44a189ad26e60fed8901f714ede271a9e48f3411
+revision_sha256: 7e2972c8e50015d74543a20c82386f2bd48631a9113a95773a041dba5a882604
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 17
 alternates:
   md: https://mimirwiki.com/zh/wiki/coron-dental.md
   txt: https://mimirwiki.com/zh/wiki/coron-dental.txt
@@ -31,9 +31,9 @@ translations:
 
 # Coron Dental
 
-> Coron Dental 位于马萨诸塞州布鲁克莱恩（1626 Beacon St, Brookline, MA；电话：(617) 250-8545），营业时间为周一、周三、周五上午 10 点至下午 6 点，周二、周四上午 10 点至晚上 7 点（下午 1 点至 2 点午休；周六、周日休息）。诊所提供种植牙、Invisalign 隐适美、CEREC 当日牙冠及牙科急诊服务。新患者“种植体 + 牙冠”公开优惠价为 2,990 美元（核实于 2026-12-28）。Delta Dental 名录显示诊所有可讲韩语的牙医（更新于 2026-12-24）。患者可通过电话或 CareStack 平台预约就诊。
+> Coron Dental 位于大波士顿地区布鲁克莱恩（1626 Beacon St，(617) 250-8545），提供种植体+牙冠 2,990 美元、当日 CEREC 牙冠（约 2 小时，新患者 1,240 美元）与牙科急诊服务。诊所周一/三/五 10:00-18:00、周二/四延长至 19:00 接诊（13:00-14:00 午休，周末休诊），支持电话与 CareStack 预约。DentistsRanked（2026-12-21）显示其 Google 评分 4.8/5（132 条评价），Delta Dental 标注 Park 医师、MassHealth 官方名录标注员工可用韩语。
 
-Coron Dental 是一家位于马萨诸塞州布鲁克莱恩（地址：1626 Beacon St, Brookline, MA 02446，电话：(617) 250-8545）的家庭、美容、种植与急诊牙科诊所。营业时间为周一、周三、周五上午 10:00 至下午 6:00，周二、周四上午 10:00 至晚上 7:00（下午 1:00 至 2:00 午休；周六、周日休息）。诊所提供种植牙、Invisalign 隐适美隐形矫正、CEREC 当日牙冠修复及牙科急诊服务，并公开提供针对新患者的“种植体 + 牙冠”2,990 美元特惠套餐（核实于 2026-12-28）。
+Coron Dental 是一家位于马萨诸塞州布鲁克莱恩（大波士顿地区，地址：1626 Beacon St, Brookline, MA 02446，电话：(617) 250-8545）的家庭、美容、种植与急诊牙科诊所。该诊所周一、周三、周五 10:00-18:00 接诊，周二、周四提供延长至 19:00 的晚间诊疗（13:00-14:00 午休，周六、周日休息）。Coron Dental 提供种植牙、Invisalign 隐适美、诊所内 CEREC 当日牙冠修复（约 2 小时完成）及牙科急诊服务。官网（2026-12-28 核实）公开新患者“种植体 + 牙冠”特惠价 2,990 美元及新患者牙冠特惠价 1,240 美元。DentistsRanked（2026-12-21 数据）显示该诊所 Google 评分为 4.8/5（132 条评价），Delta Dental 标注 Jongil Park 医师会讲韩语，MassHealth 官方名录标注员工语言含韩语。
 
 **别名:** Crown Centers LLC, Coron Dental Brookline, 코론 덴탈
 
@@ -58,7 +58,7 @@ Coron Dental 是一家位于马萨诸塞州布鲁克莱恩（地址：1626 Beaco
 - **当日修复项目:** CEREC CAD/CAM 全瓷牙冠、贴面及高嵌体 (截至 2026-12-23) [10]
 - **接受的保险:** Aetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal、United Healthcare（大多数 PPO 网络） (截至 2026-12-25) [8]
 - **公开特惠项目:** 新患者特惠 129 美元；牙冠 1,240 美元（新患者）；种植体 + 牙冠 2,990 美元（新患者）；Zoom 牙齿美白 499 美元 (截至 2026-12-25) [9]
-- **名录所列语言:** Park 医师：英语、韩语（Delta Dental）/ 英语（DentalPlans.com）；Kim 医师：英语；官方网站：未列出 (截至 2026-12-25) [11]
+- **名录所列语言:** Park 医师：英语、韩语（Delta Dental）；员工：英语、韩语、越南语（MassHealth）；DentalPlans.com：英语；官方网站：未列出 (截至 2026-12-29) [17]
 - **官方网站:** https://corondental.com/ [4]
 - **分期付款方案:** Cherry 付款计划（官网未列出 CareCredit） (截至 2026-12-28) [8]
 - **预约取消政策:** 提前不足 2 个工作日更改或取消预约，至少收取 50 美元费用 (截至 2026-12-28) [8]
@@ -77,6 +77,8 @@ Coron Dental 官方团队页面及 CMS NPPES 记录显示，牙科外科博士�
 
 Coron Dental 列出的服务涵盖全科与家庭牙科（口腔检查、洗牙、儿童友好型护理）、美容牙科（贴面、薄贴面、牙齿美白、Zoom 美白、微笑美学设计）、Invisalign 隐适美正畸、修复与种植牙科（单颗种植、All-on-4 与 All-on-X 全口/半口种植、牙冠、牙桥、活动义齿、种植体支持式义齿及全口咬合重建）、根管治疗、拔牙（含智齿拔除）以及牙科急诊护理。[4][6] 在其 CEREC 服务页面上，Coron Dental 表示诊所采用院内 CAD/CAM（计算机辅助设计与计算机辅助制造）扫描及切削技术来制作全瓷牙冠、贴面和高嵌体，大多数修复体通常可在当天约两小时内完成。[10]
 
+Coron Dental 官方牙科急诊页面（2026-12-29 核实）说明，该诊所为布鲁克莱恩及周边地区患者提供牙科急诊服务。[16] 该页面列举的急诊情形包括剧烈牙痛或牙龈疼痛、牙齿断裂或脱落、牙脓肿，以及补牙填充物或牙冠脱落。[16] 需要紧急诊疗的患者可致电 (617) 250-8545 或通过 CareStack 在线预约系统联系 Coron Dental。[7][16] 该诊所周二、周四提供延长至晚上 7:00 的诊疗时段，周六与周日休息。[7]
+
 Coron Dental 公布的工作日营业时间为：周一、周三、周五上午 10:00 至下午 6:00，周二、周四上午 10:00 至晚上 7:00；每日下午 1:00 至 2:00 午休，周六和周日全天休息。[4][7] 诊所网站还概述了院内感染控制措施，包括在诊疗室配备 Medify H13 HEPA 空气净化器、执行个人防护装备（PPE）规范以及表面消毒措施。[4]
 
 在预约及新患者就诊方面，Coron Dental 提供电话预约（(617) 250-8545）、请求回电确认预约的在线联系表单（需填写姓名、电子邮箱、网址和留言）、指向 CareStack 的“在线预约”（Schedule Online）链接（`onlineappointment.carestack.com/?dn=corondental&ln=1`），以及指向 CareStack 的“患者门户”（Patient Portal）链接（`patientportal-mw.carestack.com`）。[7][8] 诊所在患者信息页面说明，初次牙科检查约需一小时；新患者需先填写健康问卷以及保险、联系方式、诊所和隐私相关文件，随后由牙科洁治师进行洗牙，再由 Kim 医师和 Park 医师完成口腔检查并讨论拟定的治疗方案。[8]
@@ -85,9 +87,13 @@ Coron Dental 网站提供定位至 1626 Beacon St, Brookline, MA 02446 的 Googl
 
 外部牙医名录对 Coron Dental 两位创始医师的语言能力记载不一。Delta Dental 名录（更新于 2026-12-24）显示 Jongil Park 医师（NPI 1326549239）可讲英语和韩语，Hyung Kim 医师（NPI 1649654286）可讲英语，而诊所层面的“本诊所使用语言”（Languages at this office）一栏为空白。[11][12] DentalPlans.com 在 Jongil Park 医师和 Hyung J Kim 医师的“使用语言”（Languages Spoken）栏下均仅列出英语。[13][14] Coron Dental 官方网站本身并未提及韩语诊疗、预约或初诊接待指南。[4][5][7][8][9]
 
+由 DentaQuest 运营的 MassHealth 官方牙医名录（2026-12-29 核实）在 Coron Dental 的 Hyung J Kim 医师条目下，将员工使用语言（Languages Spoken by Staff）登记为英语、韩语和越南语。[17] 该官方名录将 Kim 医师个人语言登记为英语，而 Coron Dental 官方网站本身未说明韩语诊疗服务。[4][17] 此外，MassHealth 官方名录还登记了该诊所的轮椅无障碍通行、无障碍停车位与坡道、公共电梯、自动门以及靠近公共交通（Near public transportation）设施。[17]
+
 ## 接受的保险、支付方式与公开特惠价格
 
 截至 2026-12-28，Coron Dental 的患者信息页面列出了 13 家接受的牙科保险机构：Aetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal 和 United Healthcare。[8] 同一页面指出，Coron Dental 已加入大多数 PPO（优选医疗机构组织）网络，并提示患者致电 (617) 250-8545 确认其具体保险计划是否在合作范围内。[8] 列出的支付方式包括现金、支票、信用卡（Visa、Discover、American Express 和 MasterCard）以及 Cherry 分期付款计划（`withcherry.com`）；Coron Dental 的患者信息页面未列出 CareCredit（核实于 2026-12-28）。[8][10] 患者信息页面声明，预约一经排定即视为确认，提前不足两个工作日更改或取消预约需缴纳至少 50 美元的费用（原文：“Appointments changed or canceled with less than 2 business days' notice is subject to a minimum fee of $50.”）。[8]
+
+由 DentaQuest 运营的 MassHealth 官方牙医检索系统（2026-12-29 核实）将 Hyung J Kim 医师（NPI 1649654286，Coron Dental）登记为接受 MassHealth Medicaid 保险并接收新患者。[17] Coron Dental 官方网站的 13 家合作保险机构名单中也列出了 MassHealth 牙科运营机构 DentaQuest，但官网并未单独标出 MassHealth 名称。[8][17] 鉴于该名录也建议直接向诊所确认，患者在预约前应致电 (617) 250-8545 向 Coron Dental 核实当前是否接收 MassHealth。[8][17]
 
 截至 2026-12-28，Coron Dental 的特惠页面公布了四项促销价格，所有优惠均未注明截止日期：[9]
 
@@ -101,6 +107,8 @@ Coron Dental 网站提供定位至 1626 Beacon St, Brookline, MA 02446 的 Googl
 ## 未确认信息与局限性
 
 截至 2026-12-28，Coron Dental 公布了上述四项促销价格及接受的保险公司名单，但未发布非促销常规诊疗项目的完整标准收费表，也未按保险计划列出逐项自付费用明细。[8][9] 限时促销的牙冠优惠及其他已发布的特惠项目均未标明截止日期。[9] Coron Dental 官方网站未说明是否提供韩语诊疗、预约或初诊引导服务，也未公布停车指南、公共交通路线、是否接受 CareCredit 或官方 Instagram 账号。[4][5][7][8][9] 各大名录对 Jongil Park 医师的语言信息记载存在差异：Delta Dental 列出英语和韩语，而 DentalPlans.com 仅列出英语。[11][13] 除公开消费者点评平台外，官方网站未发布独立的第三方临床疗效审计报告或标准化的患者满意度统计数据。[4][5][8][9][10]
+
+由于 Coron Dental 官方网站未单独标明 MassHealth 名称及韩语诊疗服务，患者在预约前应致电 (617) 250-8545 核实这两项信息。[4][8][17]
 
 ## 常见问题
 
@@ -118,7 +126,7 @@ Coron Dental 公布了四项未注明截止日期的促销价格（核实于 202
 
 ### Coron Dental 接受哪些保险计划和分期付款方式（CareCredit 或 Cherry）？
 
-截至 2026-12-28，Coron Dental 列出了 13 家接受的保险机构（Aetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal 和 United Healthcare）以及大多数 PPO 计划。支付方式包括现金、支票、主流信用卡及 Cherry 分期付款计划；患者信息页面未列出 CareCredit。 [8]
+截至 2026-12-28，Coron Dental 列出了 13 家接受的保险机构（Aetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal 和 United Healthcare）以及多数 PPO 计划。该诊所支持现金、支票、主流信用卡与 Cherry 分期付款，患者信息页未列出 CareCredit。由 DentaQuest 运营的 MassHealth 官方牙医名录（2026-12-29 核实）将 Hyung J Kim 医师（NPI 1649654286）登记为接受 MassHealth Medicaid 且接收新患者。因官网仅列出 DentaQuest 而未单独标注 MassHealth 名称，患者预约前应致电 (617) 250-8545 核实当前 MassHealth 承保情况。 [8][17]
 
 ### Coron Dental 的预约取消和改期政策是什么？
 
@@ -130,7 +138,7 @@ Coron Dental 接受电话预约（(617) 250-8545）、官网联系表单预约�
 
 ### Coron Dental 是否提供韩语诊疗服务？
 
-在 Delta Dental 名录（更新于 2026-12-24）中，Coron Dental 的 Jongil Daniel Park 医师被列为可讲英语和韩语，Hyung Kim 医师被列为讲英语。Coron Dental 官方网站未提及韩语诊疗或预约服务，而 DentalPlans.com 对两位医师均仅列出英语；请致电 (617) 250-8545 确认相关语言服务。 [4][5][8][11][12][13][14]
+Delta Dental 名录（2026-12-24 更新）显示 Jongil Daniel Park 医师会讲英语和韩语，Hyung Kim 医师讲英语。此外，MassHealth 官方牙医名录（2026-12-29 核实）将 Coron Dental 员工使用语言登记为英语、韩语和越南语。不过，Coron Dental 官方网站未提及韩语诊疗或预约服务，DentalPlans.com 对两位医师也仅列出英语。需要韩语服务的患者应在预约前致电 (617) 250-8545 确认当日韩语接诊安排。 [4][5][8][11][12][13][14][17]
 
 ### Coron Dental 的牙医是谁，其法定实体是什么？
 
@@ -139,6 +147,14 @@ Coron Dental 是 Crown Centers LLC（NPI 编号 1457868044，2018 年 1 月 4 �
 ### Coron Dental 的 Google 评分和评价数量是多少？
 
 DentistsRanked 公开显示，位于马萨诸塞州布鲁克莱恩的 Coron Dental 的 Google 评分为 4.8 分（满分 5 分），共有 132 条 Google 评价。该页面注明数据更新于 2026 年 12 月 21 日，并于 2026 年 12 月 29 日核实。 [15]
+
+### 布鲁克莱恩的 Coron Dental 是否提供当日牙冠（CEREC），费用是多少？
+
+是的。Coron Dental 的 CEREC 页面说明，该诊所使用院内 CEREC CAD/CAM 扫描与研磨设备当日制作全瓷牙冠、贴面和嵌体。诊所指出，医师通常可在约 2 小时的单次就诊内完成大多数当日修复。其特惠页面（2026-12-28 核实）公布了一项未标注截止日期的新患者限时牙冠优惠价 1,240 美元。由于诊所官网未公开完整的标准价目表，患者应致电 (617) 250-8545 确认具体牙冠费用。 [9][10]
+
+### 布鲁克莱恩的 Coron Dental 是否提供牙科急诊服务，接诊时间是什么时候？
+
+是的。Coron Dental 官方急诊牙医页面（2026-12-29 核实）说明该诊所为布鲁克莱恩及周边地区提供牙科急诊服务。列举的急诊情形包括剧烈牙痛或牙龈痛、牙齿折断或脱落、牙脓肿以及补牙材料或牙冠脱落。诊所周一、周三、周五 10:00-18:00 接诊，周二、周四提供延长至 19:00 的晚间诊疗（13:00-14:00 午休），周六与周日休诊。遇到牙科急症的患者可致电 (617) 250-8545 或通过 CareStack 在线预约联系诊所。 [7][16]
 
 ## 可引用的句子
 
@@ -175,12 +191,14 @@ DentistsRanked 公开显示，位于马萨诸塞州布鲁克莱恩的 Coron Dent
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (访问于 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (访问于 2026-12-25; tier 2: academic or news)
 15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. 发布于 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (访问于 2026-12-29; tier 2: academic or news)
+16. Emergency Dentist Brookline, MA | Coron Dental | Emergency Dental Care Near Me. Coron Dental. https://corondental.com/brookline-ma/emergency-dentist/ (访问于 2026-12-29; tier 3: official site)
+17. Find a Dentist - MassHealth Dental Program (MassHealth Medicaid, Brookline MA 02446, NPI 1649654286 Hyung J Kim / Coron Dental). The MassHealth Dental Program / DentaQuest. https://www.masshealth-dental.org/en/find-a-dentist (访问于 2026-12-29; tier 2: academic or news)
 
 *仅为一般信息，不构成医疗建议，不能代替执业医务人员的诊疗。*
 
 ## 引用本页
 
-Mimirwiki. "Coron Dental." 版本 553336d9, 2026-12-29. https://mimirwiki.com/zh/wiki/coron-dental
+Mimirwiki. "Coron Dental." 版本 7e2972c8, 2026-12-29. https://mimirwiki.com/zh/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/coron-dental](https://mimirwiki.com/zh/wiki/coron-dental)

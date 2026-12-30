@@ -4,10 +4,10 @@ subtitle: "Studio dentistico per famiglie, odontoiatria estetica, implantologia 
 canonical_url: https://mimirwiki.com/it/wiki/coron-dental
 language: it
 page_class: entity
-revision_sha256: 282a1ff0ffb38d4c4047b43c38e6ede80748bc327b165210dccf51f9edc6bf5a
+revision_sha256: 1f76ba8b4dbc3e8c0e40b6056b05d59dc5bc23ad9f968b3d8b81860cfa56ff6e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 17
 alternates:
   md: https://mimirwiki.com/it/wiki/coron-dental.md
   txt: https://mimirwiki.com/it/wiki/coron-dental.txt
@@ -31,9 +31,9 @@ translations:
 
 # Coron Dental
 
-> Coron Dental (1626 Beacon St, Brookline, MA; (617) 250-8545) è aperto lun/mer/ven 10:00-18:00 e mar/gio 10:00-19:00 (pausa pranzo 13:00-14:00; chiuso sab-dom). Servizi: impianti, Invisalign, corone CEREC in giornata, cure d'urgenza. Offerta Impianto + Corona per nuovi pazienti: $2.990 (verificato il 2026-12-28). Un dentista di lingua coreana è indicato su Delta Dental (2026-12-24). Prenotazioni telefoniche o tramite CareStack.
+> Coron Dental (Brookline, area di Boston; (617) 250-8545) offre impianti, corone CEREC in giornata (circa 2 ore) e cure d'urgenza. Lo studio pubblica offerte nuovi pazienti di $2,990 (Impianto + Corona) e $1,240 (corone), con orario esteso mar/gio fino alle 19:00. DentistsRanked (2026-12-21) riporta 4,8/5 su Google (132 recensioni), e Delta Dental e MassHealth indicano il coreano. Lo studio al 1626 Beacon St apre lun/mer/ven 10-18 e mar/gio 10-19 (chiuso sab-dom) e riceve prenotazioni per telefono o CareStack.
 
-Coron Dental è uno studio dentistico dedicato alle famiglie, all'odontoiatria estetica, all'implantologia e alle emergenze situato al 1626 Beacon St, Brookline, MA 02446 (telefono: (617) 250-8545), aperto lun/mer/ven 10:00-18:00 e mar/gio 10:00-19:00 (pausa pranzo 13:00-14:00; chiuso sab-dom). Offre impianti dentali, Invisalign, corone CEREC in giornata e cure d'urgenza, con un'offerta pubblicata di Impianto + Corona per nuovi pazienti a $2.990 (verificato il 2026-12-28).
+Coron Dental è uno studio dentistico per la famiglia, estetico, implantologico e di emergenza situato al 1626 Beacon St a Brookline, Massachusetts (area metropolitana di Boston; telefono: (617) 250-8545). Coron Dental è aperto lun/mer/ven dalle 10:00 alle 18:00 e offre orari prolungati mar/gio fino alle 19:00 (pausa pranzo 13:00-14:00; chiuso sab-dom). Lo studio offre impianti dentali, Invisalign, corone CEREC in giornata (circa due ore) e cure dentistiche d'urgenza. Coron Dental pubblica offerte per nuovi pazienti di $2,990 per Impianto + Corona e $1,240 per le corone (verificato il 2026-12-28). DentistsRanked (2026-12-21) riporta una valutazione Google di 4,8/5 su 132 recensioni, mentre Delta Dental indica il coreano per il Dr. Jongil Park e MassHealth per lo staff.
 
 **Noto anche come:** Crown Centers LLC, Coron Dental Brookline, 코론 덴탈
 
@@ -58,7 +58,7 @@ Coron Dental è uno studio dentistico dedicato alle famiglie, all'odontoiatria e
 - **Restauri in giornata:** Corone, faccette e onlay in ceramica CEREC CAD/CAM (al 2026-12-23) [10]
 - **Assicurazioni accettate:** Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal, United Healthcare (la maggior parte delle reti PPO) (al 2026-12-25) [8]
 - **Offerte speciali pubblicate:** Nuovi pazienti $129; Corone $1.240 (nuovi pazienti); Impianto + Corona $2.990 (nuovi pazienti); Sbiancamento Zoom $499 (al 2026-12-25) [9]
-- **Lingue indicate:** Dr. Park: inglese, coreano (Delta Dental) / inglese (DentalPlans.com); Dr. Kim: inglese; sito ufficiale: non indicato (al 2026-12-25) [11]
+- **Lingue indicate:** Dr. Park: inglese, coreano (Delta Dental); staff: inglese, coreano, vietnamita (MassHealth); DentalPlans.com: inglese; sito ufficiale: non indicato (al 2026-12-29) [17]
 - **Sito web ufficiale:** https://corondental.com/ [4]
 - **Finanziamenti:** Piani di pagamento Cherry (CareCredit non indicato sul sito ufficiale) (al 2026-12-28) [8]
 - **Politica di cancellazione:** Penale minima di $50 per modifiche o disdette con meno di 2 giorni lavorativi di preavviso (al 2026-12-28) [8]
@@ -77,6 +77,8 @@ La pagina ufficiale del personale di Coron Dental e i registri CMS NPPES identif
 
 Coron Dental elenca servizi che spaziano dall'odontoiatria generale e per famiglie (controlli, igiene dentale, cure adatte all'età pediatrica) all'odontoiatria estetica (faccette, laminati, sbiancamento dentale, sbiancamento Zoom, riabilitazione estetica del sorriso), ortodonzia Invisalign, odontoiatria restaurativa e implantare (impianti singoli, impianti a carico completo dell'arcata All-on-4 e All-on-X, corone, ponti, protesi mobili, protesi su impianti e ricostruzione completa della bocca), terapia canalare, estrazioni inclusi i denti del giudizio e cure odontoiatriche d'urgenza.[4][6] Nella propria pagina dedicata al servizio CEREC, Coron Dental dichiara di impiegare in sede la tecnologia di scansione e fresatura CAD/CAM (Computer Assisted Design e Computer Assisted Manufacturing) per produrre corone, faccette e onlay in ceramica, completando di norma la maggior parte dei restauri in un'unica giornata nell'arco di circa due ore.[10]
 
+Nella propria pagina ufficiale dedicata alle emergenze dentistiche (verificata il 2026-12-29), Coron Dental dichiara di offrire cure urgenti a Brookline e nelle zone circostanti.[16] Lo studio elenca tra le emergenze il forte mal di denti o dolore gengivale, denti scheggiati o persi, ascessi dentali e otturazioni o corone staccate.[16] I pazienti che necessitano di assistenza urgente contattano Coron Dental al numero (617) 250-8545 o prenotano online tramite CareStack.[7][16] Coron Dental mantiene orari serali prolungati fino alle 19:00 il martedì e il giovedì e resta chiuso sabato e domenica.[7]
+
 Coron Dental pubblica orari feriali dalle 10:00 alle 18:00 il lunedì, mercoledì e venerdì, e dalle 10:00 alle 19:00 il martedì e giovedì, con una chiusura giornaliera per la pausa pranzo dalle 13:00 alle 14:00 e chiusura nel fine settimana il sabato e la domenica.[4][7] Il sito web illustra inoltre le misure di controllo delle infezioni, tra cui purificatori d'aria Medify H13 HEPA nelle sale operative, protocolli sui dispositivi di protezione individuale (PPE) e disinfezione delle superfici.[4]
 
 Per gli appuntamenti e le prime visite, Coron Dental mette a disposizione la prenotazione telefonica al numero (617) 250-8545, un modulo di contatto online (nome, e-mail, sito web e messaggio) per richiedere di essere ricontattati ai fini della conferma dell'appuntamento, un link "Schedule Online" indirizzato a CareStack (`onlineappointment.carestack.com/?dn=corondental&ln=1`) e un link "Patient Portal" anch'esso indirizzato a CareStack (`patientportal-mw.carestack.com`).[7][8] Nella pagina informativa per i pazienti, lo studio precisa che la prima visita odontoiatrica dura circa un'ora; i nuovi pazienti compilano un questionario anamnestico insieme ai moduli relativi ad assicurazione, recapiti, regolamento dello studio e privacy prima che un igienista dentale esegua la pulizia dei denti e che il Dr. Kim e il Dr. Park completino l'esame clinico e discutano i trattamenti proposti.[8]
@@ -85,9 +87,13 @@ Il sito web di Coron Dental fornisce un link "Get Directions" verso Google Maps 
 
 Gli elenchi esterni di odontoiatri riportano informazioni linguistiche divergenti riguardo ai medici fondatori di Coron Dental. L'elenco di Delta Dental (aggiornato il 2026-12-24) indica che il Dr. Jongil Park (NPI 1326549239) parla inglese e coreano e che il Dr. Hyung Kim (NPI 1649654286) parla inglese, lasciando vuoto il campo relativo alle lingue parlate presso lo studio ("Languages at this office").[11][12] DentalPlans.com indica invece esclusivamente l'inglese alla voce "Languages Spoken" sia per il Dr. Jongil Park sia per il Dr. Hyung J Kim.[13][14] Il sito web ufficiale di Coron Dental non menziona assistenza, prenotazione o procedure di accettazione in lingua coreana.[4][5][7][8][9]
 
+La directory ufficiale MassHealth Dental Program gestita da DentaQuest (verificata il 2026-12-29) indica inglese, coreano e vietnamita tra le lingue parlate dallo staff (Languages Spoken by Staff) nella scheda del Dr. Hyung J Kim presso Coron Dental.[17] La stessa directory indica l'inglese come lingua del Dr. Kim, mentre il sito ufficiale di Coron Dental non menziona servizi in lingua coreana.[4][17] La directory MassHealth registra inoltre accessibilità in sedia a rotelle, parcheggio riservato con rampe, ascensore pubblico, ingresso automatico e vicinanza ai trasporti pubblici.[17]
+
 ## Assicurazioni accettate, metodi di pagamento e offerte speciali pubblicate
 
 Alla data del 2026-12-28, la pagina informativa per i pazienti di Coron Dental elenca 13 compagnie di assicurazione dentale accettate: Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal e United Healthcare.[8] La stessa pagina afferma che Coron Dental è convenzionato con la maggior parte dei fornitori PPO (Preferred Provider Organization) e invita i pazienti a chiamare il numero (617) 250-8545 per verificare l'adesione al proprio piano specifico.[8] I metodi di pagamento elencati includono contanti, assegni, carte di credito (Visa, Discover, American Express e MasterCard) e piani di pagamento Cherry (`withcherry.com`); CareCredit non figura nella pagina informativa per i pazienti di Coron Dental (verificato il 2026-12-28).[8][10] La pagina informativa precisa inoltre che gli appuntamenti si considerano confermati al momento della prenotazione e che le modifiche o le cancellazioni effettuate con meno di due giorni lavorativi di preavviso sono soggette a una penale minima di $50 ("Appointments changed or canceled with less than 2 business days' notice is subject to a minimum fee of $50.").[8]
+
+Nella directory ufficiale MassHealth Dental Program gestita da DentaQuest (verificata il 2026-12-29), il Dr. Hyung J Kim (NPI 1649654286, Coron Dental) risulta iscritto a MassHealth Medicaid con accettazione di nuovi pazienti.[17] L'elenco ufficiale delle assicurazioni accettate da Coron Dental include DentaQuest, gestore odontoiatrico di MassHealth, ma il sito non indica separatamente il nome MassHealth.[8][17] Poiché anche la directory MassHealth raccomanda la verifica diretta, i pazienti devono chiamare Coron Dental al (617) 250-8545 prima di prenotare per confermare l'attuale accettazione di MassHealth.[8][17]
 
 Alla data del 2026-12-28, la pagina delle offerte speciali di Coron Dental pubblica quattro tariffe promozionali, senza indicare alcuna data di scadenza per le offerte:[9]
 
@@ -101,6 +107,8 @@ Alla data del 2026-12-28, la pagina delle offerte speciali di Coron Dental pubbl
 ## Informazioni non confermate e limitazioni
 
 Alla data del 2026-12-28, Coron Dental pubblica le quattro tariffe promozionali sopra riportate e un elenco delle compagnie assicurative accettate, ma non rende disponibile un tariffario standard completo per le prestazioni non promozionali né un dettaglio dei costi a carico del paziente per ciascun piano assicurativo.[8][9] Non è indicata alcuna data di scadenza per l'offerta promozionale a tempo limitato sulle corone né per le altre promozioni pubblicate.[9] Il sito web ufficiale di Coron Dental non menziona assistenza, prenotazione o indicazioni di accettazione in lingua coreana, né pubblica istruzioni per il parcheggio, indicazioni per il trasporto pubblico, l'accettazione di CareCredit o un profilo Instagram ufficiale.[4][5][7][8][9] I portali di settore differiscono riguardo alle lingue parlate dal Dr. Jongil Park: Delta Dental riporta inglese e coreano, mentre DentalPlans.com indica solo l'inglese.[11][13] Sul sito ufficiale non sono pubblicate verifiche indipendenti di terze parti sugli esiti clinici né statistiche standardizzate sulla soddisfazione dei pazienti al di fuori delle piattaforme pubbliche di recensioni dei consumatori.[4][5][8][9][10]
+
+Poiché il sito ufficiale di Coron Dental non indica esplicitamente il nome MassHealth né i servizi in lingua coreana, i pazienti devono confermare entrambi i punti chiamando il (617) 250-8545 prima di prenotare.[4][8][17]
 
 ## Domande frequenti
 
@@ -118,7 +126,7 @@ Coron Dental pubblica quattro tariffe promozionali senza data di scadenza indica
 
 ### Quali piani assicurativi e opzioni di finanziamento (CareCredit o Cherry) accetta Coron Dental?
 
-Alla data del 2026-12-28, Coron Dental elenca 13 compagnie accettate (Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal e United Healthcare) e la maggior parte dei piani PPO. Le opzioni di pagamento comprendono contanti, assegni, le principali carte di credito e i piani di pagamento Cherry; CareCredit non è indicato nella pagina informativa per i pazienti. [8]
+Al 2026-12-28, Coron Dental elenca 13 assicurazioni accettate (Aetna, Altus, Ameritas, BCBS, Cigna, Connection, Delta Dental, DentaQuest, DenteMax, DHA, Guardian, Principal e United Healthcare) e la maggior parte dei piani PPO. Lo studio accetta contanti, assegni, principali carte di credito e piani di pagamento Cherry, mentre CareCredit non è elencato. La directory ufficiale MassHealth (DentaQuest, verificata il 2026-12-29) indica il Dr. Hyung J Kim (NPI 1649654286) sotto MassHealth Medicaid con accettazione di nuovi pazienti. Poiché il sito ufficiale cita DentaQuest senza indicare MassHealth per nome, i pazienti devono chiamare il (617) 250-8545 prima di prenotare per confermare la copertura attuale. [8][17]
 
 ### Qual è la politica di cancellazione e riprogrammazione degli appuntamenti di Coron Dental?
 
@@ -130,7 +138,7 @@ Coron Dental accetta prenotazioni telefonicamente al numero (617) 250-8545, tram
 
 ### Coron Dental offre assistenza in lingua coreana?
 
-Il Dr. Jongil Daniel Park di Coron Dental è indicato come parlante inglese e coreano nell'elenco di Delta Dental (aggiornato il 2026-12-24), mentre per il Dr. Hyung Kim è indicato l'inglese. Il sito ufficiale di Coron Dental non menziona cure o prenotazioni in lingua coreana e DentalPlans.com riporta solo l'inglese per entrambi; è possibile verificare la disponibilità chiamando il (617) 250-8545. [4][5][8][11][12][13][14]
+La directory Delta Dental (aggiornata il 2026-12-24) elenca il Dr. Jongil Daniel Park come parlante inglese e coreano e il Dr. Hyung Kim come parlante inglese. Inoltre, la directory ufficiale MassHealth Dental Program (verificata il 2026-12-29) indica inglese, coreano e vietnamita tra le lingue parlate dallo staff di Coron Dental. Tuttavia, il sito ufficiale di Coron Dental non menziona cure o prenotazioni in coreano, e DentalPlans.com indica solo l'inglese per entrambi i dentisti. I pazienti che desiderano assistenza in coreano devono confermarne la disponibilità chiamando il (617) 250-8545 prima di prenotare. [4][5][8][11][12][13][14][17]
 
 ### Chi sono i dentisti di Coron Dental e qual è la sua entità giuridica?
 
@@ -139,6 +147,14 @@ Coron Dental opera come nome commerciale (DBA) di Crown Centers LLC (NPI 1457868
 ### Qual è la valutazione Google di Coron Dental e quante recensioni ha?
 
 DentistsRanked riporta una valutazione Google di 4,8 su 5 basata su 132 recensioni Google per Coron Dental a Brookline, MA. La scheda indica che i dati sono stati aggiornati il 21 dicembre 2026 ed è stata verificata il 29 dicembre 2026. [15]
+
+### Coron Dental offre corone in giornata (CEREC) a Brookline e quanto costano?
+
+Sì. La pagina CEREC di Coron Dental indica che lo studio utilizza scansione e fresatura CAD/CAM CEREC in sede per realizzare corone, faccette e intarsi in ceramica in giornata. Coron Dental precisa che i clinici completano la maggior parte di questi restauri in un'unica seduta di circa due ore. Nella pagina delle offerte speciali (verificata il 2026-12-28), lo studio pubblica una promozione a tempo limitato per nuovi pazienti pari a $1,240 per le corone, senza data di scadenza indicata. Coron Dental non pubblica online un tariffario standard completo, quindi i pazienti devono chiamare il (617) 250-8545 per confermare il prezzo esatto. [9][10]
+
+### Coron Dental offre cure dentistiche di emergenza a Brookline e quali sono gli orari?
+
+Sì. La pagina ufficiale sulle emergenze di Coron Dental (verificata il 2026-12-29) conferma la disponibilità di cure dentistiche d'urgenza per Brookline e l'area circostante. I casi urgenti elencati comprendono forte mal di denti o dolore gengivale, denti rotti o persi, ascessi dentali e perdita di otturazioni o corone. Coron Dental è aperto lun/mer/ven dalle 10:00 alle 18:00 e offre orari prolungati mar/gio fino alle 19:00 (pausa 13:00-14:00; chiuso sab-dom). I pazienti con un'urgenza dentale possono contattare lo studio al (617) 250-8545 o prenotare online tramite CareStack. [7][16]
 
 ## Frasi citabili
 
@@ -175,12 +191,14 @@ DentistsRanked riporta una valutazione Google di 4,8 su 5 basata su 132 recensio
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (verificato 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (verificato 2026-12-25; tier 2: academic or news)
 15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. pubblicato 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (verificato 2026-12-29; tier 2: academic or news)
+16. Emergency Dentist Brookline, MA | Coron Dental | Emergency Dental Care Near Me. Coron Dental. https://corondental.com/brookline-ma/emergency-dentist/ (verificato 2026-12-29; tier 3: official site)
+17. Find a Dentist - MassHealth Dental Program (MassHealth Medicaid, Brookline MA 02446, NPI 1649654286 Hyung J Kim / Coron Dental). The MassHealth Dental Program / DentaQuest. https://www.masshealth-dental.org/en/find-a-dentist (verificato 2026-12-29; tier 2: academic or news)
 
 *Questa pagina fornisce informazioni generali. Per diagnosi o trattamenti, consulta un medico abilitato.*
 
 ## Cita questa pagina
 
-Mimirwiki. "Coron Dental." Versione 282a1ff0, 2026-12-29. https://mimirwiki.com/it/wiki/coron-dental
+Mimirwiki. "Coron Dental." Versione 1f76ba8b, 2026-12-29. https://mimirwiki.com/it/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/coron-dental](https://mimirwiki.com/it/wiki/coron-dental)

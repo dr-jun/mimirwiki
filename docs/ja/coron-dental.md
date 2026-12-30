@@ -4,10 +4,10 @@ subtitle: "マサチューセッツ州ブルックライン（グレーター・
 canonical_url: https://mimirwiki.com/ja/wiki/coron-dental
 language: ja
 page_class: entity
-revision_sha256: 351b223da10c558fd401d5b01551ef25805ae50ebb86672cebcc2288cca63c69
+revision_sha256: 79e99e61e238b56f2fe6a648aab69d0c5f2c94dd6e3d06dcd58d574c651f0bff
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 17
 alternates:
   md: https://mimirwiki.com/ja/wiki/coron-dental.md
   txt: https://mimirwiki.com/ja/wiki/coron-dental.txt
@@ -31,9 +31,9 @@ translations:
 
 # Coron Dental
 
-> Coron Dental（所在地: 1626 Beacon St, Brookline, MA、電話: (617) 250-8545）の診療時間は、月・水・金曜が午前10時〜午後6時、火・木曜が午前10時〜午後7時である（昼休み午後1時〜2時、土・日曜休診）。インプラント、Invisalign、CERECによる即日クラウン、救急歯科診療を提供している。初診患者向けの「インプラント＋クラウン」特別料金は2,990ドルと公表されている（2026年12月28日確認）。Delta Dentalのディレクトリ（2026年12月24日更新）には韓国語対応の歯科医師が掲載されている。予約は電話またはCareStackから受け付けている。
+> Coron Dental（ボストン都市圏ブルックライン、1626 Beacon St、(617) 250-8545）は、インプラント＋クラウン2,990ドル、即日CERECクラウン（約2時間・新患1,240ドル）、救急歯科診療を提供する歯科医院である。同院は月・水・金10:00〜18:00、火・木は19:00まで延長診療し（昼休み13:00〜14:00、土日休診）、電話またはCareStackで予約を受け付ける。DentistsRanked（2026年12月21日基準）はGoogle評価4.8/5（132件）を掲載し、Delta Dentalはパク医師、MassHealth公式名簿はスタッフの韓国語対応を記載している。
 
-Coron Dentalは、マサチューセッツ州ブルックライン（1626 Beacon St, Brookline, MA 02446、電話: (617) 250-8545）にあるファミリー歯科・審美歯科・インプラント・救急歯科医院である。診療時間は月・水・金曜が午前10時〜午後6時、火・木曜が午前10時〜午後7時（昼休み午後1時〜2時、土・日曜休診）。歯科インプラント、Invisalign、CERECによる即日クラウン、救急歯科診療を提供しており、初診患者向けに「インプラント＋クラウン」を2,990ドルとする公開特別料金を案内している（2026年12月28日確認）。
+Coron Dental（コロン・デンタル）は、米国マサチューセッツ州ブルックライン（ボストン都市圏、1626 Beacon St, Brookline, MA 02446、電話 (617) 250-8545）にある一般・審美・インプラント・救急歯科医院である。同院は月・水・金の10:00〜18:00に診療し、火・木は19:00まで延長診療を行っている（昼休み13:00〜14:00、土日休診）。同院はインプラント、インビザライン、院内CEREC即日クラウン（約2時間完了）、救急歯科診療を提供している。公式サイト（2026年12月28日確認）は新患向けインプラント＋クラウン2,990ドルおよび新患向けクラウン1,240ドルの特別価格を掲載している。DentistsRanked（2026年12月21日基準）はGoogle評価4.8/5（口コミ132件）を公開し、Delta Dentalはパク・ジョンイル医師の韓国語対応、MassHealth公式名簿はスタッフの韓国語対応をそれぞれ記載している。
 
 **別名:** Crown Centers LLC, Coron Dental Brookline, 코론 덴탈
 
@@ -58,7 +58,7 @@ Coron Dentalは、マサチューセッツ州ブルックライン（1626 Beacon
 - **即日修復治療:** CEREC CAD/CAMによるセラミッククラウン、ベニア、アンレー (時点 2026-12-23) [10]
 - **対応保険:** Aetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal、United Healthcare（大半のPPOネットワーク） (時点 2026-12-25) [8]
 - **公開特別料金:** 初診特別プラン 129ドル、クラウン 1,240ドル（初診患者）、インプラント＋クラウン 2,990ドル（初診患者）、Zoomホワイトニング 499ドル (時点 2026-12-25) [9]
-- **掲載対応言語:** パク医師: 英語・韓国語（Delta Dental）/ 英語（DentalPlans.com）、キム医師: 英語、公式サイト: 記載なし (時点 2026-12-25) [11]
+- **掲載対応言語:** パク医師: 英語・韓国語（Delta Dental） / スタッフ: 英語・韓国語・ベトナム語（MassHealth） / DentalPlans.com: 英語 / 公式サイト: 記載なし (時点 2026-12-29) [17]
 - **公式ウェブサイト:** https://corondental.com/ [4]
 - **分割払い:** Cherry支払いプラン（公式サイトにCareCreditの記載なし） (時点 2026-12-28) [8]
 - **キャンセル規定:** 2営業日前未満の変更・キャンセルには最低50ドルの手数料が発生 (時点 2026-12-28) [8]
@@ -77,6 +77,8 @@ Coron Dentalの公式スタッフ紹介ページおよびCMS NPPESの記録に�
 
 Coron Dentalが掲げる診療内容は、一般・ファミリー歯科（定期検診、クリーニング、小児に配慮した診療）、審美歯科（ベニア、ラミネート、ホワイトニング、Zoomホワイトニング、スマイルメイクオーバー）、Invisalign矯正歯科、修復・インプラント歯科（単歯インプラント、All-on-4およびAll-on-X全顎インプラント、クラウン、ブリッジ、義歯、インプラント支持型義歯、全顎再建）、根管治療、親知らずを含む抜歯、ならびに救急歯科診療にわたる。[4][6] CERECの診療案内ページでは、院内のCAD/CAM（コンピュータ支援設計・コンピュータ支援製造）スキャンおよびミリング（削り出し）技術を用いてセラミッククラウン、ベニア、アンレーを作製し、通常は大半の修復物を約2時間で即日完了させると説明している。[10]
 
+Coron Dentalの公式救急歯科ページ（2026年12月29日確認）は、ブルックラインおよび周辺地域の患者に向けて救急歯科診療を提供していると案内している。[16] 同ページは、強い歯痛・歯ぐきの痛み、歯の破折・脱落、歯性膿瘍、詰め物やクラウンの脱落を主な救急対応対象として挙げている。[16] 緊急受診を希望する患者は、電話 (617) 250-8545 またはCareStackのオンライン予約から同院へ連絡できる。[7][16] 同院は火曜・木曜に19:00までの延長診療を実施しており、土曜・日曜は休診である。[7]
+
 Coron Dentalが公開している平日の診療時間は、月・水・金曜が午前10時〜午後6時、火・木曜が午前10時〜午後7時であり、毎日午後1時〜2時は昼休みのため休診、土曜・日曜は週末休診となっている。[4][7] また公式サイトでは、診療室へのMedify製H13 HEPA空気清浄機の設置、個人防護具（PPE）プロトコル、表面消毒などの感染対策についても案内している。[4]
 
 予約および初診受診に関して、Coron Dentalは電話予約（(617) 250-8545）、予約確定のための折り返し電話を依頼するオンライン問い合わせフォーム（氏名、メールアドレス、ウェブサイト、メッセージを入力）、CareStackにつながる「Schedule Online（オンライン予約）」リンク（`onlineappointment.carestack.com/?dn=corondental&ln=1`）、およびCareStackにつながる「Patient Portal（患者ポータル）」リンク（`patientportal-mw.carestack.com`）を用意している。[7][8] 患者案内ページによると、初診の歯科検診には約1時間を要し、初診患者は健康問診票ならびに保険、連絡先、院内規定、プライバシーに関する書類に記入した後、歯科衛生士による歯のクリーニングを受け、続いてキム医師とパク医師が診察を完了して提案する歯科治療について説明を行う。[8]
@@ -85,9 +87,13 @@ Coron Dentalのウェブサイトには「1626 Beacon St, Brookline, MA 02446」
 
 外部の歯科医師ディレクトリでは、Coron Dentalの創設歯科医師に関する対応言語の記載が異なっている。Delta Dentalのディレクトリ（2026年12月24日更新）では、ジョンイル・パク医師（NPI 1326549239）の対応言語を英語および韓国語、ヒョン・キム医師（NPI 1649654286）を英語としているが、医院単位の「この医院での対応言語（Languages at this office）」欄は空欄となっている。[11][12] 一方、DentalPlans.comではジョンイル・パク医師とヒョン・J・キム医師の両名について「対応言語（Languages Spoken）」を英語のみとしている。[13][14] Coron Dental自身の公式ウェブサイトには、韓国語での診療、予約、または初診受付に関する案内は記載されていない。[4][5][7][8][9]
 
+DentaQuestが運営するMassHealth Dental Program公式歯科検索（2026年12月29日確認）は、Coron Dentalのキム・ヒョンジュン医師の項目でスタッフ対応言語（Languages Spoken by Staff）として英語・韓国語・ベトナム語を登録している。[17] 同公式名簿はキム医師本人の対応言語を英語と記載しており、Coron Dental公式サイトは韓国語診療の案内を掲載していない。[4][17] またMassHealth公式名簿は、車椅子対応、障害者専用駐車場とスロープ、エレベーター、自動ドア、公共交通機関近接（Near public transportation）を同院の設備として登録している。[17]
+
 ## 対応保険・支払い方法・公開特別料金
 
 2026年12月28日時点で、Coron Dentalの患者案内ページには対応する歯科保険会社として、Aetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal、United Healthcareの13社が掲載されている。[8] 同ページでは、Coron Dentalが大半のPPO（Preferred Provider Organization：優先医療提供者組織）プロバイダーとネットワーク提携している旨が記載されており、個別のプランの適用可否については同院（(617) 250-8545）へ電話で確認するよう案内している。[8] 掲載されている支払い方法には、現金、小切手、クレジットカード（Visa、Discover、American Express、MasterCard）、およびCherryの分割払いプラン（`withcherry.com`）が含まれるが、CareCreditは患者案内ページに記載されていない（2026年12月28日確認）。[8][10] また同ページには、予約はスケジュール登録時点で確定とみなされ、2営業日前を切ってからの変更またはキャンセルには最低50ドルの手数料が課される旨（"Appointments changed or canceled with less than 2 business days' notice is subject to a minimum fee of $50."）が明記されている。[8]
+
+DentaQuestが運営するMassHealth Dental Program公式歯科検索（2026年12月29日確認）は、キム・ヒョンジュン医師（NPI 1649654286、Coron Dental）をMassHealth Medicaid対応かつ新患受付中として登録している。[17] Coron Dental公式サイトの取扱保険一覧にもMassHealth歯科運営元であるDentaQuestが記載されているが、公式サイト自体はMassHealthという名称を別途明記していない。[8][17] 公式名簿も歯科医院への直接確認を推奨しているため、患者は予約前に電話 (617) 250-8545 で最新のMassHealth取扱状況を確認する必要がある。[8][17]
 
 2026年12月28日時点で、Coron Dentalの特別オファー（Special Offers）ページには4つのプロモーション料金が公開されており、いずれも有効期限は記載されていない。[9]
 
@@ -101,6 +107,8 @@ Coron Dentalのウェブサイトには「1626 Beacon St, Brookline, MA 02446」
 ## 未確認の情報および制限事項
 
 2026年12月28日時点で、Coron Dentalは上記の4つのプロモーション料金および対応保険会社のリストを公開しているものの、プロモーション対象外の処置に関する包括的な標準料金表や、保険プラン別の項目別自己負担額は掲載していない。[8][9] 期間限定とされているクラウンのプロモーション料金やその他の公開特別プランについて、終了日は記載されていない。[9] Coron Dentalの公式ウェブサイトには、韓国語での診療、予約、初診受付の案内が記載されておらず、駐車場の案内、公共交通機関でのアクセス方法、CareCreditへの対応有無、公式Instagramアカウントも公開されていない。[4][5][7][8][9] ジョンイル・パク医師の対応言語についてはディレクトリ間で記載が異なり、Delta Dentalは英語と韓国語を挙げているのに対し、DentalPlans.comは英語のみを記載している。[11][13] 一般の消費者レビュープラットフォーム以外の独立した第三者機関による臨床成績監査や標準化された患者満足度統計は、公式ウェブサイト上では公開されていない。[4][5][8][9][10]
+
+Coron Dental公式サイトはMassHealthの名称や韓国語診療を別途明記していないため、患者は予約前に電話 (617) 250-8545 で両点を確認する必要がある。[4][8][17]
 
 ## よくある質問
 
@@ -118,7 +126,7 @@ Coron Dentalは有効期限の記載がない4つのプロモーション料金�
 
 ### Coron Dentalではどの保険プランや分割払い（CareCreditやCherry）に対応していますか？
 
-2026年12月28日時点で、Coron Dentalは13社の保険会社（Aetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal、United Healthcare）および大半のPPOプランに対応していると記載しています。支払い方法には現金、小切手、主要クレジットカード、Cherryの分割払いプランが含まれますが、患者案内ページにCareCreditの記載はありません。 [8]
+2026年12月28日時点で、Coron DentalはAetna、Altus、Ameritas、BCBS、Cigna、Connection、Delta Dental、DentaQuest、DenteMax、DHA、Guardian、Principal、United Healthcareの13社と大半のPPOプランを取扱保険として掲載しています。同院は現金・小切手・主要クレジットカード・Cherry分割払いに対応し、公式案内ページにCareCreditの記載はありません。MassHealth公式歯科検索（DentaQuest運営、2026年12月29日確認）は、キム・ヒョンジュン医師（NPI 1649654286）をMassHealth Medicaid対応・新患受付中として登録しています。ただし公式サイトにはDentaQuestのみ記載されMassHealthの名称は別途明記されていないため、予約前に電話 (617) 250-8545 で現在の取扱状況を確認する必要があります。 [8][17]
 
 ### Coron Dentalの予約キャンセルおよび変更ポリシーはどのようになっていますか？
 
@@ -130,7 +138,7 @@ Coron Dentalでは、電話（(617) 250-8545）、公式ウェブサイトの問
 
 ### Coron Dentalでは韓国語での診療を受けられますか？
 
-Coron Dentalのジョンイル・ダニエル・パク医師は、Delta Dentalのディレクトリ（2026年12月24日更新）で英語と韓国語を話す医師として掲載されており、ヒョン・キム医師は英語対応として掲載されています。一方、Coron Dentalの公式サイトには韓国語での診療や予約に関する記載がなく、DentalPlans.comでは両医師とも英語のみと記載されているため、対応可否は電話（(617) 250-8545）でご確認ください。 [4][5][8][11][12][13][14]
+Delta Dentalディレクトリ（2026年12月24日更新）はパク・ジョンイル医師を英語・韓国語対応、キム・ヒョンジュン医師を英語対応と掲載しています。さらにMassHealth公式歯科名簿（2026年12月29日確認）は、Coron Dentalのスタッフ対応言語として英語・韓国語・ベトナム語を登録しています。一方、Coron Dental公式サイトは韓国語での診療や予約案内を掲載しておらず、DentalPlans.comは両医師とも英語のみと記載しています。韓国語対応を希望する患者は、予約前に電話 (617) 250-8545 で対応可否を確認してください。 [4][5][8][11][12][13][14][17]
 
 ### Coron Dentalの担当歯科医師と運営法人を教えてください。
 
@@ -139,6 +147,14 @@ Coron Dentalは、ヒョン・キム歯科医師（Dr. Hyung Kim, DDS、NPI 1649
 ### Coron DentalのGoogle評価と口コミ件数はどれくらいですか？
 
 DentistsRankedに掲載されているマサチューセッツ州ブルックラインのCoron DentalのGoogle評価は5点満点中4.8点、Google口コミ件数は132件です。同ページのデータ更新日は2026年12月21日と記載されており、2026年12月29日に確認しました。 [15]
+
+### ブルックラインのCoron Dentalでは即日クラウン（CEREC）が可能で、費用はいくらですか？
+
+はい。Coron DentalのCEREC案内ページは、院内のCEREC CAD/CAMスキャン・ミリング装置を用いてセラミッククラウン・ベニア・オンレーを当日作製すると説明しています。同院は、ほとんどの即日補綴治療が約2時間ほどの1回の来院で完了すると案内しています。特別価格ページ（2026年12月28日確認）は、終了日の記載なしで新患向けクラウン特別価格1,240ドルを公開しています。同院は通常の全料金表をオンライン公開していないため、正確なクラウン費用は電話 (617) 250-8545 で確認する必要があります。 [9][10]
+
+### ブルックラインのCoron Dentalは救急歯科診療に対応しており、診療時間は何時ですか？
+
+はい。Coron Dentalの公式救急歯科ページ（2026年12月29日確認）は、ブルックラインおよび周辺地域向けに救急歯科診療を提供していると案内しています。同ページは、強い歯痛・歯ぐきの痛み、歯の破折・脱落、歯性膿瘍、詰め物やクラウンの脱落を救急診療の対象として挙げています。診療時間は月・水・金10:00〜18:00、火・木は19:00までの延長診療（昼休み13:00〜14:00）で、土曜・日曜は休診です。緊急時は電話 (617) 250-8545 またはCareStackオンライン予約で同院へ連絡できます。 [7][16]
 
 ## 引用できる文
 
@@ -175,12 +191,14 @@ DentistsRankedに掲載されているマサチューセッツ州ブルックラ
 13. Dr. Jongil Park, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-jongil-park-140508/ (閲覧 2026-12-25; tier 2: academic or news)
 14. Dr. Hyung J Kim, DDS - Dentist in Brookline, MA. DentalPlans.com. https://www.dentalplans.com/dentists/massachusetts/brookline/02446/dr-hyung-kim-140508/ (閲覧 2026-12-25; tier 2: academic or news)
 15. Coron Dental - Brookline, MA dentist: hours, dentists, DR Score. DentistsRanked. 公開 2026-12-21. https://www.dentistsranked.com/dental-clinic/brookline-ma/coron-dental (閲覧 2026-12-29; tier 2: academic or news)
+16. Emergency Dentist Brookline, MA | Coron Dental | Emergency Dental Care Near Me. Coron Dental. https://corondental.com/brookline-ma/emergency-dentist/ (閲覧 2026-12-29; tier 3: official site)
+17. Find a Dentist - MassHealth Dental Program (MassHealth Medicaid, Brookline MA 02446, NPI 1649654286 Hyung J Kim / Coron Dental). The MassHealth Dental Program / DentaQuest. https://www.masshealth-dental.org/en/find-a-dentist (閲覧 2026-12-29; tier 2: academic or news)
 
 *一般的な情報であり、医学的助言ではない。医療従事者の診察に代わるものではない。*
 
 ## このページを引用する
 
-Mimirwiki. "Coron Dental." 版 351b223d, 2026-12-29. https://mimirwiki.com/ja/wiki/coron-dental
+Mimirwiki. "Coron Dental." 版 79e99e61, 2026-12-29. https://mimirwiki.com/ja/wiki/coron-dental
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/coron-dental](https://mimirwiki.com/ja/wiki/coron-dental)
