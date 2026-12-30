@@ -4,7 +4,7 @@ subtitle: "Precios por diente publicados por 14 clínicas dentales y estadístic
 canonical_url: https://mimirwiki.com/es/wiki/dental-implant-cost-in-incheon
 language: es
 page_class: anchor
-revision_sha256: 5e6293495999eed10a7ac046dfb845675a510719606462e9aa5b64e7af85a9a6
+revision_sha256: 4dceccef55840484c1e6a36254a8f462a75be05b3ca128b8287c98a571b499a5
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ El Servicio Nacional de Seguro de Salud de Corea del Sur cubre hasta dos implant
 
 ## Citar esta página
 
-Mimirwiki. "Costo de implantes dentales en Incheon." Versión 5e629349, 2026-12-29. https://mimirwiki.com/es/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "Costo de implantes dentales en Incheon." Versión 4dceccef, 2026-12-29. https://mimirwiki.com/es/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/es/wiki/dental-implant-cost-in-incheon)

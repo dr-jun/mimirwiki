@@ -4,7 +4,7 @@ subtitle: "الرسوم الدراسية لكل فصل، ورسوم التقدي
 canonical_url: https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-seoul
 language: ar
 page_class: anchor
-revision_sha256: ae30d503bea56cbcb43f4c5e667dfd1691a01f20c8fef63235a2e3e7a5c2489b
+revision_sha256: c11a497c9d7aa9a672152b0a551703b98f2c2048f8f74b6df2fda639914d3686
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الرسوم الدراسية لبرامج اللغة الكورية في جامعات سول." الإصدار ae30d503, 2026-12-28. https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "الرسوم الدراسية لبرامج اللغة الكورية في جامعات سول." الإصدار c11a497c, 2026-12-28. https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-seoul)

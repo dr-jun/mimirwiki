@@ -4,7 +4,7 @@ subtitle: "Per-tooth prices posted by 19 clinics and hospitals"
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-seoul
 language: en
 page_class: anchor
-revision_sha256: 1d88d2c784955fa10149c3c7b3b9d881df4e0d4d9fc74cf1231bf1aa57924a5c
+revision_sha256: a0eb348f8adc8d2f35f63daab3d44c7cef95da3957df76ff7ed64bde1bfd9e11
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ Yes. Adults aged 65 and older with some remaining natural teeth receive National
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Seoul." Version 1d88d2c7, 2026-12-29. https://mimirwiki.com/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "Dental implant cost in Seoul." Version a0eb348f, 2026-12-29. https://mimirwiki.com/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/wiki/dental-implant-cost-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "사무소 19곳의 대표 전화, 상담 언어, 상담 시간"
 canonical_url: https://mimirwiki.com/ko/wiki/immigration-lawyers-in-seoul
 language: ko
 page_class: anchor
-revision_sha256: 640f14cc8dbf7f67fc9fe03470b76f6fc0a423a716d2ec2a9729544fc3f6dbbd
+revision_sha256: f7668f2cd061ec70a46e410ff21ec451ab5a06e40a653fbddf6d38e990049aa3
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울에서 출입국·비자 업무를 맡는 변호사 사무소." 버전 640f14cc, 2026-12-29. https://mimirwiki.com/ko/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "서울에서 출입국·비자 업무를 맡는 변호사 사무소." 버전 f7668f2c, 2026-12-29. https://mimirwiki.com/ko/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/ko/wiki/immigration-lawyers-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "أرقام الهواتف الرئيسية ولغات الاستشا�
 canonical_url: https://mimirwiki.com/ar/wiki/immigration-lawyers-in-seoul
 language: ar
 page_class: anchor
-revision_sha256: f2643a4c0ec40a8044277c991d5df3c6a1112ef21fd9075417c0b0bf5486420f
+revision_sha256: ea024d58c783ea025dc8bd90d9b2ad53782e63a902ac1ae45727bb3447484d13
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "محامو الهجرة والتأشيرات في سيول." الإصدار f2643a4c, 2026-12-29. https://mimirwiki.com/ar/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "محامو الهجرة والتأشيرات في سيول." الإصدار ea024d58, 2026-12-29. https://mimirwiki.com/ar/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/ar/wiki/immigration-lawyers-in-seoul)

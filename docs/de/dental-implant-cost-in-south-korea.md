@@ -4,7 +4,7 @@ subtitle: "Offizielle Preise pro Zahn nach Regionen im Jahr 2026"
 canonical_url: https://mimirwiki.com/de/wiki/dental-implant-cost-in-south-korea
 language: de
 page_class: anchor
-revision_sha256: 0d1bf8d10c9a601a0921bb30a8bbdc2916be9de56856d68a401fa7051f195a6a
+revision_sha256: 8222496df2f72389d31f268929bd22e6ea33ce5859cce91f7a1570c3bf2af64e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ Auf der Website von HIRA (hira.or.kr/npay) oder in der mobilen App Health e-Um, 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kosten für Zahnimplantate in Südkorea." Version 0d1bf8d1, 2026-12-29. https://mimirwiki.com/de/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "Kosten für Zahnimplantate in Südkorea." Version 8222496d, 2026-12-29. https://mimirwiki.com/de/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/de/wiki/dental-implant-cost-in-south-korea)

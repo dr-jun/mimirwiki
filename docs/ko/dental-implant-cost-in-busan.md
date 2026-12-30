@@ -4,7 +4,7 @@ subtitle: "홈페이지에 가격을 공개한 치과 16곳의 1개 가격과 �
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-busan
 language: ko
 page_class: anchor
-revision_sha256: 4fa7dcdab9ef48283df16394568a78988a82136258b7c1b0b4c0785551f45e70
+revision_sha256: f8701b9495933507cf15111c68e4ea8c0865bbfcc09b238b7b4be9ef646696cc
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ CA, BA, SOI는 오스템 제품의 종류이다. 같은 제품이라도 치과�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "부산 임플란트 가격." 버전 4fa7dcda, 2026-12-28. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-busan
+Mimirwiki. "부산 임플란트 가격." 버전 f8701b94, 2026-12-28. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-busan)

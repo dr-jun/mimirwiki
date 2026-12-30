@@ -4,7 +4,7 @@ subtitle: "19の歯科医院および病院が公開している1本あたりの
 canonical_url: https://mimirwiki.com/ja/wiki/dental-implant-cost-in-seoul
 language: ja
 page_class: anchor
-revision_sha256: 4eac1690ee0a7a6fa3090ed9fdbbc5608dc9103d51510eb044b2ae2ee424cffd
+revision_sha256: a6f7ee2efb371ea6a548c94397e399f53a9e132f25bb02bc91d92920dec39c93
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ HIRAの報告基準では、これらの公式数値には人工歯根の埋入�
 
 ## このページを引用する
 
-Mimirwiki. "ソウルにおける歯科インプラントの費用." 版 4eac1690, 2026-12-29. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "ソウルにおける歯科インプラントの費用." 版 a6f7ee2e, 2026-12-29. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/ja/wiki/dental-implant-cost-in-seoul)

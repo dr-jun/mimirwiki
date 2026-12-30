@@ -4,7 +4,7 @@ subtitle: "Tuition per term, application fees, and 2027 dates at 27 universities
 canonical_url: https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul
 language: en
 page_class: anchor
-revision_sha256: f4d6824fb18476eeadf1ec7779088f9014120e0feb90ea0790fb79c5f56c37b9
+revision_sha256: 20be15cb928c59267d95b124ac16b9df694e0b8072f79358138cdb614776cdbf
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ Multiplying per-term tuition by four terms gives calculated annual tuition of 4,
 
 ## Cite this page
 
-Mimirwiki. "Korean language program tuition at universities in Seoul." Version f4d6824f, 2026-12-28. https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Korean language program tuition at universities in Seoul." Version 20be15cb, 2026-12-28. https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/wiki/korean-language-program-tuition-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "대학 27곳의 한 학기 등록금, 전형료, 2027년 일정"
 canonical_url: https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul
 language: ko
 page_class: anchor
-revision_sha256: 3e13e88a0d4b64242a4042e43beaffdf11d34ca7a7728a8df5d3a70508317523
+revision_sha256: 0d180a37185279c0d6ed0ec19ede50b350c80afd70e227bd7174e4dfc9772406
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울 대학의 한국어 과정 등록금." 버전 3e13e88a, 2026-12-28. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "서울 대학의 한국어 과정 등록금." 버전 0d180a37, 2026-12-28. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-seoul)

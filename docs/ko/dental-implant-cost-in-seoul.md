@@ -4,7 +4,7 @@ subtitle: "가격을 홈페이지에 공개한 치과 19곳"
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-seoul
 language: ko
 page_class: anchor
-revision_sha256: dabd96ae7c8a9c8f7cbf5df3866c22422cf676e48ad49cd1783ab6427ea9c469
+revision_sha256: 8c358d8e3581110ebe4898c927bf155b2222d1f2e10ca7ef8f4e92420932ebd2
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울의 임플란트 가격." 버전 dabd96ae, 2026-12-29. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "서울의 임플란트 가격." 버전 8c358d8e, 2026-12-29. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-seoul)

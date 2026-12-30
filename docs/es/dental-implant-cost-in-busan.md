@@ -4,7 +4,7 @@ subtitle: "Precios por diente publicados por 16 clínicas y hospitales dentales,
 canonical_url: https://mimirwiki.com/es/wiki/dental-implant-cost-in-busan
 language: es
 page_class: anchor
-revision_sha256: 0c2915ec9ea9264408c5610e09cfbb3afdf363c69eca6792ea52f4c3cb9b4b1f
+revision_sha256: ec02479184dd36b03b33f366049b781a9dd548bf26e88dc655f96e3e09a2a66d
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ Sí, los adultos de 65 años o más que aún conservan algunos dientes naturales
 
 ## Citar esta página
 
-Mimirwiki. "Costo de implantes dentales en Busan." Versión 0c2915ec, 2026-12-28. https://mimirwiki.com/es/wiki/dental-implant-cost-in-busan
+Mimirwiki. "Costo de implantes dentales en Busan." Versión ec024791, 2026-12-28. https://mimirwiki.com/es/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/es/wiki/dental-implant-cost-in-busan)

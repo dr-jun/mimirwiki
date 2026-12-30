@@ -4,7 +4,7 @@ subtitle: "17개 시도와 재료별 2026년 공식 가격"
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-south-korea
 language: ko
 page_class: anchor
-revision_sha256: 9553b69218f30859451677d1149c80ecdf7d22100523c07f6c1fca8e0984190a
+revision_sha256: f45516f5c96f10d361f8906fdaca8c165dfd6c84a23acd08fcc5437df120114d
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 임플란트 가격." 버전 9553b692, 2026-12-29. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "한국의 임플란트 가격." 버전 f45516f5, 2026-12-29. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-south-korea)

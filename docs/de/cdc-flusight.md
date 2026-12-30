@@ -1,13 +1,13 @@
 ---
 title: "CDC FluSight"
-subtitle: "Kooperative Initiative der US-amerikanischen Centers for Disease Control and Prevention zur kurzfristigen Influenza-Prognose"
+subtitle: "US-Grippe-Krankenhausprognose bis zum 9. Januar 2027"
 canonical_url: https://mimirwiki.com/de/wiki/cdc-flusight
 language: de
 page_class: entity
-revision_sha256: a452bd36d7a1f3454bcb76f94ee0ee9824c66eb49d0ad11625534bccacc657b4
-date_modified: 2026-12-11
+revision_sha256: 8f859a37dc6924002b5c489e931d15410963ecb11fb9326da003425d8daf4f13
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/de/wiki/cdc-flusight.md
   txt: https://mimirwiki.com/de/wiki/cdc-flusight.txt
@@ -31,106 +31,133 @@ translations:
 
 # CDC FluSight
 
-> CDC FluSight ist das Programm der US-amerikanischen Centers for Disease Control and Prevention für wöchentliche Influenza-Prognosen von Oktober bis Mai. Systeme wie CDC FluView berichten rückblickend über die beobachtete Influenza-Aktivität. FluSight bündelt probabilistische Modelle aus Wissenschaft und Privatwirtschaft zu Ensembleprognosen, die mehrere Wochen im Voraus die Zahl der wöchentlichen Krankenhausaufnahmen mit laborbestätigter Influenza und den Influenza-Anteil unter den Notaufnahmebesuchen schätzen. Am 11. Dezember 2026 flossen 52 Prognosen von 42 Modellierungsgruppen ein.
+> In der Aktualisierung vom 29. Dezember 2026 prognostizierte CDC FluSight rund 20.800 grippebedingte Krankenhauseinweisungen in den USA (Spanne: 9.600 bis 45.200) für die am 9. Januar 2027 endende Woche und stufte den landesweiten Trend als stabil oder unsicher ein. Für die Wochen bis zum 26. Dezember 2026 und 2. Januar 2027 wurden etwa 25.600 bzw. 24.800 Einweisungen berechnet. Das Krankenhaus-Ensemble kombinierte 64 Prognosen von 52 Forschungsteams. Während CDC FluView bereits aufgetretene Grippefälle erfasst, projiziert CDC FluSight kommende Wochen. In der CDC-Auswertung der Saison 2025-2026 belegte das Ensemble Platz 7 von 39 Modellen und verfehlte plötzliche Anstiege und Rückgänge.
 
-CDC FluSight ist eine kooperative Initiative zur kurzfristigen Influenza-Prognose, die seit 2013 von den US-amerikanischen Centers for Disease Control and Prevention (CDC) koordiniert wird. In jeder Grippesaison führt sie die probabilistischen Vorhersagen externer Modellierungsteams zu Ensembleprognosen für die wöchentlichen influenza bedingten Krankenhausaufnahmen und den Anteil der auf Influenza zurückzuführenden Notaufnahmebesuche in den Vereinigten Staaten zusammen.
+CDC FluSight ist eine wöchentliche Influenza-Prognose (Grippeprognose), die von der US-Gesundheitsbehörde Centers for Disease Control and Prevention (CDC) erstellt wird, indem Vorhersagen mehrerer Forschungsteams zusammengeführt werden. CDC FluSight prognostiziert die grippebedingten Krankenhauseinweisungen in den USA sowie den Anteil der durch Grippe verursachten Besuche in Notaufnahmen für die nächsten drei Wochen. Das CDC koordiniert das Projekt während jeder jährlichen Grippesaison.
 
-**Auch bekannt als:** FluSight, FluSight Forecast Hub, CDC-Influenza-Prognosen
+**Auch bekannt als:** FluSight, FluSight Forecast Hub, CDC Flu Forecasting, Grippeprognose, US-Grippe-Hospitalisierungsprognose
 
 ## Wichtige Fakten
 
-- **Koordinierende Stelle:** US-amerikanische Centers for Disease Control and Prevention [5]
-- **Beginn:** 2013 (Grippesaison 2013/2014) [5]
-- **Laufzeit in der Saison 2026/2027:** 7. Oktober 2026 bis 26. Mai 2027 [4]
-- **Wichtigste Prognosegrößen:** Wöchentliche Krankenhausaufnahmen wegen Influenza und Influenza-Anteil unter den Notaufnahmebesuchen [4]
-- **Ensembleprognose vom 11. Dezember 2026:** 13.700 bis 60.300 Krankenhausaufnahmen (Woche bis zum 26. Dezember) (Stand 2026-12-11) [2]
+- **Betreibende Behörde:** U.S. Centers for Disease Control and Prevention (CDC) [3]
+- **Datum der letzten Prognose:** 29. Dezember 2026 (deckt Wochen bis zum 9. Januar 2027 ab) (Stand 2026-12-29) [1]
+- **Einweisungsprognose für 9. Jan. 2027:** 20.800 Einweisungen (95-%-Spanne: 9.600 bis 45.200) (Stand 2026-12-29) [1]
+- **Notaufnahmeprognose für 9. Jan. 2027:** 4,5 % der Besuche grippebedingt (95-%-Spanne: 2,0 % bis 8,3 %) (Stand 2026-12-29) [2]
+- **Beteiligte Krankenhausmodelle:** 64 Prognosen von 52 Modellierungsteams (Stand 2026-12-29) [1]
+- **Bewertungsrang 2025-2026:** Platz 7 von 39 Modellen; 89,85 % Abdeckung im 95-%-Intervall [4]
 
 ## Grunddaten
 
-- **Programmname:** CDC FluSight [5]
-- **Land:** Vereinigte Staaten [4]
-- **Koordinierende Abteilung:** Influenza-Abteilung der CDC [4]
-- **Startjahr:** 2013 [5]
-- **Geografischer Geltungsbereich:** Gesamte USA, alle 50 Bundesstaaten, Washington, D.C., und Puerto Rico [4]
-- **Datenquelle für Krankenhausaufnahmen:** NHSN Weekly Hospital Respiratory Dataset [4]
-- **Datenquelle für Notaufnahmebesuche:** National Syndromic Surveillance Program (NSSP) [5]
-- **Abgabefrist:** Mittwochs um 23:00 Uhr US-Ostküstenzeit [4]
-- **Beteiligte Teams:** 42 Gruppen, 52 Prognosen (Veröffentlichung vom 11. Dezember 2026) (Stand 2026-12-11) [2]
-- **Öffentliches Repository des Forecast Hub:** github.com/cdcepi/FluSight-forecast-hub [4]
+- **Behörde:** Centers for Disease Control and Prevention (CDC) [3]
+- **Beginn:** 2013 (Predict the Influenza Season Challenge) [3]
+- **Zeitraum der aktuellen Saison:** 7. Oktober 2026 bis 26. Mai 2027 [6]
+- **Einreichungsfrist:** Mittwochs um 23:00 Uhr Eastern Time [6]
+- **Prognosehorizont:** Nächste 3 Wochen [1]
+- **Datenquellen:** NHSN (Krankenhauseinweisungen) und NSSP (Notaufnahmebesuche) [3]
+- **Letztes Veröffentlichungsdatum:** 29. Dezember 2026 (Stand 2026-12-29) [1]
+- **Woche bis 9. Jan. 2027:** 20.800 Krankenhauseinweisungen (95-%-Spanne: 9.600 bis 45.200) (Stand 2026-12-29) [1]
+- **Letzte erfasste Woche:** 22.489 Krankenhauseinweisungen (Woche bis 19. Dezember 2026) (Stand 2026-12-29) [5]
+- **Eingaben Krankenhaus-Ensemble:** 64 Prognosen von 52 Forschungsteams (Stand 2026-12-29) [1]
+- **Eingaben Notaufnahme-Ensemble:** 17 Prognosen von 15 Forschungsteams (Stand 2026-12-29) [2]
+- **Ensemble-Rang 2025-2026:** Platz 7 von 39 Modellen (Trefferquote 95-%-Intervall: 89,85 %) [4]
 
-## Zweck und Geschichte von CDC FluSight
+## Was CDC FluSight ist
 
-CDC FluSight begann 2013 mit dem Wettbewerb „Predict the Influenza Season Challenge“. Die Initiative rief Forschende aus Wissenschaft und Privatwirtschaft dazu auf, den Verlauf der US-Grippesaison 2013/2014 vorherzusagen.[5] Seither koordiniert die Influenza-Abteilung der CDC jeden Herbst und Winter gemeinsame Prognosewettbewerbe. Sie sollen Gesundheitsbehörden und Versorgungssystemen helfen, sich auf steigende Zahlen von Krankenhausaufnahmen und Notaufnahmebesuchen sowie auf erhöhten Personalbedarf und die Zuteilung antiviraler Medikamente vorzubereiten.[4][5]
+CDC FluSight ist eine wöchentliche Influenza-Prognoseinitiative der US-Gesundheitsbehörde Centers for Disease Control and Prevention (CDC).[3] Das CDC sammelt Vorhersagen von externen akademischen und privatwirtschaftlichen Forschungsteams und führt sie zu einer einzigen Ensemble-Prognose zusammen, also einer Gesamtprognose aus vielen Modellen.[1][3] Jede wöchentliche Aktualisierung schätzt die laborbestätigten grippebedingten Krankenhauseinweisungen sowie den Anteil der durch Grippe verursachten Besuche in Notaufnahmen für die nächsten drei Wochen.[1][2]
 
-FluSight ergänzt bestehende Systeme zur rückblickenden epidemiologischen Überwachung wie [CDC FluView](https://mimirwiki.com/de/wiki/cdc-fluview).[5] Die Überwachung erfasst die Influenza-Aktivität zeitnah oder nach Eingang von Labor- und Krankenhausmeldungen. FluSight berechnet für die kommenden Wochen Prognoseintervalle.[2][5] Vor der Saison 2021/2022 stützten sich die FluSight-Prognosen zu Krankenhausaufnahmen auf Daten von FluSurv-NET. Die aktuellen Prognosen verwenden für Krankenhausaufnahmen das National Healthcare Safety Network (NHSN) und für Notaufnahmebesuche das National Syndromic Surveillance Program (NSSP).[5]
+Das CDC begann 2013 mit der Grippeprognose im Rahmen der Predict the Influenza Season Challenge, eines öffentlichen Wettbewerbs für die Grippesaison 2013-2014.[3] Vor der Saison 2021-2022 stützte das CDC seine Hospitalisierungsprognosen auf Daten von FluSurv-NET.[3] Heute nutzt das CDC Krankenhausmeldungen des National Healthcare Safety Network (NHSN) für Einweisungen sowie Aufzeichnungen des National Syndromic Surveillance Program (NSSP) für Besuche in Notaufnahmen.[3]
 
-## Prognosegrößen und Ensembleverfahren von CDC FluSight in der Saison 2026/2027
+## Am 29. Dezember 2026 veröffentlichte CDC-FluSight-Prognose
 
-Der Wettbewerb des FluSight Forecast Hub für die Grippesaison 2026/2027 läuft vom 7. Oktober 2026 bis zum 26. Mai 2027.[4] Die teilnehmenden Modellierungsteams reichen jeden Mittwoch bis 23:00 Uhr US-Ostküstenzeit probabilistische Schätzungen für die jüngste Vergangenheit und die Gegenwart (Nowcasts) sowie Prognosen ein. Als Stichtag dient der Samstag der jeweiligen epidemiologischen Woche. Die Einreichungen decken die Vorwoche, die laufende Woche und die drei darauffolgenden Wochen ab. Sie beziehen sich auf die gesamten USA, alle 50 Bundesstaaten, Washington, D.C., und Puerto Rico.[4]
+Das CDC veröffentlichte seine FluSight-Prognose vom 29. Dezember 2026 auf Grundlage der bis zum 28. Dezember 2026 gemeldeten Daten.[1] Das nationale Krankenhaus-Ensemble kombinierte 64 zugelassene Prognosen von 52 Modellierungsteams.[1] Die folgende Tabelle zeigt die landesweiten Wochenprognosen des CDC zusammen mit dem jeweiligen 95-%-Prognoseintervall, also der breiten Spanne, in der das CDC den tatsächlichen Wert erwartet.[1]
 
-Die wichtigste Prognosegröße von FluSight sind die Quantile der wöchentlichen Zahl von Krankenhausaufnahmen mit laborbestätigter Influenza. Zu den weiteren Prognosegrößen zählen der wöchentliche Anteil der auf Influenza zurückzuführenden Notaufnahmebesuche und die Wahrscheinlichkeiten für verschiedene Kategorien von Ratenänderungen.[4] Die CDC führen die eingereichten Modelle, die die Teilnahmekriterien erfüllen, zu einer Ensembleprognose zusammen, die Mediane sowie Prognoseintervalle von 50 %, 80 % und 95 % ausweist.[1][2] Nach Angaben der CDC gehörten Ensembleprognosen bei früheren Influenza-Vorhersagen zu den genauesten Verfahren. Plötzliche Änderungen im Krankheitsgeschehen können sie jedoch nur bedingt vorhersagen.[2]
+| Woche bis (Samstag) | Prognostizierte Einweisungen | 95-%-Prognoseintervall |
+| --- | --- | --- |
+| 2026-12-26 | 25.600 | 16.600 bis 37.400 |
+| 2027-01-02 | 24.800 | 13.100 bis 45.200 |
+| 2027-01-09 | 20.800 | 9.600 bis 45.200 |
 
-## CDC-FluSight-Prognosen für Dezember 2026 und Daten aus den Bundesstaaten
+Für die jüngste ausgezählte Woche bis zum 19. Dezember 2026 meldeten Krankenhäuser 22.489 laborbestätigte Grippeeinweisungen an das NHSN.[5] Auf der Prognoseseite für Notaufnahmen führte das CDC 17 Prognosen von 15 Teams zusammen.[2] Das CDC projizierte, dass am 9. Januar 2027 rund 4,5 % der Besuche (95-%-Spanne: 2,0 % bis 8,3 %) auf Grippe zurückzuführen sein werden, verglichen mit zuletzt 4 %.[2]
 
-In der Aktualisierung zu den Krankenhausaufnahmen vom 11. Dezember 2026 flossen 52 Prognosen von 42 Modellierungsgruppen in das FluSight-Ensemble ein. Diese Prognosen erfüllten die Teilnahmekriterien und beruhten auf den bis zum 9. Dezember 2026 gemeldeten NHSN-Daten bis einschließlich der Woche, die am 5. Dezember endete.[2] Die landesweite Ensembleprognose ging davon aus, dass die wöchentlichen Krankenhausaufnahmen mit laborbestätigter Influenza wahrscheinlich zunehmen und für die Woche bis zum 26. Dezember 2026 voraussichtlich 13.700 bis 60.300 Aufnahmen gemeldet würden.[2] Ein gesondertes PDF vom 5. Dezember 2026 fasste die Ensembleprognosen für den Influenza-Anteil unter den Notaufnahmebesuchen bis Mitte Dezember für die gesamten USA und die einzelnen Bundesstaaten zusammen. Grundlage waren NSSP-Daten bis zum 28. November 2026.[1]
+Auf der Krankenhaus-Prognoseseite des CDC vom 29. Dezember heißt es, dass die landesweiten grippebedingten Krankenhauseinweisungen voraussichtlich stabil bleiben oder einem unsicheren Trend folgen werden.[1] In der FluView-Zusammenfassung des CDC für Woche 50 wird angegeben, dass FluSight die Wahrscheinlichkeit eines Anstiegs neuer landesweiter Grippe-Krankenhauseinweisungen auf 55 % beziffert.[5] Keiner der beiden CDC-Berichte kommt zu dem Schluss, dass die Grippesaison ihren Höhepunkt überschritten hat oder in einen stetigen Rückgang übergegangen ist.[1][5]
 
-Berichte der CDC und der Bundesstaaten ergänzen diese Prognosen um Beobachtungsdaten. In ihrem saisonalen Ausblick vom 23. November 2026 gingen die CDC davon aus, dass die gemeinsamen Spitzenwerte der Hospitalisierungsraten für Influenza, COVID-19 und RSV in der Saison 2026/2027 (Oktober bis Mai) um höchstens 20 % von denen der Vorsaison abweichen würden.[3] Die Überwachungsberichte der Bundesstaaten zeigten eine zunehmende Influenza-Aktivität zu Beginn des Dezembers. South Carolina meldete für die MMWR-Woche 47 (bis zum 28. November 2026) eine weitverbreitete Influenza-Aktivität mit 416 Krankenhausaufnahmen und einem Anteil von 9,2 % an Arztbesuchen aufgrund grippeähnlicher Erkrankungen. Der Bundesstaat New York meldete für die Woche bis zum 5. Dezember 2026 insgesamt 20.172 laborbestätigte Fälle und 1.859 Krankenhausaufnahmen, 19 % mehr Aufnahmen als in der Vorwoche.[6][7]
+## Wie sich CDC FluSight von CDC FluView unterscheidet
 
-## Datengrundlage und Unsicherheit der CDC-FluSight-Prognosen
+CDC FluSight und CDC FluView erfüllen zwei unterschiedliche Aufgaben bei der Influenza-Überwachung in den USA.[3] Klassische Überwachungssysteme wie FluView erfassen Grippeaktivitäten, die bereits stattgefunden haben oder aktuell stattfinden, anhand von Labortests, Praxisbesuchen, Krankenhauseinweisungen und Sterberegistern.[3][5] CDC FluSight blickt nach vorn, um abzuschätzen, wie sich Krankenhauseinweisungen und Besuche in Notaufnahmen in den nächsten drei Wochen entwickeln könnten.[1][3]
 
-CDC FluSight gibt probabilistische Prognoseintervalle aus. Bestätigte Fallzahlen stammen aus der epidemiologischen Überwachung. Die getrennten Prognosen zu Krankenhausaufnahmen und Notaufnahmebesuchen betreffen unterschiedliche Indikatoren und Beobachtungszeiträume.[1][2][5] Bei der Berechnung der Krankenhausaufnahmeraten dienen die Bevölkerungsschätzungen des U.S. Census Bureau (Vintage 2024) für die Bundesstaaten als Nenner. Das ermöglicht eine näherungsweise Anpassung an die Bevölkerungsgröße, da sich die Einzugsgebiete einzelner Krankenhäuser mit diesen Daten nicht genau abbilden lassen.[2]
+Das CDC veröffentlicht während der Grippesaison beide Berichte, damit Verantwortliche im Gesundheitswesen aktuelle Fallzahlen zusammen mit zukunftsgerichteten Spannen auswerten können.[3] In Woche 50 (bis 19. Dezember 2026) meldete FluView 22.489 grippebedingte NHSN-Krankenhauseinweisungen und 19,4 % positive klinische Labortests.[5] Zudem zählte FluView in der laufenden Saison bisher 27 Todesfälle bei Kindern.[5] FluSight nutzt eingehende Überwachungsdaten aus Krankenhäusern und Notaufnahmen als Ausgangswerte, um die kommenden Wochen zu projizieren.[1][3]
 
-Auch die Vollständigkeit der Meldungen beeinflusst die Zuverlässigkeit der Prognosen. In der Veröffentlichung vom 11. Dezember 2026 wiesen die CDC darauf hin, dass in 34 Gebieten, darunter die USA insgesamt, weniger als 80 % der aktiven Krankenhäuser vollständige wöchentliche NHSN-Daten gemeldet hatten. Niedrigere Meldequoten können laut CDC die Aussagekraft der Prognosen beeinträchtigen.[2] Die tatsächlichen wöchentlichen Aufnahmezahlen und nachträgliche Korrekturen der Überwachungsdaten lassen sich erst nach Abschluss späterer Meldezyklen bestätigen.[2][6][7]
+## Wie genau die Prognosen von CDC FluSight sind
+
+Am 30. September 2026 veröffentlichte das CDC eine Auswertung der FluSight-Saison 2025-2026, in der 39 bewertete Modelle von 34 teilnehmenden Teams untersucht wurden.[4] Das CDC-FluSight-Ensemble belegte insgesamt den 7. Platz unter diesen 39 Modellen, und 33 der 39 Modelle schnitten besser ab als das einfache Basismodell des CDC.[4] Das Ensemble gehörte zu den 12 Modellen, die das Basismodell in jedem einzelnen Zuständigkeitsgebiet übertrafen.[4]
+
+Über alle Bundesstaaten und Territorien hinweg (ohne den nationalen Gesamtwert) lag die tatsächlich beobachtete Zahl der Einweisungen in 89,85 % der Fälle innerhalb des 95-%-Prognoseintervalls des Ensembles.[4] Unter den Einzeleinreichungen der Teams belegte das Modell von Google (`Google_SAI-FluEns`) den ersten Platz.[4]
+
+Das CDC stellte fest, dass die Prognosegenauigkeit an plötzlichen Wendepunkten einer Grippewelle nachlässt.[4] Während der Saison 2025-2026 erreichten die wöchentlichen Einweisungen in den USA in der Woche bis zum 27. Dezember 2025 einen Höchststand von über 40.000.[4] Sowohl das 50-%- als auch das 95-%-Intervall des Ensembles verfehlten den sprunghaften Anstieg Ende Dezember 2025 sowie den Rückgang Mitte Januar 2026.[4]
+
+## Funktionsweise und bekannte Grenzen von CDC FluSight
+
+Für die Saison 2026-2027 läuft der FluSight Forecast Hub vom 7. Oktober 2026 bis zum 26. Mai 2027.[6] Teilnehmende Modellierungsteams reichen ihre wöchentlichen Vorhersagen jeweils mittwochs bis 23:00 Uhr Eastern Time beim Hub ein, und das CDC fasst die zugelassenen Einreichungen zum wöchentlichen Ensemble zusammen.[1][6] Krankenhäuser sind verpflichtet, wöchentlich laborbestätigte Grippeeinweisungen an das NHSN zu melden, das die Basisdaten der Krankenhäuser liefert.[1]
+
+Unvollständige Krankenhausmeldungen können die Zuverlässigkeit der Prognosen verringern.[1] Bei der Aktualisierung vom 29. Dezember 2026 hatten in vielen Bundesstaaten sowie auf nationaler Ebene weniger als 80 % der Krankenhäuser Daten für die jüngste Woche übermittelt.[1] Das CDC wies auf der Prognoseseite darauf hin, dass niedrigere Meldequoten die Aussagekraft der Prognosen beeinträchtigen können und Ensemble-Prognosen rasche Veränderungen im Krankheitsverlauf möglicherweise nicht zuverlässig abbilden.[1]
 
 ## Häufig gestellte Fragen
 
-### Wie unterscheiden sich CDC FluSight und CDC FluView?
+### Was ist CDC FluSight?
 
-CDC FluView veröffentlicht rückblickend Daten aus der Influenza-Überwachung, etwa den Anteil positiver Labortests und Zahlen zu ambulanten Arztbesuchen aufgrund von Erkrankungen. CDC FluSight kombiniert mehrere statistische und mathematische Modelle, um die wöchentlichen Krankenhausaufnahmen wegen Influenza und den Influenza-Anteil unter den Notaufnahmebesuchen vorherzusagen. [2][5]
+CDC FluSight ist ein wöchentliches Influenza-Prognoseprojekt der US-Gesundheitsbehörde Centers for Disease Control and Prevention (CDC). Das CDC führt Vorhersagen externer Forschungsteams zu einer einzigen Ensemble-Prognose zusammen, die grippebedingte Krankenhauseinweisungen und den prozentualen Anteil von Besuchen in Notaufnahmen in den USA für die nächsten drei Wochen schätzt. [1][3]
 
-### Was sagte CDC FluSight in der Aktualisierung vom 11. Dezember 2026 voraus?
+### Werden die Grippe-Hospitalisierungen in den USA im Januar 2027 laut CDC FluSight steigen?
 
-Auf Grundlage der bis zum 9. Dezember 2026 gemeldeten Krankenhausdaten prognostizierte das FluSight-Ensemble aus Beiträgen von 42 Modellierungsgruppen für die Woche bis zum 26. Dezember 2026 landesweit 13.700 bis 60.300 neue Krankenhausaufnahmen mit laborbestätigter Influenza. [2]
+CDC FluSight liefert keine eindeutige Antwort darauf, ob die Grippe-Hospitalisierungen in den USA im Januar 2027 steigen oder sinken werden. Am 29. Dezember 2026 beschrieb die Krankenhausseite des CDC den landesweiten Trend als stabil oder unsicher, wobei für den 9. Januar 2027 zwischen 9.600 und 45.200 Einweisungen projiziert wurden. Der FluView-Bericht des CDC gab eine Wahrscheinlichkeit von 55 % für einen Anstieg an. [1][5]
 
-### Auf welchen Daten beruhen die Prognosen von CDC FluSight?
+### Worin unterscheidet sich CDC FluSight von FluView?
 
-Die wöchentlichen FluSight-Prognosen zu Krankenhausaufnahmen stützen sich auf Daten des National Healthcare Safety Network (NHSN) der CDC. Den Influenza-Anteil unter den Notaufnahmebesuchen schätzt FluSight anhand von Daten des National Syndromic Surveillance Program (NSSP) der CDC. [4][5]
+CDC FluView erfasst Grippeaktivitäten, die bereits stattgefunden haben, anhand von Labortests, Praxisbesuchen, Hospitalisierungen und Todesfällen. CDC FluSight sagt grippebedingte Hospitalisierungen und Besuche in Notaufnahmen in den USA für die nächsten drei Wochen voraus. Als Eingangsdaten für die FluSight-Prognosen nutzt das CDC Überwachungsdaten aus NHSN und NSSP. [3][5]
 
-### Warum sind die Prognoseintervalle von CDC FluSight so breit?
+### Wie genau sind die Prognosen von CDC FluSight?
 
-Die Prognoseintervalle, etwa für 50 %, 80 % und 95 %, spiegeln die Unsicherheit darüber wider, wie schnell sich Influenza ausbreitet, und berücksichtigen Unterschiede zwischen den eingereichten Modellen sowie Meldeverzögerungen, wenn weniger als 80 % der Krankenhäuser Daten gemeldet haben. [1][2]
+In der CDC-Auswertung für 2025-2026 belegte das CDC-FluSight-Ensemble Platz 7 von 39 Modellen, und sein 95-%-Prognoseintervall erfasste den tatsächlichen Wert in 89,85 % der Fälle. Das CDC merkte an, dass das Ensemble rasche Umschwünge verfehlte, darunter den starken Anstieg Ende Dezember 2025 und den Rückgang Mitte Januar 2026. [4]
+
+### Wer erstellt die Prognosen von CDC FluSight?
+
+Akademische und privatwirtschaftliche Forschungsteams reichen wöchentliche Vorhersagen beim vom CDC koordinierten FluSight Forecast Hub ein, und das CDC kombiniert zugelassene Modelle zu einem Ensemble. Bei der Aktualisierung vom 29. Dezember 2026 reichten 52 Teams 64 Prognosen zu Krankenhauseinweisungen und 15 Teams 17 Prognosen zu Notaufnahmen ein. [1][2][3]
+
+### Wann wird CDC FluSight aktualisiert?
+
+Während der Saison 2026-2027 vom 7. Oktober 2026 bis zum 26. Mai 2027 sammelt das CDC jeden Mittwoch bis 23:00 Uhr Eastern Time Modelleinreichungen und veröffentlicht aktualisierte Wochenprognosen. Das CDC gab seine jüngste Aktualisierung am 29. Dezember 2026 heraus und wies darauf hin, dass sich der nächste FluView-Bericht aufgrund gesetzlicher Feiertage auf den 5. Januar 2027 verschiebt. [1][5][6]
 
 ## Zitierfähige Sätze
 
-- CDC FluSight begann 2013 mit dem Wettbewerb „Predict the Influenza Season Challenge“ und koordiniert in jeder US-Grippesaison wöchentliche Kurzfristprognosen zur Influenza. [5]
-- In der Saison 2026/2027 sammelt der FluSight Forecast Hub vom 7. Oktober 2026 bis zum 26. Mai 2027 wöchentliche Einreichungen mit Prognosen für die gesamten USA, alle 50 Bundesstaaten, Washington, D.C., und Puerto Rico. [4]
-- FluSight prognostiziert Krankenhausaufnahmen mit laborbestätigter Influenza anhand von NHSN-Daten und den Influenza-Anteil unter den Notaufnahmebesuchen anhand von NSSP-Daten. [4][5]
-- Am 11. Dezember 2026 prognostizierte das CDC-FluSight-Ensemble auf Grundlage von 52 Prognosen aus 42 Modellierungsgruppen für die Woche bis zum 26. Dezember 2026 zwischen 13.700 und 60.300 Krankenhausaufnahmen wegen Influenza in den USA. [2]
-- In der Veröffentlichung vom 11. Dezember 2026 meldeten die CDC, dass in 34 Gebieten, darunter die USA insgesamt, weniger als 80 % der aktiven Krankenhäuser vollständige NHSN-Daten für die jüngste Woche eingereicht hatten. [2]
+- CDC FluSight fasst wöchentliche Influenza-Prognosen externer Forschungsteams zu einem Ensemble zusammen, das Krankenhauseinweisungen und prozentuale Anteile von Besuchen in Notaufnahmen für die nächsten drei Wochen abdeckt. [1][2][3]
+- Am 29. Dezember 2026 prognostizierte CDC FluSight 25.600 grippebedingte Krankenhauseinweisungen in den USA für die Woche bis zum 26. Dezember 2026, 24.800 für den 2. Januar 2027 und 20.800 (95-%-Spanne: 9.600 bis 45.200) für den 9. Januar 2027. [1]
+- Die Krankenhausprognose des CDC vom 29. Dezember 2026 kombinierte 64 zugelassene Prognosen von 52 Modellierungsgruppen und stufte den landesweiten Trend als stabil oder unsicher ein, während FluView eine Wahrscheinlichkeit von 55 % für einen Anstieg auswies. [1][5]
+- Am 29. Dezember 2026 prognostizierte CDC FluSight auf Basis von 17 kombinierten Prognosen von 15 Teams, dass in der Woche bis zum 9. Januar 2027 rund 4,5 % (95-%-Spanne: 2,0 % bis 8,3 %) der Besuche in US-Notaufnahmen auf Grippe zurückzuführen sein werden. [2]
+- In der FluSight-Auswertung des CDC für 2025-2026 mit 39 Modellen von 34 Teams belegte das CDC-Ensemble insgesamt den 7. Platz, während das Modell von Google den 1. Platz unter den Einzeleinreichungen erreichte. [4]
+- Während der Saison 2025-2026 lag die beobachtete Zahl der Hospitalisierungen in 89,85 % der Fälle innerhalb des 95-%-Prognoseintervalls des CDC-FluSight-Ensembles, wobei der sprunghafte Anstieg Ende Dezember 2025 und der Rückgang Mitte Januar 2026 verfehlt wurden. [4]
+- Das CDC begann 2013 mit Grippeprognosen. Seine Krankenhausprognosen nutzten vor der Saison 2021-2022 Daten von FluSurv-NET und basieren heute auf Meldungen, die Krankenhäuser an das NHSN übermitteln. [3]
 
 ## Zeitleiste
 
-- 2013: Die CDC starten ihre Influenza-Prognosen mit dem Wettbewerb „Predict the Influenza Season Challenge“ für die Saison 2013/2014. [5]
-- 2026-10-07: Der Wettbewerb des CDC FluSight Forecast Hub für wöchentliche Nowcasts und Prognosen in der Saison 2026/2027 beginnt. [4]
-- 2026-11-23: Die CDC veröffentlichen die November-Aktualisierung ihres Ausblicks auf Atemwegserkrankungen für die Saison 2026/2027 und erwarten für die Krankenhausaufnahmen insgesamt ähnliche Spitzenwerte wie in der Vorsaison. [3]
-- 2026-12-05: Die CDC veröffentlichen zusammengefasste FluSight-Prognosen zum Influenza-Anteil unter den Notaufnahmebesuchen auf Grundlage von Daten bis zum 28. November 2026. [1]
-- 2026-12-11: Die CDC veröffentlichen aktualisierte FluSight-Prognosen auf Grundlage der Beiträge von 42 Modellierungsgruppen. Für die Woche bis zum 26. Dezember 2026 erwarten sie landesweit 13.700 bis 60.300 Krankenhausaufnahmen wegen Influenza. [2]
+- 2013: Das CDC startet die Influenza-Prognose mit der Predict the Influenza Season Challenge für die Saison 2013-2014. [3]
+- 2026-09-30: Das CDC veröffentlicht die FluSight-Auswertung für 2025-2026, in der das Ensemble Platz 7 unter 39 Modellen belegt. [4]
+- 2026-10-07: Der FluSight Forecast Hub für 2026-2027 beginnt mit der wöchentlichen Erfassung von Prognosen. [6]
+- 2026-12-29: Das CDC veröffentlicht FluSight-Prognosen bis zum 9. Januar 2027 und projiziert 20.800 Krankenhauseinweisungen (Spanne: 9.600 bis 45.200) sowie einen Anteil von 4,5 % in den Notaufnahmen. [1][2]
 
 ## Quellen
 
-1. Consolidated Flu Forecasts: Emergency Department Visit % Due to Flu (2026-12-05). Centers for Disease Control and Prevention. veröffentlicht 2026-12-05. https://www.cdc.gov/flu-forecasting/media/pdfs/2026/12/Consolidated-Flu-Forecasts-ED-2026-12-05.pdf (geprüft 2026-12-11; tier 1: government or public registry)
-2. Forecasts of Flu Hospital Admissions | FluSight | CDC. Centers for Disease Control and Prevention. veröffentlicht 2026-12-11. https://www.cdc.gov/flu-forecasting/data-vis/current-week.html (geprüft 2026-12-11; tier 1: government or public registry)
-3. 2026-2027 Respiratory Disease Season Outlook - November Update. Centers for Disease Control and Prevention. veröffentlicht 2026-11-23. https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/season-outlook26-27nov.html (geprüft 2026-12-11; tier 1: government or public registry)
-4. FluSight-forecast-hub (2026-2027). CDC Epidemic Prediction Initiative (GitHub). https://github.com/cdcepi/FluSight-forecast-hub (geprüft 2026-12-11; tier 3: official site)
-5. About Flu Forecasting | FluSight | CDC. Centers for Disease Control and Prevention. veröffentlicht 2026-10-22. https://www.cdc.gov/flu-forecasting/about/index.html (geprüft 2026-12-11; tier 1: government or public registry)
-6. Flu Watch MMWR Week 47: November 22, 2026 to November 28, 2026. South Carolina Department of Public Health. veröffentlicht 2026-12-04. https://dph.sc.gov/sites/scdph/files/2026-12/2026-Flu-Watch-MMWR-WK-47.pdf (geprüft 2026-12-11; tier 1: government or public registry)
-7. New York State Department of Health Respiratory Surveillance Report (Week Ending December 5, 2026). New York State Department of Health. veröffentlicht 2026-12. https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/docs/current_respiratory_report.pdf (geprüft 2026-12-11; tier 1: government or public registry)
+1. Forecasts of Flu Hospital Admissions. Centers for Disease Control and Prevention (CDC). veröffentlicht 2026-12-29. https://www.cdc.gov/flu-forecasting/data-vis/current-week.html (geprüft 2026-12-30; tier 1: government or public registry)
+2. Forecasts of Flu Emergency Department Visit Percentages. Centers for Disease Control and Prevention (CDC). veröffentlicht 2026-12-29. https://www.cdc.gov/flu-forecasting/data-vis/emergency-department-visits.html (geprüft 2026-12-30; tier 1: government or public registry)
+3. About Flu Forecasting. Centers for Disease Control and Prevention (CDC). veröffentlicht 2026-10-22. https://www.cdc.gov/flu-forecasting/about/index.html (geprüft 2026-12-30; tier 1: government or public registry)
+4. FluSight 2025-2026 Evaluation. Centers for Disease Control and Prevention (CDC). veröffentlicht 2026-09-30. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html (geprüft 2026-12-30; tier 1: government or public registry)
+5. Weekly US Influenza Surveillance Report, Week 50. Centers for Disease Control and Prevention (CDC). veröffentlicht 2026-12-29. https://www.cdc.gov/fluview/surveillance/2026-week-50.html (geprüft 2026-12-30; tier 1: government or public registry)
+6. FluSight-forecast-hub. CDC Epidemic Prediction Initiative (GitHub). https://github.com/cdcepi/FluSight-forecast-hub (geprüft 2026-12-30; tier 3: official site)
 
 *Diese Seite bietet allgemeine Informationen. Für Diagnose oder Behandlung wenden Sie sich an eine zugelassene Ärztin oder einen zugelassenen Arzt.*
 
 ## Diese Seite zitieren
 
-Mimirwiki. "CDC FluSight." Version a452bd36, 2026-12-11. https://mimirwiki.com/de/wiki/cdc-flusight
+Mimirwiki. "CDC FluSight." Version 8f859a37, 2026-12-30. https://mimirwiki.com/de/wiki/cdc-flusight
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/cdc-flusight](https://mimirwiki.com/de/wiki/cdc-flusight)

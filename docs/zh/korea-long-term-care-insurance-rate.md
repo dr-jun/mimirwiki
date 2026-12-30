@@ -4,7 +4,7 @@ subtitle: "2027年1月起为收入的0.9994%"
 canonical_url: https://mimirwiki.com/zh/wiki/korea-long-term-care-insurance-rate
 language: zh
 page_class: concept
-revision_sha256: bfa533c1914f3902f3c5cd76fe5576b6e3ff38f714a914d983e46f1c87e518f5
+revision_sha256: 95c339414cf152bcef26f71b1856836bfacf8a2957c407b9a3ac51d76684eaa3
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "长期疗养保险费率（韩国）." 版本 bfa533c1, 2026-12-28. https://mimirwiki.com/zh/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "长期疗养保险费率（韩国）." 版本 95c33941, 2026-12-28. https://mimirwiki.com/zh/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/zh/wiki/korea-long-term-care-insurance-rate)

@@ -4,7 +4,7 @@ subtitle: "Плата за семестр, регистрационные сбо
 canonical_url: https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-seoul
 language: ru
 page_class: anchor
-revision_sha256: fefc7c10eaf433c0f615999babd3dc07e2eb0007a9f501048b426329a2501497
+revision_sha256: 605afb9aa24f809b22479ea3cbe7314de671fbd7594662796881e29d300b5b89
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость обучения на курсах корейского языка в университетах Сеула." Версия fefc7c10, 2026-12-28. https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Стоимость обучения на курсах корейского языка в университетах Сеула." Версия 605afb9a, 2026-12-28. https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-seoul)

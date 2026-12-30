@@ -4,7 +4,7 @@ subtitle: "One-term tuition, application fees, and 2027 dates at twelve universi
 canonical_url: https://mimirwiki.com/wiki/korean-language-program-tuition-in-daegu
 language: en
 page_class: anchor
-revision_sha256: c7e242ef211d429538a2572b15173c09255c2c7e127188cbab23de38099c7964
+revision_sha256: 25eaa5d84d43d79c0649f275b50d6150cbe1862beb63f04a07f39deda0807ba8
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ Keimyung College University, Daegu Health College, and Suseong University requir
 
 ## Cite this page
 
-Mimirwiki. "Korean language program tuition at universities in Daegu and Gyeongsan." Version c7e242ef, 2026-12-29. https://mimirwiki.com/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "Korean language program tuition at universities in Daegu and Gyeongsan." Version 25eaa5d8, 2026-12-29. https://mimirwiki.com/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/wiki/korean-language-program-tuition-in-daegu)

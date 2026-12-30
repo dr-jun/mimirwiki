@@ -4,7 +4,7 @@ subtitle: "Studiengebühren pro Trimester bzw. Kursabschnitt, Bewerbungsgebühre
 canonical_url: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu
 language: de
 page_class: anchor
-revision_sha256: 74a902cdc06207ec0397649eb04f765b23d55b5bf01e203a5c528e4ad8b8d3ac
+revision_sha256: 199200f5bf72de7f761d31e1979a98cc472ccae6a3b447c5b7981a4f52b9dd4c
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ Die Keimyung College University, das Daegu Health College und die Suseong Univer
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Hochschulen in Daegu und Gyeongsan." Version 74a902cd, 2026-12-29. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Hochschulen in Daegu und Gyeongsan." Version 199200f5, 2026-12-29. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-daegu)

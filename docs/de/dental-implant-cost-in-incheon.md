@@ -4,7 +4,7 @@ subtitle: "Preise pro Zahn von 14 Zahnkliniken und amtliche Statistiken für Inc
 canonical_url: https://mimirwiki.com/de/wiki/dental-implant-cost-in-incheon
 language: de
 page_class: anchor
-revision_sha256: 677440eee6cef1e37ba3b05b7943434be79c4d4b3547ba23e1c0788e41205c4f
+revision_sha256: cec83709df9524467ad8e7f724d877afc28bc25c73aee9a1029080d97a097cfe
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ Der südkoreanische National Health Insurance Service übernimmt bis zu zwei Zah
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kosten für Zahnimplantate in Incheon." Version 677440ee, 2026-12-29. https://mimirwiki.com/de/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "Kosten für Zahnimplantate in Incheon." Version cec83709, 2026-12-29. https://mimirwiki.com/de/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/de/wiki/dental-implant-cost-in-incheon)

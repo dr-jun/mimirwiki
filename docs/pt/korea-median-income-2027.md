@@ -4,7 +4,7 @@ subtitle: "A linha de renda que decide quem recebe benefícios sociais"
 canonical_url: https://mimirwiki.com/pt/wiki/korea-median-income-2027
 language: pt
 page_class: concept
-revision_sha256: ac37bfe258bea3859dfaed717fe3d0a15621cd49f2ed7f979734ee2dff89071c
+revision_sha256: bc8d17bd9a74ad6e8a0cc168340734ed1dccb614b492129e71c51f635a56e1f0
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ O Comitê Central de Segurança de Subsistência, presidido pelo Ministro da Sa�
 
 ## Citar esta página
 
-Mimirwiki. "Renda mediana padrão na Coreia do Sul (2027)." Versão ac37bfe2, 2026-12-28. https://mimirwiki.com/pt/wiki/korea-median-income-2027
+Mimirwiki. "Renda mediana padrão na Coreia do Sul (2027)." Versão bc8d17bd, 2026-12-28. https://mimirwiki.com/pt/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-median-income-2027](https://mimirwiki.com/pt/wiki/korea-median-income-2027)

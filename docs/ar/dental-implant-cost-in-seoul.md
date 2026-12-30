@@ -4,7 +4,7 @@ subtitle: "أسعار السن الواحد في 19 عيادة ومستشفى"
 canonical_url: https://mimirwiki.com/ar/wiki/dental-implant-cost-in-seoul
 language: ar
 page_class: anchor
-revision_sha256: f389e7e169cdc5a39313e10ee33b00601ad20cc935ebbbe0a84de523fc16df39
+revision_sha256: 2d321ba9ea96468a0e0a4aabff61c2018579e7bac4db101d1f0630fe9b3b95dc
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تكلفة زراعة الأسنان في سيول." الإصدار f389e7e1, 2026-12-29. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "تكلفة زراعة الأسنان في سيول." الإصدار 2d321ba9, 2026-12-29. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/ar/wiki/dental-implant-cost-in-seoul)

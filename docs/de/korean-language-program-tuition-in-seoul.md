@@ -4,7 +4,7 @@ subtitle: "Gebühren pro Kursabschnitt, Bewerbungsgebühren und Termine 2027 an 
 canonical_url: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
 language: de
 page_class: anchor
-revision_sha256: 63d86c86a529ab87e5107164fea507b967b38741de842cff74b851c846078489
+revision_sha256: bf873e95eb4db1d1af4d3b4d1e4d0f1a62006bfef4ce9faf512957b43ee6f64b
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ Multipliziert man die Gebühr pro Kursabschnitt mit vier Abschnitten, ergeben si
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul." Version 63d86c86, 2026-12-28. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Universitäten in Seoul." Version bf873e95, 2026-12-28. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-seoul)

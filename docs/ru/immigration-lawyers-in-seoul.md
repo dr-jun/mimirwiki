@@ -4,7 +4,7 @@ subtitle: "Основные телефоны, языки консультаци�
 canonical_url: https://mimirwiki.com/ru/wiki/immigration-lawyers-in-seoul
 language: ru
 page_class: anchor
-revision_sha256: 7b267870b00c28dda81d51f1fdf481836c61c9690f496bacbd6923cddff4d31f
+revision_sha256: c79d2523a1440b1601d70692cd7b30bb1fedb7f2f5839313c3899eb5c841fcc3
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Иммиграционные и визовые адвокаты в Сеуле." Версия 7b267870, 2026-12-29. https://mimirwiki.com/ru/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "Иммиграционные и визовые адвокаты в Сеуле." Версия c79d2523, 2026-12-29. https://mimirwiki.com/ru/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/ru/wiki/immigration-lawyers-in-seoul)

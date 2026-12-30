@@ -4,7 +4,7 @@ subtitle: "가격을 홈페이지에 공개한 치과 14곳의 제품별 금액�
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-incheon
 language: ko
 page_class: anchor
-revision_sha256: 81727bb347967929b7b3252902741b59611a84dff0d828427dfdbcface360eb0
+revision_sha256: 3213200f07327ba3d40301d3c110a1e34fcd6441f2654f41f90a5d72af728c16
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "인천의 임플란트 가격." 버전 81727bb3, 2026-12-29. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "인천의 임플란트 가격." 버전 3213200f, 2026-12-29. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-incheon)

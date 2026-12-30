@@ -4,7 +4,7 @@ subtitle: "대학 12곳의 한 학기 등록금, 전형료, 2027년 일정 비�
 canonical_url: https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-daegu
 language: ko
 page_class: anchor
-revision_sha256: 734dfd90c7a14c80c25745fe3d296a8579c41a182a7b365d45a20cec0d9908e0
+revision_sha256: 69b8c63e6d19d6b93112f53bd0b2d882e44f864f58c346058ac0e3a21cef8023
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "대구·경산 대학의 한국어 과정 등록금." 버전 734dfd90, 2026-12-29. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "대구·경산 대학의 한국어 과정 등록금." 버전 69b8c63e, 2026-12-29. https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/ko/wiki/korean-language-program-tuition-in-daegu)

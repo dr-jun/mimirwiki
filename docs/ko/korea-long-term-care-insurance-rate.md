@@ -4,7 +4,7 @@ subtitle: "2027년 1월부터 소득의 0.9994%"
 canonical_url: https://mimirwiki.com/ko/wiki/korea-long-term-care-insurance-rate
 language: ko
 page_class: concept
-revision_sha256: b22b9d663658ad3456a09a3bcc981ed5342cdb9b582c99088e59826a51956ef5
+revision_sha256: 0d955818b4c22b07d9635612d2986f8ba2540c29617535d65f2227009f568a7d
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "장기요양보험료율." 버전 b22b9d66, 2026-12-28. https://mimirwiki.com/ko/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "장기요양보험료율." 버전 0d955818, 2026-12-28. https://mimirwiki.com/ko/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/ko/wiki/korea-long-term-care-insurance-rate)

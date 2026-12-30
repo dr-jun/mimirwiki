@@ -4,7 +4,7 @@ subtitle: "Rette per trimestre, quote di iscrizione e calendario 2027 in 27 univ
 canonical_url: https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul
 language: it
 page_class: anchor
-revision_sha256: 7196a79b98f763748bc2857077f77a0bca7fe8aff637cf77f1cd15744c9374da
+revision_sha256: ba6ae79d8fb75f0c199abc7d8f23dd56301cb0f897271394bcd5978a12e00099
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ Moltiplicando la retta trimestrale per quattro trimestri si ottiene una retta an
 
 ## Cita questa pagina
 
-Mimirwiki. "Rette dei programmi di lingua coreana nelle università di Seul." Versione 7196a79b, 2026-12-28. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Rette dei programmi di lingua coreana nelle università di Seul." Versione ba6ae79d, 2026-12-28. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-seoul)

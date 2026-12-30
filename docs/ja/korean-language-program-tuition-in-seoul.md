@@ -4,7 +4,7 @@ subtitle: "27大学の1学期あたりの学費、選考料・入学金、およ
 canonical_url: https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul
 language: ja
 page_class: anchor
-revision_sha256: 55c210f654bd4241b1f097cc4317124e023162a3d2294ec7dd1273241e2bc57a
+revision_sha256: 86eb761d194c14c55a0f23ef0d734a2c398101c6892746fed12b47b676d50cac
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ D-4-1（一般語学研修）ビザを必要とする外国人留学生がソウ
 
 ## このページを引用する
 
-Mimirwiki. "ソウルの大学における韓国語課程の学費." 版 55c210f6, 2026-12-28. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "ソウルの大学における韓国語課程の学費." 版 86eb761d, 2026-12-28. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-seoul)

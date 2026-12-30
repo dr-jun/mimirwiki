@@ -4,7 +4,7 @@ subtitle: "सियोल के 19 विधि कार्यालयों
 canonical_url: https://mimirwiki.com/hi/wiki/immigration-lawyers-in-seoul
 language: hi
 page_class: anchor
-revision_sha256: ae16fae462ef48badb06a69977df1ea8481a75d28f336d1dca373441bc5e4483
+revision_sha256: 755b82c024f957f525c028da82f079d9d81f3e7d9fb81408e80dec6018f93490
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सियोल में आव्रजन और वीज़ा वकील." संस्करण ae16fae4, 2026-12-29. https://mimirwiki.com/hi/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "सियोल में आव्रजन और वीज़ा वकील." संस्करण 755b82c0, 2026-12-29. https://mimirwiki.com/hi/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/hi/wiki/immigration-lawyers-in-seoul)

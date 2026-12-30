@@ -4,7 +4,7 @@ subtitle: "仁川の歯科医院14院が公開する1本あたりの料金と202
 canonical_url: https://mimirwiki.com/ja/wiki/dental-implant-cost-in-incheon
 language: ja
 page_class: anchor
-revision_sha256: fb1c6bdd21380d9247379453fa5701d4793cd579098e096ac1426c132ff5e92c
+revision_sha256: 3e8f94d49ee7168a8ec7d27fc78c39f28e5e9da491646cb0db8573589825f5d7
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ HIRAの報告基準に基づき、これらの公式統計額は埋入手術費�
 
 ## このページを引用する
 
-Mimirwiki. "仁川のインプラント費用." 版 fb1c6bdd, 2026-12-29. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "仁川のインプラント費用." 版 3e8f94d4, 2026-12-29. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/ja/wiki/dental-implant-cost-in-incheon)

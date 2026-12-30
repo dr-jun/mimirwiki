@@ -4,7 +4,7 @@ subtitle: "0.9994% من الدخل اعتباراً من يناير 2027"
 canonical_url: https://mimirwiki.com/ar/wiki/korea-long-term-care-insurance-rate
 language: ar
 page_class: concept
-revision_sha256: 01c865e5f9867925b28fccd77f165ec9056212cadd0a6f4cdf26b059c129605f
+revision_sha256: d828f92801b324e8379bf8c3691205101fd0340f669f33a2a688337d59dcafb8
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "معدل اشتراك تأمين الرعاية طويلة الأجل (كوريا الجنوبية)." الإصدار 01c865e5, 2026-12-28. https://mimirwiki.com/ar/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "معدل اشتراك تأمين الرعاية طويلة الأجل (كوريا الجنوبية)." الإصدار d828f928, 2026-12-28. https://mimirwiki.com/ar/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/ar/wiki/korea-long-term-care-insurance-rate)

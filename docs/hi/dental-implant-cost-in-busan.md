@@ -4,7 +4,7 @@ subtitle: "16 डेंटल क्लीनिकों और अस्पत
 canonical_url: https://mimirwiki.com/hi/wiki/dental-implant-cost-in-busan
 language: hi
 page_class: anchor
-revision_sha256: 3374a74c3abb0ba3d3880adb6e156022d58dcdc7f3311342e56f462c313a7de0
+revision_sha256: bec8be2d1ac365ce9dc4bd407066d97516cc22ab21dad7a967dfb6ddae8e7a13
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ CA, BA और SOI, Osstem के उत्पाद प्रकार हैं
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बुसान में डेंटल इम्प्लांट की लागत." संस्करण 3374a74c, 2026-12-28. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-busan
+Mimirwiki. "बुसान में डेंटल इम्प्लांट की लागत." संस्करण bec8be2d, 2026-12-28. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/hi/wiki/dental-implant-cost-in-busan)

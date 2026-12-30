@@ -4,7 +4,7 @@ subtitle: "Main phone numbers, consultation languages, and hours for 19 Seoul la
 canonical_url: https://mimirwiki.com/wiki/immigration-lawyers-in-seoul
 language: en
 page_class: anchor
-revision_sha256: 1ccd4a5bac6deb9d8a3f7de24a3c758de86e64acb9d8086541def917878c039e
+revision_sha256: 280942bf7041e4d53fa9bf2d6b84e84e8f2b17f2ce4d424c9fe623562d51dd20
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ The 1345 Immigration Contact Center is the Ministry of Justice helpline for immi
 
 ## Cite this page
 
-Mimirwiki. "Immigration and visa lawyers in Seoul." Version 1ccd4a5b, 2026-12-29. https://mimirwiki.com/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "Immigration and visa lawyers in Seoul." Version 280942bf, 2026-12-29. https://mimirwiki.com/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/wiki/immigration-lawyers-in-seoul)

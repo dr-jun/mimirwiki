@@ -4,7 +4,7 @@ subtitle: "Die Einkommensgrenze, die über den Anspruch auf Sozialleistungen ent
 canonical_url: https://mimirwiki.com/de/wiki/korea-median-income-2027
 language: de
 page_class: concept
-revision_sha256: 42c8ec90718c0e006abe5dbe353653bd7dfca1b66c4a8b82838a0f11b54de1b2
+revision_sha256: 6e5036422cce4b46e3612be04e35de9620561b6bbb7171feaca46cf543df494c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ Der Zentrale Ausschuss für Existenzsicherung (Central Living Security Committee
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Standard-Medianeinkommen in Südkorea (2027)." Version 42c8ec90, 2026-12-28. https://mimirwiki.com/de/wiki/korea-median-income-2027
+Mimirwiki. "Standard-Medianeinkommen in Südkorea (2027)." Version 6e503642, 2026-12-28. https://mimirwiki.com/de/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-median-income-2027](https://mimirwiki.com/de/wiki/korea-median-income-2027)

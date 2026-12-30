@@ -4,7 +4,7 @@ subtitle: "La soglia di reddito che stabilisce chi ha diritto alle prestazioni a
 canonical_url: https://mimirwiki.com/it/wiki/korea-median-income-2027
 language: it
 page_class: concept
-revision_sha256: 59a530aa0c6912a6321178bc044151872e2c6ab560efb4a3996908a8c719b241
+revision_sha256: 106bab481c5e10277337819fb481070954354fe1620436ec4206b4e327fd963e
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ Il Comitato centrale per la sicurezza dei mezzi di sussistenza, presieduto dal M
 
 ## Cita questa pagina
 
-Mimirwiki. "Reddito mediano di riferimento in Corea del Sud (2027)." Versione 59a530aa, 2026-12-28. https://mimirwiki.com/it/wiki/korea-median-income-2027
+Mimirwiki. "Reddito mediano di riferimento in Corea del Sud (2027)." Versione 106bab48, 2026-12-28. https://mimirwiki.com/it/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-median-income-2027](https://mimirwiki.com/it/wiki/korea-median-income-2027)

@@ -4,7 +4,7 @@ subtitle: "ソウルの法律事務所19か所の代表電話、相談言語、�
 canonical_url: https://mimirwiki.com/ja/wiki/immigration-lawyers-in-seoul
 language: ja
 page_class: anchor
-revision_sha256: 07b58eda8cc9129ca510afd0c8ec790c06d0881917215bff5c27bc380e9a189a
+revision_sha256: 10527297f9c62e496b33b9577e5c2884966001cb13496348709ccc3427b81073
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ソウルの出入国・ビザ弁護士." 版 07b58eda, 2026-12-29. https://mimirwiki.com/ja/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "ソウルの出入国・ビザ弁護士." 版 10527297, 2026-12-29. https://mimirwiki.com/ja/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/ja/wiki/immigration-lawyers-in-seoul)

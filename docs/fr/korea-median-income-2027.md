@@ -4,7 +4,7 @@ subtitle: "Le seuil de revenu qui détermine l'attribution des aides sociales"
 canonical_url: https://mimirwiki.com/fr/wiki/korea-median-income-2027
 language: fr
 page_class: concept
-revision_sha256: 3809100bec5ab1550b5a44940c9ad1db3ace2d9975179f4a8c1a748639177829
+revision_sha256: 3caba3f478f360f17c46ba6654984922647eeda46b02895d26177987d528fd75
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ Le Comité central de sécurité des conditions de vie, présidé par le ministr
 
 ## Citer cette page
 
-Mimirwiki. "Revenu médian de référence en Corée du Sud (2027)." Version 3809100b, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-median-income-2027
+Mimirwiki. "Revenu médian de référence en Corée du Sud (2027)." Version 3caba3f4, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-median-income-2027](https://mimirwiki.com/fr/wiki/korea-median-income-2027)

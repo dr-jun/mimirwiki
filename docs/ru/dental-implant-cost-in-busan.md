@@ -4,7 +4,7 @@ subtitle: "Цены за один зуб, опубликованные 16 сто
 canonical_url: https://mimirwiki.com/ru/wiki/dental-implant-cost-in-busan
 language: ru
 page_class: anchor
-revision_sha256: 43785dd6a6c7d2a1c0869bd40380546a528b1b1c3008c3474a1dda3919ec6008
+revision_sha256: b1d834d4986e513485b82aa5c87690255854c98fa9ff4e80b7cd5d056699e429
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ CA, BA и SOI - это линейки продукции Osstem. В разных
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость зубных имплантатов в Пусане." Версия 43785dd6, 2026-12-28. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-busan
+Mimirwiki. "Стоимость зубных имплантатов в Пусане." Версия b1d834d4, 2026-12-28. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/ru/wiki/dental-implant-cost-in-busan)

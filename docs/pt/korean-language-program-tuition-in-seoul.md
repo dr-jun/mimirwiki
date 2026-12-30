@@ -4,7 +4,7 @@ subtitle: "Propinas por período letivo, taxas de candidatura e datas de 2027 em
 canonical_url: https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul
 language: pt
 page_class: anchor
-revision_sha256: 3121712cf02f036373b1570170cde9beb4c8f0be7cd72f1cccfa1dfa0bbf59be
+revision_sha256: 72789cb6755cb0beec66c89b48954c7ac07565ebb4824f906b05bc8afb864b6b
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ Multiplicando a propina por período por quatro períodos, obtém-se uma propina
 
 ## Citar esta página
 
-Mimirwiki. "Propinas dos cursos de língua coreana em universidades de Seul." Versão 3121712c, 2026-12-28. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Propinas dos cursos de língua coreana em universidades de Seul." Versão 72789cb6, 2026-12-28. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-seoul)

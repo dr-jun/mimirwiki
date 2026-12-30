@@ -4,7 +4,7 @@ subtitle: "Цены за один зуб, опубликованные 19 кли
 canonical_url: https://mimirwiki.com/ru/wiki/dental-implant-cost-in-seoul
 language: ru
 page_class: anchor
-revision_sha256: c0e755d50cc5afebe1b6690a7dba9576783035aa817a13505c9d2694166c9944
+revision_sha256: 7a07058785b146cef9d491b01b3375214d76d315f6482097c10cb10cd5b728d9
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость зубных имплантов в Сеуле." Версия c0e755d5, 2026-12-29. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "Стоимость зубных имплантов в Сеуле." Версия 7a070587, 2026-12-29. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/ru/wiki/dental-implant-cost-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "Frais par session, frais de dossier et dates 2027 dans 27 université
 canonical_url: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul
 language: fr
 page_class: anchor
-revision_sha256: 2729e0b0d8c976993b641675061bd661c0b7a5b4bbfb226ce07a478c5ab36e7c
+revision_sha256: c234beaf4ff326e9f5a55407d975f0a8e1b0bc62db3cba381d92b508016bb53b
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ En multipliant les frais par session par quatre sessions, on obtient des frais d
 
 ## Citer cette page
 
-Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Séoul." Version 2729e0b0, 2026-12-28. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Séoul." Version c234beaf, 2026-12-28. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-seoul)

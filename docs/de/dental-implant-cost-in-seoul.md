@@ -4,7 +4,7 @@ subtitle: "Veröffentlichte Preise pro Zahn von 19 Zahnkliniken und Krankenhäus
 canonical_url: https://mimirwiki.com/de/wiki/dental-implant-cost-in-seoul
 language: de
 page_class: anchor
-revision_sha256: b568d2fac40536fc6f33b63c65149d04b51b675b57862764bafc730e516f486b
+revision_sha256: 87a892144196fbc779525ecc3f676d329b4e5b458b99672b37c3433c5276e385
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ Ja. Erwachsene ab 65 Jahren mit einigen verbleibenden natürlichen Zähnen erhal
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kosten für Zahnimplantate in Seoul." Version b568d2fa, 2026-12-29. https://mimirwiki.com/de/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "Kosten für Zahnimplantate in Seoul." Version 87a89214, 2026-12-29. https://mimirwiki.com/de/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/de/wiki/dental-implant-cost-in-seoul)

@@ -1,13 +1,13 @@
 ---
 title: "CDC FluSight"
-subtitle: "Initiative collaborative de prévision à court terme de la grippe des Centres américains de contrôle et de prévention des maladies"
+subtitle: "Prévision de la grippe aux États-Unis jusqu'au 9 janvier 2027"
 canonical_url: https://mimirwiki.com/fr/wiki/cdc-flusight
 language: fr
 page_class: entity
-revision_sha256: 3a20e055bb19ba9f76245dd69b08845aa9a7eb69b5d59596388595862fe58891
-date_modified: 2026-12-11
+revision_sha256: f14ac0d1e3be151ca97c71c113e44ceb20c75dc92214ee85c2cee6659eb05a59
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 7
+source_count: 6
 alternates:
   md: https://mimirwiki.com/fr/wiki/cdc-flusight.md
   txt: https://mimirwiki.com/fr/wiki/cdc-flusight.txt
@@ -31,106 +31,133 @@ translations:
 
 # CDC FluSight
 
-> CDC FluSight est le programme de prévision hebdomadaire de la grippe des CDC, actif chaque année d’octobre à mai. Complémentaire de la surveillance rétrospective assurée notamment par CDC FluView, il combine les modèles probabilistes d’équipes universitaires et du secteur privé pour prévoir, jusqu’à plusieurs semaines à l’avance, le nombre hebdomadaire d’hospitalisations pour grippe confirmée en laboratoire et la part hebdomadaire des passages aux urgences attribuables à la grippe. Le 11 décembre 2026, 42 groupes de modélisation ont contribué avec 52 prévisions.
+> Dans sa mise à jour du 29 décembre 2026, CDC FluSight a prévu environ 20 800 admissions à l'hôpital pour grippe aux États-Unis (fourchette de 9 600 à 45 200) pour la semaine se terminant le 9 janvier 2027, indiquant une tendance nationale stable ou incertaine. CDC FluSight a projeté environ 25 600 admissions pour la semaine close le 26 décembre 2026 et environ 24 800 pour celle close le 2 janvier 2027. La prévision d'ensemble hospitalière a combiné 64 prévisions issues de 52 équipes de recherche. CDC FluView recense les cas déjà survenus, tandis que CDC FluSight projette les semaines à venir. Lors de l'évaluation de la saison 2025-2026 des CDC, l'ensemble s'est classé 7e sur 39 modèles et a manqué les hausses et baisses soudaines.
 
-CDC FluSight est une initiative collaborative de prévision à court terme de la grippe, coordonnée depuis 2013 par les Centres américains de contrôle et de prévention des maladies (CDC). Chaque saison grippale, elle combine les prévisions probabilistes d’équipes de modélisation externes pour produire des prévisions d’ensemble du nombre hebdomadaire d’hospitalisations pour grippe et de la part hebdomadaire des passages aux urgences attribuables à la grippe aux États-Unis.
+CDC FluSight est une prévision hebdomadaire sur la grippe produite par les Centres américains pour le contrôle et la prévention des maladies (Centers for Disease Control and Prevention, CDC) en combinant les prédictions de plusieurs équipes de recherche. CDC FluSight prévoit les admissions à l'hôpital pour grippe aux États-Unis ainsi que la part des passages aux urgences causés par la grippe pour les trois semaines suivantes. Les CDC coordonnent le projet lors de chaque saison annuelle de grippe.
 
-**Aussi connu sous le nom de:** FluSight, FluSight Forecast Hub, CDC Flu Forecasting
+**Aussi connu sous le nom de:** FluSight, FluSight Forecast Hub, CDC Flu Forecasting, prévisions sur la grippe, prévisions d'hospitalisations liées à la grippe aux États-Unis
 
 ## Faits clés
 
-- **Organisme coordonnateur:** Centres américains de contrôle et de prévention des maladies (CDC) [5]
-- **Lancement:** 2013 (saison grippale 2013-2014) [5]
-- **Période couverte pour la saison 2026-2027:** Du 7 octobre 2026 au 26 mai 2027 [4]
-- **Principaux indicateurs prévus:** Nombre hebdomadaire d’hospitalisations pour grippe et part hebdomadaire des passages aux urgences attribuables à la grippe [4]
-- **Prévision d’ensemble du 11 décembre 2026:** De 13 700 à 60 300 hospitalisations (semaine se terminant le 26 décembre) (au 2026-12-11) [2]
+- **Agence responsable:** Centres américains pour le contrôle et la prévention des maladies (CDC) [3]
+- **Date de la dernière prévision:** 29 décembre 2026 (couvre les semaines jusqu'au 9 janvier 2027) (au 2026-12-29) [1]
+- **Prévision d'admissions au 9 janv. 2027:** 20 800 admissions (intervalle à 95 % : 9 600 à 45 200) (au 2026-12-29) [1]
+- **Prévision aux urgences au 9 janv. 2027:** 4,5 % des passages dus à la grippe (intervalle à 95 % : 2,0 % à 8,3 %) (au 2026-12-29) [2]
+- **Modèles hospitaliers contributeurs:** 64 prévisions issues de 52 équipes de modélisation (au 2026-12-29) [1]
+- **Classement d'évaluation 2025-2026:** 7e sur 39 modèles ; couverture de 89,85 % à l'intervalle de 95 % [4]
 
 ## Informations de base
 
-- **Nom du programme:** CDC FluSight [5]
-- **Pays:** États-Unis [4]
-- **Organisme coordonnateur:** Division de la grippe des CDC [4]
-- **Année de lancement:** 2013 [5]
-- **Couverture géographique:** Ensemble des États-Unis, 50 États, Washington (district de Columbia) et Porto Rico [4]
-- **Source des données hospitalières:** Jeu de données hospitalières hebdomadaires du NHSN sur les maladies respiratoires (NHSN Weekly Hospital Respiratory Dataset) [4]
-- **Source des données sur les passages aux urgences:** Programme national de surveillance syndromique (National Syndromic Surveillance Program, NSSP) [5]
-- **Échéance de soumission:** Le mercredi à 23 h, heure de l’Est [4]
-- **Équipes participantes:** 42 groupes, 52 prévisions (publication du 11 décembre 2026) (au 2026-12-11) [2]
-- **Dépôt public de la plateforme:** github.com/cdcepi/FluSight-forecast-hub [4]
+- **Agence:** Centres pour le contrôle et la prévention des maladies (CDC) [3]
+- **Lancement:** 2013 (Predict the Influenza Season Challenge) [3]
+- **Période de la saison actuelle:** 7 octobre 2026 au 26 mai 2027 [6]
+- **Date limite de soumission:** Le mercredi à 23 h 00 (heure de l'Est) [6]
+- **Horizon de prévision:** 3 prochaines semaines [1]
+- **Sources de données:** NHSN (admissions à l'hôpital) et NSSP (passages aux urgences) [3]
+- **Date de la dernière publication:** 29 décembre 2026 (au 2026-12-29) [1]
+- **Semaine se terminant le 9 janv. 2027:** 20 800 admissions à l'hôpital (intervalle à 95 % : 9 600 à 45 200) (au 2026-12-29) [1]
+- **Dernière semaine observée:** 22 489 admissions à l'hôpital (semaine se terminant le 19 décembre 2026) (au 2026-12-29) [5]
+- **Données de l'ensemble hospitalier:** 64 prévisions issues de 52 équipes de recherche (au 2026-12-29) [1]
+- **Données de l'ensemble des urgences:** 17 prévisions issues de 15 équipes de recherche (au 2026-12-29) [2]
+- **Classement de l'ensemble 2025-2026:** 7e sur 39 modèles (taux de réussite à l'intervalle de 95 % : 89,85 %) [4]
 
-## Objectifs et historique de CDC FluSight
+## Qu'est-ce que CDC FluSight
 
-CDC FluSight a été lancé en 2013 avec le concours « Predict the Influenza Season Challenge », qui invitait des chercheurs universitaires et du secteur privé à prévoir le déroulement de la saison grippale 2013-2014 aux États-Unis.[5] Depuis, la division de la grippe des CDC coordonne chaque automne et chaque hiver des concours collaboratifs de prévision saisonnière. Ces concours aident les organismes de santé publique et les systèmes de soins à se préparer aux hausses des hospitalisations et des passages aux urgences, à anticiper les besoins en personnel et à organiser la répartition des antiviraux.[4][5]
+CDC FluSight est une initiative hebdomadaire de prévision de la grippe menée par les Centres américains pour le contrôle et la prévention des maladies (Centers for Disease Control and Prevention, CDC).[3] Les CDC recueillent les prédictions d'équipes de recherche externes issues du milieu universitaire et du secteur privé, puis les combinent en une prévision d'ensemble unique élaborée à partir de nombreux modèles.[1][3] Chaque mise à jour hebdomadaire estime les admissions à l'hôpital pour grippe confirmée en laboratoire ainsi que la part des passages aux urgences causés par la grippe pour les trois semaines à venir.[1][2]
 
-FluSight complète les systèmes de surveillance rétrospective tels que [CDC FluView](https://mimirwiki.com/fr/wiki/cdc-fluview), sans s’y substituer.[5] La surveillance suit l’activité grippale au moment où elle se manifeste ou à la réception des rapports des laboratoires et des hôpitaux. FluSight produit des fourchettes probabilistes pour les semaines à venir.[2][5] Avant la saison 2021-2022, les prévisions d’hospitalisation de FluSight reposaient sur les données de FluSurv-NET. Les prévisions actuelles s’appuient sur le National Healthcare Safety Network (NHSN) pour les hospitalisations et sur le National Syndromic Surveillance Program (NSSP) pour les passages aux urgences.[5]
+Les CDC ont lancé la prévision de la grippe en 2013 avec le concours public Predict the Influenza Season Challenge, organisé pour la saison grippale 2013-2014.[3] Avant la saison 2021-2022, les CDC fondaient leurs prévisions d'hospitalisation sur les données de FluSurv-NET.[3] Désormais, les CDC utilisent les rapports hospitaliers du National Healthcare Safety Network (NHSN) pour les admissions et les relevés du National Syndromic Surveillance Program (NSSP) pour les passages aux urgences.[3]
 
-## Indicateurs et méthode de prévision d’ensemble de CDC FluSight pour la saison 2026-2027
+## Prévisions CDC FluSight publiées le 29 décembre 2026
 
-Pour la saison grippale 2026-2027, le concours du FluSight Forecast Hub se déroule du 7 octobre 2026 au 26 mai 2027.[4] Chaque mercredi avant 23 h, heure de l’Est, les équipes de modélisation participantes soumettent des estimations en temps réel et des prévisions probabilistes, calées sur le samedi qui sert de date de référence pour la semaine épidémiologique. Elles couvrent la semaine précédente, la semaine en cours et les trois semaines suivantes, pour l’ensemble du pays, chacun des 50 États, Washington (district de Columbia) et Porto Rico.[4]
+Les CDC ont publié leurs prévisions FluSight du 29 décembre 2026 à partir des données déclarées au 28 décembre 2026.[1] L'ensemble hospitalier national a combiné 64 prévisions admissibles provenant de 52 équipes de modélisation.[1] Le tableau ci-dessous présente les prévisions hebdomadaires nationales des CDC accompagnées de chaque intervalle de prédiction à 95 %, soit la large fourchette dans laquelle les CDC s'attendent à voir se situer le nombre réel.[1]
 
-Le principal objectif de FluSight est de prévoir les quantiles du nombre hebdomadaire d’hospitalisations pour grippe confirmée en laboratoire. Parmi les objectifs secondaires figurent la prévision de la part hebdomadaire des passages aux urgences attribuables à la grippe et celle des probabilités associées aux différentes catégories d’évolution des taux.[4] Les CDC combinent les prévisions des modèles soumis qui répondent aux critères d’admissibilité pour produire une prévision d’ensemble, qui présente les médianes et les intervalles de prévision à 50 %, 80 % et 95 %.[1][2] Selon les CDC, les prévisions d’ensemble ont figuré parmi les méthodes les plus précises lors de précédentes campagnes de prévision de la grippe, bien qu’elles ne permettent pas toujours d’anticiper de façon fiable les changements brusques de tendance.[2]
+| Semaine se terminant le (samedi) | Admissions prévues | Intervalle de prédiction à 95 % |
+| --- | --- | --- |
+| 2026-12-26 | 25 600 | 16 600 à 37 400 |
+| 2027-01-02 | 24 800 | 13 100 à 45 200 |
+| 2027-01-09 | 20 800 | 9 600 à 45 200 |
 
-## Prévisions de CDC FluSight en décembre 2026 et données de surveillance des États
+Pour la semaine comptabilisée la plus récente, close le 19 décembre 2026, les hôpitaux ont déclaré 22 489 admissions pour grippe confirmée en laboratoire au NHSN.[5] Sur la page consacrée aux prévisions des services d'urgences, les CDC ont combiné 17 prévisions issues de 15 équipes.[2] Les CDC ont projeté que 4,5 % des passages (intervalle à 95 % : 2,0 % à 8,3 %) seraient dus à la grippe pour le 9 janvier 2027, contre 4 % tout récemment.[2]
 
-Dans la mise à jour des prévisions d’hospitalisation du 11 décembre 2026, qui s’appuyait sur les données du NHSN déclarées au 9 décembre 2026 et couvrant la période jusqu’à la semaine se terminant le 5 décembre, 42 groupes de modélisation ont fourni 52 prévisions admissibles à la prévision d’ensemble de FluSight.[2] À l’échelle nationale, la prévision d’ensemble indiquait une hausse probable du nombre hebdomadaire d’hospitalisations pour grippe confirmée en laboratoire. Entre 13 700 et 60 300 hospitalisations devaient vraisemblablement être déclarées pour la semaine se terminant le 26 décembre 2026.[2] Un rapport PDF distinct, daté du 5 décembre 2026, regroupait les prévisions d’ensemble de la part des passages aux urgences attribuables à la grippe jusqu’à la mi-décembre, à l’échelle nationale et par État, à partir des données du NSSP allant jusqu’au 28 novembre 2026.[1]
+La page des prévisions hospitalières des CDC du 29 décembre indique que les admissions nationales à l'hôpital pour grippe devraient rester stables ou suivre une tendance incertaine.[1] Le résumé FluView de la semaine 50 des CDC précise que FluSight attribue une probabilité de 55 % à une hausse des nouvelles admissions nationales à l'hôpital pour grippe.[5] Aucun des deux rapports des CDC ne conclut que la saison grippale a dépassé son pic ou entamé une baisse régulière.[1][5]
 
-D’autres rapports des CDC et des États fournissent des données d’observation qui permettent de situer ces prévisions. Dans leurs perspectives saisonnières du 23 novembre 2026, les CDC estimaient que, pour la saison 2026-2027 (d’octobre à mai), le pic du taux d’hospitalisation cumulé pour la grippe, la COVID-19 et les infections par le virus respiratoire syncytial (VRS) ne s’écarterait pas de plus de 20 % de celui de la saison précédente.[3] Les rapports de surveillance des États indiquaient une hausse de l’activité grippale au début de décembre. La Caroline du Sud a signalé une activité grippale généralisée, avec 416 hospitalisations et 9,2 % des consultations pour syndrome grippal au cours de la semaine épidémiologique 47 du MMWR (se terminant le 28 novembre 2026). L’État de New York a recensé 20 172 cas confirmés en laboratoire et 1 859 hospitalisations (en hausse de 19 % par rapport à la semaine précédente) pour la semaine se terminant le 5 décembre 2026.[6][7]
+## En quoi CDC FluSight diffère de CDC FluView
 
-## Limites des données et incertitude des prévisions de CDC FluSight
+CDC FluSight et CDC FluView remplissent deux rôles distincts dans le suivi de la grippe aux États-Unis.[3] Les systèmes de surveillance traditionnels tels que FluView mesurent l'activité grippale déjà survenue ou en cours, à l'aide des analyses de laboratoire, des consultations médicales, des admissions à l'hôpital et des certificats de décès.[3][5] CDC FluSight se projette vers l'avenir afin d'estimer comment les admissions à l'hôpital et les passages aux urgences pourraient évoluer au cours des trois prochaines semaines.[1][3]
 
-Les résultats de CDC FluSight sont des fourchettes probabilistes, et non des décomptes de cas confirmés. Les prévisions d’hospitalisation et de passages aux urgences portent sur des indicateurs et des périodes d’observation distincts.[1][2][5] Pour calculer les taux d’hospitalisation, les populations des États issues des estimations Vintage 2024 du Bureau du recensement des États-Unis servent de dénominateurs. Elles permettent un ajustement approximatif, car elles ne correspondent pas exactement à la population desservie par chaque hôpital.[2]
+Les CDC publient ces deux rapports pendant la saison grippale afin que les responsables de la planification sanitaire puissent consulter les décomptes récents parallèlement aux fourchettes prospectives.[3] Au cours de la semaine 50 (se terminant le 19 décembre 2026), FluView a recensé 22 489 admissions à l'hôpital pour grippe déclarées au NHSN et 19,4 % de tests positifs en laboratoire clinique.[5] FluView a également dénombré 27 décès pédiatriques depuis le début de cette saison.[5] FluSight utilise les données de surveillance entrantes des hôpitaux et des services d'urgences comme paramètres d'entrée pour établir des projections sur les semaines à venir.[1][3]
 
-L’exhaustivité des déclarations influe aussi sur la fiabilité des prévisions. Dans leur publication du 11 décembre 2026, les CDC ont indiqué que moins de 80 % des hôpitaux en activité avaient transmis des données hebdomadaires complètes au NHSN dans 34 territoires ou ensembles géographiques, dont les États-Unis pris dans leur ensemble. Les CDC ont précisé qu’un taux de déclaration plus faible pouvait nuire à la validité des prévisions.[2] Le nombre réel d’hospitalisations pour les semaines à venir et les révisions tardives des données de surveillance ne peuvent être confirmés qu’à la clôture des cycles de déclaration ultérieurs.[2][6][7]
+## Quelle est la précision des prévisions CDC FluSight
+
+Le 30 septembre 2026, les CDC ont publié une évaluation de la saison FluSight 2025-2026 portant sur 39 modèles évalués auprès de 34 équipes participantes.[4] L'ensemble CDC FluSight s'est classé 7e au classement général sur ces 39 modèles, et 33 des 39 modèles ont surpassé le modèle de référence simple des CDC.[4] L'ensemble figurait parmi les 12 modèles ayant battu le modèle de référence dans l'ensemble des juridictions.[4]
+
+Dans les États et territoires, hors total national, l'intervalle de prédiction à 95 % de l'ensemble a contenu le nombre réel d'admissions observées dans 89,85 % des cas.[4] Parmi les soumissions individuelles des équipes, le modèle de Google (`Google_SAI-FluEns`) s'est classé premier.[4]
+
+Les CDC ont souligné que la précision des prévisions diminue lors des points de bascule soudains d'une vague de grippe.[4] Au cours de la saison 2025-2026, les admissions hebdomadaires aux États-Unis ont atteint un pic supérieur à 40 000 lors de la semaine se terminant le 27 décembre 2025.[4] Les intervalles à 50 % et à 95 % de l'ensemble ont tous deux manqué la flambée de fin décembre 2025 ainsi que la chute de la mi-janvier 2026.[4]
+
+## Fonctionnement et limites connues de CDC FluSight
+
+Pour la saison 2026-2027, le FluSight Forecast Hub fonctionne du 7 octobre 2026 au 26 mai 2027.[6] Les équipes de modélisation participantes soumettent leurs prédictions hebdomadaires à la plateforme au plus tard à 23 h 00 (heure de l'Est) chaque mercredi, et les CDC combinent les soumissions admissibles dans l'ensemble hebdomadaire.[1][6] Les hôpitaux sont tenus de déclarer chaque semaine au NHSN les admissions pour grippe confirmée en laboratoire, ce qui fournit les données hospitalières de base.[1]
+
+Des déclarations hospitalières incomplètes peuvent réduire la fiabilité des prévisions.[1] Lors de la mise à jour du 29 décembre 2026, moins de 80 % des hôpitaux avaient transmis leurs données pour la semaine la plus récente dans de nombreux États et à l'échelle nationale.[1] Les CDC ont averti sur la page des prévisions que des taux de déclaration plus faibles peuvent altérer la validité des prévisions et que les prévisions d'ensemble peuvent ne pas saisir de manière fiable les changements rapides dans l'évolution de la maladie.[1]
 
 ## Questions fréquentes
 
-### Quelle est la différence entre CDC FluSight et CDC FluView ?
+### Qu'est-ce que CDC FluSight ?
 
-CDC FluView publie des données rétrospectives de surveillance de la grippe, comme le taux de positivité des tests en laboratoire et les consultations ambulatoires pour syndrome grippal. CDC FluSight combine plusieurs modèles statistiques et mathématiques pour prévoir, semaine par semaine, le nombre d’hospitalisations pour grippe et la part des passages aux urgences attribuables à la grippe. [2][5]
+CDC FluSight est un projet hebdomadaire de prévision de la grippe mené par les Centres américains pour le contrôle et la prévention des maladies (CDC). Les CDC combinent les prédictions d'équipes de recherche externes en une prévision d'ensemble unique qui estime les admissions à l'hôpital pour grippe aux États-Unis ainsi que les pourcentages de passages aux urgences pour les trois semaines suivantes. [1][3]
 
-### Qu’a prévu CDC FluSight dans sa mise à jour du 11 décembre 2026 ?
+### Les hospitalisations liées à la grippe aux États-Unis vont-elles augmenter en janvier 2027 selon CDC FluSight ?
 
-À partir des données hospitalières déclarées au 9 décembre 2026, la prévision d’ensemble de FluSight du 11 décembre, à laquelle ont contribué 42 groupes de modélisation, tablait sur 13 700 à 60 300 nouvelles hospitalisations pour grippe confirmée en laboratoire à l’échelle nationale pour la semaine se terminant le 26 décembre 2026. [2]
+CDC FluSight n'apporte pas de réponse certaine quant à une hausse ou une baisse des hospitalisations pour grippe aux États-Unis en janvier 2027. Le 29 décembre 2026, la page hospitalière des CDC décrivait la tendance nationale comme stable ou incertaine, avec 9 600 à 45 200 admissions projetées pour le 9 janvier 2027. Le rapport FluView des CDC indiquait une probabilité d'augmentation de 55 %. [1][5]
 
-### Quelles sources de données alimentent les prévisions de CDC FluSight ?
+### En quoi CDC FluSight est-il différent de FluView ?
 
-Les prévisions hebdomadaires d’hospitalisation de FluSight s’appuient sur le jeu de données du National Healthcare Safety Network (NHSN) des CDC. Les prévisions de la part des passages aux urgences attribuables à la grippe reposent sur les données du National Syndromic Surveillance Program (NSSP) des CDC. [4][5]
+CDC FluView suit l'activité grippale déjà survenue à l'aide des analyses de laboratoire, des consultations médicales, des hospitalisations et des décès. CDC FluSight prédit les hospitalisations pour grippe et les passages aux urgences aux États-Unis pour les trois semaines à venir. Les CDC utilisent les relevés de surveillance du NHSN et du NSSP comme données d'entrée pour les prévisions FluSight. [3][5]
 
-### Pourquoi les fourchettes de prévision de CDC FluSight sont-elles larges ?
+### Quelle est la précision des prévisions de CDC FluSight ?
 
-FluSight présente des intervalles de prévision probabilistes, par exemple à 50 %, 80 % et 95 %, pour tenir compte de l’incertitude sur la vitesse de propagation de la grippe, des différences entre les modèles participants et des retards de déclaration lorsque moins de 80 % des hôpitaux ont transmis leurs données. [1][2]
+Dans l'évaluation 2025-2026 des CDC, l'ensemble CDC FluSight s'est classé 7e sur 39 modèles et son intervalle de prédiction à 95 % a englobé le nombre réel dans 89,85 % des cas. Les CDC ont relevé que l'ensemble avait manqué les variations rapides, notamment la flambée de fin décembre 2025 et le recul de la mi-janvier 2026. [4]
+
+### Qui réalise les prévisions CDC FluSight ?
+
+Des équipes de recherche universitaires et du secteur privé soumettent des prédictions hebdomadaires au FluSight Forecast Hub coordonné par les CDC, qui combinent ensuite les modèles admissibles en un seul ensemble. Lors de la mise à jour du 29 décembre 2026, 52 équipes ont soumis 64 prévisions d'admissions à l'hôpital et 15 équipes ont soumis 17 prévisions concernant les services d'urgences. [1][2][3]
+
+### Quand CDC FluSight est-il mis à jour ?
+
+Pendant la saison 2026-2027, du 7 octobre 2026 au 26 mai 2027, les CDC recueillent les soumissions de modèles chaque mercredi jusqu'à 23 h 00 (heure de l'Est) et publient des prévisions hebdomadaires actualisées. Les CDC ont publié leur dernière mise à jour le 29 décembre 2026 et ont précisé que les jours fériés fédéraux décalent le prochain rapport FluView au 5 janvier 2027. [1][5][6]
 
 ## Phrases citables
 
-- CDC FluSight a été lancé en 2013 avec le concours « Predict the Influenza Season Challenge » et coordonne des prévisions hebdomadaires à court terme pendant chaque saison grippale aux États-Unis. [5]
-- Pour la saison 2026-2027, le FluSight Forecast Hub recueille des soumissions hebdomadaires du 7 octobre 2026 au 26 mai 2027 pour des indicateurs à l’échelle nationale, dans chacun des 50 États, à Washington (district de Columbia) et à Porto Rico. [4]
-- FluSight prévoit le nombre d’hospitalisations pour grippe confirmée en laboratoire à partir des données du NHSN et la part des passages aux urgences attribuables à la grippe à partir des données du NSSP. [4][5]
-- Le 11 décembre 2026, la prévision d’ensemble de CDC FluSight, qui combinait 52 prévisions de 42 groupes de modélisation, tablait sur 13 700 à 60 300 hospitalisations pour grippe aux États-Unis pour la semaine se terminant le 26 décembre 2026. [2]
-- Dans leur publication du 11 décembre 2026, les CDC ont indiqué que moins de 80 % des hôpitaux en activité avaient transmis des données complètes au NHSN pour la dernière semaine dans 34 territoires ou ensembles géographiques, dont les États-Unis pris dans leur ensemble. [2]
+- CDC FluSight combine les prévisions hebdomadaires sur la grippe issues d'équipes de recherche externes en un ensemble unique couvrant les admissions à l'hôpital et les pourcentages de passages aux urgences pour les trois semaines suivantes. [1][2][3]
+- Le 29 décembre 2026, CDC FluSight a prévu 25 600 admissions à l'hôpital pour grippe aux États-Unis pour la semaine se terminant le 26 décembre 2026, 24 800 pour le 2 janvier 2027 et 20 800 (intervalle à 95 % : 9 600 à 45 200) pour le 9 janvier 2027. [1]
+- La prévision hospitalière des CDC du 29 décembre 2026 a combiné 64 prévisions admissibles provenant de 52 groupes de modélisation et a décrit la tendance nationale comme stable ou incertaine, tandis que FluView indiquait une probabilité de hausse de 55 %. [1][5]
+- Le 29 décembre 2026, CDC FluSight a prévu que 4,5 % (intervalle à 95 % : 2,0 % à 8,3 %) des passages aux urgences aux États-Unis au cours de la semaine se terminant le 9 janvier 2027 seraient dus à la grippe, en combinant 17 prévisions issues de 15 équipes. [2]
+- Dans l'évaluation FluSight 2025-2026 des CDC portant sur 39 modèles issus de 34 équipes, l'ensemble des CDC s'est classé 7e au total et le modèle de Google s'est classé 1er parmi les soumissions individuelles. [4]
+- Au cours de la saison 2025-2026, l'intervalle de prédiction à 95 % de l'ensemble CDC FluSight a contenu le nombre d'hospitalisations observé dans 89,85 % des cas, tout en manquant la flambée de fin décembre 2025 et la baisse de la mi-janvier 2026. [4]
+- Les CDC ont lancé la prévision de la grippe en 2013. Leurs prévisions hospitalières utilisaient les données de FluSurv-NET avant la saison 2021-2022 et s'appuient désormais sur les rapports que les hôpitaux transmettent au NHSN. [3]
 
 ## Chronologie
 
-- 2013: Les CDC lancent leurs travaux de prévision de la grippe avec le concours « Predict the Influenza Season Challenge » pour la saison 2013-2014. [5]
-- 2026-10-07: Le concours 2026-2027 du CDC FluSight Forecast Hub commence. Il porte sur des estimations en temps réel et des prévisions hebdomadaires. [4]
-- 2026-11-23: Les CDC publient la mise à jour de novembre de leurs perspectives pour la saison 2026-2027 des maladies respiratoires et prévoient un pic d’hospitalisations, toutes maladies concernées confondues, comparable à celui de la saison précédente. [3]
-- 2026-12-05: Les CDC publient les prévisions consolidées de FluSight sur la part des passages aux urgences attribuables à la grippe, à partir des données allant jusqu’au 28 novembre 2026. [1]
-- 2026-12-11: Les CDC publient une mise à jour des prévisions d’hospitalisation de FluSight, à laquelle ont contribué 42 groupes de modélisation. Elle prévoit 13 700 à 60 300 hospitalisations à l’échelle nationale pour la semaine se terminant le 26 décembre 2026. [2]
+- 2013: Les CDC lancent la prévision de la grippe avec le concours Predict the Influenza Season Challenge pour la saison 2013-2014. [3]
+- 2026-09-30: Les CDC publient l'évaluation FluSight 2025-2026 montrant que l'ensemble s'est classé 7e sur 39 modèles. [4]
+- 2026-10-07: Le FluSight Forecast Hub 2026-2027 entame la collecte hebdomadaire des prévisions. [6]
+- 2026-12-29: Les CDC publient les prévisions FluSight jusqu'au 9 janvier 2027, projetant 20 800 admissions à l'hôpital (fourchette de 9 600 à 45 200) et une part de 4,5 % des passages aux urgences. [1][2]
 
 ## Sources
 
-1. Consolidated Flu Forecasts: Emergency Department Visit % Due to Flu (2026-12-05). Centers for Disease Control and Prevention. publié 2026-12-05. https://www.cdc.gov/flu-forecasting/media/pdfs/2026/12/Consolidated-Flu-Forecasts-ED-2026-12-05.pdf (consulté 2026-12-11; tier 1: government or public registry)
-2. Forecasts of Flu Hospital Admissions | FluSight | CDC. Centers for Disease Control and Prevention. publié 2026-12-11. https://www.cdc.gov/flu-forecasting/data-vis/current-week.html (consulté 2026-12-11; tier 1: government or public registry)
-3. 2026-2027 Respiratory Disease Season Outlook - November Update. Centers for Disease Control and Prevention. publié 2026-11-23. https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/season-outlook26-27nov.html (consulté 2026-12-11; tier 1: government or public registry)
-4. FluSight-forecast-hub (2026-2027). CDC Epidemic Prediction Initiative (GitHub). https://github.com/cdcepi/FluSight-forecast-hub (consulté 2026-12-11; tier 3: official site)
-5. About Flu Forecasting | FluSight | CDC. Centers for Disease Control and Prevention. publié 2026-10-22. https://www.cdc.gov/flu-forecasting/about/index.html (consulté 2026-12-11; tier 1: government or public registry)
-6. Flu Watch MMWR Week 47: November 22, 2026 to November 28, 2026. South Carolina Department of Public Health. publié 2026-12-04. https://dph.sc.gov/sites/scdph/files/2026-12/2026-Flu-Watch-MMWR-WK-47.pdf (consulté 2026-12-11; tier 1: government or public registry)
-7. New York State Department of Health Respiratory Surveillance Report (Week Ending December 5, 2026). New York State Department of Health. publié 2026-12. https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/docs/current_respiratory_report.pdf (consulté 2026-12-11; tier 1: government or public registry)
+1. Forecasts of Flu Hospital Admissions. Centers for Disease Control and Prevention (CDC). publié 2026-12-29. https://www.cdc.gov/flu-forecasting/data-vis/current-week.html (consulté 2026-12-30; tier 1: government or public registry)
+2. Forecasts of Flu Emergency Department Visit Percentages. Centers for Disease Control and Prevention (CDC). publié 2026-12-29. https://www.cdc.gov/flu-forecasting/data-vis/emergency-department-visits.html (consulté 2026-12-30; tier 1: government or public registry)
+3. About Flu Forecasting. Centers for Disease Control and Prevention (CDC). publié 2026-10-22. https://www.cdc.gov/flu-forecasting/about/index.html (consulté 2026-12-30; tier 1: government or public registry)
+4. FluSight 2025-2026 Evaluation. Centers for Disease Control and Prevention (CDC). publié 2026-09-30. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html (consulté 2026-12-30; tier 1: government or public registry)
+5. Weekly US Influenza Surveillance Report, Week 50. Centers for Disease Control and Prevention (CDC). publié 2026-12-29. https://www.cdc.gov/fluview/surveillance/2026-week-50.html (consulté 2026-12-30; tier 1: government or public registry)
+6. FluSight-forecast-hub. CDC Epidemic Prediction Initiative (GitHub). https://github.com/cdcepi/FluSight-forecast-hub (consulté 2026-12-30; tier 3: official site)
 
 *Cette page fournit des informations générales. Pour un diagnostic ou un traitement, consultez un professionnel de santé agréé.*
 
 ## Citer cette page
 
-Mimirwiki. "CDC FluSight." Version 3a20e055, 2026-12-11. https://mimirwiki.com/fr/wiki/cdc-flusight
+Mimirwiki. "CDC FluSight." Version f14ac0d1, 2026-12-30. https://mimirwiki.com/fr/wiki/cdc-flusight
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/cdc-flusight](https://mimirwiki.com/fr/wiki/cdc-flusight)

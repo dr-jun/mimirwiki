@@ -4,7 +4,7 @@ subtitle: "0,9994% del reddito da gennaio 2027"
 canonical_url: https://mimirwiki.com/it/wiki/korea-long-term-care-insurance-rate
 language: it
 page_class: concept
-revision_sha256: 6ded63b9e518d596432db66e3bf664307bdd5268d6c788aa4067549d6387f9ba
+revision_sha256: 124bbd1879482d28ec84a67e87640401bb3393e8dfeccc35afaaa38f561229d3
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ Il massimale mensile è di 2.891.400 won per il grado 1, 2.682.300 won per il gr
 
 ## Cita questa pagina
 
-Mimirwiki. "Aliquota contributiva dell'assicurazione per l'assistenza a lungo termine (Corea del Sud)." Versione 6ded63b9, 2026-12-28. https://mimirwiki.com/it/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "Aliquota contributiva dell'assicurazione per l'assistenza a lungo termine (Corea del Sud)." Versione 124bbd18, 2026-12-28. https://mimirwiki.com/it/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/it/wiki/korea-long-term-care-insurance-rate)

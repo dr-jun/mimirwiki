@@ -4,7 +4,7 @@ subtitle: "福祉給付の受給対象者を決定する所得基準"
 canonical_url: https://mimirwiki.com/ja/wiki/korea-median-income-2027
 language: ja
 page_class: concept
-revision_sha256: b98523462e05acc50459735e3dda4f712d32e1f17dcd195fd179bd96f42ef9e4
+revision_sha256: 1b32a9ef12d2105a99f8df1f2c5fdad05625eace685f9f1a1cb180c225921dc8
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "韓国の基準中位所得（2027年）." 版 b9852346, 2026-12-28. https://mimirwiki.com/ja/wiki/korea-median-income-2027
+Mimirwiki. "韓国の基準中位所得（2027年）." 版 1b32a9ef, 2026-12-28. https://mimirwiki.com/ja/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-median-income-2027](https://mimirwiki.com/ja/wiki/korea-median-income-2027)

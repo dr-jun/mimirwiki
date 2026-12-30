@@ -4,7 +4,7 @@ subtitle: "0.9994% of income from January 2027"
 canonical_url: https://mimirwiki.com/wiki/korea-long-term-care-insurance-rate
 language: en
 page_class: concept
-revision_sha256: 0f9a598acb5337e0d220ca5c74ff6cf802e8659b1d7220f8e029c4cc76e6b5e2
+revision_sha256: 230d2f4b541c5677718f7de303898050f79ecda5e0b53db9d8584f2b578e29b2
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ The monthly limit is 2,891,400 won for grade 1, 2,682,300 won for grade 2, 1,586
 
 ## Cite this page
 
-Mimirwiki. "Long-term care insurance contribution rate (South Korea)." Version 0f9a598a, 2026-12-28. https://mimirwiki.com/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "Long-term care insurance contribution rate (South Korea)." Version 230d2f4b, 2026-12-28. https://mimirwiki.com/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/wiki/korea-long-term-care-insurance-rate)

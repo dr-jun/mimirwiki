@@ -4,7 +4,7 @@ subtitle: "19 क्लीनिकों के प्रति दाँत �
 canonical_url: https://mimirwiki.com/hi/wiki/dental-implant-cost-in-seoul
 language: hi
 page_class: anchor
-revision_sha256: 624c528dfa4d07a55e56c6f816bcbd036cdf1f10ade7d10c5ecc2fe1bb29e802
+revision_sha256: 97f16916b28e34670e517894f66bbbb0f7807bdcf0ab729fd583b16ca478b79e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ Gwanak Seoul National University Dental Hospital सर्जरी और क�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सियोल में डेंटल इम्प्लांट की लागत." संस्करण 624c528d, 2026-12-29. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "सियोल में डेंटल इम्प्लांट की लागत." संस्करण 97f16916, 2026-12-29. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/hi/wiki/dental-implant-cost-in-seoul)

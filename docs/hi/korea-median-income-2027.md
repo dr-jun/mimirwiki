@@ -4,7 +4,7 @@ subtitle: "वह आय सीमा जो तय करती है कि �
 canonical_url: https://mimirwiki.com/hi/wiki/korea-median-income-2027
 language: hi
 page_class: concept
-revision_sha256: 45c329f365e1554efb8c60647c355028881d0deb7b6bd8504a0974ef6ba5b5ad
+revision_sha256: c4b260089aba2aa5ac035bba55b5f68021295bf2e19d79aba7e16a5f70d1beaf
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में मानक मध्यिका आय (2027)." संस्करण 45c329f3, 2026-12-28. https://mimirwiki.com/hi/wiki/korea-median-income-2027
+Mimirwiki. "दक्षिण कोरिया में मानक मध्यिका आय (2027)." संस्करण c4b26008, 2026-12-28. https://mimirwiki.com/hi/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-median-income-2027](https://mimirwiki.com/hi/wiki/korea-median-income-2027)

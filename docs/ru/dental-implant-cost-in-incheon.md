@@ -4,7 +4,7 @@ subtitle: "Цены за один зуб, опубликованные 14 сто
 canonical_url: https://mimirwiki.com/ru/wiki/dental-implant-cost-in-incheon
 language: ru
 page_class: anchor
-revision_sha256: 45adb6fcbb70038edbe3be7cc08b599cd5bc10b993c07a4a9b46027d66778390
+revision_sha256: 864b4de2092c91ac81baccf2819f52a9a44f974bbea4f5fe2667ce10a5994865
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость зубных имплантатов в Инчхоне." Версия 45adb6fc, 2026-12-29. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "Стоимость зубных имплантатов в Инчхоне." Версия 864b4de2, 2026-12-29. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/ru/wiki/dental-implant-cost-in-incheon)

@@ -4,7 +4,7 @@ subtitle: "رسوم الفصل الواحد ورسوم التقديم ومواع
 canonical_url: https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-daegu
 language: ar
 page_class: anchor
-revision_sha256: 76293d64cf972d17b1c8060f116217153191a7716908ccde1c4e7f3a50ac892e
+revision_sha256: 822847e30220fd09ab91e5c244b2788e6bfd7e22413b48cba3cae19f2fcde615
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الرسوم الدراسية لبرامج اللغة الكورية في جامعات دايغو وغيونغسان." الإصدار 76293d64, 2026-12-29. https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "الرسوم الدراسية لبرامج اللغة الكورية في جامعات دايغو وغيونغسان." الإصدار 822847e3, 2026-12-29. https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/ar/wiki/korean-language-program-tuition-in-daegu)

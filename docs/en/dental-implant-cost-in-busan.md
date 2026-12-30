@@ -4,7 +4,7 @@ subtitle: "Per-tooth prices posted by 16 dental clinics and hospitals, by brand,
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-busan
 language: en
 page_class: anchor
-revision_sha256: 2e103ffcb543fefb4e62a6216949cec6dd3dd719724a0f9b4de7e5c71f3bee93
+revision_sha256: 1d8331a8d9fecb57e55ccad9b1da4b1d77642996185e27ae7db2598a60f45c7e
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ Yes, adults aged 65 and older who still have some natural teeth receive coverage
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Busan." Version 2e103ffc, 2026-12-28. https://mimirwiki.com/wiki/dental-implant-cost-in-busan
+Mimirwiki. "Dental implant cost in Busan." Version 1d8331a8, 2026-12-28. https://mimirwiki.com/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/wiki/dental-implant-cost-in-busan)

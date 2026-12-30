@@ -4,7 +4,7 @@ subtitle: "2026年官方按地区统计的单颗牙齿价格"
 canonical_url: https://mimirwiki.com/zh/wiki/dental-implant-cost-in-south-korea
 language: zh
 page_class: anchor
-revision_sha256: fdfa6fa8f898ca7a91363a9478b164422f4c7c5b240a27d10bc4f0adc7d835b0
+revision_sha256: a8309e09f59f8711b063102fab959390a0f35c8377349d69713bdf8652b0f6b5
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国种植牙费用." 版本 fdfa6fa8, 2026-12-29. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "韩国种植牙费用." 版本 a8309e09, 2026-12-29. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/zh/wiki/dental-implant-cost-in-south-korea)

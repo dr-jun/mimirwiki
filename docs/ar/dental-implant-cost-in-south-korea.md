@@ -4,7 +4,7 @@ subtitle: "الأسعار الرسمية لعام 2026 للسن الواحد ح�
 canonical_url: https://mimirwiki.com/ar/wiki/dental-implant-cost-in-south-korea
 language: ar
 page_class: anchor
-revision_sha256: 4ca52667756b302ad90b6f640d1b92842c330e885da44ca05f55fae2e92d875a
+revision_sha256: 5accf50b8ddc402c3e239061b4e3c388f45e0c2007a65bfb9a151c9b188a517f
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تكلفة زراعة الأسنان في كوريا الجنوبية." الإصدار 4ca52667, 2026-12-29. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "تكلفة زراعة الأسنان في كوريا الجنوبية." الإصدار 5accf50b, 2026-12-29. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/ar/wiki/dental-implant-cost-in-south-korea)

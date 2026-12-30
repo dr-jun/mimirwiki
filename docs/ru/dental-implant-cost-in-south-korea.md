@@ -4,7 +4,7 @@ subtitle: "Официальные цены за один зуб по регио�
 canonical_url: https://mimirwiki.com/ru/wiki/dental-implant-cost-in-south-korea
 language: ru
 page_class: anchor
-revision_sha256: 91ff59ff05275c0b51621d7bf7acf36eb7285095f7201bf83b7e7eb952ab7c0c
+revision_sha256: c35d42d07f9f505bfbdf095d77b2098934ee5699341e22f705148b318296c084
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость зубного имплантата в Южной Корее." Версия 91ff59ff, 2026-12-29. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "Стоимость зубного имплантата в Южной Корее." Версия c35d42d0, 2026-12-29. https://mimirwiki.com/ru/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/ru/wiki/dental-implant-cost-in-south-korea)

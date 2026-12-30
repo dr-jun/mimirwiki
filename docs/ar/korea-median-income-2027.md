@@ -4,7 +4,7 @@ subtitle: "حد الدخل الذي يحدد المستحقين لإعانات �
 canonical_url: https://mimirwiki.com/ar/wiki/korea-median-income-2027
 language: ar
 page_class: concept
-revision_sha256: 47d4172e60c5be388bfd53e1a438b0e08f3c9166765e556b5553b425db4b2615
+revision_sha256: 72a35a11eb3cc5cecf8a9e1632e5d6149de4d6024209a4a8ae11f2a074187956
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الدخل الوسيط القياسي في كوريا الجنوبية (2027)." الإصدار 47d4172e, 2026-12-28. https://mimirwiki.com/ar/wiki/korea-median-income-2027
+Mimirwiki. "الدخل الوسيط القياسي في كوريا الجنوبية (2027)." الإصدار 72a35a11, 2026-12-28. https://mimirwiki.com/ar/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-median-income-2027](https://mimirwiki.com/ar/wiki/korea-median-income-2027)

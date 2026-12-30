@@ -4,7 +4,7 @@ subtitle: "Стоимость одного семестра, регистрац�
 canonical_url: https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-daegu
 language: ru
 page_class: anchor
-revision_sha256: 6b6f9ecd7944df04d9fcf6d2e6e91ad62073e0f980ec2a29d4416bac3c4555c7
+revision_sha256: 819c41eb189388512f148ecbd9c598875aff6aa94ea4e6bed23f741070be9d6e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ Keimyung College University, Daegu Health College и Suseong University треб
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стоимость обучения на курсах корейского языка в университетах Тэгу и Кёнсана." Версия 6b6f9ecd, 2026-12-29. https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "Стоимость обучения на курсах корейского языка в университетах Тэгу и Кёнсана." Версия 819c41eb, 2026-12-29. https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/ru/wiki/korean-language-program-tuition-in-daegu)

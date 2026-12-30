@@ -4,7 +4,7 @@ subtitle: "19家牙科诊所与医院公布的单颗牙齿价格"
 canonical_url: https://mimirwiki.com/zh/wiki/dental-implant-cost-in-seoul
 language: zh
 page_class: anchor
-revision_sha256: 7839fd7bed263be7428ab67f7b3863c62d62b9292da410b2812f9032ed6163a9
+revision_sha256: d35439bf00eb6f38a7f73079a02a8c110e5eee727f5ca92fa2203eef0c3dd4f8
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -191,7 +191,7 @@ Goruda Dental Clinic Gangnam公布的明确含牙冠价格最低：Osstem种植�
 
 ## 引用本页
 
-Mimirwiki. "首尔种植牙费用." 版本 7839fd7b, 2026-12-29. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-seoul
+Mimirwiki. "首尔种植牙费用." 版本 d35439bf, 2026-12-29. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dental-implant-cost-in-seoul](https://mimirwiki.com/zh/wiki/dental-implant-cost-in-seoul)

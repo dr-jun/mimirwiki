@@ -4,7 +4,7 @@ subtitle: "क्षेत्र के अनुसार 2026 की आधि
 canonical_url: https://mimirwiki.com/hi/wiki/dental-implant-cost-in-south-korea
 language: hi
 page_class: anchor
-revision_sha256: a0c2c290e9401dd3e9097592349d3e34b600edbe638f780f11dcf15bba53540a
+revision_sha256: fb63c49e68a6be0158a4c02ee0be82464e7ee58b4e1c609cafc0f9e8eb4dbcfe
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ HIRA की वेबसाइट (hira.or.kr/npay) या Health e-Um मोब
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में डेंटल इम्प्लांट का खर्च." संस्करण a0c2c290, 2026-12-29. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "दक्षिण कोरिया में डेंटल इम्प्लांट का खर्च." संस्करण fb63c49e, 2026-12-29. https://mimirwiki.com/hi/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/hi/wiki/dental-implant-cost-in-south-korea)

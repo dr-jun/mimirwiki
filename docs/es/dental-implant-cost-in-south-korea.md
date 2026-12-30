@@ -4,7 +4,7 @@ subtitle: "Precios oficiales por diente en 2026 según la región"
 canonical_url: https://mimirwiki.com/es/wiki/dental-implant-cost-in-south-korea
 language: es
 page_class: anchor
-revision_sha256: 677c0b11d541d2ad235bb733ef4c7dd35312190146bacad1be9f6153ddf5f2c3
+revision_sha256: 19a9fbe4c46533d76501042d60458a3e4b9179df207c485a4e809370005b74c8
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ Se pueden consultar 74.449 instituciones médicas en el sitio web de HIRA (hira.
 
 ## Citar esta página
 
-Mimirwiki. "Costo de los implantes dentales en Corea del Sur." Versión 677c0b11, 2026-12-29. https://mimirwiki.com/es/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "Costo de los implantes dentales en Corea del Sur." Versión 19a9fbe4, 2026-12-29. https://mimirwiki.com/es/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/es/wiki/dental-implant-cost-in-south-korea)

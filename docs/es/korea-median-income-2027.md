@@ -4,7 +4,7 @@ subtitle: "El umbral de ingresos que determina el acceso a las prestaciones soci
 canonical_url: https://mimirwiki.com/es/wiki/korea-median-income-2027
 language: es
 page_class: concept
-revision_sha256: 6db886f31bc6d53a75d4a99f21c450c0ebcf6032a9269c4e00f04ede1e1ef041
+revision_sha256: 5263893a7f88c2af4a8c46b6db4d0bd6d1e136de5e46296e645759684658c93b
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ El Comité Central de Seguridad de Vida, presidido por el ministro de Salud y Bi
 
 ## Citar esta página
 
-Mimirwiki. "Ingreso mediano estándar en Corea del Sur (2027)." Versión 6db886f3, 2026-12-28. https://mimirwiki.com/es/wiki/korea-median-income-2027
+Mimirwiki. "Ingreso mediano estándar en Corea del Sur (2027)." Versión 5263893a, 2026-12-28. https://mimirwiki.com/es/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-median-income-2027](https://mimirwiki.com/es/wiki/korea-median-income-2027)

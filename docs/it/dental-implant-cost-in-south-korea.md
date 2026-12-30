@@ -4,7 +4,7 @@ subtitle: "Prezzi ufficiali del 2026 per dente in base alla regione"
 canonical_url: https://mimirwiki.com/it/wiki/dental-implant-cost-in-south-korea
 language: it
 page_class: anchor
-revision_sha256: f127f7e92c524300bf334f82809f35303b5289e8b918dc660c418acc957981b3
+revision_sha256: 8da700327a951f49203cb5bc6233c07a6d8f2f79c122b0474b10f44d1ebf1a50
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ A partire da gennaio 2027, anche gli adulti di età pari o superiore a 65 anni s
 
 ## Cita questa pagina
 
-Mimirwiki. "Costo degli impianti dentali in Corea del Sud." Versione f127f7e9, 2026-12-29. https://mimirwiki.com/it/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "Costo degli impianti dentali in Corea del Sud." Versione 8da70032, 2026-12-29. https://mimirwiki.com/it/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/it/wiki/dental-implant-cost-in-south-korea)

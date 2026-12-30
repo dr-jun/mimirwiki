@@ -4,7 +4,7 @@ subtitle: "Rette per sessione, tasse di iscrizione e date per il 2027 in 17 univ
 canonical_url: https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan
 language: it
 page_class: anchor
-revision_sha256: 5db19fd9657e8bec8868820ef4afcad9ee6404a135fd17512178867982d86c70
+revision_sha256: 047d3a7630d9752eeccb40b3f383224c8750f9bf386a9fef7b0eeaab312bf48e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 31
@@ -243,7 +243,7 @@ Il numero della Busan Health University è +82-51-200-3466, quello del Busan Ins
 
 ## Cita questa pagina
 
-Mimirwiki. "Rette dei corsi di lingua coreana nelle università di Busan." Versione 5db19fd9, 2026-12-29. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Rette dei corsi di lingua coreana nelle università di Busan." Versione 047d3a76, 2026-12-29. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-busan)

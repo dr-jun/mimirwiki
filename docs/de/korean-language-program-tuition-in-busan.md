@@ -4,7 +4,7 @@ subtitle: "Studiengebühren pro Trimester, Bewerbungsgebühren und Termine für 
 canonical_url: https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan
 language: de
 page_class: anchor
-revision_sha256: b8bf7f6a17fa05861c1d0c5f13327cb41bd2e63b6e9e1785a2a85661bcea64b8
+revision_sha256: a5c61650066ebb5615431de5efa39e80796f24754ad632551cf9ff27411c23b4
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 31
@@ -243,7 +243,7 @@ Die Busan Health University ist unter +82-51-200-3466 erreichbar, das Busan Inst
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Hochschulen in Busan." Version b8bf7f6a, 2026-12-29. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Studiengebühren für Koreanisch-Sprachprogramme an Hochschulen in Busan." Version a5c61650, 2026-12-29. https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/de/wiki/korean-language-program-tuition-in-busan)

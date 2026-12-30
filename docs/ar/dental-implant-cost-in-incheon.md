@@ -4,7 +4,7 @@ subtitle: "أسعار السن الواحد المنشورة لدى 14 عياد�
 canonical_url: https://mimirwiki.com/ar/wiki/dental-implant-cost-in-incheon
 language: ar
 page_class: anchor
-revision_sha256: 7b5d1ecda8a180eaea326039a6e4571f5587c5ffbe65f05fe431056f2d1f11ba
+revision_sha256: 5bd35174eec3d09af17b94732d3908cafecd46fbec3611a07c733109f905d60c
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تكلفة زراعة الأسنان في إنتشون." الإصدار 7b5d1ecd, 2026-12-29. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "تكلفة زراعة الأسنان في إنتشون." الإصدار 5bd35174, 2026-12-29. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/ar/wiki/dental-implant-cost-in-incheon)

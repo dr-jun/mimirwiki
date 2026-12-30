@@ -4,7 +4,7 @@ subtitle: "복지 지원 대상을 정하는 소득 기준"
 canonical_url: https://mimirwiki.com/ko/wiki/korea-median-income-2027
 language: ko
 page_class: concept
-revision_sha256: f2a6c05dfcb290bc6a670a7f60b8109e9d799f2543fb08d5bbc80b4c0acaf632
+revision_sha256: 9224e4a5921971278eb33beaf2a7b27b48be12c0c51fcecbdae80329906a78e8
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "2027년 기준 중위소득." 버전 f2a6c05d, 2026-12-28. https://mimirwiki.com/ko/wiki/korea-median-income-2027
+Mimirwiki. "2027년 기준 중위소득." 버전 9224e4a5, 2026-12-28. https://mimirwiki.com/ko/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-median-income-2027](https://mimirwiki.com/ko/wiki/korea-median-income-2027)

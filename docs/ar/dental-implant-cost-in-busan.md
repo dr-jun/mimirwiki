@@ -4,7 +4,7 @@ subtitle: "الأسعار المعلنة لكل سن في 16 عيادة ومست
 canonical_url: https://mimirwiki.com/ar/wiki/dental-implant-cost-in-busan
 language: ar
 page_class: anchor
-revision_sha256: aed3daf23eddb561520c2fb6562cef67768a0bfd69ec0b2c2198861987307076
+revision_sha256: 56466a1040a887e16385bf88952a52bb994aef56c517f658fdcaeab41dd9d1d9
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تكلفة زراعة الأسنان في بوسان." الإصدار aed3daf2, 2026-12-28. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-busan
+Mimirwiki. "تكلفة زراعة الأسنان في بوسان." الإصدار 56466a10, 2026-12-28. https://mimirwiki.com/ar/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/ar/wiki/dental-implant-cost-in-busan)

@@ -4,7 +4,7 @@ subtitle: "0,9994 % de los ingresos a partir de enero de 2027"
 canonical_url: https://mimirwiki.com/es/wiki/korea-long-term-care-insurance-rate
 language: es
 page_class: concept
-revision_sha256: 75ca65be1783032e3e7e1af92a1419defb976f1334121c5c211c9ef0cfa1b99b
+revision_sha256: 057fb63433fff692c0907e728f5175f6c0067435e634f836e6742fc065309030
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ El límite mensual es de 2 891 400 wones para el grado 1, 2 682 300 wones para e
 
 ## Citar esta página
 
-Mimirwiki. "Tasa de cotización al seguro de cuidados de larga duración (Corea del Sur)." Versión 75ca65be, 2026-12-28. https://mimirwiki.com/es/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "Tasa de cotización al seguro de cuidados de larga duración (Corea del Sur)." Versión 057fb634, 2026-12-28. https://mimirwiki.com/es/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/es/wiki/korea-long-term-care-insurance-rate)

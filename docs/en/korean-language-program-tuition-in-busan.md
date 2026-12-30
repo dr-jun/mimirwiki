@@ -4,7 +4,7 @@ subtitle: "Tuition per term, application fees, and 2027 dates at 17 universities
 canonical_url: https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
 language: en
 page_class: anchor
-revision_sha256: 646f55b81a5f23b70c31bd27244a69ab3180a73cced759c797c21c093f3d7804
+revision_sha256: 97a5e8799b5479da0b1831b6ad903d8fbaca32609bfe2c742bb1210c82f909ef
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 31
@@ -243,7 +243,7 @@ Busan Health University is +82-51-200-3466, Busan Institute of Science and Techn
 
 ## Cite this page
 
-Mimirwiki. "Korean language program tuition at universities in Busan." Version 646f55b8, 2026-12-29. https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Korean language program tuition at universities in Busan." Version 97a5e879, 2026-12-29. https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/wiki/korean-language-program-tuition-in-busan)

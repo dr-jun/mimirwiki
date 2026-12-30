@@ -4,7 +4,7 @@ subtitle: "27 विश्वविद्यालयों में प्र�
 canonical_url: https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-seoul
 language: hi
 page_class: anchor
-revision_sha256: 0d8960b6648a4528466654bca5d757d9471dd5fbfbc8a247c94248df5cd8c950
+revision_sha256: 5c6dec468b66363c354eae3254ec380e6c04095137bb68c3e8257027afbe1c65
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सियोल के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम का शिक्षण शुल्क." संस्करण 0d8960b6, 2026-12-28. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "सियोल के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम का शिक्षण शुल्क." संस्करण 5c6dec46, 2026-12-28. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-seoul)

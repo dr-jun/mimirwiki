@@ -4,7 +4,7 @@ subtitle: "仁川 14 家牙科诊所公开的单颗种植牙价格与 2026 年�
 canonical_url: https://mimirwiki.com/zh/wiki/dental-implant-cost-in-incheon
 language: zh
 page_class: anchor
-revision_sha256: bb266ae7dced0b937495e534aa4131d7c3c44083265383c0d9f466f169908f4c
+revision_sha256: d25e8d7a2c37462628143d795165715043a9aa7f105f1f7e25b408bb7c47b228
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "仁川种植牙费用." 版本 bb266ae7, 2026-12-29. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "仁川种植牙费用." 版本 d25e8d7a, 2026-12-29. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/zh/wiki/dental-implant-cost-in-incheon)

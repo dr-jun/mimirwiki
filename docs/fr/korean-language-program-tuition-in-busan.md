@@ -4,7 +4,7 @@ subtitle: "Frais de scolarité par session, frais de candidature et dates 2027 d
 canonical_url: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
 language: fr
 page_class: anchor
-revision_sha256: 3b717a841a85f357addfdfffcb16540e32a9eea8f59ed7db4e1c6ddb83160469
+revision_sha256: 30cf822b9bdf36eb4ddfc4ca7c49c36340453a3032d8a5326c77d08c7786910a
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 31
@@ -243,7 +243,7 @@ Le numéro de la Busan Health University est le +82-51-200-3466, celui du Busan 
 
 ## Citer cette page
 
-Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Busan." Version 3b717a84, 2026-12-29. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Busan." Version 30cf822b, 2026-12-29. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-busan)

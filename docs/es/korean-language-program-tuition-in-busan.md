@@ -4,7 +4,7 @@ subtitle: "Matrícula por trimestre, tasas de solicitud y fechas de 2027 en 17 u
 canonical_url: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
 language: es
 page_class: anchor
-revision_sha256: 05a1649e9a74db2364ae7149ffa11b92b8b46f6e4f293bc6990829751603dd00
+revision_sha256: f0d84b9d0799cae199ab6fb81ca2025fee7f5452ee22b7aa80f8265805275d90
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 31
@@ -243,7 +243,7 @@ El de Busan Health University es +82-51-200-3466, el de Busan Institute of Scien
 
 ## Citar esta página
 
-Mimirwiki. "Matrícula de programas de idioma coreano en universidades de Busan." Versión 05a1649e, 2026-12-29. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Matrícula de programas de idioma coreano en universidades de Busan." Versión f0d84b9d, 2026-12-29. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-busan)

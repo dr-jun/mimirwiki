@@ -4,7 +4,7 @@ subtitle: "Numeri di telefono principali, lingue di consulenza e orari di 19 stu
 canonical_url: https://mimirwiki.com/it/wiki/immigration-lawyers-in-seoul
 language: it
 page_class: anchor
-revision_sha256: 8f0a83835d14a9f6dc64be44e5df14d74b1cba1d370a65e8ea56464d705ee065
+revision_sha256: 61b76150c4dd249183b8e561f89f21b4ac18b5b0e20415bba89ea667ae32d6bd
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ Il Centro Contatti Immigrazione 1345 è la linea telefonica del Ministero della 
 
 ## Cita questa pagina
 
-Mimirwiki. "Avvocati per immigrazione e visti a Seul." Versione 8f0a8383, 2026-12-29. https://mimirwiki.com/it/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "Avvocati per immigrazione e visti a Seul." Versione 61b76150, 2026-12-29. https://mimirwiki.com/it/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/it/wiki/immigration-lawyers-in-seoul)

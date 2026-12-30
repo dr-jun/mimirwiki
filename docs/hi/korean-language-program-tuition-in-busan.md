@@ -4,7 +4,7 @@ subtitle: "17 विश्वविद्यालयों और कॉले�
 canonical_url: https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan
 language: hi
 page_class: anchor
-revision_sha256: f64efd99a3bc048e3cb826c3c3171e152c5c15ecff635eaae17d92d15d06479b
+revision_sha256: 66e3c2d3944c462a66461a73bce6b05b3203ec2a1acc48eadb058c405a080561
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 31
@@ -243,7 +243,7 @@ Busan Health University का नंबर +82-51-200-3466, Busan Institute of 
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बुसान के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम का शिक्षण शुल्क." संस्करण f64efd99, 2026-12-29. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "बुसान के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम का शिक्षण शुल्क." संस्करण 66e3c2d3, 2026-12-29. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-busan)

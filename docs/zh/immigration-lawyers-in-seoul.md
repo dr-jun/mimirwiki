@@ -4,7 +4,7 @@ subtitle: "19 家首尔律师事务所的联系电话、咨询语言与咨询时
 canonical_url: https://mimirwiki.com/zh/wiki/immigration-lawyers-in-seoul
 language: zh
 page_class: anchor
-revision_sha256: 6470a760dee34565586ade15aeaee2375d291dda42730d82fffaa9e08a0f9840
+revision_sha256: c053f53c6c7aeb022fd7cc9cdfff4d3d8ca3f37787b489ffe7b015637ef2fe5a
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ Keumseong 办理签证、工作场所变更、D-8 及地区特色型签证和保
 
 ## 引用本页
 
-Mimirwiki. "首尔出入境与签证律师." 版本 6470a760, 2026-12-29. https://mimirwiki.com/zh/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "首尔出入境与签证律师." 版本 c053f53c, 2026-12-29. https://mimirwiki.com/zh/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/zh/wiki/immigration-lawyers-in-seoul)

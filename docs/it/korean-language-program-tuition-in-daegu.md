@@ -4,7 +4,7 @@ subtitle: "Retta per trimestre, tasse di iscrizione e date per il 2027 presso do
 canonical_url: https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-daegu
 language: it
 page_class: anchor
-revision_sha256: 3a0c6a4d7248e7047f76e5d1c9459344e1f069681ebc8de2155106979fc18ead
+revision_sha256: 8b54f9147d102d3668a6fd21bd2ecf9a78d7a4c358ac53c44fadb4722a252ff7
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ La Keimyung College University, il Daegu Health College e la Suseong University 
 
 ## Cita questa pagina
 
-Mimirwiki. "Rette dei programmi di lingua coreana nelle università di Daegu e Gyeongsan." Versione 3a0c6a4d, 2026-12-29. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "Rette dei programmi di lingua coreana nelle università di Daegu e Gyeongsan." Versione 8b54f914, 2026-12-29. https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/it/wiki/korean-language-program-tuition-in-daegu)

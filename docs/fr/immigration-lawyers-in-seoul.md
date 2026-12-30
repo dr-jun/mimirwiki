@@ -4,7 +4,7 @@ subtitle: "Numéros principaux, langues de consultation et horaires de 19 cabine
 canonical_url: https://mimirwiki.com/fr/wiki/immigration-lawyers-in-seoul
 language: fr
 page_class: anchor
-revision_sha256: 27aae6f3ae759d8054d2034f06da4f304a88959046c1c201d1d2f25b7730e057
+revision_sha256: f319cf0dac526fca58747c209bb486cacd020819f604703fb3539d154dd2a2c4
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -217,7 +217,7 @@ Le Centre de contact pour l'immigration 1345 est la ligne téléphonique du mini
 
 ## Citer cette page
 
-Mimirwiki. "Avocats en droit de l'immigration et des visas à Séoul." Version 27aae6f3, 2026-12-29. https://mimirwiki.com/fr/wiki/immigration-lawyers-in-seoul
+Mimirwiki. "Avocats en droit de l'immigration et des visas à Séoul." Version f319cf0d, 2026-12-29. https://mimirwiki.com/fr/wiki/immigration-lawyers-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/immigration-lawyers-in-seoul](https://mimirwiki.com/fr/wiki/immigration-lawyers-in-seoul)

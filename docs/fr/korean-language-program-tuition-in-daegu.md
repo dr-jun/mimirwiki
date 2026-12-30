@@ -4,7 +4,7 @@ subtitle: "Frais de scolarité par trimestre, frais de candidature et dates 2027
 canonical_url: https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-daegu
 language: fr
 page_class: anchor
-revision_sha256: 1cac9240f8716d40117dd493656515dabe97dd455399fe34f84a132047b9cd55
+revision_sha256: ba0c4209b27dc38f2af554d4953334119890beeebbbfc3de70a44ecf9abd03f2
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ La Keimyung College University, le Daegu Health College et la Suseong University
 
 ## Citer cette page
 
-Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Daegu et Gyeongsan." Version 1cac9240, 2026-12-29. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "Frais de scolarité des programmes de langue coréenne dans les universités de Daegu et Gyeongsan." Version ba0c4209, 2026-12-29. https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/fr/wiki/korean-language-program-tuition-in-daegu)

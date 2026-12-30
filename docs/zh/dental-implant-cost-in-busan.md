@@ -4,7 +4,7 @@ subtitle: "16家牙科诊所及医院公示的单颗价格、分品牌价格及�
 canonical_url: https://mimirwiki.com/zh/wiki/dental-implant-cost-in-busan
 language: zh
 page_class: anchor
-revision_sha256: 636a80a13c01c092451ebfd5374d530d4e59cd683cdfc66ae2b07bf147229a06
+revision_sha256: 45fefc613b97d2c79fc4a2d9f4108747741cafdf538b14db3aed4ce0382450e0
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ CA、BA和SOI均为Osstem的产品型号。同一品牌在不同机构的报价�
 
 ## 引用本页
 
-Mimirwiki. "釜山种植牙费用." 版本 636a80a1, 2026-12-28. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-busan
+Mimirwiki. "釜山种植牙费用." 版本 45fefc61, 2026-12-28. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/zh/wiki/dental-implant-cost-in-busan)

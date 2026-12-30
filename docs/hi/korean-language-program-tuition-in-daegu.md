@@ -4,7 +4,7 @@ subtitle: "बारह विश्वविद्यालयों और क
 canonical_url: https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-daegu
 language: hi
 page_class: anchor
-revision_sha256: d0ee16c1c9070ada7ff2bcf4368caa4ff583fccc70b1dd2e721d0cf331601947
+revision_sha256: 9ab776c7bb0bb223156f0d923580788de2a64d42f1988ebcd1521ecae1cba8be
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ Keimyung College University, Daegu Health College और Suseong University क�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "डेगू और ग्योंगसान के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम की ट्यूशन फीस." संस्करण d0ee16c1, 2026-12-29. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "डेगू और ग्योंगसान के विश्वविद्यालयों में कोरियाई भाषा कार्यक्रम की ट्यूशन फीस." संस्करण 9ab776c7, 2026-12-29. https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/hi/wiki/korean-language-program-tuition-in-daegu)

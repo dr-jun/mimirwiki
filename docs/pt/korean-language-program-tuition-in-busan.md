@@ -4,7 +4,7 @@ subtitle: "Mensalidades por período letivo, taxas de inscrição e datas para 2
 canonical_url: https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan
 language: pt
 page_class: anchor
-revision_sha256: fd1b7fd29bdf5615c23fbf9cedd23acd832f9d58ba312bde4d9ab22596077f51
+revision_sha256: f76fb932b2b1722073ade28dc6caa6d193ef66e12f1f93b53c1104e50ae1680a
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 31
@@ -243,7 +243,7 @@ O número da Busan Health University é +82-51-200-3466, o do Busan Institute of
 
 ## Citar esta página
 
-Mimirwiki. "Mensalidades de programas de língua coreana em universidades de Busan." Versão fd1b7fd2, 2026-12-29. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan
+Mimirwiki. "Mensalidades de programas de língua coreana em universidades de Busan." Versão f76fb932, 2026-12-29. https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan](https://mimirwiki.com/pt/wiki/korean-language-program-tuition-in-busan)

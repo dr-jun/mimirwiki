@@ -4,7 +4,7 @@ subtitle: "Порог дохода, определяющий право на п�
 canonical_url: https://mimirwiki.com/ru/wiki/korea-median-income-2027
 language: ru
 page_class: concept
-revision_sha256: 13ead42752a29d2b5bc50f1fcf1de0a4d44d1958601ca0fef53b8d5554670a1d
+revision_sha256: e7c256f467c4f67bcaee6bf7298dc8fefefba91e928d9277a522bf981068471e
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Базовый медианный доход в Южной Корее (2027)." Версия 13ead427, 2026-12-28. https://mimirwiki.com/ru/wiki/korea-median-income-2027
+Mimirwiki. "Базовый медианный доход в Южной Корее (2027)." Версия e7c256f4, 2026-12-28. https://mimirwiki.com/ru/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-median-income-2027](https://mimirwiki.com/ru/wiki/korea-median-income-2027)

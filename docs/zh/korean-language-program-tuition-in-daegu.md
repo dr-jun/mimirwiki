@@ -4,7 +4,7 @@ subtitle: "12所大学及专科院校的单学期学费、申请费与2027年学
 canonical_url: https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-daegu
 language: zh
 page_class: anchor
-revision_sha256: c7e55fad8f28e0e66c906a9e225aa7727f4edfa78f2fbe1fd7a059e2754b7a73
+revision_sha256: 6a0ad046b08f77307e79ba2c300eb2a4b72e33a4e6c7c3577362ff40012f2828
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "大邱与庆山地区高校韩国语课程学费." 版本 c7e55fad, 2026-12-29. https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "大邱与庆山地区高校韩国语课程学费." 版本 6a0ad046, 2026-12-29. https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/zh/wiki/korean-language-program-tuition-in-daegu)

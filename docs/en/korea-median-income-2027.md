@@ -4,7 +4,7 @@ subtitle: "The income line that decides who gets welfare benefits"
 canonical_url: https://mimirwiki.com/wiki/korea-median-income-2027
 language: en
 page_class: concept
-revision_sha256: a33b6e00b7ecc3dbefc8c6ad0073c698f0fd011901a6b1b2dc94a64440f04549
+revision_sha256: e4b20cb289ca8a80712f13839f894fcbe6d23a3e4b52b8b8da6f7db1a74a3d3b
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ The Central Living Security Committee, chaired by the Minister of Health and Wel
 
 ## Cite this page
 
-Mimirwiki. "Standard median income in South Korea (2027)." Version a33b6e00, 2026-12-28. https://mimirwiki.com/wiki/korea-median-income-2027
+Mimirwiki. "Standard median income in South Korea (2027)." Version e4b20cb2, 2026-12-28. https://mimirwiki.com/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-median-income-2027](https://mimirwiki.com/wiki/korea-median-income-2027)

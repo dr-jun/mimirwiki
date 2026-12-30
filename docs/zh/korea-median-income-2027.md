@@ -4,7 +4,7 @@ subtitle: "决定社会福利领取资格的收入标准线"
 canonical_url: https://mimirwiki.com/zh/wiki/korea-median-income-2027
 language: zh
 page_class: concept
-revision_sha256: 95e57a95656d2a916d8728807071be57b9c53e7ba9ebb8b4241a5c041a0add03
+revision_sha256: c81936506b87a010d09b7a9ed7c853a54586443fa3700441b168c73e9f9d8b35
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -180,7 +180,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国基准中位收入（2027年）." 版本 95e57a95, 2026-12-28. https://mimirwiki.com/zh/wiki/korea-median-income-2027
+Mimirwiki. "韩国基准中位收入（2027年）." 版本 c8193650, 2026-12-28. https://mimirwiki.com/zh/wiki/korea-median-income-2027
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-median-income-2027](https://mimirwiki.com/zh/wiki/korea-median-income-2027)

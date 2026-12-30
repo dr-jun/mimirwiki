@@ -4,7 +4,7 @@ subtitle: "歯科医院・歯科病院16施設が公開する1本あたりのブ
 canonical_url: https://mimirwiki.com/ja/wiki/dental-implant-cost-in-busan
 language: ja
 page_class: anchor
-revision_sha256: 973c66c91d5437c6ced0a98d23d4c0e05c81fd32265ee44112c15020458b0d3b
+revision_sha256: 072bb1c05f2986d6081fa2bc6ade93b69703c744de6eb6a9f8c6d7c3f1d448e9
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -216,7 +216,7 @@ Straumann製インプラントの費用は、東莱ロデン歯科病院で180�
 
 ## このページを引用する
 
-Mimirwiki. "釜山における歯科インプラントの費用." 版 973c66c9, 2026-12-28. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-busan
+Mimirwiki. "釜山における歯科インプラントの費用." 版 072bb1c0, 2026-12-28. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/dental-implant-cost-in-busan](https://mimirwiki.com/ja/wiki/dental-implant-cost-in-busan)

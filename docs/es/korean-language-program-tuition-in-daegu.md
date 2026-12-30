@@ -4,7 +4,7 @@ subtitle: "Matrícula por trimestre, tasas de solicitud y fechas de 2027 en doce
 canonical_url: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-daegu
 language: es
 page_class: anchor
-revision_sha256: 1bca6689e8c8fe7d842a069894f94f59f38afb4ffd6dbcae1a759fce6ef63faa
+revision_sha256: e29019e222b32491b884c0fdd751cfb5297858923e9234705d69c0907b95d646
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ Keimyung College University, Daegu Health College y Suseong University exigen al
 
 ## Citar esta página
 
-Mimirwiki. "Matrícula de programas de idioma coreano en universidades de Daegu y Gyeongsan." Versión 1bca6689, 2026-12-29. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "Matrícula de programas de idioma coreano en universidades de Daegu y Gyeongsan." Versión e29019e2, 2026-12-29. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-daegu)

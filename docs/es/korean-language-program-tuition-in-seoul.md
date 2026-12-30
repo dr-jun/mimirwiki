@@ -4,7 +4,7 @@ subtitle: "Matrícula por trimestre, tasas de solicitud y fechas de 2027 en 27 u
 canonical_url: https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul
 language: es
 page_class: anchor
-revision_sha256: 1d94bd8db0d1ba4e27d37461a2cf298a37b0f92b72d0be9631ad9a612734f055
+revision_sha256: bf9994687dcb4e1a24079d1746b76c549c2d789c90f3943756148939564deb95
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 44
@@ -248,7 +248,7 @@ Al multiplicar la matrícula trimestral por cuatro trimestres se obtiene una mat
 
 ## Citar esta página
 
-Mimirwiki. "Matrícula de los programas de lengua coreana en universidades de Seúl." Versión 1d94bd8d, 2026-12-28. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul
+Mimirwiki. "Matrícula de los programas de lengua coreana en universidades de Seúl." Versión bf999468, 2026-12-28. https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul](https://mimirwiki.com/es/wiki/korean-language-program-tuition-in-seoul)

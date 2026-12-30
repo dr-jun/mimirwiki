@@ -4,7 +4,7 @@ subtitle: "12の大学・専門大学における1学期あたりの学費、選
 canonical_url: https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-daegu
 language: ja
 page_class: anchor
-revision_sha256: 708528ecc6be2aaab3b804ced1e5f915510967a91be5166eb0cfce24d20fd11e
+revision_sha256: 60f199bfe79a0cd86395097f1070f4adf38271bf3624d2bf2e8bc2accd6f9cdc
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -210,7 +210,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "大邱・慶山の大学における韓国語教育課程の学費." 版 708528ec, 2026-12-29. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-daegu
+Mimirwiki. "大邱・慶山の大学における韓国語教育課程の学費." 版 60f199bf, 2026-12-29. https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-daegu
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-daegu](https://mimirwiki.com/ja/wiki/korean-language-program-tuition-in-daegu)

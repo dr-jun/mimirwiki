@@ -4,7 +4,7 @@ subtitle: "Tarifs par dent publiés par 14 cliniques dentaires et statistiques o
 canonical_url: https://mimirwiki.com/fr/wiki/dental-implant-cost-in-incheon
 language: fr
 page_class: anchor
-revision_sha256: 5d95d40b3935012d12bf4b77355e352b6ab1e274d5e6bdbf1dcc6f830bd2a8f9
+revision_sha256: 79d88f2460b7af1aabd23c3ab01fc5667d236e4caaafdcbfe1e9448ff3b8e926
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ Le Service national d'assurance maladie de Corée du Sud couvre jusqu'à deux im
 
 ## Citer cette page
 
-Mimirwiki. "Coût des implants dentaires à Incheon." Version 5d95d40b, 2026-12-29. https://mimirwiki.com/fr/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "Coût des implants dentaires à Incheon." Version 79d88f24, 2026-12-29. https://mimirwiki.com/fr/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/fr/wiki/dental-implant-cost-in-incheon)

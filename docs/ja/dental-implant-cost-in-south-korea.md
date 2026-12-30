@@ -4,7 +4,7 @@ subtitle: "2026年公式データに基づく地域別・1本あたりの価格"
 canonical_url: https://mimirwiki.com/ja/wiki/dental-implant-cost-in-south-korea
 language: ja
 page_class: anchor
-revision_sha256: 229c588badd32b2585023fce6d79c69262251b897ebb186a7ea9204a77e7b7f6
+revision_sha256: 87d772e8eb2c21a0301e4ef6f7b826304745237c48bc6e45bca3353c82a69a33
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -176,7 +176,7 @@ HIRAの公式注記によると、1本あたりの価格には金属製人工歯
 
 ## このページを引用する
 
-Mimirwiki. "韓国における歯科インプラントの費用." 版 229c588b, 2026-12-29. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-south-korea
+Mimirwiki. "韓国における歯科インプラントの費用." 版 87d772e8, 2026-12-29. https://mimirwiki.com/ja/wiki/dental-implant-cost-in-south-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/dental-implant-cost-in-south-korea](https://mimirwiki.com/ja/wiki/dental-implant-cost-in-south-korea)

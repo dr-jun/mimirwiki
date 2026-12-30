@@ -4,7 +4,7 @@ subtitle: "Per-tooth prices posted by 14 dental clinics and 2026 official Incheo
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-incheon
 language: en
 page_class: anchor
-revision_sha256: 8e9421e3167a87d98b3f8d96aa09473d6d5f9547dd1e1b5017ef20741c72957f
+revision_sha256: a4de7342ec698b0beeac3f4247a080b22873f13da007686b51af9747f2e37bcd
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -217,7 +217,7 @@ South Korea's National Health Insurance Service covers up to two lifetime dental
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Incheon." Version 8e9421e3, 2026-12-29. https://mimirwiki.com/wiki/dental-implant-cost-in-incheon
+Mimirwiki. "Dental implant cost in Incheon." Version a4de7342, 2026-12-29. https://mimirwiki.com/wiki/dental-implant-cost-in-incheon
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-incheon](https://mimirwiki.com/wiki/dental-implant-cost-in-incheon)
