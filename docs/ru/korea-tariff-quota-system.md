@@ -4,7 +4,7 @@ subtitle: "Механизм гибкого регулирования импор
 canonical_url: https://mimirwiki.com/ru/wiki/korea-tariff-quota-system
 language: ru
 page_class: concept
-revision_sha256: ae323fcd3418008a243d9908e27518b446e329860698208b11256e7f70fdff35
+revision_sha256: 8e982041e7360dca6ca0969d94aa89c0a14df8aa7c6fe0cadd362c1fce0fd2f8
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Система тарифных квот Республики Корея." Версия ae323fcd, 2026-12-06. https://mimirwiki.com/ru/wiki/korea-tariff-quota-system
+Mimirwiki. "Система тарифных квот Республики Корея." Версия 8e982041, 2026-12-06. https://mimirwiki.com/ru/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-tariff-quota-system](https://mimirwiki.com/ru/wiki/korea-tariff-quota-system)

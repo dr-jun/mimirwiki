@@ -4,7 +4,7 @@ subtitle: "Offizielle monatliche Warenexport-, Warenimport- und Handelsbilanzsta
 canonical_url: https://mimirwiki.com/de/wiki/japan-trade-statistics
 language: de
 page_class: entity
-revision_sha256: 8ac864a7e7c56588aec0c7adfc7a9fd6396e7c6515cea57d7042b11ba51cf893
+revision_sha256: a964f5bdf0a296033c0c4a7eaa14c90d465050eee776538552af0dd72139f396
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -123,7 +123,7 @@ Laut Kalender des Finanzministeriums sind die detaillierten Daten für November 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Außenhandelsstatistik Japans (Trade Statistics of Japan)." Version 8ac864a7, 2026-12-16. https://mimirwiki.com/de/wiki/japan-trade-statistics
+Mimirwiki. "Außenhandelsstatistik Japans (Trade Statistics of Japan)." Version a964f5bd, 2026-12-16. https://mimirwiki.com/de/wiki/japan-trade-statistics
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/japan-trade-statistics](https://mimirwiki.com/de/wiki/japan-trade-statistics)

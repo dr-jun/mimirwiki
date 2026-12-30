@@ -4,7 +4,7 @@ subtitle: "Personal AI agent performing phone calls, reservations, and shopping 
 canonical_url: https://mimirwiki.com/wiki/pickle-ai
 language: en
 page_class: entity
-revision_sha256: 860ad7b6d1bbbcce1d50b9e4ac434f6fffa8fa50c049dff2cac82d5102b5ce7c
+revision_sha256: d0d35adea9659da378c39144fc2f965b4e9d872d7428d6130868fd62f5a3ca2d
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ It is an open technical specification led by Sierra and Meta (with 100+ companie
 
 ## Cite this page
 
-Mimirwiki. "Pickle (AI Agent)." Version 860ad7b6, 2026-12-23. https://mimirwiki.com/wiki/pickle-ai
+Mimirwiki. "Pickle (AI Agent)." Version d0d35ade, 2026-12-23. https://mimirwiki.com/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/pickle-ai](https://mimirwiki.com/wiki/pickle-ai)

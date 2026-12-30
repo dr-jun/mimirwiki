@@ -4,7 +4,7 @@ subtitle: "依据《(EU) 2025/40号条例》的欧盟包装生产者责任延伸
 canonical_url: https://mimirwiki.com/zh/wiki/eu-packaging-producer-rules
 language: zh
 page_class: concept
-revision_sha256: bf15bd1dfaadae64b1d701a5117c13f4e55e60aa413c8538faed86d86e9c2d01
+revision_sha256: 9d1d0220256fd7857c84774daf2a7e11f307b22f779e18b64fb1ebf204c4e8c8
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ PE-CONS 74/26第1条第2款设立了保障条款：若生产者违反EPR义务�
 
 ## 引用本页
 
-Mimirwiki. "欧盟包装生产者责任延伸规则." 版本 bf15bd1d, 2026-12-18. https://mimirwiki.com/zh/wiki/eu-packaging-producer-rules
+Mimirwiki. "欧盟包装生产者责任延伸规则." 版本 9d1d0220, 2026-12-18. https://mimirwiki.com/zh/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/eu-packaging-producer-rules](https://mimirwiki.com/zh/wiki/eu-packaging-producer-rules)

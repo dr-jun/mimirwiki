@@ -4,7 +4,7 @@ subtitle: "विनियमन (EU) 2025/40 के तहत EU पैके�
 canonical_url: https://mimirwiki.com/hi/wiki/eu-packaging-producer-rules
 language: hi
 page_class: concept
-revision_sha256: 21a95227e3952cd840a96980ba3a2f71a489f66c69c9f5d3e9dccdcdb50674ab
+revision_sha256: 8036cda250644a3cae033d09bcf80efc9fb12a522070b834649c23eb29a0f12b
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ PE-CONS 74/26 के अनुच्छेद 2 के तहत, विनि�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "यूरोपीय संघ पैकेजिंग विस्तारित उत्पादक उत्तरदायित्व नियम." संस्करण 21a95227, 2026-12-18. https://mimirwiki.com/hi/wiki/eu-packaging-producer-rules
+Mimirwiki. "यूरोपीय संघ पैकेजिंग विस्तारित उत्पादक उत्तरदायित्व नियम." संस्करण 8036cda2, 2026-12-18. https://mimirwiki.com/hi/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/eu-packaging-producer-rules](https://mimirwiki.com/hi/wiki/eu-packaging-producer-rules)

@@ -4,7 +4,7 @@ subtitle: "Tselevoe znachenie stavki po bes zalogovym overnight koll-kreditam, u
 canonical_url: https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate
 language: ru
 page_class: concept
-revision_sha256: 14ae9400edbc8e2269237980de1a7993af259aa67ad8e7af7c0aa7d04e2f10ba
+revision_sha256: 99043d93dc23bc7d0545a07ad3f7fe55cdf2163dec5341c8bf7018236f208c01
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ BOJ ssylalsya na umerennoe vosstanovlenie ekonomiki pri podderzhke mirovogo spro
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Protsentnaya stavka Banka Yaponii." Версия 14ae9400, 2026-12-18. https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Protsentnaya stavka Banka Yaponii." Версия 99043d93, 2026-12-18. https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ru/wiki/bank-of-japan-policy-rate)

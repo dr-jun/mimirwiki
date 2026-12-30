@@ -4,7 +4,7 @@ subtitle: "Normativa dell’Unione europea (regolamento (UE) 2023/1115) che impo
 canonical_url: https://mimirwiki.com/it/wiki/eu-deforestation-regulation
 language: it
 page_class: concept
-revision_sha256: e5cafa1be067ee0b46e6ee6b7568081ab87adc8ecbfb82836158b9f4a7387c8e
+revision_sha256: 70bdca6d7bef40fe0fbfc2e4b2b48963d1c7e4873297b3599559d27198fdbcd6
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ L’atto delegato ha mantenuto tutte e sette le materie prime e ha eliminato dal
 
 ## Cita questa pagina
 
-Mimirwiki. "Regolamento dell’UE sulla deforestazione." Versione e5cafa1b, 2026-11-30. https://mimirwiki.com/it/wiki/eu-deforestation-regulation
+Mimirwiki. "Regolamento dell’UE sulla deforestazione." Versione 70bdca6d, 2026-11-30. https://mimirwiki.com/it/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/eu-deforestation-regulation](https://mimirwiki.com/it/wiki/eu-deforestation-regulation)

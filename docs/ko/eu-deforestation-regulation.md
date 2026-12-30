@@ -4,7 +4,7 @@ subtitle: "특정 상품의 EU 시장 출시·수출 시 산림전용 무관성�
 canonical_url: https://mimirwiki.com/ko/wiki/eu-deforestation-regulation
 language: ko
 page_class: concept
-revision_sha256: ed451070a6670ddb62b2f44113e71268673fd0756ec491bf45832446a9f30490
+revision_sha256: 5a1e759d7ab2c7a5278a5eb4f7d8a30eb4cbcab0885b32aa0ba65a0ef5946350
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ EU 산림전용 방지 규정 제9조에 따라 사업자(operator)는 제품명
 
 ## 이 문서 인용하기
 
-Mimirwiki. "EU 산림전용 방지 규정 (EUDR)." 버전 ed451070, 2026-11-30. https://mimirwiki.com/ko/wiki/eu-deforestation-regulation
+Mimirwiki. "EU 산림전용 방지 규정 (EUDR)." 버전 5a1e759d, 2026-11-30. https://mimirwiki.com/ko/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/eu-deforestation-regulation](https://mimirwiki.com/ko/wiki/eu-deforestation-regulation)

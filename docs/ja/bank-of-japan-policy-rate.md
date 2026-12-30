@@ -4,7 +4,7 @@ subtitle: "日本銀行政策委員会が設定する無担保コールレート
 canonical_url: https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate
 language: ja
 page_class: concept
-revision_sha256: 1455049c2dfa7039db46a13cfe8a3d085043cad92ecd41e31e988d6a9ace37a9
+revision_sha256: 84763846f924c09e0f7cc46e018fda23549dbca39401595efd15eea987b3de08
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "日本銀行政策金利." 版 1455049c, 2026-12-18. https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate
+Mimirwiki. "日本銀行政策金利." 版 84763846, 2026-12-18. https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ja/wiki/bank-of-japan-policy-rate)

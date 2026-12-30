@@ -4,7 +4,7 @@ subtitle: "209,40 $ par mois en 2027, en hausse de 6,50 $"
 canonical_url: https://mimirwiki.com/fr/wiki/medicare-part-b-premium
 language: fr
 page_class: entity
-revision_sha256: a4138db2fe582abcb67730ec99005726dfdbfc507f861e86d3936cae1ff17562
+revision_sha256: b8214864c8e1ec5a204aafe0ae1527e0b0a7d5e6a6957716e9a1145536b31ace
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ Environ 99 % des bénéficiaires ne paient aucune prime mensuelle pour la partie
 
 ## Citer cette page
 
-Mimirwiki. "Prime de la partie B de Medicare." Version a4138db2, 2026-12-30. https://mimirwiki.com/fr/wiki/medicare-part-b-premium
+Mimirwiki. "Prime de la partie B de Medicare." Version b8214864, 2026-12-30. https://mimirwiki.com/fr/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/medicare-part-b-premium](https://mimirwiki.com/fr/wiki/medicare-part-b-premium)

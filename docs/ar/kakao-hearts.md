@@ -4,7 +4,7 @@ subtitle: "مساعد ذكاء اصطناعي في KakaoTalk، تجربة مغل
 canonical_url: https://mimirwiki.com/ar/wiki/kakao-hearts
 language: ar
 page_class: entity
-revision_sha256: 4bbb0730596583709582967ed0eabfbd4a3cacc4d1166d1926b1584ccafc5ca9
+revision_sha256: 3e30685e5de9395090e633e0acedddc90bdfa7bcab83ae0f37bbaa8a1bccbe53
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -161,7 +161,7 @@ Kakao Hearts هو مساعد ذكاء اصطناعي مدمج في KakaoTalk ي�
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Kakao Hearts." الإصدار 4bbb0730, 2026-12-30. https://mimirwiki.com/ar/wiki/kakao-hearts
+Mimirwiki. "Kakao Hearts." الإصدار 3e30685e, 2026-12-30. https://mimirwiki.com/ar/wiki/kakao-hearts
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/kakao-hearts](https://mimirwiki.com/ar/wiki/kakao-hearts)

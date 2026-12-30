@@ -4,7 +4,7 @@ subtitle: "दक्षिण कोरिया में ऐप्स और �
 canonical_url: https://mimirwiki.com/hi/wiki/pickle-ai
 language: hi
 page_class: entity
-revision_sha256: 17d899f5342fede9237ee818a2292f2459ce59a9b124817488394e9815f3a74b
+revision_sha256: 5761fc5e11ea764899f9875c1c0c74e878fe04c5e15a44308cf8d1dc55385d3f
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ Seoul Economic TV की रिपोर्ट है कि Naver ने खा
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Pickle (एआई एजेंट)." संस्करण 17d899f5, 2026-12-23. https://mimirwiki.com/hi/wiki/pickle-ai
+Mimirwiki. "Pickle (एआई एजेंट)." संस्करण 5761fc5e, 2026-12-23. https://mimirwiki.com/hi/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/pickle-ai](https://mimirwiki.com/hi/wiki/pickle-ai)

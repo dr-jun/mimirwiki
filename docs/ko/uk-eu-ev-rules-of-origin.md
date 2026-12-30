@@ -4,7 +4,7 @@ subtitle: "브렉시트 이후 10% 관세를 피하기 위해 2028년 말까지 
 canonical_url: https://mimirwiki.com/ko/wiki/uk-eu-ev-rules-of-origin
 language: ko
 page_class: concept
-revision_sha256: fc8907b7082dab0bee223a3ab9babc30093abeff6e3f58ae41dfe0c011011914
+revision_sha256: 2cec04d19c348026130308603e5425baef891be299594b43a7f78f9b20969ff4
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ SMMT는 영국-EU 전기차·플러그인 하이브리드 교역에서 18억 유
 
 ## 이 문서 인용하기
 
-Mimirwiki. "영국-EU 전기차 원산지 규정 유예." 버전 fc8907b7, 2026-12-22. https://mimirwiki.com/ko/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "영국-EU 전기차 원산지 규정 유예." 버전 2cec04d1, 2026-12-22. https://mimirwiki.com/ko/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/ko/wiki/uk-eu-ev-rules-of-origin)

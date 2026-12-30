@@ -4,7 +4,7 @@ subtitle: "「Made in EU」および低炭素基準を導入するEU産業政策
 canonical_url: https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act
 language: ja
 page_class: concept
-revision_sha256: daf3d11410d341eb5f1409be1ab189ebd0cad7ca65156ac272e3bc23e0a41ca9
+revision_sha256: 83218ff27404cdcb14a99378a92cb0dea3b416d432d49fa58d1060bb768f5827
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ EU理事会の輪番議長国を務めるアイルランドは、2026年12月9�
 
 ## このページを引用する
 
-Mimirwiki. "EU産業加速法（EU Industrial Accelerator Act）." 版 daf3d114, 2026-12-24. https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act
+Mimirwiki. "EU産業加速法（EU Industrial Accelerator Act）." 版 83218ff2, 2026-12-24. https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ja/wiki/eu-industrial-accelerator-act)

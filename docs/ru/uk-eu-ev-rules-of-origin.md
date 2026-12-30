@@ -4,7 +4,7 @@ subtitle: "Правила местного содержания для бата�
 canonical_url: https://mimirwiki.com/ru/wiki/uk-eu-ev-rules-of-origin
 language: ru
 page_class: concept
-revision_sha256: a5b502d1c529bb5434f77e27ef9adc4dfce1e4f7a2f0ddb8791e49808b567ca7
+revision_sha256: b3afe2805db07434c451e8a6510cfdf4995437803132ec93ac923024b22a2db2
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ SMMT оценила её в 1,8 млрд евро по торговле элек
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Правила происхождения электромобилей между Великобританией и ЕС." Версия a5b502d1, 2026-12-22. https://mimirwiki.com/ru/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "Правила происхождения электромобилей между Великобританией и ЕС." Версия b3afe280, 2026-12-22. https://mimirwiki.com/ru/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/ru/wiki/uk-eu-ev-rules-of-origin)

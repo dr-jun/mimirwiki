@@ -4,7 +4,7 @@ subtitle: "Meta 的个人 AI 智能体生态系统，涵盖 Muse 应用、Realti
 canonical_url: https://mimirwiki.com/zh/wiki/meta-muse
 language: zh
 page_class: entity
-revision_sha256: a08d9ace29d1779b35e6b4ec48a6c386c25cb324547c1ea1d10dffd1e940334f
+revision_sha256: 531dd8381424a38b3595e69b414ab746a9e7893e7c5cc5e9bcaf24abdbe2854d
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ Meta Muse 于 2026 年 12 月 10 日（韩国标准时间）在韩国上线，�
 
 ## 引用本页
 
-Mimirwiki. "Meta Muse." 版本 a08d9ace, 2026-12-24. https://mimirwiki.com/zh/wiki/meta-muse
+Mimirwiki. "Meta Muse." 版本 531dd838, 2026-12-24. https://mimirwiki.com/zh/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/meta-muse](https://mimirwiki.com/zh/wiki/meta-muse)

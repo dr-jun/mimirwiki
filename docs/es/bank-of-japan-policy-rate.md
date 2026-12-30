@@ -4,7 +4,7 @@ subtitle: "Objetivo para la tasa de call overnight sin garantia establecido por 
 canonical_url: https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate
 language: es
 page_class: concept
-revision_sha256: 4392e9b44a67a69dea3b0b55decc2dffc41c1f979d1f1c6b56846ded6cc44f62
+revision_sha256: c9b22ffd2337d7bff33bc16aaba395648f46090fd3008df3fbe415cbf642700a
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ El BOJ cito una recuperacion economica moderada respaldada por la demanda global
 
 ## Citar esta página
 
-Mimirwiki. "Tasa de interes de politica del Banco de Japon." Versión 4392e9b4, 2026-12-18. https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Tasa de interes de politica del Banco de Japon." Versión c9b22ffd, 2026-12-18. https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/es/wiki/bank-of-japan-policy-rate)

@@ -4,7 +4,7 @@ subtitle: "Ministry of Science and ICT public initiative offering subscription-f
 canonical_url: https://mimirwiki.com/wiki/korea-ai-for-all
 language: en
 page_class: concept
-revision_sha256: 9f4a7d91846f1bdd11d2f25c267176269b04e62abff95e37aa9459babcd745ca
+revision_sha256: 64b11cbf95f9ed3274c5c0f89dc618de71ff2e37521dc20b292c6bb2ebe76050
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ MSIT and the consortia announced support for KTX rail ticket booking, public cer
 
 ## Cite this page
 
-Mimirwiki. "South Korea AI for All." Version 9f4a7d91, 2026-12-15. https://mimirwiki.com/wiki/korea-ai-for-all
+Mimirwiki. "South Korea AI for All." Version 64b11cbf, 2026-12-15. https://mimirwiki.com/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-ai-for-all](https://mimirwiki.com/wiki/korea-ai-for-all)

@@ -4,7 +4,7 @@ subtitle: "Cible du taux du call au jour le jour sans garantie fixee par le Cons
 canonical_url: https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate
 language: fr
 page_class: concept
-revision_sha256: aeeeb5d84f493c5e7b63366d45c65d53ab74cb9a53d7240fc40c58bc83b050b3
+revision_sha256: e453571e2f14ee63740ef21a3fda60902cd9335de9d26ca1637fdd8bacdb74c3
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ La BOJ a invoque une reprise economique moderee soutenu par la demande mondiale 
 
 ## Citer cette page
 
-Mimirwiki. "Taux directeur de la Banque du Japon." Version aeeeb5d8, 2026-12-18. https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Taux directeur de la Banque du Japon." Version e453571e, 2026-12-18. https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/fr/wiki/bank-of-japan-policy-rate)

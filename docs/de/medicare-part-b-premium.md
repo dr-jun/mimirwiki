@@ -4,7 +4,7 @@ subtitle: "209,40 US-Dollar pro Monat im Jahr 2027, ein Anstieg um 6,50 US-Dolla
 canonical_url: https://mimirwiki.com/de/wiki/medicare-part-b-premium
 language: de
 page_class: entity
-revision_sha256: b38a06b4dae50c3c42767bc985a2ad265e3d88ed29518afc8170fada90a5af78
+revision_sha256: db68aa63216b4e94df39bb8d9307f7b727efa50feb64eab5eadf0a0f8a4d30cd
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ Etwa 99 % der Leistungsberechtigten zahlen im Jahr 2027 keine Monatsprämie für
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Medicare-Teil-B-Prämie." Version b38a06b4, 2026-12-30. https://mimirwiki.com/de/wiki/medicare-part-b-premium
+Mimirwiki. "Medicare-Teil-B-Prämie." Version db68aa63, 2026-12-30. https://mimirwiki.com/de/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/medicare-part-b-premium](https://mimirwiki.com/de/wiki/medicare-part-b-premium)

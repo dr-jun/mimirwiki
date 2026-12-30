@@ -4,7 +4,7 @@ subtitle: "要求对适用商品开展零毁林尽职调查的欧盟法规〔（
 canonical_url: https://mimirwiki.com/zh/wiki/eu-deforestation-regulation
 language: zh
 page_class: concept
-revision_sha256: 214197c85a34d959f27440f3e515a52f89b0dc91a21a015269567fa8028f9c7b
+revision_sha256: 6e5804c0b7fd8f04f0d3e97c82cab539a987cd5120f145e8eee147afed1a55f3
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "欧盟零毁林条例." 版本 214197c8, 2026-11-30. https://mimirwiki.com/zh/wiki/eu-deforestation-regulation
+Mimirwiki. "欧盟零毁林条例." 版本 6e5804c0, 2026-11-30. https://mimirwiki.com/zh/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/eu-deforestation-regulation](https://mimirwiki.com/zh/wiki/eu-deforestation-regulation)

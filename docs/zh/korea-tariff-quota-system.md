@@ -4,7 +4,7 @@ subtitle: "韩国《关税法》第71条规定的弹性进口关税机制"
 canonical_url: https://mimirwiki.com/zh/wiki/korea-tariff-quota-system
 language: zh
 page_class: concept
-revision_sha256: 1137017b92e789af8d4a319d44c05098088edfcc9ca1868ebd1b4d234062a539
+revision_sha256: 38851ca5de10d8517cbf65133bcce7cb24d6604160681202b82ecd87371e7b50
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国关税配额制度." 版本 1137017b, 2026-12-06. https://mimirwiki.com/zh/wiki/korea-tariff-quota-system
+Mimirwiki. "韩国关税配额制度." 版本 38851ca5, 2026-12-06. https://mimirwiki.com/zh/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-tariff-quota-system](https://mimirwiki.com/zh/wiki/korea-tariff-quota-system)

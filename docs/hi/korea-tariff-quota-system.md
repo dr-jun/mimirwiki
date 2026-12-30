@@ -4,7 +4,7 @@ subtitle: "सीमा शुल्क अधिनियम की धार�
 canonical_url: https://mimirwiki.com/hi/wiki/korea-tariff-quota-system
 language: hi
 page_class: concept
-revision_sha256: fe7327564643f6040cc3463b9a0e795cbe9c7ee3c18a9b2bcb5f72f1db5ed029
+revision_sha256: a3c98a86c03283e3b12f1c69f5851ce035a639809f128052fe0693e810c68532
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया की शुल्क कोटा प्रणाली." संस्करण fe732756, 2026-12-06. https://mimirwiki.com/hi/wiki/korea-tariff-quota-system
+Mimirwiki. "दक्षिण कोरिया की शुल्क कोटा प्रणाली." संस्करण a3c98a86, 2026-12-06. https://mimirwiki.com/hi/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-tariff-quota-system](https://mimirwiki.com/hi/wiki/korea-tariff-quota-system)

@@ -4,7 +4,7 @@ subtitle: "Obiettivo per il tasso call overnight non garantito stabilito dal Con
 canonical_url: https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate
 language: it
 page_class: concept
-revision_sha256: 20822f9d5e763e84bafd2364dc0d3c55535e2951459264d9ae36ac0e98ef774b
+revision_sha256: 65a50d13b2f4a28981722172d8a8592d5941d6341444f505f729c628357d4455
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ La BOJ ha citato una moderata ripresa economica sostenuta dalla domanda globale 
 
 ## Cita questa pagina
 
-Mimirwiki. "Tasso di interesse di politica monetaria della Banca del Giappone." Versione 20822f9d, 2026-12-18. https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Tasso di interesse di politica monetaria della Banca del Giappone." Versione 65a50d13, 2026-12-18. https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/it/wiki/bank-of-japan-policy-rate)

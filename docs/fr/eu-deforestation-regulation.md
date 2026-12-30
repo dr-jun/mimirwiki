@@ -4,7 +4,7 @@ subtitle: "Règlement (UE) 2023/1115 imposant une diligence raisonnée pour gara
 canonical_url: https://mimirwiki.com/fr/wiki/eu-deforestation-regulation
 language: fr
 page_class: concept
-revision_sha256: 15655aa354ff59502258a3102dcd175c862dc891e79cb1184fd65fd717db5704
+revision_sha256: 5fc2714962a5f68270b7071f598ad2f66d8a2e4b4977fc07fb9c9067aa2261b3
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ L’acte délégué maintient les sept produits de base et retire de l’annexe 
 
 ## Citer cette page
 
-Mimirwiki. "Règlement de l’Union européenne sur la déforestation." Version 15655aa3, 2026-11-30. https://mimirwiki.com/fr/wiki/eu-deforestation-regulation
+Mimirwiki. "Règlement de l’Union européenne sur la déforestation." Version 5fc27149, 2026-11-30. https://mimirwiki.com/fr/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/eu-deforestation-regulation](https://mimirwiki.com/fr/wiki/eu-deforestation-regulation)

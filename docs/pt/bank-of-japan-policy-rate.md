@@ -4,7 +4,7 @@ subtitle: "Meta para a taxa de call overnight sem garantia estabelecida pelo Con
 canonical_url: https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate
 language: pt
 page_class: concept
-revision_sha256: 64f51f7231f9312e0ee9ab90e0b976c97d284d169c2c46bc594fac12d81991e2
+revision_sha256: e40855fec48bde61b02f3c06c31e6e6941763daa9d68d99f92306280f8df92f3
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ O BOJ citou recuperacao economica moderada apoiada pela demanda global de IA, pr
 
 ## Citar esta página
 
-Mimirwiki. "Taxa de juros de politica do Banco do Japao." Versão 64f51f72, 2026-12-18. https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Taxa de juros de politica do Banco do Japao." Versão e40855fe, 2026-12-18. https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/pt/wiki/bank-of-japan-policy-rate)

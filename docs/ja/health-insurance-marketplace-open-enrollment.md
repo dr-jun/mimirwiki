@@ -4,7 +4,7 @@ subtitle: "個人および家族が医療保険制度改革法(ACA)のマーケ�
 canonical_url: https://mimirwiki.com/ja/wiki/health-insurance-marketplace-open-enrollment
 language: ja
 page_class: entity
-revision_sha256: 946b92f022a0962deb70321d9268324c6c5a0889263a9dcd8eff6720dd01eb0b
+revision_sha256: e2bf8792d83f1c24314d9f5f6e72a502dbee2702321a8e203536845e885188ee
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ CMSおよびHealthCare.govの案内によると、2027年保険年度の一般�
 
 ## このページを引用する
 
-Mimirwiki. "米国医療保険マーケットプレイス一般加入期間." 版 946b92f0, 2026-12-14. https://mimirwiki.com/ja/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "米国医療保険マーケットプレイス一般加入期間." 版 e2bf8792, 2026-12-14. https://mimirwiki.com/ja/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/ja/wiki/health-insurance-marketplace-open-enrollment)

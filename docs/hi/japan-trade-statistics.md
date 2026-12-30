@@ -4,7 +4,7 @@ subtitle: "जापान के वित्त मंत्रालय औ�
 canonical_url: https://mimirwiki.com/hi/wiki/japan-trade-statistics
 language: hi
 page_class: entity
-revision_sha256: 0b6958631844ab66c2a9faf92d5a1b281dbed1d112269d5b8e17f8693e9581d3
+revision_sha256: 48b3ec46cccd245563a2ff1dc646f201e43d35b2f69c9c82bca72d466314ae07
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -123,7 +123,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "जापान व्यापार सांख्यिकी (Trade Statistics of Japan)." संस्करण 0b695863, 2026-12-16. https://mimirwiki.com/hi/wiki/japan-trade-statistics
+Mimirwiki. "जापान व्यापार सांख्यिकी (Trade Statistics of Japan)." संस्करण 48b3ec46, 2026-12-16. https://mimirwiki.com/hi/wiki/japan-trade-statistics
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/japan-trade-statistics](https://mimirwiki.com/hi/wiki/japan-trade-statistics)

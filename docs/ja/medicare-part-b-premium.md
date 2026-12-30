@@ -4,7 +4,7 @@ subtitle: "2027年は月額209.40ドル（6.50ドル増）"
 canonical_url: https://mimirwiki.com/ja/wiki/medicare-part-b-premium
 language: ja
 page_class: entity
-revision_sha256: 80e350bbc65a662f64f902407136beac841c84c74508f971bfeef99af6f4a6c7
+revision_sha256: f44c5efb97da3b14de240f09c01c35bc82e2426856a0ca08b0e573584bcc963f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ SmartAssetによると、メディケア・パートBの保険料は通常、毎
 
 ## このページを引用する
 
-Mimirwiki. "メディケア・パートB保険料." 版 80e350bb, 2026-12-30. https://mimirwiki.com/ja/wiki/medicare-part-b-premium
+Mimirwiki. "メディケア・パートB保険料." 版 f44c5efb, 2026-12-30. https://mimirwiki.com/ja/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/medicare-part-b-premium](https://mimirwiki.com/ja/wiki/medicare-part-b-premium)

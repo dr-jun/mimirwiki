@@ -4,7 +4,7 @@ subtitle: "الفترة السنوية للأفراد والعائلات للت�
 canonical_url: https://mimirwiki.com/ar/wiki/health-insurance-marketplace-open-enrollment
 language: ar
 page_class: entity
-revision_sha256: 3a122003b45ba3faa36c4762fad8e39672605d25c960689cecd8d46630d5b185
+revision_sha256: cd4a502a248888222abbdb3ab5880615ee0912507db49a81e49a9e1e2ffbb6ac
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "فترة التسجيل المفتوح في سوق التأمين الصحي." الإصدار 3a122003, 2026-12-14. https://mimirwiki.com/ar/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "فترة التسجيل المفتوح في سوق التأمين الصحي." الإصدار cd4a502a, 2026-12-14. https://mimirwiki.com/ar/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/ar/wiki/health-insurance-marketplace-open-enrollment)

@@ -4,7 +4,7 @@ subtitle: "EU packaging EPR obligations under Regulation (EU) 2025/40 and the De
 canonical_url: https://mimirwiki.com/wiki/eu-packaging-producer-rules
 language: en
 page_class: concept
-revision_sha256: 435ce8666dbae603dc10a7e251fb7b65687e99aaed278aebb835c8db80f204cb
+revision_sha256: 4099c44d75887e6ba94e86ac1ea8ba1679af0c08556cd37eb6bee5560feaf7bf
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ Under Article 2 of PE-CONS 74/26, the regulation enters into force on the third 
 
 ## Cite this page
 
-Mimirwiki. "EU Packaging Extended Producer Responsibility Rules." Version 435ce866, 2026-12-18. https://mimirwiki.com/wiki/eu-packaging-producer-rules
+Mimirwiki. "EU Packaging Extended Producer Responsibility Rules." Version 4099c44d, 2026-12-18. https://mimirwiki.com/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/eu-packaging-producer-rules](https://mimirwiki.com/wiki/eu-packaging-producer-rules)

@@ -4,7 +4,7 @@ subtitle: "Meta's personal AI agent ecosystem spanning Muse apps, Realtime Voice
 canonical_url: https://mimirwiki.com/wiki/meta-muse
 language: en
 page_class: entity
-revision_sha256: f49bb45053993ec36bd7812733bebb8727d1fef8ddfc783f64c56596b822cda8
+revision_sha256: 3928e43e9fc164ba401ecee59c9ed0d0fdf7ae79476bc2f2a14542e1174fd8ac
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ At the December 7, 2026 EU launch, Meta stated Muse conversations and VM data we
 
 ## Cite this page
 
-Mimirwiki. "Meta Muse." Version f49bb450, 2026-12-24. https://mimirwiki.com/wiki/meta-muse
+Mimirwiki. "Meta Muse." Version 3928e43e, 2026-12-24. https://mimirwiki.com/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/meta-muse](https://mimirwiki.com/wiki/meta-muse)

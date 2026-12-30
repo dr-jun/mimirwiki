@@ -4,7 +4,7 @@ subtitle: "Industriepolitischer Gesetzesvorschlag der EU mit „Made in EU“- u
 canonical_url: https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
 language: de
 page_class: concept
-revision_sha256: b6c5ff641804a3de9e194521aec93d96c7ede468881d31fbf7fea09e58a4ba83
+revision_sha256: 97a2cd43e8de55303adc6687786e44ed3a56bc6d1e693447225fcae6eba7a1c0
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ Im Policy Brief von Bruegel vom Mai 2026 wurde argumentiert, dass herkunftsbezog
 
 ## Diese Seite zitieren
 
-Mimirwiki. "EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act)." Version b6c5ff64, 2026-12-24. https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
+Mimirwiki. "EU-Industriebeschleunigungsgesetz (Industrial Accelerator Act)." Version 97a2cd43, 2026-12-24. https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/de/wiki/eu-industrial-accelerator-act)

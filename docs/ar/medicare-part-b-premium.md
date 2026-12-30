@@ -4,7 +4,7 @@ subtitle: "209.40 دولاراً شهرياً في عام 2027، بزيادة ق
 canonical_url: https://mimirwiki.com/ar/wiki/medicare-part-b-premium
 language: ar
 page_class: entity
-revision_sha256: f664cafe18336a15e657c676380f0ce91775b541e49de179f41678727893c0bb
+revision_sha256: 391c8951e5be0e231ea8209ccf85b24bc7cdd14fc8f564a65686c2d7f3442a7d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "قسط الجزء B من برنامج Medicare." الإصدار f664cafe, 2026-12-30. https://mimirwiki.com/ar/wiki/medicare-part-b-premium
+Mimirwiki. "قسط الجزء B من برنامج Medicare." الإصدار 391c8951, 2026-12-30. https://mimirwiki.com/ar/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/medicare-part-b-premium](https://mimirwiki.com/ar/wiki/medicare-part-b-premium)

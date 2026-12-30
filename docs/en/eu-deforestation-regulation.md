@@ -4,7 +4,7 @@ subtitle: "European Union law (Regulation (EU) 2023/1115) requiring deforestatio
 canonical_url: https://mimirwiki.com/wiki/eu-deforestation-regulation
 language: en
 page_class: concept
-revision_sha256: f488309ca382e56d3024c909d4c0edb2cdcb3be58953ad9ec0fa99addf3cfbd9
+revision_sha256: cf643a8abeafdb63d895d26da238cc07cadca28b5bd700444b0a072d2ec24e89
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ While keeping all seven core commodities, the Delegated Act removed certain deri
 
 ## Cite this page
 
-Mimirwiki. "EU Deforestation Regulation." Version f488309c, 2026-11-30. https://mimirwiki.com/wiki/eu-deforestation-regulation
+Mimirwiki. "EU Deforestation Regulation." Version cf643a8a, 2026-11-30. https://mimirwiki.com/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/eu-deforestation-regulation](https://mimirwiki.com/wiki/eu-deforestation-regulation)

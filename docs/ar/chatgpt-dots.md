@@ -4,7 +4,7 @@ subtitle: "مساعد شخصي استباقي بالذكاء الاصطناعي 
 canonical_url: https://mimirwiki.com/ar/wiki/chatgpt-dots
 language: ar
 page_class: entity
-revision_sha256: e0a90b7f1b1d620c749b84c2d7d58d7b33af0648c0edc033b570bd01f1288e84
+revision_sha256: 6e40beb4da4237226125ba93fd19605fb290db64e57608d4205c5d13a133c299
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ ChatGPT Dots مساعد شخصي يعمل باستمرار، أدمجته [OpenA
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "ChatGPT Dots." الإصدار e0a90b7f, 2026-12-03. https://mimirwiki.com/ar/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." الإصدار 6e40beb4, 2026-12-03. https://mimirwiki.com/ar/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/chatgpt-dots](https://mimirwiki.com/ar/wiki/chatgpt-dots)

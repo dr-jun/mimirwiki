@@ -4,7 +4,7 @@ subtitle: "آلية مرنة لتعديل الرسوم الجمركية على �
 canonical_url: https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 language: ar
 page_class: concept
-revision_sha256: e4f9e46c078b6fc6aacf74d257bf03e1c07e53108b53d1df2b701be336acb338
+revision_sha256: b2ae213222ac8400ad57a69b02645cdb50e9e50363a6d0fa3fc23310b3500346
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "نظام الحصص التعريفية في كوريا الجنوبية." الإصدار e4f9e46c, 2026-12-06. https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
+Mimirwiki. "نظام الحصص التعريفية في كوريا الجنوبية." الإصدار b2ae2132, 2026-12-06. https://mimirwiki.com/ar/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-tariff-quota-system](https://mimirwiki.com/ar/wiki/korea-tariff-quota-system)

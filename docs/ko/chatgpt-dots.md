@@ -4,7 +4,7 @@ subtitle: "클라우드 컴퓨터와 연결 앱으로 지속 작업을 수행하
 canonical_url: https://mimirwiki.com/ko/wiki/chatgpt-dots
 language: ko
 page_class: entity
-revision_sha256: 842dbe61795cdec6a6c520a948e08ae2a23a3603131966b72a320d6bb10e58dd
+revision_sha256: 85bda52f229be04ccd8bc906725286323b706df8ac12e5e95f810d3048ec4ea0
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ ChatGPT Plus에는 일시적으로 상향된 일일 작업 한도와 함께 닷�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "챗GPT 닷츠 (ChatGPT Dots)." 버전 842dbe61, 2026-12-03. https://mimirwiki.com/ko/wiki/chatgpt-dots
+Mimirwiki. "챗GPT 닷츠 (ChatGPT Dots)." 버전 85bda52f, 2026-12-03. https://mimirwiki.com/ko/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/chatgpt-dots](https://mimirwiki.com/ko/wiki/chatgpt-dots)

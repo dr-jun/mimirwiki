@@ -4,7 +4,7 @@ subtitle: "Mécanisme d’ajustement des droits à l’importation prévu par l�
 canonical_url: https://mimirwiki.com/fr/wiki/korea-tariff-quota-system
 language: fr
 page_class: concept
-revision_sha256: 419a5040e9869482a867256364caab3097c565f6862dd59ec8aa3d219d8b1177
+revision_sha256: 1fe3cbc91392034dbc3efc9abe58df9ebb1b45dd5569366461156cda24d40fed
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ En vertu de l’article 71 de la loi douanière, le gouvernement peut abaisser o
 
 ## Citer cette page
 
-Mimirwiki. "Système sud-coréen de contingents tarifaires." Version 419a5040, 2026-12-06. https://mimirwiki.com/fr/wiki/korea-tariff-quota-system
+Mimirwiki. "Système sud-coréen de contingents tarifaires." Version 1fe3cbc9, 2026-12-06. https://mimirwiki.com/fr/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-tariff-quota-system](https://mimirwiki.com/fr/wiki/korea-tariff-quota-system)

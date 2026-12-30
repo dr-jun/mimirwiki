@@ -4,7 +4,7 @@ subtitle: "Assistente personale proattivo basato sull'IA, integrato in ChatGPT e
 canonical_url: https://mimirwiki.com/it/wiki/chatgpt-dots
 language: it
 page_class: entity
-revision_sha256: 7de26f1983bcc8ddbbf42cca5a6aebcb883955bc95ca0a3034b15f9fa1d63bf1
+revision_sha256: 6528c947d15b1545dcb3920260042c848caa764228cc1d42ef6d1e21294cd320
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ OpenAI dichiara di non usare direttamente per l'addestramento dei modelli le con
 
 ## Cita questa pagina
 
-Mimirwiki. "ChatGPT Dots." Versione 7de26f19, 2026-12-03. https://mimirwiki.com/it/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." Versione 6528c947, 2026-12-03. https://mimirwiki.com/it/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/chatgpt-dots](https://mimirwiki.com/it/wiki/chatgpt-dots)

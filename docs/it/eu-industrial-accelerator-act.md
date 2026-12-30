@@ -4,7 +4,7 @@ subtitle: "Proposta legislativa di politica industriale dell'UE che introduce cr
 canonical_url: https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act
 language: it
 page_class: concept
-revision_sha256: 2355b33baa3e6e1f287b51ebcc4511af81cd5b7eb6e1d1ec71c3976769be9e54
+revision_sha256: 21c98ffa4bc0f073631667cbf77a2d8e3ea421160aadf9b24ecbfab1dc9755b9
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ Il policy brief di Bruegel del maggio 2026 ha sostenuto che le norme basate sull
 
 ## Cita questa pagina
 
-Mimirwiki. "Legge sull'acceleratore industriale dell'UE (EU Industrial Accelerator Act)." Versione 2355b33b, 2026-12-24. https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act
+Mimirwiki. "Legge sull'acceleratore industriale dell'UE (EU Industrial Accelerator Act)." Versione 21c98ffa, 2026-12-24. https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/it/wiki/eu-industrial-accelerator-act)

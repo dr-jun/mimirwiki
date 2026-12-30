@@ -4,7 +4,7 @@ subtitle: "Legislación de la Unión Europea (Reglamento (UE) 2023/1115) que exi
 canonical_url: https://mimirwiki.com/es/wiki/eu-deforestation-regulation
 language: es
 page_class: concept
-revision_sha256: 57ce9d5de4980bd2c78cd1c72ff12de1b7fa3f545883d26f09bb5399a0b9518c
+revision_sha256: a7a9fea729e01e005b05e5a19c540d4ce6efa109d6d82900e9ecc2ac4123d5ed
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ El acto delegado mantuvo las siete materias primas principales y retiró del ane
 
 ## Citar esta página
 
-Mimirwiki. "Reglamento de la UE sobre deforestación." Versión 57ce9d5d, 2026-11-30. https://mimirwiki.com/es/wiki/eu-deforestation-regulation
+Mimirwiki. "Reglamento de la UE sobre deforestación." Versión a7a9fea7, 2026-11-30. https://mimirwiki.com/es/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/eu-deforestation-regulation](https://mimirwiki.com/es/wiki/eu-deforestation-regulation)

@@ -4,7 +4,7 @@ subtitle: "EU 포장·포장폐기물 규정(PPWR)의 생산자책임(EPR) 의�
 canonical_url: https://mimirwiki.com/ko/wiki/eu-packaging-producer-rules
 language: ko
 page_class: concept
-revision_sha256: b1ac3786b988883c2ef357ebef275f5fbee90ca4b17408a1e0d8541720fcdcaf
+revision_sha256: 1b934667be310639cfab6f8d7e003a2d1691a091441c85dd28b3e4bcef73c070
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ EU 역내에 설립된 생산자 중 다른 EU 회원국에 연간 1톤 미만�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "EU 포장 생산자책임 제도." 버전 b1ac3786, 2026-12-18. https://mimirwiki.com/ko/wiki/eu-packaging-producer-rules
+Mimirwiki. "EU 포장 생산자책임 제도." 버전 1b934667, 2026-12-18. https://mimirwiki.com/ko/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/eu-packaging-producer-rules](https://mimirwiki.com/ko/wiki/eu-packaging-producer-rules)

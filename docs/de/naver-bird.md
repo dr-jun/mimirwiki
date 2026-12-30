@@ -4,7 +4,7 @@ subtitle: "NAVERs eigenständige persönliche KI-Agenten-App, die Shopping, Buch
 canonical_url: https://mimirwiki.com/de/wiki/naver-bird
 language: de
 page_class: entity
-revision_sha256: 7d2ce73f2e648083cd7e993a89801c5fdb816fa0e116093f7b350c05d44cf83a
+revision_sha256: acd5340c0f27568a6ddddf50db9d8ae7ceb0161d3fd3ac52b90e2f4b42f62d0d
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Die Startintegrationen konzentrieren sich auf NAVERs eigene Dienste, während di
 
 ## Diese Seite zitieren
 
-Mimirwiki. "NAVER Bird." Version 7d2ce73f, 2026-12-17. https://mimirwiki.com/de/wiki/naver-bird
+Mimirwiki. "NAVER Bird." Version acd5340c, 2026-12-17. https://mimirwiki.com/de/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/naver-bird](https://mimirwiki.com/de/wiki/naver-bird)

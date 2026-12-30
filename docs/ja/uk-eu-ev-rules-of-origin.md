@@ -4,7 +4,7 @@ subtitle: "ブレグジット後のTCAにおけるバッテリーおよびEVの�
 canonical_url: https://mimirwiki.com/ja/wiki/uk-eu-ev-rules-of-origin
 language: ja
 page_class: concept
-revision_sha256: b68737a091649ca06013e08f49e1f2dca5e62c301e031e06ada3cbf55fd1099a
+revision_sha256: e95a8a8ce520998d18609f92b51c5c907c611ba3a8096b9b6a6785b701e0566e
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ SMMTは英国・EU間のEVおよびプラグインハイブリッド車の取引
 
 ## このページを引用する
 
-Mimirwiki. "英国・EU間の電気自動車原産地規則." 版 b68737a0, 2026-12-22. https://mimirwiki.com/ja/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "英国・EU間の電気自動車原産地規則." 版 e95a8a8c, 2026-12-22. https://mimirwiki.com/ja/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/ja/wiki/uk-eu-ev-rules-of-origin)

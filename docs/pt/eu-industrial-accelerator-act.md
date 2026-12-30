@@ -4,7 +4,7 @@ subtitle: "Proposta legislativa de política industrial da UE que introduz regra
 canonical_url: https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act
 language: pt
 page_class: concept
-revision_sha256: ef0572ecd8519a38cb2771447de809d3927952cc4e92a2bcccaea6bfa4501eed
+revision_sha256: a845a416d0d3fda5dbd686911f90b3b7b7130e23f6e456e628bf9deb6bff26f9
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ A nota de política da Bruegel de maio de 2026 argumentou que regras baseadas na
 
 ## Citar esta página
 
-Mimirwiki. "Regulamento Acelerador Industrial da UE (EU Industrial Accelerator Act)." Versão ef0572ec, 2026-12-24. https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act
+Mimirwiki. "Regulamento Acelerador Industrial da UE (EU Industrial Accelerator Act)." Versão a845a416, 2026-12-24. https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/pt/wiki/eu-industrial-accelerator-act)

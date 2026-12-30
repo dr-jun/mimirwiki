@@ -4,7 +4,7 @@ subtitle: "Proposition législative de politique industrielle de l'UE instaurant
 canonical_url: https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act
 language: fr
 page_class: concept
-revision_sha256: 88fe33b5e58817c8f2df01bf494bab882a403c6e9bdb1c6db211378b182cc40f
+revision_sha256: b9696e23ca25b28a92d269fd781c154b3da35eb1ea961af149e16fed98c30aa3
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ La note d'orientation de Bruegel de mai 2026 a fait valoir que les règles fond�
 
 ## Citer cette page
 
-Mimirwiki. "Règlement de l'UE pour l'accélération industrielle (Industrial Accelerator Act)." Version 88fe33b5, 2026-12-24. https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act
+Mimirwiki. "Règlement de l'UE pour l'accélération industrielle (Industrial Accelerator Act)." Version b9696e23, 2026-12-24. https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/fr/wiki/eu-industrial-accelerator-act)

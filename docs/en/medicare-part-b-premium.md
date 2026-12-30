@@ -4,7 +4,7 @@ subtitle: "$209.40 a month in 2027, up $6.50"
 canonical_url: https://mimirwiki.com/wiki/medicare-part-b-premium
 language: en
 page_class: entity
-revision_sha256: 70f27a00fa2a9d33773dc74889308707962280376188faaccbfb213dba0987f4
+revision_sha256: 864e913dbd331a1cd4929ea0ec13c764d9404eeccd16066508bf199904c2d172
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ About 99% of beneficiaries pay no monthly premium for Medicare Part A in 2027 be
 
 ## Cite this page
 
-Mimirwiki. "Medicare Part B premium." Version 70f27a00, 2026-12-30. https://mimirwiki.com/wiki/medicare-part-b-premium
+Mimirwiki. "Medicare Part B premium." Version 864e913d, 2026-12-30. https://mimirwiki.com/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/medicare-part-b-premium](https://mimirwiki.com/wiki/medicare-part-b-premium)

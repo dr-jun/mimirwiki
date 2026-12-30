@@ -4,7 +4,7 @@ subtitle: "Zielwert fur den unbesicherten Overnight-Callgeld-Satz, festgelegt vo
 canonical_url: https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate
 language: de
 page_class: concept
-revision_sha256: 2ef03179c071674764623097ec0da0bd1450ea19c84f575d8cf5d3b62dc70dde
+revision_sha256: 5053548df80cbeaa8f50aaa63cf19321932a189013aed554ad87b06fdec29a4e
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ Die BOJ verwies auf eine moderate Konjunkturerholung gestutzt durch globale KI-N
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Leitzins der Bank von Japan." Version 2ef03179, 2026-12-18. https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Leitzins der Bank von Japan." Version 5053548d, 2026-12-18. https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/de/wiki/bank-of-japan-policy-rate)

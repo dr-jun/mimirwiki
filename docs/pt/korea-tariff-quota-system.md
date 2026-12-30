@@ -4,7 +4,7 @@ subtitle: "Mecanismo sul-coreano de flexibilização das tarifas de importação
 canonical_url: https://mimirwiki.com/pt/wiki/korea-tariff-quota-system
 language: pt
 page_class: concept
-revision_sha256: 1237be945c862e31c924a6068e545e055e486a2d74fb4b0e2839bf2586b3f446
+revision_sha256: 17918d905c810ca71e9f76822e0e286176e0675156cece787fe82c5618f8d6b1
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ Nos termos do artigo 71 da Lei Aduaneira, o governo pode reduzir ou elevar as al
 
 ## Citar esta página
 
-Mimirwiki. "Sistema de Cotas Tarifárias da Coreia do Sul." Versão 1237be94, 2026-12-06. https://mimirwiki.com/pt/wiki/korea-tariff-quota-system
+Mimirwiki. "Sistema de Cotas Tarifárias da Coreia do Sul." Versão 17918d90, 2026-12-06. https://mimirwiki.com/pt/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-tariff-quota-system](https://mimirwiki.com/pt/wiki/korea-tariff-quota-system)

@@ -4,7 +4,7 @@ subtitle: "التزامات المسؤولية الموسعة للمنتجين (
 canonical_url: https://mimirwiki.com/ar/wiki/eu-packaging-producer-rules
 language: ar
 page_class: concept
-revision_sha256: 94f77325aa267f3ff16b65e808a744ab997c017af9a165c57a5f42bb8573897c
+revision_sha256: 60e8550fcae44bfbe4926caae30a2629223478c0a4272f210f20e1edfcd019a1
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "قواعد المسؤولية الموسعة للمنتجين عن التغليف في الاتحاد الأوروبي." الإصدار 94f77325, 2026-12-18. https://mimirwiki.com/ar/wiki/eu-packaging-producer-rules
+Mimirwiki. "قواعد المسؤولية الموسعة للمنتجين عن التغليف في الاتحاد الأوروبي." الإصدار 60e8550f, 2026-12-18. https://mimirwiki.com/ar/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/eu-packaging-producer-rules](https://mimirwiki.com/ar/wiki/eu-packaging-producer-rules)

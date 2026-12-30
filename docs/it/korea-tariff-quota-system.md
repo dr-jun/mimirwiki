@@ -4,7 +4,7 @@ subtitle: "Meccanismo flessibile per i dazi all’importazione previsto dall’a
 canonical_url: https://mimirwiki.com/it/wiki/korea-tariff-quota-system
 language: it
 page_class: concept
-revision_sha256: 19948d2729f0641affdc266bec754e91bb5f5526f844670e161c5f4356c2eb93
+revision_sha256: 7928dee4947c520a9c6b86724c9b07229963162e22f7abf49bb9989cd103112c
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ Ai sensi dell’articolo 71 della legge doganale, il governo può ridurre o aume
 
 ## Cita questa pagina
 
-Mimirwiki. "Sistema sudcoreano dei contingenti tariffari." Versione 19948d27, 2026-12-06. https://mimirwiki.com/it/wiki/korea-tariff-quota-system
+Mimirwiki. "Sistema sudcoreano dei contingenti tariffari." Versione 7928dee4, 2026-12-06. https://mimirwiki.com/it/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-tariff-quota-system](https://mimirwiki.com/it/wiki/korea-tariff-quota-system)

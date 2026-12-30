@@ -4,7 +4,7 @@ subtitle: "Официальная ежемесячная статистика э
 canonical_url: https://mimirwiki.com/ru/wiki/japan-trade-statistics
 language: ru
 page_class: entity
-revision_sha256: 62174a72161b69ecdddb282d9bcfd02ec37e4f5a18546ed9db99049483134db9
+revision_sha256: b2ec2943ab65b0419a9562fc59501704a0aa2a98d83b350fc800af95cbed7d9f
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -123,7 +123,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Торговая статистика Японии (Trade Statistics of Japan)." Версия 62174a72, 2026-12-16. https://mimirwiki.com/ru/wiki/japan-trade-statistics
+Mimirwiki. "Торговая статистика Японии (Trade Statistics of Japan)." Версия b2ec2943, 2026-12-16. https://mimirwiki.com/ru/wiki/japan-trade-statistics
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/japan-trade-statistics](https://mimirwiki.com/ru/wiki/japan-trade-statistics)

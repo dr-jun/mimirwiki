@@ -4,7 +4,7 @@ subtitle: "Obrigações de Responsabilidade Alargada do Produtor (REP) para emba
 canonical_url: https://mimirwiki.com/pt/wiki/eu-packaging-producer-rules
 language: pt
 page_class: concept
-revision_sha256: fa76ef11532ba4037a2cb6305764c07771c8d354298561d8d1fa677af7f24023
+revision_sha256: a98c4843474a9afd0351216bd6b9d0e9d17d5fd926e5c1c68e28b7706c9ee9a9
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ Nos termos do artigo 2.º do PE-CONS 74/26, o regulamento entra em vigor no terc
 
 ## Citar esta página
 
-Mimirwiki. "Regras de Responsabilidade Alargada do Produtor de Embalagens da UE." Versão fa76ef11, 2026-12-18. https://mimirwiki.com/pt/wiki/eu-packaging-producer-rules
+Mimirwiki. "Regras de Responsabilidade Alargada do Produtor de Embalagens da UE." Versão a98c4843, 2026-12-18. https://mimirwiki.com/pt/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/eu-packaging-producer-rules](https://mimirwiki.com/pt/wiki/eu-packaging-producer-rules)

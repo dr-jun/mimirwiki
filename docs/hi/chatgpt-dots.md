@@ -4,7 +4,7 @@ subtitle: "अपने क्लाउड कंप्यूटर के स�
 canonical_url: https://mimirwiki.com/hi/wiki/chatgpt-dots
 language: hi
 page_class: entity
-revision_sha256: a1ad92d615ffe2b37e1101eec6fd2e5c8fc4398784922309e4b38caa85c6699d
+revision_sha256: 761d7597ac321b4333fa0dbec4386b84454829e2b0cd904c91e82d56afa2d9ba
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ OpenAI के अनुसार, वह डॉट की पहल पर प�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ChatGPT Dots." संस्करण a1ad92d6, 2026-12-03. https://mimirwiki.com/hi/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." संस्करण 761d7597, 2026-12-03. https://mimirwiki.com/hi/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/chatgpt-dots](https://mimirwiki.com/hi/wiki/chatgpt-dots)

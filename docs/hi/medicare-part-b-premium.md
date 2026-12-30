@@ -4,7 +4,7 @@ subtitle: "2027 में $6.50 की बढ़ोतरी के साथ $2
 canonical_url: https://mimirwiki.com/hi/wiki/medicare-part-b-premium
 language: hi
 page_class: entity
-revision_sha256: 07863b260489d61d6051fc046a60920144a68651e2edb02c557ac5ce9372435a
+revision_sha256: 3997fbc5de864a8bad05765c86d1c7a55d6dd7ca4fad3cc601f72e75a8def9d9
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ SmartAsset ने बताया कि मेडिकेयर पार्�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "मेडिकेयर पार्ट B प्रीमियम (Medicare Part B premium)." संस्करण 07863b26, 2026-12-30. https://mimirwiki.com/hi/wiki/medicare-part-b-premium
+Mimirwiki. "मेडिकेयर पार्ट B प्रीमियम (Medicare Part B premium)." संस्करण 3997fbc5, 2026-12-30. https://mimirwiki.com/hi/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/medicare-part-b-premium](https://mimirwiki.com/hi/wiki/medicare-part-b-premium)

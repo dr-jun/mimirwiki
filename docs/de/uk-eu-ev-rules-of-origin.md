@@ -4,7 +4,7 @@ subtitle: "Post-Brexit-Regeln für Batterien und Elektrofahrzeuge im Handels- un
 canonical_url: https://mimirwiki.com/de/wiki/uk-eu-ev-rules-of-origin
 language: de
 page_class: concept
-revision_sha256: 98e2e0cf7a0a1a588da016fadae5fe96ed4b23e99681d236e86d61f9ff81ae51
+revision_sha256: 5f952843ab71b4998fd6a05efebeb3d5012cb5fe8299f5a8993d9a62c372ce05
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ Nein. Automotive World berichtete, dass Lkw nicht unter die Vereinbarung fallen.
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Ursprungsregeln für Elektrofahrzeuge zwischen dem Vereinigten Königreich und der EU." Version 98e2e0cf, 2026-12-22. https://mimirwiki.com/de/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "Ursprungsregeln für Elektrofahrzeuge zwischen dem Vereinigten Königreich und der EU." Version 5f952843, 2026-12-22. https://mimirwiki.com/de/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/de/wiki/uk-eu-ev-rules-of-origin)

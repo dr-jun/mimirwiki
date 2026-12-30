@@ -4,7 +4,7 @@ subtitle: "財務省および税関が輸出入申告に基づき毎月公表す
 canonical_url: https://mimirwiki.com/ja/wiki/japan-trade-statistics
 language: ja
 page_class: entity
-revision_sha256: b0805b4a05db5d67fcf5a9727ed8b13363007c683d7c3ec88aabffda51bf1be5
+revision_sha256: 40da962e1ca706f6eb5b30605f6889b2f2d083c739750cc4cd554b33544bef88
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -123,7 +123,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "日本の貿易統計 (Trade Statistics of Japan)." 版 b0805b4a, 2026-12-16. https://mimirwiki.com/ja/wiki/japan-trade-statistics
+Mimirwiki. "日本の貿易統計 (Trade Statistics of Japan)." 版 40da962e, 2026-12-16. https://mimirwiki.com/ja/wiki/japan-trade-statistics
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/japan-trade-statistics](https://mimirwiki.com/ja/wiki/japan-trade-statistics)

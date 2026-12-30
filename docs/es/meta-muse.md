@@ -4,7 +4,7 @@ subtitle: "Ecosistema de agentes de IA personales de Meta que abarca las apps de
 canonical_url: https://mimirwiki.com/es/wiki/meta-muse
 language: es
 page_class: entity
-revision_sha256: 626152cde72d595d9ffec55c29f04839a527a5f5849b576ad49c1e2b82196de3
+revision_sha256: e01311ed88ea8668308a14712a1ada26e8489e36482703d17a01029c78da7ba1
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 29
@@ -178,7 +178,7 @@ En el lanzamiento en la UE del 7 de diciembre de 2026, Meta afirmó que las conv
 
 ## Citar esta página
 
-Mimirwiki. "Meta Muse." Versión 626152cd, 2026-12-24. https://mimirwiki.com/es/wiki/meta-muse
+Mimirwiki. "Meta Muse." Versión e01311ed, 2026-12-24. https://mimirwiki.com/es/wiki/meta-muse
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/meta-muse](https://mimirwiki.com/es/wiki/meta-muse)

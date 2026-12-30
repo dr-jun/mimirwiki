@@ -4,7 +4,7 @@ subtitle: "Asistente personal proactivo de IA en ChatGPT con su propio equipo en
 canonical_url: https://mimirwiki.com/es/wiki/chatgpt-dots
 language: es
 page_class: entity
-revision_sha256: 2bd897a661054fe2392ca40188cb8c56eed042a7f7f69497134c306b51a09432
+revision_sha256: 913617da6aa54d194590101c25efb87dc6950e4257bdd1c066ce108eaef56411
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ OpenAI afirma que no entrena sus modelos directamente con los hilos de investiga
 
 ## Citar esta página
 
-Mimirwiki. "ChatGPT Dots." Versión 2bd897a6, 2026-12-03. https://mimirwiki.com/es/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." Versión 913617da, 2026-12-03. https://mimirwiki.com/es/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/chatgpt-dots](https://mimirwiki.com/es/wiki/chatgpt-dots)

@@ -4,7 +4,7 @@ subtitle: "مستهدف سعر الفائدة على المكالمات لليل
 canonical_url: https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 language: ar
 page_class: concept
-revision_sha256: 3540d793a1a8d3ebae87afe3bc36f01c40e23f92383de36a109a2ec084ffe587
+revision_sha256: 65197c0cad44acc8d3004fd95bf9ddd09c905b9d843d6e30cebc10d53f373d27
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "سعر الفائدة الرئيسي لبنك اليابان." الإصدار 3540d793, 2026-12-18. https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
+Mimirwiki. "سعر الفائدة الرئيسي لبنك اليابان." الإصدار 65197c0c, 2026-12-18. https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ar/wiki/bank-of-japan-policy-rate)

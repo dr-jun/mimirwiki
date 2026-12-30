@@ -4,7 +4,7 @@ subtitle: "व्यक्तियों और परिवारों के
 canonical_url: https://mimirwiki.com/hi/wiki/health-insurance-marketplace-open-enrollment
 language: hi
 page_class: entity
-revision_sha256: 812a2a38aff798920751fad644f46a6b1e5c3fc83f4046d7e2a02e7ec4240ab4
+revision_sha256: 77de5ee641b3f7e3a09434ae1b20630cb71b3bc59ea537db8724c7b9b80c4219
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ CMS और HealthCare.gov के अनुसार, प्लान वर्�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "हेल्थ इंश्योरेंस मार्केटप्लेस ओपन एनरोलमेंट." संस्करण 812a2a38, 2026-12-14. https://mimirwiki.com/hi/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "हेल्थ इंश्योरेंस मार्केटप्लेस ओपन एनरोलमेंट." संस्करण 77de5ee6, 2026-12-14. https://mimirwiki.com/hi/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/hi/wiki/health-insurance-marketplace-open-enrollment)

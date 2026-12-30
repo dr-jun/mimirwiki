@@ -4,7 +4,7 @@ subtitle: "209,40 долл. в месяц в 2027 году (рост на 6,50 �
 canonical_url: https://mimirwiki.com/ru/wiki/medicare-part-b-premium
 language: ru
 page_class: entity
-revision_sha256: 0e9937914160e70d926f78633699fa98224928cdec859819d7d09b67b37a5f1a
+revision_sha256: c7b0b995ea27888ef30468a57402cdd73ced0172e7a334f263d70b0cdb620262
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ CMS устанавливает ежегодные ставки страхово�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Страховой взнос по программе Medicare Part B." Версия 0e993791, 2026-12-30. https://mimirwiki.com/ru/wiki/medicare-part-b-premium
+Mimirwiki. "Страховой взнос по программе Medicare Part B." Версия c7b0b995, 2026-12-30. https://mimirwiki.com/ru/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/medicare-part-b-premium](https://mimirwiki.com/ru/wiki/medicare-part-b-premium)

@@ -4,7 +4,7 @@ subtitle: "Законодательный акт Европейского сою
 canonical_url: https://mimirwiki.com/ru/wiki/eu-deforestation-regulation
 language: ru
 page_class: concept
-revision_sha256: 7b6e25ae6a84c202123f8103315cc594b14402ea874b5003111d66c9c4f00c1d
+revision_sha256: 599310552f12e068f69500aa5d12cd47b1e4a4e47bfd57d28fc0872b7f845663
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ EUDR применяется с 30 декабря 2026 года к крупным
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Регламент ЕС о борьбе с обезлесением." Версия 7b6e25ae, 2026-11-30. https://mimirwiki.com/ru/wiki/eu-deforestation-regulation
+Mimirwiki. "Регламент ЕС о борьбе с обезлесением." Версия 59931055, 2026-11-30. https://mimirwiki.com/ru/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/eu-deforestation-regulation](https://mimirwiki.com/ru/wiki/eu-deforestation-regulation)

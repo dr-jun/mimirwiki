@@ -4,7 +4,7 @@ subtitle: "Short-term uncollateralized overnight call rate target set by the Ban
 canonical_url: https://mimirwiki.com/wiki/bank-of-japan-policy-rate
 language: en
 page_class: concept
-revision_sha256: a0ec0e45f9d35ff474b0641ad21024d641cada9063c565172cdb6bf0c22a87ba
+revision_sha256: 3e3beee33589267785d0a5a6fdf09cb7b4b00241205c191204e4a2e737cac736
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ The BOJ cited moderate economic recovery supported by global AI demand, elevated
 
 ## Cite this page
 
-Mimirwiki. "Bank of Japan Policy Rate." Version a0ec0e45, 2026-12-18. https://mimirwiki.com/wiki/bank-of-japan-policy-rate
+Mimirwiki. "Bank of Japan Policy Rate." Version 3e3beee3, 2026-12-18. https://mimirwiki.com/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/wiki/bank-of-japan-policy-rate)

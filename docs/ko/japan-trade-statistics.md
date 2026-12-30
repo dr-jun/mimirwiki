@@ -4,7 +4,7 @@ subtitle: "일본 재무성 관세국과 세관이 수출입 신고를 바탕으
 canonical_url: https://mimirwiki.com/ko/wiki/japan-trade-statistics
 language: ko
 page_class: entity
-revision_sha256: 8391d1d145d79702a19aee6fc8ab65c1e4feee4b9ef9679dfd25f01e2a92bd87
+revision_sha256: 4cb6d39d54ca4a0c9ca6faaeadc7be97457bd4c3adf67b5b009db67553da6285
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -123,7 +123,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "일본 무역통계 (Trade Statistics of Japan)." 버전 8391d1d1, 2026-12-16. https://mimirwiki.com/ko/wiki/japan-trade-statistics
+Mimirwiki. "일본 무역통계 (Trade Statistics of Japan)." 버전 4cb6d39d, 2026-12-16. https://mimirwiki.com/ko/wiki/japan-trade-statistics
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/japan-trade-statistics](https://mimirwiki.com/ko/wiki/japan-trade-statistics)

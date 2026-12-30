@@ -4,7 +4,7 @@ subtitle: "Post-Brexit TCA battery and EV local-content rules delayed a second t
 canonical_url: https://mimirwiki.com/wiki/uk-eu-ev-rules-of-origin
 language: en
 page_class: concept
-revision_sha256: d9142ba044b305acf5438b4f3432554c5a3cf3f62542e1885df01ba4d725853c
+revision_sha256: c1bf61829a3584d8adae198f50399d4f95d02c6a2a4adaffc97d84ed22936c27
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ No. Automotive World reported that trucks fall outside the agreement, and SMMT c
 
 ## Cite this page
 
-Mimirwiki. "UK-EU electric vehicle rules of origin." Version d9142ba0, 2026-12-22. https://mimirwiki.com/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "UK-EU electric vehicle rules of origin." Version c1bf6182, 2026-12-22. https://mimirwiki.com/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/wiki/uk-eu-ev-rules-of-origin)

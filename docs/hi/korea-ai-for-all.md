@@ -4,7 +4,7 @@ subtitle: "विज्ञान और आईसीटी मंत्राल
 canonical_url: https://mimirwiki.com/hi/wiki/korea-ai-for-all
 language: hi
 page_class: concept
-revision_sha256: e6179cb8315ef3c0e0442f98e8b4358bb843c84d0267ac03dfbb2c1b82ad397c
+revision_sha256: 866836e2718fd064faa743a51bd192a005d419e185d6d876693ebb9de272aaba
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ MSIT और कंसोर्टियम ने KTX रेल टिकट ब
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया एआई फॉर ऑल (AI for All)." संस्करण e6179cb8, 2026-12-15. https://mimirwiki.com/hi/wiki/korea-ai-for-all
+Mimirwiki. "दक्षिण कोरिया एआई फॉर ऑल (AI for All)." संस्करण 866836e2, 2026-12-15. https://mimirwiki.com/hi/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-ai-for-all](https://mimirwiki.com/hi/wiki/korea-ai-for-all)

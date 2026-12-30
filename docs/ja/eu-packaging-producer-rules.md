@@ -4,7 +4,7 @@ subtitle: "規則（EU）2025/40に基づくEU包装EPR義務と2026年12月の�
 canonical_url: https://mimirwiki.com/ja/wiki/eu-packaging-producer-rules
 language: ja
 page_class: concept
-revision_sha256: 095932c42d0eceeddce020b565731309dde9e18d73b01a2de9d94ff951772d70
+revision_sha256: 3e42f95c999eae85286fc302728295e88e2b67ab73ecb572cd94354eaaac99be
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ PE-CONS 74/26の第2条により、欧州連合官報への掲載から3日後�
 
 ## このページを引用する
 
-Mimirwiki. "EU包装の生産者責任拡大（EPR）規則." 版 095932c4, 2026-12-18. https://mimirwiki.com/ja/wiki/eu-packaging-producer-rules
+Mimirwiki. "EU包装の生産者責任拡大（EPR）規則." 版 3e42f95c, 2026-12-18. https://mimirwiki.com/ja/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/eu-packaging-producer-rules](https://mimirwiki.com/ja/wiki/eu-packaging-producer-rules)

@@ -4,7 +4,7 @@ subtitle: "Проактивный персональный ИИ-ассистен
 canonical_url: https://mimirwiki.com/ru/wiki/chatgpt-dots
 language: ru
 page_class: entity
-revision_sha256: 21675359e517e1390047d7e1463601b25616528415646e57cbcb246ba93b5a50
+revision_sha256: 98e4c74087a24cdf4abd3535af4326fb554628b60db08dccd49e72d4bba6f23c
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ ChatGPT Dots входит в подписку ChatGPT Plus с временно �
 
 ## Цитировать эту страницу
 
-Mimirwiki. "ChatGPT Dots." Версия 21675359, 2026-12-03. https://mimirwiki.com/ru/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." Версия 98e4c740, 2026-12-03. https://mimirwiki.com/ru/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/chatgpt-dots](https://mimirwiki.com/ru/wiki/chatgpt-dots)

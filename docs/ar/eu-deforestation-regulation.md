@@ -4,7 +4,7 @@ subtitle: "لائحة الاتحاد الأوروبي رقم 2023/1115، الت�
 canonical_url: https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 language: ar
 page_class: concept
-revision_sha256: c3fe1784c9e91a7df62e90be56eec4b5091833b7057bfc026dae5885c68113c2
+revision_sha256: a461d90c9cdf7381f47d14714dcbf5dcc4547b01d535d2d3dda3e0eaa82259d8
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "لائحة الاتحاد الأوروبي بشأن إزالة الغابات." الإصدار c3fe1784, 2026-11-30. https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
+Mimirwiki. "لائحة الاتحاد الأوروبي بشأن إزالة الغابات." الإصدار a461d90c, 2026-11-30. https://mimirwiki.com/ar/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/eu-deforestation-regulation](https://mimirwiki.com/ar/wiki/eu-deforestation-regulation)

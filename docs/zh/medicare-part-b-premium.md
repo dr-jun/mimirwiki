@@ -4,7 +4,7 @@ subtitle: "2027 年为每月 209.40 美元，上调 6.50 美元"
 canonical_url: https://mimirwiki.com/zh/wiki/medicare-part-b-premium
 language: zh
 page_class: entity
-revision_sha256: 4773609969844eccf81af5e6ba0b12f0da92f4b4b2c2dbf403283136a88f8cbe
+revision_sha256: 3c74b23e9cfc584bed758941e67b18bc3f17d4c8df27c60b07880fa0d53e85e1
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ SmartAsset 指出，联邦医疗保险 B 部分保费通常直接从每月的社
 
 ## 引用本页
 
-Mimirwiki. "联邦医疗保险 B 部分保费." 版本 47736099, 2026-12-30. https://mimirwiki.com/zh/wiki/medicare-part-b-premium
+Mimirwiki. "联邦医疗保险 B 部分保费." 版本 3c74b23e, 2026-12-30. https://mimirwiki.com/zh/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/medicare-part-b-premium](https://mimirwiki.com/zh/wiki/medicare-part-b-premium)

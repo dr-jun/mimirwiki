@@ -4,7 +4,7 @@ subtitle: "카카오톡 안의 AI 비서, 12월 29일 비공개 시범 서비스
 canonical_url: https://mimirwiki.com/ko/wiki/kakao-hearts
 language: ko
 page_class: entity
-revision_sha256: 730e4a37e73b562aec95f36cc2dd74f7995bd41f830e6e3d6e5d0c8a1e32474e
+revision_sha256: 5665f069c829b693adfa199da01d7d4b3e3baeb14d6ff4a2bdd1f24bbdcd19f7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -161,7 +161,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "카카오 하츠." 버전 730e4a37, 2026-12-30. https://mimirwiki.com/ko/wiki/kakao-hearts
+Mimirwiki. "카카오 하츠." 버전 5665f069, 2026-12-30. https://mimirwiki.com/ko/wiki/kakao-hearts
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/kakao-hearts](https://mimirwiki.com/ko/wiki/kakao-hearts)

@@ -4,7 +4,7 @@ subtitle: "यूरोपीय संघ का कानून (विनि�
 canonical_url: https://mimirwiki.com/hi/wiki/eu-deforestation-regulation
 language: hi
 page_class: concept
-revision_sha256: d895209a96995765bbc78e34f28cbbb58b7bafc3fb4943ef2025452ab79be101
+revision_sha256: bb45a8d24055fcf762913d597084fb8beb26aaac68d8fa6049338d696fd2b3b1
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ EUDR बड़े और मध्यम आकार के कारोबा�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "यूरोपीय संघ का वनों की कटाई संबंधी विनियमन." संस्करण d895209a, 2026-11-30. https://mimirwiki.com/hi/wiki/eu-deforestation-regulation
+Mimirwiki. "यूरोपीय संघ का वनों की कटाई संबंधी विनियमन." संस्करण bb45a8d2, 2026-11-30. https://mimirwiki.com/hi/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/eu-deforestation-regulation](https://mimirwiki.com/hi/wiki/eu-deforestation-regulation)

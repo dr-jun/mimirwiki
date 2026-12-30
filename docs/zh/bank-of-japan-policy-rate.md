@@ -4,7 +4,7 @@ subtitle: "日本银行政策委员会设定的无担保隔夜拆借利率目标
 canonical_url: https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate
 language: zh
 page_class: concept
-revision_sha256: 56d006200e3995628a06631e12f7e69438c89e5cb0837ad414a1bab3abaf45d0
+revision_sha256: f5f586d848dd7ea1c2222a5ffe31ef4fdefc722d7640be4b12bcbd3ad245957c
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "日本央行政策利率." 版本 56d00620, 2026-12-18. https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate
+Mimirwiki. "日本央行政策利率." 版本 f5f586d8, 2026-12-18. https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/zh/wiki/bank-of-japan-policy-rate)

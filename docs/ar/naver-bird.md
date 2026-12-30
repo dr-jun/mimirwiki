@@ -4,7 +4,7 @@ subtitle: "تطبيق مساعد ذكاء اصطناعي شخصي مستقل م�
 canonical_url: https://mimirwiki.com/ar/wiki/naver-bird
 language: ar
 page_class: entity
-revision_sha256: 00a86203a4fed6bfd2479d52e84794a58bfc2f9b4e9678145ce24acb24d96634
+revision_sha256: 047481da5ad2cf74946c0e93629b441fda3137a30bf8d48eac2c38be6453bfd8
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تاير بيرد (NAVER Bird)." الإصدار 00a86203, 2026-12-17. https://mimirwiki.com/ar/wiki/naver-bird
+Mimirwiki. "تاير بيرد (NAVER Bird)." الإصدار 047481da, 2026-12-17. https://mimirwiki.com/ar/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/naver-bird](https://mimirwiki.com/ar/wiki/naver-bird)

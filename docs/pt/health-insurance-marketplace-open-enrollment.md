@@ -4,7 +4,7 @@ subtitle: "Janela anual para indivíduos e famílias contratarem ou alterarem pl
 canonical_url: https://mimirwiki.com/pt/wiki/health-insurance-marketplace-open-enrollment
 language: pt
 page_class: entity
-revision_sha256: c794d5bdb16736722fb484097c0e60bc7b1344cc0012f0312ba4b87a3c06ba1a
+revision_sha256: cc76374a4ad271061c473b09637e977edb4d52c78a8c5f67532879f178d8dd0d
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ Não. Estados que administram seus próprios mercados estaduais podem estabelece
 
 ## Citar esta página
 
-Mimirwiki. "Período de inscrição aberta do Health Insurance Marketplace." Versão c794d5bd, 2026-12-14. https://mimirwiki.com/pt/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "Período de inscrição aberta do Health Insurance Marketplace." Versão cc76374a, 2026-12-14. https://mimirwiki.com/pt/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/pt/wiki/health-insurance-marketplace-open-enrollment)

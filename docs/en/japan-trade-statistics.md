@@ -4,7 +4,7 @@ subtitle: "Official Japanese Ministry of Finance and Japan Customs monthly merch
 canonical_url: https://mimirwiki.com/wiki/japan-trade-statistics
 language: en
 page_class: entity
-revision_sha256: 3d3c2d4ce160a956277e1afc0f4465fac05694525e3b8c7281dfc24781043f79
+revision_sha256: fcb9a9efb46fdcf92036d75ec09a9914fb89b2a3dd76141746c555bf06e701b6
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -123,7 +123,7 @@ According to the Ministry of Finance calendar, detailed November 2026 data is sc
 
 ## Cite this page
 
-Mimirwiki. "Trade Statistics of Japan." Version 3d3c2d4c, 2026-12-16. https://mimirwiki.com/wiki/japan-trade-statistics
+Mimirwiki. "Trade Statistics of Japan." Version fcb9a9ef, 2026-12-16. https://mimirwiki.com/wiki/japan-trade-statistics
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/japan-trade-statistics](https://mimirwiki.com/wiki/japan-trade-statistics)

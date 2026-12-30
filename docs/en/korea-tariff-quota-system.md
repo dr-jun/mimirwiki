@@ -4,7 +4,7 @@ subtitle: "South Korea's flexible import tariff mechanism under Customs Act Arti
 canonical_url: https://mimirwiki.com/wiki/korea-tariff-quota-system
 language: en
 page_class: concept
-revision_sha256: bf37a16c8a7dac785d58c2140c56c90dec1516b582d3f101fc63bc43bc2c1469
+revision_sha256: 4123a50534de776a09eab209e5f36bdab7502a88360464f6f92a3f425ba8e64b
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ Under Customs Act Article 71, the government may reduce or raise rates by up to 
 
 ## Cite this page
 
-Mimirwiki. "Korean Tariff Quota System." Version bf37a16c, 2026-12-06. https://mimirwiki.com/wiki/korea-tariff-quota-system
+Mimirwiki. "Korean Tariff Quota System." Version 4123a505, 2026-12-06. https://mimirwiki.com/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-tariff-quota-system](https://mimirwiki.com/wiki/korea-tariff-quota-system)

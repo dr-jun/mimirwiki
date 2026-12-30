@@ -4,7 +4,7 @@ subtitle: "Rechtsvorschrift der Europäischen Union (Verordnung (EU) 2023/1115),
 canonical_url: https://mimirwiki.com/de/wiki/eu-deforestation-regulation
 language: de
 page_class: concept
-revision_sha256: 7f117267dd07afa8f63079e8a500e62083e9fadf35dc1e942af11968b4024a41
+revision_sha256: b151dc4d589eb3bd4514ce5f7b105f88a3a2bf8bd730cc51f4b68223084ea770
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ Der delegierte Rechtsakt behielt alle sieben Rohstoffe bei und strich bestimmte 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "EU-Verordnung über entwaldungsfreie Produkte." Version 7f117267, 2026-11-30. https://mimirwiki.com/de/wiki/eu-deforestation-regulation
+Mimirwiki. "EU-Verordnung über entwaldungsfreie Produkte." Version b151dc4d, 2026-11-30. https://mimirwiki.com/de/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/eu-deforestation-regulation](https://mimirwiki.com/de/wiki/eu-deforestation-regulation)

@@ -4,7 +4,7 @@ subtitle: "Обязательства ЕС по РОП для упаковки �
 canonical_url: https://mimirwiki.com/ru/wiki/eu-packaging-producer-rules
 language: ru
 page_class: concept
-revision_sha256: ee8176d84f3bb09e40b4f7689c1b3792583543b0079a258445f9701e19be2f2c
+revision_sha256: 599a0a9d0448e00cadeef93e83f9a9d2a4cfbc3218c2d2583354f9dc689108d1
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Правила расширенной ответственности производителей за упаковку в ЕС." Версия ee8176d8, 2026-12-18. https://mimirwiki.com/ru/wiki/eu-packaging-producer-rules
+Mimirwiki. "Правила расширенной ответственности производителей за упаковку в ЕС." Версия 599a0a9d, 2026-12-18. https://mimirwiki.com/ru/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/eu-packaging-producer-rules](https://mimirwiki.com/ru/wiki/eu-packaging-producer-rules)

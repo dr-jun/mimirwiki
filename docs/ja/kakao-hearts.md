@@ -4,7 +4,7 @@ subtitle: "2026年12月29日よりクローズドベータ提供中のカカオ�
 canonical_url: https://mimirwiki.com/ja/wiki/kakao-hearts
 language: ja
 page_class: entity
-revision_sha256: 952c1584abc9d9e98d3f0e47d8487a81dbf8814c7370e8d3382fb2287817feb4
+revision_sha256: dbcda349f6896b75991b2a4e1c19f362225768f24b8cbf2ef767c606c23e81d6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -161,7 +161,7 @@ Kakao Heartsは、韓国の「すべての人のAI」プログラムのもとで
 
 ## このページを引用する
 
-Mimirwiki. "Kakao Hearts." 版 952c1584, 2026-12-30. https://mimirwiki.com/ja/wiki/kakao-hearts
+Mimirwiki. "Kakao Hearts." 版 dbcda349, 2026-12-30. https://mimirwiki.com/ja/wiki/kakao-hearts
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/kakao-hearts](https://mimirwiki.com/ja/wiki/kakao-hearts)

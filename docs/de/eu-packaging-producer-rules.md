@@ -4,7 +4,7 @@ subtitle: "EU-Pflichten zur erweiterten Herstellerverantwortung für Verpackunge
 canonical_url: https://mimirwiki.com/de/wiki/eu-packaging-producer-rules
 language: de
 page_class: concept
-revision_sha256: 0f4412c43cdccbc4369d321a0ab7b14feaa330888ae208ff4b88d2f3242c3f47
+revision_sha256: 4115836bbcb81f456ab04be7dfef36fad15b376eb7274ec04b7df4b7c915f5ad
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ Nach Artikel 2 von PE-CONS 74/26 tritt die Verordnung am dritten Tag nach ihrer 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "EU-Verpackungsregeln zur erweiterten Herstellerverantwortung." Version 0f4412c4, 2026-12-18. https://mimirwiki.com/de/wiki/eu-packaging-producer-rules
+Mimirwiki. "EU-Verpackungsregeln zur erweiterten Herstellerverantwortung." Version 4115836b, 2026-12-18. https://mimirwiki.com/de/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/eu-packaging-producer-rules](https://mimirwiki.com/de/wiki/eu-packaging-producer-rules)

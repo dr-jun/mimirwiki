@@ -4,7 +4,7 @@ subtitle: "مقترح تشريعي للسياسة الصناعية في الات
 canonical_url: https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 language: ar
 page_class: concept
-revision_sha256: 87f1de6f28615e2508330fed2a1bfffc28639bec9d32f4d47bb6a6f876784b4c
+revision_sha256: 46fbfa5d29ccdb76d9c27b0ed8315236d18a77e510f2cb5b7c7d51cd3b826a95
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "قانون المسرع الصناعي للاتحاد الأوروبي (EU Industrial Accelerator Act)." الإصدار 87f1de6f, 2026-12-24. https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
+Mimirwiki. "قانون المسرع الصناعي للاتحاد الأوروبي (EU Industrial Accelerator Act)." الإصدار 46fbfa5d, 2026-12-24. https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ar/wiki/eu-industrial-accelerator-act)

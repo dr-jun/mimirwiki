@@ -4,7 +4,7 @@ subtitle: "유럽산·저탄소 공공조달 기준을 도입하는 EU 입법안
 canonical_url: https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act
 language: ko
 page_class: concept
-revision_sha256: 74364db231a3b6f712a905cd25e1e3da69f6b61146d9abd7ba856757fc958525
+revision_sha256: 0509ad0c2e6f1c77513f8089315172fc590344bd75068325504db93ba06a15c9
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ EU 산업가속화법안(EU Industrial Accelerator Act, IAA, 절차번호 2026/0
 
 ## 이 문서 인용하기
 
-Mimirwiki. "EU 산업가속화법안 (EU Industrial Accelerator Act)." 버전 74364db2, 2026-12-24. https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act
+Mimirwiki. "EU 산업가속화법안 (EU Industrial Accelerator Act)." 버전 0509ad0c, 2026-12-24. https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ko/wiki/eu-industrial-accelerator-act)

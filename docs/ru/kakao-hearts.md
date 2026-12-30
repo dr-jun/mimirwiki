@@ -4,7 +4,7 @@ subtitle: "ИИ-ассистент в KakaoTalk, закрытая бета с 29
 canonical_url: https://mimirwiki.com/ru/wiki/kakao-hearts
 language: ru
 page_class: entity
-revision_sha256: b50a8365db351ffb3475ce2f18ea2f5a9ee9a7d671c8570b77a991d22cd3c668
+revision_sha256: eb63180cb4a815d50e16b3fe4395a4fa2b3c9efddb50db77bb1a99e187f4dd77
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -161,7 +161,7 @@ Kakao Hearts работает независимо от Toktok Baksa - госу�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Kakao Hearts." Версия b50a8365, 2026-12-30. https://mimirwiki.com/ru/wiki/kakao-hearts
+Mimirwiki. "Kakao Hearts." Версия eb63180c, 2026-12-30. https://mimirwiki.com/ru/wiki/kakao-hearts
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/kakao-hearts](https://mimirwiki.com/ru/wiki/kakao-hearts)

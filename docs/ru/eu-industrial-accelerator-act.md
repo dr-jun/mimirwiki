@@ -4,7 +4,7 @@ subtitle: "Законодательное предложение ЕС в обл�
 canonical_url: https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act
 language: ru
 page_class: concept
-revision_sha256: ccd44b309829095ee93fb4644680495e24241b3f7c5c327d5d69d48ea68939fe
+revision_sha256: aae7d5c07929bfcb327ad336639554f88003651f7d41d6ce91f893b8923e6d91
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Акт ЕС о промышленном ускорителе (EU Industrial Accelerator Act)." Версия ccd44b30, 2026-12-24. https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act
+Mimirwiki. "Акт ЕС о промышленном ускорителе (EU Industrial Accelerator Act)." Версия aae7d5c0, 2026-12-24. https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/ru/wiki/eu-industrial-accelerator-act)

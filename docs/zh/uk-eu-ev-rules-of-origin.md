@@ -4,7 +4,7 @@ subtitle: "脱欧后《贸易与合作协定》中的电池和电动汽车本地
 canonical_url: https://mimirwiki.com/zh/wiki/uk-eu-ev-rules-of-origin
 language: zh
 page_class: concept
-revision_sha256: 103555f81137b86c140f8445d979375e29e99d3143a3d91ee6c42c44da499d08
+revision_sha256: a9da63551da05a66171e311f9fcdce0492d32215e3bd38b7766de00f37ec7cd3
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ SMMT估计英国与欧盟电动汽车和插电式混合动力汽车贸易可避�
 
 ## 引用本页
 
-Mimirwiki. "英国与欧盟电动汽车原产地规则." 版本 103555f8, 2026-12-22. https://mimirwiki.com/zh/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "英国与欧盟电动汽车原产地规则." 版本 a9da6355, 2026-12-22. https://mimirwiki.com/zh/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/zh/wiki/uk-eu-ev-rules-of-origin)

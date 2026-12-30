@@ -4,7 +4,7 @@ subtitle: "ब्रेक्ज़िट के बाद टीसीए क�
 canonical_url: https://mimirwiki.com/hi/wiki/uk-eu-ev-rules-of-origin
 language: hi
 page_class: concept
-revision_sha256: ca34ec26eb77f1edd270dadb1635d425e1a5ed97672d971a4539a15a63c2fe3b
+revision_sha256: 8356cb23b04094e71c2240df3b319af3cdc04016e8714a6bc5739f06421ba010
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ SMMT ने यूके-ईयू ईवी और प्लग-इन हा�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "यूके-ईयू इलेक्ट्रिक वाहन मूल के नियम (Rules of Origin)." संस्करण ca34ec26, 2026-12-22. https://mimirwiki.com/hi/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "यूके-ईयू इलेक्ट्रिक वाहन मूल के नियम (Rules of Origin)." संस्करण 8356cb23, 2026-12-22. https://mimirwiki.com/hi/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/hi/wiki/uk-eu-ev-rules-of-origin)

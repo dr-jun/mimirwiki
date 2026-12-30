@@ -4,7 +4,7 @@ subtitle: "Regras de conteúdo local para baterias e veículos elétricos (VE) p
 canonical_url: https://mimirwiki.com/pt/wiki/uk-eu-ev-rules-of-origin
 language: pt
 page_class: concept
-revision_sha256: 3a112a067be365a507ddd214bda105ae49289285a246d47bb8376aefe323d55e
+revision_sha256: 7d446fd7f8b5f597931d4765ee9c3d2308f7dd9f0ed1a84e9717e3e86978dda9
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ Não. A Automotive World informou que os caminhões ficam fora do acordo, e a SM
 
 ## Citar esta página
 
-Mimirwiki. "Regras de origem de veículos elétricos Reino Unido-UE." Versão 3a112a06, 2026-12-22. https://mimirwiki.com/pt/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "Regras de origem de veículos elétricos Reino Unido-UE." Versão 7d446fd7, 2026-12-22. https://mimirwiki.com/pt/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/pt/wiki/uk-eu-ev-rules-of-origin)

@@ -4,7 +4,7 @@ subtitle: "Normas posteriores al Brexit del TCA sobre contenido local de baterí
 canonical_url: https://mimirwiki.com/es/wiki/uk-eu-ev-rules-of-origin
 language: es
 page_class: concept
-revision_sha256: bec5a20becc7552add39cbc82c361437f1c720b9fb570089213989aa96a75fd3
+revision_sha256: a8d2228bc411da631affdec006b8ca53f6b5f4877eba0cd8ffa6211d53238d46
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ No. Automotive World informó que los camiones quedan fuera del acuerdo, y la SM
 
 ## Citar esta página
 
-Mimirwiki. "Reglas de origen de vehículos eléctricos entre el Reino Unido y la UE." Versión bec5a20b, 2026-12-22. https://mimirwiki.com/es/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "Reglas de origen de vehículos eléctricos entre el Reino Unido y la UE." Versión a8d2228b, 2026-12-22. https://mimirwiki.com/es/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/es/wiki/uk-eu-ev-rules-of-origin)

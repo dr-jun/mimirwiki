@@ -4,7 +4,7 @@ subtitle: "KakaoTalk का AI असिस्टेंट, दिसंबर 2
 canonical_url: https://mimirwiki.com/hi/wiki/kakao-hearts
 language: hi
 page_class: entity
-revision_sha256: cb99e1ef2a14699976905f2e75315c556dc041fb2d07a15a0b533392a216f5ab
+revision_sha256: 6168804d0c739283db888620fde9263220860ee950643f25b3bccbeb7a972181
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -161,7 +161,7 @@ Kakao Hearts सार्वजनिक क्षेत्र के AI अस�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Kakao Hearts." संस्करण cb99e1ef, 2026-12-30. https://mimirwiki.com/hi/wiki/kakao-hearts
+Mimirwiki. "Kakao Hearts." संस्करण 6168804d, 2026-12-30. https://mimirwiki.com/hi/wiki/kakao-hearts
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/kakao-hearts](https://mimirwiki.com/hi/wiki/kakao-hearts)

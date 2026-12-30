@@ -4,7 +4,7 @@ subtitle: "Le regole post-Brexit del TCA su batterie e contenuto locale dei veic
 canonical_url: https://mimirwiki.com/it/wiki/uk-eu-ev-rules-of-origin
 language: it
 page_class: concept
-revision_sha256: 9038f835402f1a74e4b2289d5eb3d76cbfc675176a3777906b0cc0e8437ab3e8
+revision_sha256: e1776b69f1a9c860529270c2de48b1aefd146498e03078b1a830a70ec4c297d7
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ No. Secondo Automotive World, i camion restano esclusi dall'accordo, e SMMT avve
 
 ## Cita questa pagina
 
-Mimirwiki. "Regole di origine per i veicoli elettrici Regno Unito-UE." Versione 9038f835, 2026-12-22. https://mimirwiki.com/it/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "Regole di origine per i veicoli elettrici Regno Unito-UE." Versione e1776b69, 2026-12-22. https://mimirwiki.com/it/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/it/wiki/uk-eu-ev-rules-of-origin)

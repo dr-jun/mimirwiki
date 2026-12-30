@@ -4,7 +4,7 @@ subtitle: "専用クラウドコンピューターを備え、先回りして作
 canonical_url: https://mimirwiki.com/ja/wiki/chatgpt-dots
 language: ja
 page_class: entity
-revision_sha256: 66ea09443f2cffb12f147be3d33932a719e51f80322f5955ed60d71e41d609f6
+revision_sha256: 29ebe340760c73ebbb571381b4dbf6b56c89973724dd26db9829262358ab75c6
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ OpenAIによると、dotがバックグラウンドで自発的に行った調�
 
 ## このページを引用する
 
-Mimirwiki. "ChatGPT Dots." 版 66ea0944, 2026-12-03. https://mimirwiki.com/ja/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." 版 29ebe340, 2026-12-03. https://mimirwiki.com/ja/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/chatgpt-dots](https://mimirwiki.com/ja/wiki/chatgpt-dots)

@@ -4,7 +4,7 @@ subtitle: "Ежегодный период для граждан и семей �
 canonical_url: https://mimirwiki.com/ru/wiki/health-insurance-marketplace-open-enrollment
 language: ru
 page_class: entity
-revision_sha256: d95f595652de1a109e901eba122362bf5b501aaeccb6ca006d1ac17fc5414ee9
+revision_sha256: ee770586919df387debbc8cc52df9b21b40e06c59e27e3aa0b54f6b000b0b957
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Открытая запись на рынке медицинского страхования США." Версия d95f5956, 2026-12-14. https://mimirwiki.com/ru/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "Открытая запись на рынке медицинского страхования США." Версия ee770586, 2026-12-14. https://mimirwiki.com/ru/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/ru/wiki/health-insurance-marketplace-open-enrollment)

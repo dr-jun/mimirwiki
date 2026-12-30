@@ -4,7 +4,7 @@ subtitle: "La aplicacion de agente de inteligencia artificial personal independi
 canonical_url: https://mimirwiki.com/es/wiki/naver-bird
 language: es
 page_class: entity
-revision_sha256: ed1ef775893158177144995cc753be9a9eb26284b3b7a8096fe9a377ab91842c
+revision_sha256: 6dfc892b78ddf7b8e2ff167391b07531562c5c62b7bb9c3e86576d71fafe852a
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Las integraciones de lanzamiento se centran en los propios servicios de NAVER, m
 
 ## Citar esta página
 
-Mimirwiki. "NAVER Bird." Versión ed1ef775, 2026-12-17. https://mimirwiki.com/es/wiki/naver-bird
+Mimirwiki. "NAVER Bird." Versión 6dfc892b, 2026-12-17. https://mimirwiki.com/es/wiki/naver-bird
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/naver-bird](https://mimirwiki.com/es/wiki/naver-bird)

@@ -4,7 +4,7 @@ subtitle: "قواعد المحتوى المحلي للبطاريات والمر�
 canonical_url: https://mimirwiki.com/ar/wiki/uk-eu-ev-rules-of-origin
 language: ar
 page_class: concept
-revision_sha256: f61732d823d9283930da6ba6456daa439a5998f89e352150dbc968900bb3f036
+revision_sha256: c599228f599b4f69f516b011bc8820c396d82f6fa7d9f497693f201d7a124d95
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -126,7 +126,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "قواعد المنشأ للمركبات الكهربائية بين المملكة المتحدة والاتحاد الأوروبي." الإصدار f61732d8, 2026-12-22. https://mimirwiki.com/ar/wiki/uk-eu-ev-rules-of-origin
+Mimirwiki. "قواعد المنشأ للمركبات الكهربائية بين المملكة المتحدة والاتحاد الأوروبي." الإصدار c599228f, 2026-12-22. https://mimirwiki.com/ar/wiki/uk-eu-ev-rules-of-origin
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/uk-eu-ev-rules-of-origin](https://mimirwiki.com/ar/wiki/uk-eu-ev-rules-of-origin)

@@ -4,7 +4,7 @@ subtitle: "ChatGPT 内可主动开展工作、配有专用云端电脑的个人 
 canonical_url: https://mimirwiki.com/zh/wiki/chatgpt-dots
 language: zh
 page_class: entity
-revision_sha256: f91ccc5d980178e4c28e7b646d7b37c7b1362beae25f2de0a3fb148a15185d5a
+revision_sha256: 8bdf63d0b9e37c968feafba9fbf5ce1d75360b77a4e94a782feefa9c202f7c7f
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ OpenAI 表示，不会直接使用后台主动研究会话或其中的私密笔�
 
 ## 引用本页
 
-Mimirwiki. "ChatGPT Dots." 版本 f91ccc5d, 2026-12-03. https://mimirwiki.com/zh/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." 版本 8bdf63d0, 2026-12-03. https://mimirwiki.com/zh/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/chatgpt-dots](https://mimirwiki.com/zh/wiki/chatgpt-dots)

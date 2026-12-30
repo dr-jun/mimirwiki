@@ -4,7 +4,7 @@ subtitle: "Jährlicher Zeitraum für Einzelpersonen und Familien zum Abschluss o
 canonical_url: https://mimirwiki.com/de/wiki/health-insurance-marketplace-open-enrollment
 language: de
 page_class: entity
-revision_sha256: fd0b150a62638e7713f163ffac189e9d93d7ec958ba67c32e8179e26be141473
+revision_sha256: f7c5cb4d7b3a9c6fcfc9f8da40a30a9fc60e83e8b610dcc4a78054d21b448228
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ Nein. Bundesstaaten mit eigenen State-Based Marketplaces können gesonderte Eins
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Offene Einschreibungsfrist des Health Insurance Marketplace." Version fd0b150a, 2026-12-14. https://mimirwiki.com/de/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "Offene Einschreibungsfrist des Health Insurance Marketplace." Version f7c5cb4d, 2026-12-14. https://mimirwiki.com/de/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/de/wiki/health-insurance-marketplace-open-enrollment)

@@ -4,7 +4,7 @@ subtitle: "2027년 월 209.40달러, 6.50달러 인상"
 canonical_url: https://mimirwiki.com/ko/wiki/medicare-part-b-premium
 language: ko
 page_class: entity
-revision_sha256: 2519dc94949b9294035c84c6c1a60655d4b60b6a0a1b3359b8c68343f1e3d5d1
+revision_sha256: 02975594bda5afb347b2c8a221a84a49c1da1cb2e5e9f013828bc8379446e43f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ CMS는 미국 사회보장법 규정에 따라 해마다 파트 B 보험료와 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "메디케어 파트 B 보험료." 버전 2519dc94, 2026-12-30. https://mimirwiki.com/ko/wiki/medicare-part-b-premium
+Mimirwiki. "메디케어 파트 B 보험료." 버전 02975594, 2026-12-30. https://mimirwiki.com/ko/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/medicare-part-b-premium](https://mimirwiki.com/ko/wiki/medicare-part-b-premium)

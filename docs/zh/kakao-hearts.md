@@ -4,7 +4,7 @@ subtitle: "KakaoTalk内置AI助手，自2026年12月29日起开启封闭测试"
 canonical_url: https://mimirwiki.com/zh/wiki/kakao-hearts
 language: zh
 page_class: entity
-revision_sha256: a6212aa6bc7f80279aa25064bd929da8bb0ad242b8c088d871d5260725cce41c
+revision_sha256: daf422e4cfa5767848281347f89075aecb453ae23439e8c82cdade8d8086fe42
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -161,7 +161,7 @@ Kakao Hearts独立于Toktok Baksa运行，后者是由Kakao联合体在韩国“
 
 ## 引用本页
 
-Mimirwiki. "Kakao Hearts." 版本 a6212aa6, 2026-12-30. https://mimirwiki.com/zh/wiki/kakao-hearts
+Mimirwiki. "Kakao Hearts." 版本 daf422e4, 2026-12-30. https://mimirwiki.com/zh/wiki/kakao-hearts
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/kakao-hearts](https://mimirwiki.com/zh/wiki/kakao-hearts)

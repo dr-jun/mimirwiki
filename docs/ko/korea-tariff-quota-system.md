@@ -4,7 +4,7 @@ subtitle: "관세법 제71조에 따라 물자 수급·물가 안정·산업 경
 canonical_url: https://mimirwiki.com/ko/wiki/korea-tariff-quota-system
 language: ko
 page_class: concept
-revision_sha256: 395a441ae5f198e97a40960b64711abc5887d2f92d27f45d1a376939f2d02261
+revision_sha256: de57f8adacbf48ba679b0a80d2eaf0ac3d0eca1eccc6ab1b495cd7dcd1e468a9
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국 할당관세 제도." 버전 395a441a, 2026-12-06. https://mimirwiki.com/ko/wiki/korea-tariff-quota-system
+Mimirwiki. "한국 할당관세 제도." 버전 de57f8ad, 2026-12-06. https://mimirwiki.com/ko/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-tariff-quota-system](https://mimirwiki.com/ko/wiki/korea-tariff-quota-system)

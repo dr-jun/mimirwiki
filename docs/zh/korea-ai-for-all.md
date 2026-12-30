@@ -4,7 +4,7 @@ subtitle: "韩国科学技术信息通信部支持的公共项目，通过SKT、
 canonical_url: https://mimirwiki.com/zh/wiki/korea-ai-for-all
 language: zh
 page_class: concept
-revision_sha256: be8546151181c22732d0ffe546400464c35ce08217b648d0c571ea203e44b0c3
+revision_sha256: cc525f8a338f86ccc9e407fd7680ab79bcb2490a6cd8025e2561a0cc2e664bf2
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ MSIT及各联合体宣布支持KTX高铁订票、公共证明开具、韩文文�
 
 ## 引用本页
 
-Mimirwiki. "韩国“全民AI”（South Korea AI for All）." 版本 be854615, 2026-12-15. https://mimirwiki.com/zh/wiki/korea-ai-for-all
+Mimirwiki. "韩国“全民AI”（South Korea AI for All）." 版本 cc525f8a, 2026-12-15. https://mimirwiki.com/zh/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-ai-for-all](https://mimirwiki.com/zh/wiki/korea-ai-for-all)

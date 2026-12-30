@@ -4,7 +4,7 @@ subtitle: "Mecanismo flexible de aranceles a la importación previsto en el art�
 canonical_url: https://mimirwiki.com/es/wiki/korea-tariff-quota-system
 language: es
 page_class: concept
-revision_sha256: 4f3fab7ef8bc0e2e68868935607ff6fab4516c5fd5d439ba7377b16d67abe4cc
+revision_sha256: 5c38cf38a4476aed62f17e5e64d22776278773fb40472b5fd8122dad07399a10
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ En virtud del artículo 71 de la Ley de Aduanas, el Gobierno puede reducir o aum
 
 ## Citar esta página
 
-Mimirwiki. "Sistema de contingentes arancelarios de Corea del Sur." Versión 4f3fab7e, 2026-12-06. https://mimirwiki.com/es/wiki/korea-tariff-quota-system
+Mimirwiki. "Sistema de contingentes arancelarios de Corea del Sur." Versión 5c38cf38, 2026-12-06. https://mimirwiki.com/es/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-tariff-quota-system](https://mimirwiki.com/es/wiki/korea-tariff-quota-system)

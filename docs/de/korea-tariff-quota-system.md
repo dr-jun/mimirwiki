@@ -4,7 +4,7 @@ subtitle: "Südkoreas flexibler Mechanismus zur Anpassung von Einfuhrzöllen nac
 canonical_url: https://mimirwiki.com/de/wiki/korea-tariff-quota-system
 language: de
 page_class: concept
-revision_sha256: a676a732b2bb24c99a08ed8c41de8006c29a27767fe8289bf502d1741c796dff
+revision_sha256: 33ae519dc6053854cc963d88e3602fa3132acabd0af554da225bfd54e101a3ad
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ Nach Artikel 71 des Zollgesetzes kann die Regierung die Einfuhrzollsätze per Pr
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Südkoreanisches Zollkontingentsystem." Version a676a732, 2026-12-06. https://mimirwiki.com/de/wiki/korea-tariff-quota-system
+Mimirwiki. "Südkoreanisches Zollkontingentsystem." Version 33ae519d, 2026-12-06. https://mimirwiki.com/de/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-tariff-quota-system](https://mimirwiki.com/de/wiki/korea-tariff-quota-system)

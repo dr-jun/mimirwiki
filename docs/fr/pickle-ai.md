@@ -4,7 +4,7 @@ subtitle: "Agent d'IA personnel destiné au grand public, réalisant des appels 
 canonical_url: https://mimirwiki.com/fr/wiki/pickle-ai
 language: fr
 page_class: entity
-revision_sha256: 07ef9cd9f706852854479ec348856f3b723a1b4268dcab7698e82ed0d68027cc
+revision_sha256: c69fa14fa93c893d5226fc89885601e1477faa512eba66eaff8d9eda6804959f
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ Il s'agit d'une spécification technique ouverte dirigée par Sierra et Meta (av
 
 ## Citer cette page
 
-Mimirwiki. "Pickle (agent d'IA)." Version 07ef9cd9, 2026-12-23. https://mimirwiki.com/fr/wiki/pickle-ai
+Mimirwiki. "Pickle (agent d'IA)." Version c69fa14f, 2026-12-23. https://mimirwiki.com/fr/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/pickle-ai](https://mimirwiki.com/fr/wiki/pickle-ai)

@@ -4,7 +4,7 @@ subtitle: "Proaktiver persönlicher KI-Assistent in ChatGPT mit eigenem Cloud-Co
 canonical_url: https://mimirwiki.com/de/wiki/chatgpt-dots
 language: de
 page_class: entity
-revision_sha256: 2f569888330dc0d4bf576ef13cf4ae3c4359952c1f0833fb76375de634b36e6f
+revision_sha256: 36e508b6f0c12378b49d26dffc5ac6a832c39b71281a1d8563a0d24f6c9d339a
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ OpenAI gibt an, Unterhaltungen zu eigenständig gestarteten Hintergrundrecherche
 
 ## Diese Seite zitieren
 
-Mimirwiki. "ChatGPT Dots." Version 2f569888, 2026-12-03. https://mimirwiki.com/de/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." Version 36e508b6, 2026-12-03. https://mimirwiki.com/de/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/chatgpt-dots](https://mimirwiki.com/de/wiki/chatgpt-dots)

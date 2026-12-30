@@ -4,7 +4,7 @@ subtitle: "일본은행 금융정책결정회의가 결정하는 무담보 익�
 canonical_url: https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate
 language: ko
 page_class: concept
-revision_sha256: a42819c215aac121cc912ff9549e055985c96e25f73ca9a92c0f037a7d460090
+revision_sha256: 0b5195116f1f4a8806efbfae0747c696abb993a61dfc4e1f298a3316c1fef586
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "일본은행 정책금리." 버전 a42819c2, 2026-12-18. https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate
+Mimirwiki. "일본은행 정책금리." 버전 0b519511, 2026-12-18. https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/ko/wiki/bank-of-japan-policy-rate)

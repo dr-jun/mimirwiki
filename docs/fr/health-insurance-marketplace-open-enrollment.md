@@ -4,7 +4,7 @@ subtitle: "Fenêtre annuelle permettant aux particuliers et aux familles de sous
 canonical_url: https://mimirwiki.com/fr/wiki/health-insurance-marketplace-open-enrollment
 language: fr
 page_class: entity
-revision_sha256: e33ffdbd51085e59d1b1dbb2ba5741511a07d0fd66a74b7970c9920d90aaf274
+revision_sha256: 4ade0ecabfa52011c87ff9fe1c3bfb8370dc6dcf632659785443a4fc43989d5b
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ Non. Les États qui gèrent leur propre marché d'assurance peuvent fixer des da
 
 ## Citer cette page
 
-Mimirwiki. "Période d'inscription ouverte du Health Insurance Marketplace." Version e33ffdbd, 2026-12-14. https://mimirwiki.com/fr/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "Période d'inscription ouverte du Health Insurance Marketplace." Version 4ade0eca, 2026-12-14. https://mimirwiki.com/fr/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/fr/wiki/health-insurance-marketplace-open-enrollment)

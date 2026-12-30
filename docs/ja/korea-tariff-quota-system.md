@@ -4,7 +4,7 @@ subtitle: "韓国の関税法第71条に基づく機動的な輸入関税制度"
 canonical_url: https://mimirwiki.com/ja/wiki/korea-tariff-quota-system
 language: ja
 page_class: concept
-revision_sha256: 2399c5459cdfbbd952a6e76bcbf36eb0d5346df37738e9ae930edc7d0fa9fb4b
+revision_sha256: d26a05588773a0cd9a5113d9139545dd383062f45fda569cf2afd1da9b43bca2
 date_modified: 2026-12-06
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -127,7 +127,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "韓国の割当関税制度." 版 2399c545, 2026-12-06. https://mimirwiki.com/ja/wiki/korea-tariff-quota-system
+Mimirwiki. "韓国の割当関税制度." 版 d26a0558, 2026-12-06. https://mimirwiki.com/ja/wiki/korea-tariff-quota-system
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-tariff-quota-system](https://mimirwiki.com/ja/wiki/korea-tariff-quota-system)

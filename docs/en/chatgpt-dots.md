@@ -4,7 +4,7 @@ subtitle: "Proactive personal AI assistant in ChatGPT with its own cloud compute
 canonical_url: https://mimirwiki.com/wiki/chatgpt-dots
 language: en
 page_class: entity
-revision_sha256: 57062d0e4bc62f40ddc3a0dd33899aa0af53e02ce3f244c3aa0793c7ae09ead8
+revision_sha256: 6fa590ad304e01ae5a42bb91ef0d682c58275add33df9c1e78eee8a02cdc83fd
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -143,7 +143,7 @@ OpenAI states that it does not train models directly on background proactive res
 
 ## Cite this page
 
-Mimirwiki. "ChatGPT Dots." Version 57062d0e, 2026-12-03. https://mimirwiki.com/wiki/chatgpt-dots
+Mimirwiki. "ChatGPT Dots." Version 6fa590ad, 2026-12-03. https://mimirwiki.com/wiki/chatgpt-dots
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/chatgpt-dots](https://mimirwiki.com/wiki/chatgpt-dots)

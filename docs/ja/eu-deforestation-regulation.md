@@ -4,7 +4,7 @@ subtitle: "対象産品が森林破壊を伴わないことを確認するため
 canonical_url: https://mimirwiki.com/ja/wiki/eu-deforestation-regulation
 language: ja
 page_class: concept
-revision_sha256: 8091ec6e45d81732fbabad54a1d2e2d3834a07455d23ddd0b309b6b7cb093c1e
+revision_sha256: ea9cb3b90f5a6593589ff61a3514613ea05809bab7f349f0c2df15fad18bc868
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ EUDRは、牛、カカオ、コーヒー、アブラヤシ、大豆、木材、�
 
 ## このページを引用する
 
-Mimirwiki. "EU森林破壊防止規則." 版 8091ec6e, 2026-11-30. https://mimirwiki.com/ja/wiki/eu-deforestation-regulation
+Mimirwiki. "EU森林破壊防止規則." 版 ea9cb3b9, 2026-11-30. https://mimirwiki.com/ja/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/eu-deforestation-regulation](https://mimirwiki.com/ja/wiki/eu-deforestation-regulation)

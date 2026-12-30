@@ -4,7 +4,7 @@ subtitle: "Legislação da União Europeia (Regulamento (UE) 2023/1115) que exig
 canonical_url: https://mimirwiki.com/pt/wiki/eu-deforestation-regulation
 language: pt
 page_class: concept
-revision_sha256: 017ee80c30cf548b28d092cacf59990362bc06b3237066203eed46dcb1f47f81
+revision_sha256: 8e400dce50ccb5f1a776841315972c45cf72ca28b4933fd1b38b7b4f6207b994
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -129,7 +129,7 @@ O ato delegado manteve as sete matérias-primas de base e retirou do anexo I det
 
 ## Citar esta página
 
-Mimirwiki. "Regulamento da UE relativo à desflorestação." Versão 017ee80c, 2026-11-30. https://mimirwiki.com/pt/wiki/eu-deforestation-regulation
+Mimirwiki. "Regulamento da UE relativo à desflorestação." Versão 8e400dce, 2026-11-30. https://mimirwiki.com/pt/wiki/eu-deforestation-regulation
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/eu-deforestation-regulation](https://mimirwiki.com/pt/wiki/eu-deforestation-regulation)

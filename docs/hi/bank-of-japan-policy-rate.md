@@ -4,7 +4,7 @@ subtitle: "बैंक ऑफ जापान की मौद्रिक न�
 canonical_url: https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate
 language: hi
 page_class: concept
-revision_sha256: 7df79267378f5f889b5fbc55abbf668ddab10e20e9fd7b738573eaac7f7c131b
+revision_sha256: 835933806638b578c49a7c13ae7876e74ba92039f5039dbb27a946d9cbf95c65
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 7
@@ -117,7 +117,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "जापान बैंक की नीतिगत ब्याज दर." संस्करण 7df79267, 2026-12-18. https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate
+Mimirwiki. "जापान बैंक की नीतिगत ब्याज दर." संस्करण 83593380, 2026-12-18. https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate](https://mimirwiki.com/hi/wiki/bank-of-japan-policy-rate)

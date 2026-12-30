@@ -4,7 +4,7 @@ subtitle: "'मेड इन ईयू' (Made in EU) और कम-कार्�
 canonical_url: https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
 language: hi
 page_class: concept
-revision_sha256: e9a38ccd64ad74c41edf17fe28c9bd06cbe0e81d8758f7f235037b35a7049311
+revision_sha256: 016ca4e90067d3b93ed4aff5dd2eab274148093d2dbd84a67e77d0fcdaf8888e
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ईयू औद्योगिक त्वरक अधिनियम (EU Industrial Accelerator Act)." संस्करण e9a38ccd, 2026-12-24. https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
+Mimirwiki. "ईयू औद्योगिक त्वरक अधिनियम (EU Industrial Accelerator Act)." संस्करण 016ca4e9, 2026-12-24. https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/hi/wiki/eu-industrial-accelerator-act)

@@ -4,7 +4,7 @@ subtitle: "US$ 209,40 por mês em 2027, um aumento de US$ 6,50"
 canonical_url: https://mimirwiki.com/pt/wiki/medicare-part-b-premium
 language: pt
 page_class: entity
-revision_sha256: 7b8fd764d3ea88b5098b7152808f4add18c4fea4c3f68083110aa4ed84d5c7da
+revision_sha256: e056a2e86f5f757f0055102229d1e5a0ad10ba4c69a35c67a8738fe912ce5d45
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -165,7 +165,7 @@ Cerca de 99% dos beneficiários não pagam prêmio mensal pela Parte A do Medica
 
 ## Citar esta página
 
-Mimirwiki. "Prêmio da Parte B do Medicare." Versão 7b8fd764, 2026-12-30. https://mimirwiki.com/pt/wiki/medicare-part-b-premium
+Mimirwiki. "Prêmio da Parte B do Medicare." Versão e056a2e8, 2026-12-30. https://mimirwiki.com/pt/wiki/medicare-part-b-premium
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/medicare-part-b-premium](https://mimirwiki.com/pt/wiki/medicare-part-b-premium)

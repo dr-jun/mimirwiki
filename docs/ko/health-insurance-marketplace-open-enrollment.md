@@ -4,7 +4,7 @@ subtitle: "미국 개인·가족이 연방 HealthCare.gov 또는 주 거래소�
 canonical_url: https://mimirwiki.com/ko/wiki/health-insurance-marketplace-open-enrollment
 language: ko
 page_class: entity
-revision_sha256: 8a457bf2bd8933d219a6ce5f24be8cb661f0e3a3df26010f2b4a73c86578f6e6
+revision_sha256: c2f0948a6e4015541f38fec90dc781a1a0bdd1ee689a882aef36e09459e48f70
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ CMS와 HealthCare.gov 공식 안내에 따르면 2026년 11월 1일부터 2027�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "미국 건강보험 마켓플레이스 공개가입." 버전 8a457bf2, 2026-12-14. https://mimirwiki.com/ko/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "미국 건강보험 마켓플레이스 공개가입." 버전 c2f0948a, 2026-12-14. https://mimirwiki.com/ko/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/ko/wiki/health-insurance-marketplace-open-enrollment)

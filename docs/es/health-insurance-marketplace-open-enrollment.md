@@ -4,7 +4,7 @@ subtitle: "Período anual para que personas y familias soliciten o cambien plane
 canonical_url: https://mimirwiki.com/es/wiki/health-insurance-marketplace-open-enrollment
 language: es
 page_class: entity
-revision_sha256: 93e74464b4d20a5d219d005d799fe477c41d0b0420111919a022b4f656b5d285
+revision_sha256: b1a4156605ad842974ab6e212f902b2b0567ec2aa54a8ea61fc32329cbb071e0
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -121,7 +121,7 @@ No. Los estados que administran sus propios mercados estatales pueden establecer
 
 ## Citar esta página
 
-Mimirwiki. "Período de inscripción abierta del Mercado de Seguros Médicos." Versión 93e74464, 2026-12-14. https://mimirwiki.com/es/wiki/health-insurance-marketplace-open-enrollment
+Mimirwiki. "Período de inscripción abierta del Mercado de Seguros Médicos." Versión b1a41566, 2026-12-14. https://mimirwiki.com/es/wiki/health-insurance-marketplace-open-enrollment
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/health-insurance-marketplace-open-enrollment](https://mimirwiki.com/es/wiki/health-insurance-marketplace-open-enrollment)

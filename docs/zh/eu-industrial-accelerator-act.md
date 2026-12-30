@@ -4,7 +4,7 @@ subtitle: "引入“欧盟制造”与低碳规则的欧盟产业政策立法提
 canonical_url: https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act
 language: zh
 page_class: concept
-revision_sha256: e71dd51081cdc2c585fe62983eed686c627de4831e97ffd45e0ca95e7bba058a
+revision_sha256: 17340bcd85f98d2e75c7f01a27fa895598f096453121a5c5945497dd63766361
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "欧盟工业加速器法案." 版本 e71dd510, 2026-12-24. https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act
+Mimirwiki. "欧盟工业加速器法案." 版本 17340bcd, 2026-12-24. https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/zh/wiki/eu-industrial-accelerator-act)

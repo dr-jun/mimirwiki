@@ -4,7 +4,7 @@ subtitle: "الإحصاءات الشهرية الرسمية للصادرات و�
 canonical_url: https://mimirwiki.com/ar/wiki/japan-trade-statistics
 language: ar
 page_class: entity
-revision_sha256: 063ad0db203f071c31801948e2d82b19085b4b3805f1725cba84775e9c94eb7d
+revision_sha256: a3f38248ff84c822173de1171db33eaf56298343084dc34dd8f2643d9263627b
 date_modified: 2026-12-16
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -123,7 +123,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "إحصاءات التجارة اليابانية (Trade Statistics of Japan)." الإصدار 063ad0db, 2026-12-16. https://mimirwiki.com/ar/wiki/japan-trade-statistics
+Mimirwiki. "إحصاءات التجارة اليابانية (Trade Statistics of Japan)." الإصدار a3f38248, 2026-12-16. https://mimirwiki.com/ar/wiki/japan-trade-statistics
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/japan-trade-statistics](https://mimirwiki.com/ar/wiki/japan-trade-statistics)

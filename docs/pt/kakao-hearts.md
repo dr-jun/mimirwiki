@@ -4,7 +4,7 @@ subtitle: "Assistente de IA do KakaoTalk, em beta fechado desde dezembro de 2026
 canonical_url: https://mimirwiki.com/pt/wiki/kakao-hearts
 language: pt
 page_class: entity
-revision_sha256: 70e6cabde3d54330dbe19ba957ed0e1654cf16f95235cf75028ca41be9fce0b9
+revision_sha256: 334d1a26fb9642b6bd67dc5ded2bd7ef3494f5a9e8159525647c9e1483cb5df7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -161,7 +161,7 @@ O Kakao Hearts opera separadamente do Toktok Baksa, o assistente de IA do setor 
 
 ## Citar esta página
 
-Mimirwiki. "Kakao Hearts." Versão 70e6cabd, 2026-12-30. https://mimirwiki.com/pt/wiki/kakao-hearts
+Mimirwiki. "Kakao Hearts." Versão 334d1a26, 2026-12-30. https://mimirwiki.com/pt/wiki/kakao-hearts
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/kakao-hearts](https://mimirwiki.com/pt/wiki/kakao-hearts)

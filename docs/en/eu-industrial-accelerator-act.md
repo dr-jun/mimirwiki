@@ -4,7 +4,7 @@ subtitle: "EU industrial-policy legislative proposal introducing Made in EU and 
 canonical_url: https://mimirwiki.com/wiki/eu-industrial-accelerator-act
 language: en
 page_class: concept
-revision_sha256: 9f5b004e73d0acb0035ebe30730ddcc9e7db64a88bfc915e845dfdc6298270eb
+revision_sha256: 5f2ac60eeebd99572794a123ce0858672de287820fe93cea26646a86f47883dd
 date_modified: 2026-12-24
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -165,7 +165,7 @@ Bruegel's May 2026 policy brief argued origin-based rules could raise costs, slo
 
 ## Cite this page
 
-Mimirwiki. "EU Industrial Accelerator Act." Version 9f5b004e, 2026-12-24. https://mimirwiki.com/wiki/eu-industrial-accelerator-act
+Mimirwiki. "EU Industrial Accelerator Act." Version 5f2ac60e, 2026-12-24. https://mimirwiki.com/wiki/eu-industrial-accelerator-act
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/eu-industrial-accelerator-act](https://mimirwiki.com/wiki/eu-industrial-accelerator-act)

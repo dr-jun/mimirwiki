@@ -4,7 +4,7 @@ subtitle: "Obblighi UE di responsabilità estesa del produttore (EPR) per gli im
 canonical_url: https://mimirwiki.com/it/wiki/eu-packaging-producer-rules
 language: it
 page_class: concept
-revision_sha256: 532bc0fe1e2298af4be4a95e4aa62b49c6faf990fc41eec110d54d6eeee6416e
+revision_sha256: bc18df55754ec72caf9a0b8c164d8c1602ece499d45b473bf57bf7aaa9dd4abe
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ Ai sensi dell'articolo 2 del PE-CONS 74/26, il regolamento entra in vigore il te
 
 ## Cita questa pagina
 
-Mimirwiki. "Regole sulla responsabilità estesa del produttore per gli imballaggi nell'UE." Versione 532bc0fe, 2026-12-18. https://mimirwiki.com/it/wiki/eu-packaging-producer-rules
+Mimirwiki. "Regole sulla responsabilità estesa del produttore per gli imballaggi nell'UE." Versione bc18df55, 2026-12-18. https://mimirwiki.com/it/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/eu-packaging-producer-rules](https://mimirwiki.com/it/wiki/eu-packaging-producer-rules)

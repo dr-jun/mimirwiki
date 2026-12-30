@@ -4,7 +4,7 @@ subtitle: "Obligaciones de responsabilidad ampliada del productor (EPR) para env
 canonical_url: https://mimirwiki.com/es/wiki/eu-packaging-producer-rules
 language: es
 page_class: concept
-revision_sha256: 19fcc4ad14d82c17210c2056ad09ec74b2ce3c8023730516af98ae21a648a0be
+revision_sha256: 0ef8eb1cdecb96b9b7d7b66574c69fc059fc423eb4131747e602558007cd7206
 date_modified: 2026-12-18
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -114,7 +114,7 @@ Según el artículo 2 del PE-CONS 74/26, el reglamento entra en vigor el tercer 
 
 ## Citar esta página
 
-Mimirwiki. "Normas de responsabilidad ampliada del productor para envases en la UE." Versión 19fcc4ad, 2026-12-18. https://mimirwiki.com/es/wiki/eu-packaging-producer-rules
+Mimirwiki. "Normas de responsabilidad ampliada del productor para envases en la UE." Versión 0ef8eb1c, 2026-12-18. https://mimirwiki.com/es/wiki/eu-packaging-producer-rules
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/eu-packaging-producer-rules](https://mimirwiki.com/es/wiki/eu-packaging-producer-rules)

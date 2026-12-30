@@ -4,7 +4,7 @@ subtitle: "Персональный ИИ-агент, который соверш
 canonical_url: https://mimirwiki.com/ru/wiki/pickle-ai
 language: ru
 page_class: entity
-revision_sha256: 858a641bff8873aee5b190d733a312a8c24fff671fe44fe34df951cfe830114f
+revision_sha256: aaa2d36b1ac30d191165d834bc138d4f2a3b76e7dae5b0493220d0e7c291bb4c
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -143,7 +143,7 @@ Seoul Economic TV сообщает, что Naver ограничил интегр
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Pickle (ИИ-агент)." Версия 858a641b, 2026-12-23. https://mimirwiki.com/ru/wiki/pickle-ai
+Mimirwiki. "Pickle (ИИ-агент)." Версия aaa2d36b, 2026-12-23. https://mimirwiki.com/ru/wiki/pickle-ai
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/pickle-ai](https://mimirwiki.com/ru/wiki/pickle-ai)
