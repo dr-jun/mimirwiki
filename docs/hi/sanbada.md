@@ -4,8 +4,8 @@ subtitle: "ऑल्स्टन, बोस्टन में कोरिय�
 canonical_url: https://mimirwiki.com/hi/wiki/sanbada
 language: hi
 page_class: entity
-revision_sha256: aac3490703cf501e37fa3729f4df14c6615a8c06f9e604968c74bad0ec84eda8
-date_modified: 2026-12-29
+revision_sha256: c471e5d239cbcfd8b7ec2d16cf2d77e327b87a1cbb732f7dee566681a6c3535d
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
 alternates:
@@ -215,7 +215,7 @@ The Boston Globe (2026-06-18) के अनुसार, Sanbada $12 का ब�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सानबादा (Sanbada)." संस्करण aac34907, 2026-12-29. https://mimirwiki.com/hi/wiki/sanbada
+Mimirwiki. "सानबादा (Sanbada)." संस्करण c471e5d2, 2026-12-30. https://mimirwiki.com/hi/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/sanbada](https://mimirwiki.com/hi/wiki/sanbada)

@@ -4,10 +4,10 @@ subtitle: "Elenco non esaustivo dei ristoranti coreani documentati nella città 
 canonical_url: https://mimirwiki.com/it/wiki/korean-restaurants-in-boston
 language: it
 page_class: anchor
-revision_sha256: b0954fdeae862855f56d0835fcc3a045c84b17f6c98ba202e4d17363823a59a5
-date_modified: 2026-12-28
+revision_sha256: 0f9b8e280e617d3ad260ebdbaab18720c4f037735ed99494e56cbba4124ef425
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 29
+source_count: 32
 alternates:
   md: https://mimirwiki.com/it/wiki/korean-restaurants-in-boston.md
   txt: https://mimirwiki.com/it/wiki/korean-restaurants-in-boston.txt
@@ -33,7 +33,7 @@ translations:
 
 > Questo elenco documenta 27 locali coreani e fusion coreani entro i confini comunali di Boston (non esaustivo; prima i locali con pagina Mimirwiki propria, poi in ordine alfabetico; non è una classifica): aprono la lista Jinjee e Sanbada (gestiti dallo stesso gruppo di Cafe Weekend), seguiti da Banchan & Co, tre sedi di BB.Q Chicken, Bibim Box, Bonchon, Coreanos, Gangnam Spice, Gopchang Story, Hanmaru, Jongro BBQ Market (non confermato), Kaju e altri 13.
 
-I ristoranti coreani a Boston si concentrano principalmente lungo Harvard Avenue, Brighton Avenue e Commonwealth Avenue nel quartiere di Allston, con ulteriori locali a Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, nel Seaport District, vicino alla Symphony Hall e a West Roxbury. Le tipologie comprendono locali specializzati in stufati di tofu, trattorie sino-coreane e di zuppe, catene di pollo fritto, negozi di tteokbokki e cibo di strada, cucina fusion coreano-messicana, menu completi con cottura in forno a mattoni, barbecue coreano e ristoranti con servizio completo per la cena. Questo elenco neutrale e non esaustivo documenta 27 voci nella città di Boston (inclusi i registri con licenza attiva la cui apertura o attività non è confermata), verificate il 2026-12-23 (Jinjee e Sanbada aggiornati il 2026-12-28). I locali che dispongono di una propria pagina Mimirwiki sono elencati per primi, seguiti dagli altri in ordine alfabetico. L'ordine non costituisce una classifica.
+I ristoranti coreani a Boston si concentrano principalmente lungo Harvard Avenue, Brighton Avenue e Commonwealth Avenue nel quartiere di Allston, con ulteriori locali a Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, nel Seaport District, vicino alla Symphony Hall e a West Roxbury. Le tipologie comprendono locali specializzati in stufati di tofu, trattorie sino-coreane e di zuppe, catene di pollo fritto, negozi di tteokbokki e cibo di strada, cucina fusion coreano-messicana, menu completi con cottura in forno a mattoni, barbecue coreano e ristoranti con servizio completo per la cena. Questo elenco neutrale e non esaustivo documenta 27 voci nella città di Boston (inclusi i registri con licenza attiva la cui apertura o attività non è confermata), verificate il 2026-12-23 (Jinjee aggiornato il 2026-12-28; Sanbada aggiornato il 2026-12-29). I locali che dispongono di una propria pagina Mimirwiki sono elencati per primi, seguiti dagli altri in ordine alfabetico. L'ordine non costituisce una classifica.
 
 **Noto anche come:** Ristoranti coreani di Boston, Ristoranti coreani ad Allston, 보스턴 한식당
 
@@ -55,7 +55,7 @@ I ristoranti coreani a Boston si concentrano principalmente lungo Harvard Avenue
 
 ## Ambito e metodologia per i ristoranti coreani a Boston
 
-Allston funge da polo principale di Boston per la ristorazione coreana, affiancato da locali a Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, Seaport District, Fenway/Symphony e West Roxbury, oltre che nei comuni limitrofi di Cambridge, Somerville, Medford e Burlington.[16][17][18] Questa voce non pretende di essere un censimento esaustivo di ogni esercizio coreano a Boston. Ogni riga sottostante si basa su interrogazioni alle API pubbliche delle licenze della città di Boston in cui i locali elencati compaiono direttamente (verificate il 2026-12-23), sui siti web ufficiali dei ristoranti e su fonti giornalistiche locali consolidate. I locali che dispongono di una propria pagina Mimirwiki sono elencati per primi, seguiti dagli altri in ordine alfabetico. L'ordine non costituisce una classifica.[1][2][3][4][5][6][7][8][9]
+Allston funge da polo principale di Boston per la ristorazione coreana, affiancato da locali a Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, Seaport District, Fenway/Symphony e West Roxbury, oltre che nei comuni limitrofi di Cambridge, Somerville, Medford e Burlington.[16][17][18] Questa voce non pretende di essere un censimento esaustivo di ogni esercizio coreano a Boston. Ogni riga sottostante si basa su interrogazioni alle API pubbliche delle licenze della città di Boston in cui i locali elencati compaiono direttamente (verificate il 2026-12-23; Jinjee riverificato il 2026-12-28; Sanbada riverificato il 2026-12-29), sui siti web ufficiali dei ristoranti e su fonti giornalistiche locali consolidate. I locali che dispongono di una propria pagina Mimirwiki sono elencati per primi, seguiti dagli altri in ordine alfabetico. L'ordine non costituisce una classifica.[1][2][3][4][5][6][7][8][9]
 
 ## Ristoranti coreani a Boston inclusi in questo elenco
 
@@ -66,7 +66,7 @@ Le 27 voci elencate di seguito detengono licenze o permessi alimentari attivi de
 | Nome | Indirizzo | Stile / formula di cottura | Tipo di licenza e capienza (2026-12-23) | Orari / stato (fonte, data) | Informazioni sui prezzi (fonte, data) |
 | --- | --- | --- | --- | --- | --- |
 | [Jinjee](https://mimirwiki.com/it/wiki/jinjee) | 161 Brighton Ave (LB: 161-165), Allston | Menu di BBQ coreano al tavolo cotto dal personale | LB-98955; CV7 All Alc.; cap. 291 (condivisa) | Toast: 11:30-21:30 (2026-12-28; Restaurantji 23:00) | Pranzo $30-$70; cena $45-$90 (2026-05-14) |
-| [Sanbada](https://mimirwiki.com/it/wiki/sanbada) | 165 Brighton Ave (LB: 161-165), Allston | Menu di pesce e carne al forno a mattoni; bancone banchan illimitato | LB-98955; CV7 All Alc.; cap. 291 (condivisa) | Solo senza prenotazione (@sanbada.allston, 2026-12-28); Toast 11:30-21:30 / Boston.com 11:00-22:00 | Pranzo $22-$26; cena $26-$30; bambini $12 (2026-06-18) |
+| [Sanbada](https://mimirwiki.com/it/wiki/sanbada) | 165 Brighton Ave (LB: 161-165), Allston | Menu di pesce e carne al forno a mattoni; bancone banchan illimitato | LB-98955; CV7 All Alc.; cap. 291 (condivisa) | Prenotazioni/attesa: il profilo Instagram ufficiale (@sanbada.allston) indica solo senza prenotazione (Walk-in only); Yelp (Claimed) segnala prenotazioni disponibili; la pagina condivisa Toast mostra un pulsante di prenotazione comune al ristorante gemello / Orari: Google Maps (gestito dal proprietario), Yelp (Claimed) e Boston.com indicano tutti i giorni 11:00-22:00; Toast indica 11:30-14:30, 14:45-21:30; Instagram ufficiale non indicato / Telefono: Google Maps (gestito dal proprietario) (617) 780-9987; Yelp (Claimed) (617) 870-7674; Instagram ufficiale e Linktree non indicato (verificato il 2026-12-29) | Pranzo $22-$26; cena $26-$30; bambini $12 (2026-06-18) |
 | Banchan & Co | 1217 Commonwealth Ave, Allston | Cucina di banchan coreani e asporto | LB-618589; Common Victualler; cap. 18 | Licenza attiva; sito irraggiungibile, attività non confermata | Non confermato |
 | BB.Q Chicken (Allston) | 182 Harvard Ave, Allston | Catena di pollo fritto coreano | LB-99639; CV7 Malt Wine Liq.; cap. 77 | Licenza attiva; orari non confermati (pagina ufficiale degli ordini bloccata) | Non confermato |
 | BB.Q Chicken (Jamaica Plain) | 654 Centre St, Jamaica Plain | Catena di pollo fritto coreano | LB-583839; CV7 Malt Wine Restrict.; cap. 20 | Licenza attiva; orari non confermati | Non confermato |
@@ -93,7 +93,7 @@ Le 27 voci elencate di seguito detengono licenze o permessi alimentari attivi de
 | Somaek | 11 Temple Pl, Downtown Boston | Ristorante coreano tradizionale con servizio completo e distillati | Permesso alimentare ISD attivo (2023-12-06) | Pranzo mar-sab 12:00-15:00; cena lun-gio 17:00-22:00, ven-sab 17:00-22:30; dom chiuso (sito ufficiale, 2026-12-23) | Non confermato sulla pagina della sede |
 | Tofu Story | 85 Harvard Ave, Allston | Stufati di tofu morbido, bibimbap, frittelle salate | LB-581522; CV7 All Alc. Restrict.; cap. 60 | Licenza attiva (chiusura LB 2:00); orari non confermati | Non confermato (sotbap +$3, Eater 2025-02-20) |
 
-Inoltre, i registri della città di Boston per il codice postale (ZIP) 02134 riportano `Yum! by Kaju` (`LB-629627`, 54 Harvard Ave, cap. 14) e la voce con molteplici denominazioni commerciali (DBA) `Korean Village, Park's Kitchen, Kimbap Heaven` (`LB-621914`, 122 Brighton Ave, cap. 0).[1] Le verifiche sugli orari, sui prezzi e sullo stato di apertura riportate nella tabella si basano sui siti web ufficiali accessibili dei ristoranti e sugli articoli della stampa locale verificati il 2026-12-23.[13][14][15][17][18][19][20][21][22][23][24][25][26][27][28][29]
+Inoltre, i registri della città di Boston per il codice postale (ZIP) 02134 riportano `Yum! by Kaju` (`LB-629627`, 54 Harvard Ave, cap. 14) e la voce con molteplici denominazioni commerciali (DBA) `Korean Village, Park's Kitchen, Kimbap Heaven` (`LB-621914`, 122 Brighton Ave, cap. 0).[1] Le verifiche sugli orari, sui prezzi e sullo stato di apertura riportate nella tabella si basano sui siti web ufficiali accessibili dei ristoranti e sugli articoli della stampa locale verificati il 2026-12-23.[13][14][15][17][18][19][20][21][22][23][24][25][26][27][28][29] La riga di Sanbada riporta i dati pubblici pubblicati su Instagram ufficiale, Google Maps gestito dal proprietario, Yelp (Claimed) e Toast al 2026-12-29.[29][30][31][32]
 
 ## Gruppo di gestione condiviso ad Allston e contesto della Greater Boston
 
@@ -162,11 +162,14 @@ La tabella principale copre 27 voci situate entro i confini comunali di Boston d
 26. Somaek Location & Hours. Somaek. https://www.somaek.com/location/somaek/ (verificato 2026-12-23; tier 3: official site)
 27. All You Can Eat Menu | Omi Korean Grill. Omi Korean Grill. https://omiboston.com/boston-huntington-omi-korean-grill-food-menu (verificato 2026-12-23; tier 3: official site)
 28. Jinjee Official Instagram (@jinjee.allston). Jinjee. https://www.instagram.com/jinjee.allston/ (verificato 2026-12-28; tier 3: official site)
-29. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (verificato 2026-12-28; tier 3: official site)
+29. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (verificato 2026-12-29; tier 3: official site)
+30. SANBADA - Google Maps. Google Maps. https://www.google.com/maps/search/SANBADA+165+Brighton+Ave+Allston+MA (verificato 2026-12-29; tier 3: official site)
+31. SANBADA - 165 Brighton Ave, Boston, Massachusetts - Yelp. Yelp. https://www.yelp.com/biz/sanbada-boston (verificato 2026-12-29; tier 3: official site)
+32. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (verificato 2026-12-29; tier 3: official site)
 
 ## Cita questa pagina
 
-Mimirwiki. "Ristoranti coreani a Boston." Versione b0954fde, 2026-12-28. https://mimirwiki.com/it/wiki/korean-restaurants-in-boston
+Mimirwiki. "Ristoranti coreani a Boston." Versione 0f9b8e28, 2026-12-30. https://mimirwiki.com/it/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korean-restaurants-in-boston](https://mimirwiki.com/it/wiki/korean-restaurants-in-boston)

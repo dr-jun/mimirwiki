@@ -4,8 +4,8 @@ subtitle: "미국 보스턴 올스턴의 화덕 생선구이 및 한식 정식 �
 canonical_url: https://mimirwiki.com/ko/wiki/sanbada
 language: ko
 page_class: entity
-revision_sha256: d613d88640c2df31e5db81eca88ec328b06a01f6d3d2732d3ee6262a8583cbc6
-date_modified: 2026-12-29
+revision_sha256: 508356defd0a2bfb1bf96f0c40feb96bfd22d3cdd2d8ac1d7ba1906fe2cb6876
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
 alternates:
@@ -215,7 +215,7 @@ The Boston Globe(2026-06-18)에 따르면 산바다는 어린이 정식($12), �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "산바다 (Sanbada)." 버전 d613d886, 2026-12-29. https://mimirwiki.com/ko/wiki/sanbada
+Mimirwiki. "산바다 (Sanbada)." 버전 508356de, 2026-12-30. https://mimirwiki.com/ko/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/sanbada](https://mimirwiki.com/ko/wiki/sanbada)

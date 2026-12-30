@@ -4,10 +4,10 @@ subtitle: "보스턴시 관내 확인된 한식당 면허·조리 방식·영업
 canonical_url: https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston
 language: ko
 page_class: anchor
-revision_sha256: d347f0a04966f57e23409a2c27893937f9475eff1ce2e637bd31fd758ea582b7
-date_modified: 2026-12-28
+revision_sha256: 33ff2579714337b9723813fb4eaef56cdb7e7af0a8b4050761ead39b1f25d17e
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 29
+source_count: 32
 alternates:
   md: https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston.md
   txt: https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston.txt
@@ -31,9 +31,9 @@ translations:
 
 # 보스턴의 한식당
 
-> 이 문서에 실은 보스턴시 관내 한식·한식 퓨전 항목은 27곳(전수 아님; 자체 문서 우선 후 가나다순, 순위 아님)입니다. 자체 문서가 있는 산바다(Walk-in only)·진지(Toast 예약)가 먼저 오며, 이어 강남 스파이스·곱창스토리·김치파피 키친·낙산 BBQ·노원 시포트·두부스토리·반찬앤코·본촌·비빔 박스·비비큐 치킨 3곳·서울떡볶이·서울설렁탕·서울장터 등이 실립니다.
+> 이 문서에 실은 보스턴시 관내 한식·한식 퓨전 항목은 27곳(전수 아님; 자체 문서 우선 후 가나다순, 순위 아님)입니다. 자체 문서가 있는 산바다(공식 IG 기준 Walk-in only)·진지(Toast 예약)가 먼저 오며, 이어 강남 스파이스·곱창스토리·김치파피 키친·낙산 BBQ·노원 시포트·두부스토리·반찬앤코·본촌·비빔 박스·비비큐 치킨 3곳·서울떡볶이·서울설렁탕·서울장터 등이 실립니다.
 
-보스턴의 한식당은 주로 올스턴(Allston)의 하버드 애비뉴·브라이튼 애비뉴·커먼웰스 애비뉴 일대에 밀집해 있으며, 브라이튼, 다운타운 크로싱, 자메이카 플레인, 켄모어, 미션 힐, 시포트, 심포니 홀 인근, 웨스트 록스베리에도 분포한다. 업종은 순두부·설렁탕·감자탕·중화요리·떡볶이 등 분식, 한국식 프라이드치킨, 반찬 가게, 한식·멕시코 퓨전, 화덕 생선구이 정식, 코리안 바비큐, 정찬 레스토랑 등으로 다양하다. 이 문서는 전체 업소 전수 조사가 아니라 2026년 12월 23일 기준 확인해 실은 보스턴시 관내 항목 27곳(면허는 유효하나 영업 여부 미확인인 항목 포함)을 순위·별점·추천 없이 정리한 비망라적 참고 목록이다(진지·산바다 2026-12-28 재확인). 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
+보스턴의 한식당은 주로 올스턴(Allston)의 하버드 애비뉴·브라이튼 애비뉴·커먼웰스 애비뉴 일대에 밀집해 있으며, 브라이튼, 다운타운 크로싱, 자메이카 플레인, 켄모어, 미션 힐, 시포트, 심포니 홀 인근, 웨스트 록스베리에도 분포한다. 업종은 순두부·설렁탕·감자탕·중화요리·떡볶이 등 분식, 한국식 프라이드치킨, 반찬 가게, 한식·멕시코 퓨전, 화덕 생선구이 정식, 코리안 바비큐, 정찬 레스토랑 등으로 다양하다. 이 문서는 전체 업소 전수 조사가 아니라 2026년 12월 23일 기준 확인해 실은 보스턴시 관내 항목 27곳(면허는 유효하나 영업 여부 미확인인 항목 포함)을 순위·별점·추천 없이 정리한 비망라적 참고 목록이다(진지 2026-12-28·산바다 2026-12-29 재확인). 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
 
 **다른 이름:** Korean restaurants in Boston, 올스턴 한식당, Boston Korean food
 
@@ -55,7 +55,7 @@ translations:
 
 ## 보스턴 한식당 수록 범위와 조사 기준
 
-올스턴은 보스턴 한식 상권의 중심지이며, 브라이튼·다운타운 크로싱·자메이카 플레인·켄모어·미션 힐·시포트·펜웨이·웨스트 록스베리와 인접 케임브리지·소머빌·메드퍼드·벌링턴에도 한식당이 분포한다.[16][17][18] 이 문서는 보스턴 전체 한식당의 전수 목록이 아니며, 보스턴시 공공 면허 API 조회 주소에서 실제 업소가 확인되는 항목과 공식 웹사이트·지역 언론 자료를 결합해 순위나 평가 없이 정리했다(2026-12-23 기준; 진지·산바다 2026-12-28 재확인). 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.[1][2][3][4][5][6][7][8][9]
+올스턴은 보스턴 한식 상권의 중심지이며, 브라이튼·다운타운 크로싱·자메이카 플레인·켄모어·미션 힐·시포트·펜웨이·웨스트 록스베리와 인접 케임브리지·소머빌·메드퍼드·벌링턴에도 한식당이 분포한다.[16][17][18] 이 문서는 보스턴 전체 한식당의 전수 목록이 아니며, 보스턴시 공공 면허 API 조회 주소에서 실제 업소가 확인되는 항목과 공식 웹사이트·지역 언론 자료를 결합해 순위나 평가 없이 정리했다(2026-12-23 기준; 진지 2026-12-28·산바다 2026-12-29 재확인). 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.[1][2][3][4][5][6][7][8][9]
 
 ## 이 문서에 실은 보스턴시 관내 한식당 목록
 
@@ -65,7 +65,7 @@ translations:
 
 | 상호 | 주소 | 조리·운영 방식 | 면허 종류 및 수용 인원 (2026-12-23) | 영업시간·영업 여부 (출처·기준일) | 가격 (출처·기준일) |
 | --- | --- | --- | --- | --- | --- |
-| [산바다 (Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) | 165 Brighton Ave (면허: 161-165), Allston | 화덕 생선·고기 구이 정식, 무제한 반찬 바 | LB-98955; CV7 All Alc.; 수용 291명 (공유) | Walk-in only (@sanbada.allston, 2026-12-28); Toast 11:30~21:30 / Boston.com 11~22시 | 점심 22~26달러, 저녁 26~30달러, 어린이 12달러 (2026-06-18) |
+| [산바다 (Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) | 165 Brighton Ave (면허: 161-165), Allston | 화덕 생선·고기 구이 정식, 무제한 반찬 바 | LB-98955; CV7 All Alc.; 수용 291명 (공유) | 예약·대기: 공식 인스타그램(@sanbada.allston) 현장 대기 전용(Walk-in only); 단 Yelp(Claimed) 예약 가능 표기; Toast 통합 페이지 자매 식당 공용 예약 버튼 표시 / 영업시간: 구글 지도(업주 관리)·Yelp(Claimed)·Boston.com 매일 11:00-22:00; Toast 11:30-14:30, 14:45-21:30; 공식 IG 미표기 / 전화: 구글 지도(업주 관리) (617) 780-9987; Yelp(Claimed) (617) 870-7674; 공식 IG·Linktree 미표기 (2026-12-29 확인) | 점심 22~26달러, 저녁 26~30달러, 어린이 12달러 (2026-06-18) |
 | [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee) | 161 Brighton Ave (면허: 161-165), Allston | 직원 그릴링 코리안 바비큐 세트 | LB-98955; CV7 All Alc.; 수용 291명 (공유) | Toast: 11:30~21:30 (2026-12-28; Restaurantji 23:00) | 점심 30~70달러, 저녁 45~90달러 (2026-05-14) |
 | 강남 스파이스 (Gangnam Spice) | 225 Centre St, Jamaica Plain | 한식 프라이드치킨·분식 | LB-628257; CV7 All Alc. Restrict.; 수용 32명 | 월~토 11:00~21:00, 일 휴무 (공식 사이트, 2026-12-23) | 첫 화면 미표기 |
 | 곱창스토리 (Gopchang Story) | 973 Commonwealth Ave, Boston | 곱창·특수부위 테이블 구이 | LB-99021; CV7 All Alc.; 수용 86명 | 면허 유효 (종료 상한 02:00); 공식 시간 미확인 | 미확인 |
@@ -93,7 +93,7 @@ translations:
 | 페릴라스 (Perillas) | 380 Western Ave, Brighton | 비빔밥·바비큐 덮밥 패스트캐주얼 | LB-129496; Common Victualler; 수용 49명 | 면허 유효 (허가 11:00~21:00); 공식 시간 미확인 | 미확인 |
 | 한마루 (Hanmaru) | 168 Harvard Ave (면허: 164-176), Allston | 감자탕 등 탕류·일반 한식 | LB-99567; CV7 Malt Wine; 수용 42명 | 면허 유효 (종료 상한 23:00); 공식 시간 미확인 | 미확인 |
 
-이 밖에도 보스턴시 면허 데이터(02134)에는 `Yum! by Kaju`(`LB-629627`, 54 Harvard Ave, 수용 14명)와 복수 상호 기록 `Korean Village, Park's Kitchen, Kimbap Heaven`(`LB-621914`, 122 Brighton Ave, 수용 0명)이 등록되어 있다.[1] 표의 영업시간·가격·영업 여부 확인에는 2026년 12월 23일 접속 가능한 각 업소 공식 사이트와 지역 언론 자료를 반영했다.[13][14][15][17][18][19][20][21][22][23][24][25][26][27][28][29]
+이 밖에도 보스턴시 면허 데이터(02134)에는 `Yum! by Kaju`(`LB-629627`, 54 Harvard Ave, 수용 14명)와 복수 상호 기록 `Korean Village, Park's Kitchen, Kimbap Heaven`(`LB-621914`, 122 Brighton Ave, 수용 0명)이 등록되어 있다.[1] 표의 영업시간·가격·영업 여부 확인에는 2026년 12월 23일 접속 가능한 각 업소 공식 사이트와 지역 언론 자료를 반영했다.[13][14][15][17][18][19][20][21][22][23][24][25][26][27][28][29] 이 표의 산바다 행은 2026-12-29 확인한 공식 인스타그램·구글 지도·Yelp·Toast 공개 정보를 반영한다.[29][30][31][32]
 
 ## 올스턴 동일 운영팀과 인접 도시 한식당
 
@@ -162,11 +162,14 @@ translations:
 26. Somaek Location & Hours. Somaek. https://www.somaek.com/location/somaek/ (확인일 2026-12-23; tier 3: official site)
 27. All You Can Eat Menu | Omi Korean Grill. Omi Korean Grill. https://omiboston.com/boston-huntington-omi-korean-grill-food-menu (확인일 2026-12-23; tier 3: official site)
 28. 진지 공식 인스타그램 (@jinjee.allston). Jinjee. https://www.instagram.com/jinjee.allston/ (확인일 2026-12-28; tier 3: official site)
-29. 산바다 공식 인스타그램 (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (확인일 2026-12-28; tier 3: official site)
+29. 산바다 공식 인스타그램 (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (확인일 2026-12-29; tier 3: official site)
+30. SANBADA - Google Maps. Google Maps. https://www.google.com/maps/search/SANBADA+165+Brighton+Ave+Allston+MA (확인일 2026-12-29; tier 3: official site)
+31. SANBADA - 165 Brighton Ave, Boston, Massachusetts - Yelp. Yelp. https://www.yelp.com/biz/sanbada-boston (확인일 2026-12-29; tier 3: official site)
+32. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (확인일 2026-12-29; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 한식당." 버전 d347f0a0, 2026-12-28. https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston
+Mimirwiki. "보스턴의 한식당." 버전 33ff2579, 2026-12-30. https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston](https://mimirwiki.com/ko/wiki/korean-restaurants-in-boston)

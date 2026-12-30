@@ -4,8 +4,8 @@ subtitle: "Restaurant coréen de menus complets et de poisson cuit au feu de boi
 canonical_url: https://mimirwiki.com/fr/wiki/sanbada
 language: fr
 page_class: entity
-revision_sha256: 7047d439f8a47ae2299b2d247aa0e99d39dd66841c3bc1da7ec7c6b745e19b1e
-date_modified: 2026-12-29
+revision_sha256: c59112aca94fb2e5318ae8a674dfdea179d18692803f14adaf28d61256e4895c
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
 alternates:
@@ -215,7 +215,7 @@ Selon The Boston Globe (2026-06-18), Sanbada propose un menu enfant à 12 $, un 
 
 ## Citer cette page
 
-Mimirwiki. "Sanbada." Version 7047d439, 2026-12-29. https://mimirwiki.com/fr/wiki/sanbada
+Mimirwiki. "Sanbada." Version c59112ac, 2026-12-30. https://mimirwiki.com/fr/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/sanbada](https://mimirwiki.com/fr/wiki/sanbada)

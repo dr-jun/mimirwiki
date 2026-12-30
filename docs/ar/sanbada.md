@@ -4,8 +4,8 @@ subtitle: "مطعم كوري للوجبات المتكاملة والأسماك 
 canonical_url: https://mimirwiki.com/ar/wiki/sanbada
 language: ar
 page_class: entity
-revision_sha256: 2fc58033c29ddc8cfd8e467a9cee58286d3f7bc65ee076b2d80c47dcfe2a940d
-date_modified: 2026-12-29
+revision_sha256: 18646925e5060df0c856cf09b090005074e83e0a2d99987242da6d1eefdfb827
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
 alternates:
@@ -215,7 +215,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "سانبادا (Sanbada)." الإصدار 2fc58033, 2026-12-29. https://mimirwiki.com/ar/wiki/sanbada
+Mimirwiki. "سانبادا (Sanbada)." الإصدار 18646925, 2026-12-30. https://mimirwiki.com/ar/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/sanbada](https://mimirwiki.com/ar/wiki/sanbada)

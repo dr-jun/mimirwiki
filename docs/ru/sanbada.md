@@ -4,8 +4,8 @@ subtitle: "Корейский ресторан комплексных обедо
 canonical_url: https://mimirwiki.com/ru/wiki/sanbada
 language: ru
 page_class: entity
-revision_sha256: ba9716b15b5d1a7d64a0dd5c0907dcde95875216fc94b37c1b6b53f2bb285be4
-date_modified: 2026-12-29
+revision_sha256: 1ba29d021c6b93bd82c9c56a788046a11980aef123d7c4ff0805163532e31133
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 19
 alternates:
@@ -215,7 +215,7 @@ Sanbada подает комплексные обеды с рыбой из кир
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Sanbada." Версия ba9716b1, 2026-12-29. https://mimirwiki.com/ru/wiki/sanbada
+Mimirwiki. "Sanbada." Версия 1ba29d02, 2026-12-30. https://mimirwiki.com/ru/wiki/sanbada
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/sanbada](https://mimirwiki.com/ru/wiki/sanbada)

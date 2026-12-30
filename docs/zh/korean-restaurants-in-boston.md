@@ -4,10 +4,10 @@ subtitle: "波士顿市已记录韩国餐厅的非详尽名录"
 canonical_url: https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston
 language: zh
 page_class: anchor
-revision_sha256: db0278141ceb09b4ba390e47d29196b51ac2019dd1fd2ee05d17ac50351a3ff7
-date_modified: 2026-12-28
+revision_sha256: 22c1756b861ea597f3d355172dc65cb7bf5e48a35c04b7bbf5e57324f7b2c69a
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 29
+source_count: 32
 alternates:
   md: https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston.md
   txt: https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston.txt
@@ -33,7 +33,7 @@ translations:
 
 > 本名录收录了波士顿市界内的27家韩餐及韩式融合菜条目（非详尽统计；拥有独立 Mimirwiki 页面者居前，其余按字母顺序排列；非排名）：排在前面的是 Jinjee 和 Sanbada（与 Cafe Weekend 属同一团队），随后依次为 Banchan & Co、三家 BB.Q Chicken 门店、Bibim Box、Bonchon、Coreanos、Gangnam Spice、Gopchang Story、Hanmaru、Jongro BBQ Market（未确认）、Kaju 以及另外13家餐厅。
 
-波士顿的韩国餐厅主要集中在奥尔斯顿（Allston）的哈佛大道（Harvard Avenue）、布莱顿大道（Brighton Avenue）和联邦大道（Commonwealth Avenue）沿线，此外在布莱顿（Brighton）、市中心十字区（Downtown Crossing）、牙买加平原（Jamaica Plain）、肯莫尔（Kenmore）、传教山（Mission Hill）、海港区（Seaport District）、交响乐厅（Symphony Hall）附近以及西罗克斯伯里（West Roxbury）也有分布。业态涵盖豆腐煲专门店、韩式中餐与汤品餐馆、炸鸡连锁店、辣炒年糕与街头小吃店、韩墨融合菜、砖炉套餐餐厅、韩式烤肉以及全服务式正餐餐厅。这份中立的非详尽名录收录了波士顿市境内的27个条目（包括持有有效执照但开业或营业状态未确认的记录），核查日期为2026-12-23（Jinjee 与 Sanbada 更新于2026-12-28）。拥有独立 Mimirwiki 页面的场所排在前面，其余按字母顺序排列。该顺序并非排名。
+波士顿的韩国餐厅主要集中在奥尔斯顿（Allston）的哈佛大道（Harvard Avenue）、布莱顿大道（Brighton Avenue）和联邦大道（Commonwealth Avenue）沿线，此外在布莱顿（Brighton）、市中心十字区（Downtown Crossing）、牙买加平原（Jamaica Plain）、肯莫尔（Kenmore）、传教山（Mission Hill）、海港区（Seaport District）、交响乐厅（Symphony Hall）附近以及西罗克斯伯里（West Roxbury）也有分布。业态涵盖豆腐煲专门店、韩式中餐与汤品餐馆、炸鸡连锁店、辣炒年糕与街头小吃店、韩墨融合菜、砖炉套餐餐厅、韩式烤肉以及全服务式正餐餐厅。这份中立的非详尽名录收录了波士顿市境内的27个条目（包括持有有效执照但开业或营业状态未确认的记录），核查日期为2026-12-23（Jinjee 更新于 2026-12-28，Sanbada 更新于 2026-12-29）。拥有独立 Mimirwiki 页面的场所排在前面，其余按字母顺序排列。该顺序并非排名。
 
 **别名:** 波士顿韩餐馆, 奥尔斯顿韩国餐厅, 보스턴 한식당
 
@@ -55,7 +55,7 @@ translations:
 
 ## 波士顿韩国餐厅收录范围与方法
 
-奥尔斯顿（Allston）是波士顿韩国餐饮的主要聚集中心，此外在布莱顿（Brighton）、市中心十字区（Downtown Crossing）、牙买加平原（Jamaica Plain）、肯莫尔（Kenmore）、传教山（Mission Hill）、海港区（Seaport District）、芬威/交响乐厅（Fenway/Symphony）和西罗克斯伯里（West Roxbury），以及毗邻的剑桥（Cambridge）、萨默维尔（Somerville）、梅德福（Medford）和伯灵顿（Burlington）也分布着多家餐馆。[16][17][18] 本文不声称是对波士顿所有韩国餐饮场所的详尽普查。下表中的每一行均采用直接显示所列场所的波士顿市公共执照 API 查询结果（核查于2026-12-23）、餐厅官方网站及成熟本地媒体报道。拥有独立 Mimirwiki 页面的场所排在前面，其余按字母顺序排列。该顺序并非排名。[1][2][3][4][5][6][7][8][9]
+奥尔斯顿（Allston）是波士顿韩国餐饮的主要聚集中心，此外在布莱顿（Brighton）、市中心十字区（Downtown Crossing）、牙买加平原（Jamaica Plain）、肯莫尔（Kenmore）、传教山（Mission Hill）、海港区（Seaport District）、芬威/交响乐厅（Fenway/Symphony）和西罗克斯伯里（West Roxbury），以及毗邻的剑桥（Cambridge）、萨默维尔（Somerville）、梅德福（Medford）和伯灵顿（Burlington）也分布着多家餐馆。[16][17][18] 本文不声称是对波士顿所有韩国餐饮场所的详尽普查。下表中的每一行均采用直接显示所列场所的波士顿市公共执照 API 查询结果（核查于 2026-12-23；Jinjee 于 2026-12-28 复核，Sanbada 于 2026-12-29 复核）、餐厅官方网站及成熟本地媒体报道。拥有独立 Mimirwiki 页面的场所排在前面，其余按字母顺序排列。该顺序并非排名。[1][2][3][4][5][6][7][8][9]
 
 ## 本名录收录的波士顿韩国餐厅
 
@@ -66,7 +66,7 @@ translations:
 | 名称 | 地址 | 风格 / 烹饪形式 | 执照类型与核定人数（2026-12-23） | 营业时间 / 状态（来源，日期） | 价格信息（来源，日期） |
 | --- | --- | --- | --- | --- | --- |
 | [Jinjee](https://mimirwiki.com/zh/wiki/jinjee) | 161 Brighton Ave (LB: 161-165), Allston | 店员代烤桌面韩式烤肉套餐 | LB-98955；CV7 全酒类；核定291人（共用） | Toast：11:30 AM-9:30 PM（2026-12-28；Restaurantji 为 11 PM） | 午餐 $30-$70；晚餐 $45-$90（2026-05-14） |
-| [Sanbada](https://mimirwiki.com/zh/wiki/sanbada) | 165 Brighton Ave (LB: 161-165), Allston | 砖炉烤鱼与烤肉套餐；无限量韩式小菜吧 | LB-98955；CV7 全酒类；核定291人（共用） | 仅限现场候位（@sanbada.allston，2026-12-28）；Toast 11:30 AM-9:30 PM / Boston.com 11 AM-10 PM | 午餐 $22-$26；晚餐 $26-$30；儿童 $12（2026-06-18） |
+| [Sanbada](https://mimirwiki.com/zh/wiki/sanbada) | 165 Brighton Ave (LB: 161-165), Allston | 砖炉烤鱼与烤肉套餐；无限量韩式小菜吧 | LB-98955；CV7 全酒类；核定291人（共用） | 预约与候位：官方 Instagram（@sanbada.allston）标明仅限现场候位（Walk-in only）；Yelp（Claimed）标注可预约；Toast 合并页面显示与姐妹餐厅共用的预约按钮 / 营业时间：Google Maps（店主管理）、Yelp（Claimed）与 Boston.com 均列每日 11:00-22:00；Toast 列 11:30-14:30、14:45-21:30；官方 IG 未标明 / 电话：Google Maps（店主管理）(617) 780-9987；Yelp（Claimed）(617) 870-7674；官方 IG 与 Linktree 未标明（2026-12-29 核查） | 午餐 $22-$26；晚餐 $26-$30；儿童 $12（2026-06-18） |
 | Banchan & Co | 1217 Commonwealth Ave, Allston | 韩式小菜厨房与外带店 | LB-618589；普通餐饮执照（Common Victualler）；核定18人 | 执照有效；网站无法访问，营业状态未确认 | 未确认 |
 | BB.Q Chicken (Allston) | 182 Harvard Ave, Allston | 韩式炸鸡连锁 | LB-99639；CV7 麦芽酒、葡萄酒及烈酒；核定77人 | 执照有效；营业时间未确认（官方点餐页面受阻） | 未确认 |
 | BB.Q Chicken (Jamaica Plain) | 654 Centre St, Jamaica Plain | 韩式炸鸡连锁 | LB-583839；CV7 限制性麦芽酒及葡萄酒；核定20人 | 执照有效；营业时间未确认 | 未确认 |
@@ -93,7 +93,7 @@ translations:
 | Somaek | 11 Temple Pl, Downtown Boston | 全服务式传统韩餐与酒水 | ISD 食品许可证有效（2023-12-06） | 午餐周二至周六 12-3 PM；晚餐周一至周四 5-10 PM，周五至周六 5-10:30 PM；周日店休（官方网站，2026-12-23） | 门店页面未确认 |
 | Tofu Story | 85 Harvard Ave, Allston | 嫩豆腐煲、韩式拌饭、韩式煎饼 | LB-581522；CV7 限制性全酒类；核定60人 | 执照有效（执照登记打烊时间 2:00 AM）；营业时间未确认 | 未确认（釜饭 sotbap +$3，Eater 2025-02-20） |
 
-此外，波士顿市邮政编码 02134 的记录中还列有 `Yum! by Kaju`（`LB-629627`，54 Harvard Ave，核定14人）以及多商号记录 `Korean Village, Park's Kitchen, Kimbap Heaven`（`LB-621914`，122 Brighton Ave，核定0人）。[1] 表中的营业时间、价格及营业状态核查均依据于2026-12-23核实可访问的餐厅官方网站及本地媒体报道。[13][14][15][17][18][19][20][21][22][23][24][25][26][27][28][29]
+此外，波士顿市邮政编码 02134 的记录中还列有 `Yum! by Kaju`（`LB-629627`，54 Harvard Ave，核定14人）以及多商号记录 `Korean Village, Park's Kitchen, Kimbap Heaven`（`LB-621914`，122 Brighton Ave，核定0人）。[1] 表中的营业时间、价格及营业状态核查均依据于2026-12-23核实可访问的餐厅官方网站及本地媒体报道。[13][14][15][17][18][19][20][21][22][23][24][25][26][27][28][29] 表中 Sanbada 一行反映了截至 2026-12-29 的官方 Instagram、店主管理的 Google Maps、Yelp（Claimed）与 Toast 合并页面的公开信息。[29][30][31][32]
 
 ## 奥尔斯顿联合运营团队与大波士顿地区概况
 
@@ -162,11 +162,14 @@ translations:
 26. Somaek Location & Hours. Somaek. https://www.somaek.com/location/somaek/ (访问于 2026-12-23; tier 3: official site)
 27. All You Can Eat Menu | Omi Korean Grill. Omi Korean Grill. https://omiboston.com/boston-huntington-omi-korean-grill-food-menu (访问于 2026-12-23; tier 3: official site)
 28. Jinjee Official Instagram (@jinjee.allston). Jinjee. https://www.instagram.com/jinjee.allston/ (访问于 2026-12-28; tier 3: official site)
-29. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (访问于 2026-12-28; tier 3: official site)
+29. Sanbada Official Instagram (@sanbada.allston). Sanbada. https://www.instagram.com/sanbada.allston/ (访问于 2026-12-29; tier 3: official site)
+30. SANBADA - Google Maps. Google Maps. https://www.google.com/maps/search/SANBADA+165+Brighton+Ave+Allston+MA (访问于 2026-12-29; tier 3: official site)
+31. SANBADA - 165 Brighton Ave, Boston, Massachusetts - Yelp. Yelp. https://www.yelp.com/biz/sanbada-boston (访问于 2026-12-29; tier 3: official site)
+32. Jinjee / Sanbada - Allston - SBJ - 161-165 Brighton Avenue Allston, MA. Toast. https://toast.app/r/sanbada-jinjee (访问于 2026-12-29; tier 3: official site)
 
 ## 引用本页
 
-Mimirwiki. "波士顿韩国餐厅." 版本 db027814, 2026-12-28. https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston
+Mimirwiki. "波士顿韩国餐厅." 版本 22c1756b, 2026-12-30. https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston](https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston)
