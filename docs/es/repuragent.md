@@ -1,11 +1,11 @@
 ---
 title: "RepurAgent"
-subtitle: "Sistema multiagente de inteligencia artificial supervisado por humanos para la investigación computacional en reposicionamiento de fármacos"
+subtitle: "Agentes de IA que buscan nuevos usos para fármacos existentes"
 canonical_url: https://mimirwiki.com/es/wiki/repuragent
 language: es
 page_class: entity
-revision_sha256: 6a9a2e24662d1c1f51dd4d280a0976160efff6c957bc6863a28fb9b4c2f34215
-date_modified: 2026-12-23
+revision_sha256: bce076f5aa157e3be61a0d197ed820867a4ebc261ad5267b0d4943cc8050e1d9
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
 alternates:
@@ -31,113 +31,144 @@ translations:
 
 # RepurAgent
 
-> RepurAgent es un marco multiagente de inteligencia artificial de código abierto con supervisión humana en el bucle, desarrollado por la Universidad de Upsala y colaboradores de REMEDi4ALL para la investigación en reposicionamiento de fármacos. Documentado en una prepublicación de bioRxiv (última versión 2, 13 de agosto de 2026) sin publicación confirmada en Nature, sus resultados comunicados sobre leucemia, COVID-19 y enfermedades raras constituyen evaluaciones computacionales y retrospectivas informadas por los investigadores, y no tratamientos clínicos confirmados.
+> RepurAgent es un sistema de IA de la Universidad de Uppsala para el reposicionamiento de fármacos que redujo 5.159 compuestos a 81 candidatos de alta confianza para una enfermedad rara en un artículo de npj Digital Medicine del 23 de diciembre de 2026. Seis agentes de IA especializados se dividen las tareas mientras un científico humano aprueba cada plan antes de su ejecución. En una prueba a ciegas sobre leucemia mieloide aguda, el 18 % de sus candidatos resultaron novedosos y plausibles, frente al 3 % de un modelo lingüístico estándar. En datos publicados de cribado de COVID-19, su clasificación coincidió estrechamente con la de los expertos (AUC-ROC de 0,987, donde 1 es exacto). Los fármacos propuestos aún requieren pruebas de laboratorio. El código local es gratuito bajo la licencia MIT.
 
-RepurAgent (también estilizado como Repuragent en su repositorio de código fuente) es un sistema jerárquico de inteligencia artificial multiagente supervisado por humanos, diseñado para apoyar la investigación computacional sobre el reposicionamiento de fármacos, desde la generación de hipótesis hasta el análisis experimental. Desarrollado por investigadores del Grupo de Investigación en Bioinformática Farmacéutica de la Universidad de Uppsala e instituciones europeas colaboradoras dentro del consorcio REMEDi4ALL financiado por la Unión Europea, el sistema combina un agente de planificación y un agente supervisor con cuatro subagentes especializados en investigación, predicción, análisis de datos y elaboración de informes. Al 23 de diciembre de 2026, el proyecto está documentado en una preimpresión en bioRxiv (versión 1 publicada el 22 de abril de 2026; versión 2 publicada el 13 de agosto de 2026), sin ninguna publicación confirmada en revistas revisadas por pares. Su código base local para un solo usuario se distribuye en GitHub bajo la licencia MIT, mientras que su repositorio web complementario no incluye ningún archivo de licencia.
+RepurAgent es un sistema de inteligencia artificial (IA) de código abierto que ayuda a los científicos a buscar nuevos usos médicos para fármacos ya aprobados (reposicionamiento de fármacos). Investigadores de la Universidad de Uppsala (Uppsala University), en Suecia, desarrollaron RepurAgent junto con el consorcio europeo REMEDi4ALL.
 
-**También conocido como:** Repuragent, Sistema Agéntico para el Reposicionamiento de Fármacos (Drug Repurposing Agentic System), 레퍼에이전트
+**También conocido como:** Repuragent, Sistema agéntico de reposicionamiento de fármacos (Drug Repurposing Agentic System)
 
 ## Datos clave
 
-- **DOI de la prepublicación:** 10.64898/2026.04.20.719538 (bioRxiv v1 y v2) [1]
-- **Última versión de la prepublicación:** v2 (publicada el 2026-08-13) [1]
-- **Licencia del repositorio local:** Licencia MIT (pharmbio/repuragent) [5]
-- **Licencia del repositorio web:** Sin archivo de licencia (pharmbio/repuragent-web) (al 2026-12-23) [6]
+- **Desarrolladores:** Universidad de Uppsala junto con el consorcio europeo REMEDi4ALL [1]
+- **Artículo revisado por pares:** Publicado el 23 de diciembre de 2026 en npj Digital Medicine [1]
+- **Arquitectura de agentes:** 6 agentes de IA coordinados con aprobación humana obligatoria del plan [1]
+- **Resultado en prueba de leucemia:** 18 % de candidatos novedosos y plausibles frente al 3 % de GPT-5.2 [1]
+- **Cribado en enfermedad rara:** 81 selecciones de alta confianza entre 5.159 compuestos para la DMS (MSD) [1]
+- **Licencia y acceso:** Código local gratuito bajo licencia MIT; aplicación web sujeta a aprobación [6]
 
 ## Datos básicos
 
-- **Desarrolladores:** Grupo de Investigación en Bioinformática Farmacéutica (Universidad de Upsala) y colaboradores de REMEDi4ALL [2]
-- **Estado de la prepublicación:** Prepublicación en bioRxiv (v1: 2026-04-22; v2: 2026-08-13); sin publicación revisada por pares confirmada [1]
-- **Autor de correspondencia:** Ola Spjuth (Universidad de Upsala) [2]
-- **Arquitectura:** Agente de planificación, supervisor y 4 subagentes (investigación, predicción, datos, informes) [1]
-- **Licencia del código local:** Licencia MIT (Copyright 2026 pharmb.io) [5]
-- **Licencia del código web:** Ninguna detectada [6]
-- **Contexto del consorcio:** REMEDi4ALL (subvención de Horizonte Europa 101057442) [1]
-- **Infraestructura alojada:** SciLifeLab Serve (requiere aprobación manual de cuenta) [4]
+- **Nombre del sistema:** RepurAgent (Drug Repurposing Agentic System) [5]
+- **Desarrolladores:** Universidad de Uppsala (Bioinformática Farmacéutica) y REMEDi4ALL [1]
+- **Publicación en revista:** npj Digital Medicine (23 de diciembre de 2026) [1]
+- **DOI:** 10.1038/s41746-026-03749-1 [1]
+- **Arquitectura:** 6 agentes (Planificación, Supervisor, Investigación, Predicción, Datos, Informes) [1]
+- **Supervisión humana:** Un científico debe aprobar un plan explícito antes de la ejecución [1]
+- **Prueba de LMA (novedosos + plausibles):** RepurAgent 18 %, GPT-5.2 3 %, Google Co-Scientist 12,5 % [1]
+- **Clasificación en COVID-19 (AUC-ROC):** 0,987 sin reglas preestablecidas; 1,00 con reglas preestablecidas [1]
+- **Priorización en DMS (MSD):** 81 candidatos de alta confianza entre 5.159 compuestos [1]
+- **Licencia:** Licencia MIT (código local en GitHub) [6]
+- **Aplicación web alojada:** repuragent.serve.scilifelab.se (aprobación manual de cuentas) [5]
 
-## Descripción general y contexto de investigación de RepurAgent
+## Qué es RepurAgent
 
-RepurAgent fue creado por un equipo de investigación multiinstitucional dirigido desde el Departamento de Biociencias Farmacéuticas y el Science for Life Laboratory (SciLifeLab) de la Universidad de Upsala, junto con colaboradores del Instituto Karolinska (Karolinska Institutet), Chemical Biology Consortium Sweden, Fraunhofer ITMP, la Universidad de Helsinki (FIMM), el Centro Médico Universitario de Gotinga (University Medical Centre Göttingen) y Pixl Bio AB.[1][2] SciLifeLab es una infraestructura nacional sueca de investigación en ciencias de la vida fundada en 2010 por el Instituto Karolinska, el Real Instituto de Tecnología KTH (KTH Royal Institute of Technology), la Universidad de Estocolmo y la Universidad de Upsala.[8] El proyecto se fundamenta en herramientas, datos y procedimientos normalizados de trabajo (PNT; SOPs en inglés) desarrollados dentro de REMEDi4ALL, una plataforma de reposicionamiento de fármacos financiada por la Unión Europea mediante la subvención 101057442 de Horizonte Europa.[1][7]
+RepurAgent es un sistema de IA multiagente de código abierto creado para respaldar el reposicionamiento de fármacos (drug repurposing), es decir, la búsqueda de nuevos usos médicos para medicamentos ya aprobados.[1][5] Investigadores de la Universidad de Uppsala, en Suecia, desarrollaron RepurAgent con herramientas, conjuntos de datos y procedimientos normalizados de trabajo del consorcio europeo REMEDi4ALL.[1][8]
 
-En la declaración de conflictos de intereses de ambas prepublicaciones en bioRxiv, dos autores (Jordi Carreras Puigvert y Ola Spjuth) declaran participación en la propiedad de Pixl Bio AB.[1][2] La documentación del proyecto describe a RepurAgent como un marco de prueba de concepto diseñado para orquestar flujos de trabajo computacionales de múltiples pasos bajo supervisión humana en el bucle (human-in-the-loop), en lugar de sustituir a los científicos humanos o actuar como un modelo autónomo de descubrimiento de fármacos.[1][4]
+Muchas herramientas computacionales se detienen tras generar una lista inicial de fármacos candidatos.[2] La Universidad de Uppsala diseñó RepurAgent para brindar asistencia a lo largo de todo el ciclo de investigación, lo que incluye búsquedas bibliográficas, predicción de seguridad, análisis de datos de ensayos y elaboración de informes respaldados por evidencia.[1][2]
 
-## Arquitectura multiagente de RepurAgent y actualizaciones de la versión 2
+Los autores publicaron la versión 1 de la preimpresión (preprint) en bioRxiv el 22 de abril de 2026 y la actualizaron el 13 de agosto de 2026.[3][4] Posteriormente, Dinh Long Huynh presentó RepurAgent en un taller de NeurIPS 2026 en París el 13 de diciembre de 2026.[2] La revista revisada por pares npj Digital Medicine aceptó el artículo el 17 de diciembre de 2026 y lo publicó el 23 de diciembre de 2026.[1]
 
-Según las prepublicaciones de bioRxiv y el archivo README del repositorio en GitHub, RepurAgent utiliza un diseño multiagente jerárquico compuesto por un agente de planificación, un agente supervisor y cuatro subagentes especializados.[1][4]
+## Cómo funcionan los seis agentes de IA y la revisión humana
 
-| Componente | Función documentada |
+RepurAgent divide una consulta de investigación entre seis agentes de IA, que son programas capaces de decidir su siguiente paso y utilizar herramientas para completar una tarea.[1][5] Un científico humano revisa, edita y aprueba un plan explícito antes de que los agentes ejecuten cualquier análisis.[1]
+
+| Agente | Función principal |
 | --- | --- |
-| Agente de planificación | Desglosa las solicitudes en flujos de trabajo ejecutables utilizando PNT, bibliografía y episodios previos |
-| Agente supervisor | Redacta instrucciones por paso, delega tareas a los subagentes, verifica los resultados y realiza el seguimiento de `plan.md` |
-| Agente de investigación | Ejecuta búsquedas bibliográficas, recuperación de PNT, resolución de identificadores de enfermedades y minería de grafos de conocimiento (OpenTargets, ChEMBL, UniProt, Reactome, KEGG, GWAS) |
-| Agente de predicción | Ejecuta modelos ADMET preentrenados de CPSign (inhibición de CYP, hERG, Ames, P-gp, PAMPA, BHE/BBB, solubilidad, lipofilicidad) |
-| Agente de datos | Inspecciona tablas cargadas, puntúa y clasifica candidatos, ejecuta análisis estadísticos y genera gráficos |
-| Agente de informes | Compila los resultados de ejecución en un resumen final vinculado a las evidencias |
+| Planificación (Planning) | Desglosa la solicitud del usuario en pasos ejecutables mediante protocolos y ejecuciones previas |
+| Supervisor (Supervisor) | Asigna cada paso a un agente especialista, verifica los resultados y supervisa el progreso |
+| Investigación (Research) | Busca artículos científicos y construye grafos que vinculan genes, proteínas, vías biológicas y fármacos |
+| Predicción (Prediction) | Ejecuta modelos preentrenados para estimar cómo se desplazan los fármacos en el organismo y su posible toxicidad |
+| Análisis de datos (Data analysis) | Fusiona tablas experimentales, puntúa compuestos y clasifica los fármacos candidatos |
+| Informes (Report) | Compila el resumen final vinculado directamente con la evidencia recopilada |
 
-El archivo README señala que la versión 2 introdujo seguimiento de planes respaldado por archivos (`plan.md`), un monitor persistente de tareas en la interfaz de usuario, aislamiento de contexto entre el supervisor y los subagentes, y un recuperador combinado de PNT que integra búsqueda BM25 y búsqueda densa ParentDocument a través de 11 documentos de PNT de REMEDi4ALL (ampliados desde 4).[4] La memoria episódica almacena planes exitosos únicamente cuando el usuario selecciona de forma explícita «Remember this plan» («Recordar este plan»), y el estado de la conversación se guarda mediante puntos de control en SQLite.[4] La instancia web multiusuario alojada se ejecuta en SciLifeLab Serve y requiere aprobación manual de cuenta, mientras que la aplicación local para un solo usuario funciona mediante Docker o Python 3.12+ con una clave de API de OpenAI y Java Runtime Environment (para CPSign).[4]
+En la versión 2 del código fuente local, el supervisor guarda el flujo de trabajo activo dentro de un archivo de plan y aísla el contexto de cada especialista.[5] Asimismo, el sistema almacena memoria episódica de ejecuciones exitosas anteriores y realiza búsquedas en 11 documentos de procedimientos normalizados de trabajo de REMEDi4ALL.[5]
 
-## Estudios de caso informados por los investigadores de RepurAgent (versiones 1 y 2 de la prepublicación)
+## Resultados de evaluación publicados en tres enfermedades
 
-Ambas prepublicaciones en bioRxiv presentan evaluaciones en tres escenarios de enfermedad, con afirmaciones revisadas y métricas actualizadas entre la versión 1 (publicada el 22 de abril de 2026) y la versión 2 (publicada el 13 de agosto de 2026).[1][2] Todas las cifras que figuran a continuación corresponden a resultados computacionales, retrospectivos o de evaluación por expertos comunicados por los investigadores en las prepublicaciones, y no a eficacia clínica confirmada ni a tratamientos aprobados.[1][2]
+El artículo publicado el 23 de diciembre de 2026 en npj Digital Medicine evaluó RepurAgent en escenarios de tres enfermedades que abarcaban desde la generación de hipótesis hasta el análisis de datos experimentales.[1]
 
-- **Leucemia mieloide aguda (LMA; AML en inglés):** En la versión 1 (también reflejada en la página de publicaciones del grupo de Upsala), los investigadores informaron haber recuperado en un plazo de 60 minutos hasta el 97 % de las vías relevantes para la enfermedad identificadas por Google Co-Scientist.[2][3] En la versión 2, el resumen sustituyó esa síntesis por una evaluación ciega realizada por expertos según la cual RepurAgent produjo candidatos más novedosos y mecanísticamente creíbles que un modelo de lenguaje grande (LLM) estándar de referencia.[1]
-- **Cribado antiviral para COVID-19 (retrospectivo):** Los investigadores informaron de una colaboración experimental adaptativa que priorizó compuestos sin umbrales predefinidos y detectó factores de confusión omitidos en la revisión manual, con un AUC-ROC reportado de hasta 0,98 en la versión 1 y de hasta 0,99 en la versión 2.[1][2]
-- **Deficiencia múltiple de sulfatasas (DMS; MSD en inglés):** A partir de un conjunto de 5000 compuestos, los investigadores informaron haber priorizado 82 candidatos de alta confianza en la versión 1 y 81 en la versión 2, descritos como corroborados por expertos en el dominio.[1][2]
+| Enfermedad | Tarea | Resultado reportado |
+| --- | --- | --- |
+| Leucemia mieloide aguda, LMA (cáncer de la sangre) | Expertos puntuaron a ciegas los candidatos sin conocer el sistema de origen | Selecciones novedosas y plausibles: RepurAgent 18 %, GPT-5.2 3 %, Google Co-Scientist 12,5 % |
+| COVID-19 | Reanalizó un conjunto de datos publicado sobre cribado antiviral | Coincidió estrechamente con las elecciones de los expertos sin reglas preestablecidas (AUC-ROC de 0,987) y de forma exacta con reglas preestablecidas (1,00) |
+| Deficiencia múltiple de sulfatasas, DMS (trastorno genético ultrarraro) | Clasificó 5.159 compuestos según su potencial de reposicionamiento | Identificó 81 candidatos de alta confianza; expertos externos corroboraron por separado 1 candidato prometedor |
 
-En las notas de revisión de la versión 2, los autores acotaron explícitamente sus afirmaciones, eliminando formulaciones que sugerían un descubrimiento autónomo de extremo a extremo y aclarando que varios criterios de evaluación sirven como indicadores indirectos (proxies) y no como prueba de traslación clínica.[1]
+En la evaluación de la leucemia, el modelo lingüístico estándar (GPT-5.2) obtuvo una puntuación superior a la de RepurAgent en plausibilidad (0,79 frente a 0,57) y viabilidad de desarrollo o desarrollabilidad (developability, 0,58 frente a 0,40).[1] Los autores explican que el 37 % de las principales sugerencias del modelo estándar eran fármacos ya utilizados para la leucemia mieloide aguda, en comparación con el 7 % en el caso de RepurAgent.[1]
 
-## Estado de publicación, licencias y cuestiones abiertas de RepurAgent
+Los investigadores no pudieron volver a ejecutar Google Co-Scientist de forma externa y compararon RepurAgent con el único conjunto de candidatos publicado de Co-Scientist.[1] El artículo señala que esta comparación no permite determinar la superioridad general de un sistema sobre otro.[1] La métrica AUC-ROC mide la precisión de una clasificación en una escala de 0 a 1. El estudio informa que RepurAgent reprodujo las clasificaciones de los expertos en cuestión de minutos, frente a varias semanas de análisis manual.[1]
 
-A fecha del 23 de diciembre de 2026, el registro científico principal de RepurAgent confirmado mediante acceso directo es la prepublicación en bioRxiv `10.64898/2026.04.20.719538` (versión 1 publicada el 22 de abril de 2026; versión 2 publicada el 13 de agosto de 2026), que bioRxiv cataloga bajo una licencia CC-BY 4.0 Internacional.[1][2] Durante las verificaciones de fuentes realizadas el 23 de diciembre de 2026 no se confirmó ningún artículo revisado por pares en una revista del grupo Nature ni ningún DOI de Nature; por consiguiente, esta entrada se basa únicamente en las prepublicaciones de bioRxiv y en los registros de los repositorios.[1][2][3]
+## Limitaciones del estudio y conflictos de intereses
 
-La inspección directa de los repositorios de GitHub muestra diferencias de licencia a fecha del 23 de diciembre de 2026: el repositorio local para un solo usuario `pharmbio/repuragent` incluye un archivo `LICENSE` que lo sitúa bajo la **Licencia MIT** (`Copyright (c) 2026 pharmb.io`), mientras que el repositorio web complementario `pharmbio/repuragent-web` no contiene ningún archivo `LICENSE`.[4][5][6] La replicación independiente de pruebas comparativas por terceros, la validación prospectiva en laboratorio húmedo o clínica de los candidatos priorizados y el estado de revisión por pares siguen sin confirmarse en las fuentes revisadas.[1][2]
+El artículo califica las pruebas de laboratorio de los fármacos propuestos como el siguiente paso más importante.[1] Los candidatos para la leucemia no han sido probados en experimentos, y el caso de la COVID-19 reanalizó datos que ya habían sido publicados.[1]
+
+Para la deficiencia múltiple de sulfatasas, expertos externos destacaron como prometedor uno de los 81 candidatos. El artículo no menciona su nombre debido a restricciones de propiedad intelectual.[1] Las sugerencias de RepurAgent constituyen hipótesis que aún deben ponerse a prueba.[1]
+
+En las declaraciones éticas del artículo, dos autores (Jordi Carreras Puigvert y Ola Spjuth) declaran participaciones accionarias en la empresa sueca Pixl Bio AB.[1]
+
+## Cómo acceden los investigadores a RepurAgent y cómo lo ejecutan
+
+La Universidad de Uppsala distribuye la versión local monousuario de RepurAgent en GitHub bajo la licencia MIT, lo que permite su descarga y ejecución local de forma gratuita.[5][6] Para ejecutar RepurAgent localmente se requiere Docker Desktop o bien Python 3.12 o superior con un entorno de ejecución de Java para los modelos de predicción CPSign, además de una clave de API de OpenAI.[5]
+
+Las ejecuciones locales almacenan las conversaciones, los archivos cargados y las bases de datos directamente en el ordenador del usuario y sirven el espacio de trabajo únicamente en la máquina local.[5] La Universidad de Uppsala también aloja una versión accesible desde el navegador en repuragent.serve.scilifelab.se que no requiere instalación local, aunque el personal verifica y aprueba manualmente las solicitudes de cuentas nuevas.[1][5] Los desarrolladores pueden inspeccionar el código fuente de la versión web alojada en el repositorio independiente pharmbio/repuragent-web en GitHub.[1][5][7]
 
 ## Preguntas frecuentes
 
-### ¿Se ha publicado RepurAgent en Nature?
+### ¿Qué es RepurAgent?
 
-En las fuentes consultadas el 23 de diciembre de 2026 no se confirmó ninguna publicación revisada por pares en Nature ni ningún DOI de Nature. El registro científico verificado consiste en la prepublicación de bioRxiv 10.64898/2026.04.20.719538 (versión 1 publicada el 22 de abril de 2026; versión 2 publicada el 13 de agosto de 2026). [1][2][3]
+RepurAgent es un sistema de IA multiagente de código abierto creado por la Universidad de Uppsala y el consorcio REMEDi4ALL para ayudar a los científicos a encontrar nuevos usos médicos para fármacos existentes. Seis agentes especializados se encargan de la planificación, la investigación bibliográfica, la predicción de seguridad, el análisis de datos y la elaboración de informes bajo supervisión humana. [1][5][8]
 
-### ¿Demuestran tratamientos clínicos los hallazgos de RepurAgent sobre LMA, COVID-19 o DMS?
+### ¿Ha descubierto RepurAgent algún fármaco nuevo?
 
-No. Los resultados comunicados sobre leucemia mieloide aguda, el cribado retrospectivo de COVID-19 y la deficiencia múltiple de sulfatasas son evaluaciones de prepublicación computacionales, retrospectivas o corroboradas por expertos e informadas por los autores, no ensayos clínicos ni tratamientos médicos confirmados. [1][2]
+No. RepurAgent ha clasificado fármacos candidatos, pero ninguno de ellos se ha convertido todavía en un tratamiento. Redujo 5.159 compuestos a 81 candidatos para la deficiencia múltiple de sulfatasas, y el artículo indica que aún se necesitan experimentos de laboratorio. [1]
 
-### ¿Qué licencia de software cubre a RepurAgent en GitHub?
+### ¿Está publicado RepurAgent en una revista revisada por pares?
 
-El repositorio local para un solo usuario pharmbio/repuragent se distribuye bajo la Licencia MIT (Copyright 2026 pharmb.io). A fecha del 23 de diciembre de 2026, el repositorio web complementario pharmbio/repuragent-web no incluye un archivo de licencia. [5][6]
+Sí, la revista revisada por pares npj Digital Medicine aceptó el estudio sobre RepurAgent el 17 de diciembre de 2026 y lo publicó el 23 de diciembre de 2026. Previamente, los autores habían publicado dos versiones preliminares (preprints) en bioRxiv en abril y agosto de 2026. [1][3][4]
 
-### ¿En qué se diferencian las versiones 1 y 2 de bioRxiv?
+### ¿Cómo se compara RepurAgent con Google Co-Scientist?
 
-La versión 2 (13 de agosto de 2026) acotó las afirmaciones relativas al descubrimiento autónomo, aclaró que algunos criterios de valoración son indicadores indirectos, añadió líneas base no agénticas y una evaluación ciega por expertos para LMA, y actualizó las cifras reportadas de un AUC-ROC de hasta 0,98 a 0,99 para COVID-19 y de 82 a 81 candidatos para DMS. [1][2]
+En la evaluación sobre leucemia mieloide aguda, expertos evaluaron a ciegas el 18 % de los candidatos de RepurAgent como novedosos y plausibles a la vez, frente al 12,5 % de Google Co-Scientist y el 3 % de GPT-5.2. Los autores advierten que evaluaron Co-Scientist a partir de una única lista publicada de candidatos, por lo que la comparación no determina la superioridad general de ninguno de los sistemas. [1]
+
+### ¿Es gratuito el uso de RepurAgent?
+
+La Universidad de Uppsala ofrece de forma gratuita el código fuente local de RepurAgent bajo la licencia MIT, aunque los usuarios locales deben aportar su propia clave de API de OpenAI. Los investigadores también pueden solicitar acceso a la versión web alojada en SciLifeLab, donde el personal aprueba las cuentas manualmente. [5][6][7]
+
+### ¿Necesita RepurAgent intervención humana?
+
+Sí, RepurAgent requiere supervisión humana al inicio de cada tarea. Un científico debe revisar y aprobar un plan de ejecución explícito antes de que los seis agentes de IA realicen búsquedas, predicciones o análisis de datos. [1][5]
 
 ## Frases citables
 
-- RepurAgent está documentado en la prepublicación de bioRxiv 10.64898/2026.04.20.719538 (v1 publicada el 22 de abril de 2026; v2 publicada el 13 de agosto de 2026), sin publicación revisada por pares en Nature confirmada a fecha del 23 de diciembre de 2026. [1][2]
-- RepurAgent utiliza un agente de planificación, un agente supervisor y cuatro subagentes especializados (investigación, predicción, datos e informes) bajo supervisión humana en el bucle. [1][4]
-- El repositorio local pharmbio/repuragent está licenciado bajo la Licencia MIT, mientras que pharmbio/repuragent-web carece de archivo de licencia a fecha del 23 de diciembre de 2026. [5][6]
-- RepurAgent se apoya en datos, herramientas y 11 procedimientos normalizados de trabajo del consorcio REMEDi4ALL financiado por la UE (subvención de Horizonte Europa 101057442). [1][4][7]
-- En la prepublicación v2 de bioRxiv, los investigadores informaron un AUC-ROC de hasta 0,99 en el cribado retrospectivo de COVID-19 y 81 candidatos priorizados para DMS de un total de 5000 compuestos (frente a 0,98 y 82 en la v1). [1][2]
-- Todos los resultados comunicados sobre estudios de caso de enfermedades corresponden a evaluaciones de prepublicación informadas por los autores y no a tratamientos clínicos confirmados. [1][2]
+- Investigadores de la Universidad de Uppsala publicaron el estudio revisado por pares sobre RepurAgent en npj Digital Medicine el 23 de diciembre de 2026, tras su aceptación el 17 de diciembre de 2026. [1]
+- RepurAgent utiliza seis agentes de IA especializados y exige que un científico humano apruebe un plan explícito antes de ejecutar las tareas. [1][5]
+- En una prueba a ciegas sobre leucemia mieloide aguda, el 18 % de los candidatos de RepurAgent fueron calificados como novedosos y plausibles, en comparación con el 3 % de GPT-5.2 y el 12,5 % de Google Co-Scientist. [1]
+- GPT-5.2 obtuvo una puntuación superior a la de RepurAgent en plausibilidad general (0,79 frente a 0,57) y viabilidad de desarrollo (0,58 frente a 0,40), debido en gran medida a que el 37 % de las selecciones de GPT-5.2 eran fármacos conocidos contra la leucemia, frente al 7 % en RepurAgent. [1]
+- En datos retrospectivos de cribado de COVID-19, RepurAgent coincidió con las clasificaciones de compuestos realizadas por expertos con un AUC-ROC de 0,987 sin reglas preestablecidas y de 1,00 con reglas preestablecidas. [1]
+- Para la deficiencia múltiple de sulfatasas, RepurAgent redujo 5.159 compuestos a 81 candidatos de alta confianza, y expertos externos corroboraron un candidato prometedor cuyo nombre no se ha revelado por motivos de propiedad intelectual. [1]
+- La Universidad de Uppsala distribuye el código local de RepurAgent bajo la licencia MIT y aloja una versión web de aprobación manual cuyo código fuente está publicado en GitHub. [5][6][7]
 
 ## Cronología
 
-- 2026-04-22: Se publica la versión 1 de la prepublicación en bioRxiv (10.64898/2026.04.20.719538v1). [2]
-- 2026-08-13: Se publica la versión 2 de la prepublicación en bioRxiv (10.64898/2026.04.20.719538v2) con afirmaciones acotadas y métricas de validación revisadas. [1]
+- 2026-04-22: Investigadores de la Universidad de Uppsala publicaron la versión 1 de la preimpresión de RepurAgent en bioRxiv. [4]
+- 2026-08-13: Los autores publicaron la versión 2 de la preimpresión de RepurAgent en bioRxiv. [3]
+- 2026-12-13: Dinh Long Huynh presentó RepurAgent en el taller ML4Molecules de NeurIPS 2026 en París. [2]
+- 2026-12-17: La revista revisada por pares npj Digital Medicine aceptó el manuscrito de RepurAgent. [1]
+- 2026-12-23: npj Digital Medicine publicó en línea el artículo revisado por pares de RepurAgent con el DOI 10.1038/s41746-026-03749-1. [1]
 
 ## Fuentes
 
-1. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v2). bioRxiv. publicado 2026-08-13. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v2 (consultado 2026-12-23; tier 2: academic or news)
-2. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v1). bioRxiv. publicado 2026-04-22. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v1 (consultado 2026-12-23; tier 2: academic or news)
-3. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing. Pharmaceutical Bioinformatics Research Group (Uppsala University). publicado 2026-04-20. https://pharmb.io/publication/2026-repuragent/ (consultado 2026-12-23; tier 3: official site)
-4. GitHub - pharmbio/repuragent: Multi-agentic AI system for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent (consultado 2026-12-23; tier 3: official site)
-5. LICENSE - pharmbio/repuragent. GitHub (pharmbio). https://raw.githubusercontent.com/pharmbio/repuragent/main/LICENSE (consultado 2026-12-23; tier 3: official site)
-6. GitHub - pharmbio/repuragent-web: AI Agent for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent-web (consultado 2026-12-23; tier 3: official site)
-7. The European platform for drug repurposing - REMEDi4ALL. REMEDi4ALL. https://remedi4all.org/ (consultado 2026-12-23; tier 2: academic or news)
-8. SciLifeLab. Science for Life Laboratory (SciLifeLab). https://www.scilifelab.se/ (consultado 2026-12-23; tier 2: academic or news)
+1. Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing. npj Digital Medicine. publicado 2026-12-23. https://www.nature.com/articles/s41746-026-03749-1 (consultado 2026-12-29; tier 2: academic or news)
+2. RepurAgent presented at NeurIPS 2026 in Paris. Uppsala University. publicado 2026-12-13. https://pharmb.io/news/2026-12-13-repuragent-neurips-2026/ (consultado 2026-12-29; tier 3: official site)
+3. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v2). bioRxiv. publicado 2026-08-13. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v2 (consultado 2026-12-29; tier 2: academic or news)
+4. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v1). bioRxiv. publicado 2026-04-22. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v1 (consultado 2026-12-29; tier 2: academic or news)
+5. GitHub - pharmbio/repuragent: Multi-agentic AI system for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent (consultado 2026-12-29; tier 3: official site)
+6. LICENSE - pharmbio/repuragent. GitHub (pharmbio). https://raw.githubusercontent.com/pharmbio/repuragent/main/LICENSE (consultado 2026-12-29; tier 3: official site)
+7. GitHub - pharmbio/repuragent-web: AI Agent for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent-web (consultado 2026-12-29; tier 3: official site)
+8. The European platform for drug repurposing - REMEDi4ALL. REMEDi4ALL. https://remedi4all.org/ (consultado 2026-12-29; tier 2: academic or news)
 
 ## Citar esta página
 
-Mimirwiki. "RepurAgent." Versión 6a9a2e24, 2026-12-23. https://mimirwiki.com/es/wiki/repuragent
+Mimirwiki. "RepurAgent." Versión bce076f5, 2026-12-29. https://mimirwiki.com/es/wiki/repuragent
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/repuragent](https://mimirwiki.com/es/wiki/repuragent)

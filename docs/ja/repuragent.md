@@ -1,11 +1,11 @@
 ---
 title: "RepurAgent"
-subtitle: "計算機ドラッグリパーパシング研究のための人間監督型マルチエージェントAIシステム"
+subtitle: "既存薬の新たな用途を探索するAIエージェント"
 canonical_url: https://mimirwiki.com/ja/wiki/repuragent
 language: ja
 page_class: entity
-revision_sha256: 43560b9b84958e613b0a488eec31c22fbb5cf163206733a116753d0c1ea0380f
-date_modified: 2026-12-23
+revision_sha256: 85c4684a05f0e82b14bb0d56d55f81f895b9b34de011e9220e636e3a0a6185fe
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
 alternates:
@@ -31,113 +31,144 @@ translations:
 
 # RepurAgent
 
-> RepurAgentは、ウプサラ大学およびREMEDi4ALLの共同研究者らがドラッグリパーパシング研究のために開発した、オープンソースのヒューマン・イン・ザ・ループ（人間参加型）マルチエージェントAIフレームワークである。bioRxivプレプリント（最新のバージョン2は2026年8月13日公開）に記載されており、Nature誌への掲載は確認されていない。報告されている白血病、COVID-19、希少疾患に関する結果は、研究者によって報告された計算機的および後ろ向き評価であり、臨床治療として確立されたものではない。
+> RepurAgentはウプサラ大学が開発したドラッグ・リパーポジング向けAIシステムであり、2026年12月23日付のnpj Digital Medicine誌の論文において、希少疾患向けに5,159種の化合物を確信度の高い81種の候補に絞り込んだ。6つの専門AIエージェントが研究タスクを分担し、実行開始前に人間の科学者がすべての計画を承認する。急性骨髄性白血病を対象とした盲検テストでは、標準的な言語モデルでは3%にとどまった新規性と妥当性を兼ね備えた候補の割合が、RepurAgentでは18%に達した。公開済みのCOVID-19スクリーニングデータを用いた評価では、専門家の選定結果と極めて近い順位付けを実現した（完全一致を1とするAUC-ROCで0.987）。提案された薬剤については、今後新たな実験室での検証が必要となる。ローカル環境でRepurAgentを実行するためのコードは、MITライセンスの下で無料公開されている。
 
-RepurAgent（ソースリポジトリではRepuragentとも表記）は、仮説生成から実験解析に至る計算論的なドラッグリパーパシング（既存薬再開発）研究を支援するために設計された、人間が監督する階層型マルチエージェントAIシステムである。EUが資金提供するREMEDi4ALLコンソーシアム内のウプサラ大学製薬バイオインフォマティクス研究グループおよび協力する欧州の研究機関の研究者によって開発されたこのシステムは、計画エージェントおよび監督エージェントと、調査、予測、データ解析、報告を担う4つの専門サブエージェントを組み合わせている。2026年12月23日時点で、本プロジェクトはbioRxivのプレプリント（第1版は2026年4月22日投稿、第2版は2026年8月13日投稿）に文書化されており、査読付き学術誌での出版は確認されていない。ローカルのシングルユーザー向けコードベースはMITライセンスの下でGitHubにて配布されている一方、付随するWebリポジトリにはライセンスファイルが含まれていない。
+RepurAgentは、承認済みの既存薬から新たな医療用途を探索するドラッグ・リパーポジング（薬物転用、drug repurposing）を支援するオープンソースのAIシステムである。スウェーデンのウプサラ大学（Uppsala University）の研究者らが、欧州のREMEDi4ALLコンソーシアムと共同で開発した。
 
-**別名:** Repuragent, ドラッグリパーパシング・エージェンティックシステム, 레퍼에이전트
+**別名:** Repuragent, Drug Repurposing Agentic System
 
 ## 主要な事実
 
-- **プレプリントDOI:** 10.64898/2026.04.20.719538 (bioRxiv v1 & v2) [1]
-- **最新プレプリント版:** v2（2026-08-13公開） [1]
-- **ローカルリポジトリのライセンス:** MITライセンス (pharmbio/repuragent) [5]
-- **Webリポジトリのライセンス:** ライセンスファイルなし (pharmbio/repuragent-web) (時点 2026-12-23) [6]
+- **開発者:** ウプサラ大学および欧州REMEDi4ALLコンソーシアム [1]
+- **査読付き論文:** 2026年12月23日にnpj Digital Medicine誌で公開 [1]
+- **エージェント構成:** 人間による計画承認を必須とする6つの連携AIエージェント [1]
+- **白血病テスト結果:** 新規かつ妥当な候補が18%（GPT-5.2は3%） [1]
+- **希少疾患スクリーニング:** MSD向けに5,159種の化合物から高確信度の81種を選出 [1]
+- **ライセンスと利用方法:** MITライセンスの無料ローカルコード、および承認制のWebアプリ [6]
 
 ## ファクトシート
 
-- **開発者:** 薬学バイオインフォマティクス研究グループ（ウプサラ大学）およびREMEDi4ALL共同研究者 [2]
-- **プレプリント状況:** bioRxivプレプリント（v1: 2026-04-22、v2: 2026-08-13）。査読付き論文の掲載は未確認 [1]
-- **責任著者:** Ola Spjuth（ウプサラ大学） [2]
-- **アーキテクチャ:** プランニング、スーパーバイザー、および4つのサブエージェント（リサーチ、予測、データ、レポート） [1]
-- **ローカルコードベースのライセンス:** MITライセンス (Copyright 2026 pharmb.io) [5]
-- **Webコードベースのライセンス:** 検出されず [6]
-- **コンソーシアム背景:** REMEDi4ALL（Horizon Europe助成金 101057442） [1]
-- **ホスト基盤:** SciLifeLab Serve（手動によるアカウント承認が必要） [4]
+- **システム名:** RepurAgent (Drug Repurposing Agentic System) [5]
+- **開発者:** ウプサラ大学（薬学バイオインフォマティクス部門）およびREMEDi4ALL [1]
+- **掲載学術誌:** npj Digital Medicine（2026年12月23日） [1]
+- **DOI:** 10.1038/s41746-026-03749-1 [1]
+- **アーキテクチャ:** 6エージェント（計画、監督、調査、予測、データ、レポート） [1]
+- **人間による監督:** 実行前に科学者による明示的な計画の承認が必須 [1]
+- **AMLテスト（新規＋妥当）:** RepurAgent 18%、GPT-5.2 3%、Google Co-Scientist 12.5% [1]
+- **COVID-19順位付け（AUC-ROC）:** 事前設定ルールなしで0.987、事前設定ルールありで1.00 [1]
+- **MSD優先順位付け:** 5,159種の化合物から確信度の高い81種の候補を選出 [1]
+- **ライセンス:** MITライセンス（GitHub上のローカル実行用コード） [6]
+- **ホスト型Webアプリ:** repuragent.serve.scilifelab.se（手動のアカウント承認制） [5]
 
-## RepurAgentの概要と研究背景
+## RepurAgentの概要
 
-RepurAgentは、ウプサラ大学の薬学生物科学科（Department of Pharmaceutical Biosciences）およびサイエンス・フォー・ライフ研究所（Science for Life Laboratory、略称SciLifeLab）を中心とし、カロリンスカ研究所（Karolinska Institutet）、スウェーデン化学生物学コンソーシアム（Chemical Biology Consortium Sweden）、フラウンホーファーITMP（Fraunhofer ITMP）、ヘルシンキ大学（FIMM）、ゲッティンゲン大学医療センター（University Medical Centre Göttingen）、およびPixl Bio ABの共同研究者が参加する多施設研究チームによって開発された。[1][2] SciLifeLabは、カロリンスカ研究所、スウェーデン王立工科大学（KTH Royal Institute of Technology）、ストックホルム大学、ウプサラ大学によって2010年に設立されたスウェーデンの国立ライフサイエンス研究インフラである。[8] 本プロジェクトは、Horizon Europe助成金101057442の支援を受けるEU資金提供のドラッグリパーパシング・プラットフォーム「REMEDi4ALL」内で開発されたツール、データ、および標準作業手順書（SOP）を基盤としている。[1][7]
+RepurAgentは、承認済み医薬品の新たな医療用途を探索するドラッグ・リパーポジングを支援するために構築された、オープンソースのマルチエージェントAIシステムである。[1][5] スウェーデンのウプサラ大学の研究者らが、欧州のREMEDi4ALLコンソーシアムのツール、データセット、および標準作業手順書（SOP）を用いてRepurAgentを開発した。[1][8]
 
-両バージョンのbioRxivプレプリントにおける利益相反申告では、著者2名（Jordi Carreras PuigvertおよびOla Spjuth）がPixl Bio ABの株式保有を申告している。[1][2] プロジェクトのドキュメントでは、RepurAgentは人間の科学者を代替したり自律的な創薬モデルとして機能したりするのではなく、ヒューマン・イン・ザ・ループ（人間参加型）の監督下で多段階の計算ワークフローを統括するよう設計された概念実証（PoC）フレームワークであると説明されている。[1][4]
+多くの計算ツールは、候補薬の初期リストを生成した段階で処理を終了する。[2] ウプサラ大学は、文献検索、安全性予測、アッセイデータ解析、根拠に基づくレポート作成など、より広範な研究サイクル全体にわたって支援を行うようRepurAgentを設計した。[1][2]
 
-## RepurAgentのマルチエージェント・アーキテクチャとバージョン2の更新
+著者らは2026年4月22日にプレプリントの第1版をbioRxivに投稿し、2026年8月13日に更新した。[3][4] その後、2026年12月13日にパリで開催されたNeurIPS 2026のワークショップにてDinh Long HuynhがRepurAgentを発表した。[2] 査読付き学術誌であるnpj Digital Medicineは2026年12月17日に同論文を受理し、2026年12月23日に公開した。[1]
 
-bioRxivプレプリントおよびGitHubリポジトリのREADMEによると、RepurAgentはプランニングエージェント、スーパーバイザーエージェント、および4つの専門サブエージェントから構成される階層型マルチエージェント設計を採用している。[1][4]
+## 6つのAIエージェントと人間によるレビューの仕組み
 
-| コンポーネント | 文書化された役割 |
+RepurAgentは、研究リクエストを6つのAIエージェント（次の手順を自ら決定し、ツールを使ってタスクを完了させるプログラム）に分割して処理する。[1][5] エージェントが解析を実行する前に、人間の科学者が明示的な計画を確認、編集、承認する仕組みとなっている。[1]
+
+| エージェント | 主な役割 |
 | --- | --- |
-| プランニングエージェント (Planning agent) | SOP、文献、および過去のエピソードを用いてリクエストを実行可能なワークフローに分解する |
-| スーパーバイザーエージェント (Supervisor agent) | ステップごとの指示書を作成し、サブエージェントへタスクを委任し、出力を検証し、`plan.md`を追跡する |
-| リサーチエージェント (Research agent) | 文献検索、SOP検索、疾患IDの解決、および知識グラフマイニング（OpenTargets、ChEMBL、UniProt、Reactome、KEGG、GWAS）を実行する |
-| 予測エージェント (Prediction agent) | 事前学習済みのCPSign ADMETモデル（CYP阻害、hERG、Ames試験、P-gp、PAMPA、BBB、溶解度、脂溶性）を実行する |
-| データエージェント (Data agent) | アップロードされた表の検査、候補のスコアリングと順位付け、統計解析、および図のプロットを行う |
-| レポートエージェント (Report agent) | 実行出力をエビデンスと紐付けられた最終サマリーにまとめる |
+| 計画（Planning） | プロトコルや過去の実行履歴を用いて、ユーザーのリクエストを実行可能なステップに分解する |
+| 監督（Supervisor） | 各ステップを専門エージェントに割り当て、出力を確認し、進捗を追跡する |
+| 調査（Research） | 論文を検索し、遺伝子、タンパク質、パスウェイ（生体内経路）、薬物を結ぶグラフを構築する |
+| 予測（Prediction） | 事前学習済みモデルを実行し、体内での薬物動態や潜在的な毒性を推定する |
+| データ解析（Data analysis） | 実験データ表を統合し、化合物をスコアリングして候補薬の順位付けを行う |
+| レポート（Report） | 収集されたエビデンスに直接紐付けられた最終的な要約を作成する |
 
-READMEによると、バージョン2ではファイルベースの計画追跡（`plan.md`）、永続的なUIタスクモニター、スーパーバイザーとサブエージェント間のコンテキスト分離、ならびに11件のREMEDi4ALL SOP文書（従来の4件から拡充）を対象にBM25と密ベクトルParentDocument検索を組み合わせたアンサンブルSOPリトリーバーが導入された。[4] エピソード記憶はユーザーが明示的に「Remember this plan（この計画を記憶する）」を選択した場合にのみ成功した計画を保存し、会話状態はSQLiteにチェックポイント保存される。[4] ホスト型のマルチユーザーWebインスタンスはSciLifeLab Serve上で稼働しており手動でのアカウント承認を必要とする一方、ローカルのシングルユーザー向けアプリケーションは、OpenAI APIキーとJava実行環境（CPSign用）を用いてDockerまたはPython 3.12以上で動作する。[4]
+ローカル用コードベースのバージョン2では、監督エージェントが実行中のワークフローを計画ファイル内に保存し、各専門エージェントのコンテキストを分離している。[5] また、過去の成功した実行から得られたエピソード記憶（episodic memory）を保存するほか、REMEDi4ALLの標準作業手順書11件を検索する機能も備えている。[5]
 
-## RepurAgentの研究者報告によるケーススタディ（プレプリント版1および版2）
+## 3つの疾患における公開評価結果
 
-両バージョンのbioRxivプレプリントでは3つの疾患シナリオにわたる評価が報告されており、バージョン1（2026年4月22日公開）とバージョン2（2026年8月13日公開）の間で主張の修正および指標の更新が行われている。[1][2] 以下の数値はいずれもプレプリントにおいて研究者が報告した計算機的評価、後ろ向き評価、または専門家評価の結果であり、臨床的有効性が確認されたものや承認された治療法ではない。[1][2]
+2026年12月23日付のnpj Digital Medicine誌の論文では、仮説生成から実験データ解析にわたる3つの疾患シナリオにおいてRepurAgentの評価が行われた。[1]
 
-- **急性骨髄性白血病（Acute Myeloid Leukemia, AML）:** バージョン1（ウプサラ大学研究グループの出版物ページにもミラー掲載）では、Google Co-Scientistが特定した疾患関連パスウェイの最大97%を60分以内に再現したと研究者が報告した。[2][3] バージョン2では要旨からこの記述が置き換えられ、盲検化された専門家評価において、標準的なLLMベースラインよりも新規性が高くメカニズム的に信頼性のある候補をRepurAgentが生成したとの記述に変更された。[1]
-- **COVID-19抗ウイルス薬スクリーニング（後ろ向き研究）:** 研究者は、事前定義された閾値なしで化合物の優先順位付けを行い、手動レビューで見落とされた交絡因子を検出する適応的な実験連携を報告しており、AUC-ROCはバージョン1で最大0.98、バージョン2で最大0.99と報告されている。[1][2]
-- **複数のスルファターゼ欠損症（Multiple Sulfatase Deficiency, MSD）:** 5,000化合物のセットから信頼度の高い候補としてバージョン1では82件、バージョン2では81件を優先順位付けしたと報告されており、領域の専門家によって裏付けられたと記述されている。[1][2]
+| 疾患 | タスク | 報告された結果 |
+| --- | --- | --- |
+| 急性骨髄性白血病（血液のがん） | 出力元のシステムを伏せた盲検下で専門家が候補を採点 | 新規かつ妥当な候補：RepurAgent 18%、GPT-5.2 3%、Google Co-Scientist 12.5% |
+| COVID-19 | 公開済みの抗ウイルス薬スクリーニングデータセットを再解析 | 事前設定ルールなしで専門家の選択と高い一致を示し（AUC-ROC 0.987）、ルールありで完全一致（1.00） |
+| マルチプルスルファターゼ欠損症（超希少遺伝性疾患） | 5,159種の化合物をリパーポジングの可能性に基づき順位付け | 確信度の高い81種の候補を抽出。外部の専門家が有望な候補1種を個別に裏付け |
 
-バージョン2の改訂脚注において、著者らは主張の範囲を明示的に限定し、エンドツーエンドの自律的発見を示唆する表現を削除するとともに、いくつかの評価エンドポイントは臨床応用への橋渡し（トランスレーション）の証明ではなく代替指標（プロキシ）として機能するものであることを明確にした。[1]
+白血病の評価では、標準的な言語モデル（GPT-5.2）の方が妥当性（0.79対0.57）および開発可能性（0.58対0.40）においてRepurAgentよりも高いスコアを記録した。[1] 著者らは、標準モデルの上位提案の37%がすでに急性骨髄性白血病に使用されている既知の薬剤であったのに対し、RepurAgentでは7%であったことがその理由であると説明している。[1]
 
-## RepurAgentの出版状況、ライセンス、および未確認事項
+研究チームはGoogle Co-Scientistを外部から再実行できなかったため、公開されているCo-Scientistの単一の候補セットとRepurAgentを比較した。[1] 論文では、この比較からはシステム全体の優劣を判断することはできないと指摘している。[1] AUC-ROCは順位付けの正確さを0から1の尺度で測る指標である。論文によれば、手作業の解析では数週間を要していた専門家の順位付けを、RepurAgentは数分で再現したと報告されている。[1]
 
-2026年12月23日時点で、直接アクセスにより確認されたRepurAgentの主要な科学的記録はbioRxivプレプリント `10.64898/2026.04.20.719538`（バージョン1は2026年4月22日公開、バージョン2は2026年8月13日公開）であり、bioRxiv上ではCC-BY 4.0 国際ライセンスの下で公開されている。[1][2] 2026年12月23日の情報源確認においては査読付きのNature誌掲載論文やNatureのDOIは確認されなかったため、本項目はbioRxivプレプリントおよびリポジトリの記録のみに依拠している。[1][2][3]
+## 研究の限界と利益相反
 
-GitHubリポジトリを直接調査したところ、2026年12月23日時点でライセンス形態に相違が見られる。ローカルのシングルユーザー向けリポジトリ `pharmbio/repuragent` には **MITライセンス**（`Copyright (c) 2026 pharmb.io`）を適用する `LICENSE` ファイルが含まれているのに対し、付属のWebリポジトリ `pharmbio/repuragent-web` には `LICENSE` ファイルが含まれていない。[4][5][6] 独立した第三者によるベンチマークの再現、優先順位付けされた候補化合物の前向きウェットラボ検証や臨床検証、および査読状況については、調査した情報源において未確認のままである。[1][2]
+論文では、提案された薬剤の実験室での検証が最も重要な次のステップであると位置づけている。[1] 白血病の候補薬はまだ実験で検証されておらず、COVID-19の事例はすでに公開されていたデータを再解析したものである。[1]
+
+マルチプルスルファターゼ欠損症については、外部の専門家が81種の候補のうち1種を有望であると特定した。しかし、知的財産権上の制約から論文内ではその名称が伏せられている。[1] RepurAgentの提案はあくまで仮説であり、今後の検証が不可欠である。[1]
+
+論文の倫理申告において、著者らのうち2名（Jordi Carreras PuigvertおよびOla Spjuth）がスウェーデンの企業Pixl Bio ABの株式を保有していることを開示している。[1]
+
+## 研究者によるRepurAgentへのアクセスと実行方法
+
+ウプサラ大学は、シングルユーザー向けのローカル版RepurAgentをMITライセンスの下でGitHub上に公開しており、無料でダウンロードしてローカル環境で実行できるようになっている。[5][6] RepurAgentをローカルで実行するには、Docker Desktopを使用するか、Python 3.12以上およびCPSign予測モデル用のJavaランタイムを導入する必要があり、あわせてOpenAIのAPIキーも必要となる。[5]
+
+ローカル実行では、会話履歴、アップロードされたファイル、データベースがユーザーのコンピュータ上に直接保存され、ワークスペースはローカルマシン上でのみ提供される。[5] ウプサラ大学はまた、ローカルへのインストールが不要なブラウザ版をrepuragent.serve.scilifelab.seでホストしているが、新規アカウントの申請に対してはスタッフが手動で確認と承認を行っている。[1][5] 開発者は、GitHub上の別リポジトリであるpharmbio/repuragent-webにて、ホスト型Web版のソースコードを確認することができる。[1][5][7]
 
 ## よくある質問
 
-### RepurAgentはNature誌に掲載されましたか？
+### RepurAgentとは何ですか？
 
-2026年12月23日に確認された情報源では、査読付きのNature誌への掲載やNatureのDOIは確認されていません。検証済みの科学的記録は、bioRxivプレプリント 10.64898/2026.04.20.719538（バージョン1は2026年4月22日公開、バージョン2は2026年8月13日公開）のみで構成されています。 [1][2][3]
+RepurAgentは、科学者が既存薬の新たな医療用途を発見できるよう支援するためにウプサラ大学とREMEDi4ALLコンソーシアムが開発した、オープンソースのマルチエージェントAIシステムです。人間の監督の下で、6つの専門エージェントが計画立案、文献調査、安全性予測、データ解析、レポート作成を担当します。 [1][5][8]
 
-### RepurAgentのAML、COVID-19、またはMSDに関する知見は臨床治療を証明するものですか？
+### RepurAgentは新しい薬を発見しましたか？
 
-いいえ。急性骨髄性白血病（AML）、COVID-19の後ろ向きスクリーニング、および複数のスルファターゼ欠損症（MSD）に関して報告された結果は、著者らが報告した計算機的評価、後ろ向き評価、または専門家の裏付けを伴うプレプリント上の評価であり、臨床試験や確立された医療処置ではありません。 [1][2]
+いいえ。RepurAgentは候補薬の順位付けを行いましたが、その中に実際の治療薬となったものはまだありません。マルチプルスルファターゼ欠損症向けに5,159種の化合物を81種の候補に絞り込みましたが、論文では今後も実験室での検証が必要であると述べられています。 [1]
 
-### GitHub上のRepurAgentにはどのソフトウェアライセンスが適用されていますか？
+### RepurAgentは査読付き学術誌に掲載されていますか？
 
-ローカルのシングルユーザー向けリポジトリ pharmbio/repuragent はMITライセンス（Copyright 2026 pharmb.io）の下で配布されています。2026年12月23日時点で、付属のWebリポジトリ pharmbio/repuragent-web にはライセンスファイルが含まれていません。 [5][6]
+はい、査読付き学術誌であるnpj Digital Medicineが2026年12月17日にRepurAgentの研究論文を受理し、2026年12月23日に公開しました。著者らはそれ以前の2026年4月と8月に、2つのバージョンのプレプリントをbioRxivに投稿しています。 [1][3][4]
 
-### bioRxivのバージョン1とバージョン2にはどのような違いがありますか？
+### RepurAgentとGoogle Co-Scientistを比較するとどうなりますか？
 
-バージョン2（2026年8月13日公開）では、自律的発見に関する主張が限定され、一部のエンドポイントが代替指標（プロキシ）であることが明確化されたほか、非エージェンティックなベースラインおよびAMLに対する盲検化専門家評価が追加されました。また、報告数値がCOVID-19のAUC-ROCで最大0.98から0.99へ、MSDの優先候補数で82件から81件へと更新されました。 [1][2]
+急性骨髄性白血病の評価において、盲検下の専門家が新規かつ妥当と評価した候補の割合は、RepurAgentが18%であったのに対し、Google Co-Scientistは12.5%、GPT-5.2は3%でした。著者らは、公開されている単一の候補リストに基づいてCo-Scientistを評価したため、この比較だけではシステム全体の優劣は決定できないと注記しています。 [1]
+
+### RepurAgentは無料で利用できますか？
+
+ウプサラ大学はRepurAgentのローカル用ソースコードをMITライセンスの下で無料提供していますが、ローカル環境で利用する場合はユーザー自身のOpenAI APIキーを用意する必要があります。研究者はSciLifeLabでホストされているWeb版に申請することも可能で、こちらはスタッフが手動でアカウントを承認しています。 [5][6][7]
+
+### RepurAgentには人間の関与が必要ですか？
+
+はい、RepurAgentはすべてのタスクの開始時に人間による監督を必要とします。6つのAIエージェントが検索、予測、データ解析を実行する前に、科学者が明示的な実行計画を確認して承認しなければなりません。 [1][5]
 
 ## 引用できる文
 
-- RepurAgentはbioRxivプレプリント 10.64898/2026.04.20.719538（v1は2026年4月22日公開、v2は2026年8月13日公開）に記載されており、2026年12月23日時点で査読付きNature誌への掲載は確認されていない。 [1][2]
-- RepurAgentは、ヒューマン・イン・ザ・ループ（人間参加型）の監督下で、プランニングエージェント、スーパーバイザーエージェント、および4つの専門サブエージェント（リサーチ、予測、データ、レポート）を使用する。 [1][4]
-- 2026年12月23日時点で、ローカルリポジトリ pharmbio/repuragent はMITライセンスの下で提供されている一方、pharmbio/repuragent-web にはライセンスファイルが存在しない。 [5][6]
-- RepurAgentは、EU資金提供のREMEDi4ALLコンソーシアム（Horizon Europe助成金 101057442）のデータ、ツール、および11件の標準作業手順書（SOP）を活用している。 [1][4][7]
-- bioRxivのv2プレプリントにおいて、研究者らはCOVID-19の後ろ向きスクリーニングで最大0.99のAUC-ROC、および5,000化合物中81件のMSD優先候補を報告した（v1ではそれぞれ0.98および82件）。 [1][2]
-- 報告されたすべての疾患ケーススタディの結果は、著者報告によるプレプリント上の評価であり、確立された臨床治療ではない。 [1][2]
+- ウプサラ大学の研究者らは、2026年12月17日の受理を経て、2026年12月23日に査読付き学術誌npj Digital MedicineにてRepurAgentの研究論文を公開した。 [1]
+- RepurAgentは6つの専門AIエージェントを使用し、タスクを実行する前に人間の科学者が明示的な計画を承認することを必須としている。 [1][5]
+- 急性骨髄性白血病を対象とした盲検テストにおいて、新規かつ妥当と評価された候補の割合は、GPT-5.2の3%やGoogle Co-Scientistの12.5%に対し、RepurAgentでは18%であった。 [1]
+- 全体の妥当性（0.79対0.57）および開発可能性（0.58対0.40）ではGPT-5.2がRepurAgentを上回ったが、これは主にGPT-5.2が選んだ候補の37%が既知の白血病治療薬であった（RepurAgentは7%）ことによる。 [1]
+- COVID-19のレトロスペクティブ（後ろ向き）なスクリーニングデータにおいて、RepurAgentは事前設定ルールなしでAUC-ROC 0.987、事前設定ルールありで1.00の精度で専門家の化合物順位付けと一致した。 [1]
+- マルチプルスルファターゼ欠損症について、RepurAgentは5,159種の化合物を確信度の高い81種の候補に絞り込み、外部の専門家が有望な候補1種を裏付けたが、知的財産権上の理由からその名称は非公開とされている。 [1]
+- ウプサラ大学はRepurAgentのローカル用コードをMITライセンスの下で配布するとともに、手動承認制のWeb版をホストし、そのソースコードをGitHub上で公開している。 [5][6][7]
 
 ## 年表
 
-- 2026-04-22: bioRxivプレプリントのバージョン1（10.64898/2026.04.20.719538v1）が公開される。 [2]
-- 2026-08-13: 主張の限定と検証指標の改訂を含むbioRxivプレプリントのバージョン2（10.64898/2026.04.20.719538v2）が公開される。 [1]
+- 2026-04-22: ウプサラ大学の研究者らがRepurAgentのプレプリント第1版をbioRxivに投稿。 [4]
+- 2026-08-13: 著者らがRepurAgentのプレプリント第2版をbioRxivで公開。 [3]
+- 2026-12-13: パリで開催されたNeurIPS 2026のML4Moleculesワークショップにて、Dinh Long HuynhがRepurAgentを発表。 [2]
+- 2026-12-17: 査読付き学術誌npj Digital MedicineがRepurAgentの論文原稿を受理。 [1]
+- 2026-12-23: npj Digital Medicineが査読付きのRepurAgent論文をオンラインで公開（DOI: 10.1038/s41746-026-03749-1）。 [1]
 
 ## 出典
 
-1. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v2). bioRxiv. 公開 2026-08-13. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v2 (閲覧 2026-12-23; tier 2: academic or news)
-2. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v1). bioRxiv. 公開 2026-04-22. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v1 (閲覧 2026-12-23; tier 2: academic or news)
-3. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing. Pharmaceutical Bioinformatics Research Group (Uppsala University). 公開 2026-04-20. https://pharmb.io/publication/2026-repuragent/ (閲覧 2026-12-23; tier 3: official site)
-4. GitHub - pharmbio/repuragent: Multi-agentic AI system for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent (閲覧 2026-12-23; tier 3: official site)
-5. LICENSE - pharmbio/repuragent. GitHub (pharmbio). https://raw.githubusercontent.com/pharmbio/repuragent/main/LICENSE (閲覧 2026-12-23; tier 3: official site)
-6. GitHub - pharmbio/repuragent-web: AI Agent for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent-web (閲覧 2026-12-23; tier 3: official site)
-7. The European platform for drug repurposing - REMEDi4ALL. REMEDi4ALL. https://remedi4all.org/ (閲覧 2026-12-23; tier 2: academic or news)
-8. SciLifeLab. Science for Life Laboratory (SciLifeLab). https://www.scilifelab.se/ (閲覧 2026-12-23; tier 2: academic or news)
+1. Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing. npj Digital Medicine. 公開 2026-12-23. https://www.nature.com/articles/s41746-026-03749-1 (閲覧 2026-12-29; tier 2: academic or news)
+2. RepurAgent presented at NeurIPS 2026 in Paris. Uppsala University. 公開 2026-12-13. https://pharmb.io/news/2026-12-13-repuragent-neurips-2026/ (閲覧 2026-12-29; tier 3: official site)
+3. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v2). bioRxiv. 公開 2026-08-13. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v2 (閲覧 2026-12-29; tier 2: academic or news)
+4. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v1). bioRxiv. 公開 2026-04-22. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v1 (閲覧 2026-12-29; tier 2: academic or news)
+5. GitHub - pharmbio/repuragent: Multi-agentic AI system for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent (閲覧 2026-12-29; tier 3: official site)
+6. LICENSE - pharmbio/repuragent. GitHub (pharmbio). https://raw.githubusercontent.com/pharmbio/repuragent/main/LICENSE (閲覧 2026-12-29; tier 3: official site)
+7. GitHub - pharmbio/repuragent-web: AI Agent for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent-web (閲覧 2026-12-29; tier 3: official site)
+8. The European platform for drug repurposing - REMEDi4ALL. REMEDi4ALL. https://remedi4all.org/ (閲覧 2026-12-29; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "RepurAgent." 版 43560b9b, 2026-12-23. https://mimirwiki.com/ja/wiki/repuragent
+Mimirwiki. "RepurAgent." 版 85c4684a, 2026-12-29. https://mimirwiki.com/ja/wiki/repuragent
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/repuragent](https://mimirwiki.com/ja/wiki/repuragent)

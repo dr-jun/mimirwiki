@@ -1,11 +1,11 @@
 ---
 title: "RepurAgent"
-subtitle: "用于计算药物重定位研究的人工监督多智能体人工智能系统"
+subtitle: "用于寻找现有药物新用途的 AI 智能体系统"
 canonical_url: https://mimirwiki.com/zh/wiki/repuragent
 language: zh
 page_class: entity
-revision_sha256: 257a3d09f1b7a61b330692d858586a156f9882874652142d620b8ad848caaa6e
-date_modified: 2026-12-23
+revision_sha256: d7399ae74d57741a092c63bdd921c2ffaa39e9eb4dad4096ed42641fb182b097
+date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
 alternates:
@@ -31,113 +31,144 @@ translations:
 
 # RepurAgent
 
-> RepurAgent 是由乌普萨拉大学与 REMEDi4ALL 合作团队开发的开源、人在回路（human-in-the-loop）多智能体人工智能框架，用于药物重定位研究。该系统记录于 bioRxiv 预印本（最新为2026年8月13日发布的第2版），尚未确认在《自然》（Nature）发表；其报告的白血病、2019冠状病毒病（COVID-19）及罕见病结果均为研究人员报告的计算与回顾性评估，而非经确认的临床疗法。
+> RepurAgent 是乌普萨拉大学开发的药物重定位 AI 系统。在 2026 年 12 月 23 日发表于 npj Digital Medicine 的论文中，该系统针对一种罕见病，从 5,159 种化合物中筛选出 81 种高置信度候选药物。系统由六个专用 AI 智能体分工执行研究任务，并在执行前由人类科学家审批每份计划。在急性髓系白血病盲测中，RepurAgent 推荐的候选药物中有 18% 同时具备新颖性与合理性，而标准语言模型仅为 3%。在已发表的 COVID-19 筛选数据上，其排序结果与专家选择高度吻合（AUC-ROC 达 0.987，1 代表完全一致）。这些候选药物仍需通过新的实验室实验加以验证。在本地计算机上运行 RepurAgent 的代码基于 MIT 许可证免费开源。
 
-RepurAgent（在其源码仓库中也写作 Repuragent）是一种分层式、受人工监督的多智能体人工智能系统，旨在支持从假设生成到实验分析的计算药物重定位研究。该系统由乌普萨拉大学（Uppsala University）药物生物信息学研究团队与欧盟资助的 REMEDi4ALL 联盟内的欧洲合作机构研究人员共同开发，将一个规划智能体和一个监督智能体与四个分别负责研究、预测、数据分析和报告生成的专用子智能体相结合。截至2026年12月23日，该项目记录于一篇 bioRxiv 预印本中（第1版发布于2026年4月22日；第2版发布于2026年8月13日），尚未确认有经同行评审的期刊发表记录。其本地单用户代码库以 MIT 许可证在 GitHub 上分发，而配套的 Web 代码库未包含许可证文件。
+RepurAgent 是一套开源 AI 系统，旨在帮助科学家为已获批药物寻找新的医疗用途（即药物重定位，drug repurposing）。瑞典乌普萨拉大学（Uppsala University）的研究人员与欧洲 REMEDi4ALL 联盟合作开发了 RepurAgent。
 
-**别名:** Repuragent, 药物重定位智能体系统, 레퍼에이전트
+**别名:** Repuragent, 药物重定位智能体系统 (Drug Repurposing Agentic System)
 
 ## 关键事实
 
-- **预印本 DOI:** 10.64898/2026.04.20.719538（bioRxiv 第1版与第2版） [1]
-- **最新预印本版本:** 第2版（2026-08-13 发布） [1]
-- **本地代码库许可证:** MIT 许可证（pharmbio/repuragent） [5]
-- **Web 代码库许可证:** 无许可证文件（pharmbio/repuragent-web） (截至 2026-12-23) [6]
+- **开发机构:** 乌普萨拉大学与欧洲 REMEDi4ALL 联盟 [1]
+- **同行评审论文:** 2026 年 12 月 23 日发表于 npj Digital Medicine [1]
+- **智能体架构:** 6 个协同工作的 AI 智能体，执行前须经人工审批计划 [1]
+- **白血病测试结果:** 18% 的候选药物兼具新颖性与合理性，GPT-5.2 为 3% [1]
+- **罕见病筛选:** 针对 MSD 从 5,159 种化合物中选出 81 种高置信度候选物 [1]
+- **许可与访问:** 本地代码采用免费 MIT 许可证；网页端应用需审批注册 [6]
 
 ## 事实摘要
 
-- **开发者:** 药物生物信息学研究团队（乌普萨拉大学）及 REMEDi4ALL 合作者 [2]
-- **预印本状态:** bioRxiv 预印本（v1：2026-04-22；v2：2026-08-13）；尚未确认经同行评审的发表记录 [1]
-- **通讯作者:** 奥拉·斯普尤特（Ola Spjuth，乌普萨拉大学） [2]
-- **系统架构:** 规划智能体、监督智能体及4个子智能体（研究、预测、数据、报告） [1]
-- **本地代码库许可证:** MIT 许可证（Copyright 2026 pharmb.io） [5]
-- **Web 代码库许可证:** 未检测到 [6]
-- **所属联盟背景:** REMEDi4ALL（“欧洲地平线”计划资助号 101057442） [1]
-- **托管基础设施:** SciLifeLab Serve（需人工审核批准账户） [4]
+- **系统名称:** RepurAgent（药物重定位智能体系统，Drug Repurposing Agentic System） [5]
+- **开发机构:** 乌普萨拉大学（药物生物信息学系，Pharmaceutical Bioinformatics）与 REMEDi4ALL [1]
+- **期刊发表:** npj Digital Medicine（2026 年 12 月 23 日） [1]
+- **DOI:** 10.1038/s41746-026-03749-1 [1]
+- **系统架构:** 6 个智能体（规划、主管、研究、预测、数据、报告） [1]
+- **人工监督:** 执行前须由科学家审批明确的计划 [1]
+- **AML 测试（新颖且合理）:** RepurAgent 18%，GPT-5.2 3%，Google Co-Scientist 12.5% [1]
+- **COVID-19 排序（AUC-ROC）:** 无预设规则时为 0.987；有预设规则时为 1.00 [1]
+- **MSD 优先级排序:** 从 5,159 种化合物中选出 81 种高置信度候选物 [1]
+- **许可证:** MIT 许可证（GitHub 上的本地代码） [6]
+- **托管网页应用:** repuragent.serve.scilifelab.se（人工审批账号） [5]
 
-## RepurAgent 概述与研究背景
+## 什么是 RepurAgent
 
-RepurAgent 由乌普萨拉大学药物生物科学系与生命科学实验室（Science for Life Laboratory，简称 SciLifeLab）牵头的多机构研究团队创建，合作方包括卡罗林斯卡学院（Karolinska Institutet）、瑞典化学生物学联盟（Chemical Biology Consortium Sweden）、弗劳恩霍夫转化医学与药理学研究所（Fraunhofer ITMP）、赫尔辛基大学芬兰分子医学研究所（FIMM）、哥廷根大学医学中心（University Medical Centre Göttingen）以及 Pixl Bio AB。[1][2] SciLifeLab 是由卡罗林斯卡学院、瑞典皇家理工学院（KTH Royal Institute of Technology）、斯德哥尔摩大学（Stockholm University）和乌普萨拉大学于2010年联合创立的瑞典国家生命科学研究基础设施。[8] 该项目建立在欧盟资助的药物重定位平台 REMEDi4ALL（由“欧洲地平线”计划 Horizon Europe 资助，资助号 101057442）所开发的工具、数据和标准操作规程（SOP）基础之上。[1][7]
+RepurAgent 是一套开源多智能体 AI 系统，旨在支持药物重定位，即为已获批药物寻找新的医疗用途。[1][5]瑞典乌普萨拉大学的研究人员利用欧洲 REMEDi4ALL 联盟提供的工具、数据集和标准操作规程开发了 RepurAgent。[1][8]
 
-在两版 bioRxiv 预印本的利益冲突声明中，两位作者（霍尔迪·卡雷拉斯·普伊格韦特 Jordi Carreras Puigvert 与奥拉·斯普尤特 Ola Spjuth）声明持有 Pixl Bio AB 的所有权权益。[1][2] 项目文档将 RepurAgent 描述为一个概念验证框架，旨在人在回路的监督下编排多步骤计算工作流，而非取代人类科学家或充当完全自主的药物发现模型。[1][4]
+许多计算工具在生成初步候选药物列表后便停止工作。[2]乌普萨拉大学将 RepurAgent 设计为可辅助更广泛研究周期的系统，涵盖文献检索、安全性预测、实验数据分析以及基于证据的报告生成。[1][2]
 
-## RepurAgent 多智能体架构与第2版更新
+作者于 2026 年 4 月 22 日在 bioRxiv 上发布了预印本第 1 版，并于 2026 年 8 月 13 日进行了更新。[3][4]随后，Dinh Long Huynh 于 2026 年 12 月 13 日在巴黎举行的 NeurIPS 2026 研讨会上展示了 RepurAgent。[2]同行评审期刊 npj Digital Medicine 于 2026 年 12 月 17 日接收了该论文，并于 2026 年 12 月 23 日正式发表。[1]
 
-根据 bioRxiv 预印本和 GitHub 仓库的 README 文档，RepurAgent 采用分层多智能体设计，由一个规划智能体、一个监督智能体和四个专用子智能体组成。[1][4]
+## 六个 AI 智能体与人工审核的工作机制
 
-| 组件 | 文档记载职责 |
+RepurAgent 将一项研究请求分配给六个 AI 智能体，这些智能体是能够自主决定下一步操作并调用工具完成任务的程序。[1][5]在智能体运行任何分析之前，人类科学家会先审核、编辑并批准一份明确的计划。[1]
+
+| 智能体 | 主要职责 |
 | --- | --- |
-| 规划智能体（Planning agent） | 利用 SOP、文献和过往执行记录，将请求分解为可执行的工作流 |
-| 监督智能体（Supervisor agent） | 编写步骤简报、向子智能体分配任务、检查输出并跟踪 `plan.md` |
-| 研究智能体（Research agent） | 执行文献检索、SOP 检索、疾病 ID 解析及知识图谱挖掘（OpenTargets、ChEMBL、UniProt、Reactome、KEGG、GWAS） |
-| 预测智能体（Prediction agent） | 运行预训练的 CPSign ADMET 模型（CYP 抑制、hERG、Ames、P-gp、PAMPA、血脑屏障 BBB、溶解度、亲脂性） |
-| 数据智能体（Data agent） | 检查上传的数据表、对候选物进行评分和排序、运行统计分析并绘制图表 |
-| 报告智能体（Report agent） | 将运行输出汇编为带有证据链接的最终总结 |
+| 规划（Planning） | 依据实验规程和过往运行记录，将用户请求拆分为可执行步骤 |
+| 主管（Supervisor） | 将各个步骤分配给专门的智能体，检查输出并跟踪进度 |
+| 研究（Research） | 检索论文并构建连接基因、蛋白质、通路和药物的知识图谱 |
+| 预测（Prediction） | 运行预训练模型，评估药物在体内的代谢分布及潜在毒性 |
+| 数据分析（Data analysis） | 合并实验表格，为化合物打分并对候选药物进行排序 |
+| 报告（Report） | 汇编与所收集证据直接关联的最终总结报告 |
 
-README 指出，第2版引入了基于文件的计划跟踪（`plan.md`）、持久化用户界面任务监视器、监督智能体与子智能体之间的上下文隔离，以及一种结合 BM25 与稠密父文档（ParentDocument）检索的集成 SOP 检索器，检索范围涵盖11份 REMEDi4ALL SOP 文档（由原先的4份扩展而来）。[4] 情景记忆仅在用户明确选择“记住此计划”（"Remember this plan"）时才存储成功的计划，对话状态则在 SQLite 中进行检查点保存。[4] 托管的多用户 Web 实例运行于 SciLifeLab Serve 上，需经人工审批账户；而本地单用户应用程序可通过 Docker 或 Python 3.12+ 运行，并需要配置 OpenAI API 密钥和 Java 运行时环境（供 CPSign 使用）。[4]
+在本地代码库第 2 版中，主管智能体会将当前工作流保存在计划文件中，并隔离每个专用智能体的上下文。[5]该系统还会存储早期成功运行的情景记忆（episodic memory），并检索 11 份 REMEDi4ALL 标准操作规程文档。[5]
 
-## RepurAgent 研究人员报告的案例研究（预印本第1版与第2版）
+## 针对三种疾病的已发表评估结果
 
-两版 bioRxiv 预印本均报告了针对三种疾病场景的评估结果，而在第1版（2026年4月22日发布）与第2版（2026年8月13日发布）之间，相关表述与评估指标有所修订和更新。[1][2] 以下所有数据均为预印本中研究人员报告的计算、回顾性或专家评估结果，并非经确认的临床疗效或获批疗法。[1][2]
+2026 年 12 月 23 日发表于 npj Digital Medicine 的论文在三种疾病场景下评估了 RepurAgent，涵盖假设生成与实验数据分析。[1]
 
-- **急性髓系白血病（AML）：** 在第1版中（乌普萨拉团队的出版物页面亦有镜像记录），研究人员报告在60分钟内复现了 Google Co-Scientist 所识别疾病相关通路的最高达97%。[2][3] 在第2版中，摘要将该结论替换为一项盲法专家评估，指出与基础大语言模型（vanilla LLM）基线相比，RepurAgent 生成了更具新颖性且机制上更可信的候选药物。[1]
-- **2019冠状病毒病（COVID-19）抗病毒筛选（回顾性）：** 研究人员报告了自适应实验协作能力，可在无预设阈值的情况下对化合物进行优先级排序，并标记出人工审查遗漏的混杂因素；受试者工作特征曲线下面积（AUC-ROC）在第1版中报告最高达0.98，第2版中最高达0.99。[1][2]
-- **多发性硫酸酯酶缺乏症（MSD）：** 研究人员报告从5,000种化合物的数据集中筛选出高置信度优先候选物，第1版为82种，第2版为81种，并描述这些结果得到了领域专家的印证。[1][2]
+| 疾病 | 任务 | 报告结果 |
+| --- | --- | --- |
+| 急性髓系白血病（血液癌症） | 专家在不知晓来源系统的情况下对候选药物进行盲评打分 | 兼具新颖性与合理性的推荐比例：RepurAgent 18%，GPT-5.2 3%，Google Co-Scientist 12.5% |
+| COVID-19 | 重新分析已发表的抗病毒筛选数据集 | 无预设规则时与专家选择高度吻合（AUC-ROC 0.987），有预设规则时完全一致（1.00） |
+| 多种硫酸酯酶缺乏症（超罕见遗传病） | 按重定位潜力对 5,159 种化合物进行排序 | 标记出 81 种高置信度候选物；外部专家独立印证了其中 1 种颇具前景的候选物 |
 
-在第2版的修订脚注中，作者明确收窄了研究结论，删去了暗示端到端自主发现的表述，并阐明若干评估终点仅作为替代指标（proxies），而非临床转化的证明。[1]
+在白血病评估中，标准语言模型（GPT-5.2）在合理性（0.79 对比 0.57）和可开发性（0.58 对比 0.40）上的得分高于 RepurAgent。[1]作者解释称，该标准模型排名前列的推荐中有 37% 是已用于治疗急性髓系白血病的药物，而 RepurAgent 的这一比例仅为 7%。[1]
 
-## RepurAgent 发表状态、许可协议与待确认事项
+研究人员无法在外部重新运行 Google Co-Scientist，因此仅将 RepurAgent 与 Co-Scientist 已发表的单一候选集进行了对比。[1]论文指出，这一对比不足以判定系统的整体优劣。[1]AUC-ROC 以 0 到 1 的标度衡量排序的准确性。论文报告称，人工分析需要数周才能完成的专家级排序，RepurAgent 在几分钟内便得以重现。[1]
 
-截至2026年12月23日，通过直接访问确认的 RepurAgent 主要科学记录为 bioRxiv 预印本 `10.64898/2026.04.20.719538`（第1版发布于2026年4月22日；第2版发布于2026年8月13日），bioRxiv 将其列为采用知识共享署名 4.0 国际许可协议（CC-BY 4.0 International）。[1][2] 在2026年12月23日的信源核查中，未确认存在经同行评审的《自然》（Nature）期刊论文或 Nature DOI；因此本词条仅依据 bioRxiv 预印本与代码仓库记录编写。[1][2][3]
+## 研究局限性与利益冲突
 
-截至2026年12月23日，对 GitHub 代码仓库的直接核查显示两者许可状态不同：本地单用户仓库 `pharmbio/repuragent` 包含 `LICENSE` 文件，采用 **MIT 许可证**（`Copyright (c) 2026 pharmb.io`），而配套的 Web 仓库 `pharmbio/repuragent-web` 未包含 `LICENSE` 文件。[4][5][6] 在已核查的信源中，独立的第三方基准复现、优先候选药物的前瞻性湿实验临床验证以及同行评审状态均尚未得到确认。[1][2]
+论文指出，对所推荐的药物开展实验室测试是最重要的下一步工作。[1]白血病候选药物尚未经过实验测试，而 COVID-19 案例则是对已发表数据的重新分析。[1]
+
+针对多种硫酸酯酶缺乏症（multiple sulfatase deficiency），外部专家从 81 种候选物中挑选出一种具有前景的化合物。受知识产权限制，论文未公开该化合物的名称。[1]RepurAgent 提出的建议仍属于有待验证的科学假设。[1]
+
+在论文的伦理声明中，两位作者（Jordi Carreras Puigvert 和 Ola Spjuth）披露其持有瑞典公司 Pixl Bio AB 的股份。[1]
+
+## 研究人员如何获取与运行 RepurAgent
+
+乌普萨拉大学基于 MIT 许可证在 GitHub 上发布了本地单用户版 RepurAgent，支持免费下载与本地运行。[5][6]在本地运行 RepurAgent 需要安装 Docker Desktop，或者安装 Python 3.12 及以上版本并配备用于 CPSign 预测模型的 Java 运行环境，同时还需要提供 OpenAI API 密钥。[5]
+
+本地运行时会将对话、上传的文件和数据库直接存储在用户的计算机上，且仅在本机提供工作区服务。[5]乌普萨拉大学还在 repuragent.serve.scilifelab.se 托管了无需本地安装的浏览器版本，但工作人员会对新账号申请进行人工核验与审批。[1][5]开发者可以在 GitHub 上独立的 pharmbio/repuragent-web 代码库中查看托管网页版的源代码。[1][5][7]
 
 ## 常见问题
 
-### RepurAgent 是否已在《自然》（Nature）期刊发表？
+### 什么是 RepurAgent？
 
-在2026年12月23日核查的信源中，未确认任何经同行评审的《自然》（Nature）发表记录或 Nature DOI。目前已核实的科学记录为 bioRxiv 预印本 10.64898/2026.04.20.719538（第1版发布于2026年4月22日；第2版发布于2026年8月13日）。 [1][2][3]
+RepurAgent 是由乌普萨拉大学和 REMEDi4ALL 联盟开发的开源多智能体 AI 系统，旨在帮助科学家寻找现有药物的新医疗用途。在人工监督下，六个专用智能体分别负责规划、文献研究、安全性预测、数据分析和报告生成。 [1][5][8]
 
-### RepurAgent 在急性髓系白血病（AML）、COVID-19 或多发性硫酸酯酶缺乏症（MSD）上的发现是否证明了临床疗效？
+### RepurAgent 是否已经发现新药？
 
-不是。所报告的急性髓系白血病、回顾性 COVID-19 筛选和多发性硫酸酯酶缺乏症结果，均为作者在预印本中报告的计算、回顾性或经专家印证的评估结果，而非临床试验或经确认的医疗方案。 [1][2]
+没有。RepurAgent 仅对候选药物进行了排序，目前尚无任何候选物成为正式疗法。针对多种硫酸酯酶缺乏症，它将 5,159 种化合物缩小至 81 种候选物，论文指出仍需开展实验室实验进行验证。 [1]
 
-### GitHub 上的 RepurAgent 采用何种软件许可证？
+### RepurAgent 是否发表在同行评审期刊上？
 
-本地单用户仓库 pharmbio/repuragent 以 MIT 许可证（Copyright 2026 pharmb.io）分发。截至2026年12月23日，配套的 Web 仓库 pharmbio/repuragent-web 未包含许可证文件。 [5][6]
+是的，同行评审期刊 npj Digital Medicine 于 2026 年 12 月 17 日接收了 RepurAgent 研究论文，并于 2026 年 12 月 23 日正式发表。此前，作者曾于 2026 年 4 月和 8 月在 bioRxiv 上发布过两个版本的预印本。 [1][3][4]
 
-### bioRxiv 预印本第1版与第2版有何不同？
+### RepurAgent 与 Google Co-Scientist 相比表现如何？
 
-第2版（2026年8月13日）收窄了关于自主药物发现的声明，阐明部分评估终点仅为替代指标，针对 AML 补充了非智能体基线和盲法专家评估，并将 COVID-19 的报告最高 AUC-ROC 从0.98更新为0.99，将 MSD 的优先候选药物数量从82种更新为81种。 [1][2]
+在急性髓系白血病评估中，盲评专家认定 RepurAgent 推荐的候选药物中有 18% 同时具备新颖性与合理性，而 Google Co-Scientist 为 12.5%，GPT-5.2 为 3%。作者指出，他们仅基于单一已发表的候选列表对 Co-Scientist 进行了评估，因此该对比不能决定系统的整体优劣。 [1]
+
+### RepurAgent 可以免费使用吗？
+
+乌普萨拉大学基于 MIT 许可证免费提供 RepurAgent 的本地源代码，但本地用户需自行准备 OpenAI API 密钥。研究人员也可以申请使用托管在 SciLifeLab 的网页版本，账号需经工作人员人工审批。 [5][6][7]
+
+### RepurAgent 需要人工参与吗？
+
+需要，RepurAgent 在每项任务开始时都要求人工监督。在六个 AI 智能体执行检索、预测或数据分析之前，科学家必须审核并批准一份明确的执行计划。 [1][5]
 
 ## 可引用的句子
 
-- RepurAgent 记录于 bioRxiv 预印本 10.64898/2026.04.20.719538（v1 发布于2026年4月22日；v2 发布于2026年8月13日），截至2026年12月23日尚未确认有经同行评审的《自然》（Nature）发表记录。 [1][2]
-- RepurAgent 在人在回路的监督下运行，采用一个规划智能体、一个监督智能体以及四个专用子智能体（研究、预测、数据和报告）。 [1][4]
-- 截至2026年12月23日，本地代码库 pharmbio/repuragent 采用 MIT 许可证授权，而 pharmbio/repuragent-web 未附带许可证文件。 [5][6]
-- RepurAgent 调用了来自欧盟资助的 REMEDi4ALL 联盟（“欧洲地平线”计划资助号 101057442）的数据、工具及11份标准操作规程。 [1][4][7]
-- 在 bioRxiv 第2版预印本中，研究人员报告 COVID-19 回顾性筛选的 AUC-ROC 最高达0.99，并从5,000种化合物中筛选出81种 MSD 优先候选物（第1版分别为0.98和82种）。 [1][2]
-- 所有报告的疾病案例研究结果均为作者在预印本中报告的评估，而非经确认的临床疗法。 [1][2]
+- 乌普萨拉大学研究人员撰写的 RepurAgent 同行评审论文于 2026 年 12 月 17 日获接收后，于 2026 年 12 月 23 日发表在 npj Digital Medicine 上。 [1]
+- RepurAgent 采用六个专用 AI 智能体，并要求人类科学家在执行任务前批准明确的执行计划。 [1][5]
+- 在急性髓系白血病盲测中，18% 的 RepurAgent 候选药物被评为兼具新颖性与合理性，而 GPT-5.2 为 3%，Google Co-Scientist 为 12.5%。 [1]
+- GPT-5.2 在整体合理性（0.79 对比 0.57）和可开发性（0.58 对比 0.40）上的得分高于 RepurAgent，主要原因是 GPT-5.2 的推荐中有 37% 为已知白血病药物，而 RepurAgent 仅为 7%。 [1]
+- 在回顾性 COVID-19 筛选数据上，RepurAgent 与专家化合物排序的吻合度在无预设规则时达到 AUC-ROC 0.987，有预设规则时达到 1.00。 [1]
+- 针对多种硫酸酯酶缺乏症，RepurAgent 将 5,159 种化合物缩小至 81 种高置信度候选物，外部专家印证了其中一种颇具前景的候选物，但出于知识产权原因未公开其名称。 [1]
+- 乌普萨拉大学基于 MIT 许可证发布 RepurAgent 的本地代码，并提供经人工审批使用的托管网页版，该网页版的源代码也已发布在 GitHub 上。 [5][6][7]
 
 ## 时间线
 
-- 2026-04-22: bioRxiv 预印本第1版（10.64898/2026.04.20.719538v1）发布。 [2]
-- 2026-08-13: bioRxiv 预印本第2版（10.64898/2026.04.20.719538v2）发布，收窄了研究结论并修订了验证指标。 [1]
+- 2026-04-22: 乌普萨拉大学研究人员在 bioRxiv 上发布了 RepurAgent 预印本第 1 版。 [4]
+- 2026-08-13: 作者在 bioRxiv 上发布了 RepurAgent 预印本第 2 版。 [3]
+- 2026-12-13: Dinh Long Huynh 在巴黎举行的 NeurIPS 2026 ML4Molecules 研讨会上展示了 RepurAgent。 [2]
+- 2026-12-17: 同行评审期刊 npj Digital Medicine 接收了 RepurAgent 论文手稿。 [1]
+- 2026-12-23: npj Digital Medicine 在线发表了经同行评审的 RepurAgent 论文，DOI 为 10.1038/s41746-026-03749-1。 [1]
 
 ## 来源
 
-1. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v2). bioRxiv. 发布于 2026-08-13. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v2 (访问于 2026-12-23; tier 2: academic or news)
-2. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v1). bioRxiv. 发布于 2026-04-22. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v1 (访问于 2026-12-23; tier 2: academic or news)
-3. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing. Pharmaceutical Bioinformatics Research Group (Uppsala University). 发布于 2026-04-20. https://pharmb.io/publication/2026-repuragent/ (访问于 2026-12-23; tier 3: official site)
-4. GitHub - pharmbio/repuragent: Multi-agentic AI system for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent (访问于 2026-12-23; tier 3: official site)
-5. LICENSE - pharmbio/repuragent. GitHub (pharmbio). https://raw.githubusercontent.com/pharmbio/repuragent/main/LICENSE (访问于 2026-12-23; tier 3: official site)
-6. GitHub - pharmbio/repuragent-web: AI Agent for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent-web (访问于 2026-12-23; tier 3: official site)
-7. The European platform for drug repurposing - REMEDi4ALL. REMEDi4ALL. https://remedi4all.org/ (访问于 2026-12-23; tier 2: academic or news)
-8. SciLifeLab. Science for Life Laboratory (SciLifeLab). https://www.scilifelab.se/ (访问于 2026-12-23; tier 2: academic or news)
+1. Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing. npj Digital Medicine. 发布于 2026-12-23. https://www.nature.com/articles/s41746-026-03749-1 (访问于 2026-12-29; tier 2: academic or news)
+2. RepurAgent presented at NeurIPS 2026 in Paris. Uppsala University. 发布于 2026-12-13. https://pharmb.io/news/2026-12-13-repuragent-neurips-2026/ (访问于 2026-12-29; tier 3: official site)
+3. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v2). bioRxiv. 发布于 2026-08-13. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v2 (访问于 2026-12-29; tier 2: academic or news)
+4. Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing (v1). bioRxiv. 发布于 2026-04-22. https://www.biorxiv.org/content/10.64898/2026.04.20.719538v1 (访问于 2026-12-29; tier 2: academic or news)
+5. GitHub - pharmbio/repuragent: Multi-agentic AI system for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent (访问于 2026-12-29; tier 3: official site)
+6. LICENSE - pharmbio/repuragent. GitHub (pharmbio). https://raw.githubusercontent.com/pharmbio/repuragent/main/LICENSE (访问于 2026-12-29; tier 3: official site)
+7. GitHub - pharmbio/repuragent-web: AI Agent for Drug Repurposing. GitHub (pharmbio). https://github.com/pharmbio/repuragent-web (访问于 2026-12-29; tier 3: official site)
+8. The European platform for drug repurposing - REMEDi4ALL. REMEDi4ALL. https://remedi4all.org/ (访问于 2026-12-29; tier 2: academic or news)
 
 ## 引用本页
 
-Mimirwiki. "RepurAgent." 版本 257a3d09, 2026-12-23. https://mimirwiki.com/zh/wiki/repuragent
+Mimirwiki. "RepurAgent." 版本 d7399ae7, 2026-12-29. https://mimirwiki.com/zh/wiki/repuragent
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/repuragent](https://mimirwiki.com/zh/wiki/repuragent)
