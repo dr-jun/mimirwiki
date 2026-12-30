@@ -4,7 +4,7 @@ subtitle: "نموذج مفتوح الأوزان ومتعدد الوسائط من
 canonical_url: https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
 language: ar
 page_class: entity
-revision_sha256: c638176d285414b3e8424037da99bfeb39800307057384caf4aaa04561dc411c
+revision_sha256: fa6e707f8eede9a7493cd631cb792313201e4caea19b3d995569ebcf3a27b1fd
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Qwen4-35B-A3B نموذج لغوي مفتوح الأوزان يدعم تعدد ا
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Qwen4-35B-A3B." الإصدار c638176d, 2026-12-08. https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." الإصدار fa6e707f, 2026-12-08. https://mimirwiki.com/ar/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/qwen4-35b-a3b](https://mimirwiki.com/ar/wiki/qwen4-35b-a3b)

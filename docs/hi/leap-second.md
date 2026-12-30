@@ -4,7 +4,7 @@ subtitle: "विश्व समय का अतिरिक्त सेक�
 canonical_url: https://mimirwiki.com/hi/wiki/leap-second
 language: hi
 page_class: concept
-revision_sha256: b7822fc58cd5b3196c14733127450c421a2bdd5d39b86f3ef841fd47d5a478c7
+revision_sha256: 48e04433ee71001c7592ba0a58700370cddc97894237a12360b2eeb8f4f85c50
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ CGPM प्रस्ताव 5 में निरंतर वैश्वि�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "लीप सेकंड." संस्करण b7822fc5, 2026-12-29. https://mimirwiki.com/hi/wiki/leap-second
+Mimirwiki. "लीप सेकंड." संस्करण 48e04433, 2026-12-29. https://mimirwiki.com/hi/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/leap-second](https://mimirwiki.com/hi/wiki/leap-second)

@@ -4,7 +4,7 @@ subtitle: "世界の標準時に挿入されてきた追加の1秒と、2027年5
 canonical_url: https://mimirwiki.com/ja/wiki/leap-second
 language: ja
 page_class: concept
-revision_sha256: c1cbe7fe2897f1053663c3ce3e511fca58b3fd20b343966ec18e2deb31b8ea35
+revision_sha256: 79387ca1c5ba093509e81a063486704ef868bb4a2c4c6a6b081b21103377f34e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ CGPM決議5では、連続的な世界時系へ移行する主な理由として
 
 ## このページを引用する
 
-Mimirwiki. "うるう秒." 版 c1cbe7fe, 2026-12-29. https://mimirwiki.com/ja/wiki/leap-second
+Mimirwiki. "うるう秒." 版 79387ca1, 2026-12-29. https://mimirwiki.com/ja/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/leap-second](https://mimirwiki.com/ja/wiki/leap-second)

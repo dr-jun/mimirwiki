@@ -4,7 +4,7 @@ subtitle: "由意大利航天局主导并与NASA合作用于月球基地架构�
 canonical_url: https://mimirwiki.com/zh/wiki/lunar-multi-purpose-habitation-module
 language: zh
 page_class: entity
-revision_sha256: b884086ade3f60a843f04276c9164f7e389d99e569de20baa503bdae3b430118
+revision_sha256: b8f5d4a3ac3d2059e9ef6f9cd8c33c2d13dbad904878cc0d3ad956a13a2b65d2
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ MPH规划为增压月面居住舱，在NASA分阶段月球基地架构内为航�
 
 ## 引用本页
 
-Mimirwiki. "多功能居住舱 (MPH)." 版本 b884086a, 2026-12-14. https://mimirwiki.com/zh/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "多功能居住舱 (MPH)." 版本 b8f5d4a3, 2026-12-14. https://mimirwiki.com/zh/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/zh/wiki/lunar-multi-purpose-habitation-module)

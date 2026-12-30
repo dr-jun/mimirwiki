@@ -4,7 +4,7 @@ subtitle: "Modèle vocal en temps réel d'OpenAI doté d'une vidéo full-duplex 
 canonical_url: https://mimirwiki.com/fr/wiki/gpt-live-1-2
 language: fr
 page_class: entity
-revision_sha256: 5c20824ae34c381a21587c5482ffe3ba9ad771be8ee7cb22ca92a3be13ff45c0
+revision_sha256: 349312e3f8be1c1839eef92d0b881264c25dcbc163edf74abd52a146d75ef61c
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ Avec la délégation au modèle dorsal désactivée, le modèle frontal autonome
 
 ## Citer cette page
 
-Mimirwiki. "GPT-Live-1.2." Version 5c20824a, 2026-12-19. https://mimirwiki.com/fr/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." Version 349312e3, 2026-12-19. https://mimirwiki.com/fr/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/gpt-live-1-2](https://mimirwiki.com/fr/wiki/gpt-live-1-2)

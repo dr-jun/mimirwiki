@@ -4,7 +4,7 @@ subtitle: "الساعة الذرية التي قد تعيد تعريف الثا�
 canonical_url: https://mimirwiki.com/ar/wiki/zero-dead-time-optical-lattice-clock
 language: ar
 page_class: concept
-revision_sha256: 1d2210145c5f402a6dfbfdb156a731d564361855627e7f19ef91117b5ff8500c
+revision_sha256: fe73c2a10bd84860ac9b9817de84b1726580562be193d8c5f18f76ffe663c3e0
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "ساعة الشبكة البصرية." الإصدار 1d221014, 2026-12-28. https://mimirwiki.com/ar/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "ساعة الشبكة البصرية." الإصدار fe73c2a1, 2026-12-28. https://mimirwiki.com/ar/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/ar/wiki/zero-dead-time-optical-lattice-clock)

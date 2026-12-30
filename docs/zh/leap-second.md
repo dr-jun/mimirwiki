@@ -4,7 +4,7 @@ subtitle: "世界时间多出的一秒，以及为何它将于2027年5月20日�
 canonical_url: https://mimirwiki.com/zh/wiki/leap-second
 language: zh
 page_class: concept
-revision_sha256: 328077bd0f74443d4734c3d6160d489e7a4daa35e693206592f62fb96d66669e
+revision_sha256: e0599148fbca64fc06ce314c6f75a78936ba5ac682167b8ff8e148219b814f10
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ CGPM第5号决议列举了转向连续全球时间尺度的三个主要原因。
 
 ## 引用本页
 
-Mimirwiki. "闰秒." 版本 328077bd, 2026-12-29. https://mimirwiki.com/zh/wiki/leap-second
+Mimirwiki. "闰秒." 版本 e0599148, 2026-12-29. https://mimirwiki.com/zh/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/leap-second](https://mimirwiki.com/zh/wiki/leap-second)

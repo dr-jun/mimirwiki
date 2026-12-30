@@ -4,7 +4,7 @@ subtitle: "실시간 양방향 음성·카메라 영상·화면 공유를 처리
 canonical_url: https://mimirwiki.com/ko/wiki/gpt-live-1-2
 language: ko
 page_class: entity
-revision_sha256: a2851b567c7d569d07e442efac74f8a141e47a0231c06ee373656a0d793bc1b9
+revision_sha256: 9bf7bd282363937537bd627424419af4e0e3adf1dc703e6929090443d05f8ae9
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ Plus·Pro·Business·Enterprise 이용자가 iOS 및 Android용 ChatGPT 앱에�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "GPT-Live-1.2." 버전 a2851b56, 2026-12-19. https://mimirwiki.com/ko/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." 버전 9bf7bd28, 2026-12-19. https://mimirwiki.com/ko/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/gpt-live-1-2](https://mimirwiki.com/ko/wiki/gpt-live-1-2)

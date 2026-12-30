@@ -4,7 +4,7 @@ subtitle: "スペースXが開発する完全再使用型の2段式超大型軌�
 canonical_url: https://mimirwiki.com/ja/wiki/spacex-starship
 language: ja
 page_class: entity
-revision_sha256: 08a25c32cd15ae8116540c61864a0798f64ba717f16ee66c64103f0fe1602e4f
+revision_sha256: 125cb1aee421df64bf4bb12f73357771c625e6aa65bf46913d067bb04f83c538
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "スペースX スターシップ (SpaceX Starship)." 版 08a25c32, 2026-12-23. https://mimirwiki.com/ja/wiki/spacex-starship
+Mimirwiki. "スペースX スターシップ (SpaceX Starship)." 版 125cb1ae, 2026-12-23. https://mimirwiki.com/ja/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/spacex-starship](https://mimirwiki.com/ja/wiki/spacex-starship)

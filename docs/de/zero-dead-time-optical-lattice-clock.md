@@ -4,7 +4,7 @@ subtitle: "Die Atomuhr, die die Sekunde neu definieren könnte, und der Entwurf 
 canonical_url: https://mimirwiki.com/de/wiki/zero-dead-time-optical-lattice-clock
 language: de
 page_class: concept
-revision_sha256: f315480b0ab4124f2a6fbf84fed07219ed27dd40b9999890e2db0509534776ac
+revision_sha256: 490952a5b48d6fca0b4e39f30d737e63817fa57b33e59f5fe94bc71a9b24452c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ Optische Gitteruhren helfen bei der Kalibrierung der Weltzeit und dienen zur Üb
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Optische Gitteruhr." Version f315480b, 2026-12-28. https://mimirwiki.com/de/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "Optische Gitteruhr." Version 490952a5, 2026-12-28. https://mimirwiki.com/de/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/de/wiki/zero-dead-time-optical-lattice-clock)

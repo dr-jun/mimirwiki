@@ -4,7 +4,7 @@ subtitle: "Modulo abitativo per la superficie lunare guidato dall'Agenzia Spazia
 canonical_url: https://mimirwiki.com/it/wiki/lunar-multi-purpose-habitation-module
 language: it
 page_class: entity
-revision_sha256: aa7f15f0ca925bf6c0e5a6ab86f232f3f1ae6c757dc344454cec2818eac0e5a1
+revision_sha256: 646b46c0e0f6556ecfbcba338fc02be9b07a9a8d8c760d6b9270ec3f4cb7ca69
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ Al 14 dicembre 2026, NASA e ASI non hanno confermato una data esatta di lancio n
 
 ## Cita questa pagina
 
-Mimirwiki. "Modulo abitativo multiuso (MPH)." Versione aa7f15f0, 2026-12-14. https://mimirwiki.com/it/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "Modulo abitativo multiuso (MPH)." Versione 646b46c0, 2026-12-14. https://mimirwiki.com/it/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/it/wiki/lunar-multi-purpose-habitation-module)

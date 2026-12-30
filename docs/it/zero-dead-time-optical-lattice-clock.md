@@ -4,7 +4,7 @@ subtitle: "L'orologio atomico che potrebbe ridefinire il secondo e il progetto d
 canonical_url: https://mimirwiki.com/it/wiki/zero-dead-time-optical-lattice-clock
 language: it
 page_class: concept
-revision_sha256: d6740bbb0497a0da745c74554726b09c552d76774fa5e9bac54578a2bd542e60
+revision_sha256: bf4f08b477c61b73e8c14f6b5f4910e8a1900e99a53691c5aa2378be8c6c3f82
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ Gli orologi a reticolo ottico aiutano a calibrare il tempo mondiale e vengono ut
 
 ## Cita questa pagina
 
-Mimirwiki. "Orologio a reticolo ottico." Versione d6740bbb, 2026-12-28. https://mimirwiki.com/it/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "Orologio a reticolo ottico." Versione bf4f08b4, 2026-12-28. https://mimirwiki.com/it/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/it/wiki/zero-dead-time-optical-lattice-clock)

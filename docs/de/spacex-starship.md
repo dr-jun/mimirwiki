@@ -4,7 +4,7 @@ subtitle: "Vollständig wiederverwendbare zweistufige überschwere orbitale Trä
 canonical_url: https://mimirwiki.com/de/wiki/spacex-starship
 language: de
 page_class: entity
-revision_sha256: 6aad73da6c6e4555fedeb7e89086aa792d8b5a556d6f572b1ab4328087e3c07f
+revision_sha256: 3ce4fa748807b6c81b4eda2968977c17dd67fb2de2a75a7a548b894038ad6b6f
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ Gemäß dem aktualisierten Artemis-Zeitplan der NASA nach dem Mondvorbeiflug von
 
 ## Diese Seite zitieren
 
-Mimirwiki. "SpaceX Starship." Version 6aad73da, 2026-12-23. https://mimirwiki.com/de/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Version 3ce4fa74, 2026-12-23. https://mimirwiki.com/de/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/spacex-starship](https://mimirwiki.com/de/wiki/spacex-starship)

@@ -4,7 +4,7 @@ subtitle: "Il secondo aggiunto all'ora mondiale, abolito dal 20 maggio 2027"
 canonical_url: https://mimirwiki.com/it/wiki/leap-second
 language: it
 page_class: concept
-revision_sha256: bd17d4bc17adc28c5415ebfb6162f38be2a42ef04d8f55db005c7668625adc8d
+revision_sha256: db9468c34ddaad93abaf2ccc53b8c70e826e604299655e3bd072507fc51f5d5a
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ Un secondo supplementare può mandare in errore i software che presuppongono che
 
 ## Cita questa pagina
 
-Mimirwiki. "Secondo intercalare." Versione bd17d4bc, 2026-12-29. https://mimirwiki.com/it/wiki/leap-second
+Mimirwiki. "Secondo intercalare." Versione db9468c3, 2026-12-29. https://mimirwiki.com/it/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/leap-second](https://mimirwiki.com/it/wiki/leap-second)

@@ -4,7 +4,7 @@ subtitle: "Von der Italienischen Raumfahrtagentur geführtes Mondoberflächen-Wo
 canonical_url: https://mimirwiki.com/de/wiki/lunar-multi-purpose-habitation-module
 language: de
 page_class: entity
-revision_sha256: 962e271e59716884075caeb2bc8d17cc589c82d2e224ad8591cac93a3722d5c2
+revision_sha256: 47083a1a7c3430a3cc056cb58fd4522331f7b22e6b5de738fe35db599da480b0
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ Mit Stand vom 14. Dezember 2026 haben NASA und ASI weder ein genaues Startdatum 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Multi-Purpose Habitation Modul (MPH)." Version 962e271e, 2026-12-14. https://mimirwiki.com/de/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "Multi-Purpose Habitation Modul (MPH)." Version 47083a1a, 2026-12-14. https://mimirwiki.com/de/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/de/wiki/lunar-multi-purpose-habitation-module)

@@ -4,7 +4,7 @@ subtitle: "NASA की मून बेस संरचना के लिए �
 canonical_url: https://mimirwiki.com/hi/wiki/lunar-multi-purpose-habitation-module
 language: hi
 page_class: entity
-revision_sha256: 5b9a2b209a7f367f2396fbe2f56141faa2ae5102b9c6982f95d8328268adf0f3
+revision_sha256: e7f79b5f930b426531e23a90eda79f1a69d0377173dfb5fdb368ee6e6f0e0a39
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ MPH को एक दबावयुक्त चंद्र सतह आव�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "मल्टी-पर्पस हैबिटेशन मॉड्यूल (MPH)." संस्करण 5b9a2b20, 2026-12-14. https://mimirwiki.com/hi/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "मल्टी-पर्पस हैबिटेशन मॉड्यूल (MPH)." संस्करण e7f79b5f, 2026-12-14. https://mimirwiki.com/hi/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/hi/wiki/lunar-multi-purpose-habitation-module)

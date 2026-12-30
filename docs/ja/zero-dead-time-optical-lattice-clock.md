@@ -4,7 +4,7 @@ subtitle: "「秒」の再定義をもたらし得る原子時計と、測定が
 canonical_url: https://mimirwiki.com/ja/wiki/zero-dead-time-optical-lattice-clock
 language: ja
 page_class: concept
-revision_sha256: 80d10410764197b0d74282c34458c115c82a938628a0b5b35c60eb0f54366b06
+revision_sha256: d6d4ef093b028d539701d49c8f7394f5b5f2c61e2bb1b69b1a9d9f9ea905a914
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "光格子時計." 版 80d10410, 2026-12-28. https://mimirwiki.com/ja/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "光格子時計." 版 d6d4ef09, 2026-12-28. https://mimirwiki.com/ja/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/ja/wiki/zero-dead-time-optical-lattice-clock)

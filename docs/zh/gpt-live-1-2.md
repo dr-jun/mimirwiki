@@ -4,7 +4,7 @@ subtitle: "OpenAI 实时语音模型，原生支持全双工实时视频与屏�
 canonical_url: https://mimirwiki.com/zh/wiki/gpt-live-1-2
 language: zh
 page_class: entity
-revision_sha256: b2d11407c36d826b67fd95a8d4702c5048cea2932498b9c8d8477030e17fc64b
+revision_sha256: d44fd43869484e60a063e6d1c02be4c573e46b588e936b8c60f29aff24456299
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ GPT-Live-1.2 支持全双工音频和实时视频，服务于付费版 ChatGPT �
 
 ## 引用本页
 
-Mimirwiki. "GPT-Live-1.2." 版本 b2d11407, 2026-12-19. https://mimirwiki.com/zh/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." 版本 d44fd438, 2026-12-19. https://mimirwiki.com/zh/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/gpt-live-1-2](https://mimirwiki.com/zh/wiki/gpt-live-1-2)

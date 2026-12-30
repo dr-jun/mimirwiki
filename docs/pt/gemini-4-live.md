@@ -4,7 +4,7 @@ subtitle: "Modelo de IA multimodal e de voz em tempo real do Google DeepMind"
 canonical_url: https://mimirwiki.com/pt/wiki/gemini-4-live
 language: pt
 page_class: entity
-revision_sha256: 791ae23eecbe76b56763796d42f474dc761aaea164ab0cacfacb32afcb834956
+revision_sha256: de45adb77576e05a1b1576bdd1641e3a7212025111202cdf1b49c4a0fb844806
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Sim. Segundo o Google, todo fluxo de áudio gerado pelo Gemini 4 Live e pelo Gem
 
 ## Citar esta página
 
-Mimirwiki. "Gemini 4 Live." Versão 791ae23e, 2026-12-03. https://mimirwiki.com/pt/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." Versão de45adb7, 2026-12-03. https://mimirwiki.com/pt/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/gemini-4-live](https://mimirwiki.com/pt/wiki/gemini-4-live)

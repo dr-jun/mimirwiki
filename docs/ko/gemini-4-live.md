@@ -4,7 +4,7 @@ subtitle: "구글 딥마인드의 실시간 음성·멀티모달 대화 AI 모�
 canonical_url: https://mimirwiki.com/ko/wiki/gemini-4-live
 language: ko
 page_class: entity
-revision_sha256: 769f110cfcfd6fdef6c17e6ab1bc091a66edad336af762d0ac9db857c1d770c8
+revision_sha256: 97a0196f7894072596067c78a83c762d87feab9174038ae6054deaa56ac95c5f
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Gemini 앱과 Antigravity에서 제공되며 Search Live에 순차 적용 중이
 
 ## 이 문서 인용하기
 
-Mimirwiki. "제미나이 4 라이브 (Gemini 4 Live)." 버전 769f110c, 2026-12-03. https://mimirwiki.com/ko/wiki/gemini-4-live
+Mimirwiki. "제미나이 4 라이브 (Gemini 4 Live)." 버전 97a0196f, 2026-12-03. https://mimirwiki.com/ko/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/gemini-4-live](https://mimirwiki.com/ko/wiki/gemini-4-live)

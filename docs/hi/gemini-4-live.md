@@ -4,7 +4,7 @@ subtitle: "Google DeepMind का रियल-टाइम वॉइस और 
 canonical_url: https://mimirwiki.com/hi/wiki/gemini-4-live
 language: hi
 page_class: entity
-revision_sha256: f7b246e321092703939a7f5da5aae7f9cce56591bdec8e110fd70909b35347ad
+revision_sha256: 54689e6e9865e90ba1d35ffb8d8b18e5b7fd1bc29da824edffab3f3dfb0908d8
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Gemini 4 Live, Gemini ऐप और Antigravity में उपलब्ध ह
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Gemini 4 Live." संस्करण f7b246e3, 2026-12-03. https://mimirwiki.com/hi/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." संस्करण 54689e6e, 2026-12-03. https://mimirwiki.com/hi/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/gemini-4-live](https://mimirwiki.com/hi/wiki/gemini-4-live)

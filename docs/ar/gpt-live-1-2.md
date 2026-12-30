@@ -4,7 +4,7 @@ subtitle: "نموذج OpenAI للصوت الفوري مع فيديو مباشر 
 canonical_url: https://mimirwiki.com/ar/wiki/gpt-live-1-2
 language: ar
 page_class: entity
-revision_sha256: 773b24c65dd160fd2791f97efb00c99ac2465e429ead9d267b763c8fa3dc4aaa
+revision_sha256: 2eeaec9d0ae6f866e8872a64beb4b51b6218dd3fa2dced7bbed677af6844d375
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ GPT-Live-1.2 نموذج صوتي فوري أطلقته OpenAI في 18 ديسمب
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "GPT-Live-1.2." الإصدار 773b24c6, 2026-12-19. https://mimirwiki.com/ar/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." الإصدار 2eeaec9d, 2026-12-19. https://mimirwiki.com/ar/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/gpt-live-1-2](https://mimirwiki.com/ar/wiki/gpt-live-1-2)

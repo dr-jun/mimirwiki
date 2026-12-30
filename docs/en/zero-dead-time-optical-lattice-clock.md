@@ -4,7 +4,7 @@ subtitle: "The atomic clock that could redefine the second, and the December 202
 canonical_url: https://mimirwiki.com/wiki/zero-dead-time-optical-lattice-clock
 language: en
 page_class: concept
-revision_sha256: 62dc42a5661ff5403050b68cff6a4f0d420ebcf4f7d05b7de086aa7e43ccd78e
+revision_sha256: 5a16630629df3495dfd2414ca0c841cf919c08d9d340ca0481122ef0a5b856ef
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ Optical lattice clocks help to calibrate world time and are used to test the law
 
 ## Cite this page
 
-Mimirwiki. "Optical lattice clock." Version 62dc42a5, 2026-12-28. https://mimirwiki.com/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "Optical lattice clock." Version 5a166306, 2026-12-28. https://mimirwiki.com/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/wiki/zero-dead-time-optical-lattice-clock)

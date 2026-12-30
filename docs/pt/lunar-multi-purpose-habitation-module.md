@@ -4,7 +4,7 @@ subtitle: "Módulo lunar de habitação de superfície liderado pela Agência Es
 canonical_url: https://mimirwiki.com/pt/wiki/lunar-multi-purpose-habitation-module
 language: pt
 page_class: entity
-revision_sha256: 366d4388e7407c5e608718993da79d64a0e37cb45dbcff4e6bbc918279ee190f
+revision_sha256: f6ddd83068df84fc428be5e263ceb2c612d88aa24d0bf612559d29af471676db
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ Até 14 de dezembro de 2026, a NASA e a ASI não confirmaram uma data exata de l
 
 ## Citar esta página
 
-Mimirwiki. "Módulo de Habitação Multipropósito (MPH)." Versão 366d4388, 2026-12-14. https://mimirwiki.com/pt/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "Módulo de Habitação Multipropósito (MPH)." Versão f6ddd830, 2026-12-14. https://mimirwiki.com/pt/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/pt/wiki/lunar-multi-purpose-habitation-module)

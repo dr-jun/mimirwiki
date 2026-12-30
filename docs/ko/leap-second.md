@@ -4,7 +4,7 @@ subtitle: "세계 표준시에 더하던 1초, 2027년 5월 20일에 끝나는 �
 canonical_url: https://mimirwiki.com/ko/wiki/leap-second
 language: ko
 page_class: concept
-revision_sha256: e856e3aa5e4a255e016e70b2f2bbb57ef56fc7c7232cb234544d34257a538587
+revision_sha256: b652f76df6f6f74d2ccc5ad14fdce4f731ff5499ebfa5119f2a64fcea46ed52c
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "윤초." 버전 e856e3aa, 2026-12-29. https://mimirwiki.com/ko/wiki/leap-second
+Mimirwiki. "윤초." 버전 b652f76d, 2026-12-29. https://mimirwiki.com/ko/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/leap-second](https://mimirwiki.com/ko/wiki/leap-second)

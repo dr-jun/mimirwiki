@@ -4,7 +4,7 @@ subtitle: "Modelo de voz en tiempo real de OpenAI con vídeo en directo full-dup
 canonical_url: https://mimirwiki.com/es/wiki/gpt-live-1-2
 language: es
 page_class: entity
-revision_sha256: a0c380240c4b76c5b458815b8180cb36813d3b3346258e15b1960b7daa6c108e
+revision_sha256: dc0caae6ab03715819abee38d4ec1135138c1f4087c48c047b12de3cdce61eed
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ Con la delegación en el backend desactivada, el modelo frontal independiente GP
 
 ## Citar esta página
 
-Mimirwiki. "GPT-Live-1.2." Versión a0c38024, 2026-12-19. https://mimirwiki.com/es/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." Versión dc0caae6, 2026-12-19. https://mimirwiki.com/es/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/gpt-live-1-2](https://mimirwiki.com/es/wiki/gpt-live-1-2)

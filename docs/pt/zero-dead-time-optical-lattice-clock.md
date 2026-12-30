@@ -4,7 +4,7 @@ subtitle: "O relógio atômico que pode redefinir o segundo e o projeto de dezem
 canonical_url: https://mimirwiki.com/pt/wiki/zero-dead-time-optical-lattice-clock
 language: pt
 page_class: concept
-revision_sha256: 6ee0ec33580e443fb5a8c2b1e2ed6f32bc095a9bcfee7e535af9c4401131f6b4
+revision_sha256: fd2fb17ab1b83519e69bd522d1de38a6b319d5298875746ee7eb75ed3c25baef
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ Os relógios de rede óptica ajudam a calibrar a hora mundial e são usados para
 
 ## Citar esta página
 
-Mimirwiki. "Relógio de rede óptica." Versão 6ee0ec33, 2026-12-28. https://mimirwiki.com/pt/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "Relógio de rede óptica." Versão fd2fb17a, 2026-12-28. https://mimirwiki.com/pt/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/pt/wiki/zero-dead-time-optical-lattice-clock)

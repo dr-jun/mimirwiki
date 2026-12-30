@@ -4,7 +4,7 @@ subtitle: "SpaceX研发的完全可重复使用两级超重型轨道运载火箭
 canonical_url: https://mimirwiki.com/zh/wiki/spacex-starship
 language: zh
 page_class: entity
-revision_sha256: 2337cc8f3a5605fadc688774eb4336cc2f032531910a91f4fe73ec36b76c11f1
+revision_sha256: 562929778dbe2aa1909ba0c4e4d34c86dbe61c1ca9a22d9d145d1a6f924e1a96
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ SpaceX持有**NASA**于2021年4月首次授予（并于2022年扩展）的合同
 
 ## 引用本页
 
-Mimirwiki. "SpaceX星舰 (SpaceX Starship)." 版本 2337cc8f, 2026-12-23. https://mimirwiki.com/zh/wiki/spacex-starship
+Mimirwiki. "SpaceX星舰 (SpaceX Starship)." 版本 56292977, 2026-12-23. https://mimirwiki.com/zh/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/spacex-starship](https://mimirwiki.com/zh/wiki/spacex-starship)

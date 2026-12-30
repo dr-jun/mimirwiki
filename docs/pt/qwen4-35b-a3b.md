@@ -4,7 +4,7 @@ subtitle: "Modelo multimodal de mistura de especialistas (MoE) com pesos abertos
 canonical_url: https://mimirwiki.com/pt/wiki/qwen4-35b-a3b
 language: pt
 page_class: entity
-revision_sha256: d10661ef5624c0c0fbce7080362f1be59dd69eeea8a68e324757a14100f660f4
+revision_sha256: 44d30df4f321d210a3230d43f1e510f0dcd23be14e3808ba8f889382f0d8ef45
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Tanto o Qwen4-35B-A3B quanto o Qwen4-35B-A3B-FP8 usam a licença Apache 2.0. O Q
 
 ## Citar esta página
 
-Mimirwiki. "Qwen4-35B-A3B." Versão d10661ef, 2026-12-08. https://mimirwiki.com/pt/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." Versão 44d30df4, 2026-12-08. https://mimirwiki.com/pt/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/qwen4-35b-a3b](https://mimirwiki.com/pt/wiki/qwen4-35b-a3b)

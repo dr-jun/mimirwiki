@@ -4,7 +4,7 @@ subtitle: "Modello di intelligenza artificiale vocale e multimodale in tempo rea
 canonical_url: https://mimirwiki.com/it/wiki/gemini-4-live
 language: it
 page_class: entity
-revision_sha256: ce784856849f9151dd9c424ef5b9063162d4d9e35ba7d9d352b22a0111a02650
+revision_sha256: 9bc687ab6366541d9968801d2c35edc4a79fb95baeb5e76b8b06495006d1d194
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Sì. Secondo Google, ogni flusso audio generato da Gemini 4 Live e Gemini 4 Live
 
 ## Cita questa pagina
 
-Mimirwiki. "Gemini 4 Live." Versione ce784856, 2026-12-03. https://mimirwiki.com/it/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." Versione 9bc687ab, 2026-12-03. https://mimirwiki.com/it/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/gemini-4-live](https://mimirwiki.com/it/wiki/gemini-4-live)

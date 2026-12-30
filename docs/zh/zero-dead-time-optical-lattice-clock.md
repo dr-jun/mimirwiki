@@ -4,7 +4,7 @@ subtitle: "有望重新定义“秒”的原子钟，以及2026年12月永不间
 canonical_url: https://mimirwiki.com/zh/wiki/zero-dead-time-optical-lattice-clock
 language: zh
 page_class: concept
-revision_sha256: 0083f2ff480bcb1890f9ebc88554e8d93046d5cfc0cf9940bd873a22b6187f09
+revision_sha256: e28e2dc0d64b3ce3f57d0ff0276619b4e792d6c4879fc2ebb1eedcd8c78fbbc8
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ NIST是美国国家标准机构。该机构表示，如果其光晶格钟自约1
 
 ## 引用本页
 
-Mimirwiki. "光晶格钟." 版本 0083f2ff, 2026-12-28. https://mimirwiki.com/zh/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "光晶格钟." 版本 e28e2dc0, 2026-12-28. https://mimirwiki.com/zh/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/zh/wiki/zero-dead-time-optical-lattice-clock)

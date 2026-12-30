@@ -4,7 +4,7 @@ subtitle: "Лишняя секунда мирового времени, кото
 canonical_url: https://mimirwiki.com/ru/wiki/leap-second
 language: ru
 page_class: concept
-revision_sha256: 3a705d8e379243776e7fcbc5e2900af694b6fc106ed9f0de4f2ccb9008be57b4
+revision_sha256: f0ebf969da197003c03f7405e33c67663dcaaf729cda2b0e3293634cf00c2bc1
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Високосная секунда." Версия 3a705d8e, 2026-12-29. https://mimirwiki.com/ru/wiki/leap-second
+Mimirwiki. "Високосная секунда." Версия f0ebf969, 2026-12-29. https://mimirwiki.com/ru/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/leap-second](https://mimirwiki.com/ru/wiki/leap-second)

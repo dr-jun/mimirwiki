@@ -4,7 +4,7 @@ subtitle: "阿里巴巴通义千问团队的开放权重多模态混合注意力
 canonical_url: https://mimirwiki.com/zh/wiki/qwen4-35b-a3b
 language: zh
 page_class: entity
-revision_sha256: d2a357298e1ca6188ffdca978c982c00555a61e1ab5292ac840d2cb298d530fd
+revision_sha256: a92d8f320594081126b0e3af1617dd76e4f36771c91fbdd06eb144353362ab39
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Qwen4-35B-A3B 和 Qwen4-35B-A3B-FP8 均采用 Apache 2.0 许可证。QwenCloud �
 
 ## 引用本页
 
-Mimirwiki. "Qwen4-35B-A3B." 版本 d2a35729, 2026-12-08. https://mimirwiki.com/zh/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." 版本 a92d8f32, 2026-12-08. https://mimirwiki.com/zh/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/qwen4-35b-a3b](https://mimirwiki.com/zh/wiki/qwen4-35b-a3b)

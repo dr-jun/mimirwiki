@@ -4,7 +4,7 @@ subtitle: "알리바바 Qwen 팀의 오픈웨이트 멀티모달 하이브리드
 canonical_url: https://mimirwiki.com/ko/wiki/qwen4-35b-a3b
 language: ko
 page_class: entity
-revision_sha256: 5d8b0f0258c4300f5108972cd93614af3210918c89c79fc61112fd52a9cf7f80
+revision_sha256: 3bbcd7355f9d8e2b50a7e5e4b1baa3c2d9f355c285a4b0b1c7a1dd39e9226e71
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Atomic Chat 개발팀은 2026년 12월 6일(UTC) 24 GB 2비트 GGUF 모델의 �
 
 ## 이 문서 인용하기
 
-Mimirwiki. "Qwen4-35B-A3B." 버전 5d8b0f02, 2026-12-08. https://mimirwiki.com/ko/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." 버전 3bbcd735, 2026-12-08. https://mimirwiki.com/ko/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/qwen4-35b-a3b](https://mimirwiki.com/ko/wiki/qwen4-35b-a3b)

@@ -4,7 +4,7 @@ subtitle: "Alibaba Qwen Team's open-weight multimodal hybrid-attention MoE model
 canonical_url: https://mimirwiki.com/wiki/qwen4-35b-a3b
 language: en
 page_class: entity
-revision_sha256: faf62df39192cd8426417ef9e5349ab807d32c22be44beb065603e0a7f5c8a42
+revision_sha256: 95afae1dc89cfb8b1c26609bc2f1126387a6fa40e98db7f92e879aa0253bc9e5
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Both Qwen4-35B-A3B and Qwen4-35B-A3B-FP8 use the Apache 2.0 license. QwenCloud l
 
 ## Cite this page
 
-Mimirwiki. "Qwen4-35B-A3B." Version faf62df3, 2026-12-08. https://mimirwiki.com/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." Version 95afae1d, 2026-12-08. https://mimirwiki.com/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/qwen4-35b-a3b](https://mimirwiki.com/wiki/qwen4-35b-a3b)

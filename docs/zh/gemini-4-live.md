@@ -4,7 +4,7 @@ subtitle: "Google DeepMind 的实时语音与多模态 AI 模型"
 canonical_url: https://mimirwiki.com/zh/wiki/gemini-4-live
 language: zh
 page_class: entity
-revision_sha256: 9027827d3290f1af271ab96244796c05519d08e9cfb8661bc84601a3f320c9d4
+revision_sha256: c221152775140b955cf89ee948443ed3db41e7c79182b08f4be7b414ff6cd517
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Gemini 4 Live 已在 Gemini 应用和 Antigravity 中提供，正陆续在 Searc
 
 ## 引用本页
 
-Mimirwiki. "Gemini 4 Live." 版本 9027827d, 2026-12-03. https://mimirwiki.com/zh/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." 版本 c2211527, 2026-12-03. https://mimirwiki.com/zh/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/gemini-4-live](https://mimirwiki.com/zh/wiki/gemini-4-live)

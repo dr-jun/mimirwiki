@@ -4,7 +4,7 @@ subtitle: "Die Zusatzsekunde der Weltzeit und warum sie am 20. Mai 2027 endet"
 canonical_url: https://mimirwiki.com/de/wiki/leap-second
 language: de
 page_class: concept
-revision_sha256: 6e242726987c4a9b722ac2936d3ba33c2038c58b073b11121bad6b208563aed8
+revision_sha256: bec790113ed2ec540036e5f8ff2bc622b311023546a45f037fd68e6d0144a05e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ Eine zusätzliche Sekunde kann Software stören, die davon ausgeht, dass die Zei
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Schaltsekunde." Version 6e242726, 2026-12-29. https://mimirwiki.com/de/wiki/leap-second
+Mimirwiki. "Schaltsekunde." Version bec79011, 2026-12-29. https://mimirwiki.com/de/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/leap-second](https://mimirwiki.com/de/wiki/leap-second)

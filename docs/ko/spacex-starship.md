@@ -4,7 +4,7 @@ subtitle: "스페이스X가 개발한 완전 재사용 2단 초대형 궤도 발
 canonical_url: https://mimirwiki.com/ko/wiki/spacex-starship
 language: ko
 page_class: entity
-revision_sha256: 189bf8c126cc0a25d5116a5aba1738834f5be2ab69ac7f283cb0f094b27eaeeb
+revision_sha256: afd7296cdc61babcd295f0628b5d234fb3c167706ed5fd8c8f2d0badf07782f2
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ Flight 16까지 1단 슈퍼 헤비 부스터 포획은 총 4회(IFT-5, IFT-7, IF
 
 ## 이 문서 인용하기
 
-Mimirwiki. "스페이스X 스타십 (SpaceX Starship)." 버전 189bf8c1, 2026-12-23. https://mimirwiki.com/ko/wiki/spacex-starship
+Mimirwiki. "스페이스X 스타십 (SpaceX Starship)." 버전 afd7296c, 2026-12-23. https://mimirwiki.com/ko/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/spacex-starship](https://mimirwiki.com/ko/wiki/spacex-starship)

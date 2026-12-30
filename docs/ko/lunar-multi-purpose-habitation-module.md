@@ -4,7 +4,7 @@ subtitle: "NASA 달 기지 계획에 포함되어 이탈리아우주국(ASI)이 
 canonical_url: https://mimirwiki.com/ko/wiki/lunar-multi-purpose-habitation-module
 language: ko
 page_class: entity
-revision_sha256: 2a8f0ae7c29eaf9ad0e23ec17aa138de86bb8a2a4cafd1115538d1be467e8317
+revision_sha256: 23f5fe303da3ba1629deeca55298f1c9b80787bc6f375ce8dfe96fed14fd955d
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ NASA의 단계별 달 기지(Moon Base) 계획에서 우주비행사가 달 표�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "달 다목적 거주 모듈 (Multi-Purpose Habitation, MPH)." 버전 2a8f0ae7, 2026-12-14. https://mimirwiki.com/ko/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "달 다목적 거주 모듈 (Multi-Purpose Habitation, MPH)." 버전 23f5fe30, 2026-12-14. https://mimirwiki.com/ko/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/ko/wiki/lunar-multi-purpose-habitation-module)

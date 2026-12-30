@@ -4,7 +4,7 @@ subtitle: "Голосовая и мультимодальная модель И�
 canonical_url: https://mimirwiki.com/ru/wiki/gemini-4-live
 language: ru
 page_class: entity
-revision_sha256: efbf39bc515ae8d544838485f6981f5d164cbe4fa86241d5ddd5298cc56b09e8
+revision_sha256: 2bb4884bb81f66c5d568fd2d5f3704146b8bcc18a003b8c9ddef0ef093bb8780
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Gemini 4 Live доступна в приложении Gemini и в Antigravity,
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Gemini 4 Live." Версия efbf39bc, 2026-12-03. https://mimirwiki.com/ru/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." Версия 2bb4884b, 2026-12-03. https://mimirwiki.com/ru/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/gemini-4-live](https://mimirwiki.com/ru/wiki/gemini-4-live)

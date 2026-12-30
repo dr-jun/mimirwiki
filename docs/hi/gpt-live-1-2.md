@@ -4,7 +4,7 @@ subtitle: "नेटिव फ़ुल-डुप्लेक्स लाइव
 canonical_url: https://mimirwiki.com/hi/wiki/gpt-live-1-2
 language: hi
 page_class: entity
-revision_sha256: 8ee013d98371941de18a71279a84eae21813d379f1bca12a948c5303879ddeb0
+revision_sha256: 2d0163a42a4f6663d801d9a7ad028e0548bd858381e511a43b585eb0723ca274
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ GPT-Live-1.2 फ़ुल-डुप्लेक्स ऑडियो और ल
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "GPT-Live-1.2." संस्करण 8ee013d9, 2026-12-19. https://mimirwiki.com/hi/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." संस्करण 2d0163a4, 2026-12-19. https://mimirwiki.com/hi/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/gpt-live-1-2](https://mimirwiki.com/hi/wiki/gpt-live-1-2)

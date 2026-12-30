@@ -4,7 +4,7 @@ subtitle: "स्पेसएक्स (SpaceX) द्वारा विकस�
 canonical_url: https://mimirwiki.com/hi/wiki/spacex-starship
 language: hi
 page_class: entity
-revision_sha256: 589bae992daa321516de663de1e6a4a6b7ca619c71303db4e52683537c1b3bb3
+revision_sha256: 4a1b4278ae0bd46c8ecdfd9decfb3b090df58b3ec4b71c9014679cd7c08e1a93
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "स्पेसएक्स स्टारशिप (SpaceX Starship)." संस्करण 589bae99, 2026-12-23. https://mimirwiki.com/hi/wiki/spacex-starship
+Mimirwiki. "स्पेसएक्स स्टारशिप (SpaceX Starship)." संस्करण 4a1b4278, 2026-12-23. https://mimirwiki.com/hi/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/spacex-starship](https://mimirwiki.com/hi/wiki/spacex-starship)

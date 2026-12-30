@@ -4,7 +4,7 @@ subtitle: "La seconde ajoutée au temps mondial, supprimée le 20 mai 2027"
 canonical_url: https://mimirwiki.com/fr/wiki/leap-second
 language: fr
 page_class: concept
-revision_sha256: 541c9a3420bb1595e8be73b5a7f1b2660a14f0679c7ad621c79c5b76e0bef25b
+revision_sha256: 06cbb32ef97e174077b59948446dff63693c5438d46f719f32adf66d72a2e67e
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ Une seconde supplémentaire peut perturber les logiciels qui partent du principe
 
 ## Citer cette page
 
-Mimirwiki. "Seconde intercalaire." Version 541c9a34, 2026-12-29. https://mimirwiki.com/fr/wiki/leap-second
+Mimirwiki. "Seconde intercalaire." Version 06cbb32e, 2026-12-29. https://mimirwiki.com/fr/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/leap-second](https://mimirwiki.com/fr/wiki/leap-second)

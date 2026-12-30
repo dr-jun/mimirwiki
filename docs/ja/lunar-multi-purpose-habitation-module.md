@@ -4,7 +4,7 @@ subtitle: "NASAの月面基地構想に向けてイタリア宇宙機関(ASI)が
 canonical_url: https://mimirwiki.com/ja/wiki/lunar-multi-purpose-habitation-module
 language: ja
 page_class: entity
-revision_sha256: 5b2040f8c547996d6837bc90abe5dcc4f68695692b7051c64229003559bfc95d
+revision_sha256: f8ce6cee90f17c3e4a4f2607c4893d89df5e95cdcea0597016131203a16d1491
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ MPHは、NASAの段階的月面基地構想の中で、宇宙飛行士に居住�
 
 ## このページを引用する
 
-Mimirwiki. "多目的居住モジュール (MPH)." 版 5b2040f8, 2026-12-14. https://mimirwiki.com/ja/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "多目的居住モジュール (MPH)." 版 f8ce6cee, 2026-12-14. https://mimirwiki.com/ja/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/ja/wiki/lunar-multi-purpose-habitation-module)

@@ -4,7 +4,7 @@ subtitle: "Голосовая модель OpenAI реального време�
 canonical_url: https://mimirwiki.com/ru/wiki/gpt-live-1-2
 language: ru
 page_class: entity
-revision_sha256: 51fff391038d3ec5584339ae8d59aca6900aefd98739d9411b28d4a9da8e52cc
+revision_sha256: f524765c5c3404a20a5b506fc8416d809c7d64d229ecc0a40ec0021250c613c4
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ GPT-Live-1.2 поддерживает полнодуплексное аудио 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "GPT-Live-1.2." Версия 51fff391, 2026-12-19. https://mimirwiki.com/ru/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." Версия f524765c, 2026-12-19. https://mimirwiki.com/ru/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/gpt-live-1-2](https://mimirwiki.com/ru/wiki/gpt-live-1-2)

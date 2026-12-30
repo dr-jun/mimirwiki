@@ -4,7 +4,7 @@ subtitle: "L'horloge atomique qui pourrait redéfinir la seconde, et la concepti
 canonical_url: https://mimirwiki.com/fr/wiki/zero-dead-time-optical-lattice-clock
 language: fr
 page_class: concept
-revision_sha256: 9570ec7a822022b21256bfaf1184490609b684e9a712aa088555a2ec62b7803f
+revision_sha256: 96a09e13cd0c8d6ba977dd7b8b1a75896bb49d553d78b34c47ef12040a2725f4
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ Les horloges à réseau optique aident à étalonner le temps mondial et servent
 
 ## Citer cette page
 
-Mimirwiki. "Horloge à réseau optique." Version 9570ec7a, 2026-12-28. https://mimirwiki.com/fr/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "Horloge à réseau optique." Version 96a09e13, 2026-12-28. https://mimirwiki.com/fr/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/fr/wiki/zero-dead-time-optical-lattice-clock)

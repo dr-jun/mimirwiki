@@ -4,7 +4,7 @@ subtitle: "Lanceur orbital super lourd à deux étages et vaisseau spatial enti�
 canonical_url: https://mimirwiki.com/fr/wiki/spacex-starship
 language: fr
 page_class: entity
-revision_sha256: d05a83a0523425c1f12d24f5d83ab5b91b816ee37f0d7d79bdbd0aaf39c7612c
+revision_sha256: c1eccb44a5d993aebd267422de1e2176e1b489448b6bee1db9e6ca1bc437a4b1
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ Selon le calendrier Artemis actualisé de la NASA après le survol lunaire d'Art
 
 ## Citer cette page
 
-Mimirwiki. "SpaceX Starship." Version d05a83a0, 2026-12-23. https://mimirwiki.com/fr/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Version c1eccb44, 2026-12-23. https://mimirwiki.com/fr/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/spacex-starship](https://mimirwiki.com/fr/wiki/spacex-starship)

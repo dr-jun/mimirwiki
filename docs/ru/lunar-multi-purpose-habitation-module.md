@@ -4,7 +4,7 @@ subtitle: "Лунный поверхностный жилой модуль, со
 canonical_url: https://mimirwiki.com/ru/wiki/lunar-multi-purpose-habitation-module
 language: ru
 page_class: entity
-revision_sha256: 86d90ed40fd2e24cc694cebd366e95b5afae8507e86454bbe5dfaffd37997833
+revision_sha256: 503467b17f8e368dea1356cff217a236fc63ada2125174e41be89d6e4e81a89c
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ MPH планируется как герметичный лунный повер
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Многоцелевой жилой модуль (MPH)." Версия 86d90ed4, 2026-12-14. https://mimirwiki.com/ru/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "Многоцелевой жилой модуль (MPH)." Версия 503467b1, 2026-12-14. https://mimirwiki.com/ru/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/ru/wiki/lunar-multi-purpose-habitation-module)

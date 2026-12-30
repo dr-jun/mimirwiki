@@ -4,7 +4,7 @@ subtitle: "1초의 정의를 바꿀 원자시계와 2026년 12월에 나온 쉬�
 canonical_url: https://mimirwiki.com/ko/wiki/zero-dead-time-optical-lattice-clock
 language: ko
 page_class: concept
-revision_sha256: bac11c3df1949b7f3a937ea6fa857e6aae55e29d154d456e3b26a3a68d003bae
+revision_sha256: a378ad1bd8d0596f70cfa8ec2499e31cca0bec4b48e14738f5be300983bdcf8d
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "광격자 시계." 버전 bac11c3d, 2026-12-28. https://mimirwiki.com/ko/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "광격자 시계." 버전 a378ad1b, 2026-12-28. https://mimirwiki.com/ko/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/ko/wiki/zero-dead-time-optical-lattice-clock)

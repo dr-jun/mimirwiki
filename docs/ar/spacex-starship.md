@@ -4,7 +4,7 @@ subtitle: "مركبة إطلاق مدارية فائقة الثقل ومركبة
 canonical_url: https://mimirwiki.com/ar/wiki/spacex-starship
 language: ar
 page_class: entity
-revision_sha256: 68de003068f6088199ec8d555aea99deab980f604cc0f8fe3abcb53c54ce4b5b
+revision_sha256: 5c19b5ac1076924f952c66dd1196c663af56a2de46b6eb62288cc17271226f93
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "سبيس إكس ستارشيب." الإصدار 68de0030, 2026-12-23. https://mimirwiki.com/ar/wiki/spacex-starship
+Mimirwiki. "سبيس إكس ستارشيب." الإصدار 5c19b5ac, 2026-12-23. https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/spacex-starship](https://mimirwiki.com/ar/wiki/spacex-starship)

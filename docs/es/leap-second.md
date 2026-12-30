@@ -4,7 +4,7 @@ subtitle: "El segundo extra del tiempo mundial, que acaba el 20 de mayo de 2027"
 canonical_url: https://mimirwiki.com/es/wiki/leap-second
 language: es
 page_class: concept
-revision_sha256: 5101aed3d60617cbcab39cb1699ff2db240b4b1c3427e84f41ce0ca458090055
+revision_sha256: 8db8d243adbc11d5b0b844e52e4005a87b7ff4df3f891a8aa9f36d2256f34230
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ Un segundo adicional puede provocar fallos en el software que asume que el tiemp
 
 ## Citar esta página
 
-Mimirwiki. "Segundo intercalar." Versión 5101aed3, 2026-12-29. https://mimirwiki.com/es/wiki/leap-second
+Mimirwiki. "Segundo intercalar." Versión 8db8d243, 2026-12-29. https://mimirwiki.com/es/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/leap-second](https://mimirwiki.com/es/wiki/leap-second)

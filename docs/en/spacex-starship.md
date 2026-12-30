@@ -4,7 +4,7 @@ subtitle: "Fully reusable two-stage super heavy-lift orbital launch vehicle and 
 canonical_url: https://mimirwiki.com/wiki/spacex-starship
 language: en
 page_class: entity
-revision_sha256: 843db91dc47e8e1b5379e9b2a4983a55596bd3ff8e11c08b5d87d919b65f1450
+revision_sha256: bcfa50ffd4ada90980695cd3708df19636d27ab469374589edcd21717d185118
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ Under NASA's updated Artemis timeline following the April 2026 Artemis II lunar 
 
 ## Cite this page
 
-Mimirwiki. "SpaceX Starship." Version 843db91d, 2026-12-23. https://mimirwiki.com/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Version bcfa50ff, 2026-12-23. https://mimirwiki.com/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/spacex-starship](https://mimirwiki.com/wiki/spacex-starship)

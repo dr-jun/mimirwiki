@@ -4,7 +4,7 @@ subtitle: "نموذج ذكاء اصطناعي صوتي ومتعدد الوسائ
 canonical_url: https://mimirwiki.com/ar/wiki/gemini-4-live
 language: ar
 page_class: entity
-revision_sha256: f6e33ad543d2101a843418b5f7bf3fe6d6e29d5c276e9e5708023fb8d7d9eb50
+revision_sha256: 95be6df9a26050f761c9ec75695e1b9b73bd45347810612b1fa0ff70e69a47e4
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Gemini 4 Live هو مساعد محادثة متعدد الوسائط يعمل ب
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Gemini 4 Live." الإصدار f6e33ad5, 2026-12-03. https://mimirwiki.com/ar/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." الإصدار 95be6df9, 2026-12-03. https://mimirwiki.com/ar/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/gemini-4-live](https://mimirwiki.com/ar/wiki/gemini-4-live)

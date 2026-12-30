@@ -4,7 +4,7 @@ subtitle: "Атомные часы, которые могут изменить �
 canonical_url: https://mimirwiki.com/ru/wiki/zero-dead-time-optical-lattice-clock
 language: ru
 page_class: concept
-revision_sha256: dd158d428e6ee8af22b93dfe95bbb3230dad15f61ff911898af2f8b5618af91a
+revision_sha256: 1ba43f50b74b7b024e529443f6b0d658828f1882c90db3b21c7a130bca217035
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ NIST - национальное агентство стандартов США. 
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Часы на оптической решетке." Версия dd158d42, 2026-12-28. https://mimirwiki.com/ru/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "Часы на оптической решетке." Версия 1ba43f50, 2026-12-28. https://mimirwiki.com/ru/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/ru/wiki/zero-dead-time-optical-lattice-clock)

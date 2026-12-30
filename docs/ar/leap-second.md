@@ -4,7 +4,7 @@ subtitle: "ثانية أُضيفت إلى التوقيت العالمي وتنت
 canonical_url: https://mimirwiki.com/ar/wiki/leap-second
 language: ar
 page_class: concept
-revision_sha256: b2b5f475e6eb6435833912c80d892372495c42b1c1a127a776fb0af9c0b92fc1
+revision_sha256: ac1b2bcaaef134fbe5ab98c3d8a820e3b37a642bbccb5e053a761ee22db19c52
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الثانية الكبيسة." الإصدار b2b5f475, 2026-12-29. https://mimirwiki.com/ar/wiki/leap-second
+Mimirwiki. "الثانية الكبيسة." الإصدار ac1b2bca, 2026-12-29. https://mimirwiki.com/ar/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/leap-second](https://mimirwiki.com/ar/wiki/leap-second)

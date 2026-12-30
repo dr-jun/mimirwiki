@@ -4,7 +4,7 @@ subtitle: "The extra second in world time, and why it ends on May 20, 2027"
 canonical_url: https://mimirwiki.com/wiki/leap-second
 language: en
 page_class: concept
-revision_sha256: 6ee3c48b9ae44ae7b2d1f72cb963ad8cc2430597f8b3795a7ed04f23e536ae21
+revision_sha256: 069ac6e9f1367ad4b0ffe3220d3a9ff136f911da2c8a9bd973a26209d3ee2c88
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 11
@@ -172,7 +172,7 @@ An extra second can break software that assumes time never goes backward or that
 
 ## Cite this page
 
-Mimirwiki. "Leap second." Version 6ee3c48b, 2026-12-29. https://mimirwiki.com/wiki/leap-second
+Mimirwiki. "Leap second." Version 069ac6e9, 2026-12-29. https://mimirwiki.com/wiki/leap-second
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/leap-second](https://mimirwiki.com/wiki/leap-second)

@@ -4,7 +4,7 @@ subtitle: "Полностью многоразовая двухступенча�
 canonical_url: https://mimirwiki.com/ru/wiki/spacex-starship
 language: ru
 page_class: entity
-revision_sha256: 2b844ef62da4cab426dafff25a439b95dff47016dba219ab4345fa64c92b4262
+revision_sha256: 56449a08493bad0bdb1ecb92146ab42196abd6390b8a590c818f1610ba32fc41
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ SpaceX выполняет контракты с **NASA**, впервые зак�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "SpaceX Starship." Версия 2b844ef6, 2026-12-23. https://mimirwiki.com/ru/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Версия 56449a08, 2026-12-23. https://mimirwiki.com/ru/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/spacex-starship](https://mimirwiki.com/ru/wiki/spacex-starship)

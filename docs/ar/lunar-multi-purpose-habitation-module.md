@@ -4,7 +4,7 @@ subtitle: "وحدة سكن على سطح القمر تقودها وكالة ال
 canonical_url: https://mimirwiki.com/ar/wiki/lunar-multi-purpose-habitation-module
 language: ar
 page_class: entity
-revision_sha256: 3b342408ade55f1e5b810e1472df22c7f802b12ba843d50ca3dd8ac61019d447
+revision_sha256: 8df494f63e2fe187916cc9d791b73b102f74fd7a679bdb8c70cb7df2c53116db
 date_modified: 2026-12-14
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -115,7 +115,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "وحدة السكن متعددة الأغراض (MPH)." الإصدار 3b342408, 2026-12-14. https://mimirwiki.com/ar/wiki/lunar-multi-purpose-habitation-module
+Mimirwiki. "وحدة السكن متعددة الأغراض (MPH)." الإصدار 8df494f6, 2026-12-14. https://mimirwiki.com/ar/wiki/lunar-multi-purpose-habitation-module
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/lunar-multi-purpose-habitation-module](https://mimirwiki.com/ar/wiki/lunar-multi-purpose-habitation-module)

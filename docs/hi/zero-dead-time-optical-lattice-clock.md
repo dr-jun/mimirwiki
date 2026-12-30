@@ -4,7 +4,7 @@ subtitle: "वह परमाणु घड़ी जो सेकंड को 
 canonical_url: https://mimirwiki.com/hi/wiki/zero-dead-time-optical-lattice-clock
 language: hi
 page_class: concept
-revision_sha256: 9d2735ab35532af950e47d98c2a3ed28e58eb20a80b144c2691a30096252c572
+revision_sha256: b1cfd1ec08e3ca218a8309937711848fb72f7397e5204c11c7f28c7506747a38
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 12
@@ -170,7 +170,7 @@ NIST अमेरिकी मानक एजेंसी है। उसक�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "प्रकाशीय जालक घड़ी (Optical lattice clock)." संस्करण 9d2735ab, 2026-12-28. https://mimirwiki.com/hi/wiki/zero-dead-time-optical-lattice-clock
+Mimirwiki. "प्रकाशीय जालक घड़ी (Optical lattice clock)." संस्करण b1cfd1ec, 2026-12-28. https://mimirwiki.com/hi/wiki/zero-dead-time-optical-lattice-clock
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/zero-dead-time-optical-lattice-clock](https://mimirwiki.com/hi/wiki/zero-dead-time-optical-lattice-clock)

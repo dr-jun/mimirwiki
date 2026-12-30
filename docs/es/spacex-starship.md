@@ -4,7 +4,7 @@ subtitle: "Vehículo de lanzamiento orbital superpesado de dos etapas y nave esp
 canonical_url: https://mimirwiki.com/es/wiki/spacex-starship
 language: es
 page_class: entity
-revision_sha256: 7bafa46ecd7826cf9e240f4727bd74982db855f320f3916b481fed05eef44dfe
+revision_sha256: 9b35836bb12e8f5f9984a4ea3a61d4fd19badb9c70ad222ad53b1ab435486e68
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ Según el cronograma actualizado de Artemis de la NASA tras el sobrevuelo lunar 
 
 ## Citar esta página
 
-Mimirwiki. "SpaceX Starship." Versión 7bafa46e, 2026-12-23. https://mimirwiki.com/es/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Versión 9b35836b, 2026-12-23. https://mimirwiki.com/es/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/spacex-starship](https://mimirwiki.com/es/wiki/spacex-starship)

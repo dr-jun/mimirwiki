@@ -4,7 +4,7 @@ subtitle: "ネイティブのフルデュプレックス（全二重）ライブ
 canonical_url: https://mimirwiki.com/ja/wiki/gpt-live-1-2
 language: ja
 page_class: entity
-revision_sha256: 687734b2fc4baddfcaa03d776e7f884ae274881b8d55ec01ad9c181472bba103
+revision_sha256: 6fa2b76f34e8336f141e26a350bc76a348287b92000653c7345ac0cde965f6aa
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -135,7 +135,7 @@ GPT-Live-1.2は全二重音声とライブ映像に対応し、有料のChatGPT�
 
 ## このページを引用する
 
-Mimirwiki. "GPT-Live-1.2." 版 687734b2, 2026-12-19. https://mimirwiki.com/ja/wiki/gpt-live-1-2
+Mimirwiki. "GPT-Live-1.2." 版 6fa2b76f, 2026-12-19. https://mimirwiki.com/ja/wiki/gpt-live-1-2
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/gpt-live-1-2](https://mimirwiki.com/ja/wiki/gpt-live-1-2)

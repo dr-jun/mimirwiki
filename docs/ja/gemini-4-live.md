@@ -4,7 +4,7 @@ subtitle: "Google DeepMindのリアルタイム音声・マルチモーダルAI�
 canonical_url: https://mimirwiki.com/ja/wiki/gemini-4-live
 language: ja
 page_class: entity
-revision_sha256: ba3105abcc2a3eac18d7313b784722a55afa08a16ab06fbbf18188465c4fdc16
+revision_sha256: 2fd4ae46ef57ebb9369e73fe518cc473b6f4a1fadd7b1061a042d3dc8a1b68cc
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Googleによると、Gemini 4 LiveとGemini 4 Live Translateが生成するす�
 
 ## このページを引用する
 
-Mimirwiki. "Gemini 4 Live." 版 ba3105ab, 2026-12-03. https://mimirwiki.com/ja/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." 版 2fd4ae46, 2026-12-03. https://mimirwiki.com/ja/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/gemini-4-live](https://mimirwiki.com/ja/wiki/gemini-4-live)

@@ -4,7 +4,7 @@ subtitle: "Veicolo di lancio orbitale superpesante a due staggi completamente ri
 canonical_url: https://mimirwiki.com/it/wiki/spacex-starship
 language: it
 page_class: entity
-revision_sha256: 97dfa4633a30f2506c1fbf64b48736d49bf352bd4cb0d83681a1661cb4f1fc61
+revision_sha256: d41ec01a86c1d23c74d41f0ba9e497ed652e279ff00b3130011865ea31ebfb8d
 date_modified: 2026-12-23
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -161,7 +161,7 @@ Secondo il calendario Artemis aggiornato della NASA dopo il sorvolo lunare di Ar
 
 ## Cita questa pagina
 
-Mimirwiki. "SpaceX Starship." Versione 97dfa463, 2026-12-23. https://mimirwiki.com/it/wiki/spacex-starship
+Mimirwiki. "SpaceX Starship." Versione d41ec01a, 2026-12-23. https://mimirwiki.com/it/wiki/spacex-starship
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/spacex-starship](https://mimirwiki.com/it/wiki/spacex-starship)

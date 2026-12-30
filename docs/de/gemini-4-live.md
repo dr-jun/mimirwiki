@@ -4,7 +4,7 @@ subtitle: "KI-Modell von Google DeepMind für Sprachdialoge und multimodale Vera
 canonical_url: https://mimirwiki.com/de/wiki/gemini-4-live
 language: de
 page_class: entity
-revision_sha256: ded695e6425da872ea95324b05fadf702c890713d353d60c14117fce9d9b1333
+revision_sha256: faa3f9b7853a0edbc2504d9ef03dc19f88b9b53ab78771bed6ce50357fe777ce
 date_modified: 2026-12-03
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -142,7 +142,7 @@ Ja. Laut Google enthält jeder von Gemini 4 Live oder Gemini 4 Live Translate er
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Gemini 4 Live." Version ded695e6, 2026-12-03. https://mimirwiki.com/de/wiki/gemini-4-live
+Mimirwiki. "Gemini 4 Live." Version faa3f9b7, 2026-12-03. https://mimirwiki.com/de/wiki/gemini-4-live
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/gemini-4-live](https://mimirwiki.com/de/wiki/gemini-4-live)
