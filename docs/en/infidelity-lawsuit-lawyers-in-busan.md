@@ -4,7 +4,7 @@ subtitle: "Publicly listed profiles of 18 Busan infidelity lawsuit offices, publ
 canonical_url: https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan
 language: en
 page_class: anchor
-revision_sha256: 04b18228e0c115704dd3e2c7f9c5a347316747a6f7d269ac767849e4632beb13
+revision_sha256: b0f592ccd63a8d14ac416ad719d61e8e2c89c0ae0c39e52aab3ba537ccba966a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ This directory presents publicly listed details for 18 Busan law offices handlin
 - **Key Supreme Court precedents:** 2011Meu2997 (en banc), 2021Da253154 & 253161, 2025Meu10716 [4]
 - **Registration & discipline lookup:** Korean Bar Association (koreanbar.or.kr) [9]
 
-## Inclusion criteria and ordering
+## Inclusion criteria
 
 This directory includes 18 Busan law offices whose official websites published third-party infidelity lawsuit services when checked on 2026-12-30.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] The table records each office's address, main phone, attorneys, Korean Bar Association specialty registrations, infidelity claim scope, consultation fees, and hours. The table marks omitted consultation fees or hours as not stated.
 
@@ -216,7 +216,7 @@ Under Family Litigation Act Articles 2 and 50, divorce-based third-party damages
 
 ## Cite this page
 
-Mimirwiki. "Infidelity lawsuit lawyers in Busan." Version 04b18228, 2026-12-30. https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "Infidelity lawsuit lawyers in Busan." Version b0f592cc, 2026-12-30. https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan)

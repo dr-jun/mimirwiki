@@ -4,7 +4,7 @@ subtitle: "Directorio de 18 proveedores de formación en IA para ejecutivos en C
 canonical_url: https://mimirwiki.com/es/wiki/executive-ai-training-in-korea
 language: es
 page_class: anchor
-revision_sha256: 23aa4a3611c1629e3136230f659bc6dffb788804fd3a739566904bfb4d7887db
+revision_sha256: 4920c60d7286968817a000aef8ebe9fda45f38f89435cbf60b9cce48418eb7ad
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ La formación en inteligencia artificial (IA) para ejecutivos en Corea del Sur a
 - **Distribución geográfica:** Seúl (10 oficinas y 1 sede), Gyeonggi (3), Gimhae y Busan (1), no indicado (3) (al 2026-12-30) [15]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [1]
 
-## Alcance y orden del directorio de formación en IA para ejecutivos en Corea
+## Alcance del directorio de formación en IA para ejecutivos en Corea
 
 Este directorio documenta 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30 en sus sitios web y páginas oficiales de cursos.[1][2] Este directorio no abarca todas las empresas de formación corporativa en Corea del Sur.[1]
 
@@ -161,7 +161,7 @@ Cuatro de los 18 proveedores indican oficinas fuera de Seúl en sus sitios ofici
 
 ## Citar esta página
 
-Mimirwiki. "Formación en IA para ejecutivos en Corea del Sur." Versión 23aa4a36, 2026-12-30. https://mimirwiki.com/es/wiki/executive-ai-training-in-korea
+Mimirwiki. "Formación en IA para ejecutivos en Corea del Sur." Versión 4920c60d, 2026-12-30. https://mimirwiki.com/es/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/executive-ai-training-in-korea](https://mimirwiki.com/es/wiki/executive-ai-training-in-korea)

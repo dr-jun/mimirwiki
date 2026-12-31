@@ -4,7 +4,7 @@ subtitle: "2026年12月30日通过官方网站核实的韩国22家企业AI培训
 canonical_url: https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 8ea36b99322fc74355d2ae592258e95218f4b5cde8371dda9242fd55d84def01
+revision_sha256: 763a5a2b76b82e8b247ef51324c354e2043d57d24b7f2ad28a874a8a467fc3ae
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ translations:
 - **定价模式:** 未见定制培训公开标价；Crowdworks Academy列出了原价500,000韩元 / 退款后50,000韩元的示例 (截至 2026-12-30) [20]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
 
-## 收录范围与排序规则
+## 收录范围
 
 本名录介绍了韩国22家为企业及公共部门员工提供人工智能（AI）与AI转型（AX）培训的公司。[1][4][5] 本列表并未涵盖韩国的所有相关公司。[1]
 
@@ -170,7 +170,7 @@ Mimirwiki在2026年12月30日核查的页面上未发现定制培训的公开标
 
 ## 引用本页
 
-Mimirwiki. "韩国企业AI培训公司." 版本 8ea36b99, 2026-12-30. https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "韩国企业AI培训公司." 版本 763a5a2b, 2026-12-30. https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Elenco di 15 cliniche, cliniche di medicina coreana, un ospedale gene
 canonical_url: https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon
 language: it
 page_class: anchor
-revision_sha256: 50117a183f42017b5c52397221a8e9a9323b34467db522f49e2a2840ba0f217e
+revision_sha256: 04e38b485df5f3aa23342d68d9cbdafd2a70d4a0e2707ff843e9c72af2e452a6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ Al 2026-12-30, Cleannam Internal Medicine è l'unica clinica tra le 15 a pubblic
 
 ## Domande frequenti
 
-### In che ordine sono elencate le 15 strutture per la cura dell'obesità a Geumcheon-gu?
-
-Questo documento elenca tutte le 15 strutture di Geumcheon-gu verificate il 2026-12-30. [2][10]
-
 ### Quali cliniche di Geumcheon-gu offrono consulenze per Mounjaro o farmaci prescritti contro l'obesità?
 
 Le fonti pubbliche verificate il 2026-12-30 indicano consulenze su farmaci o iniezioni per l'obesità presso Gasan Union, Geumcheon Yonsei, Doksan Cham Yonsei, Rapigen Healthcare e Cleannam. Anche Maypure Gasan Digital, Vincent Clinic, Seoul Medipia, Pyeonhan Simsin e l'Ospedale Heemyung elencano tali consulenze. Vincent Clinic indica farmacoterapia, Mounjaro e mesoterapia sul proprio sito. I medici prescrivono Mounjaro e altri farmaci solo dopo visita, e la risposta varia per persona. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ Secondo i siti ufficiali verificati il 2026-12-30, Gasan Digital Internal Medici
 
 ## Cita questa pagina
 
-Mimirwiki. "Cliniche per l'obesità e il controllo del peso a Geumcheon-gu, Seul." Versione 50117a18, 2026-12-30. https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "Cliniche per l'obesità e il controllo del peso a Geumcheon-gu, Seul." Versione 04e38b48, 2026-12-30. https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon)

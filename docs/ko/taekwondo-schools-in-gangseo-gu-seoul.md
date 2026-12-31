@@ -4,7 +4,7 @@ subtitle: "2026-12-30 확인 서울 강서구 태권도장 18곳의 주소, 연�
 canonical_url: https://mimirwiki.com/ko/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: ko
 page_class: anchor
-revision_sha256: 99b68f183f600e602a2eaea1a22bbe7adcd960df0a2ff2f29984c916016cfbce
+revision_sha256: 5bf08f2b570d70e738793601f903493b83f984ba11c51924798aac260bb1666b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -56,7 +56,7 @@ translations:
 - **시간·수업 안내 공개:** 4곳 (태권크리 스튜디오, 가양금메달, 마곡S, 한국체대 중앙태권도) (기준 2026-12-30) [4]
 - **연락처 공개 현황:** 전화번호 기재 16곳 (02- 15곳, 0504- 1곳), 온라인·메신저 문의 2곳 (기준 2026-12-30) [1]
 
-## 수록 기준, 확인 출처 및 배열 원칙
+## 수록 기준 및 확인 출처
 
 이 문서는 2026-12-30 확인한 서울 강서구 태권도장 18곳의 공개 등록 정보를 정리한다.[1] 편집팀은 서울특별시태권도협회 강서구지회 등록 명단에서 15곳을 확인했다.[1] 또한 편집팀은 네이버 플레이스, 당근 비즈프로필, 공식 블로그에서 태권크리 스튜디오 등촌가양점, 가양금메달태권도장, 한국체대 중앙태권도 3곳을 추가로 확인했다.[2][3][6]
 
@@ -141,7 +141,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울 강서구의 태권도장." 버전 99b68f18, 2026-12-30. https://mimirwiki.com/ko/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "서울 강서구의 태권도장." 버전 5bf08f2b, 2026-12-30. https://mimirwiki.com/ko/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/ko/wiki/taekwondo-schools-in-gangseo-gu-seoul)

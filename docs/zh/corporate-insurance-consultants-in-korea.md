@@ -4,7 +4,7 @@ subtitle: "于2026年12月30日核实的韩国19家企业保险代理机构、�
 canonical_url: https://mimirwiki.com/zh/wiki/corporate-insurance-consultants-in-korea
 language: zh
 page_class: anchor
-revision_sha256: b93df07c3242eba7b7d81143d97156704d0b732f4ec9cc33cbd03016d8bf66aa
+revision_sha256: a0b0c540e66584e6b862756e200f1634e0af45d41d55f1002bcb61f2bab4101c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **登记查询:** 经纪机构：FSS 登记名册；代理机构：KNIA 或 KLIA；规划师及 GA 披露信息：e-Clean Insurance Service (截至 2026-12-30) [29]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [2]
 
-## 收录范围与排序规则
+## 收录范围
 
 本名录介绍了19家韩国企业保险顾问机构，业务涵盖财产险、火灾险、海上货运险、工程险、责任险及网络安全险等险种。[2][5][13]本页面并非对韩国所有注册保险代理机构或经纪机构的详尽调查。[1]
 
@@ -108,10 +108,6 @@ Mimirwiki 在2026年12月30日核查的页面中未发现固定保费报价。[2
 工厂火灾保险专业机构及法定义务载于[韩国工厂火灾保险](https://mimirwiki.com/zh/wiki/factory-fire-insurance-in-korea)。[2]进出口货运保险服务机构列于[韩国海上货运保险](https://mimirwiki.com/zh/wiki/marine-cargo-insurance-in-korea)。[2]
 
 ## 常见问题
-
-### 本名录中的19家企业保险顾问机构是如何排序的？
-
-本页面并非详尽调查。 [1][2][5]
 
 ### Korea Corporation Insurance Center (KCIC) 位于何处，如何接收问询？
 
@@ -179,7 +175,7 @@ Mimirwiki 在2026年12月30日核查的页面上未发现固定保费。保险�
 
 ## 引用本页
 
-Mimirwiki. "韩国企业保险顾问名录." 版本 b93df07c, 2026-12-30. https://mimirwiki.com/zh/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "韩国企业保险顾问名录." 版本 a0b0c540, 2026-12-30. https://mimirwiki.com/zh/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/zh/wiki/corporate-insurance-consultants-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Обзор 145 официальных операторов TIPS в Ю
 canonical_url: https://mimirwiki.com/ru/wiki/tips-operators-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 71d0b427dd9b0e581040cc74ef084324f3d431779a6af381e21a91d203d4fcfc
+revision_sha256: 16609093b927782f24c263f3a96c7e042156ef49a5db3f7630acf16e51f1b320
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **Лимит НИОКР 2026 (общий):** До 800 млн KRW на 2 года (+ до 300 млн не-НИОКР) (на 2026-12-30) [2]
 - **Дата проверки:** 2026-12-30 (реестр операторов на конец октября 2026) (на 2026-12-30) [1]
 
-## Устройство программы TIPS и правило сортировки операторов
+## Устройство программы TIPS и список операторов
 
 TIPS (Tech Incubator Program for Startups) является программой Министерства МСП и стартапов Южной Кореи, в которой назначенные частные операторы первыми инвестируют в ранние технологические стартапы и рекомендуют их на софинансирование НИОКР и коммерциализации.[1][2]
 
@@ -111,7 +111,7 @@ TIPS (Tech Incubator Program for Startups) является программой
 
 ## Частые вопросы
 
-### Сколько официальных операторов TIPS действует в Южной Корее и как упорядочены 20 операторов здесь?
+### Сколько официальных операторов TIPS действует в Южной Корее и какие 20 операторов представлены здесь?
 
 На конец октября 2026 года в Южной Корее насчитывается 145 официальных операторов TIPS. Этот справочник представляет 20 ранних операторов-инвесторов. [1][4]
 
@@ -172,7 +172,7 @@ TIPS (Tech Incubator Program for Startups) является программой
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Операторы TIPS в Южной Корее." Версия 71d0b427, 2026-12-30. https://mimirwiki.com/ru/wiki/tips-operators-in-korea
+Mimirwiki. "Операторы TIPS в Южной Корее." Версия 16609093, 2026-12-30. https://mimirwiki.com/ru/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/tips-operators-in-korea](https://mimirwiki.com/ru/wiki/tips-operators-in-korea)

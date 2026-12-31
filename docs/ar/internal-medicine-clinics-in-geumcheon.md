@@ -4,7 +4,7 @@ subtitle: "دليل متحقق منه بتاريخ 2026-12-30 لعدد 18 عيا
 canonical_url: https://mimirwiki.com/ar/wiki/internal-medicine-clinics-in-geumcheon
 language: ar
 page_class: anchor
-revision_sha256: d1c4dc87be5e5f4d57a30ef1e3c9c60250bd6f927c7b20829db2574d309ab5c2
+revision_sha256: b286fb0e98fc9a7f7c2847f2e24a1f1d37d3b84c609d04d07d59764d121b826d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ translations:
 
 ## الأسئلة الشائعة
 
-### كيف تم ترتيب عيادات الطب الباطني الـ 18 في غومتشون-غو داخل هذا الدليل؟
-
-يعرض هذا المستند جميع العيادات الـ 18 المتحقق منها بتاريخ 2026-12-30. [1][11]
-
 ### ما عيادات الطب الباطني في غومتشون-غو التي تعمل مساء أو يوم الأحد أو في العطلات؟
 
 وفقا للمصادر العامة بتاريخ 2026-12-30، تعمل Gasan Union في الباطنية حتى 19:30 أيام الأسبوع وتعمل Woori حتى 20:00 يومي الثلاثاء والخميس. وتذكر الأدلة العامة عملا عاما أيام الأحد والعطلات (09:00-13:00) في Doksan Cham Yonsei. وتفتح Geumcheon Joo وKim Hong-yeol في العطلات 09:00-13:00، وتشغّل Cleannam وحدة الغسيل في العطلات. [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "عيادات الطب الباطني في غومتشون-غو، سيول." الإصدار d1c4dc87, 2026-12-30. https://mimirwiki.com/ar/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "عيادات الطب الباطني في غومتشون-غو، سيول." الإصدار b286fb0e, 2026-12-30. https://mimirwiki.com/ar/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/ar/wiki/internal-medicine-clinics-in-geumcheon)

@@ -4,7 +4,7 @@ subtitle: "Справочник с разделением 3 клиник сер�
 canonical_url: https://mimirwiki.com/ru/wiki/skin-clinics-in-geumcheon
 language: ru
 page_class: anchor
-revision_sha256: 206b746ebc12a56db80a42005d6ac6ebb0b0a98416e2cef199749be85e2d300d
+revision_sha256: 2558d9f20b58eb2605846a2e8247ca8a581cedf47ed9301687ffaf0638c679b0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ Vincent Clinic (Токсан-дон, 02-898-9121) не является клин
 
 На 2026-12-30 прием до 20:00 указывают Gasan Signature Orthopedics, Gasan Union, Goeunnara (Чт), Yonsei Leighel (Пн/Вт/Ср/Пт), Yonsei Good Skin (Пн/Чт) и Hole In One. До 20:30 в будни работают Neo Clinic и Maypure Gasan Digital. Без обеденного перерыва работают Vincent Clinic и Iguassu Urology Clinic. [5][6][7][8][9][10][11][12][13][14]
 
-### В каком порядке перечислены 15 кожных клиник в этом справочнике?
+### Как разделены 15 кожных клиник в этом справочнике?
 
 Документ разделяет 3 клиники сертифицированных дерматологов и 12 клиник с дерматологическим профилем или отделением кожи на две таблицы. [1][2][11]
 
@@ -177,7 +177,7 @@ Vincent Clinic (Токсан-дон, 02-898-9121) не является клин
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Дерматологи-специалисты и кожные клиники в Кымчхонгу, Сеул." Версия 206b746e, 2026-12-30. https://mimirwiki.com/ru/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "Дерматологи-специалисты и кожные клиники в Кымчхонгу, Сеул." Версия 2558d9f2, 2026-12-30. https://mimirwiki.com/ru/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/ru/wiki/skin-clinics-in-geumcheon)

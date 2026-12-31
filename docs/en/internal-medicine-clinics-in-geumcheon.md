@@ -4,7 +4,7 @@ subtitle: "Directory of 18 internal medicine clinics in Gasan-dong, Doksan-dong,
 canonical_url: https://mimirwiki.com/wiki/internal-medicine-clinics-in-geumcheon
 language: en
 page_class: anchor
-revision_sha256: 16e9476b55c90bfe5dac5f8035fd752486f0243a1c81ba665ff33adfa1940039
+revision_sha256: 9664b9fed84e829e228a11828ac879301f4a3e6c9c693020e098a090309f7232
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ For example, HIRA records checked on 2026-12-30 list five registered departments
 
 ## Frequently asked questions
 
-### How are the 18 internal medicine clinics in Geumcheon-gu ordered in this directory?
-
-This document lists all 18 Geumcheon-gu internal medicine clinics checked on 2026-12-30. [1][11]
-
 ### Which Geumcheon-gu internal medicine clinics offer evening, Sunday, or holiday hours?
 
 Based on public sources checked on 2026-12-30, Gasan Union Clinic runs weekday internal medicine until 19:30, and Woori Internal Medicine stays open until 20:00 on Tuesdays and Thursdays. Public guides list Sunday and holiday general care (09:00-13:00) at Doksan Cham Yonsei Clinic. Geumcheon Joo and Kim Hong-yeol open 09:00-13:00 on holidays, and Cleannam runs its dialysis unit on holidays. Patients should confirm exact cut-off times by phone before visiting. [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ Gasan Digital Internal Medicine lists Mon-Fri 08:30-19:00 on its website, wherea
 
 ## Cite this page
 
-Mimirwiki. "Internal medicine clinics in Geumcheon-gu, Seoul." Version 16e9476b, 2026-12-30. https://mimirwiki.com/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "Internal medicine clinics in Geumcheon-gu, Seoul." Version 9664b9fe, 2026-12-30. https://mimirwiki.com/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/wiki/internal-medicine-clinics-in-geumcheon)

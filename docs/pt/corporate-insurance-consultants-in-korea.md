@@ -4,7 +4,7 @@ subtitle: "Diretório de 19 agências, corretoras e plataformas de comparação 
 canonical_url: https://mimirwiki.com/pt/wiki/corporate-insurance-consultants-in-korea
 language: pt
 page_class: anchor
-revision_sha256: 27efc1ffd9069786df722695b102ff5f2515102bb362e632335e83b0e003a53b
+revision_sha256: 0fc75dfd55ccc9fdccc79bfa61eaa06227d62ac625c21ec9479eeda7c685c790
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ Este diretório lista 19 agências, corretoras e plataformas de comparação de 
 - **Consulta de registo:** Corretores: registo do FSS; Agências: KNIA ou KLIA; Planeadores e divulgações de GA: e-Clean Insurance Service (em 2026-12-30) [29]
 - **Data de verificação:** 2026-12-30 (em 2026-12-30) [2]
 
-## Âmbito e regra de ordenação
+## Âmbito da lista
 
 Este diretório apresenta o perfil de 19 consultores sul-coreanos de seguros empresariais que cobrem os ramos patrimonial, incêndio, carga marítima, construção, responsabilidade civil e riscos cibernéticos.[2][5][13] Esta página não constitui um levantamento exaustivo de todas as agências ou corretoras registadas na Coreia do Sul.[1]
 
@@ -108,10 +108,6 @@ Os endereços, números de telefone, horários, ramos de cobertura e números de
 Especialistas em seguro contra incêndio industrial e obrigações legais constam em [Seguro contra incêndio industrial na Coreia](https://mimirwiki.com/pt/wiki/factory-fire-insurance-in-korea).[2] Os prestadores de cobertura de carga de importação e exportação estão listados em [Seguro de carga marítima na Coreia](https://mimirwiki.com/pt/wiki/marine-cargo-insurance-in-korea).[2]
 
 ## Perguntas frequentes
-
-### Como estão ordenados os 19 consultores de seguros empresariais neste diretório?
-
-Esta página não constitui um levantamento exaustivo. [1][2][5]
 
 ### Onde está localizado o Korea Corporation Insurance Center (KCIC) e como recebe consultas?
 
@@ -179,7 +175,7 @@ A Mimirwiki não encontrou prémios fixos nas páginas consultadas em 2026-12-30
 
 ## Citar esta página
 
-Mimirwiki. "Consultores de seguros empresariais na Coreia." Versão 27efc1ff, 2026-12-30. https://mimirwiki.com/pt/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "Consultores de seguros empresariais na Coreia." Versão 0fc75dfd, 2026-12-30. https://mimirwiki.com/pt/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/pt/wiki/corporate-insurance-consultants-in-korea)

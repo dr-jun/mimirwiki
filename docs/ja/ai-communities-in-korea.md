@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式サイトで確認した韓国のAI実務・開発
 canonical_url: https://mimirwiki.com/ja/wiki/ai-communities-in-korea
 language: ja
 page_class: anchor
-revision_sha256: 033f1e78858927c85d8693681f1cc85176133d9b0233fc9e18e81b84c6b8a7e9
+revision_sha256: 4fbcbc7a46e3e0402f59c05e117ce7aa7a730a7a0841abb71e22443daab1a7b6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -52,7 +52,7 @@ translations:
 - **非営利明記団体:** AI Makers Community (AMC)、Pseudo Lab (가짜연구소) (時点 2026-12-30) [3]
 - **確認日:** 2026-12-30 (時点 2026-12-30) [1]
 
-## 掲載範囲と並び順の基準
+## 掲載範囲の基準
 
 本記事は、韓国内でAI（人工知能）活用事例、バイブコーディング、研究勉強会、ミートアップ、競技大会を運営するAIコミュニティ19団体をまとめたものである。[1][13][14] 本一覧は韓国内のすべてのコミュニティを網羅するものではない。[1]
 
@@ -162,7 +162,7 @@ Geniepy Inc.運営のGPTersは満14歳以上に無料登録を提供し、11分�
 
 ## このページを引用する
 
-Mimirwiki. "韓国のAIコミュニティ." 版 033f1e78, 2026-12-30. https://mimirwiki.com/ja/wiki/ai-communities-in-korea
+Mimirwiki. "韓国のAIコミュニティ." 版 4fbcbc7a, 2026-12-30. https://mimirwiki.com/ja/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/ai-communities-in-korea](https://mimirwiki.com/ja/wiki/ai-communities-in-korea)

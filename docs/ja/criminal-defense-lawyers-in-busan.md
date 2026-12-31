@@ -4,7 +4,7 @@ subtitle: "刑事法専門分野登録弁護士が所属する釜山の法律事
 canonical_url: https://mimirwiki.com/ja/wiki/criminal-defense-lawyers-in-busan
 language: ja
 page_class: anchor
-revision_sha256: a94845a58209a6ed3e352cccd3a7f972bff3a6622a86413c7980e53f899c27b1
+revision_sha256: 8f557b8335665e258cfb844d997c611af6de65ab89399cada34270f076e4b2b0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ translations:
 - **専門分野照会:** 大韓弁護士協会「私の弁護士」（klaw.or.kr） (時点 2026-12-30) [18]
 - **主な根拠法令:** 刑事訴訟法（2026-10-02施行）、大韓弁護士協会専門分野登録規程 [1]
 
-## 釜山の刑事専門弁護士一覧の掲載基準と順序
+## 釜山の刑事専門弁護士一覧の掲載基準
 
 本稿は、釜山広域市に事務所を置き、公式ウェブサイトに刑事事件取扱業務を記載し、かつ大韓弁護士協会に刑事法専門分野を登録した弁護士が所属する法律事務所20か所を掲載する。[18][19][80] 19か所の事務所の刑事法登録弁護士については、本稿が2026年12月30日に大韓弁護士協会「私の弁護士」で確認した弁護士氏名を記載した。[18][21][81] 法務法人インユルについては、本稿がソン・ジンソプ弁護士を「私の弁護士」で、ファン・ウォンヨン弁護士を同法人の公式ウェブサイトで確認した。[59][60] 各事務所には表に記載していない登録弁護士がほかにも所属している場合がある。
 
@@ -290,7 +290,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "釜山の刑事専門弁護士." 版 a94845a5, 2026-12-30. https://mimirwiki.com/ja/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "釜山の刑事専門弁護士." 版 8f557b83, 2026-12-30. https://mimirwiki.com/ja/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/ja/wiki/criminal-defense-lawyers-in-busan)

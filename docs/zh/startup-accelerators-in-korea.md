@@ -4,7 +4,7 @@ subtitle: "2026-12-30 依据官网与 TIPS 公开名录核实的 20 家韩国创
 canonical_url: https://mimirwiki.com/zh/wiki/startup-accelerators-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 13cfd3dc016f8efc67bd05b41c83fcec0870d6d46a13b059842440426f7f7dee
+revision_sha256: 3eb8915ef90da56662ec286e6b8b01a31907e2230b3708dfc8d3191d89056f2f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **核实日期:** 2026-12-30（TIPS 名录截至 2026 年 10 月末） (截至 2026-12-30) [3]
 - **关联名录:** 韩国加速器种子投资条款、韩国 TIPS 运营机构 (截至 2026-12-30) [3]
 
-## 韩国创业加速器名录的范围与排序规则
+## 韩国创业加速器名录的范围
 
 本文涵盖 2026-12-30 通过各机构官网和 2026 年 10 月末 145 家 TIPS 公开名录核实的 20 家韩国创业加速器。[1][3] 本文并未收录韩国全部注册创业加速器。[3]
 
@@ -168,7 +168,7 @@ Bigbang Angels、Bluepoint Partners、FuturePlay、Mashup Ventures、New Paradig
 
 ## 引用本页
 
-Mimirwiki. "韩国的创业加速器." 版本 13cfd3dc, 2026-12-30. https://mimirwiki.com/zh/wiki/startup-accelerators-in-korea
+Mimirwiki. "韩国的创业加速器." 版本 3eb8915e, 2026-12-30. https://mimirwiki.com/zh/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/startup-accelerators-in-korea](https://mimirwiki.com/zh/wiki/startup-accelerators-in-korea)

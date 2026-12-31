@@ -4,7 +4,7 @@ subtitle: "دليل يفصل بين 3 عيادات لأخصائيي الجلدي
 canonical_url: https://mimirwiki.com/ar/wiki/skin-clinics-in-geumcheon
 language: ar
 page_class: anchor
-revision_sha256: ef10290b7c27fc460abb4b7ef0f2c9698b5ff74f550d8e2a6683734ac478dc7d
+revision_sha256: 033d3f4be73dbe074526a0cdf81bfea206ff0d8fb2fb2fae248af671af142092
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ translations:
 
 بتاريخ 2026-12-30، تدرج Gasan Signature Orthopedics وGasan Union وGoeunnara (الخميس) وYonsei Leighel (الاثنين/الثلاثاء/الأربعاء/الجمعة) وYonsei Good Skin (الاثنين/الخميس) وHole In One ساعات حتى 20:00. وتعمل Neo Clinic وMaypure Gasan Digital حتى 20:30 أيام الأسبوع. وتعمل Vincent Clinic وIguassu Urology Clinic دون استراحة غداء. [5][6][7][8][9][10][11][12][13][14]
 
-### كيف رتّب هذا الدليل عيادات البشرة الـ 15؟
+### كيف قسّم هذا الدليل عيادات البشرة الـ 15؟
 
 يفصل هذا المستند بين عيادات أخصائيي الجلدية الـ 3 وعيادات البشرة أو الجلدية الـ 12 في جدولين مستقلين. [1][2][11]
 
@@ -177,7 +177,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "أخصائيو الجلدية وعيادات البشرة في غومتشون-غو، سيول." الإصدار ef10290b, 2026-12-30. https://mimirwiki.com/ar/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "أخصائيو الجلدية وعيادات البشرة في غومتشون-غو، سيول." الإصدار 033d3f4b, 2026-12-30. https://mimirwiki.com/ar/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/ar/wiki/skin-clinics-in-geumcheon)

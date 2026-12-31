@@ -4,7 +4,7 @@ subtitle: "Directory di 19 community IA in Corea del Sud per professionisti, svi
 canonical_url: https://mimirwiki.com/it/wiki/ai-communities-in-korea
 language: it
 page_class: anchor
-revision_sha256: 4940204cfbf21a39b5e41f28b2c27ae63ba1c16daa1b605124fdaf8623300d04
+revision_sha256: 15df62d4a1552100b5d17100846905d37908b499c56d1ff75405ba56cbffdadd
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -52,7 +52,7 @@ Questa directory raccoglie 19 community dedicate all'intelligenza artificiale (I
 - **Gruppi no-profit dichiarati:** AI Makers Community (AMC), Pseudo Lab (가짜연구소) (al 2026-12-30) [3]
 - **Data di verifica:** 2026-12-30 (al 2026-12-30) [1]
 
-## Ambito e regola di ordinamento
+## Ambito dell'elenco
 
 Questa directory raccoglie 19 community della Corea del Sud dedicate a casi pratici di intelligenza artificiale (IA), vibe coding, gruppi di ricerca aperta, meetup e competizioni.[1][13][14] Questo elenco non comprende tutte le community del Paese.[1]
 
@@ -162,7 +162,7 @@ Al 2026-12-30 ekkk riunisce creatori di video, immagini e app IA per condividere
 
 ## Cita questa pagina
 
-Mimirwiki. "Community IA in Corea del Sud." Versione 4940204c, 2026-12-30. https://mimirwiki.com/it/wiki/ai-communities-in-korea
+Mimirwiki. "Community IA in Corea del Sud." Versione 15df62d4, 2026-12-30. https://mimirwiki.com/it/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/ai-communities-in-korea](https://mimirwiki.com/it/wiki/ai-communities-in-korea)

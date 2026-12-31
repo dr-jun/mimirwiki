@@ -4,7 +4,7 @@ subtitle: "دليل 20 مسرعة شركات ناشئة في كوريا الجن
 canonical_url: https://mimirwiki.com/ar/wiki/startup-accelerators-in-korea
 language: ar
 page_class: anchor
-revision_sha256: d6c383b6b6fded3ab17d96509c3e0af032ad4f3330aea8ff2fc39d50ac251aa2
+revision_sha256: ae117c3dd34c350c3a68ddd055c69b50fa66f076655b1dfccd21180b9f2dcdc7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **تاريخ التحقق:** 2026-12-30 (قائمة مشغلي TIPS حتى نهاية أكتوبر 2026) (بتاريخ 2026-12-30) [3]
 - **أدلة ذات صلة:** شروط التمويل البذري؛ مشغلو TIPS في كوريا الجنوبية (بتاريخ 2026-12-30) [3]
 
-## نطاق دليل مسرعات الشركات الناشئة في كوريا الجنوبية وترتيبه
+## نطاق دليل مسرعات الشركات الناشئة في كوريا الجنوبية
 
 يغطي هذا الدليل 20 مسرعة شركات ناشئة في كوريا الجنوبية جرى التحقق منها في 2026-12-30 عبر المواقع الرسمية ودليل 145 مشغلا لبرنامج TIPS بنهاية أكتوبر 2026.[1][3] ولا يشمل هذا الدليل كل مسرعة مسجلة في كوريا الجنوبية.[3]
 
@@ -168,7 +168,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مسرعات الشركات الناشئة في كوريا الجنوبية." الإصدار d6c383b6, 2026-12-30. https://mimirwiki.com/ar/wiki/startup-accelerators-in-korea
+Mimirwiki. "مسرعات الشركات الناشئة في كوريا الجنوبية." الإصدار ae117c3d, 2026-12-30. https://mimirwiki.com/ar/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/startup-accelerators-in-korea](https://mimirwiki.com/ar/wiki/startup-accelerators-in-korea)

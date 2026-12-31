@@ -4,7 +4,7 @@ subtitle: "Información pública de 18 despachos de herencias en Busan, tarifas 
 canonical_url: https://mimirwiki.com/es/wiki/inheritance-lawyers-in-busan
 language: es
 page_class: anchor
-revision_sha256: 358c0d5fbbee04d5cf97199320a6c9ad36b9d59cc7ce4206873015cbe7ef263e
+revision_sha256: e233789dfc72565a5c4b922d35deb3b7f34a46c17457e223bc9308c1ebea9b6c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ Este directorio reúne información pública de 18 despachos de abogados de here
 - **Fallo constitucional:** Tribunal Constitucional 2020Heonga4 (2024-04-25) [3]
 - **Verificación colegial:** Colegio de Abogados de Corea (koreanbar.or.kr) [6]
 
-## Criterios de inclusión y orden
+## Criterios de inclusión
 
 Este directorio incluye 18 despachos de abogados de Busan cuyos sitios oficiales mostraban servicios de herencias al revisarlos el 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] La tabla recoge dirección, teléfono principal, abogados, especialidades registradas en el Colegio de Abogados de Corea, materias sucesorias, tarifas de consulta y horarios. La tabla indica no indicado cuando un sitio omite tarifas u horarios.
 
@@ -206,7 +206,7 @@ El Tribunal de Familia de Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) ejerce 
 
 ## Citar esta página
 
-Mimirwiki. "Abogados de herencias en Busan." Versión 358c0d5f, 2026-12-30. https://mimirwiki.com/es/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Abogados de herencias en Busan." Versión e233789d, 2026-12-30. https://mimirwiki.com/es/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/es/wiki/inheritance-lawyers-in-busan)

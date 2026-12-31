@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 22 Anbietern für betriebliche KI-Weiterbildung in S�
 canonical_url: https://mimirwiki.com/de/wiki/corporate-ai-training-companies-in-korea
 language: de
 page_class: anchor
-revision_sha256: 2997a60a1f4ccaee4c547d49dc857938a961a6f8fe706fa4af530f1db592b3e4
+revision_sha256: 3b0282d46167730943a6f46533e11f06873a76160de000665522eebd09a549f8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ Dieses Verzeichnis führt 22 Unternehmen für betriebliche KI-Weiterbildung in S
 - **Preismodell:** Listenpreise für maßgeschneiderte Schulungen nicht gefunden; Crowdworks Academy nennt Beispiel mit regulär 500.000 KRW / 50.000 KRW nach Rückerstattung (Stand 2026-12-30) [20]
 - **Überprüfungsdatum:** 30.12.2026 (Stand 2026-12-30) [1]
 
-## Umfang und Sortierregel
+## Umfang der Liste
 
 Dieses Verzeichnis porträtiert 22 Unternehmen in Südkorea, die Schulungen zu künstlicher Intelligenz (KI; AI) und KI-Transformation (AI transformation, AX) für Beschäftigte in Unternehmen und im öffentlichen Sektor anbieten.[1][4][5] Diese Liste umfasst nicht jedes Unternehmen in Südkorea.[1]
 
@@ -170,7 +170,7 @@ Gemäß Überprüfung am 30.12.2026 bietet CMDSPACE Executive Coaching sowie ein
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Unternehmen für betriebliche KI-Weiterbildung in Südkorea." Version 2997a60a, 2026-12-30. https://mimirwiki.com/de/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "Unternehmen für betriebliche KI-Weiterbildung in Südkorea." Version 3b0282d4, 2026-12-30. https://mimirwiki.com/de/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/de/wiki/corporate-ai-training-companies-in-korea)

@@ -4,7 +4,7 @@ subtitle: "ボストン市内のブランチカフェ・レストラン19店舗�
 canonical_url: https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston
 language: ja
 page_class: anchor
-revision_sha256: bacdb4190da79408efffe459320f868e5658e2099b5f614db213d14686b4678c
+revision_sha256: 4cac6739d51598838036b9aa470fc103891f9b72ad9670442c71b041f925cdd6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -55,7 +55,7 @@ translations:
 - **シャクシュカ価格帯:** 掲載4店舗で$18から$22.50（Cafe WeekendはGrubhub 2026-12-28で$22.50、店内価格は異なる場合あり） (時点 2026-12-29) [3]
 - **ライセンス確認元:** ボストン市ライセンス委員会API（全19件がActive、Cafe Weekendの許可定員は37名） (時点 2026-12-30) [1]
 
-## ボストンのブランチ店舗一覧の対象範囲と配列順
+## ボストンのブランチ店舗一覧の対象範囲
 
 本ディレクトリはボストン市内に所在するブランチカフェ・レストラン19店舗を対象としており、Cambridge、Brookline、およびSomervilleの店舗を除外している。[1] 本ディレクトリはボストン市内のすべてのブランチ店舗を掲載しているわけではない。各情報の出典は表の各行に示し、2026-12-29および2026-12-30に確認した。[1][2][40]
 
@@ -224,7 +224,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ボストンのブランチカフェ・レストラン." 版 bacdb419, 2026-12-30. https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston
+Mimirwiki. "ボストンのブランチカフェ・レストラン." 版 4cac6739, 2026-12-30. https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston](https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston)

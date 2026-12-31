@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित चोंगदाम-द�
 canonical_url: https://mimirwiki.com/hi/wiki/skin-clinics-in-cheongdam
 language: hi
 page_class: anchor
-revision_sha256: 1beaadf0a4872b7a1afc6f2b9ef2d35c4ac5f73d8f30f7fce0ad3e90c87288ed
+revision_sha256: 87ff69b28c87c10cabedbe48bfd6600455f96f45ec9a914e6fc5c21d3208839d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ translations:
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-### चोंगदाम-दोंग के 20 त्वचाविज्ञान और स्किन क्लिनिक किस क्रम में रखे गए हैं?
-
-यह निर्देशिका 2026-12-30 को सत्यापित चोंगदाम-दोंग के सभी 20 क्लिनिकों को रखती है। [1][18]
-
 ### कोरिया में 'त्वचाविज्ञान क्लिनिक' और त्वचाविज्ञान घोषित 'क्लिनिक' में क्या अंतर है?
 
 कोरियाई चिकित्सा कानून के तहत केवल बोर्ड-प्रमाणित त्वचाविशेषज्ञों द्वारा स्थापित क्लिनिक ही नाम में 'त्वचाविज्ञान क्लिनिक' (피부과의원) उपयोग करते हैं। सामान्य चिकित्सकों या अन्य विशेषज्ञों के क्लिनिक जो त्वचाविज्ञान घोषित करते हैं वे 'क्लिनिक' (의원) कहलाते हैं और उनमें शून्य त्वचाविशेषज्ञ होते हैं। रोगी HIRA पर विशेषज्ञ संख्या देख सकते हैं। [1]
@@ -175,7 +171,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सियोल के चोंगदाम-दोंग में त्वचाविज्ञान और स्किन क्लिनिक." संस्करण 1beaadf0, 2026-12-30. https://mimirwiki.com/hi/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "सियोल के चोंगदाम-दोंग में त्वचाविज्ञान और स्किन क्लिनिक." संस्करण 87ff69b2, 2026-12-30. https://mimirwiki.com/hi/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/hi/wiki/skin-clinics-in-cheongdam)

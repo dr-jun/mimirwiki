@@ -4,7 +4,7 @@ subtitle: "बोस्टन के 15 इलाकों में 18 सत�
 canonical_url: https://mimirwiki.com/hi/wiki/cafes-in-boston
 language: hi
 page_class: anchor
-revision_sha256: 64256433fe4907e9f8f90f2e0ba86bfe65faf9aebacd2778bfcfcffeaad664ca
+revision_sha256: 3ce595a5cc3ae219c2aa45a8c45d45b8438eec338303914934d4b717db9a6940
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -55,7 +55,7 @@ translations:
 - **घोषित टेबल आरक्षण:** Beacon Hill Books & Cafe (OpenTable, अधिकतम 8); Tatte (केवल वॉक-इन) (स्थिति 2026-12-30) [5]
 - **सत्यापन तिथि:** 2026-12-30 [1]
 
-## बोस्टन में कैफ़े का दायरा और संपादकीय क्रम
+## बोस्टन में कैफ़े का दायरा
 
 यह तटस्थ संदर्भ निर्देशिका 2026-12-30 की स्थिति के अनुसार बोस्टन शहर के 15 इलाकों में 18 कैफ़े को शामिल करती है।[1][24] यह पृष्ठ बोस्टन के हर कॉफ़ी शॉप की संपूर्ण गणना नहीं है। Mimirwiki ने 2026-12-30 को पते, फ़ोन नंबर, संचालन समय और मेनू मूल्यों का सत्यापन किया।[1][3] Mimirwiki ने ये रिकॉर्ड आधिकारिक कैफ़े वेबसाइटों, आधिकारिक PDF मेनू, ऑर्डरिंग प्लेटफ़ॉर्म और सिटी ऑफ़ बोस्टन लाइसेंसिंग डेटा से लिए।[1][5][31]
 
@@ -243,7 +243,7 @@ George Howell Coffee ऑनलाइन टेकआउट ऑर्डर औ�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बोस्टन में कैफ़े." संस्करण 64256433, 2026-12-30. https://mimirwiki.com/hi/wiki/cafes-in-boston
+Mimirwiki. "बोस्टन में कैफ़े." संस्करण 3ce595a5, 2026-12-30. https://mimirwiki.com/hi/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/cafes-in-boston](https://mimirwiki.com/hi/wiki/cafes-in-boston)

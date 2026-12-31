@@ -4,7 +4,7 @@ subtitle: "Riferimento di mercato Matring del 2026-12-07 e tariffe pubblicate co
 canonical_url: https://mimirwiki.com/it/wiki/taekwondo-class-prices-in-seoul
 language: it
 page_class: anchor
-revision_sha256: a253a31c1ddc34242b7faec9e3783bde7ec4051185fccf33186a7d8f5ea2769f
+revision_sha256: 8581275e7934984a1f31955ad897cc744483a1f07cb369bc9f8b2017bac1157b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ I prezzi dei corsi di taekwondo a Seul comprendono abbonamenti mensili, pacchett
 - **Adulti/altri pubblicati:** 15 scuole pubblicano prezzi (5 non indicati; 8 pubblicano sia bambini sia adulti) (al 2026-12-30) [15]
 - **Costi extra divulgati:** Iscrizione in 2 (50,000 & 10,000 KRW), navetta in 2 (10,000-20,000 KRW/mese), 16 non indicati (al 2026-12-30) [21]
 
-## Riferimento di mercato a Seul e regola di ordinamento
+## Riferimento di mercato a Seul
 
 L'indagine Matring del 2026-12-07 (verificata il 2026-12-30) rileva una mediana di 160,000 KRW per la retta mensile minima adulti tra 32 scuole di Seul che pubblicano i prezzi.[1] La fascia complessiva delle tariffe minime mensili adulti va da 100,000 KRW a 250,000 KRW.[1]
 
@@ -169,7 +169,7 @@ Gaon Taekwondo pubblica 430,000-550,000 KRW per tre mesi e 860,000-1,100,000 KRW
 
 ## Cita questa pagina
 
-Mimirwiki. "Prezzi dei corsi di taekwondo a Seul." Versione a253a31c, 2026-12-30. https://mimirwiki.com/it/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "Prezzi dei corsi di taekwondo a Seul." Versione 8581275e, 2026-12-30. https://mimirwiki.com/it/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/it/wiki/taekwondo-class-prices-in-seoul)

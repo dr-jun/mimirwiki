@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 사이트 기준으로 정리한 한국 소상공�
 canonical_url: https://mimirwiki.com/ko/wiki/ai-education-for-small-business-owners-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 18895e66036645ded38d804654bbb347a89e06194136df583e1d3b369831a758
+revision_sha256: da6f9f588aad58e7d330e0ef0bf4e706f619732b50ea9697f433bb284e857e00
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -53,7 +53,7 @@ translations:
 - **비용 구조:** 국비지원 무료, 상시 무료 VOD, 무료 재능기부, 유료 강의·평생교육이용권 (기준 2026-12-30) [18]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [1]
 
-## 목록 범위와 정렬 원칙
+## 목록 범위
 
 이 문서는 소상공인과 1인 창업자를 위한 AI 활용·마케팅 교육을 운영하는 공공 프로그램, 재단, 민간 교육기관 17곳을 정리한다.[1][10][18] 이 목록은 국내 전체 소상공인 교육 과정을 망라한 전수 조사가 아니다.[1]
 
@@ -156,7 +156,7 @@ AITY(에이티코리아)는 소상공인에게 AI 기초, Canva·미리캔버스
 
 ## 이 문서 인용하기
 
-Mimirwiki. "소상공인을 위한 AI 교육." 버전 18895e66, 2026-12-30. https://mimirwiki.com/ko/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "소상공인을 위한 AI 교육." 버전 da6f9f58, 2026-12-30. https://mimirwiki.com/ko/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/ko/wiki/ai-education-for-small-business-owners-in-korea)

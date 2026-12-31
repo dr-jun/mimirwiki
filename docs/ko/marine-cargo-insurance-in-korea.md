@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 페이지 기준으로 정리한 한국 수출입 �
 canonical_url: https://mimirwiki.com/ko/wiki/marine-cargo-insurance-in-korea
 language: ko
 page_class: anchor
-revision_sha256: e1ec3b206b611770116e1587f04060d4e0b3936a62079c216ea609705583bb81
+revision_sha256: 1a97d0aebafdd2c0a505b0b77cb3f5ae2b7fa2bc58c1162dde821203e8208d05
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -53,7 +53,7 @@ translations:
 - **등록 확인처:** 중개사: 금융감독원 등록여부 조회 / 대리점: 손해보험협회·생명보험협회 / 설계사·법인대리점 공시: e-클린보험서비스 (기준 2026-12-30) [13]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [3]
 
-## 목록 범위와 정렬 원칙
+## 목록 범위
 
 이 문서는 수출입 해상·항공 적하보험과 운송·화물배상책임 보험을 상담하거나 인수하는 14곳과 정책 무역보험 기관 한국무역보험공사(K-SURE) 1곳을 정리한다.[2][3][6] 이 목록은 국내 모든 기관을 담은 전수 조사가 아니다.[1]
 
@@ -104,10 +104,6 @@ DB손해보험, 삼성화재, 라이나손해보험(Chubb, 옛 이름 에이스�
 독자는 [한국의 기업보험 상담 회사](https://mimirwiki.com/ko/wiki/corporate-insurance-consultants-in-korea) 문서에서 배상책임·건설·사이버 등 기업보험 전반을 볼 수 있다.[3] 제조 시설 화재보험 정보는 [공장 화재보험을 상담하는 곳](https://mimirwiki.com/ko/wiki/factory-fire-insurance-in-korea) 문서에 정리되어 있다.[3]
 
 ## 자주 묻는 질문
-
-### 이 문서에 실린 적하보험 관련 기관 15곳은 어떤 순서로 정렬되어 있습니까?
-
-이 문서는 전수 조사가 아닙니다. [1][3][6]
 
 ### 한국무역보험공사(K-SURE)에서도 운송 중 화물 파손 적하보험에 가입할 수 있습니까?
 
@@ -172,7 +168,7 @@ DB손해보험, 삼성화재, 라이나손해보험(Chubb, 옛 이름 에이스�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "적하보험을 상담하는 곳." 버전 e1ec3b20, 2026-12-30. https://mimirwiki.com/ko/wiki/marine-cargo-insurance-in-korea
+Mimirwiki. "적하보험을 상담하는 곳." 버전 1a97d0ae, 2026-12-30. https://mimirwiki.com/ko/wiki/marine-cargo-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/marine-cargo-insurance-in-korea](https://mimirwiki.com/ko/wiki/marine-cargo-insurance-in-korea)

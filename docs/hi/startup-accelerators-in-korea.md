@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित दक्षिण को�
 canonical_url: https://mimirwiki.com/hi/wiki/startup-accelerators-in-korea
 language: hi
 page_class: anchor
-revision_sha256: 75294f8b1df6c29d75c4ea357dc75be877a86409d34d48bdd665d52935837349
+revision_sha256: 9e5543f2081f2bb1de0278047af63a450fffecdb4ddb1757626323a75a253a85
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **सत्यापन तिथि:** 2026-12-30 (TIPS संचालक सूची अक्टूबर 2026 अंत तक) (स्थिति 2026-12-30) [3]
 - **संबंधित निर्देशिकाएं:** सीड निवेश शर्तें; दक्षिण कोरिया में TIPS संचालक (स्थिति 2026-12-30) [3]
 
-## दक्षिण कोरिया के स्टार्टअप एक्सेलरेटर निर्देशिका का दायरा और क्रम
+## दक्षिण कोरिया के स्टार्टअप एक्सेलरेटर निर्देशिका का दायरा
 
 यह निर्देशिका 2026-12-30 को आधिकारिक वेबसाइटों और अक्टूबर 2026 के अंत की 145-संचालक TIPS सूची से सत्यापित दक्षिण कोरिया के 20 स्टार्टअप एक्सेलरेटर को शामिल करती है।[1][3] यह निर्देशिका दक्षिण कोरिया के सभी पंजीकृत एक्सेलरेटर को सूचीबद्ध नहीं करती।[3]
 
@@ -168,7 +168,7 @@ Bigbang Angels, Bluepoint Partners, FuturePlay, Mashup Ventures, New Paradigm In
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में स्टार्टअप एक्सेलरेटर." संस्करण 75294f8b, 2026-12-30. https://mimirwiki.com/hi/wiki/startup-accelerators-in-korea
+Mimirwiki. "दक्षिण कोरिया में स्टार्टअप एक्सेलरेटर." संस्करण 9e5543f2, 2026-12-30. https://mimirwiki.com/hi/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/startup-accelerators-in-korea](https://mimirwiki.com/hi/wiki/startup-accelerators-in-korea)

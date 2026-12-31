@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 15 Praxen, Kliniken für koreanische Medizin, einem K
 canonical_url: https://mimirwiki.com/de/wiki/obesity-clinics-in-geumcheon
 language: de
 page_class: anchor
-revision_sha256: 3f4ceef0ef309178e90c44fce216d83d59c957245087df7f5edcd42f7e30d251
+revision_sha256: be185792ed881f4db4881b0981430dc37c9e432bf7423dd3b7799c9b3981d445
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ Zum Prüfdatum 2026-12-30 veröffentlicht unter den 15 Einrichtungen allein Clea
 
 ## Häufig gestellte Fragen
 
-### Nach welchem Kriterium sind die 15 Adipositas-Einrichtungen in Geumcheon-gu geordnet?
-
-Dieses Dokument erfasst alle 15 am 2026-12-30 geprüften Einrichtungen in Geumcheon-gu. [2][10]
-
 ### Welche Praxen in Geumcheon-gu bieten Beratungen zu Mounjaro oder verschreibungspflichtigen Adipositas-Medikamenten an?
 
 Öffentliche Quellen vom 2026-12-30 nennen Beratungen zu Adipositas-Medikamenten oder Injektionen bei Gasan Union, Geumcheon Yonsei, Doksan Cham Yonsei, Rapigen Healthcare und Cleannam. Maypure Gasan Digital, Vincent Clinic, Seoul Medipia, Pyeonhan Simsin und Heemyung Hospital führen solche Beratungen ebenfalls auf. Vincent Clinic nennt Pharmakotherapie, Mounjaro und Mesotherapie auf seiner Website. Ärzte verschreiben Mounjaro und andere Präparate ausschließlich nach Untersuchung, und individuelle Reaktionen unterscheiden sich. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ Laut offiziellen Websites vom 2026-12-30 verbinden Gasan Digital Internal Medici
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Adipositas- und Gewichtsmanagement-Kliniken in Geumcheon-gu, Seoul." Version 3f4ceef0, 2026-12-30. https://mimirwiki.com/de/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "Adipositas- und Gewichtsmanagement-Kliniken in Geumcheon-gu, Seoul." Version be185792, 2026-12-30. https://mimirwiki.com/de/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/de/wiki/obesity-clinics-in-geumcheon)

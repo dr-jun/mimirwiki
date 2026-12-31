@@ -4,7 +4,7 @@ subtitle: "Справочник 18 терапевтических клиник �
 canonical_url: https://mimirwiki.com/ru/wiki/internal-medicine-clinics-in-geumcheon
 language: ru
 page_class: anchor
-revision_sha256: 6fe8fa6369db05b51e0b390bba8c4249fced92980024b5928b3fc340915d22c5
+revision_sha256: 12c62ac7460553a7183c7a9f6ca0e742d48f067cf87bfe4baab846e27586bc1f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ translations:
 
 ## Частые вопросы
 
-### В каком порядке перечислены 18 клиник внутренней медицины Кымчхонгу в этом справочнике?
-
-Документ перечисляет все 18 клиник Кымчхонгу, проверенных 2026-12-30. [1][11]
-
 ### Какие терапевтические клиники в Кымчхонгу работают вечером, по воскресеньям или в праздники?
 
 По публичным данным на 2026-12-30, Gasan Union ведет терапевтический прием до 19:30 в будни, а Woori до 20:00 по вторникам и четвергам. Doksan Cham Yonsei по открытым данным ведет общий прием в воскресенье и праздники с 09:00 до 13:00. Geumcheon Joo и Kim Hong-yeol открыты по праздникам с 09:00 до 13:00, а Cleannam проводит диализ и в праздники. [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ Gasan Digital указывает на сайте Пн-Пт 08:30-19:00, тогд
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Клиники внутренней медицины в Кымчхонгу, Сеул." Версия 6fe8fa63, 2026-12-30. https://mimirwiki.com/ru/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "Клиники внутренней медицины в Кымчхонгу, Сеул." Версия 12c62ac7, 2026-12-30. https://mimirwiki.com/ru/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/ru/wiki/internal-medicine-clinics-in-geumcheon)

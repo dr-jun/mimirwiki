@@ -4,7 +4,7 @@ subtitle: "3 बोर्ड-प्रमाणित त्वचाविज�
 canonical_url: https://mimirwiki.com/hi/wiki/skin-clinics-in-geumcheon
 language: hi
 page_class: anchor
-revision_sha256: 143cf7a705f4518d83e1110be897e7d608beb98e9c22ea334771209287f4d75a
+revision_sha256: 666dfb7f33441c1d89829b5e43e988fcb2529b0710f6a96d7ef7fe3d132521de
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ Vincent Clinic (डोकसन-डोंग, 02-898-9121) बोर्ड-प�
 
 2026-12-30 के अनुसार Gasan Signature Orthopedics, Gasan Union, Goeunnara (गुरु), Yonsei Leighel (सोम/मंगल/बुध/शुक्र), Yonsei Good Skin (सोम/गुरु) और Hole In One शाम 20:00 तक खुलते हैं। Neo Clinic और Maypure Gasan Digital कार्यदिवस 20:30 तक खुलते हैं। Vincent Clinic और Iguassu Urology Clinic बिना लंच ब्रेक संचालित होते हैं। [5][6][7][8][9][10][11][12][13][14]
 
-### इस निर्देशिका में 15 स्किन क्लिनिक किस क्रम में रखे गए हैं?
+### इस निर्देशिका में 15 स्किन क्लिनिक किन श्रेणियों में बाँटकर दिए गए हैं?
 
 यह दस्तावेज 3 बोर्ड-प्रमाणित त्वचाविज्ञान क्लिनिकों और 12 त्वचाविज्ञान घोषित या स्किन क्लिनिकों को दो अलग तालिकाओं में रखता है। [1][2][11]
 
@@ -177,7 +177,7 @@ Vincent Clinic (डोकसन-डोंग, 02-898-9121) बोर्ड-प�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ग्यूमचोन-गु, सियोल में त्वचाविज्ञान विशेषज्ञ और स्किन क्लिनिक." संस्करण 143cf7a7, 2026-12-30. https://mimirwiki.com/hi/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "ग्यूमचोन-गु, सियोल में त्वचाविज्ञान विशेषज्ञ और स्किन क्लिनिक." संस्करण 666dfb7f, 2026-12-30. https://mimirwiki.com/hi/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/hi/wiki/skin-clinics-in-geumcheon)

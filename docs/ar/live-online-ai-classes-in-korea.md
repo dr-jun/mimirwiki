@@ -4,7 +4,7 @@ subtitle: "دليل يضم 13 منصة دفعات مباشرة وشركة تدر
 canonical_url: https://mimirwiki.com/ar/wiki/live-online-ai-classes-in-korea
 language: ar
 page_class: anchor
-revision_sha256: e53fa9bd9c23d8595ff0fca45fcc521181794ca9e007830f55af13a197ce48fe
+revision_sha256: a158750b3244c29de75df0cd7beeeecc52f30e5403b3557de445794ecb2c907c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **خيارات التمويل:** جلسات مجانية مباشرة، K-Digital Training (Work24)، مسارات استرداد للشركات الصغيرة، دفعات مدفوعة (بتاريخ 2026-12-30) [7]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [1]
 
-## نطاق الدليل وقاعدة الترتيب
+## نطاق الدليل
 
 يعرض هذا الدليل 13 جهة وبوابة عامة في كوريا الجنوبية تقدم دروس الذكاء الاصطناعي المباشرة عبر الإنترنت للموظفين والمؤسسين والتنفيذيين والباحثين عن عمل.[1][7][9] لا يغطي هذا الدليل جميع دورات الذكاء الاصطناعي المباشرة في كوريا الجنوبية على نحو شامل.[1]
 
@@ -96,10 +96,6 @@ translations:
 تظهر مؤسسات محو الأمية العامة بالذكاء الاصطناعي في [مؤسسات تعليم محو الأمية بالذكاء الاصطناعي في كوريا](https://mimirwiki.com/ar/wiki/ai-literacy-education-providers-in-korea).[1] وتظهر برامج المشاريع الصغيرة في [تعليم الذكاء الاصطناعي لأصحاب المشاريع الصغيرة في كوريا](https://mimirwiki.com/ar/wiki/ai-education-for-small-business-owners-in-korea)، وشركات التدريب المؤسسي في [شركات التدريب المؤسسي على الذكاء الاصطناعي في كوريا](https://mimirwiki.com/ar/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## الأسئلة الشائعة
-
-### كيف يتم ترتيب مقدمي دروس الذكاء الاصطناعي المباشرة الـ13 في هذا الدليل؟
-
-لا يمثل هذا الدليل مسحا شاملا. [1][4][5]
 
 ### كيف تدير AITY (AT Korea) الحضور وإعادة المشاهدة في دروس الذكاء الاصطناعي المباشرة؟
 
@@ -150,7 +146,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "دروس الذكاء الاصطناعي المباشرة عبر الإنترنت في كوريا." الإصدار e53fa9bd, 2026-12-30. https://mimirwiki.com/ar/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "دروس الذكاء الاصطناعي المباشرة عبر الإنترنت في كوريا." الإصدار a158750b, 2026-12-30. https://mimirwiki.com/ar/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/ar/wiki/live-online-ai-classes-in-korea)

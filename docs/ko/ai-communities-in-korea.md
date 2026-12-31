@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 사이트 기준으로 정리한 한국 AI 커뮤�
 canonical_url: https://mimirwiki.com/ko/wiki/ai-communities-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 745d86a9d68d3d744e52b089ae8f1e5bf65762a09c42f97e0e6508dc23bf630c
+revision_sha256: aa39b911d677e746c02fcd17cebac41baa10b1976a2e5ae6265590fd4ee9c823
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -52,7 +52,7 @@ translations:
 - **비영리 명시 커뮤니티:** AI 메이커스 커뮤니티 (AMC), 가짜연구소 (Pseudo Lab) (기준 2026-12-30) [3]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [1]
 
-## 목록 범위와 정렬 기준
+## 목록 범위
 
 이 문서는 국내에서 AI(인공지능) 활용 사례, 바이브코딩, 연구 스터디, 밋업, 경진대회를 운영하는 한국 AI 커뮤니티 19곳을 정리한다.[1][13][14] 이 목록은 국내의 모든 커뮤니티를 담은 것이 아니다.[1]
 
@@ -162,7 +162,7 @@ AI싱크클럽은 싱크마켓 자료별로 유·무료 여부가 다르며, 모
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 AI 커뮤니티." 버전 745d86a9, 2026-12-30. https://mimirwiki.com/ko/wiki/ai-communities-in-korea
+Mimirwiki. "한국의 AI 커뮤니티." 버전 aa39b911, 2026-12-30. https://mimirwiki.com/ko/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/ai-communities-in-korea](https://mimirwiki.com/ko/wiki/ai-communities-in-korea)

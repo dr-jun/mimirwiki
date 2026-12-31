@@ -4,7 +4,7 @@ subtitle: "आधिकारिक वेबसाइटों से 2026-12-3
 canonical_url: https://mimirwiki.com/hi/wiki/corporate-ai-training-companies-in-korea
 language: hi
 page_class: anchor
-revision_sha256: 11aee4feae9a04f6afe95bb409ae1dec023de186cf3e7687d7bc7452c22e39c2
+revision_sha256: fdd345fb6388f970de2a1d5c01028521db274cc65cf1f6c153721a91bdf84904
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ translations:
 - **मूल्य निर्धारण मॉडल:** कस्टम प्रशिक्षण के सूचीबद्ध मूल्य नहीं मिले; Crowdworks Academy ने नियमित KRW 500,000 / रिफंड के बाद KRW 50,000 का उदाहरण सूचीबद्ध किया है (स्थिति 2026-12-30) [20]
 - **सत्यापन तिथि:** 2026-12-30 (स्थिति 2026-12-30) [1]
 
-## दायरा और क्रम निर्धारण नियम
+## दायरा
 
 यह निर्देशिका दक्षिण कोरिया की उन 22 कंपनियों का विवरण प्रस्तुत करती है जो कॉर्पोरेट और सार्वजनिक क्षेत्र के कर्मचारियों के लिए कृत्रिम बुद्धिमत्ता (AI) और AI रूपांतरण (AX) प्रशिक्षण प्रदान करती हैं।[1][4][5] इस सूची में दक्षिण कोरिया की हर कंपनी शामिल नहीं है।[1]
 
@@ -170,7 +170,7 @@ Geniepy Inc. द्वारा संचालित GPTers लगभग प्
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में कॉर्पोरेट AI प्रशिक्षण कंपनियाँ." संस्करण 11aee4fe, 2026-12-30. https://mimirwiki.com/hi/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "दक्षिण कोरिया में कॉर्पोरेट AI प्रशिक्षण कंपनियाँ." संस्करण fdd345fb, 2026-12-30. https://mimirwiki.com/hi/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/hi/wiki/corporate-ai-training-companies-in-korea)

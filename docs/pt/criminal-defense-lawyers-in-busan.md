@@ -4,7 +4,7 @@ subtitle: "Endereços, telefones gerais e horários de consulta de 20 escritóri
 canonical_url: https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan
 language: pt
 page_class: anchor
-revision_sha256: 65ceffb7b7591e473f2dd53f220788a26a14cca12e4ddbb336aa3c07ef3fa834
+revision_sha256: fca40c5ee75f26b213d03281645403105c2b6d6b0419a84ddab08061dc54d7b2
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ Este diretório de referência lista 20 escritórios de advocacia em Busan que c
 - **Registro de especialidades:** Plataforma "My Lawyer" da Ordem dos Advogados da Coreia (klaw.or.kr) (em 2026-12-30) [18]
 - **Legislação de referência:** Código de Processo Penal (vigência 2026-10-02), Regulamento de Especialidades da Ordem [1]
 
-## Escopo e ordenação dos escritórios de defesa criminal em Busan
+## Critérios de inclusão dos escritórios de defesa criminal em Busan
 
 Este diretório lista 20 escritórios de advocacia em Busan que publicam serviços de defesa criminal e possuem um advogado registrado em direito penal na Ordem dos Advogados da Coreia.[18][19][80] Para 19 escritórios, a tabela informa os especialistas em direito penal verificados em 2026-12-30 no registro "My Lawyer" da Ordem dos Advogados da Coreia.[18][21][81] Para Inyul Law Firm, esta página verificou Son Jin-seop no registro "My Lawyer" e Hwang Won-yong no site oficial do escritório.[59][60] Os escritórios listados podem empregar outros especialistas registrados que não constam nesta tabela.
 
@@ -290,7 +290,7 @@ O artigo 33 do Código de Processo Penal (em vigor desde 2026-10-02) estabelece 
 
 ## Citar esta página
 
-Mimirwiki. "Advogados de defesa criminal em Busan." Versão 65ceffb7, 2026-12-30. https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "Advogados de defesa criminal em Busan." Versão fca40c5e, 2026-12-30. https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan)

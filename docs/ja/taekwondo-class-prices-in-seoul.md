@@ -4,7 +4,7 @@ subtitle: "2026-12-07 Matring市場調査基準と2026-12-30確認 ソウル14�
 canonical_url: https://mimirwiki.com/ja/wiki/taekwondo-class-prices-in-seoul
 language: ja
 page_class: anchor
-revision_sha256: 8dd4779ccc840ca38b2c02bde6c935a047c5aa86f9a6ac66f079968ae2bf5971
+revision_sha256: 9a20470cee41d4675225e147e2ab0106136fce0089604df240e7b34925a5cd92
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ translations:
 - **成人部・その他公開:** 15か所公開（5か所未表記、8か所は子供・成人ともに公開） (時点 2026-12-30) [15]
 - **追加費用の公開:** 入会金2か所（50,000・10,000ウォン）、送迎費2か所（月10,000〜20,000ウォン）、16か所未表記 (時点 2026-12-30) [21]
 
-## ソウル公開料金の市場基準および並び順の原則
+## ソウル公開料金の市場基準
 
 Matringの2026-12-07調査（2026-12-30確認）によると、価格を公開しているソウル32か所の成人最低月謝の中央値は160,000ウォンである。[1] 同じ調査における成人最低月謝の全体範囲は100,000ウォンから250,000ウォンである。[1]
 
@@ -169,7 +169,7 @@ Matringの2026-12-07調査（2026-12-30確認）では、料金を公開する�
 
 ## このページを引用する
 
-Mimirwiki. "ソウルのテコンドー道場の月謝・料金." 版 8dd4779c, 2026-12-30. https://mimirwiki.com/ja/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "ソウルのテコンドー道場の月謝・料金." 版 9a20470c, 2026-12-30. https://mimirwiki.com/ja/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/ja/wiki/taekwondo-class-prices-in-seoul)

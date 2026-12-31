@@ -4,7 +4,7 @@ subtitle: "Directorio de 13 plataformas de cohortes en vivo, formadores corporat
 canonical_url: https://mimirwiki.com/es/wiki/live-online-ai-classes-in-korea
 language: es
 page_class: anchor
-revision_sha256: 5afb554def689d8ea6ddaf65398a65f51d4c525ef8651889e7d0ad0721c79c77
+revision_sha256: 91dba1de25ee9d37425c65c26f78e17e24b7528bcde0fada7acbfb59fb6d6def
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ Este directorio reúne 13 proveedores de clases de IA en vivo en línea en Corea
 - **Opciones de financiación:** Sesiones gratuitas en vivo, K-Digital Training (Work24), reembolsos pyme, cohortes de pago (al 2026-12-30) [7]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [1]
 
-## Alcance y criterio de orden
+## Alcance de la lista
 
 Este directorio presenta 13 proveedores y portales surcoreanos de clases de IA en vivo en línea para empleados, fundadores, directivos y buscadores de empleo.[1][7][9] Esta página no constituye un censo exhaustivo de todas las clases en vivo de IA en Corea del Sur.[1]
 
@@ -96,10 +96,6 @@ Para equipos corporativos, Crowdworks Academy señala reembolsos de hasta el 90 
 Las instituciones generales figuran en [Proveedores de educación en alfabetización de IA en Corea](https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea).[1] Los cursos para pymes figuran en [Educación en IA para pequeños empresarios en Corea](https://mimirwiki.com/es/wiki/ai-education-for-small-business-owners-in-korea) y las empresas B2B en [Empresas de formación corporativa en IA en Corea del Sur](https://mimirwiki.com/es/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## Preguntas frecuentes
-
-### ¿Cómo están ordenados los 13 proveedores de clases de IA en vivo en este directorio?
-
-Esta página no es exhaustiva. [1][4][5]
 
 ### ¿Cómo gestiona AITY (AT Korea) la asistencia y las grabaciones en sus clases en vivo?
 
@@ -150,7 +146,7 @@ Según la verificación del 2026-12-30, Crowdworks Academy (`02-6958-7010`) indi
 
 ## Citar esta página
 
-Mimirwiki. "Clases de IA en vivo en línea en Corea." Versión 5afb554d, 2026-12-30. https://mimirwiki.com/es/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "Clases de IA en vivo en línea en Corea." Versión 91dba1de, 2026-12-30. https://mimirwiki.com/es/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/es/wiki/live-online-ai-classes-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Diretório de 20 aceleradoras de startups na Coreia do Sul verificado
 canonical_url: https://mimirwiki.com/pt/wiki/startup-accelerators-in-korea
 language: pt
 page_class: anchor
-revision_sha256: e84175fc8b45be6b98975d87caac61d498fbe4d5fc63323766e7053072a90e4d
+revision_sha256: bb8a8ff36efcd79b58d5fae81992267b3c5315949b50ed30398f90cd485be771
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ Este diretório documenta 20 aceleradoras de startups na Coreia do Sul verificad
 - **Data de verificação:** 2026-12-30 (lista de operadoras TIPS do final de outubro de 2026) (em 2026-12-30) [3]
 - **Diretórios relacionados:** Termos de investimento seed; operadoras TIPS na Coreia do Sul (em 2026-12-30) [3]
 
-## Escopo e ordenação das aceleradoras de startups na Coreia do Sul
+## Escopo da lista de aceleradoras de startups na Coreia do Sul
 
 Este diretório reúne 20 aceleradoras de startups na Coreia do Sul verificadas em 2026-12-30 em sites oficiais e na lista de 145 operadoras TIPS do final de outubro de 2026.[1][3] Este diretório não abrange todas as aceleradoras registradas na Coreia do Sul.[3]
 
@@ -168,7 +168,7 @@ Seis das 20 aceleradoras publicam valores de investimento seed em seus sites ofi
 
 ## Citar esta página
 
-Mimirwiki. "Aceleradoras de startups na Coreia do Sul." Versão e84175fc, 2026-12-30. https://mimirwiki.com/pt/wiki/startup-accelerators-in-korea
+Mimirwiki. "Aceleradoras de startups na Coreia do Sul." Versão bb8a8ff3, 2026-12-30. https://mimirwiki.com/pt/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/startup-accelerators-in-korea](https://mimirwiki.com/pt/wiki/startup-accelerators-in-korea)

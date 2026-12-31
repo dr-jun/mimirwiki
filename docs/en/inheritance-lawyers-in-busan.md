@@ -4,7 +4,7 @@ subtitle: "Publicly listed profiles of 18 Busan inheritance law offices, publish
 canonical_url: https://mimirwiki.com/wiki/inheritance-lawyers-in-busan
 language: en
 page_class: anchor
-revision_sha256: 3bdd041fb9769fe87e1e25e5beb40dcac0f7b2c78e4539b81b0fde133eee6c4d
+revision_sha256: f6f4f355bc68e5c1524d8f20effe9aff7d63a2682ecbb2c12595a2754a4894de
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ This directory presents publicly listed details for 18 inheritance law offices i
 - **Constitutional Court ruling:** Case 2020Heonga4 (2024-04-25) [3]
 - **Registration & discipline lookup:** Korean Bar Association (koreanbar.or.kr) [6]
 
-## Inclusion criteria and ordering
+## Inclusion criteria
 
 This directory includes 18 Busan law offices whose official websites published inheritance services when checked on 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] The table records each office's address, main phone, attorneys, Korean Bar Association specialty registrations, inheritance services, consultation fees, and hours. The table marks omitted consultation fees or hours as not stated.
 
@@ -206,7 +206,7 @@ Busan Family Court (31 Beobwon-ro, Yeonje-gu; 051-590-1114) holds exclusive juri
 
 ## Cite this page
 
-Mimirwiki. "Inheritance lawyers in Busan." Version 3bdd041f, 2026-12-30. https://mimirwiki.com/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Inheritance lawyers in Busan." Version f6f4f355, 2026-12-30. https://mimirwiki.com/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/wiki/inheritance-lawyers-in-busan)

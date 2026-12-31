@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 사이트 기준으로 정리한 한국 AI 리터�
 canonical_url: https://mimirwiki.com/ko/wiki/ai-literacy-education-providers-in-korea
 language: ko
 page_class: anchor
-revision_sha256: f5997c4760d9fbe033253f38675b71aa36f3f3eec322bf6983e3e27ab9e708fc
+revision_sha256: 6918ff76f82b04776f264dc52ee8681f80e3666576b276bfbdbfa50720f52143
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ translations:
 - **비용 구조:** 무료 온라인·공공·재능기부, 국비지원, 유료 VOD, 기업·기관 별도 견적 (기준 2026-12-30) [3]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [1]
 
-## 목록 범위와 정렬 원칙
+## 목록 범위
 
 이 문서는 한국의 AI 리터러시 교육을 운영하는 공공 플랫폼, 대학, 비영리 협회, 민간 교육기관 21곳을 정리한다.[1][7][22] 이 목록은 국내 모든 AI 교육 기관을 망라한 전수 조사가 아니다.[1]
 
@@ -104,10 +104,6 @@ AIKOREA, AI디지털배움터(NIA), AI이솦(EBS), K-MOOC 4곳은 일반 학습�
 소상공인 전용 과정은 [소상공인을 위한 AI 교육](https://mimirwiki.com/ko/wiki/ai-education-for-small-business-owners-in-korea) 문서에 정리되어 있다.[1] 실시간 온라인 수업과 기업교육은 [한국의 실시간 온라인 AI 강의](https://mimirwiki.com/ko/wiki/live-online-ai-classes-in-korea)와 [한국의 AI 기업교육 회사](https://mimirwiki.com/ko/wiki/corporate-ai-training-companies-in-korea) 문서에서 확인할 수 있다.[1][4]
 
 ## 자주 묻는 질문
-
-### 이 문서에 실린 한국의 AI 리터러시 교육 기관 21곳은 어떤 순서로 정렬되어 있습니까?
-
-이 문서는 전수 조사가 아닙니다. [1][4][5]
 
 ### 일반 학습자가 무료로 AI 리터러시를 배울 수 있는 무료 온라인 플랫폼은 어디입니까?
 
@@ -166,7 +162,7 @@ AIKOREA, AI디지털배움터(NIA), AI이솦(EBS), K-MOOC 4곳은 일반 학습�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 AI 리터러시 교육 기관." 버전 f5997c47, 2026-12-30. https://mimirwiki.com/ko/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "한국의 AI 리터러시 교육 기관." 버전 6918ff76, 2026-12-30. https://mimirwiki.com/ko/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/ko/wiki/ai-literacy-education-providers-in-korea)

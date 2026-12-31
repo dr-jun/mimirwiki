@@ -4,7 +4,7 @@ subtitle: "波士顿市20家海鲜餐厅的地址、电话号码、营业时间�
 canonical_url: https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston
 language: zh
 page_class: anchor
-revision_sha256: 7a871f329d67822fb14358294d5f2a678e9753179bb007e9896fc2d7c8ddfe0d
+revision_sha256: 24cdef8b624cf104669ce5a30778c85160be87c3b430070d5b37c222da94c7fb
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ translations:
 - **现场候位/无常规预订:** 6家餐厅；另有3家同时接受预订与现场到店 (截至 2026-12-29) [5]
 - **执照核查来源:** 波士顿市执照委员会API（全部21份为Active，2026-12-30） (截至 2026-12-30) [1]
 
-## 波士顿海鲜餐厅名录的收录范围与排列顺序
+## 波士顿海鲜餐厅名录的收录范围
 
 本名录涵盖位于波士顿市境内的20家海鲜餐厅，且不包含剑桥和萨默维尔的餐厅。[1] 本页面并未列出波士顿的所有海鲜餐厅。表格每一行均注明电话号码、营业时间及价格的来源，核查日期为2026-12-29和2026-12-30。[1][2][45]
 
@@ -229,7 +229,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "波士顿的海鲜餐厅." 版本 7a871f32, 2026-12-30. https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston
+Mimirwiki. "波士顿的海鲜餐厅." 版本 24cdef8b, 2026-12-30. https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston)

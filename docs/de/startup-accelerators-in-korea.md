@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 20 Startup-Acceleratoren in Südkorea (Stand 2026-12-
 canonical_url: https://mimirwiki.com/de/wiki/startup-accelerators-in-korea
 language: de
 page_class: anchor
-revision_sha256: efd1e237910de43ad6a63b3a9e224cd5970aec681dfc57bf7dfa8d76ac043520
+revision_sha256: 1c02caf002f1ef8d7781b58afaad7e4e7c300a2b2eeef32e46ea412ce31b13f3
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ Dieses Verzeichnis dokumentiert 20 Startup-Acceleratoren in Südkorea, überprü
 - **Prüfdatum:** 2026-12-30 (TIPS-Betreiberliste Stand Ende Oktober 2026) (Stand 2026-12-30) [3]
 - **Verwandte Verzeichnisse:** Seed-Konditionen; TIPS-Betreiber in Südkorea (Stand 2026-12-30) [3]
 
-## Umfang und Sortierung südkoreanischer Startup-Acceleratoren
+## Umfang südkoreanischer Startup-Acceleratoren
 
 Dieses Verzeichnis umfasst 20 Startup-Acceleratoren in Südkorea, die am 2026-12-30 anhand offizieller Websites und der TIPS-Betreiberliste mit 145 Anbietern (Ende Oktober 2026) geprüft wurden.[1][3] Es bildet nicht jeden registrierten Accelerator in Südkorea ab.[3]
 
@@ -168,7 +168,7 @@ Sechs der 20 Acceleratoren veröffentlichen Seed-Investmentbeträge online: Prim
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Startup-Acceleratoren in Südkorea." Version efd1e237, 2026-12-30. https://mimirwiki.com/de/wiki/startup-accelerators-in-korea
+Mimirwiki. "Startup-Acceleratoren in Südkorea." Version 1c02caf0, 2026-12-30. https://mimirwiki.com/de/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/startup-accelerators-in-korea](https://mimirwiki.com/de/wiki/startup-accelerators-in-korea)

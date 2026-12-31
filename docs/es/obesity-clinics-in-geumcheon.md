@@ -4,7 +4,7 @@ subtitle: "Directorio de 15 clínicas, clínicas de medicina coreana, un hospita
 canonical_url: https://mimirwiki.com/es/wiki/obesity-clinics-in-geumcheon
 language: es
 page_class: anchor
-revision_sha256: 0b8dd25c8365993a14d142ba9f2f9ffdda2ddc801458245985cf38f56ba256f0
+revision_sha256: 7baca0d1e50e5a362064cf8cc57aae28483d1f5d737e943252db0cb6a8deeb53
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ Al 2026-12-30, Cleannam Internal Medicine es la única clínica entre las 15 que
 
 ## Preguntas frecuentes
 
-### ¿Con qué criterio están ordenadas las 15 instituciones de obesidad en Geumcheon-gu?
-
-Este documento recopila las 15 instituciones verificadas el 2026-12-30. [2][10]
-
 ### ¿Qué clínicas de Geumcheon-gu ofrecen consultas para Mounjaro o fármacos recetados contra la obesidad?
 
 Las fuentes públicas verificadas el 2026-12-30 señalan consultas de fármacos o inyecciones contra la obesidad en Gasan Union, Geumcheon Yonsei, Doksan Cham Yonsei, Rapigen Healthcare y Cleannam. Maypure Gasan Digital, Vincent Clinic, Seoul Medipia, Pyeonhan Simsin y el Hospital Heemyung también ofrecen estas consultas. Vincent Clinic incluye farmacoterapia, Mounjaro y mesoterapia en su sitio oficial. Los médicos recetan Mounjaro y otros fármacos solo después de evaluar al paciente, y las respuestas varían en cada persona. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ Según los sitios oficiales verificados el 2026-12-30, Gasan Digital Internal Me
 
 ## Citar esta página
 
-Mimirwiki. "Clínicas de obesidad y control de peso en Geumcheon-gu, Seúl." Versión 0b8dd25c, 2026-12-30. https://mimirwiki.com/es/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "Clínicas de obesidad y control de peso en Geumcheon-gu, Seúl." Versión 7baca0d1, 2026-12-30. https://mimirwiki.com/es/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/es/wiki/obesity-clinics-in-geumcheon)

@@ -4,7 +4,7 @@ subtitle: "دليل يضم 19 مجتمعا للذكاء الاصطناعي في 
 canonical_url: https://mimirwiki.com/ar/wiki/ai-communities-in-korea
 language: ar
 page_class: anchor
-revision_sha256: e3800bc80ba1993a22d9a397a276909c29db9e026c43e9a75594591271d15485
+revision_sha256: 813562c3a4b3e1acc64637231e092af67c76524795bb5da493f2fe0764806aff
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -52,7 +52,7 @@ translations:
 - **مجموعات غير ربحية مصرح بها:** AI Makers Community (AMC)، Pseudo Lab (가짜연구소) (بتاريخ 2026-12-30) [3]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [1]
 
-## نطاق الدليل وقاعدة الترتيب
+## نطاق الدليل
 
 يعرض هذا الدليل 19 مجتمعا في كوريا الجنوبية تهتم بتطبيقات الذكاء الاصطناعي (AI) والبرمجة التفاعلية والدراسة البحثية المفتوحة واللقاءات والمسابقات.[1][13][14] لا تشمل هذه القائمة جميع المجتمعات في كوريا الجنوبية.[1]
 
@@ -162,7 +162,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مجتمعات الذكاء الاصطناعي في كوريا الجنوبية." الإصدار e3800bc8, 2026-12-30. https://mimirwiki.com/ar/wiki/ai-communities-in-korea
+Mimirwiki. "مجتمعات الذكاء الاصطناعي في كوريا الجنوبية." الإصدار 813562c3, 2026-12-30. https://mimirwiki.com/ar/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/ai-communities-in-korea](https://mimirwiki.com/ar/wiki/ai-communities-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Comparación de montos semilla, porcentajes de capital, estructuras y
 canonical_url: https://mimirwiki.com/es/wiki/seed-investment-terms-of-accelerators-in-korea
 language: es
 page_class: anchor
-revision_sha256: f704823e5954aa4b8e44f80fc61e1251bfbdcc08c43b7f7b0d8f4bcf5e422639
+revision_sha256: 8e05baa10392c780838c0b127ac8dd985e3c3c9801d4bf0c264f33466c4ff810
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ Este directorio compara los montos de inversión semilla y las condiciones de ca
 - **TIPS 2026 pista general:** Hasta 800M KRW I+D (2 años) + hasta 300M KRW no I+D (al 2026-12-30) [11]
 - **Fecha de verificación:** 2026-12-30 (verificado directamente en sitios oficiales) (al 2026-12-30) [2]
 
-## Alcance y orden de las condiciones semilla en Corea del Sur
+## Alcance de la comparación de condiciones semilla en Corea del Sur
 
 Este directorio compara los montos semilla y las condiciones de capital publicados por 20 aceleradoras surcoreanas verificadas el 2026-12-30 en sitios oficiales.[2][4] Cuando un sitio oficial omite montos o porcentajes fijos, la tabla registra sin indicar.[13][15]
 
@@ -177,7 +177,7 @@ La valoración post-money representa el valor total de la empresa tras sumar el 
 
 ## Citar esta página
 
-Mimirwiki. "Condiciones de inversión semilla de aceleradoras en Corea del Sur." Versión f704823e, 2026-12-30. https://mimirwiki.com/es/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Condiciones de inversión semilla de aceleradoras en Corea del Sur." Versión 8e05baa1, 2026-12-30. https://mimirwiki.com/es/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/es/wiki/seed-investment-terms-of-accelerators-in-korea)

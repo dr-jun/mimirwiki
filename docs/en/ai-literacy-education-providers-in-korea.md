@@ -4,7 +4,7 @@ subtitle: "Directory of 21 public platforms, private academies, universities, an
 canonical_url: https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea
 language: en
 page_class: anchor
-revision_sha256: b89811327d179a62f91d34466e93ed862fee3967dee4dbd84d7af9747a238601
+revision_sha256: 4e0b443de73d4e2589cfbde23d60986c77963f7485194f51bb90fb91ae514b5f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ This directory lists 21 AI literacy education providers in South Korea verified 
 - **Fee structure:** Free online/public/donation programs, government-funded tracks, paid VOD, custom B2B quotes (as of 2026-12-30) [3]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [1]
 
-## Scope and ordering rule
+## Scope
 
 This directory profiles 21 providers offering AI literacy education in South Korea, spanning public platforms, universities, nonprofits, and private academies.[1][7][22] This page is not an exhaustive survey of all AI education organizations in South Korea.[1]
 
@@ -104,10 +104,6 @@ ABLEARN and Elice do not publish fixed institutional fees on their official webs
 Small business owners can consult [AI education for small business owners in Korea](https://mimirwiki.com/wiki/ai-education-for-small-business-owners-in-korea).[1] Workers seeking real-time sessions can review [Live online AI classes in Korea](https://mimirwiki.com/wiki/live-online-ai-classes-in-korea) and [Corporate AI training companies in South Korea](https://mimirwiki.com/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## Frequently asked questions
-
-### How are the 21 AI literacy education providers in this directory ordered?
-
-This page is not an exhaustive survey. [1][4][5]
 
 ### Which free online platforms offer AI literacy education in South Korea?
 
@@ -166,7 +162,7 @@ As checked on 2026-12-30, AITY, GPTers, CMDSPACE, ABLEARN, Elice, Qurio, Korea A
 
 ## Cite this page
 
-Mimirwiki. "AI literacy education providers in Korea." Version b8981132, 2026-12-30. https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "AI literacy education providers in Korea." Version 4e0b443d, 2026-12-30. https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea)

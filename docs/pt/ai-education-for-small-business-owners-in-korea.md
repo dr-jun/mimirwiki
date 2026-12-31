@@ -4,7 +4,7 @@ subtitle: "Diretório de 17 programas públicos, fundações, plataformas e acad
 canonical_url: https://mimirwiki.com/pt/wiki/ai-education-for-small-business-owners-in-korea
 language: pt
 page_class: anchor
-revision_sha256: e07d9db68c5341735948727ed79f8d551e75f051d33ebf3c3ce5a8fa0bce5d6e
+revision_sha256: f96fb80c9fa6f5d05fa8a8145dcbd12a32fba0f01602dfe2ec2b82e44dc10e9b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -53,7 +53,7 @@ Este diretório reúne 17 programas e instituições de educação em IA para pe
 - **Modelos de custo:** Trilhas 100% subsidiadas gratuitas, VOD gratuito, doação de talento, cursos pagos (em 2026-12-30) [18]
 - **Data de verificação:** 2026-12-30 (em 2026-12-30) [1]
 
-## Escopo e regra de ordenação
+## Escopo da lista
 
 Este diretório apresenta 17 instituições e programas públicos da Coreia do Sul que oferecem educação prática em IA para pequenos empresários e empreendedores individuais.[1][10][18] Esta página não constitui um levantamento exaustivo de todos os programas de pequenos negócios na Coreia do Sul.[1]
 
@@ -156,7 +156,7 @@ Conforme verificado em 2026-12-30, o Maso Campus (`masocampus.com`, 02-6080-2022
 
 ## Citar esta página
 
-Mimirwiki. "Educação em IA para pequenos empresários na Coreia." Versão e07d9db6, 2026-12-30. https://mimirwiki.com/pt/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "Educação em IA para pequenos empresários na Coreia." Versão f96fb80c, 2026-12-30. https://mimirwiki.com/pt/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/pt/wiki/ai-education-for-small-business-owners-in-korea)

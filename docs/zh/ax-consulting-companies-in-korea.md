@@ -4,7 +4,7 @@ subtitle: "截至 2026-12-30 直接核实官网整理的 20 家韩国企业 AI �
 canonical_url: https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea
 language: zh
 page_class: anchor
-revision_sha256: c8fe62f05f073ada6bf905a071024cad2def6f1203cfecded3d61940cd8c4c6b
+revision_sha256: 1680fed9b73198be22bfc9055fd87bb953d04af45bca255b65fbbff92664c2f3
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ translations:
 - **收费模式:** 咨询固定定价未在核实页找到；HelloWorldLabs 2026 年 12 月在线直播公开课 199,000 / 390,000 / 590,000 韩元 (截至 2026-12-30) [22]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
 
-## 收录范围与排序规则
+## 收录范围
 
 本目录整理了 20 家同时提供企业人工智能转型 (AX) 咨询与员工 AI 培训的韩国公司。[1][4][7] 本目录并未收录韩国国内的所有公司。[1]
 
@@ -166,7 +166,7 @@ Geniepy Inc. 运营的 GPTers 按瓶颈排查、实操课程、1:15 辅导、展
 
 ## 引用本页
 
-Mimirwiki. "韩国 AX 咨询公司." 版本 c8fe62f0, 2026-12-30. https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "韩国 AX 咨询公司." 版本 1680fed9, 2026-12-30. https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea)

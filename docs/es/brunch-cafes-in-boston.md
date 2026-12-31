@@ -4,7 +4,7 @@ subtitle: "Direcciones, teléfonos, horarios, reservas y precios publicados de 1
 canonical_url: https://mimirwiki.com/es/wiki/brunch-cafes-in-boston
 language: es
 page_class: anchor
-revision_sha256: a63b3201800a1e6afcea5ad2874b23a864eb6de182ebac5445ff4b98a4ea1950
+revision_sha256: 1647fdb3a8db5e387d33246d77bcd1462a0a969705659e6aaf57b6add5047def
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -55,7 +55,7 @@ Este directorio documenta 19 cafeterías y restaurantes de brunch situados dentr
 - **Rango de shakshuka:** $18 a $22.50 en 4 locales incluidos (Cafe Weekend $22.50 en Grubhub, 2026-12-28; los precios en el local pueden variar) (al 2026-12-29) [3]
 - **Verificación de licencias:** API de la Junta de Licencias de la Ciudad de Boston (las 19 Active; aforo de Cafe Weekend: 37) (al 2026-12-30) [1]
 
-## Alcance y orden de los lugares de brunch en Boston
+## Alcance de los lugares de brunch en Boston
 
 Este directorio cubre 19 cafeterías y restaurantes de brunch situados dentro de la ciudad de Boston y excluye los establecimientos ubicados en Cambridge, Brookline y Somerville.[1] Este directorio no incluye todos los lugares de brunch de Boston. Cada fila de la tabla indica la fuente de sus datos, verificados el 2026-12-29 y el 2026-12-30.[1][2][40]
 
@@ -224,7 +224,7 @@ Entre los 19 lugares de brunch de la ciudad de Boston verificados el 2026-12-29 
 
 ## Citar esta página
 
-Mimirwiki. "Cafeterías y restaurantes de brunch en Boston." Versión a63b3201, 2026-12-30. https://mimirwiki.com/es/wiki/brunch-cafes-in-boston
+Mimirwiki. "Cafeterías y restaurantes de brunch en Boston." Versión 1647fdb3, 2026-12-30. https://mimirwiki.com/es/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/brunch-cafes-in-boston](https://mimirwiki.com/es/wiki/brunch-cafes-in-boston)

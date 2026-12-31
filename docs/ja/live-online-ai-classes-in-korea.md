@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式サイトを確認した社会人・起業者・�
 canonical_url: https://mimirwiki.com/ja/wiki/live-online-ai-classes-in-korea
 language: ja
 page_class: anchor
-revision_sha256: f495bd9e93a1b5a8f3ef67878c4269ffb81c732722b94fe40c7f9c829239a4a3
+revision_sha256: a3a43fbc7d019209ed3870980b8c609d254ab275b8a4d6cec2a355720a600712
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **費用・支援形態:** 無料ライブ・才能寄付、K-Digital国費支援、中小企業還付連携、有料期制 (時点 2026-12-30) [7]
 - **確認日:** 2026-12-30 (時点 2026-12-30) [1]
 
-## 対象範囲と掲載順の基準
+## 対象範囲の基準
 
 本記事は韓国で社会人、起業者、役員、求職者向けにリアルタイムオンラインAI講座を実施する教育機関および公共ポータル13か所を整理している。[1][7][9] 本一覧は韓国内の全ライブオンラインAI講座を網羅する全数調査ではない。[1]
 
@@ -96,10 +96,6 @@ Modulabs（AIFFEL、`02-2138-1218`）は平日退勤後2時間と週末1日で10
 AIリテラシー全般は[韓国のAIリテラシー教育機関](https://mimirwiki.com/ja/wiki/ai-literacy-education-providers-in-korea)にまとめている。[1] 小規模事業者向けは[韓国の小規模事業者向けAI教育](https://mimirwiki.com/ja/wiki/ai-education-for-small-business-owners-in-korea)、B2B企業研修は[韓国のAI企業研修会社](https://mimirwiki.com/ja/wiki/corporate-ai-training-companies-in-korea)を参照できる。[1][4]
 
 ## よくある質問
-
-### 本一覧に掲載されたリアルタイムオンラインAI講座機関13か所はどのような順序ですか？
-
-本一覧は全数調査ではありません。 [1][4][5]
 
 ### AITY (AT Korea) のリアルタイムオンラインAI講座は出席と録画をどのように扱いますか？
 
@@ -150,7 +146,7 @@ AITY（AT Korea）はGoogle Meetのリアルタイム期数制で授業を行い
 
 ## このページを引用する
 
-Mimirwiki. "韓国のリアルタイムオンラインAI講座." 版 f495bd9e, 2026-12-30. https://mimirwiki.com/ja/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "韓国のリアルタイムオンラインAI講座." 版 a3a43fbc, 2026-12-30. https://mimirwiki.com/ja/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/ja/wiki/live-online-ai-classes-in-korea)

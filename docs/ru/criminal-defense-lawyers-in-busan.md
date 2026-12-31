@@ -4,7 +4,7 @@ subtitle: "Адреса, основные телефоны и часы конс�
 canonical_url: https://mimirwiki.com/ru/wiki/criminal-defense-lawyers-in-busan
 language: ru
 page_class: anchor
-revision_sha256: 4abc90eb452d963fefbf10566d1d4cb1c78acef2d98b9ad3fdd2661d9fd9cb48
+revision_sha256: 3410adb9c16e22ec17d0c02f000006f2e13b4d7dddd9ae9869ed41378fe8c617
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ translations:
 - **Реестр специализаций:** Корейская ассоциация адвокатов «Мой адвокат» (klaw.or.kr) (на 2026-12-30) [18]
 - **Основные законы:** Уголовно-процессуальный кодекс (в силе с 2026-10-02), Правила специализации КАА [1]
 
-## Критерии включения и порядок офисов Пусана по уголовным делам
+## Критерии включения офисов Пусана по уголовным делам
 
 Данный справочник перечисляет 20 юридических офисов Пусана, которые публикуют услуги защиты по уголовным делам и имеют адвоката со специализацией в области уголовного права, зарегистрированной в Корейской ассоциации адвокатов.[18][19][80] Для 19 офисов таблица указывает специалистов по уголовному праву, которых редакция проверила 2026-12-30 в реестре Корейской ассоциации адвокатов «Мой адвокат».[18][21][81] В отношении Inyul Law Firm редакция подтвердила регистрацию Son Jin-seop через реестр «Мой адвокат», а специализацию Hwang Won-yong через официальный сайт фирмы.[59][60] Перечисленные офисы могут привлекать дополнительных зарегистрированных специалистов, не указанных в этой таблице.
 
@@ -290,7 +290,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Адвокаты по уголовным делам в Пусане." Версия 4abc90eb, 2026-12-30. https://mimirwiki.com/ru/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "Адвокаты по уголовным делам в Пусане." Версия 3410adb9, 2026-12-30. https://mimirwiki.com/ru/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/ru/wiki/criminal-defense-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "دليل 20 عيادة في تشونغدام-دونغ جرى التح
 canonical_url: https://mimirwiki.com/ar/wiki/skin-clinics-in-cheongdam
 language: ar
 page_class: anchor
-revision_sha256: 688c9fc0d2b435b4335b92f214b6fdd089631c9ff7879e817dcbbddbac148b92
+revision_sha256: a0c19989002b785b687ca55712949d9c6c24580e8a9ca716adc32770411f0f43
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ translations:
 
 ## الأسئلة الشائعة
 
-### كيف ترتب عيادات الأمراض الجلدية والبشرة العشرون في تشونغدام-دونغ؟
-
-يضم هذا الدليل جميع عيادات تشونغدام-دونغ العشرين التي جرى التحقق منها في 2026-12-30. [1][18]
-
 ### ما الفرق في كوريا بين 'عيادة جلدية' و'عيادة' تعلن عن قسم الجلدية؟
 
 بموجب القانون الطبي الكوري، تستخدم العيادات التي يؤسسها أطباء جلدية معتمدون فقط اسم 'عيادة جلدية' (피부과의원). أما العيادات التي يديرها أطباء عامون أو مختصون آخرون يعلنون قسم الجلدية فتستخدم اسم 'عيادة' (의원) وتضم صفرا من أطباء الجلدية. ويمكن للمرضى التحقق من عدد المختصين عبر HIRA. [1]
@@ -175,7 +171,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "عيادات الأمراض الجلدية والبشرة في تشونغدام-دونغ، سول." الإصدار 688c9fc0, 2026-12-30. https://mimirwiki.com/ar/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "عيادات الأمراض الجلدية والبشرة في تشونغدام-دونغ، سول." الإصدار a0c19989, 2026-12-30. https://mimirwiki.com/ar/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/ar/wiki/skin-clinics-in-cheongdam)

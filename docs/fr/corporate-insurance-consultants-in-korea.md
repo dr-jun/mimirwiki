@@ -4,7 +4,7 @@ subtitle: "Répertoire de 19 agences, courtiers et plateformes de comparaison d'
 canonical_url: https://mimirwiki.com/fr/wiki/corporate-insurance-consultants-in-korea
 language: fr
 page_class: anchor
-revision_sha256: e3ef76f25438cdfcfe520fe6ea01e9585dd221a32d386690beb815872e2d2c3e
+revision_sha256: dfe4a274c0d1e6a76cf237c327229b5600fa384ade3146ae504cafa406b4f106
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ Ce répertoire recense 19 agences, courtiers et plateformes de comparaison d'ass
 - **Consultation des registres:** Courtiers : registre du FSS ; Agences : KNIA ou KLIA ; Conseillers et publications GA : e-Clean Insurance Service (au 2026-12-30) [29]
 - **Date de vérification:** 2026-12-30 (au 2026-12-30) [2]
 
-## Périmètre et règle de tri
+## Périmètre de la liste
 
 Ce répertoire présente 19 consultants sud-coréens en assurance d'entreprise couvrant les branches dommages aux biens, incendie, transport maritime de marchandises, construction, responsabilité civile et risques cyber.[2][5][13] Cette page ne constitue pas un inventaire exhaustif de l'ensemble des agences ou courtiers enregistrés en Corée du Sud.[1]
 
@@ -108,10 +108,6 @@ Les adresses, numéros de téléphone, horaires, branches couvertes et numéros 
 Les spécialistes de l'assurance incendie industrielle ainsi que les obligations légales afférentes sont détaillés sur la page [Assurance incendie d'usine en Corée](https://mimirwiki.com/fr/wiki/factory-fire-insurance-in-korea).[2] Les prestataires couvrant le transport de marchandises à l'importation et à l'exportation sont recensés dans [Assurance transport maritime de marchandises en Corée](https://mimirwiki.com/fr/wiki/marine-cargo-insurance-in-korea).[2]
 
 ## Questions fréquentes
-
-### Comment les 19 consultants en assurance d'entreprise de ce répertoire sont-ils triés ?
-
-Cette page ne constitue pas un inventaire exhaustif. [1][2][5]
 
 ### Où se situe Korea Corporation Insurance Center (KCIC) et comment reçoit-il les demandes ?
 
@@ -179,7 +175,7 @@ Mimirwiki n'a relevé aucune prime fixe sur les pages vérifiées le 2026-12-30.
 
 ## Citer cette page
 
-Mimirwiki. "Consultants en assurance d'entreprise en Corée du Sud." Version e3ef76f2, 2026-12-30. https://mimirwiki.com/fr/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "Consultants en assurance d'entreprise en Corée du Sud." Version dfe4a274, 2026-12-30. https://mimirwiki.com/fr/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/fr/wiki/corporate-insurance-consultants-in-korea)

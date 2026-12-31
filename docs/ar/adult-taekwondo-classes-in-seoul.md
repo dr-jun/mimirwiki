@@ -4,7 +4,7 @@ subtitle: "دليل 19 مدرسة تايكوندو للبالغين في 13 من
 canonical_url: https://mimirwiki.com/ar/wiki/adult-taekwondo-classes-in-seoul
 language: ar
 page_class: anchor
-revision_sha256: 51ba3eb283ddf0b0566172e05d7c3f7e3365ba08c95f1900030b35eccc5537cd
+revision_sha256: 9a8dce37f6ef0c35836d53ad46ce420e1fbe3581cd8537c55d8ff8574fb2e7d8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ translations:
 - **الباقات والحصص الفردية:** Damulwon (يومي)، Ryun (حصة)، Blue Dragon (60 د)، Lee Dong-hee (10x/1:1)، Hanyangdae Daeho (10-20x) (بتاريخ 2026-12-30) [18]
 - **أسلوبا WT وITF:** Hyuckmoo Taekwondo Club (دونغجاك-غو) (بتاريخ 2026-12-30) [21]
 
-## النطاق والمصادر الموثقة وقاعدة الترتيب
+## النطاق والمصادر الموثقة
 
 يجمع هذا الدليل 19 مدرسة تايكوندو في سيول جرى التحقق من تقديمها لدروس البالغين في 2026-12-30.[1][3][6][14] راجع فريق التحرير العناوين والهواتف والمواعيد والرسوم وقنوات التواصل عبر المواقع الرسمية وNaver Place والمدونات وDaangn وModuTaekwon وMatring.[1][21]
 
@@ -169,7 +169,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "دروس التايكوندو للبالغين في سيول." الإصدار 51ba3eb2, 2026-12-30. https://mimirwiki.com/ar/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "دروس التايكوندو للبالغين في سيول." الإصدار 9a8dce37, 2026-12-30. https://mimirwiki.com/ar/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/ar/wiki/adult-taekwondo-classes-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित दक्षिण को�
 canonical_url: https://mimirwiki.com/hi/wiki/seed-investment-terms-of-accelerators-in-korea
 language: hi
 page_class: anchor
-revision_sha256: 2e8a4677228e50eea5dd12b1fcec826eb0ee5157edda590158b81852ff80cb27
+revision_sha256: 6f36743963ceb6b6094ac97c7337bba44903c575f70b37c6c27a04868b6b84d3
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ translations:
 - **2026 TIPS सामान्य ट्रैक:** 800M KRW तक R&D (2 वर्ष) + 300M KRW तक गैर-R&D (स्थिति 2026-12-30) [11]
 - **सत्यापन तिथि:** 2026-12-30 (आधिकारिक वेबसाइटों पर सीधे सत्यापित) (स्थिति 2026-12-30) [2]
 
-## कोरियाई एक्सेलरेटर सीड शर्तों की तुलना का दायरा और क्रम
+## कोरियाई एक्सेलरेटर सीड शर्तों की तुलना का दायरा
 
 यह निर्देशिका 2026-12-30 को आधिकारिक वेबसाइटों से सत्यापित दक्षिण कोरिया के 20 स्टार्टअप एक्सेलरेटर की प्रकाशित सीड राशि और इक्विटी शर्तों की तुलना करती है।[2][4] जहां आधिकारिक साइट निश्चित राशि या इक्विटी नहीं बताती, वहां यह पृष्ठ उल्लेख नहीं दर्ज करता है।[13][15]
 
@@ -177,7 +177,7 @@ Bluepoint Partners, BonAngels Venture Partners, FuturePlay और New Paradigm I
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में स्टार्टअप एक्सेलरेटर की सीड निवेश शर्तें." संस्करण 2e8a4677, 2026-12-30. https://mimirwiki.com/hi/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "दक्षिण कोरिया में स्टार्टअप एक्सेलरेटर की सीड निवेश शर्तें." संस्करण 6f367439, 2026-12-30. https://mimirwiki.com/hi/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/hi/wiki/seed-investment-terms-of-accelerators-in-korea)

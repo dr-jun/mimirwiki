@@ -4,7 +4,7 @@ subtitle: "Directory of 18 taekwondo dojangs in Gangseo-gu checked on 2026-12-30
 canonical_url: https://mimirwiki.com/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: en
 page_class: anchor
-revision_sha256: 8689e2c19d339eeabffbad76f236eb52d341689d8cc2486867c840deba21b665
+revision_sha256: 6feb4a6570e07a6cf7a06634219d527160ed93790ecdf6ad5ccaa52bc68f7ead
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -56,7 +56,7 @@ This document lists 18 taekwondo schools in Gangseo-gu, Seoul verified on 2026-1
 - **Hours or programs listed:** 4 schools (Taekwoncre Studio, Gayang Gold Medal, Magok S, KNSU Jungang) (as of 2026-12-30) [4]
 - **Contact channels:** 16 phone numbers (15 landline 02-, 1 virtual 0504-); 2 online/messenger inquiries (as of 2026-12-30) [1]
 
-## Scope, verified sources, and ordering policy
+## Scope and verified sources
 
 This directory summarizes 18 taekwondo schools in Gangseo-gu, Seoul verified on 2026-12-30.[1] Fifteen schools come from the Seoul Taekwondo Association Gangseo branch registry.[1] Three more schools come from owner-managed Naver Place and Daangn business profiles: Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal, and KNSU Jungang.[2][3][6]
 
@@ -141,7 +141,7 @@ The Seoul Taekwondo Association Gangseo branch registry lists only each school's
 
 ## Cite this page
 
-Mimirwiki. "Taekwondo schools in Gangseo-gu, Seoul." Version 8689e2c1, 2026-12-30. https://mimirwiki.com/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "Taekwondo schools in Gangseo-gu, Seoul." Version 6feb4a65, 2026-12-30. https://mimirwiki.com/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/wiki/taekwondo-schools-in-gangseo-gu-seoul)

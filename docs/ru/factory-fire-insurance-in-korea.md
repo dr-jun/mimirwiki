@@ -4,7 +4,7 @@ subtitle: "Справочник 18 агентств, брокеров, стра�
 canonical_url: https://mimirwiki.com/ru/wiki/factory-fire-insurance-in-korea
 language: ru
 page_class: anchor
-revision_sha256: da7d2fa253b6d5c6911d32949c0edb665206fab50b7be4abef17a908865d22f7
+revision_sha256: 815ada179f243a05e9517037ccacc48f152b8ed1a08debae8e0956c06eea0b65
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **Реестр проверки:** Брокеры: реестр FSS; Агентства: KNIA или KLIA; Консультанты и раскрытие GA: e-Clean Insurance Service (на 2026-12-30) [29]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [6]
 
-## Охват и правило сортировки
+## Охват списка
 
 Данный справочник представляет 18 южнокорейских организаций, связанных со страхованием заводов от пожара и имущества от всех рисков (PAR), включая агентства, брокеров, страховщиков, взаимный фонд и законодательный орган инспекции.[4][5][6] Страница не является полным перечнем по Южной Корее.[3]
 
@@ -107,10 +107,6 @@ Mimirwiki проверил правовые нормы, адреса, телеф
 Общий список корпоративных консультантов приведён на странице [Консультанты по корпоративному страхованию в Корее](https://mimirwiki.com/ru/wiki/corporate-insurance-consultants-in-korea).[6] Поставщики страхования экспортно-импортных грузов указаны на странице [Страхование морских грузов в Корее](https://mimirwiki.com/ru/wiki/marine-cargo-insurance-in-korea).[6]
 
 ## Частые вопросы
-
-### В каком порядке указаны 18 организаций по пожарному страхованию заводов?
-
-Страница не является полным перечнем. [3][6][9]
 
 ### Какие заводы в Южной Корее подлежат обязательному пожарному страхованию?
 
@@ -178,7 +174,7 @@ KBIZ Mutual Aid (Корейская федерация МСП) ведёт про
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Страхование заводов от пожара в Корее." Версия da7d2fa2, 2026-12-30. https://mimirwiki.com/ru/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "Страхование заводов от пожара в Корее." Версия 815ada17, 2026-12-30. https://mimirwiki.com/ru/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/ru/wiki/factory-fire-insurance-in-korea)

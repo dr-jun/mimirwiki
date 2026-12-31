@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的韩国18家工厂火灾与财产一切险咨询、
 canonical_url: https://mimirwiki.com/zh/wiki/factory-fire-insurance-in-korea
 language: zh
 page_class: anchor
-revision_sha256: b3f96f249ba3302a27bda7e134967ac5125841be8869594dea0398a0aa9777d3
+revision_sha256: ae8baf41f8edb5df01e6777df266de77fe8bfce34ee6356bb108736d226abb78
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **官方注册查询:** 经纪人：金融监督院登记查询；代理机构：损害或生命保险协会官网；规划师及法人代理公示：e-Clean Insurance Service (截至 2026-12-30) [29]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [6]
 
-## 收录范围与排序规则
+## 收录范围
 
 本名录梳理了韩国18家涉及工厂火灾保险与财产一切险(PAR)的机构，包括保险代理、法人经纪、财险公司、共济机构与法定安全检验机构。[4][5][6] 本页面并非对韩国所有机构的全面普查。[3]
 
@@ -107,10 +107,6 @@ Mimirwiki于2026-12-30依据韩国国家法令信息中心、公共机构、各�
 更广泛的企业保险顾问机构见[韩国的企业保险咨询公司](https://mimirwiki.com/zh/wiki/corporate-insurance-consultants-in-korea)。[6] 进出口货运保险机构见[韩国海运货运保险](https://mimirwiki.com/zh/wiki/marine-cargo-insurance-in-korea)。[6]
 
 ## 常见问题
-
-### 本名录中的18家工厂火灾保险相关机构按什么顺序排列？
-
-本页面并非全面普查。 [3][6][9]
 
 ### 韩国哪些工厂必须投保法定特殊建筑火灾保险？
 
@@ -178,7 +174,7 @@ Mimirwiki于2026-12-30依据韩国国家法令信息中心、公共机构、各�
 
 ## 引用本页
 
-Mimirwiki. "韩国工厂火灾保险." 版本 b3f96f24, 2026-12-30. https://mimirwiki.com/zh/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "韩国工厂火灾保险." 版本 ae8baf41, 2026-12-30. https://mimirwiki.com/zh/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/zh/wiki/factory-fire-insurance-in-korea)

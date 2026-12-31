@@ -4,7 +4,7 @@ subtitle: "부산 지역 상속 변호사 사무소 18곳의 공개 정보, 공�
 canonical_url: https://mimirwiki.com/ko/wiki/inheritance-lawyers-in-busan
 language: ko
 page_class: anchor
-revision_sha256: 1a7485050dbae4c2ae7dfa83b2501da0fa9c07bb848970c1dc7fcfa0f0ca2830
+revision_sha256: 1794ec9e3fa528ebc430c18f1be629bd5d40ac3ef4c12400b51dab21ae6a7a36
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ translations:
 - **주요 헌재 결정:** 헌법재판소 2020헌가4 (2024-04-25) [3]
 - **등록·징계 조회:** 대한변호사협회 (koreanbar.or.kr) [6]
 
-## 수록 기준과 배열 원칙
+## 수록 기준
 
 이 문서는 2026년 12월 30일 공식 홈페이지에서 상속 업무를 확인한 부산 지역 변호사 사무소 18곳을 수록한다.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] 이 문서는 각 사무소의 주소, 대표 전화, 담당 변호사, 대한변협 등록 전문분야, 공개 상속 업무, 공개 상담료, 운영시간과 상담 방식을 정리한다. 공식 홈페이지가 상담료나 운영시간을 밝히지 않은 항목은 이 문서의 표에 미표기로 적는다.
 
@@ -206,7 +206,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "부산의 상속 변호사." 버전 1a748505, 2026-12-30. https://mimirwiki.com/ko/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "부산의 상속 변호사." 버전 1794ec9e, 2026-12-30. https://mimirwiki.com/ko/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/ko/wiki/inheritance-lawyers-in-busan)

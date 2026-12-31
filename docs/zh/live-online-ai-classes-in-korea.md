@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的面向职场人、创业者与企业的韩国13家
 canonical_url: https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea
 language: zh
 page_class: anchor
-revision_sha256: d4ac8255690baa10ed9bec4e2ab8b88d4d6f6dadde4f587fddf419b4b416d76f
+revision_sha256: c7ccc792a781d6b23d49b88ef1d4101c21dc4870d62996dacecc07f4e5884b4f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **费用与资助方式:** 免费直播与公益课、K-Digital政府资助、中小企业退费衔接、付费期班 (截至 2026-12-30) [7]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
 
-## 收录范围与排序规则
+## 收录范围
 
 本名录介绍面向职场人、创业者、高管与求职者开设实时在线AI课程的13家韩国教育机构与公共门户。[1][7][9] 本页面并非涵盖韩国全部实时在线AI课程的穷尽调查。[1]
 
@@ -96,10 +96,6 @@ Modulabs（AIFFEL，`02-2138-1218`）介绍预计2027年上半年开课的12周1
 通用AI素养机构汇总于[韩国AI素养教育机构](https://mimirwiki.com/zh/wiki/ai-literacy-education-providers-in-korea)。[1] 小微商户课程汇总于[韩国小微商户AI教育](https://mimirwiki.com/zh/wiki/ai-education-for-small-business-owners-in-korea)，企业B2B培训见[韩国企业AI培训公司](https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea)。[1][4]
 
 ## 常见问题
-
-### 本名录中的13家实时在线AI课程机构按什么顺序排列？
-
-本名录并非穷尽调查。 [1][4][5]
 
 ### AITY (AT Korea) 的实时在线AI课程如何处理考勤与回放？
 
@@ -150,7 +146,7 @@ AITY（AT Korea）采用Google Meet实时期班制授课。学员使用同一Goo
 
 ## 引用本页
 
-Mimirwiki. "韩国实时在线AI课程." 版本 d4ac8255, 2026-12-30. https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "韩国实时在线AI课程." 版本 c7ccc792, 2026-12-30. https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea)

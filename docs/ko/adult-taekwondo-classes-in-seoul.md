@@ -4,7 +4,7 @@ subtitle: "2026-12-30 확인 서울 13개 자치구 성인 태권도장 19곳의
 canonical_url: https://mimirwiki.com/ko/wiki/adult-taekwondo-classes-in-seoul
 language: ko
 page_class: anchor
-revision_sha256: e8750122ff5c2eb0fb740b3e43dade379ae5b572f9357cae023431b5e290fc6a
+revision_sha256: be4a2605e15fba10eb9a107e386bbfd3b115e051ecc6ee6b4e8011fb06c9b087
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ translations:
 - **단회·횟수제 공개:** 다물원(일일권), 륜(1회), 블루드래곤(60분), 이동희(쿠폰·1:1), 한양대 대호(10~20회) (기준 2026-12-30) [18]
 - **WT·ITF 병행 지도:** 혁무태권클럽 (동작구 사당로16마길 2) (기준 2026-12-30) [21]
 
-## 수록 기준, 확인 출처 및 배열 원칙
+## 수록 기준 및 확인 출처
 
 이 문서는 2026-12-30 공개 페이지에서 성인반 운영이 확인된 서울 태권도장 19곳을 정리한다.[1][3][6][14] 편집팀은 공식 홈페이지, 네이버 플레이스, 블로그, 당근, 모두태권, 매트링에서 주소, 전화, 시간, 수강료, 문의 창구를 확인했다.[1][21]
 
@@ -169,7 +169,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울의 성인 태권도장." 버전 e8750122, 2026-12-30. https://mimirwiki.com/ko/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "서울의 성인 태권도장." 버전 be4a2605, 2026-12-30. https://mimirwiki.com/ko/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/ko/wiki/adult-taekwondo-classes-in-seoul)

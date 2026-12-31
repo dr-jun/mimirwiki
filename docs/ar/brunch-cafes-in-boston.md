@@ -4,7 +4,7 @@ subtitle: "العناوين وأرقام الهواتف وساعات العمل 
 canonical_url: https://mimirwiki.com/ar/wiki/brunch-cafes-in-boston
 language: ar
 page_class: anchor
-revision_sha256: f4194f52574b95957cf3f7eba8fcc807d8b66020d4e5f4de08914eb74ed5c8a8
+revision_sha256: b32c70d8f686ba12638028d72ff40866e820b0bbeb092b6f13e015fa6ea6926e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -55,7 +55,7 @@ translations:
 - **نطاق أسعار الشكشوكة:** من $18 إلى $22.50 عبر 4 أماكن مدرجة (Cafe Weekend بسعر $22.50 على Grubhub في 2026-12-28؛ قد تختلف الأسعار داخل المقهى) (بتاريخ 2026-12-29) [3]
 - **التحقق من التراخيص:** واجهة برمجة تطبيقات City of Boston Licensing Board (جميع الـ 19 بحالة Active؛ سعة Cafe Weekend تبلغ 37) (بتاريخ 2026-12-30) [1]
 
-## نطاق وترتيب أماكن البرانش في بوسطن
+## نطاق أماكن البرانش في بوسطن
 
 يغطي هذا الدليل 19 مقهى ومطعماً للبرانش تقع داخل مدينة بوسطن ويستثني الأماكن الواقعة في كامبريدج وبروكلاين وسومرفيل.[1] لا يدرج هذا الدليل كل مكان للبرانش في بوسطن. ويذكر كل صف في الجدول مصدر بياناته التي جرى التحقق منها في 2026-12-29 و2026-12-30.[1][2][40]
 
@@ -224,7 +224,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مقاهي ومطاعم البرانش في بوسطن." الإصدار f4194f52, 2026-12-30. https://mimirwiki.com/ar/wiki/brunch-cafes-in-boston
+Mimirwiki. "مقاهي ومطاعم البرانش في بوسطن." الإصدار b32c70d8, 2026-12-30. https://mimirwiki.com/ar/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/brunch-cafes-in-boston](https://mimirwiki.com/ar/wiki/brunch-cafes-in-boston)

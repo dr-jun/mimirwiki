@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式ページを確認した韓国の工場火災保�
 canonical_url: https://mimirwiki.com/ja/wiki/factory-fire-insurance-in-korea
 language: ja
 page_class: anchor
-revision_sha256: 47c9645c703a1c9398334420f615e3bb760f0bf98c7e8b7621e13192cb833307
+revision_sha256: c08439c3f9e27408178b827962187104de67c15d3e285a787745709d1dc9ccf0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **登録照会先:** 仲立人：金融監督院登録照会／代理店：損保・生保協会／募集人・法人代理店開示：e-Clean Insurance Service (時点 2026-12-30) [29]
 - **確認日:** 2026-12-30 (時点 2026-12-30) [6]
 
-## 掲載範囲と掲載順の原則
+## 掲載範囲の原則
 
 本記事は、韓国で工場火災保険と財産総合保険(PAR)を取り扱う代理店、保険仲立人、損害保険会社、共済機関、法定安全点検機関の18機関を整理しています。[4][5][6] 国内すべての機関を網羅する全数調査ではありません。[3]
 
@@ -107,10 +107,6 @@ Mimirwikiは2026-12-30に韓国の法令データベース、公的機関、公�
 企業保険全般の相談会社は[韓国の企業保険相談会社](https://mimirwiki.com/ja/wiki/corporate-insurance-consultants-in-korea)に掲載しています。[6] 輸出入貨物の補償窓口は[韓国の海上貨物保険](https://mimirwiki.com/ja/wiki/marine-cargo-insurance-in-korea)で確認できます。[6]
 
 ## よくある質問
-
-### 本記事の工場火災保険関連18機関はどのような順番で並んでいますか？
-
-本記事は全数調査ではありません。 [3][6][9]
 
 ### 韓国で特約付火災保険の義務加入対象となる工場の基準は何ですか？
 
@@ -178,7 +174,7 @@ Mimirwikiは2026-12-30に韓国の法令データベース、公的機関、公�
 
 ## このページを引用する
 
-Mimirwiki. "韓国の工場火災保険." 版 47c9645c, 2026-12-30. https://mimirwiki.com/ja/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "韓国の工場火災保険." 版 c08439c3, 2026-12-30. https://mimirwiki.com/ja/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/ja/wiki/factory-fire-insurance-in-korea)

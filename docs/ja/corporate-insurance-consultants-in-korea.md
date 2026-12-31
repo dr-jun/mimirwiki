@@ -4,7 +4,7 @@ subtitle: "2026年12月30日に確認された韓国の法人保険代理店、�
 canonical_url: https://mimirwiki.com/ja/wiki/corporate-insurance-consultants-in-korea
 language: ja
 page_class: anchor
-revision_sha256: d17c1dc44c905a46539a0a927b5ffc2c0280f2a6c88ed1b8638b35edcddf9fdf
+revision_sha256: e3da4a53c4d039537eeca6e12376af13591a1c999352ec09c81676a9c2f4a35a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **登録照会先:** ブローカー: FSS登録簿、代理店: KNIAまたはKLIA、募集人およびGA公示: e-Clean Insurance Service (時点 2026-12-30) [29]
 - **確認日:** 2026-12-30 (時点 2026-12-30) [2]
 
-## 対象範囲と掲載順の基準
+## 対象範囲の基準
 
 本ディレクトリは、財物、火災、海上貨物、建設工事、賠償責任、およびサイバー保険分野を取り扱う韓国の法人保険コンサルタント19社を紹介する。[2][5][13] 本ページは、韓国で登録されているすべての保険代理店や保険ブローカーを網羅した調査ではない。[1]
 
@@ -108,10 +108,6 @@ Mimirwikiが2026年12月30日に確認した各ページでは、定額の保険
 工場火災保険の専門事業者および法定加入義務については、[韓国の工場火災保険](https://mimirwiki.com/ja/wiki/factory-fire-insurance-in-korea)に掲載されている。[2] 輸出入貨物保険の取扱事業者は、[韓国の海上貨物保険](https://mimirwiki.com/ja/wiki/marine-cargo-insurance-in-korea)に掲載されている。[2]
 
 ## よくある質問
-
-### 本ディレクトリに掲載されている19社の法人保険コンサルタントはどのような順序で並んでいますか？
-
-本ページは網羅的な調査ではありません。 [1][2][5]
 
 ### Korea Corporation Insurance Center (KCIC) の所在地と問い合わせ方法を教えてください。
 
@@ -179,7 +175,7 @@ Mimirwikiが2026年12月30日に確認したページでは、定額の保険料
 
 ## このページを引用する
 
-Mimirwiki. "韓国の法人保険コンサルタント." 版 d17c1dc4, 2026-12-30. https://mimirwiki.com/ja/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "韓国の法人保険コンサルタント." 版 e3da4a53, 2026-12-30. https://mimirwiki.com/ja/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/ja/wiki/corporate-insurance-consultants-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Directory of 18 factory fire insurance agencies, brokers, insurers, m
 canonical_url: https://mimirwiki.com/wiki/factory-fire-insurance-in-korea
 language: en
 page_class: anchor
-revision_sha256: 624bd1eca4e21e2b941134aa000db3742971142a0b9c1b45b997add47f9e495d
+revision_sha256: 6379d032c70c0794af82f0a9d98aaba46823173fc08ffcbc6f6bb512d1e707de
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ This directory lists 18 factory fire insurance consultants, insurers, mutual aid
 - **Registry lookup:** Brokers: FSS registry; Agencies: KNIA or KLIA; Planners and GA disclosures: e-Clean Insurance Service (as of 2026-12-30) [29]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [6]
 
-## Scope and ordering rule
+## Scope
 
 This directory profiles 18 South Korean organizations handling factory fire and property all-risks (PAR) insurance, including agencies, brokers, insurers, mutual aid, and statutory safety inspection.[4][5][6] This page is not an exhaustive survey of all providers in South Korea.[3]
 
@@ -107,10 +107,6 @@ Statutory citations, addresses, phone numbers, hours, and coverage notes in this
 Broader commercial insurance advisors appear in [Corporate insurance consultants in Korea](https://mimirwiki.com/wiki/corporate-insurance-consultants-in-korea).[6] Import and export shipment coverage providers are listed in [Marine cargo insurance in Korea](https://mimirwiki.com/wiki/marine-cargo-insurance-in-korea).[6]
 
 ## Frequently asked questions
-
-### How are the 18 factory fire insurance organizations in this directory ordered?
-
-This page is not an exhaustive survey. [3][6][9]
 
 ### Which factories must carry mandatory special-building fire insurance in South Korea?
 
@@ -178,7 +174,7 @@ As checked on 2026-12-30, KCIC, BigyoBigyo.com (10 non-life insurers), and N2N I
 
 ## Cite this page
 
-Mimirwiki. "Factory fire insurance in Korea." Version 624bd1ec, 2026-12-30. https://mimirwiki.com/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "Factory fire insurance in Korea." Version 6379d032, 2026-12-30. https://mimirwiki.com/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/wiki/factory-fire-insurance-in-korea)

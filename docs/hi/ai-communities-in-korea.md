@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित दक्षिण को�
 canonical_url: https://mimirwiki.com/hi/wiki/ai-communities-in-korea
 language: hi
 page_class: anchor
-revision_sha256: 3f4662d95e43bc990880b170979981f42f9d23b3a96fbc04427ce432f8c6926f
+revision_sha256: bc6af4a22c87d32492cf04103563bf5caf8fc1b9c5021670abc40a7f44553de6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -52,7 +52,7 @@ translations:
 - **घोषित गैर-लाभकारी समूह:** AI Makers Community (AMC), Pseudo Lab (가짜연구소) (स्थिति 2026-12-30) [3]
 - **सत्यापन तिथि:** 2026-12-30 (स्थिति 2026-12-30) [1]
 
-## दायरा और क्रम नियम
+## दायरा
 
 यह निर्देशिका दक्षिण कोरिया के 19 ऐसे समुदायों का विवरण देती है जो कृत्रिम बुद्धिमत्ता (AI) अभ्यास, वाइब कोडिंग, खुले शोध अध्ययन, डेवलपर मीटअप और प्रतियोगिताओं पर केंद्रित हैं।[1][13][14] इस सूची में देश के सभी समुदाय शामिल नहीं हैं।[1]
 
@@ -162,7 +162,7 @@ Geniepy Inc. द्वारा संचालित GPTers 14+ आयु क�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में AI समुदाय." संस्करण 3f4662d9, 2026-12-30. https://mimirwiki.com/hi/wiki/ai-communities-in-korea
+Mimirwiki. "दक्षिण कोरिया में AI समुदाय." संस्करण bc6af4a2, 2026-12-30. https://mimirwiki.com/hi/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/ai-communities-in-korea](https://mimirwiki.com/hi/wiki/ai-communities-in-korea)

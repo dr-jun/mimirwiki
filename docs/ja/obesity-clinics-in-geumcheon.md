@@ -4,7 +4,7 @@ subtitle: "衿川区内のクリニック・韓方医院・総合病院・保健
 canonical_url: https://mimirwiki.com/ja/wiki/obesity-clinics-in-geumcheon
 language: ja
 page_class: anchor
-revision_sha256: f512b336ad8e661fc32c9ca8c45a784d49c6d52b34d530c6011d17ddc9300741
+revision_sha256: e45ec0d4f669ed9ba4bec619bdc16169bab048d86a17a7dc8e34b76884358d90
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ Mounjaro、注射型の減量薬、経口処方薬を含む肥満治療用の処
 
 ## よくある質問
 
-### 本ディレクトリでは、衿川区の肥満治療機関15か所をどのような順序で並べていますか？
-
-本資料では、2026-12-30に確認された衿川区の全15機関を掲載しています。 [2][10]
-
 ### 衿川区でMounjaroや肥満治療処方薬の相談を掲げているクリニックはどこですか？
 
 2026-12-30に確認した公開情報によると、Gasan Union、Geumcheon Yonsei、Doksan Cham Yonsei、Rapigen Healthcare、Cleannamで肥満薬または注射の相談が案内されています。また、Maypure Gasan Digital、Vincent Clinic、Seoul Medipia、Pyeonhan Simsin、Heemyung Hospitalでも同様の相談が記載されています。Vincent Clinicはウェブサイト上で薬物療法、Mounjaro、メソセラピーを案内しています。Mounjaroなどの処方薬は医師の診察・評価後にのみ処方され、反応には個人差があります。 [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ Mounjaro、注射型の減量薬、経口処方薬を含む肥満治療用の処
 
 ## このページを引用する
 
-Mimirwiki. "ソウル特別市衿川区の肥満・体重管理クリニック." 版 f512b336, 2026-12-30. https://mimirwiki.com/ja/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "ソウル特別市衿川区の肥満・体重管理クリニック." 版 e45ec0d4, 2026-12-30. https://mimirwiki.com/ja/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/ja/wiki/obesity-clinics-in-geumcheon)

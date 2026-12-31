@@ -4,7 +4,7 @@ subtitle: "Diretório verificado em 2026-12-30 de 18 clínicas de medicina inter
 canonical_url: https://mimirwiki.com/pt/wiki/internal-medicine-clinics-in-geumcheon
 language: pt
 page_class: anchor
-revision_sha256: 300ffbfda09c66f0ea5ba2af00d8e3ae6bb6762fba8fa921759ec87f3921e387
+revision_sha256: 8f0fdbfbb9ca40ab9528e6a4690ad88d914775b9659168d087170d53b4b9f0b7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ Por exemplo, registros do HIRA de 2026-12-30 informam cinco especialidades decla
 
 ## Perguntas frequentes
 
-### Qual critério de ordenação este diretório usa para as 18 clínicas de medicina interna de Geumcheon-gu?
-
-Este documento reúne as 18 clínicas verificadas em 2026-12-30. [1][11]
-
 ### Quais clínicas de medicina interna em Geumcheon-gu atendem à noite, aos domingos ou feriados?
 
 Segundo fontes públicas de 2026-12-30, Gasan Union atende medicina interna até 19:30 nos dias úteis e Woori até 20:00 às terças e quintas. Doksan Cham Yonsei consta com atendimento geral aos domingos e feriados das 09:00 às 13:00. Geumcheon Joo e Kim Hong-yeol abrem das 09:00 às 13:00 nos feriados, e Cleannam opera sua diálise nos feriados. [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ Gasan Digital informa Seg-Sex 08:30-19:00 no site, mas certos apps citam encerra
 
 ## Citar esta página
 
-Mimirwiki. "Clínicas de clínica médica em Geumcheon-gu, Seul." Versão 300ffbfd, 2026-12-30. https://mimirwiki.com/pt/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "Clínicas de clínica médica em Geumcheon-gu, Seul." Versão 8f0fdbfb, 2026-12-30. https://mimirwiki.com/pt/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/pt/wiki/internal-medicine-clinics-in-geumcheon)

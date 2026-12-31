@@ -4,7 +4,7 @@ subtitle: "보스턴시 15개 동네의 확인된 카페 18곳 영업시간·가
 canonical_url: https://mimirwiki.com/ko/wiki/cafes-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 80e74f826a9236bdf8ad9d4e921a45a51c2eb0ba99e0e4cd7007eda91b2bfe4b
+revision_sha256: 925ed77b2048a502697182523294a5ecbe10d6a9c27034dabc905ccdc6f1a8dd
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -55,7 +55,7 @@ translations:
 - **좌석 예약 규정 명시:** 비컨 힐 북스 앤 카페 (OpenTable 최대 8명), 타테 (선착순 현장 방문 전용) (기준 2026-12-30) [5]
 - **확인 기준일:** 2026-12-30 [1]
 
-## 보스턴의 카페 수록 범위와 정렬 원칙
+## 보스턴의 카페 수록 범위
 
 이 문서는 2026년 12월 30일 기준으로 확인한 보스턴시 관내 카페 18곳(15개 동네)을 정리한 중립 참고 목록이다.[1][24] 이 문서는 보스턴 전체 카페의 전수 조사가 아니다. 미미르위키는 2026년 12월 30일 각 카페의 공식 사이트와 보스턴시 공공 면허 자료를 확인했다.[1][5] 미미르위키는 공식 PDF 메뉴와 주문 플랫폼에서 주소, 전화, 영업시간, 가격, 예약 규정을 정리했다.[3][31]
 
@@ -239,7 +239,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 카페." 버전 80e74f82, 2026-12-30. https://mimirwiki.com/ko/wiki/cafes-in-boston
+Mimirwiki. "보스턴의 카페." 버전 925ed77b, 2026-12-30. https://mimirwiki.com/ko/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/cafes-in-boston](https://mimirwiki.com/ko/wiki/cafes-in-boston)

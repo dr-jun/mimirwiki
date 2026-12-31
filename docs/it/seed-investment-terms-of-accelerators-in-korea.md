@@ -4,7 +4,7 @@ subtitle: "Confronto degli importi seed, quote azionarie, strutture contrattuali
 canonical_url: https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea
 language: it
 page_class: anchor
-revision_sha256: bdeb425f3775783d40535ba644d7587f82e087e945296028149d2ab05bd3d201
+revision_sha256: 453d40423c1a74bbfc916195b5df2be838022faabe297a8dae64444b88574e92
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ Questo elenco confronta gli importi di investimento seed e le condizioni azionar
 - **TIPS 2026 percorso generale:** Fino a 800M KRW R&S (2 anni) + fino a 300M KRW non-R&S (al 2026-12-30) [11]
 - **Data di verifica:** 2026-12-30 (verificato direttamente sui siti ufficiali) (al 2026-12-30) [2]
 
-## Ambito e ordine del confronto sulle condizioni seed in Corea del Sud
+## Ambito del confronto sulle condizioni seed in Corea del Sud
 
 Questo elenco confronta gli importi seed e le condizioni azionarie pubblicati da 20 acceleratori sudcoreani verificati il 2026-12-30 sui siti ufficiali.[2][4] Quando un sito ufficiale non riporta importi o percentuali fissi, la cella indica non indicato.[13][15]
 
@@ -177,7 +177,7 @@ La valutazione post-money è il valore complessivo dell'azienda dopo l'ingresso 
 
 ## Cita questa pagina
 
-Mimirwiki. "Condizioni di investimento seed degli acceleratori in Corea del Sud." Versione bdeb425f, 2026-12-30. https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Condizioni di investimento seed degli acceleratori in Corea del Sud." Versione 453d4042, 2026-12-30. https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea)

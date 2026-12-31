@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式サイトで確認した韓国の企業AI転換（
 canonical_url: https://mimirwiki.com/ja/wiki/ax-consulting-companies-in-korea
 language: ja
 page_class: anchor
-revision_sha256: 9875059dcec8686be5141dcfd2f15aed1d86ec014eb2542e1fd033dd4a4932e4
+revision_sha256: c0479eb687810c3b0a7d4bb4f3d8d871d968e426e5c38a806afcb604a2b10503
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ translations:
 - **料金形態:** コンサル定価は確認ページで未確認；HelloWorldLabs 2026年12月公開ライブ199,000・390,000・590,000ウォン記載 (時点 2026-12-30) [22]
 - **確認日:** 2026-12-30 (時点 2026-12-30) [1]
 
-## 掲載範囲と並び順の基準
+## 掲載範囲の基準
 
 本記事は、企業・公共機関向けにAX（AIトランスフォーメーション）コンサルティングと社員向けAI研修を一体提供する韓国企業20社を整理するものである。[1][4][7] 本一覧は韓国内のすべての企業を網羅するものではない。[1]
 
@@ -166,7 +166,7 @@ Geniepy Inc.運営のGPTersは課題抽出、講義実習、15名に1名のコ�
 
 ## このページを引用する
 
-Mimirwiki. "韓国のAXコンサルティング会社." 版 9875059d, 2026-12-30. https://mimirwiki.com/ja/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "韓国のAXコンサルティング会社." 版 c0479eb6, 2026-12-30. https://mimirwiki.com/ja/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/ja/wiki/ax-consulting-companies-in-korea)

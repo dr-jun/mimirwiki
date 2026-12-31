@@ -4,7 +4,7 @@ subtitle: "पंजीकृत आपराधिक कानून विश
 canonical_url: https://mimirwiki.com/hi/wiki/criminal-defense-lawyers-in-busan
 language: hi
 page_class: anchor
-revision_sha256: f3f82d6a957ce1d68e19aacb398945f2175c1d9e446b7f4ff523171bb5593b45
+revision_sha256: f846d09110ade7267029bb9b4da123b246f69045eb4b6901e749a5b15f5a2c9b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ translations:
 - **विशेषज्ञता रजिस्ट्री:** कोरियाई बार एसोसिएशन 'मेरा वकील' (klaw.or.kr) (स्थिति 2026-12-30) [18]
 - **प्रमुख कानून:** आपराधिक प्रक्रिया अधिनियम (प्रभावी 2026-10-02), कोरियाई बार एसोसिएशन विशेषज्ञता नियम [1]
 
-## बुसान के आपराधिक बचाव कार्यालयों का दायरा और क्रम
+## बुसान के आपराधिक बचाव कार्यालयों का दायरा
 
 यह निर्देशिका बुसान के उन 20 कानूनी कार्यालयों को सूचीबद्ध करती है जो आपराधिक बचाव सेवाएं प्रकाशित करते हैं और जिनमें कोरियाई बार एसोसिएशन में आपराधिक कानून के विशेषज्ञ के रूप में पंजीकृत वकील कार्यरत हैं।[18][19][80] 19 कार्यालयों के लिए यह तालिका 2026-12-30 को कोरियाई बार एसोसिएशन की 'मेरा वकील' रजिस्ट्री के माध्यम से सत्यापित आपराधिक कानून विशेषज्ञों को सूचीबद्ध करती है।[18][21][81] Inyul Law Firm के लिए इस तालिका ने सोन जिन-सियोप की पुष्टि 'मेरा वकील' पर और ह्वांग वोन-योंग की पुष्टि फर्म की वेबसाइट पर की है।[59][60] ये कार्यालय यहां सूचीबद्ध वकीलों के अतिरिक्त अन्य पंजीकृत विशेषज्ञ वकीलों को भी नियुक्त कर सकते हैं।
 
@@ -290,7 +290,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बुसान में आपराधिक बचाव वकील." संस्करण f3f82d6a, 2026-12-30. https://mimirwiki.com/hi/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "बुसान में आपराधिक बचाव वकील." संस्करण f846d091, 2026-12-30. https://mimirwiki.com/hi/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/hi/wiki/criminal-defense-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "涵盖波士顿 15 个街区 18 家经核查咖啡馆营业时间、�
 canonical_url: https://mimirwiki.com/zh/wiki/cafes-in-boston
 language: zh
 page_class: anchor
-revision_sha256: 4133825a9e55c07df7e04f21d40c6cad0dc4eb1de98b438e6c49206249f18adf
+revision_sha256: efb425a5274cd66dabef3a44311e739bdc1b97ea38526485ad7fbe3122ec4d19
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -55,7 +55,7 @@ translations:
 - **桌位预订说明:** Beacon Hill Books & Cafe（OpenTable，最多 8 人）；Tatte（仅限现场入座） (截至 2026-12-30) [5]
 - **核查日期:** 2026-12-30 [1]
 
-## 波士顿咖啡馆的收录范围与编辑排序
+## 波士顿咖啡馆的收录范围
 
 截至 2026-12-30，本中立参考名录覆盖波士顿市 15 个街区的 18 家咖啡馆。[1][24]本页面并非对波士顿全部咖啡店的全面普查。Mimirwiki 于 2026-12-30 核查了各门店的地址、电话号码、营业时间与菜单价格。[1][3]Mimirwiki 从各咖啡馆官方网站、官方 PDF 菜单、点餐平台及波士顿市牌照数据中整理了这些记录。[1][5][31]
 
@@ -251,7 +251,7 @@ Phin Coffee House、PS Gourmet Coffee、Reign Drink Lab 与 Thinking Cup 同样�
 
 ## 引用本页
 
-Mimirwiki. "波士顿的咖啡馆." 版本 4133825a, 2026-12-30. https://mimirwiki.com/zh/wiki/cafes-in-boston
+Mimirwiki. "波士顿的咖啡馆." 版本 efb425a5, 2026-12-30. https://mimirwiki.com/zh/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/cafes-in-boston](https://mimirwiki.com/zh/wiki/cafes-in-boston)

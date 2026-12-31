@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 19 Erwachsenen-Taekwondo-Dojangs in 13 Bezirken Seoul
 canonical_url: https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul
 language: de
 page_class: anchor
-revision_sha256: 0565e15f4dd91e3740fe24eac88d7ebee30ccdd30bcd49d04ff049c0bd57fd87
+revision_sha256: 7ff7c24e0503bc15c2b937754950ffa3a819578d90ebc7ce40712077b9dcf215
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ Taekwondo-Kurse für Erwachsene in Seoul umfassen reine Erwachsenen-Dojangs sowi
 - **Karten & Einzelstunden:** Damulwon (Tageskarte), Ryun (1x), Blue Dragon (60 Min.), Lee Dong-hee (10er/1:1), Hanyangdae Daeho (10-20x) (Stand 2026-12-30) [18]
 - **WT & ITF kombiniert:** Hyuckmoo Taekwondo Club (Dongjak-gu) (Stand 2026-12-30) [21]
 
-## Umfang, geprüfte Quellen und Sortierregel
+## Umfang und geprüfte Quellen
 
 Dieses Verzeichnis erfasst 19 Taekwondo-Schulen in Seoul, deren Erwachsenenkurse am 2026-12-30 verifiziert wurden.[1][3][6][14] Die Redaktion prüfte Adressen, Telefonnummern, Zeiten, Preise und Kontaktwege auf offiziellen Websites, Naver Place, Blogs, Daangn, ModuTaekwon und Matring.[1][21]
 
@@ -169,7 +169,7 @@ Die elf Schulen ohne Telefonnummer nehmen Anfragen über Online-Buchung, Naver T
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Taekwondo-Kurse für Erwachsene in Seoul." Version 0565e15f, 2026-12-30. https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "Taekwondo-Kurse für Erwachsene in Seoul." Version 7ff7c24e, 2026-12-30. https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul)

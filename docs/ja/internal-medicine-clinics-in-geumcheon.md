@@ -4,7 +4,7 @@ subtitle: "2026-12-30確認のソウル特別市衿川区加山洞・禿山洞�
 canonical_url: https://mimirwiki.com/ja/wiki/internal-medicine-clinics-in-geumcheon
 language: ja
 page_class: anchor
-revision_sha256: 0283f4688fae830839ae4d8701a3581dece09f78b3592c863df06e2da3b3b075
+revision_sha256: 7267671cc2959f76211e649ae0ce72ffd6f9631e2b2b1ba6a9c4ee59ef345875
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ translations:
 
 ## よくある質問
 
-### ソウル衿川区の内科一覧はどのような順序で並んでいますか？
-
-本記事は2026-12-30に確認したソウル衿川区の内科医院18カ所を整理しています。 [1][11]
-
 ### 衿川区で平日夜間、日曜、祝日に診療している内科はどこですか？
 
 2026-12-30の公開資料によると、平日夜間は加山聯合医院が19:30まで、ウリ内科医院が火・木20:00まで診療しています。日曜・祝日は禿山チャム延世医院が公的案内基準で09:00〜13:00の一般診療を行っています。祝日外来は衿川チュ内科医院とキムホンヨル内科医院が09:00〜13:00に実施し、マルグンナム内科医院は祝日も人工腎臓室を運営しています。 [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ソウル衿川区の内科クリニック一覧." 版 0283f468, 2026-12-30. https://mimirwiki.com/ja/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "ソウル衿川区の内科クリニック一覧." 版 7267671c, 2026-12-30. https://mimirwiki.com/ja/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/ja/wiki/internal-medicine-clinics-in-geumcheon)

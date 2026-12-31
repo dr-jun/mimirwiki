@@ -4,7 +4,7 @@ subtitle: "دليل يضم 18 مزودا و22 دورة لبرنامج Obsidian �
 canonical_url: https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea
 language: ar
 page_class: anchor
-revision_sha256: ab51c6a195a4bc3f89ca0ba5619716b1e957478cef7b181ecc117b1973100fdd
+revision_sha256: d2bfc8fafaa6e257d6797188eb4fcc31fa927a9ced1196bb96b5fa40cc11855a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **صيغ التقديم:** فيديو عند الطلب VOD، ندوة Zoom شهرية مجانية، عضويات، ورشة حضورية في سيول، دورة عملية، تدريب مؤسسي (بتاريخ 2026-12-30) [6]
 - **تاريخ التحقق:** 2026-12-30 (أسعار البيع المخفضة على المنصات قابلة للتغيير) (بتاريخ 2026-12-30) [1]
 
-## نطاق وترتيب دورات Obsidian في كوريا الجنوبية
+## نطاق دورات Obsidian في كوريا الجنوبية
 
 يجمع هذا الدليل 22 دورة لبرنامج Obsidian في كوريا الجنوبية جرى التحقق منها مباشرة عبر الصفحات الرسمية للمنصات والمزودين في 2026-12-30.[4][7] يعد Obsidian تطبيقا لإدارة المعرفة الشخصية يحفظ ملاحظات Markdown النصية محليا ويربط بينها.[4] لا يدعي هذا الدليل حصر جميع دورات Obsidian المتاحة في كوريا الجنوبية.[7]
 
@@ -170,7 +170,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "دورات Obsidian في كوريا الجنوبية." الإصدار ab51c6a1, 2026-12-30. https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea
+Mimirwiki. "دورات Obsidian في كوريا الجنوبية." الإصدار d2bfc8fa, 2026-12-30. https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea](https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea)

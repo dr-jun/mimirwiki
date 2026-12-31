@@ -4,7 +4,7 @@ subtitle: "Elenco di 18 fornitori e 22 corsi di Obsidian in Corea del Sud verifi
 canonical_url: https://mimirwiki.com/it/wiki/obsidian-courses-in-korea
 language: it
 page_class: anchor
-revision_sha256: d54cdcf9aef8b196a61eba2fd118c9ebfeec0f4cf01d39ca464f00e7e9c4d8cc
+revision_sha256: 8c462870ab292f9d975fd4126892cfd60cdcb272762b6b92666010fe3195e6c3
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ I corsi di Obsidian in Corea del Sud sono programmi formativi che insegnano l'ap
 - **Formati disponibili:** VOD online, seminario mensile gratuito su Zoom, abbonamenti, workshop in presenza a Seul, corso pratico e aziendale (al 2026-12-30) [6]
 - **Data di verifica:** 2026-12-30 (i prezzi scontati sulle piattaforme possono variare) (al 2026-12-30) [1]
 
-## Ambito e ordinamento dei corsi di Obsidian in Corea del Sud
+## Ambito dei corsi di Obsidian in Corea del Sud
 
 Questo elenco raccoglie 22 corsi di Obsidian in Corea del Sud verificati direttamente sulle pagine ufficiali il 2026-12-30.[4][7] Obsidian è un'applicazione per la gestione personale della conoscenza che memorizza e collega localmente note in formato Markdown.[4] Questo elenco non pretende di includere ogni corso di Obsidian offerto in Corea del Sud.[7]
 
@@ -170,7 +170,7 @@ Tre programmi verificati il 2026-12-30 prevedono formazione in presenza o aziend
 
 ## Cita questa pagina
 
-Mimirwiki. "Corsi di Obsidian in Corea del Sud." Versione d54cdcf9, 2026-12-30. https://mimirwiki.com/it/wiki/obsidian-courses-in-korea
+Mimirwiki. "Corsi di Obsidian in Corea del Sud." Versione 8c462870, 2026-12-30. https://mimirwiki.com/it/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/obsidian-courses-in-korea](https://mimirwiki.com/it/wiki/obsidian-courses-in-korea)

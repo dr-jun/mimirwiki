@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित दक्षिण को�
 canonical_url: https://mimirwiki.com/hi/wiki/ai-education-for-small-business-owners-in-korea
 language: hi
 page_class: anchor
-revision_sha256: ef59782d6901ce772d6dd44095e5181d19917c76376a130bbf63c8e484654399
+revision_sha256: 38262f19419ab9c576d476ff444253a4e6459c3123e37ff4a4a345e17267e9e7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -53,7 +53,7 @@ translations:
 - **शुल्क मॉडल:** 100% सरकारी सहायता निःशुल्क ट्रैक, निःशुल्क ऑनलाइन VOD, टैलेंट डोनेशन, सशुल्क कक्षाएं (स्थिति 2026-12-30) [18]
 - **सत्यापन तिथि:** 2026-12-30 (स्थिति 2026-12-30) [1]
 
-## दायरा और क्रम नियम
+## दायरा
 
 यह निर्देशिका दक्षिण कोरिया में छोटे व्यवसायियों और एकल संस्थापकों को व्यावहारिक AI शिक्षा देने वाले 17 प्रदाताओं और सार्वजनिक कार्यक्रमों का विवरण देती है।[1][10][18] यह पृष्ठ दक्षिण कोरिया के सभी लघु व्यवसाय प्रशिक्षण कार्यक्रमों का पूर्ण सर्वेक्षण नहीं है।[1]
 
@@ -156,7 +156,7 @@ AITY (AT Korea) छोटे व्यवसायों और एकल सं
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "कोरिया में छोटे व्यवसायियों के लिए AI शिक्षा." संस्करण ef59782d, 2026-12-30. https://mimirwiki.com/hi/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "कोरिया में छोटे व्यवसायियों के लिए AI शिक्षा." संस्करण 38262f19, 2026-12-30. https://mimirwiki.com/hi/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/hi/wiki/ai-education-for-small-business-owners-in-korea)

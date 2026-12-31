@@ -4,7 +4,7 @@ subtitle: "2026년 10월 말 기준 145곳 TIPS 공식 운영사 체계와 초�
 canonical_url: https://mimirwiki.com/ko/wiki/tips-operators-in-korea
 language: ko
 page_class: anchor
-revision_sha256: e63702e9d953c4bb2d07d2780431e1f2a683fb7d78012864d8e37d230a90404a
+revision_sha256: 2304cacd6d8ac94e2358e1a6f021698ff3390e77942be8ea8a2d3e8d448f6743
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **2026 일반 R&D 한도:** 2년 최대 8억 원 (+ 비R&D 최대 3억 원) (기준 2026-12-30) [2]
 - **자료 확인일:** 2026-12-30 (운영사 목록은 2026년 10월 말 기준) (기준 2026-12-30) [1]
 
-## TIPS 프로그램 구조와 운영사 목록 정렬 기준
+## TIPS 프로그램 구조와 운영사 목록
 
 TIPS(Tech Incubator Program for Startups)는 중소벤처기업부의 민간투자주도형 기술창업지원 제도다. 지정 민간 운영사가 초기 기술 창업팀에 선투자하고 추천하면 정부가 R&D와 사업화 자금을 매칭 지원한다.[1][2]
 
@@ -111,7 +111,7 @@ TIPS 운영사 목록과 트랙별 자격 요건은 매년 선정·재평가를 
 
 ## 자주 묻는 질문
 
-### 한국의 공식 TIPS 운영사는 총 몇 곳이며 이 문서의 20곳은 어떤 순서로 정렬되어 있습니까?
+### 한국의 공식 TIPS 운영사는 총 몇 곳이며 이 문서는 어떤 운영사 20곳을 다룹니까?
 
 2026년 10월 말 기준 공식 목록에 등재된 TIPS 운영사는 총 145곳입니다. 이 문서는 초기 스타트업 투자 대표 운영사 20곳을 다룹니다. [1][4]
 
@@ -172,7 +172,7 @@ TIPS(민간투자주도형 기술창업지원)는 중소벤처기업부가 지�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "TIPS 운영사." 버전 e63702e9, 2026-12-30. https://mimirwiki.com/ko/wiki/tips-operators-in-korea
+Mimirwiki. "TIPS 운영사." 버전 2304cacd, 2026-12-30. https://mimirwiki.com/ko/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/tips-operators-in-korea](https://mimirwiki.com/ko/wiki/tips-operators-in-korea)

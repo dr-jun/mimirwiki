@@ -4,7 +4,7 @@ subtitle: "बोस्टन शहर के 19 स्थानों के �
 canonical_url: https://mimirwiki.com/hi/wiki/brunch-cafes-in-boston
 language: hi
 page_class: anchor
-revision_sha256: a89b3e85c11ee7c6dbc30c0a3c5cd2fb21630d2c6f25f53721afe788744cfb46
+revision_sha256: 109659aca25146c9b97f49ccfa317507a870cd4b21b8a0e0d4a44faa09be35fa
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -55,7 +55,7 @@ translations:
 - **शकशुका कीमत सीमा:** 4 सूचीबद्ध स्थानों में $18 से $22.50 (Cafe Weekend Grubhub 2026-12-28 पर $22.50; स्टोर के भीतर कीमतें भिन्न हो सकती हैं) (स्थिति 2026-12-29) [3]
 - **लाइसेंस सत्यापन:** City of Boston Licensing Board API (सभी 19 Active; Cafe Weekend की क्षमता 37) (स्थिति 2026-12-30) [1]
 
-## बोस्टन के ब्रंच स्थानों का दायरा और क्रम
+## बोस्टन के ब्रंच स्थानों का दायरा
 
 यह निर्देशिका बोस्टन शहर (City of Boston) के भीतर स्थित 19 ब्रंच कैफ़े और रेस्तरां को शामिल करती है और कैम्ब्रिज (Cambridge), ब्रुकलाइन (Brookline) तथा सोमरविले (Somerville) के स्थानों को बाहर रखती है।[1] यह निर्देशिका बोस्टन के हर ब्रंच स्थान को सूचीबद्ध नहीं करती है। तालिका की हर पंक्ति अपनी जानकारी का स्रोत बताती है, जिसकी जांच 2026-12-29 और 2026-12-30 को हुई।[1][2][40]
 
@@ -224,7 +224,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बोस्टन में ब्रंच कैफ़े और रेस्तरां." संस्करण a89b3e85, 2026-12-30. https://mimirwiki.com/hi/wiki/brunch-cafes-in-boston
+Mimirwiki. "बोस्टन में ब्रंच कैफ़े और रेस्तरां." संस्करण 109659ac, 2026-12-30. https://mimirwiki.com/hi/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/brunch-cafes-in-boston](https://mimirwiki.com/hi/wiki/brunch-cafes-in-boston)

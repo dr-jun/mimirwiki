@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 페이지 기준으로 정리한 한국 공장 화�
 canonical_url: https://mimirwiki.com/ko/wiki/factory-fire-insurance-in-korea
 language: ko
 page_class: anchor
-revision_sha256: e8a3627b231033aad4344d059763d18188d5ce7911f2dad13e079c750339a3b6
+revision_sha256: 2c5d6a6422a02602e78d365e0b7bf5b62833bd04537a21a090fe00626296ca93
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **등록 확인처:** 중개사: 금융감독원 등록여부 조회 / 대리점: 손해보험협회·생명보험협회 / 설계사·법인대리점 공시: e-클린보험서비스 (기준 2026-12-30) [29]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [6]
 
-## 목록 범위와 정렬 원칙
+## 목록 범위
 
 이 문서는 공장 화재보험과 재산종합보험을 다루는 한국의 대리점, 중개사, 손해보험사, 공제기관, 법정 안전점검 기관 18곳을 정리한다.[4][5][6] 이 목록은 국내 모든 기관을 담은 전수 조사가 아니다.[3]
 
@@ -107,10 +107,6 @@ DB손해보험, 삼성화재, 라이나손해보험(Chubb, 옛 이름 에이스�
 독자는 [한국의 기업보험 상담 회사](https://mimirwiki.com/ko/wiki/corporate-insurance-consultants-in-korea) 문서에서 배상책임·건설·사이버 상담사를 볼 수 있다.[6] 수출입 화물 보험 정보는 [적하보험을 상담하는 곳](https://mimirwiki.com/ko/wiki/marine-cargo-insurance-in-korea) 문서에 정리되어 있다.[6]
 
 ## 자주 묻는 질문
-
-### 이 문서에 실린 공장 화재보험 관련 기관 18곳은 어떤 순서로 정렬되어 있습니까?
-
-이 문서는 전수 조사가 아닙니다. [3][6][9]
 
 ### 어떤 공장이 법률상 특약부화재보험 의무가입 대상에 해당합니까?
 
@@ -178,7 +174,7 @@ DB손해보험, 삼성화재, 라이나손해보험(Chubb, 옛 이름 에이스�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "공장 화재보험을 상담하는 곳." 버전 e8a3627b, 2026-12-30. https://mimirwiki.com/ko/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "공장 화재보험을 상담하는 곳." 버전 2c5d6a64, 2026-12-30. https://mimirwiki.com/ko/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/ko/wiki/factory-fire-insurance-in-korea)

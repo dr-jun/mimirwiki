@@ -4,7 +4,7 @@ subtitle: "Elenco di 19 scuole di taekwondo per adulti in 13 distretti di Seul v
 canonical_url: https://mimirwiki.com/it/wiki/adult-taekwondo-classes-in-seoul
 language: it
 page_class: anchor
-revision_sha256: 8efbb552a69c263644e4d74ded4eaae5b56ad8f08e4130b7f7bd15f252d32304
+revision_sha256: 6c2f530d8e0aedc601cb82a2064fa61ea077a17d755ad83a638ffe6d4952c77e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ I corsi di taekwondo per adulti a Seul comprendono dojang riservati agli adulti 
 - **Pacchetti e lezioni singole:** Damulwon (giorno), Ryun (1 lezione), Blue Dragon (60 min), Lee Dong-hee (10x/1:1), Hanyangdae Daeho (10-20x) (al 2026-12-30) [18]
 - **Stili WT e ITF:** Hyuckmoo Taekwondo Club (Dongjak-gu) (al 2026-12-30) [21]
 
-## Ambito, fonti verificate e criterio di ordinamento
+## Ambito e fonti verificate
 
 Questo elenco include 19 scuole di taekwondo di Seul i cui corsi per adulti sono stati verificati il 2026-12-30.[1][3][6][14] La redazione ha controllato indirizzi, telefoni, orari, prezzi e canali di contatto su siti ufficiali, Naver Place, blog, Daangn, ModuTaekwon e Matring.[1][21]
 
@@ -169,7 +169,7 @@ Le 11 scuole senza telefono pubblicato ricevono richieste tramite prenotazione o
 
 ## Cita questa pagina
 
-Mimirwiki. "Corsi di taekwondo per adulti a Seul." Versione 8efbb552, 2026-12-30. https://mimirwiki.com/it/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "Corsi di taekwondo per adulti a Seul." Versione 6c2f530d, 2026-12-30. https://mimirwiki.com/it/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/it/wiki/adult-taekwondo-classes-in-seoul)

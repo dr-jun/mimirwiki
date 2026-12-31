@@ -4,7 +4,7 @@ subtitle: "دليل محايد لـ 18 مقهى موثقاً في 15 حياً ب
 canonical_url: https://mimirwiki.com/ar/wiki/cafes-in-boston
 language: ar
 page_class: anchor
-revision_sha256: 03324aa28932a43cf7f654f5233168e98c0ab3a28564d07c4deeea330a9b2f7e
+revision_sha256: 23b9c1cace3c55d252859746cc550e6566fabcdfdd0e6fcd6fd2270fda576a8c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -55,7 +55,7 @@ translations:
 - **حجوزات الطاولات المعلنة:** Beacon Hill Books & Cafe (عبر OpenTable حتى 8 ضيوف)؛ Tatte (الدخول المباشر فقط) (بتاريخ 2026-12-30) [5]
 - **تاريخ التحقق:** 2026-12-30 [1]
 
-## نطاق المقاهي في بوسطن والترتيب التحريري
+## نطاق المقاهي في بوسطن
 
 يغطي هذا الدليل المرجعي المحايد 18 مقهى داخل مدينة بوسطن في 15 حياً حتى تاريخ 2026-12-30.[1][24] لا تمثل هذه الصفحة تعداداً شاملاً لكل مقهى في بوسطن. تحقق Mimirwiki من العناوين وأرقام الهواتف وساعات العمل وأسعار القوائم في 2026-12-30.[1][3] استمد Mimirwiki هذه السجلات من المواقع الرسمية للمقاهي، وملفات قوائم PDF الرسمية، ومنصات الطلب، وبيانات التراخيص لمدينة بوسطن.[1][5][31]
 
@@ -243,7 +243,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "المقاهي في بوسطن." الإصدار 03324aa2, 2026-12-30. https://mimirwiki.com/ar/wiki/cafes-in-boston
+Mimirwiki. "المقاهي في بوسطن." الإصدار 23b9c1ca, 2026-12-30. https://mimirwiki.com/ar/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/cafes-in-boston](https://mimirwiki.com/ar/wiki/cafes-in-boston)

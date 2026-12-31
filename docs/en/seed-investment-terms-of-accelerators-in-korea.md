@@ -4,7 +4,7 @@ subtitle: "Comparison of published seed check sizes, equity stakes, structures, 
 canonical_url: https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea
 language: en
 page_class: anchor
-revision_sha256: 898bac59211601889f68fc711101f32970821a07a289f214b227c90acbc22138
+revision_sha256: 03eb748905727d1fca3ab6bda0739fbb92c06e6f571d5e4ccb920a5f906510b7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ This directory compares published seed investment amounts and equity terms acros
 - **2026 TIPS general track:** Up to 800M KRW R&D (2 years) + up to 300M KRW non-R&D (as of 2026-12-30) [11]
 - **Verification date:** 2026-12-30 (verified directly on official websites) (as of 2026-12-30) [2]
 
-## Scope and ordering of South Korean accelerator seed terms
+## Scope of South Korean accelerator seed terms
 
 This directory compares published seed investment amounts and equity conditions across 20 South Korean startup accelerators verified on 2026-12-30 on official websites.[2][4] When an official website omits fixed check sizes or equity percentages, this page enters not stated.[13][15]
 
@@ -177,7 +177,7 @@ Post-money valuation is a company's total value after adding the new investment,
 
 ## Cite this page
 
-Mimirwiki. "Seed investment terms of startup accelerators in South Korea." Version 898bac59, 2026-12-30. https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Seed investment terms of startup accelerators in South Korea." Version 03eb7489, 2026-12-30. https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea)

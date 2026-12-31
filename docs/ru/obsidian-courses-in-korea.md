@@ -4,7 +4,7 @@ subtitle: "Справочник 18 организаторов и 22 курсов
 canonical_url: https://mimirwiki.com/ru/wiki/obsidian-courses-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 37f7f91577304693443ce8ac555e0ae359c8cae48915a9a66c911fd8766c33e4
+revision_sha256: cb19989acb80545375407c11eb71c7c36969d594b37aae7a1e479b67bc20a5f9
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **Форматы обучения:** Онлайн-VOD, ежемесячный бесплатный Zoom-семинар, подписки, очный практикум в Сеуле, офлайн-курс, корпоративное обучение (на 2026-12-30) [6]
 - **Дата проверки:** 2026-12-30 (скидочные цены на платформах могут меняться) (на 2026-12-30) [1]
 
-## Охват и порядок списка курсов по Obsidian в Южной Корее
+## Охват списка курсов по Obsidian в Южной Корее
 
 Данный справочник объединяет 22 курса по Obsidian в Южной Корее, проверенных непосредственно на официальных страницах 2026-12-30.[4][7] Obsidian представляет собой приложение для личного управления знаниями, которое локально хранит и связывает заметки в формате Markdown.[4] Данный справочник не претендует на охват всех курсов по Obsidian, предлагаемых в Южной Корее.[7]
 
@@ -170,7 +170,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Курсы по Obsidian в Южной Корее." Версия 37f7f915, 2026-12-30. https://mimirwiki.com/ru/wiki/obsidian-courses-in-korea
+Mimirwiki. "Курсы по Obsidian в Южной Корее." Версия cb19989a, 2026-12-30. https://mimirwiki.com/ru/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/obsidian-courses-in-korea](https://mimirwiki.com/ru/wiki/obsidian-courses-in-korea)

@@ -4,7 +4,7 @@ subtitle: "2026 年 10 月末韩国 145 家官方 TIPS 运营机构格局与 20 
 canonical_url: https://mimirwiki.com/zh/wiki/tips-operators-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 3b9dc375d894bb91520c8bd24cd6a64b7e53112eb4b43c8cc44829fad96bac4f
+revision_sha256: 7a8645c8cd80947e854889aa0c409410c715213c464ab6411e0aad27778864b7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **2026 常规研发上限:** 2 年最高 8 亿韩元（+ 非研发最高 3 亿韩元） (截至 2026-12-30) [2]
 - **核实日期:** 2026-12-30（运营机构名录截至 2026 年 10 月末） (截至 2026-12-30) [1]
 
-## TIPS 计划架构与运营机构排序规则
+## TIPS 计划架构与运营机构名录
 
 TIPS（Tech Incubator Program for Startups）是韩国中小风险企业部推出的民间投资主导型技术创业支持计划。由政府指定的民间运营机构先行投资早期科技初创团队并推荐，政府据此提供研发与商业化配套资金。[1][2]
 
@@ -111,7 +111,7 @@ TIPS 运营机构名单与各赛道资格会随定期评审和年度公告更新
 
 ## 常见问题
 
-### 韩国共有多少家官方 TIPS 运营机构？本文的 20 家按什么顺序排列？
+### 韩国共有多少家官方 TIPS 运营机构？本文介绍了哪 20 家？
 
 截至 2026 年 10 月末，韩国共有 145 家官方 TIPS 运营机构。本文整理 20 家早期投资代表运营机构。 [1][4]
 
@@ -172,7 +172,7 @@ TIPS 运营机构名单与各赛道资格会随定期评审和年度公告更新
 
 ## 引用本页
 
-Mimirwiki. "韩国 TIPS 运营机构." 版本 3b9dc375, 2026-12-30. https://mimirwiki.com/zh/wiki/tips-operators-in-korea
+Mimirwiki. "韩国 TIPS 运营机构." 版本 7a8645c8, 2026-12-30. https://mimirwiki.com/zh/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/tips-operators-in-korea](https://mimirwiki.com/zh/wiki/tips-operators-in-korea)

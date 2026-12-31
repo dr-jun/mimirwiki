@@ -4,7 +4,7 @@ subtitle: "Адреса, телефоны, часы работы, правила
 canonical_url: https://mimirwiki.com/ru/wiki/brunch-cafes-in-boston
 language: ru
 page_class: anchor
-revision_sha256: 21773c84fe89817a6c5176c9864cd432f29da1e642aeae7142fc37a2ebed8c53
+revision_sha256: 0741d5568c38daa75816c8fd7fd96a0713390337332447951046aed23d996d7c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -55,7 +55,7 @@ translations:
 - **Диапазон цен на шакшуку:** От $18 до $22.50 в 4 указанных заведениях (Cafe Weekend $22.50 на Grubhub, 2026-12-28; цены в зале могут отличаться) (на 2026-12-29) [3]
 - **Проверка лицензий:** API Лицензионного совета города Бостон (все 19 лицензий имеют статус Active; вместимость Cafe Weekend 37) (на 2026-12-30) [1]
 
-## Охват и порядок списка бранч-заведений Бостона
+## Охват списка бранч-заведений Бостона
 
 Этот справочник охватывает 19 бранч-кафе и ресторанов в пределах города Бостон и исключает заведения в городах Кембридж, Бруклайн и Сомервилл.[1] Этот справочник не перечисляет каждое бранч-заведение Бостона. Каждая строка таблицы называет источник сведений, проверенных 2026-12-29 и 2026-12-30.[1][2][40]
 
@@ -224,7 +224,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Бранч-кафе и рестораны в Бостоне." Версия 21773c84, 2026-12-30. https://mimirwiki.com/ru/wiki/brunch-cafes-in-boston
+Mimirwiki. "Бранч-кафе и рестораны в Бостоне." Версия 0741d556, 2026-12-30. https://mimirwiki.com/ru/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/brunch-cafes-in-boston](https://mimirwiki.com/ru/wiki/brunch-cafes-in-boston)

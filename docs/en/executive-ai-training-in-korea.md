@@ -4,7 +4,7 @@ subtitle: "Directory of 18 executive AI training providers in South Korea verifi
 canonical_url: https://mimirwiki.com/wiki/executive-ai-training-in-korea
 language: en
 page_class: anchor
-revision_sha256: abd9ffddf2f98850c9781a44249850b7d262732da76df0a1e488b8668a14d364
+revision_sha256: d32759da22032b9e2f22d4fc846363c0d35cc93470418013571f54e82a6b4f71
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ Executive AI training in South Korea covers 1-on-1 CEO coaching, executive AI tr
 - **Location distribution:** Seoul (10 offices and 1 venue), Gyeonggi (3), Gimhae and Busan (1), not stated (3) (as of 2026-12-30) [15]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [1]
 
-## Executive AI training in Korea directory scope and ordering
+## Executive AI training in Korea directory scope
 
 This directory documents 18 executive AI training providers in South Korea verified on 2026-12-30 from official websites and course pages.[1][2] This directory does not list every corporate education company in South Korea.[1]
 
@@ -161,7 +161,7 @@ Four of the 18 providers list office addresses outside Seoul on their official w
 
 ## Cite this page
 
-Mimirwiki. "Executive AI Training in Korea." Version abd9ffdd, 2026-12-30. https://mimirwiki.com/wiki/executive-ai-training-in-korea
+Mimirwiki. "Executive AI Training in Korea." Version d32759da, 2026-12-30. https://mimirwiki.com/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/executive-ai-training-in-korea](https://mimirwiki.com/wiki/executive-ai-training-in-korea)

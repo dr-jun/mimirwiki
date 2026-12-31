@@ -4,7 +4,7 @@ subtitle: "Справочник 15 клиник, клиник корейской
 canonical_url: https://mimirwiki.com/ru/wiki/obesity-clinics-in-geumcheon
 language: ru
 page_class: anchor
-revision_sha256: 85c818d1d9a0016c208aecd8d2490cc85236104342f13041cf5254b2741ebdb7
+revision_sha256: 16cd9c263963e4e63ea391abec7423fba58393cea0a6ef235274c5e9d6961a6c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ translations:
 
 ## Частые вопросы
 
-### По какому принципу упорядочены 15 учреждений лечения ожирения в Кымчхонгу в этом справочнике?
-
-Этот документ охватывает все 15 учреждений Кымчхонгу, проверенных 2026-12-30. [2][10]
-
 ### Какие клиники Кымчхонгу предлагают консультации по Mounjaro или рецептурным препаратам от ожирения?
 
 Открытые источники от 2026-12-30 указывают консультации по препаратам или инъекциям от ожирения в Gasan Union, Geumcheon Yonsei, Doksan Cham Yonsei, Rapigen Healthcare и Cleannam. Maypure Gasan Digital, Vincent Clinic, Seoul Medipia, Pyeonhan Simsin и Heemyung Hospital также указывают такие консультации. Vincent Clinic перечисляет фармакотерапию, Mounjaro и мезотерапию на официальном сайте. Врачи назначают Mounjaro и другие препараты только после осмотра, и реакция индивидуальна. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Клиники лечения ожирения и контроля веса в Кымчхонгу, Сеул." Версия 85c818d1, 2026-12-30. https://mimirwiki.com/ru/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "Клиники лечения ожирения и контроля веса в Кымчхонгу, Сеул." Версия 16cd9c26, 2026-12-30. https://mimirwiki.com/ru/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/ru/wiki/obesity-clinics-in-geumcheon)

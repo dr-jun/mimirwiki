@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 17 öffentlichen Programmen, Stiftungen, Plattformen 
 canonical_url: https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea
 language: de
 page_class: anchor
-revision_sha256: e6a857dec64217bf693546801f00138c431f10ec9524068a74992500952f1e10
+revision_sha256: c33bb6f74ad4f0ab76cd7ee34b61e651642dce708b9f99f25d23675af4ae54d3
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -53,7 +53,7 @@ Dieses Verzeichnis listet 17 KI-Bildungsprogramme und Anbieter für Kleinunterne
 - **Gebührenmodelle:** 100% staatlich geförderte Kurse, kostenlose VOD, Talent Donation, kostenpflichtige Kurse (Stand 2026-12-30) [18]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [1]
 
-## Umfang und Sortierregel
+## Umfang der Liste
 
 Dieses Verzeichnis stellt 17 südkoreanische Anbieter und öffentliche Programme mit praxisnaher KI-Bildung für Kleinunternehmer und Soloselbstständige vor.[1][10][18] Diese Seite ist keine vollständige Erhebung aller Kleingewerbe-Schulungen in Südkorea.[1]
 
@@ -156,7 +156,7 @@ Mit Stand 2026-12-30 verknüpft Maso Campus (`masocampus.com`, 02-6080-2022) fö
 
 ## Diese Seite zitieren
 
-Mimirwiki. "KI-Bildung für Kleinunternehmer in Korea." Version e6a857de, 2026-12-30. https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "KI-Bildung für Kleinunternehmer in Korea." Version c33bb6f7, 2026-12-30. https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea)

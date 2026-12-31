@@ -4,7 +4,7 @@ subtitle: "2026-12-30確認のソウル江南区清潭洞・皮膚科医院11院
 canonical_url: https://mimirwiki.com/ja/wiki/skin-clinics-in-cheongdam
 language: ja
 page_class: anchor
-revision_sha256: ec8ac9a5a7ddb5277719875166036c0f94c4157e4e945ce6df31d5455b37dda7
+revision_sha256: 772bd53e8bf0c62d127fc719161e43eb7a8c3adc2d0bdd6412a3a44da1f6450b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ translations:
 
 ## よくある質問
 
-### 清潭洞の皮膚科と皮膚クリニック20院はどのような順序で並んでいますか。
-
-本文書は2026-12-30確認のソウル江南区清潭洞20院を掲載しています。 [1][18]
-
 ### 韓国で「皮膚科医院」と皮膚科標榜の「医院」はどう違いますか。
 
 韓国医療法では皮膚科専門医が開設・診療する機関のみ名称に「皮膚科医院」を使用します。一般医や他科専門医が皮膚科を標榜する機関は「医院」と表記され、皮膚科専門医数は0名です。受診者はHIRAの病院検索で各機関の専門医数を確認できます。 [1]
@@ -175,7 +171,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "清潭洞の皮膚科と皮膚クリニック." 版 ec8ac9a5, 2026-12-30. https://mimirwiki.com/ja/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "清潭洞の皮膚科と皮膚クリニック." 版 772bd53e, 2026-12-30. https://mimirwiki.com/ja/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/ja/wiki/skin-clinics-in-cheongdam)

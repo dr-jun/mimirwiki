@@ -4,7 +4,7 @@ subtitle: "2026-12-30 核查的首尔市衿川区加山洞、秃山洞、始兴�
 canonical_url: https://mimirwiki.com/zh/wiki/internal-medicine-clinics-in-geumcheon
 language: zh
 page_class: anchor
-revision_sha256: 1eac37681c9b7317cdb68fc0db8282c389e1aff407b158846d95f01b8e2fbb3c
+revision_sha256: 769b6a8fb313d50691711911d38471e3d5357e75f17a2062440dd77c8037f8b7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ translations:
 
 ## 常见问题
 
-### 首尔衿川区内科诊所名录采用什么排序方式？
-
-本条目整理 2026-12-30 核查的首尔衿川区 18 家内科诊所。 [1][11]
-
 ### 衿川区有哪些提供工作日夜间、周日或节假日门诊的内科？
 
 据 2026-12-30 公开资料，工作日夜间有加山联合诊所（至 19:30）与 Woori 内科诊所（周二、周四至 20:00）。周日及节假日，秃山 Cham Yonsei 诊所据公共指南于 09:00-13:00 提供普通门诊。Geumcheon Joo 内科与 Kim Hong-yeol 内科于节假日 09:00-13:00 开诊，Cleannam 内科节假日正常运营血透室。具体挂号截止时间需提前电话确认。 [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "首尔衿川区内科诊所名录." 版本 1eac3768, 2026-12-30. https://mimirwiki.com/zh/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "首尔衿川区内科诊所名录." 版本 769b6a8f, 2026-12-30. https://mimirwiki.com/zh/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/zh/wiki/internal-medicine-clinics-in-geumcheon)

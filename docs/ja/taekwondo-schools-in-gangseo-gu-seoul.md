@@ -4,7 +4,7 @@ subtitle: "2026-12-30確認のソウル江西区テコンドー道場18か所の
 canonical_url: https://mimirwiki.com/ja/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: ja
 page_class: anchor
-revision_sha256: 39a8cdb27aaf1a5bf3446b5ad57a6eb75496bcb54851b1aac85cfcfa7c6421ef
+revision_sha256: 28a6b984e47454a460e159b0183038fd384161079f94c0a66cfae2c8f3ed4b7e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -56,7 +56,7 @@ translations:
 - **時間・授業案内公開:** 4か所（テコンクリスタジオ、加陽ゴールドメダル、麻谷S、韓国体大中央） (時点 2026-12-30) [4]
 - **連絡先公開状況:** 電話番号記載16か所（02-が15か所、0504-が1か所）、オンライン・メッセージ問い合わせ2か所 (時点 2026-12-30) [1]
 
-## 掲載基準、確認出典および配列原則
+## 掲載基準および確認出典
 
 本文書は2026-12-30に確認したソウル江西区のテコンドー道場18か所の公開登録情報を整理する。[1] 15か所はソウル特別市テコンドー協会江西区支会の登録名簿で確認した。[1] 残る3か所（テコンクリスタジオ登村加陽店、加陽ゴールドメダルテコンドー道場、韓国体大中央テコンドー）はNaverプレイスおよびDaangnビジネスプロフィールで確認した。[2][3][6]
 
@@ -141,7 +141,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ソウル江西区のテコンドー道場." 版 39a8cdb2, 2026-12-30. https://mimirwiki.com/ja/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "ソウル江西区のテコンドー道場." 版 28a6b984, 2026-12-30. https://mimirwiki.com/ja/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/ja/wiki/taekwondo-schools-in-gangseo-gu-seoul)

@@ -4,7 +4,7 @@ subtitle: "2026-12-30 核实首尔衿川区 15 家肥胖诊疗与体重管理诊
 canonical_url: https://mimirwiki.com/zh/wiki/obesity-clinics-in-geumcheon
 language: zh
 page_class: anchor
-revision_sha256: cfc69a9876bde713a0c01304650e00358d3a2e030533c140079f68247ef02202
+revision_sha256: 6521b25c22d7692f014ad3b67b9c31ad8975a1392653f9667f64827876c8eea1
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ Mounjaro、减重注射剂以及口服肥胖治疗药物等处方药均须由患
 
 ## 常见问题
 
-### 首尔衿川区这 15 家肥胖诊所是按什么标准排序的？
-
-本文整理了截至 2026-12-30 核实的 15 家首尔衿川区肥胖诊疗与体重管理机构。 [2][10]
-
 ### 衿川区有哪些机构提供 Mounjaro 或减重注射剂等肥胖药物咨询？
 
 截至 2026-12-30 的公开资料显示，加山联合、衿川延世内科、秃山真延世、Rapigen 健康管理、清南内科提供肥胖药物或注射咨询。Maypure 加山数码店、文森特诊所、首尔美迪皮亚、舒心内科与熙明医院也列出同类咨询。文森特诊所在官网列出药物治疗、Mounjaro 与美塑注射治疗。Mounjaro 与肥胖注射剂等处方药均须由医生在面诊后开具，个体反应存在差异。 [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ Mounjaro、减重注射剂以及口服肥胖治疗药物等处方药均须由患
 
 ## 引用本页
 
-Mimirwiki. "首尔衿川区肥胖诊所与体重管理机构名录." 版本 cfc69a98, 2026-12-30. https://mimirwiki.com/zh/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "首尔衿川区肥胖诊所与体重管理机构名录." 版本 6521b25c, 2026-12-30. https://mimirwiki.com/zh/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/zh/wiki/obesity-clinics-in-geumcheon)

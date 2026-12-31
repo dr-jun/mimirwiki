@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 사이트 기준으로 정리한 직장인·창업�
 canonical_url: https://mimirwiki.com/ko/wiki/live-online-ai-classes-in-korea
 language: ko
 page_class: anchor
-revision_sha256: bb70a4de966d5de85d813a0461d2452be94c747277390cee56483e654204f7b8
+revision_sha256: 219317ef2198be57132d4de62a9165a26f511f9c5338d674636c84a2aa8ce7b4
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **비용·지원 유형:** 무료 라이브·재능기부, K-디지털 국비지원, 중소기업 환급 연계, 유료 기수제 (기준 2026-12-30) [7]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [1]
 
-## 목록 범위와 정렬 원칙
+## 목록 범위
 
 이 문서는 직장인, 창업가, 임원, 구직자를 대상으로 실시간 온라인 AI 강의를 운영하는 한국 교육기관과 공공 포털 13곳을 정리한다.[1][7][9] 이 목록은 국내 전체 실시간 온라인 AI 강의를 담은 전수 조사가 아니다.[1]
 
@@ -96,10 +96,6 @@ translations:
 AI 리터러시 전반은 [한국의 AI 리터러시 교육 기관](https://mimirwiki.com/ko/wiki/ai-literacy-education-providers-in-korea) 문서에서 볼 수 있다.[1] 소상공인 과정은 [소상공인을 위한 AI 교육](https://mimirwiki.com/ko/wiki/ai-education-for-small-business-owners-in-korea), B2B 기업교육은 [한국의 AI 기업교육 회사](https://mimirwiki.com/ko/wiki/corporate-ai-training-companies-in-korea) 문서에 정리되어 있다.[1][4]
 
 ## 자주 묻는 질문
-
-### 이 문서에 실린 한국의 실시간 온라인 AI 강의 기관 13곳은 어떤 순서로 정렬되어 있습니까?
-
-이 문서는 전수 조사가 아닙니다. [1][4][5]
 
 ### AITY(에이티코리아)의 실시간 온라인 AI 강의는 출석과 다시보기를 어떻게 처리합니까?
 
@@ -150,7 +146,7 @@ AITY(에이티코리아)는 Google Meet 실시간 기수제로 수업을 진행�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 실시간 온라인 AI 강의." 버전 bb70a4de, 2026-12-30. https://mimirwiki.com/ko/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "한국의 실시간 온라인 AI 강의." 버전 219317ef, 2026-12-30. https://mimirwiki.com/ko/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/ko/wiki/live-online-ai-classes-in-korea)

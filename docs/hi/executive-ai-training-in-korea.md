@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित दक्षिण को�
 canonical_url: https://mimirwiki.com/hi/wiki/executive-ai-training-in-korea
 language: hi
 page_class: anchor
-revision_sha256: e3ba697b1ba564fc340da19ae708d4ce8cb79211baa0331173488ebc94734385
+revision_sha256: 755298ea9c2d670770f03dd86991f02ce530a750bd457d2c64ec7a6d5fbb3224
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ translations:
 - **स्थान वितरण:** सियोल (10 कार्यालय व 1 प्रशिक्षण स्थल), ग्योंगगी (3), गिमहे व बुसान (1), उल्लिखित नहीं (3) (स्थिति 2026-12-30) [15]
 - **सत्यापन तिथि:** 2026-12-30 (स्थिति 2026-12-30) [1]
 
-## कोरिया में कार्यकारी AI प्रशिक्षण निर्देशिका का दायरा और क्रम
+## कोरिया में कार्यकारी AI प्रशिक्षण निर्देशिका का दायरा
 
 यह निर्देशिका 2026-12-30 को आधिकारिक वेबसाइटों और पाठ्यक्रम पृष्ठों से सत्यापित दक्षिण कोरिया के 18 कार्यकारी AI प्रशिक्षण प्रदाताओं को दर्ज करती है।[1][2] यह निर्देशिका दक्षिण कोरिया की सभी कॉर्पोरेट शिक्षा कंपनियों को शामिल नहीं करती है।[1]
 
@@ -161,7 +161,7 @@ IGM और KAIST Graduate School of AI Semiconductor क्रमशः खु�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में कार्यकारी AI प्रशिक्षण." संस्करण e3ba697b, 2026-12-30. https://mimirwiki.com/hi/wiki/executive-ai-training-in-korea
+Mimirwiki. "दक्षिण कोरिया में कार्यकारी AI प्रशिक्षण." संस्करण 755298ea, 2026-12-30. https://mimirwiki.com/hi/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/executive-ai-training-in-korea](https://mimirwiki.com/hi/wiki/executive-ai-training-in-korea)

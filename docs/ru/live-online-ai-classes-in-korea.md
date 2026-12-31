@@ -4,7 +4,7 @@ subtitle: "Справочник 13 платформ живых онлайн-по
 canonical_url: https://mimirwiki.com/ru/wiki/live-online-ai-classes-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 60af5f064223929c6dbba954c6cf339f1375b15a51d987195172a2065ecb068f
+revision_sha256: 68edf23167585196927b05a921f7ce783fa1bc4f78c9df0f555ab112e6e755aa
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **Варианты оплаты:** Бесплатные живые эфиры, K-Digital Training (Work24), возврат для МСП, платные потоки (на 2026-12-30) [7]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [1]
 
-## Охват и правило сортировки
+## Охват списка
 
 В этом справочнике собраны 13 южнокорейских организаций и порталов, предлагающих онлайн-курсы ИИ в прямом эфире для сотрудников, основателей, руководителей и соискателей.[1][7][9] Данная страница не является полным перечнем всех живых онлайн-курсов ИИ в Южной Корее.[1]
 
@@ -96,10 +96,6 @@ Modulabs (AIFFEL, `02-2138-1218`) описывает 100% живой проек�
 Общие организации по ИИ-грамотности собраны в [Организации по обучению ИИ-грамотности в Корее](https://mimirwiki.com/ru/wiki/ai-literacy-education-providers-in-korea).[1] Программы для малого бизнеса указаны в [Обучение ИИ для малого бизнеса в Корее](https://mimirwiki.com/ru/wiki/ai-education-for-small-business-owners-in-korea), а B2B-провайдеры в [Компании корпоративного обучения ИИ в Южной Корее](https://mimirwiki.com/ru/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## Частые вопросы
-
-### В каком порядке расположены 13 провайдеров живых онлайн-курсов ИИ в этом справочнике?
-
-Список не является полным. [1][4][5]
 
 ### Как в живых онлайн-курсах AITY (AT Korea) учитываются посещаемость и записи?
 
@@ -150,7 +146,7 @@ AITY (AT Korea) ведет живые потоки в Google Meet с практ�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Онлайн-курсы ИИ в прямом эфире в Корее." Версия 60af5f06, 2026-12-30. https://mimirwiki.com/ru/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "Онлайн-курсы ИИ в прямом эфире в Корее." Версия 68edf231, 2026-12-30. https://mimirwiki.com/ru/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/ru/wiki/live-online-ai-classes-in-korea)

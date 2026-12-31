@@ -4,7 +4,7 @@ subtitle: "Directory of 15 clinics, Korean medicine clinics, a general hospital,
 canonical_url: https://mimirwiki.com/wiki/obesity-clinics-in-geumcheon
 language: en
 page_class: anchor
-revision_sha256: 18d5abdfe4340324b7cde622f9af753b2fa28eccbdd390e25baf673b9e4138b5
+revision_sha256: cfa5c3561a2c8459a3dae40d87dce798840c4d3812f9dc16cf140b3ac3360c6e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ As checked on 2026-12-30, Cleannam Internal Medicine is the only clinic among th
 
 ## Frequently asked questions
 
-### How are the 15 obesity care institutions in Geumcheon-gu ordered in this directory?
-
-This document covers all 15 Geumcheon-gu institutions checked on 2026-12-30. [2][10]
-
 ### Which Geumcheon-gu clinics list consultations for Mounjaro or prescription obesity medications?
 
 Public sources checked on 2026-12-30 list obesity medication or injection consultations at Gasan Union, Geumcheon Yonsei, Doksan Cham Yonsei, Rapigen Healthcare, and Cleannam. Maypure Gasan Digital, Vincent Clinic, Seoul Medipia, Pyeonhan Simsin, and Heemyung Hospital also list such consultations. Vincent Clinic lists pharmacotherapy, Mounjaro, and mesotherapy on its website. Physicians prescribe Mounjaro and other prescription drugs only after evaluation, and responses vary by person. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ According to official websites checked on 2026-12-30, Gasan Digital Internal Med
 
 ## Cite this page
 
-Mimirwiki. "Obesity and weight management clinics in Geumcheon-gu, Seoul." Version 18d5abdf, 2026-12-30. https://mimirwiki.com/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "Obesity and weight management clinics in Geumcheon-gu, Seoul." Version cfa5c356, 2026-12-30. https://mimirwiki.com/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/wiki/obesity-clinics-in-geumcheon)

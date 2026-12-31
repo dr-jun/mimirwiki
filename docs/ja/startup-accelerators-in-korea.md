@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式サイトとTIPS公開一覧で確認した韓国�
 canonical_url: https://mimirwiki.com/ja/wiki/startup-accelerators-in-korea
 language: ja
 page_class: anchor
-revision_sha256: 392ea0d2b5e13100764705b76bf7ab8140680775c87a87bc2ea7b6f6c607bf91
+revision_sha256: 6ed8e5b1f43ee16b725e394aabbae5a0f2509c3d6c03a39465124c74bed13294
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **資料確認日:** 2026-12-30（TIPS一覧は2026年10月末時点） (時点 2026-12-30) [3]
 - **関連一覧文書:** シード投資条件一覧、韓国のTIPS運営機関 (時点 2026-12-30) [3]
 
-## 韓国のスタートアップ・アクセラレーター一覧の範囲と配列基準
+## 韓国のスタートアップ・アクセラレーター一覧の範囲
 
 本文書は、2026-12-30に各機関の公式サイトおよび2026年10月末時点の145機関TIPS公開一覧で確認した韓国のアクセラレーター20機関を収録する。[1][3] 本文書は韓国に登録されたすべてのアクセラレーターを網羅するものではない。[3]
 
@@ -168,7 +168,7 @@ Bigbang Angels、Bluepoint Partners、FuturePlay、Mashup Ventures、New Paradig
 
 ## このページを引用する
 
-Mimirwiki. "韓国のスタートアップ・アクセラレーター." 版 392ea0d2, 2026-12-30. https://mimirwiki.com/ja/wiki/startup-accelerators-in-korea
+Mimirwiki. "韓国のスタートアップ・アクセラレーター." 版 6ed8e5b1, 2026-12-30. https://mimirwiki.com/ja/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/startup-accelerators-in-korea](https://mimirwiki.com/ja/wiki/startup-accelerators-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Perfis públicos de 18 escritórios de ações por infidelidade em Bu
 canonical_url: https://mimirwiki.com/pt/wiki/infidelity-lawsuit-lawyers-in-busan
 language: pt
 page_class: anchor
-revision_sha256: 62dadd6bbfbade8e25c43a3426e788780fe920eb45d25e43d34c7f6cccd031b2
+revision_sha256: 1d9ebcaf990f2fc1eda95021d64023f13c2b9221619ce98737186b8f8f9176e8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ Este diretório apresenta dados públicos de 18 escritórios de Busan cujos site
 - **Precedentes principais:** Suprema Corte 2011Meu2997 (plenário), 2021Da253154/253161, 2025Meu10716 [4]
 - **Consulta de registro:** Korean Bar Association (koreanbar.or.kr) [9]
 
-## Critérios de inclusão e ordenação
+## Critérios de inclusão
 
 Este diretório inclui 18 escritórios de Busan cujos sites oficiais publicavam serviços de ações por infidelidade contra terceiros em 2026-12-30.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] A tabela reúne endereço, telefone principal, advogados, especialidades registradas na Korean Bar Association, serviços publicados, taxas de consulta e horários. A tabela indica como não informado qualquer taxa ou horário omitido pelo site oficial.
 
@@ -216,7 +216,7 @@ Pelos artigos 2 e 50 da Lei de Litígios Familiares, pedidos contra terceiros ba
 
 ## Citar esta página
 
-Mimirwiki. "Advogados de ações por infidelidade em Busan." Versão 62dadd6b, 2026-12-30. https://mimirwiki.com/pt/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "Advogados de ações por infidelidade em Busan." Versão 1d9ebcaf, 2026-12-30. https://mimirwiki.com/pt/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/pt/wiki/infidelity-lawsuit-lawyers-in-busan)

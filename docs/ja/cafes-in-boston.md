@@ -4,7 +4,7 @@ subtitle: "ボストン市15地区で確認されたカフェ18店舗の営業�
 canonical_url: https://mimirwiki.com/ja/wiki/cafes-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 991851d21bf679f68d5ea4adaae15f4b6f242a0f5428301a5fa8ee65f9c83de6
+revision_sha256: 283aaa06e77f82ffa3b4e9513a0d58394d3d94edcd53d1630fb9394a57b0f86a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -55,7 +55,7 @@ translations:
 - **席予約の記載:** Beacon Hill Books & Cafe（OpenTable、最大8名）；Tatte（ウォークイン専用） (時点 2026-12-30) [5]
 - **確認日:** 2026-12-30 [1]
 
-## ボストンのカフェの収録範囲と掲載順序
+## ボストンのカフェの収録範囲
 
 この中立的な参考ディレクトリは、2026年12月30日時点で確認されたボストン市内15地区のカフェ18店舗を収録している。[1][24]本ページはボストン市内の全コーヒーショップを対象とした網羅的な全数調査ではない。Mimirwikiは2026年12月30日に各店舗の住所、電話番号、営業時間、およびメニュー価格を確認した。[1][3]Mimirwikiはこれらの記録を各カフェの公式サイト、公式PDFメニュー、注文プラットフォーム、およびボストン市の許認可データから収集した。[1][5][31]
 
@@ -243,7 +243,7 @@ George Howell Coffeeはオンラインテイクアウト注文のほか、Lafaye
 
 ## このページを引用する
 
-Mimirwiki. "ボストンのカフェ." 版 991851d2, 2026-12-30. https://mimirwiki.com/ja/wiki/cafes-in-boston
+Mimirwiki. "ボストンのカフェ." 版 283aaa06, 2026-12-30. https://mimirwiki.com/ja/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cafes-in-boston](https://mimirwiki.com/ja/wiki/cafes-in-boston)

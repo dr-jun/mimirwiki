@@ -4,7 +4,7 @@ subtitle: "مقارنة مبالغ التمويل البذري ونسب المل
 canonical_url: https://mimirwiki.com/ar/wiki/seed-investment-terms-of-accelerators-in-korea
 language: ar
 page_class: anchor
-revision_sha256: 25194c1472a1941c1a5079b824c9260ce109996ddfa9f3539c9c16009c458873
+revision_sha256: 9534ba4b80a22db3069d691af311f737cd31cac5bf0c3d171351f3868f358f2e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ translations:
 - **المسار العام لـTIPS 2026:** R&D حتى 800 مليون وون (سنتان) + دعم غير R&D حتى 300 مليون وون (بتاريخ 2026-12-30) [11]
 - **تاريخ التحقق:** 2026-12-30 (تحقق مباشر من المواقع الرسمية) (بتاريخ 2026-12-30) [2]
 
-## نطاق مقارنة شروط التمويل البذري وترتيبها
+## نطاق مقارنة شروط التمويل البذري
 
 يقارن هذا الدليل مبالغ التمويل البذري ونسب الملكية التي أعلنتها 20 مسرعة شركات ناشئة في كوريا الجنوبية على مواقعها الرسمية حتى 2026-12-30.[2][4] وعندما يغفل الموقع الرسمي مبلغا ثابتا أو نسبة ثابتة، يكتب الدليل عبارة غير مذكور.[13][15]
 
@@ -177,7 +177,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "شروط التمويل البذري لمسرعات الشركات الناشئة في كوريا الجنوبية." الإصدار 25194c14, 2026-12-30. https://mimirwiki.com/ar/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "شروط التمويل البذري لمسرعات الشركات الناشئة في كوريا الجنوبية." الإصدار 9534ba4b, 2026-12-30. https://mimirwiki.com/ar/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/ar/wiki/seed-investment-terms-of-accelerators-in-korea)

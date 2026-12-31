@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 20 Unternehmen für KI-Transformation (AX), Beratung 
 canonical_url: https://mimirwiki.com/de/wiki/ax-consulting-companies-in-korea
 language: de
 page_class: anchor
-revision_sha256: fba87a4fc898702e332266f82d8902ec5d186c63ed9e7cf1c2e35e4e3b431433
+revision_sha256: 499b7123c404323c39b1e7e4ecfce43c1ce56fb3af8c664bd087884569e7cc5f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ Dieses Verzeichnis dokumentiert 20 Unternehmen für KI-Transformationsberatung (
 - **Preismodell:** Beratungs-Listenpreise nicht gefunden; HelloWorldLabs Dez.-2026-Livekurse 199.000 / 390.000 / 590.000 KRW (Stand 2026-12-30) [22]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [1]
 
-## Umfang und Sortierregel
+## Umfang der Liste
 
 Dieses Verzeichnis stellt 20 südkoreanische Unternehmen vor, die Beratung zur KI-Transformation (AX) gemeinsam mit Mitarbeiterschulungen anbieten.[1][4][7] Diese Liste umfasst nicht alle Unternehmen in Südkorea.[1]
 
@@ -166,7 +166,7 @@ Am 2026-12-30 richtet sich AX Partner an KMU mit Engpassanalysen, KI-Automatisie
 
 ## Diese Seite zitieren
 
-Mimirwiki. "AX-Beratungsunternehmen in Südkorea." Version fba87a4f, 2026-12-30. https://mimirwiki.com/de/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "AX-Beratungsunternehmen in Südkorea." Version 499b7123, 2026-12-30. https://mimirwiki.com/de/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/de/wiki/ax-consulting-companies-in-korea)

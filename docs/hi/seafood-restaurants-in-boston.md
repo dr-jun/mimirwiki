@@ -4,7 +4,7 @@ subtitle: "बोस्टन शहर के 20 रेस्तरां क�
 canonical_url: https://mimirwiki.com/hi/wiki/seafood-restaurants-in-boston
 language: hi
 page_class: anchor
-revision_sha256: 9b185682acf944da1caec518765df13a5b9227c81e8cd3fe9404454e30f85faf
+revision_sha256: f0b50c970f6585b565ec928fe883691e8cb8e98faa0942bd3a42c4c0cd901ef8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ translations:
 - **वॉक-इन / सामान्य बुकिंग नहीं:** 6 रेस्तरां; 3 रेस्तरां आरक्षण और वॉक-इन दोनों स्वीकार करते हैं (स्थिति 2026-12-29) [5]
 - **लाइसेंस सत्यापन:** City of Boston Licensing Board API (सभी 21 सक्रिय, 2026-12-30) (स्थिति 2026-12-30) [1]
 
-## बोस्टन के समुद्री भोजन रेस्तरां का दायरा और क्रम
+## बोस्टन के समुद्री भोजन रेस्तरां का दायरा
 
 यह निर्देशिका बोस्टन शहर (City of Boston) के भीतर स्थित 20 समुद्री भोजन रेस्तरां को शामिल करती है और कैम्ब्रिज (Cambridge) तथा सोमरविले (Somerville) के रेस्तरां को बाहर रखती है।[1] यह पृष्ठ बोस्टन के हर समुद्री भोजन रेस्तरां को सूचीबद्ध नहीं करता है, और तालिका की हर पंक्ति अपने फोन नंबर, समय और कीमतों का स्रोत बताती है, जिनकी जांच 2026-12-29 और 2026-12-30 को हुई।[1][2][45]
 
@@ -229,7 +229,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बोस्टन में समुद्री भोजन रेस्तरां." संस्करण 9b185682, 2026-12-30. https://mimirwiki.com/hi/wiki/seafood-restaurants-in-boston
+Mimirwiki. "बोस्टन में समुद्री भोजन रेस्तरां." संस्करण f0b50c97, 2026-12-30. https://mimirwiki.com/hi/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/hi/wiki/seafood-restaurants-in-boston)

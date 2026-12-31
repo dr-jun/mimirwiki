@@ -4,7 +4,7 @@ subtitle: "2026-12-07 매트링 시장 기준과 2026-12-30 확인 서울 14개 
 canonical_url: https://mimirwiki.com/ko/wiki/taekwondo-class-prices-in-seoul
 language: ko
 page_class: anchor
-revision_sha256: 2f52f64917b9b9b94962c0cdf2c46496aa277113ff9bdfd028b9ca83c2658475
+revision_sha256: f5d43f320d13bba49e63578ed1ffa6677af3538a0f507cf740dd76ea98c81206
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ translations:
 - **성인부·기타 공개:** 15곳 공개 (5곳 미표기; 8곳 어린이·성인 모두 공개) (기준 2026-12-30) [15]
 - **추가 비용 공개:** 입관·입회비 2곳(50,000원·10,000원), 차량비 2곳(월 10,000~20,000원), 16곳 미표기 (기준 2026-12-30) [21]
 
-## 서울 공개 수강료 기준과 배열 원칙
+## 서울 공개 수강료 기준
 
 매트링 2026-12-07 조사(2026-12-30 확인)에서 가격을 공개한 서울 도장 32곳의 성인 최저 월 회비 중간값은 160,000원이다.[1] 같은 조사에서 서울 성인 최저 월 회비 전체 범위는 100,000원부터 250,000원까지이다.[1]
 
@@ -169,7 +169,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울 태권도장의 수강료." 버전 2f52f649, 2026-12-30. https://mimirwiki.com/ko/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "서울 태권도장의 수강료." 버전 f5d43f32, 2026-12-30. https://mimirwiki.com/ko/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/ko/wiki/taekwondo-class-prices-in-seoul)

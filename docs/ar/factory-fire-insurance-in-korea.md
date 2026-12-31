@@ -4,7 +4,7 @@ subtitle: "دليل يضم 18 وكالة ووسيطاً وشركة تأمين و
 canonical_url: https://mimirwiki.com/ar/wiki/factory-fire-insurance-in-korea
 language: ar
 page_class: anchor
-revision_sha256: 972ce9209a0e9f8026349a5a99cac18b94ca859d045d8402807f67a52ad39e57
+revision_sha256: dee5b3e3606162166f0d3094298efbf13d5e2dab93d8d2fb16559ad926521a64
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **سجل التحقق الرسمي:** الوسطاء: سجل FSS؛ الوكالات: KNIA أو KLIA؛ المخططون وإفصاحات الوكالات المؤسسية: e-Clean Insurance Service (بتاريخ 2026-12-30) [29]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [6]
 
-## نطاق الدليل وقاعدة الترتيب
+## نطاق الدليل
 
 يستعرض هذا الدليل 18 جهة في كوريا الجنوبية تتعامل مع تأمين حريق المصانع وجميع أخطار الممتلكات (PAR)، وتشمل الوكالات والوسطاء وشركات التأمين والتعاضديات وهيئة الفحص القانونية.[4][5][6] هذه الصفحة ليست مسحاً شاملاً لكل الجهات في كوريا الجنوبية.[3]
 
@@ -107,10 +107,6 @@ translations:
 يعرض دليل [شركات استشارات تأمين الشركات في كوريا](https://mimirwiki.com/ar/wiki/corporate-insurance-consultants-in-korea) مستشاري التأمين التجاري الأوسع.[6] ويوثق دليل [تأمين الشحن البحري في كوريا](https://mimirwiki.com/ar/wiki/marine-cargo-insurance-in-korea) جهات تأمين شحنات الاستيراد والتصدير.[6]
 
 ## الأسئلة الشائعة
-
-### كيف يتم ترتيب جهات تأمين حريق المصانع الـ18 في هذا الدليل؟
-
-هذه الصفحة ليست مسحاً شاملاً. [3][6][9]
 
 ### ما المصانع الملزمة بحمل تأمين حريق المباني الخاصة في كوريا الجنوبية؟
 
@@ -178,7 +174,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تأمين حريق المصانع في كوريا." الإصدار 972ce920, 2026-12-30. https://mimirwiki.com/ar/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "تأمين حريق المصانع في كوريا." الإصدار dee5b3e3, 2026-12-30. https://mimirwiki.com/ar/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/ar/wiki/factory-fire-insurance-in-korea)

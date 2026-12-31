@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的韩国17家小微商户AI应用与营销公共项�
 canonical_url: https://mimirwiki.com/zh/wiki/ai-education-for-small-business-owners-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 4ed89bec5810ed1dca4322fd2b44a257d207616c630e70fd00cb04050934ad8a
+revision_sha256: a2069710c154653b15e230556494a1fd48ffdcd47a655234ad0276e128f05f38
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -53,7 +53,7 @@ translations:
 - **费用模式:** 政府100%资助免费班、常驻免费录播课、公益才能捐赠课、付费课程 (截至 2026-12-30) [18]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
 
-## 收录范围与排序规则
+## 收录范围
 
 本名录介绍在韩国为小微商户和个体创业者提供实操AI教育的17家机构与公共项目。[1][10][18] 本页面并非涵盖韩国全部小微商户培训项目的穷尽调查。[1]
 
@@ -156,7 +156,7 @@ AITY (AT Korea) 面向小微商户与个体创业者通过Google Meet开展AI基
 
 ## 引用本页
 
-Mimirwiki. "韩国小微商户AI教育." 版本 4ed89bec, 2026-12-30. https://mimirwiki.com/zh/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "韩国小微商户AI教育." 版本 a2069710, 2026-12-30. https://mimirwiki.com/zh/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/zh/wiki/ai-education-for-small-business-owners-in-korea)

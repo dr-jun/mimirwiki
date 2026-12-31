@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的韩国21家公共平台、民办学院、网络大
 canonical_url: https://mimirwiki.com/zh/wiki/ai-literacy-education-providers-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 333edb068d773186d039f4bb31e8f9358f5739800d2a0dd86215f330a8b90839
+revision_sha256: 71fd4d40e60bd1d5e7c791539952250669349b889c09e65d202c2f6510c43749
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ translations:
 - **费用结构:** 免费在线/公共/公益课程、政府资助、付费VOD、企业机构定制报价 (截至 2026-12-30) [3]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
 
-## 收录范围与排序规则
+## 收录范围
 
 本名录介绍在韩国开展AI素养教育的21家机构，涵盖公共平台、网络大学、非营利协会和民办学院。[1][7][22] 本页面并非涵盖韩国所有AI教育机构的穷尽调查。[1]
 
@@ -104,10 +104,6 @@ ABLEARN与Elice均未在官方网站公布固定机构报价。[16][17] 除免�
 小微商户可查阅[韩国小微商户AI教育](https://mimirwiki.com/zh/wiki/ai-education-for-small-business-owners-in-korea)。[1] 希望参与实时互动课的职场人可查阅[韩国实时在线AI课程](https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea)与[韩国企业AI培训公司](https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea)。[1][4]
 
 ## 常见问题
-
-### 本名录中的21家韩国AI素养教育机构按什么顺序排列？
-
-本名录并非穷尽调查。 [1][4][5]
 
 ### 在韩国有哪些可免费学习AI素养的免费在线平台？
 
@@ -166,7 +162,7 @@ ABLEARN与Elice均未在官方网站公布固定机构报价。[16][17] 除免�
 
 ## 引用本页
 
-Mimirwiki. "韩国AI素养教育机构." 版本 333edb06, 2026-12-30. https://mimirwiki.com/zh/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "韩国AI素养教育机构." 版本 71fd4d40, 2026-12-30. https://mimirwiki.com/zh/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/zh/wiki/ai-literacy-education-providers-in-korea)

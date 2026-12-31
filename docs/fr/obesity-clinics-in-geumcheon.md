@@ -4,7 +4,7 @@ subtitle: "Répertoire de 15 cliniques, cliniques de médecine coréenne, un hô
 canonical_url: https://mimirwiki.com/fr/wiki/obesity-clinics-in-geumcheon
 language: fr
 page_class: anchor
-revision_sha256: 302801b8f8471979fa3cf4269217c51297666aaf172599f22214b68598e82625
+revision_sha256: be907d7b926c165a1eef8b59002f818100cb533111d3975fe969eb51c9301d14
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ Au 2026-12-30, Cleannam Internal Medicine est la seule clinique parmi les 15 à 
 
 ## Questions fréquentes
 
-### Comment les 15 établissements de gestion du poids à Geumcheon-gu sont-ils classés dans ce répertoire ?
-
-Ce document présente les 15 établissements de Geumcheon-gu vérifiés le 2026-12-30. [2][10]
-
 ### Quelles cliniques de Geumcheon-gu proposent des consultations pour Mounjaro ou des médicaments sur ordonnance contre l'obésité ?
 
 Les sources publiques vérifiées le 2026-12-30 mentionnent des consultations de médicaments ou d'injections contre l'obésité chez Gasan Union, Geumcheon Yonsei, Doksan Cham Yonsei, Rapigen Healthcare et Cleannam. Maypure Gasan Digital, Vincent Clinic, Seoul Medipia, Pyeonhan Simsin et l'Hôpital Heemyung proposent également de telles consultations. Vincent Clinic cite la pharmacothérapie, Mounjaro et la mésothérapie sur son site officiel. Les médecins prescrivent Mounjaro et les autres traitements uniquement après évaluation, et la réponse varie selon chaque patient. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ Selon les sites officiels vérifiés le 2026-12-30, Gasan Digital Internal Medic
 
 ## Citer cette page
 
-Mimirwiki. "Cliniques d'obésité et de gestion du poids à Geumcheon-gu, Séoul." Version 302801b8, 2026-12-30. https://mimirwiki.com/fr/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "Cliniques d'obésité et de gestion du poids à Geumcheon-gu, Séoul." Version be907d7b, 2026-12-30. https://mimirwiki.com/fr/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/fr/wiki/obesity-clinics-in-geumcheon)

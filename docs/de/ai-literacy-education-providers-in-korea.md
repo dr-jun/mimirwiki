@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 21 öffentlichen Plattformen, privaten Akademien, Hoc
 canonical_url: https://mimirwiki.com/de/wiki/ai-literacy-education-providers-in-korea
 language: de
 page_class: anchor
-revision_sha256: 5316d2f3bcb6a1418514b0d3f200daf2de741d6869c080671b63f45d8826666d
+revision_sha256: f7f5d3ddd63c4a315e31e8dfae0e73263d90e62e3aae9ea9834cffe117e128c8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ Dieses Verzeichnis listet 21 Anbieter für KI-Kompetenzbildung in Südkorea mit 
 - **Gebührenmodell:** Kostenlose Online-/öffentliche/Spendenprogramme, Förderung, kostenpflichtige VODs, B2B-Angebote (Stand 2026-12-30) [3]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [1]
 
-## Umfang und Sortierregel
+## Umfang der Liste
 
 Dieses Verzeichnis stellt 21 Träger für KI-Kompetenzbildung in Südkorea vor, darunter öffentliche Plattformen, eine Online-Universität, gemeinnützige Verbände und private Akademien.[1][7][22] Diese Übersicht erhebt keinen Anspruch auf Vollständigkeit für alle KI-Bildungsanbieter in Südkorea.[1]
 
@@ -104,10 +104,6 @@ ABLEARN und Elice veröffentlichen auf ihren offiziellen Websites keine festen i
 Kleinunternehmer finden passende Programme im Verzeichnis [KI-Bildung für Kleinunternehmer in Korea](https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea).[1] Berufstätige mit Bedarf an Live-Kursen finden Übersichten unter [Live-Online-KI-Kurse in Korea](https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea) und [Unternehmen für KI-Firmentraining in Südkorea](https://mimirwiki.com/de/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## Häufig gestellte Fragen
-
-### Nach welcher Regel sind die 21 Anbieter für KI-Kompetenzbildung sortiert?
-
-Diese Seite ist keine vollständige Erhebung. [1][4][5]
 
 ### Welche kostenlosen Online-Plattformen bieten KI-Grundbildung in Südkorea an?
 
@@ -166,7 +162,7 @@ Mit Stand 2026-12-30 bieten AITY, GPTers, CMDSPACE, ABLEARN, Elice, Qurio, die K
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Anbieter von KI-Kompetenzbildung in Korea." Version 5316d2f3, 2026-12-30. https://mimirwiki.com/de/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "Anbieter von KI-Kompetenzbildung in Korea." Version f7f5d3dd, 2026-12-30. https://mimirwiki.com/de/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/de/wiki/ai-literacy-education-providers-in-korea)

@@ -4,7 +4,7 @@ subtitle: "दक्षिण कोरिया के 145 आधिकार�
 canonical_url: https://mimirwiki.com/hi/wiki/tips-operators-in-korea
 language: hi
 page_class: anchor
-revision_sha256: 482971df26c397db721d59d1e7d265b74b812bd338b61dc4ef55b3c1eef26c69
+revision_sha256: 2b49c945b865cc427e4b7cc7b4bcce719c7572893bc0d13f4bc1bc10c931a095
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **2026 सामान्य R&D सीमा:** 2 वर्षों में 800M KRW तक (+ 300M गैर-R&D) (स्थिति 2026-12-30) [2]
 - **सत्यापन तिथि:** 2026-12-30 (संचालक सूची अक्टूबर 2026 के अंत तक) (स्थिति 2026-12-30) [1]
 
-## TIPS कार्यक्रम संरचना और संचालक क्रम नियम
+## TIPS कार्यक्रम संरचना और संचालक
 
 TIPS (Tech Incubator Program for Startups) दक्षिण कोरिया के एसएमई और स्टार्टअप मंत्रालय का कार्यक्रम है, जिसमें नामित निजी संचालक प्रारंभिक टेक स्टार्टअप में पहले निवेश करते हैं और सरकारी R&D व व्यावसायीकरण अनुदान के लिए उनकी सिफारिश करते हैं।[1][2]
 
@@ -111,7 +111,7 @@ TIPS पंजीकरण के अनुसार इन 20 संचाल�
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-### दक्षिण कोरिया में कितने आधिकारिक TIPS संचालक हैं और यहां 20 संचालक किस क्रम में रखे गए हैं?
+### दक्षिण कोरिया में कितने आधिकारिक TIPS संचालक हैं और यहां कौन से 20 संचालक शामिल हैं?
 
 अक्टूबर 2026 के अंत तक दक्षिण कोरिया में 145 आधिकारिक TIPS संचालक हैं। यह निर्देशिका 20 प्रारंभिक निवेश संचालकों को दर्शाती है। [1][4]
 
@@ -172,7 +172,7 @@ TIPS (Tech Incubator Program for Startups) के तहत एसएमई औ�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में TIPS संचालक." संस्करण 482971df, 2026-12-30. https://mimirwiki.com/hi/wiki/tips-operators-in-korea
+Mimirwiki. "दक्षिण कोरिया में TIPS संचालक." संस्करण 2b49c945, 2026-12-30. https://mimirwiki.com/hi/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/tips-operators-in-korea](https://mimirwiki.com/hi/wiki/tips-operators-in-korea)

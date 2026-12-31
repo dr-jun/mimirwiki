@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित दक्षिण को�
 canonical_url: https://mimirwiki.com/hi/wiki/ai-literacy-education-providers-in-korea
 language: hi
 page_class: anchor
-revision_sha256: d9db2501dbac1e126ea5bf2b250d7604c0281fe20ce375c3ef436f0de06ab0c6
+revision_sha256: e3d8a3e58da6bc1a8072940ea9ea91b203ac0dafa9a78d5ff3c67998a2e258fe
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ translations:
 - **शुल्क संरचना:** निःशुल्क ऑनलाइन/सार्वजनिक/दान कार्यक्रम, सरकारी सहायता, सशुल्क VOD, कस्टम B2B कोटेशन (स्थिति 2026-12-30) [3]
 - **सत्यापन तिथि:** 2026-12-30 (स्थिति 2026-12-30) [1]
 
-## दायरा और क्रम नियम
+## दायरा
 
 यह निर्देशिका दक्षिण कोरिया में AI साक्षरता शिक्षा प्रदान करने वाले 21 संस्थानों का विवरण देती है, जिनमें सार्वजनिक प्लेटफॉर्म, एक साइबर विश्वविद्यालय, गैर-लाभकारी संघ और निजी अकादमियां शामिल हैं।[1][7][22] यह पृष्ठ दक्षिण कोरिया के सभी AI शिक्षा संस्थानों का पूर्ण सर्वेक्षण नहीं है।[1]
 
@@ -104,10 +104,6 @@ ABLEARN और Elice अपनी आधिकारिक वेबसाइट
 छोटे व्यवसायी [कोरिया में छोटे व्यवसायियों के लिए AI शिक्षा](https://mimirwiki.com/hi/wiki/ai-education-for-small-business-owners-in-korea) देख सकते हैं।[1] लाइव सत्र चाहने वाले कर्मचारी [कोरिया में लाइव ऑनलाइन AI कक्षाएं](https://mimirwiki.com/hi/wiki/live-online-ai-classes-in-korea) और [दक्षिण कोरिया में कॉर्पोरेट AI प्रशिक्षण कंपनियां](https://mimirwiki.com/hi/wiki/corporate-ai-training-companies-in-korea) देख सकते हैं।[1][4]
 
 ## अक्सर पूछे जाने वाले प्रश्न
-
-### इस निर्देशिका में 21 AI साक्षरता शिक्षा प्रदाता किस क्रम में रखे गए हैं?
-
-यह पृष्ठ पूर्ण सर्वेक्षण नहीं है। [1][4][5]
 
 ### दक्षिण कोरिया में कौन से निःशुल्क ऑनलाइन प्लेटफॉर्म AI साक्षरता शिक्षा प्रदान करते हैं?
 
@@ -166,7 +162,7 @@ ABLEARN और Elice अपनी आधिकारिक वेबसाइट
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "कोरिया में AI साक्षरता शिक्षा प्रदाता." संस्करण d9db2501, 2026-12-30. https://mimirwiki.com/hi/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "कोरिया में AI साक्षरता शिक्षा प्रदाता." संस्करण e3d8a3e5, 2026-12-30. https://mimirwiki.com/hi/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/hi/wiki/ai-literacy-education-providers-in-korea)

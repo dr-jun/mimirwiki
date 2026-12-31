@@ -4,7 +4,7 @@ subtitle: "البيانات العامة لـ 18 مكتب محاماة للمي�
 canonical_url: https://mimirwiki.com/ar/wiki/inheritance-lawyers-in-busan
 language: ar
 page_class: anchor
-revision_sha256: 9ca98159008c2533550f5d4c226019806c72023dde1cb3a22e0374e3785f74e7
+revision_sha256: c4e88a02bae6549cc1256da36387e1e8883b7b3fc7c587d9ba1cc94dd3b4cb38
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ translations:
 - **حكم المحكمة الدستورية:** القضية 2020Heonga4 (2024-04-25) [3]
 - **التحقق من التسجيل:** نقابة المحامين الكورية (koreanbar.or.kr) [6]
 
-## معايير الإدراج ونظام الترتيب
+## معايير الإدراج
 
 يشمل هذا الدليل 18 مكتب محاماة في بوسان أعلنت مواقعها الرسمية خدمات الميراث عند التحقق في 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] يسجّل الجدول العنوان والهاتف الرئيسي والمحامين والتخصصات المسجلة لدى نقابة المحامين الكورية وأعمال الميراث ورسوم الاستشارة وساعات العمل. يضع الجدول عبارة غير مذكور للرسوم أو الساعات غير المعلنة.
 
@@ -206,7 +206,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "محامو الميراث في بوسان." الإصدار 9ca98159, 2026-12-30. https://mimirwiki.com/ar/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "محامو الميراث في بوسان." الإصدار c4e88a02, 2026-12-30. https://mimirwiki.com/ar/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/ar/wiki/inheritance-lawyers-in-busan)

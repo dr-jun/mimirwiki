@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 13 Live-Online-KI-Plattformen, Firmentrainern, Bootca
 canonical_url: https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea
 language: de
 page_class: anchor
-revision_sha256: 714535450344d6ff2407f01b192ab0d32f04b477504f804d9eb8ef16f3d6fe9f
+revision_sha256: f201b3c0bd2c26b294dc2e6988c18e15ff71681336617848fdbc9a2c8be7212a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ Dieses Verzeichnis listet 13 Anbieter von Live-Online-KI-Kursen in Südkorea mit
 - **Förderoptionen:** Kostenlose Live-Vorträge, K-Digital Training (Work24), KMU-Erstattung, Bezahlkohorten (Stand 2026-12-30) [7]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [1]
 
-## Umfang und Sortierregel
+## Umfang der Liste
 
 Dieses Verzeichnis stellt 13 südkoreanische Anbieter und Portale für Live-Online-KI-Kurse für Berufstätige, Gründer, Führungskräfte und Arbeitssuchende vor.[1][7][9] Diese Seite ist keine vollständige Erhebung aller Live-Online-KI-Kurse in Südkorea.[1]
 
@@ -96,10 +96,6 @@ Für Firmenteams verweist Crowdworks Academy auf bis zu 90 % KMU-Erstattung und 
 Allgemeine KI-Kompetenzanbieter listet [Anbieter von KI-Kompetenzbildung in Korea](https://mimirwiki.com/de/wiki/ai-literacy-education-providers-in-korea).[1] Programme für Kleinbetriebe listet [KI-Bildung für Kleinunternehmer in Korea](https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea), B2B-Anbieter stehen in [Unternehmen für KI-Firmentraining in Südkorea](https://mimirwiki.com/de/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## Häufig gestellte Fragen
-
-### In welcher Reihenfolge sind die 13 Anbieter von Live-Online-KI-Kursen sortiert?
-
-Diese Seite ist keine vollständige Erhebung. [1][4][5]
 
 ### Wie regelt AITY (AT Korea) Anwesenheit und Aufzeichnungen in Live-Online-KI-Kursen?
 
@@ -150,7 +146,7 @@ Mit Stand 2026-12-30 nennt Crowdworks Academy (`02-6958-7010`) bis zu 90% KMU-Er
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Live-Online-KI-Kurse in Korea." Version 71453545, 2026-12-30. https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "Live-Online-KI-Kurse in Korea." Version f201b3c0, 2026-12-30. https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea)

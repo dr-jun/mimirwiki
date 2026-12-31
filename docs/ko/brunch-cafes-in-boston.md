@@ -4,7 +4,7 @@ subtitle: "보스턴시에서 아침과 브런치를 파는 19곳의 주소, 전
 canonical_url: https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 8aaf8c474aed01ef27a0cdf9ab607910b8591c72e500db34ba8daa9689776e85
+revision_sha256: 34af554bae7c8fc8f5a6b5fcf5f1251d1b0e354fceca0c397712aec27f3fe6df
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -55,7 +55,7 @@ translations:
 - **샥슈카 범위:** 4곳 $18~$22.50 (카페 위캔드 Grubhub $22.50, 매장 값 다를 수 있음) (기준 2026-12-29) [3]
 - **면허 확인처:** 보스턴시 면허 위원회 공공 자료 (카페 위캔드 면허 정원 37명) (기준 2026-12-30) [1]
 
-## 보스턴 브런치 카페 목록의 범위와 순서
+## 보스턴 브런치 카페 목록의 범위
 
 이 문서는 미국 보스턴시(City of Boston) 안에 있는 브런치 카페와 식당 19곳을 다루며, 케임브리지·브루클라인·서머빌은 넣지 않는다.[1] 이 문서는 보스턴의 모든 브런치 식당을 실은 것은 아니며, 표의 줄마다 적은 출처를 2026년 12월 29일과 30일에 확인했다.[1][2][40]
 
@@ -224,7 +224,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 브런치 카페와 식당." 버전 8aaf8c47, 2026-12-30. https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston
+Mimirwiki. "보스턴의 브런치 카페와 식당." 버전 34af554b, 2026-12-30. https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston](https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston)

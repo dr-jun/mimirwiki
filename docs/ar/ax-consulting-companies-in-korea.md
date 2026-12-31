@@ -4,7 +4,7 @@ subtitle: "دليل يضم 20 شركة استشارات وتدريب للتحو�
 canonical_url: https://mimirwiki.com/ar/wiki/ax-consulting-companies-in-korea
 language: ar
 page_class: anchor
-revision_sha256: da5a6b07a310262da3a4f4d91fcc23ae6bb846a3b0b1ba385ffdf9323b5c497e
+revision_sha256: 6fb0ef622f54eace7672599c399048cae2cdcc9442239a5000350f001fcc096c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ translations:
 - **نموذج التسعير:** لم يُعثر على أسعار استشارات ثابتة؛ دورات HelloWorldLabs الحية في ديسمبر 2026: 199,000 / 390,000 / 590,000 وون (بتاريخ 2026-12-30) [22]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [1]
 
-## نطاق الدليل وقاعدة الترتيب
+## نطاق الدليل
 
 يعرض هذا الدليل 20 شركة في كوريا الجنوبية تقدم استشارات التحول بالذكاء الاصطناعي (AX) إلى جانب التدريب المؤسسي للموظفين.[1][4][7] لا تشمل هذه القائمة جميع الشركات في كوريا الجنوبية.[1]
 
@@ -166,7 +166,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "شركات استشارات AX في كوريا الجنوبية." الإصدار da5a6b07, 2026-12-30. https://mimirwiki.com/ar/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "شركات استشارات AX في كوريا الجنوبية." الإصدار 6fb0ef62, 2026-12-30. https://mimirwiki.com/ar/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/ar/wiki/ax-consulting-companies-in-korea)

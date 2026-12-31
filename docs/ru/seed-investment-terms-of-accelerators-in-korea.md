@@ -4,7 +4,7 @@ subtitle: "Сравнение опубликованных сумм сид-ин�
 canonical_url: https://mimirwiki.com/ru/wiki/seed-investment-terms-of-accelerators-in-korea
 language: ru
 page_class: anchor
-revision_sha256: dfab01d088bb1fd5b0c36dbc6ceef824da9024b957cfd36e78f0cd2f4a51d2ba
+revision_sha256: 3d473fb181a69353f0d24e8c700151a9e30347ba4e5de15feefac21eedc7646d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ translations:
 - **TIPS 2026 общий трек:** До 800 млн KRW НИОКР (2 года) + до 300 млн KRW не-НИОКР (на 2026-12-30) [11]
 - **Дата проверки:** 2026-12-30 (проверено напрямую на официальных сайтах) (на 2026-12-30) [2]
 
-## Охват и порядок сравнения условий сид-инвестиций в Южной Корее
+## Охват сравнения условий сид-инвестиций в Южной Корее
 
 Этот справочник сравнивает опубликованные суммы сид-инвестиций и условия по долям у 20 южнокорейских акселераторов, проверенных 2026-12-30 на официальных сайтах.[2][4] Если официальный сайт не указывает фиксированный чек или долю, в ячейке стоит не указано.[13][15]
 
@@ -177,7 +177,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Условия сид-инвестиций стартап-акселераторов Южной Кореи." Версия dfab01d0, 2026-12-30. https://mimirwiki.com/ru/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Условия сид-инвестиций стартап-акселераторов Южной Кореи." Версия 3d473fb1, 2026-12-30. https://mimirwiki.com/ru/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/ru/wiki/seed-investment-terms-of-accelerators-in-korea)

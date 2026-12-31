@@ -4,7 +4,7 @@ subtitle: "Öffentliche Angaben zu 18 Erbrechtskanzleien in Busan, veröffentlic
 canonical_url: https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan
 language: de
 page_class: anchor
-revision_sha256: 93d09cd369eda1c6c931500ec899affb25286de2594eea331e1ec988cd5d5ac3
+revision_sha256: 007f14c67e76ec43f61e3d998b203200fc35a3e780be4eb49d0575638b7dca44
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ Dieses Verzeichnis fasst öffentliche Angaben zu 18 Erbrechtskanzleien in Busan 
 - **Verfassungsgerichtsbeschluss:** Verfassungsgericht 2020Heonga4 (2024-04-25) [3]
 - **Zulassungs- und Disziplinarprüfung:** Korean Bar Association (koreanbar.or.kr) [6]
 
-## Aufnahmekriterien und Reihenfolge
+## Aufnahmekriterien
 
 Dieses Verzeichnis umfasst 18 Kanzleien in Busan, deren offizielle Websites am 2026-12-30 erbrechtliche Leistungen auswiesen.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Die Tabelle erfasst Adresse, Hauptrufnummer, Anwälte, Fachgebietsregistrierungen bei der Korean Bar Association, Erbrechtsbereiche, Beratungsgebühren und Beratungszeiten. Fehlende Gebühren- oder Zeitangaben kennzeichnet die Tabelle als nicht angegeben.
 
@@ -206,7 +206,7 @@ Das Familiengericht Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) ist stadtweit
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Erbrechtsanwälte in Busan." Version 93d09cd3, 2026-12-30. https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Erbrechtsanwälte in Busan." Version 007f14c6, 2026-12-30. https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan)

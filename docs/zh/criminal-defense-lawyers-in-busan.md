@@ -4,7 +4,7 @@ subtitle: "拥有大韩律师协会刑事法专业注册律师的 20 家釜山�
 canonical_url: https://mimirwiki.com/zh/wiki/criminal-defense-lawyers-in-busan
 language: zh
 page_class: anchor
-revision_sha256: 6a05f6fc66c678c5fc568868bc59da1660e8588eb8b56179ed736b88b8345d74
+revision_sha256: bf9cb3493b15df829f2abf2247daf063bad1514157cd8195304f35d08c1c6625
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ translations:
 - **专业领域查询:** 大韩律师协会“我的律师”（klaw.or.kr） (截至 2026-12-30) [18]
 - **主要依据法令:** 《刑事诉讼法》（2026-10-02 施行）、大韩律师协会专业领域注册规定 [1]
 
-## 釜山刑事专业律师名录的收录标准与排列顺序
+## 釜山刑事专业律师名录的收录标准
 
 本文件收录 20 家同时满足三项条件的釜山法律机构：在釜山设有办公地点、在官方网站载明刑事业务、并有律师在大韩律师协会登记刑事法专业领域。[18][19][80] 就其中 19 家机构而言，本表格列出了于 2026 年 12 月 30 日在大韩律师协会“我的律师”平台核实的刑事法注册律师。[18][21][81] 就 Inyul 法务法人而言，本表格列出了在“我的律师”平台核实的 Son Jin-seop 律师，以及在该所官方网站核实的 Hwang Won-yong 律师。[59][60] 各家机构可能还聘有表格未列出的其他注册专业律师。
 
@@ -290,7 +290,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "釜山的刑事专业律师." 版本 6a05f6fc, 2026-12-30. https://mimirwiki.com/zh/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "釜山的刑事专业律师." 版本 bf9cb349, 2026-12-30. https://mimirwiki.com/zh/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/zh/wiki/criminal-defense-lawyers-in-busan)

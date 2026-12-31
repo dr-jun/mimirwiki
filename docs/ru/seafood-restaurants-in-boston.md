@@ -4,7 +4,7 @@ subtitle: "Адреса, телефоны, часы работы, правила
 canonical_url: https://mimirwiki.com/ru/wiki/seafood-restaurants-in-boston
 language: ru
 page_class: anchor
-revision_sha256: 8d4885ae09cb29956f1a1c297793fd2281a1343edb5bb0080fbd00c8e65fd718
+revision_sha256: 0da921f93bb03f34d0268b21713fd11d847ac4eb40e56669b5a8a2e219e68ea9
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ translations:
 - **Без брони / без общего бронирования:** 6 ресторанов; 3 ресторана принимают и бронь, и гостей без брони (на 2026-12-29) [5]
 - **Проверка лицензий:** API Лицензионного совета города Бостон (все 21 лицензия имеют статус Active, 2026-12-30) (на 2026-12-30) [1]
 
-## Охват и порядок списка ресторанов морепродуктов Бостона
+## Охват списка ресторанов морепродуктов Бостона
 
 Этот справочник охватывает 20 ресторанов морепродуктов, расположенных в пределах города Бостон, и исключает рестораны в городах Кембридж и Сомервилл.[1] Эта страница не перечисляет каждый ресторан морепродуктов в Бостоне, а каждая строка таблицы называет источник телефона, часов работы и цен, проверенных 2026-12-29 и 2026-12-30.[1][2][45]
 
@@ -229,7 +229,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Рестораны морепродуктов в Бостоне." Версия 8d4885ae, 2026-12-30. https://mimirwiki.com/ru/wiki/seafood-restaurants-in-boston
+Mimirwiki. "Рестораны морепродуктов в Бостоне." Версия 0da921f9, 2026-12-30. https://mimirwiki.com/ru/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/ru/wiki/seafood-restaurants-in-boston)

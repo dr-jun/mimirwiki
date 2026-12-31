@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 19 Agenturen, Maklern und Vergleichsplattformen für 
 canonical_url: https://mimirwiki.com/de/wiki/corporate-insurance-consultants-in-korea
 language: de
 page_class: anchor
-revision_sha256: 08e18e7919ee73ed862571e7c098097387a05d77d89da480b14eb62268f023f7
+revision_sha256: 3f49088bbeae8447066e0b28aed08bd6ea9a67624f9aed113a323179ce3974e9
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ Dieses Verzeichnis listet 19 Agenturen, Makler und Vergleichsplattformen für Un
 - **Registerabfrage:** Makler: FSS-Register; Agenturen: KNIA oder KLIA; Planer und GA-Offenlegungen: e-Clean Insurance Service (Stand 2026-12-30) [29]
 - **Überprüfungsdatum:** 30.12.2026 (Stand 2026-12-30) [2]
 
-## Umfang und Sortierregel
+## Umfang der Liste
 
 Dieses Verzeichnis porträtiert 19 südkoreanische Unternehmensversicherungsberater, die die Sparten Sach-, Feuer-, Seetransport-, Bauleistungs-, Haftpflicht- und Cyberversicherung abdecken.[2][5][13] Diese Seite stellt keine vollständige Erhebung aller in Südkorea registrierten Agenturen oder Makler dar.[1]
 
@@ -108,10 +108,6 @@ Adressen, Telefonnummern, Öffnungszeiten, Versicherungssparten und Registrierun
 Spezialisten für Fabrikfeuerversicherungen sowie gesetzliche Pflichten werden unter [Fabrikfeuerversicherung in Korea](https://mimirwiki.com/de/wiki/factory-fire-insurance-in-korea) behandelt.[2] Anbieter von Deckungen für Import- und Exportfracht sind unter [Seetransportversicherung in Korea](https://mimirwiki.com/de/wiki/marine-cargo-insurance-in-korea) aufgeführt.[2]
 
 ## Häufig gestellte Fragen
-
-### Wie sind die 19 Unternehmensversicherungsberater in diesem Verzeichnis sortiert?
-
-Diese Seite stellt keine vollständige Erhebung dar. [1][2][5]
 
 ### Wo befindet sich das Korea Corporation Insurance Center (KCIC) und wie nimmt es Anfragen entgegen?
 
@@ -179,7 +175,7 @@ Mimirwiki fand auf den am 30.12.2026 geprüften Seiten keine Pauschalprämien. V
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Unternehmensversicherungsberater in Korea." Version 08e18e79, 2026-12-30. https://mimirwiki.com/de/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "Unternehmensversicherungsberater in Korea." Version 3f49088b, 2026-12-30. https://mimirwiki.com/de/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/de/wiki/corporate-insurance-consultants-in-korea)

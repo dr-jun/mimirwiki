@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 사이트 기준으로 정리한 한국 기업 AI �
 canonical_url: https://mimirwiki.com/ko/wiki/ax-consulting-companies-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 2a78c4c8834b111264056246c425b12f4a38d12dccc4b9dcf2b8e70734790214
+revision_sha256: cbb20f9716f69394c838145ca49e1e654c4c555ce0a47c09da98e5a88b48be11
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ translations:
 - **가격 공개 현황:** 컨설팅 정가는 확인 쪽에서 미확인; 헬로월드랩스 2026년 12월 온라인 라이브 공개교육 199,000·390,000·590,000원 표기 (기준 2026-12-30) [22]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [1]
 
-## 목록 범위와 정렬 기준
+## 목록 범위
 
 이 문서는 기업과 공공기관을 대상으로 AX(AI Transformation, AI 전환) 컨설팅과 임직원 AI 교육을 함께 운영하는 한국 회사 20곳을 정리한다.[1][4][7] 이 목록은 국내의 모든 회사를 담은 것이 아니다.[1]
 
@@ -166,7 +166,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 AX 컨설팅 회사." 버전 2a78c4c8, 2026-12-30. https://mimirwiki.com/ko/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "한국의 AX 컨설팅 회사." 버전 cbb20f97, 2026-12-30. https://mimirwiki.com/ko/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/ko/wiki/ax-consulting-companies-in-korea)

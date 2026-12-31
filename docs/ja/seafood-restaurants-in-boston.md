@@ -4,7 +4,7 @@ subtitle: "ボストン市内のシーフードレストラン20店舗の住所�
 canonical_url: https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 16ab854ab69eda2e23d2749245d15ba47b681e90ce29bb3cf6cf6f684369b8ed
+revision_sha256: 95691ac0d57388843115dac6c5df1b0d0f0dabb34a6e9a7381296af8e9572d8c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ translations:
 - **来店順案内・一般予約不可:** 6店舗（ほか3店舗は予約と予約なし来店の両方を受け付けている） (時点 2026-12-29) [5]
 - **ライセンス確認元:** ボストン市ライセンス委員会API（全21件がActive、2026-12-30確認） (時点 2026-12-30) [1]
 
-## ボストンのシーフードレストラン一覧の対象範囲と配列順
+## ボストンのシーフードレストラン一覧の対象範囲
 
 本ディレクトリは、ボストン市内に所在するシーフードレストラン20店舗を対象としており、ケンブリッジおよびサマービルの店舗を除外している。[1] 本ページはボストン市内のすべてのシーフードレストランを掲載しているわけではない。電話番号、営業時間、価格の出典は表の各行に示し、いずれも2026-12-29および2026-12-30に確認した。[1][2][45]
 
@@ -229,7 +229,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ボストンのシーフードレストラン." 版 16ab854a, 2026-12-30. https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston
+Mimirwiki. "ボストンのシーフードレストラン." 版 95691ac0, 2026-12-30. https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston)

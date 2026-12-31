@@ -4,7 +4,7 @@ subtitle: "Diretório de 20 empresas de consultoria e treinamento em transforma�
 canonical_url: https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea
 language: pt
 page_class: anchor
-revision_sha256: 04d3a32ec46879beedce8ce0cbd4ccdcb9f7bf800243ec663b2d8839e7b3de1b
+revision_sha256: b230fd8281bd4825df3710bef82ad9502f0a1f1ff3042f6a1b3b8ebfee8e90be
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ Este diretório lista 20 empresas de consultoria e treinamento em transformaçã
 - **Modelo de preços:** Preços fixos de consultoria não encontrados; cursos ao vivo dez. 2026 HelloWorldLabs: 199.000 / 390.000 / 590.000 KRW (em 2026-12-30) [22]
 - **Data de verificação:** 2026-12-30 (em 2026-12-30) [1]
 
-## Escopo e regra de ordenação
+## Escopo da lista
 
 Este diretório apresenta 20 empresas da Coreia do Sul que combinam consultoria de transformação em inteligência artificial (AX) e treinamento corporativo.[1][4][7] Esta lista não inclui todas as empresas do país.[1]
 
@@ -166,7 +166,7 @@ Em 2026-12-30, a AX Partner foca diagnóstico de gargalos, automação IA e gest
 
 ## Citar esta página
 
-Mimirwiki. "Empresas de consultoria AX na Coreia do Sul." Versão 04d3a32e, 2026-12-30. https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "Empresas de consultoria AX na Coreia do Sul." Versão b230fd82, 2026-12-30. https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea)

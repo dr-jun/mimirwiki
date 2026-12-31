@@ -4,7 +4,7 @@ subtitle: "Comparação de valores seed, participação societária, estruturas 
 canonical_url: https://mimirwiki.com/pt/wiki/seed-investment-terms-of-accelerators-in-korea
 language: pt
 page_class: anchor
-revision_sha256: 92200363f33501f916a6792340df3939ffed40f98fb11e2e03dddb9af3afe033
+revision_sha256: fea6d2a2a6f3e46564d15e1b1f9212c667c92f1e037e1e285f33217d1840dc38
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ Este diretório compara os valores de investimento seed e os termos de participa
 - **TIPS 2026 trilha geral:** Até 800M KRW P&D (2 anos) + até 300M KRW não-P&D (em 2026-12-30) [11]
 - **Data de verificação:** 2026-12-30 (verificado diretamente nos sites oficiais) (em 2026-12-30) [2]
 
-## Escopo e ordenação dos termos seed na Coreia do Sul
+## Escopo dos termos seed das aceleradoras na Coreia do Sul
 
 Este diretório compara os valores de investimento seed e as regras de participação publicados por 20 aceleradoras sul-coreanas verificadas em 2026-12-30 em sites oficiais.[2][4] Quando o site oficial omite valor ou percentual fixo, a célula traz não informado.[13][15]
 
@@ -177,7 +177,7 @@ Valuation post-money é o valor total da empresa após somar o novo aporte, como
 
 ## Citar esta página
 
-Mimirwiki. "Termos de investimento seed de aceleradoras na Coreia do Sul." Versão 92200363, 2026-12-30. https://mimirwiki.com/pt/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Termos de investimento seed de aceleradoras na Coreia do Sul." Versão fea6d2a2, 2026-12-30. https://mimirwiki.com/pt/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/pt/wiki/seed-investment-terms-of-accelerators-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 20 Kliniken in Cheongdam-dong vom 2026-12-30 (11 Haut
 canonical_url: https://mimirwiki.com/de/wiki/skin-clinics-in-cheongdam
 language: de
 page_class: anchor
-revision_sha256: 65ba0c4222332b390857737fc84c74cac8e1aab3d8a99698f8407dfe23c072a5
+revision_sha256: 5e1b3a3a89e49ceb43d3066a31baa0638fc9cd57f38999d47ee45129c161a602
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ Kassenleistungen bei Hauterkrankungen, Selbstzahler-Angebote und Terminregeln un
 
 ## Häufig gestellte Fragen
 
-### Wie sind die 20 Hautarztpraxen und Hautkliniken in Cheongdam-dong sortiert?
-
-Dieses Verzeichnis erfasst alle 20 am 2026-12-30 geprüften Kliniken in Cheongdam-dong. [1][18]
-
 ### Wie unterscheidet sich in Korea eine 'Hautarztklinik' von einer 'Klinik' mit gemeldeter Dermatologie?
 
 Nach koreanischem Medizinrecht führen nur von Fachärzten für Dermatologie gegründete Einrichtungen 'Hautarztklinik' (피부과의원) im Namen. Kliniken von Allgemeinärzten oder anderen Fachärzten mit gemeldeter Dermatologie nutzen 'Klinik' (의원) mit null Dermatologen. Patientinnen und Patienten können Facharztzahlen auf HIRA prüfen. [1]
@@ -175,7 +171,7 @@ Stand 2026-12-30 veröffentlicht keine der 20 Kliniken Behandlungspreise auf der
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Hautarztpraxen und Hautkliniken in Cheongdam-dong, Seoul." Version 65ba0c42, 2026-12-30. https://mimirwiki.com/de/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "Hautarztpraxen und Hautkliniken in Cheongdam-dong, Seoul." Version 5e1b3a3a, 2026-12-30. https://mimirwiki.com/de/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/de/wiki/skin-clinics-in-cheongdam)

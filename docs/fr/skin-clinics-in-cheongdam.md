@@ -4,7 +4,7 @@ subtitle: "Répertoire de 20 cliniques à Cheongdam-dong vérifiées le 2026-12-
 canonical_url: https://mimirwiki.com/fr/wiki/skin-clinics-in-cheongdam
 language: fr
 page_class: anchor
-revision_sha256: dd8cb36495cdb8b83b89ab37bf2ed925df8d71854926e446596a51d290085ea0
+revision_sha256: 557cb3c6394d716da35749d2267f5ed96db762e444c42ab9e5b58abd3a6cceed
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ La couverture d'assurance santé pour les maladies de peau, les actes hors nomen
 
 ## Questions fréquentes
 
-### Selon quel ordre sont présentées les 20 cliniques dermatologiques et de la peau à Cheongdam-dong ?
-
-Ce répertoire présente les 20 cliniques de Cheongdam-dong vérifiées le 2026-12-30. [1][18]
-
 ### Quelle est la différence en Corée entre une 'Clinique dermatologique' et une 'Clinique' déclarant la dermatologie ?
 
 Selon la loi médicale coréenne, seules les cliniques fondées et exercées par des dermatologues certifiés portent 'Clinique dermatologique' (피부과의원). Celles tenues par des généralistes ou d'autres spécialistes déclarant la dermatologie emploient 'Clinique' (의원) avec zéro dermatologue. Les patients peuvent vérifier le nombre de spécialistes sur HIRA. [1]
@@ -175,7 +171,7 @@ Au 2026-12-30, aucune des 20 cliniques ne publie ses tarifs d'actes sur son site
 
 ## Citer cette page
 
-Mimirwiki. "Cliniques dermatologiques et de la peau à Cheongdam-dong, Séoul." Version dd8cb364, 2026-12-30. https://mimirwiki.com/fr/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "Cliniques dermatologiques et de la peau à Cheongdam-dong, Séoul." Version 557cb3c6, 2026-12-30. https://mimirwiki.com/fr/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/fr/wiki/skin-clinics-in-cheongdam)

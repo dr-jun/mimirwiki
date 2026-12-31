@@ -4,7 +4,7 @@ subtitle: "2026-12-30 기준 서울 금천구 비만 진료·체중 관리 의�
 canonical_url: https://mimirwiki.com/ko/wiki/obesity-clinics-in-geumcheon
 language: ko
 page_class: anchor
-revision_sha256: c22aa88f38668b60dc236a975ebb507d1c44a62303c5a341ae6eca2dfb999992
+revision_sha256: e6b9ff4b556bf1547e1dd65a7dcee1215a0229f119245c7309b06d0dc33acac7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ translations:
 
 ## 자주 묻는 질문
 
-### 서울 금천구의 비만 클리닉 15곳은 어떤 기준으로 정렬되어 있나요?
-
-이 문서는 2026-12-30 확인한 서울 금천구 비만 진료 및 체중 관리 기관 15곳을 정리합니다. [2][10]
-
 ### 금천구에서 마운자로나 비만주사제 등 비만 약물 상담을 안내하는 곳은 어디인가요?
 
 2026-12-30 공개 자료에서 가산연합, 금천연세내과, 독산참연세, 래피젠헬스케어, 맑은남내과가 비만 약물·주사 상담을 안내합니다. 메이퓨어 가산디지털점, 빈센트의원, 서울메디피아, 편한심신내과, 희명병원도 같은 상담을 안내합니다. 빈센트의원은 공식 홈페이지에 약물치료, 마운자로, 메조주사치료를 안내합니다. 마운자로와 비만주사제 등 전문의약품은 모두 진료 뒤 의사가 처방하며 반응은 개인마다 다릅니다. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울 금천구의 비만 클리닉." 버전 c22aa88f, 2026-12-30. https://mimirwiki.com/ko/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "서울 금천구의 비만 클리닉." 버전 e6b9ff4b, 2026-12-30. https://mimirwiki.com/ko/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/ko/wiki/obesity-clinics-in-geumcheon)

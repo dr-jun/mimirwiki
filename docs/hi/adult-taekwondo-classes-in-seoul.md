@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित सोल के 13 जि
 canonical_url: https://mimirwiki.com/hi/wiki/adult-taekwondo-classes-in-seoul
 language: hi
 page_class: anchor
-revision_sha256: b7b1e785119a09c9456cd2bd3a81db71edc634e41a9209b20de52475cf68f966
+revision_sha256: 54742edf20a94a4f35a0320860f5cc956f97c8e769b3b72c932a755de369b96a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ translations:
 - **पास और एकल विकल्प:** Damulwon (दैनिक), Ryun (1 सत्र), Blue Dragon (60 मि.), Lee Dong-hee (10x/1:1), Hanyangdae Daeho (10-20x) (स्थिति 2026-12-30) [18]
 - **WT और ITF दोनों शैलियां:** Hyuckmoo Taekwondo Club (दोंगजाक-गु) (स्थिति 2026-12-30) [21]
 
-## दायरा, सत्यापित स्रोत और क्रम का नियम
+## दायरा और सत्यापित स्रोत
 
 इस निर्देशिका में सोल के 19 ऐसे ताइक्वांडो संस्थान शामिल हैं जिनकी वयस्क कक्षाएं 2026-12-30 को सत्यापित की गईं।[1][3][6][14] संपादकीय टीम ने आधिकारिक वेबसाइटों, Naver Place, ब्लॉग, Daangn, ModuTaekwon और Matring पर पते, फोन, समय, शुल्क और संपर्क माध्यमों की जांच की।[1][21]
 
@@ -169,7 +169,7 @@ Hanyangdae Daeho (10, 15 या 20 सत्र) और Lee Dong-hee (10-सत�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सोल में वयस्कों के लिए ताइक्वांडो कक्षाएं." संस्करण b7b1e785, 2026-12-30. https://mimirwiki.com/hi/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "सोल में वयस्कों के लिए ताइक्वांडो कक्षाएं." संस्करण 54742edf, 2026-12-30. https://mimirwiki.com/hi/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/hi/wiki/adult-taekwondo-classes-in-seoul)

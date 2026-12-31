@@ -4,7 +4,7 @@ subtitle: "Directory of 20 enterprise AI transformation (AX) consulting and trai
 canonical_url: https://mimirwiki.com/wiki/ax-consulting-companies-in-korea
 language: en
 page_class: anchor
-revision_sha256: 079a5e684c8f63271e74361c0389a0c8b21014b80876931f1f940f3393b22a37
+revision_sha256: 98463105a98a63e156c55d12e1c85bbf3c8a6e3377881fd021097c72db6ad3ff
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ This directory lists 20 AI transformation (AX) consulting and training companies
 - **Pricing model:** Consulting list prices not found; HelloWorldLabs Dec 2026 live public classes KRW 199,000 / 390,000 / 590,000 (as of 2026-12-30) [22]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [1]
 
-## Scope and ordering rule
+## Scope
 
 This directory profiles 20 South Korean companies providing enterprise AI transformation (AX) consulting alongside employee AI training.[1][4][7] This list does not include every company in South Korea.[1]
 
@@ -166,7 +166,7 @@ As checked on 2026-12-30, AX Partner focuses on SME workflow bottleneck audits, 
 
 ## Cite this page
 
-Mimirwiki. "AX consulting companies in South Korea." Version 079a5e68, 2026-12-30. https://mimirwiki.com/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "AX consulting companies in South Korea." Version 98463105, 2026-12-30. https://mimirwiki.com/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/wiki/ax-consulting-companies-in-korea)

@@ -4,7 +4,7 @@ subtitle: "2026-12-30 通过官网与课程页核实的 18 家韩国高管 AI �
 canonical_url: https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 0fea34eb0015b2c99409e7d453177b5689b8f93ddf7083e2691b53d0cfab6c51
+revision_sha256: 35f5588b5f85a57177a260b22986521980d0cacd04e6fa12d27c215a86c424f7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ translations:
 - **地区分布:** 首尔 11 家（办公室 10、授课场地 1）、京畿道 3 家、金海与釜山 1 家、未标明 3 家 (截至 2026-12-30) [15]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
 
-## 韩国高管 AI 培训目录的范围与排序规则
+## 韩国高管 AI 培训目录的范围
 
 本文档收录 2026-12-30 通过官方网站和课程页面核实的 18 家韩国高管 AI 培训机构。[1][2] 本文档并未涵盖韩国所有企业培训机构。[1]
 
@@ -161,7 +161,7 @@ IGM 与 KAIST Graduate School of AI Semiconductor 分别运营高管公开课程
 
 ## 引用本页
 
-Mimirwiki. "韩国的高管 AI 培训." 版本 0fea34eb, 2026-12-30. https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea
+Mimirwiki. "韩国的高管 AI 培训." 版本 35f5588b, 2026-12-30. https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea](https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea)

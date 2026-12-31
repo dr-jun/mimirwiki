@@ -4,7 +4,7 @@ subtitle: "Справочник 18 залов тхэквондо в Кансо-�
 canonical_url: https://mimirwiki.com/ru/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: ru
 page_class: anchor
-revision_sha256: 72a45206b59b4d4a92b7f38ee687614013e8699180e1c02317f6017350dfee97
+revision_sha256: 40d85352bc7f9ab25aabec354b183dc1d4ea801ec66906d90795d960ca9547e5
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -56,7 +56,7 @@ translations:
 - **График или программы:** 4 школы (Taekwoncre Studio, Gayang Gold Medal, Magok S, KNSU Jungang) (на 2026-12-30) [4]
 - **Контакты:** 16 телефонов (15 городских 02-, 1 виртуальный 0504-); 2 онлайн/мессенджер (на 2026-12-30) [1]
 
-## Критерии отбора, источники проверки и порядок списка
+## Критерии отбора и источники проверки
 
 Этот справочник обобщает 18 школ тхэквондо в районе Кансо-гу в Сеуле, проверенных 2026-12-30.[1] Пятнадцать школ подтверждены по реестру отделения Кансо-гу Ассоциации тхэквондо Сеула.[1] Еще три школы проверены через Naver Place и Daangn: Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal и KNSU Jungang.[2][3][6]
 
@@ -141,7 +141,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Школы тхэквондо в районе Кансо-гу, Сеул." Версия 72a45206, 2026-12-30. https://mimirwiki.com/ru/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "Школы тхэквондо в районе Кансо-гу, Сеул." Версия 40d85352, 2026-12-30. https://mimirwiki.com/ru/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/ru/wiki/taekwondo-schools-in-gangseo-gu-seoul)

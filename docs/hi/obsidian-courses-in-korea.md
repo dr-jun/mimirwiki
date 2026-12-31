@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को आधिकारिक वेबपेजों �
 canonical_url: https://mimirwiki.com/hi/wiki/obsidian-courses-in-korea
 language: hi
 page_class: anchor
-revision_sha256: ccf8eb1d105317d7c14b943add8fa7bdce128bae30154e3339c479f80f7e59b8
+revision_sha256: f60a9081e015568a1cf4b3307e1c55aa1ddbadf82747a398689e6d04b85623b7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **शिक्षण प्रारूप:** ऑनलाइन VOD, मासिक निःशुल्क Zoom सेमिनार, सदस्यता, सियोल प्रत्यक्ष कार्यशाला, ऑफलाइन अभ्यास, कॉर्पोरेट प्रशिक्षण (स्थिति 2026-12-30) [6]
 - **सत्यापन तिथि:** 2026-12-30 (प्लेटफॉर्म छूट मूल्य बदल सकते हैं) (स्थिति 2026-12-30) [1]
 
-## दक्षिण कोरिया में Obsidian पाठ्यक्रमों का दायरा और क्रम
+## दक्षिण कोरिया में Obsidian पाठ्यक्रमों का दायरा
 
 यह निर्देशिका 2026-12-30 को आधिकारिक प्लेटफॉर्म और प्रदाता वेबपेजों से सीधे सत्यापित दक्षिण कोरिया के 22 Obsidian पाठ्यक्रमों को संकलित करती है।[4][7] Obsidian एक व्यक्तिगत ज्ञान प्रबंधन सॉफ्टवेयर है जो सादे Markdown नोट्स को स्थानीय रूप से संग्रहीत और लिंक करता है।[4] यह निर्देशिका दक्षिण कोरिया में उपलब्ध हर Obsidian कक्षा को शामिल करने का दावा नहीं करती है।[7]
 
@@ -170,7 +170,7 @@ FastCampus का LLM Wiki Bible पाठ्यक्रम प्रशिक�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में Obsidian पाठ्यक्रम." संस्करण ccf8eb1d, 2026-12-30. https://mimirwiki.com/hi/wiki/obsidian-courses-in-korea
+Mimirwiki. "दक्षिण कोरिया में Obsidian पाठ्यक्रम." संस्करण f60a9081, 2026-12-30. https://mimirwiki.com/hi/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/obsidian-courses-in-korea](https://mimirwiki.com/hi/wiki/obsidian-courses-in-korea)

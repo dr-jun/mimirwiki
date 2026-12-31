@@ -4,7 +4,7 @@ subtitle: "دليل 15 عيادة وعيادة طب كوري ومستشفى عا
 canonical_url: https://mimirwiki.com/ar/wiki/obesity-clinics-in-geumcheon
 language: ar
 page_class: anchor
-revision_sha256: c57353dcfb9b7016a839909014db65625add46d9aa62ae02849ff7cd0b8400c0
+revision_sha256: 61b145c2e8030e2fa98d49b980f49463f9346a9459fa45348d445199e566a64e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ translations:
 
 ## الأسئلة الشائعة
 
-### كيف يتم ترتيب المؤسسات الخمس عشرة لعلاج السمنة في غومتشون-غو في هذا الدليل؟
-
-يسرد هذا المستند جميع المؤسسات الخمس عشرة في غومتشون-غو التي تم التحقق منها في 2026-12-30. [2][10]
-
 ### ما العيادات في غومتشون-غو التي تدرج استشارات حول مونجارو أو أدوية السمنة الموصوفة؟
 
 تدرج المصادر العامة بتاريخ 2026-12-30 استشارات أدوية أو حقن السمنة لدى غاسان يونيون وغومتشون يونسي ودوكسان تشام يونسي ورابيجين وكليننام. تدرج مايبيور غاسان ديجيتال وعيادة فينسنت وسيول ميديبيا وبيونهان سيمسين ومستشفى هيميونغ هذه الاستشارات أيضا. تذكر عيادة فينسنت العلاج الدوائي ومونجارو والميزوثيرابي على موقعها الرسمي. يصف الأطباء مونجارو والأدوية الموصوفة الأخرى بعد التقييم فقط، وتختلف الاستجابة من شخص لآخر. [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "عيادات السمنة وإدارة الوزن في غومتشون-غو، سيول." الإصدار c57353dc, 2026-12-30. https://mimirwiki.com/ar/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "عيادات السمنة وإدارة الوزن في غومتشون-غو، سيول." الإصدار 61b145c2, 2026-12-30. https://mimirwiki.com/ar/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/ar/wiki/obesity-clinics-in-geumcheon)

@@ -4,7 +4,7 @@ subtitle: "Vergleich veröffentlichter Seed-Beträge, Beteiligungsquoten, Vertra
 canonical_url: https://mimirwiki.com/de/wiki/seed-investment-terms-of-accelerators-in-korea
 language: de
 page_class: anchor
-revision_sha256: c45c2447ba20c8d0485dd1a3a1779f7afc4641143c6c44b099588ff813219920
+revision_sha256: 92126603245e779609dd6e71e091362ad00c52b30fe4c552a53e9f259d711ca0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ Dieses Verzeichnis vergleicht veröffentlichte Seed-Investmentbeträge und Betei
 - **TIPS 2026 Allgemein-Track:** Bis 800 Mio. KRW F&E (2 Jahre) + bis 300 Mio. KRW Nicht-F&E (Stand 2026-12-30) [11]
 - **Prüfdatum:** 2026-12-30 (direkt auf offiziellen Websites geprüft) (Stand 2026-12-30) [2]
 
-## Umfang und Sortierung der Seed-Investment-Konditionen
+## Umfang der Seed-Investment-Konditionen
 
 Dieses Verzeichnis vergleicht öffentlich genannte Seed-Beträge und Beteiligungsbedingungen von 20 Startup-Acceleratoren in Südkorea, geprüft am 2026-12-30 auf offiziellen Websites.[2][4] Fehlt auf einer offiziellen Seite ein fester Betrag oder Anteil, steht in der Tabelle nicht angegeben.[13][15]
 
@@ -177,7 +177,7 @@ Post-Money-Bewertung bezeichnet den Unternehmenswert inklusive des neuen Investm
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Seed-Investment-Konditionen von Startup-Acceleratoren in Südkorea." Version c45c2447, 2026-12-30. https://mimirwiki.com/de/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Seed-Investment-Konditionen von Startup-Acceleratoren in Südkorea." Version 92126603, 2026-12-30. https://mimirwiki.com/de/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/de/wiki/seed-investment-terms-of-accelerators-in-korea)

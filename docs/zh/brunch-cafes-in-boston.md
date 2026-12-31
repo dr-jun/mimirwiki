@@ -4,7 +4,7 @@ subtitle: "波士顿市内19家早午餐咖啡馆与餐厅的地址、电话号�
 canonical_url: https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston
 language: zh
 page_class: anchor
-revision_sha256: 6371d20f1edb19114876ce7d51edfd395a13d59a6c7cc36b2aaeda239f8e63aa
+revision_sha256: 2f31371f44c306957eba3a6dc2e620cf555e32a555e2f31c1a29c7be62414060
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -55,7 +55,7 @@ translations:
 - **北非蛋价格区间:** 4家标价店铺为$18至$22.50（Cafe Weekend在Grubhub 2026-12-28为$22.50，店内价格可能不同） (截至 2026-12-29) [3]
 - **执照核查来源:** 波士顿市执照委员会API（全部19份为Active；Cafe Weekend核定容量为37人） (截至 2026-12-30) [1]
 
-## 波士顿早午餐店铺名录的收录范围与排列顺序
+## 波士顿早午餐店铺名录的收录范围
 
 本名录涵盖位于波士顿市境内的19家早午餐咖啡馆与餐厅，且不包含剑桥（Cambridge）、布鲁克莱恩（Brookline）和萨默维尔（Somerville）的店铺。[1] 本名录并未列出波士顿的全部早午餐店铺。表格每一行均注明信息来源，核查日期为2026-12-29和2026-12-30。[1][2][40]
 
@@ -224,7 +224,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "波士顿的早午餐咖啡馆与餐厅." 版本 6371d20f, 2026-12-30. https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston
+Mimirwiki. "波士顿的早午餐咖啡馆与餐厅." 版本 2f31371f, 2026-12-30. https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston](https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston)

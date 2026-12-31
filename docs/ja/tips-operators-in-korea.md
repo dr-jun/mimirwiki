@@ -4,7 +4,7 @@ subtitle: "2026年10月末時点の韓国TIPS公式運営機関145機関の体�
 canonical_url: https://mimirwiki.com/ja/wiki/tips-operators-in-korea
 language: ja
 page_class: anchor
-revision_sha256: f08cbd5266525466fa85364e9ba666c006501d3d4c89ca3e36b8bb98669afaea
+revision_sha256: 8602ebd8a814d4b0765c119f3991a8427c6de906db33dab59a4b3ee477704fe9
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **2026年一般R&D上限:** 2年最大8億ウォン（＋非R&D最大3億ウォン） (時点 2026-12-30) [2]
 - **資料確認日:** 2026-12-30（運営機関一覧は2026年10月末時点） (時点 2026-12-30) [1]
 
-## TIPS制度の仕組みと運営機関一覧の配列基準
+## TIPS制度の仕組みと運営機関一覧
 
 TIPS（Tech Incubator Program for Startups）は韓国中小ベンチャー企業部の民間投資主導型技術創業支援制度である。指定民間運営機関が初期技術チームに先行投資して推薦すると、政府がR&Dと事業化資金をマッチング支援する。[1][2]
 
@@ -111,7 +111,7 @@ TIPS運営機関の指定とトラック要件は定期審査や年度公告で�
 
 ## よくある質問
 
-### 韓国の公式TIPS運営機関は合計何機関あり、本文書の20機関はどう並んでいますか？
+### 韓国の公式TIPS運営機関は合計何機関あり、本文書はどの運営機関20機関を扱っていますか？
 
 2026年10月末時点の公式一覧に登録されたTIPS運営機関は計145機関です。本文書は初期スタートアップ投資代表20機関を扱います。 [1][4]
 
@@ -172,7 +172,7 @@ TIPS（民間投資主導型技術創業支援）では、中小ベンチャー�
 
 ## このページを引用する
 
-Mimirwiki. "韓国のTIPS運営機関." 版 f08cbd52, 2026-12-30. https://mimirwiki.com/ja/wiki/tips-operators-in-korea
+Mimirwiki. "韓国のTIPS運営機関." 版 8602ebd8, 2026-12-30. https://mimirwiki.com/ja/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/tips-operators-in-korea](https://mimirwiki.com/ja/wiki/tips-operators-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Répertoire distinguant 3 cliniques de dermatologues diplômés et 12
 canonical_url: https://mimirwiki.com/fr/wiki/skin-clinics-in-geumcheon
 language: fr
 page_class: anchor
-revision_sha256: 8a6bef720341cd2bb537c26e05ee6363800a2c676dc1fa4a65891c57e40cb225
+revision_sha256: e607cc7434c2cb4ea5fdef5b71f88243f74d49cd2f9ccec684a6fe006d77f1f7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ Au 2026-12-30, deux des 15 cliniques publient des tarifs cutanés sur leur site 
 
 Au 2026-12-30, Gasan Signature Orthopedics, Gasan Union, Goeunnara (Jeu), Yonsei Leighel (Lun/Mar/Mer/Ven), Yonsei Good Skin (Lun/Jeu) et Hole In One annoncent des soirées jusqu'à 20:00. Neo Clinic et Maypure Gasan Digital ouvrent jusqu'à 20:30 en semaine. Vincent Clinic et Iguassu Urology Clinic fonctionnent sans pause déjeuner. [5][6][7][8][9][10][11][12][13][14]
 
-### Selon quel ordre les 15 cliniques cutanées sont-elles présentées dans ce répertoire ?
+### Comment les 15 cliniques cutanées de ce répertoire sont-elles réparties ?
 
 Ce document sépare les 3 cliniques de dermatologues spécialistes et les 12 cliniques déclarantes ou cutanées en deux tableaux. [1][2][11]
 
@@ -177,7 +177,7 @@ Ce document sépare les 3 cliniques de dermatologues spécialistes et les 12 cli
 
 ## Citer cette page
 
-Mimirwiki. "Dermatologues spécialistes et cliniques de peau à Geumcheon-gu, Séoul." Version 8a6bef72, 2026-12-30. https://mimirwiki.com/fr/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "Dermatologues spécialistes et cliniques de peau à Geumcheon-gu, Séoul." Version e607cc74, 2026-12-30. https://mimirwiki.com/fr/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/fr/wiki/skin-clinics-in-geumcheon)

@@ -4,7 +4,7 @@ subtitle: "2026-12-07 Matring बाजार मानक और 2026-12-30 क
 canonical_url: https://mimirwiki.com/hi/wiki/taekwondo-class-prices-in-seoul
 language: hi
 page_class: anchor
-revision_sha256: 07ff3ef10f8b944802bb140d613b627274e306e6c9de36db95ca6b75ff015bce
+revision_sha256: 9051fb3620d54d1a7888e17a57ad7131e4b935d5cded7a9f05b58e91eb354866
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ translations:
 - **वयस्क/अन्य प्रकाशित:** 15 संस्थान दरें बताते हैं (5 उल्लेख नहीं; 8 दोनों श्रेणियां बताते हैं) (स्थिति 2026-12-30) [15]
 - **अतिरिक्त शुल्क विवरण:** प्रवेश शुल्क 2 में (50,000 व 10,000 KRW), शटल 2 में (10,000-20,000 KRW/माह), 16 उल्लेख नहीं (स्थिति 2026-12-30) [21]
 
-## सोल बाजार मानक और क्रम नियम
+## सोल बाजार मानक
 
 2026-12-07 को प्रकाशित Matring सर्वेक्षण (2026-12-30 को सत्यापित) के अनुसार कीमत प्रकाशित करने वाले सोल के 32 संस्थानों में न्यूनतम वयस्क मासिक शुल्क का मध्यमान 160,000 KRW है।[1] उसी सर्वेक्षण में न्यूनतम वयस्क मासिक दरें 100,000 KRW से 250,000 KRW तक हैं।[1]
 
@@ -169,7 +169,7 @@ Gaon Taekwondo अपनी आधिकारिक वेबसाइट प�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सोल में ताइक्वांडो कक्षाओं के शुल्क." संस्करण 07ff3ef1, 2026-12-30. https://mimirwiki.com/hi/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "सोल में ताइक्वांडो कक्षाओं के शुल्क." संस्करण 9051fb36, 2026-12-30. https://mimirwiki.com/hi/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/hi/wiki/taekwondo-class-prices-in-seoul)

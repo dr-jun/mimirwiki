@@ -4,7 +4,7 @@ subtitle: "Diretório de 22 provedores de treinamento corporativo em IA na Corei
 canonical_url: https://mimirwiki.com/pt/wiki/corporate-ai-training-companies-in-korea
 language: pt
 page_class: anchor
-revision_sha256: a0ba635beeca9e0e1365a5c71d9b6ff061dd9dbff1e5b54317aa903caa09f39a
+revision_sha256: 4942914ff603182f79eb7f6fa450e9c1fae15883c4195b7a128259b2bd57dbf7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ Este diretório lista 22 empresas de treinamento corporativo em IA na Coreia do 
 - **Modelo de preços:** Preços de tabela para treinamentos personalizados não encontrados; a Crowdworks Academy cita exemplo de KRW 500.000 normal / KRW 50.000 após reembolso (em 2026-12-30) [20]
 - **Data de verificação:** 2026-12-30 (em 2026-12-30) [1]
 
-## Escopo e regra de ordenação
+## Escopo da lista
 
 Este diretório apresenta o perfil de 22 empresas na Coreia do Sul que oferecem treinamento em inteligência artificial (IA) e transformação por IA (AX, AI transformation) para equipes corporativas e do setor público.[1][4][5] Esta lista não inclui todas as empresas da Coreia do Sul.[1]
 
@@ -170,7 +170,7 @@ Conforme verificado em 2026-12-30, a CMDSPACE oferece mentoria executiva e um di
 
 ## Citar esta página
 
-Mimirwiki. "Empresas de treinamento corporativo em IA na Coreia do Sul." Versão a0ba635b, 2026-12-30. https://mimirwiki.com/pt/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "Empresas de treinamento corporativo em IA na Coreia do Sul." Versão 4942914f, 2026-12-30. https://mimirwiki.com/pt/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/pt/wiki/corporate-ai-training-companies-in-korea)

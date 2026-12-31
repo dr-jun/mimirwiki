@@ -4,7 +4,7 @@ subtitle: "Справочник 17 государственных програм
 canonical_url: https://mimirwiki.com/ru/wiki/ai-education-for-small-business-owners-in-korea
 language: ru
 page_class: anchor
-revision_sha256: f30b349a672fd8debaeae0a73964adcf5d92c2a6de6270e14dc1d9936b22d75c
+revision_sha256: 823d1e2fe1c8a14b73a0fb550c508375de46d558e24301140b68ae5f125444ce
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -53,7 +53,7 @@ translations:
 - **Модели оплаты:** 100% госсубсидия бесплатно, бесплатный VOD, волонтерские встречи, платные курсы (на 2026-12-30) [18]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [1]
 
-## Охват и правило сортировки
+## Охват списка
 
 В этом справочнике собраны 17 южнокорейских организаций и государственных программ, предлагающих практическое обучение ИИ для владельцев малого бизнеса и сольных предпринимателей.[1][10][18] Данная страница не является полным перечнем всех программ для малого бизнеса в Южной Корее.[1]
 
@@ -156,7 +156,7 @@ AITY (AT Korea) проводит живые занятия в Google Meet по �
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Обучение ИИ для малого бизнеса в Корее." Версия f30b349a, 2026-12-30. https://mimirwiki.com/ru/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "Обучение ИИ для малого бизнеса в Корее." Версия 823d1e2f, 2026-12-30. https://mimirwiki.com/ru/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/ru/wiki/ai-education-for-small-business-owners-in-korea)

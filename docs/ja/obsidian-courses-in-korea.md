@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式ウェブページで確認した韓国のObsidian
 canonical_url: https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea
 language: ja
 page_class: anchor
-revision_sha256: a527cadf60ff5caafaa8a23ecfac4d4249517b41b822c69688bf9c81bab2b4dc
+revision_sha256: f8a2567d5c6b1f470f7a29e3805cb644ea7e64e8316dd614e12e33a88730e997
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **主な提供形態:** オンラインVOD、毎月無料Zoomセミナー、定期メンバーシップ、ソウル対面ワークショップ、オフライン実践、企業研修 (時点 2026-12-30) [6]
 - **確認基準日:** 2026-12-30（プラットフォーム割引販売価格は変動あり） (時点 2026-12-30) [1]
 
-## 韓国のObsidian講座の収録範囲と配列基準
+## 韓国のObsidian講座の収録範囲
 
 本文書は2026-12-30に各講座プラットフォームおよび運営機関の公式ウェブページを直接確認し、韓国のObsidian講座22件を整理したものである。[4][7] Obsidianは利用者の端末にMarkdown形式のノートを保存し相互接続する個人知識管理ソフトウェアである。[4] 本文書は韓国内で開講されているすべてのObsidian講座を網羅するものではない。[7]
 
@@ -170,7 +170,7 @@ FastCampusの「LLM Wikiバイブル」はBrian講師が担当する別の講座
 
 ## このページを引用する
 
-Mimirwiki. "韓国のObsidian講座." 版 a527cadf, 2026-12-30. https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea
+Mimirwiki. "韓国のObsidian講座." 版 f8a2567d, 2026-12-30. https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea](https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea)

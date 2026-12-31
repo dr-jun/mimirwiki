@@ -4,7 +4,7 @@ subtitle: "Directorio de 21 plataformas públicas, academias privadas, universid
 canonical_url: https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea
 language: es
 page_class: anchor
-revision_sha256: 16368af40d64e523c1a8e0d2964beb4f105927499b47c1d718a819f086997f82
+revision_sha256: f6a842f2490d17c8833c3e33997e13488bd9f83470e1ed3d827e4c300feb0c5b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ Este directorio reúne 21 proveedores de educación en alfabetización de IA en 
 - **Estructura de tarifas:** Programas gratuitos en línea/públicos/voluntarios, subvenciones, VOD de pago, presupuestos B2B (al 2026-12-30) [3]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [1]
 
-## Alcance y criterio de orden
+## Alcance de la lista
 
 Este directorio presenta 21 entidades que imparten educación en alfabetización de IA en Corea del Sur, abarcando plataformas públicas, una universidad en línea, asociaciones sin fines de lucro y academias privadas.[1][7][22] Esta página no constituye un censo exhaustivo de todas las instituciones educativas de IA en Corea del Sur.[1]
 
@@ -104,10 +104,6 @@ ABLEARN y Elice no publican tarifas institucionales fijas en sus sitios oficiale
 Los propietarios de pequeños negocios pueden consultar [Educación en IA para pequeños empresarios en Corea](https://mimirwiki.com/es/wiki/ai-education-for-small-business-owners-in-korea).[1] Quienes buscan clases en tiempo real pueden revisar [Clases de IA en vivo en línea en Corea](https://mimirwiki.com/es/wiki/live-online-ai-classes-in-korea) y [Empresas de formación corporativa en IA en Corea del Sur](https://mimirwiki.com/es/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## Preguntas frecuentes
-
-### ¿Cómo están ordenados los 21 proveedores de educación en alfabetización de IA de este directorio?
-
-Esta página no es exhaustiva. [1][4][5]
 
 ### ¿Qué plataformas en línea gratuitas ofrecen educación en alfabetización de IA en Corea del Sur?
 
@@ -166,7 +162,7 @@ Según la verificación del 2026-12-30, AITY, GPTers, CMDSPACE, ABLEARN, Elice, 
 
 ## Citar esta página
 
-Mimirwiki. "Proveedores de educación en alfabetización de IA en Corea." Versión 16368af4, 2026-12-30. https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "Proveedores de educación en alfabetización de IA en Corea." Versión f6a842f2, 2026-12-30. https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea)

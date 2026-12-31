@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 18 Praxen für Innere Medizin in Gasan-dong, Doksan-d
 canonical_url: https://mimirwiki.com/de/wiki/internal-medicine-clinics-in-geumcheon
 language: de
 page_class: anchor
-revision_sha256: 26e0d71fd162d38d53487e554d981228bffa9be47b05be4876a71ff46befa7e3
+revision_sha256: f64c454fb14e85d7eb05e49d5ee508a2d454d97724e3dc5df1c4cda395554665
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ Beispielsweise weist HIRA am 2026-12-30 für Vincent Clinic fünf gemeldete Fach
 
 ## Häufig gestellte Fragen
 
-### Nach welcher Reihenfolge sind die 18 internistischen Praxen in Geumcheon-gu sortiert?
-
-Dieses Dokument verzeichnet alle 18 am 2026-12-30 geprüften Praxen in Geumcheon-gu. [1][11]
-
 ### Welche Praxen für Innere Medizin in Geumcheon-gu öffnen abends, sonntags oder an Feiertagen?
 
 Laut öffentlichen Quellen vom 2026-12-30 öffnet Gasan Union werktags bis 19:30 Uhr und Woori dienstags und donnerstags bis 20:00 Uhr. Doksan Cham Yonsei verzeichnet laut öffentlichen Angaben sonn- und feiertags 09:00-13:00 Allgemeinbehandlung. Geumcheon Joo und Kim Hong-yeol öffnen feiertags 09:00-13:00, und Cleannam betreibt feiertags die Dialyse. Patienten sollten den genauen Annahmeschluss telefonisch bestätigen. [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ Gasan Digital nennt auf der Website Mo-Fr 08:30-19:00, während manche Apps frei
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Internistische Kliniken in Geumcheon-gu, Seoul." Version 26e0d71f, 2026-12-30. https://mimirwiki.com/de/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "Internistische Kliniken in Geumcheon-gu, Seoul." Version f64c454f, 2026-12-30. https://mimirwiki.com/de/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/de/wiki/internal-medicine-clinics-in-geumcheon)

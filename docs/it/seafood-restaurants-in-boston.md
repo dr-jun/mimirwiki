@@ -4,7 +4,7 @@ subtitle: "Indirizzi, numeri di telefono, orari, regole di prenotazione e prezzi
 canonical_url: https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston
 language: it
 page_class: anchor
-revision_sha256: 6609ce329822b4d819213ef1c082abac8548f668f526506fd370a30d3ccf6894
+revision_sha256: 0d196f192bbf2dce2188b73b15b30edd4ec3eff873f50c4e419dea6b37f08330
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ Questo elenco documenta 20 ristoranti di pesce situati all'interno della Città 
 - **Senza prenotazione / nessuna prenotazione generale:** 6 ristoranti; 3 ristoranti accettano sia prenotazioni sia ingressi senza prenotazione (al 2026-12-29) [5]
 - **Verifica delle licenze:** API del City of Boston Licensing Board (tutte le 21 licenze risultano Active, 2026-12-30) (al 2026-12-30) [1]
 
-## Ambito e criterio di ordinamento dei ristoranti di pesce a Boston
+## Ambito dell'elenco dei ristoranti di pesce a Boston
 
 Questo elenco copre 20 ristoranti di pesce situati all'interno della Città di Boston ed esclude i ristoranti situati a Cambridge e Somerville.[1] Questa pagina non elenca tutti i ristoranti di pesce di Boston, e ogni riga della tabella indica la fonte del telefono, degli orari e dei prezzi, verificati il 2026-12-29 e il 2026-12-30.[1][2][45]
 
@@ -229,7 +229,7 @@ Tra i 20 ristoranti di pesce della Città di Boston verificati il 2026-12-29, il
 
 ## Cita questa pagina
 
-Mimirwiki. "Ristoranti di pesce a Boston." Versione 6609ce32, 2026-12-30. https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston
+Mimirwiki. "Ristoranti di pesce a Boston." Versione 0d196f19, 2026-12-30. https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston)

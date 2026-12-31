@@ -4,7 +4,7 @@ subtitle: "Overview of South Korea's 145 official TIPS operators (late October 2
 canonical_url: https://mimirwiki.com/wiki/tips-operators-in-korea
 language: en
 page_class: anchor
-revision_sha256: 4df1dc7a8a1f1a29d47abdd514fd4ac1b9ed547c3ff3777971b674e974039440
+revision_sha256: aab1d4a75a03e6c7de23c83ba488953377d3ce75f5b91ab4c4e39370a6abed12
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ This directory explains South Korea's 145 official TIPS (Tech Incubator Program 
 - **2026 general R&D cap:** Up to 800M KRW over 2 years (+ up to 300M KRW non-R&D) (as of 2026-12-30) [2]
 - **Verification date:** 2026-12-30 (operator directory as of late October 2026) (as of 2026-12-30) [1]
 
-## TIPS program structure and operator ordering rule
+## TIPS program structure and operators
 
 TIPS (Tech Incubator Program for Startups) is a South Korean Ministry of SMEs and Startups program. Designated private operators invest first in early tech startups and recommend them for matched government R&D and commercialization funding.[1][2]
 
@@ -111,7 +111,7 @@ Operator designations and track rules are updated through periodic government re
 
 ## Frequently asked questions
 
-### How many official TIPS operators exist in South Korea, and how are the 20 listed operators ordered?
+### How many official TIPS operators exist in South Korea, and which 20 operators does this directory profile?
 
 South Korea has 145 official TIPS operators as of late October 2026. This directory profiles 20 early-stage investor operators. [1][4]
 
@@ -172,7 +172,7 @@ Beyond startup accelerators, the 145 official TIPS operators include early-stage
 
 ## Cite this page
 
-Mimirwiki. "TIPS operators in South Korea." Version 4df1dc7a, 2026-12-30. https://mimirwiki.com/wiki/tips-operators-in-korea
+Mimirwiki. "TIPS operators in South Korea." Version aab1d4a7, 2026-12-30. https://mimirwiki.com/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/tips-operators-in-korea](https://mimirwiki.com/wiki/tips-operators-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Directory separating 3 board-certified dermatology clinics from 12 cl
 canonical_url: https://mimirwiki.com/wiki/skin-clinics-in-geumcheon
 language: en
 page_class: anchor
-revision_sha256: 1364d45d2cde31e150b14c65b1bc2d1ed52eb39092b6ea3f09d3785ab68075d7
+revision_sha256: 0ceb815fb80ce3e06a60404700e7a6461749c8ac7ff635598012d97e792aee62
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ As checked on 2026-12-30, two of the 15 clinics publish skin procedure fees on o
 
 As checked on 2026-12-30, Gasan Signature Orthopedics, Gasan Union, Goeunnara (Thu), Yonsei Leighel (Mon/Tue/Wed/Fri), Yonsei Good Skin (Mon/Thu), and Hole In One list evening hours until 20:00. Neo Clinic and Maypure Gasan Digital list weekday evening hours until 20:30. Clinics stating no lunch break are Vincent Clinic (weekdays 09:00-18:30, Sat 09:00-13:00) and Iguassu Urology Clinic (weekdays 09:00-19:00, Sat 09:00-14:00). [5][6][7][8][9][10][11][12][13][14]
 
-### How are the 15 skin care clinics ordered in this directory?
+### How are the 15 skin care clinics grouped in this directory?
 
 This document places the three board-certified dermatology clinics and 12 declaring or skin clinics into two separate tables. [1][2][11]
 
@@ -177,7 +177,7 @@ This document places the three board-certified dermatology clinics and 12 declar
 
 ## Cite this page
 
-Mimirwiki. "Dermatology specialists and skin clinics in Geumcheon-gu, Seoul." Version 1364d45d, 2026-12-30. https://mimirwiki.com/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "Dermatology specialists and skin clinics in Geumcheon-gu, Seoul." Version 0ceb815f, 2026-12-30. https://mimirwiki.com/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/wiki/skin-clinics-in-geumcheon)

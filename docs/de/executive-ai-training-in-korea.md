@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 18 Anbietern für KI-Führungskräftetraining in Süd
 canonical_url: https://mimirwiki.com/de/wiki/executive-ai-training-in-korea
 language: de
 page_class: anchor
-revision_sha256: 8341fb34fe9b5dfdd73d712f8142746057a567d70da3d9bca8ade2c102d5bad4
+revision_sha256: 7d31ac94a8cf21b5a221e4539926e305bcff32054f817f575fca8ee0ba946b4f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ KI-Weiterbildung für Führungskräfte in Südkorea umfasst Einzelcoaching für 
 - **Standortverteilung:** Seoul (10 Büros und 1 Kursort), Gyeonggi (3), Gimhae und Busan (1), nicht angegeben (3) (Stand 2026-12-30) [15]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [1]
 
-## Umfang und Sortierung des Verzeichnisses für KI-Führungskräftetraining in Korea
+## Umfang des Verzeichnisses für KI-Führungskräftetraining in Korea
 
 Dieses Verzeichnis dokumentiert 18 Anbieter von KI-Weiterbildung für Führungskräfte in Südkorea, geprüft am 2026-12-30 anhand offizieller Websites und Kursseiten.[1][2] Dieses Verzeichnis erfasst nicht jedes Weiterbildungsunternehmen in Südkorea.[1]
 
@@ -161,7 +161,7 @@ Vier der 18 Anbieter geben Stand 2026-12-30 offizielle Geschäftsadressen außer
 
 ## Diese Seite zitieren
 
-Mimirwiki. "KI-Weiterbildung für Führungskräfte in Südkorea." Version 8341fb34, 2026-12-30. https://mimirwiki.com/de/wiki/executive-ai-training-in-korea
+Mimirwiki. "KI-Weiterbildung für Führungskräfte in Südkorea." Version 7d31ac94, 2026-12-30. https://mimirwiki.com/de/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/executive-ai-training-in-korea](https://mimirwiki.com/de/wiki/executive-ai-training-in-korea)

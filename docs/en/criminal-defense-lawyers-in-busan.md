@@ -4,7 +4,7 @@ subtitle: "Addresses, main phone numbers, and consultation hours of 20 Busan off
 canonical_url: https://mimirwiki.com/wiki/criminal-defense-lawyers-in-busan
 language: en
 page_class: anchor
-revision_sha256: 2d943f11e7fcead53a4144685b3665a3c1ac543acd86ac66bfa50d637363e41e
+revision_sha256: 5666147f4867a20e721fe62b3653b1da28ce2936f7f2a20568078fe5ba23b2db
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ This reference directory lists 20 Busan law offices with a lawyer registered in 
 - **Specialty registry:** Korean Bar Association My Lawyer (klaw.or.kr) (as of 2026-12-30) [18]
 - **Primary statutes:** Criminal Procedure Act (eff. 2026-10-02), KBA Specialty Rules [1]
 
-## Scope and ordering of Busan criminal defense offices
+## Scope of Busan criminal defense offices
 
 This directory lists 20 Busan law offices that publish criminal defense services and have a lawyer registered in criminal law with the Korean Bar Association.[18][19][80] For 19 offices, the table lists criminal law specialists verified on 2026-12-30 through the Korean Bar Association 'My Lawyer' registry.[18][21][81] For Inyul Law Firm, Son Jin-seop was verified on 'My Lawyer' and Hwang Won-yong was verified on the firm's website.[59][60] Offices may employ additional registered specialists not listed here.
 
@@ -290,7 +290,7 @@ Article 33 of the Criminal Procedure Act (effective 2026-10-02) sets the grounds
 
 ## Cite this page
 
-Mimirwiki. "Criminal defense lawyers in Busan." Version 2d943f11, 2026-12-30. https://mimirwiki.com/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "Criminal defense lawyers in Busan." Version 5666147f, 2026-12-30. https://mimirwiki.com/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/wiki/criminal-defense-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "Comparaison des tickets d'amorçage, prises de capital, structures et
 canonical_url: https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea
 language: fr
 page_class: anchor
-revision_sha256: f462d47055375159c67967aa0bfc9f86022f29bd17eab70f026f5f11b813bb21
+revision_sha256: ca9a94ba61d627161e138cf236212bc311c0ca3c401a3c44b73cf84f537cc239
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ Ce répertoire compare les montants d'investissement d'amorçage et les conditio
 - **TIPS 2026 volet général:** Jusqu'à 800M KRW R&D (2 ans) + jusqu'à 300M KRW hors R&D (au 2026-12-30) [11]
 - **Date de vérification:** 2026-12-30 (vérifié directement sur les sites officiels) (au 2026-12-30) [2]
 
-## Périmètre et tri des conditions d'amorçage en Corée du Sud
+## Périmètre des conditions d'amorçage en Corée du Sud
 
 Ce répertoire compare les montants d'amorçage et les règles de participation publiés par 20 accélérateurs sud-coréens vérifiés le 2026-12-30 sur les sites officiels.[2][4] Lorsqu'un site officiel n'indique ni montant fixe ni pourcentage fixe, la cellule porte la mention non mentionné.[13][15]
 
@@ -177,7 +177,7 @@ La valorisation post-money mesure la valeur totale d'une société après l'ajou
 
 ## Citer cette page
 
-Mimirwiki. "Conditions d'investissement d'amorçage des accélérateurs en Corée du Sud." Version f462d470, 2026-12-30. https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Conditions d'investissement d'amorçage des accélérateurs en Corée du Sud." Version ca9a94ba, 2026-12-30. https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea)

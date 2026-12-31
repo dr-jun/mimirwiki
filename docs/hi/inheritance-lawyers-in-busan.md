@@ -4,7 +4,7 @@ subtitle: "बुसान के 18 उत्तराधिकार विध
 canonical_url: https://mimirwiki.com/hi/wiki/inheritance-lawyers-in-busan
 language: hi
 page_class: anchor
-revision_sha256: 49ff8a88599f60134fd732e597abbbb024f073fee6fc91889a731ecca1a53250
+revision_sha256: 9390debef3ce385d28aabc10b0d32bae547b3cdc37762a6064aef180c7e405ee
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ translations:
 - **संवैधानिक न्यायालय निर्णय:** मामला 2020Heonga4 (2024-04-25) [3]
 - **पंजीकरण व अनुशासन जांच:** कोरियाई बार एसोसिएशन (koreanbar.or.kr) [6]
 
-## समावेश मानदंड और क्रम नीति
+## समावेश मानदंड
 
 इस निर्देशिका में बुसान के 18 विधि कार्यालय शामिल हैं जिनकी आधिकारिक वेबसाइटों ने 2026-12-30 को उत्तराधिकार सेवाएं दर्शाई थीं।[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] यह तालिका प्रत्येक कार्यालय का पता, मुख्य फ़ोन, वकील, कोरियाई बार एसोसिएशन विशेषज्ञता पंजीकरण, उत्तराधिकार कार्य, परामर्श शुल्क और समय दर्ज करती है। जिन वेबसाइटों पर शुल्क या समय नहीं है, वहां तालिका उल्लेख नहीं लिखती है।
 
@@ -206,7 +206,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बुसान में उत्तराधिकार कानून के वकील." संस्करण 49ff8a88, 2026-12-30. https://mimirwiki.com/hi/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "बुसान में उत्तराधिकार कानून के वकील." संस्करण 9390debe, 2026-12-30. https://mimirwiki.com/hi/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/hi/wiki/inheritance-lawyers-in-busan)

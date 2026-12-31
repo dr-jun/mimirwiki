@@ -4,7 +4,7 @@ subtitle: "釜山地域の不貞慰謝料訴訟を取り扱う法律事務所18�
 canonical_url: https://mimirwiki.com/ja/wiki/infidelity-lawsuit-lawyers-in-busan
 language: ja
 page_class: anchor
-revision_sha256: 28a95d7b2503cd0aa8031dbb3ceda5516fc065ac3ae120f61f836524051123b6
+revision_sha256: 6e2b31b263cb5d97aa4d0c7e26b63daa147503a3a6b0b673cc553eec773bc794
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ translations:
 - **主要大法院判例:** 2011므2997（全員合議体）、2021다253154・253161、2025므10716 [4]
 - **登録・懲戒照会:** 大韓弁護士協会（koreanbar.or.kr） [9]
 
-## 掲載基準と配列方針
+## 掲載基準と方針
 
 本稿は、2026年12月30日に公式ウェブサイトで不貞慰謝料訴訟業務を確認した釜山地域の法律事務所18か所を掲載する。[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] 本稿は各事務所の所在地、代表電話、担当弁護士、大韓弁護士協会登録専門分野、公開業務、相談料、営業時間と相談方式を整理する。公式サイトに相談料や営業時間の記載がない項目は、本稿の表で未記載と表記する。
 
@@ -216,7 +216,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "釜山の不貞慰謝料請求訴訟の弁護士." 版 28a95d7b, 2026-12-30. https://mimirwiki.com/ja/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "釜山の不貞慰謝料請求訴訟の弁護士." 版 6e2b31b2, 2026-12-30. https://mimirwiki.com/ja/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/ja/wiki/infidelity-lawsuit-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "دليل يضم 15 وكالة ووسيطاً وشركة تأمين و
 canonical_url: https://mimirwiki.com/ar/wiki/marine-cargo-insurance-in-korea
 language: ar
 page_class: anchor
-revision_sha256: fa44ec2198ad5d0dd6f4564126d539034406609ad9bd3832d39dd9b95d723b79
+revision_sha256: 37423ace66df011c038e98407e414b24c8511ff633599d655acfd0d270dbba69
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -53,7 +53,7 @@ translations:
 - **سجل التحقق الرسمي:** الوسطاء: سجل FSS؛ الوكالات: KNIA أو KLIA؛ المخططون وإفصاحات الوكالات المؤسسية: e-Clean Insurance Service (بتاريخ 2026-12-30) [13]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [3]
 
-## نطاق الدليل وقاعدة الترتيب
+## نطاق الدليل
 
 يستعرض هذا الدليل 14 مزوداً في كوريا الجنوبية يتعاملون مع تأمين شحن الاستيراد والتصدير إلى جانب مؤسسة كوريا لتأمين التجارة (K-SURE) لتوضيح الفرق الوظيفي.[2][3][6] هذه الصفحة ليست مسحاً شاملاً لكل شركات ووسطاء الشحن في كوريا الجنوبية.[1]
 
@@ -104,10 +104,6 @@ translations:
 يعرض دليل [شركات استشارات تأمين الشركات في كوريا](https://mimirwiki.com/ar/wiki/corporate-insurance-consultants-in-korea) وكالات ووسطاء التأمين التجاري الأوسع.[3] ويعرض دليل [تأمين حريق المصانع في كوريا](https://mimirwiki.com/ar/wiki/factory-fire-insurance-in-korea) تغطية المنشآت الصناعية والقواعد القانونية.[3]
 
 ## الأسئلة الشائعة
-
-### كيف يتم ترتيب جهات تأمين الشحن البحري الـ15 في هذا الدليل؟
-
-هذه الصفحة ليست مسحاً شاملاً. [1][3][6]
 
 ### هل توفر مؤسسة كوريا لتأمين التجارة (K-SURE) تأمين تلف البضائع أثناء الشحن؟
 
@@ -172,7 +168,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تأمين الشحن البحري في كوريا." الإصدار fa44ec21, 2026-12-30. https://mimirwiki.com/ar/wiki/marine-cargo-insurance-in-korea
+Mimirwiki. "تأمين الشحن البحري في كوريا." الإصدار 37423ace, 2026-12-30. https://mimirwiki.com/ar/wiki/marine-cargo-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/marine-cargo-insurance-in-korea](https://mimirwiki.com/ar/wiki/marine-cargo-insurance-in-korea)

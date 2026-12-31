@@ -4,7 +4,7 @@ subtitle: "皮膚科専門医クリニック3院と皮膚科標榜・皮膚ク�
 canonical_url: https://mimirwiki.com/ja/wiki/skin-clinics-in-geumcheon
 language: ja
 page_class: anchor
-revision_sha256: 6c8e7dcd87fc87821d959f0a1a9558e0ad152de1f0c3a2c0ae94cf93516e2f96
+revision_sha256: c14b98b3f824511d583fe82054301a1e427a21185a95b032992db8212a1f2fbe
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ Vincent Clinic（禿山洞、02-898-9121）は皮膚科専門医クリニック�
 
 2026年12月30日の確認時点で、Gasan Signature Orthopedics、Gasan Union、Goeunnara（木曜）、Yonsei Leighel（月・火・水・金）、Yonsei Good Skin（月・木）、Hole In Oneが20:00までの夜間診療を案内しており、Neo ClinicとMaypure Gasan Digitalが平日20:30までの夜間診療を案内している。昼休みなしを明記しているのは、Vincent Clinic（平日 09:00-18:30、土曜 09:00-13:00）とIguassu Urology Clinic（平日 09:00-19:00、土曜 09:00-14:00）である。 [5][6][7][8][9][10][11][12][13][14]
 
-### 本ディレクトリの15院はどのような順序で並んでいますか？
+### 本ディレクトリの15院は、どのように区分して収録されていますか？
 
 本資料では、皮膚科専門医クリニック3院と、皮膚科標榜または皮膚クリニック運営の12院を2つの別々の表に分けて収録している。 [1][2][11]
 
@@ -177,7 +177,7 @@ Vincent Clinic（禿山洞、02-898-9121）は皮膚科専門医クリニック�
 
 ## このページを引用する
 
-Mimirwiki. "ソウル特別市衿川区の皮膚科専門医および皮膚クリニック." 版 6c8e7dcd, 2026-12-30. https://mimirwiki.com/ja/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "ソウル特別市衿川区の皮膚科専門医および皮膚クリニック." 版 c14b98b3, 2026-12-30. https://mimirwiki.com/ja/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/ja/wiki/skin-clinics-in-geumcheon)

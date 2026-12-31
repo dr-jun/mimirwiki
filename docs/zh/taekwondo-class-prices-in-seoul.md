@@ -4,7 +4,7 @@ subtitle: "2026-12-07 Matring市场调查基准及2026-12-30核实的首尔14个
 canonical_url: https://mimirwiki.com/zh/wiki/taekwondo-class-prices-in-seoul
 language: zh
 page_class: anchor
-revision_sha256: 0c6e39414c0f8a8f7dbecb089d9f7ec6cb74ac0cf1230ced3c86e6164c69fe0c
+revision_sha256: 71ff9142ab3ea59dce66337896b42c99fc156ea5322b6f6f90ee42fdac09936e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ translations:
 - **成人与其他班公开:** 15家公开（5家未标明；8家同时公开儿童与成人价格） (截至 2026-12-30) [15]
 - **额外费用公开:** 入会费2家（50,000与10,000韩元），班车费2家（月10,000至20,000韩元），16家未标明 (截至 2026-12-30) [21]
 
-## 首尔公开学费市场基准与排序原则
+## 首尔公开学费市场基准
 
 根据Matring在2026-12-07发布的首尔跆拳道馆调查（2026-12-30核实），公开价格的32家首尔道馆成人最低月费中位数为160,000韩元。[1] 同一调查中，成人最低月费整体区间为100,000至250,000韩元。[1]
 
@@ -169,7 +169,7 @@ Gaon 跆拳道馆在官网公开3个月430,000至550,000韩元与6个月860,000�
 
 ## 引用本页
 
-Mimirwiki. "首尔跆拳道馆的学费." 版本 0c6e3941, 2026-12-30. https://mimirwiki.com/zh/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "首尔跆拳道馆的学费." 版本 71ff9142, 2026-12-30. https://mimirwiki.com/zh/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/zh/wiki/taekwondo-class-prices-in-seoul)

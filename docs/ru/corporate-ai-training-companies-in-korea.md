@@ -4,7 +4,7 @@ subtitle: "Справочник 22 провайдеров корпоративн
 canonical_url: https://mimirwiki.com/ru/wiki/corporate-ai-training-companies-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 272a85e4fe767e9d01569bee646cda8803c334f58b435da50a0d11c1be255c3f
+revision_sha256: fd255b0f2bbce57034bbe971ba6aba7f93580ee4f565185b94df22935d85e16d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ translations:
 - **Ценовая модель:** Прейскуранты на индивидуальное обучение не найдены; Crowdworks Academy приводит пример: 500 000 KRW стандартно / 50 000 KRW после компенсации (на 2026-12-30) [20]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [1]
 
-## Охват и правило сортировки
+## Охват списка
 
 В этом справочнике представлены 22 компании в Южной Корее, проводящие обучение по искусственному интеллекту (AI) и ИИ-трансформации (AI transformation, AX) для сотрудников корпоративного и государственного секторов.[1][4][5] Список не включает все компании Южной Кореи.[1]
 
@@ -170,7 +170,7 @@ GPTers под управлением Geniepy Inc. проводит практи�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Компании корпоративного обучения ИИ в Южной Корее." Версия 272a85e4, 2026-12-30. https://mimirwiki.com/ru/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "Компании корпоративного обучения ИИ в Южной Корее." Версия fd255b0f, 2026-12-30. https://mimirwiki.com/ru/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/ru/wiki/corporate-ai-training-companies-in-korea)

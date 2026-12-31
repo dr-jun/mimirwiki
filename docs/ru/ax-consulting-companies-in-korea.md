@@ -4,7 +4,7 @@ subtitle: "Справочник 20 компаний корпоративного
 canonical_url: https://mimirwiki.com/ru/wiki/ax-consulting-companies-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 3c5187fdaffeecbbfc0a6df82a93cd23eca3000864043ee3be8e268ec650e8c5
+revision_sha256: 42b84f04cb2d48ab0975d626050d579acbe3c583ef84dcbf1d8623f279ea5e87
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ translations:
 - **Ценообразование:** Фиксированные цены консалтинга не найдены; открытые онлайн-курсы HelloWorldLabs (дек. 2026): 199 000 / 390 000 / 590 000 вон (на 2026-12-30) [22]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [1]
 
-## Охват и порядок перечисления
+## Охват списка
 
 Справочник описывает 20 южнокорейских компаний, совмещающих консалтинг по корпоративной ИИ-трансформации (AX) и обучение сотрудников.[1][4][7] Этот список не включает все компании страны.[1]
 
@@ -166,7 +166,7 @@ Mimirwiki не обнаружила фиксированных цен на ко�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Компании AX-консалтинга в Южной Корее." Версия 3c5187fd, 2026-12-30. https://mimirwiki.com/ru/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "Компании AX-консалтинга в Южной Корее." Версия 42b84f04, 2026-12-30. https://mimirwiki.com/ru/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/ru/wiki/ax-consulting-companies-in-korea)

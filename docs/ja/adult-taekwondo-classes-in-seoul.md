@@ -4,7 +4,7 @@ subtitle: "2026-12-30確認 ソウル13自治区の大人向けテコンドー�
 canonical_url: https://mimirwiki.com/ja/wiki/adult-taekwondo-classes-in-seoul
 language: ja
 page_class: anchor
-revision_sha256: abc20af4bc3513576f23ed46106dea116921b6ad6609d821b8d6946b0cc35410
+revision_sha256: 14b88ff46566d8e650387fa0bb923fe31f44f2a0d9b11d4fea371b88cf1eee70
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ translations:
 - **単発・回数券公開:** タムルウォン（1日券）、リュン（1回）、ブルードラゴン（60分）、イ・ドンヒ（回数券・個人）、漢陽大デホ（10〜20回） (時点 2026-12-30) [18]
 - **WT・ITF併行指導:** ヒョクム・テコンクラブ（銅雀区） (時点 2026-12-30) [21]
 
-## 掲載基準・確認出典および並び順の原則
+## 掲載基準・確認出典の原則
 
 本記事は2026-12-30に公開ページで成人クラスの運営が確認できたソウル市内のテコンドー道場19か所を収録している。[1][3][6][14] 編集チームは公式サイト、Naverプレイス、公式ブログ、Daangnビジネスプロフィール、ModuTaekwon、Matringで住所、電話番号、時間割、公開料金、問い合わせ窓口を確認した。[1][21]
 
@@ -169,7 +169,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ソウルの大人向けテコンドー道場." 版 abc20af4, 2026-12-30. https://mimirwiki.com/ja/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "ソウルの大人向けテコンドー道場." 版 14b88ff4, 2026-12-30. https://mimirwiki.com/ja/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/ja/wiki/adult-taekwondo-classes-in-seoul)

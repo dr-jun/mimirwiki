@@ -4,7 +4,7 @@ subtitle: "2026-12-30 通过官方网页核实的韩国 18 家运营方与 22 �
 canonical_url: https://mimirwiki.com/zh/wiki/obsidian-courses-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 24a9b8fdd48d403027757a3e27850332608a30f116ffd912d7718a53232c86b8
+revision_sha256: c6894546c8ce3f51e424a68d6f20845958a67bb6556f98880b798cc346dc58f7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **主要授课形式:** 线上 VOD、每月免费 Zoom 研讨会、定期会员、首尔线下工作坊、线下实战课、企业内训 (截至 2026-12-30) [6]
 - **核实基准日:** 2026-12-30（平台折扣售价可能变动） (截至 2026-12-30) [1]
 
-## 韩国 Obsidian 课程目录的范围与排序规则
+## 韩国 Obsidian 课程目录的范围
 
 本目录基于 2026-12-30 直接访问各课程平台与运营机构官方网页的结果，汇总了韩国 22 门 Obsidian 课程。[4][7] Obsidian 是一款在本地保存并关联纯文本 Markdown 笔记的个人知识管理软件。[4] 本目录并不涵盖韩国市场开设的全部 Obsidian 课程。[7]
 
@@ -170,7 +170,7 @@ FastCampus 的《LLM Wiki 圣经》由 Brian 讲师主讲，不属于 CMDSPACE �
 
 ## 引用本页
 
-Mimirwiki. "韩国的 Obsidian 课程." 版本 24a9b8fd, 2026-12-30. https://mimirwiki.com/zh/wiki/obsidian-courses-in-korea
+Mimirwiki. "韩国的 Obsidian 课程." 版本 c6894546, 2026-12-30. https://mimirwiki.com/zh/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/obsidian-courses-in-korea](https://mimirwiki.com/zh/wiki/obsidian-courses-in-korea)

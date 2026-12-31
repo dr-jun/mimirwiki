@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 웹페이지로 확인한 한국 옵시디언 강�
 canonical_url: https://mimirwiki.com/ko/wiki/obsidian-courses-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 344995e5ccdf631688b8df2c710e52422415a522a65701551fcd849d625d1cbb
+revision_sha256: 93d0a50cbcef6a2a517f4c189cda03ebe1b8a3f52d360095821e0daad2d96b94
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -53,7 +53,7 @@ translations:
 - **주요 교육 형태:** 온라인 VOD, 매달 무료 Zoom 세미나, 정기 멤버십, 서울 대면 워크숍, 오프라인 실전, 기업 출강 (기준 2026-12-30) [6]
 - **자료 확인 기준일:** 2026-12-30 (플랫폼 할인 판매가는 변동 가능) (기준 2026-12-30) [1]
 
-## 한국의 옵시디언 강의 수록 범위와 정렬 기준
+## 한국의 옵시디언 강의 수록 범위
 
 이 문서는 2026-12-30에 각 강의 플랫폼과 운영 기관의 공식 웹페이지를 확인해 한국 옵시디언 강의 22개를 정리한다.[4][7] 옵시디언(Obsidian)은 사용자의 기기에 마크다운(Markdown) 문서를 저장하고 연결하는 지식관리 소프트웨어다.[4] 이 목록은 국내에서 개설된 모든 옵시디언 강좌를 빠짐없이 담지는 않는다.[7]
 
@@ -170,7 +170,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 옵시디언 강의." 버전 344995e5, 2026-12-30. https://mimirwiki.com/ko/wiki/obsidian-courses-in-korea
+Mimirwiki. "한국의 옵시디언 강의." 버전 93d0a50c, 2026-12-30. https://mimirwiki.com/ko/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/obsidian-courses-in-korea](https://mimirwiki.com/ko/wiki/obsidian-courses-in-korea)

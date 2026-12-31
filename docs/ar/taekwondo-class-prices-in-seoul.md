@@ -4,7 +4,7 @@ subtitle: "معيار السوق من Matring بتاريخ 2026-12-07 والرس
 canonical_url: https://mimirwiki.com/ar/wiki/taekwondo-class-prices-in-seoul
 language: ar
 page_class: anchor
-revision_sha256: bf14fb82d27ffcee11f5da882f19410c213986c6d9c3e56122e7ab7831917e0d
+revision_sha256: 4b23adf6dd04bd0099ef505f80bf1989713419f6cd695f55668779566848328b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ translations:
 - **رسوم البالغين/الأخرى:** 15 مدرسة تنشر الرسوم (5 غير مذكور؛ 8 مدارس تنشر أسعار الأطفال والبالغين معاً) (بتاريخ 2026-12-30) [15]
 - **الإفصاح عن الرسوم الإضافية:** تسجيل في 2 (50,000 و10,000 KRW)، حافلة في 2 (10,000-20,000 KRW/شهر)، 16 غير مذكور (بتاريخ 2026-12-30) [21]
 
-## معيار السوق في سيول وقاعدة الترتيب
+## معيار الرسوم المعلنة في سيول
 
 يشير مسح Matring المنشور في 2026-12-07 (جرى التحقق منه في 2026-12-30) إلى أن وسيط أدنى اشتراك شهري للبالغين يبلغ 160,000 KRW عبر 32 مدرسة تايكوندو في سيول تنشر أسعارها.[1] وتتراوح أدنى الرسوم الشهرية للبالغين في ذلك المسح بين 100,000 KRW و250,000 KRW.[1]
 
@@ -169,7 +169,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "أسعار دروس التايكوندو في سيول." الإصدار bf14fb82, 2026-12-30. https://mimirwiki.com/ar/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "أسعار دروس التايكوندو في سيول." الإصدار 4b23adf6, 2026-12-30. https://mimirwiki.com/ar/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/ar/wiki/taekwondo-class-prices-in-seoul)

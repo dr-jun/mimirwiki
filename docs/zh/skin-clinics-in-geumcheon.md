@@ -4,7 +4,7 @@ subtitle: "将3家认证皮肤科专科诊所与12家登记皮肤科或运营皮
 canonical_url: https://mimirwiki.com/zh/wiki/skin-clinics-in-geumcheon
 language: zh
 page_class: anchor
-revision_sha256: ce13a532ce438a5753abae801a3dbde308d8be0417fb4e079647d1e69e3730df
+revision_sha256: c9d085b75c4b20a0c39314535d6fb69a3101248aa1412d1814b4031535540b09
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ Vincent Clinic（秃山洞，02-898-9121）并非认证皮肤科专科诊所（'
 
 经2026-12-30核查，Gasan Signature Orthopedics、Gasan Union、Goeunnara（周四）、Yonsei Leighel（周一/周二/周三/周五）、Yonsei Good Skin（周一/周四）及Hole In One标明夜间门诊至20:00。Neo Clinic与Maypure Gasan Digital标明工作日夜间门诊至20:30。注明无午休的诊所为Vincent Clinic（工作日 09:00-18:30，周六 09:00-13:00）和Iguassu Urology Clinic（工作日 09:00-19:00，周六 09:00-14:00）。 [5][6][7][8][9][10][11][12][13][14]
 
-### 本名录中的15家皮肤护理诊所是如何排序的？
+### 本名录中的15家皮肤护理诊所是如何分类收录的？
 
 本文档将3家认证皮肤科专科诊所与12家登记皮肤科或运营皮肤门诊的诊所分别列入两张独立表格。 [1][2][11]
 
@@ -177,7 +177,7 @@ Vincent Clinic（秃山洞，02-898-9121）并非认证皮肤科专科诊所（'
 
 ## 引用本页
 
-Mimirwiki. "首尔衿川区皮肤科专科诊所与皮肤诊所." 版本 ce13a532, 2026-12-30. https://mimirwiki.com/zh/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "首尔衿川区皮肤科专科诊所与皮肤诊所." 版本 c9d085b7, 2026-12-30. https://mimirwiki.com/zh/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/zh/wiki/skin-clinics-in-geumcheon)

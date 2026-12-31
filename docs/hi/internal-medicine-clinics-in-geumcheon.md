@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित गासन-डोंग,
 canonical_url: https://mimirwiki.com/hi/wiki/internal-medicine-clinics-in-geumcheon
 language: hi
 page_class: anchor
-revision_sha256: 097ea4fa7f171519d304e2bd1217b2ae48d3703f0866b9295313ac5afcf6bacd
+revision_sha256: a217f42fb8527ed69ddf951aee7ef17043cae7eca9e7f3770eeb69ca9d93e718
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -115,10 +115,6 @@ translations:
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-### इस निर्देशिका में ग्यूमचोन-गु के 18 आंतरिक चिकित्सा क्लिनिक किस क्रम में रखे गए हैं?
-
-यह दस्तावेज 2026-12-30 को सत्यापित सभी 18 ग्यूमचोन-गु क्लिनिकों को सूचीबद्ध करता है। [1][11]
-
 ### ग्यूमचोन-गु में कौन से आंतरिक चिकित्सा क्लिनिक शाम, रविवार या अवकाश में खुलते हैं?
 
 2026-12-30 के सार्वजनिक स्रोतों के अनुसार Gasan Union कार्यदिवस 19:30 तक और Woori मंगलवार व गुरुवार 20:00 तक खुलता है। Doksan Cham Yonsei रविवार और अवकाश में 09:00-13:00 सामान्य सेवा देता है। Geumcheon Joo और Kim Hong-yeol अवकाश में 09:00-13:00 खुलते हैं, तथा Cleannam अवकाश में भी डायलिसिस चलाता है। [1][4][6][7][10][13]
@@ -169,7 +165,7 @@ Gasan Digital वेबसाइट पर सोम-शुक्र 08:30-19:00
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ग्यूमचोन-गु, सियोल में आंतरिक चिकित्सा क्लिनिक." संस्करण 097ea4fa, 2026-12-30. https://mimirwiki.com/hi/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "ग्यूमचोन-गु, सियोल में आंतरिक चिकित्सा क्लिनिक." संस्करण a217f42f, 2026-12-30. https://mimirwiki.com/hi/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/hi/wiki/internal-medicine-clinics-in-geumcheon)

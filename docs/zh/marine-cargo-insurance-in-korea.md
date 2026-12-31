@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的韩国15家进出口海运货运保险咨询、承
 canonical_url: https://mimirwiki.com/zh/wiki/marine-cargo-insurance-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 7951455579783c5a62df405a1d65eab86696817333ddd77f6a0ba8654b7a4a52
+revision_sha256: 82572385ccf3ac306e2072545b0e582655dbd7ad9f591bedc7f4173ed54d3357
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -53,7 +53,7 @@ translations:
 - **官方注册查询:** 经纪人：金融监督院登记查询；代理机构：损害或生命保险协会官网；规划师及法人代理公示：e-Clean Insurance Service (截至 2026-12-30) [13]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [3]
 
-## 收录范围与排序规则
+## 收录范围
 
 本名录梳理了韩国14家办理进出口海运货运保险的机构，并列出韩国贸易保险公社(K-SURE)以区分职能。[2][3][6] 本页面并非对韩国所有货运保险公司或中介机构的全面普查。[1]
 
@@ -104,10 +104,6 @@ Mimirwiki于2026-12-30在各官网、公示PDF和公共机构页面核实了15�
 更广泛的企业保险代理与经纪机构见[韩国的企业保险咨询公司](https://mimirwiki.com/zh/wiki/corporate-insurance-consultants-in-korea)。[3] 工业厂房火灾保险与强制规定见[韩国工厂火灾保险](https://mimirwiki.com/zh/wiki/factory-fire-insurance-in-korea)。[3]
 
 ## 常见问题
-
-### 本名录中的15家海运货运保险相关机构按什么顺序排列？
-
-本页面并非全面普查。 [1][3][6]
 
 ### 韩国贸易保险公社(K-SURE)承保运输途中的物理货损货运险吗？
 
@@ -172,7 +168,7 @@ Hana General Insurance E2L Agency(`hanacargo`)等官方指南列明需准备营�
 
 ## 引用本页
 
-Mimirwiki. "韩国海运货运保险." 版本 79514555, 2026-12-30. https://mimirwiki.com/zh/wiki/marine-cargo-insurance-in-korea
+Mimirwiki. "韩国海运货运保险." 版本 82572385, 2026-12-30. https://mimirwiki.com/zh/wiki/marine-cargo-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/marine-cargo-insurance-in-korea](https://mimirwiki.com/zh/wiki/marine-cargo-insurance-in-korea)

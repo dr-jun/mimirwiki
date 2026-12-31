@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的韩国首尔13个自治区19家成人跆拳道馆�
 canonical_url: https://mimirwiki.com/zh/wiki/adult-taekwondo-classes-in-seoul
 language: zh
 page_class: anchor
-revision_sha256: 55503b7bf2a9c50a5faa35546e792075c7ba4949bb68bf3a930196bcbb04348a
+revision_sha256: 0ecd7a272174ad0f1988fad6b51cbe1f8161540dab95620dbff0370b6a3b665a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ translations:
 - **单次与次卡课程:** Damulwon（单日券）、Ryun（单次）、Blue Dragon（60分钟）、李东熙（次卡/私教）、汉阳大大虎（10至20次） (截至 2026-12-30) [18]
 - **WT与ITF双体系:** Hyuckmoo 跆拳道俱乐部（铜雀区） (截至 2026-12-30) [21]
 
-## 收录范围、核实来源与排序原则
+## 收录范围与核实来源
 
 本词条仅收录2026-12-30在公开页面核实开设成人班的19家首尔跆拳道馆。[1][3][6][14] 编辑团队通过官方网站、Naver Place、官方博客、Daangn商家主页、ModuTaekwon与Matring逐一核实了地址、电话、成人课表、公开学费与咨询渠道。[1][21]
 
@@ -169,7 +169,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "首尔的成人跆拳道馆." 版本 55503b7b, 2026-12-30. https://mimirwiki.com/zh/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "首尔的成人跆拳道馆." 版本 0ecd7a27, 2026-12-30. https://mimirwiki.com/zh/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/zh/wiki/adult-taekwondo-classes-in-seoul)

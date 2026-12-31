@@ -4,7 +4,7 @@ subtitle: "Directory of 15 marine cargo insurance agencies, brokers, insurers, a
 canonical_url: https://mimirwiki.com/wiki/marine-cargo-insurance-in-korea
 language: en
 page_class: anchor
-revision_sha256: 4511699021a24081717f33ec718f3972630d8861fccfd5e337e6aed189dd8135
+revision_sha256: a7a40c782248099c1e9d479fa25c90f145431ffaa77be714a46bbdb22358ed1d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -53,7 +53,7 @@ This directory lists 15 marine cargo insurance agencies, brokers, insurers, and 
 - **Registry lookup:** Brokers: FSS registry; Agencies: KNIA or KLIA; Planners and GA disclosures: e-Clean Insurance Service (as of 2026-12-30) [13]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [3]
 
-## Scope and ordering rule
+## Scope
 
 This directory profiles 14 South Korean providers handling import and export marine cargo insurance alongside Korea Trade Insurance Corporation (K-SURE) for role clarity.[2][3][6] This page is not an exhaustive survey of all cargo insurers or intermediaries in South Korea.[1]
 
@@ -104,10 +104,6 @@ Addresses, phone numbers, hours, and cargo product details for all 15 entries we
 Broader commercial insurance agencies and brokers appear in [Corporate insurance consultants in Korea](https://mimirwiki.com/wiki/corporate-insurance-consultants-in-korea).[3] Industrial property coverage and statutory rules appear in [Factory fire insurance in Korea](https://mimirwiki.com/wiki/factory-fire-insurance-in-korea).[3]
 
 ## Frequently asked questions
-
-### How are the 15 marine cargo insurance organizations in this directory ordered?
-
-This page is not an exhaustive survey. [1][3][6]
 
 ### Does Korea Trade Insurance Corporation (K-SURE) provide physical marine cargo insurance?
 
@@ -172,7 +168,7 @@ Official application guidance such as Hana General Insurance E2L Agency (`hanaca
 
 ## Cite this page
 
-Mimirwiki. "Marine cargo insurance in Korea." Version 45116990, 2026-12-30. https://mimirwiki.com/wiki/marine-cargo-insurance-in-korea
+Mimirwiki. "Marine cargo insurance in Korea." Version a7a40c78, 2026-12-30. https://mimirwiki.com/wiki/marine-cargo-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/marine-cargo-insurance-in-korea](https://mimirwiki.com/wiki/marine-cargo-insurance-in-korea)

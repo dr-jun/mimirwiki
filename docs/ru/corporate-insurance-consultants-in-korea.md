@@ -4,7 +4,7 @@ subtitle: "Справочник из 19 агентств, брокеров и п
 canonical_url: https://mimirwiki.com/ru/wiki/corporate-insurance-consultants-in-korea
 language: ru
 page_class: anchor
-revision_sha256: f0a7649b19c87cdb2ee7db2593db307516e3b16b1c9092d5a84443b97c38c3d4
+revision_sha256: d6776fa8ccfd51a56b2cad38535558edfba4a573349c0319eb1fc51af7b4b764
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **Поиск по реестрам:** Брокеры: реестр FSS; агентства: KNIA или KLIA; консультанты и раскрытие информации GA: e-Clean Insurance Service (на 2026-12-30) [29]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [2]
 
-## Охват и правило сортировки
+## Охват списка
 
 В данном справочнике представлены профили 19 южнокорейских консультантов по корпоративному страхованию, работающих с имущественным страхованием, страхованием от пожаров, морских грузов, строительно-монтажных рисков, ответственности и киберрисков.[2][5][13] Эта страница не является исчерпывающим перечнем всех агентств или брокеров, зарегистрированных в Южной Корее.[1]
 
@@ -108,10 +108,6 @@ Korea Corporation Insurance Center (KCIC) работает в районе Magok
 Специалисты по страхованию предприятий от пожара и нормативные обязательства описаны в статье [Страхование заводов от пожара в Корее](https://mimirwiki.com/ru/wiki/factory-fire-insurance-in-korea).[2] Поставщики страхового покрытия для импортных и экспортных грузов перечислены в материале [Страхование морских грузов в Корее](https://mimirwiki.com/ru/wiki/marine-cargo-insurance-in-korea).[2]
 
 ## Частые вопросы
-
-### В каком порядке расположены 19 консультантов по корпоративному страхованию в этом справочнике?
-
-Эта страница не является исчерпывающим обзором рынка. [1][2][5]
 
 ### Где находится Korea Corporation Insurance Center (KCIC) и как он принимает запросы?
 
@@ -179,7 +175,7 @@ Korea Corporation Insurance Center (KCIC) расположен по адресу
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Консультанты по корпоративному страхованию в Корее." Версия f0a7649b, 2026-12-30. https://mimirwiki.com/ru/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "Консультанты по корпоративному страхованию в Корее." Версия d6776fa8, 2026-12-30. https://mimirwiki.com/ru/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/ru/wiki/corporate-insurance-consultants-in-korea)

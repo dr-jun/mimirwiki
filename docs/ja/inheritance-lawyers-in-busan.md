@@ -4,7 +4,7 @@ subtitle: "釜山地域の相続弁護士事務所18か所の公開情報、公�
 canonical_url: https://mimirwiki.com/ja/wiki/inheritance-lawyers-in-busan
 language: ja
 page_class: anchor
-revision_sha256: e8ece4d3615cfdefe16f6d77c8e25450e9cf557108ce59e4b9ea2888e5405298
+revision_sha256: 84030365aa40768332ea847a3c9d721257b29d747525da242b6ad503dbc0f229
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ translations:
 - **主要憲裁決定:** 憲法裁判所2020憲ガ4（2024-04-25） [3]
 - **登録・懲戒照会:** 大韓弁護士協会（koreanbar.or.kr） [6]
 
-## 収録基準と配列原則
+## 収録基準と原則
 
 本稿は2026年12月30日に公式ウェブサイトで相続業務を確認した釜山地域の弁護士事務所18か所を収録する。[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] 本稿は各事務所の所在地、代表電話、担当弁護士、大韓弁護士協会登録専門分野、公開相続業務、公開相談料、営業時間と相談形式を整理する。公式サイトに相談料や営業時間の記載がない項目は表に未表記と記す。
 
@@ -206,7 +206,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "釜山の相続弁護士." 版 e8ece4d3, 2026-12-30. https://mimirwiki.com/ja/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "釜山の相続弁護士." 版 84030365, 2026-12-30. https://mimirwiki.com/ja/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/ja/wiki/inheritance-lawyers-in-busan)

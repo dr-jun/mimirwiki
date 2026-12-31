@@ -4,7 +4,7 @@ subtitle: "العناوين وأرقام الهواتف الرئيسية وسا�
 canonical_url: https://mimirwiki.com/ar/wiki/criminal-defense-lawyers-in-busan
 language: ar
 page_class: anchor
-revision_sha256: 76689cd73d3b25f1a64261d1548713cf0343af087f3ce649491fd64b419fa74b
+revision_sha256: a75c30bd5f24609e5d2c18a18bece463d85a6acb743f808107ae529658751648
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ translations:
 - **سجل التخصصات:** بوابة "محاميّ" التابعة لنقابة المحامين الكورية (klaw.or.kr) (بتاريخ 2026-12-30) [18]
 - **القوانين الرئيسية:** قانون الإجراءات الجنائية (الساري في 2026-10-02)، لوائح التخصصات لنقابة المحامين الكورية [1]
 
-## نطاق وترتيب مكاتب الدفاع الجنائي في بوسان
+## نطاق مكاتب الدفاع الجنائي في بوسان
 
 يدرج هذا الدليل 20 مكتب محاماة في بوسان تعلن عن خدمات الدفاع الجنائي ويضم كل منها محاميًا مسجلًا في تخصص القانون الجنائي لدى نقابة المحامين الكورية.[18][19][80] بالنسبة لـ 19 مكتبًا، يدرج هذا الجدول المتخصصين في القانون الجنائي الذين جرى التحقق منهم في 2026-12-30 عبر سجل "محاميّ" التابع لنقابة المحامين الكورية.[18][21][81] وبالنسبة لمكتب Inyul Law Firm، يوثق هذا الجدول التحقق من سون جين-سوب عبر "محاميّ" ومن هوانغ وون-يونغ عبر الموقع الرسمي للمكتب.[59][60] وقد يضم كل مكتب محامين متخصصين مسجلين إضافيين لم يرد ذكرهم في هذه القائمة.
 
@@ -290,7 +290,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "محامو الدفاع الجنائي في بوسان." الإصدار 76689cd7, 2026-12-30. https://mimirwiki.com/ar/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "محامو الدفاع الجنائي في بوسان." الإصدار a75c30bd, 2026-12-30. https://mimirwiki.com/ar/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/ar/wiki/criminal-defense-lawyers-in-busan)

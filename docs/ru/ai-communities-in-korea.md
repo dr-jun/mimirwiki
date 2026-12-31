@@ -4,7 +4,7 @@ subtitle: "Справочник 19 ИИ-сообществ Южной Кореи
 canonical_url: https://mimirwiki.com/ru/wiki/ai-communities-in-korea
 language: ru
 page_class: anchor
-revision_sha256: e1f584d0a6878bcf1237fd5428e02882acf0111d84f6b4e65b59715f32d6cc8b
+revision_sha256: fdb351c77a021d65576e903a69ee7cd74aa239e930185900518f5571c977e545
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -52,7 +52,7 @@ translations:
 - **Некоммерческие группы:** AI Makers Community (AMC), Pseudo Lab (가짜연구소) (на 2026-12-30) [3]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [1]
 
-## Охват и порядок перечисления
+## Охват списка
 
 Справочник описывает 19 южнокорейских сообществ, посвященных практическим кейсам искусственного интеллекта (ИИ), вайб-кодингу, открытым исследовательским группам, митапам и соревнованиям.[1][13][14] Этот список не включает все сообщества страны.[1]
 
@@ -162,7 +162,7 @@ GPTers под управлением Geniepy Inc. предлагает бесп�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "ИИ-сообщества в Южной Корее." Версия e1f584d0, 2026-12-30. https://mimirwiki.com/ru/wiki/ai-communities-in-korea
+Mimirwiki. "ИИ-сообщества в Южной Корее." Версия fdb351c7, 2026-12-30. https://mimirwiki.com/ru/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/ai-communities-in-korea](https://mimirwiki.com/ru/wiki/ai-communities-in-korea)

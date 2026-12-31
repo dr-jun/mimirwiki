@@ -4,7 +4,7 @@ subtitle: "دليل يضم 19 وكالة تأمين للشركات ووسيط ت
 canonical_url: https://mimirwiki.com/ar/wiki/corporate-insurance-consultants-in-korea
 language: ar
 page_class: anchor
-revision_sha256: b87d06b35c098f44602e174123fd8ad0d290b31100138e4c178c0363881bd41b
+revision_sha256: 477f3e3c835e4799e72b1d34940c44e8bd5a77d272ecb956f712436da1f15482
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **البحث في السجلات:** الوسطاء: سجل FSS؛ الوكالات: KNIA أو KLIA؛ المخططون وإفصاحات GA: خدمة e-Clean Insurance Service (بتاريخ 2026-12-30) [29]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [2]
 
-## النطاق وقاعدة الترتيب
+## النطاق
 
 يعرض هذا الدليل ملفات تعريفية لـ 19 مستشارا لتأمين الشركات في كوريا الجنوبية يغطون فروع تأمين الممتلكات، والحريق، والشحن البحري، والتشييد، والمسؤولية، والمخاطر السيبرانية.[2][5][13] ولا تمثل هذه الصفحة مسحا شاملا لكل وكالة أو وسيط مسجل في كوريا الجنوبية.[1]
 
@@ -108,10 +108,6 @@ translations:
 يظهر المتخصصون في تأمين حريق المصانع والالتزامات القانونية ذات الصلة في صفحة [تأمين حريق المصانع في كوريا](https://mimirwiki.com/ar/wiki/factory-fire-insurance-in-korea).[2] كما يدرج مزودو تغطية بضائع الاستيراد والتصدير في صفحة [تأمين الشحن البحري في كوريا](https://mimirwiki.com/ar/wiki/marine-cargo-insurance-in-korea).[2]
 
 ## الأسئلة الشائعة
-
-### كيف رتب مستشارو تأمين الشركات الـ 19 في هذا الدليل؟
-
-هذه الصفحة لا تعد مسحا شاملا. [1][2][5]
 
 ### أين يقع مركز كوريا لتأمين الشركات (KCIC) وكيف يستقبل الاستفسارات؟
 
@@ -179,7 +175,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مستشارو تأمين الشركات في كوريا." الإصدار b87d06b3, 2026-12-30. https://mimirwiki.com/ar/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "مستشارو تأمين الشركات في كوريا." الإصدار 477f3e3c, 2026-12-30. https://mimirwiki.com/ar/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/ar/wiki/corporate-insurance-consultants-in-korea)

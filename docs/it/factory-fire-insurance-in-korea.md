@@ -4,7 +4,7 @@ subtitle: "Elenco di 18 agenzie, broker, assicuratori, mutue ed enti di ispezion
 canonical_url: https://mimirwiki.com/it/wiki/factory-fire-insurance-in-korea
 language: it
 page_class: anchor
-revision_sha256: 5b90ecb7dd4dfee1f527ebc2a61189d3f3ce675252e6e5e028c2f73182854dd4
+revision_sha256: 6b0abf57e54ac5bc127754ebfc2c6b65269e45de92abbde1d5c3009c9e8ab3c7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ Questo elenco raccoglie 18 organismi per l'assicurazione incendio fabbriche in C
 - **Registro ufficiale:** Broker: registro FSS; Agenzie: KNIA o KLIA; Consulenti e informative GA: e-Clean Insurance Service (al 2026-12-30) [29]
 - **Data di verifica:** 2026-12-30 (al 2026-12-30) [6]
 
-## Ambito e criterio di ordinamento
+## Ambito dell'elenco
 
 Questo elenco presenta 18 organismi sudcoreani relativi all'assicurazione incendio fabbriche e Property All-Risks (PAR), tra cui agenzie, broker, compagnie danni, una mutua e l'ente legale di ispezione.[4][5][6] Questa pagina non è un censimento esaustivo in Corea del Sud.[3]
 
@@ -107,10 +107,6 @@ Mimirwiki ha verificato riferimenti normativi, indirizzi, telefoni, orari e cope
 I consulenti assicurativi aziendali generali figurano in [Consulenti di assicurazioni aziendali in Corea](https://mimirwiki.com/it/wiki/corporate-insurance-consultants-in-korea).[6] Gli operatori per spedizioni import-export figurano in [Assicurazione cargo marittimo in Corea](https://mimirwiki.com/it/wiki/marine-cargo-insurance-in-korea).[6]
 
 ## Domande frequenti
-
-### Come sono ordinati i 18 organismi di assicurazione incendio fabbriche in questo elenco?
-
-Questa pagina non è un censimento esaustivo. [3][6][9]
 
 ### Quali fabbriche devono sottoscrivere l'assicurazione incendio obbligatoria in Corea del Sud?
 
@@ -178,7 +174,7 @@ Al 2026-12-30, KCIC, BigyoBigyo.com (10 compagnie) e N2N Insurance Brokers (sett
 
 ## Cita questa pagina
 
-Mimirwiki. "Assicurazione incendio fabbriche in Corea." Versione 5b90ecb7, 2026-12-30. https://mimirwiki.com/it/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "Assicurazione incendio fabbriche in Corea." Versione 6b0abf57, 2026-12-30. https://mimirwiki.com/it/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/it/wiki/factory-fire-insurance-in-korea)

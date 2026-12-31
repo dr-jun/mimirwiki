@@ -4,7 +4,7 @@ subtitle: "نظرة عامة على 145 مشغلا رسميا لبرنامج TIP
 canonical_url: https://mimirwiki.com/ar/wiki/tips-operators-in-korea
 language: ar
 page_class: anchor
-revision_sha256: 7ee2739f5a18be1e6f6b9429089656df0505b19261b1df8bf67c6b1163f2d0ba
+revision_sha256: 53607eba246a5f30d6c692edbd4bd10c960c47ff4d9e49c0dcc2005e914a5229
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **سقف R&D العام 2026:** حتى 800 مليون وون لسنتين (+ حتى 300 مليون غير R&D) (بتاريخ 2026-12-30) [2]
 - **تاريخ التحقق:** 2026-12-30 (قائمة المشغلين حتى نهاية أكتوبر 2026) (بتاريخ 2026-12-30) [1]
 
-## هيكل برنامج TIPS وقاعدة ترتيب المشغلين
+## هيكل برنامج TIPS وقائمة المشغلين
 
 برنامج TIPS (Tech Incubator Program for Startups) برنامج تديره وزارة المشاريع الصغيرة والمتوسطة والشركات الناشئة في كوريا الجنوبية، حيث يستثمر مشغلون خاصون معتمدون أولا في الشركات التقنية المبكرة ثم يرشحونها لمنح حكومية مطابقة في البحث والتطوير والتسويق.[1][2]
 
@@ -111,7 +111,7 @@ translations:
 
 ## الأسئلة الشائعة
 
-### كم عدد مشغلي TIPS الرسميين في كوريا الجنوبية وكيف رتب المشغلون العشرون هنا؟
+### كم عدد مشغلي TIPS الرسميين في كوريا الجنوبية، وأي مشغلين عشرين يتناولهم هذا الدليل؟
 
 يبلغ عدد مشغلي TIPS الرسميين في كوريا الجنوبية 145 مشغلا حتى نهاية أكتوبر 2026. يوثق هذا الدليل 20 مشغلا للاستثمار المبكر. [1][4]
 
@@ -172,7 +172,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مشغلو برنامج TIPS في كوريا الجنوبية." الإصدار 7ee2739f, 2026-12-30. https://mimirwiki.com/ar/wiki/tips-operators-in-korea
+Mimirwiki. "مشغلو برنامج TIPS في كوريا الجنوبية." الإصدار 53607eba, 2026-12-30. https://mimirwiki.com/ar/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/tips-operators-in-korea](https://mimirwiki.com/ar/wiki/tips-operators-in-korea)

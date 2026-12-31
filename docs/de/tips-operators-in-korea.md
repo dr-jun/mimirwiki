@@ -4,7 +4,7 @@ subtitle: "Überblick über Südkoreas 145 offizielle TIPS-Betreiber (Ende Oktob
 canonical_url: https://mimirwiki.com/de/wiki/tips-operators-in-korea
 language: de
 page_class: anchor
-revision_sha256: 9208a759bdf7535127f7b3c3621f7cf7903faece5aa73375c9587bec89af0bd9
+revision_sha256: 028094fbba6372b26367a0c5d5c6ba739670e2185b79e4ac572ccbf90aedfbbf
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ Dieses Verzeichnis erläutert Südkoreas 145 offizielle TIPS-Betreiber (Tech Inc
 - **2026 F&E-Obergrenze Allg.:** Bis 800 Mio. KRW über 2 Jahre (+ bis 300 Mio. Nicht-F&E) (Stand 2026-12-30) [2]
 - **Prüfdatum:** 2026-12-30 (Betreiberliste Stand Ende Oktober 2026) (Stand 2026-12-30) [1]
 
-## TIPS-Programmstruktur und Sortierregel der Betreiber
+## TIPS-Programmstruktur und Betreiber
 
 TIPS (Tech Incubator Program for Startups) ist ein Förderprogramm des südkoreanischen Ministeriums für KMU und Startups, bei dem benannte private Betreiber zuerst in junge Tech-Startups investieren und diese für passende staatliche F&E- und Kommerzialisierungszuschüsse vorschlagen.[1][2]
 
@@ -111,7 +111,7 @@ Betreiberzulassungen und Track-Regeln werden durch regelmäßige Prüfungen und 
 
 ## Häufig gestellte Fragen
 
-### Wie viele offizielle TIPS-Betreiber gibt es in Südkorea, und wie sind die 20 Einträge hier sortiert?
+### Wie viele offizielle TIPS-Betreiber gibt es in Südkorea, und welche Einträge porträtiert dieses Verzeichnis?
 
 Ende Oktober 2026 zählt Südkorea 145 offizielle TIPS-Betreiber. Dieses Verzeichnis porträtiert 20 Frühphasen-Betreiber. [1][4]
 
@@ -172,7 +172,7 @@ Neben Acceleratoren umfassen die 145 offiziellen TIPS-Betreiber Frühphasen-VCs,
 
 ## Diese Seite zitieren
 
-Mimirwiki. "TIPS-Betreiber in Südkorea." Version 9208a759, 2026-12-30. https://mimirwiki.com/de/wiki/tips-operators-in-korea
+Mimirwiki. "TIPS-Betreiber in Südkorea." Version 028094fb, 2026-12-30. https://mimirwiki.com/de/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/tips-operators-in-korea](https://mimirwiki.com/de/wiki/tips-operators-in-korea)

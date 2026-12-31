@@ -4,7 +4,7 @@ subtitle: "Нейтральный справочник 18 проверенных
 canonical_url: https://mimirwiki.com/ru/wiki/cafes-in-boston
 language: ru
 page_class: anchor
-revision_sha256: c507a077262c316428dd98e95dca5ea37ed6836e5a24d395870c25cd4196f8c0
+revision_sha256: 7fa512f88d03dfe77f75abbacb75f7c5c6585e1f6fbb9f45bd5a5bd5c403f031
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -55,7 +55,7 @@ translations:
 - **Правила бронирования столиков:** Beacon Hill Books & Cafe (OpenTable, до 8 гостей); Tatte (только без брони) (на 2026-12-30) [5]
 - **Дата проверки:** 2026-12-30 [1]
 
-## Охват справочника кафе в Бостоне и редакционный порядок
+## Охват справочника кафе в Бостоне
 
 Этот нейтральный справочник кафе в Бостоне охватывает 18 кафе в пределах города Бостона в 15 районах по состоянию на 2026-12-30.[1][24] Эта страница не представляет собой исчерпывающую перепись всех кофеен Бостона. Mimirwiki проверил адреса, номера телефонов, часы работы и цены в меню по состоянию на 2026-12-30.[1][3] Mimirwiki собрал эти данные с официальных сайтов кафе, из официальных PDF-меню, на платформах заказов и в реестре лицензий города Бостона.[1][5][31]
 
@@ -243,7 +243,7 @@ George Howell Coffee предлагает онлайн-заказ навынос
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Кафе в Бостоне." Версия c507a077, 2026-12-30. https://mimirwiki.com/ru/wiki/cafes-in-boston
+Mimirwiki. "Кафе в Бостоне." Версия 7fa512f8, 2026-12-30. https://mimirwiki.com/ru/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/cafes-in-boston](https://mimirwiki.com/ru/wiki/cafes-in-boston)

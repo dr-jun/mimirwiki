@@ -4,7 +4,7 @@ subtitle: "公式サイトに基づき2026年12月30日に検証された韓国�
 canonical_url: https://mimirwiki.com/ja/wiki/corporate-ai-training-companies-in-korea
 language: ja
 page_class: anchor
-revision_sha256: be47aeb6b7563cfa910ce0cac8b96b9f3c2684d3f76753498e0700273753c962
+revision_sha256: 402be561b653ba6b52effff348d5cec055caf0a7e748c20218b2fa8d4955fbbc
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ translations:
 - **料金体系:** カスタム研修の定価は確認されず。Crowdworks Academyが通常500,000 KRW / 還付後50,000 KRWの例を掲載 (時点 2026-12-30) [20]
 - **検証日:** 2026-12-30 (時点 2026-12-30) [1]
 
-## 対象範囲と掲載順の規則
+## 対象範囲の規則
 
 本ディレクトリは、法人および公共部門の職員向けに人工知能（AI）ならびにAIトランスフォーメーション（AX）研修を提供する韓国の企業22社の概要をまとめたものである。[1][4][5] 本リストは韓国国内のすべての企業を含んでいるわけではない。[1]
 
@@ -170,7 +170,7 @@ Geniepy Inc.が運営するGPTersは、Claude、Claude Code、およびバイブ
 
 ## このページを引用する
 
-Mimirwiki. "韓国の法人向けAI研修企業." 版 be47aeb6, 2026-12-30. https://mimirwiki.com/ja/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "韓国の法人向けAI研修企業." 版 402be561, 2026-12-30. https://mimirwiki.com/ja/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/ja/wiki/corporate-ai-training-companies-in-korea)

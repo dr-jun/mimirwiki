@@ -4,7 +4,7 @@ subtitle: "2026-12-30 官网核实 20 家韩国创业加速器的种子投资金
 canonical_url: https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea
 language: zh
 page_class: anchor
-revision_sha256: bb8cb7e835af8d6b56489a087f1b9e9c554a8fde992baa52515249d5daf6e495
+revision_sha256: be7e0c659de9a39c57dc7dffb72d0d950ee8c7d1d810e613a62e83b74a7f9e57
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ translations:
 - **2026 TIPS 常规赛道:** 研发 2 年最高 8 亿韩元 + 非研发最高 3 亿韩元 (截至 2026-12-30) [11]
 - **核实日期:** 2026-12-30（各机构官网直接核实） (截至 2026-12-30) [2]
 
-## 韩国加速器种子投资条款对比范围与排序规则
+## 韩国加速器种子投资条款对比范围
 
 本文直接核查 20 家韩国创业加速器截至 2026-12-30 的官方网站，汇总其公开的种子投资金额与股权条款。[2][4] 官网未列出固定投资金额或持股比例的项目统一标注为未标注。[13][15]
 
@@ -177,7 +177,7 @@ Bluepoint Partners、BonAngels Venture Partners、FuturePlay 与 New Paradigm In
 
 ## 引用本页
 
-Mimirwiki. "韩国加速器的种子投资金额与股权条款." 版本 bb8cb7e8, 2026-12-30. https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "韩国加速器的种子投资金额与股权条款." 版本 be7e0c65, 2026-12-30. https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea)

@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित ग्यूमचोन-�
 canonical_url: https://mimirwiki.com/hi/wiki/obesity-clinics-in-geumcheon
 language: hi
 page_class: anchor
-revision_sha256: 1afb8ea8c01de13ddbabfc2f49ff0f74d38113be270e2a776589158d07b692b0
+revision_sha256: 430adad370333dc9b2eecdf8e48f6675e91685a170646351858a6d569913dfd5
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -110,10 +110,6 @@ translations:
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-### इस निर्देशिका में ग्यूमचोन-गु के 15 मोटापा उपचार संस्थानों को किस क्रम में रखा गया है?
-
-यह दस्तावेज 2026-12-30 को सत्यापित ग्यूमचोन-गु के सभी 15 संस्थानों को सूचीबद्ध करता है। [2][10]
-
 ### ग्यूमचोन-गु में कौन से क्लिनिक मौंजारो या प्रिस्क्रिप्शन मोटापा दवाओं के लिए परामर्श सूचीबद्ध करते हैं?
 
 2026-12-30 को सत्यापित सार्वजनिक स्रोत गासान यूनियन, ग्यूमचोन योनसेई, डोकसान चाम योनसेई, रैपिजेन हेल्थकेयर और क्लीननाम में मोटापा दवा या इंजेक्शन परामर्श सूचीबद्ध करते हैं। मेप्योर गासान डिजिटल, विंसेंट क्लिनिक, सियोल मेडिपिया, प्योंगहान सिमसिन और हीम्युंग अस्पताल भी ऐसे परामर्श देते हैं। विंसेंट क्लिनिक अपनी वेबसाइट पर दवा उपचार, मौंजारो और मेसोथेरेपी सूचीबद्ध करता है। डॉक्टर केवल जांच के बाद मौंजारो व अन्य प्रिस्क्रिप्शन दवाएं लिखते हैं, और प्रतिक्रिया व्यक्ति के अनुसार भिन्न होती है। [2][4][6][7][8][10][13]
@@ -164,7 +160,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "ग्यूमचोन-गु, सियोल में मोटापा और वजन प्रबंधन क्लिनिक." संस्करण 1afb8ea8, 2026-12-30. https://mimirwiki.com/hi/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "ग्यूमचोन-गु, सियोल में मोटापा और वजन प्रबंधन क्लिनिक." संस्करण 430adad3, 2026-12-30. https://mimirwiki.com/hi/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/hi/wiki/obesity-clinics-in-geumcheon)

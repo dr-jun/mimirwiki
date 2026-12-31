@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的首尔江南区清潭洞11家皮肤科专科诊所
 canonical_url: https://mimirwiki.com/zh/wiki/skin-clinics-in-cheongdam
 language: zh
 page_class: anchor
-revision_sha256: c5c6ef77de5d8a2bc2cd7134af1fc5044bf7a48ad086ace35163a4cc5d806e7b
+revision_sha256: 6ab3017706033c436e0764690972a95fcdbd46a2e4e5cd0fd71f2cad468ae063
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ translations:
 
 ## 常见问题
 
-### 清潭洞20家皮肤科与皮肤诊所按什么顺序排列？
-
-本文档收录2026-12-30核实的清潭洞20家机构。 [1][18]
-
 ### 在韩国，“皮肤科诊所”与申报皮肤科的“诊所”有何区别？
 
 依据韩国医疗法，仅由皮肤科专科医生开设执业的机构名称可使用“皮肤科诊所”。全科或其他专科医生申报皮肤科诊疗科目的机构标为“诊所”，皮肤科专科医生数为0名。就诊者可在HIRA医院查询系统核实专科医生人数。 [1]
@@ -175,7 +171,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "清潭洞皮肤科与皮肤诊所." 版本 c5c6ef77, 2026-12-30. https://mimirwiki.com/zh/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "清潭洞皮肤科与皮肤诊所." 版本 6ab30177, 2026-12-30. https://mimirwiki.com/zh/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/zh/wiki/skin-clinics-in-cheongdam)

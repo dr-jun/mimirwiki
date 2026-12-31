@@ -4,7 +4,7 @@ subtitle: "2026-12-30 확인 서울 강남구 청담동 피부과의원 11곳과
 canonical_url: https://mimirwiki.com/ko/wiki/skin-clinics-in-cheongdam
 language: ko
 page_class: anchor
-revision_sha256: 17d32e60a061bd79dfa32b1a0b5e2f1494946d2a2e3a41f45ada12c5250c2ed9
+revision_sha256: 662fe7971fa748a4a4f13c0a5cfb28e8e3806c309c8e9ca87690c431de30b07e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ translations:
 
 ## 자주 묻는 질문
 
-### 청담동의 피부과와 피부 클리닉 20곳은 어떤 순서로 배열되어 있나요?
-
-이 문서는 2026-12-30 확인한 서울 강남구 청담동 20곳을 수록합니다. [1][18]
-
 ### 청담동에서 '피부과의원'과 '의원(진료과목 피부과)'은 어떻게 다른가요?
 
 한국 의료법상 피부과 전문의가 개설·진료하는 기관만 이름에 '피부과의원'을 사용합니다. 일반의나 타과 전문의가 피부과 진료과목을 신고한 기관은 '의원'으로 표기하며 피부과 전문의 수는 0명입니다. 환자는 심평원 병원찾기에서 각 기관의 전문의 수를 직접 확인할 수 있습니다. [1]
@@ -175,7 +171,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "청담동의 피부과와 피부 클리닉." 버전 17d32e60, 2026-12-30. https://mimirwiki.com/ko/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "청담동의 피부과와 피부 클리닉." 버전 662fe797, 2026-12-30. https://mimirwiki.com/ko/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/ko/wiki/skin-clinics-in-cheongdam)

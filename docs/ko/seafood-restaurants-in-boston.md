@@ -4,7 +4,7 @@ subtitle: "보스턴시 해산물 식당 20곳의 주소, 전화번호, 영업�
 canonical_url: https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 29b9968ae64ed91d9b48f4eee92c4d4fe3a0caceee0d05e6194d777b58ce0424
+revision_sha256: 3cc60f896113d00b5a9eb822162e524dca255464a8f4df622f42d9b260b5bd39
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ translations:
 - **예약 방식:** 현장 대기·일반 예약 불가 6곳, 예약·현장 병행 3곳, 예약 가능 9곳 (기준 2026-12-29) [5]
 - **면허 확인처:** 보스턴시 면허 위원회 공공 자료 (2026-12-30 확인) (기준 2026-12-30) [1]
 
-## 보스턴 해산물 식당 목록의 범위와 순서
+## 보스턴 해산물 식당 목록의 범위
 
 이 문서는 미국 보스턴시(City of Boston) 안에 있는 해산물 식당 20곳을 다루며, 케임브리지와 서머빌의 식당은 넣지 않는다.[1] 이 문서는 보스턴의 모든 해산물 식당을 실은 것은 아니며, 모든 값의 확인 기준일은 2026년 12월 29일과 30일이다.[1][2][45]
 
@@ -229,7 +229,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 해산물 식당." 버전 29b9968a, 2026-12-30. https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
+Mimirwiki. "보스턴의 해산물 식당." 버전 3cc60f89, 2026-12-30. https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston)

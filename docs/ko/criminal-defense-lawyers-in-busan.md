@@ -4,7 +4,7 @@ subtitle: "형사법 전문분야 등록 변호사가 있는 부산 사무소 20
 canonical_url: https://mimirwiki.com/ko/wiki/criminal-defense-lawyers-in-busan
 language: ko
 page_class: anchor
-revision_sha256: cdb2b88ae98518dad2c237fc2a82af459602e8c92358f1b4938f78d5e5b97520
+revision_sha256: fe8a2389b9bc35c7eaf4dca64a9c97cd99c2e48fddec5c02202cab062a746b4d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -57,7 +57,7 @@ translations:
 - **전문분야 조회:** 대한변호사협회 '나의 변호사' (klaw.or.kr) (기준 2026-12-30) [18]
 - **주요 근거 법령:** 형사소송법 (2026-10-02 시행), 변협 전문분야 등록 규정 [1]
 
-## 부산 형사 전문 변호사 목록의 수록 기준과 순서
+## 부산 형사 전문 변호사 목록의 수록 기준
 
 이 문서는 부산에 사무소가 있고, 공식 홈페이지에 형사 업무를 적었고, 대한변호사협회에 형사법 전문분야를 등록한 변호사가 있는 사무소 20곳을 싣는다.[18][19][80] 19곳의 형사법 등록 변호사는 2026년 12월 30일 대한변호사협회 '나의 변호사'에서 확인한 변호사를 적었다.[18][21][81] 법무법인 인율은 손진섭 변호사를 '나의 변호사'에서, 황원용 변호사를 공식 홈페이지에서 확인했다.[59][60] 표에 적지 않은 등록 변호사가 각 사무소에 더 있을 수 있다.
 
@@ -290,7 +290,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "부산의 형사 전문 변호사." 버전 cdb2b88a, 2026-12-30. https://mimirwiki.com/ko/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "부산의 형사 전문 변호사." 버전 fe8a2389, 2026-12-30. https://mimirwiki.com/ko/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/ko/wiki/criminal-defense-lawyers-in-busan)

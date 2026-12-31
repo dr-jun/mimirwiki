@@ -4,7 +4,7 @@ subtitle: "2026-12-30 기준 서울 금천구 피부과 전문의 피부과의�
 canonical_url: https://mimirwiki.com/ko/wiki/skin-clinics-in-geumcheon
 language: ko
 page_class: anchor
-revision_sha256: eb66416cb2d4dc609d4e6da4137d73f761daec0fcbfdfcf93bdd91e022b44596
+revision_sha256: e6c0ffc7a6b41524d0efa365afa78c543a21c0787aaed83da2b3e54c0c6b35c5
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -143,7 +143,7 @@ translations:
 
 2026-12-30 기준 평일 20:00 진료는 가산시그니처, 가산연합, 고은나라(목), 연세리엘(월·화·수·금), 연세조은(월·목), 홀인원이 안내합니다. 평일 20:30 야간진료는 네오의원과 메이퓨어의원 가산디지털점이 안내합니다. 점심시간 없는 진료는 빈센트의원(평일 ~18:30)과 이과수비뇨기과(평일 ~19:00)가 안내합니다. [5][6][7][8][9][10][11][12][13][14]
 
-### 이 문서의 15개 피부 진료 기관은 어떤 순서로 정렬되어 있나요?
+### 이 문서의 15개 피부 진료 기관은 어떻게 구분되어 수록되어 있나요?
 
 이 문서는 피부과 전문의가 있는 피부과의원 3곳과 피부과 진료과목 신고·피부 클리닉 의원 12곳을 두 표로 나누어 수록합니다. [1][2][11]
 
@@ -177,7 +177,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울 금천구의 피부과와 피부 클리닉." 버전 eb66416c, 2026-12-30. https://mimirwiki.com/ko/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "서울 금천구의 피부과와 피부 클리닉." 버전 e6c0ffc7, 2026-12-30. https://mimirwiki.com/ko/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/ko/wiki/skin-clinics-in-geumcheon)

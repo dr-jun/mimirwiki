@@ -4,7 +4,7 @@ subtitle: "العناوين وأرقام الهواتف وساعات العمل 
 canonical_url: https://mimirwiki.com/ar/wiki/seafood-restaurants-in-boston
 language: ar
 page_class: anchor
-revision_sha256: 4f6496842cb0bba6c6cdf72d0b79e8205d1f5276f39e44f9dbe92f4040df0e18
+revision_sha256: b6003eb414ddf59baae23f0bcd3809a1cc168d949bf64db972ad3d750968850c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ translations:
 - **الحضور المباشر / دون حجز عام:** 6 مطاعم؛ وتقبل 3 مطاعم الحجوزات والحضور المباشر معاً (بتاريخ 2026-12-29) [5]
 - **التحقق من التراخيص:** واجهة برمجة تطبيقات مجلس التراخيص بمدينة بوسطن (جميع التراخيص البالغ عددها 21 نشطة، 2026-12-30) (بتاريخ 2026-12-30) [1]
 
-## نطاق وترتيب مطاعم المأكولات البحرية في بوسطن
+## نطاق مطاعم المأكولات البحرية في بوسطن
 
 يغطي هذا الدليل 20 مطعماً للمأكولات البحرية تقع داخل مدينة بوسطن ويستثني المطاعم الواقعة في كامبريدج وسومرفيل.[1] لا تدرج هذه الصفحة كل مطعم للمأكولات البحرية في بوسطن، ويذكر كل صف في الجدول مصدر رقم الهاتف وساعات العمل والأسعار التي جرى التحقق منها في 2026-12-29 و2026-12-30.[1][2][45]
 
@@ -229,7 +229,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مطاعم المأكولات البحرية في بوسطن." الإصدار 4f649684, 2026-12-30. https://mimirwiki.com/ar/wiki/seafood-restaurants-in-boston
+Mimirwiki. "مطاعم المأكولات البحرية في بوسطن." الإصدار b6003eb4, 2026-12-30. https://mimirwiki.com/ar/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/ar/wiki/seafood-restaurants-in-boston)

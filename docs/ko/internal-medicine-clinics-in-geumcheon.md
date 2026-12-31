@@ -4,7 +4,7 @@ subtitle: "2026-12-30 기준 서울 금천구 가산동·독산동·시흥동 �
 canonical_url: https://mimirwiki.com/ko/wiki/internal-medicine-clinics-in-geumcheon
 language: ko
 page_class: anchor
-revision_sha256: 610cb68ce0393ece732cc3b02eeee6513c78fbc33069e1eb5888fff92c7be054
+revision_sha256: 51ade16faf41d6ee7c43b17ce265e402db4acf171780e2a238f7bf355e880462
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -117,10 +117,6 @@ translations:
 
 ## 자주 묻는 질문
 
-### 서울 금천구의 내과 목록은 어떤 순서로 정렬되어 있나요?
-
-이 문서는 2026-12-30 확인한 서울 금천구 내과 및 내과 진료 의원 18곳을 정리합니다. [1][11]
-
 ### 금천구에서 평일 야간, 토요일, 일요일, 공휴일에 진료하는 내과는 어디인가요?
 
 2026-12-30 공개 자료 기준으로 평일 야간에는 가산연합의원이 19:30까지, 우리내과의원이 화·목 20:00까지 진료합니다. 일요일과 공휴일에는 독산참연세의원이 공공 안내 기준 09:00~13:00 일반 진료를 운영합니다. 공휴일 외래는 금천주내과의원과 김홍열내과의원이 09:00~13:00에 운영하며, 맑은남내과의원은 공휴일에도 인공신장실을 운영합니다. 토요일 진료와 접수 마감 시각은 방문 전 각 의원에 전화 확인해야 합니다. [1][4][6][7][10][13]
@@ -171,7 +167,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "서울 금천구의 내과." 버전 610cb68c, 2026-12-30. https://mimirwiki.com/ko/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "서울 금천구의 내과." 버전 51ade16f, 2026-12-30. https://mimirwiki.com/ko/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/ko/wiki/internal-medicine-clinics-in-geumcheon)

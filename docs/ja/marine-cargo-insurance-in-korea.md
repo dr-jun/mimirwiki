@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式ページを確認した韓国の輸出入貨物�
 canonical_url: https://mimirwiki.com/ja/wiki/marine-cargo-insurance-in-korea
 language: ja
 page_class: anchor
-revision_sha256: 8095fbf1051f74662c103a86149259ee511db7d93311f909825c7e48831654e2
+revision_sha256: 5fc87e9b742515d2a86cae513e49699bbb0dbba3512500ec8fb8c274c2d6a90f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -53,7 +53,7 @@ translations:
 - **登録照会先:** 仲立人：金融監督院登録照会／代理店：損保・生保協会／募集人・法人代理店開示：e-Clean Insurance Service (時点 2026-12-30) [13]
 - **確認日:** 2026-12-30 (時点 2026-12-30) [3]
 
-## 掲載範囲と掲載順の原則
+## 掲載範囲の原則
 
 本記事は、輸出入海上・航空貨物保険や貨物賠償責任を扱う韓国の14機関と、役割の違いを示す政策貿易保険機関・韓国貿易保険公社(K-SURE)1機関を整理しています。[2][3][6] 国内すべての機関を網羅する全数調査ではありません。[1]
 
@@ -104,10 +104,6 @@ Mimirwikiは2026-12-30に各公式サイト、公示PDF、公的機関ページ�
 企業保険全般の代理店・仲立人は[韓国の企業保険相談会社](https://mimirwiki.com/ja/wiki/corporate-insurance-consultants-in-korea)に掲載しています。[3] 工場設備の火災保険と法令義務は[韓国の工場火災保険](https://mimirwiki.com/ja/wiki/factory-fire-insurance-in-korea)で確認できます。[3]
 
 ## よくある質問
-
-### 本記事の海上貨物保険関連15機関はどのような順番で並んでいますか？
-
-本記事は全数調査ではありません。 [1][3][6]
 
 ### 韓国貿易保険公社(K-SURE)で輸送中の貨物破損保険に加入できますか？
 
@@ -172,7 +168,7 @@ Hana General Insurance E2L Agency(`hanacargo`)などの公式案内では、事�
 
 ## このページを引用する
 
-Mimirwiki. "韓国の海上貨物保険." 版 8095fbf1, 2026-12-30. https://mimirwiki.com/ja/wiki/marine-cargo-insurance-in-korea
+Mimirwiki. "韓国の海上貨物保険." 版 5fc87e9b, 2026-12-30. https://mimirwiki.com/ja/wiki/marine-cargo-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/marine-cargo-insurance-in-korea](https://mimirwiki.com/ja/wiki/marine-cargo-insurance-in-korea)

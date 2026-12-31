@@ -4,7 +4,7 @@ subtitle: "دليل يضم 21 منصة عامة وأكاديمية خاصة وج
 canonical_url: https://mimirwiki.com/ar/wiki/ai-literacy-education-providers-in-korea
 language: ar
 page_class: anchor
-revision_sha256: a7812a9a1c28431cb0bd6a5127e961187fad33e987ff118af36f8bce63ea96c4
+revision_sha256: 65f872f149a3a6fa9c6dbbdc7fab08066b91c10ba65bcd82e946ad0a14426a47
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ translations:
 - **هيكل الرسوم:** برامج مجانية عبر الإنترنت وعامة وتطوعية، دعم حكومي، VOD مدفوع، عروض مؤسسية (بتاريخ 2026-12-30) [3]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [1]
 
-## نطاق الدليل وقاعدة الترتيب
+## نطاق الدليل
 
 يعرض هذا الدليل 21 جهة تقدم تعليم محو الأمية بالذكاء الاصطناعي في كوريا الجنوبية، وتشمل منصات عامة وجامعة وجمعيات غير ربحية وأكاديميات خاصة.[1][7][22] لا يغطي هذا الدليل جميع مؤسسات تعليم الذكاء الاصطناعي في كوريا الجنوبية على نحو شامل.[1]
 
@@ -104,10 +104,6 @@ translations:
 يجد أصحاب المشاريع الصغيرة برامج مخصصة في دليل [تعليم الذكاء الاصطناعي لأصحاب المشاريع الصغيرة في كوريا](https://mimirwiki.com/ar/wiki/ai-education-for-small-business-owners-in-korea).[1] كما يجد الموظفون خيارات إضافية في [دروس الذكاء الاصطناعي المباشرة عبر الإنترنت في كوريا](https://mimirwiki.com/ar/wiki/live-online-ai-classes-in-korea) و[شركات التدريب المؤسسي على الذكاء الاصطناعي في كوريا](https://mimirwiki.com/ar/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## الأسئلة الشائعة
-
-### كيف يتم ترتيب مؤسسات تعليم محو الأمية بالذكاء الاصطناعي الـ21 في هذا الدليل؟
-
-لا يمثل هذا الدليل مسحا شاملا. [1][4][5]
 
 ### ما المنصات المجانية عبر الإنترنت التي تقدم تعليم محو أمية الذكاء الاصطناعي في كوريا الجنوبية؟
 
@@ -166,7 +162,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مؤسسات تعليم محو الأمية بالذكاء الاصطناعي في كوريا." الإصدار a7812a9a, 2026-12-30. https://mimirwiki.com/ar/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "مؤسسات تعليم محو الأمية بالذكاء الاصطناعي في كوريا." الإصدار 65f872f1, 2026-12-30. https://mimirwiki.com/ar/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/ar/wiki/ai-literacy-education-providers-in-korea)

@@ -4,7 +4,7 @@ subtitle: "دليل 18 جهة للتدريب التنفيذي على الذكا�
 canonical_url: https://mimirwiki.com/ar/wiki/executive-ai-training-in-korea
 language: ar
 page_class: anchor
-revision_sha256: 052d543aa8672cd2cc43253554a801ead307b861933584c4ba9cdba7bfd36086
+revision_sha256: 6f6a31d91655ada2515c6abe53cb7b0557936d4b94ec429330b0dbd71941837a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ translations:
 - **التوزيع الجغرافي:** سيول (10 مكاتب ومقر تدريبي واحد)، غيونغي (3)، غيمهاي وبوسان (1)، غير مذكور (3) (بتاريخ 2026-12-30) [15]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [1]
 
-## نطاق دليل التدريب التنفيذي على الذكاء الاصطناعي في كوريا وترتيبه
+## نطاق دليل التدريب التنفيذي على الذكاء الاصطناعي في كوريا
 
 يوثق هذا الدليل 18 جهة للتدريب التنفيذي على الذكاء الاصطناعي في كوريا الجنوبية جرى التحقق منها في 2026-12-30 عبر المواقع الرسمية وصفحات الدورات.[1][2] ولا يشمل هذا الدليل جميع شركات التدريب المؤسسي في كوريا الجنوبية.[1]
 
@@ -161,7 +161,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "التدريب التنفيذي على الذكاء الاصطناعي في كوريا الجنوبية." الإصدار 052d543a, 2026-12-30. https://mimirwiki.com/ar/wiki/executive-ai-training-in-korea
+Mimirwiki. "التدريب التنفيذي على الذكاء الاصطناعي في كوريا الجنوبية." الإصدار 6f6a31d9, 2026-12-30. https://mimirwiki.com/ar/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/executive-ai-training-in-korea](https://mimirwiki.com/ar/wiki/executive-ai-training-in-korea)

@@ -4,7 +4,7 @@ subtitle: "बुसान के 18 विवाहेतर मुकदमा
 canonical_url: https://mimirwiki.com/hi/wiki/infidelity-lawsuit-lawyers-in-busan
 language: hi
 page_class: anchor
-revision_sha256: dcc893380ab538b4e39349c2144761f7466398ae863ca2df8ecb150ec82aa292
+revision_sha256: 135fd0320482941046b36d40ea6fe768727224f8923f0c1ec180a3700a48694b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ translations:
 - **प्रमुख सर्वोच्च न्यायालय निर्णय:** 2011Meu2997 (पूर्ण पीठ), 2021Da253154/253161, 2025Meu10716 [4]
 - **पंजीकरण व अनुशासन जांच:** कोरियाई बार एसोसिएशन (koreanbar.or.kr) [9]
 
-## समावेशन मानदंड और क्रम नीति
+## समावेशन मानदंड
 
 इस निर्देशिका में बुसान के 18 विधि कार्यालय शामिल हैं जिनकी आधिकारिक वेबसाइटों ने 2026-12-30 को तृतीय पक्ष विवाहेतर मुकदमा सेवाएं प्रकाशित की थीं।[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] यह तालिका प्रत्येक कार्यालय का पता, मुख्य फ़ोन, वकील, कोरियाई बार एसोसिएशन विशेषज्ञता पंजीकरण, विवाहेतर सेवाएं, परामर्श शुल्क और समय दर्ज करती है। तालिका आधिकारिक वेबसाइट पर न बताए गए शुल्क या समय को उल्लेख नहीं के रूप में दर्शाती है।
 
@@ -216,7 +216,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बुसान में विवाहेतर संबंध के मुकदमे के वकील." संस्करण dcc89338, 2026-12-30. https://mimirwiki.com/hi/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "बुसान में विवाहेतर संबंध के मुकदमे के वकील." संस्करण 135fd032, 2026-12-30. https://mimirwiki.com/hi/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/hi/wiki/infidelity-lawsuit-lawyers-in-busan)

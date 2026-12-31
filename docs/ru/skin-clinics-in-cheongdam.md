@@ -4,7 +4,7 @@ subtitle: "Справочник 20 клиник в Чхондам-дон на 20
 canonical_url: https://mimirwiki.com/ru/wiki/skin-clinics-in-cheongdam
 language: ru
 page_class: anchor
-revision_sha256: 3ad075e0714be386b3483cdd0e6598fc9c4ad396d83a5345f6aadda4d6dec402
+revision_sha256: cf6991203a26d95a0d23ac9573d86ca382592ffddea4018523d640cd9638276d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -114,10 +114,6 @@ translations:
 
 ## Частые вопросы
 
-### В каком порядке расположены 20 дерматологических и кожных клиник Чхондам-дон?
-
-Этот справочник охватывает все 20 клиник Чхондам-дон, проверенных 2026-12-30. [1][18]
-
 ### Чем «Дерматологическая клиника» отличается от «Клиники» с заявленной дерматологией в Корее?
 
 По медицинскому праву Кореи только клиники, основанные сертифицированными дерматологами, используют название «Дерматологическая клиника» (피부과의원). Клиники врачей общей практики или других специалистов, заявивших дерматологию, называются «Клиника» (의원) и имеют ноль дерматологов. Пациенты могут проверить число специалистов в HIRA. [1]
@@ -175,7 +171,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Дерматологические и кожные клиники в Чхондам-дон, Сеул." Версия 3ad075e0, 2026-12-30. https://mimirwiki.com/ru/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "Дерматологические и кожные клиники в Чхондам-дон, Сеул." Версия cf699120, 2026-12-30. https://mimirwiki.com/ru/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/ru/wiki/skin-clinics-in-cheongdam)

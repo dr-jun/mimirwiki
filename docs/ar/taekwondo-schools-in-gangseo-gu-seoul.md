@@ -4,7 +4,7 @@ subtitle: "دليل 18 مدرسة تايكوندو في جانجسو-غو جرى
 canonical_url: https://mimirwiki.com/ar/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: ar
 page_class: anchor
-revision_sha256: e1fa639a26ac910bf6792ada104f88ef004d084914701936c811e31b66b63fe6
+revision_sha256: f2450bacb9aa7c9bc2ee8df056482fba2bb4a2c25e4f646803b1c2fe2ee44ecc
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -56,7 +56,7 @@ translations:
 - **الساعات أو البرامج المعلنة:** 4 مدارس (Taekwoncre Studio وGayang Gold Medal وMagok S وKNSU Jungang) (بتاريخ 2026-12-30) [4]
 - **قنوات الاتصال:** 16 رقم هاتف (15 أرضي 02-، 1 افتراضي 0504-)؛ استفسار إلكتروني في مدرستين (بتاريخ 2026-12-30) [1]
 
-## النطاق والمصادر المعتمدة وقاعدة الترتيب
+## النطاق والمصادر المعتمدة
 
 يلخص هذا الدليل 18 مدرسة تايكوندو في جانجسو-غو بسول جرى التحقق منها في 2026-12-30.[1] وتأتي خمس عشرة مدرسة من سجل فرع جانجسو لجمعية التايكوندو في سول.[1] وتأتي ثلاث مدارس أخرى من ملفات Naver Place وDaangn: Taekwoncre Studio Deungchon-Gayang وGayang Gold Medal وKNSU Jungang.[2][3][6]
 
@@ -141,7 +141,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مدارس التايكوندو في جانجسو-غو، سول." الإصدار e1fa639a, 2026-12-30. https://mimirwiki.com/ar/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "مدارس التايكوندو في جانجسو-غو، سول." الإصدار f2450bac, 2026-12-30. https://mimirwiki.com/ar/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/ar/wiki/taekwondo-schools-in-gangseo-gu-seoul)

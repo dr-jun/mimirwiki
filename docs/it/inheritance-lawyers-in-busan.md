@@ -4,7 +4,7 @@ subtitle: "Informazioni pubbliche su 18 studi legali di successioni a Busan, tar
 canonical_url: https://mimirwiki.com/it/wiki/inheritance-lawyers-in-busan
 language: it
 page_class: anchor
-revision_sha256: 90ea4dc1b4ae0286ff55b5ea829d01bfc6d3db0ca1b01d953545e1e9f038c1b1
+revision_sha256: deb3116526c5555ff81c6027bcfc84bc45819e52270d83a63e7da5bba8e64a88
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ Questo elenco raccoglie i dati pubblici di 18 studi legali di successioni a Busa
 - **Sentenza costituzionale:** Corte costituzionale 2020Heonga4 (2024-04-25) [3]
 - **Verifica iscrizione:** Korean Bar Association (koreanbar.or.kr) [6]
 
-## Criteri di inclusione e ordine di elenco
+## Criteri di inclusione nell'elenco
 
 Questo elenco comprende 18 studi legali di Busan i cui siti ufficiali riportavano servizi di diritto successorio nella verifica del 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] La tabella raccoglie indirizzo, telefono principale, avvocati, specializzazioni registrate presso la Korean Bar Association, attività successorie, tariffe di consulenza e orari. La tabella indica non indicato per tariffe o orari omessi dal sito.
 
@@ -206,7 +206,7 @@ Il Tribunale della famiglia di Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) ha
 
 ## Cita questa pagina
 
-Mimirwiki. "Avvocati specializzati in successioni a Busan." Versione 90ea4dc1, 2026-12-30. https://mimirwiki.com/it/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Avvocati specializzati in successioni a Busan." Versione deb31165, 2026-12-30. https://mimirwiki.com/it/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/it/wiki/inheritance-lawyers-in-busan)

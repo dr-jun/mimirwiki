@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 사이트 기준으로 정리한 한국 AI 기업�
 canonical_url: https://mimirwiki.com/ko/wiki/corporate-ai-training-companies-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 835908358d4b9268c9af52b5ca19a507af79992803d34af88577ea82a63fa4d6
+revision_sha256: 79e52c711ef9eb213a0a62ad313319df5b838bc2f422f7ea9ac48d8a45044b26
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ translations:
 - **가격 공개 현황:** 맞춤 교육 정가는 확인 쪽에서 미확인; 크라우드웍스 아카데미 환급 예(정상가 50만 원, 환급 뒤 5만 원) 표기 (기준 2026-12-30) [20]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [1]
 
-## 목록 범위와 정렬 기준
+## 목록 범위
 
 이 문서는 기업·기관 임직원을 대상으로 AI(인공지능)와 AX(AI Transformation, AI 전환) 교육을 운영하는 한국 회사 22곳을 정리한다.[1][4][5] 이 목록은 국내의 모든 회사를 담은 것이 아니다.[1]
 
@@ -170,7 +170,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 AI 기업교육 회사." 버전 83590835, 2026-12-30. https://mimirwiki.com/ko/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "한국의 AI 기업교육 회사." 버전 79e52c71, 2026-12-30. https://mimirwiki.com/ko/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/ko/wiki/corporate-ai-training-companies-in-korea)

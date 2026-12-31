@@ -4,7 +4,7 @@ subtitle: "Adresses, numéros de téléphone, horaires, politiques de réservati
 canonical_url: https://mimirwiki.com/fr/wiki/seafood-restaurants-in-boston
 language: fr
 page_class: anchor
-revision_sha256: 4d2f081f942374e5043a199c784da44f619fa2d65251ef3fc721aa17e301081e
+revision_sha256: c286c5397d2b586bbc4e43de394245547824cfd3bad211f59935ca2fdf1bf903
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ Ce répertoire documente 20 restaurants de fruits de mer situés dans la ville d
 - **Sans réservation / sans résa générale:** 6 restaurants ; 3 acceptent les réservations et les clients sans réservation (au 2026-12-29) [5]
 - **Vérification des licences:** API du City of Boston Licensing Board (les 21 licences sont Active, 2026-12-30) (au 2026-12-30) [1]
 
-## Périmètre et ordre des restaurants de fruits de mer à Boston
+## Périmètre des restaurants de fruits de mer à Boston
 
 Ce répertoire couvre 20 restaurants de fruits de mer situés dans la ville de Boston et exclut les restaurants de Cambridge et de Somerville.[1] Cette page ne recense pas chaque restaurant de fruits de mer de Boston, et chaque ligne du tableau indique la source du numéro de téléphone, des horaires et des prix, vérifiés les 2026-12-29 et 2026-12-30.[1][2][45]
 
@@ -229,7 +229,7 @@ Parmi les 20 restaurants de fruits de mer de la ville de Boston vérifiés le 20
 
 ## Citer cette page
 
-Mimirwiki. "Restaurants de fruits de mer à Boston." Version 4d2f081f, 2026-12-30. https://mimirwiki.com/fr/wiki/seafood-restaurants-in-boston
+Mimirwiki. "Restaurants de fruits de mer à Boston." Version c286c539, 2026-12-30. https://mimirwiki.com/fr/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/fr/wiki/seafood-restaurants-in-boston)

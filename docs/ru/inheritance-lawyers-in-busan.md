@@ -4,7 +4,7 @@ subtitle: "Публичные сведения о 18 юридических оф
 canonical_url: https://mimirwiki.com/ru/wiki/inheritance-lawyers-in-busan
 language: ru
 page_class: anchor
-revision_sha256: 13d47c4484a1784f02b2ff2a8a8ee864cf9c62bdd688792b87da1eacfeb97895
+revision_sha256: fca43eaabf2e0ca14fb3c7a18a065ff0eeac2a7fe449fcdd309f49e0cb3f5e1e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -57,7 +57,7 @@ translations:
 - **Решение Конституционного суда:** Дело 2020Heonga4 (2024-04-25) [3]
 - **Проверка регистрации:** Корейская ассоциация адвокатов (koreanbar.or.kr) [6]
 
-## Критерии включения и порядок списка
+## Критерии включения
 
 Справочник включает 18 юридических офисов Пусана, чьи официальные сайты указывали услуги по наследству при проверке 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Таблица фиксирует адрес, основной телефон, адвокатов, зарегистрированные специализации Корейской ассоциации адвокатов, направления наследства, тарифы консультаций и часы работы. Таблица отмечает отсутствующие тарифы или часы словами не указано.
 
@@ -206,7 +206,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Адвокаты по наследственному праву в Пусане." Версия 13d47c44, 2026-12-30. https://mimirwiki.com/ru/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Адвокаты по наследственному праву в Пусане." Версия fca43eaa, 2026-12-30. https://mimirwiki.com/ru/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/ru/wiki/inheritance-lawyers-in-busan)

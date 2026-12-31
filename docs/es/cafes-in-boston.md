@@ -4,7 +4,7 @@ subtitle: "Directorio neutral de 18 cafeterías verificadas en 15 barrios de Bos
 canonical_url: https://mimirwiki.com/es/wiki/cafes-in-boston
 language: es
 page_class: anchor
-revision_sha256: c31e6b01ecb01d27ceed0d0f22210ad31689db5690e2de1f30938a0ab60740a2
+revision_sha256: 7eae72527bd1098fea6dcb727732e6429808dbac5266a44930463a212bccc6c8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -55,7 +55,7 @@ Las cafeterías en Boston abarcan cafeterías independientes, panaderías-cafete
 - **Reservas de mesa indicadas:** Beacon Hill Books & Cafe (OpenTable, hasta 8 comensales); Tatte (solo acceso directo sin reserva) (al 2026-12-30) [5]
 - **Fecha de verificación:** 2026-12-30 [1]
 
-## Alcance y orden editorial de las cafeterías en Boston
+## Alcance de las cafeterías en Boston
 
 Este directorio neutral de referencia abarca 18 cafeterías de la Ciudad de Boston en 15 barrios al 2026-12-30.[1][24] Esta página no representa un censo exhaustivo de todas las cafeterías de Boston. Mimirwiki verificó las direcciones, los teléfonos, los horarios de apertura y los precios de menú el 2026-12-30.[1][3] Mimirwiki obtuvo estos datos de sitios web oficiales de cafeterías, menús oficiales en PDF, plataformas de pedidos y licencias de la Ciudad de Boston.[1][5][31]
 
@@ -243,7 +243,7 @@ Solo 4 de las 18 cafeterías incluidas publicaron precios de menú al 2026-12-30
 
 ## Citar esta página
 
-Mimirwiki. "Cafeterías en Boston." Versión c31e6b01, 2026-12-30. https://mimirwiki.com/es/wiki/cafes-in-boston
+Mimirwiki. "Cafeterías en Boston." Versión 7eae7252, 2026-12-30. https://mimirwiki.com/es/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/cafes-in-boston](https://mimirwiki.com/es/wiki/cafes-in-boston)

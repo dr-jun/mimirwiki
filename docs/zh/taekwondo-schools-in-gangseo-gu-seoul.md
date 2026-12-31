@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的首尔江西区18家跆拳道馆地址、联系方
 canonical_url: https://mimirwiki.com/zh/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: zh
 page_class: anchor
-revision_sha256: d8dcd64af87c4b607794a83eb4bf4de5f5c83fe3e95942487c1098106fd2cf43
+revision_sha256: eddffe80b209b424d4bf92a1f5fe640e53e6dff07e2d57c9c1ca5be7eefb2f57
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -56,7 +56,7 @@ translations:
 - **公开时间或课程:** 4家（Taekwoncre Studio、加阳金牌、麻谷S、韩国体大中央） (截至 2026-12-30) [4]
 - **联系方式公开:** 登记电话16家（02- 15家、0504- 1家），线上/消息咨询2家 (截至 2026-12-30) [1]
 
-## 收录范围、核实来源与排列原则
+## 收录范围与核实来源
 
 本文档整理2026-12-30核实的首尔江西区18家跆拳道馆公开注册资料。[1] 其中15家确认自首尔特别市跆拳道协会江西区分会注册名录。[1] 其余3家（Taekwoncre Studio登村加阳店、加阳金牌跆拳道馆、韩国体大中央跆拳道）确认自Naver Place与Daangn商家主页。[2][3][6]
 
@@ -141,7 +141,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "首尔江西区跆拳道馆." 版本 d8dcd64a, 2026-12-30. https://mimirwiki.com/zh/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "首尔江西区跆拳道馆." 版本 eddffe80, 2026-12-30. https://mimirwiki.com/zh/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/zh/wiki/taekwondo-schools-in-gangseo-gu-seoul)

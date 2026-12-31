@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 페이지 기준으로 정리한 한국 기업보�
 canonical_url: https://mimirwiki.com/ko/wiki/corporate-insurance-consultants-in-korea
 language: ko
 page_class: anchor
-revision_sha256: db9d4e0727d7aec8cedbd16ebe9c1ce06289ccd8b44e25c8128ce99b4c24527f
+revision_sha256: ff1feffa67dd9ba45896a6662feafce310c5cb2fe7560662febf023956c300c9
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ translations:
 - **등록 확인처:** 중개사: 금융감독원 등록여부 조회 / 대리점: 손해보험협회·생명보험협회 / 설계사·법인대리점 공시: e-클린보험서비스 (기준 2026-12-30) [29]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [2]
 
-## 목록 범위와 정렬 원칙
+## 목록 범위
 
 이 문서는 기업 화재, 적하, 건설공사, 배상책임, 사이버 보험 등을 상담하는 한국 기업보험 상담 회사 19곳을 정리한다.[2][5][13] 이 문서는 국내 모든 보험대리점과 보험중개사를 망라한 전수 조사가 아니다.[1]
 
@@ -108,10 +108,6 @@ translations:
 독자는 [공장 화재보험을 상담하는 곳](https://mimirwiki.com/ko/wiki/factory-fire-insurance-in-korea) 문서에서 공장 화재보험과 의무가입 기준을 확인할 수 있다.[2] 수출입 화물 보험 정보는 [적하보험을 상담하는 곳](https://mimirwiki.com/ko/wiki/marine-cargo-insurance-in-korea) 문서에 정리되어 있다.[2]
 
 ## 자주 묻는 질문
-
-### 이 문서에 실린 한국 기업보험 상담 회사 19곳은 어떤 순서로 정렬되어 있습니까?
-
-이 문서는 전수 조사가 아닙니다. [1][2][5]
 
 ### 한국기업보험센터(KCIC)의 위치, 대표전화, 상담 방법은 무엇입니까?
 
@@ -179,7 +175,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 기업보험 상담 회사." 버전 db9d4e07, 2026-12-30. https://mimirwiki.com/ko/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "한국의 기업보험 상담 회사." 버전 ff1feffa, 2026-12-30. https://mimirwiki.com/ko/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/ko/wiki/corporate-insurance-consultants-in-korea)

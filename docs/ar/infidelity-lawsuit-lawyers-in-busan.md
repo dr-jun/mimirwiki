@@ -4,7 +4,7 @@ subtitle: "بيانات عامة لـ 18 مكتب محاماة لدعاوى ال
 canonical_url: https://mimirwiki.com/ar/wiki/infidelity-lawsuit-lawyers-in-busan
 language: ar
 page_class: anchor
-revision_sha256: 8de574007c8616597a95c4306b19e56fb18cf211a388b475c3d2846fcc8782c4
+revision_sha256: dc1f7e06c2cc789993fbcc9118f6f2ae7b1c68f7fe75998c94bcab52d0b61ad5
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ translations:
 - **سوابق المحكمة العليا:** 2011Meu2997 (هيئة عامة)، 2021Da253154/253161، 2025Meu10716 [4]
 - **التحقق من التسجيل:** نقابة المحامين الكورية (koreanbar.or.kr) [9]
 
-## معايير الإدراج وسياسة الترتيب
+## معايير الإدراج
 
 يشمل هذا الدليل 18 مكتب محاماة في بوسان أعلنت مواقعها الرسمية خدمات دعاوى الخيانة ضد طرف ثالث في 2026-12-30.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] يسجل الجدول عنوان كل مكتب وهاتفه ومحاميه وتخصصاته المسجلة لدى نقابة المحامين الكورية وأعماله ورسوم الاستشارة وساعاته. يضع الجدول عبارة غير مذكور لكل رسوم أو ساعات لم ينشرها الموقع الرسمي.
 
@@ -216,7 +216,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "محامو دعاوى الخيانة الزوجية في بوسان." الإصدار 8de57400, 2026-12-30. https://mimirwiki.com/ar/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "محامو دعاوى الخيانة الزوجية في بوسان." الإصدار dc1f7e06, 2026-12-30. https://mimirwiki.com/ar/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/ar/wiki/infidelity-lawsuit-lawyers-in-busan)

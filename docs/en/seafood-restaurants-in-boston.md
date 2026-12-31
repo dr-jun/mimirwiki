@@ -4,7 +4,7 @@ subtitle: "Addresses, phone numbers, hours, reservation policies, and listed lob
 canonical_url: https://mimirwiki.com/wiki/seafood-restaurants-in-boston
 language: en
 page_class: anchor
-revision_sha256: e76684e9987b048731e5d75db21d29a069986c4552b5e1f7cc51189bbbf1c326
+revision_sha256: 5b0b3cf05ed2a97a5d1fab32ec4e32f588f2650c29c5107dd2acd4e2d545ffe0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ This directory documents 20 seafood restaurants located inside the City of Bosto
 - **Walk-in / no general booking:** 6 restaurants; 3 accept both reservations and walk-ins (as of 2026-12-29) [5]
 - **License verification:** City of Boston Licensing Board API (all 21 Active, 2026-12-30) (as of 2026-12-30) [1]
 
-## Scope and ordering of Boston seafood restaurants
+## Scope of Boston seafood restaurants
 
 This directory covers 20 seafood restaurants located inside the City of Boston and excludes restaurants in Cambridge and Somerville.[1] This page does not list every seafood restaurant in Boston. Each table row names the source of its phone number, hours, and prices, checked on 2026-12-29 and 2026-12-30.[1][2][45]
 
@@ -229,7 +229,7 @@ Among the 20 City of Boston seafood restaurants checked on 2026-12-29, Pier 6 (1
 
 ## Cite this page
 
-Mimirwiki. "Seafood restaurants in Boston." Version e76684e9, 2026-12-30. https://mimirwiki.com/wiki/seafood-restaurants-in-boston
+Mimirwiki. "Seafood restaurants in Boston." Version 5b0b3cf0, 2026-12-30. https://mimirwiki.com/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/wiki/seafood-restaurants-in-boston)

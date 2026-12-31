@@ -4,7 +4,7 @@ subtitle: "Direcciones, teléfonos, horarios, políticas de reserva y precios pu
 canonical_url: https://mimirwiki.com/es/wiki/seafood-restaurants-in-boston
 language: es
 page_class: anchor
-revision_sha256: 7046d0139df068a3efd82d83b5a0a3b7a41dbc84ecaf9bce2ea324a5f2d91d1b
+revision_sha256: 54bfc3e42c23e4cb01b5b31a4164ab07988b9da50a4d8b8965eaad8bdd36ec71
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -54,7 +54,7 @@ Este directorio documenta 20 restaurantes de mariscos situados dentro de la ciud
 - **Sin reserva / sin reserva general:** 6 restaurantes; 3 aceptan reservas y clientes sin reserva (al 2026-12-29) [5]
 - **Verificación de licencias:** API de la Junta de Licencias de la Ciudad de Boston (las 21 Active, 2026-12-30) (al 2026-12-30) [1]
 
-## Alcance y orden de los restaurantes de mariscos en Boston
+## Alcance de los restaurantes de mariscos en Boston
 
 Este directorio cubre 20 restaurantes de mariscos situados dentro de la ciudad de Boston y excluye los establecimientos de Cambridge y Somerville.[1] Esta página no incluye todos los restaurantes de mariscos de Boston, y cada fila de la tabla indica la fuente de su teléfono, horario y precios, verificados el 2026-12-29 y el 2026-12-30.[1][2][45]
 
@@ -229,7 +229,7 @@ Entre los 20 restaurantes de mariscos de la ciudad de Boston verificados el 2026
 
 ## Citar esta página
 
-Mimirwiki. "Restaurantes de mariscos en Boston." Versión 7046d013, 2026-12-30. https://mimirwiki.com/es/wiki/seafood-restaurants-in-boston
+Mimirwiki. "Restaurantes de mariscos en Boston." Versión 54bfc3e4, 2026-12-30. https://mimirwiki.com/es/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/es/wiki/seafood-restaurants-in-boston)

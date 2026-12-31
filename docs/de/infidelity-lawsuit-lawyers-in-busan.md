@@ -4,7 +4,7 @@ subtitle: "Öffentliche Angaben zu 18 Kanzleien für Ehebruchsklagen in Busan, B
 canonical_url: https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan
 language: de
 page_class: anchor
-revision_sha256: 5aa8f7d5f8263c33b58599de43ff34ccb1b030250bf4b8a5c079796d09af4d9e
+revision_sha256: cfbd9e2ee25ce2ce94ffdbd31c905091276051479daec949eaa171e5786f58fd
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ Dieses Verzeichnis stellt öffentliche Angaben zu 18 Anwaltskanzleien in Busan z
 - **Wichtige Urteile:** Oberster Gerichtshof 2011Meu2997 (Plenum), 2021Da253154/253161, 2025Meu10716 [4]
 - **Zulassungs- und Disziplinarprüfung:** Korean Bar Association (koreanbar.or.kr) [9]
 
-## Aufnahmekriterien und Reihenfolge
+## Aufnahmekriterien
 
 Dieses Verzeichnis enthält 18 Kanzleien in Busan, deren offizielle Websites am 2026-12-30 Leistungen zu Ehebruchsklagen gegen Dritte aufführten.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] Die Tabelle erfasst Adresse, Hauptrufnummer, Anwälte, Fachregistrierungen der Korean Bar Association, Tätigkeitsbereich, Beratungsgebühr sowie Zeiten jeder Kanzlei. Die Tabelle kennzeichnet fehlende Angaben zu Gebühren oder Zeiten als nicht angegeben.
 
@@ -216,7 +216,7 @@ Nach Familienverfahrensgesetz Art. 2 und Art. 50 fallen scheidungsbedingte Dritt
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Anwälte für Ehebruchsklagen in Busan." Version 5aa8f7d5, 2026-12-30. https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "Anwälte für Ehebruchsklagen in Busan." Version cfbd9e2e, 2026-12-30. https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan)

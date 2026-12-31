@@ -4,7 +4,7 @@ subtitle: "2026-12-30 को सत्यापित गंगसो-गु क
 canonical_url: https://mimirwiki.com/hi/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: hi
 page_class: anchor
-revision_sha256: 9b1966ec2229e2af161f325f326675ac4a96b454908aed5b3872f347b36b0d85
+revision_sha256: 23a9dd99d23511f1b0451335e45939281888c3df7e38a421e60877042fb819ef
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -56,7 +56,7 @@ translations:
 - **समय या कक्षा विवरण:** 4 स्कूल (Taekwoncre Studio, Gayang Gold Medal, Magok S, KNSU Jungang) (स्थिति 2026-12-30) [4]
 - **संपर्क माध्यम:** 16 फ़ोन नंबर (15 लैंडलाइन 02-, 1 वर्चुअल 0504-); 2 ऑनलाइन/मैसेज पूछताछ (स्थिति 2026-12-30) [1]
 
-## दायरा, सत्यापित स्रोत और क्रम नीति
+## दायरा और सत्यापित स्रोत
 
 यह निर्देशिका 2026-12-30 को सत्यापित गंगसो-गु, सियोल के 18 ताइक्वांडो स्कूलों का सारांश देती है।[1] पंद्रह स्कूल सियोल ताइक्वांडो एसोसिएशन की गंगसो-गु शाखा सूची से लिए गए हैं।[1] तीन अन्य स्कूल Naver Place और Daangn से सत्यापित हैं: Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal और KNSU Jungang।[2][3][6]
 
@@ -141,7 +141,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सियोल के गंगसो-गु में ताइक्वांडो स्कूल." संस्करण 9b1966ec, 2026-12-30. https://mimirwiki.com/hi/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "सियोल के गंगसो-गु में ताइक्वांडो स्कूल." संस्करण 23a9dd99, 2026-12-30. https://mimirwiki.com/hi/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/hi/wiki/taekwondo-schools-in-gangseo-gu-seoul)

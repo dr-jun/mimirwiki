@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 홈페이지 확인 기준 한국 스타트업 액�
 canonical_url: https://mimirwiki.com/ko/wiki/seed-investment-terms-of-accelerators-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 3b2fac9c8eff7d0043cde27b6340d7c660ca98883e95ee2983e5d9afe454204a
+revision_sha256: 4d1d2b3c857a569aedebf5e7e0b56494afd7df93641767601bb4a1da5fddd2e7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -55,7 +55,7 @@ translations:
 - **2026 TIPS 일반 트랙:** R&D 2년 최대 8억 원 + 비R&D 최대 3억 원 (기준 2026-12-30) [11]
 - **자료 확인일:** 2026-12-30 (각 기관 공식 홈페이지 직접 확인) (기준 2026-12-30) [2]
 
-## 한국 액셀러레이터 시드 투자 조건 비교의 범위와 정렬 기준
+## 한국 액셀러레이터 시드 투자 조건 비교의 범위
 
 이 문서는 2026-12-30 한국 스타트업 액셀러레이터 20곳의 공식 홈페이지를 직접 확인해 공개된 시드 투자 금액과 지분 조건을 정리한다.[2][4] 공식 홈페이지에 고정 투자 금액이나 지분율이 없는 항목은 미표기로 적는다.[13][15]
 
@@ -177,7 +177,7 @@ Post-money(투자 후 기업가치)는 투자금이 납입된 뒤 회사의 전�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국 액셀러레이터의 투자 금액과 지분 조건." 버전 3b2fac9c, 2026-12-30. https://mimirwiki.com/ko/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "한국 액셀러레이터의 투자 금액과 지분 조건." 버전 4d1d2b3c, 2026-12-30. https://mimirwiki.com/ko/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/ko/wiki/seed-investment-terms-of-accelerators-in-korea)

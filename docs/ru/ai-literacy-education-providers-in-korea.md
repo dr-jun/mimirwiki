@@ -4,7 +4,7 @@ subtitle: "Справочник 21 государственной платфор
 canonical_url: https://mimirwiki.com/ru/wiki/ai-literacy-education-providers-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 0059908a27ebf9acdf7eacd271e3c213970d911872ee1a809e6b4a49beff149b
+revision_sha256: 16ff04339df68d7aa03e1bf5c652b2102e87c100f73dba3145deaf323ea75dc6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ translations:
 - **Структура оплаты:** Бесплатные онлайн-/гос-/волонтерские программы, субсидии, платные VOD, корпоративные сметы (на 2026-12-30) [3]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [1]
 
-## Охват и правило сортировки
+## Охват списка
 
 В этом справочнике собрана 21 организация, обучающая ИИ-грамотности в Южной Корее: государственные платформы, онлайн-университет, некоммерческие ассоциации и частные академии.[1][7][22] Данная страница не является полным перечнем всех учебных организаций по ИИ в Южной Корее.[1]
 
@@ -104,10 +104,6 @@ ABLEARN и Elice не публикуют фиксированные корпор
 Владельцы малого бизнеса могут изучить справочник [Обучение ИИ для малого бизнеса в Корее](https://mimirwiki.com/ru/wiki/ai-education-for-small-business-owners-in-korea).[1] Для живых занятий доступны разделы [Онлайн-курсы ИИ в прямом эфире в Корее](https://mimirwiki.com/ru/wiki/live-online-ai-classes-in-korea) и [Компании корпоративного обучения ИИ в Южной Корее](https://mimirwiki.com/ru/wiki/corporate-ai-training-companies-in-korea).[1][4]
 
 ## Частые вопросы
-
-### В каком порядке расположены 21 организация по ИИ-грамотности в этом справочнике?
-
-Список не является полным. [1][4][5]
 
 ### Какие бесплатные онлайн-платформы предлагают обучение ИИ-грамотности в Южной Корее?
 
@@ -166,7 +162,7 @@ ABLEARN и Elice не публикуют фиксированные корпор
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Организации по обучению ИИ-грамотности в Корее." Версия 0059908a, 2026-12-30. https://mimirwiki.com/ru/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "Организации по обучению ИИ-грамотности в Корее." Версия 16ff0433, 2026-12-30. https://mimirwiki.com/ru/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/ru/wiki/ai-literacy-education-providers-in-korea)

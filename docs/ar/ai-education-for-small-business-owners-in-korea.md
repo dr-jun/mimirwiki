@@ -4,7 +4,7 @@ subtitle: "دليل يضم 17 برنامجا عاما ومؤسسة ومنصة و
 canonical_url: https://mimirwiki.com/ar/wiki/ai-education-for-small-business-owners-in-korea
 language: ar
 page_class: anchor
-revision_sha256: 074f539b35ae4bc3fcc1bdc30d5f074f83af41fc9835e59a0453e9e93a727095
+revision_sha256: 750971c7899c97bdf3756fe525e45cb71cb1db07c65743cd4a14ed0c88274c1d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -53,7 +53,7 @@ translations:
 - **نماذج الرسوم:** برامج مجانية بدعم حكومي 100%، VOD مجاني، تبرع بالمهارات، دورات مدفوعة (بتاريخ 2026-12-30) [18]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [1]
 
-## نطاق الدليل وقاعدة الترتيب
+## نطاق الدليل
 
 يعرض هذا الدليل 17 جهة وبرنامجا عاما في كوريا الجنوبية تقدم تعليما عمليا في الذكاء الاصطناعي لأصحاب المشاريع الصغيرة والمؤسسين المنفردين.[1][10][18] لا يشمل هذا الدليل جميع برامج تدريب المشاريع الصغيرة في كوريا الجنوبية على نحو كامل.[1]
 
@@ -156,7 +156,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تعليم الذكاء الاصطناعي لأصحاب المشاريع الصغيرة في كوريا." الإصدار 074f539b, 2026-12-30. https://mimirwiki.com/ar/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "تعليم الذكاء الاصطناعي لأصحاب المشاريع الصغيرة في كوريا." الإصدار 750971c7, 2026-12-30. https://mimirwiki.com/ar/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/ar/wiki/ai-education-for-small-business-owners-in-korea)

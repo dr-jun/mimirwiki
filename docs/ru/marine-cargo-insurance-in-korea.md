@@ -4,7 +4,7 @@ subtitle: "Справочник 15 агентств, брокеров, стра�
 canonical_url: https://mimirwiki.com/ru/wiki/marine-cargo-insurance-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 2a5309a6ea28c80ff4499a97dc6766cf8ca7768aeaa239907073e43ee78b0e3b
+revision_sha256: 377b2b2e38e2861c6b4f1471559596d30d59c4e3c9f41ce121950827632f5c55
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -53,7 +53,7 @@ translations:
 - **Реестр проверки:** Брокеры: реестр FSS; Агентства: KNIA или KLIA; Консультанты и раскрытие GA: e-Clean Insurance Service (на 2026-12-30) [13]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [3]
 
-## Охват и правило сортировки
+## Охват списка
 
 Данный справочник представляет 14 южнокорейских поставщиков страхования экспортно-импортных грузов вместе с Korea Trade Insurance Corporation (K-SURE) для разграничения ролей.[2][3][6] Страница не является полным перечнем по Южной Корее.[1]
 
@@ -104,10 +104,6 @@ Mimirwiki проверил адреса, телефоны, график и ус�
 Общий перечень агентств и брокеров приведён на странице [Консультанты по корпоративному страхованию в Корее](https://mimirwiki.com/ru/wiki/corporate-insurance-consultants-in-korea).[3] Пожарное страхование заводов и требования закона описаны на странице [Страхование заводов от пожара в Корее](https://mimirwiki.com/ru/wiki/factory-fire-insurance-in-korea).[3]
 
 ## Частые вопросы
-
-### В каком порядке расположены 15 организаций по страхованию морских грузов?
-
-Страница не является полным перечнем. [1][3][6]
 
 ### Предоставляет ли Korea Trade Insurance Corporation (K-SURE) страхование физического ущерба грузам?
 
@@ -172,7 +168,7 @@ Korea Corporation Insurance Center (KCIC) по адресу 1302 Astar Tower Mag
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Страхование морских грузов в Корее." Версия 2a5309a6, 2026-12-30. https://mimirwiki.com/ru/wiki/marine-cargo-insurance-in-korea
+Mimirwiki. "Страхование морских грузов в Корее." Версия 377b2b2e, 2026-12-30. https://mimirwiki.com/ru/wiki/marine-cargo-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/marine-cargo-insurance-in-korea](https://mimirwiki.com/ru/wiki/marine-cargo-insurance-in-korea)

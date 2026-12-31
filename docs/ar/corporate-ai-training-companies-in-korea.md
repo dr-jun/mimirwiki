@@ -4,7 +4,7 @@ subtitle: "دليل يضم 22 مزودا لتدريب الشركات على ال
 canonical_url: https://mimirwiki.com/ar/wiki/corporate-ai-training-companies-in-korea
 language: ar
 page_class: anchor
-revision_sha256: e0b6d6938e40f624b1d4f21c57e15f8c46f1ee0006e09f7468f25610c9295ff6
+revision_sha256: 00fc53ef7727b0dac1777233c7c3ba1ae12b1962875243ac37f3706e63f4287d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -52,7 +52,7 @@ translations:
 - **نموذج التسعير:** لم يتم العثور على أسعار معلنة للتدريب المخصص؛ تدرج Crowdworks Academy مثالا بسعر عادي 500,000 KRW / و50,000 KRW بعد الاسترداد (بتاريخ 2026-12-30) [20]
 - **تاريخ التحقق:** 2026-12-30 (بتاريخ 2026-12-30) [1]
 
-## النطاق وقاعدة الترتيب
+## النطاق
 
 يعرض هذا الدليل ملفات 22 شركة في كوريا الجنوبية تقدم تدريبا على الذكاء الاصطناعي (AI) والتحول بالذكاء الاصطناعي (AX) لموظفي الشركات والقطاع العام.[1][4][5] لا تشمل هذه القائمة كل الشركات في كوريا الجنوبية.[1]
 
@@ -170,7 +170,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "شركات تدريب الشركات على الذكاء الاصطناعي في كوريا الجنوبية." الإصدار e0b6d693, 2026-12-30. https://mimirwiki.com/ar/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "شركات تدريب الشركات على الذكاء الاصطناعي في كوريا الجنوبية." الإصدار 00fc53ef, 2026-12-30. https://mimirwiki.com/ar/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/ar/wiki/corporate-ai-training-companies-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Публичные сведения о 18 адвокатских бю
 canonical_url: https://mimirwiki.com/ru/wiki/infidelity-lawsuit-lawyers-in-busan
 language: ru
 page_class: anchor
-revision_sha256: 8be78f87593cd4f583c2583ffe60eef840173541d67023ba8beea5b95697320c
+revision_sha256: 1bf7e921cbabdcfc6e0bedfb823bde4319b59d5817c4cfe6a18ab24aadf65031
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ translations:
 - **Ключевые прецеденты:** Верховный суд 2011Meu2997 (пленум), 2021Da253154/253161, 2025Meu10716 [4]
 - **Проверка регистрации:** Korean Bar Association (koreanbar.or.kr) [9]
 
-## Критерии включения и порядок списка
+## Критерии включения
 
 Настоящий справочник включает 18 бюро в Пусане, официальные сайты которых при проверке 2026-12-30 указывали ведение исков за измену против третьих лиц.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] Таблица фиксирует адрес, телефон, адвокатов, специализации в Korean Bar Association, заявленные услуги, тарифы консультаций и часы работы каждого бюро. Таблица отмечает отсутствующие на сайтах тарифы или часы как не указано.
 
@@ -216,7 +216,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Адвокаты по искам за измену в Пусане." Версия 8be78f87, 2026-12-30. https://mimirwiki.com/ru/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "Адвокаты по искам за измену в Пусане." Версия 1bf7e921, 2026-12-30. https://mimirwiki.com/ru/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/ru/wiki/infidelity-lawsuit-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式サイトを確認した韓国のAIリテラシー
 canonical_url: https://mimirwiki.com/ja/wiki/ai-literacy-education-providers-in-korea
 language: ja
 page_class: anchor
-revision_sha256: faea448c7bcdb3ba53288c5136fad0a2b357a21a4e3347f767f0eb631a3770dd
+revision_sha256: 988d90d4531df6c5b609543f2418e4049d736eff8c59f8a37174280872b99531
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -53,7 +53,7 @@ translations:
 - **費用体系:** 無料オンライン・公的・才能寄付、国費支援、有料VOD、企業・機関向け個別見積 (時点 2026-12-30) [3]
 - **確認日:** 2026-12-30 (時点 2026-12-30) [1]
 
-## 対象範囲と掲載順の基準
+## 対象範囲の基準
 
 本記事は韓国でAIリテラシー教育を実施する公共プラットフォーム、サイバー大学、非営利団体、民間教育機関の21か所を整理している。[1][7][22] 本一覧は韓国内の全AI教育機関を網羅する全数調査ではない。[1]
 
@@ -104,10 +104,6 @@ ABLEARNとEliceは公式サイトに固定料金を公開していません。[1
 小規模事業者向け講座は[韓国の小規模事業者向けAI教育](https://mimirwiki.com/ja/wiki/ai-education-for-small-business-owners-in-korea)に整理している。[1] ライブ授業と企業研修は[韓国のリアルタイムオンラインAI講座](https://mimirwiki.com/ja/wiki/live-online-ai-classes-in-korea)および[韓国のAI企業研修会社](https://mimirwiki.com/ja/wiki/corporate-ai-training-companies-in-korea)を参照できる。[1][4]
 
 ## よくある質問
-
-### 本一覧に掲載された韓国のAIリテラシー教育機関21か所はどのような順序で並んでいますか？
-
-本一覧は全数調査ではありません。 [1][4][5]
 
 ### 韓国でAIリテラシーを無料で学べる無料オンラインプラットフォームはどこですか？
 
@@ -166,7 +162,7 @@ ABLEARNとEliceは公式サイトに固定料金を公開していません。[1
 
 ## このページを引用する
 
-Mimirwiki. "韓国のAIリテラシー教育機関." 版 faea448c, 2026-12-30. https://mimirwiki.com/ja/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "韓国のAIリテラシー教育機関." 版 988d90d4, 2026-12-30. https://mimirwiki.com/ja/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/ja/wiki/ai-literacy-education-providers-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Aperçu des 145 opérateurs officiels TIPS en Corée du Sud (fin octo
 canonical_url: https://mimirwiki.com/fr/wiki/tips-operators-in-korea
 language: fr
 page_class: anchor
-revision_sha256: 8a74782062992ac724e9bfb9601f3bf6afbf9dcc43ed3e0824549a6ed8b8cacf
+revision_sha256: ff59c22b9fd5ee133bcf94ab9220ed79c9ea541043a4312c22458cd1ae2ad0f1
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ Ce répertoire présente les 145 opérateurs officiels du programme TIPS (Tech I
 - **Plafond R&D général 2026:** Jusqu'à 800M KRW sur 2 ans (+ jusqu'à 300M hors R&D) (au 2026-12-30) [2]
 - **Date de vérification:** 2026-12-30 (annuaire des opérateurs à fin octobre 2026) (au 2026-12-30) [1]
 
-## Fonctionnement du programme TIPS et règle de tri des opérateurs
+## Fonctionnement du programme TIPS et liste des opérateurs
 
 TIPS (Tech Incubator Program for Startups) est un dispositif du ministère sud-coréen des PME et Startups où des opérateurs privés agréés investissent d'abord dans des jeunes pousses technologiques puis les recommandent pour des subventions publiques de R&D et de commercialisation.[1][2]
 
@@ -111,7 +111,7 @@ Les agréments d'opérateurs et les critères par volet évoluent lors des revue
 
 ## Questions fréquentes
 
-### Combien d'opérateurs officiels TIPS existent en Corée du Sud et comment les 20 opérateurs listés sont-ils triés ?
+### Combien d'opérateurs officiels TIPS existent en Corée du Sud et quels sont les 20 opérateurs présentés ici ?
 
 La Corée du Sud compte 145 opérateurs officiels TIPS à fin octobre 2026. Ce répertoire détaille 20 opérateurs d'amorçage. [1][4]
 
@@ -172,7 +172,7 @@ Outre les accélérateurs, les 145 opérateurs officiels TIPS comprennent des fo
 
 ## Citer cette page
 
-Mimirwiki. "Opérateurs TIPS en Corée du Sud." Version 8a747820, 2026-12-30. https://mimirwiki.com/fr/wiki/tips-operators-in-korea
+Mimirwiki. "Opérateurs TIPS en Corée du Sud." Version ff59c22b, 2026-12-30. https://mimirwiki.com/fr/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/tips-operators-in-korea](https://mimirwiki.com/fr/wiki/tips-operators-in-korea)

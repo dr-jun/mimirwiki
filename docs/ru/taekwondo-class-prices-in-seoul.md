@@ -4,7 +4,7 @@ subtitle: "Рыночный ориентир Matring от 2026-12-07 и опуб
 canonical_url: https://mimirwiki.com/ru/wiki/taekwondo-class-prices-in-seoul
 language: ru
 page_class: anchor
-revision_sha256: ff79efc24a080826f822fa9ce98f5a192321cf614b2b6183fba18e0434d3ae32
+revision_sha256: de3b1f8851782dc89f4582d0d71e79b096044972cb1f3a4b1f67fb526d091b95
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ translations:
 - **Взрослый/прочий тариф:** 15 школ публикуют цены (5 не указано; 8 публикуют и детские, и взрослые цены) (на 2026-12-30) [15]
 - **Доплаты в источниках:** Вступительный взнос в 2 (50,000 и 10,000 KRW), автобус в 2 (10,000-20,000 KRW/мес), 16 не указано (на 2026-12-30) [21]
 
-## Рыночный ориентир Сеула и правило сортировки
+## Рыночный ориентир Сеула
 
 Обзор Matring от 2026-12-07 (проверено 2026-12-30) фиксирует медиану минимального взрослого месячного взноса на уровне 160,000 KRW среди 32 школ Сеула с открытыми ценами.[1] Полный диапазон минимальных взрослых тарифов в этом обзоре составляет от 100,000 KRW до 250,000 KRW.[1]
 
@@ -169,7 +169,7 @@ Gaon Taekwondo указывает 430,000-550,000 KRW за три месяца �
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Цены на занятия тхэквондо в Сеуле." Версия ff79efc2, 2026-12-30. https://mimirwiki.com/ru/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "Цены на занятия тхэквондо в Сеуле." Версия de3b1f88, 2026-12-30. https://mimirwiki.com/ru/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/ru/wiki/taekwondo-class-prices-in-seoul)

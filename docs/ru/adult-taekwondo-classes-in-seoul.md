@@ -4,7 +4,7 @@ subtitle: "Справочник 19 школ тхэквондо для взрос
 canonical_url: https://mimirwiki.com/ru/wiki/adult-taekwondo-classes-in-seoul
 language: ru
 page_class: anchor
-revision_sha256: bd125631506e8b26789d42660a760df9b37846304a741b3cbfea5341d6968447
+revision_sha256: b6c8d0ff18cb7149104f1f88eb2ef113dd7e729b6b4a6c2b64e399bd39c5e325
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -56,7 +56,7 @@ translations:
 - **Разовые и пакетные опции:** Damulwon (1 день), Ryun (1 урок), Blue Dragon (60 мин), Lee Dong-hee (10x/1:1), Hanyangdae Daeho (10-20x) (на 2026-12-30) [18]
 - **Стили WT и ITF:** Hyuckmoo Taekwondo Club (Тонджакку) (на 2026-12-30) [21]
 
-## Критерии отбора, источники и правило сортировки
+## Критерии отбора и источники проверки
 
 В этом справочнике собраны 19 сеульских школ тхэквондо, наличие взрослых групп в которых проверено 2026-12-30.[1][3][6][14] Редакция сверила адреса, телефоны, расписание, тарифы и каналы записи на официальных сайтах, Naver Place, в блогах, Daangn, ModuTaekwon и Matring.[1][21]
 
@@ -169,7 +169,7 @@ Hanyangdae Daeho (10, 15 или 20 занятий) и Lee Dong-hee (купон �
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Занятия тхэквондо для взрослых в Сеуле." Версия bd125631, 2026-12-30. https://mimirwiki.com/ru/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "Занятия тхэквондо для взрослых в Сеуле." Версия b6c8d0ff, 2026-12-30. https://mimirwiki.com/ru/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/ru/wiki/adult-taekwondo-classes-in-seoul)

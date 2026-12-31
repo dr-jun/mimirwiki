@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 홈페이지와 TIPS 공개 목록으로 확인한 
 canonical_url: https://mimirwiki.com/ko/wiki/startup-accelerators-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 4468d9fbcf29c7d7290eed5e371e27ab0198ea05449b6d203a43897278d87a2f
+revision_sha256: 25fa689628052338f8fdfe3eab584fc7a819496fd338b9aa234397a5b1eec5c8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **자료 확인일:** 2026-12-30 (TIPS 목록은 2026년 10월 말 기준) (기준 2026-12-30) [3]
 - **관련 목록 문서:** 투자 금액과 지분 조건, TIPS 운영사 (기준 2026-12-30) [3]
 
-## 한국 스타트업 액셀러레이터 목록의 범위와 정렬 기준
+## 한국 스타트업 액셀러레이터 목록의 범위
 
 이 문서는 2026-12-30 각 기관의 공식 홈페이지와 2026년 10월 말 기준 145곳 TIPS 공개 목록으로 확인한 한국 액셀러레이터 20곳을 정리한다.[1][3] 이 문서는 한국에 등록된 모든 창업기획자(Accelerator)를 실은 것은 아니다.[3]
 
@@ -168,7 +168,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 스타트업 액셀러레이터." 버전 4468d9fb, 2026-12-30. https://mimirwiki.com/ko/wiki/startup-accelerators-in-korea
+Mimirwiki. "한국의 스타트업 액셀러레이터." 버전 25fa6896, 2026-12-30. https://mimirwiki.com/ko/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/startup-accelerators-in-korea](https://mimirwiki.com/ko/wiki/startup-accelerators-in-korea)

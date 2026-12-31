@@ -4,7 +4,7 @@ subtitle: "Справочник 20 стартап-акселераторов Ю�
 canonical_url: https://mimirwiki.com/ru/wiki/startup-accelerators-in-korea
 language: ru
 page_class: anchor
-revision_sha256: 6f99303c445a716f84718b5b064d1f19109540012428872dc3f8a760e0e747d6
+revision_sha256: 91bacebcdc33f48163e8173ffd7cdb5f1886c7223ef8d0a37edf2da9e85dcc3b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -54,7 +54,7 @@ translations:
 - **Дата проверки:** 2026-12-30 (реестр операторов TIPS на конец октября 2026) (на 2026-12-30) [3]
 - **Связанные справочники:** Условия сид-инвестиций; операторы TIPS в Южной Корее (на 2026-12-30) [3]
 
-## Охват и порядок сортировки стартап-акселераторов Южной Кореи
+## Охват списка стартап-акселераторов Южной Кореи
 
 Этот справочник охватывает 20 стартап-акселераторов в Южной Корее, проверенных 2026-12-30 по официальным сайтам и реестру из 145 операторов TIPS на конец октября 2026 года.[1][3] Он не включает все зарегистрированные акселераторы страны.[3]
 
@@ -168,7 +168,7 @@ Bigbang Angels, Bluepoint Partners, FuturePlay, Mashup Ventures, New Paradigm In
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Стартап-акселераторы в Южной Корее." Версия 6f99303c, 2026-12-30. https://mimirwiki.com/ru/wiki/startup-accelerators-in-korea
+Mimirwiki. "Стартап-акселераторы в Южной Корее." Версия 91bacebc, 2026-12-30. https://mimirwiki.com/ru/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/startup-accelerators-in-korea](https://mimirwiki.com/ru/wiki/startup-accelerators-in-korea)

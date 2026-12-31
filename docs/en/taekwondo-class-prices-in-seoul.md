@@ -4,7 +4,7 @@ subtitle: "Matring's 2026-12-07 market benchmark and published tuition plus extr
 canonical_url: https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul
 language: en
 page_class: anchor
-revision_sha256: 7013f94b57e9b363c8e96d7160c86ba14c6dea1251028855124bae9c8a588adf
+revision_sha256: e6063d2009cf20259c7d5d8a4ff7836dd82949ee76706b4b95d58da08d169a8c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -56,7 +56,7 @@ Taekwondo class prices in Seoul cover monthly tuition, session packs, day passes
 - **Adult/other published:** 15 schools publish rates (5 not stated; 8 publish both kids and adult fees) (as of 2026-12-30) [15]
 - **Extra fee disclosure:** Join fees at 2 (50,000 & 10,000 KRW), shuttle at 2 (10,000-20,000 KRW/mo), 16 not stated (as of 2026-12-30) [21]
 
-## Seoul market benchmark and ordering policy
+## Seoul market benchmark
 
 Matring's 2026-12-07 Seoul taekwondo tuition survey (checked on 2026-12-30) reports a median minimum adult monthly fee of 160,000 KRW across 32 schools with public prices.[1] Minimum adult monthly rates across those 32 schools span 100,000 KRW to 250,000 KRW.[1]
 
@@ -169,7 +169,7 @@ Gaon Taekwondo lists 430,000-550,000 KRW for three months and 860,000-1,100,000 
 
 ## Cite this page
 
-Mimirwiki. "Taekwondo class prices in Seoul." Version 7013f94b, 2026-12-30. https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "Taekwondo class prices in Seoul." Version e6063d20, 2026-12-30. https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul)

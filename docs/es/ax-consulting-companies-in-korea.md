@@ -4,7 +4,7 @@ subtitle: "Directorio de 20 empresas de consultoría y formación en transformac
 canonical_url: https://mimirwiki.com/es/wiki/ax-consulting-companies-in-korea
 language: es
 page_class: anchor
-revision_sha256: 8d9700ed82d1123de99c0d27c9a1288c6baa2733fbc71124d654a561e3958380
+revision_sha256: 0b09f5be9ce3fbd1621f7beb4feb26bca8758dd6adc7c1ce31f8421a5f2ed0ae
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -52,7 +52,7 @@ Este directorio reúne 20 empresas de consultoría y formación en transformaci�
 - **Modelo de precios:** Precios fijos de consultoría no hallados; cursos abiertos de dic. 2026 de HelloWorldLabs: 199.000 / 390.000 / 590.000 KRW (al 2026-12-30) [22]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [1]
 
-## Alcance y regla de ordenación
+## Alcance de la lista
 
 Este directorio recoge 20 empresas de Corea del Sur que ofrecen consultoría de transformación IA (AX) junto con capacitación para plantillas.[1][4][7] Esta lista no incluye todas las empresas del país.[1]
 
@@ -166,7 +166,7 @@ Al 2026-12-30, AX Partner se especializa en auditorías de cuellos de botella, a
 
 ## Citar esta página
 
-Mimirwiki. "Empresas de consultoría AX en Corea del Sur." Versión 8d9700ed, 2026-12-30. https://mimirwiki.com/es/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "Empresas de consultoría AX en Corea del Sur." Versión 0b09f5be, 2026-12-30. https://mimirwiki.com/es/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/es/wiki/ax-consulting-companies-in-korea)

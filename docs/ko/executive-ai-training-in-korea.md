@@ -4,7 +4,7 @@ subtitle: "2026-12-30 공식 홈페이지와 과정 안내 페이지로 확인�
 canonical_url: https://mimirwiki.com/ko/wiki/executive-ai-training-in-korea
 language: ko
 page_class: anchor
-revision_sha256: 523ed0013621bd15cb8ff4fba5126cd91dfed544d0beb4d4cd5578ee8b714690
+revision_sha256: f9a7dbc7286724f95416a7b34d5a7bc74bceb2f17f4c84f29c8523436915ddd6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ translations:
 - **소재지 분포:** 서울 11곳 (사무실 10·교육 장소 1), 경기 3곳, 김해·부산 1곳, 미표기 3곳 (기준 2026-12-30) [15]
 - **자료 확인일:** 2026-12-30 (기준 2026-12-30) [1]
 
-## 한국의 임원 AI 교육 목록의 범위와 정렬 기준
+## 한국의 임원 AI 교육 목록의 범위
 
 이 문서는 2026-12-30 각 기관의 공식 홈페이지와 과정 안내 페이지로 확인한 한국 임원 AI 교육 기관 18곳을 정리한다.[1][2] 이 문서는 한국에서 활동하는 모든 기업 교육 업체를 망라하지 않는다.[1]
 
@@ -161,7 +161,7 @@ IGM세계경영연구원과 KAIST 인공지능반도체대학원이 공개 임�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국의 임원 AI 교육." 버전 523ed001, 2026-12-30. https://mimirwiki.com/ko/wiki/executive-ai-training-in-korea
+Mimirwiki. "한국의 임원 AI 교육." 버전 f9a7dbc7, 2026-12-30. https://mimirwiki.com/ko/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/executive-ai-training-in-korea](https://mimirwiki.com/ko/wiki/executive-ai-training-in-korea)

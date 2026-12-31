@@ -4,7 +4,7 @@ subtitle: "Справочник 18 провайдеров обучения ИИ 
 canonical_url: https://mimirwiki.com/ru/wiki/executive-ai-training-in-korea
 language: ru
 page_class: anchor
-revision_sha256: ed842cd6a92295b2255be1fce2bf066da9fcadd0781a27437f350f666ebdc486
+revision_sha256: 2e6641c8c00ad97140de085e6d2cf921eaadd7cde3ea206d8425a828f82487b0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -53,7 +53,7 @@ translations:
 - **География:** Сеул (10 офисов и 1 площадка), Кёнгидо (3), Кимхэ и Пусан (1), не указано (3) (на 2026-12-30) [15]
 - **Дата проверки:** 2026-12-30 (на 2026-12-30) [1]
 
-## Охват и порядок списка программ обучения ИИ для руководителей в Корее
+## Охват списка программ обучения ИИ для руководителей в Корее
 
 Данный справочник охватывает 18 провайдеров обучения ИИ для руководителей в Южной Корее, проверенных 2026-12-30 по официальным сайтам и страницам курсов.[1][2] Справочник не включает все компании корпоративного обучения в Южной Корее.[1]
 
@@ -161,7 +161,7 @@ IGM и KAIST Graduate School of AI Semiconductor проводят соответ
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Обучение ИИ для руководителей в Южной Корее." Версия ed842cd6, 2026-12-30. https://mimirwiki.com/ru/wiki/executive-ai-training-in-korea
+Mimirwiki. "Обучение ИИ для руководителей в Южной Корее." Версия 2e6641c8, 2026-12-30. https://mimirwiki.com/ru/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/executive-ai-training-in-korea](https://mimirwiki.com/ru/wiki/executive-ai-training-in-korea)

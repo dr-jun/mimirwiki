@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 18 Agenturen, Maklern, Versicherern, Gegenseitigkeits
 canonical_url: https://mimirwiki.com/de/wiki/factory-fire-insurance-in-korea
 language: de
 page_class: anchor
-revision_sha256: 54e889f92cd642907b586c105a2ea090ad3504dc78a6b914972ed805fdf44aff
+revision_sha256: c5fc50f16b0e9b1c1ca39df696f1363051587490b225319c58f4d6016c9b36fc
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -53,7 +53,7 @@ Dieses Verzeichnis listet 18 Stellen für Fabrik-Feuerversicherung in Südkorea,
 - **Registerabfrage:** Makler: FSS-Register; Agenturen: KNIA oder KLIA; Beraterdaten und GA-Offenlegungen: e-Clean Insurance Service (Stand 2026-12-30) [29]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [6]
 
-## Umfang und Sortierregel
+## Umfang der Liste
 
 Dieses Verzeichnis beschreibt 18 südkoreanische Stellen rund um Fabrik-Feuerversicherung und Sach-Allgefahrenversicherung (PAR), darunter Agenturen, Makler, Versicherer, ein Hilfswerk und die gesetzliche Prüfstelle.[4][5][6] Diese Seite ist keine vollständige Erhebung aller Anbieter in Südkorea.[3]
 
@@ -107,10 +107,6 @@ Mimirwiki überprüfte Gesetzeszitate, Adressen, Telefonnummern, Zeiten und Deck
 Allgemeine Firmenversicherungsberater stehen unter [Firmenversicherungsberater in Korea](https://mimirwiki.com/de/wiki/corporate-insurance-consultants-in-korea).[6] Anbieter für Im- und Export-Güterpolicen stehen unter [Transportversicherung in Korea](https://mimirwiki.com/de/wiki/marine-cargo-insurance-in-korea).[6]
 
 ## Häufig gestellte Fragen
-
-### Wie sind die 18 Stellen für Fabrik-Feuerversicherung in diesem Verzeichnis geordnet?
-
-Diese Seite ist keine vollständige Erhebung. [3][6][9]
 
 ### Welche Fabriken unterliegen in Südkorea der Pflicht zur Sondergebäude-Feuerversicherung?
 
@@ -178,7 +174,7 @@ Laut Prüfung am 2026-12-30 vergleichen KCIC, BigyoBigyo.com (10 Versicherer) un
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Fabrik-Feuerversicherung in Korea." Version 54e889f9, 2026-12-30. https://mimirwiki.com/de/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "Fabrik-Feuerversicherung in Korea." Version c5fc50f1, 2026-12-30. https://mimirwiki.com/de/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/de/wiki/factory-fire-insurance-in-korea)

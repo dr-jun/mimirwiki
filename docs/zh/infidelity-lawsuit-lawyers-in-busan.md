@@ -4,7 +4,7 @@ subtitle: "釜山地区 18 家婚外情损害赔偿律师事务所公开信息�
 canonical_url: https://mimirwiki.com/zh/wiki/infidelity-lawsuit-lawyers-in-busan
 language: zh
 page_class: anchor
-revision_sha256: a4c4c77e827952cdc7e191a1d3debff35613e862d9e110f6f1e9503a6fa89579
+revision_sha256: f13fcd6a7074f2adf06f739debcbdfb03c515b3a0e4ca7285e0724eb89810b46
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -57,7 +57,7 @@ translations:
 - **主要大法院判例:** 2011므2997（全院合议庭）、2021다253154/253161、2025므10716 [4]
 - **登记与惩戒查询:** 大韩律师协会（koreanbar.or.kr） [9]
 
-## 收录标准与排列原则
+## 收录标准
 
 本文件收录 2026 年 12 月 30 日在官方网站确认提供婚外情损害赔偿诉讼业务的 18 家釜山律师事务所。[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] 本文件统一整理各机构的地址、代表电话、负责律师、大韩律师协会专业登记、公开业务、公示咨询费及营业时间。官方网站未公开咨询费或营业时间的项目，本文件表格统一标注为未标注。
 
@@ -216,7 +216,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "釜山的婚外情损害赔偿诉讼律师." 版本 a4c4c77e, 2026-12-30. https://mimirwiki.com/zh/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "釜山的婚外情损害赔偿诉讼律师." 版本 f13fcd6a, 2026-12-30. https://mimirwiki.com/zh/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/zh/wiki/infidelity-lawsuit-lawyers-in-busan)
