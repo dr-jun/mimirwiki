@@ -4,7 +4,7 @@ subtitle: "Google DeepMind 用于精准生成图像和编辑图层的人工智�
 canonical_url: https://mimirwiki.com/zh/wiki/nano-banana-3
 language: zh
 page_class: entity
-revision_sha256: b899ffa83d4c7e09581b223d8ae16482d8d4573bc679f9be9e5f951da6ba67fb
+revision_sha256: 1bb8a893618b917e1d02c8dd679e05357a81eeee18ecd777cbc97f77f9eb9b77
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Nano Banana 3 可通过 Gemini 应用、Google AI Studio、Gemini API、Google F
 
 ## 引用本页
 
-Mimirwiki. "Nano Banana 3." 版本 b899ffa8, 2026-12-09. https://mimirwiki.com/zh/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." 版本 1bb8a893, 2026-12-09. https://mimirwiki.com/zh/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/nano-banana-3](https://mimirwiki.com/zh/wiki/nano-banana-3)

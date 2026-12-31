@@ -4,7 +4,7 @@ subtitle: "Mixture-of-Experts-Sprachmodell von Upstage mit 34 Milliarden Paramet
 canonical_url: https://mimirwiki.com/de/wiki/upstage-solar-mini-4-5
 language: de
 page_class: entity
-revision_sha256: ad023e3bd19b96fcbb74474c730449196681bc8d6737e48e245d586a7a27b10b
+revision_sha256: 986253fd261ca94dcc29ae31a65e40b063b7554c47ea79479ddb35bc56df5cf0
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Zur Freigabe meldete Upstage einen Wert von 82,4 in Terminal-Bench 2.1. Die voll
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Upstage Solar Mini 4.5." Version ad023e3b, 2026-12-07. https://mimirwiki.com/de/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." Version 986253fd, 2026-12-07. https://mimirwiki.com/de/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/de/wiki/upstage-solar-mini-4-5)

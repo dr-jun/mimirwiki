@@ -4,7 +4,7 @@ subtitle: "Upstageの総パラメータ数340億、アクティブパラメー�
 canonical_url: https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5
 language: ja
 page_class: entity
-revision_sha256: 83bd3fbcfb6c58659f0d3721016e4874c79cb5b476c9f22c0fa760434b495a6e
+revision_sha256: 7786b639456c18a0e39397b5bd6e4c20836e15c26133b72f1a8fee33ea4b26cf
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Upstageは正式提供開始時に、Terminal-Bench 2.1のスコア82.4を公表
 
 ## このページを引用する
 
-Mimirwiki. "Upstage Solar Mini 4.5." 版 83bd3fbc, 2026-12-07. https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." 版 7786b639, 2026-12-07. https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ja/wiki/upstage-solar-mini-4-5)

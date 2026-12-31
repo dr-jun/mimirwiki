@@ -4,7 +4,7 @@ subtitle: "구글 딥마인드의 정밀 이미지 생성 및 레이어 편집 A
 canonical_url: https://mimirwiki.com/ko/wiki/nano-banana-3
 language: ko
 page_class: entity
-revision_sha256: 09cbf44d2efe5873d5227acb89a8e1ba1a416069f33c374b1e6b5e8bded17b32
+revision_sha256: 20a4cd1ab948ee8b199e2a091537e74204fe36f28f7a744cc59fc2ed82acaa49
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "나노 바나나 3." 버전 09cbf44d, 2026-12-09. https://mimirwiki.com/ko/wiki/nano-banana-3
+Mimirwiki. "나노 바나나 3." 버전 20a4cd1a, 2026-12-09. https://mimirwiki.com/ko/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/nano-banana-3](https://mimirwiki.com/ko/wiki/nano-banana-3)

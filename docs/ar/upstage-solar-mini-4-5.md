@@ -4,7 +4,7 @@ subtitle: "نموذج لغوي من Upstage ببنية مزيج الخبراء (
 canonical_url: https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 language: ar
 page_class: entity
-revision_sha256: f42b2ee98ac926259354d324c1d315990ff86aa0bf5232e3f1567dbbc634c68f
+revision_sha256: a8d127c9caced5f1ac15d83ea16a85afc7b7d8551613cbb32d8693d0a01c9d0a
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Upstage Solar Mini 4.5 ‏(solar-mini-4-5-261203) نموذج لغوي ببنية
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Upstage Solar Mini 4.5." الإصدار f42b2ee9, 2026-12-07. https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." الإصدار a8d127c9, 2026-12-07. https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ar/wiki/upstage-solar-mini-4-5)

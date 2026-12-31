@@ -4,7 +4,7 @@ subtitle: "Модель ИИ от Google DeepMind для точной генер
 canonical_url: https://mimirwiki.com/ru/wiki/nano-banana-3
 language: ru
 page_class: entity
-revision_sha256: 37d844682a7b94945b55accf7057332e7e11c1332248951159b043a2c5bafdd9
+revision_sha256: 693af6ce46f0434f4a61b6b4f9bec47d287389e46734fe2fe320a364def632ba
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Nano Banana 3 доступна в приложении Gemini, Google AI Studio,
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Nano Banana 3." Версия 37d84468, 2026-12-09. https://mimirwiki.com/ru/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." Версия 693af6ce, 2026-12-09. https://mimirwiki.com/ru/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/nano-banana-3](https://mimirwiki.com/ru/wiki/nano-banana-3)

@@ -4,7 +4,7 @@ subtitle: "Multimodales Mixture-of-Experts-Modell mit offenen Gewichten und hybr
 canonical_url: https://mimirwiki.com/de/wiki/qwen4-35b-a3b
 language: de
 page_class: entity
-revision_sha256: be61b5f5b876eaf292ba85f98b4a10ad2b98d11d9604d9e29136b91cdfa9c9e1
+revision_sha256: 1d993f4b50001f47e243c665d6eb3c7ccabc4f3d2ecb8e683d3b736eaa8de024
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Qwen4-35B-A3B und Qwen4-35B-A3B-FP8 stehen unter der Apache-2.0-Lizenz. QwenClou
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Qwen4-35B-A3B." Version be61b5f5, 2026-12-08. https://mimirwiki.com/de/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." Version 1d993f4b, 2026-12-08. https://mimirwiki.com/de/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/qwen4-35b-a3b](https://mimirwiki.com/de/wiki/qwen4-35b-a3b)

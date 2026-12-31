@@ -4,7 +4,7 @@ subtitle: "科学技術情報通信部が支援し、SKT・カカオ・KTのコ�
 canonical_url: https://mimirwiki.com/ja/wiki/korea-ai-for-all
 language: ja
 page_class: concept
-revision_sha256: e6bd687c6c3d2fedb99a10d35c6b03d70f8f06e5189b3ffe6559da19d425852a
+revision_sha256: 3080decac061e3be52cf16626d021f284435e00a5549d3ef1f967dce07be60a2
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ MSITと各コンソーシアムは、KTX乗車券の予約、公的証明書の�
 
 ## このページを引用する
 
-Mimirwiki. "韓国「みんなのAI」（South Korea AI for All）." 版 e6bd687c, 2026-12-15. https://mimirwiki.com/ja/wiki/korea-ai-for-all
+Mimirwiki. "韓国「みんなのAI」（South Korea AI for All）." 版 3080deca, 2026-12-15. https://mimirwiki.com/ja/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-ai-for-all](https://mimirwiki.com/ja/wiki/korea-ai-for-all)

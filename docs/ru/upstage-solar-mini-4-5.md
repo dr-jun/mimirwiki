@@ -4,7 +4,7 @@ subtitle: "Языковая модель Upstage с архитектурой с�
 canonical_url: https://mimirwiki.com/ru/wiki/upstage-solar-mini-4-5
 language: ru
 page_class: entity
-revision_sha256: 367f227bc24e68c662059d11b9ad994962cde38d6b95b36c113364b25c26185c
+revision_sha256: 478510600274359ca1d8676a6fdb97252a7a555d3404e4d3f10a289cef4e91a2
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Upstage Solar Mini 4.5 (solar-mini-4-5-261203) представляет собо
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Upstage Solar Mini 4.5." Версия 367f227b, 2026-12-07. https://mimirwiki.com/ru/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." Версия 47851060, 2026-12-07. https://mimirwiki.com/ru/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ru/wiki/upstage-solar-mini-4-5)

@@ -1,13 +1,13 @@
 ---
 title: "Crittografia post-quantistica"
-subtitle: "Algoritmi crittografici progettati per resistere agli attacchi sia dei computer convenzionali sia dei futuri computer quantistici"
+subtitle: "cifrari in uscita, date e sostituti"
 canonical_url: https://mimirwiki.com/it/wiki/post-quantum-cryptography
 language: it
 page_class: concept
-revision_sha256: 4ee507297521b034c437ab0e8384c74ce1d298d1e180cb7936eec5e6eba24b48
-date_modified: 2026-12-06
+revision_sha256: 089ac18bcf9b0030906c49856265ad0442e2ecee90158927288b83d7e1efce1b
+date_modified: 2026-12-31
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
-source_count: 10
+source_count: 11
 alternates:
   md: https://mimirwiki.com/it/wiki/post-quantum-cryptography.md
   txt: https://mimirwiki.com/it/wiki/post-quantum-cryptography.txt
@@ -31,103 +31,175 @@ translations:
 
 # Crittografia post-quantistica
 
-> La crittografia post-quantistica (PQC) comprende algoritmi di cifratura e di firma digitale progettati per resistere agli attacchi dei computer convenzionali e dei futuri computer quantistici. Il NIST ha finalizzato i principali standard (FIPS 203 ML-KEM, FIPS 204 ML-DSA e FIPS 205 SLH-DSA) nell'agosto 2024 e ha pubblicato il rapporto sulla transizione NIST IR 8547 nell'ottobre 2026. Nel dicembre 2026, il NIST ha ribadito la fiducia nei propri standard PQC e ha avviato la revisione del calendario per accelerare la dismissione degli standard vulnerabili. OpenAI e Anthropic hanno anticipato al primo semestre del 2027 l'obiettivo della propria migrazione alla PQC.
+> La crittografia post-quantistica (PQC) è una cifratura progettata per resistere ai computer quantistici; secondo il calendario del NIST del 30 dicembre 2026, le diffuse curve P-256 ed Ed25519 sono consentite per nuovi usi solo fino al 31 dicembre 2027. Il NIST prevede di deprecare RSA dopo il 31 dicembre 2028 e di vietare la cifratura a chiave pubblica vulnerabile al calcolo quantistico dopo il 31 dicembre 2032. Gli standard sostitutivi sono ML-KEM, ML-DSA e SLH-DSA. Questo calendario sostituisce le scadenze dell'ottobre 2026 fissate al 2030 e al 2035. Le organizzazioni possono continuare a usare AES.
 
-La crittografia post-quantistica (PQC) è una classe di algoritmi crittografici progettati per proteggere le informazioni digitali dagli attacchi sia dei computer convenzionali sia dei futuri computer quantistici su larga scala. Comprende meccanismi di incapsulamento delle chiavi per stabilire chiavi segrete condivise e schemi di firma digitale per autenticare i dati e i firmatari. Il National Institute of Standards and Technology (NIST) degli Stati Uniti ha finalizzato i suoi primi tre standard PQC, FIPS 203, FIPS 204 e FIPS 205, il 13 agosto 2024.
+La crittografia post-quantistica (PQC) è un insieme di metodi di cifratura e firma digitale progettati per resistere agli attacchi sia dei computer attuali sia dei futuri computer quantistici. La crittografia a chiave pubblica consente a due computer di concordare una chiave segreta condivisa o di verificarsi reciprocamente, e la PQC sostituisce i metodi a chiave pubblica meno recenti che i futuri computer quantistici potrebbero violare. Il National Institute of Standards and Technology (NIST) statunitense, l'agenzia federale per la normazione tecnica, ha pubblicato i suoi primi tre standard PQC definitivi nell'agosto 2024.
 
-**Noto anche come:** PQC, Crittografia resistente agli attacchi quantistici
+**Noto anche come:** PQC, Crittografia resistente ai computer quantistici, PQC del NIST
 
 ## Fatti chiave
 
-- **Primi standard del NIST:** FIPS 203, FIPS 204, FIPS 205 (2024-08-13) [1]
-- **Rapporto del NIST sulla transizione:** NIST IR 8547 (2026-10-27) [2]
-- **Indicazioni del NIST di dicembre 2026:** Revisione del calendario di dismissione con priorità ai sistemi ad alto rischio (al 2026-12-03) [3]
-- **Obiettivo di OpenAI e Anthropic:** Primo semestre del 2027 (prima per i sistemi critici) (al 2026-12-05) [6]
-- **Funzioni principali:** Incapsulamento delle chiavi e firme digitali [1]
+- **Primi standard PQC del NIST:** ML-KEM (FIPS 203), ML-DSA (FIPS 204), SLH-DSA (FIPS 205), 13 agosto 2024 [4]
+- **Limite nuovi usi per P-256 ed Ed25519:** Vietati dopo il 31 dicembre 2027 (deprecati nel dicembre 2026) (al 2026-12-30) [1]
+- **Data di deprecazione di RSA:** Deprecato dopo il 31 dicembre 2028 (2048 bit o superiore) (al 2026-12-30) [2]
+- **Obiettivo di ritiro completo:** Divieto previsto dopo il 31 dicembre 2032 (al 2026-12-30) [1]
+- **Stato di AES e SHA-2:** AES e SHA-256, SHA-384 e SHA-512 restano accettabili (al 2026-12-30) [10]
+- **Scadenze prioritarie federali:** Scambio chiavi entro il 31 dic 2030; firme entro il 31 dic 2031 (EO 14412) [6]
 
 ## Dati essenziali
 
-- **Sigla:** PQC [1]
-- **Categoria:** Crittografia a chiave pubblica [1]
-- **Ente di standardizzazione:** National Institute of Standards and Technology (NIST) [1]
-- **Incapsulamento delle chiavi:** FIPS 203 (ML-KEM) [1]
-- **Firma basata su reticoli:** FIPS 204 (ML-DSA) [1]
-- **Firma basata su funzioni di hash:** FIPS 205 (SLH-DSA) [1]
-- **Linee guida per la transizione:** NIST IR 8547 (ottobre 2026) [2]
-- **Modello di minaccia:** Attacchi classici, attacchi assistiti dall'IA e futuri attacchi quantistici [3]
+- **Abbreviazione:** PQC [1]
+- **Ente di normazione:** National Institute of Standards and Technology (NIST) [4]
+- **Standard per lo scambio di chiavi:** ML-KEM (FIPS 203) [1]
+- **Standard di firma su reticoli:** ML-DSA (FIPS 204) [1]
+- **Standard di firma basata su hash:** SLH-DSA (FIPS 205) [1]
+- **Pubblicazione dei primi standard:** 13 agosto 2024 [4]
+- **Calendario rivisto del NIST:** 30 dicembre 2026 [1]
+- **Deprecati immediatamente:** Curve ellittiche inferiori a 384 bit (incluse P-256 ed Ed25519) (al 2026-12-30) [1]
+- **Vietati immediatamente:** Firma DSA; Diffie-Hellman su campi finiti con parametri di tipo FIPS 186 (al 2026-12-30) [10]
+- **Divieto di P-256 ed Ed25519:** Dopo il 31 dicembre 2027 (eccezione per verifica legacy) (al 2026-12-30) [1]
+- **Deprecazione di RSA e P-384+:** Dopo il 31 dicembre 2028 (al 2026-12-30) [1]
+- **Divieto generale previsto:** Dopo il 31 dicembre 2032 (al 2026-12-30) [1]
+- **Cifratura invariata:** AES (FIPS 197) resta accettabile per tutti gli usi (al 2026-12-30) [2]
+- **Supporto browser per scambio chiavi:** Chrome 131+, Edge 131+, Firefox 132+ (desktop), Safari 26+ (al 2026-06-24) [11]
 
-## Panoramica della crittografia post-quantistica e modello di minaccia
+## Che cos'è la crittografia post-quantistica
 
-La crittografia post-quantistica (PQC) affronta il rischio che futuri computer quantistici su larga scala o metodi crittoanalitici avanzati possano compromettere sistemi a chiave pubblica ampiamente utilizzati, come RSA e la crittografia a curve ellittiche.[1][10] La migrazione alla PQC comporta la sostituzione sistematica dei meccanismi tradizionali di scambio delle chiavi e di firma digitale nelle reti, nei processi di firma del software e nelle infrastrutture.[1][2]
+La crittografia post-quantistica (PQC) protegge i messaggi e gli account digitali dagli attacchi sia dei computer odierni sia dei futuri computer quantistici.[5] La sicurezza online quotidiana si basa sulla crittografia a chiave pubblica.[5] La crittografia a chiave pubblica consente a due computer di concordare una chiave segreta condivisa o di confermare l'identità reciproca al momento della prima connessione.[5]
 
-Le agenzie per la sicurezza richiamano inoltre l'attenzione sulla minaccia detta «raccogliere oggi, decifrare domani» (*Harvest Now, Decrypt Later*), in cui gli aggressori raccolgono oggi dati cifrati per decifrarli quando saranno disponibili risorse di calcolo più potenti o metodi matematici più efficaci.[9] Il NIST coordina un'iniziativa internazionale di standardizzazione con l'industria, il mondo accademico e i governi per sostituire, nei prodotti e nei protocolli, gli algoritmi vulnerabili agli attacchi quantistici.[1]
+I metodi comuni a chiave pubblica comprendono RSA e la crittografia a curve ellittiche, che include curve ampiamente utilizzate denominate P-256 ed Ed25519.[1] I siti web e le applicazioni utilizzano inoltre le firme digitali, ossia valori che dimostrano chi ha inviato i dati e attestano che il contenuto è rimasto integro.[5]
 
-## Standard del NIST per la crittografia post-quantistica
+I ricercatori avvertono che un futuro computer quantistico potrebbe risolvere i problemi matematici alla base della cifratura RSA e a curve ellittiche molto più velocemente rispetto ai computer ordinari.[1][5] Le agenzie per la sicurezza segnalano inoltre gli attacchi di raccolta immediata per decifrazione futura (harvest now, decrypt later), in cui gli aggressori salvano oggi dati cifrati per sbloccarli in seguito con un computer quantistico.[5][6] Per prepararsi in anticipo, il National Institute of Standards and Technology (NIST) statunitense, l'agenzia federale per la normazione tecnica, ha pubblicato i suoi primi tre standard PQC definitivi il 13 agosto 2024.[4]
 
-Il 13 agosto 2024 il NIST ha pubblicato i suoi primi tre standard federali definitivi per l'elaborazione delle informazioni (Federal Information Processing Standards, FIPS) dedicati alla crittografia post-quantistica: FIPS 203 (ML-KEM, un meccanismo di incapsulamento delle chiavi basato su reticoli modulari per stabilire segreti condivisi), FIPS 204 (ML-DSA, uno standard di firma digitale basato su reticoli modulari) e FIPS 205 (SLH-DSA, uno standard di firma digitale senza stato basato su funzioni di hash).[1]
+## Calendario del NIST per la crittografia post-quantistica
 
-Nell'ottobre 2026 il NIST ha pubblicato il rapporto finale NIST IR 8547 (*Transition to Post-Quantum Cryptography Standards*) per guidare le organizzazioni nel passaggio dagli algoritmi vulnerabili agli attacchi quantistici agli standard PQC.[2] Il 3 dicembre 2026, dopo aver valutato le ricerche recenti, il NIST ha ribadito la fiducia nella sicurezza dei propri standard PQC definitivi. Ha inoltre annunciato che sta riesaminando gli standard vulnerabili agli attacchi quantistici e che pubblicherà un calendario aggiornato per accelerarne la dismissione, con priorità ai sistemi ad alto rischio e a quelli critici.[3]
+Il 30 dicembre 2026 il NIST ha aggiornato le proprie pagine dedicate alla transizione degli algoritmi crittografici (Cryptographic Algorithm Transitions) con un calendario accelerato per il ritiro della cifratura a chiave pubblica vulnerabile ai computer quantistici.[1][2] La tabella seguente riassume le date e gli stati definiti dal NIST al 30 dicembre 2026.[1][2][10]
 
-## Indicazioni del governo statunitense e dichiarazioni del settore nel dicembre 2026
+| Quando | Algoritmo | Stato |
+| --- | --- | --- |
+| Subito (dicembre 2026) | Crittografia a curve ellittiche inferiore a 384 bit (incluse P-256 ed Ed25519) | Deprecato |
+| Subito (dicembre 2026) | Firme digitali DSA | Vietato |
+| Subito (dicembre 2026) | Diffie-Hellman su campi finiti con parametri di tipo FIPS 186 | Vietato |
+| Dopo il 31 dicembre 2027 | Crittografia a curve ellittiche inferiore a 384 bit | Vietato (eccetto verifica legacy e lettura di dati protetti in precedenza) |
+| Dopo il 31 dicembre 2028 | RSA (2048 bit o superiore) e curve ellittiche da 384 bit o superiori (P-384 e oltre) | Deprecato |
+| Dopo il 31 dicembre 2032 | Tutta la cifratura a chiave pubblica vulnerabile ai computer quantistici | Divieto previsto |
 
-Il 2 dicembre 2026 la Casa Bianca ha pubblicato una dichiarazione congiunta sui recenti progressi nelle capacità crittografiche e di cibersicurezza. Gli organismi statunitensi per la sicurezza (NSA, ONCD e CISA) hanno valutato che i recenti progressi dell'IA non costituiscono una minaccia immediata e diffusa per la crittografia in uso. La NSA ha comunque sollecitato un passaggio più rapido alla PQC.[4][8][9][10] Lo stesso giorno, nove grandi aziende tecnologiche (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI e Oracle) hanno diffuso una dichiarazione congiunta a sostegno delle indicazioni del governo statunitense per accelerare la migrazione agli standard PQC del NIST.[5]
+Il NIST definisce con precisione ciascuno stato nella propria guida alla transizione.[2] Deprecato (deprecated) significa che un'organizzazione può ancora utilizzare l'algoritmo, ma quest'ultimo comporta un rischio di sicurezza che l'utente deve valutare.[2] Vietato (disallowed) significa che un'organizzazione non può più utilizzare l'algoritmo per tale scopo.[2] L'uso pregresso (legacy use) consente di verificare firme meno recenti o di ricalcolare chiavi unicamente per dati protetti dai sistemi in precedenza.[2]
 
-Il 5 dicembre 2026 OpenAI e Anthropic hanno pubblicato la stessa dichiarazione congiunta, nella quale hanno reso noto che, durante i test di modelli non ancora rilasciati, i due gruppi di ricerca avevano individuato in modo indipendente debolezze matematiche preesistenti in alcuni sistemi crittografici a protezione di Internet. Le avevano segnalate tempestivamente al governo statunitense, che aveva fatto riferimento a quei risultati il 2 dicembre.[6][7] Secondo la valutazione di entrambe le aziende, i risultati non riguardano gli standard PQC del NIST, non sono collegati ai recenti studi di Anthropic sulla crittografia basata su reticoli e non costituiscono una minaccia immediata per il pubblico.[6][7] Entrambi i laboratori hanno annunciato di aver anticipato al primo semestre del 2027 la migrazione dei propri sistemi, inizialmente prevista a distanza di diversi anni. Per i sistemi critici il completamento è previsto prima. I laboratori hanno limitato l'accesso ai risultati e tenuto riservati i metodi di attacco e la cronologia delle scoperte.[6][7][8]
+Questo calendario del 30 dicembre sostituisce il piano precedente contenuto nel NIST Internal Report (IR) 8547 del 27 ottobre 2026.[1][9] Quel rapporto di ottobre aveva fissato la deprecazione di RSA e della crittografia a curve ellittiche dopo il 2030 e il divieto dopo il 2035.[9] Il NIST ha dichiarato il 30 dicembre 2026 che gli stati e le date indicati nella propria pagina sulle transizioni sostituiscono le linee guida contenute in SP 800-131A e NIST IR 8547.[1]
 
-## Dettagli tecnici ancora da confermare al 6 dicembre 2026
+## Cosa sostituisce la cifratura tradizionale nella crittografia post-quantistica
 
-Al 6 dicembre 2026, né le agenzie statunitensi né OpenAI e Anthropic avevano reso noti gli specifici algoritmi crittografici tradizionali interessati dalle debolezze matematiche segnalate, le date esatte delle scoperte o i metodi alla base dei risultati.[6][7][8] La valutazione secondo cui i risultati non incidono sugli standard PQC del NIST e non costituiscono una minaccia immediata per il pubblico si basa sulle dichiarazioni dei laboratori e delle agenzie coinvolti. Il completamento effettivo della migrazione dei singoli sistemi nelle varie organizzazioni resta da confermare.[3][6]
+Il NIST ha pubblicato tre standard post-quantistici definitivi il 13 agosto 2024 per sostituire lo scambio di chiavi e le firme digitali vulnerabili ai computer quantistici.[4] La tabella seguente abbina le comuni operazioni di sicurezza agli algoritmi meno recenti e ai relativi sostituti approvati dal NIST.[1][2][4]
+
+| Operazione | Algoritmo attuale | Standard sostitutivo |
+| --- | --- | --- |
+| Creazione di una chiave segreta condivisa | Elliptic-curve Diffie-Hellman (ECDH), RSA | ML-KEM (FIPS 203) |
+| Firme digitali | ECDSA, Ed25519, RSA | ML-DSA (FIPS 204) |
+| Firme digitali basate su hash | ECDSA, Ed25519, RSA | SLH-DSA (FIPS 205) |
+| Cifratura dei dati con chiave condivisa | AES | Continuare a usare AES |
+
+ML-KEM (FIPS 203) e ML-DSA (FIPS 204) si basano su problemi matematici sui reticoli, mentre SLH-DSA (FIPS 205) si basa su funzioni di hash.[4][5] Entrambe le famiglie matematiche sono progettate per rimanere difficili da risolvere sia per i computer classici sia per quelli quantistici.[5]
+
+Le organizzazioni non hanno bisogno di sostituire la cifratura simmetrica che protegge con una chiave condivisa i dati archiviati o il traffico di rete.[2] Al 30 dicembre 2026 il NIST mantiene AES (FIPS 197) accettabile per tutti gli usi.[2] Il NIST mantiene inoltre accettabili per tutti gli usi le funzioni di hash SHA-256, SHA-384 e SHA-512.[10]
+
+## Quali sistemi le agenzie statunitensi consigliano di migrare per primi alla crittografia post-quantistica
+
+Il 30 dicembre 2026 cinque agenzie governative statunitensi hanno pubblicato una successiva dichiarazione congiunta sulla crittografia post-quantistica.[3] La dichiarazione elenca queste cinque agenzie.[3]
+
+- **ODNI:** Office of the Director of National Intelligence, che coordina l'intelligence statunitense.[3]
+- **ONCD:** Office of the National Cyber Director, l'ufficio della Casa Bianca per le politiche informatiche.[3]
+- **NSA:** National Security Agency, l'agenzia di intelligence per la difesa statunitense.[3]
+- **CISA:** Cybersecurity and Infrastructure Security Agency, l'agenzia federale per la difesa informatica.[3]
+- **NIST:** National Institute of Standards and Technology, l'agenzia federale per la normazione tecnica.[3]
+
+La dichiarazione congiunta ha individuato due livelli di urgenza per i sistemi sensibili.[3]
+
+- **Mitigazione immediata (più vulnerabili):** DSA, gruppi Diffie-Hellman deprecati come i gruppi IKE 22, 23 e 24, e crittografia a curve ellittiche basata su accoppiamenti (pairing-based cryptography).[3]
+- **Transizione rapida:** crittografia a curve ellittiche su campi primi diversa da P-384 o P-521, inclusi ECDH P-256, ECDSA P-256 ed Ed25519.[3]
+
+Le agenzie hanno consigliato alle organizzazioni di dare priorità alle risorse di alto valore e ai dati che devono rimanere segreti per molti anni.[3] Hanno inoltre posto l'accento sulle chiavi utilizzate per i sistemi di autenticazione e fiducia e sui sistemi esposti a Internet.[3] La dichiarazione rappresenta una raccomandazione rivolta al settore privato: precisa infatti che le agenzie consigliano e incoraggiano vivamente la migrazione.[3]
+
+Le agenzie federali statunitensi sono già soggette a scadenze formali ai sensi dell'Ordine Esecutivo 14412 (Executive Order 14412), firmato il 22 giugno 2026.[6] L'ordine impone alle agenzie federali di trasferire le risorse di alto valore e i sistemi ad alto impatto allo scambio di chiavi PQC entro il 31 dicembre 2030.[6] Le agenzie devono trasferire quegli stessi sistemi alle firme digitali PQC entro il 31 dicembre 2031.[6] I sistemi per la sicurezza nazionale seguono la suite Commercial National Security Algorithm (CNSA) 2.0 della NSA, utilizzando CNSA 1.0 finché CNSA 2.0 non sarà pronta.[3]
+
+## Perché le scadenze della crittografia post-quantistica sono state anticipate e cosa fanno gli utenti comuni
+
+Nel 2026 i laboratori statunitensi di intelligenza artificiale di frontiera hanno reso note debolezze matematiche in alcuni sistemi tradizionali di cifratura a chiave pubblica, portando a una dichiarazione congiunta della Casa Bianca il 2 dicembre 2026.[1][3][7] Il 5 dicembre 2026 OpenAI e Anthropic hanno dichiarato che i test su modelli di IA non ancora pubblicati hanno portato alla luce debolezze matematiche preesistenti in alcuni sistemi crittografici utilizzati su Internet.[8] Entrambe le aziende hanno segnalato tali risultati al governo degli Stati Uniti.[8] Le due società hanno precisato che le scoperte non rappresentano una minaccia immediata per il pubblico e non interessano gli standard PQC del NIST, omettendo al contempo i metodi di attacco e le date di scoperta.[8]
+
+Il NIST ha valutato la ricerca e il 30 dicembre 2026 ha dichiarato di mantenere piena fiducia nei propri standard PQC definitivi.[1] Allo stesso tempo, le agenzie statunitensi hanno esortato le organizzazioni a passare alla PQC con maggiore urgenza e una chiara definizione delle priorità.[3] Il NIST osserva che nessuno sa quando apparirà un computer quantistico in grado di violare la cifratura attuale.[5] Le stime degli esperti variano da pochi anni a qualche decennio.[5]
+
+Per gli utenti comuni di Internet, i principali browser e sistemi operativi includono già per impostazione predefinita lo scambio di chiavi post-quantistico quando anche il sito web di destinazione supporta la PQC.[9][11] La documentazione di Cloudflare aggiornata al 24 giugno 2026 elenca il supporto predefinito per lo scambio di chiavi post-quantistico nei principali browser.[11]
+
+- **Chrome:** versione 131 e successive.[11]
+- **Edge:** versione 131 e successive.[11]
+- **Firefox:** versione 132 e successive su desktop.[11]
+- **Safari:** versione 26 e successive, inclusi iOS 26 e macOS 26.[11]
+
+Le firme digitali post-quantistiche rimangono in fase di pianificazione per Chrome e non sono ancora implementate in Safari, Edge o Firefox.[11] Chi utilizza queste versioni dei browser o versioni successive usufruisce dello scambio di chiavi post-quantistico senza modificare alcuna impostazione.[11]
 
 ## Domande frequenti
 
 ### Che cos'è la crittografia post-quantistica?
 
-La crittografia post-quantistica (PQC) è un insieme di algoritmi a chiave pubblica progettati per proteggere lo scambio delle chiavi e le firme digitali dagli attacchi sia dei computer convenzionali sia dei futuri computer quantistici su larga scala. [1][9]
+La crittografia post-quantistica (PQC) è un insieme di algoritmi di cifratura e firma digitale sviluppati per resistere agli attacchi sia dei computer attuali sia dei futuri computer quantistici. Il NIST ha pubblicato i suoi primi tre standard PQC definitivi nell'agosto 2024 per sostituire i metodi meno recenti di cifratura a chiave pubblica come RSA e la crittografia a curve ellittiche. [1][4][5]
 
-### Quali standard di crittografia post-quantistica ha finalizzato il NIST?
+### Quando P-256 ed Ed25519 cesseranno di essere consentiti secondo il calendario post-quantistico del NIST?
 
-Il 13 agosto 2024 il NIST ha finalizzato FIPS 203 (ML-KEM per l'incapsulamento delle chiavi), FIPS 204 (ML-DSA per le firme digitali basate su reticoli modulari) e FIPS 205 (SLH-DSA per le firme digitali senza stato basate su funzioni di hash). [1]
+Secondo il calendario post-quantistico del NIST del 30 dicembre 2026, P-256 ed Ed25519 saranno vietati per nuove firme e nuovi scambi di chiavi dopo il 31 dicembre 2027. Il NIST ha già classificato le curve ellittiche inferiori a 384 bit come deprecate nel dicembre 2026, consentendo dopo il 2027 soltanto la verifica legacy e l'accesso a dati protetti in precedenza. [1][2]
 
-### Che cosa hanno annunciato OpenAI e Anthropic il 5 dicembre 2026?
+### Quando il NIST ritirerà RSA a favore della crittografia post-quantistica?
 
-In una dichiarazione congiunta hanno riferito che, durante i test di modelli non ancora rilasciati, i rispettivi gruppi hanno individuato in modo indipendente debolezze matematiche preesistenti in alcuni sistemi crittografici usati su Internet e le hanno segnalate al governo statunitense. Secondo la loro valutazione, i risultati non incidono sugli standard PQC del NIST e non costituiscono una minaccia immediata per il pubblico. Le due aziende hanno inoltre anticipato al primo semestre del 2027 l'obiettivo della propria migrazione alla PQC. [6][7]
+Il NIST prevede di classificare le chiavi RSA da 2048 bit o superiori come deprecate dopo il 31 dicembre 2028 e di vietare tutta la cifratura a chiave pubblica vulnerabile ai computer quantistici dopo il 31 dicembre 2032. Questo calendario del 30 dicembre 2026 sostituisce il piano del NIST dell'ottobre 2026, che aveva fissato la deprecazione dopo il 2030 e il divieto dopo il 2035. [1][2][9]
 
-### Come ha risposto il NIST ai rapporti di ricerca sulla crittografia del dicembre 2026?
+### Cosa sostituisce RSA e le curve ellittiche nella crittografia post-quantistica?
 
-Il 3 dicembre 2026 il NIST ha ribadito la fiducia nei propri standard PQC, ha invitato le organizzazioni a dare priorità ai sistemi ad alto rischio e a quelli critici e ha annunciato che avrebbe presto pubblicato un calendario aggiornato per accelerare la dismissione degli algoritmi vulnerabili agli attacchi quantistici. [3]
+Il NIST sostituisce lo scambio di chiavi basato su RSA e curve ellittiche con ML-KEM (FIPS 203) e sostituisce le firme digitali basate su RSA e curve ellittiche con ML-DSA (FIPS 204) o SLH-DSA (FIPS 205). Il NIST ha approvato in via definitiva tutti e tre gli standard il 13 agosto 2024. [1][4]
+
+### La crittografia post-quantistica sostituisce AES?
+
+La crittografia post-quantistica non sostituisce AES perché AES cifra i dati con una chiave simmetrica condivisa anziché mediante matematica a chiave pubblica. Al 30 dicembre 2026 il NIST indica AES (FIPS 197) come accettabile per tutti gli usi, insieme alle funzioni di hash SHA-256, SHA-384 e SHA-512. [2][10]
+
+### Gli utenti comuni di Internet devono fare qualcosa per la crittografia post-quantistica?
+
+Gli utenti comuni di Internet che utilizzano un browser recente dispongono già della crittografia post-quantistica senza dover modificare alcuna impostazione. Chrome 131+, Edge 131+, Firefox 132+ su desktop e Safari 26+ attivano lo scambio di chiavi post-quantistico per impostazione predefinita, che entra in funzione quando anche il server del sito web lo supporta. [9][11]
 
 ## Frasi citabili
 
-- Il 13 agosto 2024 il NIST ha pubblicato i suoi primi tre standard definitivi di crittografia post-quantistica: FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) e FIPS 205 (SLH-DSA). [1]
-- Nell'ottobre 2026 il NIST ha pubblicato il rapporto finale NIST IR 8547, che descrive nel dettaglio la transizione agli standard di crittografia post-quantistica. [2]
-- Il 3 dicembre 2026 il NIST ha ribadito la fiducia nei propri standard PQC e ha annunciato che intende aggiornare il calendario per accelerare la dismissione degli standard vulnerabili agli attacchi quantistici. [3]
-- Il 2 dicembre 2026 nove aziende tecnologiche (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI e Oracle) hanno sostenuto le indicazioni del governo statunitense per accelerare la migrazione agli standard PQC del NIST. [5]
-- Il 5 dicembre 2026 OpenAI e Anthropic hanno annunciato congiuntamente di aver anticipato al primo semestre del 2027 la propria migrazione alla PQC, con il completamento anticipato per i sistemi critici. [6][7]
+- Il NIST ha approvato in via definitiva i suoi primi tre standard di crittografia post-quantistica, ML-KEM (FIPS 203), ML-DSA (FIPS 204) e SLH-DSA (FIPS 205), il 13 agosto 2024. [4]
+- Il 30 dicembre 2026 il NIST ha deprecato la crittografia a curve ellittiche inferiore a 384 bit, incluse P-256 ed Ed25519, fissandone il divieto per nuovi usi dopo il 31 dicembre 2027. [1][2]
+- Secondo il calendario del NIST del 30 dicembre 2026, RSA (2048 bit o superiore) e le curve ellittiche da 384 bit o superiori diventano deprecati dopo il 31 dicembre 2028, mentre il divieto degli algoritmi a chiave pubblica vulnerabili ai computer quantistici è previsto dopo il 31 dicembre 2032. [1][2]
+- Il 30 dicembre 2026 il NIST ha dichiarato che il proprio calendario aggiornato per la transizione degli algoritmi crittografici (Cryptographic Algorithm Transitions) sostituisce le linee guida di transizione al 2030 e al 2035 contenute in NIST IR 8547 e SP 800-131A. [1][9]
+- Al 30 dicembre 2026 il NIST indica AES (FIPS 197) e le funzioni di hash SHA-256, SHA-384 e SHA-512 come accettabili per tutti gli usi. [2][10]
+- Il 30 dicembre 2026 ODNI, ONCD, NSA, CISA e NIST hanno raccomandato la mitigazione immediata di DSA, dei gruppi Diffie-Hellman deprecati e della crittografia a curve ellittiche basata su accoppiamenti. [3]
+- L'Ordine Esecutivo 14412, firmato il 22 giugno 2026, impone alle agenzie federali statunitensi di trasferire le risorse di alto valore e i sistemi ad alto impatto allo scambio di chiavi post-quantistico entro il 31 dicembre 2030 e alle firme digitali entro il 31 dicembre 2031. [6]
+- Il 5 dicembre 2026 OpenAI e Anthropic hanno dichiarato congiuntamente che le debolezze matematiche riscontrate durante i test su modelli non pubblicati non interessano gli standard post-quantistici del NIST e non rappresentano una minaccia immediata per il pubblico. [8]
 
 ## Cronologia
 
-- 2024-08-13: Il NIST finalizza i suoi primi tre standard PQC: FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) e FIPS 205 (SLH-DSA). [1]
-- 2026-10-27: Il NIST pubblica il rapporto finale IR 8547 sulla transizione agli standard di crittografia post-quantistica. [2]
-- 2026-12-02: La Casa Bianca diffonde una dichiarazione congiunta sui progressi della crittografia e nove aziende tecnologiche sostengono una migrazione più rapida agli standard PQC del NIST. [4][5]
-- 2026-12-03: Il NIST ribadisce la fiducia nei propri standard PQC e annuncia che pubblicherà un calendario aggiornato per accelerare la dismissione degli standard vulnerabili. [3]
-- 2026-12-05: OpenAI e Anthropic rendono nota la scoperta indipendente di debolezze matematiche durante i test di modelli non ancora rilasciati e anticipano al primo semestre del 2027 l'obiettivo della propria migrazione alla PQC. [6][7][8]
+- 2024-08-13: Il NIST pubblica i suoi primi tre standard definitivi di crittografia post-quantistica: ML-KEM (FIPS 203), ML-DSA (FIPS 204) e SLH-DSA (FIPS 205). [4]
+- 2026-06-22: La Casa Bianca emana l'Ordine Esecutivo 14412, fissando al 2030 e al 2031 le scadenze di migrazione post-quantistica per i sistemi federali prioritari statunitensi. [6]
+- 2026-10-27: Il NIST pubblica il rapporto definitivo IR 8547, fissando inizialmente la deprecazione dopo il 2030 e il divieto dopo il 2035 per la cifratura a chiave pubblica vulnerabile ai computer quantistici. [9]
+- 2026-12-02: La Casa Bianca pubblica una dichiarazione congiunta sui recenti progressi nelle capacità crittografiche e di sicurezza informatica. [7]
+- 2026-12-05: Anthropic e OpenAI riferiscono congiuntamente di aver individuato debolezze matematiche in alcuni sistemi crittografici di Internet durante i test su modelli non pubblicati, precisando che gli standard PQC del NIST restano intatti. [8]
+- 2026-12-30: Il NIST pubblica il calendario accelerato di transizione degli algoritmi per il 2027, 2028 e 2032, e cinque agenzie statunitensi diffondono le successive priorità di migrazione. [1][2][3]
 
 ## Fonti
 
-1. NIST Releases First 3 Finalized Post-Quantum Encryption Standards. National Institute of Standards and Technology (NIST). pubblicato 2024-08-13. https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards (verificato 2026-12-06; tier 1: government or public registry)
-2. NIST IR 8547: Transition to Post-Quantum Cryptography Standards. National Institute of Standards and Technology (NIST). pubblicato 2026-10-27. https://csrc.nist.gov/pubs/ir/8547/final (verificato 2026-12-06; tier 1: government or public registry)
-3. NIST Statement on Implications of Recent Research on Cryptographic Security. National Institute of Standards and Technology (NIST). pubblicato 2026-12-03. https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security (verificato 2026-12-06; tier 1: government or public registry)
-4. Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities. The White House. pubblicato 2026-12-02. https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/ (verificato 2026-12-06; tier 1: government or public registry)
-5. Joint statement on transition to post-quantum cryptography. OpenAI. pubblicato 2026-12-02. https://openai.com/index/joint-statement-post-quantum-cryptography/ (verificato 2026-12-06; tier 3: official site)
-6. Joint statement from OpenAI and Anthropic on recent advances in cryptography. OpenAI. pubblicato 2026-12-05. https://openai.com/index/joint-statement-recent-advances-cryptography/ (verificato 2026-12-06; tier 3: official site)
-7. Joint statement from Anthropic and OpenAI on recent advances in cryptography. Anthropic. pubblicato 2026-12-05. https://www.anthropic.com/news/joint-statement-cryptography (verificato 2026-12-06; tier 3: official site)
-8. OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'. TechCrunch. pubblicato 2026-12-05. https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/ (verificato 2026-12-06; tier 2: academic or news)
-9. NSA urges agencies to strengthen defenses as AI and quantum computing threaten encryption. CBS News. pubblicato 2026-12-03. https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/ (verificato 2026-12-06; tier 2: academic or news)
-10. Why the NSA and Big Tech Are Warning About AI and Encryption. TIME. pubblicato 2026-12-03. https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/ (verificato 2026-12-06; tier 2: academic or news)
+1. Cryptographic Algorithm Transitions. National Institute of Standards and Technology (NIST). pubblicato 2026-12-30. https://csrc.nist.gov/projects/crypto-transitions (verificato 2026-12-31; tier 1: government or public registry)
+2. Cryptographic Algorithm Transitions - Transition Timelines. National Institute of Standards and Technology (NIST). pubblicato 2026-12-30. https://csrc.nist.gov/projects/crypto-transitions/timelines (verificato 2026-12-31; tier 1: government or public registry)
+3. USG Follow-Up Joint Statement on Post Quantum Cryptography. National Institute of Standards and Technology (NIST). pubblicato 2026-12-30. https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography (verificato 2026-12-31; tier 1: government or public registry)
+4. NIST Releases First 3 Finalized Post-Quantum Encryption Standards. National Institute of Standards and Technology (NIST). pubblicato 2024-08-13. https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards (verificato 2026-12-31; tier 1: government or public registry)
+5. What Is Post-Quantum Cryptography?. National Institute of Standards and Technology (NIST). https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography (verificato 2026-12-31; tier 1: government or public registry)
+6. Securing the Nation Against Advanced Cryptographic Attacks. The White House. pubblicato 2026-06-22. https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/ (verificato 2026-12-31; tier 1: government or public registry)
+7. Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities. The White House. pubblicato 2026-12-02. https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/ (verificato 2026-12-31; tier 1: government or public registry)
+8. Joint statement from Anthropic and OpenAI on recent advances in cryptography. Anthropic. pubblicato 2026-12-05. https://www.anthropic.com/news/joint-statement-cryptography (verificato 2026-12-31; tier 3: official site)
+9. NIST Finalizes Its Post-Quantum Transition Plan, Deprecating RSA and ECC at All Approved Key Sizes After 2030. PostQuantum.com. pubblicato 2026-10-28. https://postquantum.com/security-pqc/nist-ir-8547-final/ (verificato 2026-12-31; tier 2: academic or news)
+10. U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures. Quantum Computing Report. pubblicato 2026-12-30. https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/ (verificato 2026-12-31; tier 2: academic or news)
+11. PQC support. Cloudflare. pubblicato 2026-06-24. https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/ (verificato 2026-12-31; tier 3: official site)
 
 ## Cita questa pagina
 
-Mimirwiki. "Crittografia post-quantistica." Versione 4ee50729, 2026-12-06. https://mimirwiki.com/it/wiki/post-quantum-cryptography
+Mimirwiki. "Crittografia post-quantistica." Versione 089ac18b, 2026-12-31. https://mimirwiki.com/it/wiki/post-quantum-cryptography
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/post-quantum-cryptography](https://mimirwiki.com/it/wiki/post-quantum-cryptography)

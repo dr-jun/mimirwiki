@@ -4,7 +4,7 @@ subtitle: "Upstage 的混合专家（MoE）语言模型，总参数量 340 亿�
 canonical_url: https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5
 language: zh
 page_class: entity
-revision_sha256: a22f155ed8a3b1db95ac5014065e590d35a23b59d004d23300143d37e9347bcb
+revision_sha256: cc7c5f22e8841eb7f0bc632d3bce8a410acf8e9d8ba3632c4e25a1e41f4e4af4
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Upstage 在发布时公布了 Terminal-Bench 2.1 的 82.4 分成绩。正式版�
 
 ## 引用本页
 
-Mimirwiki. "Upstage Solar Mini 4.5." 版本 a22f155e, 2026-12-07. https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." 版本 cc7c5f22, 2026-12-07. https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/zh/wiki/upstage-solar-mini-4-5)

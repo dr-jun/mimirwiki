@@ -4,7 +4,7 @@ subtitle: "مبادرة عامة من وزارة العلوم وتكنولوجي
 canonical_url: https://mimirwiki.com/ar/wiki/korea-ai-for-all
 language: ar
 page_class: concept
-revision_sha256: 6f7668e6aeec0fc4126465a5aaaefeb021eb97a1e81f7ba22fa3b86d7a9c8963
+revision_sha256: f2099e04e5b5ca4385327c9815e30aeadceaa1f132204fd7518970b74f09e6b1
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مبادرة الذكاء الاصطناعي للجميع في كوريا الجنوبية." الإصدار 6f7668e6, 2026-12-15. https://mimirwiki.com/ar/wiki/korea-ai-for-all
+Mimirwiki. "مبادرة الذكاء الاصطناعي للجميع في كوريا الجنوبية." الإصدار f2099e04, 2026-12-15. https://mimirwiki.com/ar/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-ai-for-all](https://mimirwiki.com/ar/wiki/korea-ai-for-all)

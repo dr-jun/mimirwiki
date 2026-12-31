@@ -4,7 +4,7 @@ subtitle: "सटीक छवि निर्माण और परतों �
 canonical_url: https://mimirwiki.com/hi/wiki/nano-banana-3
 language: hi
 page_class: entity
-revision_sha256: 045051754b82b6aa60799895e2ec74aacafd2a8360c3c2010761bbd6fef6b7f4
+revision_sha256: 0fc150c3cc948b9763cfd619b07c331abeff7ef774a096488c453995b1306ff7
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Nano Banana 3, Gemini ऐप, Google AI Studio, Gemini API, Google Flow, Google 
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Nano Banana 3." संस्करण 04505175, 2026-12-09. https://mimirwiki.com/hi/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." संस्करण 0fc150c3, 2026-12-09. https://mimirwiki.com/hi/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/nano-banana-3](https://mimirwiki.com/hi/wiki/nano-banana-3)

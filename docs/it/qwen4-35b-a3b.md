@@ -4,7 +4,7 @@ subtitle: "Modello multimodale MoE a pesi aperti con attenzione ibrida del team 
 canonical_url: https://mimirwiki.com/it/wiki/qwen4-35b-a3b
 language: it
 page_class: entity
-revision_sha256: 544e5a028af4f299e130948e1fbaf7345b3e2e42c11e7bdd58c739843803c497
+revision_sha256: de7c1913e23469af6c6a6d1a73fc152218dbb7808fd8ea0813c313fc8f8e47fb
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Sia Qwen4-35B-A3B sia Qwen4-35B-A3B-FP8 sono distribuiti con licenza Apache 2.0.
 
 ## Cita questa pagina
 
-Mimirwiki. "Qwen4-35B-A3B." Versione 544e5a02, 2026-12-08. https://mimirwiki.com/it/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." Versione de7c1913, 2026-12-08. https://mimirwiki.com/it/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/qwen4-35b-a3b](https://mimirwiki.com/it/wiki/qwen4-35b-a3b)

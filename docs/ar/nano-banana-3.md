@@ -4,7 +4,7 @@ subtitle: "نموذج ذكاء اصطناعي من غوغل ديب مايند ل
 canonical_url: https://mimirwiki.com/ar/wiki/nano-banana-3
 language: ar
 page_class: entity
-revision_sha256: 870c734ad7c6efdf1ca72bd65a7eca2e7bf429b6b6e108f0263fc9bce00c03dc
+revision_sha256: cb082e9ab6f8993e1afd856fa946ed7e23fdbc249ce179e7cef9a8d748d4d200
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Nano Banana 3 هو نموذج ذكاء اصطناعي من غوغل ديب ما�
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "Nano Banana 3." الإصدار 870c734a, 2026-12-09. https://mimirwiki.com/ar/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." الإصدار cb082e9a, 2026-12-09. https://mimirwiki.com/ar/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/nano-banana-3](https://mimirwiki.com/ar/wiki/nano-banana-3)

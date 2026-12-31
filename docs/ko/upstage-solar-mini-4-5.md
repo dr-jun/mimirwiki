@@ -4,7 +4,7 @@ subtitle: "업스테이지의 총 34B·활성 3B MoE 언어 모델 (2026년 12�
 canonical_url: https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5
 language: ko
 page_class: entity
-revision_sha256: 25175aafd32365e1af71c19ee5048a15030a28fe81b4cd35f6abfdb45f13fe40
+revision_sha256: 66d11e581afea021a2290f060e24f27cc8eda30954063f8a5ba6b2af98151360
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Solar Mini 4.5의 정가는 100만 토큰당 입력 0.10달러, 출력 0.40달�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "업스테이지 Solar Mini 4.5." 버전 25175aaf, 2026-12-07. https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5
+Mimirwiki. "업스테이지 Solar Mini 4.5." 버전 66d11e58, 2026-12-07. https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/ko/wiki/upstage-solar-mini-4-5)

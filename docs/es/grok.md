@@ -1,13 +1,13 @@
 ---
 title: "Grok"
-subtitle: "Familia de modelos de inteligencia artificial generativa, API para desarrolladores y conjunto de aplicaciones agénticas desarrollado por xAI (SpaceX Super Intelligence LLC)"
+subtitle: "chatbot de IA de SpaceX: precios y el informe sobre Claude"
 canonical_url: https://mimirwiki.com/es/wiki/grok
 language: es
 page_class: entity
-revision_sha256: 59d61f74f9539d78d13fd2e1f54991bfc8ea981f9222e6629a2d7bc767bfcbd0
-date_modified: 2026-11-23
+revision_sha256: 80a2c446d447f6042603b3329b729a6a0f645cdb71c50b6141bb6d490884f0b9
+date_modified: 2026-12-31
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 11
 alternates:
   md: https://mimirwiki.com/es/wiki/grok.md
   txt: https://mimirwiki.com/es/wiki/grok.txt
@@ -31,142 +31,161 @@ translations:
 
 # Grok
 
-> Desarrollada por xAI (SpaceX Super Intelligence LLC), la familia Grok abarca desde el lanzamiento de pesos abiertos Grok-1 Mixture-of-Experts de 314 mil millones de parámetros (Apache 2.0) y Grok-2 (2024) hasta el modelo insignia de finales de 2026 Grok 4.7 (`grok-4.7`), que cuenta con una ventana de contexto de 500,000 tokens, fecha de corte de conocimiento en mayo de 2026, razonamiento cifrado configurable y precios de API de $2.00 por millón de tokens de entrada y $6.00 por millón de tokens de salida. El 12 de octubre de 2026, xAI lanzó The X Subscription ($0 Free, $8 Plus, $30 Premium, $100 Super y $200 Ultra al mes), integrando Grok, Grok Bot, los agentes de programación de Cursor y X Premium en un único cupo semanal compartido de uso de IA.
+> Grok es el chatbot de IA de SpaceX, con acceso inicial gratuito y planes de pago que oscilan entre 8 y 200 dólares al mes; su modelo insignia a 31 de diciembre de 2026 es Grok 4.7. El 30 de diciembre de 2026, The New York Times informó de que SpaceX utilizó respuestas de Claude, de Anthropic, para entrenar a Grok durante más de un año. Elon Musk rebatió el informe, afirmando que la cantidad fue microscópica e irrelevante y que él mismo cortó el acceso a Claude.
 
-Grok es una familia de modelos de inteligencia artificial generativa, API para desarrolladores y aplicaciones conversacionales y de programación desarrollada por xAI (que opera en 2026 bajo SpaceX Super Intelligence LLC / SpaceXSI) e integrada en `grok.com`, aplicaciones móviles, la plataforma social X y el entorno de programación Cursor. Encabezada a finales de 2026 por el modelo insignia de razonamiento y programación Grok 4.7 (`grok-4.7`), junto con modelos dedicados de generación de voz (Voice), imágenes (Imagine) y video (Imagine), Grok se ofrece a los desarrolladores mediante la API Responses de xAI y a consumidores y equipos a través de la suscripción unificada The X Subscription.
+Grok es un chatbot de inteligencia artificial (IA) y una familia de modelos de IA desarrollados por SpaceXSI (anteriormente xAI), la división de inteligencia artificial de SpaceX. Los usuarios acceden a Grok en la web a través de grok.com y mediante aplicaciones para iOS y Android. Los niveles de pago se comercializan bajo The X Subscription junto con Grok Bot, Grok Build y las funciones de X.
 
-**También conocido como:** Grok, xAI, SpaceX Super Intelligence, Grok 4.7, The X Subscription, Grok-1
+**También conocido como:** Grok, Grok 4.7, Grok AI, xAI Grok, SpaceXSI
 
 ## Datos clave
 
-- **Desarrollador y entidad corporativa:** xAI / SpaceX Super Intelligence LLC (SpaceXSI); suscripciones comercializadas por X Subscription Corp. [4]
-- **Modelo insignia de 2026:** Grok 4.7 (grok-4.7): contexto de 500K tokens, corte de conocimiento de mayo de 2026, $2.00 / $6.00 por 1M de tokens de entrada/salida [2]
-- **Suite multimodal y de agentes:** Grok Chat, Grok Build, Grok Bot, Imagine (Image 2.0 y Video 1.5), Voice API (grok-voice-3.0), Grokipedia [3]
-- **The X Subscription (12 oct 2026):** Plan unificado que agrupa Grok, Grok Bot, Cursor y X Premium ($0 Free, $8 Plus, $30 Premium, $100 Super, $200 Ultra) [4]
-- **Lanzamiento de pesos abiertos:** Grok-1 (xai-org/grok-1): MoE de 314 mil millones de parámetros y 8 expertos (2 activos por token), 64 capas, licencia Apache 2.0 [7]
+- **Desarrollador:** SpaceXSI (división de IA de SpaceX, anteriormente xAI) [6]
+- **Modelo insignia:** Grok 4.7 (contexto de 500.000 tokens, fecha de corte de conocimiento en mayo de 2026) (al 2026-12-31) [3]
+- **Precios de suscripción para consumidores:** Free ($0), Plus ($8/mes), Premium ($30/mes), Super ($100/mes), Ultra ($200/mes) (al 2026-12-16) [1]
+- **Precio de la API de Grok 4.7 (menos de 200k de entrada):** $2,00 de entrada / $6,00 de salida por millón de tokens (al 2026-12-31) [2]
+- **Puntuación de Artificial Analysis:** 34 en el Intelligence Index para Grok 4.7 (xhigh); mediana de sus pares: 47 (al 2026-12-31) [9]
+- **Plataformas:** Web (grok.com), iOS, Android y X [4]
 
 ## Datos básicos
 
-- **Desarrollador:** xAI (SpaceX Super Intelligence LLC / SpaceXSI) [4]
-- **Modelo insignia:** Grok 4.7 (grok-4.7) [1]
-- **Ventana de contexto:** 500,000 tokens (Grok 4.7); 8,192 tokens (Grok-1 de pesos abiertos) [2]
-- **Corte de conocimiento:** Mayo de 2026 (Grok 4.7) [2]
-- **Precios de API de Grok 4.7:** $2.00 / 1M tokens de entrada; $6.00 / 1M tokens de salida [1]
-- **Precios de API de voz y medios:** STS $0.08/min; TTS $15/1M caracteres; STT $0.10-$0.20/h; Imagen desde $0.02/img; Video desde $0.02/seg [1]
-- **Niveles de límites de tasa de API:** Tier 0 ($0) a Tier 4 ($5,000+ de gasto acumulado desde el 1 de ene de 2026): hasta 500 RPS y 100M TPM en Grok 4.5-4.7 [3]
-- **Niveles de The X Subscription:** Free ($0), Plus ($8/mes), Premium ($30/mes, 4x), Super ($100/mes, 15x), Ultra ($200/mes, 50x) [6]
-- **Plataformas socias en la nube:** API de xAI (api.x.ai/v1), Google Cloud Vertex AI, Microsoft Foundry [1]
-- **Licencia de pesos abiertos:** Apache 2.0 (checkpoint Grok-1 de 314B en github.com/xai-org/grok-1) [7]
+- **Desarrollador:** SpaceXSI (SpaceX Super Intelligence, anteriormente xAI) [4]
+- **Empresa matriz:** SpaceX (xAI se fusionó en febrero de 2026) [6]
+- **Modelo insignia:** Grok 4.7 (al 2026-12-31) [3]
+- **Ventana de contexto de Grok 4.7:** 500.000 tokens (al 2026-12-31) [3]
+- **Fecha de corte de conocimiento de Grok 4.7:** Mayo de 2026 (los eventos en tiempo real requieren Web Search o X Search) (al 2026-12-31) [3]
+- **Paquete de suscripción:** The X Subscription (lanzado el 12 de octubre de 2026) [4]
+- **Rango de precios para consumidores:** De $0 (Free) a $200/mes (Ultra) (al 2026-12-16) [1]
+- **API de Grok 4.7 (<200k de entrada):** $2,00 de entrada / $6,00 de salida por 1M de tokens (al 2026-12-31) [2]
+- **API de Grok 4.7 (>=200k de entrada):** $4,00 de entrada / $12,00 de salida por 1M de tokens (al 2026-12-31) [2]
+- **API de Grok 4.3 (<200k de entrada):** $1,25 de entrada / $2,50 de salida por 1M de tokens (al 2026-12-31) [2]
+- **Productos relacionados:** Grok Bot (agente de IA), Grok Build (anteriormente Cursor) [10]
+- **Lanzamiento de pesos abiertos (open-weight):** Grok-1 (314.000 millones de parámetros, licencia Apache 2.0) [11]
+- **Plataformas:** Web (grok.com), iOS, Android, X [4]
 
-## Evolución de Grok-1 y Grok-2 a SpaceX Super Intelligence
+## Qué es Grok
 
-Grok fue creado por xAI para ofrecer razonamiento conversacional, asistencia de programación y síntesis de información en tiempo real integrada con la red social X.[7][8] Durante su primera generación, xAI publicó el punto de control (checkpoint) base de pesos abiertos Grok-1 (`github.com/xai-org/grok-1` y `huggingface.co/xai-org/grok-1`) bajo la licencia Apache 2.0 junto con código de inferencia de referencia en JAX.[7] Grok-1 es un modelo de lenguaje Mixture-of-Experts (MoE) de 314 mil millones de parámetros construido con 64 capas de transformador, 8 expertos por capa con 2 expertos activados por token, una dimensión de embedding de 6,144, 48 cabezales de atención de consulta y 8 cabezales de clave/valor, embeddings posicionales rotatorios (RoPE), un vocabulario SentencePiece de 131,072 tokens, soporte para fragmentación de activaciones (activation sharding) y cuantización de 8 bits, y una longitud máxima de secuencia de 8,192 tokens.[7]
+Grok es un chatbot de IA y una familia de modelos de IA desarrollados por SpaceXSI, la unidad de inteligencia artificial de SpaceX conocida anteriormente como xAI.[5][6] SpaceX integró xAI en la empresa mediante una fusión en febrero de 2026.[6]
 
-En agosto de 2024, xAI lanzó Grok-2, seguido el 12 de diciembre de 2024 por una versión mejorada de Grok-2 (`grok-2-1212` y `grok-2-vision-1212`) que operaba tres veces más rápido, desplegó acceso gratuito en la plataforma X junto con búsqueda web en tiempo real, citas de fuentes en línea, un "botón Grok" en la cronología y el generador autorregresivo de imágenes fotorrealistas Aurora, además de reducir los precios de la API a $2 por millón de tokens de entrada y $10 por millón de tokens de salida.[8]
+Los usuarios utilizan Grok en la web a través de grok.com y mediante aplicaciones dedicadas en iOS y Android.[5] Grok admite chat de texto, conversaciones de voz, creación de imágenes y vídeos, carga de archivos y conexiones con herramientas de trabajo como Gmail y Google Drive.[5] Iniciar sesión una sola vez mantiene sincronizadas las conversaciones y la configuración de la suscripción entre la web y las aplicaciones móviles.[5]
 
-Para 2026, la documentación para desarrolladores, los anuncios de noticias y el portal de precios de xAI operan bajo la entidad corporativa SpaceX Super Intelligence LLC (comercializada como SpaceXSI, con las cuentas sociales `@SpaceXSI` y `@grok`), mientras que las suscripciones directas de autoservicio para consumidores y equipos se comercializan exclusivamente a través de X Subscription Corp.[1][4][5] La cartera de productos se amplió más allá del chat hasta convertirse en una suite completa compuesta por Grok Chat, Grok Build (programación agéntica), Grok Bot (compañeros de equipo autónomos de IA), Grok Imagine (generación de imágenes y video), Grok Voice y Grokipedia.[3][4]
+## Planes de suscripción y precios de Grok
 
-## Grok 4.7 y el catálogo de modelos multimodales
+SpaceXSI comercializa Grok mediante un paquete unificado llamado The X Subscription, presentado el 12 de octubre de 2026.[4] El paquete combina Grok, la herramienta de programación Grok Build y beneficios de pago en la red social X.[1][4] La siguiente tabla muestra los precios de los planes individuales según la página de tarifas de SpaceXSI actualizada el 16 de diciembre de 2026.[1]
 
-A noviembre de 2026, Grok 4.7 (`grok-4.7`) es el modelo fundacional insignia en toda la plataforma Grok y la API de xAI, recomendado para todas las cargas de trabajo de texto, chat e ingeniería de software.[1][2] Grok 4.7 ofrece una ventana de contexto de 500,000 tokens, esfuerzo de razonamiento configurable, fecha de corte de conocimiento en mayo de 2026 y precios de lista de $2.00 por millón de tokens de entrada y $6.00 por millón de tokens de salida (una reducción del 40% en el costo de salida frente a los precios de $2/$10 de Grok-2).[1][2][8]
-
-Entre los comportamientos técnicos clave de Grok 4.7 y la línea de API de Grok 4.x se incluyen:[2][3]
-
-- **Contenido de razonamiento cifrado**: en la API Responses de xAI (`POST https://api.x.ai/v1/responses`), `grok-4.7` siempre devuelve `reasoning.encrypted_content` en su carga útil, incluso cuando el parámetro `include` de la solicitud no lo pide explícitamente.[2]
-- **Orden flexible de roles y reglas de parámetros**: los modelos de chat admiten un orden arbitrario de los roles `system`, `user` y `assistant` en los contextos conversacionales.[2] Para `grok-4.20` y todos los modelos posteriores, `logprobs` y `top_logprobs` no son compatibles y se ignoran silenciosamente si se envían.[2]
-- **Restricciones de entrada visual**: los modelos de Grok con capacidad de visión aceptan archivos `jpg`/`jpeg` y `png` de hasta 20 MiB por imagen sin límite en la cantidad máxima de imágenes por solicitud (dentro de la ventana de contexto de tokens) y admiten indicaciones intercaladas de imagen y texto en cualquier orden.[2]
-- **Anclaje explícito en tiempo real**: de forma predeterminada, los modelos de la API de Grok no tienen acceso a eventos actuales posteriores a su corte de entrenamiento de mayo de 2026, salvo que el invocador habilite herramientas de búsqueda del lado del servidor (Web Search, X Search, Collections RAG, Code Execution o Remote MCP Tools).[1][2]
-
-En el catálogo más amplio de la API de xAI (detallado en las especificaciones de límites de tasa y precios de noviembre de 2026), xAI ofrece varias familias de modelos:[1][2][3]
-
-| Familia de modelos / endpoints | Identificadores de modelos activos | Precios / especificaciones clave |
-| --- | --- | --- |
-| Lenguaje y razonamiento insignia | `grok-4.7` (último), `grok-4.6`, `grok-4.5`, `grok-4.3` | Contexto de 500K (`grok-4.7`); $2.00 / 1M entrada, $6.00 / 1M salida |
-| Agentes especializados y programación | `grok-build-0.1`, `grok-4.20-multi-agent-0309`, `grok-4.20-0309-reasoning`, `grok-4.20-0309-non-reasoning` | Impulsa la programación agéntica de Grok Build, refactorización y flujos de trabajo multiagente |
-| Generación de imágenes (Imagine) | `grok-imagine-image-2.0` (Image 2.0), `grok-imagine-image` | Generación 1K / 2K, edición y edición multiimagen desde $0.02 / imagen |
-| Generación de video (Imagine) | `grok-imagine-video-1.5` (Video 1.5), `grok-imagine-video-1.5-lite`, `grok-imagine-video` | 480p / 720p / 1080p (hasta 15s en 1080p en Super/Ultra), imagen a video, referencia a video, edición, extensión; desde $0.02 / seg |
-| API de voz y audio | `grok-voice-3.0`, Text to Speech (TTS), Speech to Text (STT) | Speech-to-Speech (STS): $0.08/min; TTS: $15.00/1M caracteres; STT por lotes: $0.10/h; STT en streaming: $0.20/h |
-
-## Arquitectura de la API de xAI, integraciones en la nube y niveles de límites de tasa
-
-La plataforma para desarrolladores de xAI expone la moderna API Responses (`https://api.x.ai/v1/responses`), una interfaz REST compatible con OpenAI, el paquete nativo de Python `xai_sdk` basado en gRPC e integraciones oficiales con Vercel AI SDK (`@ai-sdk/xai`), Google Cloud Vertex AI y Microsoft Foundry.[1][3] Entre las capacidades empresariales avanzadas de la API se incluyen Prompt Caching, Context Compaction, Priority Processing, Custom Moderation Controls, Batch API, Deferred Completions, Async Requests, WebSocket Mode, autenticación mTLS, endpoints regionales y marcado de agua de salida (Output Watermarking).[1][3]
-
-Cada equipo en la API de xAI se rige por límites de tasa por modelo en dos dimensiones: solicitudes por segundo (RPS) y tokens por minuto (TPM) para modelos de lenguaje, o sesiones concurrentes (CST) y RPS para endpoints de voz.[3] El tope de solicitudes por segundo de un equipo se deriva de su presupuesto por minuto (`RPM / 48`, con un mínimo de 2 RPS) para evitar el agotamiento por ráfagas en un solo segundo.[3] Todos los tokens de entrada (texto, imagen, audio), tokens de finalización, tokens de razonamiento y tokens de entrada en caché cuentan para el límite de TPM del modelo.[3] Los niveles de límites de tasa se desbloquean de forma automática y permanente (sin descender nunca) según el gasto acumulado en la API desde el 1 de enero de 2026:[3]
-
-| Nivel de límite de tasa | Umbral de gasto acumulado (desde el 1 de ene de 2026) | `grok-4.7` / `4.6` / `4.5` (RPS / TPM) | `grok-4.3` / `grok-build-0.1` / `4.20` (RPS / TPM) | `grok-4.20-multi-agent` (RPS / TPM) | `grok-imagine-image-2.0` (RPS) | `grok-imagine-video-1.5` (RPS) | `grok-voice-3.0` (CST) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Tier 0 | $0 (predeterminado) | 150 RPS / 50M TPM | 37 RPS / 10M TPM | 9 RPS / 2.5M TPM | 6 RPS | 10 RPS | 10 CST |
-| Tier 1 | $50 | 172 RPS / 53M TPM | 50 RPS / 15M TPM | 12 RPS / 3.7M TPM | 12 RPS | 20 RPS | 20 CST |
-| Tier 2 | $250 | 208 RPS / 60M TPM | 75 RPS / 25M TPM | 18 RPS / 6.2M TPM | 25 RPS | 39 RPS | 50 CST |
-| Tier 3 | $1,000 | 312 RPS / 74M TPM | 125 RPS / 45M TPM | 31 RPS / 11M TPM | 50 RPS | 79 RPS | 100 CST |
-| Tier 4 | $5,000 | 500 RPS / 100M TPM | 208 RPS / 85M TPM | 56 RPS / 21M TPM | 100 RPS | 158 RPS | 200 CST |
-| Enterprise | Personalizado (vía sales@x.ai) | Personalizado | Personalizado | Personalizado | Personalizado | Personalizado | Personalizado |
-
-## The X Subscription: unificación de Grok, Grok Bot, Cursor y X Premium
-
-El 12 de octubre de 2026, xAI presentó The X Subscription, un plan de suscripción global consolidado que unifica cuatro productos bajo una sola cuenta de facturación y un cupo semanal compartido de uso de IA: Grok (Chat, Voice, Imagine y Build), Grok Bot (compañeros de equipo autónomos de IA), el IDE Cursor y sus agentes de programación en la nube (incluidos el alojamiento de código mediante Origin y las revisiones de código con IA mediante Bugbot), y los beneficios de la red social X Premium.[4][5][6]
-
-Cada nivel de pago proporciona un cupo de uso de modelos Grok con renovación semanal compartido entre las aplicaciones web y móviles de Grok, la pestaña de Grok en X, Grok Bot y Cursor, lo que ofrece al menos el doble de uso de programación con modelos Grok que el plan independiente anterior comparable de Cursor (y 3 veces más uso de programación en los planes Teams que el antiguo Cursor Teams).[4][5] Los suscriptores independientes existentes de SuperGrok, Cursor y X Premium pueden conservar opcionalmente sus planes anteriores o cambiar a The X Subscription con un reembolso prorrateado automático por el tiempo no utilizado (salvo las suscripciones de Cursor contratadas en la Apple App Store, que deben cancelarse directamente a través de Apple).[4][6]
-
-| Nivel del plan | Precio mensual | Precio anual | Cupo semanal compartido de uso de IA | Funciones clave incluidas en Grok, Cursor y X |
+| Plan | Precio mensual | Precio anual | Uso incluido | Grok Bot |
 | --- | --- | --- | --- | --- |
-| Free | $0 / mes | $0 / año | Limitado | Acceso diario a Grok, asignación inicial del agente de programación de Cursor, X estándar, 6.00% de APY en X Money y 3% de reembolso (con depósito directo) |
-| Plus | $8 / mes | $80 / año ($7/mes) | Base (1x) | Cupo compartido de Grok + Cursor, Grok Chat/Voice/Imagine/Build, acceso a la API de Grok, marca de verificación de X Premium, menos anuncios en la cronología, herramientas para creadores (sin Grok Bot; no disponible para Teams) |
-| Premium | $30 / mes | $300 / año ($25/mes) | 4x Plus | Desbloquea Grok Bot, los modelos más recientes de Grok, agentes y automatizaciones en la nube de Cursor, alojamiento de código Origin, revisiones de código con IA de Bugbot, navegación sin anuncios en la mayoría de las secciones de X, 6.00% de APY en X Money (anteriormente $90/mes combinados por SuperGrok + Cursor Pro + X Premium+) |
-| Super | $100 / mes | $1,000 / año ($84/mes) | 15x Plus | Todo lo incluido en Premium más generación de video de 15 segundos en 1080p, respuestas ultrarrápidas y acceso prioritario en horas pico |
-| Ultra | $200 / mes | $2,000 / año ($167/mes) | 50x Plus | Todo lo incluido en Super con un cupo semanal de uso de IA 50 veces superior al de Plus para usuarios avanzados |
-| Teams | $30 - $200 / puesto / mes | $300 - $2,000 / puesto / año | 4x a 50x Plus por puesto | Combinación flexible de puestos Premium/Super/Ultra, facturación centralizada, analítica de uso, SSO SAML/OIDC, cumplimiento SOC 2 y mercado interno de equipo para reglas, habilidades y complementos |
+| Free | $0 | $0 | Limitado | No incluido |
+| Plus | $8 | $80 | Básico | No incluido |
+| Premium | $30 | $300 | 4x Plus | Incluido |
+| Super | $100 | $1.000 | 15x Plus | Incluido |
+| Ultra | $200 | $2.000 | 50x Plus | Incluido |
 
-Aunque los planes de pago incluyen acceso a la consola de la API de Grok, el consumo directo de tokens de la API se factura por separado según las tarifas estándar de la API y no descuenta del cupo semanal de uso de la suscripción.[5] De manera similar, los modelos de terceros ajenos a Grok siguen siendo seleccionables dentro de Cursor en los planes Premium, Super y Ultra, pero se facturan por separado a precios de lista de la API mediante recargas prepagadas y créditos de Additional Usage en lugar de descontarse del cupo incluido de Grok.[4][5][6]
+El uso inicial de Grok es gratuito en el nivel Free, y la página de precios de SpaceXSI especifica que Grok Bot está incluido en los planes Premium, Super y Ultra.[1][5] Los niveles de pago comparten un único cupo de uso entre Grok, Grok Bot y Grok Build, y los planes para equipos ofrecen licencias Premium, Super y Ultra con las mismas tarifas mensuales.[1]
+
+## Modelo Grok 4.7, precios de la API y pruebas independientes
+
+Grok 4.7 es el modelo insignia de SpaceXSI para programación, razonamiento y chat general a 31 de diciembre de 2026.[3] Los desarrolladores conectan otro software a Grok a través de una API, una interfaz programática para invocar modelos de IA.[2] El precio de la API se cobra por cada millón de tokens, donde los tokens son pequeños fragmentos de texto que los modelos de IA leen y escriben.[2][6] La siguiente tabla enumera los precios estándar de la API de texto a 31 de diciembre de 2026.[2]
+
+| Modelo y tamaño de la instrucción (prompt) | Entrada (por 1M de tokens) | Salida (por 1M de tokens) |
+| --- | --- | --- |
+| Grok 4.7, menos de 200.000 tokens de entrada | $2,00 | $6,00 |
+| Grok 4.7, 200.000 tokens de entrada o más | $4,00 | $12,00 |
+| Grok 4.3, menos de 200.000 tokens de entrada | $1,25 | $2,50 |
+| Grok 4.3, 200.000 tokens de entrada o más | $2,50 | $5,00 |
+
+Grok 4.7 procesa hasta 500.000 tokens en una sola solicitud y posee conocimientos de entrenamiento hasta mayo de 2026.[3] Para responder preguntas sobre acontecimientos posteriores a mayo de 2026, los desarrolladores deben activar en el servidor las herramientas de búsqueda web (Web Search) o búsqueda en X (X Search).[3]
+
+A 31 de diciembre de 2026, Artificial Analysis, una firma independiente de evaluación de IA, otorgó a Grok 4.7 (xhigh) una puntuación de 34 en su índice de inteligencia (Intelligence Index).[9] Artificial Analysis registró un promedio de $14,48 y 31,5 minutos por tarea para Grok 4.7 (xhigh).[9] Los modelos comparables en el mismo rango de precios obtuvieron una puntuación mediana de 47.[9]
+
+## Informe de diciembre de 2026 sobre el entrenamiento de Grok con Claude
+
+El 30 de diciembre de 2026, medios como The Next Web, The Decoder y AI Times se hicieron eco de un informe de The New York Times según el cual SpaceX entrenó a Grok con respuestas de Claude.[6][7][8] Entrenar un modelo de IA con los resultados generados por otro modelo se denomina destilación (distillation).[6] La siguiente tabla contrapone las afirmaciones del informe de The New York Times con la respuesta pública de Elon Musk en X.[6][7][8]
+
+| Punto de disputa | Informe de The New York Times | Respuesta de Elon Musk |
+| --- | --- | --- |
+| Uso de respuestas de Claude en el entrenamiento | SpaceX utilizó respuestas de Claude durante más de un año | La cantidad fue microscópica e irrelevante |
+| Quién finalizó el acceso a Claude en noviembre | SpaceX cortó el acceso tras las quejas de directivos de Anthropic | Musk afirma que él mismo lo desactivó |
+| Motivo del corte | Objeciones de la dirección de Anthropic | Disputa sobre derechos de datos |
+| Acceso posterior | El personal de entrenamiento de Grok siguió bloqueado; Tesla y algunos ingenieros recuperaron el acceso en días | Musk afirma que restableció el acceso en pocos días |
+
+Según The New York Times, los periodistas entrevistaron a más de una docena de empleados actuales y antiguos de SpaceX y revisaron memorandos internos.[6][7] De acuerdo con el informe, un proyecto tenía como objetivo recopilar 1 millón de ejemplos de programación paso a paso de Claude y se detuvo en 100.000, con cientos de empleados involucrados antes de su cierre.[6][8] Según el periódico, después de que Anthropic bloqueara el acceso en enero de 2026, algunos ingenieros utilizaron cuentas personales y servicios de terceros para seguir accediendo a Claude.[6][7][8]
+
+Musk escribió en X que Grok se entrena con aproximadamente 130 billones de tokens y no negó que SpaceX utilizara ejemplos de Claude.[6][8] Anthropic declinó hacer comentarios, y SpaceX y Tesla no respondieron antes de la publicación.[6] Tanto las condiciones de uso de Anthropic como las condiciones comerciales de SpaceX prohíben utilizar los resultados de los modelos para entrenar modelos de IA competidores sin permiso.[6]
+
+Ambas empresas mantienen además vínculos comerciales, ya que Anthropic alquila capacidad de computación en centros de datos de SpaceX.[6][7][8] Por otra parte, The New York Times ha demandado a la unidad de IA de SpaceX, alegando que Grok fue entrenado con sus artículos.[6] Ante un tribunal en abril de 2026, Musk declaró que su empresa de IA había utilizado parcialmente la destilación sobre modelos de OpenAI para entrenar a Grok.[6][8]
+
+## Grok Bot, Grok Build y el modelo abierto Grok-1
+
+SpaceXSI agrupa varias herramientas de software relacionadas bajo la marca Grok junto con el chatbot principal Grok.[1][4][10]
+
+- **Grok:** El chatbot principal de IA en la web, las aplicaciones móviles y X.[4][5]
+- **Grok Bot:** Un asistente de trabajo de IA que opera en aplicaciones empresariales cotidianas como el correo electrónico, el calendario y Slack, incluido a partir del plan Premium.[1][5]
+- **Grok Build:** La aplicación de programación anteriormente denominada Cursor, que SpaceX adquirió en agosto de 2026 y rebautizó como Grok Build el 30 de noviembre de 2026.[10]
+- **Grok-1:** Un modelo anterior de pesos abiertos (open-weight) publicado por xAI que cualquiera puede descargar, con 314.000 millones de parámetros bajo la licencia Apache 2.0.[11]
+
+SpaceXSI gestiona Grok, Grok Bot y Grok Build bajo una misma cuenta y un cupo de suscripción compartido para los clientes de pago.[1][4]
 
 ## Preguntas frecuentes
 
-### ¿Cuáles son las especificaciones y los precios de API de Grok 4.7?
+### ¿Qué es Grok?
 
-Grok 4.7 (grok-4.7) es el modelo insignia de lenguaje, programación y razonamiento de xAI a finales de 2026. Admite una ventana de contexto de 500,000 tokens, esfuerzo de razonamiento configurable (devolviendo siempre reasoning.encrypted_content en la API Responses), fecha de corte de conocimiento en mayo de 2026 y entradas ilimitadas de imágenes de hasta 20 MiB por archivo JPEG/PNG. Los precios estándar de la API son de $2.00 por millón de tokens de entrada y $6.00 por millón de tokens de salida. [2]
+Grok es un chatbot de IA y una familia de modelos de IA desarrollados por SpaceXSI, la división de IA de SpaceX conocida anteriormente como xAI. Los usuarios utilizan Grok en grok.com, iOS, Android y X para chatear, conversar por voz, programar y crear imágenes o vídeos. [4][5][6]
 
-### ¿Qué incluye The X Subscription anunciada en octubre de 2026?
+### ¿Es Grok gratuito?
 
-Presentada el 12 de octubre de 2026, The X Subscription agrupa Grok (Chat, Voice, generación de imágenes y video con Imagine, y Grok Build), los compañeros de IA Grok Bot, el editor de programación y agentes en la nube Cursor (incluidos el alojamiento de código Origin y las revisiones de código con IA de Bugbot) y X Premium en un solo plan con un cupo semanal compartido de uso de IA. Los niveles son Free ($0), Plus ($8/mes o $80/año), Premium ($30/mes o $300/año, 4x el uso de Plus, reemplazando $90/mes de los planes separados SuperGrok, Cursor Pro y X Premium+), Super ($100/mes o $1,000/año, 15x el uso de Plus) y Ultra ($200/mes o $2,000/año, 50x el uso de Plus). [4]
+Grok ofrece un plan gratuito (Free) de $0 con uso limitado en grok.com, aplicaciones móviles y la versión estándar de X. A 16 de diciembre de 2026, los niveles de pago de The X Subscription cuestan $8 (Plus), $30 (Premium), $100 (Super) y $200 (Ultra) al mes. [1][4][5]
 
-### ¿Cubre The X Subscription los modelos de terceros en Cursor o los cargos directos por tokens de la API de Grok?
+### ¿Se entrenó a Grok con Claude?
 
-No. El cupo semanal compartido de uso en The X Subscription cubre los modelos Grok utilizados en las aplicaciones de Grok, X, Grok Bot (en Premium y niveles superiores) y Cursor. Los modelos de terceros en Cursor siguen estando disponibles en los planes Premium, Super y Ultra, pero se facturan por separado a precios de lista de la API desde el primer token mediante recargas prepagadas. De manera similar, las llamadas directas a la API de Grok se facturan por separado a las tarifas estándar por token de la API. [6]
+The New York Times informó el 30 de diciembre de 2026 de que ingenieros de SpaceX utilizaron resultados de Claude, de Anthropic, durante más de un año para mejorar Grok, incluida la recopilación de 100.000 ejemplos de programación. Elon Musk rebatió el informe en X, calificando el volumen de microscópico frente a los 130 billones de tokens de entrenamiento de Grok. Musk también afirmó que él mismo cortó el acceso a Claude por cuestiones de derechos de datos. [6][7][8]
 
-### ¿Cómo funcionan los niveles de límites de tasa de la API de xAI?
+### ¿Cuánto cuesta la API de Grok 4.7?
 
-Los límites de tasa de la API de xAI se aplican por modelo sobre las solicitudes por segundo (RPS, calculadas como RPM / 48 con un mínimo de 2) y los tokens por minuto (TPM, contando tokens de entrada, finalización, razonamiento y caché). Los niveles se desbloquean de manera automática y permanente según el gasto acumulado desde el 1 de enero de 2026: Tier 0 ($0), Tier 1 ($50), Tier 2 ($250), Tier 3 ($1,000) y Tier 4 ($5,000). Para Grok 4.5, 4.6 y 4.7, los límites escalan desde 150 RPS y 50M TPM en Tier 0 hasta 500 RPS y 100M TPM en Tier 4. [3]
+La API de Grok 4.7 cuesta $2,00 por millón de tokens de entrada y $6,00 por millón de tokens de salida para instrucciones de menos de 200.000 tokens a 31 de diciembre de 2026. Para instrucciones de 200.000 tokens o más, SpaceXSI cobra $4,00 por millón de tokens de entrada y $12,00 por millón de tokens de salida. [2]
+
+### ¿Cuál es la diferencia entre Grok, Grok Bot y Grok Build?
+
+Grok es el chatbot general de IA de SpaceXSI, mientras que Grok Bot es un agente de trabajo de IA incluido desde el plan Premium en adelante para aplicaciones como el correo electrónico y Slack. Grok Build es la aplicación de programación llamada anteriormente Cursor. SpaceX compró Cursor en agosto de 2026 y cambió el nombre de la aplicación a Grok Build el 30 de noviembre de 2026. [1][5][10]
+
+### ¿Quién es el propietario de Grok?
+
+SpaceX es propietaria de Grok a través de su división de IA SpaceXSI, después de que xAI se fusionara con SpaceX en febrero de 2026. El sitio web de Grok menciona a SpaceX Super Intelligence LLC como titular de sus derechos de autor. [4][6]
 
 ## Frases citables
 
-- A noviembre de 2026, el modelo de lenguaje insignia de xAI es Grok 4.7 (grok-4.7), con una ventana de contexto de 500,000 tokens, fecha de corte de conocimiento en mayo de 2026, contenido de razonamiento cifrado obligatorio en la API Responses y precios de $2.00 por millón de tokens de entrada y $6.00 por millón de tokens de salida. [1][2]
-- El lanzamiento de pesos abiertos Grok-1 de xAI (xai-org/grok-1) es un modelo Mixture-of-Experts de 314 mil millones de parámetros con licencia Apache 2.0, 64 capas, 8 expertos por capa (2 utilizados por token), tamaño de embedding de 6,144 y ventana de contexto de 8,192 tokens. [7]
-- El 12 de octubre de 2026, xAI (SpaceX Super Intelligence LLC) lanzó The X Subscription, que combina Grok, Grok Bot, Cursor y X Premium en una sola suscripción con un cupo semanal compartido de uso de IA en cinco niveles: Free ($0), Plus ($8/mes), Premium ($30/mes, 4x Plus), Super ($100/mes, 15x Plus) y Ultra ($200/mes, 50x Plus). [4][5][6]
-- En la API de xAI, los niveles de límites de tasa escalan de forma permanente según el gasto acumulado desde el 1 de enero de 2026, desde Tier 0 ($0 predeterminado: 150 RPS y 50M TPM en Grok 4.5/4.6/4.7) hasta Tier 4 ($5,000+ de gasto: 500 RPS y 100M TPM en Grok 4.5/4.6/4.7). [3]
-- La suite de API multimodal de xAI incluye Grok Voice API (Speech-to-Speech a $0.08/minuto, TTS a $15.00/1M caracteres, STT a $0.10/hora por lotes y $0.20/hora en streaming), Imagine Image 2.0 (desde $0.02/imagen) e Imagine Video 1.5 (desde $0.02/segundo en 480p, 720p y 1080p). [1][2][3]
+- Grok es desarrollado por SpaceXSI, la división de inteligencia artificial de SpaceX formada tras la fusión de xAI en SpaceX en febrero de 2026. [4][6]
+- SpaceXSI lanzó The X Subscription el 12 de octubre de 2026, fijando los precios de los planes individuales en $0 (Free), $8 (Plus), $30 (Premium), $100 (Super) y $200 (Ultra) al mes a fecha de 16 de diciembre de 2026. [1][4]
+- A 31 de diciembre de 2026, SpaceXSI presenta a Grok 4.7 como su modelo insignia con una ventana de contexto de 500.000 tokens, fecha de corte de conocimiento en mayo de 2026 y precios de API de $2,00 de entrada y $6,00 de salida por millón de tokens por debajo de los 200.000 tokens de entrada. [2][3]
+- A 31 de diciembre de 2026, Artificial Analysis otorgó a Grok 4.7 (xhigh) una puntuación de 34 en su Intelligence Index, con un coste medio de $14,48 y 31,5 minutos por tarea, frente a una mediana de 47 entre sus pares. [9]
+- El 30 de diciembre de 2026, The New York Times informó de que el personal de SpaceX utilizó resultados de Claude durante más de un año para entrenar a Grok y recopiló 100.000 ejemplos de programación antes de cerrar el proyecto en noviembre. [6][7][8]
+- Elon Musk rebatió en X el informe del 30 de diciembre de 2026, afirmando que Grok se entrena con unos 130 billones de tokens, que cualquier ejemplo de Anthropic resultaba microscópico y que él mismo cortó el acceso a Claude por cuestiones de derechos de datos. [6][8]
+- SpaceX adquirió la aplicación de programación Cursor en agosto de 2026 y le cambió el nombre a Grok Build el 30 de noviembre de 2026. [10]
+- xAI publicó los pesos del modelo anterior Grok-1 con 314.000 millones de parámetros bajo la licencia Apache 2.0. [11]
 
 ## Cronología
 
-- 2024-03: xAI publica el punto de control de pesos abiertos Grok-1 Mixture-of-Experts de 314 mil millones de parámetros y el código JAX bajo la licencia Apache 2.0. [7]
-- 2024-12-12: xAI despliega la versión más rápida de Grok-2 (grok-2-1212 y grok-2-vision-1212) de forma gratuita para todos los usuarios de X, lanza el generador de imágenes Aurora y reduce los precios de la API a $2/$10 por millón de tokens. [8]
-- 2026-05: Fecha de corte de conocimiento del modelo insignia Grok 4.7. [2]
-- 2026-10-12: xAI (SpaceX Super Intelligence LLC) lanza The X Subscription, unificando Grok, Grok Bot, Cursor y X Premium en un único plan y cupo de uso compartido. [4]
-- 2026-11-13: xAI actualiza su tabla de límites de tasa de la API que cubre Grok 4.7, Grok Build 0.1, Imagine Image 2.0, Imagine Video 1.5 y Grok Voice 3.0. [3]
+- 2026-02: xAI se fusiona con SpaceX, situando a Grok bajo SpaceXSI, la unidad de IA de SpaceX. [6]
+- 2026-10-12: SpaceXSI presenta The X Subscription, combinando Grok, Grok Bot, Cursor y X Premium en un solo plan. [4]
+- 2026-11-30: SpaceXSI cambia el nombre de la aplicación de programación Cursor a Grok Build. [10]
+- 2026-12-30: The New York Times informa de que SpaceX utilizó respuestas de Claude para entrenar a Grok, y Elon Musk rebate dicha versión en X. [6][7][8]
 
 ## Fuentes
 
-1. Grok API Documentation Overview | SpaceXSI Docs. xAI (SpaceX Super Intelligence LLC). https://docs.x.ai/overview (consultado 2026-11-23; tier 3: official site)
-2. Grok Models & Pricing | SpaceXSI Docs. xAI (SpaceX Super Intelligence LLC). publicado 2026-09-21. https://docs.x.ai/developers/models (consultado 2026-11-23; tier 3: official site)
-3. Rate Limits | SpaceXSI Docs. xAI (SpaceX Super Intelligence LLC). publicado 2026-11-13. https://docs.x.ai/developers/rate-limits (consultado 2026-11-23; tier 3: official site)
-4. Introducing The X Subscription | SpaceXSI. xAI (SpaceX Super Intelligence LLC). publicado 2026-10-12. https://x.ai/news/x-subscription (consultado 2026-11-23; tier 3: official site)
-5. Pricing: Compare Plans | SpaceXSI. xAI (SpaceX Super Intelligence LLC). https://x.ai/pricing (consultado 2026-11-23; tier 3: official site)
-6. The X Subscription Pricing | SpaceXSI Docs. xAI (SpaceX Super Intelligence LLC). publicado 2026-10-11. https://docs.x.ai/x-subscription/pricing (consultado 2026-11-23; tier 3: official site)
-7. Grok-1 Open Release Repository and Model Specifications (xai-org/grok-1). xAI. https://raw.githubusercontent.com/xai-org/grok-1/main/README.md (consultado 2026-11-23; tier 3: official site)
-8. Bringing Grok to Everyone | SpaceXSI. xAI (SpaceX Super Intelligence LLC). publicado 2024-12-12. https://x.ai/news/grok-1212 (consultado 2026-11-23; tier 3: official site)
+1. Pricing | SpaceXSI Docs. SpaceXSI. publicado 2026-12-16. https://docs.grok.com/x-subscription/pricing (consultado 2026-12-31; tier 3: official site)
+2. API Pricing | SpaceXSI Docs. SpaceXSI. https://docs.grok.com/developers/pricing (consultado 2026-12-31; tier 3: official site)
+3. Grok models & pricing | SpaceXSI Docs. SpaceXSI. https://docs.grok.com/developers/models (consultado 2026-12-31; tier 3: official site)
+4. Introducing The X Subscription. SpaceXSI. publicado 2026-10-12. https://grok.com/news/x-subscription (consultado 2026-12-31; tier 3: official site)
+5. Welcome to Grok | SpaceXSI Docs. SpaceXSI. publicado 2026-12-08. https://docs.grok.com/grok/overview (consultado 2026-12-31; tier 3: official site)
+6. Musk disputes report on SpaceX’s use of Claude to train Grok. The Next Web. publicado 2026-12-30. https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation (consultado 2026-12-31; tier 2: academic or news)
+7. Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers. The Decoder. publicado 2026-12-30. https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/ (consultado 2026-12-31; tier 2: academic or news)
+8. 스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단. AI타임스. publicado 2026-12-31. https://www.aitimes.com/news/articleView.html?idxno=219036 (consultado 2026-12-31; tier 2: academic or news)
+9. Grok 4.7 Models - Intelligence, Performance & Price Comparison. Artificial Analysis. https://artificialanalysis.ai/models/grok-4-7 (consultado 2026-12-31; tier 2: academic or news)
+10. SpaceX renames Cursor as Grok Build and rewrites its agent window. The Next Web. publicado 2026-12-01. https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window (consultado 2026-12-31; tier 2: academic or news)
+11. Grok-1. xAI. https://raw.githubusercontent.com/xai-org/grok-1/main/README.md (consultado 2026-12-31; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "Grok." Versión 59d61f74, 2026-11-23. https://mimirwiki.com/es/wiki/grok
+Mimirwiki. "Grok." Versión 80a2c446, 2026-12-31. https://mimirwiki.com/es/wiki/grok
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/grok](https://mimirwiki.com/es/wiki/grok)

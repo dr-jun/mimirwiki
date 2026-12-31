@@ -4,7 +4,7 @@ subtitle: "Modelo multimodal de pesos abiertos del equipo Qwen de Alibaba, con a
 canonical_url: https://mimirwiki.com/es/wiki/qwen4-35b-a3b
 language: es
 page_class: entity
-revision_sha256: ffa471dc37aa58b9c39d02f5c51901a26c3a259d2180b8f366cc3378ea3dd5b0
+revision_sha256: dbf91a42d72550af8842ada87683f90b351ffa3bcd88b99180c3da7c6ab19350
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Tanto Qwen4-35B-A3B como Qwen4-35B-A3B-FP8 se distribuyen bajo la licencia Apach
 
 ## Citar esta página
 
-Mimirwiki. "Qwen4-35B-A3B." Versión ffa471dc, 2026-12-08. https://mimirwiki.com/es/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." Versión dbf91a42, 2026-12-08. https://mimirwiki.com/es/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/qwen4-35b-a3b](https://mimirwiki.com/es/wiki/qwen4-35b-a3b)

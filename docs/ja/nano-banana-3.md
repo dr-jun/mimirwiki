@@ -4,7 +4,7 @@ subtitle: "高精度な画像生成とレイヤー編集に対応するGoogle De
 canonical_url: https://mimirwiki.com/ja/wiki/nano-banana-3
 language: ja
 page_class: entity
-revision_sha256: bd4c4344db52e629ed425eb40c4185ae929b477bc08dd834852b08e392eb6728
+revision_sha256: ef527881f4c26d2d7d03cee528720bfe8591318009a6f75599937462e4eaa2e1
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Geminiアプリ、Google AI Studio、Gemini API、Google Flow、Google検索、G
 
 ## このページを引用する
 
-Mimirwiki. "Nano Banana 3." 版 bd4c4344, 2026-12-09. https://mimirwiki.com/ja/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." 版 ef527881, 2026-12-09. https://mimirwiki.com/ja/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/nano-banana-3](https://mimirwiki.com/ja/wiki/nano-banana-3)

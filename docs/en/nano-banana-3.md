@@ -4,7 +4,7 @@ subtitle: "Google DeepMind's precision image generation and layer-editing AI mod
 canonical_url: https://mimirwiki.com/wiki/nano-banana-3
 language: en
 page_class: entity
-revision_sha256: 77c6b3cc65e4d4fbd06c95f235bb25d333f04b2a84050f30dd38aa34170903ff
+revision_sha256: 8ed7027f66ef992418de265bd1e820b62e165ec96184c22de9cae5d8139207e2
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Yes. Generated images in Gemini include both SynthID digital watermarks and C2PA
 
 ## Cite this page
 
-Mimirwiki. "Nano Banana 3." Version 77c6b3cc, 2026-12-09. https://mimirwiki.com/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." Version 8ed7027f, 2026-12-09. https://mimirwiki.com/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/nano-banana-3](https://mimirwiki.com/wiki/nano-banana-3)

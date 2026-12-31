@@ -4,7 +4,7 @@ subtitle: "Modello linguistico MoE di Upstage con 34 miliardi di parametri total
 canonical_url: https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5
 language: it
 page_class: entity
-revision_sha256: 8d3eb58cb78f9a22652b9df2a3f0274e056161c27e19caa3187a3ee0559f2d54
+revision_sha256: 8f1513f30240ec78056b818b2c16301799afe59f282a5d62e1f424511a459cec
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Al lancio, Upstage ha comunicato un punteggio di 82,4 in Terminal-Bench 2.1. La 
 
 ## Cita questa pagina
 
-Mimirwiki. "Upstage Solar Mini 4.5." Versione 8d3eb58c, 2026-12-07. https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." Versione 8f1513f3, 2026-12-07. https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/it/wiki/upstage-solar-mini-4-5)

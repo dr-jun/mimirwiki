@@ -4,7 +4,7 @@ subtitle: "अलीबाबा की Qwen टीम का खुले व�
 canonical_url: https://mimirwiki.com/hi/wiki/qwen4-35b-a3b
 language: hi
 page_class: entity
-revision_sha256: ffdc2bc2efe9161520cc01bd0c267c42d5e455a6f514240922d67d2dbd9a2476
+revision_sha256: a7ddbf6a525f8c4c55e9875e1f4c4e7ca687cc15e5a3ef5021c5a731773429b1
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Qwen4-35B-A3B और Qwen4-35B-A3B-FP8, दोनों Apache 2.0 लाइस�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Qwen4-35B-A3B." संस्करण ffdc2bc2, 2026-12-08. https://mimirwiki.com/hi/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." संस्करण a7ddbf6a, 2026-12-08. https://mimirwiki.com/hi/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/qwen4-35b-a3b](https://mimirwiki.com/hi/wiki/qwen4-35b-a3b)

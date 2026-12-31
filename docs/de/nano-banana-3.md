@@ -4,7 +4,7 @@ subtitle: "KI-Modell von Google DeepMind für präzise Bilderzeugung und Ebenenb
 canonical_url: https://mimirwiki.com/de/wiki/nano-banana-3
 language: de
 page_class: entity
-revision_sha256: 3dd4c56ece1544f2c6e1e592352af0111793ef016c9ced5b36daf95b1068fb6f
+revision_sha256: 627f70b6c2708bdeef9570648062da8c60f55d7d0e7640e78a565c8bfa03d11c
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Ja. In Gemini erzeugte Bilder enthalten digitale SynthID-Wasserzeichen und C2PA 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Nano Banana 3." Version 3dd4c56e, 2026-12-09. https://mimirwiki.com/de/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." Version 627f70b6, 2026-12-09. https://mimirwiki.com/de/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/nano-banana-3](https://mimirwiki.com/de/wiki/nano-banana-3)

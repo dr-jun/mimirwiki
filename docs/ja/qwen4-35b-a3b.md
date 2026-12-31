@@ -4,7 +4,7 @@ subtitle: "アリババのQwenチームが開発した、ハイブリッド注�
 canonical_url: https://mimirwiki.com/ja/wiki/qwen4-35b-a3b
 language: ja
 page_class: entity
-revision_sha256: d5b0cf41304363942f8d35998c8e251df05488d0d524d80f27fd33a8c32ccd95
+revision_sha256: c85dbaa032f5b9508427f2e8351569c60f765c3110baeb8238dec4812687fc8b
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Qwen4-35B-A3BとQwen4-35B-A3B-FP8はいずれもApache 2.0ライセンスで公�
 
 ## このページを引用する
 
-Mimirwiki. "Qwen4-35B-A3B." 版 d5b0cf41, 2026-12-08. https://mimirwiki.com/ja/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." 版 c85dbaa0, 2026-12-08. https://mimirwiki.com/ja/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/qwen4-35b-a3b](https://mimirwiki.com/ja/wiki/qwen4-35b-a3b)

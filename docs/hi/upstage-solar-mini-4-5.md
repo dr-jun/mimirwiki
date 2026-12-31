@@ -4,7 +4,7 @@ subtitle: "Upstage का विशेषज्ञों के मिश्र�
 canonical_url: https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5
 language: hi
 page_class: entity
-revision_sha256: 0b86ed5b8c011330e772ceddd8ce6916279329862294c614c398c7634734b85f
+revision_sha256: 5a1c0ed390d2faa3f4372e436d995b787e340a2b3800599138ae9cdee9e0bf09
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Upstage ने मॉडल जारी करते समय Terminal-Bench 2
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "Upstage Solar Mini 4.5." संस्करण 0b86ed5b, 2026-12-07. https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." संस्करण 5a1c0ed3, 2026-12-07. https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/hi/wiki/upstage-solar-mini-4-5)

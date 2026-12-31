@@ -4,7 +4,7 @@ subtitle: "Modèle d’IA de Google DeepMind pour la génération d’images et 
 canonical_url: https://mimirwiki.com/fr/wiki/nano-banana-3
 language: fr
 page_class: entity
-revision_sha256: 0841a9aae886a5c3e1387289255a6de910e059cfc1891b971fff82b7d03a07a0
+revision_sha256: a9d2db8378e322bbec5aacac500d8cdd8c2a282028c1b0308b3602d24c463136
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Oui. Les images générées dans Gemini intègrent à la fois des filigranes num
 
 ## Citer cette page
 
-Mimirwiki. "Nano Banana 3." Version 0841a9aa, 2026-12-09. https://mimirwiki.com/fr/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." Version a9d2db83, 2026-12-09. https://mimirwiki.com/fr/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/nano-banana-3](https://mimirwiki.com/fr/wiki/nano-banana-3)

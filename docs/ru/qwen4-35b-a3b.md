@@ -4,7 +4,7 @@ subtitle: "Мультимодальная модель команды Qwen ко�
 canonical_url: https://mimirwiki.com/ru/wiki/qwen4-35b-a3b
 language: ru
 page_class: entity
-revision_sha256: 33362b6d3a530313d2f9c3e8def1dc1bfc45add21cc35d532fbab08344581a2c
+revision_sha256: 3ce777c1582910a064dc1fff15e8254dc8e070a4d0daa8c8fa471b6c12a2d9d9
 date_modified: 2026-12-08
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -123,7 +123,7 @@ Qwen4-35B-A3B и Qwen4-35B-A3B-FP8 распространяются по лиц�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Qwen4-35B-A3B." Версия 33362b6d, 2026-12-08. https://mimirwiki.com/ru/wiki/qwen4-35b-a3b
+Mimirwiki. "Qwen4-35B-A3B." Версия 3ce777c1, 2026-12-08. https://mimirwiki.com/ru/wiki/qwen4-35b-a3b
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/qwen4-35b-a3b](https://mimirwiki.com/ru/wiki/qwen4-35b-a3b)

@@ -4,7 +4,7 @@ subtitle: "과학기술정보통신부가 지원하고 SKT·카카오·KT 컨소
 canonical_url: https://mimirwiki.com/ko/wiki/korea-ai-for-all
 language: ko
 page_class: concept
-revision_sha256: 319b6515a56cc1d162de23fad204345854be746b4f47960250eea118a8b02ef6
+revision_sha256: d8abf6ce62da3923b52ea48ff46120d32abeb1b79a73c617a0f0634833385876
 date_modified: 2026-12-15
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -132,7 +132,7 @@ SKT 에이닷올은 전화·문자·앱, 카카오 톡톡박사는 카카오톡�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "모두의 AI." 버전 319b6515, 2026-12-15. https://mimirwiki.com/ko/wiki/korea-ai-for-all
+Mimirwiki. "모두의 AI." 버전 d8abf6ce, 2026-12-15. https://mimirwiki.com/ko/wiki/korea-ai-for-all
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-ai-for-all](https://mimirwiki.com/ko/wiki/korea-ai-for-all)

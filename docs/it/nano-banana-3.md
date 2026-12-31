@@ -4,7 +4,7 @@ subtitle: "Modello di IA di Google DeepMind per la generazione precisa di immagi
 canonical_url: https://mimirwiki.com/it/wiki/nano-banana-3
 language: it
 page_class: entity
-revision_sha256: f1b3ef626b4d8e90cdd8f6850ef754e8f7a11f5554d5d871bd6691fd16eca3ee
+revision_sha256: 955865078ee5e8a0c5e98652c1c793bf86dc981b446c3624d7c2fec2986c9de3
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Sì. Le immagini generate in Gemini includono filigrane digitali SynthID e crede
 
 ## Cita questa pagina
 
-Mimirwiki. "Nano Banana 3." Versione f1b3ef62, 2026-12-09. https://mimirwiki.com/it/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." Versione 95586507, 2026-12-09. https://mimirwiki.com/it/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/nano-banana-3](https://mimirwiki.com/it/wiki/nano-banana-3)

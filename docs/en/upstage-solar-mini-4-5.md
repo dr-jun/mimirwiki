@@ -4,7 +4,7 @@ subtitle: "Upstage's 34B-total, 3B-active MoE language model (GA December 3, 202
 canonical_url: https://mimirwiki.com/wiki/upstage-solar-mini-4-5
 language: en
 page_class: entity
-revision_sha256: 39055c42c022dc60590d2fb6b476fc0509699647c9202a9f1ac58b47c51f1c32
+revision_sha256: b93d00a06fec6a546c6245bc0525d31abe32db4467717a93f042a50367e857a0
 date_modified: 2026-12-07
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -117,7 +117,7 @@ Upstage shared a Terminal-Bench 2.1 score of 82.4 at launch, while full GA bench
 
 ## Cite this page
 
-Mimirwiki. "Upstage Solar Mini 4.5." Version 39055c42, 2026-12-07. https://mimirwiki.com/wiki/upstage-solar-mini-4-5
+Mimirwiki. "Upstage Solar Mini 4.5." Version b93d00a0, 2026-12-07. https://mimirwiki.com/wiki/upstage-solar-mini-4-5
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/upstage-solar-mini-4-5](https://mimirwiki.com/wiki/upstage-solar-mini-4-5)

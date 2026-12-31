@@ -4,7 +4,7 @@ subtitle: "Modelo de IA do Google DeepMind para geração precisa de imagens e e
 canonical_url: https://mimirwiki.com/pt/wiki/nano-banana-3
 language: pt
 page_class: entity
-revision_sha256: 9bd53ff21c69c431fcbbc3b9f71878309e3f441e0b3d3d134ee1604c7a9e9a44
+revision_sha256: 9aef57f1fdbe02ccb0be3620ff4c709b55bc6d7b229d88512986049a15de6eab
 date_modified: 2026-12-09
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -119,7 +119,7 @@ Sim. As imagens geradas no Gemini incluem marcas d’água digitais SynthID e Cr
 
 ## Citar esta página
 
-Mimirwiki. "Nano Banana 3." Versão 9bd53ff2, 2026-12-09. https://mimirwiki.com/pt/wiki/nano-banana-3
+Mimirwiki. "Nano Banana 3." Versão 9aef57f1, 2026-12-09. https://mimirwiki.com/pt/wiki/nano-banana-3
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/nano-banana-3](https://mimirwiki.com/pt/wiki/nano-banana-3)
