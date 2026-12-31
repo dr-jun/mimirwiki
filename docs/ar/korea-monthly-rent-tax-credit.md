@@ -4,7 +4,7 @@ subtitle: "تخفيض في ضريبة الدخل للمستأجرين غير ا�
 canonical_url: https://mimirwiki.com/ar/wiki/korea-monthly-rent-tax-credit
 language: ar
 page_class: concept
-revision_sha256: 02fc3c2237ac0c8b0f5214ba9106ad098929c5a8881829cbbfcfda71e6d1d636
+revision_sha256: 14fd62f647f9dac43b874f5415e26f4f8e89fa289eab7c52d5505956123c9815
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "الائتمان الضريبي للإيجار الشهري في كوريا الجنوبية." الإصدار 02fc3c22, 2026-12-28. https://mimirwiki.com/ar/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "الائتمان الضريبي للإيجار الشهري في كوريا الجنوبية." الإصدار 14fd62f6, 2026-12-28. https://mimirwiki.com/ar/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/ar/wiki/korea-monthly-rent-tax-credit)

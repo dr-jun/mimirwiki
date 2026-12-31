@@ -4,7 +4,7 @@ subtitle: "22 lifecycle measures across marriage, childbirth, childcare, youth, 
 canonical_url: https://mimirwiki.com/wiki/korea-2027-population-policy
 language: en
 page_class: entity
-revision_sha256: 1b6b4d1b5f041b73dba3717765cc02765adc3e41ad7c4b8b70a58ad684d2b2eb
+revision_sha256: c0873eb0b3304c6972498305652ae31b3d96c1ecbed773e40f7e311ecb341fcc
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ Transitioning HPV national immunization from 4-valent to 9-valent, institutional
 
 ## Cite this page
 
-Mimirwiki. "2027 Population Policy Package (South Korea)." Version 1b6b4d1b, 2026-12-22. https://mimirwiki.com/wiki/korea-2027-population-policy
+Mimirwiki. "2027 Population Policy Package (South Korea)." Version c0873eb0, 2026-12-22. https://mimirwiki.com/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-2027-population-policy](https://mimirwiki.com/wiki/korea-2027-population-policy)

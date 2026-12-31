@@ -4,7 +4,7 @@ subtitle: "Redução do imposto de renda para inquilinos sem imóvel próprio, d
 canonical_url: https://mimirwiki.com/pt/wiki/korea-monthly-rent-tax-credit
 language: pt
 page_class: concept
-revision_sha256: 5c7855f932f45dae856e502a20060006bceb8137f7101b246a607489ff1d9eb6
+revision_sha256: 1530552e1858f7602448da7e20ae888b940c150827438f64fddcd8cd902b383c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ Você pode solicitá-lo na declaração de imposto de renda em maio, poucos mese
 
 ## Citar esta página
 
-Mimirwiki. "Crédito fiscal de aluguel mensal da Coreia do Sul." Versão 5c7855f9, 2026-12-28. https://mimirwiki.com/pt/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "Crédito fiscal de aluguel mensal da Coreia do Sul." Versão 1530552e, 2026-12-28. https://mimirwiki.com/pt/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/pt/wiki/korea-monthly-rent-tax-credit)

@@ -4,7 +4,7 @@ subtitle: "10% с января 2027 года (рост с 9,5%)"
 canonical_url: https://mimirwiki.com/ru/wiki/korea-national-pension-contribution-rate
 language: ru
 page_class: entity
-revision_sha256: 1d90cd93af28b776e129b1862f5edba7f863b9e6e4aba35641d9dd57ca264c03
+revision_sha256: 56a55399ba28cc6152a13960d1b909cf26c18d5ec5ad2b21c6be2cc7a0dae7f0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -172,7 +172,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Ставка взносов в Национальную пенсионную систему Южной Кореи." Версия 1d90cd93, 2026-12-30. https://mimirwiki.com/ru/wiki/korea-national-pension-contribution-rate
+Mimirwiki. "Ставка взносов в Национальную пенсионную систему Южной Кореи." Версия 56a55399, 2026-12-30. https://mimirwiki.com/ru/wiki/korea-national-pension-contribution-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-national-pension-contribution-rate](https://mimirwiki.com/ru/wiki/korea-national-pension-contribution-rate)

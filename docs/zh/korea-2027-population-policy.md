@@ -4,7 +4,7 @@ subtitle: "涵盖婚姻、生育、育儿、青年、健康与地区的22项生�
 canonical_url: https://mimirwiki.com/zh/wiki/korea-2027-population-policy
 language: zh
 page_class: entity
-revision_sha256: 8daa28f7cf452774e6a153de39ea5a7b1f3931d2ea7d720b2c06b68984649ad0
+revision_sha256: 11650b9d5945c16327d798456c1ddf5bdaf8d9be910070128b9597780c482aba
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "2027年人口政策包（韩国）." 版本 8daa28f7, 2026-12-22. https://mimirwiki.com/zh/wiki/korea-2027-population-policy
+Mimirwiki. "2027年人口政策包（韩国）." 版本 11650b9d, 2026-12-22. https://mimirwiki.com/zh/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-2027-population-policy](https://mimirwiki.com/zh/wiki/korea-2027-population-policy)

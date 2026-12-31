@@ -4,7 +4,7 @@ subtitle: "التسوية السنوية لضريبة الدخل المكتسب 
 canonical_url: https://mimirwiki.com/ar/wiki/korea-income-tax-year-end-settlement
 language: ar
 page_class: entity
-revision_sha256: 682bf04e4884a6c4c5724a0adb08615e4791185b5d5d086fbd36a5bf99603461
+revision_sha256: 6425c37799448f321a1d5fd4709b0412bc47908ebfd1f5ee71c0a0681907b8bf
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "تسوية نهاية العام لضريبة الدخل في كوريا الجنوبية." الإصدار 682bf04e, 2026-12-17. https://mimirwiki.com/ar/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "تسوية نهاية العام لضريبة الدخل في كوريا الجنوبية." الإصدار 6425c377, 2026-12-17. https://mimirwiki.com/ar/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/ar/wiki/korea-income-tax-year-end-settlement)

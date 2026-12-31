@@ -4,7 +4,7 @@ subtitle: "1 जनवरी 2027 से जन्मे बच्चों क�
 canonical_url: https://mimirwiki.com/hi/wiki/korea-child-basic-allowance
 language: hi
 page_class: entity
-revision_sha256: 3f0e76e9743f7b5ff219b74e23b541ba8255cee221cff34052f642498e8ba38d
+revision_sha256: 5e49bc56b1f1760ba5c7e584a2c7f1fe38b6e631443a1119cfe1bf254f15a474
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "बाल मूल भत्ता (दक्षिण कोरिया)." संस्करण 3f0e76e9, 2026-12-29. https://mimirwiki.com/hi/wiki/korea-child-basic-allowance
+Mimirwiki. "बाल मूल भत्ता (दक्षिण कोरिया)." संस्करण 5e49bc56, 2026-12-29. https://mimirwiki.com/hi/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-child-basic-allowance](https://mimirwiki.com/hi/wiki/korea-child-basic-allowance)

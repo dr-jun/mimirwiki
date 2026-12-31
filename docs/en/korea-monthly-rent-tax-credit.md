@@ -4,7 +4,7 @@ subtitle: "Income tax cut for tenants without a home, worth up to 2.38 million w
 canonical_url: https://mimirwiki.com/wiki/korea-monthly-rent-tax-credit
 language: en
 page_class: concept
-revision_sha256: ef78e7c5797dffe88b84012e12d368136cc878491de8f66e34ffd0651957e9d0
+revision_sha256: 3492027bc876946b2561dfdc79f5a22a4a95ae8d9d2ae3dc05816bfd14e6990c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ You can claim it in the income tax filing in May, a few months after the settlem
 
 ## Cite this page
 
-Mimirwiki. "South Korea monthly rent tax credit." Version ef78e7c5, 2026-12-28. https://mimirwiki.com/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "South Korea monthly rent tax credit." Version 3492027b, 2026-12-28. https://mimirwiki.com/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/wiki/korea-monthly-rent-tax-credit)

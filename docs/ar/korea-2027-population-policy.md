@@ -4,7 +4,7 @@ subtitle: "22 إجراءً تغطي مراحل الحياة، من الزواج 
 canonical_url: https://mimirwiki.com/ar/wiki/korea-2027-population-policy
 language: ar
 page_class: entity
-revision_sha256: 2355c51e1042a482f182c6a41ac4665019f4449039cfa1daa29dc60320e605f5
+revision_sha256: fe662427fae35cf71a6d83bc77a6754916eb604cdee741ce7e20c3f4a6117765
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "حزمة سياسات السكان لعام 2027 (جمهورية كوريا الجنوبية)." الإصدار 2355c51e, 2026-12-22. https://mimirwiki.com/ar/wiki/korea-2027-population-policy
+Mimirwiki. "حزمة سياسات السكان لعام 2027 (جمهورية كوريا الجنوبية)." الإصدار fe662427, 2026-12-22. https://mimirwiki.com/ar/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-2027-population-policy](https://mimirwiki.com/ar/wiki/korea-2027-population-policy)

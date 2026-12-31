@@ -4,7 +4,7 @@ subtitle: "Частное медицинское страхование в Юж�
 canonical_url: https://mimirwiki.com/ru/wiki/korea-indemnity-health-insurance
 language: ru
 page_class: entity
-revision_sha256: 37a9b89b8b32f95218656a2a19daf633ff9e3e069c0f65bb646ef10071a35316
+revision_sha256: b78edf76b2e3f9d2720c2496a82cd6b51b366ad5032ef252cc14803d7af59346
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Медицинское страхование реальных расходов в Южной Корее (страхование сильсон)." Версия 37a9b89b, 2026-12-27. https://mimirwiki.com/ru/wiki/korea-indemnity-health-insurance
+Mimirwiki. "Медицинское страхование реальных расходов в Южной Корее (страхование сильсон)." Версия b78edf76, 2026-12-27. https://mimirwiki.com/ru/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/ru/wiki/korea-indemnity-health-insurance)

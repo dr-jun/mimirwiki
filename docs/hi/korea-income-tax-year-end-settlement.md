@@ -4,7 +4,7 @@ subtitle: "दक्षिण कोरिया के राष्ट्री
 canonical_url: https://mimirwiki.com/hi/wiki/korea-income-tax-year-end-settlement
 language: hi
 page_class: entity
-revision_sha256: a14debac2ecdb094d9663300ce0786ec57dd0905cf803cce5f4fd41732489cca
+revision_sha256: 4dac14c7876070e6fc71ffc19720031cb4390e2c571b5fa30460106b0eaa39bd
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया आय कर वर्ष-अंत समाधान." संस्करण a14debac, 2026-12-17. https://mimirwiki.com/hi/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "दक्षिण कोरिया आय कर वर्ष-अंत समाधान." संस्करण 4dac14c7, 2026-12-17. https://mimirwiki.com/hi/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/hi/wiki/korea-income-tax-year-end-settlement)

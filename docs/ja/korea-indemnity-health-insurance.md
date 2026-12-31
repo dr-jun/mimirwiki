@@ -4,7 +4,7 @@ subtitle: "韓国における法定自己負担金および非給付診療費の
 canonical_url: https://mimirwiki.com/ja/wiki/korea-indemnity-health-insurance
 language: ja
 page_class: entity
-revision_sha256: 3bf27cc4f3847341017368e3b45623f37898407535656c579234d35f087be1b5
+revision_sha256: 609a0459a04a1a98c81afe71a053479c8d95dbeb502571683529ee60081526a0
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "韓国の実損医療保険（実損保険）." 版 3bf27cc4, 2026-12-27. https://mimirwiki.com/ja/wiki/korea-indemnity-health-insurance
+Mimirwiki. "韓国の実損医療保険（実損保険）." 版 609a0459, 2026-12-27. https://mimirwiki.com/ja/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/ja/wiki/korea-indemnity-health-insurance)

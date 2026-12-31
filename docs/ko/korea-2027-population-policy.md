@@ -4,7 +4,7 @@ subtitle: "혼인지원금·아이맞이지원금·아동기본수당 등 7개 �
 canonical_url: https://mimirwiki.com/ko/wiki/korea-2027-population-policy
 language: ko
 page_class: entity
-revision_sha256: a55a31a6b1f30506100e2274b5f457fca31a0449e40fa76166679d566715b08c
+revision_sha256: b64848dfa9d544c2fe1659f0f9066104c84d5eabe3809bc1a6c0700f02da870a
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ HPV 국가예방접종 4가→9가 전환, 비대면진료 제도화, 연 1회 1
 
 ## 이 문서 인용하기
 
-Mimirwiki. "2027년 인구정책 22선." 버전 a55a31a6, 2026-12-22. https://mimirwiki.com/ko/wiki/korea-2027-population-policy
+Mimirwiki. "2027년 인구정책 22선." 버전 b64848df, 2026-12-22. https://mimirwiki.com/ko/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-2027-population-policy](https://mimirwiki.com/ko/wiki/korea-2027-population-policy)

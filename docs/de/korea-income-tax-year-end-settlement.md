@@ -4,7 +4,7 @@ subtitle: "Jährliche Abrechnung der einbehaltenen Lohnsteuer, verwaltet vom sü
 canonical_url: https://mimirwiki.com/de/wiki/korea-income-tax-year-end-settlement
 language: de
 page_class: entity
-revision_sha256: 7b1e4cbef74d0107f64b5c858c0e6e57d66f43a860a1e3c6aff99eb388a18713
+revision_sha256: db9d80617612036dac3a83a011c855b006330161ee0555c2875c5dd695b98c82
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Nein. Während der NTS gesetzliche Regeln festlegt und maßgeschneiderte Beratun
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Südkoreanische Einkommensteuer-Jahresendabrechnung." Version 7b1e4cbe, 2026-12-17. https://mimirwiki.com/de/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "Südkoreanische Einkommensteuer-Jahresendabrechnung." Version db9d8061, 2026-12-17. https://mimirwiki.com/de/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/de/wiki/korea-income-tax-year-end-settlement)

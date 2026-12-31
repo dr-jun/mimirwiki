@@ -4,7 +4,7 @@ subtitle: "面向无房租户的个人所得税减免，2027年起每年最高�
 canonical_url: https://mimirwiki.com/zh/wiki/korea-monthly-rent-tax-credit
 language: zh
 page_class: concept
-revision_sha256: ea7b138e29db3db4674821f98d95fb488c52f639c108f6f98c3276a89d4e4c47
+revision_sha256: 9ee3a34e4d55ce4ee15aa4dbb9986c44859bbe9587336553ba1ca97128f48ff1
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国月租税额抵免." 版本 ea7b138e, 2026-12-28. https://mimirwiki.com/zh/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "韩国月租税额抵免." 版本 9ee3a34e, 2026-12-28. https://mimirwiki.com/zh/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/zh/wiki/korea-monthly-rent-tax-credit)

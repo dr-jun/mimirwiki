@@ -4,7 +4,7 @@ subtitle: "근로자가 매월 원천징수한 소득세와 연간 최종 세액
 canonical_url: https://mimirwiki.com/ko/wiki/korea-income-tax-year-end-settlement
 language: ko
 page_class: entity
-revision_sha256: 6e70c00ae00f992df7ca1cf30daab4a7b4f5105cdb7c191be9adfd9ca4565aae
+revision_sha256: 1cb2f55c4a69335eeeaa31e3b693203ae2f2d07e52fe43e054e00dd47b98649c
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "한국 근로소득 연말정산." 버전 6e70c00a, 2026-12-17. https://mimirwiki.com/ko/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "한국 근로소득 연말정산." 버전 1cb2f55c, 2026-12-17. https://mimirwiki.com/ko/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/ko/wiki/korea-income-tax-year-end-settlement)

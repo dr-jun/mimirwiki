@@ -4,7 +4,7 @@ subtitle: "Private Krankenversicherung zur Erstattung gesetzlicher Zuzahlungen u
 canonical_url: https://mimirwiki.com/de/wiki/korea-indemnity-health-insurance
 language: de
 page_class: entity
-revision_sha256: 45878d49aa5c69e894cdb5859cfc18c90d71272d58aa53c5f1f42336f7f5eb5e
+revision_sha256: 222702a99571219e7946a8d848997e33933c0c12944ddd265a2b66822d577d87
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ Ja, ab dem 1. Januar 2027. Laut FSS können Personen, die seit mehr als einem Mo
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Krankenkostenerstattungsversicherung in Südkorea (Silson-Versicherung)." Version 45878d49, 2026-12-27. https://mimirwiki.com/de/wiki/korea-indemnity-health-insurance
+Mimirwiki. "Krankenkostenerstattungsversicherung in Südkorea (Silson-Versicherung)." Version 222702a9, 2026-12-27. https://mimirwiki.com/de/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/de/wiki/korea-indemnity-health-insurance)

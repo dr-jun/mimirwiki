@@ -4,7 +4,7 @@ subtitle: "22 Maßnahmen entlang des Lebenszyklus in den Bereichen Heirat, Gebur
 canonical_url: https://mimirwiki.com/de/wiki/korea-2027-population-policy
 language: de
 page_class: entity
-revision_sha256: 55aa80417f5bb8b07b78bab36319a7fe1c686284d9d0be0d965d97c0dd6c0fb8
+revision_sha256: 936281cf306417f2f6e7c9be3d01090edc4721dc97dd6b6e42854e4cf2d809bb
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ Umstellung der nationalen HPV-Impfung von 4-valent auf 9-valent, Institutionalis
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Bevölkerungspolitisches Maßnahmenpaket 2027 (Südkorea)." Version 55aa8041, 2026-12-22. https://mimirwiki.com/de/wiki/korea-2027-population-policy
+Mimirwiki. "Bevölkerungspolitisches Maßnahmenpaket 2027 (Südkorea)." Version 936281cf, 2026-12-22. https://mimirwiki.com/de/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-2027-population-policy](https://mimirwiki.com/de/wiki/korea-2027-population-policy)

@@ -4,7 +4,7 @@ subtitle: "10% اعتبارًا من يناير 2027، ارتفاعًا من 9.5
 canonical_url: https://mimirwiki.com/ar/wiki/korea-national-pension-contribution-rate
 language: ar
 page_class: entity
-revision_sha256: 4fbf5c3ba96dde64fad6f9116129aa38d3e83046f413184d7584864b97ef0fc8
+revision_sha256: 5f943ef7a483c91010665e07242b1a1d350ad1aae212bb92038da60c7ccda9ec
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -172,7 +172,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "معدل مساهمة المعاش التقاعدي الوطني في كوريا الجنوبية." الإصدار 4fbf5c3b, 2026-12-30. https://mimirwiki.com/ar/wiki/korea-national-pension-contribution-rate
+Mimirwiki. "معدل مساهمة المعاش التقاعدي الوطني في كوريا الجنوبية." الإصدار 5f943ef7, 2026-12-30. https://mimirwiki.com/ar/wiki/korea-national-pension-contribution-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-national-pension-contribution-rate](https://mimirwiki.com/ar/wiki/korea-national-pension-contribution-rate)

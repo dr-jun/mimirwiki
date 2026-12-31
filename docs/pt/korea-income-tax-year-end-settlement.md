@@ -4,7 +4,7 @@ subtitle: "Reconciliação anual do imposto retido sobre rendimentos do trabalho
 canonical_url: https://mimirwiki.com/pt/wiki/korea-income-tax-year-end-settlement
 language: pt
 page_class: entity
-revision_sha256: a70e78ed55c4c9837c3e732aa30e1a897f93767a0684a310bf51f27d2a0c847d
+revision_sha256: 610136f1ac497536e9299ea651503e0e73d891cafbb6d5c9f735eba6bf7f0ed1
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Não. Embora o NTS estabeleça regras estatutárias e envie orientações person
 
 ## Citar esta página
 
-Mimirwiki. "Ajuste de Fim de Ano do Imposto de Renda da Coreia do Sul." Versão a70e78ed, 2026-12-17. https://mimirwiki.com/pt/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "Ajuste de Fim de Ano do Imposto de Renda da Coreia do Sul." Versão 610136f1, 2026-12-17. https://mimirwiki.com/pt/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/pt/wiki/korea-income-tax-year-end-settlement)

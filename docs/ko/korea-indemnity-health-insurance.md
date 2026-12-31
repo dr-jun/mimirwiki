@@ -4,7 +4,7 @@ subtitle: "국민건강보험이 보장하지 않는 급여 본인부담금과 �
 canonical_url: https://mimirwiki.com/ko/wiki/korea-indemnity-health-insurance
 language: ko
 page_class: entity
-revision_sha256: 84214a4d812f3a7a19f4d04d2964a076afef9136ecb067b56a610e164ea39ab0
+revision_sha256: 1524cab58d5a503e50b85f0aa322c4783bd40a7c52f3c0d756caaede0ba8b683
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "실손의료보험 (실손보험)." 버전 84214a4d, 2026-12-27. https://mimirwiki.com/ko/wiki/korea-indemnity-health-insurance
+Mimirwiki. "실손의료보험 (실손보험)." 버전 1524cab5, 2026-12-27. https://mimirwiki.com/ko/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/ko/wiki/korea-indemnity-health-insurance)

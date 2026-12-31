@@ -4,7 +4,7 @@ subtitle: "जनवरी 2027 से आय का 0.9994%"
 canonical_url: https://mimirwiki.com/hi/wiki/korea-long-term-care-insurance-rate
 language: hi
 page_class: concept
-revision_sha256: 68ebba5604a5c8a6685d3a97ebf01546392f7484b206b43630f18d7203bc9d25
+revision_sha256: e551dc2a286428e1face81eeeda45cc49a75dd5c41fabab445655d1bf7a7126d
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दीर्घकालिक देखभाल बीमा अंशदान दर (दक्षिण कोरिया)." संस्करण 68ebba56, 2026-12-28. https://mimirwiki.com/hi/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "दीर्घकालिक देखभाल बीमा अंशदान दर (दक्षिण कोरिया)." संस्करण e551dc2a, 2026-12-28. https://mimirwiki.com/hi/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/hi/wiki/korea-long-term-care-insurance-rate)

@@ -4,7 +4,7 @@ subtitle: "2027년 1월 1일 이후 태어난 아이가 받는 월 20만 원과 
 canonical_url: https://mimirwiki.com/ko/wiki/korea-child-basic-allowance
 language: ko
 page_class: entity
-revision_sha256: 31b23e33125cd11eb5423ab1f949351e58659e35426c51b337bbce2c6268b850
+revision_sha256: 983f6eb7cef95d343df73a485285b6986f1f0312714f86e8c803d3a07fe0d0b6
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "아동기본수당." 버전 31b23e33, 2026-12-29. https://mimirwiki.com/ko/wiki/korea-child-basic-allowance
+Mimirwiki. "아동기본수당." 버전 983f6eb7, 2026-12-29. https://mimirwiki.com/ko/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-child-basic-allowance](https://mimirwiki.com/ko/wiki/korea-child-basic-allowance)

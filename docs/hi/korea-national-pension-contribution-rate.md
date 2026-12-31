@@ -4,7 +4,7 @@ subtitle: "जनवरी 2027 से 9.5% से बढ़कर 10%"
 canonical_url: https://mimirwiki.com/hi/wiki/korea-national-pension-contribution-rate
 language: hi
 page_class: entity
-revision_sha256: c464fccf7137b93b3486d97a37b006574cc9b2570fadcf8244f626234e64ea9f
+revision_sha256: b2b98df2b2614eaa015409fc71e44443b2672b170148f12de0fcd2b7f0818a42
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -172,7 +172,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया की राष्ट्रीय पेंशन अंशदान दर." संस्करण c464fccf, 2026-12-30. https://mimirwiki.com/hi/wiki/korea-national-pension-contribution-rate
+Mimirwiki. "दक्षिण कोरिया की राष्ट्रीय पेंशन अंशदान दर." संस्करण b2b98df2, 2026-12-30. https://mimirwiki.com/hi/wiki/korea-national-pension-contribution-rate
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-national-pension-contribution-rate](https://mimirwiki.com/hi/wiki/korea-national-pension-contribution-rate)

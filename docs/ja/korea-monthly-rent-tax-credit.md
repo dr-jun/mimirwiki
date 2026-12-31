@@ -4,7 +4,7 @@ subtitle: "住宅を所有しない賃借人向けの所得税減税制度（202
 canonical_url: https://mimirwiki.com/ja/wiki/korea-monthly-rent-tax-credit
 language: ja
 page_class: concept
-revision_sha256: b772ac7e3b36bfa86dfa785c8f7e3cd7a035630aabf5b6262aeff8dba4438a5d
+revision_sha256: 4effadca8b3e156b6d2b28ab32096496960877afa50b69e8cdd9737ffcd11b06
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "韓国の家賃税額控除." 版 b772ac7e, 2026-12-28. https://mimirwiki.com/ja/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "韓国の家賃税額控除." 版 4effadca, 2026-12-28. https://mimirwiki.com/ja/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/ja/wiki/korea-monthly-rent-tax-credit)

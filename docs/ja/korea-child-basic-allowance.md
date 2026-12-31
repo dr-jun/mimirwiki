@@ -4,7 +4,7 @@ subtitle: "2027年1月1日以降に生まれた子どもを対象とする給付
 canonical_url: https://mimirwiki.com/ja/wiki/korea-child-basic-allowance
 language: ja
 page_class: entity
-revision_sha256: 71c5a8ac0fdbfe22b5fde07d2d833fa2e09d425e6f342f9dbd81337b803b5200
+revision_sha256: 2a904343ca8d370fa7fcbcb3fa04230755c1060d5e9b0e8a7a22a7e083c870d6
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "児童基本手当（韓国）." 版 71c5a8ac, 2026-12-29. https://mimirwiki.com/ja/wiki/korea-child-basic-allowance
+Mimirwiki. "児童基本手当（韓国）." 版 2a904343, 2026-12-29. https://mimirwiki.com/ja/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-child-basic-allowance](https://mimirwiki.com/ja/wiki/korea-child-basic-allowance)

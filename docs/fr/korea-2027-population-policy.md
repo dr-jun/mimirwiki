@@ -4,7 +4,7 @@ subtitle: "22 mesures couvrant le cycle de vie : mariage, naissance, garde d'enf
 canonical_url: https://mimirwiki.com/fr/wiki/korea-2027-population-policy
 language: fr
 page_class: entity
-revision_sha256: 6cdd4e4abdf9b0eb189200594b801efa3454bad717d445a3ba0531e764614f53
+revision_sha256: ac2ecda4a287200b69ef4ad1f8f66e007ee4f0d454d554c3123d35db4692e948
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ La transition de la vaccination nationale contre le VPH de 4 à 9 valences, l'in
 
 ## Citer cette page
 
-Mimirwiki. "Ensemble de politiques démographiques 2027 (Corée du Sud)." Version 6cdd4e4a, 2026-12-22. https://mimirwiki.com/fr/wiki/korea-2027-population-policy
+Mimirwiki. "Ensemble de politiques démographiques 2027 (Corée du Sud)." Version ac2ecda4, 2026-12-22. https://mimirwiki.com/fr/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-2027-population-policy](https://mimirwiki.com/fr/wiki/korea-2027-population-policy)

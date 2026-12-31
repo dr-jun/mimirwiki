@@ -4,7 +4,7 @@ subtitle: "2027년 1월부터 10%, 2026년보다 0.5%포인트 인상"
 canonical_url: https://mimirwiki.com/ko/wiki/korea-national-pension-contribution-rate
 language: ko
 page_class: entity
-revision_sha256: 3102e4b0635962ec074c21a81bcc9afa698db453de0651e793c316b2a6f80152
+revision_sha256: c709d2bdc06a3ce3d634bdb74a9b4d4a53d00332e825e6d1954feaafabd4d347
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -172,7 +172,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "국민연금 보험료율." 버전 3102e4b0, 2026-12-30. https://mimirwiki.com/ko/wiki/korea-national-pension-contribution-rate
+Mimirwiki. "국민연금 보험료율." 버전 c709d2bd, 2026-12-30. https://mimirwiki.com/ko/wiki/korea-national-pension-contribution-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-national-pension-contribution-rate](https://mimirwiki.com/ko/wiki/korea-national-pension-contribution-rate)

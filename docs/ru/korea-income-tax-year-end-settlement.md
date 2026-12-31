@@ -4,7 +4,7 @@ subtitle: "Ежегодная сверка удержанного налога �
 canonical_url: https://mimirwiki.com/ru/wiki/korea-income-tax-year-end-settlement
 language: ru
 page_class: entity
-revision_sha256: c9e4b53d711cd479089dbde6fbf76a601883218c17f09c58489945f62a9403ba
+revision_sha256: 6d2336323ac98d255e2496b2544a56fdb2c6ef410e1df5862dc523d993d4f753
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Годовой расчет подоходного налога в Южной Корее." Версия c9e4b53d, 2026-12-17. https://mimirwiki.com/ru/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "Годовой расчет подоходного налога в Южной Корее." Версия 6d233632, 2026-12-17. https://mimirwiki.com/ru/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/ru/wiki/korea-income-tax-year-end-settlement)

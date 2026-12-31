@@ -4,7 +4,7 @@ subtitle: "韓国国税庁（NTS）が管轄する、源泉徴収された給与
 canonical_url: https://mimirwiki.com/ja/wiki/korea-income-tax-year-end-settlement
 language: ja
 page_class: entity
-revision_sha256: 56135f2b35b3c747abd7d2500510f85489f7873187ef2709790f213ea5def6d9
+revision_sha256: 1d95621a9cfd4498c8c32b7cb2c21ff6d109bd063784439e2f1907f45f1cb967
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "韓国の所得税年末精算." 版 56135f2b, 2026-12-17. https://mimirwiki.com/ja/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "韓国の所得税年末精算." 版 1d95621a, 2026-12-17. https://mimirwiki.com/ja/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/ja/wiki/korea-income-tax-year-end-settlement)

@@ -4,7 +4,7 @@ subtitle: "تأمين طبي خاص يعوّض المدفوعات المشترك
 canonical_url: https://mimirwiki.com/ar/wiki/korea-indemnity-health-insurance
 language: ar
 page_class: entity
-revision_sha256: e92c0a0e825320cbd3fd7f63bac2153483a5e1031feac05fad737428c8764b01
+revision_sha256: 4cb51fedb32384f8444269fdc2fd4f58f7780aaf4bcbbd1738a419e733ecdf71
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "التأمين الصحي التعويضي في كوريا الجنوبية (تأمين سيلسون)." الإصدار e92c0a0e, 2026-12-27. https://mimirwiki.com/ar/wiki/korea-indemnity-health-insurance
+Mimirwiki. "التأمين الصحي التعويضي في كوريا الجنوبية (تأمين سيلسون)." الإصدار 4cb51fed, 2026-12-27. https://mimirwiki.com/ar/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/ar/wiki/korea-indemnity-health-insurance)

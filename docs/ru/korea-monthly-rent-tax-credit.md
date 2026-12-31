@@ -4,7 +4,7 @@ subtitle: "Снижение подоходного налога для арен�
 canonical_url: https://mimirwiki.com/ru/wiki/korea-monthly-rent-tax-credit
 language: ru
 page_class: concept
-revision_sha256: bf8cf93be811f00f4f1d4b88d4db15d726f3b1f944fe353cd753416c717d3e97
+revision_sha256: cc59d1dc587747d389e543ca31cb7c8d947aadf079a3b9df4fd7390ece6378c6
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Налоговый вычет на ежемесячную аренду жилья в Южной Корее." Версия bf8cf93b, 2026-12-28. https://mimirwiki.com/ru/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "Налоговый вычет на ежемесячную аренду жилья в Южной Корее." Версия cc59d1dc, 2026-12-28. https://mimirwiki.com/ru/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/ru/wiki/korea-monthly-rent-tax-credit)

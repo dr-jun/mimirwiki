@@ -4,7 +4,7 @@ subtitle: "2027年1月1日起出生婴儿的家庭补贴政策"
 canonical_url: https://mimirwiki.com/zh/wiki/korea-child-basic-allowance
 language: zh
 page_class: entity
-revision_sha256: d104cff5adff5e1bdd86471bc810eaa1a7c72f54781491f28134e29342086e48
+revision_sha256: 43eb837835bdd58038290656bab1c1315f8da3b6fe7a81df538b7fb277ada6ee
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "儿童基本津贴（韩国）." 版本 d104cff5, 2026-12-29. https://mimirwiki.com/zh/wiki/korea-child-basic-allowance
+Mimirwiki. "儿童基本津贴（韩国）." 版本 43eb8378, 2026-12-29. https://mimirwiki.com/zh/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-child-basic-allowance](https://mimirwiki.com/zh/wiki/korea-child-basic-allowance)

@@ -4,7 +4,7 @@ subtitle: "韩国报销法定医保自付部分与非医保诊疗费用的商业
 canonical_url: https://mimirwiki.com/zh/wiki/korea-indemnity-health-insurance
 language: zh
 page_class: entity
-revision_sha256: 2b5f5e79463fd5b2b268c30363f2760d3bf1d496db35e117594d5987f60fa64c
+revision_sha256: eb32f88ae41f9faf2dc39fe76a7ce47f0d4cbe688781604bf274c3e87ea7a355
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国实损医疗保险（实损保险）." 版本 2b5f5e79, 2026-12-27. https://mimirwiki.com/zh/wiki/korea-indemnity-health-insurance
+Mimirwiki. "韩国实损医疗保险（实损保险）." 版本 eb32f88a, 2026-12-27. https://mimirwiki.com/zh/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/zh/wiki/korea-indemnity-health-insurance)

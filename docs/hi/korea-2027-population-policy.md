@@ -4,7 +4,7 @@ subtitle: "विवाह, प्रसव, बाल देखभाल, य�
 canonical_url: https://mimirwiki.com/hi/wiki/korea-2027-population-policy
 language: hi
 page_class: entity
-revision_sha256: 5b8d8c2aec278d0dc0eab4b9d7fdfabffd9ffd5302faba06fa39989ad0bb8806
+revision_sha256: d74b4fe1c4f4bc0d106b26af57d49c10cc205df28f3690b5780e88ebe08720e2
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ HPV राष्ट्रीय टीकाकरण को 4-वैलें�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "2027 जनसंख्या नीति पैकेज (दक्षिण कोरिया)." संस्करण 5b8d8c2a, 2026-12-22. https://mimirwiki.com/hi/wiki/korea-2027-population-policy
+Mimirwiki. "2027 जनसंख्या नीति पैकेज (दक्षिण कोरिया)." संस्करण d74b4fe1, 2026-12-22. https://mimirwiki.com/hi/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-2027-population-policy](https://mimirwiki.com/hi/wiki/korea-2027-population-policy)

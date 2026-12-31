@@ -4,7 +4,7 @@ subtitle: "للمواليد من 1 يناير 2027"
 canonical_url: https://mimirwiki.com/ar/wiki/korea-child-basic-allowance
 language: ar
 page_class: entity
-revision_sha256: 0b8b7dc2edf99f09c65c977e30e1e348d112ea522b3c2b3364c4c7ea52929365
+revision_sha256: 7390c15f0f18650028fe1731698815224b9286d88585a7c0f5f88adc35c974b5
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "بدل الطفل الأساسي (كوريا الجنوبية)." الإصدار 0b8b7dc2, 2026-12-29. https://mimirwiki.com/ar/wiki/korea-child-basic-allowance
+Mimirwiki. "بدل الطفل الأساسي (كوريا الجنوبية)." الإصدار 7390c15f, 2026-12-29. https://mimirwiki.com/ar/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/korea-child-basic-allowance](https://mimirwiki.com/ar/wiki/korea-child-basic-allowance)

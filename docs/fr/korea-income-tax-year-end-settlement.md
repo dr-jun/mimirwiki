@@ -4,7 +4,7 @@ subtitle: "Rapprochement annuel de l'impôt sur le revenu des salariés retenu �
 canonical_url: https://mimirwiki.com/fr/wiki/korea-income-tax-year-end-settlement
 language: fr
 page_class: entity
-revision_sha256: b91decb87198f0b2650ef0329e3e8a2330f498e44f9fd47d0705a36e46c8ece2
+revision_sha256: 3e63ccc89cda7ec36b121e58d3517766797fe53df41af979abd6a91fe2240ef6
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ Non. Bien que le NTS fixe les règles légales et envoie des conseils personnali
 
 ## Citer cette page
 
-Mimirwiki. "Règlement de fin d'année de l'impôt sur le revenu en Corée du Sud." Version b91decb8, 2026-12-17. https://mimirwiki.com/fr/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "Règlement de fin d'année de l'impôt sur le revenu en Corée du Sud." Version 3e63ccc8, 2026-12-17. https://mimirwiki.com/fr/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/fr/wiki/korea-income-tax-year-end-settlement)

@@ -4,7 +4,7 @@ subtitle: "0,9994 % du revenu à partir de janvier 2027"
 canonical_url: https://mimirwiki.com/fr/wiki/korea-long-term-care-insurance-rate
 language: fr
 page_class: concept
-revision_sha256: f59bbcba429921d7eba452a2cd0cd5c5b89f17240b310bfc0ee77873434f2810
+revision_sha256: 51b83456431758c0be16ad74ac14c06a292446e83c716123b37a2cd4b96497ed
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ Le plafond mensuel est de 2 891 400 wons pour le niveau 1, 2 682 300 wons pour l
 
 ## Citer cette page
 
-Mimirwiki. "Taux de cotisation à l'assurance dépendance (Corée du Sud)." Version f59bbcba, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "Taux de cotisation à l'assurance dépendance (Corée du Sud)." Version 51b83456, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/fr/wiki/korea-long-term-care-insurance-rate)

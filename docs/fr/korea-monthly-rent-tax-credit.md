@@ -4,7 +4,7 @@ subtitle: "Réduction d'impôt sur le revenu pour les locataires non propriétai
 canonical_url: https://mimirwiki.com/fr/wiki/korea-monthly-rent-tax-credit
 language: fr
 page_class: concept
-revision_sha256: b0ca639cdca5af1726dec1cc1ad16105cc2756e50d99445cebb418ab7de47f56
+revision_sha256: 5e740c1a7a014f6e872c80d6deafebf5ab6d670ace949d26dcdda82b621ed226
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ Vous pouvez le demander lors de la déclaration d'impôt sur le revenu en mai, q
 
 ## Citer cette page
 
-Mimirwiki. "Crédit d'impôt sur le loyer mensuel en Corée du Sud." Version b0ca639c, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "Crédit d'impôt sur le loyer mensuel en Corée du Sud." Version 5e740c1a, 2026-12-28. https://mimirwiki.com/fr/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/fr/wiki/korea-monthly-rent-tax-credit)

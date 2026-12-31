@@ -4,7 +4,7 @@ subtitle: "Annual reconciliation of withheld earned-income tax administered by S
 canonical_url: https://mimirwiki.com/wiki/korea-income-tax-year-end-settlement
 language: en
 page_class: entity
-revision_sha256: 7f8d23ccd203424637415488d684c54ce6ff2867aa0dae7a8c6ac63e92007201
+revision_sha256: dafd9003b5fbb3f20941c256335df7b97e35ad1cac7d2aa19c2ac495c47840a3
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ No. While NTS sets statutory rules and sends tailored guidance, actual internal 
 
 ## Cite this page
 
-Mimirwiki. "South Korea Income Tax Year-End Settlement." Version 7f8d23cc, 2026-12-17. https://mimirwiki.com/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "South Korea Income Tax Year-End Settlement." Version dafd9003, 2026-12-17. https://mimirwiki.com/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/wiki/korea-income-tax-year-end-settlement)

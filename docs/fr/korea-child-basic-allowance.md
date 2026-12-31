@@ -4,7 +4,7 @@ subtitle: "Aide pour les enfants nés dès janvier 2027"
 canonical_url: https://mimirwiki.com/fr/wiki/korea-child-basic-allowance
 language: fr
 page_class: entity
-revision_sha256: d5e9a601864a57d0b268b91821df6d3f958afb7208ab65a544d4718589fdcc79
+revision_sha256: b0180a812c7b4f6b28299e2755323ecafdc1e073a246616cf1dbe478301b031b
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ Oui. Les familles qui gardent à domicile un enfant âgé de 0 ou 1 an sans reco
 
 ## Citer cette page
 
-Mimirwiki. "Allocation de base pour enfant (Corée du Sud)." Version d5e9a601, 2026-12-29. https://mimirwiki.com/fr/wiki/korea-child-basic-allowance
+Mimirwiki. "Allocation de base pour enfant (Corée du Sud)." Version b0180a81, 2026-12-29. https://mimirwiki.com/fr/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-child-basic-allowance](https://mimirwiki.com/fr/wiki/korea-child-basic-allowance)

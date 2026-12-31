@@ -4,7 +4,7 @@ subtitle: "22 меры на протяжении жизненного цикла
 canonical_url: https://mimirwiki.com/ru/wiki/korea-2027-population-policy
 language: ru
 page_class: entity
-revision_sha256: 00c0c1c93ccc2e4dbcd9b550ecc1ae77221a8a5014223709808795da6f005ec2
+revision_sha256: 597ecbd02bd07bb4cd898aba98f0e880379aae7ca42d07ff165d75f799738692
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Пакет демографической политики на 2027 год (Республика Корея)." Версия 00c0c1c9, 2026-12-22. https://mimirwiki.com/ru/wiki/korea-2027-population-policy
+Mimirwiki. "Пакет демографической политики на 2027 год (Республика Корея)." Версия 597ecbd0, 2026-12-22. https://mimirwiki.com/ru/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-2027-population-policy](https://mimirwiki.com/ru/wiki/korea-2027-population-policy)

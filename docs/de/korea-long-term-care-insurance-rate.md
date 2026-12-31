@@ -4,7 +4,7 @@ subtitle: "0,9994 % des Einkommens ab Januar 2027"
 canonical_url: https://mimirwiki.com/de/wiki/korea-long-term-care-insurance-rate
 language: de
 page_class: concept
-revision_sha256: f8492d67b13ee5f472458659a7801f203fd0db04569b28e8fa23ab3e9f56677d
+revision_sha256: ddffc02f0fc17d7011c237f03ecff73ac6a33befc232fcc2054ebb671904ef6c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ Die monatliche Obergrenze beträgt 2.891.400 Won für Stufe 1, 2.682.300 Won fü
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Beitragssatz der Pflegeversicherung (Südkorea)." Version f8492d67, 2026-12-28. https://mimirwiki.com/de/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "Beitragssatz der Pflegeversicherung (Südkorea)." Version ddffc02f, 2026-12-28. https://mimirwiki.com/de/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/de/wiki/korea-long-term-care-insurance-rate)

@@ -4,7 +4,7 @@ subtitle: "집 없는 근로자의 월세를 소득세에서 깎아 주는 제�
 canonical_url: https://mimirwiki.com/ko/wiki/korea-monthly-rent-tax-credit
 language: ko
 page_class: concept
-revision_sha256: b5b50ef7d2fcb510a5e04606a1a2e0e4778df07a57ca12566814559af2df9137
+revision_sha256: 62d1262ce6e8660189541e5aab6c89f703049515ae50a05ffc5d6bfbdc700ddd
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "월세 세액공제." 버전 b5b50ef7, 2026-12-28. https://mimirwiki.com/ko/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "월세 세액공제." 버전 62d1262c, 2026-12-28. https://mimirwiki.com/ko/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/ko/wiki/korea-monthly-rent-tax-credit)

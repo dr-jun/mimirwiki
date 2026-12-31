@@ -4,7 +4,7 @@ subtitle: "2027年1月起由9.5%上调至10%"
 canonical_url: https://mimirwiki.com/zh/wiki/korea-national-pension-contribution-rate
 language: zh
 page_class: entity
-revision_sha256: 28dba57fd43ee95acdea0c91c30ec5810de346a399b2ecd89a94eba503a9f7aa
+revision_sha256: 30af4a7bc63b9a45db2a6dfa90b6ec51ecdb548e0661b570979a339ac8c301aa
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -172,7 +172,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国国民年金缴费率." 版本 28dba57f, 2026-12-30. https://mimirwiki.com/zh/wiki/korea-national-pension-contribution-rate
+Mimirwiki. "韩国国民年金缴费率." 版本 30af4a7b, 2026-12-30. https://mimirwiki.com/zh/wiki/korea-national-pension-contribution-rate
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-national-pension-contribution-rate](https://mimirwiki.com/zh/wiki/korea-national-pension-contribution-rate)

@@ -4,7 +4,7 @@ subtitle: "結婚、出産、育児、若者、健康、地域にまたがる生
 canonical_url: https://mimirwiki.com/ja/wiki/korea-2027-population-policy
 language: ja
 page_class: entity
-revision_sha256: 401afcfdac592a979a9fd1c3a766059af871a44e0a6c458cfeb57e33afc4085c
+revision_sha256: 754fbb599a8cfc50151089afcd24c8a1c057c0b2f7c24ff4f3c9337fb07de66b
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ HPV定期接種の4価から9価への移行、遠隔医療の制度化、短期
 
 ## このページを引用する
 
-Mimirwiki. "2027年人口政策パッケージ（韓国）." 版 401afcfd, 2026-12-22. https://mimirwiki.com/ja/wiki/korea-2027-population-policy
+Mimirwiki. "2027年人口政策パッケージ（韓国）." 版 754fbb59, 2026-12-22. https://mimirwiki.com/ja/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korea-2027-population-policy](https://mimirwiki.com/ja/wiki/korea-2027-population-policy)

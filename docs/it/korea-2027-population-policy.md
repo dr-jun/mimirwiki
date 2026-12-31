@@ -4,7 +4,7 @@ subtitle: "22 misure lungo il ciclo di vita tra matrimonio, nascite, cura dei fi
 canonical_url: https://mimirwiki.com/it/wiki/korea-2027-population-policy
 language: it
 page_class: entity
-revision_sha256: d8dd4a591da1c98ee20f96635644397f956bb8cc9f84d2e8fe7951ba85b33522
+revision_sha256: 23244e019caac934f59e9c64e37999f2dc1b0604bd361c15a0e7f6379e46e81d
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ La transizione del programma nazionale di vaccinazione HPV da 4 a 9 valenze, l'i
 
 ## Cita questa pagina
 
-Mimirwiki. "Pacchetto di politiche demografiche 2027 (Corea del Sud)." Versione d8dd4a59, 2026-12-22. https://mimirwiki.com/it/wiki/korea-2027-population-policy
+Mimirwiki. "Pacchetto di politiche demografiche 2027 (Corea del Sud)." Versione 23244e01, 2026-12-22. https://mimirwiki.com/it/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-2027-population-policy](https://mimirwiki.com/it/wiki/korea-2027-population-policy)

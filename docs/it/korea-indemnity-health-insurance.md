@@ -4,7 +4,7 @@ subtitle: "Assicurazione medica privata che rimborsa i ticket legali e i costi d
 canonical_url: https://mimirwiki.com/it/wiki/korea-indemnity-health-insurance
 language: it
 page_class: entity
-revision_sha256: 7d677f995e8a1f2763ae83b22a85b3cc2b8dea80a96303decdf1503b37a4f95e
+revision_sha256: 6e5e3a346b42d9a0baff304bee351d58da7d00efc018f97851063d7af80371c8
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ Sì, a partire dal 1º gennaio 2027. Il FSS precisa che chi detiene una polizza 
 
 ## Cita questa pagina
 
-Mimirwiki. "Assicurazione sanitaria indennitaria in Corea del Sud (assicurazione silson)." Versione 7d677f99, 2026-12-27. https://mimirwiki.com/it/wiki/korea-indemnity-health-insurance
+Mimirwiki. "Assicurazione sanitaria indennitaria in Corea del Sud (assicurazione silson)." Versione 6e5e3a34, 2026-12-27. https://mimirwiki.com/it/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/it/wiki/korea-indemnity-health-insurance)

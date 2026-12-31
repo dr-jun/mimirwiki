@@ -4,7 +4,7 @@ subtitle: "What families get for babies born from Jan 1, 2027"
 canonical_url: https://mimirwiki.com/wiki/korea-child-basic-allowance
 language: en
 page_class: entity
-revision_sha256: eb8aab0dd893703aa1ffcdf7184ef505e50d7a73793308016369565ca8d71e4c
+revision_sha256: 6882f0c0a907676d96dbefb498b1d6a8587da805083f36b8b69cac4484c8d026
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ Yes. Families caring for a child aged 0 or 1 at home without using daycare recei
 
 ## Cite this page
 
-Mimirwiki. "Child Basic Allowance (South Korea)." Version eb8aab0d, 2026-12-29. https://mimirwiki.com/wiki/korea-child-basic-allowance
+Mimirwiki. "Child Basic Allowance (South Korea)." Version 6882f0c0, 2026-12-29. https://mimirwiki.com/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-child-basic-allowance](https://mimirwiki.com/wiki/korea-child-basic-allowance)

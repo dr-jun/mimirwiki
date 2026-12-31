@@ -4,7 +4,7 @@ subtitle: "Seguro médico privado que reembolsa copagamentos estatutários diret
 canonical_url: https://mimirwiki.com/pt/wiki/korea-indemnity-health-insurance
 language: pt
 page_class: entity
-revision_sha256: 6e3efa6e2cb8e6e55133f05587432200b8f4a5012c9c792a00c2cb17143cf291
+revision_sha256: cd709e73e6ec9064a152bc85f971f81a8a7927b8fdda7792f4eff7864ffebe88
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ Sim, a partir de 1º de janeiro de 2027. O FSS informa que pessoas que possuam u
 
 ## Citar esta página
 
-Mimirwiki. "Seguro de saúde indenizatório na Coreia do Sul (seguro silson)." Versão 6e3efa6e, 2026-12-27. https://mimirwiki.com/pt/wiki/korea-indemnity-health-insurance
+Mimirwiki. "Seguro de saúde indenizatório na Coreia do Sul (seguro silson)." Versão cd709e73, 2026-12-27. https://mimirwiki.com/pt/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/pt/wiki/korea-indemnity-health-insurance)

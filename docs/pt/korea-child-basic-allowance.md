@@ -4,7 +4,7 @@ subtitle: "Apoio a nascidos a partir de janeiro de 2027"
 canonical_url: https://mimirwiki.com/pt/wiki/korea-child-basic-allowance
 language: pt
 page_class: entity
-revision_sha256: e304c16a2102d27f2cc4ef8b9d1a4755ade2f69de9dcec724f1e9b92060fce72
+revision_sha256: 5caaa87fdf78379214864153021095526d56626a1ae9064a0791e2d6c44fd182
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ Sim. Famílias que cuidam de uma criança de 0 ou 1 ano em casa sem usar creche 
 
 ## Citar esta página
 
-Mimirwiki. "Subsídio Básico Infantil (Coreia do Sul)." Versão e304c16a, 2026-12-29. https://mimirwiki.com/pt/wiki/korea-child-basic-allowance
+Mimirwiki. "Subsídio Básico Infantil (Coreia do Sul)." Versão 5caaa87f, 2026-12-29. https://mimirwiki.com/pt/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-child-basic-allowance](https://mimirwiki.com/pt/wiki/korea-child-basic-allowance)

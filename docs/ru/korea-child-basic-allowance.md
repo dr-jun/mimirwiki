@@ -4,7 +4,7 @@ subtitle: "Выплаты детям, рождённым с 1 января 2027 
 canonical_url: https://mimirwiki.com/ru/wiki/korea-child-basic-allowance
 language: ru
 page_class: entity
-revision_sha256: 22d2f742154541a3ca3f7291ac26fa365ebea623bf3772b97c756e0e543a4d8c
+revision_sha256: 27114de8f0e40106b3b7a7c0ab2942f3537c60cde608695d77c4dd09e8f17fdd
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Базовое детское пособие (Южная Корея)." Версия 22d2f742, 2026-12-29. https://mimirwiki.com/ru/wiki/korea-child-basic-allowance
+Mimirwiki. "Базовое детское пособие (Южная Корея)." Версия 27114de8, 2026-12-29. https://mimirwiki.com/ru/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-child-basic-allowance](https://mimirwiki.com/ru/wiki/korea-child-basic-allowance)

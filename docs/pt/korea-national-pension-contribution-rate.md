@@ -4,7 +4,7 @@ subtitle: "10% a partir de janeiro de 2027, subindo de 9,5%"
 canonical_url: https://mimirwiki.com/pt/wiki/korea-national-pension-contribution-rate
 language: pt
 page_class: entity
-revision_sha256: c6dc079266e5b350cf799408e9aa9134da492d32a48a1697c74450eef275f110
+revision_sha256: 3b24d82e803336b6a13b444f92b282cf9093d70827632e0cfdb96a9bff4f798f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -172,7 +172,7 @@ A partir de 1º de janeiro de 2027, segurados locais com renda mensal declarada 
 
 ## Citar esta página
 
-Mimirwiki. "Taxa de contribuição da Pensão Nacional da Coreia do Sul." Versão c6dc0792, 2026-12-30. https://mimirwiki.com/pt/wiki/korea-national-pension-contribution-rate
+Mimirwiki. "Taxa de contribuição da Pensão Nacional da Coreia do Sul." Versão 3b24d82e, 2026-12-30. https://mimirwiki.com/pt/wiki/korea-national-pension-contribution-rate
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korea-national-pension-contribution-rate](https://mimirwiki.com/pt/wiki/korea-national-pension-contribution-rate)

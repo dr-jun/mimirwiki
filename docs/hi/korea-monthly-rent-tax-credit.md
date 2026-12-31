@@ -4,7 +4,7 @@ subtitle: "2027 से बिना घर वाले किरायेदा
 canonical_url: https://mimirwiki.com/hi/wiki/korea-monthly-rent-tax-credit
 language: hi
 page_class: concept
-revision_sha256: 4ae3a7b428957c78761c0c2b107c759cf704c181019bd9f21adf693cc9eb03e7
+revision_sha256: 19675bb86041397b2e1a81f8c5ece8a17623d2d12541673d74237ab723211e02
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ translations:
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया मासिक किराया टैक्स क्रेडिट." संस्करण 4ae3a7b4, 2026-12-28. https://mimirwiki.com/hi/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "दक्षिण कोरिया मासिक किराया टैक्स क्रेडिट." संस्करण 19675bb8, 2026-12-28. https://mimirwiki.com/hi/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/hi/wiki/korea-monthly-rent-tax-credit)

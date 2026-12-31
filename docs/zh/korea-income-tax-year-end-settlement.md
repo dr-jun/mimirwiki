@@ -4,7 +4,7 @@ subtitle: "由韩国国税厅管理的针对已扣缴劳动所得税的年度汇
 canonical_url: https://mimirwiki.com/zh/wiki/korea-income-tax-year-end-settlement
 language: zh
 page_class: entity
-revision_sha256: f68ee8ccebdffea852f2fb6072444349fc16afa5b6ef900dce9705d8c120832e
+revision_sha256: d37570553d358158f37363ac5c5c1ed5d68beb936fc11bcaacb54271e1ff2309
 date_modified: 2026-12-17
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -112,7 +112,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "韩国所得税年末结算." 版本 f68ee8cc, 2026-12-17. https://mimirwiki.com/zh/wiki/korea-income-tax-year-end-settlement
+Mimirwiki. "韩国所得税年末结算." 版本 d3757055, 2026-12-17. https://mimirwiki.com/zh/wiki/korea-income-tax-year-end-settlement
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korea-income-tax-year-end-settlement](https://mimirwiki.com/zh/wiki/korea-income-tax-year-end-settlement)

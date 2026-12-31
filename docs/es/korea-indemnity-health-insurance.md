@@ -4,7 +4,7 @@ subtitle: "Seguro médico privado que reembolsa los copagos legales de bolsillo 
 canonical_url: https://mimirwiki.com/es/wiki/korea-indemnity-health-insurance
 language: es
 page_class: entity
-revision_sha256: 699862ffeff4f3b84ebfd37efc1ddbb53cd626887eaa7610f9e58e5e6e21dd09
+revision_sha256: a8cb0e15196f640a9c4a0d027d5649886e47d0662436eb3dc6da31c6b54b645c
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ Sí, a partir del 1 de enero de 2027. El FSS indica que las personas que hayan m
 
 ## Citar esta página
 
-Mimirwiki. "Seguro médico de indemnización en Corea del Sur (seguro silson)." Versión 699862ff, 2026-12-27. https://mimirwiki.com/es/wiki/korea-indemnity-health-insurance
+Mimirwiki. "Seguro médico de indemnización en Corea del Sur (seguro silson)." Versión a8cb0e15, 2026-12-27. https://mimirwiki.com/es/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/es/wiki/korea-indemnity-health-insurance)

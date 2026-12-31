@@ -4,7 +4,7 @@ subtitle: "Assurance médicale privée remboursant le ticket modérateur légal 
 canonical_url: https://mimirwiki.com/fr/wiki/korea-indemnity-health-insurance
 language: fr
 page_class: entity
-revision_sha256: b5cf41bf2ab186ec373576b39664c296e61ab1687eeb28f2192f60ff91628e89
+revision_sha256: e765ed404623f7033f58497d1f8531b44d75ab2b33ff3e0eece5d27a4bb61f98
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ Oui, à compter du 1er janvier 2027. Selon le FSS, les personnes détenant un co
 
 ## Citer cette page
 
-Mimirwiki. "Assurance santé indemnitaire en Corée du Sud (assurance silson)." Version b5cf41bf, 2026-12-27. https://mimirwiki.com/fr/wiki/korea-indemnity-health-insurance
+Mimirwiki. "Assurance santé indemnitaire en Corée du Sud (assurance silson)." Version e765ed40, 2026-12-27. https://mimirwiki.com/fr/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/fr/wiki/korea-indemnity-health-insurance)

@@ -4,7 +4,7 @@ subtitle: "Riduzione dell'imposta sul reddito per inquilini non proprietari di c
 canonical_url: https://mimirwiki.com/it/wiki/korea-monthly-rent-tax-credit
 language: it
 page_class: concept
-revision_sha256: f78b6e4d3e64492aa57dba012fd7d9633a199ae1f5910af142ba738e5a607637
+revision_sha256: 5dbb1542ed2a2d1353fc33d33430858065d7f5aae6d788da2d9c9d7d9df8c00a
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ Sì, gli officetel ad uso abitativo e i goshiwon sono ammessi. Si applica la med
 
 ## Cita questa pagina
 
-Mimirwiki. "Detrazione fiscale per l'affitto mensile in Corea del Sud." Versione f78b6e4d, 2026-12-28. https://mimirwiki.com/it/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "Detrazione fiscale per l'affitto mensile in Corea del Sud." Versione 5dbb1542, 2026-12-28. https://mimirwiki.com/it/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/it/wiki/korea-monthly-rent-tax-credit)

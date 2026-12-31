@@ -4,7 +4,7 @@ subtitle: "10 % à partir de janvier 2027, contre 9,5 % auparavant"
 canonical_url: https://mimirwiki.com/fr/wiki/korea-national-pension-contribution-rate
 language: fr
 page_class: entity
-revision_sha256: 38a1aa26397385ee1e2b7fbc494d3f99a4450cbb04a5de3f78cb14d6e381a787
+revision_sha256: c1efaa803ec41ce8f2cd700ac36a39d3362b403d53cdcac716ebdef3fbf876d7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -172,7 +172,7 @@ Les Sud-Coréens nés en 2009, qui atteignent l'âge de 18 ans en 2027, voient l
 
 ## Citer cette page
 
-Mimirwiki. "Taux de cotisation à la pension nationale en Corée du Sud." Version 38a1aa26, 2026-12-30. https://mimirwiki.com/fr/wiki/korea-national-pension-contribution-rate
+Mimirwiki. "Taux de cotisation à la pension nationale en Corée du Sud." Version c1efaa80, 2026-12-30. https://mimirwiki.com/fr/wiki/korea-national-pension-contribution-rate
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korea-national-pension-contribution-rate](https://mimirwiki.com/fr/wiki/korea-national-pension-contribution-rate)

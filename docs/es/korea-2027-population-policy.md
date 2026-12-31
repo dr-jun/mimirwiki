@@ -4,7 +4,7 @@ subtitle: "22 medidas a lo largo del ciclo vital en matrimonio, natalidad, cuida
 canonical_url: https://mimirwiki.com/es/wiki/korea-2027-population-policy
 language: es
 page_class: entity
-revision_sha256: 46f27181bca14ec5f9b61efa9d182d92c102ddbbec85c900f6a815be4b0721bf
+revision_sha256: e4f267a646d66fc55e7ca3cb7be27fc1a8f15585d9877a46585e033547a7520a
 date_modified: 2026-12-22
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -128,7 +128,7 @@ La transición de la vacunación nacional contra el VPH de tetravalente a nonava
 
 ## Citar esta página
 
-Mimirwiki. "Paquete de políticas demográficas de 2027 (Corea del Sur)." Versión 46f27181, 2026-12-22. https://mimirwiki.com/es/wiki/korea-2027-population-policy
+Mimirwiki. "Paquete de políticas demográficas de 2027 (Corea del Sur)." Versión e4f267a6, 2026-12-22. https://mimirwiki.com/es/wiki/korea-2027-population-policy
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/korea-2027-population-policy](https://mimirwiki.com/es/wiki/korea-2027-population-policy)

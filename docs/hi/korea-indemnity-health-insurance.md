@@ -4,7 +4,7 @@ subtitle: "दक्षिण कोरिया में जेब से क�
 canonical_url: https://mimirwiki.com/hi/wiki/korea-indemnity-health-insurance
 language: hi
 page_class: entity
-revision_sha256: a78d04d8a63530abe85c35bad5893b8bf76d06367bbfff5f9a8525d3e5d6ad1f
+revision_sha256: 47e102b3ad0477d078188208b66c3415640e0ec70fc6810e37b9fb956c70635d
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ Silson24 के माध्यम से इलेक्ट्रॉनिक �
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "दक्षिण कोरिया में क्षतिपूर्ति स्वास्थ्य बीमा (सिलसन बीमा)." संस्करण a78d04d8, 2026-12-27. https://mimirwiki.com/hi/wiki/korea-indemnity-health-insurance
+Mimirwiki. "दक्षिण कोरिया में क्षतिपूर्ति स्वास्थ्य बीमा (सिलसन बीमा)." संस्करण 47e102b3, 2026-12-27. https://mimirwiki.com/hi/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/hi/wiki/korea-indemnity-health-insurance)

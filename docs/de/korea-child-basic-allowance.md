@@ -4,7 +4,7 @@ subtitle: "Geld für Kinder, die ab dem 1. Januar 2027 geboren werden"
 canonical_url: https://mimirwiki.com/de/wiki/korea-child-basic-allowance
 language: de
 page_class: entity
-revision_sha256: 5fc6271017f0acc2a9cfdc40e1ace28732dc9baf86fbd00832f6aaa299ca518b
+revision_sha256: ade6cbd472ccb8bf5e98aeb3d820bad5b85b6bc4425241d58d8aeb83d106a851
 date_modified: 2026-12-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 9
@@ -181,7 +181,7 @@ Ja. Familien, die ein Kind im Alter von 0 oder 1 Jahr zu Hause betreuen, ohne ei
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kindergrundgeld (Südkorea)." Version 5fc62710, 2026-12-29. https://mimirwiki.com/de/wiki/korea-child-basic-allowance
+Mimirwiki. "Kindergrundgeld (Südkorea)." Version ade6cbd4, 2026-12-29. https://mimirwiki.com/de/wiki/korea-child-basic-allowance
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-child-basic-allowance](https://mimirwiki.com/de/wiki/korea-child-basic-allowance)

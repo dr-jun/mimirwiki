@@ -4,7 +4,7 @@ subtitle: "0,9994 % от дохода с января 2027 года"
 canonical_url: https://mimirwiki.com/ru/wiki/korea-long-term-care-insurance-rate
 language: ru
 page_class: concept
-revision_sha256: 9069cf67eb6c09ec93627d1b96fb6810c0c3f8de7f923c379a3046f64acd2c83
+revision_sha256: b82db562c15934920070464be610ca2807b1a782db237b16d8b0f75b684bd777
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -161,7 +161,7 @@ translations:
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Ставка взносов на страхование долговременного ухода (Южная Корея)." Версия 9069cf67, 2026-12-28. https://mimirwiki.com/ru/wiki/korea-long-term-care-insurance-rate
+Mimirwiki. "Ставка взносов на страхование долговременного ухода (Южная Корея)." Версия b82db562, 2026-12-28. https://mimirwiki.com/ru/wiki/korea-long-term-care-insurance-rate
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/korea-long-term-care-insurance-rate](https://mimirwiki.com/ru/wiki/korea-long-term-care-insurance-rate)

@@ -4,7 +4,7 @@ subtitle: "Einkommensteuersenkung für Mieter ohne Wohneigentum in Höhe von bis
 canonical_url: https://mimirwiki.com/de/wiki/korea-monthly-rent-tax-credit
 language: de
 page_class: concept
-revision_sha256: a6ab6d1d0c847f554b84ddf653c8df027d451fa7cc28f51417cd2b323a7abeed
+revision_sha256: 839a8e86c086c7c5a3e014cd3082b800927e752d24d731cbab8d4c8d7ab46a24
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 8
@@ -166,7 +166,7 @@ Sie können die Gutschrift wenige Monate nach dem Jahresausgleich im Rahmen der 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Steuergutschrift für Monatsmiete in Südkorea." Version a6ab6d1d, 2026-12-28. https://mimirwiki.com/de/wiki/korea-monthly-rent-tax-credit
+Mimirwiki. "Steuergutschrift für Monatsmiete in Südkorea." Version 839a8e86, 2026-12-28. https://mimirwiki.com/de/wiki/korea-monthly-rent-tax-credit
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korea-monthly-rent-tax-credit](https://mimirwiki.com/de/wiki/korea-monthly-rent-tax-credit)

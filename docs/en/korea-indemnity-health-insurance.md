@@ -4,7 +4,7 @@ subtitle: "Private medical insurance reimbursing out-of-pocket statutory copayme
 canonical_url: https://mimirwiki.com/wiki/korea-indemnity-health-insurance
 language: en
 page_class: entity
-revision_sha256: 447a28c286118db5f0a3bc69e34286ae205bfd69b8bd7e1d673091c9f056f439
+revision_sha256: 4d32e0594ae85ccc0e7c3cb83245a1d0773cf4c73f5e288989637ebf8756469f
 date_modified: 2026-12-27
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -160,7 +160,7 @@ Yes, from January 1, 2027. The FSS says people who have held an individual polic
 
 ## Cite this page
 
-Mimirwiki. "Indemnity health insurance in South Korea (silson insurance)." Version 447a28c2, 2026-12-27. https://mimirwiki.com/wiki/korea-indemnity-health-insurance
+Mimirwiki. "Indemnity health insurance in South Korea (silson insurance)." Version 4d32e059, 2026-12-27. https://mimirwiki.com/wiki/korea-indemnity-health-insurance
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korea-indemnity-health-insurance](https://mimirwiki.com/wiki/korea-indemnity-health-insurance)
