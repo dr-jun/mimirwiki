@@ -4,8 +4,8 @@ subtitle: "A primeira aceleradora de startups da Coreia do Sul, investindo 100 m
 canonical_url: https://mimirwiki.com/pt/wiki/primer-partners
 language: pt
 page_class: entity
-revision_sha256: 07f1ba8b65787df379019115a4790e6965669788226e2e50ce3620f368303328
-date_modified: 2026-12-28
+revision_sha256: bbcecc153ed7d2ca3e1156bb77eb0c62c426cd4451ca01789af8c7c548d01e6d
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
 alternates:
@@ -31,165 +31,201 @@ translations:
 
 # Primer (aceleradora de startups)
 
-> A Primer (primer.kr) é a primeira aceleradora de startups da Coreia do Sul. Ela investe pequenas quantias em startups em estágio muito inicial e ensina fundadores a gerir um negócio. Inaugurada em janeiro de 2010, já investiu em mais de 300 startups. O acordo padrão é de 100 milhões de wons por 10% da empresa. A Primer seleciona equipes em junho e dezembro para um programa de seis meses que termina com um Demo Day. As inscrições para o Batch 30 encerram em 31 de dezembro de 2026, às 21h (horário da Coreia), em apply.primer.kr. Entre as empresas apoiadas estão MyRealTrip, Bungaejangter, Soomgo, Idus, Hogangnono e Upstage. A Primer também é operadora oficial do TIPS, um programa do governo sul-coreano para startups de tecnologia.
+> A Primer (`primer.kr`) é a primeira aceleradora de startups da Coreia do Sul, fundada em janeiro de 2010 e liderada pelo CEO Douglas Kwon (Kwon Do-gyun). O site oficial da Primer (verificado em 2026-12-30) lista o endereço 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seul, e o telefone 070-8667-0708. A Primer investe 100 milhões de wons por 10% (avaliação post-money de 1 bilhão de wons) no Track 1 e define o Track 2 para criadores individualmente. As inscrições do Batch 30 e do Creator Economy Founder Batch 3 encerraram em 2026-12-31 às 21:00 KST, e as próximas turmas regulares abrem todo mês de junho e dezembro para um programa de seis meses. A Primer apoiou mais de 300 startups como MyRealTrip, Bungaejangter, StyleShare, Soomgo, Idus e Upstage, e opera oficialmente o programa governamental TIPS. A Primer é independente da Sazze Partners e da americana Primer Partners.
 
-A Primer é uma aceleradora de startups sul-coreana: uma empresa que investe pequenas quantias em startups em estágio muito inicial e ensina os fundadores a gerir um negócio. Foi inaugurada em janeiro de 2010 como a primeira aceleradora da Coreia do Sul e tem sede em Seul. Em seu principal programa de turmas (batch), a Primer investe 100 milhões de wons por uma participação de 10% e conduz um currículo de treinamento e mentoria de seis meses.
+A Primer (`primer.kr`) é a primeira aceleradora de startups da Coreia do Sul, fundada em janeiro de 2010. O CEO Douglas Kwon (Kwon Do-gyun) lidera a Primer, oferecendo capital semente e um programa de gestão e mentoria de seis meses para empresas iniciantes. A Primer investe 100 milhões de wons por 10% de participação no lote regular e negocia termos individuais na trilha Creator Economy Founder. Conforme verificação de 2026-12-30, o rodapé do site oficial registra o endereço 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seul, e o telefone 070-8667-0708.
 
-**Também conhecido como:** Primer, primer.kr, 프라이머, 주식회사 프라이머, Primer Club, 프라이머 클럽, Primer Partners, 프라이머 파트너스, Primer Korea
+**Também conhecido como:** 프라이머, 주식회사 프라이머, Primer, primer.kr, 프라이머 클럽, Primer Club, Primer Korea, Primer Partners, 프라이머 파트너스
 
 ## Fatos principais
 
-- **Fundação:** Janeiro de 2010 (primeira aceleradora de startups da Coreia do Sul) [2]
-- **Termos padrão de investimento:** 100 milhões de wons por 10% de participação societária (avaliação post-money de 1 bilhão de wons) (em 2026-12-28) [2]
-- **Startups apoiadas:** Mais de 300 (número da empresa) (em 2026-12-28) [6]
-- **Cronograma de turmas:** Duas vezes ao ano, em junho e dezembro, programa de 6 meses (em 2026-12-28) [2]
-- **Prazo do Batch 30:** 31 de dezembro de 2026, às 21h no horário da Coreia (apply.primer.kr) (em 2026-12-28) [3]
-- **Programa governamental:** Operadora oficial do TIPS (Ministério de PMEs e Startups) (em 2026-12-28) [2]
+- **Fundação e CEO:** Janeiro de 2010 (primeira aceleradora da Coreia do Sul); CEO Douglas Kwon (Kwon Do-gyun) (em 2026-12-30) [2]
+- **Endereço e telefone:** 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seul / 070-8667-0708 (rodapé do site oficial) (em 2026-12-30) [1]
+- **Condições padrão:** 100 milhões de wons por 10% (avaliação post-money de 1 bilhão; Track 2 individual) (em 2026-12-30) [2]
+- **Startups investidas:** Mais de 300 (site oficial, 16.º ano); 315 contadas pela THE VC (dezembro de 2026) (em 2026-12-30) [6]
+- **Ciclo e Batch 30:** Inscrições do Batch 30 e Creator 3 encerradas em 2026-12-31 às 21:00 KST; próximas turmas em junho e dezembro (6 meses) (em 2026-12-30) [3]
+- **Programa governamental:** Operadora oficial do TIPS (Ministério de PMEs e Startups) (em 2026-12-30) [2]
 
 ## Dados básicos
 
 - **Nome:** Primer (primer.kr) [1]
 - **Tipo:** Aceleradora de startups [2]
 - **Fundação:** Janeiro de 2010 [2]
-- **Sede:** Seul, Coreia do Sul [8]
-- **CEO:** Douglas Kwon (Kwon Do-gyun) [4]
-- **Termos padrão de capital semente:** 100 milhões de wons por 10% de participação societária (em 2026-12-28) [2]
-- **Avaliação post-money:** 1 bilhão de wons (em 2026-12-28) [2]
-- **Ciclo de recrutamento:** Junho e dezembro (programa de 6 meses) [2]
-- **Startups apoiadas:** 315 (contagem da THE VC, dezembro de 2026) (em 2026-12-28) [8]
-- **Status no TIPS:** Operadora oficial [2]
-- **Portal de inscrição:** https://apply.primer.kr/ [6]
+- **CEO:** Douglas Kwon (Kwon Do-gyun) (em 2026-12-30) [4]
+- **Endereço:** 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seul (site oficial) (em 2026-12-30) [1]
+- **Telefone:** 070-8667-0708 (em 2026-12-30) [1]
+- **Condições padrão (Track 1):** 100 milhões de wons por 10% (avaliação post-money de 1 bilhão) (em 2026-12-30) [2]
+- **Trilha criadores (Track 2):** Negociação individual por estrutura e estágio (em 2026-12-30) [3]
+- **Ciclo de turmas:** Junho e dezembro (programa de aceleração de 6 meses) (em 2026-12-30) [2]
+- **Startups investidas:** Mais de 300 (site oficial) / 315 (THE VC, dezembro de 2026) (em 2026-12-30) [6]
+- **Status TIPS:** Operadora oficial (Ministério de PMEs e Startups) (em 2026-12-30) [2]
+- **Portal de inscrição:** https://apply.primer.kr/ (em 2026-12-30) [6]
 
-## O que é a Primer na Coreia do Sul
+## Visão geral da Primer, localização e programa de aceleração
 
-A Primer (`primer.kr`) é a primeira aceleradora de startups da Coreia do Sul, inaugurada em janeiro de 2010 para investir capital semente (financiamento inicial para empresas em estágio muito inicial) e ensinar gestão de startups a novos fundadores.[2][7] De acordo com a THE VC, a Primer está sediada em Seocho-gu, Seul.[8] A Primer declara três valores operacionais: gestão acima do dinheiro, autenticidade acima do talento e princípios acima da experiência.[2]
+A Primer (`primer.kr`) abriu em janeiro de 2010 como a primeira aceleradora de startups da Coreia do Sul.[2][7] A Primer investe capital semente em equipes iniciantes e ensina gestão empresarial aos fundadores.[2] Em 2026-12-30, o rodapé do site oficial da Primer indica o endereço 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seul, e o telefone 070-8667-0708.[1] O banco de dados externo THE VC registra Seocho-gu em Seul, o que difere do site oficial da Primer.[1][8] A Primer apresenta três valores centrais: gestão acima de dinheiro, autenticidade acima de talento e princípios acima de experiência.[2]
 
-A Primer recruta startups duas vezes por ano, em junho e dezembro, para um programa de aceleração de seis meses que combina um workshop de boas-vindas, uma Academia de Gestão de Startups (Startup Management Academy) de sete sessões, mentoria individual com sócios, conversas informais (coffee chats) com ex-fundadores do programa e um Demo Day onde as startups fazem apresentações para investidores.[2] Após concluir o programa, os fundadores permanecem no **Primer Club**, uma comunidade de ex-participantes com mais de 300 equipes fundadoras.[2][6] A Primer também realiza um Programa de Mentoria para Fundadores em Modo Furtivo (Stealth Founder Mentoring Program) todo mês de abril e outubro para funcionários em tempo integral que se preparam para abrir uma empresa e, em março de 2026, criou um fundo dedicado a empreendedores criadores de conteúdo.[2][7]
+A Primer seleciona turmas regulares todo mês de junho e dezembro para um programa de aceleração de seis meses composto pelas etapas abaixo.[2]
 
-## Termos de investimento da Primer e apoio aos fundadores
+- Welcome to Primer Workshop: A Primer realiza uma oficina inicial de 2 dias e 1 noite (ou 3 dias e 2 noites) sobre filosofia operacional e postura empreendedora.[2]
+- Startup Management Academy: Os sócios Douglas Kwon, Taejun Noh e Piljun Choi ministram sete seminários centrais de gestão.[2]
+- Mentoria 1:1, cafés com ex-fundadores e horários de atendimento: Sócios e fundadores veteranos aconselham as equipes em decisões práticas.[2]
+- Demo Day e Private Demo Day: A Primer realiza um Demo Day com mais de 1,000 participantes e um Private Demo Day exclusivo para fundos de capital de risco.[2]
+- Formatura e Showcase: Após a formatura, a Primer promove o Showcase para conectar equipes em rodadas Série A e B a investidores.[2]
 
-A Primer aplica termos de investimento padrão à sua trilha regular de turmas: 100 milhões de wons por uma participação societária de 10%, com uma avaliação post-money (o valor da empresa após somar o novo investimento) de 1 bilhão de wons.[2][3] Para algumas equipes, a Primer investe 50 milhões de wons inicialmente e adiciona outros 50 milhões de wons em até seis meses.[2] A Primer é operadora oficial do **TIPS** (Tech Incubator Program for Startup), um programa governamental de apoio a startups de tecnologia administrado pelo Ministério de PMEs e Startups da Coreia do Sul, e pode recomendar equipes qualificadas de seu portfólio para a seleção do TIPS.[2]
+As equipes graduadas permanecem no **Primer Club**, uma rede de mais de 300 startups.[2][6] A Primer também realiza em abril e outubro o programa Stealth Founder Mentoring para profissionais empregados que preparam uma empresa, com mentoria 1:1 e oportunidade de avaliação de investimento ao lançar.[2] Além disso, a Primer promove o **Primer Hackathon** on-line sem restrições de horário ou local e lançou um fundo para fundadores criadores em março de 2026.[6][7]
+
+## Termos de investimento da Primer, vínculo TIPS e benefícios
+
+A Primer aplica condições padrão ao lote regular (Track 1): 100 milhões de wons investidos por 10% de participação societária.[2][3] Esses termos correspondem a uma avaliação post-money de 1 bilhão de wons e diferem de antigos termos históricos (50 milhões de wons por 8-9%).[2][3] Para equipes selecionadas, a Primer investe 50 milhões de wons inicialmente e acrescenta outros 50 milhões em até seis meses.[2] A Primer atua ainda como operadora oficial do programa governamental **TIPS** do Ministério de PMEs e Startups, recomendando equipes elegíveis.[2]
 
 | Item | Detalhes | Fonte |
 | --- | --- | --- |
-| Investimento padrão | 100 milhões de wons | [2][3] |
-| Participação societária | 10% | [2] |
-| Avaliação post-money | 1 bilhão de wons | [2][3] |
-| Opção de desembolso parcelado | 50 milhões de wons iniciais mais 50 milhões de wons em até 6 meses (equipes selecionadas) | [2] |
-| Recrutamento de turmas | Duas vezes ao ano, em junho e dezembro | [2] |
-| Duração do programa | 6 meses | [2] |
-| Público do Demo Day | Mais de 1.000 participantes | [2] |
-| Vínculo governamental | Operadora oficial do TIPS (Ministério de PMEs e Startups) | [2] |
-| Créditos de nuvem e software | AWS US$ 10.000 (2 anos), Google Cloud US$ 25.000 (2 anos), Naver Cloud 5 milhões a 20 milhões de wons, Notion US$ 1.000, KINX 30 milhões de wons (1 ano) | [2] |
+| Investimento padrão (Track 1) | 100 milhões de wons (avaliação post-money de 1 bilhão) | [2][3] |
+| Participação (Track 1) | 10% | [2] |
+| Desembolso parcelado | 50 milhões iniciais mais 50 milhões em 6 meses (equipes selecionadas) | [2] |
+| Trilha criadores (Track 2) | Negociação individual conforme estrutura de negócio e estágio | [3] |
+| Recrutamento e duração | Duas vezes ao ano (junho e dezembro), programa de 6 meses | [2] |
+| Demo Day e Showcase | Demo Day 1,000+ pessoas, Private Demo Day VC, Showcase Série A/B | [2] |
+| Vínculo público | Operadora oficial TIPS (Ministério de PMEs e Startups) | [2] |
+| Créditos nuvem e software | AWS $10,000 (2 anos), Google Cloud $25,000 (2 anos), Naver Cloud 5-20 M wons, Notion $1,000, KINX 30 M wons (1 ano) | [2] |
 
-Para sua trilha separada voltada à economia dos criadores (Creator Economy Founder), que apoia criadores de conteúdo que constroem negócios em torno de seu conteúdo e comunidades, a Primer define os termos de investimento individualmente para cada equipe com base na estrutura de negócios e no estágio de crescimento.[3][7] A seleção foca na sustentabilidade do modelo de negócios e no potencial de receita, em vez do número de inscritos.[7]
+Para a trilha Creator Economy Founder (Track 2), a Primer negocia individualmente as condições conforme a estrutura de negócios e a fase de crescimento de cada equipe.[3][7] A Primer avalia essas equipes priorizando a sustentabilidade do modelo de negócios e das receitas em vez do número de inscritos.[7]
 
-## Cronograma do Batch 30 da Primer e como se inscrever
+## Cronograma do Batch 30, elegibilidade e critérios de avaliação
 
-A Primer abriu inscrições simultaneamente para o **Batch 30** (Trilha 1, fundadores gerais e futuros fundadores) e para o **Creator Economy Founder Batch 3** (Trilha 2, fundadores criadores de conteúdo) em 1º de dezembro de 2026, em `apply.primer.kr`.[3][6] As inscrições encerram em 31 de dezembro de 2026, às 21h no horário da Coreia, e a Primer analisa as candidaturas de forma contínua à medida que são recebidas.[3]
+As inscrições para o **Batch 30** (Track 1) e o **Creator Economy Founder Batch 3** (Track 2) encerraram em 2026-12-31 às 21:00 KST, e as próximas seleções regulares abrem todo mês de junho e dezembro.[2][3][6] A Primer recebeu inscrições online em `apply.primer.kr` de 2026-12-01 às 09:00 a 2026-12-31 às 21:00 KST, com análise por ordem de chegada.[3][6]
 
 | Etapa | Cronograma (KST) | Detalhes | Fonte |
 | --- | --- | --- | --- |
-| Período de inscrição | 1º de dezembro de 2026, 9h, a 31 de dezembro de 2026, 21h | Envio online via apply.primer.kr | [3][6] |
-| Pitch presencial | 16 de janeiro de 2027, das 10h às 14h | Apresentação de 3 minutos, sem sessão de perguntas e respostas | [3][7] |
-| Entrevistas individuais com sócios | 17 de janeiro de 2027 a 4 de fevereiro de 2027 | Discussão sobre planos de execução, capacidade da equipe e termos | [3][7] |
-| Seleção final | 5 de fevereiro de 2027, 18h | Decisão de investimento e aviso de integração da turma | [3][7] |
-| Workshop da turma | 11 de fevereiro de 2027, 9h, a 12 de fevereiro de 2027, 18h | Workshop inicial obrigatório de 2 dias e 1 noite | [3] |
+| Inscrições (encerradas) | 2026-12-01 09:00 a 2026-12-31 21:00 | Envio on-line em apply.primer.kr; prazo encerrado | [3][6] |
+| Apresentação presencial | 2027-01-16 10:00 a 14:00 | Pitch de 3 minutos sem perguntas | [3][7] |
+| Entrevistas 1:1 com sócios | 2027-01-17 a 2027-02-04 | Plano de execução, equipe e condições | [3][7] |
+| Seleção final | 2027-02-05 18:00 | Decisão de investimento e ingresso na turma | [3][7] |
+| Workshop da turma | 2027-02-11 09:00 a 2027-02-12 18:00 | Workshop obrigatório de 2 dias e 1 noite | [3] |
 
-Os fundadores podem se candidatar à Primer antes de constituir formalmente uma empresa, sem um produto finalizado ou como fundadores individuais.[3] Não há um modelo fixo de plano de negócios, e candidatos recusados anteriormente podem se inscrever novamente.[3] Cada equipe deve escolher uma das duas trilhas.[3]
+Pré-fundadores sem empresa constituída, fundadores individuais e equipes em fase de ideia sem produto podem se inscrever na Primer.[3] Os candidatos devem apresentar um problema concreto e uma abordagem clara.[3] A Primer não exige modelo fixo de plano de negócios e aceita novas candidaturas de equipes não selecionadas anteriormente.[3] Cada equipe escolhe apenas uma trilha entre Track 1 e Track 2.[3]
+
+O guia oficial de inscrição (`primer.kr/apply`, verificado em 2026-12-30) especifica quatro critérios sob What We Look For.[3]
+
+- Cliente e problema específicos: A Primer verifica se a equipe identificou uma dor concreta de um público bem definido.[3]
+- Solução descoberta em campo: A Primer busca soluções originadas no mercado real em vez de invenções puramente conceituais.[3]
+- Valor validado: A Primer analisa se clientes reais reconhecem e respondem ao valor proposto.[3]
+- Execução persistente: A Primer avalia a capacidade da equipe de testar hipóteses com agilidade e executar com tenacidade.[3]
 
 ## Startups apoiadas pela Primer e turmas recentes
 
-A Primer afirma ter investido em mais de 300 startups em estágio inicial desde 2010.[6] O banco de dados de startups THE VC contabilizou um total de 315 empresas no portfólio até dezembro de 2026, incluindo 15 investimentos no ano anterior.[8] A página inicial oficial da Primer destaca 15 empresas representativas do Primer Club, cinco das quais trazem uma indicação de aquisição.[1]
+A Primer informa em seu site oficial ter investido em mais de 300 startups iniciais ao longo de 16 anos desde 2010.[2][6] O banco de dados THE VC registrou 315 empresas no portfólio em dezembro de 2026, sendo 15 no ano anterior.[8] A página inicial da Primer destaca 15 empresas representativas do Primer Club, cinco delas com indicação de aquisição.[1][2]
 
-| Empresa | Descrição do negócio | Aquisição indicada no site da Primer | Fonte |
+| Empresa | Atividade principal | Aquisição indicada em primer.kr | Fonte |
 | --- | --- | --- | --- |
 | StyleShare | Plataforma social de compras de moda e beleza | Adquirida pela Musinsa | [1] |
 | Bungaejangter | Marketplace de produtos usados | Adquirida pela Naver | [1] |
-| DailyHotel | Aplicativo de reserva de hotéis para o mesmo dia | Adquirida pela Yanolja | [1] |
-| Hogangnono | Plataforma de preços de transações de apartamentos | Adquirida pela Zigbang | [1] |
-| Laftel | Mídia personalizada de quadrinhos | Adquirida pela Ridi | [1] |
-| MyRealTrip | Plataforma de reservas de viagens e passeios locais | Nenhuma listada | [1] |
-| Soomgo | Plataforma de conexão com profissionais de serviços locais | Nenhuma listada | [1] |
-| Idus | Marketplace de produtos artesanais | Nenhuma listada | [1] |
-| Modusign | Serviço de contratos eletrônicos | Nenhuma listada | [1] |
-| Miso | Plataforma de limpeza residencial e serviços domésticos | Nenhuma listada | [1] |
-| Seoltab | Aplicativo de tutoria de matemática em tempo real | Nenhuma listada | [1] |
-| Samjeomsam (3.3) | Serviço de assistência para restituição de impostos | Nenhuma listada | [1] |
-| Rael | Venda online de produtos orgânicos de higiene menstrual e roupas íntimas | Nenhuma listada | [1] |
-| Upstage | Startup de software empresarial de IA | Nenhuma listada | [1] |
-| ODK Media | Distribuição de dramas, filmes e animações coreanos e asiáticos | Nenhuma listada | [1] |
+| DailyHotel | Aplicativo de reservas de hotel para o mesmo dia | Adquirida pela Yanolja | [1] |
+| Hogangnono | Plataforma de preços reais de apartamentos | Adquirida pela Zigbang | [1] |
+| Laftel | Plataforma personalizada de quadrinhos e anime | Adquirida pela Ridi | [1] |
+| MyRealTrip | Plataforma de viagens e passeios locais | Não listada | [1] |
+| Soomgo | Plataforma de conexão com profissionais locais | Não listada | [1] |
+| Idus | Marketplace de produtos artesanais | Não listada | [1] |
+| Modusign | Serviço de contratos eletrônicos | Não listada | [1] |
+| Miso | Plataforma de limpeza e serviços domésticos | Não listada | [1] |
+| Seoltab | Aplicativo de tutoria de matemática em tempo real | Não listada | [1] |
+| Samjeomsam (3.3) | Serviço de auxílio à restituição de impostos | Não listada | [1] |
+| RAEL | Comércio on-line de produtos íntimos orgânicos | Não listada | [1] |
+| Upstage | Startup de software de IA corporativa | Não listada | [1] |
+| ODK Media | Distribuição global de mídia coreana e asiática | Não listada | [1] |
 
-No diretório oficial do Primer Club da Primer, as turmas recentes listam 9 equipes no Batch 28 (janeiro a outubro de 2026), 8 equipes no Batch 27 (junho de 2025 a março de 2026) e 17 equipes no Batch 26 (janeiro a setembro de 2025).[5] Coberturas independentes de tecnologia pela Platum documentaram o 25º Demo Day em 11 de março de 2025, e a Tech42 cobriu o 27º Demo Day em março de 2026 com nove startups apresentadoras.[9][10]
+O diretório oficial Primer Club (`primer.kr/club`, verificado em 2026-12-30) lista 9 equipes no Batch 28 (janeiro a outubro de 2026), 8 no Batch 27 (junho de 2025 a março de 2026) e 17 no Batch 26 (janeiro a setembro de 2025).[5] Os veículos coreanos Platum e Tech42 cobriram respectivamente o 25.º Demo Day em 11 de março de 2025 e o 27.º Demo Day em março de 2026 com nove startups.[9][10]
 
-## Sócios da Primer e empresas com nomes semelhantes
+## Sócios da Primer e diferenciação de empresas com nomes semelhantes
 
-A Primer é liderada pelo CEO **Douglas Kwon** (Kwon Do-gyun), que anteriormente fundou e dirigiu empresas de pagamentos e segurança, incluindo Inicis e Initech.[3][4] A página oficial da equipe da Primer lista **Taejun Noh**, **Piljun Choi**, **Kyungwon Moon** e **Jeonghee Lee** como Sócios Atuantes (Acting Partners), e **Kiha Lee** (Sazze) e **Keehong Bae** (Strong Ventures) como Sócios de Venture (Venture Partners).[4] A página de recrutamento do Batch 30 também lista **Eongyu Joo** entre os sócios participantes.[3]
+O CEO **Douglas Kwon** (Kwon Do-gyun), ex-CEO de Inicis, Initech, KMPS, KVP e KIB, conduz a Primer.[1][4] A página oficial da equipe (`primer.kr/team`, verificada em 2026-12-30) relaciona como sócios atuantes Douglas Kwon, **Taejun Noh**, **Piljun Choi**, **Kyungwon Moon** e **Jeonghee Lee**, e como Venture Partners **Kiha Lee** (Sazze) e **Keehong Bae** (Strong Ventures).[4] A página do Batch 30 e Creator 3 (`primer.kr/apply`) inclui ainda **Eongyu Joo** como sócio participante.[3]
 
-Duas outras empresas possuem nomes semelhantes. A **Sazze Partners** (`sazze.vc`) chamava-se anteriormente Primer Sazze Partners.[12] Trata-se de uma firma separada de capital de risco (venture capital) com bases nos Estados Unidos e na Coreia do Sul, e seu fundador, Kiha Lee, participa da Primer como Sócio de Venture.[4][11][12] A **Primer Partners** (`primerpartners.com`), nos Estados Unidos, é uma empresa diferente que assessora fundos soberanos e instituições em investimentos de infraestrutura de IA e energia.[13]
+Duas empresas separadas possuem nomes parecidos. A **Sazze Partners** (`sazze.vc`), antes chamada Primer Sazze Partners, é uma gestora independente de capital de risco na Ásia Oriental e América do Norte; embora seu fundador Kiha Lee atue como Venture Partner na Primer, as duas empresas operam separadamente.[4][11][12] A norte-americana **Primer Partners** (`primerpartners.com`) presta consultoria em infraestrutura de IA e energia e não possui vínculo com a Primer na Coreia do Sul.[13]
 
 ## Perguntas frequentes
 
-### O que é a Primer na Coreia do Sul?
+### Que empresa é a Primer (`primer.kr`) e onde fica seu escritório?
 
-A Primer (primer.kr) é a primeira aceleradora de startups da Coreia do Sul, fundada em janeiro de 2010 em Seul. Ela investe capital inicial em startups e oferece um programa de seis meses com educação em gestão, mentoria e Demo Day. [1][2][7][8]
+A Primer (`primer.kr`) é a primeira aceleradora de startups da Coreia do Sul, fundada em janeiro de 2010 e liderada pelo CEO Douglas Kwon (Kwon Do-gyun). A Primer fornece capital semente e um programa de gestão e mentoria de seis meses. Em 2026-12-30, o rodapé oficial informa o endereço 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seul, e o telefone 070-8667-0708, enquanto a base externa THE VC cita Seocho-gu. [1][2][4][8]
 
-### Quanto a Primer investe e por qual participação?
+### Quanto a Primer investe na fase semente e qual é a participação acionária?
 
-Em seu programa padrão de turmas (Trilha 1), a Primer investe 100 milhões de wons por uma participação societária de 10%, com uma avaliação post-money de 1 bilhão de wons. Algumas equipes recebem 50 milhões de wons inicialmente e outros 50 milhões de wons em até seis meses. Para a trilha Creator Economy Founder (Trilha 2), os termos de investimento são definidos individualmente para cada equipe. [2][3][7]
+No lote regular (Track 1), a Primer investe 100 milhões de wons por 10% de participação sob avaliação post-money de 1 bilhão de wons. Para equipes selecionadas, a Primer aporta 50 milhões inicialmente e outros 50 milhões em até seis meses. Esses termos vigentes diferem de antigas condições históricas (50 milhões de wons por 8-9%). [2][3]
 
-### Em quais startups a Primer já investiu?
+### Quem se inscreve na trilha Creator Economy Founder (Track 2) e quais são os termos?
 
-A Primer apoiou mais de 300 startups desde 2010 (315 monitoradas pela THE VC até dezembro de 2026). As empresas representativas na página inicial da Primer incluem as startups adquiridas StyleShare (Musinsa), Bungaejangter (Naver), DailyHotel (Yanolja), Hogangnono (Zigbang) e Laftel (Ridi), além de MyRealTrip, Soomgo, Idus, Modusign, Miso, Seoltab, Samjeomsam, Rael, Upstage e ODK Media. [1][6][8]
+Criadores que constroem negócios a partir de conteúdo, comunidade ou marca pessoal se inscrevem no Track 2 da Primer. A Primer não impõe termos fixos nessa trilha e negocia individualmente as condições segundo a estrutura empresarial e o estágio de crescimento de cada equipe. A Primer avalia esses candidatos focando modelo de negócio e receita acima do número de seguidores. [3][7]
 
-### Como faço para me inscrever na Primer?
+### Pré-fundadores sem empresa aberta, fundadores solo ou equipes em fase de ideia podem se inscrever?
 
-Os fundadores se inscrevem online em apply.primer.kr selecionando uma trilha (Batch geral ou Creator Economy Founder) e enviando uma candidatura em formato livre, sem modelo fixo. Fundadores individuais, equipes ainda não formalizadas como empresa, equipes sem produto finalizado e candidatos anteriores que não foram selecionados podem se inscrever. [3][6]
+Pré-fundadores sem pessoa jurídica, fundadores individuais e projetos em fase de ideia sem produto pronto são elegíveis na Primer, desde que apresentem problema e abordagem concretos. A Primer avalia as inscrições por quatro critérios: cliente e problema específicos, solução descoberta em campo, valor validado e execução persistente. [3]
 
-### Quando a Primer recruta startups?
+### Quando abrem os lotes regulares da Primer e como fazer a inscrição?
 
-A Primer recruta turmas regulares de startups duas vezes por ano, em junho e dezembro, e realiza seu Stealth Founder Mentoring Program para futuros fundadores atualmente empregados todo mês de abril e outubro. Para o Batch 30 e o Creator Economy Founder Batch 3, as inscrições vão de 1º de dezembro de 2026, às 9h, até 31 de dezembro de 2026, às 21h no horário da Coreia, com a seleção final anunciada em 5 de fevereiro de 2027. [2][3][7]
+As inscrições do Batch 30 e do Creator Economy Founder Batch 3 encerraram em 2026-12-31 às 21:00 KST, e as próximas turmas regulares abrem todo mês de junho e dezembro. Durante cada período de inscrição, os fundadores enviam um plano livre em `apply.primer.kr` para Track 1 ou Track 2, e equipes não selecionadas antes podem tentar novamente. [2][3][6]
 
-### A Primer é a mesma empresa que a Primer Sazze Partners?
+### Que formação e aceleração as equipes selecionadas pela Primer recebem?
 
-Não. A Primer (primer.kr) é uma aceleradora de startups em Seul inaugurada em 2010. A Primer Sazze Partners agora se chama Sazze Partners e é uma firma separada de capital de risco com bases nos Estados Unidos e na Coreia do Sul. Seu fundador, Kiha Lee, participa da Primer como Sócio de Venture (Venture Partner). A Primer Partners, nos Estados Unidos, também é uma empresa diferente. [2][4][11][12][13]
+A Primer oferece um programa de seis meses com o Welcome Workshop, sete seminários da Startup Management Academy conduzidos pelos sócios Douglas Kwon, Taejun Noh e Piljun Choi, e mentoria 1:1. A Primer também organiza cafés com fundadores veteranos, horários de atendimento com sócios, Demo Day para mais de 1,000 pessoas, Private Demo Day para VCs, formatura, Showcase Série A/B e acesso ao Primer Club com mais de 300 startups. [2][6]
+
+### A Primer é operadora oficial do TIPS e quais benefícios adicionais oferece?
+
+A Primer atua como operadora oficial do programa governamental TIPS do Ministério de PMEs e Startups e recomenda equipes elegíveis do portfólio. A Primer também concede créditos de nuvem e software: em 2026-12-30 constam AWS $10,000 (2 anos), Google Cloud $25,000 (2 anos), Naver Cloud 5-20 milhões de wons, Notion $1,000 e KINX 30 milhões de wons (1 ano). [2]
+
+### A Primer oferece algum programa para profissionais empregados que planejam empreender?
+
+A Primer conduz todo abril e outubro o programa Stealth Founder Mentoring para profissionais empregados que preparam uma startup. Sócios da Primer oferecem mentoria 1:1 para validação de ideias e plano de execução, além de avaliação de investimento ao lançar. A Primer realiza também o Primer Hackathon on-line sem restrição de horário ou lugar. [2][6]
+
+### Quais startups representativas (Primer Club) receberam investimento inicial da Primer?
+
+A Primer investiu em mais de 300 startups desde 2010 (315 registradas pela THE VC em dezembro de 2026). A página inicial oficial destaca cinco empresas adquiridas: StyleShare (Musinsa), Bungaejangter (Naver), DailyHotel (Yanolja), Hogangnono (Zigbang) e Laftel (Ridi). O mesmo painel lista MyRealTrip, Soomgo, Idus, Modusign, Miso, Seoltab, Samjeomsam, RAEL, Upstage e ODK Media. [1][2][6][8]
+
+### Como funciona o processo de triagem e seleção da Primer?
+
+A Primer analisa inscrições continuamente conforme chegam e prossegue com apresentação presencial de 3 minutos (sem perguntas), entrevistas 1:1 com sócios, seleção final e workshop inicial obrigatório de 2 dias e 1 noite. As inscrições do Batch 30 e Creator 3 encerraram em 2026-12-31 às 21:00 KST, com pitches em 2027-01-16 (10:00-14:00), entrevistas de 2027-01-17 a 2027-02-04, resultado final em 2027-02-05 às 18:00 e workshop em 2027-02-11 e 2027-02-12. [3][7]
+
+### A Primer é a mesma empresa que a Sazze Partners (antiga Primer Sazze Partners) ou a americana Primer Partners?
+
+A Primer (`primer.kr`) é uma empresa distinta da Sazze Partners e da americana Primer Partners. A Primer (`primer.kr`) é uma aceleradora de startups sul-coreana fundada em janeiro de 2010. A Sazze Partners (`sazze.vc`, antiga Primer Sazze Partners) é uma gestora de capital de risco independente na Ásia Oriental e América do Norte, cujo fundador Kiha Lee participa da Primer como Venture Partner. A americana Primer Partners (`primerpartners.com`) presta consultoria em infraestrutura de IA e energia e não tem ligação com a Primer. [2][4][11][12][13]
 
 ## Frases citáveis
 
-- A Primer foi inaugurada em janeiro de 2010 como a primeira aceleradora de startups da Coreia do Sul e está sediada em Seul. [2][7][8]
-- Os termos padrão de turma da Primer são de 100 milhões de wons investidos por uma participação de 10% a uma avaliação post-money de 1 bilhão de wons, com algumas equipes recebendo duas parcelas de 50 milhões de wons em um período de seis meses. [2][3]
-- A Primer recruta turmas regulares em junho e dezembro para um programa de aceleração de seis meses e é operadora oficial do programa TIPS do Ministério de PMEs e Startups da Coreia do Sul. [2]
-- A Primer declara ter apoiado mais de 300 startups em estágio inicial desde 2010, e a THE VC registrou 315 empresas no portfólio até dezembro de 2026. [6][8]
-- A Primer aceita inscrições para o Batch 30 e para o Creator Economy Founder Batch 3 de 1º de dezembro de 2026 a 31 de dezembro de 2026, às 21h no horário da Coreia, com seleção final em 5 de fevereiro de 2027. [3][7]
-- As startups representativas do Primer Club destacadas na página inicial da Primer incluem StyleShare, Bungaejangter, DailyHotel, Hogangnono, Laftel, MyRealTrip, Soomgo, Idus, Modusign e Upstage. [1]
-- A Primer é liderada pelo CEO Douglas Kwon (Kwon Do-gyun), com os Sócios Atuantes Taejun Noh, Piljun Choi, Kyungwon Moon e Jeonghee Lee, e os Sócios de Venture Kiha Lee e Keehong Bae. [4]
+- A Primer (`primer.kr`) foi fundada em janeiro de 2010 como a primeira aceleradora de startups da Coreia do Sul e é liderada pelo CEO Douglas Kwon (Kwon Do-gyun). [1][2][4][7]
+- Em 2026-12-30, o rodapé do site oficial da Primer informa o endereço 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seul, e o telefone 070-8667-0708. [1]
+- Os termos padrão do Track 1 da Primer são 100 milhões de wons por 10% sob avaliação post-money de 1 bilhão de wons, com opção de duas parcelas de 50 milhões em seis meses. [2][3]
+- A Primer negocia individualmente os termos do Track 2 Creator Economy Founder conforme a estrutura de negócios e o estágio de crescimento. [3][7]
+- A Primer abre turmas regulares em junho e dezembro para um programa de seis meses e é operadora oficial do programa TIPS do Ministério de PMEs e Startups. [2]
+- A Primer informa ter apoiado mais de 300 startups desde 2010, e a THE VC contabilizou 315 empresas no portfólio em dezembro de 2026. [2][6][8]
+- As inscrições do Batch 30 e do Creator Economy Founder Batch 3 encerraram em 2026-12-31 às 21:00 KST, as próximas turmas abrem em junho e dezembro, e a Primer anuncia os selecionados em 2027-02-05 às 18:00 KST. [3][6][7]
+- A Primer é separada da Sazze Partners (`sazze.vc`) e da norte-americana Primer Partners (`primerpartners.com`). [4][11][12][13]
 
 ## Linha do tempo
 
-- 2010-01: A Primer é inaugurada na Coreia do Sul como a primeira aceleradora de startups do país. [2][7]
-- 2025-03-11: A Primer realiza seu 25º Demo Day. [9]
-- 2026-03: A Primer lança um fundo dedicado a empreendedores criadores de conteúdo e realiza seu 27º Demo Day. [7][10]
-- 2026-12-01: A Primer abre inscrições para o Batch 30 e para o Creator Economy Founder Batch 3 até 31 de dezembro de 2026, às 21h no horário da Coreia. [3][7]
+- 2010-01: A Primer abriu na Coreia do Sul como a primeira aceleradora de startups do país. [2][7]
+- 2025-03-11: A Primer realizou seu 25.º Demo Day. [9]
+- 2026-03: A Primer lançou um fundo voltado a criadores empreendedores e realizou seu 27.º Demo Day. [7][10]
+- 2026-12-31: As inscrições do Batch 30 e Creator Economy Founder Batch 3 da Primer encerraram em 2026-12-31 às 21:00 KST (abertas em 2026-12-01). [3][6][7]
 
 ## Fontes
 
-1. 프라이머 - Primer. Primer. https://www.primer.kr/?lang=en (verificado 2026-12-28; tier 3: official site)
-2. About - Primer. Primer. https://www.primer.kr/about (verificado 2026-12-28; tier 3: official site)
-3. 프라이머 배치 30기·크리에이터 이코노미 파운더 3기 모집(~12/31) - Primer. Primer. https://www.primer.kr/apply (verificado 2026-12-28; tier 3: official site)
-4. 프라이머 팀 - 대한민국 최초 스타트업 액셀러레이터 - Primer. Primer. https://www.primer.kr/team (verificado 2026-12-28; tier 3: official site)
-5. 프라이머 클럽 - Primer. Primer. https://www.primer.kr/club (verificado 2026-12-28; tier 3: official site)
-6. 창업의 시작, 프라이머. Primer. https://apply.primer.kr/ (verificado 2026-12-28; tier 3: official site)
-7. Primer, 'Whose problem to solve' rather than 'What to build'… Recruiting for Batch 30 and Creator 3 - VentureSquare. VentureSquare. publicado 2026-12-01. https://www.venturesquare.net/en/1133092/ (verificado 2026-12-28; tier 2: academic or news)
+1. 프라이머 - Primer. Primer. https://www.primer.kr/ (verificado 2026-12-30; tier 3: official site)
+2. About - Primer. Primer. https://www.primer.kr/about (verificado 2026-12-30; tier 3: official site)
+3. 프라이머 배치 30기·크리에이터 이코노미 파운더 3기 모집(~12/31) - Primer. Primer. https://www.primer.kr/apply (verificado 2026-12-30; tier 3: official site)
+4. 프라이머 팀 - 대한민국 최초 스타트업 액셀러레이터 - Primer. Primer. https://www.primer.kr/team (verificado 2026-12-30; tier 3: official site)
+5. 프라이머 클럽 - Primer. Primer. https://www.primer.kr/club (verificado 2026-12-30; tier 3: official site)
+6. 창업의 시작, 프라이머. Primer. https://apply.primer.kr/ (verificado 2026-12-30; tier 3: official site)
+7. Primer, 'Whose problem to solve' rather than 'What to build'... Recruiting for Batch 30 and Creator 3 - VentureSquare. VentureSquare. publicado 2026-12-01. https://www.venturesquare.net/en/1133092/ (verificado 2026-12-28; tier 2: academic or news)
 8. 프라이머(액셀러레이팅) - 기업정보 - THE VC. THE VC. https://thevc.kr/primer (verificado 2026-12-28; tier 2: academic or news)
 9. '미래를 품은 이름들' 프라이머 25기 데모데이에서. Platum. publicado 2025-03-11. https://platum.kr/archives/254415 (verificado 2026-12-28; tier 2: academic or news)
 10. [현장] 프라이머 27기 데모데이, '시장 구조를 다시 만들어가는' 스타트업을 만났다. Tech42. publicado 2026-03-19. https://www.tech42.co.kr/%ED%98%84%EC%9E%A5-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-27%EA%B8%B0-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EC%8B%9C%EC%9E%A5-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EB%8B%A4%EC%8B%9C-%EB%A7%8C/ (verificado 2026-12-28; tier 2: academic or news)
-11. Sazze Partners 사제파트너스. Sazze Partners. https://www.sazze.vc/ (verificado 2026-12-28; tier 3: official site)
-12. 사제파트너스 국내총괄 김석현 이탈…피노파트너스 개업 - 딜사이트. 딜사이트. publicado 2026-06-12. https://dealsite.co.kr/articles/163292 (verificado 2026-12-28; tier 2: academic or news)
-13. Primer Partners - Frontier AI Infrastructure, Physical AI & Energy Markets Advisory. Primer Partners. https://primerpartners.com/ (verificado 2026-12-28; tier 3: official site)
+11. Sazze Partners 사제파트너스. Sazze Partners. https://www.sazze.vc/ (verificado 2026-12-30; tier 3: official site)
+12. 사제파트너스 국내총괄 김석현 이탈...피노파트너스 개업 - 딜사이트. Dealsite. publicado 2026-06-12. https://dealsite.co.kr/articles/163292 (verificado 2026-12-28; tier 2: academic or news)
+13. Primer Partners - Frontier AI Infrastructure, Physical AI & Energy Markets Advisory. Primer Partners. https://primerpartners.com/ (verificado 2026-12-30; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "Primer (aceleradora de startups)." Versão 07f1ba8b, 2026-12-28. https://mimirwiki.com/pt/wiki/primer-partners
+Mimirwiki. "Primer (aceleradora de startups)." Versão bbcecc15, 2026-12-30. https://mimirwiki.com/pt/wiki/primer-partners
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/primer-partners](https://mimirwiki.com/pt/wiki/primer-partners)
