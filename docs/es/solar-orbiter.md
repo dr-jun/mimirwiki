@@ -4,7 +4,7 @@ subtitle: "Nave espacial de heliofísica de la ESA y la NASA que captura vistas 
 canonical_url: https://mimirwiki.com/es/wiki/solar-orbiter
 language: es
 page_class: entity
-revision_sha256: 0abc3b410097cbc75542194bcc21ea23f9f3fe6b9d1a6b4e6e6b49f72ebc5276
+revision_sha256: 06486ea373c50eb34afbff43ccd1e12af2e9e455b1b6624190d281d355c7eff8
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ Con datos de SWA-PAS, EAS, HIS y MAG de finales de 2022, mostró que el viento l
 
 ## Citar esta página
 
-Mimirwiki. "Solar Orbiter." Versión 0abc3b41, 2026-12-21. https://mimirwiki.com/es/wiki/solar-orbiter
+Mimirwiki. "Solar Orbiter." Versión 06486ea3, 2026-12-21. https://mimirwiki.com/es/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/solar-orbiter](https://mimirwiki.com/es/wiki/solar-orbiter)

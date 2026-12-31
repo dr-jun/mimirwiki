@@ -4,7 +4,7 @@ subtitle: "Missão da NASA com quatro pequenos satélites que produz imagens glo
 canonical_url: https://mimirwiki.com/pt/wiki/nasa-punch
 language: pt
 page_class: entity
-revision_sha256: b7942ed0f95cbc13a0fe692670d4bf75da66323e98875a27d34c3657e12993e9
+revision_sha256: 5e8348927006f3c73dc951f590a81aa2bdba287be563711ef79df186fcc8ac9a
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ Sim. O SwRI informa que os dados do PUNCH (mais de 2,5 milhões de quadros de c�
 
 ## Citar esta página
 
-Mimirwiki. "NASA PUNCH." Versão b7942ed0, 2026-12-19. https://mimirwiki.com/pt/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." Versão 5e834892, 2026-12-19. https://mimirwiki.com/pt/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/nasa-punch](https://mimirwiki.com/pt/wiki/nasa-punch)

@@ -4,7 +4,7 @@ subtitle: "欧空局与美国国家航空航天局合作的日球物理探测器
 canonical_url: https://mimirwiki.com/zh/wiki/solar-orbiter
 language: zh
 page_class: entity
-revision_sha256: 51ca60a381a3c53eec658b930d9b35432742e080775a68305893737a27f2ee6e
+revision_sha256: 8f61eb2c5cd52efb379e04294899f7c8d82ed56d6aa7ac5c5d2968f13cca4ac9
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "太阳轨道器." 版本 51ca60a3, 2026-12-21. https://mimirwiki.com/zh/wiki/solar-orbiter
+Mimirwiki. "太阳轨道器." 版本 8f61eb2c, 2026-12-21. https://mimirwiki.com/zh/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/solar-orbiter](https://mimirwiki.com/zh/wiki/solar-orbiter)

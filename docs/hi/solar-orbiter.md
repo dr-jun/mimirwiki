@@ -4,7 +4,7 @@ subtitle: "ESA/NASA का सौर-अंतरिक्ष भौतिकी
 canonical_url: https://mimirwiki.com/hi/wiki/solar-orbiter
 language: hi
 page_class: entity
-revision_sha256: 4e5ef6d6b4dce4e7ebb81b17fdfdea3fe46d9a79fcba66589c351e2e6449f3f2
+revision_sha256: cbecf776e61c89effa9125d6acff028a201c0ec19aed8dcc05c24462becd7863
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ ESA के सोलर ऑर्बिटर पोर्टल के अन�
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "सोलर ऑर्बिटर (Solar Orbiter)." संस्करण 4e5ef6d6, 2026-12-21. https://mimirwiki.com/hi/wiki/solar-orbiter
+Mimirwiki. "सोलर ऑर्बिटर (Solar Orbiter)." संस्करण cbecf776, 2026-12-21. https://mimirwiki.com/hi/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/solar-orbiter](https://mimirwiki.com/hi/wiki/solar-orbiter)

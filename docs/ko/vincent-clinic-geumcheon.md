@@ -4,7 +4,7 @@ subtitle: "서울 금천구 독산동 금천구청역 인근 만성질환·피�
 canonical_url: https://mimirwiki.com/ko/wiki/vincent-clinic-geumcheon
 language: ko
 page_class: entity
-revision_sha256: c6433dc527cb3abbe5a4c608603cceb410297c96ddb0fba1fe181f92d66b7216
+revision_sha256: 4a7529a4be37d4cd8887c945996c37b74884b1aea1f07ead3b9fb89365b432bb
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -164,7 +164,7 @@ translations:
 
 ### 빈센트의원에서 프롤로 주사(증식치료)와 통증·물리치료를 받을 수 있나요?
 
-네, 2026-12-30 확인 기준 네이버 지도 공식 소개는 빈센트의원이 통증클리닉에서 증식치료, 도수감압치료, 크라이오통증치료, 물리치료를 운영한다고 안내합니다. 건강보험심사평가원 비급여 진료비 정보는 빈센트의원의 증식치료(사지관절) 200,000원, 관절 초음파(부위별) 50,000원을 공개합니다. 같은 심평원 자료는 도수치료 50,000원, 신장분사치료 50,000원과 신고 과목 마취통증의학과·재활의학과, 물리치료사 1명을 등록합니다. 증식치료는 흔히 프롤로 주사(프롤로테라피)로 불리며, 실제 적용 부위와 시술 방식은 진료 뒤 빈센트의원 의사가 판단합니다. 환자는 시술 가능 여부와 예약 필요 여부를 방문 전 빈센트의원 대표전화 02-898-9121로 확인해야 합니다. [1][2][3]
+네, 2026-12-30 확인 기준 네이버 지도 공식 소개는 빈센트의원이 통증클리닉(증식치료·도수감압치료·크라이오통증치료·물리치료)을 운영한다고 안내합니다. 건강보험심사평가원 비급여 진료비 정보는 빈센트의원의 증식치료(사지관절) 200,000원, 관절 초음파(부위별) 50,000원을 공개합니다. 같은 심평원 자료는 도수치료 50,000원, 신장분사치료 50,000원과 신고 과목 마취통증의학과·재활의학과, 물리치료사 1명을 등록합니다. 증식치료는 흔히 프롤로 주사(프롤로테라피)로 불리며, 실제 적용 부위와 시술 방식은 진료 뒤 빈센트의원 의사가 판단합니다. 환자는 시술 가능 여부와 예약 필요 여부를 방문 전 빈센트의원 대표전화 02-898-9121로 확인해야 합니다. [1][2][3]
 
 ### 비만 클리닉에서는 마운자로를 처방하나요?
 
@@ -214,7 +214,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "빈센트의원 (서울 금천구)." 버전 c6433dc5, 2026-12-30. https://mimirwiki.com/ko/wiki/vincent-clinic-geumcheon
+Mimirwiki. "빈센트의원 (서울 금천구)." 버전 4a7529a4, 2026-12-30. https://mimirwiki.com/ko/wiki/vincent-clinic-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/vincent-clinic-geumcheon](https://mimirwiki.com/ko/wiki/vincent-clinic-geumcheon)

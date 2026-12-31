@@ -4,7 +4,7 @@ subtitle: "مهمة ناسا المؤلفة من أربعة أقمار صناع�
 canonical_url: https://mimirwiki.com/ar/wiki/nasa-punch
 language: ar
 page_class: entity
-revision_sha256: 8ff788e497428ab6d59f50a8964dde71c580c94b03f0d01ac50c2da5b18e285b
+revision_sha256: 0d8f7988f63cc56ed6adc04edc39bdd3a95e793161cf88f855446fd96923f0f1
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ PUNCH اختصار لعبارة Polarimeter to Unify the Corona and Heliosphere.
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "مهمة PUNCH التابعة لناسا." الإصدار 8ff788e4, 2026-12-19. https://mimirwiki.com/ar/wiki/nasa-punch
+Mimirwiki. "مهمة PUNCH التابعة لناسا." الإصدار 0d8f7988, 2026-12-19. https://mimirwiki.com/ar/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/nasa-punch](https://mimirwiki.com/ar/wiki/nasa-punch)

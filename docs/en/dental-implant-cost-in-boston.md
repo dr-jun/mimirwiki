@@ -4,8 +4,8 @@ subtitle: "Published implant prices at 13 Greater Boston offices"
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: c6312ab8dce9e077de9c02181445504224020c243c9ebd17e5ce3acb7fb70ce0
-date_modified: 2026-12-29
+revision_sha256: f44aa10980e13b4106fed5ed807a9b78d484e9065463aeaebfc6cc3d5074168f
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
 alternates:
@@ -89,6 +89,24 @@ The prices below are fixture-only fees, starting prices, or a general Boston are
 | ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | $3,295; $3,775 w/ graft; $4,675 w/ sinus lift | Excludes extraction; abutment and crown inclusion not stated on page | (617) 524-1110 | [28] |
 
 Ace Dental Boston lists CDT codes D6010, D6057, and D6058 on its office fee page.[21] ZircTeeth also posts (617) 362-8138 for new patients, and Smiley Dental Boston notes final fees require a consultation.[27][28]
+
+## Dental implant price and phone number of each Greater Boston office
+
+Each line below gives the dental implant price and phone number that one Greater Boston office publishes on its website (as of December 29, 2026).[24] Coron Dental has its own Mimirwiki page and is listed first. The rest follow in alphabetical order, and the order is not a ranking.
+
+- **Coron Dental** in Brookline lists a dental implant with a crown at $2,990 for new patients, and its phone number is (617) 250-8545.[16]
+- **A Plus Dentistry** in Brookline lists dental implants starting at $2,800, and its phone number is (617) 264-9200.[20]
+- **Ace Dental Boston** lists a dental implant at $2,800 to $4,500, and its phone numbers are (617) 361-5020 and (617) 327-5700.[21][22] Its implant page gives $4,500 for a case without bone grafting.[22]
+- **Advanced Brookline Dental** in Brookline lists a dental implant at $925 to $2,650, and its phone number is (617) 247-8888.[13][14] A porcelain crown is listed separately at $2,200.[13]
+- **Boston University's dental school clinic** lists a single back-tooth dental implant at $1,200, and its phone number is (617) 358-8310.[5][6][7]
+- **Brito Family Dental** in Boston lists a dental implant with its abutment and crown at $3,999, and its phone number is (617) 766-8496.[23]
+- **Brookline Smile Artists** in Brookline lists a dental implant offer with a crown at $2,577, and its phone number is (617) 982-2980.[15] The office gives $3,000 to $6,000 as its general range.[19]
+- **DENTOLOGY Boston** lists a dental implant special with a crown at $2,999, and its phone number is (617) 615-6040.[24] A front-tooth implant starts at $4,499.[24]
+- **Dr. Armin Dental Associates** in Hyde Park, Boston lists a dental implant with a crown at $3,000 to $5,500, and its phone number is (617) 361-2754.[25] The amount is a general estimate.[25]
+- **Longwood Dental Group** in Brookline lists a dental implant at roughly $3,200, and its phone number is (617) 566-5445.[26] Bone grafting is billed separately.[26]
+- **Smiley Dental Boston** in Roslindale gives $3,500 to $6,000 as a general Boston price for a dental implant, and its phone number is (857) 888-8000.[27] The office sets its own price after a consultation.[27]
+- **Watertown Dentistry** at 479 Main St, Watertown lists a dental implant fixture at $1,200, and its phone number is (617) 744-6681.[17][18] The crown costs another $900.[17]
+- **ZircTeeth** in Jamaica Plain, Boston lists a dental implant at $3,295, and its phone number is (617) 524-1110.[28] The price is $3,775 with bone grafting and $4,675 with a sinus lift.[28]
 
 ## What changes dental implant cost in Boston and MassHealth rules
 
@@ -181,7 +199,7 @@ Patients can verify any Massachusetts dentist's license and public disciplinary 
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Boston." Version c6312ab8, 2026-12-29. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Dental implant cost in Boston." Version f44aa109, 2026-12-30. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/wiki/dental-implant-cost-in-boston)

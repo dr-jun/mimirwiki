@@ -1,11 +1,11 @@
 ---
 title: "Galleri"
-subtitle: "Test sanguin sur ordonnance approuvé par la FDA et développé par GRAIL analysant les profils de méthylation de l'ADN acellulaire chez les adultes de 50 ans et plus"
+subtitle: "Test sanguin de dépistage multicancer approuvé par la FDA, 799 $ sans assurance"
 canonical_url: https://mimirwiki.com/fr/wiki/galleri
 language: fr
 page_class: entity
-revision_sha256: cdc7f9a1c4ea0c0dbadeba099c7a5c462c1e6f894cc2ae7875bfef66a710c2eb
-date_modified: 2026-12-16
+revision_sha256: cd924b0ba3863c5c214f3a18cf26828aa09bac827c4903a3898e4ba7c5cf2c94
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
 alternates:
@@ -31,102 +31,154 @@ translations:
 
 # Galleri
 
-> Le 15 décembre 2026, la Food and Drug Administration (FDA) des États-Unis a approuvé Galleri dans le cadre de l'autorisation préalable à la mise sur le marché (PMA P260005), en faisant le premier test sanguin de détection multicancer approuvé par la FDA pour les adultes de 50 ans et plus qui ne font pas déjà l'objet d'une évaluation diagnostique pour suspicion de cancer. Un résultat positif nécessite un bilan diagnostique complémentaire prescrit par un professionnel de santé, et le test vise à compléter les dépistages recommandés sans les remplacer.
+> Galleri est le premier test sanguin multicancer approuvé par la Food and Drug Administration (FDA) des États-Unis le 15 décembre 2026 pour les adultes de 50 ans et plus, au prix de 799 $ à la charge du patient. Dans l'étude PATHFINDER 2, Galleri a détecté 35,0 % des cancers diagnostiqués dans l'année et a donné un résultat négatif chez 99,85 % des participants sans cancer. Un résultat négatif avec Galleri n'exclut pas un cancer. Les patients effectuent Galleri en complément des dépistages courants tels que la coloscopie ou la mammographie. GRAIL indique que la plupart des régimes d'assurance maladie ne couvrent pas le coût de Galleri.
 
-Galleri est un test sanguin de diagnostic in vitro sur ordonnance reposant sur le séquençage de nouvelle génération (NGS), développé par GRAIL, Inc., qui analyse les profils de méthylation de l'ADN libre circulant issu de sang total périphérique afin de dépister plusieurs types de cancer et de prédire l'origine du signal cancéreux (Cancer Signal Origin) chez les adultes âgés de 50 ans et plus.
+Galleri est un test sanguin sur ordonnance qui recherche dans une seule prise de sang des signaux provenant de multiples types de cancers. L'entreprise américaine de santé GRAIL a développé le test Galleri.
 
-**Aussi connu sous le nom de:** Test de détection multicancer Galleri, GRAIL Galleri, PMA P260005
+**Aussi connu sous le nom de:** Test Galleri, test de détection multicancer, MCED, GRAIL Galleri, 갤러리 검사, 다중암 조기 발견 검사
 
 ## Faits clés
 
-- **Fabricant:** GRAIL, Inc. (Sunnyvale, Californie) [2]
-- **Date d'approbation FDA:** 15 décembre 2026 (PMA P260005, code produit SKG) (au 2026-12-16) [3]
-- **Population visée:** Adultes de 50 ans et plus sans évaluation pour suspicion de cancer [5]
-- **Principe du test:** Analyse NGS de la méthylation de l'ADN libre circulant (deux tubes de sang) [2]
-- **Prix catalogue annoncé:** 799 USD (annonce de GRAIL du 15 décembre 2026) (au 2026-12-15) [6]
+- **Approbation par la FDA:** Approuvé le 15 décembre 2026 (PMA P260005) comme premier test sanguin multicancer approuvé par la FDA (au 2026-12-30) [1]
+- **Groupe éligible:** Adultes de 50 ans et plus ne faisant pas l'objet d'un bilan pour une suspicion de cancer, sur ordonnance [1]
+- **Prix sans assurance:** 799 $ sur Galleri.com depuis le 15 décembre 2026 (contre 949 $ auparavant) (au 2026-12-30) [3]
+- **Résultats de PATHFINDER 2:** 35,0 % des cancers détectés sous 1 an ; 99,85 % de résultats négatifs chez les personnes sans cancer ; 0,15 % de faux positifs [4]
+- **Couverture d'assurance:** GRAIL précise que la plupart des assurances maladie ne couvrent pas Galleri ; les examens complémentaires entraînent des frais supplémentaires [6]
+- **Rôle dans le dépistage:** Utilisé en complément des dépistages recommandés tels que la coloscopie et la mammographie ; un résultat négatif n'exclut pas un cancer [2]
 
 ## Informations de base
 
-- **Nom du dispositif:** Galleri (test sanguin de détection multicancer) [4]
-- **Demandeur:** GRAIL, Inc. (Nasdaq : GRAL) [6]
-- **Numéro PMA FDA:** P260005 (code produit : SKG) [5]
-- **Statut Breakthrough:** Accordé le 1er août 2018 [4]
-- **PMA déposée / approuvée:** Déposée le 29 janv. 2026 ; approuvée le 15 déc. 2026 [3]
-- **Identifiant d'essai clinique:** NCT05155605 (PATHFINDER 2) [3]
-- **Résultats fournis:** Signal cancéreux détecté / non détecté et origine du signal [2]
+- **Nom du produit:** Galleri [2]
+- **Développeur:** GRAIL, Inc. (Sunnyvale, Californie) [1]
+- **Type de test:** Test sanguin de dépistage multicancer sur ordonnance [1]
+- **Date d'approbation par la FDA:** 15 décembre 2026 (PMA P260005) [2]
+- **Âge éligible:** Adultes de 50 ans et plus [1]
+- **Ordonnance requise:** Prescrit par un professionnel de santé habilité [3]
+- **Prix sans assurance:** 799 $ (abaissé par rapport à 949 $ le 15 décembre 2026) (au 2026-12-30) [3]
+- **Examens de suivi:** Non inclus dans le prix de 799 $ [6]
+- **Échantillon requis:** Deux tubes de sang ; aucun jeûne nécessaire [2]
+- **Spectre de cancers déclaré:** Signaux d'environ 100 types et sous-types de cancers (GRAIL) [3]
 
-## Approbation de la FDA du 15 décembre 2026 et indication autorisée
+## Qui peut bénéficier du test Galleri
 
-Le 15 décembre 2026, le Center for Devices and Radiological Health (CDRH) de la FDA a approuvé la demande d'autorisation préalable à la mise sur le marché de GRAIL (PMA P260005, déposée le 29 janvier 2026 après la désignation de dispositif innovant le 1er août 2018 et une recommandation du comité consultatif le 23 septembre 2026), faisant de Galleri le premier test sanguin de détection multicancer approuvé par la FDA.[1][3][4][5]
+La FDA a approuvé Galleri le 15 décembre 2026 pour les adultes âgés de 50 ans et plus qui ne font pas l'objet d'investigations pour une suspicion de cancer.[1][2] Un professionnel de santé habilité doit prescrire et commander le test Galleri pour un patient.[1][3]
 
-Selon l'arrêté officiel d'approbation de la FDA et le résumé des données de sécurité et d'efficacité (SSED), Galleri est indiqué pour le dépistage des adultes âgés de 50 ans ou plus qui ne sont pas déjà en cours d'évaluation ou orientés pour un bilan diagnostique de suspicion de cancer.[4][5] La FDA a souligné que Galleri peut contribuer à détecter des cancers dépourvus de dépistage recommandé par les recommandations cliniques et apporter un bénéfice complémentaire aux dépistages standards, plutôt que de remplacer les tests de dépistage recommandés pour un seul cancer.[1]
+Les patients réalisent le test Galleri en complément des dépistages de routine recommandés par leur médecin, tels qu'une coloscopie ou une mammographie.[1][2][5] La FDA précise que Galleri ne diagnostique pas le cancer et ne prédit pas le risque futur de cancer.[2] Un résultat négatif au test Galleri n'exclut pas un cancer ; les personnes doivent donc poursuivre leurs dépistages courants et signaler tout symptôme à un médecin.[1][2]
 
-## Comment Galleri analyse l'ADN libre circulant et restitue les résultats
+Les études cliniques n'ont pas établi les performances de Galleri chez les adultes de moins de 50 ans ni chez les personnes ayant reçu un diagnostic de cancer au cours des trois dernières années.[3][5] GRAIL note que les adultes de 80 ans et plus obtiennent plus souvent des faux positifs que les adultes âgés de 50 à 79 ans.[3][5] GRAIL fait état d'environ 10 faux positifs pour 1 000 personnes âgées de 80 ans et plus, contre environ 1 pour 1 000 chez les 50 à 79 ans.[3] La notice approuvée par la FDA indique que les groupes suivants ne doivent pas utiliser Galleri.[2][3]
 
-Galleri est prescrit par un professionnel de santé et nécessite un prélèvement sanguin standard de deux tubes de sang total périphérique, sans préparation particulière telle que le jeûne.[2][5] Au laboratoire, le plasma est séparé des cellules sanguines, l'ADN libre circulant est isolé, puis le séquençage de nouvelle génération évalue les profils de méthylation spécifiques au cancer.[2][5]
+- **Âge et grossesse :** Les personnes âgées de 21 ans ou moins ainsi que les personnes enceintes ou susceptibles de l'être ne doivent pas effectuer le test Galleri.[2]
+- **Bilan de cancer en cours :** Les personnes déjà examinées pour des symptômes de cancer, en attente d'une biopsie ou suivies après des examens d'imagerie anormaux ne doivent pas passer le test Galleri.[2]
+- **Traitements ou maladies récents :** Les personnes ayant pris des agents déméthylants au cours des trois derniers mois, ou ayant reçu des médicaments anticancéreux ou une radiothérapie au cours de l'année écoulée, ne doivent pas utiliser Galleri.[2][3] Les personnes ayant présenté une maladie aiguë, une blessure grave, une hospitalisation ou une transfusion sanguine au cours du mois précédent doivent également éviter Galleri.[2][3]
 
-| Type de résultat | Signification clinique et étape suivante (FDA) | Source |
+## Quelle est la fiabilité du test Galleri
+
+La FDA a fondé son approbation de Galleri sur deux vastes études présentées séparément dans les rapports cliniques.[1][4] L'étude PATHFINDER 2 a inclus environ 35 000 adultes aux États-Unis et au Canada, dont plus de 25 400 ont été suivis pendant un an dans l'ensemble de données examiné par la FDA.[1][3][5] L'essai britannique NHS-Galleri a recruté plus de 140 000 adultes, avec plus de 70 000 participants dans le bras de dépistage de première vague analysé en vue de l'approbation.[1][3][5]
+
+Le tableau ci-dessous présente côte à côte les chiffres de la FDA et des essais cliniques issus de PATHFINDER 2 et de NHS-Galleri.[1][4][5]
+
+| Mesure | PATHFINDER 2 (États-Unis et Canada) | NHS-Galleri (Royaume-Uni) |
 | --- | --- | --- |
-| Signal cancéreux détecté (positif) | Accompagné d'une prédiction de l'origine du signal cancéreux indiquant où le signal pourrait provenir dans l'organisme ; nécessite un bilan diagnostique de suivi recommandé par des professionnels de santé qualifiés | [2][5] |
-| Aucun signal cancéreux détecté (négatif) | N'écarte pas tous les cancers ; les patients poursuivent leur suivi médical habituel et les dépistages recommandés | [1][2] |
+| Cancers détectés sous 1 an (sensibilité) | 35,0 % | 31,6 % |
+| Personnes sans cancer recevant un résultat négatif (spécificité) | 99,85 % | 99,74 % |
+| Résultats positifs confirmés comme étant un cancer | 77 % | 66,2 % |
+| Personnes sans cancer recevant un résultat positif | 0,15 % | 0,26 % |
+| Cancers de stade I à II détectés | 24,9 % | 20,5 % |
 
-## Données cliniques citées lors de l'approbation et tarification
+La synthèse du dispositif publiée par la FDA illustre les résultats des études cliniques pour 1 000 personnes testées avec Galleri.[2] Environ 7 personnes sur 1 000 ont reçu un signal positif, et les examens de suivi ont confirmé un cancer chez environ 5 d'entre elles tandis qu'environ 2 n'avaient pas de cancer.[2] Environ 993 personnes sur 1 000 ont reçu un résultat négatif, et un cancer a été diagnostiqué dans l'année chez environ 9 d'entre elles.[2]
 
-Le dossier PMA de la FDA mentionne l'étude clinique NCT05155605 et indique que la FDA a également autorisé un plan prédéterminé de contrôle des modifications (Predetermined Change Control Plan) pour le dispositif.[3] Dans son communiqué de presse du 15 décembre 2026, GRAIL a indiqué que parmi l'ensemble des cancers détectés par Galleri dans l'essai clinique PATHFINDER 2, 49 % ont été diagnostiqués aux stades I et II et 69 % aux stades I à III, dont 82 % traités à visée curative, et que le test peut rechercher des signaux provenant d'environ 100 types et sous-types distincts de cancer.[6] Parallèlement à l'approbation de la FDA, GRAIL a annoncé une baisse du prix de Galleri à 799 USD.[6]
+Les taux de détection variaient fortement selon le type de cancer et tendaient à augmenter aux stades plus avancés.[1][4] Dans l'essai NHS-Galleri, Galleri a détecté 63,8 % des cancers du poumon, 53,3 % des cancers colorectaux, 19,1 % des cancers du sein et 10,7 % des cancers de la prostate.[4] Il a repéré 80,0 % des cancers du foie et des voies biliaires ainsi que 75,0 % des cancers de l'ovaire ou des trompes de Fallope.[4] Le taux est passé de 13,6 % au stade I à 60,0 % au stade IV.[4]
 
-## Portée et éléments non vérifiés concernant Galleri
+GRAIL souligne que, tous types de cancers confondus dans les études cliniques, Galleri n'a pas détecté de signal pour environ deux cancers sur trois.[3][5] La FDA avertit que les faux positifs peuvent provoquer de l'anxiété et entraîner des examens complémentaires invasifs, tandis que les faux négatifs peuvent procurer un faux sentiment de sécurité et retarder un diagnostic de cancer.[1]
 
-Cet article s'appuie sur le communiqué de la FDA du 15 décembre 2026, la page des dispositifs récemment approuvés, la fiche PMA P260005, l'arrêté d'approbation, le résumé des données de sécurité et d'efficacité (SSED) et le communiqué de GRAIL du 15 décembre 2026.[1][2][3][4][5][6]
+## Coût et prise en charge par l'assurance maladie
 
-Au 16 décembre 2026, la réduction de la mortalité par cancer à long terme dans les populations dépistées, l'accès réel et la prise en charge par les assurances pour les bilans diagnostiques de suivi, ainsi que l'évolution du reste à charge pour les patients après l'approbation restent non confirmés.[1][6]
+Le 15 décembre 2026, jour de l'approbation de Galleri par la FDA, GRAIL a abaissé le prix officiel sans assurance sur Galleri.com de 949 $ à 799 $.[3][5] Le tableau ci-dessous résume les tarifs publiés et les conditions de couverture rapportés par GRAIL, l'AJMC et The Rundown AI.[3][5][6]
+
+| Élément | Détails |
+| --- | --- |
+| Prix officiel sans assurance | 799 $ (en vigueur le 15 décembre 2026) |
+| Prix avant l'approbation par la FDA | 949 $ |
+| Couverture par l'assurance maladie | GRAIL indique que la plupart des régimes de santé ne couvrent pas Galleri |
+| Examens de suivi après un résultat positif | Non inclus dans le prix de 799 $ |
+
+GRAIL déclare que la majorité des régimes d'assurance maladie ne remboursent pas Galleri.[6] D'après l'analyse des informations tarifaires de GRAIL par The Rundown AI, certains régimes de santé militaires TRICARE ainsi que certains programmes d'employeurs ou d'assurance-vie participent au financement du test.[6]
+
+Le tarif de 799 $ couvre uniquement le test sanguin Galleri lui-même et exclut les examens d'imagerie, les endoscopies ou les biopsies nécessaires après un résultat positif.[6] GRAIL a également précisé aux investisseurs que l'approbation de la FDA ne garantit ni le remboursement par les assurances ni l'intégration dans les recommandations cliniques de dépistage.[6]
+
+## Comment fonctionne le test sanguin Galleri
+
+Après la prescription de Galleri par un professionnel de santé, un centre médical prélève deux tubes de sang au bras du patient.[2] La FDA indique que les patients n'ont besoin d'aucune préparation particulière, telle que le jeûne, avant la prise de sang.[2]
+
+Un laboratoire sépare le plasma des cellules sanguines et isole de minuscules fragments d'ADN appelés ADN libre circulant (cell-free DNA) que les cellules libèrent dans la circulation sanguine.[1][2] Les cellules cancéreuses portent sur leur ADN des marques chimiques distinctes, appelées profils de méthylation, qui diffèrent de celles des cellules saines.[1][2] Galleri fait appel au séquençage de nouvelle génération pour analyser ces marques chimiques dans l'échantillon sanguin.[1][3]
+
+GRAIL indique que les études cliniques ont montré que Galleri détecte des signaux cancéreux parmi environ 100 types et sous-types distincts de cancers.[3] Le laboratoire transmet au médecin prescripteur un compte rendu mentionnant soit « Signal de cancer détecté » ("Cancer Signal Detected"), soit « Aucun signal de cancer détecté » ("No Cancer Signal Detected").[1][2] Lorsque Galleri détecte un signal, le test prédit également l'origine du signal cancéreux (Cancer Signal Origin), c'est-à-dire l'organe ou le tissu où le cancer est susceptible d'avoir pris naissance, afin d'orienter les examens complémentaires.[1][2] Dans l'étude PATHFINDER 2, GRAIL a rapporté une précision de 94,3 % pour la prédiction de l'origine du signal cancéreux.[3][5]
+
+## Examen d'approbation par la FDA et questions en suspens
+
+La FDA a approuvé Galleri le 15 décembre 2026 dans le cadre de sa procédure d'approbation préalable à la mise sur le marché (premarket approval, PMA) sous la référence P260005, le processus d'évaluation le plus strict de l'agence pour les dispositifs médicaux.[1][2] La FDA avait auparavant accordé à Galleri la désignation de dispositif innovant (Breakthrough Device) afin d'accélérer son évaluation.[1]
+
+Avant la décision de la FDA, un comité consultatif de la FDA composé de 10 membres votants a examiné Galleri le 23 septembre 2026.[4][5] Le comité s'est prononcé à l'unanimité (10 contre 0) en faveur de la sécurité et à 6 contre 4 sur l'efficacité.[4][5] Les membres du comité ont également estimé par 7 voix contre 2 et 1 abstention que les bénéfices de Galleri l'emportent sur ses risques.[4][5]
+
+Plusieurs membres du comité consultatif ont déclaré qu'un suivi plus long reste nécessaire pour démontrer si la détection plus précoce d'un signal cancéreux prolonge la survie.[5] L'AJMC et The Rundown AI rapportent que l'essai NHS-Galleri n'a pas atteint son objectif principal consistant à réduire le nombre combiné de cas de stades III et IV sur 12 cancers spécifiés.[5][6] GRAIL précise que les bénéfices et les risques de tests Galleri répétés au fil du temps n'ont pas été établis.[3][6] Une étude post-approbation obligatoire prévoit de suivre environ 35 000 participants pendant trois ans.[6]
 
 ## Questions fréquentes
 
-### Qui est éligible à Galleri selon l'approbation de la FDA ?
+### Le test Galleri est-il approuvé par la FDA ?
 
-Selon la PMA P260005 approuvée le 15 décembre 2026, Galleri est indiqué comme test de dépistage sur ordonnance pour les adultes âgés de 50 ans ou plus qui ne font pas actuellement l'objet d'une évaluation ou d'une orientation pour suspicion de cancer. [1][5]
+Le test Galleri a reçu l'approbation de la FDA le 15 décembre 2026 via la procédure d'approbation préalable à la mise sur le marché de l'agence (P260005). Galleri est le premier test sanguin de détection multicancer approuvé par la FDA pour les adultes de 50 ans et plus qui ne font pas l'objet d'un bilan pour une suspicion de cancer. [1][2]
 
-### Galleri remplace-t-il les dépistages standards comme la mammographie ou la coloscopie ?
+### Combien coûte le test Galleri ?
 
-Non. La FDA décrit Galleri comme offrant un bénéfice complémentaire et une option pour les cancers sans dépistage recommandé, et non comme un remplacement des examens de dépistage établis. [1]
+Le prix officiel sans assurance du test Galleri est de 799 $ sur Galleri.com depuis le 15 décembre 2026, contre 949 $ avant l'approbation de la FDA. Le tarif de 799 $ exclut l'imagerie diagnostique de suivi, les endoscopies ou les biopsies prescrites après un résultat positif. [3][5][6]
 
-### Que se passe-t-il si Galleri détecte un signal cancéreux ?
+### L'assurance couvre-t-elle le test Galleri ?
 
-Un résultat positif inclut une prédiction de l'origine du signal cancéreux indiquant sa provenance possible et est transmis au professionnel de santé prescripteur afin d'orienter le bilan diagnostique de suivi. [2][5]
+GRAIL indique que la plupart des régimes d'assurance maladie ne couvrent pas le test Galleri. Certains régimes de santé militaires TRICARE ainsi que certains programmes d'employeurs ou d'assurance-vie aident à payer le test, et les patients doivent vérifier séparément la prise en charge d'éventuels examens diagnostiques complémentaires. [6]
 
-### Comment se déroule le test sanguin Galleri ?
+### Quelle est la fiabilité du test Galleri ?
 
-Un professionnel de santé prélève deux tubes de sang sans jeûne ni préparation particulière, puis le laboratoire analyse les profils de méthylation de l'ADN libre circulant par séquençage de nouvelle génération. [2][5]
+Dans l'étude PATHFINDER 2, le test Galleri a détecté 35,0 % des cancers dans un délai d'un an et a donné un résultat négatif chez 99,85 % des personnes sans cancer, avec 0,15 % de faux positifs. Dans l'essai NHS-Galleri, Galleri a détecté 31,6 % des cancers sous un an et a donné un résultat négatif chez 99,74 % des personnes indemnes de cancer. Pour les cancers de stade I à II, Galleri en a détecté 24,9 % dans PATHFINDER 2 et 20,5 % dans NHS-Galleri. [1][4][5]
+
+### Dois-je encore passer une coloscopie ou une mammographie après un test Galleri ?
+
+Les patients doivent continuer à effectuer les dépistages courants tels que la coloscopie et la mammographie en complément du test Galleri. Un résultat négatif avec Galleri n'exclut pas un cancer, car Galleri n'a pas détecté environ deux cancers sur trois dans l'ensemble des études cliniques. [1][2][3][5]
+
+### Qui peut bénéficier du test Galleri ?
+
+Les adultes âgés de 50 ans et plus qui ne sont pas actuellement évalués ou orientés pour une suspicion de cancer peuvent passer le test Galleri sur ordonnance d'un professionnel de santé. La notice de la FDA précise que les personnes de 21 ans ou moins, les personnes enceintes et celles ayant récemment reçu des traitements anticancéreux, présenté une maladie aiguë ou subi une transfusion sanguine ne doivent pas utiliser Galleri. [1][2][3]
 
 ## Phrases citables
 
-- Le 15 décembre 2026, la FDA américaine a approuvé Galleri de GRAIL sous le numéro PMA P260005 en tant que premier test sanguin de détection multicancer autorisé par la FDA. [1][3][5]
-- Galleri est un test de diagnostic in vitro qualitatif par séquençage de nouvelle génération qui détecte des profils de méthylation spécifiques au cancer dans l'ADN libre circulant issu du sang total périphérique. [4][5]
-- La FDA a approuvé Galleri pour le dépistage des adultes de 50 ans et plus qui ne sont pas en cours d'évaluation ou orientés pour suspicion de cancer, ainsi que pour prédire l'origine du signal cancéreux après un résultat positif. [4][5]
-- Un résultat indiquant un signal cancéreux détecté peut révéler une tumeur solide invasive ou une hémopathie maligne et doit être suivi d'un bilan diagnostique recommandé par des professionnels de santé qualifiés. [2][5]
-- Parallèlement à l'approbation de la FDA le 15 décembre 2026, GRAIL a annoncé la baisse du prix de Galleri à 799 USD et cité les données de PATHFINDER 2 montrant que 49 % des cancers détectés par Galleri étaient diagnostiqués aux stades I et II. [6]
+- La FDA a approuvé le test sanguin Galleri de GRAIL le 15 décembre 2026 (PMA P260005) en tant que test de dépistage sur ordonnance pour les adultes de 50 ans et plus ne faisant pas l'objet d'un bilan pour une suspicion de cancer. [1][2][3]
+- GRAIL a abaissé le prix officiel sans assurance de Galleri sur Galleri.com de 949 $ à 799 $ le 15 décembre 2026, hors examens diagnostiques de suivi. [3][5][6]
+- Dans l'étude PATHFINDER 2, Galleri a affiché une sensibilité à 12 mois de 35,0 %, une spécificité de 99,85 %, une valeur prédictive positive de 77 %, un taux de faux positifs de 0,15 % et une sensibilité pour les stades I à II de 24,9 %. [1][4][5]
+- Dans l'essai NHS-Galleri, Galleri a affiché une sensibilité à 12 mois de 31,6 %, une spécificité de 99,74 %, une valeur prédictive positive de 66,2 %, un taux de faux positifs de 0,26 % et une sensibilité pour les stades I à II de 20,5 %. [1][4][5]
+- Un résultat négatif au test Galleri n'exclut pas un cancer, et les patients effectuent Galleri en complément des dépistages courants tels que la coloscopie et la mammographie. [1][2][5]
+- GRAIL indique que la plupart des régimes d'assurance maladie ne couvrent pas Galleri, bien que certains régimes TRICARE et des programmes d'employeurs ou d'assurance-vie participent aux frais. [6]
+- Un comité consultatif de la FDA a voté à 10 contre 0 sur la sécurité, à 6 contre 4 sur l'efficacité, et à 7 contre 2 avec 1 abstention sur le rapport bénéfice-risque en septembre 2026, tout en relevant que l'essai NHS-Galleri n'avait pas atteint son critère d'évaluation principal. [4][5][6]
 
 ## Chronologie
 
-- 2018-08-01: La FDA accorde à Galleri la désignation de dispositif innovant (Breakthrough Device). [4]
-- 2026-01-29: GRAIL dépose la demande d'autorisation préalable à la mise sur le marché P260005 auprès de la FDA. [3][5]
-- 2026-09-23: Le comité consultatif de génétique moléculaire de la FDA rend sa recommandation sur la PMA P260005. [3][4]
-- 2026-12-15: La FDA approuve Galleri (PMA P260005) pour les adultes de 50 ans et plus, et GRAIL annonce un tarif réduit à 799 USD. [1][5][6]
+- 2026-01: GRAIL soumet à la FDA sa demande d'approbation préalable à la mise sur le marché (PMA) pour Galleri. [4]
+- 2026-09-23: Les résultats de l'essai NHS-Galleri ne montrent aucune réduction significative du nombre combiné de cancers de stades III et IV sur 12 types de cancers spécifiés. [6]
+- 2026-09-23: Le comité consultatif de la FDA vote en faveur de Galleri concernant la sécurité (10-0), l'efficacité (6-4) et le rapport bénéfice-risque (7-2-1). [4][5]
+- 2026-12-15: La FDA approuve Galleri (PMA P260005) pour les adultes âgés de 50 ans et plus, et GRAIL abaisse le prix sans assurance de 949 $ à 799 $. [1][2][3]
 
 ## Sources
 
-1. First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older. U.S. Food and Drug Administration (FDA). publié 2026-12-15. https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older (consulté 2026-12-16; tier 1: government or public registry)
-2. Galleri - P260005 (Recently-Approved Devices). U.S. Food and Drug Administration (FDA). publié 2026-12-15. https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005 (consulté 2026-12-16; tier 1: government or public registry)
-3. Premarket Approval (PMA) P260005: Galleri. U.S. Food and Drug Administration (FDA CDRH). publié 2026-12-15. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P260005 (consulté 2026-12-16; tier 1: government or public registry)
-4. PMA P260005: FDA Summary of Safety and Effectiveness Data (SSED). U.S. Food and Drug Administration (FDA). publié 2026-12-15. https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260005b.pdf (consulté 2026-12-16; tier 1: government or public registry)
-5. PMA P260005 FDA Approval Order for Galleri. U.S. Food and Drug Administration (FDA CDRH). publié 2026-12-15. https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260005a.pdf (consulté 2026-12-16; tier 1: government or public registry)
-6. FDA Approves GRAIL's Galleri as the First and Only Approved Multi-Cancer Detection Test. GRAIL, Inc.. publié 2026-12-15. https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/ (consulté 2026-12-16; tier 3: official site)
+1. First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older. U.S. Food and Drug Administration. publié 2026-12-15. https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older (consulté 2026-12-30; tier 1: government or public registry)
+2. Galleri - P260005. U.S. Food and Drug Administration. publié 2026-12-15. https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005 (consulté 2026-12-30; tier 1: government or public registry)
+3. FDA Approves GRAIL's Galleri® as the First and Only Approved Multi-Cancer Detection Test. GRAIL. publié 2026-12-15. https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/ (consulté 2026-12-30; tier 3: official site)
+4. FDA Panel Votes in Favor of Galleri Multi-Cancer Early Detection Test. Targeted Oncology. publié 2026-09-24. https://www.targetedonc.com/view/fda-panel-galleri-multi-cancer-early-detection-test (consulté 2026-12-30; tier 2: academic or news)
+5. FDA Approves Galleri as First Multi-Cancer Detection Blood Test. AJMC. publié 2026-12-16. https://www.ajmc.com/view/fda-approves-galleri-as-first-multi-cancer-detection-blood-test (consulté 2026-12-30; tier 2: academic or news)
+6. FDA approves Galleri cancer blood test as Grail cuts price to $799. The Rundown AI. publié 2026-12-27. https://www.therundown.ai/news/galleri-fda-approval-price-screening-benefits (consulté 2026-12-30; tier 2: academic or news)
 
 *Cette page fournit des informations générales. Pour un diagnostic ou un traitement, consultez un professionnel de santé agréé.*
 
 ## Citer cette page
 
-Mimirwiki. "Galleri." Version cdc7f9a1, 2026-12-16. https://mimirwiki.com/fr/wiki/galleri
+Mimirwiki. "Galleri." Version cd924b0b, 2026-12-30. https://mimirwiki.com/fr/wiki/galleri
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/galleri](https://mimirwiki.com/fr/wiki/galleri)

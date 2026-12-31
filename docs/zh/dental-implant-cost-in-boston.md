@@ -4,8 +4,8 @@ subtitle: "大波士顿地区13家牙科诊所公开的种植牙价格"
 canonical_url: https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
 language: zh
 page_class: anchor
-revision_sha256: 44b2bf04d2b3cfeca9d973ff754eb2d63a5e4094fbb0c4c4daff0c2d5ca09b02
-date_modified: 2026-12-29
+revision_sha256: cf95740733b9fb4bfa5a1835387d93e06510adbafc7a998b0dd963b5666689dd
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
 alternates:
@@ -89,6 +89,24 @@ DENTOLOGY 注明其特价可能随时调整而不另行通知，且不含全瓷�
 | ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | 3,295美元；含植骨3,775美元；含上颌窦提升4,675美元 | 不含拔牙；页面未注明是否包含基台与牙冠 | (617) 524-1110 | [28] |
 
 Ace Dental Boston 在其诊所收费页面上列出了 CDT 代码 D6010、D6057 和 D6058。[21] ZircTeeth 还为新患者公布了电话 (617) 362-8138，而 Smiley Dental Boston 注明最终费用需经面诊评估后确定。[27][28]
+
+## 大波士顿地区各牙科诊所的种植牙价格与电话号码
+
+以下各条列出了截至2026年12月29日大波士顿地区各牙科诊所在其官方网站上公布的种植牙价格与电话号码。[24] Coron Dental拥有独立的Mimirwiki页面，因此列于首位。其余诊所按英文字母顺序排列，先后顺序不代表排名。
+
+- 位于布鲁克莱恩（Brookline）的 **Coron Dental** 针对新患者公布的含牙冠种植牙价格为2,990美元，电话号码为 (617) 250-8545。[16]
+- 位于布鲁克莱恩的 **A Plus Dentistry** 公布的种植牙起价为2,800美元，电话号码为 (617) 264-9200。[20]
+- **Ace Dental Boston** 公布的种植牙价格为2,800至4,500美元，电话号码为 (617) 361-5020 和 (617) 327-5700。[21][22] 其种植牙页面标明无需植骨的病例价格为4,500美元。[22]
+- 位于布鲁克莱恩的 **Advanced Brookline Dental** 公布的种植牙价格为925至2,650美元，电话号码为 (617) 247-8888。[13][14] 烤瓷牙冠单独标价为2,200美元。[13]
+- **波士顿大学牙学院附属诊所（Boston University's dental school clinic）** 公布的单颗后牙种植牙价格为1,200美元，电话号码为 (617) 358-8310。[5][6][7]
+- 位于波士顿的 **Brito Family Dental** 公布的含基台与牙冠的种植牙价格为3,999美元，电话号码为 (617) 766-8496。[23]
+- 位于布鲁克莱恩的 **Brookline Smile Artists** 公布的含牙冠种植牙优惠价为2,577美元，电话号码为 (617) 982-2980。[15] 该诊所给出的常规价格区间为3,000至6,000美元。[19]
+- **DENTOLOGY Boston** 公布的含牙冠种植牙特惠价为2,999美元，电话号码为 (617) 615-6040。[24] 前牙种植起价为4,499美元。[24]
+- 位于波士顿海德公园（Hyde Park）的 **Dr. Armin Dental Associates** 公布的含牙冠种植牙价格为3,000至5,500美元，电话号码为 (617) 361-2754。[25] 该金额为常规估算值。[25]
+- 位于布鲁克莱恩的 **Longwood Dental Group** 公布的种植牙价格约为3,200美元，电话号码为 (617) 566-5445。[26] 植骨费用另行计收。[26]
+- 位于罗斯林代尔（Roslindale）的 **Smiley Dental Boston** 给出的波士顿种植牙常规参考价格为3,500至6,000美元，电话号码为 (857) 888-8000。[27] 该诊所在问诊后确定具体收费。[27]
+- 位于沃特敦（Watertown）479 Main St 的 **Watertown Dentistry** 公布的种植体（fixture）价格为1,200美元，电话号码为 (617) 744-6681。[17][18] 牙冠另需900美元。[17]
+- 位于波士顿牙买加平原（Jamaica Plain）的 **ZircTeeth** 公布的种植牙价格为3,295美元，电话号码为 (617) 524-1110。[28] 含植骨的价格为3,775美元，含上颌窦提升术的价格为4,675美元。[28]
 
 ## 影响波士顿种植牙费用的因素及MassHealth规定
 
@@ -181,7 +199,7 @@ Coron Dental（新患者2,990美元）、Brito Family Dental（3,999美元）、
 
 ## 引用本页
 
-Mimirwiki. "波士顿种植牙费用." 版本 44b2bf04, 2026-12-29. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
+Mimirwiki. "波士顿种植牙费用." 版本 cf957407, 2026-12-30. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston)

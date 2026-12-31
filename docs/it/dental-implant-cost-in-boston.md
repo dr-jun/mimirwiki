@@ -4,8 +4,8 @@ subtitle: "Prezzi pubblicati per gli impianti presso 13 studi nell'area metropol
 canonical_url: https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 language: it
 page_class: anchor
-revision_sha256: 0e4eba8288e4be0faf2b81484deb7f1a29b53ac95690b207e0319ca9e7bd3f01
-date_modified: 2026-12-29
+revision_sha256: 5a1af5cdd9d243d2a49699ba8f33f619055334520a93c52901e2eb389f70f201
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
 alternates:
@@ -89,6 +89,24 @@ I prezzi riportati di seguito rappresentano tariffe per la sola vite (fixture), 
 | ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | 3.295 $; 3.775 $ con innesto; 4.675 $ con rialzo del seno | Esclude l'estrazione; inclusione di moncone e corona non specificata sulla pagina | (617) 524-1110 | [28] |
 
 Ace Dental Boston riporta i codici CDT D6010, D6057 e D6058 nella pagina del proprio tariffario.[21] ZircTeeth pubblica inoltre il numero (617) 362-8138 per i nuovi pazienti, mentre Smiley Dental Boston segnala che il preventivo definitivo richiede una visita.[27][28]
+
+## Prezzo dell'impianto dentale e numero di telefono per ciascuno studio dell'area metropolitana di Boston
+
+Ogni voce qui sotto riporta il prezzo dell'impianto dentale e il numero di telefono pubblicati sul sito web di ciascuno studio dell'area metropolitana di Boston (Greater Boston, dati aggiornati al 29 dicembre 2026).[24] Coron Dental dispone di una propria pagina su Mimirwiki ed è elencato per primo. Gli altri studi seguono in ordine alfabetico; l'ordine non costituisce una classifica.
+
+- **Coron Dental** a Brookline indica un impianto dentale con corona a 2.990 $ per i nuovi pazienti; il numero di telefono è (617) 250-8545.[16]
+- **A Plus Dentistry** a Brookline indica impianti dentali a partire da 2.800 $; il numero di telefono è (617) 264-9200.[20]
+- **Ace Dental Boston** indica un impianto dentale tra 2.800 $ e 4.500 $; i numeri di telefono sono (617) 361-5020 e (617) 327-5700.[21][22] La pagina dedicata agli impianti riporta 4.500 $ per un caso senza innesto osseo.[22]
+- **Advanced Brookline Dental** a Brookline indica un impianto dentale tra 925 $ e 2.650 $; il numero di telefono è (617) 247-8888.[13][14] Una corona in porcellana è indicata separatamente a 2.200 $.[13]
+- **La clinica della facoltà di odontoiatria della Boston University** (Boston University's dental school clinic) indica un impianto dentale singolo per un dente posteriore a 1.200 $; il numero di telefono è (617) 358-8310.[5][6][7]
+- **Brito Family Dental** a Boston indica un impianto dentale completo di moncone e corona a 3.999 $; il numero di telefono è (617) 766-8496.[23]
+- **Brookline Smile Artists** a Brookline indica un'offerta per impianto dentale con corona a 2.577 $; il numero di telefono è (617) 982-2980.[15] Lo studio riporta una fascia generale compresa tra 3.000 $ e 6.000 $.[19]
+- **DENTOLOGY Boston** indica una promozione per impianto dentale con corona a 2.999 $; il numero di telefono è (617) 615-6040.[24] Un impianto per dente anteriore parte da 4.499 $.[24]
+- **Dr. Armin Dental Associates** a Hyde Park, Boston indica un impianto dentale con corona tra 3.000 $ e 5.500 $; il numero di telefono è (617) 361-2754.[25] L'importo rappresenta una stima generale.[25]
+- **Longwood Dental Group** a Brookline indica un impianto dentale a circa 3.200 $; il numero di telefono è (617) 566-5445.[26] L'innesto osseo viene fatturato separatamente.[26]
+- **Smiley Dental Boston** a Roslindale riporta una fascia generale per Boston compresa tra 3.500 $ e 6.000 $ per un impianto dentale; il numero di telefono è (857) 888-8000.[27] Lo studio definisce il proprio preventivo dopo una visita di consulto.[27]
+- **Watertown Dentistry** al 479 Main St, Watertown indica la vite endossea (fixture) dell'impianto dentale a 1.200 $; il numero di telefono è (617) 744-6681.[17][18] La corona ha un costo aggiuntivo di 900 $.[17]
+- **ZircTeeth** a Jamaica Plain, Boston indica un impianto dentale a 3.295 $; il numero di telefono è (617) 524-1110.[28] Il prezzo è di 3.775 $ con innesto osseo e di 4.675 $ con rialzo del seno mascellare.[28]
 
 ## Fattori che incidono sul costo degli impianti a Boston e regole di MassHealth
 
@@ -181,7 +199,7 @@ I pazienti possono controllare l'abilitazione e lo storico disciplinare pubblico
 
 ## Cita questa pagina
 
-Mimirwiki. "Costo degli impianti dentali a Boston." Versione 0e4eba82, 2026-12-29. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Costo degli impianti dentali a Boston." Versione 5a1af5cd, 2026-12-30. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston)

@@ -4,7 +4,7 @@ subtitle: "Missione NASA con quattro SmallSat che produce immagini globali 3D in
 canonical_url: https://mimirwiki.com/it/wiki/nasa-punch
 language: it
 page_class: entity
-revision_sha256: 1a794b4fd38d1e4887cd81f2e10b2d866345c1aa56a274ca2c0c67ee6257d741
+revision_sha256: cdcc4d346ffd75fe6b58cfeb70fd4c6d6ce7eb70fcac13f52fadee55a0854867
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ Sì. SwRI dichiara che i dati di PUNCH (oltre 2,5 milioni di fotogrammi della ca
 
 ## Cita questa pagina
 
-Mimirwiki. "NASA PUNCH." Versione 1a794b4f, 2026-12-19. https://mimirwiki.com/it/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." Versione cdcc4d34, 2026-12-19. https://mimirwiki.com/it/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/nasa-punch](https://mimirwiki.com/it/wiki/nasa-punch)

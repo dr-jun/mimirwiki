@@ -4,7 +4,7 @@ subtitle: "Sonda de heliofísica da ESA e da NASA que capta imagens de perto e d
 canonical_url: https://mimirwiki.com/pt/wiki/solar-orbiter
 language: pt
 page_class: entity
-revision_sha256: 0bd06ceb4d2c841b986bd956ee6239ed353dd500df92dcdda2922c991e4716dd
+revision_sha256: 8fb73151e4e84b2054044c58fe976127ca859ebe6254f7865eac2cef5323d275
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ Com dados de SWA-PAS, EAS, HIS e MAG do final de 2022, mostrou que o vento lento
 
 ## Citar esta página
 
-Mimirwiki. "Solar Orbiter." Versão 0bd06ceb, 2026-12-21. https://mimirwiki.com/pt/wiki/solar-orbiter
+Mimirwiki. "Solar Orbiter." Versão 8fb73151, 2026-12-21. https://mimirwiki.com/pt/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/solar-orbiter](https://mimirwiki.com/pt/wiki/solar-orbiter)

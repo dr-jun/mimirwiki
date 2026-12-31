@@ -4,7 +4,7 @@ subtitle: "Four-smallsat NASA mission producing global 3D polarized-light images
 canonical_url: https://mimirwiki.com/wiki/nasa-punch
 language: en
 page_class: entity
-revision_sha256: a6d5292f4f7f427ae1e8678a1fdbcf6a1d343518a94943f51e4291a9a69dad6a
+revision_sha256: ef9be0f50e42f7940b8c4927116845099d521d37df54aa5e1a219e3ac401dddb
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ Yes. SwRI states PUNCH data (over 2.5 million camera frames and 200+ product typ
 
 ## Cite this page
 
-Mimirwiki. "NASA PUNCH." Version a6d5292f, 2026-12-19. https://mimirwiki.com/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." Version ef9be0f5, 2026-12-19. https://mimirwiki.com/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/nasa-punch](https://mimirwiki.com/wiki/nasa-punch)

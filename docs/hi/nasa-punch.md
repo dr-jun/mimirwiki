@@ -4,7 +4,7 @@ subtitle: "सूर्य के कोरोना (corona) और सौर �
 canonical_url: https://mimirwiki.com/hi/wiki/nasa-punch
 language: hi
 page_class: entity
-revision_sha256: 79fe49fd87215ca61fe11cee6df08432a76d1227a2b1e553b416777fc90058ce
+revision_sha256: d47d0d6db4cbd9a981fded0899bd24ed6ec9141bddf27b58d7a148f3f10a6dfb
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ PUNCH का अर्थ है Polarimeter to Unify the Corona and Heliosphere
 
 ## इस पृष्ठ का उद्धरण दें
 
-Mimirwiki. "NASA PUNCH." संस्करण 79fe49fd, 2026-12-19. https://mimirwiki.com/hi/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." संस्करण d47d0d6d, 2026-12-19. https://mimirwiki.com/hi/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/hi/wiki/nasa-punch](https://mimirwiki.com/hi/wiki/nasa-punch)

@@ -4,7 +4,7 @@ subtitle: "Sonda eliofisica ESA/NASA che cattura immagini ravvicinate e ad alte 
 canonical_url: https://mimirwiki.com/it/wiki/solar-orbiter
 language: it
 page_class: entity
-revision_sha256: 2bfbe69d56111b6e29942e224fbc0bb8f9b731824cb1a6cde299f629a9f0cd4d
+revision_sha256: 1d91921f17e6fb36c8f3dca3203467a60d916b69b214480fcf007aab896f2dab
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ Utilizzando i dati di SWA-PAS, EAS, HIS e MAG della fine del 2022, ha mostrato c
 
 ## Cita questa pagina
 
-Mimirwiki. "Solar Orbiter." Versione 2bfbe69d, 2026-12-21. https://mimirwiki.com/it/wiki/solar-orbiter
+Mimirwiki. "Solar Orbiter." Versione 1d91921f, 2026-12-21. https://mimirwiki.com/it/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/solar-orbiter](https://mimirwiki.com/it/wiki/solar-orbiter)

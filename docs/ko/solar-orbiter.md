@@ -4,7 +4,7 @@ subtitle: "수성 궤도 안쪽에서 태양과 극지방을 근접 관측하는
 canonical_url: https://mimirwiki.com/ko/wiki/solar-orbiter
 language: ko
 page_class: entity
-revision_sha256: 4ab932ef2253e33ac553e280b868e98ff281b93dff27834440116bdf19c117cb
+revision_sha256: 0dfe92eac5b263a083e457b8cdd316ac2d160187c430c0da307ea5db36aebf7a
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ STIX와 RPW로 행성간 제3형 전파 폭발 38건을 분석한 결과 17건(4
 
 ## 이 문서 인용하기
 
-Mimirwiki. "솔라 오비터 (Solar Orbiter)." 버전 4ab932ef, 2026-12-21. https://mimirwiki.com/ko/wiki/solar-orbiter
+Mimirwiki. "솔라 오비터 (Solar Orbiter)." 버전 0dfe92ea, 2026-12-21. https://mimirwiki.com/ko/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/solar-orbiter](https://mimirwiki.com/ko/wiki/solar-orbiter)

@@ -4,7 +4,7 @@ subtitle: "Гелиофизический космический аппарат 
 canonical_url: https://mimirwiki.com/ru/wiki/solar-orbiter
 language: ru
 page_class: entity
-revision_sha256: 6b5f72ef47758569bbf73467474bea040abcd563a28fdd6bd9c6d9a1294fc313
+revision_sha256: 7c65fc9167a8fcfeaa29460c6b8eb4aa2d97c035f4b89c0b71d0f108ee380bb2
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ Solar Orbiter был запущен 9 февраля 2020 года ракето�
 
 ## Цитировать эту страницу
 
-Mimirwiki. "Solar Orbiter." Версия 6b5f72ef, 2026-12-21. https://mimirwiki.com/ru/wiki/solar-orbiter
+Mimirwiki. "Solar Orbiter." Версия 7c65fc91, 2026-12-21. https://mimirwiki.com/ru/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/solar-orbiter](https://mimirwiki.com/ru/wiki/solar-orbiter)

@@ -4,7 +4,7 @@ subtitle: "Misión de cuatro pequeños satélites de la NASA que genera imágene
 canonical_url: https://mimirwiki.com/es/wiki/nasa-punch
 language: es
 page_class: entity
-revision_sha256: 4e17d1e5655644db43c4b960c3b52d83fcbcb70b24e06f8ab36d142ad0bf8f22
+revision_sha256: 6bb7411a3dd86a3cb637da858cdbb65c9c6f5993003b45ec3b7ba91d311e40e3
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ Sí. SwRI indica que los datos de PUNCH (más de 2,5 millones de fotogramas de c
 
 ## Citar esta página
 
-Mimirwiki. "NASA PUNCH." Versión 4e17d1e5, 2026-12-19. https://mimirwiki.com/es/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." Versión 6bb7411a, 2026-12-19. https://mimirwiki.com/es/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/nasa-punch](https://mimirwiki.com/es/wiki/nasa-punch)

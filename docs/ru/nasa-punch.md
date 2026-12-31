@@ -4,7 +4,7 @@ subtitle: "Миссия NASA из четырёх малых спутников, 
 canonical_url: https://mimirwiki.com/ru/wiki/nasa-punch
 language: ru
 page_class: entity
-revision_sha256: 874e8645a1b1082972141c6787770c02489031b507a7229227cf644d5f31bd34
+revision_sha256: d945b2169b0c1f7d054d962b168ef3399783d084e6e84084b2c3d76cc1163b61
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ PUNCH расшифровывается как Polarimeter to Unify the Corona an
 
 ## Цитировать эту страницу
 
-Mimirwiki. "NASA PUNCH." Версия 874e8645, 2026-12-19. https://mimirwiki.com/ru/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." Версия d945b216, 2026-12-19. https://mimirwiki.com/ru/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/ru/wiki/nasa-punch](https://mimirwiki.com/ru/wiki/nasa-punch)

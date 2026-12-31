@@ -4,7 +4,7 @@ subtitle: "太陽のコロナと太陽風の全体像を3次元偏光画像で�
 canonical_url: https://mimirwiki.com/ja/wiki/nasa-punch
 language: ja
 page_class: entity
-revision_sha256: 5465b9fee7b7e509bd3f060d96d1553e290a116262e159c90c63c3e5f20b57b4
+revision_sha256: 51e088b79fed5efd0bed44bb7df8f724c6d24883f185c472353974567a5bb1c5
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ PUNCHは Polarimeter to Unify the Corona and Heliosphere の略称です。4機�
 
 ## このページを引用する
 
-Mimirwiki. "NASA PUNCH." 版 5465b9fe, 2026-12-19. https://mimirwiki.com/ja/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." 版 51e088b7, 2026-12-19. https://mimirwiki.com/ja/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/nasa-punch](https://mimirwiki.com/ja/wiki/nasa-punch)

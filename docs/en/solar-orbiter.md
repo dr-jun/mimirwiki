@@ -4,7 +4,7 @@ subtitle: "ESA/NASA heliophysics spacecraft capturing close-up and high-latitude
 canonical_url: https://mimirwiki.com/wiki/solar-orbiter
 language: en
 page_class: entity
-revision_sha256: fd4ac223901c95115f5c62a9f4b82855405572b9c5f08f230e3d729c33a6d9c5
+revision_sha256: a5e3e0d05b7b386a1666a3e64419036ae77f8faae26f2348963f33654b9aad10
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ Using SWA-PAS, EAS, HIS, and MAG data from late 2022, it showed Alfvénic slow w
 
 ## Cite this page
 
-Mimirwiki. "Solar Orbiter." Version fd4ac223, 2026-12-21. https://mimirwiki.com/wiki/solar-orbiter
+Mimirwiki. "Solar Orbiter." Version a5e3e0d0, 2026-12-21. https://mimirwiki.com/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/solar-orbiter](https://mimirwiki.com/wiki/solar-orbiter)

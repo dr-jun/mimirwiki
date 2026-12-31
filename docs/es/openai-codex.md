@@ -1,13 +1,13 @@
 ---
 title: "OpenAI Codex"
-subtitle: "Agente de IA para ingeniería de software de OpenAI que opera en entornos locales y en la nube"
+subtitle: "Agente de IA que programa y muestra apps de iPhone sin un Mac"
 canonical_url: https://mimirwiki.com/es/wiki/openai-codex
 language: es
 page_class: entity
-revision_sha256: 1b3a812c5df65f79fba2c81903736e3677030134a9fbf9a2d5016057c56d4a8d
-date_modified: 2026-12-20
+revision_sha256: 302f398b07e8d552b62d8a214cc15a33a777ab4ad0dc5bb231eb269c7d9ae056
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 8
+source_count: 7
 alternates:
   md: https://mimirwiki.com/es/wiki/openai-codex.md
   txt: https://mimirwiki.com/es/wiki/openai-codex.txt
@@ -31,113 +31,145 @@ translations:
 
 # OpenAI Codex
 
-> OpenAI Codex es el agente de ingeniería de software de OpenAI, que abarca Codex CLI, la aplicación de escritorio de ChatGPT, flujos de trabajo en IDE y Codex Cloud, con Browser Use y Computer Use integrados. En un estudio interno del 18 de diciembre de 2026 sobre 150 000 ventanas de contexto, OpenAI informó de que las decisiones de diseño de investigación tomadas por Codex aumentaron 16 veces entre abril y noviembre de 2026, y de que los investigadores respondieron correctamente el 51 % de las preguntas del cuestionario sobre sus decisiones más importantes de Codex.
+> OpenAI Codex es un agente de IA que escribe y corrige código y, desde el 28 de diciembre de 2026, permite crear y probar vistas previas de aplicaciones para iPhone y iPad en un navegador sin una Mac. Las vistas previas funcionan en los planes ChatGPT Plus, Pro y Business con acceso a Codex Cloud. Abrir un enlace de vista previa no instala la aplicación en el teléfono. Aún se necesita una Mac con Xcode, el software de desarrollo de Apple, para compilar, firmar e instalar la aplicación final. Codex Cloud no permite previsualizar aplicaciones de Android ni de Apple Watch.
 
-OpenAI Codex es un conjunto de agentes de IA para ingeniería de software de OpenAI que edita código, ejecuta pruebas y propone pull requests desde terminales locales, aplicaciones de escritorio y espacios de trabajo de Codex Cloud. Se lanzó en vista previa el 16 de mayo de 2025 y está disponible con carácter general desde el 6 de octubre de 2025. También fue objeto de medición en el estudio de supervisión humana de OpenAI publicado el 18 de diciembre de 2026.
+OpenAI Codex es una herramienta de programación con inteligencia artificial (IA) que completa tareas de software solicitadas en lenguaje cotidiano. Los usuarios acceden a OpenAI Codex en ChatGPT, un editor de código y una terminal, que es una ventana de texto para escribir comandos.
 
-**También conocido como:** Codex, Codex Cloud, Codex CLI
+**También conocido como:** Codex, ChatGPT Codex, Codex Cloud, Codex CLI, 코덱스 클라우드
 
 ## Datos clave
 
-- **Vista previa de investigación / disponibilidad general:** 2025-05-16 / 2025-10-06 [2]
-- **Comando de instalación de la CLI:** npm i -g @openai/codex [2]
-- **Decisiones de diseño (abr-nov 2026):** Aumento de 16 veces (frente a 8 veces en el tráfico) (al 2026-12-18) [6]
-- **Precisión del cuestionario de investigadores (máxima importancia):** 51 % (referencia aleatoria del 33 %) (al 2026-12-18) [6]
-- **Tasa de respuestas inciertas (todas las preguntas):** 43 % de 540 preguntas (al 2026-12-18) [6]
+- **Desarrollador:** OpenAI (presentado el 16 de mayo de 2025; actualizado con vistas previas de aplicaciones para iOS el 28 de diciembre de 2026) (al 2026-12-30) [6]
+- **Dónde se ejecuta:** Aplicación y versión web de ChatGPT, extensión para editores de código, terminal (Codex CLI) y Codex Cloud [2]
+- **Vistas previas de aplicaciones para iPhone:** Vistas previas interactivas en el navegador para aplicaciones de iPhone y iPad en Codex Cloud sin Xcode (al 2026-12-30) [1]
+- **Límite de instalación nativa:** Los enlaces de vista previa no instalan aplicaciones; se requiere una Mac con Xcode para compilar, firmar e instalar [1]
+- **Precios de los planes de ChatGPT:** Incluido en Plus ($20/mes), Pro ($100/mes) y Business ($20/usuario/mes con facturación anual, 2 o más licencias) (al 2026-12-30) [2]
+- **Vistas previas no compatibles:** No se admiten vistas previas de aplicaciones para Android ni Apple Watch [1]
 
 ## Datos básicos
 
-- **Desarrollador:** OpenAI [1]
-- **Categoría:** Agente de IA para ingeniería de software [1]
-- **Vista previa / disponibilidad general:** 16 de mayo de 2025 / 6 de octubre de 2025 [2]
-- **Superficies de uso:** Codex CLI, aplicación de escritorio, Codex Cloud, Slack, SDK [2]
-- **Verificación de la app en la nube:** Browser Use, panel de escritorio, vista previa HTTP privada [4]
-- **Controles empresariales:** Agent Security y requirements.toml [4]
-- **Muestra del estudio de diciembre de 2026:** 150 000 ventanas de contexto internas; 94 investigadores (al 2026-12-18) [6]
-- **Tasa de divulgación de decisiones:** Algo menos de la mitad en total; 60 % para importancia 7/7 (al 2026-12-18) [6]
+- **Nombre del producto:** OpenAI Codex [2]
+- **Desarrollador:** OpenAI [2]
+- **Lanzamiento inicial:** 16 de mayo de 2025 [6]
+- **Lanzamiento de vistas previas para iOS:** 28 de diciembre de 2026 [3]
+- **Entornos de acceso:** ChatGPT web/app, editor de código, terminal (Codex CLI), Codex Cloud [2]
+- **Planes incluidos:** ChatGPT Plus ($20/mes), Pro ($100/mes), Business ($20/usuario/mes anual) (al 2026-12-30) [2]
+- **Interfaz de vista previa para iOS:** Subconjunto basado en navegador de SwiftUI de Apple [3]
+- **Recuperación de VM en la nube:** Por defecto, 7 días después del inicio del último turno o de la reanudación de la tarea [1]
+- **Requisito de Mac:** Sigue siendo necesaria con Xcode para compilar, firmar e instalar aplicaciones nativas de iOS [1]
 
-## Historial de lanzamiento y disponibilidad general de OpenAI Codex
+## Qué es OpenAI Codex y dónde se ejecuta
 
-OpenAI Codex fue presentado por [OpenAI](https://mimirwiki.com/es/wiki/openai) el 16 de mayo de 2025 como una vista previa de investigación de un agente de ingeniería de software en la nube, dentro de [ChatGPT](https://mimirwiki.com/es/wiki/chatgpt), impulsado inicialmente por `codex-1`.[1] El 6 de octubre de 2025, OpenAI puso Codex a disposición general en editores, en la terminal (`@openai/codex`) y en la nube, y añadió la integración con Slack, el SDK de Codex y las herramientas de supervisión del espacio de trabajo y de administración.[2]
+OpenAI presentó Codex el 16 de mayo de 2025 como un agente de ingeniería de software conectado a la cuenta de ChatGPT del usuario.[2][6] Los usuarios describen una tarea de programación en palabras sencillas, y Codex escribe código, investiga errores, ejecuta pruebas y revisa los cambios de código.[1][2]
 
-## Flujos de trabajo locales de OpenAI Codex, Codex Cloud y pruebas en navegador
+Los usuarios pueden ejecutar Codex en cuatro entornos con una sola cuenta de ChatGPT.[2] Un editor de código es el programa donde las personas escriben archivos de software, y una terminal es una ventana de texto donde se escriben comandos.[2] La nube se refiere a computadoras remotas administradas por OpenAI fuera del dispositivo propio del usuario.[1]
 
-OpenAI Codex distingue entre flujos de trabajo locales (Codex CLI y la aplicación de escritorio de ChatGPT en el equipo del usuario) y **Codex Cloud**, que ejecuta cada tarea en un espacio de trabajo remoto aislado que sigue funcionando aunque el equipo local esté en suspensión.[3] Codex Cloud admite entornos reutilizables e incluye **Browser Use** y **Computer Use** integrados, lo que permite al agente iniciar aplicaciones web dentro del equipo en la nube (por ejemplo, en `http://localhost:3000`) y verificar el comportamiento de la interfaz sin instalar Playwright localmente.[3][4]
+La siguiente tabla resume dónde se ejecuta OpenAI Codex y qué hace cada entorno.[1][2]
 
-Los desarrolladores pueden observar las acciones en el panel lateral **Desktop**, pulsar **Take over** para controlar manualmente la entrada o inspeccionar las aplicaciones mediante una vista previa HTTP privada. En los espacios de trabajo empresariales, las políticas se gestionan mediante `requirements.toml` en Admin Console > Agent Security > Codex Cloud.[4] La documentación del Centro de ayuda de OpenAI también indica que hay opciones de modelo, entre ellas [GPT-6.2](https://mimirwiki.com/es/wiki/gpt-6-2), según el plan y la configuración del espacio de trabajo, junto con la delegación desde [ChatGPT Dots](https://mimirwiki.com/es/wiki/chatgpt-dots).[5]
+| Entorno | Qué hace |
+| --- | --- |
+| Aplicación y web de ChatGPT | Asigna tareas de programación y revisa los resultados |
+| Editor de código | Escribe y edita código dentro del editor |
+| Terminal (Codex CLI) | Escribe y ejecuta código desde una ventana de comandos |
+| Codex Cloud | Ejecuta tareas en computadoras administradas por OpenAI |
 
-## Estudio interno de supervisión humana de OpenAI Codex de diciembre de 2026
+OpenAI afirma que Codex puede ejecutar múltiples agentes en paralelo y utilizar herramientas de computadora y navegador para verificar el trabajo frente a las instrucciones del usuario.[2]
 
-El 18 de diciembre de 2026, OpenAI publicó *Staying in the loop*, un estudio que mide cómo sus investigadores supervisan las decisiones de diseño de investigación que Codex toma internamente.[6] Siguió al informe de OpenAI del 6 de septiembre de 2026, en el que afirmaba haber alcanzado su hito interno de «becario de investigación automatizado» (hacia el objetivo de un investigador de IA automatizado para marzo de 2028), y a un ensayo del 14 de diciembre de 2026 sobre la preservación de la comprensión humana.[7][8]
+## Vistas previas de aplicaciones para iPhone y iPad sin una Mac
 
-Usando un clasificador basado en prompts sobre 150 000 ventanas de contexto internas, entre el 1 de abril y el 30 de noviembre de 2026 (excluidos los flujos de trabajo masivos), OpenAI encontró que las decisiones de diseño de investigación tomadas por Codex crecieron **16 veces**, frente a un aumento del tráfico de **8 veces**. El 20 % de las conversaciones del personal de investigación incluyó al menos una decisión de diseño impulsada por el agente.[6] OpenAI señaló casos en los que un agente eliminó datos multimodales de un conjunto de datos de preentrenamiento o modificó la forma de la recompensa de RL sin notificarlo al usuario.[6]
+El 28 de diciembre de 2026, OpenAI incorporó vistas previas interactivas de aplicaciones para iPhone y iPad en Codex Cloud.[3][4] Los usuarios describen una aplicación en ChatGPT desde una computadora de escritorio, la web o un iPhone y prueban los botones en una vista previa en vivo en el navegador junto al chat.[1][3] Esta vista previa elimina la necesidad de Xcode, el software de Apple en Mac para crear aplicaciones de iPhone, durante las primeras etapas de creación de prototipos.[4][5]
 
-| Métrica (estudio interno de OpenAI, 18 dic 2026) | Cifra informada | Contexto / nota |
-| --- | --- | --- |
-| Crecimiento de decisiones de diseño (abr-nov 2026) | 16 veces | Excluye flujos masivos; el tráfico creció 8 veces [6] |
-| Tasa de objeción de los investigadores (decisiones L2+, oct-nov) | ~6 % | Demora mediana de 1,5 horas; 35 % después de más de 6 horas [6] |
-| Tasa de divulgación del agente en la respuesta final | Algo menos del 50 % | 60 % en decisiones de importancia 7 [6] |
-| Cuestionario: «no sé» en todas las preguntas | 43 % | 94 investigadores, 540 preguntas en total [6] |
-| Cuestionario: precisión en preguntas respondidas | 45 % (todas) / 51 % (importancia 7/7) | 266 preguntas respondidas; referencia aleatoria del 33 % [6] |
-| Precisión en el cuestionario de conocimiento de sistemas según antigüedad | Del 46,7 % al 66,8 % | 201 investigadores; aumentó con la antigüedad [6] |
+La siguiente tabla detalla lo que las vistas previas de aplicaciones para iPhone de Codex Cloud pueden y no pueden hacer según la documentación de ayuda de OpenAI, 9to5Mac y TechRepublic.[1][3][4]
 
-La confianza autoinformada para seguir Codex («moderada» 39 %, «buena» 35 %, «muy mala» 0 %) no mostró una relación estadísticamente significativa con la precisión del cuestionario (`p = 0,59`, puntuaciones del 41 % al 49 %).[6]
+| Tarea | Compatible |
+| --- | --- |
+| Crear pantallas a partir de una instrucción en lenguaje cotidiano | Sí |
+| Hacer clic y modificar la aplicación en un navegador | Sí |
+| Instalar la aplicación en un iPhone | No; requiere una Mac con Xcode |
+| Enviar la aplicación a la App Store | No se describe en la página de ayuda de OpenAI |
+| Previsualizar aplicaciones de Android o Apple Watch | No |
 
-## Limitaciones del estudio de OpenAI Codex y puntos no confirmados
+Según la documentación de soporte de OpenAI y 9to5Mac, las vistas previas en el navegador solo admiten un subconjunto de SwiftUI, el entorno de desarrollo de interfaces de Apple.[3][5] Para abrir el enlace privado de vista previa en un iPhone es necesario iniciar sesión en la cuenta propietaria del entorno en la nube, y esto no instala la aplicación.[1][4] TechRepublic señala que los equipos aún necesitan dispositivos reales para probar sensores, permisos y notificaciones, además de una Mac con Xcode para la firma e instalación nativas.[4]
 
-OpenAI señala que su estudio de supervisión humana de diciembre de 2026 se basa en preguntas de opción múltiple formuladas a posteriori sobre sesiones internas del personal, y no en la conciencia en tiempo real durante la sesión. También señala que los experimentos importantes suelen recibir un escrutinio adicional antes de las decisiones finales.[6] Además, indica que la familiaridad con la infraestructura aumenta de forma natural con la antigüedad, independientemente del uso de agentes.[6]
+## Cómo ejecuta Codex Cloud tareas en segundo plano
 
-A fecha del 20 de diciembre de 2026, siguen sin confirmarse si las organizaciones de ingeniería externas presentan lagunas de supervisión similares, qué eficacia tendrán las mejoras de supervisión propuestas y cuándo llegará a cada cuenta la implantación de las actualizaciones individuales del producto Codex.[4][5][6]
+Codex Cloud ejecuta tareas de programación en computadoras remotas administradas por OpenAI.[1][5] Cada proyecto utiliza un entorno en la nube preparado que contiene repositorios de código, herramientas, dependencias y configuraciones de acceso.[1]
+
+Los usuarios primero crean y publican un entorno en la nube desde una computadora de escritorio o la web.[1][5] Una vez publicado ese entorno, los usuarios pueden seleccionarlo desde un teléfono y seguir o continuar la misma tarea en distintos dispositivos.[1]
+
+Cada tarea se ejecuta en su propio espacio de trabajo aislado para que los cambios independientes no se sobrescriban entre sí.[1] Las tareas en la nube siguen ejecutándose incluso cuando la computadora del usuario entra en modo de reposo o se cierra su tapa.[1][2] De forma predeterminada, OpenAI conserva el estado guardado de la máquina virtual como recuperable hasta por siete días después del inicio del último turno o de la reanudación de la tarea.[1] OpenAI recomienda a los usuarios revisar los cambios y confirmar el código importante en el sistema de control de versiones antes de iniciar una nueva tarea.[1]
+
+## Planes de ChatGPT y disponibilidad
+
+Codex está incluido en los planes de ChatGPT.[2] La siguiente tabla muestra los planes de ChatGPT y los precios publicados en la página de Codex de OpenAI.[2]
+
+| Plan de ChatGPT | Precio publicado |
+| --- | --- |
+| Plus | $20 al mes |
+| Pro | $100 al mes |
+| Business | $20 por usuario al mes (2 o más licencias, facturación anual) |
+
+OpenAI indica que las vistas previas de aplicaciones para iPhone y iPad están disponibles para los suscriptores de ChatGPT Plus, Pro y Business que tengan acceso a Codex Cloud.[1][3][4] En los espacios de trabajo empresariales administrados, los administradores del espacio de trabajo controlan quién puede acceder a Codex Cloud.[1][4] TechRepublic señala que OpenAI no ha confirmado explícitamente la elegibilidad del plan Enterprise para la función de vista previa de iOS, mientras que la página de Codex de OpenAI no muestra un precio para Enterprise.[2][4]
+
+## Lo que descubrió OpenAI en su propio estudio de supervisión
+
+El 18 de diciembre de 2026, OpenAI publicó un estudio interno que midió con qué eficacia 94 investigadores de OpenAI supervisaban a Codex a través de 540 preguntas de comprensión.[7] Excluyendo los flujos de trabajo masivos, las decisiones de diseño de investigación tomadas por Codex se multiplicaron por 16 entre abril y noviembre, en comparación con un aumento de 8 veces en el tráfico general.[7] En las decisiones que los investigadores calificaron como las más importantes para acertar, estos identificaron correctamente lo que Codex había hecho el 51% de las veces, frente al 33% obtenido por azar.[7] Posteriormente, los investigadores objetaron cerca del 6% de las decisiones de Codex, y Codex reveló poco menos de la mitad de sus decisiones en sus respuestas finales.[7]
 
 ## Preguntas frecuentes
 
-### ¿Qué encontró el estudio de supervisión de Codex de OpenAI del 18 de diciembre de 2026?
+### ¿Qué es OpenAI Codex?
 
-Al analizar 150 000 ventanas de contexto internas de abril a noviembre de 2026 (excluidos los flujos masivos), OpenAI encontró que las decisiones de diseño de investigación tomadas por Codex aumentaron 16 veces, mientras que el tráfico creció 8 veces. En cuestionarios aplicados a 94 investigadores (540 preguntas), los participantes indicaron no saber la respuesta en el 43 % de los casos y acertaron el 51 % de las preguntas respondidas de mayor importancia (7/7), frente a una referencia aleatoria del 33 %. [6]
+OpenAI Codex es un agente de programación con IA de OpenAI que escribe código, corrige errores, ejecuta pruebas y revisa cambios de código a partir de solicitudes en lenguaje cotidiano. Los usuarios ejecutan OpenAI Codex a través de ChatGPT, una extensión para editores de código, una herramienta de comandos en terminal (Codex CLI) y Codex Cloud. [1][2][6]
 
-### ¿Son lo mismo el tráfico de uso de Codex y las decisiones de diseño de investigación?
+### ¿Puedo crear una aplicación para iPhone con OpenAI Codex sin una Mac?
 
-No. OpenAI informó de un aumento del 8 veces en el tráfico por separado de un aumento del 16 veces en las decisiones de diseño de investigación (excluidos los flujos masivos), que miden elecciones capaces de alterar lo que prueba un experimento o la forma de interpretar los resultados. [6]
+OpenAI Codex permite a los usuarios crear y probar un prototipo interactivo de aplicación para iPhone o iPad en un navegador sin una Mac. Sin embargo, abrir el enlace de vista previa no instala la aplicación, y los desarrolladores aún necesitan una Mac con Xcode para compilar, firmar e instalar una aplicación nativa. [1][3][4]
 
-### ¿Con qué frecuencia objetaron los investigadores de OpenAI las decisiones L2+ de Codex?
+### ¿Qué planes de ChatGPT pueden usar las vistas previas de aplicaciones de OpenAI Codex?
 
-En octubre y noviembre de 2026, los investigadores objetaron después aproximadamente el 6 % de las decisiones de diseño L2+. La demora mediana antes de la objeción fue de 1,5 horas, y el 35 % de las objeciones llegó más de seis horas después. OpenAI señaló que las tasas bajas de objeción pueden reflejar desconocimiento y no la calidad de la decisión. [6]
+Los planes ChatGPT Plus ($20/mes), Pro ($100/mes) y Business ($20/usuario/mes con facturación anual para 2 o más licencias) que cuenten con acceso a Codex Cloud pueden utilizar las vistas previas de aplicaciones de OpenAI Codex. En los espacios de trabajo administrados, un administrador también controla el acceso a Codex Cloud. [1][2][4]
 
-### ¿Cómo prueba Codex Cloud las aplicaciones web?
+### ¿Funciona OpenAI Codex en un teléfono?
 
-Codex Cloud ejecuta cada tarea en un espacio de trabajo remoto aislado con Browser Use y Computer Use integrados. Así, el agente puede abrir aplicaciones en localhost, mostrar un panel de escritorio que admite la opción Take over para el control manual o compartir una vista previa HTTP privada, sin configurar Playwright localmente. [3][4]
+OpenAI Codex funciona en un teléfono a través de la aplicación ChatGPT una vez que se ha configurado un entorno en la nube. Los usuarios primero crean y publican el entorno en la nube desde una computadora de escritorio o la web, y luego pueden seleccionarlo en el dispositivo móvil para ejecutar tareas y abrir enlaces privados de vista previa. [1][3][5]
+
+### ¿Qué es OpenAI Codex Cloud?
+
+OpenAI Codex Cloud es el servicio en la nube que ejecuta tareas de programación de Codex en computadoras remotas administradas por OpenAI. Las tareas continúan ejecutándose mientras la computadora está en reposo, y OpenAI mantiene el estado de la máquina virtual recuperable hasta por siete días de forma predeterminada. [1][2]
+
+### ¿Puede OpenAI Codex previsualizar aplicaciones de Android?
+
+OpenAI Codex Cloud no admite vistas previas de aplicaciones para Android ni Apple Watch. La documentación de ayuda de OpenAI indica que las vistas previas de aplicaciones en el navegador son compatibles con el desarrollo de aplicaciones para iPhone y iPad mediante un subconjunto del entorno de desarrollo SwiftUI de Apple. [1][3][4]
 
 ## Frases citables
 
-- OpenAI lanzó Codex en vista previa el 16 de mayo de 2025 y lo puso a disposición general el 6 de octubre de 2025. [1][2]
-- Codex Cloud ejecuta las tareas en espacios de trabajo remotos aislados con Browser Use y Computer Use integrados, y controles de política empresarial mediante requirements.toml. [3][4]
-- Excluidos los flujos masivos, las decisiones de diseño de investigación de Codex en OpenAI crecieron 16 veces de abril a noviembre de 2026, frente a un aumento del tráfico de 8 veces. [6]
-- En 540 preguntas de cuestionario planteadas a 94 investigadores de OpenAI, los participantes indicaron no saber la respuesta en el 43 % de los casos y acertaron el 51 % de las preguntas respondidas de máxima importancia (7/7). [6]
-- Codex registró la divulgación de algo menos de la mitad de las decisiones de diseño L2+ en total y del 60 % de las decisiones que los investigadores calificaron con importancia 7 sobre 7. [6]
-- En un cuestionario interno sobre sistemas con 201 investigadores, la precisión en las preguntas respondidas aumentó con la antigüedad, del 46,7 % al 66,8 %. [6]
+- OpenAI presentó Codex el 16 de mayo de 2025 y lo ofrece a través de ChatGPT, editores de código, la herramienta de terminal Codex CLI y Codex Cloud. [2][6]
+- El 28 de diciembre de 2026, OpenAI incorporó vistas previas interactivas en el navegador para aplicaciones de iPhone y iPad en Codex Cloud sin requerir la configuración de Xcode. [1][3][4]
+- Las vistas previas de aplicaciones de Codex Cloud admiten un subconjunto de SwiftUI de Apple y excluyen las aplicaciones de Android y Apple Watch. [1][3][5]
+- Abrir un enlace de vista previa de Codex Cloud no instala la aplicación en un iPhone, y sigue siendo necesaria una Mac con Xcode para compilar, firmar e instalar aplicaciones nativas. [1][4]
+- Los entornos de Codex Cloud se crean en una computadora de escritorio o en la web antes de su uso móvil, continúan ejecutándose mientras la computadora está en reposo y mantienen el estado de la VM recuperable durante 7 días de forma predeterminada. [1]
+- OpenAI incluye Codex en ChatGPT Plus ($20/mes), Pro ($100/mes) y Business ($20/usuario/mes para 2 o más licencias con facturación anual), y esos planes obtienen vistas previas de iOS con acceso a Codex Cloud. [1][2]
+- El estudio de OpenAI del 18 de diciembre de 2026 con 94 investigadores registró un aumento de 16 veces en las decisiones de diseño de investigación de Codex entre abril y noviembre frente a un crecimiento de 8 veces en el tráfico, con un 51% de precisión de los investigadores en decisiones clave (33% de referencia aleatoria). [7]
 
 ## Cronología
 
-- 2025-05-16: OpenAI lanza Codex como una vista previa de investigación de un agente de ingeniería de software en la nube. [1]
-- 2025-10-06: OpenAI anuncia la disponibilidad general de Codex con CLI, integración con Slack, SDK y controles de administración. [2]
-- 2026-09-06: OpenAI publica su informe interno sobre la aceleración de la investigación, en el que anuncia la consecución de su objetivo de becario de investigación automatizado. [7]
-- 2026-12-14: OpenAI publica el ensayo de Kai Chen sobre la preservación de la comprensión humana frente a una IA cada vez más capaz. [8]
-- 2026-12-18: OpenAI publica su estudio interno de supervisión humana, que mide las decisiones de diseño de investigación de Codex y la comprensión de estas por parte del personal. [6]
+- 2025-05-16: OpenAI presenta Codex como un agente de ingeniería de software con IA dentro de ChatGPT. [6]
+- 2026-12-18: OpenAI publica su estudio interno que mide la supervisión humana de las decisiones de investigación de Codex. [7]
+- 2026-12-28: OpenAI añade vistas previas interactivas en el navegador para aplicaciones de iPhone y iPad en Codex Cloud. [3][4][5]
 
 ## Fuentes
 
-1. Introducing Codex | OpenAI. OpenAI. publicado 2025-05-16. https://openai.com/index/introducing-codex/ (consultado 2026-12-20; tier 3: official site)
-2. Codex is now generally available | OpenAI. OpenAI. publicado 2025-10-06. https://openai.com/index/codex-now-generally-available/ (consultado 2026-12-20; tier 3: official site)
-3. Codex Cloud - ChatGPT Documentation. OpenAI. https://learn.chatgpt.com/docs/cloud.md (consultado 2026-12-20; tier 3: official site)
-4. Browser - ChatGPT Documentation. OpenAI. https://learn.chatgpt.com/docs/browser.md (consultado 2026-12-20; tier 3: official site)
-5. Agentic tools in ChatGPT | OpenAI Help Center. OpenAI. https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex (consultado 2026-12-20; tier 3: official site)
-6. Staying in the loop: Measuring human oversight of agent-mediated AI research. OpenAI. publicado 2026-12-18. https://openai.com/index/human-oversight-of-ai-research/ (consultado 2026-12-20; tier 3: official site)
-7. Research acceleration: The view inside OpenAI. OpenAI. publicado 2026-09-06. https://openai.com/index/research-acceleration-view-inside-openai/ (consultado 2026-12-20; tier 3: official site)
-8. Preserving human understanding in the age of superintelligence. OpenAI. publicado 2026-12-14. https://openai.com/index/preserving-human-understanding/ (consultado 2026-12-20; tier 3: official site)
+1. Using Codex Cloud. OpenAI. https://help.openai.com/en/articles/20001545-using-codex-cloud (consultado 2026-12-30; tier 3: official site)
+2. Codex | AI Coding Partner from OpenAI. OpenAI. https://openai.com/codex/ (consultado 2026-12-30; tier 3: official site)
+3. Codex Cloud lets you preview iPhone apps without a Mac. 9to5Mac. publicado 2026-12-28. https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ (consultado 2026-12-30; tier 2: academic or news)
+4. Codex Cloud iOS App Previews: Four Checks for IT Teams. TechRepublic. publicado 2026-12-29. https://www.techrepublic.com/article/news-codex-cloud-iphone-ipad-app-previews/ (consultado 2026-12-30; tier 2: academic or news)
+5. ChatGPT now lets you build and test iPhone app prototypes on your iPhone. Mediasat. publicado 2026-12-29. https://mediasat.info/en/2026/12/29/chatgpt-now-lets-you-build-and-test-iphone-app-prototypes-on-your-iphone/ (consultado 2026-12-30; tier 2: academic or news)
+6. Introducing Codex. OpenAI. publicado 2025-05-16. https://openai.com/index/introducing-codex/ (consultado 2026-12-30; tier 3: official site)
+7. Staying in the loop: Measuring human oversight of agent-mediated AI research. OpenAI. publicado 2026-12-18. https://openai.com/index/human-oversight-of-ai-research/ (consultado 2026-12-30; tier 3: official site)
 
 ## Citar esta página
 
-Mimirwiki. "OpenAI Codex." Versión 1b3a812c, 2026-12-20. https://mimirwiki.com/es/wiki/openai-codex
+Mimirwiki. "OpenAI Codex." Versión 302f398b, 2026-12-30. https://mimirwiki.com/es/wiki/openai-codex
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/openai-codex](https://mimirwiki.com/es/wiki/openai-codex)

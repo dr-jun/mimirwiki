@@ -4,7 +4,7 @@ subtitle: "Heliophysik-Raumsonde von ESA und NASA, die Nahaufnahmen und Aufnahme
 canonical_url: https://mimirwiki.com/de/wiki/solar-orbiter
 language: de
 page_class: entity
-revision_sha256: c9419f934a2150ef6a0b2e5562eeba170c1cf70317fbf02f10b1ea5ecfa4f2fa
+revision_sha256: 65cb3a9c11787eefa04258b511e47110723d7eac530ae91dbb36b965b0527cfb
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ Anhand von SWA-PAS-, EAS-, HIS- und MAG-Daten aus Ende 2022 zeigte sich, dass al
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Solar Orbiter." Version c9419f93, 2026-12-21. https://mimirwiki.com/de/wiki/solar-orbiter
+Mimirwiki. "Solar Orbiter." Version 65cb3a9c, 2026-12-21. https://mimirwiki.com/de/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/solar-orbiter](https://mimirwiki.com/de/wiki/solar-orbiter)

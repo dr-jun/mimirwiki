@@ -4,7 +4,7 @@ subtitle: "四颗小卫星组成的NASA任务，生成太阳日冕与太阳风�
 canonical_url: https://mimirwiki.com/zh/wiki/nasa-punch
 language: zh
 page_class: entity
-revision_sha256: 62adece2e648ff54491d1072be20afcb7fc6d5134409648bc1dcbe2e667778b9
+revision_sha256: 51f0136236fde9df071f45a1818da346a34e73917605dbc1bd820c128a94ed44
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ PUNCH全称为Polarimeter to Unify the Corona and Heliosphere（统一日冕与�
 
 ## 引用本页
 
-Mimirwiki. "NASA PUNCH." 版本 62adece2, 2026-12-19. https://mimirwiki.com/zh/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." 版本 51f01362, 2026-12-19. https://mimirwiki.com/zh/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/nasa-punch](https://mimirwiki.com/zh/wiki/nasa-punch)

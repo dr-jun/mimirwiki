@@ -4,7 +4,7 @@ subtitle: "太陽への接近観測と高緯度からの観測を行う、ESA/NA
 canonical_url: https://mimirwiki.com/ja/wiki/solar-orbiter
 language: ja
 page_class: entity
-revision_sha256: e9f3c77acec22991d93436b4e9fc64d30d5b0872b5c9f2c70cd04429338fcba1
+revision_sha256: 810a85c16b9ade698eaca0b20ca919dfe3a85fc48dbee0890c001910dd1ce61c
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ ESAのソーラー・オービター公式ポータルによると、2026年12�
 
 ## このページを引用する
 
-Mimirwiki. "ソーラー・オービター（Solar Orbiter）." 版 e9f3c77a, 2026-12-21. https://mimirwiki.com/ja/wiki/solar-orbiter
+Mimirwiki. "ソーラー・オービター（Solar Orbiter）." 版 810a85c1, 2026-12-21. https://mimirwiki.com/ja/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/solar-orbiter](https://mimirwiki.com/ja/wiki/solar-orbiter)

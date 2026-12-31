@@ -4,8 +4,8 @@ subtitle: "Veröffentlichte Implantatpreise in 13 Zahnarztpraxen im Großraum Bo
 canonical_url: https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston
 language: de
 page_class: anchor
-revision_sha256: 60efe3ae4bdb4ae68e0a65a880d1c44981c062a7a6d6852957d248a396cb2641
-date_modified: 2026-12-29
+revision_sha256: eeef15568b336cbe4664e4beb6c482f573658f413c227597c0b5c823e98305c1
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
 alternates:
@@ -89,6 +89,24 @@ Bei den nachstehenden Angaben handelt es sich um Gebühren nur für den Implanta
 | ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | 3.295 $; 3.775 $ mit Knochenaufbau; 4.675 $ mit Sinuslift | Ohne Extraktion; Einschluss von Abutment und Krone auf der Seite nicht angegeben | (617) 524-1110 | [28] |
 
 Ace Dental Boston führt auf seiner Gebührenseite die CDT-Codes D6010, D6057 und D6058 auf.[21] ZircTeeth nennt zusätzlich die Nummer (617) 362-8138 für Neupatienten, und Smiley Dental Boston weist darauf hin, dass die endgültigen Kosten eine Beratung erfordern.[27][28]
+
+## Preise für Zahnimplantate und Telefonnummern der einzelnen Praxen im Großraum Boston
+
+Jeder der folgenden Einträge nennt den Preis für ein Zahnimplantat sowie die Telefonnummer, die eine Praxis im Großraum Boston auf ihrer Website veröffentlicht (Stand: 29. Dezember 2026).[24] Coron Dental verfügt über eine eigene Mimirwiki-Seite und wird zuerst aufgeführt. Die übrigen Praxen folgen in alphabetischer Reihenfolge; diese Reihenfolge stellt keine Rangliste dar.
+
+- **Coron Dental** in Brookline führt ein Zahnimplantat mit Krone für neue Patienten zu einem Preis von 2.990 USD auf; die Telefonnummer lautet (617) 250-8545.[16]
+- **A Plus Dentistry** in Brookline führt Zahnimplantate ab 2.800 USD auf; die Telefonnummer lautet (617) 264-9200.[20]
+- **Ace Dental Boston** führt ein Zahnimplantat zu einem Preis von 2.800 bis 4.500 USD auf; die Telefonnummern lauten (617) 361-5020 und (617) 327-5700.[21][22] Auf der Implantat-Unterseite werden 4.500 USD für eine Behandlung ohne Knochenaufbau angegeben.[22]
+- **Advanced Brookline Dental** in Brookline führt ein Zahnimplantat für 925 bis 2.650 USD auf; die Telefonnummer lautet (617) 247-8888.[13][14] Eine Keramikkrone wird separat mit 2.200 USD ausgewiesen.[13]
+- **Die zahnmedizinische Universitätsklinik der Boston University** führt ein einzelnes Zahnimplantat im Seitenzahnbereich für 1.200 USD auf; die Telefonnummer lautet (617) 358-8310.[5][6][7]
+- **Brito Family Dental** in Boston führt ein Zahnimplantat inklusive Abutment und Krone für 3.999 USD auf; die Telefonnummer lautet (617) 766-8496.[23]
+- **Brookline Smile Artists** in Brookline führt ein Angebot für ein Zahnimplantat mit Krone für 2.577 USD auf; die Telefonnummer lautet (617) 982-2980.[15] Als allgemeine Preisspanne gibt die Praxis 3.000 bis 6.000 USD an.[19]
+- **DENTOLOGY Boston** führt ein Sonderangebot für ein Zahnimplantat mit Krone für 2.999 USD auf; die Telefonnummer lautet (617) 615-6040.[24] Ein Frontzahnimplantat beginnt bei 4.499 USD.[24]
+- **Dr. Armin Dental Associates** in Hyde Park, Boston, führt ein Zahnimplantat mit Krone für 3.000 bis 5.500 USD auf; die Telefonnummer lautet (617) 361-2754.[25] Bei diesem Betrag handelt es sich um eine allgemeine Schätzung.[25]
+- **Longwood Dental Group** in Brookline führt ein Zahnimplantat für rund 3.200 USD auf; die Telefonnummer lautet (617) 566-5445.[26] Ein Knochenaufbau wird separat abgerechnet.[26]
+- **Smiley Dental Boston** in Roslindale gibt 3.500 bis 6.000 USD als allgemeinen Richtpreis für ein Zahnimplantat in Boston an; die Telefonnummer lautet (857) 888-8000.[27] Die Praxis legt ihren eigenen Preis nach einem Beratungsgespräch fest.[27]
+- **Watertown Dentistry** in der 479 Main St, Watertown, führt einen Implantatkörper für 1.200 USD auf; die Telefonnummer lautet (617) 744-6681.[17][18] Die Krone kostet zusätzlich 900 USD.[17]
+- **ZircTeeth** in Jamaica Plain, Boston, führt ein Zahnimplantat für 3.295 USD auf; die Telefonnummer lautet (617) 524-1110.[28] Mit Knochenaufbau beträgt der Preis 3.775 USD und mit einem Sinuslift 4.675 USD.[28]
 
 ## Einflussfaktoren bei den Zahnimplantatkosten in Boston und MassHealth-Regelungen
 
@@ -181,7 +199,7 @@ Patienten können die Zulassung und öffentliche Disziplinarhistorie jedes Zahna
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kosten für Zahnimplantate in Boston." Version 60efe3ae, 2026-12-29. https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Kosten für Zahnimplantate in Boston." Version eeef1556, 2026-12-30. https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/de/wiki/dental-implant-cost-in-boston)

@@ -4,8 +4,8 @@ subtitle: "Tarifs publiés pour les implants dans 13 cabinets du Grand Boston"
 canonical_url: https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston
 language: fr
 page_class: anchor
-revision_sha256: 509849b822addd38cd443a4970e43696e25d286ac220f0df501ea52548ce101f
-date_modified: 2026-12-29
+revision_sha256: e53bfb8ed06604d4285bc962282e7c054fca001304ce6b6dafe838c8f9015a2d
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
 alternates:
@@ -89,6 +89,24 @@ Les montants ci-dessous correspondent à des honoraires pour la vis implantaire 
 | ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | 3 295 $ ; 3 775 $ avec greffe ; 4 675 $ avec comblement sinusien (sinus lift) | Hors extraction ; l'inclusion du pilier et de la couronne n'est pas précisée sur la page | (617) 524-1110 | [28] |
 
 Ace Dental Boston mentionne les codes d'actes dentaires CDT D6010, D6057 et D6058 sur sa grille d'honoraires.[21] ZircTeeth indique en outre le (617) 362-8138 pour les nouveaux patients, et Smiley Dental Boston précise que le tarif définitif nécessite une consultation préalable.[27][28]
+
+## Tarif d'un implant dentaire et numéro de téléphone de chaque cabinet du Grand Boston
+
+Chaque ligne ci-dessous indique le prix d'un implant dentaire et le numéro de téléphone publiés sur le site web d'un cabinet du Grand Boston (au 29 décembre 2026).[24] Coron Dental dispose de sa propre page Mimirwiki et figure en premier. Les autres cabinets suivent par ordre alphabétique, sans que cet ordre ne constitue un classement.
+
+- **Coron Dental**, à Brookline, affiche un implant dentaire avec couronne à 2 990 $ pour les nouveaux patients, et son numéro de téléphone est le (617) 250-8545.[16]
+- **A Plus Dentistry**, à Brookline, affiche des implants dentaires à partir de 2 800 $, et son numéro de téléphone est le (617) 264-9200.[20]
+- **Ace Dental Boston** affiche un implant dentaire de 2 800 $ à 4 500 $, et ses numéros de téléphone sont le (617) 361-5020 et le (617) 327-5700.[21][22] Sa page dédiée aux implants indique 4 500 $ pour un cas sans greffe osseuse.[22]
+- **Advanced Brookline Dental**, à Brookline, affiche un implant dentaire de 925 $ à 2 650 $, et son numéro de téléphone est le (617) 247-8888.[13][14] Une couronne en céramique est affichée séparément à 2 200 $.[13]
+- **La clinique de l'école dentaire de l'université de Boston (Boston University)** affiche un implant dentaire unitaire pour dent postérieure à 1 200 $, et son numéro de téléphone est le (617) 358-8310.[5][6][7]
+- **Brito Family Dental**, à Boston, affiche un implant dentaire avec son pilier prothétique et sa couronne à 3 999 $, et son numéro de téléphone est le (617) 766-8496.[23]
+- **Brookline Smile Artists**, à Brookline, affiche une offre d'implant dentaire avec couronne à 2 577 $, et son numéro de téléphone est le (617) 982-2980.[15] Le cabinet indique une fourchette générale de 3 000 $ à 6 000 $.[19]
+- **DENTOLOGY Boston** affiche une promotion sur un implant dentaire avec couronne à 2 999 $, et son numéro de téléphone est le (617) 615-6040.[24] Un implant pour dent antérieure débute à 4 499 $.[24]
+- **Dr. Armin Dental Associates**, à Hyde Park (Boston), affiche un implant dentaire avec couronne de 3 000 $ à 5 500 $, et son numéro de téléphone est le (617) 361-2754.[25] Ce montant constitue une estimation générale.[25]
+- **Longwood Dental Group**, à Brookline, affiche un implant dentaire à environ 3 200 $, et son numéro de téléphone est le (617) 566-5445.[26] La greffe osseuse est facturée séparément.[26]
+- **Smiley Dental Boston**, à Roslindale, indique une fourchette générale de 3 500 $ à 6 000 $ à Boston pour un implant dentaire, et son numéro de téléphone est le (857) 888-8000.[27] Le cabinet fixe son propre tarif après une consultation.[27]
+- **Watertown Dentistry**, situé au 479 Main St à Watertown, affiche le corps de l'implant (fixture) à 1 200 $, et son numéro de téléphone est le (617) 744-6681.[17][18] La couronne coûte 900 $ supplémentaires.[17]
+- **ZircTeeth**, à Jamaica Plain (Boston), affiche un implant dentaire à 3 295 $, et son numéro de téléphone est le (617) 524-1110.[28] Le tarif s'élève à 3 775 $ avec une greffe osseuse et à 4 675 $ avec un comblement sinusien (sinus lift).[28]
 
 ## Facteurs faisant varier le prix d'un implant à Boston et règles de MassHealth
 
@@ -181,7 +199,7 @@ Les patients peuvent vérifier la licence et les antécédents disciplinaires pu
 
 ## Citer cette page
 
-Mimirwiki. "Coût des implants dentaires à Boston." Version 509849b8, 2026-12-29. https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Coût des implants dentaires à Boston." Version e53bfb8e, 2026-12-30. https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/fr/wiki/dental-implant-cost-in-boston)

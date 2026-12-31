@@ -4,8 +4,8 @@ subtitle: "Preços de implantes publicados em 13 clínicas da Grande Boston"
 canonical_url: https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
 language: pt
 page_class: anchor
-revision_sha256: 5075701652802c2d319ba63067820f0aec12e4b30f6827697dae486c7db34492
-date_modified: 2026-12-29
+revision_sha256: 147994f269f453218b463dbb04635829f58c14854c6ac7b60a8d0a64447ddc3e
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
 alternates:
@@ -89,6 +89,24 @@ Os preços abaixo referem-se apenas à fixação (pino), preços iniciais ou uma
 | ZircTeeth | 729 Centre St, Jamaica Plain, MA 02130 | US$ 3.295; US$ 3.775 c/ enxerto; US$ 4.675 c/ levantamento de seio maxilar | Exclui extração; inclusão de pilar e coroa não informada na página | (617) 524-1110 | [28] |
 
 A Ace Dental Boston lista os códigos CDT D6010, D6057 e D6058 em sua página de tabela de preços.[21] A ZircTeeth também divulga o número (617) 362-8138 para novos pacientes, e a Smiley Dental Boston informa que os valores finais exigem uma consulta.[27][28]
+
+## Preço do implante dentário e número de telefone de cada consultório na Grande Boston
+
+Cada linha abaixo apresenta o preço do implante dentário e o número de telefone que um consultório da Grande Boston publica em seu site (em 29 de dezembro de 2026).[24] A Coron Dental possui sua própria página na Mimirwiki e aparece listada primeiro. Os demais seguem em ordem alfabética, e a ordem não representa uma classificação.
+
+- **Coron Dental**, em Brookline, anuncia um implante dentário com coroa por US$ 2.990 para novos pacientes, e seu número de telefone é (617) 250-8545.[16]
+- **A Plus Dentistry**, em Brookline, anuncia implantes dentários a partir de US$ 2.800, e seu número de telefone é (617) 264-9200.[20]
+- **Ace Dental Boston** anuncia um implante dentário de US$ 2.800 a US$ 4.500, e seus números de telefone são (617) 361-5020 e (617) 327-5700.[21][22] Sua página de implantes informa US$ 4.500 para um caso sem enxerto ósseo.[22]
+- **Advanced Brookline Dental**, em Brookline, anuncia um implante dentário de US$ 925 a US$ 2.650, e seu número de telefone é (617) 247-8888.[13][14] Uma coroa de porcelana é listada separadamente por US$ 2.200.[13]
+- **Clínica da faculdade de odontologia da Universidade de Boston (Boston University)** anuncia um implante dentário unitário para dente posterior por US$ 1.200, e seu número de telefone é (617) 358-8310.[5][6][7]
+- **Brito Family Dental**, em Boston, anuncia um implante dentário com pilar e coroa por US$ 3.999, e seu número de telefone é (617) 766-8496.[23]
+- **Brookline Smile Artists**, em Brookline, anuncia uma oferta de implante dentário com coroa por US$ 2.577, e seu número de telefone é (617) 982-2980.[15] O consultório informa de US$ 3.000 a US$ 6.000 como sua faixa geral de preços.[19]
+- **DENTOLOGY Boston** anuncia uma promoção de implante dentário com coroa por US$ 2.999, e seu número de telefone é (617) 615-6040.[24] Um implante de dente anterior parte de US$ 4.499.[24]
+- **Dr. Armin Dental Associates**, em Hyde Park, Boston, anuncia um implante dentário com coroa de US$ 3.000 a US$ 5.500, e seu número de telefone é (617) 361-2754.[25] O valor é uma estimativa geral.[25]
+- **Longwood Dental Group**, em Brookline, anuncia um implante dentário por aproximadamente US$ 3.200, e seu número de telefone é (617) 566-5445.[26] O enxerto ósseo é cobrado separadamente.[26]
+- **Smiley Dental Boston**, em Roslindale, apresenta de US$ 3.500 a US$ 6.000 como preço geral de um implante dentário em Boston, e seu número de telefone é (857) 888-8000.[27] O consultório define seu próprio preço após uma consulta.[27]
+- **Watertown Dentistry**, localizada em 479 Main St, Watertown, anuncia o pino do implante dentário (fixture) por US$ 1.200, e seu número de telefone é (617) 744-6681.[17][18] A coroa custa mais US$ 900.[17]
+- **ZircTeeth**, em Jamaica Plain, Boston, anuncia um implante dentário por US$ 3.295, e seu número de telefone é (617) 524-1110.[28] O preço é de US$ 3.775 com enxerto ósseo e de US$ 4.675 com levantamento de seio maxilar (sinus lift).[28]
 
 ## O que altera o custo do implante dentário em Boston e regras do MassHealth
 
@@ -181,7 +199,7 @@ Os pacientes podem verificar a licença e o histórico disciplinar público de q
 
 ## Citar esta página
 
-Mimirwiki. "Custo de implante dentário em Boston." Versão 50757016, 2026-12-29. https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Custo de implante dentário em Boston." Versão 147994f2, 2026-12-30. https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/pt/wiki/dental-implant-cost-in-boston)

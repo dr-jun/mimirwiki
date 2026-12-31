@@ -4,7 +4,7 @@ subtitle: "مركبة فضائية لعلم فيزياء الشمس تابعة �
 canonical_url: https://mimirwiki.com/ar/wiki/solar-orbiter
 language: ar
 page_class: entity
-revision_sha256: cd9763b7d70a93f75424b722bb89544ec3103eac5eff74e7b5b885a4379c4a7f
+revision_sha256: 550ee866e41168608830b43a64e8d1cbb4a6ff124ac5ae537f0846807bad9b17
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "سولار أوربيتر (Solar Orbiter)." الإصدار cd9763b7, 2026-12-21. https://mimirwiki.com/ar/wiki/solar-orbiter
+Mimirwiki. "سولار أوربيتر (Solar Orbiter)." الإصدار 550ee866, 2026-12-21. https://mimirwiki.com/ar/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/solar-orbiter](https://mimirwiki.com/ar/wiki/solar-orbiter)

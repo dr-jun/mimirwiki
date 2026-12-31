@@ -4,7 +4,7 @@ subtitle: "소형 위성 4기를 결합해 태양 코로나와 태양풍을 3차
 canonical_url: https://mimirwiki.com/ko/wiki/nasa-punch
 language: ko
 page_class: entity
-revision_sha256: df74c3d7ef33d8037a80f4110515a65a924cc3ac157b6f7571af03848628b81e
+revision_sha256: c841dd9b3f63993e2499264fea93aeb952d77d8a9d741c3e2692935ce36aa383
 date_modified: 2026-12-19
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -128,7 +128,7 @@ Polarimeter to Unify the Corona and Heliosphere의 약자로, 소형 위성 4기
 
 ## 이 문서 인용하기
 
-Mimirwiki. "NASA PUNCH." 버전 df74c3d7, 2026-12-19. https://mimirwiki.com/ko/wiki/nasa-punch
+Mimirwiki. "NASA PUNCH." 버전 c841dd9b, 2026-12-19. https://mimirwiki.com/ko/wiki/nasa-punch
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/nasa-punch](https://mimirwiki.com/ko/wiki/nasa-punch)

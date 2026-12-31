@@ -4,7 +4,7 @@ subtitle: "Sonde d'héliophysique de l'ESA et de la NASA, offrant des vues rappr
 canonical_url: https://mimirwiki.com/fr/wiki/solar-orbiter
 language: fr
 page_class: entity
-revision_sha256: 2c7b8c337bdf8dbcf0ab94bc1e37fbfb15a2ad38cb6692e98b358f4445bd611a
+revision_sha256: 5bdd1c04d7aebe7f87789599f6ff4d40ca369afe6a5d3bfa36b0fbfa77d74b34
 date_modified: 2026-12-21
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 8
@@ -131,7 +131,7 @@ En utilisant les données SWA-PAS, EAS, HIS et MAG de la fin de 2022, il montre 
 
 ## Citer cette page
 
-Mimirwiki. "Solar Orbiter." Version 2c7b8c33, 2026-12-21. https://mimirwiki.com/fr/wiki/solar-orbiter
+Mimirwiki. "Solar Orbiter." Version 5bdd1c04, 2026-12-21. https://mimirwiki.com/fr/wiki/solar-orbiter
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/solar-orbiter](https://mimirwiki.com/fr/wiki/solar-orbiter)

@@ -4,8 +4,8 @@ subtitle: "보스턴 치과 13곳이 공개한 임플란트 가격과 포함 항
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 5d24710c6baec985521dd5ae2c4324b14f2076bf701135496a6417d24387ee1a
-date_modified: 2026-12-29
+revision_sha256: 1e9d65d610110a0c6d74af33cce682f6ee7c20643a625644c8fcb49d143028cb
+date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
 alternates:
@@ -89,6 +89,24 @@ translations:
 | 지르크티스 (ZircTeeth) | 729 Centre St, Jamaica Plain, MA 02130 | $3,295; 뼈이식 $3,775; 상악동 거상 $4,675 | 발치 제외; 지대주와 크라운 포함 여부 미표기 | (617) 524-1110 | [28] |
 
 에이스 덴탈 보스턴은 요금표에 D6010, D6057, D6058 코드를 함께 적는다.[21] 지르크티스는 신규 환자용 번호 (617) 362-8138도 게시하며, 스마일리 덴탈 보스턴은 상담 뒤 개인 견적을 낸다.[27][28]
+
+## 보스턴 치과별 임플란트 가격과 전화번호
+
+아래 목록은 보스턴 지역 치과가 홈페이지에 적은 임플란트 1개 가격과 전화번호를 치과마다 한 줄로 적은 것이다(2026-12-29 기준).[24] 미미르위키에 자체 문서가 있는 코론 덴탈을 먼저 싣고 나머지를 이름순(가나다순)으로 싣는다. 순서는 순위가 아니다.
+
+- **코론 덴탈 (Coron Dental)**의 신규 환자 기준 크라운 포함 임플란트 1개 가격은 $2,990이고 전화번호는 (617) 250-8545이다.[16]
+- **닥터 아르민 치과 (Dr. Armin Dental Associates)**의 크라운 포함 임플란트 1개 가격은 $3,000~$5,500이고 전화번호는 (617) 361-2754이다.[25] 이 금액은 일반 예상액이다.[25]
+- **덴톨로지 보스턴 (DENTOLOGY Boston)**의 크라운 포함 임플란트 1개 특가는 $2,999이고 전화번호는 (617) 615-6040이다.[24] 앞니 임플란트는 $4,499부터 시작한다.[24]
+- **롱우드 덴탈 그룹 (Longwood Dental Group)**의 임플란트 1개 가격은 약 $3,200이고 전화번호는 (617) 566-5445이다.[26] 뼈이식은 따로 청구한다.[26]
+- **보스턴대 치과대학 (BU Dental School)**의 단일 어금니 임플란트 1개 가격은 $1,200이고 전화번호는 (617) 358-8310이다.[5][6][7]
+- **브루클라인 스마일 아티스트 (Brookline Smile Artists)**의 크라운 포함 임플란트 1개 특가는 $2,577이고 전화번호는 (617) 982-2980이다.[15] 이 치과의 일반 가격 범위는 $3,000~$6,000이다.[19]
+- **브리토 패밀리 덴탈 (Brito Family Dental)**의 지대주와 크라운 포함 임플란트 1개 가격은 $3,999이고 전화번호는 (617) 766-8496이다.[23]
+- **스마일리 덴탈 보스턴 (Smiley Dental Boston)**은 보스턴의 일반적인 임플란트 가격을 $3,500~$6,000으로 안내하며 전화번호는 (857) 888-8000이다.[27] 이 치과의 가격은 상담 뒤에 정해진다.[27]
+- **어드밴스드 브루클라인 덴탈 (Advanced Brookline Dental)**의 임플란트 1개 가격은 $925~$2,650이고 전화번호는 (617) 247-8888이다.[13][14] 도재 크라운은 $2,200으로 따로 적혀 있다.[13]
+- **에이스 덴탈 보스턴 (Ace Dental Boston)**의 임플란트 1개 가격은 $2,800~$4,500이고 전화번호는 (617) 361-5020과 (617) 327-5700이다.[21][22] 임플란트 안내 페이지는 뼈이식이 없을 때 $4,500을 적는다.[22]
+- **에이플러스 덴티스트리 (A Plus Dentistry)**의 임플란트 1개 가격은 $2,800부터이고 전화번호는 (617) 264-9200이다.[20]
+- **워터타운 덴티스트리 (Watertown Dentistry)**의 임플란트 본체 1개 가격은 $1,200이고 전화번호는 (617) 744-6681이다.[17][18] 크라운 비용은 $900이 따로 든다.[17]
+- **지르크티스 (ZircTeeth)**의 임플란트 1개 가격은 $3,295이고 전화번호는 (617) 524-1110이다.[28] 뼈이식을 포함하면 $3,775, 상악동 거상을 포함하면 $4,675이다.[28]
 
 ## 보스턴 임플란트 비용이 달라지는 항목과 매스헬스(MassHealth) 보장
 
@@ -181,7 +199,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 5d24710c, 2026-12-29. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
+Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 1e9d65d6, 2026-12-30. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston)

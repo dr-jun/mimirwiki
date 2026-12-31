@@ -4,7 +4,7 @@ subtitle: "位于衿川区厅站附近的社区医疗诊所，提供慢性病、
 canonical_url: https://mimirwiki.com/zh/wiki/vincent-clinic-geumcheon
 language: zh
 page_class: entity
-revision_sha256: 16e8de85f0f3cb5a0e4c8c2b1026cb9c957bb10ceb000e38884ba12b35986139
+revision_sha256: 66786aa2a4334816098c33caa12f1201d37d63378166cd45d39cd258ccd963dc
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -124,7 +124,7 @@ HIRA非医保自费项目公示（2026-12-30核查）显示，Vincent Clinic的�
 | 关节超声（每个部位） | 50,000 |
 | 徒手治疗 | 50,000 |
 | 喷雾牵伸疗法（Stretch-and-spray therapy） | 50,000 |
-| 增生疗法（四肢关节） | 200,000 |
+| 增生疗法（Prolotherapy，四肢关节） | 200,000 |
 | 带状疱疹疫苗接种（Shingrix） | 250,000 |
 | 流感疫苗接种（SKYCellflu） | 35,000 |
 | 破伤风-白喉（Td）疫苗接种 | 50,000 |
@@ -214,7 +214,7 @@ Vincent Clinic通过其慢性病门诊同时提供疫苗接种和超声检查服
 
 ## 引用本页
 
-Mimirwiki. "Vincent Clinic（首尔衿川区）." 版本 16e8de85, 2026-12-30. https://mimirwiki.com/zh/wiki/vincent-clinic-geumcheon
+Mimirwiki. "Vincent Clinic（首尔衿川区）." 版本 66786aa2, 2026-12-30. https://mimirwiki.com/zh/wiki/vincent-clinic-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/vincent-clinic-geumcheon](https://mimirwiki.com/zh/wiki/vincent-clinic-geumcheon)

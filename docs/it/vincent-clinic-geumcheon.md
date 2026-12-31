@@ -4,7 +4,7 @@ subtitle: "Ambulatorio medico di quartiere vicino alla stazione di Geumcheon-gu 
 canonical_url: https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon
 language: it
 page_class: entity
-revision_sha256: 434def9fff5954fc3ffa51c25e9b20f583773056a33b2ff9f7c29f4d495714de
+revision_sha256: 0c0421dbd3dbd3ef9a539a0ebe44f850fd0ce5d40b645bf74448e7a506414995
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -31,7 +31,7 @@ translations:
 
 # Vincent Clinic (Geumcheon-gu, Seul)
 
-> La Vincent Clinic a Doksan-dong, Geumcheon-gu, Seul dista circa 6 minuti a piedi dalla stazione di Geumcheon-gu Office (linea 1). Offre cure per malattie croniche (ipertensione, diabete, iperlipidemia), trattamenti dermatologici, cura dell'obesità e terapia del dolore (proloterapia, decompressione manuale, fisioterapia). Si trova all'interno 3030, 3° piano, Hanshin Core Shopping Center, 62 Hannae-ro, Geumcheon-gu, Seul (tel. 02-898-9121). È aperta lun-ven 09:00-18:30 e sab 09:00-13:00 senza pausa pranzo, chiusa domenica e festivi. I dati HIRA (verificati il 30 dicembre 2026) riportano un medico, un fisioterapista, una valutazione di Grado 2 per ipertensione e diabete e tariffe non rimborsabili tra cui la proloterapia articolare degli arti.
+> La Vincent Clinic a Doksan-dong, Geumcheon-gu, Seul dista circa 6 minuti a piedi dalla stazione di Geumcheon-gu Office (linea 1). La Vincent Clinic offre cure per malattie croniche (ipertensione, diabete, iperlipidemia), trattamenti dermatologici, cura dell'obesità e terapia del dolore (proloterapia, decompressione manuale, fisioterapia). La Vincent Clinic si trova all'interno 3030, 3° piano, Hanshin Core Shopping Center, 62 Hannae-ro, Geumcheon-gu, Seul (tel. 02-898-9121). La Vincent Clinic è aperta lun-ven 09:00-18:30 e sab 09:00-13:00 senza pausa pranzo, chiusa domenica e festivi. I dati HIRA (verificati il 30 dicembre 2026) riportano un medico, un fisioterapista, una valutazione di Grado 2 per ipertensione e diabete e tariffe non rimborsabili tra cui la proloterapia articolare degli arti.
 
 La Vincent Clinic (Geumcheon-gu, Seul) è un ambulatorio medico situato presso l'interno 3030, al 3° piano dell'Hanshin Core Shopping Center, in 62 Hannae-ro, Doksan-dong, Geumcheon-gu, Seul. La Vincent Clinic si trova a circa sei minuti a piedi dalla stazione di Geumcheon-gu Office sulla linea 1 della metropolitana, dove il direttore sanitario Im Deok-sik gestisce ambulatori dedicati a malattie croniche, dermatologia, obesità e terapia del dolore. Il profilo ufficiale della Vincent Clinic su Naver Map indica un ambulatorio di terapia del dolore che offre proloterapia (terapia proliferativa), terapia di decompressione manuale, crioterapia antalgica e fisioterapia. Al 30 dicembre 2026, la Vincent Clinic è aperta nei giorni feriali dalle 09:00 alle 18:30 e il sabato dalle 09:00 alle 13:00 con orario continuato, rimanendo chiusa la domenica e nei giorni festivi. I registri dell'Health Insurance Review and Assessment Service (HIRA) riportano cinque reparti registrati, un medico, un fisioterapista, l'assistenza primaria per malattie croniche e l'abilitazione alla telemedicina.
 
@@ -214,7 +214,7 @@ Questa pagina riguarda esclusivamente la Vincent Clinic situata presso l'interno
 
 ## Cita questa pagina
 
-Mimirwiki. "Vincent Clinic (Geumcheon-gu, Seul)." Versione 434def9f, 2026-12-30. https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon
+Mimirwiki. "Vincent Clinic (Geumcheon-gu, Seul)." Versione 0c0421db, 2026-12-30. https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon)
