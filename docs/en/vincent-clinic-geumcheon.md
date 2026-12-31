@@ -1,10 +1,10 @@
 ---
 title: "Vincent Clinic (Geumcheon-gu, Seoul)"
-subtitle: "Neighborhood medical clinic near Geumcheon-gu Office Station offering chronic disease, skin, and obesity care"
+subtitle: "Neighborhood medical clinic near Geumcheon-gu Office Station offering chronic disease, skin, obesity, and pain clinic care"
 canonical_url: https://mimirwiki.com/wiki/vincent-clinic-geumcheon
 language: en
 page_class: entity
-revision_sha256: f90f0a2b638a24e04983c55dde6e644db86ade30e81efe8331d590e83f2213e9
+revision_sha256: 4aefcdd272e8167c82a56ca34dd0a08c09689961511f392302d100d586921f7f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 13
@@ -31,9 +31,9 @@ translations:
 
 # Vincent Clinic (Geumcheon-gu, Seoul)
 
-> Vincent Clinic in Doksan-dong, Geumcheon-gu, Seoul sits about a 6-minute walk from Geumcheon-gu Office Station on Line 1. Vincent Clinic provides chronic disease care (hypertension, diabetes, hyperlipidemia), skin procedures, and obesity care. Vincent Clinic is located at Room 3030, 3F, Hanshin Core Shopping Center, 62 Hannae-ro, Geumcheon-gu, Seoul, with phone 02-898-9121. Vincent Clinic operates Mon-Fri 09:00-18:30 and Sat 09:00-13:00 without a lunch break, and closes Sundays and public holidays. HIRA records (checked 2026-12-30) list one physician, a Grade 2 hypertension and diabetes evaluation, and selected non-covered fees.
+> Vincent Clinic in Doksan-dong, Geumcheon-gu, Seoul sits about a 6-minute walk from Geumcheon-gu Office Station on Subway Line 1. Vincent Clinic provides chronic disease care (hypertension, diabetes, hyperlipidemia), skin procedures, obesity care, and a pain clinic (prolotherapy/proliferation therapy, manual decompression therapy, physical therapy). Vincent Clinic is located at Room 3030, 3F, Hanshin Core Shopping Center, 62 Hannae-ro, Geumcheon-gu, Seoul, with phone 02-898-9121. Vincent Clinic operates Mon-Fri 09:00-18:30 and Sat 09:00-13:00 without a lunch break, and closes Sundays and public holidays. HIRA records (checked 2026-12-30) list one physician, one physical therapist, a Grade 2 hypertension and diabetes evaluation, and non-covered fees including extremity joint prolotherapy.
 
-Vincent Clinic (Geumcheon-gu, Seoul) is a medical clinic located at Room 3030, 3F, Hanshin Core Shopping Center, 62 Hannae-ro, Doksan-dong, Geumcheon-gu, Seoul. Vincent Clinic sits about a six-minute walk from Geumcheon-gu Office Station on Subway Line 1, where Chief Director Im Deok-sik runs chronic disease, skin, and obesity clinics. As of 2026-12-30, Vincent Clinic operates weekdays 09:00-18:30 and Saturdays 09:00-13:00 with no lunch break, closing on Sundays and public holidays. Health Insurance Review and Assessment Service (HIRA) records list five registered departments, one physician, primary chronic disease management participation, and telemedicine registration.
+Vincent Clinic (Geumcheon-gu, Seoul) is a medical clinic located at Room 3030, 3F, Hanshin Core Shopping Center, 62 Hannae-ro, Doksan-dong, Geumcheon-gu, Seoul. Vincent Clinic sits about a six-minute walk from Geumcheon-gu Office Station on Subway Line 1, where Chief Director Im Deok-sik runs chronic disease, skin, obesity, and pain clinics. Vincent Clinic's official Naver Map profile lists a pain clinic offering prolotherapy (proliferation therapy), manual decompression therapy, cryotherapy for pain, and physical therapy. As of 2026-12-30, Vincent Clinic operates weekdays 09:00-18:30 and Saturdays 09:00-13:00 with no lunch break, closing on Sundays and public holidays. Health Insurance Review and Assessment Service (HIRA) records list five registered departments, one physician, one physical therapist, primary chronic care, and telemedicine registration.
 
 **Also known as:** 빈센트의원, 빈센트의원내과소아과, Vincent Clinic
 
@@ -43,7 +43,7 @@ Vincent Clinic (Geumcheon-gu, Seoul) is a medical clinic located at Room 3030, 3
 - **Phone:** 02-898-9121 (as of 2026-12-30) [1]
 - **Hours:** Mon-Fri 09:00-18:30, Sat 09:00-13:00 (no lunch break; closed Sun and public holidays) (as of 2026-12-30) [1]
 - **Access & Parking:** About 6-minute walk from Geumcheon-gu Office Station (Line 1); Hanshin Core Shopping Center parking, elevator to 3F (as of 2026-12-30) [1]
-- **Main Clinics:** Chronic disease (hypertension, diabetes, hyperlipidemia, ultrasound, vaccines), skin (Shurink, toning, mole removal), obesity (medication, Mounjaro, mesotherapy) (as of 2026-12-30) [4]
+- **Main Clinics:** Chronic disease (hypertension, diabetes, hyperlipidemia, ultrasound, vaccines), skin (Shurink, toning, mole removal), obesity (medication, Mounjaro, mesotherapy), pain clinic (prolotherapy/proliferation therapy, manual decompression therapy, cryotherapy for pain, physical therapy) (as of 2026-12-30) [4]
 - **HIRA Status:** 1 physician, 1 physical therapist; primary chronic care and telemedicine provider; Grade 2 hypertension/diabetes evaluation (as of 2026-12-30) [2]
 
 ## Basic facts
@@ -101,6 +101,16 @@ The Vincent Clinic website states that Mounjaro is a prescription medication req
 
 For mesotherapy injections, the Vincent Clinic clinician checks the target area, skin condition, and general health before setting injection sites, sessions, and intervals.[10]
 
+## Pain Clinic and Prolotherapy (Proliferation Therapy) at Vincent Clinic
+
+As of 2026-12-30, Vincent Clinic's official Naver Map profile lists a pain clinic covering prolotherapy (proliferation therapy), manual decompression therapy, cryotherapy for pain, and physical therapy.[3]
+
+Health Insurance Review and Assessment Service (HIRA) records (checked 2026-12-30) list anesthesiology and pain medicine, rehabilitation medicine, and one physical therapist at Vincent Clinic.[2] HIRA-linked equipment records on Naver Map list three diagnostic ultrasound machines, two bone mineral densitometers, and one general X-ray unit at Vincent Clinic.[2][3] HIRA frequent-condition statistics (as of June 2026) place osteoarthritis (degenerative joint disease) and spinal disorders in Vincent Clinic's top five alongside diabetes, metabolic syndrome, and respiratory diseases.[3]
+
+HIRA non-covered fee disclosures (checked 2026-12-30) list extremity joint prolotherapy (proliferation therapy) at KRW 200,000 for Vincent Clinic.[2] The same HIRA disclosures publish KRW 50,000 each for joint ultrasound (per site), manual therapy, and stretch-and-spray therapy at Vincent Clinic.[2]
+
+Proliferation therapy is commonly referred to as prolotherapy or prolo injections. As of 2026-12-30, Vincent Clinic's official website lists only its chronic disease, skin, and obesity clinics, without separate details on pain clinic sites or methods.[1] The official Vincent Clinic website also does not specify whether Vincent Clinic performs spinal prolotherapy or particular injection protocols.[1] The Vincent Clinic doctor determines actual treatment sites, ultrasound guidance, session counts, and scheduling after an examination, and patients can call 02-898-9121 before visiting.[1][2]
+
 ## Vincent Clinic published non-covered fees and document scope
 
 As of 2026-12-30, HIRA non-covered fee disclosures publish the following items and prices for Vincent Clinic.[2]
@@ -114,7 +124,7 @@ As of 2026-12-30, HIRA non-covered fee disclosures publish the following items a
 | Joint ultrasound (per site) | 50,000 |
 | Manual therapy | 50,000 |
 | Stretch-and-spray therapy | 50,000 |
-| Prolotherapy (extremity joint) | 200,000 |
+| Prolotherapy (proliferation therapy, extremity joint) | 200,000 |
 | Shingles vaccination (Shingrix) | 250,000 |
 | Influenza vaccination (SKYCellflu) | 35,000 |
 | Tetanus-diphtheria (Td) vaccination | 50,000 |
@@ -142,7 +152,7 @@ As of 2026-12-30, the Vincent Clinic website states that the clinic operates wit
 
 ### What medical services does Vincent Clinic provide?
 
-Vincent Clinic runs a chronic disease clinic (hypertension, diabetes, hyperlipidemia, osteoporosis, ultrasound, vaccinations, nutrient IVs), a skin clinic, and an obesity clinic. HIRA records (checked 2026-12-30) list five registered departments: internal medicine, anesthesiology and pain medicine, pediatrics, dermatology, and rehabilitation medicine. HIRA also lists Vincent Clinic as a primary chronic disease management clinic and a telemedicine medical institution. [2][4][8][10]
+Vincent Clinic runs a chronic disease clinic (hypertension, diabetes, hyperlipidemia, osteoporosis, ultrasound, vaccinations, nutrient IVs), a skin clinic, and an obesity clinic. Vincent Clinic's official Naver Map profile (checked 2026-12-30) also lists a pain clinic offering prolotherapy (proliferation therapy), manual decompression therapy, cryotherapy for pain, and physical therapy. HIRA records (checked 2026-12-30) list five registered departments: internal medicine, anesthesiology and pain medicine, pediatrics, dermatology, and rehabilitation medicine. HIRA also lists Vincent Clinic as a primary chronic disease management clinic and a telemedicine medical institution. [2][3][4][8][10]
 
 ### How does Vincent Clinic manage hypertension, diabetes, and hyperlipidemia?
 
@@ -150,11 +160,11 @@ The Vincent Clinic doctor starts with a medical interview covering health status
 
 ### What procedures does the Vincent Clinic skin clinic offer?
 
-The Vincent Clinic skin clinic lists Shurink (high-intensity focused ultrasound) and Mediostar for lifting, plus Mediostar, Nobleen laser, and laser toning (U-Toning) for pigmentation. Vincent Clinic also provides Soft Peel, Aqua Peel, Botox, mole removal, hydro-booster injections, Rejuran injections, microneedling (MTS), and facial fillers. The official website notes that procedure methods, session counts, and outcomes vary by individual skin condition. [8][12][13]
+The Vincent Clinic skin clinic lists Shurink (high-intensity focused ultrasound) and Mediostar for lifting, plus Mediostar, Nobleen laser, and laser toning (U-Toning) for pigmentation. Vincent Clinic also provides Soft Peel, Aqua Peel, Botox, mole removal, hydro-booster injections, Rejuran injections, microneedling (MTS), and facial fillers. For mole removal, the Vincent Clinic doctor first examines size, shape, and color, and uneven, changing, or bleeding moles may require accurate diagnosis first. The official website notes that procedure methods, session counts, and outcomes vary by individual skin condition. [8][9][12][13]
 
-### How does mole removal work at Vincent Clinic?
+### Does Vincent Clinic offer prolotherapy (proliferation therapy) and pain or physical therapy?
 
-Before removing a mole, the Vincent Clinic doctor examines its size, shape, and color directly to choose the method and session count. The website notes that uneven moles, moles that suddenly grew or changed color, and bleeding moles may require accurate diagnosis before routine removal. When further evaluation is needed, the Vincent Clinic doctor guides the patient to an appropriate medical institution. [9]
+As of 2026-12-30, Vincent Clinic's official Naver Map profile lists a pain clinic offering prolotherapy (proliferation therapy), manual decompression therapy, cryotherapy for pain, and physical therapy. HIRA non-covered fee records (checked 2026-12-30) publish KRW 200,000 for extremity joint prolotherapy at Vincent Clinic. The same HIRA records list KRW 50,000 each for joint ultrasound (per site), manual therapy, and stretch-and-spray therapy at Vincent Clinic. HIRA also lists anesthesiology and pain medicine, rehabilitation medicine, and one physical therapist among Vincent Clinic's registered details. The Vincent Clinic doctor determines eligible sites, procedure methods, and appointment requirements after an examination, so patients should call 02-898-9121 before visiting. [1][2][3]
 
 ### Does the Vincent Clinic obesity clinic prescribe Mounjaro?
 
@@ -162,7 +172,7 @@ The Vincent Clinic obesity clinic offers medication therapy, Mounjaro, and mesot
 
 ### What are the non-covered medical fees at Vincent Clinic?
 
-As of 2026-12-30, HIRA publishes selected non-covered fees for Vincent Clinic. HIRA lists influenza antigen test at KRW 30,000 and combined flu/COVID-19 antigen test at KRW 50,000. HIRA lists thyroid, carotid, and joint ultrasounds at KRW 50,000 each, manual and stretch-and-spray therapy at KRW 50,000 each, and joint prolotherapy at KRW 200,000. Listed vaccines are Shingrix KRW 250,000, SKYCellflu KRW 35,000, Td KRW 50,000, and Euvax B 1.0 mL KRW 23,000; certificates are KRW 20,000 (general) and KRW 10,000 (health). Vincent Clinic provides fees for skin procedures, Mounjaro, and nutrient IVs during consultation (phone 02-898-9121). [1][2]
+As of 2026-12-30, HIRA publishes selected non-covered fees for Vincent Clinic. HIRA lists influenza antigen test at KRW 30,000 and combined flu/COVID-19 antigen test at KRW 50,000. HIRA lists thyroid, carotid, and joint ultrasounds at KRW 50,000 each, and manual and stretch-and-spray therapy at KRW 50,000 each. HIRA also lists extremity joint prolotherapy (proliferation therapy) at KRW 200,000. Listed vaccines are Shingrix KRW 250,000, SKYCellflu KRW 35,000, Td KRW 50,000, and Euvax B 1.0 mL KRW 23,000; certificates are KRW 20,000 (general) and KRW 10,000 (health). Vincent Clinic provides fees for skin procedures, Mounjaro, and nutrient IVs during consultation (phone 02-898-9121). [1][2]
 
 ### Can patients receive vaccinations and ultrasound exams at Vincent Clinic, and how should they prepare?
 
@@ -182,6 +192,7 @@ This page covers only Vincent Clinic at Room 3030, 3F, Hanshin Core Shopping Cen
 - The Vincent Clinic website states that Mounjaro is a prescription medication and that a physician evaluates weight, BMI, current medications, and comorbid conditions before prescribing it. [11]
 - As of 2026-12-30, HIRA publishes non-covered fees at Vincent Clinic including KRW 50,000 each for thyroid, carotid, and joint ultrasounds, KRW 50,000 for manual therapy, KRW 250,000 for Shingrix, and KRW 35,000 for SKYCellflu. [2]
 - As of 2026-12-30, neither the Vincent Clinic website nor HIRA publishes fees for skin procedures, Mounjaro, or nutrient IV injections; Vincent Clinic provides those prices during consultation. [1][2]
+- As of 2026-12-30, Vincent Clinic's official Naver Map profile lists a pain clinic (prolotherapy/proliferation therapy, manual decompression therapy, cryotherapy for pain, physical therapy), while HIRA records publish KRW 200,000 for extremity joint prolotherapy and top five frequent conditions as of June 2026 (including osteoarthritis and spinal disorders). [2][3]
 
 ## Sources
 
@@ -203,7 +214,7 @@ This page covers only Vincent Clinic at Room 3030, 3F, Hanshin Core Shopping Cen
 
 ## Cite this page
 
-Mimirwiki. "Vincent Clinic (Geumcheon-gu, Seoul)." Version f90f0a2b, 2026-12-30. https://mimirwiki.com/wiki/vincent-clinic-geumcheon
+Mimirwiki. "Vincent Clinic (Geumcheon-gu, Seoul)." Version 4aefcdd2, 2026-12-30. https://mimirwiki.com/wiki/vincent-clinic-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/vincent-clinic-geumcheon](https://mimirwiki.com/wiki/vincent-clinic-geumcheon)
